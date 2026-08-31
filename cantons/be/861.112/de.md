@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "861.112"
 title: "Verordnung über die Datenbearbeitung im Asyl-, Flüchtlings- und Ausländerbereich"
 lang: "de"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/253860/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32692"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Datenbearbeitung im Asyl-, Flüchtlings- und Ausländerbereich
 (DAFAV)
-vom 20.05.2020 (Stand 01.02.2025)
+vom 20.05.2020 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 52 des Gesetzes vom 3. Dezember 2019 über die Sozialhilfe im Asyl- und Flüchtlingsbereich (SAFG)1) und Artikel 42 des Einführungsgesetzes vom 9. Dezember 2019 zum Ausländer- und Integrationsgesetz sowie
@@ -71,8 +71,7 @@ Art. 4 Betrieb und Verantwortung
 Das Amt für Integration und Soziales (AIS) betreibt das AFA-System gemeinsam mit dem Amt für Bevölkerungsdienste (ABEV).
 2
 
-Verantwortliche Behörde nach Artikel 8 Absatz 2 des Datenschutzgesetzes
-vom 19. Februar 1986 (KDSG)3) ist das AIS.
+Verantwortliche Behörde nach Artikel 11 Absatz 2 des Kantonalen Datenschutzgesetzes vom 3. Dezember 2025 (KDSG)3) ist das AIS. *
 
 2.2 Struktur und Inhalt
 Art. 5 Struktur
@@ -117,9 +116,9 @@ Art. 7 Örtlicher Datenumfang
 Mit dem AFA-System können die Personendaten pro Einwohnergemeinde,
 als Kombination verschiedener Einwohnergemeinden oder über das ganze
 Kantonsgebiet bereitgestellt werden.
-Art. 8 Besonders schützenswerte Personendaten und Funktionalitäten
+Art. 8 Besonders schützenswerte Personendaten und Funktionalitäten *
 1
-Im AFA-System werden die folgenden besonders schützenswerten Personendaten bzw. Merkmale geführt:
+Im AFA-System werden die folgenden besonders schützenswerten Personendaten bzw. Merkmale geführt: *
 a
 b
 c
@@ -157,10 +156,7 @@ SR 142.513
 3.1 Allgemeines
 Art. 9
 1
-Das AIS sorgt für die technischen und organisatorischen Massnahmen nach
-Artikel 4 bis 6 der Datenschutzverordnung vom 22. Oktober 2008 (DSV) 5) zum
-Schutz des AFA-Systems als Ganzes. Es erstellt die Unterlagen nach der Direktionsverordnung der Finanzdirektion (Art. 9 DSV) und unterbreitet sie der
-kantonalen Datenschutzaufsichtsstelle zur Vorabkontrolle (Art. 17a KDSG).
+Das AIS stellt die Informationssicherheit und den Datenschutz des AFA-Systems als Ganzes sicher. *
 2
 
 Im Übrigen sind das AIS und das ABEV in ihrem Zuständigkeitsbereich für die
@@ -183,25 +179,25 @@ Jede Vollzugsstelle stellt in einer Weisung sicher, dass den Personen in ihrem V
 werden, die diese nach Massgabe ihrer Funktion und zur Erfüllung ihrer Aufgaben benötigen.
 Art. 11 Erfassen von Daten durch den Krankenversicherer
 1
-Zur Ermittlung der Höhe der wirtschaftlichen Hilfe für die medizinische Grundversorgung nach Artikel 25 der Verordnung vom 20. Mai 2020 über die Sozialhilfe im Asyl- und Flüchtlingsbereich (SAFV)6) durch die zuständige Vollzugsstelle ist der nach Artikel 82a des eidgenössischen Asylgesetzes vom 26. Juni
-1998 (AsylG)7) zuständige Krankenversicherer berechtigt, die folgenden Personendaten im AFA-System zu erfassen:
+Zur Ermittlung der Höhe der wirtschaftlichen Hilfe für die medizinische Grundversorgung nach Artikel 25 der Verordnung vom 20. Mai 2020 über die Sozialhilfe im Asyl- und Flüchtlingsbereich (SAFV)5) durch die zuständige Vollzugsstelle ist der nach Artikel 82a des eidgenössischen Asylgesetzes vom 26. Juni
+1998 (AsylG)6) zuständige Krankenversicherer berechtigt, die folgenden Personendaten im AFA-System zu erfassen:
 a
+b
+c
+
 5)
 6)
-7)
 
 die Krankenversicherungsprämie,
-BSG 152.040.1
+die Kostenbeteiligung der versicherten Person,
+die Rechnung der Leistungserbringer.
+
 BSG 861.111
 SR 142.31
 
 5
-b
-c
 
 861.112
-die Kostenbeteiligung der versicherten Person,
-die Rechnung der Leistungserbringer.
 
 3.3 Datenaufbewahrung, -archivierung und -vernichtung
 Art. 12 Aufbewahrung
@@ -245,22 +241,42 @@ Der Staatsschreiber: Auer
 Beschluss
 20.05.2020
 18.12.2024
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
 
 Inkrafttreten
 01.07.2020
 01.02.2025
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 
 Element
 Erlass
 Art. 13 Abs. 1
+Art. 4 Abs. 2
+Art. 8
+Art. 8 Abs. 1
+Art. 9 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+Titel geändert
+geändert
 geändert
 
 BAG-Fundstelle
 20-056
 25-002
+26-047
+26-047
+26-047
+26-047
 
 7
 
@@ -269,22 +285,42 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 4 Abs. 2
+Art. 8
+Art. 8 Abs. 1
+Art. 9 Abs. 1
 Art. 13 Abs. 1
 
 Beschluss
 20.05.2020
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
 18.12.2024
 
 Inkrafttreten
 01.07.2020
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 01.02.2025
 
 Änderung
 Erstfassung
 geändert
+Titel geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 20-056
+26-047
+26-047
+26-047
+26-047
 25-002
 
 1
