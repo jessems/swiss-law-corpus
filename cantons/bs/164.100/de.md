@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.100"
 title: "Lohngesetz"
 lang: "de"
-version: "2025-02-13"
-source: "https://www.lexfind.ch/tolv/258042/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/263956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32079"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Lohn und Entschädigungen
 
 Lohngesetz *
 (LG)
-Vom 18. Januar 1995 (Stand 13. Februar 2025)
+Vom 18. Januar 1995 (Stand 1. September 2026)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -129,6 +129,9 @@ Stufenfestsetzung und Einstell-Lohn
 
 Die zuständige Behörde nimmt die Einstufung vor.
 Bei der Einstellung kann nebst der bisherigen Berufserfahrung berufsförderliche allgemeine Lebenserfahrung, insbesondere in der Familienarbeit, angemessen angerechnet werden.
+2bis
+Bei Stellen, die den Charakter eines Monopolberufes haben, die eine Vollzeitausbildung beim
+Kanton erfordern und die eine zuvor abgeschlossene Ausbildung voraussetzen, wird eine allfällige bisherige Berufserfahrung angemessen angerechnet. *
 3
 Es kann ein Einstell-Lohn festgesetzt werden, der unterhalb der zutreffenden Lohnklasse liegt.
 4
@@ -143,9 +146,6 @@ Ausserordentliche Einreihung und Einstufung ad personam
 
 Die Einreihung der Stellen gemäss § 5 dieses Gesetzes erfolgt grundsätzlich funktionsbezogen. In begründeten Fällen, namentlich bei ausserordentlicher persönlicher Prägung der Funktion durch die Stelleninhaberin oder den Stelleninhaber oder zur Gewinnung, Erhaltung oder Auszeichnung besonders
 hervorragender Mitarbeiterinnen und Mitarbeiter, kann der Regierungsrat ausserordentliche Einreihungen ad personam vornehmen.
-2
-Aus denselben Gründen können die Departementsvorstehenden ausserordentliche Einstufungen ad
-personam innerhalb der Lohnklassen vornehmen.
 1
 
 2)
@@ -162,11 +162,14 @@ Lohn und Entschädigungen
 
 164.100
 
+Aus denselben Gründen können die Departementsvorstehenden ausserordentliche Einstufungen ad
+personam innerhalb der Lohnklassen vornehmen.
+3
 Der Regierungsrat entscheidet endgültig über ad personam-Einreihungen und über Einsprachen bei
 ad personam-Einstufungen.
 4
 Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
-3
+2
 
 § 10
 
@@ -231,20 +234,25 @@ Entsprechende Beschlüsse des Regierungsrates werden der Finanzkommission zur Ke
 
 Weitere Zulagen
 
-Weitere Zulagen werden vom Regierungsrat nur unter der Voraussetzung gewährt, dass sie mit den
-Erkenntnissen und Ergebnissen der Arbeitsbewertung nicht in Widerspruch stehen. Diese Zulagen
-werden unter Berücksichtigung der Teuerungsentwicklung periodisch angepasst.
+Der Regierungsrat gewährt Mitarbeiterinnen und Mitarbeitern der Kantonspolizei, die Aussendienst
+leisten, eine Aussendienstzulage. *
 2
-Der Regierungsrat erlässt in einer Verordnung die notwendigen Bestimmungen.
+Weitere Zulagen werden vom Regierungsrat nur unter der Voraussetzung gewährt, dass sie mit den
+Erkenntnissen und Ergebnissen der Arbeitsbewertung nicht in Widerspruch stehen. *
 1
 
 3
 
 Lohn und Entschädigungen
-
-§ 16 *
+3
+4
 
 164.100
+
+Diese Zulagen werden unter Berücksichtigung der Teuerungsentwicklung periodisch angepasst. *
+Der Regierungsrat erlässt in einer Verordnung die notwendigen Bestimmungen. *
+
+§ 16 *
 
 Kinderzulagen
 
@@ -309,22 +317,21 @@ ausgerichtet werden.
 Nach Anhören der Begutachtungskommission der Paritätischen Kommission für Personalangelegenheiten kann der Regierungsrat abweichende Regelungen treffen.
 1
 
-§ 21
-
-Auszahlung des Lohnes
-
-Der Jahreslohn wird in dreizehn gleichen Teilbeträgen ausbezahlt. Ein Dreizehntel des Lohnes (ausgenommen Sozialzulagen) wird monatlich, ein Dreizehntel Ende November als 13. Monatslohn ausgerichtet.
-1
-
 4
 
 Lohn und Entschädigungen
 
+§ 21
+
 164.100
 
+Auszahlung des Lohnes
+
+Der Jahreslohn wird in dreizehn gleichen Teilbeträgen ausbezahlt. Ein Dreizehntel des Lohnes (ausgenommen Sozialzulagen) wird monatlich, ein Dreizehntel Ende November als 13. Monatslohn ausgerichtet.
+2
 Beginnt oder endet das Dienstverhältnis während des Kalenderjahres, so wird der 13. Monatslohn im
 Verhältnis zur Dienstdauer während des Kalenderjahres ausgerichtet.
-2
+1
 
 § 21a *
 
@@ -379,11 +386,6 @@ Der Koordinationsabzug beträgt 3/8 des massgebenden Jahreslohns, höchstens abe
 jährlichen maximalen AHV-Altersrente. *
 4
 Bei Teilzeitbeschäftigten wird der Beschäftigungsgrad für die Ermittlung des versicherten Lohnes berücksichtigt. *
-5
-Der gemäss Anhang 1 dieses Gesetzes das Maximum von Lohnklasse 22 übersteigende Betrag wird
-nur zu 50% versichert und der das Maximum der Lohnklasse 28 übersteigende Betrag wird nicht berücksichtigt. *
-6
-…*
 1
 
 4)
@@ -395,9 +397,15 @@ in «HR Basel-Stadt».
 
 Lohn und Entschädigungen
 
-§ 24b *
-
 164.100
+
+Der gemäss Anhang 1 dieses Gesetzes das Maximum von Lohnklasse 22 übersteigende Betrag wird
+nur zu 50% versichert und der das Maximum der Lohnklasse 28 übersteigende Betrag wird nicht berücksichtigt. *
+6
+…*
+5
+
+§ 24b *
 
 Primat, Leistungsplan und Beiträge
 
@@ -461,20 +469,19 @@ Magistratspersonen
 Magistratspersonen sind die vom Volk gewählten Mitglieder des Regierungsrates sowie die hauptamtlichen Gerichtspräsidentinnen bzw. Gerichtspräsidenten.
 1
 
+6
+
+Lohn und Entschädigungen
+
 § 24d *
+
+164.100
 
 Ruhegehalt für Magistratspersonen
 
 Scheidet eine Magistratsperson aus dem Amt, so besteht ab dem vollendeten vierten Amtsjahr ein
 Anspruch auf ein Ruhegehalt. *
-1
-
-6
-
-Lohn und Entschädigungen
-
-164.100
-
+2
 Der Anspruch auf das Ruhegehalt beginnt ab dem Monat, der dem Ausscheiden aus dem Amt folgt
 und besteht *
 a) *
@@ -484,7 +491,7 @@ b) *
 bei Ausscheiden nach Vollendung des achten und vor Vollendung des zwölften Amtsjahres längstens für 24 Monate und
 c) *
 bei Ausscheiden nach Vollendung des zwölften Amtsjahres längstens für 36 Monate.
-2
+1
 
 Der Anspruch endet in jedem Fall am Ende des Monats, in welchem das ordentliche Rücktrittsalter er reicht wird. Bei Tod vor Erreichen des Rücktrittsalters oder mit Beginn des Anspruchs auf Vorsorgeleistungen der Pensionskasse erlischt das Ruhegehalt.
 3
@@ -528,23 +535,22 @@ Sparbeiträge werden im Folgejahr auf der Basis der Abrechnung gemäss § 24d Ab
 vom Kanton geleistet und als Einmaleinlage gutgeschrieben.
 4
 
+7
+
+Lohn und Entschädigungen
+
 § 24f *
+
+164.100
 
 Übergangsbestimmung für ehemalige Magistratspersonen
 
 Die vor dem Zeitpunkt des Wirksamwerdens dieses Gesetzes bisher versicherten Leistungen bei Tod,
 Alter und Invalidität bleiben für ehemalige Magistratspersonen betragsmässig garantiert, sofern diese
 zum Zeitpunkt des Wirksamwerdens dieses Gesetzes einen Anspruch auf Ruhegehalt haben.
-1
-
-7
-
-Lohn und Entschädigungen
-
-164.100
-
-Bei Vorbezug der Austrittsleistung für Wohneigentum bzw. bei Übertragung der Austrittsleistung infolge Scheidung entfällt die Garantie.
 2
+Bei Vorbezug der Austrittsleistung für Wohneigentum bzw. bei Übertragung der Austrittsleistung infolge Scheidung entfällt die Garantie.
+1
 
 § 25
 
@@ -610,17 +616,9 @@ Recht übersteigen, ausschliesslich in Freizeit abgegolten werden.
 2
 In Härtefällen entscheidet der Departementsvorsteher bzw. die Departementsvorsteherin, ob von der
 Forderung der Freizeitabgeltung für den das neue Recht übersteigenden Anspruch gemäss Abs. 1 Umgang genommen werden kann.
-3
-Bei Mitarbeitenden, welche vor dem 1. Januar 2017 angestellt waren, wird das nächstfolgende
-Dienstjubiläum nach alter Regelung gewährt, sofern diese für sie vorteilhafter ist. *
-4
-Alle Ansprüche aus dieser Bestimmung enden am 31. Dezember 2021. *
 1
 
-§ 32
 5)
-
-Änderung anderer Gesetze
 
 § 25 Abs. 2: Umbenennung des Personalamtes gemäss RRB vom 17. 3. 1998 in «Zentraler Personaldienst» sowie gemäss RRB vom 16. 10. 2018
 in «HR Basel-Stadt».
@@ -629,12 +627,23 @@ in «HR Basel-Stadt».
 
 Lohn und Entschädigungen
 
-§ 33
-1
-
 164.100
 
+Bei Mitarbeitenden, welche vor dem 1. Januar 2017 angestellt waren, wird das nächstfolgende
+Dienstjubiläum nach alter Regelung gewährt, sofern diese für sie vorteilhafter ist. *
+4
+Alle Ansprüche aus dieser Bestimmung enden am 31. Dezember 2021. *
+3
+
+§ 32
+
+Änderung anderer Gesetze
+
+§ 33
+
 Aufhebung bisherigen Rechts
+
+1
 
 Durch dieses Gesetz werden folgende Gesetze aufgehoben:
 1.
@@ -1262,6 +1271,76 @@ eingefügt
 
 KB 21.12.2024 2
 
+20.05.2026
+
+01.09.2026
+
+§ 8 Abs. 2bis
+
+eingefügt
+
+KB 23.05.2026
+
+20.05.2026
+
+01.09.2026
+
+§ 15a Abs. 1
+
+geändert
+
+KB 23.05.2026
+
+20.05.2026
+
+01.09.2026
+
+§ 15a Abs. 2
+
+geändert
+
+KB 23.05.2026
+
+20.05.2026
+
+01.09.2026
+
+§ 15a Abs. 3
+
+eingefügt
+
+KB 23.05.2026
+
+20.05.2026
+
+01.09.2026
+
+§ 15a Abs. 4
+
+eingefügt
+
+KB 23.05.2026
+
+20.05.2026
+
+01.09.2026
+
+Anhang 164.100.2
+
+Inhalt geändert
+
+KB 23.05.2026
+
+30.06.2026
+
+01.09.2026
+
+Anhang 164.100.1
+
+Inhalt geändert
+
+KB 04.07.2026
+
 11
 
 164.100
@@ -1339,6 +1418,16 @@ geändert
 
 KB 06.06.2015
 
+§ 8 Abs. 2
+
+20.05.2026
+
+01.09.2026
+
+eingefügt
+
+KB 23.05.2026
+
 §9
 
 17.12.2008
@@ -1408,6 +1497,46 @@ totalrevidiert
 totalrevidiert
 
 -
+
+§ 15a Abs. 1
+
+20.05.2026
+
+01.09.2026
+
+geändert
+
+KB 23.05.2026
+
+§ 15a Abs. 2
+
+20.05.2026
+
+01.09.2026
+
+geändert
+
+KB 23.05.2026
+
+§ 15a Abs. 3
+
+20.05.2026
+
+01.09.2026
+
+eingefügt
+
+KB 23.05.2026
+
+§ 15a Abs. 4
+
+20.05.2026
+
+01.09.2026
+
+eingefügt
+
+KB 23.05.2026
 
 § 16
 
@@ -1699,6 +1828,23 @@ aufgehoben
 
 -
 
+bis
+
+12
+
+164.100
+
+Lohn und Entschädigungen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 27
 
 08.12.2004
@@ -1748,21 +1894,6 @@ KB 12.06.2014
 aufgehoben
 
 -
-
-12
-
-164.100
-
-Lohn und Entschädigungen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 27b
 
@@ -1864,6 +1995,26 @@ Inhalt geändert
 
 KB 21.12.2024
 
+Anhang 164.100.1
+
+30.06.2026
+
+01.09.2026
+
+Inhalt geändert
+
+KB 04.07.2026
+
+Anhang 164.100.2
+
+20.05.2026
+
+01.09.2026
+
+Inhalt geändert
+
+KB 23.05.2026
+
 Anhang 164.100.3
 
 04.06.2014
@@ -1881,11 +2032,10 @@ Anhang 1 164.100
 Lohngesetz
 
 Anhang 1 1)
-Lohntabelle gültig ab 1. Januar 2026
+Lohntabelle gültig ab 1. September 2026
 Jahreslohn, inklusive 13. Monatslohn, Werte gerundet auf Fr. -.25 2)
 
 1)
-2)
 
 Lohnklasse
 
@@ -1903,237 +2053,362 @@ Fr.
 
 1
 
-41’031.25
+46'624.50
 
-46’624.50
+49'422.75
 
 67'141.75
 
 2
 
-42'510.00
-
 48'308.00
+
+51'207.00
 
 69'563.00
 
 3
 
-44'083.00
-
 50'092.25
+
+53'098.50
 
 72'133.75
 
 4
 
-45'776.75
-
 52'019.50
+
+55'139.50
 
 74'909.25
 
 5
 
-47'645.00
-
 54'145.00
+
+57'391.75
 
 77'967.50
 
 6
 
-49'731.50
-
 56'511.00
 
-81'295.50
+59'904.00
+
+81'376.75
 
 7
 
-52'013.00
+59'166.25
 
-59'107.75
+62'715.25
 
 85'198.75
 
 8
 
-54'700.75
-
 62'159.50
+
+65'890.50
 
 89'511.50
 
 9
 
-57'664.75
-
 65'526.50
+
+69'459.00
 
 94'357.25
 
 10
 
-60'986.25
-
 69'303.00
+
+73'463.00
 
 99'797.75
 
 11
 
-64'694.50
-
 73'515.00
+
+77'928.50
 
 105'862.25
 
 12
 
-68'835.00
-
 78'224.25
+
+82'917.25
 
 112'641.75
 
 13
 
-73'430.50
-
 83'443.75
+
+88'452.00
 
 120'159.00
 
 14
 
-78'510.25
-
 89'219.00
+
+94'571.75
 
 128'472.50
 
 15
 
-84'103.50
-
 95'572.75
+
+101'305.75
 
 137'624.50
 
 16
 
-90'236.25
-
 102'540.75
+
+108'693.00
 
 147'657.25
 
 17
 
-96'921.50
-
 110'136.00
+
+116'746.50
 
 158'596.75
 
 18
 
-104'182.00
-
 118'387.75
+
+125'492.25
 
 170'478.75
 
 19
 
-112'037.25
-
 127'315.50
+
+134'953.00
 
 183'332.50
 
 20
 
-120'503.50
-
 136'938.75
+
+145'154.75
 
 197'190.50
 
 21
 
-129'580.75
-
 147'251.00
+
+156'087.75
 
 212'043.00
 
 22
 
-139'295.00
-
 158'288.00
+
+167'784.50
 
 227'935.50
 
 23
 
-149'630.00
-
 170'036.75
+
+180'238.50
 
 244'851.75
 
 24
 
-160'592.25
-
 182'490.75
+
+193'440.00
 
 262'788.50
 
 25
 
-172'191.50
-
 195'672.75
+
+207'411.75
 
 281'768.50
 
 26
 
-184'418.00
-
 209'566.50
+
+222'140.75
 
 301'775.50
 
 27
 
-197'271.75
-
 224'172.00
+
+237'623.75
 
 322'806.25
 
 28
 
-210'736.50
-
 239'473.00
+
+253'841.25
 
 344'841.25
 
-Fassung vom 9. Dezember 2025, in Kraft seit 1. Januar 2026 (KB 20.12.2025)
-Der Mindestlohn gemäss den Vorgaben des Gesetzes über den kantonalen Mindestlohn (Mindestlohngesetz, MiLoG) vom 13. Januar 2021
+Fassung vom 30. Juni 2026, in Kraft seit 1. September 2026 (KB 4.7.2026)
+Mindestlohn gemäss den Vorgaben des Gesetzes über den kantonalen Mindestlohn (Mindestlohngesetz, MiLoG) vom 13. Januar 2021
 (SG 812.200) geht den Lohnansätzen gemäss Anhang 1 vor.
+
+2) Der
 
 Lohngesetz
 
-Anhang 2 164.100
+Anhang 2
+
+Anhang 21)
+Stufenverlauf gültig ab 1. September 2026
+Stufen
+
+Lohn in Prozent im Vergleich zur
+Stufe A
+
+A2
+
+100,0%
+102,0%
+104,0%
+106,0%
+108,0%
+110,0%
+112,0%
+114,0%
+116,0%
+118,0%
+120,0%
+122,0%
+124,0%
+126,0%
+128,0%
+129,0%
+130,0%
+131,0%
+132,0%
+133,0%
+134,0%
+135,0%
+135,0%
+136,5%
+136,5%
+138,0%
+138,0%
+139,5%
+139,5%
+141,0%
+141,0%
+142,5%
+142,5%
+144,0%
+
+B
+C
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+193
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+
+Veränderung des Lohns im
+Vergleich zur vorigen Stufe in
+Prozentpunkten
+2%
+2%
+2%
+2%
+2%
+2%
+2%
+2%
+2%
+2%
+2%
+2%
+2%
+2%
+1%
+1%
+1%
+1%
+1%
+1%
+1%
+0%
+1,5%
+0%
+1,5%
+0%
+1,5%
+0%
+1,5%
+0%
+1,5%
+0%
+1,5%
 
 1
+
+Anhang in der Fassung vom 20. Mai 2026, in Kraft seit 1. September 2026 (KB 23.05.2026)
+Anlaufstufen A, B und C
+3
+Zweijahresstufen 19/20, 21/22, 23/24, 25/26, 27/28 und 29/30
+2
+
+Seite 1/1
 
 Anhang 3 164.100
 
