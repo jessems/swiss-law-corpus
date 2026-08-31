@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "711c"
 title: "Verordnung zum Schutz des Sempachersees und seiner Ufer"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/711c/versions/3530/show_as_json"
+version: "2026-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/711c/versions/4884/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11521"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Schutz des Sempachersees und seiner Ufer
 
-vom 14.02.2003 (Stand 01.01.2020)
+vom 14.02.2003 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -48,7 +48,7 @@ beschliesst:
 
 ###### § 3 Pläne
 
-<sup>1</sup> Die Zonen sind im Schutzplan Nord 1:5000 vom 14. Februar 2003, mit Planänderung 1:2000 im Bereich Seehäusern vom 23. Februar 2010, und im Schutzplan Süd 1:5000 vom 14. Februar 2003 eingezeichnet. Die Schutzpläne sind Bestandteil dieser Verordnung. \*
+<sup>1</sup> Die Zonen sind im Schutzplan Nord 1:5000 vom 14. Februar 2003, mit Planänderung 1:2000 im Bereich Seehäusern vom 23. Februar 2010 und mit Planänderung 1:1000 im Bereich Mariazell vom 25. August 2026, sowie im Schutzplan Süd 1:5000 vom 14. Februar 2003, mit Planänderung 1:1000 in den Bereichen Seevogtei und Seeland vom 25. August 2026, eingezeichnet. Die Schutzpläne sind Bestandteil dieser Verordnung. \*
 
 <sup>2</sup> Die Pläne liegen in den Gemeinden Eich, Neuenkirch, Nottwil, Oberkirch, Schenkon, Sempach und Sursee und in der Dienststelle Landwirtschaft und Wald[^2] zur Einsicht auf. \*
 
@@ -247,6 +247,7 @@ G 2003 13
 |---|---|---|---|---|
 | Erlass | 14.02.2003 | 01.04.2003 | Erstfassung | G 2003 13 |
 | § 3 Abs. 1 | 23.02.2010 | 01.03.2010 | geändert | G 2010 37 |
+| § 3 Abs. 1 | 25.08.2026 | 01.09.2026 | geändert | 2026-052 |
 | § 3 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 5 Abs. 2 | 15.10.2019 | 01.01.2020 | geändert | G 2019-044 |
 | § 21 Abs. 1 | 12.12.2006 | 01.01.2007 | geändert | G 2006 451 |
@@ -260,6 +261,7 @@ G 2003 13
 | 11.12.2007 | 01.01.2008 | § 3 Abs. 2 | geändert | G 2007 445 |
 | 23.02.2010 | 01.03.2010 | § 3 Abs. 1 | geändert | G 2010 37 |
 | 15.10.2019 | 01.01.2020 | § 5 Abs. 2 | geändert | G 2019-044 |
+| 25.08.2026 | 01.09.2026 | § 3 Abs. 1 | geändert | 2026-052 |
 
 [^1]: SRL Nr. 709a
 [^2]: Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 470), wurde in den §§ 3, 4, 14, 15, 17, 18 und 20 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle Landwirtschaft und Wald» ersetzt.
