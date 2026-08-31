@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2026-05-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/152.11/versions/1499/show_as_json"
+version: "2026-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/152.11/versions/1531/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32138"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Gesetz über die Organisation des Regierungsrates und 
 
 (Regierungsratsverordnung, RRV)
 
-vom 07.07.1998 (Stand 01.05.2026)
+vom 07.07.1998 (Stand 01.09.2026)
 
 Der Regierungsrat von Nidwalden,
 
@@ -681,7 +681,8 @@ beschliesst:
   -  Verwaltung der Staatswaldungen und der Waldungen kantonaler Stiftungen
   -  Forstliche Erschliessungen und Verbauungen
   -  Naturgefahren
-  -  Wanderwege
+  -  Wanderwege und Mountainbikewege
+  -  Historische Verkehrswege
   -  Luftseilbahnen und Skilifte
   -  …
   -  Wasserbau Engelberger-Aa
@@ -885,6 +886,8 @@ A 1998, 1335, 1371
 | 25.06.2024 | 01.09.2024 | § A1-2 Abs. 1, b., 13. | aufgehoben | 2024-021 |
 | 25.06.2024 | 01.09.2024 | § A1-7 Abs. 1, b., 5. | geändert | 2024-021 |
 | 21.04.2026 | 01.05.2026 | § A1-2 Abs. 1, a., 7. | eingefügt | 2026-018 |
+| 18.08.2026 | 01.09.2026 | § A1-6 Abs. 1, c., 5. | geändert | 2026-032 |
+| 18.08.2026 | 01.09.2026 | § A1-6 Abs. 1, c., 5a. | eingefügt | 2026-032 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -930,6 +933,8 @@ A 1998, 1335, 1371
 | § A1-6 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
 | § A1-6 Abs. 1, c. | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
 | § A1-6 Abs. 1, c., 4. | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
+| § A1-6 Abs. 1, c., 5. | 18.08.2026 | 01.09.2026 | geändert | 2026-032 |
+| § A1-6 Abs. 1, c., 5a. | 18.08.2026 | 01.09.2026 | eingefügt | 2026-032 |
 | § A1-6 Abs. 1, c., 7. | 16.05.2023 | 01.09.2023 | aufgehoben | 2023-018 |
 | § A1-6 Abs. 1, c., 8. | 16.05.2023 | 01.09.2023 | aufgehoben | 2023-018 |
 | § A1-6 Abs. 1, c., 9. | 16.05.2023 | 01.09.2023 | aufgehoben | 2023-018 |
