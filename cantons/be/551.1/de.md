@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/253756/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 551.1
 
 Polizeigesetz (PolG)
-vom 10.02.2019 (Stand 01.08.2024)
+vom 10.02.2019 (Stand 01.09.2026)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 37 der Kantonsverfassung1),
@@ -901,7 +901,7 @@ gemäss Artikel 9 Absatz 1 Buchstabe d entsenden.
 Die in der kantonalen Alarm- und Einsatzzentrale tätigen Mitarbeiterinnen und
 Mitarbeiter der Kantonspolizei und der Organisationen gemäss Absatz 1 können Personendaten, einschliesslich besonders schützenswerter Personendaten, im Einzelfall untereinander und an Dritte bekannt geben, soweit dies zur
 Aufgabenerfüllung durch sie oder durch die Empfängerin oder den Empfänger
-erforderlich ist.
+erforderlich ist. *
 3
 
 Sie unterstehen dem Amtsgeheimnis.
@@ -1707,8 +1707,8 @@ die Anzahl der automatisierten Erfassungen,
 die Übereinstimmungen bei automatisierten Abgleichen,
 die Auswertung, Bekanntgabe und Vernichtung von Daten.
 2
-Die kantonale Datenschutzaufsichtsstelle kontrolliert regelmässig, ob die Bestimmungen dieses Unterabschnitts eingehalten werden, und veröffentlicht ihre
-Feststellungen.
+Die kantonale Datenschutzbehörde kontrolliert regelmässig, ob die Bestimmungen dieses Unterabschnitts eingehalten werden, und veröffentlicht ihre
+Feststellungen. *
 
 7.2.13 Verdeckte Registrierung und gezielte Kontrolle
 Art. 110
@@ -2212,13 +2212,13 @@ BSG 620.0
 9 Datenschutz und Datenbearbeitung
 Art. 141 Datenbearbeitung
 1
-Die Datenbearbeitung richtet sich nach den Bestimmungen des KDSG, soweit
+Die Datenbearbeitung richtet sich nach der Datenschutzgesetzgebung, soweit
 dieses Gesetz nicht etwas anderes bestimmt. Das Bundesrecht und
 spezialgesetzliche Bestimmungen bleiben vorbehalten. *
 2
 
 Die Behörden gemäss Artikel 2 Absatz 1 sind befugt, Personendaten, einschliesslich besonders schützenswerter Personendaten, zu bearbeiten, soweit
-dies zur Erfüllung der ihnen nach diesem Gesetz übertragenen Aufgaben erforderlich ist.
+dies zur Erfüllung der ihnen nach diesem Gesetz übertragenen Aufgaben erforderlich ist. *
 3
 
 Die Kantonspolizei kann Profiling betreiben, wenn Anhaltspunkte dafür bestehen, dass eine Person ein Verbrechen oder Vergehen begangen hat, begeht
@@ -2248,7 +2248,7 @@ Art. 144 Übermittlung von Personendaten
 1
 Die Kantonspolizei kann im Einzelfall Personendaten, einschliesslich besonders schützenswerter Personendaten, Behörden des Bundes, anderer Kantone
 und anderen Behörden des Kantons und der Gemeinden bekannt geben, soweit dies zur Erfüllung von Aufgaben im Sinne dieses Gesetzes durch sie oder
-durch die empfangende Behörde erforderlich ist.
+durch die empfangende Behörde erforderlich ist. *
 
 551.1
 
@@ -2261,18 +2261,18 @@ Vorbehalten bleiben im internationalen Verkehr die besonderen Rechtshilfebestimm
 3
 
 Der direkte Informationsaustausch auf Ersuchen oder ohne Ersuchen mit Polizei- und Strafverfolgungsbehörden anderer Staaten, die mit der Schweiz über
-eines der Schengen-Assoziierungsabkommen verbunden sind (SchengenStaaten), richtet sich nach dem Bundesgesetz vom 12. Juni 2009 über den Informationsaustausch zwischen den Strafverfolgungsbehörden des Bundes und
-denjenigen der anderen Schengen-Staaten (Schengen-InformationsaustauschGesetz, SIaG)14) und Artikel 355c StGB.
+eines der Schengen-Assoziierungsabkommen verbunden sind (SchengenStaaten), richtet sich nach dem Bundesgesetz vom 21. März 2025 über den Informationsaustausch zwischen den Strafverfolgungsbehörden der Schweiz und
+denjenigen der anderen Schengen-Staaten (Schengen-Informationsaustauschgesetz, SIAG)14) und Artikel 355c StGB. *
 Art. 145 2. Durch andere kantonale und durch kommunale Behörden
 1
 Behörden gemäss Artikel 2 Absatz 1 Buchstabe b können im Einzelfall Personendaten, einschliesslich besonders schützenswerter Personendaten, bekannt
 geben, soweit dies zur Erfüllung von Aufgaben im Sinne dieses Gesetzes
-durch sie oder durch die empfangende Behörde erforderlich ist.
+durch sie oder durch die empfangende Behörde erforderlich ist. *
 Art. 146 3. Allgemeine Melderechte und -pflichten
 1
 Im Hinblick auf die Erfüllung von Aufgaben im Sinne dieses Gesetzes sind die
 Behörden des Kantons und der Gemeinden vorbehältlich besonderer Geheimhaltungspflichten ermächtigt, Personendaten, einschliesslich besonders schützenswerter Personendaten, der Kantonspolizei und den Polizeiorganen der
-Gemeinden zu melden.
+Gemeinden zu melden. *
 2
 
 Besteht oder droht eine ernsthafte Gefahr für hochwertige Rechtsgüter wie
@@ -2338,7 +2338,7 @@ Art. 148 5. An Private
 1
 Die Kantonspolizei kann Privaten Personendaten, einschliesslich besonders
 schützenswerter Personendaten, im Einzelfall und soweit notwendig bekannt
-geben, sofern
+geben, sofern *
 a
 
 die betroffene Person oder deren gesetzlich ermächtigte Vertretung der
@@ -2368,8 +2368,9 @@ oder Einsichtnahme auf die von der Kantonspolizei bearbeiteten Daten berechtigt 
 sich sinngemäss nach Artikel 160 ff.
 Art. 150 Überwachung
 1
-Die oder der Datenschutzverantwortliche der Kantonspolizei überwacht die
-Organisation, das Verfahren und die technischen Einrichtungen der Datenbearbeitung und prüft die Rechtmässigkeit und Zweckmässigkeit.
+Die Datenschutzberaterin oder der Datenschutzberater der Kantonspolizei
+überwacht die Organisation, das Verfahren und die technischen Einrichtungen
+der Datenbearbeitung und prüft die Rechtmässigkeit und Zweckmässigkeit. *
 2
 
 Sie oder er ist in Bezug auf diese Aufgabe weisungsungebunden.
@@ -2528,9 +2529,7 @@ Art. 160 Voraussetzungen
 1
 Die Kantonspolizei kann zur Überprüfung des guten Leumunds und der Vertrauenswürdigkeit ihre Mitarbeiterinnen und Mitarbeiter sowie Personen, mit
 denen sie beabsichtigt, ein Arbeitsverhältnis einzugehen, jederzeit einer Personensicherheitsprüfung unterziehen, wenn sie bei ihrer Tätigkeit
-a
-
-Zugang zu besonders schützenswerten Personendaten haben, deren Offenbarung die Persönlichkeitsrechte der Betroffenen schwerwiegend beeinträchtigen könnte, oder
+a * Zugang zu besonders schützenswerten Personendaten haben, deren Offenbarung die Persönlichkeitsrechte der Betroffenen schwerwiegend beeinträchtigen könnte, oder
 b
 weitreichenden Einblick in wichtige sicherheitspolitische Geschäfte haben
 und darauf Einfluss nehmen können.
@@ -3702,8 +3701,75 @@ BAG-Fundstelle
 24-036
 
 67
+Beschluss
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
 
 551.1
+Inkrafttreten
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+
+Element
+Art. 66 Abs. 2
+Art. 109f Abs. 2
+Art. 141 Abs. 1
+Art. 141 Abs. 2
+Art. 144 Abs. 1
+Art. 144 Abs. 3
+Art. 145 Abs. 1
+Art. 146 Abs. 1
+Art. 148 Abs. 1
+Art. 150 Abs. 1
+Art. 160 Abs. 1, a
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+26-046
+26-046
+26-046
+26-046
+26-046
+26-046
+26-046
+26-046
+26-046
+26-046
+26-046
+
+551.1
+
+68
 
 Änderungstabelle - nach Artikel
 Element
@@ -3732,6 +3798,7 @@ Art. 53 Abs. 3
 Art. 59 Abs. 2
 Art. 60 Abs. 2
 Art. 60 Abs. 3
+Art. 66 Abs. 2
 Art. 74 Abs. 2, a
 Art. 74 Abs. 2, b
 Art. 74 Abs. 2, c
@@ -3748,7 +3815,6 @@ Art. 81 Abs. 1, f
 Art. 83 Abs. 1, f
 Art. 83 Abs. 1, g
 Art. 83 Abs. 1, h
-Art. 83 Abs. 3
 
 Beschluss
 10.02.2019
@@ -3776,7 +3842,7 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
-28.11.2023
+03.12.2025
 28.11.2023
 28.11.2023
 28.11.2023
@@ -3820,7 +3886,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
-01.08.2024
+01.09.2026
 01.08.2024
 01.08.2024
 01.08.2024
@@ -3866,6 +3932,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -3880,7 +3947,6 @@ eingefügt
 geändert
 geändert
 aufgehoben
-geändert
 
 BAG-Fundstelle
 19-077
@@ -3908,7 +3974,7 @@ BAG-Fundstelle
 21-020
 21-020
 21-020
-24-036
+26-046
 24-036
 24-036
 24-036
@@ -3926,8 +3992,9 @@ BAG-Fundstelle
 24-036
 24-036
 
-551.1
+69
 Element
+Art. 83 Abs. 3
 Art. 83 Abs. 3, a
 Art. 83 Abs. 3, b
 Art. 84 Abs. 1
@@ -3957,6 +4024,7 @@ Art. 109c
 Art. 109d
 Art. 109e
 Art. 109f
+Art. 109f Abs. 2
 Titel 7.2.16
 Art. 118
 Art. 118 Abs. 1
@@ -3971,10 +4039,8 @@ Art. 122a
 Art. 124
 Art. 124 Abs. 1
 Art. 124 Abs. 1, a
-Art. 124 Abs. 1, b
-Art. 124 Abs. 2
 
-68
+551.1
 Beschluss
 28.11.2023
 28.11.2023
@@ -4006,7 +4072,7 @@ Beschluss
 28.11.2023
 28.11.2023
 28.11.2023
-28.11.2023
+03.12.2025
 28.11.2023
 28.11.2023
 28.11.2023
@@ -4053,7 +4119,7 @@ Inkrafttreten
 01.08.2024
 01.08.2024
 01.08.2024
-01.08.2024
+01.09.2026
 01.08.2024
 01.08.2024
 01.08.2024
@@ -4070,6 +4136,7 @@ Inkrafttreten
 01.08.2024
 
 Änderung
+geändert
 eingefügt
 eingefügt
 geändert
@@ -4100,6 +4167,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 Titel geändert
 geändert
 aufgehoben
@@ -4113,8 +4181,6 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
-eingefügt
-geändert
 
 BAG-Fundstelle
 24-036
@@ -4147,7 +4213,7 @@ BAG-Fundstelle
 24-036
 24-036
 24-036
-24-036
+26-046
 24-036
 24-036
 24-036
@@ -4163,8 +4229,10 @@ BAG-Fundstelle
 24-036
 24-036
 
-69
+551.1
 Element
+Art. 124 Abs. 1, b
+Art. 124 Abs. 2
 Art. 124a
 Art. 125 Abs. 1
 Art. 125 Abs. 2
@@ -4177,6 +4245,12 @@ Art. 137 Abs. 3
 Art. 137a
 Art. 138 Abs. 1
 Art. 141 Abs. 1
+Art. 141 Abs. 1
+Art. 141 Abs. 2
+Art. 144 Abs. 1
+Art. 144 Abs. 3
+Art. 145 Abs. 1
+Art. 146 Abs. 1
 Art. 146a
 Art. 147 Abs. 1
 Art. 147 Abs. 2
@@ -4190,6 +4264,8 @@ Art. 147 Abs. 3, c
 Art. 147 Abs. 3, d
 Art. 147 Abs. 3, e
 Art. 147 Abs. 3, f
+Art. 148 Abs. 1
+Art. 150 Abs. 1
 Art. 152 Abs. 3
 Art. 154 Abs. 1, c
 Art. 154 Abs. 1, d
@@ -4199,6 +4275,199 @@ Art. 159 Abs. 1
 Art. 159 Abs. 2
 Art. 159 Abs. 3
 Art. 159 Abs. 4
+Art. 160 Abs. 1, a
+
+70
+Beschluss
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+24.02.2021
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+15.06.2022
+28.11.2023
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+03.12.2025
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+03.12.2025
+03.12.2025
+24.02.2021
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+28.11.2023
+03.12.2025
+
+Inkrafttreten
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.04.2021
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.01.2023
+01.08.2024
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.09.2026
+01.09.2026
+01.04.2021
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.09.2026
+
+Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+24-036
+24-036
+24-036
+24-036
+21-020
+24-036
+24-036
+24-036
+24-036
+24-036
+24-036
+24-036
+22-098
+24-036
+26-046
+26-046
+26-046
+26-046
+26-046
+26-046
+24-036
+24-036
+24-036
+24-036
+24-036
+24-036
+24-036
+24-036
+24-036
+24-036
+24-036
+24-036
+24-036
+26-046
+26-046
+21-020
+24-036
+24-036
+24-036
+24-036
+24-036
+24-036
+24-036
+24-036
+26-046
+
+71
+Element
 Art. 163 Abs. 1
 Art. 163 Abs. 2
 Art. 163 Abs. 2
@@ -4213,40 +4482,6 @@ Art. 184a
 
 551.1
 Beschluss
-28.11.2023
-28.11.2023
-24.02.2021
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-15.06.2022
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-24.02.2021
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
-28.11.2023
 24.02.2021
 24.02.2021
 28.11.2023
@@ -4260,40 +4495,6 @@ Beschluss
 28.11.2023
 
 Inkrafttreten
-01.08.2024
-01.08.2024
-01.04.2021
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.01.2023
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.04.2021
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
 01.04.2021
 01.04.2021
 01.08.2024
@@ -4307,40 +4508,6 @@ Inkrafttreten
 01.08.2024
 
 Änderung
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -4354,40 +4521,6 @@ geändert
 eingefügt
 
 BAG-Fundstelle
-24-036
-24-036
-21-020
-24-036
-24-036
-24-036
-24-036
-24-036
-24-036
-24-036
-22-098
-24-036
-24-036
-24-036
-24-036
-24-036
-24-036
-24-036
-24-036
-24-036
-24-036
-24-036
-24-036
-24-036
-24-036
-21-020
-24-036
-24-036
-24-036
-24-036
-24-036
-24-036
-24-036
-24-036
 21-020
 21-020
 24-036
@@ -4399,7 +4532,3 @@ BAG-Fundstelle
 24-036
 24-036
 24-036
-
-551.1
-
-70
