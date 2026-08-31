@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "861.112"
 title: "Verordnung über die Datenbearbeitung im Asyl-, Flüchtlings- und Ausländerbereich"
 lang: "fr"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/253860/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32692"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur le traitement des données dans le domaine de l'asile, des réfugiés et
 des étrangers (ODARE)
-du 20.05.2020 (état au 01.02.2025)
+du 20.05.2020 (état au 01.09.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 52 de la loi du 3 décembre 2019 sur l'aide sociale dans le domaine
@@ -73,8 +73,8 @@ L'Office de l'intégration et de l'action sociale (OIAS) exploite le système AR
 conjointement avec l'Office de la population (OPOP).
 2
 
-L'OIAS est l'autorité responsable conformément à l'article 8, alinéa 2 de la loi
-du 19 février 1986 sur la protection des données (LCPD)3).
+L'OIAS est l'autorité responsable conformément à l'article 11, alinéa 2 de la loi
+cantonale du 3 décembre 2025 sur la protection des données (LCPD)3). *
 
 2.2 Structure et contenu
 Art. 5 Structure
@@ -120,10 +120,9 @@ Art. 7 Accès aux données en fonction du lieu
 Le système ARE permet de disposer de données personnelles par commune
 municipale, par combinaison de plusieurs communes municipales ou pour tout
 le territoire cantonal.
-Art. 8 Données personnelles particulièrement dignes de protection et fonctionnalités
+Art. 8 Données sensibles et fonctionnalités *
 1
-Les données personnelles ou caractéristiques suivantes particulièrement
-dignes de protection sont saisies dans le système ARE:
+Les données ou caractéristiques sensibles suivantes sont saisies dans le système ARE: *
 a
 b
 c
@@ -150,25 +149,23 @@ saisie des personnes dans le même ménage ou la même unité d'assistance.
 Le traitement de données personnelles particulièrement dignes de protection
 et l'utilisation des fonctionnalités sont admissibles dans la mesure où l'accomplissement des tâches légales l'exige impérativement.
 
-861.112
-
-4
-
 3 Sécurité de l'information et protection des données
 3.1 Généralités
 Art. 9
 1
-L'OIAS prend les mesures techniques et organisationnelles visées aux articles 4 à 6 de l'ordonnance du 22 octobre 2008 sur la protection des données
-(OPD)5) en vue de la protection du système ARE dans son ensemble. Il établit
-les documents conformément à l'ordonnance de Direction de la Direction des
-finances (art. 9 OPD) et les soumet pour contrôle préalable au Bureau cantonal
-pour la surveillance de la protection des données (art. 17a LCPD).
+L'OIAS assure la sécurité de l'information et la protection des données pour
+l'ensemble du système ARE. *
 2
 
 L'OIAS et l'OPOP sont au surplus responsables, chacun dans son domaine
 de compétences, de la sécurité de l'information et de la protection des données
 (SIPD) du système ARE, en application de la législation sur la protection des
 données et de la législation spéciale.
+
+861.112
+
+4
+
 3
 
 Ils édictent les directives ou prononcent les décisions visant à mettre en
@@ -186,20 +183,11 @@ Les autorisations des services d'exécution sont réglées à l'annexe 1.
 
 Chaque service prévoit dans une directive que les personnes relevant de son
 domaine de compétences ne bénéficient, selon leur fonction, que des autorisations nécessaires à l'exécution de leurs tâches.
-
-5)
-
-RSB 152.040.1
-
-5
-
-861.112
-
 Art. 11 Saisie de données par l'assureur-maladie
 1
 Pour permettre au service d'exécution compétent de déterminer l'aide matérielle pour les frais médicaux de base selon l'article 25 de l'ordonnance du
 20 mai 2020 sur l'aide sociale dans le domaine de l'asile et des réfugiés
-(OAAR)6), l'assureur-maladie compétent en vertu de l'article 82a de la loi fédérale du 26 juin 1998 sur l'asile (LAsi)7) est autorisé à saisir les données personnelles suivantes dans le système ARE:
+(OAAR)5), l'assureur-maladie compétent en vertu de l'article 82a de la loi fédérale du 26 juin 1998 sur l'asile (LAsi)6) est autorisé à saisir les données personnelles suivantes dans le système ARE:
 a
 b
 c
@@ -218,10 +206,20 @@ a
 b
 c
 
+5)
+6)
+
 cinq ans après le décès de la personne concernée,
 dix ans après la naturalisation de la personne concernée,
 quinze ans après la fin du séjour en Suisse de la personne concernée ou
 après son départ du canton de Berne.
+
+RSB 861.111
+RS 142.31
+
+5
+
+861.112
 
 Art. 13 Archivage
 1
@@ -236,32 +234,32 @@ Art. 15
 1
 La présente ordonnance entre en vigueur le 1er juillet 2020.
 
-6)
-7)
-
-RSB 861.111
-RS 142.31
-
-861.112
 Berne, le 20 mai 2020
 
-6
 Au nom du Conseil-exécutif,
 le président: Ammann
 le chancelier: Auer
 
-7
-
 861.112
+
+6
 
 Tableau des modifications par date de décision
 Décision
 20.05.2020
 18.12.2024
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
 
 Entrée en vigueur
 01.07.2020
 01.02.2025
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 
 Elément
 
@@ -271,16 +269,28 @@ Référence ROB
 
 Texte législatif
 Art. 13 al. 1
+Art. 4 al. 2
+Art. 8
+Art. 8 al. 1
+Art. 9 al. 1
 
 première version
+modifié
+modifié
+titre modifié
+modifié
 modifié
 
 20-056
 25-002
+26-047
+26-047
+26-047
+26-047
+
+7
 
 861.112
-
-8
 
 Tableau des modifications par disposition
 Elément
@@ -288,13 +298,25 @@ Elément
 Décision
 
 Texte législatif
+Art. 4 al. 2
+Art. 8
+Art. 8 al. 1
+Art. 9 al. 1
 Art. 13 al. 1
 
 20.05.2020
+24.06.2026
+24.06.2026
+24.06.2026
+24.06.2026
 18.12.2024
 
 Entrée en vigueur
 01.07.2020
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 01.02.2025
 
 Modification
@@ -303,8 +325,16 @@ Référence ROB
 
 première version
 modifié
+titre modifié
+modifié
+modifié
+modifié
 
 20-056
+26-047
+26-047
+26-047
+26-047
 25-002
 
 1
