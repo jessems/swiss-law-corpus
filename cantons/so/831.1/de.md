@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.1"
 title: "Sozialgesetz"
 lang: "de"
-version: "2026-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.1/versions/5593/show_as_json"
+version: "2026-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.1/versions/5665/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16393"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialgesetz
 
 (SG)
 
-Vom 31.01.2007 (Stand 01.01.2026)
+Vom 31.01.2007 (Stand 01.09.2026)
 
 Der Kantonsrat von Solothurn
 
@@ -338,7 +338,7 @@ beschliesst:
 
 ###### § 22<sup>bis</sup>\* Aus- und Weiterbildung
 
-<sup>1</sup> Wohnheime und Tagesstätten gemäss § 141, ambulante und teilstationäre Dienste gemäss § 142 und Pflegeheime gemäss § 144, die ihren Sitz im Kanton Solothurn haben und Leistungen zulasten der obligatorischen Krankenpflegeversicherung erbringen, sind verpflichtet, sich angemessen an der Aus- und Weiterbildung der nicht-universitären Gesundheitsberufe zu beteiligen. Der Regierungsrat kann beschliessen, dass der Vollzug der Aus- und Weiterbildungsverpflichtung für die Jahre 2024 und 2025 ganz oder teilweise ausgesetzt wird oder in bestimmten Bereichen von den rechtlichen Vorgaben betreffend die Aus- und Weiterbildungsverpflichtung abgewichen werden darf.\*
+<sup>1</sup> Wohnheime und Tagesstätten gemäss § 141, ambulante und teilstationäre Dienste gemäss § 142 und Pflegeheime gemäss § 144, die ihren Sitz im Kanton Solothurn haben und Leistungen zulasten der obligatorischen Krankenpflegeversicherung erbringen, sind verpflichtet, sich angemessen an der Aus- und Weiterbildung der nicht-universitären Gesundheitsberufe zu beteiligen. Der Regierungsrat kann beschliessen, dass der Vollzug der Aus- und Weiterbildungsverpflichtung für die Jahre 2024, 2025, 2026 und 2027 ganz oder teilweise ausgesetzt wird oder in bestimmten Bereichen von den rechtlichen Vorgaben betreffend die Aus- und Weiterbildungsverpflichtung abgewichen werden darf.\*
 
 <sup>2</sup> Der Umfang der Aus- und Weiterbildungsverpflichtung wird insbesondere unter Berücksichtigung der Grösse und des Angebots des Betriebes sowie im Verhältnis zum Bedarf festgelegt.\*
 
@@ -356,6 +356,19 @@ beschliesst:
 ###### § 22<sup>ter</sup>\* Vollzug der Aus- und Weiterbildung
 
 <sup>1</sup> Der Regierungsrat kann den Vollzug und die damit verbundene Verfügungskompetenz zur Festlegung und Überprüfung der Aus- und Weiterbildungsverpflichtung sowie zur Festlegung von Ausgleichszahlungen an Fachorganisationen oder Branchenverbände delegieren. Er schliesst mit diesen eine Leistungsvereinbarung ab, welche die Pflichten und die Berichterstattung regelt.\*
+
+###### § 22<sup>ter</sup><sup>bis</sup>\* Mitwirkungspflichten und Datenaustausch
+
+<sup>1</sup> Die Betriebe sind verpflichtet:
+
+- a) dem Departement und den mit Vollzugsaufgaben nach diesem Gesetz betrauten Fachorganisationen und Branchenverbänden die für die Festlegung der Aus- und Weiterbildungsleistung und der Ausgleichszahlung sowie die weiteren für den Vollzug der Aus- und Weiterbildungsverpflichtung erforderlichen Daten unentgeltlich und elektronisch zur Verfügung zu stellen und
+- b) für den Datenaustausch mit den Vollzugsbehörden gemäss Buchstabe a ausschliesslich die vom Kanton betriebene Webapplikation, mit welcher die Aus- und Weiterbildungsverpflichtung abgewickelt wird, zu verwenden, wobei das Departement in besonderen Fällen Ausnahmen vorsehen kann.
+
+<sup>2</sup> Bei Nichterfüllung oder nicht ordnungsgemässer Erfüllung der Pflichten gemäss Absatz 1 trotz Mahnung kann das Departement eine Festlegung gemäss pflichtgemässem Ermessen vornehmen. In diesem Rahmen können Erfahrungswerte und die Entwicklungen in den Vorjahren berücksichtigt werden.
+
+<sup>3</sup> Das Departement kann von den Berufsbildungszentren pro Betrieb die Anzahl Lernender der Sekundarstufe II und die Anzahl Studierender der Tertiärstufe elektronisch erheben.
+
+<sup>4</sup> Der Datenaustausch gemäss den Absätzen 1 und 3 kann im Rahmen eines elektronischen Abrufverfahrens erfolgen.
 
 ###### § 22<sup>quater</sup>\* Pflegefachpersonen der Tertiärstufe
 
@@ -2039,6 +2052,10 @@ beschliesst:
 
 <sup>4</sup> Überschüsse im Ausgleichsfonds können für die Finanzierung von Massnahmen und Projekten zugunsten der nicht-universitären Gesundheitsberufe im Kanton Solothurn eingesetzt werden.\*
 
+###### § 168<sup>ter</sup>\* Busse bei Aus- und Weiterbildungsverpflichtung
+
+<sup>1</sup> Das Departement kann bei Nichterfüllung oder nicht ordnungsgemässer Erfüllung der Pflichten gemäss § 22<sup>ter</sup><sup>bis</sup> Absatz 1 trotz Mahnung eine Ordnungsbusse bis zu 1'000 Franken erheben.
+
 ###### § 169 Zuweisung zu einer Sozialregion
 
 <sup>1</sup> Erbringen Einwohnergemeinden fünf Jahre nach Inkrafttreten dieses Gesetzes die zugewiesenen Aufgaben der Sozialhilfe, der interinstitutionellen Zusammenarbeit oder des Kindes- und Erwachsenenschutzes noch nicht in einer Sozialregion, legt der Regierungsrat die Sozialregion fest oder weist Einwohnergemeinden einer bestehenden Sozialregion zu.\*
@@ -2493,6 +2510,9 @@ GS 102, 14
 | 03.09.2025 | 01.01.2026 | § 104 Abs. 1<sup>bis</sup> | eingefügt | GS 2025, 34 |
 | 03.09.2025 | 01.01.2026 | § 104 Abs. 2 | geändert | GS 2025, 34 |
 | 03.09.2025 | 01.01.2026 | § 118 | aufgehoben | GS 2025, 31 |
+| 05.05.2026 | 01.09.2026 | § 22<sup>bis</sup> Abs. 1 | geändert | GS 2026, 16 |
+| 05.05.2026 | 01.09.2026 | § 22<sup>ter</sup><sup>bis</sup> | eingefügt | GS 2026, 16 |
+| 05.05.2026 | 01.09.2026 | § 168<sup>ter</sup> | eingefügt | GS 2026, 16 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -2544,10 +2564,12 @@ GS 102, 14
 | § 22 Abs. 3 | 19.12.2018 | 01.09.2019 | geändert | GS 2018, 34 |
 | § 22<sup>bis</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 35 |
 | § 22<sup>bis</sup> Abs. 1 | 15.05.2024 | 01.07.2024 | geändert | GS 2024, 13 |
+| § 22<sup>bis</sup> Abs. 1 | 05.05.2026 | 01.09.2026 | geändert | GS 2026, 16 |
 | § 22<sup>bis</sup> Abs. 2 | 15.05.2024 | 01.07.2024 | geändert | GS 2024, 13 |
 | § 22<sup>bis</sup> Abs. 2<sup>bis</sup> | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
 | § 22<sup>ter</sup> | 05.07.2017 | 01.01.2018 | eingefügt | GS 2017, 35 |
 | § 22<sup>ter</sup> Abs. 1 | 15.05.2024 | 01.07.2024 | geändert | GS 2024, 13 |
+| § 22<sup>ter</sup><sup>bis</sup> | 05.05.2026 | 01.09.2026 | eingefügt | GS 2026, 16 |
 | § 22<sup>quater</sup> | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
 | § 23 Abs. 5 | 08.05.2018 | 01.01.2019 | eingefügt | GS 2018, 11 |
 | § 25 Abs. 2, b) | 30.10.2012 | 01.01.2013 | geändert | GS 2012, 75 |
@@ -2826,6 +2848,7 @@ GS 102, 14
 | § 168<sup>bis</sup> Abs. 2 | 15.05.2024 | 01.07.2024 | aufgehoben | GS 2024, 13 |
 | § 168<sup>bis</sup> Abs. 3 | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
 | § 168<sup>bis</sup> Abs. 4 | 15.05.2024 | 01.07.2024 | eingefügt | GS 2024, 13 |
+| § 168<sup>ter</sup> | 05.05.2026 | 01.09.2026 | eingefügt | GS 2026, 16 |
 | § 169 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 172 Abs. 1 | 04.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 32 |
 | § 172 Abs. 1, b), 5. | 17.05.2009 | 01.01.2009 | eingefügt | - |
