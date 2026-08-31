@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/253719/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262040/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 concernant le système d'information sur les données relatives aux
 immeubles (Ordonnance GRUDIS)
-du 18.12.2002 (état au 01.01.2023)
+du 18.12.2002 (état au 01.09.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 27 à 30 de l’ordonnance du Conseil fédéral du 23 septembre
@@ -136,7 +136,8 @@ Recherche et développement
 Sur requête motivée, les universités, les hautes écoles spécialisées et les institutions de formation comparables peuvent se voir accorder un droit d’accès à
 GRUDIS à des fins de recherche scientifique. La requête doit contenir les principales indications relatives au projet de recherche, son étendue géographique
 et son calendrier. Elle doit indiquer en outre, motifs à l’appui, quelles sont les
-données au sens de l’annexe 1 de la présente ordonnance auxquelles un accès est nécessaire. L’article 15 de la loi cantonale du 19 février 1986 sur la protection des données (LCPD)8) est réservé.
+données au sens de l’annexe 1 de la présente ordonnance auxquelles un accès est nécessaire. L’article 17 de la loi cantonale du 3 décembre 2025 sur la
+protection des données (LCPD)8) est réservé. *
 2
 
 Un droit d’accès à GRUDIS peut être accordé sur requête à des autorités
@@ -1074,11 +1075,13 @@ Contenu modifié
 Décision
 23.10.2019
 16.11.2022
+24.06.2026
 
 12
 Entrée en vigueur
 01.01.2020
 01.01.2023
+01.09.2026
 
 Elément
 
@@ -1088,12 +1091,15 @@ Référence ROB
 
 Annexe 2
 Art. 12 al. 1, w
+Art. 11b al. 1
 
 Contenu modifié
+modifié
 modifié
 
 19-069
 22-099
+26-047
 
 13
 
@@ -1129,6 +1135,7 @@ Art. 11a al. 1
 Art. 11a al. 2
 Art. 11a al. 2
 Art. 11b
+Art. 11b al. 1
 Art. 12 al. 1, a
 Art. 12 al. 1, b
 Art. 12 al. 1, c
@@ -1144,7 +1151,6 @@ Art. 12 al. 1, l
 Art. 12 al. 1, m
 Art. 12 al. 1, n
 Art. 12 al. 1, n
-Art. 12 al. 1, o
 
 18.12.2002
 25.01.2012
@@ -1171,6 +1177,7 @@ Art. 12 al. 1, o
 25.01.2012
 04.09.2013
 14.10.2009
+24.06.2026
 20.06.2007
 20.06.2007
 27.10.2004
@@ -1186,7 +1193,6 @@ Art. 12 al. 1, o
 20.06.2007
 27.10.2004
 20.06.2007
-27.10.2004
 
 Entrée en vigueur
 01.03.2003
@@ -1214,6 +1220,7 @@ Entrée en vigueur
 01.04.2012
 01.01.2014
 01.01.2010
+01.09.2026
 01.09.2007
 01.09.2007
 01.01.2005
@@ -1229,7 +1236,6 @@ Entrée en vigueur
 01.09.2007
 01.01.2005
 01.09.2007
-01.01.2005
 
 Modification
 
@@ -1273,9 +1279,9 @@ modifié
 modifié
 modifié
 modifié
-introduit
 modifié
 introduit
+modifié
 
 03-15
 12-22 | 12-25
@@ -1302,6 +1308,7 @@ introduit
 12-22 | 12-25
 13-72
 09-118 | 10-14
+26-047
 07-75 | 07-94
 07-75 | 07-94
 04-93 | 05-51
@@ -1317,7 +1324,6 @@ introduit
 07-75 | 07-94
 04-93 | 05-51
 07-75 | 07-94
-04-93 | 05-51
 
 215.321.5
 
@@ -1327,6 +1333,7 @@ Elément
 
 Décision
 
+Art. 12 al. 1, o
 Art. 12 al. 1, o
 Art. 12 al. 1, p
 Art. 12 al. 1, p
@@ -1370,8 +1377,8 @@ Art. 14 al. 2
 Art. 14 al. 2
 Art. 14 al. 2
 Art. 14 al. 3
-Art. 14 al. 3
 
+27.10.2004
 20.06.2007
 27.10.2004
 20.06.2007
@@ -1415,9 +1422,9 @@ Art. 14 al. 3
 14.10.2009
 17.10.2012
 27.10.2004
-17.10.2012
 
 Entrée en vigueur
+01.01.2005
 01.09.2007
 01.01.2005
 01.09.2007
@@ -1461,12 +1468,12 @@ Entrée en vigueur
 01.01.2010
 01.01.2013
 01.01.2005
-01.01.2013
 
 Modification
 
 Référence ROB
 
+introduit
 modifié
 introduit
 modifié
@@ -1510,8 +1517,8 @@ modifié
 modifié
 modifié
 modifié
-modifié
 
+04-93 | 05-51
 07-75 | 07-94
 04-93 | 05-51
 07-75 | 07-94
@@ -1555,7 +1562,6 @@ modifié
 09-118 | 10-14
 12-86 | 13-4
 04-93 | 05-51
-12-86 | 13-4
 
 15
 
@@ -1565,6 +1571,7 @@ Elément
 
 Décision
 
+Art. 14 al. 3
 Art. 14 al. 4
 Art. 14 al. 4
 Art. 14 al. 4
@@ -1608,8 +1615,8 @@ Annexe 2
 Annexe 2
 Annexe 2
 Annexe 2
-Annexe 2
 
+17.10.2012
 27.10.2004
 20.06.2007
 21.10.2015
@@ -1653,9 +1660,9 @@ Annexe 2
 04.09.2013
 23.10.2013
 21.10.2015
-24.05.2017
 
 Entrée en vigueur
+01.01.2013
 01.01.2005
 01.09.2007
 01.01.2016
@@ -1699,7 +1706,6 @@ Entrée en vigueur
 01.01.2014
 01.01.2014
 01.01.2016
-01.07.2017
 
 Modification
 
@@ -1716,6 +1722,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -1735,7 +1742,6 @@ introduit
 modifié
 introduit
 introduit
-Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -1750,6 +1756,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+12-86 | 13-4
 04-93 | 05-51
 07-75 | 07-94
 15-82
@@ -1793,7 +1800,6 @@ Contenu modifié
 13-72
 13-85 | 14-13
 15-82
-17-026
 
 215.321.5
 
@@ -1805,11 +1811,14 @@ Décision
 
 Annexe 2
 Annexe 2
+Annexe 2
 
+24.05.2017
 23.10.2019
 23.10.2019
 
 Entrée en vigueur
+01.07.2017
 01.01.2020
 01.01.2020
 
@@ -1819,7 +1828,9 @@ Référence ROB
 
 Contenu modifié
 Contenu modifié
+Contenu modifié
 
+17-026
 19-062
 19-069
 
