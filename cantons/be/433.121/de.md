@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/253706/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 433.121
 
 Mittelschulverordnung (MiSV)
-vom 07.11.2007 (Stand 01.08.2024)
+vom 07.11.2007 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 69 des Mittelschulgesetzes vom 27. März 2007 (MiSG1)),
@@ -1474,13 +1474,10 @@ Das Mittelschul- und Berufsbildungsamt bestimmt Art und Umfang der an den
 Mittelschulen erfassten Personendaten. *
 Art. 86 Bearbeiten von Personendaten
 1
-Die Schulleitung ist für das Einhalten der Bestimmungen des Datenschutzgesetzes vom 19. Februar 1986 (KDSG8)) bei der Bearbeitung von Personendaten an der Schule verantwortlich.
+Die Schulleitung ist für das Einhalten der kantonalen Datenschutzgesetzgebung bei der Bearbeitung von Personendaten an der Schule verantwortlich. *
 Art. 87 Bekanntgabe von Personendaten
 1
 Die Schulen können zur Erleichterung der internen Kommunikation ein Verzeichnis drucken.
-8)
-
-BSG 152.04
 
 433.121
 
@@ -1584,12 +1581,12 @@ Folgende Erlasse werden geändert:
 1.
 2.
 
+8)
 9)
-10)
 
 Verordnung vom 27. November 2002 über die Organisation und die Aufgaben der Erziehungsdirektion (Organisationsverordnung ERZ, OrV
-ERZ)9)
-Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)10)
+ERZ)8)
+Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)9)
 BSG 152.221.181
 BSG 154.21
 
@@ -1602,12 +1599,12 @@ BSG 154.21
 
 32
 
-Schulgeldverordnung vom 23. Mai 2001 (SGV)11)
+Schulgeldverordnung vom 23. Mai 2001 (SGV)10)
 Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte
-(LAV)12)
-Volksschulverordnung vom 4. August 1993 (VSV)13)
-Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV)14)
-Verordnung vom 5. April 2006 über die Ausbildungsbeiträge (ABV)15)
+(LAV)11)
+Volksschulverordnung vom 4. August 1993 (VSV)12)
+Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV)13)
+Verordnung vom 5. April 2006 über die Ausbildungsbeiträge (ABV)14)
 
 Art. 94 Aufhebung von Erlassen
 1
@@ -1636,17 +1633,17 @@ Die seit dem 1. August 2011 laufende Amtsdauer der Mitglieder der Kantonalen Mat
 
 Die aufgrund dieser Änderung nötige Ergänzung der Kantonalen Prüfungskommission Fachmittelschulen wird auf den 1. Januar 2012 vorgenommen.
 
-11)
+10)
 
 Aufgehoben, jetzt Volksschulverordnung vom 10.1.2013; BSG 432.211.1
 BSG 430.251.0
-13)
-Aufgehoben, jetzt Volksschulverordnung vom 10.1.2013; BSG 432.211.1
-14)
-BSG 435.111
-15)
-BSG 438.312
 12)
+Aufgehoben, jetzt Volksschulverordnung vom 10.1.2013; BSG 432.211.1
+13)
+BSG 435.111
+14)
+BSG 438.312
+11)
 
 33
 
@@ -2220,8 +2217,8 @@ geändert
 geändert
 eingefügt
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 aufgehoben
 Titel geändert
@@ -2589,8 +2586,8 @@ Inkrafttreten
 16.09.2020
 16.09.2020
 
-01.08.2020
 07.05.2020
+01.08.2020
 01.11.2020
 01.11.2020
 01.11.2020
@@ -2694,8 +2691,8 @@ geändert
 18-059
 18-059
 
-aufgehoben
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -3183,23 +3180,28 @@ geändert
 Beschluss
 22.11.2023
 22.11.2023
+24.06.2026
 
 433.121
 Inkrafttreten
 01.08.2024
 01.08.2024
+01.09.2026
 
 Element
 Art. 88 Abs. 1, l
 Art. 88 Abs. 1, m
+Art. 86 Abs. 1
 
 Änderung
 geändert
 eingefügt
+geändert
 
 BAG-Fundstelle
 23-088
 23-088
+26-047
 
 433.121
 
@@ -4161,6 +4163,7 @@ Art. 84 Abs. 2
 Art. 84 Abs. 2
 Art. 84 Abs. 3
 Art. 85 Abs. 1
+Art. 86 Abs. 1
 Art. 88 Abs. 1
 Art. 88 Abs. 1, f
 Art. 88 Abs. 1, k
@@ -4207,6 +4210,7 @@ Beschluss
 16.09.2020
 16.09.2020
 16.09.2020
+24.06.2026
 16.09.2020
 15.02.2017
 22.11.2023
@@ -4251,13 +4255,14 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.09.2026
 01.11.2020
 01.08.2017
 01.08.2024
 01.08.2024
 01.08.2024
-01.08.2020
 07.05.2020
+01.08.2020
 01.01.2012
 01.01.2012
 01.08.2014
@@ -4299,9 +4304,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 aufgehoben
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4339,6 +4345,7 @@ BAG-Fundstelle
 20-098
 20-098
 20-098
+26-047
 20-098
 17-010
 23-088
