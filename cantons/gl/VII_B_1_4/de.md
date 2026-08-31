@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII B/1/4"
 title: "Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung"
 lang: "de"
-version: "2018-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/1/4/versions/2015/show_as_json"
+version: "2026-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20B/1/4/versions/2678/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6830"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung \*
 
 (Raumentwicklungs- und Baugesetzgebungsvollzugsverordnung, RBGVV)
 
-Vom 07.06.2011 (Stand 01.07.2018)
+Vom 07.06.2011 (Stand 01.09.2026)
 
 Der Regierungsrat,
 
@@ -39,9 +39,9 @@ verordnet:
 
 <sup>1</sup> Zuständig für die Zustimmung bei Bauvorhaben ausserhalb Bauzonen gemäss den Artikeln 62 und 67 Absatz 2 RBG ist das Departement.
 
-###### Art. 4 Waldabstand und Gewässerabstand
+###### Art. 4 Waldabstand, Gewässerabstand und Gewässerraum \*
 
-<sup>1</sup> Zuständig für die Genehmigung von Baulinien betreffend besonderer Wald- und Gewässerabstände gemäss den Artikeln 53 Absatz 2 und 54 Absatz 3 RBG und für die Zustimmung für Ausnahmen zum Waldabstand gemäss Artikel 60 Absatz 3 RBG sowie für die Zustimmung für Bauten und Anlagen im Gewässerraum nach Artikel 54 Absatz 3 RBG ist das Departement. \*
+<sup>1</sup> Zuständig für die Genehmigung von Baulinien betreffend besonderer Wald- und Gewässerabstände gemäss den Artikeln 53 Absatz 2 und 54 Absatz 3 RBG und für die Zustimmung für Ausnahmen gemäss Artikel 60 Absatz 3 RBG vom Waldabstand (Art. 53 RBG) und vom Gewässerabstand (Art. 54 Abs. 2 RBG) sowie für die Zustimmung für Bauten und Anlagen im Gewässerraum ist das Departement. \*
 
 # 2. Baugesuchsunterlagen
 
@@ -79,9 +79,17 @@ In Absprache mit der Baubehörde können auch Pläne im Massstab 1:200 eingereic
 
 <sup>1</sup> Für Bauten und Anlagen ausserhalb der Bauzonen ist der Nachweis zu erbringen, dass am gewählten Standort keine Naturgefahren zu erwarten sind oder dass solche durch geeignete bauliche Massnahmen abgewendet werden können.
 
-###### Art. 9 Anzahl und Form der Unterlagen
+###### Art. 8a \* Elektronische Einreichung der Baugesuche
 
-<sup>1</sup> Alle Unterlagen sind grundsätzlich dreifach einzureichen, wobei je ein Exemplar der Unterlagen mit dem Entscheid über die Baubewilligung dem Bauherrn zurückgegeben wird.
+<sup>1</sup> Baugesuche sind mit sämtlichen Unterlagen und dem Unterschriftenblatt elektronisch über die Zustellplattform einzureichen.
+
+<sup>2</sup> Das Unterschriftenblatt ist vom Bauherrn entweder handschriftlich oder mittels qualifizierter elektronischer Signatur zu unterzeichnen. Ein handschriftlich unterzeichnetes Unterschriftenblatt kann eingescannt und über die Zustellplattform hochgeladen oder der zuständigen kommunalen Baubewilligungsbehörde in Papierform eingereicht werden.
+
+<sup>3</sup> Bei elektronischer Einreichung des Baugesuchs wird der Entscheid elektronisch über die Zustellplattform zugestellt.
+
+###### Art. 9 Physische Einreichung der Baugesuche \*
+
+<sup>1</sup> Alternativ kann ein Baugesuch in dreifacher Papierform eingereicht werden, wobei je ein Exemplar der Unterlagen mit dem Entscheid über die Baubewilligung dem Bauherrn zurückgegeben wird. \*
 
 <sup>2</sup> Die Einforderung von mehr als drei Exemplaren der Unterlagen aufgrund spezieller Vorschriften oder von Vorschriften der Gemeinden bleibt vorbehalten.
 
@@ -185,6 +193,11 @@ SBE XII/2 140
 | 17.04.2018 | 01.07.2018 | Art. 12 Abs. 1, a., 5. | geändert | SBE 2018 07 |
 | 17.04.2018 | 01.07.2018 | Art. 12 Abs. 1, b., 1. | geändert | SBE 2018 07 |
 | 17.04.2018 | 01.07.2018 | Art. 12 Abs. 2 | geändert | SBE 2018 07 |
+| 18.08.2026 | 01.09.2026 | Art. 4 | Sachüberschrift geänd. | SBE 2026 40 |
+| 18.08.2026 | 01.09.2026 | Art. 4 Abs. 1 | geändert | SBE 2026 40 |
+| 18.08.2026 | 01.09.2026 | Art. 8a | eingefügt | SBE 2026 40 |
+| 18.08.2026 | 01.09.2026 | Art. 9 | Sachüberschrift geänd. | SBE 2026 40 |
+| 18.08.2026 | 01.09.2026 | Art. 9 Abs. 1 | geändert | SBE 2026 40 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -194,12 +207,17 @@ SBE XII/2 140
 | Erlasstitel | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 56 |
 | Erlasstitel | 26.01.2016 | 01.01.2016 | geändert | SBE 2016 01 |
 | Ingress | 26.01.2016 | 01.01.2016 | geändert | SBE 2016 01 |
+| Art. 4 | 18.08.2026 | 01.09.2026 | Sachüberschrift geänd. | SBE 2026 40 |
 | Art. 4 Abs. 1 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 56 |
+| Art. 4 Abs. 1 | 18.08.2026 | 01.09.2026 | geändert | SBE 2026 40 |
 | Art. 6 Abs. 1, a. | 17.04.2018 | 01.07.2018 | aufgehoben | SBE 2018 07 |
 | Art. 6 Abs. 1, b. | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
 | Art. 6 Abs. 1, c. | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
 | Art. 6 Abs. 1, d. | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
 | Art. 6 Abs. 1, e. | 17.04.2018 | 01.07.2018 | eingefügt | SBE 2018 07 |
+| Art. 8a | 18.08.2026 | 01.09.2026 | eingefügt | SBE 2026 40 |
+| Art. 9 | 18.08.2026 | 01.09.2026 | Sachüberschrift geänd. | SBE 2026 40 |
+| Art. 9 Abs. 1 | 18.08.2026 | 01.09.2026 | geändert | SBE 2026 40 |
 | Art. 12 Abs. 1, a., 1. | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
 | Art. 12 Abs. 1, a., 2. | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
 | Art. 12 Abs. 1, a., 3. | 17.04.2018 | 01.07.2018 | geändert | SBE 2018 07 |
