@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.102"
 title: "Verordnung betreffend Brandverhütungsmassnahmen"
 lang: "de"
-version: "2008-07-25"
-source: "https://www.lexfind.ch/tolv/244511/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18876"
 format: "pdf"
 ---
@@ -12,8 +12,9 @@ format: "pdf"
 540.102
 
 Verordnung
-betreffend Brandverhütungsmassnahmen
-vom 12.12.2001 (Stand 25.07.2008)
+betreffend Brandverhütungsmassnahmen *
+(BVMV)
+vom 12.12.2001 (Stand 01.09.2026)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 Absatz 2 der Walliser Kantonsverfassung;
@@ -64,9 +65,14 @@ Insbesondere ist es verboten, auf dem Felde dürres Gras oder Gebüsch
 anzuzünden. *
 2
 
-Bleiben vorbehalten die Vorschriften und Ausnahmen gemäss dem eidgenössischen Ausführungsgesetz betreffend den Umweltschutz vom 21. Juni
-1990 sowie den Beschluss über das Abfallverbrennen im Freien vom 20. Juni 2007. *
+Bleiben vorbehalten die Vorschriften und Ausnahmen gemäss dem Gesetz
+über den Umweltschutz (kUSG) sowie den Beschluss über das Abfallverbrennen im Freien. *
 3
+
+Die Präventions- und Kontrollmassnahmen werden nach dem Grundsatz
+der Verhältnismässigkeit angewandt, wobei insbesondere das Risiko, die
+Nutzung der Gebäude und die Anzahl der gefährdeten Personen berücksichtigt werden. *
+4
 
 Art. 3
 
@@ -96,12 +102,13 @@ Feuerlöscher. *
 
 a) * …
 b) * …
-In gemischten Gebäuden (Wohnungen und mit besonderen Gefahren verbundene Nutzung) richtet sich die Ausrüstung nach dem grössten Gefahrenrisiko.
-2
 
 2
 
 540.102
+In gemischten Gebäuden (Wohnungen und mit besonderen Gefahren verbundene Nutzung) richtet sich die Ausrüstung nach dem grössten Gefahrenrisiko.
+2
+
 Das KAF erstellt und aktualisiert eine kantonale Weisung betreffend die
 Ausrüstungen für Ersteinsätze, insbesondere die Anforderungen für Löschposten und Feuerlöscher.
 3
@@ -155,16 +162,14 @@ Sie können automatisch, manuell oder gemischt sein. Zu diesen Einrichtungen geh
 
 a)
 b)
-c)
-d)
 
 automatische Brandmelder;
 automatische Brandlöschanlagen;
-direkter Alarm (zur offiziellen Alarmzentrale der Feuerwehr);
-Notbeleuchtung;
 3
 
 540.102
+c)
+d)
 e)
 f)
 g)
@@ -172,6 +177,8 @@ h)
 i)
 j)
 
+direkter Alarm (zur offiziellen Alarmzentrale der Feuerwehr);
+Notbeleuchtung;
 beleuchtete Signalisation;
 Sprechanlage für die Evakuierung und Anweisungen;
 Fluchtwege;
@@ -191,7 +198,7 @@ auszustellen. Das KAF kann jederzeit Kontrollen durchführen.
 Art. 8
 1
 
-Periodische Kontrolle (Art. 8 GSFN)
+Periodische Kontrolle der Gebäude (Art. 8 GSFN) *
 
 Die periodischen Inspektionen bezwecken vor allem die Kontrolle:
 
@@ -210,21 +217,25 @@ der Lagerung von Fahrzeugen und Geräten, die Installation von Maschinen mit Ver
 der Ordnung in den Häusern, vor allen in den Estrichen, um besondere
 Gefahren auszuschliessen.
 
-Diese Inspektionen erfolgen mit Ausnahme von Einfamilienhäusern mit einem oder zwei Stockwerken mindesten alle fünf Jahre für ausschliessliche
-Wohngebäude, alle drei Jahre für Gebäude mit Betrieben ohne besondere
-Gefahren und alljährlich für Gebäude, die der Öffentlichkeit zugänglich sind
-oder die besondere Gefahren aufweisen. *
+Die Inspektionen werden bei Gebäuden mit hohem Risiko mindestens jährlich, bei Gebäuden mit mittlerem Risiko mindestens alle 3 Jahre und bei Gebäuden mit geringem Risiko mindestens alle 5 Jahre durchgeführt. Der
+Dienst legt in einer Richtlinie fest, welche Gebäudekategorien betroffen sind
+und welche risikobasierten Bewertungskriterien zugrunde gelegt werden. *
 2
 
-Für Einfamilienhäuser mit einem oder zwei Stockwerken erfolgen periodische Kontrollen gemäss dem Prinzip der Selbstkontrolle durch den Eigentümer aufgrund vom KAF erstellter Checklisten, die durch die Gemeinden abgegeben werden. *
+Bei bestimmten, in der Richtlinie definierten Gebäudekategorien mit geringem Risiko werden die regelmässigen Kontrollen vom Eigentümer nach dem
+Prinzip der Selbstkontrolle durchgeführt, auf der Grundlage von Checklisten,
+die vom KAF erstellt und von den Gemeindeverwaltungen verteilt werden. *
 3
-
-Die periodische Kontrolle ist vorgängig dem Eigentümer anzumelden. Seine Anwesenheit oder die einer von ihm bezeichneten Person ist erforderlich. *
-4
 
 4
 
 540.102
+Unabhängig von der Gebäudekategorie kann der kommunale Sicherheitsbeauftragte Stichprobenkontrollen durchführen. *
+3bis
+
+Die periodische Kontrolle ist vorgängig dem Eigentümer anzumelden. Seine Anwesenheit oder die einer von ihm bezeichneten Person ist erforderlich. *
+4
+
 5
 
 Die Kontrollorgane haben zu allen Lokalen Zutritt. *
@@ -242,8 +253,9 @@ Feuern, und gegebenenfalls die Einstellung des Betriebes und das Verbot,
 die Räumlichkeiten zu benutzen. *
 8
 
-Wenn das KAF für das gleiche Gebäude mehrmals zu Kontrollen herbeigezogen wird, können die zusätzlichen Kontrollen dem Eigentümer verrechnet
-werden. *
+Müssen das KAF oder die Gemeinden wiederholt tätig werden – und zwar
+bereits ab dem dritten Mal bei Kontrollen desselben Gebäudes –, können die
+zusätzlichen Inspektionen dem Eigentümer in Rechnung gestellt werden. *
 9
 
 Art. 9
@@ -272,6 +284,9 @@ Technische Vorschriften (Art. 1 Abs. 2)
 
 Die folgenden technischen Vorschriften sind anzuwenden:
 
+5
+
+540.102
 Technische Vorschriften
 
 Herausgeber
@@ -280,13 +295,6 @@ Die diesbezüglichen Norm und Weisungen für die Vorschriften zum
 Brandschutz der Vereinigung kantonaler Feuerversicherungen (VKF)
 
 VKF - Vereinigung kantonaler Feuerversicherungen, Bundesgasse 20 3011 Bern
-
-5
-
-540.102
-Technische Vorschriften
-
-Herausgeber
 
 Das Schweizerische Brandschutzregister der Vereinigung kantonaler
 Feuerversicherungen (VKF)
@@ -328,20 +336,21 @@ Zürich
 
 Die Normen und Weisungen der SU- SUVA Schweiz. UnfallversicheVA (Schweiz. Unfallversicherungsrungsanstalt. Fluhmattstrasse 1 anstalt)
 Postfach - 6002 Luzern
-Die Normen und Weisungen der
-Eidg. Koordinationskommission für
-Arbeitssicherheit (EKAS)
-Insbesondere die folgenden Weisungen:
 
 6
-
-EKAS Eidg. Koordinationskommission für Arbeitssicherheit. Fluhmattstrasse 1 - Postfach - 6002 Luzern
 
 540.102
 Technische Vorschriften
 
 Herausgeber
 
+Die Normen und Weisungen der
+Eidg. Koordinationskommission für
+Arbeitssicherheit (EKAS)
+
+EKAS Eidg. Koordinationskommission für Arbeitssicherheit. Fluhmattstrasse 1 - Postfach - 6002 Luzern
+
+Insbesondere die folgenden Weisungen:
 - Weisung Nr. 1825 Brennbare Flüssigkeiten - Lagern und Umgang Weisung Nr. 1941 Flüssiggas, Teil 1
 - Behälter, Lagern, Umschlagen und
 Abfüllen Weisung Nr. 1942 Flüssiggas, Teil 2 - Verwendung von Flüssiggas in Haushalt, Gewerbe und Industrie
@@ -371,6 +380,14 @@ Beschluss
 25.06.2008
 25.06.2008
 26.06.2008
+19.08.2026
+19.08.2026
+19.08.2026
+19.08.2026
+19.08.2026
+19.08.2026
+19.08.2026
+19.08.2026
 
 8
 
@@ -391,6 +408,14 @@ Inkrafttreten
 25.07.2008
 25.07.2008
 25.07.2008
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
+01.09.2026
 
 Element
 Erlass
@@ -409,6 +434,14 @@ Art. 8 Abs. 7
 Art. 8 Abs. 8
 Art. 8 Abs. 9
 Art. 8 Abs. 2
+Erlasstitel
+Art. 2 Abs. 3
+Art. 2 Abs. 4
+Art. 8
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 8 Abs. 3bis
+Art. 8 Abs. 9
 
 Änderung
 Erstfassung
@@ -423,6 +456,14 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
 geändert
 geändert
 eingefügt
@@ -445,98 +486,146 @@ BO/Abl. 30/2008
 BO/Abl. 30/2008
 BO/Abl. 30/2008
 BO/Abl. 30/2008
+RO/AGS 2026-103
+RO/AGS 2026-103
+RO/AGS 2026-103
+RO/AGS 2026-103
+RO/AGS 2026-103
+RO/AGS 2026-103
+RO/AGS 2026-103
+RO/AGS 2026-103
 
 540.102
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
 Art. 2 Abs. 1
 Art. 2 Abs. 2
 Art. 2 Abs. 3
+Art. 2 Abs. 3
+Art. 2 Abs. 4
 Art. 3 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, b)
+Art. 8
+Art. 8 Abs. 2
 Art. 8 Abs. 2
 Art. 8 Abs. 3
+Art. 8 Abs. 3
+Art. 8 Abs. 3bis
 Art. 8 Abs. 4
 Art. 8 Abs. 5
 Art. 8 Abs. 6
 Art. 8 Abs. 7
 Art. 8 Abs. 8
 Art. 8 Abs. 9
+Art. 8 Abs. 9
 
 Beschluss
 12.12.2001
+19.08.2026
+25.06.2008
+25.06.2008
+25.06.2008
+19.08.2026
+19.08.2026
 25.06.2008
 25.06.2008
 25.06.2008
 25.06.2008
-25.06.2008
-25.06.2008
-25.06.2008
+19.08.2026
 26.06.2008
+19.08.2026
 25.06.2007
+19.08.2026
+19.08.2026
 25.06.2008
 25.06.2008
 25.06.2008
 25.06.2008
 25.06.2008
 25.06.2008
+19.08.2026
 
 Inkrafttreten
 01.01.2002
+01.09.2026
+25.07.2008
+25.07.2008
+25.07.2008
+01.09.2026
+01.09.2026
+25.07.2008
+25.07.2008
+25.07.2008
+25.07.2008
+01.09.2026
+25.07.2008
+01.09.2026
+25.07.2008
+01.09.2026
+01.09.2026
 25.07.2008
 25.07.2008
 25.07.2008
 25.07.2008
 25.07.2008
 25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
-25.07.2008
+01.09.2026
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
 aufgehoben
 aufgehoben
+Titel geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
 
 Quelle Publikation
 BO/Abl. 51/2001
+RO/AGS 2026-103
+BO/Abl. 30/2008
+BO/Abl. 30/2008
+BO/Abl. 30/2008
+RO/AGS 2026-103
+RO/AGS 2026-103
+BO/Abl. 30/2008
+BO/Abl. 30/2008
+BO/Abl. 30/2008
+BO/Abl. 30/2008
+RO/AGS 2026-103
+BO/Abl. 30/2008
+RO/AGS 2026-103
+BO/Abl. 30/2008
+RO/AGS 2026-103
+RO/AGS 2026-103
 BO/Abl. 30/2008
 BO/Abl. 30/2008
 BO/Abl. 30/2008
 BO/Abl. 30/2008
 BO/Abl. 30/2008
 BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
-BO/Abl. 30/2008
+RO/AGS 2026-103
 
 9
