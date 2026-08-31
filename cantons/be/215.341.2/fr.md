@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.2"
 title: "Kantonale Geoinformationsverordnung"
 lang: "fr"
-version: "2025-11-01"
-source: "https://www.lexfind.ch/tolv/256127/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21827"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la géoinformation * (OCGéo)
-du 11.11.2015 (état au 01.11.2025)
+du 11.11.2015 (état au 01.09.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 10, alinéa 2, 11, alinéa 4, 12, alinéa 1, 14, alinéa 4, 15, alinéa 3,
@@ -303,9 +303,9 @@ Les géodonnées de niveau A sont accessibles au public.
 
 Dans des cas particuliers ou pour certaines parties du jeu de données dans le
 cas général, l’accès est limité, différé ou refusé si des intérêts publics ou privés
-prépondérants sont en cause au sens de l’article 14 de la loi cantonale du 19
-février 1986 sur la protection des données (LCPD)3) ou de l’article 29 de la loi
-du 2 novembre 1993 sur l’information du public (loi sur l’information; LIn)4)
+prépondérants s’y opposent au sens de l’article 14, alinéa 3 de la loi cantonale
+du 3 décembre 2025 sur la protection des données (LCPD) 3) ou de l’article 29
+de la loi du 2 novembre 1993 sur l’information et l’aide aux médias (LIAM)4). *
 2)
 3)
 4)
@@ -637,6 +637,7 @@ Entrée en vigueur
 10.09.2025
 10.09.2025
 10.09.2025
+24.06.2026
 
 01.11.2020
 01.11.2020
@@ -649,6 +650,7 @@ Entrée en vigueur
 01.11.2025
 01.11.2025
 01.11.2025
+01.09.2026
 
 Elément
 
@@ -676,6 +678,7 @@ Art. 13 al. 4
 Annexe 1
 Annexe 2
 Annexe 3
+Art. 15 al. 2
 
 première version
 Contenu modifié
@@ -708,6 +711,7 @@ modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+modifié
 
 20-088
 20-088
@@ -720,6 +724,7 @@ Contenu modifié
 25-072
 25-072
 25-072
+26-047
 
 215.341.2
 
@@ -744,6 +749,7 @@ Entrée en vigueur
 Texte législatif
 Titre de l'acte législatif
 Art. 13 al. 4
+Art. 15 al. 2
 Art. 31 al. 2
 Annexe 1
 Annexe 1
@@ -769,6 +775,7 @@ modifié
 20-088
 
 18.12.2024
+24.06.2026
 02.09.2020
 21.11.2018
 23.10.2019
@@ -788,6 +795,7 @@ modifié
 10.09.2025
 
 01.02.2025
+01.09.2026
 01.11.2020
 01.01.2019
 01.01.2020
@@ -806,6 +814,7 @@ modifié
 01.04.2022
 01.11.2025
 
+modifié
 modifié
 modifié
 Contenu modifié
@@ -826,6 +835,7 @@ Contenu modifié
 Contenu modifié
 
 25-002
+26-047
 20-088
 18-098
 19-069

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.2"
 title: "Kantonale Geoinformationsverordnung"
 lang: "de"
-version: "2025-11-01"
-source: "https://www.lexfind.ch/tolv/256127/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21827"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 215.341.2
 
 Kantonale Geoinformationsverordnung * (KGeoIV)
-vom 11.11.2015 (Stand 01.11.2025)
+vom 11.11.2015 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 10 Absatz 2, Artikel 11 Absatz 4, Artikel 12 Absatz 1, Artikel
@@ -288,16 +288,13 @@ Geodaten der Zugangsberechtigungsstufe A sind öffentlich zugänglich.
 2
 
 Der Zugang wird im Einzelfall oder generell für Teile des Datensatzes eingeschränkt, aufgeschoben oder verweigert, wenn überwiegende öffentliche oder
-private Interessen nach Artikel 14 des kantonalen Datenschutzgesetzes vom
-19. Februar 1986 (KDSG)3) oder Artikel 29 des Gesetzes vom 2. November
-1993 über die Information der Bevölkerung (Informationsgesetz, IG)4) vorliegen.
+private Interessen nach Artikel 14 Absatz 3 des Kantonalen Datenschutzgesetzes vom 3. Dezember 2025 (KDSG)3) oder Artikel 29 des Gesetzes vom 2. November 1993 über die Information und die Medienförderung (IMG)4) entgegenstehen. *
 Art. 16 Zugangsberechtigungsstufe B
 1
 Zu Geodaten der Zugangsberechtigungsstufe B wird im Einzelfall oder generell ganz oder für Teile des Datensatzes Zugang gewährt, wenn
 a
 b
 c
-
 2)
 3)
 4)
@@ -306,7 +303,6 @@ er den Geheimhaltungsinteressen nicht widerspricht oder
 die Geheimhaltungsinteressen durch rechtliche, organisatorische oder
 technische Massnahmen gewahrt werden können und
 keine überwiegenden privaten Interessen entgegenstehen.
-
 SR 510.620
 BSG 152.04
 BSG 107.1
@@ -587,6 +583,7 @@ Beschluss
 10.09.2025
 10.09.2025
 10.09.2025
+24.06.2026
 
 Inkrafttreten
 01.01.2016
@@ -609,6 +606,7 @@ Inkrafttreten
 01.11.2025
 01.11.2025
 01.11.2025
+01.09.2026
 
 Element
 Erlass
@@ -631,6 +629,7 @@ Art. 13 Abs. 4
 Anhang 1
 Anhang 2
 Anhang 3
+Art. 15 Abs. 2
 
 Änderung
 Erstfassung
@@ -653,6 +652,7 @@ geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
 
 BAG-Fundstelle
 15-95
@@ -675,6 +675,7 @@ BAG-Fundstelle
 25-072
 25-072
 25-072
+26-047
 
 13
 
@@ -685,6 +686,7 @@ Element
 Erlass
 Erlasstitel
 Art. 13 Abs. 4
+Art. 15 Abs. 2
 Art. 31 Abs. 2
 Anhang 1
 Anhang 1
@@ -707,6 +709,7 @@ Beschluss
 11.11.2015
 02.09.2020
 18.12.2024
+24.06.2026
 02.09.2020
 21.11.2018
 23.10.2019
@@ -729,6 +732,7 @@ Inkrafttreten
 01.01.2016
 01.11.2020
 01.02.2025
+01.09.2026
 01.11.2020
 01.01.2019
 01.01.2020
@@ -749,6 +753,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -773,6 +778,7 @@ BAG-Fundstelle
 15-95
 20-088
 25-002
+26-047
 20-088
 18-098
 19-069
