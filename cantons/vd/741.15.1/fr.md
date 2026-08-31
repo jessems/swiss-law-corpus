@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "741.15.1"
 title: "RÈGLEMENT sur les émoluments perçus par le Service des automobiles et de la navigation"
 lang: "fr"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/260965/fr"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262173/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19128"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2026 jusqu'au 31.08.2026 (Actuelle)
-Document généré le : 30.06.2026
+Entrée en vigueur dès le 01.09.2026 (Actuelle)
+Document généré le : 01.09.2026
 
 RÈGLEMENT
 741.15.1
@@ -98,7 +98,7 @@ Permis et autorisation de conduire
 
 Art. 5
 
-Permis de conduire, d'élève et de navigation
+Permis de conduire, d'élève et de navigation 7
 
 1 Les émoluments pour les permis de conduire, d'élève ou de navigation sont :
 
@@ -118,7 +118,7 @@ d.
 
 Etablissement d'un permis de conduire international : CHF 30.00
 
-2 Les permis établis suite à un changement d'adresse sont gratuits.
+2 ...
 
 Art. 6
 
@@ -127,12 +127,13 @@ Divers 3
 1 Les prestations suivantes sont facturées :
 
 a.
-
 3
+7
 
 Délivrance d'une autorisation de conduire : CHF 25.00
 
 Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+Modifié par le règlement du 24.06.2026 entré en vigueur le 01.09.2026
 
 2
 
@@ -938,29 +939,36 @@ dangereuses : CHF 30.00
 
 Art. 31
 
-Autorisations délivrées aux professionnels délégataires
+Autorisations délivrées aux professionnels délégataires – véhicules automobiles 7
 
-1 Les émoluments liés aux autorisations pour les contrôles des véhicules légers et des bateaux sont :
+1 Les émoluments liés aux autorisations pour les contrôles des véhicules légers sont :
 
 a.
 
-Examen de la première demande d'autorisation : CHF 40.00
+Établissement de l'autorisation pour l'entreprise délégataire lors d'une première demande, y compris
+examen et suivi du dossier : CHF 50.00
 
 b.
 
-Examen de la demande lors d'un renouvellement ou de la modification d'éléments : CHF 20.00
+Établissement de l'autorisation pour l'entreprise délégataire en cas de changement, y compris
+examen et suivi du dossier : CHF 30.00
 
 c.
 
-Etablissement de l'autorisation pour l'entreprise : CHF 10.00
+...
 
 d.
 
-Etablissement de l'autorisation, par mécanicien contrôleur : CHF 10.00
+Établissement de l'autorisation, par mécanicien contrôleur, y compris examen et suivi du dossier :
+CHF 30.-
+
+e.
+
+Duplicata de l'autorisation (entreprise ou mécanicien contrôleur) en cas de perte : CHF 10.00
 
 2 Les émoluments liés aux autorisations pour les contrôles du freinage en charge des véhicules lourds
 
-immatriculés sont :
+sont :
 a.
 
 Etablissement de la première autorisation, y compris visite : CHF 320.00
@@ -976,14 +984,51 @@ Etablissement de l'autorisation en cas de modification, sans visite : CHF 40.00
 3 L'émolument pour la visite locale d'un délégataire est de : CHF 130.00
 4 L'émolument pour les cours d'instruction ou d'instruction complémentaire, par participant, est de :
 
-CHF 40.00
+CHF 90.00
 
 Art. 32
 
-Entreprise de louage de bateaux 4
+Autorisations délivrées aux professionnels - bateaux 4, 7
 
 1 ...
 2 L'émolument pour l'autorisation d'exploiter une entreprise de louage de bateaux est de : CHF 100.00
+3 Les émoluments liés aux autorisations pour les personnes ou entreprises habilitées à établir des PV
+
+d'admission en vue de la première immatriculation d'un bateau homologué en Suisse (délégataires)
+sont :
+
+7
+4
+
+a.
+
+Établissement de l'autorisation pour l'entreprise délégataire, lors d'une première demande, y compris
+examen et suivi du dossier : CHF 50.00
+
+b.
+
+Établissement de l'autorisation pour l'entreprise délégataire, en cas de changement, y compris
+examen et suivi du dossier : CHF 30.00
+
+Modifié par le règlement du 24.06.2026 entré en vigueur le 01.09.2026
+Modifié par le règlement du 11.10.2023 entré en vigueur le 01.01.2024
+
+12
+
+c.
+
+Établissement de l'attestation, pour le mécanicien habilité lors de la première demande ou en cas de
+changement, y compris examen et suivi du dossier : CHF 30.00
+
+d.
+
+Formation donnée en vue de l'attestation pour le mécanicien habilité : CHF 40.00
+
+4 L'émolument pour l'établissement de l'autorisation pour l'entreprise autorisée à procéder au contrôle
+
+subséquent des gaz d'échappement ou au contrôle périodique des systèmes de filtres à particules est
+de : CHF 50.00
+5 Duplicata de l'autorisation ou de l'attestation en cas de perte: CHF 10.00
 
 Art. 33
 
@@ -1006,8 +1051,6 @@ contrôle : CHF 150.00
 
 2 Les émoluments pour les décisions liées aux autorisations techniques délivrées par le service sont :
 
-4
-
 a.
 
 Avertissement : CHF 120.00
@@ -1015,10 +1058,6 @@ Avertissement : CHF 120.00
 b.
 
 Retrait de l'autorisation : CHF 200.00
-
-Modifié par le règlement du 11.10.2023 entré en vigueur le 01.01.2024
-
-12
 
 Chapitre IV
 
@@ -1030,7 +1069,7 @@ Dispositions communes
 
 Art. 34
 
-Attestations, autorisations diverses 1
+Attestations, extraits, autorisations diverses 1, 7
 
 1 Les émoluments pour les attestations ou autorisations diverses sont :
 
@@ -1046,11 +1085,23 @@ c.
 
 ...
 
+d.
+
+Délivrance d'un extrait du casier conducteur (SIAC): CHF 15.00
+
 Art. 35
 
 Réquisition de séquestre, annonce au RIPOL
 
 1 Les émoluments pour les séquestres sont :
+
+1
+7
+
+Modifié par le règlement du 19.12.2018 entré en vigueur le 01.01.2019
+Modifié par le règlement du 24.06.2026 entré en vigueur le 01.09.2026
+
+13
 
 a.
 
@@ -1090,29 +1141,20 @@ Envoi ou remise d'une copie d'un dossier en cours de procédure : CHF 20.00
 
 Art. 37
 
-Divers 6
+Divers 6, 7
 
 1 Les émoluments pour les contrats de licence d'accès sont :
 
 a.
 
+b.
+
 Infocar :
 1.
 
-1
-3
-6
-
 Emolument de base : CHF 100.00
 
-Modifié par le règlement du 19.12.2018 entré en vigueur le 01.01.2019
-Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
-Modifié par le règlement du 19.11.2025 entré en vigueur le 01.01.2026
-
-13
-
 2.
-b.
 
 Emolument, par recherche : CHF 1.00
 
@@ -1123,7 +1165,7 @@ sur IDispo. Les forfaits sont calculés en fonction du nombre de rendez-vous.
 
 émolument selon le présent règlement sont facturés au coût horaire.
 
-3 Le traitement des actions de rappel de véhicules peut être facturé au coût horaire aux importateurs.
+3 Le traitement des actions de rappel de véhicules peut être facturé au coût horaire.
 
 Section II
 Art. 38
@@ -1135,6 +1177,16 @@ Abrogation
 
 navigation est abrogé.
 
+3
+6
+7
+
+Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+Modifié par le règlement du 19.11.2025 entré en vigueur le 01.01.2026
+Modifié par le règlement du 24.06.2026 entré en vigueur le 01.09.2026
+
+14
+
 Art. 39
 
 Entrée en vigueur
@@ -1143,26 +1195,28 @@ Entrée en vigueur
 
 entre en vigueur le 1er janvier 2017.
 
-Annexes 3, 5
+Annexes 3, 5, 7
 1. Annexes
 
 3
 5
+7
 
 Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
 Modifié par le règlement du 19.06.2024 entré en vigueur le 01.07.2024
+Modifié par le règlement du 24.06.2026 entré en vigueur le 01.09.2026
 
-14
+15
 
 Annexes
 
 1. VEHICULES ROUTIERS
 Les émoluments des différents contrôles techniques prévus dans l’ordonnance sur les exigences techniques
 requises pour les véhicules routiers (OETV) sont fixés selon les colonnes suivantes du tableau ci-dessous :
-A= contrôle périodique obligatoire (art. 33), contrôle d’identification lors du contrôle de véhicule neuf (art. 30a
-al. 1 let. a 1ère phrase), contrôle obligatoire extraordinaire (art. 34) ;
-B = contrôle de fonctionnement lors de contrôle de véhicule neuf (art. 30a al. 1 let. a 2ème phrase et let. b) ;
-C = examen technique approfondi lors de contrôle de véhicule neuf (art. 30b, 30c et 31).
+A= contrôle périodique obligatoire, contrôle d’identification lors du contrôle de véhicule neuf, contrôle
+obligatoire extraordinaire ;
+B = contrôle de fonctionnement lors de contrôle de véhicule neuf ;
+C = examen technique approfondi lors de contrôle de véhicule neuf.
 
 B
 
@@ -1194,7 +1248,7 @@ sellette
 
 1)
 
-Catégorie O1 (poids total  750 kg)
+Catégorie O1 (poids total 750 kg)
 
 27.-
 
@@ -1247,7 +1301,7 @@ dans un centre
 Machine de travail
 > 45 km/h
 
-Poids total  3'500 kg
+Poids total  3'500 kg
 
 65.-
 
@@ -1263,7 +1317,7 @@ Poids total > 3'500 kg4)
 
 1)
 
-Poids total  3'500 kg
+Poids total  3'500 kg
 
 60.-
 
@@ -1279,12 +1333,7 @@ Poids total > 3'500 kg4)
 
 1)
 
-Véhicule de travail, véhicule agricole ou
-véhicule de transport dont la vitesse maximale est
-limitée, contrôlé hors d’ un centre (contrôle
-itinérant)
-
-Véhicule automobile agricole, tracteur industriel  45
+Véhicule automobile agricole, tracteur industriel  45
 km/h, chariot à moteur, chariot de travail et monoaxe
 
 80.-
@@ -1302,7 +1351,7 @@ spécial, d’un poids total > 3'500 kg4)
 
 320.-
 
-Camion  45 km/h
+Camion 45 km/h
 
 160.-
 
@@ -1322,8 +1371,8 @@ Camion  45 km/h
 
 320.-
 
-Remorque d’un poids total  3'500 kg, de travail, agricole
-ou industrielle limitée  45 km/h
+Remorque d’un poids total 3'500 kg, de travail, agricole
+ou industrielle limitée 45 km/h
 
 60.-
 
@@ -1332,7 +1381,7 @@ ou industrielle limitée  45 km/h
 160.-
 
 Remorque d’un poids total > 3'500 kg, de travail <
-60km/h4), agricole ou industrielle limitée  45 km/h
+60km/h4), agricole ou industrielle limitée 45 km/h
 
 80.-
 
@@ -1357,18 +1406,23 @@ Quadricycle à moteur, quadricycle léger à moteur
 
 100.-
 
+Autre
+véhicule
+
 Remorque
 
 > 3'500
 kg
 
- 3'500
+3'500
 kg
 
 A
 
-Autre
-véhicule
+Véhicule de travail, véhicule agricole ou
+véhicule de transport dont la vitesse maximale est
+limitée, contrôlé hors d’ un centre (contrôle
+itinérant)
 
 Voiture
 automobile
@@ -1383,7 +1437,7 @@ Machine de travail
 < 45 km/h
 
 Poids total
- 3'500 kg
+ 3'500 kg
 Poids total
 > 3'500 kg
 
@@ -1418,6 +1472,29 @@ tout
 
 Nombre de
 moteurs
+Aucun
+
+< 600 cm
+
+1
+
+2
+
+Aucun
+ 600 cm
+< 1000 cm
+
+1
+
+2
+
+Aucun
+
+ 1000 cm
+
+1
+
+2
 
 Matière
 
@@ -1495,29 +1572,6 @@ Autres
 
 140.-
 
-Aucun
-
-< 600 cm
-
-1
-
-2
-
-Aucun
- 600 cm
-< 1000 cm
-
-1
-
-2
-
-Aucun
-
- 1000 cm
-
-1
-
-2
 Contrôle technique complémentaire « retour complet », 100% de l’émolument correspondant
 Contrôle technique complémentaire « retour partiel », 50% de l’émolument correspondant (arrondi au
 franc inférieur)
