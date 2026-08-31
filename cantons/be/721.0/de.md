@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.0"
 title: "Baugesetz"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/253564/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20386"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 721.0
 
 Baugesetz * (BauG)
-vom 09.06.1985 (Stand 01.04.2023)
+vom 09.06.1985 (Stand 01.09.2026)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -1530,7 +1530,7 @@ k*
 die Durchführung der öffentlichen Bauaufgaben sicherstellen;
 auf die sparsame Verwendung von Energie achten;
 eine Überlastung der Gewässer mit Oberflächenwasser vermeiden und
-dafür sorgen, dass sauberes Wasser versickern kann.
+dafür sorgen, dass sauberes Wasser versickern kann;
 l * geeignete Massnahmen zur Förderung der Siedlungsentwicklung nach innen unter Wahrung einer möglichst hohen Siedlungsqualität ergreifen.
 3
 Der Ermessensspielraum nachgeordneter Behörden, die Autonomie der
@@ -1912,7 +1912,7 @@ die Baulandumlegung und Grenzregulierung sowie die Ablösung von
 Dienstbarkeiten;
 die Bereitstellung von Wohnbauland und die Erhaltung von Wohnraum
 nach den Bestimmungen der besonderen Gesetzgebung;
-die Unterstützung von Erschliessungs- und weiteren Massnahmen aufgrund der Landwirtschaftsplanung.
+die Unterstützung von Erschliessungs- und weiteren Massnahmen aufgrund der Landwirtschaftsplanung;
 die Bezeichnung derjenigen Teile der Bauzone, die sich für die Siedlungsentwicklung nach innen unter Wahrung einer möglichst hohen Siedlungsqualität eignen.
 
 Art. 64a *
@@ -4685,10 +4685,10 @@ geändert
 geändert
 geändert
 eingefügt
-Titel geändert
 geändert
 Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -4887,8 +4887,8 @@ Art. 108 Abs. 2
 Änderung
 geändert
 Titel geändert
-Titel geändert
 geändert
+Titel geändert
 aufgehoben
 Titel geändert
 Titel geändert
@@ -5061,8 +5061,8 @@ Inkrafttreten
 01.01.1998
 01.01.1998
 01.01.1998
-01.01.1998
 01.09.1997
+01.01.1998
 01.01.1998
 01.01.1998
 01.01.1998
@@ -5155,8 +5155,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 aufgehoben
 eingefügt
 geändert
@@ -5396,8 +5396,8 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -6309,8 +6309,8 @@ Art. 61 Abs. 2
 Änderung
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -7867,6 +7867,7 @@ Beschluss
 13.09.2022
 13.09.2022
 13.09.2022
+03.12.2025
 
 104
 Inkrafttreten
@@ -7913,6 +7914,7 @@ Inkrafttreten
 01.04.2023
 01.04.2023
 01.04.2023
+01.09.2026
 
 Element
 Art. 126c Abs. 3
@@ -7958,6 +7960,7 @@ Art. 144 Abs. 2, i
 Art. 144 Abs. 2, k
 Art. 144 Abs. 2, l
 Art. 144 Abs. 2, m
+Art. 34a Abs. 5
 
 Änderung
 geändert
@@ -7996,6 +7999,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -8048,6 +8052,7 @@ BAG-Fundstelle
 23-015
 23-015
 23-015
+26-046
 
 105
 
@@ -8694,8 +8699,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -8766,6 +8771,7 @@ Art. 34a Abs. 2
 Art. 34a Abs. 3
 Art. 34a Abs. 4
 Art. 34a Abs. 5
+Art. 34a Abs. 5
 Art. 35
 Art. 35 Abs. 1a
 Art. 35 Abs. 1a
@@ -8794,7 +8800,6 @@ Art. 35e
 Art. 36
 Art. 36
 Art. 36
-Art. 37
 
 108
 Beschluss
@@ -8814,6 +8819,7 @@ Beschluss
 03.12.2020
 03.12.2020
 03.12.2020
+03.12.2025
 22.03.1994
 09.06.2016
 03.12.2020
@@ -8842,7 +8848,6 @@ Beschluss
 22.03.1994
 22.03.1994
 28.01.2009
-23.06.1993
 
 Inkrafttreten
 01.01.1995
@@ -8861,6 +8866,7 @@ Inkrafttreten
 01.03.2022
 01.03.2022
 01.03.2022
+01.09.2026
 01.01.1995
 01.04.2017
 01.03.2022
@@ -8889,7 +8895,6 @@ Inkrafttreten
 01.01.1995
 01.01.1995
 01.09.2009
-01.01.1994
 
 Änderung
 geändert
@@ -8908,6 +8913,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 Titel geändert
 eingefügt
 aufgehoben
@@ -8933,10 +8939,9 @@ eingefügt
 geändert
 geändert
 eingefügt
-Titel geändert
 geändert
 Titel geändert
-geändert
+Titel geändert
 
 BAG-Fundstelle
 94-76
@@ -8955,6 +8960,7 @@ BAG-Fundstelle
 21-081
 21-081
 21-081
+26-046
 94-76
 17-008
 21-081
@@ -8983,10 +8989,10 @@ BAG-Fundstelle
 94-76
 94-76
 09-64
-1993 d 425 | f 445
 
 109
 Element
+Art. 37
 Art. 37
 Art. 37
 Art. 37
@@ -9031,10 +9037,10 @@ Art. 42
 Art. 42 Abs. 2
 Art. 42 Abs. 3
 Art. 43
-Art. 44
 
 721.0
 Beschluss
+23.06.1993
 22.03.1994
 22.03.1994
 28.01.2009
@@ -9079,9 +9085,9 @@ Beschluss
 28.01.2009
 28.01.2009
 22.03.1994
-22.03.1994
 
 Inkrafttreten
+01.01.1994
 01.01.1995
 01.01.1995
 01.09.2009
@@ -9126,9 +9132,9 @@ Inkrafttreten
 01.09.2009
 01.09.2009
 01.01.1995
-01.01.1995
 
 Änderung
+geändert
 geändert
 Titel geändert
 Titel geändert
@@ -9173,9 +9179,9 @@ Titel geändert
 geändert
 geändert
 Titel geändert
-Titel geändert
 
 BAG-Fundstelle
+1993 d 425 | f 445
 94-76
 94-76
 09-64
@@ -9220,10 +9226,10 @@ BAG-Fundstelle
 09-64
 09-64
 94-76
-94-76
 
 721.0
 Element
+Art. 44
 Art. 44
 Art. 44 Abs. 1
 Art. 44 Abs. 2
@@ -9268,10 +9274,10 @@ Art. 57 Abs. 2
 Art. 57 Abs. 2
 Art. 57 Abs. 2
 Titel 2.1.2
-Art. 57a
 
 110
 Beschluss
+22.03.1994
 28.01.2009
 28.01.2009
 28.01.2009
@@ -9316,9 +9322,9 @@ Beschluss
 17.06.2007
 08.06.2015
 03.12.2020
-03.12.2020
 
 Inkrafttreten
+01.01.1995
 01.09.2009
 01.09.2009
 01.09.2009
@@ -9363,12 +9369,13 @@ Inkrafttreten
 01.01.2008
 01.01.2016
 01.03.2022
-01.03.2022
 
 Änderung
 Titel geändert
+Titel geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -9385,7 +9392,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
 eingefügt
 geändert
 geändert
@@ -9410,9 +9416,9 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
+94-76
 09-64
 09-64
 09-64
@@ -9457,10 +9463,10 @@ BAG-Fundstelle
 07-103
 15-86
 21-081
-21-081
 
 111
 Element
+Art. 57a
 Art. 58 Abs. 2
 Art. 58 Abs. 2
 Art. 58 Abs. 3
@@ -9505,10 +9511,10 @@ Art. 61 Abs. 4
 Art. 61 Abs. 4
 Art. 61 Abs. 5
 Art. 61 Abs. 6
-Art. 61 Abs. 6
 
 721.0
 Beschluss
+03.12.2020
 22.03.1994
 09.06.2016
 22.03.1994
@@ -9553,9 +9559,9 @@ Beschluss
 24.06.2020
 25.11.2004
 28.01.2009
-08.06.2015
 
 Inkrafttreten
+01.03.2022
 01.01.1995
 01.04.2017
 01.01.1995
@@ -9600,9 +9606,9 @@ Inkrafttreten
 01.08.2020
 01.08.2005
 01.09.2009
-01.01.2016
 
 Änderung
+eingefügt
 eingefügt
 geändert
 geändert
@@ -9647,9 +9653,9 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 
 BAG-Fundstelle
+21-081
 94-76
 17-008
 94-76
@@ -9694,10 +9700,10 @@ BAG-Fundstelle
 20-065
 05-49
 09-64
-15-86
 
 721.0
 Element
+Art. 61 Abs. 6
 Art. 61 Abs. 6
 Art. 61a
 Art. 61a
@@ -9742,10 +9748,10 @@ Art. 65 Abs. 2, b
 Art. 65 Abs. 2, c
 Art. 65 Abs. 2, c
 Art. 65 Abs. 2, c
-Art. 65 Abs. 3
 
 112
 Beschluss
+08.06.2015
 03.12.2020
 23.06.1993
 22.03.1994
@@ -9790,9 +9796,9 @@ Beschluss
 23.06.1993
 29.10.1997
 24.06.2020
-23.06.1993
 
 Inkrafttreten
+01.01.2016
 01.03.2022
 01.01.1994
 01.01.1995
@@ -9837,9 +9843,9 @@ Inkrafttreten
 01.01.1994
 01.01.1998
 01.08.2020
-01.01.1994
 
 Änderung
+geändert
 aufgehoben
 eingefügt
 geändert
@@ -9884,9 +9890,9 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
+15-86
 21-081
 1993 d 425 | f 445
 94-76
@@ -9931,10 +9937,10 @@ BAG-Fundstelle
 1993 d 425 | f 445
 97-96
 20-065
-1993 d 425 | f 445
 
 113
 Element
+Art. 65 Abs. 3
 Art. 66
 Art. 66
 Art. 66 Abs. 5
@@ -9979,10 +9985,10 @@ Art. 81 Abs. 3
 Art. 81 Abs. 4
 Art. 82
 Art. 82
-Art. 82
 
 721.0
 Beschluss
+23.06.1993
 22.03.1994
 18.06.1997
 08.06.2015
@@ -10027,9 +10033,9 @@ Beschluss
 09.06.2016
 22.03.1994
 04.04.2001
-09.06.2016
 
 Inkrafttreten
+01.01.1994
 01.01.1995
 01.01.1998
 01.01.2016
@@ -10074,9 +10080,9 @@ Inkrafttreten
 01.04.2017
 01.01.1995
 01.11.2001
-01.04.2017
 
 Änderung
+eingefügt
 geändert
 geändert
 eingefügt
@@ -10121,9 +10127,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
-aufgehoben
 
 BAG-Fundstelle
+1993 d 425 | f 445
 94-76
 97-130
 15-86
@@ -10168,10 +10174,10 @@ BAG-Fundstelle
 17-008
 94-76
 01-65
-17-008
 
 721.0
 Element
+Art. 82
 Art. 83
 Art. 83
 Art. 83
@@ -10216,10 +10222,10 @@ Art. 92 Abs. 2
 Art. 92 Abs. 2
 Art. 93
 Art. 93 Abs. 1
-Art. 93 Abs. 1, b
 
 114
 Beschluss
+09.06.2016
 22.03.1994
 04.04.2001
 04.04.2001
@@ -10264,9 +10270,9 @@ Beschluss
 13.09.2022
 22.03.1994
 09.06.2016
-28.01.2009
 
 Inkrafttreten
+01.04.2017
 01.01.1995
 01.11.2001
 01.11.2001
@@ -10311,17 +10317,17 @@ Inkrafttreten
 01.04.2023
 01.01.1995
 01.04.2017
-01.09.2009
 
 Änderung
-geändert
-geändert
-Titel geändert
 aufgehoben
-geändert
 geändert
 Titel geändert
 geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -10352,7 +10358,6 @@ geändert
 geändert
 aufgehoben
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -10361,6 +10366,7 @@ geändert
 geändert
 
 BAG-Fundstelle
+17-008
 94-76
 01-65
 01-65
@@ -10405,10 +10411,10 @@ BAG-Fundstelle
 23-015
 94-76
 17-008
-09-64
 
 115
 Element
+Art. 93 Abs. 1, b
 Art. 93 Abs. 1, b
 Art. 93 Abs. 1, c
 Art. 93 Abs. 1, c
@@ -10453,10 +10459,10 @@ Art. 98 Abs. 2, b
 Art. 98 Abs. 2, c
 Art. 98 Abs. 3
 Art. 98 Abs. 3
-Art. 98 Abs. 4
 
 721.0
 Beschluss
+28.01.2009
 13.09.2022
 29.10.1997
 24.06.2020
@@ -10501,9 +10507,9 @@ Beschluss
 25.11.2004
 25.11.2004
 17.06.2007
-25.11.2004
 
 Inkrafttreten
+01.09.2009
 01.04.2023
 01.01.1998
 01.08.2020
@@ -10548,7 +10554,6 @@ Inkrafttreten
 01.08.2005
 01.08.2005
 01.01.2008
-01.08.2005
 
 Änderung
 geändert
@@ -10557,35 +10562,12 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 Titel geändert
 geändert
-geändert
-geändert
-aufgehoben
 eingefügt
 geändert
-Titel geändert
-eingefügt
-eingefügt
 geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 Titel geändert
@@ -10593,11 +10575,35 @@ geändert
 geändert
 geändert
 aufgehoben
+eingefügt
 geändert
+Titel geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 
 BAG-Fundstelle
+09-64
 23-015
 97-96
 20-065
@@ -10642,10 +10648,10 @@ BAG-Fundstelle
 05-49
 05-49
 07-103
-05-49
 
 721.0
 Element
+Art. 98 Abs. 4
 Art. 98 Abs. 4
 Art. 98a
 Art. 98a Abs. 5
@@ -10690,10 +10696,10 @@ Art. 104 Abs. 3
 Art. 104 Abs. 5
 Art. 105
 Art. 105
-Art. 107 Abs. 2, a
 
 116
 Beschluss
+25.11.2004
 28.01.2009
 17.06.2007
 24.03.2010
@@ -10738,9 +10744,9 @@ Beschluss
 25.11.2004
 10.11.1993
 25.11.2004
-25.11.2004
 
 Inkrafttreten
+01.08.2005
 01.09.2009
 01.01.2008
 01.11.2010
@@ -10785,9 +10791,9 @@ Inkrafttreten
 01.08.2005
 01.01.1994
 01.08.2005
-01.08.2005
 
 Änderung
+geändert
 geändert
 eingefügt
 geändert
@@ -10832,9 +10838,9 @@ geändert
 eingefügt
 geändert
 aufgehoben
-geändert
 
 BAG-Fundstelle
+05-49
 09-64
 07-103
 10-75
@@ -10879,10 +10885,10 @@ BAG-Fundstelle
 05-49
 1993 d 696 | f 714
 05-49
-05-49
 
 117
 Element
+Art. 107 Abs. 2, a
 Art. 108
 Art. 108 Abs. 2
 Art. 108 Abs. 3
@@ -10927,10 +10933,10 @@ Art. 122 Abs. 2
 Art. 122 Abs. 3
 Art. 122 Abs. 3
 Art. 122 Abs. 3
-Art. 122 Abs. 3
 
 721.0
 Beschluss
+25.11.2004
 17.09.1992
 22.03.1994
 22.03.1994
@@ -10975,9 +10981,9 @@ Beschluss
 17.09.1992
 29.10.1997
 29.10.2008
-24.06.2020
 
 Inkrafttreten
+01.08.2005
 15.12.1992
 01.01.1995
 01.01.1995
@@ -11022,15 +11028,15 @@ Inkrafttreten
 15.12.1992
 01.01.1998
 01.01.2009
-01.08.2020
 
 Änderung
 geändert
-eingefügt
 geändert
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
 Titel geändert
 eingefügt
 Titel geändert
@@ -11046,7 +11052,6 @@ geändert
 Titel geändert
 geändert
 Titel geändert
-geändert
 geändert
 geändert
 geändert
@@ -11072,6 +11077,7 @@ geändert
 geändert
 
 BAG-Fundstelle
+05-49
 1992 d 332 | f 346
 94-76
 94-76
@@ -11116,10 +11122,10 @@ BAG-Fundstelle
 1992 d 332 | f 346
 97-100
 08-123
-20-065
 
 721.0
 Element
+Art. 122 Abs. 3
 Art. 122 Abs. 3
 Art. 122 Abs. 4
 Art. 122 Abs. 4
@@ -11164,10 +11170,10 @@ Art. 137 Abs. 1
 Art. 137 Abs. 2
 Art. 138 Abs. 2
 Art. 138 Abs. 2
-Art. 138 Abs. 3
 
 118
 Beschluss
+24.06.2020
 03.12.2020
 17.09.1992
 29.10.1997
@@ -11212,9 +11218,9 @@ Beschluss
 17.09.1992
 25.11.2004
 17.06.2007
-25.11.2004
 
 Inkrafttreten
+01.08.2020
 01.03.2022
 15.12.1992
 01.01.1998
@@ -11259,9 +11265,9 @@ Inkrafttreten
 15.12.1992
 01.08.2005
 01.01.2008
-01.08.2005
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -11306,9 +11312,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 BAG-Fundstelle
+20-065
 21-081
 1992 d 332 | f 346
 97-100
@@ -11353,10 +11359,10 @@ BAG-Fundstelle
 1992 d 332 | f 346
 05-49
 07-103
-05-49
 
 119
 Element
+Art. 138 Abs. 3
 Art. 138 Abs. 3
 Art. 138 Abs. 4
 Art. 139
@@ -11401,10 +11407,10 @@ Art. 142e
 Art. 142e Abs. 1
 Art. 142e Abs. 2
 Art. 142f
-Art. 143 Abs. 1, e
 
 721.0
 Beschluss
+25.11.2004
 17.06.2007
 18.06.1997
 18.06.1997
@@ -11449,9 +11455,9 @@ Beschluss
 12.09.2019
 12.09.2019
 09.06.2016
-18.06.1997
 
 Inkrafttreten
+01.08.2005
 01.01.2008
 01.01.1998
 01.01.1998
@@ -11496,7 +11502,6 @@ Inkrafttreten
 01.03.2020
 01.03.2020
 01.04.2017
-01.01.1998
 
 Änderung
 geändert
@@ -11506,6 +11511,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 Titel geändert
@@ -11543,9 +11549,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-aufgehoben
 
 BAG-Fundstelle
+05-49
 07-103
 97-130
 97-130
@@ -11590,10 +11596,10 @@ BAG-Fundstelle
 20-011
 20-011
 17-008
-97-130
 
 721.0
 Element
+Art. 143 Abs. 1, e
 Art. 144 Abs. 2, i
 Art. 144 Abs. 2, k
 Art. 144 Abs. 2, k
@@ -11640,6 +11646,7 @@ Art. T4-3
 
 120
 Beschluss
+18.06.1997
 13.09.2022
 04.04.2001
 13.09.2022
@@ -11685,6 +11692,7 @@ Beschluss
 03.12.2020
 
 Inkrafttreten
+01.01.1998
 01.04.2023
 01.11.2001
 01.04.2023
@@ -11730,6 +11738,7 @@ Inkrafttreten
 01.03.2022
 
 Änderung
+aufgehoben
 geändert
 eingefügt
 geändert
@@ -11775,6 +11784,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+97-130
 23-015
 01-65
 23-015
