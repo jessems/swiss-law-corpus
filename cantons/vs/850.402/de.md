@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.402"
 title: "Reglement über die verschiedenen Einrichtungen für die Jugend"
 lang: "de"
-version: "2024-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.402/versions/3344/show_as_json"
+version: "2026-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.402/versions/3651/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19305"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die verschiedenen Einrichtungen für die Jugend \*
 
 (RüvEJ)
 
-vom 09.05.2001 (Stand 01.09.2024)
+vom 09.05.2001 (Stand 01.09.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -94,7 +94,7 @@ beschliesst:
 
 ###### Art. 4c \* Zusammensetzung
 
-<sup>1</sup> Das Jugendparlament setzt sich aus 60 Mitgliedern aus den verschiedenen Bildungseinrichtungen der Sekundarstufe II zusammen, die für ein 2-jähriges Mandat gewählt werden und deren Verteilung im Verhältnis zur Anzahl Schülerinnen und Schüler erfolgt.
+<sup>1</sup> Das Jugendparlament setzt sich aus 65 Mitgliedern aus den verschiedenen Bildungseinrichtungen der Sekundarstufe II zusammen, die für ein 2-jähriges Mandat gewählt werden und deren Verteilung im Verhältnis zur Anzahl Schülerinnen und Schüler erfolgt. \*
 
 <sup>2</sup> Die Mitglieder werden von den Personen in Ausbildung jeweils nach einem schuleigenen Wahlverfahren bestimmt.
 
@@ -627,6 +627,7 @@ CSW BO/Abl. 20/2001
 | 08.11.2023 | 01.09.2023 | Art. 33d | eingefügt | RO/AGS 2023-104 |
 | 21.08.2024 | 01.09.2024 | Art. 4f Abs. 2 | geändert | RO/AGS 2024-090 |
 | 21.08.2024 | 01.09.2024 | Art. 4f Abs. 3 | aufgehoben | RO/AGS 2024-090 |
+| 26.08.2026 | 01.09.2026 | Art. 4c Abs. 1 | geändert | RO/AGS 2026-108 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -641,6 +642,7 @@ CSW BO/Abl. 20/2001
 | Art. 4a | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
 | Art. 4b | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
 | Art. 4c | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 4c Abs. 1 | 26.08.2026 | 01.09.2026 | geändert | RO/AGS 2026-108 |
 | Art. 4d | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
 | Art. 4e | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
 | Art. 4f | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
