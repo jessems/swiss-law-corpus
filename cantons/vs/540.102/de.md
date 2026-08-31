@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "540.102"
 title: "Verordnung betreffend Brandverhütungsmassnahmen"
 lang: "de"
-version: "2008-07-25"
-source: "https://lex.vs.ch/api/fr/texts_of_law/540.102/versions/1447/show_as_json"
+version: "2026-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/540.102/versions/3648/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18876"
 format: "lexwork"
 ---
 
 540.102
 
-Verordnung<br>betreffend Brandverhütungsmassnahmen
+Verordnung<br>betreffend Brandverhütungsmassnahmen \*
 
-vom 12.12.2001 (Stand 25.07.2008)
+(BVMV)
+
+vom 12.12.2001 (Stand 01.09.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -40,7 +42,9 @@ verordnet:
 
 <sup>2</sup> Insbesondere ist es verboten, auf dem Felde dürres Gras oder Gebüsch anzuzünden. \*
 
-<sup>3</sup> Bleiben vorbehalten die Vorschriften und Ausnahmen gemäss dem eidgenössischen Ausführungsgesetz betreffend den Umweltschutz vom 21. Juni 1990 sowie den Beschluss über das Abfallverbrennen im Freien vom 20. Juni 2007. \*
+<sup>3</sup> Bleiben vorbehalten die Vorschriften und Ausnahmen gemäss dem Gesetz über den Umweltschutz (kUSG) sowie den Beschluss über das Abfallverbrennen im Freien. \*
+
+<sup>4</sup> Die Präventions- und Kontrollmassnahmen werden nach dem Grundsatz der Verhältnismässigkeit angewandt, wobei insbesondere das Risiko, die Nutzung der Gebäude und die Anzahl der gefährdeten Personen berücksichtigt werden. \*
 
 ###### Art. 3 Information der Bevölkerung (Art. 6 GSFN)
 
@@ -100,7 +104,7 @@ verordnet:
 
 <sup>4</sup> Die Sicherheitsanlagen müssen periodisch geprüft und so unterhalten werden, dass sie jederzeit einsatzbereit sind. Bei jeder Kontrolle ist von der Firma, welche diese Arbeit ausgeführt hat, eine diesbezügliche Bestätigung auszustellen. Das KAF kann jederzeit Kontrollen durchführen.
 
-###### Art. 8 Periodische Kontrolle (Art. 8 GSFN)
+###### Art. 8 Periodische Kontrolle der Gebäude (Art. 8 GSFN) \*
 
 <sup>1</sup> Die periodischen Inspektionen bezwecken vor allem die Kontrolle:
 
@@ -111,9 +115,11 @@ verordnet:
 - e) der Lagerung von Fahrzeugen und Geräten, die Installation von Maschinen mit Verbrennungsmotoren;
 - f) der Ordnung in den Häusern, vor allen in den Estrichen, um besondere Gefahren auszuschliessen.
 
-<sup>2</sup> Diese Inspektionen erfolgen mit Ausnahme von Einfamilienhäusern mit einem oder zwei Stockwerken mindesten alle fünf Jahre für ausschliessliche Wohngebäude, alle drei Jahre für Gebäude mit Betrieben ohne besondere Gefahren und alljährlich für Gebäude, die der Öffentlichkeit zugänglich sind oder die besondere Gefahren aufweisen. \*
+<sup>2</sup> Die Inspektionen werden bei Gebäuden mit hohem Risiko mindestens jährlich, bei Gebäuden mit mittlerem Risiko mindestens alle 3 Jahre und bei Gebäuden mit geringem Risiko mindestens alle 5 Jahre durchgeführt. Der Dienst legt in einer Richtlinie fest, welche Gebäudekategorien betroffen sind und welche risikobasierten Bewertungskriterien zugrunde gelegt werden. \*
 
-<sup>3</sup> Für Einfamilienhäuser mit einem oder zwei Stockwerken erfolgen periodische Kontrollen gemäss dem Prinzip der Selbstkontrolle durch den Eigentümer aufgrund vom KAF erstellter Checklisten, die durch die Gemeinden abgegeben werden. \*
+<sup>3</sup> Bei bestimmten, in der Richtlinie definierten Gebäudekategorien mit geringem Risiko werden die regelmässigen Kontrollen vom Eigentümer nach dem Prinzip der Selbstkontrolle durchgeführt, auf der Grundlage von Checklisten, die vom KAF erstellt und von den Gemeindeverwaltungen verteilt werden. \*
+
+<sup>3<sup>bis</sup></sup> Unabhängig von der Gebäudekategorie kann der kommunale Sicherheitsbeauftragte Stichprobenkontrollen durchführen. \*
 
 <sup>4</sup> Die periodische Kontrolle ist vorgängig dem Eigentümer anzumelden. Seine Anwesenheit oder die einer von ihm bezeichneten Person ist erforderlich. \*
 
@@ -125,7 +131,7 @@ verordnet:
 
 <sup>8</sup> Ist die Brand- oder Explosionsgefahr besonders gross, werden die notwendigen dringlichen Massnahmen getroffen, namentlich das Verbot zum Feuern, und gegebenenfalls die Einstellung des Betriebes und das Verbot, die Räumlichkeiten zu benutzen. \*
 
-<sup>9</sup> Wenn das KAF für das gleiche Gebäude mehrmals zu Kontrollen herbeigezogen wird, können die zusätzlichen Kontrollen dem Eigentümer verrechnet werden. \*
+<sup>9</sup> Müssen das KAF oder die Gemeinden wiederholt tätig werden – und zwar bereits ab dem dritten Mal bei Kontrollen desselben Gebäudes –, können die zusätzlichen Inspektionen dem Eigentümer in Rechnung gestellt werden. \*
 
 ###### Art. 9 Abnahmekontrolle (Art. 11 GSFN)
 
@@ -179,24 +185,40 @@ CSW BO/Abl. 51/2001
 | 25.06.2008 | 25.07.2008 | Art. 8 Abs. 8 | geändert | BO/Abl. 30/2008 |
 | 25.06.2008 | 25.07.2008 | Art. 8 Abs. 9 | eingefügt | BO/Abl. 30/2008 |
 | 26.06.2008 | 25.07.2008 | Art. 8 Abs. 2 | geändert | BO/Abl. 30/2008 |
+| 19.08.2026 | 01.09.2026 | Erlasstitel | geändert | RO/AGS 2026-103 |
+| 19.08.2026 | 01.09.2026 | Art. 2 Abs. 3 | geändert | RO/AGS 2026-103 |
+| 19.08.2026 | 01.09.2026 | Art. 2 Abs. 4 | eingefügt | RO/AGS 2026-103 |
+| 19.08.2026 | 01.09.2026 | Art. 8 | Titel geändert | RO/AGS 2026-103 |
+| 19.08.2026 | 01.09.2026 | Art. 8 Abs. 2 | geändert | RO/AGS 2026-103 |
+| 19.08.2026 | 01.09.2026 | Art. 8 Abs. 3 | geändert | RO/AGS 2026-103 |
+| 19.08.2026 | 01.09.2026 | Art. 8 Abs. 3<sup>bis</sup> | eingefügt | RO/AGS 2026-103 |
+| 19.08.2026 | 01.09.2026 | Art. 8 Abs. 9 | geändert | RO/AGS 2026-103 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 12.12.2001 | 01.01.2002 | Erstfassung | BO/Abl. 51/2001 |
+| Erlasstitel | 19.08.2026 | 01.09.2026 | geändert | RO/AGS 2026-103 |
 | Art. 2 Abs. 1 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 2 Abs. 2 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 2 Abs. 3 | 25.06.2008 | 25.07.2008 | eingefügt | BO/Abl. 30/2008 |
+| Art. 2 Abs. 3 | 19.08.2026 | 01.09.2026 | geändert | RO/AGS 2026-103 |
+| Art. 2 Abs. 4 | 19.08.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-103 |
 | Art. 3 Abs. 1 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 4 Abs. 1 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 4 Abs. 1, a) | 25.06.2008 | 25.07.2008 | aufgehoben | BO/Abl. 30/2008 |
 | Art. 4 Abs. 1, b) | 25.06.2008 | 25.07.2008 | aufgehoben | BO/Abl. 30/2008 |
+| Art. 8 | 19.08.2026 | 01.09.2026 | Titel geändert | RO/AGS 2026-103 |
 | Art. 8 Abs. 2 | 26.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
+| Art. 8 Abs. 2 | 19.08.2026 | 01.09.2026 | geändert | RO/AGS 2026-103 |
 | Art. 8 Abs. 3 | 25.06.2007 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
+| Art. 8 Abs. 3 | 19.08.2026 | 01.09.2026 | geändert | RO/AGS 2026-103 |
+| Art. 8 Abs. 3<sup>bis</sup> | 19.08.2026 | 01.09.2026 | eingefügt | RO/AGS 2026-103 |
 | Art. 8 Abs. 4 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 8 Abs. 5 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 8 Abs. 6 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 8 Abs. 7 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 8 Abs. 8 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 8 Abs. 9 | 25.06.2008 | 25.07.2008 | eingefügt | BO/Abl. 30/2008 |
+| Art. 8 Abs. 9 | 19.08.2026 | 01.09.2026 | geändert | RO/AGS 2026-103 |
