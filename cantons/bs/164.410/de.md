@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.410"
 title: "Verordnung betreffend Zulagen gemäss § 15a Lohngesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/241003/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/263941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5178"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Lohn und Entschädigungen
 
 Verordnung betreffend Zulagen gemäss § 15a Lohngesetz
 (Zulagenverordnung)
-Vom 3. Dezember 2013 (Stand 1. Januar 2024)
+Vom 3. Dezember 2013 (Stand 1. September 2026)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 15a des Lohngesetzes vom 18. Januar 1995 1) sowie § 38 der Arbeitszeitverordnung
 vom 6. Juli 2004 2),
@@ -112,6 +112,28 @@ sie nicht aufgrund ihrer Funktion einer Alarmorganisation angeschlossen sind und
 Fachbereichsleiterinnen und -leiter, stellvertretende Fachbereichsleiterinnen und -leiter und Dienstchefinnen und -chefs erhalten eine zusätzliche Zulage.
 1
 
+§ 7a *
+
+Aussendienstzulage
+
+Die Angehörigen des Polizeikorps und Mitarbeitende in Ausbildung erhalten für ihre polizeiliche Tätigkeit im Aussendienst eine Aussendienstzulage. Ein entsprechender Anspruch besteht für Mitarbeitende bis und mit Lohnklasse 20.
+2
+Als Aussendienst gilt die polizeiliche Tätigkeit im öffentlichen Raum oder am Einsatz- oder Ereigni sort. Dazu gehören insbesondere die Teilnahme an Einsätzen und Interventionen, Patrouillen- und
+Kontrolltätigkeiten, die Durchführung von Ermittlungs-, Fahndungs-, Verkehrs- und Sicherheitsaufgaben sowie die Begleitung, Überwachung oder Sicherung von Personen, Objekten oder Veranstaltungen.
+3
+Massgebend für die Höhe der Aussendienstzulage ist der jährliche Anteil der im Aussendienst zu
+leistenden Arbeitszeit.
+4
+Bei Teilzeitbeschäftigung wird die Aussendienstzulage im Verhältnis zum Beschäftigungsgrad ausgerichtet.
+5
+Die Kantonspolizei legt gestützt auf die Absätze 1 – 4 die jeweilige Anspruchsberechtigung fest.
+6
+Die Aussendienstzulage wird zusätzlich zu allfälligen Zulagen gemäss der Arbeitszeitverordnung
+ausgerichtet.
+7
+Die Aussendienstzulage wird während der Ferien weiter ausgerichtet. Im Übrigen gilt § 2 Abs. 5.
+1
+
 § 8
 
 Mentoratszulage
@@ -127,7 +149,13 @@ nicht mehr als zwei Lehrpersonen gleichzeitig betreut werden.
 Die Zulage wird nur für den effektiven Betreuungsaufwand gewährt.
 1
 
+2
+
+Lohn und Entschädigungen
+
 § 9
+
+164.410
 
 Zulage für das Erteilen von Nachhilfeunterricht
 
@@ -152,13 +180,7 @@ Ist eine Entlastung nicht möglich, wird eine Zulage gewährt.
 Die Entschädigung erfolgt pauschal pro Stunde Projektmitarbeit. Eine allfällige Vor- und Nachbereitungszeit ist damit abgegolten.
 1
 
-2
-
-Lohn und Entschädigungen
-
 § 11
-
-164.410
 
 Zulage für Pensenlegung
 
@@ -211,7 +233,14 @@ Schulstufe gewährt, für Bibliotheken für Lehrpersonen gelten ein pauschaler A
 Zulage für die Verwaltung von Schulmaterial
 
 Grundsätzlich sind Lehrpersonen für die Betreuung von zusätzlichem Schulmaterial, die umfangmässig über den Berufsauftrag hinausgeht, zu entlasten.
-2
+1
+
+3
+
+Lohn und Entschädigungen
+
+164.410
+
 Für die Verwaltung des Materials nur der eigenen Klasse bzw. Abteilung darf weder eine Zulage
 noch eine Entlastung gewährt werden.
 3
@@ -220,7 +249,7 @@ Ist eine Entlastung nicht möglich, wird eine Zulage gewährt.
 Die Zulage wird für das allgemeine Schulmaterial und die obligatorischen Lehrmittel pro Klasse und
 nach Schulstufe differenziert gewährt. Das Material für Handarbeit und Werkunterricht wird pauschal
 pro ganzjährigen Kurs einer Abteilung gewährt.
-1
+2
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2014 wirksam. Auf denselben Zeitpunkt
@@ -230,12 +259,6 @@ aufgehoben, insbesondere
 – RRB 05/06/66 vom 22. Februar 2005
 – RRB 06/12/31 vom 4. April 2006
 – RRB 08/01/32 vom 8. Januar 2008
-3
-
-Lohn und Entschädigungen
-
-164.410
-
 – Richtlinien des Personalamtes 3) betreffend Behandlung und Vergütung der Zusatzleistungen von
 Projektmitarbeitern vom 12. März 1990.
 
@@ -360,6 +383,26 @@ Inhalt geändert
 
 KB 10.02.2024
 
+08.12.2026
+
+01.09.2026
+
+§ 7a
+
+eingefügt
+
+KB 12.12.2026
+
+08.12.2026
+
+01.09.2026
+
+Anhang 164.410
+
+Inhalt geändert
+
+KB 12.12.2026
+
 bis
 
 5
@@ -389,6 +432,16 @@ Erstfassung
 
 KB 07.12.2013
 
+§ 7a
+
+08.12.2026
+
+01.09.2026
+
+eingefügt
+
+KB 12.12.2026
+
 § 12
 
 06.02.2024
@@ -409,7 +462,7 @@ geändert
 
 KB 10.02.2024
 
-§ 12 Abs. 1bis
+§ 12 Abs. 1
 
 06.02.2024
 
@@ -479,6 +532,18 @@ Inhalt geändert
 
 KB 10.02.2024
 
+Anhang 164.410
+
+08.12.2026
+
+01.09.2026
+
+Inhalt geändert
+
+KB 12.12.2026
+
+bis
+
 6
 
 Anhang 164.410
@@ -489,8 +554,6 @@ Anhang: Zulagenansätze1)
 Zulage
 
 Ansatz (in Fr.)
-
-Bemerkungen
 
 Zulage für ausserordentliches Ausrücken
 
@@ -507,9 +570,11 @@ Schliefzulage
 Schliessdienstzulage
 
 29.20 Pro Stunde
-1’042.00 Pro Kalenderjahr
 
 Zulage KKO (Grundpauschale für die Rufbereitschaft) gemäss § 7 Abs. 1 der Verordnung
+
+1’042.00 Pro Kalenderjahr
+
 Zulage KKO (ggf. zusätzlich zur Rufbereitschaft für Fachbereichsleiterinnen und -leiter,
 deren Stv. und Dienstchefinnen und -chefs) gemäss § 7 Abs. 2 der Verordnung
 
@@ -520,9 +585,22 @@ und -leiter Stv.: 2'084.00
 Dienstchefinnen
 und -chefs: 1'042.00
 
-Mentoratszulage
-
 Pro Kalenderjahr
+
+Aussendienstzulage gemäss § 7a der Verordnung
+
+Bei einem jährlichen
+Aussendienstanteil bis
+und mit 30 Prozent:
+75.00
+Bei einem jährlichen
+Aussendienstanteil über
+30 Prozent: 150.00
+
+Pauschale pro Monat
+anteilmässig zum Beschäftigungsgrad
+
+Mentoratszulage
 
 131.15 Pro Monat und betreuter Person
 183.50 Pro Monat und betreuter Lehramtskandidatin
@@ -545,21 +623,17 @@ Zulage für Pensenlegung
 173.00 (ab 61 Klassen)
 
 Zulage für ausserordentliche Projektmitarbeit
-
-62.50 Pro Stunde
-
 Zulagen für Vereinsdienst
 
-Zulage für Bibliotheksbetreuung
+1)
 
+Bemerkungen
+
+62.50 Pro Stunde
 Vereinshauswartung: Pro Stunde
 38.15
-Koordination:
-39.95
-Bibliothek für Schülerinnen und Schüler:
-125.80 Pro Klasse inkl. Klassenlektüre (Primarschulen)
 
-1) Fassung vom 6. Februar 2024, in Kraft seit 1. Januar 2024 (KB 10.02.2024)
+Fassung vom 8. Dezember 2026, in Kraft seit 1. September 2026 (KB 12.12.2026)
 
 1
 
@@ -573,6 +647,12 @@ Ansatz (in Fr.)
 
 Bemerkungen
 
+Koordination:
+39.95
+Zulage für Bibliotheksbetreuung
+
+Bibliothek für Schülerinnen und Schüler:
+125.80 Pro Klasse inkl. Klassenlektüre (Primarschulen)
 220.35 Pro Klasse inkl. Klassenlektüre (Mittlere
 Schulen)
 188.85 Pro Klasse exkl. Klassenlektüre (Mittlere
@@ -589,6 +669,7 @@ Lehrpersonen:
 200 Bände)
 63.10 Zuschlag pro weitere
 100 Bände (arithmetisch auf- bzw. abrunden)
+
 Zulage für die Verwaltung von Schulmaterial
 
 Allgemeines
