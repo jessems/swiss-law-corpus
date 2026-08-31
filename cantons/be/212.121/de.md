@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.121"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/253426/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262042/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22030"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 212.121
 
 Kantonale Zivilstandsverordnung (KZStV)
-vom 03.11.2021 (Stand 01.01.2022)
+vom 03.11.2021 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 19 des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Zivilgesetzbuches (EG ZGB)1) und die eidgenössische Zivilstandsverordnung vom 28. April 2004 (ZStV)2),
@@ -365,8 +365,7 @@ beschränken sich auf ihren Aufgabenbereich.
 3
 
 Die Datenbearbeitung, -aufbewahrung und -vernichtung in den elektronischen
-Datenbearbeitungssystemen richten sich nach dem Datenschutzgesetz vom
-19. Februar 1986 (KDSG)5).
+Datenbearbeitungssystemen richten sich nach der kantonalen Datenschutzgesetzgebung. *
 
 9 Schlussbestimmungen
 Art. 29 Änderung von Erlassen
@@ -375,21 +374,20 @@ Folgende Erlasse werden geändert:
 1.
 2.
 
-Verordnung vom 20. September 2017 über das Kantons- und Gemeindebürgerrecht (Kantonale Bürgerrechtsverordnung, KBüV)6),
-Einführungsverordnung vom 9. Dezember 2015 zur eidgenössischen Epidemiengesetzgebung (EV EpG)7).
+Verordnung vom 20. September 2017 über das Kantons- und Gemeindebürgerrecht (Kantonale Bürgerrechtsverordnung, KBüV)5),
+Einführungsverordnung vom 9. Dezember 2015 zur eidgenössischen Epidemiengesetzgebung (EV EpG)6).
 
 Art. 30 Aufhebung eines Erlasses
 1
-Die Verordnung vom 3. Juni 2009 über das Zivilstandswesen (ZV) 8) wird aufgehoben.
+Die Verordnung vom 3. Juni 2009 über das Zivilstandswesen (ZV) 7) wird aufgehoben.
 Art. 31 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2022 in Kraft.
+
 5)
 6)
 7)
-8)
 
-BSG 152.04
 BSG 121.111
 BSG 815.122
 BSG 212.121
@@ -412,18 +410,23 @@ genehmigt.
 Änderungstabelle - nach Beschluss
 Beschluss
 03.11.2021
+24.06.2026
 
 Inkrafttreten
 01.01.2022
+01.09.2026
 
 Element
 Erlass
+Art. 28 Abs. 3
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 21-101
+26-047
 
 11
 
@@ -432,18 +435,23 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 28 Abs. 3
 
 Beschluss
 03.11.2021
+24.06.2026
 
 Inkrafttreten
 01.01.2022
+01.09.2026
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 21-101
+26-047
 
 1
 
