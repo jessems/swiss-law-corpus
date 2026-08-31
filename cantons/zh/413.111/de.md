@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.111"
 title: "Mittel- und Berufsschullehrpersonenverordnung"
 lang: "de"
-version: "2026-08-01"
-source: "https://zh.odat.ch/cc/413.111-133.html"
+version: "2026-09-01"
+source: "https://zh.odat.ch/cc/413.111-134.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23159"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,7 +28,7 @@ Soweit diese Verordnung nichts anderes bestimmt, gelten die Personalverordnung[^
 
 # II. Arbeitsverhältnis
 
-###### § 3 Anstellung
+###### § 3[^6] Anstellung
 
 <sup>1</sup> Der Lehrkörper setzt sich zusammen aus:
 
@@ -42,7 +42,9 @@ Soweit diese Verordnung nichts anderes bestimmt, gelten die Personalverordnung[^
 
 <sup>4</sup> Die Anstellung erfolgt unbefristet, sofern die Lehrperson in den Fächern, in denen sie Unterricht erteilt, über einen Hochschulabschluss verfügt und das Diplom für das Höhere Lehramt erworben oder eine andere gleichwertige fachliche und pädagogische Ausbildung abgeschlossen hat und Unterrichtserfahrung von wenigstens einem Jahr aufweist.
 
-<sup>5</sup> Die Anstellung erfolgt befristet, wenn die Lehrperson die Voraussetzungen von Abs. 3 nicht erfüllt oder wenn das Ende des Arbeitsverhältnisses bereits bei der Anstellung feststeht. Sofern die fachliche oder pädagogische Ausbildung nicht abgeschlossen ist, darf die Anstellung insgesamt längstens für sechs Jahre erfolgen.
+<sup>5</sup> Die Anstellung erfolgt befristet, wenn die Lehrperson die Voraussetzungen von Abs. 4 nicht erfüllt oder wenn das Ende des Arbeitsverhältnisses bereits bei der Anstellung feststeht. Sofern die fachliche oder pädagogische Ausbildung nicht abgeschlossen ist, darf die Anstellung insgesamt längstens für sechs Jahre erfolgen.
+
+<sup>6</sup> Für Lehrpersonen an Berufsschulen und Berufsmittelschulen gilt ein Abschluss einer universitären Hochschule oder einer Fachhochschule als Hochschulabschluss gemäss Abs. 4.
 
 ###### § 4 Besondere Aufgaben
 
@@ -56,7 +58,7 @@ Der Regierungsrat regelt das Arbeitsverhältnis der Lehrpersonen an Hauswirtscha
 
 # III. Lohn
 
-###### § 6[^6] Lohnklassen und -stufen
+###### § 6[^7] Lohnklassen und -stufen
 
 <sup>1</sup> Der Einreihungsplan für die Entlöhnung der Lehrpersonen weist sechs Lohnklassen auf.
 
@@ -66,11 +68,11 @@ Der Regierungsrat regelt das Arbeitsverhältnis der Lehrpersonen an Hauswirtscha
 
 <sup>4</sup> Die Lohnhöhe pro Lohnklasse und Lohnstufe ist in Teil B des Anhanges festgelegt.
 
-###### § 6a[^7] Einreihung
+###### § 6a[^8] Einreihung
 
 Die Lehrpersonen werden gemäss Teil A des Anhangs in die Lohnklasse eingereiht.
 
-###### § 7[^6] Einstufung
+###### § 7[^7] Einstufung
 
 <sup>1</sup> Hat eine Lehrperson keine Unterrichts- und Berufserfahrung, wird sie in der Regel in der Lohnstufe 3 (Lohnminimum) eingestuft. Ist die Lehrperson in einer Anlaufstufe eingestuft worden, ist sie innerhalb von zwei Jahren in die Lohnstufe 3 zu führen.
 
@@ -112,7 +114,7 @@ Nach dem Erwerb eines Diploms erfolgt auf Beginn des folgenden Monats die Umteil
 - ohne Fachabschluss: Lohnklasse 17, Stufe 3
 - mit Fachabschluss: an Berufsmittelschulen Lohnklasse 20, Stufe 3 an Berufsschulen Lohnklasse 19, Stufe 3
 
-###### § 11[^8]
+###### § 11[^9]
 
 # IV. Zulagen
 
@@ -130,7 +132,7 @@ Nach dem Erwerb eines Diploms erfolgt auf Beginn des folgenden Monats die Umteil
 
 <sup>2</sup> Für Aufgaben, die eine regelmässige, erhebliche Mehrbelastung mit sich bringen, können Zulagen ausgerichtet oder Entlastungen gewährt werden.
 
-###### § 14[^9] Zulagen für Unterricht in der beruflichen Weiterbildung
+###### § 14[^10] Zulagen für Unterricht in der beruflichen Weiterbildung
 
 <sup>1</sup> Für Unterricht an beruflichen Weiterbildungskursen, der ausserhalb der normalen Arbeitszeit stattfindet, kann das Mittelschul- und Berufsbildungsamt eine Zulage von höchstens 15% der Grundbesoldung festsetzen.
 
@@ -140,7 +142,7 @@ Nach dem Erwerb eines Diploms erfolgt auf Beginn des folgenden Monats die Umteil
 
 ###### § 15 Überführung
 
-<sup>1</sup> Die Überführung erfolgt auf Beginn des Schuljahres 2000/01.
+<sup>1</sup> Die Überführung erfolgt auf Beginn des Schuljahres 2000/ 2001.
 
 <sup>2</sup> Hauptlehrpersonen und Lehrbeauftragte IV und III an Mittelschulen sowie Hauptlehrpersonen an Berufsschulen werden unbefristet gemäss § 3 Abs. 1 lit. c angestellt.
 
@@ -158,23 +160,30 @@ Die Vollendung der für die Dienstaltersgeschenke der semesterweise ernannten Le
 
 ###### § 17 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Genehmigung durch den Kantonsrat[^10] auf Beginn des Herbstsemesters 1999/2000 in Kraft.
+<sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Genehmigung durch den Kantonsrat[^11] auf Beginn des Herbstsemesters 1999/2000 in Kraft.
 
-<sup>2</sup> Für die Seminarien und das Technikum Winterthur Ingenieurschule bleibt die Mittelschullehrerverordnung vom 7. Dezember 1988[^11] und das Mittelschullehrerreglement vom 13. September 1989[^12] in Kraft. Der Regierungsrat erlässt die Überführungsbestimmungen für die Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
+<sup>2</sup> Für die Seminarien und das Technikum Winterthur Ingenieurschule bleibt die Mittelschullehrerverordnung vom 7. Dezember 1988[^12] und das Mittelschullehrerreglement vom 13. September 1989[^13] in Kraft. Der Regierungsrat erlässt die Überführungsbestimmungen für die Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
 
 <sup>3</sup> Für die Landwirtschaftlichen Schulen bleibt die Berufsschullehrerverordnung vom 1. Oktober 1986 in Kraft.
 
 <sup>4</sup> Der Regierungsrat bestimmt den Zeitpunkt der Aufhebung der folgenden Erlasse:
 
-- a. Mittelschullehrerverordnung vom 7. Dezember 1988[^11],
-- b. Berufsschullehrerverordnung vom 1. Oktober 1986[^13],
-- c. Mittelschullehrerreglement vom 13. September 1989[^12].[^7]
+- a. Mittelschullehrerverordnung vom 7. Dezember 1988[^12],
+- b. Berufsschullehrerverordnung vom 1. Oktober 1986[^14],
+- c. Mittelschullehrerreglement vom 13. September 1989[^13].
+
+# Übergangsbestimmungen zur Änderung vom 26. November 2025
+
+(OS 81, 355)
+
+- I. Lehrpersonen mit Fachhochschulabschluss, die im Zeitpunkt des Inkrafttretens der Änderung vom 26. November 2025 befristet an einer Berufsmittelschule angestellt sind und die Voraussetzungen für eine unbefristete Anstellung erfüllen, werden auf diesen Zeitpunkt hin gemäss § 3 Abs. 1 lit. b unbefristet angestellt. § 3 Abs. 5 Satz 1, zweite Variante, bleibt vorbehalten.
+- II. Die Lohneinreihung von Lehrpersonen mit Fachhochschulabschluss, die im Zeitpunkt des Inkrafttretens der Änderung vom 26. November 2025 an einer Berufsmittelschule angestellt sind, wird auf diesen Zeitpunkt hin neu festgelegt. Die Lohnstufe wird aus der bisherigen Einreihung übernommen.
 
 # Anhang zur Mittel- und Berufsschullehrpersonenverordnung (MBVO)[^1]
 
 ## A. Einreihungsplan
 
-(§ 6 a)[^6]
+(§ 6 a)[^7]
 
 Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den Jahresgrundlohn von Lehrpersonen am Mittelschulen, Berufsschulen und Berufsmittelschulen:
 
@@ -182,9 +191,9 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 
 | Klasse 17 | Lehrpersonen ohne Fachabschluss und ohne pädagogische Ausbildung |
 |---|---|
-| Klasse 18 | Lehrpersonen mit Fachabschluss tieferer Stufe als Hochschulabschluss, ohne Lehrdiplom, mit angemessener pädagogischer Ausbildung.<sup>[^14]</sup> |
-| Klasse 19 | a. an Mittelschulen 1. mit Fachabschluss tieferer Stufe als Hochschulabschluss und Ausweis über Lehrbefähigung oder Eidgenössischem Turn- und Sportlehrerdiplom I, Schulmusik I und Zeichnen I 2. mit Lehrdiplom in einem Instrument oder in Sologesang 3.<sup>[^15]</sup> b. an Berufsschulen für Lehrpersonen mit höchstem Fachabschluss und angemessener pädagogischer Ausbildung 1. ohne Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP) oder gleichwertiger Ausbildung 2. ohne Diplom der Universität Zürich für das höhere Lehramt im allgemein bildenden Unterricht der Berufsschulen 3. Fachlehrerdiplom der Universität Zürich |
-| Klasse 20 | a. an Mittelschulen 1. mit Hochschulabschluss ohne Diplom für das Höhere Lehramt (DHL) 2.<sup>[^16]</sup> an Hauswirtschaftskursen der kantonalen Mittelschulen mit Lehrerdiplom im zu unterrichtenden Fach oder mit Fachhochschulabschluss für die Oberstufe oder mit gleichwertiger Ausbildung im zu unterrichtenden Fach |
+| Klasse 18 | Lehrpersonen mit Fachabschluss tieferer Stufe als Hochschulabschluss, ohne Lehrdiplom, mit angemessener pädagogischer Ausbildung.<sup>[^15]</sup> |
+| Klasse 19 | a. an Mittelschulen 1. mit Fachabschluss tieferer Stufe als Hochschulabschluss und Ausweis über Lehrbefähigung oder Eidgenössischem Turn- und Sportlehrerdiplom I, Schulmusik I und Zeichnen I 2. mit Lehrdiplom in einem Instrument oder in Sologesang 3.<sup>[^16]</sup> b. an Berufsschulen für Lehrpersonen mit höchstem Fachabschluss und angemessener pädagogischer Ausbildung 1. ohne Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP) oder gleichwertiger Ausbildung 2. ohne Diplom der Universität Zürich für das höhere Lehramt im allgemein bildenden Unterricht der Berufsschulen 3. Fachlehrerdiplom der Universität Zürich |
+| Klasse 20 | a. an Mittelschulen 1. mit Hochschulabschluss ohne Diplom für das Höhere Lehramt (DHL) 2.<sup>[^17]</sup> an Hauswirtschaftskursen der kantonalen Mittelschulen mit Lehrerdiplom im zu unterrichtenden Fach oder mit Fachhochschulabschluss für die Oberstufe oder mit gleichwertiger Ausbildung im zu unterrichtenden Fach |
 
 - b. an Berufsschulen
   - 1. für berufskundlichen und allgemein bildenden Unterricht mit Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP), Hochschulabschluss oder gleichwertiger Ausbildung
@@ -196,7 +205,7 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 - a. an Mittelschulen
   - 1. mit Hochschulabschluss und Diplom für das Höhere Lehramt (DHL)
   - 2. mit Eidgenössischem Turn- und Sportlehrerdiplom II, Schulmusik II oder Zeichnen II
-  - 3. [^15]
+  - 3. [^16]
 - b. an Berufsmittelschulen und kaufmännischen Berufsschulen
   - 1. für Fächer, bei denen ein abgeschlossenes Hochschulstudium Voraussetzung bildet, mit Diplom für das Höhere Lehramt
   - 2. mit Eidgenössischem Turn- und Sportlehrerdiplom II, die zusätzlich für ein Fach mit abgeschlossenem Hochschulstudium und Diplom für das Höhere Lehramt ausgebildet sind und dieses unterrichten
@@ -220,11 +229,11 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
   - 1. für Fächer, bei denen ein abgeschlossenes Hochschulstudium mit Diplom für das Höhere Lehramt Voraussetzung bildet
   - 2. mit Eidgenössischem Turn- und Sportlehrerdiplom II, für Lehrpersonen, die zusätzlich für ein Fach mit abgeschlossenem Hochschulstudium und Diplom für das Höhere Lehramt ausgebildet sind und dieses unterrichten
 - c. Schulleitungsmitglieder
-- III. [^8]
+- III. [^9]
 
 ## B. Lohnskala
 
-(§ 6)[^17]
+(§ 6)[^18]
 
 |  | Lohnstufen | Klasse<br>17 | Klasse<br>18 | Klasse<br>19 | Klasse<br>20 | Klasse<br>21 | Klasse<br>22 |
 |---|---|---|---|---|---|---|---|
@@ -261,18 +270,19 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den
 [^3]: LS 177.10.
 [^4]: LS 177.11.
 [^5]: LS 177.111.
-[^6]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft seit 1. Januar 2011.
-[^7]: Eingefügt durch RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft seit 1. Januar 2011.
-[^8]: Aufgehoben durch RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft seit 1. Januar 2011.
-[^9]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 224; ABl 2012, 1053). In Kraft seit 1. August 2012.
-[^10]: Genehmigt am 7. Juni 1999.
-[^11]: 30. September 2002 (OS 57, 236).
-[^12]: 30. September 2002 (OS 57, 237).
-[^13]: 16. August 2009 (OS 64, 406).
-[^14]: Fassung gemäss RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
-[^15]: Aufgehoben durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
-[^16]: Fassung gemäss RRB vom 17. Februar 2016 (OS 71, 371; ABl 2016-02-26). In Kraft seit 1. August 2018.
-[^17]: Fassung gemäss RRB vom 24. September 2025 (OS 81,; ABl 2025-10-03). In Kraft seit 1. Januar 2026.
-[^18]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 1006; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
-[^19]: Eingefügt durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
-[^20]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 15; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^6]: Fassung gemäss RRB vom 26. November 2025 (OS 81, 355; ABl 2025-12-12). In Kraft seit 1. September 2026.
+[^7]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft seit 1. Januar 2011.
+[^8]: Eingefügt durch RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft seit 1. Januar 2011.
+[^9]: Aufgehoben durch RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft seit 1. Januar 2011.
+[^10]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 224; ABl 2012, 1053). In Kraft seit 1. August 2012.
+[^11]: Genehmigt am 7. Juni 1999.
+[^12]: 30. September 2002 (OS 57, 236).
+[^13]: 30. September 2002 (OS 57, 237).
+[^14]: 16. August 2009 (OS 64, 406).
+[^15]: Fassung gemäss RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
+[^16]: Aufgehoben durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
+[^17]: Fassung gemäss RRB vom 17. Februar 2016 (OS 71, 371; ABl 2016-02-26). In Kraft seit 1. August 2018.
+[^18]: Fassung gemäss RRB vom 24. September 2025 (OS 81, 9; ABl 2025-10-03). In Kraft seit 1. Januar 2026.
+[^19]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 1006; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
+[^20]: Eingefügt durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In Kraft seit 1. März 2011.
+[^21]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 15; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
