@@ -3,2256 +3,1126 @@ jurisdiction: "VS"
 number: "414.702"
 title: "Verordnung betreffend die Besoldung des Personals der Fachhochschule Westschweiz Valais/Wallis"
 lang: "fr"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/244634/fr"
+version: "2026-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.702/versions/3669/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19606"
-format: "pdf"
+format: "lexwork"
 ---
 
 414.702
 
-Ordonnance
-concernant le traitement du personnel de la
-Haute Ecole Spécialisée de Suisse
-occidentale Valais/Wallis
-du 16.12.2014 (état 01.04.2022)
+Ordonnance<br>concernant le traitement du personnel de la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis \*
+
+(OTP-HES-SO VS)
+
+du 16.12.2014 (état 01.09.2026)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l'article 57 de la Constitution cantonale;
-vu la Convention intercantonale sur la Haute Ecole Spécialisée de Suisse
-occidentale du 26 mai 2011 (HES-SO);
-vu la loi sur la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis
-du 16 novembre 2012;
+
+vu la Convention intercantonale sur la Haute Ecole Spécialisée de Suisse occidentale du 26 mai 2011 (HES-SO);
+
+vu la loi sur la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis du 16 novembre 2012;
+
 vu l'ordonnance concernant le statut du personnel de la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis du 16 décembre 2014;
-sur la proposition du département en charge de la formation, *
+
+sur la proposition du département en charge de la formation, \*
+
 ordonne:
 
-1 Dispositions générales
-Art. 1
+# 1 Dispositions générales
 
-Champ d'application
+###### Art. 1 Champ d'application
 
-La présente ordonnance régit, sous réserve des dispositions spéciales, le
-traitement de toutes les personnes considérées comme employés de la
-Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis (ci-après: la
-HES-SO Valais/Wallis) selon l'article 18 de l'ordonnance concernant le statut
-du personnel de la HES-SO Valais/Wallis du 16 décembre 2014.
-1
+<sup>1</sup> La présente ordonnance régit, sous réserve des dispositions spéciales, le traitement de toutes les personnes considérées comme employés de la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis (ci-après: la HES-SO Valais/Wallis) selon l'article 18 de l'ordonnance concernant le statut du personnel de la HES-SO Valais/Wallis du 16 décembre 2014.
 
-Art. 2
+###### Art. 2 Egalité des sexes
 
-Egalité des sexes
+<sup>1</sup> Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
 
-Dans la présente ordonnance, toute désignation de personne, de statut ou
-de fonction vise indifféremment l'homme ou la femme.
-1
+###### Art. 3 Annonce de changements de situation personnelle
 
-* Tableaux des modifications à la fin du document
+<sup>1</sup> L'employé est tenu d'annoncer immédiatement aux instances concernées tous les changements concernant sa situation personnelle (changement d'adresse, d'état civil, etc.).
 
-1
+###### Art. 4 Partenaires sociaux
 
-414.702
-Art. 3
+<sup>1</sup> Conformément à l'art. 6 de l'ordonnance concernant le statut du personnel de la HES-SO Valais/Wallis du 16 décembre 2014, les associations de personnel reconnues doivent être informées et impliquées de façon préliminaire par la direction générale de la HES-SO Valais/Wallis (ci- après: la direction générale) dans les décisions et dispositions légales ayant un impact notable sur le personnel, notamment en ce qui concerne son traitement.
 
-Annonce de changements de situation personnelle
+<sup>2</sup> Elles sont systématiquement consultées lors de l'augmentation ou de la diminution du traitement selon l'article 7 alinéas 3 et 4 de la présente ordonnance.
 
-L'employé est tenu d'annoncer immédiatement aux instances concernées
-tous les changements concernant sa situation personnelle (changement
-d'adresse, d'état civil, etc.).
-1
+# 2 Traitement des employés
 
-Art. 4
+###### Art. 5 Droit
 
-Partenaires sociaux
+<sup>1</sup> L'employé a droit à un traitement. Celui-ci, à l'exception du treizième salaire et de la prime de performance, est versé à la fin de chaque mois et se compose des postes suivants: \*
 
-Conformément à l'art. 6 de l'ordonnance concernant le statut du personnel
-de la HES-SO Valais/Wallis du 16 décembre 2014, les associations de personnel reconnues doivent être informées et impliquées de façon préliminaire
-par la direction générale de la HES-SO Valais/Wallis (ci- après: la direction
-générale) dans les décisions et dispositions légales ayant un impact notable
-sur le personnel, notamment en ce qui concerne son traitement.
-1
+- a) traitement de base;
+- b) parts d'expérience/augmentation progressive liée à la prestation;
+- c) prime de performance;
+- d) treizième salaire;
+- e) allocations diverses;
+- f) autres indemnités.
 
-Elles sont systématiquement consultées lors de l'augmentation ou de la diminution du traitement selon l'article 7 alinéas 3 et 4 de la présente ordonnance.
-2
+<sup>2</sup> L'employé engagé à temps partiel obtient un traitement correspondant au prorata de cet engagement.
 
-2 Traitement des employés
-Art. 5
+<sup>3</sup> Le cumul des traitements est interdit. Il n'est pas servi de supplément à l'employé qui est appelé, pour une raison quelconque, à fournir une activité dans plusieurs entités de la HES-SO Valais/Wallis. Demeure réservé l'octroi d'une indemnité à fixer par l'autorité d'engagement, si cette activité a un caractère provisoire.
 
-Droit
+###### Art. 6 Naissance et fin de droit au traitement
 
-L'employé a droit à un traitement. Celui-ci, à l'exception du treizième salaire, est versé à la fin de chaque mois et se compose des postes suivants:
-1
+<sup>1</sup> Le droit au traitement prend naissance le jour de l'entrée en fonction et s'éteint le jour de la cessation des rapports de service.
 
-a)
-b)
-c)
-d)
-e)
-f)
+## 2.1 Traitement de base
 
-traitement de base;
-parts d'expérience/augmentation progressive liée à la prestation;
-prime de performance;
-treizième salaire;
-allocations diverses;
-autres indemnités.
+###### Art. 7 Echelle des traitements
 
-L'employé engagé à temps partiel obtient un traitement correspondant au
-prorata de cet engagement.
-2
+<sup>1</sup> Le traitement de base des membres du personnel administratif et technique ainsi que du corps intermédiaire est fixé dans une échelle des traitements, laquelle fait partie intégrante de la présente ordonnance (annexe 1).
 
-Le cumul des traitements est interdit. Il n'est pas servi de supplément à
-l'employé qui est appelé, pour une raison quelconque, à fournir une activité
-dans plusieurs entités de la HES-SO Valais/Wallis. Demeure réservé l'octroi
-d'une indemnité à fixer par l'autorité d'engagement, si cette activité a un caractère provisoire.
-3
+<sup>2</sup> Le traitement de base du corps professoral et de la direction générale est fixé dans une échelle des traitements, laquelle fait partie intégrante de la présente ordonnance (annexe 2).
 
-2
+<sup>3</sup> Selon la situation financière et économique de la HES-SO Valais/Wallis, l'autorité d'engagement peut augmenter ou diminuer d'une manière adéquate le traitement de base jusqu'à un maximum de cinq pour cent.
 
-414.702
-Art. 6
+<sup>4</sup> En cas de modification du traitement de base selon l'alinéa 3 du présent article, et selon la situation financière de l'établissement, un rattrapage en tout ou en partie peut être effectué sur décision de l'autorité d'engagement, sans compensation.
 
-Naissance et fin de droit au traitement
+###### Art. 8 Traitement versé en cas de maladie
 
-Le droit au traitement prend naissance le jour de l'entrée en fonction et
-s'éteint le jour de la cessation des rapports de service.
-1
+<sup>1</sup> Les absences pour cause de maladie doivent être justifiées par un certificat médical après 3 jours d'absence. \*
 
-2.1 Traitement de base
-Art. 7
+<sup>2</sup> La HES-SO Valais/Wallis conclut une assurance pour perte de gain en cas de maladie (APG) pour l'ensemble de son personnel cité à l'article 1 de la présente ordonnance.
 
-Echelle des traitements
+<sup>3</sup> Les cotisations sont réparties de manière paritaire entre l'employé et l'employeur.
 
-Le traitement de base des membres du personnel administratif et technique ainsi que du corps intermédiaire est fixé dans une échelle des traitements, laquelle fait partie intégrante de la présente ordonnance (annexe 1).
-1
+<sup>4</sup> Le traitement est servi dans son intégralité pour une durée de 720 jours.
 
-Le traitement de base du corps professoral et de la direction générale est
-fixé dans une échelle des traitements, laquelle fait partie intégrante de la
-présente ordonnance (annexe 2).
-2
+<sup>5</sup> Pour les employés engagés pour une durée déterminée, les prestations sont servies pour la durée du contrat mais au maximum pour une durée de 720 jours. \*
 
-Selon la situation financière et économique de la HES-SO Valais/Wallis,
-l'autorité d'engagement peut augmenter ou diminuer d'une manière adéquate le traitement de base jusqu'à un maximum de cinq pour cent.
-3
+<sup>6</sup> Les prestations d'assurance appartiennent à l'employeur.
 
-En cas de modification du traitement de base selon l'alinéa 3 du présent
-article, et selon la situation financière de l'établissement, un rattrapage en
-tout ou en partie peut être effectué sur décision de l'autorité d'engagement,
-sans compensation.
-4
+<sup>7</sup> Après la fin des prestations salariales prévues aux alinéas 2, 3, 4 et 5, les dispositions correspondantes de la Caisse de prévoyance sont applicables.
 
-Art. 8
+###### Art. 9 Traitement versé en cas d'accident
 
-Traitement versé en cas de maladie
+<sup>1</sup> La HES-SO Valais/Wallis conclut une assurance pour perte de gain en cas d'accident (APG) pour l'ensemble de son personnel cité à l'article 1 de la présente ordonnance.
 
-Les absences pour cause de maladie doivent être justifiées par une déclaration de maladie (déclaration médicale après trois jours d'absence).
-1
+<sup>1<sup>bis</sup></sup> Les absences pour cause d’accident doivent être justifiées par un certificat médical après 3 jours d'absence. \*
 
-La HES-SO Valais/Wallis conclut une assurance pour perte de gain en cas
-de maladie (APG) pour l'ensemble de son personnel cité à l'article 1 de la
-présente ordonnance.
-2
+<sup>2</sup> Le traitement est servi dans son intégralité pour une durée de 720 jours.
 
-Les cotisations sont réparties de manière paritaire entre l'employé et l'employeur.
-3
+<sup>3</sup> Pour les employés engagés pour une durée déterminée, les prestations sont servies pour la durée du contrat mais au maximum pour une durée de 720 jours. \*
 
-4
+<sup>4</sup> Les prestations d'assurance appartiennent à l'employeur.
 
-Le traitement est servi dans son intégralité pour une durée de 720 jours.
+<sup>5</sup> Après la fin des prestations salariales prévues aux alinéas précédents, les dispositions correspondantes de l’assurance accident et de la Caisse de prévoyance sont applicables. \*
 
-Pour les employés engagés pour une durée déterminée, les prestations
-sont servies pour la durée du contrat mais au maximum pour une durée de
-720 jours. *
-5
+###### Art. 10 Rapports avec les rentes AI
 
-6
+<sup>1</sup> Lorsque l'employé bénéficie d'une rente de l'assurance invalidité fédérale (AI) le traitement est réduit ou supprimé en conséquence.
 
-Les prestations d'assurance appartiennent à l'employeur.
+<sup>2</sup> En cas d'attribution des rentes de l'AI avec effet rétroactif, la HES-SO Valais/Wallis peut exiger le versement de ces rentes dans la mesure où elle a servi un traitement durant la période concernée.
 
-3
+###### Art. 11 Renchérissement
 
-414.702
-Après la fin des prestations salariales prévues aux alinéas 2, 3, 4 et 5, les
-dispositions correspondantes de la Caisse de prévoyance sont applicables.
-7
+<sup>1</sup> Les éléments du traitement, à l'exception des allocations diverses et des indemnités, sont en principe adaptés au renchérissement une fois par an, le 1<sup>er</sup> janvier, sur la base de la décision du Conseil d'Etat correspondante pour son personnel.
 
-Art. 9
+<sup>2</sup> Si la situation du ménage financier de la HES-SO Valais/Wallis l'exige, l'autorité d'engagement peut décider, à titre exceptionnel, de ne pas verser tout ou partie de l'allocation de renchérissement.
 
-Traitement versé en cas d'accident
+<sup>3</sup> L'adaptation au renchérissement non effectuée peut, selon la situation financière de l'établissement et dans le cadre du processus budgétaire, faire l'objet d'un rattrapage en tout ou en partie, sans compensation. \*
 
-La HES-SO Valais/Wallis conclut une assurance pour perte de gain en cas
-d'accident (APG) pour l'ensemble de son personnel cité à l'article 1 de la
-présente ordonnance.
-1
+## 2.2 Procédure d'appréciation des prestations et du comportement
 
-Les absences pour cause d’accident doivent être justifiées par une déclaration d’accident (déclaration médicale après 3 jours d’absence). *
-1bis
+###### Art. 12 Définition et buts
 
-2
+<sup>1</sup> Le personnel d'enseignement et de recherche et le personnel administratif et technique sont soumis à la procédure d'appréciation des prestations et du comportement.
 
-Le traitement est servi dans son intégralité pour une durée de 720 jours.
+<sup>2</sup> La procédure d'appréciation des membres de la direction générale est définie par le département en charge de la formation.
 
-Pour les employés engagés pour une durée déterminée, les prestations
-sont servies pour la durée du contrat mais au maximum pour une durée de
-720 jours. *
-3
+<sup>3</sup> L'appréciation des prestations et du comportement est un instrument de conduite des ressources humaines.
 
-4
+<sup>4</sup> Elle vise principalement à:
 
-Les prestations d'assurance appartiennent à l'employeur.
+- a) déterminer le degré de réalisation des tâches;
+- b) déceler les potentialités, les besoins de formation et de perfectionnement, ainsi que les possibilités d'évolution de carrière et de mobilité professionnelle;
+- c) favoriser la responsabilisation à tous les niveaux hiérarchiques;
+- d) accroître l'efficience du personnel en développant les compétences et la motivation, dans le cadre d'une gestion prévisionnelle des compétences.
 
-Après la fin des prestations salariales prévues aux alinéas précédents, les
-dispositions correspondantes de l’assurance accident et de la Caisse de
-prévoyance sont applicables. *
-5
+<sup>5</sup> Pour les membres du corps intermédiaire et du personnel administratif et technique, l'appréciation permet d'autre part l'application d'un système individualisé de traitement basé sur la performance.
 
-Art. 10
+###### Art. 13 Principe et procédure
 
-Rapports avec les rentes AI
+<sup>1</sup> Une fois par année, les supérieurs hiérarchiques procèdent à l'appréciation individuelle des prestations et du comportement de leurs collaborateurs. Les appréciateurs acquièrent les compétences au travers de cours de formation y relatifs.
 
-Lorsque l'employé bénéficie d'une rente de l'assurance invalidité fédérale
-(AI) le traitement est réduit ou supprimé en conséquence.
-1
+<sup>2</sup> En cas de manquement ou d'insuffisance dans les prestations, l'appréciateur a l'obligation de procéder en cours de période à une appréciation intermédiaire. L'appréciation intermédiaire revêt un caractère obligatoire si l'employé le demande.
 
-En cas d'attribution des rentes de l'AI avec effet rétroactif, la HES-SO Valais/Wallis peut exiger le versement de ces rentes dans la mesure où elle a
-servi un traitement durant la période concernée.
-2
+<sup>3</sup> L'appréciation est communiquée à l'employé lors d'un entretien au cours duquel l'employé fait valoir ses observations. Durant cet entretien, les éléments suivants doivent, en principe, également être discutés:
 
-Art. 11
+- a) la réalisation des objectifs fixés et les écarts;
+- b) l'évaluation des prestations et du comportement ainsi que des écarts;
+- c) les éventuelles mesures à prendre;
+- d) la détermination des objectifs futurs;
+- e) la satisfaction de l'employé.
 
-Renchérissement
+<sup>4</sup> En cas de transfert ou de promotion, au moment de l'appréciation, c'est le nouveau supérieur direct qui est responsable de celle-ci, en collaboration avec l'ancien supérieur direct.
 
-Les éléments du traitement, à l'exception des allocations diverses et des
-indemnités, sont en principe adaptés au renchérissement une fois par an, le
-1er janvier, sur la base de la décision du Conseil d'Etat correspondante pour
-son personnel.
-1
+<sup>5</sup> L'employé travaillant dans plusieurs unités fait l'objet d'une appréciation dans chaque unité. L'importance de chaque appréciation est fixée en fonction du taux d'activité et le résultat est reporté sur un seul formulaire d'appréciation.
 
-Si la situation du ménage financier de la HES-SO Valais/Wallis l'exige, l'autorité d'engagement peut décider, à titre exceptionnel, de ne pas verser tout
-ou partie de l'allocation de renchérissement.
-2
+<sup>6</sup> Le formulaire d'appréciation est validé par voie électronique par le ou les appréciateur(s) et l'employé. Par sa validation, ce dernier confirme qu'il a pris connaissance de l'appréciation et que l'entretien d'appréciation a eu lieu. Tant que cette formalité n'est pas remplie, il n'est pas statué sur les incidences salariales de l'appréciation. \*
 
-L'adaptation au renchérissement non effectuée peut, selon la situation financière de l'établissement, faire l'objet d'un rattrapage en tout ou en partie,
-sans compensation.
-3
+###### Art. 14 Demande de réexamen
 
-4
+<sup>1</sup> Dans le délai de dix jours à compter de l'entretien d'appréciation, l'employé peut adresser une demande écrite de réexamen à l'autorité d'engagement. Celle-ci, sous réserve de la question du respect de l'enveloppe budgétaire, statue en dernière instance après avoir entendu l'employé, qui peut, à sa demande, être accompagné. L'autorité d'engagement peut déléguer le réexamen du cas à un groupe de travail désigné par ses soins.
 
-414.702
-2.2 Procédure d'appréciation des prestations et du comportement
-Art. 12
+###### Art. 15 Echelle d'appréciation pour le corps intermédiaire et le personnel administratif et technique
 
-Définition et buts
+<sup>1</sup> L'échelle d'appréciation pour chaque critère va de A+ à C et s'établit comme suit:
 
-Le personnel d'enseignement et de recherche et le personnel administratif
-et technique sont soumis à la procédure d'appréciation des prestations et du
-comportement.
-1
+- a) A+: exigences du poste nettement dépassées;
+- b) A: exigences du poste satisfaites ou même partiellement dépassées;
+- c) B: exigences du poste partiellement satisfaites;
+- d) C: exigences du poste non satisfaites.
 
-La procédure d'appréciation des membres de la direction générale est définie par le département en charge de la formation.
-2
+###### Art. 16 Appréciation particulière et appréciation générale pour le corps intermédiaire et le personnel administratif et technique
 
-L'appréciation des prestations et du comportement est un instrument de
-conduite des ressources humaines.
-3
+<sup>1</sup> Pour tous les critères et pour chaque sous-critère retenus il est établi une appréciation particulière qui se fait en échelon entier (A+, A, B ou C).
 
-4
+<sup>2</sup> L'appréciation générale correspond à la moyenne des appréciations particulières et se fait en échelon entier (A+, A, B ou C).
 
-Elle vise principalement à:
+###### Art. 17 Compétence
 
-a)
-b)
+<sup>1</sup> L'autorité d'engagement approuve l'attribution de l'augmentation progressive liée à la prestation.
 
-c)
-d)
+## 2.3 Parts d'expérience et augmentation progressive liée à la prestation
 
-déterminer le degré de réalisation des tâches;
-déceler les potentialités, les besoins de formation et de perfectionnement, ainsi que les possibilités d'évolution de carrière et de mobilité
-professionnelle;
-favoriser la responsabilisation à tous les niveaux hiérarchiques;
-accroître l'efficience du personnel en développant les compétences et
-la motivation, dans le cadre d'une gestion prévisionnelle des compétences.
+###### Art. 18 Augmentation initiale
 
-Pour les membres du corps intermédiaire et du personnel administratif et
-technique, l'appréciation permet d'autre part l'application d'un système individualisé de traitement basé sur la performance.
-5
+<sup>1</sup> L'augmentation initiale concernant un employé nouvellement engagé est fixée comme suit:
 
-Art. 13
+- a) activité antérieure identique ou analogue: 2 pour cent par an;
+- b) activité antérieure partiellement comparable: 1 pour cent par an;
+- c) activité antérieure sans rapport et les années consacrées à l'éducation des enfants: 0.5 pour cent par an.
 
-Principe et procédure
+<sup>2</sup> Les fractions d'années, calculées par mois, sont prises en compte proportionnellement.
 
-Une fois par année, les supérieurs hiérarchiques procèdent à l'appréciation
-individuelle des prestations et du comportement de leurs collaborateurs. Les
-appréciateurs acquièrent les compétences au travers de cours de formation
-y relatifs.
-1
+<sup>3</sup> Le total final est arrondi au demi supérieur.
 
-En cas de manquement ou d'insuffisance dans les prestations, l'appréciateur a l'obligation de procéder en cours de période à une appréciation intermédiaire. L'appréciation intermédiaire revêt un caractère obligatoire si l'employé le demande.
-2
+<sup>4</sup> Un règlement fixant les modalités relatives au calcul de l'augmentation initiale est édicté par la direction générale. Il précise notamment la prise en compte des activités antérieures à temps partiel.
 
-L'appréciation est communiquée à l'employé lors d'un entretien au cours
-duquel l'employé fait valoir ses observations. Durant cet entretien, les éléments suivants doivent, en principe, également être discutés:
-3
+###### Art. 19 Enveloppe budgétaire
 
-a)
+<sup>1</sup> La direction générale répartit, dans le cadre des disponibilités budgétaires, les enveloppes budgétaires aux différentes entités de l'établissement pour l'augmentation progressive liée à la prestation et pour la prime de performance.
 
-la réalisation des objectifs fixés et les écarts;
-5
+<sup>2</sup> Les parts d'expérience du corps professoral et de la direction générale sont budgétisées et attribuées en principe automatiquement, conformément aux articles 13 et 14 de la présente ordonnance.
 
-414.702
-b)
-c)
-d)
-e)
+###### Art. 20 Parts d'expérience du corps professoral
 
-l'évaluation des prestations et du comportement ainsi que des écarts;
-les éventuelles mesures à prendre;
-la détermination des objectifs futurs;
-la satisfaction de l'employé.
+<sup>1</sup> Pour le corps professoral, l'évolution cumulative des parts d'expérience peut intervenir jusqu'à la limite du traitement maximum de 145 pour cent.
 
-En cas de transfert ou de promotion, au moment de l'appréciation, c'est le
-nouveau supérieur direct qui est responsable de celle-ci, en collaboration
-avec l'ancien supérieur direct.
-4
+<sup>2</sup> Au 1<sup>er</sup> septembre de chaque année, il est en principe attribué aux membres du corps professoral, selon décision de la direction générale, une part d'expérience, conformément au barème suivant :
 
-L'employé travaillant dans plusieurs unités fait l'objet d'une appréciation
-dans chaque unité. L'importance de chaque appréciation est fixée en fonction du taux d'activité et le résultat est reporté sur un seul formulaire d'appréciation.
-5
+- a) 2.5 pour cent du traitement de base jusqu'à 135 pour cent;
+- b) ensuite, 1 pour cent jusqu'à 145 pour cent.
 
-Le formulaire d'appréciation est signé par le ou les appréciateur(s) et l'employé. Par sa signature, ce dernier confirme qu'il a pris connaissance de
-l'appréciation et que l'entretien d'appréciation a eu lieu. Tant que cette for malité n'est pas remplie, il n'est pas statué sur les incidences salariales de
-l'appréciation.
-6
+<sup>3</sup> Les membres du corps professoral dont le total des parts d'expérience se situe entre 32.5 pour cent et 34 pour cent reçoivent l'année suivante une part d'expérience calculée de manière à ce que le total des parts d'expérience atteigne 35 pour cent. Les membres du corps professoral dont le total des parts d'expérience se situe entre 34 pour cent et 35 pour cent reçoivent l'année suivante une part d'expérience de 1 pour cent. Demeure réservé le cas de l'application d'un coefficient selon l'article 17 de la présente ordonnance.
 
-Art. 14
+<sup>4</sup> En cas d'insuffisance avérée lors de l'entretien d'appréciation, l'autorité d'engagement peut réduire ou supprimer l'évolution des parts d'expérience.
 
-Demande de réexamen
+<sup>5</sup> La direction générale peut adapter le système de rémunération en le liant à la prestation.
 
-Dans le délai de dix jours à compter de l'entretien d'appréciation, l'employé
-peut adresser une demande écrite de réexamen à l'autorité d'engagement.
-Celle-ci, sous réserve de la question du respect de l'enveloppe budgétaire,
-statue en dernière instance après avoir entendu l'employé, qui peut, à sa demande, être accompagné. L'autorité d'engagement peut déléguer le réexamen du cas à un groupe de travail désigné par ses soins.
-1
+<sup>6</sup> L'évolution des parts d'expérience débute au 1<sup>er</sup> septembre de l'année académique suivant l'entrée en fonction, à condition que celle-ci soit intervenue au plus tard six mois avant le début de celle-là.
 
-Art. 15
+###### Art. 21 Parts d'expérience de la direction générale
 
-Echelle d'appréciation pour le corps intermédiaire et le personnel administratif et technique
+<sup>1</sup> Pour le directeur de la HES-SO Valais/Wallis, l'évolution cumulative des parts d'expérience peut intervenir jusqu'à la limite du traitement maximum de 118 pour cent.
 
-L'échelle d'appréciation pour chaque critère va de A+ à C et s'établit
-comme suit:
-1
+<sup>2</sup> Pour les directeurs des Hautes Ecoles, l'évolution cumulative des parts d'expérience peut intervenir jusqu'à la limite du traitement maximum de 115 pour cent.
 
-a)
-b)
-c)
-d)
+<sup>3</sup> Au 1<sup>er</sup> septembre de chaque année, il est en principe attribué aux membres de la direction générale, une part d'expérience, conformément au barème suivant:
 
-6
+- a) 0.5 pour cent du traitement de base jusqu'à 105 pour cent;
+- b) ensuite, 1 pour cent jusqu'au maximum selon les alinéas 1 et 2 du présent article.
 
-A+: exigences du poste nettement dépassées;
-A: exigences du poste satisfaites ou même partiellement dépassées;
-B: exigences du poste partiellement satisfaites;
-C: exigences du poste non satisfaites.
+<sup>4</sup> Demeure réservé le cas de l'application d'un coefficient selon l'article 17 de la présente ordonnance.
 
-414.702
-Art. 16
+<sup>5</sup> L'évolution des parts d'expérience débute au 1<sup>er</sup> septembre de l'année académique suivant l'entrée en fonction, à condition que celle-ci soit intervenue au plus tard six mois avant le début de celle-là.
 
-Appréciation particulière et appréciation générale pour le corps
-intermédiaire et le personnel administratif et technique
+###### Art. 22 Augmentation progressive liée à la prestation du corps intermédiaire et du personnel administratif et technique
 
-Pour tous les critères et pour chaque sous-critère retenus il est établi une
-appréciation particulière qui se fait en échelon entier (A+, A, B ou C).
-1
+<sup>1</sup> Pour les membres du corps intermédiaire et du personnel administratif et technique, l'évolution cumulative de l'augmentation progressive liée à la prestation peut intervenir jusqu'à la limite du traitement maximum de 140 pour cent.
 
-L'appréciation générale correspond à la moyenne des appréciations particulières et se fait en échelon entier (A+, A, B ou C).
-2
+<sup>2</sup> Au 1<sup>er</sup> janvier de chaque année, il est attribué à l'employé, selon décision de la direction générale, sur proposition des supérieurs hiérarchiques, et dans le cadre de l'enveloppe budgétaire, une augmentation progressive liée à la prestation sur la base du résultat de l'appréciation générale de l'année précédente, conformément au barème suivant:
 
-Art. 17
+| Appréciation générale | Augmentation progressive (arrondie au dixième) |
+|---|---|
+| A+ | 2.5 - 3.0% |
+| A | 1.5 - 2.5% |
+| B | 0 - 1.5% |
+| C | 0% |
 
-Compétence
+<sup>3</sup> Lors de toute nouvelle classification, l'employé conserve en principe les augmentations acquises.
 
-L'autorité d'engagement approuve l'attribution de l'augmentation progressive liée à la prestation.
-1
+<sup>4</sup> L'évolution de l'augmentation progressive liée à la prestation débute au 1<sup>er</sup> janvier de l'année suivant l'entrée en fonction, à condition que celle-ci soit intervenue au plus tard le 30 juin.
 
-2.3 Parts d'expérience et augmentation progressive liée à la prestation
-Art. 18
+###### Art. 23 Coefficient
 
-Augmentation initiale
+<sup>1</sup> Si la situation du ménage financier de la HES-SO Valais/Wallis l'exige, la direction générale peut appliquer aux taux des parts d'expérience, respectivement de l'augmentation liée à la prestation, de l'ensemble du personnel de l'établissement un coefficient de 0.6 à 1.4. Sauf décision contraire, le coefficient déterminant est 1.
 
-L'augmentation initiale concernant un employé nouvellement engagé est
-fixée comme suit:
-1
+## 2.4 Prime de performance pour le corps intermédiaire et le personnel administratif et technique
 
-a)
-b)
-c)
+###### Art. 24 Définition et principe
 
-activité antérieure identique ou analogue: 2 pour cent par an;
-activité antérieure partiellement comparable: 1 pour cent par an;
-activité antérieure sans rapport et les années consacrées à l'éducation
-des enfants: 0.5 pour cent par an.
+<sup>1</sup> Une fois le traitement maximum atteint, l'employé peut bénéficier d'une prime de performance sur la base de ses prestations et de son comportement (qualification).
 
-Les fractions d'années, calculées par mois, sont prises en compte proportionnellement.
-2
+<sup>2</sup> La prime de performance est fixée pour chaque année sur la base de l'appréciation de l'année précédente.
 
-3
+<sup>3</sup> L'attribution de la prime de performance évaluée chaque année ne constitue pas un droit acquis.
 
-Le total final est arrondi au demi supérieur.
+<sup>4</sup> La prime de performance est une composante salariale versée prorata temporis, pour une moitié en janvier, et l'autre moitié en juin. \*
 
-Un règlement fixant les modalités relatives au calcul de l'augmentation initiale est édicté par la direction générale. Il précise notamment la prise en
-compte des activités antérieures à temps partiel.
-4
+<sup>5</sup> Les dispositions de CPVAL concernant les cotisations liées à la prime de performance demeurent réservées.
 
-Art. 19
+###### Art. 25 Conditions
 
-Enveloppe budgétaire
+<sup>1</sup> A droit à une prime de performance le membre du corps intermédiaire ou du personnel administratif et technique qui, au 1<sup>er</sup> janvier d'une année, satisfait aux conditions cumulatives suivantes:
 
-La direction générale répartit, dans le cadre des disponibilités budgétaires,
-les enveloppes budgétaires aux différentes entités de l'établissement pour
-l'augmentation progressive liée à la prestation et pour la prime de performance.
-1
+- a) être en fonction depuis un an au moins;
+- b) avoir atteint avant le 1<sup>er</sup> janvier le traitement maximum de 140 pour cent;
+- c) avoir obtenu une appréciation suffisante.
 
-Les parts d'expérience du corps professoral et de la direction générale sont
-budgétisées et attribuées en principe automatiquement, conformément aux
-articles 13 et 14 de la présente ordonnance.
-2
+<sup>2</sup> Exceptionnellement, l'employé, dont la dernière augmentation progressive liée à la prestation ne peut être accordée intégralement en raison de la limite maximale de 140 pour cent, a droit, l'année où cette limite est atteinte, et toutes autres conditions réunies, à une prime de performance dont le pourcentage correspond à celui de la partie non servie de l'augmentation progressive.
 
-7
+<sup>3</sup> En cas de contestation, s'applique la même procédure que celle valant pour l'attribution de l'augmentation progressive.
 
-414.702
-Art. 20
+###### Art. 26 Base de calcul
 
-Parts d'expérience du corps professoral
+<sup>1</sup> La prime de performance est calculée sur le traitement de base et l'augmentation progressive liée à la prestation, selon décision de l'autorité d'engagement, et dans le cadre de l'enveloppe budgétaire fixée, selon le barème suivant:
 
-Pour le corps professoral, l'évolution cumulative des parts d'expérience
-peut intervenir jusqu'à la limite du traitement maximum de 145 pour cent.
-1
+| Appréciation Générale | Prime de performence (arrondie au dixième) |
+|---|---|
+| A+ | 5.0 - 7.0% |
+| A | 2.5 - 5.0% |
+| B | 0/2.0 - 2.5% |
+| C | 0% |
 
-Au 1er septembre de chaque année, il est en principe attribué aux membres
-du corps professoral, selon décision de la direction générale, une part d'expérience, conformément au barème suivant :
-2
+<sup>2</sup> En cas de promotion, la prime de performance est limitée à un taux maximum de quatre pour cent jusqu'à la fin de l'année civile en cours, ainsi que durant l'année civile suivante si la promotion est intervenue après le 30 juin. Durant cette période, le traitement antérieur est, en tous les cas, garanti.
 
-a)
-b)
+<sup>3</sup> En fonction de la situation du ménage financier de l'établissement, l'autorité d'engagement peut appliquer au barème de l'alinéa 1 un coefficient de 0.6 à 1.4. Sauf décision contraire, le coefficient est 1.
 
-2.5 pour cent du traitement de base jusqu'à 135 pour cent;
-ensuite, 1 pour cent jusqu'à 145 pour cent.
+###### Art. 27 Retrait
 
-Les membres du corps professoral dont le total des parts d'expérience se
-situe entre 32.5 pour cent et 34 pour cent reçoivent l'année suivante une
-part d'expérience calculée de manière à ce que le total des parts d'expérience atteigne 35 pour cent. Les membres du corps professoral dont le total
-des parts d'expérience se situe entre 34 pour cent et 35 pour cent reçoivent
-l'année suivante une part d'expérience de 1 pour cent. Demeure réservé le
-cas de l'application d'un coefficient selon l'article 17 de la présente ordonnance.
-3
+<sup>1</sup> En cas de manquement, la prime de performance attribuée pour une année est réduite ou supprimée, sur proposition de la hiérarchie, par décision de l'autorité d'engagement. L'employé doit être entendu.
 
-En cas d'insuffisance avérée lors de l'entretien d'appréciation, l'autorité
-d'engagement peut réduire ou supprimer l'évolution des parts d'expérience.
-4
+###### Art. 28 Compétence
 
-La direction générale peut adapter le système de rémunération en le liant à
-la prestation.
-5
+<sup>1</sup> L'autorité d'engagement approuve l'attribution des primes de performance.
 
-L'évolution des parts d'expérience débute au 1 er septembre de l'année académique suivant l'entrée en fonction, à condition que celle-ci soit intervenue
-au plus tard six mois avant le début de celle-là.
-6
+## 2.5 Treizième salaire
 
-Art. 21
+###### Art. 29 Treizième salaire
 
-Parts d'expérience de la direction générale
+<sup>1</sup> En sus de son traitement annuel, l'employé a droit à un treizième salaire.
 
-Pour le directeur de la HES-SO Valais/Wallis, l'évolution cumulative des
-parts d'expérience peut intervenir jusqu'à la limite du traitement maximum de
-118 pour cent.
-1
+<sup>2</sup> Ce dernier est égal au douzième du traitement annuel, composé:
 
-Pour les directeurs des Hautes Ecoles, l'évolution cumulative des parts
-d'expérience peut intervenir jusqu'à la limite du traitement maximum de 115
-pour cent.
-2
+- a) du traitement de base;
+- b) de l'augmentation progressive ou des parts d'expérience.
 
-Au 1er septembre de chaque année, il est en principe attribué aux membres
-de la direction générale, une part d'expérience, conformément au barème
-suivant:
-3
+<sup>3</sup> Il est versé au mois de décembre.
 
-a)
-b)
+## 2.6 Allocations diverses
 
-8
+###### Art. 30 Traitement versé en cas de maternité \*
 
-0.5 pour cent du traitement de base jusqu'à 105 pour cent;
-ensuite, 1 pour cent jusqu'au maximum selon les alinéas 1 et 2 du présent article.
+<sup>1</sup> En cas de maternité, le droit au traitement court durant seize semaines, pour autant que les rapports de service se poursuivent au moins six mois après l'accouchement.
 
-414.702
-Demeure réservé le cas de l'application d'un coefficient selon l'article 17 de
-la présente ordonnance.
-4
+<sup>1<sup>bis</sup></sup> Lors de l'hospitalisation prolongée du nouveau-né, le traitement est prolongé conformément à la durée prévue à l'article 16c alinéa 3 LAPG, pour autant que les conditions soient remplies. \*
 
-L'évolution des parts d'expérience débute au 1 er septembre de l'année académique suivant l'entrée en fonction, à condition que celle-ci soit intervenue
-au plus tard six mois avant le début de celle-là.
-5
+<sup>2</sup> En cas de cessation des rapports de service pendant la période durant laquelle un traitement en cas de maternité est versé, le droit au traitement est de 8 semaines. \*
 
-Art. 22
+<sup>3</sup> Si les rapports de service cessent entre la fin du traitement maternité et les 6 mois qui suivent l’accouchement, le droit au traitement est réduit prorata temporis. \*
 
-Augmentation progressive liée à la prestation du corps intermédiaire et du personnel administratif et technique
+<sup>3<sup>bis</sup></sup> Si l’employée a bénéficié d’un traitement pour raison de maternité plus important que celui auquel elle a droit en vertu du présent article, elle doit restituer le surplus, les éventuelles allocations maternité lui restant acquises. \*
 
-Pour les membres du corps intermédiaire et du personnel administratif et
-technique, l'évolution cumulative de l'augmentation progressive liée à la
-prestation peut intervenir jusqu'à la limite du traitement maximum de 140
-pour cent.
-1
+<sup>4</sup> … \*
 
-Au 1er janvier de chaque année, il est attribué à l'employé, selon décision
-de la direction générale, sur proposition des supérieurs hiérarchiques, et
-dans le cadre de l'enveloppe budgétaire, une augmentation progressive liée
-à la prestation sur la base du résultat de l'appréciation générale de l'année
-précédente, conformément au barème suivant:
-2
+<sup>5</sup> Si, pour des raisons médicales attestées par le médecin, l'absence doit durer plus de seize semaines, les dispositions relatives à la maladie sont applicables dès le premier jour de l'absence.
 
-Appréciation générale Augmentation progressive (arrondie au
-dixième)
-A+
+<sup>6</sup> Le traitement en cas de maternité n'est pas servi si, au moment de l'accouchement, les rapports de service n'existent plus ou sont suspendus.
 
-2.5 - 3.0%
+<sup>7</sup> Lorsqu'une employée est engagée pour une durée limitée et que l'accouchement a lieu avant la fin des rapports de service, le traitement en cas de maternité court jusqu'au dernier jour des rapports de service.
 
-A
+<sup>8</sup> L'employée qui bénéficie d'un droit au traitement en cas de maternité de seize semaines peut demander une anticipation jusqu'à deux semaines au maximum du versement du traitement en cas de congé maternité.
 
-1.5 - 2.5%
+<sup>9</sup> Si le père de l'enfant ou l'épouse de la mère décède au cours des 6 mois qui suivent la naissance de l'enfant, la mère a droit à un congé supplémentaire équivalent au congé de l'autre parent de l'article 37 de la présente ordonnance. \*
 
-B
+###### Art. 31 Allocations de maternité
 
-0 - 1.5%
+<sup>1</sup> L'allocation de maternité prévue à l'article 16<sup>bis</sup> de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité du 25 septembre 1952 revient à la HES-SO Valais/Wallis pendant que celle-ci verse le traitement.
 
-C
+<sup>2</sup> Lorsque le traitement n'est plus versé, le solde éventuel de l'allocation de maternité est perçu directement par l'employée.
 
-0%
+###### Art. 32 Allocations familiales
 
-Lors de toute nouvelle classification, l'employé conserve en principe les
-augmentations acquises.
-3
+<sup>1</sup> Les allocations familiales sont régies par les dispositions de la législation fédérale et cantonale, spéciale.
 
-L'évolution de l'augmentation progressive liée à la prestation débute au 1 er
-janvier de l'année suivant l'entrée en fonction, à condition que celle-ci soit intervenue au plus tard le 30 juin.
-4
+<sup>2</sup> La gestion et le versement des allocations familiales sont assurés par la CIVAF. \*
 
-Art. 23
+###### Art. 33 Allocation sociale pour enfant incapable d'exercer une activité lucrative
 
-Coefficient
+<sup>1</sup> L'employé reçoit une allocation sociale pour l'enfant âgé de plus de 20 ans révolus et donnant droit à la déduction pour personne nécessiteuse au sens de l'article 213 alinéa 1 lettre b de la loi fédérale sur l'impôt fédéral direct du 14 décembre 1990.
 
-Si la situation du ménage financier de la HES-SO Valais/Wallis l'exige, la
-direction générale peut appliquer aux taux des parts d'expérience, respectivement de l'augmentation liée à la prestation, de l'ensemble du personnel de
-l'établissement un coefficient de 0.6 à 1.4. Sauf décision contraire, le coefficient déterminant est 1.
-1
+<sup>2</sup> Le montant de cette allocation correspond à celui de l'allocation pour enfant prévue par la législation cantonale sur les allocations familiales.
 
-9
+<sup>3</sup> La gestion et le versement de l'allocation sociale pour enfant incapable d'exercer une activité lucrative sont assurés par la HES-SO Valais/Wallis. \*
 
-414.702
-2.4 Prime de performance pour le corps intermédiaire et le personnel
-administratif et technique
-Art. 24
+###### Art. 34 Aménagement des conditions de travail en cas de grossesse
 
-Définition et principe
+<sup>1</sup> Des conditions de travail particulières peuvent être aménagées pour les femmes enceintes, afin de protéger leur santé et celle de l'enfant.
 
-Une fois le traitement maximum atteint, l'employé peut bénéficier d'une
-prime de performance sur la base de ses prestations et de son comportement (qualification).
-1
+###### Art. 35 Modalités en cas d'allaitement
 
-La prime de performance est fixée pour chaque année sur la base de l'appréciation de l'année précédente.
-2
+<sup>1</sup> L'intégralité du temps consacré à l'allaitement est considérée comme temps de travail payé lorsque l'employée allaite son enfant pendant sa première année de vie sur son lieu de travail. Les mêmes modalités s'appliquent lorsque l'employée a recours à un tire-lait.
 
-L'attribution de la prime de performance évaluée chaque année ne constitue pas un droit acquis.
-3
+<sup>2</sup> Lorsque l'employée s'absente ponctuellement de son lieu de travail pour allaiter son enfant pendant sa première année de vie, elle a droit à un congé payé égal à 50 pour cent de l'absence due à l'allaitement, mais d'une heure au plus par période d'allaitement. L'horaire de l'employée est aménagé de manière à limiter au maximum les absences pendant le temps de travail.
 
-La prime de performance est une composante salariale versée pour une
-moitié en janvier, et l'autre moitié en juin.
-4
+###### Art. 36 Congé d'adoption conjointe ou par une seule personne \*
 
-Les dispositions de CPVAL concernant les cotisations liées à la prime de
-performance demeurent réservées.
-5
+<sup>1</sup> En cas d'accueil en vue d'adoption d'enfants non encore soumis à la scolarité obligatoire, l'employé est mis au bénéfice du congé d'adoption. \*
 
-Art. 25
+<sup>2</sup> Sa durée est des trois quarts de celle du congé de maternité.
 
-Conditions
+<sup>3</sup> Le congé d'adoption prend effet au moment de l'accueil de l'enfant. \*
 
-A droit à une prime de performance le membre du corps intermédiaire ou
-du personnel administratif et technique qui, au 1er janvier d'une année, satisfait aux conditions cumulatives suivantes:
-1
+<sup>4</sup> Le congé peut, à concurrence de deux semaines au maximum, être pris de manière anticipée pour l'accomplissement des démarches en vue de l'adoption.
 
-a)
-b)
-c)
+<sup>5</sup> Le congé d'adoption doit être pris en une fois au moment de l'accueil de l'enfant. Toutefois, 10 jours ouvrables peuvent être pris sous la forme de journées ou de semaines, pendant la première année qui suit l'accueil de l'enfant. \*
 
-être en fonction depuis un an au moins;
-avoir atteint avant le 1er janvier le traitement maximum de 140 pour
-cent;
-avoir obtenu une appréciation suffisante.
+<sup>6</sup> Pour le cas où les deux parents adoptifs ont droit à un congé d'adoption au sens de la législation valaisanne, la durée maximale des deux congés est fixée globalement à seize semaines. Un minimum de quatre semaines devra être pris par chacun des parents.
 
-Exceptionnellement, l'employé, dont la dernière augmentation progressive
-liée à la prestation ne peut être accordée intégralement en raison de la limite
-maximale de 140 pour cent, a droit, l'année où cette limite est atteinte, et
-toutes autres conditions réunies, à une prime de performance dont le pourcentage correspond à celui de la partie non servie de l'augmentation progressive.
-2
+<sup>7</sup> En cas de versement d'une indemnité par la caisse de compensation (APG), celle-ci appartient à l'employeur qui poursuit le versement du traitement dans sa totalité. \*
 
-En cas de contestation, s'applique la même procédure que celle valant
-pour l'attribution de l'augmentation progressive.
-3
+<sup>8</sup> L'accueil simultané de plusieurs enfants fait naître le droit à une seule allocation. \*
 
-10
+###### Art. 37 Congé de l'autre parent \*
 
-414.702
-Art. 26
+<sup>1</sup> Un congé de l'autre parent de 10 jours ouvrables est accordé sur présentation de la copie de l'extrait de naissance ou de la reconnaissance en parentalité, à prendre dans les 6 mois qui suivent la date de l'accouchement ou le retour de l'enfant au domicile familial en cas d'hospitalisation prolongée de celui-ci. \*
 
-Base de calcul
+<sup>2</sup> Ces jours peuvent se prendre sous forme de semaines ou par jour isolés en tenant compte de l’organisation de l’entité. \*
 
-La prime de performance est calculée sur le traitement de base et l'augmentation progressive liée à la prestation, selon décision de l'autorité d'engagement, et dans le cadre de l'enveloppe budgétaire fixée, selon le barème
-suivant:
-1
+<sup>3</sup> L’indemnité de la caisse de compensation appartient à l’employeur qui poursuit le versement du salaire dans sa totalité. \*
 
-Appréciation Générale
+<sup>4</sup> Si la mère décède dans les 14 semaines qui suivent la naissance de l'enfant, le père de l'enfant ou l'épouse de la mère a droit à un congé supplémentaire de 14 semaines, en plus du congé prévu par le présent article. \*
 
-Prime de performence (arrondie au dixième)
+<sup>5</sup> Ce congé doit être pris à compter du jour qui suit le décès et de manière ininterrompue. \*
 
-A+
+<sup>6</sup> Si l'enfant est hospitalisé dès sa naissance, l'article 30 alinéa 1<sup>bis</sup> de la présente ordonnance s'applique par analogie. \*
 
-5.0 - 7.0%
+<sup>7</sup> Le délai-cadre de 6 mois prévu à l'alinéa 1 est suspendu pendant la période où le droit au congé visé aux alinéas 4 à 6 est exercé. \*
 
-A
+###### Art. 37a \* Congé pour la prise en charge d’un enfant gravement atteint dans sa santé en raison d’une maladie ou d’un accident
 
-2.5 - 5.0%
+<sup>1</sup> Si l’employé a droit à une allocation de prise en charge au sens des articles 16n à 16s de la LAPG parce que son enfant est gravement atteint dans sa santé en raison d’une maladie ou à un accident, il a droit à un congé de prise en charge de 14 semaines au plus.
 
-B
+<sup>2</sup> Le congé de prise en charge doit être pris dans un délai cadre de 18 mois. Le délai cadre commence à courir le jour pour lequel la première indemnité est versée.
 
-0/2.0 - 2.5%
+<sup>3</sup> Si les deux parents travaillent, chacun a droit à un congé de prise en charge de 7 semaines au plus. Ils peuvent convenir de se partager le congé de manière différente.
 
-C
+<sup>4</sup> Le congé peut être pris en une fois ou sous la forme de jours en tenant compte dans la mesure du possible de l’organisation de l’entité.
 
-0%
+<sup>5</sup> L’indemnité de la caisse de compensation appartient à l’employeur qui poursuit le versement du traitement dans sa totalité.
 
-En cas de promotion, la prime de performance est limitée à un taux maximum de quatre pour cent jusqu'à la fin de l'année civile en cours, ainsi que
-durant l'année civile suivante si la promotion est intervenue après le 30 juin.
-Durant cette période, le traitement antérieur est, en tous les cas, garanti.
-2
+<sup>6</sup> Si la caisse de compensation décide que le collaborateur ne remplit pas les critères d’octroi d’une allocation de prise en charge au sens des articles 16n à 16s LAPG, le congé qu’il aurait pris est considéré comme un congé non payé, voire comme une compensation de ses soldes horaires, la prise de vacances et/ou de congés fidélités.
 
-En fonction de la situation du ménage financier de l'établissement, l'autorité
-d'engagement peut appliquer au barème de l'alinéa 1 un coefficient de 0.6 à
-1.4. Sauf décision contraire, le coefficient est 1.
-3
+<sup>7</sup> Les articles 16n à 16s LAPG s’appliquent.
 
-Art. 27
+###### Art. 38 Traitement versé en cas de service militaire et de protection civile
 
-Retrait
+<sup>1</sup> En temps de paix, la HES-SO Valais/Wallis doit le traitement entier à l'employé durant son absence pour l'accomplissement d'un service militaire et de protection civile obligatoire ou non.
 
-En cas de manquement, la prime de performance attribuée pour une année est réduite ou supprimée, sur proposition de la hiérarchie, par décision
-de l'autorité d'engagement. L'employé doit être entendu.
-1
+<sup>2</sup> Les indemnités pour perte de gain servies par la Caisse cantonale de compensation reviennent toutefois à la HES-SO Valais/Wallis.
 
-Art. 28
-1
+<sup>3</sup> L'employé est tenu de remettre à l'employeur la carte d'allocation pour perte de gain dans les cinq jours suivant l'accomplissement de chaque service obligatoire ou non.
 
-Compétence
+<sup>4</sup> En temps de service actif, l'autorité d'engagement édicte des prescriptions spéciales.
 
-L'autorité d'engagement approuve l'attribution des primes de performance.
+###### Art. 39 Prestation aux survivants
 
-2.5 Treizième salaire
-Art. 29
+<sup>1</sup> Lorsqu'un employé, soutien de famille, décède pendant qu'il est au service de la HES-SO Valais/Wallis, le traitement est versé à sa famille pendant trois mois sous déduction des prestations de la Caisse de prévoyance.
 
-Treizième salaire
+## 2.7 Reconnaissance extraordinaire
 
-1
+###### Art. 40 Reconnaissance extraordinaire pour les membres du personnel administratif et technique ou du corps intermédiaire \*
 
-En sus de son traitement annuel, l'employé a droit à un treizième salaire.
+<sup>1</sup> A titre de reconnaissance extraordinaire, il peut être accordé à l'employé membre du personnel administratif et technique ou du corps intermédiaire une prime d'un montant maximal de 1'000 francs, ou des congés supplémentaires jusqu'à trois jours au maximum.
 
-2
+<sup>2</sup> La reconnaissance extraordinaire est attribuée pour des prestations ou un comportement extraordinaires.
 
-Ce dernier est égal au douzième du traitement annuel, composé:
+<sup>3</sup> Un employé ou, au maximum, cinq pour cent de l'ensemble des employés par Haute école et définis à l'alinéa 1 peuvent bénéficier d'une reconnaissance extraordinaire par année.
 
-a)
-b)
+<sup>4</sup> Cette reconnaissance est attribuée, sur proposition des supérieurs concernés, par l'autorité d'engagement, dans le cadre de l'enveloppe budgétaire pour la prime de performance et l'augmentation progressive liée à la prestation.
 
-du traitement de base;
-de l'augmentation progressive ou des parts d'expérience.
-11
+<sup>5</sup> L'autorité d'engagement peut également répartir une reconnaissance extraordinaire entre plusieurs employés à raison d'un minimum de 200 francs ou d'un jour de congé par employé.
 
-414.702
-3
+<sup>6</sup> La reconnaissance extraordinaire ne constitue pas un droit et son attribution ou sa non-attribution ne peut faire l'objet d'une contestation.
 
-Il est versé au mois de décembre.
+###### Art. 40a \* Reconnaissance extraordinaire pour les membres du corps professoral
 
-2.6 Allocations diverses
-Art. 30
+<sup>1</sup> A titre de reconnaissance extraordinaire, il peut être accordé à l'employé membre du corps professoral une prime d'un montant maximal de 5'000 francs.
 
-Traitement versé en cas de maternité et d'adoption
+<sup>2</sup> La reconnaissance extraordinaire est attribuée pour des prestations ou un comportement extraordinaires.
 
-En cas de maternité, le droit au traitement court durant seize semaines,
-pour autant que les rapports de service se poursuivent au moins six mois
-après l'accouchement.
-1
+<sup>3</sup> Un employé ou, au maximum, cinq pour cent de l'ensemble des employés membres du corps professoral par Haute école peuvent bénéficier d'une reconnaissance extraordinaire par année.
 
-Si les rapports de service cessent au moment de l'accouchement, le droit
-au traitement court pendant huit semaines au maximum.
-2
+<sup>4</sup> Cette reconnaissance est attribuée, sur proposition des supérieurs concernés, par l'autorité d'engagement, dans le cadre de l'enveloppe budgétaire prévue à cet effet.
 
-Si les rapports de service cessent dans les six mois qui suivent l'accouchement, le droit au traitement sera réduit pro rata temporis.
-3
+<sup>5</sup> L'autorité d'engagement peut également répartir une reconnaissance extraordinaire entre plusieurs employés à raison d'un minimum de 1'000 francs par employé. Dans ce cas, le nombre maximum de bénéficiaires, tel que défini dans l'alinéa 3 du présent article, peut être dépassé, sous réserve de l'enveloppe budgétaire prévue à cet effet.
 
-En cas d'accueil en vue d'adoption d'enfants non encore soumis à la scolarité obligatoire, l'employé est mis au bénéfice du congé d'adoption.
-4
+<sup>6</sup> La reconnaissance extraordinaire ne constitue pas un droit et son attribution ou sa non-attribution ne peut faire l'objet d'une contestation.
 
-Si, pour des raisons médicales attestées par le médecin, l'absence doit durer plus de seize semaines, les dispositions relatives à la maladie sont applicables dès le premier jour de l'absence.
-5
+## 2.8 Autres indemnités
 
-Le traitement en cas de maternité n'est pas servi si, au moment de l'accou chement, les rapports de service n'existent plus ou sont suspendus.
-6
+###### Art. 41 Remplacement en cas d’absence d'un membre du personnel administratif et technique ou d’un membre du corps intermédiaire, remplacement de durée déterminée et indemnité de remplacement \*
 
-Lorsqu'une employée est engagée pour une durée limitée et que l'accouchement a lieu avant la fin des rapports de service, le traitement en cas de
-maternité court jusqu'au dernier jour des rapports de service.
-7
+<sup>1</sup> En cas d'absence momentanée d'un membre du personnel administratif et technique ou du corps intermédiaire pour cause de maladie, d'accident, de service militaire, de vacances, de congé payé ou autre cas similaire, l'employé désigné pour le remplacement est tenu d'exécuter les travaux du poste vacant, sans avoir droit pour cela à une rétribution spéciale, excepté l'exécution d'une tâche de conduite.
 
-L'employée qui bénéficie d'un droit au traitement en cas de maternité de
-seize semaines peut demander une anticipation jusqu'à deux semaines au
-maximum du versement du traitement en cas de congé maternité.
-8
+<sup>2</sup> Pour des remplacements de plus de 3 mois, une indemnité peut être versée pour la période à partir du quatrième mois. Les tâches supplémentaires de conduite peuvent être rémunérées dès le premier mois. \*
 
-Art. 31
+<sup>3</sup> En règle générale, le montant de l'indemnité est égal à la différence entre le minimum du traitement prévu pour la fonction de base et le minimum du traitement de la fonction dans laquelle se fait le remplacement.
 
-Allocations de maternité
+<sup>4</sup> L'octroi de l'indemnité est décidé par l'autorité d'engagement, sur proposition du Service des ressources humaines de la HES-SO Valais/Wallis.
 
-L'allocation de maternité prévue à l'article 16bis de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité du 25 sep tembre 1952 revient à la HES-SO Valais/Wallis pendant que celle-ci verse le
-traitement.
-1
+###### Art. 41a \* Remplacement en cas d’absence d’un membre du corps professoral, remplacement de durée déterminée et indemnité de remplacement
 
-Lorsque le traitement n'est plus versé, le solde éventuel de l'allocation de
-maternité est perçu directement par l'employée.
-2
+<sup>1</sup> En cas d'absence prolongée momentanée d'un membre du corps professoral pour cause de maladie, d'accident, de service militaire, de congés scientifiques, de congé non payé ou autre cas similaire, l'employé désigné pour le remplacement est tenu d'exécuter les travaux du poste vacant. Le responsable hiérarchique s’assure des compétences de l’employé désigné et intègre les heures de remplacement dans la feuille de charge de l’année académique en cours, éventuellement l’année académique suivante.
 
-12
+<sup>2</sup> De manière extraordinaire, une indemnité peut être versée pour la période de remplacement d’un membre du corps professoral. Celle-ci est calculée sur la base du montant horaire de l’employé désigné.
 
-414.702
-Art. 32
+<sup>3</sup> L'octroi de l'indemnité est décidé par l'autorité d'engagement, sur proposition du Service des ressources humaines de la HES-SO Valais/Wallis.
 
-Allocations familiales
+###### Art. 42 \* …
 
-Les allocations familiales sont régies par les dispositions de la législation
-fédérale et cantonale, spéciale.
-1
+###### Art. 43 Indemnités pour responsabilité supplémentaire
 
-2
+<sup>1</sup> Les professeurs HES qui assument la responsabilité d'une filière ou d'un institut peuvent se voir attribuer une indemnité pour responsabilité supplémentaire ne dépassant pas 8 pour cent du salaire de base plus des parts d’expérience d'un professeur HES ordinaire, 13<sup>e</sup> salaire exclu, au pro rata du taux d’activité occupé dans le cadre de la fonction. Elle est versée sur douze mensualités. \*
 
-La gestion des allocations familiales est assurée par la CIVAF.
+<sup>1<sup>bis</sup></sup> L’employé qui assume d’autres responsabilités en complément de son cahier des charges, notamment de la conduite d’équipe, peut se voir attribuer une indemnité pour responsabilité supplémentaire ne dépassant pas 5 pour cent du salaire de base plus des parts d'expérience de la fonction occupée, 13<sup>e</sup> salaire exclu, au pro rata de son taux d’activité. Elle est versée sur douze mensualités. Cette indemnité peut être retirée à tout moment par l’autorité d’engagement. Dans tous les cas, elle n’est versée que pour le temps où la responsabilité est assumée par l’employé. \*
 
-Art. 33
+<sup>2</sup> Cette indemnité, fixée par l'autorité d'engagement, n'est pas une composante salariale et n'est pas comprise dans le traitement cotisant à la caisse de pension. \*
 
-Allocation sociale pour enfant incapable d'exercer une activité
-lucrative
+<sup>3</sup> … \*
 
-L'employé reçoit une allocation sociale pour l'enfant âgé de plus de 20 ans
-révolus et donnant droit à la déduction pour personne nécessiteuse au sens
-de l'article 213 alinéa 1 lettre b de la loi fédérale sur l'impôt fédéral direct du
-14 décembre 1990.
-1
+###### Art. 43a \* Revenus issus de la valorisation des résultats de la recherche
 
-Le montant de cette allocation correspond à celui de l'allocation pour enfant prévue par la législation cantonale sur les allocations familiales.
-2
+<sup>1</sup> Les modalités de répartition des revenus issus de la valorisation des résultats de la recherche sont définies dans un règlement adopté par le Conseil d'Etat.
 
-La gestion et le paiement de l'allocation sociale pour enfant incapable
-d'exercer une activité lucrative sont assurés par la HES-SO Valais/Wallis.
-3
+<sup>2</sup> Ce versement est traité à l'identique du treizième salaire.
 
-Art. 34
+###### Art. 44 Heures supplémentaires
 
-Aménagement des conditions de travail en cas de grossesse
+<sup>1</sup> La notion d'heures supplémentaires ne s'applique pas aux membres de la direction générale, du corps professoral et aux responsables de service.
 
-Des conditions de travail particulières peuvent être aménagées pour les
-femmes enceintes, afin de protéger leur santé et celle de l'enfant.
-1
+<sup>2</sup> Si les circonstances exigent exceptionnellement des heures de travail supplémentaires, celles-ci doivent être compensées en jours, demi-jours ou sous forme d'heures éparses.
 
-Art. 35
+<sup>3</sup> Au cas où ces heures supplémentaires ne peuvent être compensées par des congés équivalents, celles-ci sont indemnisées par heure, à 125 pour cent du traitement converti à l'heure. Toutefois, un maximum de 100 heures supplémentaires sera indemnisé. L'indemnisation se fait lors de la cessation des rapports de service ou, sur décision de l'autorité d'engagement, exceptionnellement au cours de l'activité.
 
-Modalités en cas d'allaitement
+<sup>4</sup> Au 31 décembre de chaque année, les heures supplémentaires dépassant 100 heures sont supprimées.
 
-L'intégralité du temps consacré à l'allaitement est considérée comme
-temps de travail payé lorsque l'employée allaite son enfant pendant sa première année de vie sur son lieu de travail. Les mêmes modalités s'appliquent lorsque l'employée a recours à un tire-lait.
-1
+<sup>5</sup> Pour les employés rangés dans les classes de traitement 1 à 6, les heures supplémentaires ne peuvent être compensées que par des congés.
 
-Lorsque l'employée s'absente ponctuellement de son lieu de travail pour allaiter son enfant pendant sa première année de vie, elle a droit à un congé
-payé égal à 50 pour cent de l'absence due à l'allaitement, mais d'une heure
-au plus par période d'allaitement. L'horaire de l'employée est aménagé de
-manière à limiter au maximum les absences pendant le temps de travail.
-2
+<sup>6</sup> Lors du décès d'un employé, le solde des heures supplémentaires est dû dans son intégralité et payé avec une majoration de 25 pour cent.
 
-Art. 36
+###### Art. 44a \* Heures variables
 
-Congé d'adoption
+<sup>1</sup> La notion d'heures variables ne s'applique pas à la Direction générale, au corps professoral, aux responsables de service, aux adjoints de direction des hautes écoles et de la Direction générale ainsi qu'aux doctorants.
 
-Le congé d'adoption prévu par l'article 30 alinéa 4 de la présente ordonnance vaut dans la même mesure pour le personnel masculin et féminin.
-1
+<sup>2</sup> Au 31 décembre de chaque année, le solde d’heures variables ne doit pas dépasser un total de 60 heures en plus ou 20 heures en moins pour le personnel à plein temps.
 
-2
+<sup>3</sup> Lors du décès d’un membre du personnel administratif et technique, le solde des heures variables est payé à 100 pour cent.
 
-Sa durée est des trois quarts de celle du congé de maternité.
-13
+<sup>4</sup> Lors de la cessation des rapports de service, le membre du personnel administratif et technique doit compenser son solde d'heures variables. Les heures non compensées sont abandonnées, sans indemnités ni compensation d'aucune sorte.
 
-414.702
-Le congé d'adoption prend effet au moment de l'entrée de l'enfant au domicile en Suisse.
-3
+###### Art. 45 Service de piquet - Définition
 
-Le congé peut, à concurrence de deux semaines au maximum, être pris de
-manière anticipée pour l'accomplissement des démarches en vue de l'adoption.
-4
+<sup>1</sup> Le service de piquet oblige le personnel à se tenir à disposition de son employeur en dehors de l'horaire ordinaire de travail, de manière à ce qu'il soit immédiatement disponible en cas de nécessité.
 
-Hormis les deux semaines d'anticipation pour les démarches en vue de
-l'adoption, le congé d'adoption ne peut être fractionné.
-5
+<sup>2</sup> Le service de piquet consiste en un service d'attente ou un service de présence.
 
-Pour le cas où les deux parents adoptifs ont droit à un congé d'adoption au
-sens de la législation valaisanne, la durée maximale des deux congés est
-fixée globalement à seize semaines. Un minimum de quatre semaines devra
-être pris par chacun des parents.
-6
+<sup>3</sup> En cas de service d'attente, le personnel doit se tenir à son domicile ou aux environs de celui-ci et être atteignable.
 
-Art. 37
+<sup>4</sup> En cas de service de présence, le personnel doit se tenir dans un lieu de travail ou de repos déterminé.
 
-Congé paternité
+<sup>5</sup> Le service de piquet est autorisé dans les unités d'organisation désignées par la direction générale.
 
-Un congé paternité de 10 jours ouvrables est accordé sur présentation de
-la copie de l'extrait de naissance ou de la reconnaissance en paternité, à
-prendre dans les 6 mois qui suivent la date de l'accouchement ou le retour
-de l'enfant au domicile familial en cas d'hospitalisation prolongée de celuici. *
-1
+###### Art. 46 Service de piquet - Indemnités et compensation
 
-Ces jours peuvent se prendre sous forme de semaines ou par jour isolés
-en tenant compte de l’organisation de l’entité. *
-2
+<sup>1</sup> Les modalités concernant les indemnités forfaitaires pour le service d'attente, le temps d'intervention, y compris le temps de déplacements, sont arrêtées par la direction générale.
 
-L’indemnité de la caisse de compensation appartient à l’employeur qui
-poursuit le versement du salaire dans sa totalité. *
-3
+###### Art. 46a \* Age flexible de la retraite
 
-Art. 37a * Congé pour la prise en charge d’un enfant gravement atteint
-dans sa santé en raison d’une maladie ou d’un accident
-Si l’employé a droit à une allocation de prise en charge au sens des articles 16n à 16s de la LAPG parce que son enfant est gravement atteint
-dans sa santé en raison d’une maladie ou à un accident, il a droit à un
-congé de prise en charge de 14 semaines au plus.
-1
+<sup>1</sup> La HES-SO Valais/Wallis donne la possibilité à ses employés d’avoir un âge flexible de retraite entre 58 et 70 ans.
 
-Le congé de prise en charge doit être pris dans un délai cadre de 18 mois.
-Le délai cadre commence à courir le jour pour lequel la première indemnité
-est versée.
-2
+###### Art. 47 Réduction d'activité avant la retraite
 
-Si les deux parents travaillent, chacun a droit à un congé de prise en
-charge de 7 semaines au plus. Ils peuvent convenir de se partager le congé
-de manière différente.
-3
+<sup>1</sup> L'employé ayant un taux d'activité moyen de 50 pour cent ou plus les 5 années précédant l’atteinte de l’âge flexible de la retraite peut, à sa demande, être autorisé à réduire son activité jusqu'à un maximum de 20 pour cent par semaine dès le début de l'âge flexible de la retraite mais au plus tard jusqu'à l'âge de référence AVS. \*
 
-Le congé peut être pris en une fois ou sous la forme de jours en tenant
-compte dans la mesure du possible de l’organisation de l’entité.
-4
+<sup>1<sup>bis</sup></sup> Le taux d'activité déterminant est celui des 5 dernières années (moyenne des 5 ans). \*
 
-14
+<sup>2</sup> Le taux d'activité après réduction doit être au minimum de 50 pour cent.
 
-414.702
-L’indemnité de la caisse de compensation appartient à l’employeur qui
-poursuit le versement du traitement dans sa totalité.
-5
+<sup>3</sup> Cette réduction d'activité entraîne une diminution correspondante du traitement.
 
-Si la caisse de compensation décide que le collaborateur ne remplit pas les
-critères d’octroi d’une allocation de prise en charge au sens des articles 16n
-à 16s LAPG, le congé qu’il aurait pris est considéré comme un congé non
-payé, voire comme une compensation de ses soldes horaires, la prise de
-vacances et/ou de congés fidélités.
-6
+<sup>4</sup> La HES-SO Valais/Wallis prend à sa charge le versement de la totalité des cotisations de prévoyance professionnelle, soit les parts employeur et employé, afférentes à la part d'activité réduite et permettant de maintenir le traitement assuré à son niveau antérieur.
 
-7
+###### Art. 47a \* Réduction d'activité après une naissance ou une adoption
 
-Les articles 16n à 16s LAPG s’appliquent.
+<sup>1</sup> Le collaborateur, après la naissance ou l’adoption d’un ou de plusieurs enfants, a droit dans sa fonction à une réduction de 20 pour cent au plus du taux d’occupation, jusqu’à concurrence d’un taux d’occupation résiduel de 60 pour cent.
 
-Art. 38
+<sup>2</sup> Le droit à la réduction du taux d’occupation doit être exercé dans les 12 mois qui suivent la naissance ou l’adoption de l’enfant.
 
-Traitement versé en cas de service militaire et de protection civile
+<sup>3</sup> Le travail à taux réduit débute au plus tard le premier jour qui suit l’expiration du délai de 12 mois mentionné à l’alinéa 2 du présent article. \*
 
-En temps de paix, la HES-SO Valais/Wallis doit le traitement entier à l'employé durant son absence pour l'accomplissement d'un service militaire et de
-protection civile obligatoire ou non.
-1
+<sup>4</sup> … \*
 
-Les indemnités pour perte de gain servies par la Caisse cantonale de compensation reviennent toutefois à la HES-SO Valais/Wallis.
-2
+<sup>5</sup> Pour autant que l’organisation le permette, l’autorité d’engagement peut autoriser un taux d’occupation inférieur à 60 pour cent.
 
-L'employé est tenu de remettre à l'employeur la carte d'allocation pour
-perte de gain dans les cinq jours suivant l'accomplissement de chaque service obligatoire ou non.
-3
+# 3 Frais professionnels \*
 
-En temps de service actif, l'autorité d'engagement édicte des prescriptions
-spéciales.
-4
+###### Art. 48 Frais professionnels \*
 
-Art. 39
+<sup>1</sup> La direction générale est compétente pour fixer, par voie de règlement, les modalités relatives aux frais professionnels de son personnel. \*
 
-Prestation aux survivants
+# 4 Classification
 
-Lorsqu'un employé, soutien de famille, décède pendant qu'il est au service
-de la HES-SO Valais/Wallis, le traitement est versé à sa famille pendant
-trois mois sous déduction des prestations de la Caisse de prévoyance.
-1
+###### Art. 49 Commission de classification
 
-2.7 Reconnaissance extraordinaire
-Art. 40
+<sup>1</sup> La commission de classification est constituée par la direction générale, les milieux concernés entendus. Elle est présidée par le responsable des ressources humaines de la HES-SO Valais/Wallis. Elle comprend cinq membres et est constituée comme suit:
 
-Reconnaissance extraordinaire
+- a) le responsable des ressources humaines de la HES-SO Valais/Wallis;
+- b) \* 2 représentants d’une association du personnel reconnue (1x personnel d’enseignement et de recherche, 1x personnel administratif et technique);
+- c) \* …
+- d) deux représentants des cadres de la HES-SO Valais/Wallis, soit le responsable de filière, le responsable d'institut ou le responsable de service.
 
-A titre de reconnaissance extraordinaire, il peut être accordé à l'employé
-membre du personnel administratif et technique ou du corps intermédiaire
-une prime d'un montant maximal de 1'000 francs, ou des congés supplémentaires jusqu'à trois jours au maximum.
-1
+<sup>2</sup> La commission peut s'adjoindre des compétences externes.
 
-La reconnaissance extraordinaire est attribuée pour des prestations ou un
-comportement extraordinaires.
-2
+<sup>3</sup> Le secrétariat de la commission est assuré par la HES-SO Valais/Wallis.
 
-15
+###### Art. 50 Classement d'une fonction \*
 
-414.702
-Un employé ou, au maximum, cinq pour cent de l'ensemble des employés
-par Haute école et définis à l'alinéa 1 peuvent bénéficier d'une reconnaissance extraordinaire par année.
-3
+<sup>1</sup> Chaque fonction est classée selon son degré de difficulté.
 
-Cette reconnaissance est attribuée, sur proposition des supérieurs concernés, par l'autorité d'engagement, dans le cadre de l'enveloppe budgétaire
-pour la prime de performance et l'augmentation progressive liée à la prestation.
-4
+<sup>2</sup> La classification se détermine selon la formation et l'expérience requises, les exigences intellectuelles, la responsabilité liée à la fonction, les exigences et sollicitations psychiques et physiques qu'elle comporte pour l'employé ainsi que les influences de l'environnement auxquelles celui-ci est exposé.
 
-L'autorité d'engagement peut également répartir une reconnaissance extraordinaire entre plusieurs employés à raison d'un minimum de 200 francs ou
-d'un jour de congé par employé.
-5
+<sup>3</sup> … \*
 
-La reconnaissance extraordinaire ne constitue pas un droit et son attribution ou sa non-attribution ne peut faire l'objet d'une contestation.
-6
+###### Art. 50a \* Reclassification d’une fonction
 
-2.8 Autres indemnités
-Art. 41
+<sup>1</sup> Une nouvelle évaluation est établie si les éléments déterminant le classement d'une fonction existante se modifient de façon notable.
 
-Remplacement en cas d’absence d'un membre du personnel
-administratif et technique ou d’un membre du corps intermédiaire, remplacement de durée déterminée et indemnité de remplacement *
+###### Art. 51 Requêtes concernant la classification \*
 
-En cas d'absence momentanée d'un membre du personnel administratif et
-technique ou du corps intermédiaire pour cause de maladie, d'accident, de
-service militaire, de vacances, de congé payé ou autre cas similaire, l'employé désigné pour le remplacement est tenu d'exécuter les travaux du
-poste vacant, sans avoir droit pour cela à une rétribution spéciale, excepté
-l'exécution d'une tâche de conduite.
-1
+<sup>1</sup> Toutes les requêtes salariales sont examinées une fois par an. Ces requêtes doivent être déposées auprès du Service des ressources humaines de la HES-SO Valais/Wallis jusqu'au 31 janvier. Elles sont traitées par la commission de classification et remises à l'autorité d'engagement pour décision et mises en vigueur au plus tard au 1<sup>er</sup> janvier de l'année suivante. \*
 
-Pour des remplacements de plus de six mois, une indemnité peut être versée pour la période à partir du septième mois. Les tâches supplémentaires
-de conduite peuvent être rémunérées dès le premier mois.
-2
+###### Art. 52 Compétences \*
 
-En règle générale, le montant de l'indemnité est égal à la différence entre
-le minimum du traitement prévu pour la fonction de base et le minimum du
-traitement de la fonction dans laquelle se fait le remplacement.
-3
+<sup>1</sup> L’autorité d’engagement est responsable de la classification des fonctions dans les classes de traitement correspondantes. Toute modification, ajout et suppression de la classification des fonctions est soumis au préavis de la commission de classification. Le département en charge de la formation en est informé. \*
 
-L'octroi de l'indemnité est décidé par l'autorité d'engagement, sur proposition du Service des ressources humaines de la HES-SO Valais/Wallis.
-4
+<sup>2</sup> … \*
 
-16
+# 5 Temps de travail, vacances, congés spéciaux et divers
 
-414.702
-Art. 41a * Remplacement en cas d’absence d’un membre du corps professoral, remplacement de durée déterminée et indemnité de remplacement
-En cas d'absence prolongée momentanée d'un membre du corps professoral pour cause de maladie, d'accident, de service militaire, de congés scientifiques, de congé non payé ou autre cas similaire, l'employé désigné pour le
-remplacement est tenu d'exécuter les travaux du poste vacant. Le responsable hiérarchique s’assure des compétences de l’employé désigné et intègre les heures de remplacement dans la feuille de charge de l’année académique en cours, éventuellement l’année académique suivante.
-1
+###### Art. 53 Durée du travail
 
-De manière extraordinaire, une indemnité peut être versée pour la période
-de remplacement d’un membre du corps professoral. Celle-ci est calculée
-sur la base du montant horaire de l’employé désigné.
-2
+<sup>1</sup> La durée hebdomadaire de travail des membres de la direction générale, du corps professoral, du corps intermédiaire et du personnel administratif et technique engagés à plein temps est de 41 heures.
 
-L'octroi de l'indemnité est décidé par l'autorité d'engagement, sur proposition du Service des ressources humaines de la HES-SO Valais/Wallis.
-3
+<sup>2</sup> … \*
 
-Art. 42 *
+<sup>3</sup> Les directeurs des Hautes Ecoles et les membres du corps professoral, à l’exception des chargés de cours, bénéficient d'au moins 160 heures de leur charge totale annuelle déterminante, selon les feuilles de charges, pour leur perfectionnement professionnel individuel. Ce droit est proportionnel au taux d'activité et peut évoluer en fonction des dispositions arrêtées par la HES-SO. \*
 
-Reconnaissance extraordinaire
+###### Art. 54 Droit aux vacances
 
-A titre de reconnaissance extraordinaire, il peut être accordé à l'employé
-membre du corps professoral une prime d'un montant maximal de 5'000
-francs.
-1
+<sup>1</sup> Les directeurs des Hautes Ecoles et les membres du corps professoral ont droit à 25 jours de vacances.
 
-La reconnaissance extraordinaire est attribuée pour des prestations ou un
-comportement extraordinaires.
-2
+<sup>2</sup> Le directeur de la HES-SO Valais/Wallis, les membres du corps intermédiaire et du personnel administratif et technique ont droit aux vacances annuelles suivantes:
 
-Un employé ou, au maximum, cinq pour cent de l'ensemble des employés
-membres du corps professoral par Haute école peuvent bénéficier d'une reconnaissance extraordinaire par année.
-3
+| Age (année de naissance) | Nombre de jours de vacances |
+|---|---|
+| jusqu'à 44 ans | 25 jours |
+| de 45 à 49 ans | 27 jours |
+| de 50 à 56 ans | 30 jours |
+| dès 57 ans | 32 jours |
 
-Cette reconnaissance est attribuée, sur proposition des supérieurs concernés, par l'autorité d'engagement, dans le cadre de l'enveloppe budgétaire
-prévue à cet effet.
-4
+<sup>3</sup> Pour les employés engagés à temps partiel, le nombre annuel de jours de vacances est proportionnel à leur taux d'activité.
 
-L'autorité d'engagement peut également répartir une reconnaissance extraordinaire entre plusieurs employés à raison d'un minimum de 1'000 francs
-par employé. Dans ce cas, le nombre maximum de bénéficiaires, tel que défini dans l'alinéa 3 du présent article, peut être dépassé, sous réserve de
-l'enveloppe budgétaire prévue à cet effet.
-5
+<sup>4</sup> Les absences et les vacances sont fixées d'entente avec la direction de manière à éviter de perturber la bonne exécution du travail.
 
-La reconnaissance extraordinaire ne constitue pas un droit et son attribution ou sa non-attribution ne peut faire l'objet d'une contestation.
-6
+###### Art. 54a \* Réduction du droit aux vacances
 
-17
+<sup>1</sup> En cas de service militaire, il n'y a aucune réduction si l'absence en service ne dépasse pas un mois; dans les autres cas, la réduction est proportionnelle à l'absence.
 
-414.702
-Art. 43
+<sup>2</sup> En cas de maladie et d'accident, une réduction proportionnelle du droit aux vacances est opérée à partir du 60<sup>e</sup> jour, samedis, dimanches et jours fériés compris.
 
-Indemnités pour responsabilité supplémentaire
+<sup>3</sup> En cas de congé non payé, une réduction proportionnelle du droit aux vacances est opérée à partir du 1<sup>er</sup> jour d’absence, samedis, dimanches et jours fériés compris.
 
-Les professeurs HES qui assument la responsabilité d'une filière ou d'un
-institut peuvent se voir attribuer une indemnité pour responsabilité supplémentaire ne dépassant pas 5 pour cent du traitement maximal d'un professeur HES ordinaire, 13e salaire exclu. Elle est versée sur douze mensualités. *
-1
+<sup>4</sup> Il n'y a pas de réduction des vacances si:
 
-Cette indemnité, fixée par l'autorité d'engagement, n'est pas une composante salariale et n'est pas comprise dans le traitement cotisant à la caisse
-de pension. *
-2
+- a) une employée, en raison d’une grossesse, est empêchée de travailler pendant 2 mois au plus;
+- b) une employée a pris un congé de maternité;
+- c) un employé a pris un congé de l'autre parent;
+- d) un employé a pris un congé d'adoption, ou
+- e) un employé a bénéficié d’un congé de prise en charge au sens de l’article 37a.
 
-3
+###### Art. 55 Congés spéciaux
 
-…*
+<sup>1</sup> Des congés spéciaux, à prendre en relation avec l'événement, sont accordés aux employés conformément au barème suivant:
 
-Art. 44
+- a) décès:
+  -  cinq jours de travail: conjoint, partenaire enregistré, concubin, son enfant,
+  -  trois jours de travail: père, mère,
+  -  deux jours de travail: frère, sœur, beau-père, belle-mère;
+- b) \* décès, si l'ensevelissement a lieu un jour de travail:
+  -  un jour: petit-enfant, grand-parent, arrière-grand-parent, beau-frère, belle-sœur, oncle, tante, neveu, nièce, beau-fils, belle-fille, gendre, bru;
+  -  demi-jour: cousin(e) 1<sup>er</sup> degré, parrain, marraine, filleul(e);
+- c) mariage:
+  -  six jours de travail à prendre dans les douze mois qui suivent son propre mariage civil;
+  -  un jour de travail: mariage civil d'un parent jusqu'au deuxième degré inclus, à condition que la cérémonie ait lieu un jour de travail;
+- c<sup>bis</sup>) \* congé d'adoption de l'enfant du conjoint ou du partenaire enregistré, concubin: un jour de travail;
+- d) \* déménagement de la résidence principale au maximum une fois par année: un jour de travail.
 
-Heures supplémentaires
+<sup>2</sup> Pour les cas de maladie ou d'accident d'un proche, le directeur de la Haute école concernée ou le directeur de la HES-SO Valais/Wallis est compétent pour accorder un congé ne dépassant pas cinq jours ouvrables, pour une seule et même maladie ou accident. Ce nombre de jours est déterminé selon les besoins et la gravité de la maladie ou de l'accident. Toutefois, un maximum de dix jours par année peut être accordé à un employé au cas où plusieurs maladies ou accidents d'un ou des proches devaient se présenter au cours d'une même année. L'autorité d'engagement peut définir par voie de directive les modalités d'application. \*
 
-La notion d'heures supplémentaires ne s'applique pas aux membres de la
-direction générale, du corps professoral et aux responsables de service.
-1
+<sup>3</sup> Tous les autres congés sont déduits des congés règlementaires.
 
-Si les circonstances exigent exceptionnellement des heures de travail supplémentaires, celles-ci doivent être compensées en jours, demi-jours ou
-sous forme d'heures éparses.
-2
+<sup>4</sup> Les congés spéciaux sont accordés au prorata du degré d'occupation de l'employé. Pour les employés à temps partiel, les congés spéciaux sont accordés, pour autant que l'événement intervienne un jour de travail planifié et selon l'horaire habituel prévu du jour concerné, mais au maximum 8h12 par jour de congé spécial. \*
 
-Au cas où ces heures supplémentaires ne peuvent être compensées par
-des congés équivalents, celles-ci sont indemnisées par heure, à 125 pour
-cent du traitement converti à l'heure. Toutefois, un maximum de 100 heures
-supplémentaires sera indemnisé. L'indemnisation se fait lors de la cessation
-des rapports de service ou, sur décision de l'autorité d'engagement, exceptionnellement au cours de l'activité.
-3
+<sup>5</sup> Les concubins sont bénéficiaires des congés spéciaux susmentionnés au même titre que les personnes mariées et les partenaires enregistrés. Sont considérées comme concubins, les personnes vivant en couple sous le même toit.
 
-Au 31 décembre de chaque année, les heures supplémentaires dépassant
-100 heures sont supprimées.
-4
+###### Art. 56 Règlement sur le temps travail
 
-Pour les employés rangés dans les classes de traitement 1 à 6, les heures
-supplémentaires ne peuvent être compensées que par des congés.
-5
+<sup>1</sup> L'autorité d'engagement édicte un règlement qui fixe les modalités concernant notamment:
 
-Lors du décès d'un employé, le solde des heures supplémentaires est dû
-dans son intégralité et payé avec une majoration de 25 pour cent.
-6
+- a) la durée du travail;
+- b) les modèles d'horaires;
+- c) les responsabilités de contrôle et de surveillance;
+- d) les principes de gestion du temps de travail;
+- e) les congés spéciaux et les vacances;
+- f) le départ ou le décès.
 
-Art. 45
+###### Art. 57 Jours fériés
 
-Service de piquet - Définition
+<sup>1</sup> L'ensemble du personnel a droit aux jours fériés cantonaux.
 
-Le service de piquet oblige le personnel à se tenir à disposition de son employeur en dehors de l'horaire ordinaire de travail, de manière à ce qu'il soit
-immédiatement disponible en cas de nécessité.
-1
+<sup>2</sup> Dans le cas où un ou plusieurs jours fériés ne correspondent pas à un jour ouvrable, la compensation par des jours chômés est prévue, et ce jusqu'à concurrence du nombre total des jours fériés cantonaux.
 
-Le service de piquet consiste en un service d'attente ou un service de pré sence.
-2
+<sup>3</sup> La direction générale fixe cette compensation par voie de décision, en accord avec les associations du personnel, et en se basant sur les jours chômés prévus dans la législation cantonale.
 
-18
+###### Art. 58 Congé scientifique
 
-414.702
-En cas de service d'attente, le personnel doit se tenir à son domicile ou
-aux environs de celui-ci et être atteignable.
-3
+<sup>1</sup> Le congé scientifique est en principe réservé aux professeurs qui peuvent justifier d'un projet professionnel agréé par la direction générale. Un tel congé doit par ailleurs se justifier par le profit que la HES-SO Valais/Wallis en retire.
 
-En cas de service de présence, le personnel doit se tenir dans un lieu de
-travail ou de repos déterminé.
-4
+<sup>2</sup> Le congé scientifique est également un moyen à disposition de la direction générale pour encourager l'acquisition de compétences nouvelles, indispensables au développement des activités de la HES-SO Valais/Wallis.
 
-Le service de piquet est autorisé dans les unités d'organisation désignées
-par la direction générale.
-5
+<sup>3</sup> La durée maximale d'un congé scientifique est de un an.
 
-Art. 46
+<sup>4</sup> Les conditions particulières du congé sont réglées par la direction générale.
 
-Service de piquet - Indemnités et compensation
+###### Art. 59 Financement du congé scientifique
 
-Les modalités concernant les indemnités forfaitaires pour le service d'attente, le temps d'intervention, y compris le temps de déplacements, sont arrêtées par la direction générale.
-1
+<sup>1</sup> La HES-SO Valais/Wallis prélève, selon les disponibilités budgétaires, le montant nécessaire au financement du congé scientifique. Elle crée à cet effet un fonds de réserve et en définit les modalités de financement par voie de règlement.
 
-Art. 46a * Age flexible de la retraite
-La HES-SO Valais/Wallis donne la possibilité à ses employés d’avoir un
-âge flexible de retraite entre 58 et 70 ans.
-1
+<sup>2</sup> Le montant maximal versé au bénéficiaire d'un congé scientifique, par la HES-SO Valais/Wallis, ne dépassera pas les 70 pour cent de son traitement. Le pourcentage varie en fonction des années de travail effectuées au sein de la HES-SO Valais/Wallis et de la nature du projet.
 
-Art. 47
+<sup>3</sup> Le revenu total du bénéficiaire d'un congé scientifique, soit le traitement versé par la HES-SO Valais/Wallis et celui versé par un ou des tiers, ne dépassera pas, pour la période considérée, le 100 pour cent du traitement normalement servi.
 
-Réduction d'activité avant la retraite
+###### Art. 60 Charge publique
 
-L'employé ayant un taux d'activité moyen de 50 pour cent ou plus les 5 an nées précédant l’atteinte de l’âge flexible de la retraite peut être autorisé à
-réduire son activité jusqu'à un maximum de 20 pour cent du temps de travail
-ordinaire durant cinq années consécutives au maximum. *
-1
+<sup>1</sup> L'employé occupant une ou des charges publiques a droit à des congés spéciaux, jusqu'à dix jours par an au maximum, calculés au prorata temporis, dans la mesure où il ne peut s'acquitter de ladite charge en dehors des heures ordinaires de travail. \*
 
-2
+<sup>2</sup> Est considérée comme charge publique celle faisant l'objet d'une élection, et non d'une nomination. \*
 
-Le taux d'activité après réduction doit être au minimum de 50 pour cent.
+<sup>3</sup> Le congé est subordonné à l'autorisation de l'autorité d'engagement.
 
-Cette réduction d'activité entraîne une diminution correspondante du traitement.
-3
+<sup>4</sup> Lorsque la limite maximale de dix jours est atteinte, les éventuelles absences supplémentaires sont prises en compte comme vacances, ou font l'objet de congés non payés.
 
-La HES-SO Valais/Wallis prend à sa charge le versement de la totalité des
-cotisations de prévoyance professionnelle, soit les parts employeur et employé, afférentes à la part d'activité réduite et permettant de maintenir le traitement assuré à son niveau antérieur.
-4
+<sup>5</sup> Si la charge publique apparaît comme nécessitant un volume de travail considérable, il sera opéré une réduction adéquate du taux d'activité, avec réduction correspondante du traitement.
 
-Art. 47a * Réduction d'activité après une naissance ou une adoption
-Le collaborateur, après la naissance ou l’adoption d’un ou de plusieurs enfants, a droit dans sa fonction à une réduction de 20 pour cent au plus du
-taux d’occupation, jusqu’à concurrence d’un taux d’occupation résiduel de
-60 pour cent.
-1
+###### Art. 60a \* Congé jeunesse et sport
 
-19
+<sup>1</sup> L’autorité d’engagement est compétente pour l’octroi de congés payés spéciaux jusqu’à concurrence d’un maximum de 12 jours par année (prorata temporis):
 
-414.702
-Le droit à la réduction du taux d’occupation doit être exercé dans les 12
-mois qui suivent la naissance ou l’adoption de l’enfant.
-2
+- a) pour la participation en qualité de chef de cours, d'enseignant ou de participant aux modules de formation et de formation continue d'experts et de moniteurs J+S;
+- b) pour les tâches de surveillance des experts des offres J+S;
+- c) pour la fonction de chef de cours, de coach ou de moniteur des offres.
 
-Le travail à taux réduit débute au plus tard le premier jour qui suit l’expiration du délai de 12 mois mentionné à l’alinéa 2 du présente article.
-3
+<sup>2</sup> L'allocation pour perte de gain revient à l'employeur.
 
-L'autorité d'engagement peut définir par voie de directive les catégories de
-collaborateurs ne bénéficiant pas des dispositions du présent article.
-4
+###### Art. 60b \* Engagement comme sapeurs-pompiers
 
-Pour autant que l’organisation le permette, l’autorité d’engagement peut
-autoriser un taux d’occupation inférieur à 60 pour cent.
-5
+<sup>1</sup> L’autorité d’engagement est compétente pour l’octroi de congés payés spéciaux comme sapeurs-pompiers (prorata temporis) en cas de:
 
-3 Frais de déplacement
-Art. 48
+- a) participation à une formation au niveau cantonal ou national;
+- b) accomplissement d'une inspection de matériel et d'installation de lutte contre le feu, ordonnée par l'Etat;
+- c) participation à un cours communal de sapeurs-pompiers organisé par la commune de domicile de l'intéressé.
 
-Frais de déplacements
+<sup>2</sup> Dans le cadre des activités citées à l’alinéa 1, l'employé touchant une solde ne peut bénéficier d’un congé spécial.
 
-La direction générale est compétente pour fixer, par voie de règlement, les
-modalités relatives aux frais de déplacements de son personnel.
-1
+<sup>3</sup> Les autres activités et la participation à une commission de feu locale doivent faire l’objet d’une demande de congé ordinaire, à faire valoir sur les vacances, en tenant compte des besoins et des exigences de la HES-SO Valais/Wallis.
 
-4 Classification
-Art. 49
+###### Art. 61 Associations du personnel
 
-Commission de classification
+<sup>1</sup> Dès lors qu'un employé participe en qualité de représentant du personnel de la HES-SO Valais/Wallis à une commission, à un comité d'association ou à un groupe de travail mis en place par la HES-SO Valais/Wallis ou l'Etat du Valais, les heures de travail effectuées sont considérées comme temps de travail.
 
-La commission de classification est constituée par la direction générale, les
-milieux concernés entendus. Elle est présidée par le responsable des ressources humaines de la HES-SO Valais/Wallis. Elle comprend cinq
-membres et est constituée comme suit:
-1
+<sup>2</sup> L'autorité d'engagement accorde des congés payés jusqu'à cinq jours au maximum par année aux présidents des associations de personnel et à leurs remplaçants et jusqu'à trois jours au maximum pour les autres membres des comités des associations de personnel reconnues.
 
-a)
-le responsable des ressources humaines de la HES-SO Valais/Wallis;
-b) * 2 représentants d’une association du personnel reconnue (1x personnel d’enseignement et de recherche, 1x personnel administratif et
-technique);
-c) * …
-d)
-deux représentants des cadres de la HES-SO Valais/Wallis, soit le responsable de filière, le responsable d'institut ou le responsable de service.
-2
+<sup>3</sup> Les heures de travail effectuées par les délégués participant à des assemblées syndicales sont considérées comme temps de travail.
 
-La commission peut s'adjoindre des compétences externes.
+<sup>4</sup> La direction générale est responsable du décompte et du contrôle des jours attribués, calculés au pro rata temporis, à ses employés.
 
-3
+###### Art. 62 Congés non payés
 
-Le secrétariat de la commission est assuré par la HES-SO Valais/Wallis.
+<sup>1</sup> Pour favoriser la conciliation entre la vie professionnelle et la vie privée, la HES-SO Valais/Wallis soutient l'octroi de congés non payés pour l’ensemble de son personnel. \*
 
-20
+<sup>2</sup> Pour les employés bénéficiant d’un congé non payé après un congé maternité, d'adoption ou de l'autre parent, l'employeur prend à sa charge les cotisations liées à la prévoyance professionnelle, soit les parts employé et employeur, pour la durée du congé non payé, mais au maximum pendant 3 mois. Le délai de 6 mois prévu à l’article 30 alinéa 3 de la présente ordonnance est suspendu pendant la durée de ce congé non payé. \*
 
-414.702
-Art. 50
-1
+<sup>3</sup> La durée de ces congés non payés est fixée en accord avec le supérieur par décision de l’autorité d’engagement, pour autant que l’activité de l’entité ne soit pas perturbée de façon considérable. \*
 
-Classement et nouvelle évaluation d'une fonction existante
+<sup>4</sup> L'application au requérant des articles 5 et suivants de la présente ordonnance est suspendue pendant la durée du congé non payé. Sont de même suspendues, pendant ce laps de temps, les dispositions légales régissant la responsabilité civile de la HES-SO Valais/Wallis.
 
-Chaque fonction est classée selon son degré de difficulté.
+<sup>5</sup> L'employé doit entreprendre toutes les démarches nécessaires relatives aux couvertures en matière d'assurances sociales pendant son congé non payé, notamment en matière d'assurance-accident ou éventuellement de prévoyance professionnelle.
 
-La classification se détermine selon la formation et l'expérience requises,
-les exigences intellectuelles, la responsabilité liée à la fonction, les exigences et sollicitations psychiques et physiques qu'elle comporte pour l'employé ainsi que les influences de l'environnement auxquelles celui-ci est exposé.
-2
+###### Art. 63 Congé parental non payé \*
 
-Une nouvelle évaluation est établie, si les éléments déterminant le classement d'une fonction existante se modifient de façon notable.
-3
+<sup>1</sup> Les employés parents d'enfants de 0 à 12 ans ont droit à un congé parental sans traitement de dix jours maximum par année (prorata temporis).
 
-Art. 51
+<sup>2</sup> Pendant cette période, l'employeur prend à sa charge les cotisations liées à la prévoyance professionnelle (part employé et employeur) pour la durée du congé non payé.
 
-Requêtes salariales
+<sup>3</sup> Le congé parental est accordé par décision de l'autorité d'engagement.
 
-Toutes les requêtes salariales sont examinées une fois par an. Ces requêtes doivent être déposées auprès du Service des ressources humaines
-de la HES-SO Valais/Wallis jusqu'au 31 janvier. Elles seront traitées par la
-commission de classification pour remise à l'autorité d'engagement et mises
-en vigueur au plus tard au 1er janvier de l'année suivante.
-1
+###### Art. 64 Reconnaissance de la fidélité et départ à la retraite
 
-Art. 52
+<sup>1</sup> La reconnaissance de la fidélité des collaborateurs en activité ou mis au bénéfice de la retraite fait l'objet d'un règlement spécifique de la direction générale.
 
-Compétences pour le classement des fonctions
+# 6 Dispositions transitoires et finales
 
-L'autorité d'engagement range les nouvelles fonctions ainsi que celles faisant l'objet d'une nouvelle évaluation, dans les classes de traitement correspondantes, sur le préavis de la commission de classification.
-1
+###### Art. 65 Droit acquis
 
-L'autorité d'engagement est compétente pour mettre en place et adapter
-les chaînes de fonctions de l'établissement, sur le préavis de la commission
-de classification et en se fondant en principe sur les chaînes de fonctions
-analogues à l'Etat du Valais.
-2
+<sup>1</sup> L'entrée en vigueur de la présente ordonnance ne diminue pas le traitement du personnel en fonction à la HES-SO Valais/Wallis, anciennement HES-Valais et HEVs2. Les traitements des titulaires des fonctions hiérarchiques de directeur et de directeur de domaine ou autres fonctions dirigeantes au bénéfice du traitement majoré, telles que prévues sous l'ancien régime de la loi fixant le traitement du personnel des écoles de formation professionnelle supérieure du 17 novembre 1988 et du règlement fixant le traitement du personnel de la Haute école spécialisée santé-social Valais (HEVs2) du 4 décembre 2002, ne sont pas acquis à leurs titulaires, dans la mesure où lesdits postes sont transformés, supprimés ou réduits. Il en va de même dans les cas de changement de fonction individuelle.
 
-5 Temps de travail, vacances, congés spéciaux et divers
-Art. 53
+###### Art. 66 Litiges
 
-Durée du travail
+<sup>1</sup> Les litiges qui pourraient survenir dans l'interprétation et l'application de la présente ordonnance sont tranchés par le Conseil d'Etat.
 
-La durée hebdomadaire de travail des membres de la direction générale,
-du corps professoral, du corps intermédiaire et du personnel administratif et
-technique engagés à plein temps est de 41 heures.
-1
+<sup>2</sup> La procédure de recours est réglée par la loi sur la procédure et la juridiction administratives du 6 octobre 1976.
 
-Le personnel engagé à temps partiel, dont la décision d'engagement fixe le
-taux d'activité, doit à ses activités le temps pour lequel il a été engagé.
-2
+###### Art. 67 Abrogation du droit antérieur
 
-21
+<sup>1</sup> Avec l'entrée en vigueur de la présente ordonnance sont abrogées toutes les dispositions cantonales contraires, notamment les articles 2a et 6 de l'ordonnance concernant le traitement du personnel des écoles de formation professionnelle supérieure en Valais du 13 décembre 1995, ainsi que le règlement fixant le traitement du personnel de la Haute école spécialisée santé-social Valais (HEVs2) du 4 décembre 2002.
 
-414.702
-Les directeurs des Hautes Ecoles et les membres du corps professoral, à
-l’exception des chargés de cours, bénéficient d'au moins 160 heures de leur
-charge totale annuelle déterminante, selon les feuilles de charges, pour leur
-perfectionnement professionnel individuel. Ce droit est proportionnel au taux
-d'activité et peut évoluer en fonction des dispositions arrêtées par la HESSO. *
-3
+<sup>2</sup> Est réservée l'application de l'article 68 de la présente ordonnance.
 
-Art. 54
+###### Art. 68 Droit transitoire
 
-Droit aux vacances
+<sup>1</sup> Le personnel en fonction au moment de l'entrée en vigueur de la présente ordonnance conserve l'intégralité de l'augmentation liée à la prestation, respectivement des parts d'expérience acquises.
 
-Les directeurs des Hautes Ecoles et les membres du corps professoral ont
-droit à 25 jours de vacances.
-1
+<sup>2</sup> L'évolution des traitements après l'entrée en vigueur de la présente ordonnance est soumise en principe aux nouvelles dispositions.
 
-Le directeur de la HES-SO Valais/Wallis, les membres du corps intermédiaire et du personnel administratif et technique ont droit aux vacances annuelles suivantes:
-2
+<sup>3</sup> Les bénéficiaires d'une prime de performance avant l'entrée en vigueur de la présente ordonnance demeurent soumis aux anciennes dispositions régissant les parts d'expérience et la prime de performance jusqu'au moment où ils atteignent le traitement maximum. La procédure d'appréciation et les bases de calcul de la prime de performance sont régies par les nouvelles dispositions. Le Conseil d'Etat conserve la possibilité d'appliquer à ces éléments un coefficient de 0.6 à 1.4.
 
-Age (année de naissance)
+<sup>4</sup> Le passage de l'ancien statut au nouveau statut se fait ex lege, sans nouvelle décision individuelle.
 
-Nombre de jours de vacances
+<sup>5</sup> Pour des cas particuliers, tels notamment l'engagement à l'essai, la maladie ou le changement de la dénomination de la fonction, des décisions individuelles peuvent être prises.
 
-jusqu'à 44 ans
+<sup>6</sup> Les professeurs HES qui assument une responsabilité d'unité et en fonction au 1<sup>er</sup> janvier 2016 sont mis au bénéfice d'une indemnité pour responsabilité supplémentaire au sens de l'article 43 de la présente ordonnance. Cette indemnité n'est plus due par l'employeur en cas de changement de fonction ou d'organisation interne \*
 
-25 jours
+###### Art. 69 Rapports de service existants
 
-de 45 à 49 ans
+<sup>1</sup> Les rapports de service établis avant l'entrée en vigueur de la présente ordonnance sont automatiquement maintenus conformément au nouveau droit, à moins d'avoir été dissouts par une résiliation ou un non renouvellement en vertu de l'ancien droit.
 
-27 jours
+###### Art. 70 Chaînes de fonctions
 
-de 50 à 56 ans
+<sup>1</sup> Les chaînes de fonctions utilisées auprès de la HES-SO Valais/Wallis avant l'entrée en vigueur de l'ordonnance sont reprises sans modification, à l'exception de l'autorité d'engagement.
 
-30 jours
+###### Art. 71 Procédures pendantes
 
-dès 57 ans
+<sup>1</sup> Les procédures pendantes lors de l'entrée en vigueur de l'ordonnance sont poursuivies conformément à l'ancien droit.
 
-32 jours
+###### Art. 72 Dispositions d'exécution
 
-Pour les employés engagés à temps partiel, le nombre annuel de jours de
-vacances est proportionnel à leur taux d'activité.
-3
+<sup>1</sup> La direction générale édicte par voie de règlement toutes les dispositions utiles en vue de l'application et de l'exécution de la présente ordonnance.
 
-Les absences et les vacances sont fixées d'entente avec la direction de
-manière à éviter de perturber la bonne exécution du travail.
-4
+###### Art. 73 Entrée en vigueur
 
-Art. 55
+<sup>1</sup> La présente ordonnance sera publiée dans le Bulletin officiel pour entrer en vigueur simultanément à la loi sur la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis du 16 novembre 2012.
 
-Congés spéciaux
+# T1 Dispositions transitoires de la modification du 30.03.2022 \*
 
-Des congés spéciaux, à prendre en relation avec l'événement, sont accordés aux employés conformément au barème suivant:
-1
+###### Art. T1-1 \* Dispositions transitoires
 
-a)
+<sup>1</sup> Les procédures pendantes lors de l’entrée en vigueur de la modification de la présente ordonnance sont poursuivies conformément à l’ancien droit.
 
-b)
+# A1 Annexe 1 à l'article 7 alinéa 1
 
-22
+###### Art. A1-1 Echelle des traitements (13<sup>e</sup> salaire inclus) des membres du corps intermédiaire et du personnel administratif et technique de la HES-SO Valais/Wallis \*
 
-décès:
-1.
-cinq jours: conjoint, partenaire, son enfant,
-2.
-trois jours: père, mère,
-3.
-deux jours: frère, sœur, beau-père, belle-mère;
-décès, si l'ensevelissement a lieu un jour ouvrable:
-1.
-un jour: petit-enfant, grand-parent, arrière-grand-parent, beaufrère, belle-soeur, oncle, tante, neveu, nièce,
-2.
-demi-jour: cousin(e) 1er degré, parrain, marraine, filleul(e);
+<sup>1</sup> Traitement annuel indice 100 points (état au 01.01.2014)
 
-414.702
-c)
+| Classes | Minimum | Maximum |
+|---|---|---|
+| 1 | Fr. 128'449.75 | Fr. 179'829.65 |
+| 2 | Fr. 124'224.10 | Fr. 173'913.75 |
+| 3 | Fr. 120'140.15 | Fr. 168'196.20 |
+| 4 | Fr. 116'192.05 | Fr. 162'668.85 |
+| 5 | Fr. 112'370.05 | Fr. 157'318.05 |
+| 6 | Fr. 108'676.75 | Fr. 152'147.45 |
+| 7 | Fr. 105'100.45 | Fr. 147'140.65 |
+| 8 | Fr. 101'647.00 | Fr. 142'305.80 |
+| 9 | Fr. 98'304.70 | Fr. 137'626.60 |
+| 10 | Fr. 93'711.80 | Fr. 131'196.50 |
+| 11 | Fr. 89'336.00 | Fr. 125'070.40 |
+| 12 | Fr. 85'161.70 | Fr. 119'226.40 |
+| 13 | Fr. 81'183.05 | Fr. 113'656.25 |
+| 14 | Fr. 77'390.95 | Fr. 108'347.35 |
+| 15 | Fr. 73'776.30 | Fr. 103'286.80 |
+| 16 | Fr. 70'330.00 | Fr. 98'462.00 |
+| 17 | Fr. 67'044.25 | Fr. 93'861.95 |
+| 18 | Fr. 63'913.20 | Fr. 89'478.50 |
+| 19 | Fr. 60'926.45 | Fr. 85'297.05 |
+| 20 | Fr. 58'080.75 | Fr. 81'313.05 |
+| 21 | Fr. 55'368.95 | Fr. 77'516.55 |
+| 22 | Fr. 52'781.95 | Fr. 73'894.75 |
+| 23 | Fr. 50'316.50 | Fr. 70'443.10 |
+| 24 | Fr. 47'965.45 | Fr. 67'151.65 |
+| 25 | Fr. 45'726.20 | Fr. 64'016.70 |
+| 26 | Fr. 43'590.30 | Fr. 61'026.40 |
 
-d)
+# A2 Annexe 2 à l'article 7 alinéa 2
 
-mariage:
-1.
-six jours ouvrables: son propre mariage (à prendre au plus tard
-une année après le mariage civil),
-2.
-un jour: mariage d'un ascendant ou d'un descendant (enfant et
-petit-enfant, frère ou soeur, beau-frère ou belle-soeur), à condition que la cérémonie ait lieu un jour ouvrable;
-déménagement de la résidence principale: un jour ouvrable.
+###### Art. A2-2 \* Echelle des traitements (13<sup>e</sup> salaire inclus) des membres de la direction générale et du corps professoral de la HES-SO Valais/Wallis \*
 
-Pour les cas de maladie ou d'accident d'un proche, le directeur de la Haute
-école concernée ou le directeur de la HES-SO Valais/Wallis est compétent
-pour accorder un congé ne dépassant pas cinq jours ouvrables, pour une
-seule et même maladie ou accident. Ce nombre de jours est déterminé selon les besoins et la gravité de la maladie ou de l'accident. Toutefois, un
-maximum de dix jours par année peut être accordé à un employé.
-2
+<sup>1</sup> Traitement annuel indice 100 points (état au 01.01.2014)
 
-3
+| Classes | Fonctions | Minimum | Maximum |
+|---|---|---|---|
+| E92 | Directeur(trice) de la HES-SO Valais Wallis | Fr. 189'335 | Fr. 223'415 |
+| E91 | Directeur(trice) d'une Haute école | Fr. 173'557 | Fr. 199'590 |
+| E89 | Professeur(e) HES ordinaire | Fr. 117'598 | Fr. 170'517 |
+| E88 | Professeur(e) HES associé(e) | Fr. 112'533 | Fr. 163'174 |
+| E87 | Maître d'enseignement HES | Fr. 107'742 | Fr. 156'225 |
+| E39 | Enseignant(e) ES | Fr. 105'421 | Fr. 152'860 |
+| E86 | Professeur(e) HES assistant(e) | Fr. 103'531 | Fr. 150'120 |
+| E85 | Chargé(e) de cours HES | Fr. 101'277 | Fr. 146'851 |
 
-Tous les autres congés sont déduits des congés règlementaires.
+RCV BO/Abl. 52/2014, 52/2014
 
-Les congés spéciaux sont accordés au prorata du degré d'occupation de
-l'employé. Pour les employés à temps partiel, les congés spéciaux sont accordés, pour autant que l'événement intervienne un jour de travail planifié et
-selon l'horaire habituel prévu du jour concerné, mais au maximum 8h12 par
-jour de congé spécial. *
-4
+# Tableau des modifications par date de décision
 
-Les concubins sont bénéficiaires des congés spéciaux susmentionnés au
-même titre que les personnes mariées et les partenaires enregistrés. Sont
-considérées comme concubins, les personnes vivant en couple sous le
-même toit.
-5
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 16.12.2014 | 01.01.2015 | Acte législatif | première version | BO/Abl. 52/2014, 52/2014 |
+| 17.08.2016 | 01.09.2016 | Art. 42 | révisé totalement | BO/Abl. 35/2016 |
+| 17.08.2016 | 01.09.2016 | Art. 43 al. 1 | modifié | BO/Abl. 35/2016 |
+| 17.08.2016 | 01.09.2016 | Art. 43 al. 2 | modifié | BO/Abl. 35/2016 |
+| 17.08.2016 | 01.09.2016 | Art. 43 al. 3 | abrogé | BO/Abl. 35/2016 |
+| 17.08.2016 | 01.09.2016 | Art. 55 al. 4 | modifié | BO/Abl. 35/2016 |
+| 17.08.2016 | 01.09.2016 | Art. 68 al. 6 | introduit | BO/Abl. 35/2016 |
+| 17.08.2016 | 01.09.2016 | Art. A2-2 | révisé totalement | BO/Abl. 35/2016 |
+| 30.03.2022 | 01.04.2022 | Préambule | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 8 al. 5 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 9 al. 1<sup>bis</sup> | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 9 al. 3 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 9 al. 5 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 37 al. 1 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 37 al. 2 | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 37 al. 3 | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 37a | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 41 | titre modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 41a | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 46a | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 47 al. 1 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 47a | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 49 al. 1, b) | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 49 al. 1, c) | abrogé | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 53 al. 3 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 60 al. 2 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 62 al. 1 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 62 al. 2 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. 62 al. 3 | modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Titre T1 | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. T1-1 | introduit | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. A1-1 | titre modifié | RO/AGS 2022-028 |
+| 30.03.2022 | 01.04.2022 | Art. A2-2 | titre modifié | RO/AGS 2022-028 |
+| 02.12.2026 | 01.09.2026 | Titre de l'acte législatif | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 5 al. 1 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 8 al. 1 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 9 al. 1<sup>bis</sup> | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 11 al. 3 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 13 al. 6 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 24 al. 4 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 30 | titre modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 30 al. 1<sup>bis</sup> | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 30 al. 2 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 30 al. 3 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 30 al. 3<sup>bis</sup> | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 30 al. 4 | abrogé | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 30 al. 9 | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 32 al. 2 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 33 al. 3 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 36 | titre modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 36 al. 1 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 36 al. 3 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 36 al. 5 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 36 al. 7 | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 36 al. 8 | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 37 | titre modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 37 al. 1 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 37 al. 4 | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 37 al. 5 | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 37 al. 6 | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 37 al. 7 | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 40 | titre modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 40a | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 41 al. 2 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 42 | abrogé | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 43 al. 1 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 43 al. 1<sup>bis</sup> | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 43a | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 44a | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 47 al. 1 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 47 al. 1<sup>bis</sup> | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 47a al. 3 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 47a al. 4 | abrogé | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Titre 3 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 48 | titre modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 48 al. 1 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 50 | titre modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 50 al. 3 | abrogé | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 50a | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 51 | titre modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 51 al. 1 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 52 | titre modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 52 al. 1 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 52 al. 2 | abrogé | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 53 al. 2 | abrogé | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 54a | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 al. 1, a), 1. | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 al. 1, a), 2. | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 al. 1, a), 3. | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 al. 1, b) | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 al. 1, b), 1. | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 al. 1, c), 1. | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 al. 1, c), 2. | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 al. 1, c<sup>bis</sup>) | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 al. 1, d) | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 al. 2 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 55 al. 4 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 60 al. 1 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 60a | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 60b | introduit | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 62 al. 2 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 62 al. 3 | modifié | RO/AGS 2026-136 |
+| 02.12.2026 | 01.09.2026 | Art. 63 | titre modifié | RO/AGS 2026-136 |
 
-Art. 56
+# Tableau des modifications par disposition
 
-Règlement sur le temps travail
-
-L'autorité d'engagement édicte un règlement qui fixe les modalités concernant notamment:
-1
-
-a)
-b)
-c)
-d)
-e)
-f)
-
-la durée du travail;
-les modèles d'horaires;
-les responsabilités de contrôle et de surveillance;
-les principes de gestion du temps de travail;
-les congés spéciaux et les vacances;
-le départ ou le décès.
-
-Art. 57
-1
-
-Jours fériés
-
-L'ensemble du personnel a droit aux jours fériés cantonaux.
-23
-
-414.702
-Dans le cas où un ou plusieurs jours fériés ne correspondent pas à un jour
-ouvrable, la compensation par des jours chômés est prévue, et ce jusqu'à
-concurrence du nombre total des jours fériés cantonaux.
-2
-
-La direction générale fixe cette compensation par voie de décision, en accord avec les associations du personnel, et en se basant sur les jours chômés prévus dans la législation cantonale.
-3
-
-Art. 58
-
-Congé scientifique
-
-Le congé scientifique est en principe réservé aux professeurs qui peuvent
-justifier d'un projet professionnel agréé par la direction générale. Un tel
-congé doit par ailleurs se justifier par le profit que la HES-SO Valais/Wallis
-en retire.
-1
-
-Le congé scientifique est également un moyen à disposition de la direction
-générale pour encourager l'acquisition de compétences nouvelles, indispensables au développement des activités de la HES-SO Valais/Wallis.
-2
-
-3
-
-La durée maximale d'un congé scientifique est de un an.
-
-Les conditions particulières du congé sont réglées par la direction générale.
-4
-
-Art. 59
-
-Financement du congé scientifique
-
-La HES-SO Valais/Wallis prélève, selon les disponibilités budgétaires, le
-montant nécessaire au financement du congé scientifique. Elle crée à cet effet un fonds de réserve et en définit les modalités de financement par voie
-de règlement.
-1
-
-Le montant maximal versé au bénéficiaire d'un congé scientifique, par la
-HES-SO Valais/Wallis, ne dépassera pas les 70 pour cent de son traitement.
-Le pourcentage varie en fonction des années de travail effectuées au sein
-de la HES-SO Valais/Wallis et de la nature du projet.
-2
-
-Le revenu total du bénéficiaire d'un congé scientifique, soit le traitement
-versé par la HES-SO Valais/Wallis et celui versé par un ou des tiers, ne dépassera pas, pour la période considérée, le 100 pour cent du traitement normalement servi.
-3
-
-24
-
-414.702
-Art. 60
-
-Charge publique
-
-L'employé occupant une charge publique a droit à des congés spéciaux,
-jusqu'à dix jours par an au maximum, calculés au prorata temporis, dans la
-mesure où il ne peut s'acquitter de ladite charge en dehors des heures ordinaires de travail.
-1
-
-Est considérée comme charge publique celle faisant l'objet d'une élection,
-et non d'une nomination. *
-2
-
-3
-
-Le congé est subordonné à l'autorisation de l'autorité d'engagement.
-
-Lorsque la limite maximale de dix jours est atteinte, les éventuelles absences supplémentaires sont prises en compte comme vacances, ou font
-l'objet de congés non payés.
-4
-
-Si la charge publique apparaît comme nécessitant un volume de travail
-considérable, il sera opéré une réduction adéquate du taux d'activité, avec
-réduction correspondante du traitement.
-5
-
-Art. 61
-
-Associations du personnel
-
-Dès lors qu'un employé participe en qualité de représentant du personnel
-de la HES-SO Valais/Wallis à une commission, à un comité d'association ou
-à un groupe de travail mis en place par la HES-SO Valais/Wallis ou l'Etat du
-Valais, les heures de travail effectuées sont considérées comme temps de
-travail.
-1
-
-L'autorité d'engagement accorde des congés payés jusqu'à cinq jours au
-maximum par année aux présidents des associations de personnel et à
-leurs remplaçants et jusqu'à trois jours au maximum pour les autres
-membres des comités des associations de personnel reconnues.
-2
-
-Les heures de travail effectuées par les délégués participant à des assemblées syndicales sont considérées comme temps de travail.
-3
-
-La direction générale est responsable du décompte et du contrôle des
-jours attribués, calculés au pro rata temporis, à ses employés.
-4
-
-Art. 62
-
-Congés non payés
-
-Pour favoriser la conciliation entre la vie professionnelle et la vie privée, la
-HES-SO Valais/Wallis soutient l'octroi de congés non payés pour l’ensemble
-de son personnel. *
-1
-
-25
-
-414.702
-Pour les employés bénéficiant d’un congé non payé après un congé maternité, d'adoption ou de paternité, l'employeur prend à sa charge les cotisations liées à la prévoyance professionnelle, soit les parts employé et employeur, pour la durée du congé non payé, mais au maximum pendant 3
-mois *
-2
-
-La durée de ces congés non payés est fixée en accord avec le supérieur
-par décision de l’autorité d’engagement. *
-3
-
-L'application au requérant des articles 5 et suivants de la présente ordonnance est suspendue pendant la durée du congé non payé. Sont de même
-suspendues, pendant ce laps de temps, les dispositions légales régissant la
-responsabilité civile de la HES-SO Valais/Wallis.
-4
-
-L'employé doit entreprendre toutes les démarches nécessaires relatives
-aux couvertures en matière d'assurances sociales pendant son congé non
-payé, notamment en matière d'assurance-accident ou éventuellement de
-prévoyance professionnelle.
-5
-
-Art. 63
-
-Congé parental
-
-Les employés parents d'enfants de 0 à 12 ans ont droit à un congé parental sans traitement de dix jours maximum par année (prorata temporis).
-1
-
-Pendant cette période, l'employeur prend à sa charge les cotisations liées
-à la prévoyance professionnelle (part employé et employeur) pour la durée
-du congé non payé.
-2
-
-3
-
-Le congé parental est accordé par décision de l'autorité d'engagement.
-
-Art. 64
-
-Reconnaissance de la fidélité et départ à la retraite
-
-La reconnaissance de la fidélité des collaborateurs en activité ou mis au
-bénéfice de la retraite fait l'objet d'un règlement spécifique de la direction générale.
-1
-
-26
-
-414.702
-6 Dispositions transitoires et finales
-Art. 65
-
-Droit acquis
-
-L'entrée en vigueur de la présente ordonnance ne diminue pas le traitement du personnel en fonction à la HES-SO Valais/Wallis, anciennement
-HES-Valais et HEVs2. Les traitements des titulaires des fonctions hiérarchiques de directeur et de directeur de domaine ou autres fonctions dirigeantes au bénéfice du traitement majoré, telles que prévues sous l'ancien
-régime de la loi fixant le traitement du personnel des écoles de formation
-professionnelle supérieure du 17 novembre 1988 et du règlement fixant le
-traitement du personnel de la Haute école spécialisée santé-social Valais
-(HEVs2) du 4 décembre 2002, ne sont pas acquis à leurs titulaires, dans la
-mesure où lesdits postes sont transformés, supprimés ou réduits. Il en va de
-même dans les cas de changement de fonction individuelle.
-1
-
-Art. 66
-
-Litiges
-
-Les litiges qui pourraient survenir dans l'interprétation et l'application de la
-présente ordonnance sont tranchés par le Conseil d'Etat.
-1
-
-La procédure de recours est réglée par la loi sur la procédure et la juridiction administratives du 6 octobre 1976.
-2
-
-Art. 67
-
-Abrogation du droit antérieur
-
-Avec l'entrée en vigueur de la présente ordonnance sont abrogées toutes
-les dispositions cantonales contraires, notamment les articles 2a et 6 de l'ordonnance concernant le traitement du personnel des écoles de formation
-professionnelle supérieure en Valais du 13 décembre 1995, ainsi que le règlement fixant le traitement du personnel de la Haute école spécialisée santé-social Valais (HEVs2) du 4 décembre 2002.
-1
-
-2
-
-Est réservée l'application de l'article 68 de la présente ordonnance.
-
-Art. 68
-
-Droit transitoire
-
-Le personnel en fonction au moment de l'entrée en vigueur de la présente
-ordonnance conserve l'intégralité de l'augmentation liée à la prestation, respectivement des parts d'expérience acquises.
-1
-
-L'évolution des traitements après l'entrée en vigueur de la présente ordonnance est soumise en principe aux nouvelles dispositions.
-2
-
-27
-
-414.702
-Les bénéficiaires d'une prime de performance avant l'entrée en vigueur de
-la présente ordonnance demeurent soumis aux anciennes dispositions régissant les parts d'expérience et la prime de performance jusqu'au moment
-où ils atteignent le traitement maximum. La procédure d'appréciation et les
-bases de calcul de la prime de performance sont régies par les nouvelles
-dispositions. Le Conseil d'Etat conserve la possibilité d'appliquer à ces éléments un coefficient de 0.6 à 1.4.
-3
-
-Le passage de l'ancien statut au nouveau statut se fait ex lege, sans nouvelle décision individuelle.
-4
-
-Pour des cas particuliers, tels notamment l'engagement à l'essai, la maladie ou le changement de la dénomination de la fonction, des décisions individuelles peuvent être prises.
-5
-
-Les professeurs HES qui assument une responsabilité d'unité et en fonction au 1er janvier 2016 sont mis au bénéfice d'une indemnité pour responsabilité supplémentaire au sens de l'article 43 de la présente ordonnance.
-Cette indemnité n'est plus due par l'employeur en cas de changement de
-fonction ou d'organisation interne *
-6
-
-Art. 69
-
-Rapports de service existants
-
-Les rapports de service établis avant l'entrée en vigueur de la présente ordonnance sont automatiquement maintenus conformément au nouveau
-droit, à moins d'avoir été dissouts par une résiliation ou un non renouvellement en vertu de l'ancien droit.
-1
-
-Art. 70
-
-Chaînes de fonctions
-
-Les chaînes de fonctions utilisées auprès de la HES-SO Valais/Wallis
-avant l'entrée en vigueur de l'ordonnance sont reprises sans modification, à
-l'exception de l'autorité d'engagement.
-1
-
-Art. 71
-
-Procédures pendantes
-
-Les procédures pendantes lors de l'entrée en vigueur de l'ordonnance sont
-poursuivies conformément à l'ancien droit.
-1
-
-Art. 72
-
-Dispositions d'exécution
-
-La direction générale édicte par voie de règlement toutes les dispositions
-utiles en vue de l'application et de l'exécution de la présente ordonnance.
-1
-
-28
-
-414.702
-Art. 73
-
-Entrée en vigueur
-
-La présente ordonnance sera publiée dans le Bulletin officiel pour entrer en
-vigueur simultanément à la loi sur la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis du 16 novembre 2012.
-1
-
-T1 Dispositions transitoires de la modification du 30.03.2022 *
-Art. T1-1 * Dispositions transitoires
-Les procédures pendantes lors de l’entrée en vigueur de la modification de
-la présente ordonnance sont poursuivies conformément à l’ancien droit.
-1
-
-A1 Annexe 1 à l'article 7 alinéa 1
-Art. A1-1
-
-1
-
-Echelle des traitements (13e salaire inclus) des membres du
-corps intermédiaire et du personnel administratif et technique de
-la HES-SO Valais/Wallis *
-
-Traitement annuel indice 100 points (état au 01.01.2014)
-
-Classes
-
-Minimum
-
-Maximum
-
-1
-
-Fr. 128'449.75
-
-Fr. 179'829.65
-
-2
-
-Fr. 124'224.10
-
-Fr. 173'913.75
-
-3
-
-Fr. 120'140.15
-
-Fr. 168'196.20
-
-4
-
-Fr. 116'192.05
-
-Fr. 162'668.85
-
-5
-
-Fr. 112'370.05
-
-Fr. 157'318.05
-
-6
-
-Fr. 108'676.75
-
-Fr. 152'147.45
-
-7
-
-Fr. 105'100.45
-
-Fr. 147'140.65
-
-8
-
-Fr. 101'647.00
-
-Fr. 142'305.80
-
-9
-
-Fr. 98'304.70
-
-Fr. 137'626.60
-
-10
-
-Fr. 93'711.80
-
-Fr. 131'196.50
-
-11
-
-Fr. 89'336.00
-
-Fr. 125'070.40
-
-12
-
-Fr. 85'161.70
-
-Fr. 119'226.40
-29
-
-414.702
-Classes
-
-Minimum
-
-Maximum
-
-13
-
-Fr. 81'183.05
-
-Fr. 113'656.25
-
-14
-
-Fr. 77'390.95
-
-Fr. 108'347.35
-
-15
-
-Fr. 73'776.30
-
-Fr. 103'286.80
-
-16
-
-Fr. 70'330.00
-
-Fr. 98'462.00
-
-17
-
-Fr. 67'044.25
-
-Fr. 93'861.95
-
-18
-
-Fr. 63'913.20
-
-Fr. 89'478.50
-
-19
-
-Fr. 60'926.45
-
-Fr. 85'297.05
-
-20
-
-Fr. 58'080.75
-
-Fr. 81'313.05
-
-21
-
-Fr. 55'368.95
-
-Fr. 77'516.55
-
-22
-
-Fr. 52'781.95
-
-Fr. 73'894.75
-
-23
-
-Fr. 50'316.50
-
-Fr. 70'443.10
-
-24
-
-Fr. 47'965.45
-
-Fr. 67'151.65
-
-25
-
-Fr. 45'726.20
-
-Fr. 64'016.70
-
-26
-
-Fr. 43'590.30
-
-Fr. 61'026.40
-
-A2 Annexe 2 à l'article 7 alinéa 2
-Art. A2-2 * Echelle des traitements (13e salaire inclus) des membres de la
-direction générale et du corps professoral de la HES-SO
-Valais/Wallis *
-1
-
-Traitement annuel indice 100 points (état au 01.01.2014)
-
-Classes Fonctions
-
-Minimum
-
-E92
-
-Directeur(trice) de la HES-SO Valais
-Wallis
-
-Fr. 189'335 Fr. 223'415
-
-E91
-
-Directeur(trice) d'une Haute école
-
-Fr. 173'557 Fr. 199'590
-
-E89
-
-Professeur(e) HES ordinaire
-
-Fr. 117'598 Fr. 170'517
-
-E88
-
-Professeur(e) HES associé(e)
-
-Fr. 112'533 Fr. 163'174
-
-E87
-
-Maître d'enseignement HES
-
-Fr. 107'742 Fr. 156'225
-
-30
-
-Maximum
-
-414.702
-Classes Fonctions
-
-Minimum
-
-Maximum
-
-E39
-
-Enseignant(e) ES
-
-Fr. 105'421 Fr. 152'860
-
-E86
-
-Professeur(e) HES assistant(e)
-
-Fr. 103'531 Fr. 150'120
-
-E85
-
-Chargé(e) de cours HES
-
-Fr. 101'277 Fr. 146'851
-
-31
-
-414.702
-
-Tableau des modifications par date de décision
-Adoption
-16.12.2014
-17.08.2016
-17.08.2016
-17.08.2016
-17.08.2016
-17.08.2016
-17.08.2016
-17.08.2016
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-
-32
-
-Entrée en vigueur
-01.01.2015
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-
-Elément
-Acte législatif
-Art. 42
-Art. 43 al. 1
-Art. 43 al. 2
-Art. 43 al. 3
-Art. 55 al. 4
-Art. 68 al. 6
-Art. A2-2
-Préambule
-Art. 8 al. 5
-Art. 9 al. 1bis
-Art. 9 al. 3
-Art. 9 al. 5
-Art. 37 al. 1
-Art. 37 al. 2
-Art. 37 al. 3
-Art. 37a
-Art. 41
-Art. 41a
-Art. 46a
-Art. 47 al. 1
-Art. 47a
-Art. 49 al. 1, b)
-Art. 49 al. 1, c)
-Art. 53 al. 3
-Art. 60 al. 2
-Art. 62 al. 1
-Art. 62 al. 2
-Art. 62 al. 3
-Titre T1
-Art. T1-1
-Art. A1-1
-Art. A2-2
-
-Modification
-première version
-révisé totalement
-modifié
-modifié
-abrogé
-modifié
-introduit
-révisé totalement
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-titre modifié
-introduit
-introduit
-modifié
-introduit
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-titre modifié
-titre modifié
-
-Source publication
-BO/Abl. 52/2014, 52/2014
-BO/Abl. 35/2016
-BO/Abl. 35/2016
-BO/Abl. 35/2016
-BO/Abl. 35/2016
-BO/Abl. 35/2016
-BO/Abl. 35/2016
-BO/Abl. 35/2016
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-
-414.702
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-Préambule
-Art. 8 al. 5
-Art. 9 al. 1bis
-Art. 9 al. 3
-Art. 9 al. 5
-Art. 37 al. 1
-Art. 37 al. 2
-Art. 37 al. 3
-Art. 37a
-Art. 41
-Art. 41a
-Art. 42
-Art. 43 al. 1
-Art. 43 al. 2
-Art. 43 al. 3
-Art. 46a
-Art. 47 al. 1
-Art. 47a
-Art. 49 al. 1, b)
-Art. 49 al. 1, c)
-Art. 53 al. 3
-Art. 55 al. 4
-Art. 60 al. 2
-Art. 62 al. 1
-Art. 62 al. 2
-Art. 62 al. 3
-Art. 68 al. 6
-Titre T1
-Art. T1-1
-Art. A1-1
-Art. A2-2
-Art. A2-2
-
-Adoption
-16.12.2014
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-17.08.2016
-17.08.2016
-17.08.2016
-17.08.2016
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-17.08.2016
-30.03.2022
-30.03.2022
-30.03.2022
-30.03.2022
-17.08.2016
-30.03.2022
-30.03.2022
-30.03.2022
-17.08.2016
-30.03.2022
-
-Entrée en vigueur
-01.01.2015
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.09.2016
-01.04.2022
-01.04.2022
-01.04.2022
-01.04.2022
-01.09.2016
-01.04.2022
-01.04.2022
-01.04.2022
-01.09.2016
-01.04.2022
-
-Modification
-première version
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-titre modifié
-introduit
-révisé totalement
-modifié
-modifié
-abrogé
-introduit
-modifié
-introduit
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-titre modifié
-révisé totalement
-titre modifié
-
-Source publication
-BO/Abl. 52/2014, 52/2014
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-BO/Abl. 35/2016
-BO/Abl. 35/2016
-BO/Abl. 35/2016
-BO/Abl. 35/2016
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-BO/Abl. 35/2016
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-BO/Abl. 35/2016
-RO/AGS 2022-028
-RO/AGS 2022-028
-RO/AGS 2022-028
-BO/Abl. 35/2016
-RO/AGS 2022-028
-
-33
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 16.12.2014 | 01.01.2015 | première version | BO/Abl. 52/2014, 52/2014 |
+| Titre de l'acte législatif | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Préambule | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 5 al. 1 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 8 al. 1 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 8 al. 5 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 9 al. 1<sup>bis</sup> | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. 9 al. 1<sup>bis</sup> | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 9 al. 3 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 9 al. 5 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 11 al. 3 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 13 al. 6 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 24 al. 4 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 30 | 02.12.2026 | 01.09.2026 | titre modifié | RO/AGS 2026-136 |
+| Art. 30 al. 1<sup>bis</sup> | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 30 al. 2 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 30 al. 3 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 30 al. 3<sup>bis</sup> | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 30 al. 4 | 02.12.2026 | 01.09.2026 | abrogé | RO/AGS 2026-136 |
+| Art. 30 al. 9 | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 32 al. 2 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 33 al. 3 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 36 | 02.12.2026 | 01.09.2026 | titre modifié | RO/AGS 2026-136 |
+| Art. 36 al. 1 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 36 al. 3 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 36 al. 5 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 36 al. 7 | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 36 al. 8 | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 37 | 02.12.2026 | 01.09.2026 | titre modifié | RO/AGS 2026-136 |
+| Art. 37 al. 1 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 37 al. 1 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 37 al. 2 | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. 37 al. 3 | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. 37 al. 4 | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 37 al. 5 | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 37 al. 6 | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 37 al. 7 | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 37a | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. 40 | 02.12.2026 | 01.09.2026 | titre modifié | RO/AGS 2026-136 |
+| Art. 40a | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 41 | 30.03.2022 | 01.04.2022 | titre modifié | RO/AGS 2022-028 |
+| Art. 41 al. 2 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 41a | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. 42 | 17.08.2016 | 01.09.2016 | révisé totalement | BO/Abl. 35/2016 |
+| Art. 42 | 02.12.2026 | 01.09.2026 | abrogé | RO/AGS 2026-136 |
+| Art. 43 al. 1 | 17.08.2016 | 01.09.2016 | modifié | BO/Abl. 35/2016 |
+| Art. 43 al. 1 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 43 al. 1<sup>bis</sup> | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 43 al. 2 | 17.08.2016 | 01.09.2016 | modifié | BO/Abl. 35/2016 |
+| Art. 43 al. 3 | 17.08.2016 | 01.09.2016 | abrogé | BO/Abl. 35/2016 |
+| Art. 43a | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 44a | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 46a | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. 47 al. 1 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 47 al. 1 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 47 al. 1<sup>bis</sup> | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 47a | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. 47a al. 3 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 47a al. 4 | 02.12.2026 | 01.09.2026 | abrogé | RO/AGS 2026-136 |
+| Titre 3 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 48 | 02.12.2026 | 01.09.2026 | titre modifié | RO/AGS 2026-136 |
+| Art. 48 al. 1 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 49 al. 1, b) | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 49 al. 1, c) | 30.03.2022 | 01.04.2022 | abrogé | RO/AGS 2022-028 |
+| Art. 50 | 02.12.2026 | 01.09.2026 | titre modifié | RO/AGS 2026-136 |
+| Art. 50 al. 3 | 02.12.2026 | 01.09.2026 | abrogé | RO/AGS 2026-136 |
+| Art. 50a | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 51 | 02.12.2026 | 01.09.2026 | titre modifié | RO/AGS 2026-136 |
+| Art. 51 al. 1 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 52 | 02.12.2026 | 01.09.2026 | titre modifié | RO/AGS 2026-136 |
+| Art. 52 al. 1 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 52 al. 2 | 02.12.2026 | 01.09.2026 | abrogé | RO/AGS 2026-136 |
+| Art. 53 al. 2 | 02.12.2026 | 01.09.2026 | abrogé | RO/AGS 2026-136 |
+| Art. 53 al. 3 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 54a | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 55 al. 1, a), 1. | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 55 al. 1, a), 2. | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 55 al. 1, a), 3. | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 55 al. 1, b) | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 55 al. 1, b), 1. | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 55 al. 1, c), 1. | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 55 al. 1, c), 2. | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 55 al. 1, c<sup>bis</sup>) | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 55 al. 1, d) | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 55 al. 2 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 55 al. 4 | 17.08.2016 | 01.09.2016 | modifié | BO/Abl. 35/2016 |
+| Art. 55 al. 4 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 60 al. 1 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 60 al. 2 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 60a | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 60b | 02.12.2026 | 01.09.2026 | introduit | RO/AGS 2026-136 |
+| Art. 62 al. 1 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 62 al. 2 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 62 al. 2 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 62 al. 3 | 30.03.2022 | 01.04.2022 | modifié | RO/AGS 2022-028 |
+| Art. 62 al. 3 | 02.12.2026 | 01.09.2026 | modifié | RO/AGS 2026-136 |
+| Art. 63 | 02.12.2026 | 01.09.2026 | titre modifié | RO/AGS 2026-136 |
+| Art. 68 al. 6 | 17.08.2016 | 01.09.2016 | introduit | BO/Abl. 35/2016 |
+| Titre T1 | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. T1-1 | 30.03.2022 | 01.04.2022 | introduit | RO/AGS 2022-028 |
+| Art. A1-1 | 30.03.2022 | 01.04.2022 | titre modifié | RO/AGS 2022-028 |
+| Art. A2-2 | 17.08.2016 | 01.09.2016 | révisé totalement | BO/Abl. 35/2016 |
+| Art. A2-2 | 30.03.2022 | 01.04.2022 | titre modifié | RO/AGS 2022-028 |
