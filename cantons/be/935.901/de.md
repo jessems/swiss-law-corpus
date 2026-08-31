@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.901"
 title: "Prostitutionsgewerbeverordnung"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/253673/de"
+version: "2026-09-01"
+source: "https://www.lexfind.ch/tolv/262070/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23789"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 935.901
 
 Prostitutionsgewerbeverordnung * (PGV)
-vom 05.12.2012 (Stand 01.08.2023)
+vom 05.12.2012 (Stand 01.09.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 6 Absatz 2 sowie Artikel 19 und 25 des Gesetzes vom 7.
@@ -268,9 +268,9 @@ d
 Angaben über bisherige Kontrollen (Datum, allfällig festgestellte Verfehlungen usw.),
 e * Angaben zu weiteren gemäss dem PGG bewilligungspflichtigen Tätigkeiten der Bewilligungsinhaberin oder des Bewilligungsinhabers.
 2
-Das Amt für Dienstleistungen und Ressourcen der Direktion für Inneres und
-Justiz sorgt im Sinne von Artikel 8 Absatz 2 des Datenschutzgesetzes vom 19.
-Februar 1986 (KDSG)4) für den Datenschutz. *
+Das Rechtsamt der Direktion für Inneres und Justiz sorgt im Sinne von Artikel
+11 Absatz 2 des Kantonalen Datenschutzgesetzes vom 3. Dezember 2025
+(KDSG)4) für den Datenschutz. *
 3
 
 Die Auskunfts- und Einsichtsrechte richten sich nach den Bestimmungen der
@@ -576,6 +576,7 @@ Beschluss
 21.06.2023
 21.06.2023
 21.06.2023
+24.06.2026
 
 935.901
 Inkrafttreten
@@ -596,6 +597,7 @@ Inkrafttreten
 01.08.2023
 01.08.2023
 01.08.2023
+01.09.2026
 
 Element
 Art. 1 Abs. 2, b
@@ -615,6 +617,7 @@ Titel 4a
 Art. 9a
 Titel T2
 Art. T2-1
+Art. 9 Abs. 2
 
 Änderung
 eingefügt
@@ -634,6 +637,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 23-037
@@ -653,6 +657,7 @@ BAG-Fundstelle
 23-037
 23-037
 23-037
+26-047
 
 935.901
 
@@ -890,6 +895,7 @@ Titel 4
 Art. 9
 Art. 9 Abs. 1, e
 Art. 9 Abs. 2
+Art. 9 Abs. 2
 Titel 4a
 Art. 9a
 Titel 5
@@ -910,6 +916,7 @@ Beschluss
 12.06.2019
 21.06.2023
 24.02.2021
+24.06.2026
 21.06.2023
 21.06.2023
 12.06.2019
@@ -929,6 +936,7 @@ Inkrafttreten
 01.08.2019
 01.08.2023
 01.04.2021
+01.09.2026
 01.08.2023
 01.08.2023
 01.08.2019
@@ -946,6 +954,7 @@ geändert
 geändert
 eingefügt
 Titel geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -967,6 +976,7 @@ BAG-Fundstelle
 19-038
 23-037
 21-021
+26-047
 23-037
 23-037
 19-038
