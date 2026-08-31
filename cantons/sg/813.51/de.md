@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "813.51"
 title: "Dekret über den Finanzausgleich (Ausgleichsdekret)"
 lang: "de"
-version: "2019-08-13"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/813.51/versions/2793/show_as_json"
+version: "2026-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/813.51/versions/3928/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15173"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über den Finanzausgleich (Ausgleichsdekret)
 
 (AuD)
 
-vom 18.06.2019 (Stand 13.08.2019)
+vom 18.06.2019 (Stand 01.09.2026)
 
 Das Katholische Kollegium des Kantons St.Gallen
 
@@ -33,34 +33,31 @@ als Dekret:[^1]
 
 - a) Ausgleichsbeiträge für:
   -  den Ressourcenausgleich;
-  -  den Lastenausgleich Personal;
-  -  den Lastenausgleich Liegenschaften des Verwaltungsvermögens;
+  -  …
+  -  …
 - b) Investitionsbeiträge;
-- c) Beiträge an besondere Aufwendungen;
-- d) Vereinigungsbeiträge.
+- c)\* …
+- d)\* Vereinigungsbeiträge;
+- e)\* Härtefallbeiträge.
 
-<sup>2</sup> Ausgleichsbeiträge können kumuliert ausgerichtet werden.
+<sup>2</sup> …\*
 
-<sup>3</sup> Investitionsbeiträge sowie Beiträge an besondere Aufwendungen und Vereinigungsbeiträge werden unabhängig von einer Ausgleichsberechtigung und von der Leistung von Ausgleichsbeiträgen ausgerichtet.
+<sup>3</sup> Investitionsbeiträge, Vereinigungsbeiträge und Härtefallbeiträge werden unabhängig von der Leistung von Ausgleichsbeiträgen ausgerichtet.\*
 
-###### Art. 2 Beiträge an Zweck- und Gemeindeverbände
-
-<sup>1</sup> Ausgleichsbeiträge für den Lastenausgleich Personal und Beiträge an besondere Aufwendungen können an Zweck- und Gemeindeverbände ausgerichtet werden.
-
-<sup>2</sup> Der Administrationsrat erlässt durch Reglement ergänzende Vorschriften insbesondere über die Voraussetzungen für die Ausrichtung und die Berechnung von Beiträgen.
+###### Art. 2\* …
 
 ###### Art. 3 Zweckgebundenheit von Beiträgen
 
-<sup>1</sup> Ausgleichsbeiträge des Lastenausgleichs Liegenschaften des Verwaltungsvermögens sowie Beiträge an besondere Aufwendungen und Investitionsbeiträge werden zweckgebunden, Ausgleichsbeiträge des Ressourcenausgleichs und des Lastenausgleichs Personal werden ohne Zweckbindung ausgerichtet.
+<sup>1</sup> Investitionsbeiträge werden zweckgebunden, Ausgleichsbeiträge des Ressourcenausgleichs und Härtefallbeiträge werden ohne Zweckbindung ausgerichtet.\*
 
-<sup>2</sup> Über die Verwendung der Vereinigungsbeiträge entscheiden die beteiligten Kirchgemeinden nach freiem Ermessen.
+<sup>2</sup> Über die Verwendung der Vereinigungsbeiträge entscheidet die Kirchgemeinde nach freiem Ermessen.\*
 
-###### Art. 4 Gemeindeübergreifende Aufgabenerfüllung und Vorteilsausgleich
+###### Art. 4 Gemeindeübergreifende Aufgabenerfüllung\*
 
 <sup>1</sup> Der Katholische Konfessionsteil kann aus Mitteln des Finanzausgleichs:
 
 - a) die gemeindeübergreifende Erfüllung von Kirchgemeindeaufgaben finanzieren oder mitfinanzieren;
-- b) Aufwendungen von Kirchgemeinden bei Erfüllung von Kirchgemeindeaufgaben abgelten, wenn anderen Kirchgemeinden aus der Erfüllung dieser Aufgaben besondere Vorteile erwachsen.
+- b)\* …
 
 <sup>2</sup> Der Administrationsrat erlässt durch Reglement ergänzende Vorschriften.
 
@@ -68,9 +65,30 @@ als Dekret:[^1]
 
 <sup>1</sup> Die Kirchgemeinden verwenden die ihnen ausgerichteten Beiträge im Rahmen eines sparsamen Haushalts.
 
-<sup>2</sup> Soweit Kirchgemeinden aus der Ausrichtung von Ausgleichsbeiträgen einen Ertragsüberschuss erzielen, legen sie diesen in die Reserve für den Rechnungsausgleich ein.
+<sup>2</sup> Soweit Kirchgemeinden aus der Ausrichtung von Ausgleichsbeiträgen einen Ertragsüberschuss erzielen, legen sie diesen in die Reserve für den Rechnungsausgleich und/oder in die Reserve Verwaltungsliegenschaften ein.\*
 
 <sup>3</sup> Unrechtmässig erhaltene Beiträge sind zurückzuerstatten.
+
+###### Art. 5<sup>bis</sup>\* Finanzkompetenz
+
+<sup>1</sup> Der Administrationsrat entscheidet über die Ausrichtung von Beiträgen nach diesem Dekret.
+
+<sup>2</sup> Er kann die Entscheidung über die Ausrichtung für den Ressourcenausgleich delegieren.
+
+###### Art. 5<sup>ter</sup>\* Reserve Verwaltungsliegenschaften
+
+<sup>1</sup> Die Kirchgemeinde führt eine Reserve Verwaltungsliegenschaften.
+
+<sup>2</sup> Sie verwendet die Reserve zur Finanzierung:
+
+- a) des baulichen Unterhalts der Verwaltungsliegenschaften;
+- b) der Investitionen für Neubauten von Verwaltungsliegenschaften.
+
+###### Art. 5<sup>quater</sup>\* Berücksichtigung Eigenmittel
+
+<sup>1</sup> Die Eigenmittel der Kirchgemeinde werden bei der Ausrichtung von Beiträgen nach diesem Dekret berücksichtigt.
+
+<sup>2</sup> Der Administrationsrat erlässt durch Reglement ergänzende Vorschriften.
 
 ###### Art. 6 Ausgleichsreserve
 
@@ -86,7 +104,7 @@ als Dekret:[^1]
 
 ###### Art. 7 Ermittlung der Bemessungsgrössen für die Ausgleichsberechtigung
 
-<sup>1</sup> Die Bemessungsgrössen für die Ausgleichsberechtigung des Ressourcenausgleichs und des Lastenausgleichs Personal werden nach dem Durchschnitt der drei Rechnungsjahre, die der Berechnung des Ausgleichsbeitrags vorangegangen sind, ermittelt.
+<sup>1</sup> Die Bemessungsgrössen für die Ausgleichsberechtigung des Ressourcenausgleichs werden nach dem Durchschnitt der drei Rechnungsjahre, die der Berechnung des Ausgleichsbeitrags vorangegangen sind, ermittelt.\*
 
 ## (2.2.) 2. Ressourcenausgleich
 
@@ -112,72 +130,33 @@ als Dekret:[^1]
 
 - a) die für den Ausgleichsbeitrag massgebenden prozentualen Anteile. Er bestimmt je einen Prozentsatz für:
   -  Kirchgemeinden mit weniger als 1'000 Katholikinnen und Katholiken;
-  -  Kirchgemeinden mit 1'000 bis 2'000 Katholikinnen und Katholiken;
-  -  Kirchgemeinden mit mehr als 2'000 Katholikinnen und Katholiken;
+  -  Kirchgemeinden mit 1'000 bis 1'999 Katholikinnen und Katholiken;
+  -  Kirchgemeinden mit 2'000 bis 3'999 Katholikinnen und Katholiken;
+  -  Kirchgemeinden mit 4'000 bis 8'000 Katholikinnen und Katholiken;
+  -  Kirchgemeinden mit mehr als 8'000 Katholikinnen und Katholiken.
 - b) den Maximalbetrag des Ausgleichsbeitrags in Prozenten der Steuerkraft.
 
-## (2.3.) 3. Lastenausgleich Personal
+## (2.3.) …\*
 
-###### Art. 11 Grundsatz
+###### Art. 11\* …
 
-<sup>1</sup> Der Lastenausgleich Personal gleicht übermässige Belastungen der Kirchgemeinden infolge eines hohen Personalaufwands aus.
+###### Art. 12\* …
 
-<sup>2</sup> Er sieht die Ausrichtung von Beiträgen an den überdurchschnittlichen Personalaufwand je Katholikin oder Katholik vor.
+###### Art. 13\* …
 
-###### Art. 12 Ausgleichsberechtigung
+## (2.4.) …\*
 
-<sup>1</sup> Die Kirchgemeinde ist ausgleichsberechtigt, wenn ihr tatsächlicher durchschnittlicher Personalaufwand je Katholikin oder Katholik höher ist als der tatsächliche durchschnittliche Personalaufwand. Dieser bemisst sich nach der Anzahl aller Katholikinnen und Katholiken des Katholischen Konfessionsteils.
+###### Art. 14\* …
 
-<sup>2</sup> Der Administrationsrat kann durch Reglement festlegen, dass anstelle des tatsächlichen Personalaufwands die jährlichen Stellenpläne Grundlage des Lastenausgleichs Personal bilden.
+###### Art. 15\* …
 
-###### Art. 13 Ausgleichsbeitrag
+###### Art. 16\* …
 
-<sup>1</sup> Für die Berechnung des Ausgleichsbeitrags wird die Differenz zwischen den nach Art. 12 dieses Dekrets ermittelten Werten des Personalaufwands mit der Zahl der Katholikinnen und Katholiken der ausgleichsberechtigten Kirchgemeinde multipliziert.
+###### Art. 17\* …
 
-<sup>2</sup> Der ausgleichsberechtigten Kirchgemeinde wird ein Ausgleichsbeitrag in der Höhe des nach Abs. 1 dieser Bestimmung ermittelten Betrags, jedoch höchstens der Maximalbetrag, ausgerichtet.
+###### Art. 18\* …
 
-<sup>3</sup> Der Administrationsrat legt durch Reglement den Maximalbetrag des Ausgleichsbeitrags in Prozenten des Personalaufwands fest.
-
-## (2.4.) 4. Lastenausgleich Liegenschaften des Verwaltungsvermögens
-
-###### Art. 14 Grundsatz
-
-<sup>1</sup> Der Lastenausgleich Liegenschaften des Verwaltungsvermögens gleicht übermässige Belastungen der Kirchgemeinden infolge eines hohen Aufwandes für den ordentlichen Unterhalt der Liegenschaften des Verwaltungsvermögens (im Folgenden: Verwaltungsliegenschaften) aus.
-
-###### Art. 15 Ausgleichsberechtigung
-
-<sup>1</sup> Grundlage der Ausgleichsberechtigung bildet der Mittelbedarf zur Finanzierung des Unterhalts der Verwaltungsliegenschaften der Kirchgemeinde.
-
-<sup>2</sup> Der Mittelbedarf wird in Prozenten des Neuwerts der Verwaltungsliegenschaften gemäss Schätzung der Gebäudeversicherung des Kantons St.Gallen berechnet. Der Administrationsrat legt durch Reglement den Prozentsatz fest.
-
-<sup>3</sup> Die Kirchgemeinde ist ausgleichsberechtigt, wenn ihr durchschnittlicher Mittelbedarf je Katholikin oder Katholik höher ist als der durchschnittliche Mittelbedarf. Dieser bemisst sich nach der Anzahl aller Katholikinnen und Katholiken des Katholischen Konfessionsteils.
-
-###### Art. 16 Ausgleichsbeitrag a) Berechnung
-
-<sup>1</sup> Grundlage der Berechnung des Ausgleichsbeitrags bildet die Zahl der nach Massgabe des unterschiedlich hohen Unterhaltsaufwands mit Faktoren bewerteten Verwaltungsliegenschaften.
-
-<sup>2</sup> Der Administrationsrat legt durch Reglement die für Kirchen, Kapellen, Pfarrhäuser sowie Pfarreizentren und andere Verwaltungsliegenschaften massgebenden Faktoren fest. Daraus werden das Faktorentotal je Kirchgemeinde aufgrund der Zahl ihrer Verwaltungsliegenschaften und daraus das Faktorentotal aller Kirchgemeinden ermittelt.
-
-<sup>3</sup> Der Mittelbedarf aller Kirchgemeinden nach Art. 15 Abs. 2 dieses Dekrets wird durch das Faktorentotal aller Kirchgemeinden dividiert, was den Mittelbedarf je Faktor ergibt.
-
-###### Art. 17 b) Höhe
-
-<sup>1</sup> Der ausgleichsberechtigten Kirchgemeinde wird ein Ausgleichsbeitrag in der Höhe ihres Faktorentotals, das mit dem Mittelbedarf je Faktor nach Art. 16 Abs. 3 dieses Dekrets multipliziert wird, ausgerichtet.
-
-<sup>2</sup> Übersteigt der Ausgleichsbeitrag die für den ordentlichen Unterhalt benötigten Mittel, verwendet die ausgleichsberechtigte Kirchgemeinde die Differenz zur Äufnung der Pflichtreserve Verwaltungsliegenschaften.
-
-###### Art. 18 Pflichtreserve Verwaltungsliegenschaften
-
-<sup>1</sup> Die Kirchgemeinde führt eine Pflichtreserve Verwaltungsliegenschaften.
-
-<sup>2</sup> Sie verwendet die Pflichtreserve zur Finanzierung:
-
-- a) des baulichen Unterhalts der Verwaltungsliegenschaften;
-- b) der Investitionen für Neubauten von Verwaltungsliegenschaften.
-
-###### Art. 19 Meldepflicht
-
-<sup>1</sup> Die ausgleichsberechtigte Kirchgemeinde meldet der Katholischen Administration unaufgefordert die ihr von der Gebäudeversicherung des Kantons St.Gallen übermittelten Schätzungswerte und deren Änderungen.
+###### Art. 19\* …
 
 ## (2.5.) 5. Anpassung der Beitragshöhe
 
@@ -195,15 +174,15 @@ als Dekret:[^1]
 
 <sup>3</sup> Die Zentralsteuer sowie Spezialsteuern werden nicht berücksichtigt.
 
-###### Art. 22 b) Umfang
-
-<sup>1</sup> Kürzung und Erhöhung der Ausgleichsbeiträge erfolgen anteilmässig nach Massgabe der einzelnen der Kirchgemeinde auszurichtenden Ausgleichsbeiträge für den Ressourcenausgleich, den Lastenausgleich Personal und den Lastenausgleich Liegenschaften des Verwaltungsvermögens.
+###### Art. 22\* …
 
 # (3.) III. Investitionsbeiträge
 
 ###### Art. 23 Grundsatz
 
-<sup>1</sup> Investitionsbeiträge werden an bauliche Investitionen in Verwaltungsliegenschaften, die nicht über die Pflichtreserve Verwaltungsliegenschaften finanziert werden können und zu aktivieren sind, ausgerichtet.
+<sup>1</sup> Investitionsbeiträge werden an bauliche Investitionen in Verwaltungsliegenschaften, die nicht über die Eigenmittel finanziert werden können und zu aktivieren sind, ausgerichtet.\*
+
+<sup>2</sup> Der Administrationsrat legt die Investitionsgrenzen, welche einen Anspruch auf Investitionsbeiträge begründen, in Abhängigkeit der Höhe des jährlichen Bruttoaufwandes des Haushaltes der Kirchgemeinden durch Reglement fest.\*
 
 ###### Art. 24 Beitragsgesuch
 
@@ -219,45 +198,33 @@ als Dekret:[^1]
 
 ###### Art. 26 b) Höhe
 
-<sup>1</sup> Der Investitionsbeitrag entspricht der Höhe der im Kostenvoranschlag vorgesehenen Investition in Anwendung des massgebenden, vom Administrationsrat im Einzelfall innerhalb des maximalen und minimalen festgelegten Beitragssatzes.
+<sup>1</sup> Der Investitionsbeitrag entspricht der Höhe der im Kostenvoranschlag vorgesehenen Investition in Anwendung des massgebenden, vom Administrationsrat im Einzelfall innerhalb des maximalen und minimalen festgelegten Beitragssatzes. Massgebend ist die Nettoinvestition nach Abzug von Beiträgen Dritter und Reservebezügen.\*
 
 <sup>2</sup> Der Administrationsrat berücksichtigt bei Festlegung des Beitrags:
 
 - a) die Bedeutung der Verwaltungsliegenschaft;
-- b) die Höhe der Pflichtreserve Verwaltungsliegenschaften;
+- b)\* die Höhe der Eigenmittel;
 - c) die Auswirkungen auf den Steuerfuss und eine allfällige Spezialsteuer;
-- d) allfällige Denkmalpflegebeiträge Dritter.
+- d)\* allfällige Denkmalpflegebeiträge und Förderbeiträge Dritter;
+- e)\* den Ertrag der Liegenschaft.
 
 <sup>3</sup> Denkmalpflegebeiträge des Katholischen Konfessionsteils sind im Investitionsbeitrag enthalten.
 
 <sup>4</sup> Der Administrationsrat kann die Kostenbeteiligung auf einen anrechenbaren Teil der Gesamtkosten beschränken sowie Auflagen und Bedingungen festlegen.
 
-# (4.) IV. Beiträge an besondere Aufwendungen
+###### Art. 26<sup>bis</sup>\* Ökologisch nachhaltige Investitionen
 
-###### Art. 27 Grundsatz
+<sup>1</sup> Der Katholische Konfessionsteil leistet Beiträge an ökologisch nachhaltige Investitionen der Kirchgemeinden.
 
-<sup>1</sup> Der Katholische Konfessionsteil leistet Beiträge zum teilweisen Ausgleich von besonderen Aufwendungen der Kirchgemeinden.
+<sup>2</sup> Der Administrationsrat legt durch Reglement die Voraussetzungen fest.
 
-<sup>2</sup> Besondere Aufwendungen entstehen bei der Finanzierung von aussergewöhnlichen Vorhaben insbesondere in den Bereichen Diakonie, Seelsorge und religiös-kirchliches Leben sowie Kultur.
+# (4.) …\*
 
-<sup>3</sup> Die Kirchgemeinde ist beitragsberechtigt, wenn die besonderen Aufwendungen:
+###### Art. 27\* …
 
-- a) keine anderen Beiträge nach diesem Dekret auslösen. Ausgenommen sind Ausgleichsbeiträge für den Ressourcenausgleich;
-- b) eine Erhöhung des Steuerfusses der Kirchgemeinde um mehr als einen Prozentpunkt bewirken.
+###### Art. 28\* …
 
-###### Art. 28 Beitrag a) Gesuch
-
-<sup>1</sup> Die Kirchgemeinde unterbreitet dem Administrationsrat das Gesuch um Ausrichtung eines Beitrags.
-
-<sup>2</sup> Sie beschreibt im Gesuch das Vorhaben und legt ein Budget bei.
-
-###### Art. 29 b) Beschlussfassung und Höhe
-
-<sup>1</sup> Der Administrationsrat beschliesst über Ausrichtung und Höhe des Beitrags.
-
-<sup>2</sup> Er kann Auflagen und Bedingungen festlegen.
-
-<sup>3</sup> Der Beitrag beläuft sich höchstens auf die Hälfte der anrechenbaren Aufwendungen.
+###### Art. 29\* …
 
 # (5.) V. Vereinigungsbeiträge
 
@@ -277,6 +244,14 @@ als Dekret:[^1]
 
 <sup>1</sup> Der Administrationsrat erlässt durch Reglement ergänzende Vorschriften insbesondere über die Beitragsberechtigung sowie die Bemessungsgrundlagen und die Berechnung der Vereinigungsbeiträge.
 
+# (5<sup>bis</sup>.) V<sup>bis</sup>. Härtefallbeiträge\*
+
+###### Art. 32<sup>bis</sup>\* Grundsatz
+
+<sup>1</sup> In besonderen Notlagen, insbesondere bei gefährdeter Zahlungsfähigkeit, können an Kirchgemeinden vorübergehend Härtefallbeiträge ausgerichtet werden, wenn sich trotz zumutbarer eigener Massnahmen eine negative Entwicklung ihres Haushaltes nicht abwenden lässt.
+
+<sup>2</sup> Der Administrationsrat legt durch Reglement die Voraussetzungen sowie die zeitliche Befristung fest.
+
 # (6.) VI. Mitwirkung der Kirchgemeinden und Rechtspflege
 
 ###### Art. 33 Mitwirkungspflicht a) Grundsatz
@@ -285,7 +260,7 @@ als Dekret:[^1]
 
 <sup>2</sup> Sie erteilen der Administration die erforderlichen Auskünfte und stellen auf Verlangen die erforderlichen Daten und Unterlagen bereit.
 
-<sup>3</sup> Werden Beiträge an Zweck- oder Gemeindeverbände ausgerichtet, obliegt die Mitwirkungspflicht neben den beteiligten Kirchgemeinden auch den zuständigen Verbandsorganen.
+<sup>3</sup> …\*
 
 ###### Art. 34 b) Folgen bei ungenügender Mitwirkung
 
@@ -299,35 +274,21 @@ als Dekret:[^1]
 
 # (7.) VII. Übergangsbestimmungen
 
-###### Art. 36 Erstmalige Ausrichtung von Ausgleichsbeiträgen
+###### Art. 36\* …
 
-<sup>1</sup> Der Administrationsrat stellt sicher, dass die Berechnungsgrundlagen für die erstmalige Ausrichtung der Ausgleichsbeiträge nach diesem Dekret vor dem 1. Januar 2020 vorliegen.
+###### Art. 37\* …
 
-<sup>2</sup> Er kann die Kirchgemeinden zur Mitwirkung, insbesondere zur Bereitstellung der erforderlichen Informationen, verpflichten und ihnen hierfür nötigenfalls Frist ansetzen.
+###### Art. 38\* …
 
-###### Art. 37 Abschreibungsbeiträge
+###### Art. 39\* …
 
-<sup>1</sup> Zugesicherte Abschreibungsbeiträge nach Art. 17 bis 19 des Dekrets über Ausgleichsbeiträge an die katholischen Kirchgemeinden (Ausgleichsdekret) vom 22. Juni 1982 werden per Vollzugsbeginn des vorliegenden Dekrets ausfinanziert und den beitragsberechtigten Kirchgemeinden mit einer Einmalzahlung ausbezahlt.
+###### Art. 40\* …
 
-<sup>2</sup> Soweit bei der Zusicherung von Abschreibungsbeiträgen nach Art. 17 Abs. 2 Bst. b des Ausgleichsdekrets vom 22. Juni 1982 in Verbindung mit Art. 6 Abs. 1 und Art. 10 Abs. 1 des Reglements zum Dekret über die Ausgleichsbeiträge an die katholischen Kirchgemeinden (Ausgleichsreglement) vom 13. Dezember 2011 eine steuerliche Eigenleistung («Bausteuer») festgelegt wurde, wird von dem bei Vollzugsbeginn des vorliegenden Dekrets noch nicht ausbezahlten Betrag eine steuerliche Eigenleistung von 1 Prozent je Investitionsprojekt für die verbleibende Abschreibungsdauer abgezogen.
+###### Art. 40<sup>bis</sup>\* Besitzstand
 
-<sup>3</sup> Für die Ausfinanzierung können Mittel der Reserve für den Rechnungsausgleich der Kirchgemeinde herangezogen werden.
+<sup>1</sup> Ein Vorteilsausgleich und/oder ein Beitrag an besondere Aufwendungen, welche einer Kirchgemeinde bzw. einem Zweckverband bis zum 30. Juni 2026 zugesprochen wurde, wird gestützt auf das bisherige Recht ausbezahlt.
 
-###### Art. 38 Ausgleich der Reserve für den Rechnungsausgleich
-
-<sup>1</sup> Soweit der Betrag der Reserve für den Rechnungsausgleich 10 Prozent des budgetierten Aufwands der Kirchgemeinde bei Vollzugsbeginn dieses Dekrets nicht erreicht, wird die Differenz aus Mitteln des Finanzausgleichs als Einmalzahlung ausgerichtet.
-
-###### Art. 39 Bildung der Pflichtreserve Verwaltungsliegenschaften
-
-<sup>1</sup> Die Pflichtreserve Verwaltungsliegenschaften nach Art. 18 dieses Dekrets wird per Vollzugsbeginn dieses Dekrets gebildet.
-
-<sup>2</sup> Der Anfangsbestand beträgt 1 Prozent des Neuwerts aller Verwaltungsliegenschaften der Kirchgemeinde.
-
-<sup>3</sup> Die Pflichtreserve wird mit Mitteln der Reserve für den Rechnungsausgleich gebildet. Reichen diese nicht, wird die Differenz aus Mitteln des Finanzausgleichs als Einmalzahlung ausgerichtet.
-
-###### Art. 40 Verfahren
-
-<sup>1</sup> Die Administration ermittelt die Höhe der Beträge nach Art. 37 bis 39 dieses Dekrets und eröffnet diese den Kirchgemeinden durch Verfügung.
+<sup>2</sup> Ein Investitionsbeitrag, der einer Kirchgemeinde bis zum 30. Juni 2026 in Aussicht gestellt worden ist, wird gestützt auf das bisherige Recht berechnet.
 
 # (8.) VIII. Schlussbestimmungen
 
@@ -346,12 +307,118 @@ nGS 2019-063
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2019-063 | 18.06.2019 | 13.08.2019 |
+| Art. 1, Abs. 1, a), 2. | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 1, Abs. 1, a), 3. | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 1, Abs. 1, c) | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 1, Abs. 1, d) | geändert | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 1, Abs. 1, e) | eingefügt | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 1, Abs. 2 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 1, Abs. 3 | geändert | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 2 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 3, Abs. 1 | geändert | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 3, Abs. 2 | geändert | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 4 | Artikeltitel geändert | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 4, Abs. 1, b) | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 5, Abs. 2 | geändert | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 5<sup>bis</sup> | eingefügt | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 5<sup>ter</sup> | eingefügt | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 5<sup>quater</sup> | eingefügt | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 7, Abs. 1 | geändert | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 10, Abs. 3, a), 2. | geändert | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 10, Abs. 3, a), 3. | geändert | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 10, Abs. 3, a), 4. | eingefügt | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 10, Abs. 3, a), 5. | eingefügt | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Gliederungstitel 2.3. | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 11 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 12 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 13 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Gliederungstitel 2.4. | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 14 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 15 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 16 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 17 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 18 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 19 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 22 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 23, Abs. 1 | geändert | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 23, Abs. 2 | eingefügt | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 26, Abs. 1 | geändert | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 26, Abs. 2, b) | geändert | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 26, Abs. 2, d) | geändert | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 26, Abs. 2, e) | eingefügt | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 26<sup>bis</sup> | eingefügt | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Gliederungstitel 4. | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 27 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 28 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 29 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Gliederungstitel 5<sup>bis</sup>. | eingefügt | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 32<sup>bis</sup> | eingefügt | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 33, Abs. 3 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 36 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 37 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 38 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 39 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 40 | aufgehoben | 2026-029 | 16.06.2026 | 01.09.2026 |
+| Art. 40<sup>bis</sup> | eingefügt | 2026-029 | 16.06.2026 | 01.09.2026 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 18.06.2019 | 13.08.2019 | Erlass | Grunderlass | 2019-063 |
+| 16.06.2026 | 01.09.2026 | Art. 1, Abs. 1, a), 2. | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 1, Abs. 1, a), 3. | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 1, Abs. 1, c) | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 1, Abs. 1, d) | geändert | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 1, Abs. 1, e) | eingefügt | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 1, Abs. 2 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 1, Abs. 3 | geändert | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 2 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 3, Abs. 1 | geändert | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 3, Abs. 2 | geändert | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 4 | Artikeltitel geändert | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 4, Abs. 1, b) | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 5, Abs. 2 | geändert | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 5<sup>bis</sup> | eingefügt | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 5<sup>ter</sup> | eingefügt | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 5<sup>quater</sup> | eingefügt | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 7, Abs. 1 | geändert | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 10, Abs. 3, a), 2. | geändert | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 10, Abs. 3, a), 3. | geändert | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 10, Abs. 3, a), 4. | eingefügt | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 10, Abs. 3, a), 5. | eingefügt | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Gliederungstitel 2.3. | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 11 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 12 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 13 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Gliederungstitel 2.4. | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 14 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 15 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 16 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 17 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 18 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 19 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 22 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 23, Abs. 1 | geändert | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 23, Abs. 2 | eingefügt | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 26, Abs. 1 | geändert | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 26, Abs. 2, b) | geändert | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 26, Abs. 2, d) | geändert | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 26, Abs. 2, e) | eingefügt | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 26<sup>bis</sup> | eingefügt | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Gliederungstitel 4. | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 27 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 28 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 29 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Gliederungstitel 5<sup>bis</sup>. | eingefügt | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 32<sup>bis</sup> | eingefügt | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 33, Abs. 3 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 36 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 37 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 38 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 39 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 40 | aufgehoben | 2026-029 |
+| 16.06.2026 | 01.09.2026 | Art. 40<sup>bis</sup> | eingefügt | 2026-029 |
 
 [^1]: Abgekürzt AuD. In Vollzug ab 13. August 2019 (Art. 7 sowie Art. 8 Abs. 3, Art. 10 Abs. 3, Art. 13 Abs. 3, Art. 15 Abs. 2 zweiter Satz, Art. 16 Abs. 2, Art. 20 Abs. 1, Art. 25 Abs. 2 und Art. 36) bzw. 1. Januar 2020 (übrige Bestimmungen).
 [^2]: sGS 811.1.
