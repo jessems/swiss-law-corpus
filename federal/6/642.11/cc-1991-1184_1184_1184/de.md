@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184"
 title: "Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG)"
 short: "DBG"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20260101-de-xml-2.xml"
+version: "2026-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20260902/de/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20260902-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die direkte Bundessteuer
 
 (DBG)
 
-vom 14. Dezember 1990 (Stand am 1. Januar 2026)
+vom 14. Dezember 1990 (Stand am 2. September 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -383,8 +383,8 @@ Leibrentenversicherungen sowie Leibrenten- und Verpfründungsverträge sind im U
 
 [Bild]
 
-- 2. Ist dieser Zinssatz negativ oder null, so beträgt der Ertragsanteil null Prozent.
-
+-
+  - 2. Ist dieser Zinssatz negativ oder null, so beträgt der Ertragsanteil null Prozent.
 - b. Bei Überschussleistungen aus Leibrentenversicherungen, die dem VVG unterstehen, entspricht der Ertragsanteil 70 Prozent dieser Leistungen.
 - c.
   Bei Leistungen aus ausländischen Leibrentenversicherungen, aus Leibrenten- und aus Verpfründungsverträgen ist die Höhe der um 0,5 Prozentpunkte erhöhten annualisierten Rendite zehnjähriger Bundesobligationen (r) während des betreffenden Steuerjahres und der neun vorangegangenen Jahre massgebend:
@@ -2800,7 +2800,7 @@ Datum des Inkrafttretens: 1. Januar 1995[^337]
 [^225]: Aufgehoben durch Ziff. I 1 des BG vom 16. Dez. 2016 über die Revision der Quellenbesteuerung des Erwerbseinkommens, mit Wirkung seit 1. Jan. 2021 (AS 2018 1813; BBl 2015 657).
 [^226]: Fassung gemäss Ziff. I 3 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2024 (AS 2021 673; BBl 2020 4705).
 [^227]: Fassung gemäss Ziff. I 3 des BG vom 18. Juni 2021 über elektronische Verfahren im Steuerbereich, in Kraft seit 1. Jan. 2024 (AS 2021 673; BBl 2020 4705).
-[^228]: Fassung gemäss Anhang Ziff. 7 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
+[^228]: Fassung gemäss Anhang Ziff. 7 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609). Die Berichtigung vom 26. Aug. 2026 der RedK der BVers, publiziert am 2. Sept. 2026 betrifft nur den italienischen Text (AS 2026 448).
 [^229]: SR 220
 [^230]: Fassung gemäss Ziff. I 2 des Steuererlassgesetzes vom 20. Juni 2014, in Kraft seit 1. Jan. 2016 (AS 2015 9; BBl 2013 8435).
 [^231]: Eingefügt durch Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997 (AS 1998 669; BBl 1997 II 1164). Fassung gemäss Ziff. I 2 des BG vom 28. Sept. 2018 über die Steuerreform und die AHV-Finanzierung, in Kraft seit 1. Jan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
@@ -2817,7 +2817,7 @@ Datum des Inkrafttretens: 1. Januar 1995[^337]
 [^242]: Fassung gemäss Ziff. I 1 des BG vom 10. Okt. 1997 über die Reform der Unternehmensbesteuerung 1997, in Kraft seit 1. Jan. 1998 (AS 1998 669; BBl 1997 II 1164).
 [^243]: Heute: der Schweizerischen Post.
 [^244]: Heute: der Schweizerischen Post.
-[^245]: Fassung gemäss Anhang Ziff. 7 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
+[^245]: Fassung gemäss Anhang Ziff. 7 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609). Die Berichtigung vom 26. Aug. 2026 der RedK der BVers, publiziert am 2. Sept. 2026 betrifft nur den italienischen Text (AS 2026 448).
 [^246]: Eingefügt durch Ziff. I 1 des BG vom 16. Dez. 2016 über die Revision der Quellenbesteuerung des Erwerbseinkommens, in Kraft seit 1. Jan. 2021 (AS 2018 1813; BBl 2015 657).
 [^247]: Fassung gemäss Ziff. I 1 des BG vom 16. Dez. 2016 über die Revision der Quellenbesteuerung des Erwerbseinkommens, in Kraft seit 1. Jan. 2021 (AS 2018 1813; BBl 2015 657).
 [^248]: Eingefügt durch Ziff. I 1 des BG vom 16. Dez. 2016 über die Revision der Quellenbesteuerung des Erwerbseinkommens, in Kraft seit 1. Jan. 2021 (AS 2018 1813; BBl 2015 657).
