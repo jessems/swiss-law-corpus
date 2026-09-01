@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184"
 title: "Loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct (LIFD)"
 short: "LIFD"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20260101-fr-xml-2.xml"
+version: "2026-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20260902/fr/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20260902-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’impôt fédéral direct
 
 (LIFD)
 
-du 14 décembre 1990 (État le 1<sup>er</sup> janvier 2026)
+du 14 décembre 1990 (État le 2 septembre 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -383,8 +383,8 @@ Les assurances de rentes viagères ainsi que les contrats de rentes viagères et
 
 [Bild]
 
-- 2. si le taux d’intérêt est nul ou négatif, la part de rendement est de 0 %;
-
+-
+  - 2. si le taux d’intérêt est nul ou négatif, la part de rendement est de 0 %;
 - b. pour les prestations excédentaires réalisées sur les assurances de rentes viagères qui sont soumises à la LCA, elle est de 70 %;
 - c.
   pour les prestations provenant d’assurances de rentes viagères étrangères ou de contrats de rentes viagères ou d’entretien viager, le rendement annualisé, augmenté de 0,5 point de pourcentage, des obligations émises par la Confédération pour une période de dix ans (r) au cours de l’année fiscale concernée et des neuf années précédentes est déterminant:
@@ -2800,7 +2800,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1995[^340]
 [^227]: Nouvelle teneur selon le ch. I 3 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2024 (RO 2021 673; FF 2020 4579).
 [^228]: Nouvelle teneur selon le ch. I 3 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2024 (RO 2021 673; FF 2020 4579).
 [^229]: Nouvelle teneur selon le ch. I 3 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1er janv. 2024 (RO 2021 673; FF 2020 4579).
-[^230]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597).
+[^230]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597). L’erratum de la CdR de l’Ass. féd. du 26 août 2026, publié le 2 sept. 2026, ne concerne que le texte italien (RO 2026 448).
 [^231]: RS 220
 [^232]: Nouvelle teneur selon le ch. I 2 de la L du 20 juin 2014 sur la remise de l’impôt, en vigueur depuis le 1er janv. 2016 (RO 2015 9; FF 2013 7549).
 [^233]: Introduit par le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des sociétés (RO 1998 669; FF 1997 II 1058). Nouvelle teneur selon le ch. I 2 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
@@ -2815,7 +2815,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1995[^340]
 [^242]: Introduite par le ch. I 1 de la LF du 14 juin 2024 sur l’imposition du télétravail dans le contexte international, en vigueur depuis le 1er janv. 2025 (RO 2024 573; FF 2024 650).
 [^243]: Nouvelle teneur selon l’annexe ch. II 6 de la L du 23 juin 2006 sur les placements collectifs, en vigueur depuis le 1er janv. 2007 (RO 2006 5379; FF 2005 5993).
 [^244]: Nouvelle teneur selon le ch. I 1 de la LF du 10 oct. 1997 sur la réforme 1997 de l’imposition des sociétés, en vigueur depuis le 1er janv. 1998 (RO 1998 669; FF 1997 II 1058).
-[^245]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597).
+[^245]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597). L’erratum de la CdR de l’Ass. féd. du 26 août 2026, publié le 2 sept. 2026, ne concerne que le texte italien (RO 2026 448).
 [^246]: Introduit par le ch. I 1 de la LF du 16 déc. 2016 sur la révision de l’imposition à la source du revenu de l’activité lucrative, en vigueur depuis le 1er janv. 2021 (RO 2018 1813; FF 2015 625).
 [^247]: Nouvelle teneur selon le ch. I 1 de la LF du 16 déc. 2016 sur la révision de l’imposition à la source du revenu de l’activité lucrative, en vigueur depuis le 1er janv. 2021 (RO 2018 1813; FF 2015 625).
 [^248]: Introduit par le ch. I 1 de la LF du 16 déc. 2016 sur la révision de l’imposition à la source du revenu de l’activité lucrative, en vigueur depuis le 1er janv. 2021 (RO 2018 1813; FF 2015 625).
