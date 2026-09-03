@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Convenzione del 17 marzo 1992 sulla protezione e l'utilizzazione dei corsi d'acqua transfrontalieri e dei laghi internazionali (con All.)"
 lang: "it"
-version: "2024-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20240723/it/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20240723-it-xml-2.xml"
+version: "2026-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20260904/it/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20260904-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sulla protezione e l’utilizzazione dei corsi d’acqua<br>trans
 
 Conclusa a Helsinki 17 marzo 1992<br>Approvata dall’Assemblea federale il 2 giugno 1994[^1]<br>Ratificata dalla Svizzera con strumento depositato il 23 maggio 1995<br>Entrata in vigore per la Svizzera il 6 ottobre 1996
 
-(Stato 23 luglio 2024)
+(Stato 4 settembre 2026)
 
 Preambolo
 
@@ -47,19 +47,13 @@ hanno convenuto quanto segue:
 
 Ai fini della presente Convenzione,
 
-<sup>1.</sup> L’espressione «acque transfrontaliere» significa tutte le acque superficiali e sotterranee che delimitano le frontiere tra due Stati o più, le attraversano o sono situate su queste frontiere; nel caso di acque transfrontaliere che si gettano in mare senza formare un estuario, il limite di queste acque è una linea diritta tracciata attraverso la loro imboccatura tra i punti limiti della linea di basso mare sulle rive;
-
-<sup>2.</sup> L’espressione «impatto transfrontaliero» significa qualsiasi effetto pregiudizievole importante, prodotto sull’ambiente di una zona soggetta alla giurisdizione di un’altra Parte, da una modifica dello stato delle acque transfrontaliere causata da una attività umana la cui origine fisica è interamente o parzialmente situata in una zona soggetta alla giurisdizione di una Parte. Questo effetto sull’ambiente può assumere varie forme: pregiudizio alla salute e alla sicurezza dell’uomo, alla flora, alla fauna, al suolo, all’aria, all’acqua, al clima, al paesaggio ed ai monumenti storici o ad altre costruzioni o interazioni di parecchi di questi fattori; può trattarsi anche di un pregiudizio al patrimonio culturale o alle condizioni socio-economiche derivanti da modifiche di questi fattori;
-
-<sup>3.</sup> L’espressione «Parte» significa, salvo se diversamente indicato nel testo, una Parte contraente alla presente Convenzione;
-
-<sup>4.</sup> L’espressione «Parti rivierasche» significa le Parti limitrofe delle stesse acque transfrontaliere;
-
-<sup>5.</sup> L’espressione «organo comune» significa ogni commissione bilaterale o multilaterale o ogni altro meccanismo istituzionale appropriato di cooperazione tra le Parti rivierasche;
-
-<sup>6.</sup> L’espressione «sostanze pericolose» significa le sostanze tossiche, cancerogene, mutagene, teratogene o bio-accumulative, soprattutto quando sono persistenti;
-
-<sup>7.</sup> La definizione dell’espressione «tecnologia disponibile ottimale» figura all’annesso I della presente Convenzione.
+- [tab] 1. L’espressione «acque transfrontaliere» significa tutte le acque superficiali e sotterranee che delimitano le frontiere tra due Stati o più, le attraversano o sono situate su queste frontiere; nel caso di acque transfrontaliere che si gettano in mare senza formare un estuario, il limite di queste acque è una linea diritta tracciata attraverso la loro imboccatura tra i punti limiti della linea di basso mare sulle rive;
+- [tab] 2. L’espressione «impatto transfrontaliero» significa qualsiasi effetto pregiudizievole importante, prodotto sull’ambiente di una zona soggetta alla giurisdizione di un’altra Parte, da una modifica dello stato delle acque transfrontaliere causata da una attività umana la cui origine fisica è interamente o parzialmente situata in una zona soggetta alla giurisdizione di una Parte. Questo effetto sull’ambiente può assumere varie forme: pregiudizio alla salute e alla sicurezza dell’uomo, alla flora, alla fauna, al suolo, all’aria, all’acqua, al clima, al paesaggio ed ai monumenti storici o ad altre costruzioni o interazioni di parecchi di questi fattori; può trattarsi anche di un pregiudizio al patrimonio culturale o alle condizioni socio-economiche derivanti da modifiche di questi fattori;
+- [tab] 3. L’espressione «Parte» significa, salvo se diversamente indicato nel testo, una Parte contraente alla presente Convenzione;
+- [tab] 4. L’espressione «Parti rivierasche» significa le Parti limitrofe delle stesse acque transfrontaliere;
+- [tab] 5. L’espressione «organo comune» significa ogni commissione bilaterale o multilaterale o ogni altro meccanismo istituzionale appropriato di cooperazione tra le Parti rivierasche;
+- [tab] 6. L’espressione «sostanze pericolose» significa le sostanze tossiche, cancerogene, mutagene, teratogene o bio-accumulative, soprattutto quando sono persistenti;
+- [tab] 7. La definizione dell’espressione «tecnologia disponibile ottimale» figura all’annesso I della presente Convenzione.
 
 # Parte I: Disposizioni applicabili a tutte le parti
 
@@ -444,16 +438,18 @@ Annesso IV
 
 18. Ogni controversia tra le Parti riguardo all’interpretazione o all’esecuzione del lodo arbitrale può essere sottoposta da una delle Parti al Tribunale arbitrale che ha reso la sentenza oppure, se quest’ultimo non può esserne investito, ad un altro Tribunale costituito a tal fine nella stessa maniera del primo.
 
-Campo d’applicazione il 23 luglio 2024
+Campo d’applicazione il 4 settembre 2026
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania <sup>a</sup> | 5 gennaio | 1994 | 6 ottobre | 1996 |
 | Austria<sup>*</sup><sup>a</sup> | 25 luglio | 1996 | 23 ottobre | 1996 |
 | Azerbaigian <sup>a</sup> | 3 agosto | 2000 A | 1° novembre | 2000 |
+| Bangladesh <sup>a</sup> | 20 giugno | 2025 A | 18 settembre | 2025 |
 | Belarus <sup>a</sup> | 29 maggio | 2003 A | 27 agosto | 2003 |
 | Belgio <sup>a</sup> | 8 novembre | 2000 | 6 febbraio | 2001 |
 | Bosnia e Erzegovina <sup>a</sup> | 3 dicembre | 2009 A | 3 marzo | 2010 |
+| Botswana<sup>*</sup><sup>a</sup> | 20 gennaio | 2026 A | 20 aprile | 2026 |
 | Bulgaria <sup>a</sup> | 28 ottobre | 2003 | 27 gennaio | 2004 |
 | Camerun <sup>a</sup> | 1° novembre | 2022 A | 30 gennaio | 2023 |
 | Ceca, Repubblica <sup>a</sup> | 12 giugno | 2000 A | 10 settembre | 2000 |
@@ -467,6 +463,7 @@ Campo d’applicazione il 23 luglio 2024
 | Gambia <sup>a</sup> | 17 luglio | 2023 A | 15 ottobre | 2023 |
 | Germania<sup>*</sup> <sup>a</sup> | 30 gennaio | 1995 | 6 ottobre | 1996 |
 | Ghana <sup>a</sup> | 22 giugno | 2020 A | 20 settembre | 2020 |
+| Giordania <sup>a</sup> | 6 febbraio | 2026 A | 7 maggio | 2026 |
 | Grecia <sup>a</sup> | 6 settembre | 1996 | 5 dicembre | 1996 |
 | Guinea-Bissau <sup>a</sup> | 14 giugno | 2021 A | 12 settembre | 2021 |
 | Iraq <sup>a</sup> | 24 marzo | 2023 A | 22 giugno | 2023 |
@@ -477,6 +474,7 @@ Campo d’applicazione il 23 luglio 2024
 | Lituania<sup>*</sup> <sup>a</sup> | 28 aprile | 2000 | 27 luglio | 2000 |
 | Lussemburgo <sup>a</sup> | 7 giugno | 1994 | 6 ottobre | 1996 |
 | Macedonia del Nord <sup>a</sup> | 28 luglio | 2015 A | 26 ottobre | 2015 |
+| Malawi<sup>*</sup> <sup>a</sup> | 26 agosto | 2026 A | 24 novembre | 2026 |
 | Moldova <sup>a</sup> | 4 gennaio | 1994 A | 6 ottobre | 1996 |
 | Montenegro <sup>a</sup> | 23 giugno | 2014 A | 21 settembre | 2014 |
 | Namibia <sup>a</sup> | 8 giugno | 2023 A | 6 settembre | 2023 |
@@ -490,6 +488,7 @@ Campo d’applicazione il 23 luglio 2024
 | Russia <sup>a</sup> | 2 novembre | 1993 | 6 ottobre | 1996 |
 | Senegal <sup>a</sup> | 31 agosto | 2018 A | 29 novembre | 2018 |
 | Serbia<sup>*</sup><sup>a</sup> | 27 agosto | 2010 A | 25 novembre | 2010 |
+| Sierra Leone <sup>a</sup> | 26 settembre | 2025 A | 25 dicembre | 2025 |
 | Slovacchia <sup>a</sup> | 7 luglio | 1999 A | 5 ottobre | 1999 |
 | Slovenia <sup>a</sup> | 13 aprile | 1999 A | 12 luglio | 1999 |
 | Spagna<sup>*</sup> <sup>a</sup> | 16 febbraio | 2000 | 16 maggio | 2000 |
@@ -501,10 +500,9 @@ Campo d’applicazione il 23 luglio 2024
 | Ungheria <sup>a</sup> | 2 settembre | 1994 | 6 ottobre | 1996 |
 | Unione europea (UE) <sup>a</sup> | 14 settembre | 1995 | 6 ottobre | 1996 |
 | Uzbekistan <sup>a</sup> | 4 settembre | 2007 A | 3 dicembre | 2007 |
+| Zambia <sup>a</sup> | 4 settembre | 2024 A | 3 dicembre | 2024 |
 | Zimbabwe <sup>a</sup> | 19 luglio | 2024 A | 17 ottobre | 2024 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in francese e in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU: https://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Questo Stato partecipante ha accettato la dec. III/1 del 28 nov. 2003 (emendamento agli art. 25 e 26). |  |  |  |  |
-| <sup>b</sup> Al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Questo Stato partecipante ha accettato la decisione III/1 del 28 novembre 2003 (emendamenti degli art. 25 e 26 della Convenzione).<sup>b</sup> Al Regno in Europa. |  |  |  |  |
 
 [^1]: RU 1997 834
 [^2]: Introdotto dalla Dec. n. III/1 del 28 nov. 2003, in vigore dal 6 feb. 2013 (RU 2013 377).
