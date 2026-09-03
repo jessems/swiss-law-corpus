@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Übereinkommen vom 17. März 1992 zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen (mit Anhängen)"
 lang: "de"
-version: "2024-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20240723/de/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20240723-de-xml-2.xml"
+version: "2026-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20260904/de/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20260904-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1997** 835; BBl **1994** I 261
 
 Abgeschlossen in Helsinki am 17. März 1992 <br>Von der Bundesversammlung genehmigt am 2. Juni 1994[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 23. Mai 1995 <br>In Kraft getreten für die Schweiz am 6. Oktober 1996
 
-(Stand am 23. Juli 2024)
+(Stand am 4. September 2026)
 
 Präambel
 
@@ -435,15 +435,17 @@ indem sie alle ihnen zur Verfügung stehenden Mittel nutzen.
 
 18. Jede sich zwischen den Vertragsparteien aufgrund der Auslegung oder der Ausführung des Schiedsspruchs ergebende Streitigkeit kann von jeder Partei dem Schiedsgericht, welches den Schiedsspruch aussprach, vorgelegt werden oder kann, wenn dieses Schiedsgericht nicht zur Verfügung steht, einem für diesen Zweck in derselben Art und Weise eingesetzten Gericht vorgelegt werden.
 
-Geltungsbereich am 23. Juli 2024
+Geltungsbereich am 4. September 2026
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien <sup>a</sup> | 5. Januar | 1994 | 6. Oktober | 1996 |
 | Aserbaidschan <sup>a</sup> | 3. August | 2000 B | 1. November | 2000 |
+| Bangladesch <sup>a</sup> | 20. Juni | 2025 B | 18. September | 2025 |
 | Belarus <sup>a</sup> | 29. Mai | 2003 B | 27. August | 2003 |
 | Belgien <sup>a</sup> | 8. November | 2000 | 6. Februar | 2001 |
 | Bosnien und Herzegowina <sup>a</sup> | 3. Dezember | 2009 B | 3. März | 2010 |
+| Botsuana* <sup>a</sup> | 20. Januar | 2026 B | 20. April | 2026 |
 | Bulgarien <sup>a</sup> | 28. Oktober | 2003 | 27. Januar | 2004 |
 | Côte d’Ivoire <sup>a</sup> | 10. Juli | 2024 B | 8. Oktober | 2024 |
 | Dänemark* <sup>a</sup> | 28. Mai | 1997 | 26. August | 1997 |
@@ -458,6 +460,7 @@ Geltungsbereich am 23. Juli 2024
 | Guinea-Bissau <sup>a</sup> | 14. Juni | 2021 B | 12. September | 2021 |
 | Italien <sup>a</sup> | 23. Mai | 1996 | 6. Oktober | 1996 |
 | Irak <sup>a</sup> | 24. März | 2023 B | 22. Juni | 2023 |
+| Jordanien <sup>a</sup> | 6. Februar | 2026 B | 7. Mai | 2026 |
 | Kamerun <sup>a</sup> | 1. November | 2022 B | 30. Januar | 2023 |
 | Kasachstan <sup>a</sup> | 11. Januar | 2001 B | 11. April | 2001 |
 | Kroatien <sup>a</sup> | 8. Juli | 1996 B | 6. Oktober | 1996 |
@@ -465,6 +468,7 @@ Geltungsbereich am 23. Juli 2024
 | Liechtenstein* <sup>a</sup> | 19. November | 1997 B | 17. Februar | 1998 |
 | Litauen* <sup>a</sup> | 28. April | 2000 | 27. Juli | 2000 |
 | Luxemburg <sup>a</sup> | 7. Juni | 1994 | 6. Oktober | 1996 |
+| Malawi* <sup>a</sup> | 26. August | 2026 B | 24. November | 2026 |
 | Moldau <sup>a</sup> | 4. Januar | 1994 B | 6. Oktober | 1996 |
 | Montenegro <sup>a</sup> | 23. Juni | 2014 B | 21. September | 2014 |
 | Namibia <sup>a</sup> | 8. Juni | 2023 B | 6. September | 2023 |
@@ -478,10 +482,12 @@ Geltungsbereich am 23. Juli 2024
 | Portugal <sup>a</sup> | 9. Dezember | 1994 | 6. Oktober | 1996 |
 | Rumänien <sup>a</sup> | 31. Mai | 1995 | 6. Oktober | 1996 |
 | Russland <sup>a</sup> | 2. November | 1993 | 6. Oktober | 1996 |
+| Sambia <sup>a</sup> | 4. September | 2024 B | 3. Dezember | 2024 |
 | Schweden <sup>a</sup> | 5. August | 1993 | 6. Oktober | 1996 |
 | Schweiz <sup>a</sup> | 23. Mai | 1995 | 6. Oktober | 1996 |
 | Senegal <sup>a</sup> | 31. August | 2018 B | 29. November | 2018 |
 | Serbien* <sup>a</sup> | 27. August | 2010 B | 25. November | 2010 |
+| Sierra Leone <sup>a</sup> | 26. September | 2025 B | 25. Dezember | 2025 |
 | Simbabwe <sup>a</sup> | 19. Juli | 2024 B | 17. Oktober | 2024 |
 | Slowakei <sup>a</sup> | 7. Juli | 1999 B | 5. Oktober | 1999 |
 | Slowenien <sup>a</sup> | 13. April | 1999 B | 12. Juli | 1999 |
@@ -493,7 +499,7 @@ Geltungsbereich am 23. Juli 2024
 | Ukraine <sup>a</sup> | 8. Oktober | 1999 B | 6. Januar | 2000 |
 | Ungarn <sup>a</sup> | 2. September | 1994 | 6. Oktober | 1996 |
 | Usbekistan <sup>a</sup> | 4. September | 2007 B | 3. Dezember | 2007 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Dieser Vertragsstaat hat den Beschluss III/1 vom 28. November 2003 angenommen <br>(Änderung der Artikel 25 und 26 des Übereinkommens).<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Dieser Vertragsstaat hat den Beschluss III/1 vom 28. November 2003 angenommen <br>(Änderung der Artikel 25 und 26 des Übereinkommens).<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 1997 834
 [^2]: Eingefügt durch Beschluss III/1 vom 28. Nov. 2003, in Kraft seit 6. Febr. 2013 (AS 2013 377).
