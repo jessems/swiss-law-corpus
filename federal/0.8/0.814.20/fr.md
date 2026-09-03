@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Convention du 17 mars 1992 sur la protection et l'utilisation des cours d'eau transfrontières et des lacs internationaux (avec annexes)"
 lang: "fr"
-version: "2024-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20240723/fr/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20240723-fr-xml-2.xml"
+version: "2026-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20260904/fr/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20260904-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur la protection et l’utilisation des cours d’eau <br>transfr
 
 Conclue à Helsinki le 17 mars 1992<br>Approuvée par l’Assemblée fédérale le 2 juin 1994[^1]<br>Instrument de ratification déposé par la Suisse le 23 mai 1995<br>Entrée en vigueur pour la Suisse le 6 octobre 1996
 
-(État le 23 juillet 2024)
+(État le 4 septembre 2026)
 
 *Préambule*
 
@@ -436,7 +436,7 @@ Annexe IV
 
 18. Tout différend entre les Parties au sujet de l’interprétation ou de l’exécution de la sentence peut être soumis par l’une des Parties au tribunal arbitral qui a rendu ladite sentence ou, si ce dernier ne peut en être saisi, à un autre tribunal constitué à cet effet de la même manière que le premier.
 
-Champ d’application le 23 juillet 2024
+Champ d’application le 4 septembre 2026
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -444,9 +444,11 @@ Champ d’application le 23 juillet 2024
 | Allemagne* <sup>a</sup> | 30 janvier | 1995 | 6 octobre | 1996 |
 | Autriche* <sup>a</sup> | 25 juillet | 1996 | 23 octobre | 1996 |
 | Azerbaïdjan <sup>a</sup> | 3 août | 2000 A | 1<sup>er</sup> novembre | 2000 |
+| Bangladesh <sup>a</sup> | 20 juin | 2025 A | 18 septembre | 2025 |
 | Bélarus <sup>a</sup> | 29 mai | 2003 A | 27 août | 2003 |
 | Belgique <sup>a</sup> | 8 novembre | 2000 | 6 février | 2001 |
 | Bosnie et Herzégovine <sup>a</sup> | 3 décembre | 2009 A | 3 mars | 2010 |
+| Botswana* <sup>a</sup> | 20 janvier | 2026 A | 20 avril | 2026 |
 | Bulgarie <sup>a</sup> | 28 octobre | 2003 | 27 janvier | 2004 |
 | Cameroun <sup>a</sup> | 1<sup>er</sup> novembre | 2022 A | 30 janvier | 2023 |
 | Côte d’Ivoire <sup>a</sup> | 10 juillet | 2024 A | 8 octobre | 2024 |
@@ -463,16 +465,18 @@ Champ d’application le 23 juillet 2024
 | Hongrie <sup>a</sup> | 2 septembre | 1994 | 6 octobre | 1996 |
 | Iraq <sup>a</sup> | 24 mars | 2023 A | 22 juin | 2023 |
 | Italie <sup>a</sup> | 23 mai | 1996 | 6 octobre | 1996 |
+| Jordanie <sup>a</sup> | 6 février | 2026 A | 7 mai | 2026 |
 | Kazakhstan <sup>a</sup> | 11 janvier | 2001 A | 11 avril | 2001 |
 | Lettonie <sup>a</sup> | 10 décembre | 1996 | 10 mars | 1997 |
 | Liechtenstein* <sup>a</sup> | 19 novembre | 1997 A | 17 février | 1998 |
 | Lituanie* <sup>a</sup> | 28 avril | 2000 | 27 juillet | 2000 |
 | Luxembourg <sup>a</sup> | 7 juin | 1994 | 6 octobre | 1996 |
 | Macédoine du Nord <sup>a</sup> | 28 juillet | 2015 A | 26 octobre | 2015 |
+| Malawi* <sup>a</sup> | 26 août | 2026 A | 24 novembre | 2026 |
 | Moldova <sup>a</sup> | 4 janvier | 1994 A | 6 octobre | 1996 |
 | Monténégro <sup>a</sup> | 23 juin | 2014 A | 21 septembre | 2014 |
-| Nigéria <sup>a</sup> | 22 mars | 2023 A | 20 juin | 2023 |
 | Namibie <sup>a</sup> | 8 juin | 2023 A | 6 septembre | 2023 |
+| Nigéria <sup>a</sup> | 22 mars | 2023 A | 20 juin | 2023 |
 | Norvège <sup>a</sup> | 1<sup>er</sup> avril | 1993 | 6 octobre | 1996 |
 | Ouzbékistan <sup>a</sup> | 4 septembre | 2007 A | 3 décembre | 2007 |
 | Panama <sup>a</sup> | 6 juillet | 2023 A | 4 octobre | 2023 |
@@ -484,6 +488,7 @@ Champ d’application le 23 juillet 2024
 | Russie <sup>a</sup> | 2 novembre | 1993 | 6 octobre | 1996 |
 | Sénégal <sup>a</sup> | 31 août | 2018 A | 29 novembre | 2018 |
 | Serbie* <sup>a</sup> | 27 août | 2010 A | 25 novembre | 2010 |
+| Sierra Leone <sup>a</sup> | 26 septembre | 2025 A | 25 décembre | 2025 |
 | Slovaquie <sup>a</sup> | 7 juillet | 1999 A | 5 octobre | 1999 |
 | Slovénie <sup>a</sup> | 13 avril | 1999 A | 12 juillet | 1999 |
 | Suède <sup>a</sup> | 5 août | 1993 | 6 octobre | 1996 |
@@ -493,8 +498,9 @@ Champ d’application le 23 juillet 2024
 | Turkménistan | 29 août | 2012 A | 27 novembre | 2012 |
 | Ukraine <sup>a</sup> | 8 octobre | 1999 A | 6 janvier | 2000 |
 | Union européenne (UE) <sup>a</sup> | 14 septembre | 1995 | 6 octobre | 1996 |
+| Zambie <sup>a</sup> | 4 septembre | 2024 A | 3 décembre | 2024 |
 | Zimbabwe <sup>a</sup> | 19 juillet | 2024 A | 17 octobre | 2024 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cet État partie a accepté la décision III/1 du 28 novembre 2003 (amendements des art. 25 et 26 de la convention).<sup>b</sup> Pour le Royaume en Europe |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cet État partie a accepté la décision III/1 du 28 novembre 2003 (amendements des art. 25 et 26 de la convention).<sup>b</sup> Pour le Royaume en Europe |  |  |  |  |
 
 [^1]: RO 1997 834
 [^2]: Actuellement: Organisation pour la sécurité et la coopération en Europe (OSCE).
