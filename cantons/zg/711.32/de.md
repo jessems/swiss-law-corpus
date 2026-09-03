@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.32"
 title: "Kantonaler Richtplan, Richtplankarte"
 lang: "de"
-version: "2025-12-26"
-source: "https://www.lexfind.ch/tolv/259455/de"
+version: "2026-09-04"
+source: "https://www.lexfind.ch/tolv/263967/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21527"
 format: "pdf"
 ---
@@ -83,8 +83,8 @@ Hauptnetz
 
 Kantonaler Richtplan
 Richtplankarte
-Kantonsratsbeschlüsse bis: 18. Dezember 2025
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 3. Juli 2025
+Kantonsratsbeschlüsse bis: 27. August 2026
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 27. August 2026
 
 C
 
@@ -148,7 +148,7 @@ Velobahn
 
 Freizeitnetz
 
-Veloweg geplant
+Veloweg (Vorhaben)
 
 Risch
 
@@ -164,6 +164,18 @@ E
 1 230 000
 
 1 230 000
+
+Zusätzlicher Inhalt
+
+F
+
+F
+
+Bundesinventar der Auengebiete von nationaler Bedeutung (mit Objektname
+und -nummer gemäss BAFU)
+BLN Gebiet mit Objektname und -nummer
+Bundesinventar der Moorlandschaften von besonderer Schönheit und nationaler
+Bedeutung (mit Objektname und -nummer gemäss BAFU)
 
 Kanton Zug
 
@@ -284,10 +296,6 @@ Nationalstrassenanschluss/ -halbanschluss
 H
 
 J
-
-J
-
-19
 
 20
 
@@ -431,6 +439,8 @@ R
 
 R
 
+1
+
 2
 
 Teilkarte M 4.10: Wanderwegnetz
@@ -459,8 +469,6 @@ O
 E
 
 O
-
-1
 
 T
 
@@ -510,7 +518,7 @@ V
 
 1000
 
-© Amt für Raum und Verkehr | Druckdatum 02.03.2026| wa
+© Amt für Raum und Verkehr | Druckdatum 15.12.2026| wa
 
 5
 
@@ -560,6 +568,16 @@ V
 
 24
 
+25
+
+Landschaft
+
+19
+
+Mobilität
+
+J
+
 Siedlung
 
 Ausgangslage
@@ -570,19 +588,9 @@ S
 
 G
 
-25
-
-Landschaft
-
-G
-
-Mobilität
-
-F
-
 Ver- und Entsorgung
 
-F
+G
 
 2000
 
