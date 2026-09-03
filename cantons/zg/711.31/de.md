@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.31"
 title: "Kantonaler Richtplan, Richtplantext"
 lang: "de"
-version: "2025-12-26"
-source: "https://www.lexfind.ch/tolv/259456/de"
+version: "2026-09-04"
+source: "https://www.lexfind.ch/tolv/263966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21522"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ BGS 711.31
 
 Kantonaler Richtplan
 Richtplantext
-Kantonsratsbeschlüsse bis: 18. Dezember 2025
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 3. Juli 2025
+Kantonsratsbeschlüsse bis: 27. August 2026
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 27. August 2026
 
 Amt für Raum und Verkehr
 
@@ -28,9 +28,9 @@ T +41 41 594 54 80
 info.arv@zg.ch
 
 Stand der Nachführung:
-Kantonsratsbeschlüsse bis 18. Dezember 2025
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis 3. Juli 2025
-Erstellt am 2. März 2026
+Kantonsratsbeschlüsse bis 27. August 2026
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis 27. August 2026
+Erstellt am 15. Dezember 2026
 
 Vorwort
 Im Januar 2004 beschloss der Zuger Kantonsrat den kantonalen Richtplan (Kantonsratsbeschluss
@@ -1237,7 +1237,8 @@ a. Bestehende Erschliessung (Verkehr, Wasser, Abwasser und Energie);
 b. Immissionen (Luft und Lärm) auf Wohngebiete;
 c. Schutz des Landschafts- und Ortsbildes (BLN, Naturschutz-, Landschaftsschongebiete, Seeund Flussuferbereiche, Waldrandlagen);
 d. Schutz von Kulturgütern und Denkmälern;
-e. Fruchtfolgeflächen (FFF).
+e. Fruchtfolgeflächen (FFF);
+f. örtlicher Bezug zu Siedlungen oder bestehenden Hofstrukturen.
 L 1.3
 
 Richtplankarte
@@ -2206,7 +2207,6 @@ Planquadrat
 5
 6
 7
-8
 9
 10
 11
@@ -2218,7 +2218,6 @@ Oberägeri
 Oberägeri
 Unterägeri
 Unterägeri
-Menzingen
 Menzingen
 Cham
 Hünenberg
@@ -2232,7 +2231,6 @@ Seeplatz–Strandbad–Seematt
 Boden–Nollen
 Seeufer
 Gottschalkenberg
-Gubel–Fürschwand
 Seeufer
 Reussbrücke Zollhus
 Lorzentobel–Höll
@@ -2245,7 +2243,6 @@ O 17–P 18
 P 13–P 14
 O 16
 M 20–M 21
-L 15–M 16
 J 7–K 6
 J 1–J 2
 H 14–J 13
@@ -2340,13 +2337,15 @@ Gemeinde
 Menzingen
 
 Bezeichnung
+Stand
 Lenkwaffenstellung Gubel. Bei
+Zwischenergebnis
 Wegfall der militärischen Nutzung
 setzt sich der Kanton Zug für eine
-sanfte Umnutzung ein.
-
-Stand
-Zwischenergebnis
+sanfte Umnutzung ein. Bis zu diesem
+Zeitpunkt ist die bisherige Zugänglichkeit (Museumsbetrieb der «Bloodhound» Lenkwaffenstellung) sowie
+die Nutzung der aussenliegenden
+Parkplätze und Wegnetze gewährleistet.
 
 Planquadrat
 M 15
