@@ -3,13 +3,13 @@ jurisdiction: "ZG"
 number: "131.2-A4"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz (Anhang 4)"
 lang: "de"
-version: "2026-08-20"
-source: "https://www.lexfind.ch/tolv/261913/de"
+version: "2026-09-08"
+source: "https://www.lexfind.ch/tolv/262253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21582"
 format: "pdf"
 ---
 
-Staatskanzlei, 19. August 2026 (Muster)
+Staatskanzlei, 28. August 2026 (Muster)
 
 Hier falzen!
 
@@ -40,36 +40,36 @@ bzw. Ersatzmitglieder] des [Organ]
 Nr. Kandidierende Personen
 01
 
-[Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
+[Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
 
-02 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
+02 [Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
 
 Gültig wählen
 
-03 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
+03 [Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
 
 – Ich trenne den Wahlzettel vom Wahlzettelbogen ab.
 
-04 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
+04 [Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
 
 – Ich darf den Wahlzettel nur handschriftlich ausfüllen.
 
-05 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
+05 [Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
 
 – Ich darf auf dem Wahlzettel nur Namen von kandidierenden Personen vom Beiblatt aufführen.
 
-06 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
+06 [Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
 
 – Ich darf den Wahlzettel ganz oder teilweise mit
 Namen von kandidierenden Personen ausfüllen.
 
-07 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
+07 [Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
 
 – Ich darf den Namen der gleichen kandidierenden
 Person nur einmal aufführen (kumulieren nicht
 erlaubt).
 
-08 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
+08 [Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
 
 Wahlzettel
 
