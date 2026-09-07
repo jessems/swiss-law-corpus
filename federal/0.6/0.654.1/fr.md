@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Accord multilatéral du 27 janvier 2016 entre autorités compétentes portant sur l'échange des déclarations pays par pays"
 lang: "fr"
-version: "2026-01-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20260113/fr/xml/fedlex-data-admin-ch-eli-cc-2017-785-20260113-fr-xml.xml"
+version: "2026-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20260908/fr/xml/fedlex-data-admin-ch-eli-cc-2017-785-20260908-fr-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 16 juin 2017[^1]
 
 Entré en vigueur le 1<sup>er</sup> décembre 2017
 
-(État le 13 janvier 2026)
+(État le 8 septembre 2026)
 
 Considérant que les juridictions des signataires de l’Accord multilatéral entre autorités compétentes concernant l’échange de déclarations pays par pays (l’«Accord») sont des Parties à la Convention concernant l’assistance administrative mutuelle en matière fiscale ou à cette même Convention concernant l’assistance administrative mutuelle en matière fiscale telle qu’amendée par le Protocole (la «Convention»)[^2], ou des territoires couverts par cette Convention, ou ont signé ou exprimé leur intention de signer la Convention et reconnu que la Convention doit être en vigueur et avoir pris effet à leur égard avant le début de l’échange automatique des déclarations pays par pays,
 
@@ -152,7 +152,7 @@ Sauf disposition contraire contenue dans l’Accord, le secrétariat de l’orga
 
 Fait en français et en anglais, les deux textes faisant également foi.
 
-Champ d’application le 13 janvier 2026
+Champ d’application le 8 septembre 2026
 
 La Suisse est liée par les dispositions de l’Accord multilatéral entre autorités compétentes portant sur l’échange des déclarations pays par pays à l’égard des États et territoires suivants en vertu de la section 8, par. 2, de cet accord:
 
@@ -176,9 +176,11 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 | Barbade | 1<sup>er</sup> janvier 2018 |
 | Belize | 1<sup>er</sup> janvier 2018 |
 | Belgique | 1<sup>er</sup> janvier 2018** |
+| Bénin | 1<sup>er</sup> janvier 2025* |
 | Bermudes | 1<sup>er</sup> janvier 2018* |
 | Brésil | 1<sup>er</sup> janvier 2018** |
 | Bulgarie | 1<sup>er</sup> janvier 2018** |
+| Burkina Faso | 1<sup>er</sup> janvier 2025* |
 | Cameroun | 1<sup>er</sup> janvier 2024* |
 | Canada | 1<sup>er</sup> janvier 2018 |
 | Chili | 1<sup>er</sup> janvier 2018 |
@@ -189,6 +191,7 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 | Croatie | 1<sup>er</sup> janvier 2018 |
 | Curaçao | 1<sup>er</sup> janvier 2018 |
 | Danemark | 1<sup>er</sup> janvier 2018** |
+| Dominique | 1<sup>er</sup> janvier 2025* |
 | Émirats arabes unis | 1<sup>er</sup> janvier 2019* |
 | Espagne | 1<sup>er</sup> janvier 2018** |
 | Estonie | 1<sup>er</sup> janvier 2018** |
@@ -197,6 +200,7 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 | Géorgie | 1<sup>er</sup>janvier 2025 |
 | Gibraltar | 1<sup>er</sup> janvier 2018 |
 | Grèce | 1<sup>er</sup> janvier 2018** |
+| Groenland | 1<sup>er</sup> janvier 2025 |
 | Guernesey | 1<sup>er</sup> janvier 2018** |
 | Hong-Kong | 1<sup>er</sup> janvier 2019 |
 | Hongrie | 1<sup>er</sup> janvier 2018 |
@@ -262,7 +266,7 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 | Ukraine | 1<sup>er</sup> janvier 2024 |
 | Uruguay | 1<sup>er</sup> janvier 2018** |
 | Vietnam | 1<sup>er</sup> janvier 2024* |
-| * Ces États et territoires appliquent l’échange automatique de renseignements de manière non-réciproque permanente sur la base d’une notification selon l’al. 1 b) de la section 8 de l’Accord multilatéral. Cela veut dire qu’ils ne reçoivent pas de déclarations pays par pays de la part de la Suisse, mais lui transfèrent de telles déclarations.** Y inclus les déclarations pays par pays qui ont été fournies volontairement en Suisse pour les périodes fiscales 2016 et 2017 conformément à la déclaration relative à la date d’effet pour l’échange de renseignements prévus par l’Accord multilatéral entre autorités compétentes portant sur l’échange des déclarations pays par pays[^3]. |  |
+| * Ces États et territoires appliquent l’échange automatique de renseignements de manière non-réciproque permanente sur la base d’une notification selon l’al. 1 lettre b) de la section 8 de l’Accord multilatéral. Cela veut dire qu’ils ne reçoivent pas de déclarations pays par pays de la part de la Suisse, mais lui transfèrent de telles déclarations.** Y inclus les déclarations pays par pays qui ont été fournies volontairement en Suisse pour les périodes fiscales 2016 et 2017 conformément à la déclaration relative à la date d’effet pour l’échange de renseignements prévus par l’Accord multilatéral entre autorités compétentes portant sur l’échange des déclarations pays par pays[^3]. |  |
 
 [^1]: RO 2017 7243
 [^2]: RS 0.652.1
