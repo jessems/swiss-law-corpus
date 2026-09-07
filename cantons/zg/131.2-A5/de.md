@@ -3,13 +3,13 @@ jurisdiction: "ZG"
 number: "131.2-A5"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz (Anhang 5)"
 lang: "de"
-version: "2026-08-20"
-source: "https://www.lexfind.ch/tolv/261914/de"
+version: "2026-09-08"
+source: "https://www.lexfind.ch/tolv/262254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35467"
 format: "pdf"
 ---
 
-Staatskanzlei, 19. August 2026 (Muster)
+Staatskanzlei, 28. August 2026 (Muster)
 
 Hier falzen!
 
@@ -45,43 +45,43 @@ bzw. Ersatzmitglieder] des [Organ]
 Nr. Kandidierende Personen
 01
 
-[Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
+[Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
 pro kandidierende Person]
 
-02 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
+02 [Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
 pro kandidierende Person]
 
 Gültig wählen
 
-03 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
+03 [Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
 pro kandidierende Person]
 
 – Ich trenne den Wahlzettel vom Wahlzettelbogen ab.
 
-04 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
+04 [Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
 pro kandidierende Person]
 
 – Ich darf den Wahlzettel nur handschriftlich ausfüllen.
 
-05 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
+05 [Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
 pro kandidierende Person]
 
 – Ich darf auf dem Wahlzettel nur Namen von kandidierenden Personen vom Beiblatt aufführen.
 
-06 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
+06 [Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
 pro kandidierende Person]
 
 – Ich darf den Wahlzettel ganz oder teilweise mit
 Namen von kandidierenden Personen ausfüllen.
 
-07 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
+07 [Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
 pro kandidierende Person]
 
 – Ich darf den Namen der gleichen kandidierenden
 Person nur einmal aufführen (kumulieren nicht
 erlaubt).
 
-08 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
+08 [Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
 pro kandidierende Person]
 
 – Ich darf auf den Wahlzettel nur so viele Namen
@@ -103,11 +103,11 @@ Nr.
 
 Nachname, Vorname
 
-09 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
+09 [Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
 pro kandidierende Person]
 10
 
-[Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
+[Nachname Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)] [Maximal zwei Zeilen
 pro kandidierende Person]
 Nur Wahlzettel
 ins Stimmzettelkuvert
