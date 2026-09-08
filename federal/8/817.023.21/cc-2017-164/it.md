@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/164"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui materiali e gli oggetti destinati a entrare in contatto con le derrate alimentari (Ordinanza sui materiali e gli oggetti)"
 lang: "it"
-version: "2026-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20260801/it/xml/fedlex-data-admin-ch-eli-cc-2017-164-20260801-it-xml-1.xml"
+version: "2026-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20260909/it/xml/fedlex-data-admin-ch-eli-cc-2017-164-20260909-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI<br>sui materiali e gli oggetti destinati a entrare in contatto
 
 (Ordinanza sui materiali e gli oggetti)
 
-del 16 dicembre 2016 (Stato 1° agosto 2026)
+del 16 dicembre 2016 (Stato 9 settembre 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -1516,7 +1516,7 @@ La dichiarazione di conformità secondo l’articolo 35*a* capoverso 2 deve cont
 [^50]: [RU 2017 359; 2018 1251. RU 2020 2465 art. 116]. Vedi ora: l’O del 27 mag. 2020 (RS 817.042).
 [^51]: Direttiva 84/500CEE del Consiglio, del 15 ottobre 1984, relativa al ravvicinamento delle legislazioni degli Stati membri per quanto riguarda gli oggetti di ceramica destinati ad entrare in contatto con i prodotti alimentari, GU. L 277 del 20.10.1984, pag. 12; modificata da ultimo dalla direttiva 2005/31/CE, GU L 110 del 30.4.2005, pag. 36.
 [^52]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/836 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^53]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/374 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^53]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/459 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^54]: Regolamento (UE) 2024/3190 della Commissione, del 19 dicembre 2024, relativo all’utilizzo del bisfenolo A (BPA) e di altri bisfenoli e derivati di bisfenoli con classificazione armonizzata per specifiche proprietà pericolose in determinati materiali e oggetti destinati a venire a contatto con i prodotti alimentari, che modifica il regolamento (UE) n. 10/2011 e che abroga il regolamento (UE) 2018/213, GU L, 2024/3190, 31.12.2024, modificato da ultimo dal regolamento (EU) 2026/250, GU L, 2026/250, 3.2.2026.
 [^55]: RS 813.11
 [^56]: RS 817.022.31
