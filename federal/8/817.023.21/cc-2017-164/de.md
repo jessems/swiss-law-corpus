@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/164"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen (Bedarfsgegenständeverordnung)"
 lang: "de"
-version: "2026-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20260801/de/xml/fedlex-data-admin-ch-eli-cc-2017-164-20260801-de-xml-1.xml"
+version: "2026-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20260909/de/xml/fedlex-data-admin-ch-eli-cc-2017-164-20260909-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI<br>über Materialien und Gegenstände, die dazu bestimmt sind
 
 (Bedarfsgegenständeverordnung)
 
-vom 16. Dezember 2016 (Stand am 1. August 2026)
+vom 16. Dezember 2016 (Stand am 9. September 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -1515,7 +1515,7 @@ Die Konformitätserklärung gemäss Artikel 35*a* Absatz 2 muss die für jede He
 [^49]: [AS 2017 359, 2018 1251]. Siehe heute: die V vom 27. Mai 2020 (AS 817.042).
 [^50]: Richtlinie 84/500/EWG des Rates vom 15. Oktober 1984 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Keramikgegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, ABl. L 277 vom 20.10.1984, S. 12; zuletzt geändert durch Richtlinie 2005/31/EG, ABl. L 110 vom 30.4.2005, S. 36.
 [^51]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/836 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^52]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/374 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^52]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/459 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^53]: Verordnung (EU) 2024/3190 der Kommission vom 19. Dezember 2024 über die Verwendung von Bisphenol A (BPA) und anderen Bisphenolen und Bisphenolderivaten, die aufgrund spezifischer gefährlicher Eigenschaften eine harmonisierte Einstufung erhalten haben, in bestimmten Materialien und Gegenständen, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, zur Änderung der Verordnung (EU) Nr. 10/2011 und zur Aufhebung der Verordnung (EU) 2018/213, ABl. L, 2024/3190, 31.12.2024, zuletzt geändert durch Verordnung (EU) 2026/250, ABl. L, 2026/250, 3.2.2026.
 [^54]: SR 813.11
 [^55]: SR 817.022.31

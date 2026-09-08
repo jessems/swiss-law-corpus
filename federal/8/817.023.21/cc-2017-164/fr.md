@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/164"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les matériaux et objets destinés à entrer en contact avec les denrées alimentaires (Ordonnance sur les matériaux et objets)"
 lang: "fr"
-version: "2026-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2017-164-20260801-fr-xml-1.xml"
+version: "2026-09-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20260909/fr/xml/fedlex-data-admin-ch-eli-cc-2017-164-20260909-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI<br>sur les matériaux et objets destinés à entrer en contact
 
 (Ordonnance sur les matériaux et objets)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> août 2026)
+du 16 décembre 2016 (État le 9 septembre 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1517,7 +1517,7 @@ La déclaration de conformité visée à l’art. 35*a*, al. 2, contient les inf
 [^49]: [RO 2017 359; 2018 1251. RO 2020 2465 art. 116]. Voir actuellement l’O du 27 mai 2020 (RS 817.042).
 [^50]: Directive 84/500/CEE du Conseil du 15 octobre 1984 relative au rapprochement des législations des États membres en ce qui concerne les objets céramiques destinés à entrer en contact avec les denrées alimentaires, JO L 277 du 20.10.1984, p. 12; modifiée en dernier lieu par la directive 2005/31/CE, JO L 110 du 30.4.2005, p. 36.
 [^51]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/836 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^52]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/374 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^52]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/459 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^53]: Règlement (UE) 2024/3190 de la Commission du 19 décembre 2024 relatif à l’utilisation du bisphénol A (BPA) et d’autres bisphénols et dérivés des bisphénols faisant l’objet d’une classification harmonisée en raison de propriétés dangereuses spécifiques dans certains matériaux et objets destinés à entrer en contact avec des denrées alimentaires, modifiant le règlement (UE) no 10/2011 et abrogeant le règlement (UE) 2018/213, JO. L, 2024/3190, 31.12.2024, modifié en dernier lieu par le règlement (UE) 2026/250, JO L, 2026/250, 3.2.2026
 [^54]: RS 813.11
 [^55]: RS 817.022.31
