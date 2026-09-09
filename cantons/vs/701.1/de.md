@@ -3,3450 +3,1086 @@ jurisdiction: "VS"
 number: "701.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Raumplanung"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/258054/de"
+version: "2026-09-10"
+source: "https://lex.vs.ch/api/fr/texts_of_law/701.1/versions/3655/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19251"
-format: "pdf"
+format: "lexwork"
 ---
 
 701.1
 
-Ausführungsgesetz zum Bundesgesetz über
-die Raumplanung
+Ausführungsgesetz zum Bundesgesetz über die Raumplanung
+
 (kRPG)
-vom 23.01.1987 (Stand 01.01.2026)
+
+vom 23.01.1987 (Stand 10.09.2026)
 
 Der Grosse Rat des Kantons Wallis
-eingesehen das Bundesgesetz über die Raumplanung vom 22. Juni 1979
-(RPG);
+
+eingesehen das Bundesgesetz über die Raumplanung vom 22. Juni 1979 (RPG);
+
 eingesehen den Artikel 702 Zivilgesetzbuch;
+
 eingesehen die Artikel 6, 30, 44, 69 bis 71 der Kantonsverfassung;
+
 auf Antrag des Staatsrates,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen *
-Art. 1
+# 1 Allgemeine Bestimmungen \*
 
-Ziele
+###### Art. 1 Ziele
 
-Dieses Gesetz soll eine zweckmässige, haushälterische Nutzung des Bodens und eine geordnete wirtschaftliche Entwicklung im Sinne der Zielsetzungen des Bundesgesetzes über die Raumplanung (RPG) sicherstellen. *
-1
+<sup>1</sup> Dieses Gesetz soll eine zweckmässige, haushälterische Nutzung des Bodens und eine geordnete wirtschaftliche Entwicklung im Sinne der Zielsetzungen des Bundesgesetzes über die Raumplanung (RPG) sicherstellen. \*
 
-Unter Vorbehalt der Spezialgesetzgebung bezeichnet es dazu die Ausführungsorgane, bestimmt die Zuständigkeiten und regelt die Verfahren unter
-Wahrung des privaten Grundeigentums und Berücksichtigung der Grundsätze der sozialen Bedeutung jeden Grundeigentums, der Subsidiarität, der
-Gemeindeautonomie und der Verhältnismässigkeit. *
-2
+<sup>2</sup> Unter Vorbehalt der Spezialgesetzgebung bezeichnet es dazu die Ausführungsorgane, bestimmt die Zuständigkeiten und regelt die Verfahren unter Wahrung des privaten Grundeigentums und Berücksichtigung der Grundsätze der sozialen Bedeutung jeden Grundeigentums, der Subsidiarität, der Gemeindeautonomie und der Verhältnismässigkeit. \*
 
-Art. 2
+###### Art. 2 Grundsätze
 
-Grundsätze
+<sup>1</sup> Die mit raumplanerischen Aufgaben betrauten Behörden sind insbesondere bestrebt:
 
-Die mit raumplanerischen Aufgaben betrauten Behörden sind insbesondere bestrebt:
-1
+- a) \* die Lebensqualität sicherzustellen, das natürliche und kulturelle Erbe zu wahren und die Wohnlichkeit der Siedlungen zu fördern;
+- b) \* störende regionale Unterschiede abzubauen und die Erhaltung der Bevölkerung in ihren Dörfern zu fördern, insbesondere in den Gemeinden an den Talflanken und in den Seitentälern;
+- c) das fruchtbare Land und die Maiensässe zu erhalten;
+- d) \* die Wirtschaft und den Tourismus zu fördern, indem namentlich die Verfügbarkeit von Bauland erhöht wird;
+- e) \* die raumwirksamen Tätigkeiten gegenseitig abzustimmen;
+- f) \* Massnahmen zu treffen, um die Siedlungsentwicklung nach innen zu lenken, unter Beibehaltung einer angemessenen Wohnqualität.
 
-a) * die Lebensqualität sicherzustellen, das natürliche und kulturelle Erbe
-zu wahren und die Wohnlichkeit der Siedlungen zu fördern;
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Sie achten auf die Einhaltung der Planungsgrundsätze und sind zu gegenseitiger engen Zusammenarbeit verpflichtet.
 
-1
+###### Art. 3 Zuständigkeiten
 
-701.1
-b) * störende regionale Unterschiede abzubauen und die Erhaltung der Bevölkerung in ihren Dörfern zu fördern, insbesondere in den Gemeinden
-an den Talflanken und in den Seitentälern;
-c)
-das fruchtbare Land und die Maiensässe zu erhalten;
-d) * die Wirtschaft und den Tourismus zu fördern, indem namentlich die
-Verfügbarkeit von Bauland erhöht wird;
-e) * die raumwirksamen Tätigkeiten gegenseitig abzustimmen;
-f) * Massnahmen zu treffen, um die Siedlungsentwicklung nach innen zu
-lenken, unter Beibehaltung einer angemessenen Wohnqualität.
-Sie achten auf die Einhaltung der Planungsgrundsätze und sind zu gegenseitiger engen Zusammenarbeit verpflichtet.
-2
+<sup>1</sup> Die Planung des Gemeindegebietes obliegt den Gemeinden.
 
-Art. 3
+<sup>2</sup> … \*
 
-Zuständigkeiten
+<sup>3</sup> Der Kanton ist zuständig für die Planung des Kantonsgebietes sowie für alle Aufgaben, die nicht den Gemeinden obliegen.
 
-1
+###### Art. 3a \* Koordination
 
-Die Planung des Gemeindegebietes obliegt den Gemeinden.
+<sup>1</sup> Sofern die Anpassung eines Nutzungsplanes eine Koordination im Sinne von Artikel 25a RPG erfordert, sind die Bestimmungen des kantonalen Baugesetzes über die Koordination analog anwendbar.
 
-2
+<sup>2</sup> Das Leitverfahren ist jenes bezüglich der Erarbeitung des Nutzungsplanes.
 
-…*
+###### Art. 3b \* Bericht
 
-Der Kanton ist zuständig für die Planung des Kantonsgebietes sowie für alle Aufgaben, die nicht den Gemeinden obliegen.
-3
+<sup>1</sup> Der Staatsrat erstellt zur Mitte der Legislaturperiode zuhanden des Grossen Rates einen Bericht zur Raumplanung und Raumentwicklung.
 
-Art. 3a *
+# 2 Aufgaben des Kantons
 
-Koordination
+## 2.1 Allgemeine Vorschriften \*
 
-Sofern die Anpassung eines Nutzungsplanes eine Koordination im Sinne
-von Artikel 25a RPG erfordert, sind die Bestimmungen des kantonalen Baugesetzes über die Koordination analog anwendbar.
-1
+###### Art. 4 Grundlagen
 
-2
+<sup>1</sup> Der Staatsrat ist verantwortlich für die Erarbeitung der Grundlagen und der Sachpläne. Diese geben in den Grundzügen Auskunft über den Stand und die vorgesehene räumliche Entwicklung (Art. 6 RPG). \*
 
-Das Leitverfahren ist jenes bezüglich der Erarbeitung des Nutzungsplanes.
+<sup>2</sup> Er berücksichtigt namentlich die kommunale und interkommunale Planung. \*
 
-Art. 3b *
+<sup>3</sup> Diese Arbeiten können bei dem mit der Raumplanung beauftragten Departement eingesehen werden (Art. 4 RPG).
 
-Bericht
+<sup>4</sup> Die Departemente, die raumwirksame Tätigkeiten ausüben, überprüfen die Auswirkungen der vorgesehenen Massnahmen, unterrichten sich gegenseitig und orientieren die betroffenen Körperschaften (Art. 4 RPG).
 
-Der Staatsrat erstellt zur Mitte der Legislaturperiode zuhanden des
-Grossen Rates einen Bericht zur Raumplanung und Raumentwicklung.
-1
+###### Art. 5 \* Kantonales Raumentwicklungskonzept
 
-2
+<sup>1</sup> Das kantonale Raumentwicklungskonzept definiert unter Berücksichtigung der Grundlagen, der Sachpläne und der bestehenden Tendenzen die Grundsätze der Raumentwicklung, die Raumplanungsziele und die vom Kanton gewünschte räumliche Entwicklung. \*
 
-701.1
-2 Aufgaben des Kantons
-2.1 Allgemeine Vorschriften *
-Art. 4
+<sup>2</sup> Das kantonale Raumentwicklungskonzept wird vom Grossen Rat auf dem Beschlussweg festgelegt.
 
-Grundlagen
+<sup>3</sup> Der Grosse Rat kann Anpassungen des kantonalen Raumentwicklungskonzepts verlangen.
 
-Der Staatsrat ist verantwortlich für die Erarbeitung der Grundlagen und der
-Sachpläne. Diese geben in den Grundzügen Auskunft über den Stand und
-die vorgesehene räumliche Entwicklung (Art. 6 RPG). *
-1
+###### Art. 6 Kantonaler Richtplan a) Inhalt
 
-Er berücksichtigt namentlich die kommunale und interkommunale Planung. *
-2
+<sup>1</sup> Der kantonale Richtplan übernimmt und konkretisiert das vom Grossen Rat genehmigte kantonale Raumentwicklungskonzept. \*
 
-Diese Arbeiten können bei dem mit der Raumplanung beauftragten Departement eingesehen werden (Art. 4 RPG).
-3
+<sup>2</sup> Er zeigt in Karte und Text die für die Raumplanung wesentlichen Entscheide auf.
 
-Die Departemente, die raumwirksame Tätigkeiten ausüben, überprüfen die
-Auswirkungen der vorgesehenen Massnahmen, unterrichten sich gegenseitig und orientieren die betroffenen Körperschaften (Art. 4 RPG).
-4
+<sup>3</sup> Er übernimmt mindestens den in den Artikeln 8 und 8a RPG vorgesehenen Inhalt. \*
 
-Art. 5 *
+###### Art. 7 b) Erarbeitung
 
-Kantonales Raumentwicklungskonzept
+<sup>1</sup> Der Staatsrat erarbeitet einen Vorentwurf des kantonalen Richtplans und unterbreitet diesen den Gemeinden, den Gemeindeverbänden, anderen Trägern raumwirksamer Aufgaben sowie den in Artikel 10 Absatz 2 RPG genannten beschwerdeberechtigten Organisationen zur Vernehmlassung. \*
 
-Das kantonale Raumentwicklungskonzept definiert unter Berücksichtigung
-der Grundlagen, der Sachpläne und der bestehenden Tendenzen die
-Grundsätze der Raumentwicklung, die Raumplanungsziele und die vom
-Kanton gewünschte räumliche Entwicklung. *
-1
+<sup>2</sup> Nach Ablauf der Vernehmlassung erarbeitet der Staatsrat den Entwurf des kantonalen Richtplans und legt ihn während einer Frist von mindestens 30 Tagen in jeder Gemeinde öffentlich auf. Er gibt die öffentliche Auflage ab deren Beginn zweimal hintereinander im Amtsblatt bekannt. \*
 
-Das kantonale Raumentwicklungskonzept wird vom Grossen Rat auf dem
-Beschlussweg festgelegt.
-2
+<sup>3</sup> Während der öffentlichen Auflage kann jedermann seine Bemerkungen schriftlich an die betroffene Gemeinde richten. Nach dieser Frist stellt jede Gemeinde dem Staatsrat ihre Stellungnahme zu den eingegangenen Bemerkungen zu (Art. 4 RPG). \*
 
-Der Grosse Rat kann Anpassungen des kantonalen Raumentwicklungskonzepts verlangen.
-3
+<sup>4</sup> Die Gemeindeverbände, die anderen Träger raumwirksamer Aufgaben sowie die im RPG genannten beschwerdeberechtigten Organisationen können während der öffentlichen Auflage ihre Bemerkungen an den Staatsrat richten. Sie informieren die betroffenen Gemeinden. \*
 
-Art. 6
+###### Art. 8 c) Genehmigung
 
-Kantonaler Richtplan
-a) Inhalt
+<sup>1</sup> Nach der öffentlichen Auflage bewertet der Staatsrat die eingegangenen Bemerkungen. Er gibt seine begründete Stellungnahme den betroffenen Behörden bekannt. \*
 
-Der kantonale Richtplan übernimmt und konkretisiert das vom Grossen Rat
-genehmigte kantonale Raumentwicklungskonzept. *
-1
+<sup>2</sup> Der vom Staatsrat auf dem Beschlussweg festgelegte Richtplanentwurf wird vom Grossen Rat mittels Beschluss angenommen und dem Bundesrat zur Genehmigung unterbreitet. \*
 
-Er zeigt in Karte und Text die für die Raumplanung wesentlichen Entscheide auf.
-2
+<sup>2<sup>bis</sup></sup> Mittels Beschluss der zuständigen Kantonsbehörde erlangt der kantonale Richtplan für die Kantons- und Gemeindebehörden Verbindlichkeit. Mit der Genehmigung durch den Bundesrat wird der kantonale Richtplan auch für den Bund und die Nachbarkantone verbindlich. \*
 
-Er übernimmt mindestens den in den Artikeln 8 und 8a RPG vorgesehenen
-Inhalt. *
-3
+<sup>3</sup> Der in Kraft getretene Richtplan liegt bei jeder Gemeinde und beim Departement auf, wo jedermann ihn einsehen kann. Dies wird im Amtsblatt bekanntgemacht. \*
 
-3
+###### Art. 9 d) Änderungen
 
-701.1
-Art. 7
+<sup>1</sup> Das Verfahren für die Erarbeitung und Genehmigung des Richtplans ist ebenfalls für dessen Änderung, Revision und Aufhebung anwendbar.
 
-b) Erarbeitung
+<sup>2</sup> Die für die Raumplanung zuständige thematische Kommission des Grossen Rates kann beschliessen, die vom Staatsrat festgelegten Änderungen des Richtplans direkt dem Bundesrat zur Genehmigung zu unterbreiten. \*
 
-Der Staatsrat erarbeitet einen Vorentwurf des kantonalen Richtplans und
-unterbreitet diesen den Gemeinden, den Gemeindeverbänden, anderen Trägern raumwirksamer Aufgaben sowie den in Artikel 10 Absatz 2 RPG genannten beschwerdeberechtigten Organisationen zur Vernehmlassung. *
-1
+###### Art. 9a \* Kantonale Nutzungspläne a) Voraussetzungen und Zuständigkeit
 
-Nach Ablauf der Vernehmlassung erarbeitet der Staatsrat den Entwurf des
-kantonalen Richtplans und legt ihn während einer Frist von mindestens 30
-Tagen in jeder Gemeinde öffentlich auf. Er gibt die öffentliche Auflage ab deren Beginn zweimal hintereinander im Amtsblatt bekannt. *
-2
+<sup>1</sup> Das Departement kann in Fällen, die im kantonalen Richtplan oder im Gesetz vorgesehen sind, einen kantonalen Nutzungsplan erlassen. Das Reglement, das den kantonalen Nutzungsplan begleitet, ist integraler Bestandteil des Plans.
 
-Während der öffentlichen Auflage kann jedermann seine Bemerkungen
-schriftlich an die betroffene Gemeinde richten. Nach dieser Frist stellt jede
-Gemeinde dem Staatsrat ihre Stellungnahme zu den eingegangenen Bemerkungen zu (Art. 4 RPG). *
-3
+<sup>2</sup> Der kantonale Nutzungsplan kann eine neue Grundnutzung festlegen oder, wenn seine raumplanerischen Ziele und Zwecke dies zulassen, die Grundnutzung seines Perimeters überlagern.
 
-Die Gemeindeverbände, die anderen Träger raumwirksamer Aufgaben sowie die im RPG genannten beschwerdeberechtigten Organisationen können
-während der öffentlichen Auflage ihre Bemerkungen an den Staatsrat richten. Sie informieren die betroffenen Gemeinden. *
-4
+<sup>3</sup> Das Verfahren wird von der für die Raumentwicklung zuständigen Dienststelle geleitet.
 
-Art. 8
+###### Art. 9b \* b) Ausarbeitung des Plans und des Reglements
 
-c) Genehmigung
+<sup>1</sup> Die für die Raumentwicklung zuständige Dienststelle ist für die Erstellung des Plans und des Reglements zuständig. Sie trägt die Vormeinungen der verschiedenen kantonalen Dienststellen und betroffenen Gemeinden zusammen.
 
-Nach der öffentlichen Auflage bewertet der Staatsrat die eingegangenen
-Bemerkungen. Er gibt seine begründete Stellungnahme den betroffenen Behörden bekannt. *
-1
+<sup>2</sup> Die Gemeinden, deren Gebiet vom kantonalen Nutzungsplan tangiert wird, werden zum Plan- und Reglementsentwurf angehört und aufgefordert, ihre Bemerkungen und Vorschläge vorzubringen.
 
-Der vom Staatsrat auf dem Beschlussweg festgelegte Richtplanentwurf
-wird vom Grossen Rat mittels Beschluss angenommen und dem Bundesrat
-zur Genehmigung unterbreitet. *
-2
+<sup>3</sup> Die für die Raumentwicklung zuständige Dienststelle informiert die Bevölkerung der Gemeinden, deren Gebiet vom kantonalen Nutzungsplan tangiert wird, über den zu erstellenden Plan, die verfolgten Ziele und den Ablauf des Verfahrens. Sie sorgt dafür, dass die Bevölkerung in angemessener Weise an der Erstellung der Pläne mitwirken kann.
 
-Mittels Beschluss der zuständigen Kantonsbehörde erlangt der kantonale
-Richtplan für die Kantons- und Gemeindebehörden Verbindlichkeit. Mit der
-Genehmigung durch den Bundesrat wird der kantonale Richtplan auch für
-den Bund und die Nachbarkantone verbindlich. *
-2bis
+<sup>4</sup> Wird der Entwurf nach der Konsultation geändert, so werden die betroffenen Dienststellen und Gemeinden zu dem zur öffentlichen Auflage bestimmten Entwurf erneut angehört.
 
-Der in Kraft getretene Richtplan liegt bei jeder Gemeinde und beim Departement auf, wo jedermann ihn einsehen kann. Dies wird im Amtsblatt bekanntgemacht. *
-3
+###### Art. 9c \* c) Öffentliche Auflage und Einsprachen
 
-Art. 9
+<sup>1</sup> Sobald der Plan und das Reglement erstellt sind, legt die für die Raumentwicklung zuständige Dienststelle diese durch Publikation im Amtsblatt 30 Tage lang öffentlich auf.
 
-d) Änderungen
+<sup>2</sup> Einsprache erheben können Personen, deren Interessen durch die Planungsmassnahmen beeinträchtigt werden könnten und die ein schutzwürdiges Interesse an deren Aufhebung oder Änderung haben. Die Gemeinden, deren Gebiet vom Plan und Reglement tangiert ist, sind ebenfalls berechtigt, Einsprache zu erheben.
 
-Das Verfahren für die Erarbeitung und Genehmigung des Richtplans ist
-ebenfalls für dessen Änderung, Revision und Aufhebung anwendbar.
-1
+<sup>3</sup> Einsprachen müssen innerhalb der Frist für die öffentliche Auflage schriftlich an das vom Staatsrat bezeichnete Instruktionsorgan gerichtet werden. Sie müssen begründet sein und sich auf die Verletzung von Bestimmungen des öffentlichen Rechts stützen.
 
-4
+###### Art. 9d \* d) Einigung und Behandlung der Einsprachen
 
-701.1
-Die für die Raumplanung zuständige thematische Kommission des
-Grossen Rates kann beschliessen, die vom Staatsrat festgelegten Änderungen des Richtplans direkt dem Bundesrat zur Genehmigung zu unterbreiten. *
-2
+<sup>1</sup> Das Einspracheverfahren umfasst eine Einigungsverhandlung.
 
-Art. 9a *
+<sup>2</sup> Der Staatsrat entscheidet über die Einsprachen auf Vorschlag des Instruktionsorgans, sofern sie nicht unter das Privatrecht fallen oder auf die Gewährung einer Entschädigung hinauslaufen.
 
-Kantonale Nutzungspläne
-a) Voraussetzungen und Zuständigkeit
+###### Art. 9e \* e) Genehmigung und Rechtsmittel
 
-Das Departement kann in Fällen, die im kantonalen Richtplan oder im Gesetz vorgesehen sind, einen kantonalen Nutzungsplan erlassen. Das Reglement, das den kantonalen Nutzungsplan begleitet, ist integraler Bestandteil
-des Plans.
-1
+<sup>1</sup> Der Plan und das Reglement werden durch den Staatsrat genehmigt.
 
-Der kantonale Nutzungsplan kann eine neue Grundnutzung festlegen oder,
-wenn seine raumplanerischen Ziele und Zwecke dies zulassen, die Grundnutzung seines Perimeters überlagern.
-2
+<sup>2</sup> Gegen den Entscheid des Staatsrats kann Beschwerde beim Kantonsgericht eingelegt werden, das über uneingeschränkte Kognition verfügt. Personen, die keine Einsprache erhoben haben, sind nicht beschwerdeberechtigt.
 
-Das Verfahren wird von der für die Raumentwicklung zuständigen Dienststelle geleitet.
-3
+<sup>3</sup> Die Gemeinde, deren Gebiet vom Plan betroffen ist, kann Beschwerde beim Kantonsgericht einreichen.
 
-Art. 9b *
+###### Art. 10 Förderungsmassnahmen
 
-b) Ausarbeitung des Plans und des Reglements
+<sup>1</sup> Der Staatsrat berät und fördert die Gemeinden bei der Erfüllung ihrer Raumplanungsaufgaben. \*
 
-Die für die Raumentwicklung zuständige Dienststelle ist für die Erstellung
-des Plans und des Reglements zuständig. Sie trägt die Vormeinungen der
-verschiedenen kantonalen Dienststellen und betroffenen Gemeinden zusammen.
-1
+<sup>2</sup> Er entscheidet über die Beteiligung in Form von Subventionen für die Erarbeitung und Anpassung der Zonennutzungspläne mit den dazugehörigen Reglementen sowie der interkommunalen Richtpläne im Sinne des vorliegenden Gesetzes. \*
 
-Die Gemeinden, deren Gebiet vom kantonalen Nutzungsplan tangiert wird,
-werden zum Plan- und Reglementsentwurf angehört und aufgefordert, ihre
-Bemerkungen und Vorschläge vorzubringen.
-2
+<sup>3</sup> Der Anteil des Kantons übersteigt 50 Prozent nicht. Er wird unter Berücksichtigung des übergeordneten Interesses an den Studien und Planungsmassnahmen und der Höhe der Kosten festgelegt. \*
 
-Die für die Raumentwicklung zuständige Dienststelle informiert die Bevölkerung der Gemeinden, deren Gebiet vom kantonalen Nutzungsplan tangiert
-wird, über den zu erstellenden Plan, die verfolgten Ziele und den Ablauf des
-Verfahrens. Sie sorgt dafür, dass die Bevölkerung in angemessener Weise
-an der Erstellung der Pläne mitwirken kann.
-3
+<sup>4</sup> Der Staatsrat legt auf dem Reglementsweg die Modalitäten für die Förderungsmassnahmen fest. \*
 
-Wird der Entwurf nach der Konsultation geändert, so werden die betroffenen Dienststellen und Gemeinden zu dem zur öffentlichen Auflage bestimmten Entwurf erneut angehört.
-4
+###### Art. 10a \* Subsidiäre generelle Zuständigkeit
 
-5
+<sup>1</sup> Ohne gegenteilige Bestimmungen des Gesetzes trifft der Staatsrat die anderen der kantonalen Behörde obliegenden Massnahmen.
 
-701.1
-Art. 9c *
+###### Art. 10a<sup>bis</sup> \* Vorbehalt des Subventionsgesetzes
 
-c) Öffentliche Auflage und Einsprachen
+<sup>1</sup> Die Bestimmungen des Subventionsgesetzes vom 13. November 1995 sind auf alle in diesem Erlass vorgesehenen Subventionen unmittelbar und vollumfänglich anwendbar. Die Bestimmungen des vorliegenden Erlasses bleiben nur insoweit anwendbar, als sie den Bestimmungen des Subventionsgesetzes nicht entgegenstehen.
 
-Sobald der Plan und das Reglement erstellt sind, legt die für die Raumentwicklung zuständige Dienststelle diese durch Publikation im Amtsblatt 30 Tage lang öffentlich auf.
-1
+## 2.2 Ausgleich des Mehr- und Minderwerts \*
 
-Einsprache erheben können Personen, deren Interessen durch die Planungsmassnahmen beeinträchtigt werden könnten und die ein schutzwürdiges Interesse an deren Aufhebung oder Änderung haben. Die Gemeinden,
-deren Gebiet vom Plan und Reglement tangiert ist, sind ebenfalls berechtigt,
-Einsprache zu erheben.
-2
+###### Art. 10b \* Grundsatz \*
 
-Einsprachen müssen innerhalb der Frist für die öffentliche Auflage schriftlich an das vom Staatsrat bezeichnete Instruktionsorgan gerichtet werden.
-Sie müssen begründet sein und sich auf die Verletzung von Bestimmungen
-des öffentlichen Rechts stützen.
-3
+<sup>1</sup> Erhebliche Vor- und Nachteile, die durch Raumplanungsmassnahmen entstehen, sind angemessen auszugleichen. \*
 
-Art. 9d *
-1
+###### Art. 10c \* Erheblicher Vorteil und Erhebung der Mehrwertabgabe
 
-d) Einigung und Behandlung der Einsprachen
+<sup>1</sup> Als erheblicher Vorteil gilt die Erhöhung des Bodenwerts, die sich ergibt aus:
 
-Das Einspracheverfahren umfasst eine Einigungsverhandlung.
+- a) einer dauerhaften Zuweisung eines Bodens in die Bauzone;
+- b) einer Umnutzung innerhalb der Bauzone;
+- c) einer Erhöhung der Nutzungsmöglichkeiten innerhalb der Bauzone.
 
-Der Staatsrat entscheidet über die Einsprachen auf Vorschlag des Instruktionsorgans, sofern sie nicht unter das Privatrecht fallen oder auf die Gewährung einer Entschädigung hinauslaufen.
-2
+<sup>2</sup> Für Grundstücke, die der Zone mit späterer Nutzungszulassung zugewiesen oder ausgezont wurden und innerhalb von 30 Jahren nach Genehmigung des Zonennutzungsplans nach Inkrafttreten des vorliegenden Gesetzes wieder in die Bauzone eingezont werden, wird kein Mehrwert erhoben, es sei denn, sie waren Gegenstand einer Entschädigung aufgrund materieller Enteignung.
 
-Art. 9e *
-1
+<sup>3</sup> Der Staatsrat legt den Betrag des Mehrwerts fest, unterhalb dessen keine Mehrwertabgabe erhoben wird.
 
-e) Genehmigung und Rechtsmittel
+<sup>4</sup> Das Verwaltungsvermögen öffentlich-rechtlicher Körperschaften unterliegt nicht der Mehrwertabgabe.
 
-Der Plan und das Reglement werden durch den Staatsrat genehmigt.
+###### Art. 10d \* Berechnung des Mehrwerts
 
-Gegen den Entscheid des Staatsrats kann Beschwerde beim Kantonsgericht eingelegt werden, das über uneingeschränkte Kognition verfügt. Personen, die keine Einsprache erhoben haben, sind nicht beschwerdeberechtigt.
-2
+<sup>1</sup> Der Mehrwert ist die Differenz zwischen dem Verkehrswert des Bodens mit und ohne Raumplanungsmassnahme.
 
-Die Gemeinde, deren Gebiet vom Plan betroffen ist, kann Beschwerde
-beim Kantonsgericht einreichen.
-3
+<sup>2</sup> Der Betrag, der zur Beschaffung oder zum Bau einer landwirtschaftlichen Ersatzbaute im Sinne von Artikel 5 Absatz 1<sup>quater</sup> RPG verwendet wird, ist vom Mehrwert in Abzug zu bringen, wenn die Investition innerhalb von drei Jahren seit Inkrafttreten der Raumplanungsmassnahme erfolgt. Der Staatsrat kann diese Frist aus wichtigen Gründen um zwei Jahre verlängern.
 
-Art. 10
+###### Art. 10e \* Abgabesatz
 
-Förderungsmassnahmen
+<sup>1</sup> Der Abgabesatz beträgt 20 Prozent des Mehrwerts in den Fällen von Artikel 10c Absatz 1 Buchstaben a und b.
 
-Der Staatsrat berät und fördert die Gemeinden bei der Erfüllung ihrer
-Raumplanungsaufgaben. *
-1
+<sup>2</sup> Im Fall von Artikel 10c Absatz 1 Buchstabe c kann die Gemeinde eine Mehrwertabgabe von maximal 20 Prozent erheben.
 
-Er entscheidet über die Beteiligung in Form von Subventionen für die Erarbeitung und Anpassung der Zonennutzungspläne mit den dazugehörigen
-Reglementen sowie der interkommunalen Richtpläne im Sinne des vorliegenden Gesetzes. *
-2
+<sup>3</sup> Der Betrag der Mehrwertabgabe gilt als Aufwendung im Sinne von Artikel 51 des Steuergesetzes.
 
-6
+###### Art. 10f \* Fälligkeit
 
-701.1
-Der Anteil des Kantons übersteigt 50 Prozent nicht. Er wird unter Berücksichtigung des übergeordneten Interesses an den Studien und Planungsmassnahmen und der Höhe der Kosten festgelegt. *
-3
+<sup>1</sup> Die Mehrwertabgabe wird fällig ab Bekanntgabe des Arbeitsbeginns im Fall einer Überbauung, ab Grundbucheintrag im Fall einer Veräusserung und ab der effektiven Nutzung im Fall einer Erhöhung der Nutzungsmöglichkeiten innerhalb der Bauzone. Die Gemeinde teilt dies der Dienststelle für Raumentwicklung mit.
 
-Der Staatsrat legt auf dem Reglementsweg die Modalitäten für die Förderungsmassnahmen fest. *
-4
+<sup>2</sup> Als Veräusserung gilt jeder Rechtsakt, der eine Handänderung im Grundbuch zur Folge hat, sowie die Einräumung eines Baurechts.
 
-Art. 10a * Subsidiäre generelle Zuständigkeit
-Ohne gegenteilige Bestimmungen des Gesetzes trifft der Staatsrat die
-anderen der kantonalen Behörde obliegenden Massnahmen.
-1
+<sup>3</sup> Schuldner der Mehrwertabgabe ist, wer zum Zeitpunkt des Eintritts der Rechtskraft der Planungsmassnahme Eigentümer des Grundstücks ist.
 
-Art. 10abis *Vorbehalt des Subventionsgesetzes
-Die Bestimmungen des Subventionsgesetzes vom 13. November 1995
-sind auf alle in diesem Erlass vorgesehenen Subventionen unmittelbar und
-vollumfänglich anwendbar. Die Bestimmungen des vorliegenden Erlasses
-bleiben nur insoweit anwendbar, als sie den Bestimmungen des Subventionsgesetzes nicht entgegenstehen.
-1
+<sup>4</sup> Sind mehrere Personen Eigentümer eines Grundstücks, haften sie solidarisch für die Mehrwertabgabe.
 
-2.2 Ausgleich des Mehr- und Minderwerts *
-Art. 10b * Grundsatz *
-Erhebliche Vor- und Nachteile, die durch Raumplanungsmassnahmen entstehen, sind angemessen auszugleichen. *
-1
+###### Art. 10g \* Besteuerung und Erhebung
 
-Art. 10c * Erheblicher Vorteil und Erhebung der Mehrwertabgabe
-Als erheblicher Vorteil gilt die Erhöhung des Bodenwerts, die sich ergibt
-aus:
-1
+<sup>1</sup> Sobald die Raumplanungsmassnahme rechtskräftig ist, setzt der Staatsrat auf Vorschlag der durch das Büro des Expertenkollegiums in Sachen Enteignung ernannten Schatzungskommission den Mehrwert und den Betrag der Mehrwertabgabe in Form einer Verfügung fest. Gegen diese Verfügung kann Einsprache erhoben werden und der Einspracheentscheid unterliegt der Beschwerde an das Kantonsgericht.
 
-a)
-b)
-c)
+<sup>2</sup> Nach Eintritt der Fälligkeit wird der Betrag der Mehrwertabgabe in den Fällen von Artikel 10c Absatz 1 Buchstaben a und b von der Dienststelle für Raumentwicklung erhoben. Die Gemeinde ist die Behörde, welche im Fall von Artikel 10c Absatz 1 Buchstabe c den Betrag der Mehrwertabgabe erhebt.
 
-einer dauerhaften Zuweisung eines Bodens in die Bauzone;
-einer Umnutzung innerhalb der Bauzone;
-einer Erhöhung der Nutzungsmöglichkeiten innerhalb der Bauzone.
+<sup>3</sup> Die Fälligkeit der Mehrwertabgabe kann beim Staatsrat bestritten werden, der eine Feststellungsverfügung erlässt, gegen welche Einsprache erhoben werden kann. Der Einspracheentscheid unterliegt der Beschwerde an das Kantonsgericht.
 
-Für Grundstücke, die der Zone mit späterer Nutzungszulassung zugewiesen oder ausgezont wurden und innerhalb von 30 Jahren nach Genehmigung des Zonennutzungsplans nach Inkrafttreten des vorliegenden Gesetzes wieder in die Bauzone eingezont werden, wird kein Mehrwert erhoben,
-es sei denn, sie waren Gegenstand einer Entschädigung aufgrund materieller Enteignung.
-2
+###### Art. 10h \* Anmerkung im Grundbuch
 
-7
+<sup>1</sup> Die Dienststelle für Raumentwicklung lässt auf allen Parzellen, die von einem Mehrwertabgabeverfahren betroffen sind, eine Anmerkung im Grundbuch eintragen.
 
-701.1
-Der Staatsrat legt den Betrag des Mehrwerts fest, unterhalb dessen keine
-Mehrwertabgabe erhoben wird.
-3
+<sup>2</sup> Diese Anmerkung hat spätestens zum Zeitpunkt des Eintritts der Rechtskraft der Raumplanungsmassnahme zu erfolgen und bleibt bis zur vollständigen Zahlung der Mehrwertabgabe eingetragen.
 
-Das Verwaltungsvermögen öffentlich-rechtlicher Körperschaften unterliegt
-nicht der Mehrwertabgabe.
-4
+<sup>3</sup> Die Anmerkung wird gelöscht, sobald die Dienststelle für Raumentwicklung feststellt, dass die Voraussetzungen für die Eintragung nicht mehr erfüllt sind.
 
-Art. 10d * Berechnung des Mehrwerts
-Der Mehrwert ist die Differenz zwischen dem Verkehrswert des Bodens mit
-und ohne Raumplanungsmassnahme.
-1
+###### Art. 10i \* Zahlungsgarantie
 
-Der Betrag, der zur Beschaffung oder zum Bau einer landwirtschaftlichen
-Ersatzbaute im Sinne von Artikel 5 Absatz 1 quater RPG verwendet wird, ist
-vom Mehrwert in Abzug zu bringen, wenn die Investition innerhalb von drei
-Jahren seit Inkrafttreten der Raumplanungsmassnahme erfolgt. Der Staatsrat kann diese Frist aus wichtigen Gründen um zwei Jahre verlängern.
-2
+<sup>1</sup> Die Mehrwertabgabe samt Verzugszins ist durch ein gesetzliches Grundpfandrecht entsprechend Artikel 177 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch sichergestellt.
 
-Art. 10e * Abgabesatz
-Der Abgabesatz beträgt 20 Prozent des Mehrwerts in den Fällen von Artikel 10c Absatz 1 Buchstaben a und b.
-1
+###### Art. 10j \* Verwendung des Ertrags
 
-Im Fall von Artikel 10c Absatz 1 Buchstabe c kann die Gemeinde eine
-Mehrwertabgabe von maximal 20 Prozent erheben.
-2
+<sup>1</sup> Der Ertrag der Mehrwertabgabe in den Fällen von Artikel 10c Absatz 1 Buchstaben a und b geht zu 50 Prozent an den Kanton und zu 50 Prozent an die betreffende Gemeinde.
 
-Der Betrag der Mehrwertabgabe gilt als Aufwendung im Sinne von Artikel
-51 des Steuergesetzes.
-3
+<sup>2</sup> Der Ertrag der Mehrwertabgabe im Fall von Artikel 10c Absatz 1 Buchstabe c geht an die betreffende Gemeinde.
 
-Art. 10f *
+<sup>3</sup> Er wird für die Finanzierung der Entschädigungen aufgrund materieller Enteignung sowie die Finanzierung der Abbruchprämie und anderer Massnahmen im Sinne von Artikel 3 RPG verwendet. \*
 
-Fälligkeit
+<sup>3<sup>bis</sup></sup> Reichen die Mittel des Fonds nicht aus, können die für die Finanzierung der Abbruchprämie erforderlichen Mittel dem ordentlichen Budget entnommen werden. Die Mittel des kantonalen Fonds, die den Bedarf für Entschädigungen bei materieller Enteignung und für andere Massnahmen im Sinne von Artikel 3 RPG übersteigen, werden zum Ausgleich der vom Kanton für die Abbruchprämien bereitgestellten Mittel verwendet. \*
 
-Die Mehrwertabgabe wird fällig ab Bekanntgabe des Arbeitsbeginns im Fall
-einer Überbauung, ab Grundbucheintrag im Fall einer Veräusserung und ab
-der effektiven Nutzung im Fall einer Erhöhung der Nutzungsmöglichkeiten
-innerhalb der Bauzone. Die Gemeinde teilt dies der Dienststelle für Raumentwicklung mit.
-1
+<sup>4</sup> Die Einnahmen aus der Erhebung fliessen in einen spezifischen kantonalen beziehungsweise kommunalen Ausgleichsfonds.
 
-Als Veräusserung gilt jeder Rechtsakt, der eine Handänderung im Grundbuch zur Folge hat, sowie die Einräumung eines Baurechts.
-2
+<sup>5</sup> Ein Reglement des Staatsrates bestimmt die Modalitäten der Äufnung und Führung des kantonalen Fonds.
 
-Schuldner der Mehrwertabgabe ist, wer zum Zeitpunkt des Eintritts der
-Rechtskraft der Planungsmassnahme Eigentümer des Grundstücks ist.
-3
+###### Art. 10k \* Erheblicher Nachteil
 
-Sind mehrere Personen Eigentümer eines Grundstücks, haften sie solidarisch für die Mehrwertabgabe.
-4
+<sup>1</sup> Eine volle Entschädigung ist für Raumplanungsmassnahmen, die Eigentumsbeschränkungen mit sich bringen, welche einer Enteignung gleichkommen, geschuldet.
 
-8
+<sup>2</sup> Wenn keine Entschädigung gemäss Absatz 1 geschuldet ist, wird in jedem Fall eine Entschädigung im Falle der Rückzonung von erschlossenen Bauzonen vorgesehen. Sie entspricht dem von der Gemeinde effektiv einkassierten Erschliessungsmehrwert.
 
-701.1
-Art. 10g * Besteuerung und Erhebung
-Sobald die Raumplanungsmassnahme rechtskräftig ist, setzt der Staatsrat
-auf Vorschlag der durch das Büro des Expertenkollegiums in Sachen Enteignung ernannten Schatzungskommission den Mehrwert und den Betrag der
-Mehrwertabgabe in Form einer Verfügung fest. Gegen diese Verfügung
-kann Einsprache erhoben werden und der Einspracheentscheid unterliegt
-der Beschwerde an das Kantonsgericht.
-1
+<sup>3</sup> Die Entschädigung wird zu 50 Prozent durch den Kanton über den kantonalen Fonds und zu 50 Prozent durch die betreffende Gemeinde geleistet.
 
-Nach Eintritt der Fälligkeit wird der Betrag der Mehrwertabgabe in den Fällen von Artikel 10c Absatz 1 Buchstaben a und b von der Dienststelle für
-Raumentwicklung erhoben. Die Gemeinde ist die Behörde, welche im Fall
-von Artikel 10c Absatz 1 Buchstabe c den Betrag der Mehrwertabgabe erhebt.
-2
+<sup>4</sup> Im Übrigen ist das Enteignungsgesetz anwendbar.
 
-Die Fälligkeit der Mehrwertabgabe kann beim Staatsrat bestritten werden,
-der eine Feststellungsverfügung erlässt, gegen welche Einsprache erhoben
-werden kann. Der Einspracheentscheid unterliegt der Beschwerde an das
-Kantonsgericht.
-3
+## 2.3 Abbruchprämie \*
 
-Art. 10h * Anmerkung im Grundbuch
-Die Dienststelle für Raumentwicklung lässt auf allen Parzellen, die von einem Mehrwertabgabeverfahren betroffen sind, eine Anmerkung im Grundbuch eintragen.
-1
+###### Art. 10l \* Grundsatz
 
-Diese Anmerkung hat spätestens zum Zeitpunkt des Eintritts der
-Rechtskraft der Raumplanungsmassnahme zu erfolgen und bleibt bis zur
-vollständigen Zahlung der Mehrwertabgabe eingetragen.
-2
+<sup>1</sup> Der Kanton zahlt eine Prämie, wenn rechtmässig erstellte Bauten und Anlagen ausserhalb der Bauzone abgerissen werden, sofern der geplante Abbruch dem Zweck dient, die Zahl der Gebäude und die Bodenversiegelung ausserhalb der Bauzone zu stabilisieren.
 
-Die Anmerkung wird gelöscht, sobald die Dienststelle für Raumentwicklung
-feststellt, dass die Voraussetzungen für die Eintragung nicht mehr erfüllt
-sind.
-3
+<sup>2</sup> Die Prämie wird nur für Abbrucharbeiten vergeben, für die bei der zuständigen Baubehörde ein Baugesuch nach dem 1. Juli 2026 eingereicht wurde.
 
-Art. 10i *
+<sup>3</sup> Für Bauten und Versiegelungen mit einer Fläche von weniger als 6 m² besteht kein Anspruch auf eine Prämie.
 
-Zahlungsgarantie
+###### Art. 10m \* Art und Höhe der Prämie
 
-Die Mehrwertabgabe samt Verzugszins ist durch ein gesetzliches Grundpfandrecht entsprechend Artikel 177 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch sichergestellt.
-1
+<sup>1</sup> Die Prämie wird auf der Grundlage von Pauschalbeträgen berechnet, die je nach Art der abgerissenen Baute und Anlage auf einem Betrag pro m² oder m³ basieren.
 
-Art. 10j *
+<sup>2</sup> Die Beträge werden in einer Verordnung des Staatsrates festgelegt. Sie werden entsprechend dem Baupreisindex (Genferseeregion) angepasst.
 
-Verwendung des Ertrags
+###### Art. 10n \* Grundsatzentscheid über die Prämie
 
-Der Ertrag der Mehrwertabgabe in den Fällen von Artikel 10c Absatz 1
-Buchstaben a und b geht zu 50 Prozent an den Kanton und zu 50 Prozent
-an die betreffende Gemeinde.
-1
+<sup>1</sup> Das Prämiengesuch ist zusammen mit dem Gesuch für die Abbruchbewilligung bei der zuständigen Baubehörde einzureichen, die über die Vergabe oder Verweigerung der Prämie sowie deren Höhe entscheidet.
 
-9
+<sup>2</sup> Dem Gesuch sind folgende Dokumente beizulegen:
 
-701.1
-Der Ertrag der Mehrwertabgabe im Fall von Artikel 10c Absatz 1 Buchstabe
-c geht an die betreffende Gemeinde.
-2
+- a) die nach dem Baurecht erforderlichen Unterlagen;
+- b) der Situationsplan des Geometers mit den verschiedenen Nutzungen und Flächen oder Volumen. Unter Nutzung versteht man die Aussenanlagen, Nebengebäude, die Baute oder Anlage sowie die Zufahrten;
+- c) alle weiteren von der zuständigen Behörde geforderten Dokumente.
 
-Er wird primär für die Finanzierung der Entschädigungen aufgrund materieller Enteignung und anderer Massnahmen im Sinne von Artikel 3 RPG verwendet.
-3
+###### Art. 10o \* Konformitätsbescheinigung und Auszahlung der Prämie
 
-Die Einnahmen aus der Erhebung fliessen in einen spezifischen kantonalen beziehungsweise kommunalen Ausgleichsfonds.
-4
+<sup>1</sup> Mit der Meldung der Beendigung der Bauarbeiten reicht der Gesuchsteller einen Fotobericht sowie eine vom Eigentümer ausgestellte Konformitätsbescheinigung für den Abbruch ein.
 
-Ein Reglement des Staatsrates bestimmt die Modalitäten der Äufnung und
-Führung des kantonalen Fonds.
-5
+<sup>2</sup> Nach Erhalt der Konformitätsbescheinigung überweist die für die Raumplanung zuständige Dienststelle, die auch für die Verwaltung des kantonalen Ausgleichsfonds verantwortlich ist, den festgelegten Betrag an den Gesuchsteller.
 
-Art. 10k * Erheblicher Nachteil
-Eine volle Entschädigung ist für Raumplanungsmassnahmen, die
-Eigentumsbeschränkungen mit sich bringen, welche einer Enteignung
-gleichkommen, geschuldet.
-1
+###### Art. 10p \* Veränderungsbilanz
 
-Wenn keine Entschädigung gemäss Absatz 1 geschuldet ist, wird in jedem
-Fall eine Entschädigung im Falle der Rückzonung von erschlossenen Bauzonen vorgesehen. Sie entspricht dem von der Gemeinde effektiv einkassierten Erschliessungsmehrwert.
-2
+<sup>1</sup> Jede abgebrochene Baute oder Anlage wird von der für die Raumplanung zuständigen Dienststelle in der Veränderungsbilanz erfasst.
 
-Die Entschädigung wird zu 50 Prozent durch den Kanton über den kantonalen Fonds und zu 50 Prozent durch die betreffende Gemeinde geleistet.
-3
+# 3 Aufgaben der Gemeinden
 
-4
+## 3.1 Allgemeine Vorschriften
 
-Im Übrigen ist das Enteignungsgesetz anwendbar.
+###### Art. 11 Zonennutzungsplan
 
-3 Aufgaben der Gemeinden
-3.1 Allgemeine Vorschriften
-Art. 11
+<sup>1</sup> Die Gemeinden erstellen für das gesamte Gemeindegebiet einen Zonennutzungsplan, der mindestens die Bauzonen (Art. 15 RPG), die Landwirtschaftszonen (Art. 16 RPG) und die Schutzzonen (Art. 17 RPG) festlegt. \*
 
-Zonennutzungsplan
+<sup>2</sup> Bei Bedarf und soweit es das Bundesgesetz (Art. 18 RPG) zulässt, bestimmen sie weitere Zonen, namentlich für öffentliche Bauten und Anlagen, für touristische Aktivitäten, für Sport und Erholung sowie für Abbau und Deponien. Sie können die Fälle von Gebieten regeln, deren Nutzung noch nicht bestimmt ist oder in denen eine bestimmte Nutzung erst später zugelassen wird (Art. 18 Abs. 2 RPG). Ebenso können sie Weiler- und Erhaltungszonen bezeichnen. \*
 
-Die Gemeinden erstellen für das gesamte Gemeindegebiet einen Zonennutzungsplan, der mindestens die Bauzonen (Art. 15 RPG), die Landwirtschaftszonen (Art. 16 RPG) und die Schutzzonen (Art. 17 RPG) festlegt. *
-1
+<sup>3</sup> Sie bezeichnen als Hinweis die Gebiete, deren Nutzung von der Spezialgesetzgebung bestimmt wird, namentlich das Waldareal, die Gefahrenzonen, die Gebiete mit schädlichen Auswirkungen und die Gewässerschutzzonen. \*
 
-10
+<sup>4</sup> Soweit dies mit den Zielen der Raumplanung (Art. 1, 3 und 14 ff. RPG) vereinbar ist, können sich Zonen überlagern, wie geschützte Landwirtschaftszonen und Zonen für Maiensässe und landschaftsprägende Bauten. \*
 
-701.1
-Bei Bedarf und soweit es das Bundesgesetz (Art. 18 RPG) zulässt, bestimmen sie weitere Zonen, namentlich für öffentliche Bauten und Anlagen, für
-touristische Aktivitäten, für Sport und Erholung sowie für Abbau und Deponien. Sie können die Fälle von Gebieten regeln, deren Nutzung noch nicht bestimmt ist oder in denen eine bestimmte Nutzung erst später zugelassen
-wird (Art. 18 Abs. 2 RPG). Ebenso können sie Weiler- und Erhaltungszonen
-bezeichnen. *
-2
+<sup>5</sup> Die Gemeinden rechtfertigen die in ihrem Zonennutzungsplan vorgesehenen Entwicklungsoptionen im Bericht gemäss Artikel 47 RPV. \*
 
-Sie bezeichnen als Hinweis die Gebiete, deren Nutzung von der Spezialgesetzgebung bestimmt wird, namentlich das Waldareal, die Gefahrenzonen, die Gebiete mit schädlichen Auswirkungen und die Gewässerschutzzonen. *
-3
+###### Art. 12 Sondernutzungspläne
 
-Soweit dies mit den Zielen der Raumplanung (Art. 1, 3 und 14 ff. RPG) ver einbar ist, können sich Zonen überlagern, wie geschützte Landwirtschaftszonen und Zonen für Maiensässe und landschaftsprägende Bauten. *
-4
+<sup>1</sup> Bei Bedarf können die Gemeinden Sondernutzungspläne, namentlich Detailnutzungspläne und Quartierpläne, erstellen oder verlangen. \*
 
-Die Gemeinden rechtfertigen die in ihrem Zonennutzungsplan vorgesehenen Entwicklungsoptionen im Bericht gemäss Artikel 47 RPV. *
-5
+<sup>2</sup> Der Detailnutzungsplan bezeichnet für bestimmte Teile des Gemeindegebietes besondere Raumplanungsmassnahmen und regelt die Nutzungsart des Bodens im einzelnen.
 
-Art. 12
+<sup>3</sup> Der Quartierplan regelt die Überbauung und Erschliessung, allenfalls auch die Ausstattung bestimmter Teile der Bauzone und der Sonderbauzonen. Er stellt namentlich den Perimeter dar und umschreibt die besonderen Massnahmen betreffend die Organisation, den Schutz sowie die Art, Zahl, Lage und Gestaltung von Bauten und Baugruppen. \*
 
-Sondernutzungspläne
+<sup>4</sup> Sofern die Sondernutzungspläne die Vorschriften des Zonennutzungsplanes und die im Reglement festgelegten Bedingungen einhalten, ist das ordentliche Baubewilligungsverfahren anwendbar. In den übrigen Fällen sind die Artikel 34 und folgende anwendbar. \*
 
-Bei Bedarf können die Gemeinden Sondernutzungspläne, namentlich Detailnutzungspläne und Quartierpläne, erstellen oder verlangen. *
-1
+###### Art. 12a \* Entwicklungsperimeter
 
-Der Detailnutzungsplan bezeichnet für bestimmte Teile des Gemeindegebietes besondere Raumplanungsmassnahmen und regelt die Nutzungsart
-des Bodens im einzelnen.
-2
+<sup>1</sup> Falls es das öffentliche Interesse rechtfertigt, kann die Gemeinde einen Sondernutzungsplan annehmen, der einen Entwicklungsperimeter zwecks Erneuerung bestehender Bauten oder Restrukturierung einer Gebäudegruppe definiert.
 
-Der Quartierplan regelt die Überbauung und Erschliessung, allenfalls auch
-die Ausstattung bestimmter Teile der Bauzone und der Sonderbauzonen. Er
-stellt namentlich den Perimeter dar und umschreibt die besonderen Massnahmen betreffend die Organisation, den Schutz sowie die Art, Zahl, Lage
-und Gestaltung von Bauten und Baugruppen. *
-3
+<sup>2</sup> Innerhalb dieses Entwicklungsperimeters kann sie Flächen bezeichnen, die zur Erreichung der festgelegten Ziele unentbehrlich sind.
 
-Sofern die Sondernutzungspläne die Vorschriften des Zonennutzungsplanes und die im Reglement festgelegten Bedingungen einhalten, ist das ordentliche Baubewilligungsverfahren anwendbar. In den übrigen Fällen sind
-die Artikel 34 und folgende anwendbar. *
-4
+<sup>3</sup> Die Gemeinde hat ein Enteignungsrecht für die in Absatz 2 bezeichneten Flächen. Das Enteignungsrecht kann durch verwaltungsrechtlichen Vertrag auf Personen übertragen werden, die die Ziele konkretisieren.
 
-Art. 12a * Entwicklungsperimeter
-Falls es das öffentliche Interesse rechtfertigt, kann die Gemeinde einen
-Sondernutzungsplan annehmen, der einen Entwicklungsperimeter zwecks
-Erneuerung bestehender Bauten oder Restrukturierung einer Gebäudegruppe definiert.
-1
+<sup>4</sup> Die Gemeinde kann mit den betroffenen Eigentümern Verträge abschliessen, um die Enteignung zu vermeiden und die Ziele des Entwicklungsperimeters zu erreichen.
 
-11
+###### Art. 13 Reglement
 
-701.1
-Innerhalb dieses Entwicklungsperimeters kann sie Flächen bezeichnen, die
-zur Erreichung der festgelegten Ziele unentbehrlich sind.
-2
+<sup>1</sup> Die Gemeinden bestimmen in einem Zonen- und Baureglement die innerhalb der verschiedenen Zonen zulässigen Nutzungen. \*
 
-Die Gemeinde hat ein Enteignungsrecht für die in Absatz 2 bezeichneten
-Flächen. Das Enteignungsrecht kann durch verwaltungsrechtlichen Vertrag
-auf Personen übertragen werden, die die Ziele konkretisieren.
-3
+<sup>2</sup> Das Reglement bestimmt namentlich:
 
-Die Gemeinde kann mit den betroffenen Eigentümern Verträge abschliessen, um die Enteignung zu vermeiden und die Ziele des Entwicklungsperimeters zu erreichen.
-4
+- a) Art und Ausmass der baulichen Nutzung;
+- b) Bauabstände und Möglichkeit der geschlossenen Bauweise;
+- c) Erschliessung (Art. 19 RPG);
+- d) Gestalt und Form der Bauten;
+- e) Anordnung und Gestaltung der Aussenräume (Bepflanzung, Spielplätze, Radfahrwege, Fusswege, Bodenbelag, Verkehrs- und Parkierungsflächen);
+- f) Landschaft-, Ortsbild- und Objektschutz;
+- g) Ersatzleistungen;
+- h) Gebühren.
 
-Art. 13
+<sup>3</sup> Um die Einhaltung dieser Vorschriften sicherzustellen, können die Gemeinden die Errichtung von öffentlich-rechtlichen Eigentumsbeschränkungen verlangen, die zugunsten der Gemeinde im Grundbuch angemerkt werden. \*
 
-Reglement
+###### Art. 14 Erschliessung
 
-Die Gemeinden bestimmen in einem Zonen- und Baureglement die innerhalb der verschiedenen Zonen zulässigen Nutzungen. *
-1
+<sup>1</sup> Die Gemeinden bestimmen den Grad der Erschliessung jeder Zone und erstellen eine Übersicht über den Stand der Erschliessung bei der Anpassung der Zonennutzungspläne. \*
 
-2
+<sup>1<sup>bis</sup></sup> Um den Vorgaben von Artikel 15 RPG nachzukommen, kann die Gemeinde Gebiete der Bauzone, welche sich innerhalb des Siedlungsgebietes im Sinne von Artikel 21 Absatz 2 kRPG befinden, einer zweiten Erschliessungsetappe zuweisen. Diese Gebiete dürfen erst zu einem späteren Zeitpunkt erschlossen werden und unterliegen einem Bauverbot. \*
 
-Das Reglement bestimmt namentlich:
+<sup>1<sup>ter</sup></sup> Bei nachgewiesenem Bedarf können die Gebiete der zweiten Erschliessungsetappe in die erste Erschliessungsetappe überführt werden. \*
 
-a)
-b)
-c)
-d)
-e)
+<sup>1<sup>quater</sup></sup> Die Zuteilung von Gebieten der Bauzone zu einer zweiten Erschliessungsetappe sowie die Rückführung in die erste Erschliessungsetappe folgen dem Verfahren gemäss den Artikeln 34 ff. des vorliegenden Gesetzes. \*
 
-f)
-g)
-h)
+<sup>1<sup>quinquies</sup></sup> Der Steuerwert der Grundstücke innerhalb der zweiten Erschliessungsetappe oder innerhalb der Zone mit späterer Nutzungszulassung wird entsprechend demjenigen landwirtschaftlicher Grundstücke auf 15 Prozent des Katasterwerts festgelegt. \*
 
-Art und Ausmass der baulichen Nutzung;
-Bauabstände und Möglichkeit der geschlossenen Bauweise;
-Erschliessung (Art. 19 RPG);
-Gestalt und Form der Bauten;
-Anordnung und Gestaltung der Aussenräume (Bepflanzung, Spielplätze, Radfahrwege, Fusswege, Bodenbelag, Verkehrs- und Parkierungsflächen);
-Landschaft-, Ortsbild- und Objektschutz;
-Ersatzleistungen;
-Gebühren.
+<sup>2</sup> Der Gemeinderat erstellt für die Gebiete der ersten Erschliessungsetappe das Erschliessungsprogramm in Form eines öffentlichen Dokuments, das für ihn verbindlich ist, ohne jedoch den Eigentümern Rechte zu gewähren oder Verpflichtungen aufzuerlegen. Er aktualisiert es bei Bedarf, namentlich nach Massgabe der Baulandnachfrage und bei jeder Anpassung des Zonennutzungsplans. \*
 
-Um die Einhaltung dieser Vorschriften sicherzustellen, können die Gemeinden die Errichtung von öffentlich-rechtlichen Eigentumsbeschränkungen verlangen, die zugunsten der Gemeinde im Grundbuch angemerkt werden. *
-3
+<sup>3</sup> Die Gemeinden erschliessen die Bauzonen innert der im Erschliessungsprogramm vorgesehenen Frist und können zu diesem Zweck, soweit erforderlich, Landumlegungen, Grenzregulierungen und die Errichtung, Umwandlung oder Ablösung von Dienstbarkeiten beschliessen. \*
 
-Art. 14
+<sup>4</sup> Die Realisierung der Erschliessung wird durch die Spezialgesetzgebung geregelt. Die Verfahren müssen innert einer mit dem Erschliessungsprogramm vereinbaren Frist eröffnet werden und gegebenenfalls die Aufforderung der Grundeigentümer zur Beitragsleistung ermöglichen. \*
 
-Erschliessung
+###### Art. 15 Erschliessungskosten
 
-Die Gemeinden bestimmen den Grad der Erschliessung jeder Zone und erstellen eine Übersicht über den Stand der Erschliessung bei der Anpassung
-der Zonennutzungspläne. *
-1
+<sup>1</sup> Die Gemeinden bestimmen in jedem Fall die finanzielle Beteiligung der Grundeigentümer an den Erschliessungskosten entsprechend der Spezialgesetzgebung. \*
 
-Um den Vorgaben von Artikel 15 RPG nachzukommen, kann die
-Gemeinde Gebiete der Bauzone, welche sich innerhalb des Siedlungsgebietes im Sinne von Artikel 21 Absatz 2 kRPG befinden, einer zweiten
-Erschliessungsetappe zuweisen. Diese Gebiete dürfen erst zu einem späteren Zeitpunkt erschlossen werden und unterliegen einem Bauverbot. *
-1bis
+<sup>2</sup> Das Bau- und Zonenreglement kann auch vorsehen, dass die Erschliessung auf Kosten der Privaten durchgeführt wird. \*
 
-12
+<sup>3</sup> Erschliesst die Gemeinde die Bauzone nicht gemäss den genehmigten Plänen innert der vorgesehenen Frist (Art. 19 Abs. 3 RPG), kann der Grundeigentümer: \*
 
-701.1
-Bei nachgewiesenem Bedarf können die Gebiete der zweiten Erschliessungsetappe in die erste Erschliessungsetappe überführt werden. *
-1ter
+- a) \* diese selber erschliessen, indem er mit der Gemeinde namentlich die Art der Arbeitsausführung, das Eigentumsrecht an den Erschliessungsanlagen, die Bedingungen, unter welchen sich die Nachbarn anschliessen können und die Übertragung der Rechte und Pflichten an das Gemeinwesen mittels Vereinbarung festlegt;
+- b) \* die Erschliessungskosten bevorschussen, indem er mit der Gemeinde namentlich den Betrag zu seinen Lasten, das Eigentumsrecht an den Erschliessungsanlagen bis zur Rückerstattung des Vorschusses, die Bedingungen unter welchen sich die Nachbarn anschliessen können und die geschuldeten Zinse für die bevorschusste Summe mittels Vereinbarung festlegt.
 
-Die Zuteilung von Gebieten der Bauzone zu einer zweiten Erschliessungsetappe sowie die Rückführung in die erste Erschliessungsetappe folgen dem Verfahren gemäss den Artikeln 34 ff. des vorliegenden Gesetzes. *
-1quater
+<sup>4</sup> Jede Streitigkeit: \*
 
-Der Steuerwert der Grundstücke innerhalb der zweiten Erschliessungsetappe oder innerhalb der Zone mit späterer Nutzungszulassung wird
-entsprechend demjenigen landwirtschaftlicher Grundstücke auf 15 Prozent
-des Katasterwerts festgelegt. *
-1quinquies
+- a) betreffend die Aushandlung der Vereinbarung unterliegt der Beschwerde beim Staatsrat;
+- b) vermögensrechtlicher Natur in Verbindung mit der Vereinbarung wird mittels Verwaltungsklage dem Kantonsgericht zum Entscheid unterbreitet.
 
-Der Gemeinderat erstellt für die Gebiete der ersten Erschliessungsetappe
-das Erschliessungsprogramm in Form eines öffentlichen Dokuments, das für
-ihn verbindlich ist, ohne jedoch den Eigentümern Rechte zu gewähren oder
-Verpflichtungen aufzuerlegen. Er aktualisiert es bei Bedarf, namentlich nach
-Massgabe der Baulandnachfrage und bei jeder Anpassung des Zonennutzungsplans. *
-2
+<sup>5</sup> Die Kosten für die Erschliessung der Bauzonen stellen gebundene Ausgaben im Sinne des Gesetzes über die Gemeindeordnung vom 13. November 1980 dar, sofern sie mit dem geltenden Erschliessungsprogramm übereinstimmen. \*
 
-Die Gemeinden erschliessen die Bauzonen innert der im Erschliessungsprogramm vorgesehenen Frist und können zu diesem Zweck, soweit erforderlich, Landumlegungen, Grenzregulierungen und die Errichtung, Umwandlung oder Ablösung von Dienstbarkeiten beschliessen. *
-3
+###### Art. 16 Aktive Bodenpolitik: Grundsatz \*
 
-Die Realisierung der Erschliessung wird durch die Spezialgesetzgebung
-geregelt. Die Verfahren müssen innert einer mit dem Erschliessungsprogramm vereinbaren Frist eröffnet werden und gegebenenfalls die Aufforderung der Grundeigentümer zur Beitragsleistung ermöglichen. *
-4
+<sup>1</sup> Die Gemeinden verfolgen zugunsten einer effektiven Realisierung ihrer Planung eine an die örtlichen Gegebenheiten angepasste aktive Bodenpolitik. \*
 
-Art. 15
+<sup>2</sup> Sie ergreifen Massnahmen, um die Verfügbarkeit des Bodens sicherzustellen, namentlich bei Neueinzonungen und Umzonungen. Sie können dies mittels Verträgen machen. \*
 
-Erschliessungskosten
+###### Art. 16a \* Einzonung für ein einzelnes Projekt
 
-Die Gemeinden bestimmen in jedem Fall die finanzielle Beteiligung der
-Grundeigentümer an den Erschliessungskosten entsprechend der Spezialgesetzgebung. *
-1
+<sup>1</sup> Jede Neueinzonung, die aufgrund eines einzelnen Projekts erfolgt, ist an die Bedingung geknüpft, dass die Bauarbeiten in den fünf Jahren ab Inkrafttreten des Genehmigungsentscheids des Nutzungsplans beginnen. Der Staatsrat kann diese Frist aus wichtigen Gründen verlängern.
 
-Das Bau- und Zonenreglement kann auch vorsehen, dass die Erschliessung auf Kosten der Privaten durchgeführt wird. *
-2
+<sup>2</sup> Ist diese Bedingung bei Fristablauf nicht erfüllt, wird das betreffende Grundstück ohne weiteres Verfahren wieder seiner ursprünglichen Nutzung zugeführt.
 
-Erschliesst die Gemeinde die Bauzone nicht gemäss den genehmigten
-Plänen innert der vorgesehenen Frist (Art. 19 Abs. 3 RPG), kann der Grundeigentümer: *
-3
+###### Art. 16b \* Baulandverflüssigung
 
-a) * diese selber erschliessen, indem er mit der Gemeinde namentlich die
-Art der Arbeitsausführung, das Eigentumsrecht an den Erschliessungsanlagen, die Bedingungen, unter welchen sich die Nachbarn anschliessen können und die Übertragung der Rechte und Pflichten an
-das Gemeinwesen mittels Vereinbarung festlegt;
-13
+<sup>1</sup> Falls es das öffentliche Interesse rechtfertigt und das kommunale Bau- und Zonenreglement (KBZR) dies vorsieht, kann die Gemeinde einem Grundstückeigentümer, dessen Grundstück beim Inkrafttreten des vorliegenden Gesetzes in eine Bauzone eingezont werden soll oder bereits eingezont aber noch nicht überbaut oder nicht maximal ausgenutzt ist, eine Frist für die Überbauung vorgeben. Sie tut dies mittels eines Entscheids. Die Mindestfrist beträgt zehn Jahre. Die Einzelheiten werden im KBZR geregelt.
 
-701.1
-b) * die Erschliessungskosten bevorschussen, indem er mit der Gemeinde
-namentlich den Betrag zu seinen Lasten, das Eigentumsrecht an den
-Erschliessungsanlagen bis zur Rückerstattung des Vorschusses, die
-Bedingungen unter welchen sich die Nachbarn anschliessen können
-und die geschuldeten Zinse für die bevorschusste Summe mittels Vereinbarung festlegt.
-4
+<sup>2</sup> Das öffentliche Interesse ist namentlich in folgenden Fällen gegeben:
 
-Jede Streitigkeit: *
+- a) wenn im betreffenden Gebiet das verfügbare Angebot an Bauzonen unzureichend ist;
+- b) wenn sich das Grundstück in einem Gebiet befindet, das im kantonalen Richtplan als von kantonaler Bedeutung bezeichnet ist;
+- c) wenn sich das Grundstück in einem Gebiet befindet, das für das verdichtete Bauen vorgesehen ist.
 
-a)
-b)
+<sup>3</sup> Die Bauverpflichtung ist im Grundbuch anzumerken.
 
-betreffend die Aushandlung der Vereinbarung unterliegt der Beschwerde beim Staatsrat;
-vermögensrechtlicher Natur in Verbindung mit der Vereinbarung wird
-mittels Verwaltungsklage dem Kantonsgericht zum Entscheid unterbreitet.
+###### Art. 16c \* Massnahmen
 
-Die Kosten für die Erschliessung der Bauzonen stellen gebundene Ausgaben im Sinne des Gesetzes über die Gemeindeordnung vom 13. November
-1980 dar, sofern sie mit dem geltenden Erschliessungsprogramm übereinstimmen. *
-5
+<sup>1</sup> Wenn die Grundstücke nicht innerhalb der vorgesehenen Fristen gemäss Artikel 16b überbaut werden und ein öffentliches Interesse es rechtfertigt, verfügt die Gemeinde über ein gesetzliches Kaufrecht, um die betreffende Fläche gesamthaft oder zu Teilen zum Verkehrswert zu erwerben. Wünscht die Gemeinde von ihrem Recht Gebrauch zu machen, erlässt sie einen Entscheid.
 
-Art. 16
+<sup>2</sup> Bei Grundstücken, die der kantonale Richtplan als Standorte kantonaler Bedeutung anerkennt, kann der Kanton dieses Kaufrecht ausüben, falls die Gemeinde davon keinen Gebrauch gemacht hat. Den Entscheid fällt der Staatsrat.
 
-Aktive Bodenpolitik: Grundsatz *
+<sup>3</sup> Werden die Grundstücke nicht überbaut und liegen sie ausserhalb des überbauten Gebiets, kann die Gemeinde sie auszonen.
 
-Die Gemeinden verfolgen zugunsten einer effektiven Realisierung ihrer
-Planung eine an die örtlichen Gegebenheiten angepasste aktive Bodenpolitik. *
-1
+###### Art. 17 Landumlegung
 
-Sie ergreifen Massnahmen, um die Verfügbarkeit des Bodens sicherzustellen, namentlich bei Neueinzonungen und Umzonungen. Sie können dies mittels Verträgen machen. *
-2
+<sup>1</sup> Die Landumlegung besteht in der Zusammenlegung der Grundgüter eines bestimmten Gebietes und in der gerechten Neuverteilung des Grundeigentums und der damit verbundenen dinglichen Rechte. Sie dient dem Ziel, gesamthaft für die Eigentümer eine bessere Bodennutzung zu ermöglichen und eine zweckmässige Verwirklichung der Zonennutzungspläne sicherzustellen.
 
-Art. 16a * Einzonung für ein einzelnes Projekt
-Jede Neueinzonung, die aufgrund eines einzelnen Projekts erfolgt, ist an
-die Bedingung geknüpft, dass die Bauarbeiten in den fünf Jahren ab Inkrafttreten des Genehmigungsentscheids des Nutzungsplans beginnen. Der
-Staatsrat kann diese Frist aus wichtigen Gründen verlängern.
-1
+<sup>1<sup>bis</sup></sup> Die Landumlegung kann angewandt werden, um zu gewährleisten, dass die Bauzonen mit Artikel 15 RPG übereinstimmen. \*
 
-Ist diese Bedingung bei Fristablauf nicht erfüllt, wird das betreffende
-Grundstück ohne weiteres Verfahren wieder seiner ursprünglichen Nutzung
-zugeführt.
-2
+<sup>2</sup> Unter Vorbehalt der Genehmigung des Staatsrates wird das Umlegungsverfahren eingeleitet:
 
-14
-
-701.1
-Art. 16b * Baulandverflüssigung
-Falls es das öffentliche Interesse rechtfertigt und das kommunale Bau- und
-Zonenreglement (KBZR) dies vorsieht, kann die Gemeinde einem Grundstückeigentümer, dessen Grundstück beim Inkrafttreten des vorliegenden
-Gesetzes in eine Bauzone eingezont werden soll oder bereits eingezont
-aber noch nicht überbaut oder nicht maximal ausgenutzt ist, eine Frist für die
-Überbauung vorgeben. Sie tut dies mittels eines Entscheids. Die Mindestfrist
-beträgt zehn Jahre. Die Einzelheiten werden im KBZR geregelt.
-1
-
-2
-
-Das öffentliche Interesse ist namentlich in folgenden Fällen gegeben:
-
-a)
-b)
-c)
-3
-
-wenn im betreffenden Gebiet das verfügbare Angebot an Bauzonen
-unzureichend ist;
-wenn sich das Grundstück in einem Gebiet befindet, das im kantonalen Richtplan als von kantonaler Bedeutung bezeichnet ist;
-wenn sich das Grundstück in einem Gebiet befindet, das für das verdichtete Bauen vorgesehen ist.
-
-Die Bauverpflichtung ist im Grundbuch anzumerken.
-
-Art. 16c * Massnahmen
-Wenn die Grundstücke nicht innerhalb der vorgesehenen Fristen gemäss
-Artikel 16b überbaut werden und ein öffentliches Interesse es rechtfertigt,
-verfügt die Gemeinde über ein gesetzliches Kaufrecht, um die betreffende
-Fläche gesamthaft oder zu Teilen zum Verkehrswert zu erwerben. Wünscht
-die Gemeinde von ihrem Recht Gebrauch zu machen, erlässt sie einen Entscheid.
-1
-
-Bei Grundstücken, die der kantonale Richtplan als Standorte kantonaler
-Bedeutung anerkennt, kann der Kanton dieses Kaufrecht ausüben, falls die
-Gemeinde davon keinen Gebrauch gemacht hat. Den Entscheid fällt der
-Staatsrat.
-2
-
-Werden die Grundstücke nicht überbaut und liegen sie ausserhalb des
-überbauten Gebiets, kann die Gemeinde sie auszonen.
-3
-
-Art. 17
-
-Landumlegung
-
-Die Landumlegung besteht in der Zusammenlegung der Grundgüter eines
-bestimmten Gebietes und in der gerechten Neuverteilung des Grundeigentums und der damit verbundenen dinglichen Rechte. Sie dient dem Ziel, gesamthaft für die Eigentümer eine bessere Bodennutzung zu ermöglichen
-und eine zweckmässige Verwirklichung der Zonennutzungspläne sicherzustellen.
-1
-
-15
-
-701.1
-Die Landumlegung kann angewandt werden, um zu gewährleisten, dass
-die Bauzonen mit Artikel 15 RPG übereinstimmen. *
-1bis
-
-Unter Vorbehalt der Genehmigung des Staatsrates wird das Umlegungsverfahren eingeleitet:
-2
-
-a)
-b)
-
-durch Beschluss der Mehrheit der Eigentümer, denen die Mehrheit der
-Oberflächen gehört, oder
-durch Beschluss des Gemeinderates.
+- a) durch Beschluss der Mehrheit der Eigentümer, denen die Mehrheit der Oberflächen gehört, oder
+- b) durch Beschluss des Gemeinderates.
 
 Der Einleitungsbeschluss wird im Grundbuch angemerkt.
-3
 
-Die Landumlegung wird zudem durch ein Spezialgesetz geregelt. *
+<sup>3</sup> Die Landumlegung wird zudem durch ein Spezialgesetz geregelt. \*
 
-Art. 18
+###### Art. 18 Grenzregulierung
 
-Grenzregulierung
+<sup>1</sup> Die Grenzregulierung legt den neuen Grenzverlauf zwischen benachbarten Grundstücken im Interesse ihrer rationellen Überbauung und Bewirtschaftung fest.
 
-Die Grenzregulierung legt den neuen Grenzverlauf zwischen benachbarten
-Grundstücken im Interesse ihrer rationellen Überbauung und Bewirtschaftung fest.
-1
+<sup>2</sup> Sie wird eingeleitet auf Begehren eines interessierten Grundeigentümers oder von Amtes wegen auf Anordnung des Gemeinderates.
 
-Sie wird eingeleitet auf Begehren eines interessierten Grundeigentümers
-oder von Amtes wegen auf Anordnung des Gemeinderates.
-2
+<sup>3</sup> Die Grenzregulierung wird zudem durch ein Spezialgesetz geregelt. \*
 
-3
+###### Art. 19 \* Planungszonen
 
-Die Grenzregulierung wird zudem durch ein Spezialgesetz geregelt. *
+<sup>1</sup> Müssen Nutzungspläne angepasst werden oder liegen noch keine vor, so kann der Gemeinderat genau bestimmte Gebiete zu Planungszonen erklären im Sinne des Bundesgesetzes über die Raumplanung. Innerhalb dieser Zonen darf nichts unternommen werden, was die Nutzungsplanung beeinträchtigen könnte. Sie werden mit der öffentlichen Bekanntmachung des Beschlusses rechtskräftig.
 
-Art. 19 *
+<sup>2</sup> Planungszonen können vom Gemeinderat für eine Dauer von fünf Jahren bestimmt werden. Diese Frist kann von der Urversammlung um drei Jahre verlängert werden. \*
 
-Planungszonen
+<sup>3</sup> Die Schaffung einer Planungszone und die Verlängerung ihrer Gültigkeitsdauer sind öffentlich bekanntzumachen. Die Publikation bezeichnet das betroffene Gebiet und die mit der Planungszone verbundene Planungsabsicht. Mit schriftlicher Einsprache kann innert 30 Tagen seit Bekanntmachung geltend gemacht werden, die verfügte Planungszone und ihre Dauer sei nicht notwendig oder die bekanntgegebene Planungsabsicht sei nicht zweckmässig.
 
-Müssen Nutzungspläne angepasst werden oder liegen noch keine vor, so
-kann der Gemeinderat genau bestimmte Gebiete zu Planungszonen erklären im Sinne des Bundesgesetzes über die Raumplanung. Innerhalb dieser
-Zonen darf nichts unternommen werden, was die Nutzungsplanung beeinträchtigen könnte. Sie werden mit der öffentlichen Bekanntmachung des Beschlusses rechtskräftig.
-1
+<sup>4</sup> Über unerledigte Einsprachen entscheidet der Staatsrat als einzige kantonale Instanz.
 
-Planungszonen können vom Gemeinderat für eine Dauer von fünf Jahren
-bestimmt werden. Diese Frist kann von der Urversammlung um drei Jahre
-verlängert werden. *
-2
+###### Art. 20 \* Interkommunale Richtpläne
 
-Die Schaffung einer Planungszone und die Verlängerung ihrer Gültigkeitsdauer sind öffentlich bekanntzumachen. Die Publikation bezeichnet das
-betroffene Gebiet und die mit der Planungszone verbundene Planungsabsicht. Mit schriftlicher Einsprache kann innert 30 Tagen seit Bekanntmachung geltend gemacht werden, die verfügte Planungszone und ihre Dauer
-sei nicht notwendig oder die bekanntgegebene Planungsabsicht sei nicht
-zweckmässig.
-3
+<sup>1</sup> Die Gemeinden können interkommunale Richtpläne erarbeiten.
 
-16
+<sup>2</sup> Falls eine räumliche Planung voraussichtlich erhebliche Auswirkungen auf das Gebiet mehrerer Gemeinden hat, haben die betroffenen Gemeinden grundsätzlich einen interkommunalen Richtplan auszuarbeiten.
 
-701.1
-Über unerledigte Einsprachen entscheidet der Staatsrat als einzige kantonale Instanz.
-4
+<sup>3</sup> Die interkommunalen Richtpläne definieren die gewünschte Raumentwicklung und stellen die Koordination der raumwirksamen Tätigkeiten sicher. Sie behandeln mindestens die Besiedlung, die Mobilität und die Umwelt.
 
-Art. 20 *
-1
+<sup>4</sup> Als erhebliche Auswirkungen im Sinne von Absatz 2 gelten insbesondere:
 
-Interkommunale Richtpläne
+- a) bedeutende Einflüsse auf Bodennutzungs- und Versorgungsstrukturen;
+- b) grosse Verkehrsströme;
+- c) hohe Umweltbelastungen (Luft, Lärm, Landschaft, natürliche Lebensgrundlagen usw.).
 
-Die Gemeinden können interkommunale Richtpläne erarbeiten.
+<sup>5</sup> Die interkommunale Planung erfolgt im Rahmen einer interkommunalen Zusammenarbeit im Sinne des Gemeindegesetzes.
 
-Falls eine räumliche Planung voraussichtlich erhebliche Auswirkungen auf
-das Gebiet mehrerer Gemeinden hat, haben die betroffenen Gemeinden
-grundsätzlich einen interkommunalen Richtplan auszuarbeiten.
-2
+<sup>6</sup> Die betroffenen Gemeinden passen ihre Zonennutzungspläne den interkommunalen Richtplänen an.
 
-Die interkommunalen Richtpläne definieren die gewünschte Raumentwicklung und stellen die Koordination der raumwirksamen Tätigkeiten sicher. Sie
-behandeln mindestens die Besiedlung, die Mobilität und die Umwelt.
-3
+###### Art. 20a \* Verfahren zur Erarbeitung der interkommunalen Richtpläne
 
-4
+<sup>1</sup> Die von einer interkommunalen Planung betroffenen Gemeinden arbeiten zur Erarbeitung der interkommunalen Richtpläne eng zusammen.
 
-Als erhebliche Auswirkungen im Sinne von Absatz 2 gelten insbesondere:
+<sup>2</sup> Die interkommunalen Richtpläne bilden Gegenstand einer Veröffentlichung im Amtsblatt. Während einer Frist von mindestens 30 Tagen kann jeder Interessierte davon Kenntnis nehmen und bei den betroffenen Gemeindebehörden schriftlich Vorschläge oder Bemerkungen einreichen.
 
-a)
-b)
-c)
+<sup>3</sup> Die interkommunalen Richtpläne werden vom Gemeinderat jeder betroffenen Gemeinde beschlossen und vom Staatsrat genehmigt.
 
-bedeutende Einflüsse auf Bodennutzungs- und Versorgungsstrukturen;
-grosse Verkehrsströme;
-hohe Umweltbelastungen (Luft, Lärm, Landschaft, natürliche Lebensgrundlagen usw.).
+<sup>4</sup> Die interkommunalen Richtpläne haben für die betroffenen Behörden verbindlichen Charakter.
 
-Die interkommunale Planung erfolgt im Rahmen einer interkommunalen
-Zusammenarbeit im Sinne des Gemeindegesetzes.
-5
+## 3.2 Nutzungszonen
 
-Die betroffenen Gemeinden passen ihre Zonennutzungspläne den interkommunalen Richtplänen an.
-6
+### 3.2.1 Nutzungszonen im Sinn von Artikel 11 Absatz 1
 
-Art. 20a * Verfahren zur Erarbeitung der interkommunalen Richtpläne
-Die von einer interkommunalen Planung betroffenen Gemeinden arbeiten
-zur Erarbeitung der interkommunalen Richtpläne eng zusammen.
-1
+###### Art. 21 Bauzonen
 
-Die interkommunalen Richtpläne bilden Gegenstand einer Veröffentlichung
-im Amtsblatt. Während einer Frist von mindestens 30 Tagen kann jeder Interessierte davon Kenntnis nehmen und bei den betroffenen Gemeindebehörden schriftlich Vorschläge oder Bemerkungen einreichen.
-2
+<sup>1</sup> Die Bauzonen sind so festzulegen, dass sie dem voraussichtlichen Bedarf der nächsten fünfzehn Jahre entsprechen. \*
 
-Die interkommunalen Richtpläne werden vom Gemeinderat jeder betroffenen Gemeinde beschlossen und vom Staatsrat genehmigt.
-3
+- a) \* …
+- b) \* …
 
-Die interkommunalen Richtpläne haben für die betroffenen Behörden verbindlichen Charakter.
-4
+<sup>2</sup> Sie sind entsprechend den Artikeln 8a und 15 RPG sowie den Bestimmungen des kantonalen Richtplans festzulegen. Sie müssen insbesondere im Siedlungsgebiet liegen, das durch den kantonalen Richtplan festgelegt wird. \*
 
-17
+<sup>3</sup> Der Staatsrat kann, um den Artikeln 8a und 15 RPG zu entsprechen, Planungszonen im Sinne von Artikel 19 kRPG für eine Dauer von fünf Jahren ausscheiden, nachdem er die betroffenen Gemeinden angehört hat. Diese Frist kann aus wichtigen Gründen verlängert werden. Entscheide über kantonale Planungszonen unterliegen der Beschwerde an das Kantonsgericht. \*
 
-701.1
-3.2 Nutzungszonen
-3.2.1 Nutzungszonen im Sinn von Artikel 11 Absatz 1
-Art. 21
+<sup>4</sup> Der kantonale Richtplan legt die Berechnungsart bezüglich der Bauzonendimensionierung fest, damit die Konformität der Bauzonen mit Artikel 15 RPG gewährleistet werden kann. Zudem präzisiert er die Kriterien zur Abgrenzung des Siedlungsgebiets, das die Baulücken innerhalb des überbauten Gebiets umfasst und insbesondere den Erschliessungsgrad berücksichtigt. \*
 
-Bauzonen
+###### Art. 22 Landwirtschaftszonen
 
-Die Bauzonen sind so festzulegen, dass sie dem voraussichtlichen Bedarf
-der nächsten fünfzehn Jahre entsprechen. *
-1
+<sup>1</sup> Landwirtschaftszonen dienen der langfristigen Sicherung der Ernährungsbasis des Landes, der Erhaltung der Landschaft und des Erholungsraums oder dem ökologischen Ausgleich und umfassen namentlich Land, das: \*
 
-a) * …
-b) * …
-Sie sind entsprechend den Artikeln 8a und 15 RPG sowie den Bestimmungen des kantonalen Richtplans festzulegen. Sie müssen insbesondere im
-Siedlungsgebiet liegen, das durch den kantonalen Richtplan festgelegt
-wird. *
-2
+- a) \* sich für die landwirtschaftliche Bewirtschaftung, den Weinbau oder den Gartenbau eignet und zur Erfüllung der verschiedenen Aufgaben der Landwirtschaft benötigt wird, oder
+- b) \* im Gesamtinteresse landwirtschaftlich bewirtschaftet werden soll.
 
-Der Staatsrat kann, um den Artikeln 8a und 15 RPG zu entsprechen, Planungszonen im Sinne von Artikel 19 kRPG für eine Dauer von fünf Jahren
-ausscheiden, nachdem er die betroffenen Gemeinden angehört hat. Diese
-Frist kann aus wichtigen Gründen verlängert werden. Entscheide über
-kantonale Planungszonen unterliegen der Beschwerde an das Kantonsgericht. *
-3
+<sup>2</sup> In der Landwirtschaftszone dürfen nicht zonenkonforme Bauten und Anlagen bewilligt werden, sofern sie der Sicherung der Existenz der landwirtschaftlichen Bevölkerung und ihrer Hilfskräfte dienen, den Weiterbestand des Betriebes ermöglichen und die mit dem Betrieb verbundenen Bedürfnisse befriedigen. \*
 
-Der kantonale Richtplan legt die Berechnungsart bezüglich der Bauzonendimensionierung fest, damit die Konformität der Bauzonen mit Artikel 15
-RPG gewährleistet werden kann. Zudem präzisiert er die Kriterien zur Abgrenzung des Siedlungsgebiets, das die Baulücken innerhalb des überbauten Gebiets umfasst und insbesondere den Erschliessungsgrad berücksichtigt. *
-4
+###### Art. 23 Schutzzonen
 
-Art. 22
+<sup>1</sup> Schutzzonen umfassen:
 
-Landwirtschaftszonen
+- a) Bäche, Flüsse, Seen und ihre Ufer;
+- b) besonders schöne sowie naturkundlich oder kulturgeschichtlich wertvolle Landschaften;
+- c) bedeutende Ortsbilder, geschichtliche Stätten sowie Natur- und Kulturdenkmäler;
+- d) Lebensräume für schutzwürdige Tiere und Pflanzen.
 
-Landwirtschaftszonen dienen der langfristigen Sicherung der Ernährungsbasis des Landes, der Erhaltung der Landschaft und des Erholungsraums
-oder dem ökologischen Ausgleich und umfassen namentlich Land, das: *
-1
+<sup>2</sup> In diesen Zonen werden von den Gemeinden die Vorschriften und Pläne entsprechend dem Schutzzweck erlassen.
 
-a) * sich für die landwirtschaftliche Bewirtschaftung, den Weinbau oder den
-Gartenbau eignet und zur Erfüllung der verschiedenen Aufgaben der
-Landwirtschaft benötigt wird, oder
-b) * im Gesamtinteresse landwirtschaftlich bewirtschaftet werden soll.
+### 3.2.2 Nutzungszonen im Sinn von Artikel 11 Absatz 2
 
-18
+###### Art. 24 Zonen für öffentliche Bauten und Anlagen
 
-701.1
-In der Landwirtschaftszone dürfen nicht zonenkonforme Bauten und Anlagen bewilligt werden, sofern sie der Sicherung der Existenz der landwirtschaftlichen Bevölkerung und ihrer Hilfskräfte dienen, den Weiterbestand
-des Betriebes ermöglichen und die mit dem Betrieb verbundenen Bedürfnisse befriedigen. *
-2
+<sup>1</sup> Zonen für öffentliche Bauten und Anlagen umfassen Gebiete, die von den Gemeinden für die Nutzung von Bauten oder Einrichtungen von öffentlichem Interesse wie Verwaltungsbauten, Spitäler, Schulen, Kirchen, Mehrzweckhallen und Parkanlagen vorgesehen sind.
 
-Art. 23
-1
+###### Art. 24a \* Zonen für touristische Aktivitäten
 
-Schutzzonen
+<sup>1</sup> Diese Zonen dienen der touristischen Beherbergung entsprechend der Gesetzgebung über die Zweitwohnungen. Zudem ermöglichen sie touristische Infrastrukturanlagen, die mit der touristischen Beherbergung im Zusammenhang stehen oder entsprechende Synergien ermöglichen.
 
-Schutzzonen umfassen:
+<sup>2</sup> Diese Zonen schliessen die ständige Wohnnutzung aus, mit Ausnahme der Wohnungen, die direkt mit dem Betrieb zusammenhängen. Sie gelten nicht als Bauzonen für die Wohnnutzung.
 
-a)
-b)
-c)
-d)
+###### Art. 25 \* Zonen zur Ausübung von Sport und Erholung
 
-Bäche, Flüsse, Seen und ihre Ufer;
-besonders schöne sowie naturkundlich oder kulturgeschichtlich wertvolle Landschaften;
-bedeutende Ortsbilder, geschichtliche Stätten sowie Natur- und Kulturdenkmäler;
-Lebensräume für schutzwürdige Tiere und Pflanzen.
+<sup>1</sup> Zonen zur Ausübung von Sport und Erholung sind Gebiete wie Erholungsräume, Sportstätten und Skipisten, welche die Gemeinden für diese Nutzung vorsehen.
 
-In diesen Zonen werden von den Gemeinden die Vorschriften und Pläne
-entsprechend dem Schutzzweck erlassen.
-2
+<sup>2</sup> Bauten und Anlagen, welche die Ausübung dieser Sportarten behindern, sind untersagt.
 
-3.2.2 Nutzungszonen im Sinn von Artikel 11 Absatz 2
-Art. 24
+###### Art. 26 Zonen für Abbau und Deponien
 
-Zonen für öffentliche Bauten und Anlagen
+<sup>1</sup> Zonen für Abbau und Deponien umfassen Gebiete, die für diese Nutzung geeignet und vorgesehen sind.
 
-Zonen für öffentliche Bauten und Anlagen umfassen Gebiete, die von den
-Gemeinden für die Nutzung von Bauten oder Einrichtungen von öffentlichem
-Interesse wie Verwaltungsbauten, Spitäler, Schulen, Kirchen, Mehrzweckhallen und Parkanlagen vorgesehen sind.
-1
+<sup>2</sup> Die Gemeinden bestimmen Bedingungen, welche die Beeinträchtigung von Landschaft und Umwelt einschränken und deren Instandstellung gewährleisten.
 
-Art. 24a * Zonen für touristische Aktivitäten
-Diese Zonen dienen der touristischen Beherbergung entsprechend der Gesetzgebung über die Zweitwohnungen. Zudem ermöglichen sie touristische
-Infrastrukturanlagen, die mit der touristischen Beherbergung im Zusammenhang stehen oder entsprechende Synergien ermöglichen.
-1
+<sup>3</sup> Anlagen und Bauten, die für die Nutzung unerlässlich sind, können für die Dauer der Ausbeutung bewilligt werden.
 
-Diese Zonen schliessen die ständige Wohnnutzung aus, mit Ausnahme der
-Wohnungen, die direkt mit dem Betrieb zusammenhängen. Sie gelten nicht
-als Bauzonen für die Wohnnutzung.
-2
+<sup>4</sup> Zonen für Abbau und Deponien können Gegenstand eines kantonalen Nutzungsplans sein. \*
 
-19
+<sup>5</sup> Wird eine Baubewilligung betreffend ein Bauvorhaben innerhalb der Zone für Abbau und Deponien vor deren Homologation erteilt, so ist die Baubewilligung ein integrierender Bestandteil des Homologationsentscheids und wird mit diesem eröffnet. Es ist nur ein Rechtsmittelweg offen. Der Gesuchsteller der Baubewilligung kann jedoch darauf verzichten. Wird die Homologation verweigert, so erlöscht die Baubewilligung. \*
 
-701.1
-Art. 25 *
+###### Art. 27 Weiler- und Erhaltungszonen \*
 
-Zonen zur Ausübung von Sport und Erholung
+<sup>1</sup> Weiler- und Erhaltungszonen bezwecken den Erhalt der Siedlungsstruktur ausserhalb der Bauzone und stellen weitere Zonen im Sinne der Artikel 18 RPG und 33 RPV dar. \*
 
-Zonen zur Ausübung von Sport und Erholung sind Gebiete wie Erholungsräume, Sportstätten und Skipisten, welche die Gemeinden für diese Nutzung
-vorsehen.
-1
+<sup>2</sup> Sie enthalten Gebiete mit mehreren nahe beieinanderliegenden Häusern, die eine Einheit bilden und ausserhalb des Dorfzentrums einen fixen Punkt in der Landschaft darstellen. \*
 
-Bauten und Anlagen, welche die Ausübung dieser Sportarten behindern,
-sind untersagt.
-2
+<sup>3</sup> In diesen Zonen dürfen bestehende Bauten und Anlagen umgenutzt sowie erneuert, teilweise geändert, erweitert oder wieder aufgebaut werden, wenn der Charakter des Weilers gewahrt bleibt. \*
 
-Art. 26
+###### Art. 28 \* …
 
-Zonen für Abbau und Deponien
+###### Art. 29 \* …
 
-Zonen für Abbau und Deponien umfassen Gebiete, die für diese Nutzung
-geeignet und vorgesehen sind.
-1
+###### Art. 30 \* …
 
-Die Gemeinden bestimmen Bedingungen, welche die Beeinträchtigung von
-Landschaft und Umwelt einschränken und deren Instandstellung gewährleisten.
-2
+### 3.2.3 Nutzungszonen im Sinn von Artikel 11 Absatz 3
 
-Anlagen und Bauten, die für die Nutzung unerlässlich sind, können für die
-Dauer der Ausbeutung bewilligt werden.
-3
+###### Art. 31 Gefahrenzonen
 
-Zonen für Abbau und Deponien können Gegenstand eines kantonalen Nutzungsplans sein. *
-4
+<sup>1</sup> Gefahrenzonen sind Geländeabschnitte, die durch eine nachweisliche oder mögliche Gefahr durch Naturgewalten (Lawinen, Steinschlag, Rutschungen, Überschwemmungen oder andere Naturgefahren) bedroht sind. \*
 
-Wird eine Baubewilligung betreffend ein Bauvorhaben innerhalb der Zone
-für Abbau und Deponien vor deren Homologation erteilt, so ist die Baubewilligung ein integrierender Bestandteil des Homologationsentscheids und wird
-mit diesem eröffnet. Es ist nur ein Rechtsmittelweg offen. Der Gesuchsteller
-der Baubewilligung kann jedoch darauf verzichten. Wird die Homologation
-verweigert, so erlöscht die Baubewilligung. *
-5
+<sup>2</sup> Sie bilden Gegenstand von Plänen und Vorschriften über Eigentumsbeschränkungen und Anforderungen an Bauten. \*
 
-Art. 27
+<sup>3</sup> Das Verfahren der Ausarbeitung und Genehmigung von Gefahrenzonen richtet sich nach den Bestimmungen der Spezialgesetzgebung und insbesondere der Gesetzgebung über den Wasserbau. \*
 
-Weiler- und Erhaltungszonen *
+<sup>4</sup> Der Grundeigentümer kann den Nachweis erbringen, dass die Gefährdung des Grundstücks und des Zugangs durch sichernde Massnahmen behoben ist. \*
 
-Weiler- und Erhaltungszonen bezwecken den Erhalt der Siedlungsstruktur
-ausserhalb der Bauzone und stellen weitere Zonen im Sinne der Artikel 18
-RPG und 33 RPV dar. *
-1
+<sup>5</sup> Die Gefahrenzonen werden auf den Nutzungsplänen mit hinweisendem Charakter angezeigt. \*
 
-Sie enthalten Gebiete mit mehreren nahe beieinanderliegenden Häusern,
-die eine Einheit bilden und ausserhalb des Dorfzentrums einen fixen Punkt
-in der Landschaft darstellen. *
-2
+### 3.2.4 Nutzungszonen im Sinn von Artikel 11 Absatz 4
 
-In diesen Zonen dürfen bestehende Bauten und Anlagen umgenutzt sowie
-erneuert, teilweise geändert, erweitert oder wieder aufgebaut werden, wenn
-der Charakter des Weilers gewahrt bleibt. *
-3
+###### Art. 32 Geschützte Landwirtschaftszonen
 
-Art. 28 *
-20
+<sup>1</sup> Die Gemeinden können geschützte Landwirtschaftszonen bezeichnen. Sie umfassen Landwirtschaftsgebiete, die wegen ihrer Qualität (Art. 16 RPG) oder ihrer besonderen Eigenart (Art. 17 RPG) schützenswert sind. \*
 
-…
+<sup>2</sup> Ausser den für die Nutzung unerlässlichen Einrichtungen und Erschliessungen dürfen keine Bauten erstellt werden. \*
 
-701.1
-Art. 29 *
+###### Art. 32a \* Zonen für Maiensässe und landschaftsprägende Bauten
 
-…
+<sup>1</sup> Zonen für Maiensässe und landschaftsprägende Bauten stellen als prägende Elemente der Walliser Landschaft besondere, die Landwirtschaftszone überlagernde Schutzzonen im Sinne der Artikel 17 RPG und 39 Absatz 2 RPV dar.
 
-Art. 30 *
+<sup>2</sup> Sie enthalten Gebiete, in denen die Landschaft und die Bauten ein schutzwürdiges Ganzes bilden und in denen der Erhalt der Bauten, welche für die Landwirtschaft nicht mehr benötigt werden, für das Landschaftsbild unabdingbar ist.
 
-…
+<sup>3</sup> In diesen Zonen dürfen bestehende Bauten und Anlagen umgenutzt sowie erneuert, teilweise geändert, erweitert oder wieder aufgebaut werden, wenn das äussere Erscheinungsbild und die architektonische Struktur der Baute im Wesentlichen unverändert bleiben und die Arbeiten mit den wichtigen Anliegen der Raumplanung vereinbar sind. In diesen Zonen bleibt die landwirtschaftliche Nutzung gewährleistet.
 
-3.2.3 Nutzungszonen im Sinn von Artikel 11 Absatz 3
-Art. 31
+## 3.3 Verfahren
 
-Gefahrenzonen
+###### Art. 33 Erarbeitung der Pläne und Reglemente
 
-Gefahrenzonen sind Geländeabschnitte, die durch eine nachweisliche oder
-mögliche Gefahr durch Naturgewalten (Lawinen, Steinschlag, Rutschungen,
-Überschwemmungen oder andere Naturgefahren) bedroht sind. *
-1
+<sup>1</sup> Der Gemeinderat informiert die Bevölkerung über die zu erarbeitenden Pläne, die damit verfolgten Ziele und über den Ablauf des Verfahrens. Er sorgt dafür, dass die Bevölkerung bei der Planung in geeigneter Weise mitwirken kann (Art. 4 RPG). \*
 
-Sie bilden Gegenstand von Plänen und Vorschriften über Eigentumsbeschränkungen und Anforderungen an Bauten. *
-2
+<sup>1<sup>bis</sup></sup> Die Bekanntmachung erfolgt durch Veröffentlichung im Amtsblatt und öffentlichen Anschlag in der Gemeinde. Während einer Frist von mindestens 30 Tagen hat jedermann Gelegenheit vom Vorentwurf Kenntnis zu nehmen und schriftlich Vorschläge einzureichen. \*
 
-Das Verfahren der Ausarbeitung und Genehmigung von Gefahrenzonen
-richtet sich nach den Bestimmungen der Spezialgesetzgebung und insbesondere der Gesetzgebung über den Wasserbau. *
-3
+<sup>2</sup> Sobald das Projekt ausgearbeitet ist, überweist der Gemeinderat es an die Dienststelle für Raumentwicklung zur Vorprüfung. \*
 
-Der Grundeigentümer kann den Nachweis erbringen, dass die Gefährdung
-des Grundstücks und des Zugangs durch sichernde Massnahmen behoben
-ist. *
-4
+<sup>3</sup> Bei einer Teilrevision des Zonennutzungsplans und des Bau- und Zonenreglements sowie für Sondernutzungspläne ist die Vorprüfung der Dienststelle fakultativ. \*
 
-Die Gefahrenzonen werden auf den Nutzungsplänen mit hinweisendem
-Charakter angezeigt. *
-5
+<sup>4</sup> … \*
 
-3.2.4 Nutzungszonen im Sinn von Artikel 11 Absatz 4
-Art. 32
+<sup>5</sup> … \*
 
-Geschützte Landwirtschaftszonen
+###### Art. 34 Öffentliche Auflage
 
-Die Gemeinden können geschützte Landwirtschaftszonen bezeichnen. Sie
-umfassen Landwirtschaftsgebiete, die wegen ihrer Qualität (Art. 16 RPG)
-oder ihrer besonderen Eigenart (Art. 17 RPG) schützenswert sind. *
-1
+<sup>1</sup> Reglemente und Zonennutzungspläne werden während 30 Tagen öffentlich aufgelegt. Die Bekanntmachung erfolgt durch Veröffentlichung im Amtsblatt und öffentlichen Anschlag in der Gemeinde. \*
 
-Ausser den für die Nutzung unerlässlichen Einrichtungen und Erschliessungen dürfen keine Bauten erstellt werden. *
-2
+<sup>2</sup> Zur Einsprache berechtigt sind Personen, die durch die Planungsmassnahmen berührt sind und ein schutzwürdiges Interesse an deren Aufhebung oder Änderung haben.
 
-Art. 32a * Zonen für Maiensässe und landschaftsprägende Bauten
-Zonen für Maiensässe und landschaftsprägende Bauten stellen als prägende Elemente der Walliser Landschaft besondere, die Landwirtschaftszone
-überlagernde Schutzzonen im Sinne der Artikel 17 RPG und 39 Absatz 2
-RPV dar.
-1
+<sup>3</sup> Einsprachen sind begründet und schriftlich innert 30 Tagen nach der Veröffentlichung im Amtsblatt an den Gemeinderat zu richten. Wer nicht fristgemäss Einsprache erhebt, kann im weiteren Verfahren seine Rechte nicht mehr geltend machen, ausser es werden später Änderungen am Nutzungszonenplan oder Reglement vorgenommen. Dies ist in der Veröffentlichung zu vermerken.
 
-21
+<sup>4</sup> … \*
 
-701.1
-Sie enthalten Gebiete, in denen die Landschaft und die Bauten ein schutzwürdiges Ganzes bilden und in denen der Erhalt der Bauten, welche für die
-Landwirtschaft nicht mehr benötigt werden, für das Landschaftsbild unabdingbar ist.
-2
+###### Art. 35 Behandlung der Einsprachen
 
-In diesen Zonen dürfen bestehende Bauten und Anlagen umgenutzt sowie
-erneuert, teilweise geändert, erweitert oder wieder aufgebaut werden, wenn
-das äussere Erscheinungsbild und die architektonische Struktur der Baute
-im Wesentlichen unverändert bleiben und die Arbeiten mit den wichtigen Anliegen der Raumplanung vereinbar sind. In diesen Zonen bleibt die landwirtschaftliche Nutzung gewährleistet.
-3
+<sup>1</sup> Das Einspracheverfahren umfasst eine Einigungsverhandlung.
 
-3.3 Verfahren
-Art. 33
+<sup>2</sup> Der Gemeinderat entscheidet über die Einsprachen, sofern sie nicht privatrechtlicher Natur sind oder eine Entschädigung zur Folge haben.
 
-Erarbeitung der Pläne und Reglemente
+<sup>3</sup> Er bereinigt nötigenfalls die Nutzungszonenpläne und Reglemente vor der Einberufung der Urversammlung.
 
-Der Gemeinderat informiert die Bevölkerung über die zu erarbeitenden Pläne, die damit verfolgten Ziele und über den Ablauf des Verfahrens. Er sorgt
-dafür, dass die Bevölkerung bei der Planung in geeigneter Weise mitwirken
-kann (Art. 4 RPG). *
-1
+###### Art. 36 Annahme \*
 
-Die Bekanntmachung erfolgt durch Veröffentlichung im Amtsblatt und öffentlichen Anschlag in der Gemeinde. Während einer Frist von mindestens
-30 Tagen hat jedermann Gelegenheit vom Vorentwurf Kenntnis zu nehmen
-und schriftlich Vorschläge einzureichen. *
-1bis
+<sup>1</sup> Die Nutzungszonenpläne und Reglemente sowie die Einspracheakten, zu welchen eine Stellungnahme des Gemeinderates gehört, werden der Urversammlung unterbreitet.
 
-Sobald das Projekt ausgearbeitet ist, überweist der Gemeinderat es an die
-Dienststelle für Raumentwicklung zur Vorprüfung. *
-2
+<sup>2</sup> Die Urversammlung berät die Nutzungszonenpläne und Reglemente und nimmt sie an.
 
-Bei einer Teilrevision des Zonennutzungsplans und des Bau- und Zonenreglements sowie für Sondernutzungspläne ist die Vorprüfung der Dienststelle
-fakultativ. *
-3
+<sup>3</sup> Sie werden während 30 Tagen öffentlich aufgelegt. Dies wird durch Veröffentlichung im Amtsblatt und öffentlichen Anschlag bekanntgegeben.
 
-4
+###### Art. 37 Rechtsmittel
 
-…*
+<sup>1</sup> Die Entscheide des Gemeinderates und der Urversammlung unterliegen der Beschwerde an den Staatsrat.
 
-5
+<sup>2</sup> Zur Beschwerde berechtigt sind Personen, welche ihre Einsprache aufrechterhalten und solche, die durch allfällige Änderungen durch die Urversammlung an Nutzungszonenplänen und Reglementen berührt sind und ein schutzwürdiges Interesse an deren Aufhebung oder Änderung haben.
 
-…*
+<sup>3</sup> Die Beschwerde muss innert 30 Tagen nach der Veröffentlichung der Entscheide der Urversammlung im Amtsblatt erfolgen. Die durch das Gesetz über die Wahlen und Abstimmungen vorgesehenen Beschwerdefristen bleiben vorbehalten (Gültigkeit der Abstimmung).
 
-Art. 34
+<sup>4</sup> Der Staatsrat entscheidet mit voller Kognition (Art. 33 Abs. 3 Bst. b RPG). Sein Entscheid unterliegt der Beschwerde an das Kantonsgericht, dieses beschränkt sich auf die Prüfung der Rechtmässigkeit. \*
 
-Öffentliche Auflage
+###### Art. 38 Genehmigung
 
-Reglemente und Zonennutzungspläne werden während 30 Tagen öffentlich aufgelegt. Die Bekanntmachung erfolgt durch Veröffentlichung im Amtsblatt und öffentlichen Anschlag in der Gemeinde. *
-1
+<sup>1</sup> Nach der Veröffentlichung überweist der Gemeinderat die von der Urversammlung angenommenen Zonennutzungspläne und Reglemente dem Staatsrat zur Genehmigung. Sie werden von einem erläuternden Bericht sowie von Basisgeodaten und Geometadaten, die den vom Kanton festgelegten qualitativen und technischen Mindestanforderungen entsprechen, begleitet. \*
 
-Zur Einsprache berechtigt sind Personen, die durch die Planungsmassnahmen berührt sind und ein schutzwürdiges Interesse an deren Aufhebung
-oder Änderung haben.
-2
+<sup>2</sup> Der Staatsrat prüft sie auf ihre Rechtmässigkeit und auf Übereinstimmung mit dem kantonalen Richtplan. Er fasst innert einer Frist von sechs Monaten einen Beschluss. Bei der teilweisen Änderung des Zonennutzungsplanes und des Baureglementes sowie für die Sondernutzungspläne reduziert sich diese Frist auf drei Monate. \*
 
-22
+<sup>3</sup> Der Genehmigungsentscheid kann Gegenstand einer Beschwerde an das Kantonsgericht sein. \*
 
-701.1
-Einsprachen sind begründet und schriftlich innert 30 Tagen nach der Veröffentlichung im Amtsblatt an den Gemeinderat zu richten. Wer nicht fristgemäss Einsprache erhebt, kann im weiteren Verfahren seine Rechte nicht
-mehr geltend machen, ausser es werden später Änderungen am Nutzungszonenplan oder Reglement vorgenommen. Dies ist in der Veröffentlichung
-zu vermerken.
-3
+###### Art. 39 Änderungen
 
-4
+<sup>1</sup> Das Verfahren für die Erarbeitung und Genehmigung der kommunalen Pläne und Reglemente gilt auch für deren Änderungen, Anpassungen und Aufhebungen.
 
-…*
+###### Art. 40 Vorsorgliche Massnahmen
 
-Art. 35
-1
+<sup>1</sup> Erfüllt eine Gemeinde ihre raumplanerischen Aufgaben nicht, so setzt ihr der Staatsrat nach Anhören des Gemeinderates eine Frist und beschliesst alle geeigneten vorsorglichen Massnahmen (Art. 36 RPG).
 
-Behandlung der Einsprachen
+<sup>2</sup> Leistet die Gemeinde der Aufforderung keine Folge, mahnt sie der Staatsrat unter angemessener Fristansetzung ein letztes Mal.
 
-Das Einspracheverfahren umfasst eine Einigungsverhandlung.
+<sup>3</sup> Wenn dies nicht zum Erfolg führt, lässt er die nötigen Arbeiten auf Kosten der Gemeinde ausführen. Er beauftragt das zuständige Departement das Verfahren durchzuführen.
 
-Der Gemeinderat entscheidet über die Einsprachen, sofern sie nicht privatrechtlicher Natur sind oder eine Entschädigung zur Folge haben.
-2
+## 3.4 … \*
 
-Er bereinigt nötigenfalls die Nutzungszonenpläne und Reglemente vor der
-Einberufung der Urversammlung.
-3
+###### Art. 41 \* …
 
-Art. 36
+###### Art. 42 \* …
 
-Annahme *
+###### Art. 43 \* …
 
-Die Nutzungszonenpläne und Reglemente sowie die Einspracheakten, zu
-welchen eine Stellungnahme des Gemeinderates gehört, werden der Urversammlung unterbreitet.
-1
+# 4 Schlussbestimmungen \*
 
-Die Urversammlung berät die Nutzungszonenpläne und Reglemente und
-nimmt sie an.
-2
+###### Art. 44 Aufhebungen und Änderungen
 
-Sie werden während 30 Tagen öffentlich aufgelegt. Dies wird durch Veröffentlichung im Amtsblatt und öffentlichen Anschlag bekanntgegeben.
-3
+<sup>1</sup> Alle Vorschriften die diesem Gesetz widersprechen sind aufgehoben, namentlich:
 
-Art. 37
+- a) die Verordnung zur vorläufigen Regelung der Einführung des Bundesgesetzes über die Raumplanung vom 7. Februar 1980;
+- b) die provisorische Verordnung über das Verfahren zur Erarbeitung des kantonalen Richtplanes vom 4. Juli 1984;
+- c) die Beitragsansätze für Erschliessungen im Steuergesetz und im Strassengesetz werden im Sinne von Artikel 15 dieses Gesetzes geändert.
 
-Rechtsmittel
+###### Art. 45 \* …
 
-Die Entscheide des Gemeinderates und der Urversammlung unterliegen
-der Beschwerde an den Staatsrat.
-1
+###### Art. 46 Volksabstimmung und Inkrafttreten
 
-Zur Beschwerde berechtigt sind Personen, welche ihre Einsprache aufrechterhalten und solche, die durch allfällige Änderungen durch die Urversammlung an Nutzungszonenplänen und Reglementen berührt sind und ein
-schutzwürdiges Interesse an deren Aufhebung oder Änderung haben.
-2
+<sup>1</sup> Das vorliegende Gesetz unterliegt der Volksabstimmung.
 
-Die Beschwerde muss innert 30 Tagen nach der Veröffentlichung der Entscheide der Urversammlung im Amtsblatt erfolgen. Die durch das Gesetz
-über die Wahlen und Abstimmungen vorgesehenen Beschwerdefristen bleiben vorbehalten (Gültigkeit der Abstimmung).
-3
+<sup>2</sup> Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-23
+# T0 Übergangsbestimmung vom 23.01.1987 \*
 
-701.1
-Der Staatsrat entscheidet mit voller Kognition (Art. 33 Abs. 3 Bst. b RPG).
-Sein Entscheid unterliegt der Beschwerde an das Kantonsgericht, dieses beschränkt sich auf die Prüfung der Rechtmässigkeit. *
-4
+###### Art. T0-1 \*
 
-Art. 38
+<sup>1</sup> Die bei Inkrafttreten dieses Gesetzes beim Staatsrat hängigen und bereits öffentlich aufgelegten Verfahren werden nach altem Recht weitergeführt.
 
-Genehmigung
+# T1 Übergangsbestimmungen der Änderung vom 01.12.1998 \*
 
-Nach der Veröffentlichung überweist der Gemeinderat die von der Urversammlung angenommenen Zonennutzungspläne und Reglemente dem
-Staatsrat zur Genehmigung. Sie werden von einem erläuternden Bericht sowie von Basisgeodaten und Geometadaten, die den vom Kanton festgelegten qualitativen und technischen Mindestanforderungen entsprechen, begleitet. *
-1
+###### Art. T1-1 \*
 
-Der Staatsrat prüft sie auf ihre Rechtmässigkeit und auf Übereinstimmung
-mit dem kantonalen Richtplan. Er fasst innert einer Frist von sechs Monaten
-einen Beschluss. Bei der teilweisen Änderung des Zonennutzungsplanes
-und des Baureglementes sowie für die Sondernutzungspläne reduziert sich
-diese Frist auf drei Monate. *
-2
+<sup>1</sup> Die Anpassung des Namensverzeichnisses der gesetzgeberischen Erlasse, auf welche das vorliegende Gesetz verweist, gestaltet sich wie folgt:
 
-Der Genehmigungsentscheid kann Gegenstand einer Beschwerde an das
-Kantonsgericht sein. *
-3
+- a) das Dekret über die Raumplanungsziele vom 2. Oktober 1992 wird betitelt als: Beschluss über die Raumplanungsziele vom 2. Oktober 1992;
+- b) das Dekret über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke vom 15. November 1988 (Grundeigentümerbeitragsdekret) wird betitelt als: Gesetz über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke vom 15. November 1988 (Grundeigentümerbeitragsgesetz);
+- c) das Dekret über die Landumlegung und die Grenzregulierung vom 16. November 1989 wird betitelt als: Gesetz über die Landumlegung und die Grenzregulierung vom 16. November 1989.
 
-Art. 39
+<sup>2</sup> Der Gemeinderat erstellt das erste Erschliessungsprogramm bis spätestens am 31. Dezember 2000.
 
-Änderungen
+<sup>3</sup> Die beim Inkrafttreten des vorliegenden Gesetzes laufenden Verfahren werden nach neuem Recht weiterbehandelt.
 
-Das Verfahren für die Erarbeitung und Genehmigung der kommunalen Pläne und Reglemente gilt auch für deren Änderungen, Anpassungen und Aufhebungen.
-1
+# T2 Übergangsbestimmung der Änderung vom 09.09.2016 \*
 
-Art. 40
+###### Art. T2-1 \*
 
-Vorsorgliche Massnahmen
+<sup>1</sup> Die bei Inkrafttreten der Änderung vom 9. September 2016 beim Staatsrat hängigen Verfahren werden nach altem Recht weitergeführt.
 
-Erfüllt eine Gemeinde ihre raumplanerischen Aufgaben nicht, so setzt ihr
-der Staatsrat nach Anhören des Gemeinderates eine Frist und beschliesst
-alle geeigneten vorsorglichen Massnahmen (Art. 36 RPG).
-1
+CSW RO/AGS 1988 f 1, 201 | d 1, 211
 
-Leistet die Gemeinde der Aufforderung keine Folge, mahnt sie der Staatsrat unter angemessener Fristansetzung ein letztes Mal.
-2
+# Änderungstabelle - Nach Beschluss
 
-Wenn dies nicht zum Erfolg führt, lässt er die nötigen Arbeiten auf Kosten
-der Gemeinde ausführen. Er beauftragt das zuständige Departement das
-Verfahren durchzuführen.
-3
-
-24
-
-701.1
-3.4 … *
-Art. 41 *
-
-…
-
-Art. 42 *
-
-…
-
-Art. 43 *
-
-…
-
-4 Schlussbestimmungen *
-Art. 44
-
-Aufhebungen und Änderungen
-
-Alle Vorschriften die diesem Gesetz widersprechen sind aufgehoben, namentlich:
-1
-
-a)
-b)
-c)
-
-die Verordnung zur vorläufigen Regelung der Einführung des Bundesgesetzes über die Raumplanung vom 7. Februar 1980;
-die provisorische Verordnung über das Verfahren zur Erarbeitung des
-kantonalen Richtplanes vom 4. Juli 1984;
-die Beitragsansätze für Erschliessungen im Steuergesetz und im
-Strassengesetz werden im Sinne von Artikel 15 dieses Gesetzes geändert.
-
-Art. 45 *
-
-…
-
-Art. 46
-
-Volksabstimmung und Inkrafttreten
-
-1
-
-Das vorliegende Gesetz unterliegt der Volksabstimmung.
-
-2
-
-Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
-T0 Übergangsbestimmung vom 23.01.1987 *
-Art. T0-1 *
-Die bei Inkrafttreten dieses Gesetzes beim Staatsrat hängigen und bereits
-öffentlich aufgelegten Verfahren werden nach altem Recht weitergeführt.
-1
-
-25
-
-701.1
-T1 Übergangsbestimmungen der Änderung vom 01.12.1998 *
-Art. T1-1 *
-Die Anpassung des Namensverzeichnisses der gesetzgeberischen Erlasse, auf welche das vorliegende Gesetz verweist, gestaltet sich wie folgt:
-1
-
-a)
-b)
-
-c)
-
-das Dekret über die Raumplanungsziele vom 2. Oktober 1992 wird betitelt als: Beschluss über die Raumplanungsziele vom 2. Oktober 1992;
-das Dekret über die Erhebung von Grundeigentümerbeiträgen an die
-Erschliessungskosten und an weitere öffentliche Werke vom 15. November 1988 (Grundeigentümerbeitragsdekret) wird betitelt als: Gesetz über die Erhebung von Grundeigentümerbeiträgen an die
-Erschliessungskosten und an weitere öffentliche Werke vom 15. November 1988 (Grundeigentümerbeitragsgesetz);
-das Dekret über die Landumlegung und die Grenzregulierung vom 16.
-November 1989 wird betitelt als: Gesetz über die Landumlegung und
-die Grenzregulierung vom 16. November 1989.
-
-Der Gemeinderat erstellt das erste Erschliessungsprogramm bis spätestens am 31. Dezember 2000.
-2
-
-Die beim Inkrafttreten des vorliegenden Gesetzes laufenden Verfahren
-werden nach neuem Recht weiterbehandelt.
-3
-
-T2 Übergangsbestimmung der Änderung vom 09.09.2016 *
-Art. T2-1 *
-Die bei Inkrafttreten der Änderung vom 9. September 2016 beim Staatsrat
-hängigen Verfahren werden nach altem Recht weitergeführt.
-1
-
-26
-
-701.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss Inkrafttreten Element
-23.01.1987 01.01.1989
-Erlass
-
-Änderung
-Erstfassung
-
-13.11.1995 01.05.1996
-
-Art. 10b
-
-eingefügt
-
-08.02.1996 01.01.1997
-
-Titel 3.4
-
-aufgehoben
-
-08.02.1996 01.01.1997
-
-Art. 41
-
-aufgehoben
-
-08.02.1996 01.01.1997
-
-Art. 42
-
-aufgehoben
-
-08.02.1996 01.01.1997
-
-Art. 43
-
-aufgehoben
-
-01.12.1998 01.06.1999
-
-Art. 1 Abs. 1
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 1 Abs. 2
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 2 Abs. 1, a)
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 2 Abs. 1, d)
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 2 Abs. 1, e)
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 3a
-
-eingefügt
-
-01.12.1998 01.06.1999
-
-Art. 4 Abs. 1
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 5 Abs. 1
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 6 Abs. 1
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 7 Abs. 1
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 7 Abs. 2
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 7 Abs. 3
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 7 Abs. 4
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 8 Abs. 1
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 8 Abs. 2
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 8 Abs. 3
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 10 Abs. 1
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 10 Abs. 2
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 10 Abs. 3
-
-geändert
-
-Quelle Publikation
-RO/AGS 1988 f 1, 201 | d 1,
-211
-RO/AGS 1996 f 54, 485 | d 55,
-492
-RO/AGS 1996 f 82, 535 | d 84,
-543
-RO/AGS 1996 f 82, 535 | d 84,
-543
-RO/AGS 1996 f 82, 535 | d 84,
-543
-RO/AGS 1996 f 82, 535 | d 84,
-543
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-
-27
-
-701.1
-Beschluss Inkrafttreten Element
-01.12.1998 01.06.1999
-Art. 10 Abs. 4
-
-Änderung
-eingefügt
-
-01.12.1998 01.06.1999
-
-Art. 10a
-
-eingefügt
-
-01.12.1998 01.06.1999
-
-Art. 11 Abs. 1
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 11 Abs. 3
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 12 Abs. 1
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 12 Abs. 3
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 12 Abs. 4
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 13 Abs. 1
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 13 Abs. 3
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 14 Abs. 1
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 14 Abs. 2
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 14 Abs. 3
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 14 Abs. 4
-
-eingefügt
-
-01.12.1998 01.06.1999
-
-Art. 15 Abs. 1
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 15 Abs. 2
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 15 Abs. 3
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 15 Abs. 3, a)
-
-eingefügt
-
-01.12.1998 01.06.1999
-
-Art. 15 Abs. 3, b)
-
-eingefügt
-
-01.12.1998 01.06.1999
-
-Art. 15 Abs. 4
-
-eingefügt
-
-01.12.1998 01.06.1999
-
-Art. 15 Abs. 5
-
-eingefügt
-
-01.12.1998 01.06.1999
-
-Art. 17 Abs. 3
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 18 Abs. 3
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 19
-
-totalrevidiert
-
-01.12.1998 01.06.1999
-
-Art. 20
-
-totalrevidiert
-
-01.12.1998 01.06.1999
-
-Art. 22 Abs. 1
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 22 Abs. 1, a)
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 22 Abs. 1, b)
-
-geändert
-
-01.12.1998 01.06.1999
-
-Art. 22 Abs. 2
-
-geändert
-
-28
-
-Quelle Publikation
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-
-701.1
-Beschluss Inkrafttreten Element
-01.12.1998 01.06.1999
-Art. 25
-01.12.1998 01.06.1999
-
-Art. 27 Abs. 2
-
-01.12.1998 01.06.1999
-
-Art. 28
-
-01.12.1998 01.06.1999
-
-Art. 29
-
-01.12.1998 01.06.1999
-
-Art. 30
-
-01.12.1998 01.06.1999
-
-Art. 31 Abs. 1
-
-01.12.1998 01.06.1999
-
-Art. 32 Abs. 1
-
-01.12.1998 01.06.1999
-
-Art. 32 Abs. 2
-
-01.12.1998 01.06.1999
-
-Art. 33 Abs. 2
-
-01.12.1998 01.06.1999
-
-Art. 33 Abs. 4
-
-01.12.1998 01.06.1999
-
-Art. 33 Abs. 5
-
-01.12.1998 01.06.1999
-
-Art. 34 Abs. 1
-
-01.12.1998 01.06.1999
-
-Art. 34 Abs. 4
-
-01.12.1998 01.06.1999
-
-Art. 36
-
-01.12.1998 01.06.1999
-
-Art. 37 Abs. 4
-
-01.12.1998 01.06.1999
-
-Art. 38 Abs. 2
-
-01.12.1998 01.06.1999
-
-Art. 38 Abs. 3
-
-01.12.1998 01.06.1999
-
-Titel T1
-
-01.12.1998 01.06.1999
-
-Art. T1-1
-
-12.11.2009
-15.09.2011
-13.03.2014
-13.03.2014
-13.03.2014
-13.03.2014
-13.03.2014
-13.03.2014
-13.03.2014
-13.03.2014
-13.03.2014
-13.03.2014
-13.03.2014
-13.03.2014
-13.03.2014
-13.03.2014
-13.03.2014
-09.09.2016
-
-Art. 34 Abs. 4
-Art. 10 Abs. 3
-Art. 3 Abs. 2
-Art. 3b
-Art. 4 Abs. 2
-Art. 5
-Art. 6 Abs. 1
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 7 Abs. 3
-Art. 7 Abs. 4
-Art. 8 Abs. 2
-Art. 8 Abs. 2bis
-Art. 9 Abs. 2
-Art. 10 Abs. 2
-Art. 20
-Art. 20a
-Titel 1
-
-01.01.2010
-01.01.2012
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-15.04.2019
-
-Änderung
-totalrevidiert
-
-Quelle Publikation
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-totalrevidiert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-totalrevidiert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-totalrevidiert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-eingefügt
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-eingefügt
-RO/AGS 1999 f 19, 346 | d 19,
-353
-Titel geändert RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-eingefügt
-RO/AGS 1999 f 19, 346 | d 19,
-353
-eingefügt
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-BO/Abl. 1/2010
-geändert
-BO/Abl. 38/2011, 52/2011
-aufgehoben
-BO/Abl. 15/2014, 47/2014
-eingefügt
-BO/Abl. 15/2014, 47/2014
-geändert
-BO/Abl. 15/2014, 47/2014
-totalrevidiert
-BO/Abl. 15/2014, 47/2014
-geändert
-BO/Abl. 15/2014, 47/2014
-geändert
-BO/Abl. 15/2014, 47/2014
-geändert
-BO/Abl. 15/2014, 47/2014
-geändert
-BO/Abl. 15/2014, 47/2014
-geändert
-BO/Abl. 15/2014, 47/2014
-geändert
-BO/Abl. 15/2014, 47/2014
-eingefügt
-BO/Abl. 15/2014, 47/2014
-geändert
-BO/Abl. 15/2014, 47/2014
-geändert
-BO/Abl. 15/2014, 47/2014
-totalrevidiert
-BO/Abl. 15/2014, 47/2014
-eingefügt
-BO/Abl. 15/2014, 47/2014
-geändert
-RO/AGS 2019-023, 2019-024
-
-29
-
-701.1
-Beschluss
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-
-30
-
-Inkrafttreten
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-
-Element
-Art. 2 Abs. 1, b)
-Art. 2 Abs. 1, d)
-Art. 2 Abs. 1, e)
-Art. 2 Abs. 1, f)
-Titel 2.1
-Art. 6 Abs. 3
-Art. 10abis
-Titel 2.2
-Art. 10b
-Art. 10b Abs. 1
-Art. 10c
-Art. 10d
-Art. 10e
-Art. 10f
-Art. 10g
-Art. 10h
-Art. 10i
-Art. 10j
-Art. 10k
-Art. 11 Abs. 2
-Art. 11 Abs. 4
-Art. 11 Abs. 5
-Art. 12a
-Art. 14 Abs. 1bis
-Art. 14 Abs. 1ter
-Art. 14 Abs. 1quater
-Art. 14 Abs. 1quinquies
-Art. 14 Abs. 2
-Art. 16
-Art. 16 Abs. 1
-Art. 16 Abs. 2
-Art. 16a
-Art. 16b
-Art. 16c
-Art. 17 Abs. 1bis
-Art. 19 Abs. 2
-Art. 21 Abs. 1
-Art. 21 Abs. 1, a)
-Art. 21 Abs. 1, b)
-Art. 21 Abs. 2
-Art. 21 Abs. 3
-Art. 21 Abs. 4
-Art. 24a
-Art. 27
-Art. 27 Abs. 1
-Art. 27 Abs. 2
-Art. 27 Abs. 3
-Art. 28
-Art. 29
-Art. 30
-Art. 31 Abs. 1
-Art. 31 Abs. 2
-Art. 31 Abs. 3
-Art. 31 Abs. 4
-Art. 31 Abs. 5
-
-Änderung
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-Quelle Publikation
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-
-701.1
-Beschluss
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-13.02.2025
-13.02.2025
-13.02.2025
-13.02.2025
-13.02.2025
-13.02.2025
-13.02.2025
-
-Inkrafttreten
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-01.01.2026
-01.01.2026
-01.01.2026
-01.01.2026
-01.01.2026
-01.01.2026
-01.01.2026
-
-Element
-Art. 32a
-Art. 33 Abs. 1
-Art. 33 Abs. 1bis
-Art. 33 Abs. 2
-Art. 33 Abs. 3
-Art. 33 Abs. 4
-Art. 33 Abs. 5
-Art. 34 Abs. 1
-Art. 34 Abs. 4
-Art. 38 Abs. 1
-Titel 4
-Art. 45
-Titel T0
-Art. T0-1
-Titel T2
-Art. T2-1
-Art. 9a
-Art. 9b
-Art. 9c
-Art. 9d
-Art. 9e
-Art. 26 Abs. 4
-Art. 26 Abs. 5
-
-Änderung
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2025-118
-RO/AGS 2025-118
-RO/AGS 2025-118
-RO/AGS 2025-118
-RO/AGS 2025-118
-RO/AGS 2025-118
-RO/AGS 2025-118
-
-31
-
-701.1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss Inkrafttreten Änderung
-23.01.1987 01.01.1989
-Erstfassung
-
-Titel 1
-Art. 1 Abs. 1
-
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-geändert
-geändert
-
-Art. 1 Abs. 2
-
-01.12.1998 01.06.1999
-
-geändert
-
-Art. 2 Abs. 1, a)
-
-01.12.1998 01.06.1999
-
-geändert
-
-Art. 2 Abs. 1, b)
-Art. 2 Abs. 1, d)
-
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-geändert
-geändert
-
-Art. 2 Abs. 1, d)
-Art. 2 Abs. 1, e)
-
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-geändert
-geändert
-
-Art. 2 Abs. 1, e)
-Art. 2 Abs. 1, f)
-Art. 3 Abs. 2
-Art. 3a
-
-09.09.2016
-09.09.2016
-13.03.2014
-01.12.1998
-
-geändert
-eingefügt
-aufgehoben
-eingefügt
-
-Art. 3b
-Titel 2.1
-Art. 4 Abs. 1
-
-13.03.2014 01.01.2015
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-eingefügt
-eingefügt
-geändert
-
-Art. 4 Abs. 2
-Art. 5
-Art. 5 Abs. 1
-
-13.03.2014 01.01.2015
-13.03.2014 01.01.2015
-01.12.1998 01.06.1999
-
-geändert
-totalrevidiert
-geändert
-
-Art. 6 Abs. 1
-
-01.12.1998 01.06.1999
-
-geändert
-
-Art. 6 Abs. 1
-Art. 6 Abs. 3
-Art. 7 Abs. 1
-
-13.03.2014 01.01.2015
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-geändert
-eingefügt
-geändert
-
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-
-13.03.2014 01.01.2015
-01.12.1998 01.06.1999
-
-geändert
-geändert
-
-Art. 7 Abs. 2
-Art. 7 Abs. 3
-
-13.03.2014 01.01.2015
-01.12.1998 01.06.1999
-
-geändert
-geändert
-
-Art. 7 Abs. 3
-Art. 7 Abs. 4
-
-13.03.2014 01.01.2015
-01.12.1998 01.06.1999
-
-geändert
-geändert
-
-Art. 7 Abs. 4
-Art. 8 Abs. 1
-
-13.03.2014 01.01.2015
-01.12.1998 01.06.1999
-
-geändert
-geändert
-
-Art. 8 Abs. 2
-
-01.12.1998 01.06.1999
-
-geändert
-
-Art. 8 Abs. 2
-Art. 8 Abs. 2bis
-
-13.03.2014 01.01.2015
-13.03.2014 01.01.2015
-
-geändert
-eingefügt
-
-32
-
-15.04.2019
-15.04.2019
-01.01.2015
-01.06.1999
-
-Quelle Publikation
-RO/AGS 1988 f 1, 201 | d 1,
-211
-RO/AGS 2019-023, 2019-024
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 2019-023, 2019-024
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 2019-023, 2019-024
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-BO/Abl. 15/2014, 47/2014
-RO/AGS 1999 f 19, 346 | d 19,
-353
-BO/Abl. 15/2014, 47/2014
-RO/AGS 2019-023, 2019-024
-RO/AGS 1999 f 19, 346 | d 19,
-353
-BO/Abl. 15/2014, 47/2014
-BO/Abl. 15/2014, 47/2014
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-BO/Abl. 15/2014, 47/2014
-RO/AGS 2019-023, 2019-024
-RO/AGS 1999 f 19, 346 | d 19,
-353
-BO/Abl. 15/2014, 47/2014
-RO/AGS 1999 f 19, 346 | d 19,
-353
-BO/Abl. 15/2014, 47/2014
-RO/AGS 1999 f 19, 346 | d 19,
-353
-BO/Abl. 15/2014, 47/2014
-RO/AGS 1999 f 19, 346 | d 19,
-353
-BO/Abl. 15/2014, 47/2014
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-BO/Abl. 15/2014, 47/2014
-BO/Abl. 15/2014, 47/2014
-
-701.1
-Element
-Art. 8 Abs. 3
-
-Beschluss Inkrafttreten Änderung
-01.12.1998 01.06.1999
-geändert
-
-Art. 9 Abs. 2
-Art. 9a
-Art. 9b
-Art. 9c
-Art. 9d
-Art. 9e
-Art. 10 Abs. 1
-
-13.03.2014
-13.02.2025
-13.02.2025
-13.02.2025
-13.02.2025
-13.02.2025
-01.12.1998
-
-Art. 10 Abs. 2
-
-01.12.1998 01.06.1999
-
-Art. 10 Abs. 2
-Art. 10 Abs. 3
-
-13.03.2014 01.01.2015
-01.12.1998 01.06.1999
-
-Art. 10 Abs. 3
-Art. 10 Abs. 4
-
-15.09.2011 01.01.2012
-01.12.1998 01.06.1999
-
-Art. 10a
-
-01.12.1998 01.06.1999
-
-01.01.2015
-01.01.2026
-01.01.2026
-01.01.2026
-01.01.2026
-01.01.2026
-01.06.1999
-
-Art. 10a
-Titel 2.2
-Art. 10b
-
-09.09.2016 15.04.2019
-09.09.2016 15.04.2019
-13.11.1995 01.05.1996
-
-Art. 10b
-Art. 10b Abs. 1
-Art. 10c
-Art. 10d
-Art. 10e
-Art. 10f
-Art. 10g
-Art. 10h
-Art. 10i
-Art. 10j
-Art. 10k
-Art. 11 Abs. 1
-
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-01.12.1998
-
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-Art. 11 Abs. 4
-Art. 11 Abs. 5
-Art. 12 Abs. 1
-
-09.09.2016 15.04.2019
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-Art. 12 Abs. 3
-
-01.12.1998 01.06.1999
-
-Art. 12 Abs. 4
-
-01.12.1998 01.06.1999
-
-Art. 12a
-Art. 13 Abs. 1
-
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-Art. 13 Abs. 3
-
-01.12.1998 01.06.1999
-
-Art. 14 Abs. 1
-
-01.12.1998 01.06.1999
-
-Art. 14 Abs. 1bis
-
-09.09.2016 15.04.2019
-
-bis
-
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-01.06.1999
-
-Quelle Publikation
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-BO/Abl. 15/2014, 47/2014
-eingefügt
-RO/AGS 2025-118
-eingefügt
-RO/AGS 2025-118
-eingefügt
-RO/AGS 2025-118
-eingefügt
-RO/AGS 2025-118
-eingefügt
-RO/AGS 2025-118
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-BO/Abl. 15/2014, 47/2014
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-BO/Abl. 38/2011, 52/2011
-eingefügt
-RO/AGS 1999 f 19, 346 | d 19,
-353
-eingefügt
-RO/AGS 1999 f 19, 346 | d 19,
-353
-eingefügt
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 1996 f 54, 485 | d 55,
-492
-Titel geändert RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-eingefügt
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-eingefügt
-RO/AGS 2019-023, 2019-024
-
-33
-
-701.1
-Element
-Art. 14 Abs. 1ter
-Art. 14 Abs. 1quater
-Art. 14 Abs. 1quinquies
-Art. 14 Abs. 2
-
-Beschluss
-09.09.2016
-09.09.2016
-09.09.2016
-01.12.1998
-
-Art. 14 Abs. 2
-Art. 14 Abs. 3
-
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-Art. 14 Abs. 4
-
-01.12.1998 01.06.1999
-
-Art. 15 Abs. 1
-
-01.12.1998 01.06.1999
-
-Art. 15 Abs. 2
-
-01.12.1998 01.06.1999
-
-Art. 15 Abs. 3
-
-01.12.1998 01.06.1999
-
-Art. 15 Abs. 3, a)
-
-01.12.1998 01.06.1999
-
-Art. 15 Abs. 3, b)
-
-01.12.1998 01.06.1999
-
-Art. 15 Abs. 4
-
-01.12.1998 01.06.1999
-
-Art. 15 Abs. 5
-
-01.12.1998 01.06.1999
-
-Art. 16
-Art. 16 Abs. 1
-Art. 16 Abs. 2
-Art. 16a
-Art. 16b
-Art. 16c
-Art. 17 Abs. 1bis
-Art. 17 Abs. 3
-
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-01.12.1998
-
-Art. 18 Abs. 3
-
-01.12.1998 01.06.1999
-
-Art. 19
-
-01.12.1998 01.06.1999
-
-Art. 19 Abs. 2
-Art. 20
-
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-Art. 20
-Art. 20a
-Art. 21 Abs. 1
-Art. 21 Abs. 1, a)
-Art. 21 Abs. 1, b)
-Art. 21 Abs. 2
-Art. 21 Abs. 3
-Art. 21 Abs. 4
-Art. 22 Abs. 1
-
-13.03.2014
-13.03.2014
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-01.12.1998
-
-Art. 22 Abs. 1, a)
-
-01.12.1998 01.06.1999
-
-Art. 22 Abs. 1, b)
-
-01.12.1998 01.06.1999
-
-Art. 22 Abs. 2
-
-01.12.1998 01.06.1999
-
-34
-
-Inkrafttreten
-15.04.2019
-15.04.2019
-15.04.2019
-01.06.1999
-
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-01.06.1999
-
-01.01.2015
-01.01.2015
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-01.06.1999
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-geändert
-
-Quelle Publikation
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-eingefügt
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-eingefügt
-RO/AGS 1999 f 19, 346 | d 19,
-353
-eingefügt
-RO/AGS 1999 f 19, 346 | d 19,
-353
-eingefügt
-RO/AGS 1999 f 19, 346 | d 19,
-353
-eingefügt
-RO/AGS 1999 f 19, 346 | d 19,
-353
-Titel geändert RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-totalrevidiert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 2019-023, 2019-024
-totalrevidiert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-totalrevidiert
-BO/Abl. 15/2014, 47/2014
-eingefügt
-BO/Abl. 15/2014, 47/2014
-geändert
-RO/AGS 2019-023, 2019-024
-aufgehoben
-RO/AGS 2019-023, 2019-024
-aufgehoben
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-
-701.1
-Element
-Art. 24a
-Art. 25
-
-Beschluss Inkrafttreten Änderung
-09.09.2016 15.04.2019
-eingefügt
-01.12.1998 01.06.1999
-totalrevidiert
-
-Art. 26 Abs. 4
-Art. 26 Abs. 5
-Art. 27
-Art. 27 Abs. 1
-Art. 27 Abs. 2
-
-13.02.2025
-13.02.2025
-09.09.2016
-09.09.2016
-01.12.1998
-
-Art. 27 Abs. 2
-Art. 27 Abs. 3
-Art. 28
-
-09.09.2016 15.04.2019
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-Art. 28
-Art. 29
-
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-Art. 29
-Art. 30
-
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-Art. 30
-Art. 31 Abs. 1
-
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-Art. 31 Abs. 1
-Art. 31 Abs. 2
-Art. 31 Abs. 3
-Art. 31 Abs. 4
-Art. 31 Abs. 5
-Art. 32 Abs. 1
-
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-01.12.1998
-
-Art. 32 Abs. 2
-
-01.12.1998 01.06.1999
-
-Art. 32a
-Art. 33 Abs. 1
-Art. 33 Abs. 1bis
-Art. 33 Abs. 2
-
-09.09.2016
-09.09.2016
-09.09.2016
-01.12.1998
-
-Art. 33 Abs. 2
-Art. 33 Abs. 3
-Art. 33 Abs. 4
-
-09.09.2016 15.04.2019
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-Art. 33 Abs. 4
-Art. 33 Abs. 5
-
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-Art. 33 Abs. 5
-Art. 34 Abs. 1
-
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-Art. 34 Abs. 1
-Art. 34 Abs. 4
-
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-Art. 34 Abs. 4
-Art. 34 Abs. 4
-Art. 36
-
-12.11.2009 01.01.2010
-09.09.2016 15.04.2019
-01.12.1998 01.06.1999
-
-Art. 37 Abs. 4
-
-01.12.1998 01.06.1999
-
-Art. 38 Abs. 1
-
-09.09.2016 15.04.2019
-
-01.01.2026
-01.01.2026
-15.04.2019
-15.04.2019
-01.06.1999
-
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-01.06.1999
-
-15.04.2019
-15.04.2019
-15.04.2019
-01.06.1999
-
-Quelle Publikation
-RO/AGS 2019-023, 2019-024
-RO/AGS 1999 f 19, 346 | d 19,
-353
-eingefügt
-RO/AGS 2025-118
-eingefügt
-RO/AGS 2025-118
-Titel geändert RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 2019-023, 2019-024
-totalrevidiert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-aufgehoben
-RO/AGS 2019-023, 2019-024
-totalrevidiert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-aufgehoben
-RO/AGS 2019-023, 2019-024
-totalrevidiert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-aufgehoben
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-eingefügt
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-aufgehoben
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 1999 f 19, 346 | d 19,
-353
-aufgehoben
-RO/AGS 2019-023, 2019-024
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 2019-023, 2019-024
-eingefügt
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-BO/Abl. 1/2010
-aufgehoben
-RO/AGS 2019-023, 2019-024
-Titel geändert RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 1999 f 19, 346 | d 19,
-353
-geändert
-RO/AGS 2019-023, 2019-024
-
-35
-
-701.1
-Element
-Art. 38 Abs. 2
-
-Beschluss Inkrafttreten Änderung
-01.12.1998 01.06.1999
-geändert
-
-Art. 38 Abs. 3
-
-01.12.1998 01.06.1999
-
-geändert
-
-Titel 3.4
-
-08.02.1996 01.01.1997
-
-aufgehoben
-
-Art. 41
-
-08.02.1996 01.01.1997
-
-aufgehoben
-
-Art. 42
-
-08.02.1996 01.01.1997
-
-aufgehoben
-
-Art. 43
-
-08.02.1996 01.01.1997
-
-aufgehoben
-
-Titel 4
-Art. 45
-Titel T0
-Art. T0-1
-Titel T1
-
-09.09.2016
-09.09.2016
-09.09.2016
-09.09.2016
-01.12.1998
-
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-
-Art. T1-1
-
-01.12.1998 01.06.1999
-
-eingefügt
-
-Titel T2
-Art. T2-1
-
-09.09.2016 15.04.2019
-09.09.2016 15.04.2019
-
-eingefügt
-eingefügt
-
-36
-
-15.04.2019
-15.04.2019
-15.04.2019
-15.04.2019
-01.06.1999
-
-Quelle Publikation
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1996 f 82, 535 | d 84,
-543
-RO/AGS 1996 f 82, 535 | d 84,
-543
-RO/AGS 1996 f 82, 535 | d 84,
-543
-RO/AGS 1996 f 82, 535 | d 84,
-543
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 1999 f 19, 346 | d 19,
-353
-RO/AGS 2019-023, 2019-024
-RO/AGS 2019-023, 2019-024
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 23.01.1987 | 01.01.1989 | Erlass | Erstfassung | RO/AGS 1988 f 1, 201 \| d 1, 211 |
+| 13.11.1995 | 01.05.1996 | Art. 10b | eingefügt | RO/AGS 1996 f 54, 485 \| d 55, 492 |
+| 08.02.1996 | 01.01.1997 | Titel 3.4 | aufgehoben | RO/AGS 1996 f 82, 535 \| d 84, 543 |
+| 08.02.1996 | 01.01.1997 | Art. 41 | aufgehoben | RO/AGS 1996 f 82, 535 \| d 84, 543 |
+| 08.02.1996 | 01.01.1997 | Art. 42 | aufgehoben | RO/AGS 1996 f 82, 535 \| d 84, 543 |
+| 08.02.1996 | 01.01.1997 | Art. 43 | aufgehoben | RO/AGS 1996 f 82, 535 \| d 84, 543 |
+| 01.12.1998 | 01.06.1999 | Art. 1 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 1 Abs. 2 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 2 Abs. 1, a) | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 2 Abs. 1, d) | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 2 Abs. 1, e) | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 3a | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 4 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 5 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 6 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 7 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 7 Abs. 2 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 7 Abs. 3 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 7 Abs. 4 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 8 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 8 Abs. 2 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 8 Abs. 3 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 10 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 10 Abs. 2 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 10 Abs. 3 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 10 Abs. 4 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 10a | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 11 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 11 Abs. 3 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 12 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 12 Abs. 3 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 12 Abs. 4 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 13 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 13 Abs. 3 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 14 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 14 Abs. 2 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 14 Abs. 3 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 14 Abs. 4 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 15 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 15 Abs. 2 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 15 Abs. 3 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 15 Abs. 3, a) | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 15 Abs. 3, b) | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 15 Abs. 4 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 15 Abs. 5 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 17 Abs. 3 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 18 Abs. 3 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 19 | totalrevidiert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 20 | totalrevidiert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 22 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 22 Abs. 1, a) | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 22 Abs. 1, b) | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 22 Abs. 2 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 25 | totalrevidiert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 27 Abs. 2 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 28 | totalrevidiert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 29 | totalrevidiert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 30 | totalrevidiert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 31 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 32 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 32 Abs. 2 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 33 Abs. 2 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 33 Abs. 4 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 33 Abs. 5 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 34 Abs. 1 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 34 Abs. 4 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 36 | Titel geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 37 Abs. 4 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 38 Abs. 2 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. 38 Abs. 3 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Titel T1 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 01.12.1998 | 01.06.1999 | Art. T1-1 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| 12.11.2009 | 01.01.2010 | Art. 34 Abs. 4 | geändert | BO/Abl. 1/2010 |
+| 15.09.2011 | 01.01.2012 | Art. 10 Abs. 3 | geändert | BO/Abl. 38/2011, 52/2011 |
+| 13.03.2014 | 01.01.2015 | Art. 3 Abs. 2 | aufgehoben | BO/Abl. 15/2014, 47/2014 |
+| 13.03.2014 | 01.01.2015 | Art. 3b | eingefügt | BO/Abl. 15/2014, 47/2014 |
+| 13.03.2014 | 01.01.2015 | Art. 4 Abs. 2 | geändert | BO/Abl. 15/2014, 47/2014 |
+| 13.03.2014 | 01.01.2015 | Art. 5 | totalrevidiert | BO/Abl. 15/2014, 47/2014 |
+| 13.03.2014 | 01.01.2015 | Art. 6 Abs. 1 | geändert | BO/Abl. 15/2014, 47/2014 |
+| 13.03.2014 | 01.01.2015 | Art. 7 Abs. 1 | geändert | BO/Abl. 15/2014, 47/2014 |
+| 13.03.2014 | 01.01.2015 | Art. 7 Abs. 2 | geändert | BO/Abl. 15/2014, 47/2014 |
+| 13.03.2014 | 01.01.2015 | Art. 7 Abs. 3 | geändert | BO/Abl. 15/2014, 47/2014 |
+| 13.03.2014 | 01.01.2015 | Art. 7 Abs. 4 | geändert | BO/Abl. 15/2014, 47/2014 |
+| 13.03.2014 | 01.01.2015 | Art. 8 Abs. 2 | geändert | BO/Abl. 15/2014, 47/2014 |
+| 13.03.2014 | 01.01.2015 | Art. 8 Abs. 2<sup>bis</sup> | eingefügt | BO/Abl. 15/2014, 47/2014 |
+| 13.03.2014 | 01.01.2015 | Art. 9 Abs. 2 | geändert | BO/Abl. 15/2014, 47/2014 |
+| 13.03.2014 | 01.01.2015 | Art. 10 Abs. 2 | geändert | BO/Abl. 15/2014, 47/2014 |
+| 13.03.2014 | 01.01.2015 | Art. 20 | totalrevidiert | BO/Abl. 15/2014, 47/2014 |
+| 13.03.2014 | 01.01.2015 | Art. 20a | eingefügt | BO/Abl. 15/2014, 47/2014 |
+| 09.09.2016 | 15.04.2019 | Titel 1 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 2 Abs. 1, b) | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 2 Abs. 1, d) | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 2 Abs. 1, e) | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 2 Abs. 1, f) | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Titel 2.1 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 6 Abs. 3 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 10a<sup>bis</sup> | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Titel 2.2 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 10b | Titel geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 10b Abs. 1 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 10c | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 10d | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 10e | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 10f | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 10g | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 10h | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 10i | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 10j | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 10k | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 11 Abs. 2 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 11 Abs. 4 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 11 Abs. 5 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 12a | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 14 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 14 Abs. 1<sup>ter</sup> | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 14 Abs. 1<sup>quater</sup> | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 14 Abs. 1<sup>quinquies</sup> | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 14 Abs. 2 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 16 | Titel geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 16 Abs. 1 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 16 Abs. 2 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 16a | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 16b | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 16c | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 17 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 19 Abs. 2 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 21 Abs. 1 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 21 Abs. 1, a) | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 21 Abs. 1, b) | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 21 Abs. 2 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 21 Abs. 3 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 21 Abs. 4 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 24a | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 27 | Titel geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 27 Abs. 1 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 27 Abs. 2 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 27 Abs. 3 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 28 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 29 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 30 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 31 Abs. 1 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 31 Abs. 2 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 31 Abs. 3 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 31 Abs. 4 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 31 Abs. 5 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 32a | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 33 Abs. 1 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 33 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 33 Abs. 2 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 33 Abs. 3 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 33 Abs. 4 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 33 Abs. 5 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 34 Abs. 1 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 34 Abs. 4 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 38 Abs. 1 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Titel 4 | geändert | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. 45 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Titel T0 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. T0-1 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Titel T2 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 09.09.2016 | 15.04.2019 | Art. T2-1 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| 13.02.2025 | 01.01.2026 | Art. 9a | eingefügt | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 9b | eingefügt | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 9c | eingefügt | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 9d | eingefügt | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 9e | eingefügt | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 26 Abs. 4 | eingefügt | RO/AGS 2025-118 |
+| 13.02.2025 | 01.01.2026 | Art. 26 Abs. 5 | eingefügt | RO/AGS 2025-118 |
+| 10.09.2026 | 10.09.2026 | Art. 10j Abs. 3 | geändert | RO/AGS 2026-116 |
+| 10.09.2026 | 10.09.2026 | Art. 10j Abs. 3<sup>bis</sup> | eingefügt | RO/AGS 2026-116 |
+| 10.09.2026 | 10.09.2026 | Titel 2.3 | eingefügt | RO/AGS 2026-116 |
+| 10.09.2026 | 10.09.2026 | Art. 10l | eingefügt | RO/AGS 2026-116 |
+| 10.09.2026 | 10.09.2026 | Art. 10m | eingefügt | RO/AGS 2026-116 |
+| 10.09.2026 | 10.09.2026 | Art. 10n | eingefügt | RO/AGS 2026-116 |
+| 10.09.2026 | 10.09.2026 | Art. 10o | eingefügt | RO/AGS 2026-116 |
+| 10.09.2026 | 10.09.2026 | Art. 10p | eingefügt | RO/AGS 2026-116 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 23.01.1987 | 01.01.1989 | Erstfassung | RO/AGS 1988 f 1, 201 \| d 1, 211 |
+| Titel 1 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 1 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 1 Abs. 2 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 2 Abs. 1, a) | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 2 Abs. 1, b) | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 2 Abs. 1, d) | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 2 Abs. 1, d) | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 2 Abs. 1, e) | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 2 Abs. 1, e) | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 2 Abs. 1, f) | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 3 Abs. 2 | 13.03.2014 | 01.01.2015 | aufgehoben | BO/Abl. 15/2014, 47/2014 |
+| Art. 3a | 01.12.1998 | 01.06.1999 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 3b | 13.03.2014 | 01.01.2015 | eingefügt | BO/Abl. 15/2014, 47/2014 |
+| Titel 2.1 | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 4 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 4 Abs. 2 | 13.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014, 47/2014 |
+| Art. 5 | 13.03.2014 | 01.01.2015 | totalrevidiert | BO/Abl. 15/2014, 47/2014 |
+| Art. 5 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 6 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 6 Abs. 1 | 13.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014, 47/2014 |
+| Art. 6 Abs. 3 | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 7 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 7 Abs. 1 | 13.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014, 47/2014 |
+| Art. 7 Abs. 2 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 7 Abs. 2 | 13.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014, 47/2014 |
+| Art. 7 Abs. 3 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 7 Abs. 3 | 13.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014, 47/2014 |
+| Art. 7 Abs. 4 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 7 Abs. 4 | 13.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014, 47/2014 |
+| Art. 8 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 8 Abs. 2 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 8 Abs. 2 | 13.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014, 47/2014 |
+| Art. 8 Abs. 2<sup>bis</sup> | 13.03.2014 | 01.01.2015 | eingefügt | BO/Abl. 15/2014, 47/2014 |
+| Art. 8 Abs. 3 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 9 Abs. 2 | 13.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014, 47/2014 |
+| Art. 9a | 13.02.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-118 |
+| Art. 9b | 13.02.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-118 |
+| Art. 9c | 13.02.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-118 |
+| Art. 9d | 13.02.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-118 |
+| Art. 9e | 13.02.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-118 |
+| Art. 10 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 10 Abs. 2 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 10 Abs. 2 | 13.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014, 47/2014 |
+| Art. 10 Abs. 3 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 10 Abs. 3 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
+| Art. 10 Abs. 4 | 01.12.1998 | 01.06.1999 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 10a | 01.12.1998 | 01.06.1999 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 10a<sup>bis</sup> | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Titel 2.2 | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 10b | 13.11.1995 | 01.05.1996 | eingefügt | RO/AGS 1996 f 54, 485 \| d 55, 492 |
+| Art. 10b | 09.09.2016 | 15.04.2019 | Titel geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 10b Abs. 1 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 10c | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 10d | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 10e | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 10f | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 10g | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 10h | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 10i | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 10j | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 10j Abs. 3 | 10.09.2026 | 10.09.2026 | geändert | RO/AGS 2026-116 |
+| Art. 10j Abs. 3<sup>bis</sup> | 10.09.2026 | 10.09.2026 | eingefügt | RO/AGS 2026-116 |
+| Art. 10k | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Titel 2.3 | 10.09.2026 | 10.09.2026 | eingefügt | RO/AGS 2026-116 |
+| Art. 10l | 10.09.2026 | 10.09.2026 | eingefügt | RO/AGS 2026-116 |
+| Art. 10m | 10.09.2026 | 10.09.2026 | eingefügt | RO/AGS 2026-116 |
+| Art. 10n | 10.09.2026 | 10.09.2026 | eingefügt | RO/AGS 2026-116 |
+| Art. 10o | 10.09.2026 | 10.09.2026 | eingefügt | RO/AGS 2026-116 |
+| Art. 10p | 10.09.2026 | 10.09.2026 | eingefügt | RO/AGS 2026-116 |
+| Art. 11 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 11 Abs. 2 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 11 Abs. 3 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 11 Abs. 4 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 11 Abs. 5 | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 12 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 12 Abs. 3 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 12 Abs. 4 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 12a | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 13 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 13 Abs. 3 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 14 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 14 Abs. 1<sup>bis</sup> | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 14 Abs. 1<sup>ter</sup> | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 14 Abs. 1<sup>quater</sup> | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 14 Abs. 1<sup>quinquies</sup> | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 14 Abs. 2 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 14 Abs. 2 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 14 Abs. 3 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 14 Abs. 4 | 01.12.1998 | 01.06.1999 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 15 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 15 Abs. 2 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 15 Abs. 3 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 15 Abs. 3, a) | 01.12.1998 | 01.06.1999 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 15 Abs. 3, b) | 01.12.1998 | 01.06.1999 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 15 Abs. 4 | 01.12.1998 | 01.06.1999 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 15 Abs. 5 | 01.12.1998 | 01.06.1999 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 16 | 09.09.2016 | 15.04.2019 | Titel geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 16 Abs. 1 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 16 Abs. 2 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 16a | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 16b | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 16c | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 17 Abs. 1<sup>bis</sup> | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 17 Abs. 3 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 18 Abs. 3 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 19 | 01.12.1998 | 01.06.1999 | totalrevidiert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 19 Abs. 2 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 20 | 01.12.1998 | 01.06.1999 | totalrevidiert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 20 | 13.03.2014 | 01.01.2015 | totalrevidiert | BO/Abl. 15/2014, 47/2014 |
+| Art. 20a | 13.03.2014 | 01.01.2015 | eingefügt | BO/Abl. 15/2014, 47/2014 |
+| Art. 21 Abs. 1 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 21 Abs. 1, a) | 09.09.2016 | 15.04.2019 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| Art. 21 Abs. 1, b) | 09.09.2016 | 15.04.2019 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| Art. 21 Abs. 2 | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 21 Abs. 3 | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 21 Abs. 4 | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 22 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 22 Abs. 1, a) | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 22 Abs. 1, b) | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 22 Abs. 2 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 24a | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 25 | 01.12.1998 | 01.06.1999 | totalrevidiert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 26 Abs. 4 | 13.02.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-118 |
+| Art. 26 Abs. 5 | 13.02.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-118 |
+| Art. 27 | 09.09.2016 | 15.04.2019 | Titel geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 27 Abs. 1 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 27 Abs. 2 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 27 Abs. 2 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 27 Abs. 3 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 28 | 01.12.1998 | 01.06.1999 | totalrevidiert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 28 | 09.09.2016 | 15.04.2019 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| Art. 29 | 01.12.1998 | 01.06.1999 | totalrevidiert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 29 | 09.09.2016 | 15.04.2019 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| Art. 30 | 01.12.1998 | 01.06.1999 | totalrevidiert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 30 | 09.09.2016 | 15.04.2019 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| Art. 31 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 31 Abs. 1 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 31 Abs. 2 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 31 Abs. 3 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 31 Abs. 4 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 31 Abs. 5 | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 32 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 32 Abs. 2 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 32a | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 33 Abs. 1 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 33 Abs. 1<sup>bis</sup> | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 33 Abs. 2 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 33 Abs. 2 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 33 Abs. 3 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 33 Abs. 4 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 33 Abs. 4 | 09.09.2016 | 15.04.2019 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| Art. 33 Abs. 5 | 01.12.1998 | 01.06.1999 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 33 Abs. 5 | 09.09.2016 | 15.04.2019 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| Art. 34 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 34 Abs. 1 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 34 Abs. 4 | 01.12.1998 | 01.06.1999 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 34 Abs. 4 | 12.11.2009 | 01.01.2010 | geändert | BO/Abl. 1/2010 |
+| Art. 34 Abs. 4 | 09.09.2016 | 15.04.2019 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| Art. 36 | 01.12.1998 | 01.06.1999 | Titel geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 37 Abs. 4 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 38 Abs. 1 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 38 Abs. 2 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. 38 Abs. 3 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Titel 3.4 | 08.02.1996 | 01.01.1997 | aufgehoben | RO/AGS 1996 f 82, 535 \| d 84, 543 |
+| Art. 41 | 08.02.1996 | 01.01.1997 | aufgehoben | RO/AGS 1996 f 82, 535 \| d 84, 543 |
+| Art. 42 | 08.02.1996 | 01.01.1997 | aufgehoben | RO/AGS 1996 f 82, 535 \| d 84, 543 |
+| Art. 43 | 08.02.1996 | 01.01.1997 | aufgehoben | RO/AGS 1996 f 82, 535 \| d 84, 543 |
+| Titel 4 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
+| Art. 45 | 09.09.2016 | 15.04.2019 | aufgehoben | RO/AGS 2019-023, 2019-024 |
+| Titel T0 | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. T0-1 | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Titel T1 | 01.12.1998 | 01.06.1999 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Art. T1-1 | 01.12.1998 | 01.06.1999 | eingefügt | RO/AGS 1999 f 19, 346 \| d 19, 353 |
+| Titel T2 | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. T2-1 | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
