@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "701.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Raumplanung"
 lang: "de"
-version: "2026-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/701.1/versions/3554/show_as_json"
+version: "2026-09-10"
+source: "https://lex.vs.ch/api/fr/texts_of_law/701.1/versions/3655/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19251"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zum Bundesgesetz über die Raumplanung
 
 (kRPG)
 
-vom 23.01.1987 (Stand 01.01.2026)
+vom 23.01.1987 (Stand 10.09.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -252,7 +252,9 @@ beschliesst:
 
 <sup>2</sup> Der Ertrag der Mehrwertabgabe im Fall von Artikel 10c Absatz 1 Buchstabe c geht an die betreffende Gemeinde.
 
-<sup>3</sup> Er wird primär für die Finanzierung der Entschädigungen aufgrund materieller Enteignung und anderer Massnahmen im Sinne von Artikel 3 RPG verwendet.
+<sup>3</sup> Er wird für die Finanzierung der Entschädigungen aufgrund materieller Enteignung sowie die Finanzierung der Abbruchprämie und anderer Massnahmen im Sinne von Artikel 3 RPG verwendet. \*
+
+<sup>3<sup>bis</sup></sup> Reichen die Mittel des Fonds nicht aus, können die für die Finanzierung der Abbruchprämie erforderlichen Mittel dem ordentlichen Budget entnommen werden. Die Mittel des kantonalen Fonds, die den Bedarf für Entschädigungen bei materieller Enteignung und für andere Massnahmen im Sinne von Artikel 3 RPG übersteigen, werden zum Ausgleich der vom Kanton für die Abbruchprämien bereitgestellten Mittel verwendet. \*
 
 <sup>4</sup> Die Einnahmen aus der Erhebung fliessen in einen spezifischen kantonalen beziehungsweise kommunalen Ausgleichsfonds.
 
@@ -267,6 +269,42 @@ beschliesst:
 <sup>3</sup> Die Entschädigung wird zu 50 Prozent durch den Kanton über den kantonalen Fonds und zu 50 Prozent durch die betreffende Gemeinde geleistet.
 
 <sup>4</sup> Im Übrigen ist das Enteignungsgesetz anwendbar.
+
+## 2.3 Abbruchprämie \*
+
+###### Art. 10l \* Grundsatz
+
+<sup>1</sup> Der Kanton zahlt eine Prämie, wenn rechtmässig erstellte Bauten und Anlagen ausserhalb der Bauzone abgerissen werden, sofern der geplante Abbruch dem Zweck dient, die Zahl der Gebäude und die Bodenversiegelung ausserhalb der Bauzone zu stabilisieren.
+
+<sup>2</sup> Die Prämie wird nur für Abbrucharbeiten vergeben, für die bei der zuständigen Baubehörde ein Baugesuch nach dem 1. Juli 2026 eingereicht wurde.
+
+<sup>3</sup> Für Bauten und Versiegelungen mit einer Fläche von weniger als 6 m² besteht kein Anspruch auf eine Prämie.
+
+###### Art. 10m \* Art und Höhe der Prämie
+
+<sup>1</sup> Die Prämie wird auf der Grundlage von Pauschalbeträgen berechnet, die je nach Art der abgerissenen Baute und Anlage auf einem Betrag pro m² oder m³ basieren.
+
+<sup>2</sup> Die Beträge werden in einer Verordnung des Staatsrates festgelegt. Sie werden entsprechend dem Baupreisindex (Genferseeregion) angepasst.
+
+###### Art. 10n \* Grundsatzentscheid über die Prämie
+
+<sup>1</sup> Das Prämiengesuch ist zusammen mit dem Gesuch für die Abbruchbewilligung bei der zuständigen Baubehörde einzureichen, die über die Vergabe oder Verweigerung der Prämie sowie deren Höhe entscheidet.
+
+<sup>2</sup> Dem Gesuch sind folgende Dokumente beizulegen:
+
+- a) die nach dem Baurecht erforderlichen Unterlagen;
+- b) der Situationsplan des Geometers mit den verschiedenen Nutzungen und Flächen oder Volumen. Unter Nutzung versteht man die Aussenanlagen, Nebengebäude, die Baute oder Anlage sowie die Zufahrten;
+- c) alle weiteren von der zuständigen Behörde geforderten Dokumente.
+
+###### Art. 10o \* Konformitätsbescheinigung und Auszahlung der Prämie
+
+<sup>1</sup> Mit der Meldung der Beendigung der Bauarbeiten reicht der Gesuchsteller einen Fotobericht sowie eine vom Eigentümer ausgestellte Konformitätsbescheinigung für den Abbruch ein.
+
+<sup>2</sup> Nach Erhalt der Konformitätsbescheinigung überweist die für die Raumplanung zuständige Dienststelle, die auch für die Verwaltung des kantonalen Ausgleichsfonds verantwortlich ist, den festgelegten Betrag an den Gesuchsteller.
+
+###### Art. 10p \* Veränderungsbilanz
+
+<sup>1</sup> Jede abgebrochene Baute oder Anlage wird von der für die Raumplanung zuständigen Dienststelle in der Veränderungsbilanz erfasst.
 
 # 3 Aufgaben der Gemeinden
 
@@ -859,6 +897,14 @@ CSW RO/AGS 1988 f 1, 201 | d 1, 211
 | 13.02.2025 | 01.01.2026 | Art. 9e | eingefügt | RO/AGS 2025-118 |
 | 13.02.2025 | 01.01.2026 | Art. 26 Abs. 4 | eingefügt | RO/AGS 2025-118 |
 | 13.02.2025 | 01.01.2026 | Art. 26 Abs. 5 | eingefügt | RO/AGS 2025-118 |
+| 10.09.2026 | 10.09.2026 | Art. 10j Abs. 3 | geändert | RO/AGS 2026-116 |
+| 10.09.2026 | 10.09.2026 | Art. 10j Abs. 3<sup>bis</sup> | eingefügt | RO/AGS 2026-116 |
+| 10.09.2026 | 10.09.2026 | Titel 2.3 | eingefügt | RO/AGS 2026-116 |
+| 10.09.2026 | 10.09.2026 | Art. 10l | eingefügt | RO/AGS 2026-116 |
+| 10.09.2026 | 10.09.2026 | Art. 10m | eingefügt | RO/AGS 2026-116 |
+| 10.09.2026 | 10.09.2026 | Art. 10n | eingefügt | RO/AGS 2026-116 |
+| 10.09.2026 | 10.09.2026 | Art. 10o | eingefügt | RO/AGS 2026-116 |
+| 10.09.2026 | 10.09.2026 | Art. 10p | eingefügt | RO/AGS 2026-116 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -925,7 +971,15 @@ CSW RO/AGS 1988 f 1, 201 | d 1, 211
 | Art. 10h | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
 | Art. 10i | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
 | Art. 10j | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Art. 10j Abs. 3 | 10.09.2026 | 10.09.2026 | geändert | RO/AGS 2026-116 |
+| Art. 10j Abs. 3<sup>bis</sup> | 10.09.2026 | 10.09.2026 | eingefügt | RO/AGS 2026-116 |
 | Art. 10k | 09.09.2016 | 15.04.2019 | eingefügt | RO/AGS 2019-023, 2019-024 |
+| Titel 2.3 | 10.09.2026 | 10.09.2026 | eingefügt | RO/AGS 2026-116 |
+| Art. 10l | 10.09.2026 | 10.09.2026 | eingefügt | RO/AGS 2026-116 |
+| Art. 10m | 10.09.2026 | 10.09.2026 | eingefügt | RO/AGS 2026-116 |
+| Art. 10n | 10.09.2026 | 10.09.2026 | eingefügt | RO/AGS 2026-116 |
+| Art. 10o | 10.09.2026 | 10.09.2026 | eingefügt | RO/AGS 2026-116 |
+| Art. 10p | 10.09.2026 | 10.09.2026 | eingefügt | RO/AGS 2026-116 |
 | Art. 11 Abs. 1 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
 | Art. 11 Abs. 2 | 09.09.2016 | 15.04.2019 | geändert | RO/AGS 2019-023, 2019-024 |
 | Art. 11 Abs. 3 | 01.12.1998 | 01.06.1999 | geändert | RO/AGS 1999 f 19, 346 \| d 19, 353 |
