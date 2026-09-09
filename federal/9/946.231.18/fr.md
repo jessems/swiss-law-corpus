@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordonnance du 25 mai 2005 instituant des mesures à l'encontre du Soudan"
 lang: "fr"
-version: "2026-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20260811/fr/xml/fedlex-data-admin-ch-eli-cc-2005-371-20260811-fr-xml.xml"
+version: "2026-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20260910/fr/xml/fedlex-data-admin-ch-eli-cc-2005-371-20260910-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre du Soudan
 
-du 25 mai 2005 (État le 11 août 2026)
+du 25 mai 2005 (État le 10 septembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -21,9 +21,20 @@ vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)[^1],<br>en exéc
 
 arrête:
 
-# Section 1 Mesures de coercition
+# Section 1 Définition[^4]
 
-###### Art. 1 Interdiction de fournir des biens d’équipement militaires et du matériel connexe
+###### Art. 1[^5]
+
+Au sens de la présente ordonnance, on entend par:
+
+- a*.*[^6] *avoirs*: tous les actifs financiers, y compris le numéraire, les chèques, les créances monétaires, les lettres de change, les mandats ou autres moyens de paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les transferts de propriété à fin de garantie, les documents de titrisation de parts à des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
+- b. *gel des avoirs:*le fait d’empêcher toute action permettant la gestion ou l’utilisation des avoirs, à l’exception des actions administratives normales effectuées par des instituts financiers;
+- c. *ressources économiques:*les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
+- d. *gel des ressources économiques:*toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière que ce soit, y compris par leur vente, leur location ou leur hypothèque.
+
+# Section 1a Mesures de coercition[^7]
+
+###### Art. 1a[^8] Interdiction de fournir des biens d’équipement militaires et du matériel connexe
 
 <sup>1</sup> La fourniture, la vente, le transit ainsi que le courtage à destination du Soudan de biens d’équipement militaires de toute sorte, y compris d’armes et de munitions, de véhicules et d’équipement militaires, de matériels paramilitaires, de même que leurs accessoires et pièces de rechange, sont interdits.
 
@@ -39,7 +50,25 @@ Le Secrétariat d’État à l’économie (SECO) peut, après consultation des 
 - d. pour la fourniture de vêtements de protection (p.ex. des gilets pare-balles) pour l’usage du personnel des Nations Unies, des représentants des médias et des agents humanitaires;
 - e. à l’appui de la mise en œuvre de l’Accord de paix global de Nairobi du 9 janvier 2005.
 
-<sup>4</sup> Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens[^4] et de la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^5] sont réservées.
+<sup>4</sup> Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens[^9] et de la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^10] sont réservées.
+
+###### Art. 1b[^11] Or
+
+<sup>1</sup> L’achat d’or visé à l’annexe 3 originaire et exporté du Soudan après le 9 septembre 2026 ainsi que l’importation, le transit et le transport de cet or en Suisse et par la Suisse sont interdits.
+
+<sup>2</sup> La fourniture de services de toute sorte, y compris les services financiers, les services de courtage, l’assistance technique et l’octroi de moyens financiers, en lien avec l’achat, l’importation, le transit et le transport en Suisse et par la Suisse des biens visés à l’al. 1 ou en lien avec la fourniture, la fabrication ou l’utilisation desdits biens sont interdits.
+
+<sup>3</sup> Les interdictions prévues aux al. 1 et 2 ne s’appliquent pas aux biens qui sont nécessaires aux activités officielles de représentations diplomatiques ou consulaires de la Suisse ou de ses partenaires au Soudan ou d’organisations internationales jouissant d’immunités conformément au droit international.
+
+###### Art. 1c[^12] Biens destinés à l’extraction d’or ou à l’exploitation d’or
+
+<sup>1</sup> La vente, la livraison, l’exportation et le transit des biens destinés à l’extraction d’or ou à l’exploitation d’or visés à l’annexe 4 à destination du Soudan ou aux fins d’une utilisation dans ce pays sont interdits.
+
+<sup>2</sup> La fourniture de services de toute sorte, y compris les services financiers, les services de courtage, l’assistance technique et l’octroi de moyens financiers, en lien avec la vente, la livraison, l’exportation et le transit des biens visés à l’al. 1 à destination du Soudan ou aux fins d’une utilisation dans ce pays ou en lien avec la fourniture, la fabrication, l’entretien ou l’utilisation desdits biens au Soudan sont interdits.
+
+<sup>3</sup> Les interdictions prévues aux al. 1 et 2 ne s’appliquent pas aux biens destinés à des activités humanitaires, à la gestion des urgences de santé publique, à la prévention ou à l’atténuation à titre urgent d’un événement susceptible d’avoir des effets graves et importants sur la santé et la sécurité humaines ou sur l’environnement, ou à la maîtrise des catastrophes naturelles.
+
+<sup>4</sup> Le régime du permis pour les biens utilisables à des fins civiles et militaires visés à l’art. 3 de l’ordonnance du 3 juin 2016 sur le contrôle des biens (OCB)[^13] s’applique également aux exceptions prévues à l’al. 3.
 
 ###### Art. 2 Gel des avoirs et des ressources économiques
 
@@ -49,9 +78,9 @@ Sont gelés les avoirs et les ressources économiques qui sont la propriété ou
 
 - a. des personnes physiques, entreprises et entités citées aux annexes 1 et 2;
 - b. des personnes physiques, entreprises et entités agissant au nom ou selon les instructions des personnes physiques, entreprises et entités visées à la let. a;
-- c. des entreprises et entités qui sont la propriété ou sous le contrôle des personnes physiques, entreprises et entités visées à la let. a ou b.[^6]
+- c. des entreprises et entités qui sont la propriété ou sous le contrôle des personnes physiques, entreprises et entités visées à la let. a ou b.[^14]
 
-<sup>2</sup> Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités visées à l’al. 1 ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.[^7]
+<sup>2</sup> Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités visées à l’al. 1 ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.[^15]
 
 <sup>3</sup>
 
@@ -62,9 +91,9 @@ L’interdiction prévue à l’al. 2 ne s’applique pas à l’acheminement de
 - c. les organisations humanitaires dotées du statut d’observateur auprès de l’Assemblée générale des Nations Unies et les membres de ces organisations;
 - d. les organisations non gouvernementales bénéficiant d’un financement bilatéral ou multilatéral qui participent aux plans d’aide humanitaire des Nations Unies, aux plans d’aide aux réfugiés, à d’autres appels à contributions des Nations Unies ou aux structures humanitaires coordonnées par le Bureau de la coordination des affaires humanitaires des Nations Unies (OCHA);
 - e. les employés, bénéficiaires, organes subsidiaires ou partenaires de réalisation des entités mentionnées aux let. a à d, lorsqu’ils agissent en cette qualité;
-- f. tous les autres acteurs tels que déterminés par le comité compétent du Conseil de sécurité des Nations Unies.[^8]
+- f. tous les autres acteurs tels que déterminés par le comité compétent du Conseil de sécurité des Nations Unies.[^16]
 
-<sup>3bis</sup> L’interdiction prévue à l’al. 2 ne s’applique pas à la fourniture d’avoirs ni à la mise à disposition d’avoirs ou de ressources économiques aux personnes physiques, entreprises ou entités citées à l’annexe 2, si cela est nécessaire à l’exécution d’activités humanitaires par des organismes publics ou par des entreprises et entités qui reçoivent des contributions de la Confédération pour l’exécution de ces activités.[^9]
+<sup>3bis</sup> L’interdiction prévue à l’al. 2 ne s’applique pas à la fourniture d’avoirs ni à la mise à disposition d’avoirs ou de ressources économiques aux personnes physiques, entreprises ou entités citées à l’annexe 2, si cela est nécessaire à l’exécution d’activités humanitaires par des organismes publics ou par des entreprises et entités qui reçoivent des contributions de la Confédération pour l’exécution de ces activités.[^17]
 
 <sup>4</sup>
 
@@ -74,7 +103,7 @@ Le SECO peut, exceptionnellement, autoriser le déblocage de certains avoirs ou 
 - b.
   honorer des créances en application:
   - 1. d’une décision arbitrale, ou
-  - 2. d’une décision administrative ou judiciaire rendue ou exécutoire en Suisse, dans un État membre de l’Espace économique européen ou au Royaume-Uni.[^10]
+  - 2. d’une décision administrative ou judiciaire rendue ou exécutoire en Suisse, dans un État membre de l’Espace économique européen ou au Royaume-Uni.[^18]
 
 <sup>4bis</sup>
 
@@ -83,20 +112,13 @@ Il peut, exceptionnellement, autoriser le déblocage de certains avoirs ou resso
 - a. prévenir des cas de rigueur;
 - b. mener des activités humanitaires ou d’autres activités, si ces activités sont nécessaires pour répondre aux besoins essentiels des personnes;
 - c. sauvegarder des intérêts suisses;
-- d. permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires ou d’organisations internationales jouissant d’immunités conformément au droit international.[^11]
+- d. permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires ou d’organisations internationales jouissant d’immunités conformément au droit international.[^19]
 
-<sup>5</sup> Il accorde les dérogations prévues aux al. 4 et 4<sup>bis</sup> après consultation des services compétents du DFAE et du Département fédéral des finances et, le cas échéant, en conformité avec les résolutions pertinentes du Conseil de sécurité des Nations Unies[^12].[^13]
+<sup>5</sup> Il accorde les dérogations prévues aux al. 4 et 4<sup>bis</sup> après consultation des services compétents du DFAE et du Département fédéral des finances et, le cas échéant, en conformité avec les résolutions pertinentes du Conseil de sécurité des Nations Unies[^20].[^21]
 
-###### Art. 3 Définitions
+###### Art. 3[^22]
 
-Au sens de la présente ordonnance, on entend par:
-
-- a*.*[^14] *avoirs*: tous les actifs financiers, y compris le numéraire, les chèques, les créances monétaires, les lettres de change, les mandats ou autres moyens de paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les transferts de propriété à fin de garantie, les documents de titrisation de parts à des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
-- b. *gel des avoirs:*le fait d’empêcher toute action permettant la gestion ou l’utilisation des avoirs, à l’exception des actions administratives normales effectuées par des instituts financiers;
-- c. *ressources économiques:*les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
-- d. *gel des ressources économiques:*toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière que ce soit, y compris par leur vente, leur location ou leur hypothèque.
-
-###### Art. 4[^15] Interdiction d’entrée en Suisse et de transit par la Suisse
+###### Art. 4[^23] Interdiction d’entrée en Suisse et de transit par la Suisse
 
 <sup>1</sup> L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques citées aux annexes 1 et 2.
 
@@ -116,9 +138,9 @@ Le SEM peut, pour des personnes physiques visées à l’annexe 2, accorder des 
 
 <sup>1</sup> Le SECO surveille l’exécution des mesures de coercition selon les art. 1 et 2.
 
-<sup>2</sup> Le SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à l’art. 4.[^16]
+<sup>2</sup> Le SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à l’art. 4.[^24]
 
-<sup>3</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^17].
+<sup>3</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^25].
 
 <sup>4</sup> Sur instructions du SECO, les autorités compétentes prennent les mesures nécessaires pour le gel des ressources économiques, p.ex. la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
 
@@ -130,23 +152,29 @@ Le SEM peut, pour des personnes physiques visées à l’annexe 2, accorder des 
 
 ###### Art. 7 Dispositions pénales
 
-<sup>1</sup> Quiconque viole les dispositions des art. 1, 2 ou 4 est puni conformément à l’art. 9 LEmb.
+<sup>1</sup> Quiconque viole les dispositions des art. 1*a* à 4 est puni conformément à l’art. 9 LEmb.[^26]
 
 <sup>2</sup> Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10 LEmb.
 
 <sup>3</sup> Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
-# Section 3 Reprise automatique de listes et entrée en vigueur[^18]
+# Section 3 Dispositions finales[^27]
 
-###### Art. 7a[^19] Reprise automatique des listes des Nations Unies
+###### Art. 7a[^28] Reprise automatique des listes des Nations Unies
 
 Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe 1) sont reprises automatiquement.
 
-###### Art. 7b[^20] Publication
+###### Art. 7b[^29] Publication
 
 Le contenu des annexes 1 et 2 est publié au Recueil officiel du droit fédéral et au Recueil systématique du droit fédéral uniquement sous la forme d’un renvoi.
 
-###### Art. 8 Entrée en vigueur[^21]
+###### Art. 7c[^30] Dispositions transitoires relatives à la modification du 9 septembre 2026
+
+<sup>1</sup> Pour les biens de la position tarifaire 2837 11 visés à l’annexe 4, les interdictions prévues à l’art. 1*c*, al. 1 et 2, ne s’appliquent pas à l’exécution des contrats conclus avant le 10 septembre 2026 et exécutés avant le 10 mars 2027 ni aux contrats accessoires nécessaires à l’exécution de tels contrats.
+
+<sup>2</sup> Le régime du permis pour les biens utilisables à des fins civiles et militaires visés à l’art. 3 OCB[^31] s’applique également aux exceptions prévues à l’al. 1.
+
+###### Art. 8 Entrée en vigueur[^32]
 
 La présente ordonnance entre en vigueur le 26 mai 2005.
 
@@ -158,37 +186,71 @@ Annexe 1
 
 **Remarque**
 
-1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent[^22].
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent[^33].
 
-2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^23].
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^34].
 
 Annexe 2
 
 (art. 2, al. 1, 4, al. 1 et 3, et 7*b*)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^24]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^35]
+
+Annexe 3
+
+(art. 1*b*, al. 1)
+
+# Or
+
+| Position tarifaire | Désignation |
+|---|---|
+| 7108 | Or (y compris l’or platiné), sous formes brutes ou mi-ouvrées ou en poudre |
+| 7112 91 | Déchets et débris d’or, même de plaqué ou doublé d’or, à l’exclusion des cendres d’orfèvre contenant d’autres métaux précieux |
+| ex 7118 90 | Pièces d’or |
+
+Annexe 4
+
+(art. 1*c*, al. 1)
+
+# Biens destinés à l’extraction d’or ou à l’exploitation d’or
+
+| Position tarifaire | Désignation |
+|---|---|
+| 2805 40 | Mercure |
+| 2837 11 | Cyanures et oxycyanures de sodium |
 
 [^1]: RS 946.231
 [^2]: Les textes des résolutions du Conseil de sécurité des Nations Unies peuvent être consultés à l’adresse suivante: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
 [^3]: Nouvelle teneur selon le ch. I 15 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
-[^4]: RS 946.202
-[^5]: RS 514.51
-[^6]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
-[^8]: Nouvelle teneur selon le ch. I 15 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
-[^9]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
-[^10]: Introduit par le ch. I 15 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes (RO 2023 236). Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
-[^11]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
-[^12]: Les résolutions du Conseil de sécurité des Nations Unies peuvent être consultées sur Internet, à l’adresse suivante: www.un.org/securitycouncil/fr/ > Sanctions > Comité des sanctions > Résolutions.
-[^13]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
-[^14]: Erratum du 25 août 2020 (RO 2020 3607).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 9 sept. 2026, en vigueur depuis le 10 sept. 2026 (RO 2026 462).
+[^5]: Anciennement art. 3.
+[^6]: Erratum du 25 août 2020 (RO 2020 3607).
+[^7]: Introduit par le ch. I de l’O du 9 sept. 2026, en vigueur depuis le 10 sept. 2026 (RO 2026 462).
+[^8]: Anciennement art. 1.
+[^9]: RS 946.202
+[^10]: RS 514.51
+[^11]: Introduit par le ch. I de l’O du 9 sept. 2026, en vigueur depuis le 10 sept. 2026 (RO 2026 462).
+[^12]: Introduit par le ch. I de l’O du 9 sept. 2026, en vigueur depuis le 10 sept. 2026 (RO 2026 462).
+[^13]: RS 946.202.1
+[^14]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
-[^17]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^18]: Nouvelle teneur selon le ch. I 7 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^19]: Introduit par le le ch. I 9 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos (RO 2013 255). Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
-[^20]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
-[^21]: Introduit par le le ch. I 9 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-[^22]: La liste peut être consultée sur Internet, à l’adresse suivante: www.un.org/securitycouncil/fr/ > Organes subsidiaires > Sanctions > Comité des sanctions concernant le Soudan > Matériaux relatifs à la liste de sanctions.
-[^23]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch/seco > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
-[^24]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/413 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^16]: Nouvelle teneur selon le ch. I 15 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
+[^17]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
+[^18]: Introduit par le ch. I 15 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes (RO 2023 236). Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
+[^19]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
+[^20]: Les résolutions du Conseil de sécurité des Nations Unies peuvent être consultées sur Internet, à l’adresse suivante: www.un.org/securitycouncil/fr/ > Sanctions > Comité des sanctions > Résolutions.
+[^21]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
+[^22]: Abrogé par le ch. I de l’O du 9 sept. 2026, avec effet au 10 sept. 2026 (RO 2026 462).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
+[^25]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 9 sept. 2026, en vigueur depuis le 10 sept. 2026 (RO 2026 462).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 9 sept. 2026, en vigueur depuis le 10 sept. 2026 (RO 2026 462).
+[^28]: Introduit par le le ch. I 9 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos (RO 2013 255). Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
+[^29]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 10 avr. 2024 à 18 heures (RO 2024 149).
+[^30]: Introduit par le ch. I de l’O du 9 sept. 2026, en vigueur depuis le 10 sept. 2026 (RO 2026 462).
+[^31]: RS 946.202.1
+[^32]: Introduit par le le ch. I 9 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+[^33]: La liste peut être consultée sur Internet, à l’adresse suivante: www.un.org/securitycouncil/fr/ > Organes subsidiaires > Sanctions > Comité des sanctions concernant le Soudan > Matériaux relatifs à la liste de sanctions.
+[^34]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch/seco > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^35]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/413 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
