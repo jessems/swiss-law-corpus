@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convenzione delle Nazioni Unite del 15 novembre 2000 contro la criminalità organizzata transnazionale"
 lang: "it"
-version: "2025-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20250507/it/xml/fedlex-data-admin-ch-eli-cc-2006-862-20250507-it-xml.xml"
+version: "2026-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20260911/it/xml/fedlex-data-admin-ch-eli-cc-2006-862-20260911-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione delle Nazioni Unite<br>contro la criminalità organizzata transnazio
 
 Conclusa a New York il 15 novembre 2000<br>Approvata dall’Assemblea federale il 23 giugno 2006[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 27 ottobre 2006<br>Entrata in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 7 maggio 2025)
+(Stato 11 settembre 2026)
 
 ###### Art. 1 Scopo
 
@@ -693,7 +693,7 @@ Il segretariato:
 
 (Seguono le firme)
 
-Campo d’applicazione il 7 maggio 2025
+Campo d’applicazione l’11 settembre 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione <br>di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -707,14 +707,14 @@ Campo d’applicazione il 7 maggio 2025
 | Argentina<sup>*</sup> | 19 novembre | 2002 | 29 settembre | 2003 |
 | Armenia | 1° luglio | 2003 | 29 settembre | 2003 |
 | Australia | 27 maggio | 2004 | 26 giugno | 2004 |
-| Austria | 23 settembre | 2004 | 23 ottobre | 2004 |
+| Austria<sup>**</sup> | 23 settembre | 2004 | 23 ottobre | 2004 |
 | Azerbaigian<sup>*</sup> | 30 ottobre | 2003 | 29 novembre | 2003 |
 | Bahamas<sup>*</sup> | 26 settembre | 2008 | 26 ottobre | 2008 |
 | Bahrein<sup>*</sup> | 7 giugno | 2004 A | 7 luglio | 2004 |
 | Bangladesh<sup>*</sup> | 13 luglio | 2011 A | 12 agosto | 2011 |
 | Barbados | 11 novembre | 2014 | 11 dicembre | 2014 |
 | Belarus<sup>*</sup> | 25 giugno | 2003 | 29 settembre | 2003 |
-| Belgio | 11 agosto | 2004 | 10 settembre | 2004 |
+| Belgio<sup>**</sup> | 11 agosto | 2004 | 10 settembre | 2004 |
 | Belize<sup>*</sup> | 26 settembre | 2003 A | 26 ottobre | 2003 |
 | Benin | 30 agosto | 2004 | 29 settembre | 2004 |
 | Bhutan* | 20 febbraio | 2023 A | 22 marzo | 2023 |
@@ -759,12 +759,12 @@ Campo d’applicazione il 7 maggio 2025
 | Etiopia<sup>*</sup> | 23 luglio | 2007 | 22 agosto | 2007 |
 | Figi<sup>*</sup> | 19 settembre | 2017 A | 19 ottobre | 2017 |
 | Filippine | 28 maggio | 2002 | 29 settembre | 2003 |
-| Finlandia | 10 febbraio | 2004 | 11 marzo | 2004 |
-| Francia | 29 ottobre | 2002 | 29 settembre | 2003 |
+| Finlandia<sup>**</sup> | 10 febbraio | 2004 | 11 marzo | 2004 |
+| Francia<sup>**</sup> | 29 ottobre | 2002 | 29 settembre | 2003 |
 | Gabon | 15 dicembre | 2004 A | 14 gennaio | 2005 |
 | Gambia | 5 maggio | 2003 | 29 settembre | 2003 |
 | Georgia | 5 settembre | 2006 | 5 ottobre | 2006 |
-| Germania | 14 giugno | 2006 | 14 luglio | 2006 |
+| Germania<sup>**</sup> | 14 giugno | 2006 | 14 luglio | 2006 |
 | Ghana | 21 agosto | 2012 A | 20 settembre | 2012 |
 | Giamaica | 29 settembre | 2003 | 29 ottobre | 2003 |
 | Giappone | 11 luglio | 2017 | 10 agosto | 2017 |
@@ -781,9 +781,11 @@ Campo d’applicazione il 7 maggio 2025
 | Honduras | 2 dicembre | 2003 | 1° gennaio | 2004 |
 | India<sup>*</sup> | 5 maggio | 2011 | 4 giugno | 2011 |
 | Indonesia<sup>*</sup> | 20 aprile | 2009 | 20 maggio | 2009 |
+| Iran<sup>*</sup> | 6 agosto | 2025 | 5 settembre | 2025 |
 | Iraq | 17 marzo | 2008 A | 16 aprile | 2008 |
 | Irlanda | 17 giugno | 2010 | 17 luglio | 2010 |
 | Islanda | 13 maggio | 2010 | 12 giugno | 2010 |
+| Isole Salomone | 27 agosto | 2026 A | 26 settembre | 2026 |
 | Israele<sup>*</sup> | 27 dicembre | 2006 | 26 gennaio | 2007 |
 | Italia | 2 agosto | 2006 | 1° settembre | 2006 |
 | Kazakistan | 31 luglio | 2008 | 30 agosto | 2008 |
@@ -798,7 +800,7 @@ Campo d’applicazione il 7 maggio 2025
 | Liberia | 22 settembre | 2004 A | 22 ottobre | 2004 |
 | Libia | 18 giugno | 2004 | 18 luglio | 2004 |
 | Liechtenstein | 20 febbraio | 2008 | 21 marzo | 2008 |
-| Lituania<sup>*</sup> | 9 maggio | 2002 | 29 settembre | 2003 |
+| Lituania<sup>* **</sup> | 9 maggio | 2002 | 29 settembre | 2003 |
 | Lussemburgo | 12 maggio | 2008 | 11 giugno | 2008 |
 | Macedonia del Nord<sup>*</sup> | 12 gennaio | 2005 | 11 febbraio | 2005 |
 | Madagascar | 15 settembre | 2005 | 15 ottobre | 2005 |
@@ -841,10 +843,10 @@ Campo d’applicazione il 7 maggio 2025
 | Panama<sup>*</sup> | 18 agosto | 2004 | 17 settembre | 2004 |
 | Paraguay | 22 settembre | 2004 | 22 ottobre | 2004 |
 | Perù | 23 gennaio | 2002 | 29 settembre | 2003 |
-| Polonia | 12 novembre | 2001 | 29 settembre | 2003 |
-| Portogallo | 10 maggio | 2004 | 9 giugno | 2004 |
+| Polonia<sup>**</sup> | 12 novembre | 2001 | 29 settembre | 2003 |
+| Portogallo<sup>**</sup> | 10 maggio | 2004 | 9 giugno | 2004 |
 | Qatar<sup>*</sup> | 10 marzo | 2008 A | 9 aprile | 2008 |
-| Regno Unito | 9 febbraio | 2006 | 11 marzo | 2006 |
+| Regno Unito<sup>**</sup> | 9 febbraio | 2006 | 11 marzo | 2006 |
 | Anguilla | 31 luglio | 2015 | 31 luglio | 2015 |
 | Bermuda | 5 agosto | 2014 | 5 agosto | 2014 |
 | Cayman, Isole | 17 maggio | 2012 | 16 giugno | 2012 |
@@ -873,17 +875,17 @@ Campo d’applicazione il 7 maggio 2025
 | Singapore<sup>*</sup> | 28 agosto | 2007 | 27 settembre | 2007 |
 | Siria<sup>*</sup> | 8 aprile | 2009 | 8 maggio | 2009 |
 | Slovacchia<sup>*</sup> | 3 dicembre | 2003 | 2 gennaio | 2004 |
-| Slovenia | 21 maggio | 2004 | 20 giugno | 2004 |
+| Slovenia<sup>**</sup> | 21 maggio | 2004 | 20 giugno | 2004 |
 | Somalia* | 25 marzo | 2025 A | 24 aprile | 2025 |
 | Spagna<sup>*</sup> | 1° marzo | 2002 | 29 settembre | 2003 |
 | Sri Lanka | 22 settembre | 2006 | 22 ottobre | 2006 |
-| Stati Uniti<sup>*</sup> | 3 novembre | 2005 | 3 dicembre | 2005 |
+| Stati Uniti<sup>*</sup> <sup>**</sup> | 3 novembre | 2005 | 3 dicembre | 2005 |
 | Sudafrica<sup>*</sup> | 20 febbraio | 2004 | 21 marzo | 2004 |
 | Sudan | 10 dicembre | 2004 | 9 gennaio | 2005 |
 | Sudan del Sud | 20 ottobre | 2023 A | 19 novembre | 2023 |
 | Suriname | 25 maggio | 2007 A | 24 giugno | 2007 |
-| Svezia | 30 aprile | 2004 | 30 maggio | 2004 |
-| Svizzera | 27 ottobre | 2006 | 26 novembre | 2006 |
+| Svezia<sup>**</sup> | 30 aprile | 2004 | 30 maggio | 2004 |
+| Svizzera<sup>**</sup> | 27 ottobre | 2006 | 26 novembre | 2006 |
 | Tagikistan | 8 luglio | 2002 | 29 settembre | 2003 |
 | Tanzania | 24 maggio | 2006 | 23 giugno | 2006 |
 | Thailandia<sup>*</sup> | 17 ottobre | 2013 | 16 novembre | 2013 |
@@ -897,7 +899,7 @@ Campo d’applicazione il 7 maggio 2025
 | Ucraina<sup>*</sup> | 21 maggio | 2004 | 20 giugno | 2004 |
 | Uganda | 9 marzo | 2005 | 8 aprile | 2005 |
 | Ungheria | 22 dicembre | 2006 | 21 gennaio | 2007 |
-| Unione europea<sup>*</sup> | 21 maggio | 2004 | 20 giugno | 2004 |
+| Unione europea (UE)<sup>*</sup> <sup>**</sup> | 21 maggio | 2004 | 20 giugno | 2004 |
 | Uruguay | 4 marzo | 2005 | 3 aprile | 2005 |
 | Uzbekistan<sup>*</sup> | 9 dicembre | 2003 | 8 gennaio | 2004 |
 | Vanuatu | 4 gennaio | 2006 A | 3 febbraio | 2006 |
@@ -906,10 +908,7 @@ Campo d’applicazione il 7 maggio 2025
 | Yemen<sup>*</sup> | 8 febbraio | 2010 | 10 marzo | 2010 |
 | Zambia | 24 aprile | 2005 A | 24 maggio | 2005 |
 | Zimbabwe | 12 dicembre | 2007 | 11 gennaio | 2008 |
-| * Riserve e dichiarazioni.<br>Nel campo d’applicazione qui sopra le notifiche degli Stati Parte trasmesse attraverso le autorità centrali conformemente all’art. 18 para. 13 nonché le notifiche conformemente agli art. 5 para. 3, 16 para. 5*a* e 5*b*, 18 para. 14 e art. 31 para. 6 non sono contrassegnate con *.Le riserve, le dichiarazioni e le notifiche degli Stati parte ai citati articoli non sono <br>pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> La Conv. non vale per la Groenlandia né per le Isole Faeröer. |  |  |  |  |
-| <sup>b</sup> La Conv. non vale per il Tokelau. |  |  |  |  |
-| <sup>c</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Nel campo d’applicazione qui sopra le notifiche degli Stati Parte trasmesse attraverso le autorità centrali conformemente all’art. 18 para. 13 nonché le notifiche conformemente agli art. 5 para. 3, 16 para. 5*a* e 5*b*, 18 para. 14 e art. 31 para. 6 non sono contrassegnate con *.Le riserve, le dichiarazioni e le notifiche degli Stati parte ai citati articoli non sono <br>pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non vale per la Groenlandia né per le Isole Faeröer.<sup>b</sup> La Conv. non vale per il Tokelau.<sup>c</sup> Per il Regno in Europa. |  |  |  |  |
 
 Notifica secondo l’articolo 18
 
