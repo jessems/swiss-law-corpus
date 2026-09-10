@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2025-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20250507/fr/xml/fedlex-data-admin-ch-eli-cc-2006-862-20250507-fr-xml.xml"
+version: "2026-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20260911/fr/xml/fedlex-data-admin-ch-eli-cc-2006-862-20260911-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 27 octobre 2006
 
 Entrée en vigueur pour la Suisse le 26 novembre 2006
 
-(État le 7 mai 2025)
+(État le 11 septembre 2026)
 
 ###### Art. 1 Objet
 
@@ -213,7 +213,7 @@ Dans toute la mesure possible dans le cadre de son système juridique national, 
 
 <sup>3.</sup>
 
-Les dispositions de l’art. 18 de la présente Convention s’appliquent *mut**a**tis mutandis* au présent article. Outre les informations visées au par. 15 de l’art. 18, les demandes faites conformément au présent article contiennent:
+Les dispositions de l’art. 18 de la présente Convention s’appliquent *mutatis mutandis* au présent article. Outre les informations visées au par. 15 de l’art. 18, les demandes faites conformément au présent article contiennent:
 
 - a) lorsque la demande relève de l’al. a du par. 1 du présent article, une description des biens à confisquer et un exposé des faits sur lesquels se fonde l’État partie requérant qui permettent à l’État partie requis de faire prononcer une décision de confiscation dans le cadre de son droit interne;
 - b) lorsque la demande relève de l’al. b du par. 1 du présent article, une copie légalement admissible de la décision de confiscation rendue par l’État partie requérant sur laquelle la demande est fondée, un exposé des faits et des informations indiquant dans quelles limites il est demandé d’exécuter la décision;
@@ -699,7 +699,7 @@ Le secrétariat:
 
 (Suivent les signatures)
 
-Champ d’application le 7 mai 2025
+Champ d’application le 11 septembre 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -707,7 +707,7 @@ Champ d’application le 7 mai 2025
 | Afrique du Sud* | 20 février | 2004 | 21 mars | 2004 |
 | Albanie | 21 août | 2002 | 29 septembre | 2003 |
 | Algérie* | 7 octobre | 2002 | 29 septembre | 2003 |
-| Allemagne | 14 juin | 2006 | 14 juillet | 2006 |
+| Allemagne** | 14 juin | 2006 | 14 juillet | 2006 |
 | Andorre* | 22 septembre | 2011 | 22 octobre | 2011 |
 | Angola | 1<sup>er</sup> avril | 2013 | 1<sup>er</sup> mai | 2013 |
 | Antigua-et-Barbuda | 24 juillet | 2002 | 29 septembre | 2003 |
@@ -715,14 +715,14 @@ Champ d’application le 7 mai 2025
 | Argentine* | 19 novembre | 2002 | 29 septembre | 2003 |
 | Arménie | 1<sup>er</sup> juillet | 2003 | 29 septembre | 2003 |
 | Australie | 27 mai | 2004 | 26 juin | 2004 |
-| Autriche | 23 septembre | 2004 | 23 octobre | 2004 |
+| Autriche** | 23 septembre | 2004 | 23 octobre | 2004 |
 | Azerbaïdjan* | 30 octobre | 2003 | 29 novembre | 2003 |
 | Bahamas* | 26 septembre | 2008 | 26 octobre | 2008 |
 | Bahreïn* | 7 juin | 2004 A | 7 juillet | 2004 |
 | Bangladesh* | 13 juillet | 2011 A | 12 août | 2011 |
 | Barbade | 11 novembre | 2014 | 11 décembre | 2014 |
 | Bélarus* | 25 juin | 2003 | 29 septembre | 2003 |
-| Belgique | 11 août | 2004 | 10 septembre | 2004 |
+| Belgique** | 11 août | 2004 | 10 septembre | 2004 |
 | Belize* | 26 septembre | 2003 A | 26 octobre | 2003 |
 | Bénin | 30 août | 2004 | 29 septembre | 2004 |
 | Bhoutan* | 20 février | 2023 A | 22 mars | 2023 |
@@ -763,11 +763,11 @@ Champ d’application le 7 mai 2025
 | Espagne* | 1<sup>er</sup> mars | 2002 | 29 septembre | 2003 |
 | Estonie | 10 février | 2003 | 29 septembre | 2003 |
 | Eswatini | 24 septembre | 2012 | 24 octobre | 2012 |
-| États-Unis* | 3 novembre | 2005 | 3 décembre | 2005 |
+| États-Unis* ** | 3 novembre | 2005 | 3 décembre | 2005 |
 | Éthiopie* | 23 juillet | 2007 | 22 août | 2007 |
 | Fidji* | 19 septembre | 2017 A | 19 octobre | 2017 |
-| Finlande | 10 février | 2004 | 11 mars | 2004 |
-| France | 29 octobre | 2002 | 29 septembre | 2003 |
+| Finlande** | 10 février | 2004 | 11 mars | 2004 |
+| France** | 29 octobre | 2002 | 29 septembre | 2003 |
 | Gabon | 15 décembre | 2004 A | 14 janvier | 2005 |
 | Gambie | 5 mai | 2003 | 29 septembre | 2003 |
 | Géorgie | 5 septembre | 2006 | 5 octobre | 2006 |
@@ -783,8 +783,10 @@ Champ d’application le 7 mai 2025
 | Honduras | 2 décembre | 2003 | 1<sup>er</sup> janvier | 2004 |
 | Hongrie | 22 décembre | 2006 | 21 janvier | 2007 |
 | Îles Marshall | 5 novembre | 2010 A | 5 décembre | 2010 |
+| Îles Salomon | 27 août | 2026 A | 26 septembre | 2026 |
 | Inde* | 5 mai | 2011 | 4 juin | 2011 |
 | Indonésie* | 20 avril | 2009 | 20 mai | 2009 |
+| Iran* | 6 août | 2025 | 5 septembre | 2025 |
 | Iraq | 17 mars | 2008 A | 16 avril | 2008 |
 | Irlande | 17 juin | 2010 | 17 juillet | 2010 |
 | Islande | 13 mai | 2010 | 12 juin | 2010 |
@@ -805,7 +807,7 @@ Champ d’application le 7 mai 2025
 | Libéria | 22 septembre | 2004 A | 22 octobre | 2004 |
 | Libye | 18 juin | 2004 | 18 juillet | 2004 |
 | Liechtenstein | 20 février | 2008 | 21 mars | 2008 |
-| Lituanie* | 9 mai | 2002 | 29 septembre | 2003 |
+| Lituanie* ** | 9 mai | 2002 | 29 septembre | 2003 |
 | Luxembourg | 12 mai | 2008 | 11 juin | 2008 |
 | Macédoine du Nord* | 12 janvier | 2005 | 11 février | 2005 |
 | Madagascar | 15 septembre | 2005 | 15 octobre | 2005 |
@@ -850,14 +852,14 @@ Champ d’application le 7 mai 2025
 | Sint Maarten | 9 septembre | 2010 | 9 septembre | 2010 |
 | Pérou | 23 janvier | 2002 | 29 septembre | 2003 |
 | Philippines | 28 mai | 2002 | 29 septembre | 2003 |
-| Pologne | 12 novembre | 2001 | 29 septembre | 2003 |
-| Portugal | 10 mai | 2004 | 9 juin | 2004 |
+| Pologne** | 12 novembre | 2001 | 29 septembre | 2003 |
+| Portugal** | 10 mai | 2004 | 9 juin | 2004 |
 | Qatar* | 10 mars | 2008 A | 9 avril | 2008 |
 | République centrafricaine | 14 septembre | 2004 A | 14 octobre | 2004 |
 | République dominicaine | 26 octobre | 2006 | 25 novembre | 2006 |
 | République tchèque | 24 septembre | 2013 | 24 octobre | 2013 |
 | Roumanie | 4 décembre | 2002 | 29 septembre | 2003 |
-| Royaume-Uni | 9 février | 2006 | 11 mars | 2006 |
+| Royaume-Uni** | 9 février | 2006 | 11 mars | 2006 |
 | Anguilla | 31 juillet | 2015 | 31 juillet | 2015 |
 | Bermudes | 5 août | 2014 | 5 août | 2014 |
 | Gibraltar | 27 novembre | 2007 | 27 novembre | 2007 |
@@ -883,13 +885,13 @@ Champ d’application le 7 mai 2025
 | Sierra Leone | 12 août | 2014 | 11 septembre | 2014 |
 | Singapour* | 28 août | 2007 | 27 septembre | 2007 |
 | Slovaquie* | 3 décembre | 2003 | 2 janvier | 2004 |
-| Slovénie | 21 mai | 2004 | 20 juin | 2004 |
+| Slovénie** | 21 mai | 2004 | 20 juin | 2004 |
 | Somalie* | 25 mars | 2025 A | 24 avril | 2025 |
 | Soudan | 10 décembre | 2004 | 9 janvier | 2005 |
 | Soudan du Sud | 20 octobre | 2023 A | 19 novembre | 2023 |
 | Sri Lanka | 22 septembre | 2006 | 22 octobre | 2006 |
-| Suède | 30 avril | 2004 | 30 mai | 2004 |
-| Suisse | 27 octobre | 2006 | 26 novembre | 2006 |
+| Suède** | 30 avril | 2004 | 30 mai | 2004 |
+| Suisse** | 27 octobre | 2006 | 26 novembre | 2006 |
 | Suriname | 25 mai | 2007 A | 24 juin | 2007 |
 | Syrie* | 8 avril | 2009 | 8 mai | 2009 |
 | Tadjikistan | 8 juillet | 2002 | 29 septembre | 2003 |
@@ -904,7 +906,7 @@ Champ d’application le 7 mai 2025
 | Turkménistan | 28 mars | 2005 A | 27 avril | 2005 |
 | Turquie | 25 mars | 2003 | 29 septembre | 2003 |
 | Ukraine* | 21 mai | 2004 | 20 juin | 2004 |
-| Union européenne* | 21 mai | 2004 | 20 juin | 2004 |
+| Union européenne* ** | 21 mai | 2004 | 20 juin | 2004 |
 | Uruguay | 4 mars | 2005 | 3 avril | 2005 |
 | Vanuatu | 4 janvier | 2006 A | 3 février | 2006 |
 | Venezuela* | 13 mai | 2002 | 29 septembre | 2003 |
