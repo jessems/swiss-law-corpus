@@ -4,8 +4,8 @@ sr: "281.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/101"
 title: "Ordinanza del DFGP del 9 febbraio 2011 sulla comunicazione per via elettronica nel settore esecuzione"
 lang: "it"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2011-101-20221001-it-xml-3.xml"
+version: "2026-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20260915/it/xml/fedlex-data-admin-ch-eli-cc-2011-101-20260915-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFGP<br>sulla comunicazione per via elettronica <br>nel settore esecuzione[^1]
 
-del 9 febbraio 2011 (Stato 1° ottobre 2022)
+del 9 febbraio 2011 (Stato 15 settembre 2026)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -43,7 +43,7 @@ La presente ordinanza definisce le direttive tecniche e organizzative e il forma
 
 <sup>3</sup> Se i dati sono trasmessi tra le autorità all’interno di una rete protetta (Intranet), i membri della rete interna provvedono affinché i dati personali siano protetti in modo appropriato dagli altri utenti di Intranet e che ogni scambio di dati venga documentato e verbalizzato.
 
-<sup>4</sup> ...[^6]
+<sup>4</sup> …[^6]
 
 ###### Art. 4 Firma elettronica
 
@@ -68,7 +68,7 @@ Lo standard e-LEF obbligatorio è composto:
 - a. dello schema XML per e-LEF, versione 2.2.01 dell’ottobre 2019[^7];
 - b.[^8] delle prescrizioni tecniche e organizzative per lo scambio elettronico di dati nel settore dell’esecuzione, versione 2.2.01 del giugno 2022[^9].[^10]
 
-<sup>3</sup> ...[^11]
+<sup>3</sup> …[^11]
 
 ###### Art. 5a[^12] Richieste provenienti dall’esterno del gruppo e-LEF
 
@@ -86,33 +86,41 @@ Gli uffici d’esecuzione comunicano all’Ufficio federale di giustizia o a un 
 
 - a. il numero di domande di esecuzione presentate secondo lo standard e-LEF;
 - b. il numero di domande di estratto del registro delle esecuzioni presentate secondo lo standard e-LEF;
-- c. i dati statistici secondo il Blue Book, capitolo 9.
+- c.[^15] i dati statistici conformemente al numero 2.9 della sequenza SI del manuale e-LEF[^16].
 
 <sup>2</sup> La richiesta elettronica indica il periodo e i dati da fornire.
 
 <sup>3</sup> I dati devono essere trasmessi per via elettronica entro dieci giorni.
 
-###### Art. 6a Riscossione di emolumenti
+###### Art. 6a[^17] Preparazione e comunicazione dei dati statistici per la riscossione di emolumenti
 
-<sup>1</sup> Gli uffici di esecuzione preparano i dati statistici entro il 5 dicembre dell’anno in questione come base per la riscossione degli emolumenti dovuti per la partecipazione al gruppo e-LEF.
+<sup>1</sup> Gli uffici di esecuzione preparano i dati statistici entro il 30 settembre dell’anno in corso come base per la riscossione degli emolumenti dovuti per la partecipazione al gruppo e-LEF.
 
-<sup>2</sup> La richiesta elettronica è effettuata il primo giorno feriale che segue il 5 dicembre.
+<sup>2</sup> La richiesta elettronica è effettuata il primo giorno feriale che segue il 30 settembre. I dati devono essere comunicati all’Ufficio federale di giustizia per via elettronica entro sette giorni.
+
+###### Art. 6b[^18] Riscossione di emolumenti
+
+<sup>1</sup> L’Ufficio federale di giustizia o un servizio da esso incaricato riscuote gli emolumenti per la partecipazione al gruppo e-LEF. Gli emolumenti sono stabiliti sulla base dei dati statistici degli uffici di esecuzione e di una stima per il periodo dal 1° ottobre al 31 dicembre dell’anno in corso.
+
+<sup>2</sup> La quota di emolumenti basata sulla stima costituisce un acconto. Il suo importo è determinato in base all’esercizio precedente.
+
+<sup>3</sup> La differenza tra i valori stimati e i valori effettivi per il periodo dal 1° ottobre al 31 dicembre è compensata con la riscossione degli emolumenti dell’anno successivo.
 
 # Sezione 4: Partecipazione al gruppo e-LEF
 
 ###### Art. 7 Adesione
 
-<sup>1</sup> Tutti gli uffici di esecuzione devono aderire al gruppo e-LEF.[^15]
+<sup>1</sup> Tutti gli uffici di esecuzione devono aderire al gruppo e-LEF.[^19]
 
-<sup>2</sup> Le persone fisiche e giuridiche possono richiedere di aderire al gruppo e-LEF. Per la richiesta utilizzano il modulo sul sito www.e-lef.ch.[^16]
+<sup>2</sup> Le persone fisiche e giuridiche possono richiedere di aderire al gruppo e-LEF. Per la richiesta utilizzano il modulo sul sito www.e-lef.ch.[^20]
 
-###### Art. 8[^17] Esclusione
+###### Art. 8[^21] Esclusione
 
 L’UFG può escludere dal gruppo e-LEF le persone fisiche e giuridiche che non rispettano gli obblighi sanciti dalla presente ordinanza o che non pagano gli emolumenti dovuti o le spese per la partecipazione al gruppo e-LEF.
 
 # Sezione 5: Disposizioni finali
 
-###### Art. 9[^18] Disposizioni transitorie della modifica del 27 agosto 2020
+###### Art. 9[^22] Disposizioni transitorie della modifica del 27 agosto 2020
 
 <sup>1</sup> Gli uffici di esecuzione adeguano i loro programmi allo standard e-LEF obbligatorio secondo l’articolo 5 capoverso 2 entro il 31 marzo 2021.
 
@@ -124,14 +132,14 @@ L’UFG può escludere dal gruppo e-LEF le persone fisiche e giuridiche che non 
 
 Fino al 30 giugno 2023 gli uffici di esecuzione continuano a essere tenuti a trattare e a rispondere alle richieste inviate conformemente allo standard e-LEF 2.1.01 da persone fisiche e giuridiche che hanno aderito al gruppo e-LEF prima del 31 marzo 2021. Lo standard e-LEF 2.1.01 è composto:
 
-- a. dello schema XML per e-LEF, versione 2.1.01 dell’agosto 2015[^19];
-- b. del Blue Book (Technical Specification e-LEF 2.1.01) del settembre 2017, inclusa l’appendice (XML Reference e-LEF 2.1.01 del settembre 2017)[^20].
+- a. dello schema XML per e-LEF, versione 2.1.01 dell’agosto 2015[^23];
+- b. del Blue Book (Technical Specification e-LEF 2.1.01) del settembre 2017, inclusa l’appendice (XML Reference e-LEF 2.1.01 del settembre 2017)[^24].
 
-###### Art. 9a[^21]
+###### Art. 9a[^25]
 
-###### Art. 9b[^22]
+###### Art. 9b[^26]
 
-###### Art. 9c[^23] Disposizioni transitorie della modifica del 15 agosto 2022
+###### Art. 9c[^27] Disposizioni transitorie della modifica del 15 agosto 2022
 
 Dal 1° ottobre 2022, le richieste secondo l’articolo 9 capoverso 4 non possono più riportare l’opzione «EZ» come riferimento bancario conformemente alla definizione di paymentType nello schema XML per e-LEF, versione 2.1.01 dell’agosto 2015.
 
@@ -139,26 +147,30 @@ Dal 1° ottobre 2022, le richieste secondo l’articolo 9 capoverso 4 non posson
 
 La presente ordinanza entra in vigore il 1° marzo 2011.
 
-[^1]: Nuovo testo giusta il n. I dell’O del DFGP del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3455).
+[^1]: Nuovo testo giusta la cifra I dell’O del DFGP del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3455).
 [^2]: RS 272.1
-[^3]: Nuovo testo giusta il n. I dell’O del DFGP del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3455).
-[^4]: Nuovo testo giusta il n. I dell’O del DFGP del 7 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7327).
+[^3]: Nuovo testo giusta la cifra I dell’O del DFGP del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3455).
+[^4]: Nuovo testo giusta la cifra I dell’O del DFGP del 7 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7327).
 [^5]: RS 281.11
-[^6]: Abrogato dal n. I dell’O del DFGP del 23 ott. 2019, con effetto dal 1° dic. 2019 (RU 2019 3455).
-[^7]: Lo schema XML può essere consultato gratuitamente sul sito Internet dell’Ufficio federale di giustizia all’indirizzo www.e-lef.ch
-[^8]: Nuovo testo giusta il n. I dell’O del DFGP del 15 ago. 2022, in vigore dal 1° ott. 2022 (RU 2022 473).
-[^9]: Le prescrizioni tecniche e organizzative possono essere consultate gratuitamente sul sito Internet dell’Ufficio federale di giustizia all’indirizzo www.e-lef.ch.
-[^10]: Nuovo testo giusta il n. I dell’O del DFGP del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3455).
-[^11]: Introdotto dal n. I dell’O del DFGP del 2 lug. 2013 (RU 2013 2391). Abrogato dal n. I dell’O del DFGP del 23 ott. 2019, con effetto dal 1° dic. 2019 (RU 2019 3455).
-[^12]: Introdotto dal n. I dell’O del DFGP del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3455).
+[^6]: Abrogato dalla cifra I dell’O del DFGP del 23 ott. 2019, con effetto dal 1° dic. 2019 (RU 2019 3455).
+[^7]: Lo schema XML può essere consultato gratuitamente sul sito Internet dell’Ufficio federale di giustizia all’indirizzo www.eschkg.ch
+[^8]: Nuovo testo giusta la cifra I dell’O del DFGP del 15 ago. 2022, in vigore dal 1° ott. 2022 (RU 2022 473).
+[^9]: Le prescrizioni tecniche e organizzative possono essere consultate gratuitamente sul sito Internet dell’Ufficio federale di giustizia all’indirizzo www.eschkg.ch .
+[^10]: Nuovo testo giusta la cifra I dell’O del DFGP del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3455).
+[^11]: Introdotto dalla cifra I dell’O del DFGP del 2 lug. 2013 (RU 2013 2391). Abrogato dalla cifra I dell’O del DFGP del 23 ott. 2019, con effetto dal 1° dic. 2019 (RU 2019 3455).
+[^12]: Introdotto dalla cifra I dell’O del DFGP del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3455).
 [^13]: www.easygov.swiss
-[^14]: Nuovo testo giusta il n. I dell’O del DFGP del 7 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7327).
-[^15]: Nuovo testo giusta il n. I dell’O del DFGP del 27 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3789).
-[^16]: Nuovo testo giusta il n. I dell’O del DFGP del 7 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7327).
-[^17]: Nuovo testo giusta il n. I dell’O del DFGP del 7 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7327).
-[^18]: Nuovo testo giusta il n. I dell’O del DFGP del 27 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3789).
-[^19]: Lo schema XML può essere consultato gratuitamente sul sito Internet dell’Ufficio federale di giustizia all’indirizzo www.e-lef.ch
-[^20]: Il Blue Book e le sue appendici possono essere consultati gratuitamente sul sito Internet dell’Ufficio federale di giustizia all’indirizzo www.e-lef.ch
-[^21]: Introdotto dal n. I dell’O del DFGP del 2 lug. 2013 (RU 2013 2391). Abrogato dal n. I dell’O del DFGP del 23 ott. 2019, con effetto dal 1° dic. 2019 (RU 2019 3455).
-[^22]: Introdotto dal n. I dell’O del DFGP del 6 nov. 2015 (RU 2015 4489). Abrogato dal n. I dell’O del DFGP del 23 ott. 2019, con effetto dal 1° dic. 2019 (RU 2019 3455).
-[^23]: Introdotto dal n. I dell’O del DFGP del 15 ago. 2022, in vigore dal 1° ott. 2022 (RU 2022 473).
+[^14]: Nuovo testo giusta la cifra I dell’O del DFGP del 7 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7327).
+[^15]: Nuovo testo giusta la cifra I dell’O del DFGP del 28 ago. 2026, in vigore dal 15 set. 2026 (RU 2026 450).
+[^16]: Il manuale e-LEF può essere consultato gratuitamente sul sito Internet dell’Ufficio federale di giustizia all’indirizzo www.eschkg.ch .
+[^17]: Nuovo testo giusta la cifra I dell’O del DFGP del 28 ago. 2026, in vigore dal 15 set. 2026 (RU 2026 450).
+[^18]: Introdotto dalla cifra I dell’O del DFGP del 28 ago. 2026, in vigore dal 15 set. 2026 (RU 2026 450).
+[^19]: Nuovo testo giusta la cifra I dell’O del DFGP del 27 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3789).
+[^20]: Nuovo testo giusta la cifra I dell’O del DFGP del 7 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7327).
+[^21]: Nuovo testo giusta la cifra I dell’O del DFGP del 7 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7327).
+[^22]: Nuovo testo giusta la cifra I dell’O del DFGP del 27 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3789).
+[^23]: Lo schema XML può essere consultato gratuitamente sul sito Internet dell’Ufficio federale di giustizia all’indirizzo www.eschkg.ch
+[^24]: Il Blue Book e le sue appendici possono essere consultati gratuitamente sul sito Internet dell’Ufficio federale di giustizia all’indirizzo www.eschkg.ch
+[^25]: Introdotto dalla cifra I dell’O del DFGP del 2 lug. 2013 (RU 2013 2391). Abrogato dalla cifra I dell’O del DFGP del 23 ott. 2019, con effetto dal 1° dic. 2019 (RU 2019 3455).
+[^26]: Introdotto dalla cifra I dell’O del DFGP del 6 nov. 2015 (RU 2015 4489). Abrogato dalla cifra I dell’O del DFGP del 23 ott. 2019, con effetto dal 1° dic. 2019 (RU 2019 3455).
+[^27]: Introdotto dalla cifra I dell’O del DFGP del 15 ago. 2022, in vigore dal 1° ott. 2022 (RU 2022 473).
