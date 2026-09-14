@@ -4,8 +4,8 @@ sr: "281.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/101"
 title: "Verordnung des EJPD vom 9. Februar 2011 über die elektronische Übermittlung im Betreibungswesen"
 lang: "de"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2011-101-20221001-de-xml-3.xml"
+version: "2026-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20260915/de/xml/fedlex-data-admin-ch-eli-cc-2011-101-20260915-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EJPD<br>über die elektronische Übermittlung <br>im Betreibungswesen[^1]
 
-vom 9. Februar 2011 (Stand am 1. Oktober 2022)
+vom 9. Februar 2011 (Stand am 15. September 2026)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -31,7 +31,7 @@ Diese Verordnung regelt die technischen und organisatorischen Vorgaben und das D
 
 <sup>1</sup> Als Verbundteilnehmerinnen und -teilnehmer werden natürliche und juristische Personen sowie Betreibungs- und Konkursämter bezeichnet, die im Teilnehmerverzeichnis der Zustellplattform und in den Tabellen des eSchKG-Verbundes erscheinen.[^4]
 
-<sup>2</sup> Die Dienststelle für Oberaufsicht SchKG (Oberaufsicht SchKG) gemäss Artikel 1 der Verordnung vom 22. November 2006[^5] betreffend die Oberaufsicht über Schuldbetreibung und Konkurs veröffentlicht die Tabellen des eSchKG-Verbundes auf www.eschkg.ch.
+<sup>2</sup> Die Dienststelle für Oberaufsicht SchKG (Oberaufsicht SchKG) gemäss Artikel 1 der Verordnung vom 22. November 2006[^5] betreffend die Oberaufsicht über Schuldbetreibung und Konkurs veröffentlicht die Tabellen des eSchKG-Verbundes auf www.e s chkg.ch .
 
 # 2. Abschnitt: Technische Bestimmungen
 
@@ -86,33 +86,41 @@ Die Betreibungsämter übermitteln dem Bundesamt für Justiz oder einer von ihm 
 
 - a. die Zahl der nach dem eSchKG-Standard eingereichten Betreibungsbegehren;
 - b. die Zahl der nach dem eSchKG-Standard eingereichten Begehren um einen Auszug aus dem Betreibungsregister;
-- c. die statistischen Daten nach dem Blue Book, Kapitel 9.
+- c.[^15] die statistischen Daten gemäss Kapitel 2.9 SI-Sequenz des eSchKG Handbuchs[^16].
 
 <sup>2</sup> Die elektronische Anfrage bezeichnet die betreffende Periode und die zu liefernden Daten.
 
 <sup>3</sup> Die Daten sind innert 10 Tagen elektronisch zu übermitteln.
 
-###### Art. 6a Gebührenerhebung
+###### Art. 6a[^17] Aufbereitung und Übermittlung der statistischen Daten für die Erhebung der Gebühren
 
-<sup>1</sup> Als Grundlage für die Erhebung der mit der Nutzung des eSchKG-Verbundes zusammenhängenden Gebühren bereiten die Betreibungsämter die statistischen Daten bis spätestens am 5. Dezember des betreffenden Jahres auf.
+<sup>1</sup> Als Grundlage für die Erhebung der mit der Nutzung des eSchKG-Verbundes zusammenhängenden Gebühren bereiten die Betreibungsämter die statistischen Daten bis spätestens am 30. September des laufenden Jahres auf.
 
-<sup>2</sup> Die elektronische Anfrage erfolgt am ersten Werktag nach dem 5. Dezember.
+<sup>2</sup> Die elektronische Anfrage erfolgt am ersten Werktag nach dem 30. September. Die Daten sind dem Bundesamt für Justiz innert 7 Tagen elektronisch zu übermitteln.
+
+###### Art. 6b[^18] Erhebung der Gebühren
+
+<sup>1</sup> Das Bundesamt für Justiz oder eine von ihm beauftragte Stelle erhebt die Gebühren für die Nutzung des eSchKG-Verbundes. Die Gebühren werden auf der Grundlage der statistischen Daten der Betreibungsämter sowie einer Schätzung für den Zeitraum vom 1. Oktober – 31. Dezember des laufenden Jahres festgesetzt.
+
+<sup>2</sup> Der auf der Schätzung beruhende Gebührenanteil stellt eine Akontozahlung dar. Ihre Höhe richtet sich nach der Vorjahresrechnung.
+
+<sup>3</sup> Die Differenz zwischen den geschätzten und den tatsächlichen Werten für den Zeitraum vom 1. Oktober – 31. Dezember wird bei der Gebührenerhebung des folgenden Jahres verrechnet.
 
 # 4. Abschnitt: Teilnahme am eSchKG-Verbund
 
 ###### Art. 7 Beitritt
 
-<sup>1</sup> Sämtliche Betreibungsämter sind verpflichtet, dem eSchKG-Verbund beizutreten.[^15]
+<sup>1</sup> Sämtliche Betreibungsämter sind verpflichtet, dem eSchKG-Verbund beizutreten.[^19]
 
-<sup>2</sup> Natürliche und juristische Personen können beantragen, dem eSchKG-Verbund beizutreten. Für den Antrag ist das entsprechende Formular auf www.eschkg.ch zu verwenden.[^16]
+<sup>2</sup> Natürliche und juristische Personen können beantragen, dem eSchKG-Verbund beizutreten. Für den Antrag ist das entsprechende Formular auf www.eschkg.ch zu verwenden.[^20]
 
-###### Art. 8[^17] Ausschluss
+###### Art. 8[^21] Ausschluss
 
 Natürliche und juristische Personen, die gegen die in dieser Verordnung aufgestellten Pflichten verstossen oder bei der Bezahlung der mit der Nutzung des eSchKG-Verbundes zusammenhängenden Gebühren oder Auslagen in Verzug sind, können vom Bundesamt für Justiz aus dem eSchKG-Verbund ausgeschlossen werden.
 
 # 5. Abschnitt: Schlussbestimmungen
 
-###### Art. 9[^18] Übergangsbestimmungen zur Änderung vom 27. August 2020
+###### Art. 9[^22] Übergangsbestimmungen zur Änderung vom 27. August 2020
 
 <sup>1</sup> Die Betreibungsämter passen ihre Software bis zum 31. März 2021 an den verbindlichen eSchKG-Standard gemäss Artikel 5 Absatz 2 an.
 
@@ -124,14 +132,14 @@ Natürliche und juristische Personen, die gegen die in dieser Verordnung aufgest
 
 Die Betreibungsämter sind bis zum 30. Juni 2023 weiterhin verpflichtet, von natürlichen und von juristischen Personen, die vor dem 31. März 2021 in den eSchKG-Verbund aufgenommen wurden, Eingaben gemäss eSchKG-Standard 2.1.01 zu verarbeiten und zu beantworten. Der eSchKG-Standard 2.1.01 setzt sich zusammen aus:
 
-- a. dem XML-Schema für eSchKG, Version 2.1.01 vom August 2015[^19];
-- b. dem Blue Book (Technical Specification eSchKG 2.1.01) vom September 2017, inklusive Appendix (XML Reference eSchKG 2.1.01 vom Sept. 2017)[^20].
+- a. dem XML-Schema für eSchKG, Version 2.1.01 vom August 2015[^23];
+- b. dem Blue Book (Technical Specification eSchKG 2.1.01) vom September 2017, inklusive Appendix (XML Reference eSchKG 2.1.01 vom Sept. 2017)[^24].
 
-###### Art. 9a[^21]
+###### Art. 9a[^25]
 
-###### Art. 9b[^22]
+###### Art. 9b[^26]
 
-###### Art. 9c[^23] Übergangsbestimmungen zur Änderung vom 15. August 2022
+###### Art. 9c[^27] Übergangsbestimmungen zur Änderung vom 15. August 2022
 
 Eingaben gemäss Artikel 9 Absatz 4 dürfen ab dem 1. Oktober 2022 nicht mehr die Option «EZ» als Zahlstelle angeben gemäss der Definition von paymentType im XML-Schema für eSchKG, Version 2.1.01 vom August 2015.
 
@@ -145,20 +153,24 @@ Diese Verordnung tritt am 1. März 2011 in Kraft.
 [^4]: Fassung gemäss Ziff. I der V des EJPD vom 7. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7327).
 [^5]: SR 281.11
 [^6]: Aufgehoben durch Ziff. I der V des EJPD vom 23. Okt. 2019, mit Wirkung seit 1. Dez. 2019 (AS 2019 3455).
-[^7]: Das XML-Schema kann im Internet auf den Seiten des Bundesamts für Justiz unter www.eschkg.ch kostenlos abgerufen werden.
+[^7]: Das XML-Schema kann im Internet auf den Seiten des Bundesamts für Justiz unter: www.eschkg.ch kostenlos abgerufen werden.
 [^8]: Fassung gemäss Ziff. I der V des EJPD vom 15. Aug. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 473).
-[^9]: Die technischen und organisatorischen Vorschriften können im Internet auf den Seiten des Bundesamts für Justiz unter www.eschkg.ch kostenlos abgerufen werden.
+[^9]: Die technischen und organisatorischen Vorschriften können im Internet auf den Seiten des Bundesamts für Justiz unter: www.eschkg.ch kostenlos abgerufen werden.
 [^10]: Fassung gemäss Ziff. I der V des EJPD vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3455).
 [^11]: Eingefügt durch Ziff. I der V des EJPD vom 2. Juli 2013 (AS 2013 2391). Aufgehoben durch Ziff. I der V des EJPD vom 23. Okt. 2019, mit Wirkung seit 1. Dez. 2019 (AS 2019 3455).
 [^12]: Eingefügt durch Ziff. I der V des EJPD vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3455).
-[^13]: www.easygov.swiss
+[^13]: www.easy g ov.swiss
 [^14]: Fassung gemäss Ziff. I der V vom 7. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7327).
-[^15]: Fassung gemäss Ziff. I der V des EJPD vom 27. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3789).
-[^16]: Fassung gemäss Ziff. I der V des EJPD vom 7. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7327).
-[^17]: Fassung gemäss Ziff. I der V des EJPD vom 7. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7327).
-[^18]: Fassung gemäss Ziff. I der V des EJPD vom 27. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3789).
-[^19]: Das XML-Schema kann im Internet auf den Seiten des Bundesamts für Justiz unter www.eschkg.ch kostenlos abgerufen werden.
-[^20]: Das Blue Book (inkl. Appendix) kann im Internet auf den Seiten des Bundesamts für Justiz unter www.eschkg.ch kostenlos abgerufen werden.
-[^21]: Eingefügt durch Ziff. I der V des EJPD vom 2. Juli 2013 (AS 2013 2391). Aufgehoben durch Ziff. I der V des EJPD vom 23. Okt. 2019, mit Wirkung seit 1. Dez. 2019 (AS 2019 3455).
-[^22]: Eingefügt durch Ziff. I der V des EJPD vom 6. Nov. 2015 (AS 2015 4489). Aufgehoben durch Ziff. I der V des EJPD vom 23. Okt. 2019, mit Wirkung seit 1. Dez. 2019 (AS 2019 3455).
-[^23]: Eingefügt durch Ziff. I der V des EJPD vom 15. Aug. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 473).
+[^15]: Fassung gemäss Ziff. I der V des EJPD vom 28. Aug. 2026, in Kraft seit 15. Sept. 2026 (AS 2026 450).
+[^16]: Das eSchKG-Handbuch kann im Internet auf den Seiten des Bundesamts für Justiz unter: www.eschkg.ch kostenlos abgerufen werden.
+[^17]: Fassung gemäss Ziff. I der V des EJPD vom 28. Aug. 2026, in Kraft seit 15. Sept. 2026 (AS 2026 450).
+[^18]: Eingefügt durch Ziff. I der V des EJPD vom 28. Aug. 2026, in Kraft seit 15. Sept. 2026 (AS 2026 450).
+[^19]: Fassung gemäss Ziff. I der V des EJPD vom 27. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3789).
+[^20]: Fassung gemäss Ziff. I der V des EJPD vom 7. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7327).
+[^21]: Fassung gemäss Ziff. I der V des EJPD vom 7. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7327).
+[^22]: Fassung gemäss Ziff. I der V des EJPD vom 27. Aug. 2020, in Kraft seit 1. Okt. 2020 (AS 2020 3789).
+[^23]: Das XML-Schema kann im Internet auf den Seiten des Bundesamts für Justiz unter: www.eschkg.ch kostenlos abgerufen werden.
+[^24]: Das Blue Book (inkl. Appendix) kann im Internet auf den Seiten des Bundesamts für Justiz unter: www.eschkg.ch kostenlos abgerufen werden.
+[^25]: Eingefügt durch Ziff. I der V des EJPD vom 2. Juli 2013 (AS 2013 2391). Aufgehoben durch Ziff. I der V des EJPD vom 23. Okt. 2019, mit Wirkung seit 1. Dez. 2019 (AS 2019 3455).
+[^26]: Eingefügt durch Ziff. I der V des EJPD vom 6. Nov. 2015 (AS 2015 4489). Aufgehoben durch Ziff. I der V des EJPD vom 23. Okt. 2019, mit Wirkung seit 1. Dez. 2019 (AS 2019 3455).
+[^27]: Eingefügt durch Ziff. I der V des EJPD vom 15. Aug. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 473).

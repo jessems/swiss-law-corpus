@@ -4,8 +4,8 @@ sr: "281.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/101"
 title: "Ordonnance du DFJP du 9 février 2011 concernant la communication électronique dans le domaine des poursuites"
 lang: "fr"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2011-101-20221001-fr-xml-3.xml"
+version: "2026-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20260915/fr/xml/fedlex-data-admin-ch-eli-cc-2011-101-20260915-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFJP<br>concernant la communication électronique dans le domaine des poursuites<sup>[^1]</sup>
 
-du 9 février 2011 (État le 1<sup>er</sup> octobre 2022)
+du 9 février 2011 (État le 15 septembre 2026)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -31,7 +31,7 @@ La présente ordonnance règle les spécifications techniques, les modalités d�
 
 <sup>1</sup> Le terme «participants au réseau» désigne les personnes physiques et morales et les offices des poursuites et des faillites inscrits dans le répertoire des participants figurant sur la plateforme d’échange des données et dans les tableaux des participants au réseau e-LP.[^4]
 
-<sup>2</sup> Le service chargé de la haute surveillance en matière de LP au sens de l’art. 1 de l’ordonnance du 22 novembre 2006 relative à la haute surveillance en matière de poursuite et de faillite[^5] (Service Haute surveillance LP), publie les tableaux des participants au réseau e-LP à l’adresse www.e-lp.ch.
+<sup>2</sup> Le service chargé de la haute surveillance en matière de LP au sens de l’art. 1 de l’ordonnance du 22 novembre 2006 relative à la haute surveillance en matière de poursuite et de faillite[^5] (Service Haute surveillance LP), publie les tableaux des participants au réseau e-LP à l’adresse www.e-lp.ch .
 
 # Section 2 Dispositions techniques
 
@@ -86,33 +86,41 @@ Les offices des poursuites communiquent, sur demande faite par voie électroniqu
 
 - a. le nombre de réquisitions de poursuite établies selon la norme e-LP;
 - b. le nombre de demandes d’extraits du registre des poursuites établies selon la norme e-LP;
-- c. les données statistiques visées au chap. 9 du *Blue Book*.
+- c.[^15] les données statistiques visées au ch. 2.9 «séquence SI» du manuel eLP[^16].
 
 <sup>2</sup> La demande électronique précise la période à laquelle les données doivent se rapporter et les données à livrer.
 
 <sup>3</sup> Les données doivent être livrées dans les dix jours, par voie électronique.
 
-###### Art. 6a Perception des émoluments
+###### Art. 6a[^17] Préparation et livraison des données statistiques en vue de la perception des émoluments
 
-<sup>1</sup> Les offices des poursuites ont jusqu’au 5 décembre de l’année concernée pour préparer les données statistiques sur lesquelles se fonde la perception des émoluments liés à l’utilisation du réseau e-LP.
+<sup>1</sup> Les offices des poursuites ont jusqu’au 30 septembre de l’année en cours pour préparer les données statistiques sur lesquelles se fonde la perception des émoluments liés à l’utilisation du réseau e-LP.
 
-<sup>2</sup> La demande électronique est transmise le premier jour ouvré suivant le 5 décembre.
+<sup>2</sup> La demande électronique est transmise le premier jour ouvré suivant le 30 septembre. Les données doivent être livrées à l’Office fédéral de la justice dans les sept jours, par voie électronique.
+
+###### Art. 6b[^18] Perception des émoluments
+
+<sup>1</sup> L’Office fédéral de la justice ou le service mandaté par ce dernier perçoit les émoluments liés à l’utilisation du réseau e-LP. Les émoluments sont fixés sur la base des données statistiques des offices des poursuites et d’une estimation pour la période comprise entre le 1<sup>er</sup> octobre et le 31 décembre de l’année en cours.
+
+<sup>2</sup> La part d’émoluments fondée sur l’estimation est un acompte. Son montant est estimé sur la base de la facture de l’année précédente.
+
+<sup>3</sup> La différence entre le montant estimé et le montant effectif pour la période comprise entre le 1<sup>er</sup> octobre et le 31 décembre est imputée sur les émoluments perçus l’année suivante.
 
 # Section 4 Participation au réseau e-LP
 
 ###### Art. 7 Adhésion
 
-<sup>1</sup> Tous les offices des poursuites sont tenus d’adhérer au réseau e-LP.[^15]
+<sup>1</sup> Tous les offices des poursuites sont tenus d’adhérer au réseau e-LP.[^19]
 
-<sup>2</sup> Les personnes physiques et morales peuvent demander à participer au réseau e-LP. Elles utilisent à cet effet le formulaire d’adhésion proposé à l’adresse www.e-lp.ch.[^16]
+<sup>2</sup> Les personnes physiques et morales peuvent demander à participer au réseau e-LP. Elles utilisent à cet effet le formulaire d’adhésion proposé à l’adresse www.e-lp.ch .[^20]
 
-###### Art. 8[^17] Exclusion
+###### Art. 8[^21] Exclusion
 
 L’Office fédéral de la justice peut exclure du réseau e-LP les personnes physiques et morales qui enfreignent les obligations définies dans la présente ordonnance ou qui n’acquittent pas dans les délais les émoluments et les frais liés à l’utilisation du réseau.
 
 # Section 5 Dispositions finales
 
-###### Art. 9[^18] Dispositions transitoires de la modification du 27 août 2020
+###### Art. 9[^22] Dispositions transitoires de la modification du 27 août 2020
 
 <sup>1</sup> Les offices des poursuites ont jusqu’au 31 mars 2021 pour adapter leur logiciel à la norme e-LP visée à l’art. 5, al. 2.
 
@@ -124,14 +132,14 @@ L’Office fédéral de la justice peut exclure du réseau e-LP les personnes ph
 
 Les offices des poursuites sont tenus de traiter jusqu’au 30 juin 2023 les actes et les demandes reçus par e-LP selon la norme e-LP 2.1.01 de personnes physiques ou morales admises au sein du réseau e-LP avant le 31 mars 2021. La norme e-LP 2.1.01 comprend:
 
-- a. le modèle de données (schéma XML) e-LP, version 2.1.01 d’août 2015[^19];
-- b. le Blue Book (Technical Specification eSchKG 2.1.01) de septembre 2017, y compris l’appendice (XML Reference eSchKG 2.1.01) de septembre 2017[^20].
+- a. le modèle de données (schéma XML) e-LP, version 2.1.01 d’août 2015[^23];
+- b. le Blue Book (Technical Specification eSchKG 2.1.01) de septembre 2017, y compris l’appendice (XML Reference eSchKG 2.1.01) de septembre 2017[^24].
 
-###### Art. 9a[^21]
+###### Art. 9a[^25]
 
-###### Art. 9b[^22]
+###### Art. 9b[^26]
 
-###### Art. 9c[^23] Disposition transitoire relative à la modification du 15 août 2022
+###### Art. 9c[^27] Disposition transitoire relative à la modification du 15 août 2022
 
 Les demandes au sens de l’art. 9, al. 4, ne peuvent plus indiquer l’option «EZ» comme références bancaires à compter du 1<sup>er</sup> octobre 2022, conformément à la définition de paymentType dans le schéma XML pour e-LP, version 2.1.01 d’août 2015.
 
@@ -145,20 +153,24 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2011.
 [^4]: Nouvelle teneur selon le ch. I de l’O du DFJP du 7 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7327).
 [^5]: RS 281.11
 [^6]: Abrogé par le ch. I de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
-[^7]: Le schéma XML peut être consulté gratuitement sur le site de l’Office fédéral de la justice à l’adresse www.e-lp.ch.
+[^7]: Le schéma XML peut être consulté gratuitement sur le site de l’Office fédéral de la justice à l’adresse www.eschkg.ch .
 [^8]: Nouvelle teneur selon le ch. I de l’O du DFJP du 15 août 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 473).
-[^9]: Les spécifications techniques et modalités d’organisation peuvent être consultées gratuitement sur le site de l’Office fédéral de la justice à l’adresse www.e-lp.ch.
+[^9]: Les spécifications techniques et modalités d’organisation peuvent être consultées gratuitement sur le site de l’Office fédéral de la justice à l’adresse www.eschkg.ch .
 [^10]: Nouvelle teneur selon le ch. I de l’O du DFJP du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3455).
 [^11]: Introduit par le ch. I de l’O du DFJP du 2 juil. 2013 (RO 2013 2391). Abrogé par le ch. I de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
 [^12]: Introduit par le ch. I de l’O du DFJP du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3455).
 [^13]: www.easygov.swiss
 [^14]: Nouvelle teneur selon le ch. I de l’O du DFJP du 7 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7327).
-[^15]: Nouvelle teneur selon le ch. I de l’O du DFJP du 27 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3789).
-[^16]: Nouvelle teneur selon le ch. I de l’O du DFJP du 7 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7327).
-[^17]: Nouvelle teneur selon le ch. I de l’O du DFJP du 7 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7327).
-[^18]: Nouvelle teneur selon le ch. I de l’O du DFJP du 27 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3789).
-[^19]: Le modèle de données peut être consulté gratuitement sur le site de l'Office fédéral de la justice à l’adresse www.e-lp.ch
-[^20]: Le Blue book peut être consulté gratuitement sur le site de l'Office fédéral de la justice à l’adresse www.e-lp.ch
-[^21]: Introduit par le ch. I de l’O du DFJP du 2 juil. 2013 (RO 2013 2391). Abrogé par le ch. I de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
-[^22]: Introduit par le ch. I de l’O du DFJP du 6 nov. 2015 (RO 2015 4489). Abrogé par le ch. I de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
-[^23]: Introduit par le ch. I de l’O du DFJP du 15 août 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 473).
+[^15]: Nouvelle teneur selon le ch. I de l’O du DFJP du 28 août 2026, en vigueur depuis le 15 sept. 2026 (RO 2026 450).
+[^16]: Le manuel eLP peut être consulté gratuitement sur le site de l’Office fédéral de la justice à l’adresse www.eschkg.ch .
+[^17]: Nouvelle teneur selon le ch. I de l’O du DFJP du 28 août 2026, en vigueur depuis le 15 sept. 2026 (RO 2026 450).
+[^18]: Introduit par le ch. I de l’O du DFJP du 28 août 2026, en vigueur depuis le 15 sept. 2026 (RO 2026 450).
+[^19]: Nouvelle teneur selon le ch. I de l’O du DFJP du 27 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3789).
+[^20]: Nouvelle teneur selon le ch. I de l’O du DFJP du 7 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7327).
+[^21]: Nouvelle teneur selon le ch. I de l’O du DFJP du 7 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7327).
+[^22]: Nouvelle teneur selon le ch. I de l’O du DFJP du 27 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3789).
+[^23]: Le modèle de données peut être consulté gratuitement sur le site de l’Office fédéral de la justice à l’adresse www.eschkg.ch .
+[^24]: Le Blue book peut être consulté gratuitement sur le site de l’Office fédéral de la justice à l’adresse www.eschkg.ch .
+[^25]: Introduit par le ch. I de l’O du DFJP du 2 juil. 2013 (RO 2013 2391). Abrogé par le ch. I de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
+[^26]: Introduit par le ch. I de l’O du DFJP du 6 nov. 2015 (RO 2015 4489). Abrogé par le ch. I de l’O du DFJP du 23 oct. 2019, avec effet au 1er déc. 2019 (RO 2019 3455).
+[^27]: Introduit par le ch. I de l’O du DFJP du 15 août 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 473).
