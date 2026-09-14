@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/259"
 title: "Statuts du 26 janvier 2009 de l'Agence internationale pour les énergies renouvelables (IRENA) (avec décl.)"
 short: "IRENA"
 lang: "fr"
-version: "2023-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/259/20231016/fr/xml/fedlex-data-admin-ch-eli-cc-2011-259-20231016-fr-xml-2.xml"
+version: "2026-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/259/20260915/fr/xml/fedlex-data-admin-ch-eli-cc-2011-259-20260915-fr-xml.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Statuts <br>de l’Agence internationale pour les énergies<br>renouvelables (IR
 
 Conclus à Bonn le 26 janvier 2009<br>Approuvés par l’Assemblée fédérale le 1<sup>er</sup> octobre 2010[^2]<br>Instrument de ratification déposé par la Suisse le 1<sup>er</sup> mars 2011<br>Entrés en vigueur pour la Suisse le 31 mars 2011
 
-(État le 16 octobre 2023)
+(État le 15 septembre 2026)
 
 Les Parties aux présents Statuts,
 
@@ -268,7 +268,7 @@ Réunis à Bonn le 26 janvier 2009, les Représentants des États invités à la
 
 Les Statuts de l’Agence internationale pour les énergies renouvelables, signés à Bonn le 26 janvier 2009, y compris la présente déclaration, doivent être également authentifiés dans les langues officielles des Nations Unies autres que l’anglais, ainsi que dans la langue du dépositaire, sur demande des signataires concernés<sup>[^5]</sup> <sup>[^6]</sup>.
 
-Champ d’application le 16 octobre 2023
+Champ d’application le 15 septembre 2026
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -280,7 +280,6 @@ Champ d’application le 16 octobre 2023
 | Angola | 15 décembre | 2011 | 14 janvier | 2012 |
 | Antigua-et-Barbuda | 10 septembre | 2010 | 10 octobre | 2010 |
 | Arabie Saoudite | 30 décembre | 2011 A | 29 janvier | 2012 |
-| Argentine | 16 mai | 2013 | 15 juin | 2013 |
 | Arménie* | 30 mars | 2010 | 8 juillet | 2010 |
 | Autriche | 2 décembre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Australie | 6 janvier | 2011 | 5 février | 2011 |
@@ -363,6 +362,7 @@ Champ d’application le 16 octobre 2023
 | Lituanie | 1<sup>er</sup> mars | 2011 | 31 mars | 2011 |
 | Luxembourg | 9 septembre | 2010 | 9 octobre | 2010 |
 | Macédoine du Nord | 29 novembre | 2010 | 29 décembre | 2010 |
+| Madagascar | 5 mai | 2026 | 4 juin | 2026 |
 | Malaisie | 28 décembre | 2010 | 27 janvier | 2011 |
 | Maldives | 30 juin | 2009 | 8 juillet | 2010 |
 | Mali | 19 octobre | 2010 | 18 novembre | 2010 |
@@ -404,10 +404,10 @@ Champ d’application le 16 octobre 2023
 | Portugal | 30 juin | 2011 | 30 juillet | 2011 |
 | Qatar | 30 mars | 2011 | 29 avril | 2011 |
 | République centrafricaine | 28 juillet | 2021 | 27 août | 2021 |
-| Roumanie | 22 juillet | 2010 | 21 août | 2010 |
-| Royaume-Uni | 10 avril | 2012 | 10 mai | 2012 |
 | République dominicaine | 9 juin | 2010 | 9 juillet | 2010 |
 | République tchèque | 31 mai | 2011 | 30 juin | 2011 |
+| Roumanie | 22 juillet | 2010 | 21 août | 2010 |
+| Royaume-Uni | 10 avril | 2012 | 10 mai | 2012 |
 | Russie | 22 juin | 2015 | 22 juillet | 2015 |
 | Rwanda | 25 mai | 2012 | 24 juin | 2012 |
 | Saint-Kitts-et-Nevis | 21 mai | 2013 A | 20 juin | 2013 |
@@ -416,6 +416,7 @@ Champ d’application le 16 octobre 2023
 | Saint-Vincent-et-les Grenadines | 10 octobre | 2012 | 9 novembre | 2012 |
 | Samoa | 5 juillet | 2010 | 4 août | 2010 |
 | Sao Tomé-et-Principe | 2 octobre | 2014 | 1<sup>er</sup> novembre | 2014 |
+| Sénégal | 19 octobre | 2010 | 18 novembre | 2010 |
 | Serbie | 4 février | 2010 | 8 juillet | 2010 |
 | Seychelles | 3 mai | 2011 | 2 juin | 2011 |
 | Sierra Leone | 25 mars | 2011 | 24 avril | 2011 |
@@ -425,10 +426,11 @@ Champ d’application le 16 octobre 2023
 | Somalie | 13 novembre | 2013 | 13 décembre | 2013 |
 | Soudan | 19 mai | 2011 | 18 juin | 2011 |
 | Sri Lanka | 27 janvier | 2011 | 26 février | 2011 |
-| Suisse | 1<sup>er</sup> mars | 2011 | 31 mars | 2011 |
 | Suède | 10 juillet | 2009 | 8 juillet | 2010 |
-| Sénégal | 19 octobre | 2010 | 18 novembre | 2010 |
+| Suisse | 1<sup>er</sup> mars | 2011 | 31 mars | 2011 |
+| Syrie | 1<sup>er</sup> juillet | 2026 | 31 juillet | 2026 |
 | Tadjikistan | 17 juillet | 2013 | 16 août | 2013 |
+| Tanzanie | 29 juillet | 2024 A | 28 août | 2024 |
 | Tchad | 24 avril | 2018 | 24 mai | 2018 |
 | Thaïlande | 31 mars | 2016 A | 30 avril | 2016 |
 | Togo | 8 septembre | 2011 | 8 octobre | 2011 |
@@ -442,10 +444,11 @@ Champ d’application le 16 octobre 2023
 | Union européenne | 5 juillet | 2010 | 4 août | 2010 |
 | Uruguay | 29 juillet | 2011 | 28 août | 2011 |
 | Vanuatu | 30 janvier | 2013 | 1<sup>er</sup> mars | 2013 |
+| Vietnam | 8 octobre | 2025 A | 7 novembre | 2025 |
 | Yémen | 22 février | 2012 | 23 mars | 2012 |
 | Zambie | 23 mai | 2013 | 22 juin | 2013 |
 | Zimbabwe | 18 août | 2014 | 17 septembre | 2014 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en allemand et anglais purront être consultés sur le site Internet du dépositaire (Gouvernement de la République fédérale d’Allemagne): www.auswaertiges-amt.de/de/aussenpolitik/regelbasierte-internationale-ordnung/voelkerrecht-internationales-recht/-/240200 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en allemand et anglais purront être consultés sur le site Internet du dépositaire (Gouvernement de la République fédérale d’Allemagne): www.auswaertiges-amt.de/de/ aussenpolitik /regelbasierte-internationale-ordnung/voelkerrecht-internationales-recht/-/240200 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Traduction authentifiée du texte original anglais effectuée par la France.
 [^2]: RO 2011 1719
