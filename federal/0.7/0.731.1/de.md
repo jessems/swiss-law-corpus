@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/259"
 title: "Satzung vom 26. Januar 2009 der Internationalen Organisation für erneuerbare Energien (IRENA) (mit Erkl.)"
 short: "IRENA"
 lang: "de"
-version: "2023-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/259/20231016/de/xml/fedlex-data-admin-ch-eli-cc-2011-259-20231016-de-xml-2.xml"
+version: "2026-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/259/20260915/de/xml/fedlex-data-admin-ch-eli-cc-2011-259-20260915-de-xml.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Satzung <br>der Internationalen Organisation für <br>erneuerbare Energien (IREN
 
 Abgeschlossen in Bonn am 26. Januar 2009 <br>Von der Bundesversammlung genehmigt am 1. Oktober 2010[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. März 2011 <br>In Kraft getreten für die Schweiz am 31. März 2011
 
-(Stand am 16. Oktober 2023)
+(Stand am 15. September 2026)
 
 Die Vertragsparteien dieser Satzung,
 
@@ -268,9 +268,9 @@ Die Vertreter der Staaten, die zur Gründungskonferenz der Internationalen Organ
 
 Von der am 26. Januar 2009 in Bonn unterzeichneten Satzung der Internationalen Organisation für erneuerbare Energien, einschliesslich dieser Erklärung, werden auf Ersuchen der betreffenden Unterzeichner verbindliche Wortlaute auch in den anderen Amtssprachen der Vereinten Nationen als Englisch sowie in der Sprache des Verwahrers festgelegt.[^5] [^6]
 
-Geltungsbereich am 16. Oktober 2023
+Geltungsbereich am 15. September 2026
 
-| [tab]Vertragsstaaten | [tab]Ratifikation[tab]Beitritt (B) | [tab] | [tab]Inkrafttreten | [tab] |
+| [tab]Vertragsstaaten | [tab]Ratifikation[tab]Beitritt (B) |  | [tab]Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 20. Juli | 2016 | 19. August | 2016 |
 | Ägypten | 11. Juni | 2012 | 11. Juli | 2012 |
@@ -279,7 +279,6 @@ Geltungsbereich am 16. Oktober 2023
 | Algerien | 9. Mai | 2012 | 8. Juni | 2012 |
 | Angola | 15. Dezember | 2011 | 14. Januar | 2012 |
 | Antigua und Barbuda | 10. September | 2010 | 10. Oktober | 2010 |
-| Argentinien | 16. Mai | 2013 | 15. Juni | 2013 |
 | Armenien* | 30. März | 2010 | 8. Juli | 2010 |
 | Aserbaidschan* | 11. Juni | 2014 | 11. Juli | 2014 |
 | Australien | 6. Januar | 2011 | 5. Februar | 2011 |
@@ -355,6 +354,7 @@ Geltungsbereich am 16. Oktober 2023
 | Liechtenstein | 29. Juni | 2009 | 8. Juli | 2010 |
 | Litauen | 1. März | 2011 | 31. März | 2011 |
 | Luxemburg | 9. September | 2010 | 9. Oktober | 2010 |
+| Madagaskar | 5. Mai | 2026 | 4. Juni | 2026 |
 | Malaysia | 28. Dezember | 2010 | 27. Januar | 2011 |
 | Malediven | 30. Juni | 2009 | 8. Juli | 2010 |
 | Mali | 19. Oktober | 2010 | 18. November | 2010 |
@@ -423,7 +423,9 @@ Geltungsbereich am 16. Oktober 2023
 | St. Lucia | 1. März | 2016 B | 31. März | 2016 |
 | Südafrika | 30. November | 2010 | 30. Dezember | 2010 |
 | Sudan | 19. Mai | 2011 | 18. Juni | 2011 |
+| Syrien | 1. Juli | 2026 | 31. Juli | 2026 |
 | Tadschikistan | 17. Juli | 2013 | 16. August | 2013 |
+| Tansania | 29. Juli | 2024 B | 28. August | 2024 |
 | Thailand | 31. März | 2016 B | 30. April | 2016 |
 | Togo | 8. September | 2011 | 8. Oktober | 2011 |
 | Tonga | 4. Februar | 2010 | 8. Juli | 2010 |
@@ -443,9 +445,10 @@ Geltungsbereich am 16. Oktober 2023
 | Vereinigte Arabische Emirate | 18. Juni | 2009 | 8. Juli | 2010 |
 | Vereinigtes Königreich | 10. April | 2012 | 10. Mai | 2012 |
 | Vereinigte Staaten | 4. März | 2011 | 3. April | 2011 |
+| Vietnam | 8. Oktober | 2025 B | 7. November | 2025 |
 | Zentralafrikanische Republik | 28. Juli | 2021 | 27. August | 2021 |
 | Zypern | 27. Mai | 2010 | 8. Juli | 2010 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die deutschen und englischen Texte können auf der Internetseite des Depositars (Regierung der Bundesrepublik Deutschland): www.auswaertigesamt.de/de/aussenpolitik/regelbasierte-internationale-ordnung/voelkerrecht-internationales-recht/-/240200 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa.[tab] |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die deutschen und englischen Texte können auf der Internetseite des Depositars (Regierung der Bundesrepublik Deutschland): www.auswaertiges amt.de/de/aussenpolitik/regelbasierte-internationale-ordnung/voelkerrecht-internationales-recht/-/240200 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Zwischen Deutschland, der Schweiz, Österreich und Liechtenstein abgestimmte Übersetzung auf der Basis des englischen Originaltextes.
 [^2]: AS 2011 1719

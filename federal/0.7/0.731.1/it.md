@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/259"
 title: "Statuto del 26 gennaio 2009 dell'Agenzia internazionale per le energie rinnovabili (IRENA) (con dichiarazione)"
 short: "IRENA"
 lang: "it"
-version: "2023-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/259/20231016/it/xml/fedlex-data-admin-ch-eli-cc-2011-259-20231016-it-xml-2.xml"
+version: "2026-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/259/20260915/it/xml/fedlex-data-admin-ch-eli-cc-2011-259-20260915-it-xml.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Statuto<br>dell’Agenzia internazionale per le energie rinnovabili (IRENA)
 
 Concluso a Bonn il 26 gennaio 2009 <br>Approvato dall’Assemblea federale il 1° ottobre 2010[^1] <br>Strumento di ratifica depositato dalla Svizzera il 1° marzo 2011 <br>Entrato in vigore per la Svizzera il 31 marzo 2011
 
-(Stato 16 ottobre 2023)
+(Stato 15 settembre 2026)
 
 Le Parti del presente Statuto,
 
@@ -268,7 +268,7 @@ Riuniti a Bonn il 26 gennaio 2009, i rappresentanti degli Stati invitati alla Co
 
 Lo Statuto dell’Agenzia internazionale per le energie rinnovabili, firmato a Bonn il 26 gennaio 2009, deve essere parimenti autentificato, insieme alla presente dichiarazione, nelle lingue ufficiali delle Nazioni Unite diverse dall’inglese, come pure nella lingua del depositario, su richiesta dei firmatari interessati[^4] [^5].
 
-Campo d’applicazione il 16 ottobre 2023
+Campo d’applicazione il 15 settembre 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -278,7 +278,6 @@ Campo d’applicazione il 16 ottobre 2023
 | Angola | 15 dicembre | 2011 | 14 gennaio | 2012 |
 | Antigua e Barbuda | 10 settembre | 2010 | 10 ottobre | 2010 |
 | Arabia Saudita | 30 dicembre | 2011 A | 29 gennaio | 2012 |
-| Argentina | 16 maggio | 2013 | 15 giugno | 2013 |
 | Armenia<sup>*</sup> | 30 marzo | 2010 | 8 luglio | 2010 |
 | Australia | 6 gennaio | 2011 | 5 febbraio | 2011 |
 | Austria | 2 dicembre | 2020 | 1° gennaio | 2021 |
@@ -360,6 +359,7 @@ Campo d’applicazione il 16 ottobre 2023
 | Lituania | 1° marzo | 2011 | 31 marzo | 2011 |
 | Lussemburgo | 9 settembre | 2010 | 9 ottobre | 2010 |
 | Macedonia del Nord | 29 novembre | 2010 | 29 dicembre | 2010 |
+| Madagascar | 5 maggio | 2026 | 4 giugno | 2026 |
 | Malaysia | 28 dicembre | 2010 | 27 gennaio | 2011 |
 | Maldive | 30 giugno | 2009 | 8 luglio | 2010 |
 | Mali | 19 ottobre | 2010 | 18 novembre | 2010 |
@@ -416,6 +416,7 @@ Campo d’applicazione il 16 ottobre 2023
 | Serbia | 4 febbraio | 2010 | 8 luglio | 2010 |
 | Sierra Leone | 25 marzo | 2011 | 24 aprile | 2011 |
 | Singapore | 5 febbraio | 2013 A | 7 marzo | 2013 |
+| Siria | 1° luglio | 2026 | 31 luglio | 2026 |
 | Slovacchia | 1° aprile | 2010 | 8 luglio | 2010 |
 | Slovenia | 22 marzo | 2010 | 8 luglio | 2010 |
 | Somalia | 13 novembre | 2013 | 13 dicembre | 2013 |
@@ -427,6 +428,7 @@ Campo d’applicazione il 16 ottobre 2023
 | Svezia | 10 luglio | 2009 | 8 luglio | 2010 |
 | Svizzera | 1° marzo | 2011 | 31 marzo | 2011 |
 | Tagikistan | 17 luglio | 2013 | 16 agosto | 2013 |
+| Tanzania | 29 luglio | 2024 A | 28 agosto | 2024 |
 | Thailandia | 31 marzo | 2016 A | 30 aprile | 2016 |
 | Togo | 8 settembre | 2011 | 8 ottobre | 2011 |
 | Tonga | 4 febbraio | 2010 | 8 luglio | 2010 |
@@ -442,10 +444,11 @@ Campo d’applicazione il 16 ottobre 2023
 | Uruguay | 29 luglio | 2011 | 28 agosto | 2011 |
 | Uzbekistan | 25 luglio | 2017 | 24 agosto | 2017 |
 | Vanuatu | 30 gennaio | 2013 | 1° marzo | 2013 |
+| Vietnam | 8 ottobre | 2025 A | 7 novembre | 2025 |
 | Yemen | 22 febbraio | 2012 | 23 marzo | 2012 |
 | Zambia | 23 maggio | 2013 | 22 giugno | 2013 |
 | Zimbabwe | 18 agosto | 2014 | 17 settembre | 2014 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in tedesco e inglese, può essere consultato sul sito Internet del Depositario (Governo della Repubblica Federale di Germania): www.auswaertiges-amt.de/de/aussenpolitik/regelbasierte-internationale-ordnung/voelkerrecht-internationales-recht/-/240200 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa.[tab] |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in tedesco e inglese, può essere consultato sul sito Internet del Depositario (Governo della Repubblica Federale di Germania): www.auswaertiges-amt.de/de/ aussenpolitik /regelbasierte-internationale-ordnung/voelkerrecht-internationales-recht/-/240200 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: RU 2011 1719
 [^2]: RS 0.120
