@@ -4,8 +4,8 @@ sr: "0.631.112.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/551_565_576"
 title: "Trattato di unione doganale conchiuso il 29 marzo 1923 tra la Confederazione Svizzera e il Principato del Liechtenstein (con Protocollo finale e allegati)"
 lang: "it"
-version: "2026-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20260422/it/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20260422-it-xml.xml"
+version: "2026-09-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20260916/it/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20260916-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Trattato di unione doganale <br>conchiuso tra la Confederazione Svizzera <br>e i
 
 Conchiuso il 29 marzo 1923<br>Approvato dall’Assemblea federale il 21 dicembre 1923[^1]<br>Istrumenti di ratificazione scambiati il 28 dicembre 1923<br>Entrato in vigore il 1° gennaio 1924
 
-(Stato 22 aprile 2026)
+(Stato 16 settembre 2026)
 
 Il Consiglio federale svizzero<br>e<br>Sua Altezza il Principe regnante di Liechtenstein,
 
@@ -87,7 +87,7 @@ Il Principato di Liechtenstein autorizza la Confederazione Svizzera a rappresent
 
 Nel caso di trattati commerciali e doganali con l’Austria, il Governo del Principato deve essere sentito prima della conclusione di essi.
 
-###### Art. 8<sup>bis</sup> [^2]
+###### Art. 8<sup>bis</sup>[^2]
 
 Il presente Trattato non limita il diritto del Principato del Liechtenstein di diventare Parte contraente a convenzioni internazionali o membro di organizzazioni internazionali di cui la Svizzera fa parte.
 
@@ -274,7 +274,7 @@ La norma prevista nell’articolo 35, primo capoverso, per il calcolo della quot
 
 ###### Art. 37[^22]
 
-L’Amministrazione federale delle contribuzioni terrà un conto speciale dei proventi riscossi nel Principato del Liechtenstein in applicazione della legge federale del 27 giugno 1973[^23]<sup>©RS_641.10_®</sup> sulle tasse di bollo. Il conto sarà chiuso ogni anno alla fine dell’anno civile e l’importo dei proventi netti, dedotta la parte delle spese amministrative, sarà versato al Governo del Principato. La parte delle spese amministrative della Confederazione Svizzera si compone dell’1 per cento degli introiti netti e di un forfait annuo fisso di 30i000 franchi.
+L’Amministrazione federale delle contribuzioni terrà un conto speciale dei proventi riscossi nel Principato del Liechtenstein in applicazione della legge federale del 27 giugno 1973[^23] sulle tasse di bollo. Il conto sarà chiuso ogni anno alla fine dell’anno civile e l’importo dei proventi netti, dedotta la parte delle spese amministrative, sarà versato al Governo del Principato. La parte delle spese amministrative della Confederazione Svizzera si compone dell’1 per cento degli introiti netti e di un forfait annuo fisso di 30i000 franchi.
 
 # Capo VIII: Disposizioni transitorie e finali
 
@@ -321,7 +321,7 @@ Fatto in doppio esemplare a Berna, addì ventinove marzo millenovecentoventitrè
 
 Protocollo finale
 
-I.[^25] ...
+I.[^25] …
 
 II. Le Parti contraenti convengono inoltre che, con riserva dell’esecuzione delle prescrizioni della legislazione federale applicabile nel Principato di Liechtenstein in conformità del Trattato che precede, sarà di massima permesso l’alpeggio del bestiame del Liechtenstein nel Vorarlberg in applicazione dell’articolo 75, capoverso 3, del regolamento per l’esecuzione della legge federale sulle misure per combattere le epizoozie del 30 agosto 1920[^26].
 
