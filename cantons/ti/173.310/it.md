@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2026-07-10"
-source: "https://www.lexfind.ch/tolv/261124/it"
+version: "2026-09-18"
+source: "https://www.lexfind.ch/tolv/262337/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 173.310
 Regolamento
 concernente le funzioni e le classificazioni dei dipendenti dello Stato
-dell’11 luglio 2017 (stato 10 luglio 2026)
+dell’11 luglio 2017 (stato 18 settembre 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio 2017, in
-particolare l’art. 2 Elenco e classificazioni delle funzioni,
+richiamata la legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio 2017 (LStip),
+in particolare l’art. 2 Elenco e classificazioni delle funzioni,
 decreta:
 Generalità
 1Ai dipendenti dello Stato sono attribuite le seguenti funzioni e classi di stipendio.
@@ -761,6 +761,7 @@ Capo servizio giuridico
 Capo servizio contabilità
 Capo servizio controllo interno e gestione dei rischi
 Capo servizio informatica
+Capo servizio del personale
 Collaboratore/trice scientifico/a I
 Consulente informatico/a I
 Giurista I
@@ -787,6 +788,8 @@ FD
 13
 FD
 12
+FD
+11
 FD
 11
 FD
@@ -861,7 +864,6 @@ Veterinario/a cantonale
 Veterinario/a cantonale aggiunto/a
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
-Segretario/a I
 
 6
 
@@ -900,9 +902,9 @@ FD
 13
 10
 9
-5
 
 173.310
+Segretario/a I
 Segretario/a II
 Organizzazione Sociopsichiatrica Cantonale
 Direttore/trice Organizzazione sociopsichiatrica cantonale
@@ -925,6 +927,7 @@ Collaboratore/trice scientifico/a I
 Giurista I
 Psicologo/a I
 Coordinatore/trice psicologo/a – psicoterapeuta
+Capo settore I
 Responsabile formazione infermieristica
 Responsabile di gestione
 Docente di cultura I
@@ -933,6 +936,7 @@ Giurista II
 Psicologo/a II
 Logopedista
 Psicomotricista
+Capo settore II
 Psicoeducatore/trice
 Consulente informatico/a III
 Coordinatore/trice (Organizzazione sociopsichiatrica cantonale)
@@ -974,10 +978,8 @@ Controllore/a II (Laboratorio cantonale)
 Segretario/a II
 Laboratorista
 Custode
-Registro cantonale dei tumori
-Responsabile registro tumori
-Collaboratore/trice scientifico/a I
 
+5
 4
 FD
 FD
@@ -1006,6 +1008,8 @@ contratto speciale
 10
 10
 10
+10
+9
 9
 9
 9
@@ -1058,14 +1062,12 @@ FD
 4
 3
 
-FD
-
-15
-10
-
 7
 
 173.310
+Registro cantonale dei tumori
+Responsabile registro tumori
+Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Segretario/a II
 Area di gestione sanitaria
@@ -1133,14 +1135,16 @@ Operaio/a specialista
 Ufficio degli anziani e delle cure a domicilio
 Capo ufficio III
 Capo settore I
-Collaboratore/trice scientifico/a I
-Capo settore II
-Collaboratore/trice scientifico/a II
 
 8
 
+FD
+
+15
+10
 9
 4
+
 FD
 
 12
@@ -1214,11 +1218,11 @@ FD
 
 12
 10
-10
-9
-9
 
 173.310
+Collaboratore/trice scientifico/a I
+Capo settore II
+Collaboratore/trice scientifico/a II
 Ispettore/trice socioeducativo/a
 Operatore/trice sociale I
 Controllore/a di gestione
@@ -1241,6 +1245,9 @@ Governante
 Vegliatore/trice
 Personale ai servizi alberghieri
 
+10
+9
+9
 7
 6
 6
@@ -1351,9 +1358,6 @@ Aggiunto/a al/alla direttore/trice I
 Capo ufficio II
 Capo ufficio III
 Responsabile di settore
-Capo sede ufficio orientamento
-Collaboratore/trice scientifico/a I
-Economista I
 
 FD * 18
 FD
@@ -1363,13 +1367,13 @@ FD
 FD
 12
 11
-10
-10
-10
 
 9
 
 173.310
+Capo sede ufficio orientamento
+Collaboratore/trice scientifico/a I
+Economista I
 Giurista I
 Collaboratore/trice scientifico/a II
 Economista II
@@ -1441,12 +1445,12 @@ Docente di scuola comunale senza refezione
 Operatore/trice sociale II
 Segretario/a II
 Sezione dell’insegnamento medio
-Scuole medie
-Capo sezione II
-Direttore/trice SME
 
 10
 
+10
+10
+10
 10
 9
 9
@@ -1522,13 +1526,10 @@ FD
 5
 4
 
-FD
-FD
-
-14
-11
-
 173.310
+Scuole medie
+Capo sezione II
+Direttore/trice SME
 Aggiunto/a al capo sezione II
 Capo gruppo sostegno pedagogico
 Esperto/a della scuola dell’obbligo
@@ -1600,12 +1601,13 @@ Vicedirettore/trice di centro professionale con SSS
 Capo ufficio V
 Vicedirettore/trice di centro professionale
 Docente SSS con titolo accademico (BA o MA)
-Esperto/a
-Capo settore I
-Docente SP con titolo accademico (BA o MA)
 
 FD
+FD
+FD
 
+14
+11
 11
 11
 10
@@ -1679,13 +1681,13 @@ FD
 10
 10
 10
-10
-10
-9
 
 11
 
 173.310
+Esperto/a
+Capo settore I
+Docente SP con titolo accademico (BA o MA)
 Docente SSS con titolo terziario B
 Ispettore/trice di formazione con titolo accademico (BA o MA)
 Amministratore/trice fondi
@@ -1758,12 +1760,12 @@ Docente SP con titolo terziario B
 Docente SSS senza titolo
 Docente SP senza titolo
 Consulente per l’accertamento professionale
-Bibliotecario/a I
-Consulente all’inserimento
-Segretario/a II
 
 12
 
+10
+10
+9
 9
 9
 9
@@ -1829,11 +1831,11 @@ FD
 8
 7
 7
-6
-5
-4
 
 173.310
+Bibliotecario/a I
+Consulente all’inserimento
+Segretario/a II
 Custode
 Gestore/trice dell’informazione e della documentazione
 Sezione della formazione sanitaria e sociale
@@ -1894,7 +1896,7 @@ Responsabile di settore
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Bibliotecario/a I
-Bibliotecario/a II
+Responsabile amministrativo/a
 Restauratore/trice
 Operaio/a
 Biblioteche Cantonali
@@ -1902,10 +1904,10 @@ Lugano - Mendrisio - Locarno - Bellinzona
 Direttore/trice Biblioteca cantonale
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
-Bibliotecario/a del sistema
-Bibliotecario/a responsabile di sede
-Bibliotecario/a I
 
+6
+5
+4
 3
 2
 
@@ -1977,13 +1979,13 @@ FD
 13
 10
 9
-7
-7
-6
 
 13
 
 173.310
+Bibliotecario/a del sistema
+Bibliotecario/a responsabile di sede
+Bibliotecario/a I
 Responsabile amministrativo/a
 Bibliotecario/a II
 Segretario/a II
@@ -2090,12 +2092,12 @@ Direttore/trice Divisione dell’ambiente
 Aggiunto/a al/alla direttore/trice II
 Segretario/a II
 Isole di Brissago
-Direttore/trice Isole di Brissago
-Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
 
 14
 
+7
+7
+6
 5
 5
 4
@@ -2131,13 +2133,11 @@ FD * 18
 FD
 12
 4
-FD
-
-13
-10
-9
 
 173.310
+Direttore/trice Isole di Brissago
+Collaboratore/trice scientifico/a I
+Collaboratore/trice scientifico/a II
 Capo operai/e
 Segretario/a II
 Custode
@@ -2172,6 +2172,11 @@ Capo circondario guarda caccia e pesca
 Guarda caccia e pesca
 Segretario/a II
 
+FD
+
+13
+10
+9
 4
 4
 3
@@ -2180,6 +2185,7 @@ Segretario/a II
 2
 salario annuo
 salario annuo
+
 FD
 
 12
@@ -2270,17 +2276,11 @@ Capo sezione II
 Capo ufficio III
 Responsabile di settore
 Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
-Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico-amministrativo/a
 
 14
 12
 11
 10
-9
-9
-7
 
 FD
 FD
@@ -2288,6 +2288,9 @@ FD
 15
 
 173.310
+Collaboratore/trice scientifico/a II
+Collaboratore/trice tecnico/a
+Collaboratore/trice tecnico-amministrativo/a
 Forestale
 Segretario/a II
 Capo operai/e
@@ -2357,12 +2360,12 @@ Operaio/a specialista
 Sostituto/a capo operai/e
 Operaio/a
 Area del supporto e del coordinamento
-Ufficio delle commesse pubbliche e della programmazione
-Ufficio della gestione dei manufatti
-Ufficio del tracciato
 
 16
 
+9
+9
+7
 6
 4
 4
@@ -2432,6 +2435,9 @@ FD
 2
 
 173.310
+Ufficio delle commesse pubbliche e della programmazione
+Ufficio della gestione dei manufatti
+Ufficio del tracciato
 Ufficio della segnaletica stradale e degli impianti pubblicitari
 Capo area II
 Capo ufficio III
@@ -2503,9 +2509,6 @@ Assistente di progetto
 Collaboratore/trice tecnico-amministrativo/a
 Capo assistente
 Capo servizio III
-Tecnico/a assistente
-Tecnico/a disegnatore/trice
-Segretario/a I
 
 FD
 FD
@@ -2585,13 +2588,13 @@ FD
 7
 6
 6
-5
-5
-5
 
 17
 
 173.310
+Tecnico/a assistente
+Tecnico/a disegnatore/trice
+Segretario/a I
 Capo elettricisti/e
 Capo meccanici/che
 Assistente
@@ -2679,12 +2682,12 @@ Informatico/a capo gruppo
 Chief Security Officer
 Consulente informatico/a I
 Informatico/a aziendale I
-Pianificatore/trice di architetture I
-Progettista I
-Relationship manager I
 
 18
 
+5
+5
+5
 5
 5
 4
@@ -2738,11 +2741,11 @@ FD
 11
 10
 10
-10
-10
-10
 
 173.310
+Pianificatore/trice di architetture I
+Progettista I
+Relationship manager I
 Sistemista I
 Perito/a organizzatore/trice I
 Collaboratore/trice scientifico/a I
@@ -2815,10 +2818,10 @@ Responsabile di settore
 Capo progetto I
 Collaboratore/trice scientifico/a I
 Pianificatore/trice in logistica I
-Giurista I
-Capo progetto II
-Collaboratore/trice scientifico/a II
 
+10
+10
+10
 10
 10
 10
@@ -2890,13 +2893,13 @@ FD
 10
 10
 10
-10
-9
-9
 
 19
 
 173.310
+Giurista I
+Capo progetto II
+Collaboratore/trice scientifico/a II
 Pianificatore/trice in logistica II
 Direttore/trice dei lavori
 Specialista in sicurezza
@@ -2923,6 +2926,39 @@ Disegnatore/trice
 Operaio/a specialista
 Operaio/a
 Addetto/a alle pulizie
+
+20
+
+10
+9
+9
+9
+9
+9
+9
+9
+9
+9
+8
+8
+8
+8
+7
+7
+7
+6
+6
+5
+5
+5
+4
+4
+4
+3
+3
+2
+1
+
 DIVISIONE DELLE CONTRIBUZIONI
 Cancelleria
 Ufficio esazione e condoni
@@ -3007,49 +3043,17 @@ FD
 Ufficio per lo sviluppo economico
 Capo ufficio I
 Responsabile di settore
-Responsabile di settore
-Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
-
-20
-
-9
-9
-9
-9
-9
-9
-9
-8
-8
-8
-8
-7
-7
-7
-6
-6
-5
-5
-5
-4
-4
-4
-3
-3
-2
-1
 
 FD
 FD
 
 14
 11
-11
-10
-9
 
 173.310
+Responsabile di settore
+Collaboratore/trice scientifico/a I
+Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico-amministrativo/a
 Segretario/a I
 Segretario/a II
@@ -3118,8 +3122,10 @@ Capo sede regionale ufficio stima
 Collaboratore/trice tecnico/a
 Collaboratore/trice tecnico-amministrativo/a
 Estimatore/trice
-Segretario/a II
 
+11
+10
+9
 7
 5
 4
@@ -3197,13 +3203,12 @@ FD
 9
 7
 6
-4
-
-Sezione del lavoro
 
 21
 
 173.310
+Segretario/a II
+Sezione del lavoro
 Uffici regionali di collocamento
 Ufficio giuridico
 Ufficio delle misure attive
@@ -3243,6 +3248,8 @@ Consulente informatico/a IV
 Segretario/a II
 Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
+
+4
 
 FD
 FD
@@ -3287,9 +3294,6 @@ Capo servizio II
 Segretario/a II
 UFFICIO DEL GIUDICE DEI PROVVEDIMENTI COERCITIVI
 Segretario/a giudiziario/a I
-Collaboratore/trice scientifico/a I
-Segretario/a giudiziario/a II
-Collaboratore/trice scientifico/a II
 
 22
 
@@ -3352,15 +3356,18 @@ FD
 7
 4
 11
-10
-10
-9
 
 173.310
+Collaboratore/trice scientifico/a I
+Segretario/a giudiziario/a II
+Collaboratore/trice scientifico/a II
 Segretario/a giudiziario/a III
 Capo servizio III
 Segretario/a II
 
+10
+10
+9
 7
 6
 4
@@ -3448,6 +3455,6 @@ Modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 20
 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115, 143, 237, 273, 279,
 305 e 313; BU 2022, 35, 44, 126, 139, 189, 216, 219, 231, 245, 246 e 247; BU 2023, 3, 27, 128, 193,
 259, 293, 317, 371 e 424; BU 2024, 24, 73, 126, 168, 263 e 325; BU 2025, 45, 53, 83, 160, 176 e 332;
-BU 2026, 3, 88, 129 e 240.
+BU 2026, 3, 88, 129, 240 e 311.
 
 23
