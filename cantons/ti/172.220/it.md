@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2026-08-21"
-source: "https://www.lexfind.ch/tolv/261919/it"
+version: "2026-09-18"
+source: "https://www.lexfind.ch/tolv/262336/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.220
 Regolamento
 sulle deleghe di competenze decisionali
-del 24 agosto 1994 (stato 21 agosto 2026)
+del 24 agosto 1994 (stato 18 settembre 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l'art. 4 della legge concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del 25 giugno 1928, giusta la modifica
@@ -2989,9 +2989,27 @@ L
 
 801.100
 
-27
+23 cpv. 1
+vigilanza sul rispetto dell’obbligo di formazione continua
+legge
+dei farmacisti
+sanitaria in
+combinazio
+ne
+con 40 lett.
+b LPMed
 
-designazione dei medici delegati
+DSS
+
+Farmacista cantonale
+
+no
+
+L
+
+801.100
+
+27
 
 CdS
 
@@ -2999,6 +3017,11 @@ DSS
 
 no
 
+22
+
+designazione dei medici delegati
+
+172.220
 L
 
 801.100
@@ -3046,9 +3069,6 @@ cantonale
 
 no
 
-22
-
-172.220
 L
 
 801.100
@@ -3057,29 +3077,17 @@ L
 
 promozione dell’informazione sugli effetti nocivi del fumo
 
-L
-
-801.100
-
-53 cpv. 3
-
-L
-
-801.100
-
-53a cpv. 2
-
-L
-
-801.100
-
-L
-
 CdS
 
 Ufficio del medico cantonale
 
 no
+
+L
+
+801.100
+
+53 cpv. 3
 
 applicazione delle leggi federali concernenti le professioni CdS
 sanitarie
@@ -3088,11 +3096,21 @@ Ufficio di sanità
 
 no
 
+L
+
+801.100
+
+53a cpv. 2
+
 DSS
 
 Ufficio di sanità
 
 no
+
+L
+
+801.100
 
 53b
 
@@ -3106,6 +3124,8 @@ DSS
 Ufficio di sanità
 
 no
+
+L
 
 801.100
 
@@ -3204,6 +3224,9 @@ Ufficio di sanità
 
 no
 
+23
+
+172.220
 L
 
 801.100
@@ -3266,9 +3289,6 @@ Ufficio di sanità
 
 no
 
-23
-
-172.220
 L
 
 801.100
@@ -3412,6 +3432,9 @@ DSS
 
 no
 
+24
+
+172.220
 L
 
 801.100
@@ -3509,9 +3532,6 @@ DSS
 
 no
 
-24
-
-172.220
 L
 
 801.100
@@ -3568,6 +3588,9 @@ Ufficio di sanità
 
 no
 
+25
+
+172.220
 L
 
 801.100
@@ -3593,8 +3616,8 @@ L
 sanitaria in
 combinazio
 ne con 58
-LATer, art.
-31 OM
+LATer e 57
+OM
 
 CdS
 
@@ -3602,14 +3625,6 @@ Farmacista cantonale
 
 no
 
-sorveglianza sulla legalità della fabbricazione, dello
-smercio, della dispensazione e della pubblicità di agenti
-terapeutici; diritto di ottenere prelievi gratuiti; notificazione
-all’Istituto
-
-25
-
-172.220
 L
 
 801.100
@@ -3667,6 +3682,14 @@ Ufficio di sanità
 
 no
 
+26
+
+sorveglianza sulla legalità della fabbricazione, dello
+smercio, della dispensazione e della pubblicità di agenti
+terapeutici; diritto di ottenere prelievi gratuiti; notificazione
+all’Istituto
+
+172.220
 L
 
 801.100
@@ -3680,16 +3703,18 @@ cpv. 2 lett.
 d e cpv. 3
 LATer
 
+L
+
+801.100
+
+L
+
 CdS
 
 I funzionari di cui all’art. 99 Legge
 sanitaria
 
 no
-
-L
-
-801.100
 
 90 legge
 ordine di distruzione di agenti terapeutici pericolosi per la
@@ -3705,11 +3730,6 @@ Farmacista cantonale
 
 no
 
-26
-
-172.220
-L
-
 801.100
 
 90 legge
@@ -3720,12 +3740,10 @@ cpv. 2 lett.
 e e cpv. 3
 LATer
 
-divieto della dispensazione di agenti terapeutici, la loro
-CdS
-importazione ed esportazione e ordine di ritiro immediato di
-agenti terapeutici dal mercato o la diffusione di
-raccomandazioni concernenti il comportamento da
-assumere al fine di prevenire danni
+Farmacista cantonale /
+Ufficio di sanità
+
+no
 
 L
 
@@ -3776,6 +3794,18 @@ Ufficio di sanità
 
 no
 
+divieto della dispensazione di agenti terapeutici, la loro
+CdS
+importazione ed esportazione e ordine di ritiro immediato di
+agenti terapeutici dal mercato o la diffusione di
+raccomandazioni concernenti il comportamento da
+assumere al fine di prevenire danni
+
+multe
+
+27
+
+172.220
 L
 L
 
@@ -3827,18 +3857,6 @@ competenza del Ministero pubblico
 
 no
 
-multe
-
-designazione altri funzionari
-
-Farmacista cantonale /
-Ufficio di sanità
-
-no
-
-27
-
-172.220
 L
 
 801.100
@@ -3915,6 +3933,11 @@ sanitari
 
 no
 
+28
+
+designazione altri funzionari
+
+172.220
 L
 
 822.100
@@ -3975,8 +3998,6 @@ sì
 DIPARTIMENTO DELL’EDUCAZIONE, DELLA CULTURA E DELLO SPORT (DECS)
 Atto
 
-28
-
 N.
 
 Art.
@@ -3985,12 +4006,12 @@ Oggetto
 
 Competenza
 originaria
+CdS
 
 Delega a
 
 Reclamo
 
-172.220
 L
 
 173.100
@@ -4000,8 +4021,6 @@ L
 pubblicazione concorsi per la nomina o l’incarico di
 docenti sul FU, annullamento, sospensione della
 procedura assunzione
-
-CdS
 
 DECS
 
@@ -4090,6 +4109,10 @@ manutenzione
 
 no
 
+Ufficio della geomatica
+
+no
+
 DIPARTIMENTO DEL TERRITORIO (DT)
 Atto
 
@@ -4118,23 +4141,24 @@ L
 
 18a
 
-Ufficio della geomatica
+domande di autorizzazione per spostamenti, rimozioni o CdS
+sostituzioni dei punti di misurazione concernenti
+proprietà dello Stato
 
-no
+29
 
+172.220
 L
 
 445.100
 
 8, 9 e 10
 
-domande di autorizzazione per spostamenti, rimozioni o CdS
-sostituzioni dei punti di misurazione concernenti
-proprietà dello Stato
 concessione di sussidi per opere di restauro di
-CdS
 monumenti appartenenti ad enti di diritto pubblico o
 privato
+
+CdS
 
 - fino a fr. 30’000: SST
 - fino a fr. 100’000: DSTM
@@ -4178,24 +4202,20 @@ L
 
 49
 
-multe in materia di monumenti storici ed artistici sino a
-30'000 franchi
-
 DT
 
 SST
 
 sì
 
-29
-
-172.220
 L
 
 480.100
 
-L
+41 cpv. 2
 
+multe in materia di monumenti storici ed artistici sino a
+30'000 franchi
 perseguimento delle contravvenzioni
 
 DT
@@ -4203,6 +4223,8 @@ DT
 SST
 
 no
+
+L
 
 600.100
 
@@ -4310,6 +4332,9 @@ CdS
 - fino a fr. 50’000: SAI
 - fino a fr. 100’000: SG
 
+30
+
+172.220
 L
 
 705.100
@@ -4389,11 +4414,6 @@ Servizi generali
 
 no
 
-30
-
-41 cpv. 2
-
-172.220
 R
 
 705.110
@@ -4539,6 +4559,9 @@ Sezione della mobilità
 
 no
 
+31
+
+172.220
 L
 
 726.100
@@ -4547,17 +4570,21 @@ L
 
 ordine di sostituzione del sentiero escursionistico
 
-DT
-
-Sezione della mobilità
-
-no
-
 L
 
 730.100
 
 43
+
+R
+
+730.110
+
+L
+
+Sezione della mobilità
+
+no
 
 singole assegnazioni di lavori a ditte titolari di contratti di CdS
 durata
@@ -4570,25 +4597,16 @@ costruzioni
 
 no
 
-R
-
-730.110
-
 13a cpv. 1
 
 autorizzazione a svolgere la commessa nella forma
 dell’appalto generale o dell’appalto totale
 
+CdS
+
 Divisione delle costruzioni
 
 no
-
-CdS
-
-31
-
-172.220
-L
 
 752.100
 
@@ -4749,6 +4767,11 @@ Ufficio della caccia e della pesca
 
 no
 
+32
+
+DT
+
+172.220
 L
 
 922.100
@@ -4809,9 +4832,6 @@ caccia e della pesca
 
 no
 
-32
-
-172.220
 L
 
 922.100
@@ -4870,7 +4890,9 @@ L
 
 173.100
 
-L
+12 e 17
+
+Oggetto
 
 Competenza
 originaria
@@ -4900,8 +4922,6 @@ SRU e Direzione IAS
 
 sì
 
-12 e 17
-
 accettazione delle notifiche di ritiro delle candidature a
 concorsi pubblici
 
@@ -4911,9 +4931,31 @@ SRU e Direzione IAS
 
 no
 
+rettifiche alle condizioni d’impiego in conseguenza di
+modifiche del regolamento concernente le funzioni e le
+classificazioni dei dipendenti dello Stato, di modifiche
+delle condizioni di nomina o incarico per intervenuti
+cambiamenti concernenti il rapporto d’impiego (ad
+esempio modifica della data d’inizio del rapporto
+d’impiego ecc.) o di errori amministrativi
+riduzione del grado di occupazione su richiesta del
+dipendente e con l’accordo del funzionario dirigente
+responsabile
+
+33
+
+172.220
+L
+
 173.100
 
 12 e 17
+
+esclusione dei candidati che non adempiono ai requisiti CdS
+richiesti nell’ambito di procedure di selezione articolate
+in più fasi
+incarichi di personale in formazione e apprendisti
+CdS
 
 SRU e Direzione IAS
 
@@ -4923,10 +4965,6 @@ L
 
 173.100
 
-SRU e Direzione IAS
-
-no
-
 L
 
 173.100
@@ -4935,11 +4973,10 @@ L
 lett. c
 16 lett. g
 
-esclusione dei candidati che non adempiono ai requisiti CdS
-richiesti nell’ambito di procedure di selezione articolate
-in più fasi
-incarichi di personale in formazione e apprendisti
-CdS
+SRU e Direzione IAS
+
+no
+
 definizione e modifica dei contratti di tirocinio per
 apprendisti
 
@@ -4959,38 +4996,23 @@ SRU e Direzione IAS
 
 no
 
-L
-
-173.100
+18 cpv. 2 e
+cpv. 3
 
 prolungamento e anticipo scadenza dell’incarico di
 apprendisti
 disdetta in periodo di prova e prolungo del periodo di
 prova
 
+L
+
+173.100
+
 CdS
 
 SRU, Sezione amministrativa DECS no
 e Direzione IAS
 
-18 cpv. 2 e
-cpv. 3
-
-Oggetto
-rettifiche alle condizioni d’impiego in conseguenza di
-modifiche del regolamento concernente le funzioni e le
-classificazioni dei dipendenti dello Stato, di modifiche
-delle condizioni di nomina o incarico per intervenuti
-cambiamenti concernenti il rapporto d’impiego (ad
-esempio modifica della data d’inizio del rapporto
-d’impiego ecc.) o di errori amministrativi
-riduzione del grado di occupazione su richiesta del
-dipendente e con l’accordo del funzionario dirigente
-responsabile
-
-33
-
-172.220
 L
 
 173.100
@@ -5090,6 +5112,9 @@ le acquiescenze e le desistenze
 SRU, Sezione amministrativa DECS no
 e Direzione IAS
 
+34
+
+172.220
 L
 
 173.100
@@ -5100,15 +5125,23 @@ modificazione delle norme d’applicazione concernenti
 l’orario di lavoro degli impiegati (norme generali e
 assoggettamento individuale)
 
-SRU e Direzione IAS
-
-sì
-
 R
 
 173.170
 
 4
+
+L
+
+173.300
+
+L
+
+CdS
+
+SRU e Direzione IAS
+
+sì
 
 la responsabilità per l’assunzione, la gestione e la firma SRU
 di tutti i rapporti contrattuali di lavoro con il personale di
@@ -5119,10 +5152,6 @@ Area di gestione
 
 no
 
-L
-
-173.300
-
 22
 
 concessione di gratificazioni per anzianità di servizio ai
@@ -5132,8 +5161,6 @@ SRU / Ufficio degli stipendi e delle
 assicurazioni e Direzione IAS
 
 sì
-
-L
 
 173.300
 
@@ -5146,13 +5173,6 @@ DR
 
 no
 
-34
-
-CdS
-
-CdS
-
-172.220
 L
 
 173.300
@@ -5248,19 +5268,26 @@ L
 
 17
 
+fissazione della scadenza per il pagamento della 13.ma CdS
+mensilità ai pensionati
+
 DR
 
 no
 
+CdS
+
+35
+
+172.220
 L
 
 600.100
 
-fissazione della scadenza per il pagamento della 13.ma CdS
-mensilità ai pensionati
 stipulazione, aggiornamento e modifica di contratti di
-CdS
 locazione
+
+CdS
 
 - fino a fr. 30’000: SL
 - fino a fr. 50’000: DR
@@ -5312,9 +5339,6 @@ DR
 
 sì
 
-35
-
-172.220
 L
 
 600.100
@@ -5385,22 +5409,17 @@ CdS
 
 DR
 
+36
+
 no
 
+172.220
 L
 
 600.100
 
 approvazione di liquidazioni e transazioni con
 compagnie di assicurazione per risarcimento danni
-
-CdS
-
-- fino a fr. 200’000: SRU / Ufficio
-degli stipendi e delle assicurazioni
-- oltre DR
-
-no
 
 L
 
@@ -5415,13 +5434,10 @@ attribuzione di mandati di consulenza tecnica per i
 Corpi pompieri, la lotta contro gli incendi e la polizia del
 fuoco
 
-36
-
 - fino a fr. 20’000: Ufficio della difesa no
 contro gli incendi
 - fino a fr. 50’000: DR
 
-172.220
 L
 
 600.100
@@ -5494,8 +5510,6 @@ L
 
 600.100
 
-3
-
 concessione dello svincolo di cauzione per lavori di
 costruzione gestiti dalla Sezione della logistica
 
@@ -5505,26 +5519,34 @@ SL
 
 no
 
+3
+
+CdS
+
+- fino a fr. 200’000: SRU / Ufficio
+degli stipendi e delle assicurazioni
+- oltre DR
+
+no
+
+37
+
+172.220
 L
 
 600.100
 
 3
 
-firma di contratti d’appalto e di mandato, di accordi e
-convenzioni in materia di costruzione, manutenzione,
-pulizia e arredamento, in conformità a decisioni del
-CdS o del GC
+L
 
-CdS
+600.100
+
+L
 
 SL
 
 no
-
-L
-
-600.100
 
 33 lett. c e 35 assunzione di impegni finanziari direttamente connessi CdS
 con l’attività dell'Azienda Agraria Cantonale di Mezzana
@@ -5533,8 +5555,6 @@ con l’attività dell'Azienda Agraria Cantonale di Mezzana
 AACM
 
 no
-
-L
 
 600.100
 
@@ -5562,9 +5582,6 @@ SF
 
 no
 
-37
-
-172.220
 L
 
 841.100
@@ -5703,29 +5720,26 @@ controlling
 
 no
 
-no
-
-Pubblicato nel BU 2000, 167.
-Modifiche: BU 1994, 483; BU 1995, 1; BU 1995, 180; BU 1995, 186; BU 1995, 362; BU 1995, 587; BU 1996, 186; BU 1997, 71; BU 1997, 164; BU 1997,
-284; BU 1997, 308; BU 1997, 470; BU 1997, 518; BU 1998, 57; BU 1998, 65; BU 1998, 113; BU 1998, 145; BU 1998, 268; BU 1998, 433; BU 1999, 65; BU
-1999, 151; BU 1999, 271; BU 2000, 5; BU 2000, 9; BU 2000, 29; BU 2000, 67; BU 2000, 96.
-Successive modifiche: BU 2000, 209; BU 2000, 219; BU 2000, 352; BU 2000, 360; BU 2001, 103; BU 2001, 208; BU 2001, 209; BU 2001, 215; BU 2001,
-319; BU 2002, 20; BU 2002, 59; BU 2002, 77; BU 2002, 110; BU 2002, 264; BU 2002, 363; BU 2002, 395; BU 2003, 3; BU 2003, 10; BU 2003, 112; BU
-2003, 145; BU 2003, 187; BU 2003, 509; BU 2003, 510; BU 2003, 511; BU 2004, 152; BU 2004, 166; BU 2004, 404; BU 2005, 44; BU 2005, 45; BU
-2005, 72; BU 2005, 139; BU 2005, 262; BU 2005, 353; BU 2005, 449; BU 2005, 452; BU 2006, 68; BU 2006, 78; BU 2006, 126; BU 2006, 211; BU 2006,
-259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43; BU 2007, 53; BU 2007, 99; BU 2007, 616; BU 2008, 205; BU 2008, 703;
 38
 
+firma di contratti d’appalto e di mandato, di accordi e
+convenzioni in materia di costruzione, manutenzione,
+pulizia e arredamento, in conformità a decisioni del
+CdS o del GC
+
+CdS
+
+no
+
 172.220
-BU 2009, 107; BU 2009, 168; BU 2009, 254; BU 2009, 284-285; BU 2009, 370-371; BU 2009, 377; BU 2009, 459; BU 2010, 21; BU 2010, 155; BU 2010,
-187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 101; BU 2011, 127; BU 2011, 168; BU 2011, 188; BU 2011, 285; BU 2011, 461;
-BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU 2013, 117; BU 2013, 138;
-BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301; BU 2014, 366; BU 2014, 440;
-BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016, 54-55;
-BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
-BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
-2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360; BU 2022, 43; BU 2022, 124; BU 2023, 65; BU 2023,
-71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385; BU 2024, 140; BU 2025, 18; BU 2025, 175; BU 2025, 270; BU 2026, 28; BU 2026, 181;
-BU 2026, 290; BU 2026, 291.
+Pubblicato nel BU 2000, 167.
+Modifiche: BU 1994, 483; BU 1995, 1, 180, 186, 362 e 587; BU 1996, 186; BU 1997, 71, 164, 284, 308, 470 e 518; BU 1998, 57, 65, 113, 145, 268 e 433;
+BU 1999, 65, 151 e 271; BU 2000, 5, 9, 29, 67, 96, 209, 219, 352 e 360; BU 2001, 103, 208, 209, 215 e 319; BU 2002, 20, 59, 77, 110, 264, 363 e 395;
+BU 2003, 3, 10, 112, 145, 187, 509, 510 e 511; BU 2004, 152, 166 e 404; BU 2005, 44, 45, 72, 139, 262, 353, 449 e 452; BU 2006, 68, 78, 126, 211,
+259, 308, 429 e 498; BU 2007, 3, 43, 53, 99 e 616; BU 2008, 205 e 703; BU 2009, 107, 168, 254, 284, 285, 370, 371, 377 e 459; BU 2010, 21, 155, 187,
+190, 196 e 502; BU 2011, 73, 101, 127, 168, 188, 285, 461, 493, 554 e 649; BU 2012, 48, 79, 238, 239, 444 e 451; BU 2013, 117, 138, 300 e 427; BU
+2014, 50, 68, 115, 126, 127, 285, 286, 301, 366, 440, 445 e 456; BU 2015, 56, 139, 449, 472, 485 e 589; BU 2016, 19, 54, 55, 184, 199, 409, 510 e 524;
+BU 2017, 79, 209, 227, 313 e 337; BU 2018, 90, 206, 250, 286 e 414; BU 2019, 43, 148, 342, 394 e 453; BU 2020, 80, 192, 385 e 396; BU 2021, 153,
+339 e 360; BU 2022, 43 e 124; BU 2023, 65, 71, 188, 317, 361 e 385; BU 2024, 140; BU 2025, 18, 175 e 270; BU 2026, 28, 181, 290, 291 e 310.
 
 39
