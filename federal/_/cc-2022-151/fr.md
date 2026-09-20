@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordonnance du 4 mars 2022 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2026-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260901/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260901-fr-xml.xml"
+version: "2026-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260921/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260921-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures en lien avec la situation <br>en Ukraine
 
-du 4 mars 2022 (État le 1<sup>er</sup> septembre 2026)
+du 4 mars 2022 (État le 21 septembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1553,7 +1553,8 @@ La fourniture, directe ou indirecte, des services suivants au gouvernement de la
 - e. des services de conseil informatique;
 - f. des services spatiaux commerciaux d’observation de la Terre ou de navigation par satellite;
 - g. des services d’intelligence artificielle consistant en l’accès à des modèles ou à des plateformes pour leur entraînement, leur réglage fin et leur inférence;
-- h. des services de calcul à haute performance, y compris l’accès au calcul accéléré par processeur graphique, ou des services d’informatique quantique.
+- h. des services de calcul à haute performance, y compris l’accès au calcul accéléré par processeur graphique, ou des services d’informatique quantique;
+- i. [^346] des services de sécurité gérés.
 
 <sup>2</sup> Les interdictions prévues à l’al. 1, let. a à c et e s’appliquent également aux personnes morales, entreprises ou entités dans les territoires désignés à l’annexe 6.
 
@@ -1569,7 +1570,7 @@ La fourniture, directe ou indirecte, des services suivants au gouvernement de la
 
 <sup>8</sup>
 
-Les interdictions prévues aux al. 1, 2, 4 et 5 ne s’appliquent pas:[^346]
+Les interdictions prévues aux al. 1, 2, 4 et 5 ne s’appliquent pas:[^347]
 
 - a. aux services et logiciels destinés à l’usage exclusif de personnes morales, d’entreprises ou d’entités en Fédération de Russie qui sont détenues ou contrôlées exclusivement ou conjointement par des personnes morales, des entreprises ou des entités établies ou constituées selon le droit suisse, le droit d’un État membre de l’EEE ou le droit d’un pays partenaire;
 - b. aux activités humanitaires, telles que l’acheminement d’une assistance ou la facilitation de cet acheminement, y compris en ce qui concerne les fournitures médicales et les denrées alimentaires, ou le transfert de travailleurs humanitaires et de l’aide connexe, ou à des fins d’évacuation, pour autant que ces activités soient réalisées par des organismes publics ou par des entreprises et entités qui reçoivent un financement de la Confédération pour mener des activités humanitaires.
@@ -1620,13 +1621,13 @@ Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF,
 
 <sup>16</sup> Il peut, après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations à l’interdiction prévue à l’al. 1, let. f, pour des services nécessaires à la coopération intergouvernementale dans le domaine des programmes spatiaux.
 
-###### Art. 28f[^347] Interdiction de prise d’influence dans les infrastructures critiques
+###### Art. 28f[^348] Interdiction de prise d’influence dans les infrastructures critiques
 
 <sup>1</sup> Il est interdit de permettre à des ressortissants russes ou à des personnes physiques résidant en Fédération de Russie d’exercer une fonction au sein des organes directeurs des propriétaires ou opérateurs d’infrastructures critiques.
 
 <sup>2</sup> L’interdiction prévue à l’al. 1 ne s’applique pas à l’exercice d’une fonction visée à l’al. 1 par des personnes qui sont exclusivement ou également ressortissants de la Suisse, d’un État membre de l’EEE ou du Royaume-Uni.
 
-###### Art. 28g[^348] Interdiction d’accepter des dons du gouvernement russe
+###### Art. 28g[^349] Interdiction d’accepter des dons du gouvernement russe
 
 <sup>1</sup>
 
@@ -1644,7 +1645,7 @@ L’al. 1 s’applique:
 - a. aux partis ou alliances politiques;
 - b. aux organisations non gouvernementales;
 - c. aux fournisseurs de services de médias;
-- d. aux établissements de recherche publics et privés, aux universités et hautes écoles, aux organismes de recherche et de technologie, aux organismes et agences publics ainsi qu’aux entreprises et autres établissements des secteurs industriel et commercial qui mettent en œuvre des mesures de recherche et d’innovation, au sens de l’ordonnance du 20 janvier 2021 relative aux mesures concernant la participation de la Suisse aux programmes de l’Union européenne pour la recherche et l’innovation[^349];
+- d. aux établissements de recherche publics et privés, aux universités et hautes écoles, aux organismes de recherche et de technologie, aux organismes et agences publics ainsi qu’aux entreprises et autres établissements des secteurs industriel et commercial qui mettent en œuvre des mesures de recherche et d’innovation, au sens de l’ordonnance du 20 janvier 2021 relative aux mesures concernant la participation de la Suisse aux programmes de l’Union européenne pour la recherche et l’innovation[^350];
 - e. aux personnes physiques associées à des personnes, entités ou organismes visés à la let. d.
 
 <sup>3</sup>
@@ -1656,15 +1657,15 @@ L’interdiction prévue à l’al. 1 ne s’applique pas aux dons, aux avantage
 
 <sup>4</sup> Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations à l’interdiction prévue à l’al. 1 en vue de l’acceptation de dons, d’avantages économiques ou de soutien en faveur des personnes, entités et organismes visés à l’al. 2, let. b ou c, pour autant que cette acceptation ne nuise pas aux processus démocratiques en Suisse ni ne porte atteinte à ses fondements démocratiques.
 
-###### Art. 28h[^350] Interdiction de réassurer des navires ou aéronefs d’occasion russes
+###### Art. 28h[^351] Interdiction de réassurer des navires ou aéronefs d’occasion russes
 
 Il est interdit, pendant les cinq années suivant la vente ou toute forme de location de navires ou d’aéronefs qui ont été exploités par le gouvernement de la Fédération de Russie ou par une personne morale, une entreprise ou une entité en Fédération de Russie, de vendre, de mettre à disposition de conclure ou de souscrire tout contrat ou accord ayant pour résultat la reprise, le transfert ou la cession de risques associés à la couverture d’assurance de ces navires ou aéronefs.
 
-###### Art. 28i[^351] Interdiction liée aux transactions en rapport avec des utilisateurs de droits de propriété intellectuelle ou de secrets d’affaires
+###### Art. 28i[^352] Interdiction liée aux transactions en rapport avec des utilisateurs de droits de propriété intellectuelle ou de secrets d’affaires
 
 Il est interdit de participer directement ou indirectement à toute transaction avec des personnes morales, entités ou organismes visés à l’annexe 39 qui utilisent des droits de propriété intellectuelle ou des secrets d’affaires.
 
-###### Art. 28j[^352] Interdiction liée aux transactions en rapport avec l’exécution de certaines décisions russes
+###### Art. 28j[^353] Interdiction liée aux transactions en rapport avec l’exécution de certaines décisions russes
 
 <sup>1</sup> Il est interdit de participer, directement ou indirectement, à toute transaction avec des personnes, entreprises ou entités visées à l’annexe 40 qui ont bénéficié d’une décision prise en vertu du décret n<sup>o</sup> 302 du président de la Fédération de Russie du 25 avril 2023, tel que modifié par la loi fédérale n<sup>o</sup> 470‑FZ du 4 août 2023, telle que modifiée ultérieurement, ou de la législation russe y afférente ou équivalente.
 
@@ -1676,7 +1677,7 @@ L’interdiction prévue à l’al. 1 ne s’applique pas:
 - b. aux transactions qui sont nécessaires pour garantir l’accès aux procédures judiciaires, administratives ou arbitrales en Suisse ou dans un État membre de l’EEE, ou à la reconnaissance ou à l’exécution d’un jugement ou d’une sentence arbitrale rendus en Suisse ou dans un État membre de l’EEE;
 - c. au versement de dommages-intérêts conformément à l’art. 30*f*.
 
-###### Art. 28k[^353] Interdiction liée aux transactions en rapport avec l’exécution de certaines créances dans des États tiers
+###### Art. 28k[^354] Interdiction liée aux transactions en rapport avec l’exécution de certaines créances dans des États tiers
 
 <sup>1</sup>
 
@@ -1702,13 +1703,13 @@ L’interdiction prévue à l’al. 1 ne s’applique pas:
 
 <sup>2</sup>
 
-Le Secrétariat d’État aux migrations (SEM) et le DFAE dans le cadre de sa compétence visée à l’art. 38 de l’ordonnance du 15 août 2018 sur l’entrée et l’octroi de visas[^354], peuvent autoriser des dérogations:
+Le Secrétariat d’État aux migrations (SEM) et le DFAE dans le cadre de sa compétence visée à l’art. 38 de l’ordonnance du 15 août 2018 sur l’entrée et l’octroi de visas[^355], peuvent autoriser des dérogations:
 
 - a. s’il existe des motifs humanitaires avérés;
 - b. si la personne se déplace pour assister à des conférences internationales ou pour prendre part à un dialogue politique concernant l’Ukraine, ou
 - c. si la sauvegarde d’intérêts suisses l’exige.
 
-###### Art. 29a[^355] Déclaration obligatoire concernant l’entrée en Suisse et le transit par la Suisse
+###### Art. 29a[^356] Déclaration obligatoire concernant l’entrée en Suisse et le transit par la Suisse
 
 <sup>1</sup>
 
@@ -1726,9 +1727,9 @@ La notification au DFAE doit comprendre les informations suivantes:
 - b. le point et la date d’entrée en Suisse;
 - c. le point et la date de sortie de la Suisse.
 
-<sup>3</sup> Les ressortissants russes soumis à la déclaration obligatoire prévue à l’al. 1 doivent, durant leur séjour en Suisse, être munis d’une copie de la déclaration et la présenter, sur demande, aux autorités compétentes.[^356]
+<sup>3</sup> Les ressortissants russes soumis à la déclaration obligatoire prévue à l’al. 1 doivent, durant leur séjour en Suisse, être munis d’une copie de la déclaration et la présenter, sur demande, aux autorités compétentes.[^357]
 
-###### Art. 29a<sup>bis</sup>[^357] Trafic aérien
+###### Art. 29a<sup>bis</sup>[^358] Trafic aérien
 
 <sup>1</sup>
 
@@ -1736,14 +1737,14 @@ Décoller du territoire suisse, atterrir sur le territoire suisse et survoler le
 
 - a. les aéronefs des transporteurs aériens russes titulaires d’un certificat d’exploitation ou d’une autorisation équivalente délivrés par les autorités russes, y compris les aéronefs exploités par ces entreprises dans le cadre d’accords de partage de codes ou de réservation de capacité;
 - b. les aéronefs enregistrés en Fédération de Russie ou détenus, affrétés ou contrôlés par toute personne physique ou morale, entreprise ou entité russe;
-- c.[^358] les aéronefs utilisés dans le cadre d’un vol non régulier et pour lesquels une personne physique ou morale, une entité ou un organisme russe est en mesure de déterminer effectivement le lieu ou l’heure de décollage ou d’atterrissage.
+- c.[^359] les aéronefs utilisés dans le cadre d’un vol non régulier et pour lesquels une personne physique ou morale, une entité ou un organisme russe est en mesure de déterminer effectivement le lieu ou l’heure de décollage ou d’atterrissage.
 
 <sup>1bis</sup>
 
 Décoller du territoire suisse, atterrir sur le territoire suisse et survoler le territoire suisse est interdit pour:
 
 - a. les transporteurs aériens visés à l’annexe 35;
-- b. les entités détenues ou contrôlées par un transporteur aérien visé à la let. a.[^359]
+- b. les entités détenues ou contrôlées par un transporteur aérien visé à la let. a.[^360]
 
 <sup>2</sup>
 
@@ -1752,39 +1753,39 @@ Les interdictions prévues à l’al. 1 ne s’appliquent pas:
 - a. aux vols à des fins humanitaires;
 - b. aux vols de recherche et de sauvetage;
 - c. aux vols de rapatriement d’aéronefs en location autorisés par l’Office fédéral de l’aviation civile (OFAC);
-- d.[^360] …
-- e. aux vols d’aéronefs militaires et d’autres aéronefs d’État étrangers qui disposent d’une autorisation (diplomatic clearance) conformément à l’art. 4 de l’ordonnance du 23 mars 2005 sur la sauvegarde de la souveraineté sur l’espace aérien[^361];
-- f.[^362] aux aéronefs dont la capacité maximale est de quatre places assises et dont la masse maximale au décollage n’excède pas 2000 kg, lorsqu’ils sont utilisés sur le territoire suisse pour des vols privés, non professionnels, à des fins récréatives ou à des fins de formation dans le cadre de licences de pilote privé et des évaluations y afférentes auprès de prestataires de formation de la Suisse.
+- d.[^361] …
+- e. aux vols d’aéronefs militaires et d’autres aéronefs d’État étrangers qui disposent d’une autorisation (diplomatic clearance) conformément à l’art. 4 de l’ordonnance du 23 mars 2005 sur la sauvegarde de la souveraineté sur l’espace aérien[^362];
+- f.[^363] aux aéronefs dont la capacité maximale est de quatre places assises et dont la masse maximale au décollage n’excède pas 2000 kg, lorsqu’ils sont utilisés sur le territoire suisse pour des vols privés, non professionnels, à des fins récréatives ou à des fins de formation dans le cadre de licences de pilote privé et des évaluations y afférentes auprès de prestataires de formation de la Suisse.
 
-<sup>2bis</sup> Les interdictions prévues aux al. 1 et 1<sup>bis</sup> ne s’appliquent pas aux survols et atterrissages d’urgence.[^363]
+<sup>2bis</sup> Les interdictions prévues aux al. 1 et 1<sup>bis</sup> ne s’appliquent pas aux survols et atterrissages d’urgence.[^364]
 
-<sup>3</sup> L’OFAC peut, après avoir consulté les services compétents du SECO et du DFAE, autoriser des dérogations aux interdictions prévues aux al. 1 et 1<sup>bis</sup> si la sauvegarde d’intérêts suisses l’exige ou à d’autres fins conformes aux objectifs de la présente ordonnance.[^364]
+<sup>3</sup> L’OFAC peut, après avoir consulté les services compétents du SECO et du DFAE, autoriser des dérogations aux interdictions prévues aux al. 1 et 1<sup>bis</sup> si la sauvegarde d’intérêts suisses l’exige ou à d’autres fins conformes aux objectifs de la présente ordonnance.[^365]
 
-<sup>3bis</sup> L’OFAC peut, après avoir consulté les services compétents du SECO et du DFAE, autoriser des dérogations aux interdictions prévues à l’al. 1 pour l’exploitation d’un aéronef sans équipage en catégorie ouverte conformément à l’annexe de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien[^365], pour autant qu’il s’agisse de vols privés, non commerciaux ou non professionnels effectués sur le territoire et dans l’espace aérien de la Suisse à des fins récréatives.[^366]
+<sup>3bis</sup> L’OFAC peut, après avoir consulté les services compétents du SECO et du DFAE, autoriser des dérogations aux interdictions prévues à l’al. 1 pour l’exploitation d’un aéronef sans équipage en catégorie ouverte conformément à l’annexe de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien[^366], pour autant qu’il s’agisse de vols privés, non commerciaux ou non professionnels effectués sur le territoire et dans l’espace aérien de la Suisse à des fins récréatives.[^367]
 
-<sup>4</sup> Les exploitants d’aéronefs assurant des vols non réguliers entre la Fédération de Russie et la Suisse, y compris via un pays tiers, doivent transmettre toutes les informations pertinentes concernant le vol à l’OFAC au moins 48 heures à l’avance.[^367]
+<sup>4</sup> Les exploitants d’aéronefs assurant des vols non réguliers entre la Fédération de Russie et la Suisse, y compris via un pays tiers, doivent transmettre toutes les informations pertinentes concernant le vol à l’OFAC au moins 48 heures à l’avance.[^368]
 
 <sup>5</sup>
 
 Les exploitants d’aéronefs visés à l’al. 1, let. c, transmettent à l’OFAC, à sa demande et dans le délai fixé par celui-ci, avant l’atterrissage sur le territoire suisse, le décollage du territoire suisse ou le survol de la Suisse, toutes les informations pertinentes concernant le vol, notamment:
 
 - a. les informations sur le propriétaire effectif de l’aéronef et, s’il y a lieu, sur la personne physique ou morale, l’entité ou l’organisme qui a affrété l’aéronef;
-- b. une déclaration générale, un manifeste de passagers ou un document officiel indiquant le nom complet, la date de naissance, le lieu de naissance et toutes les nationalités de l’ensemble des passagers et des membres d’équipage.[^368]
+- b. une déclaration générale, un manifeste de passagers ou un document officiel indiquant le nom complet, la date de naissance, le lieu de naissance et toutes les nationalités de l’ensemble des passagers et des membres d’équipage.[^369]
 
-###### Art. 29b[^369] Interdictions relatives à la publicité dans certains médias russes
+###### Art. 29b[^370] Interdictions relatives à la publicité dans certains médias russes
 
 Il est interdit de placer ou de faire placer de la publicité pour des produits ou des services transmis ou diffusés dans des programmes de radio et de télévision ou dans d’autres contenus électroniques, qui sont établis ou diffusés par une personne morale, une entreprise ou une entité visée à l’annexe 25. Cette interdiction s’applique indépendamment du mode de transmission ou de diffusion des contenus.
 
-###### Art. 29c[^370] Interdictions concernant les marchés publics
+###### Art. 29c[^371] Interdictions concernant les marchés publics
 
 <sup>1</sup>
 
-Les adjudicateurs des marchés publics soumis aux accords internationaux en vertu de l’art. 4, al. 1 et 2, de la loi fédérale du 21 juin 2019 sur les marchés publics (LMP)[^371], de l’art. 8, al. 1, de l’Accord intercantonal du 25 novembre 1994 / 15 mars 2001 sur les marchés publics (AIMP 2001)[^372] et de l’art. 4, al. 1 et 2, de l’Accord intercantonal du 15 novembre 2019 sur les marchés publics (AIMP 2019)[^373] ont l’interdiction de passer des marchés publics au sens des art. 8 LMP, 6 AIMP 2001 et 8 AIMP 2019, à partir des valeurs seuils indiquées dans les accords internationaux:[^374]
+Les adjudicateurs des marchés publics soumis aux accords internationaux en vertu de l’art. 4, al. 1 et 2, de la loi fédérale du 21 juin 2019 sur les marchés publics (LMP)[^372], de l’art. 8, al. 1, de l’Accord intercantonal du 25 novembre 1994 / 15 mars 2001 sur les marchés publics (AIMP 2001)[^373] et de l’art. 4, al. 1 et 2, de l’Accord intercantonal du 15 novembre 2019 sur les marchés publics (AIMP 2019)[^374] ont l’interdiction de passer des marchés publics au sens des art. 8 LMP, 6 AIMP 2001 et 8 AIMP 2019, à partir des valeurs seuils indiquées dans les accords internationaux:[^375]
 
 - a. à un ressortissant russe ou une personne physique résidant en Fédération de Russie;
 - b. à une personne morale, une entreprise ou une entité établie en Fédération de Russie;
 - c. à une personne morale, une entreprise ou une entité détenue, directement ou indirectement, à plus de 50 % par une personne physique, une personne morale, une entreprise ou une entité au sens des let. a ou b;
-- d.[^375] à une personne physique ou morale, une entreprise ou une entité agissant pour le compte ou selon les instructions d’une personne physique, d’une personne morale, d’une entreprise ou d’une entité au sens des let. a, b ou c.
+- d.[^376] à une personne physique ou morale, une entreprise ou une entité agissant pour le compte ou selon les instructions d’une personne physique, d’une personne morale, d’une entreprise ou d’une entité au sens des let. a, b ou c.
 
 <sup>2</sup> Il est interdit aux adjudicateurs visés à l’al. 1 de conclure des contrats de marchés publics relevant du champ d’application de l’al. 1 avec une personne physique ou morale, une entreprise ou une entité au sens de l’al. 1, let. a à d.
 
@@ -1815,13 +1816,13 @@ Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF,
 
 <sup>9</sup> Les adjudicateurs visés à l’al. 7 et les cantons visés à l’al. 8 annoncent au SECO les cas d’application de l’al. 3.
 
-###### Art. 29d[^376] Interdictions concernant certaines décisions de tribunaux russes
+###### Art. 29d[^377] Interdictions concernant certaines décisions de tribunaux russes
 
 <sup>1</sup> Aucune injonction, aucune ordonnance, aucune décision formelle, aucun jugement ni aucune autre décision de justice prononcés en vertu des art. 248.1 et 248.2 du code de procédure d’arbitrage de la Fédération de Russie ou découlant de celui-ci ou d’une disposition équivalente de la législation russe ne sont reconnus ni mis en œuvre ou exécutés.
 
-<sup>1bis</sup> Les ressortissants suisses, les personnes physiques résidant en Suisse et les personnes morales, entités et organismes établis en Suisse peuvent demander aux tribunaux suisses compétents de constater la compétence exclusive du tribunal arbitral convenu. Le tribunal peut ordonner aux personnes physiques, entreprises et entités visées à l’art. 30 de ne pas engager ou poursuivre une procédure judiciaire à l’étranger.[^377]
+<sup>1bis</sup> Les ressortissants suisses, les personnes physiques résidant en Suisse et les personnes morales, entités et organismes établis en Suisse peuvent demander aux tribunaux suisses compétents de constater la compétence exclusive du tribunal arbitral convenu. Le tribunal peut ordonner aux personnes physiques, entreprises et entités visées à l’art. 30 de ne pas engager ou poursuivre une procédure judiciaire à l’étranger.[^378]
 
-<sup>1ter</sup> En cas de non-respect de l’ordonnance judiciaire visée à l’al. 1<sup>bis</sup>, les personnes physiques, entreprises et entités responsables visées à l’art. 30 sont tenues d’indemniser pour les dommages causés les ressortissants suisses, les personnes physiques résidant en Suisse et les personnes morales, entités et organismes établis en Suisse qui sont concernés.[^378]
+<sup>1ter</sup> En cas de non-respect de l’ordonnance judiciaire visée à l’al. 1<sup>bis</sup>, les personnes physiques, entreprises et entités responsables visées à l’art. 30 sont tenues d’indemniser pour les dommages causés les ressortissants suisses, les personnes physiques résidant en Suisse et les personnes morales, entités et organismes établis en Suisse qui sont concernés.[^379]
 
 <sup>2</sup> Aucune demande d’entraide judiciaire pénale en lien avec une prétendue violation d’une injonction, d’une ordonnance, d’une décision formelle, d’un jugement ou d’une autre décision de justice visés à l’al. 1 n’est exécutée.
 
@@ -1831,29 +1832,29 @@ Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF,
 
 <sup>1</sup>
 
-Il est interdit d’honorer les créances qui se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée, directement ou indirectement, par des mesures imposées par la présente ordonnance, l’ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine[^379] ou l’ordonnance du 2 avril 2014 instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine[^380]; cette interdiction s’applique aux créances détenues par:
+Il est interdit d’honorer les créances qui se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée, directement ou indirectement, par des mesures imposées par la présente ordonnance, l’ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine[^380] ou l’ordonnance du 2 avril 2014 instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine[^381]; cette interdiction s’applique aux créances détenues par:
 
-- a.[^381] des personnes physiques, entreprises ou entités visées aux annexes de la présente ordonnance;
-- a<sup>bis</sup>.[^382] des entreprises ou entités établies en dehors de la Suisse et de l’EEE et dans laquelle des personnes physiques, des entreprises ou des entités visées aux annexes de la présente ordonnance détiennent, directement ou indirectement, une participation de plus de 50 %;
+- a.[^382] des personnes physiques, entreprises ou entités visées aux annexes de la présente ordonnance;
+- a<sup>bis</sup>.[^383] des entreprises ou entités établies en dehors de la Suisse et de l’EEE et dans laquelle des personnes physiques, des entreprises ou des entités visées aux annexes de la présente ordonnance détiennent, directement ou indirectement, une participation de plus de 50 %;
 - b. toute autre personne physique, entreprise ou entité russe;
-- b<sup>bis</sup>.[^383] des personnes physiques, des entreprises ou des entités dans les territoires désignés à l’annexe 6;
-- c.[^384] des personnes physiques, des entreprises ou des entités agissant au nom ou selon les instructions d’une personne physique, d’une entreprise ou d’une entité visée aux let. a à b<sup>bis</sup>;
-- d.[^385]
+- b<sup>bis</sup>.[^384] des personnes physiques, des entreprises ou des entités dans les territoires désignés à l’annexe 6;
+- c.[^385] des personnes physiques, des entreprises ou des entités agissant au nom ou selon les instructions d’une personne physique, d’une entreprise ou d’une entité visée aux let. a à b<sup>bis</sup>;
+- d.[^386]
   des personnes physiques d’un État tiers en dehors de la Suisse, de l’EEE et d’un pays partenaire de l’EEE qui ne sont pas ressortissantes russes et des personnes morales, entreprises ou entités établies dans un tel État tiers, qui:
   - 1. vendent, fournissent ou exportent des biens, des technologies et des services dont la vente, la fourniture ou l’exportation sont interdites par des mesures instituées en vertu de la présente ordonnance, l’ordonnance instituant des mesures en lien avec la situation en Ukraine ou l’ordonnance instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine, aux personnes visées à la let. a, a<sup>bis</sup>, b ou c ou aux fins d’une utilisation en Fédération de Russie,
   - 2. mettent à la disposition d’une personne physique, d’une entreprise ou d’une entité visée à la let. a ou c des avoirs ou des ressources économiques en enfreignant une interdiction prévue par la présente ordonnance, l’ordonnance instituant des mesures en lien avec la situation en Ukraine ou l’ordonnance instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine.
 
-<sup>2</sup> Dans toute procédure visant à faire valoir une créance, la charge de la preuve que la satisfaction de la demande n’est pas interdite par l’al. 1 incombe à la personne physique, entreprise ou entité faisant valoir la créance.[^386]
+<sup>2</sup> Dans toute procédure visant à faire valoir une créance, la charge de la preuve que la satisfaction de la demande n’est pas interdite par l’al. 1 incombe à la personne physique, entreprise ou entité faisant valoir la créance.[^387]
 
-# Section 4a[^387] Autorisations exceptionnelles pour la cession d’actifs en Fédération de Russie
+# Section 4a[^388] Autorisations exceptionnelles pour la cession d’actifs en Fédération de Russie
 
 ###### Art. 30a Dérogations aux interdictions concernant l’importation, la vente, la livraison, le transit ou le transport de biens
 
 <sup>1</sup>
 
-Le SECO peut, jusqu’au 31 décembre 2026, autoriser des dérogations aux interdictions prévues aux art. 4, 5, 9, 9*a*, 9*b*, 10, 11, 11*a* et 14*b* concernant la vente, la livraison, le transit ou le transport des biens visés aux annexes 1, 3, 4, 5, 16, 18, 19 et 23 et des biens énumérés à l’annexe 2 OCB[^388] ainsi que la vente, la concession de licences ou tout autre transfert de droits de propriété intellectuelle ou de secrets d’affaires, de même que l’octroi de droits permettant de consulter ou de réutiliser tout matériel ou toute information protégés par des droits de propriété intellectuelle ou constituant des secrets d’affaires, en rapport avec les biens en question, pour autant que:[^389]
+Le SECO peut, jusqu’au 31 décembre 2026, autoriser des dérogations aux interdictions prévues aux art. 4, 5, 9, 9*a*, 9*b*, 10, 11, 11*a* et 14*b* concernant la vente, la livraison, le transit ou le transport des biens visés aux annexes 1, 3, 4, 5, 16, 18, 19 et 23 et des biens énumérés à l’annexe 2 OCB[^389] ainsi que la vente, la concession de licences ou tout autre transfert de droits de propriété intellectuelle ou de secrets d’affaires, de même que l’octroi de droits permettant de consulter ou de réutiliser tout matériel ou toute information protégés par des droits de propriété intellectuelle ou constituant des secrets d’affaires, en rapport avec les biens en question, pour autant que:[^390]
 
-- a. les activités susmentionnées soient strictement nécessaires à la cession d’actifs ou à la cessation d’activités[^390] en Fédération de Russie;
+- a. les activités susmentionnées soient strictement nécessaires à la cession d’actifs ou à la cessation d’activités[^391] en Fédération de Russie;
 - b.
   les biens et technologies soient la propriété:
   - 1. de ressortissants suisses,
@@ -1866,15 +1867,15 @@ Le SECO peut, jusqu’au 31 décembre 2026, autoriser des dérogations aux inter
 
 <sup>2bis</sup>
 
-Il peut, jusqu’au 31 décembre 2026, autoriser des dérogations aux interdictions prévues aux art. 4, 5, 11 et 11*a* concernant la vente, la livraison, le transit ou le transport des biens visés aux annexes 1, 5 et 23*a* et des biens énumérés à l’annexe 2 OCB ou concernant des services connexes, pour autant que ces activités soient strictement nécessaires à la cession d’actifs d’une coentreprise:[^391]
+Il peut, jusqu’au 31 décembre 2026, autoriser des dérogations aux interdictions prévues aux art. 4, 5, 11 et 11*a* concernant la vente, la livraison, le transit ou le transport des biens visés aux annexes 1, 5 et 23*a* et des biens énumérés à l’annexe 2 OCB ou concernant des services connexes, pour autant que ces activités soient strictement nécessaires à la cession d’actifs d’une coentreprise:[^392]
 
 - a. qui exploite une infrastructure de gazoduc entre la Russie et des pays tiers;
 - b. qui a été établie ou constituée avant le 3 mars 2022 selon le droit suisse ou le droit d’un État membre de l’EEE, et
-- c. qui associe une personne morale, une entité ou un organisme russe.[^392]
+- c. qui associe une personne morale, une entité ou un organisme russe.[^393]
 
 <sup>3</sup>
 
-Il peut autoriser des dérogations aux interdictions visées aux art. 14*a* et 14*c* concernant l’importation, le transit et le transport des biens énumérés dans les annexes 17 et 20 jusqu’au 31 décembre 2026, pour autant que:[^393]
+Il peut autoriser des dérogations aux interdictions visées aux art. 14*a* et 14*c* concernant l’importation, le transit et le transport des biens énumérés dans les annexes 17 et 20 jusqu’au 31 décembre 2026, pour autant que:[^394]
 
 - a. les activités susmentionnées soient strictement nécessaires à la cession d’actifs ou à la cessation d’activités en Fédération de Russie;
 - b.
@@ -1885,84 +1886,84 @@ Il peut autoriser des dérogations aux interdictions visées aux art. 14*a* et 1
   - 4. d’une personne morale, d’une entité ou d’un organisme établi en Fédération de Russie et détenu, ou contrôlé exclusivement ou conjointement, par une personne morale, une entité ou un organisme établi ou constitué selon le droit suisse ou le droit d’un État membre de l’EEE, et que
 - c. les biens concernés aient été physiquement situés en Fédération de Russie avant l’entrée en vigueur des interdictions prévues aux art. 14*a* et 14*c* en ce qui concerne ces biens.
 
-###### Art. 30b[^394] Dérogations à l’interdiction liée aux transactions avec des sociétés d’État
+###### Art. 30b[^395] Dérogations à l’interdiction liée aux transactions avec des sociétés d’État
 
 Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations à l’interdiction liée aux transactions avec des sociétés d’État prévue à l’art. 24*a*, al. 1, afin de permettre les transactions strictement nécessaires, d’ici au 31 décembre 2026, à la cession d’actifs ou au retrait d’une personne morale, d’une entité ou d’un organisme établi en Suisse ou dans un État membre de l’EEE par les entités visées à l’art. 24*a*, al. 1, ou leurs établissements en Suisse ou dans un État membre de l’EEE.
 
-###### Art. 30c Dérogations aux interdictions concernant certains services et logiciels[^395]
+###### Art. 30c Dérogations aux interdictions concernant certains services et logiciels[^396]
 
 <sup>1</sup>
 
-Le SECO peut, jusqu’au 31 décembre 2026 et après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations aux interdictions concernant les services et logiciels visés à l’art. 28*e*, pour autant que:[^396]
+Le SECO peut, jusqu’au 31 décembre 2026 et après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations aux interdictions concernant les services et logiciels visés à l’art. 28*e*, pour autant que:[^397]
 
 - a. les services ou logiciels soient strictement nécessaires à la cession d’actifs ou à la cessation d’activités en Fédération de Russie, et que
-- b. les services ou logiciels soient fournis au bénéfice exclusif de personnes morales, entités ou organismes résultant de la cession.[^397]
+- b. les services ou logiciels soient fournis au bénéfice exclusif de personnes morales, entités ou organismes résultant de la cession.[^398]
 
-<sup>2</sup> Il rejette la demande d’autorisation d’une dérogation visée à l’al. 1 s’il existe des motifs suffisants de penser que les services ou logiciels concernés pourraient être destinés directement ou indirectement au gouvernement de la Fédération de Russie ou à des utilisateurs finaux militaires, ou affectés à une utilisation finale militaire en Fédération de Russie.[^398]
+<sup>2</sup> Il rejette la demande d’autorisation d’une dérogation visée à l’al. 1 s’il existe des motifs suffisants de penser que les services ou logiciels concernés pourraient être destinés directement ou indirectement au gouvernement de la Fédération de Russie ou à des utilisateurs finaux militaires, ou affectés à une utilisation finale militaire en Fédération de Russie.[^399]
 
-<sup>3</sup> …[^399]
+<sup>3</sup> …[^400]
 
-###### Art. 30c<sup>bis</sup>[^400] Dérogations à l’interdiction d’honorer certaines créances
+###### Art. 30c<sup>bis</sup>[^401] Dérogations à l’interdiction d’honorer certaines créances
 
 Le SECO peut, jusqu’au 31 décembre 2026 et après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations à l’interdiction d’honorer certaines créances de personnes physiques, entreprises ou entités visées à l’art. 30, let. b, si cela est nécessaire à la cession d’actifs ou à la cessation d’activités en Fédération de Russie.
 
-###### Art. 30c<sup>ter</sup>[^401] Dérogations à l’interdiction d’utiliser des services spécialisés de messagerie financière
+###### Art. 30c<sup>ter</sup>[^402] Dérogations à l’interdiction d’utiliser des services spécialisés de messagerie financière
 
 Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations à l’interdiction prévue à l’art. 27*a*, al. 2, pour autant que l’exécution des transactions soit nécessaire à la cession d’actifs ou à la cessation d’activités en Fédération de Russie au plus tard le 26 août 2025 qui étaient couvertes par des garanties de crédits à l’exportation fournies par la Suisse.
 
-###### Art. 30c<sup>quater</sup>[^402] Dérogations à l’interdiction liée aux transactions et aux cofinancements avec le Russian Direct Investment Fund
+###### Art. 30c<sup>quater</sup>[^403] Dérogations à l’interdiction liée aux transactions et aux cofinancements avec le Russian Direct Investment Fund
 
 Le SECO peut, jusqu’au 31 décembre 2026, après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations à l’interdiction prévue à l’art. 26, al. 1, si cela est nécessaire à la cession d’actifs en Fédération de Russie et au retrait de la Fédération de Russie ou à la cessation d’activités en Fédération de Russie.
 
-###### Art. 30c<sup>quinquies</sup>[^403] Dérogations à l’interdiction liée aux transactions avec certaines banques
+###### Art. 30c<sup>quinquies</sup>[^404] Dérogations à l’interdiction liée aux transactions avec certaines banques
 
 Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations à l’interdiction prévue à l’art. 27, al. 1, si cela est nécessaire à la cession d’actifs en Fédération de Russie ou à la cessation d’activités en Fédération de Russie.
 
-###### Art. 30c<sup>sexies</sup>[^404] Dérogations aux interdictions concernant les entreprises dans les zones économiques spéciales, les zones d’innovation et les zones préférentielles
+###### Art. 30c<sup>sexies</sup>[^405] Dérogations aux interdictions concernant les entreprises dans les zones économiques spéciales, les zones d’innovation et les zones préférentielles
 
 Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations aux interdictions prévues à l’art. 28*b*<sup>bis</sup>, al. 1, si la cession d’actifs en Fédération de Russie ou la cessation d’activités en Fédération de Russie le requièrent.
 
-###### Art. 30c<sup>septies</sup>[^405] Dérogations à l’interdiction liée aux transactions avec des entités qui fournissent des services sur cryptoactifs
+###### Art. 30c<sup>septies</sup>[^406] Dérogations à l’interdiction liée aux transactions avec des entités qui fournissent des services sur cryptoactifs
 
 Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations à l’interdiction prévue à l’art. 20*b*, si la cession d’actifs en Fédération de Russie ou la cessation d’activités en Fédération de Russie le requièrent.
 
-# Section 4b[^406] Dérogations concernant les biens et services liés au Caspian Pipeline Consortium
+# Section 4b[^407] Dérogations concernant les biens et services liés au Caspian Pipeline Consortium
 
 ###### Art. 30d
 
 <sup>1</sup>
 
-Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations aux interdictions prévues aux art. 4, 5, 9*a*, 11 et 11*a* concernant la vente, la livraison, l’exportation, le transit par la Suisse ou le transit par la Fédération de Russie des biens et des services connexes visés dans les articles précités servant à l’exploitation et à l’entretien essentiel de l’oléoduc du Caspian Pipeline Consortium (oléoduc du CPC) et des infrastructures connexes nécessaires au transport des marchandises de la position tarifaire 2709 00 originaires du Kazakhstan et dont la Fédération de Russie n’est que le lieu de chargement, de départ ou de transit, pour autant:[^407]
+Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations aux interdictions prévues aux art. 4, 5, 9*a*, 11 et 11*a* concernant la vente, la livraison, l’exportation, le transit par la Suisse ou le transit par la Fédération de Russie des biens et des services connexes visés dans les articles précités servant à l’exploitation et à l’entretien essentiel de l’oléoduc du Caspian Pipeline Consortium (oléoduc du CPC) et des infrastructures connexes nécessaires au transport des marchandises de la position tarifaire 2709 00 originaires du Kazakhstan et dont la Fédération de Russie n’est que le lieu de chargement, de départ ou de transit, pour autant:[^408]
 
 - a. que la vente, la livraison, l’exportation, le transit par la Suisse ou le transit par la Fédération de Russie et les services connexes aux fins de l’exploitation, de l’entretien essentiel, de la réparation ou du remplacement d’éléments de l’oléoduc du CPC et des infrastructures connexes soient nécessaires;
 - b. que les type de biens et services demandés aient déjà été exportés ou fournis précédemment depuis un État membre de l’EEE, un pays partenaire, la Suisse vers la Fédération de Russie aux fins de l’exploitation, de l’entretien essentiel, de la réparation ou du remplacement d’éléments de l’oléoduc du CPC et des infrastructures connexes;
 - c. que les volumes demandés soient proportionnés à ceux utilisés aux fins de l’exploitation, de l’entretien essentiel, de la réparation ou du remplacement d’éléments de l’oléoduc du CPC et des infrastructures connexes, et
 - d. que ces biens soient fournis par une personne physique ou morale soumise au droit suisse aux fins exclusivement de l’exploitation, de l’entretien essentiel, de la réparation ou du remplacement d’éléments de l’oléoduc du CPC et des infrastructures connexes.
 
-<sup>2</sup> Il peut, après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations aux interdictions visées à l’art. 28*e*, al. 1, concernant les services de comptabilité (art. 28*e*, al. 1, let. a), les services de contrôle des comptes (art. 28*e*, al. 1, let. b) et les services d’ingénierie (art. 28*e*, al. 1, let. c), pour autant que ces services soient nécessaires à l’exploitation et à l’entretien essentiel, à la réparation ou au remplacement d’éléments de l’oléoduc du CPC et des infrastructures connexes.[^408]
+<sup>2</sup> Il peut, après avoir consulté les services compétents du DFAE et du DFF, autoriser des dérogations aux interdictions visées à l’art. 28*e*, al. 1, concernant les services de comptabilité (art. 28*e*, al. 1, let. a), les services de contrôle des comptes (art. 28*e*, al. 1, let. b) et les services d’ingénierie (art. 28*e*, al. 1, let. c), pour autant que ces services soient nécessaires à l’exploitation et à l’entretien essentiel, à la réparation ou au remplacement d’éléments de l’oléoduc du CPC et des infrastructures connexes.[^409]
 
-# Section 4c[^409] Dérogations aux interdictions pour des raisons de sécurité maritime
+# Section 4c[^410] Dérogations aux interdictions pour des raisons de sécurité maritime
 
 ###### Art. 30e
 
 Les interdictions prévues par la présente ordonnance ne s’appliquent pas à la fourniture des services de pilotage qui sont nécessaires pour des raisons de sécurité maritime.
 
-# Section 4d[^410] <br>Dommages-intérêts et protection des personnes et entités suisses
+# Section 4d[^411] <br>Dommages-intérêts et protection des personnes et entités suisses
 
-###### Art. 30f[^411]
+###### Art. 30f[^412]
 
 <sup>1</sup>
 
 Les ressortissants suisses, les personnes physiques résidant en Suisse et les personnes morales, entités et organismes établis en Suisse ont le droit d’exiger auprès des tribunaux suisses compétents des dommages-intérêts pour les dommages, directs ou indirects, y compris les frais de justice supportés par eux ou par des personnes morales, des entités ou des organismes qu’ils détiennent ou contrôlent à la suite:
 
-- a. de créances produites devant des juridictions en dehors de la Suisse et de l’EEE par des personnes physiques, entreprises ou entités visées à l’art. 30 en rapport avec tout contrat ou toute opération dont l’exécution a été empêchée ou affectée, directement ou indirectement, par des mesures instituées en vertu de la présente ordonnance, de l’ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine[^412] ou de l’ordonnance du 2 avril 2014 instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine[^413], à condition que la personne concernée n’ait pas accès à un recours effectif devant la juridiction compétente;
+- a. de créances produites devant des juridictions en dehors de la Suisse et de l’EEE par des personnes physiques, entreprises ou entités visées à l’art. 30 en rapport avec tout contrat ou toute opération dont l’exécution a été empêchée ou affectée, directement ou indirectement, par des mesures instituées en vertu de la présente ordonnance, de l’ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine[^413] ou de l’ordonnance du 2 avril 2014 instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine[^414], à condition que la personne concernée n’ait pas accès à un recours effectif devant la juridiction compétente;
 - b. de jugements ou d’autres décisions judiciaires ou administratives rendus dans des États tiers autres que la Fédération de Russie en vue d’exécuter les créances visées à la let. a, à condition que la personne concernée n’ait pas accès à un recours effectif devant la juridiction compétente.
 
 <sup>2</sup>
 
 Les ressortissants suisses, les personnes physiques résidant en Suisse et les personnes morales, entités et organismes établis en Suisse ont le droit d’exiger auprès des tribunaux suisses compétents des dommages-intérêts pour les dommages, directs ou indirects, y compris les frais de justice qui leur ont été occasionnés ou qui ont été occasionnés à des entités ou à des organismes qu’ils détiennent ou contrôlent:
 
-- a. par des personnes physiques, entreprises ou entités visées à l’art. 30 qui ont bénéficié d’une décision prise en vertu du décret n<sup>o</sup> 302 du président de la Fédération de Russie du 25 avril 2023, tel que modifié par la loi fédérale n<sup>o</sup> 470‑FZ du 4 août 2023, telle que modifiée ultérieurement, ou de la législation russe y afférente ou équivalente, à condition que cette décision soit illégale au regard du droit international coutumier ou de l’Accord du 1<sup>er</sup> décembre 1990 entre le Conseil fédéral suisse et le Gouvernement de l’Union des républiques socialistes soviétiques concernant la promotion et la protection réciproque des investissements[^414] et que la personne concernée n’ait pas accès à un recours effectif devant la juridiction compétente;
+- a. par des personnes physiques, entreprises ou entités visées à l’art. 30 qui ont bénéficié d’une décision prise en vertu du décret n<sup>o</sup> 302 du président de la Fédération de Russie du 25 avril 2023, tel que modifié par la loi fédérale n<sup>o</sup> 470‑FZ du 4 août 2023, telle que modifiée ultérieurement, ou de la législation russe y afférente ou équivalente, à condition que cette décision soit illégale au regard du droit international coutumier ou de l’Accord du 1<sup>er</sup> décembre 1990 entre le Conseil fédéral suisse et le Gouvernement de l’Union des républiques socialistes soviétiques concernant la promotion et la protection réciproque des investissements[^415] et que la personne concernée n’ait pas accès à un recours effectif devant la juridiction compétente;
 - b. des jugements ou d’autres décisions judiciaires ou administratives rendus dans des États tiers autres que la Fédération de Russie en vue d’exécuter une décision visée à la let. a, à condition que cette décision soit illégale au regard du droit international coutumier ou d’un accord de protection des investissements conclu par la Suisse et un État tiers et que la personne concernée n’ait pas accès à un recours effectif devant la juridiction compétente.
 
 <sup>3</sup>
@@ -1976,7 +1977,7 @@ Les dommages-intérêts peuvent être recouvrés auprès des personnes physiques
 
 <sup>5</sup> La Suisse ne répond pas des décisions judiciaires rendues conformément à l’al. 2, let. a, ni de l’exécution de ces décisions.
 
-# Section 4e[^415] Dispositions relatives aux procédures de règlement des différends entre investisseurs et États
+# Section 4e[^416] Dispositions relatives aux procédures de règlement des différends entre investisseurs et États
 
 ###### Art. 30g Non-reconnaissance et non-exécution de jugements et de sanctions et refus de l’entraide judiciaire
 
@@ -2016,27 +2017,27 @@ La prétention est formulée à l’encontre:
 
 ###### Art. 31 Contrôle et exécution
 
-<sup>1</sup> Le SECO surveille l’exécution des art. 2*a*, 4 à 6, 9 à 28*f* et 29*c* à 30*d*.[^416]
+<sup>1</sup> Le SECO surveille l’exécution des art. 2*a*, 4 à 6, 9 à 28*f* et 29*c* à 30*d*.[^417]
 
-<sup>1bis</sup> L’Office fédéral de la culture surveille l’exécution de l’art. 14*e*<sup>bis</sup>.[^417]
+<sup>1bis</sup> L’Office fédéral de la culture surveille l’exécution de l’art. 14*e*<sup>bis</sup>.[^418]
 
-<sup>1ter</sup> L’Office fédéral de l’agriculture surveille l’exécution de l’art. 14*c*, al. 3.[^418]
+<sup>1ter</sup> L’Office fédéral de l’agriculture surveille l’exécution de l’art. 14*c*, al. 3.[^419]
 
 <sup>2</sup> Le SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à l’art. 29.
 
-<sup>2bis</sup> L’OFAC surveille l’exécution de l’art. 29*a*<sup>bis</sup>.[^419]
+<sup>2bis</sup> L’OFAC surveille l’exécution de l’art. 29*a*<sup>bis</sup>.[^420]
 
-<sup>2ter</sup> L’Office fédéral de la communication surveille l’exécution de l’art. 29*b*.[^420]
+<sup>2ter</sup> L’Office fédéral de la communication surveille l’exécution de l’art. 29*b*.[^421]
 
-<sup>2quater</sup> Le Secrétariat d’État du DFAE surveille l’exécution de l’art. 29*a*.[^421]
+<sup>2quater</sup> Le Secrétariat d’État du DFAE surveille l’exécution de l’art. 29*a*.[^422]
 
 <sup>3</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières.
 
-<sup>4</sup> Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires au gel des ressources économiques, par exemple en procédant à la mention d’un blocage dans le registre foncier ou à la saisie ou à la mise sous scellé de biens de luxe.[^422]
+<sup>4</sup> Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires au gel des ressources économiques, par exemple en procédant à la mention d’un blocage dans le registre foncier ou à la saisie ou à la mise sous scellé de biens de luxe.[^423]
 
-###### Art. 31a[^423] Placement de biens sous un régime douanier
+###### Art. 31a[^424] Placement de biens sous un régime douanier
 
-<sup>1</sup> Les biens se trouvant physiquement en Suisse et qui ont été présentés en douane conformément à l’art. 24 de la loi du 18 mars 2005 sur les douanes (LD)[^424] avant la date d’applicabilité d’une interdiction d’importation peuvent être placés par l’Office fédéral de la douane et de la sécurité des frontières (OFDF) sous l’un des régimes douaniers visés aux art. 47 et 48 LD.
+<sup>1</sup> Les biens se trouvant physiquement en Suisse et qui ont été présentés en douane conformément à l’art. 24 de la loi du 18 mars 2005 sur les douanes (LD)[^425] avant la date d’applicabilité d’une interdiction d’importation peuvent être placés par l’Office fédéral de la douane et de la sécurité des frontières (OFDF) sous l’un des régimes douaniers visés aux art. 47 et 48 LD.
 
 <sup>2</sup> Toutes les étapes de la procédure nécessaires au placement des biens visés à l’al. 1 sous un régime douanier sont autorisées.
 
@@ -2046,7 +2047,7 @@ La prétention est formulée à l’encontre:
 
 ###### Art. 32 Dispositions pénales
 
-<sup>1</sup> Quiconque enfreint les art. 2*a*, 4 à 6, 9 à 15, 17 à 20, 22 à 29 ou 29*a* à 30 est puni conformément à l’art. 9 LEmb.[^425]
+<sup>1</sup> Quiconque enfreint les art. 2*a*, 4 à 6, 9 à 15, 17 à 20, 22 à 29 ou 29*a* à 30 est puni conformément à l’art. 9 LEmb.[^426]
 
 <sup>2</sup> Quiconque enfreint les dispositions des art. 16 ou 21 est puni conformément à l’art. 10 LEmb.
 
@@ -2054,13 +2055,13 @@ La prétention est formulée à l’encontre:
 
 # Section 6 Publication et dispositions finales
 
-###### Art. 33[^426] Publication
+###### Art. 33[^427] Publication
 
 Le contenu des annexes 1, 2, 8 à 15, 23, 25, 36, 37 et 39 à 41 est publié dans le Recueil officiel et le Recueil systématique du droit fédéral uniquement sous la forme d’un renvoi.
 
 ###### Art. 34 Abrogation d’un autre acte
 
-L’ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine[^427] est abrogée.
+L’ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine[^428] est abrogée.
 
 ###### Art. 35 Dispositions transitoires
 
@@ -2072,45 +2073,45 @@ L’ordonnance du 27 août 2014 instituant des mesures en lien avec la situation
 
 <sup>4</sup> En dérogation aux interdictions visées aux art. 4, al. 1 et 2, et 5, al. 1 et 2, le SECO autorise, jusqu’au 8 mai 2022, les demandes d’activités destinées à des fins civiles et à des destinataires finaux civils et fondées sur des contrats conclus avant le 5 mars 2022. Les destinataires finaux visés à l’annexe 2 sont couverts par cette disposition, pour autant que les activités demandées soient de nature strictement civile.
 
-<sup>5 à <sup>7</sup></sup> …[^428]
+<sup>5 à <sup>7</sup></sup> …[^429]
 
-<sup>8</sup> L’art. 14*a*, al. 1 et 2[^429], ne s’applique pas aux opérations régies par un contrat antérieur au 26 mars 2022 et exécutées jusqu’au 17 juin 2022.[^430]
+<sup>8</sup> L’art. 14*a*, al. 1 et 2[^430], ne s’applique pas aux opérations régies par un contrat antérieur au 26 mars 2022 et exécutées jusqu’au 17 juin 2022.[^431]
 
-<sup>9</sup> L’art. 10 ne s’applique pas aux opérations régies par un contrat antérieur au 5 mars 2022 et exécutées jusqu’au 3 juin 2022.[^431]
+<sup>9</sup> L’art. 10 ne s’applique pas aux opérations régies par un contrat antérieur au 5 mars 2022 et exécutées jusqu’au 3 juin 2022.[^432]
 
-<sup>10</sup> …[^432]
+<sup>10</sup> …[^433]
 
-<sup>11</sup> L’art. 11*a*, al. 1, 2 et 2<sup>bis</sup>, ne s’applique pas aux opérations en lien avec les biens visés à l’annexe 23, ch. 2, régies par un contrat antérieur au 20 août 2026 et exécutées jusqu’au 21 novembre 2026.[^433]
+<sup>11</sup> L’art. 11*a*, al. 1, 2 et 2<sup>bis</sup>, ne s’applique pas aux opérations en lien avec les biens visés à l’annexe 23, ch. 2, régies par un contrat antérieur au 20 août 2026 et exécutées jusqu’au 21 novembre 2026.[^434]
 
-<sup>12 et <sup>13</sup></sup> …[^434]
+<sup>12 et <sup>13</sup></sup> …[^435]
 
-<sup>14</sup> L’art. 28*c* ne s’applique pas aux opérations régies par un contrat antérieur au 28 avril 2022 et exécutées jusqu’au 29 octobre 2022.[^435]
+<sup>14</sup> L’art. 28*c* ne s’applique pas aux opérations régies par un contrat antérieur au 28 avril 2022 et exécutées jusqu’au 29 octobre 2022.[^436]
 
 <sup>15</sup>
 
 L’art. 12*a*, al. 1 et 2, ne s’applique pas:
 
 - a. aux opérations en vue de l’achat, de l’importation, du transit ou du transport de biens de la position tarifaire 2709 00 régies par un contrat antérieur au 30 juin 2022 et exécutées jusqu’au 5 décembre 2022, ni aux opérations ponctuelles de livraison à court terme de nature similaire exécutées jusqu’au 5 décembre 2022, pour autant que les contrats existants aient été notifiés au SECO au plus tard le 21 juillet 2022 et les opérations ponctuelles de livraison à court terme, dans les dix jours suivant leur exécution;
-- b. aux opérations en vue de l’achat, de l’importation, du transit ou du transport de biens de la position tarifaire 2710 régies par un contrat antérieur au 30 juin 2022 et exécutées jusqu’au 5 février 2023, ni aux opérations ponctuelles de livraison à court terme de nature similaire exécutées jusqu’au 5 février 2023, pour autant que les contrats existants aient été notifiés au SECO au plus tard le 21 juillet 2022 et les opérations ponctuelles de livraison à court terme, dans les dix jours suivant leur exécution.[^436]
+- b. aux opérations en vue de l’achat, de l’importation, du transit ou du transport de biens de la position tarifaire 2710 régies par un contrat antérieur au 30 juin 2022 et exécutées jusqu’au 5 février 2023, ni aux opérations ponctuelles de livraison à court terme de nature similaire exécutées jusqu’au 5 février 2023, pour autant que les contrats existants aient été notifiés au SECO au plus tard le 21 juillet 2022 et les opérations ponctuelles de livraison à court terme, dans les dix jours suivant leur exécution.[^437]
 
-<sup>16</sup> L’art. 12*b*, al. 1, ne s’applique pas aux opérations régies par un contrat antérieur au 30 juin 2022 et exécutées jusqu’au 5 décembre 2022.[^437]
+<sup>16</sup> L’art. 12*b*, al. 1, ne s’applique pas aux opérations régies par un contrat antérieur au 30 juin 2022 et exécutées jusqu’au 5 décembre 2022.[^438]
 
 <sup>17</sup>
 
 L’art. 24*a*, al. 1, ne s’applique pas:
 
 - a. à la réception de paiements dus par les banques, les entreprises ou les entités visées à l’art. 24*a*, al. 1, en application de contrats exécutés avant le 15 mai 2022;
-- b.[^438] aux transactions, y compris les ventes, qui sont nécessaires à la liquidation d’ici au 31 décembre 2026 d’une coentreprise ou d’une forme juridique similaire associant une banque, une entreprise ou une entité visée à l’art. 24*a*, al. 1, fondée avant le 26 mars 2022.[^439]
+- b.[^439] aux transactions, y compris les ventes, qui sont nécessaires à la liquidation d’ici au 31 décembre 2026 d’une coentreprise ou d’une forme juridique similaire associant une banque, une entreprise ou une entité visée à l’art. 24*a*, al. 1, fondée avant le 26 mars 2022.[^440]
 
-<sup>18</sup> L’art. 28*d*, al. 1, ne s’applique pas aux transactions nécessaires pour mettre fin, d’ici au 31 juillet 2022, aux contrats conclus avant le 28 avril 2022 qui ne sont pas conformes aux dispositions dudit article.[^440]
+<sup>18</sup> L’art. 28*d*, al. 1, ne s’applique pas aux transactions nécessaires pour mettre fin, d’ici au 31 juillet 2022, aux contrats conclus avant le 28 avril 2022 qui ne sont pas conformes aux dispositions dudit article.[^441]
 
-<sup>19</sup> …[^441]
+<sup>19</sup> …[^442]
 
-<sup>20</sup> …[^442]
+<sup>20</sup> …[^443]
 
-<sup>20bis</sup> …[^443]
+<sup>20bis</sup> …[^444]
 
-<sup>21 à <sup>23</sup></sup> …[^444]
+<sup>21 à <sup>23</sup></sup> …[^445]
 
 <sup>24</sup>
 
@@ -2119,7 +2120,7 @@ L’art. 12*b*, al. 2, ne s’applique pas:
 - a. aux opérations régies par un contrat antérieur au 30 juin 2022 et exécutées jusqu’au 5 décembre 2022 en vue de la fourniture de services de toutes sortes en rapport avec du pétrole brut de la position tarifaire 2709 00;
 - b. aux opérations régies par un contrat antérieur au 30 juin 2022 et exécutées jusqu’au 5 février 2023 en vue de la fourniture de services de toutes sortes en rapport avec des produits pétroliers de la position tarifaire 2710;
 - c. au paiement d’indemnités d’assurance après le 5 décembre 2022 pour du pétrole brut de la position tarifaire 2709 00 sur la base d’un contrat d’assurance conclu avant le 30 juin 2022 et pour autant que la couverture d’assurance ait cessé à la date du paiement;
-- d. au paiement d’indemnités d’assurance après le 5 février 2023 pour des produits pétroliers de la position tarifaire 2710 sur la base d’un contrat d’assurance conclu avant le 30 juin 2022 et pour autant que la couverture d’assurance ait cessé à la date du paiement.[^445]
+- d. au paiement d’indemnités d’assurance après le 5 février 2023 pour des produits pétroliers de la position tarifaire 2710 sur la base d’un contrat d’assurance conclu avant le 30 juin 2022 et pour autant que la couverture d’assurance ait cessé à la date du paiement.[^446]
 
 <sup>25</sup>
 
@@ -2127,44 +2128,44 @@ L’art. 12*b*, al. 1 et 2, ne s’applique pas:
 
 - a. au transport de pétrole brut de la position tarifaire 2709 00 effectué jusqu’au 5 décembre 2022;
 - b. au transport de produits pétroliers de la position tarifaire 2710 effectué jusqu’au 5 février 2023;
-- c.[^446]
+- c.[^447]
   au transport de pétrole brut ou de produits pétroliers effectué dans les 90 jours suivant une modification de l’annexe 28 ni à la fourniture d’une assistance technique, de services de courtage ou de services financiers ou à l’octroi de moyens financiers en lien avec ce transport, pour autant que:
   - 1. les activités visées soient fondées sur un contrat conclu avant la modification de l’annexe 28, et que
   - 2. le prix d’achat à la date de la conclusion du contrat n’ait pas excédé le prix-plafond fixé à l’annexe 28;
-- d.[^447] au transport de pétrole brut de la position tarifaire 2709 00 originaire ou provenant de la Fédération de Russie qui a été chargé à bord d’un navire au port de chargement avant le 16 décembre 2022 et déchargé au port de destination finale avant le 19 janvier 2023 et dont le prix d’achat excède le prix-plafond fixé à l’annexe 28;
-- e.[^448] au commerce, au courtage et au transport de produits pétroliers de la position tarifaire 2710 originaires ou provenant de la Fédération de Russie qui ont été chargés à bord d’un navire au port de chargement avant le 15 février 2023 et déchargés au port de destination finale avant le 11 avril 2023 et dont le prix d’achat excède le prix-plafond fixé à l’annexe 28.[^449]
+- d.[^448] au transport de pétrole brut de la position tarifaire 2709 00 originaire ou provenant de la Fédération de Russie qui a été chargé à bord d’un navire au port de chargement avant le 16 décembre 2022 et déchargé au port de destination finale avant le 19 janvier 2023 et dont le prix d’achat excède le prix-plafond fixé à l’annexe 28;
+- e.[^449] au commerce, au courtage et au transport de produits pétroliers de la position tarifaire 2710 originaires ou provenant de la Fédération de Russie qui ont été chargés à bord d’un navire au port de chargement avant le 15 février 2023 et déchargés au port de destination finale avant le 11 avril 2023 et dont le prix d’achat excède le prix-plafond fixé à l’annexe 28.[^450]
 
 <sup>26</sup>
 
 L’art. 24*a*, al. 1, ne s’applique pas:
 
 - a. à la réception de paiements dus par l’entité visée à l’annexe 15 sous le numéro SSID 175-57347, sur la base d’un contrat exécuté jusqu’au 4 février 2023;
-- b.[^450] …
-- c.[^451] à la réception de paiements dus par l’entité visée à l’annexe 15 sous le numéro SSID 175-59958, sur la base d’un contrat exécuté jusqu’au 26 avril 2023;
-- d.[^452] …[^453]
+- b.[^451] …
+- c.[^452] à la réception de paiements dus par l’entité visée à l’annexe 15 sous le numéro SSID 175-59958, sur la base d’un contrat exécuté jusqu’au 26 avril 2023;
+- d.[^453] …[^454]
 
 <sup>27</sup>
 
 L’art. 24*c*, al. 1, ne s’applique pas:
 
 - a. aux opérations régies par un contrat conclu avec une personne morale, une entité ou un établissement visé à l’annexe 15*b* sous les numéros SSID 175-100149, 175-100152, 175-100155, 175-100158, 175-100161 ou 175-100164 qui est antérieur au 26 février 2026 et exécutées jusqu’au 27 août 2026;
-- b. à la réception de paiements dus par une personne morale, une entité ou un établissement visé à l’annexe 15*b* sous les numéros SSID 175-100149, 175-100152, 175-100155, 175-100158, 175-100161 ou 175-100164, sur la base d’un contrat exécutés jusqu’au 26 février 2026.[^454]
+- b. à la réception de paiements dus par une personne morale, une entité ou un établissement visé à l’annexe 15*b* sous les numéros SSID 175-100149, 175-100152, 175-100155, 175-100158, 175-100161 ou 175-100164, sur la base d’un contrat exécutés jusqu’au 26 février 2026.[^455]
 
-<sup>28</sup> …[^455]
+<sup>28</sup> …[^456]
 
-<sup>29</sup> L’art. 14*f*, al. 1, ne s’applique pas aux opérations régies par un contrat antérieur au 1<sup>er</sup> février 2024 et exécutées jusqu’au 1<sup>er</sup> janvier 2025 ou jusqu’à l’échéance du contrat, la date antérieure étant retenue.[^456]
+<sup>29</sup> L’art. 14*f*, al. 1, ne s’applique pas aux opérations régies par un contrat antérieur au 1<sup>er</sup> février 2024 et exécutées jusqu’au 1<sup>er</sup> janvier 2025 ou jusqu’à l’échéance du contrat, la date antérieure étant retenue.[^457]
 
-<sup>30</sup> …[^457]
+<sup>30</sup> …[^458]
 
-<sup>31</sup> L’art. 14*g*, al. 1, ne s’applique pas aux opérations régies par un contrat antérieur au 17 octobre 2024 et exécutées jusqu’au 26 juin 2025 ou jusqu’à l’échéance du contrat, la date antérieure étant retenue.[^458]
+<sup>31</sup> L’art. 14*g*, al. 1, ne s’applique pas aux opérations régies par un contrat antérieur au 17 octobre 2024 et exécutées jusqu’au 26 juin 2025 ou jusqu’à l’échéance du contrat, la date antérieure étant retenue.[^459]
 
-<sup>32</sup> L’art. 10*a* ne s’applique pas aux opérations régies par un contrat antérieur au 17 octobre 2024 et exécutées jusqu’au 17 janvier 2025.[^459]
+<sup>32</sup> L’art. 10*a* ne s’applique pas aux opérations régies par un contrat antérieur au 17 octobre 2024 et exécutées jusqu’au 17 janvier 2025.[^460]
 
-<sup>33</sup> L’art. 12*f*, al. 1, ne s’applique pas aux opérations régies par un contrat antérieur au 17 octobre 2024 et exécutées jusqu’au 14 avril 2025.[^460]
+<sup>33</sup> L’art. 12*f*, al. 1, ne s’applique pas aux opérations régies par un contrat antérieur au 17 octobre 2024 et exécutées jusqu’au 14 avril 2025.[^461]
 
-<sup>34</sup> L’art. 12*e*, al. 1 et 2, ne s’applique pas aux opérations régies par un contrat antérieur au 17 octobre 2024 et exécutées jusqu’au 17 janvier 2025.[^461]
+<sup>34</sup> L’art. 12*e*, al. 1 et 2, ne s’applique pas aux opérations régies par un contrat antérieur au 17 octobre 2024 et exécutées jusqu’au 17 janvier 2025.[^462]
 
-<sup>35</sup> L’art. 27*a*, al. 2, ne s’applique pas aux opérations régies par un contrat antérieur au 26 février 2026 et exécutées jusqu’au 27 août 2026.[^462]
+<sup>35</sup> L’art. 27*a*, al. 2, ne s’applique pas aux opérations régies par un contrat antérieur au 26 février 2026 et exécutées jusqu’au 27 août 2026.[^463]
 
 <sup>36</sup>
 
@@ -2172,25 +2173,25 @@ L’art. 14*c*, al. 1 et 2, ne s’applique pas:
 
 - a. aux opérations en lien avec les biens de la position tarifaire 7601 régies par un contrat antérieur au 15 mai 2025 et exécutées jusqu’au 31 décembre 2026;
 - b. aux opérations en lien avec les biens de la position tarifaire 2901 10 00 régies par un contrat antérieur au 26 février 2026 et exécutées jusqu’au 27 mai 2026;
-- c.[^463] aux opérations en lien avec les biens des positions tarifaires 2501, 2517, 2519, 2522, 2530, 2601, 2619, 2620, 2621, 2804 61, 2804 69, 2815, 2816, 2825 20, 2833, 2849, 2910, 2916, 2926, 4016, 4302, 7110 11, 7110 19, 7110 31, 7110 39, 7110 41, 7110 49, 7204, 7401, 7402, 7403, à l’exception des positions tarifaires 7403 19, 7404, 7406, 7503, 7504, 7505, 7602, 7603, 7610, 7612, 8102, 8104 et 8105 régies par un contrat antérieur au 20 août 2026 et exécutées jusqu’au 25 janvier 2027;
-- d.[^464] aux opérations en lien avec les biens de la position tarifaire 7403 19 régies par un contrat antérieur au 20 août 2026 et exécutées jusqu’au 25 janvier 2027.[^465]
+- c.[^464] aux opérations en lien avec les biens des positions tarifaires 2501, 2517, 2519, 2522, 2530, 2601, 2619, 2620, 2621, 2804 61, 2804 69, 2815, 2816, 2825 20, 2833, 2849, 2910, 2916, 2926, 4016, 4302, 7110 11, 7110 19, 7110 31, 7110 39, 7110 41, 7110 49, 7204, 7401, 7402, 7403, à l’exception des positions tarifaires 7403 19, 7404, 7406, 7503, 7504, 7505, 7602, 7603, 7610, 7612, 8102, 8104 et 8105 régies par un contrat antérieur au 20 août 2026 et exécutées jusqu’au 25 janvier 2027;
+- d.[^465] aux opérations en lien avec les biens de la position tarifaire 7403 19 régies par un contrat antérieur au 20 août 2026 et exécutées jusqu’au 25 janvier 2027.[^466]
 
-<sup>37</sup> L’art. 10*a* ne s’applique pas aux opérations en lien avec des projets liés au pétrole brut régies par un contrat antérieur au 15 mai 2025 et exécutées jusqu’au 16 août 2025.[^466]
+<sup>37</sup> L’art. 10*a* ne s’applique pas aux opérations en lien avec des projets liés au pétrole brut régies par un contrat antérieur au 15 mai 2025 et exécutées jusqu’au 16 août 2025.[^467]
 
-<sup>38</sup> …[^467]
+<sup>38</sup> …[^468]
 
 <sup>39</sup>
 
 L’art. 12*g*, al. 1, ne s’applique pas aux contrats d’une durée supérieure à un an qui sont antérieurs au 26 février 2026 et exécutés jusqu’au 1<sup>er</sup> janvier 2027, pour autant que les conditions suivantes soient réunies:
 
 - a. ils ne portent pas sur l’achat, l’importation, le transit ou le transport d’un produit dérivé du gaz naturel;
-- b. ils n’ont pas subi de modifications significatives.[^468]
+- b. ils n’ont pas subi de modifications significatives.[^469]
 
-<sup>40</sup> L’art. 28*b*<sup>bis</sup>, al. 1, ne s’applique pas aux contrats antérieurs au 26 février 2026 et exécutés jusqu’au 27 mai 2026.[^469]
+<sup>40</sup> L’art. 28*b*<sup>bis</sup>, al. 1, ne s’applique pas aux contrats antérieurs au 26 février 2026 et exécutés jusqu’au 27 mai 2026.[^470]
 
-<sup>41</sup> L’art. 28*e*, al. 3 et 5, ne s’applique pas aux contrats antérieurs au 26 février 2026 et exécutés jusqu’au 27 mai 2026.[^470]
+<sup>41</sup> L’art. 28*e*, al. 3 et 5, ne s’applique pas aux contrats antérieurs au 26 février 2026 et exécutés jusqu’au 27 mai 2026.[^471]
 
-<sup>42</sup> L’art. 28*e*, al. 4, ne s’applique pas à la fourniture de logiciels au secteur bancaire et financier visés à l’annexe 32, ch. 3, si l’exécution, jusqu’au 27 mai 2026, de contrats antérieurs au 26 février 2026 le requiert.[^471]
+<sup>42</sup> L’art. 28*e*, al. 4, ne s’applique pas à la fourniture de logiciels au secteur bancaire et financier visés à l’annexe 32, ch. 3, si l’exécution, jusqu’au 27 mai 2026, de contrats antérieurs au 26 février 2026 le requiert.[^472]
 
 ###### Art. 36 Entrée en vigueur
 
@@ -2200,17 +2201,17 @@ Annexe 1
 
 (art. 5, al. 1, 1<sup>ter</sup> et 2)
 
-# Biens destinés à un renforcement militaire et technologique ou au développement du secteur de la défense et de la sécurité[^472]
+# Biens destinés à un renforcement militaire et technologique ou au développement du secteur de la défense et de la sécurité[^473]
 
 Annexe 2
 
 (art. 4, al. 1, let. c, 2, let. c, et 2<sup>bis</sup>, let. c, art. 5, al. 1, let. c, 2, let. c, <br>et 2<sup>bis</sup>, let. c, art. 6, al. 3, let. a, et 35, al. 4)
 
-# Destinataires finaux soumis à des restrictions<sup>[^473]</sup>
+# Destinataires finaux soumis à des restrictions<sup>[^474]</sup>
 
 Annexe 3
 
-(art. 9, al. 1 à 3, 6<sup>bis</sup> à 6<sup>quinquies</sup>, et 14*f*, al. 1[^474])
+(art. 9, al. 1 à 3, 6<sup>bis</sup> à 6<sup>quinquies</sup>, et 14*f*, al. 1[^475])
 
 # Biens destinés à l’industrie aéronautique et spatiale
 
@@ -2520,37 +2521,37 @@ Annexe 8
 
 (art. 15, al. 1 et 4, et 29, al. 1)
 
-# Personnes physiques visées par les restrictions financières et l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^475]
+# Personnes physiques visées par les restrictions financières et l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^476]
 
 Annexe 9
 
 (art. 18, al. 1, let. a et b, et 19, al. 3, let. c)
 
-# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^476]
+# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^477]
 
 Annexe 10
 
 (art. 18, al. 2, let. a et b)
 
-# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^477]
+# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^478]
 
 Annexe 11
 
 (art. 18, al. 2, let. a et b)
 
-# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier<sup>[^478]</sup>
+# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier<sup>[^479]</sup>
 
 Annexe 12
 
 (art. 18, al. 3, let. a)
 
-# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^479]
+# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^480]
 
 Annexe 13
 
 (art. 18, al. 3, let. a)
 
-# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^480]
+# Banques et autres entreprises soumises à des restrictions sur les marchés monétaire et financier[^481]
 
 Annexe 13a
 
@@ -2568,13 +2569,13 @@ Annexe 14
 
 (art. 27)
 
-# Banques soumises à une interdiction de transaction[^481]
+# Banques soumises à une interdiction de transaction[^482]
 
 Annexe 14a
 
 (art. 27*a*, al. 2, 3 et 5, let. e)
 
-# Banques, entreprises et entités soumises à l’interdiction d’utiliser certains services spécialisés de messagerie financière[^482]
+# Banques, entreprises et entités soumises à l’interdiction d’utiliser certains services spécialisés de messagerie financière[^483]
 
 Annexe 14b
 
@@ -2612,7 +2613,7 @@ Annexe 15
 
 (art. 15, al. 9<sup>bis</sup>, 24*a*, al. 1, let. a, et 2, let. b et d, et 28*b*, al. 2<sup>bis</sup>)
 
-# Banques et autres entités soumises à des interdictions de transactions<sup>[^483]</sup>
+# Banques et autres entités soumises à des interdictions de transactions<sup>[^484]</sup>
 
 Annexe 15a
 
@@ -2626,13 +2627,13 @@ Annexe 15b
 
 (art. 24*c*, al. 1)
 
-# Interdiction liée aux transactions avec certaines banques et entités qui compromettent le but des sanctions[^484]
+# Interdiction liée aux transactions avec certaines banques et entités qui compromettent le but des sanctions[^485]
 
 Annexe 15c
 
 (art. 24*d,* al. 1 et 2, let. k)
 
-# Ports, écluses et aéroports soumis à des restrictions[^485]
+# Ports, écluses et aéroports soumis à des restrictions[^486]
 
 Annexe 16
 
@@ -3083,7 +3084,7 @@ Sauf indication contraire dans la présente annexe, l’interdiction prévue à 
 
 Annexe 19
 
-(art. 9*b*, al. 1, et 14*f*, al. 1[^486])
+(art. 9*b*, al. 1, et 14*f*, al. 1[^487])
 
 # Carburéacteurs et additifs pour carburants
 
@@ -3394,7 +3395,7 @@ Annexe 23
 
 (art. 11*a*, al. 1)
 
-# Biens destinés au renforcement de l’industrie<sup>[^487]</sup>
+# Biens destinés au renforcement de l’industrie<sup>[^488]</sup>
 
 Annexe 23a
 
@@ -3495,7 +3496,7 @@ Annexe 25
 
 (art. 29*b*)
 
-# Médias russes[^488]
+# Médias russes[^489]
 
 Annexe 26
 
@@ -3639,7 +3640,7 @@ Annexe 31
 
 (art. 14*f*, al. 1, et 14*g*, al. 1)
 
-# Biens hautement prioritaires[^489]
+# Biens hautement prioritaires[^490]
 
 Annexe 32
 
@@ -3685,7 +3686,7 @@ Annexe 33
 
 (art. 12*d*, al. 1 à 6 et 8)
 
-# Navires soumis à des restrictions[^490]
+# Navires soumis à des restrictions[^491]
 
 Annexe 34
 
@@ -3693,19 +3694,19 @@ Annexe 35
 
 (art. 29*a*<sup>bis</sup>, al. 1<sup>bis</sup>, let. a)
 
-# Transporteurs aériens soumis à des restrictions[^491]
+# Transporteurs aériens soumis à des restrictions[^492]
 
 Annexe 36
 
 (art. 26, al. 1, let. c)
 
-# Personnes morales, entités et organismes dans lesquels le Russian Direct Investment Fund a effectué des investissements importants[^492]
+# Personnes morales, entités et organismes dans lesquels le Russian Direct Investment Fund a effectué des investissements importants[^493]
 
 Annexe 37
 
 (art. 26, al. 1, let. d)
 
-# Personnes morales, entités et organismes qui fournissent des services d’investissement en lien avec le Russian Direct Investment Fund[^493]
+# Personnes morales, entités et organismes qui fournissent des services d’investissement en lien avec le Russian Direct Investment Fund[^494]
 
 Annexe 38
 
@@ -3722,19 +3723,19 @@ Annexe 39
 
 (art. 28*i*)
 
-# Personnes morales, entités et organismes qui utilisent des droits de propriété intellectuelle ou des secrets d’affaires[^494]
+# Personnes morales, entités et organismes qui utilisent des droits de propriété intellectuelle ou des secrets d’affaires[^495]
 
 Annexe 40
 
 (art. 28*j*, al. 1)
 
-# Personnes, entreprises et entités qui ont bénéficié d’une décision prise en vertu du décret n<sup>o</sup> 302 du président de la Fédération de Russie du 25 avril 2023, tel que modifié par la loi fédérale n<sup>o</sup> 470‑FZ du 4 août 2023, telle que modifiée ultérieurement, ou de la législation russe y afférente ou équivalente[^495]
+# Personnes, entreprises et entités qui ont bénéficié d’une décision prise en vertu du décret n<sup>o</sup> 302 du président de la Fédération de Russie du 25 avril 2023, tel que modifié par la loi fédérale n<sup>o</sup> 470‑FZ du 4 août 2023, telle que modifiée ultérieurement, ou de la législation russe y afférente ou équivalente[^496]
 
 Annexe 41
 
 (art. 28*k*, al. 1 et 2)
 
-# Personnes, entreprises et entités participant à l’exécution de certaines créances dans des États tiers[^496]
+# Personnes, entreprises et entités participant à l’exécution de certaines créances dans des États tiers[^497]
 
 [^1]: RS 946.231
 [^2]: Nouvelle teneur selon le ch. I de l’O du 19 août 2026, en vigueur depuis le 1er sept. 2026 (RO 2026 424).
@@ -4081,154 +4082,155 @@ Annexe 41
 [^343]: Introduite par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
 [^344]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er août 2022 (RO 2022 381).
 [^345]: Introduit par le ch. I de l’O du 29 juin 2022 (RO 2022 381). Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026, sous réserve de l’al. 1, let. f à h, en vigueur depuis le 27 mars 2026 (RO 2026 92).
-[^346]: Nouvelle teneur selon le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
-[^347]: Introduit par le ch. I de l’O du 29 mars 2023, en vigueur depuis le 27 avr. 2023 (RO 2023 168).
-[^348]: Introduit par le ch. I de l’O du 16 oct. 2024 (RO 2024 564). Nouvelle teneur selon le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
-[^349]: RS 420.126
-[^350]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
-[^351]: Introduit par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
+[^346]: Introduite par le ch. I de l’O du 19 août 2026, en vigueur depuis le 21 sept. 2026 (RO 2026 424).
+[^347]: Nouvelle teneur selon le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
+[^348]: Introduit par le ch. I de l’O du 29 mars 2023, en vigueur depuis le 27 avr. 2023 (RO 2023 168).
+[^349]: Introduit par le ch. I de l’O du 16 oct. 2024 (RO 2024 564). Nouvelle teneur selon le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
+[^350]: RS 420.126
+[^351]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
 [^352]: Introduit par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
 [^353]: Introduit par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
-[^354]: RS 142.204
-[^355]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
-[^356]: Introduit par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
-[^357]: Anciennement art. 29a. Introduit par le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 260).
-[^358]: Introduite par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
-[^359]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
-[^360]: Abrogée par le ch. I de l’O du 14 mai 2025, avec effet au 15 mai 2025 (RO 2025 310).
-[^361]: RS 748.111.1
-[^362]: Introduite par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
-[^363]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
-[^364]: Nouvelle teneur selon le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
-[^365]: RS 0.748.127.192.68
-[^366]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
-[^367]: Introduit par le ch. I de l’O du 29 mars 2023, en vigueur depuis le 29 mars 2023 à 20 heures (RO 2023 168).
-[^368]: Introduit par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
-[^369]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
-[^370]: Introduit par le ch. I de l’O du 31 août 2022, en vigueur depuis le 31 août 2022 à 18 heures (RO 2022 477).
-[^371]: RS 172.056.1
-[^372]: L’accord peut être consulté à l’adresse suivante: www.lexfind.ch/fe/de/tol/33879/versions/219579/de .
-[^373]: L’accord peut être consulté à l’adresse suivante: www.lexfind.ch/fe/de/tol/33884/versions/219203/de .
-[^374]: Nouvelle teneur selon le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
+[^354]: Introduit par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
+[^355]: RS 142.204
+[^356]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
+[^357]: Introduit par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
+[^358]: Anciennement art. 29a. Introduit par le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 260).
+[^359]: Introduite par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
+[^360]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
+[^361]: Abrogée par le ch. I de l’O du 14 mai 2025, avec effet au 15 mai 2025 (RO 2025 310).
+[^362]: RS 748.111.1
+[^363]: Introduite par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
+[^364]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
+[^365]: Nouvelle teneur selon le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
+[^366]: RS 0.748.127.192.68
+[^367]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
+[^368]: Introduit par le ch. I de l’O du 29 mars 2023, en vigueur depuis le 29 mars 2023 à 20 heures (RO 2023 168).
+[^369]: Introduit par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
+[^370]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
+[^371]: Introduit par le ch. I de l’O du 31 août 2022, en vigueur depuis le 31 août 2022 à 18 heures (RO 2022 477).
+[^372]: RS 172.056.1
+[^373]: L’accord peut être consulté à l’adresse suivante: www.lexfind.ch/fe/de/tol/33879/versions/219579/de .
+[^374]: L’accord peut être consulté à l’adresse suivante: www.lexfind.ch/fe/de/tol/33884/versions/219203/de .
 [^375]: Nouvelle teneur selon le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
-[^376]: Introduit par le ch. I de l’O du 12 fév. 2025 (RO 2025 98). Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 30 oct. 2025 (RO 2025 662).
-[^377]: Introduit par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
+[^376]: Nouvelle teneur selon le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
+[^377]: Introduit par le ch. I de l’O du 12 fév. 2025 (RO 2025 98). Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 30 oct. 2025 (RO 2025 662).
 [^378]: Introduit par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
-[^379]: RO 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
-[^380]: RO 2014 877, 1003, 1213, 2479
-[^381]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 30 oct. 2025 (RO 2025 662).
-[^382]: Introduite par le ch. I de l’O du 27 avr. 2022 (RO 2022 260). Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 30 oct. 2025 (RO 2025 662).
-[^383]: Introduite par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
-[^384]: Nouvelle teneur selon le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
-[^385]: Introduite par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
-[^386]: Introduit par le ch. I 13 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
-[^387]: Introduite par le ch. I de l’O du 29 mars 2023, en vigueur depuis le 29 mars 2023 à 20 heures (RO 2023 168).
-[^388]: RS 946.202.1
-[^389]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 13 déc. 2025 (RO 2025 837).
-[^390]: Nouvelle expression selon le ch. I de l’O du 29 oct. 2007, en vigueur depuis le 30 oct. 2025 (RO 2025 662). Il a été tenu compte de cette mod. dans tout le texte.
-[^391]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 13 déc. 2025 (RO 2025 837).
-[^392]: Introduit par le ch. I de l’O du 16 août 2023, en vigueur depuis le 16 août 2023 à 18 heures (RO 2023 452).
-[^393]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 13 déc. 2025 (RO 2025 837).
+[^379]: Introduit par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
+[^380]: RO 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
+[^381]: RO 2014 877, 1003, 1213, 2479
+[^382]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 30 oct. 2025 (RO 2025 662).
+[^383]: Introduite par le ch. I de l’O du 27 avr. 2022 (RO 2022 260). Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 30 oct. 2025 (RO 2025 662).
+[^384]: Introduite par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
+[^385]: Nouvelle teneur selon le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
+[^386]: Introduite par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
+[^387]: Introduit par le ch. I 13 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
+[^388]: Introduite par le ch. I de l’O du 29 mars 2023, en vigueur depuis le 29 mars 2023 à 20 heures (RO 2023 168).
+[^389]: RS 946.202.1
+[^390]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 13 déc. 2025 (RO 2025 837).
+[^391]: Nouvelle expression selon le ch. I de l’O du 29 oct. 2007, en vigueur depuis le 30 oct. 2025 (RO 2025 662). Il a été tenu compte de cette mod. dans tout le texte.
+[^392]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 13 déc. 2025 (RO 2025 837).
+[^393]: Introduit par le ch. I de l’O du 16 août 2023, en vigueur depuis le 16 août 2023 à 18 heures (RO 2023 452).
 [^394]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 13 déc. 2025 (RO 2025 837).
-[^395]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er fév. 2024 (RO 2024 51).
-[^396]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 13 déc. 2025 (RO 2025 837).
-[^397]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er fév. 2024 (RO 2024 51).
+[^395]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 13 déc. 2025 (RO 2025 837).
+[^396]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er fév. 2024 (RO 2024 51).
+[^397]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 13 déc. 2025 (RO 2025 837).
 [^398]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er fév. 2024 (RO 2024 51).
-[^399]: Introduit par le ch. I de l’O du 16 août 2023 (RO 2023 452). Abrogé par le ch. I de l’O du 25 fév. 2026, avec effet au 26 fév. 2026 (RO 2026 92).
-[^400]: Introduit par le ch. I de l’O du 16 oct. 2024 (RO 2024 564). Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 13 déc. 2025 (RO 2025 837).
-[^401]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
-[^402]: Introduit par le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 30 oct. 2025 (RO 2025 662).
+[^399]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er fév. 2024 (RO 2024 51).
+[^400]: Introduit par le ch. I de l’O du 16 août 2023 (RO 2023 452). Abrogé par le ch. I de l’O du 25 fév. 2026, avec effet au 26 fév. 2026 (RO 2026 92).
+[^401]: Introduit par le ch. I de l’O du 16 oct. 2024 (RO 2024 564). Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 13 déc. 2025 (RO 2025 837).
+[^402]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
 [^403]: Introduit par le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 30 oct. 2025 (RO 2025 662).
-[^404]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
-[^405]: Introduit par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
-[^406]: Introduite par le ch. I de l’O du 16 août 2023, en vigueur depuis le 16 août 2023 à 18 heures (RO 2023 452).
-[^407]: Nouvelle teneur selon le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
-[^408]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
-[^409]: Introduite par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er fév. 2024 (RO 2024 51).
-[^410]: Introduite par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
-[^411]: Nouvelle teneur selon le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
-[^412]: RO 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
-[^413]: RO 2014 877, 1003, 1213, 2479
-[^414]: RS 0.975.277.2
-[^415]: Introduite par le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 30 oct. 2025 (RO 2025 662).
-[^416]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 16 août 2023 à 18 heures (RO 2023 452).
-[^417]: Introduit par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
-[^418]: Anciennement 1bis. Introduit par le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 29 juil. 2022 (RO 2022 260).
-[^419]: Introduit par le ch. I de l’O du 27 avr. 2022 (RO 2022 260). Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
-[^420]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
-[^421]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
-[^422]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er fév. 2024 (RO 2024 51).
-[^423]: Introduit par le ch. I de l’O du 29 mars 2023, en vigueur depuis le 29 mars 2023 à 20 heures (RO 2023 168).
-[^424]: RS 631.0
-[^425]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
-[^426]: Nouvelle teneur selon le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
-[^427]: [RO 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
-[^428]: Introduits par le ch. I de l’O du 25 mars 2022 (RO 2022 198). Abrogés par le ch. I de l’O du 31 janv. 2024, avec effet au 1er fév. 2024 (RO 2024 51).
-[^429]: Actuellement: art. 14a, al. 1 et 3.
-[^430]: Introduit par le ch. I de l’O du 25 mars 2022, en vigueur depuis le 25 mars 2022 à 23 heures (RO 2022 198).
-[^431]: Introduit par le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 260).
-[^432]: Introduit par le ch. I de l’O du 27 avr. 2022 (RO 2022 260). Abrogé par le ch. I de l’O du 25 fév. 2026, avec effet au 26 fév. 2026 (RO 2026 92).
-[^433]: Introduit par le ch. I de l’O du 27 avr. 2022 (RO 2022 260). Nouvelle teneur selon le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
-[^434]: Introduits par le ch. I de l’O du 27 avr. 2022 (RO 2022 260). Abrogés par le ch. I de l’O du 19 août 2026, avec effet au 20 août 2026 (RO 2026 424).
-[^435]: Introduit par le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 260).
-[^436]: Introduit par le ch. I de l’O du 27 avr. (RO 2022 260). Nouvelle teneur selon le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
-[^437]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
-[^438]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 13 déc. 2025 (RO 2025 837).
-[^439]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
+[^404]: Introduit par le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 30 oct. 2025 (RO 2025 662).
+[^405]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
+[^406]: Introduit par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
+[^407]: Introduite par le ch. I de l’O du 16 août 2023, en vigueur depuis le 16 août 2023 à 18 heures (RO 2023 452).
+[^408]: Nouvelle teneur selon le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
+[^409]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
+[^410]: Introduite par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er fév. 2024 (RO 2024 51).
+[^411]: Introduite par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
+[^412]: Nouvelle teneur selon le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
+[^413]: RO 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
+[^414]: RO 2014 877, 1003, 1213, 2479
+[^415]: RS 0.975.277.2
+[^416]: Introduite par le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 30 oct. 2025 (RO 2025 662).
+[^417]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 16 août 2023 à 18 heures (RO 2023 452).
+[^418]: Introduit par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
+[^419]: Anciennement 1bis. Introduit par le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 29 juil. 2022 (RO 2022 260).
+[^420]: Introduit par le ch. I de l’O du 27 avr. 2022 (RO 2022 260). Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
+[^421]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
+[^422]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
+[^423]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er fév. 2024 (RO 2024 51).
+[^424]: Introduit par le ch. I de l’O du 29 mars 2023, en vigueur depuis le 29 mars 2023 à 20 heures (RO 2023 168).
+[^425]: RS 631.0
+[^426]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
+[^427]: Nouvelle teneur selon le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
+[^428]: [RO 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
+[^429]: Introduits par le ch. I de l’O du 25 mars 2022 (RO 2022 198). Abrogés par le ch. I de l’O du 31 janv. 2024, avec effet au 1er fév. 2024 (RO 2024 51).
+[^430]: Actuellement: art. 14a, al. 1 et 3.
+[^431]: Introduit par le ch. I de l’O du 25 mars 2022, en vigueur depuis le 25 mars 2022 à 23 heures (RO 2022 198).
+[^432]: Introduit par le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 260).
+[^433]: Introduit par le ch. I de l’O du 27 avr. 2022 (RO 2022 260). Abrogé par le ch. I de l’O du 25 fév. 2026, avec effet au 26 fév. 2026 (RO 2026 92).
+[^434]: Introduit par le ch. I de l’O du 27 avr. 2022 (RO 2022 260). Nouvelle teneur selon le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
+[^435]: Introduits par le ch. I de l’O du 27 avr. 2022 (RO 2022 260). Abrogés par le ch. I de l’O du 19 août 2026, avec effet au 20 août 2026 (RO 2026 424).
+[^436]: Introduit par le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 260).
+[^437]: Introduit par le ch. I de l’O du 27 avr. (RO 2022 260). Nouvelle teneur selon le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
+[^438]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
+[^439]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 13 déc. 2025 (RO 2025 837).
 [^440]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
-[^441]: Introduit par le ch. I de l’O du 29 juin 2022 (RO 2022 381). Abrogé par le ch. I de l’O du 31 janv. 2024, avec effet au 1er fév. 2024 (RO 2024 51).
-[^442]: Introduit par le ch. I de l’O du 23 nov. 2022 (RO 2022 708). Abrogé par le ch. I de l’O du 31 janv. 2024, avec effet au 1er fév. 2024 (RO 2024 51).
-[^443]: Introduit par le ch. I de l’O du 25 janv. 2023 (RO 2023 31). Abrogé par le ch. I de l’O du 31 janv. 2024, avec effet au 1er fév. 2024 (RO 2024 51).
-[^444]: Introduits par le ch. I de l’O du 23 nov. 2022 (RO 2022 708). Abrogés par le ch. I de l’O du 16 août 2023, avec effet au 16 août 2023 à 18 heures (RO 2023 452).
-[^445]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 23 nov. 2022 à 18 heures (RO 2022 708).
-[^446]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 16 déc. 2022 à 18 heures (RO 2022 824).
-[^447]: Introduite par le ch. I de l’O du 16 déc. 2022 (RO 2022 824). Nouvelle teneur selon le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 25 janv. 2023 à 18 heures (RO 2023 31).
-[^448]: Introduite par le ch. I de l’O du 15 fév. 2023, en vigueur depuis le 15 fév. 2023 à 18 heures (RO 2023 71).
-[^449]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 23 nov. 2022 à 18 heures (RO 2022 708).
-[^450]: Abrogée par le ch. I de l’O du 31 janv. 2024, avec effet au 1er fév. 2024 (RO 2024 51).
-[^451]: Introduite par le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 25 janv. 2023 à 18 heures (RO 2023 31).
-[^452]: Introduite par le ch. I de l’O du 25 janv. 2023 (RO 2023 31). Abrogée par le ch. I de l’O du 31 janv. 2024, avec effet au 1er fév. 2024 (RO 2024 51).
-[^453]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 23 nov. 2022 à 18 heures (RO 2022 708).
-[^454]: Introduit par le ch. I de l’O du 23 nov. 2022 (RO 2022 708). Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
-[^455]: Introduit par le ch. I de l’O du 25 janv. 2023 (RO 2023 31). Abrogé par le ch. I de l’O du 14 mai 2025, avec effet au 15 mai 2025 (RO 2025 310).
-[^456]: Introduit par le ch. I de l’O du 31 janv. 2024 (RO 2024 51). Nouvelle teneur selon le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
-[^457]: Introduit par le ch. I de l’O du 31 janv. 2024 (RO 2024 51). Abrogé par le ch. I de l’O du 14 mai 2025, avec effet au 15 mai 2025 (RO 2025 310).
-[^458]: Introduit par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
+[^441]: Introduit par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 29 juin 2022 à 18 heures (RO 2022 381).
+[^442]: Introduit par le ch. I de l’O du 29 juin 2022 (RO 2022 381). Abrogé par le ch. I de l’O du 31 janv. 2024, avec effet au 1er fév. 2024 (RO 2024 51).
+[^443]: Introduit par le ch. I de l’O du 23 nov. 2022 (RO 2022 708). Abrogé par le ch. I de l’O du 31 janv. 2024, avec effet au 1er fév. 2024 (RO 2024 51).
+[^444]: Introduit par le ch. I de l’O du 25 janv. 2023 (RO 2023 31). Abrogé par le ch. I de l’O du 31 janv. 2024, avec effet au 1er fév. 2024 (RO 2024 51).
+[^445]: Introduits par le ch. I de l’O du 23 nov. 2022 (RO 2022 708). Abrogés par le ch. I de l’O du 16 août 2023, avec effet au 16 août 2023 à 18 heures (RO 2023 452).
+[^446]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 23 nov. 2022 à 18 heures (RO 2022 708).
+[^447]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 16 déc. 2022 à 18 heures (RO 2022 824).
+[^448]: Introduite par le ch. I de l’O du 16 déc. 2022 (RO 2022 824). Nouvelle teneur selon le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 25 janv. 2023 à 18 heures (RO 2023 31).
+[^449]: Introduite par le ch. I de l’O du 15 fév. 2023, en vigueur depuis le 15 fév. 2023 à 18 heures (RO 2023 71).
+[^450]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 23 nov. 2022 à 18 heures (RO 2022 708).
+[^451]: Abrogée par le ch. I de l’O du 31 janv. 2024, avec effet au 1er fév. 2024 (RO 2024 51).
+[^452]: Introduite par le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 25 janv. 2023 à 18 heures (RO 2023 31).
+[^453]: Introduite par le ch. I de l’O du 25 janv. 2023 (RO 2023 31). Abrogée par le ch. I de l’O du 31 janv. 2024, avec effet au 1er fév. 2024 (RO 2024 51).
+[^454]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 23 nov. 2022 à 18 heures (RO 2022 708).
+[^455]: Introduit par le ch. I de l’O du 23 nov. 2022 (RO 2022 708). Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
+[^456]: Introduit par le ch. I de l’O du 25 janv. 2023 (RO 2023 31). Abrogé par le ch. I de l’O du 14 mai 2025, avec effet au 15 mai 2025 (RO 2025 310).
+[^457]: Introduit par le ch. I de l’O du 31 janv. 2024 (RO 2024 51). Nouvelle teneur selon le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
+[^458]: Introduit par le ch. I de l’O du 31 janv. 2024 (RO 2024 51). Abrogé par le ch. I de l’O du 14 mai 2025, avec effet au 15 mai 2025 (RO 2025 310).
 [^459]: Introduit par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
 [^460]: Introduit par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
 [^461]: Introduit par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
-[^462]: Introduit par le ch. I de l’O du 16 oct. 2024 (RO 2024 564). Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
-[^463]: Introduite par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
+[^462]: Introduit par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
+[^463]: Introduit par le ch. I de l’O du 16 oct. 2024 (RO 2024 564). Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
 [^464]: Introduite par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
-[^465]: Introduit par le ch. I de l’O du 14 mai 2025 (RO 2025 310). Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
-[^466]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
-[^467]: Introduit par le ch. I de l’O du 14 mai 2025 (RO 2025 310). Abrogé par le ch. I de l’O du 19 août 2026, avec effet au 20 août 2026 (RO 2026 424).
-[^468]: Introduit par le ch. I de l’O du 29 oct. 2025 (RO 2025 662). Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 25 avr. 2026 (RO 2026 92).
-[^469]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
+[^465]: Introduite par le ch. I de l’O du 19 août 2026, en vigueur depuis le 20 août 2026 (RO 2026 424).
+[^466]: Introduit par le ch. I de l’O du 14 mai 2025 (RO 2025 310). Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
+[^467]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
+[^468]: Introduit par le ch. I de l’O du 14 mai 2025 (RO 2025 310). Abrogé par le ch. I de l’O du 19 août 2026, avec effet au 20 août 2026 (RO 2026 424).
+[^469]: Introduit par le ch. I de l’O du 29 oct. 2025 (RO 2025 662). Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 25 avr. 2026 (RO 2026 92).
 [^470]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
 [^471]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
-[^472]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/424 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^473]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante https://fedlex.data.admin.ch/eli/oc/2026/421 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^474]: En vigueur depuis le 20 mars 2024.
-[^475]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante https://fedlex.data.admin.ch/eli/oc/2026/412 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^476]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^472]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
+[^473]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/424 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^474]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante https://fedlex.data.admin.ch/eli/oc/2026/421 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^475]: En vigueur depuis le 20 mars 2024.
+[^476]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante https://fedlex.data.admin.ch/eli/oc/2026/412 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^477]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^478]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^479]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^480]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^481]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/235 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^482]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/421 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^483]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/708 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^484]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/235 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^485]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/424 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^486]: En vigueur depuis le 20 mars 2024.
-[^487]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/424 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^488]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/255 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^489]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/564 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi
-[^490]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/424 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^491]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/310 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^492]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/662 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^481]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/432 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^482]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/235 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^483]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/421 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^484]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/708 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^485]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/235 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^486]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/424 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^487]: En vigueur depuis le 20 mars 2024.
+[^488]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/424 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^489]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/255 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^490]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/564 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi
+[^491]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/424 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^492]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/310 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^493]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/662 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^494]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/424 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^494]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/662 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^495]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/424 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^496]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/424 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^497]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/424 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
