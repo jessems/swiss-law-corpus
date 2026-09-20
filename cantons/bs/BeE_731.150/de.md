@@ -3,18 +3,18 @@ jurisdiction: "BS"
 number: "BeE 731.150"
 title: "Verzeichnis der Bebauungspläne der Gemeinde Bettingen"
 lang: "de"
-version: "2022-09-05"
-source: "https://www.lexfind.ch/tolv/262342/de"
+version: "2026-09-21"
+source: "https://www.lexfind.ch/tolv/262380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35634"
 format: "pdf"
 ---
 
-Hochbauten
+Bebauungspläne und spezielle Bauvorschriften
 
 BeE 731.150
 
 Verzeichnis der Bebauungspläne der Gemeinde Bettingen
-Vom 24. Juni 2022 (Stand 5. September 2022)
+Vom 24. Juni 2022 (Stand 21. September 2026)
 Beim vorliegenden Dokument im Anhang handelt es sich nicht um einen Beschluss.
 Der Anhang ist ein Verzeichnis aller Bebauungspläne, welche die Gemeinde Bettingen betreffen.
 
@@ -22,7 +22,7 @@ Der Anhang ist ein Verzeichnis aller Bebauungspläne, welche die Gemeinde Bettin
 
 BeE 731.150
 
-Hochbauten
+Bebauungspläne und spezielle Bauvorschriften
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -37,19 +37,19 @@ Fundstelle
 
 24.06.2022
 
-05.09.2022
+21.09.2026
 
 Erlass
 
 Erstfassung
 
-KB 31.08.2022
+RGS 2026
 
 2
 
 BeE 731.150
 
-Hochbauten
+Bebauungspläne und spezielle Bauvorschriften
 
 Änderungstabelle - Nach Artikel
 Element
@@ -66,17 +66,17 @@ Erlass
 
 24.06.2022
 
-05.09.2022
+21.09.2026
 
 Erstfassung
 
-KB 31.08.2022
+RGS 2026
 
 3
 
-Verzeichnis der Bebauungspläne: Gemeinde Bettingen
+Bebauungspläne und spezielle Bauvorschriften: Gemeinde Bettingen
 
-BeE 730.150
+BeE 731.150
 
 Verzeichnis der Bebauungspläne der Gemeinde Bettingen (Originaltitel)
 BP
