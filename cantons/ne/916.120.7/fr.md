@@ -1,72 +1,69 @@
 ---
 jurisdiction: "NE"
 number: "916.120.7"
-title: "arrêté relatif au blocage-financement des vins issus de la récolte 2024"
+title: "Arrêté relatif au blocage-financement des vins issus de la récolte 2026"
 lang: "fr"
-version: "2024-09-02"
-source: "https://www.lexfind.ch/tolv/248208/fr"
+version: "2026-09-23"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/916.120.7.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34022"
-format: "pdf"
+format: "portal-html"
 ---
 
-916.120.7
-2
-septembre
-2024
+23 septembre 2026
 
-arrêté
-relatif au blocage-financement des vins issus de la récolte
-2024
+Arrêté relatif au blocage-financement des vins issus de la récolte 2026
 
-État au
-2 septembre 2024
+[^1]
+
+État au 23 septembre 2026
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu la loi sur les finances de l’État et des communes (LFinEC), du 24 juin 20141)
-et ses règlements d’exécution2) ;
-vu la loi sur la promotion de l'agriculture, du 28 janvier 20093) ;
-vu le règlement général d'exécution de la loi sur la promotion de l'agriculture, du
-22 juin 20094) ;
-vu l’arrêté d’exécution de la loi du 10 novembre 1920 concernant les
-émoluments, du 7 janvier 192215) ;
-sur la proposition du conseiller d'État, chef du Département du développement
-territorial et de l'environnement,
+
+vu la loi sur les finances de l’État et des communes (LFinEC), du 24 juin 2014[^2] et ses règlements d’exécution[^3] ;
+
+vu la loi sur la promotion de l'agriculture, du 28 janvier 2009[^4] ;
+
+vu le règlement général d'exécution de la loi sur la promotion de l'agriculture, du 22 juin 2009[^5] ;
+
+vu l’arrêté d’exécution de la loi du 10 novembre 1920 concernant les émoluments[^6] ;
+
+sur la proposition du conseiller d'État, chef du Département du développement territorial et de l'environnement,
+
 arrête :
 
-Article premier Le blocage-financement de la récolte 2024 est organisé pour
-les vins encavés dans le canton.
-Art. 2 1Par le blocage-financement, le Conseil d'État accorde le cautionnement
-simple de l'État en garantie d’emprunts bancaires accordés à taux réduits par
-les banques ou autres instituts financiers du canton.
-2Les bénéficiaires doivent encaver à titre principal des vins de Neuchâtel.
-3Une convention précise dans chaque cas les conditions détaillées du blocage.
+###### Article premier
 
-Art. 3 1Les prêts garantis par l'État doivent être utilisés en premier lieu pour le
-paiement de la vendange aux fournisseurs.
-2Leur montant ne peut dépasser 70 pour cent de la valeur du vin en cuve, fixée
+Le blocage-financement de la récolte 2026 est organisé pour les vins de Neuchâtel vinifiés dans le canton.
 
-à 5 francs le litre, tous cépages confondus.
-3Des
+###### Art. 2
 
-frais administratifs de Fr. 120.- hors taxe seront facturés à chaque
-encavage.
-Art. 4 Le Département du développement territorial et de l’environnement et le
-Département des finances et de la santé sont chargés de l’exécution du présent
-arrêté.
+<sup>1</sup> Par le blocage-financement, le Conseil d'État accorde le cautionnement simple de l'État en garantie d’emprunts bancaires accordés à taux réduits par les banques ou autres instituts financiers du canton.
 
-FO 2024 No 36
-1) RSN 601
-2) RSN 601.0
-3) RSN 910.1
-4) RSN 910.10
-5) RSN 152.150.10
+<sup>2</sup> Les bénéficiaires doivent vinifier à titre principal des vins de Neuchâtel.
 
-1
+<sup>3</sup> Une convention précise dans chaque cas les conditions détaillées du blocage.
 
-Art. 5 1Le présent arrêté entre en vigueur avec effet au 2 septembre 2024 et a
-effet jusqu'au 12 décembre 2025.
-2Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+###### Art. 3
 
-neuchâteloise.
+<sup>1</sup> Les prêts garantis par l'État doivent être utilisés en premier lieu pour le paiement de la vendange aux fournisseurs.
 
-2
+<sup>2</sup> Leur montant ne peut dépasser 70% de la valeur du vin en cuve, fixée à 5 francs le litre, tous cépages confondus.
+
+<sup>3</sup> Des frais administratifs de 120 francs hors taxe seront facturés à chaque bénéficiaire.
+
+###### Art. 4
+
+Le Département du développement territorial et de l’environnement et le Département de la formation et des finances sont chargés de l’exécution du présent arrêté.
+
+###### Art. 5
+
+Le présent arrêté entre en vigueur avec effet au 23 septembre 2026 et a effet jusqu'au 12 juin 2028.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la législation neuchâteloise.
+
+[^1]: FO 2026 No 39
+[^2]: RSN 601
+[^3]: RSN 601.0
+[^4]: RSN 910.1
+[^5]: RSN 910.10
+[^6]: RSN 152.150.10
