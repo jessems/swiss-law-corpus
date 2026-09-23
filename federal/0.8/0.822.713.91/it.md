@@ -4,8 +4,8 @@ sr: "0.822.713.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/143"
 title: "Protocollo del 2014 dell' 11 giugno 2014 relativo alla Convenzione sul lavoro forzato del 1930"
 lang: "it"
-version: "2022-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20221010/it/xml/fedlex-data-admin-ch-eli-cc-2018-143-20221010-it-xml-3.xml"
+version: "2026-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20260924/it/xml/fedlex-data-admin-ch-eli-cc-2018-143-20260924-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo del 2014 <br>relativo alla Convenzione sul lavoro forzato del 1930
 
 Concluso a Ginevra l’11 giugno 2014<br>Approvato dall’Assemblea federale il 17 marzo 2017[^1]<br>Strumento di ratifica svizzero depositato il 28 settembre 2017<br>Entrato in vigore il 28 settembre 2018
 
-(Stato 10 ottobre 2022)
+(Stato 24 settembre 2026)
 
 La Conferenza Generale dell’Organizzazione Internazionale del Lavoro,
 
@@ -127,7 +127,7 @@ Il testo francese e il testo inglese del presente Protocollo faranno ugualmente 
 
 (Seguono le firme)
 
-Campo d’applicazione il 10 ottobre 2022
+Campo d’applicazione il 24 settembre 2026
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -139,6 +139,8 @@ Campo d’applicazione il 10 ottobre 2022
 | Bangladesh | 20 gennaio | 2022 | 20 gennaio | 2023 |
 | Belgio | 10 settembre | 2019 | 10 settembre | 2020 |
 | Bosnia ed Erzegovina | 9 agosto | 2018 | 9 agosto | 2019 |
+| Brasile | 25 agosto | 2025 | 25 agosto | 2026 |
+| Brunei | 12 giugno | 2023 | 12 giugno | 2024 |
 | Canada | 17 giugno | 2019 | 17 giugno | 2020 |
 | Ceca, Repubblica | 9 giugno | 2016 | 9 giugno | 2017 |
 | Cile | 19 gennaio | 2021 | 19 gennaio | 2022 |
@@ -147,15 +149,18 @@ Campo d’applicazione il 10 ottobre 2022
 | Costa d’Avorio | 1° novembre | 2019 | 1° novembre | 2020 |
 | Costa Rica | 16 novembre | 2020 | 16 novembre | 2021 |
 | Danimarca | 14 giugno | 2017 | 17 giugno | 2018 |
+| Groenlandia | 18 marzo | 2026 | 18 marzo | 2027 |
 | Estonia | 24 novembre | 2016 | 24 novembre | 2017 |
 | Finlandia | 27 gennaio | 2017 | 27 gennaio | 2018 |
 | Francia | 7 giugno | 2016 | 7 giugno | 2017 |
 | Germania | 19 giugno | 2019 | 19 giugno | 2020 |
 | Giamaica | 13 giugno | 2017 | 13 giugno | 2018 |
 | Gibuti | 9 marzo | 2018 | 9 marzo | 2019 |
+| Grecia | 3 marzo | 2026 | 3 marzo | 2027 |
 | Irlanda | 4 febbraio | 2019 | 4 febbraio | 2020 |
 | Islanda | 14 giugno | 2017 | 14 giugno | 2018 |
 | Israele | 11 ottobre | 2018 | 11 ottobre | 2019 |
+| Italia | 9 giugno | 2026 | 9 giugno | 2027 |
 | Kirghizistan | 6 ottobre | 2020 | 6 ottobre | 2021 |
 | Lesotho | 22 agosto | 2019 | 22 agosto | 2020 |
 | Lettonia | 7 dicembre | 2017 | 7 dicembre | 2018 |
@@ -167,12 +172,15 @@ Campo d’applicazione il 10 ottobre 2022
 | Mali | 12 aprile | 2016 | 12 aprile | 2017 |
 | Malta | 14 febbraio | 2019 | 14 febbraio | 2020 |
 | Mauritania | 9 febbraio | 2016 | 9 febbraio | 2017 |
+| Messico | 11 giugno | 2023 | 11 giugno | 2024 |
 | Mozambico | 14 giugno | 2018 | 14 giugno | 2019 |
 | Namibia | 6 novembre | 2017 | 6 novembre | 2018 |
+| Nepal | 7 agosto | 2026 | 7 agosto | 2027 |
 | Niger | 14 maggio | 2015 | 9 novembre | 2016 |
 | Norvegia | 9 novembre | 2015 | 9 novembre | 2016 |
 | Nuova Zelanda | 13 dicembre | 2019 | 13 dicembre | 2020 |
 | Paesi Bassi | 8 agosto | 2017 | 8 agosto | 2018 |
+| Pakistan | 14 marzo | 2025 | 14 marzo | 2026 |
 | Panama | 7 settembre | 2016 | 7 settembre | 2017 |
 | Perù | 18 giugno | 2021 | 18 giugno | 2022 |
 | Polonia | 10 marzo | 2017 | 10 marzo | 2018 |

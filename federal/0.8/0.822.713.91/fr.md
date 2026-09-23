@@ -4,8 +4,8 @@ sr: "0.822.713.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/143"
 title: "Protocole de 2014 du 11 juin 2014 relatif à la convention sur le travail forcé, 1930"
 lang: "fr"
-version: "2022-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20221010/fr/xml/fedlex-data-admin-ch-eli-cc-2018-143-20221010-fr-xml-3.xml"
+version: "2026-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20260924/fr/xml/fedlex-data-admin-ch-eli-cc-2018-143-20260924-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 28 septembre 2017
 
 Entré en vigueur le 28 septembre 2018
 
-(État le 10 octobre 2022)
+(État le 24 septembre 2026)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -133,7 +133,7 @@ Les versions anglaise et française du texte du présent Protocole font égaleme
 
 (Suivent les signatures)
 
-Champ d’application le 10 octobre 2022
+Champ d’application le 24 septembre 2026
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -146,6 +146,8 @@ Champ d’application le 10 octobre 2022
 | Bangladesh | 20 janvier | 2022 | 20 janvier | 2023 |
 | Belgique | 10 septembre | 2019 | 10 septembre | 2020 |
 | Bosnie et Herzégovine | 9 août | 2018 | 9 août | 2019 |
+| Brésil | 25 août | 2025 | 25 août | 2026 |
+| Brunéi | 12 juin | 2023 | 12 juin | 2024 |
 | Canada | 17 juin | 2019 | 17 juin | 2020 |
 | Chili | 19 janvier | 2021 | 19 janvier | 2022 |
 | Chypre | 1<sup>er</sup> février | 2017 | 1<sup>er</sup> février | 2018 |
@@ -153,14 +155,17 @@ Champ d’application le 10 octobre 2022
 | Costa Rica | 16 novembre | 2020 | 16 novembre | 2021 |
 | Côte d’Ivoire | 1<sup>er</sup> novembre | 2019 | 1<sup>er</sup> novembre | 2020 |
 | Danemark | 14 juin | 2017 | 17 juin | 2018 |
+| Groenland | 18 mars | 2026 | 18 mars | 2027 |
 | Djibouti | 9 mars | 2018 | 9 mars | 2019 |
 | Espagne | 20 septembre | 2017 | 20 septembre | 2018 |
 | Estonie | 24 novembre | 2016 | 24 novembre | 2017 |
 | Finlande | 27 janvier | 2017 | 27 janvier | 2018 |
 | France | 7 juin | 2016 | 7 juin | 2017 |
+| Grèce | 3 mars | 2026 | 3 mars | 2027 |
 | Irlande | 4 février | 2019 | 4 février | 2020 |
 | Islande | 14 juin | 2017 | 14 juin | 2018 |
 | Israël | 11 octobre | 2018 | 11 octobre | 2019 |
+| Italie | 9 juin | 2026 | 9 juin | 2027 |
 | Jamaïque | 13 juin | 2017 | 13 juin | 2018 |
 | Kirghizistan | 6 octobre | 2020 | 6 octobre | 2021 |
 | Lesotho | 22 août | 2019 | 22 août | 2020 |
@@ -173,12 +178,15 @@ Champ d’application le 10 octobre 2022
 | Mali | 12 avril | 2016 | 12 avril | 2017 |
 | Malte | 14 février | 2019 | 14 février | 2020 |
 | Mauritanie | 9 février | 2016 | 9 février | 2017 |
+| Mexique | 11 juin | 2023 | 11 juin | 2024 |
 | Mozambique | 14 juin | 2018 | 14 juin | 2019 |
 | Namibie | 6 novembre | 2017 | 6 novembre | 2018 |
+| Népal | 7 août | 2026 | 7 août | 2027 |
 | Niger | 14 mai | 2015 | 9 novembre | 2016 |
 | Norvège | 9 novembre | 2015 | 9 novembre | 2016 |
 | Nouvelle-Zélande | 13 décembre | 2019 | 13 décembre | 2020 |
 | Ouzbékistan | 16 septembre | 2019 | 16 septembre | 2020 |
+| Pakistan | 14 mars | 2025 | 14 mars | 2026 |
 | Panama | 7 septembre | 2016 | 7 septembre | 2017 |
 | Pays-Bas | 8 août | 2017 | 8 août | 2018 |
 | Pérou | 18 juin | 2021 | 18 juin | 2022 |
