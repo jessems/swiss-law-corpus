@@ -4,8 +4,8 @@ sr: "0.822.713.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/143"
 title: "Protokoll von 2014 vom 11. Juni 2014 zum Übereinkommen über Zwangsarbeit, 1930"
 lang: "de"
-version: "2022-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20221010/de/xml/fedlex-data-admin-ch-eli-cc-2018-143-20221010-de-xml-3.xml"
+version: "2026-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/143/20260924/de/xml/fedlex-data-admin-ch-eli-cc-2018-143-20260924-de-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 17. März 2017[^1]<br>Schweizerische Rati
 
 In Kraft getreten am 28. September 2018[^2]
 
-(Stand am 10. Oktober 2022)
+(Stand am 24. September 2026)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -131,7 +131,7 @@ Der französische und der englische Wortlaut dieses Protokolls sind in gleicher 
 
 *(Es folgen die Unterschriften)*
 
-Geltungsbereich am 10. Oktober 2022
+Geltungsbereich am 24. September 2026
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -141,18 +141,23 @@ Geltungsbereich am 10. Oktober 2022
 | Bangladesch | 20. Januar | 2022 | 20. Januar | 2023 |
 | Belgien | 10. September | 2019 | 10. September | 2020 |
 | Bosnien und Herzegowina | 9. August | 2018 | 9. August | 2019 |
+| Brasilien | 25. August | 2025 | 25. August | 2026 |
+| Brunei | 12. Juni | 2023 | 12. Juni | 2024 |
 | Chile | 19. Januar | 2021 | 19. Januar | 2022 |
 | Costa Rica | 16. November | 2020 | 16. November | 2021 |
 | Côte d’Ivoire | 1. November | 2019 | 1. November | 2020 |
 | Dänemark | 14. Juni | 2017 | 17. Juni | 2018 |
+| Grönland | 18. März | 2026 | 18. März | 2027 |
 | Deutschland | 19. Juni | 2019 | 19. Juni | 2020 |
 | Dschibuti | 9. März | 2018 | 9. März | 2019 |
 | Estland | 24. November | 2016 | 24. November | 2017 |
 | Finnland | 27. Januar | 2017 | 27. Januar | 2018 |
 | Frankreich | 7. Juni | 2016 | 7. Juni | 2017 |
+| Griechenland | 3. März | 2026 | 3. März | 2027 |
 | Irland | 4. Februar | 2019 | 4. Februar | 2020 |
 | Island | 14. Juni | 2017 | 14. Juni | 2018 |
 | Israel | 11. Oktober | 2018 | 11. Oktober | 2019 |
+| Italien | 9. Juni | 2026 | 9. Juni | 2027 |
 | Jamaika | 13. Juni | 2017 | 13. Juni | 2018 |
 | Kanada | 17. Juni | 2019 | 17. Juni | 2020 |
 | Kirgisistan | 6. Oktober | 2020 | 6. Oktober | 2021 |
@@ -167,13 +172,16 @@ Geltungsbereich am 10. Oktober 2022
 | Mali | 12. April | 2016 | 12. April | 2017 |
 | Malta | 14. Februar | 2019 | 14. Februar | 2020 |
 | Mauretanien | 9. Februar | 2016 | 9. Februar | 2017 |
+| Mexiko | 11. Juni | 2023 | 11. Juni | 2024 |
 | Mosambik | 14. Juni | 2018 | 14. Juni | 2019 |
 | Namibia | 6. November | 2017 | 6. November | 2018 |
+| Nepal | 7. August | 2026 | 7. August | 2027 |
 | Neuseeland | 13. Dezember | 2019 | 13. Dezember | 2020 |
 | Niederlande | 8. August | 2017 | 8. August | 2018 |
 | Niger | 14. Mai | 2015 | 9. November | 2016 |
 | Norwegen | 9. November | 2015 | 9. November | 2016 |
 | Österreich | 12. September | 2019 | 12. September | 2020 |
+| Pakistan | 14. März | 2025 | 14. März | 2026 |
 | Panama | 7. September | 2016 | 7. September | 2017 |
 | Peru | 18. Juni | 2021 | 18. Juni | 2022 |
 | Polen | 10. März | 2017 | 10. März | 2018 |
