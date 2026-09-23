@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/138"
 title: "Ordonnance de la FINMA du 6 mars 2024 sur les obligations des banques et des maisons de titres en matière de publication (OPub-FINMA)"
 short: "OPub-FINMA"
 lang: "fr"
-version: "2026-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20260119/fr/xml/fedlex-data-admin-ch-eli-cc-2024-138-20260119-fr-xml.xml"
+version: "2026-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20260924/fr/xml/fedlex-data-admin-ch-eli-cc-2024-138-20260924-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de la FINMA<br>sur les obligations des banques et des maisons de titr
 
 (OPub-FINMA)
 
-du 6 mars 2024 (État le 19 janvier 2026)
+du 6 mars 2024 (État le 24 septembre 2026)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 
@@ -161,7 +161,7 @@ Les informations suivantes doivent néanmoins aussi être publiées à l’éche
 
 <sup>3</sup> Les informations selon l’al. 2 doivent être publiées annuellement dans le rapport de gestion de la banque en mains étrangères.
 
-# Section 4 <br>Modalités de la publication et compétence au sein de la banque
+# Section 4 Modalités de la publication et compétence au sein de la banque
 
 ###### Art. 12 Type de publication
 
@@ -2276,7 +2276,7 @@ Les prescriptions selon le ch. 50 DIS dans la version selon l’annexe 1 de l’
 
 ### 54.2 Tableau
 
-|  |  | a | b | b | d |
+|  |  | a | b | c | d |
 |---|---|---|---|---|---|
 |  |  | Produits *outright* | Options |  |  |
 |  |  |  | Procédure <br>simplifiée | Procédure <br>delta-plus | Analyse <br>par scénario |

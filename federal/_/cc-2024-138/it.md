@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/138"
 title: "Ordinanza della FINMA del 6 marzo 2024 sugli obblighi di pubblicazione delle banche e delle società di intermediazione mobiliare (OPub-FINMA)"
 short: "OPub-FINMA"
 lang: "it"
-version: "2026-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20260119/it/xml/fedlex-data-admin-ch-eli-cc-2024-138-20260119-it-xml.xml"
+version: "2026-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20260924/it/xml/fedlex-data-admin-ch-eli-cc-2024-138-20260924-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza della FINMA <br>sugli obblighi di pubblicazione delle banche e delle s
 
 (OPub-FINMA)
 
-del 6 marzo 2024 (Stato 19 gennaio 2026)
+del 6 marzo 2024 (Stato 24 settembre 2026)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 
@@ -1248,7 +1248,7 @@ Visione d’insieme dei vari tipi di valutazioni prudenti secondo gli articoli 1
 
 ### 16.2 Tabella
 
-|  |  | a | b | c | d | e | f | g | S |
+|  |  | a | b | c | d | e | f | g | h |
 |---|---|---|---|---|---|---|---|---|---|
 |  |  | Strumenti <br>con carattere di partecipazione | Strumenti <br>su tasso d’interesse | Strumenti <br>di cambio | Strumenti <br>di credito | Strumenti <br>su materie prime | Totale | Di cui nel portafoglio <br>di negoziazione | Di cui nel portafoglio <br>della banca |
 | 1 | Incertezza concernente la chiusura, risultante da: |  |  |  |  |  |  |  |  |
@@ -2276,10 +2276,10 @@ Si applicano le disposizioni di cui al numero 50 DIS nella versione riportata ne
 
 ### 54.2 Tabella
 
-|  |  | a | b | b | d |
+|  |  | a | b | c | d |
 |---|---|---|---|---|---|
-|  |  | Prodotti «outright» | Opzioni |  |  |
-|  |  |  | Procedura semplificata | Procedura <br>delta plus | Analisi <br>degli scenari |
+|  |  | Prodotti <br>«outright» | Opzioni |  |  |
+|  |  |  | Procedura <br>semplificata | Procedura <br>delta plus | Analisi <br>degli scenari |
 | 1 | Rischio di tasso d’interesse |  |  |  |  |
 | 2 | Rischio azionario |  |  |  |  |
 | 3 | Rischio di materie prime |  |  |  |  |
