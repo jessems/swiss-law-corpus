@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/138"
 title: "Verordnung der FINMA vom 6. März 2024 über die Offenlegungspflichten der Banken und Wertpapierhäuser (OffV-FINMA)"
 short: "OffV-FINMA"
 lang: "de"
-version: "2026-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20260119/de/xml/fedlex-data-admin-ch-eli-cc-2024-138-20260119-de-xml.xml"
+version: "2026-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/138/20260924/de/xml/fedlex-data-admin-ch-eli-cc-2024-138-20260924-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der FINMA<br>über die Offenlegungspflichten der Banken und Wertpapie
 
 (OffV-FINMA)
 
-vom 6. März 2024 (Stand am 19. Januar 2026)
+vom 6. März 2024 (Stand am 24. September 2026)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 
@@ -2276,7 +2276,7 @@ Es gelten die Vorgaben nach Ziffer 50 DIS in der Fassung nach Anhang 1 ERV.
 
 ### 54.2 Tabelle
 
-|  |  | a | b | b | d |
+|  |  | a | b | c | d |
 |---|---|---|---|---|---|
 |  |  | Outright-Produkte | Optionen |  |  |
 |  |  |  | Vereinfachtes <br>Verfahren | Delta-plus-Verfahren | Szenario-Analyse |
