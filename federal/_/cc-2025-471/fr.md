@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Ordonnance de l’OSAV du 17 juillet 2025 instituant des mesures contre la dermatose nodulaire contagieuse (lumpy skin disease)"
 lang: "fr"
-version: "2026-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260624/fr/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260624-fr-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2025-471-20261001-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures contre la dermatose nodulaire contagieuse (lumpy skin disease)
 
-du 17 juillet 2025 (État le 24 juin 2026)
+du 17 juillet 2025 (État le 1<sup>er</sup> octobre 2026)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -97,25 +97,25 @@ Les sous-produits animaux issus d’animaux des espèces réceptives provenant d
 
 # Section 4 Mesures de vaccination
 
-###### Art. 10[^9] Zones de vaccination et obligation de vacciner
+###### Art. 10[^9] Zones de vaccination[^10]
 
-<sup>1</sup> Les animaux des espèces réceptives détenus dans une zone de vaccination doivent être vaccinés contre la DNC.
+<sup>1</sup> …[^11]
 
 <sup>2</sup> L’étendue des zones de vaccination est fixée dans l’annexe 3.
 
 ###### Art. 11 Vaccins et administration
 
-<sup>1</sup> La préparation Bovilis Lumpyvax-E du fabricant Intervet International B.V. – MSD Animal Health est utilisée pour la vaccination.[^10]
+<sup>1</sup> La préparation Bovilis Lumpyvax-E du fabricant Intervet International B.V. – MSD Animal Health est utilisée pour la vaccination.[^12]
 
 <sup>2</sup> Les animaux en bonne santé sont vaccinés avec une dose standard.
 
-<sup>3</sup> Le vaccin est administré conformément aux indications figurant dans la notice d’emballage.[^11]
+<sup>3</sup> Le vaccin est administré conformément aux indications figurant dans la notice d’emballage.[^13]
 
-###### Art. 12[^12] Délais d’attente
+###### Art. 12[^14] Délais d’attente
 
 Les délais d’attente applicables sont indiqués dans la notice d’emballage du vaccin.
 
-###### Art. 13[^13] Protection vaccinale
+###### Art. 13[^15] Protection vaccinale
 
 L’immunité de base est acquise conformément aux indications figurant dans la notice d’emballage du vaccin.
 
@@ -131,7 +131,7 @@ L’immunité de base est acquise conformément aux indications figurant dans la
 
 <sup>2</sup> Les vétérinaires cantonaux sont responsables de l’organisation de la vaccination. Ils mandatent notamment les vétérinaires chargés de l’administration du vaccin.
 
-<sup>3</sup> Le distributeur du vaccin veille à stocker les doses de manière appropriée et à les livrer dans les délais fixés aux adresses fournies par les vétérinaires cantonaux. Les règles des bonnes pratiques de distribution énoncées à l’annexe 4 de l’ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments[^14] sont applicables.
+<sup>3</sup> Le distributeur du vaccin veille à stocker les doses de manière appropriée et à les livrer dans les délais fixés aux adresses fournies par les vétérinaires cantonaux. Les règles des bonnes pratiques de distribution énoncées à l’annexe 4 de l’ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments[^16] sont applicables.
 
 <sup>4</sup> Les vétérinaires sont responsables de l’administration correcte des vaccins.
 
@@ -152,7 +152,7 @@ Les données sont enregistrées dans le système ASAN. Elles peuvent être saisi
 
 # Section 5 Dispositions spéciales régissant les zones de vaccination
 
-###### Art. 17[^15] Trafic des animaux hors et à l’intérieur la zone de vaccination
+###### Art. 17[^17] Trafic des animaux hors et à l’intérieur la zone de vaccination
 
 <sup>1</sup>
 
@@ -167,31 +167,31 @@ Les animaux vivants des espèces réceptives peuvent être déplacés hors et à
 
 <sup>4</sup> Sur autorisation du vétérinaire cantonal, des animaux peuvent être transportés directement à l’abattage même s’ils ne remplissent pas les conditions fixées aux al. 1 à 3.
 
-###### Art. 18[^16]
+###### Art. 18[^18]
 
-###### Art. 19[^17] Expédition de sperme, d’ovules et d’embryons
+###### Art. 19[^19] Expédition de sperme, d’ovules et d’embryons
 
 Le sperme, les ovules et les embryons provenant de la zone de vaccination peuvent être expédiés si les animaux donneurs ne présentent aucun symptôme clinique 28 jours avant la date de la collecte et pendant toute la période de collecte. Les animaux donneurs doivent en outre remplir l’une des conditions suivantes:
 
-- a.[^18] ils ont été vaccinés au moins 28 jours avant la date de la collecte et se trouvent, à cette date, encore dans la période d’immunité;
+- a.[^20] ils ont été vaccinés au moins 28 jours avant la date de la collecte et se trouvent, à cette date, encore dans la période d’immunité;
 - b.
   ils ont été soumis à un examen sérologique de recherche d’anticorps effectué sur des échantillons de sang dont le résultat s’est révélé négatif:
   - 1. pour l’expédition de sperme: le premier jour de la collecte et au moins 28 jours après la période de collecte,
   - 2. pour l’expédition d’embryons et d’ovules: le jour de la collecte.
 
-###### Art. 20[^19] Expédition de peaux
+###### Art. 20[^21] Expédition de peaux
 
 <sup>1</sup> Les peaux non transformées peuvent être transportées hors de la zone de vaccination si elles ont été soumises à un traitement thermique en récipient hermétique de manière à obtenir une valeur F0 minimale de 3.
 
 <sup>2</sup> Les peaux d’un animal respectant les conditions fixées à l’art. 17, al. 1 à 3, ne sont pas soumises aux restrictions de l’al. 1.
 
-###### Art. 21[^20] Exigences applicables aux véhicules
+###### Art. 21[^22] Exigences applicables aux véhicules
 
 <sup>1</sup> Les véhicules utilisés pour le transport d’animaux des espèces réceptives doivent être étanches et ils doivent être nettoyés, désinfectés et traités avec un insecticide avant et après chaque trajet.
 
 <sup>2</sup> Le nettoyage après le transport suffit pour le transport d’animaux des espèces réceptives directement vers un abattoir et pour le transport de peaux issues de ces animaux.
 
-###### Art. 21a[^21] Mesures de surveillance
+###### Art. 21a[^23] Mesures de surveillance
 
 Dans les zones de vaccination, le vétérinaire cantonal ordonne les examens nécessaires à la surveillance des troupeaux d’animaux des espèces réceptives.
 
@@ -203,9 +203,11 @@ Dans les zones de vaccination, le vétérinaire cantonal ordonne les examens né
 
 <sup>2</sup> Elle a effet jusqu’au 31 décembre 2025.
 
-<sup>3</sup> La présente ordonnance est prorogée jusqu’au 16 mai 2026.[^22]
+<sup>3</sup> La présente ordonnance est prorogée jusqu’au 16 mai 2026.[^24]
 
-<sup>4</sup> Elle est prorogée jusqu’au 28 février 2027.[^23]
+<sup>4</sup> Elle est prorogée jusqu’au 28 février 2027.[^25]
+
+<sup>5</sup> Elle est prorogée jusqu’au 31 mai 2027.[^26]
 
 Annexe 1
 
@@ -247,17 +249,20 @@ Sont des zones de vaccination:
 [^7]: RS 0.631.256.934.953
 [^8]: RS 916.441.22
 [^9]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
-[^10]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
-[^11]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
+[^10]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 29 sept. 2026, en vigueur depuis le 1er oct. 2026 (RO 2026 500).
+[^11]: Abrogé par le ch. I de l’O de l’OSAV du 29 sept. 2026, avec effet au 1er oct. 2026 (RO 2026 500).
 [^12]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
 [^13]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
-[^14]: RS 812.212.1
-[^15]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 3 juin 2026, en vigueur depuis le 5 juin 2026 (RO 2026 279).
-[^16]: Abrogé par le ch. I de l’O de l’OSAV du 3 juin 2026, avec effet au 5 juin 2026 (RO 2026 279).
+[^14]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
+[^15]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
+[^16]: RS 812.212.1
 [^17]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 3 juin 2026, en vigueur depuis le 5 juin 2026 (RO 2026 279).
-[^18]: Erratum du 24 juin 2026 (RO 2026 339).
+[^18]: Abrogé par le ch. I de l’O de l’OSAV du 3 juin 2026, avec effet au 5 juin 2026 (RO 2026 279).
 [^19]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 3 juin 2026, en vigueur depuis le 5 juin 2026 (RO 2026 279).
-[^20]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 3 juin 2026, en vigueur depuis le 5 juin 2026 (RO 2026 279).
-[^21]: Introduit par le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
-[^22]: Introduit par le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
-[^23]: Introduit par le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
+[^20]: Erratum du 24 juin 2026 (RO 2026 339).
+[^21]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 3 juin 2026, en vigueur depuis le 5 juin 2026 (RO 2026 279).
+[^22]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 3 juin 2026, en vigueur depuis le 5 juin 2026 (RO 2026 279).
+[^23]: Introduit par le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
+[^24]: Introduit par le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
+[^25]: Introduit par le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
+[^26]: Introduit par le ch. I de l’O de l’OSAV du 29 sept. 2026, en vigueur depuis le 1er oct. 2026 (RO 2026 500).
