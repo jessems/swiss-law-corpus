@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/31"
 title: "Federal Act of 28 September 2012 on International Administrative Assistance in Tax Matters (Tax Administrative Assistance Act, TAAA)"
 short: "TAAA"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2013-31-20230901-en-xml-4.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20261001/en/xml/fedlex-data-admin-ch-eli-cc-2013-31-20261001-en-xml.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 Federal Act<br>on International Administrative Assistance in Tax Matters
 
-(Tax Administrative Assistance Act, TAAA)
-
-of 28 September 2012 (Status as of 1 September 2023)
+of 28 September 2012 (Last amended on 1 October 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -192,7 +190,7 @@ The FTA may use only the following compulsory measures to obtain information:
 
 ###### Art. 14 Notification of persons entitled to appeal
 
-<sup>1</sup> The FTA shall notify the person concerned about the main parts of the request.<sup></sup>[^27]
+<sup>1</sup> The FTA shall notify the person concerned about the main parts of the request. [^27]
 
 <sup>2</sup> It shall notify the other persons whom it must assume on the basis of the files are entitled to appeal under Article 19 paragraph 2 about the administrative assistance procedure.[^28]
 
@@ -318,7 +316,7 @@ Administrative assistance may be provided in connection with deceased persons. T
 
 <sup>3</sup> The FTA shall inform the information holders and authorities who were made aware of the request about the deferred notification. These persons and authorities may not inform persons entitled to appeal about the request until after their deferred notification.
 
-<sup>4</sup> and <sup>5</sup> …[^44]
+<sup>4 and <sup>5</sup></sup> …[^44]
 
 ## Section 4 Swiss Requests for Administrative Assistance[^45]
 
@@ -429,11 +427,9 @@ No duty of confidentiality applies:
 
 <sup>2</sup> There is no right of access to information beyond that published in accordance with paragraph 1.
 
-# Chapter 4a[^52] Transparency of Legal Entities based abroad with De Facto Management in Switzerland
+# Chapter 4a …
 
-###### Art. 22i<sup>bis</sup>
-
-If a legal entity that is based abroad is in fact managed in Switzerland, it must keep a register of its proprietors at its actual place of management. The register must record the first name and surname or company name and the address of these persons.
+###### Art. 22i<sup>bis</sup> [^52]
 
 # Chapter 5[^53] Criminal Provisions
 
@@ -536,7 +532,7 @@ The enactments below are amended as follows:
 [^49]: SR 172.021
 [^50]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
 [^51]: Inserted by No I 3 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
-[^52]: Inserted by No I 3 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^52]: Inserted by No I 3 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes (AS 2019 3161; BBl 2019 279). Repealed by Annex No 6 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, with effect from 1 Oct. 2026 (AS 2026 323; BBl 2024 1607).
 [^53]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
 [^54]: SR 313.0
 [^55]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
