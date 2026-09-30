@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/31"
 title: "Loi fédérale du 28 septembre 2012 sur l'assistance administrative internationale en matière fiscale (Loi sur l'assistance administrative fiscale, LAAF)"
 short: "LAAF"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2013-31-20230901-fr-xml-6.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2013-31-20261001-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*sur l’assistance administrative internationale en matière
 
 (Loi sur l’assistance administrative fiscale, LAAF)
 
-du 28 septembre 2012 (État le 1<sup>er</sup> septembre 2023)
+du 28 septembre 2012 (État le 1<sup>er</sup> octobre 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -316,7 +316,7 @@ L’assistance administrative peut être exécutée concernant des personnes dé
 
 <sup>3</sup> L’AFC informe du report de l’information les détenteurs des renseignements et les autorités qui ont été mis au courant de la demande. Les détenteurs des renseignements et les autorités ne peuvent pas informer les personnes habilitées à recourir de la demande tant que celles-ci n’ont pas reçu l’information reportée.
 
-<sup>4</sup> et <sup>5</sup> …[^45]
+<sup>4 et <sup>5</sup></sup> …[^45]
 
 ## Section 4 Demandes suisses d’assistance administrative[^46]
 
@@ -427,11 +427,9 @@ L’obligation de garder le secret ne s’applique pas:
 
 <sup>2</sup> Nul ne peut se prévaloir d’un droit d’accès à des informations plus détaillées que celles publiées en vertu de l’al. 1.
 
-# Chapitre 4a[^53] Transparence des entités juridiques dont le siège principal se trouve à l’étranger et l’administration effective en Suisse
+# Chapitre 4a …
 
-###### Art. 22i<sup>bis</sup>
-
-Si une entité juridique dont le siège principal se trouve à l’étranger a son administration effective en Suisse, elle doit tenir une liste de ses détenteurs au lieu de son administration effective. Cette liste doit contenir soit le prénom et le nom soit la raison sociale, ainsi que l’adresse de ces personnes.
+###### Art. 22i<sup>bis</sup> [^53]
 
 # Chapitre 5[^54] Dispositions pénales
 
@@ -535,7 +533,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^50]: RS 172.021
 [^51]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
 [^52]: Introduit par le ch. I 3 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
-[^53]: Introduit par le ch. I 3 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
+[^53]: Introduit par le ch. I 3 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales (RO 2019 3161; FF 2019 277). Abrogé par l’annexe ch. 6 de la LF du 26 sept. 2025 sur la transparence des personnes morales, avec effet au 1er oct. 2026 (RO 2026 323; FF 2024 1607).
 [^54]: Introduit par l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).
 [^55]: RS 313.0
 [^56]: Nouvelle teneur selon l’annexe de l’AF du 18 déc. 2015, en vigueur depuis le 1er janv. 2017 (RO 2016 5059; FF 2015 5121).

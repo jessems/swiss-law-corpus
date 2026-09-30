@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/31"
 title: "Legge federale del 28 settembre 2012 sull'assistenza amministrativa internazionale in materia fiscale (Legge sull'assistenza amministrativa fiscale, LAAF)"
 short: "LAAF"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2013-31-20230901-it-xml-6.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2013-31-20261001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale*<br>*sull’assistenza amministrativa internazionale<br>in materi
 
 (Legge sull’assistenza amministrativa fiscale, LAAF)
 
-del 28 settembre 2012 (Stato 1° settembre 2023)
+del 28 settembre 2012 (Stato 1° ottobre 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -316,7 +316,7 @@ L’assistenza amministrativa può essere eseguita in relazione a persone defunt
 
 <sup>3</sup> L’AFC informa i detentori delle informazioni e le autorità messe al corrente della domanda in merito al differimento dell’informazione. Queste persone e autorità non possono informare della domanda le persone legittimate a ricorrere fintanto che queste ultime non siano state informate a posteriori.
 
-<sup>4</sup> e <sup>5</sup> ...[^44]
+<sup>4 e <sup>5</sup></sup> ...[^44]
 
 ## Sezione 4: Domande di assistenza amministrativa svizzere[^45]
 
@@ -427,11 +427,9 @@ L’obbligo del segreto non si applica:
 
 <sup>2</sup> Non sussiste alcun diritto di accesso a informazioni più ampie rispetto a quelle pubblicate secondo il capoverso 1.
 
-# Capitolo 4a:[^52] Trasparenza degli enti giuridici con sede principale all’estero e amministrazione effettiva in Svizzera
+# Capitolo 4a: …
 
-###### Art. 22i<sup>bis</sup>
-
-Un ente giuridico con sede principale all’estero che ha la sua amministrazione effettiva in Svizzera deve tenere, nel luogo dell’amministrazione effettiva, un elenco dei suoi titolari. L’elenco deve menzionare il nome e il cognome o la ditta nonché l’indirizzo di tali persone.
+###### Art. 22i<sup>bis</sup> [^52]
 
 # Capitolo 5:[^53] Disposizioni penali
 
@@ -488,43 +486,43 @@ Gli atti legislativi qui appresso sono modificati come segue:
 [^3]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^4]: Nuovo testo giusta l’all.del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^5]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^6]: Introdotto dal n. I 3 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+[^6]: Introdotto dalla cifra I n. 3 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
 [^7]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^8]: Introdotta dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^9]: Introdotta dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^9]: Introdotta dalla cifra I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
 [^10]: Introdotta dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^11]: Abrogato dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, con effetto dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^12]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^13]: Introdotto dal n. I 6 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
+[^13]: Introdotto dalla cifra I n. 6 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
 [^14]: RS 172.021
 [^15]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^16]: RS 235.1
-[^17]: Nuovo testo del per. giusta l’all. 1 n. II 54 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^17]: Nuovo testo del per. giusta l’all. 1 cifra II n. 54 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^18]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^19]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^20]: Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
-[^21]: Nuovo testo giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^20]: Introdotto dalla cifra I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^21]: Nuovo testo giusta la cifra I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
 [^22]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^23]: RS 935.61
 [^24]: Abrogato dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, con effetto dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^25]: Abrogato dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, con effetto dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^26]: RS 313.0
-[^27]: Nuovo testo giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
-[^28]: Nuovo testo giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^27]: Nuovo testo giusta la cifra I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^28]: Nuovo testo giusta la cifra I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
 [^29]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^30]: Nuovo testo del per. giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^31]: Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^31]: Introdotto dalla cifra I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
 [^32]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^33]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^34]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^35]: RS 172.021
-[^36]: Nuovo testo giusta il n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^36]: Nuovo testo giusta la cifra I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
 [^37]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^38]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^39]: Introdotto dal n. I 3 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+[^39]: Introdotto dalla cifra I n. 3 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
 [^40]: RS 172.021
 [^41]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^42]: Introdotto dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^42]: Introdotto dalla cifra I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
 [^43]: Introdotta dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^44]: Abrogati dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, con effetto dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^45]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
@@ -533,12 +531,12 @@ Gli atti legislativi qui appresso sono modificati come segue:
 [^48]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^49]: RS 172.021
 [^50]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
-[^51]: Introdotto dal n. I 3 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
-[^52]: Introdotto dal n. I 3 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+[^51]: Introdotto dalla cifra I n. 3 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+[^52]: Introdotto dalla cifra I n. 3 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali (RU 2019 3161; FF 2019 275). Abrogato dall’all. n. 6 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, con effetto dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
 [^53]: Introdotto dall’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^54]: RS 313.0
 [^55]: Nuovo testo giusta l’all. del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa e dell’OCSE sulla reciproca assistenza amministrativa in materia fiscale, in vigore dal 1° gen. 2017 (RU 2016 5059; FF 2015 4613).
 [^56]: RS 672.2
-[^57]: Introdotta dal n. I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
+[^57]: Introdotta dalla cifra I della LF del 21 mar. 2014, in vigore dal 1° ago. 2014 (RU 2014 2309; FF 2013 7203).
 [^58]: DCF del 16 gen. 2013.
 [^59]: Le mod. possono essere consultate alla RU 2013 231.

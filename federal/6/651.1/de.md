@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/31"
 title: "Bundesgesetz vom 28. September 2012 über die internationale Amtshilfe in Steuersachen (Steueramtshilfegesetz, StAhiG)"
 short: "StAhiG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2013-31-20230901-de-xml-6.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2013-31-20261001-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*über die internationale Amtshilfe in Steuersachen
 
 (Steueramtshilfegesetz, StAhiG)
 
-vom 28. September 2012 (Stand am 1. September 2023)
+vom 28. September 2012 (Stand am 1. Oktober 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -316,7 +316,7 @@ Amtshilfe kann betreffend verstorbene Personen geleistet werden. Deren Rechtsnac
 
 <sup>3</sup> Die ESTV informiert die Informationsinhaberinnen, Informationsinhaber und Behörden, denen das Ersuchen zur Kenntnis gebracht wurde, über den Informationsaufschub. Diese Personen und Behörden dürfen die beschwerdeberechtigten Personen bis zu deren nachträglicher Information nicht über das Ersuchen informieren.
 
-<sup>4</sup> und <sup>5</sup> …[^44]
+<sup>4 und <sup>5</sup></sup> …[^44]
 
 ## 4. Abschnitt: Schweizerische Amtshilfeersuchen[^45]
 
@@ -427,11 +427,9 @@ Keine Geheimhaltungspflicht besteht:
 
 <sup>2</sup> Es besteht kein Recht auf Zugang zu weiter gehenden als den nach Absatz 1 veröffentlichten Informationen.
 
-# 4a. Kapitel:[^52] Transparenz von Rechtseinheiten mit Hauptsitz im Ausland und tatsächlicher Verwaltung in der Schweiz
+# 4a. Kapitel: …
 
-###### Art. 22i<sup>bis</sup>
-
-Hat eine Rechtseinheit mit Hauptsitz im Ausland ihre tatsächliche Verwaltung in der Schweiz, so muss sie am Ort der tatsächlichen Verwaltung ein Verzeichnis ihrer Inhaberinnen und Inhaber führen. Das Verzeichnis muss den Vor- und den Nachnamen oder die Firma sowie die Adresse dieser Personen enthalten.
+###### Art. 22i<sup>bis</sup> [^52]
 
 # 5. Kapitel:[^53] Strafbestimmungen
 
@@ -534,7 +532,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^49]: SR 172.021
 [^50]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
 [^51]: Eingefügt durch Ziff. I 3 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
-[^52]: Eingefügt durch Ziff. I 3 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke, in Kraft seit 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^52]: Eingefügt durch Ziff. I 3 des BG vom 21. Juni 2019 zur Umsetzung von Empfehlungen des Globalen Forums über Transparenz und Informationsaustausch für Steuerzwecke (AS 2019 3161; BBl 2019 279). Aufgehoben durch Anhang Ziff. 6 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, mit Wirkung seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
 [^53]: Eingefügt durch den Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
 [^54]: SR 313.0
 [^55]: Fassung gemäss Anhang des BB vom 18. Dez. 2015 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats und der OECD über die gegenseitige Amtshilfe in Steuersachen, in Kraft seit 1. Jan. 2017 (AS 2016 5059; BBl 2015 5585).
