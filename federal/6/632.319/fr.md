@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec les États partenaires de libre-échange (excepté les États membres de l'UE et de l'AELE) (Ordonnance sur le libre-échange 2)"
 lang: "fr"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20251001/fr/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20251001-fr-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20261001-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les droits de douane applicables aux marchandises dans le traf
 
 (Ordonnance sur le libre-échange 2)[^1]
 
-du 27 juin 1995 (État le 1<sup>er</sup> octobre 2025)
+du 27 juin 1995 (État le 1<sup>er</sup> octobre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -29,7 +29,7 @@ arrête:
 
 Le traitement préférentiel au sens des accords et des arrangements mentionnés à l’annexe 1 est concédé comme suit:
 
-- a.[^7] pour les marchandises mentionnées à l’annexe 2 provenant de Turquie (TR), d’Israël (IL), des Îles Féroé (FO), du Maroc (MA), de Cisjordanie et de la bande de Gaza (PS), de Macédoine (MK), du Mexique (MX), de Jordanie (JO), de Singapour (SG), du Chili (CL), de Tunisie (TN), du Liban (LB), de la République de Corée (KR), des États membres de l’Union douanière d’Afrique australe (SACU)<sup>[^8]</sup>, d’Égypte (EG), du Canada (CA), du Japon (JP), des États membres du Conseil de coopération des États arabes du Golfe (GCC)<sup>[^9]</sup>, de Colombie (CO), d’Albanie (AL), de Serbie (RS), du Pérou (PE), d’Ukraine (UA), du Monténégro (ME), de Hongkong, Chine (HK), de Bosnie et Herzégovine (BA), de Chine (CN), des États de l’Amérique centrale (CAS; conclu avec le Costa Rica [CR], le Panama [PA] et le Guatemala [GT]), de Géorgie (GE), des Philippines (PH), de l’équateur (EC), d’Indonésie (ID), de la Moldavie (MD) ainsi que de l’Inde (IN), les taux des droits de douane figurant dans cette annexe sont applicables;
+- a.[^7] pour les marchandises mentionnées à l’annexe 2 provenant de Turquie (TR), d’Israël (IL), des Îles Féroé (FO), du Maroc (MA), de Cisjordanie et de la bande de Gaza (PS), de Macédoine (MK), du Mexique (MX), de Jordanie (JO), de Singapour (SG), du Chili (CL), de Tunisie (TN), du Liban (LB), de la République de Corée (KR), des États membres de l’Union douanière d’Afrique australe (SACU)<sup>[^8]</sup>, d’Égypte (EG), du Canada (CA), du Japon (JP), des États membres du Conseil de coopération des États arabes du Golfe (GCC)<sup>[^9]</sup>, de Colombie (CO), d’Albanie (AL), de Serbie (RS), du Pérou (PE), d’Ukraine (UA), du Monténégro (ME), de Hongkong, de Chine (HK), de Bosnie et Herzégovine (BA), de Chine (CN), des États de l’Amérique centrale (CAS; conclu avec le Costa Rica [CR], le Panama [PA] et le Guatemala [GT]), de Géorgie (GE), des Philippines (PH), de l’équateur (EC), d’Indonésie (ID), de la Moldavie (MD), de l’Inde (IN) ainsi que du Kosovo (XK), les taux des droits de douane figurant dans cette annexe sont applicables;
 - b.[^10] pour les marchandises mentionnées à l’annexe 3 provenant de Colombie (CO), du Pérou (PE), du Guatemala (GT), des Philippines (PH), de l’équateur (EC) et de l’Inde (IN), les taux additionnels figurant dans cette annexe sont applicables;
 - c. pour les produits agricoles et les autres marchandises destinées à l’alimentation des animaux mentionnés à l’annexe 4 provenant du Lesotho, les taux figurant dans cette annexe sont applicables;
 - d.[^11] pour les marchandises provenant du Royaume-Uni, le traitement préférentiel prévu à l’annexe 6 est applicable.
@@ -123,19 +123,20 @@ Annexe 1
 - 33. accord commercial du 11 février 2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord[^89] (avec annexes),
 - 34. accord de partenariat économique de large portée du 16 décembre 2018 entre les États de l’AELE et l’Indonésie[^90] (art. 1.3 à 2.23),
 - 35. accord de libre-échange du 27 juin 2023 entre les États de l’AELE et la République de Moldova[^91] (art. 1.2 à 2.24),
-- 36. accord de partenariat commercial et économique du 10 mars 2024 entre les États de l’AELE et l’Inde[^92] (art. 1.2 à 2.4).
+- 36. accord de partenariat commercial et économique du 10 mars 2024 entre les États de l’AELE et l’Inde[^92] (art. 1.2 à 2.4),
+- 37. accord de libre-échange du 22 janvier 2025 entre les États de l’AELE et la République du Kosovo[^93] (art. 1.2 à 2.3).
 
 Annexe 2
 
 (art. 1, al. 1, let. a, et 1*a*, al. 1, 3 et 5)
 
-# Droits de douane à l’importation: marchandises, taux et pays bénéficiaires<sup>[^93]</sup>
+# Droits de douane à l’importation: marchandises, taux et pays bénéficiaires<sup>[^94]</sup>
 
 Annexe 3
 
 (art. 1, al. 1, let. b)
 
-# Droits de douane à l’importation additionnels: marchandises, taux et pays bénéficiaires<sup>[^94]</sup>
+# Droits de douane à l’importation additionnels: marchandises, taux et pays bénéficiaires<sup>[^95]</sup>
 
 Annexe 4
 
@@ -182,7 +183,7 @@ Annexe 6
 
 # Droits de douane à l’importation pour le Royaume-Uni: marchandises, taux et contingents tarifaires
 
-- 1. Conformément à l’accord cité à l’annexe 1, ch. 33, le traitement préférentiel prévu à l’annexe 2 de l’ordonnance du 18 juin 2008 sur le libre-échange 1[^95] pour les marchandises provenant de l’Union européenne s’applique à celles provenant du Royaume-Uni.
+- 1. Conformément à l’accord cité à l’annexe 1, ch. 33, le traitement préférentiel prévu à l’annexe 2 de l’ordonnance du 18 juin 2008 sur le libre-échange 1[^96] pour les marchandises provenant de l’Union européenne s’applique à celles provenant du Royaume-Uni.
 - 2. Les contingents tarifaires suivants s’appliquent aux marchandises provenant du Royaume-Uni:
 
 | N° du contingent tarifaire | N° de tarif | Désignation de la marchandise | Volume du <br>contingent tarifaire |
@@ -280,7 +281,7 @@ Annexe 6
 [^4]: RS 632.10
 [^5]: Nouvelle teneur selon le ch. I de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014 (RO 2014 605).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 11 juin 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2669), depuis le 1er oct. 2010 pour la Serbie (RO 2010 4095), depuis le 1er nov. 2010 pour l’Albanie (RO 2010 4609) et depuis le 1er juil. 2014 pour les États membres du CCG (RO 2014 1463).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 3 sept. 2025, en vigueur depuis le 1er oct. 2025, sauf pour le Guatemala (RO 2025 553; 2020 4191).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 2 sept. 2026, en vigueur depuis le 1er oct. 2026, sauf pour le Guatemala (RO 2026 464; 2020 4191).
 [^8]: Afrique du Sud, Botswana, Eswatini, Lesotho, Namibie.
 [^9]: Arabie saoudite, Bahreïn, Émirats arabes unis, Koweït, Oman, Qatar.
 [^10]: Nouvelle teneur selon le ch. I de l’O du 3 sept. 2025, en vigueur depuis le 1er oct. 2025, sauf pour le Guatemala (RO 2025 553; 2020 4191).
@@ -366,6 +367,7 @@ Annexe 6
 [^90]: RS 0.632.314.271
 [^91]: RS 0.632.315.651
 [^92]: RS 0.632.314.231
-[^93]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/553 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^94]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/553 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^95]: RS 632.421.0
+[^93]: RS 0.632.314.751
+[^94]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/464 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^95]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/553 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^96]: RS 632.421.0
