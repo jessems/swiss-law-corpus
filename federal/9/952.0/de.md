@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Bundesgesetz vom 8. November 1934 über die Banken und Sparkassen (Bankengesetz, BankG)"
 short: "BankG"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20240101/de/xml/fedlex-data-admin-ch-eli-cc-51-117_121_129-20240101-de-xml-6.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20261001/de/xml/fedlex-data-admin-ch-eli-cc-51-117_121_129-20261001-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Banken und Sparkassen
 
 (Bankengesetz, BankG)[^1]
 
-vom 8. November 1934 (Stand am 1. Januar 2024)
+vom 8. November 1934 (Stand am 1. Oktober 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -491,28 +491,22 @@ Die Genossenschaftsbank kann unter folgenden Voraussetzungen eigene Beteiligungs
 
 <sup>5</sup> Der Prozentsatz nach Absatz 4 Buchstabe a kann bis zur Höchstgrenze von 20 Prozent überschritten werden, sofern die eigenen Beteiligungsscheine, die über die Grenze von 10 Prozent hinaus erworben wurden, innert zweier Jahre veräussert oder durch Kapitalherabsetzung vernichtet werden.
 
-###### Art. 14b[^78] Meldepflicht und Verzeichnis bei Genossenschaftsbanken
+###### Art. 14b[^78]
 
-<sup>1</sup> Für den Erwerb von nicht kotierten Beteiligungsscheinen gelten die Melde-, Nachweis- und Identifizierungspflichten gegenüber der Genossenschaftsbank sinngemäss wie beim Erwerb von nicht kotierten Inhaberaktien gegenüber der Aktiengesellschaft (Art. 697*i*–697*k* und 697*m* OR[^79]).
-
-<sup>2</sup> Die Genossenschaftsbank trägt die Inhaber von Beteiligungsscheinen sowie die der Genossenschaftsbank gemeldeten wirtschaftlich berechtigten Personen ins Genossenschafterverzeichnis ein.
-
-<sup>3</sup> Für das Verzeichnis gilt neben den Bestimmungen für das Genossenschafterverzeichnis die aktienrechtliche Bestimmung über das Verzeichnis der Inhaberaktionäre sowie der wirtschaftlich berechtigten Personen, die der Gesellschaft gemeldet sind, sinngemäss (Art. 697*l* OR).
-
-# Siebenter Abschnitt: Spareinlagen und Depotwerte[^80]
+# Siebenter Abschnitt: Spareinlagen und Depotwerte[^79]
 
 ###### Art. 15
 
-<sup>1</sup> Einlagen, die in irgendeiner Wortverbindung durch den Ausdruck «Sparen» gekennzeichnet sind, dürfen nur von Banken entgegengenommen werden, die öffentlich Rechnung ablegen. Alle andern Unternehmen sind zur Entgegennahme von Spareinlagen nicht berechtigt und dürfen weder in der Firma noch in der Bezeichnung des Geschäftszweckes noch in Geschäftsreklamen den Ausdruck «Sparen» mit Bezug auf die bei ihnen gemachten Geldeinlagen verwenden.[^81]
+<sup>1</sup> Einlagen, die in irgendeiner Wortverbindung durch den Ausdruck «Sparen» gekennzeichnet sind, dürfen nur von Banken entgegengenommen werden, die öffentlich Rechnung ablegen. Alle andern Unternehmen sind zur Entgegennahme von Spareinlagen nicht berechtigt und dürfen weder in der Firma noch in der Bezeichnung des Geschäftszweckes noch in Geschäftsreklamen den Ausdruck «Sparen» mit Bezug auf die bei ihnen gemachten Geldeinlagen verwenden.[^80]
 
-<sup>2<sup>–</sup><sup>3</sup></sup> …[^82]
+<sup>2<sup>–</sup><sup>3</sup></sup> …[^81]
 
-###### Art. 16[^83]
+###### Art. 16[^82]
 
-Als Depotwerte im Sinne von Artikel 37*d* des Gesetzes gelten:[^84]
+Als Depotwerte im Sinne von Artikel 37*d* des Gesetzes gelten:[^83]
 
 - 1. bewegliche Sachen und Effekten der Depotkunden;
-- 1<sup>bis</sup>.[^85]
+- 1<sup>bis</sup>.[^84]
   kryptobasierte Vermögenswerte, wenn sich die Bank verpflichtet hat, diese für den Depotkunden jederzeit bereitzuhalten, und diese:
   - a. dem Depotkunden individuell zugeordnet sind, oder
   - b. einer Gemeinschaft zugeordnet sind und ersichtlich ist, welcher Anteil am Gemeinschaftsvermögen dem Depotkunden zusteht;
@@ -521,51 +515,51 @@ Als Depotwerte im Sinne von Artikel 37*d* des Gesetzes gelten:[^84]
 
 # Achter Abschnitt: …
 
-###### Art. 17[^86]
+###### Art. 17[^85]
 
-# Neunter Abschnitt: Überwachung und Prüfung[^87]
+# Neunter Abschnitt: Überwachung und Prüfung[^86]
 
-###### Art. 18[^88]
+###### Art. 18[^87]
 
-<sup>1</sup> Die Banken, Finanzgruppen und Finanzkonglomerate haben eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^89] zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^90] zu beauftragen.
+<sup>1</sup> Die Banken, Finanzgruppen und Finanzkonglomerate haben eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^88] zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^89] zu beauftragen.
 
-<sup>2</sup> Die Banken, Finanzgruppen und Finanzkonglomerate müssen ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung von einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der ordentlichen Revision des Obligationenrechts[^91] prüfen lassen.
+<sup>2</sup> Die Banken, Finanzgruppen und Finanzkonglomerate müssen ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung von einem staatlich beaufsichtigten Revisionsunternehmen nach den Grundsätzen der ordentlichen Revision des Obligationenrechts[^90] prüfen lassen.
 
-###### Art. 19–22[^92]
+###### Art. 19–22[^91]
 
-# Zehnter Abschnitt: Aufsicht[^93]
+# Zehnter Abschnitt: Aufsicht[^92]
 
-###### Art. 23[^94]
+###### Art. 23[^93]
 
 Die FINMA kann selbst direkte Prüfungen bei Banken, Bankgruppen und Finanzkonglomeraten durchführen, wenn dies angesichts von deren wirtschaftlichen Bedeutung, der Komplexität des abzuklärenden Sachverhalts oder zur Abnahme interner Modelle notwendig ist.
 
-###### Art. 23<sup>bis</sup> [^95]
+###### Art. 23<sup>bis</sup> [^94]
 
-<sup>1</sup> Gliedert eine Bank wesentliche Funktionen auf andere natürliche oder juristische Personen aus, so unterstehen diese der Auskunfts- und Meldepflicht nach Artikel 29 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^96].
+<sup>1</sup> Gliedert eine Bank wesentliche Funktionen auf andere natürliche oder juristische Personen aus, so unterstehen diese der Auskunfts- und Meldepflicht nach Artikel 29 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^95].
 
 <sup>2</sup> Die FINMA kann bei diesen Personen jederzeit Prüfungen vornehmen.
 
-###### Art. 23<sup>ter</sup> [^97]
+###### Art. 23<sup>ter</sup> [^96]
 
 Zur Durchsetzung von Artikel 3 Absätze 2 Buchstabe c<sup>bis</sup> und 5 dieses Gesetzes kann die FINMA insbesondere das Stimmrecht suspendieren, das an Aktien oder Anteile gebunden ist, die von Aktionären oder Gesellschaftern mit einer qualifizierten Beteiligung gehalten werden.
 
-###### Art. 23<sup>quater</sup> [^98]
+###### Art. 23<sup>quater</sup> [^97]
 
-###### Art. 23<sup>quinquies</sup> [^99]
+###### Art. 23<sup>quinquies</sup> [^98]
 
-<sup>1</sup> Entzieht die FINMA einer Bank die Bewilligung zur Geschäftstätigkeit, so bewirkt dies bei juristischen Personen und Kollektiv- und Kommanditgesellschaften die Auflösung und bei Einzelfirmen[^100] die Löschung im Handelsregister. Die FINMA bezeichnet den Liquidator und überwacht seine Tätigkeit.
+<sup>1</sup> Entzieht die FINMA einer Bank die Bewilligung zur Geschäftstätigkeit, so bewirkt dies bei juristischen Personen und Kollektiv- und Kommanditgesellschaften die Auflösung und bei Einzelfirmen[^99] die Löschung im Handelsregister. Die FINMA bezeichnet den Liquidator und überwacht seine Tätigkeit.
 
 <sup>2</sup> Vorbehalten bleiben Massnahmen nach dem elften Abschnitt.
 
-###### Art. 23<sup>sexies</sup> [^101]
+###### Art. 23<sup>sexies</sup> [^100]
 
-###### Art. 23<sup>septies</sup> [^102]
+###### Art. 23<sup>septies</sup> [^101]
 
-###### Art. 23<sup>octies</sup> [^103]
+###### Art. 23<sup>octies</sup> [^102]
 
-###### Art. 24[^104]
+###### Art. 24[^103]
 
-# Elfter Abschnitt:[^105] Massnahmen bei Insolvenzgefahr
+# Elfter Abschnitt:[^104] Massnahmen bei Insolvenzgefahr
 
 ###### Art. 25 Voraussetzungen
 
@@ -575,22 +569,22 @@ Besteht begründete Besorgnis, dass eine Bank überschuldet ist oder ernsthafte 
 
 - a. Schutzmassnahmen nach Artikel 26;
 - b. ein Sanierungsverfahren nach den Artikeln 28–32;
-- c. die Konkursliquidation[^106] der Bank (Bankenkonkurs) nach den Artikeln 33–37*g.*
+- c. die Konkursliquidation[^105] der Bank (Bankenkonkurs) nach den Artikeln 33–37*g.*
 
 <sup>2</sup> Die Schutzmassnahmen können selbständig oder in Verbindung mit einer Sanierung oder Konkursliquidation angeordnet werden.
 
-<sup>3</sup> Die Bestimmungen über das Nachlassverfahren (Art. 293–336 des Bundesgesetzes vom 11. April 1889[^107] über Schuldbetreibung und Konkurs [SchKG]), und über die Benachrichtigung des Gerichts (Art. 716*a* Abs. 1 Ziff. 7, 725*a* Abs. 3, 725*b*Abs. 3 und 728*c* Abs. 3 OR[^108]) sind auf Banken nicht anwendbar.[^109]
+<sup>3</sup> Die Bestimmungen über das Nachlassverfahren (Art. 293–336 des Bundesgesetzes vom 11. April 1889[^106] über Schuldbetreibung und Konkurs [SchKG]), und über die Benachrichtigung des Gerichts (Art. 716*a* Abs. 1 Ziff. 7, 725*a* Abs. 3, 725*b*Abs. 3 und 728*c* Abs. 3 OR[^107]) sind auf Banken nicht anwendbar.[^108]
 
-<sup>4</sup> Die Anordnungen der FINMA umfassen sämtliches Vermögen der Bank mit Aktiven und Passiven und Vertragsverhältnisse, ob sie sich nun im In- oder im Ausland befinden.[^110]
+<sup>4</sup> Die Anordnungen der FINMA umfassen sämtliches Vermögen der Bank mit Aktiven und Passiven und Vertragsverhältnisse, ob sie sich nun im In- oder im Ausland befinden.[^109]
 
 ###### Art. 26 Schutzmassnahmen
 
 <sup>1</sup>
 
-Die FINMA kann Schutzmassnahmen verfügen; namentlich kann sie:[^111]
+Die FINMA kann Schutzmassnahmen verfügen; namentlich kann sie:[^110]
 
 - a. den Organen der Bank Weisungen erteilen;
-- b.[^112] einen Untersuchungsbeauftragten einsetzen;
+- b.[^111] einen Untersuchungsbeauftragten einsetzen;
 - c. den Organen die Vertretungsbefugnis entziehen oder sie abberufen;
 - d. die bankengesetzliche Prüfgesellschaft oder obligationenrechtliche Revisionsstelle abberufen;
 - e. die Geschäftstätigkeit der Bank einschränken;
@@ -598,33 +592,33 @@ Die FINMA kann Schutzmassnahmen verfügen; namentlich kann sie:[^111]
 - g. die Bank schliessen;
 - h. Stundung und Fälligkeitsaufschub, ausgenommen für pfandgedeckte Forderungen der Pfandbriefzentralen, anordnen.
 
-<sup>2</sup> Sie sorgt für eine angemessene Publikation der Massnahmen, wenn dies zu deren Durchsetzung oder zum Schutz Dritter erforderlich ist. Sie kann auf die Publikation der Massnahmen verzichten, wenn durch die Publikation der Zweck der angeordneten Massnahmen vereitelt würde.[^113]
+<sup>2</sup> Sie sorgt für eine angemessene Publikation der Massnahmen, wenn dies zu deren Durchsetzung oder zum Schutz Dritter erforderlich ist. Sie kann auf die Publikation der Massnahmen verzichten, wenn durch die Publikation der Zweck der angeordneten Massnahmen vereitelt würde.[^112]
 
-<sup>3</sup> Soweit die FINMA in Bezug auf den Zinsenlauf nichts anderes verfügt, hat eine Stundung die Wirkungen nach Artikel 297 SchKG[^114].
+<sup>3</sup> Soweit die FINMA in Bezug auf den Zinsenlauf nichts anderes verfügt, hat eine Stundung die Wirkungen nach Artikel 297 SchKG[^113].
 
-###### Art. 27[^115] Vorrang von Aufrechnungs-, Verwertungs- und <br>Übertragungsvereinbarungen
+###### Art. 27[^114] Vorrang von Aufrechnungs-, Verwertungs- und <br>Übertragungsvereinbarungen
 
 <sup>1</sup>
 
 Von Anordnungen nach dem elften und zwölften Abschnitt unberührt bleiben im Voraus geschlossene Vereinbarungen über die:
 
 - a. Aufrechnung von Forderungen, einschliesslich der vereinbarten Methode und der Wertbestimmung;
-- b.[^116] freihändige Verwertung von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, einschliesslich Barsicherheiten (ohne Bargeld), deren Wert objektiv bestimmbar ist;
-- c.[^117] Übertragung von Forderungen und Verpflichtungen sowie von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, einschliesslich Barsicherheiten (ohne Bargeld), deren Wert objektiv bestimmbar ist.
+- b.[^115] freihändige Verwertung von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, einschliesslich Barsicherheiten (ohne Bargeld), deren Wert objektiv bestimmbar ist;
+- c.[^116] Übertragung von Forderungen und Verpflichtungen sowie von Sicherheiten in Form von Effekten oder anderen Finanzinstrumenten, einschliesslich Barsicherheiten (ohne Bargeld), deren Wert objektiv bestimmbar ist.
 
 <sup>2</sup> Vorbehalten bleibt Artikel 30*a*.
 
-###### Art. 28[^118] Sanierungsverfahren
+###### Art. 28[^117] Sanierungsverfahren
 
 <sup>1</sup> Bei begründeter Aussicht auf Sanierung der Bank oder auf Weiterführung einzelner Bankdienstleistungen kann die FINMA ein Sanierungsverfahren einleiten.
 
-<sup>2</sup> Sie erlässt die für die Durchführung des Sanierungsverfahrens notwendigen Verfügungen.[^119]
+<sup>2</sup> Sie erlässt die für die Durchführung des Sanierungsverfahrens notwendigen Verfügungen.[^118]
 
 <sup>3</sup> Sie kann eine Person mit der Ausarbeitung eines Sanierungsplans beauftragen (Sanierungsbeauftragter).
 
-<sup>4</sup> Sie kann das Verfahren näher regeln.[^120]
+<sup>4</sup> Sie kann das Verfahren näher regeln.[^119]
 
-###### Art. 28a[^121] Sanierung von Kantonalbanken
+###### Art. 28a[^120] Sanierung von Kantonalbanken
 
 <sup>1</sup> Die FINMA trägt im Sanierungsverfahren der besonderen Stellung, Eignerstruktur und gegebenenfalls Rechtsform der Kantonalbanken Rechnung.
 
@@ -632,11 +626,11 @@ Von Anordnungen nach dem elften und zwölften Abschnitt unberührt bleiben im Vo
 
 <sup>3</sup> Die FINMA kann für Kantonalbanken Abweichungen von den Bestimmungen über das Sanierungsverfahren vorsehen, namentlich betreffend die vollständige Herabsetzung des Gesellschaftskapitals sowie Wandlung und Reduktion von Forderungen. Sie berücksichtigt dabei insbesondere Massnahmen, die der Kanton zur Sanierung der Bank trifft.
 
-###### Art. 29[^122] Sanierung der Bank
+###### Art. 29[^121] Sanierung der Bank
 
 Bei einer Sanierung der Bank muss der Sanierungsplan sicherstellen, dass die Bank nach Durchführung der Sanierung die Bewilligungsvoraussetzungen und die übrigen gesetzlichen Vorschriften einhält.
 
-###### Art. 30[^123] Weiterführung von Bankdienstleistungen
+###### Art. 30[^122] Weiterführung von Bankdienstleistungen
 
 <sup>1</sup> Der Sanierungsplan kann unabhängig vom Fortbestand der betroffenen Bank die Weiterführung einzelner Bankdienstleistungen vorsehen.
 
@@ -647,11 +641,11 @@ Er kann insbesondere vorsehen, dass:
 - a. das Vermögen der Bank oder Teile davon mit Aktiven, Passiven und Vertragsverhältnissen auf andere Rechtsträger oder auf eine Übergangsbank übertragen werden;
 - b. sich die Bank mit einer anderen Gesellschaft zu einem neuen Rechtsträger zusammenschliesst;
 - c. ein anderer Rechtsträger die Bank übernimmt;
-- d. die Rechtsform der Bank geändert wird.[^124]
+- d. die Rechtsform der Bank geändert wird.[^123]
 
-<sup>3</sup> Die Rechtsträger und die Übergangsbank nach Absatz 2 treten mit Genehmigung des Sanierungsplans im Umfang der erfolgten Übertragung des Vermögens an die Stelle der Bank. Das Fusionsgesetz vom 3. Oktober 2003[^125] ist nicht anwendbar.[^126]
+<sup>3</sup> Die Rechtsträger und die Übergangsbank nach Absatz 2 treten mit Genehmigung des Sanierungsplans im Umfang der erfolgten Übertragung des Vermögens an die Stelle der Bank. Das Fusionsgesetz vom 3. Oktober 2003[^124] ist nicht anwendbar.[^125]
 
-###### Art. 30a[^127] Aufschub der Beendigung von Verträgen
+###### Art. 30a[^126] Aufschub der Beendigung von Verträgen
 
 <sup>1</sup>
 
@@ -673,7 +667,7 @@ Der Aufschub ist ausgeschlossen oder wird hinfällig, wenn die Beendigung oder d
 
 <sup>5</sup> Werden nach Ablauf des Aufschubs die Bewilligungsvoraussetzungen und die übrigen gesetzlichen Vorschriften eingehalten, so besteht der Vertrag fort und die mit den Massnahmen zusammenhängenden Rechte nach Absatz 1 können nicht mehr ausgeübt werden.
 
-###### Art. 30b[^128] Kapitalmassnahmen
+###### Art. 30b[^127] Kapitalmassnahmen
 
 <sup>1</sup> Der Sanierungsplan kann die Reduktion des bisherigen Eigenkapitals und die Schaffung von neuem Eigenkapital, die Wandlung von Fremd- in Eigenkapital sowie die Reduktion von Forderungen vorsehen.
 
@@ -683,7 +677,7 @@ Der Aufschub ist ausgeschlossen oder wird hinfällig, wenn die Beendigung oder d
 
 Von der Wandlung sowie der Forderungsreduktion ausgenommen sind:
 
-- a. privilegierte Forderungen der ersten und zweiten Klasse nach Artikel 219 Absatz 4 SchKG[^129]: im Umfang ihrer Privilegierung;
+- a. privilegierte Forderungen der ersten und zweiten Klasse nach Artikel 219 Absatz 4 SchKG[^128]: im Umfang ihrer Privilegierung;
 - b. besicherte Forderungen: im Umfang ihrer Sicherstellung;
 - c. verrechenbare Forderungen: im Umfang ihrer Verrechenbarkeit; und
 - d. Forderungen aus Verbindlichkeiten, die die Bank während der Dauer der Massnahmen nach Artikel 26 Absatz 1 Buchstaben e–h oder während eines Sanierungsverfahrens mit Genehmigung der FINMA oder eines von dieser eingesetzten Untersuchungs- oder Sanierungsbeauftragten eingehen durfte.
@@ -712,7 +706,7 @@ Die Wandlung von Fremd- in Eigenkapital und die Reduktion von Forderungen sind i
 
 <sup>9</sup> Die FINMA kann vorübergehend die Mitwirkungsrechte der neuen Eigner vollständig suspendieren.
 
-###### Art. 30c[^130] Sanierungsplan
+###### Art. 30c[^129] Sanierungsplan
 
 <sup>1</sup>
 
@@ -738,7 +732,7 @@ Er nennt und erläutert die wesentlichen Grundzüge der Sanierung und enthält i
 - i. einem allfälligen Ausschluss des Anfechtungsrechts der Bank nach Artikel 32 Absatz 1 und der Verantwortlichkeitsansprüche nach Artikel 39;
 - j. den Geschäften, die einer Eintragung in das Handelsregister oder das Grundbuch bedürfen.
 
-###### Art. 31[^131] Genehmigung des Sanierungsplans
+###### Art. 31[^130] Genehmigung des Sanierungsplans
 
 <sup>1</sup> Die FINMA genehmigt den Sanierungsplan, wenn er die Anforderungen nach Artikel 30*c* erfüllt.
 
@@ -748,27 +742,27 @@ Er nennt und erläutert die wesentlichen Grundzüge der Sanierung und enthält i
 
 <sup>4</sup> Sie macht die Grundzüge des Sanierungsplans öffentlich bekannt. Sie orientiert dabei gleichzeitig darüber, wie die betroffenen Gläubiger und Eigner Einsicht nehmen können.
 
-###### Art. 31a[^132] Ablehnung des Sanierungsplans
+###### Art. 31a[^131] Ablehnung des Sanierungsplans
 
 <sup>1</sup> Sieht der Sanierungsplan einen Eingriff in die Rechte der Gläubiger vor, so setzt die FINMA den Gläubigern spätestens mit dessen Genehmigung eine Frist, innert der sie den Sanierungsplan ablehnen können.
 
-<sup>2</sup> Lehnen Gläubiger, die betragsmässig mehr als die Hälfte der aus den Büchern hervorgehenden Forderungen der dritten Klasse nach Artikel 219 Absatz 4 SchKG[^133] vertreten, den Sanierungsplan ab, so ordnet die FINMA den Konkurs nach den Artikeln 33–37*g* an.
+<sup>2</sup> Lehnen Gläubiger, die betragsmässig mehr als die Hälfte der aus den Büchern hervorgehenden Forderungen der dritten Klasse nach Artikel 219 Absatz 4 SchKG[^132] vertreten, den Sanierungsplan ab, so ordnet die FINMA den Konkurs nach den Artikeln 33–37*g* an.
 
-<sup>3</sup> Die Absätze 1 und 2 finden keine Anwendung auf die Sanierung von systemrelevanten Banken und Gruppengesellschaften von systemrelevanten Finanzgruppen oder -konglomeraten.[^134]
+<sup>3</sup> Die Absätze 1 und 2 finden keine Anwendung auf die Sanierung von systemrelevanten Banken und Gruppengesellschaften von systemrelevanten Finanzgruppen oder -konglomeraten.[^133]
 
-###### Art. 31b[^135] Gegenleistung bei Übertragung
+###### Art. 31b[^134] Gegenleistung bei Übertragung
 
 <sup>1</sup> Werden Aktiven, Passiven oder Vertragsverhältnisse nur teilweise auf einen anderen Rechtsträger oder eine Übergangsbank übertragen, so kann die FINMA eine angemessene Gegenleistung festlegen.
 
 <sup>2</sup> Die FINMA kann zu deren Festlegung eine unabhängige Bewertung anordnen.
 
-###### Art. 31c[^136] Wertausgleich bei Kapitalmassnahmen
+###### Art. 31c[^135] Wertausgleich bei Kapitalmassnahmen
 
 <sup>1</sup> Sieht der Sanierungsplan eine Kapitalmassnahme nach Artikel 30*b*vor, so kann er einen angemessenen Wertausgleich für die Eigner vorsehen, falls die Bewertung nach Artikel 30*c* Absatz 1 Buchstabe a zeigt, dass der Wert des den Gläubigern zugeteilten Eigenkapitals den Nominalwert ihrer nach Artikel 30*b* gewandelten oder reduzierten Forderungen übersteigt.
 
 <sup>2</sup> Der Wertausgleich kann namentlich durch Zuteilung von Aktien, anderen Beteiligungsrechten, Optionen oder Besserungsscheinen erfolgen.
 
-###### Art. 31d[^137] Rechtswirkung des Sanierungsplans
+###### Art. 31d[^136] Rechtswirkung des Sanierungsplans
 
 <sup>1</sup>
 
@@ -791,21 +785,21 @@ Die Wirksamkeit tritt direkt ein namentlich für:
 
 ###### Art. 32 Geltendmachung von Ansprüchen
 
-<sup>1</sup> Sobald die FINMA den Sanierungsplan genehmigt hat, ist die Bank zur Anfechtung von Rechtsgeschäften nach den Artikeln 285–292 SchKG[^138] befugt.
+<sup>1</sup> Sobald die FINMA den Sanierungsplan genehmigt hat, ist die Bank zur Anfechtung von Rechtsgeschäften nach den Artikeln 285–292 SchKG[^137] befugt.
 
 <sup>2</sup> Schliesst der Sanierungsplan für die Bank die Anfechtung von Rechtsgeschäften nach Absatz 1 aus, so ist dazu jeder Gläubiger in dem Umfang berechtigt, in dem der Sanierungsplan in seine Rechte eingreift.
 
-<sup>2bis</sup> Die Anfechtung nach den Artikeln 285–292 SchKG ist ausgeschlossen gegen Rechtshandlungen in Ausführung eines von der FINMA genehmigten Sanierungsplans.[^139]
+<sup>2bis</sup> Die Anfechtung nach den Artikeln 285–292 SchKG ist ausgeschlossen gegen Rechtshandlungen in Ausführung eines von der FINMA genehmigten Sanierungsplans.[^138]
 
-<sup>3</sup> Massgebend für die Berechnung der Fristen nach den Artikeln 286–288 SchKG ist anstelle der Konkurseröffnung der Zeitpunkt der Genehmigung des Sanierungsplans. Hat die FINMA vorher eine Schutzmassnahme nach Artikel 26 Absatz 1 Buchstaben e–h verfügt, so ist der Zeitpunkt des Erlasses dieser Verfügung massgebend.[^140]
+<sup>3</sup> Massgebend für die Berechnung der Fristen nach den Artikeln 286–288 SchKG ist anstelle der Konkurseröffnung der Zeitpunkt der Genehmigung des Sanierungsplans. Hat die FINMA vorher eine Schutzmassnahme nach Artikel 26 Absatz 1 Buchstaben e–h verfügt, so ist der Zeitpunkt des Erlasses dieser Verfügung massgebend.[^139]
 
-<sup>3bis</sup> Das Anfechtungsrecht verjährt drei Jahre nach der Genehmigung des Sanierungsplans.[^141]
+<sup>3bis</sup> Das Anfechtungsrecht verjährt drei Jahre nach der Genehmigung des Sanierungsplans.[^140]
 
-<sup>4</sup> Für die Geltendmachung von Verantwortlichkeitsansprüchen nach Artikel 39 gelten die Absätze 1–2<sup>bis</sup> sinngemäss.[^142]
+<sup>4</sup> Für die Geltendmachung von Verantwortlichkeitsansprüchen nach Artikel 39 gelten die Absätze 1–2<sup>bis</sup> sinngemäss.[^141]
 
-# Zwölfter Abschnitt:[^143] Konkursliquidation insolventer Banken (Bankenkonkurs)
+# Zwölfter Abschnitt:[^142] Konkursliquidation insolventer Banken (Bankenkonkurs)
 
-###### Art. 33 Anordnung der Konkursliquidation und Ernennung der Konkursliquidatoren[^144]
+###### Art. 33 Anordnung der Konkursliquidation und Ernennung der Konkursliquidatoren[^143]
 
 <sup>1</sup> Besteht keine Aussicht auf Sanierung oder ist diese gescheitert, so entzieht die FINMA der Bank die Bewilligung, ordnet die Konkursliquidation an und macht diese öffentlich bekannt.
 
@@ -815,13 +809,13 @@ Die Wirksamkeit tritt direkt ein namentlich für:
 
 ###### Art. 34 Wirkungen und Ablauf
 
-<sup>1</sup> Die Anordnung der Konkursliquidation hat die Wirkungen einer Konkurseröffnung nach den Artikeln 197–220 SchKG[^145].
+<sup>1</sup> Die Anordnung der Konkursliquidation hat die Wirkungen einer Konkurseröffnung nach den Artikeln 197–220 SchKG[^144].
 
-<sup>2</sup> Die Konkursliquidation ist nach den Artikeln 221–270 SchKG durchzuführen. Dazu kann die FINMA unter Vorbehalt der Artikel 35–37*m* des vorliegenden Gesetzes abweichende Verfügungen treffen.[^146]
+<sup>2</sup> Die Konkursliquidation ist nach den Artikeln 221–270 SchKG durchzuführen. Dazu kann die FINMA unter Vorbehalt der Artikel 35–37*m* des vorliegenden Gesetzes abweichende Verfügungen treffen.[^145]
 
-<sup>3</sup> Die FINMA kann das Verfahren näher regeln.[^147]
+<sup>3</sup> Die FINMA kann das Verfahren näher regeln.[^146]
 
-###### Art. 35[^148] Gläubigerversammlung und Gläubigerausschuss
+###### Art. 35[^147] Gläubigerversammlung und Gläubigerausschuss
 
 <sup>1</sup>
 
@@ -838,27 +832,27 @@ Der Konkursliquidator kann der FINMA beantragen:
 
 <sup>2</sup> Die Gläubiger können den Kollokationsplan einsehen, sofern und soweit es zur Wahrung ihrer Gläubigerrechte erforderlich ist; dabei ist das Berufsgeheimnis nach Artikel 47 so weit als möglich zu wahren.
 
-###### Art. 37[^149] Bei Schutzmassnahmen oder im Sanierungsverfahren eingegangene Verbindlichkeiten
+###### Art. 37[^148] Bei Schutzmassnahmen oder im Sanierungsverfahren eingegangene Verbindlichkeiten
 
 Verbindlichkeiten, die die Bank mit Genehmigung der FINMA oder eines von dieser eingesetzten Untersuchungs- oder Sanierungsbeauftragten während der Dauer der Massnahmen nach Artikel 26 Absatz 1 Buchstaben e–h oder während eines Sanierungsverfahrens eingehen durfte, werden im Falle einer Konkursliquidation vor allen anderen befriedigt.
 
-###### Art. 37a[^150] Privilegierte Einlagen
+###### Art. 37a[^149] Privilegierte Einlagen
 
-<sup>1</sup> Einlagen, die auf den Namen des Einlegers lauten, einschliesslich Kassenobligationen, die im Namen des Einlegers bei der Bank hinterlegt sind, werden bis zum Höchstbetrag von 100 000 Franken je Gläubiger der zweiten Klasse nach Artikel 219 Absatz 4 SchKG[^151] zugewiesen.
+<sup>1</sup> Einlagen, die auf den Namen des Einlegers lauten, einschliesslich Kassenobligationen, die im Namen des Einlegers bei der Bank hinterlegt sind, werden bis zum Höchstbetrag von 100 000 Franken je Gläubiger der zweiten Klasse nach Artikel 219 Absatz 4 SchKG[^150] zugewiesen.
 
-<sup>2</sup> …[^152]
+<sup>2</sup> …[^151]
 
 <sup>3</sup> Einlagen bei Unternehmen, welche ohne Bewilligung der FINMA als Banken tätig sind, sind nicht privilegiert.
 
 <sup>4</sup> Steht eine Forderung mehreren Personen zu, so kann das Privileg nur einmal geltend gemacht werden.
 
-<sup>5</sup> Forderungen von Bankstiftungen als Vorsorgeeinrichtungen nach Artikel 82 des Bundesgesetzes vom 25. Juni 1982[^153] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge sowie von Freizügigkeitsstiftungen als Freizügigkeitseinrichtungen nach dem Freizügigkeitsgesetz vom 17. Dezember 1993[^154] gelten als Einlagen der einzelnen Vorsorgenehmer und Versicherten. Sie sind unabhängig von den übrigen Einlagen des einzelnen Vorsorgenehmers und Versicherten bis zum Höchstbetrag nach Absatz 1 privilegiert.
+<sup>5</sup> Forderungen von Bankstiftungen als Vorsorgeeinrichtungen nach Artikel 82 des Bundesgesetzes vom 25. Juni 1982[^152] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge sowie von Freizügigkeitsstiftungen als Freizügigkeitseinrichtungen nach dem Freizügigkeitsgesetz vom 17. Dezember 1993[^153] gelten als Einlagen der einzelnen Vorsorgenehmer und Versicherten. Sie sind unabhängig von den übrigen Einlagen des einzelnen Vorsorgenehmers und Versicherten bis zum Höchstbetrag nach Absatz 1 privilegiert.
 
 <sup>6</sup> Die Banken müssen im Umfang von 125 Prozent ihrer privilegierten Einlagen ständig inländisch gedeckte Forderungen oder übrige in der Schweiz belegene Aktiven halten. Die FINMA kann diesen Anteil erhöhen; sie kann in begründeten Fällen insbesondere denjenigen Instituten Ausnahmen gewähren, die aufgrund der Struktur ihrer Geschäftstätigkeit über eine gleichwertige Deckung verfügen.
 
-<sup>7</sup> Der Bundesrat umschreibt die Einlagen und die Einleger nach Absatz 1 näher. Er kann den Höchstbetrag nach Absatz 1 der Geldentwertung anpassen.[^155]
+<sup>7</sup> Der Bundesrat umschreibt die Einlagen und die Einleger nach Absatz 1 näher. Er kann den Höchstbetrag nach Absatz 1 der Geldentwertung anpassen.[^154]
 
-###### Art. 37b[^156] Auszahlung aus den verfügbaren liquiden Aktiven
+###### Art. 37b[^155] Auszahlung aus den verfügbaren liquiden Aktiven
 
 <sup>1</sup>
 
@@ -867,19 +861,19 @@ Privilegierte Einlagen gemäss Artikel 37*a* Absatz 1 werden aus den verfügbare
 - a. sofort: wenn sie bei schweizerischen Geschäftsstellen gebucht sind;
 - b. sobald dies tatsächlich und rechtlich möglich ist: wenn sie bei ausländischen Geschäftsstellen gebucht sind.
 
-<sup>2</sup> Die FINMA legt im Einzelfall den Höchstbetrag der nach Absatz 1 auszahlbaren Einlagen fest. Sie trägt dabei der Rangordnung der übrigen Gläubiger nach Artikel 219 SchKG[^157] Rechnung.
+<sup>2</sup> Die FINMA legt im Einzelfall den Höchstbetrag der nach Absatz 1 auszahlbaren Einlagen fest. Sie trägt dabei der Rangordnung der übrigen Gläubiger nach Artikel 219 SchKG[^156] Rechnung.
 
-###### Art. 37c[^158]
+###### Art. 37c[^157]
 
-###### Art. 37d[^159] Absonderung von Depotwerten
+###### Art. 37d[^158] Absonderung von Depotwerten
 
-Depotwerte gemäss Artikel 16 dieses Gesetzes werden nach den Artikeln 17 und 18 des Bucheffektengesetzes vom 3. Oktober 2008[^160] abgesondert. Auf sammelverwahrte Depotwerte findet im Falle eines Unterbestandes Artikel 19 des Bucheffektengesetzes Anwendung.
+Depotwerte gemäss Artikel 16 dieses Gesetzes werden nach den Artikeln 17 und 18 des Bucheffektengesetzes vom 3. Oktober 2008[^159] abgesondert. Auf sammelverwahrte Depotwerte findet im Falle eines Unterbestandes Artikel 19 des Bucheffektengesetzes Anwendung.
 
 ###### Art. 37e Verteilung und Schluss des Verfahrens
 
-<sup>1</sup> Sind sämtliche Aktiven verwertet und alle die Feststellung der Aktiv- und Passiv-masse betreffenden Prozesse erledigt, so erstellen die Konkursliquidatoren die abschliessende Verteilungsliste sowie die Schlussrechnung und unterbreiten beide der FINMA zur Genehmigung. Prozesse aus Abtretung von Rechtsansprüchen nach Artikel 260 SchKG[^161] bleiben unberücksichtigt.[^162]
+<sup>1</sup> Sind sämtliche Aktiven verwertet und alle die Feststellung der Aktiv- und Passiv-masse betreffenden Prozesse erledigt, so erstellen die Konkursliquidatoren die abschliessende Verteilungsliste sowie die Schlussrechnung und unterbreiten beide der FINMA zur Genehmigung. Prozesse aus Abtretung von Rechtsansprüchen nach Artikel 260 SchKG[^160] bleiben unberücksichtigt.[^161]
 
-<sup>2</sup> Vor der Genehmigung werden die Verteilungsliste und die Schlussrechnung während zehn Tagen zur Einsicht aufgelegt. Die Auflegung und die Genehmigung werden im Schweizerischen Handelsamtsblatt und auf der Internetseite der FINMA publiziert.[^163]
+<sup>2</sup> Vor der Genehmigung werden die Verteilungsliste und die Schlussrechnung während zehn Tagen zur Einsicht aufgelegt. Die Auflegung und die Genehmigung werden im Schweizerischen Handelsamtsblatt und auf der Internetseite der FINMA publiziert.[^162]
 
 <sup>3</sup> Die FINMA trifft die nötigen Anordnungen zur Schliessung des Verfahrens. Sie macht die Schliessung öffentlich bekannt.
 
@@ -889,7 +883,7 @@ Depotwerte gemäss Artikel 16 dieses Gesetzes werden nach den Artikeln 17 und 18
 
 <sup>2</sup> Ist ein Gläubiger in einem ausländischen Verfahren, das mit dem Bankenkonkurs in Zusammenhang steht, teilweise befriedigt worden, so ist dieser Teil nach Abzug der ihm entstandenen Kosten im schweizerischen Verfahren auf die Konkursdividende anzurechnen.
 
-###### Art. 37g[^164] Anerkennung ausländischer Konkursdekrete und Massnahmen
+###### Art. 37g[^163] Anerkennung ausländischer Konkursdekrete und Massnahmen
 
 <sup>1</sup> Die FINMA entscheidet über die Anerkennung von Konkursdekreten und Insolvenzmassnahmen, die im Ausland gegenüber Banken ausgesprochen werden.
 
@@ -897,18 +891,18 @@ Depotwerte gemäss Artikel 16 dieses Gesetzes werden nach den Artikeln 17 und 18
 
 Die FINMA kann das in der Schweiz belegene Vermögen ohne Durchführung eines inländischen Verfahrens der ausländischen Insolvenzmasse zur Verfügung stellen, wenn im ausländischen Insolvenzverfahren:
 
-- a. die nach Artikel 219 SchKG[^165] pfandgesicherten und privilegierten Forderungen von Gläubigern mit Wohnsitz in der Schweiz gleichwertig behandelt werden; und
+- a. die nach Artikel 219 SchKG[^164] pfandgesicherten und privilegierten Forderungen von Gläubigern mit Wohnsitz in der Schweiz gleichwertig behandelt werden; und
 - b. die übrigen Forderungen von Gläubigern mit Wohnsitz in der Schweiz angemessen berücksichtigt werden.
 
 <sup>3</sup> Die FINMA kann auch Konkursdekrete und Massnahmen anerkennen, welche im Staat des tatsächlichen Sitzes der Bank ausgesprochen wurden.
 
 <sup>4</sup> Wird für das in der Schweiz belegene Vermögen ein inländisches Verfahren durchgeführt, so können in den Kollokationsplan auch Gläubiger der dritten Klasse gemäss Artikel 219 Absatz 4 SchKG sowie Gläubiger mit Wohnsitz im Ausland aufgenommen werden.
 
-<sup>4bis</sup> Hat die Bank eine Zweigniederlassung in der Schweiz, so ist ein Verfahren nach Artikel 50 Absatz 1 SchKG bis zur Rechtskraft des Kollokationsplanes nach Artikel 172 des Bundesgesetzes vom 18. Dezember 1987[^166] über das Internationale Privatrecht (IPRG) zulässig.[^167]
+<sup>4bis</sup> Hat die Bank eine Zweigniederlassung in der Schweiz, so ist ein Verfahren nach Artikel 50 Absatz 1 SchKG bis zur Rechtskraft des Kollokationsplanes nach Artikel 172 des Bundesgesetzes vom 18. Dezember 1987[^165] über das Internationale Privatrecht (IPRG) zulässig.[^166]
 
-<sup>5</sup> Im Übrigen sind die Artikel 166–175 IPRG massgebend.[^168]
+<sup>5</sup> Im Übrigen sind die Artikel 166–175 IPRG massgebend.[^167]
 
-# Zwölfter a. Abschnitt:[^169] Beschwerden in Verfahren nach dem elften und zwölften Abschnitt
+# Zwölfter a. Abschnitt:[^168] Beschwerden in Verfahren nach dem elften und zwölften Abschnitt
 
 ###### Art. 37g<sup>bis</sup> Beschwerden gegen die Genehmigung des Sanierungsplans
 
@@ -926,13 +920,13 @@ Gläubiger und Eigner einer Bank, einer Konzernobergesellschaft oder einer wesen
 - b. Verwertungshandlungen;
 - c. die Genehmigung der Verteilungsliste und der Schlussrechnung.
 
-<sup>2</sup> Verwertungshandlungen des Konkursliquidators gelten als Realakte. Wer ein schutzwürdiges Interesse hat, kann darüber von der FINMA eine Verfügung im Sinne von Artikel 25*a*des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^170] (VwVG) verlangen.
+<sup>2</sup> Verwertungshandlungen des Konkursliquidators gelten als Realakte. Wer ein schutzwürdiges Interesse hat, kann darüber von der FINMA eine Verfügung im Sinne von Artikel 25*a*des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^169] (VwVG) verlangen.
 
-<sup>3</sup> Die Beschwerde nach Artikel 17 SchKG[^171] ist in diesen Verfahren ausgeschlossen.
+<sup>3</sup> Die Beschwerde nach Artikel 17 SchKG[^170] ist in diesen Verfahren ausgeschlossen.
 
 ###### Art. 37g<sup>quater</sup> Fristen
 
-<sup>1</sup> Die Frist für eine Beschwerde gegen die Genehmigung des Sanierungsplans und gegen Verwertungshandlungen beträgt zehn Tage. Artikel 22*a* VwVG[^172] findet keine Anwendung.
+<sup>1</sup> Die Frist für eine Beschwerde gegen die Genehmigung des Sanierungsplans und gegen Verwertungshandlungen beträgt zehn Tage. Artikel 22*a* VwVG[^171] findet keine Anwendung.
 
 <sup>2</sup> Der Fristenlauf für eine Beschwerde gegen die Genehmigung des Sanierungsplans beginnt am Tag nach der öffentlichen Bekanntgabe der Grundzüge des Sanierungsplans. Der Fristenlauf für eine Beschwerde gegen die Genehmigung der Verteilungsliste und der Schlussrechnung beginnt am Tag, nachdem die Genehmigung öffentlich bekannt gegeben wurde.
 
@@ -945,9 +939,9 @@ Beschwerden in den Verfahren nach dem elften und dem zwölften Abschnitt haben k
 - c. die Genehmigung des Sanierungsplans; und
 - d. die Anordnung der Konkursliquidation.
 
-# Dreizehnter Abschnitt:[^173] Einlagensicherung
+# Dreizehnter Abschnitt:[^172] Einlagensicherung
 
-###### Art. 37h[^174] Grundsatz
+###### Art. 37h[^173] Grundsatz
 
 <sup>1</sup> Die Banken sorgen für die Sicherung der privilegierten Einlagen nach Artikel 37*a* Absatz 1 bei schweizerischen Geschäftsstellen. Banken müssen sich zu diesem Zweck vor der Entgegennahme solcher Einlagen der Selbstregulierung der Banken anschliessen.
 
@@ -980,11 +974,11 @@ Zu den Vorbereitungen nach Absatz 3 Buchstabe d gehört insbesondere die Bereits
 
 <sup>7</sup> Die Auswirkungen der Finanzierungsformen gemäss Absatz 3 Buchstabe c auf die Liquiditäts- und Eigenmittelanforderungen sind zu neutralisieren, indem die verschiedenen Finanzierungformen nach Möglichkeit gleichwertig zu behandeln sind. Der Bundesrat erlässt die technischen Ausführungsbestimmungen.
 
-###### Art. 37i[^175] Auslösung der Einlagensicherung
+###### Art. 37i[^174] Auslösung der Einlagensicherung
 
 <sup>1</sup> Hat die FINMA eine Schutzmassnahme nach Artikel 26 Absatz 1 Buchstaben e–h oder den Konkurs nach Artikel 33 angeordnet, so teilt sie dies dem Träger der Einlagensicherung mit und informiert ihn über den Bedarf an Leistungen zur Auszahlung der gesicherten Einlagen.
 
-<sup>2</sup> Der Träger der Einlagensicherung stellt den entsprechenden Betrag innert sieben Arbeitstagen nach Erhalt der Mitteilung dem von der FINMA eingesetzten Untersuchungs- oder Sanierungsbeauftragten oder Konkursliquidator zur Verfügung.[^176]
+<sup>2</sup> Der Träger der Einlagensicherung stellt den entsprechenden Betrag innert sieben Arbeitstagen nach Erhalt der Mitteilung dem von der FINMA eingesetzten Untersuchungs- oder Sanierungsbeauftragten oder Konkursliquidator zur Verfügung.[^175]
 
 <sup>3</sup>
 
@@ -993,9 +987,9 @@ Im Fall einer Schutzmassnahme kann die FINMA die Mitteilung aufschieben, solange
 - a. begründete Aussicht besteht, dass die Schutzmassnahme innert kurzer Frist wieder aufgehoben wird; oder
 - b. die gesicherten Einlagen von der Schutzmassnahme nicht betroffen sind.
 
-<sup>4</sup> …[^177]
+<sup>4</sup> …[^176]
 
-###### Art. 37j[^178] Auszahlung
+###### Art. 37j[^177] Auszahlung
 
 <sup>1</sup> Der von der FINMA eingesetzte Untersuchungs- oder Sanierungsbeauftragte oder Konkursliquidator erstellt einen Auszahlungsplan anhand der Einlegerliste nach Artikel 37*h* Absatz 4 Buchstabe c.
 
@@ -1015,7 +1009,7 @@ Die Frist nach Absatz 3 verlängert sich oder wird ausgesetzt bei Einlagen, bei 
 
 <sup>6</sup> Die Einlagen nach Absatz 5 werden in der durch die FINMA zu genehmigenden Selbstregulierung näher umschrieben.
 
-###### Art. 37j<sup>bis</sup>[^179] Verrechnung, Anspruch und Legalzession
+###### Art. 37j<sup>bis</sup>[^178] Verrechnung, Anspruch und Legalzession
 
 <sup>1</sup> Die gesicherten Einlagen werden unter Ausschluss jeglicher Verrechnung ausbezahlt.
 
@@ -1023,15 +1017,15 @@ Die Frist nach Absatz 3 verlängert sich oder wird ausgesetzt bei Einlagen, bei 
 
 <sup>3</sup> Die Rechte der Einleger gehen im Umfang der Auszahlungen auf den Träger der Einlagensicherung über.
 
-###### Art. 37k[^180] Datenaustausch
+###### Art. 37k[^179] Datenaustausch
 
 <sup>1</sup> Die FINMA stellt dem Träger der Einlagensicherung die zur Wahrung seiner Aufgaben notwendigen Angaben zur Verfügung.
 
 <sup>2</sup> Der Träger der Einlagensicherung erteilt der FINMA sowie dem von der FINMA eingesetzten Untersuchungsbeauftragten, Sanierungsbeauftragten oder Konkursliquidator alle Auskünfte und übermittelt diesen alle Unterlagen, die sie zur Durchsetzung der Einlagensicherung benötigen.
 
-# Dreizehnter Abschnitt a:[^181] Nachrichtenlose Vermögenswerte
+# Dreizehnter Abschnitt a:[^180] Nachrichtenlose Vermögenswerte
 
-###### Art. 37l Übertragung[^182]
+###### Art. 37l Übertragung[^181]
 
 <sup>1</sup> Eine Bank kann nachrichtenlose Vermögenswerte ohne Zustimmung der Gläubiger auf eine andere Bank übertragen.
 
@@ -1041,7 +1035,7 @@ Die Frist nach Absatz 3 verlängert sich oder wird ausgesetzt bei Einlagen, bei 
 
 <sup>4</sup> Der Bundesrat bestimmt, wann Vermögenswerte als nachrichtenlos gelten.
 
-###### Art. 37m[^183] Liquidation
+###### Art. 37m[^182] Liquidation
 
 <sup>1</sup> Banken liquidieren nachrichtenlose Vermögenswerte nach 50 Jahren, wenn sich die berechtigte Person auf vorgängige Publikation hin nicht meldet. Die Liquidation nachrichtenloser Vermögenswerte von höchstens 500 Franken kann ohne vorgängige Publikation erfolgen.
 
@@ -1053,19 +1047,19 @@ Die Frist nach Absatz 3 verlängert sich oder wird ausgesetzt bei Einlagen, bei 
 
 # Vierzehnter Abschnitt: Verantwortlichkeits- und Strafbestimmungen
 
-###### Art. 38[^184]
+###### Art. 38[^183]
 
-<sup>1</sup> Für die Privatbankiers richtet sich die zivilrechtliche Verantwortlichkeit nach den Bestimmungen des Obligationenrechts[^185].
+<sup>1</sup> Für die Privatbankiers richtet sich die zivilrechtliche Verantwortlichkeit nach den Bestimmungen des Obligationenrechts[^184].
 
 <sup>2</sup> Für die übrigen Banken gilt Artikel 39.
 
-###### Art. 39[^186]
+###### Art. 39[^185]
 
-Die Verantwortlichkeit der Gründer einer Bank, der Organe für die Geschäftsführung, Oberleitung, Aufsicht und Kontrolle sowie der von der Bank ernannten Liquidatoren richtet sich nach den Bestimmungen des Aktienrechts (Art. 752–760 des Obligationenrechts[^187]).
+Die Verantwortlichkeit der Gründer einer Bank, der Organe für die Geschäftsführung, Oberleitung, Aufsicht und Kontrolle sowie der von der Bank ernannten Liquidatoren richtet sich nach den Bestimmungen des Aktienrechts (Art. 752–760 des Obligationenrechts[^186]).
 
-###### Art. 40–45[^188]
+###### Art. 40–45[^187]
 
-###### Art. 46[^189]
+###### Art. 46[^188]
 
 <sup>1</sup>
 
@@ -1077,33 +1071,33 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsä
 
 <sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
 
-<sup>3</sup> …[^190]
+<sup>3</sup> …[^189]
 
-###### Art. 47[^191]
+###### Art. 47[^190]
 
 <sup>1</sup>
 
 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
-- a.[^192] ein Geheimnis offenbart, das ihm in seiner Eigenschaft als Organ, Angestellter, Beauftragter oder Liquidator einer Bank oder einer Person nach Artikel 1*b* oder als Organ oder Angestellter einer Prüfgesellschaft anvertraut worden ist oder das er in dieser Eigenschaft wahrgenommen hat;
+- a.[^191] ein Geheimnis offenbart, das ihm in seiner Eigenschaft als Organ, Angestellter, Beauftragter oder Liquidator einer Bank oder einer Person nach Artikel 1*b* oder als Organ oder Angestellter einer Prüfgesellschaft anvertraut worden ist oder das er in dieser Eigenschaft wahrgenommen hat;
 - b. zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht;
-- c.[^193] ein ihm nach Buchstabe a offenbartes Geheimnis weiteren Personen offenbart oder für sich oder einen anderen ausnützt.
+- c.[^192] ein ihm nach Buchstabe a offenbartes Geheimnis weiteren Personen offenbart oder für sich oder einen anderen ausnützt.
 
-<sup>1bis</sup> Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer sich oder einem anderen durch eine Handlung nach Absatz 1 Buchstabe a oder c einen Vermögensvorteil verschafft.[^194]
+<sup>1bis</sup> Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer sich oder einem anderen durch eine Handlung nach Absatz 1 Buchstabe a oder c einen Vermögensvorteil verschafft.[^193]
 
 <sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
 
-<sup>3</sup> …[^195]
+<sup>3</sup> …[^194]
 
 <sup>4</sup> Die Verletzung des Berufsgeheimnisses ist auch nach Beendigung des amtlichen oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.
 
 <sup>5</sup> Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde.
 
-<sup>6</sup> Verfolgung und Beurteilung der Handlungen nach dieser Bestimmung obliegen den Kantonen. Die allgemeinen Bestimmungen des Strafgesetzbuches[^196] kommen zur Anwendung.
+<sup>6</sup> Verfolgung und Beurteilung der Handlungen nach dieser Bestimmung obliegen den Kantonen. Die allgemeinen Bestimmungen des Strafgesetzbuches[^195] kommen zur Anwendung.
 
-###### Art. 48[^197]
+###### Art. 48[^196]
 
-###### Art. 49[^198]
+###### Art. 49[^197]
 
 <sup>1</sup>
 
@@ -1115,25 +1109,25 @@ Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 
 <sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
 
-<sup>3</sup> …[^199]
+<sup>3</sup> …[^198]
 
-###### Art. 50[^200]
+###### Art. 50[^199]
 
-###### Art. 50<sup>bis</sup> [^201]
+###### Art. 50<sup>bis</sup> [^200]
 
-###### Art. 51[^202]
+###### Art. 51[^201]
 
-###### Art. 51<sup>bis</sup> [^203]
+###### Art. 51<sup>bis</sup> [^202]
 
 # Fünfzehnter Abschnitt: Übergangs- und Schlussbestimmungen
 
-###### Art. 52[^204]
+###### Art. 52[^203]
 
 Der Bundesrat hat spätestens 3 Jahre nach Inkrafttreten des fünften und sechsten Abschnitts der Änderung vom 30. September 2011 und danach jeweils innert 2 Jahren die Bestimmungen im Hinblick auf die Vergleichbarkeit und den Grad der Umsetzung der entsprechenden internationalen Standards im Ausland zu prüfen. Er erstattet der Bundesversammlung jeweils darüber Bericht und zeigt den allfälligen Anpassungsbedarf auf Gesetzes- und Verordnungsstufe auf.
 
-###### Art. 52a[^205]
+###### Art. 52a[^204]
 
-Der Bundesrat hat spätestens drei Jahre nach Inkrafttreten der Änderung vom 15. Juni 2018 die Bestimmungen im Hinblick auf die Ziele der Finanzmarktaufsicht nach dem FINMAG[^206] zu prüfen. Er erstattet der Bundesversammlung darüber Bericht und zeigt den allfälligen Anpassungsbedarf auf Gesetzes- und Verordnungsstufe auf.
+Der Bundesrat hat spätestens drei Jahre nach Inkrafttreten der Änderung vom 15. Juni 2018 die Bestimmungen im Hinblick auf die Ziele der Finanzmarktaufsicht nach dem FINMAG[^205] zu prüfen. Er erstattet der Bundesversammlung darüber Bericht und zeigt den allfälligen Anpassungsbedarf auf Gesetzes- und Verordnungsstufe auf.
 
 ###### Art. 53
 
@@ -1141,32 +1135,32 @@ Der Bundesrat hat spätestens drei Jahre nach Inkrafttreten der Änderung vom 15
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a.[^207] die kantonalen Bestimmungen über Banken; vorbehalten bleiben die Bestimmungen über Kantonalbanken, die Bestimmungen über den gewerbsmässigen Wertpapierhandel sowie die Bestimmungen über die Überwachung der Einhaltung kantonalrechtlicher Vorschriften gegen Missbräuche im Zinswesen;
-- b. Artikel 57 des Schlusstitels zum Zivilgesetzbuch[^208].
+- a.[^206] die kantonalen Bestimmungen über Banken; vorbehalten bleiben die Bestimmungen über Kantonalbanken, die Bestimmungen über den gewerbsmässigen Wertpapierhandel sowie die Bestimmungen über die Überwachung der Einhaltung kantonalrechtlicher Vorschriften gegen Missbräuche im Zinswesen;
+- b. Artikel 57 des Schlusstitels zum Zivilgesetzbuch[^207].
 
 <sup>2</sup> Bisherige kantonale Bestimmungen über ein gesetzliches Pfandrecht zugunsten von Spareinlagen, die nicht innert drei Jahren nach Inkrafttreten dieses Gesetzes durch neue Vorschriften gemäss den Artikeln 15 und 16 ersetzt sind, fallen dahin.
 
-###### Art. 54[^209]
+###### Art. 54[^208]
 
-###### Art. 55[^210]
+###### Art. 55[^209]
 
 ###### Art. 56
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes und erlässt die zum Vollzug nötigen Vorschriften.
 
-Datum des Inkrafttretens: 1. März 1935[^211]
+Datum des Inkrafttretens: 1. März 1935[^210]
 
-# Schlussbestimmungen der Änderung vom 11. März 1971[^212]
+# Schlussbestimmungen der Änderung vom 11. März 1971[^211]
 
-<sup>1</sup> Banken und Finanzgesellschaften, die vor Inkrafttreten des Gesetzes[^213] gegründet worden sind, brauchen keine neue Bewilligung zum Geschäftsbetrieb einzuholen.
+<sup>1</sup> Banken und Finanzgesellschaften, die vor Inkrafttreten des Gesetzes[^212] gegründet worden sind, brauchen keine neue Bewilligung zum Geschäftsbetrieb einzuholen.
 
-<sup>2</sup> Finanzgesellschaften, die neu dem Gesetz unterstehen, haben sich innert drei Monaten seit dessen Inkrafttreten[^214] bei der Bankenkommission zu melden.
+<sup>2</sup> Finanzgesellschaften, die neu dem Gesetz unterstehen, haben sich innert drei Monaten seit dessen Inkrafttreten[^213] bei der Bankenkommission zu melden.
 
-<sup>3</sup> Banken und Finanzgesellschaften haben sich innert zwei Jahren seit Inkrafttreten des Gesetzes[^215] den Vorschriften von Artikel 3 Absatz 2 Buchstaben *a*, c und *d* sowie von Artikel 3<sup>bis</sup> Absatz 1 Buchstabe c[^216] anzupassen. Erfolgt die Anpassung nicht fristgemäss, kann die Bewilligung entzogen werden.
+<sup>3</sup> Banken und Finanzgesellschaften haben sich innert zwei Jahren seit Inkrafttreten des Gesetzes[^214] den Vorschriften von Artikel 3 Absatz 2 Buchstaben *a*, c und *d* sowie von Artikel 3<sup>bis</sup> Absatz 1 Buchstabe c[^215] anzupassen. Erfolgt die Anpassung nicht fristgemäss, kann die Bewilligung entzogen werden.
 
 <sup>4</sup> Um den Besonderheiten von Finanzgesellschaften und Kreditkassen mit Wartezeit Rechnung zu tragen, wird der Bundesrat ermächtigt, Sondervorschriften zu erlassen.
 
-# Schlussbestimmungen der Änderung vom 18. März 1994[^217]
+# Schlussbestimmungen der Änderung vom 18. März 1994[^216]
 
 <sup>1</sup> Natürliche und juristische Personen, die bei Inkrafttreten der Änderung vom 18. März 1994 dieses Gesetzes unter das Verbot von Artikel 1 Absatz 2 fallende Publikumseinlagen halten, haben diese innert zwei Jahren nach Inkrafttreten dieser Änderung zurückzuzahlen. Die Bankenkommission kann die Frist im Einzelfall verlängern oder verkürzen, wenn besondere Verhältnisse vorliegen.
 
@@ -1174,7 +1168,7 @@ Datum des Inkrafttretens: 1. März 1935[^211]
 
 <sup>3</sup> Die Banken haben innert einem Jahr nach Inkrafttreten dieser Änderung die Vorschriften nach den Artikeln 3 Absatz 2 Buchstaben c<sup>bis</sup> und d sowie 4 Absatz 2<sup>bis</sup> zu erfüllen.
 
-<sup>4</sup> Die Kantone haben innert drei Jahren nach Inkrafttreten dieser Änderung die Einhaltung der Vorschriften der Artikel 3*a*[^218] Absatz 1 und 18 Absatz 1 sicherzustellen. Wird die Aufsicht gemäss Artikel 3*a* Absatz 2 vor Ablauf dieser Frist der Bankenkommission übertragen, so muss die Vorschrift nach Artikel 18 Absatz 1 bereits bei der Übertragung eingehalten werden.
+<sup>4</sup> Die Kantone haben innert drei Jahren nach Inkrafttreten dieser Änderung die Einhaltung der Vorschriften der Artikel 3*a*[^217] Absatz 1 und 18 Absatz 1 sicherzustellen. Wird die Aufsicht gemäss Artikel 3*a* Absatz 2 vor Ablauf dieser Frist der Bankenkommission übertragen, so muss die Vorschrift nach Artikel 18 Absatz 1 bereits bei der Übertragung eingehalten werden.
 
 <sup>5</sup> Jede natürliche oder juristische Person, welche bei Inkrafttreten dieser Änderung an einer Bank eine qualifizierte Beteiligung nach Artikel 3 Absatz 2 Buchstabe c<sup>bis</sup> hält, hat diese der Bankenkommission spätestens ein Jahr nach Inkrafttreten dieser Änderung zu melden.
 
@@ -1182,7 +1176,7 @@ Datum des Inkrafttretens: 1. März 1935[^211]
 
 <sup>7</sup> Nach schweizerischem Recht organisierte Banken haben der Bankenkommission innert drei Monaten nach Inkrafttreten dieser Änderung alle im Ausland errichteten Tochtergesellschaften, Zweigniederlassungen, Agenturen und Vertretungen zu melden.
 
-# Schlussbestimmungen der Änderung vom 22. April 1999[^219]
+# Schlussbestimmungen der Änderung vom 22. April 1999[^218]
 
 <sup>1</sup> Bei den Kantonalbanken, die im Zeitpunkt des Inkrafttretens dieses Gesetzes der vollständigen Aufsicht der Bankenkommission unterstellt sind, gilt die Bewilligung nach Artikel 3 als erteilt.
 
@@ -1190,13 +1184,13 @@ Datum des Inkrafttretens: 1. März 1935[^211]
 
 <sup>3</sup> Für die Kantonalbank des Kantons Genf wird die Kapitalbeteiligung der Gemeinden der Beteiligung des Kantons nach Artikel 3*a* gleichgestellt, sofern die bestehende Kapitalbeteiligung durch den Kanton nicht reduziert wird.
 
-# Schlussbestimmungen der Änderung vom 3. Oktober 2003[^220]
+# Schlussbestimmungen der Änderung vom 3. Oktober 2003[^219]
 
 <sup>1</sup> Die Selbstregulierung ist innert eines Jahres nach Inkrafttreten dieser Änderung der Bankenkommission zur Genehmigung einzureichen.
 
 <sup>2</sup> Verfügt die Bankenkommission vor Inkrafttreten dieser Änderung die Liquidation einer Bank, so ist für die Liquidation sowie eine Banken- oder Nachlassstundung das bisherige Recht massgebend.
 
-# Schlussbestimmungen der Änderung vom 17. Dezember 2004[^221]
+# Schlussbestimmungen der Änderung vom 17. Dezember 2004[^220]
 
 <sup>1</sup> Wer von der Schweiz aus tatsächlich eine Finanzgruppe oder ein Finanzkonglomerat leitet, ohne in der Schweiz eine Bank zu führen, hat sich innert drei Monaten nach Inkrafttreten dieser Änderung bei der Bankenkommission zu melden.
 
@@ -1204,15 +1198,15 @@ Datum des Inkrafttretens: 1. März 1935[^211]
 
 <sup>3</sup> Die Bankenkommission kann diese Fristen auf rechtzeitiges und begründetes Gesuch hin verlängern.
 
-# Übergangsbestimmung zur Änderung vom 30. September 2011[^222]
+# Übergangsbestimmung zur Änderung vom 30. September 2011[^221]
 
 Die erstmalige Verabschiedung der Regelungen nach Artikel 10 Absatz 4 ist der Bundesversammlung zur Genehmigung zu unterbreiten.
 
-# Übergangsbestimmung zur Änderung vom 22. März 2013[^223]
+# Übergangsbestimmung zur Änderung vom 22. März 2013[^222]
 
 Für Vermögenswerte, die bei Inkrafttreten der Änderung vom 22. März 2013 seit über 50 Jahren nachrichtenlos sind, läuft eine Publikationsfrist von 5 Jahren.
 
-# Übergangsbestimmung zur Änderung vom 17. Dezember 2021[^224]
+# Übergangsbestimmung zur Änderung vom 17. Dezember 2021[^223]
 
 Die Anforderungen an die Selbstregulierung nach Artikel 37*h* Absatz 3 Buchstabe d müssen spätestens fünf Jahre nach Inkrafttreten der Änderung vom 17. Dezember 2021 erfüllt sein.
 
@@ -1293,150 +1287,149 @@ Die Anforderungen an die Selbstregulierung nach Artikel 37*h* Absatz 3 Buchstabe
 [^75]: Fassung gemäss Anhang Ziff. II 14 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^76]: SR 220
 [^77]: Eingefügt durch Anhang Ziff. II 14 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^78]: Eingefügt durch Anhang Ziff. II 14 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^79]: SR 220
-[^80]: Fassung gemäss Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^81]: Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995 (AS 1995 246; BBl 1993 I 805).
-[^82]: Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^83]: Fassung gemäss Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^84]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2767; BBl 2002 8060).
-[^85]: Eingefügt durch Ziff. I 6 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^86]: Aufgehoben durch Anhang Ziff. 5 des Bucheffektengesetzes vom 3. Okt. 2008, mit Wirkung seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^87]: Ausdruck gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829). Diese Änderung wurde im ganzen Erlass berücksichtigt.
-[^88]: Fassung gemäss Anhang Ziff. 5 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^89]: SR 221.302
-[^90]: SR 956.1
-[^91]: SR 220
-[^92]: Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^78]: Eingefügt durch Anhang Ziff. II 14 des Finanzinstitutsgesetzes vom 15. Juni 2018 (AS 2018 5247; BBl 2015 8901). Aufgehoben durch Anhang Ziff. 9 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, mit Wirkung seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^79]: Fassung gemäss Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^80]: Fassung gemäss Ziff. I des BG vom 18. März 1994, in Kraft seit 1. Febr. 1995 (AS 1995 246; BBl 1993 I 805).
+[^81]: Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^82]: Fassung gemäss Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^83]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2767; BBl 2002 8060).
+[^84]: Eingefügt durch Ziff. I 6 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^85]: Aufgehoben durch Anhang Ziff. 5 des Bucheffektengesetzes vom 3. Okt. 2008, mit Wirkung seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^86]: Ausdruck gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829). Diese Änderung wurde im ganzen Erlass berücksichtigt.
+[^87]: Fassung gemäss Anhang Ziff. 5 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^88]: SR 221.302
+[^89]: SR 956.1
+[^90]: SR 220
+[^91]: Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^92]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 [^93]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^94]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^95]: Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144). Fassung gemäss Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^96]: SR 956.1
-[^97]: Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144). Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^98]: Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144). Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^99]: Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144). Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^100]: Heute: Einzelunternehmen.
-[^101]: Eingefügt durch Ziff. I des BG vom 18. März 1994 (AS 1995 246; BBl 1993 I 805). Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^102]: Eingefügt durch Ziff. I des BG vom 22. April 1999 (AS 1999 2405; BBl 1998 3847). Aufgehoben durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^103]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (AS 2004 2767; BBl 2002 8060). Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^104]: Aufgehoben durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), mit Wirkung seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^105]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2767; BBl 2002 8060).
-[^106]: Ausdruck gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^107]: SR 281.1
-[^108]: SR 220
-[^109]: Fassung gemäss Ziff. III des BG vom 18. März 2022, in Kraft seit 1. Jan. 2024 (AS 2023 355; BBl 2020 8967).
-[^110]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^94]: Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144). Fassung gemäss Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^95]: SR 956.1
+[^96]: Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144). Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^97]: Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144). Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^98]: Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144). Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^99]: Heute: Einzelunternehmen.
+[^100]: Eingefügt durch Ziff. I des BG vom 18. März 1994 (AS 1995 246; BBl 1993 I 805). Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^101]: Eingefügt durch Ziff. I des BG vom 22. April 1999 (AS 1999 2405; BBl 1998 3847). Aufgehoben durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^102]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (AS 2004 2767; BBl 2002 8060). Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^103]: Aufgehoben durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), mit Wirkung seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^104]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2767; BBl 2002 8060).
+[^105]: Ausdruck gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^106]: SR 281.1
+[^107]: SR 220
+[^108]: Fassung gemäss Ziff. III des BG vom 18. März 2022, in Kraft seit 1. Jan. 2024 (AS 2023 355; BBl 2020 8967).
+[^109]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^110]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 [^111]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^112]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^113]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^114]: SR 281.1
-[^115]: Fassung gemäss Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^112]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^113]: SR 281.1
+[^114]: Fassung gemäss Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^115]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
 [^116]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^117]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^118]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^119]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^117]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^118]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^119]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
 [^120]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^121]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^121]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
 [^122]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^123]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^124]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^125]: SR 221.301
-[^126]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^127]: Eingefügt durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^128]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^129]: SR 281.1
-[^130]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^131]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^132]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^133]: SR 281.1
+[^123]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^124]: SR 221.301
+[^125]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^126]: Eingefügt durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^127]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^128]: SR 281.1
+[^129]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^130]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^131]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^132]: SR 281.1
+[^133]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor) (AS 2012 811; BBl 2011 4717). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
 [^134]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor) (AS 2012 811; BBl 2011 4717). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^135]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor) (AS 2012 811; BBl 2011 4717). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^135]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
 [^136]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^137]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^138]: SR 281.1
-[^139]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
-[^140]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^141]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen) (AS 2011 3919; BBl 2010 3993). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^142]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^143]: Ursprünglich vor Art. 29. Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2767; BBl 2002 8060).
-[^144]: Ausdruck gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^145]: SR 281.1
+[^137]: SR 281.1
+[^138]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
+[^139]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^140]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen) (AS 2011 3919; BBl 2010 3993). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^141]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^142]: Ursprünglich vor Art. 29. Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2767; BBl 2002 8060).
+[^143]: Ausdruck gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^144]: SR 281.1
+[^145]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
 [^146]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^147]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^148]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^149]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^150]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^151]: SR 281.1
-[^152]: Aufgehoben durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), mit Wirkung seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^153]: SR 831.40
-[^154]: SR 831.42
-[^155]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^156]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^157]: SR 281.1
-[^158]: Aufgehoben durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), mit Wirkung seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^159]: Fassung gemäss Ziff. I 6 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^160]: SR 957.1
-[^161]: SR 281.1
+[^147]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^148]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^149]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^150]: SR 281.1
+[^151]: Aufgehoben durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), mit Wirkung seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^152]: SR 831.40
+[^153]: SR 831.42
+[^154]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^155]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^156]: SR 281.1
+[^157]: Aufgehoben durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), mit Wirkung seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^158]: Fassung gemäss Ziff. I 6 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^159]: SR 957.1
+[^160]: SR 281.1
+[^161]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
 [^162]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^163]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^164]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^165]: SR 281.1
-[^166]: SR 291
-[^167]: Eingefügt durch Anhang Ziff. 2 des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^168]: Fassung gemäss Anhang Ziff. 2 des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^169]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^170]: SR 172.021
-[^171]: SR 281.1
-[^172]: SR 172.021
-[^173]: Ursprünglich vor Art. 36. Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2767; BBl 2002 8060).
-[^174]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^175]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^176]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^177]: Aufgehoben durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), mit Wirkung seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^178]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen) (AS 2011 3919; BBl 2010 3993). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^179]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^163]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^164]: SR 281.1
+[^165]: SR 291
+[^166]: Eingefügt durch Anhang Ziff. 2 des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^167]: Fassung gemäss Anhang Ziff. 2 des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^168]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^169]: SR 172.021
+[^170]: SR 281.1
+[^171]: SR 172.021
+[^172]: Ursprünglich vor Art. 36. Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2767; BBl 2002 8060).
+[^173]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^174]: Fassung gemäss Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^175]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^176]: Aufgehoben durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), mit Wirkung seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^177]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen) (AS 2011 3919; BBl 2010 3993). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^178]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Insolvenz und Einlagensicherung), in Kraft seit 1. Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^179]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
 [^180]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^181]: Eingefügt durch Ziff. I des BG vom 18. März 2011 (Sicherung der Einlagen), in Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^181]: Eingefügt durch Ziff. I des BG vom 22. März 2013 (Nachrichtenlose Vermögenswerte), in Kraft seit 1. Jan. 2015 (AS 2014 1267; BBl 2010 7495).
 [^182]: Eingefügt durch Ziff. I des BG vom 22. März 2013 (Nachrichtenlose Vermögenswerte), in Kraft seit 1. Jan. 2015 (AS 2014 1267; BBl 2010 7495).
-[^183]: Eingefügt durch Ziff. I des BG vom 22. März 2013 (Nachrichtenlose Vermögenswerte), in Kraft seit 1. Jan. 2015 (AS 2014 1267; BBl 2010 7495).
-[^184]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^185]: SR 220
-[^186]: Fassung gemäss Anhang Ziff. 5 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^187]: SR 220
-[^188]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (AS 2004 2767; BBl 2002 8060).
-[^189]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^190]: Aufgehoben durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^191]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^192]: Fassung gemäss Anhang Ziff. II 14 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5247; BBl 2015 8901).
+[^183]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^184]: SR 220
+[^185]: Fassung gemäss Anhang Ziff. 5 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^186]: SR 220
+[^187]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (AS 2004 2767; BBl 2002 8060).
+[^188]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^189]: Aufgehoben durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^190]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^191]: Fassung gemäss Anhang Ziff. II 14 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5247; BBl 2015 8901).
+[^192]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit der Verletzung des Berufsgeheimnisses, in Kraft seit 1. Juli 2015 (AS 2015 1535; BBl 2014 6231 6241).
 [^193]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit der Verletzung des Berufsgeheimnisses, in Kraft seit 1. Juli 2015 (AS 2015 1535; BBl 2014 6231 6241).
-[^194]: Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit der Verletzung des Berufsgeheimnisses, in Kraft seit 1. Juli 2015 (AS 2015 1535; BBl 2014 6231 6241).
-[^195]: Aufgehoben durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^196]: SR 311.0
-[^197]: Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^198]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^199]: Aufgehoben durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^200]: Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^201]: Eingefügt durch Ziff. 22 des Anhangs zum VStrR (AS 1974 1857; BBl 1971 I 993). Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^202]: Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^203]: Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144). Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^204]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
-[^205]: Eingefügt durch Anhang Ziff. II 14 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5247; BBl 2015 8901).
-[^206]: SR 956.1
-[^207]: Fassung gemäss Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^208]: SR 210
-[^209]: Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^210]: Aufgehoben durch Ziff. I des BG vom 11. März 1971, mit Wirkung seit 1. Juli 1971 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
-[^211]: BRB vom 26. Febr. 1935
-[^212]: AS 1971 808; BBl 1970 I 1144
+[^194]: Aufgehoben durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^195]: SR 311.0
+[^196]: Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^197]: Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^198]: Aufgehoben durch Anhang Ziff. 10 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^199]: Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^200]: Eingefügt durch Ziff. 22 des Anhangs zum VStrR (AS 1974 1857; BBl 1971 I 993). Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^201]: Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^202]: Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144). Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^203]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
+[^204]: Eingefügt durch Anhang Ziff. II 14 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5247; BBl 2015 8901).
+[^205]: SR 956.1
+[^206]: Fassung gemäss Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^207]: SR 210
+[^208]: Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994, mit Wirkung seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^209]: Aufgehoben durch Ziff. I des BG vom 11. März 1971, mit Wirkung seit 1. Juli 1971 (AS 1971 808 824 Art. 1; BBl 1970 I 1144).
+[^210]: BRB vom 26. Febr. 1935
+[^211]: AS 1971 808; BBl 1970 I 1144
+[^212]: Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 – AS 1971 824 Art. 1).
 [^213]: Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 – AS 1971 824 Art. 1).
 [^214]: Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 – AS 1971 824 Art. 1).
-[^215]: Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 – AS 1971 824 Art. 1).
-[^216]: Diese Bestimmung ist aufgehoben.
-[^217]: AS 1995 246; BBl 1993 I 805
-[^218]: Diese Bestimmung hat heute eine neue Fassung.
-[^219]: AS 1999 2405; BBl 1998 3847
-[^220]: AS 2004 2767; BBl 2002 8060
-[^221]: AS 2005 5269; BBl 2003 3789
-[^222]: AS 2012 811; BBl 2011 4717
-[^223]: AS 2014 1267; BBl 2010 7495
-[^224]: AS 2022 732; BBl 2020 6359
+[^215]: Diese Bestimmung ist aufgehoben.
+[^216]: AS 1995 246; BBl 1993 I 805
+[^217]: Diese Bestimmung hat heute eine neue Fassung.
+[^218]: AS 1999 2405; BBl 1998 3847
+[^219]: AS 2004 2767; BBl 2002 8060
+[^220]: AS 2005 5269; BBl 2003 3789
+[^221]: AS 2012 811; BBl 2011 4717
+[^222]: AS 2014 1267; BBl 2010 7495
+[^223]: AS 2022 732; BBl 2020 6359
