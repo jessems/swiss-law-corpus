@@ -1,25 +1,25 @@
 ---
 jurisdiction: "UR"
 number: "40.7211"
-title: "Energiegesetz des Kantons Uri"
+title: "Energiegesetz"
 lang: "de"
-version: "2000-01-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.7211/versions/927/show_as_json"
+version: "2026-10-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.7211/versions/1166/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18089"
 format: "lexwork"
 ---
 
 40.7211
 
-Energiegesetz des Kantons Uri
+Energiegesetz
 
 (EnG)
 
-Vom 18.04.1999 (Stand 01.01.2000)
+Vom 22.10.2023 (Stand 01.10.2026)
 
 Das Volk des Kantons Uri,
 
-gestützt auf Artikel 90 Absatz 1 der Kantonsverfassung (RB 1.1101),
+gestützt auf Artikel 90 Absatz 1 der Verfassung des Kantons Uri (RB 1.1101),
 
 beschliesst:
 
@@ -27,228 +27,303 @@ beschliesst:
 
 ###### Artikel 1 Zweck und Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz ordnet die kantonale Energiepolitik. Es vollzieht die Energiegesetzgebung des Bundes.
+<sup>1</sup> Dieses Gesetz ordnet die kantonale Energiepolitik, insbesondere im Gebäudebereich. Es vollzieht die Energie- und Klimagesetzgebung des Bundes.
 
-<sup>2</sup> Der Kanton setzt sich im Rahmen seiner Zuständigkeit ein für eine ausreichende, breit gefächerte, sichere, wirtschaftliche und umweltverträgliche Energieversorgung sowie für einen sparsamen und rationellen Energieverbrauch.
+<sup>2</sup> Der Kanton setzt sich im Rahmen seiner Zuständigkeit ein für eine ausreichende, breit gefächerte, sichere, wirtschaftliche und umweltverträgliche Energieversorgung.
 
-<sup>3</sup> Vorbehalten bleiben die besonderen Bestimmungen des kantonalen Rechts, namentlich im Bereich der Gewässernutzung.
+<sup>3</sup> Das Gesetz schafft günstige Rahmenbedingungen für die sparsame und effiziente Energienutzung sowie die Nutzung erneuerbarer Energie.
+
+<sup>4</sup> Vorbehalten bleiben die besonderen Bestimmungen des kantonalen Rechts, namentlich im Bereich der Gewässernutzung und des Denkmalschutzes.
 
 ###### Artikel 2 Grundsätze
 
-<sup>1</sup> Jede Energie ist möglichst sparsam und rationell zu verwenden; erneuerbare Energien sind verstärkt zu nutzen. Als erneuerbare Energien gelten namentlich die Wasserkraft, die Sonnenenergie, die Energie aus Biomasse einschliesslich Holz, die Wärme aus Grund- und Oberflächengewässer, Luft und Erdreich sowie die Windenergie.
+<sup>1</sup> Jede Energie ist möglichst sparsam und effizient zu verwenden.
 
-<sup>2</sup> Die Kosten für die Energieversorgung sind möglichst jenen Verbrauchern und Verbraucherinnen anzurechnen, die sie verursachen (Verursacherprinzip).
+<sup>2</sup> Erneuerbare Energien sind verstärkt zu nutzen.
 
-# 2 Sparmassnahmen im Gebäudebereich
+<sup>3</sup> Die Umweltbelastung ist zu verringern und der Klimaschutz zu verbessern.
 
-## 2.1 Wärme- und Kälteschutz, Haustechnik
+<sup>4</sup> Die Kosten für die Energieversorgung sind möglichst jenen Verbraucherinnen und Verbrauchern anzurechnen, die sie verursachen (Verursacherprinzip).
 
-###### Artikel 3 Grundsatz
+###### Artikel 3 Ausnahmen
 
-<sup>1</sup> Neue Bauten und Anlagen, die geheizt oder gekühlt werden, sind so zu erstellen, dass der Energiebedarf möglichst gering ist.
+<sup>1</sup> Liegen ausserordentliche Verhältnisse vor und bedeutet die Einhaltung der Bestimmungen dieses Gesetzes und dessen Ausführungsbestimmungen eine unverhältnismässige Härte, so kann die zuständige Behörde Ausnahmen von einzelnen Vorschriften gewähren, wenn dadurch keine öffentlichen oder überwiegenden privaten Interessen verletzt werden.
 
-<sup>2</sup> Bestehende Bauten und Anlagen sind bei eingreifender Umgestaltung entsprechend anzupassen.
+<sup>2</sup> Die Ausnahmebewilligung kann mit Bedingungen und Auflagen verknüpft und befristet werden.
 
-<sup>3</sup> Der Regierungsrat ordnet die Einzelheiten in einem Reglement und passt dieses dem Stand der Technik an. Er kann Normen von Fachorganisationen verbindlich erklären. Er regelt insbesondere die Anforderungen an:
+# 2 Kantonale Gesamtenergiestrategie
 
-- a) den Wärme- und Kälteschutz sowie
-- b) die Haustechnik
+###### Artikel 4 Gesamtenergiestrategie
 
-###### Artikel 4 Ausnahmen: Vertragliche Vereinbarung
+<sup>1</sup> Der Regierungsrat legt die Ziele der kantonalen Energiepolitik in der Gesamtenergiestrategie fest. Er berücksichtigt dabei die energie- und klimapolitischen Vorgaben des Bundes und die Grundsätze der nachhaltigen Entwicklung im Sinne von Artikel 2.
 
-<sup>1</sup> Bei gewerblichen und industriellen Anlagen und Bauten kann nach vertraglicher Vereinbarung zwischen der Bauherrschaft und der Baubewilligungsbehörde von den einzelnen Energiesparvorschriften abgewichen werden, sofern mit einem geeigneten Energiekonzept dargelegt wird, dass die Ziele dieses Gesetzes in gleicher Weise erfüllt werden. Die Richtigkeit des Nachweises ist von der zuständigen Direktion[^1] zu bestätigen.
+<sup>2</sup> Er überprüft periodisch die Inhalte sowie die Umsetzung der Gesamtenergiestrategie und nimmt die nötigen Anpassungen vor.
 
-<sup>2</sup> Der Regierungsrat kann in einem Reglement die Anwendbarkeit dieser Bestimmung auf weitere Gruppen von Anlagen und Bauten ausdehnen.
+<sup>3</sup> Er unterbreitet die Gesamtenergiestrategie dem Landrat zur Kenntnisnahme.
 
-###### Artikel 5 Ausnahmen: Erleichterungen
+###### Artikel 5 Umsetzung der Gesamtenergiestrategie
 
-<sup>1</sup> Bei den Anforderungen an den Wärme- und Kälteschutz und die Haustechnik ganzer oder einzelner Gebäudeteile können Erleichterungen gewährt werden, wenn:
+<sup>1</sup> Der Regierungsrat erarbeitet periodisch Massnahmenpläne zur Umsetzung der Gesamtenergiestrategie. Die Massnahmenpläne werden periodisch auf die Zielerreichung der Vorgaben überprüft und wenn nötig angepasst.
 
-- a) die Erfüllung der Anforderungen technisch nicht durchführbar oder wirtschaftlich unverhältnismässig wäre
-- b) die Massnahmen in keinem angemessenen Verhältnis zum erzielbaren Nutzen stehen
-- c) überwiegende öffentliche Interessen entgegenstehen
+# 3 Anforderungen im Gebäudebereich
 
-<sup>2</sup> Der Regierungsrat regelt die Einzelheiten in einem Reglement.
+###### Artikel 6 Wärmeschutz von Gebäuden
 
-## 2.2 Heizung
+<sup>1</sup> Neue Bauten und Anlagen, die beheizt oder gekühlt werden, sind so zu erstellen und zu unterhalten, dass der Energiebedarf möglichst gering und ein effizienter Betrieb möglich ist.
 
-###### Artikel 6 Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
+<sup>2</sup> Bestehende Bauten und Anlagen oder Teile davon sind bei Umbauten oder Umnutzungen entsprechend anzupassen.
 
-<sup>1</sup> Zentralbeheizte neue Bauten mit fünf und mehr Wärmebezügern sind mit den nötigen Geräten zur Erfassung des Wärmeverbrauchs (Heizenergie und Warmwasser) auszurüsten.
+<sup>3</sup> Der Landrat regelt die Einzelheiten in einer Verordnung und passt diese dem Stand der Technik an.
 
-<sup>2</sup> Für die Ausrüstung bestehender Gebäude mit fünf und mehr Wärmebezügern mit Geräten zur Erfassung des Heizenergieverbrauchs erlässt der Regierungsrat Anwendungs- und Übergangsbestimmungen.
+###### Artikel 7 Gebäudetechnische Anlagen
 
-<sup>3</sup> Soweit Einrichtungen gemäss Absatz 1 und 2 vorgeschrieben werden, sind die Wärmekosten überwiegend nach dem tatsächlichen Verbrauch abzurechnen.
+<sup>1</sup> Gebäude und Anlagen sowie damit zusammenhängende Ausstattungen und Ausrüstungen sind so zu planen, auszuführen und zu betreiben, dass die Energie sparsam und effizient genutzt wird. Soweit möglich sind Abwärme und erneuerbare Energie zu nutzen.
 
-<sup>4</sup> Auf Massnahmen gemäss den Absätzen 1 bis 3 kann verzichtet werden, wenn:
+<sup>2</sup> Soweit nachfolgend nichts anderes bestimmt wird, sind gebäudetechnische Anlagen dann anzupassen, wenn sie erneuert, umgebaut oder geändert werden.
 
-- a) der tatsächliche Energieverbrauch bedeutend geringer ist, als es die Gesetzgebung vorschreibt
-- b) der Energieverbrauch zu über 50 Prozent aus selbst erzeugter, erneuerbarer Energie oder durch anderweitig nicht nutzbare Abwärme gedeckt wird
+<sup>3</sup> Der Landrat regelt die Einzelheiten in einer Verordnung und passt diese dem Stand der Technik an.
 
-<sup>5</sup> Der Regierungsrat setzt in diesem Rahmen insbesondere fest:
+###### Artikel 8 Ortsfeste elektrische Widerstandsheizungen
 
-- a) die Anwendungsbestimmungen für neue Bauten
-- b) die Anwendungs- und Übergangsbestimmungen für bestehende Gebäude
-- c) die Ausnahmen von der Ausrüstungspflicht
+<sup>1</sup> Die Neuinstallation ortsfester elektrischer Widerstandsheizungen ist nicht zulässig.
 
-###### Artikel 7 Ortsfeste Elektroheizungen
+<sup>2</sup> Der Ersatz von ortsfesten elektrischen Widerstandsheizungen mit Wasserverteilsystem durch eine ortsfeste elektrische Widerstandsheizung ist nicht zulässig.
 
-<sup>1</sup> Die Installation neuer, ortsfester elektrischer Widerstandsheizungen mit einer Gesamtanschlussleistung von mehr als 3 kW ist bewilligungspflichtig.
+<sup>3</sup> Eine ortsfeste elektrische Widerstandsheizung darf nicht als Zusatzheizung eingesetzt werden.
 
-<sup>2</sup> Die Erweiterung bestehender elektrischer Widerstandsheizungen ist bewilligungspflichtig, wenn sich die Gesamtanschlussleistung um mehr als 3 kW erhöht.
+<sup>4</sup> Notheizungen und Frostschutzheizungen sind in begrenztem Umfang zulässig.
 
-<sup>3</sup> Der Regierungsrat regelt die Einzelheiten. Er kann Ausnahmen vorsehen, namentlich für:
+<sup>5</sup> Der Landrat regelt die Einzelheiten sowie die Ausnahmen in einer Verordnung.
 
-- a) zeitlich befristete Anlagen
-- b) unabhängige Produzenten
-- c) Anlagen, die der Sicherheit von Personen und Sachen dienen
+###### Artikel 9 Wassererwärmer
 
-###### Artikel 8 Weitere Sparmassnahmen
+<sup>1</sup> Der Neueinbau zentraler direkt-elektrisch beheizter Wassererwärmer oder der Ersatz von bestehenden zentralen Wassererwärmern durch direkt-elektrisch beheizte Wassererwärmer ist nicht zulässig.
 
-<sup>1</sup> Der Regierungsrat kann weitere Sparmassnahmen in einem Reglement vorsehen.
+<sup>2</sup> Der Neueinbau dezentraler direkt-elektrisch beheizter Wassererwärmer ist nicht zulässig. Der Ersatz einzelner dezentraler direkt-elektrisch beheizter Wassererwärmer durch wiederum direkt-elektrisch beheizte Wassererwärmer ist erlaubt.
 
-<sup>2</sup> Er kann namentlich die Installation neuer sowie den Ersatz und die Änderung bestehender Aussenheizungen und heizbarer Freiluftbäder für bewilligungspflichtig erklären und vom Verbrauch bestimmter erneuerbarer Energien abhängig machen.
+<sup>3</sup> Der Ersatz eines Wassererwärmers ist meldepflichtig.
 
-# 3 Energieversorgung
+<sup>4</sup> Der Landrat regelt die Einzelheiten sowie die Ausnahmen in einer Verordnung.
 
-###### Artikel 9 Versorgungspflicht
+###### Artikel 10 Anforderungen an die Deckung des Energiebedarfs von Neubauten
 
-<sup>1</sup> Die Siedlungen des Kantons sind stets von öffentlichen oder privaten Energieversorgungsunternehmen gesamtwirtschaftlich optimal, sicher, wirtschaftlich und umweltverträglich zu versorgen.
+<sup>1</sup> Der Energiebedarf für die Heizung und das Warmwasser in Neubauten ist ohne fossile Energieträger abzudecken.
 
-<sup>2</sup> Innerhalb eines Versorgungsgebietes sind gleiche Konsumentengruppen zu gleichen Tarifbedingungen zu beliefern.
+<sup>2</sup> Neubauten und Erweiterungen von bestehenden Gebäuden (Aufstockungen, Anbauten usw.) müssen so gebaut und ausgerüstet werden, dass ihr Bedarf für Heizung, Warmwasser, Lüftung und Klimatisierung dem Stand der Technik entspricht.
 
-<sup>3</sup> Der Regierungsrat kann im Rahmen des Bundesrechts zur Sicherstellung der Versorgung öffentlichen oder privaten Versorgungsunternehmen Versorgungsgebiete zuteilen.
+<sup>3</sup> Der Landrat regelt Art und Umfang der Anforderungen an den Energieeinsatz in einer Verordnung.
 
-###### Artikel 10 Eigene Anlagen, Beteiligung
+###### Artikel 11 Erneuerbare Wärme beim Wärmeerzeugerersatz
 
-<sup>1</sup> Kanton, Gemeinden und Korporationen können im Rahmen des Bundesrechts Energieanlagen selbst erstellen, betreiben und die dort produzierte Energie zu Marktpreisen verkaufen. Sie können sich an solchen Energieversorgungs-Unternehmen beteiligen und die erforderlichen Zusammenarbeitsverträge abschliessen.
+<sup>1</sup> Beim Ersatz des Wärmeerzeugers in bestehenden Bauten ist dieser auf erneuerbare Energie umzustellen, soweit es wirtschaftlich verhältnismässig ist.
 
-<sup>2</sup> Der Landrat beschliesst die Errichtung eigener kantonaler Anlagen oder Unternehmen und entscheidet über die Beteiligung des Kantons an Unternehmen der Energieversorgung. Vorbehalten bleiben die Finanzkompetenzen gemäss Kantonsverfassung (RB 1.1101).
+<sup>2</sup> Beim Ersatz respektive Wiedereinbau eines fossilen Wärmeerzeugers sind geeignete Effizienzmassnahmen der Gebäudehülle oder der Haustechnik vorzunehmen mit dem Ziel, den fossilen Verbrauch massgeblich zu reduzieren. Dabei werden die bereits getätigten Massnahmen berücksichtigt.
 
-<sup>3</sup> Der Regierungsrat regelt Organisation und Betrieb kantonaler Anlagen, trifft die entsprechenden Vereinbarungen und beschliesst die damit verbundenen Ausgaben.
+<sup>3</sup> Der Ersatz oder die Neuinstallation eines Wärmeerzeugers ist bewilligungspflichtig.
 
-###### Artikel 11 Anschlussbedingungen für unabhängige Produzenten
+<sup>4</sup> Ab dem Jahr 2030 dürfen keine neuen fossilen Wärmeerzeuger für Heizung und Warmwasser mehr installiert werden.
 
-<sup>1</sup> Die Unternehmungen der öffentlichen Energieversorgung sind im Rahmen des Bundesrechts verpflichtet, die von unabhängigen Produzenten angebotene Überschussenergie abzunehmen und zu vergüten.
+<sup>5</sup> Der Landrat regelt die Einzelheiten, insbesondere die Berechnungsweise der wirtschaftlichen Verhältnismässigkeit, die zulässigen Standardlösungen sowie die Befreiungen in einer Verordnung und passt diese dem Stand der Technik an.
 
-<sup>2</sup> In Streitfällen setzt der Regierungsrat die Anschlussbedingungen für unabhängige Produzenten fest. Er kann in Einzelfällen die Vergütung angemessen reduzieren, wenn zwischen Übernahmepreis und Produktionskosten ein offensichtliches Missverhältnis besteht.
+###### Artikel 12 Elektrische Energie
 
-<sup>3</sup> Der Regierungsrat wird ermächtigt, bei Bedarf einen Ausgleichsfonds zu schaffen, um einzelne Unternehmungen der öffentlichen Energieversorgung zu entschädigen, wenn sie überproportional elektrische Energie von unabhängigen Produzenten übernehmen müssen. Der Fonds wird von allen Unternehmen gespiesen, die im Kanton Uri elektrische Energie produzieren, übertragen und verteilen. Massgeblich hiefür ist deren Anteil an der Energieproduktion, ‑verteilung und ‑übertragung im Kanton Uri. Das Nähere ordnet der Regierungsrat in einem Reglement.
+<sup>1</sup> Gebäude und Anlagen sowie damit zusammenhängende Ausstattungen und Ausrüstungen sind so zu planen und auszuführen, dass die Elektrizität sparsam und effizient genutzt wird.
 
-###### Artikel 12 Gemeinschaftsanlagen
+<sup>2</sup> Der Landrat regelt die Einzelheiten, insbesondere die Anforderungen an den Elektrizitätsverbrauch der Beleuchtung in einer Verordnung und passt diese dem Stand der Technik an.
 
-<sup>1</sup> Der Kanton kann im Verfahren der Richtplanung, die Gemeinden im Verfahren der Nutzungsplanung Gebiete bezeichnen, in denen die Erschliessung durch einen bestimmten Energieträger vorgesehen ist beziehungsweise gemeinschaftliche Energieanlagen vorgeschrieben sind.
+###### Artikel 13 Nutzung der Sonnenenergie bei Gebäuden \*
 
-<sup>2</sup> Für Quartier- und Quartiergestaltungspläne bleibt Artikel 31 Absatz 3 des kantonalen Baugesetzes (RB 40.1111) vorbehalten.
+<sup>1</sup> An Neubauten sowie Erweiterungen von bestehenden Gebäuden ab einer minimalen anrechenbaren Gebäudefläche ist eine Anlage zur Nutzung der Sonnenenergie, beispielsweise eine Photovoltaik- oder eine Solarthermieanlage, zu erstellen. \*
 
-# 4 Förderung
+<sup>2</sup> Wird das Dach eines Gebäudes ab einer minimalen anrechenbaren Gebäudefläche eingreifend saniert, muss das Gebäude mit einer Anlage zur Nutzung der Sonnenenergie, beispielsweise einer Photovoltaik- oder eine Solarthermieanlage, ausgerüstet werden. \*
 
-## 4.1 Beratung und Ausbildung
+<sup>3</sup> … \*
 
-###### Artikel 13 Information und Beratung
+<sup>4</sup> Der Landrat regelt die Einzelheiten in einer Verordnung. Er regelt insbesondere die minimale anrechenbare Gebäudefläche für die Anforderung zur Nutzung der Sonnenenergie sowie die Art und den Umfang der Anlage zur Nutzung der Sonnenenergie. Er berücksichtigt dabei die anrechenbare Gebäudefläche als Bemessungsgrundlage für die Anlagenleistung. \*
 
-<sup>1</sup> Der Kanton führt eine Energiefachstelle[^2].
+###### Artikel 14 Kälteerzeugung
 
-<sup>2</sup> Die Fachstelle informiert und berät in Zusammenarbeit mit privaten Organisationen die Öffentlichkeit und die Behörden über die Sicherung einer wirtschaftlichen und umweltverträglichen Energieversorgung, die Möglichkeiten einer sparsamen und rationellen Energienutzung sowie die Nutzung erneuerbarer Energien.
+<sup>1</sup> Neue ortsfeste Kälteerzeugungsanlagen für Gebäude, die zur Aufrechterhaltung des Komforts dienen, müssen mit Umgebungskälte aus der Umwelt ohne den Einsatz von Kältemaschinen (sogenanntes Freecooling) betrieben werden.
 
-<sup>3</sup> Sie ist die Kontaktstelle zum zuständigen Bundesamt[^3].
+<sup>2</sup> Wenn doch Kältemaschinen eingesetzt werden, müssen diese überwiegend mit vor Ort produzierter erneuerbarer elektrischer Energie betrieben werden.
 
-###### Artikel 14 Aus- und Weiterbildung
+<sup>3</sup> Der Landrat regelt die Einzelheiten sowie die Ausnahmen in einer Verordnung.
 
-<sup>1</sup> Der Kanton fördert und unterstützt die Aus- und Weiterbildung von Personen, die mit Aufgaben nach diesem Gesetz betraut sind.
+###### Artikel 15 Wärmenutzung bei Elektrizitätserzeugungsanlagen
 
-## 4.2 Förderungsinstrumente
+<sup>1</sup> Die Erstellung von Elektrizitätserzeugungsanlagen zur Notstromerzeugung sowie deren Betrieb für Probeläufe von höchstens 50 Stunden pro Jahr ist ohne Nutzung der im Betrieb entstehenden Wärme zulässig.
 
-###### Artikel 15 Förderungsprogramm
+<sup>2</sup> Die Erstellung von Elektrizitätserzeugungsanlagen mit fossilen Brennstoffen ist nur zulässig für Anlagen, die keine Verbindung zum öffentlichen Elektrizitätsverteilnetz haben und diese auch nicht mit verhältnismässigem Aufwand hergestellt werden kann.
 
-<sup>1</sup> Der Kanton kann Projekte und Anlagen in den Bereichen Forschung, Produktion, Nutzung, Verwendung und regionale Verteilung unterstützen. Er fördert namentlich Massnahmen zur sparsamen und rationellen Energienutzung im Zusammenhang mit erneuerbaren oder aus einheimischen Quellen stammenden Energieträgern und solche zum Zwecke der Abwärmenutzung.
+<sup>3</sup> Die Erstellung von Elektrizitätserzeugungsanlagen mit erneuerbaren Brennstoffen ist nur zulässig, wenn die im Betrieb entstehende Wärme fachgerecht und weitgehend genutzt wird.
 
-<sup>2</sup> Förderungswürdig sind Projekte, die innovativ sind, den Stand der Technik berücksichtigen und echte Chancen für die Kommerzialisierung bieten.
+###### Artikel 16 Vorbild öffentliche Hand
 
-<sup>3</sup> Der Regierungsrat erstellt ein Förderungsprogramm. Er bezeichnet darin die zu fördernden Energiebereiche und die Förderungsmassnahmen.
+<sup>1</sup> Für Bauten im Eigentum des Kantons werden die energetischen Anforderungen im Gebäudebereich erhöht.
 
-<sup>4</sup> Auf die Förderungsleistungen besteht kein Rechtsanspruch.
+<sup>2</sup> Die Wärmeversorgung für Bauten im Eigentum des Kantons wird bis im Jahr 2030 ohne fossile Brennstoffe und ohne ortsfeste elektrische Widerstandsheizungen realisiert.
 
-###### Artikel 16 Förderungsbeiträge
+<sup>3</sup> Der Landrat regelt die Einzelheiten in einer Verordnung.
 
-<sup>1</sup> Das Förderprogramm wird finanziert durch die zweckgebundenen Mittel des Bundes, durch allgemeine Staatsmittel des Kantons und durch freiwillige Beiträge Dritter.
+###### Artikel 17 Energieausweis für Gebäude
 
-<sup>2</sup> Im Rahmen der ordentlichen Finanzkompetenzen kann der Kanton einen Fonds äufnen, über den der Regierungsrat bestimmt.
+<sup>1</sup> Der Kanton führt einen Energieausweis für Gebäude ein.
 
-# 5 Organisation und Vollzug
+<sup>2</sup> Der Landrat regelt die anwendbaren Standards in einer Verordnung.
 
-## 5.1 Organisation
+###### Artikel 18 Heizungen im Freien
 
-###### Artikel 17 Regierungsrat
+<sup>1</sup> Heizungen im Freien sind ausschliesslich mit effizient eingesetzter erneuerbarer Energie oder nicht anders nutzbarer Abwärme zu betreiben.
 
-<sup>1</sup> Der Regierungsrat übt die Oberaufsicht über den Vollzug der Energiegesetzgebung aus.
+<sup>2</sup> Der Landrat regelt die Einzelheiten und die Ausnahmen in einer Verordnung.
 
-<sup>2</sup> Er kann private Organisationen zum Vollzug beiziehen.
+###### Artikel 19 Beheizte baubewilligungspflichtige Freiluftbäder
 
-###### Artikel 18 Zuständige Direktion
+<sup>1</sup> Der Bau neuer und die Sanierung bestehender beheizter baubewilligungspflichtiger Freiluftbäder sowie der Ersatz und die wesentliche Änderung der technischen Einrichtungen zu deren Beheizung sind nur zulässig, wenn sie ausschliesslich mit erneuerbarer Energie oder mit nicht anderweitig nutzbarer Abwärme betrieben werden.
 
-<sup>1</sup> Die zuständige Direktion[^4] übt die unmittelbare Aufsicht über den Vollzug der Energiegesetzgebung aus und ist zuständig für den Vollzug, soweit dieses Gesetz oder die besondere Gesetzgebung nichts anderes bestimmt. Sie erfüllt diese Aufgabe durch das zuständige Amt[^5].
+<sup>2</sup> Beim Bau neuer, der Sanierung bestehender oder bei neu beheizten baubewilligungspflichtigen Freiluftbädern sind diese zur Verminderung der Wärmeverluste durch eine Abdeckung auszurüsten.
 
-<sup>2</sup> Die zuständige Direktion[^6] ist die zuständige Behörde im Sinne der Bundesgesetzgebung, soweit diese oder das kantonale Recht nichts anderes bestimmt.
+<sup>3</sup> Der Landrat regelt die Einzelheiten sowie die Ausnahmen in einer Verordnung.
 
-## 5.2 Vollzug
+###### Artikel 20 Grundsatz Gebäudeautomation
 
-###### Artikel 19 Ausführungsrecht
+<sup>1</sup> Im Hinblick auf einen möglichst tiefen Energieverbrauch sind neu erstellte Bauten mit Einrichtungen zur Gebäudeautomation auszurüsten, soweit es technisch möglich und wirtschaftlich sinnvoll ist.
 
-<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einem Reglement. Er bestimmt, wie die Einhaltung der Vorschriften zu überwachen ist, und bezeichnet die für die Bewilligungen nach diesem Gesetz zuständigen Behörden.
+<sup>2</sup> Der Landrat regelt das Verfahren und die Einzelheiten in einer Verordnung.
 
-<sup>2</sup> Er ergänzt die Vorschriften über die Förderung und die finanzielle Unterstützung im Energiebereich und führt sie näher aus.
+###### Artikel 21 Betriebsoptimierung
 
-###### Artikel 20 Auskunftspflicht
+<sup>1</sup> In Nichtwohnbauten ist innerhalb drei Jahren nach Inbetriebsetzung und danach periodisch eine Betriebsoptimierung für die Gewerke Heizung, Lüftung, Klima, Kälte, Sanitär, Elektro und Gebäudeautomation vorzunehmen.
 
-<sup>1</sup> Der Kanton und die Gemeinden sind ermächtigt, Erhebungen über den Energieverbrauch anzustellen.
+<sup>2</sup> Die auf dem Kantonsgebiet tätigen Energieversorgungsunternehmen sind verpflichtet, der zuständigen Behörde die zur Umsetzung dieses Artikels notwendigen Daten zu liefern.
+
+<sup>3</sup> Der Landrat regelt das Verfahren und die Einzelheiten in einer Verordnung.
+
+###### Artikel 22 Kantonale Energieplanung
+
+<sup>1</sup> Die kantonale Energieplanung ist Sache des Regierungsrats.
+
+<sup>2</sup> Der Kanton führt eine Energieplanung. Diese enthält eine Beurteilung des aktuellen Bedarfs und Angebots an Energie im Kanton, liefert im Bereich der Energieversorgung und Energienutzung die Entscheidungsgrundlagen für Massnahmen der Raumplanung sowie der Projektierung von Anlagen und dient den Gemeinden als Grundlage für ihre Energieplanung.
+
+<sup>3</sup> Die Gemeinden und die in der Energieversorgung tätigen Unternehmen sind zur Mitwirkung an der Energieplanung verpflichtet. Sie sind rechtzeitig anzuhören und liefern, wie die Verbraucherinnen und Verbraucher, dem Kanton die für die Energieplanung erforderlichen Auskünfte.
+
+# 4 Mobilität
+
+###### Artikel 23 Energieeffizienz in der Mobilität
+
+<sup>1</sup> Zur Erreichung der Ziele gemäss Artikel 2 kann der Kanton Regelungen im Bereich der Mobilität erlassen. Namentlich können dies Massnahmen im Bereich der Verkehrsinfrastruktur sowie der energieeffizienten und CO<sub>2</sub>-armen Mobilität sein.
+
+###### Artikel 24 Ladeinfrastruktur für Elektrofahrzeuge
+
+<sup>1</sup> In Neubauten oder bei eingreifender Sanierung von Parkplätzen sind diese angemessen für die Ladung von Elektrofahrzeugen vorzubereiten.
+
+<sup>2</sup> Der Landrat regelt die Einzelheiten in einer Verordnung.
+
+# 5 Beratung und Förderung
+
+###### Artikel 25 Förderprogramm
+
+<sup>1</sup> Der Kanton kann Projekte und Anlagen in den Bereichen Forschung, Produktion, Nutzung und regionale Verteilung unterstützen. Er fördert namentlich Massnahmen zur sparsamen und effizienten Energienutzung im Zusammenhang mit erneuerbaren oder aus einheimischen Quellen stammenden erneuerbaren Energieträgern und solche zum Zwecke der Abwärmenutzung.
+
+<sup>2</sup> Der Regierungsrat erstellt ein Förderprogramm. Er bezeichnet darin die zu fördernden Energiebereiche und die Fördermassnahmen.
+
+<sup>3</sup> Auf die Förderleistungen besteht kein Rechtsanspruch.
+
+###### Artikel 26 Finanzierung
+
+<sup>1</sup> Das Förderprogramm wird finanziert durch Mittel des Bundes, durch allgemeine Staatsmittel des Kantons und durch Beiträge Dritter.
+
+<sup>2</sup> Der Kanton kann einen Fonds äufnen, über den der Regierungsrat bestimmt.
+
+###### Artikel 27 Energiefachstelle
+
+<sup>1</sup> Der Kanton führt eine Energiefachstelle[^1].
+
+<sup>2</sup> Die Energiefachstelle informiert und berät Behörden, Fachleute und Private über:
+
+- a) die Sicherung einer wirtschaftlichen und umweltverträglichen Energieversorgung
+- b) die Möglichkeiten sparsamer und effizienter Energienutzung
+- c) die Nutzung erneuerbarer Energie
+- d) Vollzugsfragen
+
+<sup>3</sup> Sie erfüllt im Weiteren ihr durch die Gesetzgebung zugewiesene Aufgaben.
+
+<sup>4</sup> Sie ist die Kontaktstelle zum zuständigen Bundesamt[^2].
+
+# 6 Energieversorgung
+
+###### Artikel 28 Versorgung mit elektrischer Energie
+
+<sup>1</sup> Für Elektrizitätsverteilnetze, die mit 50 Hertz Wechselstrom betrieben werden, gilt das Stromversorgungsgesetz des Bundes. Der Landrat regelt dessen Vollzug in einer Verordnung.
+
+###### Artikel 29 Eigene Anlagen, Beteiligung
+
+<sup>1</sup> Kanton, Gemeinden und Korporationen können im Rahmen des Bundesrechts Energieanlagen selbst erstellen, betreiben und die dort produzierte Energie zu Marktpreisen verkaufen. Sie können sich an solchen Energieversorgungsunternehmen beteiligen und die erforderlichen Zusammenarbeitsverträge abschliessen.
+
+<sup>2</sup> Der Landrat beschliesst die Errichtung eigener kantonaler Anlagen oder Unternehmen und entscheidet über die Beteiligung des Kantons an Unternehmen der Energieversorgung. Vorbehalten bleiben die Finanzkompetenzen gemäss Verfassung des Kantons Uri (RB 1.1101), soweit nicht die spezialgesetzlichen Bestimmungen des Gewässernutzungsgesetzes (RB 40.4101) zur Anwendung gelangen.
+
+<sup>3</sup> Der Regierungsrat regelt die Organisation und den Betrieb kantonaler Anlagen, trifft die entsprechenden Vereinbarungen und beschliesst die damit verbundenen Ausgaben.
+
+# 7 Organisation und Vollzug
+
+###### Artikel 30 Regierungsrat
+
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über den Vollzug der Energiegesetzgebung aus.
+
+<sup>2</sup> Der Regierungsrat vollzieht dieses Gesetz. Er erlässt dazu die erforderlichen Bestimmungen in einem Reglement. Er bestimmt, wie die Einhaltung der Vorschriften zu überwachen ist, und bezeichnet die für die Bewilligungen nach diesem Gesetz zuständigen Behörden.
+
+<sup>3</sup> Er kann Aufgaben auf die Gemeinden übertragen und Dritte zum Vollzug beiziehen.
+
+<sup>4</sup> Er kann Normen, Richtlinien und Empfehlungen von Fachorganisationen oder der Konferenz Kantonaler Energiedirektoren (EnDK) für verbindlich erklären.
+
+###### Artikel 31 Zuständige Direktion
+
+<sup>1</sup> Die zuständige Direktion[^3] übt die unmittelbare Aufsicht über den Vollzug der Energiegesetzgebung aus und ist verantwortlich für den Vollzug, soweit nichts anderes bestimmt ist.
+
+<sup>2</sup> Die zuständige Direktion ist die zuständige Behörde im Sinne der Bundesgesetzgebung, soweit diese oder das kantonale Recht nichts anderes bestimmt.
+
+###### Artikel 32 Auskunftspflicht
+
+<sup>1</sup> Der Kanton und die Gemeinden sind ermächtigt, Erhebungen über den Energieverbrauch und die Energieproduktion anzustellen.
 
 <sup>2</sup> Den zuständigen Behörden sind die notwendigen Unterlagen zur Verfügung zu stellen, und es ist ihnen während der üblichen Arbeitszeit der Zutritt zu den Bauten und Anlagen zu ermöglichen.
 
-###### Artikel 21 Gebühren
+# 8 Schlussbestimmungen
 
-<sup>1</sup> Für Bewilligungen, Kontrollen und besondere Dienstleistungen der Behörden werden entsprechend dem tatsächlichen Aufwand Gebühren erhoben. Die kantonalen Gebühren richten sich nach den Bestimmungen der Gebührenverordnung (RB 3.2512) und des Gebührenreglements (RB 3.2521).
+###### Artikel 33 Rechtspflege
 
-<sup>2</sup> Die Informations- und Beratungstätigkeiten der Energiefachstelle sind grundsätzlich gebührenfrei.
+<sup>1</sup> Die Rechtspflege richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-# 6 Schlussbestimmungen
+###### Artikel 34 Strafbestimmungen
 
-###### Artikel 22 Rechtspflegeverfahren
+<sup>1</sup> Wer den Bestimmungen und Ausführungsvorschriften des 3. und 4. Abschnitts dieses Gesetzes oder den darauf gestützten Vorschriften vorsätzlich zuwiderhandelt, wird mit Busse bis zu 40'000 Franken bestraft.
 
-<sup>1</sup> Das Verwaltungsverfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
+<sup>2</sup> Das Strafverfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-<sup>2</sup> Streitigkeiten im Zusammenhang mit der Abrechnung der Heiz- und Warmwasserkosten beurteilt der Zivilrichter. Bei Mietverhältnissen gilt das Anfechtungsverfahren nach Mietrecht.
-
-###### Artikel 23 Strafbestimmungen
-
-<sup>1</sup> Wer den Bestimmungen und Ausführungsvorschriften des 2. Kapitels dieses Gesetzes oder den darauf gestützten Vorschriften vorsätzlich zuwiderhandelt, wird mit Busse oder Haft bestraft.
-
-<sup>2</sup> Erfolgt die Widerhandlung aus Gewinnsucht, so ist der Richter an den Höchstbetrag der Busse nicht gebunden.
-
-<sup>3</sup> Die Strafe kann für sich oder neben Massnahmen des Verwaltungszwanges angeordnet werden.
-
-###### Artikel 24 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz unterliegt der Volksabstimmung. Der Regierungsrat bestimmt, wann es in Kraft tritt[^7].
-
-AB 12.03.1999
+2026-16
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
 |---|---|---|---|---|
-| 18.04.1999 | 01.01.2000 | Erlass | Erstfassung | AB 12.03.1999 |
+| 22.10.2023 | 01.10.2026 | Erlass | Erstfassung | 2026-16 |
+| 08.03.2026 | 01.10.2026 | Artikel 13 | Titel geändert | 2026-19 |
+| 08.03.2026 | 01.10.2026 | Artikel 13 Abs. 1 | geändert | 2026-19 |
+| 08.03.2026 | 01.10.2026 | Artikel 13 Abs. 2 | geändert | 2026-19 |
+| 08.03.2026 | 01.10.2026 | Artikel 13 Abs. 3 | aufgehoben | 2026-19 |
+| 08.03.2026 | 01.10.2026 | Artikel 13 Abs. 4 | geändert | 2026-19 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 18.04.1999 | 01.01.2000 | Erstfassung | AB 12.03.1999 |
+| Erlass | 22.10.2023 | 01.10.2026 | Erstfassung | 2026-16 |
+| Artikel 13 | 08.03.2026 | 01.10.2026 | Titel geändert | 2026-19 |
+| Artikel 13 Abs. 1 | 08.03.2026 | 01.10.2026 | geändert | 2026-19 |
+| Artikel 13 Abs. 2 | 08.03.2026 | 01.10.2026 | geändert | 2026-19 |
+| Artikel 13 Abs. 3 | 08.03.2026 | 01.10.2026 | aufgehoben | 2026-19 |
+| Artikel 13 Abs. 4 | 08.03.2026 | 01.10.2026 | geändert | 2026-19 |
 
-[^1]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
-[^2]: Amt für Energie; siehe Organisationsreglement (RB 2.3322).
-[^3]: Bundesamt für Energie.
-[^4]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
-[^5]: Amt für Energie; siehe Organisationsreglement (RB 2.3322).
-[^6]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
-[^7]: Vom Regierungsrat in Kraft gesetzt am 1. Januar 2000.
+[^1]: Amt für Energie; siehe Organisationsreglement (RB 2.3322).
+[^2]: Bundesamt für Energie.
+[^3]: Baudirektion; siehe Organisationsreglement (RB 2.3322).
