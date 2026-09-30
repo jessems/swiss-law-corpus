@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Verordnung vom 2. Juli 2008 über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV)"
 short: "WV"
 lang: "de"
-version: "2026-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20260601/de/xml/fedlex-data-admin-ch-eli-cc-2008-767-20260601-de-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2008-767-20261001-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Waffen, Waffenzubehör und Munition
 
 (Waffenverordnung, WV)
 
-vom 2. Juli 2008 (Stand am 1. Juni 2026)
+vom 2. Juli 2008 (Stand am 1. Oktober 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1316,55 +1316,53 @@ Anhang 3
 
 # Zugriffsrechte
 
-A = Abfrage online
+- A = Abfrage online
+- Aa = Abfrage online bis 10 Jahre nach Vernichtung der Waffe
+- B = Bearbeiten
+- leer = kein Zugriff
 
-Aa = Abfrage online bis 10 Jahre nach Vernichtung der Waffe
+# Bundesbehörden
 
-B = Bearbeiten
-
-leer = kein Zugriff
-
-## Bundesbehörden
-
-### Kriminalprävention und Direktionsstab fedpol
+## Kriminalprävention und Direktionsstab fedpol
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Informationssystem nach Art. 32*a* Abs. 3 WG |
 |---|---|---|---|---|---|---|---|
 | Datenschutzberater/in | A | A | A | A | A | A | A |
 
-### Polizeisysteme und Identifikation fedpol
+## Polizeisysteme und Identifikation fedpol
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Informationssystem nach Art. 32*a* Abs. 3 WG |
 |---|---|---|---|---|---|---|---|
 | Zentralstelle Waffen | B | B | B | B | B | B | Aa |
 | Zentralstelle Explosivstoffe |  |  | A | A |  |  |  |
 
-### Informatik-Leistungserbringer fedpol
+## Informatik-Leistungserbringer fedpol
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Informationssystem nach Art. 32*a* Abs. 3 WG |
 |---|---|---|---|---|---|---|---|
 | Projektleiter/in und <br>Systemadministratoren/ Systemadministratorinnen | A | A | A | A | A | A | A |
 
-### Bundeskriminalpolizei fedpol
+## Bundeskriminalpolizei fedpol
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Informationssystem nach Art. 32*a* Abs. 3 WG |
 |---|---|---|---|---|---|---|---|
 | Abteilung Ermittlungen Spezialeinsätze | A |  | A | A |  | A | A |
 
-### Internationale Polizeikooperation fedpol
+## Internationale Polizeikooperation fedpol
 
-|  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Informationssystem nach Art. 32*a* Abs. 3 WG |
+|  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Informationssystem nach Artikel 32*a* Absatz 3 WG |
 |---|---|---|---|---|---|---|---|
 | Einsatzzentrale | A |  | A | A |  | A | A |
+| SIRENE-Büro | A |  | A |  |  |  | A |
 
-### Bundesamt für Zoll und Grenzsicherheit
+## Bundesamt für Zoll und Grenzsicherheit
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Informationssystem nach Art. 32*a* Abs. 3 WG |
 |---|---|---|---|---|---|---|---|
 | Grenzwachtkorps | A |  | A | A | A |  | Aa |
 | Zollfahndung | A |  | A | A | A |  |  |
 
-### Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
+## Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Informationssystem nach Art. 32*a* Abs. 3 WG |
 |---|---|---|---|---|---|---|---|
@@ -1372,7 +1370,7 @@ leer = kein Zugriff
 | Führungsstab der Armee |  |  | A | A |  |  | A |
 | Informations- und Objektsicherheit |  |  | A | A |  |  | A |
 
-### Kantonale Behörden
+## Kantonale Behörden
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Informationssystem nach Art. 32*a* Abs. 3 WG |
 |---|---|---|---|---|---|---|---|
