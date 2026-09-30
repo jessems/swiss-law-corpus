@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2026-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/3565/show_as_json"
+version: "2026-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/3653/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Strafgesetzbuch
 
 (EGStGB)
 
-vom 12.05.2016 (Stand 01.02.2026)
+vom 12.05.2016 (Stand 01.10.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -157,7 +157,54 @@ verordnet:[^1]
 
 <sup>4</sup> Der Dienstchef erlässt in einer Weisung, welche Kompetenzen er an seine Vertreter delegiert.
 
-<sup>5</sup> Aufgaben im Zusammenhang mit dem Straf- und Massnahmenvollzug kann er an öffentliche oder private Instanzen übertragen.
+<sup>5</sup> Er kann öffentliche oder private Einrichtungen (nachfolgend: die Beauftragten) mit Aufgaben im Zusammenhang mit dem Straf- und Massnahmenvollzug betrauen, insbesondere in den Bereichen Gesundheit, Betreuung, Sicherheit und Transport. \*
+
+###### Art. 15a \* Leistungsauftrag mit Beauftragten und Zwangsmassnahmen
+
+<sup>1</sup> Die Dienststelle legt in einem Leistungsauftrag die Pflichten, Verantwortlichkeiten und Befugnisse der Beauftragten, die Finanzierungsmodalitäten, die Indikatoren für die periodischen Überprüfungen und die Sanktionen fest und bestimmt insbesondere, welche Zwangsmassnahmen von den Beauftragten angewandt werden und im konkreten Fall zulässig sind.
+
+<sup>2</sup> Die Beauftragten müssen über die erforderlichen Fachkenntnisse verfügen. Sie müssen einer Sicherheitsprüfung unterzogen werden.
+
+<sup>3</sup> Unter Wahrung der Verhältnismässigkeit und wenn es für die Erfüllung ihrer Aufgaben unbedingt erforderlich ist, der beabsichtigte Zweck nicht auf andere Weise erreicht werden kann und unter Vorbehalt von Absatz 1 können die Beauftragten physische Zwangsmassnahmen anwenden, insbesondere:
+
+- a) gegen eine renitente oder gewalttätige inhaftierte Person;
+- b) um die Fluchtgefahr oder die Flucht einer inhaftierten Person zu verhindern und um sie festzunehmen;
+- c) gegen Personen, die sich unbefugt auf dem Gelände einer Anstalt aufhalten, versuchen, in die Anstalt einzudringen oder eine inhaftierte Person zu befreien, oder die sich gewalttätig verhalten.
+
+<sup>4</sup> Bei der Anwendung von physischen Zwangsmassnahmen:
+
+- a) gelten Hand- und Fussfesseln sowie Diensthunde als zulässige Hilfsmittel;
+- b) gelten Schlagstöcke, Abwehrstöcke und Reizstoffe als zulässige Waffen;
+- c) sind Hilfsmittel, insbesondere Integralhelme und Mundknebel, sowie Techniken zur Anwendung von physischer Gewalt, welche die Atemwege beeinträchtigen können, verboten.
+
+<sup>5</sup> Der Staatsrat kann die in Absatz 4 aufgeführte Liste der zulässigen Hilfsmittel und Waffen, die in ihrer Art und Wirkung ähnlich sind, mittels Verordnung erweitern.
+
+###### Art. 15b \* Pflichten der Beauftragten und Aufsicht
+
+<sup>1</sup> Die Beauftragten sind verpflichtet, die eidgenössische und kantonale Gesetzgebung zu beachten, und unterstehen der Aufsicht der betroffenen Dienststellen.
+
+<sup>2</sup> In dem für diese Aufsicht erforderlichen Umfang und ohne von allfälligen Geheimhaltungspflichten entbunden werden zu müssen, sind die Beauftragten verpflichtet:
+
+- a) den betroffenen Dienststellen jederzeit Zugang zu den Akten und den erforderlichen Informationen sowie zu den Standorten und Räumlichkeiten zu gewähren;
+- b) den betroffenen Dienststellen Auskünfte über den Betrieb, die Leistungen und die Qualität zu erteilen;
+- c) die Dienststelle unverzüglich über alle besonderen Vorkommnisse im Zusammenhang mit der übertragenen Aufgabe zu informieren, insbesondere über Mängel oder Versäumnisse;
+- d) der Dienststelle jede Änderung der relevanten gesetzlichen Anforderungen im Zusammenhang mit dem Abschluss des Leistungsauftrags zu melden.
+
+<sup>3</sup> Personen, die von den Beauftragten angestellt werden und befugt sind, Sicherheitsmassnahmen und Disziplinarstrafen anzuordnen und umzusetzen sowie physische Zwangsmassnahmen anzuwenden, müssen über eine anerkannte Ausbildung im Sicherheitsbereich verfügen und sich regelmässig weiterbilden. Der Leistungsauftrag legt die erforderlichen Anforderungen und Vorschriften fest.
+
+<sup>4</sup> Die Dienststelle überprüft regelmässig, ob die Beauftragten die gesetzlichen Anforderungen erfüllen und qualitativ hochstehende Leistungen erbringen.
+
+###### Art. 15c \* Informationsaustausch und Datenverarbeitung
+
+<sup>1</sup> Der Kanton und die Beauftragten können Informationen, einschliesslich Personendaten und besonders schützenswerter Personendaten, austauschen, um die öffentliche Sicherheit sowie die Einweisung und Betreuung einer Person, die sich im Straf- oder Massnahmenvollzug befindet, zu gewährleisten.
+
+<sup>2</sup> Die Angestellten im Sinne des Gesetzes über das Personal des Staates Wallis (kGPers) und die Mitglieder der Behörden sind von ihrem Amtsgeheimnis entbunden.
+
+<sup>3</sup> Gesundheitsfachpersonen sind gemäss den Bedingungen des Gesundheitsgesetzes (GG) vom Berufsgeheimnis entbunden.
+
+<sup>4</sup> Die Beauftragten dürfen die Daten verarbeiten, die zur Erfüllung ihrer Aufgaben erforderlich sind, einschliesslich Personendaten und besonders schützenswerter Personendaten einer Person, die sich im Straf- oder Massnahmenvollzug befindet.
+
+<sup>5</sup> Personendaten und besonders schützenswerte Daten werden gemäss eidgenössischer und kantonaler Datenschutzgesetzgebung bearbeitet.
 
 ###### Art. 16 Für die Bewährungshilfe zuständige Behörde a) Organisation
 
@@ -910,12 +957,20 @@ CSW BO/Abl. 24/2016, 40/2017
 | 12.09.2024 | 01.01.2025 | Art. 86e | eingefügt | RO/AGS 2024-137 |
 | 11.09.2025 | 01.02.2026 | Art. 25 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2026-011 |
 | 11.09.2025 | 01.02.2026 | Art. 26 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2026-011 |
+| 12.03.2026 | 01.10.2026 | Art. 15 Abs. 5 | geändert | RO/AGS 2026-111 |
+| 12.03.2026 | 01.10.2026 | Art. 15a | eingefügt | RO/AGS 2026-111 |
+| 12.03.2026 | 01.10.2026 | Art. 15b | eingefügt | RO/AGS 2026-111 |
+| 12.03.2026 | 01.10.2026 | Art. 15c | eingefügt | RO/AGS 2026-111 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 12.05.2016 | 01.01.2018 | Erstfassung | BO/Abl. 24/2016, 40/2017 |
+| Art. 15 Abs. 5 | 12.03.2026 | 01.10.2026 | geändert | RO/AGS 2026-111 |
+| Art. 15a | 12.03.2026 | 01.10.2026 | eingefügt | RO/AGS 2026-111 |
+| Art. 15b | 12.03.2026 | 01.10.2026 | eingefügt | RO/AGS 2026-111 |
+| Art. 15c | 12.03.2026 | 01.10.2026 | eingefügt | RO/AGS 2026-111 |
 | Art. 24a | 16.03.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-089 |
 | Art. 25 Abs. 2<sup>bis</sup> | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-011 |
 | Art. 26 Abs. 1<sup>bis</sup> | 15.06.2023 | 01.03.2024 | eingefügt | RO/AGS 2024-021 |
