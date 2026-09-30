@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordinanza del 19 giugno 1995 concernente l'approvazione del tipo di veicoli stradali (OATV)"
 short: "OATV"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20260101-it-xml-1.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20261001/it/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20261001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’approvazione del tipo <br>di veicoli stradali
 
 (OATV)
 
-del 19 giugno 1995 (Stato 1° gennaio 2026)
+del 19 giugno 1995 (Stato 1° ottobre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -71,7 +71,7 @@ Per i veicoli viene rilasciata una scheda tecnica invece di un’approvazione de
 
 <sup>1</sup> I veicoli e i telai importati per uso proprio sono esonerati dall’approvazione del tipo.[^20]
 
-<sup>1bis</sup> ...[^21]
+<sup>1bis</sup> …[^21]
 
 <sup>2</sup> Sono esonerati dall’approvazione del tipo i veicoli per i quali è disponibile un certificato di conformità UE.[^22]
 
@@ -288,7 +288,7 @@ Le prescrizioni e i documenti relativi agli esami sono retti da:
 
 <sup>2</sup> Il richiedente è responsabile dello stato conforme alla serie e del funzionamento sicuro dell’oggetto esaminato e, ove lo esiga il modulo d’iscrizione, anche dell’ancoraggio sicuro del carico.
 
-<sup>3</sup> Veicoli, telai e sistemi di veicoli devono essere presentati da una persona che sia in grado di fornire informazioni sugli aspetti tecnici e sull’equipaggiamento dell’oggetto. ...[^69]
+<sup>3</sup> Veicoli, telai e sistemi di veicoli devono essere presentati da una persona che sia in grado di fornire informazioni sugli aspetti tecnici e sull’equipaggiamento dell’oggetto. …[^69]
 
 ###### Art. 21[^70] Luogo dell’esame tecnico
 
@@ -401,15 +401,15 @@ L’Ufficio federale può decidere che i veicoli, le parti staccate di veicoli, 
 
 Se l’Ufficio federale constata che un tipo approvato non dà tutte le garanzie di sicurezza, può ordinare un richiamo o, in casi gravi, un divieto di vendita.
 
-# Capitolo 4: ...
+# Capitolo 4: …
 
-###### Art. 32 a 42[^91]
+###### Art. 32–42[^91]
 
 # Capitolo 5: Disposizioni penali[^92]
 
 ###### Art. 43[^93]
 
-###### Art. 44 ...[^94]
+###### Art. 44 …[^94]
 
 È punito con la multa, ove non siano applicabili disposizioni penali più severe:[^95]
 
@@ -533,11 +533,11 @@ Fakt GmbH<br>Grüntenstrasse 3–5<br>D-87751 Heimertingen
 
 Rappresentato da:<br>FAKT AG<br>Burstriet 11<br>9465 Salez
 
-Istituto federale di metrologia (METAS)<br>Lindenweg 50<br>3084 Wabern
+Fakt S.r.l.<br>Via Lithos 53<br>I-25086 Rezzato (BS)
 
 Berner Fachhochschule, Hochschule für Technik und Informatik Biel<br>Automobiltechnische Abteilung<br>Abgasprüfstelle<br>Gwerdtstrasse 5<br>2560 Nidau
 
-Associazione svizzera per la tecnica della saldatura (ASTS)<br>St. Alban-Rheinweg 222<br>4052 Basilea
+Associazione svizzera per la tecnica della saldatura (ASS)<br>St. Alban-Rheinweg 222<br>4052 Basel
 
 Swiss Safety Center AG<br>Industry Services<br>Richtistrasse 15<br>8304 Wallisellen
 

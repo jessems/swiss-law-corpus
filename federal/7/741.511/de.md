@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)"
 short: "TGV"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20260101-de-xml-1.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20261001/de/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20261001-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Typengenehmigung <br>von Strassenfahrzeugen
 
 (TGV)
 
-vom 19. Juni 1995 (Stand am 1. Januar 2026)
+vom 19. Juni 1995 (Stand am 1. Oktober 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -533,7 +533,7 @@ Fakt GmbH<br>Grüntenstrasse 3–5<br>D-87751 Heimertingen
 
 Vertreten durch:<br>FAKT AG<br>Burstriet 11<br>9465 Salez
 
-Eidgenössisches Institut für Metrologie (METAS)<br>Lindenweg 50<br>3084 Wabern
+Fakt S.r.l.<br>Via Lithos 53<br>I-25086 Rezzato (BS)
 
 Berner Fachhochschule, Hochschule für Technik und Informatik Biel<br>Automobiltechnische Abteilung<br>Abgasprüfstelle<br>Gwerdtstrasse 5<br>2560 Nidau
 
