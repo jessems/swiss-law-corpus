@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Verordnung vom 25. August 2004 über die Meldestelle für Geldwäscherei (MGwV)"
 short: "MGwV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2004-626-20240101-de-xml-4.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2004-626-20261001-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über die Meldestelle für Geldwäscherei
 
 (MGwV)
 
-vom 25. August 2004 (Stand am 1. Januar 2024)
+vom 25. August 2004 (Stand am 1. Oktober 2026)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 8*a* Absatz 5 und 41 Absatz 1 des Geldwäschereigesetzes vom 10. Oktober 1997[^1] (GwG) <br>sowie auf die Artikel 4 Absatz 1, 13 Absatz 1 und 15 des Bundesgesetzes vom 7. Oktober 1994[^2] über kriminalpolizeiliche Zentralstellen des Bundes (ZentG),[^3]
+gestützt auf die Artikel 8*a* Absatz 5, 23 Absatz 7 und 41 Absatz 1 des Geldwäschereigesetzes vom 10. Oktober 1997[^1] (GwG) <br>sowie auf die Artikel 4 Absatz 1, 13 Absatz 1 und 15 des Bundesgesetzes vom 7. Oktober 1994[^2] über kriminalpolizeiliche Zentralstellen des Bundes (ZentG),[^3]
 
 verordnet:
 
@@ -34,138 +34,146 @@ Die Meldestelle für Geldwäscherei (Meldestelle) hat folgende Aufgaben:
 
 - a. Sie unterstützt die Strafverfolgungsbehörden in der Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität[^5] und der Terrorismusfinanzierung.
 - b. Sie agiert bei der Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität und der Terrorismusfinanzierung als nationale Meldestelle.
-- c. Sie sensibilisiert die Finanzintermediäre für die Problematik der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität und der Terrorismusfinanzierung.
+- c.[^6] Sie sensibilisiert die Finanzintermediäre sowie die Beraterinnen und Berater für die Problematik der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität und der Terrorismusfinanzierung.
 - d. Sie veröffentlicht einen anonymisierten statistischen Jahresbericht über die Entwicklung der Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität und der Terrorismusfinanzierung in der Schweiz.
 
 <sup>2</sup>
 
 Zur Erfüllung ihrer Aufgaben:
 
-- a.[^6]
+- a.[^7]
   nimmt sie Meldungen der folgenden Akteure entgegen und wertet sie aus:
   - 1. der Finanzintermediäre,
   - 2. der Selbstregulierungsorganisationen,
   - 3. der Aufsichtsorganisationen,
   - 4. der Eidgenössischen Finanzmarktaufsicht (FINMA),
   - 5. der Eidgenössischen Spielbankenkommission (ESBK),
-  - 6. der interkantonalen Aufsichts- und Vollzugsbehörde nach Artikel 105 des Geldspielgesetzes vom 29. September 2017[^7] (interkantonale Behörde),
-  - 6<sup>bis</sup>.[^8] des Zentralamts für Edelmetallkontrolle (Zentralamt),
+  - 6. der interkantonalen Aufsichts- und Vollzugsbehörde nach Artikel 105 des Geldspielgesetzes vom 29. September 2017[^8] (interkantonale Behörde),
+  - 6<sup>bis</sup>.[^9] des Zentralamts für Edelmetallkontrolle (Zentralamt),
   - 7. der Händlerinnen und Händler nach Artikel 8*a* GwG,
-  - 8.[^9] der Revisionsunternehmen der Händlerinnen und Händler nach Artikel 15 GwG;
+  - 8.[^10] der Revisionsunternehmen der Händlerinnen und Händler nach Artikel 15 GwG,
+  - 9.[^11] der Beraterinnen oder der Berater nach Artikel 2 Absätze 3<sup>bis</sup> und 3<sup>ter</sup> GwG,
+  - 10.[^12] der kantonalen Aufsichtsbehörden nach Artikel 22*b* GwG;
 - b. führt sie Abklärungen zu den gemeldeten Vorgängen durch;
-- c.[^10] entscheidet sie, ob und welche der gemeldeten Informationen an die Strafverfolgungsbehörden des Bundes und der Kantone übermittelt werden;
+- c.[^13] entscheidet sie, ob und welche der gemeldeten Informationen an die Strafverfolgungsbehörden des Bundes und der Kantone übermittelt werden;
 - d. tauscht sie auf nationaler und internationaler Ebene Informationen über die Geldwäscherei, deren Vortaten, die organisierte Kriminalität und die Terrorismusfinanzierung aus;
-- e.[^11] betreibt sie ein eigenes Informationssystem zur Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität und der Terrorismusfinanzierung;
-- f.[^12] wertet sie die Daten über die Geldwäscherei, deren Vortaten, die organisierte Kriminalität und die Terrorismusfinanzierung aus und erstellt dazu anonymisierte Statistiken, die es ihr erlauben, operationelle und strategische Analysen durchzuführen;
-- g.[^13] nimmt sie Informationen von Personen und Institutionen nach Artikel 7 des Bundesgesetzes vom 18. Dezember 2015[^14] über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen (SRVG) entgegen.
+- d<sup>bis</sup>.[^14] tauscht sie auf nationaler Ebene die Informationen, die für die Anwendung des GwG und des Embargogesetzes vom 22. März 2002[^15] (EmbG) erforderlich sind, mit dem Staatssekretariat für Wirtschaft (SECO) aus;
+- e.[^16] betreibt sie ein eigenes Informationssystem zur Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität und der Terrorismusfinanzierung;
+- f.[^17] wertet sie die Daten über die Geldwäscherei, deren Vortaten, die organisierte Kriminalität und die Terrorismusfinanzierung aus und erstellt dazu anonymisierte Statistiken, die es ihr erlauben, operationelle und strategische Analysen durchzuführen;
+- g.[^18] nimmt sie Informationen von Personen und Institutionen nach Artikel 7 des Bundesgesetzes vom 18. Dezember 2015[^19] über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen (SRVG) entgegen.
 
-# 2. Kapitel: Bearbeitung von Meldungen und Informationen[^15]
+# 2. Kapitel: Bearbeitung von Meldungen und Informationen[^20]
 
 ## 1. Abschnitt: Registrierung
 
-###### Art. 2[^16] Herkunft der Daten
+###### Art. 2[^21] Herkunft der Daten
 
-Die Meldestelle bearbeitet Meldungen und Informationen nach:[^17]
+Die Meldestelle bearbeitet Meldungen und Informationen nach:[^22]
 
-- a.[^18] den Artikeln 9 Absatz 1 und 11*a* GwG sowie 305<sup>ter</sup> Absatz 2 des Strafgesetzbuches[^19] (StGB) von Finanzintermediären;
-- a<sup>bis</sup>.[^20] Artikel 9*b*GwG von Finanzintermediären;
+- a.[^23] den Artikeln 9 Absatz 1 und 11*a* GwG sowie 305<sup>ter</sup> Absatz 2 des Strafgesetzbuches[^24] (StGB) von Finanzintermediären;
+- a<sup>bis</sup>.[^25] Artikel 9*b*GwG von Finanzintermediären;
 - b. Artikel 27 Absatz 4 GwG von Selbstregulierungsorganisationen;
-- c.[^21]
+- c.[^26]
   Artikel 16 Absatz 1 GwG, wenn sie erstattet werden:
   - 1. von der FINMA,
   - 2. von den Aufsichtsorganisationen,
   - 3. von der ESBK,
   - 4. von der interkantonalen Behörde,
   - 5. vom Zentralamt;
-- d.[^22] den Artikeln 9 Absatz 1<sup>bis</sup> und 15 Absatz 5 GwG von Händlerinnen und Händlern sowie von deren Revisionsunternehmen;
-- e.[^23] Artikel 7 Absätze 1 und 2 SRVG[^24].
+- d.[^27] den Artikeln 9 Absatz 1<sup>bis</sup>, 11*a* Absatz 1 und 15 Absatz 5 GwG von Händlerinnen und Händlern sowie von deren Revisionsunternehmen;
+- d<sup>bis</sup>.[^28] den Artikeln 9 Absatz 1<sup>ter</sup> und 11*a* GwG von Beraterinnen und Beratern;
+- d<sup>ter</sup>.[^29] Artikel 9*b*GwG von Beraterinnen und Beratern;
+- d<sup>quater</sup>.[^30] Artikel 22*b* Absatz 2 GwG von kantonalen Aufsichtsbehörden;
+- e.[^31] Artikel 7 Absätze 1 und 2 SRVG[^32].
 
-###### Art. 3[^25] Analyse der Meldungen
+###### Art. 3[^33] Inhalt der Meldungen[^34]
 
 <sup>1</sup>
 
-Meldungen nach Artikel 2 Buchstaben a, b und c müssen enthalten:[^26]
+Meldungen von Finanzintermediären, die gestützt auf Artikel 9 Absatz 1 und 11*a* GwG sowie 305<sup>ter</sup> Absatz 2 StGB[^35] erfolgen, müssen enthalten:[^36]
 
-- a. den Namen des Finanzintermediärs, der Behörde oder der Organisation, von dem oder der die Meldung stammt, jeweils unter Angabe einer Telefonnummer, unter der die zuständige Person direkt erreicht werden kann;
-- b. die Behörde oder die Organisation gemäss Artikel 12 GwG oder Artikel 43*a* des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^27] welche den Finanzintermediär beaufsichtigt;
+- a.[^37] den Namen des meldenden Finanzintermediärs und eine Telefonnummer, unter der die zuständige Person direkt erreicht werden kann;
+- b.[^38] die Behörde oder die Organisation gemäss Artikel 12 GwG oder Artikel 43*a* des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^39], welche den Finanzintermediär beaufsichtigt;
 - c. die zur Identifikation der Vertragspartei des Finanzintermediärs erforderlichen Angaben nach Massgabe von Artikel 3 GwG;
 - d. die zur Identifikation der wirtschaftlich berechtigten Person erforderlichen Angaben nach Massgabe von Artikel 4 GwG;
 - e. Angaben zu weiteren Personen, die zeichnungsberechtigt oder zur Vertretung der Vertragspartei des Finanzintermediärs befugt sind;
 - f. involvierte Vermögenswerte zum Zeitpunkt der Meldung, einschliesslich des aktuellen Kontostands;
 - g. eine möglichst genaue Darlegung der Geschäftsbeziehung, einschliesslich der Darlegung von deren Art und Zweck sowie der Nummer und des Datums der Eröffnung der betroffenen Geschäftsbeziehung;
-- h. eine möglichst genaue Darlegung und Dokumentierung der Verdachtsmomente, auf die sich die Meldung stützt, einschliesslich der Dokumentation verdächtiger Transaktionen mittels Kontoauszügen und Detailbelegen und allfälliger Verbindungen zu weiteren Geschäftsbeziehungen gemäss Artikel 9 GwG respektive Artikel 305<sup>ter</sup> Absatz 2 StGB[^28], sowie das Ergebnis der getroffenen Abklärungen nach Artikel 6 GwG.
+- h. eine möglichst genaue Darlegung und Dokumentierung der Verdachtsmomente, auf die sich die Meldung stützt, einschliesslich der Dokumentation verdächtiger Transaktionen mittels Kontoauszügen und Detailbelegen und allfälliger Verbindungen zu weiteren Geschäftsbeziehungen gemäss Artikel 9 GwG respektive Artikel 305<sup>ter</sup> Absatz 2 StGB[^40], sowie das Ergebnis der getroffenen Abklärungen nach Artikel 6 GwG.
 
 <sup>1bis</sup>
 
-Informationen nach Artikel 2 Buchstabe a<sup>bis</sup> müssen die Informationen und Dokumente nach Absatz 1 Buchstaben a und c–g sinngemäss enthalten. Zusätzlich müssen sie enthalten:
+Meldungen von Finanzintermediären zum Abbruch der Geschäftsbeziehung, die gestützt auf Artikel 9*b* Absatz 3 GwG erfolgen, müssen die Informationen und Dokumente nach Absatz 1 Buchstaben a und c–g sinngemäss enthalten. Zusätzlich müssen sie enthalten:[^41]
 
 - a. die Referenznummer, welche die Meldestelle der ursprünglichen Meldung zugeteilt hat, mit der die nun abgebrochene Geschäftsbeziehung gemeldet worden ist;
 - b. die Belege zur Bestätigung des Abbruchs und des Datums des Abbruchs der Geschäftsbeziehung;
-- c. die Dokumentation des Rückzugs bedeutender Vermögenswerte im Rahmen des Abbruchs der Geschäftsbeziehung (*Paper Trail*).[^29]
+- c. die Dokumentation des Rückzugs bedeutender Vermögenswerte im Rahmen des Abbruchs der Geschäftsbeziehung (*Paper Trail*).[^42]
 
-<sup>2</sup> Meldungen nach Artikel 2 Buchstabe d müssen mindestens die Informationen und Dokumente nach Absatz 1 Buchstaben a, c–e und h sinngemäss enthalten.[^30]
+<sup>2</sup> Meldungen von Händlerinnen und Händlern oder deren Revisionsunternehmen, die gestützt auf Artikel 9 Absatz 1<sup>bis</sup>, 11*a* Absatz 1 oder 15 Absatz 5 GwG erfolgen, müssen mindestens die Informationen und Dokumente nach Absatz 1 Buchstaben a, c–e und h sinngemäss enthalten.[^43]
 
-<sup>3</sup> Sind Personen und Institutionen, die nach Artikel 7 Absätze 1 und 2 SRVG[^31] Meldung erstatten, nicht Finanzintermediäre nach GwG, so muss ihre Meldung mindestens die Informationen nach Absatz 1 Buchstabe f, soweit sie ihnen bekannt sind, enthalten.
+<sup>2bis</sup> Meldungen von Beraterinnen und Beratern, die gestützt auf Artikel 9 Absatz 1<sup>ter</sup> und 11*a* GwG erfolgen, müssen mindestens die Informationen und Dokumente nach Absatz 1 Buchstaben a–e, g und h sinngemäss enthalten.[^44]
 
-###### Art. 3a[^32] Verkehr mit der Meldestelle
+<sup>2ter</sup> Meldungen von Beraterinnen und Beratern zum Abbruch der Geschäftsbeziehung, die gestützt auf Artikel 9*b* Absatz 3 GwG erfolgen, müssen die Informationen und Dokumente nach Absatz 1 Buchstaben a, c–e und g sinngemäss enthalten. Zusätzlich müssen sie die Informationen nach Absatz 1<sup>bis</sup> Buchstaben a und b enthalten.[^45]
 
-<sup>1</sup> Für den Verkehr mit der Meldestelle stellt die Meldestelle ein Informationssystem zur Verfügung.
+<sup>2quater</sup> Meldungen von Behörden, Aufsichtsorganisationen oder Selbstregulierungsorganisationen, die gestützt auf Artikel 16 Absatz 1 oder 27 Absatz 4 GwG erfolgen, müssen mindestens die Informationen und Dokumente nach Absatz 1 sinngemäss enthalten.[^46]
 
-<sup>2</sup> Wer mit der Meldestelle über das Informationssystem verkehrt, muss sich vorgängig darin registrieren.
+<sup>3</sup> Sind Personen und Institutionen, die nach Artikel 7 Absätze 1 und 2 SRVG[^47] Meldung erstatten, nicht Finanzintermediäre nach GwG, so muss ihre Meldung mindestens die Informationen nach Absatz 1 Buchstabe f, soweit sie ihnen bekannt sind, enthalten.
 
-<sup>3</sup> Wer die Meldungen nicht über das Informationssystem übermittelt, hat das von der Meldestelle bereitgestellte Meldeformular zu verwenden und die Meldung gesichert zu übermitteln.
+###### Art. 3a[^48] Verkehr mit der Meldestelle
 
-<sup>4</sup> Die Informationen und Dokumente nach Artikel 3 müssen der Meldestelle übermittelt werden.[^33]
+<sup>1</sup> Der Informationsaustausch mit der Meldestelle erfolgt über ein von ihr zur Verfügung gestelltes Informationssystem.
 
-###### Art. 4[^34] Erfassung
+<sup>2</sup> Alle Nutzerinnen und Nutzer des Informationssystems müssen sich vorgängig darin registrieren.
 
-<sup>1</sup> Meldungen und andere der Meldestelle übermittelte Informationen werden bei der Meldestelle im Informationssystem erfasst. Die Meldestelle bestätigt den Eingang der Meldungen nach Erhalt aller Informationen und Dokumente nach den Artikeln 3 und 3*a*. Die Frist gemäss Artikel 9*b* Absatz 1 GwG beginnt am Tag des auf der Empfangsbestätigung vermerkten Eingangsdatums zu laufen.[^35]
+###### Art. 4[^49] Erfassung
+
+<sup>1</sup> Meldungen und andere der Meldestelle übermittelte Informationen werden im Informationssystem erfasst. Die Meldestelle bestätigt den Eingang der Meldungen nach Erhalt aller Informationen und Dokumente nach Artikel 3. Die Frist gemäss Artikel 9*b* Absatz 1 GwG beginnt am Tag des auf der Empfangsbestätigung vermerkten Eingangsdatums zu laufen.[^50]
 
 <sup>2</sup> Ist mehr als eine Vertragspartei Gegenstand einer Meldung, so kann die Meldestelle die verschiedenen Geschäftsverbindungen separat behandeln.
 
-<sup>3</sup> …[^36]
+<sup>3</sup> …[^51]
 
-<sup>4</sup> …[^37]
+<sup>4</sup> …[^52]
 
 ## 2. Abschnitt: Überprüfung und Abklärungen
 
-###### Art. 5[^38]
+###### Art. 5[^53]
 
-###### Art. 6 Informationsbeschaffung nach dem ZentG[^39]
+###### Art. 6 Informationsbeschaffung nach dem ZentG[^54]
 
 Zur Erfüllung ihrer gesetzlichen Aufgaben kann die Meldestelle sich die in Artikel 3 Buchstaben a–e ZentG aufgelisteten Informationen beschaffen.
 
-###### Art. 7 Zusammenarbeit mit Behörden, Ämtern sowie Aufsichtsorganisationen und Selbstregulierungsorganisationen[^40]
+###### Art. 7 Zusammenarbeit mit Behörden, Aufsichtsorganisationen und Selbstregulierungsorganisationen[^55]
 
 <sup>1</sup>
 
-Die Meldestelle kann von den Behörden und Ämtern sowie von den Aufsichtsorganisationen und Selbstregulierungsorganisationen nach Artikel 4 Absatz 1 ZentG und den Artikeln 29 Absätze 1–2<sup>bis</sup> und 29*b* GwG sämtliche Informationen in Zusammenhang mit Geldwäscherei, deren Vortaten, organisierter Kriminalität oder Terrorismusfinanzierung verlangen oder entgegennehmen, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigt. Die Meldestelle kann insbesondere prüfen, ob:[^41]
+Die Meldestelle kann bei den Behörden sowie bei den Aufsichtsorganisationen und Selbstregulierungsorganisationen nach den Artikeln 29 Absätze 1–2<sup>bis</sup> und 29*b* GwG sämtliche Informationen in Zusammenhang mit Geldwäscherei, deren Vortaten, organisierter Kriminalität oder Terrorismusfinanzierung anfragen, die sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigt, oder solche Informationen von ihnen entgegennehmen. Mit dem SECO ist gemäss Artikel 29 Absatz 1<sup>bis</sup> GwG auch zur Anwendung des EmbG[^56] ein Austausch möglich. Die Meldestelle kann insbesondere prüfen, ob:[^57]
 
 - a. die betreffende Person oder Gesellschaft gerichtlich oder verwaltungsrechtlich verfolgt wird oder wurde;
 - b. die Person oder Gesellschaft polizeilich aktenkundig ist;
-- c.[^42] die gemeldete Person über einen Wohnsitz in der Schweiz verfügt, das Recht hat, sich in der Schweiz aufzuhalten und befugt ist, hier einer Erwerbstätigkeit nachzugehen;
-- d.[^43] der Meldung erstattende Finanzintermediär der Aufsicht der FINMA, der ESBK, der interkantonalen Behörde oder des Zentralamts untersteht;
-- e.[^44] der Meldung erstattende Finanzintermediär der Aufsicht einer Aufsichts- oder Selbstregulierungsorganisation untersteht.
+- c.[^58] die gemeldete Person über einen Wohnsitz in der Schweiz verfügt, das Recht hat, sich in der Schweiz aufzuhalten und befugt ist, hier einer Erwerbstätigkeit nachzugehen;
+- d.[^59] der Meldung erstattende Finanzintermediär, die Meldung erstattende Beraterin oder der Meldung erstattende Berater der Aufsicht der FINMA, der ESBK, der interkantonalen Behörde oder des Zentralamts untersteht;
+- e.[^60] der Meldung erstattende Finanzintermediär, die Meldung erstattende Beraterin oder der Meldung erstattende Berater der Aufsicht einer Aufsichtsorganisation oder Selbstregulierungsorganisation untersteht.
 
 <sup>2</sup> Informationen können mündlich, elektronisch oder auf Papier ausgetauscht werden.
 
-## 3. Abschnitt: Übermittlung von Informationen an eine Strafverfolgungsbehörde[^45]
+## 3. Abschnitt: Übermittlung von Informationen an eine Strafverfolgungsbehörde[^61]
 
-###### Art. 8[^46] Anzeige an eine Strafverfolgungsbehörde
+###### Art. 8[^62] Anzeige an eine Strafverfolgungsbehörde
 
 <sup>1</sup> Aufgrund der Auswertung der gesammelten Informationen trifft die Meldestelle die Massnahmen nach Artikel 23 Absatz 4 GwG. Die Informationen, die sie einer Strafverfolgungsbehörde übermittelt, dürfen keine Angaben darüber enthalten, wer die Meldung erstattet oder Auskünfte erteilt hat.
 
 <sup>2</sup> Schöpft die Meldestelle aufgrund neuer Erkenntnisse begründeten Verdacht, so kann sie der Strafverfolgungsbehörde die gemeldeten Informationen übermitteln, die sie bisher nicht im Sinne von Artikel 23 Absatz 4 GwG übermittelt hat.
 
-###### Art. 9 Benachrichtigung des Finanzintermediärs
+###### Art. 9 Benachrichtigung des Finanzintermediärs, der Beraterin oder des Beraters[^63]
 
-<sup>1</sup> Die Meldestelle informiert den Finanzintermediär über eine Übermittlung an die zuständige Strafverfolgungsbehörde nach Artikel 23 Absatz 5 GwG.[^47]
+<sup>1</sup> Die Meldestelle informiert den Finanzintermediär, die Beraterin oder den Berater über eine Übermittlung an die zuständige Strafverfolgungsbehörde nach Artikel 23 Absatz 5 GwG.[^64]
 
-<sup>2</sup> Falls die Angelegenheit einer Strafverfolgungsbehörde übertragen worden ist, dürfen dem Finanzintermediär ohne deren vorausgehende Einwilligung keine Informationen weitergegeben werden.[^48]
+<sup>2</sup> Falls die Angelegenheit einer Strafverfolgungsbehörde übertragen worden ist, dürfen dem Finanzintermediär, der Beraterin oder dem Berater ohne deren oder dessen vorausgehende Einwilligung keine Informationen weitergegeben werden.[^65]
 
-<sup>3</sup> Übermittelt die Meldestelle einer Strafverfolgungsbehörde gemäss Artikel 23 Absatz 4 GwG gemeldete Informationen oder erhält sie eine Meldung gestützt auf Artikel 9 Absatz 1 Buchstabe c GwG, so informiert sie den Finanzintermediär über die Frist, während der die Vermögenssperre nach Artikel 10 Absatz 2 GwG aufrechterhalten bleibt.[^49]
+<sup>3</sup> Übermittelt die Meldestelle einer Strafverfolgungsbehörde gemäss Artikel 23 Absatz 4 GwG gemeldete Informationen oder erhält sie eine Meldung gestützt auf Artikel 9 Absatz 1 Buchstabe c GwG, so informiert sie den Finanzintermediär über die Frist, während der die Vermögenssperre nach Artikel 10 Absatz 2 GwG aufrechterhalten bleibt.[^66]
 
-###### Art. 10[^50] Benachrichtigung
+###### Art. 10[^67] Benachrichtigung
 
 <sup>1</sup>
 
@@ -173,41 +181,43 @@ Die Meldestelle kann unterrichten:
 
 - a. die Finanzintermediäre: über Schritte, die sie aufgrund von Meldungen nach Artikel 2 Buchstabe a eingeleitet hat;
 - b. die Selbstregulierungsorganisationen: über Schritte, die sie aufgrund von Meldungen nach Artikel 2 Buchstabe b eingeleitet hat;
-- c.[^51] die FINMA: über Schritte, die sie aufgrund von Meldungen nach Artikel 2 Buchstabe c Ziffer 1 eingeleitet hat;
-- c<sup>bis</sup>.[^52] die Aufsichtsorganisationen: über Schritte, die sie aufgrund von Meldungen nach Artikel 2 Buchstabe c Ziffer 2 eingeleitet hat;
-- d.[^53] die ESBK: über Schritte, die sie aufgrund von Meldungen nach Artikel 2 Buchstabe c Ziffer 3 eingeleitet hat;
-- e.[^54] die interkantonale Behörde: über Schritte, die sie aufgrund von Meldungen nach Artikel 2 Buchstabe c Ziffer 4 eingeleitet hat;
-- f.[^55] das Zentralamt: über Schritte, die sie aufgrund von Meldungen nach Artikel 2 Buchstabe c Ziffer 5 eingeleitet hat.[^56]
+- c.[^68] die FINMA: über Schritte, die sie aufgrund von Meldungen nach Artikel 2 Buchstabe c Ziffer 1 eingeleitet hat;
+- c<sup>bis</sup>.[^69] die Aufsichtsorganisationen: über Schritte, die sie aufgrund von Meldungen nach Artikel 2 Buchstabe c Ziffer 2 eingeleitet hat;
+- d.[^70] die ESBK: über Schritte, die sie aufgrund von Meldungen nach Artikel 2 Buchstabe c Ziffer 3 eingeleitet hat;
+- e.[^71] die interkantonale Behörde: über Schritte, die sie aufgrund von Meldungen nach Artikel 2 Buchstabe c Ziffer 4 eingeleitet hat;
+- f.[^72] das Zentralamt: über Schritte, die sie aufgrund von Meldungen nach Artikel 2 Buchstabe c Ziffer 5 eingeleitet hat;
+- g.[^73] die Beraterinnen und Berater: über Schritte, die sie aufgrund von Meldungen nach Artikel 2 Buchstabe d<sup>bis</sup> eingeleitet hat;
+- h.[^74] die kantonalen Aufsichtsbehörden nach Artikel 22*b* GwG: über Schritte, die sie aufgrund von Meldungen nach Artikel 2 Buchstabe d<sup>quater</sup> eingeleitet hat.[^75]
 
 <sup>2</sup>
 
-Stellt die Meldestelle fest, dass ein Finanzintermediär seine Sorgfaltspflicht, seine Pflichten bei Geldwäschereiverdacht oder seine Verpflichtungen bezüglich Herausgabe von Informationen nach Artikel 11*a* GwG verletzt hat, so kann sie nach Artikel 29 Absatz 1 oder 29*b* GwG der zuständigen Aufsichtsbehörde, Aufsichtsorganisation oder Selbstregulierungsorganisation unaufgefordert die folgenden Informationen bekannt geben:[^57]
+Stellt die Meldestelle fest, dass ein Finanzintermediär, eine Beraterin oder ein Berater seine oder ihre Sorgfaltspflicht, seine oder ihre Pflichten bei Geldwäschereiverdacht oder seine oder ihre Verpflichtungen bezüglich Herausgabe von Informationen nach Artikel 11*a* GwG verletzt hat, so kann sie nach Artikel 29 Absatz 1 oder 29*b* GwG der zuständigen Aufsichtsbehörde, Aufsichtsorganisation oder Selbstregulierungsorganisation unaufgefordert die folgenden Informationen bekannt geben:[^76]
 
-- a.[^58] Name des betroffenen Finanzintermediärs;
-- b.[^59] …
+- a.[^77] Name des betroffenen Finanzintermediärs beziehungsweise der betroffenen Beraterin oder des betroffenen Beraters;
+- b.[^78] …
 - c. Höhe der betroffenen Vermögenswerte;
 - d. Art und Weise der Pflichtverletzung;
 - e. befasste Strafverfolgungsbehörde.
 
 <sup>3</sup> Die Meldestelle kann die befasste zuständige Strafverfolgungsbehörde orientieren.
 
-###### Art. 11[^60]
+###### Art. 11[^79]
 
 # 3. Kapitel: Zusammenarbeit
 
 ###### Art. 12 Schweizer Behörden
 
-<sup>1</sup> …[^61]
+<sup>1</sup> …[^80]
 
-<sup>2</sup> Hat die Meldestelle Kenntnis, dass bereits eine Strafverfolgungsbehörde gegen im entsprechenden Ersuchen erwähnte Personen ermittelt, so verweist sie die ersuchende Behörde für weitere Informationen in der Regel an diese Strafverfolgungsbehörde.[^62]
+<sup>2</sup> Hat die Meldestelle Kenntnis, dass bereits eine Strafverfolgungsbehörde gegen im entsprechenden Ersuchen erwähnte Personen ermittelt, so verweist sie die ersuchende Behörde für weitere Informationen in der Regel an diese Strafverfolgungsbehörde.[^81]
 
-###### Art. 13[^63] Ausländische Behörden
+###### Art. 13[^82] Ausländische Behörden
 
 <sup>1</sup>
 
 Die Meldestelle kann unter den Voraussetzungen von Absatz 2 Personendaten und Informationen bezüglich eines Verdachts auf Geldwäscherei, deren Vortaten, organisierte Kriminalität oder Terrorismusfinanzierung mit folgenden ausländischen Behörden austauschen oder unaufgefordert an folgende ausländische Behörden weitergeben, um sie bei der Erfüllung ihrer gesetzlichen Aufgaben zu unterstützen:
 
-- a.[^64] Behörden, die Aufgaben der Strafverfolgung und der Polizei erfüllen: nach Massgabe von Artikel 13 Absatz 2 ZentG;
+- a.[^83] Behörden, die Aufgaben der Strafverfolgung und der Polizei erfüllen: nach Massgabe von Artikel 13 Absatz 2 ZentG;
 - b. Behörden, die Aufgaben wahrnehmen, welche denjenigen der Meldestelle entsprechen, sofern die Bestimmungen von Artikel 30 GwG erfüllt sind.
 
 <sup>2</sup>
@@ -220,52 +230,59 @@ Die Personendaten und Informationen nach Absatz 1 dürfen nur ausgetauscht oder 
 
 <sup>3</sup> Die Artikel 6, 7 und 12 gelten sinngemäss für die Bearbeitung von Gesuchen ausländischer Behörden.
 
-# 4. Kapitel: Informationssystem[^65]
+# 4. Kapitel: Informationssystem[^84]
 
 ###### Art. 14 Zweck
 
-Das Informationssystem dient der Meldestelle:[^66]
+Das Informationssystem dient der Meldestelle:[^85]
 
 - a. für die Erfüllung ihrer gesetzlichen Informations- und Abklärungsaufgaben;
-- b.[^67] bei der Durchführung von Abklärungen in Fällen von Geldwäscherei, deren Vortaten, organisierter Kriminalität und Terrorismusfinanzierung;
-- c.[^68] in der Zusammenarbeit mit den eidgenössischen und kantonalen Strafbehörden;
-- d.[^69] in der Zusammenarbeit mit den ausländischen Behörden nach Artikel 13;
-- e.[^70] in der Zusammenarbeit mit der FINMA, der ESBK, der interkantonalen Behörde, dem Zentralamt sowie den Aufsichtsorganisationen und den Selbstregulierungsorganisationen;
-- e<sup>bis</sup>.[^71] in der Zusammenarbeit mit den übrigen Behörden nach Artikel 29 Absatz 2 GwG;
-- f.[^72] für die Erarbeitung strategischer Analysen auf der Grundlage anonymisierter Statistiken.
+- b.[^86] bei der Durchführung von Abklärungen in Fällen von Geldwäscherei, deren Vortaten, organisierter Kriminalität und Terrorismusfinanzierung;
+- c.[^87] in der Zusammenarbeit mit den eidgenössischen und kantonalen Strafbehörden;
+- d.[^88] in der Zusammenarbeit mit den ausländischen Behörden nach Artikel 13;
+- e.[^89] in der Zusammenarbeit mit der FINMA, der ESBK, der interkantonalen Behörde, dem Zentralamt, dem Bundesamt für Justiz in seiner Eigenschaft als Behörde, die nach dem Bundesgesetz vom 26 September 2025[^90] über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPG) das Transparenzregister führt, dem Eidgenössischen Finanzdepartement in seiner Eigenschaft als Kontrollstelle nach TJPG, dem SECO sowie den Aufsichtsorganisationen und den Selbstregulierungsorganisationen;
+- e<sup>bis</sup>.[^91] in der Zusammenarbeit mit den übrigen Behörden nach Artikel 29 Absatz 2 GwG;
+- f.[^92] für die Erarbeitung strategischer Analysen auf der Grundlage anonymisierter Statistiken.
 
 ###### Art. 15 Herkunft der Informationen
 
-Die im Informationssystem[^73] gespeicherten Daten stammen aus:
+Die im Informationssystem[^93] gespeicherten Daten stammen aus:
 
-- a.[^74] Meldungen und Informationen nach Artikel 2;
-- a<sup>bis</sup>.[^75] Informationen nach Artikel 7;
+- a.[^94] Meldungen und Informationen nach Artikel 2;
+- a<sup>bis</sup>.[^95] Informationen nach Artikel 7;
 - b. Amts- und Rechtshilfeersuchen nach den Artikeln 12 und 13;
-- c.[^76] Mitteilungen über polizeiliche Ermittlungen, die vor der Eröffnung einer Untersuchung durchgeführt werden;
-- d.[^77] Mitteilungen von Strafbehörden des Bundes und der Kantone nach Artikel 29*a* GwG;
-- d<sup>bis</sup>.[^78] Informationen nach Artikel 29*b* GwG;
+- c.[^96] Mitteilungen über polizeiliche Ermittlungen, die vor der Eröffnung einer Untersuchung durchgeführt werden;
+- d.[^97] Mitteilungen von Strafbehörden des Bundes und der Kantone nach Artikel 29*a* GwG;
+- d<sup>bis</sup>.[^98] Informationen nach Artikel 29*b* GwG;
 - e. Mitteilungen, die nach den Artikeln 4 und 8 Absatz 1 ZentG erstattet werden, sofern diese der Erfüllung der gesetzlichen Aufgaben der Meldestelle dienen;
-- f.[^79] Listen mit Namen von Personen und Gesellschaften, die Resolutionen des Sicherheitsrats der Vereinten Nationen im Zusammenhang mit Verdacht auf Geldwäscherei, deren Vortaten, organisierter Kriminalität oder Terrorismusfinanzierung beigefügt sind;
-- g.[^80] Listen mit Namen von Personen und Gesellschaften, die von schweizerischen Behörden der Geldwäscherei, deren Vortaten, der Zugehörigkeit zu einer kriminellen Organisation oder der Terrorismusfinanzierung verdächtigt werden;
+- f.[^99] Listen mit Namen von Personen und Gesellschaften, die Resolutionen des Sicherheitsrats der Vereinten Nationen im Zusammenhang mit Verdacht auf Geldwäscherei, deren Vortaten, organisierter Kriminalität oder Terrorismusfinanzierung beigefügt sind;
+- g.[^100] Listen mit Namen von Personen und Gesellschaften, die von schweizerischen Behörden der Geldwäscherei, deren Vortaten, der Zugehörigkeit zu einer kriminellen Organisation oder der Terrorismusfinanzierung verdächtigt werden;
 - h. Abklärungen der Meldestelle selbst.
 
-###### Art. 16[^81] Bearbeitete Daten
+###### Art. 16[^101] Bearbeitete Daten
 
 <sup>1</sup>
 
-Für die Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität und der Terrorismusfinanzierung werden im Informationssystem Daten bearbeitet über:[^82]
+Für die Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität und der Terrorismusfinanzierung werden im Informationssystem Daten bearbeitet über:[^102]
 
-- a.[^83] Finanztransaktionen in dem für den Verdacht relevanten Zeitraum;
-- b.[^84] Personen und Gesellschaften, gegen die der Verdacht besteht, dass sie einen der Straftatbestände nach Artikel 23 Absatz 4 GwG erfüllt haben oder eine entsprechende Straftat vorbereiten oder unterstützen.
-- c.[^85] …
+- a.[^103] Finanztransaktionen in dem für den Verdacht relevanten Zeitraum;
+- b.[^104] Personen und Gesellschaften, gegen die der Verdacht besteht, dass sie einen der Straftatbestände nach Artikel 23 Absatz 4 GwG erfüllt haben oder eine entsprechende Straftat vorbereiten oder unterstützen.
+- c.[^105] …
 
-<sup>2</sup> Über Drittpersonen, auf die die Kriterien nach Absatz 1 nicht zutreffen, können im Informationssystem Daten verzeichnet werden, soweit dies den Zwecken nach Artikel 14 dient.
+<sup>1bis</sup>
 
-###### Art. 17[^86] Verschlüsselung
+Für die Anwendung des GwG und des EmbG[^106] werden im Informationssystem Daten bearbeitet über:
+
+- a. Finanztransaktionen in dem für den Verdacht relevanten Zeitraum;
+- b. Personen und Gesellschaften, gegen die der Verdacht besteht, dass sie gegen das GwG oder das EmbG verstossen haben.[^107]
+
+<sup>2</sup> Über Dritte, auf welche die Kriterien nach Absatz 1 nicht zutreffen, können im Informationssystem Daten verzeichnet werden, soweit dies den Zwecken nach Artikel 14 dient.[^108]
+
+###### Art. 17[^109] Verschlüsselung
 
 Die Übertragung von Daten des Informationssystems muss während des gesamten Übertragungsvorganges in verschlüsselter Form erfolgen.
 
-###### Art. 18[^87] Funktionen
+###### Art. 18[^110] Funktionen
 
 <sup>1</sup>
 
@@ -273,9 +290,9 @@ Das Informationssystem dient der:
 
 - a.
   Erfassung, Bearbeitung und Analyse:
-  - 1.[^88] von Meldungen und Informationen,
+  - 1.[^111] von Meldungen und Informationen,
   - 2. von Informationen ausländischer Meldestellen,
-  - 3. des Informationsaustauschs unter Behörden,
+  - 3.[^112] des Informationsaustauschs zwischen der Meldestelle und Behörden, Aufsichtsorganisationen und Selbstregulierungsorganisationen,
   - 4. von Transaktionen,
   - 5. von Daten zu natürlichen und juristischen Personen,
   - 6. thematischer Gruppierungen,
@@ -293,12 +310,12 @@ Das Informationssystem dient der:
 
 Für die Datensicherheit gelten:
 
-- a.[^89] die Datenschutzverordnung vom 31. August 2022[^90];
-- b.[^91] die Informationssicherheitsverordnung vom 8. November 2023[^92].[^93]
+- a.[^113] die Datenschutzverordnung vom 31. August 2022[^114];
+- b.[^115] die Informationssicherheitsverordnung vom 8. November 2023[^116].[^117]
 
-<sup>2</sup> Das Bundesamt für Polizei (fedpol) regelt in einem Datenbearbeitungsreglement die organisatorischen und technischen Massnahmen, die unbefugtes Bearbeiten der Daten verhindern und die automatische Protokollierung der Datenbearbeitung sicherstellen.[^94]
+<sup>2</sup> Das Bundesamt für Polizei (fedpol) regelt in einem Datenbearbeitungsreglement die organisatorischen und technischen Massnahmen, die unbefugtes Bearbeiten der Daten verhindern und die automatische Protokollierung der Datenbearbeitung sicherstellen.[^118]
 
-###### Art. 20[^95] Zugriff auf das Informationssystem
+###### Art. 20[^119] Zugriff auf das Informationssystem
 
 <sup>1</sup>
 
@@ -309,16 +326,18 @@ Zugriff auf das Informationssystem mittels Abrufverfahren haben:
 
 <sup>2</sup>
 
-Die Behörden nach Artikel 35 Absatz 2 GwG haben mittels Abrufverfahren Zugriff auf die Personalien der im System erfassten natürlichen und juristischen Personen, soweit sie diesen Zugriff für einen der folgenden Zwecke benötigen:
+Die Behörden nach Artikel 35 Absatz 2 Buchstaben a–f und h GwG haben mittels Abrufverfahren Zugriff auf die Informationen der im System erfassten natürlichen und juristischen Personen, soweit sie diesen Zugriff für einen der folgenden Zwecke benötigen:[^120]
 
 - a. zur Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität und der Terrorismusfinanzierung;
 - b. zur Anwendung des GwG.
 
+<sup>2bis</sup> Das SECO hat mittels Abrufverfahren Zugriff auf die Informationen der im System erfassten natürlichen und juristischen Personen, soweit es diesen Zugriff zur Anwendung des GwG und des EmbG[^121] benötigt.[^122]
+
 <sup>3</sup> Wird im Zuge des Abgleichs ein Treffer erzielt, können die Behörden nach Artikel 35 Absatz 2 GwG die Meldestelle ersuchen, weitere Angaben zu übermitteln.
 
-###### Art. 21 und 22[^96]
+###### Art. 21 und 22[^123]
 
-# 5. Kapitel:[^97] Statistische Daten, Jahresbericht und Analysen
+# 5. Kapitel:[^124] Statistische Daten, Jahresbericht und Analysen
 
 ###### Art. 23
 
@@ -327,7 +346,7 @@ Die Behörden nach Artikel 35 Absatz 2 GwG haben mittels Abrufverfahren Zugriff 
 Um Informationen über Geldwäscherei, deren Vortaten, organisierte Kriminalität und Terrorismusfinanzierung auszuwerten, erstellt die Meldestelle eine anonymisierte Statistik über:
 
 - a. Meldungen nach Artikel 2;
-- b.[^98] Auskunftsbegehren von entsprechenden ausländischen Behörden nach Artikel 13;
+- b.[^125] Auskunftsbegehren von entsprechenden ausländischen Behörden nach Artikel 13;
 - c. die auf die Meldungen folgenden Verfahren.
 
 <sup>2</sup>
@@ -336,7 +355,7 @@ Die Statistik enthält:
 
 - a. bei Meldungen nach Absatz 1 Buchstabe a: Angaben über Anzahl, Inhalt, Art, Herkunft, Verdachtsfälle, Häufigkeit, Deliktarten und über die Form der Bearbeitung durch die Meldestelle;
 - b. bei Auskunftsbegehren nach Absatz 1 Buchstabe b: Angaben über Anzahl Begehren, Eingangsdatum, Herkunftsland und Zahl der Personen, die Gegenstand des Ersuchens sind;
-- c.[^99] bei Verfahren nach Absatz 1 Buchstabe c: Angaben über die Anzahl der an die Strafverfolgungsbehörden übermittelten Anzeigen und den Verfahrensausgang.
+- c.[^126] bei Verfahren nach Absatz 1 Buchstabe c: Angaben über die Anzahl der an die Strafverfolgungsbehörden übermittelten Anzeigen und den Verfahrensausgang.
 
 <sup>3</sup> Die Meldestelle veröffentlicht einen Jahresbericht und Analyseberichte in Zusammenhang mit der Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität und der Terrorismusfinanzierung.
 
@@ -344,43 +363,43 @@ Die Statistik enthält:
 
 ###### Art. 24 Kontrolle
 
-Die Personendaten werden den Aufsichtsbehörden des Bundes und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten[^100] auf Verlangen übermittelt, damit diese ihre Kontrollfunktion erfüllen können.
+Die Personendaten werden den Aufsichtsbehörden des Bundes und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten[^127] auf Verlangen übermittelt, damit diese ihre Kontrollfunktion erfüllen können.
 
 ###### Art. 25 Weitergabe von Daten
 
-<sup>1</sup> Bei jeder Weitergabe von Daten sind die Empfängerinnen und Empfänger über die Verlässlichkeit, die Aktualität und Vollständigkeit der Daten aus dem Informationssystem in Kenntnis zu setzen.[^101] Die Empfängerinnen und Empfänger dürfen die Daten nur zu dem Zweck verwenden, für den sie ihnen weitergegeben werden. Sie sind auf die Verwendungsbeschränkung und darauf hinzuweisen, dass sich die Meldestelle vorbehält, Auskunft über die vorgenommene Verwendung zu verlangen.
+<sup>1</sup> Bei jeder Weitergabe von Daten sind die Empfängerinnen und Empfänger über die Verlässlichkeit, die Aktualität und Vollständigkeit der Daten aus dem Informationssystem in Kenntnis zu setzen.[^128] Die Empfängerinnen und Empfänger dürfen die Daten nur zu dem Zweck verwenden, für den sie ihnen weitergegeben werden. Sie sind auf die Verwendungsbeschränkung und darauf hinzuweisen, dass sich die Meldestelle vorbehält, Auskunft über die vorgenommene Verwendung zu verlangen.
 
-<sup>2</sup> Werden Informationen an zuständige nationale oder ausländische Behörden, an Aufsichtsorganisationen oder an Selbstregulierungsorganisationen weitergegeben, so dürfen diese Informationen nur gemäss den von der Meldestelle und vom Dateninhaber verlangten Beschränkungen verwendet werden. Die Meldestelle weist jeweils darauf hin, dass die weitergegebenen Daten lediglich Informationscharakter haben und dass sie ohne schriftliches Einverständnis der Meldestelle nicht an andere Behörden weitergegeben werden dürfen.[^102]
+<sup>2</sup> Werden Informationen an zuständige nationale oder ausländische Behörden, an Aufsichtsorganisationen oder an Selbstregulierungsorganisationen weitergegeben, so dürfen diese Informationen nur gemäss den von der Meldestelle und vom Dateninhaber verlangten Beschränkungen verwendet werden. Die Meldestelle weist jeweils darauf hin, dass die weitergegebenen Daten lediglich Informationscharakter haben und dass sie ohne schriftliches Einverständnis der Meldestelle nicht an andere Behörden weitergegeben werden dürfen.[^129]
 
-###### Art. 26[^103] Einschränkung der Weitergabe von Daten
+###### Art. 26[^130] Einschränkung der Weitergabe von Daten
 
-<sup>1</sup> Bei Weitergabe von Daten aus dem Informationssystem sind Verwendungsverbote zu beachten. Beabsichtigt die Meldestelle, Daten über sich in der Schweiz befindende Asylsuchende, anerkannte Flüchtlinge und Schutzbedürftige an deren Heimat- oder Herkunftsstaat weiterzugeben, so gelten die Voraussetzungen nach Artikel 2 der Asylverordnung 3 vom 11. August 1999[^104]. Die Meldestelle darf Daten von vorläufig aufgenommenen Personen nur nach Massgabe der Artikel 16 und 17 des Datenschutzgesetzes vom 25. September 2020[^105] und erst nach Rücksprache mit dem Staatssekretariat für Migration an deren Heimat- oder Herkunftsstaat weitergeben.[^106]
+<sup>1</sup> Bei Weitergabe von Daten aus dem Informationssystem sind Verwendungsverbote zu beachten. Beabsichtigt die Meldestelle, Daten über sich in der Schweiz befindende Asylsuchende, anerkannte Flüchtlinge und Schutzbedürftige an deren Heimat- oder Herkunftsstaat weiterzugeben, so gelten die Voraussetzungen nach Artikel 2 der Asylverordnung 3 vom 11. August 1999[^131]. Die Meldestelle darf Daten von vorläufig aufgenommenen Personen nur nach Massgabe der Artikel 16 und 17 des Datenschutzgesetzes vom 25. September 2020[^132] und erst nach Rücksprache mit dem Staatssekretariat für Migration an deren Heimat- oder Herkunftsstaat weitergeben.[^133]
 
 <sup>2</sup> Die Meldestelle verweigert die Weitergabe von Daten aus dem Informationssystem, wenn überwiegende öffentliche oder private Interessen entgegenstehen.
 
-###### Art. 27[^107]
+###### Art. 27[^134]
 
 ###### Art. 28 Dauer der Aufbewahrung und Löschen der Daten
 
-<sup>1</sup> Die im Informationssystem gespeicherten Daten werden ab dem Zeitpunkt der Erfassung durch die Meldestelle während höchstens zehn Jahren aufbewahrt. Die Einträge werden einzeln gelöscht.[^108]
+<sup>1</sup> Die im Informationssystem gespeicherten Daten werden ab dem Zeitpunkt der Erfassung durch die Meldestelle während höchstens zehn Jahren aufbewahrt. Die Einträge werden einzeln gelöscht.[^135]
 
 <sup>2</sup> Ist eine Person unter mehreren Einträgen erfasst, löscht die Meldestelle lediglich diejenigen Daten, deren Aufbewahrungsfrist abgelaufen ist. Die personenbezogenen Daten werden gleichzeitig mit dem letzten die Person betreffenden Eintrag gelöscht.
 
 ###### Art. 29 Übergabe der Daten und der Dokumente an das Bundesarchiv
 
-Die Ablieferung von Daten und Unterlagen der Meldestelle an das Bundesarchiv richtet sich nach dem Archivierungsgesetz vom 26. Juni 1998[^109] und nach seinen Ausführungsvorschriften[^110].
+Die Ablieferung von Daten und Unterlagen der Meldestelle an das Bundesarchiv richtet sich nach dem Archivierungsgesetz vom 26. Juni 1998[^136] und nach seinen Ausführungsvorschriften[^137].
 
 # 7. Kapitel: Schlussbestimmungen
 
 ###### Art. 30 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 16. März 1998[^111] über die Meldestelle für Geldwäscherei wird aufgehoben.
+Die Verordnung vom 16. März 1998[^138] über die Meldestelle für Geldwäscherei wird aufgehoben.
 
-###### Art. 30a[^112] Übergangsbestimmung zur Änderung vom 27. November 2019
+###### Art. 30a[^139] Übergangsbestimmung zur Änderung vom 27. November 2019
 
 Nach bisherigem Recht an die Meldestelle gemeldete, im Informationssystem GEWA vorhandene Informationen werden ins neue Informationssystem überführt und mit diesem bearbeitet.
 
-###### Art. 31[^113] Inkrafttreten
+###### Art. 31[^140] Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2004 in Kraft.
 
@@ -395,7 +414,7 @@ Anhang 1
 - 1.1 Basisdaten
   - a. Nummer der Meldung (fortlaufende Nummerierung)
   - b. Fallnummer (fortlaufende Nummerierung)
-  - c. Referenznummer des Finanzintermediärs sowie der Händlerin oder des Händlers
+  - c. Referenznummer des Finanzintermediärs, der Händlerin oder des Händlers sowie der Beraterin oder des Beraters
   - d. Datum der Meldung
   - e. Art der Meldung
   - f. Kanton
@@ -437,7 +456,9 @@ Anhang 1
   - i. Geburtsort/Heimatort
   - j. Nationalität
   - k. Beruf
+  - k<sup>bis</sup>. Sozialversicherungsnummer
   - l. E-Mail-Adresse
+  - l<sup>bis</sup>. *Social Media*Profile
   - m. Sterbedatum
   - n. Telefonnummerart
   - o. Telefonanschlussart
@@ -481,6 +502,7 @@ Anhang 1
   - h. Gründungskanton
   - i. Sitzgesellschaft
   - j. Homepage
+  - j<sup>bis</sup>. E-Mail-Adresse
   - k. Liquidationsdatum
   - l. Kommentar
   - m. Adressart
@@ -508,6 +530,7 @@ Anhang 1
   - h. Telefonanschlussart
   - i. Vorwahl
   - j. Telefonnummer
+  - j<sup>bis</sup>. E-Mail-Adresse
   - k. Adressart
   - l. Adresse
   - m. PLZ
@@ -515,11 +538,12 @@ Anhang 1
   - o. Kanton
   - p. Land
 
-## 4 Daten im Zusammenhang mit der Verwaltung der Finanzintermediäre und Händler
+## 4 Daten im Zusammenhang mit der Verwaltung der Finanzintermediäre, Händler und Berater
 
 - 4.1 Angaben zur Organisation
   - a. Name
   - b. Identifikationsnummer
+  - b<sup>bis</sup>. BIC/SWIFT
   - c. Registrierungsdatum
 - 4.2 Angaben zur Benutzerin oder zum Benutzer
   - a. Titel
@@ -532,6 +556,7 @@ Anhang 1
   - h. Telefonanschlussart
   - i. Vorwahl
   - j. Telefonnummer
+  - j<sup>bis</sup>. E-Mail-Adresse
   - k. Adressart
   - l. Adresse
   - m. PLZ
@@ -546,7 +571,7 @@ Anhang 1
   - b. Ort der Geschäftsbeziehung
   - c. Kanton der Geschäftsbeziehung
 - 5.2 Angaben zum Konto
-  - a. Kontonummer
+  - a. Kontonummer/Wallet-Adresse
   - b. IBAN
   - c. Kundennummer
   - d. Kontoname
@@ -556,6 +581,7 @@ Anhang 1
   - h. Kontowährung
   - i. Kontostand in Kontowährung
   - j. Kontostand in CHF
+  - j<sup>bis</sup>. Datum Kontostand
   - k. Datum der Kontoeröffnung
   - l. Datum der Kontoschliessung
 - 5.3 Angaben zu den Transaktionen
@@ -564,6 +590,7 @@ Anhang 1
   - c. Transaktionsart
   - d. Transaktionsbetrag Fremdwährung / CHF
   - e. Transaktionsort (nur bei Bar- resp. ATM-Transaktionen)
+  - e<sup>bis</sup>. IP-Adresse, für die Transaktion verwendetes Gerät und geografischer Standort
   - f. Transaktionsland
   - g. Transaktionswährung
   - h. Transaktionskommentar
@@ -599,114 +626,141 @@ Anhang 2
 
 [^1]: SR 955.0
 [^2]: SR 360
-[^3]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^3]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
 [^4]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
 [^5]: Ausdruck gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^6]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^7]: SR 935.51
-[^8]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^9]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^10]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^11]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^12]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
-[^13]: Eingefügt durch Ziff. I der V vom 25. Mai. 2016, in Kraft seit 1. Juli. 2016 (AS 2016 1943).
-[^14]: SR 196.1
-[^15]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
-[^16]: Fassung gemäss Anhang Ziff. 10 der Finanzmarktprüfverordnung vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5363).
-[^17]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
-[^18]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
-[^19]: SR 311.0
-[^20]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^21]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^22]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^23]: Eingefügt durch Ziff. I der V vom 25. Mai. 2016 (AS 2016 1943). Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^24]: SR 196.1
-[^25]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^6]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^7]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^8]: SR 935.51
+[^9]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^10]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^11]: Eingefügt durch Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^12]: Eingefügt durch Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^13]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^14]: Eingefügt durch Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^15]: SR 946.231
+[^16]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^17]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^18]: Eingefügt durch Ziff. I der V vom 25. Mai. 2016, in Kraft seit 1. Juli. 2016 (AS 2016 1943).
+[^19]: SR 196.1
+[^20]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
+[^21]: Fassung gemäss Anhang Ziff. 10 der Finanzmarktprüfverordnung vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5363).
+[^22]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
+[^23]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^24]: SR 311.0
+[^25]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
 [^26]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^27]: SR 956.1
-[^28]: SR 311.0
-[^29]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^30]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^31]: SR 196.1
-[^32]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^33]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^34]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
-[^35]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^36]: Aufgehoben durch Anhang Ziff. 6 der V vom 31. Aug. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 552).
-[^37]: Aufgehoben durch Ziff. I der V vom 27. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4701).
-[^38]: Aufgehoben durch Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, mit Wirkung seit 5. Dez. 2008 (AS 2008 4943).
-[^39]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
-[^40]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^41]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^42]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
-[^43]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^44]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^45]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^46]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^47]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^48]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
-[^49]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^50]: Fassung gemäss Anhang Ziff. 10 der Finanzmarktprüfverordnung vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5363).
-[^51]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^52]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^53]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^54]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^55]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^56]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
-[^57]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^58]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^59]: Aufgehoben durch Anhang Ziff. 6 der V vom 31. Aug. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 552).
-[^60]: Aufgehoben durch Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4819).
-[^61]: Aufgehoben durch Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4819).
+[^27]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^28]: Eingefügt durch Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^29]: Eingefügt durch Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^30]: Eingefügt durch Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^31]: Eingefügt durch Ziff. I der V vom 25. Mai. 2016 (AS 2016 1943). Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^32]: SR 196.1
+[^33]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^34]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^35]: SR 311.0
+[^36]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^37]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^38]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^39]: SR 956.1
+[^40]: SR 311.0
+[^41]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^42]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^43]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^44]: Eingefügt durch Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^45]: Eingefügt durch Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^46]: Eingefügt durch Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^47]: SR 196.1
+[^48]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019 (AS 2019 4701). Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^49]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^50]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^51]: Aufgehoben durch Anhang Ziff. 6 der V vom 31. Aug. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 552).
+[^52]: Aufgehoben durch Ziff. I der V vom 27. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4701).
+[^53]: Aufgehoben durch Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, mit Wirkung seit 5. Dez. 2008 (AS 2008 4943).
+[^54]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
+[^55]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^56]: SR 946.231
+[^57]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^58]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^59]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^60]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022 (AS 2022 552). Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^61]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
 [^62]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^63]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
-[^64]: Fassung gemäss Anhang 2 Ziff. II 136 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^65]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^66]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^67]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
-[^68]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^69]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^70]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^71]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^72]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
-[^73]: Ausdruck gemäss Ziff. I Abs. 2 der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^74]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
-[^75]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^76]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
-[^77]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^78]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^79]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
-[^80]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
-[^81]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
-[^82]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^83]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^84]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^85]: Aufgehoben durch Anhang Ziff. 6 der V vom 31. Aug. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 552).
-[^86]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^87]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^63]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^64]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^65]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^66]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^67]: Fassung gemäss Anhang Ziff. 10 der Finanzmarktprüfverordnung vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5363).
+[^68]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^69]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^70]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^71]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^72]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^73]: Eingefügt durch Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^74]: Eingefügt durch Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^75]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^76]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^77]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^78]: Aufgehoben durch Anhang Ziff. 6 der V vom 31. Aug. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 552).
+[^79]: Aufgehoben durch Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4819).
+[^80]: Aufgehoben durch Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4819).
+[^81]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^82]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^83]: Fassung gemäss Anhang 2 Ziff. II 136 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^84]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^85]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^86]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^87]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
 [^88]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^89]: Fassung gemäss Anhang 2 Ziff. II 136 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^90]: SR 235.11
-[^91]: Fassung gemäss Anhang 2 Ziff. II 45 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
-[^92]: SR 128.1
-[^93]: Fassung gemäss Anhang Ziff. 38 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^94]: Fassung gemäss Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
-[^95]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^96]: Aufgehoben durch Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4819).
-[^97]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
-[^98]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
-[^99]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^100]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^101]: Fassung gemäss Anhang 2 Ziff. II 136 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^102]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^89]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^90]: SR 955.3
+[^91]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^92]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^93]: Ausdruck gemäss Ziff. I Abs. 2 der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^94]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
+[^95]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^96]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
+[^97]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^98]: Eingefügt durch Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^99]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^100]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^101]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^102]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
 [^103]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^104]: SR 142.314
-[^105]: SR 235.1
-[^106]: Fassung des dritten Satzes gemäss Anhang 2 Ziff. II 136 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^107]: Aufgehoben durch Ziff. I der V vom 16. Okt. 2013, mit Wirkung seit 1. Nov. 2013 (AS 2013 3497).
-[^108]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
-[^109]: SR 152.1
-[^110]: SR 152.11/152.12/152.13/152.21
-[^111]: [AS 1998 905, 2000 1369 Art. 30 Ziff. 2, 2002 96 Art. 30 111 Art. 19 Ziff. 2 4362, 2003 3687 Anhang Ziff. II 6]
-[^112]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
-[^113]: Fassung gemäss Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^104]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^105]: Aufgehoben durch Anhang Ziff. 6 der V vom 31. Aug. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 552).
+[^106]: SR 946.231
+[^107]: Eingefügt durch Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^108]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^109]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^110]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^111]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^112]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^113]: Fassung gemäss Anhang 2 Ziff. II 136 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^114]: SR 235.11
+[^115]: Fassung gemäss Anhang 2 Ziff. II 45 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^116]: SR 128.1
+[^117]: Fassung gemäss Anhang Ziff. 38 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^118]: Fassung gemäss Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^119]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^120]: Fassung gemäss Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^121]: SR 946.231
+[^122]: Eingefügt durch Anhang Ziff. 7 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^123]: Aufgehoben durch Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4819).
+[^124]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
+[^125]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^126]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^127]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^128]: Fassung gemäss Anhang 2 Ziff. II 136 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^129]: Fassung gemäss Anhang Ziff. 6 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
+[^130]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^131]: SR 142.314
+[^132]: SR 235.1
+[^133]: Fassung des dritten Satzes gemäss Anhang 2 Ziff. II 136 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^134]: Aufgehoben durch Ziff. I der V vom 16. Okt. 2013, mit Wirkung seit 1. Nov. 2013 (AS 2013 3497).
+[^135]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
+[^136]: SR 152.1
+[^137]: SR 152.11/152.12/152.13/152.21
+[^138]: [AS 1998 905, 2000 1369 Art. 30 Ziff. 2, 2002 96 Art. 30 111 Art. 19 Ziff. 2 4362, 2003 3687 Anhang Ziff. II 6]
+[^139]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
+[^140]: Fassung gemäss Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
