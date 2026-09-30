@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "711.70"
 title: "Gesetz über die Strassenverkehrsabgaben"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257390/de"
+version: "2026-10-01"
+source: "https://www.lexfind.ch/tolv/262500/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13810"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über die Strassenverkehrsabgaben
-vom 5. Januar 1978 (Stand 1. Januar 2026)
+vom 5. Januar 1978 (Stand 1. Oktober 2026)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 5. April 19771 Kenntnis genommen
@@ -99,8 +99,8 @@ Art. 6
 
 Steuererlass
 
-Invaliden, die wegen ihres Gebrechens auf ein Fahrzeug angewiesen sind, wird
-auf Gesuch die Steuer erlassen.
+Menschen, die wegen ihrer Behinderung auf ein Fahrzeug angewiesen sind, wird
+auf Gesuch die Steuer erlassen.*
 1
 
 3
@@ -524,6 +524,7 @@ Art. 5
 Art. 5, Abs. 1, c)
 Art. 5, Abs. 1, c)
 Art. 5, Abs. 1, d)
+Art. 6, Abs. 1
 Art. 7
 Art. 7, Abs. 2
 Art. 7, Abs. 4
@@ -552,7 +553,6 @@ Art. 12bis, Abs. 3, b)
 Art. 12ter
 Art. 12ter
 Art. 12quater
-Art. 12quater
 
 Änderungstyp
 Grunderlass
@@ -565,6 +565,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 eingefügt
 Artikeltitel geändert
@@ -592,7 +593,6 @@ eingefügt
 eingefügt
 aufgehoben
 eingefügt
-aufgehoben
 
 nGS-Fundstelle
 13-89
@@ -604,6 +604,7 @@ nGS-Fundstelle
 2017-067
 2025-004
 2025-004
+2026-036
 44–23
 23–81
 25–89
@@ -619,6 +620,7 @@ Erlassdatum
 15.08.2017
 28.01.2025
 28.01.2025
+04.08.2026
 18.11.2008
 12.06.1988
 08.11.1990
@@ -634,6 +636,7 @@ keine Angabe
 01.01.2018
 01.01.2026
 01.01.2026
+01.10.2026
 keine Angabe
 keine Angabe
 keine Angabe
@@ -688,7 +691,6 @@ keine Angabe
 44–23
 2025-004
 44–23
-2025-004
 
 28.01.2025
 28.01.2025
@@ -703,7 +705,6 @@ keine Angabe
 18.11.2008
 28.01.2025
 18.11.2008
-28.01.2025
 
 01.01.2026
 01.01.2026
@@ -718,12 +719,12 @@ keine Angabe
 keine Angabe
 01.01.2026
 keine Angabe
-01.01.2026
 
 9
 
 711.70
 Bestimmung
+Art. 12quater
 Art. 15
 Art. 16
 Art. 17
@@ -744,6 +745,7 @@ Art. 27quater
 Art. 27quinquies
 
 Änderungstyp
+aufgehoben
 geändert
 geändert
 geändert
@@ -764,6 +766,7 @@ aufgehoben
 aufgehoben
 
 nGS-Fundstelle
+2025-004
 34–113
 44–23
 42–55
@@ -784,6 +787,7 @@ nGS-Fundstelle
 43–38
 
 Erlassdatum
+28.01.2025
 01.04.1999
 18.11.2008
 23.01.2007
@@ -804,6 +808,7 @@ Erlassdatum
 23.09.2007
 
 Vollzugsbeginn
+01.01.2026
 keine Angabe
 keine Angabe
 keine Angabe
@@ -844,7 +849,6 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
-aufgehoben
 
 nGS-Fundstelle
 13-89
@@ -864,7 +868,6 @@ nGS-Fundstelle
 39–44
 42–55
 42–55
-43–38
 43–38
 43–38
 43–38
@@ -891,13 +894,11 @@ Erlassdatum
 23.09.2007
 23.09.2007
 23.09.2007
-23.09.2007
 
 10
 
 Vollzugsbeginn
 01.01.1979
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -939,10 +940,10 @@ Art. 17bis
 Art. 1
 Art. 27ter
 Art. 27quater
-Art. 27quinquies
 
 711.70
 Erlassdatum
+23.09.2007
 18.11.2008
 18.11.2008
 18.11.2008
@@ -965,6 +966,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 01.01.2018
@@ -975,6 +977,7 @@ keine Angabe
 01.01.2026
 
 Bestimmung
+Art. 27quinquies
 Art. 7
 Art. 12bis
 Art. 12ter
@@ -1030,6 +1033,7 @@ Art. 12bis
 28.01.2025
 28.01.2025
 28.01.2025
+04.08.2026
 
 01.01.2026
 01.01.2026
@@ -1044,6 +1048,7 @@ Art. 12bis
 01.01.2026
 01.01.2026
 01.01.2026
+01.10.2026
 
 Art. 12bis, Abs. 1
 Art. 12bis, Abs. 1, a)
@@ -1058,8 +1063,10 @@ Art. 12bis, Abs. 3, b)
 Art. 12ter
 Art. 12quater
 Art. 21, Abs. 1
+Art. 6, Abs. 1
 
 Änderungstyp
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -1094,9 +1101,11 @@ eingefügt
 eingefügt
 aufgehoben
 aufgehoben
+geändert
 geändert
 
 nGS-Fundstelle
+43–38
 44–23
 44–23
 44–23
@@ -1132,6 +1141,7 @@ nGS-Fundstelle
 2025-004
 2025-004
 2025-004
+2026-036
 
 11
 
