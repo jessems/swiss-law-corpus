@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.14"
 title: "Verordnung über das Corporate Design des Staates Freiburg"
 lang: "fr"
-version: "2026-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.14/versions/8607/show_as_json"
+version: "2026-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.14/versions/8698/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6346"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance relative à l'identité visuelle de l'Etat de Fribourg
 
 (OIV)
 
-du 06.12.2011 (version entrée en vigueur le 01.06.2026)
+du 06.12.2011 (version entrée en vigueur le 01.10.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -48,8 +48,12 @@ Arrête:
 
 - a) l'Université et les autres hautes écoles fribourgeoises;
 - b) le Centre de perfectionnement interprofessionnel;
-- c) le Musée d'art et d'histoire;
-- d) le Musée d'histoire naturelle;
+- c) les institutions culturelles de l'Etat suivantes:
+  -  la Bibliothèque cantonale et universitaire;
+  -  le Conservatoire;
+  -  le Musée d'art, d'archéologie et d'histoire;
+  -  le Musée d'histoire naturelle;
+- d) …
 - e) l'Etablissement cantonal des assurances sociales;
 - f) l'hôpital fribourgeois;
 - g) le Réseau fribourgeois de soins en santé mentale;
@@ -172,7 +176,7 @@ Arrête:
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Logotype (Art. 5)](https://bdlf.fr.ch/api/annex_document_dictionaries/9361)
+- [Annexe 1: Logotype (Art. 5)](https://bdlf.fr.ch/api/annex_document_dictionaries/10090)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -200,6 +204,12 @@ Arrête:
 | 26.05.2026 | Art. 8 al. 1 | modifié | 01.06.2026 | 2026_039 |
 | 26.05.2026 | Art. 8 al. 2 | introduit | 01.06.2026 | 2026_039 |
 | 26.05.2026 | Art. 8 al. 3 | introduit | 01.06.2026 | 2026_039 |
+| 27.10.2026 | Art. 3 al. 1, c) | modifié | 01.10.2026 | 2026_080 |
+| 27.10.2026 | Art. 3 al. 1, c), 1. | introduit | 01.10.2026 | 2026_080 |
+| 27.10.2026 | Art. 3 al. 1, c), 2. | introduit | 01.10.2026 | 2026_080 |
+| 27.10.2026 | Art. 3 al. 1, c), 3. | introduit | 01.10.2026 | 2026_080 |
+| 27.10.2026 | Art. 3 al. 1, c), 4. | introduit | 01.10.2026 | 2026_080 |
+| 27.10.2026 | Art. 3 al. 1, d) | abrogé | 01.10.2026 | 2026_080 |
 
 # Tableau des modifications – Par article
 
@@ -212,6 +222,12 @@ Arrête:
 | Art. 2 al. 2, a) | introduit | 03.12.2024 | 01.01.2025 | 2024_101 |
 | Art. 2 al. 2, b) | introduit | 03.12.2024 | 01.01.2025 | 2024_101 |
 | Art. 3 | modifié | 16.06.2015 | 01.07.2015 | 2015_055 |
+| Art. 3 al. 1, c) | modifié | 27.10.2026 | 01.10.2026 | 2026_080 |
+| Art. 3 al. 1, c), 1. | introduit | 27.10.2026 | 01.10.2026 | 2026_080 |
+| Art. 3 al. 1, c), 2. | introduit | 27.10.2026 | 01.10.2026 | 2026_080 |
+| Art. 3 al. 1, c), 3. | introduit | 27.10.2026 | 01.10.2026 | 2026_080 |
+| Art. 3 al. 1, c), 4. | introduit | 27.10.2026 | 01.10.2026 | 2026_080 |
+| Art. 3 al. 1, d) | abrogé | 27.10.2026 | 01.10.2026 | 2026_080 |
 | Art. 3 al. 1, e) | modifié | 28.04.2020 | 01.05.2020 | 2020_046 |
 | Art. 3 al. 1, l) | introduit | 03.12.2024 | 01.01.2025 | 2024_101 |
 | Art. 3 al. 1, m) | introduit | 03.12.2024 | 01.01.2025 | 2024_101 |
