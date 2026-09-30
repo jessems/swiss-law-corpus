@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.11"
 title: "Wasserverordnung"
 lang: "de"
-version: "2026-06-01"
-source: "https://zh.odat.ch/cc/724.11-133.html"
+version: "2026-10-01"
+source: "https://zh.odat.ch/cc/724.11-134.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22896"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,11 +16,11 @@ Wasserverordnung (WsV)
 
 Der Regierungsrat,
 
-gestützt auf §§ 7 Abs. 1, 14 Abs. 3, 21, 23 Abs. 2, 24 Abs. 3, 25 Abs. 1, 27 Abs. 4, 35 Abs. 4, 43 Abs. 1, 44 Abs. 3, 67 Abs. 1, 71 Abs. 4, 86 Abs. 2, 102 Abs. 1 und 2 sowie 116 Abs. 2 des Wassergesetzes vom 12. Dezember 2022 (WsG)[^3], Art. 24 f des Bundesgesetzes vom 1. Juli 1966 über den Natur- und Heimatschutz[^4], Art. 36 Abs. 1 des Raumplanungsgesetzes vom 22. Juni 1979[^5]
+gestützt auf §§ 7 Abs. 1, 14 Abs. 3, 21, 23 Abs. 2, 24 Abs. 3, 25 Abs. 1, 27 Abs. 4, 35 Abs. 4, 43 Abs. 1, 44 Abs. 3, 67 Abs. 1, 71 Abs. 4, 86 Abs. 2, 102 Abs. 1 und 2 sowie 116 Abs. 2 des Wassergesetzes vom 12. Dezember 2022 (WsG)[^3], Art. 24 f des Bundesgesetzes vom 1. Juli 1966 über den Natur- und Heimatschutz, Art. 36 Abs. 1 des Raumplanungsgesetzes vom 22. Juni 1979[^4]
 
-, Art. 12 des Wasserbaugesetzes vom 21. Juni 1991 (WBG)[^6], Art. 18 und 23 des Stauanlagengesetzes vom 1. Oktober 2010 (StAG)[^7], Art. 36 des Umweltschutzgesetzes vom 7. Oktober 1983 (USG)[^8], Art. 45 des Gewässerschutzgesetzes vom 24. Januar 1991 (GSchG)[^9]
+, Art. 12 des Wasserbaugesetzes vom 21. Juni 1991 (WBG)[^5], Art. 18 und 23 des Stauanlagengesetzes vom 1. Oktober 2010 (StAG)[^6], Art. 36 des Umweltschutzgesetzes vom 7. Oktober 1983 (USG)[^7], Art. 45 des Gewässerschutzgesetzes vom 24. Januar 1991 (GSchG)[^8]
 
-, Art. 45 Abs. 1 der Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)[^10] und Art. 22 des Bundesgesetzes vom 21. Juni 1991 über die Fischerei[^11],
+, Art. 45 Abs. 1 der Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV)[^9] und Art. 22 des Bundesgesetzes vom 21. Juni 1991 über die Fischerei[^10],
 
 beschliesst:
 
@@ -117,7 +117,7 @@ Der Gewässerraum wird nach den Vorgaben der Baudirektion je Gewässer, Gewässe
 
 ###### § 12 Festlegung im nutzungsplanerischen Verfahren – a. Antrag
 
-<sup>1</sup> Die Planungsträgerin oder der Planungsträger kann im Rahmen von nutzungsplanerischen Verfahren gemäss §§ 36–89 des Planungs- und Baugesetzes vom 7. September 1975 (PBG)[^12] beantragen, den Gewässerraum gemäss Art. 41 a und 41 b GSchV[^10] festzulegen.
+<sup>1</sup> Die Planungsträgerin oder der Planungsträger kann im Rahmen von nutzungsplanerischen Verfahren gemäss §§ 36–89 des Planungs- und Baugesetzes vom 7. September 1975 (PBG)[^11] beantragen, den Gewässerraum gemäss Art. 41 a und 41 b GSchV[^9] festzulegen.
 
 <sup>2</sup> Der Antrag ist dem Amt für Raumentwicklung mit folgenden Unterlagen einzureichen:
 
@@ -379,7 +379,7 @@ Die Gemeinden informieren die Betroffenen innert eines Jahres seit der Festsetzu
 
 - a. eine frühzeitige Erkennung,
 - b. die Warnung und Alarmierung der zuständigen Organe des Bevölkerungsschutzes,
-- c. die notwendigen Fachinformationen und die fachliche Beratung der Gemeinden sowie der Partnerorganisationen gemäss § 3 des Bevölkerungsschutzgesetzes vom 4. Februar 2008 (BSG)[^13].
+- c. die notwendigen Fachinformationen und die fachliche Beratung der Gemeinden sowie der Partnerorganisationen gemäss § 3 des Bevölkerungsschutzgesetzes vom 4. Februar 2008 (BSG)[^12].
 
 <sup>2</sup> Das AWEL betreibt eine Hochwasserfachstelle und einen hydrometrischen Dienst.
 
@@ -611,7 +611,7 @@ Die endgültige Höhe der Subvention wird festgesetzt und die Subvention ausgeri
 
 ###### § 65 Vollzugs- und Aufsichtsbehörde
 
-<sup>1</sup> Das AWEL ist zuständig für den Vollzug der kantonalen Aufgaben gemäss dem Stauanlagengesetz und der Stauanlagenverordnung vom 23. November 2022 (StAV)[^14], soweit nichts anderes bestimmt ist.
+<sup>1</sup> Das AWEL ist zuständig für den Vollzug der kantonalen Aufgaben gemäss dem Stauanlagengesetz und der Stauanlagenverordnung vom 23. November 2022 (StAV)[^13], soweit nichts anderes bestimmt ist.
 
 <sup>2</sup> Es ist Aufsichtsbehörde für Stauanlagen, die dem Stauanlagengesetz unterstehen, soweit sie nicht der direkten Bundesaufsicht unterstehen.
 
@@ -774,7 +774,7 @@ Als Anlagen mit wassergefährdenden Flüssigkeiten gelten Tankanlagen, Gebindela
 
 ###### § 82 d. Störfallbetriebe
 
-Bewilligungspflichtig sind, unabhängig von ihrem Standort, Tankanlagen von Betrieben, die der Störfallverordnung vom 27. Februar 1991[^15] unterstehen, wenn mindestens ein Tank mehr als 2000 Liter Nutzvolumen hat.
+Bewilligungspflichtig sind, unabhängig von ihrem Standort, Tankanlagen von Betrieben, die der Störfallverordnung vom 27. Februar 1991[^14] unterstehen, wenn mindestens ein Tank mehr als 2000 Liter Nutzvolumen hat.
 
 ###### § 83 Unterhalt
 
@@ -936,7 +936,7 @@ Die Bestimmungen dieses Abschnitts betreffen Betriebe, in denen Industrieabwasse
 
 <sup>1</sup> Die Inhaberinnen und Inhaber der Betriebe kontrollieren selbstständig die Beschaffenheit des abzuleitenden Abwassers (Eigenkontrolle).
 
-<sup>2</sup> Sie befolgen die Vorgaben der Gewässerschutzverordnung[^10] und der gewässerschutzrechtlichen Bewilligung.
+<sup>2</sup> Sie befolgen die Vorgaben der Gewässerschutzverordnung[^9] und der gewässerschutzrechtlichen Bewilligung.
 
 ###### § 104 Branchenkontrolle
 
@@ -979,7 +979,7 @@ Das AWEL führt einen Industrie- und Gewerbekataster.
 
 ###### § 109 b. Störfallbetriebe
 
-Untersteht ein Betrieb der Störfallverordnung[^15], werden die Massnahmen in der Regel mit denjenigen der Störfallvorsorge abgestimmt.
+Untersteht ein Betrieb der Störfallverordnung[^14], werden die Massnahmen in der Regel mit denjenigen der Störfallvorsorge abgestimmt.
 
 ###### § 110 Pikettdienst
 
@@ -1344,13 +1344,15 @@ Wird das Grundwasser abgesenkt, um Bauten und Anlagen zu erstellen, beträgt die
 
 <sup>3</sup> Die beanspruchte Fläche wird in der Regel in der Konzession oder Bewilligung planlich festgelegt.
 
-###### § 148 Langdauernde Inanspruchnahmen – a. Nutzungsgebühr
+###### § 148[^15] Langdauernde Inanspruchnahmen – a. Nutzungsgebühr
 
 <sup>1</sup> Für langdauernde konzessions- oder bewilligungspflichtige Inanspruchnahmen von Gewässergrundstücken des Kantons, des zugehörigen Wassers, des Erdreichs oder der Luftsäule ist eine Nutzungsgebühr zu entrichten.
 
 <sup>2</sup> Die Nutzungsgebühr ist jährlich zu entrichten und bemisst sich nach der beanspruchten Fläche in Quadratmetern.
 
-<sup>3</sup> Sie beträgt 5% des Landwerts angrenzender Grundstücke, multipliziert mit dem Nutzungsfaktor.
+<sup>3</sup> Sie berechnet sich aus dem Landwert angrenzender Grundstücke, multipliziert mit dem Zinssatz und dem Nutzungsfaktor.
+
+<sup>4</sup> Der Zinssatz bestimmt sich nach dem am 1. Januar geltenden Referenzzinssatz für Hypotheken gemäss Art. 12 a der Verordnung über die Miete und Pacht von Wohn- und Geschäftsräumen vom 9. Mai 1990[^16].
 
 ###### § 149 b. Landwert
 
@@ -1788,7 +1790,7 @@ Die Aufsichtsorgane und Sachverständigen kündigen den Inhaberinnen und Inhaber
 
 - a. einer Branchenkontrolle,
 - b. einer Eigenkontrolle oder
-- c. der privaten Kontrolle gemäss § 4 der Besonderen Bauverordnung I vom 6. Mai 1981[^16].
+- c. der privaten Kontrolle gemäss § 4 der Besonderen Bauverordnung I vom 6. Mai 1981[^17].
 
 <sup>2</sup> Für die Kontrolle von Anlagen und Betrieben können fachkundige Dritte beigezogen werden.
 
@@ -1906,7 +1908,7 @@ Gegen den Neuzuteilungsentwurf und die Entschädigung für die Minderzuteilung k
 
 <sup>3</sup> Wer keine Einsprache erhoben hat, ist zur Anfechtung der Festlegung nicht berechtigt.
 
-<sup>4</sup> Bleiben nach festgelegter Neuzuteilung Einsprachen über die Höhe der Entschädigung für die Minderzuteilung streitig, ist das Schätzungsverfahren gemäss dem Gesetz betreffend die Abtretung von Privatrechten vom 30. November 1879[^17] durchzuführen.
+<sup>4</sup> Bleiben nach festgelegter Neuzuteilung Einsprachen über die Höhe der Entschädigung für die Minderzuteilung streitig, ist das Schätzungsverfahren gemäss dem Gesetz betreffend die Abtretung von Privatrechten vom 30. November 1879[^18] durchzuführen.
 
 ###### § 204 e. Rechtskraft
 
@@ -1942,7 +1944,7 @@ Wurde gegen die Entschädigung für die Minderzuteilung keine Einsprache erhoben
 
 ###### § 209 Gebühren
 
-Für Amtshandlungen, die gestützt auf das Wassergesetz und diese Verordnung erfolgen, werden Gebühren nach Massgabe der Gebührenverordnung zum Vollzug des Umweltrechts vom 3. November 1993[^18] und der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^19] erhoben.
+Für Amtshandlungen, die gestützt auf das Wassergesetz und diese Verordnung erfolgen, werden Gebühren nach Massgabe der Gebührenverordnung zum Vollzug des Umweltrechts vom 3. November 1993[^19] und der Gebührenordnung für die Verwaltungsbehörden vom 30. Juni 1966[^20] erhoben.
 
 ###### § 210 Gebühren für bestehende Konzessionen und Bewilligungen – a. Grundsatz
 
@@ -2088,19 +2090,20 @@ Gewässer anzustreben
 [^1]: OS 81, 182; Begründung siehe ABl 2025-08-22.
 [^2]: Inkrafttreten: 1. Juni 2026.
 [^3]: LS 724.1.
-[^4]: SR 451.
-[^5]: SR 700.
-[^6]: SR 721.100.
-[^7]: SR 721.101.
-[^8]: SR 814.01.
-[^9]: SR 814.20.
-[^10]: SR 814.201.
-[^11]: SR 923.0.
-[^12]: LS 700.1.
-[^13]: LS 520.
-[^14]: SR 721.101.1.
-[^15]: SR 814.012.
-[^16]: LS 700.21.
-[^17]: LS 781.
-[^18]: LS 710.2.
-[^19]: LS 682.
+[^4]: SR 700.
+[^5]: SR 721.100.
+[^6]: SR 721.101.
+[^7]: SR 814.01.
+[^8]: SR 814.20.
+[^9]: SR 814.201.
+[^10]: SR 923.0.
+[^11]: LS 700.1.
+[^12]: LS 520.
+[^13]: SR 721.101.1.
+[^14]: SR 814.012.
+[^15]: Fassung gemäss RRB vom 27. Mai 2026 (OS 81, 423; ABl 2026-06-12). In Kraft seit 1. Oktober 2026.
+[^16]: SR 221.213.11.
+[^17]: LS 700.21.
+[^18]: LS 781.
+[^19]: LS 710.2.
+[^20]: LS 682.
