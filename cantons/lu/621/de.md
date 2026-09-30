@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2026-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/4586/show_as_json"
+version: "2026-10-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/4965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 (StV)
 
-vom 12.12.2000 (Stand 01.01.2026)
+vom 12.12.2000 (Stand 01.10.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -440,20 +440,24 @@ beschliesst:
 
 <sup>3</sup> Die Kosten der Lustat Statistik Luzern für ihre Leistungen nach Absatz 2 werden durch den Kanton getragen.
 
+###### § 51a<sup>bis</sup> \* Massgebende Mehreinnahmen
+
+<sup>1</sup> Massgebend für die Berechnung der Mehreinnahmen nach § 259h Absatz 1 StG sind die per Ende Kalenderjahr rechtskräftig veranlagten, vereinnahmten und zwischen den berechtigten Kantonen aufgeteilten Roherträge. Vom Rohertrag wird der Bundesanteil in Abzug gebracht.
+
 ###### § 51b \* Berechnung der Verteilung des Gemeindeanteils
 
-<sup>1</sup> Massgebend für die Berechnung der Ertragsausfälle nach § 259h Absatz 3 StG ist die Differenz der individuellen Steuerbeträge je Einheit, multipliziert mit dem Steuerfuss des Jahres vor dem Verteiljahr.
+<sup>1</sup> Massgebend für die Berechnung der Ertragsausfälle nach § 259h Absatz 3 StG ist die Differenz der individuellen Steuerbeträge je Einheit, multipliziert mit dem Steuerfuss zwei Jahre vor dem Verteiljahr. \*
 
-<sup>2</sup> Änderungen des Steuergesetzes, die zwischen dem sechsten bis vierten Jahr vor dem Verteiljahr und der Änderung des Steuergesetzes vom 18. März 2024 erfolgt sind, werden bei der Berechnung der Ertragsausfälle mitberücksichtigt.
+<sup>2</sup> Änderungen des Steuergesetzes, die zwischen dem siebten bis fünften Jahr vor dem Verteiljahr und der Änderung des Steuergesetzes vom 18. März 2024 erfolgt sind, werden bei der Berechnung der Ertragsausfälle mitberücksichtigt. \*
 
 <sup>3</sup> Die Verteilung des Gemeindeanteils wird aufgrund der neusten amtlichen statistischen Grundlagen und Steuerdaten berechnet, die am Stichtag bei der Lustat Statistik Luzern verfügbar sind. Dieser Stichtag fällt
 
-- a. auf den 30. Juni des Jahres vor dem Verteiljahr, soweit die Verteilung nach Ertragsausfällen und Einwohnerzahl erfolgt,
-- b. auf den 28. Februar des Jahres vor dem Verteiljahr, soweit die Verteilung nach Einwohnerzahl erfolgt.
+- a. \* auf den 30. Juni zwei Jahre vor dem Verteiljahr, soweit die Verteilung nach Ertragsausfällen und Einwohnerzahl erfolgt,
+- b. \* auf den 1. Januar des Jahres vor dem Verteiljahr, soweit die Verteilung nach Einwohnerzahl erfolgt.
 
 ###### § 51c \* Verfahren
 
-<sup>1</sup> Der Regierungsrat beschliesst jährlich die errechneten Beträge an die Einwohnergemeinden. Die zuständige Behörde informiert die Einwohnergemeinden über diesen Beschluss mittels Gutschriftsanzeige.
+<sup>1</sup> Der Regierungsrat beschliesst jährlich die errechneten Beträge an die Einwohnergemeinden. Die zuständige Behörde teilt den Einwohnergemeinden jeweils bis spätestens am 31. Januar ihren Anteil mit und zahlt diesen bis zum 30. April des Verteiljahres aus. Verspätete Zahlungen sind zinspflichtig. \*
 
 # 3 Schlussbestimmungen
 
@@ -572,8 +576,14 @@ G 2000 430
 | § 51 | 06.05.2014 | 09.02.2014 | aufgehoben | G 2014 249 |
 | Titel 2a | 12.11.2024 | 01.01.2025 | eingefügt | G 2024-075 |
 | § 51a | 12.11.2024 | 01.01.2025 | eingefügt | G 2024-075 |
+| § 51a<sup>bis</sup> | 09.12.2026 | 01.10.2026 | eingefügt | 2026-087 |
 | § 51b | 12.11.2024 | 01.01.2025 | eingefügt | G 2024-075 |
+| § 51b Abs. 1 | 09.12.2026 | 01.10.2026 | geändert | 2026-087 |
+| § 51b Abs. 2 | 09.12.2026 | 01.10.2026 | geändert | 2026-087 |
+| § 51b Abs. 3, a. | 09.12.2026 | 01.10.2026 | geändert | 2026-087 |
+| § 51b Abs. 3, b. | 09.12.2026 | 01.10.2026 | geändert | 2026-087 |
 | § 51c | 12.11.2024 | 01.01.2025 | eingefügt | G 2024-075 |
+| § 51c Abs. 1 | 09.12.2026 | 01.10.2026 | geändert | 2026-087 |
 | Titel 3.2 | 03.04.2007 | 01.01.2007 | aufgehoben | G 2007 42 |
 | § 54 | 03.04.2007 | 01.01.2007 | aufgehoben | G 2007 42 |
 
@@ -656,6 +666,12 @@ G 2000 430
 | 16.09.2025 | 01.01.2026 | § 14b Abs. 1 | geändert | K 2025 2817 |
 | 18.11.2025 | 01.01.2026 | § 25 Abs. 1, b. | geändert | G 2025-084 |
 | 18.11.2025 | 01.01.2026 | § 25 Abs. 2 | geändert | G 2025-084 |
+| 09.12.2026 | 01.10.2026 | § 51a<sup>bis</sup> | eingefügt | 2026-087 |
+| 09.12.2026 | 01.10.2026 | § 51b Abs. 1 | geändert | 2026-087 |
+| 09.12.2026 | 01.10.2026 | § 51b Abs. 2 | geändert | 2026-087 |
+| 09.12.2026 | 01.10.2026 | § 51b Abs. 3, a. | geändert | 2026-087 |
+| 09.12.2026 | 01.10.2026 | § 51b Abs. 3, b. | geändert | 2026-087 |
+| 09.12.2026 | 01.10.2026 | § 51c Abs. 1 | geändert | 2026-087 |
 
 [^1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 645
