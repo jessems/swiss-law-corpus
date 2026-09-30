@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Tierseuchenverordnung"
 lang: "de"
-version: "2022-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.11/versions/7832/show_as_json"
+version: "2026-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.11/versions/8681/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Tierseuchenverordnung
 
 (TiersV)
 
-vom 08.04.2014 (Fassung in Kraft getreten am 01.12.2022)
+vom 08.04.2014 (Fassung in Kraft getreten am 01.10.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -353,7 +353,7 @@ beschliesst:
 
 <sup>1</sup> Muss die Einsatzgruppe aufgeboten werden, so kann die Kantonstierärztin oder der Kantonstierarzt die übrigen Verwaltungseinheiten des Staates, die Oberämter, die Gemeinden und die nichtamtlichen Tierärztinnen und Tierärzte beiziehen, um am Standort des Seuchenherds oder an der Grenze der Schutzzone einzugreifen.
 
-###### Art. 37 Zusammenarbeit mit der Einsatzgruppe – Führung in Notlagen
+###### Art. 37 Zusammenarbeit mit der Einsatzgruppe – Führung in besonderen und ausserordentlichen Lagen
 
 <sup>1</sup> Liegt ein Seuchenereignis vor, welches das Amt mit seinen eigenen Mitteln und der Verstärkung durch die übrigen Verwaltungseinheiten des Staates nicht mehr kontrollieren kann, so informiert die Kantonstierärztin oder der Kantonstierarzt die Chefin oder den Chef des KFO.
 
@@ -451,6 +451,7 @@ beschliesst:
 | 08.11.2022 | Art. 12 | Titel geändert | 01.12.2022 | 2022_113 |
 | 08.11.2022 | Art. 12 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
 | 08.11.2022 | Art. 14 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
+| 29.09.2026 | Art. 37 | Titel geändert | 01.10.2026 | 2026_071 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -466,5 +467,6 @@ beschliesst:
 | Art. 14 Abs. 1 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. 20 Abs. 1 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 35 | geändert | 19.08.2014 | 01.09.2014 | 2014_064 |
+| Art. 37 | Titel geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Abschnitt 8 | geändert | 19.08.2014 | 01.09.2014 | 2014_064 |
 | Art. 38 | geändert | 19.08.2014 | 01.09.2014 | 2014_064 |
