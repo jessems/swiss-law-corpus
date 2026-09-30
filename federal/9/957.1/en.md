@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Federal Act of 3 October 2008 on Intermediated Securities (Federal Intermediated Securities Act, FISA)"
 short: "FISA"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2009-450-20230101-en-xml-6.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20261001/en/xml/fedlex-data-admin-ch-eli-cc-2009-450-20261001-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Intermediated Securities
 
 (Federal Intermediated Securities Act, FISA)
 
-of 3 October 2008 (Status as of 1 January 2023)
+of 3 October 2008 (Last amended on 1 October 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -298,18 +298,13 @@ An instruction issued by a custodian which is a participant in a securities clea
 
 <sup>3</sup> To the extent provided by the security agreement with the account holder, the custodian may realise the intermediated securities in accordance with Article 31 instead of returning them.
 
-###### Art. 23a[^41] Passing on of information
-
-The custodian designated by a company limited by shares under Article 697*i* paragraph 4 or Article 697*j* paragraph 3 of the Code of Obligations[^42] must ensure that on request downstream custodians pass on the following information:
-
-- a. the first name and surname or business name and address of the shareholder; and
-- b. the first name and surname and address of the beneficial owner.
+###### Art. 23a[^41]
 
 # Chapter 5 Disposition of Intermediated Securities and Effectiveness against Third Parties
 
 ## Section 1 Disposition of Intermediated Securities
 
-###### Art. 24 Credit[^43]
+###### Art. 24 Credit[^42]
 
 <sup>1</sup>
 
@@ -318,13 +313,13 @@ A disposition of intermediated securities may be effected by:
 - a. an instruction from the account holder to its custodian to transfer the intermediated securities; and
 - b. a credit of the intermediated securities to the acquirer's securities account.
 
-<sup>2</sup> The disposition shall be complete when the necessary credit has been made and has become effective against third parties. If the full legal rights are transferred as a result of the disposition, the transferor shall lose its rights in the intermediated securities.[^44]
+<sup>2</sup> The disposition shall be complete when the necessary credit has been made and has become effective against third parties. If the full legal rights are transferred as a result of the disposition, the transferor shall lose its rights in the intermediated securities.[^43]
 
 <sup>3</sup> The foregoing is without prejudice to the provisions governing acquisition by virtue of universal succession or debt enforcement.
 
 <sup>4</sup> This Article does not affect restrictions on the transfer of registered shares. Any other restriction is be ineffective against the transferee or third parties.
 
-###### Art. 25[^45] Control agreement
+###### Art. 25[^44] Control agreement
 
 <sup>1</sup> An act of disposal for intermediated securities may also be created, and becomes effective against third parties when the account holder and the custodian agree irrevocably that the custodian must carry out instructions from the acquirer without any further consent or cooperation on the part of the account holder.
 
@@ -336,7 +331,7 @@ The act of disposal may relate to:
 - b. all intermediated securities credited to a securities account; or
 - c. a proportion of the intermediated securities credited to a securities account up to a specified value.
 
-###### Art. 26[^46] Agreement with the custodian
+###### Art. 26[^45] Agreement with the custodian
 
 <sup>1</sup> The account holder may dispose of intermediated securities in favour of the custodian by concluding an agreement with it. The act of disposal shall be effective against third parties upon conclusion of the agreement.
 
@@ -356,14 +351,14 @@ A debit to a securities account must be reversed if:
   - 1. is void,
   - 2. was not issued by the account holder or the latter's agent,
   - 3. was revoked in due time by the account holder, or
-  - 4. was voided on the ground of mistake, erroneous transmission, fraud or duress; Article 26 of the Code of Obligations[^47] is reserved;
+  - 4. was voided on the ground of mistake, erroneous transmission, fraud or duress; Article 26 of the Code of Obligations[^46] is reserved;
 - c. the credit of intermediated securities to the acquirer's securities account does not correspond to the instruction or is not executed within the customary settlement period.
 
 <sup>2</sup> In the event of a reversal under paragraph 1 letter a or b, the account holder must prove that the instruction was defective. There is no right to reversal if the custodian proves that it did not know the defect in the instruction and could not be expected to know such defect despite the application of reasonable measures and procedures.
 
 <sup>3</sup> The reversal shall place the account holder in the same position as if the debit had never been made. Claims for damages under the provisions of the Code of Obligations are reserved.
 
-<sup>4</sup> Claims based on this Article become time-barred three years after the defect is discovered, or at the latest ten years after the date on which debit was made.[^48]
+<sup>4</sup> Claims based on this Article become time-barred three years after the defect is discovered, or at the latest ten years after the date on which debit was made.[^47]
 
 <sup>5</sup> An account holder who is a qualified investor may derogate from this Article by entering into an agreement with the custodian.
 
@@ -380,7 +375,7 @@ A custodian may reverse a credit of intermediated securities to a securities acc
 
 <sup>3</sup> A credit may not be reversed where intermediated securities of the same kind are no longer credited to that securities account or where third parties acting in good faith have acquired rights in those intermediated securities. In such cases the custodian shall have a claim for damages unless the account holder has disposed of the securities in good faith or had no reason to expect a demand for restitution when disposing of them.
 
-<sup>4</sup> Claims based on this Article become time-barred three years after the defect is discovered, or at the latest ten years after the date on which the credit was made.[^49]
+<sup>4</sup> Claims based on this Article become time-barred three years after the defect is discovered, or at the latest ten years after the date on which the credit was made.[^48]
 
 <sup>5</sup> An account holder who is a qualified investor may derogate from this Article by entering into an agreement with the custodian.
 
@@ -395,11 +390,11 @@ A person who acquires intermediated securities under Articles 24, 25 or 26 for v
 - a. the transferor had no power or authority to transfer the intermediated securities; or
 - b. the credit of intermediated securities to the transferor's securities account was reversed.
 
-<sup>2</sup> An acquirer who is not so protected is under a duty to make restitution of intermediated securities in the same quantity and of the same kind pursuant to the provisions of the Code of Obligations[^50] on unjust enrichment. The rights of third parties are not affected. The foregoing is without prejudice to other claims based on the Code of Obligations.
+<sup>2</sup> An acquirer who is not so protected is under a duty to make restitution of intermediated securities in the same quantity and of the same kind pursuant to the provisions of the Code of Obligations[^49] on unjust enrichment. The rights of third parties are not affected. The foregoing is without prejudice to other claims based on the Code of Obligations.
 
 <sup>3</sup> Where the acquirer who is bound to make restitution of the securities becomes subject to proceedings for compulsory liquidation, the beneficiary may require intermediated securities in the same quantity and of the same kind to be excluded from the acquirer's estate to the extent that it contains such intermediated securities.
 
-<sup>4</sup> Claims based on this paragraph 2 become time barred three years after the holder of the debited account becomes aware of its rights and of the identity of its debtor, or at the latest ten years after the debit date. Article 60 paragraph 2 of the Swiss Code of Obligations is reserved.[^51]
+<sup>4</sup> Claims based on this paragraph 2 become time barred three years after the holder of the debited account becomes aware of its rights and of the identity of its debtor, or at the latest ten years after the debit date. Article 60 paragraph 2 of the Swiss Code of Obligations is reserved.[^50]
 
 <sup>5</sup> Where the conditions for reversal of a credit under Article 28 are met, the acquirer may not object to the reversal on the basis of this Article.
 
@@ -407,9 +402,9 @@ A person who acquires intermediated securities under Articles 24, 25 or 26 for v
 
 <sup>1</sup> Where intermediated securities or interests in intermediated securities are disposed of pursuant to provisions of this Act, the disposition first in time shall prevail over further dispositions.
 
-<sup>2</sup> If the custodian has entered into an agreement with the account holder under Article 25 paragraph 1 without notifying the acquirer expressly of its rights created earlier, its right shall be deemed to be subordinated to the right of the acquirer.[^52]
+<sup>2</sup> If the custodian has entered into an agreement with the account holder under Article 25 paragraph 1 without notifying the acquirer expressly of its rights created earlier, its right shall be deemed to be subordinated to the right of the acquirer.[^51]
 
-<sup>3</sup> …[^53]
+<sup>3</sup> …[^52]
 
 <sup>4</sup> The foregoing is without prejudice to agreements to modify the priorities of rights over intermediated securities, but such agreements are effective only as between the parties bound by them.
 
@@ -422,7 +417,7 @@ A person who acquires intermediated securities under Articles 24, 25 or 26 for v
 The secured party may realise intermediated securities in which a security interest has been created according to the terms and conditions stipulated in the security agreement by:
 
 - a. selling the intermediated securities and offsetting the proceeds against the secured debt; or
-- b. appropriating the intermediated securities whose value can be determined objectively and offsetting their value against the secured debt.[^54]
+- b. appropriating the intermediated securities whose value can be determined objectively and offsetting their value against the secured debt.[^53]
 
 <sup>2</sup> This power is not affected by the commencement of debt enforcement, reorganisation or protective proceedings in respect of the provider of the security interest.
 
@@ -440,7 +435,7 @@ The secured party may realise intermediated securities in which a security inter
 
 ###### Art. 33
 
-<sup>1</sup> A custodian shall be liable for the loss caused to an account holder in relation to the custody or transfer of intermediated securities, pursuant to the provisions of the Code of Obligations[^55], unless otherwise provided in this Article.
+<sup>1</sup> A custodian shall be liable for the loss caused to an account holder in relation to the custody or transfer of intermediated securities, pursuant to the provisions of the Code of Obligations[^54], unless otherwise provided in this Article.
 
 <sup>2</sup> A custodian which is authorised to hold intermediated securities with a sub-custodian shall be liable for any failure to exercise due care in the selection and instruction of the sub-custodian and in verifying its continued compliance with the selection criteria.
 
@@ -473,7 +468,7 @@ Amendments to existing law are contained in the Annex hereto.
 
 <sup>2</sup> The Federal Council shall set the commencement date.
 
-Commencement date:[^56] 1 January 2010
+Commencement date:[^55] 1 January 2010
 
 Art. 470 para. 2<sup>bis</sup> of the Code of Obligations (No 3 of Annex): 1 October 2009
 
@@ -485,7 +480,7 @@ Annex
 
 The federal acts below are amended as follows:
 
-…[^57]
+…[^56]
 
 [^1]: SR 101
 [^2]: BBl 2006 9315
@@ -527,20 +522,19 @@ The federal acts below are amended as follows:
 [^38]: Amended by No I 9 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
 [^39]: Amended by No I 9 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
 [^40]: Amended by No I 9 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^41]: Inserted by No I 8 of the Federal Act of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
-[^42]: SR 220
+[^41]: Inserted by No I 8 of the Federal Act of 12 Dec. 2014 on the Implementation of the Revised Recommendations 2012 of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Repealed by Annex No 12 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, with effect from 1 Oct. 2026 (AS 2026 323; BBl 2024 1607).
+[^42]: Amended by Annex No 14 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 [^43]: Amended by Annex No 14 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 [^44]: Amended by Annex No 14 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 [^45]: Amended by Annex No 14 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^46]: Amended by Annex No 14 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^47]: SR 220
+[^46]: SR 220
+[^47]: Amended by Annex No 29 of the FA of 15 June 2018 (Revision of the Law of Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
 [^48]: Amended by Annex No 29 of the FA of 15 June 2018 (Revision of the Law of Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^49]: Amended by Annex No 29 of the FA of 15 June 2018 (Revision of the Law of Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^50]: SR 220
-[^51]: Amended by Annex No 29 of the FA of 15 June 2018 (Revision of the Law of Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^52]: Amended by Annex No 14 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^53]: Repealed by Annex No 14 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^54]: Amended by Annex No 14 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^55]: SR 220
-[^56]: FCD of 6 May 2009.
-[^57]: The amendments may be consulted under AS 2009 3577.
+[^49]: SR 220
+[^50]: Amended by Annex No 29 of the FA of 15 June 2018 (Revision of the Law of Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^51]: Amended by Annex No 14 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^52]: Repealed by Annex No 14 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^53]: Amended by Annex No 14 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^54]: SR 220
+[^55]: FCD of 6 May 2009.
+[^56]: The amendments may be consulted under AS 2009 3577.

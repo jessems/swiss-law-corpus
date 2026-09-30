@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Loi fédérale du 3 octobre 2008 sur les titres intermédiés (LTI)"
 short: "LTI"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-450-20230101-fr-xml-8.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2009-450-20261001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les titres intermédiés[^1]*
 
 (LTI)
 
-du 3 octobre 2008 (État le 1<sup>er</sup> janvier 2023)
+du 3 octobre 2008 (État le 1<sup>er</sup> octobre 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -296,12 +296,7 @@ L’instruction d’un dépositaire qui participe à un système de compensation
 
 <sup>3</sup> Si le contrat constitutif de la sûreté conclu avec le titulaire du compte le stipule, le dépositaire peut réaliser les titres conformément à l’art. 31 au lieu de les restituer.
 
-###### Art. 23a[^37] Transmission des informations
-
-Le dépositaire désigné par une société anonyme en vertu des art. 697*i*, al. 4, ou 697*j*, al. 3, du code des obligations[^38] doit veiller à ce que les dépositaires situés en aval de la chaîne lui transmettent, sur demande, les informations suivantes:
-
-- a. nom et prénom ou raison sociale et adresse de l’actionnaire;
-- b. nom, prénom et adresse de l’ayant droit économique.
+###### Art. 23a[^37]
 
 # Chapitre 5 Actes de disposition sur les titres intermédiés et effets à l’égard des tiers
 
@@ -316,13 +311,13 @@ L’acte de disposition portant sur des titres intermédiés intervient:
 - a. par une instruction du titulaire d’un compte au dépositaire tendant au transfert des titres à l’acquéreur;
 - b. par l’inscription des titres au crédit du compte de l’acquéreur (bonification).
 
-<sup>2</sup> L’acte de disposition est parfait et opposable aux tiers au moment de la bonification. Si le titulaire du compte transfère la titularité, il perd ses droits sur les titres intermédiés au même moment.[^39]
+<sup>2</sup> L’acte de disposition est parfait et opposable aux tiers au moment de la bonification. Si le titulaire du compte transfère la titularité, il perd ses droits sur les titres intermédiés au même moment.[^38]
 
 <sup>3</sup> Les dispositions relatives à l’acquisition par succession universelle ou par exécution forcée sont réservées.
 
 <sup>4</sup> Les restrictions à la transmissibilité des actions nominatives sont réservées. Toute autre restriction à la transmissibilité est inopposable à l’acquéreur et aux tiers.
 
-###### Art. 25[^40] Convention de contrôle
+###### Art. 25[^39] Convention de contrôle
 
 <sup>1</sup> Le titulaire d’un compte peut disposer de titres intermédiés et l’acte de disposition est rendu opposable aux tiers en concluant avec le dépositaire une convention par laquelle le dépositaire s’engage irrévocablement à exécuter les instructions de l’acquéreur sans nouveau consentement ni concours du titulaire du compte.
 
@@ -334,7 +329,7 @@ L’acte de disposition peut porter:
 - b. sur tous les titres figurant au crédit d’un compte;
 - c. sur une partie des titres figurant au crédit d’un compte à concurrence d’une valeur déterminée.
 
-###### Art. 26[^41] Convention avec le dépositaire
+###### Art. 26[^40] Convention avec le dépositaire
 
 <sup>1</sup> Le titulaire d’un compte peut disposer de titres intermédiés en faveur du dépositaire en concluant avec lui une convention. L’acte de disposition est opposable aux tiers dès la conclusion de la convention.
 
@@ -354,14 +349,14 @@ Le débit de titres intermédiés dans un compte de titres peut être extourné:
   - 1. nulle,
   - 2. n’émanant pas du titulaire du compte ni de son représentant,
   - 3. révoquée en temps utile par le titulaire du compte,
-  - 4. invalidée en raison d’une erreur de déclaration ou de transmission, d’un dol ou d’une crainte fondée; l’art. 26 du code des obligations[^42] est réservé;
+  - 4. invalidée en raison d’une erreur de déclaration ou de transmission, d’un dol ou d’une crainte fondée; l’art. 26 du code des obligations[^41] est réservé;
 - c. si la bonification au compte de titres de l’acquéreur ne correspond pas à l’instruction ou n’a pas lieu dans le délai usuel pour l’exécution.
 
 <sup>2</sup> Dans le cas mentionné à l’al. 1, let. a et b, le titulaire du compte doit prouver que l’instruction était défectueuse. Le droit à l’extourne n’existe pas si le dépositaire prouve qu’il ne connaissait pas le défaut de l’instruction ni n’aurait dû le connaître bien qu’il ait mis en œuvre à cette fin des mesures et des procédures raisonnables.
 
 <sup>3</sup> Par l’extourne, le titulaire du compte est traité comme si le débit n’avait jamais été effectué. Des dommages-intérêts fondés sur le code des obligations sont réservés.
 
-<sup>4</sup> Les prétentions fondées sur le présent article se prescrivent par trois ans à compter de la découverte du défaut et, dans tous les cas, par dix ans à compter de la date du débit.[^43]
+<sup>4</sup> Les prétentions fondées sur le présent article se prescrivent par trois ans à compter de la découverte du défaut et, dans tous les cas, par dix ans à compter de la date du débit.[^42]
 
 <sup>5</sup> Les titulaires d’un compte qui sont des investisseurs qualifiés peuvent déroger au présent article par convention avec leur dépositaire.
 
@@ -378,7 +373,7 @@ Le dépositaire peut extourner la bonification de titres intermédiés dans un c
 
 <sup>3</sup> L’extourne est exclue lorsqu’aucun titre intermédié du même genre ne figure plus au crédit du compte ou lorsque des tiers ont acquis des droits sur ces titres de bonne foi. Dans ce cas, le dépositaire a droit à la contrevaleur des titres crédités, sauf si le titulaire du compte s’est dessaisi des titres de bonne foi ou ne pouvait s’attendre à être tenu de les restituer.
 
-<sup>4</sup> Les prétentions fondées sur le présent article se prescrivent par trois ans à compter de la découverte du défaut et, dans tous les cas, par dix ans à compter de la date de la bonification.[^44]
+<sup>4</sup> Les prétentions fondées sur le présent article se prescrivent par trois ans à compter de la découverte du défaut et, dans tous les cas, par dix ans à compter de la date de la bonification.[^43]
 
 <sup>5</sup> Les titulaires d’un compte qui sont des investisseurs qualifiés peuvent déroger au présent article par convention avec leur dépositaire.
 
@@ -393,11 +388,11 @@ Quiconque, de bonne foi et à titre onéreux, acquiert des titres intermédiés 
 - a. si l’aliénateur n’avait pas le pouvoir de disposer des titres intermédiés;
 - b. si la bonification des titres intermédiés a été extournée dans le compte de l’aliénateur.
 
-<sup>2</sup> Si l’acquéreur n’est pas protégé dans son acquisition, il est tenu de restituer des titres intermédiés en même nombre et de même genre conformément aux dispositions du code des obligations[^45] sur l’enrichissement illégitime. Les droits de tiers ne sont pas affectés. D’autres prétentions fondées sur le code des obligations sont réservées.
+<sup>2</sup> Si l’acquéreur n’est pas protégé dans son acquisition, il est tenu de restituer des titres intermédiés en même nombre et de même genre conformément aux dispositions du code des obligations[^44] sur l’enrichissement illégitime. Les droits de tiers ne sont pas affectés. D’autres prétentions fondées sur le code des obligations sont réservées.
 
 <sup>3</sup> Si l’acquéreur tenu à la restitution fait l’objet d’une procédure d’exécution forcée tendant à l’exécution générale, l’ayant droit peut exiger à son profit la distraction de titres intermédiés en même nombre et de même genre dans la mesure où de tels titres se trouvent dans la masse.
 
-<sup>4</sup> Les prétentions fondées sur l’al. 2 se prescrivent par trois ans à compter du jour où le titulaire du compte débité a eu connaissance de son droit et de l’identité de son débiteur et, dans tous les cas, par dix ans à compter de la date du débit. L’art. 60, al. 2, du code des obligations est réservé.[^46]
+<sup>4</sup> Les prétentions fondées sur l’al. 2 se prescrivent par trois ans à compter du jour où le titulaire du compte débité a eu connaissance de son droit et de l’identité de son débiteur et, dans tous les cas, par dix ans à compter de la date du débit. L’art. 60, al. 2, du code des obligations est réservé.[^45]
 
 <sup>5</sup> L’acquéreur ne peut invoquer le présent article pour s’opposer à l’extourne d’une bonification visée à l’art. 28.
 
@@ -405,9 +400,9 @@ Quiconque, de bonne foi et à titre onéreux, acquiert des titres intermédiés 
 
 <sup>1</sup> Entre les actes de disposition relatifs à des titres intermédiés ou à des droits sur des titres intermédiés qui ont été effectués selon les dispositions de la présente loi, l’acte antérieur prime l’acte postérieur.
 
-<sup>2</sup> Si le dépositaire conclut avec le titulaire d’un compte une convention au sens de l’art. 25, al. 1, sans signaler expressément à l’acquéreur ses droits antérieurs, ceux-ci sont réputés subordonnés aux droits de l’acquéreur.[^47]
+<sup>2</sup> Si le dépositaire conclut avec le titulaire d’un compte une convention au sens de l’art. 25, al. 1, sans signaler expressément à l’acquéreur ses droits antérieurs, ceux-ci sont réputés subordonnés aux droits de l’acquéreur.[^46]
 
-<sup>3</sup> …[^48]
+<sup>3</sup> …[^47]
 
 <sup>4</sup> Les accords modifiant le rang des droits sur des titres intermédiés sont réservés; ils ne déploient d’effets qu’entre les parties à ces accords.
 
@@ -420,7 +415,7 @@ Quiconque, de bonne foi et à titre onéreux, acquiert des titres intermédiés 
 Le bénéficiaire d’une sûreté portant sur des titres intermédiés peut les réaliser aux conditions stipulées dans le contrat constitutif de la sûreté:
 
 - a. en vendant les titres intermédiés et en compensant le produit de la réalisation avec la créance garantie;
-- b. si leur valeur peut être estimée objectivement, en s’appropriant les titres intermédiés et en imputant leur valeur sur la créance garantie.[^49]
+- b. si leur valeur peut être estimée objectivement, en s’appropriant les titres intermédiés et en imputant leur valeur sur la créance garantie.[^48]
 
 <sup>2</sup> Ce droit subsiste lorsque le constituant de la sûreté fait l’objet d’une procédure d’exécution forcée ou d’une mesure d’assainissement ou de protection.
 
@@ -438,7 +433,7 @@ Le bénéficiaire d’une sûreté portant sur des titres intermédiés peut les
 
 ###### Art. 33
 
-<sup>1</sup> Le dépositaire répond des dommages causés au titulaire d’un compte en rapport avec la conservation ou le transfert des titres intermédiés conformément aux dispositions du code des obligations[^50], pour autant que le présent article n’en dispose pas autrement.
+<sup>1</sup> Le dépositaire répond des dommages causés au titulaire d’un compte en rapport avec la conservation ou le transfert des titres intermédiés conformément aux dispositions du code des obligations[^49], pour autant que le présent article n’en dispose pas autrement.
 
 <sup>2</sup> Le dépositaire qui détient des titres intermédiés auprès d’un sous-dépositaire répond du soin avec lequel il l’a choisi et instruit et du soin avec lequel il a contrôlé que les critères de son choix ont été durablement respectés.
 
@@ -471,7 +466,7 @@ Les modifications du droit en vigueur sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur:[^51] 1<sup>er</sup> janvier 2010
+Date de l'entrée en vigueur:[^50] 1<sup>er</sup> janvier 2010
 
 Art. 470, al. 2<sup>bis</sup>, du code des obligations (ch. 3 de l’annexe): 1<sup>er</sup> octobre 2009
 
@@ -483,7 +478,7 @@ Annexe
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^52]
+…[^51]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -521,19 +516,18 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^34]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
 [^35]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
 [^36]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^37]: Introduit par le ch. I 8 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^38]: RS 220
+[^37]: Introduit par le ch. I 8 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012 (RO 2015 1389; FF 2014 585). Abrogé par l’annexe ch. 12 de la LF du 26 sept. 2025 sur la transparence des personnes morales, avec effet au 1er oct. 2026 (RO 2026 323; FF 2024 1607).
+[^38]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 [^39]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
 [^40]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^41]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^42]: RS 220
+[^41]: RS 220
+[^42]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 [^43]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^44]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^45]: RS 220
-[^46]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^47]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^48]: Abrogé par l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^49]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^50]: RS 220
-[^51]: ACF du 6 mai 2009
-[^52]: Les mod. peuvent être consultées au RO 2009 3577.
+[^44]: RS 220
+[^45]: Nouvelle teneur selon l’annexe ch. 29 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^46]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^47]: Abrogé par l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^48]: Nouvelle teneur selon l’annexe ch. 14 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^49]: RS 220
+[^50]: ACF du 6 mai 2009
+[^51]: Les mod. peuvent être consultées au RO 2009 3577.
