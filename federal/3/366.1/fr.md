@@ -4,8 +4,8 @@ sr: "366.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/466"
 title: "Ordonnance du 21 juin 2013 concernant le Bureau central national Interpol Bern (Ordonnance Interpol)"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/466/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2013-466-20230901-fr-xml-2.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/466/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2013-466-20261001-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>concernant le Bureau central national Interpol Bern
 
 (Ordonnance Interpol)
 
-du 21 juin 2013 (État le 1<sup>er</sup> septembre 2023)
+du 21 juin 2013 (État le 1<sup>er</sup> octobre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -74,7 +74,8 @@ Les autorités suivantes peuvent accéder en ligne aux données du système d’
 - d. les autorités policières et les autorités douanières de la Confédération, pour l’accomplissement des tâches qui leur incombent en vertu de la loi du 18 mars 2005 sur les douanes[^10], et les autorités policières ou douanières des cantons, dans le cadre des tâches qui leur sont assignées par la loi;
 - e. les polices cantonales des étrangers, pour autant qu’elles exercent des tâches de police judiciaire ou de police de sécurité en vertu du droit cantonal;
 - f.[^11] le conseiller à la protection des données de fedpol, pour l’accomplissement de ses tâches de surveillance;
-- g. les services chargés de la maintenance, pour l’accomplissement de leurs tâches.
+- g. les services chargés de la maintenance, pour l’accomplissement de leurs tâches;
+- h.[^12] le Secrétariat d’État aux migrations, pour l’accomplissement des tâches qui lui sont dévolues en vertu de l’art. 108*c*, al. 1, de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^13].
 
 <sup>2</sup> Fedpol édicte un règlement de traitement.
 
@@ -88,11 +89,11 @@ Les autorités suivantes peuvent accéder en ligne aux données du système d’
 
 <sup>1</sup> Si, pour la prévention ou la poursuite d’infractions ou pour l’exécution de peines ou de mesures, un canton a besoin d’informations d’une autorité étrangère de poursuite pénale, il peut s’adresser au BCN en le priant de transmettre sa demande de renseignements au BCN du pays concerné ou au Secrétariat général d’Interpol.
 
-<sup>2</sup> Est réservée la compétence des cantons de correspondre directement avec les organes de police étrangers dans les cas visés à l’art. 35, al. 2, de l’ordonnance du 24 février 1982 sur l’entraide pénale internationale[^12].
+<sup>2</sup> Est réservée la compétence des cantons de correspondre directement avec les organes de police étrangers dans les cas visés à l’art. 35, al. 2, de l’ordonnance du 24 février 1982 sur l’entraide pénale internationale[^14].
 
 ###### Art. 7 Collaboration avec les autorités fédérales
 
-Le Ministère public de la Confédération peut demander des informations à d’autres pays par l’entremise du BCN dans les procédures pénales conduites selon le code de procédure pénale[^13] ainsi qu’aux fins de prévention d’infractions soumises à la juridiction fédérale.
+Le Ministère public de la Confédération peut demander des informations à d’autres pays par l’entremise du BCN dans les procédures pénales conduites selon le code de procédure pénale[^15] ainsi qu’aux fins de prévention d’infractions soumises à la juridiction fédérale.
 
 ###### Art. 8 Collaboration avec le secteur privé
 
@@ -103,17 +104,17 @@ Pour prévenir ou élucider des infractions, le BCN peut donner des renseignemen
 - a. s’il s’agit de parer à un danger imminent;
 - b. si la communication de ces renseignements est dans l’intérêt des personnes en cause et que celles-ci aient donné leur consentement ou que les circonstances permettent de présumer ce consentement.
 
-<sup>2</sup> Le BCN peut, afin de prévenir et d’élucider les vols et les détournements de véhicules, obtenir des informations de personnes morales si l’une des conditions de l’al. 1 est remplie. Déposer plainte équivaut à un consentement.[^14]
+<sup>2</sup> Le BCN peut, afin de prévenir et d’élucider les vols et les détournements de véhicules, obtenir des informations de personnes morales si l’une des conditions de l’al. 1 est remplie. Déposer plainte équivaut à un consentement.[^16]
 
 ###### Art. 9 Casier judiciaire informatisé VOSTRA
 
 Le BCN donne à d’autres autorités des renseignements tirés du casier judiciaire informatisé VOSTRA, dans les limites des dispositions sur le casier judiciaire informatisé.
 
-###### Art. 10 Système d’information relatif à l’admission à la circulation (SIAC)[^15]
+###### Art. 10 Système d’information relatif à l’admission à la circulation (SIAC)[^17]
 
 <sup>1</sup>
 
-Pour procéder aux comparaisons avec les avis de recherche, le BCN peut obtenir du SIAC les données suivantes:[^16]
+Pour procéder aux comparaisons avec les avis de recherche, le BCN peut obtenir du SIAC les données suivantes:[^18]
 
 - a. marque, numéro de châssis et signe distinctif;
 - b. observations complémentaires (avis de vol);
@@ -125,7 +126,7 @@ Pour procéder aux comparaisons avec les avis de recherche, le BCN peut obtenir 
 
 ###### Art. 11 Modalités de l’échange d’informations
 
-<sup>1</sup> L’échange d’informations porte uniquement sur les informations de police au sens de l’art. 1, al. 2, du règlement d’Interpol[^17].
+<sup>1</sup> L’échange d’informations porte uniquement sur les informations de police au sens de l’art. 1, al. 2, du règlement d’Interpol[^19].
 
 <sup>2</sup> Le destinataire des données ne peut traiter celles-ci que dans le but en vue duquel elles lui ont été communiquées. Lors de chaque communication de données, il doit être prévenu de cette restriction de traitement et du fait que le BCN se réserve le droit d’exiger des informations sur l’utilisation qui aura été faite de ces données.
 
@@ -136,9 +137,9 @@ En outre, le BCN informe le Secrétariat général d’Interpol et les BCN d’a
 - a. du fait que la communication de données à des services n’ayant pas qualité d’autorités étrangères exerçant des tâches de poursuite pénale ou de police n’est autorisée que cas par cas et avec l’accord exprès du BCN;
 - b. de toutes les autres restrictions de traitement imposées au BCN en vertu de la législation de la Confédération et de celles des cantons.
 
-<sup>4</sup> L’autorisation visée à l’al. 3, let. a, est donnée selon les modalités prévues par le droit suisse. La décision incombe au chef du BCN. Le conseiller à la protection des données de fedpol est entendu au préalable.[^18]
+<sup>4</sup> L’autorisation visée à l’al. 3, let. a, est donnée selon les modalités prévues par le droit suisse. La décision incombe au chef du BCN. Le conseiller à la protection des données de fedpol est entendu au préalable.[^20]
 
-<sup>5</sup> Si le BCN envisage de communiquer au pays d’origine ou de provenance les données de requérants d’asile, de réfugiés reconnus ou de personnes nécessitant une protection qui séjournent en Suisse, les exigences prévues à l’art. 2 de l’ordonnance 3 du 11 août 1999 sur l’asile[^19] s’appliquent.
+<sup>5</sup> Si le BCN envisage de communiquer au pays d’origine ou de provenance les données de requérants d’asile, de réfugiés reconnus ou de personnes nécessitant une protection qui séjournent en Suisse, les exigences prévues à l’art. 2 de l’ordonnance 3 du 11 août 1999 sur l’asile[^21] s’appliquent.
 
 ###### Art. 12 Demandes du Secrétariat général d’Interpol
 
@@ -146,11 +147,11 @@ En outre, le BCN informe le Secrétariat général d’Interpol et les BCN d’a
 
 Le BCN est tenu de répondre aux demandes du Secrétariat général d’Interpol selon les modalités prévues par le droit suisse. Cette règle est notamment valable pour les demandes concernant:
 
-- a. la communication à des entités allogènes selon l’art. 27 du règlement d’Interpol[^20] de données de la Suisse enregistrées auprès du Secrétariat général;
+- a. la communication à des entités allogènes selon l’art. 27 du règlement d’Interpol[^22] de données de la Suisse enregistrées auprès du Secrétariat général;
 - b. l’accès de nouveaux services à des données de la Suisse enregistrées auprès du Secrétariat général;
 - c. la consultation et l’enregistrement, par de nouveaux services, de données de la Suisse enregistrées auprès du Secrétariat général.
 
-<sup>2</sup> La décision relative aux demandes visées à l’al. 1, let. b et c, nécessite l’accord du chef du BCN. Le conseiller à la protection des données de fedpol est entendu au préalable.[^21]
+<sup>2</sup> La décision relative aux demandes visées à l’al. 1, let. b et c, nécessite l’accord du chef du BCN. Le conseiller à la protection des données de fedpol est entendu au préalable.[^23]
 
 <sup>3</sup> Un service n’est autorisé à accéder à des données de la Suisse enregistrées auprès du Secrétariat général ou à les consulter que si leur communication à ce service est également autorisée.
 
@@ -162,19 +163,19 @@ Le BCN garantit l’exactitude et l’actualité des informations de police qu�
 
 <sup>1</sup> Les données sont effacées du système d’information policière d’Interpol dès qu’elles ne répondent plus à un besoin.
 
-<sup>2</sup> Les données qui intéressent une procédure pénale conformément aux art. 95 à 99 du code de procédure pénale[^22] sont conservées au plus tard jusqu’à l’expiration des délais de prescription de l’action pénale et de la peine.
+<sup>2</sup> Les données qui intéressent une procédure pénale conformément aux art. 95 à 99 du code de procédure pénale[^24] sont conservées au plus tard jusqu’à l’expiration des délais de prescription de l’action pénale et de la peine.
 
 <sup>3</sup> L’effacement des données incombe au service de contrôle de fedpol.
 
 ###### Art. 15 Archivage des données du BCN
 
-Toutes les données dont le BCN n’a plus besoin sont proposées aux Archives fédérales en vue de leur archivage, conformément à la loi fédérale du 26 juin 1998 sur l’archivage[^23].
+Toutes les données dont le BCN n’a plus besoin sont proposées aux Archives fédérales en vue de leur archivage, conformément à la loi fédérale du 26 juin 1998 sur l’archivage[^25].
 
 # Section 3 Droit à l’information, à la rectification et à l’effacement de données
 
 ###### Art. 16
 
-<sup>1</sup> Si une personne souhaite être informée des données la concernant, elle doit présenter une demande au conseiller à la protection des données de fedpol dans la forme prévue à l’art. 16 de l’ordonnance du 31 août 2022 sur la protection des données[^24].[^25]
+<sup>1</sup> Si une personne souhaite être informée des données la concernant, elle doit présenter une demande au conseiller à la protection des données de fedpol dans la forme prévue à l’art. 16 de l’ordonnance du 31 août 2022 sur la protection des données[^26].[^27]
 
 <sup>2</sup> La communication des renseignements est régie par le droit de la collectivité publique (autre État, Confédération, canton) dont les autorités mènent ou ont mené l’enquête pénale. Fedpol transmet la requête à l’autorité compétente pour décision.
 
@@ -182,17 +183,17 @@ Toutes les données dont le BCN n’a plus besoin sont proposées aux Archives f
 
 <sup>4</sup> La communication d’un renseignement peut être refusée si elle risque de compromettre une poursuite pénale, l’exécution d’une peine ou la prévention d’un crime par la police.
 
-<sup>5</sup> Le droit d’accès aux données de recherche est régi par l’ordonnance RIPOL du 15 octobre 2008[^26].
+<sup>5</sup> Le droit d’accès aux données de recherche est régi par l’ordonnance RIPOL du 15 octobre 2008[^28].
 
-<sup>6</sup> Le droit d’accès aux données d’autorités d’autres États est régi par l’art. 18 du règlement d’Interpol[^27].
+<sup>6</sup> Le droit d’accès aux données d’autorités d’autres États est régi par l’art. 18 du règlement d’Interpol[^29].
 
-<sup>7</sup> L’exercice d’autres droits par la personne concernée est régi par l’art. 41 de la loi fédérale du 25 septembre 2020 sur la protection des données[^28].[^29]
+<sup>7</sup> L’exercice d’autres droits par la personne concernée est régi par l’art. 41 de la loi fédérale du 25 septembre 2020 sur la protection des données[^30].[^31]
 
 # Section 4 Surveillance et sécurité des données
 
 ###### Art. 17
 
-<sup>1</sup> Le conseiller à la protection des données de fedpol exerce la surveillance du traitement des données personnelles par le BCN.[^30]
+<sup>1</sup> Le conseiller à la protection des données de fedpol exerce la surveillance du traitement des données personnelles par le BCN.[^32]
 
 <sup>2</sup> Fedpol détermine dans un règlement de traitement les autorisations d’accès aux données et aux locaux de travail, et il veille à ce que ces derniers soient inaccessibles à toute personne non autorisée.
 
@@ -200,16 +201,16 @@ Toutes les données dont le BCN n’a plus besoin sont proposées aux Archives f
 
 ###### Art. 18 Abrogation du droit en vigueur
 
-L’ordonnance Interpol du 1<sup>er</sup> décembre 1986[^31] est abrogée.
+L’ordonnance Interpol du 1<sup>er</sup> décembre 1986[^33] est abrogée.
 
 ###### Art. 19 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2013.
 
 [^1]: RS 311.0
-[^2]: Statut de l’Organisation internationale de police criminelle, entré en vigueur le 13 juin 1956, dans sa version du 7 oct. 2008, entrée en vigueur le 5 déc. 2008. Ce document est disponible gratuitement auprès de l’Office fédéral de la police (fedpol), Nussbaumstrasse 29, 3003 Berne; il peut être aussi consulté sur le site internet: www.fedpol.admin.ch.
+[^2]: Statut de l’Organisation internationale de police criminelle, entré en vigueur le 13 juin 1956, dans sa version du 7 oct. 2008, entrée en vigueur le 5 déc. 2008. Ce document est disponible gratuitement auprès de l’Office fédéral de la police (fedpol), Nussbaumstrasse 29, 3003 Berne; il peut être aussi consulté sur le site internet: www.fedpol.admin.ch .
 [^3]: Cf. note de bas de page se rapportant à l’art. 1.
-[^4]: R du 2 nov. 2011 sur le traitement des données, entré en vigueur le 1er juil. 2012. Ce document est disponible gratuitement auprès de l’Office fédéral de la police (fedpol), Nussbaumstrasse 29, 3003 Berne; il peut être aussi consulté sur le site internet: www.fedpol.admin.ch.
+[^4]: R du 2 nov. 2011 sur le traitement des données, entré en vigueur le 1er juil. 2012. Ce document est disponible gratuitement auprès de l’Office fédéral de la police (fedpol), Nussbaumstrasse 29, 3003 Berne; il peut être aussi consulté sur le site internet: www.fedpol.admin.ch .
 [^5]: RS 360
 [^6]: RS 312.0
 [^7]: RS 312.2
@@ -217,23 +218,25 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2013.
 [^9]: RS 172.213.1
 [^10]: RS 631.0
 [^11]: Nouvelle teneur selon l’annexe 2 ch. II 48 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^12]: RS 351.11
-[^13]: RS 312.0
-[^14]: Introduit par l’annexe 2 ch. II de l’O RIPOL du 26 oct. 2016, en vigueur depuis le 1er déc. 2016 (RO 2016 3931).
-[^15]: Nouvelle teneur selon l’annexe 4 ch. II 4 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
-[^16]: Nouvelle teneur selon l’annexe 4 ch. II 4 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
-[^17]: Cf. note de bas de page se rapportant à l’art. 2, al. 3.
-[^18]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 48 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^19]: RS 142.314
-[^20]: Cf. note de bas de page se rapportant à l’art. 2, al. 3.
-[^21]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 48 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^22]: RS 312.0
-[^23]: RS 152.1
-[^24]: RS 235.11
-[^25]: Nouvelle teneur selon l’annexe 2 ch. II 48 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^26]: RS 361.0
-[^27]: Cf. note de bas de page se rapportant à l’art. 2, al. 3.
-[^28]: RS 235.1
-[^29]: Introduit par l’annexe 2 ch. II 48 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^30]: Nouvelle teneur selon l’annexe 2 ch. II 48 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^31]: [RO 1986 2318; 1987 279; 1992 1618 annexe ch. 5; 1993 1962 art. 36 ch. 7; 1996 3097; 1998 1561; 2001 3316; 2005 1351; 2008 4943 I 11; 2012 6731 annexe ch. 6]
+[^12]: Introduite par l’annexe 3 ch. 9 de l’O du 26 août 2026 sur les systèmes européen et national d’information et d’autorisation concernant les voyages, en vigueur depuis le 1er oct. 2026 (RO 2026 474).
+[^13]: RS 142.20
+[^14]: RS 351.11
+[^15]: RS 312.0
+[^16]: Introduit par l’annexe 2 ch. II de l’O RIPOL du 26 oct. 2016, en vigueur depuis le 1er déc. 2016 (RO 2016 3931).
+[^17]: Nouvelle teneur selon l’annexe 4 ch. II 4 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
+[^18]: Nouvelle teneur selon l’annexe 4 ch. II 4 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
+[^19]: Cf. note de bas de page se rapportant à l’art. 2, al. 3.
+[^20]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 48 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^21]: RS 142.314
+[^22]: Cf. note de bas de page se rapportant à l’art. 2, al. 3.
+[^23]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 48 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^24]: RS 312.0
+[^25]: RS 152.1
+[^26]: RS 235.11
+[^27]: Nouvelle teneur selon l’annexe 2 ch. II 48 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^28]: RS 361.0
+[^29]: Cf. note de bas de page se rapportant à l’art. 2, al. 3.
+[^30]: RS 235.1
+[^31]: Introduit par l’annexe 2 ch. II 48 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^32]: Nouvelle teneur selon l’annexe 2 ch. II 48 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^33]: [RO 1986 2318; 1987 279; 1992 1618 annexe ch. 5; 1993 1962 art. 36 ch. 7; 1996 3097; 1998 1561; 2001 3316; 2005 1351; 2008 4943 I 11; 2012 6731 annexe ch. 6]
