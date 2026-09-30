@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/758"
 title: "Federal Act of 15 June 2018 on Financial Services (Financial Services Act, FinSA)"
 short: "FinSA"
 lang: "en"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20240301/en/xml/fedlex-data-admin-ch-eli-cc-2019-758-20240301-en-xml-3.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20261001/en/xml/fedlex-data-admin-ch-eli-cc-2019-758-20261001-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Financial Services
 
 (Financial Services Act, FinSA)
 
-of 15 June 2018 (Status as of 1 March 2024)
+of 15 June 2018 (Last amended on 1 October 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -382,7 +382,7 @@ Client advisers are entered in the register of advisers if they prove that they:
 
 Client advisers shall not be entered in the register of advisers if they:
 
-- a. have been convicted of criminal offences in accordance with Articles 89 to 92 of this Act or Article 86 ISA[^20] or of property offences under Articles 137 to 172<sup>ter</sup> of the Swiss Criminal Code[^21]; or
+- have been convicted of criminal offences in accordance with Articles 89 to 92 of this Act or Article 86 ISA[^20] or of property offences under Articles 137 to 172<sup>ter</sup> of the Swiss Criminal Code[^21]; or
 - b. have been prohibited from performing the registrable activity in accordance with Article 33*a* FINMASA[^22] or from practising a profession in accordance with Article 33 FINMASA.
 
 <sup>3</sup> If client advisers are employed as staff by a financial service provider, the condition set out in paragraph 1 letter b may be fulfilled by the latter.
@@ -474,7 +474,7 @@ A prospectus does not need to be published if the public offer:
 
 A financial service provider need not publish a prospectus for securities offered publicly at a later stage:
 
-- a. as long as a valid prospectus exists; and
+- as long as a valid prospectus exists; and
 - b. if the issuer or the persons who have assumed responsibility for the prospectus have consented to its use.
 
 <sup>5</sup> Taking account of recognised international standards and legal developments abroad, the Federal Council may adjust the number of investors and the amounts specified under paragraph 1 letters b to e.
@@ -485,7 +485,7 @@ A financial service provider need not publish a prospectus for securities offere
 
 A prospectus need not be published if the following types of securities are offered publicly:
 
-- a. equity securities issued outside the scope of a capital increase in exchange for previously issued equity securities of the same class;
+- equity securities issued outside the scope of a capital increase in exchange for previously issued equity securities of the same class;
 - b. equity securities issued or delivered on the conversion or exchange of financial instruments of the same issuer or corporate group;
 - c. equity securities issued or delivered following the exercise of a right linked to financial instruments of the same issuer or corporate group;
 - d. securities offered for exchange in connection with a takeover, provided that information exists that is equivalent in terms of content to a prospectus;
@@ -548,7 +548,7 @@ The prospectus shall contain the essential information for the investor's decisi
 
 The reviewing body may provide that information need not be included in the prospectus if:
 
-- a. disclosure would be seriously detrimental to the issuer and omission would not mislead investors with regard to facts and circumstances that are essential to an informed assessment of the quality of the issuer and the characteristics of the securities;
+- disclosure would be seriously detrimental to the issuer and omission would not mislead investors with regard to facts and circumstances that are essential to an informed assessment of the quality of the issuer and the characteristics of the securities;
 - b. the information in question is only of minor importance and has no bearing on the assessment of the business situation and the main prospects, risks and litigation of the issuer or of the guarantor and security provider; or
 - c. the information concerns securities traded on a trading venue, and the issuer's periodic reporting over the preceding three years complied with the applicable financial reporting requirements.
 
@@ -699,7 +699,7 @@ It shall grant a relaxation of the requirements uniformly and, in particular, wi
 
 The reviewing body may approve a prospectus produced under foreign legislation if:
 
-- a. it was produced in accordance with international standards established by international organisations of securities regulators; and
+- it was produced in accordance with international standards established by international organisations of securities regulators; and
 - b. the duty to inform, including with regard to providing financial information, is equivalent to the requirements set out in this Act; audited individual financial statements are not required.
 
 <sup>2</sup> It may provide that prospectuses approved in certain jurisdictions are considered approved in Switzerland too.
@@ -854,7 +854,7 @@ The prospectus may be published:
 
 <sup>3</sup> With regard to false or misleading information on main prospects, liability is limited to cases where such information was provided or distributed against better knowledge or without reference to the uncertainty regarding future developments.
 
-## Chapter 6 <br>Offering of Structured Products and Creation of In-House Funds
+## Chapter 6 Offering of Structured Products and Creation of In-House Funds
 
 ###### Art. 70 Structured products
 
@@ -1039,9 +1039,9 @@ Ombudsman's offices shall publish an activity report annually.
 
 <sup>3</sup> Contentious civil matters between different financial service providers or between financial service providers and clients are settled by the competent court or court of arbitration.
 
-###### Art. 88 Exchange of information
+###### Art. 88[^50] Information exchange
 
-FINMA, the supervisory organisation, the registration body, the reviewing body, the ombudsman's office and the FDF may exchange information not in the public domain which they require to fulfil their tasks.
+FINMA, the supervisory organisation, the registration authority, the reviewing body, the ombudsman’s office and the FDF may exchange all information and documents they require to fulfil their respective duties.
 
 # Title 7 Criminal Provisions
 
@@ -1073,7 +1073,7 @@ A fine not exceeding CHF 500,000 shall be imposed on any person who wilfully:
 
 ###### Art. 92 Exemptions
 
-Articles 89 to 91 do not apply to persons and entities subject to supervision in accordance with Article 3 FINMASA[^50] and to persons working for them.
+Articles 89 to 91 do not apply to persons and entities subject to supervision in accordance with Article 3 FINMASA[^51] and to persons working for them.
 
 # Title 8 Final Provisions
 
@@ -1108,9 +1108,9 @@ The provisions of Title 3 of this Act will come into force two years after this 
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-<sup>3</sup> This Act shall only come into force with the FinIA[^51].
+<sup>3</sup> This Act shall only come into force with the FinIA[^52].
 
-Commencement date: 1 January 2020[^52]
+Commencement date: 1 January 2020[^53]
 
 Annex
 
@@ -1120,7 +1120,7 @@ Annex
 
 The legislative instruments below are amended as follows:
 
-...[^53]
+…[^54]
 
 [^1]: SR 101
 [^2]: BBl 2015 8901
@@ -1171,7 +1171,8 @@ The legislative instruments below are amended as follows:
 [^47]: SR 954.1
 [^48]: SR 272
 [^49]: Amended by No I 4 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^50]: SR 956.1
-[^51]: SR 954.1
-[^52]: O of 6 Nov. 2019 on the Final Commencement of the Financial Institutions Act (AS 2019 4631).
-[^53]: The amendments may be consulted under AS 2019 4417.
+[^50]: Amended by Annex No 7 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, in force since 1 Oct. 2026 (AS 2026 323; BBl 2024 1607).
+[^51]: SR 956.1
+[^52]: SR 954.1
+[^53]: O of 6 Nov. 2019 on the Final Commencement of the Financial Institutions Act (AS 2019 4631).
+[^54]: The amendments may be consulted under AS 2019 4417.

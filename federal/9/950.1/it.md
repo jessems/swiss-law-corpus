@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/758"
 title: "Legge federale del 15 giugno 2018 sui servizi finanziari (Legge sui servizi finanziari, LSerFi)"
 short: "LSerFi"
 lang: "it"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20240301/it/xml/fedlex-data-admin-ch-eli-cc-2019-758-20240301-it-xml-4.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2019-758-20261001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sui servizi finanziari
 
 (Legge sui servizi finanziari, LSerFi)
 
-del 15 giugno 2018 (Stato 1° marzo 2024)
+del 15 giugno 2018 (Stato 1° ottobre 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1037,9 +1037,9 @@ L’organo di mediazione pubblica annualmente un rapporto sulla sua attività.
 
 <sup>3</sup> In merito alle controversie di diritto privato tra fornitori di servizi finanziari o tra questi ultimi e i loro clienti decide il giudice o il tribunale arbitrale competente.
 
-###### Art. 88 Scambio di informazioni
+###### Art. 88[^48] Scambio di informazioni
 
-La FINMA, l’organismo di vigilanza, il servizio di registrazione, l’organo di verifica, l’organo di mediazione e il DFF possono trasmettersi le informazioni non accessibili al pubblico di cui necessitano per l’adempimento dei loro compiti.
+La FINMA, l’organismo di vigilanza, il servizio di registrazione, l’organo di verifica, l’organo di mediazione e il DFF possono scambiarsi tutte le informazioni e i documenti necessari per l’adempimento dei loro compiti.
 
 # Titolo settimo: Disposizioni penali
 
@@ -1071,7 +1071,7 @@ La FINMA, l’organismo di vigilanza, il servizio di registrazione, l’organo d
 
 ###### Art. 92 Eccezioni
 
-Gli articoli 89–91 non si applicano agli assoggettati alla vigilanza secondo l’articolo 3 LFINMA[^48] e alle persone che esercitano un’attività per loro conto.
+Gli articoli 89–91 non si applicano agli assoggettati alla vigilanza secondo l’articolo 3 LFINMA[^49] e alle persone che esercitano un’attività per loro conto.
 
 # Titolo ottavo: Disposizioni finali
 
@@ -1106,9 +1106,9 @@ Dopo due anni dall’entrata in vigore della presente legge, le disposizioni del
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-<sup>3</sup> La presente legge entra in vigore soltanto unitamente alla LIsFi[^49].
+<sup>3</sup> La presente legge entra in vigore soltanto unitamente alla LIsFi[^50].
 
-Data dell’entrata in vigore: 1° gennaio 2020[^50]
+Data dell’entrata in vigore: 1° gennaio 2020[^51]
 
 Allegato
 
@@ -1118,16 +1118,16 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^51]
+...[^52]
 
 [^1]: RS 101
 [^2]: FF 2015 7293
 [^3]: RS 961.01
 [^4]: RS 831.40
 [^5]: RS 951.31
-[^6]: Nuovo testo giusta il n. I 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^6]: Nuovo testo giusta la cifra I n. 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
 [^7]: RS 958.1
-[^8]: Nuovo testo giusta il n. I 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^8]: Nuovo testo giusta la cifra I n. 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
 [^9]: RS 220
 [^10]: RS 952.0
 [^11]: RS 954.1
@@ -1136,15 +1136,15 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^14]: Nuovo testo giusta l’all. n. 4 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
 [^15]: RS 956.1
 [^16]: RS 956.1
-[^17]: Nuovo testo giusta il n. I 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^17]: Nuovo testo giusta la cifra I n. 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
 [^18]: RS 961.01
 [^19]: RS 311.0
 [^20]: RS 956.1
 [^21]: RS 172.010
 [^22]: RS 172.021
 [^23]: RS 958.1
-[^24]: Nuovo testo giusta il n. I 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^25]: Introdotto dal n. I 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^24]: Nuovo testo giusta la cifra I n. 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^25]: Introdotto dalla cifra I n. 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
 [^26]: RS 952.0
 [^27]: RS 954.1
 [^28]: RS 951.31
@@ -1166,8 +1166,9 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^44]: RS 952.0
 [^45]: RS 954.1
 [^46]: RS 272
-[^47]: Nuovo testo giusta il n. I 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^48]: RS 956.1
-[^49]: RS 954.1
-[^50]: O del 6 nov. 2019 concernente l’entrata in vigore integrale della legge sugli istituti finanziari (RU 2019 4631).
-[^51]: Le mod. possono essere consultate alla RU 2019 4417.
+[^47]: Nuovo testo giusta la cifra I n. 4 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^48]: Nuovo testo giusta l’all. n. 7 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^49]: RS 956.1
+[^50]: RS 954.1
+[^51]: O del 6 nov. 2019 concernente l’entrata in vigore integrale della legge sugli istituti finanziari (RU 2019 4631).
+[^52]: Le mod. possono essere consultate alla RU 2019 4417.
