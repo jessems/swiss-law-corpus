@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "820.61"
 title: "Verordnung über die Neuordnung der Pflegefinanzierung"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/820.61/versions/7504/show_as_json"
+version: "2026-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/820.61/versions/8661/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6454"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Neuordnung der Pflegefinanzierung
 
 (NPFV)
 
-vom 25.01.2011 (Fassung in Kraft getreten am 01.01.2022)
+vom 25.01.2011 (Fassung in Kraft getreten am 01.10.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -89,6 +89,9 @@ beschliesst:
 | 14.06.2022 | Art. 1 Abs. 3, c) | geändert | 01.01.2022 | 2022_067 |
 | 14.06.2022 | Art. 1 Abs. 3a | eingefügt | 01.01.2022 | 2022_067 |
 | 14.06.2022 | Art. 1 Abs. 4 | geändert | 01.01.2022 | 2022_067 |
+| 25.08.2026 | Art. 1 Abs. 3a, a) | geändert | 01.10.2026 | 2026_060 |
+| 25.08.2026 | Art. 1 Abs. 3a, b) | geändert | 01.10.2026 | 2026_060 |
+| 25.08.2026 | Art. 1 Abs. 3a, c) | geändert | 01.10.2026 | 2026_060 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -103,4 +106,7 @@ beschliesst:
 | Art. 1 Abs. 3, b) | geändert | 14.06.2022 | 01.01.2022 | 2022_067 |
 | Art. 1 Abs. 3, c) | geändert | 14.06.2022 | 01.01.2022 | 2022_067 |
 | Art. 1 Abs. 3a | eingefügt | 14.06.2022 | 01.01.2022 | 2022_067 |
+| Art. 1 Abs. 3a, a) | geändert | 25.08.2026 | 01.10.2026 | 2026_060 |
+| Art. 1 Abs. 3a, b) | geändert | 25.08.2026 | 01.10.2026 | 2026_060 |
+| Art. 1 Abs. 3a, c) | geändert | 25.08.2026 | 01.10.2026 | 2026_060 |
 | Art. 1 Abs. 4 | geändert | 14.06.2022 | 01.01.2022 | 2022_067 |
