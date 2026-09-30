@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/600"
 title: "Bundesgesetz vom 17. Juni 2016 über das Strafregister-Informationssystem VOSTRA (Strafregistergesetz, StReG)"
 short: "StReG"
 lang: "de"
-version: "2025-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/600/20250615/de/xml/fedlex-data-admin-ch-eli-cc-2022-600-20250615-de-xml-2.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/600/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2022-600-20261001-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz<br>über das Strafregister-Informationssystem VOSTRA
 
 (Strafregistergesetz, StReG)
 
-vom 17. Juni 2016 (Stand am 15. Juni 2025)
+vom 17. Juni 2016 (Stand am 1. Oktober 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -726,24 +726,25 @@ Folgende angeschlossene Behörden können durch ein Abrufverfahren in alle im Be
 | l. die für den Vollzug des Bundesgesetzes vom 27. September 2013[^64] über die im Ausland erbrachten privaten Sicherheitsdienstleistungen (BPS) zuständige Bundesbehörde: |  | für die Überprüfung von Personen, die für ein Sicherheitsunternehmen nach Art. 2 BPS verantwortlich sind oder die private Sicherheitsdienstleistungen im Ausland erbringen; |
 | m. das Bundesamt für Statistik: |  | für die Bearbeitung der Daten nach dem Bundesstatistikgesetz vom 9. Oktober 1992[^65] (BStatG), insbesondere für:– die Ergänzung der fehlenden Daten zur Person– die Qualitätssicherung bei Mehrfachlieferungen von Urteilen; |
 | n. die für die Meldungen zur Löschung von DNA-Profilen und weiteren erkennungsdienstlichen Daten zuständigen zentralen Stellen der Kantone: |  | für die Abklärung der Voraussetzungen für die Löschung von Profilen nach den Art. 16–19 des DNA-Profil-Gesetzes vom 20. Juni 2003 sowie von erkennungsdienstlichen Daten nach Art. 354 StGB; |
-| o. die Vollzugsstelle für den Zivildienst[^66]: |  | 1. für den Ausschluss aus dem Zivildienst oder von der Zivildienstleistung nach dem Zivildienstgesetz vom 6. Oktober 1995[^67] (ZDG), 2. für die Prüfung des Leumundes für bestimmte Einsätze nach dem ZDG. |
+| o. die Vollzugsstelle für den Zivildienst[^66]: |  | 1. für den Ausschluss aus dem Zivildienst oder von der Zivildienstleistung nach dem Zivildienstgesetz vom 6. Oktober 1995[^67] (ZDG), 2. für die Prüfung des Leumundes für bestimmte Einsätze nach dem ZDG; |
+| p.[^68] die dem Eidgenössischen Finanzdepartement angegliederte Kontrollstelle gemäss Artikel 39 Absatz 1 des Bundesgesetzes vom 26. September 2025[^69] über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPG): |  | für die Erkennung von Meldepflichtverletzungen und die Durchführung von Kontrollverfahren nach Artikel 36 Absatz 1 Buchstabe c TJPG. |
 
 ###### Art. 47 Online abfragende Behörden mit Zugang zum Behördenauszug 3
 
 Folgende angeschlossene Behörden können durch ein Abrufverfahren in alle im Behördenauszug 3 erscheinenden Daten (Art. 39) Einsicht nehmen, soweit dies für die Erfüllung der nachstehend genannten Aufgaben notwendig ist:
 
-| a. die für den Strassenverkehr zuständigen Behörden der Kantone: |  | für die Erteilung oder den Entzug von Führer- oder Lernfahrausweisen nach dem Strassenverkehrsgesetz vom 19. Dezember 1958[^68]; |
+| a. die für den Strassenverkehr zuständigen Behörden der Kantone: |  | für die Erteilung oder den Entzug von Führer- oder Lernfahrausweisen nach dem Strassenverkehrsgesetz vom 19. Dezember 1958[^70]; |
 |---|---|---|
-| b. die für Entscheide über den Ausschluss vom Schutzdienst zuständigen Stellen der Kantone: |  | für die Prüfung eines Ausschlusses vom Schutzdienst nach dem Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002[^69]; |
+| b. die für Entscheide über den Ausschluss vom Schutzdienst zuständigen Stellen der Kantone: |  | für die Prüfung eines Ausschlusses vom Schutzdienst nach dem Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002[^71]; |
 | c. die Eidgenössische Finanzmarktaufsicht (FINMA): |  | für die Prüfung der Gewähr für einwandfreie Geschäftstätigkeit von Personen, die nach den Finanzmarktgesetzen eine Bewilligung, eine Anerkennung, eine Zulassung oder eine Registrierung der FINMA benötigen; |
 | d. die Eidgenössische Revisionsaufsichtsbehörde: |  | für die Erteilung oder den Entzug von Zulassungen, die Erteilung von Verweisen und die Verhängung von Massnahmen gegenüber natürlichen Personen, die für staatlich beaufsichtigte Revisionsunternehmen tätig sind; |
-| e.[^70] die Oberaufsichtsbehörde des Bundes über das Handelsregister: |  | für die Prüfung nach Artikel 928*a* Absatz 2<sup>bis</sup> des Obligationenrechts (OR)[^71]. |
+| e.[^72] die Oberaufsichtsbehörde des Bundes über das Handelsregister: |  | für die Prüfung nach Artikel 928*a* Absatz 2<sup>bis</sup> des Obligationenrechts (OR)[^73]. |
 
 ###### Art. 48 Online abfragende Behörden mit Zugang zum Behördenauszug 4
 
 Folgende angeschlossene Behörden können durch ein Abrufverfahren in alle im Behördenauszug 4 erscheinenden Daten (Art. 40) Einsicht nehmen, soweit dies für die Erfüllung der nachstehend genannten Aufgaben notwendig ist:
 
-| a. die für den Vollzug des Waffengesetzes vom 20. Juni 1997[^72] (WG) zuständigen kantonalen Behörden: |  | für die Erteilung oder den Entzug von Bewilligungen sowie die Beschlagnahme und Einziehung von Waffen nach WG; |
+| a. die für den Vollzug des Waffengesetzes vom 20. Juni 1997[^74] (WG) zuständigen kantonalen Behörden: |  | für die Erteilung oder den Entzug von Bewilligungen sowie die Beschlagnahme und Einziehung von Waffen nach WG; |
 |---|---|---|
 | b. die im Bundesamt für Polizei zuständige Stelle: |  | für die Erteilung oder den Entzug von Bewilligungen nach WG. |
 
@@ -770,13 +771,13 @@ Folgende nicht angeschlossene Behörden können auf schriftliches Gesuch hin in 
 
 | a. die kantonalen Kindes- und Erwachsenenschutzbehörden: |  | für die Anordnung und Aufhebung von Massnahmen des Kindes- oder Erwachsenenschutzes; |
 |---|---|---|
-| b. die nach Art. 429 des Zivilgesetzbuchs (ZGB)[^73] zuständigen Ärztinnen und Ärzte: |  | für die Anordnung der fürsorgerischen Unterbringung; |
+| b. die nach Art. 429 des Zivilgesetzbuchs (ZGB)[^75] zuständigen Ärztinnen und Ärzte: |  | für die Anordnung der fürsorgerischen Unterbringung; |
 | c. die für die Bewilligung und Aufsicht im Bereich der Pflegekinderaufsicht nach Art. 316 Abs. 2 ZGB zuständigen kantonalen Behörden: |  | für die Leumundsprüfung von Einrichtungen und Betreuungspersonen, die einer Bewilligungspflicht und einer Beaufsichtigung nach Bundesrecht oder kantonalem Recht unterstehen; |
 | d. die kantonalen Adoptionsbehörden nach Art. 316 Abs. 1<sup>bis</sup> ZGB: |  | für die Prüfung der Adoptionseignung künftiger Adoptiveltern; |
 | e. die Zentralstelle Internationale Adoptionen des Bundesamtes für Justiz: |  | für die Erhebung und den Austausch von Informationen über künftige Adoptiveltern im Rahmen von internationalen Adoptionsverfahren; |
-| f.[^74] ... |  |  |
+| f.[^76] … |  |  |
 | g. die Zivilgerichte: |  | für die Beweiserhebung, insbesondere bei der Anordnung und Aufhebung von Kindesschutzmassnahmen; |
-| h. das Bundesamt für Sport: |  | für die Leumundsprüfung im Hinblick auf die Erteilung, Sistierung oder den Entzug einer Anerkennung als «Jugend und Sport»-Kader nach Art. 10 des Sportförderungsgesetzes vom 17. Juni 2011[^75]; |
+| h. das Bundesamt für Sport: |  | für die Leumundsprüfung im Hinblick auf die Erteilung, Sistierung oder den Entzug einer Anerkennung als «Jugend und Sport»-Kader nach Art. 10 des Sportförderungsgesetzes vom 17. Juni 2011[^77]; |
 | i. die für die Begnadigung zuständigen Behörden des Bundes und der Kantone: |  | für die Durchführung von Begnadigungsverfahren; |
 | j. die in Anstalten des Straf- und Massnahmenvollzugs sowie für Untersuchungs- und Sicherheitshaft über personelle Angelegenheiten entscheidende Stelle: |  | für die Sicherheitsprüfung von Vollzugsmitarbeiterinnen und -mitarbeitern und von zum Vollzug beigezogenen Fachpersonen. |
 
@@ -788,7 +789,7 @@ Folgende nicht angeschlossene Behörden können auf schriftliches Gesuch hin in 
 
 <sup>3</sup> Die Abgabe von Strafregisterdaten an ausländische Behörden mittels Behördenauszug 1 schliesst die Übermittlung von im Strafregister eingetragenen elektronischen Kopien von Grundurteilen und von nachträglichen Entscheiden (Art. 22 Abs. 1) nicht mit ein.
 
-<sup>4</sup> Die Weitergabe ins Ausland muss unterbleiben, wenn die betroffene Person oder ihre Angehörigen dadurch der Gefahr ernsthafter Nachteile für Leib, Leben oder Freiheit im Sinne der Konvention vom 4. November 1950[^76] zum Schutze der Menschenrechte und Grundfreiheiten (EMRK) oder anderer, von der Schweiz ratifizierter internationaler Abkommen ausgesetzt werden könnten oder wenn die Gefahr einer Doppelbestrafung droht.
+<sup>4</sup> Die Weitergabe ins Ausland muss unterbleiben, wenn die betroffene Person oder ihre Angehörigen dadurch der Gefahr ernsthafter Nachteile für Leib, Leben oder Freiheit im Sinne der Konvention vom 4. November 1950[^78] zum Schutze der Menschenrechte und Grundfreiheiten (EMRK) oder anderer, von der Schweiz ratifizierter internationaler Abkommen ausgesetzt werden könnten oder wenn die Gefahr einer Doppelbestrafung droht.
 
 <sup>5</sup> Das Eidgenössische Justiz- und Polizeidepartement (EJPD) kann Weisungen über die Abgabe von Strafregisterauszügen an ausländische Behörden erlassen.
 
@@ -810,15 +811,15 @@ Die in diesem Gesetz (Art. 43–52) geregelten Zugangsrechte gelten auch für di
 
 ###### Art. 55 Sonderprivatauszug
 
-<sup>1</sup> Wer eine berufliche oder eine organisierte ausserberufliche Tätigkeit anbietet oder vermittelt, die einen regelmässigen Kontakt mit Minderjährigen oder mit anderen besonders schutzbedürftigen Personen umfasst oder die eine Tätigkeit im Gesundheitsbereich mit direktem Patientenkontakt beinhaltet, kann für die Leumundsprüfung einer sich bewerbenden oder einer bereits tätigen Person die Vorlage eines Sonderprivatauszugs verlangen.[^77]
+<sup>1</sup> Wer eine berufliche oder eine organisierte ausserberufliche Tätigkeit anbietet oder vermittelt, die einen regelmässigen Kontakt mit Minderjährigen oder mit anderen besonders schutzbedürftigen Personen umfasst oder die eine Tätigkeit im Gesundheitsbereich mit direktem Patientenkontakt beinhaltet, kann für die Leumundsprüfung einer sich bewerbenden oder einer bereits tätigen Person die Vorlage eines Sonderprivatauszugs verlangen.[^79]
 
-<sup>1bis</sup> Ebenso kann eine Behörde für die Erteilung oder den Entzug einer Bewilligung, die sich auf eine Tätigkeit nach Absatz 1 bezieht, von der betroffenen Person einen Sonderprivatauszug verlangen.[^78]
+<sup>1bis</sup> Ebenso kann eine Behörde für die Erteilung oder den Entzug einer Bewilligung, die sich auf eine Tätigkeit nach Absatz 1 bezieht, von der betroffenen Person einen Sonderprivatauszug verlangen.[^80]
 
-<sup>2</sup> Wer von einer Person einen Sonderprivatauszug verlangt, darf diesen nur für den in den Absätzen 1 und 1<sup>bis</sup> festgelegten Zweck weitergeben und verwenden.[^79]
+<sup>2</sup> Wer von einer Person einen Sonderprivatauszug verlangt, darf diesen nur für den in den Absätzen 1 und 1<sup>bis</sup> festgelegten Zweck weitergeben und verwenden.[^81]
 
 <sup>3</sup> Für die Bestellung eines Sonderprivatauszuges gelten die in Artikel 54 festgelegten Bedingungen.
 
-<sup>4</sup> Der Bestellung ist zusätzlich ein amtliches Formular beizufügen, auf dem der Anbieter oder Vermittler nach Absatz 1 oder die Bewilligungsbehörde nach Absatz 1<sup>bis</sup> bestätigt, dass sich die betreffende Person auf eine Tätigkeit nach Absatz 1 bewirbt oder eine solche Tätigkeit ausübt oder für eine solche Tätigkeit eine Bewilligung benötigt und dass sie dazu den Sonderprivatauszug vorlegen muss.[^80]
+<sup>4</sup> Der Bestellung ist zusätzlich ein amtliches Formular beizufügen, auf dem der Anbieter oder Vermittler nach Absatz 1 oder die Bewilligungsbehörde nach Absatz 1<sup>bis</sup> bestätigt, dass sich die betreffende Person auf eine Tätigkeit nach Absatz 1 bewirbt oder eine solche Tätigkeit ausübt oder für eine solche Tätigkeit eine Bewilligung benötigt und dass sie dazu den Sonderprivatauszug vorlegen muss.[^82]
 
 ###### Art. 56 Gebühren
 
@@ -836,10 +837,10 @@ Die in diesem Gesetz (Art. 43–52) geregelten Zugangsrechte gelten auch für di
 
 Keine Auskunft wird erteilt über automatisch protokollierte Abfragen (Art. 25), falls die Abfrage erfolgt ist:
 
-- a. durch die Bundesanwaltschaft, durch kantonale Staatsanwaltschaften oder durch Jugendstrafbehörden im Sinne von Artikel 6 Absatz 1 Buchstaben b und c JStPO[^81] zur Erfüllung der Aufgaben nach Artikel 45 Absatz 1 Buchstabe a des vorliegenden Gesetzes;
+- a. durch die Bundesanwaltschaft, durch kantonale Staatsanwaltschaften oder durch Jugendstrafbehörden im Sinne von Artikel 6 Absatz 1 Buchstaben b und c JStPO[^83] zur Erfüllung der Aufgaben nach Artikel 45 Absatz 1 Buchstabe a des vorliegenden Gesetzes;
 - b. durch das Bundesamt für Polizei zur Erfüllung der Aufgaben nach den Artikeln 45 Absatz 1 Buchstabe e und 46 Buchstabe a;
 - c. durch kantonale Polizeistellen zur Erfüllung der Aufgaben nach den Artikeln 45 Absatz 1 Buchstabe f und 46 Buchstabe d;
-- d.[^82] durch den NDB oder durch die Behörden nach Artikel 9 NDG[^83], die mit dem NDB zusammenarbeiten, zur Erfüllung der Aufgaben nach Artikel 46 Buchstaben b und c des vorliegenden Gesetzes;
+- d.[^84] durch den NDB oder durch die Behörden nach Artikel 9 NDG[^85], die mit dem NDB zusammenarbeiten, zur Erfüllung der Aufgaben nach Artikel 46 Buchstaben b und c des vorliegenden Gesetzes;
 - e. durch die für die internationale Rechtshilfe zuständige Stelle des Bundesamtes für Justiz zur Erfüllung der Aufgaben nach Artikel 45 Absatz 1 Buchstabe c;
 - f. durch ein Zwangsmassnahmengericht oder durch eine Rechtsmittelinstanz, sofern die Abfrage in einem Verfahren zur Genehmigung geheimer Überwachungsmassnahmen erfolgt ist;
 - g. durch die registerführende Stelle oder eine KOST, sofern die Abfrage erfolgt ist zum Zwecke der Auszugserstellung für eine Behörde nach den Buchstaben a–f oder für eine ausländische Behörde mit analogen Aufgaben;
@@ -849,15 +850,15 @@ Keine Auskunft wird erteilt über automatisch protokollierte Abfragen (Art. 25),
 
 <sup>4</sup> Die Auskunft wird mündlich in den Räumlichkeiten der registerführenden Stelle erteilt. Es wird kein direkter Einblick über den Computerbildschirm in VOSTRA gewährt. Ist die Person verzeichnet, so kann sie vor Ort alle sie betreffenden Datensätze einsehen. Die entsprechenden Datenblätter, welche die Einträge dokumentieren, dürfen nicht ausgehändigt werden.
 
-<sup>5</sup> Stellt die Person fest, dass ihre Daten nicht korrekt eingetragen sind, so kann sie ihre Ansprüche nach Artikel 41 des Datenschutzgesetzes vom 25. September 2020[^84] geltend machen.[^85]
+<sup>5</sup> Stellt die Person fest, dass ihre Daten nicht korrekt eingetragen sind, so kann sie ihre Ansprüche nach Artikel 41 des Datenschutzgesetzes vom 25. September 2020[^86] geltend machen.[^87]
 
 ## 4. Kapitel: Automatische Weiterleitung von Daten aus VOSTRA an Behörden
 
 ###### Art. 58 Meldungen an das Bundesamt für Statistik
 
-Die registerführende Stelle meldet dem Bundesamt für Statistik die für die statistische Bearbeitung nach dem BStatG[^86] erforderlichen Daten aus VOSTRA periodisch in elektronischer Form.
+Die registerführende Stelle meldet dem Bundesamt für Statistik die für die statistische Bearbeitung nach dem BStatG[^88] erforderlichen Daten aus VOSTRA periodisch in elektronischer Form.
 
-###### Art. 59[^87] Meldungen an die Gruppe Verteidigung
+###### Art. 59[^89] Meldungen an die Gruppe Verteidigung
 
 <sup>1</sup>
 
@@ -867,27 +868,27 @@ Die registerführende Stelle meldet der Gruppe Verteidigung zu den in Absatz 2 e
 - b. ausländische Grundurteile;
 - c. freiheitsentziehende Massnahmen;
 - d. Entscheide betreffend Nichtbewährung;
-- e.[^88] hängige Strafverfahren.
+- e.[^90] hängige Strafverfahren.
 
 <sup>2</sup>
 
 Die Gruppe Verteidigung darf die gemeldeten Daten für folgende Zwecke verwenden:
 
-- a. Prüfung einer Nichtrekrutierung, einer Zulassung zur Rekrutierung, eines Ausschlusses aus der Armee oder einer Wiederzulassung zur Armee, einer Degradation oder der Eignung für eine Beförderung oder Ernennung nach dem MG[^89];
+- a. Prüfung einer Nichtrekrutierung, einer Zulassung zur Rekrutierung, eines Ausschlusses aus der Armee oder einer Wiederzulassung zur Armee, einer Degradation oder der Eignung für eine Beförderung oder Ernennung nach dem MG[^91];
 - b. Prüfung von Hinderungsgründen für die Überlassung der persönlichen Waffe nach dem MG;
-- c. Prüfung eines Ausschlusses vom Schutzdienst nach dem Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002[^90].
+- c. Prüfung eines Ausschlusses vom Schutzdienst nach dem Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002[^92].
 
 <sup>3</sup> Die Meldung erfolgt über eine elektronische Schnittstelle zwischen dem Personalinformationssystem der Armee und des Zivilschutzes (PISA) und VOSTRA. Die Aufbereitung der Daten nach Absatz 1 erfolgt automatisiert und unter Verwendung der AHV-Nummer.
 
 ###### Art. 60 Meldungen an die zuständigen Strassenverkehrsbehörden
 
-<sup>1</sup> Die registerführende Stelle meldet der zuständigen Strassenverkehrsbehörde des Wohnsitz- oder Urteilskantons die neu in VOSTRA eingetragenen schweizerischen Grundurteile, die ein Fahrverbot im Sinne von Artikel 67*e* StGB[^91] oder Artikel 50*e* MStG[^92] enthalten, zur Eintragung in das Informationssystem Verkehrszulassung (IVZ)[^93].
+<sup>1</sup> Die registerführende Stelle meldet der zuständigen Strassenverkehrsbehörde des Wohnsitz- oder Urteilskantons die neu in VOSTRA eingetragenen schweizerischen Grundurteile, die ein Fahrverbot im Sinne von Artikel 67*e* StGB[^93] oder Artikel 50*e* MStG[^94] enthalten, zur Eintragung in das Informationssystem Verkehrszulassung (IVZ)[^95].
 
 <sup>2</sup> Die Meldung kann über eine elektronische Schnittstelle erfolgen.
 
 ###### Art. 61 Meldungen an die für die Teilung eingezogener Vermögenswerte zuständige Stelle des Bundesamtes für Justiz
 
-Die registerführende Stelle meldet der für die Teilung eingezogener Vermögenswerte zuständigen Stelle des Bundesamtes für Justiz die für die Durchführung von Teilungsverfahren nach dem Bundesgesetz vom 19. März 2004[^94] über die Teilung eingezogener Vermögenswerte erforderlichen elektronischen Kopien schweizerischer Grundurteile (Art. 22 Abs. 1), sofern eine Einziehung von Vermögenswerten angeordnet worden ist, deren Bruttobetrag mindestens 100 000 Franken beträgt.
+Die registerführende Stelle meldet der für die Teilung eingezogener Vermögenswerte zuständigen Stelle des Bundesamtes für Justiz die für die Durchführung von Teilungsverfahren nach dem Bundesgesetz vom 19. März 2004[^96] über die Teilung eingezogener Vermögenswerte erforderlichen elektronischen Kopien schweizerischer Grundurteile (Art. 22 Abs. 1), sofern eine Einziehung von Vermögenswerten angeordnet worden ist, deren Bruttobetrag mindestens 100 000 Franken beträgt.
 
 ###### Art. 62 Meldungen an die kantonalen Ausländerbehörden sowie an das Staatssekretariat für Migration
 
@@ -896,7 +897,7 @@ Die registerführende Stelle meldet der für die Teilung eingezogener Vermögens
 Die registerführende Stelle meldet den zuständigen kantonalen Ausländerbehörden folgende neu in VOSTRA eingetragenen Daten, falls sie Ausländerinnen und Ausländer betreffen:
 
 - a. schweizerische Grundurteile (Art. 18 und 20);
-- b. hängige Strafverfahren (Art. 24).[^95]
+- b. hängige Strafverfahren (Art. 24).[^97]
 
 <sup>1bis</sup>
 
@@ -907,21 +908,21 @@ Die registerführende Stelle meldet dem Staatssekretariat für Migration folgend
 - c. das effektive oder das von der Vollzugsbehörde festgelegte Ausreisedatum (Art. 20 Abs. 3 Bst. a) mit der Angabe des Ausreisegrundes: Ausschaffung, Auslieferung, Überstellung zum Zwecke des Sanktionsvollzugs im Ausland, freiwillige Ausreise;
 - d. den Aufschub des Vollzugs der Landesverweisung;
 - e. die Aufhebung des Aufschubs des Vollzugs der Landesverweisung;
-- f. Änderungen bei den gemeldeten Daten, welche die Landesverweisung betreffen.[^96]
+- f. Änderungen bei den gemeldeten Daten, welche die Landesverweisung betreffen.[^98]
 
-<sup>2</sup> Die gemeldeten Daten dürfen nur verwendet werden, soweit sie für den Vollzug des AIG[^97], des Bürgerrechtsgesetzes vom 20. Juni 2014[^98] oder des AsylG[^99] notwendig sind.[^100]
+<sup>2</sup> Die gemeldeten Daten dürfen nur verwendet werden, soweit sie für den Vollzug des AIG[^99], des Bürgerrechtsgesetzes vom 20. Juni 2014[^100] oder des AsylG[^101] notwendig sind.[^102]
 
 <sup>3</sup> Die Meldung erfolgt unter Angabe der AHV-Nummer.
 
 ###### Art. 63 Meldungen an die kantonalen Waffenbehörden
 
-<sup>1</sup> Die registerführende Stelle meldet den für den Vollzug des WG[^101] zuständigen kantonalen Behörden die neu in VOSTRA eingetragenen schweizerischen Grundurteile (Art. 18 und 20) und hängigen Strafverfahren (Art. 24), soweit diese eine im Informationssystem über den Erwerb und den Besitz von Feuerwaffen nach Artikel 32*a* Absatz 2 WG eingetragene Person betreffen und diese Person in diesem Register mit ihrer AHV-Nummer erfasst ist.
+<sup>1</sup> Die registerführende Stelle meldet den für den Vollzug des WG[^103] zuständigen kantonalen Behörden die neu in VOSTRA eingetragenen schweizerischen Grundurteile (Art. 18 und 20) und hängigen Strafverfahren (Art. 24), soweit diese eine im Informationssystem über den Erwerb und den Besitz von Feuerwaffen nach Artikel 32*a* Absatz 2 WG eingetragene Person betreffen und diese Person in diesem Register mit ihrer AHV-Nummer erfasst ist.
 
 <sup>2</sup> Die gemeldeten Daten dürfen nur verwendet werden, soweit sie für den Vollzug des WG notwendig sind.
 
 ###### Art. 64 Meldungen an den Heimatstaat
 
-<sup>1</sup> Die registerführende Stelle teilt in VOSTRA eingetragene Grundurteile und nachträgliche Entscheide gegen ausländische Staatsangehörige gestützt auf das Europäische Übereinkommen vom 20. April 1959[^102] über die Rechtshilfe in Strafsachen oder auf andere völkerrechtliche Verträge dem Heimatstaat mit, sofern dieser bekannt ist.
+<sup>1</sup> Die registerführende Stelle teilt in VOSTRA eingetragene Grundurteile und nachträgliche Entscheide gegen ausländische Staatsangehörige gestützt auf das Europäische Übereinkommen vom 20. April 1959[^104] über die Rechtshilfe in Strafsachen oder auf andere völkerrechtliche Verträge dem Heimatstaat mit, sofern dieser bekannt ist.
 
 <sup>2</sup>
 
@@ -930,7 +931,7 @@ Nicht gemeldet werden:
 - a. Urteile, die Straftaten betreffen, die nur nach dem Militärstrafrecht strafbar sind;
 - b. fiskalische Urteile.
 
-<sup>3</sup> Die Weitergabe ins Ausland muss unterbleiben, wenn die betroffene Person oder ihre Angehörigen dadurch der Gefahr ernsthafter Nachteile für Leib, Leben oder Freiheit im Sinne der EMRK[^103] oder anderer, von der Schweiz ratifizierter internationaler Abkommen ausgesetzt werden könnten oder wenn die Gefahr einer Doppelbestrafung droht.
+<sup>3</sup> Die Weitergabe ins Ausland muss unterbleiben, wenn die betroffene Person oder ihre Angehörigen dadurch der Gefahr ernsthafter Nachteile für Leib, Leben oder Freiheit im Sinne der EMRK[^105] oder anderer, von der Schweiz ratifizierter internationaler Abkommen ausgesetzt werden könnten oder wenn die Gefahr einer Doppelbestrafung droht.
 
 <sup>4</sup> Besitzt eine in VOSTRA eingetragene Person mehrere Staatsangehörigkeiten, so erhält jeder staatsvertraglich berechtigte Heimatstaat eine entsprechende Meldung; die Meldung unterbleibt, wenn die Person die schweizerische Staatsangehörigkeit besitzt.
 
@@ -938,19 +939,19 @@ Nicht gemeldet werden:
 
 <sup>6</sup> Das EJPD kann Weisungen über die Meldungen an Behörden des Auslandes erlassen.
 
-###### Art. 64a[^104] Meldung an die Oberaufsichtsbehörde des Bundes über das Handelsregister
+###### Art. 64a[^106] Meldung an die Oberaufsichtsbehörde des Bundes über das Handelsregister
 
-<sup>1</sup> Die registerführende Stelle meldet der Oberaufsichtsbehörde des Bundes über das Handelsregister periodisch eine Auflistung aller für die Prüfung nach Artikel 928*a* Absatz 2<sup>bis</sup> OR<sup>[^105]</sup> relevanten, gültigen und in VOSTRA eingetragenen Tätigkeitsverbote von Personen, die in der zentralen Datenbank Personen nach Artikel 928*b* OR erfasst sind.
+<sup>1</sup> Die registerführende Stelle meldet der Oberaufsichtsbehörde des Bundes über das Handelsregister periodisch eine Auflistung aller für die Prüfung nach Artikel 928*a* Absatz 2<sup>bis</sup> OR<sup>[^107]</sup> relevanten, gültigen und in VOSTRA eingetragenen Tätigkeitsverbote von Personen, die in der zentralen Datenbank Personen nach Artikel 928*b* OR erfasst sind.
 
 <sup>2</sup> Die Meldung der Daten nach Absatz 1 erfolgt über eine elektronische Schnittstelle zwischen der zentralen Datenbank Personen und VOSTRA. Die Aufbereitung der Meldungen erfolgt automatisiert und unter Verwendung der Versichertennummer.
 
 # 8. Titel: Automatische Weiterleitung von Daten an VOSTRA
 
-###### Art. 65[^106]
+###### Art. 65[^108]
 
 ###### Art. 66 Schnittstelle zum Personenstandsregister
 
-<sup>1</sup> Das Personenstandsregister nach Artikel 45*a* ZGB[^107] meldet VOSTRA die Todesfälle von im Personenstandregister eingetragenen Personen, sofern die betreffende Person auch in VOSTRA verzeichnet ist.
+<sup>1</sup> Das Personenstandsregister nach Artikel 45*a* ZGB[^109] meldet VOSTRA die Todesfälle von im Personenstandregister eingetragenen Personen, sofern die betreffende Person auch in VOSTRA verzeichnet ist.
 
 <sup>2</sup> Die Meldung erfolgt über eine elektronische Schnittstelle zwischen dem Personenstandsregister und VOSTRA. Die Aufbereitung der Meldungen erfolgt automatisiert und unter Verwendung der AHV-Nummer.
 
@@ -958,7 +959,7 @@ Nicht gemeldet werden:
 
 ###### Art. 67 Strafbestimmungen
 
-<sup>1</sup> Wer von einer anderen Person einen Sonderprivatauszug verlangt, vorsätzlich verwendet oder weitergibt, ohne nach Artikel 55 Absätze 1–2 dazu berechtigt zu sein, wird mit Busse bestraft, sofern keine schwerere strafbare Handlung nach einem anderen Gesetz vorliegt.[^108]
+<sup>1</sup> Wer von einer anderen Person einen Sonderprivatauszug verlangt, vorsätzlich verwendet oder weitergibt, ohne nach Artikel 55 Absätze 1–2 dazu berechtigt zu sein, wird mit Busse bestraft, sofern keine schwerere strafbare Handlung nach einem anderen Gesetz vorliegt.[^110]
 
 <sup>2</sup> Wer auf dem amtlichen Bestätigungsformular nach Artikel 55 Absatz 4 wissentlich falsche Angaben macht, wird mit Busse bestraft, sofern keine schwerere strafbare Handlung nach einem anderen Gesetz vorliegt.
 
@@ -982,7 +983,7 @@ Nicht nacherfasst werden:
 
 - a. Grundurteile und nachträgliche Entscheide, die mehr als zehn Jahre vor Inkrafttreten dieses Gesetzes rechtskräftig geworden sind, es sei denn, die betroffene Person befindet sich noch im Vollzug der Strafe oder Massnahme;
 - b. Grundurteile wegen Verbrechen oder Vergehen, bei denen von einer Bestrafung abgesehen worden ist;
-- c. Grundurteile gegen Jugendliche, die vor dem 1. Januar 2013 rechtskräftig geworden sind und in denen eine ambulante Behandlung nach Artikel 14 JStG[^109] oder eine Unterbringung nach Artikel 15 Absatz 1 JStG angeordnet worden ist;
+- c. Grundurteile gegen Jugendliche, die vor dem 1. Januar 2013 rechtskräftig geworden sind und in denen eine ambulante Behandlung nach Artikel 14 JStG[^111] oder eine Unterbringung nach Artikel 15 Absatz 1 JStG angeordnet worden ist;
 - d. ausländische Grundurteile wegen Übertretungen.
 
 <sup>4</sup>
@@ -1006,7 +1007,7 @@ Die Koordination von Bestimmungen anderer Erlasse mit diesem Gesetz ist im Anhan
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^110] 23. Januar 2023; <br>Art. 65 wird zu einem späteren Zeitpunkt in Kraft gesetzt.
+Datum des Inkrafttretens:[^112] 23. Januar 2023; <br>Art. 65 wird zu einem späteren Zeitpunkt in Kraft gesetzt.
 
 Anhang 1
 
@@ -1016,7 +1017,7 @@ Anhang 1
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^111]
+…[^113]
 
 Anhang 2
 
@@ -1024,7 +1025,7 @@ Anhang 2
 
 # Koordinationsbestimmungen
 
-…[^112]
+…[^114]
 
 [^1]: SR 101
 [^2]: BBl 2014 5713
@@ -1093,48 +1094,50 @@ Anhang 2
 [^65]: SR 431.01
 [^66]: Seit 1. Jan. 2019: Bundesamt für Zivildienst.
 [^67]: SR 824.0
-[^68]: SR 741.01
-[^69]: SR 520.1
-[^70]: Eingefügt durch Ziff. I 5 des BG vom 18. März 2022 über die Bekämpfung des missbräuchlichen Konkurses, in Kraft seit 1. Jan. 2025 (AS 2023 628; BBl 2019 5193).
-[^71]: SR 220
-[^72]: SR 514.54
-[^73]: SR 210
-[^74]: Aufgehoben durch Anhang 1 Ziff. 16 des Informationssicherheitsgesetz vom 18. Dez. 2020, mit Wirkung seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
-[^75]: SR 415.0
-[^76]: SR 0.101
-[^77]: Fassung gemäss Ziff. I 3 des BG vom 16. März 2018 (Umsetzung von Art. 123c BV), in Kraft seit 23. Jan. 2023 (AS 2018 3803; 2022 321, 682; BBl 2016 6115).
-[^78]: Eingefügt durch Ziff. I 3 des BG vom 16. März 2018 (Umsetzung von Art. 123c BV), in Kraft seit 23. Jan. 2023 (AS 2018 3803; 2022 321, 682; BBl 2016 6115).
+[^68]: Eingefügt durch Anhang Ziff. 4 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^69]: SR 955.3
+[^70]: SR 741.01
+[^71]: SR 520.1
+[^72]: Eingefügt durch Ziff. I 5 des BG vom 18. März 2022 über die Bekämpfung des missbräuchlichen Konkurses, in Kraft seit 1. Jan. 2025 (AS 2023 628; BBl 2019 5193).
+[^73]: SR 220
+[^74]: SR 514.54
+[^75]: SR 210
+[^76]: Aufgehoben durch Anhang 1 Ziff. 16 des Informationssicherheitsgesetz vom 18. Dez. 2020, mit Wirkung seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^77]: SR 415.0
+[^78]: SR 0.101
 [^79]: Fassung gemäss Ziff. I 3 des BG vom 16. März 2018 (Umsetzung von Art. 123c BV), in Kraft seit 23. Jan. 2023 (AS 2018 3803; 2022 321, 682; BBl 2016 6115).
-[^80]: Fassung gemäss Ziff. I 3 des BG vom 16. März 2018 (Umsetzung von Art. 123c BV), in Kraft seit 23. Jan. 2023 (AS 2018 3803; 2022 321, 682; BBl 2016 6115).
-[^81]: SR 312.1
-[^82]: Fassung gemäss Anhang 2 Ziff. 1, in Kraft seit 23. Jan. 2023 (AS 2022 600).
-[^83]: SR 121
-[^84]: SR 235.1
-[^85]: Fassung gemäss Anhang 2 Ziff. 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^86]: SR 431.01
-[^87]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 23. Jan. 2023 (AS 2022 600).
-[^88]: Eingefügt durch Anhang Ziff. 3 des BG vom 18. März 2022, in Kraft seit 23. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^89]: SR 510.10
-[^90]: SR 520.1
-[^91]: SR 311.0
-[^92]: SR 321.0
-[^93]: Die Bezeichnung des Informationssystems wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Januar 2019 angepasst.
-[^94]: SR 312.4
-[^95]: Fassung gemäss Anhang des BG vom 18. Dez. 2020, in Kraft seit 23. Jan. 2023 (AS 2022 646, 683; BBl 2020 3465).
-[^96]: Eingefügt durch Anhang des BG vom 18. Dez. 2020, in Kraft seit 23. Jan. 2023 (AS 2022 646, 683; BBl 2020 3465).
-[^97]: SR 142.20
-[^98]: SR 141.0
-[^99]: SR 142.31
-[^100]: Fassung gemäss Anhang 2 Ziff. 2, in Kraft seit 23. Jan. 2023 (AS 2022 600).
-[^101]: SR 514.54
-[^102]: SR 0.351.1
-[^103]: SR 0.101
-[^104]: Eingefügt durch Ziff. I 5 des BG vom 18. März 2022 über die Bekämpfung des missbräuchlichen Konkurses, in Kraft seit 1. Jan. 2025 (AS 2023 628; BBl 2019 5193).
-[^105]: SR 220
-[^106]: Tritt zu einem späteren Zeitpunkt in Kraft (AS 2022 600).
-[^107]: SR 210
-[^108]: Fassung gemäss Ziff. I 3 des BG vom 16. März 2018 (Umsetzung von Art. 123c BV), in Kraft seit 23. Jan. 2023 (AS 2018 3803; 2022 321, 682; BBl 2016 6115).
-[^109]: SR 311.1
-[^110]: BRB vom 19. Okt. 2022
-[^111]: Die Änderungen können unter AS 2022 600 konsultiert werden.
-[^112]: Die Koordinationsbestimmungen können unter AS 2022 600 konsultiert werden.
+[^80]: Eingefügt durch Ziff. I 3 des BG vom 16. März 2018 (Umsetzung von Art. 123c BV), in Kraft seit 23. Jan. 2023 (AS 2018 3803; 2022 321, 682; BBl 2016 6115).
+[^81]: Fassung gemäss Ziff. I 3 des BG vom 16. März 2018 (Umsetzung von Art. 123c BV), in Kraft seit 23. Jan. 2023 (AS 2018 3803; 2022 321, 682; BBl 2016 6115).
+[^82]: Fassung gemäss Ziff. I 3 des BG vom 16. März 2018 (Umsetzung von Art. 123c BV), in Kraft seit 23. Jan. 2023 (AS 2018 3803; 2022 321, 682; BBl 2016 6115).
+[^83]: SR 312.1
+[^84]: Fassung gemäss Anhang 2 Ziff. 1, in Kraft seit 23. Jan. 2023 (AS 2022 600).
+[^85]: SR 121
+[^86]: SR 235.1
+[^87]: Fassung gemäss Anhang 2 Ziff. 2 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^88]: SR 431.01
+[^89]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 23. Jan. 2023 (AS 2022 600).
+[^90]: Eingefügt durch Anhang Ziff. 3 des BG vom 18. März 2022, in Kraft seit 23. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^91]: SR 510.10
+[^92]: SR 520.1
+[^93]: SR 311.0
+[^94]: SR 321.0
+[^95]: Die Bezeichnung des Informationssystems wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Januar 2019 angepasst.
+[^96]: SR 312.4
+[^97]: Fassung gemäss Anhang des BG vom 18. Dez. 2020, in Kraft seit 23. Jan. 2023 (AS 2022 646, 683; BBl 2020 3465).
+[^98]: Eingefügt durch Anhang des BG vom 18. Dez. 2020, in Kraft seit 23. Jan. 2023 (AS 2022 646, 683; BBl 2020 3465).
+[^99]: SR 142.20
+[^100]: SR 141.0
+[^101]: SR 142.31
+[^102]: Fassung gemäss Anhang 2 Ziff. 2, in Kraft seit 23. Jan. 2023 (AS 2022 600).
+[^103]: SR 514.54
+[^104]: SR 0.351.1
+[^105]: SR 0.101
+[^106]: Eingefügt durch Ziff. I 5 des BG vom 18. März 2022 über die Bekämpfung des missbräuchlichen Konkurses, in Kraft seit 1. Jan. 2025 (AS 2023 628; BBl 2019 5193).
+[^107]: SR 220
+[^108]: Tritt zu einem späteren Zeitpunkt in Kraft (AS 2022 600).
+[^109]: SR 210
+[^110]: Fassung gemäss Ziff. I 3 des BG vom 16. März 2018 (Umsetzung von Art. 123c BV), in Kraft seit 23. Jan. 2023 (AS 2018 3803; 2022 321, 682; BBl 2016 6115).
+[^111]: SR 311.1
+[^112]: BRB vom 19. Okt. 2022
+[^113]: Die Änderungen können unter AS 2022 600 konsultiert werden.
+[^114]: Die Koordinationsbestimmungen können unter AS 2022 600 konsultiert werden.
