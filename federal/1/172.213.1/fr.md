@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordonnance du 17 novembre 1999 sur l'organisation du Département fédéral de justice et police (Org DFJP)"
 short: "Org DFJP"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-57-20250101-fr-xml-4.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2000-57-20261001-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du Département fédéral de justice et polic
 
 (Org DFJP)
 
-du 17 novembre 1999 (État le 1<sup>er</sup> janvier 2025)
+du 17 novembre 1999 (État le 1<sup>er</sup> octobre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -192,7 +192,8 @@ L’OFJ gère:
 - b. l’Office fédéral chargé du droit du registre foncier et du droit foncier, y compris l’Office du registre des navires suisses;
 - c. l’Office fédéral du registre du commerce;
 - d. le casier judiciaire informatique VOSTRA, en collaboration avec d’autres autorités fédérales et avec les cantons;
-- e. le Service chargé de la haute surveillance sur la poursuite pour dettes et la faillite.
+- e. le Service chargé de la haute surveillance sur la poursuite pour dettes et la faillite;
+- f.[^30] le registre de transparence.
 
 <sup>2</sup>
 
@@ -201,33 +202,33 @@ Sont rattachés administrativement à l’OFJ:
 - a. la Commission fédérale chargée de juger les possibilités de traiter les personnes internées à vie;
 - b. la Commission consultative sur les mesures de coercition à des fins d’assistance et les placements extrafamiliaux antérieurs à 1981.
 
-## Section 4[^30] Office fédéral de la police
+## Section 4[^31] Office fédéral de la police
 
 ###### Art. 9 Objectifs et fonctions
 
 <sup>1</sup>
 
-L’Office fédéral de la police (fedpol) est l’autorité compétente de la Confédération pour les questions relevant de la police. En prenant des mesures préventives, répressives et d’accompagnement, il poursuit notamment les objectifs suivants:[^31]
+L’Office fédéral de la police (fedpol) est l’autorité compétente de la Confédération pour les questions relevant de la police. En prenant des mesures préventives, répressives et d’accompagnement, il poursuit notamment les objectifs suivants:[^32]
 
 - a. protéger l’État de droit helvétique et ses fondements démocratiques;
 - b. sauvegarder la sécurité intérieure de la Suisse;
 - c. réprimer la criminalité, notamment les infractions dont la poursuite relève de la Confédération;
-- d.[^32] protéger les autorités et les bâtiments de la Confédération ainsi que les personnes et les bâtiments dont la protection relève d’engagements de droit international public;
-- e.[^33] entretenir et développer des contacts avec les autorités nationales et internationales de sécurité, de police et de poursuite pénale.
+- d.[^33] protéger les autorités et les bâtiments de la Confédération ainsi que les personnes et les bâtiments dont la protection relève d’engagements de droit international public;
+- e.[^34] entretenir et développer des contacts avec les autorités nationales et internationales de sécurité, de police et de poursuite pénale.
 
 <sup>2</sup>
 
 Dans ce cadre, fedpol exerce les fonctions suivantes:
 
-- a.[^34] …
-- b.[^35] il élabore des analyses criminelles;
+- a.[^35] …
+- b.[^36] il élabore des analyses criminelles;
 - c. il est l’autorité de police judiciaire de la Confédération;
 - d. il coordonne les enquêtes intercantonales et internationales et y contribue;
 - e. il gère les offices centraux de police criminelle conformément au droit national et international;
 - f. il assure l’échange d’informations de police avec des partenaires étrangers et des organismes internationaux;
 - g. il fournit des prestations en faveur des autorités fédérales et cantonales de sécurité, de police et de poursuite pénale et veille au développement de prestations de ce genre;
 - h. il garantit une unité de stratégie en matière de coopération, participe à des instruments internationaux de police et encourage leur développement, représente les intérêts policiers du pays dans des organes nationaux, internationaux et supranationaux et collabore sur le plan technique, en matière de formation, d’organisation et de technologie, avec les autorités suisses ou étrangères responsables de la sécurité et de la police, et il les soutient;
-- i. il évalue la menace pesant sur les personnes et les bâtiments dont il doit assurer la protection et ordonne les mesures de protection correspondantes.[^36]
+- i. il évalue la menace pesant sur les personnes et les bâtiments dont il doit assurer la protection et ordonne les mesures de protection correspondantes.[^37]
 
 ###### Art. 10 Tâches particulières
 
@@ -237,77 +238,77 @@ Fedpol gère:
 
 - a.
   les offices centraux suivants:
-  - 1.[^37] Armes,
-  - [tab] 2. et 3.[^38] …
+  - 1.[^38] Armes,
+  - [tab] 2. et 3.[^39] …
   - 4. Explosifs et pyrotechnie;
-- b.[^39] …
+- b.[^40] …
 - c. le Bureau central national INTERPOL;
-- d.[^40] le point de contact national pour Europol;
-- e.[^41] la Centrale d’alarme, qui reçoit les communications et les alarmes provenant des bâtiments civils de la Confédération, sept jours sur sept et 24 heures sur 24;
-- f.[^42] le centre d’audition de la Confédération;
-- g.[^43] le Bureau de communication en matière de blanchiment d’argent;
-- h.[^44] le service de coordination géré conjointement par la Confédération et les cantons pour lutter contre la criminalité sur Internet, détecter les abus punissables d’Internet, coordonner les procédures d’enquête et procéder à des analyses de la criminalité sur Internet (SCOCI);
-- i.[^45] le Service de protection des témoins de la Confédération.
+- d.[^41] le point de contact national pour Europol;
+- e.[^42] la Centrale d’alarme, qui reçoit les communications et les alarmes provenant des bâtiments civils de la Confédération, sept jours sur sept et 24 heures sur 24;
+- f.[^43] le centre d’audition de la Confédération;
+- g.[^44] le Bureau de communication en matière de blanchiment d’argent;
+- h.[^45] le service de coordination géré conjointement par la Confédération et les cantons pour lutter contre la criminalité sur Internet, détecter les abus punissables d’Internet, coordonner les procédures d’enquête et procéder à des analyses de la criminalité sur Internet (SCOCI);
+- i.[^46] le Service de protection des témoins de la Confédération.
 
-<sup>2</sup> Il est le centre de compétences selon l’art. 29, al. 2, de la convention du 16 mai 2005 sur la lutte contre la traite des êtres humains[^46]; il assume les tâches visées à l’art. 15 de l’ordonnance du 23 octobre 2013 contre la traite des êtres humains[^47] et prend les mesures nécessaires pour prévenir et combattre le trafic de migrants.[^48]
+<sup>2</sup> Il est le centre de compétences selon l’art. 29, al. 2, de la convention du 16 mai 2005 sur la lutte contre la traite des êtres humains[^47]; il assume les tâches visées à l’art. 15 de l’ordonnance du 23 octobre 2013 contre la traite des êtres humains[^48] et prend les mesures nécessaires pour prévenir et combattre le trafic de migrants.[^49]
 
 <sup>3</sup> Sous réserve de dispositions spéciales dérogatoires, il est le service compétent en matière de documents d’identité et gère le service de coordination dans le domaine des documents d’identité et de légitimation.
 
-<sup>4</sup> Il exerce des fonctions relevant du droit des étrangers en matière de sécurité intérieure.[^49]
+<sup>4</sup> Il exerce des fonctions relevant du droit des étrangers en matière de sécurité intérieure.[^50]
 
-<sup>5</sup> Il établit le profil des gardes de sûreté engagés dans l’aviation, organise leur formation et est responsable de leur engagement. Il établit des analyses des risques et des menaces liés à leur engagement.[^50]
+<sup>5</sup> Il établit le profil des gardes de sûreté engagés dans l’aviation, organise leur formation et est responsable de leur engagement. Il établit des analyses des risques et des menaces liés à leur engagement.[^51]
 
-<sup>6</sup> …[^51]
+<sup>6</sup> …[^52]
 
 <sup>7</sup> Il veille à ce que l’état-major prévu spécialement pour les prises d’otage et le chantage puisse intervenir en tout temps et gère l’état-major central en cas d’engagement.
 
-<sup>8</sup> Il exploite les systèmes d’information dans les domaines de la police et de la poursuite pénale.[^52]
+<sup>8</sup> Il exploite les systèmes d’information dans les domaines de la police et de la poursuite pénale.[^53]
 
-<sup>9</sup> Il peut mettre à la disposition des autorités cantonales des dispositifs techniques spéciaux et des programmes informatiques spéciaux de surveillance de la correspondance par télécommunication (art. 269<sup>bis</sup> à 269<sup>quater</sup> du code de procédure pénale[^53]; art. 35, al. 3, et 36, al. 2, de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication [LSCPT][^54]).[^55]
+<sup>9</sup> Il peut mettre à la disposition des autorités cantonales des dispositifs techniques spéciaux et des programmes informatiques spéciaux de surveillance de la correspondance par télécommunication (art. 269<sup>bis</sup> à 269<sup>quater</sup> du code de procédure pénale[^54]; art. 35, al. 3, et 36, al. 2, de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication [LSCPT][^55]).[^56]
 
 <sup>10</sup> Il traite des questions et des demandes de renseignements portant sur des affaires policières, gère les relations policières internationales en matière d’entraide administrative et assure la collaboration policière avec des tribunaux internationaux.
 
-<sup>11</sup> Il administre les centres communs de coopération policière et douanière de Genève et Chiasso.[^56]
+<sup>11</sup> Il administre les centres communs de coopération policière et douanière de Genève et Chiasso.[^57]
 
-<sup>12</sup> Il est responsable, d’entente avec le DFAE, du détachement, de l’engagement et de la conduite d’attachés de police. La compétence du chef de mission d’édicter des directives est réservée.[^57]
+<sup>12</sup> Il est responsable, d’entente avec le DFAE, du détachement, de l’engagement et de la conduite d’attachés de police. La compétence du chef de mission d’édicter des directives est réservée.[^58]
 
-<sup>13</sup> …[^58]
+<sup>13</sup> …[^59]
 
-<sup>14</sup> Il exerce une surveillance sur les laboratoires qui effectuent des analyses forensiques d’ADN et sur les laboratoires qui établissent des profils d’ADN dans les domaines civil et administratif.[^59]
+<sup>14</sup> Il exerce une surveillance sur les laboratoires qui effectuent des analyses forensiques d’ADN et sur les laboratoires qui établissent des profils d’ADN dans les domaines civil et administratif.[^60]
 
-<sup>15</sup> Il dirige et coordonne, d’entente avec le DFAE et les autorités cantonales, les engagements de l’équipe suisse d’identification des victimes (Disaster Victim Identification; DVI) à l’étranger.[^60]
+<sup>15</sup> Il dirige et coordonne, d’entente avec le DFAE et les autorités cantonales, les engagements de l’équipe suisse d’identification des victimes (Disaster Victim Identification; DVI) à l’étranger.[^61]
 
-<sup>16</sup> Il accomplit les tâches prévues par la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles[^61], pour autant que celle-ci n’attribue pas cette compétence à un autre service.[^62]
+<sup>16</sup> Il accomplit les tâches prévues par la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles[^62], pour autant que celle-ci n’attribue pas cette compétence à un autre service.[^63]
 
-<sup>17</sup> Il apporte son soutien au département dans la direction du CNAT; il dirige l’organe consultatif du CNAT et en assure la disponibilité opérationnelle.[^63]
+<sup>17</sup> Il apporte son soutien au département dans la direction du CNAT; il dirige l’organe consultatif du CNAT et en assure la disponibilité opérationnelle.[^64]
 
 ###### Art. 11 Compétences particulières
 
-<sup>1</sup> Fedpol a la compétence de prononcer l’interdiction d’entrée à l’encontre d’étrangers qui mettent en danger la sécurité intérieure ou extérieure de la Suisse; il consulte préalablement le Service de renseignement de la Confédération (SRC). Après avoir entendu le DFAE et le SRC, il transmet au DFJP les cas d’importance politique et les propositions d’expulsion de Suisse en vertu de l’art. 121, al. 2, de la Constitution[^64]; le DFJP peut les soumettre au Conseil fédéral pour décision.[^65]
+<sup>1</sup> Fedpol a la compétence de prononcer l’interdiction d’entrée à l’encontre d’étrangers qui mettent en danger la sécurité intérieure ou extérieure de la Suisse; il consulte préalablement le Service de renseignement de la Confédération (SRC). Après avoir entendu le DFAE et le SRC, il transmet au DFJP les cas d’importance politique et les propositions d’expulsion de Suisse en vertu de l’art. 121, al. 2, de la Constitution[^65]; le DFJP peut les soumettre au Conseil fédéral pour décision.[^66]
 
-<sup>2</sup> …[^66]
+<sup>2</sup> …[^67]
 
-<sup>3</sup> Il est l’autorité de décision pour les documents d’identité demandés à l’étranger conformément à la loi du 22 juin 2001 sur les documents d’identité[^67].
+<sup>3</sup> Il est l’autorité de décision pour les documents d’identité demandés à l’étranger conformément à la loi du 22 juin 2001 sur les documents d’identité[^68].
 
-<sup>4</sup> Il prend des mesures en collaboration avec les cantons en vue de prévenir la violence lors de manifestations sportives.[^68]
+<sup>4</sup> Il prend des mesures en collaboration avec les cantons en vue de prévenir la violence lors de manifestations sportives.[^69]
 
-<sup>5</sup> Fedpol est responsable du séquestre et de la confiscation de matériel de propagande dont le contenu incite à la violence; il consulte préalablement le SRC.[^69]
+<sup>5</sup> Fedpol est responsable du séquestre et de la confiscation de matériel de propagande dont le contenu incite à la violence; il consulte préalablement le SRC.[^70]
 
-###### Art. 11a[^70] Conventions avec les cantons dans le domaine policier
+###### Art. 11a[^71] Conventions avec les cantons dans le domaine policier
 
 <sup>1</sup> La Confédération peut collaborer avec les cantons dans le cadre d’organisations de conseil et de formation dans le domaine policier et exploiter des services communs. Elle peut soutenir les cantons sur le plan opérationnel.
 
 <sup>2</sup> Le Conseil fédéral convient avec les cantons des modalités de la collaboration visée à l’al. 1, en particulier pour ce qui est de l’exécution des tâches, de l’organisation et du financement.
 
-<sup>3</sup> Fedpol peut conclure seul des conventions de nature opérationnelle, technique et administrative avec les autorités cantonales de poursuite pénale dans le cadre de l’accomplissement de ses tâches légales.[^71]
+<sup>3</sup> Fedpol peut conclure seul des conventions de nature opérationnelle, technique et administrative avec les autorités cantonales de poursuite pénale dans le cadre de l’accomplissement de ses tâches légales.[^72]
 
-## Section 5[^72] Secrétariat d’État aux migrations[^73]
+## Section 5[^73] Secrétariat d’État aux migrations[^74]
 
 ###### Art. 12 Objectifs et fonctions
 
 <sup>1</sup>
 
-Le Secrétariat d’État aux migrations (SEM) est l’autorité compétente de la Confédération pour les questions relevant de l’immigration et de l’émigration, du droit des étrangers et de la nationalité suisse, ainsi qu’en matière d’asile et de réfugiés. Il poursuit notamment les objectifs suivants:[^74]
+Le Secrétariat d’État aux migrations (SEM) est l’autorité compétente de la Confédération pour les questions relevant de l’immigration et de l’émigration, du droit des étrangers et de la nationalité suisse, ainsi qu’en matière d’asile et de réfugiés. Il poursuit notamment les objectifs suivants:[^75]
 
 - a.
   assurer une politique cohérente en matière d’étrangers, notamment en ce qui concerne:
@@ -318,7 +319,7 @@ Le Secrétariat d’État aux migrations (SEM) est l’autorité compétente de 
 
 <sup>2</sup>
 
-Afin de poursuivre les objectifs visés à l’al. 1 dans les domaines des étrangers et de la nationalité, le SEM[^75] exerce les fonctions suivantes:
+Afin de poursuivre les objectifs visés à l’al. 1 dans les domaines des étrangers et de la nationalité, le SEM[^76] exerce les fonctions suivantes:
 
 - a. en collaboration avec le DFAE et d’autres services fédéraux intéressés, il crée les bases de la politique suisse en matière de visas et met au point des stratégies, qu’il met en œuvre, visant à lutter contre les abus commis dans le domaine du droit des étrangers, compte tenu de la situation internationale;
 - b. en collaboration avec le DEFR, il évalue quels sont les intérêts macro-économiques en relation avec la politique des étrangers;
@@ -343,43 +344,43 @@ Afin de poursuivre les objectifs visés à l’al. 1 dans les domaines de l’as
 
 <sup>1</sup> Le SEM instruit les recours adressés au Conseil fédéral pour violation de traités internationaux touchant la libre circulation et l’établissement.
 
-<sup>2</sup> D’entente avec le DFAE, il prépare des accords de réadmission et de transit, des accords sur le versement de contributions au sens de l’art. 114 de la loi du 26 juin 1998 sur l’asile[^76], ainsi que des conventions de partenariat dans le domaine des migrations, et les exécute.[^77]
+<sup>2</sup> D’entente avec le DFAE, il prépare des accords de réadmission et de transit, des accords sur le versement de contributions au sens de l’art. 114 de la loi du 26 juin 1998 sur l’asile[^77], ainsi que des conventions de partenariat dans le domaine des migrations, et les exécute.[^78]
 
 <sup>3</sup> Il établit des pièces de légitimation pour les réfugiés, les personnes sans papiers et les apatrides.
 
-<sup>4</sup> En outre, il entretient un service d’information et de conseil en vue du placement de stagiaires.[^78]
+<sup>4</sup> En outre, il entretient un service d’information et de conseil en vue du placement de stagiaires.[^79]
 
 ###### Art. 14 Compétences particulières
 
 <sup>1</sup> Le SEM est habilité à régler toutes les affaires relevant de la nationalité suisse.
 
-<sup>2</sup> Il a qualité pour recourir devant le Tribunal fédéral, dans les domaines du droit des étrangers et de la nationalité, contre des décisions cantonales de dernière instance.[^79]
+<sup>2</sup> Il a qualité pour recourir devant le Tribunal fédéral, dans les domaines du droit des étrangers et de la nationalité, contre des décisions cantonales de dernière instance.[^80]
 
 <sup>3</sup> Il est compétent en matière de reconnaissance de la qualité d’apatride.
 
 ## Section 6 …
 
-###### Art. 15 et 16[^80]
+###### Art. 15 et 16[^81]
 
 ## Section 7 …
 
-###### Art. 17 et 18[^81]
+###### Art. 17 et 18[^82]
 
 ## Section 8 …
 
-###### Art. 19 à 21[^82]
+###### Art. 19 à 21[^83]
 
 ## Section 9 …
 
-###### Art. 22 à 24[^83]
+###### Art. 22 à 24[^84]
 
 # Chapitre 3 Unités de l’administration fédérale décentralisée
 
-## Section 1[^84] Service chargé de la surveillance de la correspondance par poste et télécommunication
+## Section 1[^85] Service chargé de la surveillance de la correspondance par poste et télécommunication
 
-###### Art. 25[^85]
+###### Art. 25[^86]
 
-Le service chargé de la surveillance de la correspondance par poste et télécommunication au sens de l’art. 3 de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^86] est rattaché administrativement au Secrétariat général.
+Le service chargé de la surveillance de la correspondance par poste et télécommunication au sens de l’art. 3 de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^87] est rattaché administrativement au Secrétariat général.
 
 ###### Art. 26 et 27
 
@@ -391,49 +392,49 @@ Abrogés
 
 <sup>1</sup> L’Institut suisse de droit comparé (ISDC), centre de documentation et de recherche en matière de droit comparé, de droit étranger et de droit international, donne aux autorités et aux particuliers accès à des informations concernant le droit étranger et donne des avis sur des questions de droit relevant de son domaine d’activité.
 
-<sup>2</sup> Son statut, ses tâches et son organisation sont régis par la loi fédérale du 6 octobre 1978 sur l’Institut suisse de droit comparé[^87].
+<sup>2</sup> Son statut, ses tâches et son organisation sont régis par la loi fédérale du 6 octobre 1978 sur l’Institut suisse de droit comparé[^88].
 
 ## Section 3 Institut fédéral de la Propriété intellectuelle
 
 ###### Art. 29
 
-<sup>1</sup> Conformément à la loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut fédéral de la Propriété intellectuelle[^88], ce dernier est l’autorité compétente de la Confédération pour les questions relevant des biens immatériels[^89]. Il accomplit ses tâches dans le cadre des lois et accords internationaux applicables en la matière.
+<sup>1</sup> Conformément à la loi fédérale du 24 mars 1995 sur le statut et les tâches de l’Institut fédéral de la Propriété intellectuelle[^89], ce dernier est l’autorité compétente de la Confédération pour les questions relevant des biens immatériels[^90]. Il accomplit ses tâches dans le cadre des lois et accords internationaux applicables en la matière.
 
 <sup>2</sup> Il s’acquitte, sous la surveillance du DFJP, de ses tâches d’intérêt général et des autres tâches que le Conseil fédéral lui confie.
 
-<sup>3</sup> Il a qualité pour recourir devant le Tribunal fédéral dans son domaine de compétences.[^90]
+<sup>3</sup> Il a qualité pour recourir devant le Tribunal fédéral dans son domaine de compétences.[^91]
 
-## Section 4[^91] Autorité fédérale de surveillance en matière de révision
+## Section 4[^92] Autorité fédérale de surveillance en matière de révision
 
 ###### Art. 29a
 
 <sup>1</sup> L’Autorité fédérale de surveillance en matière de révision est l’autorité compétente de la Confédération pour les questions d’agrément des personnes physiques et des entreprises qui fournissent des prestations en matière de révision prévues par la loi, de surveillance des organes de révision des sociétés ouvertes au public et d’entraide administrative et judiciaire dans le domaine de la surveillance de la révision.
 
-<sup>2</sup> Son statut, ses tâches, ses compétences et son organisation sont régis par la loi du 16 décembre 2005 sur la surveillance de la révision[^92], par l’ordonnance du 22 août 2007 sur la surveillance de la révision[^93] et par les accords internationaux applicables.
+<sup>2</sup> Son statut, ses tâches, ses compétences et son organisation sont régis par la loi du 16 décembre 2005 sur la surveillance de la révision[^93], par l’ordonnance du 22 août 2007 sur la surveillance de la révision[^94] et par les accords internationaux applicables.
 
-## Section 5[^94] Commission fédérale des maisons de jeu
+## Section 5[^95] Commission fédérale des maisons de jeu
 
 ###### Art. 29b
 
-<sup>1</sup> L’organisation et les tâches de la Commission fédérale des maisons de sont régies par les art. 46 à 53 de la loi du 18 décembre 1998 sur les maisons de jeu[^95].
+<sup>1</sup> L’organisation et les tâches de la Commission fédérale des maisons de sont régies par les art. 46 à 53 de la loi du 18 décembre 1998 sur les maisons de jeu[^96].
 
 <sup>2</sup> La commission et son secrétariat sont rattachés administrativement au Secrétariat général.
 
-## Section 6[^96] Commission arbitrale fédérale pour la gestion de droits d’auteur et de droits voisins
+## Section 6[^97] Commission arbitrale fédérale pour la gestion de droits d’auteur et de droits voisins
 
 ###### Art. 29c
 
-<sup>1</sup> L’organisation et les tâches de la Commission arbitrale fédérale pour la gestion de droits d’auteur et de droits voisins sont régies par les art. 55 à 60 de la loi du 9 octobre 1992 sur le droit d’auteur[^97].
+<sup>1</sup> L’organisation et les tâches de la Commission arbitrale fédérale pour la gestion de droits d’auteur et de droits voisins sont régies par les art. 55 à 60 de la loi du 9 octobre 1992 sur le droit d’auteur[^98].
 
 <sup>2</sup> La commission et son secrétariat sont rattachés administrativement au Secrétariat général.
 
-## Section 7<sup>[^98]</sup> Institut fédéral de métrologie
+## Section 7<sup>[^99]</sup> Institut fédéral de métrologie
 
 ###### Art. 29d
 
 <sup>1</sup> L’Institut fédéral de métrologie (METAS) est l’autorité compétente de la Confédération pour les questions de métrologie.
 
-<sup>2</sup> Son organisation et ses tâches sont régies par la loi fédérale du 17 juin 2011 sur la métrologie[^99] et par la loi du 17 juin 2011 sur l’Institut fédéral de métrologie[^100].
+<sup>2</sup> Son organisation et ses tâches sont régies par la loi fédérale du 17 juin 2011 sur la métrologie[^100] et par la loi du 17 juin 2011 sur l’Institut fédéral de métrologie[^101].
 
 <sup>3</sup> METAS a qualité pour recourir devant le Tribunal fédéral dans son domaine de compétences.
 
@@ -457,13 +458,13 @@ I
 
 L’acte législatif suivant est abrogé:
 
-Ordonnance du 7 septembre 1977 sur la représentation du Conseil fédéral devant la Commission européenne des droits de l’homme et la Cour européenne des droits de l’homme[^101]
+Ordonnance du 7 septembre 1977 sur la représentation du Conseil fédéral devant la Commission européenne des droits de l’homme et la Cour européenne des droits de l’homme[^102]
 
 II
 
 Les actes législatifs suivants sont modifiés comme suit:
 
-…[^102]
+…[^103]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -494,76 +495,77 @@ Les actes législatifs suivants sont modifiés comme suit:
 [^27]: RS 272
 [^28]: RS 221.214.1
 [^29]: Nouvelle teneur selon le ch. I de l’O du 27 mars 2024, en vigueur depuis le 1er mai 2024 (RO 2024 133).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004 (RO 2004 433).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
-[^34]: Abrogée par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305).
-[^35]: Nouvelle teneur selon le ch. I del’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
+[^30]: Introduite par l’annexe ch. 2 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004 (RO 2004 433).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
+[^35]: Abrogée par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305).
+[^36]: Nouvelle teneur selon le ch. I del’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
 [^37]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
-[^38]: Abrogés par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305).
-[^39]: Abrogée par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
-[^41]: Introduite par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
-[^42]: Anciennement let. e.
-[^43]: Anciennement let. f.
-[^44]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
-[^45]: Introduite par le ch. I de l’O du 17 oct. 2007 (RO 2007 4787). Nouvelle teneur selon l’annexe ch. 4 de l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
-[^46]: RS 0.311.543
-[^47]: RS 311.039.3
-[^48]: Nouvelle teneur selon le ch. II de l’O du 9 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 319).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
+[^39]: Abrogés par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305).
+[^40]: Abrogée par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
+[^42]: Introduite par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
+[^43]: Anciennement let. e.
+[^44]: Anciennement let. f.
+[^45]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
+[^46]: Introduite par le ch. I de l’O du 17 oct. 2007 (RO 2007 4787). Nouvelle teneur selon l’annexe ch. 4 de l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
+[^47]: RS 0.311.543
+[^48]: RS 311.039.3
+[^49]: Nouvelle teneur selon le ch. II de l’O du 9 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 319).
 [^50]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
-[^51]: Abrogé par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305).
-[^52]: Nouvelle teneur selon le ch. I del’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
-[^53]: RS 312.0
-[^54]: RS 780.1
-[^55]: Nouvelle teneur selon le ch. II de l’O du 27 fév. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 981).
-[^56]: Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
+[^52]: Abrogé par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305).
+[^53]: Nouvelle teneur selon le ch. I del’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
+[^54]: RS 312.0
+[^55]: RS 780.1
+[^56]: Nouvelle teneur selon le ch. II de l’O du 27 fév. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 981).
 [^57]: Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
-[^58]: Introduit par le ch. I de l’O du 17 oct. 2007 (RO 2007 4787). Abrogé par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305).
-[^59]: Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
+[^58]: Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
+[^59]: Introduit par le ch. I de l’O du 17 oct. 2007 (RO 2007 4787). Abrogé par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305).
 [^60]: Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
-[^61]: RS 941.42
-[^62]: Introduit par l’annexe 2 ch. 3 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
-[^63]: Introduit par l’annexe de l’O du 23 nov. 2022 sur le Comité national contre le terrorisme, en vigueur depuis le 1er janv. 2023 (RO 2022 765, ici al. 16).
-[^64]: RS 101
-[^65]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-[^66]: Abrogé par le ch. I de l’O du 2 mars 2018, avec effet au 15 avr. 2018 (RO 2018 1241).
-[^67]: RS 143.1
-[^68]: Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
-[^69]: Introduit par le ch. I de l’O du 17 oct. 2007 (RO 2007 4787). Nouvelle teneur selon de l’annexe 4 ch. II 9 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-[^70]: Introduit par le ch. I de l’O du 2 mars 2018, en vigueur depuis le 15 avr. 2018 (RO 2018 1241).
-[^71]: Introduit par le ch. I 6 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
-[^72]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4451).
+[^61]: Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
+[^62]: RS 941.42
+[^63]: Introduit par l’annexe 2 ch. 3 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^64]: Introduit par l’annexe de l’O du 23 nov. 2022 sur le Comité national contre le terrorisme, en vigueur depuis le 1er janv. 2023 (RO 2022 765, ici al. 16).
+[^65]: RS 101
+[^66]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+[^67]: Abrogé par le ch. I de l’O du 2 mars 2018, avec effet au 15 avr. 2018 (RO 2018 1241).
+[^68]: RS 143.1
+[^69]: Introduit par le ch. I de l’O du 17 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 4787).
+[^70]: Introduit par le ch. I de l’O du 17 oct. 2007 (RO 2007 4787). Nouvelle teneur selon de l’annexe 4 ch. II 9 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+[^71]: Introduit par le ch. I de l’O du 2 mars 2018, en vigueur depuis le 15 avr. 2018 (RO 2018 1241).
+[^72]: Introduit par le ch. I 6 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813).
 [^74]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4451).
-[^75]: Nouvelle expression selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4451). Il a été tenu compte de cette mod. dans tout le texte.
-[^76]: RS 142.31
-[^77]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4003).
-[^78]: Nouvelle teneur selon l’art. 76 ch. 2 de l’O du 7 oct. 2015 sur les Suisses de l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3879).
-[^79]: Nouvelle teneur selon le ch. II 10 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^80]: Abrogée par le ch. II 2 de l’O du 25 juin 2003, avec effet au 1er juil. 2003 (RO 2003 2122).
-[^81]: Abrogée par le ch. I de l’O du 28 juin 2000, avec effet au 1er juil. 2000 (RO 2000 1849).
-[^82]: Abrogés par l’annexe ch. 3 de l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie, avec effet au 1er janv. 2013 (RO 2012 6887).
-[^83]: Abrogée par le ch. I de l’O du 3 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 4813).
-[^84]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5051).
-[^85]: Nouvelle teneur selon l’art. 73 ch. 1 de l’O du 15 nov. 2017 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 147).
-[^86]: RS 780.1
-[^87]: [RO 1979 3199, 1997 896, 2006 2197 annexe ch. 40. RO 2019 3199 art. 23 al. 1]. Voir actuellement la LF du 28 sept. 2018 (RS 425.1).
-[^88]: RS 172.010.31
-[^89]: RS 231.1 à 232.23,0.231.0 à 0.232.163
-[^90]: Introduit par le ch. II 10 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-[^91]: Introduite par l’annexe ch. II 2 de l’O du 22 août 2007 sur la surveillance de la révision, en vigueur depuis le 1er sept. 2007 (RO 2007 3989).
-[^92]: RS 221.302
-[^93]: RS 221.302.3
-[^94]: Introduite par le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5051).
-[^95]: [RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15. RO 2018 5103 annexe ch. I 2]. Voir actuellement la LF du 29 sept. 2017 sur les jeux d’argent (RS 935.51).
-[^96]: Introduite par le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5051).
-[^97]: RS 231.1
-[^98]: Introduite par l’annexe ch. 3 de l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6887).
-[^99]: RS 941.20
-[^100]: RS 941.27
-[^101]: [RO 1977 1549]
-[^102]: Les mod. peuvent être consultées au RO 2000 291.
+[^75]: Nouvelle teneur selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4451).
+[^76]: Nouvelle expression selon le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4451). Il a été tenu compte de cette mod. dans tout le texte.
+[^77]: RS 142.31
+[^78]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4003).
+[^79]: Nouvelle teneur selon l’art. 76 ch. 2 de l’O du 7 oct. 2015 sur les Suisses de l’étranger, en vigueur depuis le 1er nov. 2015 (RO 2015 3879).
+[^80]: Nouvelle teneur selon le ch. II 10 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^81]: Abrogée par le ch. II 2 de l’O du 25 juin 2003, avec effet au 1er juil. 2003 (RO 2003 2122).
+[^82]: Abrogée par le ch. I de l’O du 28 juin 2000, avec effet au 1er juil. 2000 (RO 2000 1849).
+[^83]: Abrogés par l’annexe ch. 3 de l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie, avec effet au 1er janv. 2013 (RO 2012 6887).
+[^84]: Abrogée par le ch. I de l’O du 3 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 4813).
+[^85]: Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5051).
+[^86]: Nouvelle teneur selon l’art. 73 ch. 1 de l’O du 15 nov. 2017 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 147).
+[^87]: RS 780.1
+[^88]: [RO 1979 3199, 1997 896, 2006 2197 annexe ch. 40. RO 2019 3199 art. 23 al. 1]. Voir actuellement la LF du 28 sept. 2018 (RS 425.1).
+[^89]: RS 172.010.31
+[^90]: RS 231.1 à 232.23,0.231.0 à 0.232.163
+[^91]: Introduit par le ch. II 10 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+[^92]: Introduite par l’annexe ch. II 2 de l’O du 22 août 2007 sur la surveillance de la révision, en vigueur depuis le 1er sept. 2007 (RO 2007 3989).
+[^93]: RS 221.302
+[^94]: RS 221.302.3
+[^95]: Introduite par le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5051).
+[^96]: [RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15. RO 2018 5103 annexe ch. I 2]. Voir actuellement la LF du 29 sept. 2017 sur les jeux d’argent (RS 935.51).
+[^97]: Introduite par le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5051).
+[^98]: RS 231.1
+[^99]: Introduite par l’annexe ch. 3 de l’O du 21 nov. 2012 sur l’Institut fédéral de métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6887).
+[^100]: RS 941.20
+[^101]: RS 941.27
+[^102]: [RO 1977 1549]
+[^103]: Les mod. peuvent être consultées au RO 2000 291.
