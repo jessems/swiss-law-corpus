@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Verordnung des WBF vom 21. April 2011 über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung"
 lang: "de"
-version: "2026-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20260601/de/xml/fedlex-data-admin-ch-eli-cc-2011-251-20260601-de-xml-1.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2011-251-20261001-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des WBF <br>über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung
 
-vom 21. April 2011 (Stand am 1. Juni 2026)
+vom 21. April 2011 (Stand am 1. Oktober 2026)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^1],
 
@@ -263,7 +263,7 @@ Lernende in den folgenden beruflichen Grundbildungen dürfen ab dem vollendeten 
 - a. Logistikerin EFZ/Logistiker EFZ mit der Fachrichtung Distribution und Lager;
 - b. Logistikerin EBA/Logistiker EBA.
 
-<sup>2</sup> Lernende in der beruflichen Grundbildung Logistikerin EFZ/Logistiker EFZ mit der Fachrichtung Verkehr dürfen ab dem vollendeten 17. Altersjahr höchstens 2 Nächte pro Woche und höchstens 10 Nächte pro Jahr arbeiten.
+<sup>2</sup> Lernende in der beruflichen Grundbildung Fachfrau Bahntransport EFZ / Fachmann Bahntransport EFZ dürfen ab dem vollendeten 17. Altersjahr höchstens 2 Nächte pro Woche und höchstens 10 Nächte pro Jahr arbeiten.[^19]
 
 ###### Art. 12 Veranstaltungsbereich
 
@@ -284,9 +284,9 @@ Für den Einsatz von Lernenden an Sonntagen und den Sonntagen gleichgestellten F
 
 ###### Art. 13 Aufhebung bisherigen Rechts
 
-Die Verordnung des WBF vom 29. Mai 2008[^19] über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung wird aufgehoben.
+Die Verordnung des WBF vom 29. Mai 2008[^20] über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung wird aufgehoben.
 
-###### Art. 13a[^20] Übergangsbestimmung zur Änderung vom 2. Mai 2022
+###### Art. 13a[^21] Übergangsbestimmung zur Änderung vom 2. Mai 2022
 
 Für Lernende, die vor dem 1. August 2022 die Lehre angefangen haben, gilt betreffend Nacht- und Sonntagsarbeit das bisherige Recht.
 
@@ -312,5 +312,6 @@ Diese Verordnung tritt am 15. Mai 2011 in Kraft.
 [^16]: Eingefügt durch Ziff. I der V des WBF vom 29. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3859).
 [^17]: Eingefügt durch Ziff. I der V des WBF vom 20. März 2015 (AS 2015 1087). Fassung gemäss Ziff. I der V des WBF vom 2. Mai 2022, in Kraft seit 1. Aug. 2022 (AS 2022 308).
 [^18]: Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1411).
-[^19]: [AS 2008 2473; 2009 1613; 2010 533, 1507]
-[^20]: Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2022, in Kraft seit 1. Aug. 2022 (AS 2022 308).
+[^19]: Fassung gemäss Ziff. I der V des WBF vom 19. Aug. 2026, in Kraft seit 1. Okt. 2026 (AS 2026 442).
+[^20]: [AS 2008 2473; 2009 1613; 2010 533, 1507]
+[^21]: Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2022, in Kraft seit 1. Aug. 2022 (AS 2022 308).
