@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Legge federale del 3 ottobre 2008 sui titoli contabili (Legge sui titoli contabili, LTCo)"
 short: "LTCo"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2009-450-20230101-it-xml-8.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2009-450-20261001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sui titoli contabili
 
 (Legge sui titoli contabili, LTCo)
 
-del 3 ottobre 2008 (Stato 1° gennaio 2023)
+del 3 ottobre 2008 (Stato 1° ottobre 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -296,12 +296,7 @@ Le istruzioni di un ente di custodia che partecipa a un sistema di conteggio e d
 
 <sup>3</sup> Se lo prevede il contratto di garanzia concluso con il titolare del conto, l’ente di custodia, anziché restituirli, può realizzare i titoli contabili conformemente all’articolo 31.
 
-###### Art. 23a[^37] Trasmissione di informazioni
-
-L’ente di custodia designato da una società anonima secondo l’articolo 697*i* capoverso 4 o l’articolo 697*j* capoverso 3 del Codice delle obbligazioni[^38] deve assicurare che gli enti di custodia che, a catena, lo seguono, trasmettano su richiesta le seguenti informazioni:
-
-- a. il nome e il cognome o la ditta nonché l’indirizzo dell’azionista; e
-- b. il nome e il cognome o la ditta nonché l’indirizzo dell’avente economicamente diritto.
+###### Art. 23a[^37]
 
 # Capitolo 5: Facoltà di disporre dei titoli contabili ed effetti nei confronti di terzi
 
@@ -316,13 +311,13 @@ Dei titoli contabili si dispone mediante:
 - a. trasferimento, su istruzioni del titolare del conto all’ente di custodia; e
 - b. accredito sul conto titoli dell’acquirente.
 
-<sup>2</sup> L’ordine di disporre è considerato eseguito con la conclusione dell’accredito necessario e ha effetto nei confronti di terzi. Se mediante l’ordine di disporre è conferito il diritto a pieno titolo, il titolare del conto disponente perde i suoi diritti sul titolo contabile.[^39]
+<sup>2</sup> L’ordine di disporre è considerato eseguito con la conclusione dell’accredito necessario e ha effetto nei confronti di terzi. Se mediante l’ordine di disporre è conferito il diritto a pieno titolo, il titolare del conto disponente perde i suoi diritti sul titolo contabile.[^38]
 
 <sup>3</sup> Sono salve le norme concernenti l’acquisto mediante successione a titolo universale o esecuzione forzata.
 
 <sup>4</sup> Sono altresì salve le limitazioni della trasferibilità delle azioni nominative. Altre limitazioni della trasferibilità non hanno alcun effetto nei confronti dell’acquirente o di terzi.
 
-###### Art. 25[^40] Accordo di controllo
+###### Art. 25[^39] Accordo di controllo
 
 <sup>1</sup> Dei titoli contabili si può anche disporre, con effetto nei confronti di terzi, concludendo un accordo irrevocabile tra il titolare del conto e l’ente di custodia, secondo cui quest’ultimo deve eseguire le istruzioni dell’acquirente senza ulteriore consenso o partecipazione del titolare del conto.
 
@@ -334,7 +329,7 @@ L’ordine di disporre può riferirsi a:
 - b. tutti i titoli contabili accreditati su un conto titoli; o
 - c. una quota dei titoli contabili accreditati su un conto titoli, determinata in funzione del valore.
 
-###### Art. 26[^41] Accordo con l’ente di custodia
+###### Art. 26[^40] Accordo con l’ente di custodia
 
 <sup>1</sup> Il titolare del conto può disporre dei titoli contabili mediante la conclusione di un accordo con l’ente di custodia a favore di quest’ultimo. Con la conclusione dell’accordo, l’ordine di disporre ha effetto nei confronti di terzi.
 
@@ -354,14 +349,14 @@ L’addebito di titoli contabili su un conto titoli deve essere stornato se:
   - 1. nulle,
   - 2. che non provengono dal titolare del conto o dal suo rappresentante,
   - 3. revocate tempestivamente dal titolare del conto, o
-  - 4. contestate a causa di un errore nella dichiarazione o nella trasmissione, dolo o timore ragionevole; è fatto salvo l’articolo 26 del Codice delle obbligazioni[^42];
+  - 4. contestate a causa di un errore nella dichiarazione o nella trasmissione, dolo o timore ragionevole; è fatto salvo l’articolo 26 del Codice delle obbligazioni[^41];
 - c. l’accredito sul conto titoli dell’acquirente non è conforme alle istruzioni o non è avvenuto entro il termine usuale per l’esecuzione.
 
 <sup>2</sup> Nei casi di cui al capoverso 1 lettere a e b, il titolare del conto deve dimostrare che le istruzioni erano viziate. Il diritto allo storno non sussiste se l’ente di custodia dimostra che non conosceva il vizio delle istruzioni e che, pur avendo adottato provvedimenti e procedure che si potevano ragionevolmente esigere da lui, non era tenuto a conoscerlo.
 
 <sup>3</sup> Per il titolare del conto, lo storno ripristina la situazione anteriore all’addebito. Sono salve le pretese di risarcimento secondo le disposizioni del Codice delle obbligazioni.
 
-<sup>4</sup> Le pretese secondo il presente articolo si prescrivono in tre anni dalla scoperta del vizio, ma in ogni caso in dieci anni dal giorno dell’addebito.[^43]
+<sup>4</sup> Le pretese secondo il presente articolo si prescrivono in tre anni dalla scoperta del vizio, ma in ogni caso in dieci anni dal giorno dell’addebito.[^42]
 
 <sup>5</sup> I titolari dei conti che hanno la qualità di investitori qualificati possono prendere accordi contrari con il proprio ente di custodia.
 
@@ -378,7 +373,7 @@ L’ente di custodia può stornare l’accredito di titoli contabili su un conto
 
 <sup>3</sup> Lo storno è escluso se il conto titoli non comprende più titoli contabili di questa categoria o se terzi hanno acquisito in buona fede diritti su di essi. In tal caso l’ente di custodia ha diritto a un risarcimento, salvo che il titolare del conto abbia alienato i titoli contabili in buona fede o non dovesse attendersi la restituzione.
 
-<sup>4</sup> Le pretese secondo il presente articolo si prescrivono in tre anni dalla scoperta del vizio, ma in ogni caso in dieci anni dal giorno dell’accredito.[^44]
+<sup>4</sup> Le pretese secondo il presente articolo si prescrivono in tre anni dalla scoperta del vizio, ma in ogni caso in dieci anni dal giorno dell’accredito.[^43]
 
 <sup>5</sup> I titolari dei conti che hanno la qualità di investitori qualificati possono prendere accordi contrari con il proprio ente di custodia.
 
@@ -393,11 +388,11 @@ Chi acquista in buona fede, a titolo oneroso, titoli contabili o diritti su tito
 - a. l’alienante non era autorizzato a disporre dei titoli contabili; o
 - b. l’accredito dei titoli contabili sul conto titoli dell’alienante è stato stornato.
 
-<sup>2</sup> Se l’acquisto non è protetto, l’acquirente è tenuto, secondo le disposizioni del Codice delle obbligazioni[^45] concernenti l’indebito arricchimento, a restituire lo stesso numero di titoli contabili della stessa categoria. I diritti di terzi non ne sono pregiudicati. Restano salve altre pretese secondo le disposizioni del Codice delle obbligazioni.
+<sup>2</sup> Se l’acquisto non è protetto, l’acquirente è tenuto, secondo le disposizioni del Codice delle obbligazioni[^44] concernenti l’indebito arricchimento, a restituire lo stesso numero di titoli contabili della stessa categoria. I diritti di terzi non ne sono pregiudicati. Restano salve altre pretese secondo le disposizioni del Codice delle obbligazioni.
 
 <sup>3</sup> Se nei confronti dell’acquirente tenuto alla restituzione è avviata una procedura di esecuzione forzata finalizzata all’esecuzione generale, l’avente diritto può separare dalla massa lo stesso numero di titoli contabili della stessa categoria, se simili titoli contabili si trovano nella massa.
 
-<sup>4</sup> Le pretese di cui al capoverso 2 si prescrivono in tre anni dal giorno in cui l’avente diritto ha avuto conoscenza della sua pretesa e dell’identità del suo debitore, ma in ogni caso in dieci anni dal giorno dell’addebito. È fatto salvo l’articolo 60 capoverso 2 del Codice delle obbligazioni.[^46]
+<sup>4</sup> Le pretese di cui al capoverso 2 si prescrivono in tre anni dal giorno in cui l’avente diritto ha avuto conoscenza della sua pretesa e dell’identità del suo debitore, ma in ogni caso in dieci anni dal giorno dell’addebito. È fatto salvo l’articolo 60 capoverso 2 del Codice delle obbligazioni.[^45]
 
 <sup>5</sup> Se le condizioni per lo storno secondo l’articolo 28 sono adempiute, l’acquirente non ha il diritto di sollevare obiezioni contro lo storno di un accredito in virtù del presente articolo.
 
@@ -405,9 +400,9 @@ Chi acquista in buona fede, a titolo oneroso, titoli contabili o diritti su tito
 
 <sup>1</sup> Se sono state prese più disposizioni in merito a titoli contabili o a diritti su titoli contabili conformemente alle norme della presente legge, la disposizione anteriore è prioritaria rispetto a quella posteriore.
 
-<sup>2</sup> Se l’ente di custodia conclude con il titolare del conto un accordo secondo l’articolo 25 capoverso 1 senza indicare espressamente all’acquirente i diritti anteriori che gli spettano, la garanzia a suo favore è considerata secondaria rispetto a quella dell’acquirente.[^47]
+<sup>2</sup> Se l’ente di custodia conclude con il titolare del conto un accordo secondo l’articolo 25 capoverso 1 senza indicare espressamente all’acquirente i diritti anteriori che gli spettano, la garanzia a suo favore è considerata secondaria rispetto a quella dell’acquirente.[^46]
 
-<sup>3</sup> ...[^48]
+<sup>3</sup> ...[^47]
 
 <sup>4</sup> Le intese contrarie circa la priorità rimangono salve, ma hanno effetto soltanto tra le parti all’intesa.
 
@@ -420,7 +415,7 @@ Chi acquista in buona fede, a titolo oneroso, titoli contabili o diritti su tito
 Il beneficiario di una garanzia può realizzare i titoli contabili su cui è stata costituita una garanzia alle condizioni convenute nel contratto di garanzia:
 
 - a. vendendo i titoli contabili e computandone il ricavo nel credito garantito; o
-- b. appropriandosi dei titoli contabili il cui valore è oggettivamente determinabile e computandone il valore nel credito garantito.[^49]
+- b. appropriandosi dei titoli contabili il cui valore è oggettivamente determinabile e computandone il valore nel credito garantito.[^48]
 
 <sup>2</sup> Questa facoltà sussiste anche in una procedura di esecuzione forzata nei confronti del garante e se sono state ordinate misure di risanamento o di protezione di qualsiasi tipo.
 
@@ -438,7 +433,7 @@ Il beneficiario di una garanzia può realizzare i titoli contabili su cui è sta
 
 ###### Art. 33
 
-<sup>1</sup> Sempre che il presente articolo non disponga diversamente, l’ente di custodia risponde dei danni derivanti dalla custodia o dal trasferimento di titoli contabili nei confronti del titolare del conto secondo le norme del Codice delle obbligazioni[^50].
+<sup>1</sup> Sempre che il presente articolo non disponga diversamente, l’ente di custodia risponde dei danni derivanti dalla custodia o dal trasferimento di titoli contabili nei confronti del titolare del conto secondo le norme del Codice delle obbligazioni[^49].
 
 <sup>2</sup> L’ente di custodia che fa custodire lecitamente titoli contabili presso un ente di subcustodia risponde della debita diligenza nello scegliere e nell’istruire l’ente di subcustodia e nel sorvegliare il rispetto costante dei criteri di selezione.
 
@@ -471,7 +466,7 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^51] 1° gennaio 2010<br>Art. 470 cpv. 2<sup>bis</sup> del codice delle obbligazioni (n. 3 dell’all.): 1° ottobre 2009
+Data dell’entrata in vigore:[^50] 1° gennaio 2010<br>Art. 470 cpv. 2<sup>bis</sup> del codice delle obbligazioni (n. 3 dell’all.): 1° ottobre 2009
 
 Allegato
 
@@ -481,57 +476,56 @@ Allegato
 
 Le leggi qui appresso sono modificate come segue:
 
-...[^52]
+...[^51]
 
 [^1]: RS 101
 [^2]: FF 2006 8533
 [^3]: Introdotto dall’all. n. 8 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
 [^4]: Introdotto dall’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 [^5]: RS 952.0
-[^6]: Nuovo testo giusta l’all. n. II 17 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^6]: Nuovo testo giusta l’all. cifra II n. 17 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^7]: RS 954.1
-[^8]: Nuovo testo giusta l’all. n. II 17 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^8]: Nuovo testo giusta l’all. cifra II n. 17 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^9]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 [^10]: RS 958.1
-[^11]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^11]: Nuovo testo giusta la cifra I n. 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
 [^12]: RS 783.1
-[^13]: Introdotta dal n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^13]: Introdotta dalla cifra I n. 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
 [^14]: RS 958.1
 [^15]: RS 220
-[^16]: Nuovo testo giusta l’all. n. II 17 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^16]: Nuovo testo giusta l’all. cifra II n. 17 della L del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
 [^17]: RS 220
-[^18]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^19]: Introdotta dal n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^20]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^21]: Introdotta dal n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^22]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^23]: Introdotto dal n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^24]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^25]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^26]: Nuovo testo giusta il n. I 4 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
+[^18]: Nuovo testo giusta la cifra I n. 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^19]: Introdotta dalla cifra I n. 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^20]: Nuovo testo giusta la cifra I n. 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^21]: Introdotta dalla cifra I n. 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^22]: Nuovo testo giusta la cifra I n. 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^23]: Introdotto dalla cifra I n. 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^24]: Nuovo testo giusta la cifra I n. 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^25]: Nuovo testo giusta la cifra I n. 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^26]: Nuovo testo giusta la cifra I n. 4 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
 [^27]: Introdotto dal n. 4 della LF del 21 giu. 2019 che attua le raccomandazioni del Forum globale sulla trasparenza e sullo scambio di informazioni a fini fiscali, in vigore dal 1° nov. 2019 (RU 2019 3161; FF 2019 275).
 [^28]: RS 220
-[^29]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^30]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^29]: Nuovo testo giusta la cifra I n. 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^30]: Nuovo testo giusta la cifra I n. 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
 [^31]: Introdotto dall’all. n. 8 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
 [^32]: Introdotto dall’all. n. 8 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
 [^33]: Nuovo testo giusta l’all. n. 8 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
 [^34]: Nuovo testo giusta l’all. n. 8 della LF del 17 dic. 2021 (Insolvenza e garanzia dei depositi), in vigore dal 1° gen. 2023 (RU 2022 732; FF 2020 5647).
-[^35]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^36]: Nuovo testo giusta il n. I 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
-[^37]: Introdotto dal n. I 8 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° lug. 2015 (RU 2015 1389; FF 2014 563).
-[^38]: RS 220
+[^35]: Nuovo testo giusta la cifra I n. 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^36]: Nuovo testo giusta la cifra I n. 9 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^37]: Introdotto dalla cifra I n. 8 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Abrogato dall’all. n. 12 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, con effetto dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^38]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 [^39]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
 [^40]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^41]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^42]: RS 220
+[^41]: RS 220
+[^42]: Nuovo testo giusta l’all. n. 29 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 [^43]: Nuovo testo giusta l’all. n. 29 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^44]: Nuovo testo giusta l’all. n. 29 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^45]: RS 220
-[^46]: Nuovo testo giusta l’all. n. 29 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^47]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^48]: Abrogato dall’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^49]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^50]: RS 220
-[^51]: DCF del 6 mag. 2009.
-[^52]: Le mod. possono essere consultate alla RU 2009 3577.
+[^44]: RS 220
+[^45]: Nuovo testo giusta l’all. n. 29 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^46]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^47]: Abrogato dall’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^48]: Nuovo testo giusta l’all. n. 14 della L del 19 giu. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^49]: RS 220
+[^50]: DCF del 6 mag. 2009.
+[^51]: Le mod. possono essere consultate alla RU 2009 3577.
