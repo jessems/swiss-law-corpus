@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.1"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2024-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.1/versions/3655/show_as_json"
+version: "2026-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.1/versions/3935/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14310"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Mittelschulgesetz
 
 (MSG)
 
-vom 12.06.1980 (Stand 01.09.2024)
+vom 12.06.1980 (Stand 01.10.2026)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -291,6 +291,14 @@ als Gesetz:[^3]
 <sup>1</sup> Die Schule sorgt für eine angemessene Beratung und Betreuung der Schülerinnen und Schüler.
 
 <sup>2</sup> Vorbehalten bleibt die elterliche Sorge für nicht volljährige Schülerinnen und Schüler.\*
+
+###### Art. 36<sup>ter</sup>\* Spezifische Massnahmen
+
+<sup>1</sup> Schülerinnen und Schüler mit Behinderung können durch spezifische Massnahmen gefördert werden.
+
+<sup>2</sup> Der Kanton sorgt für den Transport von Schülerinnen und Schülern, die aus behinderungsbedingten Gründen einen unzumutbaren Schulweg haben.
+
+<sup>3</sup> Die zuständige Stelle des Staates bewilligt die Massnahmen nach Abs. 1 dieser Bestimmung auf Antrag der Rektorin oder des Rektors.
 
 ###### Art. 37\* …
 
@@ -694,6 +702,7 @@ nGS 16-17
 | Gliederungstitel 2.4. | geändert | 47-38 | 29.11.2011 | *keine Angabe* |
 | Art. 36<sup>bis</sup> | eingefügt | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 36<sup>bis</sup>, Abs. 2 | geändert | 2023-057 | 08.08.2023 | 01.01.2024 |
+| Art. 36<sup>ter</sup> | eingefügt | 2026-036 | 04.08.2026 | 01.10.2026 |
 | Art. 37 | aufgehoben | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 38 | aufgehoben | 47–38 | 29.11.2011 | *keine Angabe* |
 | Art. 39 | aufgehoben | 47–38 | 29.11.2011 | *keine Angabe* |
@@ -939,6 +948,7 @@ nGS 16-17
 | 08.08.2023 | 01.01.2024 | Art. 66<sup>bis</sup>, Abs. 1 | geändert | 2023-057 |
 | 08.08.2023 | 01.01.2024 | Art. 66<sup>bis</sup>, Abs. 2 | geändert | 2023-057 |
 | 25.06.2024 | 01.09.2024 | Art. 69<sup>bis</sup> | eingefügt | 2024-025 |
+| 04.08.2026 | 01.10.2026 | Art. 36<sup>ter</sup> | eingefügt | 2026-036 |
 
 [^1]: ABl 1979, 1537.
 [^2]: Aufgehoben; nGS 25–61 (sGS 111.1).
