@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Verordnung vom 27. Juni 1995 über die Zollansätze für Waren im Verkehr mit Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten) (Freihandelsverordnung 2)"
 lang: "de"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20251001/de/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20251001-de-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20261001/de/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20261001-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Zollansätze für Waren im Verkehr mit <br>Freihandelsp
 
 (Freihandelsverordnung 2)<sup>[^1]</sup>
 
-vom 27. Juni 1995 (Stand am 1. Oktober 2025)
+vom 27. Juni 1995 (Stand am 1. Oktober 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -29,7 +29,7 @@ verordnet:
 
 Die Präferenzbehandlung im Sinne der in Anhang 1 genannten Abkommen und Vereinbarungen wird wie folgt gewährt:
 
-- a.[^7] Für die in Anhang 2 genannten Waren aus der Türkei (TR), Israel (IL), den Färöern (FO), Marokko (MA), der Westbank und dem Gazastreifen (PS), Mazedonien (MK), Mexiko (MX), Jordanien (JO), Singapur (SG), Chile (CL), Tunesien (TN), Libanon (LB), der Republik Korea (KR), den Mitgliedstaaten der Südafrikanischen Zollunion (SACU)<sup>[^8]</sup>, Ägypten (EG), Kanada (CA), Japan (JP), den Mitgliedstaaten des Kooperationsrates der Arabischen Golfstaaten (GCC)<sup>[^9]</sup>, Kolumbien (CO), Albanien (AL), Serbien (RS), Peru (PE), der Ukraine (UA), Montenegro (ME), Hongkong, China (HK), Bosnien und Herzegowina (BA), China (CN), den zentralamerikanischen Staaten (CAS; abgeschlossen mit Costa Rica [CR], Panama [PA] und Guatemala [GT]), Georgien (GE), den Philippinen (PH), Ecuador (EC), Indonesien (ID), Moldau (MD) sowie Indien (IN) gelten die dort aufgeführten Zollansätze.
+- a.[^7] Für die in Anhang 2 genannten Waren aus der Türkei (TR), Israel (IL), den Färöern (FO), Marokko (MA), der Westbank und dem Gazastreifen (PS), Mazedonien (MK), Mexiko (MX), Jordanien (JO), Singapur (SG), Chile (CL), Tunesien (TN), Libanon (LB), der Republik Korea (KR), den Mitgliedstaaten der Südafrikanischen Zollunion (SACU)[^8], Ägypten (EG), Kanada (CA), Japan (JP), den Mitgliedstaaten des Kooperationsrates der Arabischen Golfstaaten (GCC)[^9], Kolumbien (CO), Albanien (AL), Serbien (RS), Peru (PE), der Ukraine (UA), Montenegro (ME), Hongkong, China (HK), Bosnien und Herzegowina (BA), China (CN), den zentralamerikanischen Staaten (CAS; abgeschlossen mit Costa Rica [CR], Panama [PA] und Guatemala [GT]), Georgien (GE), den Philippinen (PH), Ecuador (EC), Indonesien (ID), Moldau (MD), Indien (IN) sowie Kosovo (XK) gelten die dort aufgeführten Zollansätze.
 - b.[^10] Für die in Anhang 3 genannten Waren aus Kolumbien (CO), Peru (PE), Guatemala (GT), den Philippinen (PH), Ecuador (EC) und Indien (IN) gelten zusätzlich die dort aufgeführten Zollansätze.
 - c. Für die in Anhang 4 genannten Agrarprodukte und andere Waren zu Futterzwecken aus Lesotho gelten die dort aufgeführten Zollansätze.
 - d.[^11] Für Waren aus dem Vereinigten Königreich gilt die in Anhang 6 aufgeführte Präferenzbehandlung.
@@ -124,18 +124,19 @@ Anhang 1
 - 34. Umfassendes Wirtschaftspartnerschaftsabkommen vom 16. Dezember 2018[^90] zwischen den EFTA-Staaten und Indonesien (Art. 1.3–2.23).
 - 35. Freihandelsabkommen vom 27. Juni 2023[^91] zwischen den EFTA-Staaten und der Republik Moldau (Art. 1.2–2.24).
 - 36. Handels- und Wirtschaftspartnerschaftsabkommen vom 10. März 2024[^92] zwischen den EFTA-Staaten und Indien (Art. 1.2–2.4).
+- 37. Freihandelsabkommen vom 22. Januar 2025[^93] zwischen den EFTA-Staaten und der Republik Kosovo (Art. 1.2–2.3).
 
 Anhang 2
 
 (Art. 1 Abs. 1 Bst. a, 1*a* Abs. 1, 3 und 5)
 
-# Einfuhrzölle: Waren, Zollansätze und begünstigte Länder<sup>[^93]</sup>
+# Einfuhrzölle: Waren, Zollansätze und begünstigte Länder<sup>[^94]</sup>
 
 Anhang 3
 
 (Art. 1 Abs. 1 Bst. b)
 
-# Zusätzliche Einfuhrzölle: Waren, Zollansätze und begünstigte Länder<sup>[^94]</sup>
+# Zusätzliche Einfuhrzölle: Waren, Zollansätze und begünstigte Länder<sup>[^95]</sup>
 
 Anhang 4
 
@@ -196,7 +197,7 @@ Anhang 6
 
 # Einfuhrzölle für das Vereinigte Königreich: Waren, Zollansätze und Zollkontingente
 
-- 1. Basierend auf dem in Anhang 1 Ziffer 33 genannten Abkommen gilt für Waren aus dem Vereinigten Königreich die in Anhang 2 der Freihandelsverordnung 1 vom 18. Juni 2008[^95] genannte Präferenzbehandlung für Waren aus der Europäischen Union.
+- 1. Basierend auf dem in Anhang 1 Ziffer 33 genannten Abkommen gilt für Waren aus dem Vereinigten Königreich die in Anhang 2 der Freihandelsverordnung 1 vom 18. Juni 2008[^96] genannte Präferenzbehandlung für Waren aus der Europäischen Union.
 - 2. Für Waren aus dem Vereinigten Königreich gelten folgende Zollkontingente:
 
 | Nr. des Zollkontingents | Tarif-Nr. | Bezeichnung der Ware | Umfang des<br>Zollkontingents |
@@ -294,7 +295,7 @@ Anhang 6
 [^4]: SR 632.10
 [^5]: Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014 (AS 2014 605).
 [^6]: Fassung gemäss Ziff. I der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2669), seit 1. Okt. 2010 für Serbien (AS 2010 4095), seit 1. Nov. 2010 für Albanien (AS 2010 4609) und seit 1. Juli 2014 für die Mitgliedstaaten des GCC (AS 2014 1463).
-[^7]: Fassung gemäss Ziff. I der V vom 3. Sept. 2025, in Kraft seit 1. Okt. 2025, mit Ausnahme von Guatemala (AS 2025 553;2020 4191).
+[^7]: Fassung gemäss Ziff. I der V vom 2. Sept. 2026, in Kraft seit 1. Okt. 2026, mit Ausnahme von Guatemala (AS 2026 464;2020 4191).
 [^8]: Botswana, Eswatini, Lesotho, Namibia, Südafrika.
 [^9]: Bahrain, Katar, Kuwait, Oman, Saudi-Arabien, Vereinigte Arabische Emirate.
 [^10]: Fassung gemäss Ziff. I der V vom 3. Sept. 2025, in Kraft seit 1. Okt. 2025, mit Ausnahme von Guatemala (AS 2025 553;2020 4191).
@@ -380,6 +381,7 @@ Anhang 6
 [^90]: SR 632.314.271
 [^91]: SR 0.632.315.651
 [^92]: SR 0.632.314.231
-[^93]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/553 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^94]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/553 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^95]: SR 632.421.0
+[^93]: SR 0.632.314.751
+[^94]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2026/464 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^95]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/553 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^96]: SR 632.421.0
