@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "215.2"
 title: "Verordnung des Obergerichts über die Aufsichtskommission über die Anwältinnen und Anwälte"
 lang: "de"
-version: "2005-01-01"
-source: "https://zh.odat.ch/cc/215.2-091.html"
+version: "2026-10-01"
+source: "https://zh.odat.ch/cc/215.2-134.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22533"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,19 +26,17 @@ verordnet:
 
 Diese Verordnung regelt in Ergänzung des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000 (BGFA)[^3] und des Anwaltsgesetzes des Kantons Zürich vom 17. November 2003 (Anwaltsgesetz)[^2] die Organisation und die Geschäftsführung der Aufsichtskommission über die Anwältinnen und Anwälte.
 
-###### § 2 Besetzung
+###### § 2[^4] Besetzung
 
 <sup>1</sup> An den Entscheiden der Aufsichtskommission in Disziplinarverfahren und betreffend Patententzug, die mündlich beraten werden, wirken vier vom Obergericht und drei von der Anwaltschaft gewählte Mitglieder oder Ersatzmitglieder mit.
 
-<sup>2</sup> Über Eintragungen in das Anwaltsregister und die öffentliche Liste wird im Zirkularweg in Dreierbesetzung entschieden. Diese besteht aus einem durch die Anwaltschaft und zwei durch das Obergericht gewählten Mitgliedern oder Ersatzmitgliedern.
+<sup>2</sup> Vorbehältlich präsidialer Zuständigkeiten gilt im Übrigen § 20 des Anwaltsgesetzes[^2].
 
-<sup>3</sup> Im Übrigen gilt § 20 des Anwaltsgesetzes[^2].
-
-###### § 3 Präsidial-aufgaben
+###### § 3[^4] Präsidial-aufgaben
 
 <sup>1</sup> Die Präsidentin oder der Präsident leitet die Geschäfte und sorgt für die beförderliche Erledigung.
 
-<sup>2</sup> Zur Behandlung der Geschäfte und zur Antragstellung bezeichnet sie oder er ein Mitglied oder Ersatzmitglied als Referentin oder Referenten. In einfachen oder dringlichen Fällen kann sie oder er selbst einen Antrag ausarbeiten oder die juristische Sekretärin oder den juristischen Sekretär damit beauftragen; ausnahmsweise kann sie oder er auch in anderen Fällen Antrag stellen.
+<sup>2</sup> Zur Behandlung der Geschäfte und zur Antragstellung bezeichnet sie oder er ein Mitglied oder Ersatzmitglied als Referentin oder Referenten. In einfachen oder dringlichen Fällen kann sie oder er selbst einen Antrag ausarbeiten oder die Gerichtsschreiberin oder den Gerichtsschreiber damit beauftragen; ausnahmsweise kann sie oder er auch in anderen Fällen Antrag stellen.
 
 <sup>3</sup> Sie oder er
 
@@ -46,7 +44,7 @@ Diese Verordnung regelt in Ergänzung des Bundesgesetzes über die Freizügigkei
 - b. kann den Zirkularweg anordnen,
 - c. kann aus zureichenden Gründen die Sistierung eines Verfahrens anordnen,
 - d. nimmt Stellung in Rechtsmittelverfahren oder entscheidet über den Verzicht auf Vernehmlassung,
-- e. kann in dringlichen Fällen vorsorgliche Eintragungen im Anwaltsregister und in der öffentlichen Liste anordnen,
+- e. entscheidet über Eintragungen in das Anwaltsregister und die öffentliche Liste,
 - f. veranlasst bei entsprechendem Begehren einer Anwältin oder eines Anwalts sowie im Todesfall die Löschung des Registereintrages,
 - g. entbindet Anwältinnen und Anwälte vorläufig vom Berufsgeheimnis und entscheidet endgültig bei Einwilligung der Klientschaft zur Entbindung, bei Gegenstandslosigkeit sowie bei Rückzug des Gesuches,
 - h. entscheidet über Auskunftsgesuche von Aufsichtsbehörden anderer Kantone und über Auskunftsgesuche im Sinne von Art. 10 BGFA[^3],
@@ -66,13 +64,15 @@ Diese Verordnung regelt in Ergänzung des Bundesgesetzes über die Freizügigkei
 
 <sup>2</sup> Die Mehrheit der Stimmen entscheidet.
 
-###### § 6 Unterzeichnung
+###### § 6[^4] Unterzeichnung
 
-<sup>1</sup> Die Entscheide der Aufsichtskommission betreffend den Entzug des Anwaltspatents und die Disziplinarverfahren sind von der Präsidentin oder dem Präsidenten und der juristischen Sekretärin oder dem juristischen Sekretär zu unterzeichnen. Wird die Sitzung nicht von der Präsidentin oder dem Präsidenten geleitet, so unterzeichnet das Mitglied, das die Sitzung geleitet hat.
+<sup>1</sup> Die Entscheide der Aufsichtskommission betreffend den Entzug des Anwaltspatents und die Disziplinarverfahren, die in Papierform ausgefertigt werden, sind von der Präsidentin oder dem Präsidenten und der Gerichtsschreiberin oder dem Gerichtsschreiber zu unterzeichnen. Wird die Sitzung nicht von der Präsidentin oder dem Präsidenten geleitet, so unterzeichnet das Mitglied, das die Sitzung geleitet hat.
 
-<sup>2</sup> Die übrigen Entscheide sind von der juristischen Sekretärin oder dem juristischen Sekretär zu unterzeichnen.
+<sup>2</sup> Die übrigen Entscheide, die in Papierform ausgefertigt werden, sind von der Gerichtsschreiberin oder dem Gerichtsschreiber zu unterzeichnen.
 
-<sup>3</sup> Mitteilungen tragen die Unterschrift der Präsidentin oder des Präsidenten und/oder der juristischen Sekretärin oder des juristischen Sekretärs.
+<sup>3</sup> Mitteilungen, die in Papierform ausgefertigt werden, tragen die Unterschrift der Präsidentin oder des Präsidenten und/oder der Gerichtsschreiberin oder des Gerichtsschreibers.
+
+<sup>4</sup> Entscheide und Mitteilungen, die elektronisch ausgefertigt werden, werden gemäss Verwaltungsrechtspflegegesetz und dessen Ausführungsbestimmungen mit einer elektronischen Signatur oder einem elektronischen Siegel versehen.
 
 ###### § 7 Geschäftskontrolle; Rechenschaftsbericht
 
@@ -126,11 +126,7 @@ Diese Verordnung regelt in Ergänzung des Bundesgesetzes über die Freizügigkei
 
 <sup>2</sup> Die Referentin oder der Referent erlässt die für die Untersuchung des Sachverhalts notwendigen Verfügungen und Vorladungen und veranlasst die Vorkehrungen gemäss Art. 16 Abs. 2 und Art. 29 Abs. 2 BGFA[^3]. Sie oder er führt ein Verfahrensprotokoll.
 
-<sup>3</sup> Befragungen werden nach Massgabe des Gerichtsverfassungsgesetzes[^4] protokolliert. Das Protokoll wird durch die juristische Sekretärin oder den juristischen Sekretär geführt.
-
-<sup>4</sup> Die Referentin oder der Referent erstellt einen schriftlichen, begründeten Antrag.
-
-<sup>5</sup> Das Geschäft ist beförderlich zu behandeln.
+<sup>3</sup> Befragungen werden in sinngemässer Anwendung der Bestimmungen der Zivilprozessordnung protokolliert. Das Protokoll wird durch die Gerichtsschreiberin oder den Gerichtsschreiber geführt.[^4]
 
 ###### § 14 Erledigung
 
@@ -197,4 +193,5 @@ Es gelten die Vorschriften von § 28 und § 29 des Anwaltsgesetzes[^2].
 [^1]: OS 60, 6.
 [^2]: LS 215.1.
 [^3]: SR 935.61.
-[^4]: LS 211.1.
+[^4]: Fassung gemäss B des Obergerichts vom 1. Juli 2026 (OS 81, 383; ABl 2026-07-10). In Kraft seit 1. Oktober 2026.
+[^5]: LS 211.1.
