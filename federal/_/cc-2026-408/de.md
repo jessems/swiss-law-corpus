@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2026/408"
 title: "Verordnung des WBF vom 5. August 2026 über einen reduzierten Zollansatz für Maispflanzen zu Futterzwecken"
 lang: "de"
-version: "2026-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/408/20260815/de/xml/fedlex-data-admin-ch-eli-cc-2026-408-20260815-de-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/408/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2026-408-20261001-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des WBF <br>über einen reduzierten Zollansatz für Maispflanzen zu Futterzwecken
 
-vom 5. August 2026 (Stand am 15. August 2026)
+vom 5. August 2026 (Stand am 1. Oktober 2026)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 
@@ -30,7 +30,10 @@ Das Bundesamt für Zoll und Grenzsicherheit vollzieht diese Verordnung.
 
 ###### Art. 3 Inkrafttreten und Geltungsdauer
 
-Diese Verordnung tritt am 15. August 2026 in Kraft und gilt bis zum 31. Oktober 2026.
+<sup>1</sup> Diese Verordnung tritt am 15. August 2026 in Kraft und gilt bis zum 31. Oktober 2026.
+
+<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. April 2027 verlängert.[^3]
 
 [^1]: SR 910.1
 [^2]: SR 916.01
+[^3]: Eingefügt durch Ziff. I der V des WBF vom 18. Sept. 2026, in Kraft seit 1. Okt. 2026 (AS 2026 484).

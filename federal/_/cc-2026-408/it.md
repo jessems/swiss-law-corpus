@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2026/408"
 title: "Ordinanza del DEFR del 5 agosto 2026 concernente un’aliquota di dazio ridotta sulle piante di granoturco per l’alimentazione degli animali"
 lang: "it"
-version: "2026-08-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/408/20260815/it/xml/fedlex-data-admin-ch-eli-cc-2026-408-20260815-it-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/408/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2026-408-20261001-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza del DEFR <br>concernente un’aliquota di dazio ridotta sulle piante di granoturco per l’alimentazione degli animali
 
-del 5 agosto 2026 (Stato 15 agosto 2026)
+del 5 agosto 2026 (Stato 1° ottobre 2026)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 
@@ -30,7 +30,10 @@ L’Ufficio federale della dogana e della sicurezza dei confini esegue la presen
 
 ###### Art. 3 Entrata in vigore e durata di validità
 
-La presente ordinanza entra in vigore il 15 agosto 2026 con effetto sino al 31 ottobre 2026.
+<sup>1</sup> La presente ordinanza entra in vigore il 15 agosto 2026 con effetto sino al 31 ottobre 2026.
+
+<sup>2</sup> La durata di validità della presente ordinanza è prorogata sino al 30 aprile 2027.[^3]
 
 [^1]: RS 910.1
 [^2]: RS 916.01
+[^3]: Introdotto dalla cifra I dell’O del DEFR del 18 set. 2026, in vigore il 1° ott. 2026 (RU 2026 484).
