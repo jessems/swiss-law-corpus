@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "820.61"
 title: "Verordnung über die Neuordnung der Pflegefinanzierung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/820.61/versions/7504/show_as_json"
+version: "2026-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/820.61/versions/8661/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6454"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur le nouveau régime de financement des soins
 
 (ORFS)
 
-du 25.01.2011 (version entrée en vigueur le 01.01.2022)
+du 25.01.2011 (version entrée en vigueur le 01.10.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -89,6 +89,9 @@ Arrête:
 | 14.06.2022 | Art. 1 al. 3, c) | modifié | 01.01.2022 | 2022_067 |
 | 14.06.2022 | Art. 1 al. 3a | introduit | 01.01.2022 | 2022_067 |
 | 14.06.2022 | Art. 1 al. 4 | modifié | 01.01.2022 | 2022_067 |
+| 25.08.2026 | Art. 1 al. 3a, a) | modifié | 01.10.2026 | 2026_060 |
+| 25.08.2026 | Art. 1 al. 3a, b) | modifié | 01.10.2026 | 2026_060 |
+| 25.08.2026 | Art. 1 al. 3a, c) | modifié | 01.10.2026 | 2026_060 |
 
 # Tableau des modifications – Par article
 
@@ -103,4 +106,7 @@ Arrête:
 | Art. 1 al. 3, b) | modifié | 14.06.2022 | 01.01.2022 | 2022_067 |
 | Art. 1 al. 3, c) | modifié | 14.06.2022 | 01.01.2022 | 2022_067 |
 | Art. 1 al. 3a | introduit | 14.06.2022 | 01.01.2022 | 2022_067 |
+| Art. 1 al. 3a, a) | modifié | 25.08.2026 | 01.10.2026 | 2026_060 |
+| Art. 1 al. 3a, b) | modifié | 25.08.2026 | 01.10.2026 | 2026_060 |
+| Art. 1 al. 3a, c) | modifié | 25.08.2026 | 01.10.2026 | 2026_060 |
 | Art. 1 al. 4 | modifié | 14.06.2022 | 01.01.2022 | 2022_067 |
