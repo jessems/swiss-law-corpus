@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2026-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2007-159-20260401-de-xml-3.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2007-159-20261001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Präferenz-Zollansätze <br>zugunsten der Entwicklungsl
 
 (Zollpräferenzenverordnung)
 
-vom 16. März 2007 (Stand am 1. April 2026)
+vom 16. März 2007 (Stand am 1. Oktober 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -137,7 +137,7 @@ Spalte D: Aussetzungen von Zollpräferenzen <br>(Art. 5 Abs. 4; Art. 2 Abs. 1 Zo
 | CI | Côte d’Ivoire |  |  |
 | CM | Kamerun |  |  |
 | CU | Kuba |  |  |
-| CV | Cabo Verde |  |  |
+| CV | Kap Verde |  |  |
 | DJ | Dschibuti | X |  |
 | DM | Dominica |  |  |
 | DO | Dominikanische Republik |  |  |
@@ -225,7 +225,6 @@ Spalte D: Aussetzungen von Zollpräferenzen <br>(Art. 5 Abs. 4; Art. 2 Abs. 1 Zo
 | VU | Vanuatu |  |  |
 | WF | Wallis und Futuna |  |  |
 | WS | Samoa |  |  |
-| XK | Kosovo |  |  |
 | YE | Jemen | X |  |
 | ZM | Sambia | X |  |
 | ZW | Simbabwe |  |  |

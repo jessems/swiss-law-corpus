@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2026-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20260401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-159-20260401-fr-xml-3.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2007-159-20261001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>fixant les droits de douane préférentiels<br>en faveur des pays 
 
 (Ordonnance sur les préférences tarifaires)
 
-du 16 mars 2007 (État le 1<sup>er</sup> avril 2026)
+du 16 mars 2007 (État le 1<sup>er</sup> octobre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -225,7 +225,6 @@ Colonne D: suspension des préférences tarifaires <br>(art. 5, al. 4; art. 2, a
 | VU | Vanuatu |  |  |
 | WF | Wallis-et-Futuna |  |  |
 | WS | Samoa |  |  |
-| XK | Kosovo |  |  |
 | YE | Yémen | X |  |
 | ZM | Zambie | X |  |
 | ZW | Zimbabwe |  |  |
