@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/303"
 title: "Verordnung des SBFI vom 5. Mai 2022 über die eidgenössische Berufsmaturitätsprüfung (VEBMP)"
 short: "VEBMP"
 lang: "de"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/303/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2022-303-20221001-de-xml-3.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/303/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2022-303-20261001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung des SBFI <br>über die eidgenössische Berufsmaturitätsprüfung
 
 (VEBMP)
 
-vom 5. Mai 2022 (Stand am 1. Oktober 2022)
+vom 5. Mai 2022 (Stand am 1. Oktober 2026)
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 4 Absatz 2 der Berufsmaturitätsverordnung vom 24. Juni 2009[^1] (BMV),
+gestützt auf Artikel 4 Absatz 2 der Berufsmaturitätsverordnung vom 13. Juni 2025[^1] (BMV),[^2]
 
 verordnet:
 
@@ -29,9 +29,9 @@ verordnet:
 
 Diese Verordnung regelt die Organisation und die Durchführung der eidgenössischen Berufsmaturitätsprüfung.
 
-###### Art. 2 Prüfungszweck
+###### Art. 2[^3] Prüfungszweck
 
-Mit der eidgenössischen Berufsmaturitätsprüfung soll festgestellt werden, ob Kandidatinnen und Kandidaten, welche die Kompetenzen der erweiterten Allgemeinbildung ausserhalb eines nach Artikel 29 BMV anerkannten Bildungsgangs erworben haben, die Ziele nach Artikel 3 BMV erreicht haben und befähigt sind, ein Fachhochschulstudium aufzunehmen.
+Mit der eidgenössischen Berufsmaturitätsprüfung soll festgestellt werden, ob Kandidatinnen und Kandidaten, welche die Kompetenzen der erweiterten Allgemeinbildung ausserhalb eines nach Artikel 28 BMV anerkannten Bildungsgangs erworben haben, die Ziele nach Artikel 3 BMV erreicht haben und befähigt sind, ein Fachhochschulstudium aufzunehmen.
 
 # 2. Abschnitt: Leitung
 
@@ -86,7 +86,7 @@ Die Anmeldung zur Prüfung muss folgende Unterlagen enthalten:
 
 <sup>2</sup> Wer aufgrund einer Beeinträchtigung besondere Hilfsmittel oder mehr Zeit benötigt (Art. 4 Abs. 2 Bst. c), muss dies mit der Anmeldung beantragen.
 
-<sup>3</sup> Wer für die zweite Landessprache oder die dritte Sprache über ein anerkanntes Fremdsprachendiplom verfügt, kann auf Antrag von der entsprechenden schriftlichen Prüfung dispensiert werden und muss nur die mündliche Prüfung ablegen. Der Antrag ist mit der Anmeldung einzureichen. Die Anerkennung der Fremdsprachendiplome richtet sich nach Artikel 23 BMV.
+<sup>3</sup> Wer für die zweite Landessprache oder Englisch über ein anerkanntes Fremdsprachendiplom verfügt, kann auf Antrag von der entsprechenden schriftlichen Prüfung dispensiert werden und muss nur die mündliche Prüfung ablegen. Der Antrag ist mit der Anmeldung einzureichen. Die Anerkennung der Fremdsprachendiplome richtet sich nach Artikel 22 BMV.[^4]
 
 <sup>4</sup> Es sind die vom SBFI zur Verfügung gestellten Formulare zu verwenden.
 
@@ -113,9 +113,9 @@ Später ist ein Rückzug nur möglich, wenn ein hinreichender Grund vorliegt. Al
 
 # 4. Abschnitt: Prüfungsinhalte
 
-###### Art. 9 Grundlage
+###### Art. 9[^5] Grundlage
 
-Die Kompetenzen, Lerngebiete, Anforderungen in den einzelnen Fächern und in der IDPA sowie die Prüfungsfächer in den einzelnen Ausrichtungen richten sich nach dem Rahmenlehrplan vom 18. Dezember 2012[^2] für die Berufsmaturität (RLP-BM).
+Die Kompetenzen, Lerngebiete, Anforderungen in den einzelnen Fächern und in der IDPA sowie die Prüfungsfächer in den einzelnen Ausrichtungen richten sich nach dem Rahmenlehrplan vom 13. Juni 2025[^6] für die Berufsmaturität (RLP-BM).
 
 ###### Art. 10 Prüfungsfächer und interdisziplinäre Projektarbeit
 
@@ -125,7 +125,7 @@ Prüfungsfächer im Grundlagenbereich sind für alle Ausrichtungen:
 
 - a. erste Landessprache: Deutsch, Französisch oder Italienisch;
 - b. zweite Landessprache: Deutsch, Französisch oder Italienisch;
-- c. dritte Sprache: Deutsch, Französisch, Italienisch oder Englisch;
+- c.[^7] Englisch;
 - d. Mathematik.
 
 <sup>2</sup>
@@ -178,7 +178,7 @@ Prüfungsfächer im Ergänzungsbereich sind:
   - 1. Geschichte und Politik,
   - 2. Technik und Umwelt.
 
-<sup>4</sup> Das interdisziplinäre Arbeiten wird im Rahmen einer IDPA geprüft. Die IDPA ist zum vorgegebenen Thema und unter Berücksichtigung von zwei vorgegebenen Fächern zu erstellen und zu präsentieren.
+<sup>4</sup> Das interdisziplinäre Arbeiten wird im Rahmen einer IDPA geprüft. Die Kandidatinnen und Kandidaten müssen zu einem vorgegebenen Thema und unter Berücksichtigung von zwei vorgegebenen Fächern die IDPA erstellen, präsentieren und mit den Examinierenden diskutieren.[^8]
 
 # 5. Abschnitt: Prüfungsmodalitäten
 
@@ -235,13 +235,13 @@ Das Fachpersonal besteht aus:
   Examinierenden, welche:
   - 1. die schriftlich abgelegten Prüfungen korrigieren,
   - 2. die mündlichen Prüfungen vorbereiten und abnehmen,
-  - 3. die IDPA korrigieren und deren Präsentation abnehmen,
+  - 3.[^9] die IDPA korrigieren und die Präsentation mit vertiefender Diskussion der IDPA abnehmen,
   - 4. die Leistungen bewerten;
 - d. Expertinnen und Experten, die an der mündlichen Prüfung teilnehmen und an der Bewertung mitwirken.
 
 ###### Art. 16 Leistungsbewertung
 
-<sup>1</sup> Die in den Prüfungsfächern sowie in der IDPA erbrachten Leistungen werden in ganzen oder halben Noten ausgedrückt.
+<sup>1</sup> Die in den Prüfungsfächern sowie in der IDPA erbrachten Leistungen werden in ganzen oder halben Noten ausgedrückt.:
 
 <sup>2</sup> 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 
@@ -251,17 +251,23 @@ Das Fachpersonal besteht aus:
 
 <sup>2</sup>
 
-Bei Kandidatinnen und Kandidaten, die von der schriftlichen Prüfung in der zweiten Landessprache oder der dritten Sprache dispensiert sind, beruht die Note für die entsprechende Sprache:
+Bei Kandidatinnen und Kandidaten, die von der schriftlichen Prüfung in der zweiten Landessprache oder in Englisch dispensiert sind, beruht die Note für die entsprechende Sprache:
 
-- a. zu 70 Prozent auf dem umgerechneten Prüfungsergebnis des Fremdsprachendiploms; und
-- b. zu 30 Prozent auf der Note der mündlichen Prüfung.
+- a. zu 50 Prozent auf dem umgerechneten Prüfungsergebnis des Fremdsprachendiploms; und
+- b. zu 50 Prozent auf der Note der mündlichen Prüfung.[^10]
 
 <sup>3</sup>
 
 Die Note für das interdisziplinäre Arbeiten beruht:
 
-- a. zu zwei Dritteln auf der Note für die IDPA;
-- b. zu einem Drittel auf der Note für die Präsentation der IDPA.
+- a.
+  für die Ausrichtung Gestaltung und Kunst:
+  - 1. zu 50 Prozent auf der Note für den Erarbeitungsprozess und das Produkt der IDPA, und
+  - 2. zu 50 Prozent auf der Note für die Präsentation mit vertiefender Diskussion der IDPA;
+- b.
+  für die anderen Ausrichtungen:
+  - 1. zu einem Drittel auf der Note für den Erarbeitungsprozess und das Produkt der IDPA, und
+  - 2. zu zwei Dritteln auf der Note für die Präsentation mit vertiefender Diskussion der IDPA.[^11]
 
 <sup>4</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der Noten aller Fächer im Grundlagenbereich, im Schwerpunktbereich und im Ergänzungsbereich sowie der Note für das interdisziplinäre Arbeiten.
 
@@ -333,24 +339,38 @@ Wer die Prüfung bestanden hat, erhält das eidgenössische Berufsmaturitätszeu
 - c. die Noten der Prüfungsfächer;
 - d. die Note für das interdisziplinäre Arbeiten und das Thema der IDPA;
 - e. die Gesamtnote;
-- f. die Ausrichtung der Berufsmaturität nach dem RLP-BM[^3];
+- f. die Ausrichtung der Berufsmaturität nach dem RLP-BM[^12];
 - g. das Datum der Ausstellung sowie die Unterschrift der Prüfungspräsidentin oder des Prüfungspräsidenten und der Staatssekretärin oder des Staatssekretärs für Bildung, Forschung und Innovation.
 
 # 8. Abschnitt: Schlussbestimmungen
 
 ###### Art. 23 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 16. November 2016[^4] über die eidgenössische Berufsmaturitätsprüfung wird aufgehoben.
+Die Verordnung des SBFI vom 16. November 2016[^13] über die eidgenössische Berufsmaturitätsprüfung wird aufgehoben.
 
-###### Art. 24 Übergangsbestimmungen
+###### Art. 24[^14] Übergangsbestimmungen zur Änderung vom 22. Juni 2026
 
-Kandidatinnen und Kandidaten, welche die erste Teilprüfung oder den ersten Prüfungsversuch nach bisherigem Recht absolviert haben, absolvieren die zweite Teilprüfung oder den zweiten Prüfungsversuch nach dieser Verordnung.
+<sup>1</sup> Kandidatinnen und Kandidaten, die vor dem Inkrafttreten der Änderung vom 22. Juni 2026 die erste Teilprüfung absolviert haben, beenden die Prüfung nach bisherigem Recht.
+
+<sup>2</sup> Prüfungswiederholungen nach bisherigem Recht sind letztmals 2029 möglich.
+
+<sup>3</sup> Das erste Qualifikationsverfahren nach den Bestimmungen der Änderung vom 22. Juni 2026 wird 2027 durchgeführt.
 
 ###### Art. 25 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2022 in Kraft.
 
 [^1]: SR 412.103.1
-[^2]: Abrufbar unter www.sbfi.admin.ch > Bildung > Maturität > Berufsmaturität > Dokumentation.
-[^3]: Abrufbar unter www.sbfi.admin.ch > Bildung > Maturität > Berufsmaturität > Dokumentation.
-[^4]: [AS 2016 4529]
+[^2]: Fassung gemäss Ziff. I der V des SBFI vom 22. Juni 2026, in Kraft seit 1. Okt. 2026 (AS 2026 367).
+[^3]: Fassung gemäss Ziff. I der V des SBFI vom 22. Juni 2026, in Kraft seit 1. Okt. 2026 (AS 2026 367).
+[^4]: Fassung gemäss Ziff. I der V des SBFI vom 22. Juni 2026, in Kraft seit 1. Okt. 2026 (AS 2026 367).
+[^5]: Fassung gemäss Ziff. I der V des SBFI vom 22. Juni 2026, in Kraft seit 1. Okt. 2026 (AS 2026 367).
+[^6]: Abrufbar unter www.sbfi.admin.ch > Bildung > Maturität > Berufsmaturität > Dokumentation.
+[^7]: Fassung gemäss Ziff. I der V des SBFI vom 22. Juni 2026, in Kraft seit 1. Okt. 2026 (AS 2026 367).
+[^8]: Fassung gemäss Ziff. I der V des SBFI vom 22. Juni 2026, in Kraft seit 1. Okt. 2026 (AS 2026 367).
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 22. Juni 2026, in Kraft seit 1. Okt. 2026 (AS 2026 367).
+[^10]: Fassung gemäss Ziff. I der V des SBFI vom 22. Juni 2026, in Kraft seit 1. Okt. 2026 (AS 2026 367).
+[^11]: Fassung gemäss Ziff. I der V des SBFI vom 22. Juni 2026, in Kraft seit 1. Okt. 2026 (AS 2026 367).
+[^12]: Abrufbar unter: www.sbfi.admin.ch > Bildung > Maturität > Berufsmaturität > Dokumentation.
+[^13]: [AS 2016 4529]
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 22. Juni 2026, in Kraft seit 1. Okt. 2026 (AS 2026 367).
