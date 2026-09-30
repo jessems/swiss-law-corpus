@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2026/222"
 title: "Ordonnance du 6 mai 2026 sur l'interopérabilité des systèmes d’information Schengen-Dublin (O-IOSD)"
 short: "O-IOSD"
 lang: "fr"
-version: "2026-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/222/20260612/fr/xml/fedlex-data-admin-ch-eli-cc-2026-222-20260612-fr-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/222/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2026-222-20261001-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur l’interopérabilité des systèmes d’information Schengen
 
 (O-IOSD)
 
-du 6 mai 2026 (État le 12 juin 2026)
+du 6 mai 2026 (État le 1<sup>er</sup> octobre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -46,7 +46,7 @@ Dans la présente ordonnance, on entend par:
 - a. *infractions terroristes*: les infractions visées à l’annexe 3, ch. 22, de la loi du 21 mars 2025 sur l’échange d’informations Schengen (LEIS)[^5];
 - b. *autres infractions pénales graves*: les infractions visées à l’annexe 3, ch. 1 à 21 et 23 à 32, LEIS.
 
-# Section 2 <br>Service partagé d’établissement de correspondances biométriques (sBMS)
+# Section 2 Service partagé d’établissement de correspondances biométriques (sBMS)
 
 ###### Art. 3 Responsabilité du traitement des données dans le sBMS
 
@@ -170,7 +170,8 @@ Si les conditions prévues à l’art. 22, par. 1, des règlements (UE) 2019/817
 Les conditions d’obtention de l’accès complet aux données des systèmes d’information sous-jacents sont régies par:
 
 - a. les art. 11 et 12 de l’ordonnance du 10 novembre 2021 sur le système d’entrée et de sortie (OEES)[^16];
-- b. les art. 19 et 20 de l’ordonnance VIS du 18 décembre 2013 (OVIS)[^17].
+- b. les art. 19 et 20 de l’ordonnance VIS du 18 décembre 2013 (OVIS)[^17];
+- c.[^18] l’art. 7 de l’ordonnance du 26 août 2026 sur les systèmes européen et national d’information et d’autorisation concernant les voyages (OETIAS)[^19].
 
 <sup>3</sup> Si les conditions sont réunies, l’EAZ fedpol met les données à la disposition de l’autorité requérante.
 
@@ -185,9 +186,9 @@ Le SEM consigne dans un registre chaque consultation de données dans le CIR. Le
 - a. la personne qui consulte le système et son numéro d’utilisateur unique;
 - b. l’autorité qui consulte le système;
 - c. le but visé par la consultation;
-- d. les systèmes d’information Schengen-Dublin consultés;
+- d.[^20] …
 - e. la date et l’heure de la consultation;
-- f. pour les consultations visées à l’art. 20 des règlements (UE) 2019/817[^18] et 2019/818[^19]: le type de données utilisées pour effectuer la consultation;
+- f. pour les consultations visées à l’art. 20 des règlements (UE) 2019/817[^21] et 2019/818[^22]: le type de données utilisées pour effectuer la consultation;
 - g. pour les consultations visées à l’art. 22 des règlements (UE) 2019/817 et 2019/818: les données utilisées pour effectuer la consultation;
 - h. les résultats de la consultation;
 - i. la référence du fichier national et le système d’information de police national dans lequel la référence du fichier est utilisée.
@@ -200,11 +201,12 @@ Le SEM consigne dans un registre chaque consultation de données dans le CIR. Le
 
 Le droit des autorités à consulter l’ESP est régi par:
 
-- a. l’art. 10 OEES[^20];
-- b. l’art. 11 OVIS[^21];
-- c. l’art. 7 de l’ordonnance N-SIS du 8 mars 2013[^22].
+- a. l’art. 10 OEES[^23];
+- b. l’art. 11 OVIS[^24];
+- c. l’art. 7 de l’ordonnance N-SIS du 8 mars 2013[^25];
+- d.[^26] l’art. 6 OETIAS[^27].
 
-<sup>2</sup> L’utilisation de l’ESP est régie par les art. 7 et 9 des règlements (UE) 2019/817[^23] et (UE) 2019/818[^24].
+<sup>2</sup> L’utilisation de l’ESP est régie par les art. 7 et 9 des règlements (UE) 2019/817[^28] et (UE) 2019/818[^29].
 
 ###### Art. 18 Réponse de l’ESP
 
@@ -231,13 +233,13 @@ Le SEM consigne dans un registre chaque consultation de données via l’ESP. Le
 - e la date et l’heure de la consultation;
 - f. les résultats de la consultation.
 
-<sup>2</sup> L’utilisation, la protection et l’effacement des registres sont régis par l’art. 10, par. 3, des règlements (UE) 2019/817[^25] et (UE) 2019/818[^26].
+<sup>2</sup> L’utilisation, la protection et l’effacement des registres sont régis par l’art. 10, par. 3, des règlements (UE) 2019/817[^30] et (UE) 2019/818[^31].
 
 # Section 5 Droits des personnes concernées
 
 ###### Art. 20 Devoir d’information
 
-L’autorité qui saisit des données enregistrées dans le CIR fournit aux personnes concernées, au moment de leur saisie, les informations visées à l’art. 47, par. 1, des règlements (UE) 2019/817[^27] et (UE) 2019/818[^28].
+L’autorité qui saisit des données enregistrées dans le CIR fournit aux personnes concernées, au moment de leur saisie, les informations visées à l’art. 47, par. 1, des règlements (UE) 2019/817[^32] et (UE) 2019/818[^33].
 
 ###### Art. 21 Droit d’accès aux données et droit de rectification et d’effacement de ces données dans les systèmes d’information Schengen-Dublin et le CIR
 
@@ -245,10 +247,11 @@ L’autorité qui saisit des données enregistrées dans le CIR fournit aux pers
 
 Le droit des personnes figurant dans les systèmes d’information Schengen-Dublin à accéder aux données les concernant et à faire rectifier ou effacer ces données est régi par:
 
-- a. les art. 50 et 51 de l’ordonnance N-SIS[^29] concernant les entrées dans le N‑SIS;
-- b. l’art. 31 OVIS[^30] concernant les entrées dans le C-VIS;
-- c. les art. 18 et 19 OEES[^31] concernant les entrées dans l’EES;
-- d. l’art. 11*a* de l’ordonnance 3 du 11 août 1999 sur l’asile (OA3)[^32] concernant les entrées dans Eurodac.
+- a. les art. 50 et 51 de l’ordonnance N-SIS[^34] concernant les entrées dans le N‑SIS;
+- b. l’art. 31 OVIS[^35] concernant les entrées dans le C-VIS;
+- c. les art. 18 et 19 OEES[^36] concernant les entrées dans l’EES;
+- d. l’art. 11*a* de l’ordonnance 3 du 11 août 1999 sur l’asile (OA3)[^37] concernant les entrées dans Eurodac;
+- e.[^38] l’art. 22 OETIAS[^39] concernant les entrées dans l’ETIAS.
 
 <sup>2</sup> Les demandes d’accès à des données ou de rectification ou d’effacement de données dans le CIR doivent être adressées par écrit au SEM.
 
@@ -368,18 +371,25 @@ Droit de consultation:
 [^15]: Cf. note de bas de page relative à l’art. 1.
 [^16]: RS 142.206
 [^17]: RS 142.512
-[^18]: Cf. note de bas de page relative à l’art. 1.
-[^19]: Cf. note de bas de page relative à l’art. 1.
-[^20]: RS 142.206
-[^21]: RS 142.512
-[^22]: RS 362.0
-[^23]: Cf. note de bas de page relative à l’art. 1.
-[^24]: Cf. note de bas de page relative à l’art. 1.
-[^25]: Cf. note de bas de page relative à l’art. 1.
-[^26]: Cf. note de bas de page relative à l’art. 1.
-[^27]: Cf. note de bas de page relative à l’art. 1.
+[^18]: Introduite par l’annexe 3 ch. 7 de l’O du 26 août 2026 sur les systèmes européen et national d’information et d’autorisation concernant les voyages, en vigueur depuis le 1er oct. 2026 (RO 2026 474).
+[^19]: RS 142.207
+[^20]: Abrogée par l’annexe 3 ch. 7 de l’O du 26 août 2026 sur les systèmes européen et national d’information et d’autorisation concernant les voyages, avec effet au 1er oct. 2026 (RO 2026 474).
+[^21]: Cf. note de bas de page relative à l’art. 1.
+[^22]: Cf. note de bas de page relative à l’art. 1.
+[^23]: RS 142.206
+[^24]: RS 142.512
+[^25]: RS 362.0
+[^26]: Introduite par l’annexe 3 ch. 7 de l’O du 26 août 2026 sur les systèmes européen et national d’information et d’autorisation concernant les voyages, en vigueur depuis le 1er oct. 2026 (RO 2026 474).
+[^27]: RS 142.207
 [^28]: Cf. note de bas de page relative à l’art. 1.
-[^29]: RS 362.0
-[^30]: RS 142.512
-[^31]: RS 142.206
-[^32]: RS 142.314
+[^29]: Cf. note de bas de page relative à l’art. 1.
+[^30]: Cf. note de bas de page relative à l’art. 1.
+[^31]: Cf. note de bas de page relative à l’art. 1.
+[^32]: Cf. note de bas de page relative à l’art. 1.
+[^33]: Cf. note de bas de page relative à l’art. 1.
+[^34]: RS 362.0
+[^35]: RS 142.512
+[^36]: RS 142.206
+[^37]: RS 142.314
+[^38]: Introduite par l’annexe 3 ch. 7 de l’O du 26 août 2026 sur les systèmes européen et national d’information et d’autorisation concernant les voyages, en vigueur depuis le 1er oct. 2026 (RO 2026 474).
+[^39]: RS 142.207
