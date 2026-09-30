@@ -3,378 +3,173 @@ jurisdiction: "VS"
 number: "935.505"
 title: "Verordnung betreffend der Verteilung der Gewinne aus Lotterien"
 lang: "fr"
-version: "2021-03-19"
-source: "https://www.lexfind.ch/tolv/243826/fr"
+version: "2026-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.505/versions/3649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18717"
-format: "pdf"
+format: "lexwork"
 ---
 
 935.505
 
-Ordonnance
-concernant l'attribution des bénéfices
-résultant des loteries
-du 04.07.2001 (état 19.03.2021)
+Ordonnance<br>concernant l'attribution des bénéfices résultant des loteries \*
+
+(OBL)
+
+du 04.07.2001 (état 01.10.2026)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l'article 57 de la Constitution cantonale;
+
 vu la loi fédérale sur les jeux d'argent du 29 septembre 2017 (LJAr);
+
 vu la loi d'application de la loi fédérale sur les jeux d'argent du 11 novembre 2020 (LALJAr);
-sur la proposition du département en charge de l'économie, *
+
+sur la proposition du département en charge de l'économie, \*
+
 ordonne:
-Art. 1
 
-Nomination, composition et tâche de l'organe de répartition
+###### Art. 1 Nomination, composition et tâche de l'organe de répartition
 
-Le Conseil d'Etat nomme un organe de répartition (ci-après: délégation),
-composé de sept membres et indépendant de l'administration cantonale. *
-1
+<sup>1</sup> Le Conseil d'Etat nomme un organe de répartition (ci-après: délégation), composé de sept membres et indépendant de l'administration cantonale. \*
 
-La nomination des membres de la délégation doit garantir une représentation régionale équitable.
-2
+<sup>2</sup> La nomination des membres de la délégation doit garantir une représentation régionale équitable.
 
-Art. 1a *
+###### Art. 1a \* Tâche de la délégation
 
-Tâche de la délégation
+<sup>1</sup> La délégation est chargée de redistribuer la part du produit des jeux de grande envergure revenant au canton selon l'article 6 alinéa 1 lettre b LALJAr.
 
-La délégation est chargée de redistribuer la part du produit des jeux de
-grande envergure revenant au canton selon l'article 6 alinéa 1 lettre b LALJAr.
-1
+###### Art. 2 Organisation de la délégation
 
-Art. 2
+<sup>1</sup> Le Conseil d'Etat nomme le président de la délégation. Pour le surplus, la délégation s'organise elle-même.
 
-Organisation de la délégation
+<sup>2</sup> La durée de fonction des membres de la délégation est limitée au maximum à 12 ans ou à l'âge de 70 ans révolus. \*
 
-Le Conseil d'Etat nomme le président de la délégation. Pour le surplus, la
-délégation s'organise elle-même.
-1
+<sup>3</sup> Chaque membre peut démissionner, moyennant avis écrit, et cela pour la fin d'une année civile.
 
-La durée de fonction des membres de la délégation est limitée au maximum à 12 ans ou à l'âge de 70 ans révolus. *
-2
+<sup>4</sup> Les membres de la délégation sont tenus au secret de fonction, conformément à l'article 320 du code pénal suisse.
 
-Chaque membre peut démissionner, moyennant avis écrit, et cela pour la
-fin d'une année civile.
-3
+###### Art. 3 Administration
 
-* Tableaux des modifications à la fin du document
+<sup>1</sup> La délégation organise son propre secteur administratif.
 
-1
+<sup>2</sup> La délégation peut faire appel à des experts.
 
-935.505
-Les membres de la délégation sont tenus au secret de fonction, conformément à l'article 320 du code pénal suisse.
-4
+###### Art. 4 Financement de la délégation et de son administration
 
-Art. 3
+<sup>1</sup> Les indemnisations et le financement de la délégation, l'administration ainsi que des experts s'effectuent sur les bénéfices des loteries revenant au canton.
 
-Administration
+<sup>2</sup> La délégation élabore un règlement y relatif.
 
-1
+###### Art. 5 Compétences
 
-La délégation organise son propre secteur administratif.
+<sup>1</sup> L'organe de répartition décide librement et sans appel des contributions. \*
 
-2
+<sup>2</sup> Personne ne dispose d'un droit de se voir attribuer une contribution des loteries par la délégation. \*
 
-La délégation peut faire appel à des experts.
+###### Art. 6 Décisions
 
-Art. 4
+<sup>1</sup> La délégation prend ses décisions si cinq membres au moins sont présents. La représentation est exclue.
 
-Financement de la délégation et de son administration
+<sup>2</sup> Chaque membre présent possède une voix. Les décisions de la délégation sont prises à majorité des voix des membres présents. En cas d'égalité, la voix du président est prépondérante.
 
-Les indemnisations et le financement de la délégation, l'administration ainsi
-que des experts s'effectuent sur les bénéfices des loteries revenant au canton.
-1
+<sup>3</sup> Les membres doivent préserver leur indépendance lors des décisions. Les dispositions concernant la récusation de la loi sur la procédure et la juridiction administratives (LPJA) sont applicables par analogie.
 
-2
+###### Art. 7 Conditions-cadre concernant la répartition des bénéfices
 
-La délégation élabore un règlement y relatif.
+<sup>1</sup> En principe, le montant de la part des bénéfices des loteries est octroyé en faveur des actions et des oeuvres de bienfaisance et d'utilité publique:
 
-Art. 5
-1
+- a) qui poursuivent des buts d'intérêt public, en particulier à caractère social, culturel, artistique, touristique et économique, aux secteurs du sport handicap, de l'éducation, de la formation et de la recherche, de l'environnement, de la recherche scientifique, de la conservation du patrimoine, d'intérêt général cantonal;
+- b) dont l'activité dépasse le cadre local mais limitée au canton;
+- c) qui ne poursuivent aucun but de lucre privé et qui ne représentent pas un caractère politique ou religieux prédominant.
 
-Compétences
+<sup>2</sup> Le bénéfice des loteries ne peut être affecté à l'exécution d'obligations légales incombant aux pouvoirs publics (art. 31 al. 3 LALJAr). \*
 
-L'organe de répartition décide librement et sans appel des contributions. *
+<sup>3</sup> Les attributions peuvent être allouées avec conditions restrictives:
 
-Personne ne dispose d'un droit de se voir attribuer une contribution des loteries par la délégation. *
-2
+- a) aux activités artistiques d'amateurs;
+- b) aux activités de loisirs (sauf pour handicapés);
+- c) aux personnes ou sociétés privées dont la réalisation est d'intérêt et d'utilité publics;
+- d) pour la formation dans le domaine social ou culturel;
+- e) \* pour des éditions à caractère d'intérêt cantonal;
+- f) pour la construction, rénovation de biens à but culturel ou social;
+- g) pour la couverture de salaires, charges sociales ou déficits d'une institution à but non lucratif;
+- h) pour une nouvelle demande au cours de la même année.
 
-Art. 6
+<sup>4</sup> Les critères de répartition doivent être publiés au Bulletin officiel au début de l'année civile.
 
-Décisions
+<sup>5</sup> Le Conseil d'Etat peut octroyer une aide internationale par son Fonds de secours. \*
 
-La délégation prend ses décisions si cinq membres au moins sont présents. La représentation est exclue.
-1
+###### Art. 8 Documents et renseignements nécessaires
 
-Chaque membre présent possède une voix. Les décisions de la délégation
-sont prises à majorité des voix des membres présents. En cas d'égalité, la
-voix du président est prépondérante.
-2
+<sup>1</sup> La délégation arrête un règlement fixant notamment le processus de la demande ainsi que les documents sollicités par le requérant.
 
-Les membres doivent préserver leur indépendance lors des décisions. Les
-dispositions concernant la récusation de la loi sur la procédure et la juridiction administratives (LPJA) sont applicables par analogie.
-3
+<sup>2</sup> Le requérant doit, en tout temps, donner à la délégation toutes les informations complémentaires.
 
-2
+###### Art. 9 Surveillance \*
 
-935.505
-Art. 7
+<sup>1</sup> Les règlements d'organisation, d'indemnisation et de répartition, ainsi que les comptes annuels de la délégation sont soumis pour approbation au Conseil d'Etat. \*
 
-Conditions-cadre concernant la répartition des bénéfices
+<sup>1<sup>bis</sup></sup> Les décisions de la délégation sont transmises au Conseil d'Etat pour prise de connaissance. \*
 
-En principe, le montant de la part des bénéfices des loteries est octroyé en
-faveur des actions et des oeuvres de bienfaisance et d'utilité publique:
-1
+<sup>2</sup> La délégation délivre annuellement au 30 avril par écrit le rapport de gestion et le rapport de révision de l'année écoulée au département compétent.
 
-a)
+<sup>3</sup> L'inspection cantonale des finances vérifie les comptes de la délégation (bilan et pertes et profits). \*
 
-b)
-c)
+###### Art. 10 Recours
 
-qui poursuivent des buts d'intérêt public, en particulier à caractère social, culturel, artistique, touristique et économique, aux secteurs du
-sport handicap, de l'éducation, de la formation et de la recherche, de
-l'environnement, de la recherche scientifique, de la conservation du
-patrimoine, d'intérêt général cantonal;
-dont l'activité dépasse le cadre local mais limitée au canton;
-qui ne poursuivent aucun but de lucre privé et qui ne représentent pas
-un caractère politique ou religieux prédominant.
+<sup>1</sup> Les décisions de la délégation sont définitives et ne peuvent faire l'objet d'un recours. \*
 
-Le bénéfice des loteries ne peut être affecté à l'exécution d'obligations légales incombant aux pouvoirs publics (art. 31 al. 3 LALJAr). *
-2
+###### Art. 11 \* …
 
-3
+###### Art. 12 Entrée en vigueur
 
-Les attributions peuvent être allouées avec conditions restrictives:
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2001 et sera publiée au Bulletin officiel.
 
-a)
-b)
-c)
-
-aux activités artistiques d'amateurs;
-aux activités de loisirs (sauf pour handicapés);
-aux personnes ou sociétés privées dont la réalisation est d'intérêt et
-d'utilité publics;
-d)
-pour la formation dans le domaine social ou culturel;
-e) * pour des éditions à caractère d'intérêt cantonal;
-f)
-pour la construction, rénovation de biens à but culturel ou social;
-g)
-pour la couverture de salaires, charges sociales ou déficits d'une institution à but non lucratif;
-h)
-pour une nouvelle demande au cours de la même année.
-Les critères de répartition doivent être publiés au Bulletin officiel au début
-de l'année civile.
-4
-
-Le Conseil d'Etat peut octroyer une aide internationale par son Fonds de
-secours. *
-5
-
-Art. 8
-
-Documents et renseignements nécessaires
-
-La délégation arrête un règlement fixant notamment le processus de la demande ainsi que les documents sollicités par le requérant.
-1
-
-Le requérant doit, en tout temps, donner à la délégation toutes les informations complémentaires.
-2
-
-3
-
-935.505
-Art. 9
-
-Contrôle et approbation du Conseil d'Etat
-
-Les règlements d'organisation, d'indemnisation et de répartition, les
-comptes annuels et les décisions de la délégation sont soumis pour approbation au Conseil d'Etat. *
-1
-
-La délégation délivre annuellement au 30 avril par écrit le rapport de gestion et le rapport de révision de l'année écoulée au département compétent.
-2
-
-L'inspection cantonale des finances vérifie les comptes de la délégation
-(bilan et pertes et profits). *
-3
-
-Art. 10
-
-Recours
-
-Les décisions de la délégation approuvées par le Conseil d'Etat sont définitives et ne peuvent faire l'objet d'un recours.
-1
-
-Art. 11 *
-
-…
-
-Art. 12
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1 er juillet 2001 et sera publiée
-au Bulletin officiel.
-1
-
-4
-
-935.505
-
-Tableau des modifications par date de décision
-Adoption
-04.07.2001
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-
-Entrée en vigueur
-01.07.2001
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-
-Elément
-Acte législatif
-Préambule
-Art. 1 al. 1
-Art. 1a
-Art. 2 al. 2
-Art. 5 al. 1
-Art. 5 al. 2
-Art. 7 al. 2
-Art. 7 al. 3, e)
-Art. 7 al. 5
-Art. 9 al. 1
-Art. 9 al. 3
-Art. 11
-
-Modification
-première version
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-abrogé
-
-Source publication
-RO/AGS 2001 f 156 | d 162
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-
-5
-
-935.505
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-Préambule
-Art. 1 al. 1
-Art. 1a
-Art. 2 al. 2
-Art. 5 al. 1
-Art. 5 al. 2
-Art. 7 al. 2
-Art. 7 al. 3, e)
-Art. 7 al. 5
-Art. 9 al. 1
-Art. 9 al. 3
-Art. 11
-
-6
-
-Adoption
-04.07.2001
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-10.03.2021
-
-Entrée en vigueur
-01.07.2001
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-19.03.2021
-
-Modification
-première version
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-abrogé
-
-Source publication
-RO/AGS 2001 f 156 | d 162
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
-RO/AGS 2021-028
+RCV RO/AGS 2001 f 156 | d 162
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 04.07.2001 | 01.07.2001 | Acte législatif | première version | RO/AGS 2001 f 156 \| d 162 |
+| 10.03.2021 | 19.03.2021 | Préambule | modifié | RO/AGS 2021-028 |
+| 10.03.2021 | 19.03.2021 | Art. 1 al. 1 | modifié | RO/AGS 2021-028 |
+| 10.03.2021 | 19.03.2021 | Art. 1a | introduit | RO/AGS 2021-028 |
+| 10.03.2021 | 19.03.2021 | Art. 2 al. 2 | modifié | RO/AGS 2021-028 |
+| 10.03.2021 | 19.03.2021 | Art. 5 al. 1 | modifié | RO/AGS 2021-028 |
+| 10.03.2021 | 19.03.2021 | Art. 5 al. 2 | modifié | RO/AGS 2021-028 |
+| 10.03.2021 | 19.03.2021 | Art. 7 al. 2 | modifié | RO/AGS 2021-028 |
+| 10.03.2021 | 19.03.2021 | Art. 7 al. 3, e) | modifié | RO/AGS 2021-028 |
+| 10.03.2021 | 19.03.2021 | Art. 7 al. 5 | introduit | RO/AGS 2021-028 |
+| 10.03.2021 | 19.03.2021 | Art. 9 al. 1 | modifié | RO/AGS 2021-028 |
+| 10.03.2021 | 19.03.2021 | Art. 9 al. 3 | modifié | RO/AGS 2021-028 |
+| 10.03.2021 | 19.03.2021 | Art. 11 | abrogé | RO/AGS 2021-028 |
+| 19.08.2026 | 01.10.2026 | Titre de l'acte législatif | modifié | RO/AGS 2026-104 |
+| 19.08.2026 | 01.10.2026 | Art. 9 | titre modifié | RO/AGS 2026-104 |
+| 19.08.2026 | 01.10.2026 | Art. 9 al. 1 | modifié | RO/AGS 2026-104 |
+| 19.08.2026 | 01.10.2026 | Art. 9 al. 1<sup>bis</sup> | introduit | RO/AGS 2026-104 |
+| 19.08.2026 | 01.10.2026 | Art. 10 al. 1 | modifié | RO/AGS 2026-104 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 04.07.2001 | 01.07.2001 | première version | RO/AGS 2001 f 156 \| d 162 |
+| Titre de l'acte législatif | 19.08.2026 | 01.10.2026 | modifié | RO/AGS 2026-104 |
+| Préambule | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-028 |
+| Art. 1 al. 1 | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-028 |
+| Art. 1a | 10.03.2021 | 19.03.2021 | introduit | RO/AGS 2021-028 |
+| Art. 2 al. 2 | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-028 |
+| Art. 5 al. 1 | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-028 |
+| Art. 5 al. 2 | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-028 |
+| Art. 7 al. 2 | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-028 |
+| Art. 7 al. 3, e) | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-028 |
+| Art. 7 al. 5 | 10.03.2021 | 19.03.2021 | introduit | RO/AGS 2021-028 |
+| Art. 9 | 19.08.2026 | 01.10.2026 | titre modifié | RO/AGS 2026-104 |
+| Art. 9 al. 1 | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-028 |
+| Art. 9 al. 1 | 19.08.2026 | 01.10.2026 | modifié | RO/AGS 2026-104 |
+| Art. 9 al. 1<sup>bis</sup> | 19.08.2026 | 01.10.2026 | introduit | RO/AGS 2026-104 |
+| Art. 9 al. 3 | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-028 |
+| Art. 10 al. 1 | 19.08.2026 | 01.10.2026 | modifié | RO/AGS 2026-104 |
+| Art. 11 | 10.03.2021 | 19.03.2021 | abrogé | RO/AGS 2021-028 |
