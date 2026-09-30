@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordinanza del 27 giugno 1995 sulle aliquote di dazio per le merci nel traffico con partner di libero scambio (esclusi gli Stati membri dell'UE e dell'AELS) (Ordinanza sul libero scambio 2)"
 lang: "it"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20251001/it/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20251001-it-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20261001/it/xml/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20261001-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulle aliquote di dazio per le merci<br>nel traffico con partner di
 
 (Ordinanza sul libero scambio 2)<sup>[^1]</sup>
 
-del 27 giugno 1995 (Stato 1° ottobre 2025)
+del 27 giugno 1995 (Stato 1° ottobre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -29,7 +29,7 @@ ordina:
 
 Il trattamento preferenziale giusta gli accordi e le convenzioni menzionati nell’allegato 1 è concesso come segue:
 
-- a.[^7] per le merci menzionate nell’allegato 2 provenienti da Turchia (TR), Israele (IL), Isole Faröer (FO), Marocco (MA), Cisgiordania e Striscia di Gaza (PS), Macedonia (MK), Messico (MX), Giordania (JO), Singapore (SG), Cile (CL), Tunisia (TN), Libano (LB), Repubblica di Corea (KR), Stati membri dell’Unione doganale dell’Africa australe (SACU)[^8], Egitto (EG), Canada (CA), Giappone (JP), Stati membri del Consiglio di cooperazione degli Stati arabi del Golfo (GCC)[^9], Colombia (CO), Albania (AL), Serbia (RS), Perù (PE), Ucraina (UA), Montenegro (ME), Hongkong, Cina (HK), Bosnia ed Erzegovina (BA), Cina (CN), Stati dell’America centrale (CAS; concluso con Costa Rica [CR], Panama [PA] e Guatemala [GT]), Georgia (GE), Filippine (PH), Ecuador (EC), Indonesia (ID), Moldova (MD) nonché India (IN), sono applicabili le aliquote di dazio fissate in tale allegato;
+- a.[^7] per le merci menzionate nell’allegato 2 provenienti da Turchia (TR), Israele (IL), Isole Faröer (FO), Marocco (MA), Cisgiordania e Striscia di Gaza (PS), Macedonia (MK), Messico (MX), Giordania (JO), Singapore (SG), Cile (CL), Tunisia (TN), Libano (LB), Repubblica di Corea (KR), Stati membri dell’Unione doganale dell’Africa australe (SACU)[^8], Egitto (EG), Canada (CA), Giappone (JP), Stati membri del Consiglio di cooperazione degli Stati arabi del Golfo (GCC)[^9], Colombia (CO), Albania (AL), Serbia (RS), Perù (PE), Ucraina (UA), Montenegro (ME), Hongkong, Cina (HK), Bosnia ed Erzegovina (BA), Cina (CN), Stati dell’America centrale (CAS; concluso con Costa Rica [CR], Panama [PA] e Guatemala [GT]), Georgia (GE), Filippine (PH), Ecuador (EC), Indonesia (ID), Moldova (MD), India (IN) nonché Kosovo (XK) sono applicabili le aliquote di dazio fissate in tale allegato;
 - b.[^10] per le merci menzionate nell’allegato 3 provenienti dalla Colombia (CO), dal Perù (PE), dal Guatemala (GT), dalle Filippine (PH), dall’Ecuador (EC) e dall’India (IN), sono applicabili le aliquote di dazio addizionali fissate in tale allegato;
 - c. per i prodotti agricoli e le altre merci destinate all’alimentazione di animali menzionati nell’allegato 4 provenienti dal Lesotho sono applicabili le aliquote di dazio fissate in tale allegato;
 - d.[^11] per le merci provenienti dal Regno Unito è applicabile il trattamento preferenziale fissato nell’allegato 6.
@@ -124,18 +124,19 @@ Allegato 1
 - 34. Accordo di partenariato economico globale del 16 dicembre 2018[^90] tra gli Stati dell’AELS e l’Indonesia (art. 1.3–2.23).
 - 35. Accordo di libero scambio del 27 giugno 2023[^91] tra gli Stati dell’AELS e la Repubblica di Moldova (art. 1.2–2.24).
 - 36. Accordo di partenariato commerciale ed economico del 10 marzo 2024[^92] tra gli Stati dell’AELS e l’India (art. 1.2–2.4).
+- 37. Accordo di libero scambio del 22 gennaio 2025[^93] tra gli Stati dell’AELS e la Repubblica del Kosovo (art. 1.2–2.3).
 
 Allegato 2
 
 (art. 1 cpv. 1 lett. a, 1*a* cpv. 1, 3 e 5)
 
-# Aliquote di dazio all’importazione: merci, aliquote e Paesi beneficianti[^93]
+# Aliquote di dazio all’importazione: merci, aliquote e Paesi beneficianti[^94]
 
 Allegato 3
 
 (art. 1 cpv. 1 lett. b)
 
-# Aliquote di dazio all’importazione addizionali: merci, aliquote e Paesi beneficianti[^94]
+# Aliquote di dazio all’importazione addizionali: merci, aliquote e Paesi beneficianti[^95]
 
 Allegato 4
 
@@ -196,7 +197,7 @@ Allegato 6
 
 # Aliquote di dazio all’importazione per il Regno Unito: merci, aliquote di dazio e contingenti doganali
 
-- 1. In base all’Accordo menzionato nell’allegato 1 numero 32, alle merci provenienti dal Regno Unito si applica il trattamento preferenziale previsto per le merci provenienti dall’Unione europea secondo quanto stabilito nell’allegato 2 dell’ordinanza del 18 giugno 2008[^95] sul libero scambio 1.
+- 1. In base all’Accordo menzionato nell’allegato 1 numero 32, alle merci provenienti dal Regno Unito si applica il trattamento preferenziale previsto per le merci provenienti dall’Unione europea secondo quanto stabilito nell’allegato 2 dell’ordinanza del 18 giugno 2008[^96] sul libero scambio 1.
 - 2. Alle merci provenienti dal Regno Unito si applicano i contingenti doganali seguenti:
 
 | N. del contingente doganale | Voce di tariffa | Designazione della merce | Volume del contingente doganale |
@@ -294,7 +295,7 @@ Allegato 6
 [^4]: RS 632.10
 [^5]: Nuovo testo giusta la cifra I dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 605).
 [^6]: Nuovo testo giusta la cifra I dell’O dell’11 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2669), dal 1° ott. 2010 per la Serbia (RU 2010 4095), dal 1° nov. 2010 per l’Albania (RU 2010 4609), dal 1° lug. 2014 per gli Stati membri del CCG (RU 2014 1463).
-[^7]: Nuovo testo giusta la cifra I dell’O del 3 set. 2025, in vigore dal 1° ott. 2025 tranne che per il Guatemala (RU 2025 553; 2020 4191).
+[^7]: Nuovo testo giusta la cifra I dell’O del 2 set. 2026, in vigore dal 1° ott. 2026, tranne che per il Guatemala (RU 2026 464; 2020 4191).
 [^8]: Botswana, Eswatini, Lesotho, Namibia, Sudafrica.
 [^9]: Arabia Saudita, Bahrain, Emirati Arabi Uniti, Kuwait, Oman, Qatar.
 [^10]: Nuovo testo giusta la cifra I dell’O del 3 set. 2025, in vigore dal 1° ott. 2025 tranne che per il Guatemala (RU 2025 553; 2020 4191).
@@ -380,6 +381,7 @@ Allegato 6
 [^90]: RS 0.632.314.271
 [^91]: RS 0.632.315.651
 [^92]: RS 0.632.314.231
-[^93]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/553 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^94]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/553 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^95]: RS 632.421.0
+[^93]: RS 0.632.314.751
+[^94]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/464 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando
+[^95]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/553 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^96]: RS 632.421.0
