@@ -4,8 +4,8 @@ sr: "741.213.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/23"
 title: "Verordnung des UVEK vom 28. September 2001 über die Tempo-30-Zonen und die Begegnungszonen"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/23/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2002-23-20230101-de-xml-3.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/23/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2002-23-20261001-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung des UVEK<br>über die Tempo-30-Zonen und die Begegnungszonen[^1]
 
-vom 28. September 2001 (Stand am 1. Januar 2023)
+vom 28. September 2001 (Stand am 1. Oktober 2026)
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und<br>Kommunikation,
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation,
 
-gestützt auf Artikel 106 Absatz 1 des Strassenverkehrsgesetzes<br>vom 19. Dezember 1958[^2] (SVG)<br>sowie die Artikel 108 und 115 der Signalisationsverordnung<br>vom 5. September 1979[^3] (SSV),
+gestützt auf Artikel 106 Absatz 1 des Strassenverkehrsgesetzes <br>vom 19. Dezember 1958[^2] (SVG) <br>sowie die Artikel 108 und 115 der Signalisationsverordnung <br>vom 5. September 1979[^3] (SSV),
 
 verordnet:
 
@@ -27,11 +27,15 @@ verordnet:
 
 Diese Verordnung regelt die Einzelheiten bei der Anordnung von Tempo-30-Zonen (Art. 22*a* SSV) und Begegnungszonen (Art. 22*b* SSV).
 
+###### Art. 1a[^4] Ausnahme vom Geltungsbereich
+
+Diese Verordnung gilt nicht für verkehrsorientierte Strassen und auch nicht für Abschnitte von verkehrsorientierten Strassen, die nach Artikel 2*a*Absatz 6 SSV in eine Tempo‑30-Zone einbezogen werden.
+
 ###### Art. 2 Grundsatz
 
 Bei allen Massnahmen, die zur Einhaltung der angeordneten Höchstgeschwindigkeiten erforderlich sind, ist darauf zu achten, dass die Strassen von allen dort zugelassenen Fahrzeugarten befahren werden können.
 
-###### Art. 3[^4]
+###### Art. 3[^5]
 
 # 2. Abschnitt: Verkehrsrechtliche Massnahmen und Gestaltung des Strassenraums
 
@@ -42,7 +46,7 @@ Bei allen Massnahmen, die zur Einhaltung der angeordneten Höchstgeschwindigkeit
 Eine vom Rechtsvortritt abweichende Regelung durch Signale ist nur zulässig, wenn:
 
 - a. die Verkehrssicherheit es erfordert; oder
-- b. die Strasse, welcher der Vortritt eingeräumt werden soll, Teil eines festgelegten Wegnetzes für den Fahrradverkehr ist.[^5]
+- b. die Strasse, welcher der Vortritt eingeräumt werden soll, Teil eines festgelegten Wegnetzes für den Fahrradverkehr ist.[^6]
 
 <sup>2</sup> Die Anordnung von Fussgängerstreifen ist unzulässig. In Tempo-30-Zonen dürfen jedoch Fussgängerstreifen angebracht werden, wenn besondere Vortrittsbedürfnisse für Fussgänger dies erfordern, namentlich bei Schulen und Heimen.
 
@@ -56,13 +60,13 @@ Eine vom Rechtsvortritt abweichende Regelung durch Signale ist nur zulässig, we
 
 # 3. Abschnitt: …
 
-###### Art. 6[^6]
+###### Art. 6[^7]
 
 # 4. Abschnitt: Schlussbestimmungen
 
 ###### Art. 7 Aufhebung von Weisungen
 
-Die Weisungen vom 1. Mai 1984[^7] über Wohnstrassen und die Weisungen vom 3. April 1989[^8] über die Zonensignalisation von Verkehrsanordnungen werden aufgehoben.
+Die Weisungen vom 1. Mai 1984[^8] über Wohnstrassen und die Weisungen vom 3. April 1989[^9] über die Zonensignalisation von Verkehrsanordnungen werden aufgehoben.
 
 ###### Art. 8 Inkrafttreten
 
@@ -71,8 +75,9 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 [^1]: Fassung gemäss Ziff. I der V des UVEK vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2163).
 [^2]: SR 741.01
 [^3]: SR 741.21
-[^4]: Aufgehoben durch Ziff. I der V des UVEK vom 24. Aug. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 499).
-[^5]: Fassung gemäss Ziff. I der V des UVEK vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2163).
-[^6]: Aufgehoben durch Ziff. I der V des UVEK vom 24. Aug. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 499).
-[^7]: In der AS nicht publiziert.
+[^4]: Eingefügt durch Ziff. I der V des UVEK vom 12. Aug. 2026, in Kraft seit 1. Okt. 2026 (AS 2026 439).
+[^5]: Aufgehoben durch Ziff. I der V des UVEK vom 24. Aug. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 499).
+[^6]: Fassung gemäss Ziff. I der V des UVEK vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2163).
+[^7]: Aufgehoben durch Ziff. I der V des UVEK vom 24. Aug. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 499).
 [^8]: In der AS nicht publiziert.
+[^9]: In der AS nicht publiziert.
