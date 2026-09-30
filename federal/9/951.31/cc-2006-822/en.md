@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/822"
 title: "Federal Act of 23 June 2006 on Collective Investment Schemes (Collective Investment Schemes Act, CISA)"
 short: "CISA"
 lang: "en"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20240301/en/xml/fedlex-data-admin-ch-eli-cc-2006-822-20240301-en-xml-5.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20261001/en/xml/fedlex-data-admin-ch-eli-cc-2006-822-20261001-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Collective Investment Schemes
 
 (Collective Investment Schemes Act, CISA)
 
-of 23 June 2006 (Status as of 1 March 2024)
+of 23 June 2006 (Last amended on 1 October 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -437,17 +437,13 @@ The provisions on public takeover offers (Arts. 125 to 141 of the Financial Mark
 
 <sup>2</sup> The shareholders may represent their shares at a general meeting in person or be represented by a third party. Unless the articles of association provide otherwise, the third party need not be a shareholder.
 
-<sup>3</sup> A SICAV shall keep a register of the shares, in which the names and addresses of company shareholders are recorded. It shall also keep a register under Article 697*l* of the Code of Obligations[^82] of the beneficial owners of the shares held by company shareholders.[^83]
+<sup>3</sup> A SICAV shall keep a share register in which the names and addresses of company shareholders are recorded.[^82]
 
-<sup>4</sup> The articles of association may specify that the company shareholders and investor shareholders are both entitled to at least one seat on the board of directors in the case of self-managed as well as externally managed SICAVs.[^84]
+<sup>4</sup> The articles of association may specify that the company shareholders and investor shareholders are both entitled to at least one seat on the board of directors in the case of self-managed as well as externally managed SICAVs.[^83]
 
-###### Art. 46a[^85] Company shareholders’ obligation to give notice
+###### Art. 46a[^84]
 
-<sup>1</sup> Company shareholders whose shares are not listed on a stock exchange are subject to the obligation to give notice under Article 697*j* of the Code of Obligations[^86].
-
-<sup>2</sup> The consequences of failure to comply with obligation to give notice are governed by Article 697*m* of the Code of Obligations.
-
-###### Art. 47[^87] Voting rights
+###### Art. 47[^85] Voting rights
 
 <sup>1</sup> Each share carries one vote.
 
@@ -455,7 +451,7 @@ The provisions on public takeover offers (Arts. 125 to 141 of the Financial Mark
 
 ###### Art. 48 Inspection rights
 
-Inspection rights are based on the provisions of the Code of Obligations[^88] regarding the shareholders’ inspection rights unless this Act provides otherwise.
+Inspection rights are based on the provisions of the Code of Obligations[^86] regarding the shareholders’ inspection rights unless this Act provides otherwise.
 
 ###### Art. 49 Other rights
 
@@ -469,7 +465,7 @@ In all other respects, Articles 78 et seq. apply.
 
 <sup>2</sup> The general meeting is held every year within four months of the close of the business year.
 
-<sup>3</sup> Unless otherwise provided for by the Federal Council, in all other respects, the provisions of the Code of Obligations[^89] regarding the general meetings of companies limited by shares apply.[^90]
+<sup>3</sup> Unless otherwise provided for by the Federal Council, in all other respects, the provisions of the Code of Obligations[^87] regarding the general meetings of companies limited by shares apply.[^88]
 
 ###### Art. 51 Board of directors
 
@@ -479,11 +475,11 @@ In all other respects, Articles 78 et seq. apply.
 
 <sup>3</sup> The persons holding executive powers at the SICAV and custodian bank must be independent of the other party.
 
-<sup>4</sup> The board of directors fulfils the duties associated with the offering of financial instruments under Title 3 of the FinSA[^91].[^92]
+<sup>4</sup> The board of directors fulfils the duties associated with the offering of financial instruments under Title 3 of the FinSA[^89].[^90]
 
-<sup>5</sup> The administration of a SICAV may be delegated only to an authorised fund management company in accordance with Article 32 FinIA[^93] that has authorisation.[^94]
+<sup>5</sup> The administration of a SICAV may be delegated only to an authorised fund management company in accordance with Article 32 FinIA[^91] that has authorisation.[^92]
 
-<sup>6</sup> Unless otherwise provided for by the Federal Council, in all other respects, the provisions of the Code of Obligations[^95] regarding the board of directors of companies limited by shares apply.[^96]
+<sup>6</sup> Unless otherwise provided for by the Federal Council, in all other respects, the provisions of the Code of Obligations[^93] regarding the board of directors of companies limited by shares apply.[^94]
 
 ###### Art. 52 Audit company
 
@@ -579,25 +575,25 @@ Investments must be diversified by type of property, purpose of use, age, buildi
 
 <sup>3</sup> A SICAV may not acquire any real estate assets from the company shareholders, their agents, or closely connected natural or legal persons, nor may it assign such assets to them.
 
-<sup>4</sup> If justified, individual situations may arise where FINMA may grant an exemption from the ban on transactions with closely related persons as defined in paragraphs 2 and 3 if this is in the interest of the investors. The Federal Council regulates the exemption criteria.[^97]
+<sup>4</sup> If justified, individual situations may arise where FINMA may grant an exemption from the ban on transactions with closely related persons as defined in paragraphs 2 and 3 if this is in the interest of the investors. The Federal Council regulates the exemption criteria.[^95]
 
-###### Art. 64 Valuation experts[^98]
+###### Art. 64 Valuation experts[^96]
 
-<sup>1</sup> The fund management company and the SICAV shall appoint at least two natural persons or one legal person as valuation experts. Appointments require the approval of FINMA.[^99]
+<sup>1</sup> The fund management company and the SICAV shall appoint at least two natural persons or one legal person as valuation experts. Appointments require the approval of FINMA.[^97]
 
 <sup>2</sup>
 
-Approval is granted if the valuation experts:[^100]
+Approval is granted if the valuation experts:[^98]
 
 - a. possess the necessary qualifications;
 - b. are independent;
-- c.[^101] ...
+- c.[^99] ...
 
-<sup>3</sup> The valuation experts must conduct their valuations with the due diligence and expertise required of a valuation expert.[^102]
+<sup>3</sup> The valuation experts must conduct their valuations with the due diligence and expertise required of a valuation expert.[^100]
 
-<sup>4</sup> FINMA may make recognition dependent on the conclusion of professional indemnity insurance or on the evidence of financial guarantees.[^103]
+<sup>4</sup> FINMA may make recognition dependent on the conclusion of professional indemnity insurance or on the evidence of financial guarantees.[^101]
 
-<sup>5</sup> It may stipulate additional requirements for the valuation experts and describe the valuation methods to be adopted.[^104]
+<sup>5</sup> It may stipulate additional requirements for the valuation experts and describe the valuation methods to be adopted.[^102]
 
 ###### Art. 65 Special powers
 
@@ -648,9 +644,9 @@ The following investments in particular may be conducted for these funds:
 
 <sup>2</sup> Leverage is permitted only up to a certain percentage of the fund's net assets. The Federal Council determines the percentage rate. FINMA regulates the details.
 
-<sup>3</sup> Reference must be made in the fund name and in the prospectus and key information document in accordance with Title 3 of the FinSA[^105], as well as in advertising material, to the special risks involved in alternative investments.[^106]
+<sup>3</sup> Reference must be made in the fund name and in the prospectus and key information document in accordance with Title 3 of the FinSA[^103], as well as in advertising material, to the special risks involved in alternative investments.[^104]
 
-<sup>4</sup> ...[^107]
+<sup>4</sup> ...[^105]
 
 <sup>5</sup> FINMA may allow the transaction-related settlement services of another fund for alternative investments investing directly to be provided by a regulated institution specializing in such transactions (prime broker). It may specify which monitoring functions must be undertaken by the fund management company and the SICAV.
 
@@ -660,39 +656,39 @@ The following investments in particular may be conducted for these funds:
 
 ###### Art. 72 Organisation
 
-<sup>1</sup> The custodian bank must be a bank pursuant to the Federal Act on Banks and Savings Banks of 8 November 1934[^108] and have an appropriate organisational structure to act as custodian bank to collective investment schemes.[^109]
+<sup>1</sup> The custodian bank must be a bank pursuant to the Federal Act on Banks and Savings Banks of 8 November 1934[^106] and have an appropriate organisational structure to act as custodian bank to collective investment schemes.[^107]
 
-<sup>2</sup> In addition to the persons entrusted with the management, the persons entrusted with the tasks of custodian bank activity must also comply with the requirements laid down in Article 14 paragraph 1 letters a and a<sup>bis</sup>.[^110]
+<sup>2</sup> In addition to the persons entrusted with the management, the persons entrusted with the tasks of custodian bank activity must also comply with the requirements laid down in Article 14 paragraph 1 letters a and a<sup>bis</sup>.[^108]
 
 ###### Art. 73 Duties
 
 <sup>1</sup> The custodian bank is responsible for the safekeeping of the investment fund's assets, the issue and redemption of units, as well as payment transfers on behalf of the investment fund.
 
-<sup>2</sup> It may transfer the responsibility for the safekeeping of the investment fund's assets to third-party custodians and central securities depositories in Switzerland or abroad, provided this is in the interest of efficient safekeeping. Investors must be informed in the prospectus and key information document in accordance with Title 3 of the FinSA[^111] about the risks associated with such transfers.[^112]
+<sup>2</sup> It may transfer the responsibility for the safekeeping of the investment fund's assets to third-party custodians and central securities depositories in Switzerland or abroad, provided this is in the interest of efficient safekeeping. Investors must be informed in the prospectus and key information document in accordance with Title 3 of the FinSA[^109] about the risks associated with such transfers.[^110]
 
-<sup>2bis</sup> Financial instruments may only be transferred (paragraph 2) to regulated third-party custodians and central securities depositories. This does not apply to mandatory safekeeping at a location where the transfer to regulated third-party custodians and collective securities depositories is not possible, in particular due to mandatory legal provisions or to the investment product’s modalities. Investors must be informed in the product documentation of safekeeping by non-regulated third-party custodians or collective securities depositories.[^113]
+<sup>2bis</sup> Financial instruments may only be transferred (paragraph 2) to regulated third-party custodians and central securities depositories. This does not apply to mandatory safekeeping at a location where the transfer to regulated third-party custodians and collective securities depositories is not possible, in particular due to mandatory legal provisions or to the investment product’s modalities. Investors must be informed in the product documentation of safekeeping by non-regulated third-party custodians or collective securities depositories.[^111]
 
 <sup>3</sup>
 
-The custodian bank ensures that the fund management company or the SICAV complies with this Act and with the fund regulations. It verifies whether:[^114]
+The custodian bank ensures that the fund management company or the SICAV complies with this Act and with the fund regulations. It verifies whether:[^112]
 
 - a. the calculation of the net asset value and of the issue and redemption prices of the units is in compliance with this Act and with the fund regulations;
 - b. the investment decisions are in compliance with this Act and with the fund regulations;
 - c. the income is appropriated in accordance with the fund regulations.
 
-<sup>4</sup> The Federal Council regulates the requirements for acting as a custodian bank and may specify parameters for the protection of the securities investments.[^115]
+<sup>4</sup> The Federal Council regulates the requirements for acting as a custodian bank and may specify parameters for the protection of the securities investments.[^113]
 
 ###### Art. 74 Change of custodian bank
 
-<sup>1</sup> In the case of investment funds, the provisions concerning a change of fund management company (Art. 39 FinIA[^116]) also apply accordingly to a change of custodian bank.[^117]
+<sup>1</sup> In the case of investment funds, the provisions concerning a change of fund management company (Art. 39 FinIA[^114]) also apply accordingly to a change of custodian bank.[^115]
 
-<sup>2</sup> In the case of a SICAV, a change of custodian bank requires a contract in writing or in another form demonstrable via text, and must be approved in advance by FINMA.[^118]
+<sup>2</sup> In the case of a SICAV, a change of custodian bank requires a contract in writing or in another form demonstrable via text, and must be approved in advance by FINMA.[^116]
 
 <sup>3</sup> FINMA shall publish its decision in the media of publication.
 
 ### Section 2 ...
 
-###### Art. 75–77[^119]
+###### Art. 75–77[^117]
 
 ### Section 3 Position of Investors
 
@@ -713,7 +709,7 @@ On concluding a contract, or subscribing and paying in cash, investors acquire:
 
 <sup>5</sup> In the case of collective investment schemes with subfunds, the asset entitlements are based on Article 93 paragraph 2 and Article 94 paragraph 2.
 
-###### Art. 78a[^120] Liquidity
+###### Art. 78a[^118] Liquidity
 
 <sup>1</sup> The fund management company or the SICAV shall ensure that the liquidity of the collective investment scheme is appropriate to the investments, the investment policy, the risk diversification, the investor base and the redemption frequency.
 
@@ -721,7 +717,7 @@ On concluding a contract, or subscribing and paying in cash, investors acquire:
 
 ###### Art. 79 Exceptions from the right to redeem at any time
 
-<sup>1</sup> In accordance with the investment provisions (Art. 54–57, 59–62, <br>69–71, 118*n*and 118*o*), the Federal Council may in the case of collective investment schemes whose value is difficult to ascertain, or which have limited marketability, specify exemptions from the right to redeem at any time.[^121]
+<sup>1</sup> In accordance with the investment provisions (Art. 54–57, 59–62, <br>69–71, 118*n*and 118*o*), the Federal Council may in the case of collective investment schemes whose value is difficult to ascertain, or which have limited marketability, specify exemptions from the right to redeem at any time.[^119]
 
 <sup>2</sup> However, it may only suspend the right to redeem at any time for a maximum period of five years.
 
@@ -756,7 +752,7 @@ The Federal Council enforces redemption if:
 
 <sup>1</sup> The fund management company and the SICAV shall on request supply investors with information concerning the basis for the calculation of the net asset value per unit.
 
-<sup>2</sup> If investors express an interest in more detailed information on specific business transactions effected by the fund management company or the SICAV, such as the exercising of membership and creditors' rights, or on risk management, they must be given such information at any time.[^122]
+<sup>2</sup> If investors express an interest in more detailed information on specific business transactions effected by the fund management company or the SICAV, such as the exercising of membership and creditors' rights, or on risk management, they must be given such information at any time.[^120]
 
 <sup>3</sup> The investors may request at the courts of the registered office of the fund management company or the SICAV that the audit company or another expert investigate the matter which requires clarification and furnish the investors with a report.
 
@@ -780,7 +776,7 @@ If the open-ended collective investment scheme is unlawfully denied asset entitl
 
 ###### Art. 87 Accounting duty
 
-Separate books of account must be kept for each open-ended collective investment scheme. Unless this Act or the implementing regulations provide otherwise, Article 662 et seq. of the Code of Obligations[^123] apply.
+Separate books of account must be kept for each open-ended collective investment scheme. Unless this Act or the implementing regulations provide otherwise, Article 662 et seq. of the Code of Obligations[^121] apply.
 
 ###### Art. 88 Valuation at market value
 
@@ -805,7 +801,7 @@ An annual report shall be published for each open-ended collective investment sc
   - 1. amendments to the fund regulations,
   - 2. material questions concerning interpretation of this Act and the fund regulations,
   - 3. a change of fund management company and custodian bank,
-  - 4.[^124] changes concerning the executive officers at the fund management company, SICAV or manager of collective assets[^125],
+  - 4.[^122] changes concerning the executive officers at the fund management company, SICAV or manager of collective assets[^123],
   - 5. legal disputes;
 - h. the performance of the open-ended collective investment scheme, possibly benchmarking it with comparable investments;
 - i. a brief report by the audit company regarding the information mentioned above, as well as the items set out in Article 90 in the case of real estate funds.
@@ -832,7 +828,7 @@ An annual report shall be published for each open-ended collective investment sc
 
 FINMA issues additional regulations concerning the duty to maintain books of account, valuation, financial statements and publication requirements.
 
-### Section 5 <br>Open-Ended Collective Investment Schemes with Subfunds
+### Section 5 Open-Ended Collective Investment Schemes with Subfunds
 
 ###### Art. 92 Definition
 
@@ -848,11 +844,11 @@ In the case of an open-ended collective investment scheme with subfunds (umbrell
 
 <sup>1</sup> Investors are only entitled to participate in the assets and income of the respective subfund in accordance with the number of shares they hold.
 
-<sup>2</sup> Each subfund under paragraph 1 is liable only for its own liabilities.[^126]
+<sup>2</sup> Each subfund under paragraph 1 is liable only for its own liabilities.[^124]
 
 ### Section 6 Restructuring and Dissolution
 
-###### Art. 95[^127] Restructuring
+###### Art. 95[^125] Restructuring
 
 <sup>1</sup>
 
@@ -860,7 +856,7 @@ The following restructurings of open-ended collective investment schemes are per
 
 - a. a merger through the transfer of assets and liabilities;
 - b. a conversion to a different legal status of a collective investment scheme;
-- c. in the case of SICAVs: the transfer of assets in accordance with Articles 69–77 of the Mergers Act of 3 October 2003[^128].
+- c. in the case of SICAVs: the transfer of assets in accordance with Articles 69–77 of the Mergers Act of 3 October 2003[^126].
 
 <sup>2</sup> A restructuring in accordance with paragraph 1 letters b and c may only be entered in the Commercial Register following FINMA’s approval in accordance with Article 15.
 
@@ -901,7 +897,7 @@ A SICAV is dissolved:
 
 <sup>2</sup> In the case of an investment fund, investors have a claim to a proportionate share of the proceeds of liquidation.
 
-<sup>3</sup> In the case of a SICAV, investors have the right to a proportionate share of the proceeds of the liquidation. The rights of company shareholders are subordinate. In all other respects, Articles 737 et seq. of the Code of Obligations[^129] apply.
+<sup>3</sup> In the case of a SICAV, investors have the right to a proportionate share of the proceeds of the liquidation. The rights of company shareholders are subordinate. In all other respects, Articles 737 et seq. of the Code of Obligations[^127] apply.
 
 # Title 3 Closed-Ended Collective Investment Schemes
 
@@ -909,17 +905,17 @@ A SICAV is dissolved:
 
 ###### Art. 98 Definition
 
-<sup>1</sup> A limited partnership for collective investment (LPCI) is a partnership whose sole object is collective investment.[^130] At least one member bears unlimited liability (general partner), while the other members (limited partners) are liable only up to a specified amount (limited partners’ contribution).
+<sup>1</sup> A limited partnership for collective investment (LPCI) is a partnership whose sole object is collective investment.[^128] At least one member bears unlimited liability (general partner), while the other members (limited partners) are liable only up to a specified amount (limited partners’ contribution).
 
-<sup>2</sup> General partners must be companies limited by shares with their registered office in Switzerland. Companies limited by shares without authorisation as managers of collective assets may only be active as a general partner in one LPCI.[^131]
+<sup>2</sup> General partners must be companies limited by shares with their registered office in Switzerland. Companies limited by shares without authorisation as managers of collective assets may only be active as a general partner in one LPCI.[^129]
 
-<sup>2bis</sup> The conditions for obtaining an authorisation as defined in Article 14 also apply to the general partners.[^132]
+<sup>2bis</sup> The conditions for obtaining an authorisation as defined in Article 14 also apply to the general partners.[^130]
 
-<sup>3</sup> Limited partners must be qualified investors as defined in Article 10 paragraph 3 or 3<sup>ter</sup>.[^133]
+<sup>3</sup> Limited partners must be qualified investors as defined in Article 10 paragraph 3 or 3<sup>ter</sup>.[^131]
 
 ###### Art. 99 Relationship to the Code of Obligations
 
-Unless this Act provides otherwise, the provisions of the Code of Obligations[^134] concerning limited partnerships apply.
+Unless this Act provides otherwise, the provisions of the Code of Obligations[^132] concerning limited partnerships apply.
 
 ###### Art. 100 Commercial Register
 
@@ -927,7 +923,7 @@ Unless this Act provides otherwise, the provisions of the Code of Obligations[^1
 
 <sup>2</sup> Notification of the facts to be entered or any amendments thereto must be signed by all general partners in the Commercial Register or submitted in writing together with notarised signatures.
 
-###### Art. 101[^135] Partnership name
+###### Art. 101[^133] Partnership name
 
 The partnership name must contain a description of the legal status or its permitted abbreviation.
 
@@ -940,7 +936,7 @@ The partnership agreement must contain provisions regarding:
 - a. the partnership name and its registered office;
 - b. the object;
 - c. the company name and the registered office of the general partners;
-- d.[^136] total limited partners' contribution, or the range of the limited partners’ contribution (fluctuation band);
+- d.[^134] total limited partners' contribution, or the range of the limited partners’ contribution (fluctuation band);
 - e. the duration;
 - f. the conditions of the limited partners’ joining and departing;
 - g. the maintenance of a register of limited partners;
@@ -948,11 +944,11 @@ The partnership agreement must contain provisions regarding:
 - i. the delegation of management and representation;
 - j. the appointment of a custodian bank and a paying agent.
 
-<sup>2</sup> The partnership agreement requires the approval and signature of all the partners on formation of the company.[^137]
+<sup>2</sup> The partnership agreement requires the approval and signature of all the partners on formation of the company.[^135]
 
-<sup>3</sup> ...[^138]
+<sup>3</sup> ...[^136]
 
-###### Art. 102a[^139] Amendment of the partnership agreement
+###### Art. 102a[^137] Amendment of the partnership agreement
 
 <sup>1</sup> Amendments to the partnership agreement require the consent and signature of all the partners.
 
@@ -981,13 +977,13 @@ The partnership agreement may be amended by majority resolution, provided that:
 
 <sup>1</sup> Where specified by the partnership agreement, the general partner may decide on the joining and departure of limited partners.
 
-<sup>2</sup> This is subject to the provisions of the Code of Obligations[^140] regarding the exclusion of owners of the limited partnership.
+<sup>2</sup> This is subject to the provisions of the Code of Obligations[^138] regarding the exclusion of owners of the limited partnership.
 
 <sup>3</sup> The Federal Council may prescribe compulsory exclusion. This shall be based on Article 82.
 
 ###### Art. 106 Inspection and information
 
-<sup>1</sup> The limited partners are entitled to inspect the business accounts of the partnership at any time. Business confidentiality with regard to the companies in which the LPCI[^141] invests shall be preserved.
+<sup>1</sup> The limited partners are entitled to inspect the business accounts of the partnership at any time. Business confidentiality with regard to the companies in which the LPCI[^139] invests shall be preserved.
 
 <sup>2</sup> The limited partners are entitled to obtain information about the business performance of the partnership at least once every quarter.
 
@@ -1015,23 +1011,23 @@ The partnership is dissolved:
 
 <sup>1</sup>
 
-SICAF is a company limited by shares pursuant to the Code of Obligations[^142] (Art. 620 et seq. CO):
+SICAF is a company limited by shares pursuant to the Code of Obligations[^140] (Art. 620 et seq. CO):
 
 - a. the sole object of which is the investment of collective capital;
 - b. the shareholders of which are not required to be qualified pursuant to Article 10 paragraph 3; and
 - c. which is not listed on a Swiss stock exchange.
 
-<sup>2</sup> There must be an appropriate relationship between a SICAF’s equity and its total assets. The Federal Council defines this relationship.[^143]
+<sup>2</sup> There must be an appropriate relationship between a SICAF’s equity and its total assets. The Federal Council defines this relationship.[^141]
 
 ###### Art. 111 Company name
 
 <sup>1</sup> The company name must contain the designation of its legal status or the abbreviation thereof (SICAF).
 
-<sup>2</sup> In all other respects, the provisions of the Code of Obligations[^144] regarding the name of companies limited by shares apply.
+<sup>2</sup> In all other respects, the provisions of the Code of Obligations[^142] regarding the name of companies limited by shares apply.
 
 ###### Art. 112 Relationship with the Code of Obligations
 
-Unless this Act provides otherwise, the provisions of the Code of Obligations[^145] concerning companies limited by shares apply.
+Unless this Act provides otherwise, the provisions of the Code of Obligations[^143] concerning companies limited by shares apply.
 
 ###### Art. 113 Shares
 
@@ -1041,7 +1037,7 @@ Unless this Act provides otherwise, the provisions of the Code of Obligations[^1
 
 <sup>3</sup> The Federal Council may specify compulsory redemption. This is laid down in Article 82.
 
-###### Art. 114[^146] Custodian bank
+###### Art. 114[^144] Custodian bank
 
 The SICAF must appoint a custodian bank in accordance with Articles 72–74.
 
@@ -1053,7 +1049,7 @@ The SICAF must appoint a custodian bank in accordance with Articles 72–74.
 
 <sup>3</sup> Resolutions to amend the investment regulations must be passed by a majority of votes at the general meeting.
 
-###### Art. 116[^147]
+###### Art. 116[^145]
 
 ###### Art. 117 Financial statements
 
@@ -1063,7 +1059,7 @@ With respect to the financial statements, Article 89 paragraph 1 letters a and c
 
 A SICAF shall appoint an audit company (Art. 126 et seq.).
 
-# Title 3a<sup>[^148]</sup> Limited Qualified Investor Fund
+# Title 3a<sup>[^146]</sup> Limited Qualified Investor Fund
 
 ## Chapter 1 General Provisions
 
@@ -1074,7 +1070,7 @@ A SICAF shall appoint an audit company (Art. 126 et seq.).
 An L-QIF is a collective investment scheme that:
 
 - a. is only open to qualified investors;
-- b. in the event that it invests its funds directly in real estate, is open only to investors who are professional clients in accordance with Article 4 paragraph 3 letters a–h FinSA[^149];
+- b. in the event that it invests its funds directly in real estate, is open only to investors who are professional clients in accordance with Article 4 paragraph 3 letters a–h FinSA[^147];
 - c. is managed in accordance with Articles 118g and 118h; and
 - d. has neither authorisation nor approval from FINMA and is not supervised by FINMA.
 
@@ -1133,7 +1129,7 @@ On the first page of the fund documents of an L-QIF and in advertisements for an
 
 <sup>2</sup>
 
-The fund management company may delegate the investment decisions under the conditions set out in Articles 14 paragraph 1 and 35 FinIA[^150] to:
+The fund management company may delegate the investment decisions under the conditions set out in Articles 14 paragraph 1 and 35 FinIA[^148] to:
 
 - a. a manager of collective assets in accordance with Article 2 paragraph 1 letter c FinIA;
 - b.
@@ -1153,15 +1149,15 @@ The fund management company may delegate the investment decisions under the cond
 
 <sup>3</sup> The sub-delegation of investment decisions is governed by Article 118g paragraphs 2 and 3.
 
-<sup>4</sup> The management of an L-QIF in the legal form of an LPCI need not be delegated if the general partners are banks, insurance companies within the meaning of the IOA[^151], securities firms, fund management companies or managers of collective assets.
+<sup>4</sup> The management of an L-QIF in the legal form of an LPCI need not be delegated if the general partners are banks, insurance companies within the meaning of the IOA[^149], securities firms, fund management companies or managers of collective assets.
 
 <sup>5</sup> The articles of association or partnership agreement must specify to whom the management or administration is delegated.
 
 ###### Art. 118i Audit, accounting, valuation and financial statements
 
-<sup>1</sup> An audit company licensed by the Federal Audit Oversight Authority in accordance with Article 9*a* paragraph 1 of the Auditor Oversight Act of 16 December 2005[^152] must be appointed to audit the L-QIF.
+<sup>1</sup> An audit company licensed by the Federal Audit Oversight Authority in accordance with Article 9*a* paragraph 1 of the Auditor Oversight Act of 16 December 2005[^150] must be appointed to audit the L-QIF.
 
-<sup>2</sup> The annual accounts and if applicable their consolidated accounts of the L-QIF and each real estate company belonging to it must be audited by an audit firm under state oversight in accordance with the principles of the Code of Obligations [^153].
+<sup>2</sup> The annual accounts and if applicable their consolidated accounts of the L-QIF and each real estate company belonging to it must be audited by an audit firm under state oversight in accordance with the principles of the Code of Obligations [^151].
 
 <sup>3</sup> The same audit company shall be appointed for the audit as for the institution responsible for the administration in accordance with Article 118*g* paragraph 1 or 118*h* paragraph 1, 2 or 4.
 
@@ -1171,7 +1167,7 @@ The fund management company may delegate the investment decisions under the cond
 
 <sup>6</sup> The Federal Council shall regulate the details of the audit. It may issue additional regulations on accounting, valuation, financial statements and publication requirements.
 
-## Chapter 2 <br>Position of Investors in L-QIFs that are Open-Ended Collective Investment Schemes
+## Chapter 2 Position of Investors in L-QIFs that are Open-Ended Collective Investment Schemes
 
 ###### Art. 118j Preparation and amendment of the fund contract
 
@@ -1198,7 +1194,7 @@ The amendments to the fund contract shall come into force at the earliest:
 
 ###### Art. 118k Change of custodian bank
 
-<sup>1</sup> Article 39*a* FinIA[^154] applies accordingly to a change of custodian bank for an L-QIF in the legal form of the contractual fund.
+<sup>1</sup> Article 39*a* FinIA[^152] applies accordingly to a change of custodian bank for an L-QIF in the legal form of the contractual fund.
 
 <sup>2</sup> The change of custodian bank of an L-QIF in the legal form of a SICAV requires an agreement in writing or in another form verifiable by text. The change must be published immediately in the SICAV's media of publication.
 
@@ -1258,29 +1254,29 @@ The following are considered foreign open-ended collective investment schemes:
 
 ###### Art. 120 Duty to obtain approval
 
-<sup>1</sup> Foreign collective investment schemes must be approved by FINMA before they can be offered in Switzerland to non-qualified investors. The representative shall submit the documents requiring approval to FINMA.[^155]
+<sup>1</sup> Foreign collective investment schemes must be approved by FINMA before they can be offered in Switzerland to non-qualified investors. The representative shall submit the documents requiring approval to FINMA.[^153]
 
 <sup>2</sup>
 
 Approval is granted if:
 
-- a.[^156] the collective investment scheme, fund management company or company, manager of collective assets and depository are subject to public supervision intended to protect investors;
-- b.[^157] with regard to organization, investor rights and investment policy, the fund management company or company and the depository are subject to regulations which are equivalent to the provisions of this Act;
+- a.[^154] the collective investment scheme, fund management company or company, manager of collective assets and depository are subject to public supervision intended to protect investors;
+- b.[^155] with regard to organization, investor rights and investment policy, the fund management company or company and the depository are subject to regulations which are equivalent to the provisions of this Act;
 - c. the designation of the collective investment scheme does not provide grounds for confusion or deception;
-- d.[^158] a representative and a paying agent are appointed for the offer of units in Switzerland;
-- e.[^159] there is an agreement on cooperation and the exchange of information between FINMA and the foreign supervisory authorities relevant to the offer.
+- d.[^156] a representative and a paying agent are appointed for the offer of units in Switzerland;
+- e.[^157] there is an agreement on cooperation and the exchange of information between FINMA and the foreign supervisory authorities relevant to the offer.
 
-<sup>2bis</sup> The representative and the paying agent may only end their mandate with FINMA’s prior approval.[^160]
+<sup>2bis</sup> The representative and the paying agent may only end their mandate with FINMA’s prior approval.[^158]
 
 <sup>3</sup> The Federal Council may specify a simplified, fast-track approval procedure for foreign collective investment schemes provided such investments have already been approved by a foreign supervisory authority, such arrangement being reciprocal.
 
-<sup>4</sup> Foreign collective investment schemes which are offered in Switzerland to qualified investors in accordance with Article 5 paragraph 1 FinSA[^161] do not require approval but must meet the conditions pursuant to paragraph 2 letters c and d at all times.[^162]
+<sup>4</sup> Foreign collective investment schemes which are offered in Switzerland to qualified investors in accordance with Article 5 paragraph 1 FinSA[^159] do not require approval but must meet the conditions pursuant to paragraph 2 letters c and d at all times.[^160]
 
-<sup>5</sup> Employee share participation schemes in the form of foreign collective investment schemes that are offered exclusively to employees do not require approval.[^163]
+<sup>5</sup> Employee share participation schemes in the form of foreign collective investment schemes that are offered exclusively to employees do not require approval.[^161]
 
 ###### Art. 121 Paying agent
 
-<sup>1</sup> The paying agent must be a bank pursuant to the Federal Act on Banks and Savings Banks of 8 November 1934[^164].
+<sup>1</sup> The paying agent must be a bank pursuant to the Federal Act on Banks and Savings Banks of 8 November 1934[^162].
 
 <sup>2</sup> The investors may request the issue and redemption of the units from the paying agent.
 
@@ -1292,7 +1288,7 @@ Assuming the mutual recognition of regulations and measures of an equivalent sta
 
 ###### Art. 123 Mandate
 
-<sup>1</sup> Foreign collective investment schemes may be offered in Switzerland to non-qualified investors and to qualified investors in Switzerland in accordance with Article 5 paragraph 1 FinSA[^165] only if the fund management company or the company has first appointed a representative to undertake the duties specified in Article 124, subject to the provisions of Article 122.[^166]
+<sup>1</sup> Foreign collective investment schemes may be offered in Switzerland to non-qualified investors and to qualified investors in Switzerland in accordance with Article 5 paragraph 1 FinSA[^163] only if the fund management company or the company has first appointed a representative to undertake the duties specified in Article 124, subject to the provisions of Article 122.[^164]
 
 <sup>2</sup> The fund management and the investment scheme company undertake to provide the representative with the information the latter may require for the performance of its tasks.
 
@@ -1302,9 +1298,9 @@ Assuming the mutual recognition of regulations and measures of an equivalent sta
 
 <sup>2</sup> The representative observes the statutory obligations to report, publish and inform, as well as the codes of conduct of industry bodies which have been declared to be the minimum standard by FINMA. The representative's identity must be disclosed in every publication.
 
-###### Art. 125 Place of performance and place of jurisdiction[^167]
+###### Art. 125 Place of performance and place of jurisdiction[^165]
 
-<sup>1</sup> The place of performance for units of the foreign collective investment schemes offered in Switzerland is the registered office of the representative.[^168]
+<sup>1</sup> The place of performance for units of the foreign collective investment schemes offered in Switzerland is the registered office of the representative.[^166]
 
 <sup>2</sup> It shall continue to be the registered office of the representative after the revocation of authorisation or following the dissolution of the foreign collective investment scheme.
 
@@ -1313,9 +1309,9 @@ Assuming the mutual recognition of regulations and measures of an equivalent sta
 The place of jurisdiction is:
 
 - a. the registered office of the representative; or
-- b. the registered office or place of residence of the investor.[^169]
+- b. the registered office or place of residence of the investor.[^167]
 
-# Title 5 Audit[^170] and Supervision
+# Title 5 Audit[^168] and Supervision
 
 ## Chapter 1 Audit
 
@@ -1323,48 +1319,48 @@ The place of jurisdiction is:
 
 <sup>1</sup>
 
-The following persons must appoint an audit company licensed by Federal Audit Oversight Authority under Article 9*a* paragraph 1 of the Auditor Oversight Act of 16 December 2005[^171] to carry out an audit under Article 24 of the FINMASA[^172]:[^173]
+The following persons must appoint an audit company licensed by Federal Audit Oversight Authority under Article 9*a* paragraph 1 of the Auditor Oversight Act of 16 December 2005[^169] to carry out an audit under Article 24 of the FINMASA[^170]:[^171]
 
-- a.[^174]. fund management companies for the investment funds they manage;
+- a.[^172]. fund management companies for the investment funds they manage;
 - b. SICAVs;
 - c. LPCI;
 - d. SICAFs;
-- e.[^175] ...
+- e.[^173] ...
 - f. representatives of foreign collective investment schemes.
 
-<sup>2</sup> ...[^176]
+<sup>2</sup> ...[^174]
 
-<sup>3</sup> The same audit company must audit the SICAV and any fund management company that it appoints pursuant to Article 51 Paragraph 5. FINMA may grant exemptions.[^177]
+<sup>3</sup> The same audit company must audit the SICAV and any fund management company that it appoints pursuant to Article 51 Paragraph 5. FINMA may grant exemptions.[^175]
 
-<sup>4</sup> ...[^178]
+<sup>4</sup> ...[^176]
 
-<sup>5</sup> The persons named in paragraph 1, managed investment funds and any real estate companies belonging to real estate funds or real estate investment companies must have their annual accounts and if applicable their consolidated accounts audited by a state supervised audit firm in accordance with the principles of the Code of Obligations[^179] on the ordinary audit.[^180]
+<sup>5</sup> The persons named in paragraph 1, managed investment funds and any real estate companies belonging to real estate funds or real estate investment companies must have their annual accounts and if applicable their consolidated accounts audited by a state supervised audit firm in accordance with the principles of the Code of Obligations[^177] on the ordinary audit.[^178]
 
-<sup>6</sup> The Federal Council shall regulate the details. It may authorise FINMA to issue implementing provisions on matters of limited scope, and in particular on largely technical matters.[^181]
+<sup>6</sup> The Federal Council shall regulate the details. It may authorise FINMA to issue implementing provisions on matters of limited scope, and in particular on largely technical matters.[^179]
 
-###### Art. 127–129[^182]
+###### Art. 127–129[^180]
 
-###### Art. 130[^183] Duty to provide information
+###### Art. 130[^181] Duty to provide information
 
 <sup>1</sup> The valuation experts and real estate companies belonging to the collective investment scheme shall provide the audit company with full access to the accounting records, the accounting vouchers, the records and to the reports of the valuation experts; moreover, they shall supply them with all the information needed to perform the audit function.
 
 <sup>2</sup> The audit company of the custodian bank and the audit company of the other licensees cooperate with each other.
 
-###### Art. 131[^184]
+###### Art. 131[^182]
 
 ## Chapter 2 Supervision
 
-###### Art. 132[^185] Supervision
+###### Art. 132[^183] Supervision
 
 <sup>1</sup> FINMA issues the necessary authorisations and approvals pursuant to this Act and supervises compliance with the statutory, contractual and regulatory provisions as well as the provisions of the articles of association.
 
 <sup>2</sup> It does not review the expediency of the business decisions taken by the licensees.
 
-<sup>3</sup> L-QIFs are not subject to FINMA supervision.[^186]
+<sup>3</sup> L-QIFs are not subject to FINMA supervision.[^184]
 
-###### Art. 133[^187] Supervisory instruments
+###### Art. 133[^185] Supervisory instruments
 
-<sup>1</sup> In the event of infringements of the contractual or regulatory provisions or of the provisions of the articles of association, the supervisory instruments pursuant to Articles 30–35 and 37 of the FINMASA[^188] apply *mutatis mutandis*.[^189]
+<sup>1</sup> In the event of infringements of the contractual or regulatory provisions or of the provisions of the articles of association, the supervisory instruments pursuant to Articles 30–35 and 37 of the FINMASA[^186] apply *mutatis mutandis*.[^187]
 
 <sup>2</sup> Article 37 of FINMASA also applies *mutatis mutandis* to approval under the present Act.
 
@@ -1372,7 +1368,7 @@ The following persons must appoint an audit company licensed by Federal Audit Ov
 
 <sup>4</sup> If an enforceable order issued by FINMA is not complied with after prior warning within the deadline that has been set, FINMA may itself carry out the required actions at the expense of the negligent party.
 
-###### Art. 134[^190] Liquidation
+###### Art. 134[^188] Liquidation
 
 Licensees from which authorisation has been withdrawn or collective investment schemes from which approval has been withdrawn may be liquidated by FINMA. The Federal Council regulates the details.
 
@@ -1388,23 +1384,23 @@ Licensees from which authorisation has been withdrawn or collective investment s
 
 <sup>2</sup> It may dismiss the valuation experts appointed by the real estate fund or by the real estate investment company.
 
-###### Art. 137[^191] Initiation of bankruptcy proceedings
+###### Art. 137[^189] Initiation of bankruptcy proceedings
 
-<sup>1</sup> Where there is justified concern that an authorised parties as defined in Article 13 paragraph 2 letters b–d is excessively indebted or has serious liquidity problems and there is no prospect of restructuring or restructuring has failed, FINMA shall withdraw authorisation from the financial institution, initiate bankruptcy proceedings and make this public.[^192]
+<sup>1</sup> Where there is justified concern that an authorised parties as defined in Article 13 paragraph 2 letters b–d is excessively indebted or has serious liquidity problems and there is no prospect of restructuring or restructuring has failed, FINMA shall withdraw authorisation from the financial institution, initiate bankruptcy proceedings and make this public.[^190]
 
-<sup>2</sup> The provisions on composition proceedings (Art. 293–336 of the Federal Act of 11 April 1889[^193] on Debt Enforcement and Bankruptcy, DEBA) and on notification of the court (Art. 716*a* para. 1 no. 8, 725*a* para. 3, 725*b* para. 3 and 728*c* para. 3 of the Code of Obligations[^194]) do not apply to the licensee referred to in paragraph 1.[^195]
+<sup>2</sup> The provisions on composition proceedings (Art. 293–336 of the Federal Act of 11 April 1889[^191] on Debt Enforcement and Bankruptcy, DEBA) and on notification of the court (Art. 716*a* para. 1 no. 8, 725*a* para. 3, 725*b* para. 3 and 728*c* para. 3 of the Code of Obligations[^192]) do not apply to the licensee referred to in paragraph 1.[^193]
 
-<sup>3</sup> FINMA appoints one or more bankruptcy liquidators. These are subject to supervi-sory control by FINMA and shall provide FINMA with a report if requested.[^196]
+<sup>3</sup> FINMA appoints one or more bankruptcy liquidators. These are subject to supervi-sory control by FINMA and shall provide FINMA with a report if requested.[^194]
 
-###### Art. 138[^197] Conduct of bankruptcy proceedings
+###### Art. 138[^195] Conduct of bankruptcy proceedings
 
-<sup>1</sup> The bankruptcy order has the effect of a commencement of bankruptcy proceedings pursuant to Articles 197–220 DEBA[^198].
+<sup>1</sup> The bankruptcy order has the effect of a commencement of bankruptcy proceedings pursuant to Articles 197–220 DEBA[^196].
 
 <sup>2</sup> The bankruptcy proceedings are conducted in accordance with Articles 221–270 DEBA. Articles 138*a*–138*c* remain subject to reservation.
 
 <sup>3</sup> FINMA may issue different rulings and orders.
 
-###### Art. 138a[^199] Creditors' meetings and creditors' committees
+###### Art. 138a[^197] Creditors' meetings and creditors' committees
 
 <sup>1</sup>
 
@@ -1417,47 +1413,47 @@ The bankruptcy liquidator may apply to FINMA for the following:
 
 <sup>3</sup> FINMA is under no obligation to follow the proposals of the bankruptcy liquidator.
 
-###### Art. 138b[^200] Distribution and closure of the proceedings
+###### Art. 138b[^198] Distribution and closure of the proceedings
 
-<sup>1</sup> If all assets have been realised and all processes relating to the calculation of assets and liabilities have been completed, the bankruptcy liquidators shall draw up the final distribution list as well as the final accounts and forward these to FINMA for approval. Processes arising from the assignment of legal claims under Article 260 DEBA[^201] shall be disregarded.[^202]
+<sup>1</sup> If all assets have been realised and all processes relating to the calculation of assets and liabilities have been completed, the bankruptcy liquidators shall draw up the final distribution list as well as the final accounts and forward these to FINMA for approval. Processes arising from the assignment of legal claims under Article 260 DEBA[^199] shall be disregarded.[^200]
 
-<sup>2</sup> The approval decision, together with the distribution list and final accounts, shall be made available for inspection for 30 days. Notice of this availability for inspection shall be published in the Swiss Official Gazette of Commerce and on FINMA's website; advance notification shall be given to each of the creditors, stating their share, as well as to the owners if need be.[^203]
+<sup>2</sup> The approval decision, together with the distribution list and final accounts, shall be made available for inspection for 30 days. Notice of this availability for inspection shall be published in the Swiss Official Gazette of Commerce and on FINMA's website; advance notification shall be given to each of the creditors, stating their share, as well as to the owners if need be.[^201]
 
 <sup>3</sup> FINMA issues the necessary orders for the closure of the proceedings. It announces the closure publicly.
 
-###### Art. 138c[^204] Foreign insolvency proceedings
+###### Art. 138c[^202] Foreign insolvency proceedings
 
-Articles 37*f*and 37*g* of the Federal Act on Banks and Savings Banks of 8 November 1934[^205] apply to recognising foreign bankruptcy decrees and insolvency measures, as well as for coordination with foreign insolvency proceedings.
+Articles 37*f*and 37*g* of the Federal Act on Banks and Savings Banks of 8 November 1934[^203] apply to recognising foreign bankruptcy decrees and insolvency measures, as well as for coordination with foreign insolvency proceedings.
 
-###### Art. 138d[^206] Appeals
+###### Art. 138d[^204] Appeals
 
-<sup>1</sup> In bankruptcy proceedings, creditors and owners of an authorised party covered by Article 137 paragraph 1 may appeal only against realisation actions and against approval of the distribution list and the final accounts. Appeals pursuant to Article 17 DEBA[^207] shall be excluded.
+<sup>1</sup> In bankruptcy proceedings, creditors and owners of an authorised party covered by Article 137 paragraph 1 may appeal only against realisation actions and against approval of the distribution list and the final accounts. Appeals pursuant to Article 17 DEBA[^205] shall be excluded.
 
 <sup>2</sup> The timeframe for filing an appeal against approval of the distribution list and the final accounts commences the day after they have been made available for inspection.
 
 <sup>3</sup> Appeals in bankruptcy proceedings have no suspensive effect. The instructing judge can restore the suspensive effect on request.
 
-###### Art. 139[^208] Duty to provide information
+###### Art. 139[^206] Duty to provide information
 
 <sup>1</sup> Persons who perform a role in the context of this Act must provide FINMA with all the information and documents that it requires to carry out its duties.
 
-<sup>2</sup> FINMA may order licensees to provide it with the information it requires to carry out its duties.[^209]
+<sup>2</sup> FINMA may order licensees to provide it with the information it requires to carry out its duties.[^207]
 
-###### Art. 140[^210]
+###### Art. 140[^208]
 
-###### Art. 141[^211]
+###### Art. 141[^209]
 
-###### Art. 142[^212]
+###### Art. 142[^210]
 
-###### Art. 143[^213]
+###### Art. 143[^211]
 
-###### Art. 144 Collection and reporting of data[^214]
+###### Art. 144 Collection and reporting of data[^212]
 
-<sup>1</sup> FINMA is authorised to collect data concerning licensees’ business activities and the trend of collective investment schemes in order to maintain market transparency or to execute its supervisory function. It may appoint third parties to collect this information or order licensees to submit this data themselves.[^215]
+<sup>1</sup> FINMA is authorised to collect data concerning licensees’ business activities and the trend of collective investment schemes in order to maintain market transparency or to execute its supervisory function. It may appoint third parties to collect this information or order licensees to submit this data themselves.[^213]
 
 <sup>2</sup> Third parties appointed to collect data must treat such data as confidential.
 
-<sup>3</sup> The statistical reporting duties vis-à-vis the Swiss National Bank, as specified in the Swiss National Bank Act of 3 October 2003[^216], together with the right of FINMA and the Swiss National Bank to exchange data are reserved.
+<sup>3</sup> The statistical reporting duties vis-à-vis the Swiss National Bank, as specified in the Swiss National Bank Act of 3 October 2003[^214], together with the right of FINMA and the Swiss National Bank to exchange data are reserved.
 
 # Title 6 Liability and Criminal Provisions
 
@@ -1467,23 +1463,23 @@ Articles 37*f*and 37*g* of the Federal Act on Banks and Savings Banks of 8 Novem
 
 <sup>1</sup>
 
-Any person who breaches their duties is liable to the company, the individual investors and the company's creditors for the losses resulting therefrom, unless they prove that they are not at fault. Any person involved in the establishment, management, portfolio management, auditing or liquidation of any of the following financial institutions may be held liable:[^217]
+Any person who breaches their duties is liable to the company, the individual investors and the company's creditors for the losses resulting therefrom, unless they prove that they are not at fault. Any person involved in the establishment, management, portfolio management, auditing or liquidation of any of the following financial institutions may be held liable:[^215]
 
 - a. the fund management company;
 - b. the SICAV;
 - c. the LPCI;
 - d. the SICAF;
 - e. the custodian bank;
-- f.[^218] the manager of collective assets;
+- f.[^216] the manager of collective assets;
 - g. the representative of foreign collective investment schemes;
 - h. the audit company;
 - i. the liquidator.
 
-<sup>2</sup> Liability as defined in paragraph 1 also applies to the valuation expert and the representative of the investors.[^219]
+<sup>2</sup> Liability as defined in paragraph 1 also applies to the valuation expert and the representative of the investors.[^217]
 
-<sup>3</sup> Any person who assigns the fulfilment of a task to a third party is liable for the losses caused by that third party unless they prove that they applied the degree of due diligence with regard to the selection, instruction and monitoring required in the given circumstances. The Federal Council may regulate the requirements for monitoring, subject to Article 68 paragraph 3 FinIA[^220].[^221] [^222]
+<sup>3</sup> Any person who assigns the fulfilment of a task to a third party is liable for the losses caused by that third party unless they prove that they applied the degree of due diligence with regard to the selection, instruction and monitoring required in the given circumstances. The Federal Council may regulate the requirements for monitoring, subject to Article 68 paragraph 3 FinIA[^218].[^219] [^220]
 
-<sup>4</sup> The liability of the executive and governing bodies of the fund management company, SICAV and SICAF is based on the provisions of the Code of Obligations[^223] governing companies limited by shares.
+<sup>4</sup> The liability of the executive and governing bodies of the fund management company, SICAV and SICAF is based on the provisions of the Code of Obligations[^221] governing companies limited by shares.
 
 <sup>5</sup> The liability of an LPCI is based on the provisions of the Code of Obligations governing limited partnerships.
 
@@ -1495,7 +1491,7 @@ Any person who breaches their duties is liable to the company, the individual in
 
 <sup>3</sup> The court, taking all circumstances into consideration, determines recourse among the parties.
 
-###### Art. 147[^224] Prescription
+###### Art. 147[^222] Prescription
 
 <sup>1</sup> The right to claim damages prescribes five years from the date on which the person suffering damage became aware of the damage and of the identity of the person liable for it, but not later than three years after the redemption of a unit and in any event not later than ten years after the date on which the harmful conduct took place or ceased.
 
@@ -1503,36 +1499,36 @@ Any person who breaches their duties is liable to the company, the individual in
 
 ## Chapter 2 Criminal Provisions
 
-###### Art. 148 Felonies and misdemeanours[^225]
+###### Art. 148 Felonies and misdemeanours[^223]
 
 <sup>1</sup>
 
-Any person who wilfully does any of the following is liable to a custodial sentence not exceeding three years or to a monetary penalty:[^226]
+Any person who wilfully does any of the following is liable to a custodial sentence not exceeding three years or to a monetary penalty:[^224]
 
-- a.[^227] ...
+- a.[^225] ...
 - b. establishes a collective investment scheme without approval or authorisation;
-- c.[^228] ...
-- d.[^229] offers domestic and foreign collective investment schemes that have not been approved to non-qualified investors;
+- c.[^226] ...
+- d.[^227] offers domestic and foreign collective investment schemes that have not been approved to non-qualified investors;
 - e. fails to maintain the books of account in an orderly manner or does not ar- chive company books of account, records and documents as prescribed;
-- f.[^230]
+- f.[^228]
   in annual report or semi-annual report:
   - 1. provides false information or withholds material facts,
   - 2. does not provide all the mandatory information;
-- g.[^231]
+- g.[^229]
   with respect to the annual report or semi-annual report:
   - 1. fails to produce them or fails to produce them in an orderly manner,
   - 2. fails to publish it or fails to publish it by the specified deadline;
 - h. provides false information to the audit company, the investigating officer, the administrative receiver, the liquidator or FINMA or refuses to provide the requested information;
-- i.[^232] ...
+- i.[^230] ...
 - j. as valuation experts, commit a gross breach of the duties assigned to them;
-- k.[^233] ...
-- l.[^234] ...
+- k.[^231] ...
+- l.[^232] ...
 
-<sup>1bis</sup> ...[^235]
+<sup>1bis</sup> ...[^233]
 
 <sup>2</sup> Where the offender acts through negligence, the penalty is a fine not exceeding CHF 250,000.
 
-<sup>3</sup> ...[^236]
+<sup>3</sup> ...[^234]
 
 ###### Art. 149 Contraventions
 
@@ -1542,28 +1538,28 @@ Any person who wilfully does any of the following is liable to a fine not exceed
 
 - a. commits a breach of the provision concerning the protection against confusion or deception (Art. 12);
 - b. provides non-permissible, false or misleading information in advertising material for a collective investment scheme;
-- c.[^237] ...
+- c.[^235] ...
 - d. fails to file the required notification with FINMA, the Swiss National Bank or investors, or provides false information therein;
-- e.[^238] ...
-- f.[^239] fails to keep the share register in terms of Article 46 paragraph 3 correctly;
-- g.[^240] commits a breach of the provision concerning the provision of information to investors and the designation of L-QIFs (Art. 118*e*);
-- h.[^241] commits a breach of the reporting duty under Article 118*f* paragraph 1.
+- e.[^236] ...
+- f.[^237] fails to keep the share register in terms of Article 46 paragraph 3 correctly;
+- g.[^238] commits a breach of the provision concerning the provision of information to investors and the designation of L-QIFs (Art. 118*e*);
+- h.[^239] commits a breach of the reporting duty under Article 118*f* paragraph 1.
 
-<sup>2</sup> ...[^242]
+<sup>2</sup> ...[^240]
 
-<sup>3</sup> ...[^243]
+<sup>3</sup> ...[^241]
 
-<sup>4</sup> ...[^244]
+<sup>4</sup> ...[^242]
 
-###### Art. 150[^245]
+###### Art. 150[^243]
 
-###### Art. 151[^246]
+###### Art. 151[^244]
 
-# Title 7 Final Provisions[^247]
+# Title 7 Final Provisions[^245]
 
-## Chapter 1 <br>Implementation; Repeal and Amendment of Existing Legislation[^248]
+## Chapter 1 Implementation; Repeal and Amendment of Existing Legislation[^246]
 
-###### Art. 152[^249] Implementation
+###### Art. 152[^247] Implementation
 
 <sup>1</sup> The Federal Council issues the implementing provisions.
 
@@ -1575,21 +1571,21 @@ The repeal and amendment of the existing legislation are set out in the Annex.
 
 ## Chapter 2 ...
 
-###### Art. 154–158[^250]
+###### Art. 154–158[^248]
 
 ## Chapter 3 ...
 
-###### Art. 158a–158e[^251]
+###### Art. 158a–158e[^249]
 
-## Chapter 4 Referendum and Commencement[^252]
+## Chapter 4 Referendum and Commencement[^250]
 
-###### Art. 159 ...[^253]
+###### Art. 159 ...[^251]
 
 <sup>1</sup> This Act is subject to an optional referendum.
 
 <sup>2</sup> The Federal Council determines its commencement date.
 
-Commencement date: 1 January 2007[^254]
+Commencement date: 1 January 2007[^252]
 
 Annex
 
@@ -1599,13 +1595,13 @@ Annex
 
 I
 
-The Investment Funds Act of 18 March 1994[^255] is repealed.
+The Investment Funds Act of 18 March 1994[^253] is repealed.
 
 II
 
 The following federal acts are amended as follows:
 
-...[^256]
+...[^254]
 
 [^1]: AS 2006 5379 SR 101
 [^2]: BBl 2005 6395
@@ -1688,178 +1684,176 @@ The following federal acts are amended as follows:
 [^79]: Amended by Annex No 9 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
 [^80]: SR 958.1
 [^81]: Amended by No I 6 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
-[^82]: SR 220
-[^83]: Second sentence inserted by No I 6 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
-[^84]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^85]: Inserted by No I 6 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
+[^82]: Amended by Annex No 8 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, in force since 1 Oct. 2026 (AS 2026 323; BBl 2024 1607).
+[^83]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^84]: Inserted by No I 6 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Repealed by Annex No 8 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, with effect from 1 Oct. 2026 (AS 2026 323; BBl 2024 1607).
+[^85]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 [^86]: SR 220
-[^87]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^88]: SR 220
-[^89]: SR 220
-[^90]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^91]: SR 950.1
-[^92]: Amended by Annex No 3 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^93]: SR 954.1
-[^94]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^95]: SR 220
-[^96]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^97]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^87]: SR 220
+[^88]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^89]: SR 950.1
+[^90]: Amended by Annex No 3 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^91]: SR 954.1
+[^92]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^93]: SR 220
+[^94]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^95]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^96]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^97]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
 [^98]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^99]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^99]: Repealed by No I of the FA of 28 Sept. 2012, with effect from 1 March 2013 (AS 2013 585; BBl 2012 3639).
 [^100]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^101]: Repealed by No I of the FA of 28 Sept. 2012, with effect from 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^101]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
 [^102]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^103]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^104]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^105]: SR 950.1
-[^106]: Amended by Annex No 3 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^107]: Repealed by Annex No 3 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^108]: SR 952.0
-[^109]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^110]: Amended by No I of the FA of 17 Dec 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
-[^111]: SR 950.1
-[^112]: Amended by Annex No 3 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^113]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 585; BBl 2012 3639). Amended by Annex No 3 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^114]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^115]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^116]: SR 954.1
-[^117]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^118]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^119]: Repealed by Annex No 3 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^120]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
-[^121]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^103]: SR 950.1
+[^104]: Amended by Annex No 3 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^105]: Repealed by Annex No 3 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^106]: SR 952.0
+[^107]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^108]: Amended by No I of the FA of 17 Dec 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^109]: SR 950.1
+[^110]: Amended by Annex No 3 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^111]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 585; BBl 2012 3639). Amended by Annex No 3 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^112]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^113]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^114]: SR 954.1
+[^115]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^116]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^117]: Repealed by Annex No 3 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^118]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^119]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^120]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^121]: SR 220. Today, Art. 957 et seq.
 [^122]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^123]: SR 220. Today, Art. 957 et seq.
-[^124]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^125]: New expr. by No I para. 3 of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885). This change has been made in the AS provisions specified.
-[^126]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^127]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^128]: SR 221.301
-[^129]: SR 220
-[^130]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^123]: New expr. by No I para. 3 of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885). This change has been made in the AS provisions specified.
+[^124]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^125]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^126]: SR 221.301
+[^127]: SR 220
+[^128]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^129]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^130]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
 [^131]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^132]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^133]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^134]: SR 220
-[^135]: Amended by No III of the FA of 25 Sept. 2015 (Law on Business Names), in force since 1 July 2016 (AS 2016 1507; BBl 2014 9305).
-[^136]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
-[^137]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
-[^138]: Repealed by Annex No 3 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^139]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^132]: SR 220
+[^133]: Amended by No III of the FA of 25 Sept. 2015 (Law on Business Names), in force since 1 July 2016 (AS 2016 1507; BBl 2014 9305).
+[^134]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^135]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^136]: Repealed by Annex No 3 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^137]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^138]: SR 220
+[^139]: New expr. by No I para. 3 of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885). This change has been made in the AS provisions specified.
 [^140]: SR 220
-[^141]: New expr. by No I para. 3 of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885). This change has been made in the AS provisions specified.
+[^141]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
 [^142]: SR 220
-[^143]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^144]: SR 220
-[^145]: SR 220
-[^146]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^147]: Repealed by Annex No 3 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^148]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
-[^149]: SR 950.1
-[^150]: SR 954.1
-[^151]: SR 961.01
-[^152]: SR 221.302
-[^153]: SR 220
-[^154]: SR 954.1
-[^155]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^156]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^157]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^158]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^159]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 585; BBl 2012 3639). Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^160]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^161]: SR 950.1
-[^162]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 585; BBl 2012 3639). Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^163]: Inserted by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^164]: SR 952.0
-[^165]: SR 950.1
+[^143]: SR 220
+[^144]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^145]: Repealed by Annex No 3 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^146]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^147]: SR 950.1
+[^148]: SR 954.1
+[^149]: SR 961.01
+[^150]: SR 221.302
+[^151]: SR 220
+[^152]: SR 954.1
+[^153]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^154]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^155]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^156]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^157]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 585; BBl 2012 3639). Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^158]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^159]: SR 950.1
+[^160]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 585; BBl 2012 3639). Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^161]: Inserted by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^162]: SR 952.0
+[^163]: SR 950.1
+[^164]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^165]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^166]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^167]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^168]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^169]: Inserted by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^170]: Term in accordance with Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829). This amendment has been made throughout the text.
-[^171]: SR 221.302
-[^172]: SR 956.1
-[^173]: Amended by Annex No 4 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^174]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^175]: Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^176]: Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^177]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^178]: Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^179]: SR 220
-[^180]: Inserted by Annex No 4 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^181]: Inserted by Annex No 4 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^182]: Repealed by Annex No 4 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^167]: Inserted by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^168]: Term in accordance with Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829). This amendment has been made throughout the text.
+[^169]: SR 221.302
+[^170]: SR 956.1
+[^171]: Amended by Annex No 4 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^172]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^173]: Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^174]: Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^175]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^176]: Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^177]: SR 220
+[^178]: Inserted by Annex No 4 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^179]: Inserted by Annex No 4 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^180]: Repealed by Annex No 4 of the FA of 20 June 2014 (Consolidation of Oversight through Audit Companies), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^181]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^182]: Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 [^183]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^184]: Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^184]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
 [^185]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^186]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
-[^187]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^188]: SR 956.1
-[^189]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^190]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^191]: Amended by Annex No 3 of the FA of 18 March 2011 (Securing Investments), in force since 1 Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-[^192]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^193]: SR 281.1
-[^194]: SR 220
-[^195]: Amended by Annex No 11 of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^196]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^197]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^198]: SR 281.1
-[^199]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^200]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^201]: SR 281.1
-[^202]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^203]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^204]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^205]: SR 952.0
-[^206]: Inserted by Annex No 9 of the Financial Market Infrastructure Act of 19 June 2015 (AS 2015 5339; BBl 2014 7483). Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^207]: SR 281.1
-[^208]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^209]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^210]: Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^186]: SR 956.1
+[^187]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^188]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^189]: Amended by Annex No 3 of the FA of 18 March 2011 (Securing Investments), in force since 1 Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+[^190]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^191]: SR 281.1
+[^192]: SR 220
+[^193]: Amended by Annex No 11 of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^194]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^195]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^196]: SR 281.1
+[^197]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^198]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^199]: SR 281.1
+[^200]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^201]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^202]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^203]: SR 952.0
+[^204]: Inserted by Annex No 9 of the Financial Market Infrastructure Act of 19 June 2015 (AS 2015 5339; BBl 2014 7483). Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^205]: SR 281.1
+[^206]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^207]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^208]: Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^209]: Repealed by Annex No 9 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^210]: Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 [^211]: Repealed by Annex No 9 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^212]: Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^213]: Repealed by Annex No 9 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^214]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^215]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^216]: SR 951.11
-[^217]: Second sentence amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^218]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^219]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^220]: SR 954.1
-[^221]: Third sentence amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^222]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^223]: SR 220
-[^224]: Amended by Annex No 28 of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^225]: Amended by No I 1 of the FA of 12 Dec. 2014 on Expanding the Offence of Breach of Professional Confidentiality, in force since 1 July 2015 (AS 2015 1535; BBl 2014 6231 6241).
-[^226]: Amended by No I 1 of the FA of 12 Dec. 2014 on Expanding the Offence of Breach of Professional Confidentiality, in force since 1 July 2015 (AS 2015 1535; BBl 2014 6231 6241).
-[^227]: Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^228]: Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^212]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^213]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^214]: SR 951.11
+[^215]: Second sentence amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^216]: Amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^217]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^218]: SR 954.1
+[^219]: Third sentence amended by Annex No II 13 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^220]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^221]: SR 220
+[^222]: Amended by Annex No 28 of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^223]: Amended by No I 1 of the FA of 12 Dec. 2014 on Expanding the Offence of Breach of Professional Confidentiality, in force since 1 July 2015 (AS 2015 1535; BBl 2014 6231 6241).
+[^224]: Amended by No I 1 of the FA of 12 Dec. 2014 on Expanding the Offence of Breach of Professional Confidentiality, in force since 1 July 2015 (AS 2015 1535; BBl 2014 6231 6241).
+[^225]: Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^226]: Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^227]: Amended by Annex No 3 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^228]: Amended by Annex No 3 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
 [^229]: Amended by Annex No 3 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^230]: Amended by Annex No 3 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^231]: Amended by Annex No 3 of the Financial Services Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^232]: Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^233]: Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^234]: Inserted by No I 1 of the FA of 12 Dec. 2014 on Expanding the Offence of Breach of Professional Confidentiality (AS 2015 1535; BBl 2014 6231 6241). Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^235]: Inserted by No I 1 of the FA of 12 Dec. 2014 on Expanding the Offence of Breach of Professional Confidentiality (AS 2015 1535; BBl 2014 6231 6241). Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^236]: Repealed by Annex No 9 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^237]: Repealed by Annex No 3 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^238]: Repealed by Annex No 3 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^239]: Inserted by No I 6 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
-[^240]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
-[^241]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
-[^242]: Repealed by Annex No 3 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^243]: Repealed by Annex No 9 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^230]: Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^231]: Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^232]: Inserted by No I 1 of the FA of 12 Dec. 2014 on Expanding the Offence of Breach of Professional Confidentiality (AS 2015 1535; BBl 2014 6231 6241). Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^233]: Inserted by No I 1 of the FA of 12 Dec. 2014 on Expanding the Offence of Breach of Professional Confidentiality (AS 2015 1535; BBl 2014 6231 6241). Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^234]: Repealed by Annex No 9 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^235]: Repealed by Annex No 3 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^236]: Repealed by Annex No 3 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^237]: Inserted by No I 6 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
+[^238]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^239]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 March 2024 (AS 2024 53; BBl 2020 6885).
+[^240]: Repealed by Annex No 3 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^241]: Repealed by Annex No 9 of the Financial Market Infrastructure Act of 19 June 2015, with effect from 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^242]: Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^243]: Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^244]: Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^245]: Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^246]: Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^247]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^248]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^249]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-[^250]: Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^251]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 585; BBl 2012 3639). Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901)
-[^252]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^253]: Repealed by No I of the FA of 28 Sept. 2012, with effect from 1 March 2013 (AS 2013 585; BBl 2012 3639).
-[^254]: FCD of 22 Nov. 2006.
-[^255]: [AS 1994 2523, 2000 2355 Annex No 27, 2004 1985 Annex No II 4]
-[^256]: The amendments may be consulted under AS 2006 5379.
+[^245]: Amended by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^246]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^247]: Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+[^248]: Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^249]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 585; BBl 2012 3639). Repealed by Annex No II 13 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901)
+[^250]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^251]: Repealed by No I of the FA of 28 Sept. 2012, with effect from 1 March 2013 (AS 2013 585; BBl 2012 3639).
+[^252]: FCD of 22 Nov. 2006.
+[^253]: [AS 1994 2523, 2000 2355 Annex No 27, 2004 1985 Annex No II 4]
+[^254]: The amendments may be consulted under AS 2006 5379.
