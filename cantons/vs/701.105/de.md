@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "701.105"
 title: "Reglement betreffend die Förderungsmassnahmen und die Ausgleichsregelung in Sachen Raumplanung"
 lang: "de"
-version: "2019-04-19"
-source: "https://lex.vs.ch/api/fr/texts_of_law/701.105/versions/2519/show_as_json"
+version: "2026-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/701.105/versions/3665/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19729"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>betreffend die Förderungsmassnahmen und die Ausgleichsregelung in Sachen Raumplanung
 
-vom 27.03.2019 (Stand 19.04.2019)
+vom 27.03.2019 (Stand 01.10.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -68,12 +68,12 @@ beschliesst:
 
 ###### Art. 5 In Betracht fallende Kosten
 
-<sup>1</sup> Berücksichtigt werden die effektiven Kosten, die verursacht werden durch:
+<sup>1</sup> Berücksichtigt werden die effektiven Kosten, die verursacht werden durch die Erarbeitung von Studien, die im Sinne des kRPG oder aufgrund des kantonalen Richtplanes durchgeführt werde und die Erarbeitung oder Revision: \*
 
-- a) die Erarbeitung, Anpassung oder Revision der Zonennutzungspläne und ihrer Reglemente;
-- b) die kommunalen und interkommunalen Richtpläne, die dem Staatsrat zur Genehmigung unterbreitet worden sind;
-- c) die Sondernutzungspläne, die im öffentlichen Interesse liegen und dem Staatsrat zur Genehmigung unterbreitetet worden sind (Art. 12 kRPG);
-- d) Studien, die im Sinne des kRPG oder aufgrund des kantonalen Richtplanes durchgeführt werden.
+- a) \* der Zonennutzungspläne und ihrer Reglemente;
+- b) \* der kommunalen und interkommunalen Richtpläne, die dem Staatsrat zur Genehmigung unterbreitet worden sind;
+- c) \* der Sondernutzungspläne, die im öffentlichen Interesse liegen und dem Staatsrat zur Genehmigung unterbreitetet worden sind.
+- d) \* …
 
 <sup>2</sup> Die Honorare haben den berufsüblichen Ansätzen zu entsprechen.
 
@@ -90,6 +90,8 @@ beschliesst:
 
 <sup>3</sup> Die für die Raumplanung zuständige Dienststelle kann bei der Prüfung des Gesuchs die Unterbreitung weiterer notwendiger Unterlagen verlangen.
 
+<sup>4</sup> Nachträgliche Anträge, die nach der Gewährung einer Subvention gestellt werden, können erst nach Vorlage eines von der Gemeinde erstellten Pflichtenheftes bei der für die Raumplanung zuständige Dienststelle berücksichtigt werden. \*
+
 ###### Art. 7 Prüfung der Gesuche und Mitteilung
 
 <sup>1</sup> Die für die Raumplanung zuständige Dienststelle prüft die Subventionsgesuche, bestimmt die in Betracht fallenden Kosten und beantragt dem Staatsrat den Anteil, die besonderen Bedingungen zur Erteilung und den Gesamtbetrag der Subvention.
@@ -100,7 +102,9 @@ beschliesst:
 
 ###### Art. 8 Anzahlungen
 
-<sup>1</sup> Nachdem das Dossier von der für die Raumplanung zuständigen Dienststelle im Rahmen der Vorprüfung eine positive Vormeinung erhalten hat (Art. 33 kRPG), können für die ausgeführten Arbeiten Anzahlungen bis zu einem Betrag von 50 Prozent der zugesprochenen Subvention geleistet werden.
+<sup>1</sup> Für Dossiers betreffend Gesamtrevision des Zonennutzungsplans und des kommunalen Bau- und Zonenreglements können sobald der von der für die Raumplanung zuständigen Dienststelle im Rahmen der Vorprüfung (Art. 33 kRPG), erstellte Bericht an die Gemeinde übermittelt wurde für die ausgeführten Arbeiten Anzahlungen bis zu einem Betrag von 50 Prozent der zugesprochenen Subvention geleistet werden. \*
+
+<sup>1<sup>bis</sup></sup> Für Dossiers betreffend Teilrevision des Zonennutzungsplans und des kommunalen Bau- und Zonenreglements sowie für die in Artikel 5 Absatz 1 Buchstaben b, c und d dieses Reglements aufgeführten Fälle, werden keine Anzahlungen geleistet. \*
 
 <sup>2</sup> Dem Gesuch zur Anzahlung von Subventionen sind ein Kostenüberblick, ein Beschrieb der ausgeführten Arbeiten und die Originale der bezahlten Rechnungen beizulegen.
 
@@ -110,13 +114,13 @@ beschliesst:
 
 ###### Art. 10 Abrechnung
 
-<sup>1</sup> Nach der Genehmigung der Pläne und Reglemente durch den Staatsrat (gemäss Art. 38 kRPG) unterbreiten die Gemeinden oder ihre Verbände der für die Raumplanung zuständigen Dienststelle die Schlussabrechnung mit den Zahlungsbelegen.
+<sup>1</sup> Nach Inkrafttreten der Genehmigung der Pläne und Reglemente durch den Staatsrat unterbreiten die Gemeinden oder ihre Verbände der für die Raumplanung zuständigen Dienststelle die Schlussabrechnung mit den Zahlungsbelegen. \*
 
 <sup>2</sup> Der Schlussbetrag wird erst nach Abgabe der digitalen Pläne durch die Gemeinde entsprechend den Richtlinien der für die Raumplanung zuständigen Dienststelle bezahlt.
 
 <sup>3</sup> Im Fall einer Teilgenehmigung kann die finanzielle Beteiligung proportional gekürzt werden.
 
-<sup>4</sup> Bei einer Ablehnung durch die Urversammlung oder bei einer Nichtgenehmigung durch den Staatsrat reduziert sich die finanzielle Beteiligung auf die Hälfte.
+<sup>4</sup> Bei einer Ablehnung durch das kommunale Gesetzgebungsorgan oder durch eine Volksabstimmung, bei einer Nichtgenehmigung oder einer Aufhebung aufgrund einer Beschwerde durch den Staatsrat oder bei einer Ablehnung durch ein Gericht reduziert sich die finanzielle Beteiligung auf die Hälfte. \*
 
 <sup>5</sup> Die für die Raumplanung zuständige Dienststelle ordnet die Auszahlung der Subvention unter Vorbehalt der verfügbaren finanziellen Mittel und der Gewährungsbedingungen an.
 
@@ -147,6 +151,10 @@ beschliesst:
 <sup>2</sup> Der Staatsrat legt mittels Entscheid den bewilligten Nachfinanzierungsbetrag fest.
 
 <sup>3</sup> Die Beträge im kantonalen Fonds werden nicht verzinst.
+
+###### Art. 13a \* Abbruchprämie
+
+<sup>1</sup> Sobald die finanziellen Verpflichtungen im Zusammenhang mit Mehrwerten, Minderwerten und Erschliessungskosten beglichen sind, wird der Restbetrag des Fonds mit den zur Verfügung gestellten regulären Mitteln verrechnet.
 
 ## 3.2 Mehrwert
 
@@ -223,9 +231,31 @@ CSW RO/AGS 2019-036
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 27.03.2019 | 19.04.2019 | Erlass | Erstfassung | RO/AGS 2019-036 |
+| 14.10.2026 | 01.10.2026 | Art. 5 Abs. 1 | geändert | RO/AGS 2026-126 |
+| 14.10.2026 | 01.10.2026 | Art. 5 Abs. 1, a) | geändert | RO/AGS 2026-126 |
+| 14.10.2026 | 01.10.2026 | Art. 5 Abs. 1, b) | geändert | RO/AGS 2026-126 |
+| 14.10.2026 | 01.10.2026 | Art. 5 Abs. 1, c) | geändert | RO/AGS 2026-126 |
+| 14.10.2026 | 01.10.2026 | Art. 5 Abs. 1, d) | aufgehoben | RO/AGS 2026-126 |
+| 14.10.2026 | 01.10.2026 | Art. 6 Abs. 4 | eingefügt | RO/AGS 2026-126 |
+| 14.10.2026 | 01.10.2026 | Art. 8 Abs. 1 | geändert | RO/AGS 2026-126 |
+| 14.10.2026 | 01.10.2026 | Art. 8 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2026-126 |
+| 14.10.2026 | 01.10.2026 | Art. 10 Abs. 1 | geändert | RO/AGS 2026-126 |
+| 14.10.2026 | 01.10.2026 | Art. 10 Abs. 4 | geändert | RO/AGS 2026-126 |
+| 14.10.2026 | 01.10.2026 | Art. 13a | eingefügt | RO/AGS 2026-126 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 27.03.2019 | 19.04.2019 | Erstfassung | RO/AGS 2019-036 |
+| Art. 5 Abs. 1 | 14.10.2026 | 01.10.2026 | geändert | RO/AGS 2026-126 |
+| Art. 5 Abs. 1, a) | 14.10.2026 | 01.10.2026 | geändert | RO/AGS 2026-126 |
+| Art. 5 Abs. 1, b) | 14.10.2026 | 01.10.2026 | geändert | RO/AGS 2026-126 |
+| Art. 5 Abs. 1, c) | 14.10.2026 | 01.10.2026 | geändert | RO/AGS 2026-126 |
+| Art. 5 Abs. 1, d) | 14.10.2026 | 01.10.2026 | aufgehoben | RO/AGS 2026-126 |
+| Art. 6 Abs. 4 | 14.10.2026 | 01.10.2026 | eingefügt | RO/AGS 2026-126 |
+| Art. 8 Abs. 1 | 14.10.2026 | 01.10.2026 | geändert | RO/AGS 2026-126 |
+| Art. 8 Abs. 1<sup>bis</sup> | 14.10.2026 | 01.10.2026 | eingefügt | RO/AGS 2026-126 |
+| Art. 10 Abs. 1 | 14.10.2026 | 01.10.2026 | geändert | RO/AGS 2026-126 |
+| Art. 10 Abs. 4 | 14.10.2026 | 01.10.2026 | geändert | RO/AGS 2026-126 |
+| Art. 13a | 14.10.2026 | 01.10.2026 | eingefügt | RO/AGS 2026-126 |
