@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "810.211.1"
 title: "RÈGLEMENT d'application du décret du 13 mai 1957 sur la Policlinique médicale universitaire et dispensaire central de Lausanne"
 lang: "fr"
-version: "2025-02-26"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ba87d32a-19d9-4f21-9147-ed6f6673b3dc/html"
+version: "2026-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/810.211.1?id=176c6eb0-64dd-457a-a1aa-a0dde148ef14"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21765"
 format: "portal-html"
 ---
@@ -66,7 +66,7 @@ arrête
 
 <sup>2</sup> Le conseil se réunit au minimum trois fois l'an.
 
-<sup>3</sup> Le directeur général d'Unisanté, un représentant de la direction du service en charge de la santé (le service), un représentant de l'Université et un représentant du CHUV assistent aux séances avec voix consultative.
+<sup>3</sup> Le directeur général d'Unisanté, un représentant de la direction du service en charge de la santé (le service), un représentant de l'Université et un représentant du CHUV assistent en principe aux séances avec voix consultative.
 
 <sup>4</sup> Au surplus, le conseil s'organise librement.
 
@@ -76,12 +76,12 @@ arrête
 
 <sup>2</sup> Il exerce notamment les attributions suivantes :
 
-- a. adopter, sous réserve de ratification par le Conseil d'Etat, le plan stratégique proposé par la direction ;
+- a. adopter, sous réserve de ratification par le Conseil d'Etat, le plan stratégique proposé par le Comité de direction ;
 - b. adopter le budget, les objectifs annuels, les comptes et les résultats de l'exercice;
 - c. valider le contrat de prestations conclu avec le DSAS, ainsi que les conventions de collaboration conclues, l'une avec le CHUV, l'autre avec l'Université ;
 - d. préaviser la nomination du directeur général ;
 - e. définir le cahier des charges du directeur général et procéder à son évaluation bisannuelle, sous réserve de son évaluation académique, effectuée par l'Université selon ses propres règles ;
-- f. désigner les membres de la direction, hormis le directeur général, sur préavis de ce dernier ;
+- f. désigner, hormis le directeur général, sur préavis de ce dernier, le directeur médical, le directeur des soins, le directeur financier et le directeur des ressources humaines. Les chefs de départements, qui siègent également au Comité de direction, sont quant à eux nommés directement par le directeur général.
 - g. désigner l'organe de révision externe chargé du contrôle des comptes ;
 - h. édicter un règlement du personnel qui fixe notamment les conditions générales des contrats de travail ;
 - i. adopter le rapport d'activités annuel de la PMU et l'adresser au Conseil d'Etat ;
@@ -93,11 +93,13 @@ arrête
 
 <sup>1</sup> L'arrêté sur les commissions du 19 octobre 1977[^4] s'applique par analogie au calcul de la rémunération des membres du conseil.
 
-###### Art. 7 Direction[^5]
+###### Art. 7 Comité de direction[^5]
 
-<sup>1</sup> La direction se compose de la direction générale, de la direction financière, de la direction des ressources humaines, de la direction administrative, de la direction médicale et de la direction des soins.
+<sup>1</sup> Le Comité de direction (ci-après : le CODIR) se compose du directeur général, du directeur général adjoint, des chefs de départements, du directeur financier, du directeur des ressources humaines, du directeur médical et du directeur des soins. La direction générale peut nommer des invités permanents avec voix consultative.
 
-<sup>2</sup> Le directeur général organise la direction et répond de la bonne marche de la PMU envers le conseil.
+<sup>1bis</sup> En cas d'absence d'un membre du CODIR, l'organe chargé de sa nomination peut désigner un suppléant.
+
+<sup>2</sup> Le directeur général organise le CODIR et répond de la bonne marche de la PMU envers le conseil.
 
 ###### Art. 8 Direction générale[^6]
 
@@ -107,7 +109,9 @@ arrête
 
 <sup>3</sup> Le directeur général doit tout son temps à sa fonction.
 
-<sup>4</sup> Il est l'autorité d'engagement du personnel qui n'est pas engagé par le conseil. Il peut déléguer sa compétence aux autres membres de la direction. Le règlement du personnel fixe le cadre d'une telle délégation.
+<sup>3bis</sup> En cas d'absence du directeur général de plus de trente jours, le conseil désigne un suppléant. Le Conseil d'Etat peut en tout temps choisir un autre suppléant.
+
+<sup>4</sup> Le directeur général est l'autorité d'engagement du personnel qui n'est pas engagé par le conseil. Il peut déléguer sa compétence aux autres membres du CODIR. Le règlement du personnel fixe le cadre d'une telle délégation.
 
 ###### Art. 9 Rapports de travail
 
@@ -147,10 +151,10 @@ arrête
 <sup>1</sup> Le Département de la santé et de l'action sociale est chargé, en concertation avec le Département de la formation, de la jeunesse et de la culture, de l'exécution du présent règlement qui entre en vigueur le 1er mai 2019.
 
 [^1]: Décret du 13.05.1957 sur la Policlinique médicale universitaire et dispensaire central de Lausanne (BLV 810.211)
-[^2]: Historique: Modif. 1 du 26.02.2025 (Modification Al. 3; entrée en vigueur au 26.02.2025) / Modif. 2 du 23.09.2026 (Modification Al. 3; entrée en vigueur au 01.10.2026; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.10.2026; Introduction Art. 8, Al. 3bis; entrée en vigueur au 01.10.2026)
-[^3]: Historique: Modif. 2 du 23.09.2026 (Modification Al. 2, a,f; entrée en vigueur au 01.10.2026; Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.10.2026; Introduction Art. 8, Al. 3bis; entrée en vigueur au 01.10.2026)
+[^2]: Historique: Modif. 1 du 26.02.2025 (Modification Al. 3; entrée en vigueur au 26.02.2025) / Modif. 2 du 23.09.2026 (Modification Al. 3; entrée en vigueur au 01.10.2026)
+[^3]: Historique: Modif. 2 du 23.09.2026 (Modification Al. 2, a,f; entrée en vigueur au 01.10.2026)
 [^4]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5 )
-[^5]: Historique: Modif. 2 du 23.09.2026 (Modification tArt; entrée en vigueur au 01.10.2026; Modification Al. 1; entrée en vigueur au 01.10.2026; Introduction Al. 1bis; entrée en vigueur au 01.10.2026; Modification Al. 2; entrée en vigueur au 01.10.2026; Introduction Art. 8, Al. 3bis; entrée en vigueur au 01.10.2026)
-[^6]: Historique: Modif. 1 du 26.02.2025 (Abrogation Al. 1; entrée en vigueur au 26.02.2025; Modification Al. 2; entrée en vigueur au 26.02.2025) / Modif. 2 du 23.09.2026 (Introduction Art. 7, Al. 1bis; entrée en vigueur au 01.10.2026; Introduction Al. 3bis; entrée en vigueur au 01.10.2026; Modification Al. 4; entrée en vigueur au 01.10.2026)
+[^5]: Historique: Modif. 2 du 23.09.2026 (Modification tArt; entrée en vigueur au 01.10.2026; Modification Al. 1; entrée en vigueur au 01.10.2026; Introduction Al. 1bis; entrée en vigueur au 01.10.2026; Modification Al. 2; entrée en vigueur au 01.10.2026)
+[^6]: Historique: Modif. 1 du 26.02.2025 (Abrogation Al. 1; entrée en vigueur au 26.02.2025; Modification Al. 2; entrée en vigueur au 26.02.2025) / Modif. 2 du 23.09.2026 (Introduction Al. 3bis; entrée en vigueur au 01.10.2026; Modification Al. 4; entrée en vigueur au 01.10.2026)
 [^7]: Loi du 12.09.1984 sur la prévoyance professionnelle de certaines catégories de personnel (BLV 172.45)
 [^8]: Règlement du 21.12.2016 sur les médecins chefs de département, les médecins chefs de service, les médecins cadres, les médecins agréés et les médecins hospitaliers du CHUV (BLV 811.13.1)
