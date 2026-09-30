@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordinance of 18 December 2013 on the Central Visa Information System and the National Visa System (Visa Information System-Ordinance, VISO)"
 short: "VISO"
 lang: "en"
-version: "2026-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20260612/en/xml/fedlex-data-admin-ch-eli-cc-2014-2-20260612-en-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20261001/en/xml/fedlex-data-admin-ch-eli-cc-2014-2-20261001-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Central Visa Information System and the National Visa System
 
 (Visa Information System Ordinance, VISO)
 
-of 18 December 2013 (Last amended on 12 June 2026)
+of 18 December 2013 (Last amended on 1 October 2026)
 
 The Swiss Federal Council,
 
@@ -48,8 +48,8 @@ In this Ordinance:
 - b. *third country*means a state that is neither a member state of the European Union (EU) nor of the European Free Trade Association (EFTA);
 - c. *Schengen state* means a state bound by any one of the Schengen Association Agreements; these agreements are listed in Annex 1 number 1;
 - d. *Dublin state* means a state bound by any one of the Dublin Association Agreements; these agreements are listed in Annex 1 number 2;
-- e.[^4] *terrorist offence* means an offence under Annex 1*a* of the N-SIS Ordinance of 8 March 2013[^5];
-- f.[^6] *other serious offence* means an offence under Annex 1*b* of the N-SIS Ordinance.
+- e.[^4] *terrorist offences and other serious offences* mean the offences listed in Annex 3 to the Schengen Information Exchange Act of 21 March 2025[^5];
+- f.[^6] …
 
 # Chapter 2 National Visa System
 
@@ -322,7 +322,7 @@ The following cantonal and communal authorities may request C-VIS data in accord
 
 The fedpol OAC shall assess whether:
 
-- a. the data are required to prevent, disclose or investigate terrorist or other serious offences;
+- a. the data are required to prevent, disclose or investigate terrorist offences or other serious offences;
 - b. the disclosure of the data is proportionate in the specific case; and
 - c. there is evidence or sufficient reason to believe that the disclosure of the data will contribute to the fulfilment of the purpose pursued.
 
@@ -481,7 +481,7 @@ Data security is governed by Article 32 of the EU VIS Regulation[^76] and by:[^7
 
 <sup>3</sup> On request, it may provide authorities, private individuals or organisations with additional statistics that they require.
 
-<sup>4</sup> In consultation with the Swiss Federal Statistical Office, it may also compile statistics on the C-VIS. The access rights for this purpose are specified in Annex 3 adopted.
+<sup>4</sup> In consultation with the Swiss Federal Statistical Office, it may also compile statistics on the C-VIS. The access rights for this purpose are specified in Annex 3.
 
 <sup>5</sup> The statistics may not permit conclusions to be drawn as to the persons concerned.
 
@@ -799,9 +799,9 @@ Annex 4
 [^1]: SR 142.20
 [^2]: This title was revised on 1 Jan. 2019 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512). The modification has been made throughout the text.
 [^3]: Regulation (EC) No 767/2008 of the European Parliament and of the Council of 9 July 2008 concerning the Visa Information System (VIS) and the exchange of data between member states on short-stay visas (VIS Regulation), OJ L 218 of 13.8.2008, p. 60; last amended by Regulation (EC) No 610/2013, OJ L 182 of 29.6.2013, p. 1.
-[^4]: Inserted by No I of the O of 10 Nov. 2021, in force since 1 May 2022 (AS 2022 735).
-[^5]: SR 362.0
-[^6]: Inserted by No I of the O of 10 Nov. 2021, in force since 1 May 2022 (AS 2022 735).
+[^4]: Inserted by No I of the O of 10 Nov. 2021 (AS 2022 735). Amended by No III 2 of the O of 26 Aug. 2026, in force since 1 Oct. 2026 (AS 2026 444).
+[^5]: SR 362.2
+[^6]: Inserted by No I of the O of 10 Nov. 2021 (AS 2022 735). Repealed by No III 2 of the O of 26 Aug. 2026, with effect from 1 Oct. 2026 (AS 2026 444).
 [^7]: The name of this administrative unit was amended by Art. 16 para. 3 of the Publications O of 17 Nov. 2004 (AS 2004 4937), in force since 1 Jan. 2015. This amendment has been made throughout the text.
 [^8]: See footnote to Art. 2 let. a.
 [^9]: See footnote to Art. 2 let. a.

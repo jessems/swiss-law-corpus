@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordinanza del 18 dicembre 2013 sul sistema centrale d'informazione visti e sul sistema nazionale d'informazione visti (Ordinanza VIS, OVIS)"
 short: "OVIS"
 lang: "it"
-version: "2026-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20260612/it/xml/fedlex-data-admin-ch-eli-cc-2014-2-20260612-it-xml-3.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2014-2-20261001-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul sistema centrale d’informazione visti<br>e sul sistema nazion
 
 (Ordinanza VIS, OVIS)
 
-del 18 dicembre 2013 (Stato 12 giugno 2026)
+del 18 dicembre 2013 (Stato 1° ottobre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -46,8 +46,8 @@ Ai sensi della presente ordinanza s’intende per:
 - b. *Stato terzo:* Stato che non è membro né dell’Unione europea (UE) né dell’Associazione europea di libero scambio (AELS);
 - c. *Stato Schengen:* Stato vincolato da uno degli accordi d’associazione a Schengen; detti accordi figurano all’allegato 1 numero 1;
 - d. *Stato Dublino:* Stato vincolato da uno degli accordi d’associazione a Dublino; detti accordi figurano all’allegato 1 numero 2;
-- e.[^4] *reato di terrorismo*: reato secondo l’allegato 1*a* dell’ordinanza N-SIS dell’8 marzo 2013[^5];
-- f.[^6] *altro reato grave*: reato secondo l’allegato 1*b* dell’ordinanza N-SIS.
+- e.[^4] *reati di terrorismo e altri reati gravi*: i reati elencati nell’allegato 3 della legge del 21 marzo 2025[^5] sullo scambio di informazioni con gli Stati Schengen;
+- f.[^6] …
 
 # Capitolo 2: Sistema nazionale d’informazione visti
 
@@ -139,40 +139,41 @@ Le autorità seguenti possono accedere in rete ai dati del sistema ORBIS per svo
   - 2. l’Ambito direzionale Asilo: nel quadro dell’esame delle domande d’asilo,
   - 3. il Servizio dei fascicoli: ai fini dell’archiviazione,
   - 4. la Sezione informatica e il Servizio delle statistiche: per effettuare le statistiche sui visti,
-  - 5. la Divisione Ammissione Mercato del lavoro: per esaminare le domande sottostanti al diritto in materia di stranieri;
+  - 5. la Divisione Ammissione Mercato del lavoro: per esaminare le domande sottostanti al diritto in materia di stranieri,
+  - 6.[^23] l’unità nazionale ETIAS: per adempiere i compiti che le sono assegnati in virtù dell’articolo 108*c* capoverso 1 LStrI;
 - b. i posti di confine delle polizie cantonali e il Corpo delle guardie di confine: per effettuare i controlli d’identità ed emanare visti eccezionali;
 - c. le rappresentanze svizzere all’estero e la Missione svizzera presso l’ONU a Ginevra: per l’esame delle domande di visto;
 - d. il Segretariato di Stato, la Direzione politica e la Direzione consolare del Dipartimento federale degli affari esteri (DFAE): per l’esame delle richieste di visto e dei ricorsi nella sfera di competenze del DFAE;
-- e. l’Ufficio centrale di compensazione: per l’esame delle domande di prestazioni e per l’assegnazione e la verifica del numero AVS[^23];
+- e. l’Ufficio centrale di compensazione: per l’esame delle domande di prestazioni e per l’assegnazione e la verifica del numero AVS[^24];
 - f.
   presso l’Ufficio federale di polizia (fedpol):
   - 1. il Servizio giuridico: per adottare eventuali misure di respingimento per la salvaguardia della sicurezza interna ed esterna della Svizzera conformemente agli articoli 67 capoverso 4 e 68 capoverso 3 LStrI,
-  - 2.[^24] i servizi incaricati della gestione del sistema di ricerca informatizzato di polizia (RIPOL): per l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL del 26 ottobre 2016[^25],
-  - 3. i servizi competenti in materia di corrispondenza internazionale e la Centrale operativa e d’allarme[^26]: per l’identificazione delle persone in relazione con i compiti nel settore dello scambio intercantonale e internazionale delle informazioni di polizia e per l’esame delle misure di respingimento destinate a salvaguardare la sicurezza interna ed esterna della Svizzera,
+  - 2.[^25] i servizi incaricati della gestione del sistema di ricerca informatizzato di polizia (RIPOL): per l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL del 26 ottobre 2016[^26],
+  - 3. i servizi competenti in materia di corrispondenza internazionale e la Centrale operativa e d’allarme[^27]: per l’identificazione delle persone in relazione con i compiti nel settore dello scambio intercantonale e internazionale delle informazioni di polizia e per l’esame delle misure di respingimento destinate a salvaguardare la sicurezza interna ed esterna della Svizzera,
   - 4.
     i servizi competenti della Polizia giudiziaria federale:
     - – per l’identificazione delle persone nell’ambito dell’assistenza amministrativa e giudiziaria, nell’ambito degli incarichi della polizia di sicurezza e della polizia giudiziaria nonché nell’ambito dello scambio intercantonale e internazionale delle informazioni di polizia
     - – per la verifica dell’idoneità di una persona a beneficiare di un programma di protezione dei testimoni e per stabilire un’analisi dei rischi,
   - 5. il servizio competente in materia di documenti d’identità e di ricerche di persone scomparse: per le ricerche concernenti la dimora di queste persone,
   - 6. il servizio incaricato della gestione del sistema automatizzato d’identificazione delle impronte digitali (AFIS): per l’identificazione di persone ai sensi dell’articolo 102 capoverso 1 LStrI,
-  - 7. il servizio competente presso l’Ufficio di comunicazione in materia di riciclaggio di denaro: per l’identificazione delle persone e l’accertamento del loro statuto di dimora effettuati nell’ambito dei suoi compiti legali nella lotta contro il riciclaggio di denaro e i reati anteriori, la criminalità organizzata e il finanziamento del terrorismo di cui all’articolo 23 della legge del 10 ottobre 1997[^27] sul riciclaggio di denaro;
-- g.[^28] le autorità migratorie cantonali e comunali e le autorità cantonali e comunali di polizia: per l’adempimento dei loro compiti in materia di stranieri;
+  - 7. il servizio competente presso l’Ufficio di comunicazione in materia di riciclaggio di denaro: per l’identificazione delle persone e l’accertamento del loro statuto di dimora effettuati nell’ambito dei suoi compiti legali nella lotta contro il riciclaggio di denaro e i reati anteriori, la criminalità organizzata e il finanziamento del terrorismo di cui all’articolo 23 della legge del 10 ottobre 1997[^28] sul riciclaggio di denaro;
+- g.[^29] le autorità migratorie cantonali e comunali e le autorità cantonali e comunali di polizia: per l’adempimento dei loro compiti in materia di stranieri;
 - h. gli uffici di stato civile e le loro autorità di vigilanza nonché l’Ufficio federale dello stato civile: per l’esame della regolarità del soggiorno in Svizzera dei fidanzati che non sono ancora cittadini svizzeri e per la comunicazione all’autorità competente dell’identità dei fidanzati che non hanno fornito prova del loro soggiorno regolare;
 - i.
   presso l’Ufficio federale di giustizia (UFG):
-  - 1. l’Ambito direzionale Assistenza giudiziaria internazionale: in relazione con procedure di assistenza giudiziaria internazionale ai sensi della legge federale del 20 marzo 1981[^29] sull’assistenza in materia penale,
-  - 2. l’Ambito direzionale Diritto privato: in relazione con la procedura retta dalla legge federale del 21 dicembre 2007[^30] sul rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti;
-- j. il Servizio delle attività informative della Confederazione: per l’esame delle misure di respingimento per la salvaguardia della sicurezza interna ed esterna della Svizzera conformemente alla legge federale del 21 marzo 1997[^31] sulle misure per la salvaguardia della sicurezza interna;
+  - 1. l’Ambito direzionale Assistenza giudiziaria internazionale: in relazione con procedure di assistenza giudiziaria internazionale ai sensi della legge federale del 20 marzo 1981[^30] sull’assistenza in materia penale,
+  - 2. l’Ambito direzionale Diritto privato: in relazione con la procedura retta dalla legge federale del 21 dicembre 2007[^31] sul rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti;
+- j. il Servizio delle attività informative della Confederazione: per l’esame delle misure di respingimento per la salvaguardia della sicurezza interna ed esterna della Svizzera conformemente alla legge federale del 21 marzo 1997[^32] sulle misure per la salvaguardia della sicurezza interna;
 - k. il Tribunale amministrativo federale: per l’istruzione dei ricorsi conformemente alla LStrI;
 - l.
   l’Amministrazione federale delle contribuzioni: per l’adempimento dei suoi compiti:
   - 1. nell’ambito della riscossione dell’imposta sul valore aggiunto sulle prestazioni che i contribuenti effettuano a titolo oneroso sul territorio svizzero (imposta sulle prestazioni eseguite sul territorio svizzero) e sull’acquisto di prestazioni di imprese con sede all’estero da parte di beneficiari che si trovano sul territorio svizzero (imposta sull’acquisto) e nell’ambito dell’applicazione dell’imposta preventiva,
   - 2. nell’ambito dell’esecuzione di procedimenti penali e di procedimenti di assistenza amministrativa e giudiziaria;
-- m.[^32]
-  l’Ufficio federale della dogana e della sicurezza dei confini[^33]:
+- m.[^33]
+  l’Ufficio federale della dogana e della sicurezza dei confini[^34]:
   - 1. per l’adempimento dei suoi compiti nell’ambito della riscossione dell’imposta sul valore aggiunto sull’importazione di beni (imposta sull’importazione),
   - 2. per l’identificazione delle persone nell’ambito dell’antifrode doganale;
-- n.[^34] …
+- n.[^35] …
 
 <sup>2</sup> I diritti di accesso sono disciplinati nell’allegato 2.
 
@@ -193,21 +194,22 @@ Le autorità seguenti possono consultare in rete i dati del C-VIS per svolgere i
   - 1. la Divisione Entrata e la Divisione Ammissione Dimora: nel quadro dei loro compiti legati al settore dei visti,
   - 2. le sezioni Dublino nonché i collaboratori incaricati di esaminare le domande d’asilo nei Centri di registrazione e procedura: al fine di determinare lo Stato Dublino responsabile per l’esame di una domanda d’asilo,
   - 3. l’Ambito direzionale Asilo: in vista dell’esame delle domande d’asilo in merito alle quali la Svizzera è chiamata a decidere,
-  - 4. il Servizio delle statistiche: per effettuare le statistiche sui visti conformemente all’articolo 17 del regolamento VIS UE[^35],
-  - 5.[^36] la Divisione Identificazione e controlli di sicurezza: per adempiere i compiti nel quadro degli accertamenti secondo il regolamento (UE) 2024/1356[^37],
-  - 6. [^38] l’Ambito direzionale Centri federali d’asilo: per adempiere i compiti nel quadro degli accertamenti secondo il regolamento (UE) 2024/1356;
+  - 4. il Servizio delle statistiche: per effettuare le statistiche sui visti conformemente all’articolo 17 del regolamento VIS UE[^36],
+  - 5.[^37] la Divisione Identificazione e controlli di sicurezza: per adempiere i compiti nel quadro degli accertamenti secondo il regolamento (UE) 2024/1356[^38],
+  - 6. [^39] l’Ambito direzionale Centri federali d’asilo: per adempiere i compiti nel quadro degli accertamenti secondo il regolamento (UE) 2024/1356,
+  - 7.[^40] l’unità nazionale ETIAS: per adempiere i compiti che le sono assegnati in virtù dell’articolo 108*c* capoverso 1 LStrI;
 - b. i posti di confine delle polizie cantonali e il Corpo delle guardie di confine: per emanare visti eccezionali;
 - c. le rappresentanze svizzere all’estero e la missione svizzera presso l’ONU a Ginevra: per procedere all’esame delle domande di visto;
 - d. il Segretariato di Stato, la Direzione consolare e la Direzione politica del DFAE: per l’esame delle richieste di visto nella sfera di competenze del DFAE;
-- e.[^39]
+- e.[^41]
   il Corpo delle guardie di confine e le autorità cantonali e comunali di polizia competenti:
   - 1. per effettuare il controllo alle frontiere esterne dello spazio Schengen e sul territorio svizzero,
   - 2. per procedere alla verifica dell’identità del titolare del visto, esaminare l’autenticità del visto o verificare se sono adempite le condizioni d’entrata o di soggiorno sul territorio svizzero,
   - 3. per identificare le persone non detentrici di un visto che non adempiono o non adempiono più le condizioni d’entrata o di soggiorno sul territorio svizzero;
 - f. le autorità migratorie cantonali e i Comuni ai quali i Cantoni hanno delegato le loro competenze: per svolgere i loro compiti in materia di visti;
-- g.[^40] le autorità di polizia cantonali, l’Ufficio federale della dogana e della sicurezza dei confini nonché le autorità migratorie cantonali: per adempiere i compiti nel quadro degli accertamenti secondo il regolamento (UE) 2024/1356.
+- g.[^42] le autorità di polizia cantonali, l’Ufficio federale della dogana e della sicurezza dei confini nonché le autorità migratorie cantonali: per adempiere i compiti nel quadro degli accertamenti secondo il regolamento (UE) 2024/1356.
 
-<sup>2</sup> In qualità di punto d’accesso centrale, la Centrale operativa e d’allarme di fedpol (COA fedpol[^41]) può consultare in rete i dati del C-VIS (art. 20).
+<sup>2</sup> In qualità di punto d’accesso centrale, la Centrale operativa e d’allarme di fedpol (COA fedpol[^43]) può consultare in rete i dati del C-VIS (art. 20).
 
 <sup>3</sup> I diritti di consultazione sono disciplinati nell’allegato 3.
 
@@ -217,7 +219,7 @@ Le autorità seguenti possono consultare in rete i dati del C-VIS per svolgere i
 
 <sup>1</sup>
 
-La consultazione del C-VIS ai fini dell’esame delle domande di visto e delle relative decisioni è effettuata conformemente all’articolo 15 paragrafo 2 del regolamento VIS UE[^42], in base a uno o più dei dati seguenti:
+La consultazione del C-VIS ai fini dell’esame delle domande di visto e delle relative decisioni è effettuata conformemente all’articolo 15 paragrafo 2 del regolamento VIS UE[^44], in base a uno o più dei dati seguenti:
 
 - a. numero della domanda;
 - b. nome, cognome, cognome alla nascita (cognome anteriore), sesso nonché data, luogo e Paese di nascita;
@@ -230,7 +232,7 @@ La consultazione del C-VIS ai fini dell’esame delle domande di visto e delle r
 
 ###### Art. 13 Consultazione ai fini del controllo alle frontiere esterne Schengen o sul territorio svizzero
 
-<sup>1</sup> La consultazione del C-VIS ai fini del controllo presso i valichi delle frontiere esterne dello spazio Schengen per verificare l’identità del titolare del visto, l’autenticità del visto e l’adempimento delle condizioni d’entrata nello spazio Schengen si svolge in base al numero della vignetta di visto e delle impronte digitali del titolare del visto, conformemente all’articolo 18 paragrafo 1 del regolamento VIS UE[^43].
+<sup>1</sup> La consultazione del C-VIS ai fini del controllo presso i valichi delle frontiere esterne dello spazio Schengen per verificare l’identità del titolare del visto, l’autenticità del visto e l’adempimento delle condizioni d’entrata nello spazio Schengen si svolge in base al numero della vignetta di visto e delle impronte digitali del titolare del visto, conformemente all’articolo 18 paragrafo 1 del regolamento VIS UE[^45].
 
 <sup>2</sup> Se la ricerca dà un risultato positivo, l’autorità può consultare i dati delle categorie I, II e V–VII menzionati nell’allegato 3 conformemente all’articolo 18 paragrafo 4 del regolamento VIS UE.
 
@@ -242,7 +244,7 @@ La consultazione del C-VIS ai fini dell’esame delle domande di visto e delle r
 
 <sup>1</sup>
 
-Può essere effettuata una consultazione in base alle sole impronte digitali figuranti nel C-VIS, conformemente all’articolo 20 paragrafo 1 del regolamento VIS UE[^44], se:
+Può essere effettuata una consultazione in base alle sole impronte digitali figuranti nel C-VIS, conformemente all’articolo 20 paragrafo 1 del regolamento VIS UE[^46], se:
 
 - a. la verifica del titolare di un visto secondo l’articolo 13 non dà esito;
 - b. sussistono dubbi circa l’identità del titolare o circa l’autenticità del visto o del documento di viaggio;
@@ -261,11 +263,11 @@ Se la consultazione in base alle impronte digitali non dà esito oppure se le im
 
 ###### Art. 15 Consultazione al fine di determinare lo Stato Dublino competente
 
-<sup>1</sup> La consultazione del C-VIS al fine di determinare lo Stato Dublino competente secondo gli articoli 12 e 34 del regolamento (UE) n. 604/2013[^45] (regolamento Dublino) è effettuata in base alle impronte digitali del richiedente l’asilo.
+<sup>1</sup> La consultazione del C-VIS al fine di determinare lo Stato Dublino competente secondo gli articoli 12 e 34 del regolamento (UE) n. 604/2013[^47] (regolamento Dublino) è effettuata in base alle impronte digitali del richiedente l’asilo.
 
 <sup>2</sup> Se la consultazione in base alle impronte digitali non dà esito o se le impronte digitali non sono utilizzabili, può essere effettuata una consultazione secondo la procedura di cui all’articolo 14 capoversi 2 e 3.
 
-<sup>3</sup> Se la ricerca dà un risultato positivo e se è stato rilasciato o prorogato un visto con data di scadenza non anteriore di oltre sei mesi alla data della domanda d’asilo, i dati delle categorie I, II, VI e VII menzionati nell’allegato 3 possono essere consultati conformemente all’articolo 21 paragrafo 2 del regolamento VIS UE[^46].
+<sup>3</sup> Se la ricerca dà un risultato positivo e se è stato rilasciato o prorogato un visto con data di scadenza non anteriore di oltre sei mesi alla data della domanda d’asilo, i dati delle categorie I, II, VI e VII menzionati nell’allegato 3 possono essere consultati conformemente all’articolo 21 paragrafo 2 del regolamento VIS UE[^48].
 
 <sup>4</sup> Possono essere consultate unicamente le domande correlate a motivo dell’appartenenza dei richiedenti alla medesima famiglia.
 
@@ -275,7 +277,7 @@ Se la consultazione in base alle impronte digitali non dà esito oppure se le im
 
 <sup>2</sup> Se la consultazione in base alle impronte digitali non dà esito o se le impronte digitali non sono utilizzabili, può essere effettuata una consultazione secondo la procedura di cui all’articolo 14 capoversi 2 e 3.
 
-<sup>3</sup> Se la consultazione dà un risultato positivo e se è stato rilasciato un visto, i dati delle categorie I, II e V–VII menzionati nell’allegato 3 possono essere consultati conformemente all’articolo 22 paragrafo 2 del regolamento VIS UE[^47].
+<sup>3</sup> Se la consultazione dà un risultato positivo e se è stato rilasciato un visto, i dati delle categorie I, II e V–VII menzionati nell’allegato 3 possono essere consultati conformemente all’articolo 22 paragrafo 2 del regolamento VIS UE[^49].
 
 <sup>4</sup> Possono essere consultate unicamente le domande correlate a motivo dell’appartenenza dei richiedenti alla medesima famiglia e i fascicoli correlati di un medesimo richiedente.
 
@@ -283,7 +285,7 @@ Se la consultazione in base alle impronte digitali non dà esito oppure se le im
 
 ###### Art. 17 Autorità federali autorizzate a chiedere dati
 
-Le autorità federali seguenti possono chiedere dati del C-VIS in virtù dell’articolo 109a capoverso 3 lettere a–c LStrI:
+Nel quadro dei loro compiti legali, i servizi seguenti delle autorità federali di cui all’articolo 109*a* capoverso 3 lettere a–d ed e LStrI possono chiedere dati del C-VIS alla COA fedpol per prevenire, individuare e investigare reati di terrorismo o altri reati gravi:[^50]
 
 - a.
   presso fedpol:
@@ -299,10 +301,11 @@ Le autorità federali seguenti possono chiedere dati del C-VIS in virtù dell’
   - 5. la coordinazione Lotta all’estremismo,
   - 6. la coordinazione Non-proliferazione,
   - 7. l’ambito Servizio degli stranieri;
-- c.[^48]
+- c.[^51]
   presso il Ministero pubblico della Confederazione:
-  - 1. il servizio Esecuzione delle sentenze: per l’esecuzione delle decisioni delle autorità penali della Confederazione, se la competenza non spetta ai Cantoni, in particolare in applicazione dell’articolo 82 capoverso 1 dell’ordinanza del 24 ottobre 2007[^49] sull’ammissione, il soggiorno e l’attività lucrativa,
-  - 2. le divisioni Protezione dello Stato e organizzazioni criminali, Criminalità economica, Assistenza giudiziaria, Terrorismo, Diritto penale internazionale e Cybercriminalità che conducono i procedimenti a Berna e presso le filiali di Losanna, Lugano e Zurigo: per l’indagine e l’accusa in caso di reati che sottostanno alla giurisdizione federale secondo gli articoli 23 e 24 del codice di procedura penale[^50] o secondo leggi federali speciali.
+  - 1.[^52] il settore Esecuzione delle sentenze: per l’esecuzione delle decisioni delle autorità penali della Confederazione, se la competenza non spetta ai Cantoni, in particolare in applicazione dell’articolo 82 capoverso 1 dell’ordinanza del 24 ottobre 2007[^53] sull’ammissione, il soggiorno e l’attività lucrativa,
+  - 2. le divisioni Protezione dello Stato e organizzazioni criminali, Criminalità economica, Assistenza giudiziaria, Terrorismo, Diritto penale internazionale e Cybercriminalità che conducono i procedimenti a Berna e presso le filiali di Losanna, Lugano e Zurigo: per l’indagine e l’accusa in caso di reati che sottostanno alla giurisdizione federale secondo gli articoli 23 e 24 del codice di procedura penale[^54] o secondo leggi federali speciali;
+- d.[^55] presso l’Ufficio federale della dogana e della sicurezza dei confini: i collaboratori addetti al perseguimento penale.
 
 ###### Art. 18 Autorità cantonali e comunali autorizzate a chiedere dati
 
@@ -314,13 +317,13 @@ Le autorità cantonali e comunali seguenti possono chiedere dati del C-VIS in vi
 
 ###### Art. 19 Procedura per l’ottenimento dei dati
 
-<sup>1</sup> Le autorità di cui agli articoli 17 e 18 presentano alla COA fedpol, per via cartacea o elettronica, una domanda motivata d’accesso ai dati del C‑VIS e il risultato della consultazione del CIR.[^51]
+<sup>1</sup> Le autorità di cui agli articoli 17 e 18 presentano alla COA fedpol, per via cartacea o elettronica, una domanda motivata d’accesso ai dati del C‑VIS e il risultato della consultazione del CIR.[^56]
 
 <sup>2</sup> In caso d’urgenza eccezionale, un’autorità può presentare una domanda anche oralmente. La COA fedpol tratta immediatamente la domanda e verifica successivamente se sono adempite tutte le condizioni di cui all’articolo 20 e se si trattava effettivamente di un caso d’urgenza eccezionale. La verifica ulteriore è effettuata immediatamente dopo il trattamento della domanda.
 
 <sup>3</sup> Fedpol disciplina le modalità procedurali in un regolamento sul trattamento.
 
-###### Art. 20[^52] Condizioni per l’ottenimento dei dati
+###### Art. 20[^57] Condizioni per l’ottenimento dei dati
 
 La COA fedpol verifica se:
 
@@ -330,13 +333,13 @@ La COA fedpol verifica se:
 
 ###### Art. 21 Consultazione e trasmissione dei dati
 
-<sup>1</sup> Se sono adempite le condizioni di cui all’articolo 20, la COA fedpol consulta i dati del C-VIS. La consultazione può essere effettuata unicamente per mezzo dei dati di cui all’articolo 5 paragrafo 2 della decisione 2008/633/GAI[^53] (decisione VIS UE) e conformemente ai diritti di accesso definiti all’allegato 3.
+<sup>1</sup> Se sono adempite le condizioni di cui all’articolo 20, la COA fedpol consulta i dati del C-VIS. La consultazione può essere effettuata unicamente per mezzo dei dati di cui all’articolo 5 paragrafo 2 della decisione 2008/633/GAI[^58] (decisione VIS UE) e conformemente ai diritti di accesso definiti all’allegato 3.
 
 <sup>2</sup> Se la consultazione dà un risultato positivo, la COA fedpol trasmette all’autorità in modo sicuro i dati di cui all’articolo 5 paragrafo 3 della decisione VIS UE.
 
 ###### Art. 22 Scambio di dati con Stati dell’UE nei cui confronti non è entrato in vigore il regolamento VIS UE
 
-<sup>1</sup> Gli Stati membri dell’UE nei cui confronti non è ancora entrato in vigore il regolamento VIS UE[^54] possono rivolgere le loro domande per l’ottenimento di dati del C-VIS sia direttamente alla COA fedpol, tramite linee di trasmissione sicure per la corrispondenza in materia di polizia giudiziaria, sia alle altre autorità di cui agli articoli 17 e 18.
+<sup>1</sup> Gli Stati membri dell’UE nei cui confronti non è ancora entrato in vigore il regolamento VIS UE[^59] possono rivolgere le loro domande per l’ottenimento di dati del C-VIS sia direttamente alla COA fedpol, tramite linee di trasmissione sicure per la corrispondenza in materia di polizia giudiziaria, sia alle altre autorità di cui agli articoli 17 e 18.
 
 <sup>2</sup> La COA fedpol esamina le domande e vi risponde.
 
@@ -346,25 +349,25 @@ La COA fedpol verifica se:
 
 # Capitolo 4: Consultazione di altre banche dati e VIS Mail
 
-###### Art. 23[^55] Consultazione di altre banche dati
+###### Art. 23[^60] Consultazione di altre banche dati
 
 Al deposito di una domanda di visto, in ORBIS è avviata automaticamente una consultazione nelle banche dati seguenti, sempreché l’utente sia autorizzato ad accedervi:
 
-- a. il sistema d’informazione centrale sulla migrazione (SIMIC) previsto dall’ordinanza SIMIC del 12 aprile 2006[^56];
-- b. il sistema RIPOL previsto dall’ordinanza RIPOL del 26 ottobre 2016[^57];
-- c. il sistema d’informazione Schengen (SIS) previsto dall’ordinanza N-SIS dell’8 marzo 2013[^58];
-- d. la banca dati Automated Search Facility di Interpol (ASF-Interpol) prevista dall’ordinanza Interpol del 21 giugno 2013[^59];
-- e. il sistema di ingressi/uscite previsto dall’ordinanza del 10 novembre 2021[^60] sul sistema di ingressi/uscite.
+- a. il sistema d’informazione centrale sulla migrazione (SIMIC) previsto dall’ordinanza SIMIC del 12 aprile 2006[^61];
+- b. il sistema RIPOL previsto dall’ordinanza RIPOL del 26 ottobre 2016[^62];
+- c. il sistema d’informazione Schengen (SIS) previsto dall’ordinanza N-SIS dell’8 marzo 2013[^63];
+- d. la banca dati Automated Search Facility di Interpol (ASF-Interpol) prevista dall’ordinanza Interpol del 21 giugno 2013[^64];
+- e. il sistema di ingressi/uscite previsto dall’ordinanza del 10 novembre 2021[^65] sul sistema di ingressi/uscite.
 
 ###### Art. 24 VIS Mail
 
 Le autorità federali e cantonali competenti per i visti, nonché le autorità comunali cui tali competenze sono state delegate, possono utilizzare VIS Mail per comunicare i tipi d’informazione seguenti:
 
-- a. i messaggi connessi alla cooperazione consolare concernenti la domanda di visto nonché i messaggi relativi alle domande di trasmissione di documenti legati alla domanda di visto o di copie elettroniche di tali documenti secondo l’articolo 16 paragrafo 3 del regolamento VIS UE[^61];
+- a. i messaggi connessi alla cooperazione consolare concernenti la domanda di visto nonché i messaggi relativi alle domande di trasmissione di documenti legati alla domanda di visto o di copie elettroniche di tali documenti secondo l’articolo 16 paragrafo 3 del regolamento VIS UE[^66];
 - b. i messaggi relativi a dati inesatti figuranti nel C-VIS secondo l’articolo 24 paragrafo 2 del regolamento VIS UE;
 - c. l’informazione, secondo l’articolo 25 paragrafo 2 del regolamento VIS UE, che un richiedente ha acquisito la cittadinanza di uno Stato Schengen;
-- d.[^62] le richieste di consultazione e le risposte relative alla consultazione preliminare delle autorità centrali incaricate dei visti secondo l’articolo 22 paragrafo 1 del codice dei visti e l’articolo 16 paragrafo 2 del regolamento VIS UE;
-- e.[^63] le informazioni sui visti rilasciati dai consolati secondo l’articolo 31 paragrafo 1 del codice dei visti e l’articolo 16 paragrafo 3 del regolamento VIS UE a cittadini di determinati Stati di provenienza o a determinate categorie di cittadini.
+- d.[^67] le richieste di consultazione e le risposte relative alla consultazione preliminare delle autorità centrali incaricate dei visti secondo l’articolo 22 paragrafo 1 del codice dei visti e l’articolo 16 paragrafo 2 del regolamento VIS UE;
+- e.[^68] le informazioni sui visti rilasciati dai consolati secondo l’articolo 31 paragrafo 1 del codice dei visti e l’articolo 16 paragrafo 3 del regolamento VIS UE a cittadini di determinati Stati di provenienza o a determinate categorie di cittadini.
 
 # Capitolo 5: Protezione dei dati, sicurezza dei dati e vigilanza
 
@@ -408,9 +411,9 @@ Se una persona acquisisce la cittadinanza svizzera:
 
 ###### Art. 29 Conservazione dei dati provenienti dal C-VIS
 
-<sup>1</sup> Se necessario, in un caso individuale, taluni dati del C-VIS possono essere conservati nel SIMIC, in ORBIS, nel sistema d’informazione RUMACA del Corpo delle guardie di confine o in un sistema d’informazione analogo delle polizie cantonali e comunali, per una durata limitata al trattamento del caso in esame, conformemente all’articolo 30 del regolamento VIS UE[^64].[^65]
+<sup>1</sup> Se necessario, in un caso individuale, taluni dati del C-VIS possono essere conservati nel SIMIC, in ORBIS, nel sistema d’informazione RUMACA del Corpo delle guardie di confine o in un sistema d’informazione analogo delle polizie cantonali e comunali, per una durata limitata al trattamento del caso in esame, conformemente all’articolo 30 del regolamento VIS UE[^69].[^70]
 
-<sup>2</sup> Le autorità di cui agli articoli 17 e 18 sono tenute a distruggere immediatamente i dati che hanno ottenuto dalla COA fedpol, a meno che siano necessari ai fini della decisione VIS UE[^66]. I dati sono distrutti non appena cessano di essere utili.
+<sup>2</sup> Le autorità di cui agli articoli 17 e 18 sono tenute a distruggere immediatamente i dati che hanno ottenuto dalla COA fedpol, a meno che siano necessari ai fini della decisione VIS UE[^71]. I dati sono distrutti non appena cessano di essere utili.
 
 <sup>3</sup> L’utilizzo di dati non conforme ai capoversi 1 e 2 costituisce un utilizzo fraudolento di dati ai sensi dell’articolo 120*d* LStrI.
 
@@ -420,7 +423,7 @@ Se una persona acquisisce la cittadinanza svizzera:
 
 <sup>2</sup>
 
-In un caso individuale, i dati seguenti del C-VIS relativi a una persona possono essere comunicati a uno Stato terzo o a un’organizzazione internazionale ai sensi dell’allegato del regolamento VIS UE[^67] per dimostrare l’identità di un cittadino di uno Stato terzo, anche ai fini del ritorno, se sono adempite le condizioni dell’articolo 31 del regolamento VIS UE:
+In un caso individuale, i dati seguenti del C-VIS relativi a una persona possono essere comunicati a uno Stato terzo o a un’organizzazione internazionale ai sensi dell’allegato del regolamento VIS UE[^72] per dimostrare l’identità di un cittadino di uno Stato terzo, anche ai fini del ritorno, se sono adempite le condizioni dell’articolo 31 del regolamento VIS UE:
 
 - a. nome, cognome, cognome alla nascita, sesso nonché data, luogo e Paese di nascita;
 - b. cittadinanza attuale e cittadinanza alla nascita;
@@ -434,7 +437,7 @@ In un caso individuale, i dati seguenti del C-VIS relativi a una persona possono
 
 ###### Art. 31 Diritto d’accesso, di rettifica e di cancellazione dei dati
 
-<sup>1</sup> Se una persona fa valere il proprio diritto d’accesso ai dati registrati in ORBIS o nel C-VIS deve presentare alla SEM una domanda nella forma prevista dall’articolo 16 dell’ordinanza del 31 agosto 2022<sup>[^68]</sup> sulla protezione dei dati (OPDa). La pretesa di altri diritti da parte della persona interessata è retta dall’articolo 41 della legge federale del 25 settembre 2020[^69] sulla protezione dei dati.[^70]
+<sup>1</sup> Se una persona fa valere il proprio diritto d’accesso ai dati registrati in ORBIS o nel C-VIS deve presentare alla SEM una domanda nella forma prevista dall’articolo 16 dell’ordinanza del 31 agosto 2022<sup>[^73]</sup> sulla protezione dei dati (OPDa). La pretesa di altri diritti da parte della persona interessata è retta dall’articolo 41 della legge federale del 25 settembre 2020[^74] sulla protezione dei dati.[^75]
 
 <sup>2</sup> La SEM tratta la domanda di diritto d’accesso d’intesa con l’autorità che ha registrato i dati in ORBIS o con lo Stato che ha trasferito i dati nel C-VIS.
 
@@ -450,11 +453,11 @@ In un caso individuale, i dati seguenti del C-VIS relativi a una persona possono
 
 <sup>1</sup>
 
-Al momento di rilevare i dati personali del richiedente, compresi i dati biometrici, questi è informato per scritto:[^71]
+Al momento di rilevare i dati personali del richiedente, compresi i dati biometrici, questi è informato per scritto:[^76]
 
-- a.[^72] dell’identità e dei dati di contatto del titolare del trattamento;
+- a.[^77] dell’identità e dei dati di contatto del titolare del trattamento;
 - b. delle finalità del trattamento dei dati in ORBIS e nel C-VIS;
-- c.[^73] dei destinatari o delle categorie di destinatari ai quali sono comunicati dati personali;
+- c.[^78] dei destinatari o delle categorie di destinatari ai quali sono comunicati dati personali;
 - d. della durata di conservazione dei dati in ORBIS e nel C-VIS;
 - e. del carattere obbligatorio della registrazione dei dati per l’esame della domanda;
 - f. dell’esistenza del diritto d’accesso, di rettifica e di cancellazione dei dati, delle procedure da seguire per esercitare tali diritti, delle coordinate dell’Incaricato federale della protezione dei dati e della trasparenza (IFPDT).
@@ -463,17 +466,17 @@ Al momento di rilevare i dati personali del richiedente, compresi i dati biometr
 
 ###### Art. 33 Risarcimento danni
 
-La responsabilità in caso di danni legati alla gestione di ORBIS è retta dalla legge del 14 marzo 1958[^74] sulla responsabilità, in particolare dagli articoli 19*a*–19*c*, che si applicano per analogia.
+La responsabilità in caso di danni legati alla gestione di ORBIS è retta dalla legge del 14 marzo 1958[^79] sulla responsabilità, in particolare dagli articoli 19*a*–19*c*, che si applicano per analogia.
 
 ## Sezione 3: Sicurezza dei dati, consulenza in materia di protezione dei dati e vigilanza sul trattamento dei dati
 
 ###### Art. 34 Sicurezza dei dati
 
-La sicurezza dei dati è retta dall’articolo 32 del regolamento VIS UE[^75] e da:[^76]
+La sicurezza dei dati è retta dall’articolo 32 del regolamento VIS UE[^80] e da:[^81]
 
-- a. [^77] l’OPDa[^78];
-- b.[^79] l’ordinanza dell’8 novembre 2023[^80]<sup></sup>sulla sicurezza delle informazioni;
-- c.[^81] …
+- a. [^82] l’OPDa[^83];
+- b.[^84] l’ordinanza dell’8 novembre 2023[^85]<sup></sup>sulla sicurezza delle informazioni;
+- c.[^86] …
 
 ###### Art. 35 Statistiche
 
@@ -489,7 +492,7 @@ La sicurezza dei dati è retta dall’articolo 32 del regolamento VIS UE[^75] e 
 
 ###### Art. 36 Consulenza in materia di protezione dei dati
 
-<sup>1</sup> Il consulente per la protezione dei dati del DFGP contribuisce a far rispettare le prescrizioni sulla protezione dei dati. Coordina con gli uffici coinvolti l’esecuzione dei compiti di cui al capoverso 2.[^82]
+<sup>1</sup> Il consulente per la protezione dei dati del DFGP contribuisce a far rispettare le prescrizioni sulla protezione dei dati. Coordina con gli uffici coinvolti l’esecuzione dei compiti di cui al capoverso 2.[^87]
 
 <sup>2</sup>
 
@@ -507,13 +510,13 @@ I consulenti per la protezione dei dati degli uffici coinvolti, ciascuno nel pro
 
 <sup>2</sup> Nell’esercizio delle proprie funzioni, l’IFPDT coopera con il Garante europeo della protezione dei dati; per quest’ultimo funge da referente nazionale.
 
-<sup>3</sup> L’IFPDT è l’autorità nazionale secondo l’articolo 41 paragrafo 1 del regolamento VIS UE[^83] e gli articoli 8 paragrafo 5 e 11 della decisione VIS UE[^84]. Gli incombono i compiti definiti in tali articoli.
+<sup>3</sup> L’IFPDT è l’autorità nazionale secondo l’articolo 41 paragrafo 1 del regolamento VIS UE[^88] e gli articoli 8 paragrafo 5 e 11 della decisione VIS UE[^89]. Gli incombono i compiti definiti in tali articoli.
 
 # Capitolo 6: Disposizioni finali
 
 ###### Art. 38 Abrogazione di un altro atto normativo
 
-L’ordinanza VIS del 6 luglio 2011[^85] è abrogata.
+L’ordinanza VIS del 6 luglio 2011[^90] è abrogata.
 
 ###### Art. 39 Modifica di un altro atto normativo
 
@@ -533,22 +536,22 @@ Allegato 1
 
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-- a. Accordo del 26 ottobre 2004[^86] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
-- b. Accordo del 26 ottobre 2004[^87] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. Convenzione del 22 settembre 2011[^88] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’*acquis* di Schengen;
-- d. Accordo del 17 dicembre 2004[^89] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- e. Accordo del 28 aprile 2005[^90] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- f. Protocollo del 28 febbraio 2008[^91] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen*.*
+- a. Accordo del 26 ottobre 2004[^91] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+- b. Accordo del 26 ottobre 2004[^92] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. Convenzione del 22 settembre 2011[^93] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’*acquis* di Schengen;
+- d. Accordo del 17 dicembre 2004[^94] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- e. Accordo del 28 aprile 2005[^95] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- f. Protocollo del 28 febbraio 2008[^96] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen*.*
 
 ## 2. Accordi d’associazione a Dublino
 
 Gli accordi di associazione alla normativa di Dublino comprendono:
 
-- a. Accordo del 26 ottobre 2004[^92] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera;
-- b. Accordo del 17 dicembre 2004[^93] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- c. Protocollo del 28 febbraio 2008[^94] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
-- d. Protocollo del 28 febbraio 2008[^95] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
-- e. Protocollo del 27 giugno 2019[^96] tra la Confederazione Svizzera, l’Unione europea e il Principato del Liechtenstein dell’Accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera riguardante l’accesso a Eurodac a fini di contrasto.
+- a. Accordo del 26 ottobre 2004[^97] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera;
+- b. Accordo del 17 dicembre 2004[^98] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. Protocollo del 28 febbraio 2008[^99] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- d. Protocollo del 28 febbraio 2008[^100] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- e. Protocollo del 27 giugno 2019[^101] tra la Confederazione Svizzera, l’Unione europea e il Principato del Liechtenstein dell’Accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera riguardante l’accesso a Eurodac a fini di contrasto.
 
 Allegato 2
 
@@ -561,7 +564,7 @@ Allegato 2
 Livelli d’accesso:
 
 - A Consultazione in rete
-- B Trattamento e trasferimento dei dati C-VIS conformemente al regolamento VIS UE<sup>[^97]</sup>
+- B Trattamento e trasferimento dei dati C-VIS conformemente al regolamento VIS UE<sup>[^102]</sup>
 - Vuoto Nessun accesso
 
 Unità organizzative:
@@ -578,7 +581,7 @@ Unità organizzative:
 - – CL Collaboratore locale, senza competenza decisionale
 - SEM Segreteria di Stato della migrazione
 - – I Sezione informatica e Servizio delle statistiche, Divisione Ammissione Dimora, Divisione Entrata, Servizio dei fascicoli
-- – II Ambito direzionale Asilo, Divisione Ammissione Mercato del lavoro
+- – II Ambito direzionale Asilo, Divisione Ammissione Mercato del lavoro, collaboratori dell’unità nazionale ETIAS
 - SC Uffici dello stato civile e loro autorità di sorveglianza, nonché l’Ufficio federale di stato civile
 - SIC Servizio delle attività informative della Confederazione
 - TAF Tribunale amministrativo federale: quarta, quinta e sesta corte
@@ -622,7 +625,7 @@ Unità organizzative:
 | Luogo e data della decisione | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Su mandato di rappresentanza di un altro Stato Schengen (sì/no) | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Nome e indirizzo dell’autorità | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Territorio in cui il titolare è autorizzato a viaggiare conformemente al codice dei visti UE[^98] | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
+| Territorio in cui il titolare è autorizzato a viaggiare conformemente al codice dei visti UE[^103] | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Numero d’entrate autorizzate durante il periodo di validità | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Durata di validità del visto: date di inizio e di scadenza | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Categoria di visto | B | A | B | B | A | A | A | A | A | B | A | A | A | A | A | A |
@@ -672,7 +675,7 @@ Unità organizzative:
 | Durata del soggiorno autorizzato dal visto (> 90 giorni) | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
 | Comunicazione dei visti rilasciati | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Fascicolo VIS Mail (avvisi) | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
-| Allegati concernenti il richiedente il visto[^99] | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
+| Allegati concernenti il richiedente il visto[^104] | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
 | Emolumenti e spese | B |  | B | B |  |  |  |  |  | B | B | B |  |  |  |  |
 
 Allegato 3
@@ -692,7 +695,7 @@ Livelli d’accesso:
 
 Unità organizzative:
 
-- COA fedpol Punto d’accesso centrale
+- CO fedpol Punto d’accesso centrale
 - CP Autorità cantonali e comunali di polizia che operano sul territorio svizzero nell’ambito degli incarichi inerenti al diritto in materia di stranieri
 - DFAE Dipartimento federale degli affari esteri (Segreteria di Stato, Direzione consolare e Direzione politica)
 - MIGRA Autorità migratorie cantonali competenti per i visti e Comuni cui tali competenze sono state delegate
@@ -708,7 +711,7 @@ Unità organizzative:
 
 ## C-VIS
 
-| Campi di dati | SEM I <br>statistiche | SEM II <br>visti | SEM III <br>asilo Applicazione <br>del regolamento Dublino UE[^100] | SEM IV <br>asilo Procedura d’asilo | SEM V Centri federali d’asilo | SEM VI Identificazione <br>e controlli <br>di sicurezza | MIGRA e OCF in qualità <br>di autorità rilascianti i visti | OCF controllo frontiere | RSE | DFAE | CP <br>sul <br>territorio <br>svizzero | COA <br>fedpol |
+| Campi di dati | SEM I <br>statistiche | SEM II <br>visti | SEM III <br>asilo Applicazione <br>del regolamento Dublino UE[^105] | SEM IV <br>asilo Procedura d’asilo | SEM V Centri federali d’asilo | SEM VI Identificazione <br>e controlli <br>di sicurezza | MIGRA e OCF in qualità <br>di autorità rilascianti i visti | OCF controllo frontiere | RSE | DFAE | CP <br>sul <br>territorio <br>svizzero | CO <br>fedpol |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | I. Dati relativi al deposito della domanda |  |  |  |  |  |  |  |  |  |  |  |  |
 | Numero della domanda |  | A | A | A | A | A | A | A1 | A | A | A1 | A |
@@ -747,7 +750,7 @@ Unità organizzative:
 | Luogo e data della decisione | A | A |  | A | A | A | A | A | A | A | A | A |
 | Su mandato di rappresentanza di un altro Stato Schengen (sì/no) |  | A | A | A | A | A | A | A | A | A | A | A |
 | Nome e indirizzo dell’autorità | A | A | A | A | A | A | A | A | A | A | A | A |
-| Territorio in cui il titolare del visto è autorizzato a spostarsi conformemente al codice dei visti UE[^101] | A | A |  | A | A | A | A | A | A | A | A | A |
+| Territorio in cui il titolare del visto è autorizzato a spostarsi conformemente al codice dei visti UE[^106] | A | A |  | A | A | A | A | A | A | A | A | A |
 | Numero di entrate autorizzate durante il periodo di validità del visto |  | A |  | A | A | A | A | A | A | A | A | A |
 | Durata di validità del visto: <br>date di inizio e di scadenza |  | A | A | A | A | A | A | A | A | A | A | A |
 | Tipo di visto | A | A | A | A | A | A | A | A | A | A | A | A |
@@ -795,14 +798,14 @@ Allegato 4
 
 # Modifica di un altro atto normativo
 
-…[^102]
+…[^107]
 
 [^1]: RS 142.20
 [^2]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
 [^3]: Regolamento (CE) n. 767/2008 del Parlamento europeo e del Consiglio, del 9 lug. 2008, concernente il sistema di informazione visti (VIS) e lo scambio di dati tra Stati membri sui visti per soggiorni di breve durata (regolamento VIS), GU L 218 del 13.8.2008, pag. 60; modificato da ultimo dal regolamento (UE) n. 610/2013, GU L 182 del 29.6.2013, pag. 1.
-[^4]: Introdotta dalla cifra I dell’O del 10 nov. 2021, in vigore dal 1° mag. 2022 (RU 2021 735).
-[^5]: RS 362.0
-[^6]: Introdotta dalla cifra I dell’O del 10 nov. 2021, in vigore dal 1° mag. 2022 (RU 2021 735).
+[^4]: Introdotta dalla cifra I dell’O del 10 nov. 2021 (RU 2021 735). Nuovo testo giusta la cifra III n. 2 dell’O del 26 ago. 2026, in vigore dal 1° ott. 2026 (RU 2026 444).
+[^5]: RS 362.2
+[^6]: Introdotta dalla cifra I dell’O del 10 nov. 2021 (RU 2021 735). Abrogata dalla cifra III n. 2 dell’O del 26 ago. 2026, con effetto dal 1° ott. 2026 (RU 2026 444).
 [^7]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 [^8]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 [^9]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
@@ -819,83 +822,88 @@ Allegato 4
 [^20]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 [^21]: Introdotto dalla cifra I dell’O del 6 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 221).
 [^22]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 1° gen. 2025 (RU 2014 715).
-[^23]: Nuova espr. giusta l’all. cifra II n. 2 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^24]: Nuovo testo giusta la cifra I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 246).
-[^25]: RS 361.0
-[^26]: Nuova espr. giusta la cifra I cpv. 1 dell’O del 6 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 221). Di detta mod. é tenuto conto in tutto il presente testo.
-[^27]: RS 955.0
-[^28]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 917).
-[^29]: RS 351.1
-[^30]: RS 211.222.32
-[^31]: RS 120
-[^32]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4567).
-[^33]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^34]: Abrogata dalla cifra I dell’O del 21 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4567).
-[^35]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-[^36]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 267).
-[^37]: Regolamento (UE) 2024/1356 del Parlamento europeo e del Consiglio, del 14 mag. 2024, che introduce accertamenti nei confronti dei cittadini di paesi terzi alle frontiere esterne e modifica i regolamenti (CE) n. 767/2008, (UE) 2017/2226, (UE) 2018/1240 e (UE) 2019/817, versione della GU L, 2024/1356, 22.5.2024.
-[^38]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 267).
-[^39]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 917).
-[^40]: Introdotta dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 267).
-[^41]: Nuova espr. giusta la cifra I cpv. 2 dell’O del 6 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 221). Di detta mod. é tenuto conto in tutto il presente testo.
-[^42]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-[^43]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+[^23]: Introdotto dall’all. 3 n. 4 dell’O del 26 ago. 2026 sui sistemi europeo e nazionale di informazione e autorizzazione ai viaggi, in vigore dal 1° ott. 2026 (RU 2026 474).
+[^24]: Nuova espr. giusta l’all. cifra II n. 2 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^25]: Nuovo testo giusta la cifra I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 246).
+[^26]: RS 361.0
+[^27]: Nuova espr. giusta la cifra I cpv. 1 dell’O del 6 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 221). Di detta mod. é tenuto conto in tutto il presente testo.
+[^28]: RS 955.0
+[^29]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 917).
+[^30]: RS 351.1
+[^31]: RS 211.222.32
+[^32]: RS 120
+[^33]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4567).
+[^34]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^35]: Abrogata dalla cifra I dell’O del 21 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4567).
+[^36]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+[^37]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 267).
+[^38]: Regolamento (UE) 2024/1356 del Parlamento europeo e del Consiglio, del 14 mag. 2024, che introduce accertamenti nei confronti dei cittadini di paesi terzi alle frontiere esterne e modifica i regolamenti (CE) n. 767/2008, (UE) 2017/2226, (UE) 2018/1240 e (UE) 2019/817, versione della GU L, 2024/1356, 22.5.2024.
+[^39]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 267).
+[^40]: Introdotto dall’all. 3 n. 4 dell’O del 26 ago. 2026 sui sistemi europeo e nazionale di informazione e autorizzazione ai viaggi, in vigore dal 1° ott. 2026 (RU 2026 474).
+[^41]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 917).
+[^42]: Introdotta dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 267).
+[^43]: Nuova espr. giusta la cifra I cpv. 2 dell’O del 6 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 221). Di detta mod. é tenuto conto in tutto il presente testo.
 [^44]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-[^45]: Regolamento (UE) n. 604/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013, che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un paese terzo o da un apolide (rifusione), nella versione della GU L 180 del 29.6.2013, pag. 30.
+[^45]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
 [^46]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-[^47]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-[^48]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° mag. 2022 (RU 2021 735).
-[^49]: RS 142.201
-[^50]: RS 312.0
-[^51]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 221).
-[^52]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 221).
-[^53]: Decisione 2008/633/GAI del Consiglio, del 23 giu. 2008, relativa all’accesso per la consultazione al sistema di informazione visti (VIS) da parte delle autorità designate degli Stati membri e di Europol ai fini della prevenzione, dell’individuazione e dell’investigazione di reati di terrorismo e altri reati gravi, nella versione della GU L 218 del 13.8.2008, pag. 129.
-[^54]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-[^55]: Nuovo testo giusta la cifra I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 246).
-[^56]: RS 142.513
-[^57]: RS 361.0
-[^58]: RS 362.0
-[^59]: RS 366.1
-[^60]: RS 142.206
-[^61]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-[^62]: Introdotta dalla cifra I dell’O del 28 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 4235).
-[^63]: Introdotta dalla cifra I dell’O del 28 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 4235).
-[^64]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-[^65]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 917).
-[^66]: Cfr. nota a piè di pagina relativa all’art. 21 cpv. 1.
-[^67]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-[^68]: RS 235.11
-[^69]: RS 235.1
-[^70]: Nuovo testo giusta l’all. 2 cifra II n. 7 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^71]: Nuovo testo giusta l’all. 2 cifra II n. 7 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^72]: Nuovo testo giusta l’all. 2 cifra II n. 7 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^73]: Nuovo testo giusta l’all. 2 cifra II n. 7 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^74]: RS 170.32
-[^75]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-[^76]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 221).
+[^47]: Regolamento (UE) n. 604/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013, che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un paese terzo o da un apolide (rifusione), nella versione della GU L 180 del 29.6.2013, pag. 30.
+[^48]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+[^49]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+[^50]: Nuovo testo giusta l’all. 3 n. 4 dell’O del 26 ago. 2026 sui sistemi europeo e nazionale di informazione e autorizzazione ai viaggi, in vigore dal 1° ott. 2026 (RU 2026 474).
+[^51]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° mag. 2022 (RU 2021 735).
+[^52]: Nuovo testo giusta l’all. 3 n. 4 dell’O del 26 ago. 2026 sui sistemi europeo e nazionale di informazione e autorizzazione ai viaggi, in vigore dal 1° ott. 2026 (RU 2026 474).
+[^53]: RS 142.201
+[^54]: RS 312.0
+[^55]: Introdotta dall’all. 3 n. 4 dell’O del 26 ago. 2026 sui sistemi europeo e nazionale di informazione e autorizzazione ai viaggi, in vigore dal 1° ott. 2026 (RU 2026 474).
+[^56]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 221).
+[^57]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 221).
+[^58]: Decisione 2008/633/GAI del Consiglio, del 23 giu. 2008, relativa all’accesso per la consultazione al sistema di informazione visti (VIS) da parte delle autorità designate degli Stati membri e di Europol ai fini della prevenzione, dell’individuazione e dell’investigazione di reati di terrorismo e altri reati gravi, nella versione della GU L 218 del 13.8.2008, pag. 129.
+[^59]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+[^60]: Nuovo testo giusta la cifra I dell’O del 10 mag. 2023, in vigore dal 15 giu. 2023 (RU 2023 246).
+[^61]: RS 142.513
+[^62]: RS 361.0
+[^63]: RS 362.0
+[^64]: RS 366.1
+[^65]: RS 142.206
+[^66]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+[^67]: Introdotta dalla cifra I dell’O del 28 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 4235).
+[^68]: Introdotta dalla cifra I dell’O del 28 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 4235).
+[^69]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+[^70]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 917).
+[^71]: Cfr. nota a piè di pagina relativa all’art. 21 cpv. 1.
+[^72]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+[^73]: RS 235.11
+[^74]: RS 235.1
+[^75]: Nuovo testo giusta l’all. 2 cifra II n. 7 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^76]: Nuovo testo giusta l’all. 2 cifra II n. 7 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^77]: Nuovo testo giusta l’all. 2 cifra II n. 7 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^78]: RS 235.11
-[^79]: Nuovo testo giusta l’all. 2 cifra II n. 5 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^80]: RS 128.1
-[^81]: Abrogata dall’all. n. 4 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^82]: Nuovo testo giusta la cifra II dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
-[^83]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-[^84]: Cfr. nota a piè di pagina relativa all’art. 21 cpv. 1.
-[^85]: [RU 2011 3861, 4379, 4451]
-[^86]: RS 0.362.31
-[^87]: RS 0.362.1
-[^88]: RS 0.362.11
-[^89]: RS 0.362.32
-[^90]: RS 0.362.33
-[^91]: RS 0.362.311
-[^92]: RS 0.142.392.68
-[^93]: RS 0.362.32
-[^94]: RS 0.142.393.141
-[^95]: RS 0.142.395.141
-[^96]: RS 0.142.392.682
-[^97]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-[^98]: Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1
-[^99]: Allegati in formato pdf (documenti del richiedente il visto, note) che dopo la scansione di tutti i documenti saranno sostituiti da un fascicolo elettronico.
-[^100]: Cfr. nota a piè di pagina relativa all’art. 15 cpv. 1.
-[^101]: Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1.
-[^102]: Le mod. possono essere consultate alla RU 2014 3.
+[^78]: Nuovo testo giusta l’all. 2 cifra II n. 7 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^79]: RS 170.32
+[^80]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+[^81]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 221).
+[^82]: Nuovo testo giusta l’all. 2 cifra II n. 7 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^83]: RS 235.11
+[^84]: Nuovo testo giusta l’all. 2 cifra II n. 5 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^85]: RS 128.1
+[^86]: Abrogata dall’all. n. 4 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^87]: Nuovo testo giusta la cifra II dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
+[^88]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+[^89]: Cfr. nota a piè di pagina relativa all’art. 21 cpv. 1.
+[^90]: [RU 2011 3861, 4379, 4451]
+[^91]: RS 0.362.31
+[^92]: RS 0.362.1
+[^93]: RS 0.362.11
+[^94]: RS 0.362.32
+[^95]: RS 0.362.33
+[^96]: RS 0.362.311
+[^97]: RS 0.142.392.68
+[^98]: RS 0.362.32
+[^99]: RS 0.142.393.141
+[^100]: RS 0.142.395.141
+[^101]: RS 0.142.392.682
+[^102]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+[^103]: Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1
+[^104]: Allegati in formato pdf (documenti del richiedente il visto, note) che dopo la scansione di tutti i documenti saranno sostituiti da un fascicolo elettronico.
+[^105]: Cfr. nota a piè di pagina relativa all’art. 15 cpv. 1.
+[^106]: Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1.
+[^107]: Le mod. possono essere consultate alla RU 2014 3.
