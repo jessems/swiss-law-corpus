@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/495"
 title: "Ordinanza della SEFRI del 16 agosto 2021 sulla formazione professionale di base Impiegata di commercio / Impiegato di commercio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2021-495-20260101-it-xml-4.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2021-495-20261001-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Impiegata di commercio / Impiegato di commercio<br>con attestato federale di capacità (AFC)
 
-del 16 agosto 2021 (Stato 1° gennaio 2026)
+del 16 agosto 2021 (Stato 1° ottobre 2026)
 
 | 68800 | Impiegata di commercio AFC / Impiegato di commercio AFC Kauffrau EFZ/Kaufmann EFZ Employée de commerce CFC / Employé de commerce CFC |
 |---|---|
@@ -549,7 +549,7 @@ Allegato 2
 | 68804 | Ammin. federale |  | 8 | 5 | 3 | 16 |
 | 68805 | Servizi e amministrazione (SA) | Avvocatura | 5 | 5 | 3 | 13 |
 |  |  | altre aziende | 4 | 4 | 2 | 10 |
-| 68806 | Salute |  | 7 | 6 | 3 | 16 |
+| 68806 | Salute |  | 7 | 5 | 4 | 16 |
 | 68807 | Commercio |  | 4 | 4 | 4 | 12 |
 | 68808 | Alberghiero-gastronomico-Turistico |  | 8 | 4 | 4 | 16 |
 | 68809 | Logistica e spedizione internazionale (LSI) |  | 8 | 4 | 4 | 16 |
@@ -583,7 +583,7 @@ Allegato 3
 [^3]: RS 412.101.241
 [^4]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
 [^5]: Il piano del 24 giugno 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A-Z.
-[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 28 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 281).
+[^6]: Nuovo testo giusta la cifra I dell’O della SEFRI del 28 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 281).
 [^7]: [RU 2006 3301; 2014 255, 557]
 [^8]: [RU 2011 5869; 2014 4573; 2017 2553]
 [^9]: Introdotto dalla cifra I dell’O della SEFRI del 5 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 579).

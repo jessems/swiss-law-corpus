@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/495"
 title: "Verordnung des SBFI vom 16. August 2021 über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2021-495-20260101-de-xml-4.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2021-495-20261001-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Kauffrau/Kaufmann <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 16. August 2021 (Stand am 1. Januar 2026)
+vom 16. August 2021 (Stand am 1. Oktober 2026)
 
 | 68800 | Kauffrau EFZ / Kaufmann EFZ Employée de commerce CFC / Employé de commerce CFC Impiegata di commercio AFC / Impiegato di commercio AFC |
 |---|---|
@@ -548,7 +548,7 @@ Anhang 2
 | 68804 | Bundesverwaltung |  | 8 | 5 | 3 | 16 |
 | 68805 | Dienstleistung und Administration (DA) | Advokatur | 5 | 5 | 3 | 13 |
 |  |  | andere Betriebe | 4 | 4 | 2 | 10 |
-| 68806 | Gesundheit |  | 7 | 6 | 3 | 16 |
+| 68806 | Gesundheit |  | 7 | 5 | 4 | 16 |
 | 68807 | Handel |  | 4 | 4 | 4 | 12 |
 | 68808 | Hotel-Gastro-Tourismus |  | 8 | 4 | 4 | 16 |
 | 68809 | Internationale Speditionslogistik (ISL) |  | 8 | 4 | 4 | 16 |
