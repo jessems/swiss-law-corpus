@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/758"
 title: "Loi fédérale du 15 juin 2018 sur les services financiers (LSFin)"
 short: "LSFin"
 lang: "fr"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-2019-758-20240301-fr-xml-4.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2019-758-20261001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les services financiers
 
 (LSFin)
 
-du 15 juin 2018 (État le 1<sup>er</sup> mars 2024)
+du 15 juin 2018 (État le 1<sup>er</sup> octobre 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1037,9 +1037,9 @@ L’organe de médiation publie chaque année un rapport d’activité.
 
 <sup>3</sup> Le tribunal ou le tribunal arbitral compétent tranche les litiges de droit privé entre les prestataires de services financiers ou entre ceux-ci et leurs clients.
 
-###### Art. 88 Échange d’informations
+###### Art. 88[^49] Échange d’informations
 
-La FINMA, l’organisme de surveillance, l’organe d’enregistrement, l’organe de contrôle, l’organe de médiation et le DFF peuvent échanger les informations non accessibles au public dont ils ont besoin pour remplir leurs tâches.
+La FINMA, l’organisme de surveillance, l’organe d’enregistrement, l’organe de contrôle, l’organe de médiation et le DFF peuvent s’échanger tous les renseignements et les documents nécessaires à l’accomplissement de leurs tâches respectives.
 
 # Titre 7 Dispositions pénales
 
@@ -1071,7 +1071,7 @@ Est puni d’une amende de 500 000 francs au plus quiconque, intentionnellement:
 
 ###### Art. 92 Exceptions
 
-Les art. 89 à 91 ne s’appliquent ni aux assujettis au sens de l’art. 3 LFINMA[^49] ni aux personnes qui exercent une activité pour ceux-ci.
+Les art. 89 à 91 ne s’appliquent ni aux assujettis au sens de l’art. 3 LFINMA[^50] ni aux personnes qui exercent une activité pour ceux-ci.
 
 # Titre 8 Dispositions finales
 
@@ -1106,9 +1106,9 @@ Les prescriptions énoncées au titre 3 de la présente loi s’appliquent dans 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur
 
-<sup>3</sup> La présente loi n’entre en vigueur qu’avec la LEFin[^50].
+<sup>3</sup> La présente loi n’entre en vigueur qu’avec la LEFin[^51].
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2020[^51]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2020[^52]
 
 Annexe
 
@@ -1118,7 +1118,7 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^52]
+…[^53]
 
 [^1]: RS 101
 [^2]: FF 2015 8101
@@ -1168,7 +1168,8 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^46]: RS 954.1
 [^47]: RS 272
 [^48]: Nouvelle teneur selon le ch. I 4 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^49]: RS 956.1
-[^50]: RS 954.1
-[^51]: O du 6 nov. 2019 portant dernière mise en vigueur partielle de la loi fédérale sur les établissements financiers (RO 2019 4631).
-[^52]: Les mod. peuvent être consultées au RO 2019 4417.
+[^49]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 26 sept. 2025 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 323; FF 2024 1607).
+[^50]: RS 956.1
+[^51]: RS 954.1
+[^52]: O du 6 nov. 2019 portant dernière mise en vigueur partielle de la loi fédérale sur les établissements financiers (RO 2019 4631).
+[^53]: Les mod. peuvent être consultées au RO 2019 4417.

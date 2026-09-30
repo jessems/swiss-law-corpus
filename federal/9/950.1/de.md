@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/758"
 title: "Bundesgesetz vom 15. Juni 2018 über die Finanzdienstleistungen (Finanzdienstleistungsgesetz, FIDLEG)"
 short: "FIDLEG"
 lang: "de"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20240301/de/xml/fedlex-data-admin-ch-eli-cc-2019-758-20240301-de-xml-4.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2019-758-20261001-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über die Finanzdienstleistungen
 
 (Finanzdienstleistungsgesetz, FIDLEG)
 
-vom 15. Juni 2018 (Stand am 1. März 2024)
+vom 15. Juni 2018 (Stand am 1. Oktober 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 95, 97, 98 und 122 Absatz 1 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrats vom 4. November 2015[^2],
+gestützt auf die Artikel 95, 97, 98 und 122 Absatz 1 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrats vom 4. November 2015[^2],
 
 beschliesst:
 
@@ -1037,9 +1037,9 @@ Die Ombudsstelle veröffentlicht jährlich einen Tätigkeitsbericht.
 
 <sup>3</sup> Privatrechtliche Streitigkeiten zwischen Finanzdienstleistern oder zwischen Finanzdienstleistern und Kundinnen und Kunden entscheidet das zuständige Gericht oder Schiedsgericht.
 
-###### Art. 88 Informationsaustausch
+###### Art. 88[^50] Informationsaustausch
 
-Die FINMA, die Aufsichtsorganisation, die Registrierungsstelle, die Prüfstelle, die Ombudsstelle und das EFD können einander die nicht öffentlich zugänglichen Informationen übermitteln, die sie zur Erfüllung ihrer Aufgaben benötigen.
+Die FINMA, die Aufsichtsorganisation, die Registrierungsstelle, die Prüfstelle, die Ombudsstelle und das EFD können untereinander alle Auskünfte und Unterlagen austauschen, die sie zur Erfüllung ihrer jeweiligen Aufgaben benötigen.
 
 # 7. Titel: Strafbestimmungen
 
@@ -1071,7 +1071,7 @@ Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 
 ###### Art. 92 Ausnahmen
 
-Die Artikel 89–91 gelten nicht für nach Artikel 3 FINMAG[^50] Beaufsichtigte und für Personen, die für sie tätig sind.
+Die Artikel 89–91 gelten nicht für nach Artikel 3 FINMAG[^51] Beaufsichtigte und für Personen, die für sie tätig sind.
 
 # 8. Titel: Schlussbestimmungen
 
@@ -1106,9 +1106,9 @@ Die Vorschriften des 3. Titels dieses Gesetzes gelten nach Ablauf von zwei Jahre
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-<sup>3</sup> Dieses Gesetz tritt nur zusammen mit dem FINIG[^51] in Kraft.
+<sup>3</sup> Dieses Gesetz tritt nur zusammen mit dem FINIG[^52] in Kraft.
 
-Datum des Inkrafttretens: 1. Januar 2020[^52]
+Datum des Inkrafttretens: 1. Januar 2020[^53]
 
 Anhang
 
@@ -1118,7 +1118,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^53]
+…[^54]
 
 [^1]: SR 101
 [^2]: BBl 2015 8901
@@ -1169,7 +1169,8 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^47]: SR 954.1
 [^48]: SR 272
 [^49]: Fassung gemäss Ziff. I 4 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
-[^50]: SR 956.1
-[^51]: SR 954.1
-[^52]: V vom 6. Nov. 2019 über die abschliessende Inkraftsetzung des Finanzinstitutsgesetzes (AS 2019 4631).
-[^53]: Die Änderungen können unter AS 2019 4417 konsultiert werden.
+[^50]: Fassung gemäss Anhang Ziff. 7 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^51]: SR 956.1
+[^52]: SR 954.1
+[^53]: V vom 6. Nov. 2019 über die abschliessende Inkraftsetzung des Finanzinstitutsgesetzes (AS 2019 4631).
+[^54]: Die Änderungen können unter AS 2019 4417 konsultiert werden.
