@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordonnance du DEFR du 21 avril 2011 concernant les dérogations à l'interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale"
 lang: "fr"
-version: "2026-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2011-251-20260601-fr-xml-1.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2011-251-20261001-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DEFR <br>concernant les dérogations à l’interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale
 
-du 21 avril 2011 (État le 1<sup>er</sup> juin 2026)
+du 21 avril 2011 (État le 1<sup>er</sup> octobre 2026)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^1],
 
@@ -263,7 +263,7 @@ Les personnes en formation dans les formations professionnelles initiales suivan
 - a. logisticienne CFC/logisticien CFC avec orientation distribution et stockage;
 - b. logisticienne AFP/logisticien AFP.
 
-<sup>2</sup> Les personnes en formation qui suivent une formation professionnelle initiale de logisticienne CFC/logisticien CFC avec orientation transport sont autorisées à travailler au maximum deux nuits par semaine et au maximum dix nuits par an dès l’âge de 17 ans révolus.
+<sup>2</sup> Les personnes en formation qui suivent une formation professionnelle initiale d’agente de transport ferroviaire CFC / agent de transport ferroviaire CFC sont autorisées à travailler au maximum deux nuits par semaine et au maximum dix nuits par an dès l’âge de 17 ans révolus.[^22]
 
 ###### Art. 12 Technique de la scène
 
@@ -284,9 +284,9 @@ Les dispositions suivantes s’appliquent à l’occupation de personnes en form
 
 ###### Art. 13 Abrogation du droit en vigueur
 
-L’ordonnance du DEFR du 29 mai 2008 concernant les dérogations à l’interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale[^22] est abrogée.
+L’ordonnance du DEFR du 29 mai 2008 concernant les dérogations à l’interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale[^23] est abrogée.
 
-###### Art. 13a[^23] Disposition transitoire relative à la modification du 2 mai 2022
+###### Art. 13a[^24] Disposition transitoire relative à la modification du 2 mai 2022
 
 Les personnes en formation qui ont commencé leur apprentissage avant le 1<sup>er</sup> août 2022 sont soumises à l’ancien droit en ce qui concerne le travail de nuit et du dimanche.
 
@@ -315,5 +315,6 @@ La présente ordonnance entre en vigueur le 15 mai 2011.
 [^19]: Introduit par le ch. I de l’O du DEFR du 29 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3859).
 [^20]: Introduit par le ch. I de l’O du DEFR du 20 mars 2015 (RO 2015 1087). Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2022, en vigueur depuis le 1er août 2022 (RO 2022 308).
 [^21]: Introduit par le ch. I de l’O du DEFR du 2 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1411).
-[^22]: [RO 2008 2473, 2009 1613, 2010 533 1507]
-[^23]: Introduit par le ch. I de l’O du DEFR du 2 mai 2022, en vigueur depuis le 1er août 2022 (RO 2022 308).
+[^22]: Nouvelle teneur selon le ch. I de l’O du DEFR du 19 août 2026, en vigueur depuis le 1er oct. 2026 (RO 2026 442).
+[^23]: [RO 2008 2473, 2009 1613, 2010 533 1507]
+[^24]: Introduit par le ch. I de l’O du DEFR du 2 mai 2022, en vigueur depuis le 1er août 2022 (RO 2022 308).
