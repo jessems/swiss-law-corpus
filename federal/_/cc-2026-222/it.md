@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2026/222"
 title: "Ordinanza del 6 maggio 2026 sull’interoperabilità tra i sistemi d’informazione Schengen/Dublino (O-IOSD)"
 short: "O-IOSD"
 lang: "it"
-version: "2026-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/222/20260612/it/xml/fedlex-data-admin-ch-eli-cc-2026-222-20260612-it-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/222/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2026-222-20261001-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sull’interoperabilità tra i sistemi d’informazione Schengen/D
 
 (O-IOSD)
 
-del 6 maggio 2026 (Stato 12 giugno 2026)
+del 6 maggio 2026 (Stato 1° ottobre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -170,7 +170,8 @@ Se le condizioni di cui all’articolo 22 paragrafo 1 dei regolamenti (UE) 2019/
 Le condizioni per l’accesso completo ai dati dei sistemi d’informazione sottostanti sono rette:
 
 - a. dagli articoli 11 e 12 dell’ordinanza del 10 novembre 2021[^16] sul sistema di ingressi/uscite (OEES);
-- b. dagli articoli 19 e 20 dell’ordinanza VIS del 18 dicembre 2013[^17] (OVIS).
+- b. dagli articoli 19 e 20 dell’ordinanza VIS del 18 dicembre 2013[^17] (OVIS);
+- c.[^18] dall’articolo 7 dell’ordinanza del 26 agosto 2026[^19] sui sistemi europeo e nazionale di informazione e autorizzazione ai viaggi (OETIAS).
 
 <sup>3</sup> Se le condizioni sono adempiute, la COA fedpol mette i dati a disposizione dell’autorità richiedente.
 
@@ -185,9 +186,9 @@ La SEM verbalizza ogni consultazione di dati nel CIR. Il verbale deve contenere 
 - a. la persona che ha effettuato la consultazione e il suo numero utente univoco;
 - b. l’autorità che ha effettuato la consultazione;
 - c. lo scopo della consultazione;
-- d. i sistemi d’informazione Schengen/Dublino consultati;
+- d.[^20] …
 - e. la data e l’ora della consultazione;
-- f. per le consultazioni secondo l’articolo 20 dei regolamenti (UE) 2019/817[^18] e (UE) 2019/818[^19]: il tipo di dati usati per effettuare la consultazione;
+- f. per le consultazioni secondo l’articolo 20 dei regolamenti (UE) 2019/817[^21] e (UE) 2019/818[^22]: il tipo di dati usati per effettuare la consultazione;
 - g. per le consultazioni secondo l’articolo 22 dei regolamenti (UE) 2019/817 e (UE) 2019/818: i dati usati per effettuare la consultazione;
 - h. i risultati della consultazione;
 - i. il numero di incarto nazionale e il sistema d’informazione nazionale di polizia nel quale è usato tale numero.
@@ -200,11 +201,12 @@ La SEM verbalizza ogni consultazione di dati nel CIR. Il verbale deve contenere 
 
 I diritti di consultazione delle autorità tramite l’ESP sono retti:
 
-- a. dall’articolo 10 OEES[^20];
-- b. dall’articolo 11 OVIS[^21];
-- c. dall’articolo 7 dell’ordinanza N-SIS dell’8 marzo 2013[^22].
+- a. dall’articolo 10 OEES[^23];
+- b. dall’articolo 11 OVIS[^24];
+- c. dall’articolo 7 dell’ordinanza N-SIS dell’8 marzo 2013[^25];
+- d.[^26] dall’articolo 6 OETIAS[^27].
 
-<sup>2</sup> L’uso dell’ESP è retto dagli articoli 7 e 9 dei regolamenti (UE) 2019/817[^23] e (UE) 2019/818[^24].
+<sup>2</sup> L’uso dell’ESP è retto dagli articoli 7 e 9 dei regolamenti (UE) 2019/817[^28] e (UE) 2019/818[^29].
 
 ###### Art. 18 Risposta dell’ESP
 
@@ -231,13 +233,13 @@ La SEM verbalizza ogni consultazione di dati effettuata tramite l’ESP. Il verb
 - e. la data e l’ora della consultazione;
 - f. i risultati della consultazione.
 
-<sup>2</sup> L’uso, la protezione e la cancellazione dei verbali sono retti dall’articolo 10 paragrafo 3 dei regolamenti (UE) 2019/817[^25] e (UE) 2019/818[^26].
+<sup>2</sup> L’uso, la protezione e la cancellazione dei verbali sono retti dall’articolo 10 paragrafo 3 dei regolamenti (UE) 2019/817[^30] e (UE) 2019/818[^31].
 
 # Sezione 5: Diritti delle persone interessate
 
 ###### Art. 20 Obbligo di informazione
 
-L’autorità che inserisce dati che sono registrati nel CIR mette a disposizione delle persone interessate le informazioni di cui all’articolo 47 paragrafo 1 dei regolamenti (UE) 2019/817[^27] e (UE) 2019/818[^28] al momento dell’inserimento dei dati.
+L’autorità che inserisce dati che sono registrati nel CIR mette a disposizione delle persone interessate le informazioni di cui all’articolo 47 paragrafo 1 dei regolamenti (UE) 2019/817[^32] e (UE) 2019/818[^33] al momento dell’inserimento dei dati.
 
 ###### Art. 21 Diritto di accesso, rettifica e cancellazione di dati nei sistemi d’informazione Schengen/Dublino e nel CIR
 
@@ -245,10 +247,11 @@ L’autorità che inserisce dati che sono registrati nel CIR mette a disposizion
 
 Il diritto delle persone registrate nei sistemi d’informazione Schengen/Dublino all’accesso, alla rettifica e alla cancellazione dei dati è retto:
 
-- a. per le registrazioni nell’N-SIS: dagli articoli 50–51 dell’ordinanza N‑SIS[^29];
-- b. per le registrazioni nel C-VIS: dall’articolo 31 OVIS[^30];
-- c. per le registrazioni nell’EES: dagli articoli 18 e 19 OEES[^31];
-- d. per le registrazioni nell’Eurodac: dall’articolo 11*a* dell’ordinanza 3 dell’11 agosto 1999[^32] sull’asilo.
+- a. per le registrazioni nell’N-SIS: dagli articoli 50–51 dell’ordinanza N‑SIS[^34];
+- b. per le registrazioni nel C-VIS: dall’articolo 31 OVIS[^35];
+- c. per le registrazioni nell’EES: dagli articoli 18 e 19 OEES[^36];
+- d. per le registrazioni nell’Eurodac: dall’articolo 11*a* dell’ordinanza 3 dell’11 agosto 1999[^37] sull’asilo;
+- e.[^38] per le registrazioni nell’ETIAS: dall’articolo 22 OETIAS[^39].
 
 <sup>2</sup> Le richieste di accesso, rettifica o cancellazione di dati nel CIR devono essere presentate per iscritto alla SEM.
 
@@ -368,18 +371,25 @@ Diritti di accesso:
 [^15]: Cfr. nota a piè di pagina relativa all’art. 1.
 [^16]: RS 142.206
 [^17]: RS 142.512
-[^18]: Cfr. nota a piè di pagina relativa all’art. 1.
-[^19]: Cfr. nota a piè di pagina relativa all’art. 1.
-[^20]: RS 142.206
-[^21]: RS 142.512
-[^22]: RS 362.0
-[^23]: Cfr. nota a piè di pagina relativa all’art. 1.
-[^24]: Cfr. nota a piè di pagina relativa all’art. 1.
-[^25]: Cfr. nota a piè di pagina relativa all’art. 1.
-[^26]: Cfr. nota a piè di pagina relativa all’art. 1.
-[^27]: Cfr. nota a piè di pagina relativa all’art. 1.
+[^18]: Introdotta dall’all. 3 n. 7 dell’O del 26 ago. 2026 sui sistemi europeo e nazionale di informazione e autorizzazione ai viaggi, in vigore dal 1° ott. 2026 (RU 2026 474).
+[^19]: RS 142.207
+[^20]: Abrogata dall’all. 3 n. 7 dell’O del 26 ago. 2026 sui sistemi europeo e nazionale di informazione e autorizzazione ai viaggi, con effetto dal 1° ott. 2026 (RU 2026 474).
+[^21]: Cfr. nota a piè di pagina relativa all’art. 1.
+[^22]: Cfr. nota a piè di pagina relativa all’art. 1.
+[^23]: RS 142.206
+[^24]: RS 142.512
+[^25]: RS 362.0
+[^26]: Introdotta dall’all. 3 n. 7 dell’O del 26 ago. 2026 sui sistemi europeo e nazionale di informazione e autorizzazione ai viaggi, in vigore dal 1° ott. 2026 (RU 2026 474).
+[^27]: RS 142.207
 [^28]: Cfr. nota a piè di pagina relativa all’art. 1.
-[^29]: RS 362.0
-[^30]: RS 142.512
-[^31]: RS 142.206
-[^32]: RS 142.314
+[^29]: Cfr. nota a piè di pagina relativa all’art. 1.
+[^30]: Cfr. nota a piè di pagina relativa all’art. 1.
+[^31]: Cfr. nota a piè di pagina relativa all’art. 1.
+[^32]: Cfr. nota a piè di pagina relativa all’art. 1.
+[^33]: Cfr. nota a piè di pagina relativa all’art. 1.
+[^34]: RS 362.0
+[^35]: RS 142.512
+[^36]: RS 142.206
+[^37]: RS 142.314
+[^38]: Introdotta dall’all. 3 n. 7 dell’O del 26 ago. 2026 sui sistemi europeo e nazionale di informazione e autorizzazione ai viaggi, in vigore dal 1° ott. 2026 (RU 2026 474).
+[^39]: RS 142.207

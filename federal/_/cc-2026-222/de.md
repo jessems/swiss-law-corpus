@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2026/222"
 title: "Verordnung vom 6. Mai 2026 über die Interoperabilität zwischen den Schengen/Dublin-Informationssystemen (IOSDV)"
 short: "IOSDV"
 lang: "de"
-version: "2026-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/222/20260612/de/xml/fedlex-data-admin-ch-eli-cc-2026-222-20260612-de-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/222/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2026-222-20261001-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Interoperabilität zwischen <br>den Schengen/Dublin-Inf
 
 (IOSDV)
 
-vom 6. Mai 2026 (Stand am 12. Juni 2026)
+vom 6. Mai 2026 (Stand am 1. Oktober 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -170,7 +170,8 @@ Sind die Voraussetzungen nach Artikel 22 Absatz 1 der Verordnung (EU) 2019/817[^
 Die Voraussetzungen für den vollständigen Zugang zu den Daten der zugrundeliegenden Informationssysteme richten sich nach:
 
 - a. den Artikeln 11 und 12 der Verordnung vom 10. November 2021[^16] über das Einreise- und Ausreisesystem (EESV);
-- b. den Artikeln 19 und 20 der Visa-Informationssystem-Verordnung vom 18. Dezember 2013[^17] (VISV).
+- b. den Artikeln 19 und 20 der Visa-Informationssystem-Verordnung vom 18. Dezember 2013[^17] (VISV);
+- c.[^18] Artikel 7 der Verordnung vom 26. August 2026[^19] über das europäische und das nationale Reiseinformations- und -genehmigungssystem (ETIASV).
 
 <sup>3</sup> Sind die Voraussetzungen erfüllt, stellt die EAZ fedpol der antragstellenden Behörde die Daten zur Verfügung.
 
@@ -185,9 +186,9 @@ Das SEM protokolliert jede Abfrage von Daten im CIR. Das Protokoll muss folgende
 - a. die abfragende Person und deren eindeutige Benutzernummer;
 - b. die abfragende Behörde;
 - c. der Zweck der Abfrage;
-- d. die abgefragten Schengen/Dublin-Informationssysteme;
+- d.[^20] …
 - e. das Datum und die Uhrzeit der Abfrage;
-- f. bei Abfragen nach Artikel 20 der Verordnung (EU) 2019/817[^18] und Artikel 20 der Verordnung (EU) 2019/818[^19]: die Art der für die Abfrage verwendeten Daten;
+- f. bei Abfragen nach Artikel 20 der Verordnung (EU) 2019/817[^21] und Artikel 20 der Verordnung (EU) 2019/818[^22]: die Art der für die Abfrage verwendeten Daten;
 - g. bei Abfragen nach Artikel 22 der Verordnung (EU) 2019/817 und Artikel 22 der Verordnung (EU) 2019/818: die für die Abfrage verwendeten Daten;
 - h. die Abfrageergebnisse;
 - i. das nationale Aktenzeichen und das nationale polizeiliche Informationssystem, in dem das Aktenzeichen verwendet wird.
@@ -200,11 +201,12 @@ Das SEM protokolliert jede Abfrage von Daten im CIR. Das Protokoll muss folgende
 
 Die Rechte der Behörden zur Abfrage über das ESP richten sich nach:
 
-- a. Artikel 10 EESV[^20];
-- b. Artikel 11 VISV[^21];
-- c. Artikel 7 der N-SIS-Verordnung vom 8. März 2013[^22].
+- a. Artikel 10 EESV[^23];
+- b. Artikel 11 VISV[^24];
+- c. Artikel 7 der N-SIS-Verordnung vom 8. März 2013[^25];
+- d.[^26] Artikel 6 ETIASV[^27].
 
-<sup>2</sup> Die Nutzung des ESP richtet sich nach den Artikeln 7 und 9 der Verordnung (EU) 2019/817[^23] und den Artikeln 7 und 9 der Verordnung (EU) 2019/818[^24].
+<sup>2</sup> Die Nutzung des ESP richtet sich nach den Artikeln 7 und 9 der Verordnung (EU) 2019/817[^28] und den Artikeln 7 und 9 der Verordnung (EU) 2019/818[^29].
 
 ###### Art. 18 Antwort des ESP
 
@@ -231,13 +233,13 @@ Das SEM protokolliert jede Abfrage von Daten über das ESP. Das Protokoll muss f
 - e. das Datum und die Uhrzeit der Abfrage;
 - f. die Abfrageergebnisse.
 
-<sup>2</sup> Die Verwendung, der Schutz und die Löschung der Protokolle richten sich nach Artikel 10 Absatz 3 der Verordnung (EU) 2019/817[^25] und Artikel 10 Absatz 3 der Verordnung (EU) 2019/ 818[^26].
+<sup>2</sup> Die Verwendung, der Schutz und die Löschung der Protokolle richten sich nach Artikel 10 Absatz 3 der Verordnung (EU) 2019/817[^30] und Artikel 10 Absatz 3 der Verordnung (EU) 2019/ 818[^31].
 
 # 5. Abschnitt: Rechte der betroffenen Personen
 
 ###### Art. 20 Informationspflicht
 
-Die Behörde, die Daten erfasst, die im CIR gespeichert werden, stellt den betroffenen Personen die Informationen nach Artikel 47 Absatz 1 der Verordnung (EU) 2019/817[^27] und Artikel 47 Absatz 1 der Verordnung (EU) 2019/818[^28] zum Zeitpunkt der Datenerfassung zur Verfügung.
+Die Behörde, die Daten erfasst, die im CIR gespeichert werden, stellt den betroffenen Personen die Informationen nach Artikel 47 Absatz 1 der Verordnung (EU) 2019/817[^32] und Artikel 47 Absatz 1 der Verordnung (EU) 2019/818[^33] zum Zeitpunkt der Datenerfassung zur Verfügung.
 
 ###### Art. 21 Recht auf Auskunft, Berichtigung und Löschung von Daten in den Schengen/Dublin-Informationssystemen und im CIR
 
@@ -245,10 +247,11 @@ Die Behörde, die Daten erfasst, die im CIR gespeichert werden, stellt den betro
 
 Das Recht der in den Schengen/Dublin-Informationssystemen aufgeführten Personen auf Auskunft, Berichtigung oder Löschung von Daten richtet sich:
 
-- a. bei Einträgen aus dem N-SIS: nach den Artikeln 50 und 51 der N‑SIS-Verordnung vom 8. März 2013[^29];
-- b. bei Einträgen aus dem C-VIS: nach Artikel 31 VISV[^30];
-- c. bei Einträgen aus dem EES: nach den Artikeln 18 und 19 EESV[^31];
-- d. bei Einträgen aus Eurodac: nach Artikel 11*a* der Asylverordnung 3 vom 11. August 1999[^32]*.*
+- a. bei Einträgen aus dem N-SIS: nach den Artikeln 50 und 51 der N‑SIS-Verordnung vom 8. März 2013[^34];
+- b. bei Einträgen aus dem C-VIS: nach Artikel 31 VISV[^35];
+- c. bei Einträgen aus dem EES: nach den Artikeln 18 und 19 EESV[^36];
+- d. bei Einträgen aus Eurodac: nach Artikel 11*a* der Asylverordnung 3 vom 11. August 1999[^37];
+- e.[^38] Artikel 22 ETIASV[^39] betreffend Dateneingaben im ETIAS.
 
 <sup>2</sup> Gesuche um Auskunft, Berichtigung oder Löschung von Daten im CIR sind schriftlich an das SEM zu richten.
 
@@ -368,18 +371,25 @@ Zugangsberechtigung:
 [^15]: Siehe Fussnote zu Art. 1.
 [^16]: SR 142.206
 [^17]: SR 142.512
-[^18]: Siehe Fussnote zu Art. 1.
-[^19]: Siehe Fussnote zu Art. 1.
-[^20]: SR 142.206
-[^21]: SR 142.512
-[^22]: SR 362.0
-[^23]: Siehe Fussnote zu Art. 1.
-[^24]: Siehe Fussnote zu Art. 1.
-[^25]: Siehe Fussnote zu Art. 1.
-[^26]: Siehe Fussnote zu Art. 1.
-[^27]: Siehe Fussnote zu Art. 1.
+[^18]: Eingefügt durch Anhang 3 Ziff. 7 der V vom 26. Aug. 2026 über das europäische und das nationale Reiseinformations- und -genehmigungssystem, in Kraft seit 1. Okt. 2026 (AS 2026 474).
+[^19]: SR 142.207
+[^20]: Aufgehoben durch Anhang 3 Ziff. 7 der V vom 26. Aug. 2026 über das europäische und das nationale Reiseinformations- und -genehmigungssystem, mit Wirkung seit 1. Okt. 2026 (AS 2026 474).
+[^21]: Siehe Fussnote zu Art. 1.
+[^22]: Siehe Fussnote zu Art. 1.
+[^23]: SR 142.206
+[^24]: SR 142.512
+[^25]: SR 362.0
+[^26]: Eingefügt durch Anhang 3 Ziff. 7 der V vom 26. Aug. 2026 über das europäische und das nationale Reiseinformations- und -genehmigungssystem, in Kraft seit 1. Okt. 2026 (AS 2026 474).
+[^27]: SR 142.207
 [^28]: Siehe Fussnote zu Art. 1.
-[^29]: SR 362.0
-[^30]: SR 142.512
-[^31]: SR 142.206
-[^32]: SR 142.314
+[^29]: Siehe Fussnote zu Art. 1.
+[^30]: Siehe Fussnote zu Art. 1.
+[^31]: Siehe Fussnote zu Art. 1.
+[^32]: Siehe Fussnote zu Art. 1.
+[^33]: Siehe Fussnote zu Art. 1.
+[^34]: SR 362.0
+[^35]: SR 142.512
+[^36]: SR 142.206
+[^37]: SR 142.314
+[^38]: Eingefügt durch Anhang 3 Ziff. 7 der V vom 26. Aug. 2026 über das europäische und das nationale Reiseinformations- und -genehmigungssystem, in Kraft seit 1. Okt. 2026 (AS 2026 474).
+[^39]: SR 142.207
