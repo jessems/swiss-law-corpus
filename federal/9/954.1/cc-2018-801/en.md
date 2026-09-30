@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/801"
 title: "Federal Act of 15 June 2018 on Financial Institutions (Financial Institutions Act, FinIA)"
 short: "FinIA"
 lang: "en"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20240301/en/xml/fedlex-data-admin-ch-eli-cc-2018-801-20240301-en-xml-3.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20261001/en/xml/fedlex-data-admin-ch-eli-cc-2018-801-20261001-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Financial Institutions
 
 (Financial Institutions Act, FinIA)
 
-of 15 June 2018 (Status as of 1 March 2024)
+of 15 June 2018 (Last amended on 1 October 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -586,9 +586,13 @@ The Federal Council may make provision for exempting representations of foreign 
 
 <sup>4</sup> Where no supervisory organisation exists in accordance with paragraph 1, supervision is performed by FINMA.
 
+###### Art. 61a[^30] Information exchange between FINMA and the supervisory organisations
+
+FINMA and the supervisory organisations may exchange all information and documents they require to fulfil their respective duties.
+
 ###### Art. 62 Auditing of portfolio managers and trustees
 
-<sup>1</sup> Portfolio managers and trustees must appoint an audit firm in accordance with Article 43*k* paragraph 1 FINMASA[^30] to perform an annual audit, provided that this audit is not conducted by the respective supervisory organisation itself.
+<sup>1</sup> Portfolio managers and trustees must appoint an audit firm in accordance with Article 43*k* paragraph 1 FINMASA[^31] to perform an annual audit, provided that this audit is not conducted by the respective supervisory organisation itself.
 
 <sup>2</sup> The supervisory organisation may increase the audit frequency to a maximum of four years taking account of the activity of those supervised and the associated risks.
 
@@ -600,8 +604,8 @@ The Federal Council may make provision for exempting representations of foreign 
 
 The managers of collective assets, fund management companies, securities firms, financial groups and financial conglomerates must:
 
-- a. appoint an audit firm licensed by the FAOA under Article 9*a* paragraph 1 AOA[^31] to carry out an annual audit under Article 24 FINMASA[^32];
-- b. have their annual accounts, and if applicable their consolidated accounts, audited by an audit company subject to state oversight in accordance with the ordinary auditing principles set out in the Swiss Code of Obligations[^33] (CO).
+- a. appoint an audit firm licensed by the FAOA under Article 9*a* paragraph 1 AOA[^32] to carry out an annual audit under Article 24 FINMASA[^33];
+- b. have their annual accounts, and if applicable their consolidated accounts, audited by an audit company subject to state oversight in accordance with the ordinary auditing principles set out in the Swiss Code of Obligations[^34] (CO).
 
 <sup>2</sup> FINMA may establish an audit frequency of several years for the audit in accordance with paragraph 1 letter a taking account of the activity of those supervised and the associated risks.
 
@@ -613,7 +617,7 @@ The managers of collective assets, fund management companies, securities firms, 
 
 ###### Art. 64 Duty to provide information and to report in the case of delegation of significant functions
 
-<sup>1</sup> If a financial institution delegates significant functions to other persons, these shall be subject to the duty to provide information and to report in accordance with Article 29 FINMASA[^34].
+<sup>1</sup> If a financial institution delegates significant functions to other persons, these shall be subject to the duty to provide information and to report in accordance with Article 29 FINMASA[^35].
 
 <sup>2</sup> FINMA may conduct audits of these persons at any time.
 
@@ -631,9 +635,9 @@ In order to enforce Article 11 paragraphs 3 and 5, FINMA may suspend the voting 
 
 ###### Art. 67 Measures under insolvency law
 
-<sup>1</sup> The provisions of the BankA[^35] on measures in case of the risk of insolvency and bankruptcy apply by analogy to fund management companies and securities firms.
+<sup>1</sup> The provisions of the BankA[^36] on measures in case of the risk of insolvency and bankruptcy apply by analogy to fund management companies and securities firms.
 
-<sup>2</sup> The provisions of the BankA on the protection of deposits and dormant assets apply by analogy to securities firms under Article 41 letter a.[^36]
+<sup>2</sup> The provisions of the BankA on the protection of deposits and dormant assets apply by analogy to securities firms under Article 41 letter a.[^37]
 
 # Chapter 4 Liability and Criminal Law Provisions
 
@@ -641,7 +645,7 @@ In order to enforce Article 11 paragraphs 3 and 5, FINMA may suspend the voting 
 
 ###### Art. 68
 
-<sup>1</sup> The liability of the financial institutions and their bodies is based on the provisions of the CO[^37].
+<sup>1</sup> The liability of the financial institutions and their bodies is based on the provisions of the CO[^38].
 
 <sup>2</sup> Where a financial institution delegates performance of a task to a third party, it remains liable for any losses caused by the latter unless it proves that it took the due care required in that party's selection, instruction and monitoring. The Federal Council may set out the requirements for such monitoring.
 
@@ -695,17 +699,17 @@ The repeal and amendment of other legislative instruments are set out in the Ann
 
 ###### Art. 74 Transitional provisions
 
-<sup>1</sup> Financial institutions that already possess authorisation by virtue of a financial market act pursuant to Article 1 paragraph 1 FINMASA[^38] for the corresponding activity at the time of this Act coming into force are not required to obtain new authorisation. They must fulfil the requirements of this Act within one year of its coming into force.
+<sup>1</sup> Financial institutions that already possess authorisation by virtue of a financial market act pursuant to Article 1 paragraph 1 FINMASA[^39] for the corresponding activity at the time of this Act coming into force are not required to obtain new authorisation. They must fulfil the requirements of this Act within one year of its coming into force.
 
-<sup>2</sup> Financial institutions that under prior law are not subject to an authorisation requirement but are newly subject to an authorisation requirement at the time of this Act coming into force shall report to FINMA within six months of this Act coming into force. They must satisfy the requirements of this Act and submit an authorisation application within three years of the Act coming into force. They may continue to perform their activity until a decision has been made concerning authorisation, provided that they are affiliated to a self-regulatory organisation in accordance with Article 24 of the Anti-Money Laundering Act of 10 October 1997[^39] (AMLA) and are supervised by said organisation with regard to compliance with the corresponding duties.
+<sup>2</sup> Financial institutions that under prior law are not subject to an authorisation requirement but are newly subject to an authorisation requirement at the time of this Act coming into force shall report to FINMA within six months of this Act coming into force. They must satisfy the requirements of this Act and submit an authorisation application within three years of the Act coming into force. They may continue to perform their activity until a decision has been made concerning authorisation, provided that they are affiliated to a self-regulatory organisation in accordance with Article 24 of the Anti-Money Laundering Act of 10 October 1997[^40] (AMLA) and are supervised by said organisation with regard to compliance with the corresponding duties.
 
 <sup>3</sup> Portfolio managers and trustees that assume their activity within one year of this Act coming into force must report immediately to FINMA and after assuming their activity must satisfy authorisation conditions with the exception of Article 7 paragraph 2. No later than one year after FINMA has authorised a supervisory organisation in accordance with Article 43*a* FINMASA, they must affiliate to such an organisation and submit an application for authorisation. They may perform their activity until a decision has been made concerning authorisation, provided that they are affiliated to a self-regulatory organisation in accordance with Article 24 AMLA and are supervised by said organisation with regard to compliance with the corresponding duties.
 
 <sup>4</sup> In special cases, FINMA may extend the deadlines under paragraphs 1 and 2.
 
-###### Art. 74a[^40] Coordination with the Amendment of the Anti-Money Laundering Act within the context of the Gambling Act of 29 September 2017
+###### Art. 74a[^41] Coordination with the Amendment of the Anti-Money Laundering Act within the context of the Gambling Act of 29 September 2017
 
-...[^41]
+…[^42]
 
 ###### Art. 75 Referendum and commencement
 
@@ -713,21 +717,21 @@ The repeal and amendment of other legislative instruments are set out in the Ann
 
 <sup>2</sup> The Federal Council will determine the commencement date.
 
-<sup>3</sup> This Act shall only come into force with the FinSA[^42].
+<sup>3</sup> This Act shall only come into force with the FinSA[^43].
 
 <sup>4</sup>
 
 The Federal Council may implement the following provisions early:
 
-- a. Amendments to the Federal Act of 23 March 2001[^43] on Consumer Credit (annex No. 2);
-- b. Article 9*a* paragraph 4<sup>bis</sup> AOA[^44] (Annex No 3);
-- c. Articles 1*a*, 1*b*, 47 paragraph 1 letter a and 52*a* BankA[^45] (Annex No 14);
-- d. Article 2 paragraph 2 letter a AMLA[^46] (Annex No 15);
-- e. Articles 4, 5 and 15 paragraph 2 letter a FINMASA[^47] (Annex No 16).
+- a. Amendments to the Federal Act of 23 March 2001[^44] on Consumer Credit (annex No. 2);
+- b. Article 9*a* paragraph 4<sup>bis</sup> AOA[^45] (Annex No 3);
+- c. Articles 1*a*, 1*b*, 47 paragraph 1 letter a and 52*a* BankA[^46] (Annex No 14);
+- d. Article 2 paragraph 2 letter a AMLA[^47] (Annex No 15);
+- e. Articles 4, 5 and 15 paragraph 2 letter a FINMASA[^48] (Annex No 16).
 
 <sup>5</sup> Article 15 paragraph 2 letter a FINMASA shall apply until Article 15 paragraph 2 letter a<sup>bis</sup> FINMASA (Annex No 16) comes into force.
 
-Commencement date: 1 January 2020[^48]
+Commencement date: 1 January 2020[^49]
 
 Annex
 
@@ -737,13 +741,13 @@ Annex
 
 I
 
-The Stock Exchange Act of 24 March 1995[^49] is repealed
+The Stock Exchange Act of 24 March 1995[^50] is repealed
 
 II
 
 The legislative instruments below are amended as follows:
 
-...[^50]
+…[^51]
 
 [^1]: SR 101
 [^2]: BBl 2015 8901
@@ -774,24 +778,25 @@ The legislative instruments below are amended as follows:
 [^27]: SR 952.0
 [^28]: SR 221.302
 [^29]: SR 956.1
-[^30]: SR 956.1
-[^31]: SR 221.302
-[^32]: SR 956.1
-[^33]: SR 220
-[^34]: SR 956.1
-[^35]: SR 952.0
-[^36]: Amended by No I 7 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^37]: SR 220
-[^38]: SR 956.1
-[^39]: SR 955.0
-[^40]: Inserted by the correction made by the Federal Assembly Drafting Committee of 24 Sept. 2019 (AS 2019 5065).
-[^41]: The coordination provisions can be consulted under AS 2019 5065 and AS 2020 501. Correction by Federal Assembly Drafting Committee of 31 Jan. 2020, published on 18 Feb. 2020 (AS 2020 501).
-[^42]: SR 950.1
-[^43]: SR 221.214.1
-[^44]: SR 221.302
-[^45]: SR 952.0
-[^46]: SR 955.0
-[^47]: SR 956.1
-[^48]: O of 6 Nov. 2019 (AS 2019 4631).
-[^49]: [AS 1997 68, 2044; 2005 5269 Annex No II 7; 2006 2197 Annex No 146; 2008 5207 Annex No 16; 2012 6679 Annex No 8; 2013 1103; 2014 4073 Annex No 6; 2015 1535 No I 3, 5339 Annex No 11]
-[^50]: The amendments may be consulted under AS 2018 5247.
+[^30]: Inserted by Annex No 10 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, in force since 1 Oct. 2026 (AS 2026 323; BBl 2024 1607).
+[^31]: SR 956.1
+[^32]: SR 221.302
+[^33]: SR 956.1
+[^34]: SR 220
+[^35]: SR 956.1
+[^36]: SR 952.0
+[^37]: Amended by No I 7 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^38]: SR 220
+[^39]: SR 956.1
+[^40]: SR 955.0
+[^41]: Inserted by the correction made by the Federal Assembly Drafting Committee of 24 Sept. 2019 (AS 2019 5065).
+[^42]: The coordination provisions may be consulted under AS 2019 5065 and AS 2020 501. Correction by the FA Drafting Committee of 31 Jan. 2020, published on 18 Feb. 2020 (AS 2020 501).
+[^43]: SR 950.1
+[^44]: SR 221.214.1
+[^45]: SR 221.302
+[^46]: SR 952.0
+[^47]: SR 955.0
+[^48]: SR 956.1
+[^49]: O of 6 Nov. 2019 (AS 2019 4631).
+[^50]: [AS 1997 68, 2044; 2005 5269 Annex No II 7; 2006 2197 Annex No 146; 2008 5207 Annex No 16; 2012 6679 Annex No 8; 2013 1103; 2014 4073 Annex No 6; 2015 1535 No I 3, 5339 Annex No 11]
+[^51]: The amendments may be consulted under AS 2018 5247.

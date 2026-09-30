@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/801"
 title: "Loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin)"
 short: "LEFin"
 lang: "fr"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-2018-801-20240301-fr-xml-4.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2018-801-20261001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les établissements financiers
 
 (LEFin)[^1]*
 
-du 15 juin 2018 (État le 1<sup>er</sup> mars 2024)
+du 15 juin 2018 (État le 1<sup>er</sup> octobre 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -584,9 +584,13 @@ Le Conseil fédéral peut prévoir d’exempter des représentations d’établi
 
 <sup>4</sup> À défaut d’organisme de surveillance au sens de l’al. 1, la surveillance incombe à la FINMA.
 
+###### Art. 61a[^31] Échange d’informations entre la FINMA et les organismes de surveillance
+
+La FINMA et les organismes de surveillance peuvent s’échanger tous les renseignements et les documents nécessaires à l’accomplissement de leurs tâches respectives.
+
 ###### Art. 62 Audit des gestionnaires de fortune et des trustees
 
-<sup>1</sup> Les gestionnaires de fortune et les trustees doivent charger une société d’audit au sens de l’art. 43*k*, al. 1, LFINMA[^31] d’effectuer un audit annuel, dans la mesure où cet audit n’est pas effectué par l’organisme de surveillance lui-même.
+<sup>1</sup> Les gestionnaires de fortune et les trustees doivent charger une société d’audit au sens de l’art. 43*k*, al. 1, LFINMA[^32] d’effectuer un audit annuel, dans la mesure où cet audit n’est pas effectué par l’organisme de surveillance lui-même.
 
 <sup>2</sup> L’organisme de surveillance peut porter la fréquence des audits à une fois tous les quatre ans au plus en fonction de l’activité de l’assujetti et des risques correspondants.
 
@@ -598,8 +602,8 @@ Le Conseil fédéral peut prévoir d’exempter des représentations d’établi
 
 Les gestionnaires de fortune collective, les directions de fonds, les maisons de titres, les groupes financiers et les conglomérats financiers doivent:
 
-- a. charger une société d’audit agréée par l’ASR conformément à l’art. 9*a*, al. 1, LSR[^32] d’effectuer un audit annuel au sens de l’art. 24 LFINMA[^33];
-- b. faire auditer leurs comptes annuels et, le cas échéant, leurs comptes consolidés par une entreprise de révision soumise à la surveillance de l’État, conformément aux principes de la révision ordinaire inscrits dans le code des obligations (CO)[^34].
+- a. charger une société d’audit agréée par l’ASR conformément à l’art. 9*a*, al. 1, LSR[^33] d’effectuer un audit annuel au sens de l’art. 24 LFINMA[^34];
+- b. faire auditer leurs comptes annuels et, le cas échéant, leurs comptes consolidés par une entreprise de révision soumise à la surveillance de l’État, conformément aux principes de la révision ordinaire inscrits dans le code des obligations (CO)[^35].
 
 <sup>2</sup> La FINMA peut prévoir un intervalle de plusieurs années entre les audits au sens de l’al. 1, let. a, en fonction de l’activité de l’assujetti et des risques correspondants.
 
@@ -611,7 +615,7 @@ Les gestionnaires de fortune collective, les directions de fonds, les maisons de
 
 ###### Art. 64 Obligation de renseigner et d’annoncer en cas de délégation de fonctions importantes
 
-<sup>1</sup> Lorsqu’un établissement financier délègue des fonctions importantes à d’autres personnes, l’obligation de renseigner et d’annoncer prévue à l’art. 29 LFINMA[^35] s’applique à ces personnes.
+<sup>1</sup> Lorsqu’un établissement financier délègue des fonctions importantes à d’autres personnes, l’obligation de renseigner et d’annoncer prévue à l’art. 29 LFINMA[^36] s’applique à ces personnes.
 
 <sup>2</sup> La FINMA peut à tout moment effectuer des audits auprès de ces personnes.
 
@@ -629,9 +633,9 @@ Afin d’assurer l’application de l’art. 11, al. 3 et 5, la FINMA peut suspe
 
 ###### Art. 67 Mesures relevant du droit de l’insolvabilité
 
-<sup>1</sup> Les dispositions de la LB[^36] concernant les mesures en cas de risque d’insolvabilité et la faillite bancaire s’appliquent par analogie aux directions de fonds et aux maisons de titres.
+<sup>1</sup> Les dispositions de la LB[^37] concernant les mesures en cas de risque d’insolvabilité et la faillite bancaire s’appliquent par analogie aux directions de fonds et aux maisons de titres.
 
-<sup>2</sup> Les dispositions de la LB concernant la garantie des dépôts et les avoirs en déshérence s’appliquent par analogie aux maisons de titres au sens de l’art. 41, let. a.[^37]
+<sup>2</sup> Les dispositions de la LB concernant la garantie des dépôts et les avoirs en déshérence s’appliquent par analogie aux maisons de titres au sens de l’art. 41, let. a.[^38]
 
 # Chapitre 4 Responsabilité et dispositions pénales
 
@@ -639,7 +643,7 @@ Afin d’assurer l’application de l’art. 11, al. 3 et 5, la FINMA peut suspe
 
 ###### Art. 68
 
-<sup>1</sup> La responsabilité des établissements financiers et de leurs organes est régie par les dispositions du CO[^38].
+<sup>1</sup> La responsabilité des établissements financiers et de leurs organes est régie par les dispositions du CO[^39].
 
 <sup>2</sup> Un établissement financier qui délègue à un tiers l’exécution d’une tâche répond du dommage causé par ce dernier, à moins qu’il ne prouve avoir pris en matière de choix, d’instruction et de surveillance, tous les soins commandés par les circonstances. Le Conseil fédéral peut régler les exigences auxquelles la surveillance doit répondre.
 
@@ -693,17 +697,17 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 ###### Art. 74 Dispositions transitoires
 
-<sup>1</sup> Les établissements financiers qui, au moment de l’entrée en vigueur de la présente loi, disposent d’une autorisation en vertu d’une loi sur les marchés financiers citée à l’art. 1, al. 1, LFINMA[^39] pour exercer leur activité sont dispensés d’en demander une nouvelle. Ils doivent satisfaire aux exigences de la présente loi dans le délai d’un an à compter de son entrée en vigueur.
+<sup>1</sup> Les établissements financiers qui, au moment de l’entrée en vigueur de la présente loi, disposent d’une autorisation en vertu d’une loi sur les marchés financiers citée à l’art. 1, al. 1, LFINMA[^40] pour exercer leur activité sont dispensés d’en demander une nouvelle. Ils doivent satisfaire aux exigences de la présente loi dans le délai d’un an à compter de son entrée en vigueur.
 
-<sup>2</sup> Les établissements financiers qui ne sont pas soumis à l’obligation d’obtenir une autorisation en vertu de l’ancien droit mais sont tenus d’en obtenir une en vertu de la présente loi doivent s’annoncer à la FINMA dans les six mois qui suivent l’entrée en vigueur. Ils doivent satisfaire aux exigences de la présente loi et demander une autorisation dans les trois ans à compter de l’entrée en vigueur. Ils peuvent poursuivre leur activité jusqu’à ce qu’il soit statué sur l’autorisation, pour autant qu’ils soient affiliés à un organisme d’autorégulation selon l’art. 24 de la loi fédérale du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^40] et soumis à la surveillance de cet organisme en ce qui concerne le respect des obligations en matière de blanchiment d’argent.
+<sup>2</sup> Les établissements financiers qui ne sont pas soumis à l’obligation d’obtenir une autorisation en vertu de l’ancien droit mais sont tenus d’en obtenir une en vertu de la présente loi doivent s’annoncer à la FINMA dans les six mois qui suivent l’entrée en vigueur. Ils doivent satisfaire aux exigences de la présente loi et demander une autorisation dans les trois ans à compter de l’entrée en vigueur. Ils peuvent poursuivre leur activité jusqu’à ce qu’il soit statué sur l’autorisation, pour autant qu’ils soient affiliés à un organisme d’autorégulation selon l’art. 24 de la loi fédérale du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^41] et soumis à la surveillance de cet organisme en ce qui concerne le respect des obligations en matière de blanchiment d’argent.
 
 <sup>3</sup> Les gestionnaires de fortune et les trustees qui débutent leur activité dans l’année suivant l’entrée en vigueur de la présente loi doivent s’annoncer sans délai auprès de la FINMA et satisfaire, dès le début de leur activité, aux conditions mises à l’octroi de l’autorisation, à l’exception de celle visée à l’art. 7, al. 2. Ils doivent, au plus tard dans l’année suivant l’autorisation par la FINMA d’un organisme de surveillance au sens de l’art. 43*a* LFINMA, s’affilier à un organisme de surveillance et demander une autorisation. Ils peuvent exercer leur activité jusqu’à ce qu’il soit statué sur l’autorisation, pour autant qu’ils soient affiliés à un organisme d’autorégulation au sens de l’art. 24 LBA et soumis à la surveillance de cet organisme en ce qui concerne le respect des obligations en matière de blanchiment d’argent.
 
 <sup>4</sup> Dans certains cas, la FINMA peut prolonger les délais fixés aux al. 1 et 2.
 
-###### Art. 74a[^41] Coordination avec la modification de la loi sur le blanchiment d’argent dans le cadre de la loi fédérale sur les jeux d’argent du 29 septembre 2017
+###### Art. 74a[^42] Coordination avec la modification de la loi sur le blanchiment d’argent dans le cadre de la loi fédérale sur les jeux d’argent du 29 septembre 2017
 
-… [^42]
+… [^43]
 
 ###### Art. 75 Référendum et entrée en vigueur
 
@@ -711,21 +715,21 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-<sup>3</sup> La présente loi n’entre en vigueur qu’avec la LSFin[^43].
+<sup>3</sup> La présente loi n’entre en vigueur qu’avec la LSFin[^44].
 
 <sup>4</sup>
 
 Le Conseil fédéral peut mettre en vigueur les dispositions suivantes de manière anticipée:
 
-- a. les modifications de la loi fédérale du 23 mars 2001 sur le crédit à la consommation[^44] (annexe ch. 2);
-- b. art. 9*a*, al. 4<sup>bis</sup>, LSR[^45] (annexe ch. 3);
-- c. art. 1*a*, 1*b*, 47, al. 1, let. a, et 52*a* LB[^46] (annexe ch. 14);
-- d. art. 2, al. 2, let. a, LBA[^47] (annexe ch. 15), et
-- e. art. 4, 5 et 15, al. 2, let. a, LFINMA[^48] (annexe ch. 16).
+- a. les modifications de la loi fédérale du 23 mars 2001 sur le crédit à la consommation[^45] (annexe ch. 2);
+- b. art. 9*a*, al. 4<sup>bis</sup>, LSR[^46] (annexe ch. 3);
+- c. art. 1*a*, 1*b*, 47, al. 1, let. a, et 52*a* LB[^47] (annexe ch. 14);
+- d. art. 2, al. 2, let. a, LBA[^48] (annexe ch. 15), et
+- e. art. 4, 5 et 15, al. 2, let. a, LFINMA[^49] (annexe ch. 16).
 
 <sup>5</sup> L’art. 15, al. 2, let. a, LFINMA s’applique jusqu’à l’entrée en vigueur de l’art. 15, al. 2, let. a<sup>bis</sup>, LFINMA (annexe ch. 16).
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2020[^49]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2020[^50]
 
 Annexe
 
@@ -735,13 +739,13 @@ Annexe
 
 I
 
-La loi du 24 mars 1995 sur les bourses[^50] est abrogée.
+La loi du 24 mars 1995 sur les bourses[^51] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^51]
+…[^52]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -773,24 +777,25 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^28]: RS 952.0
 [^29]: RS 221.302
 [^30]: RS 956.1
-[^31]: RS 956.1
-[^32]: RS 221.302
-[^33]: RS 956.1
-[^34]: RS 220
-[^35]: RS 956.1
-[^36]: RS 952.0
-[^37]: Nouvelle teneur selon le ch. I 7 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
-[^38]: RS 220
-[^39]: RS 956.1
-[^40]: RS 955.0
-[^41]: Introduit par l’erratum de la CdR de l’Ass. féd. du 24 sept. 2019 (RO 2019 5065). Erratum de la CdR de l’Ass. féd. du 31 janvier 2020, publié le 18 fév. 2020 (RO 2020 501).
-[^42]: Les disp. de coordination peuvent être consultées au RO 2019 5065 et 2020 501.
-[^43]: RS 950.1; FF 2018 3733
-[^44]: RS 221.214.1
-[^45]: RS 221.302
-[^46]: RS 952.0
-[^47]: RS 955.0
-[^48]: RS 956.1
-[^49]: O du 6 nov. 2019 (RO 2019 4631).
-[^50]: [RO 1997 68 2044, 2005 5269 annexe ch. II 7, 2006 2197 annexe ch. 146, 2008 5207 annexe ch. 16 6257, 2012 6679 annexe ch. 8, 2013 1103, 2014 4073 annexe ch. 6, 2015 1535, ch. I 3 5339 annexe ch. 11]
-[^51]: Les mod. peuvent être consultées au RO 2018 5247.
+[^31]: Introduit par l’annexe ch. 10 de la LF du 26 sept. 2025 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 323; FF 2024 1607).
+[^32]: RS 956.1
+[^33]: RS 221.302
+[^34]: RS 956.1
+[^35]: RS 220
+[^36]: RS 956.1
+[^37]: RS 952.0
+[^38]: Nouvelle teneur selon le ch. I 7 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 33, 399; FF 2020 223).
+[^39]: RS 220
+[^40]: RS 956.1
+[^41]: RS 955.0
+[^42]: Introduit par l’erratum de la CdR de l’Ass. féd. du 24 sept. 2019 (RO 2019 5065). Erratum de la CdR de l’Ass. féd. du 31 janvier 2020, publié le 18 fév. 2020 (RO 2020 501).
+[^43]: Les disp. de coordination peuvent être consultées au RO 2019 5065 et 2020 501.
+[^44]: RS 950.1; FF 2018 3733
+[^45]: RS 221.214.1
+[^46]: RS 221.302
+[^47]: RS 952.0
+[^48]: RS 955.0
+[^49]: RS 956.1
+[^50]: O du 6 nov. 2019 (RO 2019 4631).
+[^51]: [RO 1997 68 2044, 2005 5269 annexe ch. II 7, 2006 2197 annexe ch. 146, 2008 5207 annexe ch. 16 6257, 2012 6679 annexe ch. 8, 2013 1103, 2014 4073 annexe ch. 6, 2015 1535, ch. I 3 5339 annexe ch. 11]
+[^52]: Les mod. peuvent être consultées au RO 2018 5247.

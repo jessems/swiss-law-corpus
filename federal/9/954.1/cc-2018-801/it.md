@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/801"
 title: "Legge federale del 15 giugno 2018 sugli istituti finanziari (Legge sugli istituti finanziari, LIsFi)"
 short: "LIsFi"
 lang: "it"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20240301/it/xml/fedlex-data-admin-ch-eli-cc-2018-801-20240301-it-xml-4.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/801/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2018-801-20261001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli istituti finanziari
 
 (Legge sugli istituti finanziari, LIsFi)
 
-del 15 giugno 2018 (Stato 1° marzo 2024)
+del 15 giugno 2018 (Stato 1° ottobre 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -584,9 +584,13 @@ Il Consiglio federale può prevedere che le rappresentanze di istituti finanziar
 
 <sup>4</sup> Se non è istituito un organismo di vigilanza ai sensi del capoverso 1, la vigilanza è esercitata dalla FINMA.
 
+###### Art. 61a[^30] Scambio di informazioni tra la FINMA e gli organismi di vigilanza
+
+La FINMA e gli organismi di vigilanza possono scambiarsi tutte le informazioni e i documenti necessari all’adempimento dei loro compiti.
+
 ###### Art. 62 Verifica dei gestori patrimoniali e trustee
 
-<sup>1</sup> I gestori patrimoniali e i trustee devono incaricare una società di audit secondo l’articolo 43*k* capoverso 1 LFINMA[^30] di effettuare una verifica annuale se quest’ultima non è effettuata direttamente dall’organismo di vigilanza interessato.
+<sup>1</sup> I gestori patrimoniali e i trustee devono incaricare una società di audit secondo l’articolo 43*k* capoverso 1 LFINMA[^31] di effettuare una verifica annuale se quest’ultima non è effettuata direttamente dall’organismo di vigilanza interessato.
 
 <sup>2</sup> L’organismo di vigilanza può estendere a un massimo di quattro anni la periodicità della verifica tenendo conto dell’attività degli assoggettati alla vigilanza e dei rischi a essa connessi.
 
@@ -598,8 +602,8 @@ Il Consiglio federale può prevedere che le rappresentanze di istituti finanziar
 
 I gestori di patrimoni collettivi, le direzioni dei fondi, le società di intermediazione mobiliare, i gruppi finanziari e i conglomerati finanziari devono:
 
-- a. incaricare una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 LSR[^31] di effettuare una verifica annuale secondo l’articolo 24 LFINMA[^32];
-- b. far verificare il loro conto annuale e, se del caso, il loro conto di gruppo da un’impresa di revisione sotto sorveglianza statale secondo i principi della revisione ordinaria del Codice delle obbligazioni[^33].
+- a. incaricare una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 LSR[^32] di effettuare una verifica annuale secondo l’articolo 24 LFINMA[^33];
+- b. far verificare il loro conto annuale e, se del caso, il loro conto di gruppo da un’impresa di revisione sotto sorveglianza statale secondo i principi della revisione ordinaria del Codice delle obbligazioni[^34].
 
 <sup>2</sup> La FINMA può prevedere che la verifica di cui al capoverso 1 lettera a abbia periodicità pluriennale, tenendo conto dell’attività degli assoggettati alla vigilanza e dei rischi a essa connessi.
 
@@ -611,7 +615,7 @@ I gestori di patrimoni collettivi, le direzioni dei fondi, le società di interm
 
 ###### Art. 64 Obbligo d’informazione e di notifica in caso di delega di funzioni importanti
 
-<sup>1</sup> Se un istituto finanziario delega funzioni importanti ad altre persone, queste sono sottoposte all’obbligo d’informazione e di notifica di cui all’articolo 29 LFINMA[^34].
+<sup>1</sup> Se un istituto finanziario delega funzioni importanti ad altre persone, queste sono sottoposte all’obbligo d’informazione e di notifica di cui all’articolo 29 LFINMA[^35].
 
 <sup>2</sup> La FINMA può effettuare in ogni momento verifiche presso queste persone.
 
@@ -629,9 +633,9 @@ Al fine di far rispettare l’articolo 11 capoversi 3 e 5, la FINMA può sospend
 
 ###### Art. 67 Misure in materia di insolvenza
 
-<sup>1</sup> Le disposizioni della LBCR[^35] relative alle misure in caso di rischio d’insolvenza e al fallimento di banche si applicano per analogia alle direzioni dei fondi e alle società di intermediazione mobiliare.
+<sup>1</sup> Le disposizioni della LBCR[^36] relative alle misure in caso di rischio d’insolvenza e al fallimento di banche si applicano per analogia alle direzioni dei fondi e alle società di intermediazione mobiliare.
 
-<sup>2</sup> Le disposizioni della LBCR relative alla garanzia dei depositi e agli averi non rivendicati si applicano per analogia alle società di intermediazione mobiliare secondo l’articolo 41 lettera a.[^36]
+<sup>2</sup> Le disposizioni della LBCR relative alla garanzia dei depositi e agli averi non rivendicati si applicano per analogia alle società di intermediazione mobiliare secondo l’articolo 41 lettera a.[^37]
 
 # Capitolo 4: Responsabilità e disposizioni penali
 
@@ -639,7 +643,7 @@ Al fine di far rispettare l’articolo 11 capoversi 3 e 5, la FINMA può sospend
 
 ###### Art. 68
 
-<sup>1</sup> La responsabilità degli istituti finanziari e dei loro organi è retta dalle disposizioni del Codice delle obbligazioni[^37].
+<sup>1</sup> La responsabilità degli istituti finanziari e dei loro organi è retta dalle disposizioni del Codice delle obbligazioni[^38].
 
 <sup>2</sup> L’istituto finanziario che delega a un terzo l’adempimento di un compito è responsabile del danno da questo cagionato, in quanto non provi di aver adoperato tutta la diligenza richiesta dalle circostanze nello sceglierlo, nell’istruirlo e nel vigilarlo. Il Consiglio federale può stabilire le esigenze relative alla vigilanza.
 
@@ -693,17 +697,17 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 74 Disposizioni transitorie
 
-<sup>1</sup> Gli istituti finanziari che all’entrata in vigore della presente legge dispongono di un’autorizzazione secondo una legge sui mercati finanziari di cui all’articolo 1 capoverso 1 LFINMA[^38], per la relativa attività non necessitano di una nuova autorizzazione. Devono adempiere i requisiti previsti dalla presente legge entro un anno dalla sua entrata in vigore.
+<sup>1</sup> Gli istituti finanziari che all’entrata in vigore della presente legge dispongono di un’autorizzazione secondo una legge sui mercati finanziari di cui all’articolo 1 capoverso 1 LFINMA[^39], per la relativa attività non necessitano di una nuova autorizzazione. Devono adempiere i requisiti previsti dalla presente legge entro un anno dalla sua entrata in vigore.
 
-<sup>2</sup> Gli istituti finanziari che non sottostavano all’obbligo di autorizzazione secondo il diritto anteriore ma che sottostanno a tale obbligo in virtù della presente legge devono annunciarsi alla FINMA entro sei mesi dalla sua entrata in vigore. Entro tre anni dalla stessa data devono adempiere i requisiti previsti dalla presente legge e presentare una richiesta di autorizzazione. Possono proseguire la loro attività fino alla decisione concernente l’autorizzazione, a condizione che siano affiliati a un organismo di autodisciplina secondo l’articolo 24 della legge del 10 ottobre 1997[^39] sul riciclaggio di denaro (LRD) e che lo stesso vigili sul rispetto, da parte loro, degli obblighi in materia di lotta contro il riciclaggio di denaro.
+<sup>2</sup> Gli istituti finanziari che non sottostavano all’obbligo di autorizzazione secondo il diritto anteriore ma che sottostanno a tale obbligo in virtù della presente legge devono annunciarsi alla FINMA entro sei mesi dalla sua entrata in vigore. Entro tre anni dalla stessa data devono adempiere i requisiti previsti dalla presente legge e presentare una richiesta di autorizzazione. Possono proseguire la loro attività fino alla decisione concernente l’autorizzazione, a condizione che siano affiliati a un organismo di autodisciplina secondo l’articolo 24 della legge del 10 ottobre 1997[^40] sul riciclaggio di denaro (LRD) e che lo stesso vigili sul rispetto, da parte loro, degli obblighi in materia di lotta contro il riciclaggio di denaro.
 
 <sup>3</sup> I gestori patrimoniali e i trustee che avviano la loro attività entro un anno dall’entrata in vigore della presente legge devono annunciarsi senza indugio alla FINMA e soddisfare le condizioni per l’autorizzazione, ad eccezione dell’articolo 7 capoverso 2, sin dall’avvio dell’attività. Entro un anno dopo che la FINMA ha autorizzato un organismo di vigilanza secondo l’articolo 43*a* LFINMA, essi devono affiliarsi a tale organismo e presentare una richiesta di autorizzazione. Possono esercitare la loro attività fino alla decisione concernente l’autorizzazione, a condizione che siano affiliati a un organismo di autodisciplina secondo l’articolo 24 LRD e che lo stesso vigili sul rispetto, da parte loro, degli obblighi in materia di lotta contro il riciclaggio di denaro.
 
 <sup>4</sup> In casi particolari la FINMA può prorogare i termini di cui ai capoversi 1 e 2.
 
-###### Art. 74a[^40] Coordinamento con la modifica della legge sul riciclaggio di denaro nel quadro della legge federale del 29 settembre 2017 sui giochi
+###### Art. 74a[^41] Coordinamento con la modifica della legge sul riciclaggio di denaro nel quadro della legge federale del 29 settembre 2017 sui giochi
 
-...[^41]
+...[^42]
 
 ###### Art. 75 Referendum ed entrata in vigore
 
@@ -711,21 +715,21 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-<sup>3</sup> La presente legge entra in vigore soltanto unitamente alla LSerFi[^42].
+<sup>3</sup> La presente legge entra in vigore soltanto unitamente alla LSerFi[^43].
 
 <sup>4</sup>
 
 Il Consiglio federale può anticipare l’entrata in vigore delle disposizioni seguenti:
 
-- a. la modifica della legge federale del 23 marzo 2001[^43] sul credito al consumo (all. n. 2);
-- b. l’articolo 9*a* capoverso 4<sup>bis</sup> LSR[^44] (all. n. 3);
-- c. gli articoli 1*a*, 1*b*, 47 capoverso 1 lettera a e 52*a* LBCR[^45] (all. n. 14);
-- d. l’articolo 2 capoverso 2 lettera a LRD[^46] (all. n. 15);
-- e. gli articoli 4, 5 e 15 capoverso 2 lettera a LFINMA[^47] (all. n. 16).
+- a. la modifica della legge federale del 23 marzo 2001[^44] sul credito al consumo (all. n. 2);
+- b. l’articolo 9*a* capoverso 4<sup>bis</sup> LSR[^45] (all. n. 3);
+- c. gli articoli 1*a*, 1*b*, 47 capoverso 1 lettera a e 52*a* LBCR[^46] (all. n. 14);
+- d. l’articolo 2 capoverso 2 lettera a LRD[^47] (all. n. 15);
+- e. gli articoli 4, 5 e 15 capoverso 2 lettera a LFINMA[^48] (all. n. 16).
 
 <sup>5</sup> L’articolo 15 capoverso 2 lettera a LFINMA ha effetto fino all’entrata in vigore dell’articolo 15 capoverso 2 lettera a<sup>bis</sup> LFINMA (all. n. 16).
 
-Data dell’entrata in vigore: 1° gennaio 2020[^48]
+Data dell’entrata in vigore: 1° gennaio 2020[^49]
 
 Allegato
 
@@ -735,13 +739,13 @@ Allegato
 
 I
 
-La legge del 24 marzo 1995[^49] sulle borse è abrogata.
+La legge del 24 marzo 1995[^50] sulle borse è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^50]
+...[^51]
 
 [^1]: RS 101
 [^2]: FF 2015 7293
@@ -751,10 +755,10 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^6]: RS 831.40
 [^7]: RS 952.0
 [^8]: RS 952.0
-[^9]: Nuovo testo giusta il n. I 7 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^9]: Nuovo testo giusta la cifra I n. 7 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
 [^10]: RS 956.1
 [^11]: RS 952.0
-[^12]: Nuovo testo giusta il n. I 7 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
+[^12]: Nuovo testo giusta la cifra I n. 7 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).
 [^13]: RS 950.1
 [^14]: RS 950.1
 [^15]: RS 0.221.371
@@ -764,7 +768,7 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^19]: RS 172.021
 [^20]: Introdotto dall’all. n. 5 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
 [^21]: Nuovo testo giusta l’all. n. 5 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
-[^22]: Introdotto dal n. I 7 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^22]: Introdotto dalla cifra I n. 7 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
 [^23]: RS 958.1
 [^24]: RS 952.0
 [^25]: RS 952.0
@@ -772,24 +776,25 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^27]: RS 952.0
 [^28]: RS 221.302
 [^29]: RS 956.1
-[^30]: RS 956.1
-[^31]: RS 221.302
-[^32]: RS 956.1
-[^33]: RS 220
-[^34]: RS 956.1
-[^35]: RS 952.0
-[^36]: Nuovo testo giusta il n. I 7 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^37]: RS 220
-[^38]: RS 956.1
-[^39]: RS 955.0
-[^40]: Introdotto dalla correzione della Commissione di redazione dell’AF del 24 sett. 2019 (RU 2019 5065). Correzione della Commissione di redazione dell’AF del 31 gen. 2020, pubblicata il 18 feb. 2020 (RU 2020 501).
-[^41]: La mod. può essere consultata alla RU 2019 5065, 2020 501.
-[^42]: RS 950.1
-[^43]: RS 221.214.1
-[^44]: RS 221.302
-[^45]: RS 952.0
-[^46]: RS 955.0
-[^47]: RS 956.1
-[^48]: O del 6 nov. 2019 concernente l’entrata in vigore integrale della legge sugli istituti finanziari (RU 2019 4631).
-[^49]: [RU 1997 68, 2044; 2005 5269 all. n. II 7; 2006 2197 all. n. 146; 2008 5207 all. n. 16 6257; 2012 6679 all. n. 8; 2013 1103; 2014 4073 all. n. 6; 2015 1535 n. I 3, 5339 all. n. 11]
-[^50]: Le mod. possono essere consultate alla RU 2018 5247.
+[^30]: Introdotto dall’all. n. 10 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^31]: RS 956.1
+[^32]: RS 221.302
+[^33]: RS 956.1
+[^34]: RS 220
+[^35]: RS 956.1
+[^36]: RS 952.0
+[^37]: Nuovo testo giusta la cifra I n. 7 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^38]: RS 220
+[^39]: RS 956.1
+[^40]: RS 955.0
+[^41]: Introdotto dalla correzione della Commissione di redazione dell’AF del 24 set. 2019 (RU 2019 5065). Correzione della Commissione di redazione dell’AF del 31 gen. 2020, pubblicata il 18 feb. 2020 (RU 2020 501).
+[^42]: La mod. può essere consultata alla RU 2019 5065, 2020 501.
+[^43]: RS 950.1
+[^44]: RS 221.214.1
+[^45]: RS 221.302
+[^46]: RS 952.0
+[^47]: RS 955.0
+[^48]: RS 956.1
+[^49]: O del 6 nov. 2019 concernente l’entrata in vigore integrale della legge sugli istituti finanziari (RU 2019 4631).
+[^50]: [RU 1997 68, 2044; 2005 5269 all. n. II 7; 2006 2197 all. n. 146; 2008 5207 all. n. 16 6257; 2012 6679 all. n. 8; 2013 1103; 2014 4073 all. n. 6; 2015 1535 n. I 3, 5339 all. n. 11]
+[^51]: Le mod. possono essere consultate alla RU 2018 5247.
