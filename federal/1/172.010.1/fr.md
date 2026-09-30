@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2026-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20260301/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20260301-fr-xml-3.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20261001-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du gouvernement et de l’administration
 
 (OLOGA)
 
-du 25 novembre 1998 (État le 1<sup>er</sup> mars 2026)
+du 25 novembre 1998 (État le 1<sup>er</sup> octobre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -761,6 +761,14 @@ Dans l’exercice des tâches de contrôle prévues par la loi, le Conseil féd�
 
 <sup>2</sup> Le Conseil fédéral ordonne l’ouverture d’une enquête administrative si plus d’un département ou un département et la Chancellerie fédérale sont concernés.
 
+###### Art. 27c<sup>bis</sup>[^92] Coordination
+
+<sup>1</sup> Lorsque le Conseil fédéral ordonne l’ouverture d’une enquête administrative, il charge un département ou la Chancellerie fédérale d’en assurer la coordination.
+
+<sup>2</sup> Il peut lui déléguer certaines tâches de l’autorité ayant ordonné l’ouverture de l’enquête. Dans tous les cas, il décide lui-même de l’objet et de la date butoir de l’enquête (art. 27*e*, al. 1, let. a et i) ainsi que de la suite à y donner (art. 27*j*, al. 4).
+
+<sup>3</sup> Le département chargé de la coordination ou la Chancellerie fédérale lorsqu’elle en est chargée informe régulièrement le Conseil fédéral de l’avancement de l’enquête et porte le rapport d’enquête à sa connaissance.
+
 ###### Art. 27d Organe chargé de l’enquête
 
 <sup>1</sup>
@@ -775,7 +783,7 @@ Toute enquête administrative doit être confiée à des personnes:
 
 <sup>3</sup> L’organe chargé de l’enquête peut, dans les limites de son mandat, édicter des directives; il ne peut pas édicter de décision.
 
-<sup>4</sup> Les dispositions sur la récusation de l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^92] sont applicables par analogie.
+<sup>4</sup> Les dispositions sur la récusation de l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^93] sont applicables par analogie.
 
 ###### Art. 27e Mandat
 
@@ -803,7 +811,7 @@ L’autorité qui ordonne l’ouverture de l’enquête donne un mandat écrit. 
 
 ###### Art. 27g Exécution de l’enquête
 
-<sup>1</sup> Pour constater les faits, l’organe chargé de l’enquête procède à l’administration des preuves conformément à l’art. 12 PA[^93]. L’audition de témoins n’est pas reconnue dans les enquêtes administratives.
+<sup>1</sup> Pour constater les faits, l’organe chargé de l’enquête procède à l’administration des preuves conformément à l’art. 12 PA[^94]. L’audition de témoins n’est pas reconnue dans les enquêtes administratives.
 
 <sup>2</sup> Les autorités et les employés de la Confédération touchés par une enquête administrative sont tenus de collaborer à la constatation des faits.
 
@@ -821,9 +829,9 @@ L’autorité qui ordonne l’ouverture de l’enquête donne un mandat écrit. 
 
 <sup>3</sup> Il informe les personnes extérieures à l’administration fédérale, qui seront interrogées, qu’elles sont libres de refuser de témoigner.
 
-###### Art. 27i[^94] Protection des données personnelles
+###### Art. 27i[^95] Protection des données personnelles
 
-Tout service administratif appelé à communiquer des données personnelles à l’organe chargé de l’enquête doit s’assurer de lui-même que les exigences fixées dans la loi fédérale du 25 septembre 2020 sur la protection des données[^95] sont remplies.
+Tout service administratif appelé à communiquer des données personnelles à l’organe chargé de l’enquête doit s’assurer de lui-même que les exigences fixées dans la loi fédérale du 25 septembre 2020 sur la protection des données[^96] sont remplies.
 
 ###### Art. 27j Résultats
 
@@ -837,7 +845,7 @@ Tout service administratif appelé à communiquer des données personnelles à l
 
 <sup>5</sup> Les résultats d’une enquête administrative peuvent donner lieu à l’ouverture d’autres procédures, prévues en particulier par le droit du personnel.
 
-# Chapitre 3a[^96] Approbation d’actes législatifs cantonaux
+# Chapitre 3a[^97] Approbation d’actes législatifs cantonaux
 
 ###### Art. 27k Remise des actes législatifs des cantons (art. 61b, al. 1, LOGA)
 
@@ -865,7 +873,7 @@ En l’absence de litige, le département compétent donne son approbation dans 
 
 <sup>3</sup> Dans le cas contraire, il soumet le dossier au Conseil fédéral dans les deux mois, en lui proposant d’approuver l’acte sous réserve ou de refuser l’approbation.
 
-# Chapitre 3b[^97] Conventions des cantons entre eux ou avec l’étranger
+# Chapitre 3b[^98] Conventions des cantons entre eux ou avec l’étranger
 
 ###### Art. 27o Information de la Confédération (art. 61c, al. 1, LOGA)
 
@@ -920,7 +928,7 @@ Le Conseil fédéral édicte une ordonnance sur l’organisation de chaque dépa
 
 - a. les objectifs, les principes et les compétences décisionnelles du département ou de la Chancellerie fédérale;
 - b. les objectifs, les tâches et les compétences décisionnelles des groupements et des offices;
-- c.[^98] l’organe du département auquel les unités administratives décentralisées sont rattachées et, pour autant qu’ils ne soient pas définis dans d’autres dispositions, les objectifs, les tâches et les compétences décisionnelles de ces unités.
+- c.[^99] l’organe du département auquel les unités administratives décentralisées sont rattachées et, pour autant qu’ils ne soient pas définis dans d’autres dispositions, les objectifs, les tâches et les compétences décisionnelles de ces unités.
 
 ###### Art. 29 Règlements d’organisation des départements et de la Chancellerie fédérale (art. 37 et 43, al. 4, LOGA)
 
@@ -931,7 +939,7 @@ Les départements et la Chancellerie fédérale se donnent chacun un règlement 
 - a. les principes de direction du département ou de la Chancellerie fédérale;
 - b. les principes d’organisation du département ou de la Chancellerie fédérale, pour autant qu’ils ne soient pas définis dans d’autres dispositions;
 - c. la délégation de signature;
-- d.[^99] le recours des groupements et des offices à des consultants externes.
+- d.[^100] le recours des groupements et des offices à des consultants externes.
 
 <sup>2</sup> Les départements responsables ou la Chancellerie fédérale peuvent arrêter un règlement d’organisation commun pour les tâches interdépartementales.
 
@@ -946,11 +954,11 @@ Les départements et la Chancellerie fédérale se donnent chacun un règlement 
 Les instructions et les documents auxiliaires portent notamment sur:
 
 - a. la préparation des affaires du Conseil fédéral;
-- b.[^100] …
+- b.[^101] …
 - c. l’établissement des messages et des rapports du Conseil fédéral aux Chambres fédérales;
 - d. la préparation et l’établissement d’actes législatifs fédéraux;
 - e. les principes de l’attribution des compétences décisionnelles au niveau adéquat;
-- f. la phase préliminaire de la procédure législative, pour autant qu’elle ne soit pas réglée dans l’ordonnance du 17 juin 1991 sur la procédure de consultation[^101];
+- f. la phase préliminaire de la procédure législative, pour autant qu’elle ne soit pas réglée dans l’ordonnance du 17 juin 1991 sur la procédure de consultation[^102];
 - g. l’utilisation des ressources, notamment dans les domaines du personnel, des finances, de l’informatique et de la logistique;
 - h. la composition, la nomination, les mandats et les procédures des organes d’état-major, de planification et de coordination, ainsi que leurs rapports avec le reste de l’administration;
 - i. les relations de l’administration fédérale avec l’étranger;
@@ -959,31 +967,31 @@ Les instructions et les documents auxiliaires portent notamment sur:
 - l. l’autorisation de régler seul des affaires donnée au président de la Confédération en vertu de l’art. 26, al. 4, LOGA;
 - m. la coordination de l’information et de la communication.
 
-## Section 2 Autorisation de procéder à des actes pour un état étranger et pour des tribunaux internationaux[^102]
+## Section 2 Autorisation de procéder à des actes pour un état étranger et pour des tribunaux internationaux[^103]
 
 ###### Art. 31
 
-<sup>1</sup> Dans leur domaine, les départements et la Chancellerie fédérale décident des autorisations de procéder pour un état étranger à des actes qui relèvent des pouvoirs publics, prévues à l’art. 271, ch. 1, du code pénal[^103].
+<sup>1</sup> Dans leur domaine, les départements et la Chancellerie fédérale décident des autorisations de procéder pour un état étranger à des actes qui relèvent des pouvoirs publics, prévues à l’art. 271, ch. 1, du code pénal[^104].
 
-<sup>1bis</sup> Les autorisations selon l’art. 22 de l’arrêté fédéral du 21 décembre 1995 relatif à la coopération avec les tribunaux internationaux chargés de poursuivre les violations graves du droit international humanitaire[^104] sont octroyées par l’Office fédéral de la justice.[^105]
+<sup>1bis</sup> Les autorisations selon l’art. 22 de l’arrêté fédéral du 21 décembre 1995 relatif à la coopération avec les tribunaux internationaux chargés de poursuivre les violations graves du droit international humanitaire[^105] sont octroyées par l’Office fédéral de la justice.[^106]
 
 <sup>2</sup> Les cas d’importance majeure, sur le plan politique ou autre, doivent être soumis au Conseil fédéral.
 
-<sup>3</sup> Les décisions doivent être communiquées au Ministère public de la Confédération et aux départements concernés.[^106]
+<sup>3</sup> Les décisions doivent être communiquées au Ministère public de la Confédération et aux départements concernés.[^107]
 
 ## Section 3 …
 
-###### Art. 32[^107]
+###### Art. 32[^108]
 
 ## Section 4 …
 
-###### Art. 33[^108]
+###### Art. 33[^109]
 
 ## Section 5 Abrogation du droit en vigueur
 
 ###### Art. 34
 
-L’arrêté du Conseil fédéral du 7 juillet 1971 donnant pouvoir aux départements et à la chancellerie fédérale d’accorder l’autorisation prévue à l’art. 271, ch. 1, du code pénal[^109] est abrogé.
+L’arrêté du Conseil fédéral du 7 juillet 1971 donnant pouvoir aux départements et à la chancellerie fédérale d’accorder l’autorisation prévue à l’art. 271, ch. 1, du code pénal[^110] est abrogé.
 
 ## Section 6 Entrée en vigueur
 
@@ -991,19 +999,19 @@ L’arrêté du Conseil fédéral du 7 juillet 1971 donnant pouvoir aux départe
 
 <sup>1</sup> La présente ordonnance entre en vigueur, sous réserve de l’al. 2, le 1<sup>er</sup> janvier 1999.
 
-<sup>2</sup> Les art. 26 et 27 entrent en vigueur en même temps que l’ordonnance du 5 mai 1999 sur l’organisation de la Chancellerie fédérale[^110].
+<sup>2</sup> Les art. 26 et 27 entrent en vigueur en même temps que l’ordonnance du 5 mai 1999 sur l’organisation de la Chancellerie fédérale[^111].
 
-# Disposition transitoire de la modification du 26 novembre 2008[^111]
+# Disposition transitoire de la modification du 26 novembre 2008[^112]
 
 <sup>1</sup> Jusqu’au renouvellement intégral des commissions extraparlementaires en 2011, les départements procèdent au remplacement des membres des commissions qu’ils ont instituées avant le 1<sup>er</sup> janvier 2009.
 
 <sup>2</sup> Jusqu’au renouvellement intégral des commissions extraparlementaires en 2011, l’art. 8*f* ne s’applique qu’aux membres des commissions nouvellement instituées.
 
-# Disposition transitoire de la modification du 27 novembre 2009[^112]
+# Disposition transitoire de la modification du 27 novembre 2009[^113]
 
 Les indemnités versées aux membres des commissions extraparlementaires sont adaptées aux dispositions de la modification du 27 novembre 2009 de la présente ordonnance dans les meilleurs délais, mais au plus tard pour le début de la nouvelle législature du Conseil national.
 
-# Dispositions transitoires de la modification du 30 juin 2010[^113]
+# Dispositions transitoires de la modification du 30 juin 2010[^114]
 
 Si le rattachement à l’administration décentralisée d’une unité administrative au sens de l’annexe 1 a des effets sur le statut de la caisse de pensions de cette unité, ceux-ci ne se réalisent qu’avec la modification des dispositions d’organisation de la loi spécifique.
 
@@ -1147,7 +1155,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) |
 |  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d’hotel (SCH) |
 |  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung (SERV) Assurance suisse contre les risques à l’exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l’export (ASRE) |
-|  |  |  |  | 2.2.4[^114] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
+|  |  |  |  | 2.2.4[^115] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
 |  |  |  |  | 2.2.5 | Eidgenössische Technische Hochschule Zürich (ETHZ) École polytechnique fédérale de Zürich (EPFZ) Politecnico federale di Zurigo (PFZ) Scola politecnica federala Turitg (SPFT) |
 |  |  |  |  | 2.2.6 | Eidgenössische Technische Hochschule Lausanne (ETHL) École polytechnique fédérale de Lausanne (EPFL) Politecnico federale di Losanna (PFL) Scola politecnica federala Losanna (SPFL) |
 |  |  |  |  | 2.2.7 | Paul-Scherrer-Institut (PSI) Institut Paul Scherrer (PSI) Istituto Paul Scherrer (PSI) Institut Paul Scherrer (PSI) |
@@ -1216,8 +1224,8 @@ Annexe 2
 | DETEC | Commission d’experts pour la taxe d’incitation sur les COV Commission de la recherche en matière de routes Commission fédérale de la loi sur la durée du travail |
 | DFAE | Commission consultative de la coopération internationale Commission suisse pour l’UNESCO |
 | DFF | Commission de conciliation selon la loi sur l’égalité Organe consultatif en matière de taxe sur la valeur ajoutée |
-| DFI | Commission d’experts du fonds de prévention du tabagisme Commission d’experts pour l’encouragement du cinéma Commission de la Bibliothèque nationale suisse[^115] Commission de la statistique fédérale Commission de surveillance de la Collection Oskar Reinhart Am Römerholz à Winterthour Commission fédérale contre le racisme Commission fédérale pour les questions familiales Commission fédérale de la nutrition Commission fédérale de l’assurance-vieillesse, survivants et invalidité Commission fédérale de la fondation Gottfried Keller Commission fédérale de la prévoyance professionnelle Commission fédérale des analyses, moyens et appareils Commission fédérale des beaux-arts Commission fédérale des médicaments Commission fédérale des prestations générales et des principes Commission fédérale du cinéma Commission fédérale du design Commission fédérale pour l’enfance et la jeunesse Commission fédérale pour la préparation en cas de pandémie[^116] Commission fédérale pour les questions liées aux addictions et à la prévention des maladies non transmissibles[^117] Commission fédérale pour les questions liées aux infections sexuellement transmissibles Commission fédérale pour les affaires relatives à la Convention sur la conservation des espèces CITES Commission fédérale pour les questions féminines Commission fédérale pour les vaccinations Commission pour la diffusion de la formation suisse à l’étranger |
-| DFJP | Commission chargée d’examiner les demandes de subventions pour des projets pilotes Commission consultative sur les mesures de coercition à des fins d’assistance et les placements extrafamiliaux antérieurs à 1981 Commission fédérale d’experts en matière de registre de commerce Commission fédérale en matière de poursuite et de faillite Commission fédérale des migrations[^118] |
+| DFI | Commission d’experts du fonds de prévention du tabagisme Commission d’experts pour l’encouragement du cinéma Commission de la Bibliothèque nationale suisse[^116] Commission de la statistique fédérale Commission de surveillance de la Collection Oskar Reinhart Am Römerholz à Winterthour Commission fédérale contre le racisme Commission fédérale pour les questions familiales Commission fédérale de la nutrition Commission fédérale de l’assurance-vieillesse, survivants et invalidité Commission fédérale de la fondation Gottfried Keller Commission fédérale de la prévoyance professionnelle Commission fédérale des analyses, moyens et appareils Commission fédérale des beaux-arts Commission fédérale des médicaments Commission fédérale des prestations générales et des principes Commission fédérale du cinéma Commission fédérale du design Commission fédérale pour l’enfance et la jeunesse Commission fédérale pour la préparation en cas de pandémie[^117] Commission fédérale pour les questions liées aux addictions et à la prévention des maladies non transmissibles[^118] Commission fédérale pour les questions liées aux infections sexuellement transmissibles Commission fédérale pour les affaires relatives à la Convention sur la conservation des espèces CITES Commission fédérale pour les questions féminines Commission fédérale pour les vaccinations Commission pour la diffusion de la formation suisse à l’étranger |
+| DFJP | Commission chargée d’examiner les demandes de subventions pour des projets pilotes Commission consultative sur les mesures de coercition à des fins d’assistance et les placements extrafamiliaux antérieurs à 1981 Commission fédérale d’experts en matière de registre de commerce Commission fédérale en matière de poursuite et de faillite Commission fédérale des migrations[^119] |
 
 ## 2. Commissions extraparlementaires de suivi du marché: types de commission, montant de l’indemnité et département compétent
 
@@ -1356,30 +1364,31 @@ Annexe 3
 [^89]: Introduite par l’annexe ch. 1 de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
 [^90]: Introduite par le ch. I de l’O du 10 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5251).
 [^91]: RS 172.220.111.3
-[^92]: RS 172.021
+[^92]: Introduit par le ch. I de l’O du 12 août 2026, en vigueur depuis le 1er oct. 2026 (RO 2026 420).
 [^93]: RS 172.021
-[^94]: Nouvelle teneur selon l’annexe 2 ch. II 14 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^95]: RS 235.1
-[^96]: Introduit par le ch. I de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2006 (RO 2006 1269).
+[^94]: RS 172.021
+[^95]: Nouvelle teneur selon l’annexe 2 ch. II 14 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^96]: RS 235.1
 [^97]: Introduit par le ch. I de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2006 (RO 2006 1269).
-[^98]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^99]: Introduite par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002 (RO 2002 2827).
-[^100]: Abrogée par le ch. I de l’O du 21 août 2002, avec effet au 1er oct. 2002 (RO 2002 2827).
-[^101]: [RO 1991 1632; 1996 1651 art. 22. RO 2005 4103 art. 22]. Voir actuellement l’O du 17 août 2005 sur la consultation (RS 172.061.1).
-[^102]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004 (RO 2004 433).
-[^103]: RS 311.0
-[^104]: RS 351.20. Actuellement: loi fédérale.
-[^105]: Introduit par l’annexe ch. 2 de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004 (RO 2004 433).
-[^106]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004 (RO 2004 433).
-[^107]: Abrogé par le ch. I de l’O du 21 août 2002, avec effet au 1er oct. 2002 (RO 2002 2827).
-[^108]: Abrogé par le ch. I de l’O du 16 janv. 2008, avec effet au 1er fév. 2008 (RO 2008 191).
-[^109]: [RO 1971 1053]
-[^110]: [RO 1999 1757; 2002 2827 ch. III; 2004 4521; 2007 349, 4477 ch. IV 7. RO 2008 5153 art. 11]. Cette O est entrée en vigueur le 1er juin 1999.
-[^111]: RO 2008 5949
-[^112]: RO 2009 6137
-[^113]: RO 2010 3175
-[^114]: La dénomination de l’unité administrative a été adaptée au 1er août 2021 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
-[^115]: Cette commission a été dissoute à la fin de l’année 2020.
-[^116]: La désignation de la commission a été adaptée en application de l’art. 20, al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2024.
-[^117]: La désignation de la commission a été adaptée en application de l’art. 20, al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2020.
-[^118]: La désignation de la commission a été adaptée en application de l’art. 16, al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937), avec effet au 1er janv. 2016.
+[^98]: Introduit par le ch. I de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2006 (RO 2006 1269).
+[^99]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^100]: Introduite par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002 (RO 2002 2827).
+[^101]: Abrogée par le ch. I de l’O du 21 août 2002, avec effet au 1er oct. 2002 (RO 2002 2827).
+[^102]: [RO 1991 1632; 1996 1651 art. 22. RO 2005 4103 art. 22]. Voir actuellement l’O du 17 août 2005 sur la consultation (RS 172.061.1).
+[^103]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004 (RO 2004 433).
+[^104]: RS 311.0
+[^105]: RS 351.20. Actuellement: loi fédérale.
+[^106]: Introduit par l’annexe ch. 2 de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004 (RO 2004 433).
+[^107]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004 (RO 2004 433).
+[^108]: Abrogé par le ch. I de l’O du 21 août 2002, avec effet au 1er oct. 2002 (RO 2002 2827).
+[^109]: Abrogé par le ch. I de l’O du 16 janv. 2008, avec effet au 1er fév. 2008 (RO 2008 191).
+[^110]: [RO 1971 1053]
+[^111]: [RO 1999 1757; 2002 2827 ch. III; 2004 4521; 2007 349, 4477 ch. IV 7. RO 2008 5153 art. 11]. Cette O est entrée en vigueur le 1er juin 1999.
+[^112]: RO 2008 5949
+[^113]: RO 2009 6137
+[^114]: RO 2010 3175
+[^115]: La dénomination de l’unité administrative a été adaptée au 1er août 2021 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
+[^116]: Cette commission a été dissoute à la fin de l’année 2020.
+[^117]: La désignation de la commission a été adaptée en application de l’art. 20, al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2024.
+[^118]: La désignation de la commission a été adaptée en application de l’art. 20, al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2020.
+[^119]: La désignation de la commission a été adaptée en application de l’art. 16, al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937), avec effet au 1er janv. 2016.

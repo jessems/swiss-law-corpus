@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2026-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20260301/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20260301-it-xml-3.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20261001/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20261001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Governo e dell’Amministrazione
 
 (OLOGA)
 
-del 25 novembre 1998 (Stato 1° marzo 2026)
+del 25 novembre 1998 (Stato 1° ottobre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -468,7 +468,7 @@ I membri delle commissioni extraparlamentari possono essere indennizzati soltant
 
 ## Sezione 2: …
 
-###### Art. 9 a 10c [^61]
+###### Art. 9–10c [^61]
 
 # Capitolo 3: Direzione dell’attività del Governo e dell’Amministrazione
 
@@ -761,6 +761,14 @@ Nell’esercizio dei compiti legali di controllo, il Consiglio federale e il pre
 
 <sup>2</sup> Il Consiglio federale ordina l’inchiesta se un’inchiesta amministrativa interessa più di un Dipartimento o un Dipartimento e la Cancelleria federale.
 
+###### Art. 27c<sup>bis</sup>[^92] Coordinamento
+
+<sup>1</sup> Se ordina un’inchiesta amministrativa, il Consiglio federale incarica un Dipartimento o la Cancelleria federale di assicurarne il coordinamento.
+
+<sup>2</sup> Può affidare a tale Dipartimento o alla Cancelleria federale determinati compiti dell’autorità che ordina l’inchiesta. Decide in ogni caso esso stesso in merito all’oggetto e al termine ultimo (art. 27*e* cpv. 1 lett. a e i), nonché alle conseguenze dell’inchiesta amministrativa (art. 27*j* cpv. 4).
+
+<sup>3</sup> Il Dipartimento incaricato del coordinamento o la Cancelleria federale informa regolarmente il Consiglio federale sull’andamento dell’inchiesta e gli sottopone il relativo rapporto.
+
 ###### Art. 27d Organi d’inchiesta
 
 <sup>1</sup>
@@ -775,7 +783,7 @@ L’inchiesta amministrativa è affidata a persone:
 
 <sup>3</sup> L’organo d’inchiesta può, nei limiti del suo mandato, emanare le necessarie istruzioni ma non decisioni formali.
 
-<sup>4</sup> Le disposizioni concernenti la ricusazione di cui all’articolo 10 della legge federale del 20 dicembre 1968[^92] sulla procedura amministrativa (PA) sono applicabili per analogia.
+<sup>4</sup> Le disposizioni concernenti la ricusazione di cui all’articolo 10 della legge federale del 20 dicembre 1968[^93] sulla procedura amministrativa (PA) sono applicabili per analogia.
 
 ###### Art. 27e Mandato d’inchiesta
 
@@ -803,7 +811,7 @@ L’autorità che ordina l’inchiesta rilascia un mandato d’inchiesta scritto
 
 ###### Art. 27g Esecuzione
 
-<sup>1</sup> Per accertare i fatti, l’organo d’inchiesta si attiene ai mezzi di prova di cui all’articolo 12 PA[^93]. Nell’ambito dell’inchiesta amministrativa non si procede però all’audizione di testimoni.
+<sup>1</sup> Per accertare i fatti, l’organo d’inchiesta si attiene ai mezzi di prova di cui all’articolo 12 PA[^94]. Nell’ambito dell’inchiesta amministrativa non si procede però all’audizione di testimoni.
 
 <sup>2</sup> Le autorità e gli impiegati della Confederazione coinvolti nell’inchiesta amministrativa sono tenuti a collaborare all’accertamento dei fatti.
 
@@ -821,9 +829,9 @@ L’autorità che ordina l’inchiesta rilascia un mandato d’inchiesta scritto
 
 <sup>3</sup> L’organo d’inchiesta informa le persone estranee all’Amministrazione federale che devono essere sentite che non sono obbligate a rilasciare informazioni.
 
-###### Art. 27i[^94] Protezione dei dati personali
+###### Art. 27i[^95] Protezione dei dati personali
 
-Ogni servizio amministrativo invitato dall’organo d’inchiesta a rendere noti dati personali è tenuto, nella propria sfera di competenza, a garantire l’osservanza delle disposizioni della legge federale del 25 settembre 2020[^95] sulla protezione dei dati.
+Ogni servizio amministrativo invitato dall’organo d’inchiesta a rendere noti dati personali è tenuto, nella propria sfera di competenza, a garantire l’osservanza delle disposizioni della legge federale del 25 settembre 2020[^96] sulla protezione dei dati.
 
 ###### Art. 27j Risultati
 
@@ -837,7 +845,7 @@ Ogni servizio amministrativo invitato dall’organo d’inchiesta a rendere noti
 
 <sup>5</sup> I risultati di un’inchiesta amministrativa possono essere motivo per l’apertura di altri procedimenti, segnatamente di diritto del personale.
 
-# Capitolo 3a:[^96] Approvazione di atti legislativi dei Cantoni
+# Capitolo 3a:[^97] Approvazione di atti legislativi dei Cantoni
 
 ###### Art. 27k Presentazione (art. 61b cpv. 1 LOGA)
 
@@ -865,7 +873,7 @@ Se il caso non è controverso, il dipartimento dà la sua approvazione entro due
 
 <sup>3</sup> In caso contrario il dipartimento sottopone l’oggetto al Consiglio federale entro due mesi, proponendogli di approvare l’atto con riserva o di rifiutare l’approvazione.
 
-# Capitolo 3b:[^97] Trattati intercantonali o dei Cantoni con l’estero
+# Capitolo 3b:[^98] Trattati intercantonali o dei Cantoni con l’estero
 
 ###### Art. 27o Informazione nei confronti della Confederazione (art. 61c cpv. 1 LOGA)
 
@@ -920,7 +928,7 @@ Il Consiglio federale emana un’ordinanza sull’organizzazione di ogni diparti
 
 - a. gli obiettivi, i principi e le competenze dei dipartimenti, rispettivamente della Cancelleria federale;
 - b. gli obiettivi, i compiti e le competenze dei gruppi e degli uffici;
-- c.[^98] l’attribuzione interna ai dipartimenti delle unità amministrative decentralizzate, nonché, nella misura in cui non siano disciplinati in altro modo, i loro obiettivi, compiti e competenze.
+- c.[^99] l’attribuzione interna ai dipartimenti delle unità amministrative decentralizzate, nonché, nella misura in cui non siano disciplinati in altro modo, i loro obiettivi, compiti e competenze.
 
 ###### Art. 29 Regolamenti interni dei dipartimenti e della Cancelleria federale (art. 37 e 43 cpv. 4 LOGA)
 
@@ -931,7 +939,7 @@ I dipartimenti e la Cancelleria federale emanano propri regolamenti interni. Vi 
 - a. i principi di direzione del dipartimento, rispettivamente della Cancelleria federale;
 - b. i principi d’organizzazione del dipartimento, rispettivamente della Cancelleria federale, nella misura in cui non siano disciplinati da altre prescrizioni;
 - c. la procura a firmare;
-- d.[^99] il ricorso a consulenti esterni da parte di gruppi e uffici.
+- d.[^100] il ricorso a consulenti esterni da parte di gruppi e uffici.
 
 <sup>2</sup> Per i compiti interdipartimentali, i dipartimenti competenti, rispettivamente la Cancelleria federale possono emanare un regolamento interno comune.
 
@@ -946,11 +954,11 @@ I dipartimenti e la Cancelleria federale emanano propri regolamenti interni. Vi 
 Le istruzioni e i documenti ausiliari disciplinano segnatamente:
 
 - a. la preparazione degli affari del Consiglio federale;
-- b.[^100] …
+- b.[^101] …
 - c. la struttura di messaggi e rapporti del Consiglio federale alle Camere federali;
 - d. l’elaborazione e l’impostazione di atti legislativi della Confederazione;
 - e. i principi dell’attribuzione delle competenze al livello adeguato;
-- f. la procedura legislativa preliminare, nella misura in cui non sia disciplinata nell’ordinanza del 17 giugno 1991[^101] sulla procedura di consultazione;
+- f. la procedura legislativa preliminare, nella misura in cui non sia disciplinata nell’ordinanza del 17 giugno 1991[^102] sulla procedura di consultazione;
 - g. l’impiego delle risorse, segnatamente nei settori del personale, delle finanze, dell’informatica e della logistica;
 - h. la composizione e la nomina, i mandati, la procedura degli organi di stato maggiore, di pianificazione e di coordinamento, nonché i loro rapporti con il resto dell’Amministrazione;
 - i. la cura dei rapporti internazionali dell’Amministrazione federale;
@@ -959,31 +967,31 @@ Le istruzioni e i documenti ausiliari disciplinano segnatamente:
 - l. le abilitazioni del presidente della Confederazione in applicazione dell’articolo 26 capoverso 4 LOGA;
 - m. il coordinamento dell’informazione e della comunicazione.
 
-## Sezione 2: Autorizzazione a compiere atti per conto di uno Stato estero e di tribunali internazionali[^102]
+## Sezione 2: Autorizzazione a compiere atti per conto di uno Stato estero e di tribunali internazionali[^103]
 
 ###### Art. 31
 
-<sup>1</sup> Nel loro ambito, i dipartimenti e la Cancelleria federale decidono in merito alle autorizzazioni secondo l’articolo 271 numero 1 del Codice penale[^103] a compiere atti per conto di uno Stato estero.
+<sup>1</sup> Nel loro ambito, i dipartimenti e la Cancelleria federale decidono in merito alle autorizzazioni secondo l’articolo 271 numero 1 del Codice penale[^104] a compiere atti per conto di uno Stato estero.
 
-<sup>1bis</sup> L’Ufficio federale di giustizia è competente per accordare le autorizzazioni ai sensi dell’articolo 22 del Decreto federale del 21 dicembre 1995[^104] concernente la cooperazione con i tribunali internazionali incaricati del perseguimento penale delle violazioni gravi del diritto internazionale umanitario.[^105]
+<sup>1bis</sup> L’Ufficio federale di giustizia è competente per accordare le autorizzazioni ai sensi dell’articolo 22 del Decreto federale del 21 dicembre 1995[^105] concernente la cooperazione con i tribunali internazionali incaricati del perseguimento penale delle violazioni gravi del diritto internazionale umanitario.[^106]
 
 <sup>2</sup> Casi di importanza fondamentale, politica o di altro genere vanno sottoposti al Consiglio federale.
 
-<sup>3</sup> Le decisioni sono comunicate al Ministero pubblico della Confederazione e ai dipartimenti cointeressati.[^106]
+<sup>3</sup> Le decisioni sono comunicate al Ministero pubblico della Confederazione e ai dipartimenti cointeressati.[^107]
 
 ## Sezione 3: …
 
-###### Art. 32[^107]
+###### Art. 32[^108]
 
 ## Sezione 4: …
 
-###### Art. 33[^108]
+###### Art. 33[^109]
 
 ## Sezione 5: Diritto previgente: abrogazione
 
 ###### Art. 34
 
-Il decreto del Consiglio federale del 7 luglio 1971[^109] che dà facoltà ai Dipartimenti e alla Cancelleria federale di accordare l’autorizzazione prevista dall’articolo 271 numero 1 del Codice penale svizzero è abrogato.
+Il decreto del Consiglio federale del 7 luglio 1971[^110] che dà facoltà ai Dipartimenti e alla Cancelleria federale di accordare l’autorizzazione prevista dall’articolo 271 numero 1 del Codice penale svizzero è abrogato.
 
 ## Sezione 6: Entrata in vigore
 
@@ -991,19 +999,19 @@ Il decreto del Consiglio federale del 7 luglio 1971[^109] che dà facoltà ai Di
 
 <sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 1999.
 
-<sup>2</sup> Gli articoli 26 e 27 entrano in vigore simultaneamente all’ordinanza del 5 maggio 1999[^110] sull’organizzazione della Cancelleria federale.
+<sup>2</sup> Gli articoli 26 e 27 entrano in vigore simultaneamente all’ordinanza del 5 maggio 1999[^111] sull’organizzazione della Cancelleria federale.
 
-# Disposizione transitoria relativa alla modifica del 26 novembre 2008[^111]
+# Disposizione transitoria relativa alla modifica del 26 novembre 2008[^112]
 
 <sup>1</sup> Fino al rinnovo integrale nel 2011, i dipartimenti continuano a provvedere alle nomine sostitutive dei membri delle commissioni extraparlamentari che hanno istituito prima del 1° gennaio 2009.
 
 <sup>2</sup> Fino al rinnovo integrale nel 2011, l’articolo 8*f*sull’indicazione delle relazioni d’interesse si applica solo ai membri delle commissioni extraparlamentari neocostituite.
 
-# Disposizione transitoria della modifica del 27 novembre 2009[^112]
+# Disposizione transitoria della modifica del 27 novembre 2009[^113]
 
 Le indennità dei membri delle commissioni extraparlamentari sono adeguate quanto prima alle disposizioni della modifica del 27 novembre 2009 della presente ordinanza, ma al più tardi per l’inizio del prossimo mandato.
 
-# Disposizioni transitorie della modifica del 30 giugno 2010[^113]
+# Disposizioni transitorie della modifica del 30 giugno 2010[^114]
 
 Se l’attribuzione di un’unità amministrativa all’Amministrazione federale decentralizzata conformemente all’allegato 1 ha ripercussioni sullo statuto della cassa pensioni di tale unità, queste hanno effetto soltanto con la modifica delle pertinenti disposizioni organizzative nella legge speciale.
 
@@ -1146,7 +1154,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) |
 |  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d’hotel (SCH) |
 |  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung (SERV) Assurance suisse contre les risques à l’exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l’export (ASRE) |
-|  |  |  |  | 2.2.4<br>[^114] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
+|  |  |  |  | 2.2.4<br>[^115] | Eidgenössische Hochschule für Berufsbildung <br>(EHB) Haute école fédérale en formation professionnelle <br>(HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) |
 |  |  |  |  | 2.2.5 | Eidgenössische Technische Hochschule Zürich (ETHZ) Ecole polytechnique fédérale de Zürich (EPFZ) Politecnico federale di Zurigo (PFZ) Scola politecnica federala Turitg (SPFT) |
 |  |  |  |  | 2.2.6 | Eidgenössische Technische Hochschule Lausanne (ETHL) Ecole polytechnique fédérale de Lausanne (EPFL) Politecnico federale di Losanna (PFL) Scola politecnica federala Losanna (SPFL) |
 |  |  |  |  | 2.2.7 | Paul-Scherrer-Institut (PSI) Institut Paul Scherrer (PSI) Istituto Paul Scherrer (PSI) Institut Paul Scherrer (PSI) |
@@ -1214,7 +1222,7 @@ Allegato 2
 | Dipartimento competente | Commissione extraparlamentare |
 |---|---|
 | DFAE | Commissione consultiva per la cooperazione internazionale Commissione svizzera per l’UNESCO |
-| DFI | Commissione di sorveglianza della Collezione Oskar Reinhart <br>Am Römerholz a Winterthur Commissione federale dei medicamenti Commissione federale del design Commissione federale per la nutrizione Commissione federale del cinema Commissione federale della fondazione Gottfried Keller Commissione federale delle prestazioni generali e delle questioni fondamentali Commissione federale delle analisi, dei mezzi e degli apparecchi Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità Commissione federale della previdenza professionale Commissione federale per le questioni femminili Commissione federale per le vaccinazioni Commissione federale per l’infanzia e la gioventù Commissione federale per la preparazione alle pandemie[^115] Commissione federale per le questioni relative alle infezioni sessualmente trasmissibili Commissione federale contro il razzismo Commissione federale per le questioni familiari Commissione federale delle belle arti Commissione peritale per il fondo per la prevenzione del tabagismo Commissione di esperti per la promozione cinematografica Commissione della Biblioteca nazionale svizzera[^116] Commissione della statistica federale Commissione per la diffusione della formazione svizzera all’estero Commissione federale per gli affari riguardanti la Convenzione sulla protezione delle specie CITES Commissione federale per le questioni relative alle dipendenze e alla prevenzione delle malattie non trasmissibili |
+| DFI | Commissione di sorveglianza della Collezione Oskar Reinhart <br>Am Römerholz a Winterthur Commissione federale dei medicamenti Commissione federale del design Commissione federale per la nutrizione Commissione federale del cinema Commissione federale della fondazione Gottfried Keller Commissione federale delle prestazioni generali e delle questioni fondamentali Commissione federale delle analisi, dei mezzi e degli apparecchi Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità Commissione federale della previdenza professionale Commissione federale per le questioni femminili Commissione federale per le vaccinazioni Commissione federale per l’infanzia e la gioventù Commissione federale per la preparazione alle pandemie[^116] Commissione federale per le questioni relative alle infezioni sessualmente trasmissibili Commissione federale contro il razzismo Commissione federale per le questioni familiari Commissione federale delle belle arti Commissione peritale per il fondo per la prevenzione del tabagismo Commissione di esperti per la promozione cinematografica Commissione della Biblioteca nazionale svizzera[^117] Commissione della statistica federale Commissione per la diffusione della formazione svizzera all’estero Commissione federale per gli affari riguardanti la Convenzione sulla protezione delle specie CITES Commissione federale per le questioni relative alle dipendenze e alla prevenzione delle malattie non trasmissibili |
 | DFF | Commissione di conciliazione secondo la legge sulla parità dei sessi Organo consultivo per l’imposta sul valore aggiunto |
 | DFGP | Commissione federale della migrazione Commissione federale degli esperti del registro di commercio Commissione incaricata di esaminare le domande di sussidio per progetti sperimentali Commissione federale in materia di esecuzione e fallimento Commissione consultiva per le misure coercitive a scopo assistenziale e i collocamenti extrafamiliari prima del 1981 |
 | DEFR | Commissione consultiva per l’agricoltura Commissione federale tripartita inerente alle attività dell’OIL Commissione federale del lavoro Commissione federale della formazione professionale Commissione federale del consumo Commissione federale dell’abitazione Commissione federale di accreditamento Commissione federale di maturità professionale Ufficio federale di conciliazione per i conflitti collettivi di lavoro Commissione federale per le questioni spaziali Commissione federale delle borse per studenti stranieri Forum PMI Commissione per la politica economica Commissione degli appalti pubblici Confederazione-Cantoni Consiglio della ricerca agronomica Comitato nazionale svizzero per la FAO Commissione tripartita federale per le misure accompagnatorie alla libera circolazione delle persone Commissione federale per la consulenza al Punto di contatto nazionale per le Linee guida dell’OCSE destinate alle imprese multinazionali |
@@ -1358,28 +1366,29 @@ Allegato 3
 [^89]: Introdotto dall’all. n. 1 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
 [^90]: Introdotta dalla cifra I dell’O del 10 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5251).
 [^91]: RS 172.220.111.3
-[^92]: RS 172.021
+[^92]: Introdotto dalla cifra I dell’O del 12 ago. 2026, in vigore dal 1° ott. 2026 (RU 2026 420).
 [^93]: RS 172.021
-[^94]: Nuovo testo giusta l’all. 2 cifra II n. 14 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^95]: RS 235.1
-[^96]: Introdotto dalla cifra I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
+[^94]: RS 172.021
+[^95]: Nuovo testo giusta l’all. 2 cifra II n. 14 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^96]: RS 235.1
 [^97]: Introdotto dalla cifra I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
-[^98]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^99]: Introdotta dalla cifra I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
-[^100]: Abrogata dalla cifra I dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002 (RU 2002 2827).
-[^101]: [RU 1991 1632, 1996 1651 art. 22. RU 2005 4103 art. 22]. Vedi ora l’O del 17 ago. 2005 sulla consultazione (RS 172.061.1).
-[^102]: Nuovo testo giusta l’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
-[^103]: RS 311.0
-[^104]: RS 351.20. Ora: LF.
-[^105]: Introdotto dall’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
-[^106]: Nuovo testo giusta l’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
-[^107]: Abrogato dalla cifra I dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002 (RU 2002 2827).
-[^108]: Abrogato dalla cifra I dell’O del 16 gen. 2008, con effetto dal 1° feb. 2008 (RU 2008 191).
-[^109]: [RU 1971 1053]
-[^110]: [RU 1999 1757; 2002 2827 cifra III; 2004 4521; 2007 349, 4477 cifra IV n. 7. RU 2008 5153 art. 11]. In vigore dal 1° giu. 1999.
-[^111]: RU 2008 5949
-[^112]: RU 2009 6137
-[^113]: RU 2010 3175
-[^114]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° ago. 2021.
-[^115]: La designazione della commissione è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2024.
-[^116]: Questo commissione è stata sciolta alla fine del 2020.
+[^98]: Introdotto dalla cifra I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
+[^99]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^100]: Introdotta dalla cifra I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
+[^101]: Abrogata dalla cifra I dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002 (RU 2002 2827).
+[^102]: [RU 1991 1632, 1996 1651 art. 22. RU 2005 4103 art. 22]. Vedi ora l’O del 17 ago. 2005 sulla consultazione (RS 172.061.1).
+[^103]: Nuovo testo giusta l’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
+[^104]: RS 311.0
+[^105]: RS 351.20. Ora: LF.
+[^106]: Introdotto dall’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
+[^107]: Nuovo testo giusta l’all. n. 2 dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
+[^108]: Abrogato dalla cifra I dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002 (RU 2002 2827).
+[^109]: Abrogato dalla cifra I dell’O del 16 gen. 2008, con effetto dal 1° feb. 2008 (RU 2008 191).
+[^110]: [RU 1971 1053]
+[^111]: [RU 1999 1757; 2002 2827 cifra III; 2004 4521; 2007 349, 4477 cifra IV n. 7. RU 2008 5153 art. 11]. In vigore dal 1° giu. 1999.
+[^112]: RU 2008 5949
+[^113]: RU 2009 6137
+[^114]: RU 2010 3175
+[^115]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° ago. 2021.
+[^116]: La designazione della commissione è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2024.
+[^117]: Questo commissione è stata sciolta alla fine del 2020.
