@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Federal Act of 30 March 1911 on the Amendment of the Swiss Civil Code (Part Five: The Code of Obligations)"
 short: "CO"
 lang: "en"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20260101/en/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20260101-en-xml-2.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20261001/en/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20261001-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on the Amendment of the Swiss Civil Code
 
 (Part Five: The Code of Obligations)
 
-of 30 March 1911 (Last amended on 1 January 2026)
+of 30 March 1911 (Last amended on 1 October 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -5942,7 +5942,7 @@ If it is anticipated that the mandator will become permanently incapable of judg
 
 Actions taken by the mandatee before he became aware of the termination of the mandate are binding on the mandator or his heir as if the contract had still been in force.
 
-### <sup>Section One</sup><sup>bis</sup> <sup>:</sup>[^266]<sup><br></sup>The Marriage or Partnership Brokerage Mandate
+### <sup>Section One</sup><sup><sup>bis</sup></sup> <sup>:</sup>[^266] <sup><br></sup>The Marriage or Partnership Brokerage Mandate
 
 #### A. Definition and applicable law
 
@@ -8928,7 +8928,7 @@ The thresholds must be calculated separately for shareholders and participation 
 
 - 1. instigating a special investigation in the event that a related motion is rejected by the general meeting;
 - 2. dissolving the company by court judgment;
-- 3. giving notice of the beneficial owner in accordance with Article 697*j*.
+- 3.[^432] …
 
 <sup>5</sup>
 
@@ -8948,25 +8948,25 @@ They shall be calculated based solely on the share capital:
 
 ##### 1. In general
 
-###### Art. 656c[^432]
+###### Art. 656c[^433]
 
 <sup>1</sup> Participation certificate holders have no right to vote and, unless otherwise provided by the articles of association, none of the rights associated therewith.
 
-<sup>2</sup> Rights associated with the right to vote are the right to convene a general meeting, the right to attend such a meeting, the right to information, the right of inspection and the right to table agenda items and motions.[^433]
+<sup>2</sup> Rights associated with the right to vote are the right to convene a general meeting, the right to attend such a meeting, the right to information, the right of inspection and the right to table agenda items and motions.[^434]
 
-<sup>3</sup> Subject to the same requirements as the shareholder, the participation certificate holder has the right to instigate a special investigation. If the articles of association do not provide for any more far-reaching rights, the participation certificate holder may submit a written request for information, access to documents or the instigation of a special investigation to the general meeting.[^434]
+<sup>3</sup> Subject to the same requirements as the shareholder, the participation certificate holder has the right to instigate a special investigation. If the articles of association do not provide for any more far-reaching rights, the participation certificate holder may submit a written request for information, access to documents or the instigation of a special investigation to the general meeting.[^435]
 
-##### 2. Notice of and information on resolutions of general <br>meetings[^435]
+##### 2. Notice of and information on resolutions of general <br>meetings[^436]
 
-###### Art. 656d[^436]
+###### Art. 656d[^437]
 
 <sup>1</sup> Whenever a general meeting is convened, notice must be given to participation certificate holders together with the agenda items and the motions tabled.
 
-<sup>2</sup> Any participation certificate holder may request access to the minutes within the 30 days following the general meeting.[^437]
+<sup>2</sup> Any participation certificate holder may request access to the minutes within the 30 days following the general meeting.[^438]
 
 ##### 3. Representation on the board of directors
 
-###### Art. 656e[^438]
+###### Art. 656e[^439]
 
 The articles of association may grant participation certificate holders the right to have a representative on the board of directors.
 
@@ -8974,7 +8974,7 @@ The articles of association may grant participation certificate holders the righ
 
 ##### a. In general
 
-###### Art. 656f [^439]
+###### Art. 656f [^440]
 
 <sup>1</sup> The articles of association must not place participation certificate holders at a disadvantage as against shareholders in respect of the distribution of the disposable profit and the proceeds of liquidation and subscription to new shares.
 
@@ -8986,7 +8986,7 @@ The articles of association may grant participation certificate holders the righ
 
 ##### b. Subscription rights
 
-###### Art. 656g[^440]
+###### Art. 656g[^441]
 
 <sup>1</sup> Where participation capital is created, the shareholders have a subscription right as for the issue of new shares.
 
@@ -8994,9 +8994,9 @@ The articles of association may grant participation certificate holders the righ
 
 <sup>3</sup> Where only the participation capital or only the share capital is to be increased or one is to be increased by a greater proportion, the subscription rights must be allocated so that shareholders and participation certificate holders may retain their relative participations in the overall capital.<br>
 
-#### K. Dividend rights certificates[^441]
+#### K. Dividend rights certificates[^442]
 
-###### Art. 657[^442]
+###### Art. 657[^443]
 
 <sup>1</sup> The articles of association may provide for the creation of dividend rights certificates in favour of persons linked with the company by previous capital participation or by virtue of being shareholders, creditors, employees or similar. The articles of association must indicate the number of dividend rights certificates issued and the nature of the associated rights.
 
@@ -9008,13 +9008,13 @@ The articles of association may grant participation certificate holders the righ
 
 <sup>5</sup> Dividend rights certificates may be created in favour of the company’s founder members only by means of the original articles of association.
 
-###### Art. 658[^443]
+###### Art. 658[^444]
 
 #### L. Own shares
 
 ##### I. Requirements for and restrictions on acquisition
 
-###### Art. 659[^444]
+###### Art. 659[^445]
 
 <sup>1</sup> The company may acquire its own shares only where freely disposable equity capital is available at its acquisition value.
 
@@ -9024,7 +9024,7 @@ The articles of association may grant participation certificate holders the righ
 
 ##### II. Consequences <br>of acquisition
 
-###### Art. 659a[^445]
+###### Art. 659a[^446]
 
 <sup>1</sup> If a company acquires its own shares, the right to vote and the rights associated therewith for these shares shall be suspended.
 
@@ -9036,7 +9036,7 @@ The articles of association may grant participation certificate holders the righ
 
 ##### III. Own shares in the group
 
-###### Art. 659b[^446]
+###### Art. 659b[^447]
 
 <sup>1</sup> If a company controls one or more undertakings (Art. 963), any acquisition of its shares by such an undertaking is subject to the same restrictions and has the same consequences as the acquisition of its own shares *mutatis mutandis*.
 
@@ -9048,7 +9048,7 @@ The articles of association may grant participation certificate holders the righ
 
 ##### I. In <br>general
 
-###### Art. 660[^447]
+###### Art. 660[^448]
 
 <sup>1</sup> Every shareholder is entitled to a pro rata share of the disposable profit to the extent that the distribution of such profit among the shareholders is provided for by law or the articles of association.
 
@@ -9062,39 +9062,39 @@ The articles of association may grant participation certificate holders the righ
 
 Unless the articles of association provide otherwise, the share of the profits and the proceeds of liquidation are calculated in proportion to the amounts paid up on the share capital.
 
-###### Art. 662[^448]
+###### Art. 662[^449]
 
-###### Art. 662a[^449]
+###### Art. 662a[^450]
 
-###### Art. 663[^450]
+###### Art. 663[^451]
 
-###### Art. 663a and 663b [^451]
+###### Art. 663a and 663b [^452]
 
 #### B. …
 
-###### Art. 663b<sup>bis</sup>[^452]
+###### Art. 663b<sup>bis</sup>[^453]
 
-###### Art. 663c[^453]
+###### Art. 663c[^454]
 
-###### Art. 663d–663h[^454]
+###### Art. 663d–663h[^455]
 
-###### Art. 664 and 665[^455]
+###### Art. 664 and 665[^456]
 
-###### Art. 665a[^456]
+###### Art. 665a[^457]
 
-###### Art. 666 and 667[^457]
+###### Art. 666 and 667[^458]
 
-###### Art. 668[^458]
+###### Art. 668[^459]
 
-###### Art. 669[^459]
+###### Art. 669[^460]
 
-###### Art. 670[^460]
+###### Art. 670[^461]
 
 #### C. Reserves
 
 ##### I. Statutory capital reserve
 
-###### Art. 671[^461]
+###### Art. 671[^462]
 
 <sup>1</sup>
 
@@ -9110,11 +9110,11 @@ The following shall be assigned to the statutory capital reserve:
 
 <sup>4</sup> The statutory retained earnings for the company’s own shares in the group (Art. 659*b*) and the statutory retained earnings from revaluations (Art. 725*c*) shall not be taken into consideration when calculating the limits in paragraphs 2 and 3.
 
-###### Art. 671a and 671b[^462]
+###### Art. 671a and 671b[^463]
 
 ##### II. Statutory retained earnings
 
-###### Art. 672[^463]
+###### Art. 672[^464]
 
 <sup>1</sup> 5 per cent of the annual profit shall be assigned to the statutory retained earnings. If there is a loss carried forward, it must be cleared before the profit is assigned to the reserve.
 
@@ -9124,7 +9124,7 @@ The following shall be assigned to the statutory capital reserve:
 
 ##### III. Voluntary retained earnings
 
-###### Art. 673[^464]
+###### Art. 673[^465]
 
 <sup>1</sup> The general meeting may provide for the formation of voluntary retained earnings in the articles of association or by resolution.
 
@@ -9134,7 +9134,7 @@ The following shall be assigned to the statutory capital reserve:
 
 ##### IV. Offsetting losses
 
-###### Art. 674[^465]
+###### Art. 674[^466]
 
 <sup>1</sup>
 
@@ -9155,13 +9155,13 @@ Losses must be offset in the following order against:
 
 <sup>1</sup> No interest may be paid on the share capital.
 
-<sup>2</sup> Dividends may be paid only from the disposable profit and from reserves formed for this purpose.[^466]
+<sup>2</sup> Dividends may be paid only from the disposable profit and from reserves formed for this purpose.[^467]
 
-<sup>3</sup> Dividends may only be fixed after the assignments have been made to the statutory retained earnings and the voluntary retained earnings.[^467]
+<sup>3</sup> Dividends may only be fixed after the assignments have been made to the statutory retained earnings and the voluntary retained earnings.[^468]
 
 ##### II. Interim dividends
 
-###### Art. 675a[^468]
+###### Art. 675a[^469]
 
 <sup>1</sup> The general meeting may resolve to pay an interim dividend based on an interim account.
 
@@ -9169,7 +9169,7 @@ Losses must be offset in the following order against:
 
 <sup>3</sup> The provisions governing dividends apply (Art. 660 para. 1 and 3, 661, 671–674, 675 para. 2, 677, 678, 731 and 958*e*).
 
-##### III. Interest before commencement of operations[^469]
+##### III. Interest before commencement of operations[^470]
 
 ###### Art. 676
 
@@ -9177,9 +9177,9 @@ Losses must be offset in the following order against:
 
 <sup>2</sup> If the company is expanded by means of an issue of new shares, the resolution concerning the capital increase may provide for a specified amount of interest to be paid on the new shares from the investment account until a precisely defined date, which must be no later than the date on which the new operational facility commences operations.<br>
 
-##### IV. Shares of profits paid to board members[^470]
+##### IV. Shares of profits paid to board members[^471]
 
-###### Art. 677[^471]
+###### Art. 677[^472]
 
 Shares of the profit may be paid to members of the board of directors only out of the disposable profit and only after the allocation to the legal reserve has been made and a dividend of 5 per cent or a higher percentage laid down by the articles of association has been paid to the shareholders.
 
@@ -9187,7 +9187,7 @@ Shares of the profit may be paid to members of the board of directors only out o
 
 ##### I. In <br>general
 
-###### Art. 678[^472]
+###### Art. 678[^473]
 
 <sup>1</sup> Shareholders, members of the board of directors, persons involved in the company’s management activities and members of the board of advisors and their close associates are required to repay any dividends, shares of profits paid to board members, other shares of profits, remuneration, interest before commencement of operations, statutory capital reserves and retained earnings or other benefits that they have unduly taken.
 
@@ -9203,19 +9203,19 @@ Shares of the profit may be paid to members of the board of directors only out o
 
 ##### II. Prescription
 
-###### Art. 678a[^473]
+###### Art. 678a[^474]
 
 <sup>1</sup> The claim for repayment is subject to a prescriptive period of three years from when the company or the shareholder became aware of the matter, or in any event ten years from the claim arising. This period is suspended during a procedure for ordering a special investigation and the conduct of that investigation.
 
 <sup>2</sup> If the recipient has by their conduct committed a criminal offence, the claim for repayment prescribes at the earliest when the right to prosecute the offence becomes time-barred. If the right to prosecute can no longer become time-barred because a first instance criminal judgment has been issued, the claim prescribes at the earliest three years after notice of the judgment is given.
 
-##### III. Shares of profits paid to board members on insolvency[^474]
+##### III. Shares of profits paid to board members on insolvency[^475]
 
-###### Art. 679[^475]
+###### Art. 679[^476]
 
 <sup>1</sup> Where the company is declared insolvent, the members of the board of directors must return all shares of profits paid to board members received in the three years prior to commencement of insolvency proceedings, unless they can show that the conditions for payment of such shares of profits paid to board members set out in law and the articles of association were met; in particular, they must show that the payment was based on prudent accounting.
 
-<sup>2</sup> …[^476]
+<sup>2</sup> …[^477]
 
 #### F. Shareholder’s duty to contribute
 
@@ -9235,7 +9235,7 @@ Shares of the profit may be paid to members of the board of directors only out o
 
 <sup>1</sup> A shareholder who fails to pay in the issue amount for their share in good time is obliged to pay default interest.
 
-<sup>2</sup> Further, the board[^477] of directors has the power to declare that the defaulting shareholder has forfeited their rights in respect of the share subscription and any part payments already made and that their shares are forfeited and to issue new ones in their place. Where the forfeited shares have already been issued and cannot be physically obtained, the declaration of forfeiture is published in the Swiss Official Gazette of Commerce and in the form provided for in the articles of association.
+<sup>2</sup> Further, the board[^478] of directors has the power to declare that the defaulting shareholder has forfeited their rights in respect of the share subscription and any part payments already made and that their shares are forfeited and to issue new ones in their place. Where the forfeited shares have already been issued and cannot be physically obtained, the declaration of forfeiture is published in the Swiss Official Gazette of Commerce and in the form provided for in the articles of association.
 
 <sup>3</sup> The articles of association may also provide that a shareholder in default also be required to pay a contractual penalty.
 
@@ -9243,7 +9243,7 @@ Shares of the profit may be paid to members of the board of directors only out o
 
 ###### Art. 682
 
-<sup>1</sup> Where the board of directors intends to declare the defaulting shareholder in forfeit of his rights in respect of the share subscription or to require him to pay the contractual penalty provided for in the articles of association, it must make a call for payment in the Swiss Official Gazette of Commerce and in the form provided for by the articles of association and set a grace period for such payment of at least 30 days commencing on the date on which the last call was published.[^478] The shareholder may be declared in forfeit of his rights in respect of the share subscription or required to pay the contractual penalty only if he fails to make the required payment within such grace period.
+<sup>1</sup> Where the board of directors intends to declare the defaulting shareholder in forfeit of his rights in respect of the share subscription or to require him to pay the contractual penalty provided for in the articles of association, it must make a call for payment in the Swiss Official Gazette of Commerce and in the form provided for by the articles of association and set a grace period for such payment of at least 30 days commencing on the date on which the last call was published.[^479] The shareholder may be declared in forfeit of his rights in respect of the share subscription or required to pay the contractual penalty only if he fails to make the required payment within such grace period.
 
 <sup>2</sup> In the case of registered shares, such publication is replaced by a registered letter sent to each shareholder entered in the share register calling for payment and setting the grace period. In this case the grace period commences on receipt of the call for payment.
 
@@ -9261,7 +9261,7 @@ Shares of the profit may be paid to members of the board of directors only out o
 
 ##### II. Registered shares
 
-###### Art. 684[^479]
+###### Art. 684[^480]
 
 <sup>1</sup> Unless otherwise provided by law or the articles of association, the company’s registered shares are transferable without restriction.
 
@@ -9269,7 +9269,7 @@ Shares of the profit may be paid to members of the board of directors only out o
 
 ##### III. In the case of overindebted companies that do not operate as a business and have no assets
 
-###### Art. 684a[^480]
+###### Art. 684a[^481]
 
 <sup>1</sup> If a company no longer operates as a business, no longer has any disposable assets and is overindebted, the transfer of shares is null and void.
 
@@ -9281,7 +9281,7 @@ Shares of the profit may be paid to members of the board of directors only out o
 
 ##### I. Statutory restriction
 
-###### Art. 685[^481]
+###### Art. 685[^482]
 
 <sup>1</sup> Registered shares that have not yet been fully paid up may be transferred only with the consent of the company, unless they are acquired by inheritance, division of estate, matrimonial property law or compulsory execution.
 
@@ -9291,7 +9291,7 @@ Shares of the profit may be paid to members of the board of directors only out o
 
 ##### 1. General principles
 
-###### Art. 685a[^482]
+###### Art. 685a[^483]
 
 <sup>1</sup> The articles of association may stipulate that registered shares may be transferred only with the consent of the company.
 
@@ -9303,7 +9303,7 @@ Shares of the profit may be paid to members of the board of directors only out o
 
 ##### a. Requirements for refusal
 
-###### Art. 685b[^483]
+###### Art. 685b[^484]
 
 <sup>1</sup> The company may refuse to give such consent providing it states good cause cited in the articles of association or offers to acquire the shares from the party alienating them for the company’s own account, for the account of other shareholders or for the account of third parties at their real value at the time the request was made.
 
@@ -9321,7 +9321,7 @@ Shares of the profit may be paid to members of the board of directors only out o
 
 ##### b. Effect
 
-###### Art. 685c[^484]
+###### Art. 685c[^485]
 
 <sup>1</sup> Where the consent required for transfer of shares is not given, the ownership of the shares and all attendant rights remain with the alienator.
 
@@ -9333,23 +9333,23 @@ Shares of the profit may be paid to members of the board of directors only out o
 
 ##### a. Requirements for refusal
 
-###### Art. 685d[^485]
+###### Art. 685d[^486]
 
 <sup>1</sup> In the case of listed registered shares, the company may refuse to accept the acquirer as a shareholder only where the articles of association envisage a percentage limit on the registered shares for which an acquirer must be recognised as shareholder and such limit is exceeded.
 
-<sup>2</sup> The company may also refuse to accept an acquirer if at the company’s request the acquirer fails to declare expressly that they have acquired the shares in their own name and for their own account, that there is no agreement to take back or return the shares concerned and that they bear the economic risk associated with the shares. The company may not refuse acceptance on the grounds that the request was made by the acquirer’s bank.[^486]
+<sup>2</sup> The company may also refuse to accept an acquirer if at the company’s request the acquirer fails to declare expressly that they have acquired the shares in their own name and for their own account, that there is no agreement to take back or return the shares concerned and that they bear the economic risk associated with the shares. The company may not refuse acceptance on the grounds that the request was made by the acquirer’s bank.[^487]
 
-<sup>3</sup> Where listed[^487] registered shares were acquired by inheritance, division of estate or matrimonial property law, entry of the acquirer may not be refused.
+<sup>3</sup> Where listed[^488] registered shares were acquired by inheritance, division of estate or matrimonial property law, entry of the acquirer may not be refused.
 
 ##### b. Duty of notification
 
-###### Art. 685e[^488]
+###### Art. 685e[^489]
 
 Where listed registered shares are sold on a stock exchange, the selling bank must without delay notify the company of the name of the seller and the number of shares sold.
 
 ##### c. Transfer of rights
 
-###### Art. 685f [^489]
+###### Art. 685f [^490]
 
 <sup>1</sup> Where listed registered shares are acquired on a stock exchange, the attendant rights pass to the acquirer on transfer. Where listed registered shares are acquired off-exchange, the attendant rights pass to the acquirer as soon as he has submitted a request for recognition as shareholder to the company.
 
@@ -9361,7 +9361,7 @@ Where listed registered shares are sold on a stock exchange, the selling bank mu
 
 ##### d. Time limit for refusal
 
-###### Art. 685g[^490]
+###### Art. 685g[^491]
 
 Where the company fails to refuse the request for recognition within 20 days, the shareholder is deemed to have been recognised.
 
@@ -9369,27 +9369,27 @@ Where the company fails to refuse the request for recognition within 20 days, th
 
 ##### a. Entry
 
-###### Art. 686[^491]
+###### Art. 686[^492]
 
-<sup>1</sup> The company keeps a share register of registered shares in which the names and addresses of the owners and usufructuaries are recorded. It must be kept in such a manner that it can be accessed at any time in Switzerland.[^492]
+<sup>1</sup> The company keeps a share register of registered shares in which the names and addresses of the owners and usufructuaries are recorded. It must be kept in such a manner that it can be accessed at any time in Switzerland.[^493]
 
 <sup>2</sup> Entry in the share register requires documentary proof that the share was acquired for ownership or of the reasons for the usufruct thereof.
 
-<sup>2bis</sup> Companies whose shares are listed on a stock exchange shall ensure that the owners or usufructuaries may apply for entry in the share register electronically.[^493]
+<sup>2bis</sup> Companies whose shares are listed on a stock exchange shall ensure that the owners or usufructuaries may apply for entry in the share register electronically.[^494]
 
 <sup>3</sup> The company must certify such entry on the share certificate.
 
 <sup>4</sup> In relation to the company the shareholder or usufructuary is the person entered in the share register.
 
-<sup>5</sup> The documents on which an entry is based must be retained for ten years following the deletion of the owner or usufructuary from the share register.[^494]
+<sup>5</sup> The documents on which an entry is based must be retained for ten years following the deletion of the owner or usufructuary from the share register.[^495]
 
 ##### b. Deletion
 
-###### Art. 686a[^495]
+###### Art. 686a[^496]
 
 After hearing the parties involved the company may delete entries in the share register that resulted from false information supplied by the acquirer. The latter must be informed of the deletion immediately.
 
-##### 5. Registered shares not fully paid in <sup>[^496]</sup>
+##### 5. Registered shares not fully paid in <sup>[^497]</sup>
 
 ###### Art. 687
 
@@ -9417,29 +9417,29 @@ After hearing the parties involved the company may delete entries in the share r
 
 ##### 1. General principle
 
-###### Art. 689[^497]
+###### Art. 689[^498]
 
 <sup>1</sup> The shareholder exercises his rights in the company’s affairs, such as the appointment of the corporate bodies, approval of the annual report and resolutions concerning allocation of the profit, at the general meeting.
 
-<sup>2</sup> ...[^498]
+<sup>2</sup> ...[^499]
 
 ##### 2. Entitlement against the company
 
-###### Art. 689a[^499]
+###### Art. 689a[^500]
 
 <sup>1</sup> The membership rights conferred by registered shares may be exercised by any person authorised so to do by entry in the share register or a written power of attorney issued by the shareholder.
 
-<sup>2</sup> The membership rights conferred by bearer shares may be exercised by any person who shows they are in possession of the shares by presenting them. Persons attending the general meeting must provide their name and address in order to exercise their right to vote.[^500]
+<sup>2</sup> The membership rights conferred by bearer shares may be exercised by any person who shows they are in possession of the shares by presenting them. Persons attending the general meeting must provide their name and address in order to exercise their right to vote.[^501]
 
-<sup>3</sup> A person in possession of a bearer share as a result of pledge, bailment or loan may exercise the attendant membership rights only if authorised to do so by the shareholder in writing.[^501]
+<sup>3</sup> A person in possession of a bearer share as a result of pledge, bailment or loan may exercise the attendant membership rights only if authorised to do so by the shareholder in writing.[^502]
 
-<sup>4</sup> The board of directors may permit other forms of entitlement against the company, unless the articles of association provide otherwise.[^502]
+<sup>4</sup> The board of directors may permit other forms of entitlement against the company, unless the articles of association provide otherwise.[^503]
 
 ##### 3. Representation of shareholders
 
 ##### a. In <br>general
 
-###### Art. 689b[^503]
+###### Art. 689b[^504]
 
 <sup>1</sup> Shareholders may have their participation rights, in particular their right to vote, exercised by a representative of their choice.
 
@@ -9453,7 +9453,7 @@ After hearing the parties involved the company may delete entries in the share r
 
 ##### b. Independent voting representative in companies whose shares are listed on a stock exchange
 
-###### Art. 689c[^504]
+###### Art. 689c[^505]
 
 <sup>1</sup> In companies whose shares are listed on a stock exchange, the general meeting shall appoint the independent voting representative. Their term of office ends with at the end of the next ordinary general meeting. Reappointment is possible.
 
@@ -9474,7 +9474,7 @@ The board of directors shall ensure that the shareholders are able in particular
 
 ##### c. Independent voting representative and delegation of the voting right of corporate bodies in companies whose shares are not listed on a stock exchange
 
-###### Art. 689d[^505]
+###### Art. 689d[^506]
 
 <sup>1</sup> The articles of association of companies whose shares are not listed on a stock exchange may provide that a shareholder may only be represented by another shareholder at the general meeting.
 
@@ -9486,23 +9486,23 @@ The board of directors shall ensure that the shareholders are able in particular
 
 ##### d. Delegation of voting rights to custodian banks in companies whose shares are not listed on a stock exchange
 
-###### Art. 689e[^506]
+###### Art. 689e[^507]
 
 <sup>1</sup> In the case of a company whose shares are not listed on a stock exchange, any person who wishes to exercise the right to vote attached to shares deposited with them shall ask the depositors for voting instructions prior to every general meeting.
 
 <sup>2</sup> Where the depositors’ instructions cannot be obtained in good time, the custodian exercises their right to vote in accordance with their general instructions; if they do not have any instructions, they shall abstain.
 
-<sup>3</sup> Institutions subject to the Federal Act of 8 November 1934[^507] on Banks and Savings Banks and financial institutions in accordance with the Financial Institutions Act of 15 June 2018[^508] are deemed to be custodians acting as representatives.
+<sup>3</sup> Institutions subject to the Federal Act of 8 November 1934[^508] on Banks and Savings Banks and financial institutions in accordance with the Financial Institutions Act of 15 June 2018[^509] are deemed to be custodians acting as representatives.
 
 ##### e. Disclosure
 
-###### Art. 689f [^509]
+###### Art. 689f [^510]
 
 <sup>1</sup> Independent voting representatives, voting representatives for a corporate body and custodians acting as voting representatives shall inform the company of the number, type, nominal value and class of the shares they represent. If they fail to do this, the resolutions of the general meeting become subject to challenge on the same conditions as apply to unauthorised participation in the general meeting (Art. 691).
 
 <sup>2</sup> The chair shall give the general meeting aggregated information for each form of representation. If the chair fails to do so even though a shareholder has requested it, any shareholder may challenge the resolutions of the general meeting by bringing an action against the company.
 
-##### 4. Multiple beneficiaries<sup>[^510]</sup>
+##### 4. Multiple beneficiaries<sup>[^511]</sup>
 
 ###### Art. 690
 
@@ -9516,7 +9516,7 @@ The board of directors shall ensure that the shareholders are able in particular
 
 <sup>1</sup> The lending of shares for the purpose of exercising the right to vote at a general meeting is forbidden if the intention in so doing is to circumvent a restriction on the right to vote.
 
-<sup>2bis</sup> Members of the board of directors and the executive board are entitled to participate in the general meeting.[^511]
+<sup>2bis</sup> Members of the board of directors and the executive board are entitled to participate in the general meeting.[^512]
 
 <sup>2</sup> Every shareholder is entitled to object to the board of directors or in the minutes of the general meeting against the participation of unauthorised persons.
 
@@ -9532,7 +9532,7 @@ The board of directors shall ensure that the shareholders are able in particular
 
 <sup>2</sup> Every shareholder has at least one vote, even if he holds only one share. However, the articles of association may impose restrictions on the number of votes cast by holders of multiple shares.
 
-<sup>3</sup> ...[^512]
+<sup>3</sup> ...[^513]
 
 ##### 2. Shares with privileged right to vote
 
@@ -9540,7 +9540,7 @@ The board of directors shall ensure that the shareholders are able in particular
 
 <sup>1</sup> The articles of association may stipulate that the right to vote is determined regardless of nominal value by the number of shares belonging to each shareholder, such that each share confers one vote.
 
-<sup>2</sup> In this case, shares with a lower nominal value than other shares of the same company may be issued only as registered shares and must be fully paid up. The nominal value of these other shares must not exceed ten times the nominal value of the voting shares.[^513]
+<sup>2</sup> In this case, shares with a lower nominal value than other shares of the same company may be issued only as registered shares and must be fully paid up. The nominal value of these other shares must not exceed ten times the nominal value of the voting shares.[^514]
 
 <sup>3</sup>
 
@@ -9548,8 +9548,8 @@ The allocation of right to vote according to number of shares does not apply to:
 
 - 1. the election of external auditors;
 - 2. the appointment of experts to audit the company’s business management or parts thereof;
-- 3.[^514] any resolution concerning the instigation of a special investigation;
-- 4.[^515] any resolution concerning the raising of a liability action.[^516]
+- 3.[^515] any resolution concerning the instigation of a special investigation;
+- 4.[^516] any resolution concerning the raising of a liability action.[^517]
 
 ##### 3. Entitlement to exercise right to vote
 
@@ -9563,15 +9563,15 @@ The right to vote shall take effect as soon as the amount on the share determine
 
 <sup>1</sup> In the case of resolutions concerning the discharge of the board of directors, persons who have participated in any manner in the management of the company’s business have no right to vote.
 
-<sup>2</sup> …[^517]
+<sup>2</sup> …[^518]
 
-###### Art. 696[^518]
+###### Art. 696[^519]
 
 ##### IV. Right to information and to inspect
 
 ##### 1. Right to information
 
-###### Art. 697[^519]
+###### Art. 697[^520]
 
 <sup>1</sup> At the general meeting, any shareholder is entitled to information from the board of directors on the affairs of the company and information from the external auditors on the methods and results of their audit.
 
@@ -9583,7 +9583,7 @@ The right to vote shall take effect as soon as the amount on the share determine
 
 ##### 2. Right to inspect
 
-###### Art. 697a[^520]
+###### Art. 697a[^521]
 
 <sup>1</sup> The company ledgers and files may be inspected by shareholders who together represent at least 5 per cent of the share capital or of the votes.
 
@@ -9593,7 +9593,7 @@ The right to vote shall take effect as soon as the amount on the share determine
 
 ##### 3. Refusal of the request for information or to inspect
 
-###### Art. 697b[^521]
+###### Art. 697b[^522]
 
 Where information or inspection is wholly or partly refused or made impossible, the shareholders may within 30 days apply to the court for an order to provide the information or permit inspection.
 
@@ -9601,7 +9601,7 @@ Where information or inspection is wholly or partly refused or made impossible, 
 
 ##### 1. With approval of the general meeting
 
-###### Art. 697c[^522]
+###### Art. 697c[^523]
 
 <sup>1</sup> Any shareholder who has already exercised their right to information or to inspect may request the general meeting to have specific matters investigated by independent experts where this is necessary for the exercise of shareholders’ rights.
 
@@ -9609,7 +9609,7 @@ Where information or inspection is wholly or partly refused or made impossible, 
 
 ##### 2. If the motion is rejected by the general meeting
 
-###### Art. 697d[^523]
+###### Art. 697d[^524]
 
 <sup>1</sup>
 
@@ -9624,7 +9624,7 @@ Where the general meeting rejects the motion, shareholders may within three mont
 
 ##### 3. Procedure before the court
 
-###### Art. 697e[^524]
+###### Art. 697e[^525]
 
 <sup>1</sup> The court shall decide after hearing the company and the shareholder who tabled the motion for a special investigation at the general meeting.
 
@@ -9632,7 +9632,7 @@ Where the general meeting rejects the motion, shareholders may within three mont
 
 ##### 4. Conduct of the special investigation
 
-###### Art. 697f [^525]
+###### Art. 697f [^526]
 
 <sup>1</sup> The special investigation shall be conducted within a reasonable period of time and without unnecessary disruption of business operations.
 
@@ -9644,7 +9644,7 @@ Where the general meeting rejects the motion, shareholders may within three mont
 
 ##### 5. Report
 
-###### Art. 697g[^526]
+###### Art. 697g[^527]
 
 <sup>1</sup> The experts shall report in writing and in detail about the result of their investigation. If the special investigation was ordered by the court, the experts shall submit their report to the court.
 
@@ -9654,7 +9654,7 @@ Where the general meeting rejects the motion, shareholders may within three mont
 
 ##### 6. Procedure and publication
 
-###### Art. 697h[^527]
+###### Art. 697h[^528]
 
 <sup>1</sup> The board of directors shall make the experts’ report, the board’s response and that of the applicants available to the next general meeting.
 
@@ -9662,67 +9662,33 @@ Where the general meeting rejects the motion, shareholders may within three mont
 
 ##### 7. Costs of the special investigation
 
-###### Art. 697h<sup>bis</sup> [^528]
+###### Art. 697h<sup>bis</sup> [^529]
 
 <sup>1</sup> The company shall bear the costs of the special investigation. It shall also make any advance payments of costs due.
 
 <sup>2</sup> Where justified by special circumstances, the court may order the applicants to bear some or all of the costs.
 
-###### Art. 697i[^529]
+###### Art. 697i[^530]
 
-#### K. Obligation of shareholder to give notice
+#### K. …
 
-##### I. Notice of beneficial owner of shares
+###### Art. 697j[^531]
 
-###### Art. 697j[^530]
+###### Art. 697k[^532]
 
-<sup>1</sup> Any person who alone or by agreement with third parties acquires shares in a company whose participation rights are not listed on a stock exchange, and thus reaches or exceeds the threshold of 25 per cent of the share capital or right to vote must within one month give notice to the company of the first name and surname and the address of the natural person for whom it is ultimately acting (the beneficial owner).
-
-<sup>2</sup> If the shareholder is a legal entity or partnership, each natural person that controls the shareholder in analogous application of Article 963 paragraph 2 must be recorded as a beneficial owner. If there is no such person, the shareholder must give notice of this to the company.
-
-<sup>3</sup> If the shareholder is a company whose participation rights are listed on a stock exchange, if the shareholder is controlled by such a company in accordance with Article 963 paragraph 2, or if the shareholder controls such a company in this sense, it must only give notice of this fact and provide details of the company’s name and registered office.
-
-<sup>4</sup> The shareholder must give notice to the company within three months of any change to the first name or surname or to the address of the beneficial owner.
-
-<sup>5</sup> The obligation to give notice does not apply if the shares are organised as intermediated securities and deposited with a custodian in Switzerland or entered in the main register. The company shall designate the custodian.
-
-###### Art. 697k[^531]
-
-##### II. Register of beneficial owners
-
-###### Art. 697l[^532]
-
-<sup>1</sup> The company shall keep a register of the beneficial owners that have been notified to the company.
-
-<sup>2</sup> This register shall contain the first name and surname and the address of the beneficial owners.<br>
-
-<sup>3</sup> The documents on which notice under Article 697*j* are based must be retained for ten years following the person’s deletion from the register.
-
-<sup>4</sup> The register must be kept in such a way that it can be accessed in Switzerland at any time.
-
-##### III. Failure to comply with obligations to give notice[^533]
-
-###### Art. 697m[^534]
-
-<sup>1</sup> For as long as the shareholder fails to comply with their obligations to give notice, the membership rights conferred by the shares in respect of which notice of acquisition must be given shall be suspended.
-
-<sup>2</sup> The shareholder may only exercise the property rights conferred by the shares if they have complied with their obligations to give notice.
-
-<sup>3</sup> If the shareholder fails to comply with their obligations to give notice within one month of acquiring the shares, the property rights lapse. If they give notice at a later date, they may exercise the property rights arising from that date.
-
-<sup>4</sup> The board of directors shall ensure that no shareholders exercise their rights while in breach of their obligations to give notice.
+###### Art. 697l and 697m[^533]
 
 #### L. Arbitral tribunal
 
-###### Art. 697n[^535]
+###### Art. 697n[^534]
 
 <sup>1</sup> The articles of association may provide that disputes under company law be adjudicated by an arbitral tribunal that has its seat in Switzerland. Unless the articles of association provide otherwise, the arbitration clause is binding on the company, the corporate bodies of the company, the members the corporate bodies and the shareholders.
 
-<sup>2</sup> The procedure before the arbitral tribunal is governed by the provisions of Part 3 of the Civil Procedure Code[^536]; Chapter 12 of Federal Act of 18 December 1987[^537] on Private International Law does not apply.
+<sup>2</sup> The procedure before the arbitral tribunal is governed by the provisions of Part 3 of the Civil Procedure Code[^535]; Chapter 12 of Federal Act of 18 December 1987[^536] on Private International Law does not apply.
 
 <sup>3</sup> The articles of association may regulate the details, in particular by reference to arbitration regulations. They shall in any event ensure that persons who may be directly affected by the legal consequences of the arbitral award are notified of the instigation and conclusion of the proceedings and may participate in appointing the arbitral tribunal and in the proceedings as an intervening party.
 
-### Section Three <br>Organisation of the Company Limited by Shares
+### Section Three Organisation of the Company Limited by Shares
 
 #### A. The General Meeting
 
@@ -9738,13 +9704,13 @@ It has the following inalienable powers:
 
 - 1. to determine and amend the articles of association;
 - 2. to elect the members of the board of directors and the external auditors;
-- 3.[^538] to approve the management report and the consolidated accounts;
+- 3.[^537] to approve the management report and the consolidated accounts;
 - 4. to approve the annual accounts and pass resolutions on the allocation of the disposable profit, and in particular to set the dividend and the shares of profits paid to board members;
-- 5.[^539] to determine the interim dividend and approve the interim account required therefor;
-- 6.[^540] to pass resolutions on repaying the statutory capital reserve;
-- 7.[^541] to discharge the members of the board of directors;
-- 8.[^542] to delist the equity securities of the company;
-- 9.[^543] to pass resolutions concerning the matters reserved to the general meeting by law or the articles of association.[^544]
+- 5.[^538] to determine the interim dividend and approve the interim account required therefor;
+- 6.[^539] to pass resolutions on repaying the statutory capital reserve;
+- 7.[^540] to discharge the members of the board of directors;
+- 8.[^541] to delist the equity securities of the company;
+- 9.[^542] to pass resolutions concerning the matters reserved to the general meeting by law or the articles of association.[^543]
 
 <sup>3</sup>
 
@@ -9753,13 +9719,13 @@ In companies whose shares are listed on a stock exchange, it has the following a
 - 1. to elect the chair of the board of directors;
 - 2. to elect the members of the remuneration committee;
 - 3. to elect the independent voting representatives;
-- 4. to vote on the remuneration of the board of directors, the executive board and the board of advisors.[^545]
+- 4. to vote on the remuneration of the board of directors, the executive board and the board of advisors.[^544]
 
 ##### II. Convening and conducting the general meeting
 
 ##### 1. Method of convening the meeting
 
-###### Art. 699[^546]
+###### Art. 699[^545]
 
 <sup>1</sup> The general meeting shall be convened by the board of directors or, where necessary, by the external auditors. The liquidators and the representatives of bond creditors shall also have the right to convene general meetings.
 
@@ -9778,7 +9744,7 @@ Shareholders may request that a general meeting be convened, provided they toget
 
 ##### 2. Notice of the annual report
 
-###### Art. 699a[^547]
+###### Art. 699a[^546]
 
 <sup>1</sup> The shareholders shall be given access to the annual report and the audit reports at least 20 days before the general meeting. If the documents are not electronically accessible, any shareholder may request that they be sent to them in good time.
 
@@ -9786,7 +9752,7 @@ Shareholders may request that a general meeting be convened, provided they toget
 
 ##### 3. Right to table agenda items and motions
 
-###### Art. 699b[^548]
+###### Art. 699b[^547]
 
 <sup>1</sup>
 
@@ -9805,7 +9771,7 @@ Shareholders may request that items be placed on the agenda, provided they toget
 
 ##### 4. Content of the notice convening the meeting
 
-###### Art. 700[^549]
+###### Art. 700[^548]
 
 <sup>1</sup> The board of directors shall notify the shareholders that a general meeting is to be convened at least 20 days before the day of the meeting.
 
@@ -9825,7 +9791,7 @@ The following information must be included in the notice convening the meeting:
 
 ##### 5. Universal meeting and consent to a motion
 
-###### Art. 701[^550]
+###### Art. 701[^549]
 
 <sup>1</sup> The owners or representatives of all the company’s shares may, if no objection is raised, hold a general meeting without complying with the applicable regulations on convening meetings.
 
@@ -9837,7 +9803,7 @@ The following information must be included in the notice convening the meeting:
 
 ##### a. In <br>general
 
-###### Art. 701a[^551]
+###### Art. 701a[^550]
 
 <sup>1</sup> The board of directors shall decide on the venue for the general meeting.
 
@@ -9847,7 +9813,7 @@ The following information must be included in the notice convening the meeting:
 
 ##### b. Foreign venue
 
-###### Art. 701b[^552]
+###### Art. 701b[^551]
 
 <sup>1</sup> The general meeting may be held abroad if the articles of association so permit and the board of directors designate an independent voting representative in the notice convening the meeting.
 
@@ -9857,13 +9823,13 @@ The following information must be included in the notice convening the meeting:
 
 ##### a. Exercise of shareholder rights
 
-###### Art. 701c[^553]
+###### Art. 701c[^552]
 
 The board of directors may provide that shareholders who are not present at the general meeting venue are able to exercise their rights electronically.
 
 ##### b. Virtual general meeting
 
-###### Art 701d[^554]
+###### Art 701d[^553]
 
 <sup>1</sup> A general meeting may be held with no venue by electronic means if the articles of association so permit and the board of directors designate an independent voting representative in the notice convening the meeting.
 
@@ -9871,7 +9837,7 @@ The board of directors may provide that shareholders who are not present at the 
 
 ##### c. Requirements for the use of electronic means
 
-###### Art. 701e[^555]
+###### Art. 701e[^554]
 
 <sup>1</sup> The board of directors shall regulate the use of electronic means.
 
@@ -9886,7 +9852,7 @@ It shall ensure that:
 
 ##### d. Technical problems
 
-###### Art. 701f [^556]
+###### Art. 701f [^555]
 
 <sup>1</sup> If technical problems arise during the general meeting, with the result that the general meeting cannot be duly conducted, the meeting must be held again.
 
@@ -9894,7 +9860,7 @@ It shall ensure that:
 
 ##### III. Preparatory measures; minutes
 
-###### Art. 702[^557]
+###### Art. 702[^556]
 
 <sup>1</sup> The board of directors shall take the measures required to determine who has the right to vote.
 
@@ -9907,17 +9873,17 @@ It shall ensure that minutes are kept. These record:
 - 3. the resolutions and results of the elections;
 - 4. the requests for information made at the general meeting and the answers given in reply;
 - 5. the statements made by shareholders for the record;
-- 6. any significant technical problems that arise during the general meeting.[^558]
+- 6. any significant technical problems that arise during the general meeting.[^557]
 
-<sup>3</sup> The minutes must be signed by the minute-taker and by the person chairing the general meeting.[^559]
+<sup>3</sup> The minutes must be signed by the minute-taker and by the person chairing the general meeting.[^558]
 
-<sup>4</sup> Any shareholder may request access to the minutes within 30 days following the general meeting.[^560]
+<sup>4</sup> Any shareholder may request access to the minutes within 30 days following the general meeting.[^559]
 
-<sup>5</sup> In the case of companies whose shares are listed on a stock exchange, the resolutions and the election results with details of the exact the percentage of votes for and against shall be made electronically accessible within 15 days following the general meeting.[^561]
+<sup>5</sup> In the case of companies whose shares are listed on a stock exchange, the resolutions and the election results with details of the exact the percentage of votes for and against shall be made electronically accessible within 15 days following the general meeting.[^560]
 
 ##### IV. Right of members of the board of directors and the executive board to make a statement; Right of the board of directors to table motions
 
-###### Art. 702a[^562]
+###### Art. 702a[^561]
 
 <sup>1</sup> If members of the board of directors or the executive board participate in the general meeting, they may make a statement on any item on the agenda.
 
@@ -9927,7 +9893,7 @@ It shall ensure that minutes are kept. These record:
 
 ##### 1. In <br>general
 
-###### Art. 703[^563]
+###### Art. 703[^562]
 
 <sup>1</sup> Unless otherwise provided by law or the articles of association, the general meeting shall pass resolutions and conduct elections by a majority of the shares bearing voting rights represented.
 
@@ -9935,7 +9901,7 @@ It shall ensure that minutes are kept. These record:
 
 ##### 2. Important <br>resolutions
 
-###### Art. 704[^564]
+###### Art. 704[^563]
 
 <sup>1</sup>
 
@@ -9945,7 +9911,7 @@ A resolution by the general meeting requires at least two-thirds of the votes re
 - 2. the consolidation of shares, unless the consent of all the shareholders concerned is required;
 - 3. a capital increase from equity capital, in return for contributions in kind or by offset with a claim, and the granting of special privileges;
 - 4. the restriction or cancellation of the subscription right;
-- 5. the introduction of contingent capital, the introduction of a capital band or the creation of reserve capital in accordance with Article 12 of the Banking Act of 8 November 1934[^565];
+- 5. the introduction of contingent capital, the introduction of a capital band or the creation of reserve capital in accordance with Article 12 of the Banking Act of 8 November 1934[^564];
 - 6. the conversion of participation certificates into shares;
 - 7. any restriction on the transferability of registered shares;
 - 8. the introduction of shares with preferential right to vote;
@@ -9956,35 +9922,35 @@ A resolution by the general meeting requires at least two-thirds of the votes re
 - 13. the relocation of the seat of the company;
 - 14. the introduction of an arbitration clause in the articles of association;
 - 15. dispensing with the designation of an independent voting representative for conducting a virtual general meeting in the case of companies whose shares are not listed on a stock exchange;
-- 16. the dissolution of the company.[^566]
+- 16. the dissolution of the company.[^565]
 
-<sup>2</sup> Provisions of the articles of association which stipulate that larger majorities than those prescribed by law are required in order to make certain resolutions may themselves be introduced, amended or repealed only with the majority specified.[^567]
+<sup>2</sup> Provisions of the articles of association which stipulate that larger majorities than those prescribed by law are required in order to make certain resolutions may themselves be introduced, amended or repealed only with the majority specified.[^566]
 
 <sup>3</sup> Registered shareholders who did not vote in favour of a resolution to amend the company’s objects or to introduce shares with preferential right to vote are not bound by restrictions on the transferability of their shares imposed by the articles of association for the six months following publication of such resolutions in the Swiss Official Gazette of Commerce.
 
 ##### 3. Conversion of bearer shares into registered shares
 
-###### Art. 704a[^568]
+###### Art. 704a[^567]
 
 The resolution of the general meeting on converting bearer shares into registered shares may be passed by a majority of votes cast. The articles of association must not impede the conversion.
 
 ##### 4. Notice the items on the agenda
 
-###### Art. 704b[^569]
+###### Art. 704b[^568]
 
 No resolutions may be passed on motions relating to agenda items for which due notice has not been given; exceptions to this are motions to convene an extraordinary general meeting or to carry out a special audit and to appoint an external auditor.
 
-##### VI. Right to <br>remove<sup>[^570]</sup>
+##### VI. Right to <br>remove<sup>[^569]</sup>
 
 ###### Art. 705
 
-<sup>1</sup> The general meeting may remove any persons that it has elected.[^571]
+<sup>1</sup> The general meeting may remove any persons that it has elected.[^570]
 
 <sup>2</sup> The claims for compensation of persons thus dismissed are reserved.<br>
 
 ##### VII. Challenging resolutions of the general meeting
 
-##### 1. Right of action and grounds<sup>[^572]</sup>
+##### 1. Right of action and grounds<sup>[^571]</sup>
 
 ###### Art. 706
 
@@ -9997,25 +9963,25 @@ In particular, challenges may be brought against resolutions which:
 - 1. remove or restrict the rights of shareholders in breach of the law or the articles of association;
 - 2. remove or restrict the rights of shareholders in an improper manner;
 - 3. give rise to the unequal treatment or disadvantaging of the shareholders in a manner not justified by the company’s objects;
-- 4. transform the company into a non-profit organisation without the consent of all the shareholders.[^573]
+- 4. transform the company into a non-profit organisation without the consent of all the shareholders.[^572]
 
-<sup>3–4</sup> …[^574]
+<sup>3–4</sup> …[^573]
 
 <sup>5</sup> A court judgment that annuls a resolution made by the general meeting is effective for and against all the shareholders.
 
 ##### 2. Procedure
 
-###### Art. 706a[^575]
+###### Art. 706a[^574]
 
 <sup>1</sup> The right to challenge shall lapse if the action is not brought within two months of the general meeting.
 
 <sup>2</sup> Where the board of directors is the claimant, the court shall appoint a representative for the company.
 
-<sup>3</sup> …[^576]<br>
+<sup>3</sup> …[^575]<br>
 
-##### VIII. Nullity<sup>[^577]</sup>
+##### VIII. Nullity<sup>[^576]</sup>
 
-###### Art. 706b[^578]
+###### Art. 706b[^577]
 
 In particular, resolutions of the general meeting shall be void if they:
 
@@ -10023,25 +9989,25 @@ In particular, resolutions of the general meeting shall be void if they:
 - 2. restrict the shareholders’ rights of control beyond the legally permissible degree, or
 - 3. disregard the basic structures of the company limited by shares or the provisions on capital protection.
 
-#### B. The Board of Directors[^579]
+#### B. The Board of Directors[^578]
 
 ##### I. In <br>general
 
-##### 1. Eligibility<sup>[^580]</sup>
+##### 1. Eligibility<sup>[^579]</sup>
 
 ###### Art. 707
 
-<sup>1</sup> The company’s board of directors comprises one or more members.[^581]
+<sup>1</sup> The company’s board of directors comprises one or more members.[^580]
 
-<sup>2</sup> …[^582]
+<sup>2</sup> …[^581]
 
 <sup>3</sup> Where a legal entity or commercial company holds an equity participation in the company, it is not eligible as such to serve as a member of the board of directors; however, its representative may be elected in its stead.
 
-###### Art. 708[^583]
+###### Art. 708[^582]
 
-##### 2. Representation of shareholder classes and groups<sup>[^584]</sup>
+##### 2. Representation of shareholder classes and groups<sup>[^583]</sup>
 
-###### Art. 709[^585]
+###### Art. 709[^584]
 
 <sup>1</sup> Where two or more different classes of shares exist with regard to voting or property rights, the articles of association must stipulate that the shareholders of each different class of shares are entitled to elect at least one representative to the board of directors.
 
@@ -10049,7 +10015,7 @@ In particular, resolutions of the general meeting shall be void if they:
 
 ##### 3. Term of office
 
-###### Art. 710[^586]
+###### Art. 710[^585]
 
 <sup>1</sup> The term of office of members of the board of directors of companies whose shares are listed on a stock exchange shall end at the latest on conclusion of the next ordinary general meeting. Members are elected individually.
 
@@ -10057,13 +10023,13 @@ In particular, resolutions of the general meeting shall be void if they:
 
 <sup>3</sup> Re-election is possible.
 
-###### Art. 711[^587]
+###### Art. 711[^586]
 
 ##### II. Organisation
 
 ##### 1. Chair
 
-###### Art. 712[^588]
+###### Art. 712[^587]
 
 <sup>1</sup> In the case of companies whose shares are listed on a stock exchange, the general meeting shall elect one of the members of the board of directors to be chair. The chair’s term of office ends at the latest on conclusion of the next ordinary general meeting.
 
@@ -10075,7 +10041,7 @@ In particular, resolutions of the general meeting shall be void if they:
 
 ##### 2. Resolutions
 
-###### Art. 713[^589]
+###### Art. 713[^588]
 
 <sup>1</sup> Resolutions of the board of directors are passed by a majority of the votes cast. The chairman has a casting vote, unless the articles of association provide otherwise.
 
@@ -10085,25 +10051,25 @@ The board of directors may pass its resolutions:
 
 - 1. at a meeting that has a physical venue;
 - 2. by using electronic means, applying Articles 701*c*–701*e* *mutatis mutandis*;
-- 3. in writing on paper or electronically, unless a member requests that it be debated orally. If the resolution is passed electronically, no signature is required, unless the board of directors specify a different requirement in writing.[^590]
+- 3. in writing on paper or electronically, unless a member requests that it be debated orally. If the resolution is passed electronically, no signature is required, unless the board of directors specify a different requirement in writing.[^589]
 
-<sup>3</sup> Minutes shall be kept of the board’s discussions and resolutions; these shall be signed by the chair and by the minute-taker.[^591]
+<sup>3</sup> Minutes shall be kept of the board’s discussions and resolutions; these shall be signed by the chair and by the minute-taker.[^590]
 
 ##### 3. Void <br>resolutions
 
-###### Art. 714[^592]
+###### Art. 714[^591]
 
 The grounds for the nullity of resolutions by the general meeting apply *mutatis mutandis* to resolutions by the board of directors.
 
 ##### 4. Right to convene meetings
 
-###### Art. 715[^593]
+###### Art. 715[^592]
 
 Any member of the board of directors may request that the chair convene a meeting without delay, but must state the reasons for his request.
 
 ##### 5. Right to information and of inspection
 
-###### Art. 715a[^594]
+###### Art. 715a[^593]
 
 <sup>1</sup> Any member of the board of directors may request information on any company business.
 
@@ -10121,7 +10087,7 @@ Any member of the board of directors may request that the chair convene a meetin
 
 ##### 1. In <br>general
 
-###### Art. 716[^595]
+###### Art. 716[^594]
 
 <sup>1</sup> The board of directors may pass resolutions on all matters not reserved to the general meeting by law or the articles of association.
 
@@ -10129,7 +10095,7 @@ Any member of the board of directors may request that the chair convene a meetin
 
 ##### 2. Non-transferable duties
 
-###### Art. 716a[^596]
+###### Art. 716a[^595]
 
 <sup>1</sup>
 
@@ -10140,15 +10106,15 @@ The board of directors shall have the following non-transferable and inalienable
 - 3. organising the accounting, financial control and financial planning systems as required for management of the company;
 - 4. appointing and dismissing persons entrusted with managing and representing the company;
 - 5. overall supervision of the persons entrusted with managing the company, in particular with regard to compliance with the law, articles of association, operational regulations and directives;
-- 6. compiling the annual report[^597], preparing for the general meeting and implementing its resolutions;
-- 7.[^598] filing an application for a debt restructuring moratorium and notifying the court in the event that the company is overindebted;
-- 8.[^599] in the case of companies whose shares are listed on a stock exchange: preparing the remuneration report.
+- 6. compiling the annual report[^596], preparing for the general meeting and implementing its resolutions;
+- 7.[^597] filing an application for a debt restructuring moratorium and notifying the court in the event that the company is overindebted;
+- 8.[^598] in the case of companies whose shares are listed on a stock exchange: preparing the remuneration report.
 
 <sup>2</sup> The board of directors may assign responsibility for preparing and implementing its resolutions or monitoring transactions to committees or individual members. It must ensure appropriate reporting to its members.
 
 ##### 3. Delegation of business management
 
-###### Art. 716b[^600]
+###### Art. 716b[^599]
 
 <sup>1</sup> Unless the articles of association provide otherwise, the board of directors may delegate the management of all or part of the company’s business in accordance with organisational regulations to individual members or third parties (executive board).
 
@@ -10162,9 +10128,9 @@ The board of directors shall have the following non-transferable and inalienable
 
 ##### IV. Duty of care and loyalty
 
-##### 1. In general[^601]
+##### 1. In general[^600]
 
-###### Art. 717[^602]
+###### Art. 717[^601]
 
 <sup>1</sup> The members of the board of directors and third parties engaged in managing the company’s business must perform their duties with all due diligence and safeguard the interests of the company in good faith.
 
@@ -10172,7 +10138,7 @@ The board of directors shall have the following non-transferable and inalienable
 
 ##### 2. Conflicts of interest
 
-###### Art. 717a[^603]
+###### Art. 717a[^602]
 
 <sup>1</sup> The members of the board of directors and the executive board shall inform the board of directors immediately and comprehensively of any conflicts of interest affecting them.
 
@@ -10182,7 +10148,7 @@ The board of directors shall have the following non-transferable and inalienable
 
 ##### 1. In <br>general
 
-###### Art. 718[^604]
+###### Art. 718[^603]
 
 <sup>1</sup> The board of directors shall represent the company externally. Unless the articles of association or the organisational regulations stipulate otherwise, every member shall have the authority to represent the company.
 
@@ -10190,7 +10156,7 @@ The board of directors shall have the following non-transferable and inalienable
 
 <sup>3</sup> At least one member of the board of directors must be authorised to represent the company.
 
-<sup>4</sup> The company must be able to be represented by one person who is resident in Switzerland. This person must be a member of the board of directors or an executive officer. They must have access to the share register and to the register under Article 697*l*, unless this register is kept by a financial intermediary.[^605]
+<sup>4</sup> The company must be able to be represented by one person who is resident in Switzerland. This person must be a member of the board of directors or an executive officer. They must have access to the share register.[^604] [^605]
 
 ##### 2. Scope and restriction
 
@@ -10246,7 +10212,7 @@ The company shall be liable for any loss or damage caused by unauthorised acts c
 
 <sup>1</sup> If the most recent annual accounts indicate that the assets less the liabilities no longer cover half of the sum of the share capital, the statutory capital reserve not to be repaid to the shareholders and the statutory retained earnings, the board of directors shall take measures to rectify the loss of capital. It shall take, where necessary, further measures to restructure the company or shall request the general meeting to approve such measures if they fall within the competence of the general meeting.
 
-<sup>2</sup> If the company does not have an external auditor, the most recent annual accounts must also undergo a limited audit by a licensed auditor before their approval by the general meeting. The board of directors shall appoint the licensed auditor.<br>
+<sup>2</sup> If the company does not have an external auditor, the most recent annual accounts must also undergo a limited audit by a licensed auditor before their approval by the general meeting. The board of directors shall appoint the licensed auditor.
 
 <sup>3</sup> The audit requirement in paragraph 2 does not apply if the board of directors applies for a debt restructuring moratorium.
 
@@ -10554,9 +10520,9 @@ Any shareholder or creditor may request the court to take the required measures 
 
 - 1. The company lacks any of the required corporate bodies.
 - 2. A required corporate body is not composed correctly.
-- 3. The company is not keeping the share register or the register of its reported beneficial owners in accordance with the regulations.
+- 3.[^633] The company is not keeping the share register in accordance with the regulations.
 - 4. The company has issued bearer shares without having equity securities listed on a stock exchange or organising the bearer shares as intermediated securities.
-- 5. The company is no longer legally domiciled at its seat.[^633]
+- 5. The company is no longer legally domiciled at its seat.[^634]
 
 <sup>1bis</sup>
 
@@ -10564,15 +10530,15 @@ The court may in particular:
 
 - 1. allow the company a period of time, under threat of its dissolution, within which to re-establish the lawful situation;
 - 2. appoint the required corporate body or an administrator;
-- 3. dissolve the company and order its liquidation according to the regulations on insolvency proceedings.[^634]
+- 3. dissolve the company and order its liquidation according to the regulations on insolvency proceedings.[^635]
 
 <sup>2</sup> If the court appoints the required corporate body or an administrator, it determines the duration for which the appointment is valid. It shall requires the company to bear the costs and to make an advance payment to the appointed persons.
 
 <sup>3</sup> If there is good cause, the company may request the court to remove the persons the court has appointed.
 
-<sup>4</sup> The liquidators appointed to liquidate the company under the bankruptcy provisions shall notify the court as soon as they establish overindebtedness; the court opens the bankruptcy proceedings.[^635]
+<sup>4</sup> The liquidators appointed to liquidate the company under the bankruptcy provisions shall notify the court as soon as they establish overindebtedness; the court opens the bankruptcy proceedings.[^636]
 
-### Section Four:[^636] Remuneration in Companies whose Shares are Listed on a Stock Exchange
+### Section Four:[^637] Remuneration in Companies whose Shares are Listed on a Stock Exchange
 
 #### A. Scope of application
 
@@ -10693,7 +10659,7 @@ The remuneration report must indicate the participation rights in the company an
 
 ##### VII. Gender representation of on the board of directors and in the executive board
 
-###### Art. 734f[^637]
+###### Art. 734f[^638]
 
 Unless each gender makes up at least 30 per cent of the board of directors and 20 per cent of the executive board, the following must be indicated in the remuneration report of companies that exceed the thresholds in Article 727 paragraph 1 number 2:
 
@@ -10779,14 +10745,14 @@ The company shall be dissolved:
 - 1. in accordance with the articles of association;
 - 2. by resolution of the general meeting, to be recorded in a public deed;
 - 3. by the commencement of insolvency proceedings;
-- 4.[^638] by court judgment if shareholders together representing at least ten per cent of the share capital or the votes request its dissolution for good cause;
+- 4.[^639] by court judgment if shareholders together representing at least ten per cent of the share capital or the votes request its dissolution for good cause;
 - 5. in the other cases envisaged by law.
 
-<sup>2</sup> In the case of an action for dissolution for good cause, instead of dissolution, the court may order another appropriate solution that is acceptable to those concerned.[^639]
+<sup>2</sup> In the case of an action for dissolution for good cause, instead of dissolution, the court may order another appropriate solution that is acceptable to those concerned.[^640]
 
 ##### II. Entry in the commercial register
 
-###### Art. 737[^640]
+###### Art. 737[^641]
 
 <sup>1</sup> The dissolution of a company must be entered in the commercial register.
 
@@ -10796,7 +10762,7 @@ The company shall be dissolved:
 
 ##### III. Consequences
 
-###### Art. 738[^641]
+###### Art. 738[^642]
 
 The dissolved company shall enter into liquidation, except in cases involving a merger, a split or the transfer of its assets to a public sector corporation.
 
@@ -10812,7 +10778,7 @@ The dissolved company shall enter into liquidation, except in cases involving a 
 
 ##### II. Appointment and dismissal of the liquidators
 
-##### 1. Appointment<sup>[^642]</sup>
+##### 1. Appointment<sup>[^643]</sup>
 
 ###### Art. 740
 
@@ -10820,15 +10786,15 @@ The dissolved company shall enter into liquidation, except in cases involving a 
 
 <sup>2</sup> The board of directors shall notify the liquidators for entry in the commercial register, even where the liquidation is carried out by the board of directors.
 
-<sup>3</sup> At least one of the liquidators must be resident in Switzerland and authorised to represent the company.[^643]
+<sup>3</sup> At least one of the liquidators must be resident in Switzerland and authorised to represent the company.[^644]
 
-<sup>4</sup> Where the company is dissolved by court judgment, the court shall appoint the liquidators.[^644]
+<sup>4</sup> Where the company is dissolved by court judgment, the court shall appoint the liquidators.[^645]
 
 <sup>5</sup> In the event of insolvency, the insolvency administrators shall carry out the liquidation in accordance with the provisions of insolvency law. The corporate bodies of the company shall retain their authority to represent the company only to the extent such representation is still necessary.
 
 ##### 2. Dismissal
 
-###### Art. 741[^645]
+###### Art. 741[^646]
 
 <sup>1</sup> The general meeting may dismiss the liquidators it appointed at any time.
 
@@ -10872,11 +10838,11 @@ The dissolved company shall enter into liquidation, except in cases involving a 
 
 ###### Art. 745
 
-<sup>1</sup> Unless the articles of association provide otherwise, once the debts of the dissolved company have been discharged, its assets are distributed among the shareholders in proportion to the amounts they contributed and with due regard to the preferential rights attaching to specific classes of shares.[^646]
+<sup>1</sup> Unless the articles of association provide otherwise, once the debts of the dissolved company have been discharged, its assets are distributed among the shareholders in proportion to the amounts they contributed and with due regard to the preferential rights attaching to specific classes of shares.[^647]
 
-<sup>2</sup> The distribution may take place no sooner than one year after the day on which the call to creditors was made.[^647]
+<sup>2</sup> The distribution may take place no sooner than one year after the day on which the call to creditors was made.[^648]
 
-<sup>3</sup> Such distribution may take place after only three months where a licensed audit expert confirms that the debts have been redeemed and that in the circumstances it may safely be assumed that no third-party interests will be harmed.[^648]
+<sup>3</sup> Such distribution may take place after only three months where a licensed audit expert confirms that the debts have been redeemed and that in the circumstances it may safely be assumed that no third-party interests will be harmed.[^649]
 
 ##### IV. Deletion from the commercial register
 
@@ -10884,19 +10850,19 @@ The dissolved company shall enter into liquidation, except in cases involving a 
 
 On completion of the liquidation process, the liquidators shall apply to the commercial register office for the deletion of the business name.
 
-##### V. Retention of the share register, accounting records and register
+##### V. Retention of the share register and accounting records
 
-###### Art. 747[^649]
+###### Art. 747[^650]
 
-<sup>1</sup> The share register, the accounting records and the register under Article 697*l* and the underlying documents must be kept in a safe place for ten years following the deletion of the company. This place shall be decided by the liquidators or if they are unable to agree, by the commercial register office.
+<sup>1</sup> The company’s share register and accounting records must be kept in a safe place for ten years following the deletion of the company. This place shall be decided by the liquidators or, if they are unable to agree, by the commercial register office.
 
-<sup>2</sup> The share register and the register must be retained in such a manner that they can be accessed at any time in Switzerland.
+<sup>2</sup> The share register must be retained in such a manner that it can be accessed at any time in Switzerland.
 
 #### C. Dissolution without liquidation
 
 ##### I. ...
 
-###### Art. 748–750[^650]
+###### Art. 748–750[^651]
 
 ##### II. Takeover by a public sector corporation
 
@@ -10914,21 +10880,21 @@ On completion of the liquidation process, the liquidators shall apply to the com
 
 ##### I. ...
 
-###### Art. 752[^651]
+###### Art. 752[^652]
 
 ##### II. Founder members’ liability
 
-###### Art. 753[^652]
+###### Art. 753[^653]
 
 Founder members, members of the board of directors and all persons involved in establishing the company are liable both to the company and to the individual shareholders and creditors for the losses arising where they:
 
-- 1.[^653] wilfully or negligently conceal, disguise or give inaccurate or misleading information in the articles of association, an incorporation report or a capital increase report on contributions in kind or the granting of special privileges to shareholders and other persons, or otherwise act unlawfully in approving such a measure;
+- 1.[^654] wilfully or negligently conceal, disguise or give inaccurate or misleading information in the articles of association, an incorporation report or a capital increase report on contributions in kind or the granting of special privileges to shareholders and other persons, or otherwise act unlawfully in approving such a measure;
 - 2. wilfully or negligently induce the entry of the company in the commercial register on the basis of a certificate or deed containing inaccurate information;
 - 3. knowingly contribute to the acceptance of subscriptions from insolvent persons.
 
 ##### III. Liability for administration, business management and liquidation
 
-###### Art. 754[^654]
+###### Art. 754[^655]
 
 <sup>1</sup> The members of the board of directors and all persons engaged in the business management or liquidation of the company are liable both to the company and to the individual shareholders and creditors for any losses or damage arising from any intentional or negligent breach of their duties.
 
@@ -10936,45 +10902,45 @@ Founder members, members of the board of directors and all persons involved in e
 
 ##### IV. External auditors’ liability
 
-###### Art. 755[^655]
+###### Art. 755[^656]
 
 <sup>1</sup> All persons engaged in auditing the annual and consolidated accounts, the company’s foundation, a capital increase or a capital reduction are liable both to the company and to the individual shareholders and creditors for the losses arising from any intentional or negligent breach of their duties.
 
-<sup>2</sup> If the audit is conducted by a public audit office or by one of its employees, the relevant public authority is liable. Legal action against persons involved in the audit is governed by public law.[^656]
+<sup>2</sup> If the audit is conducted by a public audit office or by one of its employees, the relevant public authority is liable. Legal action against persons involved in the audit is governed by public law.[^657]
 
 #### B. Damage to the company
 
 ##### I. Claims outside insolvency
 
-###### Art. 756[^657]
+###### Art. 756[^658]
 
 <sup>1</sup> In addition to the company, the individual shareholders are also entitled to sue for any losses caused to the company. The shareholder’s claim is for performance to the company.
 
-<sup>2</sup> The general meeting may resolve that the company raise the action. It may instruct the board of directors or a representative to conduct the proceedings.[^658]
+<sup>2</sup> The general meeting may resolve that the company raise the action. It may instruct the board of directors or a representative to conduct the proceedings.[^659]
 
 ##### II. Claims in bankruptcy
 
-###### Art. 757[^659]
+###### Art. 757[^660]
 
 <sup>1</sup> In the event of the bankruptcy of the damaged company, its creditors are entitled to request that the company be compensated for the losses suffered. However, in the first instance the insolvency administrators may assert the claims of the shareholders and the company’s creditors.
 
-<sup>2</sup> Where the insolvency administrators waive their right to assert such claims, any shareholder or creditor shall be entitled to bring them. The proceeds shall first be used to satisfy the claims of the litigant creditors in accordance with the provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^660]. Any surplus shall be divided among the litigant shareholders in proportion to their equity participation in the company; the remainder shall be added to the insolvent’s estate.
+<sup>2</sup> Where the insolvency administrators waive their right to assert such claims, any shareholder or creditor shall be entitled to bring them. The proceeds shall first be used to satisfy the claims of the litigant creditors in accordance with the provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^661]. Any surplus shall be divided among the litigant shareholders in proportion to their equity participation in the company; the remainder shall be added to the insolvent’s estate.
 
 <sup>3</sup> The assignment of claims held by the company in accordance with Article 260 of the Debt Collection and Bankruptcy Act of 11 April 1889 is reserved.
 
-<sup>4<sup></sup></sup> In assessing the damage to the company, the claims of the company’s creditors that have been subordinated to those of all other creditors shall not be included.[^661]
+<sup>4<sup></sup></sup> In assessing the damage to the company, the claims of the company’s creditors that have been subordinated to those of all other creditors shall not be included.[^662]
 
 ##### III. Effect of the resolution of release
 
-###### Art. 758[^662]
+###### Art. 758[^663]
 
 <sup>1</sup> The resolution of release adopted by the general meeting shall be effective only for disclosed facts and only as against the company and those shareholders who approved the resolution or who have since acquired their shares in full knowledge of the resolution.
 
-<sup>2</sup> The right of action of the other shareholders shall lapse twelve months after the resolution of release. This period shall be suspended during the procedure to order a special investigation and during the conduct of the investigation.[^663]
+<sup>2</sup> The right of action of the other shareholders shall lapse twelve months after the resolution of release. This period shall be suspended during the procedure to order a special investigation and during the conduct of the investigation.[^664]
 
 #### C. Joint and several liability and recourse
 
-###### Art. 759[^664]
+###### Art. 759[^665]
 
 <sup>1</sup> Where two or more persons are liable for the losses, each is jointly and severally liable with the others to the extent that the damage is personally attributable to him or her on account of his or her own fault and the circumstances.
 
@@ -10984,27 +10950,27 @@ Founder members, members of the board of directors and all persons involved in e
 
 #### D. Prescription
 
-###### Art. 760[^665]
+###### Art. 760[^666]
 
-<sup>1</sup> The claim for damages against any person held liable pursuant to the above provisions prescribes three years after the date on which the person suffering damage learned of the damage and of the person liable for it but in any event ten years after the date on which the harmful conduct took place or ceased. This period shall be suspended during the procedure to order a special investigation and during the conduct of the investigation.[^666]
+<sup>1</sup> The claim for damages against any person held liable pursuant to the above provisions prescribes three years after the date on which the person suffering damage learned of the damage and of the person liable for it but in any event ten years after the date on which the harmful conduct took place or ceased. This period shall be suspended during the procedure to order a special investigation and during the conduct of the investigation.[^667]
 
 <sup>2</sup> If the person liable has committed a criminal offence through their harmful conduct, then the right to damages or satisfaction prescribes at the earliest when the right to prosecute the offence becomes time-barred. If the right to prosecute is no longer liable to become time-barred because a first instance criminal judgment has been issued, the right to claim damages or satisfaction prescribes at the earliest three years after notice of the judgment is given.
 
-###### Art. 761[^667]
+###### Art. 761[^668]
 
 ### Section Seven: Involvement of Public Sector Corporations
 
 ###### Art. 762
 
-<sup>1</sup> Where public sector corporations such as the Confederation, or a canton, district or commune have a public interest in a company limited by shares, the articles of association of the company may grant that corporation the right to appoint representatives to the board of directors or the external auditors, even if it is not a shareholder.[^668]
+<sup>1</sup> Where public sector corporations such as the Confederation, or a canton, district or commune have a public interest in a company limited by shares, the articles of association of the company may grant that corporation the right to appoint representatives to the board of directors or the external auditors, even if it is not a shareholder.[^669]
 
-<sup>2</sup> In such companies and in public-private enterprises in which a public sector corporation participates as a shareholder, only the public sector corporation has the right to dismiss the representatives it appointed to the board of directors and the external auditors.[^669]
+<sup>2</sup> In such companies and in public-private enterprises in which a public sector corporation participates as a shareholder, only the public sector corporation has the right to dismiss the representatives it appointed to the board of directors and the external auditors.[^670]
 
-<sup>3</sup> The members of the board of directors and external auditors appointed by a public sector corporation have the same rights and duties as those elected by the general meeting.[^670]
+<sup>3</sup> The members of the board of directors and external auditors appointed by a public sector corporation have the same rights and duties as those elected by the general meeting.[^671]
 
 <sup>4</sup> The public sector corporation is liable to the company, shareholders and creditors for the actions of the members of the board of directors and external auditors it appoints, subject to rights of recourse under federal and cantonal law.
 
-<sup>5</sup> The right of public sector corporations to appoint or remove representatives on the board of directors also applies to companies whose shares are listed on a stock exchange.[^671]
+<sup>5</sup> The right of public sector corporations to appoint or remove representatives on the board of directors also applies to companies whose shares are listed on a stock exchange.[^672]
 
 ### Section Eight: Exclusion of Application of the Code to Public-Sector Entities
 
@@ -11034,7 +11000,7 @@ Founder members, members of the board of directors and all persons involved in e
 
 <sup>1</sup> The partners with unlimited liability constitute the directors of the partnership limited by shares. They are responsible for business management and representation. They must be named in the articles of association.
 
-<sup>2</sup> …[^672]
+<sup>2</sup> …[^673]
 
 <sup>3</sup> Any changes to the body of partners with unlimited liability require the consent of the existing partners and the amendment of the articles of association.
 
@@ -11080,7 +11046,7 @@ Resolutions of the general meeting concerning modification of the partnership’
 
 <sup>2</sup> In other respects, dissolution of the partnership limited by shares is governed by the same provisions as apply to the dissolution of companies limited by shares; however, it may be dissolved by resolution of the general meeting before the date set in the articles of association only with the consent of the directors.
 
-<sup>3</sup> …[^673]
+<sup>3</sup> …[^674]
 
 ### E. Resignation
 
@@ -11090,7 +11056,7 @@ Resolutions of the general meeting concerning modification of the partnership’
 
 <sup>2</sup> Where one of two or more partners with unlimited liability exercises his right to resign, unless the articles of association provide otherwise the partnership is continued by the others.
 
-## Title Twenty-Eight:[^674] The Limited Liability Company
+## Title Twenty-Eight:[^675] The Limited Liability Company
 
 ### Section One: General Provisions
 
@@ -11104,7 +11070,7 @@ Resolutions of the general meeting concerning modification of the partnership’
 
 #### B. Nominal <br>capital
 
-###### Art. 773[^675]
+###### Art. 773[^676]
 
 <sup>1</sup> The nominal capital shall amount to at least 20,000 francs.
 
@@ -11114,7 +11080,7 @@ Resolutions of the general meeting concerning modification of the partnership’
 
 ###### Art. 774
 
-<sup>1</sup> The capital contributions shall have a nominal value that is greater than zero.[^676]
+<sup>1</sup> The capital contributions shall have a nominal value that is greater than zero.[^677]
 
 <sup>2</sup> Capital contributions must be paid up to at least their nominal value.
 
@@ -11126,7 +11092,7 @@ The articles of association may provide for the creation of profit-sharing certi
 
 #### E. …
 
-###### Art. 775[^677]
+###### Art. 775[^678]
 
 #### F. Articles of association
 
@@ -11139,11 +11105,11 @@ The articles of association must contain provisions on:
 - 1. the business name and seat of the company;
 - 2. the objects of the company;
 - 3. the amount of nominal capital and of the number and nominal value of the capital contributions;
-- 4.[^678] the form of the company’s communications with its members.
+- 4.[^679] the form of the company’s communications with its members.
 
 ##### II. ...
 
-###### Art. 776a[^679]
+###### Art. 776a[^680]
 
 #### G. Foundation
 
@@ -11159,9 +11125,9 @@ In the deed of incorporation, the founder members shall subscribe for the capita
 
 - 1. all capital contributions are validly subscribed for;
 - 2. the capital contributions correspond to their total issue price;
-- 3.[^680] the statutory requirements and requirements of the articles of association for the payment of the capital contributions are met at the time of signature of the deed of incorporation;
+- 3.[^681] the statutory requirements and requirements of the articles of association for the payment of the capital contributions are met at the time of signature of the deed of incorporation;
 - 4. they accept the obligations in terms of the articles of association to make additional financial or material contributions;
-- 5.[^681] there are no contributions in kind, instances of offsetting or special privileges other than those mentioned in the supporting documents.
+- 5.[^682] there are no contributions in kind, instances of offsetting or special privileges other than those mentioned in the supporting documents.
 
 ##### II. Subscription for capital contributions
 
@@ -11194,7 +11160,7 @@ The following documents must be appended to the deed of incorporation:
 - 3. the audit confirmation;
 - 4. confirmation that the capital contributions have been deposited in cash;
 - 5. the agreements on contributions-in-kind;
-- 6.[^682] …
+- 6.[^683] …
 
 ##### IV. Capital contributions
 
@@ -11206,8 +11172,8 @@ The following documents must be appended to the deed of incorporation:
 
 In addition, the provisions on companies limited by shares apply to:
 
-- 1.[^683] the specification of contributions in kind, instances of offsetting and the special privileges in the articles of association;
-- 2.[^684] …
+- 1.[^684] the specification of contributions in kind, instances of offsetting and the special privileges in the articles of association;
+- 2.[^685] …
 - 3. the payment and audit of capital contributions.
 
 #### H. Entry in the commercial register
@@ -11220,7 +11186,7 @@ The company must be entered in the commercial register at the place where it has
 
 ##### II. ...
 
-###### Art. 778a[^685]
+###### Art. 778a[^686]
 
 #### J. Acquisition of legal personality
 
@@ -11246,7 +11212,7 @@ The company must be entered in the commercial register at the place where it has
 
 #### K. Amendment of the articles of association
 
-###### Art. 780[^686]
+###### Art. 780[^687]
 
 The resolution of the members’ general meeting or the managing directors on an amendment to the articles of association must be done as a public deed and entered in the commercial register.
 
@@ -11258,9 +11224,9 @@ The resolution of the members’ general meeting or the managing directors on an
 
 <sup>2</sup> The implementation of the resolution is the responsibility of the managing directors.
 
-<sup>3</sup> Subscription and the capital contributions are governed by the regulations on the foundation of the company. The reference to rights and obligations under the articles of association is not required if the subscriber is already a member. The relevant regulations on increasing the capital of a company limited by shares also apply to the subscription form. A public invitation to subscribe to the capital contributions is not permitted.[^687]
+<sup>3</sup> Subscription and the capital contributions are governed by the regulations on the foundation of the company. The reference to rights and obligations under the articles of association is not required if the subscriber is already a member. The relevant regulations on increasing the capital of a company limited by shares also apply to the subscription form. A public invitation to subscribe to the capital contributions is not permitted.[^688]
 
-<sup>4</sup> An application to register the increase in the nominal capital must be filed with the commercial register office within six months of the resolution of the members’ general meeting, otherwise the resolution becomes invalid.[^688]
+<sup>4</sup> An application to register the increase in the nominal capital must be filed with the commercial register office within six months of the resolution of the members’ general meeting, otherwise the resolution becomes invalid.[^689]
 
 <sup>5</sup>
 
@@ -11279,7 +11245,7 @@ In addition, the corresponding provisions on an ordinary increase in capital for
 
 <sup>1</sup> The members’ general meeting may resolve to reduce the nominal capital.
 
-<sup>2</sup> The nominal capital may be reduced to less than 20 000 francs provided it is at the same time increased again at least to this amount.[^689]
+<sup>2</sup> The nominal capital may be reduced to less than 20 000 francs provided it is at the same time increased again at least to this amount.[^690]
 
 <sup>3</sup> In order to eliminate a deficit balance caused by losses, the nominal capital may be reduced only if the company members have paid the additional financial contributions provided for in the articles of association in full.
 
@@ -11319,7 +11285,7 @@ In addition, the corresponding provisions on an ordinary increase in capital for
 
 <sup>1</sup> The assignment of a capital contribution as well as an obligation to assign must be done in writing.
 
-<sup>2</sup> The contract of assignment must contain the same information on rights and obligations under the articles of association as the document on subscription to the capital contribution, unless the acquirer is already a member.[^690]
+<sup>2</sup> The contract of assignment must contain the same information on rights and obligations under the articles of association as the document on subscription to the capital contribution, unless the acquirer is already a member.[^691]
 
 ##### b. Consent requirements
 
@@ -11349,7 +11315,7 @@ The articles of association made deviate from the foregoing by:
 
 ##### d. In the case of overindebted companies that do not operate as a business and have no assets
 
-###### Art. 787a[^691]
+###### Art. 787a[^692]
 
 The provisions of the law on companies limited by shares apply accordingly to the assignment of capital contributions in overindebted companies that do not operate as a business and have no disposable assets.
 
@@ -11395,7 +11361,7 @@ The provisions of the law on companies limited by shares apply accordingly to th
 
 ###### Art. 790
 
-<sup>1</sup> The company shall keep a register of capital contributions. It must be kept in such a manner that it can be accessed at any time in Switzerland.[^692]
+<sup>1</sup> The company shall keep a register of capital contributions. It must be kept in such a manner that it can be accessed at any time in Switzerland.[^693]
 
 <sup>2</sup>
 
@@ -11410,25 +11376,15 @@ The following information must be entered in the register of contributions:
 
 <sup>4</sup> Company members have the right to inspect the register of contributions.
 
-<sup>5</sup> The documents on which an entry is based must be retained for ten years following the deletion of the person concerned from the register of capital contributions.[^693]
+<sup>5</sup> The documents on which an entry is based must be retained for ten years following the deletion of the person concerned from the register of capital contributions.[^694]
 
-##### III<sup>bis</sup>. Notice of the beneficial owner of the capital contributions
+##### III<sup>bis</sup>. …
 
-###### Art. 790a[^694]
-
-<sup>1</sup> Any person who alone or by agreement with third parties acquires capital contributions and thus reaches or exceeds the threshold of 25 per cent of the nominal capital or rights to vote must within one month give notice to the company of the first name and surname and the address of the natural person for whom it is ultimately acting (the beneficial owner).
-
-<sup>2</sup> If the company member is a legal entity or partnership, each natural person that controls the company member in analogous application of Article 963 paragraph 2 must be recorded as a beneficial owner. If there is no such person, the company member must give notice of this to the company.
-
-<sup>3</sup> If the company member is a company whose participation rights are listed on a stock exchange, if the company member is controlled by such a company in accordance with Article 963 paragraph 2, or if the company member controls such a company in this sense, it must only give notice of this fact and provide details of the company’s name and registered office.
-
-<sup>4</sup> The company member must within three months give notice to the company of any change to the first name or surname or the address of the beneficial owner.
-
-<sup>5</sup> The provisions of the law on companies limited by shares relating to the register of beneficial owners (Art. 697*l*) and the consequences of failing to comply with the obligations to give notice (Art. 697*m*) apply mutatis mutandis.
+###### Art. 790a[^695]
 
 ##### IV. Entry in the commercial register
 
-###### Art. 791[^695]
+###### Art. 791[^696]
 
 The company members, together with the number and the nominal value of their capital contributions must be entered in the commercial register.
 
@@ -11531,17 +11487,17 @@ The retrospective introduction or amendment of obligations to make additional fi
 
 ##### IV. Arbitral tribunal
 
-###### Art. 797a[^696]
+###### Art. 797a[^697]
 
 The provisions of the law on companies limited by shares on the arbitral tribunal apply *mutatis mutandis*.
 
 #### E. Dividends, interest, shares of profits paid to board members
 
-###### Art. 798[^697]
+###### Art. 798[^698]
 
 The provisions of the law on companies limited by shares on dividends, interim dividends, interest before commencement of operations and shares of profits paid to board members apply *mutatis mutandis*.
 
-###### Art. 798a and 798b[^698]
+###### Art. 798a and 798b[^699]
 
 #### F. Preferential capital contributions
 
@@ -11557,7 +11513,7 @@ The corresponding provisions of the law on companies limited by shares apply to 
 
 #### H. Reserves
 
-###### Art. 801[^699]
+###### Art. 801[^700]
 
 The relevant provisions of the law on companies limited by shares apply to the reserves.
 
@@ -11575,7 +11531,7 @@ The relevant provisions of the law on companies limited by shares apply to the r
 
 <sup>1</sup> Any company member may request the managing directors to provide information on any company matter.
 
-<sup>2</sup> Unless the company has an external auditor, company members have unrestricted access to the company ledgers and files.[^700] If the company has an external auditor, the books and files may be inspected only if a legitimate interest is credibly demonstrated.
+<sup>2</sup> Unless the company has an external auditor, company members have unrestricted access to the company ledgers and files.[^701] If the company has an external auditor, the books and files may be inspected only if a legitimate interest is credibly demonstrated.
 
 <sup>3</sup> If there is a risk that a company member may use the information obtained for non-company purposes that may be detrimental to the company, the managing directors may refuse to provide information and allow access to the extent required; if the company member so requests, the members’ general meeting decides on the matter.
 
@@ -11609,10 +11565,10 @@ The members’ general meeting has the following inalienable powers:
 
 - 1. to amend the articles of association;
 - 2. to appoint and the remove the managing directors;
-- 3.[^701] to appoint and remove the members of the external auditor;
-- 4.[^702] to approve the management report and the consolidated accounts;
+- 3.[^702] to appoint and remove the members of the external auditor;
+- 4.[^703] to approve the management report and the consolidated accounts;
 - 5. to approve the annual accounts and the resolution on the allocation of the balance sheet profit, and in particular to set the dividend and the shares of profits paid to managing directors;
-- 5<sup>bis</sup>.[^703] to pass resolutions on repaying capital reserves;
+- 5<sup>bis</sup>.[^704] to pass resolutions on repaying capital reserves;
 - 6. to determine the fees paid to managing directors;
 - 7. to discharge the managing directors;
 - 8. to consent to the assignment of capital contributions or to recognise company members as having the right to vote;
@@ -11639,18 +11595,18 @@ The members’ general meeting has the following inalienable powers:
 
 <sup>3</sup> The members’ general meeting must be convened 20 days at the latest before the date of the meeting. The articles of association may extend this period or reduce it to no less than ten days. The possibility of a universal meeting is reserved.
 
-<sup>4</sup> …[^704]
+<sup>4</sup> …[^705]
 
 <sup>5</sup>
 
 In addition, the provisions of the law on companies limited by shares relating to the general meeting apply mutatis mutandis to:
 
 - 1. convening the meeting;
-- 2.[^705] the right of company members to convene a meeting and table agenda items and motions;
-- 2<sup>bis</sup>.[^706] the venue and the use of electronic means;
+- 2.[^706] the right of company members to convene a meeting and table agenda items and motions;
+- 2<sup>bis</sup>.[^707] the venue and the use of electronic means;
 - 3. the business to be discussed;
 - 4. motions;
-- 5.[^707] universal meetings and consent to a motion;
+- 5.[^708] universal meetings and consent to a motion;
 - 6. preparatory measures;
 - 7. the minutes;
 - 8. the representation of company members;
@@ -11728,15 +11684,15 @@ A resolution of the members’ general meeting passed by a majority of at least 
 - 4. consenting to the assignment of capital contributions or recognition as a company member who is entitled to vote;
 - 5. increasing the nominal capital;
 - 6. restricting or revoking subscription rights;
-- 6<sup>bis</sup>.[^708] changing the currency of the nominal capital;
+- 6<sup>bis</sup>.[^709] changing the currency of the nominal capital;
 - 7. consenting to activities of the managing director or company members that are contrary to the duty of loyalty or the prohibition of competition;
 - 8. applying to the court to exclude a company member for good cause;
 - 9. excluding a company member on the grounds specified in the articles of association planned;
 - 10. relocating the seat of the company;
-- 10<sup>bis</sup>.[^709] introducing an arbitration clause into the articles of association;
+- 10<sup>bis</sup>.[^710] introducing an arbitration clause into the articles of association;
 - 11. dissolving the company.
 
-<sup>2</sup> Provisions of the articles of association stipulating larger majorities than those required by law for certain resolutions may only be introduced, amended or repealed if approved by the required majority.[^710]
+<sup>2</sup> Provisions of the articles of association stipulating larger majorities than those required by law for certain resolutions may only be introduced, amended or repealed if approved by the required majority.[^711]
 
 ##### VI. Contesting resolutions of the members' general meeting
 
@@ -11772,9 +11728,9 @@ Subject to the reservation of the following provisions, the managing directors s
 - 2. determining the organisation in accordance with the law and the articles of association;
 - 3. organising the accounting, financial control and financial planning systems as required for the management of the company;
 - 4. supervising of the persons who are delegated management responsibilities, in particular with regard to compliance with the law, articles of association, regulations and directives;
-- 5.[^711] preparing the annual report;
+- 5.[^712] preparing the annual report;
 - 6. preparing for the members’ general meeting and implementing its resolutions;
-- 7.[^712] filing an application for a debt restructuring moratorium and notifying the court in the event that the company is overindebted.
+- 7.[^713] filing an application for a debt restructuring moratorium and notifying the court in the event that the company is overindebted.
 
 <sup>3</sup>
 
@@ -11821,13 +11777,13 @@ The managing directors and third parties who are involved in management must tre
 
 <sup>2</sup> The articles of association may adopt alternative provisions on representation, but at least one managing director must be authorised to represent the company. The articles of association may refer to regulations that set out the details.
 
-<sup>3</sup> The company must be able to be represented by a person who is resident in Switzerland. This person must be a managing director or a manager. They must have access to the register of capital contributions and to the register of beneficial owners under Article 697*l*.[^713]
+<sup>3</sup> The company must be able to be represented by a person who is resident in Switzerland. This person must be a managing director or a manager. They must have access to the register of capital contributions.[^714]<sup>,</sup>[^715]
 
 <sup>4</sup> The relevant provisions on companies limited by shares apply to the extent of and restrictions on the right to act as a representative and to contracts between the company and the person that is representing it.
 
 <sup>5</sup> The persons authorised to represent the company must sign on its behalf by appending their signature to the business name.
 
-<sup>6</sup> …[^714]
+<sup>6</sup> …[^716]
 
 ##### VII. Removal of managing directors; Revocation of the right to represent the company
 
@@ -11871,7 +11827,7 @@ The relevant provisions on companies limited by shares apply to defects in the o
 
 #### E. Imminent insolvency, loss of capital and overindebtedness
 
-###### Art. 820[^715]
+###### Art. 820[^717]
 
 The provisions of the law on companies limited by shares on imminent insolvency, loss of capital, overindebtedness and the revaluation of immovable property and participations apply *mutatis mutandis*.
 
@@ -11988,7 +11944,7 @@ The relevant provisions on companies limited by shares apply to the liability of
 
 ###### Art. 828
 
-<sup>1</sup> A cooperative is a corporate entity consisting of an unlimited number of persons or commercial enterprises which primarily aims to promote or safeguard the economic interests of the cooperative’s members by way of collective self-help or which is founded for charitable purposes.[^716]
+<sup>1</sup> A cooperative is a corporate entity consisting of an unlimited number of persons or commercial enterprises which primarily aims to promote or safeguard the economic interests of the cooperative’s members by way of collective self-help or which is founded for charitable purposes.[^718]
 
 <sup>2</sup> Cooperatives with a predetermined nominal capital are not permitted.
 
@@ -12004,7 +11960,7 @@ Associations of persons under public law are governed by federal and cantonal pu
 
 ##### 1. In general
 
-###### Art. 830[^717]
+###### Art. 830[^719]
 
 A cooperative shall be founded by the founders declaring in a public deed that they are founding a cooperative and specifying therein the articles of association and the governing bodies.
 
@@ -12014,7 +11970,7 @@ A cooperative shall be founded by the founders declaring in a public deed that t
 
 <sup>1</sup> At least seven members must be involved in the foundation of a cooperative.
 
-<sup>2</sup> Where the number of members subsequently drops below the minimum number, the provisions of the law on companies limited by shares on defects in the organisation of a company apply *mutatis mutandis*.[^718]
+<sup>2</sup> Where the number of members subsequently drops below the minimum number, the provisions of the law on companies limited by shares on defects in the organisation of a company apply *mutatis mutandis*.[^720]
 
 ##### II. Articles of association
 
@@ -12024,10 +11980,10 @@ A cooperative shall be founded by the founders declaring in a public deed that t
 
 The articles of association must contain provisions concerning:
 
-- 1.[^719] the business name and seat of the cooperative;
+- 1.[^721] the business name and seat of the cooperative;
 - 2. the objects of the cooperative;
-- 3. and 4.[^720] …
-- 5.[^721] the form of the cooperative’s communications with its members.
+- 3. and 4.[^722] …
+- 5.[^723] the form of the cooperative’s communications with its members.
 
 ##### 2. Further provisions
 
@@ -12037,12 +11993,12 @@ In order to be binding, provisions on the following matters must be included in 
 
 - 1. creation of the cooperative’s nominal capital by means of cooperative shares (share certificates);
 - 2. contributions in kind to the cooperative’s nominal capital, the nature and imputed value thereof and the requirements pertaining to the person of the contributor;
-- 3.[^722] …
+- 3.[^724] …
 - 4. accession to the cooperative and loss of membership, where such rules differ from the statutory provisions;
-- 5.[^723] members’ personal liability and their liability to make additional contributions and an obligation for members to make cash or other contributions and the nature and amount thereof;
+- 5.[^725] members’ personal liability and their liability to make additional contributions and an obligation for members to make cash or other contributions and the nature and amount thereof;
 - 6. the organisation and representation of the cooperative, amendment of its articles of association and the adoption of resolutions by the general assembly, where such rules differ from the statutory provisions;
 - 7. restrictions on or extensions of the exercise of members’ right to vote;
-- 8.[^724] the calculation and allocation of balance sheet profit and the liquidation surplus.
+- 8.[^726] the calculation and allocation of balance sheet profit and the liquidation surplus.
 
 ##### III. Constituent assembly
 
@@ -12050,7 +12006,7 @@ In order to be binding, provisions on the following matters must be included in 
 
 <sup>1</sup> The articles of association shall be drawn up in writing and submitted to an assembly convened by the founder members for consultation and approval.
 
-<sup>2</sup> In addition, a written report by the founder members on any contributions in kind shall be made available to the assembly for consultation. The founder members must confirm that there are no contributions in kind, instances of offsetting or special privileges other than those mentioned in the supporting documents.[^725]
+<sup>2</sup> In addition, a written report by the founder members on any contributions in kind shall be made available to the assembly for consultation. The founder members must confirm that there are no contributions in kind, instances of offsetting or special privileges other than those mentioned in the supporting documents.[^727]
 
 <sup>3</sup> This assembly shall also appoint the necessary governing bodies.
 
@@ -12060,17 +12016,17 @@ In order to be binding, provisions on the following matters must be included in 
 
 ##### 1. Cooperative
 
-###### Art. 835[^726]
+###### Art. 835[^728]
 
 The cooperative shall be entered in the commercial register of the place at which it has its seat.
 
 ##### 2. ...
 
-###### Art. 836[^727]
+###### Art. 836[^729]
 
 ##### 3. Register of members
 
-###### Art. 837[^728]
+###### Art. 837[^730]
 
 <sup>1</sup> The cooperative shall keep a register in which the first name and surname or the business name of the members and their addresses are recorded. It must keep the register in such a manner that it can be accessed at any time in Switzerland.
 
@@ -12088,7 +12044,7 @@ The cooperative shall be entered in the commercial register of the place at whic
 
 #### D. Amendment of the articles of association
 
-###### Art. 838a[^729]
+###### Art. 838a[^731]
 
 A resolution of the general assembly or the board on an amendment of the articles of association must be done as a public deed and entered in the commercial register.
 
@@ -12118,7 +12074,7 @@ A resolution of the general assembly or the board on an amendment of the article
 
 <sup>1</sup> Where membership of the cooperative is linked with taking out an insurance policy with the cooperative, membership shall be acquired on acceptance of the insurance application by the competent governing body.
 
-<sup>2</sup> Insurance policies concluded by a licensed insurance cooperative with its members are subject to the Federal Act of 2 April 1908[^730] on Insurance Policies in the same manner as insurance policies concluded with third parties.
+<sup>2</sup> Insurance policies concluded by a licensed insurance cooperative with its members are subject to the Federal Act of 2 April 1908[^732] on Insurance Policies in the same manner as insurance policies concluded with third parties.
 
 ### Section Three: Loss of Membership
 
@@ -12250,19 +12206,19 @@ The rights of members to participate in the affairs of the cooperative, in parti
 
 ##### II. Control by the members
 
-##### 1. Notice of the annual report[^731]
+##### 1. Notice of the annual report[^733]
 
 ###### Art. 856
 
-<sup>1</sup> No later than ten days prior to the general assembly of members or the ballot to decide on approval of the management report, the consolidated accounts and the annual accounts, these documents together with the audit report must be made available at the seat of the cooperative for inspection by its members.[^732]
+<sup>1</sup> No later than ten days prior to the general assembly of members or the ballot to decide on approval of the management report, the consolidated accounts and the annual accounts, these documents together with the audit report must be made available at the seat of the cooperative for inspection by its members.[^734]
 
-<sup>2</sup> Unless the documents are electronically accessible, any member may for one year following the general assembly request that they be sent the annual report in the form approved by the general assembly together with the audit report.[^733]
+<sup>2</sup> Unless the documents are electronically accessible, any member may for one year following the general assembly request that they be sent the annual report in the form approved by the general assembly together with the audit report.[^735]
 
 ##### 2. Release of information
 
 ###### Art. 857
 
-<sup>1</sup> The members may draw the attention of the external auditor to dubious procedures and request the necessary information.[^734]
+<sup>1</sup> The members may draw the attention of the external auditor to dubious procedures and request the necessary information.[^736]
 
 <sup>2</sup> The cooperative’s ledgers and business correspondence may be inspected only with the express authorisation of the general assembly of members or by resolution of the board and if measures are taken to safeguard trade secrets.
 
@@ -12270,11 +12226,11 @@ The rights of members to participate in the affairs of the cooperative, in parti
 
 <sup>4</sup> The members’ right of control may not be excluded or restricted either by the articles of association or by resolutions made by a governing body of the cooperative.
 
-##### III. Rights to share in the annual profit[^735]
+##### III. Rights to share in the annual profit[^737]
 
 ##### 1. ...
 
-###### Art. 858[^736]
+###### Art. 858[^738]
 
 ##### 2. Profit distribution principles
 
@@ -12296,7 +12252,7 @@ The rights of members to participate in the affairs of the cooperative, in parti
 
 <sup>3</sup> To the extent that the reserve fund does not exceed one-half of the cooperative’s other assets or, where share certificates exist, one-half of the cooperative’s capital, it may be used only to cover losses or for measures designed to sustain the cooperative’s pursuit of its objects in difficult times.
 
-<sup>4</sup> ...[^737]
+<sup>4</sup> ...[^739]
 
 ##### 4. Annual profit at credit cooperatives
 
@@ -12314,7 +12270,7 @@ The rights of members to participate in the affairs of the cooperative, in parti
 
 <sup>1</sup> The articles of association may also provide for allocations to establish and finance other funds, in particular funds dedicated to the welfare of employees of the company and related workers and for members of the cooperative.
 
-<sup>2–4</sup> ...[^738]
+<sup>2–4</sup> ...[^740]
 
 ##### 6. Further allocations to reserves
 
@@ -12424,9 +12380,9 @@ Any provisions made in the articles of association which limit liability to a sp
 
 <sup>2</sup> Irrecoverable amounts must be spread equally among the other members, and surpluses repaid once the final distribution list has been drawn up. The members’ right of recourse against each other is reserved.
 
-<sup>3</sup> The provisional determination of members’ obligations and the distribution list are subject to challenge by appeal pursuant to the Debt Enforcement and Bankruptcy Act of 11 April 1889[^739].
+<sup>3</sup> The provisional determination of members’ obligations and the distribution list are subject to challenge by appeal pursuant to the Debt Enforcement and Bankruptcy Act of 11 April 1889[^741].
 
-<sup>4</sup> The procedure is determined by Federal Council ordinance.[^740]
+<sup>4</sup> The procedure is determined by Federal Council ordinance.[^742]
 
 ##### f. Amendment of liability provisions
 
@@ -12434,7 +12390,7 @@ Any provisions made in the articles of association which limit liability to a sp
 
 <sup>1</sup> The provisions governing the personal liability or liability to make additional contributions of the members and the reduction or cancellation of share certificates may be amended only by amending the articles of association.
 
-<sup>2</sup> Furthermore, the provisions governing reductions of capital by companies limited by shares apply to any reduction or cancellation of share certificates.[^741]
+<sup>2</sup> Furthermore, the provisions governing reductions of capital by companies limited by shares apply to any reduction or cancellation of share certificates.[^743]
 
 <sup>3</sup> Any reduction of a member’s personal liability or liability to make additional contributions shall have no effect on obligations that arose prior to publication of the amendment to the articles of association.
 
@@ -12474,7 +12430,7 @@ Any provisions made in the articles of association which limit liability to a sp
 
 <sup>1</sup> Creditors’ claims in respect of the personal liability of individual members may be brought by any creditor at any time up to one year after completion of insolvency proceedings, unless the law provides for their extinction at an earlier juncture.
 
-<sup>2</sup> The members’ right of recourse against each other likewise prescribes three years after the date of the payment to which the claim relates.[^742]
+<sup>2</sup> The members’ right of recourse against each other likewise prescribes three years after the date of the payment to which the claim relates.[^744]
 
 ### Section Five: Organisation of the Cooperative
 
@@ -12491,10 +12447,10 @@ Any provisions made in the articles of association which limit liability to a sp
 It has the following inalienable powers:
 
 - 1. to determine and amend the articles of association;
-- 2.[^743] to elect the board and the external auditor;
-- 2<sup>bis</sup>.[^744] to approve the annual accounts and if applicable to pass resolutions on the allocation of the balance sheet profit;
-- 3.[^745] to approve the management report and the consolidated accounts;
-- 3<sup>bis</sup>.[^746] to pass resolutions on repaying capital reserves;
+- 2.[^745] to elect the board and the external auditor;
+- 2<sup>bis</sup>.[^746] to approve the annual accounts and if applicable to pass resolutions on the allocation of the balance sheet profit;
+- 3.[^747] to approve the management report and the consolidated accounts;
+- 3<sup>bis</sup>.[^748] to pass resolutions on repaying capital reserves;
 - 4. to discharge the board;
 - 5. to make resolutions concerning the matters reserved to the general assembly of members by law or the articles of association.
 
@@ -12510,7 +12466,7 @@ In the case of cooperatives with more than 300 members or in which the majority 
 
 ###### Art. 881
 
-<sup>1</sup> The general assembly of members shall be convened by the board or any other governing body on which the articles of association confer such authority, and where necessary by the external auditor.[^747] The liquidators and the representatives of bond creditors also have the right to convene a general assembly.
+<sup>1</sup> The general assembly of members shall be convened by the board or any other governing body on which the articles of association confer such authority, and where necessary by the external auditor.[^749] The liquidators and the representatives of bond creditors also have the right to convene a general assembly.
 
 <sup>2</sup> The general assembly of members must be convened at the request of at least one-tenth of the members or, in the case of cooperatives with fewer than 30 members, at least three members.
 
@@ -12562,7 +12518,7 @@ Every member has one vote at the general assembly of members or in the ballot.
 
 <sup>1</sup> In the case of resolutions concerning the discharge of the board, persons who have participated in any manner in the management of the cooperative’s business have no right to vote.
 
-<sup>2</sup> ...[^748]
+<sup>2</sup> ...[^750]
 
 ##### VII. Resolutions
 
@@ -12572,7 +12528,7 @@ Every member has one vote at the general assembly of members or in the ballot.
 
 <sup>1</sup> Unless otherwise provided for by law or the articles of association, the general assembly of members shall pass resolutions and decide elections by an absolute majority of the votes cast. The same applies to resolutions and elections by ballot.
 
-<sup>2</sup> The dissolution of the cooperative and any amendment to the articles of association require a majority of two-thirds of the votes cast. The articles of association may stipulate more restrictive conditions for such resolutions.[^749]
+<sup>2</sup> The dissolution of the cooperative and any amendment to the articles of association require a majority of two-thirds of the votes cast. The articles of association may stipulate more restrictive conditions for such resolutions.[^751]
 
 ##### 2. Increase of members’ obligations
 
@@ -12584,11 +12540,11 @@ Every member has one vote at the general assembly of members or in the ballot.
 
 <sup>3</sup> In such cases, departure may not be made conditional on payment of a severance penalty.
 
-##### VIII. Dismissal of the board and the external auditor<sup>[^750]</sup>
+##### VIII. Dismissal of the board and the external auditor<sup>[^752]</sup>
 
 ###### Art. 890
 
-<sup>1</sup> The general assembly of members is entitled to dismiss the members of the board and the external auditor and any registered attorneys or commercial agents appointed by them.[^751]
+<sup>1</sup> The general assembly of members is entitled to dismiss the members of the board and the external auditor and any registered attorneys or commercial agents appointed by them.[^753]
 
 <sup>2</sup> On application by at least one-tenth of the members, the court may order such dismissals where good cause exists and, in particular, where the persons in question neglected their duties or were unable to fulfil them. In such cases the court must, where necessary, order that fresh elections be held by the competent body of the cooperative and take appropriate measures for the interim.
 
@@ -12622,11 +12578,11 @@ Every member has one vote at the general assembly of members or in the ballot.
 
 <sup>1</sup> Licensed insurance cooperatives with more than 1,000 members may delegate all or some of the powers of the general assembly of members to the board by means of the articles of association.
 
-<sup>2</sup> The powers of the general assembly of members to introduce or increase the members’ liability to make additional contributions and to dissolve, merge, split and modify the legal form of the cooperative are not transferable.[^752]
+<sup>2</sup> The powers of the general assembly of members to introduce or increase the members’ liability to make additional contributions and to dissolve, merge, split and modify the legal form of the cooperative are not transferable.[^754]
 
 ##### XII. Venue and use of electronic means
 
-###### Art. 893a[^753]
+###### Art. 893a[^755]
 
 The rules of the law on companies limited by shares on the venue and using electronic means when preparing for and conducting the general assembly apply *mutatis mutandis*.
 
@@ -12644,7 +12600,7 @@ The rules of the law on companies limited by shares on the venue and using elect
 
 ##### 2....
 
-###### Art. 895[^754]
+###### Art. 895[^756]
 
 ##### II. Term of office
 
@@ -12664,11 +12620,11 @@ The articles of association may delegate some of the duties and powers of the bo
 
 ##### 1. Delegation
 
-###### Art. 898[^755]
+###### Art. 898[^757]
 
 <sup>1</sup> The articles of association may authorise the general assembly of members or the board to delegate responsibility for managing the cooperative’s business or parts thereof and for representing the cooperative to one or more persons, business managers or executive officers, who need not be members of the cooperative.
 
-<sup>2</sup> A cooperative must be able to be represented by a person who is resident in Switzerland. This person must be a director, a business manager or an executive officer. This person must have access to the register under Article 837.[^756]
+<sup>2</sup> A cooperative must be able to be represented by a person who is resident in Switzerland. This person must be a director, a business manager or an executive officer. This person must have access to the register under Article 837.[^758]
 
 ##### 2. Scope and restriction
 
@@ -12682,11 +12638,11 @@ The articles of association may delegate some of the duties and powers of the bo
 
 ##### 3. Contracts between the cooperative and its representatives
 
-###### Art. 899a[^757]
+###### Art. 899a[^759]
 
 If the cooperative is represented in the conclusion of a contract by the same person with whom it is concluding the contract, the contract must be done in writing. This requirement does not apply to contracts relating to everyday business where the value of the cooperative's goods or services does not exceed 1,000 francs.
 
-##### 4. Signatures<sup>[^758]</sup>
+##### 4. Signatures<sup>[^760]</sup>
 
 ###### Art. 900
 
@@ -12694,7 +12650,7 @@ The persons with authority to represent the cooperative must sign by appending t
 
 ##### 5. …
 
-###### Art. 901[^759]
+###### Art. 901[^761]
 
 ##### V. Duties
 
@@ -12717,17 +12673,17 @@ The board is responsible for ensuring that:
 
 - 1. the minutes of its meetings, the minutes of the general assembly, the necessary accounting records and the membership list are kept properly;
 - 2. the annual report is drawn up and submitted to the external auditor for examination in accordance with the statutory provisions; and
-- 3. the prescribed notifications concerning accessions and departures of members are made to the commercial register office.[^760]
+- 3. the prescribed notifications concerning accessions and departures of members are made to the commercial register office.[^762]
 
 ##### 2. Repayment of contributions
 
-###### Art. 902a[^761]
+###### Art. 902a[^763]
 
 The rules of the law on companies limited by shares apply *mutatis mutandis* to the repayment of contributions.
 
 ##### 3. Imminent insolvency, loss of capital and overindebtedness
 
-###### Art. 903[^762]
+###### Art. 903[^764]
 
 <sup>1</sup> The provisions of the law on companies limited by shares on imminent insolvency, overindebtedness and the revaluation of immovable property and participations apply *mutatis mutandis*.
 
@@ -12757,7 +12713,7 @@ The rules of the law on companies limited by shares apply *mutatis mutandis* to 
 
 ##### I. In general
 
-###### Art. 906[^763]
+###### Art. 906[^765]
 
 <sup>1</sup> The external auditor is governed *mutatis mutandis* by the provisions on companies limited by shares.
 
@@ -12771,17 +12727,17 @@ An ordinary audit of the annual accounts may be requested by:
 
 ##### II. Verification of the membership list
 
-###### Art. 907[^764]
+###### Art. 907[^766]
 
-In the case of cooperatives in which the members are personally liable or liable to make additional capital contributions, the external auditor must verify that the membership list[^765] has been kept correctly. If the cooperative has no external auditor, the board must arrange for the membership list[^766] to be verified by a licensed auditor.
+In the case of cooperatives in which the members are personally liable or liable to make additional capital contributions, the external auditor must verify that the membership list[^767] has been kept correctly. If the cooperative has no external auditor, the board must arrange for the membership list[^768] to be verified by a licensed auditor.
 
 #### D. Defects in organisation
 
-###### Art. 908[^767]
+###### Art. 908[^769]
 
 In the case of defects in the organisation of a cooperative, the corresponding provisions on companies limited by shares apply.
 
-###### Art. 909 and 910[^768]
+###### Art. 909 and 910[^770]
 
 ### Section Six: Dissolution of the Cooperative
 
@@ -12798,7 +12754,7 @@ The cooperative shall be dissolved:
 
 #### B. Entry in the commercial register
 
-###### Art. 912[^769]
+###### Art. 912[^771]
 
 <sup>1</sup> The dissolution of a cooperative must be entered in the commercial register.
 
@@ -12822,7 +12778,7 @@ The cooperative shall be dissolved:
 
 #### D. ...
 
-###### Art. 914[^770]
+###### Art. 914[^772]
 
 #### E. Takeover by a public sector corporation
 
@@ -12838,7 +12794,7 @@ The cooperative shall be dissolved:
 
 #### A. Liability to the cooperative
 
-###### Art. 916[^771]
+###### Art. 916[^773]
 
 All persons engaged in the administration, business management or auditing or liquidation of the cooperative are liable to the cooperative for the losses arising from any wilful or negligent breach of their duties.
 
@@ -12860,9 +12816,9 @@ All persons engaged in the administration, business management or auditing or li
 
 #### D. Prescription
 
-###### Art. 919[^772]
+###### Art. 919[^774]
 
-<sup>1</sup> A claim for damages against any person held liable under the above provisions prescribes three years after the date on which the person suffering damage learned of the damage and of the person liable for it but in any event ten years after the date on which the harmful conduct took place or ceased.[^773]
+<sup>1</sup> A claim for damages against any person held liable under the above provisions prescribes three years after the date on which the person suffering damage learned of the damage and of the person liable for it but in any event ten years after the date on which the harmful conduct took place or ceased.[^775]
 
 <sup>2</sup> If the person liable has committed a criminal offence through his or her harmful conduct, then the right to damages or satisfaction prescribes at the earliest when the right to prosecute the offence becomes time-barred. If the right to prosecute is no longer liable to become time-barred because a first instance criminal judgment has been issued, the right to claim damages or satisfaction prescribes at the earliest three years after notice of the judgment is given.
 
@@ -12916,15 +12872,15 @@ Accession to a cooperative union may not bring with it any obligations for the m
 
 ###### Art. 926
 
-<sup>1</sup> Where public sector corporations such as the Confederation or a canton, district or commune have a public interest in a cooperative, the cooperative’s articles of association may grant that corporation the right to appoint representatives to the board or the external auditor.[^774]
+<sup>1</sup> Where public sector corporations such as the Confederation or a canton, district or commune have a public interest in a cooperative, the cooperative’s articles of association may grant that corporation the right to appoint representatives to the board or the external auditor.[^776]
 
 <sup>2</sup> These directors and external auditors appointed by a public sector corporation shall have the same rights and duties as those elected by the cooperative.
 
-<sup>3</sup> Only the public sector corporation shall have the right to dismiss the representatives that it appointed to the board and the external auditor.[^775] The public sector corporation is liable to the cooperative, its members and creditors for the actions of these representatives, subject to the rights of recourse under federal and cantonal law.
+<sup>3</sup> Only the public sector corporation shall have the right to dismiss the representatives that it appointed to the board and the external auditor.[^777] The public sector corporation is liable to the cooperative, its members and creditors for the actions of these representatives, subject to the rights of recourse under federal and cantonal law.
 
-# Division Four:[^776] The Commercial Register, Business Names and Commercial Accounting
+# Division Four:[^778] The Commercial Register, Business Names and Commercial Accounting
 
-## Title Thirty:[^777] The Commercial Register
+## Title Thirty:[^779] The Commercial Register
 
 ### A. Definition and purpose
 
@@ -12969,11 +12925,11 @@ Legal entities for the purpose of this Title are:
 
 <sup>2</sup> Unless the law provides otherwise, federal and cantonal courts and administrative authorities shall notify the commercial register offices of facts that require registration, amendment or deletion in the commercial register.
 
-<sup>2bis</sup> The federal supervisory authority for the commercial register shall ensure that the central database on persons does not contain entries that are incompatible with any activity prohibition order under Article 67 des Criminal Code[^778], Article 50 of the Military Criminal Code of 13 June 1927[^779] or Article 16*a* paragraph 1 of the Juvenile Criminal Law Act of 20 June 2003[^780]. It shall in particular verify whether activity prohibition orders notified in accordance with Article 64*a* of the Criminal Records Register Act of 17 June 2016[^781] are compatible with the functions entered in the central database for persons.[^782]
+<sup>2bis</sup> The federal supervisory authority for the commercial register shall ensure that the central database on persons does not contain entries that are incompatible with any activity prohibition order under Article 67 of the Criminal Code[^780], Article 50 of the Military Criminal Code of 13 June 1927[^781] or Article 16*a* paragraph 1 of the Juvenile Criminal Law Act of 20 June 2003[^782]. It shall in particular verify whether activity prohibition orders notified in accordance with Article 64*a* of the Criminal Records Register Act of 17 June 2016[^783] are compatible with the functions entered in the central database for persons.[^784]
 
-<sup>2ter</sup> If they establish incompatibility, they shall inform the cantonal commercial register office concerned.[^783]
+<sup>2ter</sup> If they establish incompatibility, they shall inform the cantonal commercial register office concerned.[^785]
 
-<sup>2quater</sup> The cantonal commercial register office shall request the legal entity to take the required measures.[^784]
+<sup>2quater</sup> The cantonal commercial register office shall request the legal entity to take the required measures.[^786]
 
 <sup>3</sup> Information and notifications are provided free of charge.
 
@@ -12981,15 +12937,17 @@ Legal entities for the purpose of this Title are:
 
 ###### Art. 928b
 
-<sup>1</sup> The federal supervisory authority for the commercial register operates the central databases on the legal entities and persons recorded in the cantonal registers.[^785] The central databases allow the registered legal entities and persons to be found, and their data to be linked and differentiated.
+<sup>1</sup> The federal supervisory authority for the commercial register operates the central databases on the legal entities and persons recorded in the cantonal registers.[^787] The central databases allow the registered legal entities and persons to be found, and their data to be linked and differentiated.
 
-<sup>2</sup> The federal supervisory authority for the commercial register is responsible for compiling the data for the central database on legal entities.[^786] It shall make the public data on legal entities available online free of charge for individual queries.
+<sup>2</sup> The federal supervisory authority for the commercial register is responsible for compiling the data for the central database on legal entities.[^788] It shall make the public data on legal entities available online free of charge for individual queries.
 
-<sup>3</sup> The commercial register offices are responsible for compiling the data for the central database on persons. The federal supervisory authority for the commercial register shall make the data on natural persons available free of charge on the internet for individual queries.[^787]
+<sup>3</sup> The commercial register offices are responsible for compiling the data for the central database on persons. The federal supervisory authority for the commercial register shall make the data on natural persons available free of charge on the internet for individual queries.[^789]
+
+<sup>3bis</sup> The Federal Council may extend the central database on persons to include data on persons who are not recorded in the commercial register, but who are recorded in a federal information system, in order to verify the identity of these persons. To this end, it may authorise the federal authorities to query and enter data into this database. It shall regulate access to data entered into the central database on persons by federal authorities.[^790]
 
 <sup>4</sup> The Confederationis responsible for the security of the information systems and the legality of the data processing.
 
-### D. OASI number[^788] and personal number
+### D. OASI number[^791] and personal number
 
 ###### Art. 928c
 
@@ -12997,7 +12955,7 @@ Legal entities for the purpose of this Title are:
 
 <sup>2</sup> They shall only disclose the OASI number to other authorities and institutions that require the number to carry out their statutory duties in connection with the commercial register and that are entitled to make systematic use of the number.
 
-<sup>3</sup> Natural persons recorded in the central database for persons shall also be allocated a non-descriptive personal number.
+<sup>3</sup> Natural persons recorded in the central database on persons shall also be allocated a non-descriptive personal number.
 
 ### E. Registration, amendment and deletion
 
@@ -13015,7 +12973,7 @@ Legal entities for the purpose of this Title are:
 
 ###### Art. 930
 
-The legal entities entered in the commercial register registered are assigned a business identification number in accordance with the Federal Act of 18 June 2010[^789] on the Business Identification Number.
+The legal entities entered in the commercial register registered are assigned a business identification number in accordance with the Federal Act of 18 June 2010[^792] on the Business Identification Number.
 
 #### III. Obligation to register and voluntary registration
 
@@ -13053,7 +13011,7 @@ The legal entities entered in the commercial register registered are assigned a 
 
 <sup>1</sup> If a legal entity is no longer operating as a business and if it no longer has any disposable assets, the commercial register office shall delete it from the commercial register.
 
-<sup>2</sup> The commercial register office shall request the legal entity to give notice of any interest in keeping the entry. If there is no response to this request, it shall request other persons concerned to give notice of any such interest by publishing the request in the Swiss Official Commercial Gazette. If there is no response to this request, the legal entity shall be deleted.[^790]
+<sup>2</sup> The commercial register office shall request the legal entity to give notice of any interest in keeping the entry. If there is no response to this request, it shall request other persons concerned to give notice of any such interest by publishing the request in the Swiss Official Commercial Gazette. If there is no response to this request, the legal entity shall be deleted.[^793]
 
 <sup>3</sup> If other persons concerned give notice of an interest in keeping the entry, the commercial register office shall refer the matter to the court for a decision.
 
@@ -13061,7 +13019,7 @@ The legal entities entered in the commercial register registered are assigned a 
 
 ###### Art. 934a
 
-<sup>1</sup> If a sole proprietorship no longer has a domicile, then if there is no response to a request published in the Swiss Official Commercial Gazette, it shall be deleted from the commercial register.[^791]
+<sup>1</sup> If a sole proprietorship no longer has a domicile, then if there is no response to a request published in the Swiss Official Commercial Gazette, it shall be deleted from the commercial register.[^794]
 
 <sup>2</sup> If a branch office with a principal place of business in Switzerland no longer has a domicile, the branch office shall be deleted by the commercial register office if there is no response to a request made to the principal place of business.
 
@@ -13138,7 +13096,7 @@ The commercial register authorities shall verify whether the legal requirements 
 
 <sup>2</sup> If the defect is not rectified not within the deadline, the office shall refer the matter to the court. The court shall take the required measures.
 
-<sup>3</sup> In the case of foundations and legal entities that are subject to supervision under the Collective Investment Schemes Act of 23 June 2006[^792], the matter shall be referred to the supervisory authority.
+<sup>3</sup> In the case of foundations and legal entities that are subject to supervision under the Collective Investment Schemes Act of 23 June 2006[^795], the matter shall be referred to the supervisory authority.
 
 ### H. Fixed penalties
 
@@ -13173,7 +13131,7 @@ The Federal Council shall regulate the charging of the individual fees, in parti
 
 <sup>2</sup> Each canton shall designate a higher court as the sole appellate authority.
 
-<sup>3</sup> The cantonal courts shall give notice of their decisions to the commercial register office without delay and shall also give notice thereof to the federal oversight authority for the commercial register.[^793]
+<sup>3</sup> The cantonal courts shall give notice of their decisions to the commercial register office without delay and shall also give notice thereof to the federal oversight authority for the commercial register.[^796]
 
 ### K. Ordinance
 
@@ -13207,13 +13165,13 @@ The Federal Council shall issue regulations on:
 
 #### II. Names of sole proprietorships
 
-##### 1. Essential content<sup>[^794]</sup>
+##### 1. Essential content<sup>[^797]</sup>
 
 ###### Art. 945
 
 <sup>1</sup> A person operating a business as sole proprietor must use his family name, with or without first name, as the essential content of his business name.
 
-<sup>2</sup> If the business name contains other family names, it must indicate which one is the proprietor’s family name.[^795]
+<sup>2</sup> If the business name contains other family names, it must indicate which one is the proprietor’s family name.[^798]
 
 <sup>3</sup> The business name must not have any kind of suffix or ending which suggests constitution as a company or partnership.
 
@@ -13221,21 +13179,21 @@ The Federal Council shall issue regulations on:
 
 ###### Art. 946
 
-<sup>1</sup> The name of a sole proprietorship[^796] entered in the commercial register may not be used by another business proprietor in the same location even if he has the same first name and family name from which the older business name is formed.
+<sup>1</sup> The name of a sole proprietorship[^799] entered in the commercial register may not be used by another business proprietor in the same location even if he has the same first name and family name from which the older business name is formed.
 
 <sup>2</sup> In such a case, the owner of the newer business must add a suffix or ending to his own name to produce a business name which is clearly distinct from the older business name.
 
-<sup>3</sup> Claims in respect of unfair competition against sole proprietorships[^797] registered in other locations are reserved.
+<sup>3</sup> Claims in respect of unfair competition against sole proprietorships[^800] registered in other locations are reserved.
 
-###### Art. 947 and 948[^798]
+###### Art. 947 and 948[^801]
 
-###### Art. 949[^799]
+###### Art. 949[^802]
 
 #### III. Company names
 
 ##### 1. Composition of the business name
 
-###### Art. 950[^800]
+###### Art. 950[^803]
 
 <sup>1</sup> Commercial enterprises and cooperatives are free to choose their business name subject to the general principles on the composition of business names. The business name must indicate the legal form.
 
@@ -13243,7 +13201,7 @@ The Federal Council shall issue regulations on:
 
 ##### 2. Exclusivity of the registered business name
 
-###### Art. 951[^801]
+###### Art. 951[^804]
 
 The business names of a commercial enterprise or a cooperatives must be clearly distinct from every other business name of businesses in any of these legal forms already registered in Switzerland.
 
@@ -13257,7 +13215,7 @@ The business names of a commercial enterprise or a cooperatives must be clearly 
 
 #### V. ...
 
-###### Art. 953[^802]
+###### Art. 953[^805]
 
 #### VI. Change of name
 
@@ -13267,13 +13225,13 @@ The previous business name may be retained where the name of the business owner 
 
 ### B. Obligation to use business and other names
 
-###### Art. 954a[^803]
+###### Art. 954a[^806]
 
 <sup>1</sup> In correspondence, on order forms and invoices and in official communications, the business or other name entered in the commercial register must be given in full and unamended.
 
 <sup>2</sup> Shortened names, logos, trade names, brand names and similar may also be used.
 
-### C. Monitoring<sup>[^804]</sup>
+### C. Monitoring<sup>[^807]</sup>
 
 ###### Art. 955
 
@@ -13281,11 +13239,11 @@ The registrar is obliged ex officio to ensure that the interested parties comply
 
 ### D. Reservation of other provisions of federal law
 
-###### Art. 955a[^805]
+###### Art. 955a[^808]
 
 The registration of a business name does not relieve the persons entitled to use the same of the obligation to comply with other provisions of federal law, in particular on protection against deceit in business.
 
-### E. Protection of business names<sup>[^806]</sup>
+### E. Protection of business names<sup>[^809]</sup>
 
 ###### Art. 956
 
@@ -13293,7 +13251,7 @@ The registration of a business name does not relieve the persons entitled to use
 
 <sup>2</sup> A party whose interests are injured by the unauthorised use of a business name may apply for an injunction banning further abuse of the business name and sue for damages if the unauthorised user is at fault.
 
-## Title Thirty-Two:[^807] Commercial Accounting, Financial Reporting, Other Transparency and Due Diligence Obligations[^808]
+## Title Thirty-Two:[^810] Commercial Accounting, Financial Reporting, Other Transparency and Due Diligence Obligations[^811]
 
 ### Section One: General Provisions
 
@@ -13314,7 +13272,7 @@ The following need only keep accounts on income and expenditure and on their ass
 
 - 1. sole proprietorships and partnerships with less than 500,000 francs sales revenue in the last financial year;
 - 2. associations and foundations which are not required to be entered in the commercial Register;
-- 3. foundations that are exempt from the requirement to appoint an external auditor under Article 83*b* paragraph 2 Swiss Civil Code[^809].
+- 3. foundations that are exempt from the requirement to appoint an external auditor under Article 83*b* paragraph 2 Swiss Civil Code[^812].
 
 <sup>3</sup> For undertakings in accordance with paragraph 2, recognised accounting principles apply *mutatis mutandis*.
 
@@ -13372,7 +13330,7 @@ It follows the recognised accounting principles. Particular note must be taken o
 
 <sup>2</sup> Provided the net proceeds from the sale of goods or services or financial income does not exceed 100,000 francs, accruals based on time may be dispensed with and instead based on expenditure and income.
 
-<sup>3</sup> If the financial reporting is not carried out in francs, the annual average exchange rate shall be applied to ascertain the value in accordance with paragraph 2.[^810]
+<sup>3</sup> If the financial reporting is not carried out in francs, the annual average exchange rate shall be applied to ascertain the value in accordance with paragraph 2.[^813]
 
 ##### III. Recognised financial reporting principles
 
@@ -13406,7 +13364,7 @@ The following principles in particular apply to financial reports:
 
 <sup>4</sup> Financial reports are presented in one of the official Swiss languages or in English.<br>
 
-#### D. Publication and inspection[^811]
+#### D. Publication and inspection[^814]
 
 ###### Art. 958e
 
@@ -13419,7 +13377,7 @@ Following their approval by the competent management body, the annual accounts a
 
 <sup>2</sup> Other undertakings must allow creditors who prove a legitimate interest to inspect the annual report and the audit reports. In the event of a dispute, the court decides.
 
-<sup>3</sup> If the undertaking exercises a waiver in accordance with Article 961*d* paragraph 1, 962 paragraph 3 or 963*a* paragraph 1 number 2, publication and inspection shall be governed by the rules for its own annual accounts.[^812]
+<sup>3</sup> If the undertaking exercises a waiver in accordance with Article 961*d* paragraph 1, 962 paragraph 3 or 963*a* paragraph 1 number 2, publication and inspection shall be governed by the rules for its own annual accounts.[^815]
 
 #### E. Keeping and retaining accounting records
 
@@ -13433,7 +13391,7 @@ Following their approval by the competent management body, the annual accounts a
 
 <sup>4</sup> The Federal Council shall issue regulations on the accounting records that must be kept, the principles for keeping and retaining them and on the information carriers that may be used.
 
-### Section Two: Annual Accounts and Interim Accounts[^813]
+### Section Two: Annual Accounts and Interim Accounts[^816]
 
 #### A. Balance sheet
 
@@ -13498,10 +13456,10 @@ The due date of liabilities must be shown based on at least the following items,
   - a. basic, shareholder or foundation capital, if applicable separately according to participation classes,
   - b. statutory capital reserves,
   - c. statutory retained earnings,
-  - d.[^814] voluntary retained earnings,
-  - e.[^815] own capital shares as negative items,
-  - f.[^816] profit carried forward or loss carried forward as negative items,
-  - g.[^817] annual profit or annual loss as negative items.
+  - d.[^817] voluntary retained earnings,
+  - e.[^818] own capital shares as negative items,
+  - f.[^819] profit carried forward or loss carried forward as negative items,
+  - g.[^820] annual profit or annual loss as negative items.
 
 <sup>3</sup> Other items must be shown individually on the balance sheet or in the notes to the accounts, provided this is essential so that third parties can assess the asset or financing position or is customary as a result of the activity of the company.
 
@@ -13566,7 +13524,7 @@ The notes to the accounts must also include the following information, unless it
 - 1. the business name or name of the undertaking as well as its legal form and registered office;
 - 2. a declaration as to whether the number of full-time positions on annual average is no more than 10, 50 or 250;
 - 3. the business name, legal form and registered office of undertakings in which direct or substantial indirect shareholdings are held, stating the share of the capital and votes held;
-- 4.[^818] the number of its own shares that the undertaking itself or the undertakings that it controls hold (Art. 963);
+- 4.[^821] the number of its own shares that the undertaking itself or the undertakings that it controls hold (Art. 963);
 - 5. acquisitions and sales of its own shares and the terms on which they were acquired or sold;
 - 6. the residual amount of the liabilities from sale-like leasing transactions and other leasing obligations, unless these expire or may be terminated within twelve months of the balance sheet date expiry or be terminated may;
 - 7. liabilities vis-à-vis pension schemes;
@@ -13576,8 +13534,8 @@ The notes to the accounts must also include the following information, unless it
 - 11. the number and value of shares or options on shares held by management or administrative bodies and by employees;
 - 12. explanations of exceptional, non-recurring or prior-period items in the profit and loss account;
 - 13. significant events occurring after the balance sheet date;
-- 14.[^819] in the event of the external auditor’s premature resignation or removal: the reasons therefor;
-- 15.[^820] all the capital increases and capital reductions that the board of directors has made within a capital band.
+- 14.[^822] in the event of the external auditor’s premature resignation or removal: the reasons therefor;
+- 15.[^823] all the capital increases and capital reductions that the board of directors has made within a capital band.
 
 <sup>3</sup> Sole proprietorships and partnerships may dispense with notes to the accounts if they are not required to file financial reports under the regulations for larger undertakings. If additional information is required in the regulations on the minimum structure of the balance sheet and profit and loss account and the notes to the accounts are dispensed with, this information must be shown directly on the balance sheet or in the profit and loss account.
 
@@ -13656,7 +13614,7 @@ Provisions may also be made in particular for:
 
 #### E. Interim account
 
-###### Art. 960f[^821]
+###### Art. 960f[^824]
 
 <sup>1</sup> An interim account shall be prepared in accordance with the rules on annual accounts and shall comprise a balance sheet, a profit and loss account and the notes to the accounts. The rules for larger undertakings and groups are reserved.
 
@@ -13716,7 +13674,7 @@ The management report must in particular provide information on:
 
 <sup>3</sup> The management report must not contradict the economic position presented in the annual accounts.
 
-#### E. Simplifications[^822]
+#### E. Simplifications[^825]
 
 ###### Art. 961d
 
@@ -13725,7 +13683,7 @@ The management report must in particular provide information on:
 The additional information in the notes to the annual accounts, the cash flow statement and the management report may be dispensed with if:
 
 - 1. the undertaking prepares an account or consolidated accounts in accordance with a recognised financial reporting standard; or
-- 2. a legal entity that controls the undertaking prepares consolidated accounts in accordance with a recognised financial reporting standard.[^823]
+- 2. a legal entity that controls the undertaking prepares consolidated accounts in accordance with a recognised financial reporting standard.[^826]
 
 <sup>2</sup>
 
@@ -13816,11 +13774,11 @@ A legal entity is exempt from the duty to prepare consolidated accounts if it:
 Consolidated accounts must nonetheless be prepared where:
 
 - 1. this is necessary in order to make the most reliable assessment of the economic position;
-- 2.[^824] company members who represent at least 20 per cent of the basic capital or 10 per cent of the members of a cooperative or 20 per cent of the members of an association so require;
+- 2.[^827] company members who represent at least 20 per cent of the basic capital or 10 per cent of the members of a cooperative or 20 per cent of the members of an association so require;
 - 3. a company member or an association member subject to personal liability or a duty to pay in further capital so requires; or
 - 4. the foundation supervisory authority so requires.
 
-<sup>3</sup> If the financial reporting is not carried out in francs, in order to ascertain the values in accordance with paragraph 1 number 1 the exchange rate on the balance sheet date shall be applied for the balance sheet total and the annual average exchange rate for the sales revenue.[^825]
+<sup>3</sup> If the financial reporting is not carried out in francs, in order to ascertain the values in accordance with paragraph 1 number 1 the exchange rate on the balance sheet date shall be applied for the balance sheet total and the annual average exchange rate for the sales revenue.[^828]
 
 #### C. Recognised financial reporting standards
 
@@ -13846,9 +13804,9 @@ Consolidated accounts must nonetheless be prepared in accordance with a recognis
 - 2. a company member or an association member subject to personal liability or a duty to pay in further capital so requires; or
 - 3. the foundation supervisory authority so requires.
 
-###### Art. 964[^826]
+###### Art. 964[^829]
 
-### Section Six[^827]: Transparency on Non-Financial Matters
+### Section Six[^830]: Transparency on Non-Financial Matters
 
 #### A. Principle
 
@@ -13858,7 +13816,7 @@ Consolidated accounts must nonetheless be prepared in accordance with a recognis
 
 Undertakings shall prepare a report on non-financial matters each year if:
 
-- 1. they are companies of public interest as defined in Article 2 letter c of the Auditor Oversight Act of 16 December 2005[^828];
+- 1. they are companies of public interest as defined in Article 2 letter c of the Auditor Oversight Act of 16 December 2005[^831];
 - 2. together with the Swiss or foreign undertakings that they control, they have at least 500 full-time equivalent positions on annual average in two successive financial years; and
 - 3.
   together with the Swiss or foreign undertakings that they control, they exceed at least one of the following amounts in two successive financial years:
@@ -13914,13 +13872,13 @@ The supreme management or governing body shall ensure that the report:
 
 <sup>3</sup> Article 958*f* applies by analogy to keeping and retaining the reports.
 
-### Section Seven:[^829] Transparency in Raw Material Companies
+### Section Seven:[^832] Transparency in Raw Material Companies
 
 #### A. Principle
 
 ###### Art. 964d
 
-<sup>1</sup> Companies that are required by law to undergo an ordinary audit and which are either themselves or through a company that they control involved in the extraction of minerals, oil or natural gas or in the harvesting of timber in primary forests must produce a report each year on the payments they have made to state bodies.[^830]
+<sup>1</sup> Companies that are required by law to undergo an ordinary audit and which are either themselves or through a company that they control involved in the extraction of minerals, oil or natural gas or in the harvesting of timber in primary forests must produce a report each year on the payments they have made to state bodies.[^833]
 
 <sup>2</sup> If the company must draw up consolidated annual accounts, then it must produce a consolidated report on payments made to state bodies (group payments report); this replaces the reports from the individual companies.
 
@@ -13982,7 +13940,7 @@ Article 958*f* applies to keeping and retaining the report on payments made to s
 
 The Federal Council may stipulate as part of an internationally coordinated procedure that that the obligations in Articles 964*a*–964*e*shall also apply to companies trading in raw materials.
 
-### Section Eight:[^831] Due Diligence and Transparency in relation to Minerals and Metals from Conflict-Affected Areas and Child Labour
+### Section Eight:[^834] Due Diligence and Transparency in relation to Minerals and Metals from Conflict-Affected Areas and Child Labour
 
 #### A. Principle
 
@@ -14038,7 +13996,7 @@ The supreme management or governing body shall ensure that the report:
 
 <sup>5</sup> Undertakings that offer products and services from undertakings that have prepared a report are not themselves required to prepare a report for those products and services.
 
-# Division Five:[^832] Negotiable Securities
+# Division Five:[^835] Negotiable Securities
 
 ## Title Thirty-Three: Registered Securities, Bearer Securities and Instruments to Order
 
@@ -14100,7 +14058,7 @@ In the case of all transferable securities, unless the content or nature of the 
 
 ###### Art. 971
 
-<sup>1</sup> A negotiable security that has been lost may be cancelled by the court[^833].
+<sup>1</sup> A negotiable security that has been lost may be cancelled by the court[^836].
 
 <sup>2</sup> Cancellation may be requested by the beneficiary of the instrument at the time it was lost or its loss was discovered.
 
@@ -14118,31 +14076,31 @@ In the case of all transferable securities, unless the content or nature of the 
 
 The special provisions governing negotiable securities, such as bills of exchange, cheques and mortgage bonds, are reserved.
 
-#### G. Collective custody, global certificate and uncertificated securities[^834]
+#### G. Collective custody, global certificate and uncertificated securities[^837]
 
 ##### I. Collective custody of negotiable securities
 
-###### Art. 973a[^835]
+###### Art. 973a[^838]
 
 <sup>1</sup> A bailee has the power to hold fungible negotiable securities from two or more bailors together in safe custody unless a bailor expressly requests that his securities be held separately.
 
 <sup>2</sup> If fungible negotiable securities are entrusted to a bailee for collective custody, the bailor acquires on deposit joint fractional title to the negotiable securities of the same class belonging to the collective holding. In order to determine the fractional share, the nominal value or in the case of securities without nominal value, the number of securities, is decisive.
 
-<sup>3</sup> A bailor has the right at any time, irrespective of the involvement or consent of the other bailors to withdraw negotiable securities from the collective holding to the extent of his share.**<br>**
+<sup>3</sup> A bailor has the right at any time, irrespective of the involvement or consent of the other bailors to withdraw negotiable securities from the collective holding to the extent of his share.<br>
 
 ##### II. Global certificate
 
-###### Art. 973b[^836]
+###### Art. 973b[^839]
 
 <sup>1</sup> The obligor may issue global certificates or to replace two or more fungible negotiable securities entrusted to a single bailee with a global certificate, provided the conditions for issue or the articles of association of the company provide therefor or the bailors have consented thereto.
 
 <sup>2</sup> The global certificate is a negotiable security in the same form as the individual rights that it represents. It is jointly owned by the participant bailors, in proportion to their shares. The status and rights of the joint owners in relation to the global certificate are governed by Article 973*a* paragraph 2 *mutatis mutandis*.
 
-##### III. Uncertificated securities[^837]
+##### III. Uncertificated securities[^840]
 
-###### Art. 973c[^838]
+###### Art. 973c[^841]
 
-<sup>1</sup> The obligor may issue uncertificated securities or replace fungible negotiable securities or global certificates that have been entrusted to a single bailee with uncertificated securities provided the conditions for issue or the articles of association provide therefor or the bailors have consented thereto.[^839]
+<sup>1</sup> The obligor may issue uncertificated securities or replace fungible negotiable securities or global certificates that have been entrusted to a single bailee with uncertificated securities provided the conditions for issue or the articles of association provide therefor or the bailors have consented thereto.[^842]
 
 <sup>2</sup> The obligor shall keep a book on the uncertificated securities that he has issued in which details of the number and denomination of the uncertificated securities issued and of the creditors are recorded. The book is not open for public inspection.
 
@@ -14154,7 +14112,7 @@ The special provisions governing negotiable securities, such as bills of exchang
 
 ##### I. Establishment
 
-###### Art. 973d[^840]
+###### Art. 973d[^843]
 
 <sup>1</sup>
 
@@ -14176,7 +14134,7 @@ The securities ledger must meet the following requirements:
 
 ##### II. Effects
 
-###### Art. 973e[^841]
+###### Art. 973e[^844]
 
 <sup>1</sup> The obligor under a ledger-based security is entitled and obliged to render performance only to the creditor indicated in the securities ledger and subject to appropriate modification of the ledger.
 
@@ -14194,7 +14152,7 @@ The obligor may raise against a claim deriving from a ledger-based security only
 
 ##### III. Transfer
 
-###### Art. 973f[^842]
+###### Art. 973f[^845]
 
 <sup>1</sup> The transfer of the ledger-based security is subject to the provisions of the registration agreement.
 
@@ -14210,7 +14168,7 @@ If the creditor of a ledger-based security is declared bankrupt, if his or her p
 
 ##### IV. Collateral
 
-###### Art. 973g[^843]
+###### Art. 973g[^846]
 
 <sup>1</sup>
 
@@ -14223,12 +14181,12 @@ Collateral may be posted even without the transfer of the ledger-based security,
 
 In other respects:
 
-- 1. the special lien on ledger-based securities is governed by the provisions on special liens that apply to certificated securities (Arts. 895–898 of the CC[^844]).
+- 1. the special lien on ledger-based securities is governed by the provisions on special liens that apply to certificated securities (Arts. 895–898 of the CC[^847]).
 - 2. the pledging of ledger-based securities is governed by the provisions on liens on debts and other rights as applicable for certificated securities (Arts. 899–906 of the CC).
 
 ##### V. Cancellation
 
-###### Art. 973h[^845]
+###### Art. 973h[^848]
 
 <sup>1</sup> The beneficiary of a ledger-based security may demand that the court cancel the security, provided that he or she furnishes credible evidence of his or her original power of disposal and of the loss thereof. Following cancellation of the instrument, the beneficiary may also exercise his or her right outside the ledger or, at his or her own expense, demand that the obligor allocate a new ledger-based security. In addition, Articles 982-986 apply mutatis mutandis to the procedure for and effect of cancellation.
 
@@ -14236,7 +14194,7 @@ In other respects:
 
 ##### VI. Information and liability
 
-###### Art. 973i[^846]
+###### Art. 973i[^849]
 
 <sup>1</sup>
 
@@ -14315,13 +14273,13 @@ Where the obligor under the registered security has reserved the right to render
 
 ##### I. In general
 
-##### 1. Application<sup>[^847]</sup>
+##### 1. Application<sup>[^850]</sup>
 
 ###### Art. 981
 
 <sup>1</sup> Bearer securities, such as shares, bonds, dividend rights certificates, coupon sheets, subscription warrants for coupon sheets, but not individual coupons, are cancelled by the court at the request of the beneficiary.
 
-<sup>2</sup> ...[^848]
+<sup>2</sup> ...[^851]
 
 <sup>3</sup> The applicant must satisfy the court that he possessed and lost the instrument.
 
@@ -14345,7 +14303,7 @@ Where the court is satisfied that the applicant was in possession of the securit
 
 ###### Art. 984
 
-<sup>1</sup> The call for presentation of the security must be published in the Swiss Official Gazette of Commerce.[^849]
+<sup>1</sup> The call for presentation of the security must be published in the Swiss Official Gazette of Commerce.[^852]
 
 <sup>2</sup> In special cases, the court may adopt other means of publicising the call for presentation.
 
@@ -14385,7 +14343,7 @@ Banknotes and other bearer securities issued in large numbers and payable on sig
 
 #### D. Mortgage certificates
 
-###### Art. 989[^850]
+###### Art. 989[^853]
 
 The special provisions governing mortgage certificates made out to the bearer are reserved.
 
@@ -14414,7 +14372,7 @@ A bill of exchange contains:
 - 5. the bill domicile;
 - 6. the name of the person to whom or to whose order payment is to be made;
 - 7. the date and the place of issue;
-- 8. the drawer’s signature.**<br>**
+- 8. the drawer’s signature.<br>
 
 ##### 2. Required content lacking
 
@@ -14754,7 +14712,7 @@ The holder or any person merely in possession of the bill of exchange may presen
 
 <sup>1</sup> The holder of a bill of exchange payable on a specific date or a specified time after it was drawn or after sight must present the bill for payment on the payment date or one of the two subsequent working days.
 
-<sup>2</sup> Delivery of the bill to a clearing house recognised by the Swiss National Bank is equivalent to presentation for payment.[^851]
+<sup>2</sup> Delivery of the bill to a clearing house recognised by the Swiss National Bank is equivalent to presentation for payment.[^854]
 
 ##### 2. Right to receipt, part payment
 
@@ -14798,7 +14756,7 @@ Where the bill of exchange is not presented for payment within the time limit la
 
 ##### 1. Recourse of the holder
 
-###### Art. 1033[^852]
+###### Art. 1033[^855]
 
 <sup>1</sup> In the event of non-payment of a bill at maturity, the holder has right of recourse against the endorser, the drawer and the other parties liable on the bill.
 
@@ -15102,7 +15060,7 @@ The acceptance for honour is noted on the bill of exchange; it must be signed by
 
 <sup>1</sup> Where the bill of exchange is accepted for honour by persons resident at the bill domicile or the persons indicated on the bill as being willing to pay in case of need are resident at the bill domicile, the holder must present the bill to all such persons no later than the day after the day on which the time limit for protest for non-payment expires and, where applicable, must arrange protest for failure to make payment for honour.
 
-<sup>2</sup> Any failure to make timely protest releases the person who appended the emergency address or in whose honour the bill was accepted and the subsequent endorsers.**<br>**
+<sup>2</sup> Any failure to make timely protest releases the person who appended the emergency address or in whose honour the bill was accepted and the subsequent endorsers.<br>
 
 ##### c. Consequence of refusal
 
@@ -15225,7 +15183,7 @@ The prescriptive period is interrupted by commencement of action on the bill, su
 
 ###### Art. 1072
 
-<sup>1</sup> A person who has lost a bill of exchange may request the court to prohibit the drawee from paying the bill.[^853]
+<sup>1</sup> A person who has lost a bill of exchange may request the court to prohibit the drawee from paying the bill.[^856]
 
 <sup>2</sup> In serving the attachment order, the court authorises the drawee to deposit the bill amount on the maturity date and designates the place where it is to be deposited.
 
@@ -15267,7 +15225,7 @@ Where the court is satisfied that the applicant was in possession of the bill of
 
 ###### Art. 1077
 
-<sup>1</sup> The call for presentation of the bill of exchange must be published in the Swiss Official Gazette of Commerce.[^854]
+<sup>1</sup> The call for presentation of the bill of exchange must be published in the Swiss Official Gazette of Commerce.[^857]
 
 <sup>2</sup> In special cases the court may adopt other appropriate means for publicising the call for presentation.
 
@@ -15307,7 +15265,7 @@ Where the court is satisfied that the applicant was in possession of the bill of
 
 <sup>1</sup> Where the maturity date of a bill of exchange falls on a Sunday or a public holiday, payment may not be demanded until the following working day. Likewise, all other actions relating to the bill of exchange, and in particular presentation for acceptance and protest, may take place only on a working day.
 
-<sup>2</sup> Where the last day of a time limit within which such an action must be taken falls on a Sunday or a public holiday[^855], the time limit is extended to include the next working day. Holidays falling within the time limit are included when computing it.
+<sup>2</sup> Where the last day of a time limit within which such an action must be taken falls on a Sunday or a public holiday[^858], the time limit is extended to include the next working day. Holidays falling within the time limit are included when computing it.
 
 ##### b. Computing time limits
 
@@ -15648,13 +15606,13 @@ Where the cheque was somehow lost by a former bearer, a new bearer who has gaine
 
 ###### Art. 1117
 
-Where a cheque is payable at a place where the calendar is different from that of the place of issue, the issue date is determined according to the calendar of the place of payment.**<br>**
+Where a cheque is payable at a place where the calendar is different from that of the place of issue, the issue date is determined according to the calendar of the place of payment.<br>
 
 ##### 4. Delivery to clearing house
 
 ###### Art. 1118
 
-Delivery of the cheque to a clearing house recognised by the Swiss National Bank is equivalent to presentation for payment.[^856]
+Delivery of the cheque to a clearing house recognised by the Swiss National Bank is equivalent to presentation for payment.[^859]
 
 ##### 5. Revocation
 
@@ -15744,7 +15702,7 @@ A drawee honouring a cheque transferred by endorsement is obliged to check that 
 
 <sup>1</sup> However, where the drawee has been declared insolvent or has suspended its payments or debt enforcement proceedings have been brought against it without success, the bearer of an account-payee-only cheque has the right to demand cash payment of the cheque by the drawee and has a right of recourse.
 
-<sup>2</sup> The same applies in the event that the bearer cannot obtain the account credit from the drawee as a result of measures taken pursuant to the Federal Act of 8 November 1934 on Banks and Savings Banks[^857].
+<sup>2</sup> The same applies in the event that the bearer cannot obtain the account credit from the drawee as a result of measures taken pursuant to the Federal Act of 8 November 1934 on Banks and Savings Banks[^860].
 
 ##### c. Bearer’s rights in the event of refusal of account credit or settlement
 
@@ -15823,7 +15781,7 @@ Cheques may be issued in several identical duplicates if they are not made out t
 
 ###### Art. 1135
 
-For the purposes of this Section, the term ‘banker’ is understood to mean any institution subject to the Federal Act of 8 November 1934[^858] on Banks and Savings Banks.
+For the purposes of this Section, the term ‘banker’ is understood to mean any institution subject to the Federal Act of 8 November 1934[^861] on Banks and Savings Banks.
 
 ##### 2. Setting time limits
 
@@ -15833,7 +15791,7 @@ For the purposes of this Section, the term ‘banker’ is understood to mean an
 
 <sup>1</sup> The presentation and protest of a cheque must take place on a working day.
 
-<sup>2</sup> Where the last day of a time limit within which an action in connection with the cheque must be taken, in particular presentation, protest or an equivalent declaration, falls on a Sunday or a public holiday[^859], the time limit is extended to include the next working day.
+<sup>2</sup> Where the last day of a time limit within which an action in connection with the cheque must be taken, in particular presentation, protest or an equivalent declaration, falls on a Sunday or a public holiday[^862], the time limit is extended to include the next working day.
 
 Holidays falling within the time limit are included when computing it.
 
@@ -15983,7 +15941,7 @@ Where a payment instruction is not designated as a bill of exchange in the text 
 
 ###### Art. 1150
 
-The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^860] governing the enforcement of bills of exchange do not apply to payment instructions to order.
+The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^863] governing the enforcement of bills of exchange do not apply to payment instructions to order.
 
 ##### II. Promise to pay to order
 
@@ -15993,7 +15951,7 @@ The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^860] 
 
 <sup>2</sup> However, the provisions governing payment for honour do not apply to promises to pay to order.
 
-<sup>3</sup> The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^861] governing the enforcement of bills of exchange do not apply to promises to pay to order.
+<sup>3</sup> The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^864] governing the enforcement of bills of exchange do not apply to promises to pay to order.
 
 #### C. Other endorsable securities
 
@@ -16009,7 +15967,7 @@ The provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^860] 
 
 #### A. Requirements
 
-##### I. In general[^862]
+##### I. In general[^865]
 
 ###### Art. 1153
 
@@ -16026,7 +15984,7 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 ##### II. Equivalent instruments in security ledgers
 
-###### Art. 1153a[^863]
+###### Art. 1153a[^866]
 
 <sup>1</sup> The parties may issue documents of title to goods in the form of ledger-based securities. Articles 1154 and 1155 apply mutatis mutandis.
 
@@ -16052,9 +16010,9 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 ### Section One: ...
 
-###### Art. 1156[^864]
+###### Art. 1156[^867]
 
-### Section Two:[^865] Community of Bond Creditors
+### Section Two:[^868] Community of Bond Creditors
 
 #### A. Requirements
 
@@ -16152,9 +16110,9 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 <sup>2</sup> The borrower is obliged to convene it within 20 days if so requested by bond creditors together holding at least one-twentieth of the bond capital in circulation or by the bond representative in writing with an indication of the purpose of and reasons for the meeting.
 
-<sup>3</sup> In the event that the borrower fails to comply with such request, the court may authorise the applicant to convene a creditors’ meeting of his own accord. The court at the current or last seat of the debtor in Switzerland has mandatory jurisdiction.[^866]
+<sup>3</sup> In the event that the borrower fails to comply with such request, the court may authorise the applicant to convene a creditors’ meeting of his own accord. The court at the current or last seat of the debtor in Switzerland has mandatory jurisdiction.[^869]
 
-<sup>4</sup> If the debtor has or had only a branch office in Switzerland, the court at the location of this branch office has mandatory jurisdiction.[^867]
+<sup>4</sup> If the debtor has or had only a branch office in Switzerland, the court at the location of this branch office has mandatory jurisdiction.[^870]
 
 ##### 2. Moratorium
 
@@ -16162,7 +16120,7 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 <sup>1</sup> From the date on which the invitation to the creditors’ meeting is duly published until the final outcome of the composition proceedings, all due claims of the bond creditors are subject to a stay of enforcement.
 
-<sup>2</sup> Such stay is not a suspension of payments within the meaning of the Debt Collection and Bankruptcy Act of 11 April 1889[^868]; the creditors may not apply for the commencement of insolvency proceedings without prior debt enforcement.
+<sup>2</sup> Such stay is not a suspension of payments within the meaning of the Debt Collection and Bankruptcy Act of 11 April 1889[^871]; the creditors may not apply for the commencement of insolvency proceedings without prior debt enforcement.
 
 <sup>3</sup> For the duration of the stay, such prescriptive and forfeiture periods as can be interrupted by debt enforcement are suspended for the due claims of the bond creditors.
 
@@ -16186,7 +16144,7 @@ Documents of title to goods issued by a warehouse keeper or carrier as negotiabl
 
 <sup>1</sup> Representation of bond creditors requires a written power of attorney, unless such representation has its basis in law.
 
-<sup>2</sup> The borrower is excluded from representing bond creditors with right to vote.**<br>**
+<sup>2</sup> The borrower is excluded from representing bond creditors with right to vote.<br>
 
 ##### IV. Procedure
 
@@ -16258,7 +16216,7 @@ A majority of at least two-thirds of the bond capital in circulation is required
 
 ##### c. Statement and balance sheet
 
-###### Art. 1175[^869]
+###### Art. 1175[^872]
 
 An application to take the measures described in Article 1170 may be made by the borrower and considered by the creditors’ meeting only on the basis of status report drawn up as at the date of the creditors’ meeting or a balance sheet drawn up as at a date no more than six months prior to the meeting in accordance with standard practice and, where applicable, certified by the external auditor as true and fair.
 
@@ -16343,7 +16301,7 @@ Any resolution within the meaning of Articles 1180 and 1181 which contravenes th
 
 ###### Art. 1184
 
-<sup>1</sup> In composition proceedings, subject to the provisions governing bonds secured by a charge, no special resolution is made by the bond creditors on their position towards the composition agreement, and their consent is governed exclusively by the provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^870].
+<sup>1</sup> In composition proceedings, subject to the provisions governing bonds secured by a charge, no special resolution is made by the bond creditors on their position towards the composition agreement, and their consent is governed exclusively by the provisions of the Debt Collection and Bankruptcy Act of 11 April 1889[^873].
 
 <sup>2</sup> The provisions governing the community of creditors apply to creditors holding bonds secured by a charge, to the extent that any restriction of their creditors’ rights is to be imposed above and beyond the effects of the composition proceedings.
 
@@ -16361,7 +16319,7 @@ Any resolution within the meaning of Articles 1180 and 1181 which contravenes th
 
 #### F. Differing agreements
 
-###### Art. 1186[^871]
+###### Art. 1186[^874]
 
 <sup>1</sup> The rights conferred by law on the community of creditors and the bond representative may only be excluded, amended or restricted by the bond issue conditions or other special agreements between the creditors and the borrower if a majority of creditors are still entitled to amend the bond conditions.
 
@@ -16369,33 +16327,33 @@ Any resolution within the meaning of Articles 1180 and 1181 which contravenes th
 
 # Transitional Provisions to the Federal Act of 30 March 1911
 
-I. The Final Title of the Civil Code[^872] is amended as follows:
+I. The Final Title of the Civil Code[^875] is amended as follows:
 
-...[^873]
+...[^876]
 
 II. This Act enters into force on 1 January 1912.
 
-The Federal Council is charged with making arrangements to publicise this Code on the basis of the provisions of the Federal Act of 17 June 1874[^874] on Referendums on Federal Acts and Federal Council Decrees.
+The Federal Council is charged with making arrangements to publicise this Code on the basis of the provisions of the Federal Act of 17 June 1874[^877] on Referendums on Federal Acts and Federal Council Decrees.
 
-# Final Provisions to the Amendment of 23 March 1962[^875]
+# Final Provisions to the Amendment of 23 March 1962[^878]
 
 ## A. Preferential payments on bankruptcy
 
 ###### Art. 1
 
-...[^876]
+...[^879]
 
 ## B. Unfair competition
 
 ###### Art. 2
 
-...[^877]
+...[^880]
 
 ## C. Transitional law
 
 ###### Art. 3
 
-<sup>1</sup> Articles 226*f*, 226*g*, 226*h*, 226*i* and 226*k*[^878] also apply to hire purchase agreements entered into prior to the commencement of this Act.
+<sup>1</sup> Articles 226*f*, 226*g*, 226*h*, 226*i* and 226*k*[^881] also apply to hire purchase agreements entered into prior to the commencement of this Act.
 
 <sup>2</sup> Only Article 226*k* applies to advance payment agreements entered into prior to the commencement of this Act. These agreements must however be adapted to the provisions of the Article 227*b* within one year, failing which they lapse and the purchaser must be paid his entire credit balance with all the interest and benefits credited to him.
 
@@ -16405,7 +16363,7 @@ The Federal Council is charged with making arrangements to publicise this Code o
 
 The Federal Council determines the date on which this Act enters into force.
 
-# Transitional Provisions to the Amendment of 16 December 2005[^879]
+# Transitional Provisions to the Amendment of 16 December 2005[^882]
 
 ## A. General rule
 
@@ -16433,7 +16391,7 @@ The Federal Council determines the date on which this Act enters into force.
 
 <sup>1</sup> Where in limited liability companies that are entered in the commercial register when this Act comes into force, allocations have not been made corresponding to the issue price of all capital contributions, these allocations must be made within two years.
 
-<sup>2</sup> Until the full payment of the allocation to the level of the capital contributions, the company members are liable in accordance with Article 802 of the Code of Obligations in its version of 18 December 1936[^880].
+<sup>2</sup> Until the full payment of the allocation to the level of the capital contributions, the company members are liable in accordance with Article 802 of the Code of Obligations in its version of 18 December 1936[^883].
 
 ## D. Participation certificates and dividend rights certificates
 
@@ -16457,7 +16415,7 @@ Where limited liability companies acquired their own capital contributions befor
 
 <sup>1</sup> Obligations under the articles of association to pay additional capital contributions that were established before this Act comes into force and that exceed twice the nominal value of the capital contributions, remain legally valid and may only be reduced by following the procedure under Article 795*c*.
 
-<sup>2</sup> Otherwise, the new provisions apply after this Act comes into force, in particular in relation to the call for additional capital contributions.**<br>**
+<sup>2</sup> Otherwise, the new provisions apply after this Act comes into force, in particular in relation to the call for additional capital contributions.<br>
 
 ## G. External auditor
 
@@ -16489,19 +16447,19 @@ If, before this Act comes into force, the share capital or the nominal capital i
 
 ###### Art. 11
 
-The exclusivity of business names that were entered in the commercial register before this Act comes into force is assessed in accordance with Article 951 of the Code of Obligations in its version of 18 December 1936[^881].
+The exclusivity of business names that were entered in the commercial register before this Act comes into force is assessed in accordance with Article 951 of the Code of Obligations in its version of 18 December 1936[^884].
 
-# Transitional Provision to the Amendment of 17 June 2011[^882]
+# Transitional Provision to the Amendment of 17 June 2011[^885]
 
 The provision in this amendment applies from the first financial year beginning on or after the date on which this amendment comes into force.
 
-# Transitional Provision to the Amendment of 23 December 2011[^883]
+# Transitional Provision to the Amendment of 23 December 2011[^886]
 
 ## A. General rule
 
 ###### Art. 1
 
-<sup>1</sup> The provisions of the Final Title of the Civil Code[^884] apply to this Code unless the following provisions provide otherwise.
+<sup>1</sup> The provisions of the Final Title of the Civil Code[^887] apply to this Code unless the following provisions provide otherwise.
 
 <sup>2</sup> The provisions of the Amendment of 23 December 2011 apply to existing undertakings from the date on which it comes into force.
 
@@ -16517,13 +16475,13 @@ The provision in this amendment applies from the first financial year beginning 
 
 <sup>4</sup> When applying the regulations on financial reporting for the first time, it is not required to specify the figures from previous years. When applying the regulations for the second time, only the figures from the previous year need be specified. If figures from previous financial years are specified, consistency of presentation and structure are not required. Reference must be made to this in the notes to the accounts.
 
-# Transitional Provisions to the Amendment of 12 December 2014[^885]
+# Transitional Provisions to the Amendment of 12 December 2014[^888]
 
 ## A. General rule
 
 ###### Art. 1
 
-<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^886] apply to this Code unless the following provisions provide otherwise.
+<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^889] apply to this Code unless the following provisions provide otherwise.
 
 <sup>2</sup> The provisions of the Amendment of 12 December 2014 apply to existing companies on coming into force.
 
@@ -16543,13 +16501,13 @@ The provision in this amendment applies from the first financial year beginning 
 
 <sup>2</sup> The deadline for the lapse of property rights (Art. 697*m* para. 3) in this case is six months after the Amendment of 12 December 2014 comes into force.
 
-# Transitional Provisions to the Amendment of 25 September 2015[^887]
+# Transitional Provisions to the Amendment of 25 September 2015[^890]
 
 ## A. General rule
 
 ###### Art. 1
 
-<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^888] apply to this Code unless the following provisions provide otherwise.
+<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^891] apply to this Code unless the following provisions provide otherwise.
 
 <sup>2</sup> The provisions of the Amendment of 25. September 2015 apply to existing legal entities on coming into force.
 
@@ -16565,13 +16523,13 @@ General and limited partnerships and partnerships limited by shares that are ent
 
 If the business name of a general or limited partnership or partnership limited by shares was entered in the commercial register before the Amendment of 25 September 2015 comes into force, its exclusivity is assessed in accordance with Article 946 of the current law and Article 951 of the previous law.
 
-# Transitional Provisions to the Amendment of <br>17 March 2017[^889]
+# Transitional Provisions to the Amendment of <br>17 March 2017[^892]
 
 ## A. General rules
 
 ###### Art. 1
 
-<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^890] apply to the Amendment of 17 March 2017, unless the following provisions provide otherwise.
+<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^893] apply to the Amendment of 17 March 2017, unless the following provisions provide otherwise.
 
 <sup>2</sup> The new law shall apply to existing legal entities on its coming into force.
 
@@ -16581,13 +16539,13 @@ If the business name of a general or limited partnership or partnership limited 
 
 Public institutions established before the new law comes into force and which primarily carry on a private gainful economic activity must be entered in the commercial register within two years.
 
-# Transitional provisions to the Amendment of <br>21 June 2019[^891]
+# Transitional provisions to the Amendment of <br>21 June 2019[^894]
 
 ## A. General provisions
 
 ###### Art. 1
 
-<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^892] apply to this Code unless the following provisions provide otherwise.
+<sup>1</sup> Articles 1–4 of the Final Title of the Civil Code[^895] apply to this Code unless the following provisions provide otherwise.
 
 <sup>2</sup> The provisions of the Amendment of 21 June 2019 apply on its commencement to existing companies.
 
@@ -16658,13 +16616,13 @@ Articles 4–8 apply to companies that have no equity securities listed on a sto
 
 <sup>2</sup> Shareholders whose shares have become null and void through no fault of their own and who can prove that they were shareholders on the date that the shares became null and void, may within ten years of this date claim compensation from the company. The compensation corresponds to the true value of the shares at the time of their conversion in accordance with Article 4. If the true value of the shares on pursuing the claim is lower than that at the time of their conversion, the company need only pay the lower value. Compensation is excluded if the company does not have the required freely disposable shareholders’ equity.
 
-# Transitional Provision to the Amendment of 19 June 2020[^893]
+# Transitional Provision to the Amendment of 19 June 2020[^896]
 
 ## A. General rule
 
 ###### Art. 1
 
-<sup>1</sup> Articles 1–4 of the Final Title to the Civil Code[^894] apply to die Amendment of 19 June 2020, unless the following provisions provide otherwise.
+<sup>1</sup> Articles 1–4 of the Final Title to the Civil Code[^897] apply to die Amendment of 19 June 2020, unless the following provisions provide otherwise.
 
 <sup>2</sup> The provisions of the new law become applicable to existing companies when it comes into force.
 
@@ -16708,19 +16666,19 @@ Contracts existing at the time that the new law comes into force shall be adapte
 
 Articles 964*d*–964*h* apply for the first time to the financial year that begins one year after the new law comes into force.
 
-# Transitional provision to the Amendment of 19 June 2020[^895]
+# Transitional provision to the Amendment of 19 June 2020[^898]
 
 The provisions of Section 6 and Section 8 of Title 32 apply for the first time to the financial year that begins one year after the Amendment of 19 June 2020 comes into force.
 
-# Final Provisions to Title Eight and Title Eight<sup>bis</sup> [^896]
+# Final Provisions to Title Eight and Title Eight<sup>bis</sup> [^899]
 
 ###### Art. 1
 
-The Federal Decree of 30 June 1972[^897] on Measures against Abuses in Tenancy Law is repealed.
+The Federal Decree of 30 June 1972[^900] on Measures against Abuses in Tenancy Law is repealed.
 
 ###### Art. 2–4
 
-...[^898]
+...[^901]
 
 ###### Art. 5
 
@@ -16734,37 +16692,37 @@ The Federal Decree of 30 June 1972[^897] on Measures against Abuses in Tenancy L
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-# Final and Transitional Provisions to Title X[^899]
+# Final and Transitional Provisions to Title X[^902]
 
 ## Amendment of the CO
 
 ###### Art. 1
 
-...[^900]
+...[^903]
 
 ## Amendment of the CC
 
 ###### Art. 2
 
-...[^901]
+...[^904]
 
 ## Amendment of the Insurance Contracts Act
 
 ###### Art. 3
 
-...[^902]
+...[^905]
 
 ## Amendment of the Agriculture Act
 
 ###### Art. 4
 
-...[^903]
+...[^906]
 
 ## Amendment of the Employment Act
 
 ###### Art. 5
 
-...[^904]
+...[^907]
 
 ## Repeal of federal law provisions
 
@@ -16773,17 +16731,17 @@ The Federal Decree of 30 June 1972[^897] on Measures against Abuses in Tenancy L
 The following provisions are repealed on the commencement of this Act:
 
 - 1. Article 159 and 463 of the Code of Obligations,
-- 2. Article 130 of the Federal Act of 13 June 1911[^905] on Health and Accident Insurance,
-- 3. Article 20 to 26, 28, 29 and 69 paragraphs 2 and 5 of the Federal Act of 18 June 1914[^906] on Factory Employment,
-- 4. Article 4, 8 paragraphs 1, 2 and 5, 9 and 19 of the Federal Act of 12 December 1940[^907] on Homeworking,
-- 5. the Federal Act of 13 June 1941[^908] on Employment Terms for Commercial Travellers,
-- 6. the Federal Act of 1 April 1949[^909] on Restrictions on the Termination of Employment Contracts while on Military Service,
-- 7. Articles 96 and 97 of the Agriculture Act of 3 October 1951[^910],
-- 8. Article 32 of the Federal Act of 25 September 1952[^911] on the System of Compensation for Loss of Earnings for Persons on Military Service or Civil Protection Duty,
-- 9. Article 19 of the Federal Act of 28. September 1956[^912] on the Declaration of the General Application of Collective Employment Agreements,
-- 10. Article 49 of the Civil Defence Act[^913],
-- 11. Art. 20 paragraph 2 and 59 of the Federal Act of 20 September 1963[^914] on Vocational Education and Training,
-- 12. Art. 64[^915] and 72 paragraph 2 letter *a* of the Employment Act of 13 March 1964[^916].
+- 2. Article 130 of the Federal Act of 13 June 1911[^908] on Health and Accident Insurance,
+- 3. Article 20 to 26, 28, 29 and 69 paragraphs 2 and 5 of the Federal Act of 18 June 1914[^909] on Factory Employment,
+- 4. Article 4, 8 paragraphs 1, 2 and 5, 9 and 19 of the Federal Act of 12 December 1940[^910] on Homeworking,
+- 5. the Federal Act of 13 June 1941[^911] on Employment Terms for Commercial Travellers,
+- 6. the Federal Act of 1 April 1949[^912] on Restrictions on the Termination of Employment Contracts while on Military Service,
+- 7. Articles 96 and 97 of the Agriculture Act of 3 October 1951[^913],
+- 8. Article 32 of the Federal Act of 25 September 1952[^914] on the System of Compensation for Loss of Earnings for Persons on Military Service or Civil Protection Duty,
+- 9. Article 19 of the Federal Act of 28. September 1956[^915] on the Declaration of the General Application of Collective Employment Agreements,
+- 10. Article 49 of the Civil Defence Act[^916],
+- 11. Art. 20 paragraph 2 and 59 of the Federal Act of 20 September 1963[^917] on Vocational Education and Training,
+- 12. Art. 64[^918] and 72 paragraph 2 letter *a* of the Employment Act of 13 March 1964[^919].
 
 ## Amendment of legal relations governed by the old law
 
@@ -16791,7 +16749,7 @@ The following provisions are repealed on the commencement of this Act:
 
 Contracts of employment in existence when this Act comes into force (individual contracts of employment, standard employment contracts and collective employment contracts) must be amended in accordance with the provisions hereof within one year; on expiry of this time limit, the provisions hereof apply to all contracts of employment.
 
-<sup>2</sup> Occupational benefits schemes in existence when this Act comes into force[^917] must amend their articles of association or regulations by 1 January 1977 at the latest taking account of the formal requirements of Articles 331 *a*, 331 *b* and 331*c* applicable to the amendment; from 1 January 1977, these provisions apply to all occupational benefits schemes.[^918]
+<sup>2</sup> Occupational benefits schemes in existence when this Act comes into force[^920] must amend their articles of association or regulations by 1 January 1977 at the latest taking account of the formal requirements of Articles 331 *a*, 331 *b* and 331*c* applicable to the amendment; from 1 January 1977, these provisions apply to all occupational benefits schemes.[^921]
 
 ## Commencement of the Act
 
@@ -16799,7 +16757,7 @@ Contracts of employment in existence when this Act comes into force (individual 
 
 The Federal Council shall determine the commencement date of this Act.
 
-# Final Provisions to the Fourth Section of Title XIII[^919]
+# Final Provisions to the Fourth Section of Title XIII[^922]
 
 ## A. Transitional law
 
@@ -16815,7 +16773,7 @@ The Federal Council shall determine the commencement date of this Act.
 
 ###### Art. 2
 
-...[^920]
+...[^923]
 
 ## C. Entry into force
 
@@ -16823,7 +16781,7 @@ The Federal Council shall determine the commencement date of this Act.
 
 The Federal Council determines the commencement date of this Act.
 
-# Transitional provisions to Title XX[^921]
+# Transitional provisions to Title XX[^924]
 
 <sup>1</sup> The provisions of the new law apply to all contracts of surety entered into after this Act comes into force.
 
@@ -16836,17 +16794,17 @@ The Federal Council determines the commencement date of this Act.
 - 5. Article 505 paragraph 2 applies only to bankruptcy proceedings commenced at least three months after this Act comes into force, and to debt restructuring moratoriums approved at least three months after this Act comes into force.
 - 6. The time limit mentioned in Article 509 paragraph 3 begins to run for contracts of surety under the old law when this Act comes into force.
 
-<sup>3</sup> Articles 77–80 of the Customs Act of 18 March 2005[^922] are reserved.[^923]
+<sup>3</sup> Articles 77–80 of the Customs Act of 18 March 2005[^925] are reserved.[^926]
 
 <sup>4</sup> The Federal Council determines the commencement date of this Act.
 
-# Final and Transitional Provisions to Titles XXIV‑XXXIII[^924]
+# Final and Transitional Provisions to Titles XXIV‑XXXIII[^927]
 
 ## A. Scope of application of the Final Title
 
 ###### Art. 1
 
-The provisions of the Final Title of the Civil Code[^925] also apply to this Act.
+The provisions of the Final Title of the Civil Code[^928] also apply to this Act.
 
 ## B. Adaptation of existing companies to the new law
 
@@ -16866,9 +16824,9 @@ The provisions of the Final Title of the Civil Code[^925] also apply to this Act
 
 ###### Art. 3
 
-Where companies limited by shares, partnerships limited by shares and cooperatives have prior to the entry into force of this Act clearly provided funds to establish and support welfare schemes for employees and for members, they must adapt these schemes within five years to the provisions of Articles 673[^926] and 862[^927].
+Where companies limited by shares, partnerships limited by shares and cooperatives have prior to the entry into force of this Act clearly provided funds to establish and support welfare schemes for employees and for members, they must adapt these schemes within five years to the provisions of Articles 673[^929] and 862[^930].
 
-###### Art. 4[^928]
+###### Art. 4[^931]
 
 ## C. Balance sheet provisions
 
@@ -16882,7 +16840,7 @@ Where companies limited by shares, partnerships limited by shares and cooperativ
 
 ### II. ...
 
-###### Art. 6[^929]
+###### Art. 6[^932]
 
 ## D. Conditions for liability of members
 
@@ -16890,9 +16848,9 @@ Where companies limited by shares, partnerships limited by shares and cooperativ
 
 <sup>1</sup> The rights of creditors existing when this Act comes into force are not adversely affected by changes to the provisions of this law relating to the conditions for liability of members.
 
-<sup>2</sup> Cooperatives, whose members are personally liable for the obligations of the cooperative only by virtue of Article 689 of the previous Code of Obligations[^930], remain subject to the provisions of the previous law for five years.
+<sup>2</sup> Cooperatives, whose members are personally liable for the obligations of the cooperative only by virtue of Article 689 of the previous Code of Obligations[^933], remain subject to the provisions of the previous law for five years.
 
-<sup>3</sup> During this period, resolutions on the full or partial exclusion of personal liability or an express finding of liability may be passed in the general meeting by an absolute majority of the votes cast. Article 889 paragraph 2 on departure does not apply.**<br>**
+<sup>3</sup> During this period, resolutions on the full or partial exclusion of personal liability or an express finding of liability may be passed in the general meeting by an absolute majority of the votes cast. Article 889 paragraph 2 on departure does not apply.<br>
 
 ## E. Business names
 
@@ -16939,17 +16897,17 @@ Bills of exchange and cheques issued before this Act comes into force are govern
 
 ###### Art. 13
 
-The Ordinance of 20 February 1918[^931] relating to the community of bond creditors and the provisions of the supplementary Federal Council Decrees[^932] continue to apply to the cases to which they applied previously.
+The Ordinance of 20 February 1918[^934] relating to the community of bond creditors and the provisions of the supplementary Federal Council Decrees[^935] continue to apply to the cases to which they applied previously.
 
 ## H. ...
 
-###### Art. 14[^933]
+###### Art. 14[^936]
 
 ## J. Amendment of the Debt Collection and Bankruptcy Act
 
 ###### Art. 15
 
-...[^934]
+...[^937]
 
 ## K. Relationship to the Banking Act
 
@@ -16957,19 +16915,19 @@ The Ordinance of 20 February 1918[^931] relating to the community of bond credit
 
 ###### Art. 16
 
-The provisions of the Banking Act of 8 November 1934[^935] are reserved.
+The provisions of the Banking Act of 8 November 1934[^938] are reserved.
 
 ### II. Amendment of individual provisions
 
 ###### Art. 17
 
-...[^936]
+...[^939]
 
 ## L. Repeal of federal private law
 
 ###### Art. 18
 
-On the entry into force of this Act, the federal private law provisions that are inconsistent herewith, and in particular, the Third Division of the Code of Obligations entitled "Commercial Enterprises, Securities and Business Names" (Federal Act of 14 June 1881[^937] on the Code of Obligations, Art. 552–715 and 720–880) are repealed.
+On the entry into force of this Act, the federal private law provisions that are inconsistent herewith, and in particular, the Third Division of the Code of Obligations entitled "Commercial Enterprises, Securities and Business Names" (Federal Act of 14 June 1881[^940] on the Code of Obligations, Art. 552–715 and 720–880) are repealed.
 
 ## M. Commencement of this Act
 
@@ -16977,17 +16935,17 @@ On the entry into force of this Act, the federal private law provisions that are
 
 <sup>1</sup> This Act comes into force on 1 July 1937.
 
-<sup>2</sup> Excepted from the foregoing is the Section on the community of bond creditors (Art. 1157–1182), the commencement date for which will be determined by the Federal Council.[^938]
+<sup>2</sup> Excepted from the foregoing is the Section on the community of bond creditors (Art. 1157–1182), the commencement date for which will be determined by the Federal Council.[^941]
 
 <sup>3</sup> The Federal Council is responsible for the implementation of this Act.
 
-# Final Provisions to Title XXVI[^939]
+# Final Provisions to Title XXVI[^942]
 
 ## A. Final Title of the Civil Code
 
 ###### Art. 1
 
-The Final Title of the Civil Code[^940] applies to this Act.
+The Final Title of the Civil Code[^943] applies to this Act.
 
 ## B. Amendment in accordance with the new law
 
@@ -17023,7 +16981,7 @@ Further to Article 685*d* paragraph 1, the company may, on the basis of a provis
 
 ###### Art. 5
 
-Companies that retain shares with preferential right to vote with a nominal value of under ten francs, in application of Article 10 of the Final and Transitional provisions of the Federal Act of 18 December 1936[^941] on the Revision of Titles 24–33 of the Code of Obligations, as well as companies, where the nominal value the larger shares is more than ten times the nominal value of the smaller shares are not required to amend their articles of association in accordance with Article 693 paragraph 2 second sentence. However, they are not permitted to issue any new shares whose nominal value is more than ten times that of the smaller shares or less than ten per cent of the nominal value of the larger shares.
+Companies that retain shares with preferential right to vote with a nominal value of under ten francs, in application of Article 10 of the Final and Transitional provisions of the Federal Act of 18 December 1936[^944] on the Revision of Titles 24–33 of the Code of Obligations, as well as companies, where the nominal value the larger shares is more than ten times the nominal value of the smaller shares are not required to amend their articles of association in accordance with Article 693 paragraph 2 second sentence. However, they are not permitted to issue any new shares whose nominal value is more than ten times that of the smaller shares or less than ten per cent of the nominal value of the larger shares.
 
 #### 4. Qualified majorities
 
@@ -17035,7 +16993,7 @@ Where a company has adopted provisions in its articles of association governing 
 
 ###### Art. 7
 
-...[^942]
+...[^945]
 
 ## D. Referendum
 
@@ -17049,14 +17007,14 @@ This Act is subject to an optional referendum.
 
 The Federal Council shall determine the commencement date.
 
-# Final Provisions to the Second Section of Title XXXIV[^943]
+# Final Provisions to the Second Section of Title XXXIV[^946]
 
-- 1. and 2. ...[^944]
+- 1. and 2. ...[^947]
 - 3. The resolutions of the community of creditors passed under the previous law remain valid under the new law.
 - For resolutions passed after this Act comes into force, the provisions of the new law apply.
 - However, if a borrower has already been granted facilitations under the previous law by resolutions of the community of creditors that are equivalent or correspond to those provided for in Article 1170, appropriate account must be taken thereof in the application of this provision.
 - In all other respects, the Final and Transitional Provisions of the Federal Act of 18 December 1936 on the Revision of Titles XXIV–XXXIII of the Code of Obligations apply.
-- 4. On commencement of this Act, contradictory provisions, and in particular the Ordinance of the Federal Council of 20 February 1918[^945] on the Community of Bond Creditors, are repealed.
+- 4. On commencement of this Act, contradictory provisions, and in particular the Ordinance of the Federal Council of 20 February 1918[^948] on the Community of Bond Creditors, are repealed.
 - 5. The Federal Council shall determine the commencement date of this Act.
 
 [^1]: BBl 1905 II 1, 1909 III 747, 1911 I 695
@@ -17490,95 +17448,95 @@ The Federal Council shall determine the commencement date.
 [^429]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^430]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^431]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^432]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^433]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^432]: Repealed by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, with effect from 1 Oct. 2026 (AS 2026 323; BBl 2024 1607).
+[^433]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
 [^434]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^435]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^436]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^437]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^438]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^436]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^437]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^438]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^439]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
 [^440]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^441]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399). The correction by the FA Drafting Commettee of 2 July 2025, published 8 July 2025 concerns the Italian text only (AS 2025 447).
-[^442]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^443]: Repealed by No I of the FA of 4 Oct. 1991, with effect from 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^444]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^445]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^441]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^442]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399). The correction by the FA Drafting Commettee of 2 July 2025, published 8 July 2025 concerns the Italian text only (AS 2025 447).
+[^443]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^444]: Repealed by No I of the FA of 4 Oct. 1991, with effect from 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^445]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^446]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^447]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^448]: Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^449]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^450]: Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^451]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^452]: Inserted by No I of the FA of 7 Oct. 2005 (Transparency in relation to remuneration of members of the board of directors and the executive board) (AS 2006 2629; BBl 2004 4471). Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^453]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^454]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^455]: Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^456]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^457]: Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^458]: Repealed by No I of the FA of 4 Oct. 1991, with effect from 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^459]: Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^460]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^461]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^462]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^463]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^447]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^448]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^449]: Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^450]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^451]: Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^452]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^453]: Inserted by No I of the FA of 7 Oct. 2005 (Transparency in relation to remuneration of members of the board of directors and the executive board) (AS 2006 2629; BBl 2004 4471). Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^454]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^455]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^456]: Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^457]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^458]: Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^459]: Repealed by No I of the FA of 4 Oct. 1991, with effect from 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^460]: Repealed by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^461]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^462]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^463]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^464]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^465]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^466]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^467]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^466]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^467]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
 [^468]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^469]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^469]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^470]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^471]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^472]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^473]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^474]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^475]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^476]: Repealed by Annex of the FA of 21 June 2013, with effect from 1 Jan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^477]: Term in accordance with No II 3 of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). This amendment has been taken into account throughout the Code.
-[^478]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^479]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^480]: Inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
-[^481]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^482]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^471]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^472]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^473]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^474]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^475]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^476]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^477]: Repealed by Annex of the FA of 21 June 2013, with effect from 1 Jan. 2014 (AS 2013 4111; BBl 2010 6455).
+[^478]: Term in accordance with No II 3 of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). This amendment has been taken into account throughout the Code.
+[^479]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^480]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^481]: Inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
+[^482]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
 [^483]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
 [^484]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
 [^485]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^486]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^487]: Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; AS 1974 1051).
-[^488]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^486]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^487]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^488]: Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; AS 1974 1051).
 [^489]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
 [^490]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^491]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^492]: Second sentence inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
-[^493]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^494]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
-[^495]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^496]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^491]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^492]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^493]: Second sentence inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
+[^494]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^495]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
+[^496]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
 [^497]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^498]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^499]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^500]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^501]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^498]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^499]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^500]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^501]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^502]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^503]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^503]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^504]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^505]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^506]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^507]: SR 952.0
-[^508]: SR 954.1
-[^509]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^510]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^511]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^512]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^513]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^514]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^507]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^508]: SR 952.0
+[^509]: SR 954.1
+[^510]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^511]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^512]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^513]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^514]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
 [^515]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^516]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^517]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^518]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^519]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^520]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^516]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^517]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^518]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^519]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^520]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^521]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^522]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^523]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
@@ -17586,83 +17544,83 @@ The Federal Council shall determine the commencement date.
 [^525]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^526]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^527]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^528]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^529]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Repealed by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, with effect from 1 May 2021 (AS 2019 3161; BBl 2019 279).
-[^530]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Amended by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
-[^531]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Repealed by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, with effect from 1 May 2021 (AS 2019 3161; BBl 2019 279).
-[^532]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Amended by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 May 2021 (AS 2019 3161; BBl 2019 279).
-[^533]: Amended by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 May 2021 (AS 2019 3161; BBl 2019 279).
-[^534]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
-[^535]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^536]: SR 272
-[^537]: SR 291
-[^538]: Amended by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^528]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^529]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^530]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Repealed by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, with effect from 1 May 2021 (AS 2019 3161; BBl 2019 279).
+[^531]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Repealed by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, with effect from 1 Oct. 2026 (AS 2026 323; BBl 2024 1607).
+[^532]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Repealed by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, with effect from 1 May 2021 (AS 2019 3161; BBl 2019 279).
+[^533]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Repealed by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, with effect from 1 Oct. 2026 (AS 2026 323; BBl 2024 1607).
+[^534]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^535]: SR 272
+[^536]: SR 291
+[^537]: Amended by No I 1 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^538]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^539]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^540]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^540]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^541]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^542]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^543]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^544]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^545]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^546]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^543]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^544]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^545]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^546]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^547]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^548]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^548]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^549]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^550]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^550]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^551]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^552]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^553]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^554]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^555]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^556]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^557]: Amended by No I of the FA of 4 Oct. 1991. in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^556]: Amended by No I of the FA of 4 Oct. 1991. in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^557]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^558]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^559]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^559]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^560]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^561]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^562]: Inserted by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names) (AS 2007 4791; BBl 2002 3148, 2004 3969). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^563]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^564]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^565]: SR 952.0
+[^561]: Inserted by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names) (AS 2007 4791; BBl 2002 3148, 2004 3969). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^562]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^563]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^564]: SR 952.0
+[^565]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^566]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^567]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^568]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
-[^569]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^567]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
+[^568]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^569]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^570]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^571]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^572]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^573]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^574]: Repealed by No I of the FA of 4 Oct. 1991, with effect from 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^575]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^576]: Repealed by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^577]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^578]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^571]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^572]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^573]: Repealed by No I of the FA of 4 Oct. 1991, with effect from 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^574]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^575]: Repealed by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^576]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^577]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^578]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
 [^579]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^580]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^581]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^580]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^581]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 [^582]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^583]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^584]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^585]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^586]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^587]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^588]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^589]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^583]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^584]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^585]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^586]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^587]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^588]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^589]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^590]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^591]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^591]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
 [^592]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^593]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^594]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^595]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^596]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^597]: Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; AS 1974 1051).
-[^598]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^599]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^600]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^601]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^602]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^603]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^604]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^593]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^594]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^595]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^596]: Revised by the Federal Assembly Drafting Committee (Art. 33 ParlPA; AS 1974 1051).
+[^597]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^598]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^599]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^600]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^601]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^602]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^603]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^604]: Third sentence amended by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, in force since 1 Oct. 2026 (AS 2026 323; BBl 2024 1607).
 [^605]: Inserted by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names) (AS 2007 4791; BBl 2002 3148, 2004 3969). Amended by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
 [^606]: Inserted by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733, BBl 1983 II 745).
 [^607]: Inserted by No I of the FA of 4 Oct. 1991 (AS 1992 733; BBl 1983 II 745). Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
@@ -17691,316 +17649,319 @@ The Federal Council shall determine the commencement date.
 [^630]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^631]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^632]: Inserted by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^633]: Amended by No II of the FA of 21 June 2019 on Implementing the Recommendations of the Global Forum on Transparency and Exchange of Information for Tax Purposes, in force since 1 Jan. 2021, No 4 in force from 1 May 2021 (AS 2019 3161, 2020 957; BBl 2019 279).
-[^634]: Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
-[^635]: Inserted by No I 2 of the FA of 17 March 2017 (Commercial Register Law), in force since 1 Jan. 2021 (AS 2020 957; BBl 2015 3617).
-[^636]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023, Art. 734f in force since 1 Jan. 2021 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^637]: See also Art. 4 of the transitional provision to the Amendment of 19.06.2020 at the end of the text.
-[^638]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^639]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^640]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^641]: Amended by Annex No 2 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^642]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^643]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^644]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^633]: Amended by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, in force since 1 Oct. 2026 (AS 2026 323; BBl 2024 1607).
+[^634]: Amended by No II of the FA of 21 June 2019 on Implementing the Recommendations of the Global Forum on Transparency and Exchange of Information for Tax Purposes, in force since 1 Jan. 2021, No 4 in force from 1 May 2021 (AS 2019 3161, 2020 957; BBl 2019 279).
+[^635]: Inserted by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^636]: Inserted by No I 2 of the FA of 17 March 2017 (Commercial Register Law), in force since 1 Jan. 2021 (AS 2020 957; BBl 2015 3617).
+[^637]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023, Art. 734f in force since 1 Jan. 2021 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^638]: See also Art. 4 of the transitional provision to the Amendment of 19.06.2020 at the end of the text.
+[^639]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^640]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^641]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^642]: Amended by Annex No 2 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^643]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^644]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 [^645]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
 [^646]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^647]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^648]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^649]: Amended by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
-[^650]: Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^651]: Repealed by Annex No 1 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^652]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^653]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^654]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^647]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^648]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^649]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^650]: Amended by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, in force since 1 Oct. 2026 (AS 2026 323; BBl 2024 1607).
+[^651]: Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^652]: Repealed by Annex No 1 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^653]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^654]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^655]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^656]: Inserted by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^657]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^658]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^659]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^660]: SR 281.1
-[^661]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^662]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^663]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^664]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^665]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^666]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^667]: Repealed by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan. 2001 (AS 2000 2355; BBl 1999 III 2829).
-[^668]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^669]: Term in accordance with No II 2 of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). This amendment has been taken into account throughout the Code.
-[^670]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^671]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^672]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^673]: Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^674]: Amended by No I 2 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^675]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^656]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^657]: Inserted by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^658]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^659]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^660]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^661]: SR 281.1
+[^662]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^663]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^664]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^665]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^666]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^667]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^668]: Repealed by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan. 2001 (AS 2000 2355; BBl 1999 III 2829).
+[^669]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^670]: Term in accordance with No II 2 of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745). This amendment has been taken into account throughout the Code.
+[^671]: Amended by No I of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^672]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^673]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^674]: Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^675]: Amended by No I 2 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 [^676]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^677]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^678]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^679]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^680]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^681]: Inserted by No I 2 of the FA of 17 March 2017 (Commercial Register Law) (AS 2020 957; BBl 2015 3617). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^682]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^683]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^684]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^685]: Repealed by No I 2 of the FA of 17 March 2017 (Commercial Register Law), with effect from 1 Jan. 2021 (AS 2020 957; BBl 2015 3617).
-[^686]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^687]: Amended by No I 2 of the FA of 17 March 2017 (Commercial Register Law), in force since 1 Jan. 2021 (AS 2020 957; BBl 2015 3617).
-[^688]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^677]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^678]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^679]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^680]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^681]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^682]: Inserted by No I 2 of the FA of 17 March 2017 (Commercial Register Law) (AS 2020 957; BBl 2015 3617). Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^683]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^684]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^685]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^686]: Repealed by No I 2 of the FA of 17 March 2017 (Commercial Register Law), with effect from 1 Jan. 2021 (AS 2020 957; BBl 2015 3617).
+[^687]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^688]: Amended by No I 2 of the FA of 17 March 2017 (Commercial Register Law), in force since 1 Jan. 2021 (AS 2020 957; BBl 2015 3617).
 [^689]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^690]: Amended by No I 2 of the FA of 17 March 2017 (Commercial Register Law), in force since 1 Jan. 2021 (AS 2020 957; BBl 2015 3617).
-[^691]: Inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
-[^692]: Second sentence inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
-[^693]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
-[^694]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Amended by No I 1 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1. Nov. 2019 (AS 2019 3161; BBl 2019 279).
-[^695]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^696]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^697]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^698]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^699]: Amended by No I 3 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^700]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^690]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^691]: Amended by No I 2 of the FA of 17 March 2017 (Commercial Register Law), in force since 1 Jan. 2021 (AS 2020 957; BBl 2015 3617).
+[^692]: Inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
+[^693]: Second sentence inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
+[^694]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
+[^695]: Inserted by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revision of the Recommendations of the Financial Action Task Force (AS 2015 1389; BBl 2014 605). Repealed by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, with effect from 1 Oct. 2026 (AS 2026 323; BBl 2024 1607).
+[^696]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^697]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^698]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^699]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^700]: Amended by No I 3 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 [^701]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^702]: Amended by No I 3 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^703]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^704]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^705]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^706]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^707]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^708]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^702]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^703]: Amended by No I 3 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^704]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^705]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^706]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^707]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^708]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^709]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^710]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^710]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^711]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^712]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^713]: Amended by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the 2012 revised recommendations of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
-[^714]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^715]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^716]: Amended by No I 2 of the FA of 17 March 2017 (Commercial Register Law), in force since 1 Jan. 2021 (AS 2020 957; BBl 2015 3617).
+[^713]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^714]: Third sentence amended by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, in force since 1 Oct. 2026 (AS 2026 323; BBl 2024 1607).
+[^715]: Amended by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
+[^716]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^717]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^718]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^718]: Amended by No I 2 of the FA of 17 March 2017 (Commercial Register Law), in force since 1 Jan. 2021 (AS 2020 957; BBl 2015 3617).
 [^719]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^720]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^720]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 [^721]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^722]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^723]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^724]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^724]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^725]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^726]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^727]: Repealed by No I 2 of the FA of 17 March 2017 (Commercial Register Law), with effect from 1 Jan. 2021 (AS 2020 957; BBl 2015 3617).
-[^728]: Amended by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
-[^729]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^730]: SR 221.229.1
-[^731]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^732]: Amended by No I 3 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^726]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^727]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^728]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^729]: Repealed by No I 2 of the FA of 17 March 2017 (Commercial Register Law), with effect from 1 Jan. 2021 (AS 2020 957; BBl 2015 3617).
+[^730]: Amended by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
+[^731]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^732]: SR 221.229.1
 [^733]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^734]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^735]: Term in accordance with No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399). This amendment has been made in the provisions specified in the AS.
-[^736]: Repealed by No I 3 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^737]: Repealed by Annex No II 1 of the Insurance Oversight Act of 17 Dec. 2004, with effect from 1 Jan. 2006 (AS 2005 5269; BBl 2003 3789).
-[^738]: Repealed by No I let. b of the FA of 21 March 1958, with effect from 1 July 1958 (AS 1958 379; BBl 1956 II 825).
-[^739]: SR 281.1
-[^740]: Amended by No II 10 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, in force since 1 Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-[^741]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^742]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^743]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^744]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^745]: Amended by No I 3 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^734]: Amended by No I 3 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^735]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^736]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^737]: Term in accordance with No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399). This amendment has been made in the provisions specified in the AS.
+[^738]: Repealed by No I 3 of the FA of 23 Dec. 2011 (Financial Reporting Law), with effect from 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^739]: Repealed by Annex No II 1 of the Insurance Oversight Act of 17 Dec. 2004, with effect from 1 Jan. 2006 (AS 2005 5269; BBl 2003 3789).
+[^740]: Repealed by No I let. b of the FA of 21 March 1958, with effect from 1 July 1958 (AS 1958 379; BBl 1956 II 825).
+[^741]: SR 281.1
+[^742]: Amended by No II 10 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, in force since 1 Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+[^743]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^744]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^745]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 [^746]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^747]: First sentence Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^748]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^749]: Amended by Annex No 2 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^750]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^751]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^752]: Amended by Annex No 2 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^753]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^754]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^755]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^756]: Amended by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
-[^757]: Inserted by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^758]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^759]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^760]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^761]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^747]: Amended by No I 3 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^748]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^749]: First sentence Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^750]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^751]: Amended by Annex No 2 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^752]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^753]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^754]: Amended by Annex No 2 of the Mergers Act of 3 Oct. 2003, in force since 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^755]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^756]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^757]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^758]: Amended by No I 2 of the FA of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015 (AS 2015 1389; BBl 2014 605).
+[^759]: Inserted by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^760]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^761]: Repealed by No I of the FA of 19 June 2020 (Company Law), with effect from 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^762]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^763]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^764]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^765]: Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 171.10).
-[^766]: Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 171.10).
-[^767]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^768]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^769]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^770]: Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^771]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^772]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^773]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^774]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^775]: First sentence Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^776]: Amended by the Federal Act of 18 Dec. 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions of Title XXIV–XXXIII, at the end of this Code.
-[^777]: Amended by No I 1 of the FA of 17 March 2017 (Commercial Register Law), in force since 1 Jan. 2021, Art. 928b und 928c in force since 1 April 2020 (AS 2020 957; BBl 2015 3617).
-[^778]: SR 311.0
-[^779]: SR 321.0
-[^780]: SR 311.1
-[^781]: SR 330
-[^782]: Inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
-[^783]: Inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
+[^763]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^764]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^765]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^766]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^767]: Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 171.10).
+[^768]: Revised by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 171.10).
+[^769]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^770]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^771]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^772]: Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^773]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^774]: Amended by No I of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^775]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^776]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^777]: First sentence Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^778]: Amended by the Federal Act of 18 Dec. 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions of Title XXIV–XXXIII, at the end of this Code.
+[^779]: Amended by No I 1 of the FA of 17 March 2017 (Commercial Register Law), in force since 1 Jan. 2021, Art. 928b und 928c in force since 1 April 2020 (AS 2020 957; BBl 2015 3617).
+[^780]: SR 311.0
+[^781]: SR 321.0
+[^782]: SR 311.1
+[^783]: SR 330
 [^784]: Inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
-[^785]: Amended by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
-[^786]: Amended by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
-[^787]: Second sentence inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
-[^788]: Term in accordance with Annex No 3 of the FA of 18 Dec. 2020 (Systematic Use of the OASI Number by Authorities), in force since 1 Jan. 2022 (AS 2021 758; BBl 2019 7359). This modification has been made in the provisions specified in the AS.
-[^789]: SR 431.03
-[^790]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^791]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^792]: SR 951.31
-[^793]: Amended by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
-[^794]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^795]: Amended by No I of the FA of 25 Sept. 2015 (Law of Business Names), in force since 1 July 2016 (AS 2016 1507; BBl 2014 9305).
-[^796]: Footnote relevant to German version.
-[^797]: Footnote relevant to German version.
-[^798]: Repealed by No I of the FA of 25 Sept. 2015 (Law of Business Names), with effect from 1 July 2016 (AS 2016 1507; BBl 2014 9305). See however the transitional provision to this amendment at the end of the text.
-[^799]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^800]: Amended by No I of the FA of 25 Sept. 2015 (Law of Business Names), in force since 1 July 2016 (AS 2016 1507; BBl 2014 9305).
-[^801]: Amended by No I of the FA of 25 Sept. 2015 (Law of Business Names), in force since 1 July 2016 (AS 2016 1507; BBl 2014 9305). See however the transitional provision to this amendment at the end of the text.
-[^802]: Repealed by No I of the FA of 25 Sept. 2015 (Law of Business Names), with effect from 1 July 2016 (AS 2016 1507; BBl 2014 9305).
-[^803]: Inserted by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^804]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^805]: Inserted by Annex No 2 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^806]: Amended by Annex No 2 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^807]: Amended by No I 2 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589). See also the Transitional Provision to this Amendment, at the end of this Code.
-[^808]: Amended by No I of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 (AS 2021 846; BBl 2017 399).
-[^809]: SR 210
-[^810]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^811]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^812]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^813]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^785]: Inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
+[^786]: Inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
+[^787]: Amended by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
+[^788]: Amended by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
+[^789]: Second sentence inserted by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
+[^790]: Inserted by Annex No 2 of the FA of 26 Sept. 2025 on the Transparency of Legal Persons and the Identification of Beneficial Owners, in force since 1 Oct. 2026 (AS 2026 323; BBl 2024 1607).
+[^791]: Term in accordance with Annex No 3 of the FA of 18 Dec. 2020 (Systematic Use of the OASI Number by Authorities), in force since 1 Jan. 2022 (AS 2021 758; BBl 2019 7359). This modification has been made in the provisions specified in the AS.
+[^792]: SR 431.03
+[^793]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^794]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^795]: SR 951.31
+[^796]: Amended by No I 1 of the FA of 18 March 2022 on Combating Abuse of Bankruptcy Procedures, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
+[^797]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^798]: Amended by No I of the FA of 25 Sept. 2015 (Law of Business Names), in force since 1 July 2016 (AS 2016 1507; BBl 2014 9305).
+[^799]: Footnote relevant to German version.
+[^800]: Footnote relevant to German version.
+[^801]: Repealed by No I of the FA of 25 Sept. 2015 (Law of Business Names), with effect from 1 July 2016 (AS 2016 1507; BBl 2014 9305). See however the transitional provision to this amendment at the end of the text.
+[^802]: Repealed by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), with effect from 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^803]: Amended by No I of the FA of 25 Sept. 2015 (Law of Business Names), in force since 1 July 2016 (AS 2016 1507; BBl 2014 9305).
+[^804]: Amended by No I of the FA of 25 Sept. 2015 (Law of Business Names), in force since 1 July 2016 (AS 2016 1507; BBl 2014 9305). See however the transitional provision to this amendment at the end of the text.
+[^805]: Repealed by No I of the FA of 25 Sept. 2015 (Law of Business Names), with effect from 1 July 2016 (AS 2016 1507; BBl 2014 9305).
+[^806]: Inserted by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^807]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^808]: Inserted by Annex No 2 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^809]: Amended by Annex No 2 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^810]: Amended by No I 2 of the FA of 23 Dec. 2011 (Financial Reporting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589). See also the Transitional Provision to this Amendment, at the end of this Code.
+[^811]: Amended by No I of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 (AS 2021 846; BBl 2017 399).
+[^812]: SR 210
+[^813]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^814]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^815]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^816]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^817]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^815]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^816]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^817]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^818]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^819]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^819]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^820]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^821]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^821]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^822]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^823]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^824]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^823]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^824]: Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^825]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^826]: Repealed by No I of the FA of 22 Dec. 1999, with effect from 1 June 2002 (AS 2002 949; BBl 1999 5149).
-[^827]: Inserted by No I und III 1 of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 (AS 2021 846; BBl 2017 399). See also the transitional provision to this Amendment at the end of the text.
-[^828]: SR 221.302
-[^829]: Originally: Section Six and Art. 964a–964f. Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2021 (AS 2020 4005; BBl 2017 399). See also Art. 7 of the transitional provision to this Amendment at the end of the text.
-[^830]: The correction by the FA Drafting Committee of 21 Nov. 2022, published on 9 Feb. 2023, relates to the French text only ( AS 2023 62 ).
-[^831]: Inserted by No I und III 1 of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 (AS 2021 846; BBl 2017 399). See also the transitional provision to this Amendment at the end of the text.
-[^832]: Amended by the Federal Act of 18 Dec. 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions to Title XXIV–XXXIII, at the end of this Code.
-[^833]: Term in accordance with No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399). This amendment has been made in the provisions specified in the AS.
-[^834]: Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^835]: Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^836]: Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^826]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^827]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^828]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^829]: Repealed by No I of the FA of 22 Dec. 1999, with effect from 1 June 2002 (AS 2002 949; BBl 1999 5149).
+[^830]: Inserted by No I und III 1 of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 (AS 2021 846; BBl 2017 399). See also the transitional provision to this Amendment at the end of the text.
+[^831]: SR 221.302
+[^832]: Originally: Section Six and Art. 964a–964f. Inserted by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2021 (AS 2020 4005; BBl 2017 399). See also Art. 7 of the transitional provision to this Amendment at the end of the text.
+[^833]: The correction by the FA Drafting Committee of 21 Nov. 2022, published on 9 Feb. 2023, relates to the French text only ( AS 2023 62 ).
+[^834]: Inserted by No I und III 1 of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 (AS 2021 846; BBl 2017 399). See also the transitional provision to this Amendment at the end of the text.
+[^835]: Amended by the Federal Act of 18 Dec. 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). See the Final and Transitional Provisions to Title XXIV–XXXIII, at the end of this Code.
+[^836]: Term in accordance with No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399). This amendment has been made in the provisions specified in the AS.
 [^837]: Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
 [^838]: Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^839]: Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^840]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^841]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^842]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^839]: Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^840]: Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^841]: Inserted by Annex No 3 of the Uncertificated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^842]: Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
 [^843]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^844]: SR 210
+[^844]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
 [^845]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
 [^846]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^847]: Amended by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, in force since 1 Jan. 2001 (AS 2000 2355; BBl 1999 III 2829).
-[^848]: Repealed by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan. 2001 (AS 2000 2355; BBl 1999 III 2829).
-[^849]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^850]: Amended by No II 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^851]: Amended by Annex No II 2 of the National Bank Act of 3 Oct. 2003, in force since 1 May 2004 (AS 2004 1985; BBl 2002 6097).
-[^852]: This Art. consists of a single paragraph in the French and Italian texts.
-[^853]: Amended by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, in force since 1 Jan. 2001 (AS 2000 2355; BBl 1999 III 2829).
-[^854]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^855]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to Saturdays; SR 173.110.3).
-[^856]: Amended by Annex No II 2 of the National Bank Act of 3 Oct. 2003, in force since 1 May 2004 (AS 2004 1985; BBl 2002 6097).
-[^857]: SR 952.0
-[^858]: SR 952.0
-[^859]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to Saturdays; SR 173.110.3).
-[^860]: SR 281.1
-[^861]: SR 281.1
-[^862]: Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^863]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
-[^864]: Repealed by Annex No 1 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^865]: Amended by No I of the FA of 1. April 1949, in force since 1 Jan. 1950 (AS 1949 I 791 801; BBl 1947 III 869). See also the Final Provisions of the second Sec. of Title XXXIV, at the end of this Code.
-[^866]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^867]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^868]: SR 281.1
-[^869]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^870]: SR 281.1
-[^871]: Amended by Annex No 2 of the FA of 17 Dec. 2021 (Insolvency and Deposit Protection), in force since 1 Jan. 2023 (AS 2022 732; BBl 2020 6359).
-[^872]: SR 210. The amendment below is inserted in the said enactment.
-[^873]: The amendments may be consulted under AS 27 317.
-[^874]: [BS 1 173; AS 1962 789 Art. 11 para. 3, 1978 712 Art. 89 No b]
-[^875]: AS 1962 1047 1056; BBl 1960 I 523
-[^876]: The amendments may be consulted under AS 1962 1047.
-[^877]: The amendments may be consulted under AS 1962 1047.
-[^878]: These articles have now been repealed.
-[^879]: AS 2007 4791; BBl 2002 3148, 2004 3969
-[^880]: AS 53 185
-[^881]: AS 53 185
-[^882]: AS 2011 5863; BBl 2008 1589
-[^883]: AS 2012 6679; BBl 2008 1589
-[^884]: SR 210
-[^885]: AS 2015 1389; BBl 2014 605
-[^886]: SR 210
-[^887]: AS 2016 1507; BBl 2014 9305
-[^888]: SR 210
-[^889]: AS 2020 957; BBl 2015 3617
-[^890]: SR 210
-[^891]: AS 2019 3161; BBl 2019 279
-[^892]: SR 210
-[^893]: AS 2020 4005; 2021 846 No III 1; 2022 109; BBl 2017 399
-[^894]: SR 210
-[^895]: AS 2021 846 No I; BBl 2017 399
-[^896]: Inserted by No II of the FA of 15 Dec. 1989, in force since 1 July 1990 (AS 1990 802; BBl 1985 I 1389).
-[^897]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
-[^898]: The amendments may be consulted under AS 1990 802.
-[^899]: Inserted by No II of the FA of 25. June 1971, in force since 1 Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^900]: The amendments may be consulted under AS 1971 1465.
-[^901]: The amendments may be consulted under AS 1971 1465.
-[^902]: The amendments may be consulted under AS 1971 1465.
+[^847]: SR 210
+[^848]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^849]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^850]: Amended by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, in force since 1 Jan. 2001 (AS 2000 2355; BBl 1999 III 2829).
+[^851]: Repealed by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan. 2001 (AS 2000 2355; BBl 1999 III 2829).
+[^852]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^853]: Amended by No II 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^854]: Amended by Annex No II 2 of the National Bank Act of 3 Oct. 2003, in force since 1 May 2004 (AS 2004 1985; BBl 2002 6097).
+[^855]: This Art. consists of a single paragraph in the French and Italian texts.
+[^856]: Amended by Annex No 5 of the Civil Jurisdiction Act of 24 March 2000, in force since 1 Jan. 2001 (AS 2000 2355; BBl 1999 III 2829).
+[^857]: Amended by No I of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^858]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to Saturdays; SR 173.110.3).
+[^859]: Amended by Annex No II 2 of the National Bank Act of 3 Oct. 2003, in force since 1 May 2004 (AS 2004 1985; BBl 2002 6097).
+[^860]: SR 952.0
+[^861]: SR 952.0
+[^862]: In relation to the statutory time limits under federal law and the time limits fixed by authorities by virtue of federal law, Saturday is now regarded as equivalent to a public holiday (Art. 1 of the FA of 21 June 1963 on the Application of Limitation Periods to Saturdays; SR 173.110.3).
+[^863]: SR 281.1
+[^864]: SR 281.1
+[^865]: Amended by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^866]: Inserted by No I 1 of the FA of 25 Sept. 2020 on the Adaptation of Federal Law to Developments in Distributed Ledger Technology, in force since 1 Feb. 2021 (AS 2021 33; BBl 2020 233).
+[^867]: Repealed by Annex No 1 of the Financial Services Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^868]: Amended by No I of the FA of 1. April 1949, in force since 1 Jan. 1950 (AS 1949 I 791 801; BBl 1947 III 869). See also the Final Provisions of the second Sec. of Title XXXIV, at the end of this Code.
+[^869]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^870]: Amended by Annex 1 No II 5 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^871]: SR 281.1
+[^872]: Amended by No I 3 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^873]: SR 281.1
+[^874]: Amended by Annex No 2 of the FA of 17 Dec. 2021 (Insolvency and Deposit Protection), in force since 1 Jan. 2023 (AS 2022 732; BBl 2020 6359).
+[^875]: SR 210. The amendment below is inserted in the said enactment.
+[^876]: The amendments may be consulted under AS 27 317.
+[^877]: [BS 1 173; AS 1962 789 Art. 11 para. 3, 1978 712 Art. 89 No b]
+[^878]: AS 1962 1047 1056; BBl 1960 I 523
+[^879]: The amendments may be consulted under AS 1962 1047.
+[^880]: The amendments may be consulted under AS 1962 1047.
+[^881]: These articles have now been repealed.
+[^882]: AS 2007 4791; BBl 2002 3148, 2004 3969
+[^883]: AS 53 185
+[^884]: AS 53 185
+[^885]: AS 2011 5863; BBl 2008 1589
+[^886]: AS 2012 6679; BBl 2008 1589
+[^887]: SR 210
+[^888]: AS 2015 1389; BBl 2014 605
+[^889]: SR 210
+[^890]: AS 2016 1507; BBl 2014 9305
+[^891]: SR 210
+[^892]: AS 2020 957; BBl 2015 3617
+[^893]: SR 210
+[^894]: AS 2019 3161; BBl 2019 279
+[^895]: SR 210
+[^896]: AS 2020 4005; 2021 846 No III 1; 2022 109; BBl 2017 399
+[^897]: SR 210
+[^898]: AS 2021 846 No I; BBl 2017 399
+[^899]: Inserted by No II of the FA of 15 Dec. 1989, in force since 1 July 1990 (AS 1990 802; BBl 1985 I 1389).
+[^900]: [AS 1972 1502, 1977 1269, 1982 1234, 1987 1189]
+[^901]: The amendments may be consulted under AS 1990 802.
+[^902]: Inserted by No II of the FA of 25. June 1971, in force since 1 Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
 [^903]: The amendments may be consulted under AS 1971 1465.
 [^904]: The amendments may be consulted under AS 1971 1465.
-[^905]: [BS 8 281; AS 1959 858; 1964 965 No I–III; 1968 64; 1977 2249 No I, 611; 1978 1836 Annex No 4; 1982 196, 1676 Annex No 1, 2184 Art. 114; 1990 1091; 1991 362 No II, 412; 1992 288 Annex No 37, 2350; 1995 511. AS 1995 1328 Annex No 1]
-[^906]: SR 821.41
-[^907]: [BS 8 229; AS 1951 1231 Art. 14 para. 2, 1966 57 Art. 68. AS 1983 108 Art. 21 No 3]
-[^908]: [BS 2 776; AS 1966 57 Art. 69]
-[^909]: [AS 1949 II 1293]
-[^910]: [AS 1953 1073; 1954 1364 Art. 1; 1958 659; 1959 588; 1960 1279; 1962 203, 1144 Art. 14, 1412; 1967 722; 1968 92; 1974 763; 1975 1088; 1977 2249 No I, 921, 942, 931; 1979 2058; 1982 1676 Annex No 6; 1988 640; 1989 504 Art. 33 lett. c; 1991 362 No II 51, 857 Annex No 25, 2611; 1992 1860 Art. 75 No 5, 1986 Art. 36 para. 1; 1993 1410 Art. 92 No 4, 1571, 2080 Annex No 11; 1994 28; 1995 1469 Art. 59 No 3, 1837, 3517 No I 2; 1996 2588 Annex No 2, 2783; 1997 1187, 1190; 1998 1822. AS 1998 3033 Annex lett. c]
-[^911]: SR 834.1. Now: Federal Act on Compensation for Loss of Earnings for Persons on Military Service or Maternity Leave (Loss of Earnings Compensation Act, LECA).
-[^912]: SR 221.215.311
-[^913]: [AS 1962 1089; 1964 487 Art. 22 para. 2 No b;1968 1025 Art. 35; 1969 310 No III; 1971 751; 1978 50, 570; 1985 1649; 1990 1882 Annex No 7; 1992 288 Annex No 22; 1993 2043 Annex No 3; 1994 2626 Art. 71]
-[^914]: [AS 1965 321, 428; 1968 86; 1972 1681; 1975 1078 No III; 1977 2249 No I 331. AS 1979 1687 Art. 75]
-[^915]: This Art. has now been repealed.
-[^916]: SR 822.11
-[^917]: 1 Jan. 1972
-[^918]: Amended by No I of the FA of 25. June 1976, in force since 1 Jan. 1977 (AS 1976 1972 1974; BBl 1976 I 1269).
-[^919]: Inserted by No II of the FA of 4 Feb. 1949, in force since 1 Jan. 1950 (AS 1949 I 802; BBl 1947 III 661).
-[^920]: The amendments may be consulted under AS 1949 I 802.
-[^921]: Inserted by No II of the FA of 10 Dec. 1941, in force since 1 July 1942 (AS 58 279 644; BBl 1939 II 841).
-[^922]: SR 631.0
-[^923]: Amended by Annex No 2 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
-[^924]: Inserted by the Federal Act of 18 Dec. 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217).
-[^925]: SR 210
-[^926]: This Art. has now been reworded.
-[^927]: This Art. has now been reworded.
-[^928]: Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004 (AS 2004 2617; BBl 2000 4337).
-[^929]: Art. no longer relevant.
-[^930]: AS 27 317
-[^931]: [AS 34 231; 35 297; 36 623, 893]
-[^932]: [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
-[^933]: Repealed by No I No c of the Annex to the IPLA of 18 Dec. 1987, with effect from 1 Jan. 1989 (AS 1988 1776; BBl 1983 I 263).
-[^934]: The amendments may be consulted under AS 53 185.
-[^935]: SR 952.0
-[^936]: The amendments may be consulted under AS 53 185.
-[^937]: [AS 5 635, 11 490; BS 2 784 Art. 103 para. 1. BS 2 3 Final Title Art. 60 para. 2]
-[^938]: This section was brought into force in the version contained in the Federal Act of 1 April 1949. For the original version of the text, see AS 53 185.
-[^939]: Inserted by No III of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
-[^940]: SR 210
-[^941]: See above.
-[^942]: The amendments may be consulted under AS 1992 733.
-[^943]: Inserted by No II of the FA of 1. April 1949, in force since 1 Jan. 1950 (AS 1949 I 791; BBl 1947 III 869).
-[^944]: The amendments may be consulted under AS 1949 I 791.
-[^945]: [AS 34 231; 35 297; 36 623, 893]
+[^905]: The amendments may be consulted under AS 1971 1465.
+[^906]: The amendments may be consulted under AS 1971 1465.
+[^907]: The amendments may be consulted under AS 1971 1465.
+[^908]: [BS 8 281; AS 1959 858; 1964 965 No I–III; 1968 64; 1977 2249 No I, 611; 1978 1836 Annex No 4; 1982 196, 1676 Annex No 1, 2184 Art. 114; 1990 1091; 1991 362 No II, 412; 1992 288 Annex No 37, 2350; 1995 511. AS 1995 1328 Annex No 1]
+[^909]: SR 821.41
+[^910]: [BS 8 229; AS 1951 1231 Art. 14 para. 2, 1966 57 Art. 68. AS 1983 108 Art. 21 No 3]
+[^911]: [BS 2 776; AS 1966 57 Art. 69]
+[^912]: [AS 1949 II 1293]
+[^913]: [AS 1953 1073; 1954 1364 Art. 1; 1958 659; 1959 588; 1960 1279; 1962 203, 1144 Art. 14, 1412; 1967 722; 1968 92; 1974 763; 1975 1088; 1977 2249 No I, 921, 942, 931; 1979 2058; 1982 1676 Annex No 6; 1988 640; 1989 504 Art. 33 lett. c; 1991 362 No II 51, 857 Annex No 25, 2611; 1992 1860 Art. 75 No 5, 1986 Art. 36 para. 1; 1993 1410 Art. 92 No 4, 1571, 2080 Annex No 11; 1994 28; 1995 1469 Art. 59 No 3, 1837, 3517 No I 2; 1996 2588 Annex No 2, 2783; 1997 1187, 1190; 1998 1822. AS 1998 3033 Annex lett. c]
+[^914]: SR 834.1. Now: Federal Act on Compensation for Loss of Earnings for Persons on Military Service or Maternity Leave (Loss of Earnings Compensation Act, LECA).
+[^915]: SR 221.215.311
+[^916]: [AS 1962 1089; 1964 487 Art. 22 para. 2 No b;1968 1025 Art. 35; 1969 310 No III; 1971 751; 1978 50, 570; 1985 1649; 1990 1882 Annex No 7; 1992 288 Annex No 22; 1993 2043 Annex No 3; 1994 2626 Art. 71]
+[^917]: [AS 1965 321, 428; 1968 86; 1972 1681; 1975 1078 No III; 1977 2249 No I 331. AS 1979 1687 Art. 75]
+[^918]: This Art. has now been repealed.
+[^919]: SR 822.11
+[^920]: 1 Jan. 1972
+[^921]: Amended by No I of the FA of 25. June 1976, in force since 1 Jan. 1977 (AS 1976 1972 1974; BBl 1976 I 1269).
+[^922]: Inserted by No II of the FA of 4 Feb. 1949, in force since 1 Jan. 1950 (AS 1949 I 802; BBl 1947 III 661).
+[^923]: The amendments may be consulted under AS 1949 I 802.
+[^924]: Inserted by No II of the FA of 10 Dec. 1941, in force since 1 July 1942 (AS 58 279 644; BBl 1939 II 841).
+[^925]: SR 631.0
+[^926]: Amended by Annex No 2 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
+[^927]: Inserted by the Federal Act of 18 Dec. 1936, in force since 1 July 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217).
+[^928]: SR 210
+[^929]: This Art. has now been reworded.
+[^930]: This Art. has now been reworded.
+[^931]: Repealed by Annex No 2 of the Mergers Act of 3 Oct. 2003, with effect from 1 July 2004 (AS 2004 2617; BBl 2000 4337).
+[^932]: Art. no longer relevant.
+[^933]: AS 27 317
+[^934]: [AS 34 231; 35 297; 36 623, 893]
+[^935]: [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
+[^936]: Repealed by No I No c of the Annex to the IPLA of 18 Dec. 1987, with effect from 1 Jan. 1989 (AS 1988 1776; BBl 1983 I 263).
+[^937]: The amendments may be consulted under AS 53 185.
+[^938]: SR 952.0
+[^939]: The amendments may be consulted under AS 53 185.
+[^940]: [AS 5 635, 11 490; BS 2 784 Art. 103 para. 1. BS 2 3 Final Title Art. 60 para. 2]
+[^941]: This section was brought into force in the version contained in the Federal Act of 1 April 1949. For the original version of the text, see AS 53 185.
+[^942]: Inserted by No III of the FA of 4 Oct. 1991, in force since 1 July 1992 (AS 1992 733; BBl 1983 II 745).
+[^943]: SR 210
+[^944]: See above.
+[^945]: The amendments may be consulted under AS 1992 733.
+[^946]: Inserted by No II of the FA of 1. April 1949, in force since 1 Jan. 1950 (AS 1949 I 791; BBl 1947 III 869).
+[^947]: The amendments may be consulted under AS 1949 I 791.
+[^948]: [AS 34 231; 35 297; 36 623, 893]

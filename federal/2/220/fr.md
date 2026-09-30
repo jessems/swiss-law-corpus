@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20260101-fr-xml-12.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20261001-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>complétant le Code civil suisse
 
 (Livre cinquième: Droit des obligations)
 
-du 30 mars 1911 (État le 1<sup>er</sup> janvier 2026)
+du 30 mars 1911 (État le 1<sup>er</sup> octobre 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2240,7 +2240,7 @@ L’aliénation des immeubles agricoles est en outre régie par la loi fédéral
 
 #### D. Garantie
 
-#### I. Contenance[^90]
+##### I. Contenance[^90]
 
 ###### Art. 219
 
@@ -5368,7 +5368,7 @@ art. 342, al. 2 (effets de droit civil du droit public);
 
 …[^240]
 
-art. 346, (résiliation anticipée du contrat d’apprentis sage);
+art. 346, (résiliation anticipée du contrat d’apprentissage);
 
 art. 349*c*, al. 3 (empêchement de voyager);
 
@@ -8926,7 +8926,7 @@ Les seuils prévus sont calculés séparément pour les actionnaires et pour les
 
 - 1. l’institution d’un examen spécial en cas de rejet d’une proposition en ce sens par l’assemblée générale;
 - 2. la dissolution de la société par un jugement;
-- 3. l’annonce de l’ayant droit économique selon l’art. 697*j*.
+- 3.[^436] …
 
 <sup>5</sup>
 
@@ -8946,25 +8946,25 @@ Ils sont calculés exclusivement sur la base du capital-actions en ce qui concer
 
 ##### 1. En général
 
-###### Art. 656c[^436]
+###### Art. 656c[^437]
 
 <sup>1</sup> Le participant n’a ni le droit de vote ni, dans la mesure où les statuts n’en disposent pas autrement, aucun des droits qui s’y rapportent.
 
-<sup>2</sup> Sont considérés comme droits qui se rapportent au droit de vote, le droit de faire convoquer l’assemblée générale, le droit d’y prendre part, le droit d’obtenir des renseignements, le droit de consulter les documents ainsi que le droit à l’inscription d’un objet à l’ordre du jour et le droit de proposition.[^437]
+<sup>2</sup> Sont considérés comme droits qui se rapportent au droit de vote, le droit de faire convoquer l’assemblée générale, le droit d’y prendre part, le droit d’obtenir des renseignements, le droit de consulter les documents ainsi que le droit à l’inscription d’un objet à l’ordre du jour et le droit de proposition.[^438]
 
-<sup>3</sup> Le participant a le droit de proposer l’institution d’un examen spécial aux mêmes conditions que l’actionnaire. Si les statuts ne lui accordent pas de droits plus étendus, le participant peut adresser une requête écrite à l’assemblée générale afin d’obtenir des renseignements, de consulter des documents ou d’instituer un examen spécial.[^438]<br>
+<sup>3</sup> Le participant a le droit de proposer l’institution d’un examen spécial aux mêmes conditions que l’actionnaire. Si les statuts ne lui accordent pas de droits plus étendus, le participant peut adresser une requête écrite à l’assemblée générale afin d’obtenir des renseignements, de consulter des documents ou d’instituer un examen spécial.[^439]<br>
 
-##### 2. Communication de la convocation et informations sur les décisions de l’assemblée générale[^439]
+##### 2. Communication de la convocation et informations sur les décisions de l’assemblée générale[^440]
 
-###### Art. 656d[^440]
+###### Art. 656d[^441]
 
 <sup>1</sup> Sont communiqués aux participants la convocation à l’assemblée générale ainsi que les objets portés à l’ordre du jour et les propositions.
 
-<sup>2</sup> Chaque participant peut exiger que le procès-verbal soit mis à sa disposition dans les 30 jours qui suivent l’assemblée générale.[^441]
+<sup>2</sup> Chaque participant peut exiger que le procès-verbal soit mis à sa disposition dans les 30 jours qui suivent l’assemblée générale.[^442]
 
 ##### 3. Représentation au conseil d’administration
 
-###### Art. 656e[^442]
+###### Art. 656e[^443]
 
 Les statuts peuvent reconnaître aux participants le droit à un représentant au conseil d’administration.
 
@@ -8972,7 +8972,7 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 ##### a. En général
 
-###### Art. 656f[^443]
+###### Art. 656f[^444]
 
 <sup>1</sup> Les statuts ne doivent pas défavoriser les participants par rapport aux actionnaires lors de la répartition du bénéfice résultant du bilan et du produit de liquidation, ainsi que lors de la souscription de nouvelles actions.
 
@@ -8984,7 +8984,7 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 ##### b. Droits de souscription préférentiels
 
-###### Art. 656g[^444]
+###### Art. 656g[^445]
 
 <sup>1</sup> Lors de la création d’un capital-participation, les actionnaires ont le même droit de souscription préférentiel que lors de l’émission d’actions nouvelles.
 
@@ -8992,9 +8992,9 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 <sup>3</sup> Lorsque seul le capital-participation ou seul le capital-actions est augmenté ou que l’un est augmenté plus que l’autre, les droits de souscription doivent être répartis de manière à permettre aux actionnaires et aux participants de conserver la proportion du capital qu’ils détenaient jusqu’alors.
 
-#### K. Bons de jouissance[^445]
+#### K. Bons de jouissance[^446]
 
-###### Art. 657[^446]
+###### Art. 657[^447]
 
 <sup>1</sup> Les statuts peuvent prévoir l’attribution de bons de jouissance à des personnes liées à la société par des mises de fonds antérieures, à des actionnaires, des créanciers, des travailleurs ou à des personnes liées à la société à un titre analogue. Ils doivent indiquer le nombre des bons de jouissance émis et le contenu des droits qui leur sont attachés.
 
@@ -9006,13 +9006,13 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 <sup>5</sup> Des bons de jouissance ne peuvent être créés en faveur des fondateurs de la société que si les statuts initiaux le prévoient.
 
-###### Art. 658[^447]
+###### Art. 658[^448]
 
 #### L. Acquisition par la société de ses propres actions
 
 ##### I. Conditions et limitations
 
-###### Art. 659[^448]
+###### Art. 659[^449]
 
 <sup>1</sup> La société ne peut acquérir ses propres actions que si elle dispose librement d’une part de ses fonds propres équivalant au montant de la valeur d’acquisition.
 
@@ -9022,7 +9022,7 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 ##### II. Conséquences de l’acquisition
 
-###### Art. 659a[^449]
+###### Art. 659a[^450]
 
 <sup>1</sup> Si la société acquiert ses propres actions, le droit de vote lié à ces actions et les droits qui lui sont attachés sont suspendus.
 
@@ -9034,7 +9034,7 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 ##### III. Actions propres au sein du groupe
 
-###### Art. 659b[^450]
+###### Art. 659b[^451]
 
 <sup>1</sup> Si une société contrôle une ou plusieurs entreprises (art. 963), l’acquisition de ses actions par ces entreprises est soumise, par analogie, aux conditions, aux limitations et aux conséquences qui valent pour l’acquisition par la société de ses propres actions.
 
@@ -9046,7 +9046,7 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 ##### I. En général
 
-###### Art. 660[^451]
+###### Art. 660[^452]
 
 <sup>1</sup> Tout actionnaire a droit à une part proportionnelle du bénéfice résultant du bilan, pour autant que la loi ou les statuts prévoient sa répartition entre les actionnaires.
 
@@ -9060,39 +9060,39 @@ Les statuts peuvent reconnaître aux participants le droit à un représentant a
 
 Sauf disposition contraire des statuts, les parts de bénéfice et de liquidation sont calculées en proportion des versements opérés au capital-actions.
 
-###### Art. 662[^452]
+###### Art. 662[^453]
 
-###### Art. 662a[^453]
+###### Art. 662a[^454]
 
-###### Art. 663[^454]
+###### Art. 663[^455]
 
-###### Art. 663a et 663b[^455]
+###### Art. 663a et 663b[^456]
 
 #### B. …
 
-###### Art. 663b<sup>bis</sup> [^456]
+###### Art. 663b<sup>bis</sup> [^457]
 
-###### Art. 663c[^457]
+###### Art. 663c[^458]
 
-###### Art. 663dà663h[^458]
+###### Art. 663dà663h[^459]
 
-###### Art. 664 et 665[^459]
+###### Art. 664 et 665[^460]
 
-###### Art. 665a[^460]
+###### Art. 665a[^461]
 
-###### Art. 666 et 667[^461]
+###### Art. 666 et 667[^462]
 
-###### Art. 668[^462]
+###### Art. 668[^463]
 
-###### Art. 669[^463]
+###### Art. 669[^464]
 
-###### Art. 670[^464]
+###### Art. 670[^465]
 
 #### C. Réserves
 
 ##### I. Réserve légale issue du capital
 
-###### Art. 671[^465]
+###### Art. 671[^466]
 
 <sup>1</sup>
 
@@ -9108,11 +9108,11 @@ Sont affectés à la réserve légale issue du capital:
 
 <sup>4</sup> La réserve légale pour actions propres dans le groupe (art. 659*b*) et la réserve légale issue du bénéfice résultant de réévaluations (art. 725*c*) ne sont pas prises en considération dans le calcul des seuils visés aux al. 2 et 3.
 
-###### Art. 671a et 671b[^466]
+###### Art. 671a et 671b[^467]
 
 ##### II. Réserve légale issue du bénéfice
 
-###### Art. 672[^467]
+###### Art. 672[^468]
 
 <sup>1</sup> 5 % du bénéfice de l’exercice sont affectés à la réserve légale issue du bénéfice. Un report de pertes éventuel est compensé avec le bénéfice de l’exercice écoulé avant l’affectation à la réserve légale.
 
@@ -9122,7 +9122,7 @@ Sont affectés à la réserve légale issue du capital:
 
 ##### III. Réserves facultatives issues du bénéfice
 
-###### Art. 673[^468]
+###### Art. 673[^469]
 
 <sup>1</sup> L’assemblée générale peut adopter une disposition statutaire sur la constitution de réserves facultatives issues du bénéfice ou prendre une décision portant constitution de telles réserves.
 
@@ -9132,7 +9132,7 @@ Sont affectés à la réserve légale issue du capital:
 
 ##### IV. Compensation des pertes
 
-###### Art. 674[^469]
+###### Art. 674[^470]
 
 <sup>1</sup>
 
@@ -9153,13 +9153,13 @@ Les pertes doivent être compensées avec, dans l’ordre suivant:
 
 <sup>1</sup> Il ne peut être payé d’intérêts sur le capital-actions.
 
-<sup>2</sup> Des dividendes ne peuvent être prélevés que sur le bénéfice résultant du bilan et sur les réserves constituées à cet effet.[^470]
+<sup>2</sup> Des dividendes ne peuvent être prélevés que sur le bénéfice résultant du bilan et sur les réserves constituées à cet effet.[^471]
 
-<sup>3</sup> Le dividende ne peut être fixé qu’après les affectations à la réserve légale issue du bénéfice et aux réserves facultatives issues du bénéfice.[^471]<br>
+<sup>3</sup> Le dividende ne peut être fixé qu’après les affectations à la réserve légale issue du bénéfice et aux réserves facultatives issues du bénéfice.[^472]
 
 ##### II. Dividendes intermédiaires
 
-###### Art. 675a[^472]
+###### Art. 675a[^473]
 
 <sup>1</sup> L’assemblée générale peut décider, sur la base de comptes intermédiaires, de verser un dividende intermédiaire.
 
@@ -9167,7 +9167,7 @@ Les pertes doivent être compensées avec, dans l’ordre suivant:
 
 <sup>3</sup> Les dispositions relatives aux dividendes s’appliquent également (art. 660, al. 1 et 3, 661, 671 à 674, 675, al. 2, 677, 678, 731 et 958*e*).
 
-##### III. Intérêts intercalaires[^473]
+##### III. Intérêts intercalaires[^474]
 
 ###### Art. 676
 
@@ -9175,9 +9175,9 @@ Les pertes doivent être compensées avec, dans l’ordre suivant:
 
 <sup>2</sup> Lorsque la société décide, pour étendre le cercle de ses opérations, d’émettre de nouvelles actions, elle peut attribuer à celles-ci un intérêt déterminé, qui est mis à la charge du compte d’installation; cet intérêt n’est consenti que jusqu’à une date exactement fixée et qui ne pourra être postérieure à la mise en exploitation des installations nouvelles.
 
-##### IV. Tantièmes[^474]
+##### IV. Tantièmes[^475]
 
-###### Art. 677[^475]
+###### Art. 677[^476]
 
 Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’administration que si elles sont prélevées sur le bénéfice résultant du bilan, après les affectations à la réserve légale et la répartition d’un dividende de 5 % ou d’un taux supérieur prévu par les statuts.
 
@@ -9185,7 +9185,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 ##### I. En général
 
-###### Art. 678[^476]
+###### Art. 678[^477]
 
 <sup>1</sup> Les actionnaires, les membres du conseil d’administration, les personnes qui s’occupent de la gestion et les membres du conseil consultatif ainsi que les personnes qui leur sont proches sont tenus de restituer les dividendes, les tantièmes, les autres parts de bénéfice, les rémunérations, les intérêts intercalaires, les réserves légales issues du capital ou du bénéfice et les autres prestations qu’ils ont perçus indûment.
 
@@ -9201,19 +9201,19 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 ##### II. Prescription
 
-###### Art. 678a[^477]
+###### Art. 678a[^478]
 
 <sup>1</sup> Le droit à la restitution se prescrit par trois ans à compter du jour où la société ou l’actionnaire en a eu connaissance et, dans tous les cas, par dix ans à compter de la naissance de ce droit. Ce délai est suspendu pendant la procédure visant l’institution d’un examen spécial et son exécution.
 
-<sup>2</sup> Si le fait qui donne lieu à la prétention résulte d’un acte punissable de la personne tenue à restitution, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.<br>
+<sup>2</sup> Si le fait qui donne lieu à la prétention résulte d’un acte punissable de la personne tenue à restitution, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.
 
-##### III. Tantièmes en cas de faillite[^478]
+##### III. Tantièmes en cas de faillite[^479]
 
-###### Art. 679[^479]
+###### Art. 679[^480]
 
 <sup>1</sup> En cas de faillite de la société, les membres du conseil d’administration doivent restituer les tantièmes qu’ils ont reçus au cours des trois ans précédant l’ouverture de la faillite, à moins qu’ils ne prouvent que les conditions posées par la loi et les statuts pour la distribution de tantièmes étaient remplies et en particulier que cette distribution était fondée sur un bilan établi avec prudence.
 
-<sup>2</sup> …[^480]
+<sup>2</sup> …[^481]
 
 #### F. Versements des actionnaires
 
@@ -9233,7 +9233,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 <sup>1</sup> Les actionnaires qui ne libèrent pas leurs actions en temps utile doivent des intérêts moratoires.
 
-<sup>2</sup> Le conseil d’administration[^481] peut déclarer en outre qu’ils sont déchus des droits résultant de leur souscription et que leurs versements sont acquis à la société, et émettre des actions nouvelles en lieu et place de celles qui ont été ainsi annulées. Si les titres déjà émis ne sont pas restitués, l’annulation sera publiée dans la *Feuille offi**cielle suisse du commerce* et, au surplus, en la forme prévue par les statuts.
+<sup>2</sup> Le conseil d’administration[^482] peut déclarer en outre qu’ils sont déchus des droits résultant de leur souscription et que leurs versements sont acquis à la société, et émettre des actions nouvelles en lieu et place de celles qui ont été ainsi annulées. Si les titres déjà émis ne sont pas restitués, l’annulation sera publiée dans la *Feuille offi**cielle suisse du commerce* et, au surplus, en la forme prévue par les statuts.
 
 <sup>3</sup> Les statuts peuvent aussi frapper d’une peine conventionnelle les actionnaires en demeure.
 
@@ -9241,7 +9241,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 ###### Art. 682
 
-<sup>1</sup> Si le conseil d’administration se propose de déclarer les actionnaires en demeure déchus de leurs droits de souscripteurs ou de leur réclamer l’exécution de la clause pénale prévue par les statuts, il doit publier un appel de versements dans la Feuille officielle suisse du commerce et, au surplus, en la forme prévue par les statuts, en leur impartissant un nouveau délai de 30 jours au moins à compter de la publication.[^482] La déchéance ne peut être prononcée et l’application de la clause pénale ne peut être exigée que si l’actionnaire ne paie pas non plus dans le nouveau délai.
+<sup>1</sup> Si le conseil d’administration se propose de déclarer les actionnaires en demeure déchus de leurs droits de souscripteurs ou de leur réclamer l’exécution de la clause pénale prévue par les statuts, il doit publier un appel de versements dans la Feuille officielle suisse du commerce et, au surplus, en la forme prévue par les statuts, en leur impartissant un nouveau délai de 30 jours au moins à compter de la publication.[^483] La déchéance ne peut être prononcée et l’application de la clause pénale ne peut être exigée que si l’actionnaire ne paie pas non plus dans le nouveau délai.
 
 <sup>2</sup> Pour les titres nominatifs, la sommation a lieu par un avis adressé sous pli recommandé aux actionnaires inscrits sur le registre des actions. Dans ce cas, le nouveau délai court à partir de la réception de l’avis.
 
@@ -9259,7 +9259,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 ##### II. Actions nominatives
 
-###### Art. 684[^483]
+###### Art. 684[^484]
 
 <sup>1</sup> Sauf disposition contraire de la loi ou des statuts, les actions nominatives sont librement transmissibles.
 
@@ -9267,7 +9267,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 ##### III. Sociétés surendettées sans activité commerciale ni actifs
 
-###### Art. 684a[^484]
+###### Art. 684a[^485]
 
 <sup>1</sup> Le transfert d’actions est nul si la société n’a plus d’activité commerciale ni d’actifs réalisables et si elle est surendettée.
 
@@ -9279,7 +9279,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 ##### I. Restriction légale
 
-###### Art. 685[^485]
+###### Art. 685[^486]
 
 <sup>1</sup> Les actions nominatives qui ne sont pas intégralement libérées ne peuvent être transférées qu’avec l’approbation de la société, sauf s’il s’agit d’actions acquises par succession, partage successoral, en vertu du régime matrimonial ou dans une procédure d’exécution forcée.
 
@@ -9289,7 +9289,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 ##### 1. Principes
 
-###### Art. 685a[^486]
+###### Art. 685a[^487]
 
 <sup>1</sup> Les statuts peuvent prescrire que le transfert des actions nominatives est subordonné à l’approbation de la société.
 
@@ -9301,7 +9301,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 ##### a. Motifs de refus
 
-###### Art. 685b[^487]
+###### Art. 685b[^488]
 
 <sup>1</sup> La société peut refuser son approbation en invoquant un juste motif prévu par les statuts ou en offrant à l’aliénateur de reprendre les actions pour son propre compte, pour le compte d’autres actionnaires ou pour celui de tiers, à leur valeur réelle au moment de la requête.
 
@@ -9319,7 +9319,7 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 ##### b. Effets
 
-###### Art. 685c[^488]
+###### Art. 685c[^489]
 
 <sup>1</sup> Tant que l’approbation nécessaire au transfert des actions n’est pas donnée, la propriété des actions et tous les droits en découlant restent à l’aliénateur.
 
@@ -9331,23 +9331,23 @@ Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’
 
 ##### a. Conditions de refus
 
-###### Art. 685d[^489]
+###### Art. 685d[^490]
 
 <sup>1</sup> La société ne peut refuser comme actionnaire l’acquéreur d’actions nominatives cotées en bourse que si les statuts prévoient une limite en pour-cent des actions nominatives jusqu’à laquelle un acquéreur doit être reconnu comme actionnaire, et que cette limite est dépassée.
 
-<sup>2</sup> La société peut en outre refuser un acquéreur lorsque, malgré sa demande, celui-ci n’a pas déclaré expressément qu’il a acquis les actions en son propre nom et pour son propre compte, qu’aucun contrat sur la reprise ou la restitution desdites actions n’a été conclu et qu’il supporte le risque économique lié aux actions. Elle ne peut pas refuser l’inscription au seul motif que la demande a été déposée par la banque de l’acquéreur.[^490]
+<sup>2</sup> La société peut en outre refuser un acquéreur lorsque, malgré sa demande, celui-ci n’a pas déclaré expressément qu’il a acquis les actions en son propre nom et pour son propre compte, qu’aucun contrat sur la reprise ou la restitution desdites actions n’a été conclu et qu’il supporte le risque économique lié aux actions. Elle ne peut pas refuser l’inscription au seul motif que la demande a été déposée par la banque de l’acquéreur.[^491]
 
-<sup>3</sup> Si des actions nominatives cotées[^491] en bourse ont été acquises par succession, partage successoral ou en vertu du régime matrimonial, l’acquéreur ne peut pas être refusé comme actionnaire.
+<sup>3</sup> Si des actions nominatives cotées[^492] en bourse ont été acquises par succession, partage successoral ou en vertu du régime matrimonial, l’acquéreur ne peut pas être refusé comme actionnaire.
 
 ##### b. Obligation d’annoncer
 
-###### Art. 685e[^492]
+###### Art. 685e[^493]
 
 Si des actions nominatives cotées en bourse sont vendues en bourse, la banque de l’aliénateur annonce immédiatement à la société le nom du vendeur et le nombre d’actions vendues.
 
 ##### c. Transfert du droit
 
-###### Art. 685f[^493]
+###### Art. 685f[^494]
 
 <sup>1</sup> Si des actions nominatives cotées en bourse sont acquises en bourse, les droits passent à l’acquéreur du fait de leur transfert. Si des actions nominatives cotées en bourse sont acquises hors bourse, les droits passent à l’acquéreur dès que celui-ci a déposé auprès de la société une demande de reconnaissance comme actionnaire.
 
@@ -9359,7 +9359,7 @@ Si des actions nominatives cotées en bourse sont vendues en bourse, la banque d
 
 ##### d. Délai de refus
 
-###### Art. 685g[^494]
+###### Art. 685g[^495]
 
 Si la société ne refuse pas la reconnaissance de l’acquéreur dans les 20 jours, celui-ci est réputé reconnu comme actionnaire.
 
@@ -9367,27 +9367,27 @@ Si la société ne refuse pas la reconnaissance de l’acquéreur dans les 20 jo
 
 ##### a. Inscription
 
-###### Art. 686[^495]
+###### Art. 686[^496]
 
-<sup>1</sup> La société tient un registre des actions, qui mentionne le nom et l’adresse des propriétaires et des usufruitiers d’actions nominatives. Elle tient ce registre de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.[^496]
+<sup>1</sup> La société tient un registre des actions, qui mentionne le nom et l’adresse des propriétaires et des usufruitiers d’actions nominatives. Elle tient ce registre de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.[^497]
 
 <sup>2</sup> L’inscription au registre des actions n’a lieu qu’au vu d’une pièce établissant l’acquisition du titre en propriété ou la constitution d’un usufruit.
 
-<sup>2bis</sup> Les sociétés dont les actions sont cotées en bourse veillent à ce que les détenteurs ou les usufruitiers puissent déposer leur demande d’inscription au registre des actions par voie électronique.[^497]
+<sup>2bis</sup> Les sociétés dont les actions sont cotées en bourse veillent à ce que les détenteurs ou les usufruitiers puissent déposer leur demande d’inscription au registre des actions par voie électronique.[^498]
 
 <sup>3</sup> La société est tenue de porter cette mention sur le titre.
 
 <sup>4</sup> Est considéré comme actionnaire ou usufruitier à l’égard de la société celui qui est inscrit au registre des actions.
 
-<sup>5</sup> Les pièces justificatives de l’inscription doivent être conservées pendant dix ans après la radiation du propriétaire ou de l’usufruitier du registre des actions.[^498]
+<sup>5</sup> Les pièces justificatives de l’inscription doivent être conservées pendant dix ans après la radiation du propriétaire ou de l’usufruitier du registre des actions.[^499]
 
 ##### b. Radiation
 
-###### Art. 686a[^499]
+###### Art. 686a[^500]
 
 La société peut, après avoir entendu la personne concernée, biffer les inscriptions au registre des actions lorsque celles-ci ont été faites sur la base d’informations fausses données par l’acquéreur. Celui-ci doit en être immédiatement informé.
 
-##### 5. Actions nominatives non entièrement libérées<sup>[^500]</sup>
+##### 5. Actions nominatives non entièrement libérées<sup>[^501]</sup>
 
 ###### Art. 687
 
@@ -9415,29 +9415,29 @@ La société peut, après avoir entendu la personne concernée, biffer les inscr
 
 ##### 1. Principe
 
-###### Art. 689[^501]
+###### Art. 689[^502]
 
 <sup>1</sup> Au sein de l’assemblée générale, l’actionnaire exerce ses droits, notamment ceux qui concernent la désignation des organes, l’approbation du rapport de gestion et la décision concernant l’emploi du bénéfice.
 
-<sup>2</sup> …[^502]
+<sup>2</sup> …[^503]
 
 ##### 2. Légitimation à l’égard de la société
 
-###### Art. 689a[^503]
+###### Art. 689a[^504]
 
 <sup>1</sup> Peut exercer les droits sociaux liés à l’action nominative quiconque y est habilité par son inscription au registre des actions ou par les pouvoirs écrits reçus de l’actionnaire.
 
-<sup>2</sup> Peut exercer les droits sociaux liés à l’action au porteur quiconque y est habilité comme possesseur en tant qu’il produit l’action. Seul celui qui communique son nom et son lieu de domicile lors de sa participation à l’assemblée générale peut exercer le droit de vote.[^504]
+<sup>2</sup> Peut exercer les droits sociaux liés à l’action au porteur quiconque y est habilité comme possesseur en tant qu’il produit l’action. Seul celui qui communique son nom et son lieu de domicile lors de sa participation à l’assemblée générale peut exercer le droit de vote.[^505]
 
-<sup>3</sup> Le possesseur d’une action au porteur mise en gage, déposée ou prêtée, ne peut exercer les droits sociaux que si l’actionnaire l’y a habilité par écrit.[^505]
+<sup>3</sup> Le possesseur d’une action au porteur mise en gage, déposée ou prêtée, ne peut exercer les droits sociaux que si l’actionnaire l’y a habilité par écrit.[^506]
 
-<sup>4</sup> Sauf disposition contraire des statuts, le conseil d’administration peut autoriser d’autres formes de légitimation à l’égard de la société.[^506]
+<sup>4</sup> Sauf disposition contraire des statuts, le conseil d’administration peut autoriser d’autres formes de légitimation à l’égard de la société.[^507]
 
 ##### 3. Représentation de l’actionnaire
 
 ##### a. En général
 
-###### Art. 689b[^507]
+###### Art. 689b[^508]
 
 <sup>1</sup> L’actionnaire peut exercer ses droits sociaux, en particulier son droit de vote, par l’intermédiaire d’un représentant de son choix.
 
@@ -9451,7 +9451,7 @@ La société peut, après avoir entendu la personne concernée, biffer les inscr
 
 ##### b. Représentant indépendant dans les sociétés dont les actions sont cotées en bourse
 
-###### Art. 689c[^508]
+###### Art. 689c[^509]
 
 <sup>1</sup> Si les actions de la société sont cotées en bourse, l’assemblée générale élit le représentant indépendant. La durée des fonctions s’achève à la fin de l’assemblée générale ordinaire suivante. La réélection est possible.
 
@@ -9472,7 +9472,7 @@ Le conseil d’administration s’assure que les actionnaires ont notamment la p
 
 ##### c. Représentant indépendant et représentation par un membre d’un organe de la société dans les sociétés dont les actions ne sont pas cotées en bourse
 
-###### Art. 689d[^509]
+###### Art. 689d[^510]
 
 <sup>1</sup> Les statuts d’une société dont les actions ne sont pas cotées en bourse peuvent disposer qu’un actionnaire ne peut être représenté à l’assemblée générale que par un autre actionnaire.
 
@@ -9484,23 +9484,23 @@ Le conseil d’administration s’assure que les actionnaires ont notamment la p
 
 ##### d. Représentant dépositaire dans les sociétés dont les actions ne sont pas cotées en bourse
 
-###### Art. 689e[^510]
+###### Art. 689e[^511]
 
 <sup>1</sup> Le représentant dépositaire demande avant chaque assemblée générale des instructions au déposant en vue de l’exercice des droits de vote liés à des actions non côtées en bourse.
 
 <sup>2</sup> Si les instructions ne sont pas données à temps, le représentant dépositaire exerce le droit de vote conformément aux instructions générales du déposant; à défaut de celles-ci, il s’abstient.
 
-<sup>3</sup> Sont considérés comme représentants dépositaires les établissements soumis à la loi du 8 novembre 1934 sur les banques[^511] et les établissements financiers au sens de la loi fédérale du 15 juin 2018 sur les établissements financiers[^512].
+<sup>3</sup> Sont considérés comme représentants dépositaires les établissements soumis à la loi du 8 novembre 1934 sur les banques[^512] et les établissements financiers au sens de la loi fédérale du 15 juin 2018 sur les établissements financiers[^513].
 
 ##### e. Communication
 
-###### Art. 689f[^513]
+###### Art. 689f[^514]
 
 <sup>1</sup> Les représentants indépendants, les représentations par un membre d’un organe de la société et les représentants dépositaires communiquent à la société le nombre, l’espèce, la valeur nominale et la catégorie des actions qu’ils représentent. S’ils ne le font pas, les décisions de l’assemblée générale sont annulables aux mêmes conditions qu’en cas de participation sans droit à l’assemblée générale (art. 691).
 
 <sup>2</sup> Le président communique ces informations à l’assemblée générale globalement pour chaque mode de représentation. Si, malgré la demande d’un actionnaire, il ne le fait pas, tout actionnaire peut attaquer les décisions de l’assemblée générale en actionnant la société.
 
-##### 4. S’il y a plusieurs ayants droit<sup>[^514]</sup>
+##### 4. S’il y a plusieurs ayants droit<sup>[^515]</sup>
 
 ###### Art. 690
 
@@ -9516,7 +9516,7 @@ Le conseil d’administration s’assure que les actionnaires ont notamment la p
 
 <sup>2</sup> Tout actionnaire peut protester auprès du conseil d’administration contre une participation illicite à l’assemblée générale ou faire inscrire son opposition au procès-verbal de l’assemblée.
 
-<sup>2bis</sup> Les membres du conseil d’administration et de la direction ont le droit de prendre part à l’assemblée générale.[^515]
+<sup>2bis</sup> Les membres du conseil d’administration et de la direction ont le droit de prendre part à l’assemblée générale.[^516]
 
 <sup>3</sup> Lorsque des personnes qui n’ont pas le droit de participer à l’assemblée générale coopèrent à l’une de ses décisions, chaque actionnaire peut l’attaquer en justice, même faute de toute protestation préalable, à moins que la preuve ne soit faite que cette coopération n’a exercé aucune influence sur la décision prise.
 
@@ -9530,7 +9530,7 @@ Le conseil d’administration s’assure que les actionnaires ont notamment la p
 
 <sup>2</sup> Chaque actionnaire a droit à une voix au moins, même s’il ne possède qu’une action. La société peut toutefois limiter, dans les statuts, le nombre de voix attribué au porteur de plusieurs actions.
 
-<sup>3</sup> …[^516]
+<sup>3</sup> …[^517]
 
 ##### 2. Actions à droit de vote privilégié
 
@@ -9538,7 +9538,7 @@ Le conseil d’administration s’assure que les actionnaires ont notamment la p
 
 <sup>1</sup> Les statuts peuvent déclarer que le droit de vote sera exercé proportionnellement au nombre des actions de chaque actionnaire sans égard à leur valeur nominale, de telle sorte que chaque action donne droit à une voix.
 
-<sup>2</sup> Dans ce cas, des actions de valeur nominale inférieure à d’autres actions de la société ne peuvent être émises que comme actions nominatives et doivent être intégralement libérées. La valeur nominale des autres actions ne peut pas être plus de dix fois supérieure à celle des actions à droit de vote privilégié.[^517]
+<sup>2</sup> Dans ce cas, des actions de valeur nominale inférieure à d’autres actions de la société ne peuvent être émises que comme actions nominatives et doivent être intégralement libérées. La valeur nominale des autres actions ne peut pas être plus de dix fois supérieure à celle des actions à droit de vote privilégié.[^518]
 
 <sup>3</sup>
 
@@ -9546,8 +9546,8 @@ La détermination du droit de vote proportionnellement au nombre d’actions ne 
 
 - 1. désigner l’organe de révision;
 - 2. désigner les experts chargés de vérifier tout ou une partie de la gestion;
-- 3.[^518] décider d’instituer un examen spécial;
-- 4. décider l’ouverture d’une action en responsabilité.[^519]
+- 3.[^519] décider d’instituer un examen spécial;
+- 4. décider l’ouverture d’une action en responsabilité.[^520]
 
 ##### 3. Naissance du droit de vote
 
@@ -9561,15 +9561,15 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 <sup>1</sup> Les personnes qui ont coopéré d’une manière quelconque à la gestion des affaires sociales ne peuvent prendre part aux décisions qui donnent ou refusent décharge au conseil d’administration.
 
-<sup>2</sup> …[^520]
+<sup>2</sup> …[^521]
 
-###### Art. 696[^521]
+###### Art. 696[^522]
 
 ##### IV. Droit aux renseignements et à la consultation
 
 ##### 1. Renseignements
 
-###### Art. 697[^522]
+###### Art. 697[^523]
 
 <sup>1</sup> Lors de l’assemblée générale, tout actionnaire peut demander des renseignements au conseil d’administration sur les affaires de la société et à l’organe de révision sur l’exécution et le résultat de sa vérification.
 
@@ -9581,7 +9581,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 ##### 2. Consultation
 
-###### Art. 697a[^523]
+###### Art. 697a[^524]
 
 <sup>1</sup> Les livres et les dossiers peuvent être consultés par des actionnaires représentant ensemble au moins 5 % du capital-actions ou des voix.
 
@@ -9591,7 +9591,7 @@ Le droit de vote prend naissance dès que le versement fixé par la loi ou les s
 
 ##### 3. Refus de la demande de renseignements ou de consultation
 
-###### Art. 697b[^524]
+###### Art. 697b[^525]
 
 Si les actionnaires se sont vu refuser les renseignements ou la consultation, ou ont été empêchés d’exercer ces droits, totalement ou partiellement, ils peuvent, dans un délai de 30 jours, demander au tribunal d’ordonner à la société de fournir les renseignements ou d’accorder le droit de consultation.
 
@@ -9599,7 +9599,7 @@ Si les actionnaires se sont vu refuser les renseignements ou la consultation, ou
 
 ##### 1. Avec l’accord de l’assemblée générale
 
-###### Art. 697c[^525]
+###### Art. 697c[^526]
 
 <sup>1</sup> Tout actionnaire qui a déjà exercé son droit à être renseigné ou son droit de consultation peut proposer à l’assemblée générale de faire examiner par des experts indépendants des faits déterminés si cela est nécessaire à l’exercice de ses droits.
 
@@ -9607,7 +9607,7 @@ Si les actionnaires se sont vu refuser les renseignements ou la consultation, ou
 
 ##### 2. En cas de refus de l’assemblée générale
 
-###### Art. 697d[^526]
+###### Art. 697d[^527]
 
 <sup>1</sup>
 
@@ -9622,7 +9622,7 @@ Si l’assemblée générale ne donne pas suite à la proposition, des actionnai
 
 ##### 3. Procédure judiciaire
 
-###### Art. 697e[^527]
+###### Art. 697e[^528]
 
 <sup>1</sup> Le tribunal statue après avoir entendu la société et l’actionnaire qui a requis l’examen spécial lors de l’assemblée générale.
 
@@ -9630,7 +9630,7 @@ Si l’assemblée générale ne donne pas suite à la proposition, des actionnai
 
 ##### 4. Déroulement de l’examen spécial
 
-###### Art. 697f[^528]
+###### Art. 697f[^529]
 
 <sup>1</sup> L’examen spécial doit être effectué dans un délai utile sans perturber inutilement la marche des affaires.
 
@@ -9642,7 +9642,7 @@ Si l’assemblée générale ne donne pas suite à la proposition, des actionnai
 
 ##### 5. Rapport
 
-###### Art. 697g[^529]
+###### Art. 697g[^530]
 
 <sup>1</sup> Les experts rendent compte par écrit du résultat de leur examen de manière détaillée. Lorsque l’examen spécial a été ordonné par un tribunal, les experts soumettent leur rapport au tribunal.
 
@@ -9652,7 +9652,7 @@ Si l’assemblée générale ne donne pas suite à la proposition, des actionnai
 
 ##### 6. Délibération et communication
 
-###### Art. 697h[^530]
+###### Art. 697h[^531]
 
 <sup>1</sup> Le conseil d’administration soumet le rapport des experts ainsi que son avis et celui des requérants à l’assemblée générale suivante.
 
@@ -9660,63 +9660,29 @@ Si l’assemblée générale ne donne pas suite à la proposition, des actionnai
 
 ##### 7. Coûts de l’examen spécial
 
-###### Art. 697h<sup>bis</sup> [^531]
+###### Art. 697h<sup>bis</sup> [^532]
 
 <sup>1</sup> Les coûts induits par l’examen spécial sont à la charge de la société. Celle-ci est tenue de procéder aux éventuelles avances de frais.
 
 <sup>2</sup> Si des circonstances particulières le justifient, le tribunal peut mettre tout ou partie des frais à la charge des requérants.
 
-###### Art. 697i[^532]
+###### Art. 697i[^533]
 
-#### K. Obligation d’annoncer de l’actionnaire
+#### K. …
 
-##### I. Annonce de l’ayant droit économique des actions
+###### Art. 697j[^534]
 
-###### Art. 697j[^533]
+###### Art. 697k[^535]
 
-<sup>1</sup> Quiconque acquiert, seul ou de concert avec un tiers, des actions d’une société dont les droits de participation ne sont pas cotés en bourse et dont la participation, à la suite de cette opération, atteint ou dépasse le seuil de 25 % du capital-actions ou des droits de vote, est tenu d’annoncer dans un délai d’un mois à la société le prénom, le nom et l’adresse de la personne physique pour le compte de laquelle il agit en dernier lieu (ayant droit économique).
-
-<sup>2</sup> Si l’actionnaire est une personne morale ou une société de personnes, chaque personne physique qui contrôle l’actionnaire en application par analogie de l’art. 963, al. 2, doit être annoncée comme étant l’ayant droit économique. S’il n’y a pas d’ayant droit économique, l’actionnaire est tenu d’en informer la société.
-
-<sup>3</sup> Si l’actionnaire est une société de capitaux dont les droits de participation sont cotés en bourse ou s’il contrôle une telle société ou est contrôlé par elle au sens de l’art. 963, al. 2, il doit annoncer uniquement ce fait ainsi que la raison sociale et le siège de la société de capitaux.
-
-<sup>4</sup> L’actionnaire est tenu de communiquer à la société dans un délai de trois mois toute modification du prénom, du nom ou de l’adresse de l’ayant droit économique.
-
-<sup>5</sup> N’est pas soumise à l’obligation d’annoncer l’acquisition d’actions émises sous forme de titres intermédiés et déposées auprès d’un dépositaire en Suisse ou inscrites au registre principal. La société désigne le dépositaire.
-
-###### Art. 697k[^534]
-
-##### II. Liste des ayants droit économiques
-
-###### Art. 697l[^535]
-
-<sup>1</sup> La société tient une liste des ayants droit économiques qui lui ont été annoncés.
-
-<sup>2</sup> Cette liste mentionne le prénom et le nom ainsi que l’adresse des ayants droit économiques.
-
-<sup>3</sup> Les pièces justificatives de l’annonce au sens de l’art. 697*j* doivent être conservées pendant dix ans après la radiation de la personne de la liste.
-
-<sup>4</sup> La liste doit être tenue de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.
-
-##### III. Non-respect des obligations d’annoncer[^536]
-
-###### Art. 697m[^537]
-
-<sup>1</sup> L’actionnaire ne peut pas exercer les droits sociaux liés aux actions dont l’acquisition est soumise aux obligations d’annoncer tant qu’il ne s’est pas conformé à ces dernières.
-
-<sup>2</sup> Il ne peut faire valoir les droits patrimoniaux liés à ses actions qu’une fois qu’il s’est conformé à ses obligations d’annoncer.
-
-<sup>3</sup> Si l’actionnaire omet de se conformer à ses obligations d’annoncer dans un délai d’un mois à compter de l’acquisition de l’action, ses droits patrimoniaux s’éteignent. S’il répare cette omission à une date ultérieure, il peut faire valoir les droits patrimoniaux qui naissent à compter de cette date.
-
-<sup>4</sup> Le conseil d’administration s’assure qu’aucun actionnaire n’exerce ses droits en violation de ses obligations d’annoncer.
+###### Art. 697l et 697m[^536]
 
 #### L. Tribunal arbitral
 
-###### Art. 697n[^538]
+###### Art. 697n[^537]
 
 <sup>1</sup> Les statuts peuvent prévoir que les différends relevant du droit des sociétés sont tranchés par un tribunal arbitral sis en Suisse. Sauf disposition contraire des statuts, la société, ses organes, les membres des organes et les actionnaires sont liés par la clause d’arbitrage.
 
-<sup>2</sup> La procédure arbitrale est régie par la 3<sup>e</sup> partie du code de procédure civile[^539]; le chapitre 12 de la loi fédérale du 18 décembre 1987 sur le droit international privé[^540] n’est pas applicable.
+<sup>2</sup> La procédure arbitrale est régie par la 3<sup>e</sup> partie du code de procédure civile[^538]; le chapitre 12 de la loi fédérale du 18 décembre 1987 sur le droit international privé[^539] n’est pas applicable.
 
 <sup>3</sup> Les statuts peuvent régler les modalités, notamment par le biais d’un renvoi à un règlement d’arbitrage. Ils veillent à ce que les personnes qui peuvent être directement concernées par les effets juridiques de la sentence arbitrale soient informées de l’introduction et de la conclusion de la procédure et puissent participer à la constitution du tribunal arbitral et à la procédure en tant qu’intervenants.
 
@@ -9732,17 +9698,17 @@ Si l’assemblée générale ne donne pas suite à la proposition, des actionnai
 
 <sup>2</sup>
 
-Elle a le droit intransmissible:[^541]
+Elle a le droit intransmissible:[^540]
 
 - 1. d’adopter et de modifier les statuts;
 - 2. de nommer les membres du conseil d’administration et de l’organe de révision;
-- 3.[^542] d’approuver le rapport annuel et les comptes consolidés;
+- 3.[^541] d’approuver le rapport annuel et les comptes consolidés;
 - 4. d’approuver les comptes annuels et de déterminer l’emploi du bénéfice résultant du bilan, en particulier de fixer le dividende et les tantièmes;
-- 5.[^543] de fixer le dividende intermédiaire et d’approuver les comptes intermédiaires nécessaires à cet effet;
-- 6.[^544] de décider du remboursement de la réserve légale issue du capital;
-- 7.[^545] de donner décharge aux membres du conseil d’administration;
-- 8.[^546] de procéder à la décotation des titres de participation de la société;
-- 9.[^547] de prendre toutes les décisions qui lui sont réservées par la loi ou les statuts.[^548]
+- 5.[^542] de fixer le dividende intermédiaire et d’approuver les comptes intermédiaires nécessaires à cet effet;
+- 6.[^543] de décider du remboursement de la réserve légale issue du capital;
+- 7.[^544] de donner décharge aux membres du conseil d’administration;
+- 8.[^545] de procéder à la décotation des titres de participation de la société;
+- 9.[^546] de prendre toutes les décisions qui lui sont réservées par la loi ou les statuts.[^547]
 
 <sup>3</sup>
 
@@ -9751,13 +9717,13 @@ Lorsque les actions de la société sont cotées en bourse, l’assemblée gén�
 - 1. d’élire le président du conseil d’administration;
 - 2. d’élire les membres du comité de rémunération;
 - 3. d’élire le représentant indépendant;
-- 4. de voter les rémunérations du conseil d’administration, de la direction et du conseil consultatif.[^549]
+- 4. de voter les rémunérations du conseil d’administration, de la direction et du conseil consultatif.[^548]
 
 ##### II. Convocation et déroulement de l’assemblée générale
 
 ##### 1. Mode de convocation
 
-###### Art. 699[^550]
+###### Art. 699[^549]
 
 <sup>1</sup> L’assemblée générale est convoquée par le conseil d’administration et, au besoin, par l’organe de révision. Elle peut également être convoquée par les liquidateurs et les représentants des obligataires.
 
@@ -9776,7 +9742,7 @@ Des actionnaires peuvent requérir la convocation de l’assemblée générale s
 
 ##### 2. Communication du rapport de gestion
 
-###### Art. 699a[^551]
+###### Art. 699a[^550]
 
 <sup>1</sup> Au moins 20 jours avant l’assemblée générale, le rapport de gestion et les rapports de révision sont rendus accessibles aux actionnaires. Si les documents ne sont pas accessibles électroniquement, tout actionnaire peut exiger qu’ils lui soient délivrés à temps.
 
@@ -9784,7 +9750,7 @@ Des actionnaires peuvent requérir la convocation de l’assemblée générale s
 
 ##### 3. Droit à l’inscription d’un objet à l’ordre du jour et droit de proposition
 
-###### Art. 699b[^552]
+###### Art. 699b[^551]
 
 <sup>1</sup>
 
@@ -9803,7 +9769,7 @@ Des actionnaires peuvent demander l’inscription d’un objet à l’ordre du j
 
 ##### 4. Contenu de la convocation
 
-###### Art. 700[^553]
+###### Art. 700[^552]
 
 <sup>1</sup> Le conseil d’administration communique aux actionnaires la convocation à l’assemblée générale au moins 20 jours avant la date à laquelle elle doit avoir lieu.
 
@@ -9823,7 +9789,7 @@ Sont mentionnés dans la convocation:
 
 ##### 5. Réunion de tous les actionnaires et approbation donnée à une proposition
 
-###### Art. 701[^554]
+###### Art. 701[^553]
 
 <sup>1</sup> Les propriétaires ou les représentants de la totalité des actions peuvent, s’il n’y a pas d’opposition, tenir une assemblée générale sans observer les prescriptions régissant la convocation.
 
@@ -9835,7 +9801,7 @@ Sont mentionnés dans la convocation:
 
 ##### a. En général
 
-###### Art. 701a[^555]
+###### Art. 701a[^554]
 
 <sup>1</sup> Le conseil d’administration décide du lieu où se tient l’assemblée générale.
 
@@ -9845,7 +9811,7 @@ Sont mentionnés dans la convocation:
 
 ##### b. À l’étranger
 
-###### Art. 701b[^556]
+###### Art. 701b[^555]
 
 <sup>1</sup> L’assemblée générale peut se tenir à l’étranger si les statuts le prévoient et si le conseil d’administration désigne un représentant indépendant dans la convocation.
 
@@ -9855,13 +9821,13 @@ Sont mentionnés dans la convocation:
 
 ##### a. Exercice des droits des actionnaires
 
-###### Art. 701c[^557]
+###### Art. 701c[^556]
 
 Le conseil d’administration peut autoriser les actionnaires qui ne sont pas présents au lieu où se tient l’assemblée générale à exercer leurs droits par voie électronique.
 
 ##### b. Assemblée générale virtuelle
 
-###### Art. 701d[^558]
+###### Art. 701d[^557]
 
 <sup>1</sup> L’assemblée générale peut se tenir sous forme électronique et sans lieu de réunion physique si les statuts le prévoient et que le conseil d’administration désigne dans la convocation un représentant indépendant.
 
@@ -9869,7 +9835,7 @@ Le conseil d’administration peut autoriser les actionnaires qui ne sont pas pr
 
 ##### c. Conditions du recours aux médias électroniques
 
-###### Art. 701e[^559]
+###### Art. 701e[^558]
 
 <sup>1</sup> Le conseil d’administration règle le recours aux médias électroniques.
 
@@ -9884,7 +9850,7 @@ Il s’assure que:
 
 ##### d. Problèmes techniques
 
-###### Art. 701f[^560]
+###### Art. 701f[^559]
 
 <sup>1</sup> Si l’assemblée générale ne se déroule pas conformément aux prescriptions en raison de problèmes techniques, elle doit être convoquée à nouveau.
 
@@ -9892,7 +9858,7 @@ Il s’assure que:
 
 ##### III. Mesures préparatoires; procès-verbal
 
-###### Art. 702[^561]
+###### Art. 702[^560]
 
 <sup>1</sup> Le conseil d’administration prend les mesures nécessaires pour constater le droit de vote des actionnaires.
 
@@ -9905,17 +9871,17 @@ Il veille à la rédaction du procès-verbal. Celui-ci mentionne:
 - 3. les décisions et le résultat des élections;
 - 4. les demandes de renseignement formulées lors de l’assemblée générale et les réponses données;
 - 5. les déclarations dont les actionnaires demandent l’inscription;
-- 6. les problèmes techniques significatifs survenus durant l’assemblée générale.[^562]
+- 6. les problèmes techniques significatifs survenus durant l’assemblée générale.[^561]
 
-<sup>3</sup> Le procès-verbal est signé par la personne qui l’a rédigé et par le président de l’assemblée générale.[^563]
+<sup>3</sup> Le procès-verbal est signé par la personne qui l’a rédigé et par le président de l’assemblée générale.[^562]
 
-<sup>4</sup> Tout actionnaire peut exiger que le procès-verbal soit mis à sa disposition dans les 30 jours qui suivent l’assemblée générale.[^564]
+<sup>4</sup> Tout actionnaire peut exiger que le procès-verbal soit mis à sa disposition dans les 30 jours qui suivent l’assemblée générale.[^563]
 
-<sup>5</sup> Dans les sociétés dont les actions sont cotées en bourse, les décisions et le résultat des élections, avec indication de la répartition exacte des voix, sont accessibles par voie électronique dans les 15 jours qui suivent l’assemblée générale.[^565]
+<sup>5</sup> Dans les sociétés dont les actions sont cotées en bourse, les décisions et le résultat des élections, avec indication de la répartition exacte des voix, sont accessibles par voie électronique dans les 15 jours qui suivent l’assemblée générale.[^564]
 
 ##### IV. Droit des membres du conseil d’administration et de la direction de s’exprimer; droit du conseil d’administration de faire des propositions
 
-###### Art. 702a[^566]
+###### Art. 702a[^565]
 
 <sup>1</sup> Les membres du conseil d’administration et de la direction qui participent à l’assemblée générale ont le droit de s’exprimer sur les objets portés à l’ordre du jour.
 
@@ -9925,7 +9891,7 @@ Il veille à la rédaction du procès-verbal. Celui-ci mentionne:
 
 ##### 1. En général
 
-###### Art. 703[^567]
+###### Art. 703[^566]
 
 <sup>1</sup> Si la loi ou les statuts n’en disposent pas autrement, l’assemblée générale prend ses décisions et procède aux élections à la majorité des voix attribuées aux actions représentées.
 
@@ -9933,7 +9899,7 @@ Il veille à la rédaction du procès-verbal. Celui-ci mentionne:
 
 ##### 2. Décisions importantes
 
-###### Art. 704[^568]
+###### Art. 704[^567]
 
 <sup>1</sup>
 
@@ -9943,7 +9909,7 @@ Une décision de l’assemblée générale recueillant au moins les deux tiers d
 - 2. pour la réunion d’actions, pour autant que le consentement de tous les actionnaires concernés ne soit pas requis;
 - 3. pour l’augmentation du capital-actions au moyen des fonds propres, contre apport en nature ou par compensation, et pour l’attribution d’avantages particuliers;
 - 4. pour la limitation ou la suppression du droit de souscription préférentiel;
-- 5. pour la création d’un capital conditionnel, l’institution d’une marge de fluctuation du capital ou la constitution d’un capital de réserve au sens de l’art. 12 de la loi du 8 novembre 1934 sur les banques[^569];
+- 5. pour la création d’un capital conditionnel, l’institution d’une marge de fluctuation du capital ou la constitution d’un capital de réserve au sens de l’art. 12 de la loi du 8 novembre 1934 sur les banques[^568];
 - 6. pour la transformation de bons de participation en actions;
 - 7. pour la restriction de la transmissibilité des actions nominatives;
 - 8. pour l’introduction d’actions à droit de vote privilégié;
@@ -9954,35 +9920,35 @@ Une décision de l’assemblée générale recueillant au moins les deux tiers d
 - 13. pour le transfert du siège de la société;
 - 14. pour l’introduction d’une clause d’arbitrage dans les statuts;
 - 15. pour la renonciation à la désignation d’un représentant indépendant en vue de la tenue d’une assemblée générale virtuelle dans les sociétés dont les actions ne sont pas cotées en bourse;
-- 16. pour la dissolution de la société.[^570]
+- 16. pour la dissolution de la société.[^569]
 
-<sup>2</sup> Les dispositions statutaires qui prévoient pour la prise de certaines décisions une majorité plus forte que celle requise par la loi ne peuvent être adoptées, modifiées ou abrogées qu’à la majorité prévue.[^571]
+<sup>2</sup> Les dispositions statutaires qui prévoient pour la prise de certaines décisions une majorité plus forte que celle requise par la loi ne peuvent être adoptées, modifiées ou abrogées qu’à la majorité prévue.[^570]
 
 <sup>3</sup> Les titulaires d’actions nominatives qui n’ont pas adhéré à une décision ayant pour objet la transformation du but social ou l’introduction d’actions à droit de vote privilégié ne sont pas liés par les restrictions statutaires de la transmissibilité des actions pendant un délai de six mois à compter de la publication de cette décision dans la *Feuille officielle suisse du commerce.*
 
 ##### 3. Conversion d’actions au porteur en actions nominatives
 
-###### Art. 704a[^572]
+###### Art. 704a[^571]
 
 L’assemblée générale peut décider, à la majorité des voix exprimées, de convertir des actions au porteur en actions nominatives. Les statuts ne doivent pas durcir les conditions de la conversion.
 
 ##### 4. Inscription des objets à l’ordre du jour
 
-###### Art. 704b[^573]
+###### Art. 704b[^572]
 
 Aucune décision ne peut être prise sur des objets qui n’ont pas été dûment portés à l’ordre du jour, sauf sur les propositions de convocation d’une assemblée générale extraordinaire, d’institution d’un examen spécial ou de désignation d’un organe de révision.
 
-##### VI. Droit de révocation<sup>[^574]</sup>
+##### VI. Droit de révocation<sup>[^573]</sup>
 
 ###### Art. 705
 
-<sup>1</sup> L’assemblée générale peut révoquer toutes les personnes qu’elle a élues.[^575]
+<sup>1</sup> L’assemblée générale peut révoquer toutes les personnes qu’elle a élues.[^574]
 
 <sup>2</sup> Demeure réservée l’action en dommages-intérêts des personnes révoquées.
 
 ##### VII. Droit d’attaquer les décisions de l’assemblée générale
 
-##### 1. Qualité pour agir et motifs <sup>[^576]</sup>
+##### 1. Qualité pour agir et motifs <sup>[^575]</sup>
 
 ###### Art. 706
 
@@ -9995,25 +9961,25 @@ Sont en particulier annulables les décisions qui:
 - 1. suppriment ou limitent les droits des actionnaires en violation de la loi ou des statuts;
 - 2. suppriment ou limitent les droits des actionnaires d’une manière non fondée;
 - 3. entraînent pour les actionnaires une inégalité de traitement ou un préjudice non justifiés par le but de la société;
-- 4. suppriment le but lucratif de la société sans l’accord de tous les actionnaires.[^577]
+- 4. suppriment le but lucratif de la société sans l’accord de tous les actionnaires.[^576]
 
-<sup>3 et <sup>4</sup></sup> …[^578]
+<sup>3 et <sup>4</sup></sup> …[^577]
 
 <sup>5</sup> Le jugement qui annule une décision de l’assemblée générale est opposable à tous les actionnaires, et chacun d’eux peut s’en prévaloir.
 
 ##### 2. Procédure
 
-###### Art. 706a[^579]
+###### Art. 706a[^578]
 
 <sup>1</sup> L’action s’éteint si elle n’est pas exercée au plus tard dans les deux mois qui suivent l’assemblée générale.
 
 <sup>2</sup> Si l’action est intentée par le conseil d’administration, le tribunal désigne un représentant de la société.
 
-<sup>3</sup> … [^580]
+<sup>3</sup> … [^579]
 
-##### VIII. Nullité<sup>[^581]</sup>
+##### VIII. Nullité<sup>[^580]</sup>
 
-###### Art. 706b[^582]
+###### Art. 706b[^581]
 
 Sont nulles en particulier les décisions de l’assemblée générale qui:
 
@@ -10021,25 +9987,25 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 - 2. restreignent les droits de contrôle des actionnaires davantage que ne le permet la loi ou
 - 3. négligent les structures de base de la société anonyme ou portent atteinte aux dispositions de protection du capital.
 
-#### B. Conseil d’administration[^583]
+#### B. Conseil d’administration[^582]
 
 ##### I. En général
 
-##### 1. Éligibilité<sup>[^584]</sup>
+##### 1. Éligibilité<sup>[^583]</sup>
 
 ###### Art. 707
 
-<sup>1</sup> Le conseil d’administration de la société se compose d’un ou de plusieurs membres.[^585]
+<sup>1</sup> Le conseil d’administration de la société se compose d’un ou de plusieurs membres.[^584]
 
-<sup>2</sup> …[^586]
+<sup>2</sup> …[^585]
 
-<sup>3</sup> Lorsqu’une personne morale ou une société commerciale est membre de la société, elle ne peut avoir la qualité de membre du conseil d’administration[^587], mais ses représentants sont éligibles en son lieu et place.
+<sup>3</sup> Lorsqu’une personne morale ou une société commerciale est membre de la société, elle ne peut avoir la qualité de membre du conseil d’administration[^586], mais ses représentants sont éligibles en son lieu et place.
 
-###### Art. 708[^588]
+###### Art. 708[^587]
 
-##### 2. Représentation de catégories et de groupes d’actionnaires<sup>[^589]</sup>
+##### 2. Représentation de catégories et de groupes d’actionnaires<sup>[^588]</sup>
 
-###### Art. 709[^590]
+###### Art. 709[^589]
 
 <sup>1</sup> S’il y a plusieurs catégories d’actions en ce qui concerne le droit de vote ou les droits patrimoniaux, les statuts assurent à chacune d’elles l’élection d’un représentant au moins au conseil d’administration.
 
@@ -10047,7 +10013,7 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 
 ##### 3. Durée des fonctions
 
-###### Art. 710[^591]
+###### Art. 710[^590]
 
 <sup>1</sup> La durée des fonctions des membres du conseil d’administration d’une société dont les actions sont cotées en bourse s’achève au plus tard à la fin de l’assemblée générale ordinaire suivante. Les membres sont élus individuellement.
 
@@ -10055,13 +10021,13 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 
 <sup>3</sup> La réélection est possible.
 
-###### Art. 711[^592]
+###### Art. 711[^591]
 
 ##### II. Organisation
 
 ##### 1. Président
 
-###### Art. 712[^593]
+###### Art. 712[^592]
 
 <sup>1</sup> L’assemblée générale des sociétés dont les actions sont cotées en bourse élit un président parmi les membres du conseil d’administration. Le mandat du président s’achève au plus tard à la fin de l’assemblée générale ordinaire suivante.
 
@@ -10073,7 +10039,7 @@ Sont nulles en particulier les décisions de l’assemblée générale qui:
 
 ##### 2. Décisions
 
-###### Art. 713[^594]
+###### Art. 713[^593]
 
 <sup>1</sup> Les décisions du conseil d’administration sont prises à la majorité des voix émises. Le président a voix prépondérante, sauf disposition contraire des statuts.
 
@@ -10083,25 +10049,25 @@ Le conseil d’administration peut prendre ses décisions:
 
 - 1. dans le cadre d’une séance avec lieu de réunion;
 - 2. sous une forme électronique par analogie avec les art. 701*c* à 701*e*;
-- 3. par écrit sur papier ou sous forme électronique, à moins qu’une discussion ne soit requise par l’un des membres du conseil d’administration. En cas de décision par voie électronique, aucune signature n’est nécessaire; les décisions écrites divergentes du conseil d’administration sont réservées.[^595]
+- 3. par écrit sur papier ou sous forme électronique, à moins qu’une discussion ne soit requise par l’un des membres du conseil d’administration. En cas de décision par voie électronique, aucune signature n’est nécessaire; les décisions écrites divergentes du conseil d’administration sont réservées.[^594]
 
-<sup>3</sup> Les délibérations et les décisions du conseil d’administration sont consignées dans un procès-verbal; celui-ci est signé par le président et par la personne qui l’a rédigé.[^596]
+<sup>3</sup> Les délibérations et les décisions du conseil d’administration sont consignées dans un procès-verbal; celui-ci est signé par le président et par la personne qui l’a rédigé.[^595]
 
 ##### 3. Décisions nulles
 
-###### Art. 714[^597]
+###### Art. 714[^596]
 
 Les motifs de nullité des décisions de l’assemblée générale s’appliquent par analogie aux décisions du conseil d’administration.
 
 ##### 4. Droit à la convocation
 
-###### Art. 715[^598]
+###### Art. 715[^597]
 
 Chaque membre du conseil d’administration peut exiger du président, en indiquant les motifs, la convocation immédiate du conseil d’administration à une séance.
 
 ##### 5. Droit aux renseignements et à la consultation
 
-###### Art. 715a[^599]
+###### Art. 715a[^598]
 
 <sup>1</sup> Chaque membre du conseil d’administration a le droit d’obtenir des renseignements sur toutes les affaires de la société.
 
@@ -10119,15 +10085,15 @@ Chaque membre du conseil d’administration peut exiger du président, en indiqu
 
 ##### 1. En général
 
-###### Art. 716[^600]
+###### Art. 716[^599]
 
 <sup>1</sup> Le conseil d’administration peut prendre des décisions sur toutes les affaires qui ne sont pas attribuées à l’assemblée générale par la loi ou les statuts.
 
 <sup>2</sup> Il gère les affaires de la société dans la mesure où il n’en a pas délégué la gestion.
 
-##### 2. Attributions intransmissibles[^601]
+##### 2. Attributions intransmissibles[^600]
 
-###### Art. 716a[^602]
+###### Art. 716a[^601]
 
 <sup>1</sup>
 
@@ -10138,15 +10104,15 @@ Le conseil d’administration a les attributions intransmissibles et inaliénabl
 - 3. fixer les principes de la comptabilité et du contrôle financier ainsi que le plan financier pour autant que celui-ci soit nécessaire à la gestion de la société;
 - 4. nommer et révoquer les personnes chargées de la gestion et de la représentation;
 - 5. exercer la haute surveillance sur les personnes chargées de la gestion pour s’assurer notamment qu’elles observent la loi, les statuts, les règlements et les instructions données;
-- 6. établir le rapport de gestion[^603], préparer l’assemblée générale et exécuter ses décisions;
-- 7.[^604] déposer la demande de sursis concordataire et aviser le tribunal en cas de surendettement;
-- 8.[^605] lorsque les actions de la société sont cotées en bourse, établir le rapport de rémunération.
+- 6. établir le rapport de gestion[^602], préparer l’assemblée générale et exécuter ses décisions;
+- 7.[^603] déposer la demande de sursis concordataire et aviser le tribunal en cas de surendettement;
+- 8.[^604] lorsque les actions de la société sont cotées en bourse, établir le rapport de rémunération.
 
 <sup>2</sup> Le conseil d’administration peut répartir entre ses membres, pris individuellement ou groupés en comités, la charge de préparer et d’exécuter ses décisions ou de surveiller certaines affaires. Il veille à ce que ses membres soient convenablement informés.
 
 ##### 3. Délégation de la gestion
 
-###### Art. 716b[^606]
+###### Art. 716b[^605]
 
 <sup>1</sup> Si les statuts n’en disposent pas autrement, le conseil d’administration peut déléguer tout ou partie de la gestion à un ou plusieurs de ses membres ou à des tiers (direction) sur la base d’un règlement d’organisation.
 
@@ -10160,9 +10126,9 @@ Le conseil d’administration a les attributions intransmissibles et inaliénabl
 
 ##### IV. Devoirs de diligence et de fidélité
 
-##### 1. En général[^607]
+##### 1. En général[^606]
 
-###### Art. 717[^608]
+###### Art. 717[^607]
 
 <sup>1</sup> Les membres du conseil d’administration, de même que les tiers qui s’occupent de la gestion, exercent leurs attributions avec toute la diligence nécessaire et veillent fidèlement aux intérêts de la société.
 
@@ -10170,7 +10136,7 @@ Le conseil d’administration a les attributions intransmissibles et inaliénabl
 
 ##### 2. Conflits d’intérêts
 
-###### Art. 717a[^609]
+###### Art. 717a[^608]
 
 <sup>1</sup> Les membres du conseil d’administration et de la direction qui se trouvent dans une situation de conflit d’intérêts en informent le conseil d’administration sans retard et de manière complète.
 
@@ -10180,7 +10146,7 @@ Le conseil d’administration a les attributions intransmissibles et inaliénabl
 
 ##### 1. En général
 
-###### Art. 718[^610]
+###### Art. 718[^609]
 
 <sup>1</sup> Le conseil d’administration représente la société à l’égard des tiers. Sauf disposition contraire des statuts ou du règlement d’organisation, chaque membre du conseil d’administration a le pouvoir de représenter la société.
 
@@ -10188,7 +10154,7 @@ Le conseil d’administration a les attributions intransmissibles et inaliénabl
 
 <sup>3</sup> Un membre du conseil d’administration au moins doit avoir qualité pour représenter la société.
 
-<sup>4</sup> La société doit pouvoir être représentée par une personne domiciliée en Suisse. Cette personne doit être un membre du conseil d’administration ou un directeur. Elle doit avoir accès au registre des actions et à la liste visée à l’art. 697*l* à moins que cette liste ne soit tenue par un intermédiaire financier.[^611]
+<sup>4</sup> La société doit pouvoir être représentée par une personne domiciliée en Suisse. Cette personne doit être un membre du conseil d’administration ou un directeur. Elle doit avoir accès au registre des actions.[^610] [^611]
 
 ##### 2. Étendue et limitation
 
@@ -10552,9 +10518,9 @@ Un actionnaire ou un créancier peut requérir du tribunal qu’il prenne les me
 
 - 1. un des organes prescrits fait défaut;
 - 2. un organe prescrit n’est pas composé correctement;
-- 3. la société ne tient pas conformément aux prescriptions le registre des actions ou la liste des ayants droit économiques qui lui ont été annoncés;
+- 3.[^645] la société ne tient pas conformément aux prescriptions le registre des actions;
 - 4. la société a émis des actions au porteur sans avoir de titres de participation cotés en bourse ou sous une forme autre que celle de titres intermédiés;
-- 5. la société n’a plus de domicile à son siège.[^645]
+- 5. la société n’a plus de domicile à son siège.[^646]
 
 <sup>1bis</sup>
 
@@ -10562,15 +10528,15 @@ Le tribunal peut notamment:
 
 - 1. fixer un délai à la société pour rétablir la situation légale, sous peine de dissolution;
 - 2. nommer l’organe qui fait défaut ou un commissaire;
-- 3. prononcer la dissolution de la société et ordonner sa liquidation selon les dispositions applicables à la faillite.[^646]
+- 3. prononcer la dissolution de la société et ordonner sa liquidation selon les dispositions applicables à la faillite.[^647]
 
 <sup>2</sup> Si le tribunal nomme l’organe qui fait défaut ou un commissaire, il détermine la durée pour laquelle la nomination est valable. Il astreint la société à supporter les frais et à verser une provision aux personnes nommées.
 
 <sup>3</sup> La société peut, pour de justes motifs, demander au tribunal la révocation de personnes qu’il a nommées.
 
-<sup>4</sup> Si l’actif ne couvre plus les dettes, les personnes mandatées pour liquider la société selon les dispositions applicables à la faillite en informent le tribunal; celui-ci prononce la faillite.[^647]
+<sup>4</sup> Si l’actif ne couvre plus les dettes, les personnes mandatées pour liquider la société selon les dispositions applicables à la faillite en informent le tribunal; celui-ci prononce la faillite.[^648]
 
-### Chapitre IV:[^648] Rémunérations dans les sociétés dont les actions sont cotées en bourse
+### Chapitre IV:[^649] Rémunérations dans les sociétés dont les actions sont cotées en bourse
 
 #### A. Champ d’application
 
@@ -10691,7 +10657,7 @@ Doivent également être indiqués dans le rapport de rémunération les droits 
 
 ##### VII. Représentation des sexes au sein du conseil d’administration et de la direction
 
-###### Art. 734f[^649]
+###### Art. 734f[^650]
 
 À moins que la représentation de chaque sexe n’atteigne au minimum 30 % au sein du conseil d’administration et 20 % au sein de la direction, le rapport de rémunération des sociétés qui dépassent les valeurs fixées à l’art. 727, al. 1, ch. 2, doit mentionner:
 
@@ -10777,14 +10743,14 @@ La société est dissoute:
 - 1. en conformité des statuts;
 - 2. par une décision de l’assemblée générale constatée en la forme authentique;
 - 3. par l’ouverture de la faillite;
-- 4.[^650] par un jugement, lorsque des actionnaires représentant ensemble 10 % au moins du capital-actions ou des voix requièrent la dissolution pour de justes motifs;
+- 4.[^651] par un jugement, lorsque des actionnaires représentant ensemble 10 % au moins du capital-actions ou des voix requièrent la dissolution pour de justes motifs;
 - 5. pour les autres motifs prévus par la loi.
 
-<sup>2</sup> En cas d’action tendant à la dissolution pour justes motifs, le tribunal peut adopter en lieu et place de la dissolution une autre solution adaptée aux circonstances et acceptable par les intéressés.[^651]
+<sup>2</sup> En cas d’action tendant à la dissolution pour justes motifs, le tribunal peut adopter en lieu et place de la dissolution une autre solution adaptée aux circonstances et acceptable par les intéressés.[^652]
 
 ##### II. Inscription au registre du commerce
 
-###### Art. 737[^652]
+###### Art. 737[^653]
 
 <sup>1</sup> La dissolution d’une société doit être inscrite au registre du commerce.
 
@@ -10794,7 +10760,7 @@ La société est dissoute:
 
 ##### III. Conséquences
 
-###### Art. 738[^653]
+###### Art. 738[^654]
 
 La société dissoute entre en liquidation, sauf en cas de fusion, de division ou de transfert de son patrimoine à une corporation de droit public.
 
@@ -10810,7 +10776,7 @@ La société dissoute entre en liquidation, sauf en cas de fusion, de division o
 
 ##### II. Désignation et révocation des liquidateurs
 
-##### 1. Désignation<sup>[^654]</sup>
+##### 1. Désignation<sup>[^655]</sup>
 
 ###### Art. 740
 
@@ -10818,15 +10784,15 @@ La société dissoute entre en liquidation, sauf en cas de fusion, de division o
 
 <sup>2</sup> Les liquidateurs sont inscrits sur le registre du commerce, par les soins du conseil d’administration, même si ce dernier est chargé de la liquidation.
 
-<sup>3</sup> L’un des liquidateurs au moins doit être domicilié en Suisse et avoir qualité pour représenter la société.[^655]
+<sup>3</sup> L’un des liquidateurs au moins doit être domicilié en Suisse et avoir qualité pour représenter la société.[^656]
 
-<sup>4</sup> Si la société est dissoute par une décision judiciaire, le tribunal nomme les liquidateurs.[^656]
+<sup>4</sup> Si la société est dissoute par une décision judiciaire, le tribunal nomme les liquidateurs.[^657]
 
 <sup>5</sup> En cas de faillite, la liquidation se fait par l’administration de la masse, en conformité des règles de la faillite. Les organes de la société ne conservent le pouvoir de la représenter que dans la mesure où leur intervention est encore nécessaire.
 
 ##### 2. Révocation
 
-###### Art. 741[^657]
+###### Art. 741[^658]
 
 <sup>1</sup> L’assemblée générale peut, en tout temps, révoquer les liquidateurs qu’elle a nommés.
 
@@ -10870,11 +10836,11 @@ La société dissoute entre en liquidation, sauf en cas de fusion, de division o
 
 ###### Art. 745
 
-<sup>1</sup> Après paiement des dettes, l’actif de la société dissoute est, sauf disposition contraire des statuts, réparti entre les actionnaires au prorata de leurs versements et compte tenu des privilèges attachés à certaines catégories d’actions.[^658]
+<sup>1</sup> Après paiement des dettes, l’actif de la société dissoute est, sauf disposition contraire des statuts, réparti entre les actionnaires au prorata de leurs versements et compte tenu des privilèges attachés à certaines catégories d’actions.[^659]
 
-<sup>2</sup> Cette répartition ne peut se faire qu’après l’expiration d’une année à compter du jour où l’appel aux créanciers a été publié.[^659]
+<sup>2</sup> Cette répartition ne peut se faire qu’après l’expiration d’une année à compter du jour où l’appel aux créanciers a été publié.[^660]
 
-<sup>3</sup> Une répartition peut avoir lieu après un délai de trois mois si un expert-réviseur agréé atteste que les dettes sont éteintes et que les circonstances permettent de déduire qu’aucun intérêt de tiers n’est mis en péril.[^660]
+<sup>3</sup> Une répartition peut avoir lieu après un délai de trois mois si un expert-réviseur agréé atteste que les dettes sont éteintes et que les circonstances permettent de déduire qu’aucun intérêt de tiers n’est mis en péril.[^661]
 
 ##### IV. Radiation au registre du commerce
 
@@ -10882,19 +10848,19 @@ La société dissoute entre en liquidation, sauf en cas de fusion, de division o
 
 Après la fin de la liquidation, les liquidateurs sont tenus d’aviser le préposé au registre du commerce que la raison sociale est éteinte.
 
-##### V. Conservation du registre des actions, des livres de la société et de la liste
+##### V. Conservation du registre des actions et des livres de la société
 
-###### Art. 747[^661]
+###### Art. 747[^662]
 
-<sup>1</sup> Le registre des actions, les livres de la société, la liste visée à l’art. 697*l* et les pièces justificatives qui la concernent, doivent être conservés pendant dix ans après la radiation de la société en un lieu sûr. Celui-ci est désigné par les liquidateurs ou, si ces derniers ne peuvent s’entendre, par l’office du registre du commerce.
+<sup>1</sup> Le registre des actions et les livres de la société doivent être conservés en un lieu sûr pendant dix ans après la radiation de la société. Ce lieu est désigné par les liquidateurs ou, si ces derniers ne peuvent s’entendre, par l’office du registre du commerce.
 
-<sup>2</sup> Le registre des actions et la liste doivent être conservés de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.
+<sup>2</sup> Le registre des actions doit être conservé de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.
 
 #### C. Dissolution sans liquidation
 
 ##### I. …
 
-###### Art. 748 à 750[^662]
+###### Art. 748 à 750[^663]
 
 ##### II. Reprise par une corporation de droit public
 
@@ -10912,21 +10878,21 @@ Après la fin de la liquidation, les liquidateurs sont tenus d’aviser le prép
 
 ##### I. …
 
-###### Art. 752[^663]
+###### Art. 752[^664]
 
 ##### II. Dans les actes de fondation
 
-###### Art. 753[^664]
+###### Art. 753[^665]
 
 Les fondateurs, les membres du conseil d’administration et toutes les personnes qui coopèrent à la fondation d’une société répondent à son égard de même qu’envers chaque actionnaire et créancier social du dommage qu’ils leur causent:
 
-- 1.[^665] en indiquant de manière inexacte ou trompeuse, en dissimulant ou en déguisant, intentionnellement ou par négligence, des apports en nature ou des avantages particuliers accordés à des actionnaires ou à d’autres personnes, dans les statuts, dans un rapport de fondation ou d’augmentation de capital-actions, ou en agissant de quelque autre manière illégale lors de l’approbation d’une telle mesure;
+- 1.[^666] en indiquant de manière inexacte ou trompeuse, en dissimulant ou en déguisant, intentionnellement ou par négligence, des apports en nature ou des avantages particuliers accordés à des actionnaires ou à d’autres personnes, dans les statuts, dans un rapport de fondation ou d’augmentation de capital-actions, ou en agissant de quelque autre manière illégale lors de l’approbation d’une telle mesure;
 - 2. en faisant inscrire, intentionnellement ou par négligence, la société au registre du commerce au vu d’une attestation ou de quelque autre document qui renfermerait des indications inexactes;
 - 3. en concourant sciemment à ce que soient acceptées des souscriptions émanant de personnes insolvables.
 
 ##### III. Dans l’administration, la gestion et la liquidation
 
-###### Art. 754[^666]
+###### Art. 754[^667]
 
 <sup>1</sup> Les membres du conseil d’administration et toutes les personnes qui s’occupent de la gestion ou de la liquidation répondent à l’égard de la société, de même qu’envers chaque actionnaire ou créancier social, du dommage qu’ils leur causent en manquant intentionnellement ou par négligence à leurs devoirs.
 
@@ -10934,45 +10900,45 @@ Les fondateurs, les membres du conseil d’administration et toutes les personne
 
 ##### IV. Dans la révision
 
-###### Art. 755[^667]
+###### Art. 755[^668]
 
 <sup>1</sup> Toutes les personnes qui s’occupent de la vérification des comptes annuels et des comptes consolidés, de la fondation ainsi que de l’augmentation ou de la réduction du capital-actions répondent à l’égard de la société, de même qu’envers chaque actionnaire ou créancier social, du dommage qu’elles leur causent en manquant intentionnellement ou par négligence à leurs devoirs.
 
-<sup>2</sup> Si la vérification a été effectuée par un contrôle des finances des pouvoirs publics ou par un collaborateur de ceux-ci, la responsabilité en incombe à la collectivité publique concernée. La collectivité publique peut recourir contre les personnes ayant participé à la vérification selon les règles du droit public.[^668]
+<sup>2</sup> Si la vérification a été effectuée par un contrôle des finances des pouvoirs publics ou par un collaborateur de ceux-ci, la responsabilité en incombe à la collectivité publique concernée. La collectivité publique peut recourir contre les personnes ayant participé à la vérification selon les règles du droit public.[^669]
 
 #### B. Dommage subi par la société
 
 ##### I. Prétentions hors faillite
 
-###### Art. 756[^669]
+###### Art. 756[^670]
 
 <sup>1</sup> Pour le dommage causé à la société, la société et chaque actionnaire ont le droit d’intenter action. Les actionnaires ne peuvent agir qu’en paiement de dommages-intérêts à la société.
 
-<sup>2</sup> L’assemblée générale peut décider que la société intente l’action. Elle peut charger le conseil d’administration ou un représentant de conduire le procès.[^670]
+<sup>2</sup> L’assemblée générale peut décider que la société intente l’action. Elle peut charger le conseil d’administration ou un représentant de conduire le procès.[^671]
 
 ##### II. Prétentions dans la faillite
 
-###### Art. 757[^671]
+###### Art. 757[^672]
 
 <sup>1</sup> Dans la faillite de la société lésée, les créanciers sociaux ont aussi le droit de demander le paiement à la société de dommages-intérêts. Toutefois, les droits des actionnaires et des créanciers sociaux sont exercés en premier lieu par l’administration de la faillite.
 
-<sup>2</sup> Si l’administration de la faillite renonce à exercer ces droits, tout actionnaire ou créancier social peut le faire. Le produit sert d’abord à couvrir les créances des créanciers demandeurs, conformément aux dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^672]. Les actionnaires demandeurs participent à l’excédent dans la mesure de leur participation à la société; le reste tombe dans la masse.
+<sup>2</sup> Si l’administration de la faillite renonce à exercer ces droits, tout actionnaire ou créancier social peut le faire. Le produit sert d’abord à couvrir les créances des créanciers demandeurs, conformément aux dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^673]. Les actionnaires demandeurs participent à l’excédent dans la mesure de leur participation à la société; le reste tombe dans la masse.
 
 <sup>3</sup> Est réservée la cession de créance de la société, conformément à l’art. 260 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite.
 
-<sup>4</sup> Les créances des créanciers sociaux qui ont accepté qu’elles soient placées à un rang inférieur à celui de toutes les autres créances ne sont pas prises en compte dans le calcul du dommage de la société.[^673]
+<sup>4</sup> Les créances des créanciers sociaux qui ont accepté qu’elles soient placées à un rang inférieur à celui de toutes les autres créances ne sont pas prises en compte dans le calcul du dommage de la société.[^674]
 
 ##### III. Effet de la décharge
 
-###### Art. 758[^674]
+###### Art. 758[^675]
 
 <sup>1</sup> Pour les faits révélés, la décharge donnée par l’assemblée générale est opposable à la société et à l’actionnaire qui a adhéré à la décharge ou qui a acquis les actions postérieurement en connaissance de celle-ci.
 
-<sup>2</sup> Le droit des autres actionnaires d’intenter action s’éteint 12 mois après la décharge. Ce délai est suspendu pendant la procédure visant l’institution d’un examen spécial et l’exécution de celui-ci.[^675]
+<sup>2</sup> Le droit des autres actionnaires d’intenter action s’éteint 12 mois après la décharge. Ce délai est suspendu pendant la procédure visant l’institution d’un examen spécial et l’exécution de celui-ci.[^676]
 
 #### C. Responsabilité solidaire et action récursoire
 
-###### Art. 759[^676]
+###### Art. 759[^677]
 
 <sup>1</sup> Si plusieurs personnes répondent d’un même dommage, chacune d’elles est solidairement responsable dans la mesure où le dommage peut lui être imputé personnellement en raison de sa faute et au vu des circonstances.
 
@@ -10982,27 +10948,27 @@ Les fondateurs, les membres du conseil d’administration et toutes les personne
 
 #### D. Prescription
 
-###### Art. 760[^677]
+###### Art. 760[^678]
 
-<sup>1</sup> Les actions en responsabilité régies par les dispositions qui précèdent se prescrivent par trois ans à compter du jour où la partie lésée a eu connaissance du dommage ainsi que de la personne responsable et, dans tous les cas, par dix ans à compter du jour où le fait dommageable s’est produit ou a cessé. Ce délai est suspendu pendant la procédure visant l’institution d’un examen spécial et l’exécution de celui-ci.[^678]
+<sup>1</sup> Les actions en responsabilité régies par les dispositions qui précèdent se prescrivent par trois ans à compter du jour où la partie lésée a eu connaissance du dommage ainsi que de la personne responsable et, dans tous les cas, par dix ans à compter du jour où le fait dommageable s’est produit ou a cessé. Ce délai est suspendu pendant la procédure visant l’institution d’un examen spécial et l’exécution de celui-ci.[^679]
 
 <sup>2</sup> Si le fait dommageable résulte d’un acte punissable de la personne responsable, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.
 
-###### Art. 761[^679]
+###### Art. 761[^680]
 
 ### Chapitre VII: Participation de corporations de droit public
 
 ###### Art. 762
 
-<sup>1</sup> Lorsqu’une corporation de droit public telle que la Confédération, un canton, un district ou une commune a un intérêt public dans une société anonyme, les statuts de la société peuvent lui conférer le droit de déléguer des représentants au sein du conseil d’administration ou de l’organe de révision même si elle n’est pas actionnaire.[^680]
+<sup>1</sup> Lorsqu’une corporation de droit public telle que la Confédération, un canton, un district ou une commune a un intérêt public dans une société anonyme, les statuts de la société peuvent lui conférer le droit de déléguer des représentants au sein du conseil d’administration ou de l’organe de révision même si elle n’est pas actionnaire.[^681]
 
-<sup>2</sup> Dans de semblables sociétés, comme aussi dans les entreprises mixtes auxquelles une telle corporation participe en qualité d’actionnaire, les membres du conseil d’administration et les réviseurs[^681] délégués par la corporation ne peuvent être révoqués que par elle.
+<sup>2</sup> Dans de semblables sociétés, comme aussi dans les entreprises mixtes auxquelles une telle corporation participe en qualité d’actionnaire, les membres du conseil d’administration et les réviseurs[^682] délégués par la corporation ne peuvent être révoqués que par elle.
 
-<sup>3</sup> Les membres du conseil d’administration et les réviseurs délégués par la corporation ont les mêmes droits et obligations que ceux qui sont élus par l’assemblée générale.[^682]
+<sup>3</sup> Les membres du conseil d’administration et les réviseurs délégués par la corporation ont les mêmes droits et obligations que ceux qui sont élus par l’assemblée générale.[^683]
 
 <sup>4</sup> La responsabilité des membres du conseil d’administration et des réviseurs délégués par la corporation à l’égard de la société, des actionnaires et des créanciers est assumée par la corporation sous réserve de recours selon le droit applicable de la Confédération ou du canton.
 
-<sup>5</sup> Le droit des corporations de droit public de déléguer des représentants dans le conseil d’administration et de les révoquer vaut également pour les sociétés dont les actions sont cotées en bourse.[^683]
+<sup>5</sup> Le droit des corporations de droit public de déléguer des représentants dans le conseil d’administration et de les révoquer vaut également pour les sociétés dont les actions sont cotées en bourse.[^684]
 
 ### Chapitre VIII: Institutions de droit public non soumises à la présente loi
 
@@ -11032,7 +10998,7 @@ Les fondateurs, les membres du conseil d’administration et toutes les personne
 
 <sup>1</sup> Les associés indéfiniment responsables forment l’administration de la société. Ils ont le pouvoir de l’administrer et de la représenter. Leurs noms sont indiqués dans les statuts.
 
-<sup>2</sup> …[^684]
+<sup>2</sup> …[^685]
 
 <sup>3</sup> Aucune mutation ne peut être opérée parmi les associés indéfiniment responsables sans le consentement des autres administrateurs et une modification des statuts.
 
@@ -11078,7 +11044,7 @@ Les décisions de l’assemblée générale concernant la transformation du but 
 
 <sup>2</sup> La dissolution de la société est d’ailleurs soumise aux règles concernant la dissolution de la société anonyme; toutefois l’assemblée générale ne peut décider la dissolution avant le terme fixé dans les statuts que si l’administration y consent.
 
-<sup>3</sup> …[^685]
+<sup>3</sup> …[^686]
 
 ### E. Dénonciation
 
@@ -11088,7 +11054,7 @@ Les décisions de l’assemblée générale concernant la transformation du but 
 
 <sup>2</sup> Lorsqu’un des associés indéfiniment responsables fait usage de ce droit, les autres continuent la société, à moins que les statuts n’en disposent autrement.
 
-## Titre vingt-huitième[^686] De la société à responsabilité limitée
+## Titre vingt-huitième[^687] De la société à responsabilité limitée
 
 ### Chapitre I: Dispositions générales
 
@@ -11102,7 +11068,7 @@ Les décisions de l’assemblée générale concernant la transformation du but 
 
 #### B. Capital social
 
-###### Art. 773[^687]
+###### Art. 773[^688]
 
 <sup>1</sup> Le capital social ne peut être inférieur à 20 000 francs.
 
@@ -11112,7 +11078,7 @@ Les décisions de l’assemblée générale concernant la transformation du but 
 
 ###### Art. 774
 
-<sup>1</sup> Les parts sociales ont une valeur nominale supérieure à zéro.[^688]
+<sup>1</sup> Les parts sociales ont une valeur nominale supérieure à zéro.[^689]
 
 <sup>2</sup> Les parts sociales doivent être émises à leur valeur nominale au moins.
 
@@ -11124,7 +11090,7 @@ Les statuts peuvent prévoir l’émission de bons de jouissance; le droit de la
 
 #### E. …
 
-###### Art. 775[^689]
+###### Art. 775[^690]
 
 #### F. Statuts
 
@@ -11137,11 +11103,11 @@ Les statuts doivent contenir des dispositions sur:
 - 1. la raison sociale et le siège de la société;
 - 2. le but de la société;
 - 3. le montant du capital social ainsi que le nombre et la valeur nominale des parts sociales;
-- 4.[^690] la forme des communications de la société aux associés.
+- 4.[^691] la forme des communications de la société aux associés.
 
 ##### II. …
 
-###### Art. 776a[^691]
+###### Art. 776a[^692]
 
 #### G. Fondation
 
@@ -11157,9 +11123,9 @@ Dans cet acte, les fondateurs souscrivent les parts sociales et constatent:
 
 - 1. que toutes les parts sociales ont été valablement souscrites;
 - 2. que les apports correspondent au prix total d’émission;
-- 3.[^692] que les apports respectent les exigences légales et statutaires au moment de la signature de l’acte constitutif;
+- 3.[^693] que les apports respectent les exigences légales et statutaires au moment de la signature de l’acte constitutif;
 - 4. qu’ils acceptent l’obligation statutaire d’effectuer des versements supplémentaires ou de fournir des prestations accessoires;
-- 5.[^693] qu’il n’existe pas d’autres apports en nature, compensations de créances et avantages particuliers que ceux mentionnés dans les pièces justificatives.
+- 5.[^694] qu’il n’existe pas d’autres apports en nature, compensations de créances et avantages particuliers que ceux mentionnés dans les pièces justificatives.
 
 ##### II. Souscription des parts sociales
 
@@ -11192,7 +11158,7 @@ Doivent être annexés à l’acte constitutif:
 - 3. l’attestation de vérification;
 - 4. l’attestation de dépôt des apports en espèces;
 - 5. les contrats relatifs aux apports en nature;
-- 6.[^694] …
+- 6.[^695] …
 
 ##### IV. Apports
 
@@ -11204,8 +11170,8 @@ Doivent être annexés à l’acte constitutif:
 
 Pour le surplus, le droit de la société anonyme s’applique par analogie à:
 
-- 1.[^695] l’indication des apports en nature, des compensations de créances et des avantages particuliers dans les statuts;
-- 2.[^696] …
+- 1.[^696] l’indication des apports en nature, des compensations de créances et des avantages particuliers dans les statuts;
+- 2.[^697] …
 - 3. la libération et la vérification des apports.
 
 #### H. Inscription au registre du commerce
@@ -11218,7 +11184,7 @@ La société doit être inscrite au registre du commerce du lieu où elle a son 
 
 ##### II. …
 
-###### Art. 778a[^697]
+###### Art. 778a[^698]
 
 #### J. Acquisition de la personnalité
 
@@ -11244,7 +11210,7 @@ La société doit être inscrite au registre du commerce du lieu où elle a son 
 
 #### K. Modification des statuts
 
-###### Art. 780[^698]
+###### Art. 780[^699]
 
 Toute décision de l’assemblée des associés ou des gérants qui modifie les statuts doit faire l’objet d’un acte authentique et être inscrite au registre du commerce.
 
@@ -11256,9 +11222,9 @@ Toute décision de l’assemblée des associés ou des gérants qui modifie les 
 
 <sup>2</sup> L’exécution de la décision incombe aux gérants.
 
-<sup>3</sup> La souscription des parts sociales et la libération des apports sont régies par les dispositions applicables à la fondation de la société. Le renvoi aux droits et obligations statutaires n’est pas nécessaire lorsque le souscripteur est déjà associé. En outre, les dispositions du droit de la société anonyme concernant l’augmentation du capital-actions s’appliquent par analogie au bulletin de souscription. Une offre publique en souscription des parts sociales est exclue.[^699]
+<sup>3</sup> La souscription des parts sociales et la libération des apports sont régies par les dispositions applicables à la fondation de la société. Le renvoi aux droits et obligations statutaires n’est pas nécessaire lorsque le souscripteur est déjà associé. En outre, les dispositions du droit de la société anonyme concernant l’augmentation du capital-actions s’appliquent par analogie au bulletin de souscription. Une offre publique en souscription des parts sociales est exclue.[^700]
 
-<sup>4</sup> L’inscription de l’augmentation du capital social doit être requise auprès de l’office du registre du commerce dans les six mois qui suivent la décision de l’assemblée des associés; passé ce délai, la décision est caduque.[^700]
+<sup>4</sup> L’inscription de l’augmentation du capital social doit être requise auprès de l’office du registre du commerce dans les six mois qui suivent la décision de l’assemblée des associés; passé ce délai, la décision est caduque.[^701]
 
 <sup>5</sup>
 
@@ -11277,7 +11243,7 @@ Pour le surplus, les dispositions du droit de la société anonyme relatives à 
 
 <sup>1</sup> L’assemblée des associés peut décider de réduire le capital social.
 
-<sup>2</sup> Le capital social ne peut être réduit à un montant inférieur à 20 000 francs que s’il est augmenté simultanément au moins à concurrence de ce montant.[^701]
+<sup>2</sup> Le capital social ne peut être réduit à un montant inférieur à 20 000 francs que s’il est augmenté simultanément au moins à concurrence de ce montant.[^702]
 
 <sup>3</sup> Le capital social ne peut être réduit dans le but de supprimer un excédent passif constaté au bilan et résultant de pertes que si les associés se sont entièrement acquittés de leur obligation statutaire d’effectuer des versements supplémentaires.
 
@@ -11317,7 +11283,7 @@ Pour le surplus, les dispositions du droit de la société anonyme relatives à 
 
 <sup>1</sup> La cession de parts sociales et l’obligation de céder des parts sociales doivent revêtir la forme écrite.
 
-<sup>2</sup> Le contrat de cession doit contenir les mêmes renvois aux droits et obligations statutaires que l’acte de souscription des parts sociales, à moins que l’acquéreur ne soit déjà un associé.[^702]
+<sup>2</sup> Le contrat de cession doit contenir les mêmes renvois aux droits et obligations statutaires que l’acte de souscription des parts sociales, à moins que l’acquéreur ne soit déjà un associé.[^703]
 
 ##### b. Exigences relatives à l’approbation
 
@@ -11347,7 +11313,7 @@ Les statuts peuvent déroger à cette réglementation:
 
 ##### d. Sociétés surendettées sans activité commerciale ni actifs
 
-###### Art. 787a[^703]
+###### Art. 787a[^704]
 
 S’agissant de la cession de parts sociales de sociétés surendettées sans activité commerciale ni actifs réalisables, les prescriptions du droit de la société anonyme s’appliquent par analogie.
 
@@ -11393,7 +11359,7 @@ S’agissant de la cession de parts sociales de sociétés surendettées sans ac
 
 ###### Art. 790
 
-<sup>1</sup> La société tient un registre des parts sociales. Elle tient ce registre de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.[^704]
+<sup>1</sup> La société tient un registre des parts sociales. Elle tient ce registre de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.[^705]
 
 <sup>2</sup>
 
@@ -11408,25 +11374,15 @@ Le registre des parts sociales doit mentionner:
 
 <sup>4</sup> Chaque associé a le droit de consulter le registre des parts sociales.
 
-<sup>5</sup> Les pièces justificatives de l’inscription doivent être conservées pendant dix ans après la radiation de la personne concernée du registre des parts sociales.[^705]
+<sup>5</sup> Les pièces justificatives de l’inscription doivent être conservées pendant dix ans après la radiation de la personne concernée du registre des parts sociales.[^706]
 
-##### III<sup>bis</sup>. Annonce de l’ayant droit économique des parts sociales
+##### III<sup>bis</sup>. …
 
-###### Art. 790a[^706]
-
-<sup>1</sup> Quiconque acquiert, seul ou de concert avec un tiers, des parts sociales et dont la participation, à la suite de cette opération, atteint ou dépasse le seuil de 25 % du capital social ou des droits de vote, est tenu d’annoncer dans un délai d’un mois à la société le prénom, le nom et l’adresse de la personne physique pour le compte de laquelle il agit en dernier lieu (ayant droit économique).
-
-<sup>2</sup> Si l’associé est une personne morale ou une société de personnes, chaque personne physique qui contrôle l’associé en application par analogie de l’art. 963, al. 2, doit être annoncée comme étant l’ayant droit économique. S’il n’y a pas d’ayant droit économique, l’associé est tenu d’en informer la société.
-
-<sup>3</sup> Si l’associé est une société de capitaux dont les droits de participation sont cotés en bourse ou s’il contrôle une telle société ou est contrôlé par elle au sens de l’art. 963, al. 2, il doit annoncer uniquement ce fait ainsi que la raison sociale et le siège de la société de capitaux.
-
-<sup>4</sup> L’associé est tenu de communiquer à la société dans un délai de trois mois toute modification du prénom, du nom ou de l’adresse de l’ayant droit économique.
-
-<sup>5</sup> Les dispositions du droit de la société anonyme relatives à la liste des ayants droit économiques (art. 697*l*) et aux conséquences du non-respect des obligations d’annoncer (art. 697*m*) sont applicables par analogie.
+###### Art. 790a[^707]
 
 ##### IV. Inscription au registre du commerce
 
-###### Art. 791[^707]
+###### Art. 791[^708]
 
 Les associés doivent être inscrits au registre du commerce, avec indication du nombre et de la valeur nominale des parts sociales qu’ils détiennent.
 
@@ -11529,17 +11485,17 @@ L’introduction subséquente et l’extension des obligations statutaires d’e
 
 ##### IV. Tribunal arbitral
 
-###### Art. 797a[^708]
+###### Art. 797a[^709]
 
 Les dispositions du droit de la société anonyme concernant le tribunal arbitral sont applicables par analogie.
 
 #### E. Dividendes, intérêts, tantièmes
 
-###### Art. 798[^709]
+###### Art. 798[^710]
 
 Les dispositions du droit de la société anonyme concernant les dividendes, les dividendes intermédiaires, les intérêts intercalaires et les tantièmes sont applicables par analogie.
 
-###### Art. 798a et 798b[^710]
+###### Art. 798a et 798b[^711]
 
 #### F. Parts sociales privilégiées
 
@@ -11555,7 +11511,7 @@ Les dispositions du droit de la société anonyme concernant la restitution de p
 
 #### H. Réserves
 
-###### Art. 801[^711]
+###### Art. 801[^712]
 
 Les dispositions du droit de la société anonyme concernant les réserves sont applicables par analogie.
 
@@ -11577,7 +11533,7 @@ Les dispositions du droit de la société anonyme concernant les réserves sont 
 
 <sup>3</sup> S’il existe un risque que l’associé utilise les informations obtenues pour des buts étrangers à la société et au préjudice de cette dernière, les gérants peuvent lui refuser le renseignement ou la consultation dans la mesure nécessaire; sur requête de l’associé, l’assemblée des associés décide.
 
-<sup>4</sup> Si les renseignements ou la consultation ont été refusés indûment, l’associé peut demander au tribunal d’ordonner à la société de fournir les renseignements ou d’accorder le droit de consultation.[^712]
+<sup>4</sup> Si les renseignements ou la consultation ont été refusés indûment, l’associé peut demander au tribunal d’ordonner à la société de fournir les renseignements ou d’accorder le droit de consultation.[^713]
 
 #### L. Devoir de fidélité et interdiction de faire concurrence
 
@@ -11607,10 +11563,10 @@ Elle a le droit intransmissible:
 
 - 1. de modifier les statuts;
 - 2. de nommer et de révoquer les gérants;
-- 3.[^713] de nommer et de révoquer les membres de l’organe de révision;
-- 4.[^714] d’approuver le rapport annuel et les comptes consolidés;
+- 3.[^714] de nommer et de révoquer les membres de l’organe de révision;
+- 4.[^715] d’approuver le rapport annuel et les comptes consolidés;
 - 5. d’approuver les comptes annuels et de déterminer l’emploi du bénéfice résultant du bilan, en particulier de fixer les dividendes et les tantièmes;
-- 5<sup>bis</sup>.[^715] de décider du remboursement des réserves issues du capital;
+- 5<sup>bis</sup>.[^716] de décider du remboursement des réserves issues du capital;
 - 6. de déterminer l’indemnité des gérants;
 - 7. de donner décharge aux gérants;
 - 8. d’approuver la cession de parts sociales ou de reconnaître un acquéreur en tant qu’associé ayant le droit de vote;
@@ -11619,7 +11575,7 @@ Elle a le droit intransmissible:
 - 11. d’autoriser les gérants à acquérir pour la société des parts sociales propres, ou d’approuver une telle acquisition;
 - 12. d’adopter un règlement relatif à l’obligation de fournir des prestations accessoires, lorsque les statuts y renvoient;
 - 13. d’approuver les activités des gérants et des associés qui sont contraires au devoir de fidélité ou à l’interdiction de faire concurrence, pour autant que les statuts renoncent à l’exigence de l’approbation de tous les associés;
-- 14.[^716] de décider de requérir du tribunal l’exclusion d’un associé pour de justes motifs;
+- 14.[^717] de décider de requérir du tribunal l’exclusion d’un associé pour de justes motifs;
 - 15. d’exclure un associé pour un motif prévu par les statuts;
 - 16. de dissoudre la société;
 - 17. d’approuver les opérations des gérants que les statuts soumettent à son approbation;
@@ -11637,18 +11593,18 @@ Elle a le droit intransmissible:
 
 <sup>3</sup> L’assemblée des associés est convoquée 20 jours au moins avant la date de la réunion. Les statuts peuvent prolonger ce délai ou le réduire à un minimum de dix jours. La possibilité de tenir une assemblée universelle est réservée.
 
-<sup>4</sup> …[^717]
+<sup>4</sup> …[^718]
 
 <sup>5</sup>
 
 Pour le surplus, les dispositions du droit de la société anonyme relatives à l’assemblée générale s’appliquent par analogie en ce qui concerne:
 
 - 1. la convocation;
-- 2.[^718] le droit des associés de convoquer l’assemblée des associés et de demander l’inscription d’un objet ou d’une proposition à l’ordre du jour;
-- 2<sup>bis</sup>.[^719] le lieu de l’assemblée des associés et le recours aux médias électroniques;
+- 2.[^719] le droit des associés de convoquer l’assemblée des associés et de demander l’inscription d’un objet ou d’une proposition à l’ordre du jour;
+- 2<sup>bis</sup>.[^720] le lieu de l’assemblée des associés et le recours aux médias électroniques;
 - 3. l’objet des délibérations;
 - 4. les propositions;
-- 5.[^720] l’assemblée universelle et l’approbation donnée à une proposition;
+- 5.[^721] l’assemblée universelle et l’approbation donnée à une proposition;
 - 6. les mesures préparatoires;
 - 7. le procès-verbal;
 - 8. la représentation des associés;
@@ -11726,15 +11682,15 @@ Une décision de l’assemblée des associés recueillant au moins deux tiers de
 - 4. approuver la cession de parts sociales ou reconnaître un acquéreur en tant qu’associé ayant le droit de vote;
 - 5. augmenter le capital social;
 - 6. limiter ou supprimer le droit de souscription préférentiel;
-- 6<sup>bis</sup>.[^721] changer la monnaie dans laquelle le capital social est fixé;
+- 6<sup>bis</sup>.[^722] changer la monnaie dans laquelle le capital social est fixé;
 - 7. approuver les activités des gérants et des associés qui violent le devoir de fidélité ou la prohibition de faire concurrence;
-- 8.[^722] décider de requérir du tribunal l’exclusion d’un associé pour de justes motifs;
+- 8.[^723] décider de requérir du tribunal l’exclusion d’un associé pour de justes motifs;
 - 9. exclure un associé pour un motif prévu par les statuts;
 - 10. transférer le siège de la société;
-- 10<sup>bis</sup>.[^723] introduire une clause d’arbitrage statutaire;
+- 10<sup>bis</sup>.[^724] introduire une clause d’arbitrage statutaire;
 - 11. dissoudre la société.
 
-<sup>2</sup> Les dispositions statutaires qui prévoient pour certaines décisions une plus forte majorité que celle prévue par la loi ne peuvent être adoptées, modifiées ou abrogées qu’à la majorité prévue.[^724]
+<sup>2</sup> Les dispositions statutaires qui prévoient pour certaines décisions une plus forte majorité que celle prévue par la loi ne peuvent être adoptées, modifiées ou abrogées qu’à la majorité prévue.[^725]
 
 ##### VI. Contestation des décisions de l’assemblée des associés
 
@@ -11770,9 +11726,9 @@ Sous réserve des dispositions qui suivent, ils ont les attributions intransmiss
 - 2. décider de l’organisation de la société dans le cadre de la loi et des statuts;
 - 3. fixer les principes de la comptabilité et du contrôle financier ainsi que le plan financier, pour autant que celui-ci soit nécessaire à la gestion de la société;
 - 4. exercer la surveillance sur les personnes chargées de parties de la gestion pour s’assurer notamment qu’elles observent la loi, les statuts, les règlements et les instructions données;
-- 5.[^725] établir le rapport de gestion;
+- 5.[^726] établir le rapport de gestion;
 - 6. préparer l’assemblée des associés et exécuter ses décisions;
-- 7.[^726] déposer une demande de sursis concordataire et aviser le tribunal en cas de surendettement.
+- 7.[^727] déposer une demande de sursis concordataire et aviser le tribunal en cas de surendettement.
 
 <sup>3</sup>
 
@@ -11819,13 +11775,13 @@ Les gérants ainsi que les tiers chargés de la gestion traitent de la même man
 
 <sup>2</sup> Les statuts peuvent régler la représentation de manière différente, mais un gérant au moins doit avoir qualité pour représenter la société. Les statuts peuvent renvoyer à un règlement pour les détails.
 
-<sup>3</sup> La société doit pouvoir être représentée par une personne domiciliée en Suisse. Cette personne doit être un gérant ou un directeur. Elle doit avoir accès au registre des parts sociales et à la liste des ayants droit économiques selon l’art. 697*l*.[^727]
+<sup>3</sup> La société doit pouvoir être représentée par une personne domiciliée en Suisse. Cette personne doit être un gérant ou un directeur. Elle doit avoir accès au registre des parts sociales.[^728] [^729]
 
 <sup>4</sup> Le droit de la société anonyme s’applique par analogie à l’étendue et à la limitation des pouvoirs de représentation ainsi qu’aux contrats conclus entre la société et son représentant.
 
 <sup>5</sup> Les personnes autorisées à représenter la société signent en ajoutant leur signature personnelle à la raison sociale.
 
-<sup>6</sup> …[^728]
+<sup>6</sup> …[^730]
 
 ##### VII. Révocation de gérants; retrait des pouvoirs de représentation
 
@@ -11869,7 +11825,7 @@ Les dispositions du droit de la société anonyme concernant les carences dans l
 
 #### E. Menace d’insolvabilité, perte de capital et surendettement
 
-###### Art. 820[^729]
+###### Art. 820[^731]
 
 Les dispositions du droit de la société anonyme régissant la menace d’insolvabilité, la perte de capital et le surendettement ainsi que la réévaluation des immeubles et des participations sont applicables par analogie.
 
@@ -11986,7 +11942,7 @@ Les dispositions du droit de la société anonyme concernant la responsabilité 
 
 ###### Art. 828
 
-<sup>1</sup> La société coopérative est celle que forment des personnes ou sociétés commerciales d’un nombre variable, organisées corporativement, et qui poursuit principalement le but de favoriser ou de garantir, par une action commune, des intérêts économiques de ses membres ou qui poursuit un but d’utilité publique.[^730]
+<sup>1</sup> La société coopérative est celle que forment des personnes ou sociétés commerciales d’un nombre variable, organisées corporativement, et qui poursuit principalement le but de favoriser ou de garantir, par une action commune, des intérêts économiques de ses membres ou qui poursuit un but d’utilité publique.[^732]
 
 <sup>2</sup> La constitution de sociétés coopératives à capital déterminé d’avance est prohibée.
 
@@ -12002,7 +11958,7 @@ Les communautés de droit public poursuivant un but coopératif sont régies par
 
 ##### 1. En général
 
-###### Art. 830[^731]
+###### Art. 830[^733]
 
 La société coopérative est constituée par un acte passé en la forme authentique dans lequel les fondateurs déclarent fonder une société coopérative, arrêtent le texte des statuts et désignent les organes.
 
@@ -12012,7 +11968,7 @@ La société coopérative est constituée par un acte passé en la forme authent
 
 <sup>1</sup> Sept membres au moins doivent prendre part à la constitution d’une société coopérative.
 
-<sup>2</sup> Lorsque ce nombre est inférieur, les dispositions du droit de la société anonyme concernant les carences dans l’organisation de la société sont applicables par analogie.[^732]
+<sup>2</sup> Lorsque ce nombre est inférieur, les dispositions du droit de la société anonyme concernant les carences dans l’organisation de la société sont applicables par analogie.[^734]
 
 ##### II. Statuts
 
@@ -12024,8 +11980,8 @@ Les statuts doivent contenir des dispositions concernant:
 
 - 1. la raison sociale et le siège de la société;
 - 2. le but de la société;
-- 3. et 4.[^733] …
-- 5.[^734] la forme des communications de la société aux associés.
+- 3. et 4.[^735] …
+- 5.[^736] la forme des communications de la société aux associés.
 
 ##### 2. Autres clauses
 
@@ -12035,12 +11991,12 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 - 1. la création d’un capital social au moyen de parts sociales;
 - 2. les apports en nature, leur objet et le prix pour lequel ils sont acceptés, ainsi que la personne de l’associé intéressé;
-- 3.[^735] …
+- 3.[^737] …
 - 4. les dérogations aux règles de la loi sur l’entrée dans la société et la perte de la qualité d’associé;
-- 5.[^736] la responsabilité individuelle des associés et leur obligation d’effectuer des versements supplémentaires ou de fournir des prestations en argent ou sous une autre forme, ainsi que la nature et le montant des prestations concernées;
+- 5.[^738] la responsabilité individuelle des associés et leur obligation d’effectuer des versements supplémentaires ou de fournir des prestations en argent ou sous une autre forme, ainsi que la nature et le montant des prestations concernées;
 - 6. les dérogations aux règles de la loi sur l’organisation, la représentation, ainsi que sur la modification des statuts et le mode des décisions à prendre par l’assemblée générale;
 - 7. l’extension ou la restriction du droit de vote;
-- 8.[^737] le calcul et l’affectation du bénéfice résultant du bilan dans le compte d’exercice et en cas de liquidation.
+- 8.[^739] le calcul et l’affectation du bénéfice résultant du bilan dans le compte d’exercice et en cas de liquidation.
 
 ##### III. Assemblée constitutive
 
@@ -12048,7 +12004,7 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 <sup>1</sup> Les statuts, rédigés par écrit, sont discutés et approuvés dans une assemblée que doivent convoquer les fondateurs.
 
-<sup>2</sup> Au projet de statuts est joint, le cas échéant, un rapport écrit des fondateurs concernant les apports en nature; ce document doit être discuté dans l’assemblée. Les fondateurs doivent confirmer qu’il n’existe pas d’autres apports en nature, compensations de créances et avantages particuliers que ceux mentionnés dans les pièces justificatives.[^738]
+<sup>2</sup> Au projet de statuts est joint, le cas échéant, un rapport écrit des fondateurs concernant les apports en nature; ce document doit être discuté dans l’assemblée. Les fondateurs doivent confirmer qu’il n’existe pas d’autres apports en nature, compensations de créances et avantages particuliers que ceux mentionnés dans les pièces justificatives.[^740]
 
 <sup>3</sup> Celle-ci désigne, en outre, les organes statutaires nécessaires au fonctionnement de la société.
 
@@ -12058,17 +12014,17 @@ Ne sont valables qu’à la condition de figurer dans les statuts les dispositio
 
 ##### 1. Société
 
-###### Art. 835[^739]
+###### Art. 835[^741]
 
 La société doit être inscrite au registre du commerce du lieu où elle a son siège.
 
 ##### 2. …
 
-###### Art. 836[^740]
+###### Art. 836[^742]
 
 ##### 3. Liste des associés
 
-###### Art. 837[^741]
+###### Art. 837[^743]
 
 <sup>1</sup> La société coopérative tient une liste des associés où sont mentionnés soit le prénom et le nom, soit la raison sociale ainsi que l’adresse de chaque associé. Elle tient cette liste de manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.
 
@@ -12086,7 +12042,7 @@ La société doit être inscrite au registre du commerce du lieu où elle a son 
 
 #### D. Modification des statuts
 
-###### Art. 838a[^742]
+###### Art. 838a[^744]
 
 Toute décision de l’assemblée générale ou de l’administration modifiant les statuts doit faire l’objet d’un acte authentique et être inscrite au registre du commerce.
 
@@ -12116,7 +12072,7 @@ Toute décision de l’assemblée générale ou de l’administration modifiant 
 
 <sup>1</sup> Lorsque la qualité d’associé dépend de la conclusion d’un contrat d’assurance avec la société, elle s’acquiert par le fait que l’organe compétent accepte la proposition d’assurance.
 
-<sup>2</sup> Les contrats d’assurance qu’une société d’assurance concessionnaire a conclus avec ses membres sont assujettis aux dispositions de la loi fédérale du 2 avril 1908 sur le contrat d’assurance[^743] de la même façon que les contrats d’assurance conclus par elle avec des tiers.
+<sup>2</sup> Les contrats d’assurance qu’une société d’assurance concessionnaire a conclus avec ses membres sont assujettis aux dispositions de la loi fédérale du 2 avril 1908 sur le contrat d’assurance[^745] de la même façon que les contrats d’assurance conclus par elle avec des tiers.
 
 ### Chapitre III: Perte de la qualité d’associé
 
@@ -12248,19 +12204,19 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 ##### II. Droit de contrôle des associés
 
-##### 1. Communication du rapport de gestion[^744]
+##### 1. Communication du rapport de gestion[^746]
 
 ###### Art. 856
 
-<sup>1</sup> Le rapport annuel, les comptes consolidés et les comptes annuels ainsi que le rapport de révision sont déposés au siège de la société afin que les associés puissent les consulter; ce dépôt se fait dix jours au plus tard avant la tenue de l’assemblée générale chargée d’approuver le rapport annuel, les comptes consolidés et les comptes annuels ou avant le vote par correspondance qui en tient lieu.[^745]
+<sup>1</sup> Le rapport annuel, les comptes consolidés et les comptes annuels ainsi que le rapport de révision sont déposés au siège de la société afin que les associés puissent les consulter; ce dépôt se fait dix jours au plus tard avant la tenue de l’assemblée générale chargée d’approuver le rapport annuel, les comptes consolidés et les comptes annuels ou avant le vote par correspondance qui en tient lieu.[^747]
 
-<sup>2</sup> Si le rapport de gestion dans la forme approuvée par l’assemblée générale et le rapport de révision ne sont pas accessibles électroniquement, tout associé peut, pendant une année à compter de l’assemblée générale, demander que la société les lui fasse parvenir.[^746]
+<sup>2</sup> Si le rapport de gestion dans la forme approuvée par l’assemblée générale et le rapport de révision ne sont pas accessibles électroniquement, tout associé peut, pendant une année à compter de l’assemblée générale, demander que la société les lui fasse parvenir.[^748]
 
 ##### 2. Renseignements
 
 ###### Art. 857
 
-<sup>1</sup> Les associés peuvent signaler les évaluations douteuses à l’organe de révision et demander les explications nécessaires.[^747]
+<sup>1</sup> Les associés peuvent signaler les évaluations douteuses à l’organe de révision et demander les explications nécessaires.[^749]
 
 <sup>2</sup> Ils ne peuvent consulter les livres et la correspondance qu’en vertu d’une autorisation expresse de l’assemblée générale ou d’une décision de l’administration, et à la condition que le secret des affaires ne soit pas compromis.
 
@@ -12268,11 +12224,11 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 <sup>4</sup> Le droit de contrôle des associés ne peut être supprimé ou restreint ni par les statuts, ni par une décision d’un organe social.
 
-##### III. Droit éventuel au bénéfice de l’exercice[^748]
+##### III. Droit éventuel au bénéfice de l’exercice[^750]
 
 ##### 1. …
 
-###### Art. 858[^749]
+###### Art. 858[^751]
 
 ##### 2. Principes appliqués à la répartition
 
@@ -12294,7 +12250,7 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 <sup>3</sup> Lorsque les réserves ne dépassent pas la moitié de la fortune sociale restante ou, s’il existe des titres constatant les parts sociales, la moitié du capital social, elles ne peuvent être affectées qu’à couvrir des pertes ou à des mesures tendant à permettre que le but social soit atteint en temps de crise.
 
-<sup>4</sup> …[^750]
+<sup>4</sup> …[^752]
 
 ##### 4. Emploi du bénéfice de l’exercice par les sociétés de crédit
 
@@ -12306,13 +12262,13 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 <sup>3</sup> Si une portion du bénéfice de l’exercice supérieure au taux usuel de l’intérêt pour les prêts à long terme sans sûretés spéciales est répartie sur les parts sociales, il est également prélevé au profit du fonds de réserve un dixième du montant dépassant le susdit taux.
 
-##### 5. Fonds de prévoyance<sup>[^751]</sup>
+##### 5. Fonds de prévoyance<sup>[^753]</sup>
 
 ###### Art. 862
 
-<sup>1</sup> Les statuts peuvent notamment prévoir la constitution de fonds destinés soit à créer et à soutenir des institutions[^752] de prévoyance[^753] au profit d’employés et d’ouvriers de l’entreprise, soit à favoriser des associés.
+<sup>1</sup> Les statuts peuvent notamment prévoir la constitution de fonds destinés soit à créer et à soutenir des institutions[^754] de prévoyance[^755] au profit d’employés et d’ouvriers de l’entreprise, soit à favoriser des associés.
 
-<sup>2 à <sup>4</sup></sup> …[^754]
+<sup>2 à <sup>4</sup></sup> …[^756]
 
 ##### 6. Autres réserves
 
@@ -12322,7 +12278,7 @@ Les associés exercent, dans l’assemblée générale ou dans les votations par
 
 <sup>2</sup> L’assemblée générale peut de même constituer d’autres réserves qui ne sont prévues ni par la loi, ni par les statuts, ou qui excédent les exigences de la loi et des statuts, dans la mesure nécessaire pour assurer d’une manière durable la prospérité de l’entreprise.
 
-<sup>3</sup> D’autres sommes peuvent être prélevées de la même manière sur le bénéfice de l’exercice pour créer et soutenir des institutions[^755] de prévoyance[^756] au profit d’employés, d’ouvriers et d’associés, ou telles autres institutions analogues, même si les statuts ne le prévoient pas; ces prélèvements sont soumis aux dispositions qui régissent les fonds statutaires de prévoyance[^757] .
+<sup>3</sup> D’autres sommes peuvent être prélevées de la même manière sur le bénéfice de l’exercice pour créer et soutenir des institutions[^757] de prévoyance[^758] au profit d’employés, d’ouvriers et d’associés, ou telles autres institutions analogues, même si les statuts ne le prévoient pas; ces prélèvements sont soumis aux dispositions qui régissent les fonds statutaires de prévoyance[^759] .
 
 ##### IV. Droit à l’avoir social
 
@@ -12422,9 +12378,9 @@ Ne sont pas valables les dispositions statutaires qui limitent la responsabilit�
 
 <sup>2</sup> Les sommes non recouvrables se répartissent dans la même proportion entre les autres associés et le solde actif est restitué après l’établissement définitif du tableau de distribution. Demeure réservé le recours des associés les uns contre les autres.
 
-<sup>3</sup> Le règlement provisoire des obligations incombant aux associés et l’établissement du tableau de distribution peuvent être l’objet d’une plainte conformément aux dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^758].
+<sup>3</sup> Le règlement provisoire des obligations incombant aux associés et l’établissement du tableau de distribution peuvent être l’objet d’une plainte conformément aux dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^760].
 
-<sup>4</sup> Une ordonnance du Conseil fédéral déterminera la procédure à suivre.[^759]
+<sup>4</sup> Une ordonnance du Conseil fédéral déterminera la procédure à suivre.[^761]
 
 ##### f. Modification du régime de la responsabilité
 
@@ -12432,7 +12388,7 @@ Ne sont pas valables les dispositions statutaires qui limitent la responsabilit�
 
 <sup>1</sup> La responsabilité des associés ou leur obligation d’opérer des versements supplémentaires ne peuvent être modifiées que par une révision des statuts; il en est de même de la réduction ou de la suppression de parts sociales.
 
-<sup>2</sup> Les dispositions du droit de la société anonyme concernant la réduction du capital-actions s’appliquent au surplus à la réduction et à la suppression des parts sociales.[^760]
+<sup>2</sup> Les dispositions du droit de la société anonyme concernant la réduction du capital-actions s’appliquent au surplus à la réduction et à la suppression des parts sociales.[^762]
 
 <sup>3</sup> L’atténuation de la responsabilité des associés ou de leur obligation d’opérer des versements supplémentaires ne s’applique pas aux dettes nées antérieurement à la publication des statuts révisés.
 
@@ -12472,7 +12428,7 @@ Ne sont pas valables les dispositions statutaires qui limitent la responsabilit�
 
 <sup>1</sup> Les droits des créanciers dérivant de la responsabilité personnelle des divers associés peuvent encore être exercés par chacun d’eux dans l’année qui suit la clôture de la procédure de faillite, à moins qu’ils ne soient déjà éteints en vertu d’une disposition légale.
 
-<sup>2</sup> Le droit de recours des associés entre eux se prescrit par trois ans à compter du paiement qui est l’objet du recours.[^761]
+<sup>2</sup> Le droit de recours des associés entre eux se prescrit par trois ans à compter du paiement qui est l’objet du recours.[^763]
 
 ### Chapitre V: Organisation de la société
 
@@ -12486,13 +12442,13 @@ Ne sont pas valables les dispositions statutaires qui limitent la responsabilit�
 
 <sup>2</sup>
 
-Elle a le droit intransmissible:[^762]
+Elle a le droit intransmissible:[^764]
 
 - 1. d’adopter et de modifier les statuts;
-- 2.[^763] de nommer l’administration et l’organe de révision;
-- 2<sup>bis</sup>.[^764] d’approuver les comptes annuels et de statuer le cas échéant sur l’utilisation du bénéfice résultant du bilan;
-- 3.[^765] d’approuver le rapport annuel et les comptes consolidés;
-- 3<sup>bis</sup>.[^766] de décider du remboursement de réserves issues du capital;
+- 2.[^765] de nommer l’administration et l’organe de révision;
+- 2<sup>bis</sup>.[^766] d’approuver les comptes annuels et de statuer le cas échéant sur l’utilisation du bénéfice résultant du bilan;
+- 3.[^767] d’approuver le rapport annuel et les comptes consolidés;
+- 3<sup>bis</sup>.[^768] de décider du remboursement de réserves issues du capital;
 - 4. de donner décharge aux administrateurs;
 - 5. de prendre toutes les décisions qui lui sont réservées par la loi ou les statuts.
 
@@ -12508,7 +12464,7 @@ Les sociétés de plus de trois cents membres, de même que celles où la majori
 
 ###### Art. 881
 
-<sup>1</sup> L’assemblée générale est convoquée par l’administration ou par tout autre organe auquel les statuts confèrent ce droit et, au besoin, par l’organe de révision.[^767] Les liquidateurs et les représentants des obligataires ont également le droit de la convoquer.
+<sup>1</sup> L’assemblée générale est convoquée par l’administration ou par tout autre organe auquel les statuts confèrent ce droit et, au besoin, par l’organe de révision.[^769] Les liquidateurs et les représentants des obligataires ont également le droit de la convoquer.
 
 <sup>2</sup> Elle doit être convoquée lorsque la demande en est faite par le dixième au moins des associés ou, si le nombre de ces derniers est inférieur à trente, par au moins trois d’entre eux.
 
@@ -12560,7 +12516,7 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>1</sup> Les personnes qui ont coopéré d’une manière quelconque à la gestion des affaires sociales ne peuvent prendre part aux décisions qui donnent ou refusent décharge à l’administration.
 
-<sup>2</sup> …[^768]
+<sup>2</sup> …[^770]
 
 ##### VII. Décisions
 
@@ -12570,7 +12526,7 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>1</sup> Sauf disposition contraire de la loi ou des statuts, l’assemblée générale prend ses décisions et procède aux élections à la majorité absolue des voix émises. La même règle s’applique aux votations par correspondance.
 
-<sup>2</sup> La majorité des deux tiers des voix émises est nécessaire pour la dissolution de la société coopérative et pour la révision des statuts. Toutefois, les statuts peuvent assujettir ces décisions à des règles plus rigoureuses.[^769]
+<sup>2</sup> La majorité des deux tiers des voix émises est nécessaire pour la dissolution de la société coopérative et pour la révision des statuts. Toutefois, les statuts peuvent assujettir ces décisions à des règles plus rigoureuses.[^771]
 
 ##### 2. Extension des obligations imposées aux associés
 
@@ -12582,11 +12538,11 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>3</sup> L’exercice du droit de sortie ne peut être subordonné, dans ce cas, au paiement d’une indemnité.
 
-##### VIII. Révocation de l’administration et de l’organe de révision<sup>[^770]</sup>
+##### VIII. Révocation de l’administration et de l’organe de révision<sup>[^772]</sup>
 
 ###### Art. 890
 
-<sup>1</sup> L’assemblée générale peut révoquer les membres de l’administration et de l’organe de révision, ainsi que les fondés de procuration et mandataires nommés par elle.[^771]
+<sup>1</sup> L’assemblée générale peut révoquer les membres de l’administration et de l’organe de révision, ainsi que les fondés de procuration et mandataires nommés par elle.[^773]
 
 <sup>2</sup> Le tribunal peut les révoquer pour de justes motifs, à la requête d’au moins un dixième des associés, en particulier s’ils ont négligé leurs devoirs ou sont incapables de les remplir. Il charge, au besoin, les organes compétents de la société de remplacer les personnes révoquées et prescrit toutes mesures utiles pour la période intermédiaire.
 
@@ -12620,11 +12576,11 @@ Chaque associé a droit à une voix dans l’assemblée générale ou dans les v
 
 <sup>1</sup> Les sociétés d’assurance concessionnaires de plus de mille membres peuvent transférer, en vertu d’une clause statutaire, tout ou partie des attributions de l’assemblée générale à leur administration.
 
-<sup>2</sup> Ne peuvent être transférées les attributions de l’assemblée générale relatives à l’introduction ou à l’extension du régime des versements supplémentaires, à la dissolution de la société, à sa fusion, à sa scission et à la transformation de sa forme juridique.[^772]
+<sup>2</sup> Ne peuvent être transférées les attributions de l’assemblée générale relatives à l’introduction ou à l’extension du régime des versements supplémentaires, à la dissolution de la société, à sa fusion, à sa scission et à la transformation de sa forme juridique.[^774]
 
 ##### XII. Lieu de réunion et recours aux médias électroniques
 
-###### Art. 893a[^773]
+###### Art. 893a[^775]
 
 Les dispositions du droit de la société anonyme concernant le lieu de réunion et le recours aux médias électroniques pour la préparation et la tenue de l’assemblée générale s’appliquent par analogie.
 
@@ -12642,7 +12598,7 @@ Les dispositions du droit de la société anonyme concernant le lieu de réunion
 
 ##### 2. …
 
-###### Art. 895[^774]
+###### Art. 895[^776]
 
 ##### II. Durée des fonctions
 
@@ -12662,11 +12618,11 @@ Les statuts peuvent conférer une partie des obligations et des pouvoirs de l’
 
 ##### 1. En général
 
-###### Art. 898[^775]
+###### Art. 898[^777]
 
 <sup>1</sup> Les statuts peuvent autoriser l’assemblée générale ou l’administration à confier tout ou partie de la gestion ainsi que la représentation à un ou plusieurs gérants, directeurs ou autres personnes, lesquels n’ont pas nécessairement la qualité d’associés.
 
-<sup>2</sup> La société coopérative doit pouvoir être représentée par une personne domiciliée en Suisse. Cette personne doit être un administrateur, un gérant ou un directeur. Elle doit avoir accès à la liste des associés selon l’art. 837.[^776]
+<sup>2</sup> La société coopérative doit pouvoir être représentée par une personne domiciliée en Suisse. Cette personne doit être un administrateur, un gérant ou un directeur. Elle doit avoir accès à la liste des associés selon l’art. 837.[^778]
 
 ##### 2. Étendue et limitation des pouvoirs
 
@@ -12680,11 +12636,11 @@ Les statuts peuvent conférer une partie des obligations et des pouvoirs de l’
 
 ##### 3. Contrat entre la société et son représentant
 
-###### Art. 899a[^777]
+###### Art. 899a[^779]
 
 Si la société est représentée par la personne avec laquelle elle conclut un contrat, celui-ci doit être passé en la forme écrite. Cette exigence ne s’applique pas aux opérations courantes pour lesquelles la prestation de la société ne dépasse pas 1000 francs.
 
-##### 4. Signature<sup>[^778]</sup>
+##### 4. Signature<sup>[^780]</sup>
 
 ###### Art. 900
 
@@ -12692,7 +12648,7 @@ Les personnes autorisées à représenter la société signent en ajoutant leur 
 
 ##### 5. …
 
-###### Art. 901[^779]
+###### Art. 901[^781]
 
 ##### V. Obligations
 
@@ -12715,17 +12671,17 @@ L’administration est responsable:
 
 - 1. de la tenue de ses procès-verbaux et de ceux de l’assemblée générale, ainsi que des livres nécessaires et de la liste des associés;
 - 2. de l’établissement du rapport de gestion et de la remise de celui-ci à la vérification de l’organe de révision conformément à la loi, et
-- 3. de la communication des admissions et des sorties d’associés à l’office du registre du commerce.[^780]
+- 3. de la communication des admissions et des sorties d’associés à l’office du registre du commerce.[^782]
 
 ##### 2. Restitution de prestations
 
-###### Art. 902a[^781]
+###### Art. 902a[^783]
 
 Les dispositions du droit de la société anonyme s’appliquent par analogie à la restitution des prestations.
 
 ##### 3. Menace d’insolvabilité, perte de capital et surendettement
 
-###### Art. 903[^782]
+###### Art. 903[^784]
 
 <sup>1</sup> Les dispositions du droit de la société anonyme régissant la menace d’insolvabilité et le surendettement ainsi que la réévaluation des immeubles et des participations sont applicables par analogie.
 
@@ -12755,7 +12711,7 @@ Les dispositions du droit de la société anonyme s’appliquent par analogie à
 
 ##### I. En général
 
-###### Art. 906[^783]
+###### Art. 906[^785]
 
 <sup>1</sup> Les dispositions du droit de la société anonyme concernant l’organe de révision sont applicables par analogie.
 
@@ -12769,17 +12725,17 @@ Peuvent exiger un contrôle ordinaire des comptes annuels par un organe de révi
 
 ##### II. Contrôle de la liste des associés
 
-###### Art. 907[^784]
+###### Art. 907[^786]
 
 Si les associés d’une société sont individuellement responsables ou sont tenus d’effectuer des versements supplémentaires, l’organe de révision contrôle que la liste des associés est tenue à jour correctement. Si la société n’a pas d’organe de révision, l’administration fait contrôler la liste des associés par un réviseur agréé.
 
 #### D. Carences dans l’organisation de la société
 
-###### Art. 908[^785]
+###### Art. 908[^787]
 
 Les dispositions du droit de la société anonyme concernant les carences dans l’organisation de la société s’appliquent par analogie à la société coopérative.
 
-###### Art. 909 et 910[^786]
+###### Art. 909 et 910[^788]
 
 ### Chapitre VI: Dissolution de la société
 
@@ -12796,7 +12752,7 @@ La société est dissoute:
 
 #### B. Inscription au registre du commerce
 
-###### Art. 912[^787]
+###### Art. 912[^789]
 
 <sup>1</sup> La dissolution d’une société doit être inscrite au registre du commerce.
 
@@ -12820,7 +12776,7 @@ La société est dissoute:
 
 #### D. …
 
-###### Art. 914[^788]
+###### Art. 914[^790]
 
 #### E. Reprise par une corporation de droit public
 
@@ -12836,7 +12792,7 @@ La société est dissoute:
 
 #### A. Envers la société
 
-###### Art. 916[^789]
+###### Art. 916[^791]
 
 Toutes les personnes chargées de l’administration, de la gestion, de la révision ou de la liquidation répondent envers la société du préjudice qu’elles lui causent en manquant intentionnellement ou par négligence à leurs devoirs.
 
@@ -12858,9 +12814,9 @@ Toutes les personnes chargées de l’administration, de la gestion, de la révi
 
 #### D. Prescription
 
-###### Art. 919[^790]
+###### Art. 919[^792]
 
-<sup>1</sup> Les actions en responsabilité régies par les dispositions qui précèdent se prescrivent par trois ans à compter du jour où la partie lésée a eu connaissance du dommage ainsi que de la personne responsable et, dans tous les cas, par dix ans à compter du jour où le fait dommageable s’est produit ou a cessé.[^791]
+<sup>1</sup> Les actions en responsabilité régies par les dispositions qui précèdent se prescrivent par trois ans à compter du jour où la partie lésée a eu connaissance du dommage ainsi que de la personne responsable et, dans tous les cas, par dix ans à compter du jour où le fait dommageable s’est produit ou a cessé.[^793]
 
 <sup>2</sup> Si le fait dommageable résulte d’un acte punissable de la personne responsable, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.
 
@@ -12914,15 +12870,15 @@ Les membres de la société qui entre dans une fédération ne peuvent être ast
 
 ###### Art. 926
 
-<sup>1</sup> Lorsqu’une corporation de droit public telle que la Confédération, un canton, un district ou une commune a un intérêt public dans une société coopérative, les statuts de celle-ci peuvent lui conférer le droit de déléguer des représentants dans l’organe d’administration ou l’organe de révision.[^792]
+<sup>1</sup> Lorsqu’une corporation de droit public telle que la Confédération, un canton, un district ou une commune a un intérêt public dans une société coopérative, les statuts de celle-ci peuvent lui conférer le droit de déléguer des représentants dans l’organe d’administration ou l’organe de révision.[^794]
 
 <sup>2</sup> Les délégués d’une corporation de droit public ont les mêmes droits et obligations que ceux de la société.
 
-<sup>3</sup> Les membres de l’organe d’administration et de révision délégués par une corporation de droit public ne peuvent être révoqués que par elle.[^793] La corporation répond pour ses délégués envers la société, les associés et les créanciers, sous réserve de recours selon le droit applicable de la Confédération ou du canton.
+<sup>3</sup> Les membres de l’organe d’administration et de révision délégués par une corporation de droit public ne peuvent être révoqués que par elle.[^795] La corporation répond pour ses délégués envers la société, les associés et les créanciers, sous réserve de recours selon le droit applicable de la Confédération ou du canton.
 
-# Quatrième partie: Du registre du commerce, des raisons de commerce <br>et de la comptabilité commerciale[^794]
+# Quatrième partie: Du registre du commerce, des raisons de commerce <br>et de la comptabilité commerciale[^796]
 
-## Titre trentième:[^795] Du registre du commerce
+## Titre trentième:[^797] Du registre du commerce
 
 ### A. Définition et objet
 
@@ -12967,11 +12923,11 @@ Par entités juridiques au sens du présent titre, on entend:
 
 <sup>2</sup> Sauf disposition contraire de la loi, les tribunaux et les autorités administratives de la Confédération et des cantons communiquent aux offices du registre du commerce les faits nécessitant une inscription, une modification ou une radiation.
 
-<sup>2bis</sup> L’autorité fédérale de haute surveillance du registre du commerce veille à ce que la base de données centrale des personnes ne comporte pas d’inscriptions incompatibles avec l’interdiction d’exercer une activité en vertu de l’art. 67 du code pénal[^796], de l’art. 50 du code pénal militaire du 13 juin 1927[^797] ou de l’art. 16*a,*al. 1, du droit pénal des mineurs du 20 juin 2003[^798]. Elle vérifie notamment si les fonctions enregistrées dans la base de données centrale des personnes sont compatibles avec les interdictions d’exercer une activité communiquées en vertu de l’art. 64*a*de la loi du 17 juin 2016 sur le casier judiciaire[^799].[^800]
+<sup>2bis</sup> L’autorité fédérale de haute surveillance du registre du commerce veille à ce que la base de données centrale des personnes ne comporte pas d’inscriptions incompatibles avec l’interdiction d’exercer une activité en vertu de l’art. 67 du code pénal[^798], de l’art. 50 du code pénal militaire du 13 juin 1927[^799] ou de l’art. 16*a,*al. 1, du droit pénal des mineurs du 20 juin 2003[^800]. Elle vérifie notamment si les fonctions enregistrées dans la base de données centrale des personnes sont compatibles avec les interdictions d’exercer une activité communiquées en vertu de l’art. 64*a*de la loi du 17 juin 2016 sur le casier judiciaire[^801].[^802]
 
-<sup>2ter</sup> Si elle constate une incompatibilité, elle informe l’office cantonal du registre du commerce compétent.[^801]
+<sup>2ter</sup> Si elle constate une incompatibilité, elle informe l’office cantonal du registre du commerce compétent.[^803]
 
-<sup>2quater</sup> L’office cantonal du registre du commerce somme l’entité juridique de prendre les mesures nécessaires.[^802]
+<sup>2quater</sup> L’office cantonal du registre du commerce somme l’entité juridique de prendre les mesures nécessaires.[^804]
 
 <sup>3</sup> Les renseignements et communications ne sont pas soumis à émolument.
 
@@ -12979,11 +12935,13 @@ Par entités juridiques au sens du présent titre, on entend:
 
 ###### Art. 928b
 
-<sup>1</sup> L’autorité fédérale de haute surveillance du registre du commerce gère les bases de données centrales des entités juridiques et des personnes inscrites dans les registres des cantons.[^803] Les bases de données centrales permettent de différencier et de rechercher les entités juridiques et les personnes inscrites, et de mettre ces données en relation.
+<sup>1</sup> L’autorité fédérale de haute surveillance du registre du commerce gère les bases de données centrales des entités juridiques et des personnes inscrites dans les registres des cantons.[^805] Les bases de données centrales permettent de différencier et de rechercher les entités juridiques et les personnes inscrites, et de mettre ces données en relation.
 
-<sup>2</sup> La saisie dans la base de données centrale des entités juridiques incombe à l’autorité fédérale de haute surveillance du registre du commerce.[^804] Celle-ci fait en sorte que les données publiques des entités juridiques puissent faire gratuitement l’objet d’interrogations spécifiques sur Internet.
+<sup>2</sup> La saisie dans la base de données centrale des entités juridiques incombe à l’autorité fédérale de haute surveillance du registre du commerce.[^806] Celle-ci fait en sorte que les données publiques des entités juridiques puissent faire gratuitement l’objet d’interrogations spécifiques sur Internet.
 
-<sup>3</sup> La saisie dans la base de données centrale des personnes incombe aux offices du registre du commerce. L’autorité fédérale de haute surveillance du registre du commerce fait en sorte que les données des personnes physiques puissent faire gratuitement l’objet d’interrogations spécifiques sur Internet.[^805]
+<sup>3</sup> La saisie dans la base de données centrale des personnes incombe aux offices du registre du commerce. L’autorité fédérale de haute surveillance du registre du commerce fait en sorte que les données des personnes physiques puissent faire gratuitement l’objet d’interrogations spécifiques sur Internet.[^807]
+
+<sup>3bis</sup> Le Conseil fédéral peut étendre la base de données centrales de personnes aux données de personnes non inscrites au registre du commerce qui sont saisies dans un système d’information de la Confédération afin de vérifier l’identité de ces personnes. À cet effet, il peut autoriser les autorités fédérales tant à consulter qu’à saisir des données dans cette base de données. Il règle l’accès aux données saisies par les autorités fédérales dans la base de données centrale de personnes.[^808]
 
 <sup>4</sup> La Confédération est responsable de la sécurité des systèmes d’information et de la légalité du traitement des données.
 
@@ -13013,7 +12971,7 @@ Par entités juridiques au sens du présent titre, on entend:
 
 ###### Art. 930
 
-Les entités juridiques inscrites au registre du commerce reçoivent un numéro d’identification des entreprises tel qu’il est prévu par la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^806].
+Les entités juridiques inscrites au registre du commerce reçoivent un numéro d’identification des entreprises tel qu’il est prévu par la loi fédérale du 18 juin 2010 sur le numéro d’identification des entreprises[^809].
 
 #### III. Inscription obligatoire et inscription volontaire
 
@@ -13051,7 +13009,7 @@ Les entités juridiques inscrites au registre du commerce reçoivent un numéro 
 
 <sup>1</sup> L’office du registre du commerce radie les entités juridiques qui n’exercent plus d’activités et n’ont plus d’actifs réalisables.
 
-<sup>2</sup> Pour ce faire, l’office du registre du commerce somme l’entité juridique de faire valoir un intérêt au maintien de l’inscription. Si la sommation est sans résultat, il somme les autres personnes concernées, par une publication dans la Feuille officielle suisse du commerce, de faire valoir un tel intérêt. Si cette sommation est également sans résultat, l’entité juridique est radiée.[^807]
+<sup>2</sup> Pour ce faire, l’office du registre du commerce somme l’entité juridique de faire valoir un intérêt au maintien de l’inscription. Si la sommation est sans résultat, il somme les autres personnes concernées, par une publication dans la Feuille officielle suisse du commerce, de faire valoir un tel intérêt. Si cette sommation est également sans résultat, l’entité juridique est radiée.[^810]
 
 <sup>3</sup> Lorsqu’une autre personne concernée fait valoir un intérêt au maintien de l’inscription, l’office du registre du commerce transmet l’affaire au tribunal afin que celui-ci tranche.
 
@@ -13059,7 +13017,7 @@ Les entités juridiques inscrites au registre du commerce reçoivent un numéro 
 
 ###### Art. 934a
 
-<sup>1</sup> Après avoir publié, sans résultat, une sommation dans la Feuille officielle suisse du commerce, l’office du registre du commerce radie les entreprises individuelles qui n’ont plus de domicile.[^808]
+<sup>1</sup> Après avoir publié, sans résultat, une sommation dans la Feuille officielle suisse du commerce, l’office du registre du commerce radie les entreprises individuelles qui n’ont plus de domicile.[^811]
 
 <sup>2</sup> Après avoir sommé, sans résultat, l’établissement principal, l’office du registre du commerce radie la succursale dont l’établissement principal, situé en Suisse, n’a plus de domicile.
 
@@ -13136,7 +13094,7 @@ Les autorités du registre du commerce vérifient que les conditions légales re
 
 <sup>2</sup> Si elle ne remédie pas aux carences dans le délai imparti, l’office du registre du commerce transmet l’affaire au tribunal. Celui-ci prend les mesures nécessaires.
 
-<sup>3</sup> Pour les fondations et les entités juridiques qui sont soumises à surveillance en vertu de la loi du 23 juin 2006 sur les placements collectifs[^809], l’affaire est transmise à l’autorité de surveillance.
+<sup>3</sup> Pour les fondations et les entités juridiques qui sont soumises à surveillance en vertu de la loi du 23 juin 2006 sur les placements collectifs[^812], l’affaire est transmise à l’autorité de surveillance.
 
 ### H. Amendes d’ordre
 
@@ -13171,7 +13129,7 @@ Le Conseil fédéral fixe les modalités de la perception des émoluments, en pa
 
 <sup>2</sup> Chaque canton désigne un tribunal supérieur comme unique instance de recours.
 
-<sup>3</sup> Les autorités judiciaires cantonales communiquent immédiatement leurs décisions à l’office du registre du commerce et les notifient à l’autorité fédérale de haute surveillance du registre du commerce.[^810]
+<sup>3</sup> Les autorités judiciaires cantonales communiquent immédiatement leurs décisions à l’office du registre du commerce et les notifient à l’autorité fédérale de haute surveillance du registre du commerce.[^813]
 
 ### K. Ordonnance
 
@@ -13205,13 +13163,13 @@ Le Conseil fédéral édicte les dispositions d’exécution sur:
 
 #### II. Entreprises individuelles
 
-##### 1. Éléments essentiels <sup>[^811]</sup>
+##### 1. Éléments essentiels <sup>[^814]</sup>
 
 ###### Art. 945
 
 <sup>1</sup> Celui qui est seul à la tête d’une maison doit prendre comme élément essentiel de la raison de commerce son nom de famille avec ou sans prénoms.
 
-<sup>2</sup> Lorsque la raison de commerce contient d’autres noms de famille, le nom de famille du titulaire doit être mis en évidence.[^812]
+<sup>2</sup> Lorsque la raison de commerce contient d’autres noms de famille, le nom de famille du titulaire doit être mis en évidence.[^815]
 
 <sup>3</sup> La raison de commerce ne doit pas comprendre d’adjonction pouvant faire présumer l’existence d’une société.
 
@@ -13225,15 +13183,15 @@ Le Conseil fédéral édicte les dispositions d’exécution sur:
 
 <sup>3</sup> Demeurent réservés, à l’égard d’une raison individuelle inscrite dans un autre lieu, les droits dérivant des dispositions relatives à la concurrence déloyale.
 
-###### Art. 947 et 948[^813]
+###### Art. 947 et 948[^816]
 
-###### Art. 949[^814]
+###### Art. 949[^817]
 
 #### III. Raisons sociales
 
 ##### 1. Formation de la raison
 
-###### Art. 950[^815]
+###### Art. 950[^818]
 
 <sup>1</sup> Les sociétés commerciales et les sociétés coopératives peuvent, sous réserve des dispositions générales sur la formation des raisons de commerce, former librement leur raison de commerce. Celle-ci doit en désigner la forme juridique.
 
@@ -13241,7 +13199,7 @@ Le Conseil fédéral édicte les dispositions d’exécution sur:
 
 ##### 2. Droit exclusif à la raison de commerce inscrite
 
-###### Art. 951[^816]
+###### Art. 951[^819]
 
 La raison de commerce d’une société commerciale ou d’une société coopérative doit se distinguer nettement de toute autre raison de commerce d’une société commerciale ou d’une société coopérative déjà inscrite en Suisse.
 
@@ -13255,7 +13213,7 @@ La raison de commerce d’une société commerciale ou d’une société coopér
 
 #### V. …
 
-###### Art. 953[^817]
+###### Art. 953[^820]
 
 #### VI. Changement de nom
 
@@ -13265,13 +13223,13 @@ L’ancienne raison de commerce peut être maintenue si le nom du titulaire ou d
 
 ### B. Obligation d’utiliser la raison de commerce et le nom
 
-###### Art. 954a[^818]
+###### Art. 954a[^821]
 
 <sup>1</sup> La raison de commerce ou le nom inscrits au registre du commerce doivent figurer de manière complète et inchangée dans la correspondance, les bulletins de commande, les factures et les communications de la société.
 
 <sup>2</sup> L’utilisation complémentaire d’abréviations, de logos, de noms commerciaux, d’enseignes ou d’indications analogues est admissible.
 
-### C. Contrôle officiel<sup>[^819]</sup>
+### C. Contrôle officiel<sup>[^822]</sup>
 
 ###### Art. 955
 
@@ -13279,11 +13237,11 @@ Le préposé au registre du commerce doit inviter d’office les intéressés à
 
 ### D. Réserve en faveur des autres dispositions fédérales
 
-###### Art. 955a[^820]
+###### Art. 955a[^823]
 
 L’inscription d’une raison de commerce au registre ne libère pas l’ayant droit de l’obligation de respecter les autres dispositions fédérales, notamment celles qui établissent une protection contre les tromperies dans les relations commerciales.
 
-### E. Protection des raisons de commerce<sup>[^821]</sup>
+### E. Protection des raisons de commerce<sup>[^824]</sup>
 
 ###### Art. 956
 
@@ -13291,7 +13249,7 @@ L’inscription d’une raison de commerce au registre ne libère pas l’ayant 
 
 <sup>2</sup> Celui qui subit un préjudice du fait de l’usage indu d’une raison de commerce peut demander au juge d’y mettre fin et, s’il y a faute, réclamer des dommages-intérêts.
 
-## Titre trente-deuxième:[^822] De la comptabilité commerciale, de la présentation des comptes, des autres devoirs de transparence et de diligence[^823]
+## Titre trente-deuxième:[^825] De la comptabilité commerciale, de la présentation des comptes, des autres devoirs de transparence et de diligence[^826]
 
 ### Chapitre I: Dispositions générales
 
@@ -13312,7 +13270,7 @@ Les entreprises suivantes ne tiennent qu’une comptabilité des recettes et des
 
 - 1. les entreprises individuelles et les sociétés de personnes qui ont réalisé un chiffre d’affaires inférieur à 500 000 francs lors du dernier exercice;
 - 2. les associations et les fondations qui n’ont pas l’obligation de requérir leur inscription au registre du commerce;
-- 3. les fondations dispensées de l’obligation de désigner un organe de révision en vertu de l’art. 83*b*, al. 2, CC[^824].
+- 3. les fondations dispensées de l’obligation de désigner un organe de révision en vertu de l’art. 83*b*, al. 2, CC[^827].
 
 <sup>3</sup> Le principe de régularité de la comptabilité s’applique par analogie aux entreprises visées à l’al. 2.
 
@@ -13370,7 +13328,7 @@ La comptabilité est tenue conformément au principe de régularité, qui compre
 
 <sup>2</sup> Si les produits nets des ventes des biens et des prestations de services ou les produits financiers ne dépassent pas 100 000 francs, il est possible de déroger au principe de la délimitation périodique et d’établir une comptabilité de dépenses et de recettes.
 
-<sup>3</sup> Si les comptes ne sont pas présentés en francs, le cours moyen de l’exercice est déterminant pour établir la valeur fixée à l’al. 2.[^825]
+<sup>3</sup> Si les comptes ne sont pas présentés en francs, le cours moyen de l’exercice est déterminant pour établir la valeur fixée à l’al. 2.[^828]
 
 ##### III. Principe de régularité
 
@@ -13417,7 +13375,7 @@ Les comptes annuels individuels et les comptes annuels consolidés accompagnés 
 
 <sup>2</sup> Les autres entreprises doivent reconnaître à tout créancier qui fait valoir un intérêt digne de protection le droit de consulter le rapport de gestion et les rapports de révision. En cas de litige, le juge tranche.
 
-<sup>3</sup> Lorsque l’entreprise fait usage des possibilités de renonciation prévues aux art. 961*d*, al. 1, 962, al. 3, ou 963*a*, al. 1, ch. 2, la publication et la consultation sont soumises aux règles applicables à ses propres comptes annuels.[^826]
+<sup>3</sup> Lorsque l’entreprise fait usage des possibilités de renonciation prévues aux art. 961*d*, al. 1, 962, al. 3, ou 963*a*, al. 1, ch. 2, la publication et la consultation sont soumises aux règles applicables à ses propres comptes annuels.[^829]
 
 #### E. Tenue et conservation des livres
 
@@ -13431,7 +13389,7 @@ Les comptes annuels individuels et les comptes annuels consolidés accompagnés 
 
 <sup>4</sup> Le Conseil fédéral édicte les dispositions relatives aux livres à tenir, aux principes régissant leur tenue et leur conservation et aux supports d’information pouvant être utilisés.
 
-### Chapitre II: Comptes annuels et comptes intermédiaires[^827]
+### Chapitre II: Comptes annuels et comptes intermédiaires[^830]
 
 #### A. Bilan
 
@@ -13496,10 +13454,10 @@ Le passif du bilan est présenté par ordre d’exigibilité décroissante; il c
   - a. capital social ou capital de la fondation, le cas échéant ventilé par catégories de droits de participation,
   - b. réserve légale issue du capital,
   - c. réserve légale issue du bénéfice,
-  - d.[^828] réserves facultatives issues du bénéfice,
-  - e.[^829] propres parts du capital, en diminution des capitaux propres,
-  - f.[^830] bénéfice reporté ou perte reportée en diminution des capitaux propres,
-  - g.[^831] bénéfice de l’exercice ou perte de l’exercice en diminution des capitaux propres.
+  - d.[^831] réserves facultatives issues du bénéfice,
+  - e.[^832] propres parts du capital, en diminution des capitaux propres,
+  - f.[^833] bénéfice reporté ou perte reportée en diminution des capitaux propres,
+  - g.[^834] bénéfice de l’exercice ou perte de l’exercice en diminution des capitaux propres.
 
 <sup>3</sup> Le bilan ou l’annexe font apparaître d’autres postes si ceux-ci sont importants pour l’évaluation du patrimoine ou de la situation financière par des tiers ou si cela répond aux usages dans le secteur d’activité de l’entreprise.
 
@@ -13564,7 +13522,7 @@ L’annexe comporte également les indications suivantes, à moins qu’elles ne
 - 1. la raison de commerce ou le nom, la forme juridique et le siège de l’entreprise;
 - 2. le cas échéant, une déclaration attestant que la moyenne annuelle des emplois à plein temps n’est pas supérieure, selon le cas, à 10, à 50 ou à 250;
 - 3. la raison de commerce, la forme juridique et le siège des entreprises dans lesquelles une participation directe ou une participation indirecte importante est détenue, ainsi que la part du capital et la part des droits de vote;
-- 4.[^832] le nombre de parts de son propre capital détenues par l’entreprise ou par les entreprises qu’elle contrôle (art. 963);
+- 4.[^835] le nombre de parts de son propre capital détenues par l’entreprise ou par les entreprises qu’elle contrôle (art. 963);
 - 5. l’acquisition et l’aliénation par l’entreprise de ses propres parts sociales et les conditions auxquelles elles ont été acquises ou aliénées;
 - 6. la valeur résiduelle des dettes découlant d’opérations de crédit-bail assimilables à des contrats de vente et des autres dettes résultant d’opérations de crédit-bail, dans la mesure où celles-ci n’échoient pas ni ne peuvent être dénoncées dans les douze mois qui suivent la date du bilan;
 - 7. les dettes envers des institutions de prévoyance;
@@ -13574,8 +13532,8 @@ L’annexe comporte également les indications suivantes, à moins qu’elles ne
 - 11. le nombre et la valeur des droits de participation ou des options sur de tels droits accordés aux membres de l’ensemble des organes de direction ou d’administration ainsi qu’aux collaborateurs;
 - 12. les explications relatives aux postes extraordinaires, uniques ou hors période du compte de résultat;
 - 13. les événements importants survenus après la date du bilan;
-- 14.[^833] en cas de démission avant le terme du mandat ou de révocation de l’organe de révision, les raisons de ce départ;
-- 15.[^834] toutes les augmentations et réductions du capital auxquelles le conseil d’administration a procédé dans les limites de la marge de fluctuation.
+- 14.[^836] en cas de démission avant le terme du mandat ou de révocation de l’organe de révision, les raisons de ce départ;
+- 15.[^837] toutes les augmentations et réductions du capital auxquelles le conseil d’administration a procédé dans les limites de la marge de fluctuation.
 
 <sup>3</sup> Les entreprises individuelles et les sociétés de personnes ne sont pas tenues d’établir une annexe si elles ne sont pas soumises aux dispositions régissant l’établissement des comptes des grandes entreprises. Si les dispositions sur la structure minimale du bilan et du compte de résultat requièrent des informations supplémentaires et que l’entreprise n’établit pas d’annexe, elle fournit directement les informations requises dans le bilan ou dans le compte de résultat.
 
@@ -13654,7 +13612,7 @@ En outre, des provisions peuvent être constituées notamment aux titres suivant
 
 #### E. Comptes intermédiaires
 
-###### Art. 960f[^835]
+###### Art. 960f[^838]
 
 <sup>1</sup> Les comptes intermédiaires sont établis selon les règles applicables aux comptes annuels et se composent d’un bilan, d’un compte de résultat et d’une annexe. Les dispositions applicables aux grandes entreprises et aux groupes sont réservées.
 
@@ -13714,7 +13672,7 @@ Le rapport annuel précise en particulier les éléments suivants:
 
 <sup>3</sup> Le rapport annuel ne doit pas être en contradiction avec la situation économique présentée dans les comptes annuels.
 
-#### E. Simplifications[^836]
+#### E. Simplifications[^839]
 
 ###### Art. 961d
 
@@ -13723,7 +13681,7 @@ Le rapport annuel précise en particulier les éléments suivants:
 L’entreprise peut renoncer aux mentions supplémentaires dans l’annexe aux comptes annuels, au tableau des flux de trésorerie et au rapport annuel:
 
 - 1. lorsqu’elle établit des états financiers ou des comptes consolidés selon une norme comptable reconnue;
-- 2. lorsqu’une personne morale qui la contrôle établit des comptes consolidés selon une norme comptable reconnue.[^837]
+- 2. lorsqu’une personne morale qui la contrôle établit des comptes consolidés selon une norme comptable reconnue.[^840]
 
 <sup>2</sup>
 
@@ -13789,7 +13747,7 @@ Une personne morale est réputée contrôler une autre entreprise si elle satisf
 - 2. elle dispose directement ou indirectement du droit de désigner ou de révoquer la majorité des membres de l’organe supérieur de direction ou d’administration;
 - 3. elle peut exercer une influence dominante en vertu des statuts, de l’acte de fondation, d’un contrat ou d’instruments analogues.
 
-<sup>3</sup> La norme comptable reconnue conformément à l’art. 963*b* peut déterminer les entreprises dont les comptes sont consolidés.[^838]
+<sup>3</sup> La norme comptable reconnue conformément à l’art. 963*b* peut déterminer les entreprises dont les comptes sont consolidés.[^841]
 
 <sup>4</sup> Les associations, les fondations et les sociétés coopératives peuvent transférer l’obligation d’établir des comptes consolidés à une entreprise contrôlée si celle-ci réunit toutes les autres entreprises sous une direction unique par la détention d’une majorité des voix ou d’une autre manière et prouve qu’elle les contrôle effectivement.
 
@@ -13814,11 +13772,11 @@ Une personne morale est libérée de l’obligation de dresser des comptes conso
 La personne morale reste néanmoins tenue d’établir des comptes consolidés si elle satisfait à l’une des conditions suivantes:
 
 - 1. cette opération est nécessaire pour garantir une appréciation fiable de sa situation économique;
-- 2.[^839] des associés représentant au moins 20 % du capital social, 10 % des associés de la société coopérative ou 20 % des membres de l’association l’exigent;
+- 2.[^842] des associés représentant au moins 20 % du capital social, 10 % des associés de la société coopérative ou 20 % des membres de l’association l’exigent;
 - 3. un associé ou un membre de l’association répondant personnellement des dettes de l’entreprise ou soumis à une obligation de faire des versements supplémentaires l’exige;
 - 4. l’autorité de surveillance de la fondation l’exige.
 
-<sup>3</sup> Si les comptes ne sont pas présentés en francs, les cours de conversion déterminants pour établir les valeurs fixées à l’al. 1, ch. 1, sont, pour le total du bilan, le cours de conversion à la date de clôture du bilan, et pour le chiffre d’affaires, le cours moyen de l’exercice.[^840]
+<sup>3</sup> Si les comptes ne sont pas présentés en francs, les cours de conversion déterminants pour établir les valeurs fixées à l’al. 1, ch. 1, sont, pour le total du bilan, le cours de conversion à la date de clôture du bilan, et pour le chiffre d’affaires, le cours moyen de l’exercice.[^843]
 
 #### C. Normes comptables reconnues
 
@@ -13844,9 +13802,9 @@ Dans les cas suivants, l’entreprise reste tenue d’établir des comptes conso
 - 2. un associé ou un membre de l’association qui répond personnellement des dettes de l’entreprise ou est soumis à une obligation de faire des versements supplémentaires l’exigent;
 - 3. l’autorité de surveillance de la fondation l’exige.
 
-###### Art. 964[^841]
+###### Art. 964[^844]
 
-### Chapitre VI:[^842] Transparence sur les questions non financières
+### Chapitre VI:[^845] Transparence sur les questions non financières
 
 #### A. Principe
 
@@ -13856,7 +13814,7 @@ Dans les cas suivants, l’entreprise reste tenue d’établir des comptes conso
 
 Les entreprises rédigent annuellement un rapport sur les questions non financières lorsqu’elles:
 
-- 1. sont des sociétés d’intérêt public au sens de l’art. 2, let. c, de la loi du 16 décembre 2005 sur la surveillance de la révision[^843];
+- 1. sont des sociétés d’intérêt public au sens de l’art. 2, let. c, de la loi du 16 décembre 2005 sur la surveillance de la révision[^846];
 - 2. atteignent au cours de deux exercices consécutifs, conjointement avec une ou plusieurs entreprises suisses ou étrangères qu’elles contrôlent, un effectif de 500 emplois à plein temps au moins en moyenne annuelle, et
 - 3.
   dépassent au cours de deux exercices consécutifs, conjointement avec une ou plusieurs entreprises suisses ou étrangères qu’elles contrôlent, au moins une des valeurs suivantes:
@@ -13912,13 +13870,13 @@ L’organe suprême de direction ou d’administration veille à ce que le rappo
 
 <sup>3</sup> L’art. 958*f*s’applique par analogie à la tenue et à la conservation des rapports.
 
-### Chapitre VII:[^844] Transparence dans les entreprises de matières premières
+### Chapitre VII:[^847] Transparence dans les entreprises de matières premières
 
 #### A. Principe
 
 ###### Art. 964d
 
-<sup>1</sup> Les entreprises que la loi soumet au contrôle ordinaire et qui sont, directement ou par l’intermédiaire d’une entreprise qu’elles contrôlent, actives dans la production de minerais, de pétrole ou de gaz naturel ou dans l’exploitation de forêts primaires, doivent établir chaque année un rapport sur les paiements effectués au profit de gouvernements.[^845]
+<sup>1</sup> Les entreprises que la loi soumet au contrôle ordinaire et qui sont, directement ou par l’intermédiaire d’une entreprise qu’elles contrôlent, actives dans la production de minerais, de pétrole ou de gaz naturel ou dans l’exploitation de forêts primaires, doivent établir chaque année un rapport sur les paiements effectués au profit de gouvernements.[^848]
 
 <sup>2</sup> Les entreprises tenues d’établir des comptes annuels consolidés établissent un rapport consolidé sur leurs paiements au profit de gouvernements (rapport sur les paiements du groupe); celui-ci remplace le rapport des sociétés du groupe.
 
@@ -13980,7 +13938,7 @@ L’art. 958*f* s’applique par analogie à la tenue et à la conservation du r
 
 Le Conseil fédéral peut, dans le cadre d’une procédure harmonisée à l’échelle internationale, décider que les obligations visées aux art. 964*d* à 964*h* s’appliquent également aux entreprises actives dans le négoce de matières premières.
 
-### Chapitre VIII:[^846] Devoirs de diligence et de transparence en matière de minerais et de métaux provenant de zones de conflit et en matière de travail des enfants
+### Chapitre VIII:[^849] Devoirs de diligence et de transparence en matière de minerais et de métaux provenant de zones de conflit et en matière de travail des enfants
 
 #### A. Principe
 
@@ -14036,7 +13994,7 @@ L’organe suprême de direction ou d’administration veille à ce que le rappo
 
 <sup>5</sup> Les entreprises qui offrent des biens ou des services d’entreprises ayant établi un rapport ne sont pas tenues d’établir un rapport pour ces produits ou services.
 
-# Cinquième partie: Des papiers-valeurs[^847]
+# Cinquième partie: Des papiers-valeurs[^850]
 
 ## Titre trente-troisième: Des titres nominatifs, au porteur ou à ordre
 
@@ -14118,9 +14076,9 @@ Demeurent réservées les règles spéciales concernant les divers papiers-valeu
 
 #### G. Dépôt collectif, certificat global et droits-valeurs simples
 
-##### I. Dépôt collectif de papiers-valeurs[^848]
+##### I. Dépôt collectif de papiers-valeurs[^851]
 
-###### Art. 973a[^849]
+###### Art. 973a[^852]
 
 <sup>1</sup> Le dépositaire est autorisé à conserver ensemble les papiers-valeurs fongibles de plusieurs déposants à moins qu’un déposant n’exige expressément la conservation séparée de ses titres.
 
@@ -14130,17 +14088,17 @@ Demeurent réservées les règles spéciales concernant les divers papiers-valeu
 
 ##### II. Certificat global
 
-###### Art. 973b[^850]
+###### Art. 973b[^853]
 
 <sup>1</sup> Le débiteur peut émettre des certificats globaux ou remplacer par un certificat global les papiers-valeurs fongibles conservés par un même dépositaire, pour autant que les conditions de l’émission ou ses statuts le prévoient ou que les déposants aient donné leur consentement.
 
 <sup>2</sup> Le certificat global est un papier-valeur de même espèce que les papiers-valeurs qu’il remplace. Il appartient en copropriété aux propriétaires des titres qu’il remplace à proportion de leurs quote-parts respectives. L’art. 973*a*, al. 2, est applicable par analogie aux droits des copropriétaires.
 
-##### III. Droits-valeurs simples[^851]
+##### III. Droits-valeurs simples[^854]
 
-###### Art. 973c[^852]
+###### Art. 973c[^855]
 
-<sup>1</sup> Le débiteur peut émettre des droits-valeurs simples ou remplacer par de tels droits-valeurs des papiers-valeurs fongibles ou des certificats globaux conservés par un même dépositaire, pour autant que les conditions de l’émission ou ses statuts le prévoient ou que les déposants aient donné leur consentement.[^853]
+<sup>1</sup> Le débiteur peut émettre des droits-valeurs simples ou remplacer par de tels droits-valeurs des papiers-valeurs fongibles ou des certificats globaux conservés par un même dépositaire, pour autant que les conditions de l’émission ou ses statuts le prévoient ou que les déposants aient donné leur consentement.[^856]
 
 <sup>2</sup> Le débiteur inscrit dans un registre le nombre et la valeur nominale des droits-valeurs émis ainsi que leurs créanciers. Ce registre n’est pas public.
 
@@ -14152,7 +14110,7 @@ Demeurent réservées les règles spéciales concernant les divers papiers-valeu
 
 ##### I. Constitution
 
-###### Art. 973d[^854]
+###### Art. 973d[^857]
 
 <sup>1</sup>
 
@@ -14174,7 +14132,7 @@ Le registre de droits-valeurs doit satisfaire aux exigences suivantes:
 
 ##### II. Effets
 
-###### Art. 973e[^855]
+###### Art. 973e[^858]
 
 <sup>1</sup> Le débiteur d’un droit-valeur inscrit n’a le droit et n’est tenu de s’exécuter qu’envers la personne à qui le registre de droits-valeurs confère la qualité de créancier et contre une adaptation correspondante du registre.
 
@@ -14192,7 +14150,7 @@ Le débiteur ne peut opposer à l’action dérivant d’un droit-valeur inscrit
 
 ##### III. Transfert
 
-###### Art. 973f[^856]
+###### Art. 973f[^859]
 
 <sup>1</sup> Le transfert d’un droit-valeur inscrit est régi par les règles de la convention d’inscription.
 
@@ -14208,7 +14166,7 @@ En cas de faillite du créancier d’un droit-valeur inscrit, d’exécution d�
 
 ##### IV. Sûretés
 
-###### Art. 973g[^857]
+###### Art. 973g[^860]
 
 <sup>1</sup>
 
@@ -14221,12 +14179,12 @@ Une sûreté peut être constituée sans transfert de droit-valeur inscrit si le
 
 Au surplus:
 
-- 1. le droit de rétention sur les droits-valeurs inscrits est régi par les dispositions sur le droit de rétention applicables aux papiers-valeurs (art. 895 à 898 CC[^858]);
+- 1. le droit de rétention sur les droits-valeurs inscrits est régi par les dispositions sur le droit de rétention applicables aux papiers-valeurs (art. 895 à 898 CC[^861]);
 - 2. le droit de gage sur les droits-valeurs inscrits est régi par les dispositions relatives au gage sur les créances et autres droits applicables aux papiers-valeurs (art. 899 à 906 CC).
 
 ##### V. Annulation
 
-###### Art. 973h[^859]
+###### Art. 973h[^862]
 
 <sup>1</sup> L’ayant droit d’un droit-valeur inscrit peut requérir du juge l’annulation de ce droit-valeur s’il rend plausible qu’il avait le pouvoir d’en disposer et qu’il a perdu ce pouvoir. S’il obtient l’annulation, il peut faire valoir son droit en dehors du registre ou demander à ses frais au débiteur l’attribution d’un nouveau droit-valeur inscrit. La procédure et les effets de l’annulation sont régis pour le surplus par les art. 982 à 986 qui sont applicables par analogie.
 
@@ -14234,7 +14192,7 @@ Au surplus:
 
 ##### VI. Information et responsabilité
 
-###### Art. 973i[^860]
+###### Art. 973i[^863]
 
 <sup>1</sup>
 
@@ -14313,13 +14271,13 @@ Le débiteur qui s’est réservé, sur le titre nominatif, la faculté de payer
 
 ##### I. En général
 
-##### 1. Requête<sup>[^861]</sup>
+##### 1. Requête<sup>[^864]</sup>
 
 ###### Art. 981
 
 <sup>1</sup> L’annulation des titres au porteur, tels qu’actions, obligations, bons de jouissance, feuilles de coupons, talons pour le renouvellement des feuilles de coupons, mais à l’exclusion des coupons isolés, est prononcée par le juge à la requête de l’ayant droit.
 
-<sup>2</sup> …[^862]
+<sup>2</sup> …[^865]
 
 <sup>3</sup> Le requérant doit rendre plausible qu’il a possédé le titre et qu’il l’a perdu.
 
@@ -14343,7 +14301,7 @@ Si le juge estime dignes de foi les allégations du requérant au sujet de la po
 
 ###### Art. 984
 
-<sup>1</sup> La sommation de produire le titre est publiée dans la Feuille officielle suisse du commerce.[^863]
+<sup>1</sup> La sommation de produire le titre est publiée dans la Feuille officielle suisse du commerce.[^866]
 
 <sup>2</sup> Le juge peut exceptionnellement prescrire telles autres mesures de publicité qui lui paraîtraient utiles.
 
@@ -14383,7 +14341,7 @@ Ne peuvent être l’objet d’une demande d’annulation les billets de banque 
 
 #### D. Cédule hypothécaire
 
-###### Art. 989[^864]
+###### Art. 989[^867]
 
 Les dispositions spéciales relatives à la cédule hypothécaire au porteur sont réservées.
 
@@ -14752,7 +14710,7 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 <sup>1</sup> Le porteur d’une lettre de change payable à jour fixe ou à un certain délai de date ou de vue doit présenter la lettre de change au paiement, soit le jour où elle est payable, soit l’un des deux jours ouvrables qui suivent.
 
-<sup>2</sup> La présentation d’une lettre de change à une chambre de compensation reconnue par la Banque nationale suisse équivaut à une présentation au paiement.[^865]
+<sup>2</sup> La présentation d’une lettre de change à une chambre de compensation reconnue par la Banque nationale suisse équivaut à une présentation au paiement.[^868]
 
 ##### 2. Quittance. Paiement partiel
 
@@ -14796,7 +14754,7 @@ La lettre de change peut être, jusqu’à l’échéance, présentée à l’ac
 
 ##### 1. Recours du porteur
 
-###### Art. 1033[^866]
+###### Art. 1033[^869]
 
 Le porteur peut exercer ses recours contre les endosseurs, le tireur et les autres obligés: <br>à l’échéance: <br>si le paiement n’a pas eu lieu; <br>même avant l’échéance:
 
@@ -15217,7 +15175,7 @@ La prescription est interrompue par l’introduction d’une action en justice, 
 
 ###### Art. 1072
 
-<sup>1</sup> Celui qui est dessaisi sans sa volonté d’une lettre de change peut requérir du juge une ordonnance interdisant au tiré de payer le titre.[^867]
+<sup>1</sup> Celui qui est dessaisi sans sa volonté d’une lettre de change peut requérir du juge une ordonnance interdisant au tiré de payer le titre.[^870]
 
 <sup>2</sup> Dans cette ordonnance, le juge autorise le tiré à consigner, lors de l’échéance, le montant de la lettre de change et il désigne le lieu de la consignation.
 
@@ -15259,7 +15217,7 @@ Après ces justifications, le juge somme le détenteur inconnu de produire la le
 
 ###### Art. 1077
 
-<sup>1</sup> La sommation de produire la lettre de change est publiée dans la Feuille officielle suisse du commerce.[^868]
+<sup>1</sup> La sommation de produire la lettre de change est publiée dans la Feuille officielle suisse du commerce.[^871]
 
 <sup>2</sup> Le juge peut exceptionnellement prescrire telles autres mesures de publicité qui lui paraîtraient utiles.
 
@@ -15297,9 +15255,9 @@ Après ces justifications, le juge somme le détenteur inconnu de produire la le
 
 ###### Art. 1081
 
-<sup>1</sup> Le paiement d’une lettre de change dont l’échéance est à un dimanche ou à un autre jour reconnu férié[^869] par l’État ne peut être exigé que le premier jour ouvrable qui suit. De même, tous autres actes relatifs à la lettre de change, notamment la présentation à l’acceptation et le protêt, ne peuvent être faits qu’un jour ouvrable.
+<sup>1</sup> Le paiement d’une lettre de change dont l’échéance est à un dimanche ou à un autre jour reconnu férié[^872] par l’État ne peut être exigé que le premier jour ouvrable qui suit. De même, tous autres actes relatifs à la lettre de change, notamment la présentation à l’acceptation et le protêt, ne peuvent être faits qu’un jour ouvrable.
 
-<sup>2</sup> Lorsqu’un de ces actes doit être accompli dans un certain délai dont le dernier jour est un dimanche ou un autre jour reconnu férié[^870] par l’État, ce délai est prorogé jusqu’au premier jour ouvrable qui en suit l’expiration. Les jours fériés intermédiaires sont compris dans la computation du délai.
+<sup>2</sup> Lorsqu’un de ces actes doit être accompli dans un certain délai dont le dernier jour est un dimanche ou un autre jour reconnu férié[^873] par l’État, ce délai est prorogé jusqu’au premier jour ouvrable qui en suit l’expiration. Les jours fériés intermédiaires sont compris dans la computation du délai.
 
 ##### b. Calcul des délais
 
@@ -15644,7 +15602,7 @@ Lorsqu’un chèque est tiré entre deux places ayant des calendriers différent
 
 ##### 4. Présentation à une chambre de compensation
 
-###### Art. 1118[^871]
+###### Art. 1118[^874]
 
 La présentation d’un chèque à une chambre de compensation reconnue par la Banque nationale suisse équivaut à la présentation au paiement.
 
@@ -15736,7 +15694,7 @@ Le tiré qui paie un chèque endossable est obligé de vérifier la régularité
 
 <sup>1</sup> Le porteur d’un chèque de compensation peut toutefois exiger du tiré qu’il paie comptant et, faute par celui-ci de le faire, exercer son recours si le tiré est en faillite, a suspendu ses paiements ou a été l’objet d’une saisie infructueuse.
 
-<sup>2</sup> Il en est de même du porteur qui, par suite de mesures prises en application de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^872], ne peut pas disposer de son avoir auprès du tiré.
+<sup>2</sup> Il en est de même du porteur qui, par suite de mesures prises en application de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^875], ne peut pas disposer de son avoir auprès du tiré.
 
 ##### c. Droits du porteur en cas de refus d’opérer virement ou compensation
 
@@ -15815,7 +15773,7 @@ Sauf les chèques au porteur, tout chèque émis dans un pays et payable dans un
 
 ###### Art. 1135
 
-Dans le présent chapitre, le mot «banquier» comprend les raisons de commerce qui sont soumises à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^873].
+Dans le présent chapitre, le mot «banquier» comprend les raisons de commerce qui sont soumises à la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^876].
 
 ##### 2. Délais
 
@@ -15825,7 +15783,7 @@ Dans le présent chapitre, le mot «banquier» comprend les raisons de commerce 
 
 <sup>1</sup> La présentation et le protêt d’un chèque ne peuvent être faits qu’un jour ouvrable.
 
-<sup>2</sup> Lorsque le dernier jour du délai accordé par la loi pour l’accomplissement des actes relatifs au chèque et notamment pour la présentation ou pour l’établissement du protêt ou d’un acte équivalent, est un dimanche ou un autre jour reconnu férié[^874] par l’État, ce délai est prorogé jusqu’au premier jour ouvrable qui en suit l’expiration. Les jours fériés intermédiaires sont compris dans la computation du délai.
+<sup>2</sup> Lorsque le dernier jour du délai accordé par la loi pour l’accomplissement des actes relatifs au chèque et notamment pour la présentation ou pour l’établissement du protêt ou d’un acte équivalent, est un dimanche ou un autre jour reconnu férié[^877] par l’État, ce délai est prorogé jusqu’au premier jour ouvrable qui en suit l’expiration. Les jours fériés intermédiaires sont compris dans la computation du délai.
 
 ##### b. Calcul des délais
 
@@ -15973,7 +15931,7 @@ Les assignations qui ne sont pas définies dans le titre comme effets de change,
 
 ###### Art. 1150
 
-Les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^875] relatives à la poursuite pour effets de change ne sont pas applicables à l’assignation à ordre.
+Les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^878] relatives à la poursuite pour effets de change ne sont pas applicables à l’assignation à ordre.
 
 ##### II. Promesse de payer à ordre
 
@@ -15983,7 +15941,7 @@ Les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour det
 
 <sup>2</sup> Toutefois, les promesses de payer créées à ordre ne sont pas soumises aux règles concernant le paiement par intervention.
 
-<sup>3</sup> Les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^876] relatives à la poursuite pour effets de change ne sont pas applicables aux promesses de payer à ordre.
+<sup>3</sup> Les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^879] relatives à la poursuite pour effets de change ne sont pas applicables aux promesses de payer à ordre.
 
 #### C. Autres titres endossables
 
@@ -15999,7 +15957,7 @@ Les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour det
 
 #### A. Conditions
 
-##### I. En général[^877]
+##### I. En général[^880]
 
 ###### Art. 1153
 
@@ -16016,7 +15974,7 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 ##### II. Titres représentatifs de marchandises d’un registre de droits-valeurs
 
-###### Art. 1153a[^878]
+###### Art. 1153a[^881]
 
 <sup>1</sup> Les parties peuvent prévoir des titres représentatifs de marchandises sous la forme de droits-valeurs inscrits. Les art. 1154 et 1155 sont applicables par analogie.
 
@@ -16042,9 +16000,9 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 ### Chapitre I: …
 
-###### Art. 1156[^879]
+###### Art. 1156[^882]
 
-### Chapitre II: De la communauté des créanciers dans les emprunts par obligations[^880]
+### Chapitre II: De la communauté des créanciers dans les emprunts par obligations[^883]
 
 #### A. Conditions
 
@@ -16142,9 +16100,9 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 <sup>2</sup> Le débiteur est tenu de la convoquer dans les vingt jours lorsque des créanciers qui possèdent ensemble au moins un vingtième du capital en circulation ou lorsque le représentant de la communauté le demandent par écrit en indiquant le but et les motifs de cette convocation.
 
-<sup>3</sup> Si le débiteur ne donne pas suite à la demande, le juge peut autoriser ses auteurs à convoquer eux-mêmes l’assemblée. Le juge du siège actuel ou du dernier siège du débiteur en Suisse est impérativement compétent.[^881]
+<sup>3</sup> Si le débiteur ne donne pas suite à la demande, le juge peut autoriser ses auteurs à convoquer eux-mêmes l’assemblée. Le juge du siège actuel ou du dernier siège du débiteur en Suisse est impérativement compétent.[^884]
 
-<sup>4</sup> Lorsque le débiteur n’a ou n’avait qu’un établissement en Suisse, le tribunal du lieu de cet établissement est impérativement compétent.[^882]
+<sup>4</sup> Lorsque le débiteur n’a ou n’avait qu’un établissement en Suisse, le tribunal du lieu de cet établissement est impérativement compétent.[^885]
 
 ##### 2. Sursis
 
@@ -16152,7 +16110,7 @@ Les titres représentatifs de marchandises émis comme papiers-valeurs par un en
 
 <sup>1</sup> Il est sursis à l’exercice des droits exigibles appartenant aux créanciers de l’emprunt dès que la convocation de l’assemblée des créanciers a été régulièrement publiée et jusqu’à ce que la procédure devant l’autorité de concordat soit définitivement close.
 
-<sup>2</sup> Ce sursis n’est pas assimilé à la suspension de paiement aux termes de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^883]; la faillite ne peut être déclarée sans poursuite préalable.
+<sup>2</sup> Ce sursis n’est pas assimilé à la suspension de paiement aux termes de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^886]; la faillite ne peut être déclarée sans poursuite préalable.
 
 <sup>3</sup> Pendant la durée du sursis pour les droits exigibles appartenant aux créanciers de l’emprunt la prescription ou la péremption qui pourraient être interrompues par un acte de poursuite restent suspendues.
 
@@ -16248,7 +16206,7 @@ Une majorité des deux tiers au moins du capital en circulation est nécessaire 
 
 ##### c. État de situation et bilan
 
-###### Art. 1175[^884]
+###### Art. 1175[^887]
 
 Des propositions visant les mesures prévues à l’art. 1170 ne peuvent être faites par le débiteur et discutées par l’assemblée des créanciers que sur la base d’un état de situation au jour de sa réunion ou d’un bilan remontant à six mois au plus, régulièrement dressé et certifié exact par l’organe de révision, s’il y en a un.
 
@@ -16333,7 +16291,7 @@ Tout obligataire qui n’a pas adhéré aux décisions visées par les art. 1180
 
 ###### Art. 1184
 
-<sup>1</sup> Dans la procédure concordataire, les créanciers ne prennent, sous réserve de ce qui est prescrit pour les emprunts garantis par gage, aucune décision au sujet du concordat et leur adhésion est exclusivement régie par la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^885].
+<sup>1</sup> Dans la procédure concordataire, les créanciers ne prennent, sous réserve de ce qui est prescrit pour les emprunts garantis par gage, aucune décision au sujet du concordat et leur adhésion est exclusivement régie par la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^888].
 
 <sup>2</sup> Les règles de la communauté des créanciers s’appliquent aux créanciers de l’emprunt garantis par gage, en tant que des restrictions seraient apportées à leurs droits dans une mesure excédant les effets du concordat.
 
@@ -16351,7 +16309,7 @@ Tout obligataire qui n’a pas adhéré aux décisions visées par les art. 1180
 
 #### F. Conventions dérogatoires
 
-###### Art. 1186[^886]
+###### Art. 1186[^889]
 
 <sup>1</sup> Les droits conférés par la loi à la communauté des créanciers et à son représentant ne peuvent être supprimés, modifiés ou restreints par les conditions de l’emprunt ou par des conventions spéciales entre les créanciers et le débiteur que si une majorité de créanciers peut continuer à adapter les conditions de l’emprunt.
 
@@ -16359,33 +16317,33 @@ Tout obligataire qui n’a pas adhéré aux décisions visées par les art. 1180
 
 # Dispositions transitoires de la loi fédérale du 30 mars 1911
 
-I. Le titre final du code civil[^887] reçoit les modifications suivantes:
+I. Le titre final du code civil[^890] reçoit les modifications suivantes:
 
-…[^888]
+…[^891]
 
 II. La présente loi entrera en vigueur le 1<sup>er</sup> janvier 1912.
 
-Le Conseil fédéral est chargé, conformément aux dispositions de la loi fédérale du 17 juin 1874 concernant les votations populaires sur les lois et arrêtés fédéraux[^889], de publier la présente loi.
+Le Conseil fédéral est chargé, conformément aux dispositions de la loi fédérale du 17 juin 1874 concernant les votations populaires sur les lois et arrêtés fédéraux[^892], de publier la présente loi.
 
-# Dispositions finales de la modification du 23 mars 1962[^890]
+# Dispositions finales de la modification du 23 mars 1962[^893]
 
 ## A. Privilège dans la faillite
 
 ###### Art. 1
 
-…[^891]
+…[^894]
 
 ## B. Concurrence déloyale
 
 ###### Art. 2
 
-…[^892]
+…[^895]
 
 ## C. Dispositions transitoires
 
 ###### Art. 3
 
-<sup>1</sup> Les art. 226*f*, 226*g*, 226*h*, 226*i* et 226*k*[^893] sont également applicables aux ventes par acomptes conclues avant l’entrée en vigueur de la présente loi.
+<sup>1</sup> Les art. 226*f*, 226*g*, 226*h*, 226*i* et 226*k*[^896] sont également applicables aux ventes par acomptes conclues avant l’entrée en vigueur de la présente loi.
 
 <sup>2</sup> L’art. 226*k* est seul applicable aux ventes avec paiements préalables conclues avant l’entrée en vigueur de la présente loi. Ces contrats doivent toutefois être adaptés dans le délai d’une année à l’art. 227*b*, à défaut de quoi ils sont caducs, l’avoir intégral de l’acheteur, intérêts et bonifications compris, devant lui être remis.
 
@@ -16395,7 +16353,7 @@ Le Conseil fédéral est chargé, conformément aux dispositions de la loi féd�
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-# Dispositions transitoires de la modification du 16 décembre 2005[^894]
+# Dispositions transitoires de la modification du 16 décembre 2005[^897]
 
 ## A. Règle générale
 
@@ -16423,7 +16381,7 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 <sup>1</sup> Lorsque, dans des sociétés à responsabilité limitée qui, à l’entrée en vigueur de la présente loi, sont inscrites au registre du commerce, les apports n’ont pas été libérés au prix d’émission de l’ensemble des parts sociales, la libération doit être effectuée dans les deux ans.
 
-<sup>2</sup> Les associés répondent de toutes les obligations de la société, conformément à l’art. 802 du code des obligations dans sa teneur du 18 décembre 1936[^895], aussi longtemps que les apports n’ont pas été intégralement libérés jusqu’à concurrence du montant du capital social.
+<sup>2</sup> Les associés répondent de toutes les obligations de la société, conformément à l’art. 802 du code des obligations dans sa teneur du 18 décembre 1936[^898], aussi longtemps que les apports n’ont pas été intégralement libérés jusqu’à concurrence du montant du capital social.
 
 ## D. Bons de participation et bons de jouissance
 
@@ -16479,19 +16437,19 @@ Lorsque, avant l’entrée en vigueur de la présente loi, le capital-actions ou
 
 ###### Art. 11
 
-Le droit exclusif aux raisons de commerce qui ont été inscrites au registre du commerce avant l’entrée en vigueur de la présente loi est régi par l’art. 951 du code des obligations dans sa teneur du 18 décembre 1936[^896].
+Le droit exclusif aux raisons de commerce qui ont été inscrites au registre du commerce avant l’entrée en vigueur de la présente loi est régi par l’art. 951 du code des obligations dans sa teneur du 18 décembre 1936[^899].
 
-# Disposition transitoire de la modification du 17 juin 2011[^897]
+# Disposition transitoire de la modification du 17 juin 2011[^900]
 
 La disposition de la présente modification est applicable dès l’exercice qui commence avec l’entrée en vigueur de la présente modification ou qui la suit.
 
-# Dispositions transitoires de la modification du 23 décembre 2011[^898]
+# Dispositions transitoires de la modification du 23 décembre 2011[^901]
 
 ## A. Règle générale
 
 ###### Art. 1
 
-<sup>1</sup> Le titre final du code civil[^899] est applicable à la présente loi, sous réserve des dispositions suivantes.
+<sup>1</sup> Le titre final du code civil[^902] est applicable à la présente loi, sous réserve des dispositions suivantes.
 
 <sup>2</sup> La modification du 23 décembre 2011 s’applique dès son entrée en vigueur à toutes les sociétés existantes.
 
@@ -16507,13 +16465,13 @@ La disposition de la présente modification est applicable dès l’exercice qui
 
 <sup>4</sup> Lors de la première application des dispositions relatives à la présentation des comptes, l’entreprise peut renoncer à mentionner les chiffres des exercices précédents. Ensuite, seuls les chiffres de l’exercice précédent doivent être mentionnés. Si les chiffres des exercices antérieurs sont mentionnés, l’entreprise peut déroger au principe de permanence de la présentation et à la structure des comptes. Ce choix doit être commenté dans l’annexe.
 
-# Dispositions transitoires de la modification du 12 décembre 2014[^900]
+# Dispositions transitoires de la modification du 12 décembre 2014[^903]
 
 ## A. Règle générale
 
 ###### Art. 1
 
-<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^901] sont applicables à la présente loi, sous réserve des dispositions suivantes.
+<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^904] sont applicables à la présente loi, sous réserve des dispositions suivantes.
 
 <sup>2</sup> Les dispositions de la modification du 12 décembre 2014 s’appliquent dès son entrée en vigueur à toutes les sociétés existantes.
 
@@ -16533,13 +16491,13 @@ La disposition de la présente modification est applicable dès l’exercice qui
 
 <sup>2</sup> Le délai relatif à l’extinction des droits patrimoniaux (art. 697*m*, al. 3) expire six mois après l’entrée en vigueur de la modification du 12 décembre 2014.
 
-# Dispositions transitoires de la modification du 25 septembre 2015[^902]
+# Dispositions transitoires de la modification du 25 septembre 2015[^905]
 
 ## A. Règle générale
 
 ###### Art. 1
 
-<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^903] sont applicables à la présente loi dans la mesure où les dispositions suivantes n’en disposent pas autrement.
+<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^906] sont applicables à la présente loi dans la mesure où les dispositions suivantes n’en disposent pas autrement.
 
 <sup>2</sup> Les dispositions de la modification du 25 septembre 2015 s’appliquent dès son entrée en vigueur aux entités juridiques existantes.
 
@@ -16555,13 +16513,13 @@ Les sociétés en nom collectif, les sociétés en commandite, et les sociétés
 
 Le droit exclusif à la raison de commerce d’une société en nom collectif, d’une société en commandite ou d’une société en commandite par actions, qui a été inscrite dans le registre du commerce avant l’entrée en vigueur de modification du 25 septembre 2015, est régi par l’art. 946 du droit en vigueur et par l’art. 951 de l’ancien droit.
 
-# Dispositions transitoires relatives à la modification du 17 mars 2017[^904]
+# Dispositions transitoires relatives à la modification du 17 mars 2017[^907]
 
 ## A. Règles générales
 
 ###### Art. 1
 
-<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^905] sont applicables à la modification du 17 mars 2017, sous réserve des dispositions suivantes.
+<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^908] sont applicables à la modification du 17 mars 2017, sous réserve des dispositions suivantes.
 
 <sup>2</sup> Le nouveau droit s’applique à toutes les entités juridiques existantes dès son entrée en vigueur.
 
@@ -16571,13 +16529,13 @@ Le droit exclusif à la raison de commerce d’une société en nom collectif, d
 
 Les instituts de droit public constitués avant l’entrée en vigueur du nouveau droit et qui exercent principalement une activité économique lucrative privée sont tenus de requérir leur inscription au registre du commerce dans les deux ans.
 
-# Dispositions transitoires de la modification du 21 juin 2019[^906]
+# Dispositions transitoires de la modification du 21 juin 2019[^909]
 
 ## A. Dispositions générales
 
 ###### Art. 1
 
-<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^907] sont applicables à la présente loi, sous réserve des dispositions suivantes.
+<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^910] sont applicables à la présente loi, sous réserve des dispositions suivantes.
 
 <sup>2</sup> Les dispositions de la modification du 21 juin 2019 s’appliquent dès leur entrée en vigueur aux sociétés existantes.
 
@@ -16648,13 +16606,13 @@ Les art. 4 à 8 s’appliquent aux sociétés qui n’ont pas de titres de parti
 
 <sup>2</sup> Les actionnaires dont les actions ont été annulées sans faute de leur part peuvent faire valoir auprès de la société un droit à une indemnisation dans un délai de dix ans à compter de l’annulation des actions s’ils prouvent qu’ils avaient la qualité d’actionnaire à ce moment-là. L’indemnisation correspond à la valeur réelle des actions au moment de leur conversion au sens de l’art. 4. Si la valeur réelle des actions est plus basse au moment de la revendication qu’au moment de leur conversion, la valeur la plus basse est due par la société. Une indemnisation est exclue si la société ne dispose pas des fonds propres librement disponibles nécessaires.
 
-# Dispositions transitoires de la modification du 19 juin 2020[^908]
+# Dispositions transitoires de la modification du 19 juin 2020[^911]
 
 ## A. Règle générale
 
 ###### Art. 1
 
-<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^909] sont applicables à la modification du 19 juin 2020, sous réserve des dispositions suivantes.
+<sup>1</sup> Les art. 1 à 4 du titre final du code civil[^912] sont applicables à la modification du 19 juin 2020, sous réserve des dispositions suivantes.
 
 <sup>2</sup> Les dispositions du nouveau droit s’appliquent dès son entrée en vigueur à toutes les sociétés existantes.
 
@@ -16698,19 +16656,19 @@ Les contrats existant au moment de l’entrée en vigueur du nouveau droit doive
 
 Les art. 964*d* à 964*h* sont applicables à compter de l’exercice qui commence une année après l’entrée en vigueur du nouveau droit.
 
-# Disposition transitoire de la modification du 19 juin 2020[^910]
+# Disposition transitoire de la modification du 19 juin 2020[^913]
 
 Les dispositions des chapitres VI et VIII du titre trente-deuxième sont applicables à compter de l’exercice qui commence une année après l’entrée en vigueur de la modification du 19 juin 2020.
 
-# Dispositions finales des titres huitième et huitième<sup>bis</sup> [^911]
+# Dispositions finales des titres huitième et huitième<sup>bis</sup> [^914]
 
 ###### Art. 1
 
-L’arrêté fédéral du 30 juin 1972[^912] instituant des mesures contre les abus dans le secteur locatif est abrogé.
+L’arrêté fédéral du 30 juin 1972[^915] instituant des mesures contre les abus dans le secteur locatif est abrogé.
 
 ###### Art. 2 à 4
 
-…[^913]
+…[^916]
 
 ###### Art. 5
 
@@ -16724,37 +16682,37 @@ L’arrêté fédéral du 30 juin 1972[^912] instituant des mesures contre les a
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-# Dispositions finales et transitoires du titre dixième[^914]
+# Dispositions finales et transitoires du titre dixième[^917]
 
 ## Modification du CO
 
 ###### Art. 1
 
-…[^915]
+…[^918]
 
 ## Modification du CC
 
 ###### Art. 2
 
-…[^916]
+…[^919]
 
 ## Modification de la loi sur le contrat d’assurance
 
 ###### Art. 3
 
-…[^917]
+…[^920]
 
 ## Modification de la loi sur l’agriculture
 
 ###### Art. 4
 
-…[^918]
+…[^921]
 
 ## Modification de la loi sur le travail
 
 ###### Art. 5
 
-…[^919]
+…[^922]
 
 ## Abrogation de dispositions de droit fédéral
 
@@ -16763,17 +16721,17 @@ L’arrêté fédéral du 30 juin 1972[^912] instituant des mesures contre les a
 Sont abrogés dès l’entrée en vigueur de la présente loi:
 
 - 1. les art. 159 et 463 du code des obligations;
-- 2. l’art. 130 de la loi fédérale du 13 juin 1911 sur l’assurance en cas de maladie et d’accidents[^920];
-- 3. les art. 20 à 26, 28, 29 et 69, al. 2 et 5, de la loi fédérale du 18 juin 1914 sur le travail dans les fabriques[^921];
-- 4. les art. 4, 8, al. 1, 2 et 5, 9 et 19 de la loi fédérale du 12 décembre 1940 sur le travail à domicile[^922];
-- 5. la loi fédérale du 13 juin 1941 sur les conditions d’engagement des voyageurs de commerce[^923];
-- 6. la loi fédérale du 1<sup>e</sup><sup>r</sup> avril 1949 restreignant le droit de résilier un contrat de travail en cas de service militaire[^924];
-- 7. les art. 96 et 97 de la loi fédérale du 3 octobre 1951 sur l’amélioration de l’agriculture et le maintien de la population paysanne (loi sur l’agriculture)[^925];
-- 8. l’art. 32 de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain en faveur des militaires et des personnes astreintes à servir dans l’organisation de la protection civile[^926];
-- 9. l’art. 19 de la loi fédérale du 28 septembre 1956 permettant d’étendre le champ d’application de la convention collective de travail[^927];
-- 10. l’art. 49 de la loi fédérale du 23 mars 1962 sur la protection civile[^928];
-- 11. les art. 20, al. 2, et 59 de la loi fédérale du 20 septembre 1963 sur la formation professionnelle[^929];
-- 12. les art. 64 et 72, al. 2, let. a*,* de la loi fédérale du 13 mars 1964 sur le travail dans l’industrie, l’artisanat et le commerce (loi sur le travail)[^930].
+- 2. l’art. 130 de la loi fédérale du 13 juin 1911 sur l’assurance en cas de maladie et d’accidents[^923];
+- 3. les art. 20 à 26, 28, 29 et 69, al. 2 et 5, de la loi fédérale du 18 juin 1914 sur le travail dans les fabriques[^924];
+- 4. les art. 4, 8, al. 1, 2 et 5, 9 et 19 de la loi fédérale du 12 décembre 1940 sur le travail à domicile[^925];
+- 5. la loi fédérale du 13 juin 1941 sur les conditions d’engagement des voyageurs de commerce[^926];
+- 6. la loi fédérale du 1<sup>e</sup><sup>r</sup> avril 1949 restreignant le droit de résilier un contrat de travail en cas de service militaire[^927];
+- 7. les art. 96 et 97 de la loi fédérale du 3 octobre 1951 sur l’amélioration de l’agriculture et le maintien de la population paysanne (loi sur l’agriculture)[^928];
+- 8. l’art. 32 de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain en faveur des militaires et des personnes astreintes à servir dans l’organisation de la protection civile[^929];
+- 9. l’art. 19 de la loi fédérale du 28 septembre 1956 permettant d’étendre le champ d’application de la convention collective de travail[^930];
+- 10. l’art. 49 de la loi fédérale du 23 mars 1962 sur la protection civile[^931];
+- 11. les art. 20, al. 2, et 59 de la loi fédérale du 20 septembre 1963 sur la formation professionnelle[^932];
+- 12. les art. 64 et 72, al. 2, let. a*,* de la loi fédérale du 13 mars 1964 sur le travail dans l’industrie, l’artisanat et le commerce (loi sur le travail)[^933].
 
 ## Adaptation des rapports juridiques nés sous l’empire de l’ancien droit
 
@@ -16781,7 +16739,7 @@ Sont abrogés dès l’entrée en vigueur de la présente loi:
 
 <sup>1</sup> Les contrats de travail (contrats individuels de travail, contrats-types de travail et conventions collectives de travail) existant au moment de l’entrée en vigueur de la présente loi doivent être adaptés à ses dispositions dans le délai d’une année; passé ce délai, la présente loi est applicable à tous les contrats de travail.
 
-<sup>2</sup> Les institutions de prévoyance en faveur du personnel qui existent au moment de l’entrée en vigueur[^931] de la présente loi doivent, jusqu’au 1<sup>er</sup> janvier 1977, adapter leurs statuts ou règlements, en observant les prescriptions de forme prévues pour leur modification, aux art. 331*a*, 331*b* et 331*c*; ceux-ci s’appliquent dès le 1<sup>er</sup> janvier 1977 à toutes les institutions de prévoyance.[^932]
+<sup>2</sup> Les institutions de prévoyance en faveur du personnel qui existent au moment de l’entrée en vigueur[^934] de la présente loi doivent, jusqu’au 1<sup>er</sup> janvier 1977, adapter leurs statuts ou règlements, en observant les prescriptions de forme prévues pour leur modification, aux art. 331*a*, 331*b* et 331*c*; ceux-ci s’appliquent dès le 1<sup>er</sup> janvier 1977 à toutes les institutions de prévoyance.[^935]
 
 ## Entrée en vigueur
 
@@ -16789,7 +16747,7 @@ Sont abrogés dès l’entrée en vigueur de la présente loi:
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-# Dispositions finales du chapitre IV du titre treizième[^933]
+# Dispositions finales du chapitre IV du titre treizième[^936]
 
 ## A. Régime transitoire
 
@@ -16805,7 +16763,7 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 ###### Art. 2
 
-…[^934]
+…[^937]
 
 ## C. Entrée en vigueur
 
@@ -16813,7 +16771,7 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-# Dispositions transitoires du titre vingtième[^935]
+# Dispositions transitoires du titre vingtième[^938]
 
 <sup>1</sup> Les dispositions du droit nouveau sont applicables à tous les cautionnements donnés après l’entrée en vigueur de la présente loi.
 
@@ -16826,17 +16784,17 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 - 5. l’art. 505, al. 2, n’est applicable qu’aux faillites et sursis concordataires prononcés trois mois au moins après l’entrée en vigueur de la loi;
 - 6. le délai indiqué à l’art. 509, al. 3, ne court que du jour de l’entrée en vigueur de la loi.
 
-<sup>3</sup> Les art. 77 à 80 de la loi du 18 mars 2005 sur les douanes[^936] sont réservées.[^937]
+<sup>3</sup> Les art. 77 à 80 de la loi du 18 mars 2005 sur les douanes[^939] sont réservées.[^940]
 
 <sup>4</sup> Le Conseil fédéral fixe la date d’entrée en vigueur de la présente loi.
 
-# Dispositions finales et transitoires des titres vingt‑quatrième à trente-troisième[^938]
+# Dispositions finales et transitoires des titres vingt‑quatrième à trente-troisième[^941]
 
 ## A. Application du titre final
 
 ###### Art. 1
 
-Les dispositions du titre final du code civil[^939] sont applicables aux matières régies par la présente loi.
+Les dispositions du titre final du code civil[^942] sont applicables aux matières régies par la présente loi.
 
 ## B. Adaptation des sociétés de l’ancien droit au nouveau régime légal
 
@@ -16852,13 +16810,13 @@ Les dispositions du titre final du code civil[^939] sont applicables aux matièr
 
 <sup>4</sup> Le Conseil fédéral peut, dans un cas déterminé, prolonger l’application de la loi ancienne aux sociétés coopératives d’assurance et de crédit. La demande doit lui en être faite avant l’expiration de trois ans à partir de l’entrée en vigueur de la loi.
 
-### II. Fonds de bienfaisance<sup>[^940]</sup>
+### II. Fonds de bienfaisance<sup>[^943]</sup>
 
 ###### Art. 3
 
-Si des sociétés anonymes, sociétés en commandite par actions et sociétés coopératives ont, avant l’entrée en vigueur de la présente loi, affecté des biens d’une façon reconnaissable à la création et au soutien d’oeuvres de bienfaisance[^941] au profit d’employés, d’ouvriers ou de sociétaires, elles sont tenues d’adapter ces fonds dans le délai de cinq ans aux dispositions des art. 673[^942] et 862[^943].
+Si des sociétés anonymes, sociétés en commandite par actions et sociétés coopératives ont, avant l’entrée en vigueur de la présente loi, affecté des biens d’une façon reconnaissable à la création et au soutien d’oeuvres de bienfaisance[^944] au profit d’employés, d’ouvriers ou de sociétaires, elles sont tenues d’adapter ces fonds dans le délai de cinq ans aux dispositions des art. 673[^945] et 862[^946].
 
-###### Art. 4[^944]
+###### Art. 4[^947]
 
 ## C. Règles concernant le bilan
 
@@ -16872,7 +16830,7 @@ Si des sociétés anonymes, sociétés en commandite par actions et sociétés c
 
 ### II. …
 
-###### Art. 6[^945]
+###### Art. 6[^948]
 
 ## D. Responsabilité des membres d’une société coopérative
 
@@ -16880,7 +16838,7 @@ Si des sociétés anonymes, sociétés en commandite par actions et sociétés c
 
 <sup>1</sup> Les modifications que subit, de par la présente loi, la responsabilité des membres de sociétés coopératives ne peuvent porter atteinte aux droits des créanciers existant lors de l’entrée en vigueur de la législation nouvelle.
 
-<sup>2</sup> Les sociétés coopératives dont les membres ne répondent personnellement des engagements sociaux qu’en vertu de l’art. 689 du code des obligations jusqu’ici en vigueur[^946] demeurent pendant cinq ans soumises audit code.
+<sup>2</sup> Les sociétés coopératives dont les membres ne répondent personnellement des engagements sociaux qu’en vertu de l’art. 689 du code des obligations jusqu’ici en vigueur[^949] demeurent pendant cinq ans soumises audit code.
 
 <sup>3</sup> Au cours de cette période, l’assemblée générale peut, à la majorité absolue des voix, exclure totalement ou partiellement ou constater expressément la responsabilité individuelle. La disposition de l’art. 889, al. 2, relative à la sortie n’est pas applicable.
 
@@ -16929,17 +16887,17 @@ Les lettres de change et les chèques créés avant l’entrée en vigueur de la
 
 ###### Art. 13
 
-Les dispositions de l’ordonnance du 20 février 1918[^947] sur la communauté des créanciers dans les emprunts par obligations, de même que les arrêtés complémentaires du Conseil fédéral[^948], demeurent applicables aux cas qui ont été réglés sous leur empire.
+Les dispositions de l’ordonnance du 20 février 1918[^950] sur la communauté des créanciers dans les emprunts par obligations, de même que les arrêtés complémentaires du Conseil fédéral[^951], demeurent applicables aux cas qui ont été réglés sous leur empire.
 
 ## H. …
 
-###### Art. 14[^949]
+###### Art. 14[^952]
 
 ## J. Modification de la loi sur la poursuite pour dettes et la faillite
 
 ###### Art. 15
 
-…[^950]
+…[^953]
 
 ## K. Rapport avec la loi sur les banques
 
@@ -16947,19 +16905,19 @@ Les dispositions de l’ordonnance du 20 février 1918[^947] sur la communauté 
 
 ###### Art. 16
 
-Demeurent réservées les prescriptions de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^951].
+Demeurent réservées les prescriptions de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^954].
 
 ### II. Modification de certaines prescriptions
 
 ###### Art. 17
 
-…[^952]
+…[^955]
 
 ## L. Abrogation du droit civil fédéral
 
 ###### Art. 18
 
-Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes les dispositions contraires du droit civil fédéral, en particulier la troisième partie du code fédéral des obligations, du 14 juin 1881[^953], intitulée: «Des sociétés commerciales, des papiers-valeurs et des raisons de commerce» (art. 552 à 715, 720 à 880).
+Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes les dispositions contraires du droit civil fédéral, en particulier la troisième partie du code fédéral des obligations, du 14 juin 1881[^956], intitulée: «Des sociétés commerciales, des papiers-valeurs et des raisons de commerce» (art. 552 à 715, 720 à 880).
 
 ## M. Entrée en vigueur de la présente loi
 
@@ -16967,17 +16925,17 @@ Sont abrogées, à compter de l’entrée en vigueur de la présente loi, toutes
 
 <sup>1</sup> La présente loi entre en vigueur le 1<sup>er</sup> juillet 1937.
 
-<sup>2</sup> Est excepté le chapitre concernant la communauté des créanciers dans les emprunts par obligations (art. 1157 à 1182), dont l’entrée en vigueur sera fixée par le Conseil fédéral.[^954]
+<sup>2</sup> Est excepté le chapitre concernant la communauté des créanciers dans les emprunts par obligations (art. 1157 à 1182), dont l’entrée en vigueur sera fixée par le Conseil fédéral.[^957]
 
 <sup>3</sup> Le Conseil fédéral est chargé d’assurer l’exécution de la présente loi.
 
-# Dispositions finales du titre vingt-sixième[^955]
+# Dispositions finales du titre vingt-sixième[^958]
 
 ## A. Titre final du code civil
 
 ###### Art. 1
 
-Le titre final du code civil[^956] est applicable à la présente loi.
+Le titre final du code civil[^959] est applicable à la présente loi.
 
 ## B. Adaptation au nouveau régime légal
 
@@ -17013,7 +16971,7 @@ En complément à l’art. 685d, al. 1, la société peut, en vertu d’une disp
 
 ###### Art. 5
 
-Les sociétés qui, en application de l’art. 10 des dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 sur la révision des titres vingt-quatrième à trente-troisième du code des obligations[^957], ont maintenu des actions à droit de vote privilégié avec une valeur nominale inférieure à 10 francs ainsi que les sociétés dont les plus grandes actions ont une valeur nominale supérieure à dix fois celle des plus petites, n’ont pas l’obligation d’adapter leurs statuts à l’art. 693, al. 2, deuxième phrase. Toutefois, elles ne peuvent plus émettre de nouvelles actions dont la valeur nominale est supérieure à dix fois la valeur nominale des plus petites ou inférieure à 10 % de la valeur nominale des plus grandes.
+Les sociétés qui, en application de l’art. 10 des dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 sur la révision des titres vingt-quatrième à trente-troisième du code des obligations[^960], ont maintenu des actions à droit de vote privilégié avec une valeur nominale inférieure à 10 francs ainsi que les sociétés dont les plus grandes actions ont une valeur nominale supérieure à dix fois celle des plus petites, n’ont pas l’obligation d’adapter leurs statuts à l’art. 693, al. 2, deuxième phrase. Toutefois, elles ne peuvent plus émettre de nouvelles actions dont la valeur nominale est supérieure à dix fois la valeur nominale des plus petites ou inférieure à 10 % de la valeur nominale des plus grandes.
 
 #### 4. Majorités qualifiées
 
@@ -17025,7 +16983,7 @@ Si une société, en reproduisant simplement des dispositions de l’ancien droi
 
 ###### Art. 7
 
-…[^958]
+…[^961]
 
 ## D. Référendum
 
@@ -17039,14 +16997,14 @@ La présente loi est sujette au référendum facultatif.
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-# Dispositions finales du chapitre II du titre trente‑quatrième[^959]
+# Dispositions finales du chapitre II du titre trente‑quatrième[^962]
 
-- 1. et 2. …[^960]
+- 1. et 2. …[^963]
 - 3. Les décisions de la communauté votées sous le régime de l’ancien droit demeurent valables sous celui du nouveau droit.
 - Les décisions votées après l’entrée en vigueur de la présente loi sont soumises aux prescriptions du nouveau droit.
 - Toutefois, lorsqu’un débiteur aura déjà bénéficié, en vertu de décisions de la communauté prises sous le régime de l’ancien droit, de facilités égales ou correspondantes à celles que prévoit l’art. 1170, il en sera tenu équitablement compte lors de l’application de cette disposition.
 - En outre les dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 révisant les titres vingt-quatrième à trente-troisième du code des obligations sont applicables.
-- 4. La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l’ordonnance du Conseil fédéral du 20 février 1918[^961] sur la communauté des créanciers dans les emprunts par obligations.
+- 4. La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l’ordonnance du Conseil fédéral du 20 février 1918[^964] sur la communauté des créanciers dans les emprunts par obligations.
 - 5. Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
 [^1]: FF 1905 II 1, 1909 III 747, 1911 I 695
@@ -17484,94 +17442,94 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur.
 [^433]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^434]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^435]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^436]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^437]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^436]: Abrogé par l’annexe ch. 2 de la LF du 26 sept. 2025 sur la transparence des personnes morales, avec effet au 1er oct. 2026 (RO 2026 323; FF 2024 1607).
+[^437]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^438]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^439]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^440]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^441]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^442]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^440]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^441]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^442]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^443]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^444]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^445]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^446]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^447]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^448]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^449]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^445]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^446]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^447]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^448]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^449]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^450]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^451]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^452]: Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^453]: Introduit par le ch. I de la LF du 4 oct. 1991(RO 1992 733; FF 1983 II 757). Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^454]: Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^455]: Introduits par le ch. I de la LF du 4 oct. 1991(RO 1992 733; FF 1983 II 757). Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^456]: Introduit par le ch. I de la LF du 7 oct. 2005 (Transparence des indemnités versées aux membres du conseil d’administration et de la direction) (RO 2006 2629; FF 2004 4223). Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^457]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^458]: Introduits par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^459]: Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^460]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^461]: Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^462]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^463]: Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^464]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^465]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^466]: Introduits par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogés par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^467]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^451]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^452]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^453]: Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^454]: Introduit par le ch. I de la LF du 4 oct. 1991(RO 1992 733; FF 1983 II 757). Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^455]: Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^456]: Introduits par le ch. I de la LF du 4 oct. 1991(RO 1992 733; FF 1983 II 757). Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^457]: Introduit par le ch. I de la LF du 7 oct. 2005 (Transparence des indemnités versées aux membres du conseil d’administration et de la direction) (RO 2006 2629; FF 2004 4223). Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^458]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^459]: Introduits par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^460]: Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^461]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^462]: Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^463]: Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^464]: Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^465]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^466]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^467]: Introduits par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogés par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^468]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^469]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^470]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^471]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^470]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^471]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^472]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^473]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^473]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^474]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^475]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^476]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^477]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^478]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^479]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^480]: Abrogé par l’annexe de la LF du 21 juin 2013, avec effet au 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
-[^481]: Nouveau terme selon le ch. II 3 de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757). Il a été tenu compte de cette mod. dans tout le texte.
-[^482]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^483]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^484]: Introduit par le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
-[^485]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^486]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^475]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^476]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^477]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^478]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^479]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^480]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^481]: Abrogé par l’annexe de la LF du 21 juin 2013, avec effet au 1er janv. 2014 (RO 2013 4111; FF 2010 5871).
+[^482]: Nouveau terme selon le ch. II 3 de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757). Il a été tenu compte de cette mod. dans tout le texte.
+[^483]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^484]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^485]: Introduit par le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
+[^486]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^487]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^488]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^489]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^490]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^491]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-[^492]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^490]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^491]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^492]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 [^493]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^494]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^495]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^496]: Phrase introduite par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^497]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^498]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^499]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^500]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^495]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^496]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^497]: Phrase introduite par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^498]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^499]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^500]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^501]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^502]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^503]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^504]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^505]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^502]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^503]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^504]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^505]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^506]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^507]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^507]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^508]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^509]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^510]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^511]: RS 952.0
-[^512]: RS 954.1
-[^513]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^514]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^515]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^516]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^517]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^518]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^519]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^520]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^521]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^522]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^523]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^511]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^512]: RS 952.0
+[^513]: RS 954.1
+[^514]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^515]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^516]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^517]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^518]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^519]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^520]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^521]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^522]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^523]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^524]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^525]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^526]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
@@ -17579,86 +17537,86 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur.
 [^528]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^529]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^530]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^531]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^532]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012 (RO 2015 1389; FF 2014 585). Abrogé par le ch. I 1 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, avec effet au 1er mai 2021 (RO 2019 3161; FF 2019 277).
-[^533]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012 (RO 2015 1389; FF 2014 585). Nouvelle teneur selon le ch. I 1 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
-[^534]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012 (RO 2015 1389; FF 2014 585). Abrogé par le ch. I 1 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, avec effet au 1er mai 2021 (RO 2019 3161; FF 2019 277).
-[^535]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012 (RO 2015 1389; FF 2014 585). Nouvelle teneur selon le ch. I 1 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er mai 2021 (RO 2019 3161; FF 2019 277).
-[^536]: Nouvelle teneur selon le ch. I 1 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er mai 2021 (RO 2019 3161; FF 2019 277).
-[^537]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^538]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^539]: RS 272
-[^540]: RS 291
-[^541]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^542]: Nouvelle teneur selon le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^531]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^532]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^533]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012 (RO 2015 1389; FF 2014 585). Abrogé par le ch. I 1 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, avec effet au 1er mai 2021 (RO 2019 3161; FF 2019 277).
+[^534]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012 (RO 2015 1389; FF 2014 585). Abrogé par l’annexe ch. 2 de la LF du 26 sept. 2025 sur la transparence des personnes morales, avec effet au 1er oct. 2026 (RO 2026 323; FF 2024 1607).
+[^535]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012 (RO 2015 1389; FF 2014 585). Abrogé par le ch. I 1 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, avec effet au 1er mai 2021 (RO 2019 3161; FF 2019 277).
+[^536]: Introduits par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012 (RO 2015 1389; FF 2014 585). Abrogés par l’annexe ch. 2 de la LF du 26 sept. 2025 sur la transparence des personnes morales, avec effet au 1er oct. 2026 (RO 2026 323; FF 2024 1607).
+[^537]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^538]: RS 272
+[^539]: RS 291
+[^540]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^541]: Nouvelle teneur selon le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^542]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^543]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^544]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^544]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^545]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^546]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^547]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^548]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^549]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^550]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^547]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^548]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^549]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^550]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^551]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^552]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^552]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^553]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^554]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^554]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^555]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^556]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^557]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^558]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^559]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^560]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^561]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^560]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^561]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^562]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^563]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^563]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^564]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^565]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^566]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce) (RO 2007 4791; FF 2002 2949, 2004 3745). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^567]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^568]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^569]: RS 952.0
+[^565]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce) (RO 2007 4791; FF 2002 2949, 2004 3745). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^566]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^567]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^568]: RS 952.0
+[^569]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^570]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^571]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^572]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^573]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^571]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^572]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^573]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^574]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^575]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^576]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^577]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^578]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^579]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^580]: Abrogé par l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^581]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^582]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^575]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^576]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^577]: Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^578]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^579]: Abrogé par l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^580]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^581]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^582]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^583]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^584]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^585]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^586]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^587]: Nouveau terme selon le ch. II 4 de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757). II a été tenu compte de cette mod. dans tout le texte.
-[^588]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^589]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^590]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^591]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^592]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^593]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^594]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^584]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^585]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^586]: Nouveau terme selon le ch. II 4 de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757). II a été tenu compte de cette mod. dans tout le texte.
+[^587]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^588]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^589]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^590]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^591]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^592]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^593]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^594]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^595]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^596]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^596]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^597]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^598]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^599]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^600]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^601]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^602]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^603]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-[^604]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^605]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^606]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^607]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^608]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^609]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^610]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^598]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^599]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^600]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^601]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^602]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+[^603]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^604]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^605]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^606]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^607]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^608]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^609]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^610]: Nouvelle teneur de la phrase selon l’annexe ch. 2 de la LF du 26 sept. 2025 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 323; FF 2024 1607).
 [^611]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce) (RO 2007 4791; FF 2002 2949, 2004 3745). Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
 [^612]: Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^613]: Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
@@ -17693,320 +17651,323 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur.
 [^642]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^643]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^644]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^645]: Nouvelle teneur selon le ch. II de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er janv. 2021, sous réserve du ch. 4, en vigueur depuis le 1er mai 2021 (RO 2019 3161, 2020 957; FF 2019 277).
-[^646]: Introduit par le ch. I 1 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
-[^647]: Introduit par le ch. I 2 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er janv. 2021 (RO 2020 957; FF 2015 3255).
-[^648]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023, sauf l’art. 734f, en vigueur depuis le 1er janv. 2021 (RO 2020 4005;2022 109; FF 2017 353).
-[^649]: Voir aussi l’art. 4 des disp. trans. de la mod. du 19 juin 2020 à la fin du texte.
-[^650]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^651]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^652]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^653]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-[^654]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^655]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^656]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^645]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2025 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 323; FF 2024 1607).
+[^646]: Nouvelle teneur selon le ch. II de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er janv. 2021, sous réserve du ch. 4, en vigueur depuis le 1er mai 2021 (RO 2019 3161, 2020 957; FF 2019 277).
+[^647]: Introduit par le ch. I 1 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
+[^648]: Introduit par le ch. I 2 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er janv. 2021 (RO 2020 957; FF 2015 3255).
+[^649]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023, sauf l’art. 734f, en vigueur depuis le 1er janv. 2021 (RO 2020 4005;2022 109; FF 2017 353).
+[^650]: Voir aussi l’art. 4 des disp. trans. de la mod. du 19 juin 2020 à la fin du texte.
+[^651]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^652]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^653]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^654]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^655]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^656]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 [^657]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
 [^658]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^659]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^660]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^661]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^662]: Abrogés par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-[^663]: Abrogé par l’annexe ch. 1 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^664]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^665]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^666]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^659]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^660]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^661]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^662]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2025 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 323; FF 2024 1607).
+[^663]: Abrogés par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^664]: Abrogé par l’annexe ch. 1 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^665]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^666]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^667]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^668]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^669]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^670]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^671]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^672]: RS 281.1
-[^673]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^674]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^675]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^676]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^677]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^678]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^679]: Abrogé par l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 III 2591).
-[^680]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^681]: Nouveau terme selon le ch. II 2 de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757). Il a été tenu compte de cette mod. dans tout le texte.
-[^682]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^683]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^684]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^685]: Abrogé par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-[^686]: Nouvelle teneur selon le ch. I 2 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745). Voir aussi les disp. fin. de cette mod. à la fin du code.
-[^687]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^668]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^669]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^670]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^671]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^672]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^673]: RS 281.1
+[^674]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^675]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^676]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^677]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^678]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^679]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^680]: Abrogé par l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 III 2591).
+[^681]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^682]: Nouveau terme selon le ch. II 2 de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757). Il a été tenu compte de cette mod. dans tout le texte.
+[^683]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^684]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^685]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^686]: Abrogé par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^687]: Nouvelle teneur selon le ch. I 2 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745). Voir aussi les disp. fin. de cette mod. à la fin du code.
 [^688]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^689]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^690]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^691]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^692]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^693]: Introduit par le ch. I 2 de la LF du 17 mars 2017 (Droit du registre du commerce) (RO 2020 957; FF 2015 3255). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^694]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^695]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^696]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^697]: Abrogé par le ch. I 2 de la LF du 17 mars 2017 (Droit du registre du commerce), avec effet au 1er janv. 2021 (RO 2020 957; FF 2015 3255).
-[^698]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^699]: Nouvelle teneur selon le ch. I 2 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er janv. 2021 (RO 2020 957; FF 2015 3255).
-[^700]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^689]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^690]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^691]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^692]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^693]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^694]: Introduit par le ch. I 2 de la LF du 17 mars 2017 (Droit du registre du commerce) (RO 2020 957; FF 2015 3255). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^695]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^696]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^697]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^698]: Abrogé par le ch. I 2 de la LF du 17 mars 2017 (Droit du registre du commerce), avec effet au 1er janv. 2021 (RO 2020 957; FF 2015 3255).
+[^699]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^700]: Nouvelle teneur selon le ch. I 2 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er janv. 2021 (RO 2020 957; FF 2015 3255).
 [^701]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^702]: Nouvelle teneur selon le ch. I 2 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er janv. 2021 (RO 2020 957; FF 2015 3255).
-[^703]: Introduit par le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
-[^704]: Phrase introduite par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^705]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^706]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012 (RO 2015 1389; FF 2014 585). Nouvelle teneur selon le ch. I 1 de la LF du 21 juin 2019 sur la mise en œuvre des recommandations du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales, en vigueur depuis le 1er nov. 2019 (RO 2019 3161; FF 2019 277).
-[^707]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^708]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^709]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^710]: Abrogés par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^711]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^712]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^702]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^703]: Nouvelle teneur selon le ch. I 2 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er janv. 2021 (RO 2020 957; FF 2015 3255).
+[^704]: Introduit par le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
+[^705]: Phrase introduite par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^706]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^707]: Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012 (RO 2015 1389; FF 2014 585). Abrogé par l’annexe ch. 2 de la LF du 26 sept. 2025 sur la transparence des personnes morales, avec effet au 1er oct. 2026 (RO 2026 323; FF 2024 1607).
+[^708]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^709]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^710]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^711]: Abrogés par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^712]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 [^713]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^714]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^715]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^716]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^717]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^718]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^719]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^720]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^721]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^722]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
-[^723]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^724]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^714]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^715]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^716]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^717]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^718]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^719]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^720]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^721]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^722]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^723]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^724]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^725]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^726]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^727]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^728]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^729]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^730]: Nouvelle teneur selon le ch. I 2 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er janv. 2021 (RO 2020 957; FF 2015 3255).
+[^727]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^728]: Nouvelle teneur de la phrase selon l’annexe ch. 2 de la LF du 26 sept. 2025 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 323; FF 2024 1607).
+[^729]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^730]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^731]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^732]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^733]: Abrogés par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^734]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^735]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^732]: Nouvelle teneur selon le ch. I 2 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er janv. 2021 (RO 2020 957; FF 2015 3255).
+[^733]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^734]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^735]: Abrogés par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^736]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^737]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^737]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^738]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^739]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^740]: Abrogé par le ch. I 2 de la LF du 17 mars 2017 (Droit du registre du commerce), avec effet au 1er janv. 2021 (RO 2020 957; FF 2015 3255).
-[^741]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^742]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^743]: RS 221.229.1
-[^744]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^745]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^739]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^740]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^741]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^742]: Abrogé par le ch. I 2 de la LF du 17 mars 2017 (Droit du registre du commerce), avec effet au 1er janv. 2021 (RO 2020 957; FF 2015 3255).
+[^743]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^744]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^745]: RS 221.229.1
 [^746]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^747]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^748]: Nouvelle expression selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^749]: Abrogé par le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^750]: Abrogé par l’annexe ch. II 1 de la LF du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
-[^751]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845).
-[^752]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845).
+[^747]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^748]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^749]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^750]: Nouvelle expression selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^751]: Abrogé par le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^752]: Abrogé par l’annexe ch. II 1 de la LF du 17 déc. 2004 sur la surveillance des assurances, avec effet au 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
 [^753]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845).
-[^754]: Abrogés par le ch. I let. b de la LF du 21 mars 1958, avec effet au 1er juil. 1958 (RO 1958 389; FF 1956 II 845).
+[^754]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845).
 [^755]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845).
-[^756]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845).
+[^756]: Abrogés par le ch. I let. b de la LF du 21 mars 1958, avec effet au 1er juil. 1958 (RO 1958 389; FF 1956 II 845).
 [^757]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845).
-[^758]: RS 281.1
-[^759]: Nouvelle teneur selon le ch. II 10 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^760]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^761]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^762]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^763]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^764]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^765]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^758]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845).
+[^759]: Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845).
+[^760]: RS 281.1
+[^761]: Nouvelle teneur selon le ch. II 10 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^762]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^763]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^764]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^765]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 [^766]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^767]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^768]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^769]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-[^770]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^771]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^772]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-[^773]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^774]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^775]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^776]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
-[^777]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^778]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^779]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^780]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^781]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^767]: Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^768]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^769]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^770]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^771]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^772]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^773]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^774]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^775]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^776]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^777]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^778]: Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er juil. 2015 (RO 2015 1389; FF 2014 585).
+[^779]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^780]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^781]: Abrogé par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), avec effet au 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^782]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^783]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^784]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^783]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^784]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
 [^785]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^786]: Abrogés par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^787]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^788]: Abrogé par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-[^789]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^790]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^791]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^792]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^793]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^794]: Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juil. 1937 (RO 53 185; FF 1928 I 233, 1932 I 217). Voir aussi les disp. fin. et trans. des tit. XXIV à XXXIII, à la fin du CO.
-[^795]: Nouvelle teneur selon le ch. I 1 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er janv. 2021, sous réserve des art. 928b et 928c, en vigueur depuis le 1er avr. 2020 (RO 2020 957; FF 2015 3255).
-[^796]: RS 311.0
-[^797]: RS 321.0
-[^798]: RS 311.1
-[^799]: RS 330
-[^800]: Introduit par le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
-[^801]: Introduit par le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
+[^786]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^787]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^788]: Abrogés par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^789]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^790]: Abrogé par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^791]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^792]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^793]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^794]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^795]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^796]: Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juil. 1937 (RO 53 185; FF 1928 I 233, 1932 I 217). Voir aussi les disp. fin. et trans. des tit. XXIV à XXXIII, à la fin du CO.
+[^797]: Nouvelle teneur selon le ch. I 1 de la LF du 17 mars 2017 (Droit du registre du commerce), en vigueur depuis le 1er janv. 2021, sous réserve des art. 928b et 928c, en vigueur depuis le 1er avr. 2020 (RO 2020 957; FF 2015 3255).
+[^798]: RS 311.0
+[^799]: RS 321.0
+[^800]: RS 311.1
+[^801]: RS 330
 [^802]: Introduit par le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
-[^803]: Nouvelle teneur selon le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
-[^804]: Nouvelle teneur selon le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
-[^805]: Phrase introduite par le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
-[^806]: RS 431.03
-[^807]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^808]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^809]: RS 951.31
-[^810]: Nouvelle teneur selon le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
-[^811]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^812]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Droit des raisons de commerce), en vigueur depuis le 1er juil. 2016 (RO 2016 1507; FF 2014 9105).
-[^813]: Abrogés par le ch. I de la LF du 25 sept. 2015 (Droit des raisons de commerce), avec effet au 1er juil. 2016 (RO 2016 1507; FF 2014 9105). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^814]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^803]: Introduit par le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
+[^804]: Introduit par le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
+[^805]: Nouvelle teneur selon le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
+[^806]: Nouvelle teneur selon le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
+[^807]: Phrase introduite par le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
+[^808]: Introduit par l’annexe ch. 2 de la LF du 26 sept. 2025 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 323; FF 2024 1607).
+[^809]: RS 431.03
+[^810]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^811]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^812]: RS 951.31
+[^813]: Nouvelle teneur selon le ch. I 1 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1er janv. 2025 (RO 2023 628; FF 2019 4977).
+[^814]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 [^815]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Droit des raisons de commerce), en vigueur depuis le 1er juil. 2016 (RO 2016 1507; FF 2014 9105).
-[^816]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Droit des raisons de commerce), en vigueur depuis le 1er juil. 2016 (RO 2016 1507; FF 2014 9105). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^817]: Abrogé par le ch. I de la LF du 25 sept. 2015 (Droit des raisons de commerce), avec effet au 1er juil. 2016 (RO 2016 1507; FF 2014 9105).
-[^818]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^819]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^820]: Introduit par l’annexe ch. 2 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^821]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^822]: Nouvelle teneur selon le ch. I 2 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407). Voir aussi les disp. trans. à la fin du texte.
-[^823]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353).
-[^824]: RS 210
-[^825]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^826]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^827]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^828]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353). Erratum de la CdR de l’Ass. féd. du 2 sept. 2021 (RO 2022 111).
-[^829]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
-[^830]: Introduite par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
-[^831]: Introduite par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^816]: Abrogés par le ch. I de la LF du 25 sept. 2015 (Droit des raisons de commerce), avec effet au 1er juil. 2016 (RO 2016 1507; FF 2014 9105). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^817]: Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^818]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Droit des raisons de commerce), en vigueur depuis le 1er juil. 2016 (RO 2016 1507; FF 2014 9105).
+[^819]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Droit des raisons de commerce), en vigueur depuis le 1er juil. 2016 (RO 2016 1507; FF 2014 9105). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^820]: Abrogé par le ch. I de la LF du 25 sept. 2015 (Droit des raisons de commerce), avec effet au 1er juil. 2016 (RO 2016 1507; FF 2014 9105).
+[^821]: Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^822]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^823]: Introduit par l’annexe ch. 2 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^824]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^825]: Nouvelle teneur selon le ch. I 2 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407). Voir aussi les disp. trans. à la fin du texte.
+[^826]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353).
+[^827]: RS 210
+[^828]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^829]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^830]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^831]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353). Erratum de la CdR de l’Ass. féd. du 2 sept. 2021 (RO 2022 111).
 [^832]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
-[^833]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
-[^834]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
-[^835]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^833]: Introduite par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^834]: Introduite par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^835]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
 [^836]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
-[^837]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
-[^838]: Erratum de la Commission de rédaction de l’Ass. féd. du 7 mai 2013, publié le 28 mai 2013 (RO 2013 1489).
+[^837]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^838]: Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
 [^839]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
 [^840]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
-[^841]: Abrogé par le ch. I de la LF du 22 déc. 1999, avec effet au 1er juin 2002 (RO 2002 949; FF 1999 4753).
-[^842]: Introduit par les ch. I et III 1 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^843]: RS 221.302
-[^844]: Anciennement chap. VI, art. 964a à 964f. Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2021 (RO 2020 4005; FF 2017 353). Voir aussi l’art. 7 des disp. trans. de cette mod. à la fin du texte.
-[^845]: Erratum de la CdR de l’Ass. féd. du 21 nov. 2022, publié le 9 fév. 2023 (RO 2023 62).
-[^846]: Introduit par les ch. I et III 1 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^847]: Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juil. 1937 (RO 53 185; FF 1928 I 233, 1932 I 217). Voir aussi les disp. fin. et trans. des tit. XXIV à XXXIII, à la fin du CO.
-[^848]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^849]: Introduit par l’annexe ch. 3 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
-[^850]: Introduit par l’annexe ch. 3 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^841]: Erratum de la Commission de rédaction de l’Ass. féd. du 7 mai 2013, publié le 28 mai 2013 (RO 2013 1489).
+[^842]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^843]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^844]: Abrogé par le ch. I de la LF du 22 déc. 1999, avec effet au 1er juin 2002 (RO 2002 949; FF 1999 4753).
+[^845]: Introduit par les ch. I et III 1 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^846]: RS 221.302
+[^847]: Anciennement chap. VI, art. 964a à 964f. Introduit par le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2021 (RO 2020 4005; FF 2017 353). Voir aussi l’art. 7 des disp. trans. de cette mod. à la fin du texte.
+[^848]: Erratum de la CdR de l’Ass. féd. du 21 nov. 2022, publié le 9 fév. 2023 (RO 2023 62).
+[^849]: Introduit par les ch. I et III 1 de la LF du 19 juin 2020 (Contre-projet indirect à l’initiative populaire «Entreprises responsables – pour protéger l’être humain et l’environnement»), en vigueur depuis le 1er janv. 2022 (RO 2021 846; FF 2017 353). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^850]: Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juil. 1937 (RO 53 185; FF 1928 I 233, 1932 I 217). Voir aussi les disp. fin. et trans. des tit. XXIV à XXXIII, à la fin du CO.
 [^851]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
 [^852]: Introduit par l’annexe ch. 3 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
-[^853]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^854]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^855]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^856]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^853]: Introduit par l’annexe ch. 3 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^854]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^855]: Introduit par l’annexe ch. 3 de la LF du 3 oct. 2008 sur les titres intermédiés, en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+[^856]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
 [^857]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^858]: RS 210
+[^858]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
 [^859]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
 [^860]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^861]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 III 2591).
-[^862]: Abrogé par l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 III 2591).
-[^863]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
-[^864]: Nouvelle teneur selon le ch. II 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
-[^865]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 3 oct. 2003 sur la Banque nationale, en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
-[^866]: Dans le texte allemand, cet article compte deux alinéas. L’al. 2 commence à «même avant l’échéance».
-[^867]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 III 2591).
-[^868]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
-[^869]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi; RS 173.110.3).
-[^870]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi; RS 173.110.3).
-[^871]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 3 oct. 2003 sur la Banque nationale, en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
-[^872]: RS 952.0
-[^873]: RS 952.0
-[^874]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi; RS 173.110.3).
-[^875]: RS 281.1
-[^876]: RS 281.1
-[^877]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^878]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
-[^879]: Abrogé par l’annexe ch. 1 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^880]: Nouvelle teneur selon le ch. I de la LF du 1er avr. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820 830; FF 1947 III 905). Voir aussi les disp. fin. de ce chapitre à la fin du CO (chap. II du tit. XXXIV).
-[^881]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^882]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^883]: RS 281.1
-[^884]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-[^885]: RS 281.1
-[^886]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
-[^887]: RS 210
-[^888]: Les mod. peuvent être consultées au RO 27 321.
-[^889]: [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
-[^890]: RO 1962 1082; FF 1960 I 537
-[^891]: Les mod. peuvent être consultées au RO 1962 1082.
-[^892]: Les mod. peuvent être consultées au RO 1962 1082.
-[^893]: Ces articles sont actuellement abrogés.
-[^894]: RO 2007 4791; FF 2002 2949, 2004 3745
-[^895]: RO 53 185
-[^896]: RO 53 185
-[^897]: RO 2011 5863; FF 2008 1407
-[^898]: RO 2012 6679; FF 2008 1407
-[^899]: RS 210
-[^900]: RO 2015 1389; FF 2014 585
-[^901]: RS 210
-[^902]: RO 2016 1507; FF 2014 9105
-[^903]: RS 210
-[^904]: RO 2020 957; FF 2015 3255
-[^905]: RS 210
-[^906]: RO 2019 3161; FF 2019 277.
-[^907]: RS 210
-[^908]: RO 2020 4005; 2021 846 ch. III 1; 2022 109; FF 2017 353
-[^909]: RS 210
-[^910]: RO 2021 846; FF 2017 353
-[^911]: Introduites par le ch. II de la LF du 15 déc. 1989, en vigueur depuis le 1er juil. 1990 (RO 1990 802: FF 1985 I 1369).
-[^912]: [RO 1972 1531, 1977 1269, 1982 1234, 1987 1189]
-[^913]: Les mod. peuvent être consultées au RO 1990 802.
-[^914]: Introduites par le ch. II de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
-[^915]: Les mod. peuvent être consultées au RO 1971 1461.
-[^916]: Les mod. peuvent être consultées au RO 1971 1461.
-[^917]: Les mod. peuvent être consultées au RO 1971 1461.
+[^861]: RS 210
+[^862]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^863]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^864]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 III 2591).
+[^865]: Abrogé par l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 III 2591).
+[^866]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005;2022 109; FF 2017 353).
+[^867]: Nouvelle teneur selon le ch. II 2 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
+[^868]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 3 oct. 2003 sur la Banque nationale, en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
+[^869]: Dans le texte allemand, cet article compte deux alinéas. L’al. 2 commence à «même avant l’échéance».
+[^870]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 III 2591).
+[^871]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020 (Droit de la société anonyme), en vigueur depuis le 1er janv. 2023 (RO 2020 4005; 2022 109; FF 2017 353).
+[^872]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi; RS 173.110.3).
+[^873]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi; RS 173.110.3).
+[^874]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 3 oct. 2003 sur la Banque nationale, en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
+[^875]: RS 952.0
+[^876]: RS 952.0
+[^877]: Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un samedi; RS 173.110.3).
+[^878]: RS 281.1
+[^879]: RS 281.1
+[^880]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^881]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er fév. 2021 (RO 2021 33; FF 2020 223).
+[^882]: Abrogé par l’annexe ch. 1 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^883]: Nouvelle teneur selon le ch. I de la LF du 1er avr. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820 830; FF 1947 III 905). Voir aussi les disp. fin. de ce chapitre à la fin du CO (chap. II du tit. XXXIV).
+[^884]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^885]: Nouvelle teneur selon l’annexe 1 ch. II 5 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^886]: RS 281.1
+[^887]: Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^888]: RS 281.1
+[^889]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 17 déc. 2021 (Insolvabilité et garantie des dépôts), en vigueur depuis le 1er janv. 2023 (RO 2022 732; FF 2020 6151).
+[^890]: RS 210
+[^891]: Les mod. peuvent être consultées au RO 27 321.
+[^892]: [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
+[^893]: RO 1962 1082; FF 1960 I 537
+[^894]: Les mod. peuvent être consultées au RO 1962 1082.
+[^895]: Les mod. peuvent être consultées au RO 1962 1082.
+[^896]: Ces articles sont actuellement abrogés.
+[^897]: RO 2007 4791; FF 2002 2949, 2004 3745
+[^898]: RO 53 185
+[^899]: RO 53 185
+[^900]: RO 2011 5863; FF 2008 1407
+[^901]: RO 2012 6679; FF 2008 1407
+[^902]: RS 210
+[^903]: RO 2015 1389; FF 2014 585
+[^904]: RS 210
+[^905]: RO 2016 1507; FF 2014 9105
+[^906]: RS 210
+[^907]: RO 2020 957; FF 2015 3255
+[^908]: RS 210
+[^909]: RO 2019 3161; FF 2019 277.
+[^910]: RS 210
+[^911]: RO 2020 4005; 2021 846 ch. III 1; 2022 109; FF 2017 353
+[^912]: RS 210
+[^913]: RO 2021 846; FF 2017 353
+[^914]: Introduites par le ch. II de la LF du 15 déc. 1989, en vigueur depuis le 1er juil. 1990 (RO 1990 802: FF 1985 I 1369).
+[^915]: [RO 1972 1531, 1977 1269, 1982 1234, 1987 1189]
+[^916]: Les mod. peuvent être consultées au RO 1990 802.
+[^917]: Introduites par le ch. II de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
 [^918]: Les mod. peuvent être consultées au RO 1971 1461.
 [^919]: Les mod. peuvent être consultées au RO 1971 1461.
-[^920]: [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511. RO 1995 1328 annexe ch. 1]
-[^921]: RS 821.41
-[^922]: [RS 8 231; RO 1951 1239 art. 14 al. 2, 1966 57 art. 68. RO 1983 108 art. 21 ch. 3]
-[^923]: [RS 2 768; RO 1966 57 art. 69]
-[^924]: [RO 1949 II 1394]
-[^925]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088,1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640,1989 504 art. 33 let. c,1991 362 ch. II 51 857 appendice ch. 25 2611,1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2,1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
-[^926]: RS 834.1. Actuellement: LF sur les allocations pour perte de gain en cas de service et de maternité.
-[^927]: RS 221.215.311
-[^928]: [RO 1962 1127, 1964 423 art. 22 al. 2 let. b,1968 81 1065 art. 35, 1969 318 ch. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]
-[^929]: [RO 1965 325, 1968 87, 1972 1709, 1975 1078 ch. III, 1977 2249 ch. I 331. RO 1979 1687 art. 75]
-[^930]: RS 822.11. L’art. 64 a actuellement une nouvelle teneur.
-[^931]: 1er janv. 1972
-[^932]: Nouvelle teneur selon le ch. I de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 1972; FF 1976 I 1273).
-[^933]: Introduites par le ch. II de la LF du 4 fév. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 813; FF 1947 III 681).
-[^934]: Les mod. peuvent être consultées au RO 1949 I 813.
-[^935]: Introduites par le ch. II de la LF du 10 déc. 1941, en vigueur depuis le 1er juil. 1942 (RO 58 279 290 646; FF 1939 II 857).
-[^936]: RS 631.0
-[^937]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
-[^938]: Introduites par la LF du 18 déc. 1936 (RO 53 185; FF 1928 I 233, 1932 I 217).
-[^939]: RS 210
-[^940]: Actuellement: «de prévoyance» (LF du 21 mars 1958; RO 1958 389).
-[^941]: Actuellement «de prévoyance» (LF du 21 mars 1958; RO 1958 389).
-[^942]: Cet article a actuellement une nouvelle teneur.
-[^943]: Cet article a actuellement une nouvelle teneur.
-[^944]: Abrogé par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-[^945]: Sans objet.
-[^946]: RO 27 321
-[^947]: [RO 34 231, 35 301, 36 637 913]
-[^948]: [RO 51 684, 53 454, 57 1549, 58 936, 62 1072, 63 1343]
-[^949]: Abrogé par l’annexe ch. I let. c de la LF du 18 déc. 1987 sur le droit international privé, avec effet au 1er janv. 1989 (RO 1988 1776; FF 1983 I 255).
-[^950]: Les mod. peuvent être consultées au RO 53 185.
-[^951]: RS 952.0
-[^952]: Les mod. peuvent être consultées au RO 53 185.
-[^953]: [RO 5 577, 11 449; RS 2 776 art. 103 al. 1. RS 2 3 tit. fin. art. 60 al. 2]
-[^954]: Ce chapitre a été mis en vigueur selon le texte du 1er avr. 1949 (RO 53 185).
-[^955]: Introduites par le ch. III de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
-[^956]: RS 210
-[^957]: Ci-devant.
-[^958]: Les mod. peuvent être consultées au RO 1992 733.
-[^959]: Introduites par le ch. II de la LF du 1er avr. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820; FF 1947 III 905).
-[^960]: Les mod. peuvent être consultées au RO 1949 I 820 ch. II ch. 2.
-[^961]: [RO 34 231, 35 301, 36 637 913]
+[^920]: Les mod. peuvent être consultées au RO 1971 1461.
+[^921]: Les mod. peuvent être consultées au RO 1971 1461.
+[^922]: Les mod. peuvent être consultées au RO 1971 1461.
+[^923]: [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511. RO 1995 1328 annexe ch. 1]
+[^924]: RS 821.41
+[^925]: [RS 8 231; RO 1951 1239 art. 14 al. 2, 1966 57 art. 68. RO 1983 108 art. 21 ch. 3]
+[^926]: [RS 2 768; RO 1966 57 art. 69]
+[^927]: [RO 1949 II 1394]
+[^928]: [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088,1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640,1989 504 art. 33 let. c,1991 362 ch. II 51 857 appendice ch. 25 2611,1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2,1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7. RO 1998 3033 annexe let. c].
+[^929]: RS 834.1. Actuellement: LF sur les allocations pour perte de gain en cas de service et de maternité.
+[^930]: RS 221.215.311
+[^931]: [RO 1962 1127, 1964 423 art. 22 al. 2 let. b,1968 81 1065 art. 35, 1969 318 ch. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]
+[^932]: [RO 1965 325, 1968 87, 1972 1709, 1975 1078 ch. III, 1977 2249 ch. I 331. RO 1979 1687 art. 75]
+[^933]: RS 822.11. L’art. 64 a actuellement une nouvelle teneur.
+[^934]: 1er janv. 1972
+[^935]: Nouvelle teneur selon le ch. I de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1977 (RO 1976 1972; FF 1976 I 1273).
+[^936]: Introduites par le ch. II de la LF du 4 fév. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 813; FF 1947 III 681).
+[^937]: Les mod. peuvent être consultées au RO 1949 I 813.
+[^938]: Introduites par le ch. II de la LF du 10 déc. 1941, en vigueur depuis le 1er juil. 1942 (RO 58 279 290 646; FF 1939 II 857).
+[^939]: RS 631.0
+[^940]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
+[^941]: Introduites par la LF du 18 déc. 1936 (RO 53 185; FF 1928 I 233, 1932 I 217).
+[^942]: RS 210
+[^943]: Actuellement: «de prévoyance» (LF du 21 mars 1958; RO 1958 389).
+[^944]: Actuellement «de prévoyance» (LF du 21 mars 1958; RO 1958 389).
+[^945]: Cet article a actuellement une nouvelle teneur.
+[^946]: Cet article a actuellement une nouvelle teneur.
+[^947]: Abrogé par l’annexe ch. 2 de la LF du 3 oct. 2003 sur la fusion, avec effet au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+[^948]: Sans objet.
+[^949]: RO 27 321
+[^950]: [RO 34 231, 35 301, 36 637 913]
+[^951]: [RO 51 684, 53 454, 57 1549, 58 936, 62 1072, 63 1343]
+[^952]: Abrogé par l’annexe ch. I let. c de la LF du 18 déc. 1987 sur le droit international privé, avec effet au 1er janv. 1989 (RO 1988 1776; FF 1983 I 255).
+[^953]: Les mod. peuvent être consultées au RO 53 185.
+[^954]: RS 952.0
+[^955]: Les mod. peuvent être consultées au RO 53 185.
+[^956]: [RO 5 577, 11 449; RS 2 776 art. 103 al. 1. RS 2 3 tit. fin. art. 60 al. 2]
+[^957]: Ce chapitre a été mis en vigueur selon le texte du 1er avr. 1949 (RO 53 185).
+[^958]: Introduites par le ch. III de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992 (RO 1992 733; FF 1983 II 757).
+[^959]: RS 210
+[^960]: Ci-devant.
+[^961]: Les mod. peuvent être consultées au RO 1992 733.
+[^962]: Introduites par le ch. II de la LF du 1er avr. 1949, en vigueur depuis le 1er janv. 1950 (RO 1949 I 820; FF 1947 III 905).
+[^963]: Les mod. peuvent être consultées au RO 1949 I 820 ch. II ch. 2.
+[^964]: [RO 34 231, 35 301, 36 637 913]
