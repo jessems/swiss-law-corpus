@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordinanza del 24 ottobre 2007 sull'ammissione, il soggiorno e l'attività lucrativa (OASA)"
 short: "OASA"
 lang: "it"
-version: "2026-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20260612/it/xml/fedlex-data-admin-ch-eli-cc-2007-759-20260612-it-xml-2.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2007-759-20261001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’ammissione, il soggiorno e l’attività lucrativa
 
 (OASA)
 
-del 24 ottobre 2007 (Stato 12 giugno 2026)
+del 24 ottobre 2007 (Stato 1° ottobre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -62,7 +62,10 @@ ordina:
 
 ###### Art. 5[^12] Permesso d’entrata
 
-Se la domanda per un permesso di soggiorno di breve durata o per un permesso di dimora in vista di svolgere un’attività lucrativa è accolta e il richiedente si trova ancora all’estero, l’autorità competente autorizza la rappresentanza svizzera all’estero a rilasciare il visto. Se il visto non è obbligatorio, l’autorità competente rilascia, su domanda, l’assicurazione di un tale permesso.
+Se la domanda per un permesso di soggiorno di breve durata o per un permesso di dimora in vista di svolgere un’attività lucrativa è accolta e il richiedente si trova ancora all’estero, l’autorità competente procede nel modo seguente:
+
+- a. per le persone soggette all’obbligo del visto, autorizza la rappresentanza svizzera all’estero a rilasciare il visto;
+- b. per le persone soggette all’obbligo dell’autorizzazione ai viaggi in virtù del regolamento (UE) 2018/1240[^13], rilascia, su domanda, l’assicurazione di un permesso di soggiorno di breve durata o di un permesso di dimora.
 
 ###### Art. 6 Procedura di permesso
 
@@ -90,7 +93,7 @@ Al momento della notificazione non è necessario presentare un documento di legi
 
 - a. risulta un’impossibilità comprovata di procurarsi un tale documento;
 - b. non si può esigere dalla persona interessata che si rivolga all’autorità competente del suo Paese di origine o di provenienza per il rilascio o il rinnovo di un documento di legittimazione (art. 89 e 90 lett. c LStrI);
-- c.[^13] lo straniero è in possesso di un passaporto per stranieri rilasciato dalla SEM giusta l’articolo 4 capoverso 1 o 2 lettera a dell’ordinanza del 14 novembre 2012[^14] concernente il rilascio di documenti di viaggio per stranieri (ODV);
+- c.[^14] lo straniero è in possesso di un passaporto per stranieri rilasciato dalla SEM giusta l’articolo 4 capoverso 1 o 2 lettera a dell’ordinanza del 14 novembre 2012[^15] concernente il rilascio di documenti di viaggio per stranieri (ODV);
 - d. lo straniero non possiede un documento di legittimazione estero valido e ha ricevuto dalla SEM un titolo di viaggio per rifugiati secondo l’articolo 3 ODV.
 
 <sup>3</sup> Nell’ambito della procedura di notificazione e di permesso, le autorità competenti possono esigere la presentazione del documento di legittimazione originale e farne delle copie. Possono ordinare il deposito dei documenti di legittimazione se vi sono indizi concreti che i documenti possano essere distrutti o resi inservibili.
@@ -113,23 +116,23 @@ Al momento della notificazione non è necessario presentare un documento di legi
 
 ###### Art. 11 Proroga del visto
 
-Se non può lasciare la Svizzera entro il termine stabilito nel visto o se intende cambiare lo scopo del soggiorno, lo straniero cui è stato rilasciato un visto per un soggiorno non superiore a tre mesi deve chiederne la proroga all’autorità cantonale della migrazione[^15] (art. 88 cpv. 1), al più tardi 14 giorni prima della scadenza del visto.
+Se non può lasciare la Svizzera entro il termine stabilito nel visto o se intende cambiare lo scopo del soggiorno, lo straniero cui è stato rilasciato un visto per un soggiorno non superiore a tre mesi deve chiederne la proroga all’autorità cantonale della migrazione[^16] (art. 88 cpv. 1), al più tardi 14 giorni prima della scadenza del visto.
 
 ## Sezione 3: Procedura di notificazione e procedura di permesso in caso di soggiorno con attività lucrativa
 
 ###### Art. 12 Attività lucrativa di breve durata (art. 12 cpv. 3 e art. 14 LStrI)
 
-<sup>1</sup> Lo straniero che ha ricevuto un permesso d’entrata (art. 5) per esercitare un’attività lucrativa o per fornire una prestazione di servizi transfrontaliera in Svizzera per complessivi quattro mesi in un arco di tempo di 12 mesi (art. 19 cpv. 4 lett. a, 19*a* cpv. 2 e 19*b* cpv. 2 lett. a) non deve notificarsi.[^16]
+<sup>1</sup> Lo straniero che ha ricevuto un permesso d’entrata (art. 5) per esercitare un’attività lucrativa o per fornire una prestazione di servizi transfrontaliera in Svizzera per complessivi quattro mesi in un arco di tempo di 12 mesi (art. 19 cpv. 4 lett. a, 19*a* cpv. 2 e 19*b* cpv. 2 lett. a) non deve notificarsi.[^17]
 
 <sup>2</sup> Lo straniero che ha ricevuto un permesso d’entrata (art. 5) per esercitare un’attività lucrativa in Svizzera per un totale di più di quattro mesi in un arco di tempo di 12 mesi può, dopo la notificazione, iniziare la sua attività lucrativa, sempreché non sia stata pronunciata una decisione contraria.
 
-<sup>3</sup> Gli artisti (art. 19 cpv. 4 lett. b e 19*b* cpv. 2 lett. b) devono notificarsi indipendentemente dalla durata del soggiorno in Svizzera.[^17]
+<sup>3</sup> Gli artisti (art. 19 cpv. 4 lett. b e 19*b* cpv. 2 lett. b) devono notificarsi indipendentemente dalla durata del soggiorno in Svizzera.[^18]
 
 ###### Art. 13 Termine di notificazione per il personale di servizio
 
 Gli stranieri occupati come personale di servizio che accompagnano il loro datore di lavoro che, nell’ambito di un soggiorno esente da permesso, non esercita un’attività lucrativa sottostanno alle prescrizioni sulla notificazione e sul permesso secondo l’articolo 9.
 
-###### Art 13a[^18] Obbligo di notificazione per frontalieri provenienti <br>da Stati non membri dell’UE/AELS
+###### Art 13a[^19] Obbligo di notificazione per frontalieri provenienti <br>da Stati non membri dell’UE/AELS
 
 <sup>1</sup> Dopo un’attività lucrativa ininterrotta di cinque anni, il frontaliere cittadino di uno Stato non membro dell’Unione europea (UE) o dell’Associazione europea di libero scambio (AELS) deve notificare il cambiamento d’impiego all’autorità competente nel luogo di lavoro.
 
@@ -148,9 +151,9 @@ Indipendentemente dalla durata del soggiorno, deve avere un permesso lo stranier
 - a. edilizia, ingegneria e rami accessori dell’edilizia;
 - b. ristorazione e lavori di pulizia in aziende o economie domestiche;
 - c. servizi di sorveglianza e di sicurezza;
-- d. commercio ambulante secondo l’articolo 2 capoverso 1 lettere a e b della legge federale del 23 marzo 2001[^19] sul commercio ambulante;
+- d. commercio ambulante secondo l’articolo 2 capoverso 1 lettere a e b della legge federale del 23 marzo 2001[^20] sul commercio ambulante;
 - e. il settore a luci rosse;
-- f.[^20] paesaggistica.
+- f.[^21] paesaggistica.
 
 ## Sezione 4: Disposizioni generali sulla notificazione dell’arrivo e della partenza
 
@@ -180,15 +183,15 @@ I Cantoni designano i servizi competenti per il trattamento delle notificazioni 
 
 ## Sezione 1: Ammissione per un soggiorno con attività lucrativa
 
-###### Art. 18a[^21] Permessi di soggiorno di breve durata e permessi di dimora
+###### Art. 18a[^22] Permessi di soggiorno di breve durata e permessi di dimora
 
 <sup>1</sup> I permessi di soggiorno di breve durata di cui all’allegato 1 possono essere rilasciati per soggiorni temporanei fino a un anno con attività lucrativa.
 
 <sup>2</sup> I permessi di dimora di cui all’allegato 2 possono essere rilasciati per soggiorni di oltre un anno con attività lucrativa.
 
-###### Art. 19[^22] Contingenti dei permessi di soggiorno di breve durata[^23]
+###### Art. 19[^23] Contingenti dei permessi di soggiorno di breve durata[^24]
 
-<sup>1</sup> I Cantoni possono rilasciare permessi di soggiorno di breve durata agli stranieri che non rientrano nel campo d’applicazione dell’accordo del 21 giugno 1999[^24] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (ALC) e della Convenzione del 4 gennaio 1960[^25] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS), computandoli sui contingenti giusta l’allegato 1 numero 1 lettera a.[^26]
+<sup>1</sup> I Cantoni possono rilasciare permessi di soggiorno di breve durata agli stranieri che non rientrano nel campo d’applicazione dell’accordo del 21 giugno 1999[^25] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (ALC) e della Convenzione del 4 gennaio 1960[^26] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS), computandoli sui contingenti giusta l’allegato 1 numero 1 lettera a.[^27]
 
 <sup>2</sup> Il contingente a disposizione della Confederazione figura nell’allegato 1 numero 1 lettera b. Tale contingente serve a compensare le necessità economiche e del mercato del lavoro fra i Cantoni.
 
@@ -204,14 +207,14 @@ Sono esclusi dai contingenti di cui ai capoversi 1 e 2 gli stranieri che:
   - 2. il numero degli stranieri occupati temporaneamente superi soltanto in casi eccezionali e motivati il quarto dell’effettivo totale del personale dell’azienda;
 - b. soggiornano in Svizzera per otto mesi al massimo in un arco di tempo di 12 mesi ed esercitano un’attività lucrativa come artisti nei settori della musica, della letteratura, dello spettacolo o delle arti figurative o come artisti di circo o di teatro di varietà.
 
-###### Art. 19a[^27] Contingenti dei permessi di soggiorno di breve durata per le prestazioni di servizi fornite nel quadro dell’ALC e della Convenzione AELS[^28]
+###### Art. 19a[^28] Contingenti dei permessi di soggiorno di breve durata per le prestazioni di servizi fornite nel quadro dell’ALC e della Convenzione AELS[^29]
 
 <sup>1</sup>
 
 I Cantoni possono rilasciare permessi di soggiorno di breve durata, computandoli sui contingenti giusta l’allegato 1 numeri 4 e 5, agli stranieri che forniscono prestazioni di servizi transfrontaliere se:
 
-- a. le prestazioni sono fornite nel quadro dell’ALC[^29] o della Convenzione AELS[^30]; e
-- b. il soggiorno supera i 90 giorni o, qualora siano adempiti i presupposti del capoverso 2, i 120 giorni.[^31]
+- a. le prestazioni sono fornite nel quadro dell’ALC[^30] o della Convenzione AELS[^31]; e
+- b. il soggiorno supera i 90 giorni o, qualora siano adempiti i presupposti del capoverso 2, i 120 giorni.[^32]
 
 <sup>2</sup>
 
@@ -220,9 +223,9 @@ Sono esclusi dai contingenti dei permessi di soggiorno di breve durata di cui al
 - a. la durata e lo scopo del soggiorno siano definiti in anticipo; e
 - b. il numero degli stranieri occupati temporaneamente superi soltanto in casi eccezionali e motivati il quarto dell’effettivo totale del personale dell’azienda.
 
-###### Art. 19b[^32] Contingenti dei permessi di soggiorno di breve durata per cittadini del Regno Unito
+###### Art. 19b[^33] Contingenti dei permessi di soggiorno di breve durata per cittadini del Regno Unito
 
-<sup>1</sup> I Cantoni possono rilasciare permessi di soggiorno di breve durata, computandoli sui contingenti giusta l’allegato 1 numeri 7 e 8, ai cittadini del Regno Unito che esulano dal campo d’applicazione dell’accordo del 25 febbraio 2019[^33] tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e d’Irlanda del Nord sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’accordo sulla libera circolazione delle persone (accordo sui diritti acquisiti).
+<sup>1</sup> I Cantoni possono rilasciare permessi di soggiorno di breve durata, computandoli sui contingenti giusta l’allegato 1 numeri 7 e 8, ai cittadini del Regno Unito che esulano dal campo d’applicazione dell’accordo del 25 febbraio 2019[^34] tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e d’Irlanda del Nord sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’accordo sulla libera circolazione delle persone (accordo sui diritti acquisiti).
 
 <sup>2</sup>
 
@@ -234,28 +237,28 @@ Sono esclusi dai contingenti di cui al capoverso 1 gli stranieri che:
   - 2. il numero degli stranieri occupati temporaneamente superi soltanto in casi eccezionali e motivati il quarto dell’effettivo totale del personale dell’azienda;
 - b. soggiornano in Svizzera per otto mesi al massimo in un arco di tempo di 12 mesi ed esercitano un’attività lucrativa come artisti nei settori della musica, della letteratura, dello spettacolo o delle arti figurative o come artisti di circo o di teatro di varietà.
 
-###### Art. 20[^34] Contingenti dei permessi di dimora[^35]
+###### Art. 20[^35] Contingenti dei permessi di dimora[^36]
 
-<sup>1</sup> I Cantoni possono rilasciare permessi di dimora agli stranieri che non rientrano nel campo d’applicazione dell’ALC[^36] o della Convenzione AELS[^37] computandoli sui contingenti giusta l’allegato 2 numero 1 lettera a.[^38]
+<sup>1</sup> I Cantoni possono rilasciare permessi di dimora agli stranieri che non rientrano nel campo d’applicazione dell’ALC[^37] o della Convenzione AELS[^38] computandoli sui contingenti giusta l’allegato 2 numero 1 lettera a.[^39]
 
 <sup>2</sup> Il contingente a disposizione della Confederazione figura nell’allegato 2 numero 1 lettera b. Tale contingente serve a compensare le necessità economiche e del mercato del lavoro fra i Cantoni.
 
 <sup>3</sup> Su domanda, la SEM può ripartire fra i Cantoni il contingente a disposizione della Confederazione. Allo scopo considera le necessità dei Cantoni e l’interesse economico globale durante il periodo di contingentamento definito nell’allegato 2.
 
-###### Art. 20a[^39] Contingenti dei permessi di dimora per le prestazioni di servizi fornite nel quadro dell’ALC o della Convenzione AELS
+###### Art. 20a[^40] Contingenti dei permessi di dimora per le prestazioni di servizi fornite nel quadro dell’ALC o della Convenzione AELS
 
 I Cantoni possono rilasciare permessi di dimora, computandoli sui contingenti giusta l’allegato 2 numeri 4 e 5, agli stranieri che forniscono prestazioni di servizi transfrontaliere se:
 
-- a. le prestazioni sono fornite nel quadro dell’ALC[^40] o della Convenzione AELS[^41]; e
+- a. le prestazioni sono fornite nel quadro dell’ALC[^41] o della Convenzione AELS[^42]; e
 - b. il soggiorno supera i 90 giorni o, qualora siano adempiti i presupposti de l’articolo 19*a* capoverso 2, i 120 giorni.
 
-###### Art. 20b[^42] Contingenti dei permessi di dimora per cittadini del Regno Unito
+###### Art. 20b[^43] Contingenti dei permessi di dimora per cittadini del Regno Unito
 
-I Cantoni possono rilasciare permessi di dimora, computandoli sui contingenti giusta l’allegato 2 numeri 7 e 8, ai cittadini del Regno Unito che esulano dal campo d’applicazione dell’accordo sui diritti acquisiti[^43].
+I Cantoni possono rilasciare permessi di dimora, computandoli sui contingenti giusta l’allegato 2 numeri 7 e 8, ai cittadini del Regno Unito che esulano dal campo d’applicazione dell’accordo sui diritti acquisiti[^44].
 
 ###### Art. 21 Senza computo sui contingenti (art. 20 LStrI)
 
-Non v’è computo sui contingenti (art. 19–20*b*) se lo straniero:[^44]
+Non v’è computo sui contingenti (art. 19–20*b*) se lo straniero:[^45]
 
 - a. rinuncia all’attività lucrativa autorizzata in Svizzera;
 - b. lascia la Svizzera entro 90 giorni dall’inizio dell’attività lucrativa.
@@ -266,43 +269,43 @@ Non v’è computo sui contingenti (art. 19–20*b*) se lo straniero:[^44]
 
 <sup>2</sup> Il datore di lavoro deve presentare un contratto di lavoro o una conferma del mandato al servizio cui compete secondo il diritto cantonale l’ammissione sul mercato del lavoro. Nel caso di prestazione di servizi transfrontaliera vanno presentati la conferma del distaccamento e il contratto relativo alla prestazione di servizi. Tali documenti devono contenere indicazioni sulla durata dell’attività lucrativa, sulle condizioni d’assunzione e sul salario.
 
-###### Art. 22a[^45] Durata dell’obbligo di rimborso in caso di lavoro distaccato di lunga durata (art. 22 cpv. 3 LStrI)
+###### Art. 22a[^46] Durata dell’obbligo di rimborso in caso di lavoro distaccato di lunga durata (art. 22 cpv. 3 LStrI)
 
 <sup>1</sup> L’obbligo del datore di lavoro di rimborsare al lavoratore distaccato le spese sostenute nell’ambito di una prestazione di servizi transfrontaliera o di un trasferimento per motivi aziendali decade dopo un soggiorno ininterrotto in Svizzera del lavoratore distaccato superiore a 12 mesi.
 
-<sup>2</sup> Il capoverso 1 non si applica se al lavoratore distaccato o al prestatore di servizi transfrontalieri è garantito un salario minimo sulla base di un contratto collettivo di lavoro di obbligatorietà generale o di un contratto normale di lavoro ai sensi dell’articolo 360*a* del Codice delle obbligazioni[^46].
+<sup>2</sup> Il capoverso 1 non si applica se al lavoratore distaccato o al prestatore di servizi transfrontalieri è garantito un salario minimo sulla base di un contratto collettivo di lavoro di obbligatorietà generale o di un contratto normale di lavoro ai sensi dell’articolo 360*a* del Codice delle obbligazioni[^47].
 
-###### Art. 22b[^47] Condizioni di ammissione per consulenti e insegnanti (art. 26a LStrI)
+###### Art. 22b[^48] Condizioni di ammissione per consulenti e insegnanti (art. 26a LStrI)
 
 <sup>1</sup> Nel valutare se i consulenti o gli insegnanti religiosi oppure gli insegnanti di lingua e cultura del Paese d’origine hanno dimestichezza con il sistema di valori sociale e giuridico della Svizzera si applica per analogia l’articolo 58*a* capoverso 1 lettere a e b LStrI.
 
 <sup>2</sup> Ai fini del rilascio di un permesso di dimora, il consulente o insegnante deve dimostrare di possedere, per quanto riguarda le competenze orali della lingua nazionale parlata nel luogo di lavoro, almeno il livello di riferimento B1 e, per quanto riguarda le competenze scritte, almeno il livello di riferimento A1 del quadro di riferimento per le lingue generalmente riconosciuto in Europa (quadro di riferimento).
 
-## Sezione 2: Formazione e formazione continua[^48]
+## Sezione 2: Formazione e formazione continua[^49]
 
-###### Art. 23 Condizioni per la formazione e la formazione continua (art. 27 LStrI)[^49]
+###### Art. 23 Condizioni per la formazione e la formazione continua (art. 27 LStrI)[^50]
 
 <sup>1</sup>
 
-L’esistenza dei mezzi finanziari necessari per una formazione o una formazione continua può in particolare essere comprovata mediante:[^50]
+L’esistenza dei mezzi finanziari necessari per una formazione o una formazione continua può in particolare essere comprovata mediante:[^51]
 
 - a. una dichiarazione d’impegno nonché una prova di reddito o di patrimonio di una persona solvibile con domicilio in Svizzera; gli stranieri devono essere titolari di un permesso di dimora o di domicilio;
 - b. la conferma di una banca ammessa in Svizzera concernente l’esistenza di sufficienti valori patrimoniali del richiedente;
 - c. l’assicurazione vincolante di una congrua borsa di studio o di un congruo prestito per la formazione.
 
-<sup>2</sup> Le condizioni personali (art. 27 cpv. 1 lett. d LStrI) sono in particolare adempite se non vi sono precedenti soggiorni e procedure di domanda oppure altre circostanze che lascino presagire che la prevista formazione o formazione continua serva esclusivamente a eludere le disposizioni in materia di ammissione e di soggiorno degli stranieri.[^51]
+<sup>2</sup> Le condizioni personali (art. 27 cpv. 1 lett. d LStrI) sono in particolare adempite se non vi sono precedenti soggiorni e procedure di domanda oppure altre circostanze che lascino presagire che la prevista formazione o formazione continua serva esclusivamente a eludere le disposizioni in materia di ammissione e di soggiorno degli stranieri.[^52]
 
-<sup>3</sup> I corsi di formazione o di formazione continua sono autorizzati di regola per una durata massima di otto anni. Sono possibili deroghe per corsi di formazione o di formazione continua mirati.[^52]
+<sup>3</sup> I corsi di formazione o di formazione continua sono autorizzati di regola per una durata massima di otto anni. Sono possibili deroghe per corsi di formazione o di formazione continua mirati.[^53]
 
 <sup>4</sup> L’esercizio di un’attività lucrativa è retto dagli articoli 38–40.
 
 ###### Art. 24 Requisiti delle scuole (art. 27 LStrI)
 
-<sup>1</sup> Le scuole che offrono corsi di formazione o di formazione continua per stranieri devono garantire una formazione o una formazione continua confacenti e il rispetto del programma d’insegnamento. Le competenti autorità possono limitare a scuole riconosciute l’ammissione in vista di una formazione o di una formazione continua.[^53]
+<sup>1</sup> Le scuole che offrono corsi di formazione o di formazione continua per stranieri devono garantire una formazione o una formazione continua confacenti e il rispetto del programma d’insegnamento. Le competenti autorità possono limitare a scuole riconosciute l’ammissione in vista di una formazione o di una formazione continua.[^54]
 
-<sup>2</sup> Il programma d’insegnamento e la durata della formazione o della formazione continua devono essere stabiliti.[^54]
+<sup>2</sup> Il programma d’insegnamento e la durata della formazione o della formazione continua devono essere stabiliti.[^55]
 
-<sup>3</sup> La direzione della scuola deve confermare che il candidato possiede la formazione e le conoscenze linguistiche necessarie per seguire la formazione o la formazione continua prevista.[^55]
+<sup>3</sup> La direzione della scuola deve confermare che il candidato possiede la formazione e le conoscenze linguistiche necessarie per seguire la formazione o la formazione continua prevista.[^56]
 
 <sup>4</sup> In casi motivati, le competenti autorità possono anche esigere un esame linguistico.
 
@@ -321,7 +324,7 @@ Vi sono legami personali particolari con la Svizzera, in particolare se:
 
 <sup>3</sup> Salvo la gestione del proprio patrimonio, in Svizzera o all’estero non può essere esercitata alcuna attività lucrativa.
 
-<sup>4</sup> I mezzi finanziari sono considerati sufficienti se superano l’importo che autorizzerebbe un richiedente svizzero e se del caso i suoi familiari a percepire le prestazioni complementari giusta la legge federale del 6 ottobre 2006[^56] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC).[^57]
+<sup>4</sup> I mezzi finanziari sono considerati sufficienti se superano l’importo che autorizzerebbe un richiedente svizzero e se del caso i suoi familiari a percepire le prestazioni complementari giusta la legge federale del 6 ottobre 2006[^57] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC).[^58]
 
 ## Sezione 4: Deroghe alle condizioni d’ammissione
 
@@ -341,11 +344,11 @@ Il coniuge straniero e i figli stranieri di uno straniero titolare di un permess
 
 Il coniuge straniero e i figli stranieri con diritto di esercitare un’attività lucrativa sono autorizzati a esercitare una tale attività senza ulteriore procedura d’autorizzazione.
 
-###### Art. 28[^58]
+###### Art. 28[^59]
 
 ###### Art. 29 Figli stranieri di cittadini svizzeri (art. 30 cpv. 1 lett. b LStrI)
 
-<sup>1</sup> I figli stranieri di un cittadino svizzero che non possono invocare le disposizioni sul ricongiungimento familiare secondo l’articolo 42 LStrI possono ottenere un permesso di dimora se sussiste la possibilità di una reintegrazione o di una naturalizzazione agevolata ai sensi degli articoli 27 capoverso 2 e 51 capoversi 1 e 2 della legge federale del 20 giugno 2014[^59] sulla cittadinanza (LCit).[^60]
+<sup>1</sup> I figli stranieri di un cittadino svizzero che non possono invocare le disposizioni sul ricongiungimento familiare secondo l’articolo 42 LStrI possono ottenere un permesso di dimora se sussiste la possibilità di una reintegrazione o di una naturalizzazione agevolata ai sensi degli articoli 27 capoverso 2 e 51 capoversi 1 e 2 della legge federale del 20 giugno 2014[^60] sulla cittadinanza (LCit).[^61]
 
 <sup>2</sup>
 
@@ -353,34 +356,34 @@ L’esercizio di un’attività lucrativa dipendente può essere autorizzato se:
 
 - a. un datore di lavoro ne ha fatto domanda secondo l’articolo 18 lettera b LStrI;
 - b. sono rispettate le condizioni di salario e di lavoro secondo l’articolo 22 LStrI;
-- c. il richiedente dispone di un’abitazione conforme ai suoi bisogni secondo l’articolo 24 LStrI.[^61]
+- c. il richiedente dispone di un’abitazione conforme ai suoi bisogni secondo l’articolo 24 LStrI.[^62]
 
 <sup>3</sup>
 
 L’esercizio di un’attività lucrativa indipendente può essere autorizzato se:
 
 - a. sono adempite le condizioni necessarie al finanziamento e all’esercizio di tale attività (art. 19 lett. b LStrI);
-- b. il richiedente dispone di un’abitazione conforme ai suoi bisogni secondo l’articolo 24 LStrI.[^62]
+- b. il richiedente dispone di un’abitazione conforme ai suoi bisogni secondo l’articolo 24 LStrI.[^63]
 
 ###### Art. 30 Svizzeri svincolati dalla loro cittadinanza (art. 30 cpv. 1 lett. b LStrI)
 
-<sup>1</sup> Una persona che è stata svincolata dalla cittadinanza svizzera (art. 37 LCit[^63]) può ottenere un permesso di dimora se ha legami stretti con la Svizzera.[^64]
+<sup>1</sup> Una persona che è stata svincolata dalla cittadinanza svizzera (art. 37 LCit[^64]) può ottenere un permesso di dimora se ha legami stretti con la Svizzera.[^65]
 
-<sup>2</sup> L’esercizio di un’attività lucrativa può essere autorizzato se sono adempite le condizioni di cui all’articolo 29 capoverso 2 o 3.[^65]
+<sup>2</sup> L’esercizio di un’attività lucrativa può essere autorizzato se sono adempite le condizioni di cui all’articolo 29 capoverso 2 o 3.[^66]
 
-<sup>3</sup> Le persone la cui cittadinanza svizzera è stata annullata in virtù dell’articolo 36 LCit o revocata in virtù dell’articolo 42 LCit sottostanno alle condizioni generali d’ammissione della LStrI.[^66]
+<sup>3</sup> Le persone la cui cittadinanza svizzera è stata annullata in virtù dell’articolo 36 LCit o revocata in virtù dell’articolo 42 LCit sottostanno alle condizioni generali d’ammissione della LStrI.[^67]
 
-###### Art. 30a[^67] Formazione professionale di base (art. 30 cpv. 1 lett. b LStrI; art. 14 LAsi)
+###### Art. 30a[^68] Formazione professionale di base (art. 30 cpv. 1 lett. b LStrI; art. 14 LAsi)
 
 <sup>1</sup>
 
 Per consentire a uno straniero senza statuto di soggiorno regolare di acquisire una formazione professionale di base è possibile rilasciargli un permesso di dimora per la durata della formazione, se:
 
-- a.[^68] il richiedente ha frequentato la scuola dell’obbligo ininterrottamente per almeno due anni in Svizzera e ha successivamente presentato una domanda entro due anni; la partecipazione a offerte di formazione transitoria senza attività lucrativa è contabilizzata come periodo di scuola dell’obbligo;
+- a.[^69] il richiedente ha frequentato la scuola dell’obbligo ininterrottamente per almeno due anni in Svizzera e ha successivamente presentato una domanda entro due anni; la partecipazione a offerte di formazione transitoria senza attività lucrativa è contabilizzata come periodo di scuola dell’obbligo;
 - b. vi è la domanda di un datore di lavoro del richiedente secondo l’articolo 18 lettera b LStrI;
 - c. sono rispettate le condizioni di salario e di lavoro secondo l’articolo 22 LStrI;
-- d.[^69] il richiedente soddisfa i criteri d’integrazione conformemente all’articolo 58*a* capoverso 1 LStrI;
-- e.[^70] ...
+- d.[^70] il richiedente soddisfa i criteri d’integrazione conformemente all’articolo 58*a* capoverso 1 LStrI;
+- e.[^71] …
 - f. rivela la sua identità.
 
 <sup>2</sup> Al termine della formazione il permesso può essere prorogato se sono rispettate le condizioni di cui all’articolo 31.
@@ -393,23 +396,23 @@ Per consentire a uno straniero senza statuto di soggiorno regolare di acquisire 
 
 Se sussiste un caso personale particolarmente grave, può essere rilasciato un permesso di dimora. Nella valutazione occorre considerare in particolare:
 
-- a.[^71] l’integrazione del richiedente conformemente ai criteri di cui all’articolo 58*a* capoverso 1 LStrI;
-- b.[^72] ...
+- a.[^72] l’integrazione del richiedente conformemente ai criteri di cui all’articolo 58*a* capoverso 1 LStrI;
+- b.[^73] …
 - c. la situazione familiare, in particolare il momento e la durata della scolarizzazione dei figli;
-- d.[^73] la situazione finanziaria;
+- d.[^74] la situazione finanziaria;
 - e. la durata della presenza in Svizzera;
 - f. lo stato di salute;
 - g. la possibilità di un reinserimento nel Paese d’origine.
 
 <sup>2</sup> Il richiedente deve rivelare la sua identità.
 
-<sup>3</sup> L’esercizio di un’attività lucrativa dipendente o indipendente non è soggetto ad autorizzazione.[^74]
+<sup>3</sup> L’esercizio di un’attività lucrativa dipendente o indipendente non è soggetto ad autorizzazione.[^75]
 
-<sup>4</sup> *...*[^75]
+<sup>4</sup> …[^76]
 
-<sup>5</sup> Se il richiedente non ha potuto partecipare alla vita economica o acquisire una formazione (art. 58*a* cpv. 1 lett. d LStrI) a causa dell’età, dello stato di salute o del divieto di lavoro secondo l’articolo 43 LAsi, occorre tenerne conto nella valutazione della situazione finanziaria.[^76]
+<sup>5</sup> Se il richiedente non ha potuto partecipare alla vita economica o acquisire una formazione (art. 58*a* cpv. 1 lett. d LStrI) a causa dell’età, dello stato di salute o del divieto di lavoro secondo l’articolo 43 LAsi, occorre tenerne conto nella valutazione della situazione finanziaria.[^77]
 
-<sup>6</sup> Nella valutazione di una domanda di rilascio di un permesso di dimora secondo l’articolo 84 capoverso 5 LStrI, va presa in considerazione la partecipazione con successo a un programma d’integrazione o d’occupazione.[^77]
+<sup>6</sup> Nella valutazione di una domanda di rilascio di un permesso di dimora secondo l’articolo 84 capoverso 5 LStrI, va presa in considerazione la partecipazione con successo a un programma d’integrazione o d’occupazione.[^78]
 
 ###### Art. 32 Importanti interessi pubblici (art. 30 cpv. 1 lett. b LStrI)
 
@@ -422,23 +425,23 @@ Per la tutela di importanti interessi pubblici può essere rilasciato un permess
 - c. notevoli interessi fiscali cantonali e
 - d. se la presenza della persona straniera è necessaria nell’ambito di un procedimento penale.
 
-<sup>2</sup> Nel caso di ammissione secondo il capoverso 1 lettere a e b, l’esercizio di un’attività lucrativa può essere autorizzato se sono adempite le condizioni dell’articolo 29 capoverso 2 o 3.[^78]
+<sup>2</sup> Nel caso di ammissione secondo il capoverso 1 lettere a e b, l’esercizio di un’attività lucrativa può essere autorizzato se sono adempite le condizioni dell’articolo 29 capoverso 2 o 3.[^79]
 
-###### Art. 33[^79] Minori affiliati (art. 30 cpv. 1 lett. c LStrI)
+###### Art. 33[^80] Minori affiliati (art. 30 cpv. 1 lett. c LStrI)
 
 Il minore affiliato può ottenere un permesso di dimora se le condizioni di diritto civile per l’accoglimento di un affiliando straniero sono adempite.
 
-###### Art. 34[^80]
+###### Art. 34[^81]
 
-###### Art. 35 Periodo di recupero e di riflessione per le vittime e i testimoni della tratta di esseri umani[^81] (art. 30 cpv. 1 lett. e LStrI)
+###### Art. 35 Periodo di recupero e di riflessione per le vittime e i testimoni della tratta di esseri umani[^82] (art. 30 cpv. 1 lett. e LStrI)
 
-<sup>1</sup> Se vi sono indizi fondati che fanno supporre che uno straniero senza regolare titolo di soggiorno sia una vittima o un testimone della tratta di esseri umani, le autorità cantonali della migrazione (art. 88 cpv. 1) accordano un periodo di recupero e di riflessione durante il quale la persona interessata può ristabilirsi e deve decidere se continuare a collaborare con le autorità. Durante tale periodo i provvedimenti d’esecuzione secondo il diritto in materia di stranieri sono sospesi. Le autorità cantonali fissano la durata del periodo di recupero e di riflessione caso per caso a seconda delle necessità; tale durata è almeno di 30 giorni.[^82]
+<sup>1</sup> Se vi sono indizi fondati che fanno supporre che uno straniero senza regolare titolo di soggiorno sia una vittima o un testimone della tratta di esseri umani, le autorità cantonali della migrazione (art. 88 cpv. 1) accordano un periodo di recupero e di riflessione durante il quale la persona interessata può ristabilirsi e deve decidere se continuare a collaborare con le autorità. Durante tale periodo i provvedimenti d’esecuzione secondo il diritto in materia di stranieri sono sospesi. Le autorità cantonali fissano la durata del periodo di recupero e di riflessione caso per caso a seconda delle necessità; tale durata è almeno di 30 giorni.[^83]
 
-<sup>2</sup> Il periodo di recupero e di riflessione finisce prima del termine fissato se lo straniero in questione annuncia la propria disponibilità a collaborare con le autorità e conferma di aver rotto ogni rapporto con i presunti autori.[^83]
+<sup>2</sup> Il periodo di recupero e di riflessione finisce prima del termine fissato se lo straniero in questione annuncia la propria disponibilità a collaborare con le autorità e conferma di aver rotto ogni rapporto con i presunti autori.[^84]
 
 <sup>3</sup>
 
-Il periodo di recupero e di riflessione finisce inoltre se lo straniero in questione:[^84]
+Il periodo di recupero e di riflessione finisce inoltre se lo straniero in questione:[^85]
 
 - a. dichiara di non essere disposto a collaborare con le autorità;
 - b. ha liberamente ripreso i contatti con i presunti autori;
@@ -449,7 +452,7 @@ Il periodo di recupero e di riflessione finisce inoltre se lo straniero in quest
 
 <sup>1</sup> Prima della fine del tempo di riflessione (art. 35) l’autorità competente per le indagini di polizia o per la procedura giudiziaria comunica alle autorità cantonali della migrazione (art. 88 cpv. 1) se e per quanto tempo è necessaria un’ulteriore presenza dello straniero in questione.
 
-<sup>2</sup> L’autorità della migrazione del Cantone in cui è stato commesso il reato rilascia un permesso di soggiorno di breve durata valido per la presumibile durata delle indagini di polizia o della procedura giudiziaria. Se le indagini di polizia sono svolte in diversi Cantoni, il permesso di soggiorno di breve durata è rilasciato dal Cantone in cui lo straniero ha soggiornato per ultimo.[^85]
+<sup>2</sup> L’autorità della migrazione del Cantone in cui è stato commesso il reato rilascia un permesso di soggiorno di breve durata valido per la presumibile durata delle indagini di polizia o della procedura giudiziaria. Se le indagini di polizia sono svolte in diversi Cantoni, il permesso di soggiorno di breve durata è rilasciato dal Cantone in cui lo straniero ha soggiornato per ultimo.[^86]
 
 <sup>3</sup> Per i motivi di cui all’articolo 35 capoverso 3, il permesso può essere revocato o non prorogato.
 
@@ -465,18 +468,18 @@ L’esercizio di un’attività lucrativa può essere autorizzato, se:
 
 <sup>6</sup> Può essere autorizzato un ulteriore soggiorno in presenza di casi personali particolarmente gravi (art. 31). Occorre considerare la situazione particolare delle vittime nonché dei testimoni della tratta di esseri umani. È fatta salva la disposizione sull’ammissione provvisoria (art. 83 LStrI).
 
-###### Art. 36a[^86] Soggiorno di stranieri nell’ambito della protezione extraprocessuale dei testimoni (art. 30 cpv. 1 lett. e LStrI)
+###### Art. 36a[^87] Soggiorno di stranieri nell’ambito della protezione extraprocessuale dei testimoni (art. 30 cpv. 1 lett. e LStrI)
 
 <sup>1</sup>
 
 Nell’ambito della protezione extraprocessuale dei testimoni allo straniero è rilasciato un permesso di dimora:
 
-- a. se è stata emanata una decisione passata in giudicato sull’attuazione di un programma di protezione dei testimoni ai sensi dell’articolo 8 della legge federale del 23 dicembre 2011[^87] sulla protezione extraprocessuale dei testimoni (LPTes); o
+- a. se è stata emanata una decisione passata in giudicato sull’attuazione di un programma di protezione dei testimoni ai sensi dell’articolo 8 della legge federale del 23 dicembre 2011[^88] sulla protezione extraprocessuale dei testimoni (LPTes); o
 - b. se è stato concluso un accordo riguardo all’accoglienza di una persona da proteggere proveniente dall’estero ai sensi dell’articolo 28 LPTes.
 
 <sup>2</sup> Il permesso di dimora per stranieri nell’ambito della protezione extraprocessuale dei testimoni è rilasciato dall’autorità della migrazione del Cantone in cui è collocato lo straniero. Il rilascio avviene previa consultazione del Servizio di protezione dei testimoni.
 
-<sup>3</sup> L’esercizio di un’attività lucrativa può essere autorizzato se sono adempite le condizioni di cui all’articolo 29 capoverso 2 o 3.[^88]
+<sup>3</sup> L’esercizio di un’attività lucrativa può essere autorizzato se sono adempite le condizioni di cui all’articolo 29 capoverso 2 o 3.[^89]
 
 ###### Art. 37 Programmi di aiuto e di sviluppo (art. 30 cpv. 1 lett. f LStrI)
 
@@ -487,9 +490,9 @@ Per un soggiorno nell’ambito di programmi di aiuto e di sviluppo in materia di
 - c. sono rispettate le condizioni di salario e di lavoro secondo l’articolo 22 LStrI;
 - d. il richiedente dispone di un’abitazione conforme ai suoi bisogni secondo l’articolo 24 LStrI.
 
-###### Art. 38 Formazione e formazione continua con attività accessoria (art. 30 cpv. 1 lett. g LStrI)[^89]
+###### Art. 38 Formazione e formazione continua con attività accessoria (art. 30 cpv. 1 lett. g LStrI)[^90]
 
-Lo straniero che assolve una formazione o una formazione continua presso un’università o una scuola universitaria professionale in Svizzera può essere autorizzato al più presto dopo sei mesi dall’inizio della formazione a esercitare un’attività accessoria se:[^90]
+Lo straniero che assolve una formazione o una formazione continua presso un’università o una scuola universitaria professionale in Svizzera può essere autorizzato al più presto dopo sei mesi dall’inizio della formazione a esercitare un’attività accessoria se:[^91]
 
 - a. la direzione della scuola attesta che tale attività è compatibile con il programma d’insegnamento e non prolunga gli studi;
 - b. l’orario di lavoro non supera 15 ore settimanali, fatta eccezione per il periodo delle vacanze scolastiche;
@@ -533,7 +536,7 @@ Per agevolare gli scambi internazionali nel settore economico, scientifico e cul
 
 <sup>2</sup> La SEM può, computandoli sul contingente definito negli accordi sui praticanti, decidere di far rilasciare permessi a praticanti per soggiorni di 18 mesi al massimo.
 
-<sup>2bis</sup> Se i contingenti dei permessi non sono stabiliti negli accordi sui praticanti, la SEM può rilasciare permessi di soggiorno di breve durata, computandoli sui contingenti giusta l’allegato 1 numero 9, agli stranieri che rientrano nel campo d’applicazione di tali accordi.[^91]
+<sup>2bis</sup> Se i contingenti dei permessi non sono stabiliti negli accordi sui praticanti, la SEM può rilasciare permessi di soggiorno di breve durata, computandoli sui contingenti giusta l’allegato 1 numero 9, agli stranieri che rientrano nel campo d’applicazione di tali accordi.[^92]
 
 <sup>3</sup> La SEM può decidere di prorogare i permessi dei praticanti, nell’ambito del soggiorno massimo di 18 mesi.
 
@@ -580,7 +583,7 @@ Per semplificare il trasferimento, per motivi aziendali, di quadri superiori e s
 - d. sono rispettate le condizioni di salario e di lavoro secondo l’articolo 22 LStrI;
 - e. il richiedente dispone di un’abitazione conforme ai suoi bisogni secondo l’articolo 24 LStrI.
 
-###### Art. 47[^92]
+###### Art. 47[^93]
 
 ###### Art. 48 Impiegati alla pari (art. 30 cpv. 1 lett. j LStrI)
 
@@ -588,8 +591,8 @@ Per semplificare il trasferimento, per motivi aziendali, di quadri superiori e s
 
 L’impiegato alla pari straniero può ottenere un permesso di soggiorno di breve durata se:
 
-- a. il suo collocamento avviene grazie a un’organizzazione autorizzata in virtù della legge del 6 ottobre 1989[^93] sul collocamento;
-- b.[^94] sono rispettati i contingenti secondo l’articolo 20 LStrI;
+- a. il suo collocamento avviene grazie a un’organizzazione autorizzata in virtù della legge del 6 ottobre 1989[^94] sul collocamento;
+- b.[^95] sono rispettati i contingenti secondo l’articolo 20 LStrI;
 - c. la sua età è compresa fra 18 e 25 anni;
 - d. frequenta un corso sulla lingua nazionale parlata nel luogo di soggiorno;
 - e. la sua attività dura al massimo 30 ore la settimana con un’intera giornata libera la settimana;
@@ -605,7 +608,7 @@ L’impiegato alla pari straniero può ottenere un permesso di soggiorno di brev
 Lo straniero che era già stato titolare di un permesso di dimora o di domicilio può ottenere un permesso di soggiorno di breve durata o un permesso di dimora se:
 
 - a. il suo precedente soggiorno in Svizzera è durato almeno cinque anni e non era unicamente di natura temporanea (art. 34 cpv. 5 LStrI); e
-- b. la sua partenza volontaria dalla Svizzera non risale a più di due anni.[^95]
+- b. la sua partenza volontaria dalla Svizzera non risale a più di due anni.[^96]
 
 <sup>2</sup>
 
@@ -615,9 +618,9 @@ L’esercizio di un’attività lucrativa dipendente può essere autorizzato se:
 - b. sono rispettate le condizioni di salario e di lavoro secondo l’articolo 22 LStrI;
 - c. il richiedente dispone di un’abitazione conforme ai suoi bisogni secondo l’articolo 24 LStrI.
 
-###### Art. 50 Riammissione in Svizzera dopo un soggiorno all’estero a scopo di lavoro o di formazione continua[^96] (art. 30 cpv. 1 lett. k LStrI)
+###### Art. 50 Riammissione in Svizzera dopo un soggiorno all’estero a scopo di lavoro o di formazione continua[^97] (art. 30 cpv. 1 lett. k LStrI)
 
-Lo straniero che ha soggiornato provvisoriamente all’estero per conto del suo datore di lavoro o allo scopo di seguire una formazione professionale continua per una durata massima di quattro anni può ottenere un permesso di dimora se:[^97]
+Lo straniero che ha soggiornato provvisoriamente all’estero per conto del suo datore di lavoro o allo scopo di seguire una formazione professionale continua per una durata massima di quattro anni può ottenere un permesso di dimora se:[^98]
 
 - a. l’autorità cantonale della migrazione (art. 88 cpv. 1) ha rilasciato, prima della partenza, una garanzia per il rientro in Svizzera;
 - b. vi è la domanda di un datore di lavoro secondo l’articolo 18 lettera b LStrI;
@@ -643,17 +646,17 @@ Sempreché le condizioni secondo il diritto in materia d’asilo (art. 43 cpv. 1
 - b. vi è la domanda di un datore di lavoro secondo l’articolo 18 lettera b LStrI;
 - c. sono rispettate le condizioni di salario e di lavoro secondo l’articolo 22 LStrI;
 - d. è rispettata la priorità secondo l’articolo 21 LStrI.
-- e.[^98] non è oggetto di un’espulsione giudiziaria ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> del Codice penale[^99] oppure dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^100] passata in giudicato.
+- e.[^99] non è oggetto di un’espulsione giudiziaria ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> del Codice penale[^100] oppure dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^101] passata in giudicato.
 
-<sup>2</sup> ...[^101]
+<sup>2</sup> …[^102]
 
-###### Art. 53[^102] Persone bisognose di protezione (art. 30 cpv. 1 lett. l LStrI; art. 75 cpv. 2 LAsi)
+###### Art. 53[^103] Persone bisognose di protezione (art. 30 cpv. 1 lett. l LStrI; art. 75 cpv. 2 LAsi)
 
 <sup>1</sup> Una volta ottenuta la protezione provvisoria, la persona bisognosa di protezione può esercitare un’attività lucrativa dipendente o indipendente.
 
 <sup>2</sup> L’inizio e la fine di un’attività lucrativa e il cambiamento d’impiego sottostanno all’obbligo di notifica.
 
-###### Art. 53a[^103] Programmi d’occupazione (art. 30 cpv. 1 lett. l LStrI; art. 43 cpv. 4 e 75 cpv. 4 LAsi)
+###### Art. 53a[^104] Programmi d’occupazione (art. 30 cpv. 1 lett. l LStrI; art. 43 cpv. 4 e 75 cpv. 4 LAsi)
 
 Il richiedente l’asilo, lo straniero ammesso provvisoriamente o la persona bisognosa di protezione che partecipa a un programma d’occupazione sottostà alle condizioni stabilite in tale programma.
 
@@ -675,9 +678,9 @@ Lo straniero titolare di un permesso di soggiorno di breve durata può essere au
 
 <sup>1</sup> Il permesso di soggiorno di breve durata può essere rilasciato un’altra volta unicamente dopo un’interruzione del soggiorno di almeno un anno (art. 32 cpv. 4 LStrI). Sono ammesse deroghe in singoli casi motivati, come nel caso di attività che ricorrono ogni anno. È fatto salvo il capoverso 2.
 
-<sup>2</sup> Fra due permessi di soggiorno di breve durata di al massimo quattro mesi ai sensi dell’articolo 19 capoverso 4 lettera a o 19*b* capoverso 2 lettera a, lo straniero deve soggiornare all’estero per almeno due mesi.[^104]
+<sup>2</sup> Fra due permessi di soggiorno di breve durata di al massimo quattro mesi ai sensi dell’articolo 19 capoverso 4 lettera a o 19*b* capoverso 2 lettera a, lo straniero deve soggiornare all’estero per almeno due mesi.[^105]
 
-<sup>3</sup> Uno straniero può ottenere una sola volta il permesso di soggiorno di breve durata per una formazione o una formazione continua (art. 23 e 24), per un soggiorno come impiegato alla pari (art. 48) oppure come praticante (art. 42). Sono ammesse deroghe in singoli casi motivati.[^105]
+<sup>3</sup> Uno straniero può ottenere una sola volta il permesso di soggiorno di breve durata per una formazione o una formazione continua (art. 23 e 24), per un soggiorno come impiegato alla pari (art. 48) oppure come praticante (art. 42). Sono ammesse deroghe in singoli casi motivati.[^106]
 
 ###### Art. 57 Permessi successivi
 
@@ -688,7 +691,7 @@ I seguenti permessi non possono essere rilasciati immediatamente uno dopo l’al
 - a. il permesso di soggiorno di breve durata con validità non superiore a quattro mesi (art. 19 cpv. 4 lett. a e 19*b* cpv. 2 lett. a);
 - b. il permesso di soggiorno di breve durata con validità superiore a quattro mesi (art. 19 cpv. 1 e 19*b* cpv. 1);
 - c. il permesso di soggiorno di breve durata con validità non superiore a otto mesi (art. 19 cpv. 4 lett. b e 19*b* cpv. 2 lett. b);
-- d. il permesso di soggiorno di breve durata per praticanti (art. 42).[^106]
+- d. il permesso di soggiorno di breve durata per praticanti (art. 42).[^107]
 
 <sup>2</sup> Fra un permesso e l’altro, lo straniero in questione deve soggiornare all’estero per almeno due mesi e fornirne la prova.
 
@@ -708,19 +711,19 @@ I seguenti permessi non possono essere rilasciati immediatamente uno dopo l’al
 
 ## Sezione 3: Permesso di domicilio
 
-###### Art. 60[^107] Rilascio del permesso di domicilio (art. 34 cpv. 2, 42 cpv. 3, 43 cpv. 5, 58a cpv. 1 e 96 LStrI)
+###### Art. 60[^108] Rilascio del permesso di domicilio (art. 34 cpv. 2, 42 cpv. 3, 43 cpv. 5, 58a cpv. 1 e 96 LStrI)
 
 <sup>1</sup> Per il rilascio del permesso di domicilio devono essere soddisfatti i criteri d’integrazione di cui all’articolo 58*a* capoverso 1 LStrI.
 
 <sup>2</sup> Lo straniero deve dimostrare di possedere, per quanto riguarda le competenze orali della lingua nazionale parlata nel luogo di domicilio, almeno il livello di riferimento A2 e, per quanto riguarda le competenze scritte, almeno il livello di riferimento A1 del quadro di riferimento.
 
-###### Art. 61[^108] Nuovo rilascio del permesso di domicilio dopo un soggiorno all’estero (art. 34 cpv. 3 LStrI)
+###### Art. 61[^109] Nuovo rilascio del permesso di domicilio dopo un soggiorno all’estero (art. 34 cpv. 3 LStrI)
 
 <sup>1</sup> Il permesso di domicilio può essere rilasciato nuovamente dopo un soggiorno all’estero se lo straniero è stato in precedenza titolare di un tale permesso per almeno dieci anni e se il soggiorno all’estero non è durato più di sei anni.
 
 <sup>2</sup> Lo straniero deve dimostrare di possedere, per quanto riguarda le competenze orali della lingua nazionale parlata nel luogo di domicilio, almeno il livello di riferimento A2 e, per quanto riguarda le competenze scritte, almeno il livello di riferimento A1 del quadro di riferimento.
 
-###### Art. 61a[^109] Nuovo rilascio del permesso di domicilio dopo commutazione (art. 34 cpv. 6, 58a cpv. 1 e 63 cpv. 2 LStrI)
+###### Art. 61a[^110] Nuovo rilascio del permesso di domicilio dopo commutazione (art. 34 cpv. 6, 58a cpv. 1 e 63 cpv. 2 LStrI)
 
 <sup>1</sup> Il periodo d’attesa di cinque anni (art. 34 cpv. 6 LStrI) inizia a decorrere il giorno seguente il passaggio in giudicato della revoca del permesso di domicilio conformemente all’articolo 63 capoverso 2 LStrI e della sua sostituzione mediante un permesso di dimora (commutazione).
 
@@ -733,15 +736,15 @@ Il permesso di domicilio può essere rilasciato nuovamente se:
 
 <sup>3</sup> Lo straniero deve dimostrare di possedere, per quanto riguarda le competenze orali della lingua nazionale parlata nel luogo di domicilio, almeno il livello di riferimento A2 e, per quanto riguarda le competenze scritte, almeno il livello di riferimento A1 del quadro di riferimento.
 
-###### Art. 62 Rilascio anticipato del permesso di domicilio (art. 34 cpv. 4 e 58a cpv. 1 LStrI)[^110]
+###### Art. 62 Rilascio anticipato del permesso di domicilio (art. 34 cpv. 4 e 58a cpv. 1 LStrI)[^111]
 
-<sup>1</sup> Il rilascio anticipato del permesso di domicilio presuppone che siano soddisfatti i criteri d’integrazione di cui all’articolo 58*a* capoverso 1 LStrI.[^111]
+<sup>1</sup> Il rilascio anticipato del permesso di domicilio presuppone che siano soddisfatti i criteri d’integrazione di cui all’articolo 58*a* capoverso 1 LStrI.[^112]
 
-<sup>1bis</sup> Lo straniero deve dimostrare di possedere, per quanto riguarda le competenze orali della lingua nazionale parlata nel luogo di domicilio, almeno il livello di riferimento B1 e, per quanto riguarda le competenze scritte, almeno il livello di riferimento A1 del quadro di riferimento.[^112]
+<sup>1bis</sup> Lo straniero deve dimostrare di possedere, per quanto riguarda le competenze orali della lingua nazionale parlata nel luogo di domicilio, almeno il livello di riferimento B1 e, per quanto riguarda le competenze scritte, almeno il livello di riferimento A1 del quadro di riferimento.[^113]
 
 <sup>2</sup> Nell’esame della domanda di rilascio anticipato del permesso di domicilio è tenuto conto del grado d’integrazione dei membri della famiglia di età superiore a 12 anni.
 
-###### Art. 62a[^113] Commutazione (art. 63 cpv. 2 LStrI)
+###### Art. 62a[^114] Commutazione (art. 63 cpv. 2 LStrI)
 
 <sup>1</sup> La decisione di revoca del permesso di domicilio e di sostituzione mediante un permesso di dimora (commutazione) può essere vincolata a un accordo d’integrazione o a una raccomandazione per l’integrazione conformemente all’articolo 58*b* LStrI.
 
@@ -754,25 +757,25 @@ Se non viene vincolata a un accordo d’integrazione o a una raccomandazione per
 - c. le condizioni per poter rimanere in Svizzera (art. 33 cpv. 2 LStrI);
 - d. le conseguenze per il soggiorno in Svizzera in caso d’inadempimento delle condizioni di cui alla lettera c (art. 62 cpv. 1 lett. d LStrI).
 
-###### Art. 63[^114] Domanda di proroga della durata di validità della carta di soggiorno per il permesso di domicilio (art. 41 cpv. 3 LStrI)
+###### Art. 63[^115] Domanda di proroga della durata di validità della carta di soggiorno per il permesso di domicilio (art. 41 cpv. 3 LStrI)
 
 Lo straniero titolare del permesso di domicilio deve presentare o consegnare, per la proroga, la carta di soggiorno alle autorità cantonali della migrazione (art. 88 cpv. 1) almeno 14 giorni prima della scadenza della validità. La proroga avviene al più presto tre mesi prima della scadenza della validità; sono ammesse deroghe in singoli casi motivati.
 
-## Sezione 4: Richiedenti l’asilo, persone bisognose di protezione, stranieri ammessi provvisoriamente, rifugiati e apolidi esercitanti un’attività lucrativa[^115]
+## Sezione 4: Richiedenti l’asilo, persone bisognose di protezione, stranieri ammessi provvisoriamente, rifugiati e apolidi esercitanti un’attività lucrativa[^116]
 
-###### Art. 64[^116] Cambiamento d’impiego (art. 30 cpv. 1 lett. l, 31 cpv. 3 e 85a LStrI; art. 43, 61 e 75 cpv. 2 LAsi)[^117]
+###### Art. 64[^117] Cambiamento d’impiego (art. 30 cpv. 1 lett. l, 31 cpv. 3 e 85a LStrI; art. 43, 61 e 75 cpv. 2 LAsi)[^118]
 
 <sup>1</sup> Il richiedente l’asilo può essere autorizzato a cambiare impiego se sono adempite le condizioni del diritto in materia d’asilo (art. 43 cpv. 1–3 LAsi) e le condizioni di cui all’articolo 52.
 
-<sup>2</sup> ...[^118]
+<sup>2</sup> …[^119]
 
-<sup>3</sup> Al cambiamento d’impiego di stranieri, rifugiati o apolidi ammessi provvisoriamente in Svizzera, di rifugiati che vi hanno ottenuto asilo, di persone bisognose di protezione, di apolidi che vi sono riconosciuti nonché di rifugiati o di apolidi oggetto di un’espulsione giudiziaria passata in giudicato si applicano per analogia gli articoli 65–65*c*.[^119]
+<sup>3</sup> Al cambiamento d’impiego di stranieri, rifugiati o apolidi ammessi provvisoriamente in Svizzera, di rifugiati che vi hanno ottenuto asilo, di persone bisognose di protezione, di apolidi che vi sono riconosciuti nonché di rifugiati o di apolidi oggetto di un’espulsione giudiziaria passata in giudicato si applicano per analogia gli articoli 65–65*c*.[^120]
 
-###### Art. 65[^120] Notifica dell’inizio di un’attività lucrativa di persone ammesse provvisoriamente, rifugiati, persone bisognose di protezione o apolidi (art. 31 cpv. 3 e 85a LStrI; art. 61 e 75 cpv. 2 LAsi)[^121]
+###### Art. 65[^121] Notifica dell’inizio di un’attività lucrativa di persone ammesse provvisoriamente, rifugiati, persone bisognose di protezione o apolidi (art. 31 cpv. 3 e 85a LStrI; art. 61 e 75 cpv. 2 LAsi)[^122]
 
-<sup>1</sup> Gli stranieri, i rifugiati e gli apolidi ammessi provvisoriamente in Svizzera, i rifugiati che vi hanno ottenuto asilo, le persone bisognose di protezione e gli apolidi che vi sono riconosciuti possono svolgere un’attività lucrativa previa notifica della stessa.[^122]
+<sup>1</sup> Gli stranieri, i rifugiati e gli apolidi ammessi provvisoriamente in Svizzera, i rifugiati che vi hanno ottenuto asilo, le persone bisognose di protezione e gli apolidi che vi sono riconosciuti possono svolgere un’attività lucrativa previa notifica della stessa.[^123]
 
-<sup>1bis</sup> Anche i rifugiati e gli apolidi oggetto di un’espulsione giudiziaria passata in giudicato possono svolgere un’attività lucrativa previa notifica della stessa.[^123]
+<sup>1bis</sup> Anche i rifugiati e gli apolidi oggetto di un’espulsione giudiziaria passata in giudicato possono svolgere un’attività lucrativa previa notifica della stessa.[^124]
 
 <sup>2</sup>
 
@@ -790,10 +793,10 @@ Nel caso di un’attività lucrativa dipendente, la notifica deve essere effettu
 
 La notifica dei dati di cui al capoverso 2 può essere effettuata da un terzo se questi:
 
-- a.[^124] sostiene l’integrazione o la reintegrazione professionale presso un fornitore di provvedimenti incaricato da un’autorità; o
+- a.[^125] sostiene l’integrazione o la reintegrazione professionale presso un fornitore di provvedimenti incaricato da un’autorità; o
 - b. ha il consenso di principio dell’autorità cantonale competente nel luogo di lavoro.
 
-<sup>5</sup> Trasmettendo la notifica, il datore di lavoro o il terzo conferma di conoscere e si impegna a rispettare le condizioni di salario e di lavoro usuali nella località, nella professione e nel settore nonché le condizioni particolari dovute al tipo di attività o le misure d’integrazione o reintegrazione professionale.[^125]
+<sup>5</sup> Trasmettendo la notifica, il datore di lavoro o il terzo conferma di conoscere e si impegna a rispettare le condizioni di salario e di lavoro usuali nella località, nella professione e nel settore nonché le condizioni particolari dovute al tipo di attività o le misure d’integrazione o reintegrazione professionale.[^126]
 
 <sup>6</sup> La notifica va inoltrata elettronicamente all’autorità cantonale competente per il luogo di lavoro.
 
@@ -803,15 +806,15 @@ L’inizio di un’attività lucrativa non soggiace all’obbligo di notifica se
 
 - a. la persona in questione è stata collocata da un fornitore di provvedimenti finalizzati all’integrazione o alla reintegrazione professionale incaricato da un’autorità;
 - b. l’autorità cantonale competente nel luogo di lavoro ha espresso il proprio consenso di principio; e
-- c. il compenso è inferiore al salario mensile lordo di 600 franchi determinante per il calcolo della somma forfettaria globale versata dalla Confederazione secondo gli articoli 23 e 27 dell’ordinanza 2 dell’11 agosto 1999[^126] sull’asilo oppure si tratta di un provvedimento in vista di una formazione professionale di base secondo l’articolo 12 della legge del 13 dicembre 2002[^127] sulla formazione professionale.[^128]
+- c. il compenso è inferiore al salario mensile lordo di 600 franchi determinante per il calcolo della somma forfettaria globale versata dalla Confederazione secondo gli articoli 23 e 27 dell’ordinanza 2 dell’11 agosto 1999[^127] sull’asilo oppure si tratta di un provvedimento in vista di una formazione professionale di base secondo l’articolo 12 della legge del 13 dicembre 2002[^128] sulla formazione professionale.[^129]
 
-<sup>8</sup> I capoversi 4 e 7 si applicano per analogia alle autorità che attuano direttamente provvedimenti d’integrazione e di reintegrazione professionale.[^129]
+<sup>8</sup> I capoversi 4 e 7 si applicano per analogia alle autorità che attuano direttamente provvedimenti d’integrazione e di reintegrazione professionale.[^130]
 
-###### Art. 65a[^130] Notifica della fine di un’attività lucrativa di persone ammesse provvisoriamente, rifugiati, persone bisognose di protezione o apolidi (art. 31 cpv. 3 e 85a LStrI; art. 61 e 75 cpv. 2 LAsi)
+###### Art. 65a[^131] Notifica della fine di un’attività lucrativa di persone ammesse provvisoriamente, rifugiati, persone bisognose di protezione o apolidi (art. 31 cpv. 3 e 85a LStrI; art. 61 e 75 cpv. 2 LAsi)
 
 Alla notifica della fine di un’attività lucrativa di persone ammesse provvisoriamente, rifugiati, persone bisognose di protezione o apolidi si applica per analogia l’articolo 65 capoversi 2–4 e 6.
 
-###### Art. 65b[^131] Registrazione e trasmissione dei dati notificati (art. 31 cpv. 3 e 85a LStrI; art. 61 e 75 cpv. 2 LAsi)[^132]
+###### Art. 65b[^132] Registrazione e trasmissione dei dati notificati (art. 31 cpv. 3 e 85a LStrI; art. 61 e 75 cpv. 2 LAsi)[^133]
 
 <sup>1</sup>
 
@@ -825,13 +828,13 @@ Alla notifica dell’inizio di un’attività lucrativa, l’autorità competent
 
 <sup>3</sup> Alla notifica della fine di un’attività lucrativa, l’autorità competente ne registra la data in SIMIC.
 
-###### Art. 65c[^133] Controllo delle condizioni di salario e di lavoro (art. 31 cpv. 3 e 85a LStrI; art. 61 e 75 cpv. 2 LAsi)[^134]
+###### Art. 65c[^134] Controllo delle condizioni di salario e di lavoro (art. 31 cpv. 3 e 85a LStrI; art. 61 e 75 cpv. 2 LAsi)[^135]
 
 <sup>1</sup> In caso di notifica di un’attività lucrativa, l’autorità cantonale secondo l’articolo 83 può verificare il rispetto delle condizioni di salario e di lavoro (art. 22 LStrI).
 
-<sup>2</sup> Può altresì inoltrare una copia della notifica ad altri organi di controllo, per esempio alle commissioni tripartite secondo l’articolo 360*b* del Codice delle obbligazioni[^135] o alle commissioni paritetiche incaricate dell’esecuzione del contratto collettivo di lavoro del pertinente settore.
+<sup>2</sup> Può altresì inoltrare una copia della notifica ad altri organi di controllo, per esempio alle commissioni tripartite secondo l’articolo 360*b* del Codice delle obbligazioni[^136] o alle commissioni paritetiche incaricate dell’esecuzione del contratto collettivo di lavoro del pertinente settore.
 
-## Sezione 5: Validità territoriale dei permessi e cambiamento di Cantone di persone ammesse provvisoriamente[^136]
+## Sezione 5: Validità territoriale dei permessi e cambiamento di Cantone di persone ammesse provvisoriamente[^137]
 
 ###### Art. 66 Validità cantonale
 
@@ -843,7 +846,7 @@ Uno straniero può disporre di un permesso di soggiorno di breve durata, di un p
 
 <sup>2</sup> Per soggiorni temporanei in un altro Cantone, di durata inferiore a tre mesi nell’arco di un anno civile, lo straniero titolare di un permesso di soggiorno di breve durata, di dimora o di domicilio validi non ha bisogno né di altri permessi né di notificarsi (art. 37 cpv. 4 LStrI). La regolamentazione del soggiorno settimanale è retta dall’articolo 16.
 
-###### Art. 67a[^137] Cambiamento di Cantone di persone ammesse provvisoriamente (art. 85b LStrI)
+###### Art. 67a[^138] Cambiamento di Cantone di persone ammesse provvisoriamente (art. 85b LStrI)
 
 <sup>1</sup> Un cambiamento di Cantone secondo l’articolo 85*b* capoverso 2 lettera b LStrI è autorizzato segnatamente se è necessario per proteggere la salute della vittima o di altre persone in caso di violenza domestica.
 
@@ -865,23 +868,23 @@ Considerato l’orario di lavoro, non è ragionevole esigere la permanenza nel C
 
 <sup>5</sup> La SEM può inoltre disporre un cambiamento di Cantone se entrambi i Cantoni in questione sono d’accordo.
 
-###### Art. 68 Soggiorno senza cambiamento di Cantone[^138]
+###### Art. 68 Soggiorno senza cambiamento di Cantone[^139]
 
 <sup>1</sup> Indipendentemente dalla sua durata, il soggiorno per un trattamento o una cura medica (p.es. in un ospedale, in una casa di cura o in un sanatorio) fuori dal Cantone che ha rilasciato il permesso non costituisce cambiamento di Cantone.
 
-<sup>2</sup> Lo stesso vale per gli stranieri ai quali, in virtù dell’articolo 36 capoverso 2, è stato rilasciato un permesso di soggiorno di breve durata valido per la presumibile durata delle indagini di polizia o della procedura giudiziaria e che soggiornano fuori dal Cantone che ha rilasciato il permesso.[^139]
+<sup>2</sup> Lo stesso vale per gli stranieri ai quali, in virtù dell’articolo 36 capoverso 2, è stato rilasciato un permesso di soggiorno di breve durata valido per la presumibile durata delle indagini di polizia o della procedura giudiziaria e che soggiornano fuori dal Cantone che ha rilasciato il permesso.[^140]
 
-###### Art. 69[^140] Competenza in caso di minorenni sotto tutela e di curatele generali
+###### Art. 69[^141] Competenza in caso di minorenni sotto tutela e di curatele generali
 
-Nel caso di minorenni stranieri sotto tutela (art. 327*a*–327*c* del Codice civile[^141], CC) e di stranieri sotto curatela generale (art. 398 CC), il Cantone competente per la regolamentazione del soggiorno secondo il diritto in materia di stranieri è quello in cui si trova la sede dell’autorità di protezione dei minori e degli adulti (APMA) competente.
+Nel caso di minorenni stranieri sotto tutela (art. 327*a*–327*c* del Codice civile[^142], CC) e di stranieri sotto curatela generale (art. 398 CC), il Cantone competente per la regolamentazione del soggiorno secondo il diritto in materia di stranieri è quello in cui si trova la sede dell’autorità di protezione dei minori e degli adulti (APMA) competente.
 
 ###### Art. 70 Esecuzione della pena, esecuzione di misure e collocamento secondo il diritto civile
 
-<sup>1</sup> Se, sul territorio del Cantone che ha rilasciato il permesso o su quello di un altro Cantone, lo straniero sconta il carcere preventivo o è collocato in uno stabilimento penitenziario o vi si trova in esecuzione stazionaria o ambulante di misure secondo gli articoli 59‑61, 63 o 64 del Codice penale[^142], oppure è internato in un istituto secondo l’articolo 426 CC[^143], il suo attuale permesso rimane valido fino alla sua liberazione.[^144]
+<sup>1</sup> Se, sul territorio del Cantone che ha rilasciato il permesso o su quello di un altro Cantone, lo straniero sconta il carcere preventivo o è collocato in uno stabilimento penitenziario o vi si trova in esecuzione stazionaria o ambulante di misure secondo gli articoli 59‑61, 63 o 64 del Codice penale[^143], oppure è internato in un istituto secondo l’articolo 426 CC[^144], il suo attuale permesso rimane valido fino alla sua liberazione.[^145]
 
 <sup>2</sup> Le condizioni di soggiorno vanno di nuovo disciplinate al più tardi al momento della liberazione condizionata o incondizionata dall’esecuzione della pena, dall’esecuzione di misure o dal collocamento. Se per l’esecuzione di una sentenza penale vi è la possibilità di trasferire lo straniero in questione nel suo Paese d’origine, occorre decidere subito sulle condizioni di soggiorno.
 
-# Capitolo 5:[^145] Carta di soggiorno
+# Capitolo 5:[^146] Carta di soggiorno
 
 ###### Art. 71 Carte di soggiorno secondo l’articolo 41 capoverso 1 LStrI
 
@@ -889,7 +892,7 @@ Nel caso di minorenni stranieri sotto tutela (art. 327*a*–327*c* del Codice ci
 
 <sup>2</sup> Lo straniero assoggettato all’obbligo del permesso che esercita un’attività lucrativa non superiore a quattro mesi in un arco di tempo di dodici mesi (art. 12 cpv. 1) riceve un permesso d’entrata anziché una carta di soggiorno.
 
-<sup>3</sup> Per regolare il loro soggiorno, gli artisti e i musicisti con ingaggio mensile (art. 19 cpv. 4 lett. b e 19*b* cpv. 2 lett. b) ricevono, indipendentemente dalla durata del soggiorno, un attestato di lavoro e, se l’ingaggio è superiore a tre mesi, una carta di soggiorno.[^146]
+<sup>3</sup> Per regolare il loro soggiorno, gli artisti e i musicisti con ingaggio mensile (art. 19 cpv. 4 lett. b e 19*b* cpv. 2 lett. b) ricevono, indipendentemente dalla durata del soggiorno, un attestato di lavoro e, se l’ingaggio è superiore a tre mesi, una carta di soggiorno.[^147]
 
 ###### Art. 71a Altre carte di soggiorno
 
@@ -897,19 +900,19 @@ Nel caso di minorenni stranieri sotto tutela (art. 327*a*–327*c* del Codice ci
 
 Le persone seguenti ricevono un permesso specifico relativo al loro statuto particolare:
 
-- a.[^147] frontalieri con un’autorizzazione per l’esercizio di un’attività lucrativa entro una zona di frontiera della Svizzera secondo l’articolo 35 LStr (permesso G);
-- b.[^148] il richiedente l’asilo per la durata della procedura d’asilo (permesso N) secondo l’articolo 42 LAsi, qualora sia attribuito a un Cantone;
+- a.[^148] frontalieri con un’autorizzazione per l’esercizio di un’attività lucrativa entro una zona di frontiera della Svizzera secondo l’articolo 35 LStr (permesso G);
+- b.[^149] il richiedente l’asilo per la durata della procedura d’asilo (permesso N) secondo l’articolo 42 LAsi, qualora sia attribuito a un Cantone;
 - c. la persona ammessa provvisoriamente fino alla revoca dell’ammissione provvisoria (permesso F) secondo l’articolo 41 capoverso 2 LStrI;
 - d. la persona bisognosa di protezione per la durata della protezione provvisoria (permesso S) secondo l’articolo 74 LAsi;
 - e.
   la persona che accompagna la persona di cui al capoverso 2 e che:
   - 1. beneficia di privilegi, di immunità e di facilitazioni,
-  - 2. gode di un accesso facilitato al mercato del lavoro in virtù dell’articolo 22 dell’ordinanza del 7 dicembre 2007[^149] sullo Stato ospite (OSOsp), e
+  - 2. gode di un accesso facilitato al mercato del lavoro in virtù dell’articolo 22 dell’ordinanza del 7 dicembre 2007[^150] sullo Stato ospite (OSOsp), e
   - 3. svolge un’attività lucrativa sul mercato del lavoro svizzero (permesso Ci).
 
 <sup>2</sup> La persona beneficiaria di privilegi, immunità e facilitazioni ottiene una carta di legittimazione rilasciata dal DFAE conformemente all’articolo 17 capoverso 1 OSOsp.
 
-<sup>3</sup> Il richiedente l’asilo che non è stato attribuito a un Cantone riceve una conferma per la durata della procedura d’asilo secondo l’articolo 42 LAsi.[^150]
+<sup>3</sup> Il richiedente l’asilo che non è stato attribuito a un Cantone riceve una conferma per la durata della procedura d’asilo secondo l’articolo 42 LAsi.[^151]
 
 ###### Art. 71b Carta di soggiorno non biometrica
 
@@ -917,33 +920,33 @@ Le persone seguenti ricevono un permesso specifico relativo al loro statuto part
 
 Conformemente alle istruzioni della SEM, i Cantoni rilasciano una carta di soggiorno non biometrica alle seguenti persone:
 
-- a. ai cittadini degli Stati membri dell’AELS e ai cittadini degli Stati parte dell’ALC[^151];
+- a. ai cittadini degli Stati membri dell’AELS e ai cittadini degli Stati parte dell’ALC[^152];
 - b. ai lavoratori distaccati da un’impresa con sede in uno Stato membro dell’AELS o in uno Stato parte dell’ALC che soggiornano in Svizzera per oltre 90 giorni lavorativi nell’arco di un anno civile;
 - c. alle persone di cui all’articolo 71*a* capoverso 1;
-- d.[^152] ai frontalieri che sono cittadini del Regno Unito, che sono domiciliati in uno Stato vincolato da un accordo di associazione alla normativa di Schengen secondo l’allegato 3 (Stato Schengen) e che rientrano nel campo d’applicazione dell’accordo del 25 febbraio 2019[^153] sui diritti acquisiti.[^154]
+- d.[^153] ai frontalieri che sono cittadini del Regno Unito, che sono domiciliati in uno Stato vincolato da un accordo di associazione alla normativa di Schengen secondo l’allegato 3 (Stato Schengen) e che rientrano nel campo d’applicazione dell’accordo del 25 febbraio 2019[^154] sui diritti acquisiti.[^155]
 
-<sup>2</sup> La carta di legittimazione rilasciata dal DFAE alle persone che beneficiano di privilegi, immunità e facilitazioni secondo l’articolo 17 capoverso 1 OSOsp[^155] è una carta di soggiorno non biometrica.
+<sup>2</sup> La carta di legittimazione rilasciata dal DFAE alle persone che beneficiano di privilegi, immunità e facilitazioni secondo l’articolo 17 capoverso 1 OSOsp[^156] è una carta di soggiorno non biometrica.
 
 <sup>3</sup>
 
 La carta di soggiorno non biometrica può essere rilasciata:
 
-- a.[^156] sotto forma di carta senza microchip;
+- a.[^157] sotto forma di carta senza microchip;
 - b. in forma cartacea.
 
-<sup>4</sup> Il titolo di soggiorno per frontalieri che sono cittadini del Regno Unito, che sono domiciliati in uno Stato Schengen e che rientrano nel campo d’applicazione dell’accordo del 25 febbraio 2019 sui diritti acquisiti contiene la menzione che il titolo di soggiorno è rilasciato conformemente a questo accordo.[^157]
+<sup>4</sup> Il titolo di soggiorno per frontalieri che sono cittadini del Regno Unito, che sono domiciliati in uno Stato Schengen e che rientrano nel campo d’applicazione dell’accordo del 25 febbraio 2019 sui diritti acquisiti contiene la menzione che il titolo di soggiorno è rilasciato conformemente a questo accordo.[^158]
 
 ###### Art. 71c Carta di soggiorno biometrica
 
-Conformemente alle esigenze del regolamento (CE) n. 1030/2002[^158], la carta di soggiorno biometrica è dotata di un microchip in cui sono registrati l’immagine del volto, due impronte digitali e i dati del titolare iscritti nella zona a lettura ottica.
+Conformemente alle esigenze del regolamento (CE) n. 1030/2002[^159], la carta di soggiorno biometrica è dotata di un microchip in cui sono registrati l’immagine del volto, due impronte digitali e i dati del titolare iscritti nella zona a lettura ottica.
 
-###### Art. 71d[^159] Destinatari della carta di soggiorno biometrica
+###### Art. 71d[^160] Destinatari della carta di soggiorno biometrica
 
-<sup>1</sup> Il cittadino di uno Stato non membro dell’UE o dell’AELS ottiene una carta di soggiorno biometrica purché non sia un lavoratore distaccato da un’impresa con sede in uno Stato membro dell’AELS o in uno Stato parte dell’ALC[^160] che soggiorna in Svizzera per oltre 90 giorni lavorativi nell’arco di un anno civile o una persona di cui all’articolo 71*a* capoverso 1.
+<sup>1</sup> Il cittadino di uno Stato non membro dell’UE o dell’AELS ottiene una carta di soggiorno biometrica purché non sia un lavoratore distaccato da un’impresa con sede in uno Stato membro dell’AELS o in uno Stato parte dell’ALC[^161] che soggiorna in Svizzera per oltre 90 giorni lavorativi nell’arco di un anno civile o una persona di cui all’articolo 71*a* capoverso 1.
 
-<sup>1bis</sup> Il cittadino del Regno Unito rientrante nel campo d’applicazione dell’accordo sui diritti acquisiti[^161] ottiene una carta di soggiorno biometrica recante la menzione che la carta di soggiorno è rilasciata conformemente a questo accordo.[^162]
+<sup>1bis</sup> Il cittadino del Regno Unito rientrante nel campo d’applicazione dell’accordo sui diritti acquisiti[^162] ottiene una carta di soggiorno biometrica recante la menzione che la carta di soggiorno è rilasciata conformemente a questo accordo.[^163]
 
-<sup>1ter</sup> Il frontaliero che è cittadino del Regno Unito, che non è domiciliato in uno Stato Schengen, ma che rientra nel campo d’applicazione dell’accordo del 25 febbraio 2019[^163] sui diritti acquisiti ottiene una carta di soggiorno biometrica recante la menzione che la carta di soggiorno è rilasciata conformemente a questo accordo.[^164]
+<sup>1ter</sup> Il frontaliero che è cittadino del Regno Unito, che non è domiciliato in uno Stato Schengen, ma che rientra nel campo d’applicazione dell’accordo del 25 febbraio 2019[^164] sui diritti acquisiti ottiene una carta di soggiorno biometrica recante la menzione che la carta di soggiorno è rilasciata conformemente a questo accordo.[^165]
 
 <sup>2</sup> Il cittadino di uno Stato membro dell’UE che non è parte dell’ALC ottiene una carta di soggiorno biometrica recante la menzione «Stato membro UE (ALC non applicabile)».
 
@@ -951,23 +954,23 @@ Conformemente alle esigenze del regolamento (CE) n. 1030/2002[^158], la carta di
 
 <sup>4</sup> Il cittadino di cui al capoverso 1 membro della famiglia di un cittadino di uno Stato membro dell’UE o dell’AELS e che esercita il diritto alla libera circolazione ottiene una carta di soggiorno biometrica recante la menzione «membro di famiglia di un cittadino UE/AELS».
 
-<sup>5</sup> Il cittadino di cui al capoverso 4 che ottiene un diritto di rimanere in virtù dell’allegato I articolo 4 ALC o dell’allegato K appendice 1 articolo 4 della Convenzione del 4 gennaio 1960[^165] istitutiva dell’Associazione europea di libero scambio (AELS) riceve una carta di soggiorno biometrica recante la menzione «diritto personale di rimanere» oltre alla menzione «membro di famiglia di un cittadino UE/AELS». In caso di decesso del cittadino di uno Stato membro dell’UE o dell’AELS, riceve una carta di soggiorno biometrica recante la sola menzione «diritto personale di rimanere».
+<sup>5</sup> Il cittadino di cui al capoverso 4 che ottiene un diritto di rimanere in virtù dell’allegato I articolo 4 ALC o dell’allegato K appendice 1 articolo 4 della Convenzione del 4 gennaio 1960[^166] istitutiva dell’Associazione europea di libero scambio (AELS) riceve una carta di soggiorno biometrica recante la menzione «diritto personale di rimanere» oltre alla menzione «membro di famiglia di un cittadino UE/AELS». In caso di decesso del cittadino di uno Stato membro dell’UE o dell’AELS, riceve una carta di soggiorno biometrica recante la sola menzione «diritto personale di rimanere».
 
-<sup>5bis</sup> Il cittadino di cui al capoverso 1 membro della famiglia di un cittadino del Regno Unito rientrante nel campo d’applicazione dell’accordo sui diritti acquisiti ottiene una carta di soggiorno biometrica recante la menzione che la carta di soggiorno è rilasciata conformemente a questo accordo.[^166]
+<sup>5bis</sup> Il cittadino di cui al capoverso 1 membro della famiglia di un cittadino del Regno Unito rientrante nel campo d’applicazione dell’accordo sui diritti acquisiti ottiene una carta di soggiorno biometrica recante la menzione che la carta di soggiorno è rilasciata conformemente a questo accordo.[^167]
 
-<sup>5ter</sup> Il cittadino di cui al capoverso 5<sup>bis</sup> che ottiene un diritto di rimanere in virtù dell’articolo 12 dell’accordo sui diritti acquisiti riceve una carta di soggiorno biometrica recante la menzione «diritto personale di rimanere» oltre alla menzione che la carta di soggiorno è stata rilasciata conformemente a questo accordo. In caso di decesso del cittadino del Regno Unito, riceve una carta di soggiorno biometrica recante la sola menzione «diritto personale di rimanere».[^167]
+<sup>5ter</sup> Il cittadino di cui al capoverso 5<sup>bis</sup> che ottiene un diritto di rimanere in virtù dell’articolo 12 dell’accordo sui diritti acquisiti riceve una carta di soggiorno biometrica recante la menzione «diritto personale di rimanere» oltre alla menzione che la carta di soggiorno è stata rilasciata conformemente a questo accordo. In caso di decesso del cittadino del Regno Unito, riceve una carta di soggiorno biometrica recante la sola menzione «diritto personale di rimanere».[^168]
 
-<sup>6</sup> Il cittadino di cui ai capoversi 1 e 4 titolare di una carta non biometrica, rilasciata dopo il 12 dicembre 2008 secondo le disposizioni del regolamento (CE) n. 1030/2002[^168], o di un altro documento cartaceo può conservarli fino alla scadenza della loro durata di validità.[^169]
+<sup>6</sup> Il cittadino di cui ai capoversi 1 e 4 titolare di una carta non biometrica, rilasciata dopo il 12 dicembre 2008 secondo le disposizioni del regolamento (CE) n. 1030/2002[^169], o di un altro documento cartaceo può conservarli fino alla scadenza della loro durata di validità.[^170]
 
 ###### Art. 71e Registrazione della fotografia, delle impronte digitali e della firma
 
 <sup>1</sup> Prima di ogni registrazione della fotografia, delle impronte digitali e della firma, l’autorità competente effettua un controllo identitario del futuro titolare della carta di soggiorno.
 
-<sup>2</sup> L’autorità competente per il rilascio della carta di soggiorno o le autorità designate dal Cantone scattano una fotografia digitale del richiedente e ne registrano la firma. Per il rilascio del primo permesso N per richiedenti l’asilo, l’operazione è effettuata dalla SEM.[^170]
+<sup>2</sup> L’autorità competente per il rilascio della carta di soggiorno o le autorità designate dal Cantone scattano una fotografia digitale del richiedente e ne registrano la firma. Per il rilascio del primo permesso N per richiedenti l’asilo, l’operazione è effettuata dalla SEM.[^171]
 
 <sup>3</sup> I Cantoni decidono se autorizzare il richiedente a fornire una fotografia digitale. L’autorità di rilascio verifica che la fotografia soddisfi i criteri di qualità richiesti. La SEM stabilisce i criteri che la fotografia deve soddisfare.
 
-<sup>4</sup> Per la carta di soggiorno biometrica l’autorità di rilascio rileva due impronte del richiedente, prese a dita piatte dell’indice sinistro e dell’indice destro. In assenza di un indice, in caso di qualità insufficiente dell’impronta o di ferita al polpastrello è rilevata l’impronta del dito medio, dell’anulare o del pollice. Se il rilevamento delle impronte digitali di una mano non è possibile, sono rilevate le impronte di due dita dell’altra mano.[^171]
+<sup>4</sup> Per la carta di soggiorno biometrica l’autorità di rilascio rileva due impronte del richiedente, prese a dita piatte dell’indice sinistro e dell’indice destro. In assenza di un indice, in caso di qualità insufficiente dell’impronta o di ferita al polpastrello è rilevata l’impronta del dito medio, dell’anulare o del pollice. Se il rilevamento delle impronte digitali di una mano non è possibile, sono rilevate le impronte di due dita dell’altra mano.[^172]
 
 <sup>5</sup> Le impronte digitali sono registrate a partire dai sei anni di età.
 
@@ -985,7 +988,7 @@ Conformemente alle esigenze del regolamento (CE) n. 1030/2002[^158], la carta di
 
 <sup>3</sup> L’autorità di rilascio può esigere che il richiedente si presenti personalmente in occasione del rinnovo della carta di soggiorno.
 
-###### Art. 71g[^172] Attualizzazione della carta di soggiorno[^173]
+###### Art. 71g[^173] Attualizzazione della carta di soggiorno[^174]
 
 Le autorità cantonali possono esigere dagli adulti e dai minori una registrazione dei dati biometrici prima dello scadere del termine di cinque anni previsto dall’articolo 102*a* capoverso 4 LStrI qualora siano constatate importanti modifiche della fisionomia tali da impedire l’identificazione del titolare della carta di soggiorno.
 
@@ -993,7 +996,7 @@ Le autorità cantonali possono esigere dagli adulti e dai minori una registrazio
 
 I Cantoni riprendono la carta di soggiorno e la pertinente procedura di allestimento alle condizioni che la Confederazione ha convenuto con i terzi incaricati di confezionare la carta di soggiorno.
 
-###### Art. 71i[^174] Rilascio di una nuova carta di soggiorno in un’altra lingua ufficiale
+###### Art. 71i[^175] Rilascio di una nuova carta di soggiorno in un’altra lingua ufficiale
 
 Se lo straniero trasferisce il proprio domicilio in un Comune o in un Cantone con un’altra lingua ufficiale, il Cantone può rilasciare una nuova carta di soggiorno in quella lingua.
 
@@ -1001,9 +1004,9 @@ Se lo straniero trasferisce il proprio domicilio in un Comune o in un Cantone co
 
 <sup>1</sup> Su richiesta, lo straniero è tenuto a esibire o a consegnare senza indugio la carta di soggiorno alle autorità. Se ciò non è possibile, è fissato a tal fine un termine adeguato.
 
-<sup>2</sup> L’autorità della migrazione[^175] può ritirare la carta di soggiorno se non sono più adempite le condizioni del soggiorno.
+<sup>2</sup> L’autorità della migrazione[^176] può ritirare la carta di soggiorno se non sono più adempite le condizioni del soggiorno.
 
-###### Art. 72a[^176] Lettura delle impronte digitali
+###### Art. 72a[^177] Lettura delle impronte digitali
 
 <sup>1</sup>
 
@@ -1016,7 +1019,7 @@ Il Dipartimento federale di giustizia e polizia (DFGP) determina le imprese di t
 
 <sup>2</sup> Il DFGP determina i luoghi e la durata di tali controlli.
 
-<sup>3</sup> Può concludere con gli Stati che si conformano al regolamento (CE) n. 1030/2002[^177] e alle disposizioni d’esecuzione emanate in virtù dello stesso trattati concernenti la lettura delle impronte digitali registrate nel microchip.
+<sup>3</sup> Può concludere con gli Stati che si conformano al regolamento (CE) n. 1030/2002[^178] e alle disposizioni d’esecuzione emanate in virtù dello stesso trattati concernenti la lettura delle impronte digitali registrate nel microchip.
 
 <sup>4</sup>
 
@@ -1026,7 +1029,7 @@ La SEM è autorizzata a comunicare i diritti di lettura per le impronte digitali
 - b. alle autorità svizzere autorizzate a procedere alla lettura delle impronte digitali ai sensi dell’articolo 102*b* LStrI;
 - c. alle imprese e agli esercenti di cui al capoverso 1.
 
-# Capitolo 5a:[^178] Centro incaricato di confezionare la carta di soggiorno biometrica
+# Capitolo 5a:[^179] Centro incaricato di confezionare la carta di soggiorno biometrica
 
 ###### Art. 72b Prova della buona reputazione
 
@@ -1034,7 +1037,7 @@ La SEM è autorizzata a comunicare i diritti di lettura per le impronte digitali
 
 Come prova della buona reputazione del centro incaricato di confezionare la carta di soggiorno biometrica, la SEM può esigere, oltre al controllo di sicurezza delle persone, che le persone fisiche o giuridiche o i loro organi forniscano, conformemente all’articolo 41*b* LStrI, segnatamente i documenti seguenti:
 
-- a.[^179] l’estratto per privati del casellario giudiziale informatizzato VOSTRA;
+- a.[^180] l’estratto per privati del casellario giudiziale informatizzato VOSTRA;
 - b. l’estratto del registro di commercio;
 - c. gli estratti degli ultimi dieci anni del registro esecuzioni e fallimenti;
 - d. il *curriculum vitae*, compresi tutti gli impegni d’affari;
@@ -1060,7 +1063,7 @@ La SEM può chiedere al centro di cui all’articolo 41*b* LStrI e, se necessari
 - e. il piano delle misure di sicurezza che illustra in particolare quelle volte a garantire la protezione dei dati e la sicurezza delle carte di soggiorno da produrre nonché delle loro componenti;
 - f. la descrizione delle misure adottate per acquisire, mantenere e sviluppare le conoscenze specifiche e le capacità nel settore delle carte di soggiorno.
 
-<sup>2</sup> I conti annuali devono essere controllati ogni anno nell’ambito di una revisione ordinaria da un organo di revisione economicamente e giuridicamente indipendente. Le imprese abilitate come periti revisori ai sensi dell’ordinanza del 22 agosto 2007[^180] sull’abilitazione e la sorveglianza dei revisori possono esercitare la funzione di organo di revisione. Alle imprese con sede all’estero sono applicabili le esigenze estere corrispondenti.
+<sup>2</sup> I conti annuali devono essere controllati ogni anno nell’ambito di una revisione ordinaria da un organo di revisione economicamente e giuridicamente indipendente. Le imprese abilitate come periti revisori ai sensi dell’ordinanza del 22 agosto 2007[^181] sull’abilitazione e la sorveglianza dei revisori possono esercitare la funzione di organo di revisione. Alle imprese con sede all’estero sono applicabili le esigenze estere corrispondenti.
 
 <sup>3</sup> Il centro incaricato di confezionare la carta di soggiorno biometrica di cui all’articolo 41*b* LStrI deve fornire regolarmente la prova che rispetta e mantiene aggiornato il sistema di gestione della qualità e il piano delle misure di sicurezza.
 
@@ -1076,35 +1079,35 @@ La SEM può chiedere al centro di cui all’articolo 41*b* LStrI e, se necessari
 
 <sup>4</sup> Le disposizioni dei capoversi 1–3 sono applicabili per analogia all’unione domestica registrata di coppie omosessuali.
 
-###### Art. 73a[^181] Competenze linguistiche per il rilascio o la proroga del permesso di dimora in caso di ricongiungimento familiare (art. 43 cpv. 1 lett. d e 44 cpv. 1 lett. d LStrI)
+###### Art. 73a[^182] Competenze linguistiche per il rilascio o la proroga del permesso di dimora in caso di ricongiungimento familiare (art. 43 cpv. 1 lett. d e 44 cpv. 1 lett. d LStrI)
 
 <sup>1</sup> L’offerta di promozione linguistica per il rilascio del permesso di dimora conformemente agli articoli 43 capoverso 2 e 44 capoverso 2 LStrI deve consentire di raggiungere almeno il livello di riferimento A1 del quadro di riferimento.
 
 <sup>2</sup> Ai fini della proroga del permesso di dimora conformemente agli articoli 43 o 44 LStrI, il coniuge di uno straniero titolare del permesso di domicilio o di dimora deve dimostrare di possedere, per quanto riguarda le competenze orali della lingua nazionale parlata nel luogo di domicilio, almeno il livello di riferimento A1 del quadro di riferimento.
 
-###### Art. 73b[^182] Competenze linguistiche per il rilascio del permesso di domicilio in caso di ricongiungimento familiare (art. 42 cpv. 3 e 43 cpv. 5 LStrI)
+###### Art. 73b[^183] Competenze linguistiche per il rilascio del permesso di domicilio in caso di ricongiungimento familiare (art. 42 cpv. 3 e 43 cpv. 5 LStrI)
 
 Ai fini del rilascio del permesso di domicilio conformemente agli articoli 42 o 43 LStrI, il coniuge di uno svizzero o di uno straniero titolare del permesso di domicilio deve dimostrare di possedere, per quanto riguarda le competenze orali della lingua nazionale parlata nel luogo di domicilio, almeno il livello di riferimento A2 e, per quanto riguarda le competenze scritte, almeno il livello di riferimento A1 del quadro di riferimento.
 
-###### Art. 74 Ricongiungimento familiare per gli stranieri ammessi provvisoriamente (art. 85c cpv. 1 e 2 LStrI)[^183]
+###### Art. 74 Ricongiungimento familiare per gli stranieri ammessi provvisoriamente (art. 85c cpv. 1 e 2 LStrI)[^184]
 
 <sup>1</sup> La domanda di includere familiari nell’ammissione provvisoria va presentata alla competente autorità cantonale della migrazione (art. 88 cpv. 1).
 
 <sup>2</sup> L’autorità cantonale della migrazione trasmette la domanda, con il suo parere, alla SEM. Nel parere è indicato se le condizioni legali per il ricongiungimento familiare sono date.
 
-<sup>3</sup> Se le condizioni temporali per il ricongiungimento familiare di cui all’articolo 85*c* capoverso 1 LStrI sono adempite, la domanda d’inclusione nell’ammissione provvisoria va presentata entro cinque anni. La domanda per il ricongiungimento dei figli in età superiore ai 12 anni va presentata entro 12 mesi. Se il legame familiare insorge dopo la scadenza del termine di cui all’articolo 85*c* capoverso 1 LStrI, tale termine decorre da detto momento.[^184]
+<sup>3</sup> Se le condizioni temporali per il ricongiungimento familiare di cui all’articolo 85*c* capoverso 1 LStrI sono adempite, la domanda d’inclusione nell’ammissione provvisoria va presentata entro cinque anni. La domanda per il ricongiungimento dei figli in età superiore ai 12 anni va presentata entro 12 mesi. Se il legame familiare insorge dopo la scadenza del termine di cui all’articolo 85*c* capoverso 1 LStrI, tale termine decorre da detto momento.[^185]
 
 <sup>4</sup> Il ricongiungimento familiare differito è autorizzato unicamente se possono essere fatti valere gravi motivi familiari. Se necessario, i figli con più di 14 anni sono sentiti in merito al ricongiungimento. Di regola, l’audizione avviene presso la rappresentanza svizzera nel luogo di residenza.
 
-<sup>5</sup> Nel decidere se accordare il ricongiungimento familiare occorre considerare la situazione particolare dei rifugiati ammessi provvisoriamente. Ai familiari di rifugiati ammessi provvisoriamente è applicabile per analogia l’articolo 37 dell’ordinanza 1 sull’asilo dell’11 agosto 1999[^185] relativa a questioni procedurali.
+<sup>5</sup> Nel decidere se accordare il ricongiungimento familiare occorre considerare la situazione particolare dei rifugiati ammessi provvisoriamente. Ai familiari di rifugiati ammessi provvisoriamente è applicabile per analogia l’articolo 37 dell’ordinanza 1 sull’asilo dell’11 agosto 1999[^186] relativa a questioni procedurali.
 
 <sup>6</sup> Le disposizioni dei capoversi 1–5 sono applicabili per analogia all’unione domestica registrata di coppie omosessuali.
 
-###### Art. 74a[^186] Competenze linguistiche per l’inclusione nell’ammissione provvisoria in caso di ricongiungimento familiare (art. 85c cpv. 1 lett. d LStrI)[^187]
+###### Art. 74a[^187] Competenze linguistiche per l’inclusione nell’ammissione provvisoria in caso di ricongiungimento familiare (art. 85c cpv. 1 lett. d LStrI)[^188]
 
 <sup>1</sup> Ai fini del ricongiungimento familiare e dell’inclusione nell’ammissione provvisoria, il coniuge di uno straniero ammesso provvisoriamente o di un rifugiato ammesso provvisoriamente deve dimostrare di possedere, per quanto riguarda le competenze orali della lingua nazionale parlata nel luogo di domicilio, almeno il livello di riferimento A1 del quadro di riferimento.
 
-<sup>2</sup> Se la condizione di cui al capoverso 1 non è adempita, è sufficiente l’iscrizione a un’offerta di promozione linguistica che consenta di raggiungere almeno il livello di riferimento A1 del quadro di riferimento.[^188]
+<sup>2</sup> Se la condizione di cui al capoverso 1 non è adempita, è sufficiente l’iscrizione a un’offerta di promozione linguistica che consenta di raggiungere almeno il livello di riferimento A1 del quadro di riferimento.[^189]
 
 ###### Art. 75 Gravi motivi familiari per un ricongiungimento differito dei figli (art. 47 cpv. 4 LStrI)
 
@@ -1114,11 +1117,11 @@ Sussistono gravi motivi familiari secondo l’articolo 47 capoverso 4 LStrI e gl
 
 Sono considerati motivi gravi per una deroga all’esigenza della coabitazione in particolare gli obblighi professionali o una separazione temporanea a causa di notevoli problemi familiari.
 
-###### Art. 77[^189] Competenze linguistiche correlate ai diritti garantiti per legge in caso di scioglimento della comunità familiare (art. 50 cpv. 1 lett. a LStrI)
+###### Art. 77[^190] Competenze linguistiche correlate ai diritti garantiti per legge in caso di scioglimento della comunità familiare (art. 50 cpv. 1 lett. a LStrI)
 
 Il diritto secondo l’articolo 50 capoverso 1 lettera a LStrI è dato unicamente se il richiedente dimostra di possedere, per quanto riguarda le competenze orali della lingua nazionale parlata nel luogo di domicilio, almeno il livello di riferimento A1 del quadro di riferimento.
 
-# Capitolo 6a:[^190] Criteri d’integrazione
+# Capitolo 6a:[^191] Criteri d’integrazione
 
 ###### Art. 77a Inosservanza della sicurezza e dell’ordine pubblici (art. 58a cpv. 1 lett. a, 62 cpv. 1 lett. c e 63 cpv. 1 lett. b LStrI)
 
@@ -1134,7 +1137,7 @@ Vi è inosservanza della sicurezza e dell’ordine pubblici in particolare se l�
 
 ###### Art. 77b Minaccia per la sicurezza interna o esterna della Svizzera (art. 62 cpv. 1 lett. c e 63 cpv. 1 lett. b LStrI)
 
-Una minaccia concreta per la sicurezza interna o esterna della Svizzera sussiste quando è a repentaglio un bene giuridico importante, quale la vita, l’integrità fisica o la libertà delle persone oppure l’esistenza e il funzionamento dello Stato, poiché l’interessato partecipa, sostiene, incoraggia o istiga ad attività nei settori di cui all’articolo 6 capoverso 1 lettera a numeri 1–5 della legge federale del 25 settembre 2015[^191] sulle attività informative o ad attività di criminalità organizzata.
+Una minaccia concreta per la sicurezza interna o esterna della Svizzera sussiste quando è a repentaglio un bene giuridico importante, quale la vita, l’integrità fisica o la libertà delle persone oppure l’esistenza e il funzionamento dello Stato, poiché l’interessato partecipa, sostiene, incoraggia o istiga ad attività nei settori di cui all’articolo 6 capoverso 1 lettera a numeri 1–5 della legge federale del 25 settembre 2015[^192] sulle attività informative o ad attività di criminalità organizzata.
 
 ###### Art. 77c Rispetto dei valori della Costituzione federale (art. 58a cpv. 1 lett. b LStrI)
 
@@ -1174,7 +1177,7 @@ Nel valutare i criteri d’integrazione di cui all’articolo 58*a* capoverso 1 
   - 1. ha grandi difficoltà a imparare, leggere o scrivere,
   - 2. è un lavoratore povero,
   - 3. adempie obblighi di assistenza,
-  - 4.[^192] soffre delle conseguenze negative della violenza domestica o di un matrimonio forzato.
+  - 4.[^193] soffre delle conseguenze negative della violenza domestica o di un matrimonio forzato.
 
 ###### Art. 77g Accordi d’integrazione e raccomandazioni per l’integrazione (art. 55a e 58b LStrI)
 
@@ -1182,7 +1185,7 @@ Nel valutare i criteri d’integrazione di cui all’articolo 58*a* capoverso 1 
 
 <sup>2</sup> Gli obiettivi e le misure oggetto dell’accordo d’integrazione si fondano sui criteri d’integrazione conformemente all’articolo 58*a* capoverso 1 LStrI. In questo contesto occorre tenere debito conto delle situazioni particolari (art. 58*a* cpv. 2 LStrI).
 
-<sup>3</sup> All’occorrenza le autorità cantonali competenti assicurano una consulenza per l’attuazione dell’accordo d’integrazione. In questo contesto collaborano con i servizi che fungono da interlocutori cantonali per le questioni inerenti all’integrazione (art. 4 OIntS[^193]).
+<sup>3</sup> All’occorrenza le autorità cantonali competenti assicurano una consulenza per l’attuazione dell’accordo d’integrazione. In questo contesto collaborano con i servizi che fungono da interlocutori cantonali per le questioni inerenti all’integrazione (art. 4 OIntS[^194]).
 
 <sup>4</sup> Se le autorità cantonali competenti nel settore della migrazione vincolano il rilascio del permesso di soggiorno di breve durata o del permesso di dimora oppure la commutazione (art. 62*a*) alla stipula di un accordo d’integrazione, gli obiettivi e le misure ivi contenuti sono considerati condizioni vincolanti.
 
@@ -1194,7 +1197,7 @@ Nel valutare i criteri d’integrazione di cui all’articolo 58*a* capoverso 1 
 
 <sup>1</sup> Lo scopo dell’aiuto al ritorno e alla reintegrazione è la promozione delle partenze volontarie e obbligatorie verso il Paese d’origine o di provenienza o verso uno Stato terzo.
 
-<sup>2</sup> Gli articoli 62–78 dell’ordinanza 2 sull’asilo dell’11 agosto 1999[^194] sono applicabili per analogia.
+<sup>2</sup> Gli articoli 62–78 dell’ordinanza 2 sull’asilo dell’11 agosto 1999[^195] sono applicabili per analogia.
 
 ###### Art. 79 Decadenza dei permessi (art. 61 LStrI)
 
@@ -1202,21 +1205,21 @@ Nel valutare i criteri d’integrazione di cui all’articolo 58*a* capoverso 1 
 
 <sup>2</sup> La domanda di mantenimento del permesso di domicilio dev’essere presentata prima dello scadere del termine di sei mesi (art. 61 cpv. 2 LStrI).
 
-###### Art. 80[^195]
+###### Art. 80[^196]
 
 ###### Art. 81 Divieto d’entrare in Svizzera (art. 67 LStrI)
 
 Le autorità cantonali possono chiedere alla SEM di pronunciare un divieto d’entrare in Svizzera.
 
-# Capitolo 8: Obblighi di comunicare, assistenza amministrativa e trasmissione dei dati[^196]
+# Capitolo 8: Obblighi di comunicare, assistenza amministrativa e trasmissione dei dati[^197]
 
-###### Art. 82[^197] Obblighi di comunicare in relazione a inchieste penali e sentenze di diritto civile e penale (art. 97 cpv. 3 lett. a e b LStrI)
+###### Art. 82[^198] Obblighi di comunicare in relazione a inchieste penali e sentenze di diritto civile e penale (art. 97 cpv. 3 lett. a e b LStrI)
 
-<sup>1</sup> Le autorità di polizia e giudiziarie così come le autorità istruttorie penali comunicano spontaneamente alle autorità cantonali della migrazione l’avvio e la sospensione di inchieste penali, la carcerazione o la liberazione nonché tutte le sentenze di diritto civile e penale riguardanti gli stranieri.[^198]
+<sup>1</sup> Le autorità di polizia e giudiziarie così come le autorità istruttorie penali comunicano spontaneamente alle autorità cantonali della migrazione l’avvio e la sospensione di inchieste penali, la carcerazione o la liberazione nonché tutte le sentenze di diritto civile e penale riguardanti gli stranieri.[^199]
 
 <sup>2</sup> Comunicano parimenti se uno straniero controllato soggiorna illegalmente in Svizzera.
 
-###### Art. 82a[^199] Obblighi di comunicare in relazione allo stato civile (art. 97 cpv. 3 lett. c LStrI)
+###### Art. 82a[^200] Obblighi di comunicare in relazione allo stato civile (art. 97 cpv. 3 lett. c LStrI)
 
 <sup>1</sup> Le autorità di stato civile e quelle giudiziarie comunicano spontaneamente e in ogni caso alle autorità cantonali competenti nel settore della migrazione i matrimoni, i dinieghi a contrarre matrimonio, le dichiarazioni di nullità, le separazioni e i divorzi di stranieri.
 
@@ -1224,15 +1227,15 @@ Le autorità cantonali possono chiedere alla SEM di pronunciare un divieto d’e
 
 <sup>3</sup> I capoversi 1 e 2 si applicano per analogia alle unioni domestiche registrate di coppie omossessuali.
 
-###### Art. 82b[^200] Obblighi di comunicare in relazione al versamento di prestazioni dell’aiuto sociale (art. 97 cpv. 3 lett. d LStrI)
+###### Art. 82b[^201] Obblighi di comunicare in relazione al versamento di prestazioni dell’aiuto sociale (art. 97 cpv. 3 lett. d LStrI)
 
 Le autorità competenti per l’erogazione di prestazioni dell’aiuto sociale comunicano spontaneamente alle autorità cantonali competenti nel settore della migrazione il versamento di tali prestazioni a stranieri.
 
-###### Art. 82c[^201] Obblighi di comunicare in relazione al servizio pubblico di collocamento e all’assicurazione contro la disoccupazione (art. 97 cpv. 3 lett. d<sup>bis</sup> LStrI)
+###### Art. 82c[^202] Obblighi di comunicare in relazione al servizio pubblico di collocamento e all’assicurazione contro la disoccupazione (art. 97 cpv. 3 lett. d<sup>bis</sup> LStrI)
 
 <sup>1</sup>
 
-Gli organi d’esecuzione dell’assicurazione contro la disoccupazione comunicano spontaneamente alle autorità cantonali competenti nel settore della migrazione il cognome, i nomi, la data di nascita, la nazionalità e l’indirizzo degli stranieri menzionati nel capoverso 1<sup>bis</sup>:[^202]
+Gli organi d’esecuzione dell’assicurazione contro la disoccupazione comunicano spontaneamente alle autorità cantonali competenti nel settore della migrazione il cognome, i nomi, la data di nascita, la nazionalità e l’indirizzo degli stranieri menzionati nel capoverso 1<sup>bis</sup>:[^203]
 
 - a. che s’iscrivono a un ufficio del lavoro ai fini del collocamento durante il primo anno di soggiorno in Svizzera;
 - b. cui è negato il diritto alle indennità di disoccupazione;
@@ -1244,15 +1247,15 @@ Gli organi d’esecuzione dell’assicurazione contro la disoccupazione comunica
 Devono essere comunicati i dati di:
 
 - a. cittadini di Stati membri dell’UE o dell’AELS;
-- b. cittadini del Regno Unito rientranti nel campo d’applicazione dell’accordo sui diritti acquisiti[^203].[^204]
+- b. cittadini del Regno Unito rientranti nel campo d’applicazione dell’accordo sui diritti acquisiti[^204].[^205]
 
 <sup>2</sup> Il capoverso 1 non si applica se gli interessati possiedono un permesso di domicilio.
 
-###### Art. 82d[^205] Obblighi di comunicare in relazione al versamento di prestazioni complementari (art. 97 cpv. 3 lett. d<sup>ter</sup> LStrI)
+###### Art. 82d[^206] Obblighi di comunicare in relazione al versamento di prestazioni complementari (art. 97 cpv. 3 lett. d<sup>ter</sup> LStrI)
 
 <sup>1</sup>
 
-Gli organi competenti per la determinazione e il versamento delle prestazioni complementari comunicano spontaneamente alle autorità cantonali competenti nel settore della migrazione il versamento a uno straniero delle seguenti prestazioni complementari secondo l’articolo 3 capoverso 1 LPC[^206]:
+Gli organi competenti per la determinazione e il versamento delle prestazioni complementari comunicano spontaneamente alle autorità cantonali competenti nel settore della migrazione il versamento a uno straniero delle seguenti prestazioni complementari secondo l’articolo 3 capoverso 1 LPC[^207]:
 
 - a. le prestazioni complementari annue;
 - b. il rimborso delle spese di malattia e d’invalidità nei casi di cui all’articolo 14 capoverso 6 LPC, se la somma totale rimborsata supera i 6000 franchi per anno civile.
@@ -1268,25 +1271,25 @@ La comunicazione deve avvenire entro 20 giorni:
 
 <sup>4</sup> L’autorità cantonale competente nel settore della migrazione che sulla base dei dati ottenuti decide di non prorogare o di revocare un permesso di soggiorno di breve durata o un permesso di dimora è tenuta a informarne l’organo competente per la determinazione e il versamento della prestazione complementare entro 20 giorni dal passaggio in giudicato.
 
-###### Art. 82e[^207] Obblighi di comunicare in relazione a misure disciplinari di autorità scolastiche (art. 97 cpv. 3 lett. d<sup>quater</sup> LStrI)
+###### Art. 82e[^208] Obblighi di comunicare in relazione a misure disciplinari di autorità scolastiche (art. 97 cpv. 3 lett. d<sup>quater</sup> LStrI)
 
 <sup>1</sup> Le autorità scolastiche comunicano spontaneamente all’autorità cantonale competente nel settore della migrazione le decisioni concernenti sospensioni definitive di stranieri dalla frequenza scolastica.
 
 <sup>2</sup> Il capoverso 1 non si applica se l’allievo non soggiorna legalmente in Svizzera.
 
-###### Art. 82f[^208] Obblighi di comunicare in relazione a misure di protezione del figlio e dell’adulto (art. 97 cpv. 3 lett. d<sup>quinquies</sup> LStrI)
+###### Art. 82f[^209] Obblighi di comunicare in relazione a misure di protezione del figlio e dell’adulto (art. 97 cpv. 3 lett. d<sup>quinquies</sup> LStrI)
 
 <sup>1</sup>
 
 Le APMA comunicano spontaneamente alle autorità cantonali competenti nel settore della migrazione le misure di protezione del figlio e dell’adulto concernenti stranieri di cui le autorità cantonali competenti nel settore della migrazione necessitano per le loro decisioni. Tra queste misure rientrano in particolare:
 
-- a. le misure di protezione del figlio di cui all’articolo 308 CC[^209], se riguardano le relazioni personali;
+- a. le misure di protezione del figlio di cui all’articolo 308 CC[^210], se riguardano le relazioni personali;
 - b. le misure di protezione del figlio di cui agli articoli 310–312 e 327*a* CC;
 - c. le misure di protezione dell’adulto di cui agli articoli 394 capoverso 2 e 398 CC.
 
 <sup>2</sup> Le autorità giudiziarie comunicano spontaneamente all’autorità cantonale competente nel settore della migrazione le misure di protezione del figlio di cui al capoverso 1 lettere a *e* b da loro ordinate in una procedura del diritto di famiglia.
 
-###### Art. 82g[^210]
+###### Art. 82g[^211]
 
 # Capitolo 9: Decisione preliminare delle autorità cantonali preposte al mercato del lavoro e procedura d’approvazione
 
@@ -1300,15 +1303,15 @@ Prima del primo rilascio di un permesso di soggiorno di breve durata o di un per
 - b. per la prestazione di servizi transfrontaliera da parte di una persona o di una ditta con domicilio o sede all’estero secondo l’articolo 26 LStrI;
 - c. per il passaggio a un’attività lucrativa indipendente da parte di uno straniero titolare del permesso di dimora secondo l’articolo 38 capoverso 3 LStrI.
 
-<sup>2</sup> Tale autorità decide parimenti se il permesso di soggiorno di breve durata può essere prorogato o rinnovato nonché, nel caso di uno straniero titolare del permesso di soggiorno di breve durata o di un richiedente l’asilo, se la persona in questione può essere autorizzata a cambiare impiego.[^211]
+<sup>2</sup> Tale autorità decide parimenti se il permesso di soggiorno di breve durata può essere prorogato o rinnovato nonché, nel caso di uno straniero titolare del permesso di soggiorno di breve durata o di un richiedente l’asilo, se la persona in questione può essere autorizzata a cambiare impiego.[^212]
 
 <sup>3</sup> La decisione preliminare delle autorità cantonali preposte al mercato del lavoro può essere vincolata a condizioni e oneri, in particolare per quanto concerne il tipo e la durata di un’attività lucrativa temporanea in Svizzera.
 
 <sup>4</sup> D’intesa con la SEM, invece di decisioni nel singolo caso secondo il capoverso 1 lettera c e il capoverso 2 può essere concessa un’approvazione generale per determinate categorie di stranieri e di domande.
 
-###### Art. 83a[^212] Riconoscimento delle decisioni di allontanamento estere
+###### Art. 83a[^213] Riconoscimento delle decisioni di allontanamento estere
 
-<sup>1</sup> Le autorità cantonali della migrazione impongono senza formalità, in base alla direttiva 2001/40/CE[^213], la partenza dalla Svizzera, e se necessario il rinvio coatto, agli stranieri che sono già stati allontanati da uno Stato vincolato dagli Accordi di associazione alla normativa di Schengen[^214] perché non adempievano le condizioni d’entrata secondo l’articolo 6 paragrafo 1 del codice frontiere Schengen[^215].[^216]
+<sup>1</sup> Le autorità cantonali della migrazione impongono senza formalità, in base alla direttiva 2001/40/CE[^214], la partenza dalla Svizzera, e se necessario il rinvio coatto, agli stranieri che sono già stati allontanati da uno Stato Schengen perché non adempievano le condizioni d’entrata secondo l’articolo 6 paragrafo 1 del codice frontiere Schengen[^215].[^216]
 
 <sup>2</sup> I Cantoni verificano se l’esecuzione dell’allontanamento nello Stato d’origine o di provenienza è ancora ammissibile, ragionevolmente esigibile e possibile ed emanano una decisione.
 
@@ -1695,211 +1698,211 @@ Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi se
 [^9]: Nuova espressione giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173). Di detta mod. é tenuto conto in tutto il presente testo.
 [^10]: Nuovo testo giusta la cifra I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273, 2009 349).
 [^11]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
-[^12]: Nuovo testo giusta la cifra I n. 3 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^13]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3085).
-[^14]: RS 143.5
-[^15]: Nuova espr. giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741). Di detta mod. é tenuto conto in tutto il presente testo.
-[^16]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^12]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 26 ago. 2026 sui sistemi europeo e nazionale di informazione e autorizzazione ai viaggi, in vigore dal 1° ott. 2026 (RU 2026 474).
+[^13]: Regolamento (UE) 2018/1240 del Parlamento europeo e del Consiglio, del 12 settembre 2018, che istituisce un sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) e modifica i regolamenti (UE) n. 1077/2011, (UE) n. 515/2014, (UE) 2016/399, (UE) 2016/1624 e (UE) 2017/2226, versione della GU L 249 del 14.7.2021, pag. 15.
+[^14]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3085).
+[^15]: RS 143.5
+[^16]: Nuova espr. giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741). Di detta mod. é tenuto conto in tutto il presente testo.
 [^17]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
-[^18]: Introdotto dalla cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^19]: RS 943.1
-[^20]: Introdotta dalla cifra II dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3175).
-[^21]: Introdotto dalla cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5959).
-[^22]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5959).
-[^23]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
-[^24]: RS 0.142.112.681
-[^25]: RS 0.632.31
-[^26]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
-[^27]: Introdotto dalla cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5959).
-[^28]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
-[^29]: RS 0.142.112.681
-[^30]: RS 0.632.31
-[^31]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
-[^32]: Introdotto dalla cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
-[^33]: RS 0.142.113.672
-[^34]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5959).
-[^35]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
-[^36]: RS 0.142.112.681
-[^37]: RS 0.632.31
-[^38]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
-[^39]: Introdotto dalla cifra I dell’O del 3 dic. 2010 (RU 2010 5959). Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
-[^40]: RS 0.142.112.681
-[^41]: RS 0.632.31
-[^42]: Introdotto dalla cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
-[^43]: RS 0.142.113.672
-[^44]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
-[^45]: Introdotto dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
-[^46]: RS 220
-[^47]: Originario art. 22a. Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^48]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
-[^49]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2010 (RU 2010 5959).
-[^50]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
+[^18]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^19]: Introdotto dalla cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^20]: RS 943.1
+[^21]: Introdotta dalla cifra II dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3175).
+[^22]: Introdotto dalla cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5959).
+[^23]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5959).
+[^24]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
+[^25]: RS 0.142.112.681
+[^26]: RS 0.632.31
+[^27]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
+[^28]: Introdotto dalla cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5959).
+[^29]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
+[^30]: RS 0.142.112.681
+[^31]: RS 0.632.31
+[^32]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
+[^33]: Introdotto dalla cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^34]: RS 0.142.113.672
+[^35]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5959).
+[^36]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
+[^37]: RS 0.142.112.681
+[^38]: RS 0.632.31
+[^39]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
+[^40]: Introdotto dalla cifra I dell’O del 3 dic. 2010 (RU 2010 5959). Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
+[^41]: RS 0.142.112.681
+[^42]: RS 0.632.31
+[^43]: Introdotto dalla cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^44]: RS 0.142.113.672
+[^45]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^46]: Introdotto dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
+[^47]: RS 220
+[^48]: Originario art. 22a. Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^49]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
+[^50]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2010 (RU 2010 5959).
 [^51]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
 [^52]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
 [^53]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
 [^54]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
 [^55]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
-[^56]: RS 831.30
-[^57]: Introdotto dalla cifra I dell’O del 29 nov. 2013 (RU 2013 4371). Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
-[^58]: Abrogato dalla cifra I dell’O del 4 dic. 2009, con effetto dal 1° gen. 2010 (RU 2009 6413).
-[^59]: RS 141.0
-[^60]: Nuovo testo giusta l’all. cifra II n. 2 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
-[^61]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
-[^62]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
-[^63]: RS 141.0
-[^64]: Nuovo testo giusta l’all. cifra II n. 2 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
-[^65]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
-[^66]: Nuovo testo giusta l’all. cifra II n. 1 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
-[^67]: Introdotto dalla cifra I dell’O del 7 dic. 2012, in vigore dal 1° feb. 2013 (RU 2012 7267).
-[^68]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 206).
-[^69]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^70]: Abrogata dalla cifra I dell’O del 15 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 3173).
-[^71]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^72]: Abrogata dalla cifra I dell’O del 15 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 3173).
-[^73]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^74]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
-[^75]: Abrogato dalla cifra I dell’O del 1° mag. 2024, con effetto dal 1° giu. 2024 (RU 2024 190).
-[^76]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^77]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^78]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
-[^79]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
-[^80]: Abrogato dalla cifra I dell’O del 22 ott. 2014, con effetto dal 1° gen. 2016 (RU 2014 3541).
-[^81]: Nuovo testo giusta l’all. cifra II n. 1 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
-[^82]: Nuovo testo giusta l’all. cifra II n. 2 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
+[^56]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
+[^57]: RS 831.30
+[^58]: Introdotto dalla cifra I dell’O del 29 nov. 2013 (RU 2013 4371). Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
+[^59]: Abrogato dalla cifra I dell’O del 4 dic. 2009, con effetto dal 1° gen. 2010 (RU 2009 6413).
+[^60]: RS 141.0
+[^61]: Nuovo testo giusta l’all. cifra II n. 2 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
+[^62]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^63]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^64]: RS 141.0
+[^65]: Nuovo testo giusta l’all. cifra II n. 2 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
+[^66]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^67]: Nuovo testo giusta l’all. cifra II n. 1 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
+[^68]: Introdotto dalla cifra I dell’O del 7 dic. 2012, in vigore dal 1° feb. 2013 (RU 2012 7267).
+[^69]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 206).
+[^70]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^71]: Abrogata dalla cifra I dell’O del 15 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 3173).
+[^72]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^73]: Abrogata dalla cifra I dell’O del 15 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 3173).
+[^74]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^75]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^76]: Abrogato dalla cifra I dell’O del 1° mag. 2024, con effetto dal 1° giu. 2024 (RU 2024 190).
+[^77]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^78]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^79]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^80]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
+[^81]: Abrogato dalla cifra I dell’O del 22 ott. 2014, con effetto dal 1° gen. 2016 (RU 2014 3541).
+[^82]: Nuovo testo giusta l’all. cifra II n. 1 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
 [^83]: Nuovo testo giusta l’all. cifra II n. 2 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
 [^84]: Nuovo testo giusta l’all. cifra II n. 2 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
 [^85]: Nuovo testo giusta l’all. cifra II n. 2 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
-[^86]: Introdotto dall’all. cifra II n. 2 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
-[^87]: RS 312.2
-[^88]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
-[^89]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
+[^86]: Nuovo testo giusta l’all. cifra II n. 2 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
+[^87]: Introdotto dall’all. cifra II n. 2 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
+[^88]: RS 312.2
+[^89]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
 [^90]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
-[^91]: Introdotto dalla cifra I dell’O del 27 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 747).
-[^92]: Abrogato dalla cifra I dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 5959).
-[^93]: RS 823.11
-[^94]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
-[^95]: Nuovo testo giusta la cifra I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
-[^96]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
+[^91]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
+[^92]: Introdotto dalla cifra I dell’O del 27 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 747).
+[^93]: Abrogato dalla cifra I dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 5959).
+[^94]: RS 823.11
+[^95]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^96]: Nuovo testo giusta la cifra I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
 [^97]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
-[^98]: Introdotta dalla cifra I n. 1 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria (RU 2017 563). Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1431).
-[^99]: RS 311.0
-[^100]: RS 321.0
-[^101]: Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 3173).
-[^102]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 669).
-[^103]: Introdotto dalla cifra I dell’O del 15 ago. 2018 (RU 2018 3173). Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
-[^104]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
-[^105]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
-[^106]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
-[^107]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^98]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
+[^99]: Introdotta dalla cifra I n. 1 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria (RU 2017 563). Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1431).
+[^100]: RS 311.0
+[^101]: RS 321.0
+[^102]: Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 3173).
+[^103]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 669).
+[^104]: Introdotto dalla cifra I dell’O del 15 ago. 2018 (RU 2018 3173). Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^105]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^106]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
+[^107]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
 [^108]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^109]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^110]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^109]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^110]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
 [^111]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^112]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^112]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
 [^113]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^114]: Nuovo testo giusta la cifra I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
-[^115]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1431).
-[^116]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^117]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 669).
-[^118]: Abrogato dalla cifra I dell’O del 22 ott. 2025, con effetto dal 1° dic. 2025 (RU 2025 669).
-[^119]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 669).
-[^120]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^121]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 669).
+[^114]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^115]: Nuovo testo giusta la cifra I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
+[^116]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1431).
+[^117]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^118]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 669).
+[^119]: Abrogato dalla cifra I dell’O del 22 ott. 2025, con effetto dal 1° dic. 2025 (RU 2025 669).
+[^120]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 669).
+[^121]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
 [^122]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 669).
-[^123]: Introdotto dalla cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1431).
-[^124]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^123]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 669).
+[^124]: Introdotto dalla cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1431).
 [^125]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
-[^126]: RS 142.312
-[^127]: RS 412.10
-[^128]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^126]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^127]: RS 142.312
+[^128]: RS 412.10
 [^129]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
-[^130]: Introdotto dalla cifra I dell’O del 15 ago. 2018 (RU 2018 3173). Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 669).
-[^131]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^132]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 669).
-[^133]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^134]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 669).
-[^135]: RS 220
-[^136]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
-[^137]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
-[^138]: Nuovo testo giusta l’all. cifra II n. 2 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
-[^139]: Introdotto dall’all. cifra II n. 2 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
-[^140]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^141]: RS 210
-[^142]: RS 311.0
-[^143]: RS 210
-[^144]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^145]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2010, in vigore dal 24 gen. 2011 (RU 2011 99).
-[^146]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
-[^147]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020 (Contingenti per cittadini del Regno Unito), in vigore dal 1° gen. 2021 (RU 2020 5861).
-[^148]: Nuovo testo giusta la cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^149]: RS 192.121
-[^150]: Introdotto dalla cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^151]: RS 0.142.112.681
-[^152]: Introdotta dalla cifra I dell’O del 25 nov. 2020 (Contingenti per cittadini del Regno Unito), in vigore dal 1° gen. 2021 (RU 2020 5861).
-[^153]: RS 0.142.113.672
-[^154]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2013, in vigore dal 1° dic. 2013 (RU 2013 3683).
-[^155]: RS 192.121
-[^156]: Nuovo testo giusta la cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^157]: Introdotto dalla cifra I dell’O del 22 mar. 2019 (RU 2020 5853). Nuovo testo giusta la cifra I dell’O del 25 nov. 2020 (Contingenti per cittadini del Regno Unito), in vigore dal 1° gen. 2021 (RU 2020 5861).
-[^158]: R (CE) n. 1030/2002 del Consiglio del 13 giu. 2002 che istituisce un modello uniforme per i permessi di soggiorno rilasciati a cittadini di paesi terzi, GU L 157 del 15.6.2002, pag. 1; da ultimo modificato dal R (CE) n. 380/2008, GU L 115 del 29.4.2008, pag. 1.
-[^159]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2013, in vigore dal 1° dic. 2013 (RU 2013 3683).
-[^160]: RS 0.142.112.681
-[^161]: RS 0.142.113.672
-[^162]: Introdotto dalla cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
-[^163]: RS 0.142.113.672
-[^164]: Introdotto dalla cifra I dell’O del 25 nov. 2020 (Contingenti per cittadini del Regno Unito), in vigore dal 1° gen. 2021 (RU 2020 5861).
-[^165]: RS 0.632.31
-[^166]: Introdotto dalla cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^130]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^131]: Introdotto dalla cifra I dell’O del 15 ago. 2018 (RU 2018 3173). Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 669).
+[^132]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^133]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 669).
+[^134]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^135]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 669).
+[^136]: RS 220
+[^137]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^138]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^139]: Nuovo testo giusta l’all. cifra II n. 2 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
+[^140]: Introdotto dall’all. cifra II n. 2 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
+[^141]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^142]: RS 210
+[^143]: RS 311.0
+[^144]: RS 210
+[^145]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^146]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2010, in vigore dal 24 gen. 2011 (RU 2011 99).
+[^147]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^148]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020 (Contingenti per cittadini del Regno Unito), in vigore dal 1° gen. 2021 (RU 2020 5861).
+[^149]: Nuovo testo giusta la cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^150]: RS 192.121
+[^151]: Introdotto dalla cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^152]: RS 0.142.112.681
+[^153]: Introdotta dalla cifra I dell’O del 25 nov. 2020 (Contingenti per cittadini del Regno Unito), in vigore dal 1° gen. 2021 (RU 2020 5861).
+[^154]: RS 0.142.113.672
+[^155]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2013, in vigore dal 1° dic. 2013 (RU 2013 3683).
+[^156]: RS 192.121
+[^157]: Nuovo testo giusta la cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^158]: Introdotto dalla cifra I dell’O del 22 mar. 2019 (RU 2020 5853). Nuovo testo giusta la cifra I dell’O del 25 nov. 2020 (Contingenti per cittadini del Regno Unito), in vigore dal 1° gen. 2021 (RU 2020 5861).
+[^159]: R (CE) n. 1030/2002 del Consiglio del 13 giu. 2002 che istituisce un modello uniforme per i permessi di soggiorno rilasciati a cittadini di paesi terzi, GU L 157 del 15.6.2002, pag. 1; da ultimo modificato dal R (CE) n. 380/2008, GU L 115 del 29.4.2008, pag. 1.
+[^160]: Nuovo testo giusta la cifra I dell’O del 13 nov. 2013, in vigore dal 1° dic. 2013 (RU 2013 3683).
+[^161]: RS 0.142.112.681
+[^162]: RS 0.142.113.672
+[^163]: Introdotto dalla cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^164]: RS 0.142.113.672
+[^165]: Introdotto dalla cifra I dell’O del 25 nov. 2020 (Contingenti per cittadini del Regno Unito), in vigore dal 1° gen. 2021 (RU 2020 5861).
+[^166]: RS 0.632.31
 [^167]: Introdotto dalla cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
-[^168]: Cfr. nota a piè di pagina relativa all’art. 71c.
-[^169]: Nuovo testo giusta la cifra II dell’O del 7 lug. 2016, in vigore dal 1° ago. 2016 (RU 2016 2637).
-[^170]: Nuovo testo giusta la cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^168]: Introdotto dalla cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^169]: Cfr. nota a piè di pagina relativa all’art. 71c.
+[^170]: Nuovo testo giusta la cifra II dell’O del 7 lug. 2016, in vigore dal 1° ago. 2016 (RU 2016 2637).
 [^171]: Nuovo testo giusta la cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^172]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1431).
-[^173]: Nuovo testo giusta la cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^174]: Introdotto dalla cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^175]: Nuova espr. giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
-[^176]: Nuovo testo giusta la cifra II dell’O del 7 lug. 2016, in vigore dal 1° ago. 2016 (RU 2016 2637).
-[^177]: Cfr. nota a piè di pagina relativa all’art. 71c.
-[^178]: Introdotto dalla cifra I dell’O del 17 dic. 2010, in vigore dal 24 gen. 2011 (RU 2011 99).
-[^179]: Nuovo testo giusta l’all. 10 cifra II n. 4 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
-[^180]: RS 221.302.3
-[^181]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^172]: Nuovo testo giusta la cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^173]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1431).
+[^174]: Nuovo testo giusta la cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^175]: Introdotto dalla cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^176]: Nuova espr. giusta la cifra I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 741).
+[^177]: Nuovo testo giusta la cifra II dell’O del 7 lug. 2016, in vigore dal 1° ago. 2016 (RU 2016 2637).
+[^178]: Cfr. nota a piè di pagina relativa all’art. 71c.
+[^179]: Introdotto dalla cifra I dell’O del 17 dic. 2010, in vigore dal 24 gen. 2011 (RU 2011 99).
+[^180]: Nuovo testo giusta l’all. 10 cifra II n. 4 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^181]: RS 221.302.3
 [^182]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^183]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^183]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
 [^184]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
-[^185]: RS 142.311
-[^186]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^187]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^185]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^186]: RS 142.311
+[^187]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
 [^188]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
-[^189]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 714).
-[^190]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^191]: RS 121
-[^192]: Introdotto dalla cifra I dell’O del 27 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 714).
-[^193]: RS 142.205
-[^194]: RS 142.312
-[^195]: Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 3173).
-[^196]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^189]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 190).
+[^190]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 714).
+[^191]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^192]: RS 121
+[^193]: Introdotto dalla cifra I dell’O del 27 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 714).
+[^194]: RS 142.205
+[^195]: RS 142.312
+[^196]: Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 3173).
 [^197]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^198]: Correzione del 22 apr. 2026 (RU 2026 170).
-[^199]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^198]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^199]: Correzione del 22 apr. 2026 (RU 2026 170).
 [^200]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
 [^201]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^202]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
-[^203]: RS 0.142.113.672
-[^204]: Introdotto dalla cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
-[^205]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^206]: RS 831.30
-[^207]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^202]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^203]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^204]: RS 0.142.113.672
+[^205]: Introdotto dalla cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^206]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^207]: RS 831.30
 [^208]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^209]: RS 210
-[^210]: Originario art. 82a. Introdotto dalla cifra I n. 1 dell’O del 12 giu. 2005 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac (RU 2015 1849). Abrogato dalla cifra I dell’O del 20 mag. 2026, con effetto dal 12 giu. 2026 (RU 2026 260).
-[^211]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^212]: Introdotto dalla cifra I n. 3 dell’O del 22 ott. 2008 (Schengen/Dublino (RU 2008 5421). Nuovo testo giusta la cifra I n. 1 dell’O del 12 giu. 2005 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^213]: Direttiva 2001/40/CE del Consiglio, del 28 maggio 2001, relativa al riconoscimento reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU L 149 del 2.6.2001, pag. 34.
-[^214]: Gli Acc. di associazione alla normativa di Schengen sono menzionati nell’all. 3.
-[^215]: Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 marzo 2016, che istituisce un codice comunitario relativo al regime di attraversamento delle frontiere da parte delle persone (codice frontiere Schengen), versione della GU L 77 del 23.3.2016, pag. 1; modificato dal regolamento (UE) 2017/458, GU L 74 del 18.3.2017, pag. 1.
-[^216]: Nuovo testo giusta la cifra II dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2549).
+[^209]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^210]: RS 210
+[^211]: Originario art. 82a. Introdotto dalla cifra I n. 1 dell’O del 12 giu. 2005 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac (RU 2015 1849). Abrogato dalla cifra I dell’O del 20 mag. 2026, con effetto dal 12 giu. 2026 (RU 2026 260).
+[^212]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^213]: Introdotto dalla cifra I n. 3 dell’O del 22 ott. 2008 (Schengen/Dublino (RU 2008 5421). Nuovo testo giusta la cifra I n. 1 dell’O del 12 giu. 2005 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^214]: Direttiva 2001/40/CE del Consiglio, del 28 maggio 2001, relativa al riconoscimento reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU L 149 del 2.6.2001, pag. 34.
+[^215]: Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 marzo 2016, che istituisce un codice unionale relativo al regime di attraversamento delle frontiere da parte delle persone (codice frontiere Schengen), versione della GU L 77 del 23.3.2016, pag. 1; modificato da ultimo dal regolamento (UE) 2024/1717, GU L, 2024/1717, 20.6.2024.
+[^216]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 239).
 [^217]: Decisione 2004/191/CE del Consiglio, del 23 feb. 2004, che definisce i criteri e le modalità pratiche per la compensazione degli squilibri finanziari risultanti dall’applicazione della direttiva 2001/40/CE del Consiglio relativa al riconoscimento reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU L 60 del 27.2.2004, pag. 55.
 [^218]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2015, in vigore dal 1° set. 2015 (RU 2015 2739).
 [^219]: Nuovo testo giusta la cifra II dell’O del 7 lug. 2016, in vigore dal 1° ago. 2016 (RU 2016 2637).
@@ -1909,8 +1912,8 @@ Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi se
 [^223]: RS 810.12. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° dic. 2022.
 [^224]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
 [^225]: Introdotta dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
-[^226]: Introdotta dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
-[^227]: Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 marzo 2016, che istituisce un codice unionale relativo al regime di attraversamento delle frontiere da parte delle persone (codice frontiere Schengen), GU L 77 del 23.3.2016, pag. 1; modificato da ultimo dal regolamento (UE) 2017/458, GU L 74 del 18.3.2017, p. 1.
+[^226]: Introdotta dalla cifra I dell’O del 19 feb. 2020 (RU 2020 883). Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 239).
+[^227]: Cfr. nota a piè di pagina relativa all’art. 83a cpv. 1.
 [^228]: Introdotta dalla cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 645).
 [^229]: Introdotto dall’all. n. 1 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 [^230]: RS 361.3
