@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.4"
 title: "Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.4/versions/2525/show_as_json"
+version: "2026-10-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.4/versions/3934/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17084"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die soziale Sicherung und Integration von Menschen mit Behinderu
 
 (BehG)
 
-vom 07.08.2012 (Stand 01.04.2019)
+vom 07.08.2012 (Stand 01.10.2026)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -41,24 +41,35 @@ als Gesetz:[^5]
 
 ###### Art. 2 Koordination
 
-<sup>1</sup> Das zuständige Departement koordiniert die Zusammenarbeit zwischen Organisationen, Einrichtungen und Verbänden sowie den zuständigen Stellen von Kanton, Gemeinden und anderen Kantonen.
+<sup>1</sup> Das zuständige Departement koordiniert die Umsetzung des Übereinkommens über die Rechte von Menschen mit Behinderungen vom 13. Dezember 2006[^8].\*
 
-###### Art. 3 Wirkungsbericht
+<sup>2</sup> Zu diesem Zweck:\*
 
-<sup>1</sup> Das zuständige Departement erstattet der Regierung periodisch Bericht über die Wirkung der kantonalen Gesetzgebung für Menschen mit Behinderung. Der Bericht ist öffentlich und enthält insbesondere Ausführungen über die Wirkung auf:
+- a) koordiniert es die Zusammenarbeit zwischen Organisationen, Einrichtungen, Leistungserbringenden und Verbänden sowie den zuständigen Stellen von Kanton, politischen Gemeinden, anderen Kantonen und dem Bund;
+- b) ist es zuständig für die Wirkungsüberprüfung nach Art. 3 dieses Erlasses.
 
-- a) Rahmenbedingungen, die eine eigenverantwortliche und selbstbestimmte Lebensführung von Menschen mit Behinderung fördern;
+<sup>3</sup> Für die Erfüllung der Aufgaben nach Abs. 1 und 2 dieser Bestimmung werden Menschen mit Behinderung und deren Verbände einbezogen.\*
+
+###### Art. 3 Wirkungsüberprüfung\*
+
+<sup>1</sup> Das zuständige Departement erstattet der Regierung periodisch Bericht über die Umsetzung der Behindertenrechtskonvention im Kanton und legt Ziele und Massnahmen für die folgende Berichtsperiode fest. Der Bericht ist öffentlich und enthält insbesondere Ausführungen über die Wirkung auf:\*
+
+- a)\* eine eigenverantwortliche und selbstbestimmte Lebensführung von Menschen mit Behinderung;
 - b) den gleichberechtigten Zugang zu Infrastrukturen und Dienstleistungen, die der Allgemeinheit offenstehen;
 - c) bedarfsgerechte spezialisierte Angebote für Menschen mit Behinderung;
-- d) den Schutz der Persönlichkeit und Unversehrtheit betreuter Menschen mit Behinderung in Einrichtungen.
+- d)\* den Schutz der Persönlichkeit und Unversehrtheit unterstützter Menschen mit Behinderung.
 
-<sup>2</sup> Das zuständige Departement bezieht bei der Beurteilung der Wirkung Organisationen, Verbände und zuständige Stellen des Kantons ein.
+<sup>2</sup> Das zuständige Departement bezieht bei der Beurteilung der Wirkung Menschen mit Behinderung und deren Verbände, Organisationen, Einrichtungen, Leistungserbringende sowie zuständige Stellen des Kantons und der politischen Gemeinden ein.\*
 
-###### Art. 4 Pilotprojekte
+###### Art. 4 Projekte\*
 
-<sup>1</sup> Die Regierung kann gestützt auf den Wirkungsbericht im Rahmen der bewilligten Kredite Beiträge an befristete Pilotprojekte ausrichten.
+<sup>1</sup> Die Regierung kann im Rahmen der bewilligten Kredite Beiträge an befristete Projekte ausrichten, die einen Beitrag zur Umsetzung der Behindertenrechtskonvention im Kanton leisten.\*
 
 <sup>2</sup> Pilotprojekte dienen insbesondere der Schaffung von Grundlagen für Weiterentwicklung, Vernetzung und Beurteilung der Wirkung staatlicher Massnahmen zur sozialen Sicherung und Integration von Menschen mit Behinderung.
+
+###### Art. 4<sup>bis</sup>\* Kommunikation
+
+<sup>1</sup> Die Behörden von Kanton und politischen Gemeinden kommunizieren mit und informieren Menschen mit Behinderung in einer für diese verständlichen Art und Weise.
 
 # (2.) II. Ambulante Leistungen
 
@@ -105,7 +116,7 @@ als Gesetz:[^5]
 
 ###### Art. 8 Bewilligungspflicht
 
-<sup>1</sup> Der Betrieb einer Einrichtung, deren Hauptzweck in der dauernden Betreuung oder Beschäftigung von wenigstens drei volljährigen Menschen mit Behinderung besteht, die das Rentenalter nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^8] nicht erreicht haben, bedarf einer Bewilligung.
+<sup>1</sup> Der Betrieb einer Einrichtung, deren Hauptzweck in der dauernden Betreuung oder Beschäftigung von wenigstens drei volljährigen Menschen mit Behinderung besteht, die das Rentenalter nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^9] nicht erreicht haben, bedarf einer Bewilligung.
 
 ###### Art. 9 Betriebsbewilligung a) Voraussetzungen
 
@@ -139,7 +150,7 @@ als Gesetz:[^5]
 
 ###### Art. 12 Grundsatz
 
-<sup>1</sup> Der Kanton stellt ein bedarfsgerechtes Leistungsangebot nach den Bestimmungen des Bundesgesetzes über Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006[^9] sicher.
+<sup>1</sup> Der Kanton stellt ein bedarfsgerechtes Leistungsangebot nach den Bestimmungen des Bundesgesetzes über Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006[^10] sicher.
 
 ###### Art. 13 Kantonale Angebotsplanung
 
@@ -155,7 +166,7 @@ als Gesetz:[^5]
 
 - a) zur Sicherstellung eines bedarfsgerechten Angebots notwendig sind;
 - b) über eine Betriebsbewilligung nach diesem Erlass verfügen;
-- c) die Voraussetzungen nach Art. 5 des Bundesgesetzes über Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006[^10] erfüllen;
+- c) die Voraussetzungen nach Art. 5 des Bundesgesetzes über Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006[^11] erfüllen;
 - d) einen gemeinnützigen Zweck verfolgen und ihre Mittel zweckgebunden verwenden.
 
 ###### Art. 15 b) Zuständigkeit
@@ -186,7 +197,7 @@ als Gesetz:[^5]
 
 ###### Art. 17 Interkantonale Vereinbarung für soziale Einrichtungen IVSE
 
-<sup>1</sup> Für die Leistungsabgeltung werden die Bestimmungen der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE vom 20. September 2002[^11] sachgemäss angewendet, soweit dieser Erlass keine besonderen Vorschriften enthält.
+<sup>1</sup> Für die Leistungsabgeltung werden die Bestimmungen der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE vom 20. September 2002[^12] sachgemäss angewendet, soweit dieser Erlass keine besonderen Vorschriften enthält.
 
 ###### Art. 18 Leistungsabgeltung a) Methode
 
@@ -201,13 +212,13 @@ als Gesetz:[^5]
 - a) in kantonal anerkannten Einrichtungen gemäss Leistungsvereinbarung und auf Basis der erteilten Kostenübernahmegarantien;
 - b) in den übrigen anerkannten Einrichtungen auf Basis der erteilten Kostenübernahmegarantien.
 
-<sup>2</sup> Für Leistungsnutzende, die das Rentenalter nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^12] erreicht haben, übernimmt der Kanton die Leistungsabgeltung nach Abs. 1 dieser Bestimmung, wenn die Leistungsnutzenden vor Erreichen des Rentenalters in einer anerkannten Einrichtung betreut oder beschäftigt wurden.
+<sup>2</sup> Für Leistungsnutzende, die das Rentenalter nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^13] erreicht haben, übernimmt der Kanton die Leistungsabgeltung nach Abs. 1 dieser Bestimmung, wenn die Leistungsnutzenden vor Erreichen des Rentenalters in einer anerkannten Einrichtung betreut oder beschäftigt wurden.
 
 ###### Art. 20 c) Kostenbeteiligung der Leistungsnutzenden
 
-<sup>1</sup> Die Leistungsnutzenden beteiligen sich durch Pensionstaxen und Hilflosenentschädigungen nach dem Bundesgesetz über die Invalidenversicherung vom 19. Juni 1959[^13] an der Leistungsabgeltung.
+<sup>1</sup> Die Leistungsnutzenden beteiligen sich durch Pensionstaxen und Hilflosenentschädigungen nach dem Bundesgesetz über die Invalidenversicherung vom 19. Juni 1959[^14] an der Leistungsabgeltung.
 
-<sup>1<sup>bis</sup></sup> Flüchtlinge und vorläufig aufgenommene Personen beteiligen sich in sachgemässer Anwendung von Art. 22 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE vom 20. September 2002[^14] im Umfang der Beiträge Unterhaltspflichtiger, wenn kein Anspruch auf eine ordentliche Rente nach dem Bundesgesetz über die Invalidenversicherung vom 19. Juni 1959[^15] besteht. Bei fehlender Leistungsfähigkeit trägt die politische Gemeinde am Unterstützungswohnsitz der betroffenen Person das anrechenbare Kostgeld.\*
+<sup>1<sup>bis</sup></sup> Flüchtlinge und vorläufig aufgenommene Personen beteiligen sich in sachgemässer Anwendung von Art. 22 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE vom 20. September 2002[^15] im Umfang der Beiträge Unterhaltspflichtiger, wenn kein Anspruch auf eine ordentliche Rente nach dem Bundesgesetz über die Invalidenversicherung vom 19. Juni 1959[^16] besteht. Bei fehlender Leistungsfähigkeit trägt die politische Gemeinde am Unterstützungswohnsitz der betroffenen Person das anrechenbare Kostgeld.\*
 
 <sup>2</sup> Die Pensionstaxe der Leistungsnutzenden dient der Deckung von Verwaltungskosten und Aufwendungen für Grundbetreuung, Verpflegung und Unterkunft. Die Regierung kann durch Verordnung für bestimmte Leistungen die Kostenbeteiligung der Leistungsnutzenden beschränken.
 
@@ -241,7 +252,7 @@ als Gesetz:[^5]
 
 ###### Art. 25 d) Zuständigkeit
 
-<sup>1</sup> Die Regierung beschliesst im Rahmen der bewilligten Kredite über Darlehen und Bürgschaften bis zur Betragsgrenze des allgemeinen fakultativen Finanzreferendums[^16]
+<sup>1</sup> Die Regierung beschliesst im Rahmen der bewilligten Kredite über Darlehen und Bürgschaften bis zur Betragsgrenze des allgemeinen fakultativen Finanzreferendums[^17]
 
 ## (3.4.) 4. Zugang zu anerkannten Einrichtungen
 
@@ -261,7 +272,7 @@ als Gesetz:[^5]
 
 ###### Art. 28 Zuständigkeit
 
-<sup>1</sup> Die Regierung bezeichnet die kantonale Ombudsstelle nach dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006[^17]
+<sup>1</sup> Die Regierung bezeichnet die kantonale Ombudsstelle nach dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006[^18]
 
 <sup>2</sup> Sie kann die Aufgaben mit Leistungsvereinbarung einer privaten Person oder einer Organisation übertragen.
 
@@ -279,11 +290,7 @@ als Gesetz:[^5]
 
 <sup>2</sup> Sie handelt auf Gesuch der oder des Leistungsnutzenden, ihrer oder seiner gesetzlichen Vertretung oder der Einrichtung. Das Gesuch ist an keine Form und Frist gebunden. Es wirkt sich nicht auf allfällige gesetzliche Fristen aus.
 
-###### Art. 31 Kosten
-
-<sup>1</sup> Die oder der Leistungsnutzende und die Einrichtung beteiligen sich an den Kosten für die Tätigkeit der Ombudsstelle IFEG im Einzelfall.
-
-<sup>2</sup> Das zuständige Departement entscheidet auf Gesuch hin über Kostenbefreiungen.
+###### Art. 31\* …
 
 # (4.) IV. Schlussbestimmungen
 
@@ -302,21 +309,21 @@ als Gesetz:[^5]
 - i) Darlehenshöhe, Zinssätze und weitere Voraussetzungen für die Darlehensgewährung sowie Auszahlungs- und Rückzahlungsmodalitäten;
 - j) Voraussetzungen für die Bürgschaftsgewährung;
 - k) Äufnung und Verwendung des Kapitals des Schwankungsfonds sowie Organisation und Verfahren für seine Verwaltung;
-- l) Verfahren der Ombudsstelle IFEG und Kostenbeteiligung der Leistungsnutzenden und Einrichtungen für die Tätigkeit der Ombudsstelle im Einzelfall.
+- l)\* Verfahren der Ombudsstelle IFEG.
 
-###### Art. 33 [^18]
+###### Art. 33 [^19]
 
-###### Art. 34 [^19]
+###### Art. 34 [^20]
 
-###### Art. 35 [^20]
+###### Art. 35 [^21]
 
 ###### Art. 36 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Staatsbeiträge an die Invalidenhilfe vom 30. März 1971[^21] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Staatsbeiträge an die Invalidenhilfe vom 30. März 1971[^22] wird aufgehoben.
 
 ###### Art. 37 Übergangsbestimmungen a) Kantonsbeiträge 1. Betriebsbeiträge
 
-<sup>1</sup> Kantonsbeiträge an die Betriebskosten für Aufenthaltsjahre vor Vollzugsbeginn dieses Erlasses werden nach bisherigem Recht ausgerichtet, soweit eine Kostenübernahmegarantie nach den Bestimmungen der Interkantonalen Vereinbarung über soziale Einrichtungen IVSE vom 20. September 2002[^22] vorliegt.
+<sup>1</sup> Kantonsbeiträge an die Betriebskosten für Aufenthaltsjahre vor Vollzugsbeginn dieses Erlasses werden nach bisherigem Recht ausgerichtet, soweit eine Kostenübernahmegarantie nach den Bestimmungen der Interkantonalen Vereinbarung über soziale Einrichtungen IVSE vom 20. September 2002[^23] vorliegt.
 
 ###### Art. 38 2. Investitionsbeiträge
 
@@ -324,7 +331,7 @@ als Gesetz:[^5]
 
 ###### Art. 39 b) Betriebsbewilligung 1. Private Einrichtungen
 
-<sup>1</sup> Bei Vollzugsbeginn dieses Erlasses bestehende Betriebsbewilligungen nach Art. 1 des Kantonsratsbeschlusses über Einrichtungen für Menschen mit Behinderung vom 10. Januar 2002[^23] behalten ihre Gültigkeit.
+<sup>1</sup> Bei Vollzugsbeginn dieses Erlasses bestehende Betriebsbewilligungen nach Art. 1 des Kantonsratsbeschlusses über Einrichtungen für Menschen mit Behinderung vom 10. Januar 2002[^24] behalten ihre Gültigkeit.
 
 ###### Art. 40 2. Öffentlich-rechtliche Einrichtungen
 
@@ -334,7 +341,7 @@ als Gesetz:[^5]
 
 ###### Art. 41 c) Unterstellung nach der Interkantonalen Vereinbarung über soziale Einrichtungen IVSE
 
-<sup>1</sup> Die nach den Bestimmungen der Interkantonalen Vereinbarung über soziale Einrichtungen IVSE vom 20. September 2002[^24] unterstellten Einrichtungen gelten bis zum 31. Dezember 2013 als anerkannte Einrichtungen nach diesem Erlass.
+<sup>1</sup> Die nach den Bestimmungen der Interkantonalen Vereinbarung über soziale Einrichtungen IVSE vom 20. September 2002[^25] unterstellten Einrichtungen gelten bis zum 31. Dezember 2013 als anerkannte Einrichtungen nach diesem Erlass.
 
 <sup>2</sup> Die Einrichtungen reichen der zuständigen Stelle bis zum 30. September 2013 das Gesuch um Anerkennung ein. Die Anerkennung verliert ihre Gültigkeit mit Wirkung ab 31. Dezember 2013, wenn kein Gesuch eingereicht oder dieses rechtskräftig abgelehnt wurde.
 
@@ -349,8 +356,21 @@ nGS 47-139
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 47-139 | 07.08.2012 | 01.01.2013 |
+| Art. 2, Abs. 1 | geändert | 2026-036 | 04.08.2026 | 01.10.2026 |
+| Art. 2, Abs. 2 | eingefügt | 2026-036 | 04.08.2026 | 01.10.2026 |
+| Art. 2, Abs. 3 | eingefügt | 2026-036 | 04.08.2026 | 01.10.2026 |
+| Art. 3 | Artikeltitel geändert | 2026-036 | 04.08.2026 | 01.10.2026 |
+| Art. 3, Abs. 1 | geändert | 2026-036 | 04.08.2026 | 01.10.2026 |
+| Art. 3, Abs. 1, a) | geändert | 2026-036 | 04.08.2026 | 01.10.2026 |
+| Art. 3, Abs. 1, d) | geändert | 2026-036 | 04.08.2026 | 01.10.2026 |
+| Art. 3, Abs. 2 | geändert | 2026-036 | 04.08.2026 | 01.10.2026 |
+| Art. 4 | Artikeltitel geändert | 2026-036 | 04.08.2026 | 01.10.2026 |
+| Art. 4, Abs. 1 | geändert | 2026-036 | 04.08.2026 | 01.10.2026 |
+| Art. 4<sup>bis</sup> | eingefügt | 2026-036 | 04.08.2026 | 01.10.2026 |
 | Art. 20, Abs. 1<sup>bis</sup> | eingefügt | 2019-024 | 29.01.2019 | 01.04.2019 |
 | Art. 20, Abs. 3 | aufgehoben | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 31 | aufgehoben | 2026-036 | 04.08.2026 | 01.10.2026 |
+| Art. 32, Abs. 1, l) | geändert | 2026-036 | 04.08.2026 | 01.10.2026 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -359,6 +379,19 @@ nGS 47-139
 | 07.08.2012 | 01.01.2013 | Erlass | Grunderlass | 47-139 |
 | 19.11.2013 | 01.01.2015 | Art. 20, Abs. 3 | aufgehoben | 2014-061 |
 | 29.01.2019 | 01.04.2019 | Art. 20, Abs. 1<sup>bis</sup> | eingefügt | 2019-024 |
+| 04.08.2026 | 01.10.2026 | Art. 2, Abs. 1 | geändert | 2026-036 |
+| 04.08.2026 | 01.10.2026 | Art. 2, Abs. 2 | eingefügt | 2026-036 |
+| 04.08.2026 | 01.10.2026 | Art. 2, Abs. 3 | eingefügt | 2026-036 |
+| 04.08.2026 | 01.10.2026 | Art. 3 | Artikeltitel geändert | 2026-036 |
+| 04.08.2026 | 01.10.2026 | Art. 3, Abs. 1 | geändert | 2026-036 |
+| 04.08.2026 | 01.10.2026 | Art. 3, Abs. 1, a) | geändert | 2026-036 |
+| 04.08.2026 | 01.10.2026 | Art. 3, Abs. 1, d) | geändert | 2026-036 |
+| 04.08.2026 | 01.10.2026 | Art. 3, Abs. 2 | geändert | 2026-036 |
+| 04.08.2026 | 01.10.2026 | Art. 4 | Artikeltitel geändert | 2026-036 |
+| 04.08.2026 | 01.10.2026 | Art. 4, Abs. 1 | geändert | 2026-036 |
+| 04.08.2026 | 01.10.2026 | Art. 4<sup>bis</sup> | eingefügt | 2026-036 |
+| 04.08.2026 | 01.10.2026 | Art. 31 | aufgehoben | 2026-036 |
+| 04.08.2026 | 01.10.2026 | Art. 32, Abs. 1, l) | geändert | 2026-036 |
 
 [^1]: ABl 2012, 425 ff.
 [^2]: sGS 111.1.
@@ -367,20 +400,21 @@ nGS 47-139
 [^5]: Abgekürzt BehG. Vom Kantonsrat erlassen am 5. Juni 2012; nach unbenützter Referendumsfrist rechtsgültig geworden am 7. August 2012, in Vollzug ab 1. Januar 2013.
 [^6]: SR 151.3.
 [^7]: SR 830.1.
-[^8]: SR 831.10.
-[^9]: SR 831.26.
+[^8]: SR 0.109; nachfolgend Behindertenrechtskonvention.
+[^9]: SR 831.10.
 [^10]: SR 831.26.
-[^11]: sGS 381.31.
-[^12]: SR 831.10.
-[^13]: SR 831.20.
-[^14]: sGS 381.31.
-[^15]: SR 831.20.
-[^16]: Art. 7 des Gesetzes über Referendum und Initiative, sGS 125.1.
-[^17]: SR 831.26.
-[^18]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^11]: SR 831.26.
+[^12]: sGS 381.31.
+[^13]: SR 831.10.
+[^14]: SR 831.20.
+[^15]: sGS 381.31.
+[^16]: SR 831.20.
+[^17]: Art. 7 des Gesetzes über Referendum und Initiative, sGS 125.1.
+[^18]: SR 831.26.
 [^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^21]: nGS 19–63 (sGS 353.7).
-[^22]: sGS 381.31.
-[^23]: sGS 387.4.
-[^24]: sGS 381.31.
+[^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^22]: nGS 19–63 (sGS 353.7).
+[^23]: sGS 381.31.
+[^24]: sGS 387.4.
+[^25]: sGS 381.31.
