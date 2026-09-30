@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.14"
 title: "Verordnung über das Corporate Design des Staates Freiburg"
 lang: "de"
-version: "2026-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.14/versions/8607/show_as_json"
+version: "2026-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.14/versions/8698/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6346"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Corporate Design des Staates Freiburg
 
 (CDV)
 
-vom 06.12.2011 (Fassung in Kraft getreten am 01.06.2026)
+vom 06.12.2011 (Fassung in Kraft getreten am 01.10.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -48,8 +48,12 @@ beschliesst:
 
 - a) die Universität und die anderen Hochschulen des Kantons Freiburg;
 - b) das Interprofessionelle Weiterbildungszentrum;
-- c) das Museum für Kunst und Geschichte;
-- d) das Naturhistorische Museum;
+- c) die folgenden Kulturinstitutionen des Staates:
+  -  die Kantons- und Universitätsbibliothek;
+  -  das Konservatorium;
+  -  das Museum für Kunst, Archäologie und Geschichte;
+  -  das Naturhistorische Museum;
+- d) …
 - e) die Kantonale Sozialversicherungsanstalt;
 - f) das freiburger spital;
 - g) das Freiburger Netz für die Pflege im Bereich psychische Gesundheit;
@@ -172,7 +176,7 @@ beschliesst:
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Logo (Art. 5)](https://bdlf.fr.ch/api/annex_document_dictionaries/9362)
+- [Anhang 1: Logo (Art. 5)](https://bdlf.fr.ch/api/annex_document_dictionaries/10091)
 
 # Änderungstabelle – Nach Beschlussdatum
 
@@ -200,6 +204,12 @@ beschliesst:
 | 26.05.2026 | Art. 8 Abs. 1 | geändert | 01.06.2026 | 2026_039 |
 | 26.05.2026 | Art. 8 Abs. 2 | eingefügt | 01.06.2026 | 2026_039 |
 | 26.05.2026 | Art. 8 Abs. 3 | eingefügt | 01.06.2026 | 2026_039 |
+| 27.10.2026 | Art. 3 Abs. 1, c) | geändert | 01.10.2026 | 2026_080 |
+| 27.10.2026 | Art. 3 Abs. 1, c), 1. | eingefügt | 01.10.2026 | 2026_080 |
+| 27.10.2026 | Art. 3 Abs. 1, c), 2. | eingefügt | 01.10.2026 | 2026_080 |
+| 27.10.2026 | Art. 3 Abs. 1, c), 3. | eingefügt | 01.10.2026 | 2026_080 |
+| 27.10.2026 | Art. 3 Abs. 1, c), 4. | eingefügt | 01.10.2026 | 2026_080 |
+| 27.10.2026 | Art. 3 Abs. 1, d) | aufgehoben | 01.10.2026 | 2026_080 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -212,6 +222,12 @@ beschliesst:
 | Art. 2 Abs. 2, a) | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
 | Art. 2 Abs. 2, b) | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
 | Art. 3 | geändert | 16.06.2015 | 01.07.2015 | 2015_055 |
+| Art. 3 Abs. 1, c) | geändert | 27.10.2026 | 01.10.2026 | 2026_080 |
+| Art. 3 Abs. 1, c), 1. | eingefügt | 27.10.2026 | 01.10.2026 | 2026_080 |
+| Art. 3 Abs. 1, c), 2. | eingefügt | 27.10.2026 | 01.10.2026 | 2026_080 |
+| Art. 3 Abs. 1, c), 3. | eingefügt | 27.10.2026 | 01.10.2026 | 2026_080 |
+| Art. 3 Abs. 1, c), 4. | eingefügt | 27.10.2026 | 01.10.2026 | 2026_080 |
+| Art. 3 Abs. 1, d) | aufgehoben | 27.10.2026 | 01.10.2026 | 2026_080 |
 | Art. 3 Abs. 1, e) | geändert | 28.04.2020 | 01.05.2020 | 2020_046 |
 | Art. 3 Abs. 1, l) | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
 | Art. 3 Abs. 1, m) | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
