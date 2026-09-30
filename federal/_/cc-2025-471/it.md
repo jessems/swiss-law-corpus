@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Ordinanza dell’USAV del 17 luglio 2025 che istituisce misure in relazione alla dermatite nodulare contagiosa (Lumpy skin disease)"
 lang: "it"
-version: "2026-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260624/it/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260624-it-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2025-471-20261001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce misure in relazione alla dermatite nodulare contagiosa (Lumpy skin disease)
 
-del 17 luglio 2025 (Stato 24 giugno 2026)
+del 17 luglio 2025 (Stato 1° ottobre 2026)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -97,25 +97,25 @@ I sottoprodotti di animali delle specie ricettive provenienti dalla zona di sorv
 
 # Sezione 4: Misure di vaccinazione
 
-###### Art. 10[^9] Zone di vaccinazione e obbligo di vaccinazione
+###### Art. 10[^9] Zone di vaccinazione[^10]
 
-<sup>1</sup> Gli animali delle specie ricettive tenuti nelle zone di vaccinazione devono essere vaccinati contro la LSD.
+<sup>1</sup> …[^11]
 
 <sup>2</sup> L’estensione delle zone di vaccinazione è definita nell’allegato 3.
 
 ###### Art. 11 Vaccini e impiego
 
-<sup>1</sup> Per la vaccinazione è impiegato il preparato Bovilis Lumpyvax-E del fabbricante Intervet International B.V. – MSD Animal Health.[^10]
+<sup>1</sup> Per la vaccinazione è impiegato il preparato Bovilis Lumpyvax-E del fabbricante Intervet International B.V. – MSD Animal Health.[^12]
 
 <sup>2</sup> La dose standard si applica ad animali sani.
 
-<sup>3</sup> Il vaccino è applicato secondo il foglietto illustrativo.[^11]
+<sup>3</sup> Il vaccino è applicato secondo il foglietto illustrativo.[^13]
 
-###### Art. 12[^12] Termini di attesa
+###### Art. 12[^14] Termini di attesa
 
 I termini di attesa sono stabiliti secondo il foglietto illustrativo del vaccino.
 
-###### Art. 13[^13] Protezione vaccinale
+###### Art. 13[^15] Protezione vaccinale
 
 L’immunità di base è stabilita secondo il foglietto illustrativo del vaccino.
 
@@ -131,7 +131,7 @@ L’immunità di base è stabilita secondo il foglietto illustrativo del vaccino
 
 <sup>2</sup> I veterinari cantonali sono responsabili dell’esecuzione delle vaccinazioni. In particolare, assegnano i mandati ai veterinari.
 
-<sup>3</sup> L’impresa che distribuisce il vaccino provvede affinché i vaccini siano immagazzinati in modo appropriato e forniti entro il termine convenuto agli organi designati dai veterinari cantonali. Si applicano le norme della Buona prassi di distribuzione ai sensi dell’allegato 4 dell’ordinanza del 14 novembre 2018[^14] sull’autorizzazione dei medicamenti.
+<sup>3</sup> L’impresa che distribuisce il vaccino provvede affinché i vaccini siano immagazzinati in modo appropriato e forniti entro il termine convenuto agli organi designati dai veterinari cantonali. Si applicano le norme della Buona prassi di distribuzione ai sensi dell’allegato 4 dell’ordinanza del 14 novembre 2018[^16] sull’autorizzazione dei medicamenti.
 
 <sup>4</sup> I veterinari sono responsabili della somministrazione a regola d’arte dei vaccini.
 
@@ -152,7 +152,7 @@ I dati sono registrati in ASAN. La registrazione è effettuata:
 
 # Sezione 5: Disposizioni speciali per le zone di vaccinazione
 
-###### Art. 17[^15] Movimenti di animali dalla zona di vaccinazione e al suo interno
+###### Art. 17[^17] Movimenti di animali dalla zona di vaccinazione e al suo interno
 
 <sup>1</sup>
 
@@ -167,31 +167,31 @@ Gli animali vivi delle specie ricettive possono essere trasferiti dalla zona di 
 
 <sup>4</sup> Con l’autorizzazione del veterinario cantonale, gli animali possono essere trasportati direttamente per la macellazione anche qualora non soddisfino le condizioni previste dai capoversi 1–3.
 
-###### Art. 18[^16]
+###### Art. 18[^18]
 
-###### Art. 19[^17] Invio di seme, ovuli ed embrioni
+###### Art. 19[^19] Invio di seme, ovuli ed embrioni
 
 Il seme, gli ovuli e gli embrioni possono essere inviati dalla zona di vaccinazione se gli animali donatori non presentano sintomi clinici 28 giorni prima della data del prelievo e per tutto il periodo del prelievo. Gli animali donatori devono inoltre soddisfare una delle seguenti condizioni:
 
-- a.[^18] sono stati vaccinati almeno 28 giorni prima della data del prelievo e si trovano ancora, a tale data, nel periodo di immunità;
+- a.[^20] sono stati vaccinati almeno 28 giorni prima della data del prelievo e si trovano ancora, a tale data, nel periodo di immunità;
 - b.
   sono risultati negativi ai test sierologici sugli anticorpi effettuati su campioni di sangue come segue:
   - 1. per l’invio del seme: il primo giorno del prelievo e almeno 28 giorni dopo il periodo del prelievo,
   - 2. per l’invio di embrioni e ovuli: il giorno del prelievo.
 
-###### Art. 20[^19] Invio di pelli e pelame
+###### Art. 20[^21] Invio di pelli e pelame
 
 <sup>1</sup> Le pelli e il pelame non lavorati possono essere trasportati al di fuori della zona di vaccinazione se sono sottoposti a un trattamento termico in un contenitore sigillato ermeticamente in modo tale da raggiungere un valore F0 minimo pari a 3.
 
 <sup>2</sup> Le restrizioni di cui al capoverso 1 non si applicano alle pelli e al pelame di un animale che soddisfa le condizioni di cui all’articolo 17 capoversi 1–3.
 
-###### Art. 21[^20] Requisiti dei veicoli
+###### Art. 21[^22] Requisiti dei veicoli
 
 <sup>1</sup> I veicoli utilizzati per il trasporto di animali delle specie ricettive devono essere a tenuta stagna e devono essere puliti, disinfettati e trattati con un insetticida sia prima sia dopo ogni trasporto.
 
 <sup>2</sup> Per il trasporto di animali delle specie ricettive direttamente a un macello e per qualsiasi trasporto di pelli e pelame di tali animali è sufficiente effettuare la pulizia dopo il trasporto.
 
-###### Art. 21a[^21] Misure di sorveglianza
+###### Art. 21a[^23] Misure di sorveglianza
 
 Il veterinario cantonale ordina nelle zone di vaccinazione le analisi necessarie per sorvegliare gli effettivi delle specie ricettive.
 
@@ -203,9 +203,11 @@ Il veterinario cantonale ordina nelle zone di vaccinazione le analisi necessarie
 
 <sup>2</sup> Ha effetto sino al 31 dicembre 2025.
 
-<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 16 maggio 2026.[^22]
+<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 16 maggio 2026.[^24]
 
-<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 28 febbraio 2027.[^23]
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 28 febbraio 2027.[^25]
+
+<sup>5</sup> La durata di validità della presente ordinanza è prorogata sino al 31 maggio 2027.[^26]
 
 Allegato 1
 
@@ -247,17 +249,20 @@ Sono zone di vaccinazione:
 [^7]: RS 0.631.256.934.953
 [^8]: RS 916.441.22
 [^9]: Nuovo testo giusta la cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
-[^10]: Nuovo testo giusta la cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
-[^11]: Nuovo testo giusta la cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
+[^10]: Nuovo testo giusta la cifra I dell’O dell’USAV del 29 set. 2026, in vigore dal 1° ott. 2026 (RU 2026 500).
+[^11]: Abrogato dalla cifra I dell’O dell’USAV del 29 set. 2026, con effetto dal 1° ott. 2026 (RU 2026 500).
 [^12]: Nuovo testo giusta la cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
 [^13]: Nuovo testo giusta la cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
-[^14]: RS 812.212.1
-[^15]: Nuovo testo giusta la cifra I dall’O dell’USAV del 3 giu. 2026, in vigore dal 5 giu. 2026 (RU 2026 279).
-[^16]: Abrogato dalla cifra I dall’O dell’USAV del 3 giu. 2026, con effetto dal 5 giu. 2026 (RU 2026 279).
+[^14]: Nuovo testo giusta la cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
+[^15]: Nuovo testo giusta la cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
+[^16]: RS 812.212.1
 [^17]: Nuovo testo giusta la cifra I dall’O dell’USAV del 3 giu. 2026, in vigore dal 5 giu. 2026 (RU 2026 279).
-[^18]: Correzione del 24 giu. 2026 (RU 2026 339).
+[^18]: Abrogato dalla cifra I dall’O dell’USAV del 3 giu. 2026, con effetto dal 5 giu. 2026 (RU 2026 279).
 [^19]: Nuovo testo giusta la cifra I dall’O dell’USAV del 3 giu. 2026, in vigore dal 5 giu. 2026 (RU 2026 279).
-[^20]: Nuovo testo giusta la cifra I dall’O dell’USAV del 3 giu. 2026, in vigore dal 5 giu. 2026 (RU 2026 279).
-[^21]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
-[^22]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
-[^23]: Introdotto dalla cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
+[^20]: Correzione del 24 giu. 2026 (RU 2026 339).
+[^21]: Nuovo testo giusta la cifra I dall’O dell’USAV del 3 giu. 2026, in vigore dal 5 giu. 2026 (RU 2026 279).
+[^22]: Nuovo testo giusta la cifra I dall’O dell’USAV del 3 giu. 2026, in vigore dal 5 giu. 2026 (RU 2026 279).
+[^23]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
+[^24]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
+[^25]: Introdotto dalla cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
+[^26]: Introdotto dalla cifra I dell’O dell’USAV del 29 set. 2026, in vigore dal 1° ott. 2026 (RU 2026 500).
