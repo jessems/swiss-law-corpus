@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2024-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/7947/show_as_json"
+version: "2026-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/8637/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Verwaltungsrechtspflege
 
 (VRG)
 
-vom 23.05.1991 (Fassung in Kraft getreten am 01.03.2024)
+vom 23.05.1991 (Fassung in Kraft getreten am 01.10.2026)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -1306,7 +1306,7 @@ Die Weigerung ist zu begründen.
 
 ###### Art. A1-3 Zulässigkeit des elektronischen Bearbeitens
 
-<sup>1</sup> Die nötigen Daten für den Ablauf eines Verwaltungsverfahrens können in elektronischer Form bearbeitet werden, sofern sie den Anforderungen dieses Anhangs und dessen Ausführungsbestimmungen entsprechen. In diesem Rahmen haben Dokumente, die mit einer qualifizierten elektronischen Signatur im Sinne der Bundesgesetzgebung bestätigt wurden, den gleichen Wert und verpflichten genau gleich wie bei einer handgeschriebenen Unterschrift.
+<sup>1</sup> Die nötigen Daten für den Ablauf eines Verwaltungsverfahrens können in elektronischer Form bearbeitet werden, sofern sie den Anforderungen dieses Anhangs und dessen Ausführungsbestimmungen entsprechen. In diesem Rahmen haben Dokumente, die mit einer qualifizierten elektronischen Signatur im Sinne der Bundesgesetzgebung bestätigt wurden, den gleichen Wert und verpflichten genau gleich wie bei einer handgeschriebenen Unterschrift. Von der Anforderung einer qualifizierten elektronischen Signatur kann abgewichen werden, wenn die Identifizierung der Absenderin oder des Absenders und die Integrität der Übermittlung in anderer geeigneter Weise sichergestellt sind.
 
 <sup>2</sup> Die Beweiserhebung kann auf elektronischem Weg erfolgen, wenn die Sicherheit der Daten und der Kommunikationen gewährleistet und die Beweiskraft der Handlung angemessen sichergestellt wird.
 
@@ -1443,6 +1443,7 @@ BL/AGS 1991 f 242 / d 244
 | 12.10.2023 | Art. 66a | eingefügt | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. A1-4a | eingefügt | 01.01.2024 | 2023_087 |
 | 24.11.2023 | Art. 117 Abs. 1, c) | geändert | 01.03.2024 | 2023_113 |
+| 26.05.2026 | Art. A1-3 Abs. 1 | geändert | 01.10.2026 | 2026_044 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1536,6 +1537,7 @@ BL/AGS 1991 f 242 / d 244
 | Art. A1-1 | eingefügt | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-2 | eingefügt | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-3 | eingefügt | 02.11.2016 | 01.01.2017 | 2016_138 |
+| Art. A1-3 Abs. 1 | geändert | 26.05.2026 | 01.10.2026 | 2026_044 |
 | Art. A1-4 | eingefügt | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-4a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. A1-5 | eingefügt | 02.11.2016 | 01.01.2017 | 2016_138 |

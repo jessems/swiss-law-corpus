@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2024-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/7947/show_as_json"
+version: "2026-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/8637/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Code de procédure et de juridiction administrative
 
 (CPJA)
 
-du 23.05.1991 (version entrée en vigueur le 01.03.2024)
+du 23.05.1991 (version entrée en vigueur le 01.10.2026)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -1306,7 +1306,7 @@ Le refus doit être motivé.
 
 ###### Art. A1-3 Admissibilité du traitement électronique
 
-<sup>1</sup> Les données nécessaires au déroulement d'une procédure administrative peuvent être traitées sous forme électronique à condition que les exigences de la présente annexe et de ses dispositions d'exécution soient respectées. Dans ce cadre, les documents validés au moyen d'une signature électronique qualifiée, au sens de la législation fédérale, ont la même valeur et engagent de la même manière qu'en cas de signature manuscrite.
+<sup>1</sup> Les données nécessaires au déroulement d'une procédure administrative peuvent être traitées sous forme électronique à condition que les exigences de la présente annexe et de ses dispositions d'exécution soient respectées. Dans ce cadre, les documents validés au moyen d'une signature électronique qualifiée, au sens de la législation fédérale, ont la même valeur et engagent de la même manière qu'en cas de signature manuscrite. Il peut être dérogé à l'exigence de la signature électronique qualifiée lorsque l'identification de l'expéditeur ou de l'expéditrice et l'intégrité de la communication sont assurées de manière adéquate par d'autres moyens.
 
 <sup>2</sup> L'administration des preuves peut se faire par voie électronique si la sécurité des données et des communications est garantie et si la force probatoire de l'opération est assurée de manière appropriée.
 
@@ -1443,6 +1443,7 @@ BL/AGS 1991 f 242 / d 244
 | 12.10.2023 | Art. 66a | introduit | 01.01.2024 | 2023_087 |
 | 12.10.2023 | Art. A1-4a | introduit | 01.01.2024 | 2023_087 |
 | 24.11.2023 | Art. 117 al. 1, c) | modifié | 01.03.2024 | 2023_113 |
+| 26.05.2026 | Art. A1-3 al. 1 | modifié | 01.10.2026 | 2026_044 |
 
 # Tableau des modifications – Par article
 
@@ -1536,6 +1537,7 @@ BL/AGS 1991 f 242 / d 244
 | Art. A1-1 | introduit | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-2 | introduit | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-3 | introduit | 02.11.2016 | 01.01.2017 | 2016_138 |
+| Art. A1-3 al. 1 | modifié | 26.05.2026 | 01.10.2026 | 2026_044 |
 | Art. A1-4 | introduit | 02.11.2016 | 01.01.2017 | 2016_138 |
 | Art. A1-4a | introduit | 12.10.2023 | 01.01.2024 | 2023_087 |
 | Art. A1-5 | introduit | 02.11.2016 | 01.01.2017 | 2016_138 |
