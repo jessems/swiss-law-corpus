@@ -4,8 +4,8 @@ sr: "0.748.710.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/487"
 title: "Convention du 10 septembre 2010 sur la répression des actes illicites dirigés contre l'aviation civile internationale"
 lang: "fr"
-version: "2025-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/487/20250623/fr/xml/fedlex-data-admin-ch-eli-cc-2018-487-20250623-fr-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/487/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2018-487-20261001-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur la répression des actes illicites dirigés<br>contre l’avia
 
 Conclue à Pékin le 10 septembre 2010<br>Approuvée par l’Assemblée fédérale le 20 juin 2014[^1]<br>Instrument d’adhésion déposé par la Suisse le 11 décembre 2014<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> juillet 2018
 
-(État le 23 juin 2025)
+(État le 1<sup>er</sup> octobre 2026)
 
 Les États parties à la présente Convention,
 
@@ -309,12 +309,17 @@ Fait à Pékin le 10 septembre 2010 en langues française, anglaise, arabe, chin
 
 (Suivent les signatures)
 
-Champ d’application le 23 juin 2025
+Champ d’application le 1
+
+er
+
+octobre 2026
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne* ** | 21 mars | 2022 | 1<sup>er</sup> mai | 2022 |
 | Angola | 11 juin | 2013 A | 1<sup>er</sup> juillet | 2018 |
+| Arabie Saoudite* | 24 avril | 2026 A | 1<sup>er</sup> juin | 2026 |
 | Bahreïn* | 26 octobre | 2017 A | 1<sup>er</sup> juillet | 2018 |
 | Bénin | 27 octobre | 2017 | 1<sup>er</sup> juillet | 2018 |
 | Botswana | 30 avril | 2021 A | 1<sup>er</sup> juin | 2021 |
@@ -325,19 +330,21 @@ Champ d’application le 23 juin 2025
 | Congo (Brazzaville) | 24 septembre | 2019 A | 1<sup>er</sup> novembre | 2019 |
 | Côte d’Ivoire* | 20 mars | 2015 | 1<sup>er</sup> juillet | 2018 |
 | Cuba* | 22 mars | 2013 | 1<sup>er</sup> juillet | 2018 |
-| Émirats arabes unis | 22 mai | 2025 A | 1<sup>er</sup> juillet | 2025 |
+| Émirats arabes unis* | 22 mai | 2025 A | 1<sup>er</sup> juillet | 2025 |
 | Eswatini | 23 novembre | 2016 A | 1<sup>er</sup> juillet | 2018 |
 | Finlande* | 28 juin | 2021 A | 1<sup>er</sup> août | 2021 |
 | France | 15 décembre | 2016 | 1<sup>er</sup> juillet | 2018 |
 | Gabon | 24 septembre | 2019 A | 1<sup>er</sup> novembre | 2019 |
 | Gambie | 15 février | 2021 | 1<sup>er</sup> avril | 2021 |
 | Ghana | 4 juin | 2018 | 1<sup>er</sup> août | 2018 |
+| Grenade* | 8 juin | 2026 A | 1<sup>er</sup> août | 2026 |
 | Guinée équatoriale | 13 novembre | 2024 | 1<sup>er</sup> janvier | 2025 |
 | Guyana | 26 février | 2013 A | 1<sup>er</sup> juillet | 2018 |
 | Honduras* | 23 août | 2021 A | 1<sup>er</sup> octobre | 2021 |
 | Kazakhstan | 20 janvier | 2019 A | 1<sup>er</sup> mars | 2019 |
 | Koweït | 28 juillet | 2014 A | 1<sup>er</sup> juillet | 2018 |
 | Luxembourg | 19 novembre | 2021 A | 1<sup>er</sup> janvier | 2022 |
+| Macédoine du Nord* | 15 mai | 2026 A | 1<sup>er</sup> juillet | 2026 |
 | Mali | 14 novembre | 2012 | 1<sup>er</sup> juillet | 2018 |
 | Malte | 26 septembre | 2016 A | 1<sup>er</sup> juillet | 2018 |
 | Mongolie | 3 juillet | 2024 | 1<sup>er</sup> septembre | 2024 |
@@ -368,8 +375,9 @@ Champ d’application le 23 juin 2025
 | Turkménistan | 17 juin | 2019 A | 1<sup>er</sup> août | 2019 |
 | Turquie* | 31 mai | 2018 | 1<sup>er</sup> juillet | 2018 |
 | Uruguay | 5 décembre | 2019 A | 1<sup>er</sup> février | 2020 |
+| Zambie | 28 mai | 2026 A | 1<sup>er</sup> juillet | 2026 |
 | Zimbabwe | 29 août | 2024 A | 1<sup>er</sup> octobre | 2024 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Ne s’applique pas aux régions administratives spéciales de Hong Kong et Macao. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int > Français > À propos de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Ne s’applique pas aux régions administratives spéciales de Hong Kong et Macao. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. a de l’AF du 20 juin 2018 (RO 2018 257)
 [^2]: RS 0.732.011

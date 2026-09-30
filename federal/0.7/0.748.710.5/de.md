@@ -4,8 +4,8 @@ sr: "0.748.710.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/487"
 title: "Übereinkommen vom 10. September 2010 über die Bekämpfung widerrechtlicher Handlungen mit Bezug auf die internationale Zivilluftfahrt"
 lang: "de"
-version: "2025-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/487/20250623/de/xml/fedlex-data-admin-ch-eli-cc-2018-487-20250623-de-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/487/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2018-487-20261001-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Beitrittsurkunde von der Schweiz hinterlegt am 11. Dezember 2014
 
 In Kraft getreten für die Schweiz am 1. Juli 2018
 
-(Stand am 23. Juni 2025)
+(Stand am 1. Oktober 2026)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -314,7 +314,7 @@ Geschehen zu Peking am 10. September 2010 in arabischer, chinesischer, englische
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. Juni 2025
+Geltungsbereich am 1. Oktober 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -334,6 +334,7 @@ Geltungsbereich am 23. Juni 2025
 | Gabun | 24. September | 2019 B | 1. November | 2019 |
 | Gambia | 15. Februar | 2021 | 1. April | 2021 |
 | Ghana | 4. Juni | 2018 | 1. August | 2018 |
+| Grenada* | 8. Juni | 2026 B | 1. August | 2026 |
 | Guyana | 26. Februar | 2013 B | 1. Juli | 2018 |
 | Honduras* | 23. August | 2021 B | 1. Oktober | 2021 |
 | Kap Verde | 17. Januar | 2022 B | 1. März | 2022 |
@@ -350,6 +351,7 @@ Geltungsbereich am 23. Juni 2025
 | Namibia* | 17. Juli | 2024 B | 1. September | 2024 |
 | Niederlande* | 17. März | 2016 | 1. Juli | 2018 |
 | Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba)* | 17. März | 2016 | 1. Juli | 2018 |
+| Nordmazedonien* | 15. Mai | 2026 B | 1. Juli | 2026 |
 | Oman | 27. Januar | 2023 B | 1. März | 2023 |
 | Panama | 9. Oktober | 2015 | 1. Juli | 2018 |
 | Paraguay | 3. August | 2018 | 1. Oktober | 2018 |
@@ -357,6 +359,8 @@ Geltungsbereich am 23. Juni 2025
 | Ruanda | 9. Dezember | 2021 B | 1. Februar | 2022 |
 | Rumänien | 22. Juni | 2018 | 1. August | 2018 |
 | Russland* | 6. Oktober | 2022 B | 1. Dezember | 2022 |
+| Sambia | 28. Mai | 2026 B | 1. Juli | 2026 |
+| Saudi-Arabien* | 24. April | 2026 B | 1. Juni | 2026 |
 | Schweden* | 12. Juli | 2018 B | 1. September | 2018 |
 | Schweiz | 11. Dezember | 2014 B | 1. Juli | 2018 |
 | Sierra Leone | 25. November | 2015 | 1. Juli | 2018 |
@@ -372,9 +376,9 @@ Geltungsbereich am 23. Juni 2025
 | Turkmenistan | 17. Juni | 2019 B | 1. August | 2019 |
 | Uganda | 28. November | 2017 | 1. Juli | 2018 |
 | Uruguay | 5. Dezember | 2019 B | 1. Februar | 2020 |
-| Vereinigte Arabische Emirate | 22. Mai | 2025 B | 1. Juli | 2025 |
+| Vereinigte Arabische Emirate* | 22. Mai | 2025 B | 1. Juli | 2025 |
 | Zypern | 28. März | 2019 | 1. Mai | 2019 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Nicht anwendbar auf die Sonderverwaltungsregionen Hongkong und Macao. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int > Français > À propos de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Nicht anwendbar auf die Sonderverwaltungsregionen Hongkong und Macao. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst. a des BB vom 20. Juni 2018 (AS 2018 257).
 [^2]: SR 0.732.011
