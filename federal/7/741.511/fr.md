@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)"
 short: "ORT"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20260101-fr-xml-1.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20261001-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la réception par type des véhicules routiers
 
 (ORT)
 
-du 19 juin 1995 (État le 1<sup>er</sup> janvier 2026)
+du 19 juin 1995 (État le 1<sup>er</sup> octobre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -533,11 +533,11 @@ Fakt GmbH<br>Grüntenstrasse 3–5<br>D-87751 Heimertingen
 
 Représenté par:<br>FAKT AG<br>Burstriet 11<br>9465 Salez
 
-Institut fédéral de métrologie (METAS)<br>Lindenweg 50<br>3084 Wabern
+Fakt S.r.l.<br>Via Lithos 53<br>I-25086 Rezzato (BS)
 
-Haute école spécialisée bernoise, Haute école technique et informatique, Bienne<br>Section Technique automobile<br>Laboratoire de gaz d’échappement<br>Gwerdtstrasse 5<br>2560 Nidau
+Berner Fachhochschule, Hochschule für Technik und Informatik Biel<br>Automobiltechnische Abteilung<br>Abgasprüfstelle <br>Gwerdtstrasse 5<br>2560 Nidau
 
-Association suisse pour la technique du soudage (ASS)<br>St. Alban-Rheinweg 222<br>4052 Bâle
+Schweizerischer Verein für Schweisstechnik (SVS)<br>St. Alban-Rheinweg 222<br>4052 Basel
 
 Swiss Safety Center AG<br>Industry Services<br>Richtistrasse 15<br>8304 Wallisellen
 
