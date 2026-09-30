@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/791"
 title: "Ordinanza dell' 11 novembre 2015 relativa alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo (Ordinanza sul riciclaggio di denaro, ORD)"
 short: "ORD"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/791/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2015-791-20230101-it-xml-9.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/791/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2015-791-20261001-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>relativa alla lotta contro il riciclaggio di denaro e<br>il finanzi
 
 (Ordinanza sul riciclaggio di denaro, ORD)
 
-dell’11 novembre 2015 (Stato 1° gennaio 2023)
+dell’11 novembre 2015 (Stato 1° ottobre 2026)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 8*a* capoverso 5 e 41 della legge del 10 ottobre 1997[^1] sul riciclaggio di denaro (LRD),
+visti gli articoli 2 capoverso 5, 2*b* capoverso 2, 8*a* capoverso 5 e 41 della legge <br>del 10 ottobre 1997[^1] sul riciclaggio di denaro (LRD),[^2]
 
 ordina:
 
@@ -30,19 +30,18 @@ ordina:
 
 La presente ordinanza disciplina:
 
-- a.[^2] i requisiti per l’esercizio a titolo professionale dell’attività di intermediario finanziario secondo l’articolo 2 capoverso 3 LRD;
-- a<sup>bis</sup>.[^3] gli obblighi in caso di sospetto di riciclaggio di denaro (art. 9–11 LRD) che gli intermediari finanziari secondo l’articolo 2 capoversi 2 e 3 LRD devono osservare;
+- a.[^3] i requisiti per l’esercizio a titolo professionale dell’attività di intermediario finanziario secondo l’articolo 2 capoverso 3 LRD;
+- a<sup>bis</sup>.[^4] gli obblighi in caso di sospetto di riciclaggio di denaro (art. 9–11 LRD) che gli intermediari finanziari secondo l’articolo 2 capoversi 2 e 3 LRD devono osservare;
+- a<sup>ter</sup>.[^5]
+  i requisiti per:
+  - 1. l’esercizio a titolo professionale dell’attività di consulente secondo l’articolo 2 capoversi 3<sup>bis</sup> e 3<sup>ter</sup> LRD,
+  - 2. l’esercizio dell’attività di consulente secondo l’articolo 2 capoverso 3<sup>quater</sup> LRD;
 - b. gli obblighi di diligenza e di comunicazione a cui sottostanno i commercianti conformemente agli articoli 8*a* e 9 capoverso 1<sup>bis</sup> LRD;
-- c.[^4] la vigilanza sugli intermediari finanziari secondo l’articolo 2 capoverso 3 LRD da parte degli organismi di autodisciplina riconosciuti.
+- c.[^6] la vigilanza sugli intermediari finanziari ai sensi dell’articolo 2 capoverso 3 LRD da parte degli organismi di autodisciplina (OAD) riconosciuti.
 
 ###### Art. 2 Campo d’applicazione
 
-<sup>1</sup>
-
-La presente ordinanza si applica:
-
-- a.[^5] agli intermediari finanziari secondo l’articolo 2 capoversi 2 e 3 LRD che esercitano la loro attività in Svizzera o dalla Svizzera;
-- b. ai commercianti ai sensi dell’articolo 2 capoverso 1 lettera b LRD che esercitano la loro attività in Svizzera o dalla Svizzera.
+<sup>1</sup> La presente ordinanza si applica agli intermediari finanziari, ai commercianti e ai consulenti che esercitano la loro attività in Svizzera o dalla Svizzera.[^7]
 
 <sup>2</sup>
 
@@ -56,13 +55,44 @@ Non sono considerati intermediari finanziari ai sensi dell’articolo 2 capovers
   - 4. l’esercizio di istituzioni di previdenza del pilastro 3a da parte di fondazioni bancarie o di assicurazioni,
   - 5. la prestazione di servizi tra società del medesimo gruppo;
 - b.
-  il personale ausiliario di intermediari finanziari che per la loro attività detengono un’autorizzazione in Svizzera o che sono affiliati a un organismo di autodisciplina (OAD), se adempie le seguenti condizioni:
+  il personale ausiliario di intermediari finanziari, se adempie le seguenti condizioni:[^8]
   - 1. è selezionato accuratamente dall’intermediario finanziario e sottostà alle sue istruzioni e ai suoi controlli,
-  - 2. è integrato nei provvedimenti organizzativi adottati dall’intermediario finanziario per impedire il riciclaggio di denaro e il finanziamento del terrorismo secondo l’articolo 8 LRD e riceve una formazione e una formazione continua in questo ambito,
+  - 2.[^9] è integrato nei provvedimenti organizzativi adottati dall’intermediario finanziario secondo l’articolo 8 LRD e riceve una formazione e una formazione continua in questo ambito,
   - 3. agisce unicamente in nome e per conto dell’intermediario finanziario,
   - 4. è retribuito dall’intermediario finanziario e non dal cliente finale,
   - 5. effettua operazioni di trasferimento di denaro o di valori per un unico intermediario finanziario autorizzato o affiliato a un OAD, e
   - 6. ha concluso con l’intermediario finanziario un accordo scritto concernente l’osservanza delle condizioni che precedono.
+
+<sup>3</sup>
+
+Non sono considerati consulenti:
+
+- a. le persone che prestano servizi tra società del medesimo gruppo;
+- b.
+  il personale ausiliario di consulenti, se adempie le seguenti condizioni:
+  - 1. è selezionato accuratamente dal consulente e sottostà alle sue istruzioni e ai suoi controlli,
+  - 2. è integrato nei provvedimenti organizzativi adottati dal consulente secondo l’articolo 8*d* LRD e riceve una formazione e una formazione continua in questo ambito,
+  - 3. agisce unicamente in nome e per conto del consulente,
+  - 4. è retribuito dal consulente e non dal cliente finale,
+  - 5. ha concluso con il consulente un accordo scritto concernente l’osservanza delle condizioni che precedono;
+- c. gli intermediari assicurativi e i terzi ai quali, in virtù di contratti scritti di delega conclusi con imprese di assicurazione, è stata delegata l’osservanza degli obblighi di diligenza nell’ambito della loro attività esercitata per l’impresa di assicurazione.[^10]
+
+###### Art. 2a[^11] Dichiarazione sull’assoggettamento dell’insieme delle attività alle disposizioni applicabili agli intermediari finanziari
+
+<sup>1</sup> La dichiarazione secondo l’articolo 2*b* capoverso 2 LRD è effettuata presso l’autorità o l’organismo competente per la vigilanza.
+
+<sup>2</sup>
+
+Essa contiene le informazioni richieste dall’autorità o dall’organismo competente per la vigilanza, in particolare:
+
+- a. la descrizione dell’attività interessata;
+- b. le eventuali modifiche dell’organizzazione interna connesse all’attività interessata, comprese le direttive interne.
+
+<sup>3</sup> La dichiarazione è applicabile dal 1° gennaio dell’anno civile successivo alla sua presentazione presso l’autorità o l’organismo competente per la vigilanza. Su richiesta del consulente, l’autorità o l’organismo competente per la vigilanza può approvare un termine anteriore.
+
+<sup>4</sup> La dichiarazione può essere revocata. La revoca è applicabile dal 1° gennaio dell’anno civile successivo alla sua presentazione.
+
+<sup>5</sup> Agli intermediari finanziari secondo l’articolo 2 capoverso 2 lettere a–d<sup>quater</sup> LRD che non hanno presentato tale dichiarazione si applica per analogia l’ordinanza FINMA del 3 giugno 2015[^12] sul riciclaggio di denaro.
 
 # Capitolo 2: Intermediari finanziari
 
@@ -91,7 +121,7 @@ Si è in presenza di un servizio nel campo delle operazioni di pagamento ai sens
 - a. trasferisce valori finanziari liquidi a un terzo su mandato della controparte e in tale contesto prende possesso fisicamente di tali valori, li fa accreditare su un conto proprio oppure ne ordina il trasferimento in nome e su mandato della controparte;
 - b. contribuisce al trasferimento di valute virtuali a un terzo, purché mantenga una relazione d’affari continua con la controparte o eserciti la facoltà di disporre di valute virtuali, e non fornisce il servizio esclusivamente a intermediari finanziari adeguatamente sottoposti a vigilanza;
 - c. emette o amministra mezzi di pagamento che non consistono in denaro contante, utilizzati dalla controparte per effettuare pagamenti a terzi;
-- d. effettua operazioni di trasferimento di denaro o di valori.[^6]
+- d. effettua operazioni di trasferimento di denaro o di valori.[^13]
 
 <sup>1bis</sup>
 
@@ -99,7 +129,7 @@ Sono considerati mezzi di pagamento che non consistono in denaro in particolare:
 
 - a. carte di credito;
 - b. assegni di viaggio;
-- c. valute virtuali impiegate a tutti gli effetti o nelle intenzioni dell’organizzatore o dell’emittente come mezzo di pagamento per l’acquisto di beni o servizi oppure per il trasferimento di denaro e di valori.[^7]
+- c. valute virtuali impiegate a tutti gli effetti o nelle intenzioni dell’organizzatore o dell’emittente come mezzo di pagamento per l’acquisto di beni o servizi oppure per il trasferimento di denaro e di valori.[^14]
 
 <sup>2</sup>
 
@@ -120,7 +150,7 @@ Si considera attività commerciale ai sensi dell’articolo 2 capoverso 3 letter
 - d. il commercio fuori borsa per conto di terzi di materie prime, se le materie prime presentano un grado di standardizzazione talmente elevato da poter essere liquidate in ogni momento;
 - e. il commercio per conto proprio di metalli preziosi bancari.
 
-<sup>2</sup> Il commercio di valori mobiliari è considerato attività commerciale unicamente se richiede un’autorizzazione secondo la legge del 15 giugno 2018[^8] sugli istituti finanziari (LIsFi).[^9]
+<sup>2</sup> Il commercio di valori mobiliari è considerato attività commerciale unicamente se richiede un’autorizzazione secondo la legge del 15 giugno 2018[^15] sugli istituti finanziari (LIsFi).[^16]
 
 <sup>3</sup> L’attività di cambio esercitata a titolo accessorio non costituisce un’attività commerciale.
 
@@ -128,7 +158,7 @@ Si considera attività commerciale ai sensi dell’articolo 2 capoverso 3 letter
 
 <sup>1</sup>
 
-Per quanto siano esercitate per conto di terzi, sono parimenti considerate attività ai sensi dell’articolo 2 capoverso 3 lettere f e g LRD:[^10]
+Per quanto siano esercitate per conto di terzi, sono parimenti considerate attività ai sensi dell’articolo 2 capoverso 3 lettere f e g LRD:[^17]
 
 - a. la gestione di valori mobiliari e di strumenti finanziari;
 - b. l’esecuzione di mandati di investimento;
@@ -171,7 +201,7 @@ Sono considerate persone prossime:
 - b. i parenti fino al terzo grado in linea collaterale;
 - c. i coniugi e i partner registrati;
 - d. i coeredi fino alla chiusura della divisione successoria;
-- e. gli eredi sostituiti e i legatari sostituiti ai sensi dell’articolo 488 del Codice civile[^11];
+- e. gli eredi sostituiti e i legatari sostituiti ai sensi dell’articolo 488 del Codice civile[^18];
 - f. le persone che convivono con l’intermediario finanziario in una comunione di vita durevole.
 
 ###### Art. 8 Operazioni di credito
@@ -195,30 +225,30 @@ Le operazioni di trasferimento di denaro o di valori sono sempre effettuate a ti
 
 Nel caso dell’attività commerciale, ai fini della valutazione del criterio di cui all’articolo 7 capoverso 1 lettera a è determinante l’utile lordo e non il ricavo lordo.
 
-###### Art. 11[^12] Passaggio a un’attività esercitata a titolo professionale
+###### Art. 11[^19] Passaggio a un’attività esercitata a titolo professionale
 
 <sup>1</sup>
 
-Chiunque passa da un’attività di intermediario finanziario esercitata a titolo non professionale a un’attività di intermediario finanziario secondo l’articolo 2 capoverso 3 LRD esercitata a titolo professionale deve:
+Chiunque passa a un’attività di intermediario finanziario secondo l’articolo 2 capoverso 3 LRD esercitata a titolo professionale deve:[^20]
 
-- a. rispettare senza indugio gli obblighi di cui agli articoli 3–11 LRD; e
+- a.[^21] rispettare senza indugio gli obblighi di cui agli articoli 3–8, 9–10*a* e 11*a* LRD; e
 - b. presentare, entro due mesi dal cambiamento di statuto, una richiesta di affiliazione a un OAD.
 
 <sup>2</sup> Fino ad avvenuta affiliazione a un OAD, all’intermediario finanziario in questione è vietato intraprendere azioni in tale veste che vanno oltre a quelle strettamente necessarie alla conservazione dei valori patrimoniali.
 
 ###### Art. 12 Uscita ed espulsione da un OAD
 
-<sup>1</sup> Se un intermediario finanziario che intende continuare a esercitare l’attività di intermediario finanziario a titolo professionale esce da un OAD o ne viene espulso, deve presentare una richiesta di affiliazione a un altro OAD entro due mesi dall’uscita o dal passaggio in giudicato della decisione di espulsione.[^13]
+<sup>1</sup> Se un intermediario finanziario che intende continuare a esercitare l’attività di intermediario finanziario a titolo professionale esce da un OAD o ne viene espulso, deve presentare una richiesta di affiliazione a un altro OAD entro due mesi dall’uscita o dal passaggio in giudicato della decisione di espulsione.[^22]
 
 <sup>2</sup> Fino al ricevimento della decisione in merito alla richiesta, può continuare a svolgere la sua attività solo nell’ambito delle relazioni d’affari già esistenti.
 
-<sup>3</sup> Se entro il termine prescritto non ha presentato una richiesta a un OAD, oppure se gli viene rifiutata l’affiliazione, gli è vietato continuare a svolgere la sua attività di intermediario finanziario.[^14]
+<sup>3</sup> Se entro il termine prescritto non ha presentato una richiesta a un OAD, oppure se gli viene rifiutata l’affiliazione, gli è vietato continuare a svolgere la sua attività di intermediario finanziario.[^23]
 
-## Sezione 3:[^15] Obblighi in caso di sospetto di riciclaggio di denaro
+## Sezione 3:[^24] Obblighi in caso di sospetto di riciclaggio di denaro
 
 ###### Art. 12a Divieto di interrompere la relazione d’affari
 
-<sup>1</sup> Un intermediario finanziario non può interrompere di sua iniziativa una relazione d’affari se sono soddisfatte le condizioni per effettuare una comunicazione ai sensi dell’articolo 9 LRD o se si avvale del diritto di comunicazione secondo l’articolo 305<sup>ter</sup> capoverso 2 del Codice penale (CP)[^16].
+<sup>1</sup> Un intermediario finanziario non può interrompere di sua iniziativa una relazione d’affari se sono soddisfatte le condizioni per effettuare una comunicazione ai sensi dell’articolo 9 LRD o se si avvale del diritto di comunicazione secondo l’articolo 305<sup>ter</sup> capoverso 2 del Codice penale (CP)[^25].
 
 <sup>2</sup>
 
@@ -233,7 +263,7 @@ Se sussistono indizi concreti di imminenti misure di sicurezza da parte di un’
 
 Oltre al caso previsto nell’articolo 9*b*capoverso 1 LRD, l’intermediario finanziario può interrompere la relazione d’affari se:
 
-- a. dopo una comunicazione ai sensi dell’articolo 9 capoverso 1 lettera a LRD o secondo l’articolo 305<sup>ter</sup> capoverso 2 CP[^17], l’Ufficio di comunicazione in materia di riciclaggio di denaro (Ufficio di comunicazione) gli notifica entro 40 giorni feriali la trasmissione a un’autorità di perseguimento penale delle informazioni comunicate e dopo questa notifica egli non riceve alcuna decisione dell’autorità di perseguimento penale entro cinque giorni feriali;
+- a. dopo una comunicazione ai sensi dell’articolo 9 capoverso 1 lettera a LRD o secondo l’articolo 305<sup>ter</sup> capoverso 2 CP[^26], l’Ufficio di comunicazione in materia di riciclaggio di denaro (Ufficio di comunicazione) gli notifica entro 40 giorni feriali la trasmissione a un’autorità di perseguimento penale delle informazioni comunicate e dopo questa notifica egli non riceve alcuna decisione dell’autorità di perseguimento penale entro cinque giorni feriali;
 - b. dopo una comunicazione ai sensi dell’articolo 9 capoverso 1 lettera c LRD non riceve alcuna decisione dell’autorità di perseguimento penale entro cinque giorni feriali;
 - c. dopo il blocco disposto dall’autorità di perseguimento penale in base a una comunicazione ai sensi dell’articolo 9 LRD o secondo l’articolo 305<sup>ter</sup> capoverso 2 CP viene informato della sua revoca, salvo diversa comunicazione da parte dell’autorità di perseguimento penale.
 
@@ -243,7 +273,79 @@ Oltre al caso previsto nell’articolo 9*b*capoverso 1 LRD, l’intermediario fi
 
 ###### Art. 12c Informazione a un intermediario finanziario
 
-Un intermediario finanziario che informa un altro intermediario finanziario di avere effettuato una comunicazione ai sensi dell’articolo 9 LRD o secondo l’articolo 305<sup>ter</sup> capoverso 2 CP[^18] lo documenta in forma adeguata.
+Un intermediario finanziario che informa un altro intermediario finanziario di avere effettuato una comunicazione ai sensi dell’articolo 9 LRD o secondo l’articolo 305<sup>ter</sup> capoverso 2 CP[^27] lo documenta in forma adeguata.
+
+# Capitolo 2a:[^28] Consulenti
+
+###### Art. 12d Partecipazione ai sensi dell’articolo 2 capoverso 3<sup>bis</sup> LRD
+
+La partecipazione ai sensi dell’articolo 2 capoverso 3<sup>bis</sup> LRD comprende la consulenza che contribuisce in modo causale a un atto o negozio giuridico in relazione con una transazione finanziaria di cui all’articolo 2 capoverso 3<sup>bis</sup> lettere a–e LRD.
+
+###### Art. 12e Vendita o acquisto di un fondo
+
+<sup>1</sup> Rientrano nel campo d’applicazione dell’articolo 2 capoverso 3<sup>bis</sup> lettera a LRD la vendita o l’acquisto di un fondo ai sensi dell’articolo 655 capoverso 2 del Codice civile[^29].
+
+<sup>2</sup>
+
+Rientrano inoltre nel campo d’applicazione dell’articolo 2 capoverso 3<sup>bis</sup> lettera a LRD:
+
+- a. i negozi giuridici che producono i medesimi effetti economici della vendita o dell’acquisto sul potere di disporre di un fondo;
+- b. la costituzione d’usufrutto o di un diritto di superficie sul fondo, se si fanno contro versamento di un’indennità.
+
+<sup>3</sup> L’attività dei consulenti in relazione con la vendita o l’acquisto di un fondo è sottoposta alla LRD non appena entrambe le parti dichiarano la loro volontà di concludere un contratto di compravendita e in assenza di un’eccezione ai sensi dell’articolo 2 capoverso 4<sup>ter</sup> LRD.
+
+###### Art. 12f Consulenza a titolo professionale
+
+<sup>1</sup>
+
+La consulenza è svolta a titolo professionale se rappresenta un’attività economica indipendente e orientata al conseguimento di un guadagno durevole. È considerata in ogni caso svolta a titolo professionale se i consulenti:
+
+- a. durante un anno civile realizzano un ricavo lordo superiore a 50 000 franchi;
+- b. durante un anno civile forniscono consulenza a oltre 20 clienti o partecipano a oltre 20 atti e negozi giuridici;
+- c. applicando la diligenza richiesta dalle circostanze, devono presumere che la loro consulenza riguardi valori patrimoniali di terzi che in un qualsiasi momento superano i 5 milioni di franchi; oppure
+- d. applicando la diligenza richiesta dalle circostanze, devono presumere che la loro consulenza riguardi transazioni finanziarie il cui volume complessivo supera i 2 milioni di franchi per anno civile.
+
+<sup>2</sup> Non è determinante se la consulenza è svolta quale attività principale o accessoria.
+
+<sup>3</sup> L’attività esercitata per persone prossime è presa in considerazione ai fini della valutazione dell’esercizio a titolo professionale della stessa soltanto se il ricavo lordo realizzato durante un anno civile è superiore a 50 000 franchi.
+
+<sup>4</sup>
+
+Sono considerate persone prossime:
+
+- a. i parenti e gli affini in linea diretta;
+- b. i parenti fino al terzo grado in linea collaterale;
+- c. i coniugi e i partner registrati;
+- d. i coeredi fino alla chiusura della divisione successoria;
+- e. gli eredi sostituiti e i legatari sostituiti ai sensi dell’articolo 488 del Codice civile[^30];
+- f. le persone che convivono con il consulente in una comunione di vita durevole.
+
+###### Art. 12g Passaggio a un’attività esercitata a titolo professionale
+
+<sup>1</sup>
+
+Chiunque passa a un’attività di consulente secondo l’articolo 2 capoverso 3<sup>bis</sup> o 3<sup>ter</sup> LRD esercitata a titolo professionale deve:
+
+- a. rispettare senza indugio gli obblighi di cui agli articoli 8*b*, 8*d*, 9, 9*b*, 10*a* e 11*a* LRD; e
+- b. presentare, entro due mesi dal cambiamento di statuto, una richiesta di affiliazione a un OAD o dichiarare la sua attività di consulenza all’autorità o all’organismo competenti per la vigilanza.
+
+<sup>2</sup> Fino ad avvenuta affiliazione a un OAD, il consulente in questione può continuare a fornire consulenza ai clienti esistenti e accettare da questi ultimi mandati per nuove operazioni e nuovi servizi.
+
+<sup>3</sup> Se non ha presentato una richiesta a un OAD o non ha dichiarato la sua attività di consulenza all’autorità o all’organismo competente per la vigilanza entro il termine prescritto, oppure se gli viene rifiutata l’affiliazione, gli è vietato continuare a svolgere la sua attività di consulente secondo l’articolo 2 capoverso 3<sup>bis</sup>o 3<sup>ter</sup> LRD.
+
+###### Art. 12h Uscita ed espulsione da un OAD
+
+<sup>1</sup> Se un consulente che intende continuare a esercitare l’attività di consulente a titolo professionale esce da un OAD o ne viene espulso, deve presentare una richiesta di affiliazione a un altro OAD entro due mesi dall’uscita o dal passaggio in giudicato della decisione di espulsione.
+
+<sup>2</sup> Fino al ricevimento della decisione in merito alla richiesta, può continuare a svolgere la sua attività solo nell’ambito delle relazioni d’affari già esistenti.
+
+<sup>3</sup> Se entro il termine prescritto non ha presentato una richiesta a un OAD, oppure se gli viene rifiutata l’affiliazione, gli è vietato continuare a svolgere la sua attività di consulente.
+
+###### Art. 12i Cessazione dell’attività
+
+<sup>1</sup> Chiunque cessa la propria attività di consulente a titolo professionale ma intende continuare a esercitare l’attività di intermediario finanziario a titolo professionale, lo comunica all’autorità o all’organismo competente per la vigilanza entro due mesi.
+
+<sup>2</sup> Chiunque cessa la propria attività di intermediario finanziario ma intende continuare a esercitare l’attività di consulente a titolo professionale, deve presentare una richiesta di affiliazione a un OAD entro due mesi, salvo se è già affiliato a un OAD e continua ad adempiere le condizioni di affiliazione. L’articolo 12*h* capoversi 2 e 3 si applica per analogia.
 
 # Capitolo 3: Commercianti
 
@@ -261,7 +363,19 @@ Sono considerate commercianti ai sensi dell’articolo 2 capoverso 1 lettera b L
 
 ###### Art. 15 Beni
 
-Sono considerati beni le cose mobili corporee che possono essere oggetto di una vendita di cose mobili ai sensi dell’articolo 187 del Codice delle obbligazioni[^19], o i fondi che possono essere oggetto di un contratto di vendita ai sensi dell’articolo 216 del Codice delle obbligazioni.
+Sono considerati beni le cose mobili corporee che possono essere oggetto di una vendita di cose mobili ai sensi dell’articolo 187 del Codice delle obbligazioni[^31], o i fondi che possono essere oggetto di un contratto di vendita ai sensi dell’articolo 216 del Codice delle obbligazioni.
+
+###### Art. 15a[^32] Metalli preziosi e pietre preziose contemplati
+
+<sup>1</sup>
+
+Sono considerati metalli preziosi secondo l’articolo 8*a* capoverso 2<sup>bis</sup> LRD quelli che rivestono la forma di:
+
+- a. prodotti della fusione ai sensi dell’articolo 1 capoverso 2 della legge del 20 giugno 1933[^33] sul controllo dei metalli preziosi (LCMP);
+- b. materie da fondere ai sensi dell’articolo 1 capoverso 3 LCMP;
+- c. prodotti semifiniti ai sensi dell’articolo 52 capoverso 2 dell’ordinanza dell’8 maggio 1934[^34] sul controllo dei metalli preziosi.
+
+<sup>2</sup> Sono considerate pietre preziose secondo l’articolo 8*a* capoverso 2<sup>bis</sup> LRD i rubini, gli zaffiri, gli smeraldi e i diamanti non infilati, non montati e non incastonati.
 
 ###### Art. 16 Ricorso a terzi
 
@@ -351,7 +465,7 @@ Sussistono indizi di riciclaggio di denaro specialmente se:
 
 <sup>2</sup> La comunicazione va effettuata anche se il commerciante non è in grado di associare a una fattispecie penale determinata il reato dal quale deriva il denaro contante utilizzato quale mezzo di pagamento.
 
-<sup>3</sup> La trasmissione delle comunicazioni è retta dall’articolo 3*a* capoversi 1, 2 e 3 dell’ordinanza del 25 agosto 2004[^20] sull’Ufficio di comunicazione in materia di riciclaggio di denaro.[^21]
+<sup>3</sup> La trasmissione delle comunicazioni è retta dall’articolo 3*a* capoversi 1, 2 e 3 dell’ordinanza del 25 agosto 2004[^35] sull’Ufficio di comunicazione in materia di riciclaggio di denaro.[^36]
 
 ###### Art. 21 Documentazione
 
@@ -369,15 +483,15 @@ Nel modulo o documento vengono riportati:
 
 <sup>4</sup> Esso va conservato per almeno dieci anni.
 
-## Sezione 3: Incarico affidato a un ufficio di revisione
+## Sezione 3:[^37] Incarico affidato a un’impresa di revisione
 
 ###### Art. 22
 
-<sup>1</sup> L’obbligo ai sensi dell’articolo 15 LRD, secondo cui il commerciante deve incaricare della verifica un ufficio di revisione, sussiste indipendentemente dall’obbligo di sottoporre a revisione il conto annuale ed eventualmente il conto di gruppo.
+<sup>1</sup> L’obbligo ai sensi dell’articolo 15 LRD, secondo cui il commerciante deve incaricare della verifica un’impresa di revisione, sussiste indipendentemente dall’obbligo di sottoporre a revisione il conto annuale ed eventualmente il conto di gruppo.
 
-<sup>2</sup> Se il commerciante non dispone di un ufficio di revisione, l’organo superiore di direzione o di amministrazione affida l’incarico di eseguire la verifica a revisori ai sensi dell’articolo 5 o a un’impresa di revisione ai sensi dell’articolo 6 della legge del 16 dicembre 2005[^22] sui revisori (LSR).
+<sup>2</sup> Se il commerciante è una persona giuridica, l’obbligo ai sensi dell’articolo 15 LRD spetta all’organo superiore di direzione o di amministrazione.
 
-# Capitolo 3a:[^23] Organismi di autodisciplina
+# Capitolo 3a:[^38] Organismi di autodisciplina
 
 ###### Art. 22a Abilitazione delle società di audit
 
@@ -387,11 +501,11 @@ Una società di audit è sufficientemente organizzata se:
 
 - a. dispone di almeno due auditor responsabili abilitati per l’ambito della LRD;
 - b. al più tardi tre anni dopo il rilascio dell’abilitazione dispone di almeno due mandati di verifica nell’ambito della LRD;
-- c. a prescindere dalla sua forma giuridica, rispetta le disposizioni riguardanti la documentazione e la conservazione dei documenti secondo l’articolo 730*c* del Codice delle obbligazioni (CO)[^24].
+- c. a prescindere dalla sua forma giuridica, rispetta le disposizioni riguardanti la documentazione e la conservazione dei documenti secondo l’articolo 730*c* del Codice delle obbligazioni (CO)[^39].
 
 <sup>2</sup>
 
-L’attività che necessita di un’autorizzazione secondo le leggi sui mercati finanziari di cui all’articolo 1 capoverso 1 della legge del 22 giugno 2007[^25] sulla vigilanza dei mercati finanziari non è compatibile con l’abilitazione quale società di audit per eseguire verifiche ai sensi dell’articolo 24*a* LRD se la stessa è esercitata dalle seguenti persone:
+L’attività che necessita di un’autorizzazione secondo le leggi sui mercati finanziari di cui all’articolo 1 capoverso 1 della legge del 22 giugno 2007[^40] sulla vigilanza dei mercati finanziari non è compatibile con l’abilitazione quale società di audit per eseguire verifiche ai sensi dell’articolo 24*a* LRD se la stessa è esercitata dalle seguenti persone:
 
 - a. le società poste sotto una direzione unica con la società di audit;
 - b. le persone fisiche che partecipano in modo diretto o indiretto a una società di cui alla lettera a almeno con il 10 per cento del capitale o dei diritti di voto o che possono influenzare in un altro modo determinante la sua attività;
@@ -416,15 +530,15 @@ Dopo l’abilitazione, l’auditor responsabile continua a disporre delle conosc
 - a. 100 ore di verifica nell’ambito della LRD, negli ultimi quattro anni;
 - b. quattro ore di perfezionamento all’anno nell’ambito della LRD.
 
-<sup>3</sup> L’abilitazione rilasciata per eseguire verifiche in un ambito di vigilanza ai sensi dell’articolo 11*a* capoverso 1 lettere a–c dell’ordinanza del 22 agosto 2007[^26] sui revisori o dell’articolo 62 LIsFi[^27] autorizza anche ad eseguire verifiche nell’ambito della LRD.
+<sup>3</sup> L’abilitazione rilasciata per eseguire verifiche in un ambito di vigilanza ai sensi dell’articolo 11*a* capoverso 1 lettere a–c dell’ordinanza del 22 agosto 2007[^41] sui revisori o dell’articolo 62 LIsFi[^42] autorizza anche ad eseguire verifiche nell’ambito della LRD.
 
 ###### Art. 22c Abilitazione alla verifica di avvocati e notai nell’ambito della LRD
 
-<sup>1</sup> Un auditor responsabile dispone delle pertinenti conoscenze della LRD, della relativa esperienza e della formazione continua richiesta (art. 18 cpv. 4 lett. c LRD) se soddisfa le condizioni di cui all’articolo 22*b*.
+<sup>1</sup> Un auditor responsabile dispone delle pertinenti conoscenze della LRD, della relativa esperienza e della formazione continua richiesta (art. 18*a* cpv. 2 lett. c LRD) se soddisfa le condizioni di cui all’articolo 22*b*.[^43]
 
-<sup>2</sup> Le persone fisiche abilitate alla verifica di avvocati e notai ai sensi della LRD possono svolgere i controlli a titolo indipendente senza essere iscritte nel registro di commercio quale impresa individuale abilitata e senza essere abilitate a esercitare la funzione di revisore secondo l’articolo 5 LSR [^28].
+<sup>2</sup> Le persone fisiche abilitate alla verifica di avvocati e notai ai sensi della LRD possono svolgere i controlli a titolo indipendente senza essere iscritte nel registro di commercio quale impresa individuale abilitata e senza essere abilitate a esercitare la funzione di revisore secondo l’articolo 5 LSR [^44].
 
-<sup>3</sup> Le persone abilitate alla verifica di avvocati e notai ai sensi della LRD sono considerate indipendenti dal membro oggetto della verifica se osservano le prescrizioni di cui agli articoli 11 LSR e 728 CO[^29].
+<sup>3</sup> Le persone abilitate alla verifica di avvocati e notai ai sensi della LRD sono considerate indipendenti dal membro oggetto della verifica se osservano le prescrizioni di cui agli articoli 11 LSR e 728 CO[^45].
 
 ###### Art. 22d Perfezionamento
 
@@ -440,7 +554,7 @@ I corsi di perfezionamento ai sensi degli articoli 22*b*e 22*c*, compresi i cors
 
 <sup>3</sup> Lo studio autodidattico non è considerato perfezionamento.
 
-# Capitolo 4: Disposizioni transitorie e finali[^30]
+# Capitolo 4: Disposizioni transitorie e finali[^46]
 
 ###### Art. 23 Abrogazione e modifica di altri atti normativi
 
@@ -450,9 +564,15 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 La presente ordinanza entra in vigore il 1° gennaio 2016.
 
-# Disposizione transitoria della modifica del 6 novembre 2019[^31]
+# Disposizione transitoria della modifica del 6 novembre 2019[^47]
 
 Se un intermediario finanziario direttamente sottoposto alla FINMA prima dell’entrata in vigore della legge si affilia a un organismo di autodisciplina ai sensi dell’articolo 24 LRD, presenta all’organismo di autodisciplina un rapporto sulla conformità della sua attività alle disposizioni della LRD.
+
+# Disposizione transitoria della modifica del 26 settembre 2025[^48]
+
+<sup>1</sup> Chiunque esercita già un’attività di consulente ai sensi dell’articolo 2 capoverso 3<sup>bis</sup>o 3<sup>ter</sup> LRD il 1° ottobre 2026, deve richiedere l’affiliazione a un OAD entro il 1° dicembre 2026. Fino al ricevimento della decisione in merito alla richiesta, può continuare a svolgere la sua attività solo nell’ambito delle relazioni d’affari già esistenti.
+
+<sup>2</sup> Gli intermediari finanziari che il 1° ottobre 2026 esercitano un’attività di consulente ai sensi dell’articolo 2 capoverso 3<sup>bis</sup> o 3<sup>ter</sup> LRD devono comunicare tale attività all’autorità o all’organismo competente per la vigilanza entro il 1° dicembre 2026. Possono continuare a fornire consulenza ai clienti esistenti e accettare mandati per nuove operazioni e nuovi servizi.
 
 Allegato 1
 
@@ -519,44 +639,61 @@ Allegato 2
 
 I
 
-L’ordinanza del 18 novembre 2009[^32] concernente l’esercizio a titolo professionale dell’attività di intermediazione finanziaria è abrogata.
+L’ordinanza del 18 novembre 2009[^49] concernente l’esercizio a titolo professionale dell’attività di intermediazione finanziaria è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^33]
+...[^50]
 
 [^1]: RS 955.0
-[^2]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^3]: Introdotta dal n. I dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^4]: Introdotta dall’all. 1 n. II 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^5]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^6]: Nuovo testo giusta il n. I 8 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
-[^7]: Introdotto dal n. I 8 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
-[^8]: RS 954.1
-[^9]: Nuovo testo giusta l’all. 1 n. II 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^10]: Nuovo testo giusta l’all. 1 n. II 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^11]: RS 210
-[^12]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^13]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^14]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^15]: Introdotta dal n. I dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^16]: RS 311.0
-[^17]: RS 311.0
-[^18]: RS 311.0
-[^19]: RS 220
-[^20]: RS 955.23
-[^21]: Nuovo testo giusta il n. III dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
-[^22]: RS 221.302
-[^23]: Introdotto dall’all. 1 n. II 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^24]: RS 220
-[^25]: RS 956.1
-[^26]: RS 221.302.3
-[^27]: RS 954.1
-[^28]: RS 221.302
-[^29]: RS 220
-[^30]: Nuovo testo giusta l’all. 1 n. II 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^31]: RU 2019 4633
-[^32]: [RU 2009 6403]
-[^33]: Le mod. possono essere consultate alla RU 2015 4819.
+[^2]: Nuovo testo giusta l’all. n. 6 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^3]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^4]: Introdotta dalla cifra I dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^5]: Introdotto dall’all. n. 6 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^6]: Introdotta dall’all. 1 cifra II n. 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633). Nuovo testo giusta l’all. n. 6 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^7]: Nuovo testo giusta l’all. n. 6 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^8]: Nuovo testo giusta l’all. n. 6 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^9]: Nuovo testo giusta l’all. n. 6 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^10]: Introdotto dall’all. n. 6 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^11]: Introdotto dall’all. n. 6 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^12]: RS 955.033.0
+[^13]: Nuovo testo giusta la cifra I n. 8 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^14]: Introdotto dalla cifra I n. 8 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^15]: RS 954.1
+[^16]: Nuovo testo giusta l’all. 1 cifra II n. 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^17]: Nuovo testo giusta l’all. 1 cifra II n. 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^18]: RS 210
+[^19]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^20]: Nuovo testo giusta l’all. n. 6 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^21]: Nuovo testo giusta l’all. n. 6 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^22]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^23]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^24]: Introdotta dalla cifra I dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^25]: RS 311.0
+[^26]: RS 311.0
+[^27]: RS 311.0
+[^28]: Introdotto dall’all. n. 6 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^29]: RS 210
+[^30]: RS 210
+[^31]: RS 220
+[^32]: Introdotto dall’all. n. 6 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^33]: RS 941.31
+[^34]: RS 941.311
+[^35]: RS 955.23
+[^36]: Nuovo testo giusta la cifra III dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
+[^37]: Nuovo testo giusta l’all. n. 6 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^38]: Introdotto dall’all. 1 cifra II n. 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^39]: RS 220
+[^40]: RS 956.1
+[^41]: RS 221.302.3
+[^42]: RS 954.1
+[^43]: Nuovo testo giusta l’all. n. 6 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^44]: RS 221.302
+[^45]: RS 220
+[^46]: Nuovo testo giusta l’all. 1 cifra II n. 12 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^47]: RU 2019 4633
+[^48]: RU 2026 364
+[^49]: [RU 2009 6403]
+[^50]: Le mod. possono essere consultate alla RU 2015 4819.
