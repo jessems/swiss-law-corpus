@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.11"
 title: "Reglement über den Zivilschutz"
 lang: "de"
-version: "2022-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.11/versions/7630/show_as_json"
+version: "2026-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.11/versions/8677/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über den Zivilschutz
 
 (ZSR)
 
-vom 23.06.2004 (Fassung in Kraft getreten am 01.12.2022)
+vom 23.06.2004 (Fassung in Kraft getreten am 01.10.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -47,13 +47,13 @@ beschliesst:
 
 <sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion (die Direktion) ist die zuständige kantonale Behörde im Bereich des Zivilschutzes. Für die Erfüllung ihrer Aufgaben und für die Wahrnehmung ihrer Kompetenzen gemäss den Bestimmungen dieses Reglements verfügt sie über das Amt für zivile Sicherheit und Militär (das Amt).
 
-<sup>2</sup> Sie ernennt die Kommandanten der Einsatzkompanien, die stellvertretenden Kommandanten sowie die Stabsoffiziere dieser Kompanien. Die betroffenen Oberamtmänner nehmen dazu Stellung.
+<sup>2</sup> Die Kommandanten, die Stabsmitglieder der Truppenkörper und die Führungsgehilfen der Kompanien werden von der Direktion ernannt.
 
 <sup>3</sup> Sie erlässt die notwendigen Ausführungsbestimmungen zuhanden der Gemeinden und der Privatpersonen.
 
 ###### Art. 3 Amt für Gesundheit (Art. 4 und 19 ZSG)
 
-<sup>1</sup> Das Amt für Gesundheit ist zuständig für die staatlichen Massnahmen im Bereich der Bauten des Sanitätsdienstes (vgl. Art. 38 Abs. 2).
+<sup>1</sup> Das Kantonsarztamt ist zuständig für die staatlichen Massnahmen im Bereich der Bauten des Sanitätsdienstes (vgl. Art. 38 Abs. 2).
 
 ###### Art. 4 …
 
@@ -61,27 +61,50 @@ beschliesst:
 
 ###### Art. 5 …
 
-###### Art. 6 Einsatzkompanien (Art. 6 ZSG)
+###### Art. 6 …
 
-<sup>1</sup> Die Einsatzkompanien haben den Bestand, der je nach Bevölkerungszahl der Zivilschutzregionen zur Erfüllung der ihnen zugewiesenen Aufträge notwendig ist.
+###### Art. 6a Gebietsaufteilung (Art. 6a ZSG)
 
-<sup>2</sup> Die Einsatzkompanien Nord und Süd umfassen folgende Elemente:
+<sup>1</sup> Das Kantonsgebiet umfasst drei Zivilschutzregionen:
 
-- a) Züge für die Führungsunterstützung;
-- b) Betreuungszüge;
-- c) Unterstützungszüge;
-- d) einen Logistikzug;
-- e) einen Infrastrukturzug für die periodischen Kontrollen der Schutzbauten und den Unterhalt der Zivilschutzeinrichtungen im ganzen Kanton;
-- f) Führungsunterstützungsgruppen, die von den Gemeindeführungsorganen (GFO) eingesetzt werden können.
+- a) Region Nord: Broye- und Seebezirk;
+- b) Region Zentrum: Saane- und Sensebezirk;
+- c) Region Süd: Glane- Vivisbach- und Greyerzbezirk.
 
-<sup>3</sup> Die Einsatzkompanie Mitte ist so organisiert, dass sie innert drei Stunden einsatzbereit ist. Sie umfasst folgende Elemente:
+<sup>2</sup> Jede Region verfügt über einen Hauptkommandoposten und mehrere sekundäre Kommandoposten für alle Zivilschutzformationen, die der Region zugewiesen sind.
 
-- a) einen Zug für die Führungsunterstützung;
-- b) Unterstützungszüge;
-- c) einen Betreuungszug;
-- d) einen Logistikzug.
+<sup>3</sup> Jede Region verfügt über die nötigen logistischen Mittel für die ersten Einsatzstunden. Das kantonale Logistikzentrum sorgt für den Aufwuchs und die Durchhaltefähigkeit.
 
-<sup>4</sup> Das Amt legt die Organisation der Einsatzkompanien genauer fest. Es ernennt die Mitglieder des Kaders, die nicht von der Direktion ernannt werden.
+###### Art. 6b Operative Organisation des Zivilschutzes (Art. 6b ZSG)
+
+<sup>1</sup> Die Führungsstäbe der Zivilschutzformationen haben namentlich folgende Aufgaben:
+
+- a) Sie ermitteln die Risiken ihrer Region.
+- b) Sie tragen zur Vorausplanung des Kantons bei.
+- c) Sie erarbeiten in Zusammenarbeit mit den kommunalen Verbindungsstellen für den Bevölkerungsschutz und den lokalen Naturgefahrenberaterinnen und Naturgefahrenberatern eine Vorsorgeplanung, um die Verletzlichkeit der Bevölkerung angesichts der erkannten Risiken zu reduzieren.
+- d) Sie setzen das Leistungsprofil um, das der kantonale Stab Bevölkerungsschutz (KSBS) beschlossen hat.
+- e) Sie stellen die Grundbereitschaft ihrer Einheiten sicher.
+- f) Sie halten sich bereit, in jeder Lage Einsätze zu planen und zu leiten.
+
+<sup>2</sup> Das Stabsbataillon des Zivilschutzes (ZS) hat namentlich folgende Aufgaben:
+
+- a) Es betreibt die kantonalen Führungsanlagen für den Staatsrat, den KSBS und den Zivilschutz.
+- b) Es erbringt die nötigen Leistungen für die Erstellung eines aussagekräftigen Gesamtlagebildes für den Zivilschutz und den Bevölkerungsschutz.
+- c) Es verstärkt die regionalen ZS-Bataillone mit den Mitteln, die für besondere Aufgaben bestimmt sind.
+
+<sup>3</sup> Die regionalen ZS-Bataillone haben namentlich folgende Aufgaben:
+
+- a) Sie leisten den Gemeinden subsidiäre Unterstützung bei der Betreuung der zivilen Opfer und bei der Wiederherstellung ihrer Lebensgrundlagen.
+- b) Sie übernehmen die subsidiären Aufgaben der Partner des Bevölkerungsschutzes und unterstützen sie bei einigen ihrer primären Aufgaben.
+- c) Sie garantieren mit den verfügbaren Mitteln die Einsätze zugunsten der Gemeinwesen.
+
+###### Art. 6c Reglementarische Organisation der Kompanien und Truppenkörper
+
+<sup>1</sup> Die reglementarische Organisation des Regiments, der Bataillone und der Kompanien wird vom Amt beschlossen.
+
+<sup>2</sup> Die Offiziere werden vom Vorsteher des Amts befördert.
+
+<sup>3</sup> Die Unteroffiziere werden vom kantonalen Zivilschutzkommandanten befördert.
 
 ###### Art. 7 Grade (Art. 1 FGSV)
 
@@ -150,7 +173,7 @@ beschliesst:
 
 <sup>3</sup> Das Amt hat gemäss der einschlägigen Verordnung Zugang zur Informatikplattform der Einwohnerregisterdaten.
 
-<sup>4</sup> Das Amt teilt den Kommandanten der Formationen die Ergebnisse der Kontrolle über die Schutzdienstpflichtigen mit.
+<sup>4</sup> Das Amt teilt den Einheitskommandanten der Formationen sowie den für das Personal zuständigen Stabsoffizieren und höheren Unteroffizieren die Ergebnisse der Kontrolle über die Schutzdienstpflichtigen mit.
 
 # 5 Ausbildung
 
@@ -160,7 +183,7 @@ beschliesst:
 
 <sup>2</sup> Die Ausbildung der Kader und Spezialisten kann in Zusammenarbeit mit anderen Kantonen erfolgen.
 
-<sup>3</sup> Das Amt ist für die Grundausbildung sowie für die Kaderkurse und die Weiterbildungskurse für Kader verantwortlich. Die Kommandanten der Zivilschutzformationen sind für die Wiederholungskurse zuständig.
+<sup>3</sup> Das Amt ist für die Grundausbildung sowie für die Kaderkurse und die Weiterbildungskurse für Kader verantwortlich. Die Bataillonskommandanten sind in Zusammenarbeit mit ihren Einheitskommandanten für die Wiederholungskurse zuständig.
 
 ###### Art. 17 Kursdauer (Art. 13 Abs. 2 ZSG)
 
@@ -205,41 +228,31 @@ beschliesst:
 
 # 6 Einsatz
 
-###### Art. 21 Alarm – Im Allgemeinen (Art. 17 AV)
+###### Art. 21 …
 
-<sup>1</sup> Das Amt erstellt eine allgemeine Planung des Alarmnetzes und der Installation von stationären Sirenen.
-
-<sup>2</sup> Die Gemeinden erstellen eine Planung für die Inbetriebsetzung der notwendigen Alarmierungsmittel für die Information jenes Bevölkerungsteils, der durch die üblichen Alarmierungsmittel nicht erreicht werden kann.
-
-<sup>3</sup> Die Alarmierungsbereitschaft, die Alarmierung der Bevölkerung und die Verbreitung von Verhaltensanweisungen werden von den Organen ausgeführt, die in der Gesetzgebung über den Bevölkerungsschutz dafür vorgesehen sind. Die Zuständigkeit der Bundesorgane bleibt vorbehalten.
-
-###### Art. 22 Alarm – Sirenen (Art. 18 AV)
-
-<sup>1</sup> Die Gemeinden sind gemäss den Bestimmungen des Bundesrechts und den Richtlinien des Amtes dazu verpflichtet, Alarmsirenen zu installieren und für deren Wartung zu sorgen.
-
-<sup>2</sup> Kommen die Gemeinden ihren Pflichten nicht nach, so kann das Amt die Ausführung anordnen.
-
-<sup>3</sup> Probealarme für den «Allgemeinen Alarm» werden entsprechend den Vorschriften des Bundes durchgeführt. Das Amt benachrichtigt die Bevölkerung über das Amtsblatt und die Presse.
+###### Art. 22 …
 
 ###### Art. 23 Einsatz der Formationen (Art. 14 ZSG) – Gesuche
 
-<sup>1</sup> Körperschaften und Organe, die den Einsatz von Zivilschutzformationen beantragen wollen, teilen dies dem Amt unverzüglich mit und geben die Art und die voraussichtliche Dauer des Einsatzes sowie die vorgesehene Zahl der einzusetzenden Schutzdienstpflichtigen an.
+<sup>1</sup> Gemeinwesen und Organe, die den Einsatz des ZS beantragen wollen, teilen dies dem Amt unverzüglich mit und geben die Art und die voraussichtliche Dauer des Einsatzes sowie die vorgesehene Zahl der einzusetzenden Schutzdienstpflichtigen an.
 
 <sup>2</sup> Bei Einsatzende liefern die Kommandanten der eingesetzten Formationen dem Amt einen Einsatzbericht mit der Teilnehmerliste und der Anzahl der geleisteten Diensttage.
 
 ###### Art. 24 Einsatz der Formationen (Art. 14 ZSG) – Kosten
 
-<sup>1</sup> Die Einsatzkosten werden von der Körperschaft übernommen, die um den Einsatz der Zivilschutzformation ersucht.
+<sup>1</sup> Die Einsatzkosten werden zu 50 % von den Gemeinden und zu 50 % vom Staat übernommen.
 
 <sup>2</sup> Bei den Kosten handelt es sich um den Sold der schutzdienstpflichtigen Personen, die Kosten für Verpflegung, Unterkunft, Verbrauchsmaterial und die Benützung von Fahrzeugen.
 
-###### Art. 25 Praktische Arbeiten zugunsten der Gemeinschaft (Art. 2 und 8–12 VEZG) – Gesuche
+<sup>3</sup> Die für die Einsatzführung benötigten Berufs- und Milizoffiziere erhalten für ihre Mobilisierung aus dem Stand eine Jahresentschädigung.
+
+###### Art. 25 Praktische Arbeiten zu Gunsten der Gemeinschaft – Gesuche
 
 <sup>1</sup> Gemeinden, die den Einsatz des Zivilschutzes für praktische Arbeiten zu ihren Gunsten beantragen, müssen grundsätzlich vor dem 30. September des Vorjahres ein begründetes schriftliches Gesuch beim Amt einreichen.
 
 <sup>2</sup> Gesuche von Privatpersonen für Arbeiten müssen in derselben Form und innerhalb derselben Frist beim Amt eingereicht werden.
 
-###### Art. 26 Praktische Arbeiten zugunsten der Gemeinschaft (Art. 2 und 8–12 VEZG) – Begründung
+###### Art. 26 Praktische Arbeiten zu Gunsten der Gemeinschaft – Begründung
 
 <sup>1</sup> Die Gesuchsteller müssen ihren Bedarf sowie die Art und die Dauer der Arbeiten darlegen.
 
@@ -250,13 +263,13 @@ beschliesst:
 - a) ein Programm der Veranstaltung oder der beantragten Arbeiten, gegebenenfalls mit den Statuten der Vereinigung;
 - b) das Budget der Veranstaltung oder der Arbeiten.
 
-###### Art. 27 Praktische Arbeiten zugunsten der Gemeinschaft (Art. 2 und 8–12 VEZG) – Verfahren und Entscheid
+###### Art. 27 Praktische Arbeiten zu Gunsten der Gemeinschaft – Verfahren und Entscheid
 
 <sup>1</sup> Die Gesuche werden dem betreffenden Oberamtmann zur Stellungnahme unterbreitet.
 
 <sup>2</sup> Das Amt entscheidet über die Gesuche und legt namentlich die Dauer der Arbeiten, die maximale Anzahl Einsatztage und die Übernahme der Kosten fest.
 
-###### Art. 28 Praktische Arbeiten zugunsten der Gemeinschaft (Art. 2 und 8–12 VEZG) – Kosten
+###### Art. 28 Praktische Arbeiten zu Gunsten der Gemeinschaft – Kosten
 
 <sup>1</sup> Die Kosten der zu Gunsten von Gemeinden geleisteten Arbeiten werden gemäss den in Artikel 23 Abs. 2 und 4 ZSG festgelegten Grundsätzen zwischen dem Staat und allen Gemeinden aufgeteilt.
 
@@ -329,13 +342,13 @@ beschliesst:
 
 <sup>1</sup> Der Staatsrat legt die kantonale Planung der Bauten des Sanitätsdienstes (geschützte Sanitätsstellen und geschützte Spitäler) fest, die namentlich den Standort, die Erstellung und die Verwaltung dieser Bauten umfasst.
 
-<sup>2</sup> Das Amt für Gesundheit sorgt für die Erstellung, die Ausrüstung, den Unterhalt und die Erneuerung der Bauten des Sanitätsdienstes. Es kann diese Aufgabe durch Vertrag einer anderen Instanz übertragen.
+<sup>2</sup> Das Kantonsarztamt sorgt für die Erstellung, die Ausrüstung, den Unterhalt und die Erneuerung der Bauten des Sanitätsdienstes. Es kann diese Aufgabe durch Vertrag einer anderen Instanz übertragen.
 
 <sup>3</sup> Die Aufgaben, die vom Bundesrecht den Trägerschaften der Bauten des Sanitätsdienstes übertragen werden, bleiben vorbehalten.
 
 ###### Art. 39 Periodische Kontrollen (Art. 19 ZSG)
 
-<sup>1</sup> Das Amt ist mit der periodischen Kontrolle der Bauten des Sanitätsdienstes sowie des Materials, mit dem diese Bauten ausgerüstet sind, beauftragt. Es kann zu diesem Zweck die Unterstützung der betreffenden Einsatzkompanie anfordern.
+<sup>1</sup> Das Kantonsarztamt ist mit der periodischen Kontrolle der Bauten des Sanitätsdienstes sowie des Materials, mit dem diese Bauten ausgerüstet sind, beauftragt. Es kann zu diesem Zweck die Unterstützung des Amts anfordern.
 
 <sup>2</sup> Es kann von der zuständigen Bundesbehörde mit der Schlusskontrolle der neuen Bauten und der erneuerten Anlagen beauftragt werden.
 
@@ -351,7 +364,7 @@ beschliesst:
 
 ###### Art. 41 Reparaturen
 
-<sup>1</sup> Kleinere Reparaturen werden von den Einsatzkompanien durchgeführt.
+<sup>1</sup> Kleinere Reparaturen werden von den Kompanien durchgeführt.
 
 <sup>2</sup> Formationen, die nicht in der Lage sind, diese Reparaturen selbst auszuführen, teilen dies dem Amt mit. Das Amt lässt von einem spezialisierten Unternehmen einen Kostenvoranschlag erstellen.
 
@@ -363,7 +376,7 @@ beschliesst:
 
 ###### Art. 43 Materialwart
 
-<sup>1</sup> Die Zivilschutzformationen verfügen je über mindestens einen Materialwart.
+<sup>1</sup> Die ZS-Einheiten verfügen je über mindestens einen Materialwart.
 
 <sup>2</sup> Sie stellen dem Amt jährlich im Januar einen Bericht über den Zustand des Materials und der Anlagen zu. Die Berichte sind vorher von den Kommandanten der betreffenden Formationen zu genehmigen.
 
@@ -381,11 +394,11 @@ beschliesst:
 
 # 8 Finanzierung
 
-###### Art. 46 Begriffe (Art. 23 Abs. 2 Bst. b und d ZSG)
+###### Art. 46 Begriffe (Art. 23 Abs. 2 Bst. b, d und e ZSG)
 
-<sup>1</sup> Als Ausbildungskosten im Sinne von Artikel 23 Abs. 2 Bst. b ZSG gelten:
+<sup>1</sup> Als Ausbildungs- und Einsatzkosten im Sinne von Artikel 23 Abs. 2 Bst. b und e ZSG gelten:
 
-- a) die Entlöhnung des Ausbildungspersonals des Amtes;
+- a) die Entlöhnung des Ausbildungs- und Einsatzpersonals des Amtes;
 - b) die Verpflegungskosten;
 - c) der Sold der schutzdienstpflichtigen Personen;
 - d) die Beteiligung an den Betriebskosten des Ausbildungszentrums;
@@ -398,17 +411,20 @@ beschliesst:
 <sup>2</sup> Als Betriebskosten der Alarmsysteme im Sinne von Artikel 23 Abs. 2 Bst. d ZSG gelten:
 
 - a) die Kosten für Mietleitungen;
+- a1) die Personalkosten für die Verwaltung der Alarmsysteme;
 - b) die Kosten für die Wartung des Fernsteuerungssystems;
-- c) die Reparaturkosten;
-- d) die Kosten für den Austausch von Sirenen, sofern diese nicht vom Bund übernommen werden.
+- c) die Kosten für Wartung, Unterhalt und Reparatur;
+- d) die Kosten für den Ersatz von Sirenen und Akkus;
+- e) die Kosten für die Demontage oder Neumontage von Sirenen;
+- f) die Kosten für die Verdichtung.
 
 ###### Art. 47 Belastung der Kostenanteile der Gemeinden (Art. 23 Abs. 4 ZSG)
 
 <sup>1</sup> Der Kostenanteil zu Lasten einer Gemeinde wird dem Konto dieser Gemeinde bei der Finanzverwaltung belastet.
 
-###### Art. 48 Ersatzbeiträge (Art. 24a und 24b ZSG)
+###### Art. 48 Ersatzbeiträge (Art. 24a und 24b ZSG und Art. 75 ZSV)
 
-<sup>1</sup> Die Ersatzbeiträge für Schutzplätze in öffentlichen, privaten oder gemeinsamen privaten Schutzräumen betragen 800 Franken pro Platz.
+<sup>1</sup> …
 
 <sup>2</sup> Die Oberämter stellen den Betrag der Ersatzbeiträge bei der Erteilung der Baubewilligung aufgrund der Angaben des Amts in Rechnung.
 
@@ -537,6 +553,38 @@ beschliesst:
 | 11.03.2022 | Art. 2 | Titel geändert | 01.02.2022 | 2022_030 |
 | 11.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
 | 08.11.2022 | Art. 2 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
+| 29.09.2026 | Art. 2 Abs. 2 | geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 3 Abs. 1 | geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 6 | aufgehoben | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 6a | eingefügt | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 6b | eingefügt | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 6c | eingefügt | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 15 Abs. 4 | geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 16 Abs. 3 | geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 21 | aufgehoben | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 22 | aufgehoben | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 23 Abs. 1 | geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 24 Abs. 1 | geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 24 Abs. 3 | eingefügt | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 25 | Titel geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 26 | Titel geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 27 | Titel geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 28 | Titel geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 38 Abs. 2 | geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 39 Abs. 1 | geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 41 Abs. 1 | geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 43 Abs. 1 | geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 46 | Titel geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 46 Abs. 1 | geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 46 Abs. 1, a) | geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 46 Abs. 2, a1) | eingefügt | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 46 Abs. 2, c) | geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 46 Abs. 2, d) | geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 46 Abs. 2, e) | eingefügt | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 46 Abs. 2, f) | eingefügt | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 48 | Titel geändert | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 48 Abs. 1 | aufgehoben | 01.10.2026 | 2026_071 |
+| 29.09.2026 | Art. 48 Abs. 3 | geändert | 01.10.2026 | 2026_071 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -550,9 +598,15 @@ beschliesst:
 | Art. 2 | Titel geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Art. 2 Abs. 1 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Art. 2 Abs. 1 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 2 Abs. 2 | geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 3 Abs. 1 | geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Art. 4 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_123 |
 | Art. 5 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_123 |
 | Art. 6 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
+| Art. 6 | aufgehoben | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 6a | eingefügt | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 6b | eingefügt | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 6c | eingefügt | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Art. 7 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
 | Art. 8 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_123 |
 | Art. 9 | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_123 |
@@ -560,16 +614,27 @@ beschliesst:
 | Art. 14a | eingefügt | 20.12.2011 | 01.01.2012 | 2011_149 |
 | Art. 14a | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_123 |
 | Art. 15 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
+| Art. 15 Abs. 4 | geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 16 Abs. 3 | geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Art. 18 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
 | Art. 20 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
 | Art. 21 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
+| Art. 21 | aufgehoben | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Art. 22 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
+| Art. 22 | aufgehoben | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Art. 23 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
+| Art. 23 Abs. 1 | geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Art. 24 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
+| Art. 24 Abs. 1 | geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 24 Abs. 3 | eingefügt | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Art. 25 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
+| Art. 25 | Titel geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Art. 26 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
+| Art. 26 | Titel geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Art. 27 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
+| Art. 27 | Titel geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Art. 28 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
+| Art. 28 | Titel geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Art. 29 | geändert | 20.12.2011 | 01.01.2012 | 2011_149 |
 | Art. 29 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
 | Art. 31 | geändert | 20.12.2011 | 01.01.2012 | 2011_149 |
@@ -577,10 +642,25 @@ beschliesst:
 | Art. 33 | aufgehoben | 20.12.2011 | 01.01.2012 | 2011_149 |
 | Art. 35 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
 | Art. 36 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
+| Art. 38 Abs. 2 | geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Art. 39 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
+| Art. 39 Abs. 1 | geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Art. 41 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
+| Art. 41 Abs. 1 | geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 43 Abs. 1 | geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 46 | Titel geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 46 Abs. 1 | geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 46 Abs. 1, a) | geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 46 Abs. 2, a1) | eingefügt | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 46 Abs. 2, c) | geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 46 Abs. 2, d) | geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 46 Abs. 2, e) | eingefügt | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 46 Abs. 2, f) | eingefügt | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Art. 48 | geändert | 20.12.2011 | 01.01.2012 | 2011_149 |
 | Art. 48 | geändert | 11.12.2012 | 01.01.2013 | 2012_123 |
+| Art. 48 | Titel geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 48 Abs. 1 | aufgehoben | 29.09.2026 | 01.10.2026 | 2026_071 |
+| Art. 48 Abs. 3 | geändert | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Art. 48a | eingefügt | 20.12.2011 | 01.01.2012 | 2011_149 |
 | Art. 48a | aufgehoben | 11.12.2012 | 01.01.2013 | 2012_123 |
 | Art. 48b | eingefügt | 20.12.2011 | 01.01.2012 | 2011_149 |
