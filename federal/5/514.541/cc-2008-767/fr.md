@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Ordonnance du 2 juillet 2008 sur les armes, les accessoires d'armes et les munitions (Ordonnance sur les armes, OArm)"
 short: "OArm"
 lang: "fr"
-version: "2026-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2008-767-20260601-fr-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2008-767-20261001-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les armes, les accessoires d’armes et les munitions
 
 (Ordonnance sur les armes, OArm)
 
-du 2 juillet 2008 (État le 1<sup>er</sup> juin 2026)
+du 2 juillet 2008 (État le 1<sup>er</sup> octobre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1316,55 +1316,53 @@ Annexe 3
 
 # Droits d’accès
 
-A = consulter
+- A = consulter
+- Aa = consulter jusqu’à 10 ans après la destruction de l’arme
+- B = traiter
+- vide = pas d’accès
 
-Aa = consulter jusqu’à 10 ans après la destruction de l’arme
+# Autorités fédérales
 
-B = traiter
-
-vide = pas d’accès
-
-## Autorités fédérales
-
-### Prévention de la criminalité et État-major de direction fedpol
+## Prévention de la criminalité et État-major de direction fedpol
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Système d’information visé à l’art. 32*a*, al. 3, LArm |
 |---|---|---|---|---|---|---|---|
 | Conseiller à la protection des données | A | A | A | A | A | A | A |
 
-### Systèmes de police et identification fedpol
+## Systèmes de police et identification fedpol
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Système d’information visé à l’art. 32*a*, al. 3, LArm |
 |---|---|---|---|---|---|---|---|
 | Office central des armes | B | B | B | B | B | B | Aa |
 | Office central des explosifs |  |  | A | A |  |  |  |
 
-### Fournisseur de prestations informatiques fedpol
+## Fournisseur de prestations informatiques fedpol
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Système d’information visé à l’art. 32*a*, al. 3, LArm |
 |---|---|---|---|---|---|---|---|
 | Chef de projet et administrateur système | A | A | A | A | A | A | A |
 
-### Police judiciaire fédérale fedpol
+## Police judiciaire fédérale fedpol
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Système d’information visé à l’art. 32*a*, al. 3, LArm |
 |---|---|---|---|---|---|---|---|
 | Division Enquêtes Engagements spéciaux | A |  | A | A |  | A | A |
 
-### Coopération policière internationale fedpol
+## Coopération policière internationale fedpol
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Système d’information visé à l’art.32*a*, al. 3, LArm |
 |---|---|---|---|---|---|---|---|
 | Centrale d’engagement | A |  | A | A |  | A | A |
+| Bureau SIRENE | A |  | A |  |  |  | A |
 
-### Office fédéral de la douane et de la sécurité des frontières
+## Office fédéral de la douane et de la sécurité des frontières
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Système d’information visé à l’art.32*a*, al. 3, LArm |
 |---|---|---|---|---|---|---|---|
 | Corps des gardes-frontière | A |  | A | A | A |  | Aa |
 | Section antifraude douanière | A |  | A | A | A |  |  |
 
-### Département fédéral de la défense, de la protection de la population et des sports
+## Département fédéral de la défense, de la protection de la population et des sports
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Système d’information visé à l’art.32*a*, al. 3, LArm |
 |---|---|---|---|---|---|---|---|
@@ -1372,7 +1370,7 @@ vide = pas d’accès
 | État-major de conduite de l’armée |  |  | A | A |  |  | A |
 | Division de la protection des informations et des objets |  |  | A | A |  |  | A |
 
-### Autorités cantonales
+## Autorités cantonales
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Système d’information visé à l’art.32*a*, al. 3, LArm |
 |---|---|---|---|---|---|---|---|

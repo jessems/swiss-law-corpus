@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Ordinanza del 2 luglio 2008 sulle armi, gli accessori di armi e le munizioni (Ordinanza sulle armi, OArm)"
 short: "OArm"
 lang: "it"
-version: "2026-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20260601/it/xml/fedlex-data-admin-ch-eli-cc-2008-767-20260601-it-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2008-767-20261001-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulle armi, gli accessori di armi e le munizioni
 
 (Ordinanza sulle armi, OArm)
 
-del 2 luglio 2008 (Stato 1° giugno 2026)
+del 2 luglio 2008 (Stato 1° ottobre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1316,55 +1316,53 @@ Allegato 3
 
 # Diritti d’accesso
 
-A = consultare
+- A = consultare
+- Aa = consultare fino a dieci anni dopo la distruzione dell’arma
+- B = trattare
+- vuoto = nessun accesso
 
-Aa = consultare fino a dieci anni dopo la distruzione dell’arma
+# Autorità federali
 
-B = trattare
-
-vuoto = nessun accesso
-
-## Autorità federali
-
-### Prevenzione della criminalità e stato maggiore di direzione fedpol
+## Prevenzione della criminalità e stato maggiore di direzione fedpol
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Sistema d’informazione di cui all’art. 32*a* cpv. 3 LArm |
 |---|---|---|---|---|---|---|---|
 | Consulente per la protezione dei dati | A | A | A | A | A | A | A |
 
-### Sistemi di polizia e identificazione fedpol
+## Sistemi di polizia e identificazione fedpol
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Sistema d’informazione di cui all’art. 32*a* cpv. 3 LArm |
 |---|---|---|---|---|---|---|---|
 | Ufficio centrale Armi | B | B | B | B | B | B | Aa |
 | Ufficio centrale Esplosivi |  |  | A | A |  |  |  |
 
-### Fornitore di servizi informatici fedpol
+## Fornitore di servizi informatici fedpol
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Sistema d’informazione di cui all’art. 32*a* cpv. 3 LArm |
 |---|---|---|---|---|---|---|---|
 | Responsabile di progetto e amministratore di sistema | A | A | A | A | A | A | A |
 
-### Polizia giudiziaria federale fedpol
+## Polizia giudiziaria federale fedpol
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Sistema d’informazione di cui all’art. 32*a* cpv. 3 LArm |
 |---|---|---|---|---|---|---|---|
 | Divisione Indagini Interventi speciali | A |  | A | A |  | A | A |
 
-### Cooperazione internazionale di polizia fedpol
+## Cooperazione internazionale di polizia fedpol
 
-|  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Sistema d’informazione di cui all’art. 32*a* cpv. 3 LArm |
+|  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Sistema <br>d’informazione di cui all’art. 32*a* cpv. 3 LArm |
 |---|---|---|---|---|---|---|---|
 | Centrale operativa | A |  | A | A |  | A | A |
+| Ufficio SIRENE | A |  | A |  |  |  | A |
 
-### Ufficio federale della dogana e della sicurezza dei confini
+## Ufficio federale della dogana e della sicurezza dei confini
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Sistema d’informazione di cui all’art. 32*a* cpv. 3 LArm |
 |---|---|---|---|---|---|---|---|
 | Corpo delle guardie di confine | A |  | A | A | A |  | Aa |
 | Sezione antifrode doganale | A |  | A | A | A |  |  |
 
-### Dipartimento federale della difesa, della protezione della popolazione e dello sport
+## Dipartimento federale della difesa, della protezione della popolazione e dello sport
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Sistema d’informazione di cui all’art. 32*a* cpv. 3 LArm |
 |---|---|---|---|---|---|---|---|
@@ -1372,7 +1370,7 @@ vuoto = nessun accesso
 | Stato maggiore di condotta dell’esercito |  |  | A | A |  |  | A |
 | Protezione delle informazioni e delle opere |  |  | A | A |  |  | A |
 
-### Autorità cantonali
+## Autorità cantonali
 
 |  | DEWA | DEWS | DEBBWA | DAWA | DARUE | DANTRAG | Sistema d’informazione di cui all’art. 32*a* cpv. 3 LArm |
 |---|---|---|---|---|---|---|---|
