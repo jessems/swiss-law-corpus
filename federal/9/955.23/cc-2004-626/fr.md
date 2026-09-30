@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Ordonnance du 25 août 2004 sur le Bureau de communication en matière de blanchiment d'argent (OBCBA)"
 short: "OBCBA"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-626-20240101-fr-xml-4.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2004-626-20261001-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur le Bureau de communication en matière<br>de blanchiment d’a
 
 (OBCBA)
 
-du 25 août 2004 (État le 1<sup>er</sup> janvier 2024)
+du 25 août 2004 (État le 1<sup>er</sup> octobre 2026)
 
 Le Conseil fédéral suisse,
 
-vu les art. 8*a*, al. 5, et 41, al. 1, de la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^1], <br>vu les art. 4, al. 1, 13, al. 1, et 15 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d’autres États (LOC)[^2],[^3]
+vu les art. 8*a*, al. 5, 23, al. 7, et 41, al. 1, de la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^1], <br>vu les art. 4, al. 1, 13, al. 1, et 15 de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d’autres États (LOC)[^2],[^3]
 
 arrête:
 
@@ -34,138 +34,146 @@ Le Bureau de communication en matière de blanchiment d’argent (bureau) est ch
 
 - a. assister les autorités de poursuite pénale dans la répression du blanchiment d’argent, des infractions préalables au blanchiment d’argent, de la criminalité organisée et du financement du terrorisme;
 - b. agir en tant que cellule nationale de renseignements financiers dans la lutte contre le blanchiment d’argent, les infractions préalables au blanchiment d’argent, la criminalité organisée et le financement du terrorisme;
-- c. sensibiliser les intermédiaires financiers aux problèmes du blanchiment d’argent, des infractions préalables au blanchiment d’argent, de la criminalité organisée et du financement du terrorisme;
+- c.[^5] sensibiliser les intermédiaires financiers et les conseillers aux problèmes du blanchiment d’argent, des infractions préalables au blanchiment d’argent, de la criminalité organisée et du financement du terrorisme;
 - d. informer le public sur l’évolution de la lutte contre le blanchiment d’argent, les infractions préalables au blanchiment d’argent, la criminalité organisée et le financement du terrorisme en Suisse par un rapport annuel comportant des éléments statistiques anonymisés.
 
 <sup>2</sup>
 
 Pour accomplir ses tâches:
 
-- a.[^5]
+- a.[^6]
   il reçoit et analyse les communications provenant:
   - 1. des intermédiaires financiers,
   - 2. des organismes d’autorégulation,
   - 3. des organismes de surveillance,
   - 4. de l’Autorité fédérale de surveillance des marchés financiers (FINMA),
   - 5. de la Commission fédérale des maisons de jeu (CFMJ),
-  - 6. de l’autorité intercantonale de surveillance et d’exécution visée à l’art. 105 de la loi fédérale du 29 septembre 2017 sur les jeux d’argent[^6] (autorité intercantonale),
-  - 6<sup>bis</sup>.[^7] du Bureau central du contrôle des métaux précieux (bureau central),
+  - 6. de l’autorité intercantonale de surveillance et d’exécution visée à l’art. 105 de la loi fédérale du 29 septembre 2017 sur les jeux d’argent[^7] (autorité intercantonale),
+  - 6<sup>bis</sup>.[^8] du Bureau central du contrôle des métaux précieux (bureau central),
   - 7. des négociants au sens de l’art. 8*a* LBA,
-  - 8.[^8] des entreprises de révision des négociants au sens de l’art. 15 LBA;
+  - 8.[^9] des entreprises de révision des négociants au sens de l’art. 15 LBA,
+  - 9.[^10] des conseillers au sens de l’art. 2, al. 3<sup>bis</sup> et 3<sup>ter</sup>, LBA,
+  - 10.[^11] des autorités cantonales de surveillance visées à l’art. 22*b* LBA;
 - b. il procède à des recherches relatives aux faits qui lui ont été communiqués;
-- c.[^9] il décide si et quelles informations communiquées sont transmises aux autorités de poursuite pénale cantonales et fédérales;
+- c.[^12] il décide si et quelles informations communiquées sont transmises aux autorités de poursuite pénale cantonales et fédérales;
 - d. il échange au niveau national et international les informations liées au blanchiment d’argent, aux infractions préalables au blanchiment d’argent, à la criminalité organisée et au financement du terrorisme;
-- e.[^10] il exploite son propre système d’information pour la lutte contre le blanchiment d’argent, les infractions préalables au blanchiment d’argent, la criminalité organisée et le financement du terrorisme;
-- f.[^11] il exploite les informations liées au blanchiment d’argent, aux infractions préalables au blanchiment d’argent, à la criminalité organisée et au financement du terrorisme et établit des statistiques anonymisées qui lui permettent de procéder à des analyses opérationnelles et stratégiques;
-- g.[^12] il reçoit des informations des personnes et des institutions visées à l’art. 7 de la loi du 18 décembre 2015 sur les valeurs patrimoniales d’origine illicite (LVP)[^13].
+- d<sup>bis.</sup>[^13] il échange au niveau national avec le Secrétariat d’État à l’économie (SECO) les informations nécessaires à l’application de la LBA et de la loi du 22 mars 2002 sur les embargos (LEmb)[^14];
+- e.[^15] il exploite son propre système d’information pour la lutte contre le blanchiment d’argent, les infractions préalables au blanchiment d’argent, la criminalité organisée et le financement du terrorisme;
+- f.[^16] il exploite les informations liées au blanchiment d’argent, aux infractions préalables au blanchiment d’argent, à la criminalité organisée et au financement du terrorisme et établit des statistiques anonymisées qui lui permettent de procéder à des analyses opérationnelles et stratégiques;
+- g.[^17] il reçoit des informations des personnes et des institutions visées à l’art. 7 de la loi du 18 décembre 2015 sur les valeurs patrimoniales d’origine illicite (LVP)[^18].
 
-# Chapitre 2 Traitement des communications et informations[^14]
+# Chapitre 2 Traitement des communications et informations[^19]
 
 ## Section 1 Enregistrement
 
-###### Art. 2[^15] Provenance des données traitées
+###### Art. 2[^20] Provenance des données[^21]
 
-Le bureau traite les communications et les informations:[^16]
+Le bureau traite les communications et les informations:[^22]
 
-- a.[^17] selon les art. 9, al. 1, et 11*a* LBA de même que l’art. 305<sup>ter</sup>, al. 2, du code pénal (CP)[^18], lorsqu’elles émanent d’intermédiaires financiers;
-- a<sup>bis</sup>.[^19] selon l’art. 9*b*LBA, lorsqu’elles émanent d’intermédiaires financiers;
+- a.[^23] selon les art. 9, al. 1, et 11*a* LBA de même que l’art. 305<sup>ter</sup>, al. 2, du code pénal (CP)[^24], lorsqu’elles émanent d’intermédiaires financiers;
+- a<sup>bis</sup>.[^25] selon l’art. 9*b*LBA, lorsqu’elles émanent d’intermédiaires financiers;
 - b. selon l’art. 27, al. 4, LBA, lorsqu’elles émanent d’organismes d’autorégulation;
-- c.[^20]
+- c.[^26]
   selon l’art. 16, al. 1, LBA, lorsqu’elles émanent:
   - 1. de la FINMA,
   - 2. des organismes de surveillance,
   - 3. de la CFMJ,
   - 4. de l’autorité intercantonale,
   - 5. du bureau central;
-- d.[^21] selon les art. 9, al. 1<sup>bis</sup> et 15, al. 5, LBA lorsqu’elles émanent de négociants ainsi que de leurs entreprises de révision;
-- e.[^22] selon l’art. 7, al 1 et 2, LVP[^23].
+- d.[^27] selon les art. 9, al. 1<sup>bis</sup>, 11*a*, al. 1, et 15, al. 5, LBA, lorsqu’elles émanent de négociants ainsi que de leurs entreprises de révision;
+- d<sup>bis</sup>.[^28] selon les art. 9, al. 1<sup>ter</sup>, et 11*a* LBA, lorsqu’elles émanent de conseillers;
+- d<sup>ter</sup>.[^29] selon l’art. 9*b* LBA, lorsqu’elles émanent de conseillers;
+- d<sup>quater</sup>.[^30] selon l’art. 22*b*, al. 2, LBA, lorsqu’elles émanent d’autorités cantonales de surveillance;
+- e.[^31] selon l’art. 7, al 1 et 2, LVP[^32].
 
-###### Art. 3[^24] Analyse des communications
+###### Art. 3[^33] Contenu des communications[^34]
 
 <sup>1</sup>
 
-Les communications au sens de l’art. 2, let. a, b et c, doivent indiquer:[^25]
+Les communications des intermédiaires financiers effectuées en vertu des art. 9, al. 1, et 11*a* LBA ainsi que 305<sup>ter</sup>, al. 2, CP[^35] doivent indiquer:[^36]
 
-- a. le nom de l’intermédiaire financier, de l’autorité ou de l’organisme auteur de la communication, et pour chacun d’eux un numéro de téléphone qui permette de joindre directement la personne compétente;
-- b. l’autorité ou l’organisme selon l’art. 12 LBA ou 43*a* de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^26] qui exerce la surveillance sur l’intermédiaire financier;
+- a.[^37] le nom de l’intermédiaire financier auteur de la communication et un numéro de téléphone qui permette de joindre directement la personne compétente;
+- b. l’autorité ou l’organisme selon l’art. 12 LBA ou 43*a* de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^38] qui exerce la surveillance sur l’intermédiaire financier;
 - c. les données permettant d’identifier le client de l’intermédiaire financier selon l’art. 3 LBA;
 - d. les données permettant d’identifier l’ayant droit économique des fonds selon l’art. 4 LBA;
 - e. les données permettant d’identifier d’autres personnes habilitées à signer ou à représenter le client;
 - f. les valeurs patrimoniales impliquées dans l’affaire au moment de la communication, y compris l’état actuel du compte;
 - g. une description aussi précise que possible de la relation d’affaires, y compris de son objet et de son but, ainsi que le numéro et la date d’ouverture de la relation d’affaires concernée;
-- h. une description et une documentation aussi précises que possible des soupçons sur lesquels se base la communication, y compris les extraits de comptes et les pièces justificatives détaillées démontrant les transactions suspectes, d’éventuels liens avec d’autres relations d’affaires visées à l’art. 9 LBA et à l’art. 305<sup>ter</sup>, al. 2, CP[^27], ainsi que le résultat des clarifications visées à l’art. 6 LBA.
+- h. une description et une documentation aussi précises que possible des soupçons sur lesquels se base la communication, y compris les extraits de comptes et les pièces justificatives détaillées démontrant les transactions suspectes, d’éventuels liens avec d’autres relations d’affaires visées à l’art. 9 LBA et à l’art. 305<sup>ter</sup>, al. 2, CP[^39], ainsi que le résultat des clarifications visées à l’art. 6 LBA.
 
 <sup>1bis</sup>
 
-Les informations au sens de l’art. 2, let. a<sup>bis</sup>, doivent contenir par analogie les informations et documents visés à l’al. 1, let. a et c à g. Elles doivent également contenir:
+Les communications des intermédiaires financiers relatives à la rupture de la relation d’affaires effectuées en vertu de l’art. 9*b*, al. 3, LBA doivent contenir par analogie les informations et documents visés à l’al. 1, let. a et c à g. Elles doivent également contenir:[^40]
 
 - a. le numéro de référence attribué par le bureau à la communication initiale dans le cadre de laquelle la relation d’affaires désormais rompue a été signalée;
 - b. les pièces justificatives confirmant la rupture et la date de la rupture de la relation d’affaires;
-- c. la documentation du retrait d’importantes valeurs patrimoniales dans le cadre de la rupture de la relation d’affaires (*paper trail*).[^28]
+- c. la documentation du retrait d’importantes valeurs patrimoniales dans le cadre de la rupture de la relation d’affaires (*paper trail*).[^41]
 
-<sup>2</sup> Les communications au sens de l’art. 2, let. d, doivent contenir par analogie au moins les informations et documents visés à l’al. 1, let. a, c à e et h.[^29]
+<sup>2</sup> Les communications des négociants ou de leurs entreprises de révision effectuées en vertu des art. 9, al. 1<sup>bis</sup>, 11*a*, al. 1, ou 15, al. 5, LBA doivent contenir par analogie au moins les informations et documents visés à l’al. 1, let. a, c à e et h.[^42]
 
-<sup>3</sup> Si les personnes et les institutions qui effectuent une communication en vertu de l’art. 7, al. 1 et 2, LVP[^30] ne sont pas des intermédiaires financiers au sens de la LBA, leur communication doit contenir au moins les informations visées à l’al. 1, let. f, dans la mesure où elles leur sont connues.
+<sup>2bis</sup> Les communications des conseillers effectuées en vertu des art. 9, al. 1<sup>ter</sup>, et 11*a*LBA doivent contenir par analogie au moins les informations et documents visés à l’al. 1, let. a à e, g et h.[^43]
 
-###### Art. 3a[^31] Communication avec le bureau
+<sup>2ter</sup> Les communications des conseillers relatives à la rupture de la relation d’affaires effectuées en vertu de l’art. 9*b*, al. 3, LBA doivent contenir par analogie les informations et documents visés à l’al. 1, let. a, c à e et g. Elles doivent également contenir les informations visées à l’al. 1<sup>bis</sup>, let. a et b.[^44]
 
-<sup>1</sup> Le bureau met à disposition un système d’information pour communiquer avec lui.
+<sup>2quater</sup> Les communications des autorités, des organismes de surveillance ou des organismes d’autorégulation effectuées en vertu des art. 16, al. 1, ou 27, al. 4, LBA doivent contenir par analogie au moins les informations et documents visés à l’al. 1.[^45]
 
-<sup>2</sup> Celui qui utilise ce système pour communiquer avec le bureau doit s’y enregistrer préalablement.
+<sup>3</sup> Si les personnes et les institutions qui effectuent une communication en vertu de l’art. 7, al. 1 et 2, LVP[^46] ne sont pas des intermédiaires financiers au sens de la LBA, leur communication doit contenir au moins les informations visées à l’al. 1, let. f, dans la mesure où elles leur sont connues.
 
-<sup>3</sup> Celui qui ne transmet pas les communications par le système d’information doit utiliser le formulaire préétabli par le bureau et effectuer la transmission de manière sécurisée.
+###### Art. 3a[^47] Communication avec le bureau
 
-<sup>4</sup> Les informations et documents au sens de l’art. 3 doivent être transmis au bureau.[^32]
+<sup>1</sup> L’échange d’informations avec le bureau se fait au moyen du système d’information mis à disposition par ce dernier.
 
-###### Art. 4[^33] Enregistrement
+<sup>2</sup> Tous les utilisateurs du système d’information doivent s’y enregistrer préalablement.
 
-<sup>1</sup> Les communications et les autres informations transmises au bureau sont enregistrées dans le système d’information. Le bureau confirme la réception des communications après avoir reçu toutes les informations et tous les documents visés aux art. 3 et 3*a*. Le délai visé à l’art. 9*b*, al. 1, LBA court à compter de la date de réception indiquée sur l’accusé de réception.[^34]
+###### Art. 4[^48] Enregistrement
+
+<sup>1</sup> Les communications et les autres informations transmises au bureau sont enregistrées dans le système d’information. Le bureau confirme la réception des communications après avoir reçu toutes les informations et tous les documents visés à l’art. 3. Le délai visé à l’art. 9*b*, al. 1, LBA court à compter de la date de réception indiquée sur l’accusé de réception.[^49]
 
 <sup>2</sup> Si la communication indique plus d’un client, le bureau peut traiter séparément chacune des relations d’affaires mentionnées.
 
-<sup>3</sup> ...[^35]
+<sup>3</sup> ...[^50]
 
-<sup>4</sup> ...[^36]
+<sup>4</sup> ...[^51]
 
 ## Section 2 Analyse et recherches
 
-###### Art. 5[^37]
+###### Art. 5[^52]
 
-###### Art. 6 Recherche d’informations en vertu de la LOC[^38]
+###### Art. 6 Recherche d’informations en vertu de la LOC[^53]
 
 Pour accomplir ses tâches légales, le bureau peut se procurer des informations selon l’art. 3, let. a à e, LOC.
 
-###### Art. 7 Collaboration avec les autorités, les offices, les organismes de surveillance et les organismes d’autorégulation[^39]
+###### Art. 7 Collaboration avec les autorités, les organismes de surveillance et les organismes d’autorégulation[^54]
 
 <sup>1</sup>
 
-Le bureau peut exiger ou recevoir des autorités et des offices ainsi que des organismes de surveillance et des organismes d’autorégulation visés à l’art. 4, al. 1, LOC et aux art. 29, al. 1 à 2<sup>bis</sup>, et 29*b* LBA toutes les informations liées au blanchiment d’argent, aux infractions préalables au blanchiment d’argent, à la criminalité organisée ou au financement du terrorisme dont il a besoin pour accomplir les tâches que la loi lui assigne. Il peut notamment vérifier si:[^40]
+Le bureau peut demander aux autorités ainsi qu’aux organismes de surveillance et aux organismes d’autorégulation visés aux art. 29, al. 1 à 2<sup>bis</sup>, et 29*b* LBA toutes les informations liées au blanchiment d’argent, aux infractions préalables au blanchiment d’argent, à la criminalité organisée ou au financement du terrorisme dont il a besoin pour accomplir les tâches que la loi lui assigne ou recevoir de telles informations de leur part. L’échange avec le SECO visé à l’art. 29, al. 1<sup>bis</sup>, LBA est également possible aux fins de l’application de la LEmb[^55]. Le bureau peut notamment vérifier si:[^56]
 
 - a. la personne ou la société concernée fait ou a fait l’objet de poursuites judiciaires ou administratives;
 - b. la personne ou la société est connue des autorités policières;
-- c.[^41] la personne concernée par la communication a un domicile en Suisse et si elle est autorisée à y séjourner et à y exercer une activité lucrative;
-- d.[^42] l’intermédiaire financier qui effectue une communication est effectivement assujetti à la surveillance de la FINMA, de la CFMJ, de l’autorité intercantonale ou du bureau central;
-- e.[^43] l’intermédiaire financier qui effectue une communication est effectivement assujetti à la surveillance d’un organisme de surveillance ou d’autorégulation.
+- c.[^57] la personne concernée par la communication a un domicile en Suisse et si elle est autorisée à y séjourner et à y exercer une activité lucrative;
+- d.[^58] l’intermédiaire financier ou le conseiller qui effectue une communication est effectivement assujetti à la surveillance de la FINMA, de la CFMJ, de l’autorité intercantonale ou du bureau central;
+- e.[^59] l’intermédiaire financier ou le conseiller qui effectue une communication est effectivement assujetti à la surveillance d’un organisme de surveillance ou d’un organisme d’autorégulation.
 
-<sup>2</sup> L’échange d’informations a lieu oralement, sous forme électronique ou par écrit.[^44]
+<sup>2</sup> L’échange d’informations a lieu oralement, sous forme électronique ou par écrit.[^60]
 
-## Section 3 <br>Transmission d’informations à une autorité de poursuite pénale[^45]
+## Section 3 Transmission d’informations à une autorité de poursuite pénale[^61]
 
-###### Art. 8[^46] Dénonciation à une autorité de poursuite pénale
+###### Art. 8[^62] Dénonciation à une autorité de poursuite pénale
 
 <sup>1</sup> Sur la base de l’exploitation des informations récoltées, le bureau prend les mesures prévues à l’art. 23, al. 4, LBA. Les informations qu’il transmet à une autorité de poursuite pénale ne doivent contenir aucune indication relative à l’auteur de la communication ou à la personne ayant communiqué des informations.
 
 <sup>2</sup> Si, sur la base de nouveaux éléments, le bureau a des soupçons fondés, il peut transmettre à l’autorité de poursuite pénale les informations communiquées qu’il n’a jusqu’alors pas transmises en vertu de l’art. 23, al. 4, LBA.
 
-###### Art. 9 Information de l’intermédiaire financier
+###### Art. 9 Information de l’intermédiaire financier et du conseiller[^63]
 
-<sup>1</sup> Le bureau informe l’intermédiaire financier qu’il transmet les informations à l’autorité de poursuite pénale compétente conformément à l’art. 23, al. 5, LBA.[^47]
+<sup>1</sup> Le bureau informe l’intermédiaire financier ou le conseiller qu’il transmet les informations à l’autorité de poursuite pénale compétente conformément à l’art. 23, al. 5, LBA.[^64]
 
-<sup>2</sup> Si l’affaire est transmise à une autorité de poursuite pénale, toute information ultérieure de l’intermédiaire financier est soumise à l’autorisation préalable de celle‑ci.
+<sup>2</sup> Si l’affaire est transmise à une autorité de poursuite pénale, toute information ultérieure de l’intermédiaire financier ou du conseiller est soumise à l’autorisation préalable de celle-ci.[^65]
 
-<sup>3</sup> Si le bureau transmet les informations communiquées à une autorité de poursuite pénale conformément à l’art. 23, al. 4, LBA ou s’il reçoit une communication en vertu de l’art. 9, al. 1, let. c, LBA, il indique à l’intermédiaire financier la date d’échéance du blocage des avoirs fixée conformément à l’art. 10, al. 2, LBA.[^48]
+<sup>3</sup> Si le bureau transmet les informations communiquées à une autorité de poursuite pénale conformément à l’art. 23, al. 4, LBA ou s’il reçoit une communication en vertu de l’art. 9, al. 1, let. c, LBA, il indique à l’intermédiaire financier la date d’échéance du blocage des avoirs fixée conformément à l’art. 10, al. 2, LBA.[^66]
 
-###### Art. 10[^49] Information
+###### Art. 10[^67] Information
 
 <sup>1</sup>
 
@@ -173,41 +181,43 @@ Le bureau peut informer:
 
 - a. les intermédiaires financiers: des démarches entreprises sur la base de communications selon l’art. 2, let. a;
 - b. les organismes d’autorégulation: des démarches entreprises sur la base de communications selon l’art. 2, let. b;
-- c.[^50] la FINMA: des démarches entreprises sur la base de communications selon l’art. 2, let. c, ch. 1;
-- c<sup>bis</sup>.[^51] les organismes de surveillance: des démarches entreprises sur la base de communications selon l’art. 2, let. c, ch. 2;
-- d.[^52] la CFMJ: des démarches entreprises sur la base de communications selon l’art. 2, let. c, ch. 3;
-- e.[^53] l’autorité intercantonale: des démarches entreprises sur la base de communications selon l’art. 2, let. c, ch. 4;
-- f.[^54] le bureau central: des démarches entreprises sur la base de communications selon l’art. 2, let. c, ch. 5.[^55]
+- c.[^68] la FINMA: des démarches entreprises sur la base de communications selon l’art. 2, let. c, ch. 1;
+- c<sup>bis</sup>.[^69] les organismes de surveillance: des démarches entreprises sur la base de communications selon l’art. 2, let. c, ch. 2;
+- d.[^70] la CFMJ: des démarches entreprises sur la base de communications selon l’art. 2, let. c, ch. 3;
+- e.[^71] l’autorité intercantonale: des démarches entreprises sur la base de communications selon l’art. 2, let. c, ch. 4;
+- f.[^72] le bureau central: des démarches entreprises sur la base de communications selon l’art. 2, let. c, ch. 5;
+- g.[^73] le conseiller: des démarches entreprises sur la base de communications selon l’art. 2, let. d<sup>bis</sup>;
+- h.[^74] les autorités cantonales de surveillance visées à l’art. 22*b* LBA: des démarches entreprises sur la base de communications selon l’art. 2, let. d<sup>quater</sup>.[^75]
 
 <sup>2</sup>
 
-Lorsque le bureau constate qu’un intermédiaire financier n’a pas observé ses obligations de diligence, ses obligations en cas de soupçon de blanchiment d’argent ou ses obligations en matière de remise d’informations en vertu de l’art. 11*a* LBA, il peut, conformément à l’art. 29, al. 1, ou 29*b* LBA, transmettre spontanément à l’autorité de surveillance compétente, à l’organisme de surveillance compétent ou à l’organisme d’autorégulation compétent les informations suivantes:[^56]
+Lorsque le bureau constate qu’un intermédiaire financier ou un conseiller n’a pas observé ses obligations de diligence, ses obligations en cas de soupçon de blanchiment d’argent ou ses obligations en matière de remise d’informations en vertu de l’art. 11*a* LBA, il peut, conformément à l’art. 29, al. 1, ou 29*b* LBA, transmettre spontanément à l’autorité de surveillance compétente, à l’organisme de surveillance compétent ou à l’organisme d’autorégulation compétent les informations suivantes:[^76]
 
-- a.[^57] le nom de l’intermédiaire financier concerné;
-- b.[^58] ...
+- a.[^77] le nom de l’intermédiaire financier ou du conseiller concerné;
+- b.[^78] ...
 - c. les montants concernés;
 - d. la nature et le type de l’inobservation;
 - e. l’autorité de poursuite pénale saisie.
 
 <sup>3</sup> Il peut informer l’autorité de poursuite pénale compétente saisie.
 
-###### Art. 11[^59]
+###### Art. 11[^79]
 
 # Chapitre 3 Coopération
 
 ###### Art. 12 Autorités nationales
 
-<sup>1</sup> ...[^60]
+<sup>1</sup> ...[^80]
 
-<sup>2</sup> S’il apparaît qu’une autorité de poursuite pénale mène déjà une enquête contre des personnes mentionnées dans la demande, le bureau dirige en principe l’autorité requérante vers l’autorité suisse pour l’obtention de plus amples informations.[^61]
+<sup>2</sup> S’il apparaît qu’une autorité de poursuite pénale mène déjà une enquête contre des personnes mentionnées dans la demande, le bureau dirige en principe l’autorité requérante vers l’autorité suisse pour l’obtention de plus amples informations.[^81]
 
-###### Art. 13[^62] Autorités étrangères
+###### Art. 13[^82] Autorités étrangères
 
 <sup>1</sup>
 
 Lorsque les conditions énumérées à l’al. 2 sont remplies, le bureau peut échanger des données personnelles et des informations relatives à des soupçons de blanchiment d’argent, d’infractions préalables au blanchiment d’argent, de criminalité organisée ou de financement du terrorisme avec les autorités étrangères ci-après ou leur transmettre de telles données et informations de son propre chef, afin de les aider à accomplir leurs tâches légales:
 
-- a.[^63] autorités qui exécutent des tâches de poursuite pénale et de police, conformément à l’art. 13, al. 2, LOC;
+- a.[^83] autorités qui exécutent des tâches de poursuite pénale et de police, conformément à l’art. 13, al. 2, LOC;
 - b. autorités qui assument des tâches analogues à celles du bureau, pour autant que les conditions mentionnées à l’art. 30 LBA soient remplies.
 
 <sup>2</sup>
@@ -220,44 +230,51 @@ Les données personnelles et les informations visées à l’al. 1 peuvent être
 
 <sup>3</sup> Les art. 6, 7 et 12 s’appliquent par analogie au traitement des demandes des autorités étrangères.
 
-# Chapitre 4 Système d’information[^64]
+# Chapitre 4 Système d’information[^84]
 
 ###### Art. 14 But
 
-Le bureau utilise le système d’information pour:[^65]
+Le bureau utilise le système d’information pour:[^85]
 
 - a. accomplir les tâches d’information et de vérification prévues par la loi;
-- b.[^66] procéder aux vérifications dans les affaires de blanchiment d’argent, d’infractions préalables au blanchiment d’argent, de criminalité organisée et de financement du terrorisme*;*
-- c.[^67] collaborer avec les autorités pénales de la Confédération et des cantons;
-- d.[^68] collaborer avec les autorités étrangères conformément à l’art. 13;
-- e.[^69] collaborer avec la FINMA, la CFMJ, l’autorité intercantonale, le bureau central ainsi que les organismes de surveillance et les organismes d’autorégulation;
-- e<sup>bis</sup>.[^70] collaborer avec les autres autorités visées à l’art. 29, al. 2, LBA;
-- f.[^71] élaborer des analyses stratégiques sur la base de statistiques anonymisées.
+- b.[^86] procéder aux vérifications dans les affaires de blanchiment d’argent, d’infractions préalables au blanchiment d’argent, de criminalité organisée et de financement du terrorisme*;*
+- c.[^87] collaborer avec les autorités pénales de la Confédération et des cantons;
+- d.[^88] collaborer avec les autorités étrangères conformément à l’art. 13;
+- e.[^89] collaborer avec la FINMA, la CFMJ, l’autorité intercantonale, le bureau central, l’Office fédéral de la justice, en sa qualité d’autorité qui tient le registre de transparence en application de la loi du 26 septembre 2025 sur la transparence des personnes morales (LTPM)[^90], le Département fédéral des finances, en sa qualité d’autorité de contrôle au sens de la LTPM, le SECO ainsi que les organismes de surveillance et les organismes d’autorégulation;
+- e<sup>bis</sup>.[^91] collaborer avec les autres autorités visées à l’art. 29, al. 2, LBA;
+- f.[^92] élaborer des analyses stratégiques sur la base de statistiques anonymisées.
 
-###### Art. 15 Provenance des données
+###### Art. 15 Provenance des informations[^93]
 
-Les données du système d’information[^72] proviennent:
+Les données du système d’information[^94] proviennent:
 
-- a.[^73] des communications et des informations selon l’art. 2;
-- a<sup>bis</sup>.[^74] des informations selon l’art. 7;
+- a.[^95] des communications et des informations selon l’art. 2;
+- a<sup>bis</sup>.[^96] des informations selon l’art. 7;
 - b. des demandes d’entraide administrative et judiciaire selon les art. 12 et 13;
-- c.[^75] des annonces des autorités de police concernant des enquêtes effectuées avant l’ouverture d’une instruction;
-- d.[^76] des annonces des autorités pénales de la Confédération et des cantons selon l’art. 29*a* LBA;
-- d<sup>bis</sup>.[^77] des informations selon l’art. 29*b* LBA;
+- c.[^97] des annonces des autorités de police concernant des enquêtes effectuées avant l’ouverture d’une instruction;
+- d.[^98] des annonces des autorités pénales de la Confédération et des cantons selon l’art. 29*a* LBA;
+- d<sup>bis</sup>.[^99] des informations selon l’art. 29*b* LBA;
 - e. des annonces selon les art. 4 et 8, al. 1, LOC, pour autant qu’elles servent à remplir les tâches légales du bureau;
-- f.[^78] des listes de personnes et de sociétés annexées à des résolutions du Conseil de sécurité de l’ONU en rapport avec des soupçons de blanchiment d’argent, d’infractions préalables au blanchiment d’argent, de criminalité organisée ou de financement du terrorisme;
-- g.[^79] des listes de personnes et de sociétés soupçonnées par les autorités suisses de blanchir de l’argent, d’avoir commis des infractions préalables au blanchiment d’argent, d’appartenir à une organisation criminelle ou de financer le terrorisme;
+- f.[^100] des listes de personnes et de sociétés annexées à des résolutions du Conseil de sécurité de l’ONU en rapport avec des soupçons de blanchiment d’argent, d’infractions préalables au blanchiment d’argent, de criminalité organisée ou de financement du terrorisme;
+- g.[^101] des listes de personnes et de sociétés soupçonnées par les autorités suisses de blanchir de l’argent, d’avoir commis des infractions préalables au blanchiment d’argent, d’appartenir à une organisation criminelle ou de financer le terrorisme;
 - h. des résultats des propres recherches du bureau.
 
-###### Art. 16[^80] Données traitées
+###### Art. 16[^102] Données traitées
 
 <sup>1</sup>
 
-En matière de lutte contre le blanchiment d’argent, les infractions préalables au blanchiment d’argent, la criminalité organisée et le financement du terrorisme, les données traitées dans le système d’information concernent:[^81]
+En matière de lutte contre le blanchiment d’argent, les infractions préalables au blanchiment d’argent, la criminalité organisée et le financement du terrorisme, les données traitées dans le système d’information concernent:[^103]
 
-- a.[^82] les transactions financières effectuées pendant la période sur laquelle portent les soupçons;
-- b.[^83] les personnes et les sociétés soupçonnées d’avoir commis une des infractions mentionnées à l’art. 23, al. 4, LBA ou de préparer ou faciliter une telle infraction;
-- c.[^84] ...
+- a.[^104] les transactions financières effectuées pendant la période sur laquelle portent les soupçons;
+- b.[^105] les personnes et les sociétés soupçonnées d’avoir commis une des infractions mentionnées à l’art. 23, al. 4, LBA ou de préparer ou faciliter une telle infraction;
+- c.[^106] ...
+
+<sup>1bis</sup>
+
+En ce qui concerne l’application de la LBA et de la LEmb[^107], les données traitées dans le système d’information concernent:
+
+- a. les transactions financières effectuées pendant la période sur laquelle portent les soupçons;
+- b. les personnes et les sociétés soupçonnées d’avoir enfreint la LBA ou la LEmb.[^108]
 
 <sup>2</sup> Les tiers qui ne remplissent pas les conditions de l’al. 1 peuvent être enregistrés dans le système d’information dans la mesure où cela s’avère nécessaire à la réalisation des buts mentionnés à l’art. 14.
 
@@ -265,7 +282,7 @@ En matière de lutte contre le blanchiment d’argent, les infractions préalabl
 
 Lors de leur transmission, les données du système d’information doivent être chiffrées de bout en bout.
 
-###### Art. 18[^85] Fonctions
+###### Art. 18[^109] Fonctions
 
 <sup>1</sup>
 
@@ -273,9 +290,9 @@ Le système d’information sert à:
 
 - a.
   collecter, traiter et analyser:
-  - 1.[^86] des communications et des informations,
+  - 1.[^110] des communications et des informations,
   - 2. des informations d’homologues étrangers,
-  - 3. l’échange d’informations entre les autorités,
+  - 3.[^111] l’échange d’informations entre le bureau et les autorités, les organismes de surveillance et les organismes d’autorégulation,
   - 4. des transactions,
   - 5. des données relatives à des personnes physiques et morales,
   - 6. des regroupements thématiques,
@@ -293,12 +310,12 @@ Le système d’information sert à:
 
 La sécurité des données est régie par:
 
-- a.[^87] l’ordonnance du 31 août 2022 sur la protection des données[^88];
-- b.[^89] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^90].[^91]
+- a.[^112] l’ordonnance du 31 août 2022 sur la protection des données[^113];
+- b.[^114] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^115].[^116]
 
-<sup>2</sup> L’Office fédéral de la police (fedpol) fixe, dans un règlement sur le traitement des données, les mesures organisationnelles et techniques à prendre pour éviter le traitement non autorisé des données et pour assurer la journalisation automatique du traitement des données.[^92]
+<sup>2</sup> L’Office fédéral de la police (fedpol) fixe, dans un règlement sur le traitement des données, les mesures organisationnelles et techniques à prendre pour éviter le traitement non autorisé des données et pour assurer la journalisation automatique du traitement des données.[^117]
 
-###### Art. 20[^93] Accès au système d’information
+###### Art. 20[^118] Accès au système d’information
 
 <sup>1</sup>
 
@@ -309,16 +326,18 @@ Ont accès au système d’information au moyen d’une procédure d’appel:
 
 <sup>2</sup>
 
-Les autorités visées à l’art. 35, al. 2, LBA ont accès, au moyen de la procédure d’appel, aux données personnelles des personnes physiques et morales enregistrées dans le système, dans la mesure où elles ont besoin de cet accès pour l’un des buts suivants:
+Les autorités visées à l’art. 35, al. 2, let. a à f et h, LBA ont accès, au moyen de la procédure d’appel, aux informations concernant les personnes physiques et morales enregistrées dans le système, dans la mesure où elles ont besoin de cet accès pour l’un des buts suivants:[^119]
 
 - a. la lutte contre le blanchiment d’argent, les infractions préalables au blanchiment d’argent, la criminalité organisée ou le financement du terrorisme;
 - b. l’application de la LBA.
 
+<sup>2bis</sup> Le SECO a accès, au moyen de la procédure d’appel, aux informations concernant les personnes physiques et morales enregistrées dans le système, dans la mesure où il a besoin de cet accès pour l’application de la LBA et de la LEmb[^120].[^121]
+
 <sup>3</sup> Si la comparaison des données génère un résultat positif, les autorités visées à l’art. 35, al. 2, LBA peuvent demander au bureau de transmettre d’autres informations.
 
-###### Art. 21 et 22[^94]
+###### Art. 21 et 22[^122]
 
-# Chapitre 5[^95] Données statistiques, rapport annuel et analyses
+# Chapitre 5[^123] Données statistiques, rapport annuel et analyses
 
 ###### Art. 23
 
@@ -327,7 +346,7 @@ Les autorités visées à l’art. 35, al. 2, LBA ont accès, au moyen de la pro
 Pour exploiter les informations liées au blanchiment d’argent, aux infractions préalables au blanchiment d’argent, à la criminalité organisée et au financement du terrorisme, le bureau établit une statistique anonymisée:
 
 - a. des communications selon l’art. 2;
-- b.[^96] des demandes de renseignements émanant des autorités étrangères analogues au sens de l’art. 13;
+- b.[^124] des demandes de renseignements émanant des autorités étrangères analogues au sens de l’art. 13;
 - c. des suites données aux communications.
 
 <sup>2</sup>
@@ -344,21 +363,21 @@ La statistique contient les indications suivantes:
 
 ###### Art. 24 Contrôle
 
-Les données personnelles sont transmises sur requête aux autorités de surveillance de la Confédération et des cantons, ainsi qu’au Préposé fédéral à la protection des données et à la transparence[^97], pour l’exercice de leurs fonctions de contrôle.
+Les données personnelles sont transmises sur requête aux autorités de surveillance de la Confédération et des cantons, ainsi qu’au Préposé fédéral à la protection des données et à la transparence[^125], pour l’exercice de leurs fonctions de contrôle.
 
 ###### Art. 25 Communication des données
 
-<sup>1</sup> Lors de toute communication de données du système d’information, les destinataires doivent être informés de la fiabilité, de l’actualité et de l’exhaustivité des données communiquées.[^98] Ils ne peuvent les utiliser que dans le but en vue duquel elles leur ont été communiquées. Ils doivent être prévenus des restrictions d’utilisation des données et du fait que le bureau se réserve le droit d’exiger des informations sur l’utilisation qui en aura été faite.
+<sup>1</sup> Lors de toute communication de données du système d’information, les destinataires doivent être informés de la fiabilité, de l’actualité et de l’exhaustivité des données communiquées.[^126] Ils ne peuvent les utiliser que dans le but en vue duquel elles leur ont été communiquées. Ils doivent être prévenus des restrictions d’utilisation des données et du fait que le bureau se réserve le droit d’exiger des informations sur l’utilisation qui en aura été faite.
 
-<sup>2</sup> Si des informations sont transmises à des autorités nationales ou étrangères, à des organismes de surveillance ou à des organismes d’autorégulation, elles ne peuvent être utilisées que conformément aux restrictions fixées par le bureau et par le propriétaire des données. Le bureau indique systématiquement que les données transmises ne valent qu’à titre de renseignements et que leur transmission à d’autres autorités est subordonnée à son accord écrit.[^99]
+<sup>2</sup> Si des informations sont transmises à des autorités nationales ou étrangères, à des organismes de surveillance ou à des organismes d’autorégulation, elles ne peuvent être utilisées que conformément aux restrictions fixées par le bureau et par le propriétaire des données. Le bureau indique systématiquement que les données transmises ne valent qu’à titre de renseignements et que leur transmission à d’autres autorités est subordonnée à son accord écrit.[^127]
 
-###### Art. 26[^100] Restrictions concernant la communication de données
+###### Art. 26[^128] Restrictions concernant la communication de données
 
-<sup>1</sup> Lors de la communication de données du système d’information, les interdictions portant sur l’utilisation doivent être respectées. Si le bureau envisage de communiquer à leur État d’origine ou de provenance des données relatives à un requérant d’asile, un réfugié reconnu ou une personne à protéger résidant en Suisse, les conditions mentionnées à l’art. 2 de l’ordonnance 3 du 11 août 1999 sur l’asile[^101] s’appliquent. Le bureau ne peut communiquer à l’État d’origine ou de provenance des données concernant des personnes provisoirement admises que conformément aux conditions énoncées aux art. 16 et 17 de la loi fédérale du 25 septembre 2020 sur la protection des données[^102] et qu’après avoir consulté le Secrétariat d’État aux migrations.[^103]
+<sup>1</sup> Lors de la communication de données du système d’information, les interdictions portant sur l’utilisation doivent être respectées. Si le bureau envisage de communiquer à leur État d’origine ou de provenance des données relatives à un requérant d’asile, un réfugié reconnu ou une personne à protéger résidant en Suisse, les conditions mentionnées à l’art. 2 de l’ordonnance 3 du 11 août 1999 sur l’asile[^129] s’appliquent. Le bureau ne peut communiquer à l’État d’origine ou de provenance des données concernant des personnes provisoirement admises que conformément aux conditions énoncées aux art. 16 et 17 de la loi fédérale du 25 septembre 2020 sur la protection des données[^130] et qu’après avoir consulté le Secrétariat d’État aux migrations.[^131]
 
 <sup>2</sup> Le bureau refuse de communiquer des données du système d’information si des intérêts prépondérants, publics ou privés, s’y opposent.
 
-###### Art. 27[^104]
+###### Art. 27[^132]
 
 ###### Art. 28 Délai de conservation et effacement des données
 
@@ -368,19 +387,19 @@ Les données personnelles sont transmises sur requête aux autorités de surveil
 
 ###### Art. 29 Remise des données et des documents aux Archives fédérales
 
-La remise des données et des documents du bureau aux Archives fédérale est régie par la loi fédérale du 26 juin 1998 sur l’archivage[^105] et ses ordonnances d’exécution[^106].
+La remise des données et des documents du bureau aux Archives fédérale est régie par la loi fédérale du 26 juin 1998 sur l’archivage[^133] et ses ordonnances d’exécution[^134].
 
 # Chapitre 7 Dispositions finales
 
 ###### Art. 30 Abrogation du droit en vigueur
 
-L’ordonnance du 16 mars 1998 sur le Bureau de communication en matière de blanchiment d’argent[^107] est abrogée.
+L’ordonnance du 16 mars 1998 sur le Bureau de communication en matière de blanchiment d’argent[^135] est abrogée.
 
-###### Art. 30a[^108] Disposition transitoire relative à la modification du 27 novembre 2019
+###### Art. 30a[^136] Disposition transitoire relative à la modification du 27 novembre 2019
 
 Les informations figurant dans le système d’information GEWA communiquées au bureau en vertu de l’ancien droit sont transférées et traitées dans le nouveau système d’information.
 
-###### Art. 31[^109] Entrée en vigueur
+###### Art. 31[^137] Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2004.
 
@@ -395,7 +414,7 @@ Annexe 1
 - 1.1 Données de base
   - a. Numéro de la communication (numéro de système successif)
   - b. Numéro de l’affaire (numéro de système successif)
-  - c. Numéro de référence de l’intermédiaire financier ou du négociant
+  - c. Numéro de référence de l’intermédiaire financier, du négociant ou du conseiller
   - d. Date de la communication
   - e. Genre de communication
   - f. Canton
@@ -437,7 +456,9 @@ Annexe 1
   - i. Lieu de naissance/Lieu d’origine
   - j. Nationalité
   - k. Profession
+  - k<sup>bis</sup>. Numéro d’assurance sociale
   - l. Adresse e-mail
+  - l<sup>bis</sup>. Profils de médias sociaux
   - m. Date du décès
   - n. Type de numéro de téléphone
   - o. Type de raccordement téléphonique
@@ -481,6 +502,7 @@ Annexe 1
   - h. Canton dans lequel l’entreprise a été fondée
   - i. Société de domicile
   - j. Site Internet
+  - j<sup>bis</sup>. Adresse e-mail
   - k. Date de la liquidation
   - l. Commentaire
   - m. Type d’adresse
@@ -508,6 +530,7 @@ Annexe 1
   - h. Type de raccordement téléphonique
   - i. Indicatif
   - j. Numéro de téléphone
+  - j<sup>bis</sup>. Adresse e-mail
   - k. Type d’adresse
   - l. Adresse
   - m. Code postal
@@ -515,11 +538,12 @@ Annexe 1
   - o. Canton
   - p. Pays
 
-## 4 Données relatives à la gestion des intermédiaires financiers et des négociants
+## 4 Données relatives à la gestion des intermédiaires financiers, des négociants et des conseillers
 
 - 4.1 Informations concernant l’organisation
   - a. Nom
   - b. Numéro d’identification
+  - b<sup>bis</sup>. BIC / SWIFT
   - c. Date d’enregistrement
 - 4.2 Informations concernant l’utilisateur
   - a. Titre
@@ -532,6 +556,7 @@ Annexe 1
   - h. Type de raccordement téléphonique
   - i. Indicatif
   - j. Numéro de téléphone
+  - j<sup>bis</sup>. Adresse e-mail
   - k. Type d’adresse
   - l. Adresse
   - m. Code postal
@@ -546,7 +571,7 @@ Annexe 1
   - b. Lieu de la relation d’affaires
   - c. Canton de la relation d’affaires
 - 5.2 Informations concernant le compte
-  - a. Numéro de compte
+  - a. Numéro de compte / Adresse du portefeuille
   - b. IBAN
   - c. Numéro de client
   - d. Nom de compte
@@ -556,6 +581,7 @@ Annexe 1
   - h. Devise du compte
   - i. Solde du compte dans la devise du compte
   - j. Solde du compte en CHF
+  - j<sup>bis</sup>. Date du solde du compte
   - k. Date de l’ouverture du compte
   - l. Date de la fermeture du compte
 - 5.3 Informations concernant les transactions
@@ -564,6 +590,7 @@ Annexe 1
   - c. Type de transaction
   - d. Montant de la transaction en devise étrangère / CHF
   - e. Lieu de la transaction (seulement pour les transactions en espèces et les transactions par guichet automatique)
+  - e<sup>bis</sup>. Adresse IP, appareil utilisé pour la transaction et localisation géographique
   - f. Pays de la transaction
   - g. Devise de la transaction
   - h. Commentaire de la transaction
@@ -599,110 +626,138 @@ Annexe 2
 
 [^1]: RS 955.0
 [^2]: RS 360
-[^3]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^3]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3497).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^6]: RS 935.51
-[^7]: Introduit par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^8]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^11]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-[^12]: Introduite par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1943).
-[^13]: RS 196.1
-[^14]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3497).
-[^15]: Nouvelle teneur selon l’annexe ch. 10 de l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3497).
-[^17]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-[^18]: RS 311.0
-[^19]: Introduite par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^20]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^21]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^22]: Introduite par le ch. I de l’O du 25 mai 2016 (RO 2016 1943). Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^23]: RS 196.1
-[^24]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^25]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^26]: RS 956.1
-[^27]: RS 311.0
-[^28]: Introduit par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^29]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^30]: RS 196.1
-[^31]: Introduit par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^32]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^33]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-[^34]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^35]: Abrogé par l’annexe ch. 6 de l’O du 31 août 2022, avec effet au 1er janv. 2023 (RO 2022 552).
-[^36]: Abrogé par le ch. I de l’O du 27 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4701).
-[^37]: Abrogé par le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4943).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3497).
-[^39]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^40]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^41]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-[^42]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^43]: Introduite par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3497).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^47]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^48]: Introduit par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^49]: Nouvelle teneur selon l’annexe ch. 10 de l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^51]: Introduite par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^53]: Introduite par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^54]: Introduite par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^55]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-[^56]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^57]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^58]: Abrogée par l’annexe ch. 6 de l’O du 31 août 2022, avec effet au 1er janv. 2023 (RO 2022 552).
-[^59]: Abrogé par l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, avec effet au 1er janv. 2016 (RO 2015 4819).
-[^60]: Abrogé par l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, avec effet au 1er janv. 2016 (RO 2015 4819).
+[^5]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^7]: RS 935.51
+[^8]: Introduit par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^9]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^10]: Introduit par l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^11]: Introduit par l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^13]: Introduite par l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^14]: RS 946.231
+[^15]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^16]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^17]: Introduite par le ch. I de l’O du 25 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1943).
+[^18]: RS 196.1
+[^19]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3497).
+[^20]: Nouvelle teneur selon l’annexe ch. 10 de l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+[^21]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3497).
+[^23]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^24]: RS 311.0
+[^25]: Introduite par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^26]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^27]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^28]: Introduite par l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^29]: Introduite par l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^30]: Introduite par l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^31]: Introduite par le ch. I de l’O du 25 mai 2016 (RO 2016 1943). Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^32]: RS 196.1
+[^33]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^34]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^35]: RS 311.0
+[^36]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^37]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^38]: RS 956.1
+[^39]: RS 311.0
+[^40]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^41]: Introduit par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^42]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^43]: Introduit par l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^44]: Introduit par l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^45]: Introduit par l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^46]: RS 196.1
+[^47]: Introduit par le ch. I de l’O du 27 nov. 2019 (RO 2019 4701). Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^48]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^49]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^50]: Abrogé par l’annexe ch. 6 de l’O du 31 août 2022, avec effet au 1er janv. 2023 (RO 2022 552).
+[^51]: Abrogé par le ch. I de l’O du 27 nov. 2019, avec effet au 1er janv. 2020 (RO 2019 4701).
+[^52]: Abrogé par le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, avec effet au 5 déc. 2008 (RO 2008 4943).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3497).
+[^54]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^55]: RS 946.231
+[^56]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^57]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^58]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^59]: Introduite par l’annexe ch. 6 de l’O du 31 août 2022 (RO 2022 552). Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3497).
 [^61]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^62]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-[^63]: Nouvelle teneur selon l’annexe 2 ch. II 136 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^66]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-[^67]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^68]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^69]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^70]: Introduite par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^71]: Introduite par l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-[^72]: Nouvelle expression selon le ch. I al. 2 de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701). Il a été tenu compte de cette mod. dans tout le texte.
-[^73]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3497).
-[^74]: Introduite par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^75]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3497).
-[^76]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^77]: Introduite par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^78]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-[^79]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-[^80]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^63]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^64]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^65]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^66]: Introduit par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^67]: Nouvelle teneur selon l’annexe ch. 10 de l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^69]: Introduite par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^71]: Introduite par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^72]: Introduite par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^73]: Introduite par l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^74]: Introduite par l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^75]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^76]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^77]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^78]: Abrogée par l’annexe ch. 6 de l’O du 31 août 2022, avec effet au 1er janv. 2023 (RO 2022 552).
+[^79]: Abrogé par l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, avec effet au 1er janv. 2016 (RO 2015 4819).
+[^80]: Abrogé par l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, avec effet au 1er janv. 2016 (RO 2015 4819).
 [^81]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^82]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^83]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^84]: Abrogée par l’annexe ch. 6 de l’O du 31 août 2022, avec effet au 1er janv. 2023 (RO 2022 552).
+[^82]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^83]: Nouvelle teneur selon l’annexe 2 ch. II 136 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^84]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
 [^85]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^86]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^87]: Nouvelle teneur selon l’annexe 2 ch. II 136 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^88]: RS 235.11
-[^89]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
-[^90]: RS 128.1
-[^91]: Nouvelle teneur selon l’annexe ch. 38 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^92]: Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
-[^93]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^94]: Abrogés par l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, avec effet au 1er janv. 2016 (RO 2015 4819).
-[^95]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
-[^96]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^97]: La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^98]: Nouvelle teneur selon l’annexe 2 ch. II 136 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^99]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
-[^100]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^101]: RS 142.314
-[^102]: RS 235.1
-[^103]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 136 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^104]: Abrogé par le ch. I de l’O du 16 oct. 2013, avec effet au 1er nov. 2013 (RO 2013 3497).
-[^105]: RS 152.1
-[^106]: RS 152.11, 152.12, 152.13, 152.21
-[^107]: [RO 1998 905, 2000 1369 art. 30 ch. 2, 2002 96 art. 30 111 art. 19 ch. 2 4362, 2003 3687 annexe ch. II 6]
-[^108]: Introduit par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
-[^109]: Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
+[^86]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^87]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^88]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^89]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^90]: RS 955.3
+[^91]: Introduite par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^92]: Introduite par l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^93]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^94]: Nouvelle expression selon le ch. I al. 2 de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701). Il a été tenu compte de cette mod. dans tout le texte.
+[^95]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3497).
+[^96]: Introduite par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^97]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3497).
+[^98]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^99]: Introduite par l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^100]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^101]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^102]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^103]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^104]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^105]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^106]: Abrogée par l’annexe ch. 6 de l’O du 31 août 2022, avec effet au 1er janv. 2023 (RO 2022 552).
+[^107]: RS 946.231
+[^108]: Introduit par l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^109]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^110]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^111]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^112]: Nouvelle teneur selon l’annexe 2 ch. II 136 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^113]: RS 235.11
+[^114]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^115]: RS 128.1
+[^116]: Nouvelle teneur selon l’annexe ch. 38 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^117]: Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
+[^118]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^119]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^120]: RS 946.231
+[^121]: Introduit par l’annexe ch. 7 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^122]: Abrogés par l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, avec effet au 1er janv. 2016 (RO 2015 4819).
+[^123]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
+[^124]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^125]: La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^126]: Nouvelle teneur selon l’annexe 2 ch. II 136 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^127]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
+[^128]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^129]: RS 142.314
+[^130]: RS 235.1
+[^131]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 136 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^132]: Abrogé par le ch. I de l’O du 16 oct. 2013, avec effet au 1er nov. 2013 (RO 2013 3497).
+[^133]: RS 152.1
+[^134]: RS 152.11, 152.12, 152.13, 152.21
+[^135]: [RO 1998 905, 2000 1369 art. 30 ch. 2, 2002 96 art. 30 111 art. 19 ch. 2 4362, 2003 3687 annexe ch. II 6]
+[^136]: Introduit par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
+[^137]: Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
