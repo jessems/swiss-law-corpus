@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Tierseuchenverordnung"
 lang: "fr"
-version: "2022-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.11/versions/7832/show_as_json"
+version: "2026-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.11/versions/8681/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les épizooties
 
 (OEpiz)
 
-du 08.04.2014 (version entrée en vigueur le 01.12.2022)
+du 08.04.2014 (version entrée en vigueur le 01.10.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -353,7 +353,7 @@ Arrête:
 
 <sup>1</sup> En cas d'engagement de l'équipe d'intervention, le ou la vétérinaire cantonal-e peut faire appel aux autres unités administratives de l'Etat, aux préfectures, aux communes et aux vétérinaires non officiels pour intervenir sur le site du foyer de l'épizootie ou à la limite de la zone de protection.
 
-###### Art. 37 Collaboration avec l'équipe d'intervention – Conduite en situation extraordinaire
+###### Art. 37 Collaboration avec l'équipe d'intervention – Conduite en situation particulière et extraordinaire
 
 <sup>1</sup> En présence d'un événement épizootique qui ne peut plus être contenu par le Service avec ses propres moyens et les renforts des autres unités administratives de l'Etat, le ou la vétérinaire cantonal-e informe le ou la chef-fe de l'OCC.
 
@@ -451,6 +451,7 @@ Arrête:
 | 08.11.2022 | Art. 12 | titre modifié | 01.12.2022 | 2022_113 |
 | 08.11.2022 | Art. 12 al. 1 | modifié | 01.12.2022 | 2022_113 |
 | 08.11.2022 | Art. 14 al. 1 | modifié | 01.12.2022 | 2022_113 |
+| 29.09.2026 | Art. 37 | titre modifié | 01.10.2026 | 2026_071 |
 
 # Tableau des modifications – Par article
 
@@ -466,5 +467,6 @@ Arrête:
 | Art. 14 al. 1 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
 | Art. 20 al. 1 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 35 | modifié | 19.08.2014 | 01.09.2014 | 2014_064 |
+| Art. 37 | titre modifié | 29.09.2026 | 01.10.2026 | 2026_071 |
 | Section 8 | modifié | 19.08.2014 | 01.09.2014 | 2014_064 |
 | Art. 38 | modifié | 19.08.2014 | 01.09.2014 | 2014_064 |
