@@ -3,412 +3,285 @@ jurisdiction: "ZH"
 number: "414.253.711"
 title: "Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/242056/de"
+version: "2026-10-01"
+source: "https://zh.odat.ch/cc/414.253.711-134.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23663"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Bachelorstudiengänge School of Engineering – ZHAW
+Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften
 
-414.253.711
+(vom 25. März 2010)[^1]
 
-Studienordnung
-für die Bachelorstudiengänge des Departements
-Technik und Informatik (School of Engineering)
-an der Zürcher Hochschule für Angewandte
-Wissenschaften
-(vom 25. März 2010)1
 Die Hochschulleitung,
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20082,
+
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^2],
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1. Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
-Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der
-Zürcher Hochschule für Angewandte Wissenschaften vom 29. Januar
-2008 (RPO)2 die Bachelorstudiengänge des Departements Technik und
-Informatik (School of Engineering), die in Vertiefungen durchgeführt
-werden können19:
-a.9 Aviatik
-b. Data Science
-c.5 Elektrotechnik
-d.3 Energie- und Umwelttechnik
-e. Informatik
-f.11 Maschinentechnik
-g.18 Medizininformatik
-h.13 Systemtechnik mit Vertiefung in
-– Robotik und Mechatronik
-– Medizintechnik
-i.22 Mobility Science,
-j.11 Wirtschaftsingenieurwesen mit Vertiefung in
-– Wirtschaftsmathematik
-– Industrial Engineering
-– Data & Service Engineering
-1. 7. 24 - 125
-
-1
-
-414.253.711
-
-Bachelorstudiengänge School of Engineering – ZHAW
-
-Anhang
-
-§ 2. Einzelheiten zu den Studiengängen, insbesondere zu den zu
-belegenden Modulen, werden im Anhang geregelt.
-
-Voll- und Teilzeitstudium
-
-§ 3.15 Die Bachelorstudiengänge können als Vollzeitstudium und
-als Teilzeitstudium geführt werden. Ein Wechsel vom Teilzeit- zum Vollzeitstudium und umgekehrt ist auf Antrag der oder des Studierenden
-an die Studiengangleitung möglich.
-
-Anrechnung
-von ECTSCredits
-
-§ 4. 1 An der ZHAW oder andernorts erworbene ECTS-Credits
-werden in der Regel während fünf Jahren ab dem Semester ihres Erwerbs angerechnet.
-2 Die Studiengangleitung entscheidet über Ausnahmen.
-
-Endgültige
-Abweisung an
-einer anderen
-Hochschule
-
-§ 4 a.14 Studierende, die an einer anderen Fachhochschule in einem
-Studiengang endgültig abgewiesen wurden, werden nicht in den gleichen
-Studiengang an der School of Engineering aufgenommen.
-
-B. Zulassung zum Studium
-Aufnahmeprüfung
-
-§ 5. 1 Nicht prüfungsfrei zugelassene Studienanwärterinnen und
--anwärter müssen eine Aufnahmeprüfung ablegen. Die Aufnahmeprüfung steht nur Studienanwärterinnen und -anwärtern offen, welche die
-Studienberechtigung nicht über die Ausbildungswege der Berufsmaturität, Fachmaturität oder gymnasialen Maturität erwerben können.7
-2 Die Einzelheiten zur Aufnahmeprüfung werden im Anhang geregelt.
-3 Über die Anerkennung von anderen Aufnahmeprüfungen entscheidet die Studienleitung.
-
-C. Assessmentstufe
-Umfang
-
-§ 6. Die Module der Assessmentstufe werden im Regelstudium
-im Vollzeitstudium in den ersten zwei Semestern und im Teilzeitstudium in den ersten vier Semestern besucht.
-
-Abschluss
-
-§ 7.11 Die Assessmentstufe bildet zwei Modulgruppen. Die Assessmentstufe ist bestanden, wenn beide Modulgruppen bestanden sind.
-
-2
-
-Bachelorstudiengänge School of Engineering – ZHAW
-
-414.253.711
-
-D. Hauptstudium
-§ 8.11 Module des Hauptstudiums dürfen erst dann belegt werden, Besuch von
-wenn das Assessment bestanden ist. Ausgenommen sind die Module aus Modulen des
-der Modulkategorie «Kontextmodule» sowie für Teilzeitstudierende Hauptstudiums
-die im Anhang aufgeführten Module.
-§ 9.16
-
-E. Prüfungen und andere Leistungsnachweise
-§ 10. Ist ein Modul nicht bestanden, müssen alle Leistungsnach- Wiederholung
-weise des Moduls wiederholt werden.
-§ 11.11 1 Mündliche Prüfungen (einschliesslich Verteidigung der Ba- Expertinnen
-chelorarbeit) werden unter Beizug einer Expertin oder eines Experten und Experten
-abgenommen. Die Expertinnen und Experten werden von der Studiengangleitung eingesetzt.
-2 Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden.
-3 Kommt keine Einigung zustande, steht der Stichentscheid der
-oder dem prüfenden Dozierenden zu.
-§ 12. Mit der Bachelorarbeit kann frühestens nach erfolgreich Bachelorarbeit
-abgeschlossener Projektarbeit gemäss Anhang sowie Erreichen von
-mindestens 130 ECTS-Credits begonnen werden.
-§ 13. Die Kursnoten werden auf halbe Noten gerundet.
-
-Rundung
-von Kursnoten
-
-F. Studienabschluss und Bachelordiplom
-§ 14. Das Bachelorstudium ist bestanden, wenn
-Bestehensa. alle Pflicht- und die erforderlichen Wahlpflichtmodule gemäss An- voraussetzungen
-hang bestanden sind und
-b. aus den Modulen gemäss Anhang mindestens 180 ECTS-Credits
-erworben wurden und
-c. mindestens 60 ECTS-Credits im Hauptstudium an der School of
-Engineering, im gewählten Studiengang, erreicht wurden.
-
-1. 7. 24 - 125
-
-3
-
-414.253.711
-
-Bachelorstudiengänge School of Engineering – ZHAW
-
-Abschlussnote
-a. Allgemein
-
-§ 15.20 Die Abschlussnote errechnet sich aus den Noten der gemäss
-Anhang relevanten Pflicht- und Wahlpflichtmodule. Die Module werden nach ECTS-Credits gewichtet.
-
-ECTS-Credits
-aus Wahlpflichtmodulen20
-
-§ 15 a.14 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
-2 Im Anhang wird geregelt,
-a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
-b. wie die Studierenden bei der Wahl der Module bestimmen, welche
-Wahlpflichtmodule überzählig sind.
-3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
-
-Titel
-
-§ 16. Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen: Bachelor of Science ZHAW in17
-a.9 Aviatik,
-b. Data Science,
-c.5 Elektrotechnik,
-d.3 Energie- und Umwelttechnik,
-e. Informatik,
-f.11 Maschinentechnik,
-g.18 Medizininformatik,
-h.13 Systemtechnik mit Vertiefung in [Robotik und Mechatronik oder
-Medizintechnik],
-i.22 Mobility Science,
-j.11 Wirtschaftsingenieurwesen mit Vertiefung in [Wirtschaftsmathematik, Industrial Engineering oder Data & Service Engineering].
-
-G. Übergangsbestimmungen
-Allgemein
-
-§ 17. Studierende, die ihr Studium vor dem Herbstsemester 2010/
-2011 aufgenommen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
-
-Studierende
-im Assessment
-(Studien- und
-Prüfungsordnung 2006)
-
-§ 18. 1 Studierende im Vollzeitstudium, die im Herbstsemester
-2010/2011 das Assessment einmal nicht bestanden haben, wiederholen
-das Assessment nach dieser Studienordnung.
-2 Studierende im Teilzeitstudium, die im Herbstsemester 2009/2010
-das Assessment begonnen haben, werden in diese Studienordnung
-übergeführt.
-
-4
-
-Bachelorstudiengänge School of Engineering – ZHAW
-
-414.253.711
-
-3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter
-Leistungen.
-
-§ 19. 1 Studierende, die im Herbstsemester 2010/2011 das Haupt- Studierende im
-studium begonnen oder bereits einen Teil des Hauptstudiums abgelegt Hauptstudium
-und
-haben, setzen das Studium nach der Studien- und Prüfungsordnung (StudienPrüfungsordder Zürcher Hochschule Winterthur vom 8. Juni 2006 fort.
-nung 2006)
-2 Studierende, die bis Ende Frühlingssemester 2013 das Studium
-nicht abgeschlossen haben, werden für das weitere Studium dieser Studienordnung unterstellt.
-3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter
-Leistungen.
-§ 20. 1 Studierende im Vollzeitstudium Verkehrssysteme, die im Studierende im
-Herbstsemester 2010/2011 das Assessment einmal nicht bestanden Assessment des
-Bachelorstudienhaben, wiederholen das Assessment nach dieser Studienordnung.
-gangs Verkehrs2 Studierende im Teilzeitstudium Verkehrssysteme, die im Herbst- systeme (Stusemester 2009/2010 das Assessment begonnen haben, werden in diese dienordnung für
-den BachelorStudienordnung übergeführt.
-studiengang
-3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter Verkehrssysteme vom
-Leistungen.
-4. Juni 2009)
-
-§ 21. 1 Studierende, die im Herbstsemester 2010/2011 das Haupt- Studierende im
-studium Verkehrssysteme beginnen, setzen das Studium nach der Stu- Hauptstudium
-Bachelordienordnung für den Bachelorstudiengang Verkehrssysteme an der des
-studiengangs
-Zürcher Hochschule für Angewandte Wissenschaften vom 4. Juni 2009 Verkehrssysteme
-fort.
-2 Studierende, die bis Ende Frühlingssemester 2013 das Studium
-Verkehrssysteme nicht abgeschlossen haben, werden für das weitere
-Studium dieser Studienordnung unterstellt.
-3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter
-Leistungen.
-
-H. Schlussbestimmungen
-§ 22. Diese Studienordnung tritt nach der Genehmigung durch Genehmigung
-den Fachhochschulrat am 1. Juni 2010 in Kraft. Sie ersetzt die Studien- und
-und Prüfungsordnung für Bachelorstudiengänge der Zürcher Hoch- Inkrafttreten
-schule Winterthur vom 8. Juni 2006 und die Studienordnung für den
-Bachelorstudiengang Verkehrssysteme an der Zürcher Hochschule für
-Angewandte Wissenschaften vom 4. Juni 2009.
-
-1. 7. 24 - 125
-
-5
-
-414.253.711
-
-Bachelorstudiengänge School of Engineering – ZHAW
-
-I. Übergangsbestimmungen zur Änderung vom 18. Oktober 20124
-Übergangsbestimmungen
-
-§ 23.4 1 Studierende, die ihr Studium vor dem Herbstsemester
-2013/2014 aufgenommen haben, setzen dieses nach den Studienmodellen und Vertiefungen gemäss der vor der Änderung vom 18. Oktober
-2012 geltenden Regelung fort.
-2 Studierende im Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2013/2014 aufgenommen haben und infolge Verzögerungen
-in einen Bachelorstudiengang übertreten, in welchem kein Teilzeitstudium mehr angeboten wird, besuchen die zu repetierenden Module
-mit den Vollzeitstudierenden.
-
-J. Übergangsbestimmungen zur Änderung vom 30. Oktober 20148
-Studiengang
-Aviatik
-
-§ 24.8 Studierende im Studiengang Aviatik, die im Herbstsemester 2014/2015 das Hauptstudium begonnen oder bereits einen Teil des
-Hauptstudiums abgelegt haben, schliessen ihr Studium in der von ihnen
-gewählten Vertiefung mit dem Titel «Bachelor of Science ZFH in Aviatik mit Vertiefung in [Operation & Management oder Technics & Engineering]» ab.
-
-Studiengang
-Verkehrssysteme
-
-§ 25.8 Studierende im Studiengang Verkehrssysteme, die ihr Studium vor dem Herbstsemester 2015/2016 aufgenommen haben, schliessen es mit den Vertiefungen gemäss der vor der Änderung vom 30. Oktober 2014 geltenden Regelung ab. Ausgenommen sind jene Studierenden,
-die infolge Verzögerungen in einen Bachelorstudiengang übertreten,
-in dem keine Vertiefungen mehr angeboten werden.
-
-K. Übergangsbestimmungen zur Änderung vom 23. August 201810
-§ 26.10 1 Es gelten folgende Übergangsbestimmungen:
-a. Studierende im Studiengang Maschinentechnik, die ihr Studium vor
-dem Herbstsemester 2019/2020 aufgenommen haben, schliessen ihr
-Studium mit den Vertiefungen gemäss der vor der Änderung vom
-23. August 2018 geltenden Regelung ab. Ausgenommen sind jene
-Studierenden, die infolge Verzögerungen in einen Bachelorstudiengang übertreten, in dem keine Vertiefungen mehr angeboten werden.
-
-6
-
-Bachelorstudiengänge School of Engineering – ZHAW
-
-414.253.711
-
-b. Studierende im Studiengang Wirtschaftsingenieurwesen mit Vertiefung in «Service Engineering und Marketing», die ihr Studium
-vor dem Herbstsemester 2019/2020 aufgenommen haben, schliessen ihr Studium mit der Vertiefung gemäss der vor der Änderung
-vom 23. August 2018 geltenden Regelung ab. Ausgenommen sind
-jene Studierenden, die infolge Verzögerungen in die Vertiefung
-«Data & Service Engineering» übertreten.
-c. Studierende im Vollzeitstudium, die ihr Studium auf Herbstsemester 2018/2019 aufgenommen haben sowie Studierende im Teilzeitstudium, die ihr Studium auf Herbstsemester 2017/2018 aufgenommen
-haben und auf Ende Frühlingssemester 2019 nicht ins Hauptstudium übertreten, werden der Regelung gemäss der Änderung vom
-23. August 2018 unterstellt.
-d. Studierende im Teilzeitstudium, die ihr Studium auf Herbstsemester 2018/2019 aufgenommen haben und auf Ende Frühlingssemester 2020 nicht ins Hauptstudium übertreten, werden der Regelung
-gemäss der Änderung vom 23. August 2018 unterstellt.
-2 Im Übrigen gilt die Studienordnung gemäss der Änderung vom
-23. August 2018.
-
-L. Übergangsbestimmung zur Änderung vom 22. August 201912
-§ 27.12 1 Studierende im Studiengang Systemtechnik, die ihr Studium vor dem Herbstsemester 2019/2020 aufgenommen haben, schliessen ihr Studium mit den Vertiefungen gemäss der vor der Änderung vom
-22. August 2019 geltenden Regelung ab. Ausgenommen sind jene Studierenden, die infolge Verzögerungen in die Vertiefung «Robotik und
-Mechatronik» übertreten.
-2 Studierende im Studiengang Systemtechnik, die ihr Studium im
-Herbstsemester 2019/2020 aufgenommen haben, schliessen ihr Studium
-mit den Vertiefungen gemäss der nach der Änderung vom 22. August
-2019 geltenden Regelung ab.
-3 Im Übrigen gilt mit Ausnahme der in den §§ 23–26 festgelegten
-Regelungen zu den Vertiefungstiteln die Studienordnung gemäss Änderung vom 22. August 2019.
-
-1. 7. 24 - 125
-
-7
-
-414.253.711
-
-Bachelorstudiengänge School of Engineering – ZHAW
-
-M. Übergangsbestimmungen zur Änderung vom 11. Mai 202321
-Altrechtlicher
-Studiengang
-Verkehrssysteme
-
-§ 28.21 1 Studierende im Vollzeitstudium im Studiengang Verkehrssysteme, die ihr Studium vor dem Herbstsemester 2024/2025 aufgenommen und bis Ende Frühlingssemester 2027 nicht abgeschlossen haben,
-werden der Regelung gemäss der Änderung vom 11. Mai 2023 unterstellt.
-2 Studierende im Teilzeitstudium im Studiengang Verkehrssysteme,
-die ihr Studium vor dem Herbstsemester 2024/2025 aufgenommen und
-bis Ende Frühlingssemester 2028 nicht abgeschlossen haben, werden
-der Regelung gemäss der Änderung vom 11. Mai 2023 unterstellt.
-
-1
-
-OS 65, 246. Vom Fachhochschulrat genehmigt am 20. April 2010.
-LS 414.252.3.
-3 Eingefügt durch B vom 5. Juli 2012 (OS 67, 494; ABl 2012-09-07). In Kraft seit
-1. September 2012.
-4 Eingefügt durch B vom 18. Oktober 2012 (OS 68, 91; ABl 2012-12-21). In
-Kraft seit 1. September 2013.
-5 Fassung gemäss B vom 18. Oktober 2012 (OS 68, 91; ABl 2012-12-21). In Kraft
-seit 1. September 2013.
-6 Eingefügt durch B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft
-seit 1. September 2013.
-7 Fassung gemäss B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft
-seit 1. September 2013.
-8 Eingefügt durch B vom 30. Oktober 2014 (OS 70, 15; ABl 2014-12-19). In Kraft
-seit 1. April 2015.
-9 Fassung gemäss B vom 30. Oktober 2014 (OS 70, 15; ABl 2014-12-19). In Kraft
-seit 1. April 2015.
-10 Eingefügt durch B vom 23. August 2018 (OS 74, 33; ABl 2018-12-07). In Kraft
-seit 1. Februar 2019.
-11 Fassung gemäss B vom 23. August 2018 (OS 74, 33; ABl 2018-12-07). In Kraft
-seit 1. Februar 2019.
-12 Eingefügt durch B vom 22. August 2019 (OS 74, 566; ABl 2019-10-11). In Kraft
-seit 1. Dezember 2019.
-13 Fassung gemäss B vom 22. August 2019 (OS 74, 566; ABl 2019-10-11). In Kraft
-seit 1. Dezember 2019.
-14 Eingefügt durch B vom 4. Juni 2020 (OS 75, 442; ABl 2020-07-17). In Kraft seit
-1. Oktober 2020.
-2
-
-8
-
-Bachelorstudiengänge School of Engineering – ZHAW
-
-414.253.711
-
-15
-
-Fassung gemäss B vom 4. Juni 2020 (OS 75, 442; ABl 2020-07-17). In Kraft seit
-1. Oktober 2020.
-16 Aufgehoben durch B vom 4. Juni 2020 (OS 75, 442; ABl 2020-07-17). In Kraft
-seit 1. Oktober 2020.
-17 Fassung gemäss B vom 2. Juni 2022 (OS 77, 512; ABl 2022-08-19). In Kraft seit
-1. Januar 2023.
-18 Eingefügt durch B vom 1. September 2022 (OS 77, 569; ABl 2022-10-28). In Kraft
-seit 1. Januar 2023.
-19 Fassung gemäss B vom 1. September 2022 (OS 77, 569; ABl 2022-10-28). In Kraft
-seit 1. Januar 2023.
-20 Fassung gemäss B vom 1. September 2022 (OS 77, 569; ABl 2022-10-28). In Kraft
-seit 1. April 2023.
-21 Eingefügt durch B vom 11. Mai 2023 (OS 78, 308; ABl 2023-06-16). In Kraft
-seit 1. August 2024.
-22 Fassung gemäss B vom 11. Mai 2023 (OS 78, 308; ABl 2023-06-16). In Kraft
-seit 1. August 2024.
-1. 7. 24 - 125
-
-9
-
-414.253.711
-
-Bachelorstudiengänge School of Engineering – ZHAW
-
-Anhang22
-zur Studienordnung für die Bachelorstudiengänge
-des Departements Technik und Informatik
-(School of Engineering) an der Zürcher Hochschule
-für Angewandte Wissenschaften
-Der Anhang zur Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der
-Zürcher Hochschule für Angewandte Wissenschaften wird weder in
-die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+# A. Allgemeine Bestimmungen
+
+###### § 1 Gegenstand
+
+Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften vom 29. Januar 2008 (RPO)[^2] die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering), die in Vertiefungen durchgeführt werden können[^3]:
+
+- a. [^4] Aviatik
+- b. Data Science
+- c. [^5] Elektrotechnik
+- d. [^6] Energie- und Umwelttechnik
+- e. [^7] Informatik ohne Vertiefung oder wahlweise mit Vertiefung in
+  - Artificial Intelligence
+  - Cybersecurity
+  - Software Engineering
+- f. [^8] Maschinentechnik
+- g. [^9] Medizininformatik
+- h. [^10] Systemtechnik mit Vertiefung in
+  - Robotik und Mechatronik
+  - Medizintechnik
+- i. [^11] Mobility Science,
+- j. [^8] Wirtschaftsingenieurwesen mit Vertiefung in
+  - Wirtschaftsmathematik
+  - Industrial Engineering
+  - Data & Service Engineering
+
+###### § 2 Anhang
+
+Einzelheiten zu den Studiengängen, insbesondere zu den zu belegenden Modulen, werden im Anhang geregelt.
+
+###### § 3[^12] Voll- und Teilzeitstudium
+
+Die Bachelorstudiengänge können als Vollzeitstudium und als Teilzeitstudium geführt werden. Ein Wechsel vom Teilzeit- zum Vollzeitstudium und umgekehrt ist auf Antrag der oder des Studierenden an die Studiengangleitung möglich.
+
+###### § 4 Anrechnung von ECTS-Credits
+
+<sup>1</sup> An der ZHAW oder andernorts erworbene ECTS-Credits werden in der Regel während fünf Jahren ab dem Semester ihres Erwerbs angerechnet.
+
+<sup>2</sup> Die Studiengangleitung entscheidet über Ausnahmen.
+
+###### § 4a[^13] Endgültige Abweisung an einer anderen Hochschule
+
+Studierende, die an einer anderen Fachhochschule in einem Studiengang endgültig abgewiesen wurden, werden nicht in den gleichen Studiengang an der School of Engineering aufgenommen.
+
+# B. Zulassung zum Studium
+
+###### § 5 Aufnahmeprüfung
+
+<sup>1</sup> Nicht prüfungsfrei zugelassene Studienanwärterinnen und -anwärter müssen eine Aufnahmeprüfung ablegen. Die Aufnahmeprüfung steht nur Studienanwärterinnen und -anwärtern offen, welche die Studienberechtigung nicht über die Ausbildungswege der Berufsmaturität, Fachmaturität oder gymnasialen Maturität erwerben können.[^14]
+
+<sup>2</sup> Die Einzelheiten zur Aufnahmeprüfung werden im Anhang geregelt.
+
+<sup>3</sup> Über die Anerkennung von anderen Aufnahmeprüfungen entscheidet die Studienleitung.
+
+# C. Assessmentstufe
+
+###### § 6 Umfang
+
+Die Module der Assessmentstufe werden im Regelstudium im Vollzeitstudium in den ersten zwei Semestern und im Teilzeitstudium in den ersten vier Semestern besucht.
+
+###### § 7[^8] Abschluss
+
+Die Assessmentstufe bildet zwei Modulgruppen. Die Assessmentstufe ist bestanden, wenn beide Modulgruppen bestanden sind.
+
+# D. Hauptstudium
+
+###### § 8[^8] Besuch von Modulen des Hauptstudiums
+
+Module des Hauptstudiums dürfen erst dann belegt werden, wenn das Assessment bestanden ist. Ausgenommen sind die Module aus der Modulkategorie «Kontextmodule» sowie für Teilzeitstudierende die im Anhang aufgeführten Module.
+
+###### § 9[^15]
+
+# E. Prüfungen und andere Leistungsnachweise
+
+###### § 10 Wiederholung
+
+Ist ein Modul nicht bestanden, müssen alle Leistungsnachweise des Moduls wiederholt werden.
+
+###### § 11[^8] Expertinnen und Experten
+
+<sup>1</sup> Mündliche Prüfungen (einschliesslich Verteidigung der Bachelorarbeit) werden unter Beizug einer Expertin oder eines Experten abgenommen. Die Expertinnen und Experten werden von der Studiengangleitung eingesetzt.
+
+<sup>2</sup> Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden.
+
+<sup>3</sup> Kommt keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.
+
+###### § 12 Bachelorarbeit
+
+Mit der Bachelorarbeit kann frühestens nach erfolgreich abgeschlossener Projektarbeit gemäss Anhang sowie Erreichen von mindestens 130 ECTS-Credits begonnen werden.
+
+###### § 13 Rundung von Kursnoten
+
+Die Kursnoten werden auf halbe Noten gerundet.
+
+# F. Studienabschluss und Bachelordiplom
+
+###### § 14 Bestehensvoraussetzungen
+
+Das Bachelorstudium ist bestanden, wenn
+
+- a. alle Pflicht- und die erforderlichen Wahlpflichtmodule gemäss Anhang bestanden sind und
+- b. aus den Modulen gemäss Anhang mindestens 180 ECTS-Credits erworben wurden und
+- c. mindestens 60 ECTS-Credits im Hauptstudium an der School of Engineering, im gewählten Studiengang, erreicht wurden.
+
+###### § 15[^16] Abschlussnote – a. Allgemein
+
+Die Abschlussnote errechnet sich aus den Noten der gemäss Anhang relevanten Pflicht- und Wahlpflichtmodule. Die Module werden nach ECTS-Credits gewichtet.
+
+###### § 15a[^13] ECTS-Credits aus Wahlpflichtmodulen
+
+<sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
+
+<sup>2</sup> Im Anhang wird geregelt,
+
+- a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+- b. wie die Studierenden bei der Wahl der Module bestimmen, welche Wahlpflichtmodule überzählig sind.
+
+<sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
+
+###### § 16 Titel
+
+Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen: Bachelor of Science ZHAW in[^17]
+
+- a. [^4] Aviatik,
+- b. Data Science,
+- c. [^5] Elektrotechnik,
+- d. [^6] Energie- und Umwelttechnik,
+- e. [^7] Informatik (mit Vertiefung in [Artificial Intelligence, Cybersecurity oder Software Engineering]),
+- f. [^8] Maschinentechnik,
+- g. [^9] Medizininformatik,
+- h. [^10] Systemtechnik mit Vertiefung in [Robotik und Mechatronik oder Medizintechnik],
+- i. [^11] Mobility Science,
+- j. [^8] Wirtschaftsingenieurwesen mit Vertiefung in [Wirtschaftsmathematik, Industrial Engineering oder Data & Service Engineering].
+
+# G. Übergangsbestimmungen
+
+###### § 17 Allgemein
+
+Studierende, die ihr Studium vor dem Herbstsemester 2010/ 2011 aufgenommen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
+
+###### § 18 Studierende im Assessment (Studien- und Prüfungsordnung 2006)
+
+<sup>1</sup> Studierende im Vollzeitstudium, die im Herbstsemester 2010/2011 das Assessment einmal nicht bestanden haben, wiederholen das Assessment nach dieser Studienordnung.
+
+<sup>2</sup> Studierende im Teilzeitstudium, die im Herbstsemester 2009/2010 das Assessment begonnen haben, werden in diese Studienordnung übergeführt.
+
+<sup>3</sup> Die Studiengangleitung regelt die Anrechnung bereits erbrachter Leistungen.
+
+###### § 19 Studierende im Hauptstudium (Studien- und Prüfungsordnung 2006)
+
+<sup>1</sup> Studierende, die im Herbstsemester 2010/2011 das Hauptstudium begonnen oder bereits einen Teil des Hauptstudiums abgelegt haben, setzen das Studium nach der Studien- und Prüfungsordnung der Zürcher Hochschule Winterthur vom 8. Juni 2006 fort.
+
+<sup>2</sup> Studierende, die bis Ende Frühlingssemester 2013 das Studium nicht abgeschlossen haben, werden für das weitere Studium dieser Studienordnung unterstellt.
+
+<sup>3</sup> Die Studiengangleitung regelt die Anrechnung bereits erbrachter Leistungen.
+
+###### § 20 Studierende im Assessment des Bachelorstudiengangs Verkehrssysteme (Studienordnung für den Bachelorstudiengang Verkehrssysteme vom 4. Juni 2009)
+
+<sup>1</sup> Studierende im Vollzeitstudium Verkehrssysteme, die im Herbstsemester 2010/2011 das Assessment einmal nicht bestanden haben, wiederholen das Assessment nach dieser Studienordnung.
+
+<sup>2</sup> Studierende im Teilzeitstudium Verkehrssysteme, die im Herbstsemester 2009/2010 das Assessment begonnen haben, werden in diese Studienordnung übergeführt.
+
+<sup>3</sup> Die Studiengangleitung regelt die Anrechnung bereits erbrachter Leistungen.
+
+###### § 21 Studierende im Hauptstudium des Bachelorstudiengangs Verkehrssysteme
+
+<sup>1</sup> Studierende, die im Herbstsemester 2010/2011 das Hauptstudium Verkehrssysteme beginnen, setzen das Studium nach der Studienordnung für den Bachelorstudiengang Verkehrssysteme an der Zürcher Hochschule für Angewandte Wissenschaften vom 4. Juni 2009 fort.
+
+<sup>2</sup> Studierende, die bis Ende Frühlingssemester 2013 das Studium Verkehrssysteme nicht abgeschlossen haben, werden für das weitere Studium dieser Studienordnung unterstellt.
+
+<sup>3</sup> Die Studiengangleitung regelt die Anrechnung bereits erbrachter Leistungen.
+
+# H. Schlussbestimmungen
+
+###### § 22 Genehmigung und Inkrafttreten
+
+Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Juni 2010 in Kraft. Sie ersetzt die Studien- und Prüfungsordnung für Bachelorstudiengänge der Zürcher Hochschule Winterthur vom 8. Juni 2006 und die Studienordnung für den Bachelorstudiengang Verkehrssysteme an der Zürcher Hochschule für Angewandte Wissenschaften vom 4. Juni 2009.
+
+# I. Übergangsbestimmungen zur Änderung vom 18. Oktober 2012[^18]
+
+###### § 23[^18] Übergangsbestimmungen
+
+<sup>1</sup> Studierende, die ihr Studium vor dem Herbstsemester 2013/2014 aufgenommen haben, setzen dieses nach den Studienmodellen und Vertiefungen gemäss der vor der Änderung vom 18. Oktober 2012 geltenden Regelung fort.
+
+<sup>2</sup> Studierende im Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2013/2014 aufgenommen haben und infolge Verzögerungen in einen Bachelorstudiengang übertreten, in welchem kein Teilzeitstudium mehr angeboten wird, besuchen die zu repetierenden Module mit den Vollzeitstudierenden.
+
+# J. Übergangsbestimmungen zur Änderung vom 30. Oktober 2014[^19]
+
+###### § 24[^19] Studiengang Aviatik
+
+Studierende im Studiengang Aviatik, die im Herbstsemester 2014/2015 das Hauptstudium begonnen oder bereits einen Teil des Hauptstudiums abgelegt haben, schliessen ihr Studium in der von ihnen gewählten Vertiefung mit dem Titel «Bachelor of Science ZFH in Aviatik mit Vertiefung in [Operation & Management oder Technics & Engineering]» ab.
+
+###### § 25[^19] Studiengang Verkehrssysteme
+
+Studierende im Studiengang Verkehrssysteme, die ihr Studium vor dem Herbstsemester 2015/2016 aufgenommen haben, schliessen es mit den Vertiefungen gemäss der vor der Änderung vom 30. Oktober 2014 geltenden Regelung ab. Ausgenommen sind jene Studierenden, die infolge Verzögerungen in einen Bachelorstudiengang übertreten, in dem keine Vertiefungen mehr angeboten werden.
+
+# K. Übergangsbestimmungen zur Änderung vom 23. August 2018[^20]
+
+###### § 26[^20]
+
+<sup>1</sup> Es gelten folgende Übergangsbestimmungen:
+
+- a. Studierende im Studiengang Maschinentechnik, die ihr Studium vor dem Herbstsemester 2019/2020 aufgenommen haben, schliessen ihr Studium mit den Vertiefungen gemäss der vor der Änderung vom 23. August 2018 geltenden Regelung ab. Ausgenommen sind jene Studierenden, die infolge Verzögerungen in einen Bachelorstudiengang übertreten, in dem keine Vertiefungen mehr angeboten werden.
+- b. Studierende im Studiengang Wirtschaftsingenieurwesen mit Vertiefung in «Service Engineering und Marketing», die ihr Studium vor dem Herbstsemester 2019/2020 aufgenommen haben, schliessen ihr Studium mit der Vertiefung gemäss der vor der Änderung vom 23. August 2018 geltenden Regelung ab. Ausgenommen sind jene Studierenden, die infolge Verzögerungen in die Vertiefung «Data & Service Engineering» übertreten.
+- c. Studierende im Vollzeitstudium, die ihr Studium auf Herbstsemester 2018/2019 aufgenommen haben sowie Studierende im Teilzeitstudium, die ihr Studium auf Herbstsemester 2017/2018 aufgenommen haben und auf Ende Frühlingssemester 2019 nicht ins Hauptstudium übertreten, werden der Regelung gemäss der Änderung vom 23. August 2018 unterstellt.
+- d. Studierende im Teilzeitstudium, die ihr Studium auf Herbstsemester 2018/2019 aufgenommen haben und auf Ende Frühlingssemester 2020 nicht ins Hauptstudium übertreten, werden der Regelung gemäss der Änderung vom 23. August 2018 unterstellt.
+
+<sup>2</sup> Im Übrigen gilt die Studienordnung gemäss der Änderung vom 23. August 2018.
+
+# L. Übergangsbestimmung zur Änderung vom 22. August 2019[^21]
+
+###### § 27[^21]
+
+<sup>1</sup> Studierende im Studiengang Systemtechnik, die ihr Studium vor dem Herbstsemester 2019/2020 aufgenommen haben, schliessen ihr Studium mit den Vertiefungen gemäss der vor der Änderung vom 22. August 2019 geltenden Regelung ab. Ausgenommen sind jene Studierenden, die infolge Verzögerungen in die Vertiefung «Robotik und Mechatronik» übertreten.
+
+<sup>2</sup> Studierende im Studiengang Systemtechnik, die ihr Studium im Herbstsemester 2019/2020 aufgenommen haben, schliessen ihr Studium mit den Vertiefungen gemäss der nach der Änderung vom 22. August 2019 geltenden Regelung ab.
+
+<sup>3</sup> Im Übrigen gilt mit Ausnahme der in den §§ 23–26 festgelegten Regelungen zu den Vertiefungstiteln die Studienordnung gemäss Änderung vom 22. August 2019.
+
+# M. Übergangsbestimmungen zur Änderung vom 11. Mai 2023[^22]
+
+###### § 28[^22] Altrechtlicher Studiengang Verkehrssysteme
+
+<sup>1</sup> Studierende im Vollzeitstudium im Studiengang Verkehrssysteme, die ihr Studium vor dem Herbstsemester 2024/2025 aufgenommen und bis Ende Frühlingssemester 2027 nicht abgeschlossen haben, werden der Regelung gemäss der Änderung vom 11. Mai 2023 unterstellt.
+
+<sup>2</sup> Studierende im Teilzeitstudium im Studiengang Verkehrssysteme, die ihr Studium vor dem Herbstsemester 2024/2025 aufgenommen und bis Ende Frühlingssemester 2028 nicht abgeschlossen haben, werden der Regelung gemäss der Änderung vom 11. Mai 2023 unterstellt.
+
+# Anhang[^11] zur Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
 Zürcher Hochschule für Angewandte Wissenschaften
+
 Ressort Bildung
+
 Gertrudstrasse 15
+
 Postfach
+
 8400 Winterthur
+
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-10
+[^1]: OS 65, 246. Vom Fachhochschulrat genehmigt am 20. April 2010.
+[^2]: LS 414.252.3.
+[^3]: Fassung gemäss B vom 1. September 2022 (OS 77, 569; ABl 2022-10-28). In Kraft seit 1. Januar 2023.
+[^4]: Fassung gemäss B vom 30. Oktober 2014 (OS 70, 15; ABl 2014-12-19). In Kraft seit 1. April 2015.
+[^5]: Fassung gemäss B vom 18. Oktober 2012 (OS 68, 91; ABl 2012-12-21). In Kraft seit 1. September 2013.
+[^6]: Eingefügt durch B vom 5. Juli 2012 (OS 67, 494; ABl 2012-09-07). In Kraft seit 1. September 2012.
+[^7]: Fassung gemäss B vom 7. Mai 2026 (OS 81, 391; ABl 2026-06-12). In Kraft seit 1. Oktober 2026.
+[^8]: Fassung gemäss B vom 23. August 2018 (OS 74, 33; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^9]: Eingefügt durch B vom 1. September 2022 (OS 77, 569; ABl 2022-10-28). In Kraft seit 1. Januar 2023.
+[^10]: Fassung gemäss B vom 22. August 2019 (OS 74, 566; ABl 2019-10-11). In Kraft seit 1. Dezember 2019.
+[^11]: Fassung gemäss B vom 11. Mai 2023 (OS 78, 308; ABl 2023-06-16). In Kraft seit 1. August 2024.
+[^12]: Fassung gemäss B vom 4. Juni 2020 (OS 75, 442; ABl 2020-07-17). In Kraft seit 1. Oktober 2020.
+[^13]: Eingefügt durch B vom 4. Juni 2020 (OS 75, 442; ABl 2020-07-17). In Kraft seit 1. Oktober 2020.
+[^14]: Fassung gemäss B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft seit 1. September 2013.
+[^15]: Aufgehoben durch B vom 4. Juni 2020 (OS 75, 442; ABl 2020-07-17). In Kraft seit 1. Oktober 2020.
+[^16]: Fassung gemäss B vom 1. September 2022 (OS 77, 569; ABl 2022-10-28). In Kraft seit 1. April 2023.
+[^17]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 512; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^18]: Eingefügt durch B vom 18. Oktober 2012 (OS 68, 91; ABl 2012-12-21). In Kraft seit 1. September 2013.
+[^19]: Eingefügt durch B vom 30. Oktober 2014 (OS 70, 15; ABl 2014-12-19). In Kraft seit 1. April 2015.
+[^20]: Eingefügt durch B vom 23. August 2018 (OS 74, 33; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^21]: Eingefügt durch B vom 22. August 2019 (OS 74, 566; ABl 2019-10-11). In Kraft seit 1. Dezember 2019.
+[^22]: Eingefügt durch B vom 11. Mai 2023 (OS 78, 308; ABl 2023-06-16). In Kraft seit 1. August 2024.
+[^23]: Eingefügt durch B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft seit 1. September 2013.
