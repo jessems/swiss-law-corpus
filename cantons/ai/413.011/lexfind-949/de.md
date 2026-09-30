@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "413.011"
 title: "Standeskommissionsbeschluss betreffend Brückenangebote"
 lang: "de"
-version: "2021-08-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/413.011/versions/1969/show_as_json"
+version: "2026-10-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/413.011/versions/2459/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/949"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss betreffend Brückenangebote
 
-vom 26.05.2008 (Stand 01.08.2021)
+vom 26.05.2008 (Stand 01.10.2026)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -23,9 +23,9 @@ beschliesst:
 
 ###### Art. 1 Zweck
 
-<sup>1</sup> Brückenangebote bereiten Jugendliche mit individuellen Bildungsdefiziten und Bildungsbedürfnissen, die am Ende der Sekundarstufe I keinen Ausbildungsplatz gefunden haben, oder in begründeten Fällen Jugendliche, die vom Abbruch eines Lehrverhältnisses betroffen sind, auf den Einstieg oder Wiedereinstieg in eine Ausbildung vor. \*
+<sup>1</sup> Brückenangebote bereiten Jugendliche, die am Ende der Sekundarstufe I keinen Ausbildungsplatz gefunden haben, oder in begründeten Fällen Jugendliche, die von einer Auflösung eines Lehrverhältnisses betroffen sind, auf den Einstieg oder Wiedereinstieg in die Ausbildung vor. \*
 
-<sup>2</sup> Lernende werden in Brückenangeboten in schulischen, methodischen, lebenspraktischen, persönlichen und sozialen Schlüsselkompetenzen gefördert. Sie werden bei der Berufswahl, bei der Lehrstellensuche oder der Vorbereitung auf eine Prüfung unterstützt.
+<sup>2</sup> Lernende werden in Brückenangeboten in schulischen, methodischen, lebenspraktischen, persönlichen und sozialen Schlüsselkompetenzen gefördert. Sie werden bei der Berufswahl, bei der Lehrstellensuche oder der Vorbereitung auf eine weiterführende Schule unterstützt. \*
 
 <sup>3</sup> Brückenangebote können rein schulisch, rein praktisch oder kombiniert ausgestaltet sein.
 
@@ -48,7 +48,7 @@ beschliesst:
 - c) der Jugendliche motiviert ist für den Besuch des Brückenangebotes;
 - d) das bisherige Verhalten genügend war.
 
-<sup>2</sup> Die Beteiligung umfasst ein oder mehrere Brückenangebote mit einer Dauer von insgesamt höchstens einem Jahr. Die Standeskommission kann in Ausnahmefällen einen Beitrag für eine Wiederholung oder ein weiteres Brückenangebot bewilligen. \*
+<sup>2</sup> Die Beteiligung umfasst ein oder mehrere Brückenangebote mit einer Dauer von insgesamt höchstens einem Jahr. Das Erziehungsdepartement kann in begründeten Ausnahmefällen einen Beitrag für eine Wiederholung oder ein weiteres Brückenangebot bewilligen. In allen Fällen darf ein Sprachaufenthalt nicht mehr als ein halbes Jahr dauern. \*
 
 <sup>3</sup> Fallen die Voraussetzungen für die kantonale Beteiligung dahin, kann das Erziehungsdepartement einen Entzug anordnen.
 
@@ -66,11 +66,11 @@ beschliesst:
 
 ###### Art. 6 Beitragshöhe und -form
 
-<sup>1</sup> Der Kantonsbeitrag beträgt 90% des effektiven Schulgeldbeitrages, höchstens aber Fr. 12'000.-- pro Schüler.
+<sup>1</sup> Der gesamte Kantonsbeitrag für ein Brückenjahr beträgt 90% des effektiven Schulgeldbeitrages, höchstens aber Fr. 12'000.-- pro lernende Person. \*
 
 <sup>2</sup> Handelt es sich um ein Angebot des Kantons, wird der Beitrag des Kantons durch Bereitstellen des Angebotes erbracht, wobei die Kostengrenzen gemäss vorstehendem Absatz gelten, so dass 10% der Kosten oder ein Fr. 12'000.-- übersteigender Betrag als Schulgeld erhoben wird.
 
-<sup>3</sup> Der Kanton kann das gesamte Schulgeld des Brückenangebotes übernehmen, sofern dieses als erstes Lehrjahr einer eidgenössischen beruflichen Grundbildung anerkannt wird.
+<sup>3</sup> … \*
 
 <sup>4</sup> … \*
 
@@ -122,7 +122,7 @@ beschliesst:
   -  …
 - 3. \* Sprachaufenthalte
   -  Didac-Schulen AG
-  -  go 2 talk (Au-pair)
+  -  …
   -  Pro Filia (Au-pair)
 
 cGS -
@@ -152,6 +152,12 @@ cGS -
 | 26.10.2021 | 01.08.2021 | Art. 6 Abs. 4 | aufgehoben | 2021-33 |
 | 26.10.2021 | 01.08.2021 | Art. 7 Abs. 2 | geändert | 2021-33 |
 | 26.10.2021 | 01.08.2021 | Art. 8 Abs. 1 | aufgehoben | 2021-33 |
+| 15.09.2026 | 01.10.2026 | Art. 1 Abs. 1 | geändert | 2026-23 |
+| 15.09.2026 | 01.10.2026 | Art. 1 Abs. 2 | geändert | 2026-23 |
+| 15.09.2026 | 01.10.2026 | Art. 4 Abs. 2 | geändert | 2026-23 |
+| 15.09.2026 | 01.10.2026 | Art. 6 Abs. 1 | geändert | 2026-23 |
+| 15.09.2026 | 01.10.2026 | Art. 6 Abs. 3 | aufgehoben | 2026-23 |
+| 15.09.2026 | 01.10.2026 | Art. A1-1 Abs. 1, 3., b) | aufgehoben | 2026-23 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -160,8 +166,13 @@ cGS -
 | Erlass | 26.05.2008 | 26.05.2008 | Erstfassung | - |
 | Ingress | 16.09.2014 | 16.09.2014 | geändert | - |
 | Art. 1 Abs. 1 | 02.11.2010 | 02.11.2010 | geändert | - |
+| Art. 1 Abs. 1 | 15.09.2026 | 01.10.2026 | geändert | 2026-23 |
+| Art. 1 Abs. 2 | 15.09.2026 | 01.10.2026 | geändert | 2026-23 |
 | Art. 4 Abs. 1, a) | 02.11.2010 | 02.11.2010 | geändert | - |
 | Art. 4 Abs. 2 | 05.11.2019 | 01.08.2020 | geändert | 2019-40 |
+| Art. 4 Abs. 2 | 15.09.2026 | 01.10.2026 | geändert | 2026-23 |
+| Art. 6 Abs. 1 | 15.09.2026 | 01.10.2026 | geändert | 2026-23 |
+| Art. 6 Abs. 3 | 15.09.2026 | 01.10.2026 | aufgehoben | 2026-23 |
 | Art. 6 Abs. 4 | 26.10.2021 | 01.08.2021 | aufgehoben | 2021-33 |
 | Art. 7 | 02.11.2010 | 02.11.2010 | geändert | - |
 | Art. 7 Abs. 2 | 26.10.2021 | 01.08.2021 | geändert | 2021-33 |
@@ -177,6 +188,7 @@ cGS -
 | Art. A1-1 Abs. 1, 3. | 05.11.2019 | 01.08.2020 | geändert | 2019-40 |
 | Art. A1-1 Abs. 1, 3., a) | 05.11.2019 | 01.08.2020 | geändert | 2019-40 |
 | Art. A1-1 Abs. 1, 3., b) | 05.11.2019 | 01.08.2020 | geändert | 2019-40 |
+| Art. A1-1 Abs. 1, 3., b) | 15.09.2026 | 01.10.2026 | aufgehoben | 2026-23 |
 | Art. A1-1 Abs. 1, 3., c) | 05.11.2019 | 01.08.2020 | eingefügt | 2019-40 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
