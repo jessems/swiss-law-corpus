@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Legge federale del 10 ottobre 1997 relativa alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo (Legge sul riciclaggio di denaro, LRD)"
 short: "LRD"
 lang: "it"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20240301/it/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20240301-it-xml-7.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20261001/it/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20261001-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>relativa alla lotta contro il riciclaggio di denaro<br>e il fi
 
 (Legge sul riciclaggio di denaro, LRD)[^1]
 
-del 10 ottobre 1997 (Stato 1° marzo 2024)
+del 10 ottobre 1997 (Stato 1° ottobre 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -30,7 +30,7 @@ decreta:
 
 ###### Art. 1[^5] Oggetto
 
-La presente legge disciplina la lotta contro il riciclaggio di denaro ai sensi dell’articolo 305<sup>bis</sup> del Codice penale (CP)[^6], la lotta contro il finanziamento del terrorismo ai sensi dell’articolo 260<sup>quinquies</sup> capoverso 1 CP e la diligenza richiesta in materia di operazioni finanziarie.
+La presente legge disciplina la lotta contro il riciclaggio di denaro ai sensi dell’articolo 305<sup>bis</sup> del Codice penale (CP)[^6], la lotta contro il finanziamento del terrorismo ai sensi dell’articolo 260<sup>quinquies</sup> capoverso 1 CP e la diligenza richiesta in materia di operazioni finanziarie, anche per prevenire la violazione di misure coercitive secondo la legge del 22 marzo 2002[^7] sugli embarghi (LEmb).
 
 ###### Art. 2 Campo d’applicazione
 
@@ -39,24 +39,25 @@ La presente legge disciplina la lotta contro il riciclaggio di denaro ai sensi d
 La presente legge si applica:
 
 - a. agli intermediari finanziari;
-- b. alle persone fisiche e giuridiche che negoziano beni a titolo professionale ricevendo in pagamento denaro contante (commercianti).[^7]
+- b. alle persone fisiche e giuridiche che negoziano beni a titolo professionale ricevendo in pagamento denaro contante (commercianti);
+- c.[^8] ai consulenti.[^9]
 
 <sup>2</sup>
 
 Sono intermediari finanziari:
 
-- a.[^8] le banche secondo l’articolo 1*a* della legge dell’8 novembre 1934[^9] sulle banche (LBCR) e le persone secondo l’articolo 1*b* LBCR;
-- a<sup>bis</sup>.[^10] i gestori patrimoniali e i trustee secondo l’articolo 2 capoverso 1 lettere a e b della legge del 15 giugno 2018[^11] sugli istituti finanziari (LIsFi);
-- b.[^12] le direzioni dei fondi secondo l’articolo 2 capoverso 1 lettera d LIsFi;
-- b<sup>bis</sup>.[^13] i titolari dell’autorizzazione di cui all’articolo 13 capoverso 2 lettere b–d della legge del 23 giugno 2006[^14] sugli investimenti collettivi (LICol) e i gestori di patrimoni collettivi di cui all’articolo 2 capoverso 1 lettera c LIsFi;
-- c.[^15] gli istituti d’assicurazione secondo la legge del 17 dicembre 2004[^16] sulla sorveglianza degli assicuratori che praticano l’assicurazione diretta sulla vita od offrono o distribuiscono quote di una società collettiva di capitali;
-- d.[^17] le società di intermediazione mobiliare secondo l’articolo 2 capoverso 1 lettera e LIsFi;
-- d<sup>bis</sup>.[^18] le controparti centrali e i depositari centrali secondo la legge del 19 giugno 2015[^19] sull’infrastruttura finanziaria (LInFi);
-- d<sup>ter</sup>.[^20] i sistemi di pagamento, in quanto necessitano di un’autorizzazione dell’Autorità federale di vigilanza sui mercati finanziari (FINMA) secondo l’articolo 4 capoverso 2 LInFi;
-- d<sup>quater</sup>.[^21] i sistemi di negoziazione per valori mobiliari TRD secondo l’articolo 73*a* LInFi (sistemi di negoziazione TRD);
-- e.[^22] le case da gioco ai sensi della legge federale del 29 settembre 2017[^23] sui giochi in denaro (LGD);
-- f.[^24] gli organizzatori di giochi di grande estensione ai sensi della LGD;
-- g.[^25] i saggiatori del commercio e le società del gruppo secondo l’articolo 42<sup>bis</sup> della legge del 20 giugno 1933[^26] sul controllo dei metalli preziosi (LCMP).
+- a.[^10] le banche secondo l’articolo 1*a* della legge dell’8 novembre 1934[^11] sulle banche (LBCR) e le persone secondo l’articolo 1*b* LBCR;
+- a<sup>bis</sup>.[^12] i gestori patrimoniali e i trustee secondo l’articolo 2 capoverso 1 lettere a e b della legge del 15 giugno 2018[^13] sugli istituti finanziari (LIsFi);
+- b.[^14] le direzioni dei fondi secondo l’articolo 2 capoverso 1 lettera d LIsFi;
+- b<sup>bis</sup>.[^15] i titolari dell’autorizzazione di cui all’articolo 13 capoverso 2 lettere b–d della legge del 23 giugno 2006[^16] sugli investimenti collettivi (LICol) e i gestori di patrimoni collettivi di cui all’articolo 2 capoverso 1 lettera c LIsFi;
+- c.[^17] gli istituti d’assicurazione secondo la legge del 17 dicembre 2004[^18] sulla sorveglianza degli assicuratori che praticano l’assicurazione diretta sulla vita od offrono o distribuiscono quote di una società collettiva di capitali;
+- d.[^19] le società di intermediazione mobiliare secondo l’articolo 2 capoverso 1 lettera e LIsFi;
+- d<sup>bis</sup>.[^20] le controparti centrali e i depositari centrali secondo la legge del 19 giugno 2015[^21] sull’infrastruttura finanziaria (LInFi);
+- d<sup>ter</sup>.[^22] i sistemi di pagamento, in quanto necessitano di un’autorizzazione dell’Autorità federale di vigilanza sui mercati finanziari (FINMA) secondo l’articolo 4 capoverso 2 LInFi;
+- d<sup>quater</sup>.[^23] i sistemi di negoziazione per valori mobiliari TRD secondo l’articolo 73*a* LInFi (sistemi di negoziazione TRD);
+- e.[^24] le case da gioco ai sensi della legge federale del 29 settembre 2017[^25] sui giochi in denaro (LGD);
+- f.[^26] gli organizzatori di giochi di grande estensione ai sensi della LGD;
+- g.[^27] i saggiatori del commercio e le società del gruppo secondo l’articolo 42<sup>bis</sup> della legge del 20 giugno 1933[^28] sul controllo dei metalli preziosi (LCMP).
 
 <sup>3</sup>
 
@@ -65,10 +66,22 @@ Sono intermediari finanziari anche le persone che, a titolo professionale, accet
 - a. negoziano crediti (segnatamente sotto forma di crediti al consumo o di crediti ipotecari, di factoring, di finanziamento di transazioni commerciali oppure di leasing finanziari);
 - b. forniscono servizi nel campo delle operazioni di pagamento, in particolare effettuano trasferimenti elettronici per conto di terzi, oppure emettono o amministrano mezzi di pagamento come carte di credito e assegni di viaggio;
 - c. commerciano, per conto proprio o per conto di terzi, biglietti di banca e monete, strumenti del mercato monetario, divise, metalli preziosi, materie prime e valori mobiliari (cartevalori e diritti valori), nonché strumenti derivati;
-- d.[^27] ...
-- e.[^28] ...
+- d.[^29] ...
+- e.[^30] ...
 - f. effettuano investimenti in qualità di consulenti in materia;
 - g. custodiscono o gestiscono valori mobiliari.
+
+<sup>3bis</sup>
+
+Sono consulenti le persone fisiche e giuridiche che, a titolo professionale, partecipano per conto di terzi a transazioni finanziarie, compresa l’organizzazione di mezzi, in relazione con gli atti e negozi giuridici seguenti:
+
+- a. la vendita o l’acquisto di un fondo;
+- b. la costituzione di un ente giuridico non operativo con sede in Svizzera o di un ente giuridico con sede all’estero;
+- c. la gestione o l’amministrazione di un ente giuridico non operativo;
+- d. i conferimenti e le distribuzioni di un ente giuridico non operativo;
+- e. la vendita o l’acquisto di un ente giuridico sempreché avvenga per il tramite di un ente giuridico non operativo.[^31]
+
+<sup>3ter</sup> Sono consulenti anche le persone fisiche e giuridiche che, a titolo professionale, mettono a disposizione di un ente giuridico un indirizzo o locali che fungano da sede o domicilio per una durata superiore a sei mesi.[^32]
 
 <sup>4</sup>
 
@@ -78,9 +91,27 @@ Sono esclusi dal campo di applicazione della presente legge:
 - b. le istituzioni della previdenza professionale esonerate dall’obbligo fiscale;
 - c. le persone che offrono i loro servizi esclusivamente a istituzioni della previdenza professionale esonerate dall’obbligo fiscale;
 - d. gli intermediari finanziari di cui al capoverso 3 che offrono i loro servizi esclusivamente a intermediari finanziari conformemente al capoverso 2 o a intermediari finanziari esteri, sottoposti ad una vigilanza equivalente;
-- e.[^29] i fondi riservati a investitori qualificati (L-QIF) che rivestono la forma giuridica della società di investimento a capitale variabile (SICAV) o della società in accomandita per investimenti collettivi di capitale (SAcCol), se l’istituto cui compete la gestione secondo l’articolo 118*h*capoverso 1, 2 o 4 LICol assicura l’adempimento degli obblighi previsti nella presente legge.
+- e.[^33] i fondi riservati a investitori qualificati (L-QIF) che rivestono la forma giuridica della società di investimento a capitale variabile (SICAV) o della società in accomandita per investimenti collettivi di capitale (SAcCol), se l’istituto cui compete la gestione secondo l’articolo 118*h*capoverso 1, 2 o 4 LICol assicura l’adempimento degli obblighi previsti nella presente legge;
+- f.[^34] gli avvocati e i notai che esercitano un’attività nel quadro di procedimenti giudiziari, penali, amministrativi o arbitrali, compresi la rappresentanza in un procedimento e la consulenza in relazione con la preparazione e l’esecuzione dello stesso, il chiarimento dei fatti, la valutazione del rischio processuale, l’impedimento di un tale procedimento o la messa in atto dei risultati del procedimento.
 
-###### Art. 2a[^30] Definizioni
+<sup>4bis</sup> Sono esclusi dal campo di applicazione della presente legge i consulenti abilitati o sorvegliati dall’Autorità federale di sorveglianza dei revisori per la loro attività di revisione o di audit.[^35]
+
+<sup>4ter</sup>
+
+Tenuto conto del debole rischio di riciclaggio di denaro e di finanziamento del terrorismo ad essi correlato sono esclusi dal campo di applicazione della presente legge:
+
+- a. le transazioni riguardanti fondi o enti giuridici che hanno luogo in virtù del diritto di famiglia, del diritto matrimoniale, del diritto successorio o di donazioni, oppure che vedono opposte persone che hanno legami tra loro ai sensi dell’articolo 2 capoverso 2 lettera a LIsFI;
+- b. i trasferimenti di fondi o di enti giuridici per un valore inferiore a cinque milioni di franchi sempreché il prezzo di acquisto sia versato e ricevuto esclusivamente per il tramite di banche o di altri intermediari finanziari sottoposti alla legge;
+- c. l’acquisto in Svizzera di un immobile ad uso abitativo proprio o di un immobile ad uso abitativo che serva da immobile sostitutivo secondo l’articolo 12 capoverso 3 lettera e della legge federale del 14 dicembre 1990[^36] sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni;
+- d. il trasferimento di aziende o fondi agricoli secondo la legge federale del 4 ottobre 1991[^37] sul diritto fondiario rurale a persone che intendono occuparsi esse stesse della loro gestione;
+- e. il trasferimento di fondi ai fini di un raggruppamento o di procedure analoghe;
+- f. le attività svolte in nome di un organo di enti giuridici operativi o di fondazioni di pubblica utilità o di associazioni operative che hanno sede in Svizzera;
+- g. la costituzione di fondazioni a causa di morte;
+- h. le autenticazioni senza attività di consulenza accessoria.[^38]
+
+<sup>5</sup> Il Consiglio federale può prevedere mediante ordinanza ulteriori eccezioni ai capoversi 3<sup>bis</sup> e 3<sup>ter</sup>.[^39]
+
+###### Art. 2a[^40] Definizioni
 
 <sup>1</sup>
 
@@ -98,29 +129,37 @@ Per persone politicamente esposte a tenore della presente legge s’intendono le
 
 <sup>5</sup> Sono considerate federazioni sportive internazionali ai sensi del capoverso 1 lettera c il Comitato internazionale olimpico e le organizzazioni non governative da questi riconosciute che dirigono una o più discipline sportive sul piano mondiale.
 
-# Capitolo 2: Obblighi[^31]
+<sup>6</sup> Sono considerati enti giuridici non operativi le persone giuridiche, le società, gli istituti, le fondazioni, i trust, le società fiduciarie e le formazioni analoghe la cui costituzione o la cui attività non è finalizzata alla gestione di un’azienda o di un gruppo di società o al sostegno delle sue attività operative, in particolare le società di sede.[^41]
 
-## Sezione 1: Obblighi di diligenza degli intermediari finanziari[^32]
+###### Art. 2b[^42] Coordinamento materiale
+
+<sup>1</sup> A una stessa attività considerata sia intermediazione finanziaria sia consulenza secondo l’articolo 2 capoverso 3<sup>bis</sup> o 3<sup>ter</sup> si applicano le disposizioni relative agli intermediari finanziari.
+
+<sup>2</sup> Chi esercita sia l’attività di intermediario finanziario sia quella di consulente è sottoposto alle disposizioni applicabili a ciascuna delle sue attività. Può dichiarare di assoggettare l’insieme delle sue attività alle disposizioni relative agli intermediari finanziari. Il Consiglio federale disciplina le modalità di tale dichiarazione.
+
+# Capitolo 2: Obblighi[^43]
+
+## Sezione 1: Obblighi di diligenza degli intermediari finanziari[^44]
 
 ###### Art. 3 Identificazione della controparte
 
-<sup>1</sup> Al momento dell’avvio di relazioni d’affari, l’intermediario finanziario deve identificare la controparte sulla scorta di un documento probante. Se la controparte è una persona giuridica, l’intermediario finanziario deve prendere atto delle disposizioni della controparte concernenti il conferimento dei poteri di rappresentanza e verificare l’identità delle persone che stabiliscono la relazione d’affari in nome della persona giuridica.[^33]
+<sup>1</sup> Al momento dell’avvio di relazioni d’affari, l’intermediario finanziario deve identificare la controparte sulla scorta di un documento probante. Se la controparte è una persona giuridica, l’intermediario finanziario deve prendere atto delle disposizioni della controparte concernenti il conferimento dei poteri di rappresentanza e verificare l’identità delle persone che stabiliscono la relazione d’affari in nome della persona giuridica.[^45]
 
 <sup>2</sup> Le operazioni di cassa con una controparte non ancora identificata sottostanno all’obbligo di identificazione soltanto se una o più transazioni che sembrano legate tra di loro raggiungono un importo rilevante.
 
 <sup>3</sup> Gli istituti di assicurazione devono identificare la controparte se l’importo di un premio unico, dei premi periodici o del volume complessivo dei premi raggiunge un importo rilevante.
 
-<sup>4</sup> Se nei casi dei capoversi 2 e 3 vi sono elementi di sospetto di un eventuale riciclaggio di denaro o finanziamento del terrorismo, si deve procedere all’identificazione anche se gli importi determinanti non vengono raggiunti.[^34]
+<sup>4</sup> Se nei casi dei capoversi 2 e 3 vi sono elementi di sospetto di un eventuale riciclaggio di denaro o finanziamento del terrorismo, si deve procedere all’identificazione anche se gli importi determinanti non vengono raggiunti.[^46]
 
-<sup>5</sup> La FINMA, la Commissione federale delle case da gioco (CFCG), il Dipartimento federale di giustizia e polizia (DFGP), l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^35] e gli organismi di autodisciplina stabiliscono per i rispettivi settori gli importi rilevanti di cui ai capoversi 2 e 3 e, all’occorrenza, li adeguano.[^36]
+<sup>5</sup> La FINMA, la Commissione federale delle case da gioco (CFCG), il Dipartimento federale di giustizia e polizia (DFGP), l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^47] e gli organismi di autodisciplina stabiliscono per i rispettivi settori gli importi rilevanti di cui ai capoversi 2 e 3 e, all’occorrenza, li adeguano.[^48]
 
-###### Art. 4[^37] Accertamento dell’avente economicamente diritto
+###### Art. 4[^49] Accertamento dell’avente economicamente diritto
 
-<sup>1</sup> L’intermediario finanziario deve, con la diligenza richiesta dalle circostanze, accertare l’avente economicamente diritto e verificarne l’identità, per assicurarsi di sapere chi è l’avente economicamente diritto.[^38] Se la controparte è una società quotata in borsa o una filiale controllata a maggioranza da una siffatta società, può esimersi dall’accertare l’avente economicamente diritto.
+<sup>1</sup> L’intermediario finanziario deve, con la diligenza richiesta dalle circostanze, accertare l’avente economicamente diritto e verificarne l’identità, per assicurarsi di sapere chi è l’avente economicamente diritto.[^50] Se la controparte è una società quotata in borsa o una filiale controllata a maggioranza da una siffatta società, può esimersi dall’accertare l’avente economicamente diritto.
 
 <sup>2</sup>
 
-L’intermediario finanziario deve richiedere alla controparte una dichiarazione scritta indicante la persona fisica avente economicamente diritto, se:
+L’intermediario finanziario deve richiedere alla controparte una dichiarazione scritta o un’altra forma di dichiarazione che consenta la prova per testo indicante la persona fisica avente economicamente diritto, se:[^51]
 
 - a. non c’è identità tra la controparte e l’avente economicamente diritto o se sussistono dubbi in merito;
 - b. la controparte è una società di domicilio o una persona giuridica operativa; o
@@ -134,7 +173,7 @@ L’intermediario finanziario deve richiedere alla controparte una dichiarazione
 
 <sup>2</sup> Nel caso di un’assicurazione riscattabile, l’istituto di assicurazione deve inoltre rinnovare l’accertamento dell’avente economicamente diritto se, in caso di evento assicurato o di riscatto, la persona avente diritto non è identica a quella designata al momento della conclusione del contratto.
 
-###### Art. 6[^39] Obblighi di diligenza particolari
+###### Art. 6[^52] Obblighi di diligenza particolari
 
 <sup>1</sup> L’intermediario finanziario è tenuto a identificare l’oggetto e lo scopo della relazione d’affari auspicata dalla controparte. L’entità delle informazioni da raccogliere, il livello gerarchico al quale decidere di avviare o proseguire una relazione d’affari e la periodicità dei controlli dipendono dal rischio rappresentato dalla controparte.
 
@@ -143,9 +182,9 @@ L’intermediario finanziario deve richiedere alla controparte una dichiarazione
 L’intermediario finanziario deve chiarire le circostanze e lo scopo di una transazione o di una relazione d’affari se:
 
 - a. la transazione o la relazione d’affari appare inusuale, a meno che la sua legalità sia manifesta;
-- b.[^40] vi sono sospetti che i valori patrimoniali provengano da un crimine o da un delitto fiscale qualificato di cui all’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP[^41], sottostiano alla facoltà di disporre di un’organizzazione criminale o terroristica (art. 260<sup>ter</sup> CP) o servano al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP);
+- b.[^53] vi sono sospetti che i valori patrimoniali provengano da un crimine o da un delitto fiscale qualificato di cui all’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP[^54], sottostiano alla facoltà di disporre di un’organizzazione criminale o terroristica (art. 260<sup>ter</sup> CP) o servano al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP);
 - c. la transazione o la relazione d’affari comporta un rischio elevato;
-- d.[^42] i dati di una controparte, di un avente economicamente diritto o di una persona autorizzata a firmare di una relazione d’affari o di una transazione coincidono con i dati trasmessi all’intermediario finanziario conformemente all’articolo 22*a* capoverso 2 o 3, oppure sono molto simili a tali dati.
+- d.[^55] i dati di una controparte, di un avente economicamente diritto o di una persona autorizzata a firmare di una relazione d’affari o di una transazione coincidono con i dati trasmessi all’intermediario finanziario conformemente all’articolo 22*a* capoverso 2 o 3, oppure sono molto simili a tali dati.
 
 <sup>3</sup> Le relazioni d’affari con persone politicamente esposte all’estero nonché con persone a esse legate di cui all’articolo 2*a* capoverso 2 sono considerate in ogni caso relazioni d’affari comportanti un rischio elevato.
 
@@ -155,21 +194,21 @@ L’intermediario finanziario deve chiarire le circostanze e lo scopo di una tra
 
 <sup>1</sup> L’intermediario finanziario deve allestire i documenti relativi alle transazioni effettuate e ai chiarimenti previsti dalla presente legge in modo da consentire a terzi con competenze specifiche di formarsi un giudizio attendibile sulle transazioni e sulle relazioni d’affari come pure sull’ottemperanza alle disposizioni della presente legge.
 
-<sup>1bis</sup> Deve verificare periodicamente l’attualità dei documenti richiesti e, se necessario, li aggiorna. La periodicità, l’entità e la modalità della verifica e dell’aggiornamento dipendono dal rischio rappresentato dalla controparte.[^43]
+<sup>1bis</sup> Deve verificare periodicamente l’attualità dei documenti richiesti e, se necessario, li aggiorna. La periodicità, l’entità e la modalità della verifica e dell’aggiornamento dipendono dal rischio rappresentato dalla controparte.[^56]
 
 <sup>2</sup> Deve conservare i documenti in modo da soddisfare entro un congruo termine eventuali richieste di informazioni e di sequestro da parte delle autorità di perseguimento penale.
 
 <sup>3</sup> L’intermediario finanziario è tenuto a conservare i documenti per almeno dieci anni a contare dalla cessazione della relazione d’affari o dalla conclusione della transazione.
 
-###### Art. 7a[^44] Valori patrimoniali di poca entità
+###### Art. 7a[^57] Valori patrimoniali di poca entità
 
 L’intermediario finanziario può rinunciare ad adempiere gli obblighi di diligenza (art. 3–7) se la relazione d’affari concerne soltanto valori patrimoniali di poca entità e se non vi sono elementi di sospetto di un eventuale riciclaggio di denaro o finanziamento del terrorismo.
 
 ###### Art. 8 Provvedimenti organizzativi
 
-Gli intermediari finanziari prendono, nel loro settore di competenza, i provvedimenti necessari per impedire il riciclaggio di denaro e il finanziamento del terrorismo.[^45] Provvedono in particolare a formare sufficientemente il loro personale e a svolgere i controlli.
+Gli intermediari finanziari prendono, nel loro settore di competenza, i provvedimenti organizzativi necessari per impedire il riciclaggio di denaro e il finanziamento del terrorismo, nonché la violazione delle misure coercitive secondo la LEmb[^58].[^59] Provvedono in particolare a formare sufficientemente il loro personale e a svolgere i controlli.
 
-## Sezione 1a:[^46] Obblighi di diligenza dei commercianti
+## Sezione 1a:[^60] Obblighi di diligenza dei commercianti
 
 ###### Art. 8a
 
@@ -186,13 +225,43 @@ Se nell’ambito di una transazione commerciale ricevono più di 100 000 franchi
 I commercianti devono chiarire le circostanze e lo scopo di una transazione commerciale se:
 
 - a. essa appare inusuale, a meno che la sua legalità sia manifesta;
-- b.[^47] vi sono sospetti che i valori patrimoniali provengano da un crimine o un delitto fiscale qualificato secondo l’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP[^48], sottostiano alla facoltà di disporre di un’organizzazione criminale o terroristica (art. 260<sup>ter</sup> CP) o servano al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP).
+- b.[^61] vi sono sospetti che i valori patrimoniali provengano da un crimine o un delitto fiscale qualificato secondo l’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP[^62], sottostiano alla facoltà di disporre di un’organizzazione criminale o terroristica (art. 260<sup>ter</sup> CP) o servano al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP).
 
-<sup>3</sup> I commercianti sottostanno agli obblighi di cui ai capoversi 1 e 2 anche se il pagamento in contanti è suddiviso in più parti di importo inferiore a 100 000 franchi che complessivamente superano tuttavia tale importo.
+<sup>2bis</sup> La soglia determinante ai sensi del capoverso 1 nell’ambito di una transazione commerciale in metalli preziosi ai sensi dell’articolo 1 capoverso 1 LCMP[^63] o in pietre preziose è di 15 000 franchi.[^64]
 
-<sup>4</sup> I commercianti non sottostanno a tali obblighi se il pagamento di importo superiore a 100 000 franchi è effettuato per il tramite di un intermediario finanziario.
+<sup>2ter</sup> Gli intermediari finanziari sono esclusi dal campo di applicazione dei capoversi 1–<sup>2bis</sup> se commerciano a titolo professionale metalli preziosi bancari ai sensi della legislazione sul controllo dei metalli preziosi.[^65]
 
-<sup>5</sup> Il Consiglio federale concretizza gli obblighi di cui ai capoversi 1 e 2 e ne stabilisce le modalità di adempimento.
+<sup>3</sup> I commercianti sottostanno agli obblighi di cui ai capoversi 1 e 2 anche se il pagamento in contanti è suddiviso in più parti di importo inferiore alla soglia determinante che tuttavia complessivamente superano tale soglia.[^66]
+
+<sup>4</sup> Agli obblighi di cui ai capoversi 1 e 2 sottostanno anche i commercianti che negoziano fondi, se nell’ambito di una transazione commerciale ricevono un pagamento in contanti.[^67]
+
+<sup>5</sup> Il Consiglio federale concretizza gli obblighi di cui ai capoversi 1 e 2 e ne stabilisce le modalità di adempimento. Determina i metalli preziosi e le pietre preziose di cui al capoverso 2<sup>bis</sup>.[^68]
+
+## Sezione 1b:[^69] Obblighi di diligenza dei consulenti
+
+###### Art. 8b Obblighi di diligenza
+
+<sup>1</sup>
+
+I consulenti sottostanno ai seguenti obblighi:
+
+- a. identificare il cliente (art. 3 cpv. 1);
+- b. accertare l’avente economicamente diritto (art. 4 cpv. 1 e 2 lett. a e b);
+- c. allestire e conservare i relativi documenti (art. 7).
+
+<sup>2</sup> I consulenti sono tenuti a identificare l’oggetto e lo scopo della transazione o della prestazione di servizi auspicata dal cliente.
+
+<sup>3</sup> Devono chiarire le circostanze e lo scopo della transazione o della prestazione di servizi se ciò è giustificato dai rischi elevati derivanti da esse o dal cliente.
+
+###### Art. 8c Obblighi di diligenza allentati o inaspriti
+
+<sup>1</sup> La portata degli obblighi di diligenza dipende dai rischi derivanti dalla transazione, dalla prestazione di servizi o dal cliente.
+
+<sup>2</sup> L’organismo di autodisciplina stabilisce la portata degli obblighi di diligenza dei consulenti ad esso affiliati. Prevede obblighi allentati o inaspriti per tenere conto dei rischi deboli o elevati derivanti dalla transazione, dalla prestazione di servizi o dal cliente. Definisce in particolare i casi in cui il consulente è tenuto a chiarire le circostanze e lo scopo della transazione o della prestazione di servizi secondo quanto previsto dall’articolo 8*b* capoverso 3.
+
+###### Art. 8d Provvedimenti organizzativi
+
+I consulenti prendono, nel loro settore di competenza, i provvedimenti organizzativi necessari per impedire il riciclaggio di denaro e il finanziamento del terrorismo nonché la violazione delle misure coercitive secondo la LEmb[^70]. Provvedono in particolare a formare sufficientemente il loro personale e a svolgere i controlli.
 
 ## Sezione 2: Obblighi in caso di sospetto di riciclaggio di denaro
 
@@ -204,78 +273,100 @@ L’intermediario finanziario che:
 
 - a.
   sa o ha il sospetto fondato che i valori patrimoniali oggetto di una relazione d’affari:
-  - 1.[^49] sono in relazione con un reato ai sensi degli articoli 260<sup>ter</sup> o 305<sup>bis</sup> CP[^50],
-  - 2.[^51] provengono da un crimine o da un delitto fiscale qualificato secondo l’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP,
-  - 3.[^52] sottostanno alla facoltà di disporre di un’organizzazione criminale o terroristica, o
+  - 1.[^71] sono in relazione con un reato ai sensi degli articoli 260<sup>ter</sup> o 305<sup>bis</sup> CP[^72],
+  - 2.[^73] provengono da un crimine o da un delitto fiscale qualificato secondo l’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP,
+  - 3.[^74] sottostanno alla facoltà di disporre di un’organizzazione criminale o terroristica, o
   - 4. servono al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP);
 - b. interrompe le trattative per l’avvio di una relazione d’affari a causa di un sospetto fondato di cui alla lettera a;
-- c.[^53] alla luce degli accertamenti svolti secondo l’articolo 6 capoverso 2 lettera d sa o ha motivo di presumere che i dati di una persona o di un’organizzazione trasmessi conformemente all’articolo 22*a* capoverso 2 o 3 coincidono con i dati di una controparte, di un avente economicamente diritto o di una persona autorizzata a firmare di una relazione d’affari o di una transazione,
+- c.[^75] alla luce degli accertamenti svolti secondo l’articolo 6 capoverso 2 lettera d sa o ha motivo di presumere che i dati di una persona o di un’organizzazione trasmessi conformemente all’articolo 22*a* capoverso 2 o 3 coincidono con i dati di una controparte, di un avente economicamente diritto o di una persona autorizzata a firmare di una relazione d’affari o di una transazione,
 
-ne dà senza indugio comunicazione all’Ufficio di comunicazione in materia di riciclaggio di denaro secondo l’articolo 23 (Ufficio di comunicazione).[^54]
+ne dà senza indugio comunicazione all’Ufficio di comunicazione in materia di riciclaggio di denaro secondo l’articolo 23 (Ufficio di comunicazione).[^76]
 
 <sup>1bis</sup>
 
 Il commerciante che sa o ha il sospetto fondato che il denaro contante utilizzato per una transazione commerciale:
 
-- a. [^55] è in relazione con un reato ai sensi degli articoli 260<sup>ter</sup> o 305<sup>bis</sup> CP;
+- a. [^77] è in relazione con un reato ai sensi degli articoli 260<sup>ter</sup> o 305<sup>bis</sup> CP;
 - b. proviene da un crimine o da un delitto fiscale qualificato secondo l’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP;
-- c. [^56] sottostà alla facoltà di disporre di un’organizzazione criminale o terroristica; o
-- d.[^57] serve al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP),
+- c. [^78] sottostà alla facoltà di disporre di un’organizzazione criminale o terroristica; o
+- d.[^79] serve al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP),
 
-ne dà senza indugio comunicazione all’Ufficio di comunicazione.[^58]
+ne dà senza indugio comunicazione all’Ufficio di comunicazione.[^80]
 
-<sup>1ter</sup> Nelle comunicazioni di cui ai capoversi 1 e 1<sup>bis</sup> deve figurare il nome dell’intermediario finanziario o del commerciante. Il nome degli impiegati incaricati del caso può non esservi menzionato, purché l’Ufficio di comunicazione e la competente autorità di perseguimento penale possano prendere senza indugio contatto con loro.[^59]
+<sup>1ter</sup>
 
-<sup>1quater</sup> Nei casi di cui al capoverso 1 il sospetto è fondato se l’intermediario finanziario ha un indizio concreto o più elementi secondo cui per i valori patrimoniali implicati nella relazione d’affari potrebbero essere adempiuti i criteri di cui al capoverso 1 lettera a e se i chiarimenti supplementari effettuati conformemente all’articolo 6 non permettono di fugare tale sospetto.[^60]
+Il consulente ne dà senza indugio comunicazione all’Ufficio di comunicazione se:
 
-<sup>2</sup> Non soggiacciono all’obbligo di comunicazione gli avvocati e i notai che sottostanno al segreto professionale conformemente all’articolo 321 CP.
+- a.
+  sa o ha il sospetto fondato che i valori patrimoniali implicati nella transazione o nella prestazione di servizi:
+  - 1. sono in relazione con un reato ai sensi degli articoli 260<sup>ter</sup> o 305<sup>bis</sup> CP,
+  - 2. provengono da un crimine o da un delitto fiscale qualificato secondo l’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP,
+  - 3. sottostanno alla facoltà di disporre di un’organizzazione criminale o terroristica, o
+  - 4. servono al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP);
+- b. interrompe le trattative relative ai suoi servizi a causa di un sospetto fondato di cui alla lettera a;
+- c. alla luce degli accertamenti svolti secondo l’articolo 8*b* capoverso 3 sa o ha motivo di presumere che i dati di una persona o di un’organizzazione trasmessi conformemente all’articolo 22a capoverso 2 coincidono con i dati di un cliente, di un avente economicamente diritto o di una persona autorizzata a firmare in una relazione d’affari, una transazione o una prestazione di servizi.[^81]
 
-###### Art. 9a[^61] Ordini di clienti concernenti i valori patrimoniali segnalati
+<sup>1quater</sup> Nelle comunicazioni di cui ai capoversi 1, 1<sup>bis</sup> e 1<sup>ter</sup> deve figurare il nome dell’intermediario finanziario, del commerciante o del consulente. Il nome degli impiegati dell’intermediario finanziario, del commerciante o del consulente incaricati del caso può non esservi menzionato, purché l’Ufficio di comunicazione e la competente autorità di perseguimento penale possano prendere senza indugio contatto con loro.[^82]
 
-<sup>1</sup> Durante l’analisi svolta dall’Ufficio di comunicazione secondo l’articolo 23 capoverso 2, l’intermediario finanziario esegue gli ordini dei clienti che riguardano i valori patrimoniali segnalati secondo l’articolo 9 capoverso 1 lettera a della presente legge oppure secondo l’articolo 305<sup>ter</sup> capoverso 2 CP[^62].
+<sup>1quinquies</sup> Nei casi di cui al capoverso 1 il sospetto è fondato se l’intermediario finanziario ha un indizio concreto o più elementi secondo cui per i valori patrimoniali implicati nella relazione d’affari potrebbero essere adempiuti i criteri di cui al capoverso 1 lettera a e se i chiarimenti supplementari effettuati conformemente all’articolo 6 non permettono di fugare tale sospetto.[^83]
 
-<sup>2</sup> L’intermediario finanziario esegue gli ordini dei clienti che riguardano importanti valori patrimoniali soltanto in una forma tale da consentire alle autorità di perseguimento penale di seguirne la traccia.[^63]
+<sup>1sexies</sup> La definizione di sospetto fondato di cui al capoverso 1<sup>quinquies</sup> si applica per analogia ai casi di cui ai capoversi 1<sup>bis</sup> e 1<sup>ter</sup>.[^84]
 
-###### Art. 9b[^64] Interruzione della relazione d’affari
+<sup>2</sup>
 
-<sup>1</sup> Se, dopo una comunicazione secondo l’articolo 9 capoverso 1 lettera a della presente legge o secondo l’articolo 305<sup>ter</sup> capoverso 2 CP[^65], l’Ufficio di comunicazione non notifica all’intermediario finanziario entro 40 giorni feriali la trasmissione a un’autorità di perseguimento penale delle informazioni comunicate, l’intermediario finanziario può interrompere la relazione d’affari.
+Chi opera in qualità di avvocato o notaio soggiace all’obbligo di comunicazione dei sospetti soltanto se:
+
+- a. effettua una transazione finanziaria in nome o per conto di un cliente; e
+- b. le informazioni di cui è in possesso non sono protette dal segreto professionale secondo l’articolo 321 CP.[^85]
+
+###### Art. 9a[^86] Ordini di clienti concernenti i valori patrimoniali segnalati
+
+<sup>1</sup> Durante l’analisi svolta dall’Ufficio di comunicazione secondo l’articolo 23 capoverso 2, l’intermediario finanziario esegue gli ordini dei clienti che riguardano i valori patrimoniali segnalati secondo l’articolo 9 capoverso 1 lettera a della presente legge oppure secondo l’articolo 305<sup>ter</sup> capoverso 2 CP[^87].
+
+<sup>2</sup> L’intermediario finanziario esegue gli ordini dei clienti che riguardano importanti valori patrimoniali soltanto in una forma tale da consentire alle autorità di perseguimento penale di seguirne la traccia.[^88]
+
+###### Art. 9b[^89] Interruzione della relazione d’affari
+
+<sup>1</sup> Se, dopo una comunicazione secondo l’articolo 9 capoverso 1 lettera a della presente legge o secondo l’articolo 305<sup>ter</sup> capoverso 2 CP[^90], l’Ufficio di comunicazione non notifica all’intermediario finanziario entro 40 giorni feriali la trasmissione a un’autorità di perseguimento penale delle informazioni comunicate, l’intermediario finanziario può interrompere la relazione d’affari.
 
 <sup>2</sup> L’intermediario finanziario che intende interrompere la relazione d’affari può permettere il prelievo di importanti valori patrimoniali soltanto in una forma tale da consentire alle autorità di perseguimento penale di seguirne la traccia.
+
+<sup>2bis</sup> Il consulente che effettua una comunicazione può interrompere la relazione d’affari in qualsiasi momento.[^91]
 
 <sup>3</sup> L’interruzione della relazione d’affari e la data dell’interruzione devono essere comunicate senza indugio all’Ufficio di comunicazione.
 
 <sup>4</sup> Dopo l’interruzione della relazione d’affari il divieto d’informazione di cui all’articolo 10*a* capoverso 1 deve continuare a essere rispettato.
 
-###### Art. 10[^66] Blocco dei beni
+###### Art. 10[^92] Blocco dei beni
 
-<sup>1</sup> L’intermediario finanziario blocca i valori patrimoniali affidatigli che sono oggetto della comunicazione di cui all’articolo 9 capoverso 1 lettera a della presente legge o all’articolo 305<sup>ter</sup> capoverso 2 CP[^67] non appena l’Ufficio di comunicazione gli notifica di aver trasmesso a un’autorità di perseguimento penale le informazioni comunicate.[^68]
+<sup>1</sup> L’intermediario finanziario blocca i valori patrimoniali affidatigli che sono oggetto della comunicazione di cui all’articolo 9 capoverso 1 lettera a della presente legge o all’articolo 305<sup>ter</sup> capoverso 2 CP[^93] non appena l’Ufficio di comunicazione gli notifica di aver trasmesso a un’autorità di perseguimento penale le informazioni comunicate.[^94]
 
 <sup>1bis</sup> L’intermediario finanziario blocca senza indugio i valori patrimoniali affidatigli che sono oggetto della comunicazione di cui all’articolo 9 capoverso 1 lettera c.
 
-<sup>2</sup> L’intermediario finanziario protrae il blocco dei beni fino a ricevimento di una decisione della competente autorità di perseguimento penale, ma al massimo per cinque giorni feriali a contare da quando l’Ufficio di comunicazione gli ha notificato di aver trasmesso le informazioni comunicate nel caso di cui al capoverso 1 o da quando egli ha effettuato la comunicazione all’Ufficio di comunicazione nel caso di cui al capoverso 1<sup>bis</sup>.[^69]
+<sup>2</sup> L’intermediario finanziario protrae il blocco dei beni fino a ricevimento di una decisione della competente autorità di perseguimento penale, ma al massimo per cinque giorni feriali a contare da quando l’Ufficio di comunicazione gli ha notificato di aver trasmesso le informazioni comunicate nel caso di cui al capoverso 1 o da quando egli ha effettuato la comunicazione all’Ufficio di comunicazione nel caso di cui al capoverso 1<sup>bis</sup>.[^95]
 
-###### Art. 10a[^70] Divieto d’informazione
+###### Art. 10a[^96] Divieto d’informazione
 
-<sup>1</sup> L’intermediario finanziario non può informare né gli interessati né terzi di aver effettuato una comunicazione in virtù dell’articolo 9 della presente legge o dell’articolo 305<sup>ter</sup> capoverso 2 CP[^71]. Non sono considerati terzi le autorità e gli organismi competenti per la vigilanza secondo l’articolo 12 della presente legge o l’articolo 43*a* della legge del 22 giugno 2007[^72] sulla vigilanza dei mercati finanziari (LFINMA), nonché le persone che eseguono verifiche nell’ambito della vigilanza.[^73]
+<sup>1</sup> L’intermediario finanziario non può informare né gli interessati né terzi di aver effettuato una comunicazione in virtù dell’articolo 9 della presente legge o dell’articolo 305<sup>ter</sup> capoverso 2 CP[^97]. Non sono considerati terzi le autorità e gli organismi competenti per la vigilanza secondo l’articolo 12 della presente legge o l’articolo 43*a* della legge del 22 giugno 2007[^98] sulla vigilanza dei mercati finanziari (LFINMA), nonché le persone che eseguono verifiche nell’ambito della vigilanza.[^99]
 
 <sup>2</sup> Se non può procedere lui stesso al blocco dei beni, può informare l’intermediario finanziario sottoposto alla presente legge in grado di procedervi.
 
 <sup>3</sup>
 
-Può altresì informare un altro intermediario finanziario sottoposto alla presente legge di aver effettuato una comunicazione in virtù dell’articolo 9 della presente legge o dell’articolo 305<sup>ter</sup> capoverso 2 CP, se ciò è necessario all’osservanza degli obblighi derivanti dalla presente legge e se entrambi gli intermediari finanziari:[^74]
+Può altresì informare un altro intermediario finanziario sottoposto alla presente legge di aver effettuato una comunicazione in virtù dell’articolo 9 della presente legge o dell’articolo 305<sup>ter</sup> capoverso 2 CP, se ciò è necessario all’osservanza degli obblighi derivanti dalla presente legge e se entrambi gli intermediari finanziari:[^100]
 
 - a. forniscono a un cliente servizi comuni nell’ambito della gestione dei suoi beni in virtù di una collaborazione convenuta per contratto; oppure
 - b. appartengono al medesimo gruppo di società.
 
-<sup>3bis</sup> Può altresì informare la società madre all’estero alle condizioni stabilite all’articolo 4<sup>quinquies</sup> LBCR[^75] di aver effettuato una comunicazione in virtù dell’articolo 9 della presente legge o dell’articolo 305<sup>ter</sup> capoverso 2 CP, sempreché la società madre si impegni a osservare il divieto d’informazione. L’autorità di vigilanza della società madre non è considerata terzo.[^76]
+<sup>3bis</sup> Può altresì informare la società madre all’estero alle condizioni stabilite all’articolo 4<sup>quinquies</sup> LBCR[^101] di aver effettuato una comunicazione in virtù dell’articolo 9 della presente legge o dell’articolo 305<sup>ter</sup> capoverso 2 CP, sempreché la società madre si impegni a osservare il divieto d’informazione. L’autorità di vigilanza della società madre non è considerata terzo.[^102]
 
 <sup>4</sup> L’intermediario finanziario che è stato informato in virtù del capoverso 2 o 3 sottostà al divieto d’informazione di cui al capoverso 1.
 
-<sup>5</sup> Il commerciante non può informare né gli interessati né terzi di aver effettuato una comunicazione in virtù dell’articolo 9.[^77]
+<sup>5</sup> Il commerciante o il consulente non può informare né gli interessati né terzi di aver effettuato una comunicazione in virtù dell’articolo 9. Non sono considerati terzi le autorità e gli organismi competenti per la vigilanza secondo l’articolo 12, nonché le persone che eseguono verifiche nell’ambito della vigilanza.[^103]
 
-<sup>6</sup> Il divieto di informare di cui ai capoversi 1 e 5 non si applica quando si tratta di tutelare interessi propri nell’ambito di un processo civile o di un procedimento penale o amministrativo.[^78]
+<sup>6</sup> Il divieto di informare di cui ai capoversi 1 e 5 non si applica quando si tratta di tutelare interessi propri nell’ambito di un processo civile o di un procedimento penale o amministrativo.[^104]
 
-###### Art. 11[^79] Esclusione della responsabilità penale e civile
+###### Art. 11[^105] Esclusione della responsabilità penale e civile
 
 <sup>1</sup> Chi in buona fede effettua una comunicazione di cui all’articolo 9 o procede a un blocco dei beni di cui all’articolo 10 non può essere perseguito per violazione del segreto d’ufficio, del segreto professionale o del segreto d’affari, né essere reso responsabile di una violazione di contratto.
 
@@ -283,24 +374,24 @@ Può altresì informare un altro intermediario finanziario sottoposto alla prese
 
 Il capoverso 1 si applica anche:
 
-- a. agli intermediari finanziari che effettuano comunicazioni ai sensi dell’articolo 305<sup>ter</sup> capoverso 2 CP[^80];
+- a. agli intermediari finanziari che effettuano comunicazioni ai sensi dell’articolo 305<sup>ter</sup> capoverso 2 CP[^106];
 - b. alle imprese di revisione che effettuano comunicazioni ai sensi dell’articolo 15 capoverso 5;
-- c. agli organismi di vigilanza di cui all’articolo 43*a* LFINMA[^81] che effettuano comunicazioni ai sensi dell’articolo 16 capoverso 1;
-- d. agli organismi di autodisciplina che effettuano comunicazioni ai sensi dell’articolo 27 capoverso 4.[^82]
+- c. agli organismi di vigilanza di cui all’articolo 43*a* LFINMA[^107] che effettuano comunicazioni ai sensi dell’articolo 16 capoverso 1;
+- d. agli organismi di autodisciplina che effettuano comunicazioni ai sensi dell’articolo 27 capoverso 4.[^108]
 
-## Sezione 3:[^83] Consegna di informazioni
+## Sezione 3:[^109] Consegna di informazioni
 
 ###### Art. 11a
 
-<sup>1</sup> Se l’Ufficio di comunicazione necessita di informazioni complementari per analizzare una comunicazione ricevuta conformemente all’articolo 9 della presente legge o all’articolo 305<sup>ter</sup> capoverso 2 CP[^84], l’intermediario finanziario autore della comunicazione gliele consegna su richiesta, sempreché ne sia in possesso.
+<sup>1</sup> Se l’Ufficio di comunicazione necessita di informazioni complementari per analizzare una comunicazione ricevuta conformemente all’articolo 9 della presente legge o all’articolo 305<sup>ter</sup> capoverso 2 CP[^110], l’autore della comunicazione gliele consegna su richiesta, sempreché ne sia in possesso.[^111]
 
-<sup>2</sup> Se da quest’analisi risulta che in una transazione o in una relazione d’affari sono o sono stati coinvolti, oltre all’intermediario finanziario autore della comunicazione, anche altri intermediari finanziari, questi consegnano su richiesta all’Ufficio di comunicazione tutte le informazioni pertinenti, sempreché ne siano in possesso.
+<sup>2</sup> Se da quest’analisi risulta che in una relazione d’affari, un’operazione, una transazione o una prestazione di servizi sono o sono stati coinvolti, oltre all’autore della comunicazione, anche altri intermediari finanziari o altri consulenti, questi consegnano su richiesta all’Ufficio di comunicazione tutte le informazioni pertinenti, sempreché ne siano in possesso. Chi opera in qualità di avvocato o notaio è tenuto a consegnare informazioni soltanto alle condizioni di cui all’articolo 9 capoverso 2.[^112]
 
-<sup>2bis</sup> Se dall’analisi di informazioni provenienti da un Ufficio di comunicazione estero risulta che, in una transazione o in una relazione d’affari relativa a queste informazioni, sono o sono stati coinvolti intermediari finanziari sottoposti alla presente legge, questi consegnano su richiesta all’Ufficio di comunicazione tutte le informazioni pertinenti, sempreché ne siano in possesso.[^85]
+<sup>2bis</sup> Se dall’analisi di informazioni provenienti da un ufficio di comunicazione estero risulta che, in una relazione d’affari, un’operazione, una transazione o una prestazione di servizi relativa a queste informazioni, sono o sono stati coinvolti intermediari finanziari o consulenti sottoposti alla presente legge, questi consegnano su richiesta all’Ufficio di comunicazione tutte le informazioni pertinenti, sempreché ne siano in possesso. Chi opera in qualità di avvocato o di notaio è tenuto a consegnare informazioni soltanto alle condizioni di cui all’articolo 9 capoverso 2.[^113]
 
-<sup>3</sup> L’Ufficio di comunicazione impartisce agli intermediari finanziari di cui ai capoversi 1–2<sup>bis</sup> un termine per la consegna delle informazioni.[^86]
+<sup>3</sup> L’Ufficio di comunicazione impartisce agli intermediari finanziari e ai consulenti di cui ai capoversi 1–2<sup>bis</sup> un termine per la consegna delle informazioni.[^114]
 
-<sup>4</sup> Gli intermediari finanziari sottostanno al divieto d’informazione di cui all’articolo 10*a* capoverso 1.
+<sup>4</sup> Il divieto d’informazione di cui all’articolo 10*a* capoversi 1 e 5 si applica per analogia agli intermediari finanziari e ai consulenti che ricevono una richiesta dall’Ufficio di comunicazione in virtù del capoverso 2 o 2<sup>bis</sup>.[^115]
 
 <sup>5</sup> L’esclusione della responsabilità penale e civile ai sensi dell’articolo 11 si applica per analogia.
 
@@ -308,78 +399,87 @@ Il capoverso 1 si applica anche:
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 12[^87] Competenza
+###### Art. 12[^116] Competenza
 
-La vigilanza relativa all’osservanza degli obblighi secondo il capitolo 2 da parte degli intermediari finanziari compete:
+La vigilanza sull’osservanza degli obblighi secondo il capitolo 2 da parte degli intermediari finanziari e dei consulenti compete:[^117]
 
-- a.[^88] alla FINMA, per gli intermediari finanziari di cui all’articolo 2 capoverso 2 lettere a–d<sup>quater</sup>;
-- b.[^89] alla CFCG, per gli intermediari finanziari di cui all’articolo 2 capoverso 2 lettera e;
-- b<sup>bis</sup>.[^90] all’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD[^91] (autorità intercantonale), per gli intermediari finanziari di cui all’articolo 2 capoverso 2 lettera f;
-- b<sup>ter</sup>.[^92] all’Ufficio centrale di controllo dei metalli preziosi (Ufficio centrale), per gli intermediari finanziari di cui all’articolo 2 capoverso 2 lettera g;
-- c.[^93] agli organismi di autodisciplina riconosciuti (art. 24), per gli intermediari finanziari di cui all’articolo 2 capoverso 3.
+- a.[^118] alla FINMA, per gli intermediari finanziari di cui all’articolo 2 capoverso 2 lettere a–d<sup>quater</sup>;
+- b.[^119] alla CFCG, per gli intermediari finanziari di cui all’articolo 2 capoverso 2 lettera e;
+- [tab] b<sup>bis</sup>.[^120] all’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD[^121] (autorità intercantonale), per gli intermediari finanziari di cui all’articolo 2 capoverso 2 lettera f;
+- b<sup>ter</sup>.[^122] all’Ufficio centrale di controllo dei metalli preziosi (Ufficio centrale), per gli intermediari finanziari di cui all’articolo 2 capoverso 2 lettera g;
+- c.[^123] agli organismi di autodisciplina riconosciuti (art. 24), per gli intermediari finanziari di cui all’articolo 2 capoverso 3;
+- d.[^124] agli organismi di autodisciplina riconosciuti (art. 24), per i consulenti.
 
-###### Art. 13[^94]
+###### Art. 12a[^125] Coordinamento della vigilanza
 
-###### Art. 14[^95] Affiliazione a un organismo di autodisciplina
+<sup>1</sup> Chi in quanto intermediario finanziario di cui all’articolo 2 capoverso 2 è assoggettato a un’autorità di vigilanza istituita da una legge speciale ed esercita un’attività di consulente è sottoposto alla vigilanza di tale autorità per l’insieme delle sue attività.
 
-<sup>1</sup> Gli intermediari finanziari di cui all’articolo 2 capoverso 3 devono affiliarsi a un organismo di autodisciplina.
+<sup>2</sup> Chi è affiliato a un organismo di autodisciplina riconosciuto per la sua attività di intermediario finanziario di cui all’articolo 2 capoverso 3 ed esercita un’attività di consulente è sottoposto alla vigilanza di tale organismo per l’insieme delle sue attività.
+
+<sup>3</sup> Gli intermediari finanziari di cui all’articolo 2 capoverso 2 lettera a<sup>bis</sup> assoggettati alla vigilanza di un organismo di vigilanza ai sensi dell’articolo 43*a* LFINMA[^126] sono sottoposti alla vigilanza di tale organismo per l’insieme delle loro attività.
+
+###### Art. 13[^127]
+
+###### Art. 14[^128] Affiliazione a un organismo di autodisciplina
+
+<sup>1</sup> Gli intermediari finanziari di cui all’articolo 2 capoverso 3 e i consulenti devono affiliarsi a un organismo di autodisciplina.[^129]
 
 <sup>2</sup>
 
-Gli intermediari finanziari di cui all’articolo 2 capoverso 3 hanno diritto all’affiliazione a un organismo di autodisciplina se:
+Essi hanno diritto all’affiliazione a un organismo di autodisciplina se:[^130]
 
 - a. dispongono di prescrizioni interne e di un’organizzazione che garantiscono l’osservanza degli obblighi derivanti dalla presente legge;
 - b. godono di una buona reputazione e offrono la garanzia dell’osservanza degli obblighi derivanti dalla presente legge;
 - c. anche le persone incaricate della loro amministrazione e gestione adempiono le condizioni di cui alla lettera b; e
 - d. le persone che vi detengono una partecipazione qualificata godono di una buona reputazione e garantiscono che l’influenza da loro esercitata non pregiudichi un’attività prudente e solida.
 
-<sup>3</sup> Gli organismi di autodisciplina possono subordinare l’affiliazione all’esercizio dell’attività in determinati settori.
+<sup>3</sup> Gli organismi di autodisciplina possono subordinare l’affiliazione all’esercizio dell’attività in determinati settori. Nei propri regolamenti possono altresì prevedere ulteriori condizioni di affiliazione.[^131]
 
-###### Art. 15[^96] Obbligo di verifica per i commercianti
+###### Art. 15[^132] Obbligo di verifica per i commercianti
 
-<sup>1</sup> I commercianti sottostanti agli obblighi di diligenza di cui all’articolo 8*a* devono incaricare un’impresa di revisione di verificare che rispettino gli obblighi previsti dal capitolo 2.[^97]
+<sup>1</sup> I commercianti sottostanti agli obblighi di diligenza di cui all’articolo 8*a* devono incaricare un’impresa di revisione di verificare che rispettino gli obblighi previsti dal capitolo 2.[^133]
 
-<sup>2</sup> Può essere incaricato quale impresa di revisione chiunque è abilitato come impresa di revisione ai sensi dell’articolo 6 della legge del 16 dicembre 2005[^98] sui revisori e dispone delle conoscenze specialistiche e dell’esperienza necessarie.[^99]
+<sup>2</sup> Può essere incaricato quale impresa di revisione chiunque è abilitato come impresa di revisione ai sensi dell’articolo 6 della legge del 16 dicembre 2005[^134] sui revisori e dispone delle conoscenze specialistiche e dell’esperienza necessarie.[^135]
 
-<sup>3</sup> I commercianti sono tenuti a fornire all’impresa di revisione tutte le informazioni e i documenti necessari alla verifica.[^100]
+<sup>3</sup> I commercianti sono tenuti a fornire all’impresa di revisione tutte le informazioni e i documenti necessari alla verifica.[^136]
 
-<sup>4</sup> L’impresa di revisione verifica l’osservanza degli obblighi previsti dalla presente legge e in merito allestisce un rapporto all’attenzione dell’organo responsabile del commerciante sottoposto a verifica.[^101]
+<sup>4</sup> L’impresa di revisione verifica l’osservanza degli obblighi previsti dalla presente legge e in merito allestisce un rapporto all’attenzione dell’organo responsabile del commerciante sottoposto a verifica.[^137]
 
 <sup>5</sup>
 
-Se un commerciante viene meno all’obbligo di comunicazione, l’impresa di revisione ne dà senza indugio comunicazione all’Ufficio di comunicazione se ha il sospetto fondato che:[^102]
+Se un commerciante viene meno all’obbligo di comunicazione, l’impresa di revisione ne dà senza indugio comunicazione all’Ufficio di comunicazione se ha il sospetto fondato che:[^138]
 
-- a.[^103] è stato commesso uno dei reati di cui all’articolo 260<sup>ter</sup> o 305<sup>bis</sup> CP[^104];
+- a.[^139] è stato commesso uno dei reati di cui all’articolo 260<sup>ter</sup> o 305<sup>bis</sup> CP[^140];
 - b. i valori patrimoniali provengono da un crimine o da un delitto fiscale qualificato secondo l’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP;
-- c.[^105] i valori patrimoniali sottostanno alla facoltà di disporre di un’organizzazione criminale o terroristica; o
-- d.[^106] i valori patrimoniali servono al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP).
+- c.[^141] i valori patrimoniali sottostanno alla facoltà di disporre di un’organizzazione criminale o terroristica; o
+- d.[^142] i valori patrimoniali servono al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP).
 
-## Sezione 2:[^107] Obbligo di comunicazione delle autorità di vigilanza e degli organismi di vigilanza[^108]
+## Sezione 2:[^143] Obbligo di comunicazione delle autorità di vigilanza e degli organismi di vigilanza[^144]
 
-###### Art. 16[^109]
+###### Art. 16[^145]
 
 <sup>1</sup>
 
-La FINMA, la CFCG, l’autorità intercantonale, l’Ufficio centrale e gli organismi di vigilanza, se hanno il sospetto fondato che:[^110]
+La FINMA, la CFCG, l’autorità intercantonale, l’Ufficio centrale e gli organismi di vigilanza, se hanno il sospetto fondato che:[^146]
 
-- a.[^111] sia stato commesso un reato ai sensi degli articoli 260<sup>ter</sup>, 305<sup>bis</sup> o 305<sup>ter</sup> capoverso 1 CP[^112];
-- b.[^113] valori patrimoniali provengano da un crimine o da un delitto fiscale qualificato di cui all’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP;
-- c.[^114] valori patrimoniali sottostiano alla facoltà di disporre di un’organizzazione criminale o terroristica; o
-- d.[^115] valori patrimoniali servano al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP),
+- a.[^147] sia stato commesso un reato ai sensi degli articoli 260<sup>ter</sup>, 305<sup>bis</sup> o 305<sup>ter</sup> capoverso 1 CP[^148];
+- b.[^149] valori patrimoniali provengano da un crimine o da un delitto fiscale qualificato di cui all’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP;
+- c.[^150] valori patrimoniali sottostiano alla facoltà di disporre di un’organizzazione criminale o terroristica; o
+- d.[^151] valori patrimoniali servano al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP),
 
 ne danno senza indugio comunicazione all’Ufficio di comunicazione.
 
 <sup>2</sup> Tale obbligo sussiste soltanto nella misura in cui l’intermediario finanziario o l’organismo di autodisciplina non vi abbiano già adempiuto.
 
-<sup>3</sup> L’organismo di vigilanza trasmette nel contempo alla FINMA una copia della comunicazione.[^116]
+<sup>3</sup> L’organismo di vigilanza trasmette nel contempo alla FINMA una copia della comunicazione.[^152]
 
-## Sezione 3:[^117] Vigilanza sugli intermediari finanziari ai sensi dell’articolo 2 capoverso 2
+## Sezione 3:[^153] Vigilanza sugli intermediari finanziari ai sensi dell’articolo 2 capoverso 2
 
-###### Art. 17[^118]
+###### Art. 17[^154]
 
 <sup>1</sup>
 
-Gli obblighi di diligenza secondo il capitolo 2 e la legislazione sui giochi in denaro sono concretizzati per via d’ordinanza:
+Gli obblighi di diligenza secondo il capitolo 2 sezione 1 e la legislazione sui giochi in denaro sono concretizzati per via d’ordinanza:[^155]
 
 - a. dalla FINMA, per gli intermediari finanziari di cui all’articolo 2 capoverso 2 lettere a–d<sup>ter</sup>;
 - b. dalla CFCG, per gli intermediari finanziari di cui all’articolo 2 capoverso 2 lettera e;
@@ -388,95 +488,112 @@ Gli obblighi di diligenza secondo il capitolo 2 e la legislazione sui giochi in 
 
 <sup>2</sup> Le autorità di cui al capoverso 1 stabiliscono le modalità di adempimento degli obblighi di diligenza. Al riguardo possono riconoscere un’autodisciplina.
 
-## Sezione 3a: Vigilanza sugli intermediari finanziari ai sensi dell’articolo 2 capoverso 3[^119]
+## Sezione 3a: Vigilanza sugli intermediari finanziari ai sensi dell’articolo 2 capoverso 3 e sui consulenti[^156]
 
-###### Art. 18 Compiti della FINMA[^120]
+###### Art. 18 Compiti della FINMA[^157]
 
 <sup>1</sup>
 
-La FINMA ha i seguenti compiti nell’ambito della vigilanza sugli intermediari finanziari ai sensi dell’articolo 2 capoverso 3:[^121]
+La FINMA ha i seguenti compiti nell’ambito della vigilanza sugli intermediari finanziari di cui all’articolo 2 capoverso 3 e sui consulenti:[^158]
 
 - a. riconosce gli organismi di autodisciplina e revoca loro il riconoscimento;
-- b.[^122] vigila sugli organismi di autodisciplina;
-- c. approva i regolamenti emanati dagli organismi di autodisciplina secondo l’articolo 25, come pure le relative modifiche;
+- b.[^159] vigila sugli organismi di autodisciplina;
+- c.[^160] approva i regolamenti emanati dagli organismi di autodisciplina secondo l’articolo 25, come pure le relative modifiche; assicura in particolare che le condizioni di affiliazione previste dagli organismi di autodisciplina rispettino i principi della parità di trattamento e della libertà economica e che le sanzioni si iscrivano in un quadro uniforme;
 - d. provvede affinché gli organismi di autodisciplina facciano applicare i loro regolamenti;
-- e. e f.[^123] ...
+- e.[^161] approva il regolamento d’arbitrato emanato in virtù dell’articolo 25*a* capoverso 2;
+- f.[^162] ...
 
-<sup>2</sup> ...[^124]
+<sup>2</sup> ...[^163]
 
-<sup>3</sup> Al fine di garantire il rispetto del segreto professionale, gli organismi di autodisciplina devono far effettuare da avvocati e notai i controlli su avvocati e notai che la presente legge prevede (controlli LRD).[^125]
+<sup>3</sup> ...[^164]
 
-<sup>4</sup>
+<sup>4</sup> ...[^165]
 
-Gli avvocati e i notai incaricati di effettuare i controlli LRD devono:
+###### Art. 18a[^166] Rispetto del segreto professionale
+
+<sup>1</sup> Al fine di garantire il rispetto del segreto professionale, gli organismi di autodisciplina devono far effettuare da avvocati e notai i controlli su avvocati e notai che la presente legge prevede (controlli LRD).
+
+<sup>2</sup>
+
+Gli avvocati e i notai incaricati di effettuare i controlli LRD devono imperativamente soddisfare le seguenti condizioni:
 
 - a. essere titolari di un brevetto di avvocato o di notaio;
 - b. garantire un’attività di controllo ineccepibile;
 - c. dimostrare di conoscere le pertinenti disposizioni della presente legge, nonché di avere acquisito esperienza e di aver seguito una formazione continua in tale ambito;
-- d. dimostrare la propria indipendenza dal membro oggetto del controllo.[^126]
+- d. dimostrare la propria indipendenza dal membro dell’organismo di autodisciplina oggetto del controllo.
 
-###### Art. 18a[^127] Elenco pubblico
+<sup>3</sup> A condizione che sussistano indizi oggettivi di una violazione degli obblighi di diligenza, che sia assolutamente necessario per il controllo e che il segreto professionale sia stato sciolto da un giudice o dal cliente, gli avvocati e i notai trasmettono agli avvocati e ai notai incaricati di effettuare i controlli LRD le informazioni coperte dal segreto professionale. Gli organismi di autodisciplina definiscono gli indizi oggettivi di una violazione degli obblighi di diligenza.
 
-<sup>1</sup> La FINMA tiene un elenco degli intermediari finanziari ai sensi dell’articolo 2 capoverso 3 affiliati a un organizzazione di autodisciplina. Tale elenco è accessibile al pubblico in forma elettronica.
+<sup>4</sup> Fatto salvo il capoverso 3, gli avvocati e i notai incaricati di effettuare i controlli LRD non possono accedere alle informazioni coperte dal segreto professionale. Non possono comunicare all’organismo di autodisciplina o ad altre autorità le informazioni divenute accessibili dopo lo scioglimento dal segreto professionale e riferiscono agli organismi di autodisciplina in merito ai controlli effettuati senza includere tali informazioni. Si assicurano che, nel rispetto del segreto professionale, le informazioni e i documenti raccolti nel quadro dei controlli siano conservati in modo sicuro.
 
-<sup>2</sup> La FINMA rende accessibili tali dati mediante una procedura di richiamo.
+<sup>5</sup> Lo scioglimento dal segreto professionale spetta al giudice dei provvedimenti coercitivi del luogo di domicilio del consulente.
 
-###### Art. 19[^128]
+<sup>6</sup> Se, in applicazione del diritto cantonale, un notaio sottostà anche ai controlli di un’autorità di vigilanza cantonale e l’incaricato di effettuare tali controlli adempie sia le condizioni di cui al capoverso 2 sia quelle del diritto cantonale, i controlli possono essere coordinati.
 
-###### Art. 19a[^129]
+###### Art. 18b[^167] Elenco pubblico
 
-###### Art. 19b[^130]
+<sup>1</sup> La FINMA tiene un elenco degli intermediari finanziari di cui all’articolo 2 capoverso 3 e dei consulenti affiliati a un organismo di autodisciplina. Tale elenco è accessibile al pubblico in forma elettronica.
 
-###### Art. 20[^131] Esercizio di un’attività senza affiliazione a un organismo di autodisciplina
+<sup>2</sup> La FINMA rende accessibili i dati dell’elenco mediante una procedura di richiamo.
 
-<sup>1</sup> Contro gli intermediari finanziari che violano l’obbligo di affiliazione a un organismo di autodisciplina di cui all’articolo 14 capoverso 1 la FINMA può avvalersi degli strumenti di vigilanza previsti dagli articoli 29–37 LFINMA[^132].
+###### Art. 19[^168]
+
+###### Art. 19a[^169]
+
+###### Art. 19b[^170]
+
+###### Art. 20[^171] Esercizio di un’attività senza affiliazione a un organismo di autodisciplina
+
+<sup>1</sup> Contro gli intermediari finanziari che violano l’obbligo di affiliazione a un organismo di autodisciplina di cui all’articolo 14 capoverso 1 la FINMA può avvalersi degli strumenti di vigilanza previsti dagli articoli 29–37 LFINMA[^172].
 
 <sup>2</sup> La FINMA può ordinare lo scioglimento delle persone giuridiche, delle società in nome collettivo e delle società in accomandita e la radiazione dal registro di commercio delle ditte individuali.
 
-###### Art. 21 e 22[^133]
+###### Art. 21 e 22[^173]
 
-## Sezione 3b:[^134] Trasmissione di dati su attività terroristiche
+## Sezione 3b:[^174] Trasmissione di dati su attività terroristiche
 
 ###### Art. 22a
 
-<sup>1</sup> Il Dipartimento federale delle finanze (DFF) trasmette alla FINMA, alla CFCG, all’autorità intercantonale e all’Ufficio centrale i dati comunicati e pubblicati da un altro Stato riguardanti persone o organizzazioni che nello Stato in questione, in virtù della Risoluzione 1373 (2001)[^135] del Consiglio di sicurezza dell’ONU, sono state inserite in una lista dei soggetti dediti ad attività terroristiche o che sostengono tali attività.[^136]
+<sup>1</sup> Il Dipartimento federale delle finanze (DFF) trasmette alla FINMA, alla CFCG, all’autorità intercantonale e all’Ufficio centrale i dati comunicati e pubblicati da un altro Stato riguardanti persone o organizzazioni che nello Stato in questione, in virtù della Risoluzione 1373 (2001)[^175] del Consiglio di sicurezza dell’ONU, sono state inserite in una lista dei soggetti dediti ad attività terroristiche o che sostengono tali attività.[^176]
 
 <sup>2</sup>
 
 La FINMA trasmette a sua volta i dati ricevuti dal DFF:
 
-- a.[^137] agli intermediari finanziari di cui all’articolo 2 capoverso 2 lettere a e b–d<sup>quater</sup> a essa sottoposti;
-- b.[^138] agli organismi di vigilanza, all’attenzione degli intermediari finanziari di cui all’articolo 2 capoverso 2 lettera a<sup>bis</sup> sottoposti alla loro vigilanza continua;
-- c. agli organismi di autodisciplina, all’attenzione degli intermediari finanziari a loro affiliati.
+- a.[^177] agli intermediari finanziari di cui all’articolo 2 capoverso 2 lettere a e b–d<sup>quater</sup> a essa sottoposti;
+- b.[^178] agli organismi di vigilanza, all’attenzione degli intermediari finanziari di cui all’articolo 2 capoverso 2 lettera a<sup>bis</sup> sottoposti alla loro vigilanza continua;
+- c.[^179] agli organismi di autodisciplina, all’attenzione dei loro affiliati.
 
-<sup>3</sup> La CFCG, l’autorità intercantonale e l’Ufficio centrale trasmettono i dati ricevuti dal DFF agli intermediari finanziari di cui all’articolo 2 capoverso 2 lettere e–g a loro sottoposti.[^139]
+<sup>3</sup> La CFCG, l’autorità intercantonale e l’Ufficio centrale trasmettono i dati ricevuti dal DFF agli intermediari finanziari di cui all’articolo 2 capoverso 2 lettere e–g a loro sottoposti.[^180]
 
-<sup>4</sup> Il DFF non trasmette alcun dato alla FINMA, alla CFCG, all’autorità intercantonale e all’Ufficio centrale se, dopo avere sentito il Dipartimento federale degli affari esteri, il DFGP, il Dipartimento federale della difesa, della protezione della popolazione e dello sport e il Dipartimento federale dell’economia, della formazione e della ricerca, deve presumere che siano stati violati i diritti umani o principi dello Stato di diritto.[^140]
+<sup>4</sup> Il DFF non trasmette alcun dato alla FINMA, alla CFCG, all’autorità intercantonale e all’Ufficio centrale se, dopo avere sentito il Dipartimento federale degli affari esteri, il DFGP, il Dipartimento federale della difesa, della protezione della popolazione e dello sport e il Dipartimento federale dell’economia, della formazione e della ricerca, deve presumere che siano stati violati i diritti umani o principi dello Stato di diritto.[^181]
 
 ## Sezione 4: Ufficio di comunicazione in materia di riciclaggio di denaro
 
 ###### Art. 23
 
-<sup>1</sup> L’Ufficio di comunicazione in materia di riciclaggio di denaro è gestito dall’Ufficio federale di polizia[^141].
+<sup>1</sup> L’Ufficio di comunicazione in materia di riciclaggio di denaro è gestito dall’Ufficio federale di polizia[^182].
 
-<sup>2</sup> L’Ufficio di comunicazione verifica e analizza le informazioni ricevute. Se necessario richiede informazioni complementari conformemente all’articolo 11*a*.[^142]
+<sup>2</sup> L’Ufficio di comunicazione verifica e analizza le informazioni ricevute. Se necessario richiede informazioni complementari conformemente all’articolo 11*a*.[^183]
 
-<sup>3</sup> L’Ufficio di comunicazione gestisce un proprio sistema d’informazione per la lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata e il finanziamento del terrorismo.[^143]
+<sup>3</sup> L’Ufficio di comunicazione gestisce un proprio sistema d’informazione per la lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata e il finanziamento del terrorismo.[^184]
 
 <sup>4</sup>
 
 L’Ufficio di comunicazione, se ha il sospetto fondato che:
 
-- a.[^144] sia stato commesso un reato ai sensi degli articoli 260<sup>ter</sup>, 305<sup>bis</sup> o 305<sup>ter</sup> capoverso 1 CP[^145];
-- b.[^146] valori patrimoniali provengano da un crimine o da un delitto fiscale qualificato di cui all’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP;
-- c.[^147] valori patrimoniali sottostiano alla facoltà di disporre di un’organizzazione criminale o terroristica; o
+- a.[^185] sia stato commesso un reato ai sensi degli articoli 260<sup>ter</sup>, 305<sup>bis</sup> o 305<sup>ter</sup> capoverso 1 CP[^186];
+- b.[^187] valori patrimoniali provengano da un crimine o da un delitto fiscale qualificato di cui all’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP;
+- c.[^188] valori patrimoniali sottostiano alla facoltà di disporre di un’organizzazione criminale o terroristica; o
 - d. valori patrimoniali servano al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP),
 
-denuncia senza indugio il fatto alla competente autorità di perseguimento penale.[^148]
+denuncia senza indugio il fatto alla competente autorità di perseguimento penale.[^189]
 
-<sup>5</sup> Se trasmette a un’autorità di perseguimento penale le informazioni comunicate da un intermediario finanziario secondo l’articolo 9 capoverso 1 lettera a della presente legge o l’articolo 305<sup>ter</sup> capoverso 2 CP, l’Ufficio di comunicazione ne informa tale intermediario finanziario, sempreché questi non abbia interrotto la relazione d’affari secondo l’articolo 9*b*.[^149]
+<sup>5</sup> Se trasmette a un’autorità di perseguimento penale le informazioni comunicate da un intermediario finanziario o da un consulente secondo l’articolo 9 capoverso 1 lettera a o 1<sup>ter</sup> lettera a della presente legge o secondo l’articolo 305<sup>ter</sup> capoverso 2 CP, l’Ufficio di comunicazione ne informa tale intermediario finanziario o consulente, sempreché questi non abbia interrotto la relazione d’affari secondo l’articolo 9*b*.[^190]
 
-<sup>6</sup> ...[^150]
+<sup>6</sup> ...[^191]
+
+<sup>7</sup> Lo scambio di informazioni con l’Ufficio di comunicazione è effettuato tramite il sistema d’informazione di cui al capoverso 3. Il Consiglio federale stabilisce il contenuto e l’entità delle informazioni da comunicare. L’Ufficio federale di polizia definisce lo standard relativo ai dati applicabile alle informazioni trasmesse tramite il sistema d’informazione.[^192]
 
 ## Sezione 5: Organismi di autodisciplina
 
@@ -487,17 +604,17 @@ denuncia senza indugio il fatto alla competente autorità di perseguimento penal
 Sono riconosciute quali organismi di autodisciplina le organizzazioni che:
 
 - a. dispongono di un regolamento conformemente all’articolo 25;
-- b. vigilano affinché gli intermediari finanziari affiliati osservino gli obblighi disciplinati dal capitolo 2; e
+- b.[^193] vigilano affinché i loro affiliati osservino gli obblighi disciplinati dal capitolo 2;
 - c.
-  offrono la garanzia di un’attività ineccepibile e assicurano che le persone e le società di audit alle quali hanno affidato il controllo:[^151]
+  offrono la garanzia di un’attività ineccepibile e assicurano che le persone e le società di audit alle quali hanno affidato il controllo:[^194]
   - 1. dispongano delle conoscenze professionali necessarie,
   - 2. offrano la garanzia di un’attività di controllo ineccepibile, e
   - 3. siano indipendenti dalla direzione e dall’amministrazione degli intermediari finanziari da controllare;
-- d.[^152] assicurano che le società di audit alle quali hanno affidato il controllo nonché gli auditor responsabili soddisfino i requisiti di cui all’articolo 24*a*.
+- d.[^195] assicurano che le società di audit alle quali hanno affidato il controllo nonché gli auditor responsabili soddisfino i requisiti di cui all’articolo 24*a*.
 
-<sup>2</sup> Gli organismi di autodisciplina delle imprese di trasporto titolari di una concessione secondo la legge del 20 marzo 2009[^153] sul trasporto di viaggiatori devono essere indipendenti dalla direzione.[^154]
+<sup>2</sup> Gli organismi di autodisciplina delle imprese di trasporto titolari di una concessione secondo la legge del 20 marzo 2009[^196] sul trasporto di viaggiatori devono essere indipendenti dalla direzione.[^197]
 
-###### Art. 24a[^155] Abilitazione delle società di audit e degli auditor responsabili
+###### Art. 24a[^198] Abilitazione delle società di audit e degli auditor responsabili
 
 <sup>1</sup> L’organismo di autodisciplina rilascia alle società di audit e agli auditor responsabili l’abilitazione necessaria e vigila sulla loro attività.
 
@@ -505,9 +622,9 @@ Sono riconosciute quali organismi di autodisciplina le organizzazioni che:
 
 La società di audit è abilitata se:
 
-- a. è abilitata dall’Autorità federale di sorveglianza dei revisori a esercitare la funzione di revisore secondo l’articolo 6 della legge del 16 dicembre 2005[^156] sui revisori;
+- a. è abilitata dall’Autorità federale di sorveglianza dei revisori a esercitare la funzione di revisore secondo l’articolo 6 della legge del 16 dicembre 2005[^199] sui revisori;
 - b. è sufficientemente organizzata per effettuare le verifiche; e
-- c. non esercita nessun’altra attività sottoposta all’obbligo di autorizzazione conformemente alle leggi sui mercati finanziari di cui all’articolo 1 capoverso 1 della legge del 22 giugno 2007[^157] sulla vigilanza dei mercati finanziari.
+- c. non esercita nessun’altra attività sottoposta all’obbligo di autorizzazione conformemente alle leggi sui mercati finanziari di cui all’articolo 1 capoverso 1 della legge del 22 giugno 2007[^200] sulla vigilanza dei mercati finanziari.
 
 <sup>3</sup>
 
@@ -520,35 +637,46 @@ L’auditor responsabile è abilitato a esercitare la funzione di responsabile d
 
 <sup>5</sup> Gli organismi di autodisciplina possono prevedere ulteriori criteri per l’abilitazione delle società di audit e degli auditor responsabili.
 
-###### Art. 25 Regolamento
+###### Art. 24b[^201] Rapporti giuridici e responsabilità
+
+I rapporti giuridici tra gli organismi di autodisciplina e i loro affiliati sono retti dalle disposizioni del diritto privato, in particolare per quanto riguarda la responsabilità degli organismi di autodisciplina, dei loro organi e del loro personale.
+
+###### Art. 25 Regolamento e sanzioni[^202]
 
 <sup>1</sup> Gli organismi di autodisciplina emanano un regolamento.
 
-<sup>2</sup> Il regolamento concreta gli obblighi di diligenza degli intermediari finanziari affiliati, disciplinati dal capitolo 2, e stabilisce il modo in cui essi devono essere adempiuti.
+<sup>2</sup> Il regolamento concretizza gli obblighi di diligenza degli affiliati, disciplinati dal capitolo 2, e stabilisce il modo in cui devono essere adempiuti.[^203]
 
 <sup>3</sup>
 
 Il regolamento determina inoltre:
 
-- a. le condizioni di affiliazione e di esclusione degli intermediari finanziari;
+- a.[^204] le condizioni di affiliazione e di esclusione, nel rispetto dei principi della parità di trattamento e della libertà economica;
 - b. le modalità di controllo dell’osservanza degli obblighi disciplinati dal capitolo 2;
-- c. sanzioni adeguate.
+- c.[^205] sanzioni efficaci, adeguate e proporzionate sotto forma di avvertimenti, ammonimenti e pene convenzionali; gli organismi di autodisciplina concordano sanzioni che si iscrivono in un quadro uniforme e definiscono importi massimi;
+- d.[^206] la possibilità di contestare le decisioni davanti al tribunale arbitrale permanente di cui all’articolo 25*a*.
+
+###### Art. 25a[^207] Tribunale arbitrale
+
+<sup>1</sup> Gli organismi di autodisciplina istituiscono un tribunale arbitrale comune e permanente cui compete di statuire in merito alle contestazioni riguardanti decisioni che, in base ai rispettivi statuti e regolamenti, tali organismi hanno pronunciato su affiliati o persone che hanno chiesto l’affiliazione.
+
+<sup>2</sup> Il tribunale arbitrale emana un regolamento d’arbitrato. La procedura è retta dalle disposizioni della Parte terza del Codice di procedura civile[^208] nel rispetto delle garanzie procedurali in vigore e prevede in particolare il ricorso dinanzi a un’autorità giudiziaria superiore.
 
 ###### Art. 26 Elenchi
 
-<sup>1</sup> Gli organismi di autodisciplina tengono gli elenchi degli intermediari finanziari affiliati e delle persone alle quali è negata l’affiliazione.
+<sup>1</sup> Gli organismi di autodisciplina tengono un elenco dei loro affiliati e un elenco delle persone alle quali è negata l’affiliazione.[^209]
 
-<sup>2</sup> Comunicano tali elenchi, come pure ogni loro modifica, alla FINMA.[^158]
+<sup>2</sup> Comunicano tali elenchi, come pure ogni loro modifica, alla FINMA.[^210]
 
-###### Art. 26a[^159] Società svizzere di un gruppo
+###### Art. 26a[^211] Società svizzere di un gruppo
 
-<sup>1</sup> Per gli intermediari finanziari di cui all’articolo 2 capoverso 3 che sono società svizzere di gruppi comprendenti un intermediario finanziario di cui all’articolo 2 capoverso 2 lettere a–d<sup>quater</sup>, la FINMA può prevedere che il rispetto degli obblighi di cui al capitolo 2 sia attestato nel rapporto di audit del gruppo.[^160]
+<sup>1</sup> Per gli intermediari finanziari di cui all’articolo 2 capoverso 3 che sono società svizzere di gruppi comprendenti un intermediario finanziario di cui all’articolo 2 capoverso 2 lettere a–d<sup>quater</sup>, la FINMA può prevedere che il rispetto degli obblighi di cui al capitolo 2 sia attestato nel rapporto di audit del gruppo.[^212]
 
 <sup>2</sup> La FINMA pubblica un elenco delle società di cui al capoverso 1.
 
-###### Art. 27[^161] Scambio di informazioni e obbligo di comunicazione[^162]
+###### Art. 27[^213] Obbligo di comunicazione[^214]
 
-<sup>1</sup> Gli organismi di autodisciplina e la FINMA possono scambiarsi tutte le informazioni e i documenti necessari all’adempimento dei loro compiti.
+<sup>1</sup> ...[^215]
 
 <sup>2</sup>
 
@@ -563,56 +691,70 @@ Gli organismi di autodisciplina comunicano senza indugio alla FINMA:
 
 <sup>4</sup>
 
-Gli organismi di autodisciplina, se hanno il sospetto fondato che:[^163]
+Gli organismi di autodisciplina, se hanno il sospetto fondato che:[^216]
 
-- a.[^164] sia stato commesso un reato ai sensi degli articoli 260<sup>ter</sup> o 305<sup>bis</sup> CP[^165];
-- b.[^166] valori patrimoniali provengano da un crimine o da un delitto fiscale qualificato di cui all’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP;
-- c.[^167] valori patrimoniali sottostiano alla facoltà di disporre di un’organizzazione criminale o terroristica; o
-- d.[^168] valori patrimoniali servano al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP),
+- a.[^217] sia stato commesso un reato ai sensi degli articoli 260<sup>ter</sup> o 305<sup>bis</sup> CP[^218];
+- b.[^219] valori patrimoniali provengano da un crimine o da un delitto fiscale qualificato di cui all’articolo 305<sup>bis</sup> numero 1<sup>bis</sup> CP;
+- c.[^220] valori patrimoniali sottostiano alla facoltà di disporre di un’organizzazione criminale o terroristica; o
+- d.[^221] valori patrimoniali servano al finanziamento del terrorismo (art. 260<sup>quinquies</sup> cpv. 1 CP),
 
-ne danno senza indugio comunicazione all’Ufficio di comunicazione.[^169]
+ne danno senza indugio comunicazione all’Ufficio di comunicazione.[^222]
 
-<sup>5</sup> L’obbligo di cui al capoverso 4 decade se un intermediario finanziario affiliato a un organismo di autodisciplina vi ha già adempiuto.[^170]
+<sup>4bis</sup> È fatto salvo il rispetto del segreto professionale.[^223]
 
-###### Art. 28[^171] Revoca del riconoscimento
+<sup>5</sup> Gli organismi di autodisciplina sono dispensati dall’obbligo di comunicazione di cui al capoverso 4 se un loro affiliato lo ha già adempiuto.[^224]
 
-<sup>1</sup> La FINMA non revoca il riconoscimento a un organismo di autodisciplina, fondandosi sull’articolo 37 della legge del 22 giugno 2007[^172] sulla vigilanza dei mercati finanziari, senza previa comminatoria.
+###### Art. 28[^225] Revoca del riconoscimento
 
-<sup>2</sup> In caso di revoca del riconoscimento a un organismo di autodisciplina, gli intermediari finanziari che gli sono affiliati devono presentare entro due mesi una richiesta di affiliazione a un altro organismo di autodisciplina.[^173]
+<sup>1</sup> La FINMA non revoca il riconoscimento a un organismo di autodisciplina, fondandosi sull’articolo 37 della legge del 22 giugno 2007[^226] sulla vigilanza dei mercati finanziari, senza previa comminatoria.
 
-<sup>3 e<sup>4</sup></sup> ...[^174]
+<sup>2</sup> In caso di revoca del riconoscimento a un organismo di autodisciplina, i suoi affiliati devono presentare entro due mesi una richiesta di affiliazione a un altro organismo di autodisciplina.[^227]
+
+<sup>3 e<sup>4</sup></sup> ...[^228]
 
 # Capitolo 4: Assistenza amministrativa
 
 ## Sezione 1: Collaborazione tra autorità svizzere
 
-###### Art. 29 Scambio di informazioni tra autorità[^175]
+###### Art. 29 Scambio di informazioni tra autorità[^229]
 
-<sup>1</sup> La FINMA, la CFCG, l’autorità intercantonale, l’Ufficio centrale e l’Ufficio di comunicazione possono scambiarsi tutte le informazioni necessarie all’applicazione della presente legge.[^176]
+<sup>1</sup>
 
-<sup>2</sup> Se l’Ufficio di comunicazione e gli uffici centrali di polizia giudiziaria della Confederazione ne fanno richiesta, le autorità della Confederazione, dei Cantoni e dei Comuni trasmettono loro tutti i dati di cui necessitano per svolgere le analisi riguardanti la lotta contro il riciclaggio di denaro, i reati preliminari al riciclaggio di denaro, la criminalità organizzata o il finanziamento del terrorismo.[^177] Tali dati includono segnatamente informazioni finanziarie, nonché altri dati personali degni di particolare protezione acquisiti nell’ambito di procedimenti penali, penali amministrativi e amministrativi, compresi i procedimenti pendenti.[^178]
+Le seguenti autorità possono scambiarsi tutte le informazioni e tutti i documenti necessari all’applicazione della presente legge e alla lotta contro il riciclaggio di denaro, i reati preliminari al riciclaggio di denaro, la criminalità organizzata o il finanziamento del terrorismo:
 
-<sup>2bis</sup> L’Ufficio di comunicazione può, in casi specifici, fornire informazioni alle autorità di cui al capoverso 2, sempre che queste utilizzino tali informazioni esclusivamente per la lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata o il finanziamento del terrorismo. L’articolo 30 capoversi 2–5 si applica per analogia.[^179]
+- a. la FINMA;
+- b. la CFCG;
+- c. l’autorità intercantonale;
+- d. l’Ufficio centrale;
+- e. l’Ufficio federale di giustizia (UFG), quale autorità che tiene il registro per la trasparenza conformemente alla legge del 26 settembre 2025[^230] sulla trasparenza delle persone giuridiche (LTPG);
+- f. il DFF, quale autorità di controllo della LTPG;
+- g. l’Ufficio di comunicazione.[^231]
 
-<sup>2ter</sup> L’Ufficio di comunicazione può trasmettere alle autorità di cui ai capoversi 1 e 2 le informazioni provenienti da uffici di comunicazione esteri unicamente con l’esplicito consenso di questi ultimi e per gli scopi menzionati nel capoverso 2<sup>bis</sup>.[^180]
+<sup>1bis</sup> L’Ufficio di comunicazione e la Segreteria di Stato dell’economia (SECO) possono scambiarsi tutte le informazioni e i documenti necessari all’applicazione della presente legge e della LEmb[^232].[^233]
 
-<sup>3</sup> L’Ufficio di comunicazione comunica alla FINMA, alla CFCG, all’autorità intercantonale e all’Ufficio centrale le decisioni delle autorità cantonali di perseguimento penale.[^181]
+<sup>2</sup> Se l’Ufficio di comunicazione e gli uffici centrali di polizia giudiziaria della Confederazione ne fanno richiesta, le autorità della Confederazione, dei Cantoni e dei Comuni trasmettono loro tutti i dati di cui necessitano per svolgere le analisi riguardanti la lotta contro il riciclaggio di denaro, i reati preliminari al riciclaggio di denaro, la criminalità organizzata o il finanziamento del terrorismo.[^234] Tali dati includono segnatamente informazioni finanziarie, nonché altri dati personali degni di particolare protezione acquisiti nell’ambito di procedimenti penali, penali amministrativi e amministrativi, compresi i procedimenti pendenti.[^235]
 
-###### Art. 29a[^182] Autorità penali
+<sup>2bis</sup> L’Ufficio di comunicazione può, in casi specifici, fornire informazioni alle autorità di cui al capoverso 2, sempre che queste utilizzino tali informazioni esclusivamente per la lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata o il finanziamento del terrorismo. L’articolo 30 capoversi 2–5 si applica per analogia.[^236]
 
-<sup>1</sup> Le autorità penali comunicano quanto prima all’Ufficio di comunicazione tutti i procedimenti pendenti relativi agli articoli 260<sup>ter</sup>, 260<sup>quinquies</sup> capoverso 1, 305<sup>bis</sup> e 305<sup>ter</sup> capoverso 1 CP[^183].[^184] Gli inviano quanto prima le loro sentenze e decisioni di non luogo a procedere, con le relative motivazioni.
+<sup>2ter</sup> L’Ufficio di comunicazione può trasmettere alle autorità di cui ai capoversi 1, 1<sup>bis</sup> e 2 le informazioni provenienti da uffici di comunicazione esteri unicamente con l’esplicito consenso di questi ultimi e per gli scopi menzionati nel capoverso 2<sup>bis</sup>.[^237]
+
+<sup>3</sup> L’Ufficio di comunicazione comunica alla FINMA, alla CFCG, all’autorità intercantonale e all’Ufficio centrale le decisioni delle autorità cantonali di perseguimento penale.[^238]
+
+###### Art. 29a[^239] Autorità penali
+
+<sup>1</sup> Le autorità penali comunicano quanto prima all’Ufficio di comunicazione tutti i procedimenti pendenti relativi agli articoli 260<sup>ter</sup>, 260<sup>quinquies</sup> capoverso 1, 305<sup>bis</sup> e 305<sup>ter</sup> capoverso 1 CP[^240].[^241] Gli inviano quanto prima le loro sentenze e decisioni di non luogo a procedere, con le relative motivazioni.
 
 <sup>2</sup> Le autorità penali comunicano inoltre senza indugio all’Ufficio di comunicazione le decisioni che hanno pronunciato in base alle denunce loro trasmesse dallo stesso.
 
-<sup>2bis</sup> Le autorità penali utilizzano le informazioni trasmesse dall’Ufficio di comunicazione conformemente alle condizioni da esso stabilite nel caso specifico in conformità con l’articolo 29 capoverso 2<sup>ter</sup>.[^185]
+<sup>2bis</sup> Le autorità penali utilizzano le informazioni trasmesse dall’Ufficio di comunicazione conformemente alle condizioni da esso stabilite nel caso specifico in conformità con l’articolo 29 capoverso 2<sup>ter</sup>.[^242]
 
-<sup>3</sup> Le autorità penali possono trasmettere alla FINMA, alla CFCG, all’autorità intercantonale e all’Ufficio centrale tutte le informazioni e tutti i documenti di cui questi necessitano per l’adempimento dei loro compiti, sempreché il procedimento penale non ne sia intralciato.[^186]
+<sup>3</sup> Le autorità penali possono trasmettere alla FINMA, alla CFCG, all’autorità intercantonale e all’Ufficio centrale tutte le informazioni e tutti i documenti di cui questi necessitano per l’adempimento dei loro compiti, sempreché il procedimento penale non ne sia intralciato.[^243]
 
-<sup>4</sup> La FINMA, la CFCG, l’autorità intercantonale e l’Ufficio centrale coordinano gli eventuali interventi nei confronti di un intermediario finanziario con le competenti autorità di perseguimento penale. Consultano le competenti autorità di perseguimento penale prima di un’eventuale trasmissione delle informazioni e dei documenti ricevuti.[^187]
+<sup>4</sup> La FINMA, la CFCG, l’autorità intercantonale e l’Ufficio centrale coordinano gli eventuali interventi nei confronti di un intermediario finanziario o di un consulente con le competenti autorità di perseguimento penale.[^244] Consultano le competenti autorità di perseguimento penale prima di un’eventuale trasmissione delle informazioni e dei documenti ricevuti.[^245]
 
-## Sezione 1a:[^188] Collaborazione con gli organismi di vigilanza e gli organismi di autodisciplina
+## Sezione 1a:[^246] Collaborazione con gli organismi di vigilanza e gli organismi di autodisciplina
 
-###### Art. 29b
+###### Art. 29b Scambio di informazioni con l’Ufficio di comunicazione[^247]
 
 <sup>1</sup> L’Ufficio di comunicazione può scambiare con gli organismi di vigilanza e gli organismi di autodisciplina tutte le informazioni necessarie all’applicazione della presente legge.
 
@@ -620,9 +762,15 @@ ne danno senza indugio comunicazione all’Ufficio di comunicazione.[^169]
 
 <sup>3</sup> Può trasmettere agli organismi di vigilanza e agli organismi di autodisciplina le informazioni provenienti da uffici di comunicazione esteri unicamente con l’esplicito consenso di questi ultimi ed esclusivamente per gli scopi menzionati nell’articolo 29 capoverso 2<sup>bis</sup>.
 
+###### Art. 29c[^248] Scambio di informazioni con la FINMA
+
+<sup>1</sup> Gli organismi di vigilanza, gli organismi di autodisciplina e la FINMA possono scambiarsi tutte le informazioni e i documenti necessari all’adempimento dei loro compiti, comprese le informazioni non accessibili al pubblico.
+
+<sup>2</sup> È fatto salvo il rispetto del segreto professionale.[^249]
+
 ## Sezione 2: Collaborazione con autorità straniere
 
-###### Art. 30[^189] Collaborazione con uffici di comunicazione esteri
+###### Art. 30[^250] Collaborazione con uffici di comunicazione esteri
 
 <sup>1</sup>
 
@@ -638,7 +786,7 @@ L’Ufficio di comunicazione può trasmettere a un ufficio di comunicazione este
 
 L’Ufficio di comunicazione è autorizzato a trasmettere segnatamente le informazioni seguenti:
 
-- a.[^190] il nome dell’intermediario finanziario o del commerciante, a condizione che sia garantito l’anonimato dell’autore della comunicazione o della persona che ha adempiuto l’obbligo d’informare sancito dalla presente legge;
+- a.[^251] il nome dell’intermediario finanziario, del commerciante o del consulente, a condizione che sia garantito l’anonimato dell’autore della comunicazione o della persona che ha adempiuto l’obbligo di informare sancito dalla presente legge;
 - b. il nome del titolare del conto, il numero del conto e il saldo del conto;
 - c. l’avente economicamente diritto;
 - d. indicazioni sulle transazioni.
@@ -661,7 +809,7 @@ L’Ufficio di comunicazione può autorizzare l’ufficio di comunicazione ester
 
 <sup>6</sup> L’Ufficio di comunicazione può disciplinare in modo più particolareggiato con gli uffici di comunicazione esteri le modalità di collaborazione.
 
-###### Art. 31[^191] Rifiuto di fornire informazioni
+###### Art. 31[^252] Rifiuto di fornire informazioni
 
 L’Ufficio di comunicazione non dà seguito alla richiesta di un ufficio di comunicazione estero se:
 
@@ -669,41 +817,52 @@ L’Ufficio di comunicazione non dà seguito alla richiesta di un ufficio di com
 - b. per rispondervi è necessario applicare la coercizione processuale o eseguire altre misure e azioni per le quali il diritto svizzero prevede si faccia capo all’assistenza giudiziaria o a un’altra procedura disciplinata da una legge speciale o da un trattato internazionale;
 - c. la richiesta compromette gli interessi nazionali o la sicurezza e l’ordine pubblici.
 
-###### Art. 31a[^192] Disposizioni applicabili della legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione
+###### Art. 31a[^253] Disposizioni applicabili della legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione
 
-Per quanto la presente legge non contenga disposizioni sul trattamento dei dati e l’assistenza amministrativa da parte dell’Ufficio di comunicazione, si applicano per analogia le sezioni 1 e 4 della legge federale del 7 ottobre 1994[^193] sugli Uffici centrali di polizia giudiziaria della Confederazione.
+Per quanto la presente legge non contenga disposizioni sul trattamento dei dati e l’assistenza amministrativa da parte dell’Ufficio di comunicazione, si applicano per analogia le sezioni 1 e 4 della legge federale del 7 ottobre 1994[^254] sugli Uffici centrali di polizia giudiziaria della Confederazione.
 
-###### Art. 32 Collaborazione con autorità estere di perseguimento penale[^194]
+###### Art. 32 Collaborazione con autorità estere di perseguimento penale[^255]
 
-<sup>1</sup> Per l’Ufficio di comunicazione, la collaborazione con le autorità estere di perseguimento penale è disciplinata dall’articolo 13 capoverso 2 della legge federale del 7 ottobre 1994[^195] sugli uffici centrali di polizia giudiziaria della Confederazione.
+<sup>1</sup> Per l’Ufficio di comunicazione, la collaborazione con le autorità estere di perseguimento penale è disciplinata dall’articolo 13 capoverso 2 della legge federale del 7 ottobre 1994[^256] sugli uffici centrali di polizia giudiziaria della Confederazione.
 
-<sup>2</sup> ...[^196]
+<sup>2</sup> ...[^257]
 
-<sup>3</sup> L’Ufficio di comunicazione non è autorizzato a trasmettere ad autorità estere di perseguimento penale il nome della persona che ha trasmesso la comunicazione dell’intermediario finanziario o del commerciante oppure della persona che ha adempiuto l’obbligo d’informare di cui all’articolo 11*a*.[^197]
+<sup>3</sup> L’Ufficio di comunicazione non è autorizzato a trasmettere ad autorità estere di perseguimento penale il nome della persona che ha trasmesso la comunicazione dell’intermediario finanziario, del commerciante o del consulente oppure della persona che ha adempiuto l’obbligo di informare di cui all’articolo 11*a*.[^258]
 
 # Capitolo 5: Trattamento di dati personali
 
-###### Art. 33[^198] Principio
+###### Art. 33[^259] Principio
 
-Il trattamento di dati personali è disciplinato dalla legge federale del 25 settembre 2020[^199] sulla protezione dei dati.
+Il trattamento di dati personali è disciplinato dalla legge federale del 25 settembre 2020[^260] sulla protezione dei dati.
 
-###### Art. 34 Banche dati e incarti in rapporto con le comunicazioni e le informazioni trasmesse all’Ufficio di comunicazione[^200]
+###### Art. 34 Banche dati e incarti in rapporto con le comunicazioni e le informazioni trasmesse all’Ufficio di comunicazione[^261]
 
-<sup>1</sup> Gli intermediari finanziari tengono banche dati o incarti separati che contengono tutti i documenti relativi alle comunicazioni di cui all’articolo 9 della presente legge o all’articolo 305<sup>ter</sup> capoverso 2 CP[^201] e alle richieste dell’Ufficio di comunicazione di cui all’articolo 11*a*.[^202]
+<sup>1</sup> Gli intermediari finanziari e i consulenti tengono banche dati o incarti separati che contengono tutti i documenti relativi alle comunicazioni di cui all’articolo 9 della presente legge o all’articolo 305<sup>ter</sup> capoverso 2 CP[^262] e alle richieste dell’Ufficio di comunicazione di cui all’articolo 11*a*.[^263]
 
-<sup>2</sup> Possono trasmettere dati provenienti da tali banche dati e incarti unicamente alla FINMA, alla CFCG, all’autorità intercantonale, all’Ufficio centrale, agli organismi di vigilanza, agli organismi di autodisciplina, all’Ufficio di comunicazione e alle autorità di perseguimento penale.[^203]
+<sup>2</sup> Possono trasmettere dati provenienti da tali banche dati e incarti unicamente alla FINMA, alla CFCG, all’autorità intercantonale, all’Ufficio centrale, agli organismi di vigilanza, agli organismi di autodisciplina, all’Ufficio di comunicazione e alle autorità di perseguimento penale.[^264]
 
-<sup>3</sup> Il diritto d’accesso delle persone interessate previsto dall’articolo 25 della legge federale del 25 settembre 2020[^204] sulla protezione dei dati deve essere fatto valere nei confronti dell’Ufficio di comunicazione (art. 35).[^205]
+<sup>3</sup> Il diritto d’accesso delle persone interessate previsto dall’articolo 25 della legge federale del 25 settembre 2020[^265] sulla protezione dei dati deve essere fatto valere nei confronti dell’Ufficio di comunicazione (art. 35).[^266]
 
 <sup>4</sup> I dati devono essere distrutti cinque anni dopo l’avvenuta comunicazione.
 
 ###### Art. 35 Trattamento dei dati da parte dell’Ufficio di comunicazione
 
-<sup>1</sup> Il trattamento di dati personali da parte dell’Ufficio di comunicazione è disciplinato dalla legge federale del 7 ottobre 1994[^206] sugli Uffici centrali di polizia giudiziaria della Confederazione. Il diritto d’accesso dei privati è disciplinato dall’articolo 8 della legge federale del 13 giugno 2008[^207] sui sistemi d’informazione di polizia della Confederazione.[^208]
+<sup>1</sup> Il trattamento di dati personali da parte dell’Ufficio di comunicazione è disciplinato dalla legge federale del 7 ottobre 1994[^267] sugli Uffici centrali di polizia giudiziaria della Confederazione. Il diritto d’accesso dei privati è disciplinato dall’articolo 8 della legge federale del 13 giugno 2008[^268] sui sistemi d’informazione di polizia della Confederazione.[^269]
 
-<sup>2</sup> L’Ufficio di comunicazione può scambiare informazioni con la FINMA, la CFCG, l’autorità intercantonale, l’Ufficio centrale e le autorità di perseguimento penale mediante una procedura di richiamo.[^209]
+<sup>2</sup>
 
-###### Art. 35a[^210] Verifica
+L’Ufficio di comunicazione può scambiare informazioni con le seguenti autorità mediante una procedura di richiamo:
+
+- a. la FINMA;
+- b. la CFCG;
+- c. l’autorità intercantonale;
+- d. l’Ufficio centrale;
+- e. l’UFG, quale autorità che tiene il registro per la trasparenza conformemente alla LTPG[^270];
+- f. il DFF, quale autorità di controllo della LTPG;
+- g. la SECO;
+- h. le autorità di perseguimento penale.[^271]
+
+###### Art. 35a[^272] Verifica
 
 <sup>1</sup>
 
@@ -711,7 +870,7 @@ Per svolgere i suoi compiti, l’Ufficio di comunicazione può verificare, media
 
 - a. registro nazionale di polizia;
 - b. sistema d’informazione centrale sulla migrazione;
-- c.[^211] casellario giudiziale informatizzato VOSTRA;
+- c.[^273] casellario giudiziale informatizzato VOSTRA;
 - d. sistema per il trattamento dei dati relativi alla protezione dello Stato;
 - e. sistema di gestione delle persone, degli atti e delle pratiche nel settore dell’assistenza giudiziaria internazionale in materia penale.
 
@@ -719,37 +878,45 @@ Per svolgere i suoi compiti, l’Ufficio di comunicazione può verificare, media
 
 # Capitolo 6: Disposizioni penali e rimedi giuridici
 
-###### Art. 36[^212]
+###### Art. 36[^274]
 
-###### Art. 37[^213] Violazione dell’obbligo di comunicazione
+###### Art. 37[^275] Violazione dell’obbligo di comunicazione
 
 <sup>1</sup> È punito con la multa sino a 500 000 franchi chiunque, intenzionalmente, viola l’obbligo di comunicazione previsto dall’articolo 9.
 
-<sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 150 000 franchi.
+<sup>2</sup> Chi ha agito per negligenza è punito con la multa sino a 150 000 franchi. In casi di lieve entità, l’autorità competente può prescindere dal perseguimento penale e da qualsiasi pena.[^276]
 
-<sup>3</sup> ...[^214]
+<sup>3</sup> ...[^277]
 
-###### Art. 38[^215] Violazione dell’obbligo di verifica
+###### Art. 38[^278] Violazione dell’obbligo di verifica
 
 <sup>1</sup> Il commerciante che viola intenzionalmente l’obbligo di cui all’articolo 15 di incaricare un’impresa di revisione è punito con la multa sino a 100 000 franchi.
 
 <sup>2</sup> Se ha agito per negligenza, è punito con la multa sino a 10 000 franchi.
 
-###### Art. 39 e 40[^216]
+###### Art. 39 e 40[^279]
 
 # Capitolo 7: Disposizioni finali
 
-###### Art. 41[^217] Attuazione
+###### Art. 41[^280] Attuazione
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni necessarie all’attuazione della presente legge.
 
-<sup>2</sup> Può autorizzare la FINMA, la CFCG, il DFGP e l’UDSC a emanare disposizioni di esecuzione negli ambiti di portata ridotta, segnatamente negli ambiti prevalentemente tecnici.[^218]
+<sup>2</sup> Può autorizzare la FINMA, la CFCG, il DFGP e l’UDSC a emanare disposizioni di esecuzione negli ambiti di portata ridotta, segnatamente negli ambiti prevalentemente tecnici.[^281]
 
-###### Art. 42[^219] Disposizione transitoria della modifica del 15 giugno 2018
+###### Art. 41a[^282] Coinvolgimento dei settori nelle valutazioni GAFI
+
+Le competenti autorità federali coinvolgono sistematicamente le associazioni economiche e professionali rilevanti nonché i settori interessati nella preparazione e realizzazione delle valutazioni per paese condotte dal Gruppo d’azione finanziaria (GAFI). Assicurano in particolare che i rappresentanti di queste cerchie siano sentiti in misura adeguata e che, se possibile, possano accompagnare i membri della delegazione svizzera ai colloqui con il gruppo preposto alla valutazione.
+
+###### Art. 42[^283] Disposizione transitoria della modifica del 15 giugno 2018
 
 <sup>1</sup> Gli intermediari finanziari di cui all’articolo 2 capoverso 3 che all’entrata in vigore della modifica del 15 giugno 2018 dispongono di un’autorizzazione della FINMA secondo il previgente articolo 14, devono affiliarsi a un organismo di autodisciplina riconosciuto. Devono presentare una richiesta di affiliazione entro un anno da tale entrata in vigore. Possono proseguire la loro attività fino alla decisione concernente la richiesta.
 
-<sup>2</sup> Ai saggiatori del commercio e alle società del gruppo secondo la LCMP[^220] si applicano le disposizioni finali di tale legge.[^221]
+<sup>2</sup> Ai saggiatori del commercio e alle società del gruppo secondo la LCMP[^284] si applicano le disposizioni finali di tale legge.[^285]
+
+###### Art. 42a[^286] Disposizione transitoria della modifica del 26 settembre 2025
+
+Gli organismi di autodisciplina che, all’entrata in vigore della presente modifica, sono già riconosciuti adeguano i propri regolamenti entro un anno in modo da consentire la contestazione delle loro decisioni secondo l’articolo 25 capoverso 3 lettera d.
 
 ###### Art. 43 Modifica del diritto vigente
 
@@ -761,227 +928,292 @@ Per svolgere i suoi compiti, l’Ufficio di comunicazione può verificare, media
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 1998[^222]
+Data dell’entrata in vigore: 1° aprile 1998[^287]
 
-[^1]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^1]: Nuovo testo giusta la cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
 [^2]: RS 101
-[^3]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
+[^3]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
 [^4]: FF 1996 III 993
-[^5]: Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
+[^5]: Nuovo testo giusta l’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
 [^6]: RS 311.0
-[^7]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^8]: Nuovo testo giusta l’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2019 (RU 2018 5247; FF 2015 7293).
-[^9]: RS 952.0
-[^10]: Introdotta dall’all. n. II 15 della LF del 15 giu. 2018 sugli istituti (RU 2018 5247, 2019 4631; FF 2015 7293). Nuovo testo giusta dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^11]: RS 954.1
-[^12]: Nuovo testo giusta l’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^13]: Introdotta dall’all. n. II 9 della L del 23 giu. 2006 sugli investimenti collettivi (RU 2006 5379; FF 2005 5701). Nuovo testo giusta l’all. n. 6 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
-[^14]: RS 951.31
-[^15]: Nuovo testo giusta l’all. n. II 9 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
-[^16]: RS 961.01
-[^17]: Nuovo testo giusta l’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^18]: Introdotta dall’all. n. 12 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta il n. I 8 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^19]: RS 958.1
-[^20]: Introdotta dall’all. n. 12 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta il n. I 8 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^21]: Introdotta dal n. I 8 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^22]: Introdotta dall’all. n. 4 della LF del 18 dic. 1998 sulle case da gioco (RU 2000 677; FF 1997 III 129). Nuovo testo giusta l’all. n. II 8 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
-[^23]: RS 935.51
-[^24]: Introdotta dall’all. n. II 8 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
-[^25]: Introdotta dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^26]: RS 941.31
-[^27]: Abrogata dall’all. n. II 8 della LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
-[^28]: Abrogata dall’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^29]: Introdotta dall’all. n. 6 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
-[^30]: Introdotto dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^31]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^32]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^33]: Per. introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^34]: Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^35]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1) (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^36]: Nuovo testo giusta l’all. 2 n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^37]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^38]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^39]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^40]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^41]: RS 311.0
-[^42]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^43]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^44]: Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^45]: Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^46]: Introdotta dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^47]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^48]: RS 311.0
-[^49]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^50]: RS 311.0
-[^51]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^52]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^53]: Introdotta dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^54]: Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^55]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^56]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^57]: Introdotto dall’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^58]: Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria (RU 2009 361; FF 2007 5687). Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^59]: Introdotto dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^60]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^61]: Introdotto dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^7]: RS 946.231
+[^8]: Introdotta dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^9]: Nuovo testo giusta la cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^10]: Nuovo testo giusta l’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2019 (RU 2018 5247; FF 2015 7293).
+[^11]: RS 952.0
+[^12]: Introdotta dall’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti (RU 2018 5247, 2019 4631; FF 2015 7293). Nuovo testo giusta dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^13]: RS 954.1
+[^14]: Nuovo testo giusta l’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^15]: Introdotta dall’all. cifra II n. 9 della L del 23 giu. 2006 sugli investimenti collettivi (RU 2006 5379; FF 2005 5701). Nuovo testo giusta l’all. n. 6 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^16]: RS 951.31
+[^17]: Nuovo testo giusta l’all. cifra II n. 9 della L del 23 giu. 2006 sugli investimenti collettivi, in vigore dal 1° gen. 2007 (RU 2006 5379; FF 2005 5701).
+[^18]: RS 961.01
+[^19]: Nuovo testo giusta l’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^20]: Introdotta dall’all. n. 12 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta la cifra I n. 8 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^21]: RS 958.1
+[^22]: Introdotta dall’all. n. 12 della L del 19 giu. 2015 sull’infrastruttura finanziaria (RU 2015 5339; FF 2014 6445). Nuovo testo giusta la cifra I n. 8 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^23]: Introdotta dalla cifra I n. 8 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^24]: Introdotta dall’all. n. 4 della LF del 18 dic. 1998 sulle case da gioco (RU 2000 677; FF 1997 III 129). Nuovo testo giusta l’all. cifra II n. 8 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+[^25]: RS 935.51
+[^26]: Introdotta dall’all. cifra II n. 8 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+[^27]: Introdotta dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^28]: RS 941.31
+[^29]: Abrogata dall’all. cifra II n. 8 della LF del 17 dic. 2004 sulla sorveglianza degli assicuratori, con effetto dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
+[^30]: Abrogata dall’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^31]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^32]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^33]: Introdotta dall’all. n. 6 della LF del 17 dic. 2021, in vigore dal 1° mar. 2024 (RU 2024 53; FF 2020 6011).
+[^34]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^35]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott2026 (RU 2026 322; FF 2024 1607).
+[^36]: RS 642.14
+[^37]: RS 211.412.11
+[^38]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^39]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^40]: Introdotto dalla cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^41]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^42]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^43]: Nuovo testo giusta la cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^44]: Nuovo testo giusta la cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^45]: Per. introdotto dalla cifra I n. 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
+[^46]: Nuovo testo giusta la cifra I n. 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
+[^47]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1) (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^48]: Nuovo testo giusta l’all. 2 n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^49]: Nuovo testo giusta la cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^50]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^51]: Nuovo testo giusta l’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^52]: Nuovo testo giusta la cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^53]: Nuovo testo giusta l’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^54]: RS 311.0
+[^55]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^56]: Introdotto dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^57]: Introdotto dalla cifra I n. 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
+[^58]: RS 946.231
+[^59]: Nuovo testo giusta l’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^60]: Introdotta dalal cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^61]: Nuovo testo giusta l’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
 [^62]: RS 311.0
-[^63]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^64]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^65]: RS 311.0
-[^66]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^67]: RS 311.0
-[^68]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^69]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^70]: Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^71]: RS 311.0
-[^72]: RS 956.1
-[^73]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^74]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^75]: RS 952.0
-[^76]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^77]: Introdotto dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^78]: Introdotto dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^79]: Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^80]: RS 311.0
-[^81]: RS 956.1
-[^82]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^83]: Introdotta dal n. I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
-[^84]: RS 311.0
-[^85]: Introdotto dall’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^86]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^87]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^88]: Nuovo testo giusta il n. I 8 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^89]: Nuovo testo giusta l’all. n. II 8 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
-[^90]: Introdotta dall’all. n. II 8 della LF del 29 set. 2017 sui giochi in denaro (RU 2018 5103; FF 2015 6849). Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^91]: RS 935.51
-[^92]: Introdotta dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^93]: Nuovo testo giusta l’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^94]: Abrogato dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^95]: Nuovo testo giusta l’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^96]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^97]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^98]: RS 221.302
-[^99]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^100]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^101]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^102]: Nuovo testo giusta l’all. 2 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^103]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^104]: RS 311.0
-[^105]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^106]: Introdotta dall’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^107]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^108]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^109]: Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^110]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^111]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^112]: RS 311.0
-[^113]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^114]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^115]: Introdotta dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^116]: Introdotto dall’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^117]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^118]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^119]: Introdotta dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^120]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^121]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^122]: Nuovo testo giusta l’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^123]: Abrogate dall’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^124]: Abrogato dall’all. n. 7 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^125]: Nuovo testo giusta l’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^126]: Introdotto dall’all. n. 7 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^127]: Introdotto dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^128]: Abrogato dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^129]: Introdotto dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari (RU 2008 5207; FF 2006 2625). Abrogato dall’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^130]: Introdotto dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari (RU 2008 5207; FF 2006 2625). Abrogato dall’all. n. 7 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
-[^131]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^132]: RS 956.1
-[^133]: Abrogati dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^134]: Introdotta dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^135]: www.un.org > Français > Paix et sécurité > Conseil de sécurité > Résolutions > 2001 > 1373
-[^136]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^137]: Nuovo testo giusta il n. I 8 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^138]: Nuovo testo giusta l’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^139]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^140]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^141]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
-[^142]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
-[^143]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^144]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^145]: RS 311.0
-[^146]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^147]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^148]: Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^149]: Introdotto dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^150]: Introdotto dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Abrogato dal n. I della LF del 19 mar. 2021, con effetto dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^151]: Nuovo testo giusta l’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^152]: Introdotta dall’all. n. 7 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit) (RU 2014 4073; FF 2013 5901). Nuovo testo giusta l’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^153]: RS 745.1
-[^154]: Nuovo testo giusta l’all. n. II 3 della LF del 17 dic. 2010 sull’organizzazione della Posta, in vigore dal 1° ott. 2012 (RU 2012 5043; FF 2009 4573).
-[^155]: Introdotto dall’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^156]: RS 221.302
-[^157]: RS 956.1
-[^158]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^159]: Introdotto dall’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^160]: Nuovo testo giusta il n. I 8 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
-[^161]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^162]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^163]: Nuovo testo giusta l’all. 2 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^164]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^165]: RS 311.0
-[^166]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^167]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^168]: Introdotta dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^169]: Nuovo testo della per. finale giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^170]: Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^171]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^63]: RS 941.31
+[^64]: Introdotto dall’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^65]: Introdotto dall’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^66]: Nuovo testo giusta l’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^67]: Nuovo testo giusta l’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^68]: Secondo per. introdotto dall’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^69]: Introdotta dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^70]: RS 946.231
+[^71]: Nuovo testo giusta l’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^72]: RS 311.0
+[^73]: Nuovo testo giusta la cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^74]: Nuovo testo giusta l’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^75]: Introdotta dalla cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Nuovo testo giusta il cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^76]: Nuovo testo giusta la cifra I n. 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
+[^77]: Nuovo testo giusta l’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^78]: Nuovo testo giusta l’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^79]: Introdotto dall’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^80]: Introdotto dalla cifra I n. 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria (RU 2009 361; FF 2007 5687). Nuovo testo giusta la cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^81]: Introdotto dalla cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^82]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^83]: Originale cpv. 1quater. Introdotto dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^84]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^85]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^86]: Introdotto dalla cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^87]: RS 311.0
+[^88]: Introdotto dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^89]: Introdotto dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^90]: RS 311.0
+[^91]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^92]: Nuovo testo giusta la cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^93]: RS 311.0
+[^94]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^95]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^96]: Introdotto dalla cifra I n. 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
+[^97]: RS 311.0
+[^98]: RS 956.1
+[^99]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^100]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^101]: RS 952.0
+[^102]: Introdotto dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^103]: Introdotto dalla cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^104]: Introdotto dalla cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^105]: Nuovo testo giusta la cifra I n. 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
+[^106]: RS 311.0
+[^107]: RS 956.1
+[^108]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^109]: Introdotta dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
+[^110]: RS 311.0
+[^111]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^112]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^113]: Introdotto dall’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata (RU 2021 360; FF 2018 5439). Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 2026 (RU 2026 322; FF 2024 1607).
+[^114]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^115]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^116]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^117]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^118]: Nuovo testo giusta la cifra I n. 8 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^119]: Nuovo testo giusta l’all. cifra II n. 8 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+[^120]: Introdotta dall’all. cifra II n. 8 della LF del 29 set. 2017 sui giochi in denaro (RU 2018 5103; FF 2015 6849). Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^121]: RS 935.51
+[^122]: Introdotta dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^123]: Nuovo testo giusta l’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^124]: Introdotta dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^125]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^126]: RS 956.1
+[^127]: Abrogato dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^128]: Nuovo testo giusta l’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^129]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^130]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^131]: Secondo per. introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^132]: Nuovo testo giusta la cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^133]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^134]: RS 221.302
+[^135]: Nuovo testo giusta ila cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^136]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^137]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^138]: Nuovo testo giusta l’all. 2 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^139]: Nuovo testo giusta l’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^140]: RS 311.0
+[^141]: Nuovo testo giusta l’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^142]: Introdotta dall’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^143]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^144]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^145]: Nuovo testo giusta la cifra I n. 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
+[^146]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^147]: Nuovo testo giusta l’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^148]: RS 311.0
+[^149]: Nuovo testo giusta la cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^150]: Nuovo testo giusta l’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^151]: Introdotta dalla cifra I n. 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
+[^152]: Introdotto dall’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^153]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^154]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^155]: Nuovo testo giusta l’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^156]: Introdotta dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari (RU 2008 5207; FF 2006 2625). Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^157]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^158]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^159]: Nuovo testo giusta l’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^160]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^161]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^162]: Abrogata dall’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^163]: Abrogato dall’all. n. 7 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^164]: Abrogato dalla cifra I della LF del 26 set. 2025, con effetto dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^165]: Introdotto dall’all. n. 7 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), (RU 2014 4073; FF 2013 5901). Abrogato dalla cifra I della LF del 26 set. 2025, con effetto dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^166]: Introdotto dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari (RU 2008 5207; FF 2006 2625). Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^167]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^168]: Abrogato dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^169]: Introdotto dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari (RU 2008 5207; FF 2006 2625). Abrogato dall’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^170]: Introdotto dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari (RU 2008 5207; FF 2006 2625). Abrogato dall’all. n. 7 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^171]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
 [^172]: RS 956.1
-[^173]: Nuovo testo giusta l’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^174]: Abrogati dall’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^175]: Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
+[^173]: Abrogati dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^174]: Introdotta dalla cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^175]: www.un.org > Français > Paix et sécurité > Conseil de sécurité > Résolutions > 2001 > 1373
 [^176]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^177]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^178]: Nuovo testo del per. giusta l’all. 1 n. II 95 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^179]: Introdotta dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^180]: Introdotto dal n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^181]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^182]: Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
-[^183]: RS 311.0
-[^184]: Nuovo testo giusta l’all. n. II 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
-[^185]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^186]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^187]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^188]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^189]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
-[^190]: Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^191]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
-[^192]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
-[^193]: RS 360
-[^194]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
-[^195]: RS 360
-[^196]: Abrogato dal n. I della LF del 21 giu. 2013, con effetto dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
-[^197]: Introdotto dal n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria (RU 2009 361; FF 2007 5687). Nuovo testo giusta il n. I 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
-[^198]: Nuovo testo giusta l’all. 1 n. II 95 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^199]: RS 235.1
-[^200]: Nuovo testo giusta l’all. 2 n. 2 della LF del 19 mar. 2021, in vigore dal 1° set. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^201]: RS 311.0
-[^202]: Nuovo testo giusta l’all. 2 n. 2 della LF del 19 mar. 2021, in vigore dal 1° set. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^203]: Nuovo testo giusta l’all. 2 n. 2 della LF del 19 mar. 2021, in vigore dal 1° set. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^204]: RS 235.1; FF 2020 6695
-[^205]: Nuovo testo giusta l’all. 2 n. 2 della LF del 19 mar. 2021, in vigore dal 1° set. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^206]: RS 360
-[^207]: RS 361
-[^208]: Nuovo testo giusta l’all. 1 n. 9 della LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
-[^209]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^210]: Introdotto dall’all. 1 n. 9 della LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
-[^211]: Nuovo testo giusta l’all. 1 n. 14 della LF del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
-[^212]: Abrogato dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^177]: Nuovo testo giusta la cifra I n. 8 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
+[^178]: Nuovo testo giusta l’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^179]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^180]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^181]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^182]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937).
+[^183]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
+[^184]: Nuovo testo giusta la la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^185]: Nuovo testo giusta l’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^186]: RS 311.0
+[^187]: Nuovo testo giusta la cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^188]: Nuovo testo giusta l’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^189]: Nuovo testo giusta la cifra I n. 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
+[^190]: Introdotto dalla cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^191]: Introdotto dalla cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Abrogato dalla cifra I della LF del 19 mar. 2021, con effetto dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^192]: Introdotto dall’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^193]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^194]: Nuovo testo giusta l’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^195]: Introdotta dall’all. n. 7 della L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit) (RU 2014 4073; FF 2013 5901). Nuovo testo giusta l’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^196]: RS 745.1
+[^197]: Nuovo testo giusta l’all. cifra II n. 3 della LF del 17 dic. 2010 sull’organizzazione della Posta, in vigore dal 1° ott. 2012 (RU 2012 5043; FF 2009 4573).
+[^198]: Introdotto dall’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^199]: RS 221.302
+[^200]: RS 956.1
+[^201]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^202]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^203]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^204]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^205]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^206]: Introdotta dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^207]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^208]: RS 272
+[^209]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^210]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^211]: Introdotto dall’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^212]: Nuovo testo giusta la cifra I n. 8 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 33, 399; FF 2020 221).
 [^213]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^214]: Abrogato dall’all. n. 12 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
-[^215]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^216]: Abrogati dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^217]: Nuovo testo giusta il n. I 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° gen. 2010 (RU 2009 361 6401; FF 2007 5687).
-[^218]: Nuovo testo giusta l’all. 2 n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
-[^219]: Nuovo testo giusta l’all. n. II 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^220]: RS 941.31
-[^221]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 656; FF 2019 4539).
-[^222]: DCF del 16 mar. 1998.
+[^214]: Nuovo testo giusta l’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^215]: Abrogato dall’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, con effetto dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^216]: Nuovo testo giusta l’all. 2 n. 3 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^217]: Nuovo testo giusta l’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^218]: RS 311.0
+[^219]: Nuovo testo giusta la cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^220]: Nuovo testo giusta l’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^221]: Introdotta dalla cifra I n. 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
+[^222]: Nuovo testo della per. finale giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^223]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^224]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^225]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^226]: RS 956.1
+[^227]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^228]: Abrogati dall’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^229]: Introdotto dalla cifra I n. 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
+[^230]: RS 955.3
+[^231]: Nuovo testo giusta l’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^232]: RS 946.231
+[^233]: Introdotto dall’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^234]: Nuovo testo giusta la cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^235]: Nuovo testo del per. giusta l’all. 1 cifra II n. 95 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^236]: Introdotta dalla cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal 1° gen. 2016 (RU 2015 1389; FF 2014 563).
+[^237]: Introdotto dalla cifra I n. 7 della LF del 12 dic. 2014 concernente l’attuazione delle Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012 (RU 2015 1389; FF 2014 563). Nuovo testo giusta l’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^238]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^239]: Introdotto dalla cifra I n. 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° feb. 2009 (RU 2009 361; FF 2007 5687).
+[^240]: RS 311.0
+[^241]: Nuovo testo giusta l’all. cifra II n. 6 del DF del 25 set. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa per la prevenzione del terrorismo e il relativo Protocollo addizionale e potenzia il dispositivo penale contro il terrorismo e la criminalità organizzata, in vigore dal 1° lug. 2021 (RU 2021 360; FF 2018 5439).
+[^242]: Introdotto dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^243]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^244]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^245]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^246]: Introdotto dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^247]: Introdotto dall’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^248]: Introdotto dall’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^249]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^250]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
+[^251]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^252]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
+[^253]: Introdotto dalla cifra I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
+[^254]: RS 360
+[^255]: Nuovo testo giusta la cifra I della LF del 21 giu. 2013, in vigore dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
+[^256]: RS 360
+[^257]: Abrogato dalla cifra I della LF del 21 giu. 2013, con effetto dal 1° nov. 2013 (RU 2013 3493; FF 2012 6199).
+[^258]: Introdotto dalla cifra I n. 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria (RU 2009 361; FF 2007 5687). Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^259]: Nuovo testo giusta l’all. 1 cifra II n. 95 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^260]: RS 235.1
+[^261]: Nuovo testo giusta l’all. 2 n. 2 della LF del 19 mar. 2021, in vigore dal 1° set. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^262]: RS 311.0
+[^263]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^264]: Nuovo testo giusta l’all. 2 n. 2 della LF del 19 mar. 2021, in vigore dal 1° set. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^265]: RS 235.1; FF 2020 6695
+[^266]: Nuovo testo giusta l’all. 2 n. 2 della LF del 19 mar. 2021, in vigore dal 1° set. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^267]: RS 360
+[^268]: RS 361
+[^269]: Nuovo testo giusta l’all. 1 n. 9 della LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
+[^270]: RS 955.3
+[^271]: Nuovo testo giusta l’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^272]: Introdotto dall’all. 1 n. 9 della LF del 13 giu. 2008 sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4989; FF 2006 4631).
+[^273]: Nuovo testo giusta l’all. 1 n. 14 della LF del 17 giu. 2016 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
+[^274]: Abrogato dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^275]: Nuovo testo giusta l’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^276]: Secondo per. introdotto dall’all. n. 11 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^277]: Abrogato dall’all. n. 12 della L del 19 giu. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5339; FF 2014 6445).
+[^278]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^279]: Abrogati dall’all. n. 17 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^280]: Nuovo testo giusta la cifra I n. 4 della LF del 3 ott. 2008 concernente l’attuazione delle Raccomandazioni rivedute del Gruppo d’azione finanziaria, in vigore dal 1° gen. 2010 (RU 2009 361 6401; FF 2007 5687).
+[^281]: Nuovo testo giusta l’all. 2 n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2023 (RU 2021 656; 2022 551; FF 2019 4539).
+[^282]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^283]: Nuovo testo giusta l’all. cifra II n. 15 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^284]: RS 941.31
+[^285]: Introdotto dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 656; FF 2019 4539).
+[^286]: Introdotto dalla la cifra I della LF del 26 set. 2025, in vigore dal 1° ott. 2026 (RU 2026 322; FF 2024 1607).
+[^287]: DCF del 16 mar. 1998.

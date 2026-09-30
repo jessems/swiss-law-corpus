@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/892_892_892"
 title: "Bundesgesetz vom 10. Oktober 1997 über die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung (Geldwäschereigesetz, GwG)"
 short: "GwG"
 lang: "de"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20240301/de/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20240301-de-xml-7.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20261001/de/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20261001-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Bekämpfung der Geldwäscherei und der <br>Terrorismus
 
 (Geldwäschereigesetz, GwG)[^1]
 
-vom 10. Oktober 1997 (Stand am 1. März 2024)
+vom 10. Oktober 1997 (Stand am 1. Oktober 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -28,7 +28,7 @@ beschliesst:
 
 ###### Art. 1[^5] Gegenstand
 
-Dieses Gesetz regelt die Bekämpfung der Geldwäscherei im Sinne von Artikel 305<sup>bis</sup> des Strafgesetzbuches[^6] (StGB), die Bekämpfung der Terrorismusfinanzierung im Sinne von Artikel 260<sup>quinquies</sup> Absatz 1 StGB und die Sicherstellung der Sorgfalt bei Finanzgeschäften.
+Dieses Gesetz regelt die Bekämpfung der Geldwäscherei im Sinne von Artikel 305<sup>bis</sup> des Strafgesetzbuches (StGB)[^6], die Bekämpfung der Terrorismusfinanzierung im Sinne von Artikel 260<sup>quinquies</sup> Absatz 1 StGB und die Sicherstellung der Sorgfalt bei Finanzgeschäften, einschliesslich zur Verhinderung von Verstössen gegen Zwangsmassnahmen nach dem Embargogesetz vom 22. März 2002[^7] (EmbG).
 
 ###### Art. 2 Geltungsbereich
 
@@ -37,24 +37,25 @@ Dieses Gesetz regelt die Bekämpfung der Geldwäscherei im Sinne von Artikel 305
 Dieses Gesetz gilt:
 
 - a. für Finanzintermediäre;
-- b. für natürliche und juristische Personen, die gewerblich mit Gütern handeln und dabei Bargeld entgegennehmen (Händlerinnen und Händler).[^7]
+- b. für natürliche und juristische Personen, die gewerblich mit Gütern handeln und dabei Bargeld entgegennehmen (Händlerinnen und Händler);
+- c.[^8] für Beraterinnen und Berater.[^9]
 
 <sup>2</sup>
 
 Finanzintermediäre sind:
 
-- a.[^8] die Banken nach Artikel 1*a*des Bankengesetzes vom 8. November 1934[^9] (BankG) und die Personen nach Artikel 1*b* BankG;
-- a<sup>bis</sup>.[^10] die Vermögensverwalter und die Trustees nach Artikel 2 Absatz 1 Buchstaben a und b des Finanzinstitutsgesetzes vom 15. Juni 2018[^11] (FINIG);
-- b.[^12] die Fondsleitungen nach Artikel 2 Absatz 1 Buchstabe d FINIG;
-- b<sup>bis</sup>.[^13] die Bewilligungsträger nach Artikel 13 Absatz 2 Buchstaben b–d des Kollektivanlagengesetzes vom 23. Juni 2006[^14] (KAG) und die Verwalter von Kollektivvermögen nach Artikel 2 Absatz 1 Buchstabe c FINIG;
-- c.[^15] die Versicherungseinrichtungen nach dem Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^16], welche die direkte Lebensversicherung betreiben oder Anteile einer kollektiven Kapitalanlage anbieten oder vertreiben;
-- d.[^17] die Wertpapierhäuser nach Artikel 2 Absatz 1 Buchstabe e FINIG;
-- d<sup>bis</sup>.[^18] die zentralen Gegenparteien und die Zentralverwahrer nach dem Finanzmarktinfrastrukturgesetz vom 19. Juni 2015[^19] (FinfraG);
-- d<sup>ter</sup>.[^20] die Zahlungssysteme, sofern sie nach Artikel 4 Absatz 2 des FinfraG eine Bewilligung der Eidgenössischen Finanzmarktaufsicht (FINMA) benötigen;
-- d<sup>quater</sup>.[^21] die Handelssysteme für DLT-Effekten nach Artikel 73*a* des FinfraG (DLT-Handelssysteme);
-- e.[^22] die Spielbanken nach dem Geldspielgesetz vom 29. September 2017[^23] (BGS);
-- f.[^24] die Veranstalterinnen von Grossspielen nach dem BGS;
-- g.[^25] die Handelsprüfer und Gruppengesellschaften nach Artikel 42<sup>bis</sup> des Edelmetallkontrollgesetzes vom 20. Juni 1933[^26] (EMKG).
+- a.[^10] die Banken nach Artikel 1*a*des Bankengesetzes vom 8. November 1934[^11] (BankG) und die Personen nach Artikel 1*b* BankG;
+- a<sup>bis</sup>.[^12] die Vermögensverwalter und die Trustees nach Artikel 2 Absatz 1 Buchstaben a und b des Finanzinstitutsgesetzes vom 15. Juni 2018[^13] (FINIG);
+- b.[^14] die Fondsleitungen nach Artikel 2 Absatz 1 Buchstabe d FINIG;
+- b<sup>bis</sup>.[^15] die Bewilligungsträger nach Artikel 13 Absatz 2 Buchstaben b–d des Kollektivanlagengesetzes vom 23. Juni 2006[^16] (KAG) und die Verwalter von Kollektivvermögen nach Artikel 2 Absatz 1 Buchstabe c FINIG;
+- c.[^17] die Versicherungseinrichtungen nach dem Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^18], welche die direkte Lebensversicherung betreiben oder Anteile einer kollektiven Kapitalanlage anbieten oder vertreiben;
+- d.[^19] die Wertpapierhäuser nach Artikel 2 Absatz 1 Buchstabe e FINIG;
+- d<sup>bis</sup>.[^20] die zentralen Gegenparteien und die Zentralverwahrer nach dem Finanzmarktinfrastrukturgesetz vom 19. Juni 2015[^21] (FinfraG);
+- d<sup>ter</sup>.[^22] die Zahlungssysteme, sofern sie nach Artikel 4 Absatz 2 des FinfraG eine Bewilligung der Eidgenössischen Finanzmarktaufsicht (FINMA) benötigen;
+- d<sup>quater</sup>.[^23] die Handelssysteme für DLT-Effekten nach Artikel 73*a* des FinfraG (DLT-Handelssysteme);
+- e.[^24] die Spielbanken nach dem Geldspielgesetz vom 29. September 2017[^25] (BGS);
+- f.[^26] die Veranstalterinnen von Grossspielen nach dem BGS;
+- g.[^27] die Handelsprüfer und Gruppengesellschaften nach Artikel 42<sup>bis</sup> des Edelmetallkontrollgesetzes vom 20. Juni 1933[^28] (EMKG).
 
 <sup>3</sup>
 
@@ -63,10 +64,22 @@ Finanzintermediäre sind auch Personen, die berufsmässig fremde Vermögenswerte
 - a. das Kreditgeschäft (namentlich durch Konsum- oder Hypothekarkredite, Factoring, Handelsfinanzierungen oder Finanzierungsleasing) betreiben;
 - b. Dienstleistungen für den Zahlungsverkehr erbringen, namentlich für Dritte elektronische Überweisungen vornehmen oder Zahlungsmittel wie Kreditkarten und Reiseschecks ausgeben oder verwalten;
 - c. für eigene oder fremde Rechnung mit Banknoten und Münzen, Geldmarktinstrumenten, Devisen, Edelmetallen, Rohwaren und Effekten (Wertpapiere und Wertrechte) sowie deren Derivaten handeln;
-- d.[^27] …
-- e.[^28] …
+- d.[^29] …
+- e.[^30] …
 - f. als Anlageberater Anlagen tätigen;
 - g. Effekten aufbewahren oder verwalten.
+
+<sup>3bis</sup>
+
+Als Beraterinnen und Berater gelten natürliche und juristische Personen, die für Dritte berufsmässig bei finanziellen Transaktionen einschliesslich der Mittelbeschaffung im Zusammenhang mit folgenden konkreten Rechtsvorgängen mitwirken:
+
+- a. Kauf und Verkauf von Grundstücken;
+- b. Gründung und Errichtung von nicht operativen Rechtseinheiten mit Sitz in der Schweiz oder von Rechtseinheiten mit Sitz im Ausland;
+- c. Führung und Verwaltung von nicht operativen Rechtseinheiten;
+- d. Einlagen und Ausschüttungen von nicht operativen Rechtseinheiten;
+- e. Kauf und Verkauf von Rechtseinheiten, sofern der Kauf oder Verkauf durch eine nicht operative Rechtseinheit erfolgt.[^31]
+
+<sup>3ter</sup> Als Beraterinnen und Berater gelten zudem natürliche und juristische Personen, die berufsmässig für die Dauer von mehr als sechs Monaten Adressen oder Räume als Domizil oder Sitz für Rechtseinheiten bereitstellen.[^32]
 
 <sup>4</sup>
 
@@ -76,9 +89,27 @@ Vom Geltungsbereich dieses Gesetzes ausgenommen sind:
 - b. steuerbefreite Einrichtungen der beruflichen Vorsorge;
 - c. Personen, die ihre Dienstleistungen ausschliesslich gegenüber steuerbefreiten Einrichtungen der beruflichen Vorsorge erbringen;
 - d. Finanzintermediäre nach Absatz 3, die ihre Dienstleistungen ausschliesslich gegenüber Finanzintermediären nach Absatz 2 erbringen oder gegenüber ausländischen Finanzintermediären, die einer gleichwertigen Aufsicht unterstellt sind wie diese;
-- e.[^29] Limited Qualified Investor Funds (L-QIF) in der Rechtsform der Investmentgesellschaft mit variablem Kapital (SICAV) oder der Kommanditgesellschaft für kollektive Kapitalanlagen (KmGK), wenn das nach Artikel 118*h* Absatz 1, 2 oder 4 KAG für die Geschäftsführung zuständige Institut die Erfüllung der in diesem Gesetz enthaltenen Pflichten übernimmt.
+- e.[^33] Limited Qualified Investor Funds (L-QIF) in der Rechtsform der Investmentgesellschaft mit variablem Kapital (SICAV) oder der Kommanditgesellschaft für kollektive Kapitalanlagen (KmGK), wenn das nach Artikel 118*h* Absatz 1, 2 oder 4 KAG für die Geschäftsführung zuständige Institut die Erfüllung der in diesem Gesetz enthaltenen Pflichten übernimmt;
+- f.[^34] Anwältinnen und Anwälte sowie Notarinnen und Notare, die eine Tätigkeit im Zusammenhang mit Gerichts-, Straf-, Verwaltungs- oder Schiedsverfahren ausüben, einschliesslich der Vertretung in Verfahren und der Beratung im Zusammenhang mit der Vorbereitung und Durchführung von Verfahren, der Abklärung des Sachverhalts, der Beurteilung von Prozessrisiken, der Verhinderung solcher Verfahren und der Durchsetzung der Ergebnisse der Verfahren.
 
-###### Art. 2a[^30] Begriffe
+<sup>4bis</sup> Vom Geltungsbereich dieses Gesetzes als Beraterinnen und Berater ausgenommen sind von der Eidgenössischen Revisionsaufsichtsbehörde zugelassene oder beaufsichtigte natürliche Personen und juristische Personen für ihre Revisions- und Prüftätigkeit.[^35]
+
+<sup>4ter</sup>
+
+In Anbetracht des tiefen Risikos von Geldwäscherei und Terrorismusfinanzierung sind vom Geltungsbereich dieses Gesetzes ausgenommen:
+
+- a. Transaktionen im Zusammenhang mit Grundstücken und Rechtseinheiten infolge Familien-, Ehe- und Ehegüterrecht, Erbrecht oder Schenkung oder bei denen sich untereinander verbundene Personen gemäss Artikel 2 Absatz 2 Buchstabe a FINIG gegenüberstehen;
+- b. Übertragungen von Grundstücken und Rechtseinheiten mit einem Wert unter fünf Millionen Franken, soweit der Kaufpreis ausschliesslich über dem Gesetz unterstellte Banken oder andere Finanzintermediäre geleistet und empfangen wird;
+- c. Kauf von selbst bewohnten Wohnliegenschaften in der Schweiz oder Kauf von Wohnliegenschaften, die in der Schweiz als Ersatzliegenschaft im Sinne von Artikel 12 Absatz 3 Buchstabe e des Steuerharmonisierungsgesetzes vom 14. Dezember 1990[^36] dienen;
+- d. Übertragung von landwirtschaftlichen Gewerben oder Grundstücken gemäss dem Bundesgesetz vom 4. Oktober 1991[^37] über das bäuerliche Bodenrecht an Personen, die diese selbst bewirtschaften wollen;
+- e. Übertragung von Grundstücken zwecks Güterzusammenlegung und ähnlichen Vorgängen;
+- f. Organtätigkeiten für operative Rechtseinheiten sowie für gemeinnützige Stiftungen und für operativ tätige Vereine mit Sitz in der Schweiz;
+- g. Errichtung von Stiftungen von Todes wegen;
+- h. reine Beurkundung ohne akzessorische Beratungstätigkeit.[^38]
+
+<sup>5</sup> Der Bundesrat kann durch Verordnung weitere Ausnahmen von Artikel 2 Absätze 3<sup>bis</sup> und 3<sup>ter</sup> vorsehen.[^39]
+
+###### Art. 2a[^40] Begriffe
 
 <sup>1</sup>
 
@@ -96,29 +127,37 @@ Als politisch exponierte Person im Sinne dieses Gesetzes gelten:
 
 <sup>5</sup> Als internationale Sportverbände im Sinne von Absatz 1 Buchstabe c gelten das Internationale Olympische Komitee sowie die von ihm anerkannten nichtstaatlichen Organisationen, die auf globaler Ebene eine oder mehrere offizielle Sportarten regeln.
 
-# 2. Kapitel: Pflichten[^31]
+<sup>6</sup> Nicht operative Rechtseinheiten sind juristische Personen, Gesellschaften, Anstalten, Stiftungen, Trusts, Treuhandunternehmen und ähnliche Verbindungen, die nicht zum Zweck des Betriebs oder der Unterstützung der operativen Tätigkeiten eines Unternehmens oder eines Konzerns gegründet oder unterhalten werden, insbesondere Sitzgesellschaften.[^41]
 
-## 1. Abschnitt: Sorgfaltspflichten der Finanzintermediäre[^32]
+###### Art. 2b[^42] Materiellrechtliche Koordination
+
+<sup>1</sup> Wenn dieselbe Tätigkeit sowohl als Finanzintermediation als auch als Beratung nach Artikel 2 Absatz 3<sup>bis</sup> oder 3<sup>ter</sup> gilt, gelten die auf die Finanzintermediäre anwendbaren Bestimmungen für diese Tätigkeit.
+
+<sup>2</sup> Wer sowohl als Finanzintermediär als auch als Beraterin oder Berater tätig ist, untersteht den für die einzelnen Tätigkeiten einschlägigen Bestimmungen. Sie oder er kann erklären, ihre oder seine gesamten Tätigkeiten den auf die Finanzintermediäre anwendbaren Bestimmungen zu unterstellen. Der Bundesrat regelt die Einzelheiten der Erklärung.
+
+# 2. Kapitel: Pflichten[^43]
+
+## 1. Abschnitt: Sorgfaltspflichten der Finanzintermediäre[^44]
 
 ###### Art. 3 Identifizierung der Vertragspartei
 
-<sup>1</sup> Der Finanzintermediär muss bei der Aufnahme von Geschäftsbeziehungen die Vertragspartei aufgrund eines beweiskräftigen Dokumentes identifizieren. Handelt es sich bei der Vertragspartei um eine juristische Person, so muss der Finanzintermediär die Bevollmächtigungsbestimmungen der Vertragspartei zur Kenntnis nehmen und die Identität der Personen überprüfen, die im Namen der juristischen Person die Geschäftsbeziehung aufnehmen.[^33]
+<sup>1</sup> Der Finanzintermediär muss bei der Aufnahme von Geschäftsbeziehungen die Vertragspartei aufgrund eines beweiskräftigen Dokumentes identifizieren. Handelt es sich bei der Vertragspartei um eine juristische Person, so muss der Finanzintermediär die Bevollmächtigungsbestimmungen der Vertragspartei zur Kenntnis nehmen und die Identität der Personen überprüfen, die im Namen der juristischen Person die Geschäftsbeziehung aufnehmen.[^45]
 
 <sup>2</sup> Bei Kassageschäften mit einer nicht bereits identifizierten Vertragspartei besteht die Pflicht zur Identifizierung nur, wenn eine oder mehrere Transaktionen, die miteinander verbunden erscheinen, einen erheblichen Wert erreichen.
 
 <sup>3</sup> Versicherungseinrichtungen müssen die Vertragspartei dann identifizieren, wenn die Beträge einer einmaligen Prämie, der periodischen oder des gesamten Prämienvolumens einen erheblichen Wert erreichen.
 
-<sup>4</sup> Liegen in Fällen nach den Absätzen 2 und 3 Verdachtsmomente für mögliche Geldwäscherei oder Terrorismusfinanzierung vor, so ist die Identifizierung auch dann vorzunehmen, wenn die massgeblichen Beträge nicht erreicht werden.[^34]
+<sup>4</sup> Liegen in Fällen nach den Absätzen 2 und 3 Verdachtsmomente für mögliche Geldwäscherei oder Terrorismusfinanzierung vor, so ist die Identifizierung auch dann vorzunehmen, wenn die massgeblichen Beträge nicht erreicht werden.[^46]
 
-<sup>5</sup> Die FINMA, die Eidgenössische Spielbankenkommission (ESBK), das Eidgenössische Justiz- und Polizeidepartement (EJPD), das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^35] und die Selbstregulierungsorganisationen legen für ihren Bereich die erheblichen Werte nach den Absätzen 2 und 3 fest und passen sie bei Bedarf an.[^36]
+<sup>5</sup> Die FINMA, die Eidgenössische Spielbankenkommission (ESBK), das Eidgenössische Justiz- und Polizeidepartement (EJPD), das Bundesamt für Zoll und Grenzsicherheit (BAZG)[^47] und die Selbstregulierungsorganisationen legen für ihren Bereich die erheblichen Werte nach den Absätzen 2 und 3 fest und passen sie bei Bedarf an.[^48]
 
-###### Art. 4[^37] Feststellung der wirtschaftlich berechtigten Person
+###### Art. 4[^49] Feststellung der wirtschaftlich berechtigten Person
 
-<sup>1</sup> Der Finanzintermediär muss mit der nach den Umständen gebotenen Sorgfalt die wirtschaftlich berechtigte Person feststellen und deren Identität überprüfen, um sich zu vergewissern, wer die wirtschaftlich berechtigte Person ist.[^38] Ist die Vertragspartei eine börsenkotierte Gesellschaft oder eine von einer solchen Gesellschaft mehrheitlich kontrollierte Tochtergesellschaft, so kann auf die Feststellung der wirtschaftlich berechtigten Person verzichtet werden.
+<sup>1</sup> Der Finanzintermediär muss mit der nach den Umständen gebotenen Sorgfalt die wirtschaftlich berechtigte Person feststellen und deren Identität überprüfen, um sich zu vergewissern, wer die wirtschaftlich berechtigte Person ist.[^50] Ist die Vertragspartei eine börsenkotierte Gesellschaft oder eine von einer solchen Gesellschaft mehrheitlich kontrollierte Tochtergesellschaft, so kann auf die Feststellung der wirtschaftlich berechtigten Person verzichtet werden.
 
 <sup>2</sup>
 
-Der Finanzintermediär muss von der Vertragspartei eine schriftliche Erklärung darüber einholen, wer die wirtschaftlich berechtigte natürliche Person ist, wenn:
+Der Finanzintermediär muss von der Vertragspartei eine schriftliche oder eine in anderer Form durch Text nachweisbare Erklärung darüber einholen, wer die wirtschaftlich berechtigte natürliche Person ist, wenn:[^51]
 
 - a. die Vertragspartei nicht mit der wirtschaftlich berechtigten Person identisch ist oder daran Zweifel bestehen;
 - b. die Vertragspartei eine Sitzgesellschaft oder eine operativ tätige juristische Person ist; oder
@@ -132,7 +171,7 @@ Der Finanzintermediär muss von der Vertragspartei eine schriftliche Erklärung 
 
 <sup>2</sup> Im Falle einer rückkaufsfähigen Versicherung müssen die Versicherungseinrichtungen die wirtschaftlich berechtigte Person zudem erneut feststellen, wenn im Versicherungsfall oder bei Rückkauf die anspruchsberechtigte Person nicht identisch ist mit derjenigen im Zeitpunkt des Vertragsabschlusses.
 
-###### Art. 6[^39] Besondere Sorgfaltspflichten
+###### Art. 6[^52] Besondere Sorgfaltspflichten
 
 <sup>1</sup> Der Finanzintermediär ist verpflichtet, Art und Zweck der von der Vertragspartei gewünschten Geschäftsbeziehung zu identifizieren. Der Umfang der einzuholenden Informationen, die Hierarchiestufe, auf der der Entscheid, eine Geschäftsbeziehung einzugehen oder weiterzuführen, getroffen werden muss, sowie die Periodizität von Kontrollen richten sich nach dem Risiko, das die Vertragspartei darstellt.
 
@@ -141,9 +180,9 @@ Der Finanzintermediär muss von der Vertragspartei eine schriftliche Erklärung 
 Der Finanzintermediär muss die Hintergründe und den Zweck einer Transaktion oder einer Geschäftsbeziehung abklären, wenn:
 
 - a. die Transaktion oder die Geschäftsbeziehung ungewöhnlich erscheinen, es sei denn, ihre Rechtmässigkeit ist erkennbar;
-- b.[^40] Anhaltspunkte vorliegen, dass Vermögenswerte aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> StGB[^41] herrühren, der Verfügungsmacht einer kriminellen oder terroristischen Organisation (Art. 260<sup>ter</sup> StGB) unterliegen oder der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen;
+- b.[^53] Anhaltspunkte vorliegen, dass Vermögenswerte aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> StGB[^54] herrühren, der Verfügungsmacht einer kriminellen oder terroristischen Organisation (Art. 260<sup>ter</sup> StGB) unterliegen oder der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen;
 - c. die Transaktion oder die Geschäftsbeziehung mit einem erhöhten Risiko behaftet ist;
-- d.[^42] die Daten einer Vertragspartei, einer wirtschaftlich berechtigten oder einer zeichnungsberechtigten Person einer Geschäftsbeziehung oder einer Transaktion mit den Daten übereinstimmen, die dem Finanzintermediär aufgrund von Artikel 22*a* Absatz 2 oder 3 weitergeleitet wurden, oder diesen Daten sehr ähnlich sind.
+- d.[^55] die Daten einer Vertragspartei, einer wirtschaftlich berechtigten oder einer zeichnungsberechtigten Person einer Geschäftsbeziehung oder einer Transaktion mit den Daten übereinstimmen, die dem Finanzintermediär aufgrund von Artikel 22*a* Absatz 2 oder 3 weitergeleitet wurden, oder diesen Daten sehr ähnlich sind.
 
 <sup>3</sup> Geschäftsbeziehungen zu ausländischen politisch exponierten Personen sowie zu ihnen nahestehenden Personen im Sinne von Artikel 2*a* Absatz 2 gelten in jedem Fall als Geschäftsbeziehung mit erhöhtem Risiko.
 
@@ -153,21 +192,21 @@ Der Finanzintermediär muss die Hintergründe und den Zweck einer Transaktion od
 
 <sup>1</sup> Der Finanzintermediär muss über die getätigten Transaktionen und über die nach diesem Gesetz erforderlichen Abklärungen Belege so erstellen, dass fachkundige Dritte sich ein zuverlässiges Urteil über die Transaktionen und Geschäftsbeziehungen sowie über die Einhaltung der Bestimmungen dieses Gesetzes bilden können.
 
-<sup>1bis</sup> Er überprüft die erforderlichen Belege periodisch auf ihre Aktualität und aktualisiert sie bei Bedarf. Die Periodizität, der Umfang und die Art der Überprüfung und der Aktualisierung richten sich nach dem Risiko, das die Vertragspartei darstellt.[^43]
+<sup>1bis</sup> Er überprüft die erforderlichen Belege periodisch auf ihre Aktualität und aktualisiert sie bei Bedarf. Die Periodizität, der Umfang und die Art der Überprüfung und der Aktualisierung richten sich nach dem Risiko, das die Vertragspartei darstellt.[^56]
 
 <sup>2</sup> Er bewahrt die Belege so auf, dass er allfälligen Auskunfts- und Beschlagnahmebegehren der Strafverfolgungsbehörden innert angemessener Frist nachkommen kann.
 
 <sup>3</sup> Nach Beendigung der Geschäftsbeziehung oder nach Abschluss der Transaktion bewahrt er die Belege mindestens während zehn Jahren auf.
 
-###### Art. 7a[^44] Vermögenswerte von geringem Wert
+###### Art. 7a[^57] Vermögenswerte von geringem Wert
 
 Der Finanzintermediär kann auf die Einhaltung der Sorgfaltspflichten (Art. 3–7) verzichten, wenn die Geschäftsbeziehung nur Vermögenswerte von geringem Wert betrifft und keine Verdachtsmomente für mögliche Geldwäscherei oder Terrorismusfinanzierung vorliegen.
 
 ###### Art. 8 Organisatorische Massnahmen
 
-Die Finanzintermediäre treffen in ihrem Bereich die Massnahmen, die zur Verhinderung der Geldwäscherei und der Terrorismusfinanzierung notwendig sind.[^45] Sie sorgen namentlich für genügende Ausbildung des Personals und für Kontrollen.
+Die Finanzintermediäre treffen in ihrem Bereich die organisatorischen Massnahmen, die zur Verhinderung der Geldwäscherei und der Terrorismusfinanzierung sowie von Verstössen gegen Zwangsmassnahmen nach dem EmbG[^58] notwendig sind.[^59] Sie sorgen namentlich für genügende Ausbildung des Personals und für Kontrollen.
 
-## 1a. Abschnitt:[^46] Sorgfaltspflichten der Händlerinnen und Händler
+## 1a. Abschnitt:[^60] Sorgfaltspflichten der Händlerinnen und Händler
 
 ###### Art. 8a
 
@@ -184,13 +223,43 @@ Händlerinnen und Händler nach Artikel 2 Absatz 1 Buchstabe b müssen folgende 
 Sie müssen die Hintergründe und den Zweck eines Geschäfts abklären, wenn:
 
 - a. es ungewöhnlich erscheint, es sei denn, seine Rechtmässigkeit ist erkennbar;
-- b.[^47] Anhaltspunkte vorliegen, dass Vermögenswerte aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> StGB[^48] herrühren, der Verfügungsmacht einer kriminellen oder terroristischen Organisation (Art. 260<sup>ter</sup> StGB) unterliegen oder der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen.
+- b.[^61] Anhaltspunkte vorliegen, dass Vermögenswerte aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> StGB[^62] herrühren, der Verfügungsmacht einer kriminellen oder terroristischen Organisation (Art. 260<sup>ter</sup> StGB) unterliegen oder der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen.
 
-<sup>3</sup> Sie unterstehen den Pflichten nach den Absätzen 1 und 2 auch dann, wenn die Barzahlung in mehreren Tranchen erfolgt und die einzelnen Tranchen unter 100 000 Franken liegen, zusammengezählt diesen Betrag jedoch überschreiten.
+<sup>2bis</sup> Im Rahmen eines Handelsgeschäfts mit Edelmetallen im Sinne von Artikel 1 Absatz 1 EMKG[^63] oder Edelsteinen beträgt die massgebende Schwelle im Sinne von Absatz 1 15 000 Franken.[^64]
 
-<sup>4</sup> Sie unterstehen den Pflichten nicht, wenn die Zahlungen, die 100 000 Franken übersteigen, über einen Finanzintermediär abgewickelt werden.
+<sup>2ter</sup> Sofern Finanzintermediäre berufsmässig mit Bankedelmetallen im Sinne der Edelmetallgesetzgebung handeln, fallen sie nicht unter die Absätze 1–2<sup>bis</sup>.[^65]
 
-<sup>5</sup> Der Bundesrat konkretisiert die Pflichten nach den Absätzen 1 und 2 und legt fest, wie diese zu erfüllen sind.
+<sup>3</sup> Die Händlerinnen und Händler unterstehen den Pflichten nach den Absätzen 1 und 2 auch dann, wenn die Barzahlung in mehreren Tranchen erfolgt und die einzelnen Tranchen unter dem massgeblichen Schwellenwert liegen, zusammengezählt diesen Schwellenwert jedoch überschreiten.[^66]
+
+<sup>4</sup> Den Pflichten nach den Absätzen 1 und 2 unterstehen auch Händlerinnen und Händler, die mit Grundstücken handeln, wenn sie im Rahmen eines Handelsgeschäfts Bargeld entgegennehmen.[^67]
+
+<sup>5</sup> Der Bundesrat konkretisiert die Pflichten nach den Absätzen 1 und 2 und legt fest, wie diese zu erfüllen sind. Er bestimmt die von Absatz 2<sup>bis</sup> erfassten Edelmetalle und Edelsteine.[^68]
+
+## 1b. Abschnitt:[^69] Sorgfaltspflichten der Beraterinnen und Berater
+
+###### Art. 8b Sorgfaltspflichten
+
+<sup>1</sup>
+
+Beraterinnen und Berater müssen folgende Pflichten erfüllen:
+
+- a. Identifizierung der Kundin oder des Kunden (Art. 3 Abs. 1);
+- b. Feststellung der wirtschaftlich berechtigten Person (Art. 4 Abs. 1 und 2 Bst. a und b);
+- c. Dokumentationspflicht (Art. 7).
+
+<sup>2</sup> Sie müssen Gegenstand und Zweck des von der Kundin oder dem Kunden gewünschten Geschäfts oder der gewünschten Dienstleistung identifizieren.
+
+<sup>3</sup> Sie müssen die Hintergründe und den Zweck eines Geschäfts oder der Dienstleistung abklären, wenn dies angesichts der hohen Risiken, die von dem Geschäft, der Dienstleistung oder der Kundin oder dem Kunden ausgehen, gerechtfertigt ist.
+
+###### Art. 8c Vereinfachte oder erhöhte Sorgfaltspflichten
+
+<sup>1</sup> Der Umfang der Sorgfaltspflichten richtet sich nach den Risiken, die von dem Geschäft, der Dienstleistung oder der Kundin oder dem Kunden ausgehen.
+
+<sup>2</sup> Die Selbstregulierungsorganisation regelt den Umfang der Sorgfaltspflichten für die bei ihr angeschlossenen Beraterinnen und Berater. Sie sieht vereinfachte oder erhöhte Sorgfaltspflichten vor, um den geringen oder hohen Risiken, die von einem Geschäft, einer Dienstleistung oder einer Kundin oder einem Kunden ausgehen, Rechnung zu tragen. Sie legt insbesondere die Umstände fest, unter denen Beraterinnen und Berater nach Artikel 8*b*Absatz 3 die Hintergründe und den Zweck eines Geschäfts oder einer Dienstleistung abklären müssen.
+
+###### Art. 8d Organisatorische Massnahmen
+
+Die Beraterinnen und Berater treffen in ihrem Bereich die organisatorischen Massnahmen, die zur Verhinderung der Geldwäscherei und der Terrorismusfinanzierung sowie von Verstössen gegen Zwangsmassnahmen nach dem EmbG[^70] notwendig sind. Sie sorgen namentlich für genügende Ausbildung des Personals und für Kontrollen.
 
 ## 2. Abschnitt: Pflichten bei Geldwäschereiverdacht
 
@@ -202,74 +271,96 @@ Ein Finanzintermediär muss der Meldestelle für Geldwäscherei nach Artikel 23 
 
 - a.
   weiss oder den begründeten Verdacht hat, dass die in die Geschäftsbeziehung involvierten Vermögenswerte:
-  - 1.[^49] 1. im Zusammenhang mit einer strafbaren Handlung nach Artikel 260<sup>ter</sup> oder 305<sup>bis</sup> StGB[^50] stehen,
-  - 2.[^51] aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> StGB herrühren,
-  - 3.[^52] der Verfügungsmacht einer kriminellen oder terroristischen Organisation unterliegen, oder
+  - 1.[^71] im Zusammenhang mit einer strafbaren Handlung nach Artikel 260<sup>ter</sup> oder 305<sup>bis</sup> StGB[^72] stehen,
+  - 2.[^73] aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> StGB herrühren,
+  - 3.[^74] der Verfügungsmacht einer kriminellen oder terroristischen Organisation unterliegen, oder
   - 4. der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen;
 - b. Verhandlungen zur Aufnahme einer Geschäftsbeziehung wegen eines begründeten Verdachts nach Buchstabe a abbricht;
-- c.[^53] aufgrund der nach Artikel 6 Absatz 2 Buchstabe d durchgeführten Abklärungen weiss oder Grund zur Annahme hat, dass die aufgrund von Artikel 22*a* Absatz 2 oder 3 weitergeleiteten Daten einer Person oder Organisation den Daten eines Vertragspartners, einer wirtschaftlich berechtigten oder einer zeichnungsberechtigten Person einer Geschäftsbeziehung oder einer Transaktion entsprechen.[^54]
+- c.[^75] aufgrund der nach Artikel 6 Absatz 2 Buchstabe d durchgeführten Abklärungen weiss oder Grund zur Annahme hat, dass die aufgrund von Artikel 22*a* Absatz 2 oder 3 weitergeleiteten Daten einer Person oder Organisation den Daten eines Vertragspartners, einer wirtschaftlich berechtigten oder einer zeichnungsberechtigten Person einer Geschäftsbeziehung oder einer Transaktion entsprechen.[^76]
 
 <sup>1bis</sup>
 
 Eine Händlerin oder ein Händler muss der Meldestelle unverzüglich Meldung erstatten, wenn sie oder er weiss oder den begründeten Verdacht hat, dass die Barzahlungsmittel bei einem Handelsgeschäft:
 
-- a.[^55] im Zusammenhang mit einer strafbaren Handlung nach Artikel 260<sup>ter</sup> oder 305<sup>bis</sup> StGB stehen;
+- a.[^77] im Zusammenhang mit einer strafbaren Handlung nach Artikel 260<sup>ter</sup> oder 305<sup>bis</sup> StGB stehen;
 - b. aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> StGB herrühren;
-- c.[^56] der Verfügungsmacht einer kriminellen oder terroristischen Organisation unterliegen; oder
-- d.[^57] der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen.[^58]
+- c.[^78] der Verfügungsmacht einer kriminellen oder terroristischen Organisation unterliegen; oder
+- d.[^79] der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen.[^80]
 
-<sup>1ter</sup> Aus den Meldungen gemäss den Absätzen 1 und 1<sup>bis</sup> muss der Name des Finanzintermediärs oder der Händlerin oder des Händlers ersichtlich sein. Das mit dem Fall befasste Personal des Finanzintermediärs oder der Händlerin oder des Händlers kann in der Meldung anonymisiert werden, sofern die Möglichkeit der Meldestelle und der zuständigen Strafverfolgungsbehörde zur unverzüglichen Kontaktaufnahme gewährleistet bleibt.[^59]
+<sup>1ter</sup>
 
-<sup>1quater</sup> In den Fällen nach Absatz 1 liegt ein begründeter Verdacht vor, wenn der Finanzintermediär einen konkreten Hinweis oder mehrere Anhaltspunkte hat, dass für die in die Geschäftsbeziehung involvierten Vermögenswerte Absatz 1 Buchstabe a erfüllt sein könnte, und dieser Verdacht aufgrund zusätzlicher Abklärungen gemäss Artikel 6 nicht ausgeräumt werden kann.[^60]
+Eine Beraterin oder ein Berater muss der Meldestelle unverzüglich Meldung erstatten, wenn sie oder er:
 
-<sup>2</sup> Der Meldepflicht nicht unterworfen sind Anwältinnen, Anwälte, Notarinnen und Notare, soweit ihre Tätigkeit dem Berufsgeheimnis nach Artikel 321 StGB untersteht.
+- a.
+  weiss oder den begründeten Verdacht hat, dass die in das Geschäft oder die Dienstleistung involvierten Vermögenswerte:
+  - 1. im Zusammenhang mit einer strafbaren Handlung nach Artikel 260<sup>ter</sup> oder 305<sup>bis</sup> StGB stehen,
+  - 2. aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> StGB herrühren,
+  - 3. der Verfügungsmacht einer kriminellen oder terroristischen Organisation unterliegen, oder
+  - 4. der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen;
+- b. Verhandlungen über ihre oder seine Leistungen wegen eines begründeten Verdachts nach Buchstabe a abbricht;
+- c. aufgrund der nach Artikel 8*b* Absatz 3 durchgeführten Abklärungen weiss oder Grund zur Annahme hat, dass die aufgrund von Artikel 22*a* Absatz 2 weitergeleiteten Daten einer Person oder Organisation den Daten einer Kundin oder eines Kunden, einer wirtschaftlich berechtigten oder einer zeichnungsberechtigten Person einer Geschäftsbeziehung, eines Geschäfts oder einer Dienstleistung entsprechen.[^81]
 
-###### Art. 9a[^61] Kundenaufträge betreffend die gemeldeten Vermögenswerte
+<sup>1quater</sup> Aus den Meldungen gemäss den Absätzen 1, 1<sup>bis</sup> und 1<sup>ter</sup> muss der Name des Finanzintermediärs, der Händlerin oder des Händlers oder der Beraterin oder des Beraters ersichtlich sein. Das mit dem Fall befasste Personal des Finanzintermediärs, der Händlerin oder des Händlers oder der Beraterin oder des Beraters kann in der Meldung anonymisiert werden, sofern die Möglichkeit der Meldestelle und der zuständigen Strafverfolgungsbehörde zur unverzüglichen Kontaktaufnahme gewährleistet bleibt.[^82]
 
-<sup>1</sup> Während der durch die Meldestelle durchgeführten Analyse nach Artikel 23 Absatz 2 führt der Finanzintermediär Kundenaufträge, die nach Artikel 9 Absatz 1 Buchstabe a dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^62] gemeldete Vermögenswerte betreffen, aus.
+<sup>1quinquies</sup> In den Fällen nach Absatz 1 liegt ein begründeter Verdacht vor, wenn der Finanzintermediär einen konkreten Hinweis oder mehrere Anhaltspunkte hat, dass für die in die Geschäftsbeziehung involvierten Vermögenswerte Absatz 1 Buchstabe a erfüllt sein könnte, und dieser Verdacht aufgrund zusätzlicher Abklärungen gemäss Artikel 6 nicht ausgeräumt werden kann.[^83]
 
-<sup>2</sup> Er führt Kundenaufträge, die bedeutende Vermögenswerte betreffen, nur in einer Form aus, die es den Strafverfolgungsbehörden erlaubt, deren Spur weiterzuverfolgen.[^63]
+<sup>1sexies</sup> In den Fällen nach den Absätzen 1<sup>bis</sup> und 1<sup>ter</sup> gilt die Definition des begründeten Verdachts gemäss Absatz 1<sup>quinquies</sup> sinngemäss.[^84]
 
-###### Art. 9b[^64] Abbruch der Geschäftsbeziehung
+<sup>2</sup>
 
-<sup>1</sup> Teilt die Meldestelle nach einer Meldung nach Artikel 9 Absatz 1 Buchstabe a dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^65] dem Finanzintermediär nicht innert 40 Arbeitstagen mit, dass sie die gemeldeten Informationen einer Strafverfolgungsbehörde übermittelt, so kann der Finanzintermediär die Geschäftsbeziehung abbrechen.
+Wer als Anwältin oder Anwalt oder Notarin oder Notar handelt, ist nur dann zur Verdachtsmeldung verpflichtet, wenn die folgenden Voraussetzungen erfüllt sind:
+
+- a. sie oder er führt eine Finanztransaktion im Namen oder für Rechnung einer Kundin oder eines Kunden aus;
+- b. die Informationen, über die sie oder er verfügt, sind nicht durch das Berufsgeheimnis nach Artikel 321 StGB geschützt.[^85]
+
+###### Art. 9a[^86] Kundenaufträge betreffend die gemeldeten Vermögenswerte
+
+<sup>1</sup> Während der durch die Meldestelle durchgeführten Analyse nach Artikel 23 Absatz 2 führt der Finanzintermediär Kundenaufträge, die nach Artikel 9 Absatz 1 Buchstabe a dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^87] gemeldete Vermögenswerte betreffen, aus.
+
+<sup>2</sup> Er führt Kundenaufträge, die bedeutende Vermögenswerte betreffen, nur in einer Form aus, die es den Strafverfolgungsbehörden erlaubt, deren Spur weiterzuverfolgen.[^88]
+
+###### Art. 9b[^89] Abbruch der Geschäftsbeziehung
+
+<sup>1</sup> Teilt die Meldestelle nach einer Meldung nach Artikel 9 Absatz 1 Buchstabe a dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^90] dem Finanzintermediär nicht innert 40 Arbeitstagen mit, dass sie die gemeldeten Informationen einer Strafverfolgungsbehörde übermittelt, so kann der Finanzintermediär die Geschäftsbeziehung abbrechen.
 
 <sup>2</sup> Der Finanzintermediär, der die Geschäftsbeziehung abbrechen will, darf den Rückzug bedeutender Vermögenswerte nur in einer Form gestatten, die es den Strafverfolgungsbehörden erlaubt, deren Spur weiterzuverfolgen.
+
+<sup>2bis</sup> Die Beraterin oder der Berater, die oder der eine Meldung erstattet, kann die Geschäftsbeziehung jederzeit abbrechen.[^91]
 
 <sup>3</sup> Der Abbruch der Geschäftsbeziehung und das Datum des Abbruchs sind der Meldestelle unverzüglich mitzuteilen.
 
 <sup>4</sup> Nach dem Abbruch der Geschäftsbeziehung ist das Informationsverbot nach Artikel 10*a* Absatz 1 weiterhin einzuhalten.
 
-###### Art. 10[^66] Vermögenssperre
+###### Art. 10[^92] Vermögenssperre
 
-<sup>1</sup> Der Finanzintermediär sperrt die ihm anvertrauten Vermögenswerte, die mit der Meldung nach Artikel 9 Absatz 1 Buchstabe a dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^67] im Zusammenhang stehen, sobald ihm die Meldestelle mitteilt, dass sie die gemeldeten Informationen einer Strafverfolgungsbehörde übermittelt.[^68]
+<sup>1</sup> Der Finanzintermediär sperrt die ihm anvertrauten Vermögenswerte, die mit der Meldung nach Artikel 9 Absatz 1 Buchstabe a dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^93] im Zusammenhang stehen, sobald ihm die Meldestelle mitteilt, dass sie die gemeldeten Informationen einer Strafverfolgungsbehörde übermittelt.[^94]
 
 <sup>1bis</sup> Er sperrt unverzüglich die ihm anvertrauten Vermögenswerte, die mit der Meldung nach Artikel 9 Absatz 1 Buchstabe c im Zusammenhang stehen.
 
-<sup>2</sup> Er erhält die Vermögenssperre aufrecht, bis eine Verfügung der zuständigen Strafverfolgungsbehörde bei ihm eintrifft, längstens aber fünf Werktage ab dem Zeitpunkt, in dem ihm die Meldestelle im Falle von Absatz 1 die Übermittlung der gemeldeten Informationen mitgeteilt hat oder er im Falle von Absatz 1<sup>bis</sup> der Meldestelle Meldung erstattet hat.[^69]
+<sup>2</sup> Er erhält die Vermögenssperre aufrecht, bis eine Verfügung der zuständigen Strafverfolgungsbehörde bei ihm eintrifft, längstens aber fünf Werktage ab dem Zeitpunkt, in dem ihm die Meldestelle im Falle von Absatz 1 die Übermittlung der gemeldeten Informationen mitgeteilt hat oder er im Falle von Absatz 1<sup>bis</sup> der Meldestelle Meldung erstattet hat.[^95]
 
-###### Art. 10a[^70] Informationsverbot
+###### Art. 10a[^96] Informationsverbot
 
-<sup>1</sup> Der Finanzintermediär darf weder Betroffene noch Dritte darüber informieren, dass er eine Meldung nach Artikel 9 dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^71] erstattet hat. Nicht als Dritte gelten die Behörden und Organisationen, die für die Aufsicht nach Artikel 12 dieses Gesetzes oder nach Artikel 43*a* des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^72] (FINMAG) zuständig sind, sowie die Personen, die im Rahmen der Aufsicht Prüfungen durchführen.[^73]
+<sup>1</sup> Der Finanzintermediär darf weder Betroffene noch Dritte darüber informieren, dass er eine Meldung nach Artikel 9 dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^97] erstattet hat. Nicht als Dritte gelten die Behörden und Organisationen, die für die Aufsicht nach Artikel 12 dieses Gesetzes oder nach Artikel 43*a* des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^98] (FINMAG) zuständig sind, sowie die Personen, die im Rahmen der Aufsicht Prüfungen durchführen.[^99]
 
 <sup>2</sup> Wenn der Finanzintermediär selber keine Vermögenssperre verhängen kann, darf er den Finanzintermediär, der dazu in der Lage und diesem Gesetz unterstellt ist, informieren.
 
 <sup>3</sup>
 
-Der Finanzintermediär darf einen anderen diesem Gesetz unterstellten Finanzintermediär ebenfalls darüber informieren, dass er eine Meldung nach Artikel 9 dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB erstattet hat, soweit dies zur Einhaltung der Pflichten gemäss diesem Gesetz erforderlich ist und sofern beide Finanzintermediäre:[^74]
+Der Finanzintermediär darf einen anderen diesem Gesetz unterstellten Finanzintermediär ebenfalls darüber informieren, dass er eine Meldung nach Artikel 9 dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB erstattet hat, soweit dies zur Einhaltung der Pflichten gemäss diesem Gesetz erforderlich ist und sofern beide Finanzintermediäre:[^100]
 
 - a. für einen Kunden aufgrund einer vertraglich vereinbarten Zusammenarbeit gemeinsame Dienste im Zusammenhang mit dessen Vermögensverwaltung erbringen; oder
 - b. dem gleichen Konzern angehören.
 
-<sup>3bis</sup> Er darf ebenfalls seine Muttergesellschaft im Ausland unter den in Artikel 4<sup>quinquies</sup> BankG[^75] festgelegten Bedingungen darüber informieren, dass er eine Meldung nach Artikel 9 dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB erstattet hat, sofern diese sich zur Einhaltung des Informationsverbots verpflichtet. Nicht als Dritte gilt die Aufsichtsbehörde der Muttergesellschaft.[^76]
+<sup>3bis</sup> Er darf ebenfalls seine Muttergesellschaft im Ausland unter den in Artikel 4<sup>quinquies</sup> BankG[^101] festgelegten Bedingungen darüber informieren, dass er eine Meldung nach Artikel 9 dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB erstattet hat, sofern diese sich zur Einhaltung des Informationsverbots verpflichtet. Nicht als Dritte gilt die Aufsichtsbehörde der Muttergesellschaft.[^102]
 
 <sup>4</sup> Der Finanzintermediär, der gestützt auf Absatz 2 oder 3 informiert worden ist, untersteht dem Informationsverbot nach Absatz 1.
 
-<sup>5</sup> Die Händlerin oder der Händler darf weder Betroffene noch Dritte darüber informieren, dass sie oder er eine Meldung nach Artikel 9 erstattet hat.[^77]
+<sup>5</sup> Die Händlerin oder der Händler oder die Beraterin oder der Berater darf weder Betroffene noch Dritte darüber informieren, dass sie oder er eine Meldung nach Artikel 9 erstattet hat. Nicht als Dritte gelten die Behörden und Organisationen, die für die Aufsicht nach Artikel 12 zuständig sind, sowie die Personen, die im Rahmen der Aufsicht Prüfungen durchführen.[^103]
 
-<sup>6</sup> Ausgenommen vom Informationsverbot nach den Absätzen 1 und 5 bleibt die Wahrung eigener Interessen im Rahmen eines Zivilprozesses oder eines Straf- oder Verwaltungsverfahrens.[^78]
+<sup>6</sup> Ausgenommen vom Informationsverbot nach den Absätzen 1 und 5 bleibt die Wahrung eigener Interessen im Rahmen eines Zivilprozesses oder eines Straf- oder Verwaltungsverfahrens.[^104]
 
-###### Art. 11[^79] Straf- und Haftungsausschluss
+###### Art. 11[^105] Straf- und Haftungsausschluss
 
 <sup>1</sup> Wer guten Glaubens Meldung nach Artikel 9 erstattet oder eine Vermögenssperre nach Artikel 10 vornimmt, kann nicht wegen Verletzung des Amts-, Berufs- oder Geschäftsgeheimnisses belangt oder wegen Vertragsverletzung haftbar gemacht werden.
 
@@ -277,24 +368,24 @@ Der Finanzintermediär darf einen anderen diesem Gesetz unterstellten Finanzinte
 
 Dieser Straf- und Haftungsausschluss gilt auch für:
 
-- a. Finanzintermediäre, die Meldung nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^80] erstatten;
+- a. Finanzintermediäre, die Meldung nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^106] erstatten;
 - b. Revisionsunternehmen, die Meldung nach Artikel 15 Absatz 5 erstatten;
-- c. Aufsichtsorganisationen nach Artikel 43*a* FINMAG[^81], die Meldung nach Artikel 16 Absatz 1 erstatten;
-- d. Selbstregulierungsorganisationen, die Meldung nach Artikel 27 Absatz 4 erstatten.[^82]
+- c. Aufsichtsorganisationen nach Artikel 43*a* FINMAG[^107], die Meldung nach Artikel 16 Absatz 1 erstatten;
+- d. Selbstregulierungsorganisationen, die Meldung nach Artikel 27 Absatz 4 erstatten.[^108]
 
-## 3. Abschnitt:[^83] Herausgabe von Informationen
+## 3. Abschnitt:[^109] Herausgabe von Informationen
 
 ###### Art. 11a
 
-<sup>1</sup> Benötigt die Meldestelle zusätzliche Informationen für die Analyse einer bei ihr nach Artikel 9 dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^84] eingegangenen Meldung, so muss ihr der meldende Finanzintermediär diese auf Aufforderung hin herausgeben, soweit sie bei ihm vorhanden sind.
+<sup>1</sup> Benötigt die Meldestelle zusätzliche Informationen für die Analyse einer bei ihr nach Artikel 9 dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^110] eingegangenen Meldung, so muss ihr die meldende Person diese auf Aufforderung hin herausgeben, soweit sie bei ihr vorhanden sind.[^111]
 
-<sup>2</sup> Wird aufgrund dieser Analyse erkennbar, dass neben dem meldenden Finanzintermediär weitere Finanzintermediäre an einer Transaktion oder Geschäftsbeziehung beteiligt sind oder waren, so müssen die beteiligten Finanzintermediäre der Meldestelle auf Aufforderung hin alle damit zusammenhängenden Informationen herausgeben, soweit sie bei ihnen vorhanden sind.
+<sup>2</sup> Wird aufgrund dieser Analyse erkennbar, dass neben der meldenden Person weitere Finanzintermediäre oder weitere Beraterinnen oder Berater an einer Geschäftsbeziehung, einem Geschäft, einer Transaktion oder einer Dienstleistung beteiligt sind oder waren, so müssen diese der Meldestelle auf Aufforderung hin alle damit zusammenhängenden Informationen herausgeben, soweit sie bei ihnen vorhanden sind. Wer als Anwältin oder Anwalt oder Notarin oder Notar handelt, ist nur unter den Voraussetzungen nach Artikel 9 Absatz 2 zur Herausgabe verpflichtet.[^112]
 
-<sup>2bis</sup> Wird aufgrund der Analyse von Informationen, die von einer ausländischen Meldestelle stammen, erkennbar, dass diesem Gesetz unterstellte Finanzintermediäre an einer Transaktion oder Geschäftsbeziehung im Zusammenhang mit diesen Informationen beteiligt sind oder waren, so müssen die beteiligten Finanzintermediäre der Meldestelle auf Aufforderung hin alle damit zusammenhängenden Informationen herausgeben, soweit sie bei ihnen vorhanden sind.[^85]
+<sup>2bis</sup> Wird aufgrund der Analyse von Informationen, die von einer ausländischen Meldestelle stammen, erkennbar, dass diesem Gesetz unterstellte Finanzintermediäre oder Beraterinnen oder Berater an einer Geschäftsbeziehung, einem Geschäft, einer Transaktion oder einer Dienstleistung im Zusammenhang mit diesen Informationen beteiligt sind oder waren, so müssen die beteiligten Finanzintermediäre oder Beraterinnen oder Berater der Meldestelle auf Aufforderung hin alle damit zusammenhängenden Informationen herausgeben, soweit sie bei ihnen vorhanden sind. Wer als Anwältin oder Anwalt oder Notarin oder Notar handelt, ist nur unter den Voraussetzungen nach Artikel 9 Absatz 2 zur Herausgabe verpflichtet.[^113]
 
-<sup>3</sup> Die Meldestelle setzt den nach den Absätzen 1–2<sup>bis</sup> betroffenen Finanzintermediären eine Frist für die Herausgabe.[^86]
+<sup>3</sup> Die Meldestelle setzt den nach den Absätzen 1–2<sup>bis</sup> betroffenen Finanzintermediären und Beraterinnen und Beratern eine Frist für die Herausgabe.[^114]
 
-<sup>4</sup> Die Finanzintermediäre unterstehen dem Informationsverbot nach Artikel 10*a* Absatz 1.
+<sup>4</sup> Das Informationsverbot nach Artikel 10*a* Absätze 1 und 5 gilt sinngemäss für Finanzintermediäre und Beraterinnen und Berater, die von der Meldestelle eine Aufforderung gemäss Absatz 2 oder 2<sup>bis</sup> erhalten.[^115]
 
 <sup>5</sup> Der Straf- und Haftungsausschluss nach Artikel 11 gilt sinngemäss.
 
@@ -302,76 +393,85 @@ Dieser Straf- und Haftungsausschluss gilt auch für:
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 12[^87] Zuständigkeit
+###### Art. 12[^116] Zuständigkeit
 
-Die Aufsicht über die Einhaltung der Pflichten nach dem 2. Kapitel liegt für Finanzintermediäre:[^88]
+Die Aufsicht über die Einhaltung der Pflichten nach dem 2. Kapitel liegt für:[^117]
 
-- a.[^89] nach Artikel 2 Absatz 2 Buchstaben a‒d<sup>quater</sup>: bei der FINMA;
-- b.[^90] nach Artikel 2 Absatz 2 Buchstabe e: bei der ESBK;
-- b<sup>bis</sup>.[^91] nach Artikel 2 Absatz 2 Buchstabe f: bei der interkantonalen Aufsichts- und Vollzugsbehörde nach Artikel 105 BGS[^92] (interkantonale Behörde);
-- b<sup>ter</sup>.[^93] nach Artikel 2 Absatz 2 Buchstabe g: beim Zentralamt für Edelmetallkontrolle (Zentralamt);
-- c.[^94] nach Artikel 2 Absatz 3 bei den anerkannten Selbstregulierungsorganisationen (Art. 24).
+- a.[^118] Finanzintermediäre nach Artikel 2 Absatz 2 Buchstaben a‒d<sup>quater</sup>: bei der FINMA;
+- b.[^119] Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe e: bei der ESBK;
+- b<sup>bis</sup>.[^120] Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe f: bei der interkantonalen Aufsichts- und Vollzugsbehörde nach Artikel 105 BGS[^121] (interkantonale Behörde);
+- b<sup>ter</sup>.[^122] Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe g: beim Zentralamt für Edelmetallkontrolle (Zentralamt);
+- c.[^123] Finanzintermediäre nach Artikel 2 Absatz 3: bei den anerkannten Selbstregulierungsorganisationen (Art. 24);
+- d.[^124] Beraterinnen und Berater: bei den anerkannten Selbstregulierungsorganisationen (Art. 24).
 
-###### Art. 13[^95]
+###### Art. 12a[^125] Koordination der Aufsicht
 
-###### Art. 14[^96] Anschluss an eine Selbstregulierungsorganisation
+<sup>1</sup> Wer als Finanzintermediär nach Artikel 2 Absatz 2 einer spezialgesetzlichen Aufsichtsbehörde untersteht und eine Beratertätigkeit ausübt, untersteht für sämtliche Tätigkeiten der Aufsicht dieser Behörde.
 
-<sup>1</sup> Finanzintermediäre nach Artikel 2 Absatz 3 müssen sich einer Selbstregulierungsorganisation anschliessen.
+<sup>2</sup> Wer aufgrund seiner Tätigkeit als Finanzintermediär nach Artikel 2 Absatz 3 einer anerkannten Selbstregulierungsorganisation angeschlossen ist und eine Beratertätigkeit ausübt, untersteht für sämtliche Tätigkeiten der Aufsicht dieser Selbstregulierungsorganisation.
+
+<sup>3</sup> Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe a<sup>bis</sup>, die der Aufsicht durch eine Aufsichtsorganisation gemäss Artikel 43*a* FINMAG[^126] unterstellt sind, unterstehen für sämtliche Tätigkeiten der Aufsicht der einschlägigen Aufsichtsorganisation.
+
+###### Art. 13[^127]
+
+###### Art. 14[^128] Anschluss an eine Selbstregulierungsorganisation
+
+<sup>1</sup> Finanzintermediäre nach Artikel 2 Absatz 3 und Beraterinnen und Berater müssen sich einer Selbstregulierungsorganisation anschliessen.[^129]
 
 <sup>2</sup>
 
-Ein Finanzintermediär nach Artikel 2 Absatz 3 hat Anspruch auf Anschluss an eine Selbstregulierungsorganisation, wenn:
+Sie haben Anspruch auf Anschluss an eine Selbstregulierungsorganisation, wenn:
 
-- a. er durch seine internen Vorschriften und seine Betriebsorganisation die Erfüllung der Pflichten nach diesem Gesetz sicherstellt;
-- b. er einen guten Ruf geniesst und Gewähr für die Erfüllung der Pflichten nach diesem Gesetz bietet;
-- c. die mit seiner Verwaltung und Geschäftsführung betrauten Personen die Voraussetzungen nach Buchstabe b auch erfüllen; und
-- d. die an ihm qualifiziert Beteiligten einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt.
+- a. sie durch ihre internen Vorschriften und ihre Betriebsorganisation die Erfüllung der Pflichten nach diesem Gesetz sicherstellen;
+- b. sie einen guten Ruf geniessen und Gewähr für die Erfüllung der Pflichten nach diesem Gesetz bieten;
+- c. die mit ihrer Verwaltung und Geschäftsführung betrauten Personen die Voraussetzungen nach Buchstabe b auch erfüllen; und
+- d. die an ihnen qualifiziert Beteiligten einen guten Ruf geniessen und gewährleisten, dass sich ihr Einfluss nicht zum Schaden einer umsichtigen und soliden Geschäftstätigkeit auswirkt.[^130]
 
-<sup>3</sup> Die Selbstregulierungsorganisationen können den Anschluss von der Tätigkeit in bestimmten Bereichen abhängig machen.
+<sup>3</sup> Die Selbstregulierungsorganisationen können den Anschluss von der Tätigkeit in bestimmten Bereichen abhängig machen. Sie können zudem in ihren Reglementen weitere Anschlussvoraussetzungen vorsehen.[^131]
 
-###### Art. 15[^97] Prüfpflicht für Händlerinnen und Händler
+###### Art. 15[^132] Prüfpflicht für Händlerinnen und Händler
 
-<sup>1</sup> Händlerinnen und Händler mit den Sorgfaltspflichten nach Artikel 8*a* müssen ein Revisionsunternehmen beauftragen, zu prüfen, ob sie ihre Pflichten nach dem 2. Kapitel einhalten.[^98]
+<sup>1</sup> Händlerinnen und Händler mit den Sorgfaltspflichten nach Artikel 8*a* müssen ein Revisionsunternehmen beauftragen, zu prüfen, ob sie ihre Pflichten nach dem 2. Kapitel einhalten.[^133]
 
-<sup>2</sup> Als Revisionsunternehmen beauftragt werden können Revisionsunternehmen nach Artikel 6 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^99], die das nötige Fachwissen und die nötige Erfahrung aufweisen.[^100]
+<sup>2</sup> Als Revisionsunternehmen beauftragt werden können Revisionsunternehmen nach Artikel 6 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^134], die das nötige Fachwissen und die nötige Erfahrung aufweisen.[^135]
 
-<sup>3</sup> Die Händlerinnen und Händler müssen dem Revisionsunternehmen alle für die Prüfung erforderlichen Auskünfte erteilen und ihm die nötigen Unterlagen herausgeben.[^101]
+<sup>3</sup> Die Händlerinnen und Händler müssen dem Revisionsunternehmen alle für die Prüfung erforderlichen Auskünfte erteilen und ihm die nötigen Unterlagen herausgeben.[^136]
 
-<sup>4</sup> Das Revisionsunternehmen prüft die Einhaltung der Pflichten nach diesem Gesetz und verfasst darüber einen Bericht zuhanden des verantwortlichen Organs der geprüften Händlerin oder des geprüften Händlers.[^102]
+<sup>4</sup> Das Revisionsunternehmen prüft die Einhaltung der Pflichten nach diesem Gesetz und verfasst darüber einen Bericht zuhanden des verantwortlichen Organs der geprüften Händlerin oder des geprüften Händlers.[^137]
 
 <sup>5</sup>
 
-Kommt eine Händlerin oder ein Händler der Meldepflicht nicht nach, so erstattet das Revisionsunternehmen der Meldestelle unverzüglich Meldung, wenn es den begründeten Verdacht hat, dass:[^103]
+Kommt eine Händlerin oder ein Händler der Meldepflicht nicht nach, so erstattet das Revisionsunternehmen der Meldestelle unverzüglich Meldung, wenn es den begründeten Verdacht hat, dass:[^138]
 
-- a.[^104] eine strafbare Handlung nach Artikel 260<sup>ter</sup> oder 305<sup>bis</sup> StGB[^105] vorliegt;
+- a.[^139] eine strafbare Handlung nach Artikel 260<sup>ter</sup> oder 305<sup>bis</sup> StGB[^140] vorliegt;
 - b. Vermögenswerte aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> StGB herrühren;
-- c.[^106] Vermögenswerte der Verfügungsmacht einer kriminellen oder terroristischen Organisation unterliegen; oder
-- d.[^107] Vermögenswerte der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen.
+- c.[^141] Vermögenswerte der Verfügungsmacht einer kriminellen oder terroristischen Organisation unterliegen; oder
+- d.[^142] Vermögenswerte der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen.
 
-## 2. Abschnitt:[^108] Meldepflicht der Aufsichtsbehörden und der Aufsichtsorganisationen[^109]
+## 2. Abschnitt:[^143] Meldepflicht der Aufsichtsbehörden und der Aufsichtsorganisationen[^144]
 
 ###### Art. 16
 
 <sup>1</sup>
 
-Die FINMA, die ESBK, die interkantonale Behörde, das Zentralamt und die Aufsichtsorganisationen erstatten der Meldestelle unverzüglich Meldung, wenn sie den begründeten Verdacht haben, dass:[^110]
+Die FINMA, die ESBK, die interkantonale Behörde, das Zentralamt und die Aufsichtsorganisationen erstatten der Meldestelle unverzüglich Meldung, wenn sie den begründeten Verdacht haben, dass:[^145]
 
-- a.[^111] eine strafbare Handlung nach Artikel 260<sup>ter</sup>, 305<sup>bis</sup> oder 305<sup>ter</sup> Absatz 1 StGB[^112] vorliegt;
-- b.[^113] Vermögenswerte aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> StGB herrühren;
-- c.[^114] Vermögenswerte der Verfügungsmacht einer kriminellen oder terroristischen Organisation unterliegen; oder
-- d.[^115] Vermögenswerte der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen.
+- a.[^146] eine strafbare Handlung nach Artikel 260<sup>ter</sup>, 305<sup>bis</sup> oder 305<sup>ter</sup> Absatz 1 StGB[^147] vorliegt;
+- b.[^148] Vermögenswerte aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> StGB herrühren;
+- c.[^149] Vermögenswerte der Verfügungsmacht einer kriminellen oder terroristischen Organisation unterliegen; oder
+- d.[^150] Vermögenswerte der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen.
 
 <sup>2</sup> Diese Pflicht besteht nur, soweit nicht bereits der Finanzintermediär oder die Selbstregulierungsorganisation Meldung erstattet hat.
 
-<sup>3</sup> Die Aufsichtsorganisation stellt gleichzeitig der FINMA eine Kopie der Meldung zu.[^116]
+<sup>3</sup> Die Aufsichtsorganisation stellt gleichzeitig der FINMA eine Kopie der Meldung zu.[^151]
 
-## 3. Abschnitt:[^117] Aufsicht über die Finanzintermediäre nach Artikel 2 Absatz 2
+## 3. Abschnitt:[^152] Aufsicht über die Finanzintermediäre nach Artikel 2 Absatz 2
 
-###### Art. 17[^118]
+###### Art. 17[^153]
 
 <sup>1</sup>
 
-Die Sorgfaltspflichten nach dem 2. Kapitel und nach der Geldspielgesetzgebung werden auf dem Verordnungsweg konkretisiert durch:
+Die Sorgfaltspflichten nach dem 2. Kapitel 1. Abschnitt und nach der Geldspielgesetzgebung werden auf dem Verordnungsweg konkretisiert durch:[^154]
 
 - a. die FINMA für die Finanzintermediäre nach Artikel 2 Absatz 2 Buchstaben a–d<sup>quater</sup>;
 - b. die ESBK für die Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe e;
@@ -380,93 +480,110 @@ Die Sorgfaltspflichten nach dem 2. Kapitel und nach der Geldspielgesetzgebung we
 
 <sup>2</sup> Diese Behörden legen fest, wie die Sorgfaltspflichten zu erfüllen sind. Sie können eine entsprechende Selbstregulierung anerkennen.
 
-## 3a. Abschnitt: Aufsicht über die Finanzintermediäre nach Artikel 2 Absatz 3[^119]
+## 3a. Abschnitt: Aufsicht über die Finanzintermediäre nach Artikel 2 Absatz 3 und über die Beraterinnen und Berater[^155]
 
-###### Art. 18 Aufgaben der FINMA[^120]
+###### Art. 18 Aufgaben der FINMA[^156]
 
 <sup>1</sup>
 
-Die FINMA hat im Rahmen der Aufsicht über die Finanzintermediäre nach Artikel 2 Absatz 3 folgende Aufgaben:[^121]
+Die FINMA hat im Rahmen der Aufsicht über die Finanzintermediäre nach Artikel 2 Absatz 3 und über die Beraterinnen und Berater folgende Aufgaben:[^157]
 
 - a. Sie anerkennt die Selbstregulierungsorganisationen oder entzieht ihnen die Anerkennung.
-- b.[^122] Sie beaufsichtigt die Selbstregulierungsorganisationen.
-- c. Sie genehmigt die von den Selbstregulierungsorganisationen erlassenen Reglemente nach Artikel 25 sowie deren Änderungen.
+- b.[^158] Sie beaufsichtigt die Selbstregulierungsorganisationen.
+- c.[^159] Sie genehmigt die von den Selbstregulierungsorganisationen erlassenen Reglemente nach Artikel 25 sowie deren Änderungen; insbesondere stellt sie über alle Selbstregulierungsorganisationen sicher, dass die Anschlussvoraussetzungen den Grundsatz der Gleichbehandlung und der Wirtschaftsfreiheit wahren und der Sanktionsrahmen einheitlich ist;
 - d. Sie sorgt dafür, dass die Selbstregulierungsorganisationen ihre Reglemente durchsetzen.
-- e. und f.[^123] …
+- e.[^160] Sie genehmigt die Schiedsordnung nach Artikel 25*a* Absatz 2;
+- f.[^161] …
 
-<sup>2</sup> …[^124]
+<sup>2</sup> …[^162]
 
-<sup>3</sup> Selbstregulierungsorganisationen müssen zur Wahrung des Berufsgeheimnisses die Kontrollen des vorliegenden Gesetzes (GwG-Kontrollen) bei Anwältinnen und Anwälten sowie Notarinnen und Notaren durch Anwältinnen und Anwälte beziehungsweise Notarinnen und Notare durchführen lassen.[^125]
+<sup>3</sup> …[^163]
 
-<sup>4</sup>
+<sup>4</sup> …[^164]
+
+###### Art. 18a[^165] Wahrung des Berufsgeheimnisses
+
+<sup>1</sup> Selbstregulierungsorganisationen müssen zur Wahrung des Berufsgeheimnisses die Kontrollen des vorliegenden Gesetzes (GwG-Kontrollen) bei Anwältinnen und Anwälten sowie Notarinnen und Notaren durch Anwältinnen und Anwälte beziehungsweise Notarinnen und Notare durchführen lassen.
+
+<sup>2</sup>
 
 Die mit der GwG-Kontrolle beauftragten Anwältinnen und Anwälte sowie Notarinnen und Notare haben zwingend folgende Voraussetzungen mitzubringen:
 
 - a. Anwalts- oder Notariatspatent;
 - b. Gewähr für eine einwandfreie Prüftätigkeit;
 - c. Nachweis einschlägiger GwG-Kenntnisse, entsprechender Praxis und Weiterbildung;
-- d. Unabhängigkeit vom zu prüfenden Mitglied.[^126]
+- d. Unabhängigkeit vom zu prüfenden Mitglied der Selbstregulierungsorganisation.
 
-###### Art. 18a[^127] Öffentliches Verzeichnis
+<sup>3</sup> Soweit objektive Anhaltspunkte für eine Verletzung der Sorgfaltspflichten vorliegen, dies für die Kontrolle unbedingt erforderlich ist und das Berufsgeheimnis von einem Gericht oder von der Klientin oder vom Klienten aufgehoben wurde, müssen Anwältinnen und Anwälte sowie Notarinnen und Notare den mit den GwG-Kontrollen beauftragten Anwältinnen und Anwälte sowie Notarinnen und Notaren dem Berufsgeheimnis unterliegende Informationen weitergeben. Die Selbstregulierungsorganisationen legen die objektiven Anhaltspunkte für das Vorliegen von Sorgfaltspflichtverletzungen fest.
 
-<sup>1</sup> Die FINMA führt ein Verzeichnis der Finanzintermediäre nach Artikel 2 Absatz 3, die einer Selbstregulierungsorganisation angeschlossen sind. Dieses Verzeichnis ist in elektronischer Form öffentlich zugänglich.
+<sup>4</sup> Unter Vorbehalt von Absatz 3 dürfen die mit den GwG-Kontrollen beauftragten Anwältinnen und Anwälte sowie Notarinnen und Notare nicht auf Informationen zugreifen, die durch das Berufsgeheimnis geschützt sind. Sie dürfen die nach Entbindung zugänglich gemachten Informationen weder an die Selbstregulierungsorganisationen noch an andere Behörden weitergeben und berichten der Selbstregulierungsorganisation über die Kontrolle, ohne solche Informationen einzuschliessen. Sie sorgen unter Wahrung des Berufsgeheimnisses für die sichere Aufbewahrung der im Rahmen der Kontrolle erfassten Informationen und Unterlagen.
 
-<sup>2</sup> Sie macht die Daten durch ein Abrufverfahren zugänglich.
+<sup>5</sup> Das Zwangsmassnahmengericht am Ort der Niederlassung der Beraterin oder des Beraters ist zuständig für die Entbindung vom Berufsgeheimnis.
 
-###### Art. 19[^128]
+<sup>6</sup> Wenn ein Notar oder eine Notarin auch von einer kantonalen Behörde in Anwendung des kantonalen Rechts kontrolliert wird und die beauftragte Person sowohl die Voraussetzungen nach Absatz 2 als auch die des kantonalen Rechts erfüllt, kann die Kontrolle koordiniert werden.
 
-###### Art. 19a[^129]
+###### Art. 18b[^166] Öffentliches Verzeichnis
 
-###### Art. 19b[^130]
+<sup>1</sup> Die FINMA führt ein Verzeichnis der Finanzintermediäre nach Artikel 2 Absatz 3 und der Beraterinnen und Berater, die einer Selbstregulierungsorganisation angeschlossen sind. Dieses Verzeichnis ist in elektronischer Form öffentlich zugänglich.
 
-###### Art. 20[^131] Tätigkeit ohne Anschluss an eine Selbstregulierungsorganisation
+<sup>2</sup> Die FINMA macht die Daten des Verzeichnisses durch ein Abrufverfahren zugänglich.
 
-<sup>1</sup> Die FINMA kann gegen Finanzintermediäre, welche die Pflicht zum Anschluss an eine anerkannte Selbstregulierungsorganisation nach Artikel 14 Absatz 1 verletzen, die Aufsichtsinstrumente nach den Artikeln 29–37 FINMAG[^132] ergreifen.
+###### Art. 19[^167]
+
+###### Art. 19a[^168]
+
+###### Art. 19b[^169]
+
+###### Art. 20[^170] Tätigkeit ohne Anschluss an eine Selbstregulierungsorganisation
+
+<sup>1</sup> Die FINMA kann gegen Finanzintermediäre, welche die Pflicht zum Anschluss an eine anerkannte Selbstregulierungsorganisation nach Artikel 14 Absatz 1 verletzen, die Aufsichtsinstrumente nach den Artikeln 29–37 FINMAG[^171] ergreifen.
 
 <sup>2</sup> Sie kann für juristische Personen sowie Kollektiv- und Kommanditgesellschaften deren Auflösung und für Einzelfirmen deren Löschung im Handelsregister anordnen.
 
-###### Art. 21 und 22[^133]
+###### Art. 21 und 22[^172]
 
-## 3b. Abschnitt:[^134] Weiterleitung von Daten über terroristische Aktivitäten
+## 3b. Abschnitt:[^173] Weiterleitung von Daten über terroristische Aktivitäten
 
 ###### Art. 22a
 
-<sup>1</sup> Das Eidgenössische Finanzdepartement (EFD) leitet der FINMA, der ESBK, der interkantonalen Behörde und dem Zentralamt Daten weiter, die es von einem anderen Staat erhalten hat und die von diesem Staat veröffentlicht wurden, zu Personen und Organisationen, die im betreffenden Staat gestützt auf die Resolution 1373 (2001)[^135] des UNO-Sicherheitsrates wegen terroristischer Aktivitäten oder deren Unterstützung auf eine Liste gesetzt worden sind.[^136]
+<sup>1</sup> Das Eidgenössische Finanzdepartement (EFD) leitet der FINMA, der ESBK, der interkantonalen Behörde und dem Zentralamt Daten weiter, die es von einem anderen Staat erhalten hat und die von diesem Staat veröffentlicht wurden, zu Personen und Organisationen, die im betreffenden Staat gestützt auf die Resolution 1373 (2001)[^174] des UNO-Sicherheitsrates wegen terroristischer Aktivitäten oder deren Unterstützung auf eine Liste gesetzt worden sind.[^175]
 
 <sup>2</sup>
 
 Die FINMA leitet die vom EFD erhaltenen Daten weiter an:
 
-- a.[^137] die ihr unterstellten Finanzintermediäre nach Artikel 2 Absatz 2 Buchstaben a und b–d<sup>quater</sup>;
-- b.[^138] die Aufsichtsorganisationen zuhanden der Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe a<sup>bis</sup>, die ihrer laufenden Aufsicht unterstehen;
-- c. die Selbstregulierungsorganisationen zuhanden der diesen angeschlossenen Finanzintermediäre.
+- a.[^176] die ihr unterstellten Finanzintermediäre nach Artikel 2 Absatz 2 Buchstaben a und b–d<sup>quater</sup>;
+- b.[^177] die Aufsichtsorganisationen zuhanden der Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe a<sup>bis</sup>, die ihrer laufenden Aufsicht unterstehen;
+- c.[^178] die Selbstregulierungsorganisationen zuhanden der diesen angeschlossenen Personen.
 
-<sup>3</sup> Die ESBK, die interkantonale Behörde und das Zentralamt leiten die vom EFD erhaltenen Daten an die ihnen unterstellten Finanzintermediäre nach Artikel 2 Absatz 2 Buchstaben e–g weiter.[^139]
+<sup>3</sup> Die ESBK, die interkantonale Behörde und das Zentralamt leiten die vom EFD erhaltenen Daten an die ihnen unterstellten Finanzintermediäre nach Artikel 2 Absatz 2 Buchstaben e–g weiter.[^179]
 
-<sup>4</sup> Das EFD leitet der FINMA, der ESBK, der interkantonalen Behörde und dem Zentralamt keine Daten weiter, wenn es nach Anhörung des Eidgenössischen Departements für auswärtige Angelegenheiten, des EJPD, des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport und des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung annehmen muss, dass die Menschenrechte oder Grundsätze der Rechtstaatlichkeit verletzt würden.[^140]
+<sup>4</sup> Das EFD leitet der FINMA, der ESBK, der interkantonalen Behörde und dem Zentralamt keine Daten weiter, wenn es nach Anhörung des Eidgenössischen Departements für auswärtige Angelegenheiten, des EJPD, des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport und des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung annehmen muss, dass die Menschenrechte oder Grundsätze der Rechtstaatlichkeit verletzt würden.[^180]
 
 ## 4. Abschnitt: Meldestelle für Geldwäscherei
 
 ###### Art. 23
 
-<sup>1</sup> Das Bundesamt für Polizei[^141] führt die Meldestelle für Geldwäscherei.
+<sup>1</sup> Das Bundesamt für Polizei[^181] führt die Meldestelle für Geldwäscherei.
 
-<sup>2</sup> Die Meldestelle prüft und analysiert die eingegangenen Meldungen. Soweit nötig holt sie nach Artikel 11*a* zusätzliche Informationen ein.[^142]
+<sup>2</sup> Die Meldestelle prüft und analysiert die eingegangenen Meldungen. Soweit nötig holt sie nach Artikel 11*a* zusätzliche Informationen ein.[^182]
 
-<sup>3</sup> Sie unterhält ein eigenes Informationssystem zur Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität und der Terrorismusfinanzierung.[^143]
+<sup>3</sup> Sie unterhält ein eigenes Informationssystem zur Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität und der Terrorismusfinanzierung.[^183]
 
 <sup>4</sup>
 
 Sie erstattet der zuständigen Strafverfolgungsbehörde unverzüglich Anzeige, wenn sie begründeten Verdacht schöpft, dass:
 
-- a.[^144] eine strafbare Handlung nach Artikel 260<sup>ter</sup>, 305<sup>bis</sup> oder 305<sup>ter</sup> Absatz 1 StGB[^145] vorliegt;
-- b.[^146] Vermögenswerte aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> StGB herrühren;
-- c.[^147] Vermögenswerte der Verfügungsmacht einer kriminellen oder terroristischen Organisation unterliegen; oder
-- d. Vermögenswerte der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen.[^148]
+- a.[^184] eine strafbare Handlung nach Artikel 260<sup>ter</sup>, 305<sup>bis</sup> oder 305<sup>ter</sup> Absatz 1 StGB[^185] vorliegt;
+- b.[^186] Vermögenswerte aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> StGB herrühren;
+- c.[^187] Vermögenswerte der Verfügungsmacht einer kriminellen oder terroristischen Organisation unterliegen; oder
+- d. Vermögenswerte der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen.[^188]
 
-<sup>5</sup> Übermittelt sie die von einem Finanzintermediär nach Artikel 9 Absatz 1 Buchstabe a dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB gemeldeten Informationen einer Strafverfolgungsbehörde, so informiert sie den Finanzintermediär darüber, solange dieser die Geschäftsbeziehung nicht nach Artikel 9*b* abgebrochen hat.[^149]
+<sup>5</sup> Übermittelt sie die nach Artikel 9 Absatz 1 Buchstabe a oder 1<sup>ter</sup> Buchstabe a dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB gemeldeten Informationen einer Strafverfolgungsbehörde, so informiert sie den Finanzintermediär oder die Beraterin oder den Berater darüber, solange dieser oder diese die Geschäftsbeziehung nicht nach Artikel 9*b* abgebrochen hat.[^189]
 
-<sup>6</sup> …[^150]
+<sup>6</sup> …[^190]
+
+<sup>7</sup> Der Verkehr mit der Meldestelle erfolgt über das Informationssystem nach Absatz 3. Der Bundesrat legt den Inhalt und den Umfang der zu meldenden Informationen fest. Das Bundesamt für Polizei bestimmt den Datenstandard der Informationen, die über das Informationssystem übermittelt werden.[^191]
 
 ## 5. Abschnitt: Selbstregulierungsorganisationen
 
@@ -477,17 +594,17 @@ Sie erstattet der zuständigen Strafverfolgungsbehörde unverzüglich Anzeige, w
 Als Selbstregulierungsorganisationen werden Organisationen anerkannt, die:
 
 - a. über ein Reglement nach Artikel 25 verfügen;
-- b. darüber wachen, dass die angeschlossenen Finanzintermediäre ihre Pflichten nach dem zweiten Kapitel einhalten; und
+- b.[^192] darüber wachen, dass die ihnen angeschlossenen Personen ihre Pflichten nach dem zweiten Kapitel einhalten;
 - c.
-  Gewähr für eine einwandfreie Geschäftstätigkeit bieten und sicherstellen, dass die von ihnen mit der Kontrolle betrauten Personen und Prüfgesellschaften:[^151]
+  Gewähr für eine einwandfreie Geschäftstätigkeit bieten und sicherstellen, dass die von ihnen mit der Kontrolle betrauten Personen und Prüfgesellschaften:[^193]
   - 1. die erforderlichen Fachkenntnisse aufweisen,
   - 2. Gewähr für eine einwandfreie Prüfungstätigkeit bieten, und
   - 3. von der Geschäftsleitung und der Verwaltung der zu kontrollierenden Finanzintermediäre unabhängig sind;
-- d.[^152] sicherstellen, dass die von ihnen mit der Kontrolle betrauten Prüfgesellschaften sowie leitende Prüferinnen und Prüfer die Voraussetzungen nach Artikel 24*a* erfüllen.
+- d.[^194] sicherstellen, dass die von ihnen mit der Kontrolle betrauten Prüfgesellschaften sowie leitende Prüferinnen und Prüfer die Voraussetzungen nach Artikel 24*a* erfüllen.
 
-<sup>2</sup> Die Selbstregulierungsorganisationen der konzessionierten Transportunternehmen nach dem Personenbeförderungsgesetz vom 20. März 2009[^153] müssen von der Geschäftsleitung unabhängig sein.[^154]
+<sup>2</sup> Die Selbstregulierungsorganisationen der konzessionierten Transportunternehmen nach dem Personenbeförderungsgesetz vom 20. März 2009[^195] müssen von der Geschäftsleitung unabhängig sein.[^196]
 
-###### Art. 24a[^155] Zulassung der Prüfgesellschaften und leitenden Prüferinnen und Prüfer
+###### Art. 24a[^197] Zulassung der Prüfgesellschaften und leitenden Prüferinnen und Prüfer
 
 <sup>1</sup> Die Selbstregulierungsorganisation erteilt den Prüfgesellschaften sowie den leitenden Prüferinnen und Prüfern die erforderliche Zulassung und beaufsichtigt deren Tätigkeit.
 
@@ -495,9 +612,9 @@ Als Selbstregulierungsorganisationen werden Organisationen anerkannt, die:
 
 Die Prüfgesellschaft wird zugelassen, wenn sie:
 
-- a. von der Eidgenössischen Revisionsaufsichtsbehörde als Revisorin nach Artikel 6 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^156] zugelassen ist;
+- a. von der Eidgenössischen Revisionsaufsichtsbehörde als Revisorin nach Artikel 6 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^198] zugelassen ist;
 - b. für diese Prüfung ausreichend organisiert ist; und
-- c. keine andere nach den Finanzmarktgesetzen nach Artikel 1 Absatz 1 FINMAG[^157] bewilligungspflichtige Tätigkeit ausübt.
+- c. keine andere nach den Finanzmarktgesetzen nach Artikel 1 Absatz 1 FINMAG[^199] bewilligungspflichtige Tätigkeit ausübt.
 
 <sup>3</sup>
 
@@ -510,35 +627,46 @@ Die leitende Prüferin oder der leitende Prüfer wird zur Leitung von Prüfungen
 
 <sup>5</sup> Die Selbstregulierungsorganisationen können weitere Zulassungskriterien für Prüfgesellschaften und leitende Prüferinnen und Prüfer vorsehen.
 
-###### Art. 25 Reglement
+###### Art. 24b[^200] Rechtsbeziehungen und Haftung
+
+Die Rechtsbeziehungen der Selbstregulierungsorganisationen zu den ihnen angeschlossenen Personen unterstehen den Vorschriften des Privatrechts, wobei sich insbesondere die Haftung der Selbstregulierungsorganisationen, ihrer Organe und ihres Personals danach richtet.
+
+###### Art. 25 Reglement und Sanktionen[^201]
 
 <sup>1</sup> Die Selbstregulierungsorganisationen erlassen ein Reglement.
 
-<sup>2</sup> Das Reglement konkretisiert für die angeschlossenen Finanzintermediäre deren Sorgfaltspflichten nach dem zweiten Kapitel und legt fest, wie diese zu erfüllen sind.
+<sup>2</sup> Das Reglement konkretisiert für die angeschlossenen Personen deren Sorgfaltspflichten nach dem zweiten Kapitel und legt fest, wie diese zu erfüllen sind.[^202]
 
 <sup>3</sup>
 
 Es legt zudem fest:
 
-- a. die Voraussetzungen für Anschluss und Ausschluss von Finanzintermediären;
+- a.[^203] unter Wahrung der Grundsätze der Gleichbehandlung und der Wirtschaftsfreiheit die Voraussetzungen für Anschluss und Ausschluss von Personen;
 - b. wie die Einhaltung der Pflichten nach dem zweiten Kapitel kontrolliert wird;
-- c. angemessene Sanktionen.
+- c.[^204] wirksame, angemessene und verhältnismässige Sanktionen in Form von Verwarnungen, Verweisen und Konventionalstrafen, wobei die Selbstregulierungsorganisationen untereinander einen einheitlichen Sanktionsrahmen mit Maximalbeträgen festlegen;
+- d.[^205] die Anfechtbarkeit der Beschlüsse beim ständigen Schiedsgericht nach Artikel 25*a*.
+
+###### Art. 25a[^206] Schiedsgericht
+
+<sup>1</sup> Die Selbstregulierungsorganisationen richten ein gemeinsames ständiges Schiedsgericht zur Anfechtung ihrer auf den jeweiligen Statuten und Reglementen basierenden Beschlüsse in Bezug auf ihnen angeschlossene und um Anschluss ersuchenden Personen ein.
+
+<sup>2</sup> Das Schiedsgericht erlässt eine Schiedsordnung. Für das Verfahren sind unter Wahrung der geltenden Verfahrensgarantien die Bestimmungen des 3. Teils der Zivilprozessordnung[^207] anwendbar, wobei insbesondere die Anrufung einer höheren, gerichtlichen Instanz vorzusehen ist.
 
 ###### Art. 26 Listen
 
-<sup>1</sup> Die Selbstregulierungsorganisationen führen Listen über die ihnen angeschlossenen Finanzintermediäre und über die Personen, denen sie den Anschluss verweigern.
+<sup>1</sup> Die Selbstregulierungsorganisationen führen Listen über die ihnen angeschlossenen Personen und über die Personen, denen sie den Anschluss verweigern.[^208]
 
-<sup>2</sup> Sie geben der FINMA diese Listen sowie jede Änderung davon bekannt.[^158]
+<sup>2</sup> Sie geben der FINMA diese Listen sowie jede Änderung davon bekannt.[^209]
 
-###### Art. 26a[^159] Inländische Gruppengesellschaften
+###### Art. 26a[^210] Inländische Gruppengesellschaften
 
-<sup>1</sup> Für Finanzintermediäre nach Artikel 2 Absatz 3, die eine inländische Gruppengesellschaft eines Finanzintermediärs nach Artikel 2 Absatz 2 Buchstaben a–d<sup>quater</sup> sind, kann die FINMA vorsehen, dass die Einhaltung der Pflichten nach dem 2. Kapitel im Prüfbericht der Gruppe nachgewiesen wird.[^160]
+<sup>1</sup> Für Finanzintermediäre nach Artikel 2 Absatz 3, die eine inländische Gruppengesellschaft eines Finanzintermediärs nach Artikel 2 Absatz 2 Buchstaben a–d<sup>quater</sup> sind, kann die FINMA vorsehen, dass die Einhaltung der Pflichten nach dem 2. Kapitel im Prüfbericht der Gruppe nachgewiesen wird.[^211]
 
 <sup>2</sup> Die FINMA veröffentlicht eine Liste der Gruppengesellschaften nach Absatz 1.
 
-###### Art. 27[^161] Informationsaustausch und Meldepflicht[^162]
+###### Art. 27[^212] Meldepflicht[^213]
 
-<sup>1</sup> Die Selbstregulierungsorganisationen und die FINMA können untereinander alle Auskünfte und Unterlagen austauschen, die sie zur Erfüllung ihrer Aufgabe benötigen.
+<sup>1</sup> …[^214]
 
 <sup>2</sup>
 
@@ -553,54 +681,68 @@ Die Selbstregulierungsorganisationen melden der FINMA unverzüglich:
 
 <sup>4</sup>
 
-Sie erstatten der Meldestelle unverzüglich Meldung, wenn sie den begründeten Verdacht haben, dass:[^163]
+Sie erstatten der Meldestelle unverzüglich Meldung, wenn sie den begründeten Verdacht haben, dass:[^215]
 
-- a.[^164] eine strafbare Handlung nach Artikel 260<sup>ter</sup> oder 305<sup>bis</sup> StGB[^165] vorliegt;
-- b.[^166] Vermögenswerte aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> StGB herrühren;
-- c.[^167] Vermögenswerte der Verfügungsmacht einer kriminellen oder terroristischen Organisation unterliegen; oder
-- d.[^168] Vermögenswerte der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen.
+- a.[^216] eine strafbare Handlung nach Artikel 260<sup>ter</sup> oder 305<sup>bis</sup> StGB[^217] vorliegt;
+- b.[^218] Vermögenswerte aus einem Verbrechen oder aus einem qualifizierten Steuervergehen nach Artikel 305<sup>bis</sup> Ziffer 1<sup>bis</sup> StGB herrühren;
+- c.[^219] Vermögenswerte der Verfügungsmacht einer kriminellen oder terroristischen Organisation unterliegen; oder
+- d.[^220] Vermögenswerte der Terrorismusfinanzierung (Art. 260<sup>quinquies</sup> Abs. 1 StGB) dienen.
 
-<sup>5</sup> Die Pflicht nach Absatz 4 entfällt, wenn bereits ein der Selbstregulierungsorganisation angeschlossener Finanzintermediär eine Meldung erstattet hat.
+<sup>4bis</sup> Die Wahrung des Berufsgeheimnisses bleibt vorbehalten.[^221]
 
-###### Art. 28[^169] Entzug der Anerkennung
+<sup>5</sup> Die Pflicht nach Absatz 4 entfällt, wenn bereits eine der Selbstregulierungsorganisation angeschlossene Person eine Meldung erstattet hat.[^222]
 
-<sup>1</sup> Die FINMA entzieht einer Selbstregulierungsorganisation auf Grund von Artikel 37 FINMAG[^170] die Anerkennung nicht ohne vorgängige Androhung.
+###### Art. 28[^223] Entzug der Anerkennung
 
-<sup>2</sup> Wird einer Selbstregulierungsorganisation die Anerkennung entzogen, so müssen die ihr angeschlossenen Finanzintermediäre innerhalb von zwei Monaten ein Gesuch um Anschluss an eine andere Selbstregulierungsorganisation einreichen.[^171]
+<sup>1</sup> Die FINMA entzieht einer Selbstregulierungsorganisation auf Grund von Artikel 37 FINMAG[^224] die Anerkennung nicht ohne vorgängige Androhung.
 
-<sup>3 und<sup>4</sup></sup> …[^172]
+<sup>2</sup> Wird einer Selbstregulierungsorganisation die Anerkennung entzogen, so müssen die ihr angeschlossenen Personen innerhalb von zwei Monaten ein Gesuch um Anschluss an eine andere Selbstregulierungsorganisation einreichen.[^225]
+
+<sup>3 und<sup>4</sup></sup> …[^226]
 
 # 4. Kapitel: Amtshilfe
 
 ## 1. Abschnitt: Zusammenarbeit inländischer Behörden
 
-###### Art. 29 Informationsaustausch unter Behörden[^173]
+###### Art. 29 Informationsaustausch unter Behörden[^227]
 
-<sup>1</sup> Die FINMA, die ESBK, die interkantonale Behörde, das Zentralamt und die Meldestelle können einander alle Auskünfte erteilen, die sie für die Anwendung dieses Gesetzes benötigen.[^174]
+<sup>1</sup>
 
-<sup>2</sup> Die Behörden des Bundes, der Kantone und der Gemeinden übermitteln der Meldestelle oder den kriminalpolizeilichen Zentralstellen des Bundes auf Ersuchen hin alle erforderlichen Daten, die sie für die Analysen zur Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität oder der Terrorismusfinanzierung benötigen.[^175] Dazu gehören namentlich Finanzinformationen sowie andere, in Straf-, Verwaltungsstraf- und Verwaltungsverfahren beschaffte besonders schützenswerte Personendaten, einschliesslich solcher aus hängigen Verfahren.[^176]
+Die folgenden Behörden können untereinander alle Auskünfte und Unterlagen austauschen, die sie für die Anwendung dieses Gesetzes und für die Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität und der Terrorismusfinanzierung benötigen:
 
-<sup>2bis</sup> Die Meldestelle kann den Behörden gemäss Absatz 2 im Einzelfall Auskunft erteilen, sofern diese die Informationen ausschliesslich zur Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität oder der Terrorismusfinanzierung verwenden. Artikel 30 Absätze 2–5 gilt sinngemäss.[^177]
+- a. die FINMA;
+- b. die ESBK;
+- c. die interkantonale Behörde;
+- d. das Zentralamt;
+- e. das Bundesamt für Justiz (BJ) in seiner Eigenschaft als Behörde, die das Transparenzregister nach dem Bundesgesetz vom 26. September 2025[^228] über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPG) führt;
+- f. das EFD in seiner Eigenschaft als Kontrollstelle nach dem TJPG;
+- g. die Meldestelle.[^229]
 
-<sup>2ter</sup> Informationen ausländischer Meldestellen darf die Meldestelle nur mit deren ausdrücklicher Zustimmung an die Behörden nach den Absätzen 1 und 2 zu den in Absatz 2<sup>bis</sup> genannten Zwecken weitergeben.[^178]
+<sup>1bis</sup> Die Meldestelle und das Staatssekretariat für Wirtschaft (SECO) sind ermächtigt, alle Auskünfte und Unterlagen auszutauschen, die sie für die Anwendung dieses Gesetzes und des EmbG[^230] benötigen.[^231]
 
-<sup>3</sup> Die Meldestelle orientiert die FINMA, die ESBK, die interkantonale Behörde und das Zentralamt über die Entscheide der kantonalen Strafverfolgungsbehörden.[^179]
+<sup>2</sup> Die Behörden des Bundes, der Kantone und der Gemeinden übermitteln der Meldestelle oder den kriminalpolizeilichen Zentralstellen des Bundes auf Ersuchen hin alle erforderlichen Daten, die sie für die Analysen zur Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität oder der Terrorismusfinanzierung benötigen.[^232] Dazu gehören namentlich Finanzinformationen sowie andere, in Straf-, Verwaltungsstraf- und Verwaltungsverfahren beschaffte besonders schützenswerte Personendaten, einschliesslich solcher aus hängigen Verfahren.[^233]
 
-###### Art. 29a[^180] Strafbehörden
+<sup>2bis</sup> Die Meldestelle kann den Behörden gemäss Absatz 2 im Einzelfall Auskunft erteilen, sofern diese die Informationen ausschliesslich zur Bekämpfung der Geldwäscherei, von deren Vortaten, der organisierten Kriminalität oder der Terrorismusfinanzierung verwenden. Artikel 30 Absätze 2–5 gilt sinngemäss.[^234]
 
-<sup>1</sup> Die Strafbehörden melden der Meldestelle umgehend sämtliche hängigen Verfahren im Zusammenhang mit den Artikeln 260<sup>ter</sup>, 260<sup>quinquies</sup> Absatz 1, 305<sup>bis</sup> und 305<sup>ter</sup> Absatz 1 StGB[^181].[^182] Sie stellen ihr rasch Urteile und Einstellungsverfügungen inklusive Begründung zu.
+<sup>2ter</sup> Informationen ausländischer Meldestellen darf die Meldestelle nur mit deren ausdrücklicher Zustimmung an die Behörden nach den Absätzen 1, 1<sup>bis</sup> und 2 zu den in Absatz 2<sup>bis</sup> genannten Zwecken weitergeben.[^235]
+
+<sup>3</sup> Die Meldestelle orientiert die FINMA, die ESBK, die interkantonale Behörde und das Zentralamt über die Entscheide der kantonalen Strafverfolgungsbehörden.[^236]
+
+###### Art. 29a[^237] Strafbehörden
+
+<sup>1</sup> Die Strafbehörden melden der Meldestelle umgehend sämtliche hängigen Verfahren im Zusammenhang mit den Artikeln 260<sup>ter</sup>, 260<sup>quinquies</sup> Absatz 1, 305<sup>bis</sup> und 305<sup>ter</sup> Absatz 1 StGB[^238].[^239] Sie stellen ihr rasch Urteile und Einstellungsverfügungen inklusive Begründung zu.
 
 <sup>2</sup> Sie melden der Meldestelle zudem unverzüglich Verfügungen, die sie aufgrund einer Anzeige der Meldestelle erlassen haben.
 
-<sup>2bis</sup> Sie verwenden die von der Meldestelle weitergeleiteten Informationen nach den von dieser im Einzelfall in Übereinstimmung mit Artikel 29 Absatz 2<sup>ter</sup> festgelegten Bedingungen.[^183]
+<sup>2bis</sup> Sie verwenden die von der Meldestelle weitergeleiteten Informationen nach den von dieser im Einzelfall in Übereinstimmung mit Artikel 29 Absatz 2<sup>ter</sup> festgelegten Bedingungen.[^240]
 
-<sup>3</sup> Sie können der FINMA, der ESBK, der interkantonalen Behörde und dem Zentralamt alle Informationen erteilen und Unterlagen übermitteln, die diese im Rahmen der Erfüllung ihrer Aufgabe verlangen, sofern das Strafverfahren nicht beeinträchtigt wird.[^184]
+<sup>3</sup> Sie können der FINMA, der ESBK, der interkantonalen Behörde und dem Zentralamt alle Informationen erteilen und Unterlagen übermitteln, die diese im Rahmen der Erfüllung ihrer Aufgabe verlangen, sofern das Strafverfahren nicht beeinträchtigt wird.[^241]
 
-<sup>4</sup> Die FINMA, die ESBK, die interkantonale Behörde und das Zentralamt koordinieren allfällige Interventionen bei einem Finanzintermediär mit den zuständigen Strafverfolgungsbehörden. Sie nehmen vor einer allfälligen Weiterleitung der erhaltenen Informationen und Unterlagen Rücksprache mit den zuständigen Strafverfolgungsbehörden.[^185]
+<sup>4</sup> Die FINMA, die ESBK, die interkantonale Behörde und das Zentralamt koordinieren allfällige Interventionen bei einem Finanzintermediär oder einer Beraterin oder einem Berater mit den zuständigen Strafverfolgungsbehörden.[^242] Sie nehmen vor einer allfälligen Weiterleitung der erhaltenen Informationen und Unterlagen Rücksprache mit den zuständigen Strafverfolgungsbehörden.[^243]
 
-## 1a. Abschnitt:[^186] Zusammenarbeit mit den Aufsichtsorganisationen und den Selbstregulierungsorganisationen
+## 1a. Abschnitt:[^244] Zusammenarbeit mit den Aufsichtsorganisationen und den Selbstregulierungsorganisationen
 
-###### Art. 29b
+###### Art. 29b Informationsaustausch mit der Meldestelle[^245]
 
 <sup>1</sup> Die Meldestelle kann mit den Aufsichtsorganisationen und den Selbstregulierungsorganisationen alle Auskünfte austauschen, die für die Anwendung dieses Gesetzes notwendig sind.
 
@@ -608,9 +750,15 @@ Sie erstatten der Meldestelle unverzüglich Meldung, wenn sie den begründeten V
 
 <sup>3</sup> Sie darf Informationen ausländischer Meldestellen nur mit deren ausdrücklicher Zustimmung an Aufsichtsorganisationen und Selbstregulierungsorganisationen und ausschliesslich zu den in Artikel 29 Absatz 2<sup>bis</sup> genannten Zwecken weitergeben.
 
+###### Art. 29c[^246] Informationsaustausch mit der FINMA
+
+<sup>1</sup> Die Aufsichtsorganisationen, die Selbstregulierungsorganisationen und die FINMA können alle Auskünfte und Unterlagen austauschen, die sie zur Erfüllung ihrer jeweiligen Aufgaben benötigen, einschliesslich nicht öffentlich zugänglicher Informationen.
+
+<sup>2</sup> Die Wahrung des Berufsgeheimnisses bleibt vorbehalten.[^247]
+
 ## 2. Abschnitt: Zusammenarbeit mit ausländischen Behörden
 
-###### Art. 30[^187] Zusammenarbeit mit ausländischen Meldestellen
+###### Art. 30[^248] Zusammenarbeit mit ausländischen Meldestellen
 
 <sup>1</sup>
 
@@ -626,7 +774,7 @@ Die Meldestelle kann die Personendaten und übrigen Informationen, die bei ihr v
 
 Sie darf namentlich folgende Informationen weitergeben:
 
-- a.[^188] den Namen des Finanzintermediärs oder der Händlerin oder des Händlers, soweit dadurch die Anonymität der Person gewahrt bleibt, die eine Meldung erstattet hat oder einer Informationspflicht nach vorliegendem Gesetz nachgekommen ist;
+- a.[^249] den Namen des Finanzintermediärs, der Händlerin oder des Händlers oder der Beraterin oder des Beraters, soweit dadurch die Anonymität der Person gewahrt bleibt, die eine Meldung erstattet hat oder einer Informationspflicht nach vorliegendem Gesetz nachgekommen ist;
 - b. Kontoinhaber, Kontonummern und Kontosaldi;
 - c. die wirtschaftlich berechtigte Person;
 - d. Angaben zu Transaktionen.
@@ -649,7 +797,7 @@ Die Meldestelle kann einer Weiterleitung durch die ausländische Meldestelle an 
 
 <sup>6</sup> Die Meldestelle ist befugt, mit ausländischen Meldestellen die Modalitäten der Zusammenarbeit näher zu regeln.
 
-###### Art. 31[^189] Auskunftsverweigerung
+###### Art. 31[^250] Auskunftsverweigerung
 
 Dem Ersuchen einer ausländischen Meldestelle wird nicht entsprochen, wenn:
 
@@ -657,41 +805,52 @@ Dem Ersuchen einer ausländischen Meldestelle wird nicht entsprochen, wenn:
 - b. das Ersuchen die Anwendung prozessualen Zwangs oder sonstige Massnahmen und Handlungen erfordert, für die das schweizerische Recht den Rechtshilfeweg oder ein anderes spezialgesetzlich oder staatsvertraglich geregeltes Verfahren vorschreibt;
 - c. die nationalen Interessen oder die öffentliche Sicherheit und Ordnung beeinträchtigt werden.
 
-###### Art. 31a[^190] Anwendbare Bestimmungen des Bundesgesetzes vom <br>7. Oktober 1994 über kriminalpolizeiliche Zentralstellen des Bundes
+###### Art. 31a[^251] Anwendbare Bestimmungen des Bundesgesetzes vom <br>7. Oktober 1994 über kriminalpolizeiliche Zentralstellen des Bundes
 
-Soweit dieses Gesetz bezüglich Datenbearbeitung und Amtshilfe durch die Meldestelle keine Bestimmungen enthält, werden der erste und der vierte Abschnitt des Bundesgesetzes vom 7. Oktober 1994[^191] über kriminalpolizeiliche Zentralstellen des Bundes sinngemäss angewendet.
+Soweit dieses Gesetz bezüglich Datenbearbeitung und Amtshilfe durch die Meldestelle keine Bestimmungen enthält, werden der erste und der vierte Abschnitt des Bundesgesetzes vom 7. Oktober 1994[^252] über kriminalpolizeiliche Zentralstellen des Bundes sinngemäss angewendet.
 
-###### Art. 32 Zusammenarbeit mit ausländischen Strafverfolgungsbehörden[^192]
+###### Art. 32 Zusammenarbeit mit ausländischen Strafverfolgungsbehörden[^253]
 
-<sup>1</sup> Für die Meldestelle richtet sich die Zusammenarbeit mit ausländischen Strafverfolgungsbehörden nach Artikel 13 Absatz 2 des Bundesgesetzes vom 7. Oktober 1994[^193] über kriminalpolizeiliche Zentralstellen des Bundes.
+<sup>1</sup> Für die Meldestelle richtet sich die Zusammenarbeit mit ausländischen Strafverfolgungsbehörden nach Artikel 13 Absatz 2 des Bundesgesetzes vom 7. Oktober 1994[^254] über kriminalpolizeiliche Zentralstellen des Bundes.
 
-<sup>2</sup> …[^194]
+<sup>2</sup> …[^255]
 
-<sup>3</sup> Der Name der Person, die die Meldung des Finanzintermediärs oder der Händlerin oder des Händlers erstattet hat oder die der Informationspflicht nach Artikel 11*a* nachgekommen ist, darf von der Meldestelle nicht an ausländische Strafverfolgungsbehörden weitergegeben werden.[^195]
+<sup>3</sup> Der Name der Person, die die Meldung des Finanzintermediärs, der Händlerin oder des Händlers oder der Beraterin oder des Beraters erstattet hat oder die der Informationspflicht nach Artikel 11*a* nachgekommen ist, darf von der Meldestelle nicht an ausländische Strafverfolgungsbehörden weitergegeben werden.[^256]
 
 # 5. Kapitel: Bearbeitung von Personendaten
 
-###### Art. 33[^196] Grundsatz
+###### Art. 33[^257] Grundsatz
 
-Die Bearbeitung von Personendaten richtet sich nach dem Datenschutzgesetz vom 25. September 2020[^197].
+Die Bearbeitung von Personendaten richtet sich nach dem Datenschutzgesetz vom 25. September 2020[^258].
 
-###### Art. 34 Datenbanken und Akten im Zusammenhang mit den Meldungen und den an die Meldestelle herausgegebenen Informationen[^198]
+###### Art. 34 Datenbanken und Akten im Zusammenhang mit den Meldungen und den an die Meldestelle herausgegebenen Informationen[^259]
 
-<sup>1</sup> Die Finanzintermediäre führen separate Datenbanken und Akten mit allen Unterlagen, die im Zusammenhang mit der Meldung nach Artikel 9 dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^199] sowie mit Anfragen der Meldestelle nach Artikel 11*a* stehen.[^200]
+<sup>1</sup> Die Finanzintermediäre und die Beraterinnen und Berater führen separate Datenbanken und Akten mit allen Unterlagen, die im Zusammenhang mit der Meldung nach Artikel 9 dieses Gesetzes oder nach Artikel 305<sup>ter</sup> Absatz 2 StGB[^260] sowie mit Anfragen der Meldestelle nach Artikel 11*a* stehen.[^261]
 
-<sup>2</sup> Sie dürfen Daten aus diesen Datenbanken und Akten nur an die FINMA, die ESBK, die interkantonale Behörde, das Zentralamt, die Aufsichtsorganisationen, Selbstregulierungsorganisationen, die Meldestelle und Strafverfolgungsbehörden weitergeben.[^201]
+<sup>2</sup> Sie dürfen Daten aus diesen Datenbanken und Akten nur an die FINMA, die ESBK, die interkantonale Behörde, das Zentralamt, die Aufsichtsorganisationen, Selbstregulierungsorganisationen, die Meldestelle und Strafverfolgungsbehörden weitergeben.[^262]
 
-<sup>3</sup> Das Auskunftsrecht betroffener Personen nach Artikel 25 des Datenschutzgesetzes vom 25. September 2020[^202] ist gegenüber der Meldestelle geltend zu machen (Art. 35).[^203]
+<sup>3</sup> Das Auskunftsrecht betroffener Personen nach Artikel 25 des Datenschutzgesetzes vom 25. September 2020[^263] ist gegenüber der Meldestelle geltend zu machen (Art. 35).[^264]
 
 <sup>4</sup> Fünf Jahre nach erfolgter Meldung sind die Daten zu vernichten.
 
 ###### Art. 35 Bearbeitung durch die Meldestelle
 
-<sup>1</sup> Die Bearbeitung von Personendaten durch die Meldestelle richtet sich nach dem Bundesgesetz vom 7. Oktober 1994[^204] über kriminalpolizeiliche Zentralstellen des Bundes. Das Recht auf Auskunft der Privatpersonen richtet sich nach Artikel 8 des Bundesgesetzes vom 13. Juni 2008[^205] über polizeiliche Informationssysteme des Bundes.[^206]
+<sup>1</sup> Die Bearbeitung von Personendaten durch die Meldestelle richtet sich nach dem Bundesgesetz vom 7. Oktober 1994[^265] über kriminalpolizeiliche Zentralstellen des Bundes. Das Recht auf Auskunft der Privatpersonen richtet sich nach Artikel 8 des Bundesgesetzes vom 13. Juni 2008[^266] über polizeiliche Informationssysteme des Bundes.[^267]
 
-<sup>2</sup> Die Meldestelle kann Informationen mit der FINMA, der ESBK, der interkantonalen Behörde, dem Zentralamt und den Strafverfolgungsbehörden über ein Abrufverfahren austauschen.[^207]
+<sup>2</sup>
 
-###### Art. 35a[^208] Überprüfung
+Die Meldestelle kann Informationen mit folgenden Behörden über ein Abrufverfahren austauschen:
+
+- a. der FINMA;
+- b. der ESBK;
+- c. der interkantonalen Behörde;
+- d. dem Zentralamt;
+- e. dem BJ in seiner Eigenschaft als Behörde, die das Transparenzregister nach dem TJPG[^268] führt;
+- f. dem EFD in seiner Eigenschaft als Kontrollstelle nach dem TJPG;
+- g. dem SECO;
+- h. den Strafverfolgungsbehörden.[^269]
+
+###### Art. 35a[^270] Überprüfung
 
 <sup>1</sup>
 
@@ -699,7 +858,7 @@ Zur Erfüllung ihrer Aufgaben kann die Meldestelle mittels Abrufverfahren überp
 
 - a. nationaler Polizeiindex;
 - b. zentrales Migrationsinformationssystem;
-- c.[^209] Strafregister-Informationssystem VOSTRA;
+- c.[^271] Strafregister-Informationssystem VOSTRA;
 - d. Staatsschutz-Informations-System;
 - e. Personen-, Akten- und Geschäftsverwaltungssystem im Bereich der Rechtshilfe für Strafsachen.
 
@@ -707,37 +866,45 @@ Zur Erfüllung ihrer Aufgaben kann die Meldestelle mittels Abrufverfahren überp
 
 # 6. Kapitel: Strafbestimmungen und Rechtspflege
 
-###### Art. 36[^210]
+###### Art. 36[^272]
 
-###### Art. 37[^211] Verletzung der Meldepflicht
+###### Art. 37[^273] Verletzung der Meldepflicht
 
 <sup>1</sup> Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich die Meldepflicht nach Artikel 9 verletzt.
 
-<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
+<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft. In leichten Fällen verzichtet die zuständige Behörde auf die Strafverfolgung und die Bestrafung.[^274]
 
-<sup>3</sup> …[^212]
+<sup>3</sup> …[^275]
 
-###### Art. 38[^213] Verletzung der Prüfpflicht
+###### Art. 38[^276] Verletzung der Prüfpflicht
 
 <sup>1</sup> Eine Händlerin oder ein Händler, die oder der vorsätzlich die Pflicht nach Artikel 15 verletzt, ein Revisionsunternehmen zu beauftragen, wird mit Busse bis zu 100 000 Franken bestraft.
 
 <sup>2</sup> Handelt sie oder er fahrlässig, so wird sie oder er mit Busse bis zu 10 000 Franken bestraft.
 
-###### Art. 39 und 40[^214]
+###### Art. 39 und 40[^277]
 
 # 7. Kapitel: Schlussbestimmungen
 
-###### Art. 41[^215] Vollzug
+###### Art. 41[^278] Vollzug
 
 <sup>1</sup> Der Bundesrat erlässt die zur Umsetzung dieses Gesetzes notwendigen Bestimmungen.
 
-<sup>2</sup> Er kann die FINMA, die ESBK, das EJPD sowie das BAZG ermächtigen, in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen zu erlassen.[^216]
+<sup>2</sup> Er kann die FINMA, die ESBK, das EJPD sowie das BAZG ermächtigen, in Belangen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen zu erlassen.[^279]
 
-###### Art. 42[^217] Übergangsbestimmung zur Änderung vom 15. Juni 2018
+###### Art. 41a[^280] Einbezug der Branchen bei FATF-Länderprüfungen
+
+Die zuständigen Bundesbehörden beziehen die relevanten Wirtschafts- und Berufsverbände sowie die betroffenen Branchen systematisch in die Vorbereitung und Durchführung von Länderbewertungen durch die *Financial Action Task Force* (FATF) ein. Insbesondere sind Vertreterinnen und Vertreter dieser Kreise in angemessenem Umfang anzuhören und können, soweit möglich, die Mitglieder der Schweizer Delegation an Evaluationsgesprächen mit dem FATF-Prüfungsgremium begleiten.
+
+###### Art. 42[^281] Übergangsbestimmung zur Änderung vom 15. Juni 2018
 
 <sup>1</sup> Finanzintermediäre nach Artikel 2 Absatz 3, die bei Inkrafttreten der Änderung vom 15. Juni 2018 über eine Bewilligung der FINMA gemäss Artikel 14 des bisherigen Rechts verfügen, müssen sich neu einer anerkannten Selbstregulierungsorganisation anschliessen. Sie müssen das Gesuch innert eines Jahres ab Inkrafttreten dieser Änderung stellen. Bis zum Entscheid über das Gesuch können sie ihre Tätigkeit fortführen.
 
-<sup>2</sup> Für Handelsprüfer und Gruppengesellschaften, die unter das EMKG[^218] fallen, gelten die Schlussbestimmungen des EMKG.[^219]
+<sup>2</sup> Für Handelsprüfer und Gruppengesellschaften, die unter das EMKG[^282] fallen, gelten die Schlussbestimmungen des EMKG.[^283]
+
+###### Art. 42a[^284] Übergangsbestimmung zur Änderung vom 26. September 2025
+
+Die beim Inkrafttreten der Änderung vom 26. September 2025 anerkannten Selbstregulierungsorganisationen haben innerhalb eines Jahres ab Inkrafttreten dieser Änderung in ihren Reglementen die Anfechtbarkeit ihrer Beschlüsse im Sinne von Artikel 25 Absatz 3 Buchstabe d anzupassen.
 
 ###### Art. 43 Änderung bisherigen Rechts
 
@@ -749,225 +916,290 @@ Betrifft nur den französischen Text.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 1998[^220]
+Datum des Inkrafttretens: 1. April 1998[^285]
 
 [^1]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
 [^2]: SR 101
 [^3]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
 [^4]: BBl 1996 III 1101
-[^5]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
+[^5]: Fassung gemäss Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
 [^6]: SR 311.0
-[^7]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^8]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5247; BBl 2015 8901).
-[^9]: SR 952.0
-[^10]: Eingefügt durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018 (AS 2018 5247, 2019 4631; BBl 2015 8901). Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^11]: SR 954.1
-[^12]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^13]: Eingefügt durch Anhang Ziff. II 9 des Kollektivanlagengesetzes vom 23. Juni 2006 (AS 2006 5379; BBl 2005 6395). Fassung gemäss Anhang Ziff. 6 des BG vom 17. Dez. 2021, in Kraft seit 1. März 2024 (AS 2024 53; BBl 2020 6885).
-[^14]: SR 951.31
-[^15]: Fassung gemäss Anhang Ziff. II 9 des Kollektivanlagengesetzes vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
-[^16]: SR 961.01
-[^17]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^18]: Eingefügt durch Anhang Ziff. 12 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015 (AS 2015 5339; BBl 2014 7483). Fassung gemäss Ziff. I 8 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^19]: SR 958.1
+[^7]: SR 946.231
+[^8]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^9]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^10]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5247; BBl 2015 8901).
+[^11]: SR 952.0
+[^12]: Eingefügt durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018 (AS 2018 5247, 2019 4631; BBl 2015 8901). Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^13]: SR 954.1
+[^14]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^15]: Eingefügt durch Anhang Ziff. II 9 des Kollektivanlagengesetzes vom 23. Juni 2006 (AS 2006 5379; BBl 2005 6395). Fassung gemäss Anhang Ziff. 6 des BG vom 17. Dez. 2021, in Kraft seit 1. März 2024 (AS 2024 53; BBl 2020 6885).
+[^16]: SR 951.31
+[^17]: Fassung gemäss Anhang Ziff. II 9 des Kollektivanlagengesetzes vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5379; BBl 2005 6395).
+[^18]: SR 961.01
+[^19]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
 [^20]: Eingefügt durch Anhang Ziff. 12 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015 (AS 2015 5339; BBl 2014 7483). Fassung gemäss Ziff. I 8 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^21]: Eingefügt durch Ziff. I 8 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^22]: Eingefügt durch Anhang Ziff. 4 des Spielbankengesetz vom 18. Dez. 1998 (AS 2000 677; BBl 1997 III 145). Fassung gemäss Anhang Ziff. II 8 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^23]: SR 935.51
-[^24]: Eingefügt durch Anhang Ziff. II 8 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^25]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^26]: SR 941.31
-[^27]: Aufgehoben durch Anhang Ziff. II 8 des Versicherungsaufsichtsgesetzes vom 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
-[^28]: Aufgehoben durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^29]: Eingefügt duch Anhang Ziff. 6 des BG vom 17. Dez. 2021, in Kraft seit 1. März 2024 (AS 2024 53; BBl 2020 6885).
-[^30]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^31]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^32]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^33]: Zweiter Satz eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
-[^34]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
-[^35]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^36]: Fassung gemäss Anhang 2 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^37]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^38]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^39]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^40]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^41]: SR 311.0
-[^42]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^43]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^44]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
-[^45]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
-[^46]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^47]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^48]: SR 311.0
-[^49]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^50]: SR 311.0
-[^51]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^52]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^53]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière (AS 2015 1389; BBl 2014 605). Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^54]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
-[^55]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^56]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^57]: Eingefügt durch Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^58]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière (AS 2009 361; BBl 2007 6269). Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^59]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^60]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^61]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^21]: SR 958.1
+[^22]: Eingefügt durch Anhang Ziff. 12 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015 (AS 2015 5339; BBl 2014 7483). Fassung gemäss Ziff. I 8 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^23]: Eingefügt durch Ziff. I 8 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^24]: Eingefügt durch Anhang Ziff. 4 des Spielbankengesetz vom 18. Dez. 1998 (AS 2000 677; BBl 1997 III 145). Fassung gemäss Anhang Ziff. II 8 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^25]: SR 935.51
+[^26]: Eingefügt durch Anhang Ziff. II 8 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^27]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^28]: SR 941.31
+[^29]: Aufgehoben durch Anhang Ziff. II 8 des Versicherungsaufsichtsgesetzes vom 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
+[^30]: Aufgehoben durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^31]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^32]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^33]: Eingefügt duch Anhang Ziff. 6 des BG vom 17. Dez. 2021, in Kraft seit 1. März 2024 (AS 2024 53; BBl 2020 6885).
+[^34]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^35]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^36]: SR 642.14
+[^37]: SR 211.412.11
+[^38]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^39]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^40]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^41]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^42]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^43]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^44]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^45]: Zweiter Satz eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
+[^46]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
+[^47]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^48]: Fassung gemäss Anhang 2 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^49]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^50]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^51]: Fassung gemäss Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^52]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^53]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^54]: SR 311.0
+[^55]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^56]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^57]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
+[^58]: SR 946.231
+[^59]: Fassung gemäss Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^60]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^61]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
 [^62]: SR 311.0
-[^63]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^64]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^65]: SR 311.0
-[^66]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^67]: SR 311.0
-[^68]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^69]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^70]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
-[^71]: SR 311.0
-[^72]: SR 956.1
-[^73]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^74]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^75]: SR 952.0
-[^76]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^77]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^78]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^79]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
-[^80]: SR 311.0
-[^81]: SR 956.1
-[^82]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^83]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^84]: SR 311.0
-[^85]: Eingefügt durch Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^86]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^87]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^88]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^89]: Fassung gemäss Ziff. I 8 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^90]: Fassung gemäss Anhang Ziff. II 8 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^91]: Eingefügt durch Anhang Ziff. II 8 des Geldspielgesetzes vom 29. Sept. 2017 (AS 2018 5103; BBl 2015 8387). Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^92]: SR 935.51
-[^93]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^94]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^95]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^96]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^97]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^98]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^99]: SR 221.302
+[^63]: SR 941.31
+[^64]: Eingefügt durch Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^65]: Eingefügt durch Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^66]: Fassung gemäss Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^67]: Fassung gemäss Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^68]: Zweiter Satz eingefügt durch Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^69]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^70]: SR 946.231
+[^71]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^72]: SR 311.0
+[^73]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^74]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^75]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière (AS 2015 1389; BBl 2014 605). Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^76]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
+[^77]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^78]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^79]: Eingefügt durch Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^80]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière (AS 2009 361; BBl 2007 6269). Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^81]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière (AS 2015 1389; BBl 2014 605). Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^82]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^83]: Ursprünglich Abs. 1quater. Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^84]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^85]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^86]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^87]: SR 311.0
+[^88]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^89]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^90]: SR 311.0
+[^91]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^92]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^93]: SR 311.0
+[^94]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^95]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^96]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
+[^97]: SR 311.0
+[^98]: SR 956.1
+[^99]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^100]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^101]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^102]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^103]: Fassung gemäss Anhang 2 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^104]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^105]: SR 311.0
-[^106]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^107]: Eingefügt durch Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^108]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^109]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^110]: Fassung gemäss Anhang 2 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^111]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^112]: SR 311.0
-[^113]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^114]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^115]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
-[^116]: Eingefügt durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^117]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^118]: Fassung gemäss Anhang 2 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^119]: Eingefügt durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^120]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^121]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^122]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^123]: Aufgehoben durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^124]: Aufgehoben gemäss Anhang Ziff. 7 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), mit Wirkung seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^125]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^126]: Eingefügt durch Anhang Ziff. 7 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^127]: Eingefügt durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^128]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^129]: Eingefügt durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, (AS 2008 5207; BBl 2006 2829). Aufgehoben durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^130]: Eingefügt durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, (AS 2008 5207; BBl 2006 2829). Aufgehoben gemäss Anhang Ziff. 7 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), mit Wirkung seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^131]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^132]: SR 956.1
-[^133]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^134]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^135]: www.un.org > Français > Paix et sécurité > Conseil de sécurité > Résolutions > 2001 > 1373
+[^101]: SR 952.0
+[^102]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^103]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière (AS 2015 1389; BBl 2014 605). Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^104]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^105]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
+[^106]: SR 311.0
+[^107]: SR 956.1
+[^108]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^109]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^110]: SR 311.0
+[^111]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^112]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^113]: Eingefügt durch Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität (AS 2021 360; BBl 2018 6427). Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^114]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^115]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^116]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^117]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^118]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^119]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^120]: Eingefügt durch Anhang Ziff. II 8 des Geldspielgesetzes vom 29. Sept. 2017 (AS 2018 5103; BBl 2015 8387). Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^121]: SR 935.51
+[^122]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (AS 2021 656; BBl 2019 5451). Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^123]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^124]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^125]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^126]: SR 956.1
+[^127]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^128]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^129]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^130]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^131]: Zweiter Satz eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^132]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^133]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^134]: SR 221.302
+[^135]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^136]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^137]: Fassung gemäss Ziff. I 8 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^138]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^139]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^140]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^141]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^142]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^143]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^144]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^145]: SR 311.0
-[^146]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^147]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^148]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
-[^149]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière (AS 2015 1389; BBl 2014 605). Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^150]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière (AS 2015 1389; BBl 2014 605). Aufgehoben durch Ziff. I des BG vom 19. März 2021, mit Wirkung seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^151]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^152]: Eingefügt durch Anhang Ziff. 7 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften) (AS 2014 4073; BBl 2013 6857). Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^153]: SR 745.1
-[^154]: Fassung gemäss Anhang Ziff. II 3 des Postorganisationsgesetzes vom 17. Dez. 2010, in Kraft seit 1. Okt. 2012 (AS 2012 5043; BBl 2009 5265).
-[^155]: Eingefügt durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^156]: SR 221.302
-[^157]: SR 956.1
-[^158]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^159]: Eingefügt durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^160]: Fassung gemäss Ziff. I 8 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
-[^161]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^162]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^163]: Fassung gemäss Anhang 2 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^164]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^165]: SR 311.0
-[^166]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^167]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^168]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
-[^169]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^170]: SR 956.1
-[^171]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^172]: Aufgehoben durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^173]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
-[^174]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^175]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^176]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 95 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^177]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^178]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière (AS 2015 1389; BBl 2014 605). Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^137]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^138]: Fassung gemäss Anhang 2 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^139]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^140]: SR 311.0
+[^141]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^142]: Eingefügt durch Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^143]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^144]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^145]: Fassung gemäss Anhang 2 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^146]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^147]: SR 311.0
+[^148]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^149]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^150]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
+[^151]: Eingefügt durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^152]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^153]: Fassung gemäss Anhang 2 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^154]: Fassung gemäss Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^155]: Eingefügt durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, (AS 2008 5207; BBl 2006 2829). Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^156]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^157]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^158]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^159]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^160]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^161]: Aufgehoben durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^162]: Aufgehoben gemäss Anhang Ziff. 7 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), mit Wirkung seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^163]: Aufgehoben durch Ziff. I des BG vom 26. Sept. 2025, mit Wirkung seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^164]: Eingefügt durch Anhang Ziff. 7 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften) (AS 2014 4073; BBl 2013 6857). Aufgehoben durch Ziff. I des BG vom 26. Sept. 2025, mit Wirkung seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^165]: Eingefügt durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007 (AS 2008 5207; BBl 2006 2829). Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^166]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^167]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^168]: Eingefügt durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, (AS 2008 5207; BBl 2006 2829). Aufgehoben durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^169]: Eingefügt durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, (AS 2008 5207; BBl 2006 2829). Aufgehoben gemäss Anhang Ziff. 7 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), mit Wirkung seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^170]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^171]: SR 956.1
+[^172]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^173]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^174]: www.un.org > Français > Paix et sécurité > Conseil de sécurité > Résolutions > 2001 > 1373
+[^175]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^176]: Fassung gemäss Ziff. I 8 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^177]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^178]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
 [^179]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^180]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
-[^181]: SR 311.0
-[^182]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
-[^183]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^184]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^185]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^186]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^187]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^188]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^189]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^190]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^191]: SR 360
-[^192]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^193]: SR 360
-[^194]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2013, mit Wirkung seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
-[^195]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière (AS 2009 361; BBl 2007 6269). Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^196]: Fassung gemäss Anhang 1 Ziff. II 95 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^197]: SR 235.1
-[^198]: Fassung gemäss Anhang 2 Ziff. 2 des BG vom 19. März 2021, in Kraft seit 1. Sept. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^199]: SR 311.0
-[^200]: Fassung gemäss Anhang 2 Ziff. 2 des BG vom 19. März 2021, in Kraft seit 1. Sept. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^201]: Fassung gemäss Anhang 2 Ziff. 2 des BG vom 19. März 2021, in Kraft seit 1. Sept. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^202]: SR 235.1; BBl 2020 7639
-[^203]: Fassung gemäss Anhang 2 Ziff. 2 des BG vom 19. März 2021, in Kraft seit 1. Sept. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^204]: SR 360
-[^205]: SR 361
-[^206]: Fassung gemäss Anhang 1 Ziff. 9 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
-[^207]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^208]: Eingefügt durch Anhang 1 Ziff. 9 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
-[^209]: Fassung gemäss Anhang 1 Ziff. 14 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^210]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^211]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^212]: Aufgehoben durch Anhang Ziff. 12 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^213]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^214]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^215]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2010 (AS 2009 361 6401; BBl 2007 6269).
-[^216]: Fassung gemäss Anhang 2 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^217]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^218]: SR 941.31
-[^219]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 656; BBl 2019 5451).
-[^220]: BRB vom 16. März 1998
+[^180]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^181]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^182]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^183]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^184]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^185]: SR 311.0
+[^186]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^187]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^188]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
+[^189]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière (AS 2015 1389; BBl 2014 605). Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^190]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière (AS 2015 1389; BBl 2014 605). Aufgehoben durch Ziff. I des BG vom 19. März 2021, mit Wirkung seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^191]: Eingefügt durch Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^192]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^193]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^194]: Eingefügt durch Anhang Ziff. 7 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften) (AS 2014 4073; BBl 2013 6857). Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^195]: SR 745.1
+[^196]: Fassung gemäss Anhang Ziff. II 3 des Postorganisationsgesetzes vom 17. Dez. 2010, in Kraft seit 1. Okt. 2012 (AS 2012 5043; BBl 2009 5265).
+[^197]: Eingefügt durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^198]: SR 221.302
+[^199]: SR 956.1
+[^200]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^201]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^202]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^203]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^204]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^205]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^206]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^207]: SR 272
+[^208]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^209]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^210]: Eingefügt durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^211]: Fassung gemäss Ziff. I 8 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Aug. 2021 (AS 2021 33, 399; BBl 2020 233).
+[^212]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^213]: Fassung gemäss Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^214]: Aufgehoben durch Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, mit Wirkung seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^215]: Fassung gemäss Anhang 2 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^216]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^217]: SR 311.0
+[^218]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^219]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^220]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
+[^221]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^222]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^223]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^224]: SR 956.1
+[^225]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^226]: Aufgehoben durch Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^227]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
+[^228]: SR 955.3
+[^229]: Fassung gemäss Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^230]: SR 946.231
+[^231]: Eingefügt durch Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^232]: Fassung gemäss Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^233]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 95 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^234]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^235]: Eingefügt durch Ziff. I 7 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière (AS 2015 1389; BBl 2014 605). Fassung gemäss Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^236]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^237]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Febr. 2009 (AS 2009 361; BBl 2007 6269).
+[^238]: SR 311.0
+[^239]: Fassung gemäss Anhang Ziff. II 6 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Übereinkommens des Europarats zur Verhütung des Terrorismus mit dem dazugehörigen Zusatzprotokoll sowie über die Verstärkung des strafrechtlichen Instrumentariums gegen Terrorismus und organisierte Kriminalität, in Kraft seit 1. Juli 2021 (AS 2021 360; BBl 2018 6427).
+[^240]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^241]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^242]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^243]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^244]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^245]: Eingefügt durch Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^246]: Eingefügt durch Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^247]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^248]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^249]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^250]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^251]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^252]: SR 360
+[^253]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^254]: SR 360
+[^255]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2013, mit Wirkung seit 1. Nov. 2013 (AS 2013 3493; BBl 2012 6941).
+[^256]: Eingefügt durch Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière (AS 2009 361; BBl 2007 6269). Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^257]: Fassung gemäss Anhang 1 Ziff. II 95 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^258]: SR 235.1
+[^259]: Fassung gemäss Anhang 2 Ziff. 2 des BG vom 19. März 2021, in Kraft seit 1. Sept. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^260]: SR 311.0
+[^261]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^262]: Fassung gemäss Anhang 2 Ziff. 2 des BG vom 19. März 2021, in Kraft seit 1. Sept. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^263]: SR 235.1; BBl 2020 7639
+[^264]: Fassung gemäss Anhang 2 Ziff. 2 des BG vom 19. März 2021, in Kraft seit 1. Sept. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^265]: SR 360
+[^266]: SR 361
+[^267]: Fassung gemäss Anhang 1 Ziff. 9 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
+[^268]: SR 955.3
+[^269]: Fassung gemäss Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^270]: Eingefügt durch Anhang 1 Ziff. 9 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
+[^271]: Fassung gemäss Anhang 1 Ziff. 14 des Strafregistergesetzes vom 17. Juni 2016, in Kraft seit 23. Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^272]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^273]: Fassung gemäss Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^274]: Zweiter Satz eingefügt durch Anhang Ziff. 11 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^275]: Aufgehoben durch Anhang Ziff. 12 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^276]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^277]: Aufgehoben durch Anhang Ziff. 17 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, mit Wirkung seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^278]: Fassung gemäss Ziff. I 4 des BG vom 3. Okt. 2008 zur Umsetzung der revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2010 (AS 2009 361 6401; BBl 2007 6269).
+[^279]: Fassung gemäss Anhang 2 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^280]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^281]: Fassung gemäss Anhang Ziff. II 15 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^282]: SR 941.31
+[^283]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 656; BBl 2019 5451).
+[^284]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025, in Kraft seit 1. Okt. 2026 (AS 2026 322; BBl 2024 1607).
+[^285]: BRB vom 16. März 1998
