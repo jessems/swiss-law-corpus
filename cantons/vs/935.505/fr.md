@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "935.505"
 title: "Verordnung betreffend der Verteilung der Gewinne aus Lotterien"
 lang: "fr"
-version: "2021-03-19"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.505/versions/2864/show_as_json"
+version: "2026-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.505/versions/3649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18717"
 format: "lexwork"
 ---
 
 935.505
 
-Ordonnance<br>concernant l'attribution des bénéfices résultant des loteries
+Ordonnance<br>concernant l'attribution des bénéfices résultant des loteries \*
 
-du 04.07.2001 (état 19.03.2021)
+(OBL)
+
+du 04.07.2001 (état 01.10.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -104,9 +106,11 @@ ordonne:
 
 <sup>2</sup> Le requérant doit, en tout temps, donner à la délégation toutes les informations complémentaires.
 
-###### Art. 9 Contrôle et approbation du Conseil d'Etat
+###### Art. 9 Surveillance \*
 
-<sup>1</sup> Les règlements d'organisation, d'indemnisation et de répartition, les comptes annuels et les décisions de la délégation sont soumis pour approbation au Conseil d'Etat. \*
+<sup>1</sup> Les règlements d'organisation, d'indemnisation et de répartition, ainsi que les comptes annuels de la délégation sont soumis pour approbation au Conseil d'Etat. \*
+
+<sup>1<sup>bis</sup></sup> Les décisions de la délégation sont transmises au Conseil d'Etat pour prise de connaissance. \*
 
 <sup>2</sup> La délégation délivre annuellement au 30 avril par écrit le rapport de gestion et le rapport de révision de l'année écoulée au département compétent.
 
@@ -114,7 +118,7 @@ ordonne:
 
 ###### Art. 10 Recours
 
-<sup>1</sup> Les décisions de la délégation approuvées par le Conseil d'Etat sont définitives et ne peuvent faire l'objet d'un recours.
+<sup>1</sup> Les décisions de la délégation sont définitives et ne peuvent faire l'objet d'un recours. \*
 
 ###### Art. 11 \* …
 
@@ -141,12 +145,18 @@ RCV RO/AGS 2001 f 156 | d 162
 | 10.03.2021 | 19.03.2021 | Art. 9 al. 1 | modifié | RO/AGS 2021-028 |
 | 10.03.2021 | 19.03.2021 | Art. 9 al. 3 | modifié | RO/AGS 2021-028 |
 | 10.03.2021 | 19.03.2021 | Art. 11 | abrogé | RO/AGS 2021-028 |
+| 19.08.2026 | 01.10.2026 | Titre de l'acte législatif | modifié | RO/AGS 2026-104 |
+| 19.08.2026 | 01.10.2026 | Art. 9 | titre modifié | RO/AGS 2026-104 |
+| 19.08.2026 | 01.10.2026 | Art. 9 al. 1 | modifié | RO/AGS 2026-104 |
+| 19.08.2026 | 01.10.2026 | Art. 9 al. 1<sup>bis</sup> | introduit | RO/AGS 2026-104 |
+| 19.08.2026 | 01.10.2026 | Art. 10 al. 1 | modifié | RO/AGS 2026-104 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 04.07.2001 | 01.07.2001 | première version | RO/AGS 2001 f 156 \| d 162 |
+| Titre de l'acte législatif | 19.08.2026 | 01.10.2026 | modifié | RO/AGS 2026-104 |
 | Préambule | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-028 |
 | Art. 1 al. 1 | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-028 |
 | Art. 1a | 10.03.2021 | 19.03.2021 | introduit | RO/AGS 2021-028 |
@@ -156,6 +166,10 @@ RCV RO/AGS 2001 f 156 | d 162
 | Art. 7 al. 2 | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-028 |
 | Art. 7 al. 3, e) | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-028 |
 | Art. 7 al. 5 | 10.03.2021 | 19.03.2021 | introduit | RO/AGS 2021-028 |
+| Art. 9 | 19.08.2026 | 01.10.2026 | titre modifié | RO/AGS 2026-104 |
 | Art. 9 al. 1 | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-028 |
+| Art. 9 al. 1 | 19.08.2026 | 01.10.2026 | modifié | RO/AGS 2026-104 |
+| Art. 9 al. 1<sup>bis</sup> | 19.08.2026 | 01.10.2026 | introduit | RO/AGS 2026-104 |
 | Art. 9 al. 3 | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-028 |
+| Art. 10 al. 1 | 19.08.2026 | 01.10.2026 | modifié | RO/AGS 2026-104 |
 | Art. 11 | 10.03.2021 | 19.03.2021 | abrogé | RO/AGS 2021-028 |

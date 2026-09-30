@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "935.505"
 title: "Verordnung betreffend der Verteilung der Gewinne aus Lotterien"
 lang: "de"
-version: "2021-03-19"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.505/versions/2864/show_as_json"
+version: "2026-10-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.505/versions/3649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18717"
 format: "lexwork"
 ---
 
 935.505
 
-Verordnung<br>betreffend der Verteilung der Gewinne aus Lotterien
+Verordnung<br>betreffend der Verteilung der Gewinne aus Lotterien \*
 
-vom 04.07.2001 (Stand 19.03.2021)
+(VGL)
+
+vom 04.07.2001 (Stand 01.10.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -104,9 +106,11 @@ verordnet:
 
 <sup>2</sup> Der Gesuchsteller hat jederzeit auf Verlangen der Delegation alle notwendigen zusätzlichen Auskünfte zu erteilen.
 
-###### Art. 9 Aufsicht und Genehmigung durch den Staatsrat
+###### Art. 9 Überwachung \*
 
-<sup>1</sup> Das Organisations-, Entschädigungs- und Verteilreglement, die Jahresrechnung sowie die Entscheide der Delegation unterliegen der Genehmigung durch den Staatsrat. \*
+<sup>1</sup> Das Organisations-, Entschädigungs- und Verteilreglement sowie die Jahresrechnung der Delegation unterliegen der Genehmigung durch den Staatsrat. \*
+
+<sup>1<sup>bis</sup></sup> Die Entscheide der Delegation werden dem Staatsrat zur Kenntnisnahme übermittelt. \*
 
 <sup>2</sup> Die Delegation hat dem zuständigen Departement jedes Jahr am 30. April den schriftlichen Tätigkeitsbericht und den Kontrollbericht über das vergangene Geschäftsjahr abzuliefern.
 
@@ -114,7 +118,7 @@ verordnet:
 
 ###### Art. 10 Rechtsmittel
 
-<sup>1</sup> Die durch den Staatsrat genehmigten Entscheide der Delegation sind endgültig und mit keinem Rechtsmittel anfechtbar.
+<sup>1</sup> Die Entscheide der Delegation sind endgültig und mit keinem Rechtsmittel anfechtbar. \*
 
 ###### Art. 11 \* …
 
@@ -141,12 +145,18 @@ CSW RO/AGS 2001 f 156 | d 162
 | 10.03.2021 | 19.03.2021 | Art. 9 Abs. 1 | geändert | RO/AGS 2021-028 |
 | 10.03.2021 | 19.03.2021 | Art. 9 Abs. 3 | geändert | RO/AGS 2021-028 |
 | 10.03.2021 | 19.03.2021 | Art. 11 | aufgehoben | RO/AGS 2021-028 |
+| 19.08.2026 | 01.10.2026 | Erlasstitel | geändert | RO/AGS 2026-104 |
+| 19.08.2026 | 01.10.2026 | Art. 9 | Titel geändert | RO/AGS 2026-104 |
+| 19.08.2026 | 01.10.2026 | Art. 9 Abs. 1 | geändert | RO/AGS 2026-104 |
+| 19.08.2026 | 01.10.2026 | Art. 9 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2026-104 |
+| 19.08.2026 | 01.10.2026 | Art. 10 Abs. 1 | geändert | RO/AGS 2026-104 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 04.07.2001 | 01.07.2001 | Erstfassung | RO/AGS 2001 f 156 \| d 162 |
+| Erlasstitel | 19.08.2026 | 01.10.2026 | geändert | RO/AGS 2026-104 |
 | Ingress | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-028 |
 | Art. 1 Abs. 1 | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-028 |
 | Art. 1a | 10.03.2021 | 19.03.2021 | eingefügt | RO/AGS 2021-028 |
@@ -156,6 +166,10 @@ CSW RO/AGS 2001 f 156 | d 162
 | Art. 7 Abs. 2 | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-028 |
 | Art. 7 Abs. 3, e) | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-028 |
 | Art. 7 Abs. 5 | 10.03.2021 | 19.03.2021 | eingefügt | RO/AGS 2021-028 |
+| Art. 9 | 19.08.2026 | 01.10.2026 | Titel geändert | RO/AGS 2026-104 |
 | Art. 9 Abs. 1 | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-028 |
+| Art. 9 Abs. 1 | 19.08.2026 | 01.10.2026 | geändert | RO/AGS 2026-104 |
+| Art. 9 Abs. 1<sup>bis</sup> | 19.08.2026 | 01.10.2026 | eingefügt | RO/AGS 2026-104 |
 | Art. 9 Abs. 3 | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-028 |
+| Art. 10 Abs. 1 | 19.08.2026 | 01.10.2026 | geändert | RO/AGS 2026-104 |
 | Art. 11 | 10.03.2021 | 19.03.2021 | aufgehoben | RO/AGS 2021-028 |
