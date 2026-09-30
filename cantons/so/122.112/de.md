@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.112"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254727/de"
+version: "2026-10-01"
+source: "https://www.lexfind.ch/tolv/262504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Organisation des
 Regierungsrates und der Verwaltung
 (RVOV)
-Vom 11. April 2000 (Stand 1. August 2025)
+Vom 11. April 2000 (Stand 1. Oktober 2026)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über die Organisation des Regierungsrates und der
@@ -366,6 +366,12 @@ Anhang 1
 
 Anhang 1
 
+02.06.2026
+
+01.10.2026
+
+Anhang 1
+
 Änderung
 geändert
 aufgehoben
@@ -399,6 +405,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2011,12
@@ -414,6 +421,7 @@ GS 2020, 44
 GS 2020, 82
 GS 2023, 31
 GS 2024, 36
+GS 2026, 20
 
 5
 
@@ -548,6 +556,12 @@ Anhang 1
 
 01.08.2025
 
+Anhang 1
+
+02.06.2026
+
+01.10.2026
+
 6
 
 Änderung
@@ -583,6 +597,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2015, 31
@@ -598,9 +613,12 @@ GS 2020, 44
 GS 2020, 82
 GS 2023, 31
 GS 2024, 36
+GS 2026, 20
 
 122.112
 Anhang zur RVOV
+(Stand 1.Oktober 2026)
+
 Departemente und ihre Aufgaben
 (§ 16 Abs. 2 RVOG, § 9 Abs. 1 RVOV)
 DEPARTEMENT
@@ -609,61 +627,56 @@ Aufgaben
 
 STAATSKANZLEI (STK)
 
-- Planung und Controlling, Koordination und Dokumentation
-auf Regierungsebene 1)
-- Organisation der Sitzungen und Anlässe des Regierungsrates,
-Protokollführung 2)
-- Gewährleistung der Verbindung zwischen Regierungs- und
-Kantonsrat3)
-- Ausfertigung und Versand von Beschlüssen und Schreiben,
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+
+Planung und Controlling, Koordination und Dokumentation auf Regierungsebene
+Organisation der Sitzungen und Anlässe des Regierungsrates, Protokollführung
+Gewährleistung der Verbindung zwischen Regierungs- und
+Kantonsrat
+Ausfertigung und Versand von Beschlüssen und Schreiben,
 Geschäftskontrolle
-- Information, Datenschutz und Kommunikation4)
-- Legalisationen
-- Politische Rechte, Wahlen und Abstimmungen
-- Gesetzessammlung und amtliche Publikationen
-- Vorprüfung und redaktionelle Bereinigung von Erlassen und
-Erlassänderungen5)
-- Koordination, Beratung und Schulung im Bereich der Rechtsetzung6)
-- Rechtsanwälte und Notare (inkl. Ausbildung und Aufsicht),
-juristische Grundausbildung7)
-- Gerichtsorganisation, Zivil-, Straf- und Verwaltungsverfahrensrecht8)
-- Staatshaftung, Regress und Schadenersatzverfahren gegen
-Staatsbedienstete gemäss Verantwortlichkeitsgesetz9)
-- Öffentliches Beschaffungsrecht10)
-- Begnadigungen11)
-- Einkauf, Verkauf und Vertrieb von Druckerzeugnissen
-- Beschaffung von Lehrmitteln, Büchern und Büromaterial
-- Aufbewahrung und Pflege von Archivgut
-- Auskünfte aus der Kantonalen Einwohnerregisterplattform 12)
-- E-Government13)
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-12)
-10)
-
-STK Lemma 1 Fassung vom 29. Oktober 2024.
-STK Lemma 2 Fassung vom 29. Oktober 2024.
-STK Lemma 3 eingefügt am 29. Oktober 2024.
-STK Lemma 5 Fassung vom 21. Oktober 2003.
-STK Lemma 9 eingefügt am 28. September 2010.
-STK Lemma 10 eingefügt am 28. September 2010.
-STK Lemma 11 eingefügt am 28. September 2010.
-STK Lemma 12 eingefügt am 28. September 2010.
-STK Lemma 13 eingefügt am 28. September 2010.
-STK Lemma 14 eingefügt am 28. September 2010.
-STK Lemma 15 eingefügt am 28. September 2010.
-STK Lemma 19 eingefügt am 10. November 2015.
-STK Lemma 20 eingefügt am 24. August 2020.
+Information, Datenschutz und Kommunikation
+Legalisationen
+Politische Rechte, Wahlen und Abstimmungen
+Gesetzessammlung und amtliche Publikationen
+Vorprüfung und redaktionelle Bereinigung von Erlassen
+und Erlassänderungen
+Koordination, Beratung und Schulung im Bereich der
+Rechtsetzung
+Ausbildung und Aufsicht über Rechtsanwälte und Rechtsanwältinnen sowie Notare und Notarinnen, juristische
+Grundausbildung
+Gerichtsorganisation, Zivil-, Straf- und Verwaltungsverfahrensrecht
+Staatshaftung, Regress und Schadenersatzverfahren gegen
+Staatsbedienstete gemäss Verantwortlichkeitsgesetz
+Öffentliches Beschaffungsrecht
+Begnadigungen
+Einkauf, Verkauf und Vertrieb von Druck- und Onlineerzeugnissen
+Beschaffung von Papier und anderem Büromaterial
+Aufbewahrung und Pflege von Archivgut
+Auskünfte aus der Kantonalen Einwohnerregisterplattform
+Digitale Verwaltung und Digitale Transformation
+Pflege der Aussenbeziehungen
 
 1
 
@@ -674,76 +687,72 @@ Aufgaben
 
 BAU- UND JUSTIZDEPARTEMENT (BJD)
 
-- Raumplanung
-- Natur-, Heimat- und Landschaftsschutz
-- Bau- und Verwaltung staatlicher Liegenschaften (inkl. Büromobiliar)
-- Wohnbauförderung
-- Bau, Betrieb und Unterhalt der Kantons- und Nationalstrassen
-- Planung, Bestellung und Abgeltung der Leistungen des öffentlichen Verkehrs
-- Wasserbau und Wassernutzung
-- Umweltschutz 1)
-- Geologie und Bergbauregal
-- Strafverfolgungsbehörden (finanziell, personell) 2)
-- ...3)
-- ...4)
-- ...5)
-- ...6)
-- ...7)
-- Amtliche Vermessung; SO!GIS-Koordination 8)
-- Denkmalpflege, Archäologie, Kulturgüterschutz 9)
-- Verkehrssicherheit bei Strassen 10)
-- Verkehrssicherheit bei Motorfahrzeugen und Führern11)
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
 
+DEPARTEMENT
+
+Aufgaben
+
+1.
 DEPARTEMENT FÜR
-BILDUNG UND KULTUR
-(DBK)
-
-- Schulrecht und Schulkoordination
-- Förderung der Chancengleichheit (Stipendien und Darlehen)
-- Kindergartenwesen
-- Volksschulwesen
-- Beratungsdienste (Schulpsychologischer Dienst, Berufs- und
-Studienberatung)
-- Aus- und Weiterbildung der Lehrkräfte
-- Mittelschulwesen
-- Berufsbildung
-- Fachschul-, Fachhochschul- und Hochschulwesen
-- Kulturpflege
-- ...12)
-- Kirchenwesen
-- Sport
-- Bildungswesen im Bereich der Gesundheitsberufe13)
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-
-12)
-13)
+BILDUNG, KULTUR UND 2.
+3.
+SPORT (DBKS)
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
 
 2
 
-BJD Inkrafttreten der Neuorganisation 'Umweltschutz unter einem Dach': 1. Januar 2001.
-BJD Lemma 10 Fassung vom 12. Juli 2005.
-BJD Lemma 11 aufgehoben am 28. September 2010.
-BJD Lemma 12 aufgehoben am 28. September 2010.
-BJD Lemma 13 aufgehoben am 28. September 2010.
-BJD Lemma 14 aufgehoben am 28. September 2010.
-BJD Lemma 15 aufgehoben am 28. September 2010.
-BJD Lemma 16 angefügt am 12. Juli 2005.
-BJD Lemma 17 Fassung vom 28. September 2010.
-BJD Lemma 18 angefügt am 5. April 2011.
-BJD Lemma 19 angefügt am 24. März 2014.
-DBK Lemma 11 aufgehoben am 12. Juli 2005.
-DBK Lemma 14 angefügt am 12. Juli 2005.
+Raumplanung
+Natur- und Heimatschutz (Ortsbild- und Landschaftsschutz)
+Bau- und Verwaltung staatlicher Liegenschaften (inkl. Büromobiliar)
+Wohnbauförderung
+Werterhaltung und Weiterentwicklung der kantonalen
+Strassen und Wege sowie deren betrieblicher Unterhalt
+Planung und Bestellung des öffentlichen Regional- und
+Ortsverkehrs
+Wasserbau und Wassernutzung
+Umweltschutz
+Geologie und Bergbauregal
+Staatsanwaltschaft und Jugendanwaltschaft (administrativ)
+Amtliche Vermessung, kantonale Geodateninfrastruktur
+Denkmalpflege, Archäologie, Kulturgüterschutz
+Verkehrssicherheit bei Strassen
+Verkehrssicherheit bei Motorfahrzeugen und Schiffen
+Motorfahrzeug- und Schiffssteuer
+
+Schulrecht und Schulkoordination
+Stipendienwesen
+Volksschulwesen (inkl. Einstufungen von Volksschullehrpersonen)
+Beratungsdienste (Schulpsychologischer Dienst, Berufs-,
+Studien- und Laufbahnberatung)
+Aus- und Weiterbildung der Lehrkräfte
+Mittelschulwesen
+Berufsbildung
+Höhere Fachschulen und Hochschulwesen
+Kulturförderung und Kulturpflege (ohne Swisslos-Fonds)
+Staatskirchenrecht
+Sportförderung (ohne Swisslos-Sportfonds)
 
 122.112
 DEPARTEMENT
@@ -753,38 +762,71 @@ Aufgaben
 FINANZDEPARTEMENT
 (FD)
 
-- Finanzen und Controlling
-- Rechnungswesen
-- ...1)
-- Statistik
-- Personal (inkl. Personal- und Organisationsentwicklung)
-- Steuern (ohne Motorfahrzeug- und Schiffsteuer)
-- Gebühren
-- Erlass von Steuern und Gebühren
-- Informatik/Telekommunikation
-- Organisation und Arbeitsrationalisierung
-- Büromaschinen
-- Versicherungen
-- Bewilligung von Grundstückerwerb durch Personen im Ausland
-- Aufsicht über den Erwerb von landwirtschaftlichen Gewerben
-und Grundstücken
-- Finanzkontrolle (personell)2)
-- Grundbuch, Erbschaften, Betreibungen, Konkurse, Handelsund Güterrechtsregister, Notariat (finanziell; personell; organisatorisch3)
-- Amtschreiberei-Inspektorat (finanziell; personell; organisatorisch)4)
-- …5)
-- Salzregal
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
 
-1)
-2)
-3)
-4)
-5)
+Finanzen und Rechnungswesen
+Controlling und Statistik
+Beteiligungsmanagement
+Integriertes Risikomanagement auf Stufe Regierungsrat
+Human Resources Management
+Steuern (ohne Motorfahrzeug- und Schiffssteuer)
+Erlass von Steuern und Gebühren
+Informations- und Kommunikationstechnik (IKT)
+Finanzkontrolle (administrativ)
+Grundbuch, Erbschaften, Betreibungen, Konkurse, Handels- und Güterrechtsregister, Amtsnotariat
+Amtschreiberei-Inspektorat (administrativ)
 
-FD Lemma 3 aufgehoben am 12. Juli 2005.
-FD Lemma 15 Fassung vom 12. Juli 2005.
-FD Lemma 16 Fassung vom 14. November 2006.
-FD Lemma 17 Fassung vom 14. November 2006.
-FD Lemma 18 aufgehoben am 19. Dezember 2017.
+DEPARTEMENT
+
+Aufgaben
+
+DEPARTEMENT DES
+INNERN (DDI)
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+10.
+11.
+12.
+13.
+14.
+
+Gesundheitsförderung und Prävention
+Bewilligung und Aufsicht im Bereich Berufe und Einrichtungen des Gesundheitswesens
+Spitalplanung, Spitalfinanzierung, Spitaltarife
+Bekämpfung übertragbarer Krankheiten des Menschen
+Soziale Sicherheit (Krankenversicherung, Sozialhilfe, Sozialprojekte und soziale Dienstleistungen)
+Bewilligung und Aufsicht im Bereich soziale Einrichtungen
+Kindes- und Erwachsenenschutz
+Justizvollzug (inkl. Freiheitsentzug und Betreuung)
+Migrationsbelange (Einreise, Aufenthalt und Integration,
+Asyl sowie Rückkehr und Vollzug) sowie Schweizer Ausweisschriften und Ausweise für ausländische Staatsangehörige
+Aufrechterhaltung der öffentlichen Sicherheit und Ordnung
+Gefahrenabwehr, Verhütung und Verfolgung von Straftaten
+Kontrollen im Bereich Lebensmittel und Gebrauchsgegenstände inkl. Führung eines Laboratoriums
+Schlichtungen in den Bereichen Miete und Pacht sowie
+Gleichstellung von Frau und Mann (administrativ)
+Behandlung von Beitragsgesuchen an den Swisslos-Fonds
+und an den Swisslos-Sportfonds sowie an die sozialen
+Fonds
 
 3
 
@@ -793,82 +835,45 @@ DEPARTEMENT
 
 Aufgaben
 
-DEPARTEMENT DES
-INNERN (DDI)
+VOLKSWIRTSCHAFTSDEPARTEMENT (VWD)
 
-- Gesundheitsvorsorge
-- Aufsicht über Medizinalpersonen und andere Berufe im Gesundheitswesen sowie über Privatspitäler und andere stationäre, teilstationäre und ambulante Einrichtungen des Gesundheitswesens
-- Ausserkantonale Spitalbehandlungen
-- ...1)
-- Spitalführung, Spitalplanung, Spitalfinanzierung, Spitaltaxen
-und -tarife
-- ...2)
-- Soziale Sicherheit (Sozial- und Krankenversicherung, soziale
-Dienste, Sozialhilfe, Sozialprojekte und soziale Dienstleistungen)
-- Freiheitsentziehung und Betreuung
-- …3)
-- Ausländerwesen
-- Aufrechterhaltung der öffentlichen Sicherheit und Ordnung
-- Verhütung und Verfolgung von Straftaten
-- ...4)
-- Kontrollen im Bereich Lebensmittel und Gebrauchsgegenstände inkl. Führung eines Laboratoriums5)
-- Behandlung von Beitragsgesuchen an den Swisslos-Fonds und
-an den Swisslos-Sportfonds6)
+1.
+2.
+3.
+4.
 
-1)
-2)
-3)
-4)
-5)
-6)
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+
+15.
+16.
 
 4
 
-DDI Lemma 4 aufgehoben am 12. Juli 2005.
-DDI Lemma 6 aufgehoben am 12. Juli 2005.
-DDI Lemma 9 aufgehoben am 24. März 2014.
-DDI Lemma 13 aufgehoben am 12. Juli 2005.
-DDI Lemma 15 angefügt am 6. Juni 2017.
-DDI Lemma 16 angefügt am 15. Dezember 2020.
-
-122.112
-DEPARTEMENT
-
-Aufgaben
-
-VOLKSWIRTSCHAFTSDEPARTEMENT (VWD)
-
-- Interkantonale und grenzüberschreitendende Zusammenarbeit
-- Europafachstelle
-- Jagd und Fischerei
-- Arbeitslosenversicherung und Arbeitsvermittlung
-- Ausländische Arbeitnehmer
-- Arbeitnehmerschutz
-- Wirtschaftsförderung
-- Energie und Klima 1)
-- Landwirtschaft
-- Veterinärwesen
-- Bäuerliches Bildungszentrum Wallierhof
-- Schutz und Nutzung Wald und Staatsforstbetriebe
-- Verteidigung
-Bevölkerungsschutz2)
-- Sozialversicherungen (AHV/IV/EL/EO/FAK/IPV)
-- Gebäudeversicherung, Feuerwehr, Brandschutz
-- Aufsicht über berufliche Vorsorge und Stiftungen3)
-- Gemeinden (inkl. Zivilstand und Bürgerrecht, Finanzausgleich)
-- Kontrollen im Bereich Primärproduktion und Schlachtung4)
-- Schiesswesen 5)
-
-1)
-2)
-3)
-4)
-5)
-
-VWD Lemma 7 Fassung vom 4. Juli 2023.
-VWD Lemma 13 Fassung vom 28. September 2010.
-VWD Lemma 16 angefügt am 21. Oktober 2003.
-VWD Lemma 18 angefügt am 6. Juni 2017.
-VWD Lemma 19 angefügt am 9. Juni 2020.
-
-5
+Wald
+Jagd und Fischerei
+Arbeitslosenversicherung, öffentliche Arbeitsvermittlung
+und öffentliche Arbeitslosenkasse
+Arbeitsbedingungen (inkl. Arbeitsinspektorat, Gewerbe,
+Eichwesen, Schwarzarbeit, flankierende Massnahmen und
+Meldeverfahren)
+Energie und Klima
+Standortförderung
+Landwirtschaft sowie Kontrollen im Bereich Primärproduktion und Schlachtung
+Veterinärwesen
+Bildungszentrum Wallierhof
+Militär und Bevölkerungsschutz
+Schiesswesen
+Zivilschutz
+Sozialversicherungen (AHV/IV/EL/EO/FAK/IPV; administrativ)
+Gebäudeversicherung (Brandschutz, Elementarschadenprävention, Feuerwehr und Elementarschadenfonds; administrativ)
+Aufsicht über berufliche Vorsorge (administrativ) und Aufsicht über Stiftungen
+Gemeindeorganisation, Gemeindefinanzen, Finanzausgleiche (Einwohnergemeinden, Bürgergemeinden, Kirchgemeinden), Zivilstandswesen, Bürgerrecht sowie Bestattungs- und Friedhofwesen
