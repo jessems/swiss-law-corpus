@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordinanza del DEFR del 21 aprile 2011 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base"
 lang: "it"
-version: "2026-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20260601/it/xml/fedlex-data-admin-ch-eli-cc-2011-251-20260601-it-xml-1.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2011-251-20261001-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DEFR <br>sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base
 
-del 21 aprile 2011 (Stato 1° giugno 2026)
+del 21 aprile 2011 (Stato 1° ottobre 2026)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^1],
 
@@ -186,7 +186,7 @@ Le disposizioni si applicano alle seguenti formazioni professionali di base:
 
 - a. operatrice sociosanitaria AFC/operatore sociosanitario AFC;
 - b. operatrice socioassistenziale AFC/operatore socioassistenziale AFC;
-- c.[^15] ...
+- c.[^15] …
 - d. assistente di studio medico AFC;
 - e. assistente di studio veterinario AFC;
 - f.[^16] addetta alle cure sociosanitarie CFP/addetto alle cure sociosanitarie CFP.
@@ -263,7 +263,7 @@ Nelle seguenti formazioni professionali di base le persone in formazione sono au
 - a. impiegata in logistica AFC / impiegato in logistica AFC con gli indirizzi professionali «Distribuzione» e «Magazzino»;
 - b. addetta alla logistica CFP / addetto alla logistica CFP.
 
-<sup>2</sup> Le persone che svolgono la formazione professionale di base quale impiegata in logistica AFC / impiegato in logistica AFC con indirizzo professionale «Trasporto» sono autorizzate, a partire dai 17 anni compiuti, a lavorare di notte al massimo due volte alla settimana e al massimo 10 volte all’anno.
+<sup>2</sup> Le persone che svolgono la formazione professionale di base quale agente del trasporto ferroviarioAFC sono autorizzate, a partire dai 17 anni compiuti, a lavorare di notte al massimo due volte alla settimana e al massimo 10 volte all’anno.[^21]
 
 ###### Art. 12 Tecnica di palcoscenico
 
@@ -284,9 +284,9 @@ Per l’occupazione domenicale o in giorni festivi equiparati alla domenica di p
 
 ###### Art. 13 Diritto previgente: abrogazione
 
-L’ordinanza del DEFR del 29 maggio 2008[^21] sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base è abrogata.
+L’ordinanza del DEFR del 29 maggio 2008[^22] sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base è abrogata.
 
-###### Art. 13a[^22] Disposizione transitoria relativa alla modifica del 2 maggio 2022
+###### Art. 13a[^23] Disposizione transitoria relativa alla modifica del 2 maggio 2022
 
 Per le persone in formazione che hanno iniziato il tirocinio prima del 1° agosto 2022 si applica, riguardo al lavoro notturno e domenicale, il diritto previgente.
 
@@ -314,5 +314,6 @@ La presente ordinanza entra in vigore il 15 maggio 2011.
 [^18]: Introdotto dalla cifra I dell’O del DEFR del 29 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3859).
 [^19]: Introdotto dalla cifra I dell’O del DEFR del 20 mar. 2015 (RU 2015 1087). Nuovo testo giusta la cifra I dell’O del DEFR del 2 mag. 2022, in vigore dal 1° ago. 2022 (RU 2022 308).
 [^20]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1411).
-[^21]: [RU 2008 2473; 2009 1613; 2010 533, 1507]
-[^22]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2022, in vigore dal 1° ago. 2022 (RU 2022 308).
+[^21]: Nuovo testo giusta la cifra I dell’O del DEFR del 19 ago. 2026, in vigore dal 1° ott. 2026 (RU 2026 442).
+[^22]: [RU 2008 2473; 2009 1613; 2010 533, 1507]
+[^23]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2022, in vigore dal 1° ago. 2022 (RU 2022 308).
