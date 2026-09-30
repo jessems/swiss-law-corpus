@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.14"
 title: "Verordnung über das Corporate Design des Staates Freiburg"
 lang: "fr"
-version: "2026-06-01"
-source: "https://www.lexfind.ch/tolv/260455/fr"
+version: "2026-10-01"
+source: "https://www.lexfind.ch/tolv/262915/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6346"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.14
 Ordonnance relative à l'identité visuelle de l'Etat de
 Fribourg (OIV)
-du 06.12.2011 (version entrée en vigueur le 01.06.2026)
+du 06.12.2011 (version entrée en vigueur le 01.10.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 70 de la loi du 16 octobre 2001 sur l'organisation du Conseil
@@ -55,28 +55,30 @@ b) le Centre de perfectionnement interprofessionnel;
 Identité visuelle de l'Etat de Fribourg – O
 
 c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
-m)
 
-le Musée d'art et d'histoire;
+les institutions culturelles de l'Etat suivantes:
+1.
+la Bibliothèque cantonale et universitaire;
+2.
+le Conservatoire;
+3.
+le Musée d'art, d'archéologie et d'histoire;
+4.
 le Musée d'histoire naturelle;
-l'Etablissement cantonal des assurances sociales;
+d) …
+e) l'Etablissement cantonal des assurances sociales;
+f)
 l'hôpital fribourgeois;
-le Réseau fribourgeois de soins en santé mentale;
-l'Office de la circulation et de la navigation;
+g) le Réseau fribourgeois de soins en santé mentale;
+h) l'Office de la circulation et de la navigation;
+i)
 l'Etablissement cantonal d'assurance des bâtiments;
+j)
 l'Etablissement d'assurance des animaux de rente;
-la Caisse de prévoyance du personnel de l'Etat;
+k) la Caisse de prévoyance du personnel de l'Etat;
+l)
 l'Etablissement cantonal de promotion foncière;
-le Service du sport, uniquement dans le cadre des activités du Campus
+m) le Service du sport, uniquement dans le cadre des activités du Campus
 Schwarzsee/Lac-Noir, qui lui est subordonné.
 2
 Sous réserve de dispenses accordées par le Conseil d'Etat, ces unités sont
@@ -101,7 +103,6 @@ La charte précise l'application de l'identité visuelle notamment aux objets
 suivants: la papeterie et les produits imprimés et électroniques de la bureautique, les publications et autres imprimés, les annonces et offres d'emploi, les
 sites Internet et les interfaces informatiques destinées au public, les produits
 émanant des applications informatiques et des bases de données, la signalétique et les produits dérivés.
-
 2
 
 122.0.14
@@ -301,6 +302,12 @@ Elément touché
 26.05.2026
 26.05.2026
 26.05.2026
+27.10.2026
+27.10.2026
+27.10.2026
+27.10.2026
+27.10.2026
+27.10.2026
 
 Acte
 Art. 3
@@ -324,6 +331,12 @@ Art. 7 al. 2, c)
 Art. 8 al. 1
 Art. 8 al. 2
 Art. 8 al. 3
+Art. 3 al. 1, c)
+Art. 3 al. 1, c), 1.
+Art. 3 al. 1, c), 2.
+Art. 3 al. 1, c), 3.
+Art. 3 al. 1, c), 4.
+Art. 3 al. 1, d)
 
 Type de
 modification
@@ -349,6 +362,12 @@ modifié
 modifié
 introduit
 introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+abrogé
 
 Entrée en
 vigueur
@@ -374,6 +393,12 @@ vigueur
 01.06.2026
 01.06.2026
 01.06.2026
+01.10.2026
+01.10.2026
+01.10.2026
+01.10.2026
+01.10.2026
+01.10.2026
 
 Source (ROF depuis 2002)
 
@@ -386,18 +411,12 @@ vigueur
 01.01.2025
 01.01.2025
 01.07.2015
-01.05.2020
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.06.2026
-01.06.2026
-01.06.2026
-01.06.2026
-01.01.2025
-01.01.2025
-01.01.2025
+01.10.2026
+01.10.2026
+01.10.2026
+01.10.2026
+01.10.2026
+01.10.2026
 
 Source (ROF depuis 2002)
 
@@ -423,6 +442,12 @@ Source (ROF depuis 2002)
 2026_039
 2026_039
 2026_039
+2026_080
+2026_080
+2026_080
+2026_080
+2026_080
+2026_080
 
 Tableau des modifications – Par article
 Elément touché
@@ -433,18 +458,12 @@ Art. 2 al. 2
 Art. 2 al. 2, a)
 Art. 2 al. 2, b)
 Art. 3
-Art. 3 al. 1, e)
-Art. 3 al. 1, l)
-Art. 3 al. 1, m)
-Art. 3 al. 3
-Section 2
-Art. 7 al. 2, c)
-Art. 8 al. 1
-Art. 8 al. 2
-Art. 8 al. 3
-Section 3
-Art. 9a
-Art. 9b
+Art. 3 al. 1, c)
+Art. 3 al. 1, c), 1.
+Art. 3 al. 1, c), 2.
+Art. 3 al. 1, c), 3.
+Art. 3 al. 1, c), 4.
+Art. 3 al. 1, d)
 
 Type de
 modification
@@ -460,13 +479,7 @@ introduit
 introduit
 introduit
 introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
+abrogé
 
 Adoption
 06.12.2011
@@ -476,6 +489,68 @@ Adoption
 03.12.2024
 03.12.2024
 16.06.2015
+27.10.2026
+27.10.2026
+27.10.2026
+27.10.2026
+27.10.2026
+27.10.2026
+
+7
+
+2011_140
+2024_101
+2024_101
+2024_101
+2024_101
+2024_101
+2015_055
+2026_080
+2026_080
+2026_080
+2026_080
+2026_080
+2026_080
+
+122.0.14
+
+Identité visuelle de l'Etat de Fribourg – O
+Elément touché
+Art. 3 al. 1, e)
+Art. 3 al. 1, l)
+Art. 3 al. 1, m)
+Art. 3 al. 3
+Section 2
+Art. 7 al. 2, c)
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 3
+Section 3
+Art. 9a
+Art. 9b
+Art. 9c
+Art. 9d
+Section 4
+
+Type de
+modification
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+Adoption
 28.04.2020
 03.12.2024
 03.12.2024
@@ -488,16 +563,31 @@ Adoption
 03.12.2024
 03.12.2024
 03.12.2024
+03.12.2024
+03.12.2024
+03.12.2024
 
-7
+8
 
-2011_140
-2024_101
-2024_101
-2024_101
-2024_101
-2024_101
-2015_055
+Entrée en
+vigueur
+01.05.2020
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.06.2026
+01.06.2026
+01.06.2026
+01.06.2026
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+Source (ROF depuis 2002)
 2020_046
 2024_101
 2024_101
@@ -510,35 +600,6 @@ Adoption
 2024_101
 2024_101
 2024_101
-
-122.0.14
-
-Identité visuelle de l'Etat de Fribourg – O
-Elément touché
-Art. 9c
-Art. 9d
-Section 4
-
-Type de
-modification
-introduit
-introduit
-introduit
-
-Adoption
-03.12.2024
-03.12.2024
-03.12.2024
-
-8
-
-Entrée en
-vigueur
-01.01.2025
-01.01.2025
-01.01.2025
-
-Source (ROF depuis 2002)
 2024_101
 2024_101
 2024_101

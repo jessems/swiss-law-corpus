@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.14"
 title: "Verordnung über das Corporate Design des Staates Freiburg"
 lang: "de"
-version: "2026-06-01"
-source: "https://www.lexfind.ch/tolv/260455/de"
+version: "2026-10-01"
+source: "https://www.lexfind.ch/tolv/262915/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6346"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.14
 Verordnung über das Corporate Design des Staates
 Freiburg (CDV)
-vom 06.12.2011 (Fassung in Kraft getreten am 01.06.2026)
+vom 06.12.2011 (Fassung in Kraft getreten am 01.10.2026)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 70 des Gesetzes vom 16. Oktober 2001 über die Organisation des Staatsrats und der Verwaltung (SVOG);
@@ -52,28 +52,30 @@ b) das Interprofessionelle Weiterbildungszentrum;
 Corporate Design des Staates Freiburg – V
 
 c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
-m)
 
-das Museum für Kunst und Geschichte;
+die folgenden Kulturinstitutionen des Staates:
+1.
+die Kantons- und Universitätsbibliothek;
+2.
+das Konservatorium;
+3.
+das Museum für Kunst, Archäologie und Geschichte;
+4.
 das Naturhistorische Museum;
-die Kantonale Sozialversicherungsanstalt;
+d) …
+e) die Kantonale Sozialversicherungsanstalt;
+f)
 das freiburger spital;
-das Freiburger Netz für die Pflege im Bereich psychische Gesundheit;
-das Amt für Strassenverkehr und Schifffahrt;
+g) das Freiburger Netz für die Pflege im Bereich psychische Gesundheit;
+h) das Amt für Strassenverkehr und Schifffahrt;
+i)
 die Kantonale Gebäudeversicherung;
+j)
 die Nutztierversicherungsanstalt;
-die Pensionskasse des Staatspersonals;
+k) die Pensionskasse des Staatspersonals;
+l)
 die Kantonale Anstalt für die aktive Bodenpolitik;
-das Amt für Sport, nur im Rahmen der Aktivitäten des Campus
+m) das Amt für Sport, nur im Rahmen der Aktivitäten des Campus
 Schwarzsee/Lac-Noir, der ihm unterstellt ist.
 2
 Diese Einheiten sind jedoch verpflichtet, bei den Gegenständen nach Artikel
@@ -99,7 +101,6 @@ Dokumente der Bürotechnik, Veröffentlichungen und andere Drucksachen,
 Mitteilungen und Stellenausschreibungen, Websites und elektronische
 Schnittstellen für die Öffentlichkeit, Produkte aus Informatik-Anwendungen
 und aus Datenbanken, Aufschriften und damit zusammenhängende Produkte.
-
 2
 
 122.0.14
@@ -289,6 +290,12 @@ Beschluss
 26.05.2026
 26.05.2026
 26.05.2026
+27.10.2026
+27.10.2026
+27.10.2026
+27.10.2026
+27.10.2026
+27.10.2026
 
 Berührtes Element
 Erlass
@@ -313,6 +320,12 @@ Art. 7 Abs. 2, c)
 Art. 8 Abs. 1
 Art. 8 Abs. 2
 Art. 8 Abs. 3
+Art. 3 Abs. 1, c)
+Art. 3 Abs. 1, c), 1.
+Art. 3 Abs. 1, c), 2.
+Art. 3 Abs. 1, c), 3.
+Art. 3 Abs. 1, c), 4.
+Art. 3 Abs. 1, d)
 
 Änderungstyp
 Grunderlass
@@ -337,6 +350,12 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 
 Inkrafttreten
 01.01.2012
@@ -361,6 +380,12 @@ Inkrafttreten
 01.06.2026
 01.06.2026
 01.06.2026
+01.10.2026
+01.10.2026
+01.10.2026
+01.10.2026
+01.10.2026
+01.10.2026
 
 Quelle (ASF seit 2002)
 2011_140
@@ -385,6 +410,12 @@ Quelle (ASF seit 2002)
 2026_039
 2026_039
 2026_039
+2026_080
+2026_080
+2026_080
+2026_080
+2026_080
+2026_080
 
 Inkrafttreten
 01.01.2012
@@ -394,19 +425,13 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.07.2015
+01.10.2026
+01.10.2026
+01.10.2026
+01.10.2026
+01.10.2026
+01.10.2026
 01.05.2020
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.06.2026
-01.06.2026
-01.06.2026
-01.06.2026
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
 01.01.2025
 
 Quelle (ASF seit 2002)
@@ -417,19 +442,13 @@ Quelle (ASF seit 2002)
 2024_101
 2024_101
 2015_055
+2026_080
+2026_080
+2026_080
+2026_080
+2026_080
+2026_080
 2020_046
-2024_101
-2024_101
-2024_101
-2024_101
-2026_039
-2026_039
-2026_039
-2026_039
-2024_101
-2024_101
-2024_101
-2024_101
 2024_101
 
 Änderungstabelle – Nach Artikel
@@ -441,20 +460,14 @@ Art. 2 Abs. 2
 Art. 2 Abs. 2, a)
 Art. 2 Abs. 2, b)
 Art. 3
+Art. 3 Abs. 1, c)
+Art. 3 Abs. 1, c), 1.
+Art. 3 Abs. 1, c), 2.
+Art. 3 Abs. 1, c), 3.
+Art. 3 Abs. 1, c), 4.
+Art. 3 Abs. 1, d)
 Art. 3 Abs. 1, e)
 Art. 3 Abs. 1, l)
-Art. 3 Abs. 1, m)
-Art. 3 Abs. 3
-Abschnitt 2
-Art. 7 Abs. 2, c)
-Art. 8 Abs. 1
-Art. 8 Abs. 2
-Art. 8 Abs. 3
-Abschnitt 3
-Art. 9a
-Art. 9b
-Art. 9c
-Art. 9d
 
 Änderungstyp
 Grunderlass
@@ -469,14 +482,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 
 Beschluss
@@ -487,19 +494,13 @@ Beschluss
 03.12.2024
 03.12.2024
 16.06.2015
+27.10.2026
+27.10.2026
+27.10.2026
+27.10.2026
+27.10.2026
+27.10.2026
 28.04.2020
-03.12.2024
-03.12.2024
-03.12.2024
-03.12.2024
-26.05.2026
-26.05.2026
-26.05.2026
-26.05.2026
-03.12.2024
-03.12.2024
-03.12.2024
-03.12.2024
 03.12.2024
 
 7
@@ -508,18 +509,80 @@ Beschluss
 
 Corporate Design des Staates Freiburg – V
 Berührtes Element
+Art. 3 Abs. 1, m)
+Art. 3 Abs. 3
+Abschnitt 2
+Art. 7 Abs. 2, c)
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Abschnitt 3
+Art. 9a
+Art. 9b
+Art. 9c
+Art. 9d
 Abschnitt 4
 
 Änderungstyp
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Beschluss
+03.12.2024
+03.12.2024
+03.12.2024
+26.05.2026
+26.05.2026
+26.05.2026
+26.05.2026
+03.12.2024
+03.12.2024
+03.12.2024
+03.12.2024
+03.12.2024
 03.12.2024
 
 8
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2025
+01.01.2025
+01.01.2025
+01.06.2026
+01.06.2026
+01.06.2026
+01.06.2026
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+Quelle (ASF seit 2002)
+2024_101
+2024_101
+2024_101
+2026_039
+2026_039
+2026_039
+2026_039
+2024_101
+2024_101
+2024_101
+2024_101
+2024_101
 2024_101
 
 Corporate Design des Staates Freiburg – V
