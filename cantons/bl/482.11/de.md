@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "482.11"
 title: "Verordnung zum Gesetz über Beiträge an Fahrdienste für mobilitätseingeschränkte Personen"
 lang: "de"
-version: "2024-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/482.11/versions/3829/show_as_json"
+version: "2026-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/482.11/versions/4520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34467"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über Beiträge an Fahrdienste für mobilitätseingesch
 
 (Vo Fahrdienstgesetz)
 
-Vom 05.12.2023 (Stand 01.01.2024)
+Vom 05.12.2023 (Stand 01.10.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -51,12 +51,12 @@ beschliesst:
 
 |  | Anrechenbares Einkommen |  |
 |---|---|---|
-| a. | CHF 104'000.– | 1. Personen im erwerbsfähigen Alter; \* |
+| a. | CHF 80'000.– \* | 1. Personen im erwerbsfähigen Alter; \* |
 |  |  | 2. Elternteile mit behinderten Kindern |
-| b. | CHF 130'000.– | 1. Ehepaare im erwerbsfähigen Alter; \* |
+| b. | CHF 100'000.– \* | 1. Ehepaare im erwerbsfähigen Alter; \* |
 |  |  | 2. Elternteile mit behinderten Kindern |
-| c. | CHF 65'000.– | 1. Personen im AHV-Alter; |
-| d. | CHF 77'000.– | 1. Ehepaare im AHV-Alter. |
+| c. | CHF 50'000.– \* | 1. Personen im AHV-Alter; |
+| d. | CHF 59'000.– \* | 1. Ehepaare im AHV-Alter. |
 
 <sup>6</sup> Für die Prüfung der Anspruchsberechtigung bei mobilitätseingeschränkten Personen mit ständigem Aufenthalt im Kanton Basel-Landschaft und zivilrechtlichem Wohnsitz ausserhalb des Kantons Basel-Landschaft, die in Heimen leben, welche vom Kanton gemäss dem Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) vom 6. Oktober 2006[^4] anerkannt sind oder die Bewohnerinnen und Bewohner von Alters- und Pflegeheimen gemäss Pflegeheimliste des Kantons Basel-Landschaft sind, werden die Bestimmungen analog angewendet.
 
@@ -97,12 +97,20 @@ GS 2023.092
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 05.12.2023 | 01.01.2024 | Erlass | Erstfassung | GS 2023.092 |
+| 16.06.2026 | 01.10.2026 | § 2 Abs. 5, Tabelle, "a." / "Anrechenbares Einkommen" | geändert | 2026.045 |
+| 16.06.2026 | 01.10.2026 | § 2 Abs. 5, Tabelle, "b." / "Anrechenbares Einkommen" | geändert | 2026.045 |
+| 16.06.2026 | 01.10.2026 | § 2 Abs. 5, Tabelle, "c." / "Anrechenbares Einkommen" | geändert | 2026.045 |
+| 16.06.2026 | 01.10.2026 | § 2 Abs. 5, Tabelle, "d." / "Anrechenbares Einkommen" | geändert | 2026.045 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 05.12.2023 | 01.01.2024 | Erstfassung | GS 2023.092 |
+| § 2 Abs. 5, Tabelle, "a." / "Anrechenbares Einkommen" | 16.06.2026 | 01.10.2026 | geändert | 2026.045 |
+| § 2 Abs. 5, Tabelle, "b." / "Anrechenbares Einkommen" | 16.06.2026 | 01.10.2026 | geändert | 2026.045 |
+| § 2 Abs. 5, Tabelle, "c." / "Anrechenbares Einkommen" | 16.06.2026 | 01.10.2026 | geändert | 2026.045 |
+| § 2 Abs. 5, Tabelle, "d." / "Anrechenbares Einkommen" | 16.06.2026 | 01.10.2026 | geändert | 2026.045 |
 
 [^1]: SGS 100
 [^2]: SGS 482
