@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/686"
 title: "Ordinanza del 17 ottobre 2007 sul registro di commercio (ORC)"
 short: "ORC"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2007-686-20250101-it-xml-6.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2007-686-20261001-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sul registro di commercio
 
 (ORC)
 
-del 17 ottobre 2007 (Stato 1° gennaio 2025)
+del 17 ottobre 2007 (Stato 1° ottobre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -144,7 +144,8 @@ Non soggiacciono alla pubblicità del registro di commercio secondo l’articolo
 - c. le copie dei documenti d’identità;
 - d. i documenti di cui all’articolo 62 capoverso 2;
 - e. le comunicazioni e i documenti allestiti e trasmessi nell’ambito dell’esame delle interdizioni di esercitare un’attività secondo l’articolo 928*a* capoversi 2<sup>bis</sup>–2<sup>quater</sup> CO;
-- f. i documenti di cui all’articolo 65*a* capoverso 1.
+- f. i documenti di cui all’articolo 65*a* capoverso 1;
+- g.[^12] gli annunci effettuati secondo la legge del 26 settembre 2025[^13] sulla trasparenza delle persone giuridiche.
 
 ###### Art. 11 Consultazione ed estratti
 
@@ -157,25 +158,25 @@ Su domanda, gli uffici del registro di commercio autorizzano la consultazione de
 
 <sup>2</sup> Un estratto può essere rilasciato prima della pubblicazione dell’iscrizione nel Foglio ufficiale svizzero di commercio soltanto se tale iscrizione è già stata approvata dall’UFRC.
 
-<sup>3</sup> ...[^12]
+<sup>3</sup> ...[^14]
 
-<sup>4</sup> ...[^13]
+<sup>4</sup> ...[^15]
 
 <sup>5</sup> L’UFRC provvede mediante una direttiva a una struttura e una presentazione unitarie degli estratti. Permette ai Cantoni l’uso degli stemmi e dei simboli cantonali. Può emanare prescrizioni riguardanti la sicurezza degli estratti.
 
 <sup>6</sup> L’ufficio del registro di commercio attesta su domanda che un determinato ente giuridico non è iscritto nel registro.
 
-<sup>7</sup> All’allestimento degli estratti, delle copie di notificazioni e di documenti giustificativi e delle attestazioni in forma elettronica nonché all’allestimento delle copie cartacee di documenti elettronici si applica l’ordinanza dell’8 dicembre 2017[^14] sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (OAPuE).[^15]
+<sup>7</sup> All’allestimento degli estratti, delle copie di notificazioni e di documenti giustificativi e delle attestazioni in forma elettronica nonché all’allestimento delle copie cartacee di documenti elettronici si applica l’ordinanza dell’8 dicembre 2017[^16] sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (OAPuE).[^17]
 
-###### Art. 12[^16] Offerta elettronica
+###### Art. 12[^18] Offerta elettronica
 
 Gli statuti, gli atti di fondazione, gli altri documenti giustificativi e le notificazioni, resi gratuitamente accessibili in Internet non devono essere legalizzati dall’ufficio del registro di commercio.
 
-## Capitolo 5:[^17] Autenticazioni da parte dell’ufficio del registro di commercio
+## Capitolo 5:[^19] Autenticazioni da parte dell’ufficio del registro di commercio
 
-###### Art. 12a[^18]
+###### Art. 12a[^20]
 
-<sup>1</sup> L’ufficio del registro di commercio è autorizzato ad allestire copie cartacee autenticate o copie elettroniche autenticate secondo l’OAPuE[^19] di notificazioni, documenti giustificativi e altri documenti nonché di firme in forma cartacea o elettronica.
+<sup>1</sup> L’ufficio del registro di commercio è autorizzato ad allestire copie cartacee autenticate o copie elettroniche autenticate secondo l’OAPuE[^21] di notificazioni, documenti giustificativi e altri documenti nonché di firme in forma cartacea o elettronica.
 
 <sup>2</sup>
 
@@ -186,30 +187,30 @@ L’ufficio del registro di commercio indica sulla copia cartacea autenticata:
 
 <sup>3</sup> All’allestimento di autenticazioni elettroniche e all’allestimento di copie cartacee autenticate di documenti elettronici si applica l’OAPuE.
 
-## Capitolo 6:[^20] Comunicazione elettronica
+## Capitolo 6:[^22] Comunicazione elettronica
 
 ###### Art. 12b Ammissibilità degli atti scritti elettronici e diritto applicabile
 
-Se non disposto diversamente dalla presente ordinanza, alla comunicazione elettronica per il registro di commercio si applicano le disposizioni degli articoli 130 capoverso 2 e 143 capoverso 2 del Codice di procedura civile[^21] (CPC) e dell’ordinanza del 18 giugno 2010[^22] sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure d’esecuzione e fallimento.
+Se non disposto diversamente dalla presente ordinanza, alla comunicazione elettronica per il registro di commercio si applicano le disposizioni degli articoli 130 capoverso 2 e 143 capoverso 2 del Codice di procedura civile[^23] (CPC) e dell’ordinanza del 18 giugno 2010[^24] sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure d’esecuzione e fallimento.
 
 ###### Art. 12c Trasmissione
 
 <sup>1</sup>
 
-Gli atti scritti elettronici possono essere fatti pervenire agli uffici del registro di commercio mediate piattaforme di trasmissione come previsto dagli articoli 2 e 4 dell’ordinanza del 18 giugno 2010[^23] sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure di esecuzione e fallimento oppure mediante le pagine Internet della Confederazione o dei Cantoni, se queste ultime:
+Gli atti scritti elettronici possono essere fatti pervenire agli uffici del registro di commercio mediate piattaforme di trasmissione come previsto dagli articoli 2 e 4 dell’ordinanza del 18 giugno 2010[^25] sulla comunicazione per via elettronica nell’ambito di procedimenti civili e penali nonché di procedure di esecuzione e fallimento oppure mediante le pagine Internet della Confederazione o dei Cantoni, se queste ultime:
 
 - a. garantiscono la riservatezza (criptaggio) dei dati; e
-- b.[^24] rilasciano una ricevuta munita di sigillo elettronico regolamentato e di una marca temporale elettronica ai sensi dell’articolo 2 lettere d e i FiEle[^25]*.*
+- b.[^26] rilasciano una ricevuta munita di sigillo elettronico regolamentato e di una marca temporale elettronica ai sensi dell’articolo 2 lettere d e i FiEle[^27]*.*
 
-<sup>2</sup> L’UFRC può disciplinare lo svolgimento e l’automazione della comunicazione elettronica, segnatamente in riferimento a moduli, formato delle banche dati, struttura dei dati, processi operativi e procedure di trasmissione alternative.[^26]
+<sup>2</sup> L’UFRC può disciplinare lo svolgimento e l’automazione della comunicazione elettronica, segnatamente in riferimento a moduli, formato delle banche dati, struttura dei dati, processi operativi e procedure di trasmissione alternative.[^28]
 
-###### Art. 12d[^27]
+###### Art. 12d[^29]
 
 ###### Art. 12e Estratti elettronici
 
 Le disposizioni di questo capitolo si applicano per analogia alla consegna di estratti elettronici autenticati dal registro giornaliero o dal registro principale.
 
-## Capitolo 7:[^28] Banche dati centrali
+## Capitolo 7:[^30] Banche dati centrali
 
 ###### Art. 13 Ricerche su ditte e nomi
 
@@ -236,7 +237,7 @@ Il DFGP determina:
 
 <sup>1</sup> L’UFRC è responsabile della concessione dei diritti di registrazione e di trattamento dei dati nella banca dati centrale delle persone e della protezione e la sicurezza dei dati di questa banca dati.
 
-<sup>1bis</sup> Provvede affinché, in caso di singole consultazioni in Internet, si possano effettuare ricerche nella banca dati centrale delle persone, in particolare sulla base di nomi o di numeri personali non significanti.[^29]
+<sup>1bis</sup> Provvede affinché, in caso di singole consultazioni in Internet, si possano effettuare ricerche nella banca dati centrale delle persone, in particolare sulla base di nomi o di numeri personali non significanti.[^31]
 
 <sup>2</sup> Gli uffici del registro di commercio sono responsabili in particolare della registrazione e del trattamento tecnicamente qualificati e corretti dei dati e provvedono all’allineamento dei dati del registro cantonale con quelli di altri registri pubblici.
 
@@ -244,9 +245,9 @@ Il DFGP determina:
 
 ## Capitolo 1: Notificazione e documenti giustificativi
 
-### Sezione 1: Notificazione[^30]
+### Sezione 1: Notificazione[^32]
 
-###### Art. 15[^31]
+###### Art. 15[^33]
 
 ###### Art. 16 Contenuto, forma e lingua
 
@@ -254,11 +255,11 @@ Il DFGP determina:
 
 <sup>2</sup> La notificazione può essere presentata in forma scritta o elettronica.
 
-<sup>3</sup> Le notificazioni elettroniche devono essere conformi alle disposizioni degli articoli 12*b* e 12*c*.[^32]
+<sup>3</sup> Le notificazioni elettroniche devono essere conformi alle disposizioni degli articoli 12*b* e 12*c*.[^34]
 
 <sup>4</sup> Le notificazioni devono essere allestite in una lingua ufficiale del Cantone nel quale è effettuata l’iscrizione.
 
-###### Art. 17[^33] Persone che notificano l’iscrizione
+###### Art. 17[^35] Persone che notificano l’iscrizione
 
 <sup>1</sup>
 
@@ -281,7 +282,7 @@ Le seguenti iscrizioni possono inoltre essere notificate dalle persone interessa
 
 <sup>4</sup> Qualora gli eredi siano tenuti a notificare un’iscrizione, gli esecutori testamentari o i liquidatori dell’eredità possono procedere alla notificazione in loro vece.
 
-###### Art. 18[^34] Firma
+###### Art. 18[^36] Firma
 
 <sup>1</sup> Laddove la legislazione non disponga altrimenti, la notificazione deve essere firmata dalle persone di cui all’articolo 17.
 
@@ -289,29 +290,29 @@ Le seguenti iscrizioni possono inoltre essere notificate dalle persone interessa
 
 <sup>3</sup> Se firmano la notificazione presso l’ufficio del registro di commercio, le persone che notificano l’iscrizione devono attestare la loro identità mediante passaporto, carta d’identità o carta di soggiorno svizzera validi.
 
-<sup>4</sup> Le notificazioni elettroniche devono essere munite di una firma elettronica qualificata con marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e e j FiEle[^35]. Fatto salvo l’articolo 21, non devono essere depositate le firme autografe delle persone che sottoscrivono la notificazione.
+<sup>4</sup> Le notificazioni elettroniche devono essere munite di una firma elettronica qualificata con marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e e j FiEle[^37]. Fatto salvo l’articolo 21, non devono essere depositate le firme autografe delle persone che sottoscrivono la notificazione.
 
 ###### Art. 19 Iscrizione fondata su una sentenza o una decisione
 
-<sup>1</sup> Il tribunale o l’autorità che ordina l’iscrizione di fatti nel registro di commercio trasmette all’ufficio del registro di commercio la pertinente sentenza o decisione. La sentenza o la decisione può essere trasmessa soltanto dopo che è diventata esecutiva. È fatto salvo l’articolo 176 capoverso 1 della legge federale dell’11 aprile 1889[^36] sulla esecuzione e sul fallimento (LEF).
+<sup>1</sup> Il tribunale o l’autorità che ordina l’iscrizione di fatti nel registro di commercio trasmette all’ufficio del registro di commercio la pertinente sentenza o decisione. La sentenza o la decisione può essere trasmessa soltanto dopo che è diventata esecutiva. È fatto salvo l’articolo 176 capoverso 1 della legge federale dell’11 aprile 1889[^38] sulla esecuzione e sul fallimento (LEF).
 
 <sup>2</sup> L’ufficio del registro di commercio procede senza indugio all’iscrizione.
 
 <sup>3</sup> Se il dispositivo della sentenza o della decisione contiene disposizioni poco chiare o incomplete riguardanti i fatti da iscrivere, l’ufficio del registro di commercio chiede all’autorità competente di fornire chiarimenti scritti.
 
-<sup>3bis</sup> Se l’interdizione di esercitare un’attività figurante nell’estratto 3 per autorità (art. 39 della legge del 17 giugno 2016[^37] sul casellario giudiziale) è poco chiara, l’UFRC può chiedere al tribunale, nell’ambito dell’esame di cui all’articolo 928*a* capoverso 2<sup>bis</sup> CO, chiarimenti scritti.[^38]
+<sup>3bis</sup> Se l’interdizione di esercitare un’attività figurante nell’estratto 3 per autorità (art. 39 della legge del 17 giugno 2016[^39] sul casellario giudiziale) è poco chiara, l’UFRC può chiedere al tribunale, nell’ambito dell’esame di cui all’articolo 928*a* capoverso 2<sup>bis</sup> CO, chiarimenti scritti.[^40]
 
 <sup>4</sup> È fatta salva l’approvazione dell’iscrizione da parte dell’UFRC.
 
-### Sezione 2: Documenti giustificativi[^39]
+### Sezione 2: Documenti giustificativi[^41]
 
-###### Art. 20[^40] Contenuto, forma e lingua
+###### Art. 20[^42] Contenuto, forma e lingua
 
 <sup>1</sup> I documenti giustificativi sono prodotti in forma originale o in forma di copia autenticata cartacea o elettronica.
 
-<sup>2</sup> I documenti giustificativi devono essere firmati in modo conforme alla legge. I documenti giustificativi in forma elettronica devono recare una firma elettronica qualificata corredata di una marca temporale elettronica qualificata ai sensi dell’articolo 2 lettera e j FiEle[^41].
+<sup>2</sup> I documenti giustificativi devono essere firmati in modo conforme alla legge. I documenti giustificativi in forma elettronica devono recare una firma elettronica qualificata corredata di una marca temporale elettronica qualificata ai sensi dell’articolo 2 lettera e j FiEle[^43].
 
-<sup>3</sup> Atti pubblici in forma elettronica e autenticazioni elettroniche nonché copie cartacee di documenti elettronici devono essere conformi ai requisiti dell’OAPuE[^42].
+<sup>3</sup> Atti pubblici in forma elettronica e autenticazioni elettroniche nonché copie cartacee di documenti elettronici devono essere conformi ai requisiti dell’OAPuE[^44].
 
 <sup>4</sup> Se i documenti giustificativi sono prodotti in una lingua che non è la lingua ufficiale del Cantone, l’ufficio del registro di commercio può esigere una traduzione purché sia necessario per l’esame o la consultazione da parte di terzi. Se necessario può designare il traduttore. In questo caso la traduzione funge anche da documento giustificativo.
 
@@ -326,11 +327,11 @@ Una persona autorizzata a firmare che è notificata per l’iscrizione nel regis
   consegnando la propria firma autografa come documento giustificativo all’ufficio del registro di commercio:
   - 1. su carta, autenticata da un pubblico ufficiale,
   - 2. digitalizzata e autenticata da un pubblico ufficiale, o
-  - 3. digitalizzata e attestata dalla persona stessa.[^43]
+  - 3. digitalizzata e attestata dalla persona stessa.[^45]
 
-<sup>2</sup> Se firma presso l’ufficio del registro di commercio, deve comprovare la sua identità mediante passaporto, carta d’identità o carta di soggiorno svizzera validi. L’ufficio del registro di commercio legalizza la firma.[^44]
+<sup>2</sup> Se firma presso l’ufficio del registro di commercio, deve comprovare la sua identità mediante passaporto, carta d’identità o carta di soggiorno svizzera validi. L’ufficio del registro di commercio legalizza la firma.[^46]
 
-<sup>3</sup> Per attestare essa stessa la firma digitalizzata, la persona autorizzata a firmare vi appone una dichiarazione in cui riconosce la firma come sua e una firma elettronica qualificata con marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e e j FiEle[^45].[^46]
+<sup>3</sup> Per attestare essa stessa la firma digitalizzata, la persona autorizzata a firmare vi appone una dichiarazione in cui riconosce la firma come sua e una firma elettronica qualificata con marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e e j FiEle[^47].[^48]
 
 ###### Art. 22 Statuto e atto di fondazione
 
@@ -363,9 +364,9 @@ I seguenti documenti devono essere legalizzati da un pubblico ufficiale:
   - 4. società cooperative,
   - 5. società di investimento a capitale fisso,
   - 6. società di investimento a capitale variabile;
-- b. atti di fondazione.[^47]
+- b. atti di fondazione.[^49]
 
-<sup>5</sup> Gli statuti delle associazioni devono essere firmati da un membro della direzione.[^48]
+<sup>5</sup> Gli statuti delle associazioni devono essere firmati da un membro della direzione.[^50]
 
 ###### Art. 23 Verbali concernenti le deliberazioni
 
@@ -377,11 +378,11 @@ I seguenti documenti devono essere legalizzati da un pubblico ufficiale:
 
 ###### Art. 24 Esistenza di enti giuridici
 
-<sup>1</sup> Se un fatto da iscrivere si riferisce a un ente giuridico iscritto nel registro di commercio svizzero, non è necessario documentarne l’esistenza. L’ufficio del registro di commercio, competente per l’iscrizione di tale fatto, verifica l’esistenza dell’ente giuridico consultando la banca dati cantonale del registro di commercio.[^49]
+<sup>1</sup> Se un fatto da iscrivere si riferisce a un ente giuridico iscritto nel registro di commercio svizzero, non è necessario documentarne l’esistenza. L’ufficio del registro di commercio, competente per l’iscrizione di tale fatto, verifica l’esistenza dell’ente giuridico consultando la banca dati cantonale del registro di commercio.[^51]
 
 <sup>2</sup> L’esistenza di un ente giuridico che non è iscritto nel registro di commercio svizzero è documentata mediante un estratto attuale autenticato del registro di commercio estero o mediante un documento equivalente.
 
-###### Art. 24a[^50] Identificazione di persone fisiche
+###### Art. 24a[^52] Identificazione di persone fisiche
 
 <sup>1</sup> L’identità delle persone fisiche iscritte nel registro di commercio deve essere verificata mediante passaporto, carta di identità o carta di soggiorno svizzera validi oppure mediante una copia di uno di questi documenti. Ai fini della raccolta dei dati necessari a identificare la persona indicati nell’articolo 24*b*, l’ufficio del registro di commercio può allestire una copia del documento presentato.
 
@@ -389,7 +390,7 @@ I seguenti documenti devono essere legalizzati da un pubblico ufficiale:
 
 <sup>3</sup> Eventuali copie dei documenti di identità sono archiviate con la corrispondenza. Possono essere distrutte non appena l’iscrizione della persona fisica nel registro giornaliero è giuridicamente efficace.
 
-###### Art. 24b[^51] Dati per l’identificazione
+###### Art. 24b[^53] Dati per l’identificazione
 
 <sup>1</sup>
 
@@ -409,7 +410,7 @@ Nel registro di commercio sono inoltre iscritti i seguenti dati:
 
 - a. eventuali nomi usuali, vezzeggiativi, nomi d’arte, cognomi d’affinità, nomi ricevuti in seno a un ordine religioso o cognomi dell’unione domestica registrata;
 - b. il Comune politico del luogo di domicilio o, in caso di domicilio all’estero, la località e lo Stato;
-- c. se del caso, il numero personale già assegnato e non significante della banca dati centrale delle persone.[^52]
+- c. se del caso, il numero personale già assegnato e non significante della banca dati centrale delle persone.[^54]
 
 <sup>3</sup> La pubblicità di questi dati è retta dall’articolo 119 capoverso 1.
 
@@ -421,18 +422,18 @@ Nel registro di commercio sono inoltre iscritti i seguenti dati:
 
 ## Capitolo 2: Principi concernenti l’iscrizione
 
-###### Art. 26[^53] Termine
+###### Art. 26[^55] Termine
 
 Se per l’iscrizione nel registro di commercio è previsto un termine, quest’ultimo è reputato osservato se la notificazione e i documenti giustificativi richiesti sono conformi ai requisiti legali e:
 
 - a. sono consegnati all’ufficio del registro di commercio o, all’indirizzo di questo, alla Posta Svizzera entro l’ultimo giorno del termine previsto; o
 - b. è stato confermato al mittente che la notificazione elettronica e i documenti giustificativi in forma elettronica necessari sono stati ricevuti entro l’ultimo giorno del termine previsto.
 
-###### Art. 27[^54] Rettificazione
+###### Art. 27[^56] Rettificazione
 
 L’ufficio del registro di commercio rettifica, su domanda o d’ufficio, i propri errori di redazione e di trascrizione. La rettificazione deve essere designata come tale e figurare nel registro giornaliero.
 
-###### Art. 28[^55] Complemento
+###### Art. 28[^57] Complemento
 
 Su domanda o d’ufficio, l’ufficio del registro di commercio iscrive a posteriori i fatti notificati e documentati che non ha iscritto per errore. Il complemento deve essere designato come tale e figurare nel registro giornaliero.
 
@@ -440,9 +441,9 @@ Su domanda o d’ufficio, l’ufficio del registro di commercio iscrive a poster
 
 L’iscrizione nel registro di commercio è effettuata nella lingua della notificazione secondo l’articolo 16 capoverso 4. Se la notificazione è fatta in romancio, l’iscrizione è effettuata anche in tedesco o italiano.
 
-###### Art. 29a[^56] Set di caratteri
+###### Art. 29a[^58] Set di caratteri
 
-Le iscrizioni nel registro di commercio sono effettuate con il set di caratteri ISO 8859-15[^57].
+Le iscrizioni nel registro di commercio sono effettuate con il set di caratteri ISO 8859-15[^59].
 
 ###### Art. 30 Iscrizione su richiesta di ulteriori fatti
 
@@ -481,11 +482,11 @@ Gli uffici cantonali del registro di commercio trasmettono elettronicamente le l
 
 <sup>4</sup> Se nega definitivamente l’approvazione dell’iscrizione, l’UFRC emana una decisione impugnabile.
 
-###### Art. 34[^58] Informazione sull’approvazione
+###### Art. 34[^60] Informazione sull’approvazione
 
 L’ufficio cantonale del registro di commercio informa su richiesta le persone che hanno presentato una notificazione non appena l’iscrizione è approvata dall’UFRC. Precisa che l’iscrizione acquisisce validità soltanto con la pubblicazione elettronica nel Foglio ufficiale svizzero di commercio.
 
-###### Art. 35[^59] Pubblicazione
+###### Art. 35[^61] Pubblicazione
 
 <sup>1</sup> Le iscrizioni sono pubblicate in forma elettronica nel Foglio ufficiale svizzero di commercio.
 
@@ -495,7 +496,7 @@ L’ufficio cantonale del registro di commercio informa su richiesta le persone 
 
 ## Capitolo 1: Ditta individuale
 
-###### Art. 36[^60]
+###### Art. 36[^62]
 
 ###### Art. 37 Notificazione e documenti giustificativi
 
@@ -506,13 +507,13 @@ Con la notificazione per l’iscrizione di una ditta individuale occorre fornire
 - a. i fatti da iscrivere non risultano dalla notificazione;
 - b. è necessario in virtù di altre disposizioni.
 
-<sup>2</sup> Se è già stato attribuito all’impresa individuale, il numero d’identificazione delle imprese deve essere indicato nella notificazione.[^61]
+<sup>2</sup> Se è già stato attribuito all’impresa individuale, il numero d’identificazione delle imprese deve essere indicato nella notificazione.[^63]
 
 ###### Art. 38 Contenuto dell’iscrizione
 
 L’iscrizione nel registro di commercio delle ditte individuali contiene le indicazioni seguenti:
 
-- a. la ditta e il numero d’identificazione delle imprese[^62];
+- a. la ditta e il numero d’identificazione delle imprese[^64];
 - b. la sede e il domicilio legale;
 - c. la forma giuridica;
 - d. lo scopo;
@@ -523,11 +524,11 @@ L’iscrizione nel registro di commercio delle ditte individuali contiene le ind
 
 <sup>1</sup> Se cessa l’attività aziendale o la trasferisce a un’altra persona o a un altro ente giuridico, il titolare di una ditta individuale deve notificare la cancellazione della ditta individuale.
 
-<sup>2</sup> Se il titolare di una ditta individuale è deceduto, uno degli eredi deve notificare, per l’iscrizione, la cancellazione.[^63]
+<sup>2</sup> Se il titolare di una ditta individuale è deceduto, uno degli eredi deve notificare, per l’iscrizione, la cancellazione.[^65]
 
 <sup>3</sup> Oltre alla cancellazione, nel registro di commercio deve essere iscritto anche il motivo della cancellazione.
 
-<sup>4</sup> Se nei casi di cui ai capoversi 1 e 2 l’attività aziendale prosegue e le condizioni di cui all’articolo 931 capoverso 1 CO sono soddisfatte, il nuovo titolare è obbligato a notificare l’impresa. A quest’ultima è assegnato un nuovo numero di identificazione delle imprese.[^64]
+<sup>4</sup> Se nei casi di cui ai capoversi 1 e 2 l’attività aziendale prosegue e le condizioni di cui all’articolo 931 capoverso 1 CO sono soddisfatte, il nuovo titolare è obbligato a notificare l’impresa. A quest’ultima è assegnato un nuovo numero di identificazione delle imprese.[^66]
 
 ## Capitolo 2: Società in nome collettivo o in accomandita
 
@@ -540,7 +541,7 @@ Con la notificazione per l’iscrizione di una società in nome collettivo o in 
 - a. i fatti da iscrivere non risultano dalla notificazione;
 - b. è necessario in virtù di altre disposizioni.
 
-<sup>2</sup> Se è già stato attribuito alla società in nome collettivo o in accomandita, il numero di identificazione delle imprese deve essere indicato nella notificazione.[^65]
+<sup>2</sup> Se è già stato attribuito alla società in nome collettivo o in accomandita, il numero di identificazione delle imprese deve essere indicato nella notificazione.[^67]
 
 ###### Art. 41 Contenuto dell’iscrizione
 
@@ -583,7 +584,7 @@ L’iscrizione nel registro di commercio delle società in accomandita contiene 
 In caso di scioglimento della società l’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 
 - a. il fatto che la società è stata sciolta;
-- b.[^66] la ditta con la menzione «in liquidazione» o «in liq.»;
+- b.[^68] la ditta con la menzione «in liquidazione» o «in liq.»;
 - c. i liquidatori.
 
 <sup>4</sup> Terminata la liquidazione, i liquidatori sono tenuti a notificare la cancellazione della società (art. 589 CO).
@@ -607,17 +608,17 @@ Con la notificazione della costituzione di una società anonima occorre fornire 
 - e. il verbale della seduta costitutiva del consiglio d’amministrazione con l’elezione del presidente e l’attribuzione del diritto di firma;
 - f. in caso di conferimenti in denaro, un’attestazione in cui figuri presso quale banca sono stati depositati i conferimenti, sempreché la banca non sia menzionata nell’atto pubblico;
 - g. nel caso di cui all’articolo 117 capoverso 3, la dichiarazione del domiciliatario secondo la quale egli concede alla società un domicilio legale nel luogo di sede di quest’ultima;
-- h.[^67] ...
-- i.[^68] in caso di azioni al portatore: la prova che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della legge federale del 3 ottobre 2008[^69] sui titoli contabili (LTCo).
+- h.[^69] ...
+- i.[^70] in caso di azioni al portatore: la prova che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della legge federale del 3 ottobre 2008[^71] sui titoli contabili (LTCo).
 
 <sup>2</sup> Per le indicazioni già contenute nell’atto costitutivo, non occorre fornire alcun documento giustificativo supplementare.
 
 <sup>3</sup>
 
-In caso di conferimenti in natura, compensazioni di crediti o vantaggi speciali, occorre fornire i documenti giustificativi supplementari seguenti:[^70]
+In caso di conferimenti in natura, compensazioni di crediti o vantaggi speciali, occorre fornire i documenti giustificativi supplementari seguenti:[^72]
 
 - a. i contratti dei conferimenti in natura con gli allegati necessari;
-- b.[^71] ...
+- b.[^73] ...
 - c. la relazione sulla costituzione firmata da tutti i promotori;
 - d. l’attestazione di verifica senza riserve di un’impresa di revisione sotto sorveglianza statale, di un perito revisore abilitato o di un revisore abilitato.
 
@@ -631,10 +632,10 @@ L’atto costitutivo autentico contiene le indicazioni seguenti:
 - d. la dichiarazione di ogni promotore circa il numero di azioni da lui sottoscritte, del loro valore nominale, della specie, della categoria e del prezzo di emissione, con l’impegno incondizionato di effettuare un conferimento corrispondente al prezzo di emissione;
 - e. il fatto che i membri del consiglio d’amministrazione sono stati eletti nonché i loro dati personali;
 - f. il fatto che l’ufficio di revisione è stato eletto o che la società rinuncia a una revisione;
-- g.[^72] l’accertamento dei promotori secondo l’articolo 629 capoverso 2 CO;
+- g.[^74] l’accertamento dei promotori secondo l’articolo 629 capoverso 2 CO;
 - h. la menzione di tutti i documenti giustificativi e l’attestazione del pubblico ufficiale che tali documenti sono stati esibiti a lui stesso e ai promotori;
 - i. le firme dei promotori;
-- j.[^73] se il capitale azionario è costituito in una moneta estera o i conferimenti sono effettuati in una moneta diversa da quella del capitale azionario, i corsi di cambio applicati.
+- j.[^75] se il capitale azionario è costituito in una moneta estera o i conferimenti sono effettuati in una moneta diversa da quella del capitale azionario, i corsi di cambio applicati.
 
 ###### Art. 45 Contenuto dell’iscrizione
 
@@ -649,33 +650,33 @@ L’iscrizione nel registro di commercio delle società anonime contiene le indi
 - e. la data dello statuto;
 - f. se limitata, la durata della società;
 - g. lo scopo;
-- h.[^74] l’entità e la moneta del capitale azionario e dei conferimenti effettuati, nonché il numero, il valore nominale e la specie delle azioni;
+- h.[^76] l’entità e la moneta del capitale azionario e dei conferimenti effettuati, nonché il numero, il valore nominale e la specie delle azioni;
 - i. se del caso, le azioni con diritto di voto privilegiato;
-- j.[^75] se è emesso un capitale di partecipazione, l’entità e la moneta di tale capitale di partecipazione e dei conferimenti effettuati nonché il numero, il valore nominale e la specie dei buoni di partecipazione;
+- j.[^77] se è emesso un capitale di partecipazione, l’entità e la moneta di tale capitale di partecipazione e dei conferimenti effettuati nonché il numero, il valore nominale e la specie dei buoni di partecipazione;
 - k. nel caso di azioni o di buoni di partecipazione privilegiati, i diritti di preferenza ad essi inerenti;
 - l. nel caso di una limitazione della trasmissibilità delle azioni o dei buoni di partecipazione, un rinvio allo statuto per i dettagli;
 - m. se sono emessi buoni di godimento, il loro numero e i diritti ad essi inerenti;
 - n. i membri del consiglio di amministrazione;
 - o. le persone autorizzate a rappresentare;
-- p.[^76] se la società non effettua una revisione ordinaria o una revisione limitata, un rinvio a tale fatto nonché la data di inizio dell’esercizio a partire dal quale vale la rinuncia (art. 62 cpv. 2);
+- p.[^78] se la società non effettua una revisione ordinaria o una revisione limitata, un rinvio a tale fatto nonché la data di inizio dell’esercizio a partire dal quale vale la rinuncia (art. 62 cpv. 2);
 - q. se la società effettua una revisione ordinaria o una revisione limitata, l’ufficio di revisione;
 - r. l’organo di pubblicazione legale e, se del caso, gli altri organi di pubblicazione;
-- s.[^77] la forma delle comunicazioni della società ai suoi azionisti prevista dallo statuto;
-- t.[^78] in caso di azioni al portatore: il fatto che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della LTCo[^79];
-- u.[^80] un rinvio allo statuto, se quest’ultimo contiene una clausola arbitrale.
+- s.[^79] la forma delle comunicazioni della società ai suoi azionisti prevista dallo statuto;
+- t.[^80] in caso di azioni al portatore: il fatto che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della LTCo[^81];
+- u.[^82] un rinvio allo statuto, se quest’ultimo contiene una clausola arbitrale.
 
 <sup>2</sup>
 
-Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, occorre iscrivere anche i fatti seguenti:[^81]
+Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, occorre iscrivere anche i fatti seguenti:[^83]
 
 - a. il conferimento in natura con l’indicazione della data del contratto, dell’oggetto del contratto e delle azioni emesse a tale scopo;
-- b.[^82] ...
+- b.[^84] ...
 - c. la compensazione di crediti, con l’indicazione del credito e della sua entità nonché delle azioni emesse a tale scopo;
 - d. il contenuto e il valore dei vantaggi speciali conformemente all’ulteriore precisazione contenuta nello statuto.
 
-<sup>3</sup> ... [^83]
+<sup>3</sup> ... [^85]
 
-### Sezione 2:[^84] Moneta del capitale azionario
+### Sezione 2:[^86] Moneta del capitale azionario
 
 ###### Art. 45a Monete estere ammesse
 
@@ -698,9 +699,9 @@ L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 - a. la data della modifica dello statuto;
 - b. l’entità e la moneta del capitale azionario e dei conferimenti effettuati nonché il numero, il valore nominale e la specie delle azioni.
 
-### Sezione 3: Aumento ordinario del capitale azionario[^85]
+### Sezione 3: Aumento ordinario del capitale azionario[^87]
 
-###### Art. 46[^86] Notificazione e documenti giustificativi
+###### Art. 46[^88] Notificazione e documenti giustificativi
 
 <sup>1</sup> Un aumento ordinario del capitale azionario è notificato per l’iscrizione all’ufficio del registro di commercio entro sei mesi dalla deliberazione dell’assemblea generale.
 
@@ -714,7 +715,7 @@ Con la notificazione occorre fornire all’ufficio del registro di commercio i d
 - d. la relazione sull’aumento del capitale firmata da un membro del consiglio d’amministrazione (art. 652*e* CO);
 - e. in caso di conferimenti in denaro, un’attestazione da cui risulti in quale istituto bancario sono stati depositati i conferimenti, sempreché la banca non sia menzionata nell’atto pubblico;
 - f. se del caso, il prospetto;
-- g. nel caso in cui vengono emesse azioni al portatore e la società non aveva ancora azioni al portatore: la prova che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della LTCo[^87].
+- g. nel caso in cui vengono emesse azioni al portatore e la società non aveva ancora azioni al portatore: la prova che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della LTCo[^89].
 
 <sup>3</sup>
 
@@ -726,7 +727,7 @@ Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali 
 
 <sup>4</sup> Se i diritti d’opzione sono limitati o soppressi, occorre fornire un’attestazione di verifica senza riserve da parte di un’impresa di revisione sottoposta a sorveglianza statale, di un perito revisore abilitato o di un revisore abilitato (art. 652*f* cpv. 1 CO).
 
-###### Art. 47[^88]
+###### Art. 47[^90]
 
 ###### Art. 48 Contenuto dell’iscrizione
 
@@ -743,25 +744,25 @@ L’iscrizione nel registro di commercio di un aumento ordinario del capitale co
 - g. nel caso di azioni privilegiate, i diritti di preferenza ad esse inerenti;
 - h. se del caso, la limitazione della trasferibilità dell’azione;
 - i. se l’aumento è effettuato mediante conversione di capitale proprio liberamente disponibile, un rinvio a tale fatto;
-- j.[^89] nel caso in cui vengono emesse azioni al portatore e la società non aveva ancora azioni al portatore: il fatto che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della LTCo[^90].
+- j.[^91] nel caso in cui vengono emesse azioni al portatore e la società non aveva ancora azioni al portatore: il fatto che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della LTCo[^92].
 
-<sup>2</sup> Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, si applica per analogia l’articolo 45 capoverso 2.[^91]
+<sup>2</sup> Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, si applica per analogia l’articolo 45 capoverso 2.[^93]
 
-###### Art. 49 e 50[^92]
+###### Art. 49 e 50[^94]
 
-### Sezione 4: Aumento con capitale condizionale[^93]
+### Sezione 4: Aumento con capitale condizionale[^95]
 
 ###### Art. 51 Decisione di concessione dell’assemblea generale
 
 <sup>1</sup>
 
-Con la notificazione per l’iscrizione della deliberazione dell’assemblea generale concernente un capitale condizionale occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:[^94]
+Con la notificazione per l’iscrizione della deliberazione dell’assemblea generale concernente un capitale condizionale occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:[^96]
 
-- a.[^95] l’atto pubblico concernente la decisione di concessione dell’assemblea generale (art. 653 cpv. 1 CO);
+- a.[^97] l’atto pubblico concernente la decisione di concessione dell’assemblea generale (art. 653 cpv. 1 CO);
 - b. lo statuto modificato;
-- c.[^96] nel caso in cui vengono emesse azioni al portatore e la società non aveva ancora azioni al portatore: la dichiarazione delle persone notificanti l’iscrizione che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della LTCo[^97].
+- c.[^98] nel caso in cui vengono emesse azioni al portatore e la società non aveva ancora azioni al portatore: la dichiarazione delle persone notificanti l’iscrizione che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della LTCo[^99].
 
-<sup>2</sup> ...[^98]
+<sup>2</sup> ...[^100]
 
 <sup>3</sup>
 
@@ -776,23 +777,23 @@ L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 
 Con la notificazione per l’iscrizione delle deliberazioni del consiglio d’amministrazione concernenti le constatazioni sull’esercizio dei diritti di conversione e d’opzione nonché la modifica dello statuto, occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:
 
-- a.[^99] l’atto pubblico sulle deliberazioni del consiglio d’amministrazione (art. 653*g* cpv. 3 CO);
+- a.[^101] l’atto pubblico sulle deliberazioni del consiglio d’amministrazione (art. 653*g* cpv. 3 CO);
 - b. lo statuto modificato;
-- c.[^100] l’attestazione di verifica di un’impresa di revisione sottoposta a sorveglianza statale, di un perito revisore abilitato o di un revisore abilitato (art. 653*f* cpv. 1 CO);
-- d.[^101] nel caso in cui vengono emesse azioni al portatore e la società non aveva ancora azioni al portatore: la prova che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della LTCo[^102].
+- c.[^102] l’attestazione di verifica di un’impresa di revisione sottoposta a sorveglianza statale, di un perito revisore abilitato o di un revisore abilitato (art. 653*f* cpv. 1 CO);
+- d.[^103] nel caso in cui vengono emesse azioni al portatore e la società non aveva ancora azioni al portatore: la prova che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della LTCo[^104].
 
-<sup>2</sup> ...[^103]
+<sup>2</sup> ...[^105]
 
 <sup>3</sup> Al contenuto dell’iscrizione si applica per analogia l’articolo 48.
 
-###### Art. 53[^104] Stralcio della disposizione statuaria relativa al capitale condizionale
+###### Art. 53[^106] Stralcio della disposizione statuaria relativa al capitale condizionale
 
 <sup>1</sup>
 
 Con la notificazione per l’iscrizione dell’abrogazione o della modifica della disposizione statutaria relativa al capitale condizionale occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:
 
-- a.[^105] l’atto pubblico sulla deliberazione del consiglio d’amministrazione (art. 653*i* cpv. 1 CO);
-- b.[^106] l’attestazione di un’impresa di revisione sottoposta a sorveglianza statale, di un perito revisore abilitato o di un revisore abilitato (art. 653*i* cpv. 2 CO);
+- a.[^107] l’atto pubblico sulla deliberazione del consiglio d’amministrazione (art. 653*i* cpv. 1 CO);
+- b.[^108] l’attestazione di un’impresa di revisione sottoposta a sorveglianza statale, di un perito revisore abilitato o di un revisore abilitato (art. 653*i* cpv. 2 CO);
 - c. lo statuto modificato.
 
 <sup>2</sup>
@@ -804,7 +805,7 @@ L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 
 ### Sezione 5: Conferimenti ulteriori
 
-###### Art. 54[^107]
+###### Art. 54[^109]
 
 <sup>1</sup>
 
@@ -856,9 +857,9 @@ Con la notificazione per l’iscrizione di una riduzione del capitale azionario 
 - a. l’atto pubblico sulla deliberazione dell’assemblea generale (art. 653*n* CO);
 - b. l’atto pubblico sulla deliberazione del consiglio d’amministrazione (art. 653*o* cpv. 2 CO);
 - c. l’attestazione di verifica di un’impresa di revisione sottoposta a sorveglianza statale o di un perito revisore abilitato (art. 653*m* cpv. 1 CO);
-- d. lo statuto modificato.[^108]
+- d. lo statuto modificato.[^110]
 
-<sup>2</sup> *...*[^109]
+<sup>2</sup> *...*[^111]
 
 <sup>3</sup>
 
@@ -883,9 +884,9 @@ Con la notificazione per l’iscrizione di una riduzione del capitale azionario 
 
 - a. l’atto pubblico sulla deliberazione dell’assemblea generale (art. 653*p* cpv. 2 CO);
 - b. lo statuto modificato;
-- c. l’attestazione di verifica di un’impresa di revisione sottoposta a sorveglianza statale o di un perito revisore abilitato (art. 653*p* cpv. 1 CO).[^110]
+- c. l’attestazione di verifica di un’impresa di revisione sottoposta a sorveglianza statale o di un perito revisore abilitato (art. 653*p* cpv. 1 CO).[^112]
 
-<sup>2</sup> *...*[^111]
+<sup>2</sup> *...*[^113]
 
 <sup>3</sup>
 
@@ -899,11 +900,11 @@ L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 - f. l’ammontare dei conferimenti effettuati dopo la riduzione del capitale azionario;
 - g. il numero, il valore nominale e la specie delle azioni dopo la riduzione del capitale azionario.
 
-###### Art. 57 Riduzione e aumento simultanei del capitale azionario[^112]
+###### Art. 57 Riduzione e aumento simultanei del capitale azionario[^114]
 
 <sup>1</sup>
 
-Se il capitale azionario è ridotto e simultaneamente aumentato in modo da raggiungere almeno l’ammontare precedente e i conferimenti effettuati non sono ridotti, con la notificazione per l’iscrizione occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:[^113]
+Se il capitale azionario è ridotto e simultaneamente aumentato in modo da raggiungere almeno l’ammontare precedente e i conferimenti effettuati non sono ridotti, con la notificazione per l’iscrizione occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:[^115]
 
 - a. l’atto pubblico concernente la deliberazione dell’assemblea generale;
 - b. i documenti giustificativi necessari per un aumento ordinario del capitale azionario;
@@ -926,7 +927,7 @@ L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 
 <sup>3</sup> Se il capitale azionario è ridotto a zero e nuovamente aumentato in vista di un risanamento, nel registro di commercio è iscritto l’annullamento delle azioni emesse precedentemente.
 
-<sup>4</sup> Se, al momento dell’aumento del capitale, vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, si applicano per analogia gli articoli 43 capoverso 3 e 45 capoverso 2. Se l’aumento del capitale è effettuato mediante conversione di capitale proprio liberamente disponibile, si applicano gli articoli 46 capoverso 3 lettera d e 48 capoverso 1 lettera i.[^114]
+<sup>4</sup> Se, al momento dell’aumento del capitale, vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, si applicano per analogia gli articoli 43 capoverso 3 e 45 capoverso 2. Se l’aumento del capitale è effettuato mediante conversione di capitale proprio liberamente disponibile, si applicano gli articoli 46 capoverso 3 lettera d e 48 capoverso 1 lettera i.[^116]
 
 ###### Art. 58 Riduzione e aumento simultanei del capitale a un ammontare inferiore all’ammontare precedente
 
@@ -936,7 +937,7 @@ Se con la riduzione del capitale azionario è deciso simultaneamente un aumento 
 
 Le disposizioni della presente ordinanza riguardanti la riduzione del capitale azionario si applicano per analogia alla riduzione dei conferimenti effettuati sul capitale azionario.
 
-### Sezione 7:[^115] Margine di variazione del capitale
+### Sezione 7:[^117] Margine di variazione del capitale
 
 ###### Art. 59a Autorizzazione del consiglio d’amministrazione
 
@@ -968,13 +969,13 @@ L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 
 <sup>2</sup> Al contenuto dell’iscrizione si applica per analogia l’articolo 55.
 
-### Sezione 8:[^116] Capitale di partecipazione
+### Sezione 8:[^118] Capitale di partecipazione
 
 ###### Art. 60
 
 Le disposizioni riguardanti il capitale azionario si applicano per analogia alla moneta, all’aumento e alla riduzione del capitale di partecipazione nonché ai conferimenti ulteriori sul capitale di partecipazione.
 
-### Sezione 9: Disposizioni speciali riguardanti la revisione e l’ufficio di revisione[^117]
+### Sezione 9: Disposizioni speciali riguardanti la revisione e l’ufficio di revisione[^119]
 
 ###### Art. 61 Iscrizione dell’ufficio di revisione
 
@@ -984,7 +985,7 @@ Le disposizioni riguardanti il capitale azionario si applicano per analogia alla
 
 <sup>3</sup> Un ufficio di revisione non può essere iscritto se vi sono circostanze che fanno presumere un rapporto di dipendenza.
 
-###### Art. 62[^118] Rinuncia a una revisione limitata
+###### Art. 62[^120] Rinuncia a una revisione limitata
 
 <sup>1</sup>
 
@@ -1011,14 +1012,14 @@ Tale dichiarazione stabilisce la data di inizio dell’esercizio a partire dal q
 
 L’ufficio del registro di commercio ingiunge alla società di rinnovare la dichiarazione di rinuncia o di designare un ufficio di revisione, se:
 
-- a. riceve dalle autorità fiscali cantonali la comunicazione che una società non ha prodotto i suoi conti annuali (art. 112 cpv. 4 della legge federale del 14 dicembre 1990[^119] sull’imposta federale diretta [LIFD]); o
+- a. riceve dalle autorità fiscali cantonali la comunicazione che una società non ha prodotto i suoi conti annuali (art. 112 cpv. 4 della legge federale del 14 dicembre 1990[^121] sull’imposta federale diretta [LIFD]); o
 - b. determinate circostanze lasciano presumere che i presupposti per la rinuncia a una revisione limitata non siano più adempiuti.
 
 <sup>6</sup> Se la società non rinnova la dichiarazione di rinuncia o non notifica l’iscrizione di un ufficio di revisione, l’ufficio del registro di commercio deferisce il caso al giudice (art. 939 CO).
 
 <sup>7</sup> Se in seguito a una diffida secondo il capoverso 5 lettera a la società produce i conti annuali conformemente al capoverso 2 lettera a, l’ufficio del registro di commercio li trasmette alle autorità fiscali (art. 112 cpv. 1 LIFD).
 
-### Sezione 10: Scioglimento e cancellazione[^120]
+### Sezione 10: Scioglimento e cancellazione[^122]
 
 ###### Art. 63 Scioglimento
 
@@ -1037,7 +1038,7 @@ L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 
 - a. il fatto che la società viene sciolta;
 - b. la data della deliberazione dell’assemblea generale;
-- c.[^121] la ditta con la menzione «in liquidazione» o «in liq.»;
+- c.[^123] la ditta con la menzione «in liquidazione» o «in liq.»;
 - d. i liquidatori;
 - e. se del caso, le modifiche riguardanti le autorizzazioni a firmare iscritte;
 - f. se del caso, l’indirizzo della liquidazione;
@@ -1058,11 +1059,11 @@ Con la notificazione occorre fornire all’ufficio del registro di commercio i d
 
 <sup>3</sup>
 
-L’iscrizione nel registro di commercio contiene:[^122]
+L’iscrizione nel registro di commercio contiene:[^124]
 
 - a. il fatto che lo scioglimento viene revocato;
 - b. la data della deliberazione dell’assemblea generale;
-- c.[^123] la ditta senza la menzione «in liquidazione» o «in liq.»;
+- c.[^125] la ditta senza la menzione «in liquidazione» o «in liq.»;
 - d. le modifiche necessarie riguardanti le persone iscritte;
 - e. nel caso di una limitazione della trasferibilità delle azioni o dei buoni di partecipazione, un rinvio allo statuto per i dettagli.
 
@@ -1079,7 +1080,7 @@ L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 - a. il fatto che la società viene cancellata;
 - b. il motivo della cancellazione.
 
-### Sezione 11:[^124] Trasferimento di azioni di società oberate di debiti senza attività commerciale e attivi realizzabili
+### Sezione 11:[^126] Trasferimento di azioni di società oberate di debiti senza attività commerciale e attivi realizzabili
 
 ###### Art. 65a
 
@@ -1093,7 +1094,7 @@ In relazione a una notificazione, l’ufficio del registro di commercio ingiunge
 
 <sup>2</sup> A tal fine, l’ufficio del registro di commercio impartisce un termine alla società e la informa riguardo alle prescrizioni determinanti e alle conseguenze giuridiche se non dà seguito alla diffida. Si applica l’articolo 152*a*.
 
-<sup>3</sup> Se, sulla base dei documenti consegnati, constata che la società è oberata di debiti e che non ha più né un’attività commerciale né attivi realizzabili, l’ufficio del registro di commercio rifiuta l’iscrizione.[^125]
+<sup>3</sup> Se, sulla base dei documenti consegnati, constata che la società è oberata di debiti e che non ha più né un’attività commerciale né attivi realizzabili, l’ufficio del registro di commercio rifiuta l’iscrizione.[^127]
 
 ## Capitolo 4: Società in accomandita per azioni
 
@@ -1109,12 +1110,12 @@ Con la notificazione per l’iscrizione di una società in accomandita per azion
 - d. una prova che i membri dell’ufficio di vigilanza hanno accettato la loro elezione;
 - e. in caso di conferimenti in denaro, un’attestazione in cui figuri presso quale banca sono stati depositati i conferimenti, sempreché la banca non sia menzionata nell’atto pubblico;
 - f. nel caso di cui all’articolo 117 capoverso 3, una dichiarazione del domiciliatario secondo la quale egli concede alla società un domicilio legale nel luogo di sede di quest’ultima;
-- g.[^126] ...
-- h.[^127] in caso di azioni al portatore: la prova che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della LTCo[^128].
+- g.[^128] ...
+- h.[^129] in caso di azioni al portatore: la prova che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della LTCo[^130].
 
 <sup>2</sup> Le indicazioni che già figurano nell’atto costitutivo non necessitano di altri documenti giustificativi.
 
-<sup>3</sup> Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, si applica per analogia l’articolo 43 capoverso 3.[^129]
+<sup>3</sup> Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, si applica per analogia l’articolo 43 capoverso 3.[^131]
 
 ###### Art. 67 Atto costitutivo
 
@@ -1124,11 +1125,11 @@ L’atto costitutivo autentico contiene le indicazioni seguenti:
 - b. la dichiarazione dei promotori di costituire una società in accomandita per azioni;
 - c. la determinazione dello statuto e la menzione dei membri dell’amministrazione nello statuto;
 - d. la dichiarazione dei promotori limitatamente responsabili circa la sottoscrizione delle azioni con l’indicazione del numero, del loro valore nominale, della specie, della categoria e del prezzo di emissione delle azioni e l’impegno incondizionato di effettuare un conferimento corrispondente al prezzo di emissione;
-- e.[^130] l’accertamento dei promotori secondo l’articolo 629 capoverso 2 in combinato disposto con l’articolo 764 capoverso 2 CO;
+- e.[^132] l’accertamento dei promotori secondo l’articolo 629 capoverso 2 in combinato disposto con l’articolo 764 capoverso 2 CO;
 - f. l’elezione dei membri dell’ufficio di vigilanza;
 - g. la menzione di tutti i documenti giustificativi e l’attestazione del pubblico ufficiale che tali documenti sono stati esibiti a lui stesso e ai promotori;
 - h. la firma dei promotori;
-- i.[^131] se il capitale azionario è costituito in una moneta estera o i conferimenti sono effettuati in una moneta diversa da quella del capitale azionario, i corsi di cambio applicati.
+- i.[^133] se il capitale azionario è costituito in una moneta estera o i conferimenti sono effettuati in una moneta diversa da quella del capitale azionario, i corsi di cambio applicati.
 
 ###### Art. 68 Contenuto dell’iscrizione
 
@@ -1143,23 +1144,23 @@ L’iscrizione nel registro di commercio di una società in accomandita per azio
 - e. la data dello statuto;
 - f. se limitata, la durata della società;
 - g. lo scopo;
-- h.[^132] l’entità e la moneta del capitale azionario e dei conferimenti effettuati, nonché il numero, il valore nominale e la specie delle azioni;
+- h.[^134] l’entità e la moneta del capitale azionario e dei conferimenti effettuati, nonché il numero, il valore nominale e la specie delle azioni;
 - i. se del caso, le azioni con diritto di voto privilegiato;
-- j.[^133] se la società dispone di un capitale di partecipazione, l’ammontare e la moneta di tale capitale di partecipazione e dei conferimenti effettuati nonché il numero, il valore nominale e la specie dei buoni di partecipazione;
+- j.[^135] se la società dispone di un capitale di partecipazione, l’ammontare e la moneta di tale capitale di partecipazione e dei conferimenti effettuati nonché il numero, il valore nominale e la specie dei buoni di partecipazione;
 - k. nel caso di azioni privilegiate o di buoni di partecipazione privilegiati, i diritti di preferenza ad esse inerenti;
 - l. in caso di una limitazione della trasmissibilità delle azioni o dei buoni di partecipazione, un rinvio allo statuto per i dettagli;
 - m. se sono stati emessi buoni di godimento, il loro numero e i diritti ad essi inerenti;
 - n. i membri dell’amministrazione indicando la loro qualità di soci illimitatamente responsabili;
 - o. le persone autorizzate a rappresentare;
 - p. i membri dell’ufficio di vigilanza;
-- q.[^134] se la società non effettua una revisione ordinaria o una revisione limitata, un rinvio a tale fatto nonché la data di inizio dell’esercizio a partire dal quale vale la rinuncia (art. 62 cpv. 2);
+- q.[^136] se la società non effettua una revisione ordinaria o una revisione limitata, un rinvio a tale fatto nonché la data di inizio dell’esercizio a partire dal quale vale la rinuncia (art. 62 cpv. 2);
 - r. se la società effettua una revisione ordinaria o una revisione limitata, l’ufficio di revisione;
 - s. l’organo di pubblicazione legale e, se del caso, gli altri organi di pubblicazione;
-- t.[^135] la forma delle comunicazioni della società ai suoi soci prevista dallo statuto;
-- u.[^136] in caso di azioni al portatore: il fatto che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della LTCo[^137];
-- v.[^138] un rinvio allo statuto, se quest’ultimo contiene una clausola arbitrale.
+- t.[^137] la forma delle comunicazioni della società ai suoi soci prevista dallo statuto;
+- u.[^138] in caso di azioni al portatore: il fatto che la società ha titoli di partecipazione quotati in borsa oppure che tutte le azioni al portatore rivestono la forma di titoli contabili ai sensi della LTCo[^139];
+- v.[^140] un rinvio allo statuto, se quest’ultimo contiene una clausola arbitrale.
 
-<sup>2</sup> Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, si applica per analogia l’articolo 45 capoverso 2.[^139]
+<sup>2</sup> Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, si applica per analogia l’articolo 45 capoverso 2.[^141]
 
 ###### Art. 69 Modifiche nella composizione dell’amministrazione
 
@@ -1179,7 +1180,7 @@ Se a un amministratore sono revocati i diritti di gestione e di rappresentanza, 
 - b. la persona interessata;
 - c. il fatto che, in seguito a tale revoca, la responsabilità illimitata della persona interessata per gli obblighi della società nati posteriormente decade;
 - d. se lo statuto è stato modificato, la sua nuova data;
-- e.[^140] la ditta modificata, in quanto debba essere adeguata.
+- e.[^142] la ditta modificata, in quanto debba essere adeguata.
 
 ###### Art. 70 Applicazione delle disposizioni concernenti la società anonima
 
@@ -1203,11 +1204,11 @@ Con la notificazione della costituzione di una società a garanzia limitata occo
 - f. se del caso, la deliberazione dei promotori o, sempreché lo statuto lo preveda, la deliberazione dei gerenti concernente la designazione delle altre persone autorizzate a rappresentare la società;
 - g. in caso di conferimenti in denaro, un’attestazione in cui figuri presso quale banca sono stati depositati i conferimenti, a meno che la banca non sia menzionata nell’atto pubblico;
 - h. nel caso di cui all’articolo 117 capoverso 3, la dichiarazione del domiciliatario secondo la quale egli concede alla società un domicilio legale nel luogo di sede di quest’ultima;
-- i.[^141] ...
+- i.[^143] ...
 
 <sup>2</sup> Le indicazioni che già figurano nell’atto costitutivo non necessitano di altri documenti giustificativi.
 
-<sup>3</sup> Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, si applica per analogia l’articolo 43 capoverso 3.[^142]
+<sup>3</sup> Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, si applica per analogia l’articolo 43 capoverso 3.[^144]
 
 ###### Art. 72 Atto costitutivo
 
@@ -1217,12 +1218,12 @@ L’atto costitutivo autentico contiene le indicazioni seguenti:
 - b. la dichiarazione dei promotori di costituire una società a garanzia limitata;
 - c. la conferma dei promotori che lo statuto è stato stabilito;
 - d. la dichiarazione di ogni promotore circa il numero di quote sociali da lui sottoscritte con l’indicazione del numero, del valore nominale, della categoria e del prezzo di emissione;
-- e.[^143] l’accertamento dei promotori secondo l’articolo 777 capoverso 2 CO;
+- e.[^145] l’accertamento dei promotori secondo l’articolo 777 capoverso 2 CO;
 - f. se i gerenti sono stati eletti, un rinvio a tale fatto e i pertinenti dati personali;
 - g. il fatto che l’ufficio di revisione è stato eletto o che la società rinuncia a una revisione;
 - h. la menzione di tutti i documenti giustificativi nonché l’attestazione del pubblico ufficiale che tali documenti sono stati esibiti a lui stesso e ai promotori;
 - i. le firme dei promotori;
-- j.[^144] se il capitale azionario è costituito in una moneta estera o i conferimenti sono effettuati in una moneta diversa da quella del capitale azionario, i corsi di cambio applicati.
+- j.[^146] se il capitale azionario è costituito in una moneta estera o i conferimenti sono effettuati in una moneta diversa da quella del capitale azionario, i corsi di cambio applicati.
 
 ###### Art. 73 Contenuto dell’iscrizione
 
@@ -1237,7 +1238,7 @@ L’iscrizione nel registro di commercio di una società a garanzia limitata con
 - e. la data dello statuto;
 - f. se limitata, la durata della società;
 - g. lo scopo;
-- h.[^145] l’ammontare e la moneta del capitale sociale;
+- h.[^147] l’ammontare e la moneta del capitale sociale;
 - i. i soci, indicando il numero e il valore nominale delle loro quote sociali;
 - j. in caso di obblighi di effettuare versamenti suppletivi, un rinvio allo statuto per i dettagli;
 - k. in caso di obblighi statutari di fornire prestazioni accessorie inclusi i diritti preferenziali, di prelazione e di compera, un rinvio allo statuto per i dettagli;
@@ -1247,36 +1248,36 @@ L’iscrizione nel registro di commercio di una società a garanzia limitata con
 - o. se sono emessi buoni di godimento, il loro numero e i diritti ad essi inerenti;
 - p. i gerenti;
 - q. le persone autorizzate a rappresentare;
-- r.[^146] se la società non effettua una revisione ordinaria o una revisione limitata, un rinvio a tale fatto nonché la data di inizio dell’esercizio a partire dal quale vale la rinuncia (art. 62 cpv. 2);
+- r.[^148] se la società non effettua una revisione ordinaria o una revisione limitata, un rinvio a tale fatto nonché la data di inizio dell’esercizio a partire dal quale vale la rinuncia (art. 62 cpv. 2);
 - s. se la società effettua una revisione ordinaria o una revisione limitata, l’ufficio di revisione;
 - t. l’organo di pubblicazione legale e, se del caso, gli altri organi di pubblicazione;
-- u.[^147] la forma delle comunicazioni della società ai suoi soci prevista dallo statuto;
-- v.[^148] un rinvio allo statuto, se quest’ultimo contiene una clausola arbitrale.
+- u.[^149] la forma delle comunicazioni della società ai suoi soci prevista dallo statuto;
+- v.[^150] un rinvio allo statuto, se quest’ultimo contiene una clausola arbitrale.
 
-<sup>2</sup> Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, si applica per analogia l’articolo 45 capoverso 2.[^149]
+<sup>2</sup> Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, si applica per analogia l’articolo 45 capoverso 2.[^151]
 
 ### Sezione 2: Aumento del capitale sociale
 
 ###### Art. 74 Notificazione e documenti giustificativi
 
-<sup>1</sup> L’aumento del capitale sociale è notificato per l’iscrizione all’ufficio del registro di commercio entro sei mesi dalla deliberazione dell’assemblea dei soci.[^150]
+<sup>1</sup> L’aumento del capitale sociale è notificato per l’iscrizione all’ufficio del registro di commercio entro sei mesi dalla deliberazione dell’assemblea dei soci.[^152]
 
 <sup>2</sup>
 
 Con la notificazione occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:
 
-- a.[^151] l’atto pubblico sulla deliberazione dell’assemblea dei soci (art. 650 cpv. 2 in combinato disposto con l’art. 781 cpv. 5 n. 1 CO);
-- b.[^152] l’atto pubblico sulla deliberazione dei gerenti (art. 652*g* cpv. 2 in combinato disposto con l’art. 781 cpv. 5 n. 5 CO);
+- a.[^153] l’atto pubblico sulla deliberazione dell’assemblea dei soci (art. 650 cpv. 2 in combinato disposto con l’art. 781 cpv. 5 n. 1 CO);
+- b.[^154] l’atto pubblico sulla deliberazione dei gerenti (art. 652*g* cpv. 2 in combinato disposto con l’art. 781 cpv. 5 n. 5 CO);
 - c. lo statuto modificato;
-- d.[^153] la relazione sull’aumento del capitale firmata da un gerente (art. 652*e* in combinato disposto con l’art. 781 cpv. 5 n. 4 CO);
+- d.[^155] la relazione sull’aumento del capitale firmata da un gerente (art. 652*e* in combinato disposto con l’art. 781 cpv. 5 n. 4 CO);
 - e. in caso di conferimenti in denaro, un’attestazione in cui figuri presso quale banca sono stati depositati i conferimenti, sempreché la banca non sia menzionata nell’atto pubblico;
-- f.[^154] ...
+- f.[^156] ...
 
-<sup>3</sup> Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali o se l’aumento del capitale sociale è liberato mediante conversione del capitale proprio, si applica per analogia l’articolo 46 capoverso 3.[^155]
+<sup>3</sup> Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali o se l’aumento del capitale sociale è liberato mediante conversione del capitale proprio, si applica per analogia l’articolo 46 capoverso 3.[^157]
 
 <sup>4</sup> Se i diritti d’opzione sono limitati o soppressi, si applica per analogia l’articolo 46 capoverso 4.
 
-###### Art. 75[^156]
+###### Art. 75[^158]
 
 ###### Art. 76 Contenuto dell’iscrizione
 
@@ -1295,21 +1296,21 @@ L’iscrizione nel registro di commercio di un aumento del capitale sociale cont
 - i. in caso di una regolamentazione delle esigenze in materia di approvazione per il trasferimento di quote sociali derogante dalla legge, un rinvio allo statuto per i dettagli;
 - j. se l’aumento è stato effettuato mediante conversione di capitale proprio liberamente disponibile, un rinvio a tale fatto.
 
-<sup>2</sup> Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, si applica per analogia l’articolo 45 capoverso 2.[^157]
+<sup>2</sup> Se vi sono conferimenti in natura, compensazioni di crediti o vantaggi speciali, si applica per analogia l’articolo 45 capoverso 2.[^159]
 
 ### Sezione 3: Riduzione del capitale sociale
 
-###### Art. 77 Riduzione ordinaria del capitale[^158]
+###### Art. 77 Riduzione ordinaria del capitale[^160]
 
 Alla riduzione del capitale sociale si applica per analogia l’articolo 55, per quanto la presente sezione non disponga altrimenti.
 
-###### Art. 78[^159] Riduzione del capitale sociale per eliminare un’eccedenza passiva accertata nel bilancio
+###### Art. 78[^161] Riduzione del capitale sociale per eliminare un’eccedenza passiva accertata nel bilancio
 
 <sup>1</sup> Se il capitale sociale è ridotto per togliere in tutto o in parte un’eccedenza passiva accertata nel bilancio e risultante da perdite, con la notificazione per l’iscrizione occorre fornire all’ufficio del registro di commercio i documenti giustificativi di cui all’articolo 56 capoverso 1.
 
 <sup>2</sup> Al contenuto dell’iscrizione si applica per analogia l’articolo 56 capoverso 3.
 
-###### Art. 79[^160] Riduzione e aumento simultanei del capitale sociale
+###### Art. 79[^162] Riduzione e aumento simultanei del capitale sociale
 
 <sup>1</sup> Se il capitale sociale è ridotto e simultaneamente aumentato almeno all’ammontare anteriore, con la notificazione per l’iscrizione occorre fornire all’ufficio del registro di commercio i documenti giustificativi di cui all’articolo 57 capoverso 1.
 
@@ -1338,7 +1339,7 @@ All’ufficio del registro di commercio occorre fornire:
 
 <sup>3</sup> L’acquirente può essere iscritto nel registro di commercio soltanto se il trasferimento all’acquirente della quota sociale del socio iscritto è documentato senza lacune.
 
-### Sezione 5:[^161] Moneta del capitale sociale, revisione, scioglimento, cancellazione e trasferimento di quote sociali di società oberate di debiti senza attività commerciale e attivi realizzabili
+### Sezione 5:[^163] Moneta del capitale sociale, revisione, scioglimento, cancellazione e trasferimento di quote sociali di società oberate di debiti senza attività commerciale e attivi realizzabili
 
 ###### Art. 83
 
@@ -1350,41 +1351,41 @@ Le disposizioni relative alla società anonima si applicano per analogia alla mo
 
 <sup>1</sup>
 
-Con la notificazione per l’iscrizione della costituzione di una società cooperativa occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:[^162]
+Con la notificazione per l’iscrizione della costituzione di una società cooperativa occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:[^164]
 
-- a.[^163] l’atto costitutivo autentico;
-- b.[^164] lo statuto;
+- a.[^165] l’atto costitutivo autentico;
+- b.[^166] lo statuto;
 - c. una prova che gli amministratori hanno accettato la loro elezione;
 - d. se del caso, una prova che l’ufficio di revisione previsto dalla legge ha accettato la sua elezione;
 - e. in caso di designazione di persone autorizzate a rappresentare, la pertinente deliberazione dell’assemblea costitutiva o dell’amministrazione;
 - f. nel caso di cui all’articolo 117 capoverso 3, la dichiarazione del domiciliatario secondo la quale egli concede alla società un domicilio legale nel luogo di sede di quest’ultima;
-- g.[^165] ...
+- g.[^167] ...
 - h. se lo statuto prevede una responsabilità personale o un obbligo di effettuare versamenti suppletivi, l’elenco dei soci firmato da un amministratore.
 
-<sup>2</sup> Le indicazioni che già figurano nell’atto costitutivo non necessitano di altri documenti giustificativi.[^166]
+<sup>2</sup> Le indicazioni che già figurano nell’atto costitutivo non necessitano di altri documenti giustificativi.[^168]
 
 <sup>3</sup>
 
-Se vi sono conferimenti in natura, occorre fornire i documenti giustificativi supplementari seguenti:[^167]
+Se vi sono conferimenti in natura, occorre fornire i documenti giustificativi supplementari seguenti:[^169]
 
 - a. i contratti dei conferimenti in natura con gli allegati necessari;
-- b.[^168] ...
+- b.[^170] ...
 - c. la relazione sulla costituzione firmata da tutti i promotori.
 
-###### Art. 85 Atto costitutivo autentico[^169]
+###### Art. 85 Atto costitutivo autentico[^171]
 
-L’atto costitutivo autentico contiene le indicazioni seguenti:[^170]
+L’atto costitutivo autentico contiene le indicazioni seguenti:[^172]
 
 - a. i dati personali dei promotori e dei loro rappresentanti;
 - b. la dichiarazione dei promotori di costituire una società cooperativa;
 - c. la conferma dei promotori che lo statuto è stato stabilito;
-- d.[^171] se del caso, il fatto che la relazione scritta dei promotori concernente i conferimenti in natura è stata portata a conoscenza dell’assemblea e da questa deliberata;
+- d.[^173] se del caso, il fatto che la relazione scritta dei promotori concernente i conferimenti in natura è stata portata a conoscenza dell’assemblea e da questa deliberata;
 - e. l’elezione degli amministratori nonché i loro dati personali;
 - f. il fatto che l’ufficio di revisione è stato eletto o che la società rinuncia a una revisione;
 - g. le firme dei promotori;
-- h.[^172] la conferma dei promotori che non vi sono altri conferimenti in natura, compensazioni di crediti o vantaggi speciali oltre a quelli menzionati nei documenti giustificativi.
+- h.[^174] la conferma dei promotori che non vi sono altri conferimenti in natura, compensazioni di crediti o vantaggi speciali oltre a quelli menzionati nei documenti giustificativi.
 
-###### Art. 86[^173]
+###### Art. 86[^175]
 
 ###### Art. 87 Contenuto dell’iscrizione
 
@@ -1404,12 +1405,12 @@ L’iscrizione nel registro di commercio di società cooperative contiene le ind
 - j. nel caso di una responsabilità personale o di un obbligo di effettuare versamenti suppletivi dei soci, un rinvio allo statuto per i dettagli;
 - k. gli amministratori;
 - l. le persone autorizzate a rappresentare;
-- m.[^174] se la società cooperativa non effettua una revisione ordinaria o una revisione limitata, un rinvio a tale fatto nonché la data di inizio dell’esercizio a partire dal quale vale la rinuncia (art. 62 cpv. 2);
+- m.[^176] se la società cooperativa non effettua una revisione ordinaria o una revisione limitata, un rinvio a tale fatto nonché la data di inizio dell’esercizio a partire dal quale vale la rinuncia (art. 62 cpv. 2);
 - n. se la società effettua una revisione ordinaria o una revisione limitata, l’ufficio di revisione;
 - o. l’organo di pubblicazione legale e, se del caso, gli altri organi di pubblicazione;
-- p.[^175] la forma delle comunicazioni della società cooperativa ai soci prevista dallo statuto.
+- p.[^177] la forma delle comunicazioni della società cooperativa ai soci prevista dallo statuto.
 
-<sup>2</sup> Se al momento della costituzione vi sono conferimenti in natura, si applica per analogia l’articolo 45 capoverso 2 lettera a.[^176]
+<sup>2</sup> Se al momento della costituzione vi sono conferimenti in natura, si applica per analogia l’articolo 45 capoverso 2 lettera a.[^178]
 
 ###### Art. 88 Elenco dei soci
 
@@ -1425,11 +1426,11 @@ Le disposizioni relative alla società anonima si applicano per analogia alla re
 
 ## Capitolo 7: Associazione
 
-###### Art. 90[^177] Obbligo di iscrizione nel registro di commercio
+###### Art. 90[^179] Obbligo di iscrizione nel registro di commercio
 
 <sup>1</sup>
 
-Secondo l’articolo 61 capoverso 2 CC[^178] l’iscrizione nel registro di commercio è obbligatoria se l’associazione:
+Secondo l’articolo 61 capoverso 2 CC[^180] l’iscrizione nel registro di commercio è obbligatoria se l’associazione:
 
 - a. per conseguire il suo fine esercita uno stabilimento d’indole commerciale;
 - b. sottostà all’obbligo di revisione; o
@@ -1440,10 +1441,10 @@ Secondo l’articolo 61 capoverso 2 CC[^178] l’iscrizione nel registro di comm
 Le associazioni di cui al capoverso 1 lettera c sono esonerate dall’obbligo di iscrizione se:
 
 - a. negli ultimi due esercizi né i fondi annuali raccolti né i fondi annuali distribuiti hanno superato l’importo di 100 000 franchi;
-- b. i fondi sono distribuiti da un intermediario finanziario ai sensi della legge del 10 ottobre 1997[^179] sul riciclaggio di denaro; e
+- b. i fondi sono distribuiti da un intermediario finanziario ai sensi della legge del 10 ottobre 1997[^181] sul riciclaggio di denaro; e
 - c. almeno una persona autorizzata a rappresentare l’associazione è domiciliata in Svizzera.
 
-###### Art. 90a[^180] Notificazione e documenti giustificativi
+###### Art. 90a[^182] Notificazione e documenti giustificativi
 
 <sup>1</sup>
 
@@ -1462,9 +1463,9 @@ Con la notificazione per l’iscrizione di un’associazione occorre fornire all
 
 <sup>2</sup> Le indicazioni che già figurano nel verbale dell’assemblea sociale non necessitano di altri documenti giustificativi.
 
-<sup>3</sup> Se è già stato attribuito all’associazione, il numero d’identificazione delle imprese deve essere indicato nella notificazione.[^181]
+<sup>3</sup> Se è già stato attribuito all’associazione, il numero d’identificazione delle imprese deve essere indicato nella notificazione.[^183]
 
-<sup>4</sup> Un’associazione che non sottostà all’obbligo di iscrizione nel registro di commercio secondo l’articolo 61 capoverso 2 CC[^182] e non è rappresentata da una persona domiciliata in Svizzera presenta all’ufficio del registro di commercio una dichiarazione firmata da almeno un membro della direzione attestante che l’associazione non è tenuta a iscriversi nel registro di commercio.[^183]
+<sup>4</sup> Un’associazione che non sottostà all’obbligo di iscrizione nel registro di commercio secondo l’articolo 61 capoverso 2 CC[^184] e non è rappresentata da una persona domiciliata in Svizzera presenta all’ufficio del registro di commercio una dichiarazione firmata da almeno un membro della direzione attestante che l’associazione non è tenuta a iscriversi nel registro di commercio.[^185]
 
 ###### Art. 91 Condizioni speciali per l’iscrizione
 
@@ -1483,20 +1484,20 @@ L’iscrizione nel registro di commercio delle associazioni contiene le indicazi
 - g. lo scopo;
 - h. i fondi, come i contributi, i ricavi del patrimonio sociale o dell’attività dell’associazione e le donazioni;
 - i. nel caso di una responsabilità personale o di un obbligo di effettuare versamenti suppletivi dei membri dell’associazione, un rinvio allo statuto per i dettagli;
-- j.[^184] se del caso, la menzione che l’associazione non sottostà all’obbligo di iscrizione nel registro di commercio secondo l’articolo 61 capoverso 2 CC[^185] e nessuna delle persone autorizzate a rappresentarla è domiciliata in Svizzera, nonché la data della dichiarazione secondo l’articolo 90*a* capoverso 4;
-- k.[^186]
+- j.[^186] se del caso, la menzione che l’associazione non sottostà all’obbligo di iscrizione nel registro di commercio secondo l’articolo 61 capoverso 2 CC[^187] e nessuna delle persone autorizzate a rappresentarla è domiciliata in Svizzera, nonché la data della dichiarazione secondo l’articolo 90*a* capoverso 4;
+- k.[^188]
   le persone seguenti:
   - 1. nel caso delle associazioni di cui all’articolo 90 capoverso 1 lettere a e b, i membri della direzione e le persone autorizzate a rappresentare l’associazione,
   - 2. nel caso delle associazioni di cui all’articolo 90 capoverso 1 lettera c, almeno un membro della direzione e almeno una persona domiciliata in Svizzera autorizzata a rappresentare l’associazione,
   - 3. nel caso delle altre associazioni, almeno un membro della direzione e almeno una persona autorizzata a rappresentare l’associazione;
-- l.[^187] …
+- l.[^189] …
 - m. se l’associazione effettua una revisione ordinaria o una revisione limitata, l’ufficio di revisione.
 
 ###### Art. 93 Scioglimento e cancellazione
 
 <sup>1</sup> Le disposizioni relative alla società anonima si applicano per analogia allo scioglimento, alla revoca dello scioglimento e alla cancellazione dell’associazione.
 
-<sup>2</sup> Un’associazione che non sottostà all’obbligo di iscrizione nel registro di commercio può in ogni momento chiedere la cancellazione dell’iscrizione dal registro di commercio. In questo caso, con la notificazione della cancellazione devono essere fornite la decisione dell’organo competente come documento giustificativo e una dichiarazione firmata da almeno un membro della direzione attestante che l’associazione non è soggetta all’obbligo di iscrizione. L’iscrizione della cancellazione nel registro di commercio menziona anche il motivo della cancellazione e il fatto che l’associazione non è soggetta all’obbligo di iscrizione, nonché la data della dichiarazione secondo il presente capoverso.[^188]
+<sup>2</sup> Un’associazione che non sottostà all’obbligo di iscrizione nel registro di commercio può in ogni momento chiedere la cancellazione dell’iscrizione dal registro di commercio. In questo caso, con la notificazione della cancellazione devono essere fornite la decisione dell’organo competente come documento giustificativo e una dichiarazione firmata da almeno un membro della direzione attestante che l’associazione non è soggetta all’obbligo di iscrizione. L’iscrizione della cancellazione nel registro di commercio menziona anche il motivo della cancellazione e il fatto che l’associazione non è soggetta all’obbligo di iscrizione, nonché la data della dichiarazione secondo il presente capoverso.[^190]
 
 ## Capitolo 8: Fondazione
 
@@ -1508,10 +1509,10 @@ Con la notificazione per l’iscrizione della costituzione di una fondazione occ
 
 - a. l’atto di fondazione o un estratto autenticato della disposizione a causa di morte;
 - b. una prova concernente la designazione dei membri dell’organo superiore della fondazione e delle persone autorizzate a rappresentare;
-- c.[^189] eventualmente,il verbale dell’organo superiore della fondazione relativo alla designazione dell’ufficio di revisione o la decisione dell’autorità di vigilanza secondo cui la fondazione è esonerata dall’obbligo di designare un ufficio di revisione;
+- c.[^191] eventualmente,il verbale dell’organo superiore della fondazione relativo alla designazione dell’ufficio di revisione o la decisione dell’autorità di vigilanza secondo cui la fondazione è esonerata dall’obbligo di designare un ufficio di revisione;
 - d. la dichiarazione dei membri dell’organo superiore della fondazione e, se del caso, dell’ufficio di revisione che accettano l’elezione;
 - e. nel caso di cui all’articolo 117 capoverso 3, la dichiarazione del domiciliatario secondo la quale egli concede alla fondazione un domicilio legale nel luogo di sede di quest’ultima;
-- f.[^190] se la fondazione è dedita alla previdenza professionale, la decisione dell’autorità di vigilanza relativa all’assunzione della vigilanza.
+- f.[^192] se la fondazione è dedita alla previdenza professionale, la decisione dell’autorità di vigilanza relativa all’assunzione della vigilanza.
 
 <sup>2</sup> Le indicazioni che già figurano nell’atto di fondazione o nella disposizione a causa di morte non necessitano di altri documenti giustificativi.
 
@@ -1525,23 +1526,23 @@ L’iscrizione nel registro di commercio delle fondazioni contiene le indicazion
 - b. il nome e il numero d’identificazione delle imprese;
 - c. la sede e il domicilio legale;
 - d. la forma giuridica;
-- e.[^191]
+- e.[^193]
   una delle date seguenti:
   - 1. la data dell’atto di fondazione,
   - 2. la data della disposizione a causa di morte,
   - 3. in caso di fondazioni ecclesiastiche per le quali non è più possibile provare la costituzione: la data della costituzione della fondazione dichiarata nel verbale o nell’estratto del verbale ai sensi dell’articolo 181a;
 - f. lo scopo;
 - g. in caso di una riserva di modifica dello scopo a favore del fondatore, un rinvio allo statuto per i dettagli;
-- h.[^192] ...
+- h.[^194] ...
 - i. i membri dell’organo superiore della fondazione;
 - j. le persone autorizzate a rappresentare;
-- k.[^193] se la fondazione soggiace a una vigilanza, l’autorità di vigilanza non appena ha assunto la sua attività;
-- l.[^194] se la fondazione non effettua una revisione ordinaria o una revisione limitata, un rinvio a tale fatto nonché la data di inizio dell’esercizio a partire dal quale vale l’esonero;
+- k.[^195] se la fondazione soggiace a una vigilanza, l’autorità di vigilanza non appena ha assunto la sua attività;
+- l.[^196] se la fondazione non effettua una revisione ordinaria o una revisione limitata, un rinvio a tale fatto nonché la data di inizio dell’esercizio a partire dal quale vale l’esonero;
 - m. se la fondazione effettua una revisione ordinaria o una revisione limitata, l’ufficio di revisione;
-- n.[^195] se la fondazione è dedita alla previdenza professionale, l’autorità di vigilanza di cui all’articolo 61 della legge federale del 25 giugno 1982[^196] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità;
-- o.[^197] se si tratta di una fondazione ecclesiastica o di una fondazione di famiglia, l’indicazione di tale fatto.
+- n.[^197] se la fondazione è dedita alla previdenza professionale, l’autorità di vigilanza di cui all’articolo 61 della legge federale del 25 giugno 1982[^198] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità;
+- o.[^199] se si tratta di una fondazione ecclesiastica o di una fondazione di famiglia, l’indicazione di tale fatto.
 
-<sup>2</sup> ...[^198]
+<sup>2</sup> ...[^200]
 
 ###### Art. 96 Scambio di informazioni tra l’ufficio del registro di commercio e l’autorità di vigilanza
 
@@ -1584,12 +1585,12 @@ L’iscrizione nel registro di commercio delle società in accomandita per inves
 - e. la data del contratto di società;
 - f. la durata della società;
 - g. lo scopo;
-- h.[^199] l’importo del capitale accomandato complessivo o i limiti del margine di variazione del capitale accomandato;
+- h.[^201] l’importo del capitale accomandato complessivo o i limiti del margine di variazione del capitale accomandato;
 - i. se l’importo del capitale accomandato è fornito interamente o parzialmente sotto forma di un conferimento in natura, il suo oggetto e valore;
 - j. la ditta, la sede e il numero d’identificazione delle imprese dei soci illimitatamente responsabili e le persone fisiche che agiscono in loro nome;
 - k. le persone autorizzate a rappresentare;
-- l.[^200] il fatto che l’audit è effettuato conformemente alle disposizioni della LICol[^201];
-- m.[^202] la società di audit abilitata.
+- l.[^202] il fatto che l’audit è effettuato conformemente alle disposizioni della LICol[^203];
+- m.[^204] la società di audit abilitata.
 
 ###### Art. 100 Scioglimento e cancellazione
 
@@ -1615,8 +1616,8 @@ L’iscrizione nel registro di commercio delle società di investimento a capita
 - j. nel caso di una limitazione della trasmissibilità delle azioni, un rinvio allo statuto per i dettagli;
 - k. i membri del consiglio di amministrazione;
 - l. le persone autorizzate a rappresentare;
-- m.[^203] il fatto che l’audit è effettuato conformemente alle disposizioni della LICol;
-- n. [^204] la società di audit abilitata;
+- m.[^205] il fatto che l’audit è effettuato conformemente alle disposizioni della LICol;
+- n. [^206] la società di audit abilitata;
 - o. l’organo di pubblicazione legale e gli altri organi di pubblicazione;
 - p. la forma delle comunicazioni del consiglio d’amministrazione agli azionisti prevista dallo statuto.
 
@@ -1628,15 +1629,15 @@ L’iscrizione nel registro di commercio delle società di investimento a capita
 
 <sup>1</sup>
 
-Con la notificazione per l’iscrizione di una società di investimento a capitale variabile occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:[^205]
+Con la notificazione per l’iscrizione di una società di investimento a capitale variabile occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:[^207]
 
 - a. l’atto costitutivo autentico;
 - b. lo statuto;
 - c. una prova che i membri del consiglio d’amministrazione hanno accettato la loro elezione;
-- d.[^206] una prova che la società di audit prevista dalla legge ha accettato la sua elezione;
+- d.[^208] una prova che la società di audit prevista dalla legge ha accettato la sua elezione;
 - e. il verbale della seduta costitutiva del consiglio d’amministrazione con l’elezione del presidente e l’attribuzione del diritto di firma;
 - f. nel caso di cui all’articolo 117 capoverso 3, la dichiarazione del domiciliatario secondo la quale egli concede alla società di investimento un domicilio legale nel luogo di sede di quest’ultima;
-- g.[^207] ...
+- g.[^209] ...
 
 <sup>2</sup> Le indicazioni che già figurano nell’atto costitutivo non necessitano di altri documenti giustificativi.
 
@@ -1648,7 +1649,7 @@ L’atto pubblico concernente l’atto costitutivo contiene le indicazioni segue
 - b. la dichiarazione dei promotori di costituire una società di investimento a capitale variabile;
 - c. la conferma dei promotori che lo statuto è stato stabilito;
 - d. il fatto che i membri del consiglio d’amministrazione sono stati eletti e i loro dati personali;
-- e.[^208] il fatto che la società di audit è stata eletta e i suoi dati personali;
+- e.[^210] il fatto che la società di audit è stata eletta e i suoi dati personali;
 - f. la menzione di tutti i documenti giustificativi e l’attestazione del pubblico ufficiale che tali documenti sono stati esibiti a lui stesso e ai promotori;
 - g. le firme dei promotori.
 
@@ -1668,11 +1669,11 @@ L’iscrizione nel registro di commercio delle società di investimento a capita
 - j. nel caso di diverse categorie di azioni, i diritti ad esse inerenti con un rinvio allo statuto per i dettagli;
 - k. i membri del consiglio di amministrazione;
 - l. le persone autorizzate a rappresentare;
-- m.[^209] il fatto che l’audit è effettuato conformemente alle disposizioni della LICol;
-- n.[^210] la società di audit abilitata;
+- m.[^211] il fatto che l’audit è effettuato conformemente alle disposizioni della LICol;
+- n.[^212] la società di audit abilitata;
 - o. l’organo di pubblicazione legale e gli altri organi di pubblicazione;
-- p.[^211] la forma delle comunicazioni della società ai suoi azionisti prevista dallo statuto;
-- q.[^212] ...
+- p.[^213] la forma delle comunicazioni della società ai suoi azionisti prevista dallo statuto;
+- q.[^214] ...
 
 ###### Art. 105 Scioglimento e cancellazione
 
@@ -1694,7 +1695,7 @@ Con la notificazione per l’iscrizione di un istituto di diritto pubblico occor
 
 <sup>2</sup> Le indicazioni che già figurano in altri documenti non necessitano di ulteriori documenti giustificativi.
 
-<sup>3</sup> Se è già stato attribuito all’istituto di diritto pubblico, il numero d’identificazione delle imprese deve essere indicato nella notificazione.[^213]
+<sup>3</sup> Se è già stato attribuito all’istituto di diritto pubblico, il numero d’identificazione delle imprese deve essere indicato nella notificazione.[^215]
 
 ###### Art. 107 Contenuto dell’iscrizione
 
@@ -1801,21 +1802,21 @@ L’iscrizione nel registro di commercio di succursali di enti giuridici con sed
 
 # Titolo 4: Disposizioni concernenti l’iscrizione applicabili a tutte le forme giuridiche
 
-## Capitolo 1: Numero d’identificazione delle imprese, forma giuridica, sede, scopo, dati personali e riferimento alle iscrizioni precedenti[^214]
+## Capitolo 1: Numero d’identificazione delle imprese, forma giuridica, sede, scopo, dati personali e riferimento alle iscrizioni precedenti[^216]
 
 ###### Art. 116 Numero d’identificazione delle imprese
 
-<sup>1</sup> Se l’ente giuridico non ne dispone ancora, il numero d’identificazione delle imprese gli è assegnato al più tardi al momento dell’iscrizione nel registro giornaliero.[^215]
+<sup>1</sup> Se l’ente giuridico non ne dispone ancora, il numero d’identificazione delle imprese gli è assegnato al più tardi al momento dell’iscrizione nel registro giornaliero.[^217]
 
 <sup>2</sup> Il numero d’identificazione delle imprese permette di identificare un ente giuridico in modo permanente. Tale numero è immutabile.
 
 <sup>3</sup>
 
-Il numero di identificazione delle imprese di un ente giuridico cancellato non può essere riassegnato. Il numero d’identificazione delle imprese viene riassegnato, quando:[^216]
+Il numero di identificazione delle imprese di un ente giuridico cancellato non può essere riassegnato. Il numero d’identificazione delle imprese viene riassegnato, quando:[^218]
 
-- a.[^217] un ente giuridico cancellato è nuovamente iscritto nel registro di commercio su ordine del tribunale;
+- a.[^219] un ente giuridico cancellato è nuovamente iscritto nel registro di commercio su ordine del tribunale;
 - b. una ditta individuale cancellata è nuovamente notificata per l’iscrizione nel registro di commercio su richiesta del titolare;
-- c.[^218] un’impresa individuale cancellata è iscritta d’ufficio nel registro di commercio nell’ambito di una procedura.[^219]
+- c.[^220] un’impresa individuale cancellata è iscritta d’ufficio nel registro di commercio nell’ambito di una procedura.[^221]
 
 <sup>4</sup> In caso di fusione mediante incorporazione, l’ente giuridico assuntore conserva il proprio numero d’identificazione delle imprese. In caso di fusione mediante combinazione, all’ente giuridico sorto dalla fusione è assegnato un nuovo numero d’identificazione delle imprese.
 
@@ -1823,15 +1824,15 @@ Il numero di identificazione delle imprese di un ente giuridico cancellato non p
 
 <sup>6</sup> Se una società in nome collettivo o in accomandita continua l’attività come ditta individuale conformemente all’articolo 579 CO, il numero d’identificazione delle imprese rimane invariato.
 
-###### Art. 116a[^220] Indicazione della forma giuridica nella ditta
+###### Art. 116a[^222] Indicazione della forma giuridica nella ditta
 
 <sup>1</sup> La forma giuridica nella ditta di una società commerciale o di una società cooperativa (art. 950 CO) dev’essere indicata con la pertinente designazione o con la sua abbreviazione in una lingua nazionale della Confederazione.
 
 <sup>2</sup> Le designazioni e le abbreviazioni sono elencate nell’allegato 2.
 
-<sup>3</sup> Per le forme giuridiche ai sensi della legge del 23 giugno 2006[^221] sugli investimenti collettivi sono applicabili le designazioni e le abbreviazioni in essa stabilite.
+<sup>3</sup> Per le forme giuridiche ai sensi della legge del 23 giugno 2006[^223] sugli investimenti collettivi sono applicabili le designazioni e le abbreviazioni in essa stabilite.
 
-###### Art. 117[^222] Sede, domicilio legale e altri indirizzi
+###### Art. 117[^224] Sede, domicilio legale e altri indirizzi
 
 <sup>1</sup> Come sede è iscritto il nome del Comune politico.
 
@@ -1847,9 +1848,9 @@ Il numero di identificazione delle imprese di un ente giuridico cancellato non p
 
 <sup>1</sup> Lo scopo deve essere definito in modo tale da permettere a terzi di identificare chiaramente il campo d’attività dell’ente giuridico.
 
-<sup>2</sup> Per l’iscrizione l’ufficio del registro di commercio riprende inalterata la formulazione dello scopo dell’ente giuridico dallo statuto o dall’atto di fondazione.[^223]
+<sup>2</sup> Per l’iscrizione l’ufficio del registro di commercio riprende inalterata la formulazione dello scopo dell’ente giuridico dallo statuto o dall’atto di fondazione.[^225]
 
-###### Art. 119[^224] Dati personali
+###### Art. 119[^226] Dati personali
 
 <sup>1</sup>
 
@@ -1889,17 +1890,17 @@ L’iscrizione di un ente giuridico in qualità di titolare di una funzione pres
 
 ###### Art. 120 Organi superiori di direzione o di amministrazione
 
-Le ditte individuali, le società commerciali, le persone giuridiche, nonché gli istituti di diritto pubblico non possono essere iscritti nel registro di commercio come membri dell’organo superiore di direzione o di amministrazione o come persone autorizzate a firmare. Sono fatti salvi l’articolo 98 LICol[^225] nonché l’iscrizione di liquidatori, revisori, amministratori di fallimenti o commissari.
+Le ditte individuali, le società commerciali, le persone giuridiche, nonché gli istituti di diritto pubblico non possono essere iscritti nel registro di commercio come membri dell’organo superiore di direzione o di amministrazione o come persone autorizzate a firmare. Sono fatti salvi l’articolo 98 LICol[^227] nonché l’iscrizione di liquidatori, revisori, amministratori di fallimenti o commissari.
 
 ###### Art. 121 Ufficio di revisione
 
 Ove debba essere iscritto un ufficio di revisione, si tralascia di iscrivere se si tratta di un’impresa di revisione sotto sorveglianza statale, di un perito revisore abilitato o di un revisore abilitato.
 
-###### Art. 122[^226] Riferimento all’iscrizione precedente
+###### Art. 122[^228] Riferimento all’iscrizione precedente
 
 Ogni iscrizione nel registro giornaliero contiene un riferimento alla pubblicazione nel Foglio ufficiale svizzero di commercio dell’ultima iscrizione concernente l’ente giuridico interessato. È necessario menzionare:
 
-- a.[^227] la data e il numero dell’edizione;
+- a.[^229] la data e il numero dell’edizione;
 - b. il numero di comunicazione della pubblicazione elettronica.
 
 ## Capitolo 2: Trasferimento della sede
@@ -1914,13 +1915,13 @@ Ogni iscrizione nel registro giornaliero contiene un riferimento alla pubblicazi
 
 Con la notificazione per l’iscrizione del trasferimento della sede occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:
 
-- a.[^228] ...
+- a.[^230] ...
 - b. se è necessario modificare lo statuto, la deliberazione concernente la modifica nonché una copia autenticata del nuovo statuto;
 - c. le firme autenticate delle persone che notificano l’iscrizione.
 
-<sup>3</sup> La decisione in merito all’iscrizione del trasferimento di sede compete all’ufficio del registro di commercio presso la nuova sede. Informa l’ufficio del registro di commercio presso la sede precedente in merito all’iscrizione da operare e gli ingiunge di procedere alla cancellazione dell’iscrizione precedente.[^229]
+<sup>3</sup> La decisione in merito all’iscrizione del trasferimento di sede compete all’ufficio del registro di commercio presso la nuova sede. Informa l’ufficio del registro di commercio presso la sede precedente in merito all’iscrizione da operare e gli ingiunge di procedere alla cancellazione dell’iscrizione precedente.[^231]
 
-<sup>4</sup> L’ufficio del registro di commercio presso la sede precedente trasmette all’ufficio del registro di commercio presso la nuova sede tutti i dati elettronici disponibili nel registro principale in previsione dell’iscrizione del trasferimento della sede. Tali dati sono ripresi nel registro principale senza ulteriori verifiche, ma non sono iscritti nel registro giornaliero né pubblicati nel Foglio ufficiale svizzero di commercio.[^230]
+<sup>4</sup> L’ufficio del registro di commercio presso la sede precedente trasmette all’ufficio del registro di commercio presso la nuova sede tutti i dati elettronici disponibili nel registro principale in previsione dell’iscrizione del trasferimento della sede. Tali dati sono ripresi nel registro principale senza ulteriori verifiche, ma non sono iscritti nel registro giornaliero né pubblicati nel Foglio ufficiale svizzero di commercio.[^232]
 
 <sup>5</sup>
 
@@ -1951,20 +1952,20 @@ L’iscrizione nel registro di commercio presso la sede precedente contiene le i
 
 <sup>1</sup> L’ufficio del registro di commercio presso la sede precedente trasmette all’ufficio del registro di commercio presso la nuova sede tutti i documenti giustificativi relativi alle iscrizioni effettuate presso la sede precedente.
 
-<sup>2</sup> Se la trasmissione è effettuata elettronicamente, la riservatezza deve essere garantita.[^231]
+<sup>2</sup> Se la trasmissione è effettuata elettronicamente, la riservatezza deve essere garantita.[^233]
 
 ### Sezione 2: Trasferimento in Svizzera della sede di un ente giuridico estero
 
 ###### Art. 126
 
-<sup>1</sup> Se un ente giuridico estero si sottopone al diritto svizzero conformemente alle prescrizioni della legge federale del 18 dicembre 1987[^232] sul diritto internazionale privato (LDIP) mediante un trasferimento della sede, per l’iscrizione nel registro di commercio si applicano le disposizioni sull’iscrizione di un nuovo ente giuridico.
+<sup>1</sup> Se un ente giuridico estero si sottopone al diritto svizzero conformemente alle prescrizioni della legge federale del 18 dicembre 1987[^234] sul diritto internazionale privato (LDIP) mediante un trasferimento della sede, per l’iscrizione nel registro di commercio si applicano le disposizioni sull’iscrizione di un nuovo ente giuridico.
 
 <sup>2</sup>
 
 Oltre ai documenti giustificativi necessari per l’iscrizione di un nuovo ente giuridico, le persone che notificano l’iscrizione devono fornire all’ufficio del registro di commercio anche i documenti giustificativi speciali seguenti:
 
 - a. una prova dell’esistenza legale dell’ente giuridico all’estero;
-- b.[^233] una prova dell’ammissibilità del trasferimento di sede transfrontaliero secondo il diritto estero o l’autorizzazione del Dipartimento federale di giustizia e polizia conformemente al capoverso 4;
+- b.[^235] una prova dell’ammissibilità del trasferimento di sede transfrontaliero secondo il diritto estero o l’autorizzazione del Dipartimento federale di giustizia e polizia conformemente al capoverso 4;
 - c. una prova che l’adattamento a una forma societaria del diritto svizzero è possibile;
 - d. una prova che l’ente giuridico ha trasferito il centro della sua attività in Svizzera;
 - e. nel caso di una società di capitali, la relazione di un perito revisore abilitato comprovante che il capitale sociale è coperto secondo il diritto svizzero.
@@ -1985,12 +1986,12 @@ Oltre alle indicazioni necessarie per una nuova iscrizione, l’iscrizione nel r
 
 <sup>1</sup>
 
-Se un ente giuridico svizzero trasferisce la sua sede all’estero conformemente alle prescrizioni della LDIP[^234], oltre ai documenti giustificativi necessari per la cancellazione dell’ente giuridico, le persone che notificano l’iscrizione devono fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:
+Se un ente giuridico svizzero trasferisce la sua sede all’estero conformemente alle prescrizioni della LDIP[^236], oltre ai documenti giustificativi necessari per la cancellazione dell’ente giuridico, le persone che notificano l’iscrizione devono fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:
 
 - a. una prova che l’ente giuridico continua a sussistere all’estero;
 - b. la relazione di un perito revisore abilitato attestante che i creditori hanno ottenuto garanzie, sono stati soddisfatti conformemente all’articolo 46 LFus o acconsentono alla cancellazione;
-- c.[^235] la decisione dell’organo competente con la quale l’ente giuridico si sottopone al diritto estero conformemente alle norme della LDIP;
-- d.[^236] se del caso, l’autorizzazione secondo la legge federale del 16 dicembre 1983[^237] sull’acquisto di fondi da parte di persone all’estero.
+- c.[^237] la decisione dell’organo competente con la quale l’ente giuridico si sottopone al diritto estero conformemente alle norme della LDIP;
+- d.[^238] se del caso, l’autorizzazione secondo la legge federale del 16 dicembre 1983[^239] sull’acquisto di fondi da parte di persone all’estero.
 
 <sup>2</sup> Se è notificato il trasferimento della sede di un ente giuridico svizzero all’estero, l’ufficio del registro di commercio lo comunica alle autorità fiscali federali e cantonali. È possibile procedere alla cancellazione soltanto dopo che queste autorità hanno dato il loro consenso.
 
@@ -2010,7 +2011,7 @@ L’iscrizione nel registro di commercio contiene:
 
 ###### Art. 128 Momento della notificazione
 
-Gli enti giuridici possono notificare fusioni, scissioni e trasferimenti di patrimonio per l’iscrizione nel registro di commercio soltanto dopo aver ottenuto le approvazioni delle altre autorità previste dalla legge. Questo si applica in particolare nel caso di ristrutturazioni che adempiono i requisiti di una concentrazione il cui annuncio è obbligatorio ai sensi dell’articolo 9 della legge del 6 ottobre 1995[^238] sui cartelli o che necessitano di un’autorizzazione da parte dell’autorità di vigilanza conformemente agli articoli 3 e 5 della legge federale del 17 dicembre 2004[^239] sulla sorveglianza delle imprese di assicurazione.
+Gli enti giuridici possono notificare fusioni, scissioni e trasferimenti di patrimonio per l’iscrizione nel registro di commercio soltanto dopo aver ottenuto le approvazioni delle altre autorità previste dalla legge. Questo si applica in particolare nel caso di ristrutturazioni che adempiono i requisiti di una concentrazione il cui annuncio è obbligatorio ai sensi dell’articolo 9 della legge del 6 ottobre 1995[^240] sui cartelli o che necessitano di un’autorizzazione da parte dell’autorità di vigilanza conformemente agli articoli 3 e 5 della legge federale del 17 dicembre 2004[^241] sulla sorveglianza delle imprese di assicurazione.
 
 ###### Art. 129 Momento dell’iscrizione
 
@@ -2018,7 +2019,7 @@ Gli enti giuridici possono notificare fusioni, scissioni e trasferimenti di patr
 
 <sup>2</sup> Se gli enti giuridici non appartengono tutti allo stesso distretto del registro, i diversi uffici del registro di commercio coordinano i tempi dell’iscrizione.
 
-<sup>3</sup> Tale disposizione si applica anche per l’iscrizione di un conferimento in natura operato mediante trasferimento di patrimonio.[^240]
+<sup>3</sup> Tale disposizione si applica anche per l’iscrizione di un conferimento in natura operato mediante trasferimento di patrimonio.[^242]
 
 ### Sezione 2: Fusione di enti giuridici
 
@@ -2026,7 +2027,7 @@ Gli enti giuridici possono notificare fusioni, scissioni e trasferimenti di patr
 
 <sup>1</sup> Ognuno degli enti giuridici partecipanti alla fusione deve notificare per l’iscrizione i fatti che lo riguardano all’ufficio del registro di commercio (art. 21 cpv. 1 LFus) in una delle lingue ufficiali dell’ufficio del registro di commercio interessato.
 
-<sup>2</sup> Se gli enti giuridici partecipanti alla fusione non appartengono tutti al medesimo distretto del registro, la decisione in merito all’iscrizione della fusione compete all’ufficio del registro di commercio presso la sede dell’ente giuridico assuntore. Tale ufficio informa gli uffici del registro di commercio della sede degli enti giuridici trasferenti in merito all’iscrizione da operare e ingiunge loro di procedere alla cancellazione dell’iscrizione precedente senza ulteriori verifiche. Su richiesta trasmette loro le copie della notificazione e dei documenti giustificativi.[^241]
+<sup>2</sup> Se gli enti giuridici partecipanti alla fusione non appartengono tutti al medesimo distretto del registro, la decisione in merito all’iscrizione della fusione compete all’ufficio del registro di commercio presso la sede dell’ente giuridico assuntore. Tale ufficio informa gli uffici del registro di commercio della sede degli enti giuridici trasferenti in merito all’iscrizione da operare e ingiunge loro di procedere alla cancellazione dell’iscrizione precedente senza ulteriori verifiche. Su richiesta trasmette loro le copie della notificazione e dei documenti giustificativi.[^243]
 
 <sup>3</sup> Tutti i documenti giustificativi e i dati elettronici riguardanti le iscrizioni degli enti giuridici trasferenti devono essere trasmessi all’ufficio del registro di commercio presso la sede dell’ente giuridico assuntore dopo la loro cancellazione e conservati con gli atti riguardanti l’ente giuridico assuntore.
 
@@ -2037,7 +2038,7 @@ Gli enti giuridici possono notificare fusioni, scissioni e trasferimenti di patr
 Con la notificazione per l’iscrizione della fusione, gli enti giuridici partecipanti devono fornire i documenti giustificativi seguenti:
 
 - a. il contratto di fusione (art. 12 e 13 LFus);
-- b.[^242] i bilanci di fusione degli enti giuridici trasferenti e, se del caso, i bilanci dei conti intermedi (art. 11 LFus);
+- b.[^244] i bilanci di fusione degli enti giuridici trasferenti e, se del caso, i bilanci dei conti intermedi (art. 11 LFus);
 - c. le decisioni di fusione degli enti giuridici partecipanti, se necessario documentate da un atto pubblico (art. 18 e 20 LFus);
 - d. le relazioni di revisione degli enti giuridici partecipanti (art. 15 LFus);
 - e. in caso di fusione mediante incorporazione (art. 9 e 21 cpv. 2 LFus), se necessario, i documenti giustificativi relativi all’aumento di capitale;
@@ -2056,7 +2057,7 @@ Con la notificazione per l’iscrizione della fusione, gli enti giuridici partec
 L’iscrizione nel registro di commercio dell’ente giuridico assuntore contiene le indicazioni seguenti:
 
 - a. la ditta o il nome, la sede e il numero d’identificazione delle imprese degli enti giuridici partecipanti alla fusione;
-- b.[^243] la data del contratto di fusione e dei bilanci di fusione degli enti giuridici trasferenti;
+- b.[^245] la data del contratto di fusione e dei bilanci di fusione degli enti giuridici trasferenti;
 - c. il valore complessivo degli attivi e dei passivi trasferiti;
 - d. se del caso, le quote sociali e i diritti societari, come pure l’eventuale conguaglio riconosciuti ai soci della società trasferente (art. 7 LFus);
 - e. se del caso, l’indennità (art. 8 LFus);
@@ -2077,7 +2078,7 @@ L’iscrizione nel registro di commercio dell’ente giuridico trasferente conti
 
 <sup>1</sup> Ognuna delle società partecipanti alla scissione deve chiedere l’iscrizione dei fatti che la riguardano all’ufficio del registro di commercio (art. 51 cpv. 1 LFus) in una delle lingue ufficiali del registro di commercio interessato.
 
-<sup>2</sup> Se le società partecipanti alla scissione non appartengono tutte al medesimo distretto del registro, la decisione in merito all’iscrizione della scissione compete all’ufficio del registro di commercio presso la sede della società trasferente. Tale ufficio informa gli uffici del registro di commercio della sede degli enti giuridici assuntori in merito all’iscrizione da operare e ingiunge loro di procedere alla cancellazione dell’iscrizione precedente senza ulteriori verifiche. Su richiesta trasmette loro le copie della notificazione e dei documenti giustificativi.[^244]
+<sup>2</sup> Se le società partecipanti alla scissione non appartengono tutte al medesimo distretto del registro, la decisione in merito all’iscrizione della scissione compete all’ufficio del registro di commercio presso la sede della società trasferente. Tale ufficio informa gli uffici del registro di commercio della sede degli enti giuridici assuntori in merito all’iscrizione da operare e ingiunge loro di procedere alla cancellazione dell’iscrizione precedente senza ulteriori verifiche. Su richiesta trasmette loro le copie della notificazione e dei documenti giustificativi.[^246]
 
 ###### Art. 134 Documenti giustificativi
 
@@ -2131,7 +2132,7 @@ Nel caso di una separazione, l’iscrizione nel registro di commercio della soci
 Con la notificazione per l’iscrizione della trasformazione (art. 66 LFus) occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:
 
 - a. il progetto di trasformazione (art. 59 e 60 LFus);
-- b.[^245] il bilancio di trasformazione e, se del caso, il bilancio del conto intermedio (art. 58 LFus);
+- b.[^247] il bilancio di trasformazione e, se del caso, il bilancio del conto intermedio (art. 58 LFus);
 - c. la decisione di trasformazione documentata da atto pubblico (art. 64 e 65 LFus);
 - d. la relazione di revisione (art. 62 LFus);
 - e. se le circostanze lo richiedono, i documenti giustificativi relativi alla costituzione della nuova forma giuridica (art. 57 LFus).
@@ -2144,7 +2145,7 @@ L’iscrizione nel registro di commercio di una trasformazione contiene le indic
 
 - a. la ditta o il nome nonché la forma giuridica prima e dopo la trasformazione;
 - b. in caso di una persona giuridica, la data del nuovo statuto;
-- c.[^246] la data del progetto di trasformazione e del bilancio di trasformazione;
+- c.[^248] la data del progetto di trasformazione e del bilancio di trasformazione;
 - d. il valore complessivo degli attivi e dei passivi;
 - e. le quote sociali e i diritti societari riconosciuti ai soci;
 - f. gli altri dati necessari per la nuova forma giuridica.
@@ -2177,7 +2178,7 @@ Con la notificazione per l’iscrizione della fusione (art. 83 cpv. 3 LFus), l�
 
 - a. la decisione di approvazione della fusione (art. 83 cpv. 3 LFus);
 - b. il contratto di fusione, se necessario, documentato da atto pubblico (art. 79 LFus);
-- c.[^247] i bilanci di fusione delle fondazioni trasferenti e, se del caso, i bilanci intermedi (art. 80 LFus);
+- c.[^249] i bilanci di fusione delle fondazioni trasferenti e, se del caso, i bilanci intermedi (art. 80 LFus);
 - d. la relazione di revisione (art. 81 LFus);
 - e. in caso di fusione mediante combinazione, i documenti giustificativi relativi alla costituzione di una fondazione.
 
@@ -2204,10 +2205,10 @@ Con la notificazione per l’iscrizione del trasferimento di patrimonio (art. 87
 
 <sup>1</sup>
 
-Con la notificazione per l’iscrizione della fusione (art. 95 cpv. 4 LFus), l’autorità di vigilanza dell’istituto di previdenza trasferente deve fornire all’ufficio del registro di commercio presso la sede dell’istituto di previdenza assuntore i documenti giustificativi seguenti:[^248]
+Con la notificazione per l’iscrizione della fusione (art. 95 cpv. 4 LFus), l’autorità di vigilanza dell’istituto di previdenza trasferente deve fornire all’ufficio del registro di commercio presso la sede dell’istituto di previdenza assuntore i documenti giustificativi seguenti:[^250]
 
 - a. il contratto di fusione (art. 90 LFus);
-- b.[^249] i bilanci di fusione degli istituti di previdenza trasferenti e, se del caso, i bilanci dei conti intermedi (art. 89 Lfus);
+- b.[^251] i bilanci di fusione degli istituti di previdenza trasferenti e, se del caso, i bilanci dei conti intermedi (art. 89 Lfus);
 - c. le relazioni di revisione degli istituti di previdenza partecipanti (art. 92 LFus);
 - d. le decisioni di fusione degli istituti di previdenza partecipanti (art. 94 LFus);
 - e. la decisione di approvazione della fusione dell’autorità di vigilanza (art. 95 cpv. 3 LFus);
@@ -2249,10 +2250,10 @@ Con la notificazione per l’iscrizione della fusione, della trasformazione e de
 
 <sup>1</sup>
 
-Con la notificazione per l’iscrizione di una fusione con una società svizzera (art. 163*a* LDIP[^250]), oltre ai documenti giustificativi di cui all’articolo 131, occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:
+Con la notificazione per l’iscrizione di una fusione con una società svizzera (art. 163*a* LDIP[^252]), oltre ai documenti giustificativi di cui all’articolo 131, occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:
 
 - a. una prova dell’esistenza legale all’estero dell’ente giuridico trasferente;
-- b.[^251] una prova dell’ammissibilità della fusione transfrontaliera secondo il diritto estero;
+- b.[^253] una prova dell’ammissibilità della fusione transfrontaliera secondo il diritto estero;
 - c. la prova che le entità giuridiche partecipanti alla fusione sono compatibili.
 
 <sup>2</sup>
@@ -2260,9 +2261,9 @@ Con la notificazione per l’iscrizione di una fusione con una società svizzera
 Con la notificazione per l’iscrizione della cancellazione dell’ente giuridico trasferente in caso di una fusione con una società estera (art. 163*b* LDIP), oltre ai documenti giustificativi di cui all’articolo 131, occorre fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:
 
 - a. la prova dell’esistenza legale dell’ente giuridico assuntore all’estero;
-- b.[^252] una prova dell’ammissibilità della fusione transfrontaliera secondo il diritto estero;
+- b.[^254] una prova dell’ammissibilità della fusione transfrontaliera secondo il diritto estero;
 - c. il rapporto, la prova e l’attestazione di cui all’articolo 164 LDIP;
-- d.[^253] l’approvazione delle autorità fiscali federali e cantonali della cancellazione dell’ente giuridico dal registro di commercio.
+- d.[^255] l’approvazione delle autorità fiscali federali e cantonali della cancellazione dell’ente giuridico dal registro di commercio.
 
 <sup>3</sup> Il contenuto dell’iscrizione è regolato dall’articolo 132. L’iscrizione menziona inoltre che si tratta di una fusione transfrontaliera secondo la LDIP.
 
@@ -2289,7 +2290,7 @@ L’iscrizione contiene:
 - a. i dati personali del mandante;
 - b. i dati personali del procuratore;
 - c. il tipo di autorizzazione a firmare;
-- d.[^254] il numero d’identificazione delle imprese attribuito alla procura non commerciale.
+- d.[^256] il numero d’identificazione delle imprese attribuito alla procura non commerciale.
 
 <sup>3</sup>
 
@@ -2321,7 +2322,7 @@ L’iscrizione contiene:
 - b. la data della sua costituzione;
 - c. l’indirizzo dell’indivisione;
 - d. i dati personali del capo dell’indivisione;
-- e.[^255] il numero d’identificazione delle imprese attribuito all’indivisione.
+- e.[^257] il numero d’identificazione delle imprese attribuito all’indivisione.
 
 <sup>4</sup> La notificazione della cancellazione spetta al capo dell’indivisione.
 
@@ -2335,13 +2336,13 @@ L’iscrizione contiene:
 
 ## Capitolo 1: Iscrizione lacunosa o inesatta
 
-###### Art. 152[^256] Contenuto dellediffide dell’ufficio del registro di commercio
+###### Art. 152[^258] Contenuto dellediffide dell’ufficio del registro di commercio
 
-<sup>1</sup> Nei casi di cui agli articoli 934 capoverso 2, 934*a* capoversi 1 e 2, 938 capoverso 1 e 939 capoverso 1 CO, l’ufficio del registro di commercio ingiunge all’ente giuridico di procedere alla notificazione necessaria o di comprovare che l’iscrizione, la modifica o la cancellazione non è necessaria. Impartisce all’ente giuridico un termine a tal fine.[^257]
+<sup>1</sup> Nei casi di cui agli articoli 934 capoverso 2, 934*a* capoversi 1 e 2, 938 capoverso 1 e 939 capoverso 1 CO, l’ufficio del registro di commercio ingiunge all’ente giuridico di procedere alla notificazione necessaria o di comprovare che l’iscrizione, la modifica o la cancellazione non è necessaria. Impartisce all’ente giuridico un termine a tal fine.[^259]
 
 <sup>2</sup> La diffida menziona le prescrizioni determinanti e le conseguenze giuridiche nel caso in cui non le sia dato seguito.
 
-###### Art. 152a[^258] Notificazioni delle diffide dell’ufficio del registro di commercio
+###### Art. 152a[^260] Notificazioni delle diffide dell’ufficio del registro di commercio
 
 <sup>1</sup>
 
@@ -2361,7 +2362,7 @@ La notificazione è fatta mediante pubblicazione nel Foglio ufficiale svizzero d
 
 <sup>4</sup> La notificazione è considerata avvenuta il giorno della pubblicazione.
 
-###### Art. 153[^259] Decisione
+###### Art. 153[^261] Decisione
 
 <sup>1</sup>
 
@@ -2376,9 +2377,9 @@ Se l’ente giuridico non dà seguito alla diffida entro il termine previsto, l�
 
 <sup>3</sup> L’ufficio del registro di commercio non emana alcuna decisione se trasmette il caso al tribunale o all’autorità di vigilanza (art. 934 e 939 CO).
 
-###### Art. 153a a 153c[^260]
+###### Art. 153a a 153c[^262]
 
-###### Art. 154[^261] Funzioni incompatibili con il divieto di esercitare un’attività
+###### Art. 154[^263] Funzioni incompatibili con il divieto di esercitare un’attività
 
 <sup>1</sup> In caso di iscrizioni incompatibili con il divieto di esercitare un’attività, l’ufficio del registro di commercio ingiunge all’ente giuridico di notificare le modifiche necessarie per porre fine all’incompatibilità (art. 928*a* cpv. 2<sup>quater</sup> CO).
 
@@ -2386,9 +2387,9 @@ Se l’ente giuridico non dà seguito alla diffida entro il termine previsto, l�
 
 <sup>3</sup> Si applicano gli articoli 152*a* e 153.
 
-###### Art. 155 e 156[^262]
+###### Art. 155 e 156[^264]
 
-###### Art. 157[^263] Determinazione degli enti giuridici soggetti all’obbligo di iscrizione e delle modifiche di fatti iscritti[^264]
+###### Art. 157[^265] Determinazione degli enti giuridici soggetti all’obbligo di iscrizione e delle modifiche di fatti iscritti[^266]
 
 <sup>1</sup>
 
@@ -2397,7 +2398,7 @@ Gli uffici del registro di commercio ricercano periodicamente:
 - a. gli enti giuridici soggetti all’obbligo di iscrizione non iscritti;
 - b. le iscrizioni che non corrispondono più ai fatti.
 
-<sup>2</sup> A tal fine possono chiedere ai tribunali e alle autorità della Confederazione, dei Cantoni, dei distretti e dei Comuni di comunicare loro gratuitamente e per scritto informazioni concernenti enti giuridici soggetti a iscrizione e fatti che potrebbero motivare un obbligo di iscrizione, di modifica o di cancellazione. Detti tribunali e autorità devono inoltre collaborare all’accertamento dell’identità delle persone fisiche conformemente agli articoli 24*a*e 24*b.*[^265]
+<sup>2</sup> A tal fine possono chiedere ai tribunali e alle autorità della Confederazione, dei Cantoni, dei distretti e dei Comuni di comunicare loro gratuitamente e per scritto informazioni concernenti enti giuridici soggetti a iscrizione e fatti che potrebbero motivare un obbligo di iscrizione, di modifica o di cancellazione. Detti tribunali e autorità devono inoltre collaborare all’accertamento dell’identità delle persone fisiche conformemente agli articoli 24*a*e 24*b.*[^267]
 
 <sup>3</sup> Gli uffici del registro di commercio invitano almeno ogni tre anni le autorità dei Comuni o dei distretti a comunicare loro le nuove imprese sorte o le modifiche di fatti iscritti. A tal fine trasmettono un elenco delle iscrizioni concernenti la loro circoscrizione.
 
@@ -2419,15 +2420,15 @@ In relazione alla procedura fallimentare il tribunale o l’autorità comunica a
 - f. la nomina di un’amministrazione speciale del fallimento;
 - g. la sospensione per mancanza di attivo;
 - h. la riapertura della procedura fallimentare;
-- i. la chiusura della procedura fallimentare.[^266]
+- i. la chiusura della procedura fallimentare.[^268]
 
 <sup>2</sup> Dopo aver ricevuto la comunicazione del giudice o dell’autorità, l’ufficio del registro di commercio procede senza indugio alla relativa iscrizione nel registro di commercio.
 
 <sup>3</sup> Se una fondazione è soppressa a seguito di fallimento, è possibile procedere alla sua cancellazione soltanto dopo che l’autorità di vigilanza ha confermato di non avere più interesse alcuno al mantenimento dell’iscrizione.
 
-<sup>4</sup> …[^267]
+<sup>4</sup> …[^269]
 
-###### Art. 159[^268] Contenuto dell’iscrizione del fallimento
+###### Art. 159[^270] Contenuto dell’iscrizione del fallimento
 
 L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 
@@ -2443,7 +2444,7 @@ L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
   - 3. in caso di società di persone e di persone giuridiche, la ditta o il nome senza l’aggiunta della menzione «in liquidazione» o «in liq.»;
 - c. se è nominata un’amministrazione speciale del fallimento,
   - 1. il fatto che è stata nominata un’amministrazione speciale del fallimento,
-  - 2.[^269] la data della deliberazione,
+  - 2.[^271] la data della deliberazione,
   - 3. i dati personali dell’amministrazione speciale del fallimento;
 - d.
   se la procedura fallimentare è sospesa per mancanza di attivo:
@@ -2459,7 +2460,7 @@ L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
   - 1. il fatto che la procedura fallimentare è stata chiusa,
   - 2. la data della decisione di chiusura.
 
-###### Art. 159a[^270] Cancellazione d’ufficio in caso di fallimento
+###### Art. 159a[^272] Cancellazione d’ufficio in caso di fallimento
 
 <sup>1</sup>
 
@@ -2477,7 +2478,7 @@ L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 
 ###### Art. 160 Moratoria
 
-<sup>1</sup> Il tribunale comunica all’ufficio del registro di commercio la concessione della moratoria definitiva o provvisoria e trasmette il dispositivo della sua decisione, sempreché l’articolo 293*c* capoverso 2 LEF[^271] non preveda la rinuncia alla comunicazione.[^272]
+<sup>1</sup> Il tribunale comunica all’ufficio del registro di commercio la concessione della moratoria definitiva o provvisoria e trasmette il dispositivo della sua decisione, sempreché l’articolo 293*c* capoverso 2 LEF[^273] non preveda la rinuncia alla comunicazione.[^274]
 
 <sup>2</sup> Dopo la ricezione della comunicazione del tribunale, l’ufficio del registro di commercio procede senza indugio all’iscrizione.
 
@@ -2489,13 +2490,13 @@ L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 - b. i dati personali del commissario;
 - c. se il giudice del concordato ha ordinato che determinati atti possono essere compiuti validamente soltanto con il concorso del commissario o ha autorizzato il commissario a proseguire l’attività aziendale in luogo del debitore, un rinvio a tale fatto.
 
-<sup>4</sup> Se la moratoria è sospesa, tale fatto deve essere iscritto nel registro di commercio.[^273]
+<sup>4</sup> Se la moratoria è sospesa, tale fatto deve essere iscritto nel registro di commercio.[^275]
 
 ###### Art. 161 Concordato con abbandono dell’attivo
 
 <sup>1</sup>
 
-Il tribunale comunica all’ufficio del registro di commercio l’omologazione di un concordato con abbandono dell’attivo (art. 308 LEF[^274]) e trasmette i documenti giustificativi seguenti:
+Il tribunale comunica all’ufficio del registro di commercio l’omologazione di un concordato con abbandono dell’attivo (art. 308 LEF[^276]) e trasmette i documenti giustificativi seguenti:
 
 - a. una copia del concordato;
 - b. il dispositivo della sentenza.
@@ -2515,7 +2516,7 @@ L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 
 <sup>5</sup> L’iscrizione nel registro di commercio menziona la cancellazione e il motivo della cancellazione.
 
-# Titolo 6:[^275] Reiscrizione di enti giuridici cancellati
+# Titolo 6:[^277] Reiscrizione di enti giuridici cancellati
 
 ###### Art. 162 e 163
 
@@ -2529,7 +2530,7 @@ In caso di reiscrizione di un ente giuridico cancellato (art. 935 CO) è riprist
 
 *Abrogato*
 
-# Titolo 7: Conservazione e consegna di atti e qualità dei dati[^276]
+# Titolo 7: Conservazione e consegna di atti e qualità dei dati[^278]
 
 ###### Art. 166 Conservazione delle notificazioni, dei documenti giustificativi e della corrispondenza
 
@@ -2543,15 +2544,15 @@ In caso di reiscrizione di un ente giuridico cancellato (art. 935 CO) è riprist
 
 <sup>5</sup> Se la legge o l’ordinanza prescrive il deposito presso l’ufficio del registro di commercio di documenti che non sono considerati documenti giustificativi, occorre munirli del numero d’identificazione delle imprese del relativo ente giuridico e conservarli insieme con i documenti giustificativi di quest’ultimo.
 
-<sup>6</sup> Notificazioni, documenti giustificativi o altri documenti in forma cartacea possono essere digitalizzati dall’ufficio del registro di commercio ai fini dell’archiviazione e autenticati conformemente all’OAPuE[^277] e in particolare al suo articolo 13. I documenti cartacei rilegati possono essere sciolti ai fini della digitalizzazione. Gli originali cartacei possono essere distrutti, a condizione che il diritto cantonale non lo escluda.[^278]
+<sup>6</sup> Notificazioni, documenti giustificativi o altri documenti in forma cartacea possono essere digitalizzati dall’ufficio del registro di commercio ai fini dell’archiviazione e autenticati conformemente all’OAPuE[^279] e in particolare al suo articolo 13. I documenti cartacei rilegati possono essere sciolti ai fini della digitalizzazione. Gli originali cartacei possono essere distrutti, a condizione che il diritto cantonale non lo escluda.[^280]
 
-<sup>7</sup> Notificazioni, documenti giustificativi o altri documenti in forma elettronica non possono essere cancellati. Devono essere conservati dall’ufficio del registro di commercio in modo da impedire che i dati possano essere modificati.[^279]
+<sup>7</sup> Notificazioni, documenti giustificativi o altri documenti in forma elettronica non possono essere cancellati. Devono essere conservati dall’ufficio del registro di commercio in modo da impedire che i dati possano essere modificati.[^281]
 
 ###### Art. 167 Consegna di atti in forma cartacea
 
 <sup>1</sup>
 
-La consegna degli originali in forma cartacea di atti degli uffici cantonali del registro di commercio può essere richiesta per scritto dalle autorità seguenti:[^280]
+La consegna degli originali in forma cartacea di atti degli uffici cantonali del registro di commercio può essere richiesta per scritto dalle autorità seguenti:[^282]
 
 - a. il tribunale;
 - b. il giudice dell’istruzione;
@@ -2559,7 +2560,7 @@ La consegna degli originali in forma cartacea di atti degli uffici cantonali del
 - d. l’autorità cantonale di vigilanza;
 - e. l’UFRC;
 - f. l’autorità federale di vigilanza sulle banche e sui mercati finanziari;
-- g.[^281] l’Autorità federale di sorveglianza dei revisori.
+- g.[^283] l’Autorità federale di sorveglianza dei revisori.
 
 <sup>2</sup> L’autorità conferma la ricezione degli atti. Gli originali sono restituiti al più tardi al termine della procedura per la quale sono stati utilizzati.
 
@@ -2571,7 +2572,7 @@ La consegna degli originali in forma cartacea di atti degli uffici cantonali del
 
 Gli atti in forma elettronica sono forniti soltanto come copie autenticate.
 
-###### Art. 169[^282] Qualità dei dati
+###### Art. 169[^284] Qualità dei dati
 
 <sup>1</sup>
 
@@ -2611,9 +2612,9 @@ Allo scopo di attuare le nuove disposizioni in materia di ufficio di revisione, 
 
 ###### Art. 171
 
-Tutte le direttive, circolari e comunicazioni del Dipartimento federale di giustizia e polizia e dell’UFRC emanate in base all’ordinanza del 7 giugno 1937[^283] sul registro di commercio sono abrogate, eccettuate:
+Tutte le direttive, circolari e comunicazioni del Dipartimento federale di giustizia e polizia e dell’UFRC emanate in base all’ordinanza del 7 giugno 1937[^285] sul registro di commercio sono abrogate, eccettuate:
 
-- [tab] a. e b.[^284] ...
+- [tab] a. e b.[^286] ...
 - c. la direttiva dell’UFRC del 13 gennaio 1998 all’indirizzo degli uffici cantonali del registro di commercio sull’acquisto di fondi da parte di persone all’estero;
 - d. la comunicazione dell’UFRC del 15 agosto 2001 all’indirizzo delle autorità cantonali del registro di commercio concernente i conferimenti in natura e le assunzioni di beni;
 - e. la direttiva dell’UFRC all’indirizzo degli uffici cantonali del registro di commercio concernente l’iscrizione dei servizi pubblici di controllo delle finanze del 12 ottobre 2007.
@@ -2636,19 +2637,19 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 ###### Art. 174 Rinuncia a una revisione limitata
 
-La rinuncia a una revisione limitata conformemente all’articolo 62 della presente ordinanza può essere iscritta nel registro di commercio soltanto se un membro del consiglio d’amministrazione conferma per scritto che l’ufficio di revisione ha controllato il conto annuale dell’ultimo esercizio prima dell’entrata in vigore del nuovo diritto (art. 7 delle disp. trans. della mod. del 16 dic. 2005[^285] del Codice delle obbligazioni, diritto della società a garanzia limitata e adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali).
+La rinuncia a una revisione limitata conformemente all’articolo 62 della presente ordinanza può essere iscritta nel registro di commercio soltanto se un membro del consiglio d’amministrazione conferma per scritto che l’ufficio di revisione ha controllato il conto annuale dell’ultimo esercizio prima dell’entrata in vigore del nuovo diritto (art. 7 delle disp. trans. della mod. del 16 dic. 2005[^287] del Codice delle obbligazioni, diritto della società a garanzia limitata e adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali).
 
 ###### Art. 175 Notificazione e documenti giustificativi in forma elettronica
 
 Gli uffici del registro di commercio devono essere in grado di accettare le notificazioni e i documenti giustificativi in forma elettronica al più tardi cinque anni dopo l’entrata in vigore della presente ordinanza.
 
-###### Art. 175a[^286]
+###### Art. 175a[^288]
 
 Al più tardi dal 1° gennaio 2013, gli uffici del registro di commercio devono iscrivere i dati necessari all’identificazione delle persone fisiche secondo l’articolo 24*b*.
 
 ###### Art. 176 Diritto delle ditte commerciali
 
-Se, fondandosi sull’articolo 2 capoverso 4 delle disposizioni transitorie della modifica del Codice delle obbligazioni del 16 dicembre 2005[^287] (diritto della società a garanzia limitata nonché adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), l’ufficio cantonale del registro di commercio completa d’ufficio la ditta di una società anonima o di una società cooperativa senza che l’ente giuridico abbia adeguato lo statuto, siffatto ufficio cantonale del registro di commercio respinge ogni ulteriore notificazione per l’iscrizione di una modifica statutaria fintantoché lo statuto non è stato adeguato per quanto concerne la ditta.
+Se, fondandosi sull’articolo 2 capoverso 4 delle disposizioni transitorie della modifica del Codice delle obbligazioni del 16 dicembre 2005[^289] (diritto della società a garanzia limitata nonché adeguamento del diritto della società anonima, della società cooperativa, del registro di commercio e delle ditte commerciali), l’ufficio cantonale del registro di commercio completa d’ufficio la ditta di una società anonima o di una società cooperativa senza che l’ente giuridico abbia adeguato lo statuto, siffatto ufficio cantonale del registro di commercio respinge ogni ulteriore notificazione per l’iscrizione di una modifica statutaria fintantoché lo statuto non è stato adeguato per quanto concerne la ditta.
 
 ###### Art. 177 Nomi commerciali e insegne
 
@@ -2656,11 +2657,11 @@ I nomi commerciali e le insegne iscritti nel registro di commercio sono cancella
 
 ###### Art. 178 Indice alfabetico delle ditte secondo il diritto previgente
 
-È concesso il diritto di consultare l’indice alfabetico delle ditte conformemente all’articolo 14 dell’ordinanza sul registro di commercio nel testo del 6 maggio 1970[^288].
+È concesso il diritto di consultare l’indice alfabetico delle ditte conformemente all’articolo 14 dell’ordinanza sul registro di commercio nel testo del 6 maggio 1970[^290].
 
 ###### Art. 179 Documenti concernenti i revisori particolarmente qualificati
 
-La menzione, iscritta nel registro di commercio, dei documenti che attestano i requisiti professionali dei revisori particolarmente qualificati ai sensi dell’articolo 86*a* capoverso 2 dell’ordinanza sul registro di commercio nella versione del 9 giugno 1992[^289], è cancellata d’ufficio dal registro principale un anno dopo l’entrata in vigore della presente ordinanza. L’approvazione dell’UFRC e la pubblicazione nel Foglio ufficiale svizzero di commercio non sono necessarie. I documenti sono conservati fino al 1° gennaio 2018.
+La menzione, iscritta nel registro di commercio, dei documenti che attestano i requisiti professionali dei revisori particolarmente qualificati ai sensi dell’articolo 86*a* capoverso 2 dell’ordinanza sul registro di commercio nella versione del 9 giugno 1992[^291], è cancellata d’ufficio dal registro principale un anno dopo l’entrata in vigore della presente ordinanza. L’approvazione dell’UFRC e la pubblicazione nel Foglio ufficiale svizzero di commercio non sono necessarie. I documenti sono conservati fino al 1° gennaio 2018.
 
 ###### Art. 180 Procedure relative alle iscrizioni d’ufficio
 
@@ -2670,9 +2671,9 @@ Le procedure relative alle iscrizioni d’ufficio, avviate prima dell’entrata 
 
 I Cantoni adeguano i propri rimedi giuridici contro le decisioni dell’ufficio del registro di commercio alle disposizioni dell’articolo 165 entro due anni dall’entrata in vigore della presente ordinanza.
 
-###### Art. 181a[^290] Disposizioni transitorie della modifica dell’11 novembre 2015relative all’art. 52 cpv. 2 CC nella versione del 12 dicembre 2014
+###### Art. 181a[^292] Disposizioni transitorie della modifica dell’11 novembre 2015relative all’art. 52 cpv. 2 CC nella versione del 12 dicembre 2014
 
-<sup>1</sup> Le fondazioni ecclesiastiche che al momento dell’entrata in vigore della modifica del 12 dicembre 2014[^291] del Codice civile[^292] (art. 52 cpv. 2) non sono iscritte nel registro di commercio vengono iscritte anche se non è disponibile né un atto di fondazione né un estratto autenticato della disposizione a causa di morte.
+<sup>1</sup> Le fondazioni ecclesiastiche che al momento dell’entrata in vigore della modifica del 12 dicembre 2014[^293] del Codice civile[^294] (art. 52 cpv. 2) non sono iscritte nel registro di commercio vengono iscritte anche se non è disponibile né un atto di fondazione né un estratto autenticato della disposizione a causa di morte.
 
 <sup>2</sup>
 
@@ -2687,7 +2688,7 @@ In tal caso l’organo superiore della fondazione deve constatare l’esistenza 
 - g. i membri dell’organo superiore della fondazione;
 - h. le persone autorizzate ad agire quali rappresentanti.
 
-###### Art. 181b[^293] Disposizione transitoria della modifica del 31 agosto 2022
+###### Art. 181b[^295] Disposizione transitoria della modifica del 31 agosto 2022
 
 Gli articoli 90*a* capoverso 4 e 92 lettera j si applicano alle associazioni costituite prima dell’entrata in vigore della modifica del 31 agosto 2022 soltanto 18 mesi dopo questa data.
 
@@ -2705,13 +2706,13 @@ Allegato 1
 
 I.
 
-L’ordinanza del 7 giugno 1937[^294] sul registro di commercio è abrogata.
+L’ordinanza del 7 giugno 1937[^296] sul registro di commercio è abrogata.
 
 II.
 
 Le ordinanze qui di seguito sono modificate come segue:
 
-…[^295]
+…[^297]
 
 Allegato 2
 
@@ -2791,296 +2792,298 @@ Yen JPY
 
 [^1]: RS 220
 [^2]: RS 221.301
-[^3]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^4]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^5]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^6]: Abrogato dal n. I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
-[^7]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^8]: Introdotto dal n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^3]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^4]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^5]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^6]: Abrogato dalla cifra I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
+[^7]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^8]: Introdotto dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
 [^9]: Nuovo testo giusta l’all. n. 3 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^10]: Nuovo testo giusta il n. III dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7319).
-[^11]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
-[^12]: Abrogato dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, con effetto dal 1° gen. 2012 (RU 2011 4659).
-[^13]: Abrogato dal n. I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
-[^14]: RS 211.435.1
-[^15]: Introdotto dall’all. n. II 4 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^16]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^17]: Introdotto dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^18]: Nuovo testo giusta l’all. n. II 4 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^19]: RS 211.435.1
-[^20]: Introdotto dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^21]: RS 272
-[^22]: RS 272.1
-[^23]: RS 272.1
-[^24]: Nuovo testo giusta l’all. n. II 4 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^25]: RS 943.03
-[^26]: Nuovo testo giusta l’all. 2 n. II 29 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^27]: Abrogato dall’all. n. II 4 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, con effetto dal 1° feb. 2018 (RU 2018 89).
-[^28]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021, l’art. 14a è entrato in vigore il 1° apr. 2020 (RU 2020 971).
-[^29]: Introdotto dal n. I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
-[^30]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^31]: Abrogato dal n. I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
-[^32]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^33]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^34]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^35]: RS 943.03
-[^36]: RS 281.1
-[^37]: RS 330
-[^38]: Introdotto dal n. I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
-[^39]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^40]: Nuovo testo giusta l’all. n. II 4 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^41]: RS 943.03
-[^42]: RS 211.435.1
-[^43]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^44]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^45]: RS 943.03
-[^46]: Nuovo testo giusta l’all. n. II 4 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^47]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^48]: Introdotto dal n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^49]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^50]: Introdotto dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario (RU 2011 4659). Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^51]: Introdotto dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^52]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
-[^53]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^54]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^55]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^56]: Introdotto dal n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^57]: ISO/IEC 8859-15, 1999, tecnologia dell’informazione – insiemi di caratteri codificati ad otto bit byte singolo - parte 15: latino-9. La norma può essere consultata e ottenuta presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch. Può essere consultata sul sito Internet dell’Organizzazione internazionale per la normalizzazione (www.iso.org).
-[^58]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^59]: Nuovo testo giusta il n. III dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7319).
-[^60]: Abrogato dal n. I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
-[^61]: Introdotto dal n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^62]: Nuova espr. giusta l’all. n. 3 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533). Di detta mod. é tenuto conto in tutto il presente testo.
-[^63]: Nuovo testo giusta l’all. n. 3 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^64]: Introdotto dall’all. n. 3 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese (RU 2011 533). Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^65]: Introdotto dal n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^66]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^67]: Abrogata dal n. I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
-[^68]: Introdotta dal n. I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
-[^69]: RS 957.1
-[^70]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^71]: Abrogata dal n. I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
-[^72]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^73]: Introdotta dal n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^74]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^75]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^76]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
-[^77]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^78]: Introdotta dal n. I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
-[^79]: RS 957.1
-[^80]: Introdotta dal n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^81]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^82]: Abrogata dal n. I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
-[^83]: Abrogato dal n. I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
-[^84]: Introdotta dal n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^85]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^86]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^87]: RS 957.1
-[^88]: Abrogato dal n. I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
-[^89]: Introdotta dal n. I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
-[^90]: RS 957.1
-[^91]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^92]: Abrogati dal n. I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
-[^93]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^94]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^95]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^96]: Introdotta dal n. I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
-[^97]: RS 957.1
-[^98]: Abrogato dal n. I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
-[^99]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^100]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^101]: Introdotta dal n. I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
-[^102]: RS 957.1
-[^103]: Abrogato dal n. I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
-[^104]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^105]: Correzione del 10 lug. 2024 (RU 2024 349).
-[^106]: Correzione del 10 lug. 2024 (RU 2024 349).
-[^107]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^108]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^109]: Abrogato dal n. I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
-[^110]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^111]: Abrogato dal n. I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
-[^112]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^113]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^114]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^115]: Introdotta dal n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^116]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^117]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^118]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
-[^119]: RS 642.11
-[^120]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^121]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^122]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^123]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^124]: Introdotta dal n. I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
-[^125]: Correzione del 28 mag. 2024 (RU 2024 234).
-[^126]: Abrogata dal n. I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
-[^127]: Introdotta dal n. I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
-[^128]: RS 957.1
-[^129]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^130]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^131]: Introdotta dal n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^132]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^133]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^134]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
-[^135]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^136]: Introdotta dal n. I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
-[^137]: RS 957.1
-[^138]: Introdotta dal n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^139]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^140]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^141]: Abrogata dal n. I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
-[^142]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^143]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^144]: Introdotta dal n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^145]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^146]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
-[^147]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^148]: Introdotta dal n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^149]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^150]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^151]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^152]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^153]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^154]: Abrogata dal n. I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
-[^155]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^156]: Abrogato dal n. I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
-[^157]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^158]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^159]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^160]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^161]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
-[^162]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^163]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^164]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^165]: Abrogata dal n. I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
-[^166]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^167]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^168]: Abrogata dal n. I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
-[^169]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^170]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^171]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^172]: Introdotta dal n. I dell’O del 6 mar. 2020 (RU 2020 971). Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^173]: Abrogato dal n. I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
-[^174]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
-[^175]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^176]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^177]: Introdotto dall’all. n. 2 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^178]: RS 210
-[^179]: RS 955.0
-[^180]: Originario art. 90.
-[^181]: Introdotto dal n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^182]: RS 210
-[^183]: Introdotto dall’all. n. 2 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^184]: Nuovo testo giusta l’all. n. 2 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^185]: RS 210
-[^186]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
-[^187]: Abrogata dall’all. n. 2 dell’O del 31 ago. 2022, con effetto dal 1° gen. 2023 (RU 2022 552).
-[^188]: Introdotto dall’all. n. 2 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^189]: Nuovo testo giusta l’all. 2 n. II 2 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
-[^190]: Introdotta dall’art. 24 dell’O del 10 e 22 giu. 2011 concernente la vigilanza nella previdenza professionale, in vigore dal 1° gen. 2012 (RU 2011 3425).
-[^191]: Nuovo testo giusta l’all. 2 n. II 2 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
-[^192]: Abrogata dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, con effetto dal 1° gen. 2012 (RU 2011 4659).
-[^193]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^194]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
-[^195]: Introdotta dall’art. 24 dell’O del 10 e 22 giu. 2011 concernente la vigilanza nella previdenza professionale, in vigore dal 1° gen. 2012 (RU 2011 3425).
-[^196]: RS 831.40
-[^197]: Introdotta dal n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^198]: Abrogato dal n. I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
-[^199]: Nuovo testo giusta l’all. n. 2 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^200]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^201]: RS 951.31
+[^10]: Nuovo testo giusta la cifra III dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7319).
+[^11]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
+[^12]: Introdotta dall’all. n. 4 dall’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^13]: RS 955.3
+[^14]: Abrogato dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, con effetto dal 1° gen. 2012 (RU 2011 4659).
+[^15]: Abrogato dalla cifra I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
+[^16]: RS 211.435.1
+[^17]: Introdotto dall’all. cifra II n. 4 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^18]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^19]: Introdotto dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^20]: Nuovo testo giusta l’all. cifra II n. 4 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^21]: RS 211.435.1
+[^22]: Introdotto dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^23]: RS 272
+[^24]: RS 272.1
+[^25]: RS 272.1
+[^26]: Nuovo testo giusta l’all. cifra II n. 4 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^27]: RS 943.03
+[^28]: Nuovo testo giusta l’all. 2 cifra II n. 29 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^29]: Abrogato dall’all. cifra II n. 4 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, con effetto dal 1° feb. 2018 (RU 2018 89).
+[^30]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021, l’art. 14a è entrato in vigore il 1° apr. 2020 (RU 2020 971).
+[^31]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
+[^32]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^33]: Abrogato dalla cifra I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
+[^34]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^35]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^36]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^37]: RS 943.03
+[^38]: RS 281.1
+[^39]: RS 330
+[^40]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
+[^41]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^42]: Nuovo testo giusta l’all. cifra II n. 4 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^43]: RS 943.03
+[^44]: RS 211.435.1
+[^45]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^46]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^47]: RS 943.03
+[^48]: Nuovo testo giusta l’all. cifra II n. 4 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^49]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^50]: Introdotto dalla cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^51]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^52]: Introdotto dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario (RU 2011 4659). Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^53]: Introdotto dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^54]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
+[^55]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^56]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^57]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^58]: Introdotto dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^59]: ISO/IEC 8859-15, 1999, tecnologia dell’informazione – insiemi di caratteri codificati ad otto bit byte singolo - parte 15: latino-9. La norma può essere consultata e ottenuta presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch . Può essere consultata sul sito Internet dell’Organizzazione internazionale per la normalizzazione ( www.iso.org ).
+[^60]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^61]: Nuovo testo giusta la cifra III dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7319).
+[^62]: Abrogato dalla cifra I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
+[^63]: Introdotto dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^64]: Nuova espr. giusta l’all. n. 3 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533). Di detta mod. é tenuto conto in tutto il presente testo.
+[^65]: Nuovo testo giusta l’all. n. 3 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^66]: Introdotto dall’all. n. 3 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese (RU 2011 533). Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^67]: Introdotto dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^68]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^69]: Abrogata dalla cifra I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
+[^70]: Introdotta dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
+[^71]: RS 957.1
+[^72]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^73]: Abrogata dalla cifra I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
+[^74]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^75]: Introdotta dalla cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^76]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^77]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^78]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
+[^79]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^80]: Introdotta dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
+[^81]: RS 957.1
+[^82]: Introdotta dalla cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^83]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^84]: Abrogata dalla cifra I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
+[^85]: Abrogato dalla cifra I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
+[^86]: Introdotta dalla cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^87]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^88]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^89]: RS 957.1
+[^90]: Abrogato dalla cifra I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
+[^91]: Introdotta dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
+[^92]: RS 957.1
+[^93]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^94]: Abrogati dalla cifra I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
+[^95]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^96]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^97]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^98]: Introdotta dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
+[^99]: RS 957.1
+[^100]: Abrogato dalla cifra I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
+[^101]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^102]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^103]: Introdotta dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
+[^104]: RS 957.1
+[^105]: Abrogato dalla cifra I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
+[^106]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^107]: Correzione del 10 lug. 2024 (RU 2024 349).
+[^108]: Correzione del 10 lug. 2024 (RU 2024 349).
+[^109]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^110]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^111]: Abrogato dalla cifra I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
+[^112]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^113]: Abrogato dalla cifra I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
+[^114]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^115]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^116]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^117]: Introdotta dalla cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^118]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^119]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^120]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
+[^121]: RS 642.11
+[^122]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^123]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^124]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^125]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^126]: Introdotta dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
+[^127]: Correzione del 28 mag. 2024 (RU 2024 234).
+[^128]: Abrogata dalla cifra I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
+[^129]: Introdotta dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
+[^130]: RS 957.1
+[^131]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^132]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^133]: Introdotta dalla cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^134]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^135]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^136]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
+[^137]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^138]: Introdotta dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° apr. 2020 (RU 2020 971).
+[^139]: RS 957.1
+[^140]: Introdotta dalla cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^141]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^142]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^143]: Abrogata dalla cifra I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
+[^144]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^145]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^146]: Introdotta dalla cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^147]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^148]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
+[^149]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^150]: Introdotta dalla cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^151]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^152]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^153]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^154]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^155]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^156]: Abrogata dalla cifra I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
+[^157]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^158]: Abrogato dalla cifra I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
+[^159]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^160]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^161]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^162]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^163]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
+[^164]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^165]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^166]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^167]: Abrogata dalla cifra I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
+[^168]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^169]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^170]: Abrogata dalla cifra I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
+[^171]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^172]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^173]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^174]: Introdotta dalla cifra I dell’O del 6 mar. 2020 (RU 2020 971). Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^175]: Abrogato dalla cifra I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
+[^176]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
+[^177]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^178]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^179]: Introdotto dall’all. n. 2 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^180]: RS 210
+[^181]: RS 955.0
+[^182]: Originario art. 90.
+[^183]: Introdotto dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^184]: RS 210
+[^185]: Introdotto dall’all. n. 2 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^186]: Nuovo testo giusta l’all. n. 2 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^187]: RS 210
+[^188]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
+[^189]: Abrogata dall’all. n. 2 dell’O del 31 ago. 2022, con effetto dal 1° gen. 2023 (RU 2022 552).
+[^190]: Introdotto dall’all. n. 2 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^191]: Nuovo testo giusta l’all. 2 cifra II n. 2 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^192]: Introdotta dall’art. 24 dell’O del 10 e 22 giu. 2011 concernente la vigilanza nella previdenza professionale, in vigore dal 1° gen. 2012 (RU 2011 3425).
+[^193]: Nuovo testo giusta l’all. 2 cifra II n. 2 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^194]: Abrogata dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, con effetto dal 1° gen. 2012 (RU 2011 4659).
+[^195]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^196]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
+[^197]: Introdotta dall’art. 24 dell’O del 10 e 22 giu. 2011 concernente la vigilanza nella previdenza professionale, in vigore dal 1° gen. 2012 (RU 2011 3425).
+[^198]: RS 831.40
+[^199]: Introdotta dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^200]: Abrogato dalla cifra I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
+[^201]: Nuovo testo giusta l’all. n. 2 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
 [^202]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^203]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^203]: RS 951.31
 [^204]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
 [^205]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
 [^206]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^207]: Introdotta dal n. I dell’O del 6 mar. 2020 (RU 2020 971). Abrogata dal n. I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
+[^207]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
 [^208]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^209]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^209]: Introdotta dalla cifra I dell’O del 6 mar. 2020 (RU 2020 971). Abrogata dalla cifra I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
 [^210]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^211]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^212]: Introdotta dal n. I dell’O del 6 mar. 2020 (RU 2020 971). Abrogata dal n. I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
-[^213]: Introdotto dal n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^214]: Nuovo testo giusta il n. I dell’O del 18 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1663).
-[^215]: Nuovo testo giusta l’all. 3 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^216]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^217]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^218]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^219]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^220]: Introdotto dal n. I dell’O del 18 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1663).
-[^221]: RS 951.31
-[^222]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^223]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^224]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^225]: RS 951.31
-[^226]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^227]: Nuovo testo giusta il n. III dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7319).
-[^228]: Abrogata dal n. I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
-[^229]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^230]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^231]: Introdotto dal n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^232]: RS 291
-[^233]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^211]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^212]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^213]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^214]: Introdotta dalla cifra I dell’O del 6 mar. 2020 (RU 2020 971). Abrogata dalla cifra I dell’O del 2 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 114).
+[^215]: Introdotto dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^216]: Nuovo testo giusta la cifra I dell’O del 18 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1663).
+[^217]: Nuovo testo giusta l’all. 3 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^218]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^219]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^220]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^221]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^222]: Introdotto dalla cifra I dell’O del 18 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1663).
+[^223]: RS 951.31
+[^224]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^225]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^226]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^227]: RS 951.31
+[^228]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^229]: Nuovo testo giusta la cifra III dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7319).
+[^230]: Abrogata dalla cifra I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
+[^231]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^232]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^233]: Introdotto dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
 [^234]: RS 291
-[^235]: Introdotta dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^236]: Introdotta dal n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^237]: RS 211.412.41
-[^238]: RS 251
-[^239]: RS 961.01
-[^240]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^241]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^242]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^243]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^244]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^245]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^246]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^247]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^248]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^249]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^250]: RS 291
-[^251]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^252]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^253]: Introdotta dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
-[^254]: Introdotta dall’all. n. 3 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^255]: Introdotta dall’all. n. 3 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^256]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^257]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^258]: Introdotto dal n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^259]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^260]: Introdotti dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario (RU 2011 4659). Abrogati dal n. I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
-[^261]: Nuovo testo giusta il n. I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
-[^262]: Abrogati dal n. I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
-[^263]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^264]: Nuovo testo giusta l’all. n. 2 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^265]: Nuovo testo giusta l’all. n. 2 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^266]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^267]: RU 2011 4659
-[^268]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^269]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
-[^270]: Introdotto dal n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^271]: RS 281.1
-[^272]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^273]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^274]: RS 281.1
-[^275]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^276]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^277]: RS 211.435.1
-[^278]: Introdotto dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario (RU 2011 4659). Nuovo testo giusta l’all. n. II 4 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^279]: Introdotto dal n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^280]: Nuovo testo giusta l’all. n. 2 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
-[^281]: Introdotta dall’all. n. 2 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
-[^282]: Nuovo testo giusta il n. I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
-[^283]: [RU 53 577]
-[^284]: Abrogate dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, con effetto dal 1° gen. 2012 (RU 2011 4659).
-[^285]: RU 2007 4791
-[^286]: Introdotto dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^235]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^236]: RS 291
+[^237]: Introdotta dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^238]: Introdotta dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^239]: RS 211.412.41
+[^240]: RS 251
+[^241]: RS 961.01
+[^242]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^243]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^244]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^245]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^246]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^247]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^248]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^249]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^250]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^251]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^252]: RS 291
+[^253]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^254]: Nuovo testo giusta l’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^255]: Introdotta dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^256]: Introdotta dall’all. n. 3 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^257]: Introdotta dall’all. n. 3 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^258]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^259]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^260]: Introdotto dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^261]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^262]: Introdotti dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario (RU 2011 4659). Abrogati dalla cifra I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
+[^263]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2025 (RU 2023 634).
+[^264]: Abrogati dalla cifra I dell’O del 6 mar. 2020, con effetto dal 1° gen. 2021 (RU 2020 971).
+[^265]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^266]: Nuovo testo giusta l’all. n. 2 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^267]: Nuovo testo giusta l’all. n. 2 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^268]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^269]: RU 2011 4659
+[^270]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^271]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 114).
+[^272]: Introdotto dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^273]: RS 281.1
+[^274]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^275]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^276]: RS 281.1
+[^277]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^278]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^279]: RS 211.435.1
+[^280]: Introdotto dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario (RU 2011 4659). Nuovo testo giusta l’all. cifra II n. 4 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^281]: Introdotto dalla cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^282]: Nuovo testo giusta l’all. n. 2 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
+[^283]: Introdotta dall’all. n. 2 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
+[^284]: Nuovo testo giusta la cifra I dell’O del 6 mar. 2020, in vigore dal 1° gen. 2021 (RU 2020 971).
+[^285]: [RU 53 577]
+[^286]: Abrogate dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, con effetto dal 1° gen. 2012 (RU 2011 4659).
 [^287]: RU 2007 4791
-[^288]: RU 1970 733
-[^289]: RU 1992 1213
-[^290]: Introdotto dall’all. 2 n. II 2 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
-[^291]: RU 2015 1389
-[^292]: RS 210
-[^293]: Introdotto dall’all. n. 2 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^294]: [RU 53 593; 1970 733; 1971 1844; 1982 558; 1989 2380; 1992 1213; 1996 2243 n. I 36; 1997 2230; 2004 433 all. n. 4, 2669, 4937 all. n. II 1;2005 4557; 2006 4705 n. II 22, 5787 all. 3 n. II 1]
-[^295]: Le mod. possono essere consultate alla RU 2007 4851.
+[^288]: Introdotto dall’all. n. 1 dell’O del 23 set. 2011 sul registro fondiario, in vigore dal 1° gen. 2012 (RU 2011 4659).
+[^289]: RU 2007 4791
+[^290]: RU 1970 733
+[^291]: RU 1992 1213
+[^292]: Introdotto dall’all. 2 cifra II n. 2 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
+[^293]: RU 2015 1389
+[^294]: RS 210
+[^295]: Introdotto dall’all. n. 2 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^296]: [RU 53 593; 1970 733; 1971 1844; 1982 558; 1989 2380; 1992 1213; 1996 2243 cifra I n. 36; 1997 2230; 2004 433 all. n. 4, 2669, 4937 all. cifra II n. 1;2005 4557; 2006 4705 cifra II n. 22, 5787 all. 3 cifra II n. 1]
+[^297]: Le mod. possono essere consultate alla RU 2007 4851.
