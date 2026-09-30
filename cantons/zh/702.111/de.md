@@ -3,195 +3,160 @@ jurisdiction: "ZH"
 number: "702.111"
 title: "Verordnung über die Sachverständigenkommissionen gemäss § 216 PBG"
 lang: "de"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/123823/de"
+version: "2026-10-01"
+source: "https://zh.odat.ch/cc/702.111-134.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22270"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Sachverständigenkommissionen gemäss § 216 PBG (VSVK)
+Verordnung über die Sachverständigenkommissionen gemäss § 216 PBG[^1] (VSVK)[^2]
 
-702.111
+(vom 12. Januar 2005)[^3]
 
-Verordnung
-über die Sachverständigenkommissionen
-gemäss § 216 PBG3 (VSVK)7
-(vom 12. Januar 2005)1
 Der Regierungsrat beschliesst:
 
-1. Organisation und Aufgaben
-§ 1. 1 Es bestehen folgende Kommissionen:
-Kommissionen
-a. Natur- und Heimatschutzkommission (NHK),
-b. Denkmalpflegekommission (KDK),
-c. Archäologiekommission (AK).
-2 Der Regierungsrat wählt ihre Mitglieder auf eine Amtsdauer von
-vier Jahren.
-3 Die Kommissionen sind fachlich unabhängig.
-§ 2. 1 Jede Kommission setzt sich aus Sachverständigen des Natur- Zusammenund Heimatschutzes zusammen, die mehrheitlich nicht der kantonalen setzung
-Verwaltung angehören.
-2 Die Kommissionen können Vorschläge für die Wahl neuer Mitglieder unterbreiten.
-3 Die Vorsitzenden der Kommissionen werden vom Regierungsrat
-aus dem Kreis jener Mitglieder gewählt, die nicht der kantonalen Verwaltung angehören. Im Übrigen konstituieren sich die Kommissionen
-selbst.
-4 Die Kommissionen verfügen über ein gemeinsames Sekretariat,
-das administrativ dem Generalsekretariat der Baudirektion zugeordnet ist.
-§ 3. 1 Die Kommissionen nehmen zu folgenden wichtigen Fragen Aufgaben
-des Natur- und Heimatschutzes von überkommunaler Bedeutung Stellung:
-a. zu den Inventaren des Kantons,
-b. zur Schutzwürdigkeit von überkommunalen Schutzobjekten,
-c. zur Schutzwürdigkeit neu entdeckter oder nicht erforschter Schutzobjekte von hoher archäologischer Bedeutung,
+# 1. Organisation und Aufgaben
 
-1. 7. 16 - 93
+###### § 1 Kommissionen
 
-1
+<sup>1</sup> Es bestehen folgende Kommissionen:
 
-702.111
+- a. Natur- und Heimatschutzkommission (NHK),
+- b. Denkmalpflegekommission (KDK),
+- c. Archäologiekommission (AK).
 
-Sachverständigenkommissionen gemäss § 216 PBG (VSVK)
+<sup>2</sup> Der Regierungsrat wählt ihre Mitglieder auf eine Amtsdauer von vier Jahren.
 
-d. zu Projekten des Kantons und der Gemeinden für grössere Bauten
-und Anlagen im Bereich von Schutzobjekten von überkommunaler Bedeutung.
-2 Die Kommissionen können zu weiteren Fragen des Natur- und
-Heimatschutzes Stellung nehmen.
-Sachgebiete
+<sup>3</sup> Die Kommissionen sind fachlich unabhängig.
 
-§ 4. 1 Die Kommissionen befassen sich namentlich mit folgenden
-Sachgebieten:
-a. Natur- und Heimatschutzkommission:
-1. Beurteilung der Gestaltung und Einordnung von Bauten und
-Anlagen (Gebäude, Strassen, elektrische Leitungen, Wasserbauten usw.) gemäss § 238 des Planungs- und Baugesetzes (PBG)3,
-2. Behandlung von allgemeinen Fragen des Ortsbildschutzes
-gemäss § 23 Abs. 1 der Natur- und Heimatschutzverordnung
-(NHV)4,
-3. Behandlung von Fragen des Natur- und Landschaftsschutzes
-gemäss §§ 13 ff. und 19 ff. NHV4.
-b. Denkmalpflegekommission:
-1. Beurteilung von Fragen der Erhaltung, Instandstellung und
-Pflege von Objekten des Denkmalschutzes gemäss § 23 ff.
-NHV4, insbesondere Begutachtung der Schutzwürdigkeit,
-2. Stellungnahmen zuhanden der NHK bei Fragen des Ortsbildschutzes,
-3. Stellungnahme zuhanden der NHK bei Neubauten, die inventarisierte Denkmalschutzobjekte von überkommunaler Bedeutung beeinträchtigen könnten.
-c. Archäologiekommission:
-Behandlung von Fragen der Erhaltung, Wiederherstellung, Erforschung und Pflege vorgeschichtlicher und geschichtlicher Stätten
-sowie archäologischer Funde.
-2 Bestehen Zweifel, welche Kommission für eine Stellungnahme
-zuständig ist, einigen sich die Vorsitzenden über die Zuteilung. Die
-Kommissionen können sich gegenseitig zur Mitberichterstattung einladen.
-3 Die Kommissionen orientieren sich über ihre Tätigkeiten gegenseitig, insbesondere durch Zustellung der Einladungen zu den Kommissionssitzungen und der Sitzungsprotokolle an die Vorsitzenden.
+###### § 2 Zusammensetzung
 
-2
+<sup>1</sup> Jede Kommission setzt sich aus Sachverständigen des Natur- und Heimatschutzes zusammen, die mehrheitlich nicht der kantonalen Verwaltung angehören.
 
-Sachverständigenkommissionen gemäss § 216 PBG (VSVK)
+<sup>2</sup> Die Kommissionen können Vorschläge für die Wahl neuer Mitglieder unterbreiten.
 
-702.111
+<sup>3</sup> Die Vorsitzenden der Kommissionen werden vom Regierungsrat aus dem Kreis jener Mitglieder gewählt, die nicht der kantonalen Verwaltung angehören. Im Übrigen konstituieren sich die Kommissionen selbst.
 
-2. Verfahren
-§ 5.5 1 Die Direktionen des Regierungsrates, die Gemeinden und Einleitung
-Dritte können um Erstattung einer Stellungnahme ersuchen. Gesuche
-sind der Baudirektion einzureichen.
-2 Die Baudirektion entscheidet über das Gesuch und beauftragt die
-zuständige Kommission mit der Begutachtung.
-§ 6. 1 Die Vorsitzenden berufen die Kommissionen zu den Sitzun- Sitzungen und
-gen und Augenscheinen ein. Die Vorsitzenden und das Sekretariat Augenscheine
-bereiten diese vor.
-2 Die Gesuchstellenden und weitere Betroffene sowie die beteiligten Gemeinden werden zu den Augenscheinen eingeladen, sofern dies
-der Begutachtung dient.
-3 Die in Abs. 2 Genannten und die örtlichen Natur- und Heimatschutzkommissionen werden angehört, sofern sie darum ersuchen
-oder dies der Begutachtung dient.
-4 Die Verhandlungen sind nicht öffentlich. Über die Verhandlungen wird ein Protokoll geführt.
-§ 7. 1 Die Kommissionen nehmen in der Regel in Form von Gut- Stellungachten zu den Gesuchen Stellung. Die Stellungnahmen können auch in nahmen,
-Gutachten
-Briefform oder in mündlichen Verhandlungen erfolgen.
-2 Die Kommission erstattet ihr Gutachten der Direktion des Regierungsrates, die sie beauftragt hat. Die Direktion eröffnet das Gutachten den Gesuchstellenden sowie den weiteren Betroffenen. Gutachten
-auf Begehren Dritter werden der betreffenden Gemeinde zur Kenntnis gebracht.
-3 Die beauftragende Direktion entscheidet über eine weiter gehende
-Verwendung der Gutachten. Sie orientiert die Kommission über ihre
-Entscheide.
-4 Die kantonalen und die kommunalen Behörden und ihre Amtsstellen sind nicht an die Anträge der Kommissionen gebunden.
-§ 8.5 Die Mitglieder der Kommissionen sind zur Verschwiegen- Schweigepflicht
-heit über deren Geschäfte und Verhandlungen verpflichtet. Die Baudirektion kann sie von der Schweigepflicht entbinden.
-§ 9. Die Kommissionsmitglieder werden nach § 55 der Vollzugs- Entschädigung
-der Kommisverordnung zum Personalgesetz2 entschädigt.
+<sup>4</sup> Die Kommissionen verfügen über ein gemeinsames Sekretariat, das administrativ dem Generalsekretariat der Baudirektion zugeordnet ist.
 
-sionsmitglieder
+###### § 3[^4] Aufgaben
 
-1. 7. 16 - 93
+<sup>1</sup> Die Kommissionen nehmen zu folgenden wichtigen Fragen Stellung:
 
-3
+- a. zum Inventar der überkommunalen Ortsbilder,
+- b. zur Entlassung eines Objekts aus einem überkommunalen Inventar,
+- c. zur Schutzwürdigkeit neu entdeckter oder nicht erforschter Schutzobjekte von hoher archäologischer Bedeutung,
+- d. zu Projekten des Kantons und der Gemeinden für grössere Bauten und Anlagen im Bereich von Inventar- und Schutzobjekten von überkommunaler Bedeutung, wenn eine erhebliche Beeinträchtigung des Objekts nicht ausgeschlossen werden kann oder sich grundsätzliche Fragen stellen.
 
-702.111
+<sup>2</sup> Die Kommissionen können zu weiteren Fragen des Natur- und Heimatschutzes Stellung nehmen.
 
-Sachverständigenkommissionen gemäss § 216 PBG (VSVK)
+<sup>3</sup> Sie werden zu den übrigen überkommunalen Inventaren angehört.
 
-3. Kostendeckung
-Grundsatz
+###### § 4[^4] Sachgebiete
 
-§ 10. Die Aufwendungen der Kommissionen und ihres Sekretariats werden vollumfänglich durch Verrechnung der Kosten gedeckt.
+<sup>1</sup> Die Kommissionen befassen sich namentlich mit folgenden Sachgebieten:
 
-Kostentragung
+- a. Natur- und Heimatschutzkommission:
+  - 1. Beurteilung der Gestaltung und Einordnung von Bauten und Anlagen (Gebäude, Strassen, elektrische Leitungen, Wasserbauten usw.) gemäss § 238 des Planungs- und Baugesetzes (PBG)[^1],
+  - 2. Behandlung von allgemeinen Fragen des Ortsbildschutzes gemäss § 23 der Kantonalen Natur- und Heimatschutzverordnung (KNHV)[^5],
+  - 3. Behandlung von Fragen des Natur- und Landschaftsschutzes gemäss §§ 13 ff. und 19 ff. KNHV.
+- b. Denkmalpflegekommission:
+  - 1. Beurteilung von Fragen der Erhaltung, Instandstellung und Pflege von Objekten des Denkmalschutzes gemäss §§ 23 ff. KNHV, insbesondere Entlassungen von Schutzobjekten,
+  - 2. Stellungnahmen zuhanden der NHK bei Fragen des Ortsbildschutzes,
+  - 3. Stellungnahme zuhanden der NHK bei Neubauten, die inventarisierte Denkmalschutzobjekte von überkommunaler Bedeutung beeinträchtigen könnten.
+- c. Archäologiekommission: Behandlung von Fragen der Erhaltung, Wiederherstellung, Erforschung und Pflege vorgeschichtlicher und geschichtlicher Stätten sowie archäologischer Funde.
 
-§ 11. 1 Die Gesuchstellenden tragen die Kosten der Kommissionen für:
-a. die Begutachtung
-1. von kantonalen Bauvorhaben,
-2. von kommunalen Bauvorhaben im Bereich von Schutzobjekten
-(§ 204 PBG3),
-3. von privaten Bauvorhaben, sofern die Aufwendungen Privaten
-weiterverrechnet werden können,
-4. im Auftrage von Rechtsmittelinstanzen, sofern die Aufwendungen einer Partei weiterverrechnet werden können,
-5. von kantonalen Inventaren.
-b. Stellungnahmen zu weiteren Fragen des Natur- und Heimatschutzes.
-2 . . .8
+<sup>2</sup> Bestehen Zweifel, welche Kommission für eine Stellungnahme zuständig ist, einigen sich die Vorsitzenden über die Zuteilung. Die Kommissionen können sich gegenseitig zur Mitberichterstattung einladen.
 
-Bemessung
-der Kosten
+<sup>3</sup> Die Kommissionen orientieren sich über ihre Tätigkeiten gegenseitig, insbesondere durch Zustellung der Einladungen zu den Kommissionssitzungen und der Sitzungsprotokolle an die Vorsitzenden.
 
-§ 12. 1 Die Kosten für Begutachtungen bemessen sich nach dem
-zeitlichen Aufwand.
-2 Die Stundenansätze richten sich nach dem Zeit-Mitteltarif gemäss
-der Weisung der Baudirektion über die Tarif- und Spesenansätze bei
-Architektur- und Ingenieuraufträgen, abzüglich 20%.
-3 Wenn die nach Aufwand berechneten Kosten in einem offensichtlichen Missverhältnis zur Bedeutung des Geschäfts stehen oder wenn
-ein überwiegendes öffentliches Interesse es rechtfertigt, kann ganz oder
-teilweise darauf verzichtet werden, die Kosten in Rechnung zu stellen.
+# 2. Verfahren
 
-Belastung der
-verbleibenden
-Aufwendungen
+###### § 5[^6] Einleitung
 
-§ 13.6 Die verbleibenden Aufwendungen der Kommissionen werden im Verhältnis der Zahl der kostenlos erstellten Gutachten den folgenden Amtsstellen belastet:
-a. Amt für Raumentwicklung für Gutachten in den Fachbereichen
-Denkmalpflege, Archäologie, Ortsbild- und Landschaftsschutz,
-b. Amt für Landschaft und Natur für Gutachten im Fachbereich Naturschutz.
+<sup>1</sup> Die Direktionen des Regierungsrates, die Gemeinden und Dritte können um Erstattung einer Stellungnahme ersuchen. Gesuche sind der Baudirektion einzureichen.
 
-4
+<sup>2</sup> Ob die Voraussetzungen für eine Stellungnahme gemäss § 3 Abs. 1 lit. c oder d erfüllt sind, beurteilt die zuständige Fachstelle der Baudirektion.[^7]
 
-Sachverständigenkommissionen gemäss § 216 PBG (VSVK)
+<sup>3</sup> Die Baudirektion entscheidet über das Gesuch und beauftragt die zuständige Kommission mit der Begutachtung.
 
-702.111
+###### § 6 Sitzungen und Augenscheine
 
-4. Schlussbestimmungen
-§ 14. 1 Diese Verordnung tritt auf den 1. März 2005 in Kraft.
-Inkrafttreten
-2 Auf den gleichen Zeitpunkt wird das Reglement für die Sachverständigenkommissionen gemäss § 216 PBG3 vom 31. August 1977
-aufgehoben.
+<sup>1</sup> Die Vorsitzenden berufen die Kommissionen zu den Sitzungen und Augenscheinen ein. Die Vorsitzenden und das Sekretariat bereiten diese vor.
 
-1
+<sup>2</sup> Die Gesuchstellenden und weitere Betroffene sowie die beteiligten Gemeinden werden zu den Augenscheinen eingeladen, sofern dies der Begutachtung dient.
 
-OS 60, 42.
-LS 177.111.
-3 LS 700.1.
-4 LS 702.11.
-5 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 320; ABl 2006, 1062). In Kraft
-seit 15. Mai 2006.
-6 Fassung gemäss RRB vom 24. August 2011 (OS 66, 604; ABl 2011, 2320). In
-Kraft seit 1. November 2011.
-7 Fassung gemäss RRB vom 19. Januar 2016 (OS 71, 118; ABl 2016-01-29). In
-Kraft seit 1. Mai 2016.
-8 Aufgehoben durch RRB vom 19. Januar 2016 (OS 71, 118; ABl 2016-01-29).
-In Kraft seit 1. Mai 2016.
-2
+<sup>3</sup> Die in Abs. 2 Genannten und die örtlichen Natur- und Heimatschutzkommissionen werden angehört, sofern sie darum ersuchen oder dies der Begutachtung dient.
 
-1. 7. 16 - 93
+<sup>4</sup> Die Verhandlungen sind nicht öffentlich. Über die Verhandlungen wird ein Protokoll geführt.
 
-5
+###### § 7 Stellungnahmen, Gutachten
+
+<sup>1</sup> Die Kommissionen nehmen in der Regel in Form von Gutachten zu den Gesuchen Stellung. Die Stellungnahmen können auch in Briefform oder in mündlichen Verhandlungen erfolgen.
+
+<sup>2</sup> Die Kommission erstattet ihr Gutachten der Direktion des Regierungsrates, die sie beauftragt hat. Die Direktion eröffnet das Gutachten den Gesuchstellenden sowie den weiteren Betroffenen. Gutachten auf Begehren Dritter werden der betreffenden Gemeinde zur Kenntnis gebracht.
+
+<sup>3</sup> Die beauftragende Direktion entscheidet über eine weiter gehende Verwendung der Gutachten. Sie orientiert die Kommission über ihre Entscheide.
+
+<sup>4</sup> Die kantonalen und die kommunalen Behörden und ihre Amtsstellen sind nicht an die Anträge der Kommissionen gebunden.
+
+###### § 8[^6] Schweigepflicht
+
+Die Mitglieder der Kommissionen sind zur Verschwiegenheit über deren Geschäfte und Verhandlungen verpflichtet. Die Baudirektion kann sie von der Schweigepflicht entbinden.
+
+###### § 9 Entschädigung der Kommissionsmitglieder
+
+Die Kommissionsmitglieder werden nach § 55 der Vollzugsverordnung zum Personalgesetz[^8] entschädigt.
+
+# 3. Kostendeckung
+
+###### § 10 Grundsatz
+
+Die Aufwendungen der Kommissionen und ihres Sekretariats werden vollumfänglich durch Verrechnung der Kosten gedeckt.
+
+###### § 11 Kostentragung
+
+<sup>1</sup> Die Gesuchstellenden tragen die Kosten der Kommissionen für:
+
+- a. die Begutachtung
+  - 1. von kantonalen Bauvorhaben,
+  - 2. von kommunalen Bauvorhaben im Bereich von Schutzobjekten (§ 204 PBG[^1]),
+  - 3. von privaten Bauvorhaben, sofern die Aufwendungen Privaten weiterverrechnet werden können,
+  - 4. im Auftrage von Rechtsmittelinstanzen, sofern die Aufwendungen einer Partei weiterverrechnet werden können,
+  - 5. von kantonalen Inventaren.
+- b. Stellungnahmen zu weiteren Fragen des Natur- und Heimatschutzes. 2 ... 8
+
+###### § 12 Bemessung der Kosten
+
+<sup>1</sup> Die Kosten für Begutachtungen bemessen sich nach dem zeitlichen Aufwand.
+
+<sup>2</sup> Die Stundenansätze richten sich nach dem Zeit-Mitteltarif gemäss der Weisung der Baudirektion über die Tarif- und Spesenansätze bei Architektur- und Ingenieuraufträgen, abzüglich 20%.
+
+<sup>3</sup> Wenn die nach Aufwand berechneten Kosten in einem offensichtlichen Missverhältnis zur Bedeutung des Geschäfts stehen oder wenn ein überwiegendes öffentliches Interesse es rechtfertigt, kann ganz oder teilweise darauf verzichtet werden, die Kosten in Rechnung zu stellen.
+
+###### § 13[^9] Belastung der verbleibenden Aufwendungen
+
+Die verbleibenden Aufwendungen der Kommissionen werden im Verhältnis der Zahl der kostenlos erstellten Gutachten den folgenden Amtsstellen belastet:
+
+- a. Amt für Raumentwicklung für Gutachten in den Fachbereichen Denkmalpflege, Archäologie, Ortsbild- und Landschaftsschutz,
+- b. Amt für Landschaft und Natur für Gutachten im Fachbereich Naturschutz.
+
+# 4. Schlussbestimmungen
+
+###### § 14 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. März 2005 in Kraft.
+
+<sup>2</sup> Auf den gleichen Zeitpunkt wird das Reglement für die Sachverständigenkommissionen gemäss § 216 PBG[^1] vom 31. August 1977 aufgehoben.
+
+[^1]: LS 700.1.
+[^2]: Fassung gemäss RRB vom 19. Januar 2016 (OS 71, 118; ABl 2016-01-29). In Kraft seit 1. Mai 2016.
+[^3]: OS 60, 42.
+[^4]: Fassung gemäss RRB vom 10. Juni 2026 (OS 81, 421; ABl 2026-06-26). In Kraft seit 1. Oktober 2026.
+[^5]: LS 702.11.
+[^6]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 320; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
+[^7]: Eingefügt durch RRB vom 10. Juni 2026 (OS 81, 421; ABl 2026-06-26). In Kraft seit 1. Oktober 2026.
+[^8]: LS 177.111.
+[^9]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 604; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^10]: Aufgehoben durch RRB vom 19. Januar 2016 (OS 71, 118; ABl 2016-01-29). In Kraft seit 1. Mai 2016.
