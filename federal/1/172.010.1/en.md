@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Government and Administration Organisation Ordinance of 25 November 1998 (GAOO)"
 short: "GAOO"
 lang: "en"
-version: "2026-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20260301/en/xml/fedlex-data-admin-ch-eli-cc-1999-170-20260301-en-xml-2.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20261001/en/xml/fedlex-data-admin-ch-eli-cc-1999-170-20261001-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Government and<br>Administration Organisation Ordinance
 
 (GAOO)
 
-of 25 November 1998 (Last amended on 1 March 2026)
+of 25 November 1998 (Last amended on 1 October 2026)
 
 The Swiss Federal Council,
 
@@ -601,7 +601,7 @@ The Federal Council’s plans comprise:
 
 <sup>2</sup> For this purpose, they shall use electronic records and process management systems in accordance with the GEVER Ordinance of 3 April 2019[^76], unless legislation provides for a different type of records and process management.
 
-## Section 3a.[^77] Exemptions from Management by Service Level Agreement (Art. 38a para. 2 GAOA)
+## Section 3a[^77] Exemptions from Management by Service Level Agreement (Art. 38a para. 2 GAOA)
 
 ###### Art. 22a
 
@@ -623,7 +623,7 @@ The Swiss Federal Audit Office and the following authorities are exempt from man
 
 Repealed
 
-## Section 3b[^78] <br>Exemptions from the Requirement for Two Signatures (Art. 49 para. 5 GAOA)
+## Section 3b[^78] Exemptions from the Requirement for Two Signatures (Art. 49 para. 5 GAOA)
 
 ###### Art. 22c
 
@@ -636,7 +636,7 @@ The requirement for two signatures does not apply to:
   - 1. are based on the Value Added Tax Act of 12 June 2009[^79], the Withholding Tax Act of 13 October 1965[^80] or the Federal Act of 27 June 1973 on Stamp Duty[^81], and
   - 2. are not signed individually by a representative of the authority due to their large number (mass processing).
 
-## Section 4 <br>Information and Communication
+## Section 4 Information and Communication
 
 (Art. 10, 10*a*, 11, 34, 40 and 54 GAOA)<sup>[^82]</sup>
 
@@ -745,25 +745,33 @@ The Federal Council and the President of the Confederation are supported by the 
 
 <sup>3</sup> The FFA, in consultation with the Conference of Secretaries General, shall coordinate the review under paragraph 1 with the review under Article 5 of the Subsidies Act of 5 October 1990[^90].[^91]
 
-## Section 6[^92] Administrative Inquiry
+## Section 6[^92] Administrative Investigation
 
 ###### Art. 27a Purpose
 
-<sup>1</sup> An administrative inquiry is a special control procedure in accordance with Articles 25 and 26 which clarifies whether there are matters in relation to which official intervention is required in the public interest.
+<sup>1</sup> An administrative investigation is a special control procedure in accordance with Articles 25 and 26 which clarifies whether there are matters in relation to which official intervention is required in the public interest.
 
-<sup>2</sup> An administrative inquiry is not directed against specific persons. A disciplinary investigation pursuant to Article 98 of the Federal Personnel Ordinance of 3 July 2001[^93] and criminal proceedings remain reserved.
+<sup>2</sup> An administrative investigation is not directed against specific persons. A disciplinary investigation pursuant to Article 98 of the Federal Personnel Ordinance of 3 July 2001[^93] and criminal proceedings remain reserved.
 
 ###### Art. 27b Parallel proceedings
 
-<sup>1</sup> An administrative inquiry may not obstruct criminal investigations or investigations by parliamentary supervisory bodies.
+<sup>1</sup> An administrative investigation may not obstruct criminal investigations or investigations by parliamentary supervisory bodies.
 
-<sup>2</sup> If a procedural conflict is foreseeable, the ordering authority shall suspend or terminate the administrative inquiry.
+<sup>2</sup> If a procedural conflict is foreseeable, the ordering body shall suspend or terminate the administrative investigation.
 
 ###### Art. 27c Ordering body
 
 <sup>1</sup> The heads of the departments and the Federal Chancellor shall order administrative investigations in the administrative units under their authority. They may delegate this responsibility to the administrative units subordinate to them.
 
 <sup>2</sup> If an administrative investigation affects more than one department, including the Federal Chancellery, the Federal Council shall order the investigation.
+
+###### Art. 27c<sup>bis</sup>[^94] Coordination
+
+<sup>1</sup> If the Federal Council orders an administrative investigation, it shall entrust a department or the Federal Chancellery with the coordination.
+
+<sup>2</sup> The Federal Council may delegate certain tasks performed by the ordering body to this department or to the Federal Chancellery. In each case, it shall decide itself upon the subject of the investigation and the deadline (Art. 27*e* para. 1 lets a and i), as well as the consequences of the administrative investigation (Art. 27*j* para. 4).
+
+<sup>3</sup> The department entrusted with coordination or the Federal Chancellery shall provide the Federal Council with regular updates on the progress of the investigation and shall ensure that it is notified of the investigation report.
 
 ###### Art. 27d Investigative bodies
 
@@ -779,7 +787,7 @@ An administrative investigation shall be entrusted to persons who:
 
 <sup>3</sup> The investigative bodies may issue directives within the scope of their mandate, but may not issue rulings.
 
-<sup>4</sup> The provisions on recusal in Article 10 of the Federal Act of 20 December 1968[^94] on Administrative Procedure (APA) apply *mutatis mutandis*.
+<sup>4</sup> The provisions on recusal in Article 10 of the Federal Act of 20 December 1968[^95] on Administrative Procedure (APA) apply *mutatis mutandis*.
 
 ###### Art. 27e Investigation mandate
 
@@ -801,13 +809,13 @@ The ordering body shall issue a written investigation mandate. It sets out in pa
 
 ###### Art. 27f Opening
 
-<sup>1</sup> The ordering authority shall notify the administrative bodies concerned of the opening of the administrative investigation, together with the reason for and purpose of the investigation and the investigating body.
+<sup>1</sup> The ordering body shall notify the administrative bodies concerned of the opening of the administrative investigation, together with the reason for and purpose of the investigation and the investigating body.
 
 <sup>2</sup> It shall issue the necessary directives on the access and inspection rights of the investigative bodies and on the duty of the employees concerned to provide information.
 
 ###### Art. 27g Conduct
 
-<sup>1</sup> In order to establish the facts of the case, the investigative body shall obtain evidence by the means set out in Article 12 APA[^95]. However, there is no formal examination of witnesses in an administrative investigation.
+<sup>1</sup> In order to establish the facts of the case, the investigative body shall obtain evidence by the means set out in Article 12 APA[^96]. However, there is no formal examination of witnesses in an administrative investigation.
 
 <sup>2</sup> The federal authorities and employees involved in the administrative investigation are obliged to cooperate in establishing the facts of the case.
 
@@ -825,9 +833,9 @@ The ordering body shall issue a written investigation mandate. It sets out in pa
 
 <sup>3</sup> It shall inform persons outside the Federal Administration who are to be interviewed that their provision of information is voluntary.
 
-###### Art. 27i[^96] Protection of personal data
+###### Art. 27i[^97] Protection of personal data
 
-Each department that is requested by the investigative body to disclose personal data must ensure and is itself responsible for ensuring that the provisions of the Data Protection Act of 25 September 2020[^97] on are complied with.
+Each department that is requested by the investigative body to disclose personal data must ensure and is itself responsible for ensuring that the provisions of the Data Protection Act of 25 September 2020[^98] on are complied with.
 
 ###### Art. 27j Results
 
@@ -835,13 +843,13 @@ Each department that is requested by the investigative body to disclose personal
 
 <sup>2</sup> In the report, it shall describe the process and set out the results of the investigation and proposals for further action.
 
-<sup>3</sup> The ordering authority shall inform the authorities and persons involved in an administrative investigation of the result.
+<sup>3</sup> The ordering body shall inform the authorities and persons involved in an administrative investigation of the result.
 
-<sup>4</sup> The ordering authority shall decide on the consequences of an administrative investigation.
+<sup>4</sup> The ordering body shall decide on the consequences of an administrative investigation.
 
 <sup>5</sup> The results of an administrative investigation may be used as a basis for initiating other proceedings, in particular proceedings under personnel law.
 
-# Chapter 3a[^98] Approval of Cantonal Enactments
+# Chapter 3a[^99] Approval of Cantonal Enactments
 
 ###### Art. 27k Submission (Art. 61b para. 1 GAOA)
 
@@ -869,7 +877,7 @@ In non-contentious cases, the Department shall grant approval within two months 
 
 <sup>3</sup> Otherwise, the Department shall submit the item of business to the Federal Council within two months with a request for approval with reservation or for refusal of approval.
 
-# Chapter 3b[^99] <br>Agreements by the Cantons among Themselves or with Foreign Countries
+# Chapter 3b[^100] Agreements by the Cantons among Themselves or with Foreign Countries
 
 ###### Art. 27o Notifying the Confederation (Art. 61c para. 1 GAOA)
 
@@ -924,7 +932,7 @@ The Federal Council shall issue an organisational ordinance for each department 
 
 - a. the objectives, principles and responsibilities of the departments and the Federal Chancellery;
 - b. the objectives, tasks and responsibilities of the groups and offices;
-- c.[^100] the departmental allocation of the decentralised administrative units and, unless otherwise regulated, their objectives, tasks and responsibilities.
+- c.[^101] the departmental allocation of the decentralised administrative units and, unless otherwise regulated, their objectives, tasks and responsibilities.
 
 ###### Art. 29 Rules of procedure of the departments and the Federal Chancellery (Art. 37 and 43 par. 4 GAOA)
 
@@ -935,7 +943,7 @@ The departments and the Federal Chancellery shall issue rules of procedure for t
 - a. the basic principles of the management processes in the department or in the Federal Chancellery;
 - b. the basic organisational principles of the department and the Federal Chancellery, unless they are governed by other provisions;
 - c. the delegation of signatory powers;
-- d.[^101] the use of external consultants by groups and offices.
+- d.[^102] the use of external consultants by groups and offices.
 
 <sup>2</sup> For interdepartmental tasks, the competent departments or the Federal Chancellery may issue joint rules of procedure.
 
@@ -950,11 +958,11 @@ The departments and the Federal Chancellery shall issue rules of procedure for t
 The directives and working aids shall regulate in particular:
 
 - a. the preparation of Federal Council business;
-- b.[^102] ...
+- b.[^103] ...
 - c. the structure of Federal Council dispatches and reports to the Federal Assembly;
 - d. the drafting and layout of federal legislation;
 - e. the principles for a level-appropriate allocation of responsibilities;
-- f. the preliminary legislative procedure, insofar as it is not regulated in the Ordinance of 17 June 1991[^103] on the Consultation Procedure;
+- f. the preliminary legislative procedure, insofar as it is not regulated in the Ordinance of 17 June 1991[^104] on the Consultation Procedure;
 - g. the use of resources, in particular in relation to personnel, finance, IT and logistics;
 - h. the composition and election, mandates, procedures and business dealings of administrative, planning and coordination bodies;
 - i. cultivating the Federal Administration’s international relations;
@@ -963,31 +971,31 @@ The directives and working aids shall regulate in particular:
 - l. authorisations of the President of the Confederation in application of Article 26 paragraph 4 GAOA;
 - m. the coordination of information and communication.
 
-## Section 2 Authorisation to Act on behalf of a Foreign State and for International Tribunals[^104]
+## Section 2 Authorisation to Act on behalf of a Foreign State and for International Tribunals[^105]
 
 ###### Art. 31
 
-<sup>1</sup> The departments and the Federal Chancellery shall decide within their area of responsibility on authorisations in accordance with Article 271 paragraph 1 of the Criminal Code[^105] to carry out activities on behalf of a foreign state.
+<sup>1</sup> The departments and the Federal Chancellery shall decide within their area of responsibility on authorisations in accordance with Article 271 paragraph 1 of the Criminal Code[^106] to carry out activities on behalf of a foreign state.
 
-<sup>1bis</sup> Authorisations in accordance with Article 22 of the Federal Decree of 21 December 1995[^106] on Cooperation with International Courts for the Prosecution of Serious Violations of International Humanitarian Law shall be granted by the Federal Office of Justice.[^107]
+<sup>1bis</sup> Authorisations in accordance with Article 22 of the Federal Decree of 21 December 1995[^107] on Cooperation with International Courts for the Prosecution of Serious Violations of International Humanitarian Law shall be granted by the Federal Office of Justice.[^108]
 
 <sup>2</sup> Cases of political or other fundamental importance shall be submitted to the Federal Council.
 
-<sup>3</sup> The decisions shall be sent to the Office of the Attorney General of Switzerland and to the departments that are also interested.[^108]
+<sup>3</sup> The decisions shall be sent to the Office of the Attorney General of Switzerland and to the departments that are also interested.[^109]
 
 ## Section 3 …
 
-###### Art. 32[^109]
+###### Art. 32[^110]
 
 ## Section 4 …
 
-###### Art. 33[^110]
+###### Art. 33[^111]
 
 ## Section 5 Repeal of Previous Law
 
 ###### Art. 34
 
-The Federal Council Decree of 7 July 1971[^111] on the Authorisation of the Departments and the Federal Chancellery to Decide Independently on Authorisations in accordance with Article 271 paragraph 1 of the Swiss Criminal Code is repealed.
+The Federal Council Decree of 7 July 1971[^112] on the Authorisation of the Departments and the Federal Chancellery to Decide Independently on Authorisations in accordance with Article 271 paragraph 1 of the Swiss Criminal Code is repealed.
 
 ## Section 6 Commencement
 
@@ -995,19 +1003,19 @@ The Federal Council Decree of 7 July 1971[^111] on the Authorisation of the Depa
 
 <sup>1</sup> Subject to paragraph 2, this Ordinance shall come into force on 1 January 1999.
 
-<sup>2</sup> Articles 26 and 27 come into force at the same time as the Ordinance on the Organisation of the Federal Chancellery of 5 May 1999[^112] .
+<sup>2</sup> Articles 26 and 27 come into force at the same time as the Ordinance on the Organisation of the Federal Chancellery of 5 May 1999[^113] .
 
-# Transitional Provision to the Amendment of 26 November 2008[^113]
+# Transitional Provision to the Amendment of 26 November 2008[^114]
 
 <sup>1</sup> Elections to replace members of extra-parliamentary commissions appointed by the departments before 1 January 2009 shall continue to be held by the departments until the general elections in 2011.
 
 <sup>2</sup> Article 8*f*on the disclosure of interests only applies to members of newly established extra-parliamentary commissions until the 2011 general elections.
 
-# Transitional Provision to the Amendment of 27 November 2009[^114]
+# Transitional Provision to the Amendment of 27 November 2009[^115]
 
 The remuneration of members of extra-parliamentary commissions shall be adjusted in line with the provisions of the Amendment of 27 November 2009 to this Ordinance as of the next possible date, but no later than the beginning of the next electoral term.
 
-# Transitional Provisions to the Amendment of 30 June 2010[^115]
+# Transitional Provisions to the Amendment of 30 June 2010[^116]
 
 If the allocation of an administrative unit in accordance with Annex 1 to the decentralised Federal Administration has an effect on the pension fund status of that administrative unit, this effect shall only apply with the amendment of the relevant organisational provisions in the act concerned.
 
@@ -1153,7 +1161,7 @@ The Federal Administration consists of the following administrative units:
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) Switzerland Tourism (ST) |
 |  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d’hotel (SCH) Swiss Association for Hotel Credit (SGH) |
 |  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung (SERV) Assurance suisse contre les risques à l’exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l’export (ASRE) Swiss Export Risk Insurance (SERV) |
-|  |  |  |  | 2.2.4[^116] | Eidgenössische Hochschule für Berufsbildung (EHB) Haute école fédérale en formation professionnelle (HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) Swiss Federal University for Vocational Education and Training (SFUVET) |
+|  |  |  |  | 2.2.4[^117] | Eidgenössische Hochschule für Berufsbildung (EHB) Haute école fédérale en formation professionnelle (HEFP) Scuola universitaria federale per la formazione professionale (SUFFP) Institut federal da scola auta per la furmaziun professiunala (IFFP) Swiss Federal University for Vocational Education and Training (SFUVET) |
 |  |  |  |  | 2.2.5 | Eidgenössische Technische Hochschule Zürich (ETHZ) Ecole polytechnique fédérale de Zürich (EPFZ) Politecnico federale di Zurigo (PFZ) Scola politecnica federala Turitg (SPFT) Swiss Federal Institute of Technology Zurich (ETHZ) |
 |  |  |  |  | 2.2.6 | Eidgenössische Technische Hochschule Lausanne (ETHL) Ecole polytechnique fédérale de Lausanne (EPFL) Politecnico federale di Losanna (PFL) Scola politecnica federala Losanna (SPFL) Swiss Federal Institute of Technology Lausanne (EPFL) |
 |  |  |  |  | 2.2.7 | Paul-Scherrer-Institut (PSI) Institut Paul Scherrer (PSI) Istituto Paul Scherrer (PSI) Institut Paul Scherrer (PSI) Paul Scherrer Institute (PSI) |
@@ -1218,9 +1226,9 @@ Annex 2
 | Responsible <br>Department | Extra-Parliamentary Commission |
 |---|---|
 | FDFA | Advisory Committee on International Cooperation Swiss Commission for UNESCO |
-| FDHA | Supervisory Commission for the Oskar Reinhart Collection Am <br>Römerholz in Winterthur Federal Medicines Commission Federal Design Commission Federal Commission for Nutrition Federal Film Commission Federal Commission for the Gottfried Keller Foundation Federal Medical Services Commission Federal Commission for Analyses, Aids and Devices Federal Commission for the Old-Age, Survivors’ and Invalidity Insurance Federal Commission on Matters relating to the Convention on International Trade in Endangered Species CITES Federal Commission for Occupational Benefits Provision Federal Commission for Family Affairs Federal Commission for Issues relating to Sexually Transmitted Infections Federal Commission for Issues relating to Addiction and the Prevention of Non-Communicable Diseases Federal Commission for Women’s Issues Federal Commission for Vaccination Federal Commission for Child and Youth Affairs Federal Commission for Pandemic Preparedness[^117] Federal Commission against Racism Federal Arts Commission Expert Commission on Film Promotion Expert Commission for the Tobacco Control Fund Commission for the Swiss National Library[^118] Federal Statistics Commission Commission for the Promotion of Swiss Education Abroad |
+| FDHA | Supervisory Commission for the Oskar Reinhart Collection Am <br>Römerholz in Winterthur Federal Medicines Commission Federal Design Commission Federal Commission for Nutrition Federal Film Commission Federal Commission for the Gottfried Keller Foundation Federal Medical Services Commission Federal Commission for Analyses, Aids and Devices Federal Commission for the Old-Age, Survivors’ and Invalidity Insurance Federal Commission on Matters relating to the Convention on International Trade in Endangered Species CITES Federal Commission for Occupational Benefits Provision Federal Commission for Family Affairs Federal Commission for Issues relating to Sexually Transmitted Infections Federal Commission for Issues relating to Addiction and the Prevention of Non-Communicable Diseases Federal Commission for Women’s Issues Federal Commission for Vaccination Federal Commission for Child and Youth Affairs Federal Commission for Pandemic Preparedness[^118] Federal Commission against Racism Federal Arts Commission Expert Commission on Film Promotion Expert Commission for the Tobacco Control Fund Commission for the Swiss National Library[^119] Federal Statistics Commission Commission for the Promotion of Swiss Education Abroad |
 | FDF | Conciliation Commission under the Gender Equality Act Consultative Body on VAT |
-| FDJP | Federal Commercial Register Commission Federal Commission on Migration[^119] Expert Commission for the Appraisal of Pilot Scheme Subsidy Requests Federal Commission on Debt Collection and Bankruptcy Advisory Commission on Compulsory Social Measures and Placements prior to 1981 |
+| FDJP | Federal Commercial Register Commission Federal Commission on Migration[^120] Expert Commission for the Appraisal of Pilot Scheme Subsidy Requests Federal Commission on Debt Collection and Bankruptcy Advisory Commission on Compulsory Social Measures and Placements prior to 1981 |
 | EAER | Advisory Commission on Agriculture Tripartite Federal Commission for ILO Affairs Federal Labour Commission Federal Commission for Vocational and Professional Education and Training Federal Commission for Consumer Affairs Federal Commission for Space Affairs Federal Housing Commission Federal Accreditation Commission Federal Vocational Baccalaureate Commission Federal Board for Conciliation in Collective Labour Disputes Federal Commission for Scholarships for Foreign Students SME Forum Economic Policy Commission Public Procurement Commission for the Confederation and the Cantons Agricultural Research Council Swiss National FAO Committee Tripartite Federal Commission for Measures Accompanying the Free Movement of Persons Federal Advisory Board to the National Contact Point for the OECD Guidelines for Multinational Enterprises |
 | DETEC | Federal Commission on the Working Hours Act Expert Commission for the Incentive Tax on VOC Commission for Research on Roads |
 | DDPS | Federal Commission for Youth and Recruitment Surveys Federal Commission for Telematics in the Field of Rescue and Security Armament Commission |
@@ -1364,29 +1372,30 @@ Annex 3
 [^91]: Inserted by Annex No 1 of the O of 14 Oct. 2015 (Optimisation New Accounting Model and New Management Model for the Federal Administration), in force since 1 Jan. 2016 (AS 2015 4019).
 [^92]: Inserted by No I of the O of 10 Dec. 2004, in force since 1 Jan. 2005 (AS 2004 5251).
 [^93]: SR 172.220.111.3
-[^94]: SR 172.021
+[^94]: Inserted by No I of the O of 12 Aug. 2026, in force since 1 Oct. 2026 (AS 2026 420).
 [^95]: SR 172.021
-[^96]: Amended by Annex 2 No II 14 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
-[^97]: SR 235.1
-[^98]: Inserted by No I of the O of 5 April 2006, in force since 1 June 2006 (AS 2006 1269).
+[^96]: SR 172.021
+[^97]: Amended by Annex 2 No II 14 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^98]: SR 235.1
 [^99]: Inserted by No I of the O of 5 April 2006, in force since 1 June 2006 (AS 2006 1269).
-[^100]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3175).
-[^101]: Inserted by No I of the O of 21 Aug. 2002, in force since 1 Oct. 2002 (AS 2002 2827).
-[^102]: Repealed by No I of the O of 21 Aug. 2002, with effect from 1 Oct. 2002 (AS 2002 2827).
-[^103]: [AS 1991 1632; 1996 1651 Art. 22. AS 2005 4103 Art. 22]. See now the Consultation Ordinance of 17 Aug. 2005 (SR 172.061.1).
-[^104]: Amended by Annex No 2 of the O of 19 Dec. 2003, in force since 1 Feb. 2004 (AS 2004 433).
-[^105]: SR 311.0
-[^106]: SR 351.20. Today: BG.
-[^107]: Inserted by Annex No 2 of the O of 19 Dec. 2003, in force since 1 Feb. 2004 (AS 2004 433).
-[^108]: Amended by Annex No 2 of the O of 19 Dec. 2003, in force since 1 Feb. 2004 (AS 2004 433).
-[^109]: Repealed by No I of the O of 21 Aug. 2002, with effect from 1 Oct. 2002 (AS 2002 2827).
-[^110]: Repealed by No I of the O of 16 Jan. 2008, with effect from 1 Feb. 2008 (AS 2008 191).
-[^111]: [AS 1971 1053]
-[^112]: [AS 1999 1757; 2002 2827 para. III; 2004 4521; 2007 349, 4477 para. IV 7. AS 2008 5153 Art. 11]. This O came into force on 1 June 1999.
-[^113]: AS 2008 5949
-[^114]: AS 2009 6137
-[^115]: AS 2010 3175
-[^116]: The designation of the administrative unit was adjusted to 1 August 2021 in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1).
-[^117]: The name of the commission was modified on 1 Jan. 2024 in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1).
-[^118]: This commission was dissolved at the end of 2020.
-[^119]: The name of the Commission was modified on 1 Jan. 2016 in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
+[^100]: Inserted by No I of the O of 5 April 2006, in force since 1 June 2006 (AS 2006 1269).
+[^101]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3175).
+[^102]: Inserted by No I of the O of 21 Aug. 2002, in force since 1 Oct. 2002 (AS 2002 2827).
+[^103]: Repealed by No I of the O of 21 Aug. 2002, with effect from 1 Oct. 2002 (AS 2002 2827).
+[^104]: [AS 1991 1632; 1996 1651 Art. 22. AS 2005 4103 Art. 22]. See now the Consultation Ordinance of 17 Aug. 2005 (SR 172.061.1).
+[^105]: Amended by Annex No 2 of the O of 19 Dec. 2003, in force since 1 Feb. 2004 (AS 2004 433).
+[^106]: SR 311.0
+[^107]: SR 351.20. Today: BG.
+[^108]: Inserted by Annex No 2 of the O of 19 Dec. 2003, in force since 1 Feb. 2004 (AS 2004 433).
+[^109]: Amended by Annex No 2 of the O of 19 Dec. 2003, in force since 1 Feb. 2004 (AS 2004 433).
+[^110]: Repealed by No I of the O of 21 Aug. 2002, with effect from 1 Oct. 2002 (AS 2002 2827).
+[^111]: Repealed by No I of the O of 16 Jan. 2008, with effect from 1 Feb. 2008 (AS 2008 191).
+[^112]: [AS 1971 1053]
+[^113]: [AS 1999 1757; 2002 2827 para. III; 2004 4521; 2007 349, 4477 para. IV 7. AS 2008 5153 Art. 11]. This O came into force on 1 June 1999.
+[^114]: AS 2008 5949
+[^115]: AS 2009 6137
+[^116]: AS 2010 3175
+[^117]: The designation of the administrative unit was adjusted to 1 August 2021 in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1).
+[^118]: The name of the commission was modified on 1 Jan. 2024 in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1).
+[^119]: This commission was dissolved at the end of 2020.
+[^120]: The name of the Commission was modified on 1 Jan. 2016 in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937).
