@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordinanza del 17 febbraio 2010 sull'organizzazione del Dipartimento federale delle finanze (Org-DFF)"
 short: "Org-DFF"
 lang: "it"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2010-98-20250501-it-xml.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2010-98-20261001-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Dipartimento federale <br>delle finanze
 
 (Org-DFF)
 
-del 17 febbraio 2010 (Stato 1° maggio 2025)
+del 17 febbraio 2010 (Stato 1° ottobre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -101,17 +101,19 @@ La Segreteria generale (SG) esercita le funzioni secondo l’articolo 42 LOGA e 
 - e.[^12] è competente per lo svolgimento dei compiti di cui all’articolo 3 e in generale per la consulenza giuridica a livello dipartimentale;
 - f. fornisce alle unità amministrative del DFF prestazioni di sostegno in ambito di traduzione;
 - g.[^13] ...
-- h.[^14] esegue i compiti relativi al riconoscimento degli organi di mediazione assegnati al DFF negli articoli 84 e 85 della legge del 15 giugno 2018[^15] sui servizi finanziari.
+- h.[^14] esegue i compiti relativi al riconoscimento degli organi di mediazione assegnati al DFF negli articoli 84 e 85 della legge del 15 giugno 2018[^15] sui servizi finanziari;
+- i.[^16] gestisce l’autorità di controllo di cui all’articolo 39 della legge del 26 settembre 2025[^17] sulla trasparenza delle persone giuridiche (LTPG), che verifica l’esattezza, la completezza e l’attualità delle informazioni contenute nel registro per la trasparenza e sorveglia l’esecuzione della LTPG nella misura necessaria alla sua attività di controllo;
+- j.[^18] persegue e giudica le violazioni degli obblighi di annuncio o di collaborazione secondo l’articolo 43 LTPG e punisce l’inosservanza di decisioni secondo l’articolo 44 LTPG.
 
-###### Art. 6[^16] Delegato federale al plurilinguismo
+###### Art. 6[^19] Delegato federale al plurilinguismo
 
 <sup>1</sup> Il delegato federale al plurilinguismo è subordinato alla SG.
 
-<sup>2</sup> Svolge i compiti che gli sono assegnati dall’ordinanza del 4 giugno 2010[^17] sulle lingue.
+<sup>2</sup> Svolge i compiti che gli sono assegnati dall’ordinanza del 4 giugno 2010[^20] sulle lingue.
 
-###### Art. 6a[^18]
+###### Art. 6a[^21]
 
-###### Art. 6b[^19] Incaricato della Confederazione e dei Cantoni per l’amministrazione digitale Svizzera
+###### Art. 6b[^22] Incaricato della Confederazione e dei Cantoni per l’amministrazione digitale Svizzera
 
 <sup>1</sup> L’Incaricato della Confederazione e dei Cantoni per l’amministrazione digitale Svizzera esercita la direzione operativa dell’organizzazione «e-government Svizzera». Tale organizzazione è aggregata a livello amministrativo alla SG.
 
@@ -126,22 +128,22 @@ La Segreteria generale (SG) esercita le funzioni secondo l’articolo 42 LOGA e 
 La SFI persegue i seguenti obiettivi:
 
 - a. essa difende in particolare in collaborazione con il DFAE, il DEFR (economia esterna), la BNS e la FINMA nei confronti dell’estero gli interessi della Svizzera per quanto riguarda le questioni finanziarie, fiscali e monetarie internazionali;
-- b.[^20] promuove la competitività internazionale e l’integrità della piazza finanziaria svizzera, l’accesso a mercati finanziari esteri e la stabilità del settore finanziario svizzero;
-- c.[^21] tenendo conto del consenso internazionale, contribuisce a migliorare i fattori di localizzazione fiscali della Svizzera.
+- b.[^23] promuove la competitività internazionale e l’integrità della piazza finanziaria svizzera, l’accesso a mercati finanziari esteri e la stabilità del settore finanziario svizzero;
+- c.[^24] tenendo conto del consenso internazionale, contribuisce a migliorare i fattori di localizzazione fiscali della Svizzera.
 
 <sup>2</sup>
 
 Per raggiungere i suoi obiettivi, la SFI svolge le seguenti funzioni:
 
-- a.[^22] sostiene il DFF e il Consiglio federale nel coordinamento e nella gestione strategica in questioni finanziare, fiscali e monetarie internazionali, nonché in questioni doganali internazionali, per quanto non siano toccate le competenze di altre unità amministrative;
-- b.[^23] elabora le basi delle questioni finanziare, fiscali e monetarie internazionali, della politica dei mercati finanziari e della regolamentazione dei mercati finanziari;
-- c.[^24] elabora atti normativi in ambito di questioni finanziarie, fiscali e monetarie internazionali, regolamentazione dei mercati finanziari e di assistenza amministrativa in materia fiscale;
+- a.[^25] sostiene il DFF e il Consiglio federale nel coordinamento e nella gestione strategica in questioni finanziare, fiscali e monetarie internazionali, nonché in questioni doganali internazionali, per quanto non siano toccate le competenze di altre unità amministrative;
+- b.[^26] elabora le basi delle questioni finanziare, fiscali e monetarie internazionali, della politica dei mercati finanziari e della regolamentazione dei mercati finanziari;
+- c.[^27] elabora atti normativi in ambito di questioni finanziarie, fiscali e monetarie internazionali, regolamentazione dei mercati finanziari e di assistenza amministrativa in materia fiscale;
 - d. è responsabile per le questioni finanziare, fiscali e monetarie internazionali e conduce i relativi negoziati a livello internazionale;
-- e.[^25] elabora, per l’Amministrazione federale delle contribuzioni (AFC) e per l’Ufficio federale della dogana e della sicurezza dei confini (UDSC) e d’intesa con essi, le direttive concernenti le questioni finanziarie, fiscali e monetarie internazionali;
+- e.[^28] elabora, per l’Amministrazione federale delle contribuzioni (AFC) e per l’Ufficio federale della dogana e della sicurezza dei confini (UDSC) e d’intesa con essi, le direttive concernenti le questioni finanziarie, fiscali e monetarie internazionali;
 - f. rappresenta la Svizzera presso organizzazioni internazionali e in organi specializzati che si occupano di questioni finanziare, fiscali e monetarie internazionali;
-- g.[^26] cura le relazioni della Confederazione con la BNS in materia di cooperazione monetaria internazionale e di stabilità dei mercati finanziari nonché con la FINMA;
-- h.[^27] cura i contatti con le associazioni di categoria e con le autorità estere nel suo settore di competenza;
-- i.[^28] informa sulle questioni finanziarie, fiscali e monetarie internazionali e sulla regolamentazione dei mercati finanziari.
+- g.[^29] cura le relazioni della Confederazione con la BNS in materia di cooperazione monetaria internazionale e di stabilità dei mercati finanziari nonché con la FINMA;
+- h.[^30] cura i contatti con le associazioni di categoria e con le autorità estere nel suo settore di competenza;
+- i.[^31] informa sulle questioni finanziarie, fiscali e monetarie internazionali e sulla regolamentazione dei mercati finanziari.
 
 ## Sezione 3: Amministrazione federale delle finanze
 
@@ -167,9 +169,9 @@ Allo scopo di perseguire i suoi obiettivi, l’AFF svolge in particolare le segu
 - d.
   elabora atti normativi in ambito di:
   - 1. diritto in materia di finanze pubbliche,
-  - 2.[^29] diritto monetario e riguardante la Banca nazionale, a meno che non attengano alla stabilità dei mercati finanziari.
+  - 2.[^32] diritto monetario e riguardante la Banca nazionale, a meno che non attengano alla stabilità dei mercati finanziari.
 - e. rappresenta la Confederazione nella riscossione di pretese contestate e la difesa da pretese patrimoniali ingiustificate;
-- f.[^30] coordina la gestione dei rischi ed è competente per la gestione assicurativa centralizzata nella Confederazione;
+- f.[^33] coordina la gestione dei rischi ed è competente per la gestione assicurativa centralizzata nella Confederazione;
 - g. cura le relazioni della Confederazione con la BNS per quanto non sia di competenza della SFI.
 
 ###### Art. 9 Disposizioni particolari
@@ -181,12 +183,12 @@ L’AFF adempie i seguenti compiti particolari:
 - a. provvede alla raccolta di fondi e all’investimento di denaro della Confederazione;
 - b. elabora e applica gli atti normativi concernenti la perequazione finanziaria a livello federale;
 - c. allestisce la statistica finanziaria delle amministrazioni pubbliche;
-- d.[^31] gestisce il «Centro Prestazioni di servizi Finanze»;
-- e.[^32] autorizza a nome del DFF la conclusione di contratti assicurativi.
+- d.[^34] gestisce il «Centro Prestazioni di servizi Finanze»;
+- e.[^35] autorizza a nome del DFF la conclusione di contratti assicurativi.
 
 <sup>2</sup> L’AFF organizza la gestione finanziaria, la contabilità e i pagamenti nell’Amministrazione federale. Emana le istruzioni necessarie.
 
-<sup>2bis</sup> Gestisce il sistema di informazione per la gestione dei dati di base (sistema GDB) e svolge gli altri compiti che le sono assegnati dal capitolo 4 sezione 3 dell’ordinanza del 2 aprile 2025[^33] sulla digitalizzazione.[^34]
+<sup>2bis</sup> Gestisce il sistema di informazione per la gestione dei dati di base (sistema GDB) e svolge gli altri compiti che le sono assegnati dal capitolo 4 sezione 3 dell’ordinanza del 2 aprile 2025[^36] sulla digitalizzazione.[^37]
 
 <sup>3</sup>
 
@@ -198,9 +200,9 @@ Sono sottoposte all’AFF le seguenti unità:
   - 2. Cassa federale di compensazione con la cassa di compensazione per gli assegni familiari,
   - 3. Cassa svizzera di compensazione,
   - 4. Ufficio AI per assicurati all’estero;
-- b. la Zecca svizzera (Swissmint).[^35]
+- b. la Zecca svizzera (Swissmint).[^38]
 
-<sup>4</sup> ...[^36]
+<sup>4</sup> ...[^39]
 
 ## Sezione 4: Ufficio federale del personale
 
@@ -212,9 +214,9 @@ L’Ufficio federale del personale (UFPER) persegue i seguenti obiettivi:
 
 - a. pone le basi per una lungimirante politica della Confederazione in materia di personale e di previdenza;
 - b. garantisce un impiego parsimonioso ed economico delle risorse finanziarie e del personale;
-- c.[^37] promuove, all’interno dell’Amministrazione federale, la parità dei sessi;
-- d.[^38] ...
-- e.[^39] garantisce una formazione e un perfezionamento del personale conformi alle esigenze e alla prassi; fa eccezione la formazione specializzata.
+- c.[^40] promuove, all’interno dell’Amministrazione federale, la parità dei sessi;
+- d.[^41] ...
+- e.[^42] garantisce una formazione e un perfezionamento del personale conformi alle esigenze e alla prassi; fa eccezione la formazione specializzata.
 
 <sup>2</sup>
 
@@ -237,7 +239,7 @@ L’UFPER adempie i seguenti compiti particolari:
 - a. gestisce un servizio di consulenza sociale per il personale;
 - b. gestisce il «Centro Prestazioni di servizi Personale» del DFF;
 - c. gestisce il centro di formazione dell’Amministrazione federale;
-- d.[^40] esegue per i Dipartimenti la valutazione delle funzioni delle classi 1–31 delegatagli in virtù dell’articolo 53 capoverso 2 dell’ordinanza del 3 luglio 2001[^41] sul personale federale.
+- d.[^43] esegue per i Dipartimenti la valutazione delle funzioni delle classi 1–31 delegatagli in virtù dell’articolo 53 capoverso 2 dell’ordinanza del 3 luglio 2001[^44] sul personale federale.
 
 <sup>2</sup>
 
@@ -254,7 +256,7 @@ Sono aggregati amministrativamente all’UFPER:
 
 L’AFC persegue i seguenti obiettivi:
 
-- a.[^42] procura alla Confederazione le entrate provenienti dalle imposte e dai tributi federali di sua competenza per permetterle di finanziare i suoi compiti;
+- a.[^45] procura alla Confederazione le entrate provenienti dalle imposte e dai tributi federali di sua competenza per permetterle di finanziare i suoi compiti;
 - b. provvede alla riscossione, rispettosa dell’uguaglianza giuridica ed efficiente, delle imposte e dei tributi federali di sua competenza;
 
 <sup>2</sup>
@@ -263,28 +265,28 @@ Allo scopo di perseguire i suoi obiettivi, l’AFC svolge in particolare le segu
 
 - a. elabora atti normativi in ambito di diritto fiscale. Tiene conto delle esigenze della politica economica e finanziaria;
 - b. attua, insieme ai Cantoni, l’armonizzazione formale delle imposte dirette della Confederazione, dei Cantoni e dei Comuni;
-- c.[^43] informa sulle questioni fiscali nazionali e, d’intesa con la SFI, su questioni relative alla trasposizione del diritto fiscale internazionale.
+- c.[^46] informa sulle questioni fiscali nazionali e, d’intesa con la SFI, su questioni relative alla trasposizione del diritto fiscale internazionale.
 - d. fornisce il suo contributo per un buon clima fiscale e per l’evoluzione della fiscalità.
 
-###### Art. 13[^44] Compiti particolari
+###### Art. 13[^47] Compiti particolari
 
 L’AFC adempie i seguenti compiti particolari:
 
 - a. sostiene la SFI nella negoziazione di accordi internazionali in questioni fiscali e li applica. Coordina con la SFI i contatti necessari;
-- b.[^45] nei limiti delle sue competenze e d’intesa con la SFI, rappresenta la Svizzera presso organizzazioni internazionali e in organi specializzati che si occupano dell’attuazione del diritto fiscale;
-- c.[^46] attua lo scambio di informazioni a livello internazionale conformemente all’articolo 15 della legge federale del 18 dicembre 2015[^47] sullo scambio automatico internazionale di informazioni a fini fiscali;
+- b.[^48] nei limiti delle sue competenze e d’intesa con la SFI, rappresenta la Svizzera presso organizzazioni internazionali e in organi specializzati che si occupano dell’attuazione del diritto fiscale;
+- c.[^49] attua lo scambio di informazioni a livello internazionale conformemente all’articolo 15 della legge federale del 18 dicembre 2015[^50] sullo scambio automatico internazionale di informazioni a fini fiscali;
 - d. allestisce la statistica fiscale svizzera e gestisce la documentazione sui regimi fiscali svizzeri e, in collaborazione con la SFI, su su quelli esteri;
-- e.[^48] riscuote il canone per le imprese secondo gli articoli 70–70*d* della legge federale del 24 marzo 2006[^49] sulla radiotelevisione.
+- e.[^51] riscuote il canone per le imprese secondo gli articoli 70–70*d* della legge federale del 24 marzo 2006[^52] sulla radiotelevisione.
 
-## Sezione 6: Ufficio federale della dogana e della sicurezza dei confini[^50]
+## Sezione 6: Ufficio federale della dogana e della sicurezza dei confini[^53]
 
 ###### Art. 14 Obiettivi e funzioni
 
 <sup>1</sup>
 
-L’UDSC[^51] persegue i seguenti obiettivi:
+L’UDSC[^54] persegue i seguenti obiettivi:
 
-- a.[^52] procura alla Confederazione le entrate provenienti dalle imposte e dai tributi federali di sua competenza per permetterle di finanziare i suoi compiti;
+- a.[^55] procura alla Confederazione le entrate provenienti dalle imposte e dai tributi federali di sua competenza per permetterle di finanziare i suoi compiti;
 - b. gestisce il traffico merci al confine mediante procedure semplici ed economiche tenendo conto delle norme internazionali riconosciute dalla Svizzera concernenti i flussi delle merci;
 - c. previene e combatte gli atti illegali nella zona di confine, contribuendo in tal modo alla sicurezza interna del Paese e alla protezione della popolazione;
 
@@ -299,7 +301,7 @@ Per raggiungere i suoi obiettivi, l’UDSC svolge in particolare le seguenti fun
 - e. collabora con l’economia, in particolare per semplificare e accelerare le procedure d’imposizione doganale;
 - f. collabora con le amministrazioni doganali estere, in particolare per quanto concerne la coordinazione delle procedure d’imposizione doganale.
 
-###### Art. 15[^53] Compiti particolari
+###### Art. 15[^56] Compiti particolari
 
 L’UDSC adempie i seguenti compiti particolari:
 
@@ -333,11 +335,11 @@ L’UFIT adempie i seguenti compiti:
 
 ###### Art. 18 Disposizioni particolari
 
-<sup>1</sup> ...[^54]
+<sup>1</sup> ...[^57]
 
-<sup>2</sup> L’UFIT fattura le prestazioni ai suoi clienti e provvede alla trasparenza dei costi nei confronti del DFF.[^55]
+<sup>2</sup> L’UFIT fattura le prestazioni ai suoi clienti e provvede alla trasparenza dei costi nei confronti del DFF.[^58]
 
-<sup>3</sup> L’UFIT fornisce prestazioni interdipartimentali conformemente all’ordinanza del 25 novembre 2020[^56] sulla trasformazione digitale e l’informatica.[^57]
+<sup>3</sup> L’UFIT fornisce prestazioni interdipartimentali conformemente all’ordinanza del 25 novembre 2020[^59] sulla trasformazione digitale e l’informatica.[^60]
 
 <sup>4</sup> Esso può offrire le sue prestazioni ad altri servizi della Confederazione e, secondo le direttive della legislazione sulle finanze, anche a terzi.
 
@@ -350,7 +352,7 @@ L’UFIT adempie i seguenti compiti:
 L’Ufficio federale delle costruzioni e della logistica (UFCL) persegue i seguenti obiettivi:
 
 - a.
-  provvede, secondo l’articolo 6 dell’ordinanza del 5 dicembre 2008[^58] sulla gestione immobiliare e la logistica della Confederazione, in particolare per gli spazi:
+  provvede, secondo l’articolo 6 dell’ordinanza del 5 dicembre 2008[^61] sulla gestione immobiliare e la logistica della Confederazione, in particolare per gli spazi:
   - 1. dell’Amministrazione federale,
   - 2. dell’Assemblea federale e dei Servizi del Parlamento,
   - 3. dei Tribunali federali,
@@ -377,21 +379,21 @@ Allo scopo di perseguire i suoi obiettivi, l’UFCL svolge in particolare le seg
 L’UFCL adempie i seguenti compiti particolari:
 
 - a. dirige la Conferenza di coordinamento degli organi della costruzione e degli immobili dei committenti pubblici (KBOB) e ne gestisce la segreteria;
-- b.[^59] dirige la Conferenza degli acquisti della Confederazione (CA) e ne gestisce la segreteria;
-- c.[^60] dirige il Centro di competenza per gli appalti pubblici della Confederazione (CCAP);
-- d. è l’autorità esecutiva della Confederazione secondo l’ordinanza del 27 novembre 2000[^61] sui prodotti da costruzione e gestisce la segreteria della Commissione dei prodotti da costruzione.
+- b.[^62] dirige la Conferenza degli acquisti della Confederazione (CA) e ne gestisce la segreteria;
+- c.[^63] dirige il Centro di competenza per gli appalti pubblici della Confederazione (CCAP);
+- d. è l’autorità esecutiva della Confederazione secondo l’ordinanza del 27 novembre 2000[^64] sui prodotti da costruzione e gestisce la segreteria della Commissione dei prodotti da costruzione.
 
 <sup>2</sup> Secondo le direttive della legislazione sulle finanze della Confederazione, esso può offrire prestazioni anche a terzi.
 
 ## Sezione 9: ...
 
-###### Art. 20a[^62]
+###### Art. 20a[^65]
 
 # Capitolo 3: Unità amministrative dell’Amministrazione federale decentralizzata
 
 ## Sezione 1: ...
 
-###### Art. 21 e 22[^63]
+###### Art. 21 e 22[^66]
 
 ## Sezione 2: Autorità federale di vigilanza sui mercati finanziari
 
@@ -399,13 +401,13 @@ L’UFCL adempie i seguenti compiti particolari:
 
 <sup>1</sup> La FINMA è l’autorità che vigila sui mercati finanziari.
 
-<sup>2</sup> Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disciplinati nella LFINMA[^64].
+<sup>2</sup> Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disciplinati nella LFINMA[^67].
 
 ## Sezione 3: Cassa pensioni della Confederazione PUBLICA
 
 ###### Art. 24
 
-<sup>1</sup> La Cassa pensioni della Confederazione PUBLICA attua la previdenza professionale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 2006[^65] su PUBLICA.
+<sup>1</sup> La Cassa pensioni della Confederazione PUBLICA attua la previdenza professionale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 2006[^68] su PUBLICA.
 
 <sup>2</sup> Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disciplinati nella legge su PUBLICA.
 
@@ -436,23 +438,23 @@ Il DFF emana un regolamento interno conformemente all’articolo 29 OLOGA.
 
 ###### Art. 28 Diritto previgente: abrogazione
 
-Ordinanza dell’11 dicembre 2000[^66] sull’organizzazione del Dipartimento federale delle finanze è abrogata.
+Ordinanza dell’11 dicembre 2000[^69] sull’organizzazione del Dipartimento federale delle finanze è abrogata.
 
 ###### Art. 29 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
 
-###### Art. 29a[^67] Disposizioni transitorie della modifica del 15 settembre 2017
+###### Art. 29a[^70] Disposizioni transitorie della modifica del 15 settembre 2017
 
-Fino all’entrata in vigore degli articoli 27, 38, 52, 71 e 76*b* della modifica del 30 settembre 2016[^68] della legge del 2 giugno 1932[^69] sull’alcool (LAlc), l’UDSC svolge tutti i compiti previsti nella legislazione sull’alcol, con le seguenti eccezioni:
+Fino all’entrata in vigore degli articoli 27, 38, 52, 71 e 76*b* della modifica del 30 settembre 2016[^71] della legge del 2 giugno 1932[^72] sull’alcool (LAlc), l’UDSC svolge tutti i compiti previsti nella legislazione sull’alcol, con le seguenti eccezioni:
 
 - a. le autorizzazioni secondo l’articolo 27 capoverso 2 LAlc sono rilasciate dalla Regìa federale degli alcool (RFA);
 - b. la RFA sorveglia l’impiego delle bevande distillate che essa vende ai titolari di licenze;
 - c. la RFA gestisce l’azienda di Schachen, nel Cantone di Lucerna, e conclude tutti i negozi giuridici ad essa connessi.
 
-###### Art. 29b[^70] Disposizione transitoria della modifica del 28 settembre 2018
+###### Art. 29b[^73] Disposizione transitoria della modifica del 28 settembre 2018
 
-Fino all’entrata in vigore degli articoli 71 e 76*b* della modifica del 30 settembre 2016[^71] della LAlc[^72]:
+Fino all’entrata in vigore degli articoli 71 e 76*b* della modifica del 30 settembre 2016[^74] della LAlc[^75]:
 
 - a. l’UDSC svolge tutti i compiti previsti nella legislazione sull’alcol;
 - b. la RFA conclude tutti i negozi giuridici pendenti al 1° novembre 2018 e relativi alla sua attività commerciale precedente.
@@ -467,7 +469,7 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^73]
+...[^76]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -484,61 +486,64 @@ Allegato
 [^13]: Abrogata dall’all n. 3 dell’O del 25 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5893).
 [^14]: Introdotta dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
 [^15]: RS 950.1
-[^16]: Nuovo testo giusta la cifra II n. 2 dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^17]: RS 441.11
-[^18]: Introdotto dalla cifra I dell’O del 18 feb. 2015 (RU 2015 615). Abrogato dalla cifra II n. 5 dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 746).
-[^19]: Introdotto dall’all n. 3 dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
-[^20]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^21]: Introdotta dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^22]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^23]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
-[^24]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
-[^25]: Nuovo testo giusta la cifra I dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741).
+[^16]: Introdotta dall’all. n. 3 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^17]: RS 955.3
+[^18]: Introdotta dall’all. n. 3 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^19]: Nuovo testo giusta la cifra II n. 2 dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^20]: RS 441.11
+[^21]: Introdotto dalla cifra I dell’O del 18 feb. 2015 (RU 2015 615). Abrogato dalla cifra II n. 5 dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 746).
+[^22]: Introdotto dall’all n. 3 dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
+[^23]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^24]: Introdotta dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^25]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
 [^26]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
-[^27]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
-[^28]: Introdotta dalla cifra I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
-[^29]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
-[^30]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° gen. 2016 (RU 2015 2241).
-[^31]: Nuovo testo giusta l’all. n. 4 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
-[^32]: Introdotta dalla cifra I dell’O del 1° lug. 2015, in vigore dal 1° gen. 2016 (RU 2015 2241).
-[^33]: RS 172.019.1
-[^34]: Introdotto dall’all n. 3 dell’O del 25 nov. 2020 (RU 2020 5893). Nuovo testo giusta l’all. 2 cifra II n. 8 dell’O del 2 apr. 2025 sulla digitalizzazione, in vigore dal 1° mag. 2025 (RU 2025 235).
-[^35]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
-[^36]: Abrogato dall’all. n. 2 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
-[^37]: Nuovo testo giusta l’all. cifra II n. 3 dell’O sulle lingue del 4 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2653).
-[^38]: Abrogata dalla cifra II n. 2 dell’O del 27 ago. 2014, con effetto dal 1° ott. 2014 (RU 2014 2987).
-[^39]: Introdotta dall’all. cifra II n. 3 dell’O sulle lingue del 4 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2653).
-[^40]: Introdotta dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^41]: RS 172.220.111.3
-[^42]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^43]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
-[^44]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
+[^27]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
+[^28]: Nuovo testo giusta la cifra I dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741).
+[^29]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
+[^30]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
+[^31]: Introdotta dalla cifra I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
+[^32]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
+[^33]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° gen. 2016 (RU 2015 2241).
+[^34]: Nuovo testo giusta l’all. n. 4 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
+[^35]: Introdotta dalla cifra I dell’O del 1° lug. 2015, in vigore dal 1° gen. 2016 (RU 2015 2241).
+[^36]: RS 172.019.1
+[^37]: Introdotto dall’all n. 3 dell’O del 25 nov. 2020 (RU 2020 5893). Nuovo testo giusta l’all. 2 cifra II n. 8 dell’O del 2 apr. 2025 sulla digitalizzazione, in vigore dal 1° mag. 2025 (RU 2025 235).
+[^38]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 1° ott. 2016 (RU 2016 4149).
+[^39]: Abrogato dall’all. n. 2 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
+[^40]: Nuovo testo giusta l’all. cifra II n. 3 dell’O sulle lingue del 4 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2653).
+[^41]: Abrogata dalla cifra II n. 2 dell’O del 27 ago. 2014, con effetto dal 1° ott. 2014 (RU 2014 2987).
+[^42]: Introdotta dall’all. cifra II n. 3 dell’O sulle lingue del 4 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2653).
+[^43]: Introdotta dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^44]: RS 172.220.111.3
 [^45]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^46]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^47]: RS 653.1
-[^48]: Introdotta dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^49]: RS 784.40
-[^50]: Nuovo testo giusta la cifra I dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741).
-[^51]: Nuova espr. giusta la cifra I dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741). Di detta mod. è tenuto conto in tutto il presente testo.
-[^52]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^53]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
-[^54]: Abrogato dall’all. n. 2 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
-[^55]: Nuovo testo giusta l’all. n. 2 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^56]: RS 172.010.58
-[^57]: Nuovo testo giusta l’all n. 3 dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
-[^58]: RS 172.010.21
-[^59]: Nuovo testo giusta l’art. 44 cpv. 2 n. 2 dell’O del 1° mag. 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale, in vigore dal 1° lug. 2024 (RU 2024 224).
-[^60]: Nuovo testo giusta l’art. 44 cpv. 2 n. 2 dell’O del 1° mag. 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale, in vigore dal 1° lug. 2024 (RU 2024 224).
-[^61]: [RU 2001 100, 2006 4291 IV, 2010 2631 all. n. 4. RU 2014 2887 art. 46]. Vedi ora l’O del 9 dic. 2014 (RS 933.01).
-[^62]: Introdotto dalla cifra I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta l’all n. 3 dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
-[^63]: Abrogati dall’all. 2 cifra II n. 4 dell’O del 15 set. 2017 sull’acol, con effetto dal 1° gen. 2018 (RU 2017 5161).
-[^64]: RS 956.1
-[^65]: RS 172.222.1
-[^66]: [RU 2001 267, 2003 1801 art. 19 2122 3687 all. cifra II n. 1, 2007 1409, 2008 2181 cifra II n. 1 5363 all. n. 2]
-[^67]: Introdotto dall’all. 2 cifra II n. 4 dell’O del 15 set. 2017 sull’acol, in vigore dal 1° gen. 2018 (RU 2017 5161).
-[^68]: RU 2017 777
-[^69]: RS 680
-[^70]: Introdotto dall’art. 4 dell’O del 28 set. 2018 concernente la ripartizione del capitale della Regìa federale degli alcool in favore della Confederazione, in vigore dal 1° nov. 2018 (RU 2018 3503).
+[^46]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
+[^47]: Nuovo testo giusta la cifra I dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
+[^48]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^49]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^50]: RS 653.1
+[^51]: Introdotta dalla cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^52]: RS 784.40
+[^53]: Nuovo testo giusta la cifra I dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741).
+[^54]: Nuova espr. giusta la cifra I dell’O del 12 giu. 2020, in vigore dal 1° gen. 2022 (RU 2020 2741). Di detta mod. è tenuto conto in tutto il presente testo.
+[^55]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^56]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4103).
+[^57]: Abrogato dall’all. n. 2 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
+[^58]: Nuovo testo giusta l’all. n. 2 dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^59]: RS 172.010.58
+[^60]: Nuovo testo giusta l’all n. 3 dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
+[^61]: RS 172.010.21
+[^62]: Nuovo testo giusta l’art. 44 cpv. 2 n. 2 dell’O del 1° mag. 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale, in vigore dal 1° lug. 2024 (RU 2024 224).
+[^63]: Nuovo testo giusta l’art. 44 cpv. 2 n. 2 dell’O del 1° mag. 2024 concernente l’organizzazione degli appalti pubblici dell’Amministrazione federale, in vigore dal 1° lug. 2024 (RU 2024 224).
+[^64]: [RU 2001 100, 2006 4291 IV, 2010 2631 all. n. 4. RU 2014 2887 art. 46]. Vedi ora l’O del 9 dic. 2014 (RS 933.01).
+[^65]: Introdotto dalla cifra I dell’O del 17 ago. 2011 (RU 2011 3787). Nuovo testo giusta l’all n. 3 dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
+[^66]: Abrogati dall’all. 2 cifra II n. 4 dell’O del 15 set. 2017 sull’acol, con effetto dal 1° gen. 2018 (RU 2017 5161).
+[^67]: RS 956.1
+[^68]: RS 172.222.1
+[^69]: [RU 2001 267; 2003 1801 art. 19, 2122, 3687 all. cifra II n. 1; 2007 1409; 2008 2181 cifra II n. 1, 5363 all. n. 2]
+[^70]: Introdotto dall’all. 2 cifra II n. 4 dell’O del 15 set. 2017 sull’acol, in vigore dal 1° gen. 2018 (RU 2017 5161).
 [^71]: RU 2017 777
 [^72]: RS 680
-[^73]: Le mod. possono essere consultate alla RU 2010 635.
+[^73]: Introdotto dall’art. 4 dell’O del 28 set. 2018 concernente la ripartizione del capitale della Regìa federale degli alcool in favore della Confederazione, in vigore dal 1° nov. 2018 (RU 2018 3503).
+[^74]: RU 2017 777
+[^75]: RS 680
+[^76]: Le mod. possono essere consultate alla RU 2010 635.
