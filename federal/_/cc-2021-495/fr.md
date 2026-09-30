@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/495"
 title: "Ordonnance du SEFRI du 16 août 2021 sur la formation professionnelle initiale d’employée de commerce / employé de commerce avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-495-20260101-fr-xml-4.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2021-495-20261001-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale<br>d’employée de commerce / employé de commerce<br>avec certificat fédéral de capacité (CFC)
 
-du 16 août 2021 (État le 1<sup>er</sup> janvier 2026)
+du 16 août 2021 (État le 1<sup>er</sup> octobre 2026)
 
 | 68800 | Employée de commerce CFC / Employé de commerce CFC Kauffrau EFZ / Kaufmann EFZ Impiegata di commercio AFC / Impiegato di commercio AFC |
 |---|---|
@@ -550,7 +550,7 @@ Annexe
 | 68804 | Administration fédérale |  | 8 | 5 | 3 | 16 |
 | 68805 | Services et <br>administration (SA) | Avocats | 5 | 5 | 3 | 13 |
 |  |  | Autres entreprises | 4 | 4 | 2 | 10 |
-| 68806 | Santé-social |  | 7 | 6 | 3 | 16 |
+| 68806 | Santé-social |  | 7 | 5 | 4 | 16 |
 | 68807 | Commerce |  | 4 | 4 | 4 | 12 |
 | 68808 | Hôtellerie-Gastronomie-<br>Tourisme |  | 8 | 4 | 4 | 16 |
 | 68809 | Logistique et transports internationaux (LTI) |  | 8 | 4 | 4 | 16 |
