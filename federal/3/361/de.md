@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
 title: "Bundesgesetz vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes (BPI)"
 short: "BPI"
 lang: "de"
-version: "2026-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20260612/de/xml/fedlex-data-admin-ch-eli-cc-2008-698-20260612-de-xml-1.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2008-698-20261001-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die polizeilichen Informationssysteme <br>des Bundes
 
 (BPI)
 
-vom 13. Juni 2008 (Stand am 12. Juni 2026)
+vom 13. Juni 2008 (Stand am 1. Oktober 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -306,9 +306,10 @@ Fedpol betreibt in Zusammenarbeit mit den Kantonen ein automatisiertes Personen-
 - j. Meldungen von Personen, gegen die eine Ausreisebeschränkung nach Artikel 24*c* BWIS verfügt wurde;
 - j<sup>bis</sup>. verdeckte Registrierung oder gezielte Kontrolle von Personen, Fahrzeugen, Wasserfahrzeugen, Luftfahrzeugen und Containern gestützt auf Artikel 3*b* des Bundesgesetzes vom 7. Oktober 1994[^62] über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten oder auf Bestimmungen des kantonalen Rechts zur Strafverfolgung oder zur Abwehr von Gefahren für die öffentliche Sicherheit oder für die innere oder äussere Sicherheit;
 - k. Informationsgewinnung und -austausch mittels verdeckter Registrierung, Ermittlungsanfrage oder gezielter Kontrolle von Personen, Fahrzeugen oder anderen Gegenständen zum Zweck der Strafverfolgung, der Strafvollstreckung, der Abwehr von Gefahren für die öffentliche Sicherheit oder der Wahrung der inneren oder äusseren Sicherheit;
+- k<sup>bis</sup>.[^63] Informationsgewinnung und -austausch über die mutmassliche Beteiligung von Drittstaatsangehörigen an terroristischen oder sonstigen schweren Straftaten im Sinne von Anhang 4;
 - l. Überprüfung von Personen in einem Straf- oder Massnahmenvollzug, die eine Straftat im Sinne von Artikel 64 Absatz 1 StGB begangen haben;
-- m. Ermittlung des Aufenthaltes von zivildienst- und von arbeitspflichtigen Personen nach Artikel 80*b* Absatz 1 Buchstabe g des Bundesgesetzes über den zivilen Ersatzdienst vom 6. Oktober 1995[^63];
-- n.[^64] Prüfung der Gesuche um ETIAS-Reisegenehmigungen und Bearbeitung der ETIAS-Überwachungsliste nach Artikel 108*a* Absatz 2 AIG.
+- m. Ermittlung des Aufenthaltes von zivildienst- und von arbeitspflichtigen Personen nach Artikel 80*b* Absatz 1 Buchstabe g des Bundesgesetzes über den zivilen Ersatzdienst vom 6. Oktober 1995[^64];
+- n.[^65] Prüfung der Gesuche um ETIAS-Reisegenehmigungen und Bearbeitung der ETIAS-Überwachungsliste nach Artikel 108*a* Absatz 2 AIG.
 
 <sup>2</sup> Das System enthält die der Identifikation gesuchter Personen und Sachen dienenden Daten, erkennungsdienstliche Daten sowie die Daten zu den Fahndungsmerkmalen, zu den zu treffenden Massnahmen bei deren Auffindung, zu den zuständigen Behörden, zu den betroffenen Drittpersonen (Zeuginnen und Zeugen, Geschädigte, gesetzliche Vertreterinnen oder Vertreter, Inhaberinnen oder Inhaber, Finderinnen oder Finder) und zu den ungeklärten Straftaten.
 
@@ -319,16 +320,16 @@ Die folgenden Behörden können Ausschreibungen über das Informationssystem ver
 - a. fedpol, zur Erfüllung der Aufgaben nach Absatz 1;
 - b. die Eidgenössische Spielbankenkommission, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und i;
 - c. die Bundesanwaltschaft, zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe a;
-- d. die Zentralbehörde zur Behandlung internationaler Kindesentführungen nach dem Übereinkommen vom 25. Oktober 1980[^65] über die zivilrechtlichen Aspekte internationaler Kindesentführung, zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe d;
+- d. die Zentralbehörde zur Behandlung internationaler Kindesentführungen nach dem Übereinkommen vom 25. Oktober 1980[^66] über die zivilrechtlichen Aspekte internationaler Kindesentführung, zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe d;
 - e die für den Vollzug der Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB oder Artikel 49*a* oder 49*a*<sup>bis</sup> MStG zuständigen Behörden zur Erfüllung der Aufgaben nach Absatz 1 Bst. e;
-- f. das BJ, im Rahmen der Anwendung des Rechtshilfegesetzes vom 20. März 1981[^66], zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und i;
+- f. das BJ, im Rahmen der Anwendung des Rechtshilfegesetzes vom 20. März 1981[^67], zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und i;
 - g. das SEM, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben e und f;
 - h. die Oberzolldirektion, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und i;
 - i. die Militärjustizbehörden, zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe a;
-- j. die kantonalen Polizeibehörden, zur Erfüllung der Aufgaben nach Absatz 1;
+- j.[^68] die kantonalen Polizeibehörden, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a–k und l–n;
 - k. weitere vom Bundesrat durch Verordnung bezeichnete kantonale Zivilbehörden, zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben c, d, g, h und i;
-- l.[^67] fedpol als Verwaltungsstrafbehörde zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und g;
-- m.[^68] der NDB zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe k.
+- l.[^69] fedpol als Verwaltungsstrafbehörde zur Erfüllung der Aufgaben nach Absatz 1 Buchstaben a und g;
+- m.[^70] der NDB zur Erfüllung der Aufgaben nach Absatz 1 Buchstabe k.
 
 <sup>4</sup>
 
@@ -339,25 +340,25 @@ Folgende Behörden und Stellen dürfen zur Erfüllung ihrer Aufgaben mittels Abr
 - c. die schweizerischen Vertretungen im Ausland und der Dienst für konsularischen Schutz des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA);
 - d. das Interpol-Generalsekretariat und die ausländischen nationalen Interpol-Zentralbüros, soweit es um abhandengekommene Fahrzeuge und Gegen‑<br> stände geht, mit Ausnahme von Personendaten;
 - e. die Strassenverkehrs- und Schifffahrtsämter, soweit es um Strassen- oder Wasserfahrzeuge sowie zugehörige Dokumente oder Nummernschilder geht;
-- f.[^69] …
+- f.[^71] …
 - g. das Staatssekretariat für Wirtschaft und die kantonalen sowie kommunalen Migrations- und Arbeitsmarktbehörden, zwecks Abklärung, ob eine ausländische Staatsangehörige oder ein ausländischer Staatsangehöriger im Informationssystem verzeichnet ist;
-- h. die Behörden gemäss Artikel 4 des Ausweisgesetzes vom 22. Juni 2001[^70], zwecks Abklärung des Vorliegens allfälliger Gründe für die Verweigerung der Ausstellung eines Ausweises;
-- i. der NDB zur Feststellung des Aufenthaltsortes von Personen und des Standortes von Fahrzeugen nach Massgabe des Nachrichtendienstgesetzes vom 25. September 2015[^71] (NDG);
+- h. die Behörden gemäss Artikel 4 des Ausweisgesetzes vom 22. Juni 2001[^72], zwecks Abklärung des Vorliegens allfälliger Gründe für die Verweigerung der Ausstellung eines Ausweises;
+- i. der NDB zur Feststellung des Aufenthaltsortes von Personen und des Standortes von Fahrzeugen nach Massgabe des Nachrichtendienstgesetzes vom 25. September 2015[^73] (NDG);
 - j. das Bundesamt für Zivilluftfahrt, soweit es um Luftfahrzeuge einschliesslich zugehöriger Dokumente, Motoren und anderer identifizierbarer Teile geht;
-- k.[^72] fedpol zur Bearbeitung von Gesuchen um Bewilligungen, zur Überprüfung von Bewilligungen und zur Bearbeitung von Verdachtsmeldungen nach dem VSG[^73];
-- k<sup>bis</sup>.[^74]
+- k.[^74] fedpol zur Bearbeitung von Gesuchen um Bewilligungen, zur Überprüfung von Bewilligungen und zur Bearbeitung von Verdachtsmeldungen nach dem VSG[^75];
+- k<sup>bis</sup>.[^76]
   das SEM, die kantonalen und kommunalen Migrationsbehörden:
   - 1. zur Prüfung der Voraussetzungen für die Einreise und den Aufenthalt in der Schweiz,
-  - 2. für Verfahren über Erwerb oder Verlust des Bürgerrechts im Rahmen des Bürgerrechtsgesetzes vom 20. Juni 2014[^75] (BüG);
-- k<sup>ter</sup>.[^76] das SEM: im Rahmen seiner Aufgaben als nationale ETIAS-Stelle;
-- l.[^77] die Transportpolizei;
-- m.[^78] weitere vom Bundesrat durch Verordnung bezeichnete Justiz- und Verwaltungsbehörden.
+  - 2. für Verfahren über Erwerb oder Verlust des Bürgerrechts im Rahmen des Bürgerrechtsgesetzes vom 20. Juni 2014[^77] (BüG);
+- k<sup>ter</sup>.[^78] das SEM: im Rahmen seiner Aufgaben als nationale ETIAS-Stelle;
+- l.[^79] die Transportpolizei;
+- m.[^80] weitere vom Bundesrat durch Verordnung bezeichnete Justiz- und Verwaltungsbehörden.
 
 <sup>5</sup> Das automatisierte Personen- und Sachfahndungssystem kann mit anderen Informationssystemen so verbunden werden, dass die Benutzenden des Systems nach Absatz 4 mit einer einzigen Abfrage andere Informationssysteme konsultieren können, sofern sie über die notwendigen Zugriffsberechtigungen verfügen.
 
-# 3a. Abschnitt: Schengen/Dublin-Informationssysteme[^79]
+# 3a. Abschnitt: Schengen/Dublin-Informationssysteme[^81]
 
-###### Art. 16[^80] Nationaler Teil des Schengener Informationssystems
+###### Art. 16[^82] Nationaler Teil des Schengener Informationssystems
 
 <sup>1</sup> Fedpol betreibt unter Mitwirkung anderer Behörden des Bundes und der Kantone das N-SIS. Das N-SIS ist ein automatisiertes Datenverarbeitungssystem zur Speicherung internationaler Ausschreibungen.
 
@@ -366,31 +367,32 @@ Folgende Behörden und Stellen dürfen zur Erfüllung ihrer Aufgaben mittels Abr
 Das N-SIS dient der Unterstützung von Stellen des Bundes und der Kantone bei der Erfüllung folgender Aufgaben:
 
 - a. Verhaftung von Personen, oder, wenn eine Verhaftung nicht möglich ist, Ermittlung ihres Aufenthaltes zu Zwecken der Strafuntersuchung, des Straf- oder Massnahmenvollzugs oder zwecks Auslieferung;
-- b.[^81] Suche nach tatverdächtigen Personen, deren Identität unbekannt ist;
-- c.[^82] Anordnung, Vollzug und Überprüfung von Entfernungs- und Fernhaltemassnahmen nach Artikel 121 Absatz 2 BV, nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB[^83] oder Artikel 49*a* oder 49*a*<sup>bis</sup> MStG[^84], nach dem AIG[^85] oder nach dem AsylG[^86] gegenüber Personen, die nicht Angehörige eines Staates sind, der durch eines der Schengen-Assoziierungsabkommen nach Anhang 3 gebunden ist;
+- b.[^83] Suche nach tatverdächtigen Personen, deren Identität unbekannt ist;
+- c.[^84] Anordnung, Vollzug und Überprüfung von Entfernungs- und Fernhaltemassnahmen nach Artikel 121 Absatz 2 BV, nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB[^85] oder Artikel 49*a* oder 49*a*<sup>bis</sup> MStG[^86], nach dem AIG[^87] oder nach dem AsylG[^88] gegenüber Personen, die nicht Angehörige eines Staates sind, der durch eines der Schengen-Assoziierungsabkommen nach Anhang 3 gebunden ist;
 - d. Ermittlung des Aufenthaltes vermisster Personen;
 - e. Anhaltung und Gewahrsamnahme von Personen im Interesse ihres eigenen Schutzes oder zwecks Kindes- oder Erwachsenenschutzmassnahmen, fürsorgerischer Unterbringung sowie zur Gefahrenabwehr;
 - f. Ermittlung des Wohnsitzes oder Aufenthaltes von Zeuginnen und Zeugen sowie von angeklagten, beschuldigten oder verurteilten Personen im Rahmen eines Strafverfahrens oder im Anschluss an ein solches;
 - g. Informationsgewinnung und -austausch mittels verdeckter Registrierung, Ermittlungsanfrage oder gezielter Kontrolle von Personen, Fahrzeugen oder anderen Gegenständen zum Zweck der Strafverfolgung, der Strafvollstreckung, der Abwehr von Gefahren für die öffentliche Sicherheit oder der Wahrung der inneren oder äusseren Sicherheit;
+- g<sup>bis</sup>.[^89] Informationsgewinnung und -austausch über die mutmassliche Beteiligung von Drittstaatsangehörigen an terroristischen oder sonstigen schweren Straftaten im Sinne von Anhang 4;
 - h. Fahndung nach Fahrzeugen, Luftfahrzeugen und Wasserfahrzeugen, einschliesslich Motoren und anderer identifizierbarer Teile, sowie Containern, amtlichen Dokumenten, Nummernschildern oder anderen Gegenständen;
 - i. Prüfung, ob vorgeführte oder der Anmeldung unterliegende Fahrzeuge, Luftfahrzeuge und Wasserfahrzeuge, einschliesslich Motoren, zugelassen werden können;
-- j.[^87] Verhinderung des Missbrauchs von Stoffen, die zur Herstellung von explosionsfähigen Stoffen verwendet werden können.
-- j<sup>bis</sup>.[^88] Prüfung, ob sich Anhaltspunkte ergeben, die im Rahmen der Bewilligungserteilung von Feuerwaffen nach dem Waffengesetz vom 20. Juni 1997[^89] (WG) und dem Kriegsmaterialgesetz vom 13. Dezember 1996[^90] (KMG) zu berücksichtigen sind;
+- j.[^90] Verhinderung des Missbrauchs von Stoffen, die zur Herstellung von explosionsfähigen Stoffen verwendet werden können.
+- j<sup>bis</sup>.[^91] Prüfung, ob sich Anhaltspunkte ergeben, die im Rahmen der Bewilligungserteilung von Feuerwaffen nach dem Waffengesetz vom 20. Juni 1997[^92] (WG) und dem Kriegsmaterialgesetz vom 13. Dezember 1996[^93] (KMG) zu berücksichtigen sind;
 - k. systematischer Abgleich der Daten des Passagier-Informationssystems mit dem N-SIS nach Artikel 104*a* Absatz 4 AIG;
 - l. Prüfung der Voraussetzungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen in der Schweiz und Fällen der entsprechenden Entscheide;
 - m. Identifikation von Drittstaatsangehörigen, die illegal eingereist sind oder die sich illegal in der Schweiz aufhalten;
 - n. Identifikation von Asylsuchenden;
-- o.[^91] Grenzkontrolle gemäss der Verordnung (EU) 2016/399 (Schengener Grenzkodex)[^92];
-- p. Prüfung von Visumanträgen und Fällen der entsprechenden Entscheide gemäss der Verordnung (EG) Nr. 810/2009 (Visakodex)[^93];
-- q. Verfahren über Erwerb oder Verlust des Bürgerrechts im Rahmen des BüG[^94];
+- o.[^94] Grenzkontrolle gemäss der Verordnung (EU) 2016/399 (Schengener Grenzkodex)[^95];
+- p. Prüfung von Visumanträgen und Fällen der entsprechenden Entscheide gemäss der Verordnung (EG) Nr. 810/2009 (Visakodex)[^96];
+- q. Verfahren über Erwerb oder Verlust des Bürgerrechts im Rahmen des BüG[^97];
 - r. zollrechtliche Überprüfung auf dem Hoheitsgebiet der Schweiz;
-- s.[^95] Prüfung der Gesuche um ETIAS-Reisegenehmigungen und Bearbeitung der ETIAS-Überwachungsliste nach Artikel 108*a* Absatz 2 AIG.
+- s.[^98] Prüfung der Gesuche um ETIAS-Reisegenehmigungen und Bearbeitung der ETIAS-Überwachungsliste nach Artikel 108*a* Absatz 2 AIG.
 
 <sup>3</sup> Das System enthält die Daten nach Artikel 15 Absatz 2. Es kann zudem DNA-Profile von vermissten Personen zu Identifikationszwecken enthalten.
 
 <sup>4</sup>
 
-Die folgenden Stellen können zur Erfüllung der Aufgaben nach Absatz 2 Ausschreibungen für die Eingabe in das N-SIS melden:
+Die folgenden Stellen können zur Erfüllung der Aufgaben nach Absatz 2 Buchstaben a–g und h–s Ausschreibungen für die Verbreitung im SIS melden:[^99]
 
 - a. fedpol;
 - b. die Bundesanwaltschaft;
@@ -402,6 +404,8 @@ Die folgenden Stellen können zur Erfüllung der Aufgaben nach Absatz 2 Ausschre
 - h. die Strafvollzugsbehörden;
 - i. die Militärjustizbehörden;
 - j. andere vom Bundesrat durch Verordnung bezeichnete kantonale Behörden, die Aufgaben nach Absatz 2 Buchstaben d und e wahrnehmen.
+
+<sup>4bis</sup> Fedpol ist zuständig für die Entgegennahme und Prüfung der Anträge von Europol nach Artikel 37*a* der Verordnung (EU) 2018/1862[^100] sowie die Vornahme der Ausschreibungen gemäss Absatz 2 Buchstabe g<sup>bis</sup> des vorliegenden Artikels.[^101]
 
 <sup>5</sup>
 
@@ -420,17 +424,17 @@ Die folgenden Stellen haben zur Erfüllung der Aufgaben nach Absatz 2 Zugriff mi
   - 1. zur Prüfung der Voraussetzungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen in der Schweiz und das Fällen der entsprechenden Entscheide,
   - 2. für Verfahren über Erwerb oder Verlust des Bürgerrechts im Rahmen des BüG;
 - g. das SEM und die kantonalen Migrations- und Polizeibehörden, zur Identifikation von Asylsuchenden und von Drittstaatsangehörigen, die illegal eingereist sind oder die sich illegal in der Schweiz aufhalten;
-- g<sup>bis</sup>.[^96] das SEM: im Rahmen seiner Aufgaben als nationale ETIAS-Stelle;
+- g<sup>bis</sup>.[^102] das SEM: im Rahmen seiner Aufgaben als nationale ETIAS-Stelle;
 - h. die Behörden, die Entfernungs- und Fernhaltemassnahmen nach Artikel 121 Absatz 2 BV, nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB oder Artikel 49*a* oder 49*a*<sup>bis</sup> MStG, nach dem AIG oder nach dem AsylG anordnen und vollziehen;
 - i. fedpol, das SECO und die Stellen der Kantone, die für die Erteilung von Bewilligungen von Feuerwaffen nach dem WG und dem KMG zuständig sind;
 - j. das Bundesamt für Zivilluftfahrt;
 - k. die Strassenverkehrs- und Schifffahrtsämter.
 
-<sup>6</sup> Soweit der NDB N-SIS-Daten bearbeitet, findet das Schengen-Datenschutzgesetz vom 28. September 2018[^97] Anwendung.
+<sup>6</sup> …[^103]
 
 <sup>7</sup> Der Zugriff auf Daten des N-SIS kann über eine gemeinsame Schnittstelle von anderen Informationssystemen aus erfolgen, soweit die Benutzenden die entsprechenden Berechtigungen haben.
 
-<sup>8</sup> Daten aus dem automatisierten Polizeifahndungssystem, aus dem automatisierten Fingerabdruck-Identifikationssystem nach Artikel 354 StGB und aus dem zentralen Migrationsinformationssystem nach Artikel 1 des Bundesgesetzes vom 20. Juni 2003[^98] über das Informationssystem für den Ausländer- und den Asylbereich dürfen, soweit erforderlich, in einem automatisierten Verfahren in das N-SIS überführt werden.
+<sup>8</sup> Daten aus dem automatisierten Polizeifahndungssystem, aus dem automatisierten Fingerabdruck-Identifikationssystem nach Artikel 354 StGB und aus dem zentralen Migrationsinformationssystem nach Artikel 1 des Bundesgesetzes vom 20. Juni 2003[^104] über das Informationssystem für den Ausländer- und den Asylbereich dürfen, soweit erforderlich, in einem automatisierten Verfahren in das N-SIS überführt werden.
 
 <sup>9</sup>
 
@@ -448,13 +452,13 @@ Der Bundesrat regelt, gestützt auf die Schengen-Assoziierungsabkommen:
   - 3. die nachträgliche Mitteilung nicht mit einem unverhältnismässigen Aufwand verbunden ist;
 - g. die Verantwortung der Organe des Bundes und der Kantone für den Datenschutz.
 
-<sup>10</sup> Hinsichtlich der Rechte nach Absatz 9 Buchstaben e und f bleiben Artikel 8 dieses Gesetzes und die Artikel 63–66 NDG[^99] vorbehalten.
+<sup>10</sup> Hinsichtlich der Rechte nach Absatz 9 Buchstaben e und f bleiben Artikel 8 dieses Gesetzes und die Artikel 63–66 NDG[^105] vorbehalten.
 
-###### Art. 16a[^100] Gemeinsamer Dienst für den Abgleich biometrischer Daten
+###### Art. 16a[^106] Gemeinsamer Dienst für den Abgleich biometrischer Daten
 
 <sup>1</sup>
 
-Der gemeinsame Dienst für den Abgleich biometrischer Daten (sBMS) nach den Verordnungen (EU) 2019/817[^101] und (EU) 2019/818[^102] enthält die biometrischen Merkmalsdaten, die aus den biometrischen Daten der folgenden Schengen/Dublin-Informationssysteme generiert wurden:[^103]
+Der gemeinsame Dienst für den Abgleich biometrischer Daten (sBMS) nach den Verordnungen (EU) 2019/817[^107] und (EU) 2019/818[^108] enthält die biometrischen Merkmalsdaten, die aus den biometrischen Daten der folgenden Schengen/Dublin-Informationssysteme generiert wurden:[^109]
 
 - a. Schengener Informationssystem (SIS);
 - b. Einreise- und Ausreisesystem (EES);
@@ -465,11 +469,11 @@ Der gemeinsame Dienst für den Abgleich biometrischer Daten (sBMS) nach den Vero
 
 <sup>3</sup> Er ermöglicht die systemübergreifende Abfrage der Informationssysteme nach Absatz 1 anhand biometrischer Daten.
 
-<sup>4</sup> Ergibt der Abgleich der biometrischen Daten der Systeme nach Absatz 1 einen Treffer, so kann die bei fedpol für die Bearbeitung von biometrischen Daten zuständige Dienststelle diesen zur Bestätigung dessen Richtigkeit manuell überprüfen.[^104]
+<sup>4</sup> Ergibt der Abgleich der biometrischen Daten der Systeme nach Absatz 1 einen Treffer, so kann die bei fedpol für die Bearbeitung von biometrischen Daten zuständige Dienststelle diesen zur Bestätigung dessen Richtigkeit manuell überprüfen.[^110]
 
-###### Art. 16b[^105] Europäisches Suchportal
+###### Art. 16b[^111] Europäisches Suchportal
 
-<sup>1</sup> Das Europäische Suchportal (ESP) nach den Verordnungen (EU) 2019/817[^106] und (EU) 2019/818[^107] ermöglicht die systemübergreifende Abfrage des SIS, des EES, des ETIAS, des C‑VIS, des gemeinsamen Speichers für Identitätsdaten (CIR) und von Eurodac nach den Artikeln 103*b*, 109*a*, 109*k* und 110*a* des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^108] (AIG), der Datenbanken Stolen and Lost Travel Documents (ASF-SLTD) und Travel Documents Associated with Notices (TDAWN) von Interpol sowie von Europol-Daten.
+<sup>1</sup> Das Europäische Suchportal (ESP) nach den Verordnungen (EU) 2019/817[^112] und (EU) 2019/818[^113] ermöglicht die systemübergreifende Abfrage des SIS, des EES, des ETIAS, des C‑VIS, des gemeinsamen Speichers für Identitätsdaten (CIR) und von Eurodac nach den Artikeln 103*b*, 109*a*, 109*k* und 110*a* des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^114] (AIG), der Datenbanken Stolen and Lost Travel Documents (ASF-SLTD) und Travel Documents Associated with Notices (TDAWN) von Interpol sowie von Europol-Daten.
 
 <sup>2</sup> Die Behörden, die auf mindestens eines der Informationssysteme nach Absatz 1 zugriffsberechtigt sind, dürfen im Abrufverfahren auf das ESP zugreifen.
 
@@ -477,9 +481,9 @@ Der gemeinsame Dienst für den Abgleich biometrischer Daten (sBMS) nach den Vero
 
 <sup>4</sup> Den Behörden werden nur die Daten aus denjenigen Informationssystemen nach Absatz 1 angezeigt, auf die sie zugriffsberechtigt sind, sowie die Art der Verknüpfung zwischen den Daten nach den Artikeln 30–33 der Verordnungen (EU) 2019/817 und (EU) 2019/818.
 
-###### Art. 16c[^109] Detektor für Mehrfachidentitäten
+###### Art. 16c[^115] Detektor für Mehrfachidentitäten
 
-<sup>1</sup> Der Detektor für Mehrfachidentitäten (MID) nach den Verordnungen (EU) 2019/817[^110] und (EU) 2019/818[^111] dient der Identitätsprüfung und der Bekämpfung des Identitätsbetrugs.
+<sup>1</sup> Der Detektor für Mehrfachidentitäten (MID) nach den Verordnungen (EU) 2019/817[^116] und (EU) 2019/818[^117] dient der Identitätsprüfung und der Bekämpfung des Identitätsbetrugs.
 
 <sup>2</sup> Werden Daten im SIS, EES, ETIAS, C-VIS oder in Eurodac erfasst oder aktualisiert, so wird automatisiert eine Prüfung auf Mehrfachidentitäten im CIR und im SIS ausgelöst.
 
@@ -492,25 +496,25 @@ Bei dieser Prüfung werden die folgenden Daten mit den bereits vorhandenen Daten
 
 <sup>4</sup> Besteht zwischen den Daten eine Verknüpfung nach den Artikeln 30–33 der Verordnungen (EU) 2019/817 und (EU) 2019/818, so wird im MID eine Identitätsbestätigungsdatei nach Artikel 34 dieser Verordnungen erstellt und gespeichert.
 
-###### Art. 16d[^112] Manuelle Verifizierung verschiedener Identitäten im MID
+###### Art. 16d[^118] Manuelle Verifizierung verschiedener Identitäten im MID
 
-<sup>1</sup> Die Behörden nach Artikel 110*c* Absatz 1 AIG[^113] können zum Zweck der manuellen Verifizierung verschiedener Identitäten auf die im MID gespeicherten Daten zugreifen.
+<sup>1</sup> Die Behörden nach Artikel 110*c* Absatz 1 AIG[^119] können zum Zweck der manuellen Verifizierung verschiedener Identitäten auf die im MID gespeicherten Daten zugreifen.
 
 <sup>2</sup> Zuständig für die manuelle Verifizierung der verschiedenen Identitäten ist diejenige Behörde, die Daten in den Schengen/Dublin-Informationssystemen nach Artikel 2 Buchstabe b erfasst oder aktualisiert. Bei Verknüpfungen mit Ausschreibungen im SIS im Polizeibereich ist das SIRENE-Büro zuständig.
 
-<sup>3</sup> Die manuelle Verifizierung der verschiedenen Identitäten erfolgt nach Artikel 29 der Verordnungen (EU) 2019/817[^114] und (EU) 2019/818[^115].
+<sup>3</sup> Die manuelle Verifizierung der verschiedenen Identitäten erfolgt nach Artikel 29 der Verordnungen (EU) 2019/817[^120] und (EU) 2019/818[^121].
 
 <sup>4</sup> Wird im Rahmen der manuellen Verifizierung festgestellt, dass eine illegale Mehrfachidentität vorliegt oder dass eine Person in mehreren Schengen/Dublin-Informationssystemen erfasst ist, so richtet sich das Verfahren nach Artikel 32 beziehungsweise 33 der Verordnungen (EU) 2019/817 und (EU) 2019/818.
 
-###### Art. 16e[^116] Bekanntgabe von Daten des sBMS, des CIR und des MID
+###### Art. 16e[^122] Bekanntgabe von Daten des sBMS, des CIR und des MID
 
-Die Bekanntgabe von Daten des sBMS, des CIR und des MID richtet sich nach Artikel 50 der Verordnungen (EU) 2019/817[^117] und (EU) 2019/818[^118].
+Die Bekanntgabe von Daten des sBMS, des CIR und des MID richtet sich nach Artikel 50 der Verordnungen (EU) 2019/817[^123] und (EU) 2019/818[^124].
 
-###### Art. 16f[^119] Verantwortung für die Datenbearbeitung im sBMS, im CIR und im MID
+###### Art. 16f[^125] Verantwortung für die Datenbearbeitung im sBMS, im CIR und im MID
 
-Die Verantwortung für die Bearbeitung der Daten im sBMS, im CIR und im MID richtet sich nach Artikel 40 der Verordnungen (EU) 2019/817[^120] und (EU) 2019/818[^121].
+Die Verantwortung für die Bearbeitung der Daten im sBMS, im CIR und im MID richtet sich nach Artikel 40 der Verordnungen (EU) 2019/817[^126] und (EU) 2019/818[^127].
 
-# 3b. Abschnitt: Weitere polizeiliche Informationssysteme[^122]
+# 3b. Abschnitt: Weitere polizeiliche Informationssysteme[^128]
 
 ###### Art. 17 Nationaler Polizeiindex
 
@@ -537,7 +541,7 @@ Der Index enthält die folgenden Informationen:
 
 <sup>4</sup>
 
-Zugriff auf diese Daten mittels Abrufverfahren haben:[^123]
+Zugriff auf diese Daten mittels Abrufverfahren haben:[^129]
 
 - a. die BKP;
 - b. die Bundesanwaltschaft und die kantonalen Strafverfolgungsbehörden;
@@ -546,14 +550,15 @@ Zugriff auf diese Daten mittels Abrufverfahren haben:[^123]
 - e. die Meldestelle für Geldwäscherei;
 - f. die Polizeibehörden der Kantone;
 - g. der mit der Führung des automatisierten Polizeifahndungssystems betraute Dienst;
-- h. das BJ, zur Erfüllung der Aufgaben nach dem Rechtshilfegesetz vom 20. März 1981[^124];
+- h. das BJ, zur Erfüllung der Aufgaben nach dem Rechtshilfegesetz vom 20. März 1981[^130];
 - i. das Grenzwachtkorps und die Zollfahndung;
 - j die militärische Sicherheit;
 - k. die Militärjustizbehörden;
-- l.[^125] die für die Durchführung der Personensicherheitsprüfungen zuständigen Fachstellen nach Artikel 31 Absatz 2 des Informationssicherheitsgesetzes vom 18. Dezember 2020[^126] zur Beurteilung des Sicherheitsrisikos im Rahmen einer Personensicherheitsprüfung, einer Prüfung der Vertrauenswürdigkeit oder einer Beurteilung des Gewaltpotenzials;
-- m.[^127] fedpol zur Bearbeitung von Gesuchen um Bewilligungen, zur Überprüfung von Bewilligungen und zur Bearbeitung von Verdachtsmeldungen nach dem VSG[^128];
-- n.[^129] das SEM zur Wahrnehmung seiner Aufgaben nach den Artikeln 5 Absatz 1 Buchstabe c, 98*c* und 99 AIG[^130] sowie nach den Artikeln 5*a*, 26 Absatz 2 und 53 Buchstabe b des Asylgesetzes vom 26. Juni 1998[^131];
-- o.[^132] das SEM: im Rahmen seiner Aufgaben als nationale ETIAS-Stelle.
+- l.[^131] die für die Durchführung der Personensicherheitsprüfungen zuständigen Fachstellen nach Artikel 31 Absatz 2 des Informationssicherheitsgesetzes vom 18. Dezember 2020[^132] zur Beurteilung des Sicherheitsrisikos im Rahmen einer Personensicherheitsprüfung, einer Prüfung der Vertrauenswürdigkeit oder einer Beurteilung des Gewaltpotenzials;
+- m.[^133] fedpol zur Bearbeitung von Gesuchen um Bewilligungen, zur Überprüfung von Bewilligungen und zur Bearbeitung von Verdachtsmeldungen nach dem VSG[^134];
+- n.[^135] das SEM zur Wahrnehmung seiner Aufgaben nach den Artikeln 5 Absatz 1 Buchstabe c, 98*c* und 99 AIG[^136] sowie nach den Artikeln 5*a*, 26 Absatz 2 und 53 Buchstabe b des Asylgesetzes vom 26. Juni 1998[^137];
+- o.[^138] das SEM: im Rahmen seiner Aufgaben als nationale ETIAS-Stelle;
+- p.[^139] das Eidgenössische Finanzdepartement zur Erfüllung der ihm obliegenden Aufgaben nach den Artikeln 35–39 des Bundesgesetzes vom 26. September 2025[^140] über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen.
 
 <sup>5</sup> Der Bundesrat ist ermächtigt, den Umfang des Zugriffs im Index für die Benutzenden nach Absatz 4 einzuschränken. Diese Einschränkung kann sowohl den Umfang der in Absatz 3 aufgeführten Daten wie auch die Systeme nach Absatz 1 betreffen.
 
@@ -568,7 +573,7 @@ Die kantonalen Behörden entscheiden, ob sie ihr System an den Nationalen Polize
 - a. die vom Bund festgelegten Kriterien hinsichtlich der im Index zu verzeichnenden Deliktsarten beachten; und
 - b. die vom Bund festgelegten technischen Standards für einen erleichterten Datenaustausch einhalten.
 
-###### Art. 17a[^133] Datenindex Terrorismus
+###### Art. 17a[^141] Datenindex Terrorismus
 
 <sup>1</sup>
 
@@ -577,16 +582,16 @@ Fedpol betreibt den Datenindex Terrorismus. Dieser enthält Daten, die laufend a
 - a. Die Daten betreffen Personen, die in Verdacht stehen, an strafbaren Handlungen im Zusammenhang mit Terrorismus beteiligt zu sein.
 - b.
   Die Daten werden an fedpol weitergegeben auf der Grundlage:
-  - 1. von Artikel 351 des Strafgesetzbuches[^134];
-  - 2. des Staatsvertrags vom 25. Mai 1973[^135] zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen;
-  - 3. des Bundesgesetzes vom 3. Oktober 1975[^136] zum Staatsvertrag mit den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen;
-  - 4. von Artikel 75*a* des Rechtshilfegesetzes vom 20. März 1981[^137].
+  - 1. von Artikel 351 des Strafgesetzbuches[^142];
+  - 2. des Staatsvertrags vom 25. Mai 1973[^143] zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen;
+  - 3. des Bundesgesetzes vom 3. Oktober 1975[^144] zum Staatsvertrag mit den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen;
+  - 4. von Artikel 75*a* des Rechtshilfegesetzes vom 20. März 1981[^145].
 
 <sup>2</sup> Es kann in Bezug auf eine bestimmte Person die Daten mit den weiteren Informationen abgleichen, die ihm im Rahmen der nationalen und internationalen polizeilichen Zusammenarbeit zur Verfügung gestellt werden.
 
 <sup>3</sup> Die aufgrund eines Treffers im Datenindex Terrorismus beschafften Informationen werden in den dafür vorgesehenen Informationssystemen von fedpol bearbeitet.
 
-###### Art. 17b[^138] Datenweitergabe
+###### Art. 17b[^146] Datenweitergabe
 
 <sup>1</sup> Fedpol kann die gestützt auf den Abgleich im Datenindex Terrorismus gewonnenen Informationen in Erfüllung seiner Aufgaben als Nationales Zentralbüro Interpol im Einzelfall an ausländische Behörden weitergeben.
 
@@ -594,16 +599,16 @@ Fedpol betreibt den Datenindex Terrorismus. Dieser enthält Daten, die laufend a
 
 Es kann die Informationen spontan oder auf Anfrage an folgende inländische Behörden weitergeben:
 
-- a. die Bundesanwaltschaft zur Erfüllung ihrer Aufgaben nach der StPO[^139];
-- b. den NDB, das BAZG, das SEM, die Prüfbehörden nach Artikel 21 Absatz 1 BWIS[^140] und die kantonalen Polizei- und Strafverfolgungsbehörden, soweit diese die Informationen zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
+- a. die Bundesanwaltschaft zur Erfüllung ihrer Aufgaben nach der StPO[^147];
+- b. den NDB, das BAZG, das SEM, die Prüfbehörden nach Artikel 21 Absatz 1 BWIS[^148] und die kantonalen Polizei- und Strafverfolgungsbehörden, soweit diese die Informationen zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
 <sup>3</sup> Die Datenweitergabe wird im System internationale und interkantonale Polizeikooperation (Art. 12) erfasst.
 
-###### Art. 18[^141] Geschäfts- und Aktenverwaltungssysteme von fedpol
+###### Art. 18[^149] Geschäfts- und Aktenverwaltungssysteme von fedpol
 
-<sup>1</sup> Fedpol betreibt das interne elektronische Geschäfts- und Aktenverwaltungssystem, das besonders schützenswerte Personendaten enthalten darf.[^142]
+<sup>1</sup> Fedpol betreibt das interne elektronische Geschäfts- und Aktenverwaltungssystem, das besonders schützenswerte Personendaten enthalten darf.[^150]
 
-<sup>2</sup> Es können alle ein- und ausgehenden Meldungen erfasst werden, insbesondere Telefonmitschnitte und ‑mitschriften, E-Mails, Briefe und Faxmitteilungen. Die Systeme können besonders schützenswerte Personendaten enthalten.[^143]
+<sup>2</sup> Es können alle ein- und ausgehenden Meldungen erfasst werden, insbesondere Telefonmitschnitte und ‑mitschriften, E-Mails, Briefe und Faxmitteilungen. Die Systeme können besonders schützenswerte Personendaten enthalten.[^151]
 
 <sup>3</sup> Die Daten dürfen nach Personen, Objekten und Ereignissen erschliessbar gemacht und mit anderen polizeilichen Informationssystemen oder anderen Informationssystemen von fedpol verknüpft werden. Mit einem anderen Informationssystem verknüpfte Daten unterliegen denselben Datenbearbeitungsregeln und Zugriffsbeschränkungen, die für das Hauptinformationssystem gelten.
 
@@ -614,12 +619,12 @@ Es kann die Informationen spontan oder auf Anfrage an folgende inländische Beh�
 Die Systeme enthalten ausserdem, getrennt von den anderen Daten:
 
 - a. Daten aus Geschäften der für Ausweisschriften und für die Suche nach vermissten Personen zuständigen Stellen;
-- b. Informationen, die für die Anordnung von Massnahmen zur Verhinderung terroristischer Aktivitäten nach dem 5. Abschnitt BWIS[^144] notwendig sind;
-- c. die Verfügungen von fedpol nach den Artikeln 67 Absatz 4 und 68 AIG[^145].
+- b. Informationen, die für die Anordnung von Massnahmen zur Verhinderung terroristischer Aktivitäten nach dem 5. Abschnitt BWIS[^152] notwendig sind;
+- c. die Verfügungen von fedpol nach den Artikeln 67 Absatz 4 und 68 AIG[^153].
 
 <sup>6</sup> Die Daten nach Absatz 5 Buchstaben b und c werden höchstens 15 Jahre aufbewahrt.
 
-<sup>7</sup> Der Zugriff auf die Systeme mittels automatisiertem Abrufverfahren ist den Mitarbeitenden von fedpol sowie dem BJ zur Erfüllung seiner Aufgaben nach dem Rechtshilfegesetz vom 20. März 1981[^146] vorbehalten. Zugriff auf die Systeme zur Bearbeitung der Daten nach Absatz 5 Buchstaben b und c haben die Mitarbeitenden von fedpol, die für die Bearbeitung der entsprechenden Verfügungen zuständig sind.
+<sup>7</sup> Der Zugriff auf die Systeme mittels automatisiertem Abrufverfahren ist den Mitarbeitenden von fedpol sowie dem BJ zur Erfüllung seiner Aufgaben nach dem Rechtshilfegesetz vom 20. März 1981[^154] vorbehalten. Zugriff auf die Systeme zur Bearbeitung der Daten nach Absatz 5 Buchstaben b und c haben die Mitarbeitenden von fedpol, die für die Bearbeitung der entsprechenden Verfügungen zuständig sind.
 
 # 4. Abschnitt: Schlussbestimmungen
 
@@ -649,7 +654,7 @@ Die Koordination von Bestimmungen anderer Erlasse mit diesem Gesetz wird in Anha
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 5. Dezember 2008[^147]
+Datum des Inkrafttretens: 5. Dezember 2008[^155]
 
 Anhang 1
 
@@ -657,13 +662,13 @@ Anhang 1
 
 # Änderung bisherigen Rechts
 
-…[^148]
+…[^156]
 
 Anhang 2
 
 (Art. 21)
 
-…[^149]
+…[^157]
 
 Anhang 3
 
@@ -673,12 +678,50 @@ Anhang 3
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^150] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. Abkommen vom 26. Oktober 2004[^151] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Vereinbarung vom 22. September 2011[^152] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-- d. Übereinkommen vom 17. Dezember 2004[^153] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- e. Abkommen vom 28. April 2005[^154] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- f. Protokoll vom 28. Februar 2008[^155] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. Abkommen vom 26. Oktober 2004[^158] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004[^159] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011[^160] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004[^161] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005[^162] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008[^163] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+
+Anhang 4
+
+(Art. 15 Abs. 1 Bst. k<sup>bis</sup> und 16 Abs. 2 Bst. g<sup>bis</sup>)
+
+# Straftaten nach schweizerischem Recht, die denjenigen der Verordnung (EU) 2016/794<sup>[^164]</sup> entsprechen oder gleichwertig sind
+
+|  | Verordnung (EU) 2016/794 | Straftaten nach schweizerischem Recht |
+|---|---|---|
+| 1. | Terrorismus | Schreckung der Bevölkerung, öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit, Landfriedensbruch, strafbare Vorbereitungshandlungen, kriminelle und terroristische Organisationen, Gefährdung der öffentlichen Sicherheit mit Waffen, Finanzierung des Terrorismus, Anwerbung, Ausbildung und Reisen im Hinblick auf eine terroristische Straftat, Angriffe auf die verfassungsmässige Ordnung, Gewaltverbrechen, mit denen die Bevölkerung eingeschüchtert oder ein Staat oder eine internationale Organisation zu einem Tun oder Unterlassen genötigt werden soll (Art. 258–260<sup>sexies</sup> und 275 StGB[^165]) Straftaten zugunsten einer verbotenen Organisation (Art. 74 Abs. 4, 4<sup>bis</sup> und 5 NDG[^166]) |
+| 2. | organisierte Kriminalität | Kriminelle und terroristische Organisationen (Art. 260<sup>ter</sup> StGB) |
+| 3. | Drogenhandel | Strafbestimmungen (Art. 19, 19<sup>bis</sup>, 20 und 21 Abs. 1 BetmG[^167]) |
+| 4. | Geldwäschehandlungen | Geldwäscherei (Art. 305<sup>bis</sup> StGB) |
+| 5. | Kriminalität im Zusammenhang mit nuklearen und radioaktiven Substanzen | Gefährdung durch Kernenergie, Radioaktivität und ionisierende Strahlen, strafbare Vorbereitungshandlungen (Art. 226<sup>bis</sup> und 226<sup>ter</sup> StGB) Missachtung von Sicherheits- und Sicherungsmassnahmen, Widerhandlungen bei nuklearen Gütern und radioaktiven Abfällen, Missachtung der Bewilligungspflichten bei Kernanlagen, Geheimnisverletzung (Art. 88, 89 Abs. 1 und 2, 90 Abs. 1 und 91 Abs. 1 KEG[^168]) |
+| 6. | Schleuserkriminalität | Förderung der rechtswidrigen Ein- und Ausreise sowie des rechtswidrigen Aufenthalts (Art. 116 Abs. 1 Bst. a<sup>bis</sup> und c i.V.m. Abs. 3 AIG[^169]) |
+| 7. | Menschenhandel | Zwangsheirat, erzwungene eingetragene Partnerschaft, Menschenhandel (Art. 181*a*und 182 Abs. 1, 2 und 4 StGB) |
+| 8. | Kraftfahrzeugkriminalität | Hehlerei (Art. 160 StGB) |
+| 9. | vorsätzliche Tötung und schwere Körperverletzung | Tötung (vorsätzliche Tötung, Mord, Totschlag, Tötung auf Verlangen, Kindestötung), schwere Körperverletzung, Verstümmelung weiblicher Genitalien, strafbare Vorbereitungshandlungen (Art. 111–114, 116, 122, 124 und 260<sup>bis</sup> Abs. 1 Bst. a–c<sup>bis</sup>, 2 und 3 StGB) |
+| 10. | illegaler Handel mit Organen und menschlichem Gewebe | Verbrechen und Vergehen (Art. 24 Abs. 1 und 2 StFG[^170]) Missbrauch von Keimgut und Handeln ohne Einwilligung oder Bewilligung (Art. 32 und 34 FMedG[^171]) Verbrechen und Vergehen (Art. 69 Abs. 1, 2 und 4 Transplantationsgesetz[^172]) |
+| 11. | Entführung, Freiheitsberaubung und Geiselnahme | Freiheitsberaubung und Entführung, erschwerende Umstände, Geiselnahme, Verschwindenlassen, strafbare Vorbereitungshandlungen (Art. 183–185<sup>bis</sup> und 260<sup>bis</sup> Abs. 1 Bst. e–f<sup>bis</sup>, 2 und 3 StGB) Verbotene Handlungen für einen fremden Staat (Art. 271 Ziff. 2 StGB) |
+| 12. | Rassismus und Fremdenfeindlichkeit | Diskriminierung und Aufruf zu Hass (Art. 261<sup>bis</sup> StGB) |
+| 13. | Raub und schwerer Diebstahl | Diebstahl, Raub, strafbare Vorbereitungshandlungen (Art. 139 Ziff. 3, 140 und 260<sup>bis</sup> Abs. 1 Bst. d, 2 und 3 StGB) |
+| 14. | illegaler Handel mit Kulturgütern, einschliesslich Antiquitäten und Kunstgegenständen | Strafbestimmungen (Art. 24 Abs. 1 KGTG[^173]) |
+| 15. | Betrugsdelikte, einschliesslich gegen die finanziellen Interessen der Union gerichtete Straftaten | Betrug, Betrügerischer Missbrauch einer Datenverarbeitungsanlage, Check- und Kreditkartenmissbrauch, Zechprellerei, Erschleichen einer Leistung, arglistige Vermögensschädigung, unwahre Angaben über kaufmännische Gewerbe, unwahre Angaben gegenüber Handelsregisterbehörden, Warenfälschung, betrügerischer Konkurs und Pfändungsbetrug, Erschleichung eines gerichtlichen Nachlassvertrages (Art. 146 Abs. 1 und 2, 147 Abs. 1 und 2, 148, 149, 150, 151–153, 155, 163 und 170 StGB) Leistungs- und Abgabebetrug, Urkundenfälschung; Erschleichung einer falschen Beurkundung, Unterdrückung von Urkunden (Art. 14 Abs. 1–3, 15 und 16 VStrR[^174]) Steuerbetrug, Veruntreuung von Quellensteuern (Art. 186 Abs. 1 und 187 Abs. 1 DBG[^175]) Steuerbetrug (Art. 59 Abs. 1 StHG[^176]) Verbrechen und Vergehen (Art. 148 Abs. 1 KAG[^177]) Fälschung, Falschbeurkundungen, Erschleichen falscher Beurkundungen, Gebrauch von unechten oder unwahren Bescheinigungen, Ausländische Urkunden, Unberechtigtes Ausstellen von Konformitätserklärungen, unberechtigtes Anbringen und Verwenden von Konformitätszeichen (Art. 23–28 THG[^178]) |
+| 16. | Insidergeschäfte und Finanzmarktmanipulation | Ausnützen von Insiderinformationen und Marktmanipulation (Art. 142 i.V.m. 154 Abs. 1 und 2 sowie Art. 143 i.V.m. 155 FinfraG[^179]) |
+| 17. | Erpressung und Schutzgelderpressung | Erpressung (Art. 156 StGB) |
+| 18. | Nachahmung und Produktpiraterie | Warenfälschung (Art. 155 StGB) Markenrechtsverletzung, betrügerischer Markengebrauch, reglementswidriger Gebrauch einer Garantie- oder Kollektivmarke, Gebrauch unzutreffender Herkunftsangaben (Art. 61 Abs. 3, 62 Abs. 2, 63 Abs. 4 und 64 Abs. 2 MSchG[^180]) Designrechtsverletzung (Art. 41 Abs. 2 DesG[^181]) Urheberrechtsverletzung, Verletzung von verwandten Schutzrechten (Art. 67 Abs. 2 und 69 Abs. 2 URG[^182]) Patentverletzung (Art. 81 Abs. 3 PatG[^183]) |
+| 19. | Fälschung von amtlichen Dokumenten und Handel damit | Fälschung amtlicher Wertzeichen, Fälschung amtlicher Zeichen, Fälschung von Mass und Gewicht, Urkundenfälschung, Fälschung von Ausweisen, Erschleichung einer falschen Beurkundung, Urkundenfälschung im Amt (Art. 245, 246, 248, 251–253 und 317 Ziff. 1 StGB) |
+| 20. | Geldfälschung, Fälschung von Zahlungsmitteln | Geldfälschung, Geldverfälschung, in Umlaufsetzen falschen Geldes, Nachmachen von Banknoten, Münzen oder amtlichen Wertzeichen ohne Fälschungsabsicht, Einführen, Erwerben, Lagern falschen Geldes (Art. 240–242, 243 Abs. 1 und 244 StGB) |
+| 21. | Computerkriminalität | Unbefugte Datenbeschaffung, unbefugtes Beschaffen von Personendaten, unbefugtes Eindringen in ein Datenverarbeitungssystem, Datenbeschädigung, betrügerischer Missbrauch einer Datenverarbeitungsanlage, Erschleichen einer Leistung (Art. 143 Abs. 1, 143<sup>bis</sup>, 144<sup>bis</sup>, 147 Abs. 1 und 2, 150 und 179<sup>novies</sup> StGB) |
+| 22. | Korruption | Bestechung schweizerischer Amtsträger (Bestechen, sich bestechen lassen, Vorteilsgewährung, Vorteilsannahme), Bestechung fremder Amtsträger (Art. 322<sup>ter</sup>–322<sup>septies</sup> StGB) |
+| 23. | illegaler Handel mit Waffen, Munition und Sprengstoffen | Gefährdung der öffentlichen Sicherheit mit Waffen (Art. 260<sup>quater</sup> StGB) Verbrechen und Vergehen (Art. 33 Abs. 1 und 3 WG[^184]) |
+| 24. | illegaler Handel mit bedrohten Tierarten | Strafbestimmungen (Art. 26 Abs. 2 BGCITES[^185]) |
+| 25. | illegaler Handel mit bedrohten Pflanzen- und Baumarten | Strafbestimmungen (Art. 26 Abs. 2 BGCITES) |
+| 26. | Umweltkriminalität, einschliesslich der Meeresverschmutzung durch Schiffe | Verbrechen und Vergehen (Art. 60 Abs. 1 und 1<sup>bis</sup> USG[^186]) Vergehen (Art. 70 Abs. 1 GSchG[^187]) Strafbestimmungen (Art. 43 und 43*a*Abs. 1 StSG[^188]) Strafbestimmungen (Art. 35 Abs. 1 GTG[^189]) |
+| 27. | illegaler Handel mit Hormonen und Wachstumsförderern | Strafbestimmung (Art. 22 SpoFöG[^190]) Vergehen und Verbrechen (Art. 63 Abs. 1 und 2 LMG[^191]) Verbrechen und Vergehen (Art. 86 Abs. 1–3 HMG[^192]) |
+| 28. | sexueller Missbrauch und sexuelle Ausbeutung, einschliesslich Darstellungen von Kindesmissbrauch und Kontaktaufnahme zu Kindern für sexuelle Zwecke | Sexuelle Handlungen mit Kindern, sexuelle Handlungen mit Abhängigen, sexueller Übergriff und sexuelle Nötigung, Vergewaltigung, Missbrauch einer urteilsunfähigen oder zum Widerstand unfähigen Person, Förderung der Prostitution, sexuelle Handlungen mit Minderjährigen gegen Entgelt, Pornografie (Art. 187–191, 195 Bst. a, 196, 197 Abs. 1–4, 5 zweiter Abs., 8 und 8<sup>bis</sup> StGB) |
+| 29. | Völkermord, Verbrechen gegen die Menschlichkeit und Kriegsverbrechen | Völkermord, Verbrechen gegen die Menschlichkeit, Schwere Verletzungen der Genfer Konventionen, Andere Kriegsverbrechen, Bruch eines Waffenstillstandes oder des Friedens. Vergehen gegen einen Parlamentär. Verzögerte Heimschaffung von Kriegsgefangenen, Andere Verstösse gegen das humanitäre Völkerrecht, strafbare Vorbereitungshandlungen (Art. 260<sup>bis</sup> Abs. 1 Bst. h–j, 2 und 3, 264, 264*a*und 264*c*–264*j*StGB) |
 
 [^1]: SR 101
 [^2]: BBl 2006 5061
@@ -742,96 +785,133 @@ Die Schengen-Assoziierungsabkommen umfassen:
 [^60]: SR 142.31
 [^61]: SR 120
 [^62]: SR 360
-[^63]: SR 824.0
-[^64]: Eingefügt durch Anhang Ziff. 4 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2021/1150 und 2021/1152 zur Festlegung der Bedingungen für den Zugang zu anderen EU Informationssystemen für die Zwecke des Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 349; BBl 2022 1449).
-[^65]: SR 0.211.230.02
-[^66]: SR 351.1
-[^67]: Eingefügt durch Anhang Ziff. 3 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 352; BBl 2020 161).
-[^68]: Ursprünglich: Bst. l.
-[^69]: Aufgehoben durch Anhang 2 Ziff. 6 des Informationssicherheitsgesetzes vom 18. Dez. 2020, mit Wirkung seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
-[^70]: SR 143.1
-[^71]: SR 121
-[^72]: Eingefügt durch Anhang Ziff. 3 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 352; BBl 2020 161).
-[^73]: SR 941.42
-[^74]: Ursprünglich: Bst. k.
-[^75]: SR 141.0
-[^76]: Eingefügt durch Anhang Ziff. 4 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2021/1150 und 2021/1152 zur Festlegung der Bedingungen für den Zugang zu anderen EU Informationssystemen für die Zwecke des Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 349; BBl 2022 1449).
-[^77]: Ursprünglich: Bst. k. Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^78]: Ursprünglich: Bst. l.
-[^79]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^80]: Fassung gemäss Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), Abs. 6–10 in Kraft seit 1. Juni 2021, die übrigen Bestimmungen in Kraft seit 22. Nov. 2022 (AS 2021 365; 2022 637; BBl 2020 3465).
-[^81]: Fassung gemäss Anhang 2 Ziff. III des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^82]: Fassung gemäss Anhang 2 Ziff. III des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^83]: SR 311.0
-[^84]: SR 321.0
-[^85]: SR 142.20
-[^86]: SR 142.31
-[^87]: Eingefügt durch Anhang Ziff. 3 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 352; BBl 2020 161).
-[^88]: Ursprünglich: Bst. j.
-[^89]: SR 514.54
-[^90]: SR 514.51
-[^91]: Fassung gemäss Anhang Ziff. 2 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1717 zur Änderung der Verordnung (EU) 2016/399 über einen Unionskodex für das Überschreiten der Grenzen durch Personen, in Kraft seit 12. Juni 2026 (AS 2026 198; BBl 2025 1146).
-[^92]: Verordnung (EU) 2016/399 des Europäischen Parlaments und des Rates vom 9. März 2016 über einen Gemeinschaftskodex für das Überschreiten der Grenze durch Personen (Schengener Grenzkodex), ABl. L 77 vom 23.3.2016, S. 1; zuletzt geändert durch Verordnung (EU) 2024/1717, ABl. L, 2024/1717, 20.6.2024.
-[^93]: Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über einen Visakodex der Gemeinschaft (Visakodex), ABl. L 243 vom 15.9.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1155, ABl. L 77 vom 12.7.2019, S. 25.
-[^94]: SR 141.0
-[^95]: Eingefügt durch Anhang Ziff. 4 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2021/1150 und 2021/1152 zur Festlegung der Bedingungen für den Zugang zu anderen EU Informationssystemen für die Zwecke des Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 349; BBl 2022 1449).
-[^96]: Eingefügt durch Anhang Ziff. 4 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2021/1150 und 2021/1152 zur Festlegung der Bedingungen für den Zugang zu anderen EU Informationssystemen für die Zwecke des Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 349; BBl 2022 1449).
-[^97]: [AS 2019 639. AS 2022 491 Anhang 1 Ziff. I 2]. Dieses Gesetz wurde durch das Datenschutzgesetz vom 25. Sept. 2020 (SR 235.1) auf den 1. Sept. 2023 aufgehoben.
-[^98]: SR 142.51
-[^99]: SR 121
-[^100]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^101]: Verordnung (EU) 2019/817 des Europäischen Parlaments und des Rates vom 20. Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU‑Informationssystemen in den Bereichen Grenzen und Visa und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1726 und (EU) 2018/1861 des Europäischen Parlaments und des Rates, der Entscheidung 2004/512/EG des Rates und des Beschlusses 2008/633/JI des Rates, ABl. L 135 vom 22.5.2019, S. 27; zuletzt geändert durch Verordnung (EU) 2024/1356, ABl. L, 2024/1356, 22.5.2024.
-[^102]: Verordnung (EU) 2019/818 des Europäischen Parlaments und des Rates vom 20 Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU-Informationssystemen (polizeiliche und justizielle Zusammenarbeit, Asyl und Migration) und zur Änderung der Verordnungen (EU) 2018/1726, (EU) 2018/1862 und (EU) 2019/816, ABl. L 135 vom 22.5.2019, S. 85; zuletzt geändert durch Verordnung (EU) 2024/1358, ABl. L, 2024/1358, 22.5.2024.
-[^103]: Fassung gemäss Anhang 1 Ziff. 3 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1356 zur Einführung der Überprüfung von Drittstaatsangehörigen an den Aussengrenzen und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2017/2226, (EU) 2018/1240 und (EU) 2019/817, in Kraft seit 12. Juni 2026 (AS 2026 230; BBl 2025 1478).
-[^104]: Eingefügt durch Ziff. II des BG vom 16. Dez. 2022 (Qualitätssichernde Massnahmen bei der biometrischen Personenüberprüfung), in Kraft seit 15. Juni 2025 (AS 2025 341; BBl 2022 1449).
-[^105]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^106]: Siehe Fussnote zu Art. 16a Abs. 1.
-[^107]: Siehe Fussnote zu Art. 16a Abs. 1.
-[^108]: SR 142.20
-[^109]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^110]: Siehe Fussnote zu Art. 16a Abs. 1.
-[^111]: Siehe Fussnote zu Art. 16a Abs. 1.
-[^112]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^113]: SR 142.20
-[^114]: Siehe Fussnote zu Art. 16a Abs. 1.
-[^115]: Siehe Fussnote zu Art. 16a Abs. 1.
-[^116]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^63]: Eingefügt durch Anhang Ziff. I des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustausches zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2022/1190 zur Änderung der Verordnung (EU) 2018/1862 in Bezug auf die Eingabe von Informationsausschreibungen zu Drittstaatsangehörigen im Interesse der Union in das Schengener Informationssystem, in Kraft seit 1. Okt. 2026 (AS 2026 435; BBl 2024 3015).
+[^64]: SR 824.0
+[^65]: Eingefügt durch Anhang Ziff. 4 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2021/1150 und 2021/1152 zur Festlegung der Bedingungen für den Zugang zu anderen EU Informationssystemen für die Zwecke des Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 349; BBl 2022 1449).
+[^66]: SR 0.211.230.02
+[^67]: SR 351.1
+[^68]: Fassung gemäss Anhang Ziff. I des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustausches zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2022/1190 zur Änderung der Verordnung (EU) 2018/1862 in Bezug auf die Eingabe von Informationsausschreibungen zu Drittstaatsangehörigen im Interesse der Union in das Schengener Informationssystem, in Kraft seit 1. Okt. 2026 (AS 2026 435; BBl 2024 3015).
+[^69]: Eingefügt durch Anhang Ziff. 3 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 352; BBl 2020 161).
+[^70]: Ursprünglich: Bst. l.
+[^71]: Aufgehoben durch Anhang 2 Ziff. 6 des Informationssicherheitsgesetzes vom 18. Dez. 2020, mit Wirkung seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^72]: SR 143.1
+[^73]: SR 121
+[^74]: Eingefügt durch Anhang Ziff. 3 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 352; BBl 2020 161).
+[^75]: SR 941.42
+[^76]: Ursprünglich: Bst. k.
+[^77]: SR 141.0
+[^78]: Eingefügt durch Anhang Ziff. 4 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2021/1150 und 2021/1152 zur Festlegung der Bedingungen für den Zugang zu anderen EU Informationssystemen für die Zwecke des Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 349; BBl 2022 1449).
+[^79]: Ursprünglich: Bst. k. Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^80]: Ursprünglich: Bst. l.
+[^81]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^82]: Fassung gemäss Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), Abs. 6–10 in Kraft seit 1. Juni 2021, die übrigen Bestimmungen in Kraft seit 22. Nov. 2022 (AS 2021 365; 2022 637; BBl 2020 3465).
+[^83]: Fassung gemäss Anhang 2 Ziff. III des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^84]: Fassung gemäss Anhang 2 Ziff. III des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^85]: SR 311.0
+[^86]: SR 321.0
+[^87]: SR 142.20
+[^88]: SR 142.31
+[^89]: Eingefügt durch Anhang Ziff. I des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustausches zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2022/1190 zur Änderung der Verordnung (EU) 2018/1862 in Bezug auf die Eingabe von Informationsausschreibungen zu Drittstaatsangehörigen im Interesse der Union in das Schengener Informationssystem, in Kraft seit 1. Okt. 2026 (AS 2026 435; BBl 2024 3015).
+[^90]: Eingefügt durch Anhang Ziff. 3 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 352; BBl 2020 161).
+[^91]: Ursprünglich: Bst. j.
+[^92]: SR 514.54
+[^93]: SR 514.51
+[^94]: Fassung gemäss Anhang Ziff. 2 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1717 zur Änderung der Verordnung (EU) 2016/399 über einen Unionskodex für das Überschreiten der Grenzen durch Personen, in Kraft seit 12. Juni 2026 (AS 2026 198; BBl 2025 1146).
+[^95]: Verordnung (EU) 2016/399 des Europäischen Parlaments und des Rates vom 9. März 2016 über einen Gemeinschaftskodex für das Überschreiten der Grenze durch Personen (Schengener Grenzkodex), ABl. L 77 vom 23.3.2016, S. 1; zuletzt geändert durch Verordnung (EU) 2024/1717, ABl. L, 2024/1717, 20.6.2024.
+[^96]: Verordnung (EG) Nr. 810/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über einen Visakodex der Gemeinschaft (Visakodex), ABl. L 243 vom 15.9.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1155, ABl. L 77 vom 12.7.2019, S. 25.
+[^97]: SR 141.0
+[^98]: Eingefügt durch Anhang Ziff. 4 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2021/1150 und 2021/1152 zur Festlegung der Bedingungen für den Zugang zu anderen EU Informationssystemen für die Zwecke des Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 349; BBl 2022 1449).
+[^99]: Fassung gemäss Anhang Ziff. I des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustausches zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2022/1190 zur Änderung der Verordnung (EU) 2018/1862 in Bezug auf die Eingabe von Informationsausschreibungen zu Drittstaatsangehörigen im Interesse der Union in das Schengener Informationssystem, in Kraft seit 1. Okt. 2026 (AS 2026 435; BBl 2024 3015).
+[^100]: Verordnung (EU) 2018/1862 des Europäischen Parlaments und des Rates vom 28. November 2018 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der polizeilichen Zusammenarbeit und der justiziellen Zusammenarbeit in Strafsachen, zur Änderung und Aufhebung des Beschlusses 2007/533/JI des Rates und zur Aufhebung der Verordnung (EG) Nr. 1986/2006 des Europäischen Parlaments und des Rates und des Beschlusses 2010/261/EU der Kommission, ABl. L 312 vom 7.12.2018, S. 56, zuletzt geändert durch Verordnung (EU) 2022/1190, ABl. L 185 vom 12.7.2022, S. 1.
+[^101]: Eingefügt durch Anhang Ziff. I des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustausches zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2022/1190 zur Änderung der Verordnung (EU) 2018/1862 in Bezug auf die Eingabe von Informationsausschreibungen zu Drittstaatsangehörigen im Interesse der Union in das Schengener Informationssystem, in Kraft seit 1. Okt. 2026 (AS 2026 435; BBl 2024 3015).
+[^102]: Eingefügt durch Anhang Ziff. 4 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2021/1150 und 2021/1152 zur Festlegung der Bedingungen für den Zugang zu anderen EU Informationssystemen für die Zwecke des Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 349; BBl 2022 1449).
+[^103]: Aufgehoben durch Anhang Ziff. I des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustausches zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2022/1190 zur Änderung der Verordnung (EU) 2018/1862 in Bezug auf die Eingabe von Informationsausschreibungen zu Drittstaatsangehörigen im Interesse der Union in das Schengener Informationssystem, mit Wirkung seit 1. Okt. 2026 (AS 2026 435; BBl 2024 3015).
+[^104]: SR 142.51
+[^105]: SR 121
+[^106]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^107]: Verordnung (EU) 2019/817 des Europäischen Parlaments und des Rates vom 20. Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU‑Informationssystemen in den Bereichen Grenzen und Visa und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1726 und (EU) 2018/1861 des Europäischen Parlaments und des Rates, der Entscheidung 2004/512/EG des Rates und des Beschlusses 2008/633/JI des Rates, ABl. L 135 vom 22.5.2019, S. 27; zuletzt geändert durch Verordnung (EU) 2024/1356, ABl. L, 2024/1356, 22.5.2024.
+[^108]: Verordnung (EU) 2019/818 des Europäischen Parlaments und des Rates vom 20 Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU-Informationssystemen (polizeiliche und justizielle Zusammenarbeit, Asyl und Migration) und zur Änderung der Verordnungen (EU) 2018/1726, (EU) 2018/1862 und (EU) 2019/816, ABl. L 135 vom 22.5.2019, S. 85; zuletzt geändert durch Verordnung (EU) 2024/1358, ABl. L, 2024/1358, 22.5.2024.
+[^109]: Fassung gemäss Anhang 1 Ziff. 3 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1356 zur Einführung der Überprüfung von Drittstaatsangehörigen an den Aussengrenzen und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2017/2226, (EU) 2018/1240 und (EU) 2019/817, in Kraft seit 12. Juni 2026 (AS 2026 230; BBl 2025 1478).
+[^110]: Eingefügt durch Ziff. II des BG vom 16. Dez. 2022 (Qualitätssichernde Massnahmen bei der biometrischen Personenüberprüfung), in Kraft seit 15. Juni 2025 (AS 2025 341; BBl 2022 1449).
+[^111]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^112]: Siehe Fussnote zu Art. 16a Abs. 1.
+[^113]: Siehe Fussnote zu Art. 16a Abs. 1.
+[^114]: SR 142.20
+[^115]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^116]: Siehe Fussnote zu Art. 16a Abs. 1.
 [^117]: Siehe Fussnote zu Art. 16a Abs. 1.
-[^118]: Siehe Fussnote zu Art. 16a Abs. 1.
-[^119]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^118]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^119]: SR 142.20
 [^120]: Siehe Fussnote zu Art. 16a Abs. 1.
 [^121]: Siehe Fussnote zu Art. 16a Abs. 1.
-[^122]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^123]: Fassung gemäss Anhang 1 Ziff. 11 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
-[^124]: SR 351.1
-[^125]: Fassung gemäss Anhang 1 Ziff. 11 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
-[^126]: SR 128
-[^127]: Eingefügt durch Anhang Ziff. 3 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 352; BBl 2020 161).
-[^128]: SR 941.42
-[^129]: Ursprünglich: Bst. m. Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^130]: SR 142.20
-[^131]: SR 142.31
-[^132]: Eingefügt durch Anhang Ziff. 4 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2021/1150 und 2021/1152 zur Festlegung der Bedingungen für den Zugang zu anderen EU Informationssystemen für die Zwecke des Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 349; BBl 2022 1449).
-[^133]: Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^134]: SR 311.0
-[^135]: SR 0.351.933.6
-[^136]: SR 351.93
-[^137]: SR 351.1
-[^138]: Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^139]: SR 312.0
-[^140]: SR 120
-[^141]: Fassung gemäss Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^142]: Fassung gemäss Anhang 1 Ziff. II 30 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^143]: Fassung gemäss Anhang Ziff. 2 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Sept. 2023 (AS 2021 565; 2022 491; BBl 2019 4751).
-[^144]: SR 120
-[^145]: SR 142.20
-[^146]: SR 351.1
-[^147]: BRB vom 15. Okt. 2008
-[^148]: Die Änderungen können unter AS 2008 4989 konsultiert werden.
-[^149]: Die Koordinationsbestimmungen können unter AS 2008 4989 konsultiert werden.
-[^150]: SR 0.362.31
-[^151]: SR 0.362.1
-[^152]: SR 0.362.11
-[^153]: SR 0.362.32
-[^154]: SR 0.362.33
-[^155]: SR 0.362.311
+[^122]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^123]: Siehe Fussnote zu Art. 16a Abs. 1.
+[^124]: Siehe Fussnote zu Art. 16a Abs. 1.
+[^125]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^126]: Siehe Fussnote zu Art. 16a Abs. 1.
+[^127]: Siehe Fussnote zu Art. 16a Abs. 1.
+[^128]: Eingefügt durch Anhang 1 Ziff. 4 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^129]: Fassung gemäss Anhang 1 Ziff. 11 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^130]: SR 351.1
+[^131]: Fassung gemäss Anhang 1 Ziff. 11 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^132]: SR 128
+[^133]: Eingefügt durch Anhang Ziff. 3 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 352; BBl 2020 161).
+[^134]: SR 941.42
+[^135]: Ursprünglich: Bst. m. Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^136]: SR 142.20
+[^137]: SR 142.31
+[^138]: Eingefügt durch Anhang Ziff. 4 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2021/1150 und 2021/1152 zur Festlegung der Bedingungen für den Zugang zu anderen EU Informationssystemen für die Zwecke des Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 349; BBl 2022 1449).
+[^139]: Eingefügt durch Anhang Ziff. 5 des BG vom 26. Sept. 2025 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 323; BBl 2024 1607).
+[^140]: SR 955.3
+[^141]: Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^142]: SR 311.0
+[^143]: SR 0.351.933.6
+[^144]: SR 351.93
+[^145]: SR 351.1
+[^146]: Eingefügt durch Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^147]: SR 312.0
+[^148]: SR 120
+[^149]: Fassung gemäss Ziff. I 9 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^150]: Fassung gemäss Anhang 1 Ziff. II 30 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^151]: Fassung gemäss Anhang Ziff. 2 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Sept. 2023 (AS 2021 565; 2022 491; BBl 2019 4751).
+[^152]: SR 120
+[^153]: SR 142.20
+[^154]: SR 351.1
+[^155]: BRB vom 15. Okt. 2008
+[^156]: Die Änderungen können unter AS 2008 4989 konsultiert werden.
+[^157]: Die Koordinationsbestimmungen können unter AS 2008 4989 konsultiert werden.
+[^158]: SR 0.362.31
+[^159]: SR 0.362.1
+[^160]: SR 0.362.11
+[^161]: SR 0.362.32
+[^162]: SR 0.362.33
+[^163]: SR 0.362.311
+[^164]: Verordnung (EU) 2016/794 des Europäischen Parlaments und des Rates vom 11. Mai 2016 über die Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol) und zur Ersetzung und Aufhebung der Beschlüsse 2009/371/JI, 2009/934/JI, 2009/935/JI, 2009/936/JI und 2009/968/JI des Rates, Fassung gemäss ABl. L 135 vom 24.5.2016, S. 53, zuletzt geändert durch Verordnung (EU) 2022/991, ABl. L 169 vom 27.6.2022, S. 1.
+[^165]: Strafgesetzbuch (SR 311.0)
+[^166]: Nachrichtendienstgesetz vom 25. Sept. 2015 (SR 121)
+[^167]: Betäubungsmittelgesetz vom 3. Okt. 1951 (SR 812.121)
+[^168]: Kernenergiegesetz vom 21. März 2003 (SR 732.1)
+[^169]: Ausländer- und Integrationsgesetz vom 16. Dez. 2005 (SR 142.20)
+[^170]: Stammzellenforschungsgesetz vom 19. Dez. 2003 (SR 810.31)
+[^171]: Fortpflanzungsmedizingesetz vom 18. Dez. 1998 (SR 810.11)
+[^172]: Transplantationsgesetz vom 8. Okt. 2004 (SR 810.21)
+[^173]: Kulturgütertransfergesetz vom 20. Juni 2003 (SR 444.1)
+[^174]: BG vom 22. März 1974 über das Verwaltungsstrafrecht (SR 313.0)
+[^175]: BG vom 14. Dez. 1990 über die direkte Bundessteuer (SR 642.11)
+[^176]: Steuerharmonisierungsgesetz vom 14. Dez. 1990 (SR 642.14)
+[^177]: Kollektivanlagengesetz vom 23. Juni 2006 (SR 951.31)
+[^178]: BG vom 6. Okt. 1995 über die technischen Handelshemmnisse (SR 946.51)
+[^179]: Finanzmarktinfrastrukturgesetz vom 19. Juni 2015 (SR 958.1)
+[^180]: Markenschutzgesetz vom 28. Aug. 1992 (SR 232.11)
+[^181]: Designgesetz vom 5. Okt. 2001 (SR 232.12)
+[^182]: Urheberrechtsgesetz vom 9. Okt. 1992 (SR 231.1)
+[^183]: Patentgesetz vom 25. Juni 1954 (SR 232.14)
+[^184]: Waffengesetz vom 20. Juni 1997 (SR 514.54)
+[^185]: BG vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten (SR 453)
+[^186]: Umweltschutzgesetz vom 7. Okt. 1983 (SR 814.01)
+[^187]: Gewässerschutzgesetz vom 24. Jan. 1991 (SR 814.20)
+[^188]: Strahlenschutzgesetz vom 22. März 1991 (SR 814.50)
+[^189]: Gentechnikgesetz vom 21. März 2003 (SR 814.91)
+[^190]: Sportförderungsgesetz vom 17. Juni 2011 (SR 415.0)
+[^191]: Lebensmittelgesetz vom 20. Juni 2014 (SR 817.0)
+[^192]: Heilmittelgesetz vom 15. Dez. 2000 (SR 812.21)
