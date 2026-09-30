@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2026-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20260401/it/xml/fedlex-data-admin-ch-eli-cc-2007-159-20260401-it-xml-3.xml"
+version: "2026-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2007-159-20261001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente le aliquote di dazio preferenziali<br>a favore dei Paes
 
 (Ordinanza sulle preferenze tariffali)
 
-del 16 marzo 2007 (Stato 1° aprile 2026)
+del 16 marzo 2007 (Stato 1° ottobre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -39,7 +39,7 @@ La presente ordinanza disciplina le preferenze tariffali generalizzate a favore 
 
 <sup>2</sup> Le aliquote di dazio preferenziali sono concesse soltanto se per i prodotti in questione viene prodotta una prova dell’origine secondo le disposizioni dell’ordinanza del 30 marzo 2011[^4] sulle regole d’origine.
 
-<sup>3</sup> ...[^5]
+<sup>3</sup> …[^5]
 
 ###### Art. 4[^6] Contingenti doganali
 
@@ -71,7 +71,7 @@ La presente ordinanza disciplina le preferenze tariffali generalizzate a favore 
 
 <sup>1</sup> L’importazione di prodotti originari dai Paesi in sviluppo meno progrediti (LDC, *Least Developed Countries*) (allegato 1 colonna C) è esente da dazio.
 
-<sup>2</sup> ...[^12]
+<sup>2</sup> …[^12]
 
 ###### Art. 7 Cooperazione amministrativa
 
@@ -225,7 +225,6 @@ Colonna D: Sospensioni delle preferenze tariffali <br>(art. 5 cpv. 4; art. 2 cpv
 | VU | Vanuatu |  |  |
 | WF | Wallis e Futuna |  |  |
 | WS | Samoa |  |  |
-| XK | Kosovo |  |  |
 | YE | Yemen | X |  |
 | ZM | Zambia | X |  |
 | ZW | Zimbabwe |  |  |
