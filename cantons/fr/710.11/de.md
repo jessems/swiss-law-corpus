@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/251661/de"
+version: "2026-10-01"
+source: "https://www.lexfind.ch/tolv/262488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.11
 Ausführungsreglement zum Raumplanungs- und Baugesetz
 (RPBR)
-vom 01.12.2009 (Fassung in Kraft getreten am 01.03.2024)
+vom 01.12.2009 (Fassung in Kraft getreten am 01.10.2026)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Raumplanungs- und Baugesetz vom 2. Dezember 2008
@@ -860,16 +860,17 @@ Prioritätenordnung des kantonalen Mehrwertfonds (Art. 113c
 RPBG)
 1
 Der kantonale Mehrwertfonds dient in erster Linie dazu, die Finanzierung
-aller geschuldeten Entschädigungen wegen materieller Enteignung gemäss
-Artikel 113c Abs. 2 Bst. a RPBG höchstens bis zu den verfügbaren Beträgen
-zu decken.
+aller geschuldeten Entschädigungen wegen materieller Enteignung sowie der
+Abbruchprämien gemäss Artikel 113c Abs. 2 Bst. a RPBG höchstens bis zu
+den verfügbaren Beträgen zu decken.
 2
 Objekte nach Artikel 113c Abs. 2 Bst. b–d RPBG können erst finanziell unterstützt werden, wenn die im Fonds kumulierten Beträge 20 Millionen Franken überstiegen haben.
 3
 Ab diesem Zeitpunkt werden die neu dem Fonds zugewiesenen Beträge wie
 folgt verteilt:
 a) 60 % für die Finanzierung der geschuldeten Entschädigungen wegen
-materieller Enteignung;
+materieller Enteignung und der Abbruchprämien gemäss Artikel 113c
+Abs. 2 Bst. a RPBG;
 b) 20 % für die Finanzierung der regionalen Richtpläne oder deren Revision, der Agglomerationsprogramme und der Studien gemäss Artikel
 113c Abs. 2 Bst. b RPBG;
 c) 10 % für die Finanzierung der Infrastrukturen gemäss Artikel 113c Abs.
@@ -887,13 +888,17 @@ Art. 51bbis Betriebsaufwand
 Im Betriebsaufwand nach Artikel 113c Abs. 2 RPBG sind insbesondere enthalten:
 a) die Personalkosten;
 b) die Kosten für die Informatik;
-c) Mandate für die Schätzung des Verkehrswerts, der für die Berechnung
-des Beitrags nach Artikel 113d Abs. 1b RPBG zu bestimmen ist.
+
 19
 
 710.11
 
 Raumplanungs- und Baugesetz – R
+
+c)
+
+Mandate für die Schätzung des Verkehrswerts, der für die Berechnung
+des Beitrags nach Artikel 113d Abs. 1b RPBG zu bestimmen ist.
 
 Art. 51c
 
@@ -919,7 +924,8 @@ g) kontrolliert es laufend die getroffenen finanziellen Verpflichtungen und
 übermittelt der Direktion und der Finanzverwaltung jedes Jahr einen
 Lagebericht über diese finanziellen Verpflichtungen.
 3
-Die KSTV sorgt für die Einzahlung der geschuldeten Beträge in den Bodenverbesserungsfonds, in den kantonalen Mehrwertfonds und an die Gemeinden.
+Die KSTV sorgt für die Einzahlung der geschuldeten Beträge in den Bodenverbesserungsfonds, in den kantonalen Mehrwertfonds und an die
+Gemeinden.
 4
 Der Fonds wird in die Bilanz des Staates aufgenommen.
 5
@@ -927,6 +933,13 @@ Das BRPA übermittelt der Direktion einen jährlichen Bericht über die Verwaltu
 Staatsrat integriert.
 6
 Die Finanzinspektion überprüft den Fonds periodisch.
+
+20
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 51d
 
 Entschädigung wegen materieller Enteignung durch den kantonalen Mehrwertfonds (Art. 113c Abs. 2 Bst. a RPBG)
@@ -936,12 +949,7 @@ materielle Enteignung können nur vom kantonalen Mehrwertfonds finanziert
 werden, wenn den zu leistenden Beträgen ein rechtskräftiger Entscheid der
 Enteignungskommission zugrunde liegt. Die Anwendung von Artikel 113c
 Abs. 2 Bst. a RPBG bleibt vorbehalten.
-20
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+2
 Die Gemeinde richtet das Finanzierungsgesuch schriftlich an das BRPA, sobald sie Kenntnis vom Gesuch um Entschädigung wegen materieller Enteignung hat.
 3
 Wenn die Bedingung nach Absatz 1 erfüllt ist und sofern die Mittel des
@@ -954,8 +962,49 @@ nicht finanziert werden können, werden bezahlt, sobald die verfügbaren Beträg
 5
 Das Recht auf Bezahlung des Betrags, der vom Fonds an die Gemeinde geleistet werden muss, verjährt, zehn Jahre nachdem der Entscheid nach Absatz
 1 rechtskräftig geworden ist.
+Art. 51dbis Abbruchprämie (Art. 113cbis Abs. 3 RPBG) – Grundsätze
+1
+Das Gesuch für den Erhalt einer Prämie muss dem Gesuch um Abbruchbewilligung für das betreffende Objekt beigelegt werden.
 2
+Die Kriterien für die Berechnung der Prämie sind in Anhang 4 festgelegt.
+3
+Der Betrag der Prämie bildet Gegenstand eines vorgängigen Entscheids, den
+die Direktion im Rahmen des Bewilligungsverfahrens fällt.
+4
+Die Prämie wird von der Direktion unter folgenden Bedingungen ausgerichtet:
+a) die Fläche, auf der das Objekt stand, ist wieder unversiegelt, vorbehalten bleiben Fälle eines Wiederaufbaus zu landwirtschaftlichen oder touristischen Zwecken in Anwendung von Artikel 5a Abs. 1 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung;
+b) allfällige widerrechtliche Bauten und Anlagen auf der entsprechenden
+Parzelle, die von der Direktion im Rahmen ihres Entscheids gemäss
+Absatz 3 festgestellt worden sind, wurden von der Eigentümerschaft
+wiederhergestellt oder der Rechtmässigkeit zugeführt;
 
+21
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
+c)
+
+die Gemeinde hat die ordnungsgemässe Ausführung der Arbeiten auf
+der Grundlage des Übereinstimmungsnachweises (Art. 166 RPBG) sowie die Wiederherstellung allfälliger gemäss Buchstabe b festgestellter
+widerrechtlicher Bauten und Anlagen bestätigt.
+5
+Die Auszahlung der Prämien erfolgt in der Reihenfolge der Datierungen des
+Gemeindenachweises, welcher gemäss Absatz 4 Bst. c dem Amt vorgelegt
+wird.
+6
+Artikel 51d Abs. 4 ist anwendbar.
+Art. 51dter Abbruchprämie (Art. 113cbis Abs. 3 RPBG) – Ausnahmen
+1
+Die Auszahlung der Prämie ist nicht geschuldet für den Abbruch:
+a) von zeitlich befristeten Bauten und Anlagen, einschliesslich solcher, die
+in einer Spezialzone gemäss Artikel 18 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung bewilligt wurden;
+b) von Gebäuden, deren Rohbau, einschliesslich der Dachdeckung, nicht
+fertiggestellt wurde;
+c) von vollständig unterirdischen Bauten und Anlagen;
+d) von Verkehrsinfrastrukturen;
+e) von anderen Infrastrukturen und Anlagen von öffentlichem Interesse.
 Art. 51e
 
 Raumplanungsmassnahmen (Art. 113c Abs. 2 Bst. b–d RPBG) –
@@ -973,6 +1022,12 @@ Rahmendetailbebauungspläne gemäss Artikel 63a RPBG gelten als kommunale Studie
 Wenn ein Objekt nach Absatz 1 gemäss der Spezialgesetzgebung subventioniert wird, darf der Gesamtbetrag der von der öffentlichen Hand gewährten
 Finanzhilfen und Abgeltungen für dieses Objekt 80 % der subventionierbaren
 Ausgaben gemäss den Normen des Staates nicht übersteigen.
+22
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 51f
 
 Raumplanungsmassnahmen (Art. 113c Abs. 2 Bst. b–d RPBG) –
@@ -981,12 +1036,7 @@ Verfahren
 Die Gesuche um Finanzierung der Objekte nach Artikel 51e müssen jedes
 Jahr vor Ende des ersten Quartals von der Gemeinde oder vom regionalen
 Organ zusammen mit einer Offerte und allen zusätzlichen erforderlichen Dokumenten dem BRPA übermittelt werden. Nach dieser Frist gestellte Gesuche werden im folgenden Jahr behandelt.
-21
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+2
 Das BRPA informiert das betroffene regionale Organ oder die betroffene
 Gemeinde, wenn ein Objekt im Verlauf des Jahres, in dem das Gesuch gestellt worden ist, aufgrund der gesetzlichen Prioritätenordnung und der bereits getätigten Ausgaben nicht vom Fonds finanziert werden kann. Das regionale Organ oder die Gemeinde teilt dem BRPA mit, ob das Gesuch zurückgezogen wird oder im folgenden Jahr behandelt werden soll.
 3
@@ -997,8 +1047,6 @@ werden kann, entscheidet.
 4
 Die Direktion entscheidet über das Gesuch und teilt ihren Entscheid dem regionalen Organ oder der Gemeinde mit. Der Entscheid legt die Modalitäten
 der Überwachung der Arbeiten und die allenfalls einzuhaltenden Bedingungen fest.
-2
-
 Art. 51g
 
 Raumplanungsmassnahmen (Art. 113c Abs. 2 Bst. b–d RPBG) –
@@ -1013,6 +1061,13 @@ wird oder falls die damit verbundenen Bedingungen nicht eingehalten werden, kann
 37 und 38 des Subventionsgesetzes vom 17. November 1999 die Rückerstattung des Betrags fordern.
 2
 Artikel 41 des Subventionsgesetzes vom 17. November 1999 gilt für Gesuche um Finanzierung von Raumplanungsmassnahmen nach Artikel 51e sinngemäss.
+
+23
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 51i
 
 Reglement über die Verwendung der Gemeindeabgabe (Art.
@@ -1021,13 +1076,6 @@ Reglement über die Verwendung der Gemeindeabgabe (Art.
 Das Gemeindereglement enthält mindestens die folgenden Elemente:
 a) den Satz;
 b) die Verwendung der Abgabe.
-
-22
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 51j
 
 Kommunikation der Daten (Art.113dbis Abs. 2, 113e, 113ebis
@@ -1057,6 +1105,13 @@ notwendigen Entlastungen vor.
 2
 Bei Veräusserung eines gemeinschaftlichen Eigentums und bei teilweiser
 Bezahlung der Abgabe beantragt die KSTV beim Grundbuchamt die Herabsetzung des Hypothekarkapitals.
+
+24
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 3
 
 Bauten
@@ -1074,12 +1129,7 @@ Anwendbare Vorschriften und technische Normen
 1
 Die baubewilligungspflichtigen Vorhaben werden in baulicher Hinsicht
 durch das vorliegende Reglement geregelt.
-23
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+2
 Im Übrigen wird auf die technischen Normen der folgenden Fachorganisationen verwiesen:
 a) Schweizerischer Ingenieur- und Architektenverein (SIA);
 b) Schweizerische Normen-Vereinigung (SNV);
@@ -1089,8 +1139,6 @@ d) Vereinigung Schweizerischer Strassenfachleute (VSS).
 Für geschützte Objekte gelten die Bauvorschriften; die Wirkungen der Unterschutzstellung bleiben vorbehalten.
 4
 Vorbehalten bleibt die Anwendung der Bestimmungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch.
-2
-
 Art. 53
 Änderung der Grenzen und Teilung einer Parzelle
 1
@@ -1104,6 +1152,12 @@ oder Teilung der Parzelle geplant wird, erstellen die betroffenen Eigentümerinn
 günstigen Gutachten der Gemeinde erstellt die patentierte Ingenieur-Geometerin oder der patentierte Ingenieur-Geometer das Verbal und meldet die Vereinbarung zur Eintragung im Grundbuch an. Sie oder er legt dem Verbal die
 Vereinbarung, den Verbalplan und das Gemeindegutachten in drei Exemplaren bei. Sobald das Grundbuchamt die Eintragung vorgenommen hat, übermittelt die patentierte Ingenieur-Geometerin oder der patentierte IngenieurGeometer ein Exemplar der Vereinbarung mit dem Verbalplan und dem
 Gemeindegutachten an das Oberamt und ein weiteres Exemplar an das BRPA.
+25
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 3.1.2
 
 Bauweise und Wohnhausarten (Art.124 RPBG)
@@ -1113,13 +1167,6 @@ Geschlossene Bauweise (Art. 124 Abs. 2 RPBG)
 1
 Die geschlossene Bauweise wird auf Schemas des Anhangs 1 illustriert. Auf
 diesen sind verschiedene Vorschriften angegeben, die im Reglement zum Zonennutzungsplan oder in einem Detailbebauungsplan festgelegt werden können.
-
-24
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 55
 Wohnhausarten – Freistehende Einzelwohnhäuser
 1
@@ -1146,6 +1193,13 @@ Art. 57
 Wohnhausarten – Mehrfamilienhäuser
 1
 Als Mehrfamilienhäuser gelten Bauten, die vier oder mehr Wohnungen aufweisen und nicht unter die Typologie der Bauten nach Artikel 56 fallen.
+
+26
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 3.1.3
 
 Grundstück- und Umgebungsarbeiten, Architekturvorschriften (Art.
@@ -1158,13 +1212,6 @@ Allgemein sind nur geringfügige Änderungen an der Topographie des natürlichen
 angepasst sein. Das fertig gestaltete Gelände muss mit jenem der Nachbarparzellen harmonieren.
 2
 Das Gemeindereglement kann besondere Vorschriften vorsehen.
-
-25
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 59
 Böschungen
 1
@@ -1198,6 +1245,13 @@ Die Zufahrt und der Wendeplatz zur Garage gelten nicht als Parkplatz.
 4
 Die Garagen müssen in einem genügenden Abstand zur öffentlichen Strasse
 erstellt werden, damit beim Öffnen und Schliessen der Garagentore das Fahrzeug ausserhalb der Strasse parkiert werden kann.
+
+27
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 62
 Parkplätze
 1
@@ -1206,17 +1260,9 @@ an die verschiedenen Benützenden im Gemeindereglement nach Artikel 27
 festgelegt werden.
 2
 Parkplätze für Projekte nach Artikel 63 Abs. 2 RPBG müssen derart angeordnet werden, dass diese mit einer zweckmässigen und haushälterischen Bodennutzung im Einklang stehen.
-
-26
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+3
 Parkplätze für Einkaufszentren müssen grundsätzlich im Untergeschoss eingerichtet oder in den Hauptgebäuden integriert werden. Ausnahmen sind nur
 möglich, soweit die vorgesehene, hinreichend begründete Lösung einer hochwertigen Planung genügt und es erlaubt, die Parkplätze ebenfalls der Öffentlichkeit zugänglich zu machen.
-3
-
 Art. 63
 Spiel- und Erholungsplätze
 1
@@ -1240,6 +1286,13 @@ oder Belüftung dient. Diese Bezeichnung umfasst ebenfalls die Dachfenster
 (Klappen) und die in der Bedachung eingebauten Balkone.
 2
 Das Gemeindereglement kann Werte für die Dimensionierung der Dachlukarnen festlegen, insbesondere im Falle einer bestehenden Gesamtüberbauung, bei der die Dachgestaltung ein charakteristisches Element darstellt.
+
+28
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 3.1.4
 
 Energetische Konzeption, Sicherheit und Hygiene (Art. 126, 128
@@ -1251,21 +1304,11 @@ Energetische Konzeption
 Die energetische Konzeption eines Gebäudes muss den Bestimmungen des
 Energiereglements entsprechen.
 Art. 67
-
 Treppen, Geländer
-
-Die Treppen müssen nach den geltenden technischen Vorschriften beschaffen sein.
 1
-
-27
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
-Öffnungen, die ins Leere führen, wie Fenstertüren, Balkone, Treppen, Terrassen, müssen mit einem Geländer gemäss den geltenden technischen Vorschriften versehen sein.
+Die Treppen müssen nach den geltenden technischen Vorschriften beschaffen sein.
 2
-
+Öffnungen, die ins Leere führen, wie Fenstertüren, Balkone, Treppen, Terrassen, müssen mit einem Geländer gemäss den geltenden technischen Vorschriften versehen sein.
 Art. 68
 Bewohnbare Räume
 1
@@ -1293,7 +1336,13 @@ Die Fläche eines Wohnzimmers muss im Verhältnis zur Grösse der Wohnung bemess
 2
 Die Wohnfläche eines Zimmers für eine Person darf nicht weniger als 10 m²
 betragen. Kleinere Zimmer sind nur zugelassen, wenn sie mit anderen Zimmern verbunden werden können.
-3
+
+29
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Die Wohnfläche eines Zimmers für zwei Personen darf nicht weniger als
 14 m² betragen.
 4
@@ -1303,12 +1352,7 @@ In den folgenden Fällen kann von den Vorschriften der Absätze 2 - 4 abgewichen
 a) bei Einzelwohnhäusern;
 b) bei Umbauten an Gebäuden, bei denen der Zustand es rechtfertigt;
 c) bei gewissen zeitlich beschränkten Wohnungsarten.
-
-28
-
-710.11
-
-Raumplanungs- und Baugesetz – R
+3
 
 Art. 70
 Stockwerkhöhe
@@ -1338,6 +1382,13 @@ Küchen und Sanitärräume
 1
 Jede Wohnung muss über eine Küche und Sanitärräume verfügen, deren
 Grösse im Verhältnis zur Wohnungsfläche angemessen sein muss.
+
+30
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 73
 Gemeinschaftsräume
 1
@@ -1351,13 +1402,6 @@ Zugang für Menschen mit Behinderungen (Art. 129 RPBG)
 Art. 74
 1
 Werke, für die Artikel 129 RPBG gilt, müssen entsprechend den anwendbaren technischen Normen für ein behindertengerechtes Bauen konzipiert werden.
-
-29
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 3.1.6
 
 Gebäudeteile, Geschosse, Nutzungsziffern und Abstände (Art. 119
@@ -1389,6 +1433,13 @@ Dachgeschosse (Ziff. 6.3 Anhang IVHB)
 1
 Als Dachgeschosse gelten Geschosse, deren Kniestockhöhen 1,5 m nicht
 überschreiten.
+
+31
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Wo das Gemeindereglement asymmetrische Giebeldächer oder Pultdächer
 erlaubt, können differenzierte Kniestockhöhen zur Ausgestaltung der Dachgeschosse festgelegt werden. Die kleine Kniestockhöhe darf den Wert gemäss Absatz 1 nicht überschreiten, während die grosse Kniestockhöhe frei
 bestimmt werden kann.
@@ -1404,13 +1455,6 @@ Art. 79a Ziffern – Massgebende Grundstücksfläche
 Die Fussgängerverbindungen, die Fahrrad-, die Fuss- und die Wanderwege
 (Art. 94 Abs. 1 Bst. a, e und Abs. 2 RPBG) werden an die massgebende
 Grundstücksfläche angerechnet (Ziff. 8.1 Anhang IVHB).
-
-30
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 80
 Ziffern – Geschossflächenziffer (Ziff. 8.2 Anhang IVHB)
 1
@@ -1433,7 +1477,13 @@ e) im Falle einer Zerstückelung der Parzelle der Wert der Geschossflächenziffe
 angewandt wird;
 f)
 die weiteren Bauvorschriften eingehalten werden.
-5
+
+32
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Flächen mit einer Stockwerkhöhe unter 1,50 m werden bei der Berechnung
 der Geschossflächenziffer nicht berücksichtigt.
 6
@@ -1443,19 +1493,14 @@ Gemeindereglement festgelegten Geschossflächenziffer gewährt.
 7
 In Zonen mit geschlossener Bauweise ist die Geschossflächenziffer nicht
 anwendbar.
+5
+
 Art. 81
 Ziffern – Überbauungsziffer (Ziff. 8.4 Anhang IVHB)
 1
 In Zonen mit offener Bauweise kann das Gemeindereglement auf die Festlegung der Überbauungsziffer verzichten, sofern die anderen Vorschriften genügen.
 2
 In Zonen mit geschlossener Bauweise ist die Überbauungsziffer nicht anwendbar.
-
-31
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 82
 Abstände – Verringerte Abstände (Art. 132 Abs. 3 RPBG)
 1
@@ -1479,7 +1524,13 @@ Abstände – Erhöhte Abstände (Art. 132 Abs. 4 RPBG)
 Wenn die Gesamthöhe eines Gebäudes 10 m und eine Fassadenlänge dieses
 Gebäudes 30 m übersteigt, muss der Abstand der betroffenen Fassade zur
 Grundstücksgrenze wenigstens ein Fünftel dieser Fassadenlänge betragen.
-2
+
+33
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Absatz 1 ist auf Industrie-, Gewerbe- und Handelsgebäude, die ihren
 Standort in der dafür geschaffenen Zone haben, nicht anwendbar; ausgenommen auf diejenige, die an der Grenze der übrigen Bauzonen liegen.
 3
@@ -1488,19 +1539,14 @@ bleibt vorbehalten.
 4
 Die Bestimmungen zur Erhöhung des Abstands sind auf Gebäude, deren
 Grundstücke an eine öffentliche Strasse grenzen, nicht anwendbar.
+2
+
 Art. 83a Ausnahmen für energetische Sanierungen
 1
 Es wird eine Überschreitung der anwendbaren Abstände, einschliesslich
 derjenigen der Spezialgesetzgebung, von höchstens 30 cm für die Sanierung
 von Gebäuden, die mindestens der Klassierung B des GEAK entsprechen,
 gewährt.
-
-32
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 3.2
 
 Baubewilligung
@@ -1529,7 +1575,15 @@ Sinne von Artikel 10a des Umweltschutzgesetzes vom 7. Oktober 1983
 bleibt Artikel 85 Abs. 1 Bst. d;
 d) …
 e) …
+
+34
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 f)
+
 Tiefbauwerke, wie Aufschüttungen, Abgrabungen, Lärmschutzwände,
 Leitungen, Kanalisationen, Wasserfassungen, der Ausbau von Wasserläufen und die Zugänge zu einer öffentlichen Strasse;
 g) der Kiesabbau, die Deponien und die Steinbrüche sowie alle Anlagen,
@@ -1545,18 +1599,9 @@ Landschaft, eines Ortes oder eines Quartiers merklich verändern;
 j)
 Sanierungsarbeiten, die mit einer Bodenveränderung verbunden sind;
 k) Tankstellen, Silos und Behälter jeder Art. Vorbehalten bleiben die Artikel 85 Abs. 1 Bst. j und 87 Abs. 1 Bst. e2 Ziff. 1;
-33
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 l)
-m)
-
 Sendeanlagen, die der NISV unterstehen;
-Treibhäuser und Tunnels für die Landwirtschaft, den Gemüse- und Gartenbau, die für den ganzjährigen Betrieb bestimmt sind.
-
+m) Treibhäuser und Tunnels für die Landwirtschaft, den Gemüse- und Gartenbau, die für den ganzjährigen Betrieb bestimmt sind.
 Art. 85
 Bewilligungspflicht – Nach dem vereinfachten Verfahren
 1
@@ -1571,6 +1616,12 @@ cbis) Umnutzungen zu Zweitwohnzwecken von bisher zu Erstwohnzwecken
 genutzten Wohnungen sowie Änderungen nach der Bundesgesetzgebung über Zweitwohnungen (Art. 13 ZWG), soweit diese weder Arbeiten erfordern noch die Umwelt oder die Gewässer beeinträchtigen;
 d) Lüftungs-, Klima- und Heizungsanlagen, einschliesslich der Ersatz von
 Heizungs- und/oder Warmwassersystemen, sowie die damit verbundenen Arbeiten;
+35
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 d1) unterirdische Leitungen, die dem Anschluss von Gebäuden an das
 Hauptverteilungsnetz dienen;
 e) …
@@ -1588,14 +1639,7 @@ i)
 Automaten;
 bis
 i ) die Standorte für das Aufstellen mobiler Küchen;
-34
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 j)
-
 die übrigen geringfügigen Bauten und Anlagen, die nicht zu Wohn- und
 Arbeitszwecken genutzt werden und auch nicht als solche nutzbar sind,
 wie Radioantennen, Hütten für Kleintiere (Hühnerställe, Kaninchenställe …), Garagen, Autounterstände oder Parkplätze, Gartenhäuser, Holzschuppen, Pergolen, Unterstände, unbeheizte Wintergärten, Biotope,
@@ -1615,10 +1659,21 @@ c) die Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger
 Brenn- oder Treibstoffe, die der eidgenössischen Bewilligung nicht unterstellt sind (Beschluss vom 5. Juni 1979);
 d) die Luftseilbahnen zur Personenbeförderung ohne Bundeskonzession
 (Mobilitätsgesetz vom 5. November 2021);
-e) die Aufzüge, Warenaufzüge und Fahrtreppen (Verordnung vom 28. Dezember 1965 betreffend die Feuerpolizei und den Schutz gegen Elementarschäden);
+
+36
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
+e)
+
 f)
+
+die Aufzüge, Warenaufzüge und Fahrtreppen (Verordnung vom 28. Dezember 1965 betreffend die Feuerpolizei und den Schutz gegen Elementarschäden);
 die Bodenverbesserungen (Gesetz vom 2. März 1999 über den Wald
 und den Schutz vor Naturereignissen und dessen Ausführungsreglement; Gesetz vom 30. Mai 1990 über die Bodenverbesserungen).
+
 Art. 87
 
 Befreiung von der Bewilligung (Art. 135 Abs. 3 RPBG) – Im
@@ -1631,13 +1686,6 @@ verändern;
 b) kleinere Nebenanlagen wie Parabolantennen, nicht überdachte Gartenterrassen, private Gartenkamine, private Kinderspielplätze und
 Schwimmbäder mit saisonalem Charakter, die bei Saisonende wieder
 abgebaut werden;
-
-35
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 b1) Ladestationen für Elektrofahrzeuge in Zusammenhang mit einem Einzelwohnhaus gemäss Artikel 55 und 56;
 c) Garten- und Aussenraumgestaltungen oder Anlagen wie Treppen, Brunnen, Skulpturen;
 c1) Gipfelkreuze mit einer maximalen Höhe von 2 Meter;
@@ -1656,7 +1704,15 @@ von 2,50 m, sofern sie in einem Abstand zum Nachbargrundstück
 errichtet werden, der mindestens der Hälfte ihrer Höhe entspricht;
 3.
 Flecht- und Gitterzäune;
+
+37
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 f)
+
 Wohnwagen und Mobilheime in den von der Ortsplanung dafür vorgesehenen Zonen.
 g) Solaranlagen auf Gebäuden in Arbeitszonen, die gemäss Absatz 3 dem
 Meldeverfahren unterliegen.
@@ -1670,12 +1726,6 @@ jenem, der gemäss dem Mobilitätsgesetz vom 5. November 2021 anwendbar ist;
 c) im Gewässerraum;
 d) in einem Gebiet, das Gegenstand einer Schutzmassnahme bildet;
 e) in einem archäologischen Perimeter;
-36
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 f)
 in einem Wildtierkorridor;
 g) in der Nähe eines geschützten Gebäudes.
@@ -1694,11 +1744,19 @@ Baubewilligungspflicht befreit.
 2
 Als geringfügig gelten Änderungen, die nicht zu einer nennenswerten Erhöhung der Immissionen an Orten mit empfindlicher Nutzung im Sinne der eidgenössischen Gesetzgebung zum Schutz vor nichtionisierender Strahlung
 führen.
-3
+
+38
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Geringfügige Änderungen im Sinne der Absätze 1 und 2 müssen dem Amt
 für Umwelt gemeldet werden. Die geringfügige Änderung darf erst vorgenommen werden, wenn dieses Amt seine Zustimmung erteilt hat, die höchstens dreissig Tage nach Eingang der Meldung zu erfolgen hat.
 4
 Die geringfügigen Änderungen und die Pläne und Unterlagen, die der Meldung beigelegt werden müssen, werden in einer Richtlinie der Direktion festgelegt.
+3
+
 3.2.2
 
 Baubewilligungsverfahren (Art. 137, 140, 144, 147–149 RPBG)
@@ -1714,19 +1772,11 @@ Sämtliche Bestandteile des Gesuchs müssen elektronisch erfasst und mit
 Hilfe der Anwendung für das Baubewilligungsverfahren eingereicht werden.
 3
 Das Gesuch muss ebenfalls in Papierform eingereicht werden. Die Direktion legt in einer Richtlinie die Anzahl der in Papierform einzureichenden Dossiers fest.
-
-37
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+4
 Das BRPA holt die Stellungnahmen der interessierten Amtsstellen und Organe ein. Es gibt diese sowie die eigene Stellungnahme dem Gesuchsteller
 oder der Gesuchstellerin, der Gemeinde und der Oberamtsperson bekannt.
 5
 Für die Fälle nach Artikel 155 RPBG ist ein Vorprüfungsgesuch obligatorisch.
-4
-
 Art. 89
 Hinterlegung des Baugesuchs
 1
@@ -1741,6 +1791,13 @@ Das Gesuch muss ebenfalls in Papierform eingereicht werden.
 Im Gesuch müssen sämtliche zur Prüfung erforderlichen Angaben und Dokumente gemäss den Richtlinien der Direktion enthalten sein. Diese stellt sicher, dass sich die Formerfordernisse für das vereinfachte Verfahren auf die
 Angaben beschränken, die für die Bearbeitung des Gesuchs erforderlich sind.
 In diesen Richtlinien wird auch die Anzahl der in Papierform einzureichenden Dossiers festgelegt.
+
+39
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 89a Erfassung der Dokumente
 1
 Grundsätzlich wird das Gesuch mit den Plänen und Anhängen von der Gesuchstellerin oder vom Gesuchsteller oder von der Person, die sie oder ihn
@@ -1757,21 +1814,13 @@ Die Gemeinde prüft das Gesuch formell und materiell; nötigenfalls beantragt si
 Falls sie einen Formmangel feststellt, schickt sie der Gesuchstellerin oder
 dem Gesuchsteller das Gesuch zur Verbesserung zurück. Auf ein zweites mit
 Formmängeln behaftetes Gesuch tritt sie nicht ein.
-
-38
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+3
 Widerspricht ein Projekt offensichtlich dem öffentlichen Baurecht oder
 könnte es nur mit einer Abweichung bewilligt werden, die nicht beantragt
 wurde, benachrichtigt die Gemeinde die Gesuchstellerin oder den Gesuchsteller oder die Person, die sie oder ihn vertritt, schriftlich darüber. Das Verfahren wird fortgesetzt, sofern die Gesuchstellerin oder der Gesuchsteller
 oder die Person, die sie oder ihn vertritt, die Gemeindebehörde innert dreissig
 Tagen ab Eröffnung des Mangels darüber informiert, am Gesuch festhalten
 zu wollen. Ansonsten gilt das Gesuch als zurückgezogen.
-3
-
 Art. 91
 Aufstellen von Baugespannen
 1
@@ -1785,6 +1834,13 @@ Je nach Art und Bedeutung des Baus kann die Gemeinde die Gesuchstellerin oder de
 4
 Die Gemeinde kann das Aufstellen von Baugespannen für die Auflage eines
 Detailbebauungsplans verlangen.
+
+40
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 92
 Veröffentlichung
 1
@@ -1804,16 +1860,9 @@ Einsprache (Art. 140 Abs. 3 RPBG)
 1
 Wird eine Einsprache eingereicht, so informiert die Gemeinde die Gesuchstellerin oder den Gesuchsteller darüber und leitet ihr oder ihm eine Kopie
 der Einsprache zu.
-39
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+2
 Im Falle einer Einsprache kann die Gemeinde oder die Oberamtsperson die
 Parteien zu einer Einigungsverhandlung einladen.
-2
-
 Art. 94
 Stellungnahmen und Vorentscheide – Im ordentlichen Verfahren
 1
@@ -1830,6 +1879,12 @@ anfängliche oder verlängerte Frist nicht einhält, auf eine Stellungnahme verz
 Das BRPA vergewissert sich gegebenenfalls, dass es die Vorentscheide erhalten hat. Es leitet das Dossier mit seinem Gesamtgutachten der Oberamtsperson zum Entscheid weiter.
 5
 Im Übrigen gilt Artikel 90 Abs. 1 und 2 sinngemäss.
+41
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 95
 
 Stellungnahmen und Vorentscheide – Im vereinfachten Verfahren
@@ -1851,13 +1906,7 @@ Entscheide
 Die zuständige Baubewilligungsbehörde entscheidet unverzüglich über das
 Gesuch und behält die Entschädigung Dritter und die zivilrechtlichen Streitigkeiten dem Gericht vor. Sie befindet in einem gesonderten Entscheid über
 die unerledigten Einsprachen.
-
-40
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+2
 Im ordentlichen Verfahren muss über das Baugesuch in der Regel innert 60
 Tagen seit dem Eingang beim BRPA entschieden werden, sofern:
 a) gegen das Projekt keine Einsprache erhoben wurde und es in allen
@@ -1865,8 +1914,6 @@ Punkten den Gesetzen und Reglementen entspricht;
 b) das Dossier vollständig ist und keine besondere Komplexität aufweist.
 3
 Die Sistierung eines Baugesuchs bleibt vorbehalten.
-2
-
 Art. 97
 Projektänderung
 1
@@ -1880,13 +1927,21 @@ Art. 98
 Mitteilung
 1
 Die Bewilligung wird mit dem Dossier der Gesuchstellerin oder dem Gesuchsteller, der Verfasserin oder dem Verfasser der Pläne und im ordentlichen Verfahren der Gemeinde übermittelt.
-2
+
+42
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Im vereinfachten Verfahren übermittelt der Gemeinderat eine Kopie der Bewilligung der Oberamtsperson, den konsultierten Amtsstellen und, für Bauten
 ausserhalb der Bauzone, dem BRPA.
 3
 In der Regel verwenden die Behörden für Mitteilungen die elektronische
 Übermittlung. Die Vorschriften über die Zustellung von Entscheiden bleiben
 vorbehalten.
+2
+
 Art. 99
 Vorzeitiger Baubeginn (Art. 144 RPBG)
 1
@@ -1899,13 +1954,7 @@ c) Gegen die Arbeiten, für die der vorzeitige Baubeginn beantragt wird,
 wurde keine Einsprache eingereicht.
 d) Im Rahmen des ordentlichen Verfahrens wurde das Dossier dem BRPA
 übermittelt. Das BRPA und die Gemeinde werden vorgängig angehört.
-
-41
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+2
 Falls nötig konsultiert die zuständige Behörde direkt die betroffenen Amtsstellen.
 3
 Sofern für das Vorhaben Vorentscheide anderer Behörden erforderlich sind,
@@ -1914,8 +1963,6 @@ hat die nach Artikel 139 RPBG zuständige Behörde deren Einverständnis einzuho
 Die Bewilligung zum vorzeitigen Baubeginn wird auf Kosten und Gefahr
 der Gesuchstellerin oder des Gesuchstellers erteilt, ohne den Ausgang des
 Baugesuchs zu präjudizieren. Rechte Dritter bleiben vorbehalten.
-2
-
 Art. 100 Begriff des Baubeginns (Art. 145 RPBG)
 1
 Die Arbeiten gelten als begonnen, soweit diese konkret und ernsthaft aufgenommen wurden und eine Tragweite aufweisen, die aufzeigt, dass die Eigentümerin oder der Eigentümer erhebliche Kosten für deren Beginn und deren
@@ -1923,6 +1970,13 @@ Weiterführung aufgewendet hat, wie namentlich bedeutende Erdarbeiten, Erstellun
 2
 Schreiten die Arbeiten nicht ausreichend rasch voran, so kann die Bewilligungsinhaberin oder der Bewilligungsinhaber auf andere Weise dartun, dass
 er oder sie den ernsthaften Willen hat, mit den Arbeiten ohne Verzug fortzufahren.
+
+43
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 101
 
 Abweichungen (Art. 147 ff. RPBG) – Stellungnahme der Anstösserinnen und Anstösser und der Gemeinde
@@ -1943,18 +1997,10 @@ Gleichzeitig mit dem Bewilligungsentscheid fällt die zuständige Behörde
 einen begründeten Entscheid über das Abweichungsgesuch. Sie teilt ihn der
 Gesuchstellerin oder dem Gesuchsteller, den allfälligen Einsprechenden und
 gegebenenfalls der Gemeinde unter Angabe des Rechtsweges und der Beschwerdefrist mit.
-
-42
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+2
 Ist der Entscheid über die Verweigerung der Abweichung rechtskräftig
 geworden, so hat die Gesuchstellerin oder der Gesuchsteller die bereits aufgelegten Pläne entsprechend zu ändern. Eine neue öffentliche Auflage ist
 nicht erforderlich, wenn die Änderung nur in der Beseitigung des Punktes besteht, der Gegenstand des Abweichungsgesuches war.
-2
-
 Art. 103 Abweichungen (Art. 147 ff. RPBG) – Entschädigung
 1
 Der Entschädigungsanspruch ist schriftlich geltend zu machen und muss
@@ -1972,7 +2018,12 @@ Art. 104 Abweichungen (Art. 147 ff. RPBG) – Verzicht
 1
 Die Gesuchstellerin oder der Gesuchsteller kann jederzeit auf die bewilligte
 Abweichung verzichten.
-2
+44
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Wurde die Schadenersatzklage bereits eingereicht, so wird sie hinfällig und
 die Kosten fallen zu Lasten der oder des Verzichtenden.
 3
@@ -1983,6 +2034,8 @@ die Kosten entschieden wird.
 4
 Wird eine Beschwerde gegen den Baubewilligungsentscheid gutgeheissen,
 so gelten die Absätze 2 und 3 sinngemäss.
+2
+
 3.3
 
 Materialabbau (Art. 154 ff. RPBG)
@@ -1990,13 +2043,6 @@ Materialabbau (Art. 154 ff. RPBG)
 Art. 105 Einreichung des Bewilligungsgesuchs
 1
 Das Abbaubewilligungsgesuch muss von der Betreiberin oder vom Betreiber eingereicht werden.
-
-43
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 106 Abbaubewilligung und Verlängerung (Art. 155 RPBG)
 1
 Gestützt auf das Bewilligungsdossier und das Betriebsreglement für Aufschüttungen erteilt die Direktion die Abbaubewilligung für eine oder mehrere
@@ -2016,6 +2062,13 @@ Mit seinem Gesuch um Übertragung der Bewilligungen reicht die neue Betreiberin 
 Die nach Artikel 158 Abs. 1 und 2 RPBG zuständigen Direktionen verlangen von der neuen Betreiberin oder vom neuen Betreiber genügende finanzielle Sicherheiten.
 3
 In Koordination mit der Oberamtsperson hört die Direktion die interessierten Amtsstellen und die Gemeinde an.
+
+45
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 108
 
 Form und Freigabe der finanziellen Sicherheiten (Art. 158 und
@@ -2036,17 +2089,10 @@ werden kann;
 e) die zugelassenen Materialarten;
 f)
 die eingesetzten Mittel zur Kontrolle der Materialien und deren Herkunft.
-44
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
-Das Reglement wird dem Bewilligungsgesuch beigelegt.
-Im Falle einer Änderung des Reglements ist dieses der Direktion zur Validierung zuzustellen.
 2
+Das Reglement wird dem Bewilligungsgesuch beigelegt.
 3
-
+Im Falle einer Änderung des Reglements ist dieses der Direktion zur Validierung zuzustellen.
 3.4
 
 Baupolizei (Art. 165 und 166 RPBG)
@@ -2063,7 +2109,13 @@ b) Verlegen der äusseren Kanalisationen;
 c) Rohbau;
 d) Beendigung der Arbeiten;
 e) Umgebungsarbeiten.
-3
+
+46
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Die von den Behörden ausgeführten Kontrollen befreien die Bauherrschaft
 oder deren Beauftragte in keiner Weise von ihrer Verantwortung.
 4
@@ -2079,12 +2131,7 @@ jederzeit zum Betreten der Baustelle berechtigt; auf Verlangen muss die Bau herr
 7
 Nach Abschluss der Bauarbeiten hat die Bauherrschaft das Gelände innert
 nützlicher Frist instand zu stellen.
-
-45
-
-710.11
-
-Raumplanungs- und Baugesetz – R
+3
 
 Art. 111 Wiederherstellung der Marksteine und Fixpunkte
 1
@@ -2114,20 +2161,20 @@ und kraft des Raumplanungs- und Baugesetzes vom 9. Mai 1983 befähigt
 sind, Planungsdossiers oder Baubewilligungsgesuche einzureichen, haben
 sich innert einer Frist von zwei Jahren einzutragen, damit ihre Befähigung
 gemäss den Artikeln 5 und 6 anerkannt werden kann.
-Art. 113a Übergangsrecht – Änderung vom 12. Dezember 2023 – Gemeindeabgabe
+47
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
+Art. 113a Übergangsrecht – Änderung vom 12. Dezember 2023 –
+Gemeindeabgabe
 1
 Für Planungsmassnahmen, die ab dem 1. Oktober 2023 genehmigt werden,
 überweist der Kanton der Gemeinde den Anteil der Mehrwertabgabe, der ihr
 zusteht, wenn das Gemeindereglement vor dem 1. Januar 2026 in Kraft tritt.
 2
 Ab dem 1. Januar 2026 kann die Gemeindeabgabe nur auf Planungsmassnahmen erhoben werden, die nach dem Inkrafttreten des Gemeindereglements genehmigt werden.
-
-46
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 114 Änderung geltenden Rechts
 1
 Folgende Reglemente, Beschlüsse und Verordnungen werden gemäss den
@@ -2161,6 +2208,17 @@ Naturereignissen (WSR) (SGF 921.11).
 Art. 115 Aufhebung bisherigen Recht
 1
 Das Ausführungsreglement vom 18. Dezember 1984 zum Raumplanungsund Baugesetz vom 9. Mai 1983 (SGF 710.11) wird aufgehoben.
+
+1)
+
+Anhang mit den Änderungen in der SGF nicht wiedergegeben.
+
+48
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 116 Inkrafttreten
 1
 Dieses Reglement tritt am 1. Januar 2010 in Kraft.
@@ -2169,25 +2227,18 @@ ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
 Anhang 2:
 Anhang 3:
-1)
+Anhang 4:
 
 Schemas über die geschlossene Bauweise (Art. 54)
 Schemas über die Böschungen und die Mauern (art. 59 und 60)
 Schemas über die verringerten Abstände (Art. 82 Abs. 1)
-
-Anhang mit den Änderungen in der SGF nicht wiedergegeben.
-
-47
-
-710.11
-
-Raumplanungs- und Baugesetz – R
+Kriterien für die Berechnung der Abbruchprämie
 
 Genehmigung
 Der Artikel 44 Abs. 3 dieses Reglements ist vom Eidgenössischen Justiz- und
 Polizeidepartement am 03.02.2010 genehmigt worden.
 
-48
+49
 
 710.11
 
@@ -2349,7 +2400,7 @@ geändert
 geändert
 geändert
 
-49
+50
 
 Inkrafttreten
 01.01.2010
@@ -2620,7 +2671,7 @@ eingefügt
 geändert
 eingefügt
 
-50
+51
 
 Inkrafttreten
 01.01.2020
@@ -2751,6 +2802,11 @@ Beschluss
 20.02.2024
 20.02.2024
 20.02.2024
+22.09.2026
+22.09.2026
+22.09.2026
+22.09.2026
+22.09.2026
 
 Berührtes Element
 Art. 87 Abs. 2, b)
@@ -2770,6 +2826,11 @@ Art. 53 Abs. 2
 Art. 110 Abs. 5
 Art. 111 Abs. 1
 Art. 111 Abs. 2
+Art. 51a Abs. 1
+Art. 51a Abs. 3, a)
+Art. 51dbis
+Art. 51dter
+Anhang 4
 
 Änderungstyp
 eingefügt
@@ -2789,6 +2850,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.01.2024
@@ -2808,6 +2874,11 @@ Inkrafttreten
 01.03.2024
 01.03.2024
 01.03.2024
+01.10.2026
+01.10.2026
+01.10.2026
+01.10.2026
+01.10.2026
 
 Quelle (ASF seit 2002)
 2023_119
@@ -2827,6 +2898,11 @@ Quelle (ASF seit 2002)
 2024_017
 2024_017
 2024_017
+2026_069
+2026_069
+2026_069
+2026_069
+2026_069
 
 Inkrafttreten
 01.01.2010
@@ -2851,12 +2927,7 @@ Inkrafttreten
 01.01.2018
 01.01.2024
 01.01.2024
-01.01.2019
-01.01.2018
-01.01.2024
-01.01.2024
-01.01.2018
-01.01.2024
+01.10.2026
 
 Quelle (ASF seit 2002)
 2009_133
@@ -2881,12 +2952,7 @@ Quelle (ASF seit 2002)
 2017_114
 2023_119
 2023_119
-2018_113
-2017_114
-2023_119
-2023_119
-2017_114
-2023_119
+2026_069
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -2912,12 +2978,7 @@ Art. 51ter
 Art. 51a
 Art. 51a
 Art. 51a Abs. 1
-Art. 51a Abs. 3, b)
-Art. 51b
-Art. 51b
-Art. 51bbis
-Art. 51c
-Art. 51c
+Art. 51a Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -2943,11 +3004,6 @@ eingefügt
 Titel geändert
 geändert
 geändert
-eingefügt
-Titel geändert
-eingefügt
-eingefügt
-Titel geändert
 
 Beschluss
 01.12.2009
@@ -2972,23 +3028,27 @@ Beschluss
 11.12.2017
 12.12.2023
 12.12.2023
-04.12.2018
-11.12.2017
-12.12.2023
-12.12.2023
-11.12.2017
-12.12.2023
+22.09.2026
 
-51
+52
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 Berührtes Element
+Art. 51a Abs. 3, a)
+Art. 51a Abs. 3, b)
+Art. 51b
+Art. 51b
+Art. 51bbis
+Art. 51c
+Art. 51c
 Art. 51c Abs. 3
 Art. 51d
 Art. 51d
 Art. 51d Abs. 1
+Art. 51dbis
+Art. 51dter
 Art. 51e
 Art. 51e Abs. 1
 Art. 51e Abs. 1
@@ -3028,21 +3088,21 @@ Art. 84 Abs. 1, d)
 Art. 84 Abs. 1, d)
 Art. 84 Abs. 1, f)
 Art. 84 Abs. 1, f)
-Art. 84 Abs. 1, i)
-Art. 84 Abs. 1, k)
-Art. 85
-Art. 85
-Art. 85
-Art. 85
-Art. 85 Abs. 1, a)
-Art. 85 Abs. 1, b)
-Art. 85 Abs. 1, b1)
 
 Änderungstyp
+geändert
+geändert
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+Titel geändert
 geändert
 eingefügt
 Titel geändert
 geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -3082,21 +3142,21 @@ geändert
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 
 Beschluss
+22.09.2026
+04.12.2018
+11.12.2017
+12.12.2023
 12.12.2023
 11.12.2017
 12.12.2023
 12.12.2023
+11.12.2017
+12.12.2023
+12.12.2023
+22.09.2026
+22.09.2026
 11.12.2017
 04.12.2018
 12.12.2023
@@ -3136,23 +3196,23 @@ Beschluss
 12.12.2023
 20.12.2022
 12.12.2023
-12.12.2023
-12.12.2023
-21.06.2011
-10.12.2014
-27.06.2017
-11.12.2017
-12.12.2023
-12.12.2023
-12.12.2023
 
-52
+53
 
 Inkrafttreten
+01.10.2026
+01.01.2019
+01.01.2018
+01.01.2024
 01.01.2024
 01.01.2018
 01.01.2024
 01.01.2024
+01.01.2018
+01.01.2024
+01.01.2024
+01.10.2026
+01.10.2026
 01.01.2018
 01.01.2019
 01.01.2024
@@ -3192,21 +3252,21 @@ Inkrafttreten
 01.01.2024
 01.01.2023
 01.01.2024
-01.01.2024
-01.01.2024
-01.07.2011
-01.01.2015
-01.09.2017
-01.01.2018
-01.01.2024
-01.01.2024
-01.01.2024
 
 Quelle (ASF seit 2002)
+2026_069
+2018_113
+2017_114
+2023_119
 2023_119
 2017_114
 2023_119
 2023_119
+2017_114
+2023_119
+2023_119
+2026_069
+2026_069
 2017_114
 2018_113
 2023_119
@@ -3246,20 +3306,20 @@ Quelle (ASF seit 2002)
 2023_119
 2022_147
 2023_119
-2023_119
-2023_119
-2011_061
-2014_100
-2017_060
-2017_114
-2023_119
-2023_119
-2023_119
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 Berührtes Element
+Art. 84 Abs. 1, i)
+Art. 84 Abs. 1, k)
+Art. 85
+Art. 85
+Art. 85
+Art. 85
+Art. 85 Abs. 1, a)
+Art. 85 Abs. 1, b)
+Art. 85 Abs. 1, b1)
 Art. 85 Abs. 1, d)
 Art. 85 Abs. 1, d)
 Art. 85 Abs. 1, d1)
@@ -3299,8 +3359,18 @@ Art. 110 Abs. 5
 Art. 111 Abs. 1
 Art. 111 Abs. 2
 Art. 113a
+Anhang 4
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -3340,8 +3410,18 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 
 Beschluss
+12.12.2023
+12.12.2023
+21.06.2011
+10.12.2014
+27.06.2017
+11.12.2017
+12.12.2023
+12.12.2023
+12.12.2023
 05.11.2019
 12.12.2023
 12.12.2023
@@ -3381,10 +3461,20 @@ Beschluss
 20.02.2024
 20.02.2024
 12.12.2023
+22.09.2026
 
-53
+54
 
 Inkrafttreten
+01.01.2024
+01.01.2024
+01.07.2011
+01.01.2015
+01.09.2017
+01.01.2018
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2020
 01.01.2024
 01.01.2024
@@ -3424,8 +3514,18 @@ Inkrafttreten
 01.03.2024
 01.03.2024
 01.01.2024
+01.10.2026
 
 Quelle (ASF seit 2002)
+2023_119
+2023_119
+2011_061
+2014_100
+2017_060
+2017_114
+2023_119
+2023_119
+2023_119
 2019_095
 2023_119
 2023_119
@@ -3465,6 +3565,7 @@ Quelle (ASF seit 2002)
 2024_017
 2024_017
 2023_119
+2026_069
 
 710.11
 
@@ -3502,5 +3603,76 @@ Raumplanungs- und Baugesetz – R
 
 ANHANG 3
 Schemas über die verringerten Abstände (Art. 82 Abs. 1)
+
+1
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
+ANHANG 4
+Kriterien für die Berechnung der Abbruchprämie
+
+Art des abgebrochenen Objekts
+
+Pauschalbetrag
+pro Kubikmeter
+
+Gebäude für den Aufenthalt oder die Auf1) nahme von Personen (z.B. Wohnhaus, Herberge, Restaurationsbetrieb, Schule usw.)
+
+CHF
+
+30.00
+
+Gemischt genutztes Gebäude (Gebäude für
+den Aufenthalt oder die Aufnahme von Perso2) nen mit einem Teil für die landwirtschaftliCHF
+che/gartenbauliche Bewirtschaftung oder für
+handwerkliche/gewerbliche Tätigkeiten)
+
+20.00
+
+Gebäude für industrielle, handwerkliche oder
+gewerbliche Zwecke, landwirtschaftliches
+3) Betriebsgebäude für die Tieraufzucht, die
+Tierhaltung oder den produzierenden Gartenbau (mit innerer Unterteilung)
+
+CHF
+
+15.00
+
+Lager-/Zwischenlagergebäude, Halle, Hangar,
+4) Scheune, Schuppen, Lagerhaus, Silo (ohne in- CHF
+nere Unterteilung)
+
+10.00
+
+Baute oder Anlage verschiedener Natur (wie
+5) Rückhaltebecken, Güllegrube, Brücke, Steg,
+Schwimmbad usw.)
+
+CHF
+
+10.00
+
+Kleine Baute oder Anbaute (wie Hütte, Garage, Auto-Unterstand, Holzschuppen usw.)
+
+CHF
+
+5.00
+
+Leichte Baute, wiederverwendbar (z.B. Tunnel-Unterstand, Tunnel für die landwirtschaft7)
+CHF
+liche Nutzung, den Gemüseanbau oder den
+Gartenbau, Bienenstock, Jurte, Container)
+
+5.00
+
+6)
+
+Zwischen CHF 5.00
+und CHF 30.00 (Betrag von der RIMU
+festzulegen)
+
+8) Andere
 
 1
