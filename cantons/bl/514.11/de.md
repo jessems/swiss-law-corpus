@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "514.11"
 title: "Verordnung über die Investitionshilfen in der Landwirtschaft"
 lang: "de"
-version: "2025-02-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/514.11/versions/4239/show_as_json"
+version: "2026-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/514.11/versions/4541/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2297"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Investitionshilfen in der Landwirtschaft
 
-Vom 26.01.1999 (Stand 01.02.2025)
+Vom 26.01.1999 (Stand 01.10.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -99,6 +99,12 @@ beschliesst:
 
 <sup>1</sup> Der Einsatz der Mittel erfolgt gemäss eidgenössischem Recht.
 
+<sup>2</sup> Ist die Liquidität des Fonds-de-Roulement der Kreditkasse[^3] nicht mehr sichergestellt, kann der Ebenrain die Investitionskredite und die Rückzahlungsdauer kürzen. Die Ansätze und Fristen können um höchstens 25 % gekürzt werden. \*
+
+<sup>3</sup> An den Erwerb von landwirtschaftlichen Nutzflächen werden keine Investitionskredite gewährt. \*
+
+<sup>4</sup> Der Investitionskredit beträgt für Vorhaben der Biomasseverwertung höchstens 25 % der anrechenbaren Kosten der Investition. \*
+
 ###### § 10 Rechnungsführung
 
 <sup>1</sup> Über die Investitionskredite und Betriebshilfedarlehen wird eine eigene Rechnung geführt, welche von der Volkswirtschafts- und Gesundheitsdirektion genehmigt wird. \*
@@ -109,7 +115,7 @@ beschliesst:
 
 ###### § 10a \* Grundsatz
 
-<sup>1</sup> Der Einsatz der Mittel erfolgt gemäss Verordnung vom 15. Juni 2010[^3] über die Durchführung von Bodenverbesserungen.
+<sup>1</sup> Der Einsatz der Mittel erfolgt gemäss Verordnung vom 15. Juni 2010[^4] über die Durchführung von Bodenverbesserungen.
 
 # 5 Projekte zur regionalen Entwicklung, gewerbliche Kleinbetriebe sowie Verarbeitung, Lagerung und Vermarktung \*
 
@@ -161,7 +167,7 @@ beschliesst:
 
 ###### § 18 Rechtsschutz
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsverfahrensgesetz vom 13. Juni 1988[^4].
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsverfahrensgesetz vom 13. Juni 1988[^5].
 
 ###### § 19 Übergangsbestimmungen
 
@@ -169,7 +175,7 @@ beschliesst:
 
 ###### § 20 Schlussbestimmungen
 
-<sup>1</sup> Die Verordnung vom 9. Juni 1998[^5] über die Investitionshilfen in der Landwirtschaft wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 9. Juni 1998[^6] über die Investitionshilfen in der Landwirtschaft wird aufgehoben.
 
 <sup>2</sup> Diese Verordnung tritt am 1. Februar 1999 in Kraft.
 
@@ -219,6 +225,9 @@ GS 33.0578
 | 11.02.2025 | 01.02.2025 | Titel 5 | geändert | GS 2025.007 |
 | 11.02.2025 | 01.02.2025 | § 10b Abs. 1 | geändert | GS 2025.007 |
 | 11.02.2025 | 01.02.2025 | § 10c Abs. 2 | geändert | GS 2025.007 |
+| 22.09.2026 | 01.10.2026 | § 9 Abs. 2 | eingefügt | 2026.053 |
+| 22.09.2026 | 01.10.2026 | § 9 Abs. 3 | eingefügt | 2026.053 |
+| 22.09.2026 | 01.10.2026 | § 9 Abs. 4 | eingefügt | 2026.053 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -244,6 +253,9 @@ GS 33.0578
 | § 7 Abs. 2 | 16.03.2021 | 01.05.2021 | geändert | GS 2021.031 |
 | § 8 Abs. 1 | 16.03.2021 | 01.05.2021 | geändert | GS 2021.031 |
 | § 8 Abs. 2 | 16.03.2021 | 01.05.2021 | geändert | GS 2021.031 |
+| § 9 Abs. 2 | 22.09.2026 | 01.10.2026 | eingefügt | 2026.053 |
+| § 9 Abs. 3 | 22.09.2026 | 01.10.2026 | eingefügt | 2026.053 |
+| § 9 Abs. 4 | 22.09.2026 | 01.10.2026 | eingefügt | 2026.053 |
 | § 10 Abs. 1 | 17.12.2013 | 01.01.2014 | geändert | GS 38.347 |
 | Titel 4 | 15.06.2010 | 01.08.2010 | geändert | GS 37.162 |
 | § 10a | 15.06.2010 | 01.08.2010 | eingefügt | GS 37.162 |
@@ -267,6 +279,7 @@ GS 33.0578
 
 [^1]: SGS 510
 [^2]: SR 910.1
-[^3]: SGS 515.11
-[^4]: SGS 175
-[^5]: GS 33.0179
+[^3]: Siehe Verordnung über die Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV), SR 913.1
+[^4]: SGS 515.11
+[^5]: SGS 175
+[^6]: GS 33.0179
