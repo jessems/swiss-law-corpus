@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statuto di Roma della Corte penale internazionale del 17 luglio 1998"
 lang: "it"
-version: "2026-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20260522/it/xml/fedlex-data-admin-ch-eli-cc-2002-586-20260522-it-xml-2.xml"
+version: "2026-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20261002/it/xml/fedlex-data-admin-ch-eli-cc-2002-586-20261002-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Statuto di Roma<br>della Corte penale internazionale[^1]
 
 Concluso a Roma il 17 luglio 1998<br>Approvato dall’Assemblea federale il 22 giugno 2001[^2]<br>Ratificato con strumenti depositati dalla Svizzera il 12 ottobre 2001<br>Entrato in vigore per la Svizzera il 1° luglio 2002
 
-(Stato 22 maggio 2026)
+(Stato 2 ottobre 2026)
 
 *Preambolo*
 
@@ -1949,7 +1949,7 @@ Seguono le firme
 
 )
 
-Campo d’applicazione il 22 maggio 2026
+Campo d’applicazione il 2 ottobre 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A) <br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -1971,12 +1971,10 @@ Campo d’applicazione il 22 maggio 2026
 | Botswana | 8 settembre | 2000 | 1° luglio | 2002 |
 | Brasile<sup>*</sup> | 20 giugno | 2002 | 1° settembre | 2002 |
 | Bulgaria | 11 aprile | 2002 | 1° luglio | 2002 |
-| Burkina Faso | 16 aprile | 2004 | 1° luglio | 2004 |
 | Cambogia | 11 aprile | 2002 | 1° luglio | 2002 |
 | Canada | 7 luglio | 2000 | 1° luglio | 2002 |
 | Capo Verde<sup>*</sup> | 10 ottobre | 2011 | 1° gennaio | 2012 |
 | Ceca, Repubblica<sup>*</sup> | 21 luglio | 2009 | 1° ottobre | 2009 |
-| Ciad<sup>*</sup> | 1° novembre | 2006 | 1° gennaio | 2007 |
 | Cile<sup>*</sup> | 29 giugno | 2009 | 1° settembre | 2009 |
 | Cipro<sup>*</sup> | 7 marzo | 2002 | 1° luglio | 2002 |
 | Colombia<sup>*</sup> | 5 agosto | 2002 | 1° novembre | 2002 |
@@ -2029,7 +2027,6 @@ Campo d’applicazione il 22 maggio 2026
 | Madagascar | 14 marzo | 2008 | 1° giugno | 2008 |
 | Malawi | 19 settembre | 2002 | 1° dicembre | 2002 |
 | Maldive | 21 settembre | 2011 A | 1° dicembre | 2011 |
-| Mali<sup>*</sup> | 16 agosto | 2000 | 1° luglio | 2002 |
 | Malta<sup>*</sup> | 29 novembre | 2002 | 1° febbraio | 2003 |
 | Maurizio | 5 marzo | 2002 | 1° luglio | 2002 |
 | Messico<sup>*</sup> | 28 ottobre | 2005 | 1° gennaio | 2006 |
@@ -2037,8 +2034,6 @@ Campo d’applicazione il 22 maggio 2026
 | Mongolia | 11 aprile | 2002 | 1° luglio | 2002 |
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
 | Namibia<sup>*</sup> | 25 giugno | 2002 | 1° settembre | 2002 |
-| Nauru | 12 novembre | 2001 | 1° luglio | 2002 |
-| Niger | 11 aprile | 2002 | 1° luglio | 2002 |
 | Nigeria | 27 settembre | 2001 | 1° luglio | 2002 |
 | Norvegia<sup>*</sup> | 16 febbraio | 2000 | 1° luglio | 2002 |
 | Nuova Zelanda<sup>*</sup> <sup>a</sup> | 7 settembre | 2000 | 1° luglio | 2002 |
@@ -2089,11 +2084,11 @@ Campo d’applicazione il 22 maggio 2026
 | Timor-Leste<sup>*</sup> | 6 settembre | 2002 A | 1° dicembre | 2002 |
 | Trinidad e Tobago | 6 aprile | 1999 | 1° luglio | 2002 |
 | Tunisia | 24 giugno | 2011 A | 1° settembre | 2011 |
-| Ucraina* | 25 ottobre | 2024 | 1° gennaio | 2025 |
+| Ucraina<sup>*</sup> | 25 ottobre | 2024 | 1° gennaio | 2025 |
 | Uganda | 14 giugno | 2002 | 1° settembre | 2002 |
+| Ungheria<sup>*</sup> | 30 novembre | 2001 | 1° luglio | 2002 |
 | Uruguay<sup>*</sup> | 28 giugno | 2002 | 1° settembre | 2002 |
 | Vanuatu | 2 dicembre | 2011 A | 1° febbraio | 2012 |
-| Venezuela | 7 giugno | 2000 | 1° luglio | 2002 |
 | Zambia | 13 novembre | 2002 | 1° febbraio | 2003 |
 | * Riserve e dichiarazioni.** Obiezioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Lo Statuto non vale per Tokelau.<sup>b</sup> Al Regno in Europa. |  |  |  |  |
 
