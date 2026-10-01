@@ -4,8 +4,8 @@ sr: "0.810.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/718"
 title: "Übereinkommen vom 4. April 1997 zum Schutz der Menschenrechte und der Menschenwürde im Hinblick auf die Anwendung von Biologie und Medizin (Übereinkommen über Menschenrechte und Biomedizin)"
 lang: "de"
-version: "2012-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/718/20120808/de/xml/fedlex-data-admin-ch-eli-cc-2008-718-20120808-de-xml-2.xml"
+version: "2026-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/718/20261002/de/xml/fedlex-data-admin-ch-eli-cc-2008-718-20261002-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 AS **2008** 5137; BBl **2002** 271
 
-Übersetzung*[^1]*
+Übersetzung
 
 Übereinkommen <br>zum Schutz der Menschenrechte und der Menschenwürde im Hinblick auf die Anwendung von Biologie und Medizin
 
@@ -21,29 +21,29 @@ AS **2008** 5137; BBl **2002** 271
 
 Abgeschlossen in Oviedo am 4. April 1997
 
-Von der Bundesversammlung genehmigt am 20. März 2008[^2]
+Von der Bundesversammlung genehmigt am 20. März 2008[^1]
 
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. Juli 2008
 
 In Kraft getreten für die Schweiz am 1. November 2008
 
-(Stand am 8. August 2012)
+(Stand am 2. Oktober 2026)
 
-Präambel
+*Präambel*
 
 Die Mitgliedstaaten des Europarats, die anderen Staaten und die Europäische Gemeinschaft, die dieses Übereinkommen unterzeichnen,
 
 eingedenk der von der Generalversammlung der Vereinten Nationen am 10. Dezember 1948 verkündeten Allgemeinen Erklärung der Menschenrechte,
 
-eingedenk der Konvention vom 4. November 1950[^3] zum Schutze der Menschenrechte und Grundfreiheiten,
+eingedenk der Konvention vom 4. November 1950[^2] zum Schutze der Menschenrechte und Grundfreiheiten,
 
 eingedenk der Europäischen Sozialcharta vom 18. Oktober 1961,
 
-eingedenk des Internationalen Paktes über bürgerliche und politische Rechte vom 16. Dezember 1966[^4] und des Internationalen Paktes über wirtschaftliche, soziale und kulturelle Rechte vom 16. Dezember 1966[^5],
+eingedenk des Internationalen Paktes über bürgerliche und politische Rechte vom 16. Dezember 1966[^3] und des Internationalen Paktes über wirtschaftliche, soziale und kulturelle Rechte vom 16. Dezember 1966[^4],
 
-eingedenk des Übereinkommens vom 28. Januar 1981[^6] zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten,
+eingedenk des Übereinkommens vom 28. Januar 1981[^5] zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten,
 
-eingedenk auch des Übereinkommens vom 20. November 1989[^7] über die Rechte des Kindes,
+eingedenk auch des Übereinkommens vom 20. November 1989[^6] über die Rechte des Kindes,
 
 in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen, und dass eines der Mittel zur Erreichung dieses Zieles darin besteht, die Menschenrechte und Grundfreiheiten zu wahren und fortzuentwickeln,
 
@@ -313,7 +313,7 @@ Für jede Vertragspartei, welche die Änderung später annimmt, tritt sie am ers
 
 ###### Art. 34 Nichtmitgliedstaaten
 
-<sup>(1)</sup> Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarats nach Konsultation mit den Vertragsparteien durch einen Beschluss, der mit der in Artikel 20 Buchstabe d der Satzung des Europarats[^8] vorgesehenen Mehrheit und mit einhelliger Zustimmung der Vertreter der Vertragsparteien, die Anspruch auf einen Sitz im Ministerkomitee haben, gefasst worden ist, jeden Nichtmitgliedstaat des Europarats einladen, dem Übereinkommen beizutreten.
+<sup>(1)</sup> Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarats nach Konsultation mit den Vertragsparteien durch einen Beschluss, der mit der in Artikel 20 Buchstabe d der Satzung des Europarats[^7] vorgesehenen Mehrheit und mit einhelliger Zustimmung der Vertreter der Vertragsparteien, die Anspruch auf einen Sitz im Ministerkomitee haben, gefasst worden ist, jeden Nichtmitgliedstaat des Europarats einladen, dem Übereinkommen beizutreten.
 
 <sup>(2)</sup> Für jeden beitretenden Staat tritt dieses Übereinkommen am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung der Beitrittsurkunde beim Generalsekretär des Europarats folgt.
 
@@ -359,11 +359,13 @@ Geschehen zu Oviedo (Asturien) am 4. April 1997 in englischer und französischer
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 8. August 2012
+Geltungsbereich am 2. Oktober 2026
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 30. März | 2011 | 1. Juli | 2011 |
+| Andorra* | 15. Juni | 2023 | 1. Oktober | 2023 |
+| Armenien* | 15. Oktober | 2025 | 1. Februar | 2026 |
 | Bosnien und Herzegowina | 11. Mai | 2007 | 1. September | 2007 |
 | Bulgarien | 23. April | 2003 | 1. August | 2003 |
 | Dänemark* <sup>a</sup> | 10. August | 1999 | 1. Dezember | 1999 |
@@ -376,9 +378,9 @@ Geltungsbereich am 8. August 2012
 | Kroatien* | 28. November | 2003 | 1. März | 2004 |
 | Lettland | 25. Februar | 2010 | 1. Juni | 2010 |
 | Litauen | 17. Oktober | 2002 | 1. Februar | 2003 |
-| Mazedonien | 3. September | 2009 | 1. Januar | 2010 |
 | Moldau* | 26. November | 2002 | 1. März | 2003 |
 | Montenegro | 19. März | 2010 | 1. Juli | 2010 |
+| Nordmazedonien | 3. September | 2009 | 1. Januar | 2010 |
 | Norwegen* | 13. Oktober | 2006 | 1. Februar | 2007 |
 | Portugal | 13. August | 2001 | 1. Dezember | 2001 |
 | Rumänien | 24. April | 2001 | 1. August | 2001 |
@@ -392,11 +394,9 @@ Geltungsbereich am 8. August 2012
 | Türkei* | 2. Juli | 2004 | 1. November | 2004 |
 | Ungarn | 9. Januar | 2002 | 1. Mai | 2002 |
 | Zypern | 20. März | 2002 | 1. Juli | 2002 |
-| * | Vorbehalte und Erklärungen. |  |  |  |
-|  | Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
-| <sup>a</sup> | Das Übereinkommen gilt nicht für Färöer-Inseln und Grönland. |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarats: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Färöer-Inseln und Grönland. |  |  |  |  |
 
-# Vorbehalte und Erklärungen
+Vorbehalte und Erklärungen
 
 Schweiz
 
@@ -406,10 +406,10 @@ Bis zum Inkrafttreten des Bundesgesetzes über die Änderung des Schweizeischen 
 
 b. Vorbehalte zu den Artikeln 19 und 20:
 
-- 1. Die Anwendung der Artikel 19 und 20 erfolgt unter Vorbehalt der Artikel 12 und 13 des Transplantationsgesetzes vom 8. Oktober 2004[^9] (Stand 1. Juli 2007), die das Prinzip der Subsidiarität der Lebendspende nicht vorsehen.
+- 1. Die Anwendung der Artikel 19 und 20 erfolgt unter Vorbehalt der Artikel 12 und 13 des Transplantationsgesetzes vom 8. Oktober 2004[^8] (Stand 1. Juli 2007), die das Prinzip der Subsidiarität der Lebendspende nicht vorsehen.
 - 2. Die Anwendung von Artikel 20 Absatz 2 erfolgt zudem unter Vorbehalt von Artikel 13 Absatz 2 Buchstabe d des Transplantationsgesetzes vom 8. Oktober 2004 (Stand 1. Juli 2007), der ausnahmsweise die Entnahme regenerierbarer Gewebe oder Zellen auch zugunsten eines Elternteils oder eines Kindes der Spenderin oder des Spenders erlaubt.
 
-# Liste der kantonalen Bestimmungen
+Liste der kantonalen Bestimmungen
 
 # 1. Dekret des Kantons Aargau vom 21. August 1990 über die Rechte und Pflichten der Krankenhauspatienten (Patientendekret)
 
@@ -580,12 +580,11 @@ Kann der Patient wegen Bewusstlosigkeit oder infolge von Drogenrausch, Fieberdel
 
 <sup>3</sup> In Notfällen wird die Einwilligung vermutet.
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: AS 2008 5125
-[^3]: SR 0.101
-[^4]: SR 0.103.2
-[^5]: SR 0.103.1
-[^6]: SR 0.235.1
-[^7]: SR 0.107
-[^8]: SR 0.192.030
-[^9]: SR 810.21
+[^1]: AS 2008 5125
+[^2]: SR 0.101
+[^3]: SR 0.103.2
+[^4]: SR 0.103.1
+[^5]: SR 0.235.1
+[^6]: SR 0.107
+[^7]: SR 0.192.030
+[^8]: SR 810.21

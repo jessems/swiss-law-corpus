@@ -4,42 +4,40 @@ sr: "0.810.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/718"
 title: "Convenzione del 4 aprile 1997 per la protezione dei diritti dell'uomo e della dignità dell'essere umano riguardo alle applicazioni della biologia e della medicina (Convenzione sui diritti dell'uomo e la biomedicina)"
 lang: "it"
-version: "2012-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/718/20120808/it/xml/fedlex-data-admin-ch-eli-cc-2008-718-20120808-it-xml-2.xml"
+version: "2026-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/718/20261002/it/xml/fedlex-data-admin-ch-eli-cc-2008-718-20261002-it-xml-3.xml"
 format: "akn"
 ---
 
 0.810.2
 
-Traduzione*[^1]*
+<sup></sup>RU **2008** 5137; FF **2002** 245
+
+Traduzione
 
 Convenzione<br>per la protezione dei diritti dell’uomo e della dignità dell’essere umano riguardo alle applicazioni <br>della biologia e della medicina
 
 (Convenzione sui diritti dell’uomo e la biomedicina)
 
-Conclusa a Oviedo il 4 aprile 1997
+Conclusa a Oviedo il 4 aprile 1997<br>Approvata dall’Assemblea federale il 20 marzo 2008[^1]<br>Strumento di ratifica depositato dalla Svizzera il 24 luglio 2008<br>Entrata in vigore per la Svizzera il 1° novembre 2008
 
-Approvata dall’Assemblea federale il 20 marzo 2008[^2]
+(Stato 2 ottobre 2026)
 
-Strumento di ratifica depositato dalla Svizzera il 24 luglio 2008<br>Entrata in vigore per la Svizzera il 1° novembre 2008
-
-(Stato 8 agosto 2012)
-
-Preambolo
+*Preambolo*
 
 Gli Stati membri del Consiglio d’Europa, gli altri Stati e la Comunità europea, firmatari della presente Convenzione,
 
 considerando la Dichiarazione universale dei diritti dell’uomo, proclamata dall’Assemblea generale delle Nazioni Unite il 10 dicembre 1948;
 
-considerando la Convenzione del 4 novembre 1950[^3] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali;
+considerando la Convenzione del 4 novembre 1950[^2] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali;
 
 considerando la Carta sociale europea del 18 ottobre 1961;
 
-considerando il Patto internazionale del 16 dicembre 1966[^4] relativo ai diritti civili e politici e il Patto internazionale del 16 dicembre 1966[^5] relativo al diritti economici, sociali e culturali;
+considerando il Patto internazionale del 16 dicembre 1966[^3] relativo ai diritti civili e politici e il Patto internazionale del 16 dicembre 1966[^4] relativo al diritti economici, sociali e culturali;
 
-considerando la Convenzione del 28 gennaio 1981[^6] per la protezione delle persone in relazione all’elaborazione dei dati a carattere personale;
+considerando la Convenzione del 28 gennaio 1981[^5] per la protezione delle persone in relazione all’elaborazione dei dati a carattere personale;
 
-considerando anche la Convenzione del 20 novembre 1989[^7] sui diritti del fanciullo;
+considerando anche la Convenzione del 20 novembre 1989[^6] sui diritti del fanciullo;
 
 considerando che lo scopo del Consiglio d’Europa è di realizzare una unione più stretta fra i suoi membri, e che uno dei mezzi per raggiungere questo scopo è la tutela e lo sviluppo dei diritti dell’uomo e delle libertà fondamentali;
 
@@ -83,7 +81,7 @@ Le Parti prendono, tenuto conto dei bisogni della salute e delle risorse disponi
 
 Ogni intervento nel campo della salute, compresa la ricerca, deve essere effettuato nel rispetto delle norme e degli obblighi professionali, così come nel rispetto delle regole di condotta applicabili nella fattispecie.
 
-## Capitolo II: Consenso
+# Capitolo II: Consenso
 
 ###### Art. 5 Regola generale
 
@@ -309,7 +307,7 @@ Per ogni Parte che l’ha accettata ulteriormente, l’emendamento entra in vigo
 
 ###### Art. 34 Stati non membri
 
-<sup>(1)</sup> Dopo l’entrata in vigore della presente Convenzione, il Comitato dei Ministri del Consiglio d’Europa può, dopo consultazione delle Parti, invitare ogni Stato non membro del Consiglio d’Europa ad aderire alla presente Convenzione con una decisione presa alla maggioranza prevista all’articolo 20 lettera d dello Statuto del Consiglio d’Europa[^8] e all’unanimità dei voti dei rappresentanti degli Stati contraenti aventi diritto a un seggio in seno al Comitato dei Ministri.
+<sup>(1)</sup> Dopo l’entrata in vigore della presente Convenzione, il Comitato dei Ministri del Consiglio d’Europa può, dopo consultazione delle Parti, invitare ogni Stato non membro del Consiglio d’Europa ad aderire alla presente Convenzione con una decisione presa alla maggioranza prevista all’articolo 20 lettera d dello Statuto del Consiglio d’Europa[^7] e all’unanimità dei voti dei rappresentanti degli Stati contraenti aventi diritto a un seggio in seno al Comitato dei Ministri.
 
 <sup>(2)</sup> Per ogni Stato aderente, la Convenzione entra in vigore il primo giorno del mese che segue la scadenza di un periodo di tre mesi dopo la data di deposito dello strumento di adesione presso il Segretario generale del Consiglio d’Europa.
 
@@ -355,11 +353,13 @@ Fatto a Oviedo il 4 aprile 1997 in francese e in inglese, i due testi facenti eg
 
 (Seguono le firme)
 
-Campo d’applicazione l’8 agosto 2012
+Campo d’applicazione il 2 ottobre 2026
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 30 marzo | 2011 | 1° luglio | 2011 |
+| Andorra* | 15 giugno | 2023 | 1° ottobre | 2023 |
+| Armenia* | 15 ottobre | 2025 | 1° febbraio | 2026 |
 | Bosnia ed Erzegovina | 11 maggio | 2007 | 1° settembre | 2007 |
 | Bulgaria | 23 aprile | 2003 | 1° agosto | 2003 |
 | Ceca, Repubblica | 22 giugno | 2001 | 1° ottobre | 2001 |
@@ -374,7 +374,7 @@ Campo d’applicazione l’8 agosto 2012
 | Islanda | 12 ottobre | 2004 | 1° febbraio | 2005 |
 | Lettonia | 25 febbraio | 2010 | 1° giugno | 2010 |
 | Lituania | 17 ottobre | 2002 | 1° febbraio | 2003 |
-| Macedonia | 3 settembre | 2009 | 1° gennaio | 2010 |
+| Macedonia del Nord | 3 settembre | 2009 | 1° gennaio | 2010 |
 | Moldova* | 26 novembre | 2002 | 1° marzo | 2003 |
 | Montenegro | 19 marzo | 2010 | 1° luglio | 2010 |
 | Norvegia* | 13 ottobre | 2006 | 1° febbraio | 2007 |
@@ -388,10 +388,9 @@ Campo d’applicazione l’8 agosto 2012
 | Svizzera* | 24 luglio | 2008 | 1° novembre | 2008 |
 | Turchia* | 2 luglio | 2004 | 1° novembre | 2004 |
 | Ungheria | 9 gennaio | 2002 | 1° maggio | 2002 |
-| * | Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
-| <sup>a</sup> | La Conv. non si applica alle isole Färöer, né alla Groenlandia. |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito internet del Consiglio d’Europa: https://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle isole Färöer, né alla Groenlandia. |  |  |  |  |
 
-# Riserve e dichiarazioni
+Riserve e dichiarazioni
 
 Svizzera
 
@@ -401,10 +400,10 @@ Sino all’entrata in vigore della legge federale che modifica il Codice civile 
 
 b. Riserve agli articoli 19 e 20:
 
-- 1. Gli articoli 19 e 20 sono applicabili salvi restando gli articoli 12 e 13 della legge dell’8 ottobre 2004[^9] sui trapianti (stato il 1° luglio 2007), che non prevedono il principio della sussidiarietà della donazione da una persona vivente.
+- 1. Gli articoli 19 e 20 sono applicabili salvi restando gli articoli 12 e 13 della legge dell’8 ottobre 2004[^8] sui trapianti (stato il 1° luglio 2007), che non prevedono il principio della sussidiarietà della donazione da una persona vivente.
 - 2. L’articolo 20 paragrafo 2 è applicabile inoltre salvo restando l’articolo 13 capoverso 2 lettera d della legge dell’8 ottobre 2004 sui trapianti (stato il 1° luglio 2007), che eccezionalmente ammette anche il prelievo di tessuti o cellule rigenerabili a favore di un genitore o di un figlio del donatore.
 
-# Elenco delle disposizioni cantonali applicabili
+Elenco delle disposizioni cantonali applicabili
 
 # 1. Dekret des Kantons Aargau vom 21. August 1990 über die Rechte und Pflichten der Krankenhauspatienten (Patientendekret)
 
@@ -575,12 +574,11 @@ Kann der Patient wegen Bewusstlosigkeit oder infolge von Drogenrausch, Fieberdel
 
 <sup>3</sup> In Notfällen wird die Einwilligung vermutet.
 
-[^1]: RU 2008 5137; FF 2002 245 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: RU 2008 5125
-[^3]: RS 0.101
-[^4]: RS 0.103.2
-[^5]: RS 0.103.1
-[^6]: RS 0.235.1
-[^7]: RS 0.107
-[^8]: RS 0.192.030
-[^9]: RS 810.21
+[^1]: RU 2008 5125
+[^2]: RS 0.101
+[^3]: RS 0.103.2
+[^4]: RS 0.103.1
+[^5]: RS 0.235.1
+[^6]: RS 0.107
+[^7]: RS 0.192.030
+[^8]: RS 810.21
