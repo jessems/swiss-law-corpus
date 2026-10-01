@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998"
 lang: "de"
-version: "2026-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20260522/de/xml/fedlex-data-admin-ch-eli-cc-2002-586-20260522-de-xml-2.xml"
+version: "2026-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20261002/de/xml/fedlex-data-admin-ch-eli-cc-2002-586-20261002-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Römer Statut <br>des Internationalen Strafgerichtshofs<sup>[^1]</sup> <sup>[^2]
 
 Abgeschlossen in Rom am 17. Juli 1998 <br>Von der Bundesversammlung genehmigt am 22. Juni 2001[^3] <br>Ratifikationsurkunde durch die Schweiz hinterlegt am 12. Oktober 2001 <br>In Kraft getreten für die Schweiz am 1. Juli 2002
 
-(Stand am 22. Mai 2026)
+(Stand am 2. Oktober 2026)
 
 *Präambel*
 
@@ -1832,7 +1832,7 @@ Geschehen zu Rom am 17. Juli 1998.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 22. Mai 2026
+Geltungsbereich am 2. Oktober 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1853,7 +1853,6 @@ Geltungsbereich am 22. Mai 2026
 | Botsuana | 8. September | 2000 | 1. Juli | 2002 |
 | Brasilien<sup>*</sup> | 20. Juni | 2002 | 1. September | 2002 |
 | Bulgarien | 11. April | 2002 | 1. Juli | 2002 |
-| Burkina Faso | 16. April | 2004 | 1. Juli | 2004 |
 | Chile* | 29. Juni | 2009 | 1. September | 2009 |
 | Cook-Inseln | 18. Juli | 2008 B | 1. Oktober | 2008 |
 | Costa Rica | 7. Juni | 2001 | 1. Juli | 2002 |
@@ -1906,7 +1905,6 @@ Geltungsbereich am 22. Mai 2026
 | Madagaskar | 14. März | 2008 | 1. Juni | 2008 |
 | Malawi | 19. September | 2002 | 1. Dezember | 2002 |
 | Malediven | 21. September | 2011 B | 1. Dezember | 2011 |
-| Mali<sup>*</sup> | 16. August | 2000 | 1. Juli | 2002 |
 | Malta<sup>*</sup> | 29. November | 2002 | 1. Februar | 2003 |
 | Marshallinseln<sup>*</sup> | 7. Dezember | 2000 | 1. Juli | 2002 |
 | Mauritius | 5. März | 2002 | 1. Juli | 2002 |
@@ -1915,14 +1913,12 @@ Geltungsbereich am 22. Mai 2026
 | Mongolei | 11. April | 2002 | 1. Juli | 2002 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
 | Namibia<sup>*</sup> | 25. Juni | 2002 | 1. September | 2002 |
-| Nauru | 12. November | 2001 | 1. Juli | 2002 |
 | Neuseeland<sup>*</sup> <sup>a</sup> | 7. September | 2000 | 1. Juli | 2002 |
 | Niederlande* ** <sup>b</sup> | 17. Juli | 2001 | 1. Juli | 2002 |
 | Aruba | 17. Juli | 2001 | 1. Juli | 2002 |
 | Curaçao | 17. Juli | 2001 | 1. Juli | 2002 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 17. Juli | 2001 | 1. Juli | 2002 |
 | Sint Maarten | 17. Juli | 2001 | 1. Juli | 2002 |
-| Niger | 11. April | 2002 | 1. Juli | 2002 |
 | Nigeria | 27. September | 2001 | 1. Juli | 2002 |
 | Nordmazedonien<sup>*</sup> | 6. März | 2002 | 1. Juli | 2002 |
 | Norwegen<sup>*</sup> | 16. Februar | 2000 | 1. Juli | 2002 |
@@ -1955,14 +1951,13 @@ Geltungsbereich am 22. Mai 2026
 | Tansania | 20. August | 2002 | 1. November | 2002 |
 | Timor-Leste<sup>*</sup> | 6. September | 2002 B | 1. Dezember | 2002 |
 | Trinidad und Tobago | 6. April | 1999 | 1. Juli | 2002 |
-| Tschad* | 1. November | 2006 | 1. Januar | 2007 |
 | Tschechische Republik* | 21. Juli | 2009 | 1. Oktober | 2009 |
 | Tunesien | 24. Juni | 2011 B | 1. September | 2011 |
 | Uganda | 14. Juni | 2002 | 1. September | 2002 |
 | Ukraine* | 25. Oktober | 2024 | 1. Januar | 2025 |
+| Ungarn<sup>*</sup> | 30. November | 2001 | 1. Juli | 2002 |
 | Uruguay<sup>*</sup> | 28. Juni | 2002 | 1. September | 2002 |
 | Vanuatu | 2. Dezember | 2011 B | 1. Februar | 2012 |
-| Venezuela | 7. Juni | 2000 | 1. Juli | 2002 |
 | Vereinigtes Königreich<sup>*</sup> | 4. Oktober | 2001 | 1. Juli | 2002 |
 | Akrotiri und Dhekelia | 11. März | 2010 | 11. März | 2010 |
 | Anguilla | 11. März | 2010 | 11. März | 2010 |

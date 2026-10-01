@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statut de Rome de la Cour pénale internationale du 17 juillet 1998"
 lang: "fr"
-version: "2026-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20260522/fr/xml/fedlex-data-admin-ch-eli-cc-2002-586-20260522-fr-xml-2.xml"
+version: "2026-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20261002/fr/xml/fedlex-data-admin-ch-eli-cc-2002-586-20261002-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 12 octobre 2001
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 2002
 
-(État le 22 mai 2026)
+(État le 2 octobre 2026)
 
 *Préambule*
 
@@ -1952,7 +1952,7 @@ Fait à Rome ce dix-septième jour de juillet de l’an mil neuf cent quatre-vin
 
 *(Suivent les signatures)*
 
-Champ d’application le 22 mai 2026
+Champ d’application le 2 octobre 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -1976,7 +1976,6 @@ Champ d’application le 22 mai 2026
 | Botswana | 8 septembre | 2000 | 1<sup>er</sup> juillet | 2002 |
 | Brésil* | 20 juin | 2002 | 1<sup>er</sup> septembre | 2002 |
 | Bulgarie | 11 avril | 2002 | 1<sup>er</sup> juillet | 2002 |
-| Burkina Faso | 16 avril | 2004 | 1<sup>er</sup> juillet | 2004 |
 | Cambodge | 11 avril | 2002 | 1<sup>er</sup> juillet | 2002 |
 | Canada | 7 juillet | 2000 | 1<sup>er</sup> juillet | 2002 |
 | Cap-Vert* | 10 octobre | 2011 | 1<sup>er</sup> janvier | 2012 |
@@ -2012,6 +2011,7 @@ Champ d’application le 22 mai 2026
 | Guinée | 14 juillet | 2003 | 1<sup>er</sup> octobre | 2003 |
 | Guyana | 24 septembre | 2004 | 1<sup>er</sup> décembre | 2004 |
 | Honduras* | 1<sup>er</sup> juillet | 2002 | 1<sup>er</sup> septembre | 2002 |
+| Hongrie* | 30 novembre | 2001 | 1<sup>er</sup> juillet | 2002 |
 | Îles Cook | 18 juillet | 2008 A | 1<sup>er</sup> octobre | 2008 |
 | Îles Marshall* | 7 décembre | 2000 | 1<sup>er</sup> juillet | 2002 |
 | Irlande | 11 avril | 2002 | 1<sup>er</sup> juillet | 2002 |
@@ -2031,7 +2031,6 @@ Champ d’application le 22 mai 2026
 | Madagascar | 14 mars | 2008 | 1<sup>er</sup> juin | 2008 |
 | Malawi | 19 septembre | 2002 | 1<sup>er</sup> décembre | 2002 |
 | Maldives | 21 septembre | 2011 A | 1<sup>er</sup> décembre | 2011 |
-| Mali* | 16 août | 2000 | 1<sup>er</sup> juillet | 2002 |
 | Malte* | 29 novembre | 2002 | 1<sup>er</sup> février | 2003 |
 | Maurice | 5 mars | 2002 | 1<sup>er</sup> juillet | 2002 |
 | Mexique* | 28 octobre | 2005 | 1<sup>er</sup> janvier | 2006 |
@@ -2039,8 +2038,6 @@ Champ d’application le 22 mai 2026
 | Mongolie | 11 avril | 2002 | 1<sup>er</sup> juillet | 2002 |
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Namibie* | 25 juin | 2002 | 1<sup>er</sup> septembre | 2002 |
-| Nauru | 12 novembre | 2001 | 1<sup>er</sup> juillet | 2002 |
-| Niger | 11 avril | 2002 | 1<sup>er</sup> juillet | 2002 |
 | Nigéria | 27 septembre | 2001 | 1<sup>er</sup> juillet | 2002 |
 | Norvège* | 16 février | 2000 | 1<sup>er</sup> juillet | 2002 |
 | Nouvelle-Zélande* <sup>a</sup> | 7 septembre | 2000 | 1<sup>er</sup> juillet | 2002 |
@@ -2089,14 +2086,12 @@ Champ d’application le 22 mai 2026
 | Suriname* | 15 juillet | 2008 A | 1<sup>er</sup> octobre | 2008 |
 | Tadjikistan | 5 mai | 2000 | 1<sup>er</sup> juillet | 2002 |
 | Tanzanie | 20 août | 2002 | 1<sup>er</sup> novembre | 2002 |
-| Tchad* | 1<sup>er</sup> novembre | 2006 | 1<sup>er</sup> janvier | 2007 |
 | Timor-Leste* | 6 septembre | 2002 A | 1<sup>er</sup> décembre | 2002 |
 | Trinité-et-Tobago | 6 avril | 1999 | 1<sup>er</sup> juillet | 2002 |
 | Tunisie | 24 juin | 2011 A | 1<sup>er</sup> septembre | 2011 |
 | Ukraine* | 25 octobre | 2024 | 1<sup>er</sup> janvier | 2025 |
 | Uruguay* | 28 juin | 2002 | 1<sup>er</sup> septembre | 2002 |
 | Vanuatu | 2 décembre | 2011 A | 1<sup>er</sup> février | 2012 |
-| Venezuela | 7 juin | 2000 | 1<sup>er</sup> juillet | 2002 |
 | Zambie | 13 novembre | 2002 | 1<sup>er</sup> février | 2003 |
 | * [tab]Réserves et déclarations.** Objections.Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La présente ratification ne s’appliquera aux Tokélaou que lorsque le Gouvernement néo‑zélandais aura déposé une déclaration à ce sujet auprès du dépositaire à la suite d’une consultation appropriée avec ce territoire.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
