@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/141"
 title: "Ordinanza della FINMA del 6 marzo 2024 sui rischi di credito delle banche e delle società di intermediazione mobiliare (OCre-FINMA)"
 short: "OCre-FINMA"
 lang: "it"
-version: "2025-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/141/20250519/it/xml/fedlex-data-admin-ch-eli-cc-2024-141-20250519-it-xml-4.xml"
+version: "2026-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/141/20261005/it/xml/fedlex-data-admin-ch-eli-cc-2024-141-20261005-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza della FINMA<br>sui rischi di credito delle banche e delle società di 
 
 (OCre-FINMA)
 
-del 6 marzo 2024 (Stato 19 maggio 2025)
+del 6 marzo 2024 (Stato 5 ottobre 2026)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 
