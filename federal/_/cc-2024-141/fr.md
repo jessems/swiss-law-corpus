@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/141"
 title: "Ordonnance de la FINMA du 6 mars 2024 sur les risques de crédit des banques et des maisons de titres (OCré-FINMA)"
 short: "OCré-FINMA"
 lang: "fr"
-version: "2025-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/141/20250519/fr/xml/fedlex-data-admin-ch-eli-cc-2024-141-20250519-fr-xml-4.xml"
+version: "2026-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/141/20261005/fr/xml/fedlex-data-admin-ch-eli-cc-2024-141-20261005-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de la FINMA<br>sur les risques de crédit des banques et des maisons 
 
 (OCré-FINMA)
 
-du 6 mars 2024 (État le 19 mai 2025)
+du 6 mars 2024 (État le 5 octobre 2026)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 
@@ -772,7 +772,7 @@ La couverture d’une position par une mesure visant à atténuer le risque dont
 
 <sup>2</sup> En cas d’asymétrie d’échéances, la couverture est calculée conformément à l’annexe 3, ch. 1.
 
-<sup>3</sup> Comme durée résiduelle de la position couverte, il faut utiliser la période après l’expration de laquelle la contrepartie doit s’être acquittée au plus tard de ses obligations, recours éventuel à des délais suspensifs compris. Comme durée résiduelle de la couverture, il y a lieu d’utiliser l’échéance la plus proche possible en tenant compte des options implicites et des droits de résiliation.
+<sup>3</sup> Comme durée résiduelle de la position couverte, il faut utiliser la période après l’expiration de laquelle la contrepartie doit s’être acquittée au plus tard de ses obligations, recours éventuel à des délais suspensifs compris. Comme durée résiduelle de la couverture, il y a lieu d’utiliser l’échéance la plus proche possible en tenant compte des options implicites et des droits de résiliation.
 
 ###### Art. 65 Conditions générales
 
@@ -2022,7 +2022,7 @@ Annexe 3
 | *T* | la plus petite valeur entre 5 ans et la durée résiduelle de la position, exprimée en années |
 | *t* | la plus petite valeur entre *T* et la durée résiduelle de la protection, exprimée en années |
 
-## 2 Positions à pondérer en fonction du risque après atténuation du dans l’approche globale
+## 2 Positions à pondérer en fonction du risque après atténuation du risque dans l’approche globale
 
 [Bild]
 

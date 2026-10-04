@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/141"
 title: "Verordnung der FINMA vom 6. März 2024 über die Kreditrisiken der Banken und Wertpapierhäuser (KreV-FINMA)"
 short: "KreV-FINMA"
 lang: "de"
-version: "2025-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/141/20250519/de/xml/fedlex-data-admin-ch-eli-cc-2024-141-20250519-de-xml-4.xml"
+version: "2026-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/141/20261005/de/xml/fedlex-data-admin-ch-eli-cc-2024-141-20261005-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der FINMA<br>über die Kreditrisiken der Banken und Wertpapierhäuser
 
 (KreV-FINMA)
 
-vom 6. März 2024 (Stand am 19. Mai 2025)
+vom 6. März 2024 (Stand am 5. Oktober 2026)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 
