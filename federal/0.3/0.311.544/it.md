@@ -4,14 +4,14 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Protocollo addizionale del 31 maggio 2001 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la fabbricazione e il traffico illeciti di armi da fuoco, loro parti, elementi e munizioni"
 lang: "it"
-version: "2025-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20250117/it/xml/fedlex-data-admin-ch-eli-cc-2013-14-20250117-it-xml.xml"
+version: "2026-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20261006/it/xml/fedlex-data-admin-ch-eli-cc-2013-14-20261006-it-xml.xml"
 format: "akn"
 ---
 
 0.311.544
 
-<sup></sup>RU **2013** 65; FF **2011**4077
+RU **2013** 65; FF **2011**4077
 
 Traduzione
 
@@ -19,7 +19,7 @@ Protocollo addizionale<br>della Convenzione delle Nazioni Unite contro la crimin
 
 Concluso a New York il 31 maggio 2001<br>Approvato dall’Assemblea federale il 23 dicembre 2011[^1]<br>Strumento d’adesione depositato dalla Svizzera il 27 novembre 2012<br>Entrato in vigore per la Svizzera il 27 dicembre 2012
 
-(Stato 17 gennaio 2025)
+(Stato 6 ottobre 2026)
 
 *Preambolo*
 
@@ -250,12 +250,13 @@ Per prevenire e combattere la fabbricazione e il traffico illeciti di armi da fu
 
 (Seguono le firme)
 
-Campo d’applicazione il 17 gennaio 2025
+Campo d’applicazione il 6 ottobre 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 8 febbraio | 2008 A | 9 marzo | 2008 |
 | Algeria<sup>*</sup> | 25 agosto | 2004 A | 3 luglio | 2005 |
+| Andorra | 22 settembre | 2026 A | 22 ottobre | 2026 |
 | Angola | 19 settembre | 2014 A | 19 ottobre | 2014 |
 | Antigua e Barbuda | 27 aprile | 2010 A | 27 maggio | 2010 |
 | Arabia Saudita<sup>*</sup> | 11 marzo | 2008 A | 10 aprile | 2008 |
@@ -279,9 +280,9 @@ Campo d’applicazione il 17 gennaio 2025
 | Ceca, Repubblica | 24 settembre | 2013 A | 24 ottobre | 2013 |
 | Centrafricana, Repubblica | 6 ottobre | 2006 A | 5 novembre | 2006 |
 | Cile | 17 giugno | 2010 A | 17 luglio | 2010 |
-| Cina* | 19 dicembre | 2023 | 18 gennaio | 2024 |
-| Hong Kong* | 19 dicembre | 2023 | 18 gennaio | 2024 |
-| Macao* | 19 dicembre | 2023 | 18 gennaio | 2024 |
+| Cina<sup>*</sup> | 19 dicembre | 2023 | 18 gennaio | 2024 |
+| Hong Kong<sup>*</sup> | 19 dicembre | 2023 | 18 gennaio | 2024 |
+| Macao<sup>*</sup> | 19 dicembre | 2023 | 18 gennaio | 2024 |
 | Cipro | 6 agosto | 2003 | 3 luglio | 2005 |
 | Comore | 4 giugno | 2021 A | 4 luglio | 2021 |
 | Congo (Kinshasa) | 28 ottobre | 2005 A | 27 novembre | 2005 |
@@ -344,7 +345,7 @@ Campo d’applicazione il 17 gennaio 2025
 | Nigeria | 3 marzo | 2006 | 2 aprile | 2006 |
 | Norvegia | 23 settembre | 2003 | 3 luglio | 2005 |
 | Oman | 13 maggio | 2005 A | 3 luglio | 2005 |
-| Paesi Bassi <sup>b</sup> | 8 febbraio | 2005 A | 3 luglio | 2005 |
+| Paesi Bassi<sup>b</sup> | 8 febbraio | 2005 A | 3 luglio | 2005 |
 | Curaçao | 13 marzo | 2024 | 13 marzo | 2024 |
 | Palau | 27 maggio | 2019 A | 26 giugno | 2019 |
 | Panama | 18 agosto | 2004 | 3 luglio | 2005 |
@@ -352,19 +353,23 @@ Campo d’applicazione il 17 gennaio 2025
 | Perù | 23 settembre | 2003 A | 3 luglio | 2005 |
 | Polonia | 4 aprile | 2005 | 3 luglio | 2005 |
 | Portogallo | 3 giugno | 2011 | 3 luglio | 2011 |
+| Qatar<sup>*</sup> | 6 marzo | 2026 A | 5 aprile | 2026 |
 | Romania | 16 aprile | 2004 A | 3 luglio | 2005 |
 | Ruanda | 4 ottobre | 2006 A | 3 novembre | 2006 |
 | Saint Kitts e Nevis | 21 maggio | 2004 A | 3 luglio | 2005 |
 | Saint Vincent e Grenadine | 29 ottobre | 2010 A | 28 novembre | 2010 |
+| San Marino | 15 maggio | 2025 A | 14 giugno | 2025 |
 | São Tomé e Príncipe | 12 aprile | 2006 A | 12 maggio | 2006 |
 | Senegal | 7 aprile | 2006 | 7 maggio | 2006 |
 | Serbia | 20 dicembre | 2005 A | 19 gennaio | 2006 |
 | Sierra Leone | 12 agosto | 2014 | 11 settembre | 2014 |
 | Slovacchia | 21 settembre | 2004 | 3 luglio | 2005 |
 | Slovenia | 21 maggio | 2004 | 3 luglio | 2005 |
+| Somalia<sup>*</sup> | 25 marzo | 2025 A | 24 aprile | 2025 |
 | Spagna<sup>*</sup> | 9 febbraio | 2007 A | 11 marzo | 2007 |
 | Sudafrica<sup>*</sup> | 20 febbraio | 2004 | 3 luglio | 2005 |
 | Sudan | 4 ottobre | 2018 A | 3 novembre | 2018 |
+| Sudan del Sud | 9 aprile | 2025 A | 9 maggio | 2025 |
 | Svezia | 28 giugno | 2011 | 28 luglio | 2011 |
 | Svizzera<sup>*</sup> | 27 novembre | 2012 A | 27 dicembre | 2012 |
 | Tanzania | 24 maggio | 2006 A | 23 giugno | 2006 |
@@ -380,8 +385,9 @@ Campo d’applicazione il 17 gennaio 2025
 | Uruguay | 3 aprile | 2008 A | 3 maggio | 2008 |
 | Venezuela<sup>*</sup> | 10 giugno | 2013 A | 10 luglio | 2013 |
 | Zambia | 24 aprile | 2005 A | 3 luglio | 2005 |
-| * Riserve e dichiarazioni. Le dichiarazioni degli Stati partecipanti sulle autorità centrali secondo l’art. 13 para. 2 del Prot. addizionale non sono elencate nel presente campo d’applicazione.** Obbiezioni.Le riserve, le dichiarazioni ed obbiezioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Il Prot. non si applica alla Groenlandia e alle Isole Faeröer.<sup>b</sup> Per il Regno in Europa. |  |  |  |  |
+
+| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obbiezioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org / oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non si applica alla Groenlandia e alle Isole Faeröer.<sup>b</sup> Per il Regno in Europa. |
+|---|
 
 Riserve e dichiarazioni
 

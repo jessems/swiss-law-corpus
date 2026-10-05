@@ -4,8 +4,8 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Zusatzprotokoll vom 31. Mai 2001 gegen die unerlaubte Herstellung von Schusswaffen, dazugehörigen Teilen und Komponenten und Munition und gegen den unerlaubten Handel damit zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2025-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20250117/de/xml/fedlex-data-admin-ch-eli-cc-2013-14-20250117-de-xml.xml"
+version: "2026-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20261006/de/xml/fedlex-data-admin-ch-eli-cc-2013-14-20261006-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 27. November 2012
 
 In Kraft getreten für die Schweiz am 27. Dezember 2012
 
-(Stand am 17. Januar 2025)
+(Stand am 6. Oktober 2026)
 
 *Präambel*
 
@@ -256,12 +256,13 @@ Mit dem Ziel, die unerlaubte Herstellung von Schusswaffen, dazugehörigen Teilen
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 17. Januar 2025
+Geltungsbereich am 6. Oktober 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 8. Februar | 2008 B | 9. März | 2008 |
 | Algerien* | 25. August | 2004 B | 3. Juli | 2005 |
+| Andorra | 22. September | 2026 B | 22. Oktober | 2026 |
 | Angola | 19. September | 2014 B | 19. Oktober | 2014 |
 | Antigua und Barbuda | 27. April | 2010 B | 27. Mai | 2010 |
 | Argentinien* | 18. Dezember | 2006 | 17. Januar | 2007 |
@@ -313,6 +314,7 @@ Geltungsbereich am 17. Januar 2025
 | Kambodscha | 12. Dezember | 2005 B | 11. Januar | 2006 |
 | Kap Verde | 15. Juli | 2004 B | 3. Juli | 2005 |
 | Kasachstan | 31. Juli | 2008 B | 30. August | 2008 |
+| Katar* | 6. März | 2026 B | 5. April | 2026 |
 | Kenia | 5. Januar | 2005 B | 3. Juli | 2005 |
 | Komoren | 4. Juni | 2021 B | 4. Juli | 2021 |
 | Kongo (Kinshasa) | 28. Oktober | 2005 B | 27. November | 2005 |
@@ -358,6 +360,7 @@ Geltungsbereich am 17. Januar 2025
 | Ruanda | 4. Oktober | 2006 B | 3. November | 2006 |
 | Rumänien | 16. April | 2004 B | 3. Juli | 2005 |
 | Sambia | 24. April | 2005 B | 3. Juli | 2005 |
+| San Marino | 15. Mai | 2025 B | 14. Juni | 2025 |
 | São Tomé und Príncipe | 12. April | 2006 B | 12. Mai | 2006 |
 | Saudi-Arabien* | 11. März | 2008 B | 10. April | 2008 |
 | Schweden | 28. Juni | 2011 | 28. Juli | 2011 |
@@ -367,11 +370,13 @@ Geltungsbereich am 17. Januar 2025
 | Sierra Leone | 12. August | 2014 | 11. September | 2014 |
 | Slowakei | 21. September | 2004 | 3. Juli | 2005 |
 | Slowenien | 21. Mai | 2004 | 3. Juli | 2005 |
+| Somalia* | 25. März | 2025 B | 24. April | 2025 |
 | Spanien* | 9. Februar | 2007 B | 11. März | 2007 |
 | St. Kitts und Nevis | 21. Mai | 2004 B | 3. Juli | 2005 |
 | St. Vincent und die Grenadinen | 29. Oktober | 2010 B | 28. November | 2010 |
 | Südafrika* | 20. Februar | 2004 | 3. Juli | 2005 |
 | Sudan | 4. Oktober | 2018 B | 3. November | 2018 |
+| Südsudan | 9. April | 2025 B | 9. Mai | 2025 |
 | Tansania | 24. Mai | 2006 B | 23. Juni | 2006 |
 | Togo | 17. Juli | 2012 B | 16. August | 2012 |
 | Trinidad und Tobago | 6. November | 2007 B | 6. Dezember | 2007 |
@@ -386,7 +391,7 @@ Geltungsbereich am 17. Januar 2025
 | Venezuela<sup>*</sup> | 10. Juni | 2013 B | 10. Juli | 2013 |
 | Zentralafrikanische Republik | 6. Oktober | 2006 B | 5. November | 2006 |
 | Zypern | 6. August | 2003 | 3. Juli | 2005 |
-| * Vorbehalte und Erklärungen. Die Erklärungen der Vertragsstaaten über die zentralen Behörden, gemäss Artikel 13 Absatz 2 des Zusatzprotokolls, sind im vorliegenden Geltungsbereich nicht aufgeführt.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Grönland und die Färöer.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen. Die Erklärungen der Vertragsstaaten über die zentralen Behörden, gemäss Artikel 13 Absatz 2 des Zusatzprotokolls, sind im vorliegenden Geltungsbereich nicht aufgeführt.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Grönland und die Färöer.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
