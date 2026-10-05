@@ -4,8 +4,8 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Convenzione del 26 settembre 1986 relativa all'assistenza in caso di incidente nucleare o di situazione di emergenza radiologica"
 lang: "it"
-version: "2022-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20221125/it/xml/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20221125-it-xml-3.xml"
+version: "2026-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20261006/it/xml/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20261006-it-xml.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione<br>relativa all’assistenza in caso di incidente nucleare<br>o di situazione di emergenza radiologica
 
-Conclusa a Vienna il 26 settembre 1986
+Conclusa a Vienna il 26 settembre 1986<br>Approvata dall’Assemblea federale il 3 marzo 1988[^1]<br>Istrumenti di ratificazione depositati dalla Svizzera il 31 maggio 1988<br>Entrata in vigore per la Svizzera il 1° luglio 1988
 
-Approvata dall’Assemblea federale il 3 marzo 1988[^1]
-
-Istrumenti di ratificazione depositati dalla Svizzera il 31 maggio 1988
-
-Entrata in vigore per la Svizzera il 1° luglio 1988
-
-(Stato 25 novembre 2022)
+(Stato 6 ottobre 2026)
 
 Gli Stati Parte alla presente Convenzione,
 
@@ -271,9 +265,9 @@ Adottata dalla Conferenza generale dell’Agenzia Internazionale dell’Energia 
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 25 novembre 2022
+Campo d’applicazione il 6 ottobre 2026
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratifica (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S)<br>Firmato senza riserva di ratifica (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 30 aprile | 2003 A | 31 maggio | 2003 |
 | Algeria<sup>*</sup> | 15 gennaio | 2004 | 15 febbraio | 2004 |
@@ -333,11 +327,13 @@ Campo d’applicazione il 25 novembre 2022
 | Israele<sup>*</sup> | 25 maggio | 1989 | 25 giugno | 1989 |
 | Italia<sup>*</sup> | 25 ottobre | 1990 | 25 novembre | 1990 |
 | Kazakistan | 10 marzo | 2010 A | 9 aprile | 2010 |
+| Kirghizistan | 17 settembre | 2025 A | 17 ottobre | 2025 |
 | Kuwait | 13 maggio | 2003 A | 13 giugno | 2003 |
 | Laos | 10 maggio | 2013 A | 9 giugno | 2013 |
 | Lesotho | 17 settembre | 2013 A | 17 ottobre | 2013 |
 | Lettonia | 28 dicembre | 1992 A | 28 gennaio | 1993 |
 | Libano | 17 aprile | 1997 | 18 maggio | 1997 |
+| Liberia | 18 settembre | 2024 A | 18 ottobre | 2024 |
 | Libia | 27 giugno | 1990 A | 28 luglio | 1990 |
 | Liechtenstein | 19 aprile | 1994 | 20 maggio | 1994 |
 | Lituania | 21 settembre | 2000 A | 22 ottobre | 2000 |
@@ -403,11 +399,13 @@ Campo d’applicazione il 25 novembre 2022
 | Thailandia<sup>*</sup> | 21 marzo | 1989 | 21 aprile | 1989 |
 | Tunisia | 24 febbraio | 1989 | 27 marzo | 1989 |
 | Turchia<sup>*</sup> | 3 gennaio | 1991 | 3 febbraio | 1991 |
+| Turkmenistan | 14 novembre | 2023 A | 14 dicembre | 2023 |
 | Ucraina<sup>*</sup> | 26 gennaio | 1987 | 26 febbraio | 1987 |
 | Ungheria | 10 marzo | 1987 | 10 aprile | 1987 |
 | Uruguay | 21 dicembre | 1989 A | 21 gennaio | 1990 |
+| Uzbekistan* | 30 luglio | 2025 A | 29 agosto | 2025 |
 | Vietnam<sup>*</sup> | 29 settembre | 1987 A | 30 ottobre | 1987 |
 | Zimbabwe | 20 settembre | 2021 | 20 ottobre | 2021 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA): www.iaea.org/ > Français > Ressources > Traités > Traités adoptés sous les auspices de l’AIEA, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faeroer e alla Groenlandia. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito internet dell’Agenzia internazionale per l’energia atomica (AIEA): www.iaea.org/resources/treaties/treaties-under-IAEA-auspices oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faeroer e alla Groenlandia. |  |  |  |  |
 
 [^1]: RU 1988 1370

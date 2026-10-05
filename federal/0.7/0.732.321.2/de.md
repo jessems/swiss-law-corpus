@@ -4,8 +4,8 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Übereinkommen vom 26. September 1986 über Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen"
 lang: "de"
-version: "2022-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20221125/de/xml/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20221125-de-xml-3.xml"
+version: "2026-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20261006/de/xml/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20261006-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1988** 1371; BBl **1987** III 105
 
 Abgeschlossen in Wien am 26. September 1986 <br>Von der Bundesversammlung genehmigt am 3. März 1988[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 31. Mai 1988 <br>In Kraft getreten für die Schweiz am 1. Juli 1988
 
-(Stand am 25. November 2022)
+(Stand am 6. Oktober 2026)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -252,7 +252,7 @@ Angenommen von der Generalkonferenz der Internationalen Atomenergie‑Organisati
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 25. November 2022
+Geltungsbereich am 6. Oktober 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -306,6 +306,7 @@ Geltungsbereich am 25. November 2022
 | Kanada* | 12. August | 2002 | 12. September | 2002 |
 | Kasachstan | 10. März | 2010 B | 9. April | 2010 |
 | Katar | 4. November | 2005 B | 4. Dezember | 2005 |
+| Kirgisistan | 17. September | 2025 B | 17. Oktober | 2025 |
 | Kolumbien* | 23. Juni | 2005 B | 23. Juli | 2005 |
 | Korea (Süd-)* | 8. Juni | 1990 B | 9. Juli | 1990 |
 | Kroatien | 29. September | 1992 N | 8. Oktober | 1991 |
@@ -316,6 +317,7 @@ Geltungsbereich am 25. November 2022
 | Lettland | 28. Dezember | 1992 B | 28. Januar | 1993 |
 | Libanon | 17. April | 1997 | 18. Mai | 1997 |
 | Libyen | 27. Juni | 1990 B | 28. Juli | 1990 |
+| Liberia | 18. September | 2024 B | 18. Oktober | 2024 |
 | Liechtenstein | 19. April | 1994 | 20. Mai | 1994 |
 | Litauen | 21. September | 2000 B | 22. Oktober | 2000 |
 | Luxemburg | 26. September | 2000 B | 27. Oktober | 2000 |
@@ -379,9 +381,11 @@ Geltungsbereich am 25. November 2022
 | Tschechische Republik | 24. März | 1993 N | 1. Januar | 1993 |
 | Tunesien | 24. Februar | 1989 | 27. März | 1989 |
 | Türkei* | 3. Januar | 1991 | 3. Februar | 1991 |
+| Turkmenistan | 14. November | 2023 B | 14. Dezember | 2023 |
 | Ukraine* | 26. Januar | 1987 | 26. Februar | 1987 |
 | Ungarn | 10. März | 1987 | 10. April | 1987 |
 | Uruguay | 21. Dezember | 1989 B | 21. Januar | 1990 |
+| Usbekistan* | 30. Juli | 2025 B | 29. August | 2025 |
 | Vereinigte Arabische Emirate* | 2. Oktober | 1987 B | 2. November | 1987 |
 | Vereinigte Staaten* | 19. September | 1988 | 20. Oktober | 1988 |
 | Vereinigtes Königreich* | 9. Februar | 1990 | 12. März | 1990 |
@@ -389,8 +393,6 @@ Geltungsbereich am 25. November 2022
 | Weltgesundheitsorganisation <br> (WHO)* | 10. August | 1988 B | 10. September | 1988 |
 | Weltorganisation für <br> Meteorologie (WMO)* | 17. April | 1990 B | 18. Mai | 1990 |
 | Zypern | 4. Januar | 1989 B | 4. Februar | 1989 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEA): www.iaea.org/ > Resources > Treaties eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland. |  |  |  |  |
-
-- [tab]
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Internationalen Atomenergie-Organisation (IAEO): <br> www.iaea.org/resources/treaties/treaties-under-IAEA-auspices eingesehen oder bei der <br>Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland. |  |  |  |  |
 
 [^1]: AS 1988 1370

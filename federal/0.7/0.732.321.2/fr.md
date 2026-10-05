@@ -4,8 +4,8 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Convention du 26 septembre 1986 sur l'assistance en cas d'accident nucléaire ou de situation d'urgence radiologique"
 lang: "fr"
-version: "2022-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20221125/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20221125-fr-xml-3.xml"
+version: "2026-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20261006/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20261006-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 31 mai 1988
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> juillet 1988
 
-(État le 25 novembre 2022)
+(État le 6 octobre 2026)
 
 Les États Parties à la présente Convention,
 
@@ -271,9 +271,9 @@ Adoptée par la Conférence générale de l’Agence internationale de l’éner
 
 (Suivent les signatures)
 
-Champ d’application le 25 novembre 2022
+Champ d’application le 6 octobre 2026
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud* | 10 août | 1987 | 10 septembre | 1987 |
 | Albanie | 30 avril | 2003 A | 31 mai | 2003 |
@@ -294,14 +294,14 @@ Champ d’application le 25 novembre 2022
 | Brésil | 4 décembre | 1990 | 4 janvier | 1991 |
 | Bulgarie | 24 février | 1988 | 26 mars | 1988 |
 | Burkina Faso | 7 août | 2014 A | 6 septembre | 2014 |
-| Cambodge<sup>*</sup> | 26 septembre | 2022 A | 26 octobre | 2022 |
+| Cambodge* | 26 septembre | 2022 A | 26 octobre | 2022 |
 | Cameroun | 17 janvier | 2006 | 16 février | 2006 |
 | Canada* | 12 août | 2002 | 12 septembre | 2002 |
 | Chili | 22 septembre | 2004 | 23 octobre | 2004 |
 | Chine* | 10 septembre | 1987 | 11 octobre | 1987 |
 | Chypre | 4 janvier | 1989 A | 4 février | 1989 |
 | Colombie* | 23 juin | 2005 A | 23 juillet | 2005 |
-| [tab]Communauté européenne de l’énergie atomique (CEEA/EURATOM)* | 14 novembre | 2006 A | 14 décembre | 2006 |
+| Communauté européenne <br> de l’énergie atomique<br> (CEEA/EURATOM)* | 14 novembre | 2006 A | 14 décembre | 2006 |
 | Corée (Sud)* | 8 juin | 1990 A | 9 juillet | 1990 |
 | Costa Rica | 16 septembre | 1991 | 17 octobre | 1991 |
 | Côte d’Ivoire | 21 septembre | 2020 | 21 octobre | 2020 |
@@ -335,11 +335,13 @@ Champ d’application le 25 novembre 2022
 | Japon* | 9 juin | 1987 | 10 juillet | 1987 |
 | Jordanie | 11 décembre | 1987 | 11 janvier | 1988 |
 | Kazakhstan | 10 mars | 2010 A | 9 avril | 2010 |
+| Kirghizistan | 17 septembre | 2025 A | 17 octobre | 2025 |
 | Koweït | 13 mai | 2003 A | 13 juin | 2003 |
 | Laos | 10 mai | 2013 A | 9 juin | 2013 |
 | Lesotho | 17 septembre | 2013 A | 17 octobre | 2013 |
 | Lettonie | 28 décembre | 1992 A | 28 janvier | 1993 |
 | Liban | 17 avril | 1997 | 18 mai | 1997 |
+| Libéria | 18 septembre | 2024 A | 18 octobre | 2024 |
 | Libye | 27 juin | 1990 A | 28 juillet | 1990 |
 | Liechtenstein | 19 avril | 1994 | 20 mai | 1994 |
 | Lituanie | 21 septembre | 2000 A | 22 octobre | 2000 |
@@ -358,8 +360,8 @@ Champ d’application le 25 novembre 2022
 | Mongolie | 11 juin | 1987 | 12 juillet | 1987 |
 | Monténégro | 21 mars | 2007 S | 3 juin | 2006 |
 | Mozambique | 30 octobre | 2009 A | 29 novembre | 2009 |
-| Myanmar<sup>*</sup> | 4 octobre | 2022 A | 3 novembre | 2022 |
-| Namibie<sup>*</sup> | 27 juillet | 2020 A | 26 août | 2020 |
+| Myanmar* | 4 octobre | 2022 A | 3 novembre | 2022 |
+| Namibie* | 27 juillet | 2020 A | 26 août | 2020 |
 | Nicaragua* | 11 novembre | 1993 A | 12 décembre | 1993 |
 | Niger | 5 décembre | 2016 | 4 janvier | 2017 |
 | Nigéria | 10 août | 1990 | 10 septembre | 1990 |
@@ -368,16 +370,17 @@ Champ d’application le 25 novembre 2022
 | Nioué | 11 mars | 1987 A | 11 avril | 1987 |
 | Îles Cook | 11 mars | 1987 A | 11 avril | 1987 |
 | Oman* | 9 juillet | 2009 A | 8 août | 2009 |
-| [tab]Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO)* | 19 octobre | 1990 A | 19 novembre | 1990 |
-| [tab]Organisation météorologique mondiale (OMM)* | 17 avril | 1990 A | 18 mai | 1990 |
-| [tab]Organisation mondiale de la santé (OMS)* | 10 août | 1988 A | 10 septembre | 1988 |
+| Organisation des Nations Unies <br> pour l’alimentation et <br> l’agriculture (FAO)* | 19 octobre | 1990 A | 19 novembre | 1990 |
+| Organisation météorologique <br> mondiale (OMM)* | 17 avril | 1990 A | 18 mai | 1990 |
+| Organisation mondiale de la santé<br> (OMS)* | 10 août | 1988 A | 10 septembre | 1988 |
+| Ouzbékistan* | 30 juillet | 2025 A | 29 août | 2025 |
 | Pakistan* | 11 septembre | 1989 A | 12 octobre | 1989 |
 | Panama | 1<sup>er</sup> avril | 1999 | 2 mai | 1999 |
 | Paraguay | 6 février | 2013 | 8 mars | 2013 |
 | Pays-Bas | 23 septembre | 1991 | 24 octobre | 1991 |
 | Aruba | 23 septembre | 1991 | 24 octobre | 1991 |
 | Curaçao | 10 octobre | 2010 | 10 octobre | 2010 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 10 octobre | 2010 | 10 octobre | 2010 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 10 octobre | 2010 | 10 octobre | 2010 |
 | Sint Maarten | 10 octobre | 2010 | 10 octobre | 2010 |
 | Pérou* | 17 juillet | 1995 A | 17 août | 1995 |
 | Philippines | 5 mai | 1997 A | 5 juin | 1997 |
@@ -403,11 +406,12 @@ Champ d’application le 25 novembre 2022
 | Tanzanie | 27 janvier | 2005 A | 26 février | 2005 |
 | Thaïlande* | 21 mars | 1989 | 21 avril | 1989 |
 | Tunisie | 24 février | 1989 | 27 mars | 1989 |
+| Turkménistan | 14 novembre | 2023 A | 14 décembre | 2023 |
 | Turquie* | 3 janvier | 1991 | 3 février | 1991 |
 | Ukraine* | 26 janvier | 1987 | 26 février | 1987 |
 | Uruguay | 21 décembre | 1989 A | 21 janvier | 1990 |
 | Vietnam* | 29 septembre | 1987 A | 30 octobre | 1987 |
 | Zimbabwe | 20 septembre | 2021 | 20 octobre | 2021 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org/ > Resources > Treaties, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux îles Féroé et au Groenland |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org/resources/treaties/treaties-under-IAEA-auspices ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas aux îles Féroé et au Groenland. |  |  |  |  |
 
 [^1]: RO 1988 1370
