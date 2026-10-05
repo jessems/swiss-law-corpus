@@ -4,8 +4,8 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Protocole additionnel du 31 mai 2001 à la Convention des Nations Unies contre la criminalité transnationale organisée, contre la fabrication et le trafic illicites d'armes à feu, de leurs pièces, éléments et munitions"
 lang: "fr"
-version: "2025-01-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20250117/fr/xml/fedlex-data-admin-ch-eli-cc-2013-14-20250117-fr-xml.xml"
+version: "2026-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20261006/fr/xml/fedlex-data-admin-ch-eli-cc-2013-14-20261006-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 27 novembre 2012
 
 Entré en vigueur pour la Suisse le 27 décembre 2012
 
-(État le 17 janvier 2025)
+(État le 6 octobre 2026)
 
 *Préambule*
 
@@ -256,7 +256,7 @@ En vue de prévenir et de combattre la fabrication et le trafic illicites d’ar
 
 (Suivent les signatures)
 
-Champ d’application le 17 janvier 2025
+Champ d’application le 6 octobre 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -264,6 +264,7 @@ Champ d’application le 17 janvier 2025
 | Albanie | 8 février | 2008 A | 9 mars | 2008 |
 | Algérie* | 25 août | 2004 A | 3 juillet | 2005 |
 | Allemagne | 14 octobre | 2021 | 13 novembre | 2021 |
+| Andorre | 22 septembre | 2026 A | 22 octobre | 2026 |
 | Angola | 19 septembre | 2014 A | 19 octobre | 2014 |
 | Antigua-et-Barbuda | 27 avril | 2010 A | 27 mai | 2010 |
 | Arabie Saoudite* | 11 mars | 2008 A | 10 avril | 2008 |
@@ -359,12 +360,14 @@ Champ d’application le 17 janvier 2025
 | Pérou | 23 septembre | 2003 A | 3 juillet | 2005 |
 | Pologne | 4 avril | 2005 | 3 juillet | 2005 |
 | Portugal | 3 juin | 2011 | 3 juillet | 2011 |
+| Qatar* | 6 mars | 2026 A | 5 avril | 2026 |
 | République centrafricaine | 6 octobre | 2006 A | 5 novembre | 2006 |
 | République dominicaine | 7 avril | 2009 | 7 mai | 2009 |
 | République tchèque | 24 septembre | 2013 A | 24 octobre | 2013 |
 | Roumanie | 16 avril | 2004 A | 3 juillet | 2005 |
 | Rwanda | 4 octobre | 2006 A | 3 novembre | 2006 |
 | Saint-Kitts-et-Nevis | 21 mai | 2004 A | 3 juillet | 2005 |
+| Saint-Marin | 15 mai | 2025 A | 14 juin | 2025 |
 | Saint-Vincent-et-les Grenadines | 29 octobre | 2010 A | 28 novembre | 2010 |
 | Sao Tomé-et-Principe | 12 avril | 2006 A | 12 mai | 2006 |
 | Sénégal | 7 avril | 2006 | 7 mai | 2006 |
@@ -372,7 +375,9 @@ Champ d’application le 17 janvier 2025
 | Sierra Leone | 12 août | 2014 | 11 septembre | 2014 |
 | Slovaquie | 21 septembre | 2004 | 3 juillet | 2005 |
 | Slovénie | 21 mai | 2004 | 3 juillet | 2005 |
+| Somalie* | 25 mars | 2025 A | 24 avril | 2025 |
 | Soudan | 4 octobre | 2018 A | 3 novembre | 2018 |
+| Soudan du Sud | 9 avril | 2025 A | 9 mai | 2025 |
 | Suède | 28 juin | 2011 | 28 juillet | 2011 |
 | Suisse* | 27 novembre | 2012 A | 27 décembre | 2012 |
 | Tanzanie | 24 mai | 2006 A | 23 juin | 2006 |
@@ -386,7 +391,7 @@ Champ d’application le 17 janvier 2025
 | Uruguay | 3 avril | 2008 A | 3 mai | 2008 |
 | Venezuela* | 10 juin | 2013 A | 10 juillet | 2013 |
 | Zambie | 24 avril | 2005 A | 3 juillet | 2005 |
-| * Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les États parties concernant les autorités centrales, selon l’art. 13, par. 2).** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): <br>http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Prot. ne s’applique pas au Groenland et aux Îles Féroé.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les États parties concernant les autorités centrales, selon l’art. 13, par. 2).** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Prot. ne s’applique pas au Groenland et aux Îles Féroé.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Réserves et déclarations
 
