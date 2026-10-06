@@ -4,12 +4,14 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocollo del 27 giugno 1989 relativo all'Accordo di Madrid per la registrazione internazionale dei marchi"
 lang: "it"
-version: "2025-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20250226/it/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20250226-it-xml.xml"
+version: "2026-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20261007/it/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20261007-it-xml.xml"
 format: "akn"
 ---
 
 0.232.112.4
+
+<sup></sup>RU **1997** 2350; FF **1996** II 1273
 
 Traduzione
 
@@ -17,7 +19,7 @@ Protocollo<br>relativo all’Accordo di Madrid<br>per la registrazione internazi
 
 Concluso a Madrid il 27 giugno 1989<br>Approvato dall’Assemblea federale il 1° ottobre 1996[^1]<br>Ratificato dalla Svizzera con strumento depositato il 1° febbraio 1997<br>Entrato in vigore per la Svizzera il 1° maggio 1997
 
-(Stato 26 febbraio 2025)
+(Stato 7 ottobre 2026)
 
 # Elenco degli articoli del Protocollo
 
@@ -79,7 +81,7 @@ Gli Stati partecipi di questo Protocollo (denominati più avanti «Stati contrae
 
 ###### Art. 2 Ottenimento della protezione attraverso la registrazione internazionale
 
-1) Quando una domanda di registrazione di un marchio è stata depositata presso l’Ufficio di una parte contraente, o quando un marchio è stato registrato nel registro dell’Ufficio di una parte contraente, la persona che ha depositato tale domanda (in seguito denominata «domanda di base») o il titolare di tale registrazione (più avanti denominata «registrazione di base») può, riservate le disposizioni del presente Protocollo, assicurare la protezione del proprio marchio sul territorio delle parti contraenti, ottenendo la registrazione di questo marchio nel registro dell’Ufficio internazionale dell’Organizzazione Mondiale della Proprietà Intellettuale (più avanti denominati, rispettivamente, «registrazione internazionale», «registro internazionale», «Ufficio internazionale» e «Organizzazione»), a condizione
+1) Quando una domanda di registrazione di un marchio è stata depositata presso l’Ufficio di una parte contraente, o quando un marchio è stato registrato nel registro dell’Ufficio di una parte contraente, la persona che ha depositato tale domanda (in seguito denominata «domanda di base») o il titolare di tale registrazione (più avanti denominata «registrazione di base») può, riservate le disposizioni del presente Protocollo, assicurare la protezione del proprio marchio sul territorio delle parti contraenti, ottenendo la registrazione di questo marchio nel registro dell’Ufficio internazionale dell’Organizzazione Mondiale della Proprietà Intellettuale (più avanti denominati, rispettivamente, «registrazione internazionale», «registro internazionale», «Ufficio internazionale» e «Organizzazione»), a condizione:
 
 - i) che quando la domanda di base è stata depositata presso l’Ufficio di uno Stato contraente o quando la registrazione di base è stata effettuata da codesto Ufficio, la persona che ha depositato questa domanda o il titolare di questa registrazione sia cittadino di codesto Stato contraente o abbia il proprio domicilio, o abbia uno stabilimento industriale o commerciale effettivo e serio nel suddetto Stato contraente;
 - ii) che quando la domanda di base è stata depositata presso l’Ufficio di un’organizzazione contraente o quando la registrazione di base è stata effettuata da codesto Ufficio, la persona che ha depositato questa domanda o il titolare di questa registrazione sia cittadino di uno Stato membro di questa organizza zione contraente o abbia il proprio domicilio, o abbia uno stabilimento industriale o commerciale effettivo e serio nel territorio della suddetta organizzazione contraente.
@@ -92,11 +94,12 @@ Gli Stati partecipi di questo Protocollo (denominati più avanti «Stati contrae
 
 ###### Art. 3 Domanda internazionale
 
-1) Ogni domanda internazionale fatta in virtù del presente Protocollo dovrà essere presentata sul modulo prescritto dal regolamento d’esecuzione[^3]. L’Ufficio d’origine certificherà che le indicazioni che figurano nella domanda internazionale corrispondono a quelle che figurano, al momento della certificazione, nella domanda di base o nella registrazione di base, a seconda del caso. Inoltre, il suddetto Ufficio indicherà,
+1) Ogni domanda internazionale fatta in virtù del presente Protocollo dovrà essere presentata sul modulo prescritto dal regolamento d’esecuzione[^3]. L’Ufficio d’origine certificherà che le indicazioni che figurano nella domanda internazionale corrispondono a quelle che figurano, al momento della certificazione, nella domanda di base o nella registrazione di base, a seconda del caso. Inoltre, il suddetto Ufficio indicherà:
 
 - i) nel caso di una domanda di base, la data e il numero di tale domanda,
 - ii) nel caso di una registrazione di base, la data e il numero di tale registrazione come pure la data e il numero della domanda da cui proviene la registrazione di base.
-- [tab] L’Ufficio d’origine indicherà pure la data della domanda internazionale.
+
+L’Ufficio d’origine indicherà pure la data della domanda internazionale.
 
 2) Il depositante dovrà indicare i prodotti e i servizi per i quali la protezione del marchio è richiesta, come pure, se possibile, la o le classi corrispondenti, secondo la classificazione stabilita dall’Accordo di Nizza[^4] sulla classificazione internazionale dei prodotti e dei servizi per la registrazione dei marchi. Se il depositante non fornisce tale indicazione, l’Ufficio internazionale classificherà i prodotti e i servizi nelle classi corrispondenti della suddetta classificazione. L’indicazione delle classi fornita dal depositante sarà sottoposta al controllo dell’Ufficio internazionale, che lo eseguirà insieme all’Ufficio d’origine. In caso di disaccordo tra il suddetto Ufficio e l’Ufficio internazionale, il parere di quest’ultimo sarà decisivo.
 
@@ -128,10 +131,10 @@ La protezione risultante dalla registrazione internazionale si estenderà a una 
 
 ###### Art. 4<sup>bis</sup> Sostituzione di una registrazione nazionale o regionale con una registrazione internazionale
 
-1) Quando un marchio che è oggetto di una registrazione nazionale o regionale presso l’Ufficio di una parte contraente è ugualmente oggetto di una registrazione internazionale e le due registrazioni sono iscritte a nome della medesima persona, la registrazione internazionale è considerata come sostitutiva della registrazione nazionale o regionale, senza pregiudizio dei diritti acquisiti per effetto di quest’ultima, a condizione
+1) Quando un marchio che è oggetto di una registrazione nazionale o regionale presso l’Ufficio di una parte contraente è ugualmente oggetto di una registrazione internazionale e le due registrazioni sono iscritte a nome della medesima persona, la registrazione internazionale è considerata come sostitutiva della registrazione nazionale o regionale, senza pregiudizio dei diritti acquisiti per effetto di quest’ultima, a condizione:
 
-- i) che la protezione risultante dalla registrazione internazionale si estenda alla suddetta parte contraente in conformità dell’articolo 3<sup>ter</sup>.1) o 2),
-- ii) che tutti i prodotti e servizi elencati nella registrazione nazionale o regionale siano parimenti elencati nella registrazione internazionale per quanto riguarda la suddetta parte contraente.
+- i) che la protezione risultante dalla registrazione internazionale si estenda alla suddetta parte contraente in conformità dell’articolo 3<sup>ter</sup>.1) o 2);
+- ii) che tutti i prodotti e servizi elencati nella registrazione nazionale o regionale siano parimenti elencati nella registrazione internazionale per quanto riguarda la suddetta parte contraente;
 - iii) che l’estensione summenzionata entri in vigore dopo la data della registrazione nazionale o regionale.
 
 2) L’Ufficio di cui all’alinea 1) è tenuto, su domanda, a prendere nota, nel suo registro, della registrazione internazionale.
@@ -143,7 +146,7 @@ La protezione risultante dalla registrazione internazionale si estenderà a una 
 - 2) a) Qualsiasi Ufficio che intendesse avvalersi di tale facoltà dovrà notificare il proprio rifiuto all’Ufficio internazionale, indicandone tutti i motivi, nel termine previsto dalla legge applicabile a tale Ufficio e, al più tardi, riservati i punti b) e c), prima della scadenza di un anno a decorrere dalla data in cui la notificazione dell’estensione oggetto dell’alinea 1) è stata inviata a detto Ufficio dall’Ufficio internazionale.
 - b) Nonostante il punto a), qualsiasi parte contraente può dichiarare che, per le registrazioni internazionali effettuate in virtù del presente Protocollo, il termine di un anno oggetto del punto a) è sostituito da 18 mesi.
 - c) Tale dichiarazione può inoltre precisare che, qualora un rifiuto di protezione risulti da un’opposizione alla concessione di protezione, tale rifiuto può essere notificato all’Ufficio internazionale dall’Ufficio della suddetta parte contraente dopo la scadenza del termine di 18 mesi. Detto Ufficio può, per ciò che concerne una data registrazione internazionale, notificare un rifiuto di protezione dopo la scadenza di 18 mesi, ma soltanto a condizione
-  - i) che esso abbia informato, prima della scadenza del termine di 18 mesi, l’Ufficio internazionale della possibilità che le opposizioni siano depositate dopo la scadenza del termine di 18 mesi, e
+  - i) che esso abbia informato, prima della scadenza del termine di 18 mesi, l’Ufficio internazionale della possibilità che le opposizioni siano depositate dopo la scadenza del termine di 18 mesi; e
   - ii)[^6] che la notificazione del rifiuto basato su un’opposizione sia effettuata entro un mese a decorrere dalla scadenza del termine di opposizione, ma in ogni caso entro un termine massimo di sette mesi dalla data da cui decorre il termine di opposizione.
 - d) Qualsiasi dichiarazione in conformità dei punti b) oppure c) può essere fatta negli strumenti oggetto dell’articolo 14.2), e la data in cui la dichiarazione entrerà in vigore sarà la medesima della data di entrata in vigore del presente Protocollo per ciò che concerne lo Stato o l’organizzazione intergovernativa che ha fatto tale dichiarazione. Questa dichiarazione può essere fatta anche in seguito, ed in questo caso la dichiarazione entrerà in vigore tre mesi dopo ricezione di essa da parte del Direttore generale dell’Organizzazione (più avanti denominato «Direttore generale»), oppure a qualsiasi data ulteriore indicata nella dichiarazione, per ciò che concerne le registrazioni internazionali la cui data è la medesima di quella in cui la dichiarazione entra in vigore oppure è posteriore a tale data.
 - e)[^7] Allo scadere di un periodo di dieci anni a decorrere dall’entrata in vigore del presente Protocollo, l’Assemblea procederà ad una verifica del funzionamento del sistema fissato dai punti a)–d). Dopo di che, le disposizioni dei suddetti punti potranno essere modificate per decisione unanime dell’Assemblea[^8].
@@ -176,8 +179,8 @@ I documenti giustificativi della legittimità dell’uso di taluni elementi cont
 
 3) La protezione risultante dalla registrazione internazionale, che sia stata o meno oggetto di un trasferimento, non potrà più essere invocata se, prima della scadenza di cinque anni a decorrere dalla data della registrazione internazionale, la domanda di base o la registrazione che ne risulta, o la registrazione di base, a seconda del caso, è stata oggetto di un ritiro, è giunta a scadenza o è stata oggetto di una rinuncia o di una decisione finale di rigetto, revoca, radiazione o invalidazione, per ciò che riguarda l’insieme o parte dei prodotti e servizi elencati nella registrazione internazionale. Lo stesso dicasi se
 
-- i) un ricorso contro una decisione che rifiuti gli effetti della domanda di base,
-- ii) un’azione mirante al ritiro della domanda di base o alla revoca, alla radiazione o all’invalidazione della registrazione che risulta dalla domanda di base, o dalla registrazione di base, o
+- i) un ricorso contro una decisione che rifiuti gli effetti della domanda di base;
+- ii) un’azione mirante al ritiro della domanda di base o alla revoca, alla radiazione o all’invalidazione della registrazione che risulta dalla domanda di base, o dalla registrazione di base; o
 - iii) un’opposizione alla domanda di base
 
 si conclude, dopo lo scadere del periodo di cinque anni, con una decisione finale di rigetto, revoca, radiazione o invalidazione, o contenente l’ordine di ritiro della domanda di base o della registrazione che ne risulta, o della registrazione di base, a seconda del caso, a condizione che tale ricorso, azione o opposizione abbia avuto inizio prima della scadenza di detto periodo. Lo stesso dicasi se la domanda di base è ritirata, o la registrazione che risulta dalla domanda di base, o la registrazione di base, è oggetto di una rinuncia, dopo lo scadere del periodo di cinque anni, a condizione che, al momento del ritiro o della rinuncia, la suddetta domanda o la suddetta registrazione sia oggetto di una procedura prevista nel punto i), ii), oppure iii) e che tale procedura abbia avuto inizio prima dello scadere del suddetto periodo.
@@ -198,7 +201,7 @@ si conclude, dopo lo scadere del periodo di cinque anni, con una decisione final
 
 1) L’Ufficio d’origine avrà la facoltà di fissare, a suo criterio, e di percepire, a suo favore, una tassa che richiederà al depositante o al titolare della registrazione internazionale al momento del deposito della domanda internazionale o al momento della rinnovazione della registrazione internazionale.
 
-2) La registrazione di un marchio presso l’Ufficio internazionale sarà subordinata al preventivo pagamento di un emolumento internazionale che comprenderà, riservate le disposizioni dell’alinea 7)a),
+2) La registrazione di un marchio presso l’Ufficio internazionale sarà subordinata al preventivo pagamento di un emolumento internazionale che comprenderà, riservate le disposizioni dell’alinea 7)a):
 
 - i) un emolumento di base;
 - ii) un emolumento suppletivo per ogni classe della classificazione internazionale oltre la terza, nella quale siano inclusi i prodotti o servizi cui si applica il marchio;
@@ -212,8 +215,9 @@ si conclude, dopo lo scadere del periodo di cinque anni, con una decisione final
 
 6) Le somme ricavate dagli emolumenti complementari previsti nell’alinea 2, punto iii), saranno ripartite secondo le stesse disposizioni di quelle previste nell’alinea 5).
 
-- 7) a) Qualsiasi parte contraente può dichiarare che, per ciò che concerne ogni registrazione internazionale in cui essa è menzionata in conformità dell’articolo 3<sup>ter</sup>, come pure per ciò che concerne la rinnovazione di tale registrazione internazionale, essa intende percepire, invece di una parte dei proventi ricavati dagli emolumenti suppletivi e da quelli complementari, una tassa (più avanti denominata «tassa individuale»), il cui ammontare è indicato nella dichiarazione, e che può essere modificato in dichiarazioni ulteriori, ma che non può essere superiore ad una somma corrispondente alla somma, dedotte le economie risultanti dalla procedura internazionale, che l’Ufficio della suddetta parte contraente avrebbe il diritto di ricevere da un depositante per una registrazione di dieci anni, o dal titolare di una registrazione per una rinnovazione di dieci anni di tale registrazione, del marchio nel registro del suddetto Ufficio. Quando questa tassa individuale deve essere pagata,
-  - i) non sarà dovuto nessun emolumento suppletivo previsto nell’alinea 2, punto ii), se solo le parti contraenti che abbiano fatto una dichiarazione in conformità di questo punto sono menzionate in conformità dell’articolo 3<sup>ter</sup>, e
+- 7) a)
+  Qualsiasi parte contraente può dichiarare che, per ciò che concerne ogni registrazione internazionale in cui essa è menzionata in conformità dell’articolo 3<sup>ter</sup>, come pure per ciò che concerne la rinnovazione di tale registrazione internazionale, essa intende percepire, invece di una parte dei proventi ricavati dagli emolumenti suppletivi e da quelli complementari, una tassa (più avanti denominata «tassa individuale»), il cui ammontare è indicato nella dichiarazione, e che può essere modificato in dichiarazioni ulteriori, ma che non può essere superiore ad una somma corrispondente alla somma, dedotte le economie risultanti dalla procedura internazionale, che l’Ufficio della suddetta parte contraente avrebbe il diritto di ricevere da un depositante per una registrazione di dieci anni, o dal titolare di una registrazione per una rinnovazione di dieci anni di tale registrazione, del marchio nel registro del suddetto Ufficio. Quando questa tassa individuale deve essere pagata:
+  - i) non sarà dovuto nessun emolumento suppletivo previsto nell’alinea 2, punto ii), se solo le parti contraenti che abbiano fatto una dichiarazione in conformità di questo punto sono menzionate in conformità dell’articolo 3<sup>ter</sup>; e
   - ii) non sarà dovuto nessun emolumento complementare previsto nell’alinea 2, punto iii), nei confronti di qualsiasi parte contraente che abbia fatto una dichiarazione in conformità di questo punto.
 - b) Qualsiasi dichiarazione in conformità del punto a) può essere fatta negli strumenti previsti nell’articolo 14.2), e la data in cui tale dichiarazione entrerà in vigore sarà la medesima della data di entrata in vigore di questo Protocollo per ciò che concerne lo Stato o l’organizzazione intergovernativa che ha fatto la dichiarazione. Tale dichiarazione può anche essere fatta ulteriormente, nel qual caso la dichiarazione entrerà in vigore tre mesi dopo la ricezione di essa da parte del Direttore generale, oppure a qualsiasi data ulteriore indicata nella dichiarazione, per ciò che concerne le registrazioni internazionali la cui data sia la medesima di quella in cui la dichiarazione entra in vigore o sia posteriore a tale data.
 
@@ -223,12 +227,12 @@ Dietro richiesta della persona al cui nome è iscritta la registrazione internaz
 
 ###### Art. 9<sup>bis</sup> Talune iscrizioni riguardanti una registrazione internazionale
 
-L’Ufficio internazionale iscriverà nel registro internazionale
+L’Ufficio internazionale iscriverà nel registro internazionale:
 
-- i) qualsiasi modificazione riguardante il nome o l’indirizzo del titolare della registrazione internazionale,
-- ii) la costituzione di un mandatario del titolare della registrazione internazionale e qualsiasi altro dato pertinente che riguardi tale mandatario,
-- iii) qualsiasi limitazione, per ciò che riguarda l’insieme o talune delle parti contraenti, dei prodotti e servizi elencati nella registrazione internazionale,
-- iv) qualsiasi rinuncia, radiazione o invalidazione della registrazione internazionale per ciò che concerne l’insieme o talune delle parti contraenti,
+- i) qualsiasi modificazione riguardante il nome o l’indirizzo del titolare della registrazione internazionale;
+- ii) la costituzione di un mandatario del titolare della registrazione internazionale e qualsiasi altro dato pertinente che riguardi tale mandatario;
+- iii) qualsiasi limitazione, per ciò che riguarda l’insieme o talune delle parti contraenti, dei prodotti e servizi elencati nella registrazione internazionale;
+- iv) qualsiasi rinuncia, radiazione o invalidazione della registrazione internazionale per ciò che concerne l’insieme o talune delle parti contraenti;
 - v) qualsiasi altro dato pertinente, identificato nel regolamento d’esecuzione, riguardante i diritti su un marchio che è oggetto di una registrazione internazionale.
 
 ###### Art. 9<sup>ter</sup> Tasse per talune iscrizioni
@@ -237,19 +241,19 @@ Ogni iscrizione effettuata in conformità dell’articolo 9 o in conformità del
 
 ###### Art. 9<sup>quater</sup> Ufficio comune a più Stati contraenti
 
-1) Se più Stati contraenti convengono di realizzare l’unificazione delle loro leggi nazionali in materia di marchi, essi potranno notificare al Direttore generale
+1) Se più Stati contraenti convengono di realizzare l’unificazione delle loro leggi nazionali in materia di marchi, essi potranno notificare al Direttore generale:
 
-- i) che un Ufficio comune si sostituirà all’Ufficio nazionale di ciascuno di loro, e
+- i) che un Ufficio comune si sostituirà all’Ufficio nazionale di ciascuno di loro; e
 - ii) che l’insieme dei loro territori rispettivi dovrà essere considerato come un solo Stato per l’applicazione totale o parziale delle disposizioni precedenti il presente articolo come pure delle disposizioni degli articoli 9<sup>quinquies</sup> e 9<sup>sexies</sup>.
 
 2) Questa notificazione avrà effetto soltanto tre mesi dopo la data della comunicazione che ne sarà data dal Direttore generale alle altre parti contraenti.
 
 ###### Art. 9<sup>quinquies</sup> Trasformazione di una registrazione internazionale in domande nazionali o regionali
 
-Quando, nel caso in cui la registrazione internazionale sia radiata dietro richiesta dell’Ufficio d’origine in virtù dell’articolo 6.4), per ciò che concerne la totalità o parte dei prodotti e servizi elencati nella suddetta registrazione, la persona che era il titolare della registrazione deposita una domanda di registrazione dello stesso marchio presso l’Ufficio di una delle parti contraenti sul cui territorio la registrazione internazionale aveva validità, tale domanda sarà trattata come se essa fosse stata depositata alla data della registrazione internazionale in conformità dell’articolo 3.4) o alla data di iscrizione dell’estensione territoriale in conformità dell’articolo 3<sup>ter</sup>.2) e, nel caso in cui la registrazione internazionale beneficiasse di priorità, tale domanda dovrà beneficiare della medesima priorità, a condizione
+Quando, nel caso in cui la registrazione internazionale sia radiata dietro richiesta dell’Ufficio d’origine in virtù dell’articolo 6.4), per ciò che concerne la totalità o parte dei prodotti e servizi elencati nella suddetta registrazione, la persona che era il titolare della registrazione deposita una domanda di registrazione dello stesso marchio presso l’Ufficio di una delle parti contraenti sul cui territorio la registrazione internazionale aveva validità, tale domanda sarà trattata come se essa fosse stata depositata alla data della registrazione internazionale in conformità dell’articolo 3.4) o alla data di iscrizione dell’estensione territoriale in conformità dell’articolo 3<sup>ter</sup>.2) e, nel caso in cui la registrazione internazionale beneficiasse di priorità, tale domanda dovrà beneficiare della medesima priorità, a condizione:
 
-- i) che la suddetta domanda sia depositata entro i tre mesi a decorrere dalla data in cui la registrazione internazionale è stata radiata,
-- ii) che i prodotti e servizi elencati nella domanda siano effettivamente coperti dalla lista dei prodotti e servizi iscritti nella registrazione internazionale per ciò che concerne la parte contraente interessata, e
+- i) che la suddetta domanda sia depositata entro i tre mesi a decorrere dalla data in cui la registrazione internazionale è stata radiata;
+- ii) che i prodotti e servizi elencati nella domanda siano effettivamente coperti dalla lista dei prodotti e servizi iscritti nella registrazione internazionale per ciò che concerne la parte contraente interessata; e
 - iii) che tale domanda sia conforme a tutte le prescrizioni della legislazione applicabile, comprese quelle che si riferiscono alle tasse.
 
 ###### Art. 9<sup>sexies</sup>[^9] Relazioni fra gli Stati partecipi sia del presente Protocollo sia dell’Accordo di Madrid (Stoccolma)
@@ -330,8 +334,8 @@ Per ciò che concerne le parti contraenti, le finanze dell’Unione sono regolat
 4) La facoltà di denuncia prevista nel presente articolo non potrà essere esercitata da una parte contraente prima dello scadere di un periodo di cinque anni a contare dalla data in cui il presente Protocollo è entrato in vigore nei confronti di tale parte contraente.
 
 - 5) a) Quando un marchio è oggetto di una registrazione internazionale che ha validità, nello Stato o nell’organizzazione intergovernativa che denuncia il presente Protocollo, alla data in cui la denuncia diventa effettiva, il titolare di tale registrazione può depositare, presso l’Ufficio di detto Stato o di detta organizzazione, una domanda di registrazione del medesimo marchio, la quale sarà trattata come se fosse stata depositata alla data della registrazione internazionale in conformità dell’articolo 3.4) o alla data di iscrizione dell’estensione territoriale in conformità dell’articolo 3<sup>ter</sup>.2) e, se la registrazione beneficiasse di priorità, tale domanda beneficerà della medesima priorità, a condizione
-  - i) che la suddetta domanda sia depositata entro due anni a contare dalla data in cui la denuncia è diventata effettiva,
-  - ii) che i prodotti e servizi elencati nella domanda siano effettivamente coperti dall’elenco dei prodotti e servizi iscritti nella registrazione internazionale nei confronti dello Stato o dell’organizzazione intergovernativa che ha denunciato il presente Protocollo e
+  - i) che la suddetta domanda sia depositata entro due anni a contare dalla data in cui la denuncia è diventata effettiva;
+  - ii) che i prodotti e servizi elencati nella domanda siano effettivamente coperti dall’elenco dei prodotti e servizi iscritti nella registrazione internazionale nei confronti dello Stato o dell’organizzazione intergovernativa che ha denunciato il presente Protocollo; e
   - iii) che la suddetta domanda sia conforme a tutti i requisiti della legislazione applicabile, compresi quelli relativi alle tasse.
 - b) Le disposizioni del punto a) si applicano anche nei riguardi di qualsiasi marchio che faccia oggetto di una registrazione internazionale la quale sia in vigore, in parti contraenti diverse dallo Stato o dall’organizzazione intergovernativa che denuncia il presente Protocollo, alla data in cui la denuncia diventa effettiva, e il cui titolare, a causa della denuncia, non è più abilitato a depositare domande internazionali in conformità dell’articolo 2.1).
 
@@ -350,7 +354,7 @@ Per ciò che concerne le parti contraenti, le finanze dell’Unione sono regolat
 
 (Seguono le firme)
 
-Campo d’applicazione il 26 febbraio 2025
+Campo d’applicazione il 7 ottobre 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -358,6 +362,7 @@ Campo d’applicazione il 26 febbraio 2025
 | Albania | 30 aprile | 2003 A | 30 luglio | 2003 |
 | Algeria* | 31 luglio | 2015 A | 31 ottobre | 2015 |
 | Antigua e Barbuda* | 17 dicembre | 1999 A | 17 marzo | 2000 |
+| Arabia Saudita* | 8 luglio | 2026 A | 8 ottobre | 2026 |
 | Armenia* | 19 luglio | 2000 A | 19 ottobre | 2000 |
 | Australia* | 11 aprile | 2001 A | 11 luglio | 2001 |
 | Austria | 13 gennaio | 1999 | 13 aprile | 1999 |
@@ -401,6 +406,7 @@ Campo d’applicazione il 26 febbraio 2025
 | Giamaica* | 27 dicembre | 2021 A | 27 marzo | 2022 |
 | Giappone* | 14 dicembre | 1999 A | 14 marzo | 2000 |
 | Grecia* | 10 maggio | 2000 A | 10 agosto | 2000 |
+| Grenada* | 15 dicembre | 2025 A | 15 marzo | 2026 |
 | India* | 8 aprile | 2013 A | 8 luglio | 2013 |
 | Indonesia* | 2 ottobre | 2017 A | 2 gennaio | 2018 |
 | Iran | 25 settembre | 2003 A | 25 dicembre | 2003 |
@@ -408,7 +414,7 @@ Campo d’applicazione il 26 febbraio 2025
 | Islanda* | 15 gennaio | 1997 A | 15 aprile | 1997 |
 | Israele* | 31 maggio | 2010 A | 1° settembre | 2010 |
 | Italia* | 17 gennaio | 2000 | 17 aprile | 2000 |
-| Kazakistan | 8 settembre | 2010 A | 8 dicembre | 2010 |
+| Kazakistan* | 8 settembre | 2010 A | 8 dicembre | 2010 |
 | Kenya* | 26 marzo | 1998 A | 26 giugno | 1998 |
 | Kirghizistan* | 17 marzo | 2004 A | 17 giugno | 2004 |
 | Laos* | 7 dicembre | 2015 A | 7 marzo | 2016 |
@@ -421,7 +427,7 @@ Campo d’applicazione il 26 febbraio 2025
 | Macedonia del Nord | 30 maggio | 2002 A | 30 agosto | 2002 |
 | Madagascar* | 28 gennaio | 2008 A | 28 aprile | 2008 |
 | Malawi* | 25 settembre | 2018 A | 25 dicembre | 2018 |
-| Malaysia* <sup>a</sup> | 27 settembre | 2019 A | 27 dicembre | 2019 |
+| Malaysia* | 27 settembre | 2019 A | 27 dicembre | 2019 |
 | Marocco* | 8 luglio | 1999 | 8 ottobre | 1999 |
 | Maurizio* | 6 febbraio | 2023 A | 6 maggio | 2023 |
 | Messico* | 19 novembre | 2012 A | 19 febbraio | 2013 |
@@ -445,8 +451,9 @@ Campo d’applicazione il 26 febbraio 2025
 | Qatar* | 3 maggio | 2024 A | 3 agosto | 2024 |
 | Regno Unito* | 6 aprile | 1995 | 1° dicembre | 1995 |
 | Gibilterra | 1° ottobre | 2020 | 1° gennaio | 2021 |
-| Guernesey* | 1° ottobre | 2020 | 1° ottobre | 2021 |
+| Guernsey* | 1° ottobre | 2020 | 1° gennaio | 2021 |
 | Isola di Man* | 6 aprile | 1995 | 1° dicembre | 1995 |
+| Jersey* | 12 maggio | 2026 | 1° agosto | 2026 |
 | Romania | 28 aprile | 1998 | 28 luglio | 1998 |
 | Ruanda | 17 maggio | 2013 A | 17 agosto | 2013 |
 | Russia | 10 marzo | 1997 | 10 giugno | 1997 |
@@ -477,7 +484,7 @@ Campo d’applicazione il 26 febbraio 2025
 | Vietnam* | 11 aprile | 2006 A | 11 luglio | 2006 |
 | Zambia* | 15 agosto | 2001 A | 15 novembre | 2001 |
 | Zimbabwe* | 11 dicembre | 2014 A | 11 marzo | 2015 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int/treaties/fr/registration/<br>madrid_protocol/index.html oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Non applicabile alla Regione amministrativa speciale di Hong Kong e alla Regione amministrativa speciale di Macao.<sup>b</sup> Applicabile ai dipartimenti e territori d’oltremare.<sup>c</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): <br> www.wipo.int/treaties/fr/registration/ madrid_protocol/index.html oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Non applicabile alla Regione amministrativa speciale di Hong Kong e alla Regione amministrativa speciale di Macao.<sup>b</sup> Applicabile ai dipartimenti e territori d’oltremare.<sup>c</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -487,7 +494,7 @@ In conformità dell’articolo 5.2) d) del protocollo di Madrid (1989) la Svizze
 
 Conformemente all’articolo 8.7) a) la Svizzera dichiara che, per quanto concerne ogni registrazione internazionale in cui essa é menzionata in conformità dell’articolo 3<sup>ter</sup>come pure per ciò che concerne la rinnovazione di tale registrazione internazionale, essa intende percepire, invece di una parte dei proventi ricavati dagli emolumenti suppletivi e da quelli complementari, una tassa individuale.
 
-[^1]: RU 1997 2350; FF 1996 II 1273 Art. 1 cpv. 1 lett. a del DAF del 1° ott. 1996 (RU 1997 2283).
+[^1]: Art. 1 cpv. 1 lett. a del DAF del 1° ott. 1996 (RU 1997 2283).
 [^2]: RS 0.232.112.3
 [^3]: RS 0.232.112.21
 [^4]: RS 0.232.112.9

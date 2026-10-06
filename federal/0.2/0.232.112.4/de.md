@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protokoll vom 27. Juni 1989 zum Madrider Abkommen über die internationale Registrierung von Marken"
 lang: "de"
-version: "2025-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20250226/de/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20250226-de-xml.xml"
+version: "2026-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20261007/de/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20261007-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll <br>zum Madrider Abkommen über die <br>internationale Registrierung v
 
 Abgeschlossen in Madrid am 27. Juni 1989 <br>Von der Bundesversammlung genehmigt am 1. Oktober 1996[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Februar 1997 <br>In Kraft getreten für die Schweiz am 1. Mai 1997
 
-(Stand am 26. Februar 2025)
+(Stand am 7. Oktober 2026)
 
 # Verzeichnis der Artikel des Protokolls
 
@@ -357,7 +357,7 @@ Soweit die Vertragsparteien betroffen sind, werden die Finanzen des Verbands nac
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 26. Februar 2025
+Geltungsbereich am 7. Oktober 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -394,6 +394,7 @@ Geltungsbereich am 26. Februar 2025
 | Gambia* | 18. September | 2015 B | 18. Dezember | 2015 |
 | Georgien* | 20. Mai | 1998 B | 20. August | 1998 |
 | Ghana* | 16. Juni | 2008 B | 16. September | 2008 |
+| Grenada* | 15. Dezember | 2025 B | 15. März | 2026 |
 | Griechenland* | 10. Mai | 2000 B | 10. August | 2000 |
 | Indien* | 8. April | 2013 B | 8. Juli | 2013 |
 | Indonesien* | 2. Oktober | 2017 B | 2. Januar | 2018 |
@@ -407,7 +408,7 @@ Geltungsbereich am 26. Februar 2025
 | Kambodscha* | 5. März | 2015 B | 5. Juni | 2015 |
 | Kanada* | 17. März | 2019 B | 17. Juni | 2019 |
 | Kap Verde* | 6. April | 2022 B | 6. Juli | 2022 |
-| Kasachstan | 8. September | 2010 B | 8. Dezember | 2010 |
+| Kasachstan* | 8. September | 2010 B | 8. Dezember | 2010 |
 | Katar* | 3. Mai | 2024 B | 3. August | 2024 |
 | Kenia* | 26. März | 1998 B | 26. Juni | 1998 |
 | Kolumbien* | 29. Mai | 2012 B | 29. August | 2012 |
@@ -455,6 +456,7 @@ Geltungsbereich am 26. Februar 2025
 | Samoa* | 4. Dezember | 2018 B | 4. März | 2019 |
 | San Marino* | 12. Juni | 2007 B | 12. September | 2007 |
 | São Tomé und Príncipe | 8. September | 2008 B | 8. Dezember | 2008 |
+| Saudi-Arabien* | 8. Juli | 2026 B | 8. Oktober | 2026 |
 | Schweden* | 30. Dezember | 1994 | 1. Dezember | 1995 |
 | Schweiz* | 1. Februar | 1997 | 1. Mai | 1997 |
 | Serbien | 17. November | 1997 | 17. Februar | 1998 |
@@ -480,11 +482,12 @@ Geltungsbereich am 26. Februar 2025
 | Vereinigte Staaten* | 2. August | 2003 B | 2. November | 2003 |
 | Vereinigtes Königreich* | 6. April | 1995 | 1. Dezember | 1995 |
 | Gibraltar | 1. Oktober | 2020 | 1. Januar | 2021 |
-| Guernsey* | 1. Oktober | 2020 | 1. Oktober | 2021 |
+| Guernsey* | 1. Oktober | 2020 | 1. Januar | 2021 |
 | Insel Man* | 6. April | 1995 | 1. Dezember | 1995 |
+| Jersey* | 12. Mai | 2026 | 1. August | 2026 |
 | Vietnam* | 11. April | 2006 B | 11. Juli | 2006 |
 | Zypern | 4. August | 2003 B | 4. November | 2003 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): www.wipo.int/treaties/fr/registration/madrid_protocol/index.html eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Nicht anwendbar auf die Sonderverwaltungsregionen Hongkong und Macao.<sup>b</sup> Anwendbar auf die Überseedepartemente und -territorien.<sup>c</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum (WIPO): <br> www.wipo.int/treaties/fr/registration/madrid_protocol/index.html eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Nicht anwendbar auf die Sonderverwaltungsregionen Hongkong und Macao.<sup>b</sup> Anwendbar auf die Überseedepartemente und -territorien.<sup>c</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 

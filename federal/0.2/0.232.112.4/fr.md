@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocole du 27 juin 1989 relatif à l'Arrangement de Madrid concernant l'enregistrement international des marques"
 lang: "fr"
-version: "2025-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20250226/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20250226-fr-xml.xml"
+version: "2026-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20261007/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20261007-fr-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 1<sup>er</sup> février 199
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> mai 1997
 
-(État le 26 février 2025)
+(État le 7 octobre 2026)
 
 # Liste des articles du Protocole
 
@@ -358,7 +358,7 @@ En ce qui concerne les parties contractantes, les finances de l’Union sont ré
 
 (Suivent les signatures)
 
-Champ d’application le 26 février 2025
+Champ d’application le 7 octobre 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -367,6 +367,7 @@ Champ d’application le 26 février 2025
 | Algérie* | 31 juillet | 2015 A | 31 octobre | 2015 |
 | Allemagne | 20 décembre | 1995 | 20 mars | 1996 |
 | Antigua-et-Barbuda* | 17 décembre | 1999 A | 17 mars | 2000 |
+| Arabie Saoudite* | 8 juillet | 2026 A | 8 octobre | 2026 |
 | Arménie* | 19 juillet | 2000 A | 19 octobre | 2000 |
 | Australie* | 11 avril | 2001 A | 11 juillet | 2001 |
 | Autriche | 13 janvier | 1999 | 13 avril | 1999 |
@@ -407,6 +408,7 @@ Champ d’application le 26 février 2025
 | Géorgie* | 20 mai | 1998 A | 20 août | 1998 |
 | Ghana* | 16 juin | 2008 A | 16 septembre | 2008 |
 | Grèce* | 10 mai | 2000 A | 10 août | 2000 |
+| Grenade* | 15 décembre | 2025 A | 15 mars | 2026 |
 | Hongrie | 3 juillet | 1997 | 3 octobre | 1997 |
 | Inde* | 8 avril | 2013 A | 8 juillet | 2013 |
 | Indonésie* | 2 octobre | 2017 A | 2 janvier | 2018 |
@@ -417,7 +419,7 @@ Champ d’application le 26 février 2025
 | Italie* | 17 janvier | 2000 | 17 avril | 2000 |
 | Jamaïque* | 27 décembre | 2021 A | 27 mars | 2022 |
 | Japon* | 14 décembre | 1999 A | 14 mars | 2000 |
-| Kazakhstan | 8 septembre | 2010 A | 8 décembre | 2010 |
+| Kazakhstan* | 8 septembre | 2010 A | 8 décembre | 2010 |
 | Kenya* | 26 mars | 1998 A | 26 juin | 1998 |
 | Kirghizistan* | 17 mars | 2004 A | 17 juin | 2004 |
 | Laos* | 7 décembre | 2015 A | 7 mars | 2016 |
@@ -455,11 +457,12 @@ Champ d’application le 26 février 2025
 | Portugal | 20 décembre | 1996 | 20 mars | 1997 |
 | Qatar* | 3 mai | 2024 A | 3 août | 2024 |
 | République tchèque | 25 juin | 1996 A | 25 septembre | 1996 |
-| Roumanie | 28 avril | 1998 | 28 juillet | 1998 |
+| Roumanie0.hhhhh | 28 avril | 1998 | 28 juillet | 1998 |
 | Royaume-Uni* | 6 avril | 1995 | 1<sup>er</sup> décembre | 1995 |
 | Gibraltar | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
-| Guernesey* | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> octobre | 2021 |
+| Guernesey* | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Île de Man* | 6 avril | 1995 | 1<sup>er</sup> décembre | 1995 |
+| Jersey* | 12 mai | 2026 | 1<sup>er</sup> août | 2026 |
 | Russie | 10 mars | 1997 | 10 juin | 1997 |
 | Rwanda | 17 mai | 2013 A | 17 août | 2013 |
 | Saint-Marin* | 12 juin | 2007 A | 12 septembre | 2007 |
