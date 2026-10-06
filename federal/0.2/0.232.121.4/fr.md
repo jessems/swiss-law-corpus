@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Acte de Genève du 2 juillet 1999 de l'Arrangement de La Haye concernant l'enregistrement international des dessins et modèles industriels"
 lang: "fr"
-version: "2024-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20240821/fr/xml/fedlex-data-admin-ch-eli-cc-2004-98-20240821-fr-xml-2.xml"
+version: "2026-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20261007/fr/xml/fedlex-data-admin-ch-eli-cc-2004-98-20261007-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 11 septembre 2002
 
 Entré en vigueur pour la Suisse le 23 décembre 2003
 
-(État le 21 août 2024)
+(État le 7 octobre 2026)
 
 # Dispositions liminaires
 
@@ -533,12 +533,13 @@ Le Directeur général est le dépositaire du présent Acte.
 
 (Suivent les signatures)
 
-Champ d’application le 21 août 2024
+Champ d’application le 7 octobre 2026
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 19 février | 2007 A | 19 mai | 2007 |
 | Allemagne | 13 novembre | 2009 | 13 février | 2010 |
+| Arabie Saoudite | 7 janvier | 2025 A | 7 avril | 2025 |
 | Arménie | 13 avril | 2007 A | 13 juillet | 2007 |
 | Azerbaïdjan | 8 septembre | 2010 A | 8 décembre | 2010 |
 | Bélarus | 19 avril | 2021 A | 19 juillet | 2021 |
@@ -559,6 +560,7 @@ Champ d’application le 21 août 2024
 | [tab] Groenland | 11 octobre | 2010 | 11 janvier | 2011 |
 | Îles Féroé | 13 janvier | 2016 | 13 avril | 2016 |
 | Égypte | 27 mai | 2004 A | 27 août | 2004 |
+| El Salvador | 7 juillet | 2026 A | 10 juillet | 2026 |
 | Espagne* | 23 septembre | 2003 | 23 décembre | 2003 |
 | Estonie | 21 mars | 2002 | 23 décembre | 2003 |
 | États-Unis | 13 février | 2015 | 13 mai | 2015 |
@@ -575,6 +577,7 @@ Champ d’application le 21 août 2024
 | Jamaïque | 10 novembre | 2021 A | 10 février | 2022 |
 | Japon | 13 février | 2015 A | 13 mai | 2015 |
 | Kirghizistan | 17 février | 2003 A | 23 décembre | 2003 |
+| Laos | 14 juillet | 2026 A | 14 octobre | 2026 |
 | Lettonie | 26 avril | 2005 | 26 juillet | 2005 |
 | Liechtenstein* | 11 août | 2003 A | 23 décembre | 2003 |
 | Lituanie | 26 juin | 2008 A | 26 septembre | 2008 |
@@ -591,6 +594,8 @@ Champ d’application le 21 août 2024
 | Norvège | 17 mars | 2010 A | 17 juin | 2010 |
 | Oman | 4 décembre | 2008 A | 4 mars | 2009 |
 | Organisation africaine de la <br> propriété intellectuelle (OAPI) | 16 juin | 2008 A | 16 septembre | 2008 |
+| Organisation eurasienne des brevets (OEAB) | 10 juillet | 2026 A | 10 octobre | 2026 |
+| Ouzbékistan | 10 octobre | 2024 A | 10 janvier | 2025 |
 | Pays-Bas* | 18 septembre | 2018 | 18 décembre | 2018 |
 | Pologne | 2 avril | 2009 A | 2 juillet | 2009 |
 | Roumanie | 11 mai | 2001 | 23 décembre | 2003 |
@@ -616,7 +621,7 @@ Champ d’application le 21 août 2024
 | Ukraine | 28 mai | 2002 A | 23 décembre | 2003 |
 | Union européenne (UE) | 24 septembre | 2007 A | 1<sup>er</sup> janvier | 2008 |
 | Vietnam | 30 septembre | 2019 A | 30 décembre | 2019 |
-| <sup>a</sup> L’acte de Genève ne s’applique pas à Hong Kong et Macao.* Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Trouver et découvrir > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Trouver et découvrir > Traités administrés par l’OMPI, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’acte de Genève ne s’applique pas à Hong Kong et Macao. |  |  |  |  |
 
 [^1]: RO 2004 839
 [^2]: RS 0.232.121.2
