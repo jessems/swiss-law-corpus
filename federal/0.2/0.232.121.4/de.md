@@ -4,8 +4,8 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Genfer Akte vom 2. Juli 1999 des Haager Abkommens über die internationale Eintragung gewerblicher Muster und Modelle"
 lang: "de"
-version: "2024-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20240821/de/xml/fedlex-data-admin-ch-eli-cc-2004-98-20240821-de-xml-2.xml"
+version: "2026-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20261007/de/xml/fedlex-data-admin-ch-eli-cc-2004-98-20261007-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. September 2002
 
 In Kraft getreten für die Schweiz am 23. Dezember 2003
 
-(Stand am 21. August 2024)
+(Stand am 7. Oktober 2026)
 
 # Einleitende Bestimmungen
 
@@ -532,10 +532,11 @@ Der Generaldirektor ist Verwahrer dieses Abkommens.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 21. August 2024
+Geltungsbereich am 7. Oktober 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| [tab]Afrikanische Organisation für Geistiges Eigentum (OAPI) | 16. Juni | 2008 B | 16. September | 2008 |
 | Ägypten | 27. Mai | 2004 B | 27. August | 2004 |
 | Albanien | 19. Februar | 2007 B | 19. Mai | 2007 |
 | Armenien | 13. April | 2007 B | 13. Juli | 2007 |
@@ -553,7 +554,9 @@ Geltungsbereich am 21. August 2024
 | Färöer | 13. Januar | 2016 | 13. April | 2016 |
 | Grönland | 11. Oktober | 2010 | 11. Januar | 2011 |
 | Deutschland | 13. November | 2009 | 13. Februar | 2010 |
+| El Salvador | 7. Juli | 2026 B | 10. Juli | 2026 |
 | Estland | 21. März | 2002 | 23. Dezember | 2003 |
+| Eurasische Patentorganisation (EAPO) | 10. Juli | 2026 B | 10. Oktober | 2026 |
 | Europäische Union (EU) | 24. September | 2007 B | 1. Januar | 2008 |
 | Finnland | 1. Februar | 2011 B | 1. Mai | 2011 |
 | Frankreich | 18. Dezember | 2006 | 18. März | 2007 |
@@ -572,6 +575,7 @@ Geltungsbereich am 21. August 2024
 | Korea (Nord-) | 13. Juni | 2016 B | 13. September | 2016 |
 | Korea (Süd-) | 31. März | 2014 B | 1. Juli | 2014 |
 | Kroatien | 12. Januar | 2004 | 12. April | 2004 |
+| Laos | 14. Juli | 2026 B | 14. Oktober | 2026 |
 | Lettland | 26. April | 2005 | 26. Juli | 2005 |
 | Liechtenstein* | 11. August | 2003 B | 23. Dezember | 2003 |
 | Litauen | 26. Juni | 2008 B | 26. September | 2008 |
@@ -588,7 +592,6 @@ Geltungsbereich am 21. August 2024
 | Nordmazedonien | 22. Dezember | 2005 B | 22. März | 2006 |
 | Norwegen | 17. März | 2010 B | 17. Juni | 2010 |
 | Oman | 4. Dezember | 2008 B | 4. März | 2009 |
-| [tab]Organisation africaine de la <br>propriété intellectuelle (OAPI) | 16. Juni | 2008 B | 16. September | 2008 |
 | Polen | 2. April | 2009 B | 2. Juli | 2009 |
 | Ruanda | 31. Mai | 2011 B | 31. August | 2011 |
 | Rumänien | 11. Mai | 2001 | 23. Dezember | 2003 |
@@ -596,6 +599,7 @@ Geltungsbereich am 21. August 2024
 | Samoa | 2. Oktober | 2019 B | 2. Januar | 2020 |
 | San Marino | 26. Oktober | 2018 B | 26. Januar | 2019 |
 | São Tomé und Príncipe | 8. September | 2008 B | 8. Dezember | 2008 |
+| Saudi-Arabien | 7. Januar | 2025 B | 7. April | 2025 |
 | Schweiz | 11. September | 2002 | 23. Dezember | 2003 |
 | Serbien | 9. September | 2009 B | 9. Dezember | 2009 |
 | Singapur | 17. Januar | 2005 B | 17. April | 2005 |
@@ -610,13 +614,14 @@ Geltungsbereich am 21. August 2024
 | Turkmenistan | 16. Dezember | 2015 B | 16. März | 2016 |
 | Ukraine | 28. Mai | 2002 B | 23. Dezember | 2003 |
 | Ungarn | 1. Februar | 2004 | 1. Mai | 2004 |
+| Usbekistan | 10. Oktober | 2024 B | 10. Januar | 2025 |
 | Vereinigtes Königreich | 13. März | 2018 | 13. Juni | 2018 |
 | Guernsey | 23. Dezember | 2020 | 23. März | 2021 |
 | Insel Man | 13. März | 2018 | 13. Juni | 2018 |
 | Vereinigte Staaten | 13. Februar | 2015 | 13. Mai | 2015 |
 | Vietnam | 30. September | 2019 B | 30. Dezember | 2019 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Trouver et decouvrir > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Die Genfer Akte gilt nicht für Hongkong und Macao. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Trouver et decouvrir > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, <br>bezogen werden.<sup>a</sup> Die Genfer Akte gilt nicht für Hongkong und Macao. |  |  |  |  |
 
 [^1]: AS 2004 839
 [^2]: SR 0.232.121.2
