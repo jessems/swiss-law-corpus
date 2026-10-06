@@ -4,14 +4,14 @@ sr: "0.232.121.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/98"
 title: "Atto di Ginevra del 2 luglio 1999 relativo all'Accordo dell'Aja concernente la registrazione internazionale dei disegni e modelli industriali"
 lang: "it"
-version: "2024-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20240821/it/xml/fedlex-data-admin-ch-eli-cc-2004-98-20240821-it-xml-2.xml"
+version: "2026-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/98/20261007/it/xml/fedlex-data-admin-ch-eli-cc-2004-98-20261007-it-xml.xml"
 format: "akn"
 ---
 
 0.232.121.4
 
-<sup></sup>RU **2004** 841; FF **2000** 2432
+RU **2004** 841; FF **2000** 2432
 
 Traduzione
 
@@ -19,7 +19,7 @@ Atto di Ginevra<br>relativo all’Accordo dell’Aja concernente la registrazion
 
 Concluso a Ginevra il 2 luglio 1999<br>Approvato dall’Assemblea federale l’11 giugno 2001[^1]<br>Strumento di ratifica depositato dalla Svizzera l’11 settembre 2002<br>Entrato in vigore per la Svizzera il 23 dicembre 2003
 
-(Stato 21 agosto 2024)
+(Stato 7 ottobre 2026)
 
 # Disposizioni preliminari
 
@@ -529,11 +529,12 @@ Il Direttore generale è il depositario del presente Atto.
 
 (Seguono le firme)
 
-Campo d’applicazione il 21 agosto 2024
+Campo d’applicazione il 7 ottobre 2026
 
 | Stati partecipanti | Ratifica <br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 19 febbraio | 2007 A | 19 maggio | 2007 |
+| Arabia Saudita | 7 gennaio | 2025 A | 7 aprile | 2025 |
 | Armenia | 13 aprile | 2007 A | 13 luglio | 2007 |
 | Azerbaigian | 8 settembre | 2010 A | 8 dicembre | 2010 |
 | Belgio* | 7 giugno | 2013 | 18 dicembre | 2018 |
@@ -554,6 +555,7 @@ Campo d’applicazione il 21 agosto 2024
 | Faeröer, Isole | 13 gennaio | 2016 | 13 aprile | 2016 |
 | Groenlandia | 11 ottobre | 2010 | 11 gennaio | 2011 |
 | Egitto | 27 maggio | 2004 A | 27 agosto | 2004 |
+| El Salvador | 7 luglio | 2026 A | 10 luglio | 2026 |
 | Estonia | 21 marzo | 2002 | 23 dicembre | 2003 |
 | Finlandia | 1° febbraio | 2011 A | 1° maggio | 2011 |
 | Francia |  |  |  |  |
@@ -568,6 +570,7 @@ Campo d’applicazione il 21 agosto 2024
 | Israele | 3 ottobre | 2019 A | 3 gennaio | 2020 |
 | Italia | 14 dicembre | 2023 | 14 marzo | 2024 |
 | Kirghizistan | 17 febbraio | 2003 A | 23 dicembre | 2003 |
+| Laos | 14 luglio | 2026 A | 14 ottobre | 2026 |
 | Lettonia | 26 aprile | 2005 | 26 luglio | 2005 |
 | Liechtenstein* | 11 agosto | 2003 A | 23 dicembre | 2003 |
 | Lituania | 26 giugno | 2008 A | 26 settembre | 2008 |
@@ -583,7 +586,8 @@ Campo d’applicazione il 21 agosto 2024
 | Namibia | 31 marzo | 2004 A | 30 giugno | 2004 |
 | Norvegia | 17 marzo | 2010 A | 17 giugno | 2010 |
 | Oman | 4 dicembre | 2008 A | 4 marzo | 2009 |
-| Organisation africaine de la <br> propriété intellectuelle (OAPI) | 16 giugno | 2008 A | 16 settembre | 2008 |
+| Organizzazione africana della <br> proprietà intellettuale (OAPI) | 16 giugno | 2008 A | 16 settembre | 2008 |
+| Organizzazione euroasiatica<br> dei brevetti (EAPO) | 10 luglio | 2026 A | 10 ottobre | 2026 |
 | Paesi Bassi* | 18 settembre | 2018 | 18 dicembre | 2018 |
 | Polonia | 2 aprile | 2009 A | 2 luglio | 2009 |
 | Regno Unito | 13 marzo | 2018 | 13 giugno | 2018 |
@@ -611,8 +615,9 @@ Campo d’applicazione il 21 agosto 2024
 | Ucraina | 28 maggio | 2002 A | 23 dicembre | 2003 |
 | Ungheria | 1° febbraio | 2004 | 1° maggio | 2004 |
 | Unione europea (UE) | 24 settembre | 2007 A | 1° gennaio | 2008 |
+| Uzbekistan | 10 ottobre | 2024 A | 10 gennaio | 2025 |
 | Vietnam | 30 settembre | 2019 A | 30 dicembre | 2019 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Trouver et découvrir > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. <sup>a</sup> L’Atto di Ginevra non si applica a Hong Kong e Macao. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Trouver et découvrir > Traités administrés par l’OMPI www.wipo.int %3e Français %3e Trouver et découvrir %3e Traités administrés par l’OMPI , oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. <sup>a</sup> L’Atto di Ginevra non si applica a Hong Kong e Macao. |  |  |  |  |
 
 [^1]: RU 2004 839
 [^2]: RS 0.232.121.2
