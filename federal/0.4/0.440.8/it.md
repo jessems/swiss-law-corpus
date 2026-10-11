@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convenzione del 20 ottobre 2005 sulla protezione e la promozione della diversità delle espressioni culturali (con all.)"
 lang: "it"
-version: "2025-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20250320/it/xml/fedlex-data-admin-ch-eli-cc-2008-676-20250320-it-xml.xml"
+version: "2026-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20261012/it/xml/fedlex-data-admin-ch-eli-cc-2008-676-20261012-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sulla protezione e la promozione<br>della diversità delle espres
 
 Conclusa a Parigi il 20 ottobre 2005<br>Approvata dall’Assemblea federale il 20 marzo 2008[^1]<br>Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008<br>Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 20 marzo 2025)
+(Stato 12 ottobre 2026)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura,
 
@@ -258,10 +258,11 @@ Le Parti contraenti s’impegnano a sostenere una cooperazione allo sviluppo sos
   - iii) permettendo il sorgere di mercati locali e regionali duraturi,
   - iv) adottando, per quanto possibile, misure adeguate nei Paesi sviluppati in vista di agevolare l’accesso al loro territorio delle attività, dei beni e dei servizi culturali dei Paesi in via di sviluppo,
   - v) sostenendo il lavoro creativo e facilitando nella misura del possibile la mobilità degli artisti provenienti da Paesi in via di sviluppo,
-  - vi) sostenendo una collaborazione adeguata tra Paesi sviluppati e Paesi in via di sviluppo, segnatamente nel settore musicale e cinematografico,
+  - vi) sostenendo una collaborazione adeguata tra Paesi sviluppati e Paesi in via di sviluppo, segnatamente nel settore musicale e cinematografico;
 - b) rafforzare le capacità mediante lo scambio d’informazioni, di esperienze e di perizie, nonché attraverso la creazione di risorse umane nel settore pubblico e privato dei Paesi in via di sviluppo, segnatamente nell’ambito delle capacità strategiche e gestionali, dell’elaborazione e dell’attuazione di politiche, della promozione e della distribuzione delle espressioni culturali, dello sviluppo di medie, piccole e microimprese, dell’impiego tecnologico nonché dello sviluppo e del trasferimento di competenze;
 - c) trasferire tecnologie e sapere attraverso l’attuazione di misure d’incitamento adeguate, segnatamente nell’ambito delle industrie e imprese culturali;
-- d) garantire un sostegno finanziario mediante
+- d)
+  garantire un sostegno finanziario mediante:
   - i) l’istituzione di un Fondo internazionale per la diversità culturale in conformità all’articolo 18,
   - ii) l’attribuzione di un aiuto pubblico allo sviluppo in base alle esigenze, compresa un’assistenza tecnica volta a stimolare e a sostenere la creatività,
   - iii) altre forme di sostegno economico, quali prestiti con tassi d’interesse contenuti, sussidi e altri meccanismi di finanziamento.
@@ -319,7 +320,9 @@ Le risorse del Fondo sono costituite da:
 
 ###### Art. 20 Relazioni con gli altri strumenti: sostegno reciproco, complementarità e non subordinazione
 
-<sup>1.</sup> Le Parti contraenti riconoscono la necessità di soddisfare in buona fede i loro obblighi in virtù della presente Convenzione e di tutti gli altri trattati di cui sono parte. Senza quindi subordinare la presente Convenzione agli altri trattati,
+<sup>1.</sup>
+
+Le Parti contraenti riconoscono la necessità di soddisfare in buona fede i loro obblighi in virtù della presente Convenzione e di tutti gli altri trattati di cui sono parte. Senza quindi subordinare la presente Convenzione agli altri trattati:
 
 - a) esse promuovono il sostegno reciproco tra la presente Convenzione e gli altri trattati a cui hanno aderito; e
 - b) quando interpretano e applicano gli altri trattati a cui hanno aderito o quando sottoscrivono altri obblighi internazionali, le Parti contraenti tengono conto delle disposizioni pertinenti della presente Convenzione.
@@ -507,7 +510,7 @@ La Commissione di conciliazione adotta le sue decisioni alla maggioranza dei vot
 
 Nel caso di disaccordi riguardanti la competenza della Commissione di conciliazione, spetta alla Commissione stessa decidere in merito.
 
-Campo d’applicazione il 20 marzo 2025
+Campo d’applicazione il 12 ottobre 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -520,10 +523,9 @@ Campo d’applicazione il 20 marzo 2025
 | Arabia Saudita | 22 aprile | 2024 A | 22 luglio | 2024 |
 | Argentina<sup>*</sup> | 7 maggio | 2008 | 7 agosto | 2008 |
 | Armenia | 27 febbraio | 2007 A | 27 maggio | 2007 |
-| Azerbaigian* | 15 febbraio | 2010 A | 15 maggio | 2010 |
 | Australia<sup>*</sup> | 18 settembre | 2009 A | 18 dicembre | 2009 |
 | Austria | 18 dicembre | 2006 | 18 marzo | 2007 |
-| Azerbaigian | 15 febbraio | 2010 A | 15 maggio | 2010 |
+| Azerbaigian* | 15 febbraio | 2010 A | 15 maggio | 2010 |
 | Bahama | 29 dicembre | 2014 | 29 marzo | 2015 |
 | Bangladesh | 31 maggio | 2007 | 31 agosto | 2007 |
 | Barbados | 2 ottobre | 2008 A | 2 gennaio | 2009 |
@@ -534,6 +536,7 @@ Campo d’applicazione il 20 marzo 2025
 | Bolivia | 4 agosto | 2006 | 18 marzo | 2007 |
 | Bosnia ed Erzegovina | 27 gennaio | 2009 | 27 aprile | 2009 |
 | Botswana | 7 gennaio | 2020 A | 7 aprile | 2020 |
+| Bahrein | 1° ottobre | 2025 | 1° gennaio | 2026 |
 | Brasile | 16 gennaio | 2007 | 16 aprile | 2007 |
 | Bulgaria | 18 dicembre | 2006 | 18 marzo | 2007 |
 | Burkina Faso | 15 settembre | 2006 | 18 marzo | 2007 |
@@ -600,6 +603,7 @@ Campo d’applicazione il 20 marzo 2025
 | Laos | 5 novembre | 2007 A | 5 febbraio | 2008 |
 | Lesotho | 18 febbraio | 2010 A | 18 maggio | 2010 |
 | Lettonia | 6 luglio | 2007 A | 6 ottobre | 2007 |
+| Libano | 30 luglio | 2026 | 30 ottobre | 2026 |
 | Lituania | 18 dicembre | 2006 A | 18 marzo | 2007 |
 | Lussemburgo | 18 dicembre | 2006 | 18 marzo | 2007 |
 | Macedonia del Nord | 22 maggio | 2007 | 22 agosto | 2007 |
@@ -641,23 +645,26 @@ Campo d’applicazione il 20 marzo 2025
 | Saint Vincent e Grenadine | 25 settembre | 2009 A | 25 dicembre | 2009 |
 | Samoa | 23 ottobre | 2015 A | 23 gennaio | 2016 |
 | San Marino | 10 dicembre | 2024 A | 10 marzo | 2025 |
+| São Tomé e Príncipe | 3 ottobre | 2024 | 3 ottobre | 2025 |
 | Seicelle | 20 giugno | 2008 A | 20 settembre | 2008 |
 | Senegal | 7 novembre | 2006 | 18 marzo | 2007 |
 | Serbia | 2 luglio | 2009 | 2 ottobre | 2009 |
+| Sierra Leone | 19 giugno | 2025 | 19 settembre | 2025 |
 | Siria | 5 febbraio | 2008 A | 5 maggio | 2008 |
 | Slovacchia | 18 dicembre | 2006 | 18 marzo | 2007 |
 | Slovenia | 18 dicembre | 2006 | 18 marzo | 2007 |
 | Spagna | 18 dicembre | 2006 | 18 marzo | 2007 |
+| Sri Lanka | 1° aprile | 2025 A | 1° luglio | 2025 |
 | Sudafrica | 21 dicembre | 2006 | 21 marzo | 2007 |
 | Sudan | 19 giugno | 2008 | 19 settembre | 2008 |
 | Sudan del Sud | 9 marzo | 2016 A | 9 giugno | 2016 |
 | Svezia | 18 dicembre | 2006 | 18 marzo | 2007 |
 | Svizzera | 16 luglio | 2008 | 16 ottobre | 2008 |
-| São Tomé e Príncipe | 3 ottobre | 2024 | 3 ottobre | 2025 |
 | Tagikistan | 24 ottobre | 2007 | 24 gennaio | 2008 |
 | Tanzania | 18 ottobre | 2011 | 18 gennaio | 2012 |
 | Timor Est | 31 ottobre | 2016 A | 31 gennaio | 2017 |
 | Togo | 5 settembre | 2006 | 18 marzo | 2007 |
+| Tonga | 7 luglio | 2026 | 7 ottobre | 2026 |
 | Trinidad e Tobago | 26 luglio | 2010 | 26 ottobre | 2010 |
 | Tunisia | 15 febbraio | 2007 | 15 maggio | 2007 |
 | Turchia<sup>*</sup> | 2 novembre | 2017 A | 2 febbraio | 2018 |
@@ -670,9 +677,9 @@ Campo d’applicazione il 20 marzo 2025
 | Uzbekistan | 15 novembre | 2019 | 15 febbraio | 2020 |
 | Venezuela | 28 maggio | 2013 | 28 agosto | 2013 |
 | Vietnam<sup>*</sup> | 7 agosto | 2007 | 7 novembre | 2007 |
+| Yemen | 5 giugno | 2024 | 5 settembre | 2024 |
 | Zambia | 11 luglio | 2023 A | 11 ottobre | 2023 |
 | Zimbabwe | 15 maggio | 2008 | 15 agosto | 2008 |
-| Yemen | 5 giugno | 2024 | 5 settembre | 2024 |
 | * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org/fr/legal-affairs/convention-protection-and-promotion-diversity-cultural-expressions?hub=66535 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |  |
 | <sup>a</sup> La Conv. non vale per Tokelau. |  |  |  |  |
 
