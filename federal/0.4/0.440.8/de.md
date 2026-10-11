@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Übereinkommen vom 20. Oktober 2005 über den Schutz und die Förderung der Vielfalt kultureller Ausdrucksformen (mit Anlage)"
 lang: "de"
-version: "2025-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20250320/de/xml/fedlex-data-admin-ch-eli-cc-2008-676-20250320-de-xml.xml"
+version: "2026-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20261012/de/xml/fedlex-data-admin-ch-eli-cc-2008-676-20261012-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2008** 4823; BBl **2007** 7297
 
 Abgeschlossen in Paris am 20. Oktober 2005 <br>Von der Bundesversammlung genehmigt am 20. März 2008[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008 <br>In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 20. März 2025)
+(Stand am 12. Oktober 2026)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen <br>für Erziehung, Wissenschaft und Kultur,
 
@@ -510,7 +510,7 @@ Die Vergleichskommission entscheidet mit der Mehrheit ihrer Mitglieder. Sofern d
 
 Bei Uneinigkeit darüber, ob die Vergleichskommission zuständig ist, entscheidet die Kommission.
 
-Geltungsbereich am 20. März 2025
+Geltungsbereich am 12. Oktober 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -528,6 +528,7 @@ Geltungsbereich am 20. März 2025
 | Äthiopien | 2. September | 2008 | 2. Dezember | 2008 |
 | Australien* | 18. September | 2009 B | 18. Dezember | 2009 |
 | Bahamas | 29. Dezember | 2014 | 29. März | 2015 |
+| Bahrain | 1. Oktober | 2025 | 1. Januar | 2026 |
 | Bangladesch | 31. Mai | 2007 | 31. August | 2007 |
 | Barbados | 2. Oktober | 2008 B | 2. Januar | 2009 |
 | Belarus | 6. September | 2006 | 18. März | 2007 |
@@ -597,6 +598,7 @@ Geltungsbereich am 20. März 2025
 | Laos | 5. November | 2007 B | 5. Februar | 2008 |
 | Lesotho | 18. Februar | 2010 B | 18. Mai | 2010 |
 | Lettland | 6. Juli | 2007 B | 6. Oktober | 2007 |
+| Libanon | 30. Juli | 2026 | 30. Oktober | 2026 |
 | Litauen | 18. Dezember | 2006 B | 18. März | 2007 |
 | Luxemburg | 18. Dezember | 2006 | 18. März | 2007 |
 | Madagaskar | 11. September | 2006 | 18. März | 2007 |
@@ -643,10 +645,12 @@ Geltungsbereich am 20. März 2025
 | Senegal | 7. November | 2006 | 18. März | 2007 |
 | Serbien | 2. Juli | 2009 | 2. Oktober | 2009 |
 | Seychellen | 20. Juni | 2008 B | 20. September | 2008 |
+| Sierra Leone | 19. Juni | 2025 | 19. September | 2025 |
 | Simbabwe | 15. Mai | 2008 | 15. August | 2008 |
 | Slowakei | 18. Dezember | 2006 | 18. März | 2007 |
 | Slowenien | 18. Dezember | 2006 | 18. März | 2007 |
 | Spanien | 18. Dezember | 2006 | 18. März | 2007 |
+| Sri Lanka | 1. April | 2025 B | 1. Juli | 2025 |
 | St. Kitts und Nevis | 26. April | 2016 | 26. Juli | 2016 |
 | St. Lucia | 1. Februar | 2007 | 1. Mai | 2007 |
 | St. Vincent und die Grenadinen | 25. September | 2009 B | 25. Dezember | 2009 |
@@ -658,6 +662,7 @@ Geltungsbereich am 20. März 2025
 | Tansania | 18. Oktober | 2011 | 18. Januar | 2012 |
 | Timor-Leste | 31. Oktober | 2016 A | 31. Januar | 2017 |
 | Togo | 5. September | 2006 | 18. März | 2007 |
+| Tonga | 7. Juli | 2026 | 7. Oktober | 2026 |
 | Trinidad und Tobago | 26. Juli | 2010 | 26. Oktober | 2010 |
 | Tschad | 17. Juni | 2008 | 17. September | 2008 |
 | Tschechische Republik | 12. August | 2010 B | 12. November | 2010 |

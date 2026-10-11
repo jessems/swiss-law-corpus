@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convention du 20 octobre 2005 sur la protection et la promotion de la diversité des expressions culturelles (avec annexe)"
 lang: "fr"
-version: "2025-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20250320/fr/xml/fedlex-data-admin-ch-eli-cc-2008-676-20250320-fr-xml.xml"
+version: "2026-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20261012/fr/xml/fedlex-data-admin-ch-eli-cc-2008-676-20261012-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 16 juillet 2008
 
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(État le 20 mars 2025)
+(État le 12 octobre 2026)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, la science et la culture,
 
@@ -326,7 +326,9 @@ Les ressources du Fonds sont constituées par:
 
 ###### Art. 20 Relations avec les autres instruments: soutien mutuel, complémentarité et non-subordination
 
-<sup>1.</sup> Les Parties reconnaissent qu’elles doivent remplir de bonne foi leurs obligations en vertu de la présente Convention et de tous les autres traités auxquels elles sont parties. Ainsi, sans subordonner cette Convention aux autres traités,
+<sup>1.</sup>
+
+Les Parties reconnaissent qu’elles doivent remplir de bonne foi leurs obligations en vertu de la présente Convention et de tous les autres traités auxquels elles sont parties. Ainsi, sans subordonner cette Convention aux autres traités:
 
 - a) elles encouragent le soutien mutuel entre cette Convention et les autres traités auxquels elles sont parties, et
 - b) lorsqu’elles interprètent et appliquent les autres traités auxquels elles sont parties ou lorsqu’elles souscrivent à d’autres obligations internationales, les Parties prennent en compte les dispositions pertinentes de la présente Convention.
@@ -514,7 +516,7 @@ La Commission de conciliation prend ses décisions à la majorité des voix de s
 
 En cas de désaccord au sujet de la compétence de la Commission de conciliation, celle-ci décide si elle est ou non compétente.
 
-Champ d’application le 20 mars 2025
+Champ d’application le 12 octobre 2026
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -533,6 +535,8 @@ Champ d’application le 20 mars 2025
 | Autriche | 18 décembre | 2006 | 18 mars | 2007 |
 | Azerbaïdjan* | 15 février | 2010 A | 15 mai | 2010 |
 | Bahamas | 29 décembre | 2014 | 29 mars | 2015 |
+| Bahreïn | 1<sup>er</sup> octobre | 2025 | 1<sup>er</sup> janvier | 2026 |
+| 1<sup>er</sup> octobre |  |  |  |  |
 | Bangladesh | 31 mai | 2007 | 31 août | 2007 |
 | Barbade | 2 octobre | 2008 A | 2 janvier | 2009 |
 | Bélarus | 6 septembre | 2006 | 18 mars | 2007 |
@@ -604,6 +608,7 @@ Champ d’application le 20 mars 2025
 | Laos | 5 novembre | 2007 A | 5 février | 2008 |
 | Lesotho | 18 février | 2010 A | 18 mai | 2010 |
 | Lettonie | 6 juillet | 2007 A | 6 octobre | 2007 |
+| Liban | 30 juillet | 2026 | 30 octobre | 2026 |
 | Lituanie | 18 décembre | 2006 A | 18 mars | 2007 |
 | Luxembourg | 18 décembre | 2006 | 18 mars | 2007 |
 | Macédoine du Nord | 22 mai | 2007 | 22 août | 2007 |
@@ -655,10 +660,12 @@ Champ d’application le 20 mars 2025
 | Sénégal | 7 novembre | 2006 | 18 mars | 2007 |
 | Serbie | 2 juillet | 2009 | 2 octobre | 2009 |
 | Seychelles | 20 juin | 2008 A | 20 septembre | 2008 |
+| Sierra Leone | 19 juin | 2025 | 19 septembre | 2025 |
 | Slovaquie | 18 décembre | 2006 | 18 mars | 2007 |
 | Slovénie | 18 décembre | 2006 | 18 mars | 2007 |
 | Soudan | 19 juin | 2008 | 19 septembre | 2008 |
 | Soudan du Sud | 9 mars | 2016 A | 9 juin | 2016 |
+| Sri Lanka | 1<sup>er</sup> avril | 2025 A | 1<sup>er</sup> juillet | 2025 |
 | Suède | 18 décembre | 2006 | 18 mars | 2007 |
 | Suisse | 16 juillet | 2008 | 16 octobre | 2008 |
 | Syrie | 5 février | 2008 A | 5 mai | 2008 |
@@ -667,6 +674,7 @@ Champ d’application le 20 mars 2025
 | Tchad | 17 juin | 2008 | 17 septembre | 2008 |
 | Timor-Leste | 31 octobre | 2016 A | 31 janvier | 2017 |
 | Togo | 5 septembre | 2006 | 18 mars | 2007 |
+| Tonga | 7 juillet | 2026 | 7 octobre | 2026 |
 | Trinité-et-Tobago | 26 juillet | 2010 | 26 octobre | 2010 |
 | Tunisie | 15 février | 2007 | 15 mai | 2007 |
 | Turkménistan | 2 avril | 2021 A | 2 juillet | 2021 |
