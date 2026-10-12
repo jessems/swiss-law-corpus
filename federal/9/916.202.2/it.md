@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/825"
 title: "Ordinanza dell'UFAM concernente le misure fitosanitarie per le foreste (OMF-UFAM)"
 short: "OMF-UFAM"
 lang: "it"
-version: "2026-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/825/20260115/it/xml/fedlex-data-admin-ch-eli-cc-2017-825-20260115-it-xml.xml"
+version: "2026-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/825/20261013/it/xml/fedlex-data-admin-ch-eli-cc-2017-825-20261013-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFAM <br>concernente le misure fitosanitarie per le foreste
 
 (OMF-UFAM)
 
-del 29 novembre 2017 (Stato 15 gennaio 2026)
+del 29 novembre 2017 (Stato 13 ottobre 2026)
 
 L’Ufficio federale dell’ambiente (UFAM),
 
@@ -70,18 +70,21 @@ Salvo disposizioni contrarie negli allegati 2–4, le espressioni qui appresso d
 | Stati terzi | Stati terzi secondo l’art. 2 lett. k OSalV |
 | Introduzione nel territorio della Comunità | Importazione in Svizzera da uno Stato terzo |
 | Zona infestata | Focolaio d’infestazione |
-| b. Espressioni in francese |  |
-| [tab]Union européenne / Union | Suisse |
-| [tab]Commission européenne / <br>Commission | Service phytosanitaire fédéral (SPF) |
-| [tab]États membres | Cantons |
-| [tab]Importation dans l’Union / <br>la Communauté | Importation en provenance d’un État tiers |
-| [tab]Zone contaminée | Foyer d’infestation |
+| b. Espressioni in tedesco |  |
+| Europäische Gemeinschaft / Gemeinschaft | Schweiz |
+| Europäische Union / Union | Schweiz |
+| Europäische Kommission / Kommission | Eidgenössischer Pflanzenschutzdienst (EPSD) |
+| Mitgliedstaaten | Kantone |
+| Einfuhr in das Gebiet der Union / Gemeinschaft | Einfuhr aus einem Drittland <br>in die Schweiz |
+| Befallszone | Befallsherd |
+| Ausrottung | Tilgung |
+| Kahlschlagzone | Fokuszone |
 | c. Espressioni in francese |  |
 | Union européenne / Union | Suisse |
 | Commission européenne / Commission | Service phytosanitaire fédéral (SPF) |
 | États membres | Cantons |
-| Importation dans l’Union / la Communauté | Importation en provenance d’un Pays tiers |
-| Zone contaminée | Foyer de contamination |
+| Importation dans l’Union / la Communauté | Importation en provenance d’un État tiers |
+| Zone contaminée | Foyer d’infestation |
 
 ## 2 Diritto applicabile
 
@@ -178,7 +181,7 @@ Allegato 2a
 
 # Merci per la cui importazione da Stati terzi si applicano condizioni specifiche riconosciute come equivalenti
 
-## 1 e 2 ...
+## 1 e 2 …
 
 ## 3 Legno di quercia (Quercus L.), che ha conservato la superficie rotonda naturale insieme alla corteccia, originario degli Stati Uniti d’America
 
@@ -190,11 +193,9 @@ Per l’importazione di legno di quercia (*Quercus* L.) secondo l’allegato 7 n
 
 Al SFF devono essere comunicati almeno con una settimana di anticipo:
 
-a. la data prevista d’arrivo di una partita destinata all’importazione contenente vegetali di cui al numero 3.1;
-
-b. la quantità dei vegetali importati; e
-
-c. il luogo di sbarco della partita nell’UE.
+- a. la data prevista d’arrivo di una partita destinata all’importazione contenente vegetali di cui al numero 3.1;
+- b. la quantità dei vegetali importati; e
+- c. il luogo di sbarco della partita nell’UE.
 
 ### 3.3 Durata di validità delle condizioni specifiche riconosciute come equivalenti
 
@@ -210,9 +211,9 @@ Allegato 3
 
 # Misure volte a impedire l’introduzione e la diffusione di organismi da quarantena potenziali
 
-## 1 ...
+## 1 …
 
-## 2 ...
+## 2 …
 
 Allegato 4
 
