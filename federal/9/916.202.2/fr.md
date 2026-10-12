@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/825"
 title: "Ordonnance de l'OFEV sur les mesures phytosanitaires au profit de la forêt (OMP-OFEV)"
 short: "OMP-OFEV"
 lang: "fr"
-version: "2026-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/825/20260115/fr/xml/fedlex-data-admin-ch-eli-cc-2017-825-20260115-fr-xml.xml"
+version: "2026-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/825/20261013/fr/xml/fedlex-data-admin-ch-eli-cc-2017-825-20261013-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFEV <br>sur les mesures phytosanitaires au profit de la forê
 
 (OMP-OFEV)
 
-du 29 novembre 2017 (État le 15 janvier 2026)
+du 29 novembre 2017 (État le 13 octobre 2026)
 
 L’Office fédéral de l’environnement (OFEV),
 
