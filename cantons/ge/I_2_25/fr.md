@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 25"
 title: "Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac"
 lang: "fr"
-version: "2026-07-16"
-source: "https://www.lexfind.ch/tolv/261185/fr"
+version: "2026-10-14"
+source: "https://www.lexfind.ch/tolv/262764/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32713"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de b
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 16 juillet 2026
+Dernières modifications au 14 octobre 2026
 
 Loi sur la remise à titre gratuit et
 la vente à l’emporter de boissons
@@ -33,7 +33,8 @@ vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 j
 vu l’ordonnance fédérale sur les denrées alimentaires et les objets usuels, du 16 décembre 2016;
 vu la loi fédérale sur le commerce itinérant, du 23 mars 2001;
 vu l’ordonnance fédérale sur le commerce itinérant, du 4 septembre 2002;
-vu la loi fédérale sur les stupéfiants et les substances psychotropes, du 3 octobre 1951,
+vu la loi fédérale sur les stupéfiants et les substances psychotropes, du 3 octobre 1951;
+vu la loi fédérale sur les produits du tabac et les cigarettes électroniques, du 1 er octobre 2021,(5)
 décrète ce qui suit :
 
 Chapitre I
@@ -42,10 +43,10 @@ Dispositions générales
 
 Art. 1
 Buts
-1 La présente loi a pour buts d’assurer qu’aucun établissement qui lui est soumis ne soit susceptible de troubler
-l’ordre public, en particulier la tranquillité et la santé publiques, du fait de son propriétaire ou de son exploitant,
-ainsi qu’en raison de sa construction, de son aménagement et de son implantation. Elle vise également à
-protéger la santé des mineurs, notamment contre les risques d’addiction.
+1 La présente loi a pour buts d’assurer qu’aucun établissement ou aucune installation qui lui est soumis ne soit
+susceptible de troubler l’ordre public, en particulier la tranquillité et la santé publiques, du fait de son propriétaire
+ou de son exploitant, ainsi qu’en raison de sa construction, de son aménagement et de son implantation. Elle
+vise également à protéger la santé des mineurs, notamment contre les risques d’addiction. (5)
 2 Toute autorisation prévue par la présente loi ne peut être délivrée que si les buts énoncés à l’alinéa 1 sont
 susceptibles d’être atteints.
 Art. 2
@@ -68,11 +69,11 @@ Art. 4
 Définitions
 1 Dans la présente loi, on entend par :
 a) boissons alcooliques : les boissons distillées et/ou fermentées au sens des lettres b et c;
-b) boissons distillées : l’éthanol et les boissons spiritueuses au sens de l’article 1, lettres a à c, de
-l’ordonnance fédérale sur l’alcool, du 15 septembre 2017;
 Source SILGENEVE PUBLIC, 1
 
 rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de ...
+b) boissons distillées : l’éthanol et les boissons spiritueuses au sens de l’article 1, lettres a à c, de
+l’ordonnance fédérale sur l’alcool, du 15 septembre 2017;
 c) boissons fermentées :
 1° les bières, vins, cidres, vins de fruit ou toutes autres boissons dont la teneur en alcool ne dépasse pas
 15% du volume,
@@ -102,7 +103,10 @@ sauf exception prévue par celle-ci ou son règlement d’exécution. Les compé
 la santé sont réservées.
 2 Les données des personnes physiques et morales, nécessaires à la mise en œuvre de la présente loi, peuvent
 être répertoriées et traitées par les autorités compétentes dans une base de données.
-3 Le Conseil d’Etat édicte les dispositions nécessaires à l’application de la présente loi par voie réglementaire.
+3 Les autorités compétentes dans la mise en œuvre et celles participant à l’application de la présente loi et de
+ses dispositions d’exécution collaborent entre elles. Elles se transmettent mutuellement les renseignements et
+les documents en tant que cela est nécessaire à l’accomplissement de leurs tâches.(5)
+4 Le Conseil d’Etat édicte les dispositions nécessaires à l’application de la présente loi par voie réglementaire. (5)
 Art. 6
 
 Interdiction
@@ -118,6 +122,31 @@ Produits du tabac et produits assimilés au tabac
 interdite.
 5 Les cigarettes électroniques à usage unique, communément appelées « puffs », sont interdites à la vente et
 ne peuvent obtenir d’autorisation de la part du service. (a)
+Art. 6A(5)
+
+Appareils automatiques
+Boissons alcooliques
+1 La remise à titre gratuit et la vente de boissons distillées et fermentées au moyen d’un appareil automatique
+ou de tout autre moyen assimilé sont strictement interdites, sous réserve de l’alinéa 2.
+2 Par dérogation à l’alinéa 1, les productrices et producteurs de boissons fermentées domiciliés dans le canton
+peuvent vendre leur propre production, au sens de l’article 4, alinéa 1, lettre c, chiffres 1 et 2, de la présente loi,
+issue de récoltes genevoises, au moyen d’un appareil automatique installé exclusivement sur leur domaine
+agricole. L’installation sur tout ou partie du domaine public est expressément interdite.
+3 Les productrices et producteurs de boissons fermentées domiciliés dans le canton sont soumis aux obligations
+visées aux articles 6, alinéa 3, 12, alinéas 1 et 2, 13, alinéa 1, et 14 de la présente loi.
+Source SILGENEVE PUBLIC, 2
+
+rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de ...
+4 L’exploitation d’un tel appareil est soumise à une annonce préalable auprès du service de la consommation
+
+et des affaires vétérinaires, conformément à l’article 20 de l’ordonnance fédérale sur les denrées alimentaires
+et les objets usuels, du 16 décembre 2016.
+Produits du tabac et produits assimilés au tabac
+5 La remise à titre gratuit et la vente de produits du tabac ou de produits assimilés au tabac au moyen d’un
+appareil automatique sont strictement interdites sur le domaine public.
+6 Les appareils automatiques installés au sein d’un établissement doivent garantir le respect des limites d’âge
+prescrit à l’article 6, alinéa 4, de la présente loi et permettre une surveillance et être munis de l’affichage au
+sens de l’article 16, alinéa 2, de la présente loi.
 Art. 7
 
 Autorisation
@@ -135,14 +164,9 @@ a, en fait et en droit, le pouvoir de diriger, d’engager et de représenter. L
 5 Sa durée est illimitée sous réserve de l’article 9. (3)
 6 L’autorisation réserve expressément les autorisations d’autres départements ou services de l’administration
 prescrites par d’autres textes législatifs ou réglementaires.
-Source SILGENEVE PUBLIC, 2
-
-rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de ...
 Exceptions
-producteurs de boissons fermentées du canton peuvent vendre leur production, issue de récoltes
+7 Les producteurs de boissons fermentées du canton peuvent vendre leur production, issue de récoltes
 genevoises, sans être soumis à l’obtention d’une autorisation. (1)
-7 Les
-
 Art. 8
 
 Conditions de délivrance de l’autorisation
@@ -173,8 +197,14 @@ b) lorsque les conditions de son octroi ne sont plus remplies.
 3 La caducité de l’autorisation portant sur l’une des activités n’entraîne pas la caducité de l’autorisation des
 autres activités. Le cas échéant, elles font l’objet de décisions distinctes.
 Art. 10
+
 Obligations générales
+
+Source SILGENEVE PUBLIC, 3
+
+rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de ...
 1 Les titulaires d’une autorisation prévue par la présente loi sont tenus d’informer sans délai le service de tous
+
 les faits qui peuvent affecter les conditions de l’une ou l’autre des autorisations.
 2 Ils sont tenus de respecter les dispositions de la présente loi et celles de la législation fédérale.
 3 Ils doivent en particulier veiller à ce que le personnel de vente contrôle l’âge des jeunes clients. A cette fin,
@@ -183,30 +213,9 @@ une pièce d’identité peut être exigée.
 l’ordre public tant à l’intérieur du commerce que dans ses environs immédiats.
 5 Si l’ordre est sérieusement troublé ou menacé de l’être, que ce soit à l’intérieur du commerce ou dans ses
 environs immédiats, l’exploitant doit faire appel à la police.
-Art. 11
-Achats-tests
-1 Le service peut effectuer ou organiser des achats-tests afin de vérifier si les prescriptions de la présente loi
-sont respectées.
-2 Les achats-tests portant sur la limite d’âge ne peuvent être effectués par des adolescents et leurs résultats ne
-peuvent être utilisés dans des procédures pénales et administratives que si :
-a) les adolescents enrôlés et les personnes qui détiennent l’autorité parentale sur ceux-ci ont donné leur
-accord écrit quant à leur participation aux achats-tests;
-b) les achats-tests ont été organisés par le service;
-c) il a été examiné que les adolescents enrôlés conviennent pour l’engagement prévu et qu’ils y ont été
-suffisamment préparés;
-d) les adolescents ont rempli leur tâche de manière anonyme et ont été accompagnés par un adulte;
-e) aucune mesure n’a été prise pour dissimuler l’âge des adolescents;
-f) les achats-tests ont été immédiatement protocolés et documentés.
-3 Le Conseil d’Etat règle en particulier :
-a) les modalités concernant l’engagement, l’instruction, l’accompagnement et la protection de la personnalité
-des adolescents participants;
-b) les exigences liées au protocole et à la documentation des achats-tests effectués;
-Source SILGENEVE PUBLIC, 3
-
-rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de ...
-c) la communication des résultats aux établissements concernés;
-d) les exigences de formation auxquelles sont soumis les exploitants ayant enfreint les dispositions de la
-présente loi sur les limites d’âge.
+Art. 11(5) Achats-tests
+Le service peut effectuer ou organiser des achats-tests afin de vérifier si les prescriptions de la présente loi sont
+respectées. Sont réservés les achats-tests portant sur la limite d’âge.
 
 Chapitre II
 
@@ -262,24 +271,25 @@ Emoluments
 1 L’examen des demandes d’autorisation prévues par la présente loi donne lieu à la perception d’un émolument.
 2 Le montant de l’émolument, compris entre 20 francs et 500 francs, est fixé par le règlement d’exécution de la
 présente loi.
+Source SILGENEVE PUBLIC, 4
+
+rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de ...
 3 La limite maximale fixée à l’alinéa 2 est adaptée à l’évolution du coût de la vie, calculée à partir de l’entrée en
+
 vigueur de la présente loi, selon l’indice genevois des prix à la consommation.
 4 Le service est habilité à percevoir les émoluments dès le dépôt de la requête et à différer l’examen de celle-ci
 en cas de non-paiement.
 5 Les émoluments restent acquis ou dus en cas de refus de l’autorisation ou de retrait de la requête.
 
 Chapitre V
-Art. 18
 
 Mesures et sanctions
 
+Art. 18
+
 Mesures administratives
 Défaut d’autorisation
-Source SILGENEVE PUBLIC, 4
-
-rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de ...
 1 Le service intime l’ordre de retirer immédiatement de la vente la marchandise dépourvue de l’autorisation
-
 exigée par l’article 7, alinéas 1 à 6.
 2 A défaut d’exécution de l’injonction, le service procède à la fermeture du commerce.
 Suspension et retrait de l’autorisation
@@ -328,6 +338,9 @@ manque d’organisation de l’entreprise. Dans ce cas, l’amende est d’au mo
 notamment de la gravité de la faute, des antécédents et de leur gravité.
 5 Le service des contraventions est chargé de poursuivre et de juger les contrevenants.
 6 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.
+Source SILGENEVE PUBLIC, 5
+
+rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de ...
 
 Chapitre VI
 
@@ -345,9 +358,6 @@ Dispositions transitoires
 
 1 (3)
 
-Source SILGENEVE PUBLIC, 5
-
-rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de ...
 Autorisations pour la vente à l’emporter de produits du tabac et de produits assimilés au
 tabac
 2 Les autorisations nécessaires à la vente de produits du tabac ou de produits assimilés au tabac au sens de
@@ -379,6 +389,8 @@ Modifications et commentaire :
 4. a. : 6/5 (Arrêts de la chambre
 constitutionnelle de la Cour de justice
 ACST/19-22/2026)
+5. n. : 8°cons., (d. : 5/3 >> 5/4) 5/3, 6A;
+n.t. : 1/1; 11
 a. Ordonnances du TF du 16 juillet 2026
 admettant les requêtes d’effet suspensif
 (ad 6/5) 2C_328/2026, 2C_329/2026,
@@ -403,6 +415,10 @@ vigueur
 29.08.2025
 29.11.2025
 28.04.2026
+
+19.06.2026
+
+14.10.2026
 
 16.07.2026
 
