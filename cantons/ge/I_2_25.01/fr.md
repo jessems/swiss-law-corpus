@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "I 2 25.01"
 title: "Règlement d'exécution de la loi sur la remise à titre gratuit et la vente à l'emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac"
 lang: "fr"
-version: "2021-02-10"
-source: "https://www.lexfind.ch/tolv/218631/fr"
+version: "2026-10-14"
+source: "https://www.lexfind.ch/tolv/262762/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33343"
 format: "pdf"
 ---
 
-rsGE I 2 25.01: Règlement d'exécution de la loi sur la remise à titre gratuit et ...
+rsGE I 2 25.01: Règlement d'exécution de la loi sur la remise à titre gratuit et la vente à ...
 
 Source SILGENEVE PUBLIC
 
-Nouveau règlement
+Dernières modifications au 14 octobre 2026
 
 Règlement d'exécution de la loi
 sur la remise à titre gratuit et la
@@ -73,11 +73,11 @@ Documents nécessaires
 1 Les documents nécessaires à la vérification des conditions fixées à l’article 3, alinéa 1, sont les suivants :
 Conditions personnelles
 a) copie d’une pièce d’identité en cours de validité;
-Source SILGENEVE PUBLIC, 1
-
-rsGE I 2 25.01: Règlement d'exécution de la loi sur la remise à titre gratuit et ...
 b) copie du permis d'établissement ou des documents permettant de vérifier la réalisation des conditions
 prévues à l'article 8, alinéa 1, lettre a, de la loi, lorsque le requérant est un ressortissant étranger;
+Source SILGENEVE PUBLIC, 1
+
+rsGE I 2 25.01: Règlement d'exécution de la loi sur la remise à titre gratuit et la vente à ...
 c) certificat original de capacité civile délivré par l'autorité compétente du canton de domicile datant de moins
 de 3 mois ou, si le requérant ne réside pas en Suisse, tout document équivalent;
 d) extrait original du casier judiciaire suisse datant de moins de 3 mois et, si le requérant ne réside pas en
@@ -115,11 +115,7 @@ Internet, les grandes enseignes, les centres commerciaux et les points de vente 
 d'eau-de-vie, les établissements de l'hôtellerie et de la restauration, y compris les services de la restauration
 dans les aéronefs, trains ou bateaux, les commerces de vin et de spiritueux, les boutiques hors-taxe, les
 pharmacies et les drogueries.
-Art. 6
-Renouvellement de l'autorisation
-1 A l'échéance de la période de validité, l'autorisation pour les points de vente peut être renouvelée sur demande
-aux conditions fixées par les articles 8 de la loi et 3 du présent règlement.
-2 La demande doit être déposée 2 mois avant l'échéance de la période de validité.
+Art. 6(1)
 Art. 7
 Appareils automatiques
 Pour la vente de produits du tabac et de produits assimilés au tabac au moyen d'appareils automatiques de
@@ -140,33 +136,20 @@ cannabis légal ont été valablement annoncés.
 3 Pour les points de vente de boissons alcooliques, il s'assure que les locaux accessibles au public sont équipés
 d'un dispositif permettant de soustraire lesdites boissons à la vue du public et de les mettre sous clé,
 conformément à l'article 12, alinéa 2, de la loi.
+4 Le service peut également procéder par achats-tests au sens des articles 11 de la loi et 9 du présent
+règlement. Sont réservées les compétences du département chargé de la santé, soit pour lui la direction de la
+sécurité sanitaire et de la santé environnementale, pour effectuer ou organiser des achats-tests avec des
+mineurs afin de vérifier si les prescriptions de la loi et du présent règlement sont respectées. (1)
 Source SILGENEVE PUBLIC, 2
 
-rsGE I 2 25.01: Règlement d'exécution de la loi sur la remise à titre gratuit et ...
-4 Le
-
-service peut également procéder par achats-tests au sens des articles 11 de la loi et 9 du présent
-règlement.
+rsGE I 2 25.01: Règlement d'exécution de la loi sur la remise à titre gratuit et la vente à ...
 5 Les autorités de la police cantonale et les agents de police municipale ont les compétences de contrôle visées
+
 aux alinéas 1 et 3. Sur demande du service, ils procèdent, en outre, à des contrôles ciblés.
 Art. 9
 Achats-tests
-1 Le service organise des achats-tests notamment pour vérifier le respect de l’interdiction de la vente de
-boissons alcooliques à l’emporter entre 21 h et 7 h.
-2 Pour les achats-tests effectués par des mineurs âgés de 15 à 17 ans portant sur le respect des limites d’âge
-mentionnées à l'article 6 de la loi, le service collabore avec le département de l’instruction publique, de la
-formation et de la jeunesse, ainsi qu'avec le département chargé de la santé.
-3 Le service et les autorités susmentionnées établissent une directive interdépartementale, laquelle fixe le
-protocole, la documentation relative aux achats-tests, les modalités concernant l’engagement, l’instruction,
-l’accompagnement et la protection de la personnalité des adolescents y participant, ainsi que la protection
-accordée à ces derniers en cas de procédure judiciaire ultérieure. Cette directive règle également la
-communication des résultats des achats-tests.
-4 Le service peut confier la réalisation des achats-tests aux organismes subventionnés œuvrant en matière de
-prévention de l’alcoolisme, du tabagisme et des addictions. Il sollicite le préavis du service du médecin cantonal
-pour la désignation de l'organisme.
-5 Il rapporte en outre au service de la consommation et des affaires vétérinaires toute infraction relative à l’article
-41, alinéa 1, lettre i, de la loi fédérale sur l’alcool, du 21 juin 1932, respectivement aux articles 42 et 43 de
-l’ordonnance fédérale sur les denrées alimentaires et les objets usuels, du 16 décembre 2016.
+Le service organise des achats-tests notamment pour vérifier le respect de l’interdiction de la vente de boissons
+alcooliques à l’emporter entre 21 h et 7 h.
 Art. 10
 Obligation de collaborer
 1 Les personnes physiques et morales dont l'activité est soumise à la loi et au présent règlement sont tenues
@@ -186,14 +169,25 @@ Dispositif de mise sous clé
 Les points de vente de boissons alcooliques doivent être équipés d'un dispositif permettant de satisfaire à
 l'obligation visée à l'article 12, alinéa 2, 1re phrase, de la loi. La vente de boissons alcooliques avant la mise en
 place dudit dispositif est strictement interdite.
+Art. 11A(1) Dispositif de contrôle de l'âge
+1 Les appareils automatiques permettant aux productrices et producteurs de boissons fermentées du canton de
+vendre leur propre production doivent être équipés, avant leur mise en service, d'un dispositif permettant la
+vérification du respect des exigences relatives à l'âge de l'acheteuse ou l’acheteur.
+2 La vente de boissons fermentées issues des propres récoltes des productrices et producteurs du canton avant
+la mise en place d'un dispositif permettant le contrôle de l'âge est strictement interdite.
 
 Chapitre III
 
 Obligations spécifiques pour la vente de produits du tabac et de
 produits assimilés au tabac
 
-Art. 12
-Points de vente de produits finis conditionnés de cannabis légal
+Art. 12(1) Dispositif de contrôle de l'âge
+1 Les appareils automatiques permettant la vente de produits du tabac ou de produits assimilés au tabac doivent
+être équipés, avant leur mise en service, d'un dispositif permettant la vérification du respect des exigences
+relatives à l'âge de l'acheteuse ou acheteur.
+2 La vente de produits du tabac ou de produits assimilés au tabac avant la mise en place d'un dispositif
+permettant le contrôle de l'âge est strictement interdite.
+Art. 12A(1) Points de vente de produits finis conditionnés de cannabis légal
 1 Tout point de vente de produits finis conditionnés de cannabis légal doit être au bénéfice d'une autorisation
 au sens de l'article 7 de la loi et avoir été annoncé conformément à l'article 15 de la loi.
 2 L'annonce doit être faite au moyen de la formule officielle établie par le service, signée par le titulaire de
@@ -213,21 +207,21 @@ Règles générales
 1 Le service peut exiger un paiement anticipé des émoluments.
 2 En cas de non-paiement d’émoluments dus, le service peut percevoir des frais de rappel et de sommation
 avant poursuite de 60 francs au plus.
+3 Le service peut en outre différer l'examen d'une requête ou refuser d'entrer en matière lorsque le demandeur
+est débiteur à son égard d’une créance exigible.
 Source SILGENEVE PUBLIC, 3
 
-rsGE I 2 25.01: Règlement d'exécution de la loi sur la remise à titre gratuit et ...
-3 Le service peut en outre différer l'examen d'une requête ou refuser d'entrer en matière lorsque le demandeur
-
-est débiteur à son égard d’une créance exigible.
+rsGE I 2 25.01: Règlement d'exécution de la loi sur la remise à titre gratuit et la vente à ...
 4 La créance est productive d'intérêts au taux légal. Elle se prescrit par 5 ans à compter de son échéance. La
+
 prescription est interrompue par tout acte de procédure faisant valoir la créance auprès de la personne
 assujettie. Un nouveau délai de prescription commence à courir à partir de l'interruption.
 5 La facture définitive du service est assimilée à un jugement exécutoire au sens de l’article 80 de la loi fédérale
 sur la poursuite pour dettes et la faillite, du 11 avril 1889, et vaut titre de mainlevée définitive.
 Art. 14
 Emoluments
-1 Les émoluments perçus par le service pour l’examen des requêtes en délivrance ou en renouvellement d'une
-autorisation sont les suivants :
+1 Les émoluments perçus par le service pour l’examen des requêtes en délivrance d'une autorisation sont les
+suivants :(1)
 a) vente à l'emporter de boissons alcooliques
 250 fr.
 b) vente de produits du tabac et de produits assimilés au
@@ -287,6 +281,8 @@ I 2 25.01 R d'exécution de la loi sur la
 remise à titre gratuit et la vente
 à l'emporter de boissons
 alcooliques, de produits du
+tabac et de produits assimilés
+au tabac
 
 Date
 d'adoption
@@ -300,9 +296,14 @@ vigueur
 
 Source SILGENEVE PUBLIC, 4
 
-rsGE I 2 25.01: Règlement d'exécution de la loi sur la remise à titre gratuit et ...
-tabac et de produits assimilés
-au tabac
-Modification : néant
+rsGE I 2 25.01: Règlement d'exécution de la loi sur la remise à titre gratuit et la vente à ...
+Modifications :
+1. n. : 11A, (d. : 12 >> 12A) 12;
+n.t. : 8/4, 14/1 phr. 1;
+a. : 6, 9/2, 9/3, 9/4, 9/5
+
+07.10.2026
+
+14.10.2026
 
 Source SILGENEVE PUBLIC, 5
