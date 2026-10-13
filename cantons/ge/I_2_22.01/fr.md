@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2026-02-27"
-source: "https://www.lexfind.ch/tolv/259254/fr"
+version: "2026-10-14"
+source: "https://www.lexfind.ch/tolv/262773/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 février 2026
+Dernières modifications au 14 octobre 2026
 
 Règlement d'exécution de la loi
 sur la restauration, le débit de
@@ -404,7 +404,7 @@ Source SILGENEVE PUBLIC, 6
 rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
 a) autorisation de mise en service délivrée par la direction de l’inspectorat de la construction, pour les
 établissements ouverts à un large public au sens de l’article 38 du règlement d’application de la loi sur les
-constructions et les installations diverses, du 27 février 1978;(3)
+constructions et les installations diverses, du 27 février 1978; (3)
 b) attestation de conformité établie par un mandataire professionnellement qualifié ou permis d'occuper au
 sens de l’article 7, alinéas 1 à 3, respectivement 4, de la loi sur les constructions et les installations
 diverses, du 14 avril 1988;
@@ -520,7 +520,7 @@ et le divertissement, du 19 mars 2015, et son règlement d’exécution, du 28 o
 n° 1.
 5 Les titulaires d'un certificat fédéral de capacité (ci-après : CFC) délivré dans les métiers de bouche (cuisinier,
 boucher-charcutier, boulanger-pâtissier-confiseur) sont dispensés pour les épreuves concernant la sécurité et
-l’hygiène alimentaires. Ils doivent se présenter à toutes les autres épreuves.(10)
+l’hygiène alimentaires. Ils doivent se présenter à toutes les autres épreuves. (10)
 6 Les titulaires d'un autre CFC ou d'un diplôme de fin d'études délivré par une école suisse sont dispensés de
 tout ou partie des examens, pour autant qu'une dispense leur soit reconnue. (10)
 7 Les titulaires d'un diplôme de fin d'études délivré par une école étrangère sont dispensés de tout ou partie des
@@ -771,7 +771,7 @@ A défaut, il est présumé avoir renoncé à son autorisation d'exploiter.
 a) la maladie ou l’accident entraînant une incapacité de travail d’au moins 3 mois continus, dûment établie
 par un certificat médical;
 b) le déplacement à l’étranger pour une durée d’au moins 3 mois continus.
-11 La requête doit être déposée à la direction (13) au plus tard dans les 15 jours suivant la connaissance du motif
+11 La requête doit être déposée à la direction(13) au plus tard dans les 15 jours suivant la connaissance du motif
 de l’empêchement. Dans des circonstances exceptionnelles, et moyennant une demande dûment motivée, la
 direction(13) peut prolonger de 15 jours le délai précité.
 12 L’autorisation d’exploiter à titre précaire est délivrée par la direction (13) pour une durée maximale d’une année.
@@ -1107,10 +1107,9 @@ Contrôles effectués par la direction(13)
 1 La direction(13) procède à des contrôles réguliers.
 2 Elle s’assure que l’exploitation est dûment autorisée, que les conditions légales et réglementaires, ainsi que
 les conditions d’exploitation, sont respectées par les exploitants.
-3 Pour vérifier le respect des prescriptions en matière de débit de boissons alcooliques, la direction (13) peut
-notamment procéder par achats-tests (art. 31, al. 10, de la loi). Ceux-ci sont organisés conformément à l’article
-9 du règlement d’exécution de la loi sur la remise à titre gratuit et la vente à l’emporter des boissons alcooliques,
-de produits du tabac et de produits assimilés au tabac, du 3 février 2021.(11)
+3 Pour vérifier le respect des prescriptions en matière de débit de boissons alcooliques, le département chargé
+de la santé peut notamment procéder par achats-tests (art. 31, al. 10, de la loi). Ceux-ci sont organisés
+conformément à la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014. (18)
 Source SILGENEVE PUBLIC, 17
 
 rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit de boissons, ...
@@ -1195,7 +1194,7 @@ hockey), flippers, fléchettes, billards de café, baby-foot, jeux de sport (str
 stage) ou assimilés;
 b) dès 14 ans : jeux de type simulateur de tir ou assimilés, bornes arcade-vidéos, jeux à lot.(1)
 7 La loi fédérale sur les jeux de hasard et les maisons de jeu, du 18 décembre 1998, est réservée. (1)
-8 L’exploitant doit désigner, au moyen d'autocollants, les restrictions d’âge d’accès selon les types de jeux. (1)
+8 L’exploitant doit désigner, au moyen d'autocollants, les restrictions d’âge d’accès selon les types de jeux.(1)
 9 Les enfants ayant jusqu’à 2 ans de moins que l’âge de restriction peuvent accéder aux jeux, s’ils sont
 accompagnés d’une personne adulte ayant autorité sur eux.(1)
 Art. 50
@@ -1285,7 +1284,7 @@ c) une animation musicale est programmée;
 d) des débits de boissons alcooliques sont prévus lors de l’événement.
 2 Pour que l’autorisation d’exploiter puisse être délivrée par la direction (13), l’organisateur doit produire dans le
 délai prévu à l’article 53, alinéa 2, du présent règlement un concept de prévention, préalablement validé par le
-service du médecin cantonal. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée.(1)
+service du médecin cantonal. Le concept de prévention est une condition d’octroi de l’autorisation sollicitée. (1)
 3 La demande de validation doit parvenir au service du médecin cantonal 60 jours au moins avant la date prévue
 de l’événement.
 4 Pour établir son concept de prévention, l’organisateur peut se baser sur la documentation mise à sa disposition
@@ -1592,7 +1591,7 @@ Modifications du 16 décembre 2020
 peuvent faire valoir dans un délai de 6 sessions consécutives, à compter du 1 er janvier 2021.(10)
 7 Les candidats ayant obtenu la note minimale de 4 aux épreuves couvrant l'ensemble d'un thème au sens de
 l'article 24, alinéa 1, du présent règlement peuvent obtenir une équivalence pour le thème en question. Les
-autres notes obtenues supérieures à 4 qui ne couvrent que partiellement un thème sont caduques.(10)
+autres notes obtenues supérieures à 4 qui ne couvrent que partiellement un thème sont caduques. (10)
 8 Seules les dispenses permettant de couvrir l'ensemble d'un thème peuvent être prises en considération. Les
 dispenses délivrées avant le 1er janvier 2021 ne remplissant pas cette condition sont caduques. (10)
 
@@ -1698,6 +1697,7 @@ phr. 1, 33/6, 33/7, 33/8, 33/12, 33/15,
 15. n.t. : 45/9
 16. n. : 7A
 17. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+18. n.t. : 46/3
 
 03.09.2019
 
@@ -1719,10 +1719,12 @@ phr. 1, 33/6, 33/7, 33/8, 33/12, 33/15,
 14.05.2025
 21.01.2026
 27.02.2026
+07.10.2026
 
 01.01.2025
 21.05.2025
 28.01.2026
 27.02.2026
+14.10.2026
 
 Source SILGENEVE PUBLIC, 25
