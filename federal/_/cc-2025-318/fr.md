@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/318"
 title: "Ordonnance du 30 avril 2025 sur la statistique fédérale (OStatF)"
 short: "OStatF"
 lang: "fr"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/318/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2025-318-20250601-fr-xml-8.xml"
+version: "2026-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/318/20261015/fr/xml/fedlex-data-admin-ch-eli-cc-2025-318-20261015-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur la statistique fédérale
 
 (OStatF)
 
-du 30 avril 2025 (État le 1<sup>er</sup> juin 2025)
+du 30 avril 2025 (État le 15 octobre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -245,7 +245,7 @@ Ils règlent les droits et les obligations de ces organismes et de ces instituts
 
 <sup>3</sup> L’obligation de garder le secret et le devoir de vigilance des organismes et des instituts de sondage privés sont convenus par contrat.
 
-## Section 4 <br>Préparation et contrôle de la qualité des données collectées (art. 15, al. 3, LSF)
+## Section 4 Préparation et contrôle de la qualité des données collectées (art. 15, al. 3, LSF)
 
 ###### Art. 24
 
@@ -364,12 +364,7 @@ Les organes responsables peuvent mettre, de manière appropriée, les données d
 
 <sup>2</sup> Ils ne peuvent transmettre les données administratives à caractère personnel soumises à une obligation de maintien du secret en vertu d’une loi spéciale et reçues en vertu de l’art. 7, al. 2, ou 10, al. 5, LSF que sous forme entièrement anonymisée.
 
-<sup>3</sup>
-
-Les dispositions suivantes régissent la communication de données individuelles dans le cadre de l’Accord du 26 octobre 2004 entre la Confédération suisse et l’Union européenne relatif à la coopération dans le domaine statistique[^11]:
-
-- a. les dispositions du règlement (CE) n<sup>o</sup> 223/2009[^12];
-- b. les dispositions du règlement (CE) n<sup>o</sup> 557/2013[^13].
+<sup>3</sup> …[^11]
 
 <sup>4</sup> Les organes responsables sont autorisés à communiquer des données de personnes et des données de personnes morales aux partenaires du système de la statistique fédérale (art. 14, al. 3), lorsque ceux-ci en ont besoin pour effectuer des travaux statistiques, à savoir pour plausibiliser des données et pour réaliser des appariements au sens de l’art. 30. Les modalités sont réglées dans un contrat de protection des données.
 
@@ -402,7 +397,7 @@ Le demandeur qui fournit des données tierces à apparier entre elles ou avec de
 
 ###### Art. 40 Publication de bases et de résultats statistiques (art. 18 LSF et art. 10, al. 1 et 4, LMETA)
 
-<sup>1</sup> Les producteurs de statistiques de la Confédération rendent publics les bases statistiques et les principaux résultats statistiques répertoriés dans le portefeuille au sens de l’art. 9 sous forme de données ouvertes conformément à l’art. 14 de l’ordonnance du 2 avril 2025 sur les services numériques et la transformation numérique dans l’administration fédérale[^14].
+<sup>1</sup> Les producteurs de statistiques de la Confédération rendent publics les bases statistiques et les principaux résultats statistiques répertoriés dans le portefeuille au sens de l’art. 9 sous forme de données ouvertes conformément à l’art. 14 de l’ordonnance du 2 avril 2025 sur les services numériques et la transformation numérique dans l’administration fédérale[^12].
 
 <sup>2</sup> Les graphiques et tableaux d’un jeu de données publié conformément aux dispositions de l’al. 1 ne doivent pas être publiés sous une forme lisible par une machine ni dans un format ouvert.
 
@@ -507,8 +502,8 @@ Les numéros de téléphone des personnes qui ne sont pas inscrites dans un annu
 
 Sont abrogées:
 
-- 1. l’ordonnance du 30 juin 1993 concernant l’organisation de la statistique fédérale[^15];
-- 2. l’ordonnance du 30 juin 1993 sur les relevés statistiques[^16].
+- 1. l’ordonnance du 30 juin 1993 concernant l’organisation de la statistique fédérale[^13];
+- 2. l’ordonnance du 30 juin 1993 sur les relevés statistiques[^14].
 
 ###### Art. 48 Modification d’autres actes
 
@@ -524,7 +519,7 @@ Annexe 1
 
 # Liste des collectes par thème
 
-## 00. Registres et autres bases de la production statistique
+## 00. Fondements du système statistique
 
 ### 00.01. Enquête de mise à jour du Registre des entreprises et des établissements
 
@@ -557,7 +552,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | en continu |
 | Milieux participants: | – |
-| Informations supplémentaires: | LHR ordonnance du 21 mai 2008 sur les noms géographiques[^17] |
+| Informations supplémentaires: | LHR ordonnance du 21 mai 2008 sur les noms géographiques[^15] |
 
 ### 00.04. Relevé sur les codes des états et des territoires utilisés dans les statistiques de la Confédération
 
@@ -579,7 +574,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | en continu |
 | Milieux participants: | – |
-| Informations supplémentaires: | art. 1, al. 4, de l’ordonnance du 28 avril 2004 sur l’état civil[^18] |
+| Informations supplémentaires: | art. 1, al. 4, de l’ordonnance du 28 avril 2004 sur l’état civil[^16] |
 
 ## 01. Population
 
@@ -632,7 +627,7 @@ Annexe 1
 
 | Organe responsable: | Office fédéral de la statistique |
 |---|---|
-| Objet: | caractères visés l’art. 6, al. 2, let. a, de la loi du 22 juin 2007 sur le recensement et dans le programme de relevés au sens de l’art. 9 de l’ordonnance du 19 décembre 2008 sur le recensement[^19] |
+| Objet: | caractères visés l’art. 6, al. 2, let. a, de la loi du 22 juin 2007 sur le recensement et dans le programme de relevés au sens de l’art. 9 de l’ordonnance du 19 décembre 2008 sur le recensement[^17] |
 | Type et méthode: | enquête écrite réalisée à l’aide de questionnaires en ligne et papier auprès d’un échantillon représentatif de 200 000 personnes de 15 ans au moins vivant dans un ménage privé; relevés de données administratives et des registres: STATPOP, RegBL, StatBL, REE, caisses de compensation AVS; liste des membres de l’Église catholique-chrétienne |
 | Restriction à la possibilité de densification: | conformément à l’art. 21 de l’ordonnance sur le recensement |
 | Renseignement: | obligatoire |
@@ -668,8 +663,8 @@ Annexe 1
 
 | Organe responsable: | Office fédéral de la statistique |
 |---|---|
-| Objet: | caractères socio-démographiques et économiques, modules thématiques variables d’une enquête à l’autre |
-| Type et méthode: | enquête auprès d’un échantillon de personnes vivant dans un ménage privé, relevés de données administratives et des registres: STATPOP, REE, StatBL, NRS, registres des assurances sociales (CdC, caisses AVS et SECO) et SHS |
+| Objet: | caractères sociodémographiques et économiques, modules thématiques variables d’une enquête à l’autre |
+| Type et méthode: | enquête auprès d’un échantillon de 3000 à 10 000 personnes vivant dans un ménage privé, relevés de données administratives et des registres: STATPOP, REE, StatBL, NRS, registres des assurances sociales (CdC, caisses AVS et SECO) et SHS |
 | Renseignement: | facultatif |
 | Périodicité et date d’exécution: | selon les besoins |
 | Milieux participants: | instituts de sondage |
@@ -679,8 +674,8 @@ Annexe 1
 
 | Organe responsable: | Office fédéral de la statistique |
 |---|---|
-| Objet: | racisme, xénophobie, hostilité à l’égard des musulmans, hostilité à l’égard des Noirs, hostilité à l’égard des juifs, expérience de la discrimination, variables socio-démographiques et économiques |
-| Type et méthode: | enquête auprès d’un échantillon représentatif de 3000 personnes de 15 à 88 ans vivant dans un ménage privé |
+| Objet: | racisme, xénophobie, hostilité à l’égard des musulmans, hostilité à l’égard des Noirs, hostilité à l’égard des juifs, expérience de la discrimination, variables sociodémographiques et socioéconomiques |
+| Type et méthode: | enquête auprès d’un échantillon représentatif de 3000 à 10 000 personnes de 15 à 88 ans vivant dans un ménage privé |
 | Renseignement: | facultatif |
 | Périodicité et date d’exécution: | bisannuelle |
 | Milieux participants: | instituts de sondage |
@@ -690,8 +685,8 @@ Annexe 1
 
 | Organe responsable: | Office fédéral de la statistique |
 |---|---|
-| Objet: | caractères visés à l’art. 6 LHR et dans le programme de relevés au sens de l’art. 9 de l’ordonnance du 19 décembre 2008 sur le recensement; données sélectionnées dans les registres de personnes sur l’état et les mouvements (naissances, décès, changement d’état civil, mouvements migratoires, acquisition de la nationalité suisse, changement de statut de séjour, etc.) de la population résidante permanente suisse et étrangère, de la population résidante non permanente étrangère et de la population résidante au domicile secondaire; données sur les bâtiments et les logements (y. c. coordonnées géographiques) et données sur le travail et le revenu |
-| Type et méthode: | relevé exhaustif de données administratives: registres cantonaux et communaux des habitants, Infostar, SYMIC, système d’information Ordipro, registres des assurances sociales (CdC et SECO), REE, RegBL; StatBL, BEVNAT, SE |
+| Objet: | caractères visés à l’art. 6 LHR et dans le programme de relevés au sens de l’art. 9 de l’ordonnance sur le recensement; données sélectionnées dans les registres de personnes sur l’état et les mouvements (naissances, décès, changement d’état civil, mouvements migratoires, acquisition de la nationalité suisse, changement de statut de séjour, etc.) de la population résidante permanente suisse et étrangère, de la population résidante non permanente étrangère et de la population résidante au domicile secondaire; données sur les bâtiments et les logements (y c. coordonnées géographiques) et données sur le travail et le revenu |
+| Type et méthode: | relevé exhaustif de données administratives: registres cantonaux et communaux des habitants, Infostar, SYMIC, système d’information Ordipro, registres des assurances sociales (CdC et SECO), REE, RegBL; StatBL, BEVNAT, SE, LABB, relevé pour la statistique des bénéficiaires de l’aide sociale, enquête sur la structure des salaires, recensements fédéraux de la population 1990 et 2000 |
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | trimestrielle |
 | Milieux participants: | – |
@@ -708,7 +703,7 @@ Annexe 1
 | Milieux participants: | – |
 | Informations supplémentaires: | loi sur le recensement et ordonnance sur le recensement |
 
-### 01.12. Enquête sur les activités de placement publiques et privées et location de services
+### 01.12. Enquête sur le placement privé et la location de services
 
 | <br>Organe responsable: | Secrétariat d’État à l’économie |
 |---|---|
@@ -717,51 +712,20 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | annuelle |
 | Milieux participants: | cantons |
-| Informations supplémentaires: | loi fédérale du 6 octobre 1989 sur le service de l’emploi et la location de services[^20] |
+| Informations supplémentaires: | loi fédérale du 6 octobre 1989 sur le service de l’emploi et la location de services[^18] |
 
-### 01.13. Relevé pour la statistique sur l’assurance-chômage et l’indemnité en cas d’insolvabilité
+### 01.13. Enquête pour la statistique sur le chômage et les prestations de l’assurance-chômage
 
 | <br>Organe responsable: | Secrétariat d’État à l’économie |
 |---|---|
-| Objet: | finances et montants des prestations de l’assurance-chômage: cotisations, prestations, prêts, fonds de garantie, dépenses administratives; caractéristiques des bénéficiaires de prestations |
-| Type et méthode: | relevé des données administratives auprès des caisses de l’assurance-chômage |
-| Renseignement: | obligatoire |
+| Objet: | chômeurs et demandeurs d’emploi inscrits auprès des offices régionaux de placement, compte tenu de différents critères sociodémographiques; bénéficiaires (personnes physiques et morales) de prestations de l’assurance-chômage selon différents critères sociodémographiques et socio-économiques; places vacantes annoncées aux offices régionaux de placement selon différents critères économiques |
+| Type et méthode: | enquête exhaustive auprès de toutes les personnes inscrites auprès des offices régionaux de placement, relevé exhaustif de données administratives et de registres: systèmes d’information pour l’assurance-chômage et l’analyse des données du marché du travail (OSI-AC), RS, enquête pour la statistique de l’emploi, STATENT, RegBL, REE, répertoire officiel des communes de Suisse |
+| Renseignement: | obligatoire pour les ayants droit de l’assurance-chômage; facultatif pour les autres demandeurs d’emploi obligatoire pour les offres d’emploi concernant des professions soumises à l’obligation d’annonce; facultatif pour les autres professions |
 | Périodicité et date d’exécution: | mensuelle |
-| Milieux participants: | – |
-| Informations supplémentaires: | ordonnance du 26 mai 2021 sur les systèmes d’information AC[^21] |
+| Milieux participants: | offices régionaux de placement, caisses de l’assurance-chômage |
+| Informations supplémentaires: | loi du 25 juin 1982 sur l’assurance-chômage[^19] loi du 6 octobre 1989 sur le service de l’emploi et la location de services[^20] ordonnance du 26 mai 2021 sur les systèmes d’information AC[^21] |
 
-### 01.14. Relevé sur les places vacantes
-
-| <br>Organe responsable: | Secrétariat d’État à l’économie |
-|---|---|
-| Objet: | places vacantes annoncées aux offices du travail |
-| Type et méthode: | relevé partiel des données administratives du système d’information PLASTA |
-| Renseignement: | facultatif |
-| Périodicité et date d’exécution: | mensuelle |
-| Milieux participants: | offices du travail cantonaux et communaux |
-| Informations supplémentaires: | ordonnance sur les systèmes d’information AC |
-
-### 01.15. Relevé sur les chômeurs inscrits et les demandeurs d’emploi non chômeurs
-
-| <br>Organe responsable: | Secrétariat d’État à l’économie |
-|---|---|
-| Objet: | demandeurs d’emploi en fonction de critères socio-économiques |
-| Type et méthode: | relevé exhaustif des données administratives du système d’information PLASTA |
-| Renseignement: | obligatoire pour les ayants droit aux prestations de l’assurance-chômage |
-| Périodicité et date d’exécution: | mensuelle |
-| Milieux participants: | offices du travail cantonaux et communaux |
-| Informations supplémentaires: | ordonnance sur les systèmes d’information AC |
-
-### 01.16. Relevé sur les mesures relatives au marché du travail (MMT)
-
-| <br>Organe responsable: | Secrétariat d’État à l’économie |
-|---|---|
-| Objet: | mesures relatives au marché du travail |
-| Type et méthode: | relevé exhaustif des données administratives du système d’information PLASTA |
-| Renseignement: | obligatoire |
-| Périodicité et date d’exécution: | annuelle; janvier |
-| Milieux participants: | cantons |
-| Informations supplémentaires: | loi du 25 juin 1982 sur l’assurance-chômage[^22] |
+### 01.14. à 01.16. …
 
 ### 01.17. Relevé sur l’activité des commissions d’arbitrage paritaires
 
@@ -772,7 +736,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | semestrielle; fin du semestre |
 | Milieux participants: | directions cantonales de la justice, tribunaux cantonaux de dernière instance |
-| Informations supplémentaires: | ordonnance du 9 mai 1990 sur le bail à loyer et le bail à ferme d’habitations et de locaux commerciaux[^23] |
+| Informations supplémentaires: | ordonnance du 9 mai 1990 sur le bail à loyer et le bail à ferme d’habitations et de locaux commerciaux[^22] |
 
 ## 02. Éducation et sciences
 
@@ -785,7 +749,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | annuelle |
 | Milieux participants: | cantons |
-| Informations supplémentaires: | professions réglementées par la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^24] Les cantons sont responsables de la réalisation de l’enquête sur leur territoire. |
+| Informations supplémentaires: | professions réglementées par la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^23] Les cantons sont responsables de la réalisation de l’enquête sur leur territoire. |
 
 ### 02.02. Relevé sur les examens finals
 
@@ -940,7 +904,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | annuelle, de janvier à mai |
 | Milieux participants: | – |
-| Informations supplémentaires: | ordonnance ARAMIS du 29 novembre 2013[^25] |
+| Informations supplémentaires: | ordonnance ARAMIS du 29 novembre 2013[^24] |
 
 ### 02.16. Enquête sur la recherche et le développement dans les entreprises privées
 
@@ -963,7 +927,7 @@ Annexe 1
 | Type et méthode: | enquête exhaustive auprès des centrales hydroélectriques ayant une puissance aux bornes des alternateurs ou une puissance absorbée par les pompes de 300 kW au minimum |
 | Renseignement: | facultatif |
 | Périodicité et date d’exécution: | annuelle |
-| Informations supplémentaires: | Les données relevées servent, au sens large, à l’exercice de la haute surveillance sur l’utilisation des forces hydrauliques en Suisse et sont conservées en conséquence. Les noms des entreprises, ainsi que les données qui s’y rapportent, sont publiés en vertu de l’art. 29*a* de la loi du 22 décembre 1916 sur les forces hydrauliques[^26]. |
+| Informations supplémentaires: | Les données relevées servent, au sens large, à l’exercice de la haute surveillance sur l’utilisation des forces hydrauliques en Suisse et sont conservées en conséquence. Les noms des entreprises, ainsi que les données qui s’y rapportent, sont publiés en vertu de l’art. 29*a* de la loi du 22 décembre 1916 sur les forces hydrauliques[^25]. |
 
 ### 03.02. Enquête pour la statistique de l’électricité
 
@@ -981,7 +945,7 @@ Annexe 1
 | <br>Organe responsable: | Office fédéral de l’énergie |
 |---|---|
 | Objet: | production, importation et exportation, transformation et consommation d’énergie par agents énergétiques dans les différents secteurs; nombre et puissance des installations de production d’énergie à partir de sources renouvelables et non renouvelables; informations sur les dépenses des consommateurs finaux, autres données économiques dans le domaine énergétique |
-| Type et méthode: | enquête exhaustive et partielle auprès des entreprises d’approvisionnement en énergie, exploitants des installations de production d’énergie, entreprises des secteurs secondaire et tertiaire, ménages et associations spécialisées; relevé auprès des cantons et l’organe d’exécution visé à l’art. 64 de la loi du 30 septembre 2016 sur l’énergie (LEne)[^27] |
+| Type et méthode: | enquête exhaustive et partielle auprès des entreprises d’approvisionnement en énergie, exploitants des installations de production d’énergie, entreprises des secteurs secondaire et tertiaire, ménages et associations spécialisées; relevé auprès des cantons et l’organe d’exécution visé à l’art. 64 de la loi du 30 septembre 2016 sur l’énergie (LEne)[^26] |
 | Renseignement: | obligatoire; facultative pour les ménages privés |
 | Périodicité et date d’exécution: | mensuelle et annuelle (janvier à juin) |
 | Milieux participants: | instituts de sondage, institut et organisation spécialisés mandatés, l’organe d’exécution visé à l’art. 64 LEne |
@@ -989,16 +953,7 @@ Annexe 1
 
 ## 04. Société
 
-### 04.01. Enquête pour la statistique suisse des bibliothèques
-
-| Organe responsable: | Office fédéral de la statistique |
-|---|---|
-| Objet: | informations sur la structure, le mode de fonctionnement et le développement des bibliothèques |
-| Type et méthode: | enquête exhaustive auprès de toutes les bibliothèques accessibles au public |
-| Renseignement: | facultatif |
-| Périodicité et date d’exécution: | annuelle, au printemps |
-| Milieux participants: | cantons |
-| Informations supplémentaires: | – |
+### 04.01. …
 
 ### 04.02. Enquête pour la statistique du film et du cinéma
 
@@ -1009,7 +964,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | en continu (cinémas), au printemps (plateformes VoD), en hiver (production de films suisses) |
 | Milieux participants: | ProCinema |
-| Informations supplémentaires: | loi du 14 décembre 2001 sur le cinéma[^28]; ordonnance du 3 juillet 2002 sur le cinéma[^29] |
+| Informations supplémentaires: | loi du 14 décembre 2001 sur le cinéma[^27]; ordonnance du 3 juillet 2002 sur le cinéma[^28] |
 
 ### 04.03. Enquête pour la statistique suisse des musées
 
@@ -1136,7 +1091,7 @@ Annexe 1
 
 | Organe responsable: | Office fédéral de la statistique |
 |---|---|
-| Objet: | toutes les personnes devant accomplir un travail d’intérêt général au sens de l’art. 79*a* du code pénal[^30]; codes d’identification, caractères socio-démographiques, certaines infractions et durée des peines, données sur le début, la fin et l’interruption du travail |
+| Objet: | toutes les personnes devant accomplir un travail d’intérêt général au sens de l’art. 79*a* du code pénal[^29]; codes d’identification, caractères socio-démographiques, certaines infractions et durée des peines, données sur le début, la fin et l’interruption du travail |
 | Type et méthode: | relevé exhaustif auprès des autorités cantonales d’exécution chargées du travail d’intérêt général |
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | en continu |
@@ -1159,7 +1114,7 @@ Annexe 1
 | Organe responsable: | Office fédéral de la statistique |
 |---|---|
 | Objet: | consultations auprès d’un centre d’aide aux victimes cantonale par année; personnes ayant demandé une indemnisation ou une réparation morale auprès d’une autorité cantonale d’indemnisation; caractères socio-démographiques des victimes et des auteurs, rapport victime-auteur, types d’infractions, types d’aide |
-| Type et méthode: | relevé exhaustif auprès des centres d’aide aux victimes cantonaux au sens de la loi du 23 mars 2007 sur l’aide aux victimes[^31] et des autorités cantonales d’indemnisation |
+| Type et méthode: | relevé exhaustif auprès des centres d’aide aux victimes cantonaux au sens de la loi du 23 mars 2007 sur l’aide aux victimes[^30] et des autorités cantonales d’indemnisation |
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | annuelle, janvier pour la fin de l’année précédente |
 | Milieux participants: | – |
@@ -1174,7 +1129,7 @@ Annexe 1
 | Renseignement: | facultatif |
 | Périodicité et date d’exécution: | tous les 5 ans |
 | Milieux participants: | instituts de sondage |
-| Informations supplémentaires: | Convention d’Istanbul du 11 mai 2011[^32] |
+| Informations supplémentaires: | Convention d’Istanbul du 11 mai 2011[^31] |
 
 ### 04.18. Relevé pour la statistique des examens de performance sportive au recrutement
 
@@ -1185,7 +1140,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | annuelle |
 | Milieux participants: | – |
-| Informations supplémentaires: | ordonnance du 22 novembre 2017 sur les obligations militaires[^33] |
+| Informations supplémentaires: | ordonnance du 22 novembre 2017 sur les obligations militaires[^32] |
 
 ### 04.19. Enquête Sport Suisse
 
@@ -1221,14 +1176,14 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | en continu |
 | Milieux participants: | – |
-| Informations supplémentaires: | 1. L’annonce des causes de décès se fait par voie électronique ou postale par le médecin directement à l’OFS.2. Si le décès est lié à une maladie transmissible à l’homme qui, conformément à l’ordonnance du 29 avril 2015 sur les épidémies[^34], est soumise à l’obligation de déclarer, l’OFS communique à l’OFSP les données lui permettant de remplir sa tâche (conformément à l’art. 61 de la loi du 28 septembre 2012 sur les épidémies [LEp ][^35]). L’OFSP n’a pas le droit de transmettre ces données personnelles à des tiers. Il les détruit après les avoir utilisées.3. Les documents d’enquête peuvent être conservés une fois leur traitement achevé, mais uniquement à des fins de recherche médicale (art. 58 LEp).4. L’OFS peut adresser au médecin compétent les demandes de compléments d’information provenant de services de statistique, de chercheurs ou de centres de recherche si ces derniers en font la demande. |
+| Informations supplémentaires: | 1. L’annonce des causes de décès se fait par voie électronique ou postale par le médecin directement à l’OFS.2. Si le décès est lié à une maladie transmissible à l’homme qui, conformément à l’ordonnance du 29 avril 2015 sur les épidémies[^33], est soumise à l’obligation de déclarer, l’OFS communique à l’OFSP les données lui permettant de remplir sa tâche (conformément à l’art. 61 de la loi du 28 septembre 2012 sur les épidémies [LEp ][^34]). L’OFSP n’a pas le droit de transmettre ces données personnelles à des tiers. Il les détruit après les avoir utilisées.3. Les documents d’enquête peuvent être conservés une fois leur traitement achevé, mais uniquement à des fins de recherche médicale (art. 58 LEp).4. L’OFS peut adresser au médecin compétent les demandes de compléments d’information provenant de services de statistique, de chercheurs ou de centres de recherche si ces derniers en font la demande. |
 
 ### 05.03. Relevé pour la statistique des services de santé
 
 | Organe responsable: | Office fédéral de la statistique |
 |---|---|
 | Objet: | données des fournisseurs de prestations de services de santé concernant: l’activité, le personnel, les patients, les prestations, la facturation, les coûts de revient et les produits selon la comptabilité analytique, les charges et les revenus de la comptabilité financière (y compris salaires et immobilisations), ainsi que les données nécessaires au calcul d’indicateurs de qualité de la prise en charge des patients; données concernant les entreprises et sites d’activités des fournisseurs de prestations; données médicales et socio-démographiques, dates et causes de décès des personnes prises en charge dans le système de santé; données des professionnels de santé |
-| Type et méthode: | Relevé exhaustif de données administratives des fournisseurs de prestations au sens de l’art. 59*a* de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^36] et des art. 30 et 30*a* de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^37]; données administratives des assureurs au sens de l’art. 21 LAMal; données du registres des entreprises et des établissements (REE), des registres des professions de santé (MedReg, PsyReg, GesReg, NAREG), des registres des caisses AVS (CDC)*;* BEVNAT; STATPOP; données de la statistique des causes de décès; données de la statistique nationale sur le cancer; au besoin ces données sont complétées par des informations relevées directement auprès des fournisseurs de prestations. |
+| Type et méthode: | Relevé exhaustif de données administratives des fournisseurs de prestations au sens de l’art. 59*a* de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^35] et des art. 30 et 30*a* de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^36]; données administratives des assureurs au sens de l’art. 21 LAMal; données du registres des entreprises et des établissements (REE), des registres des professions de santé (MedReg, PsyReg, GesReg, NAREG), des registres des caisses AVS (CDC)*;* BEVNAT; STATPOP; données de la statistique des causes de décès; données de la statistique nationale sur le cancer; au besoin ces données sont complétées par des informations relevées directement auprès des fournisseurs de prestations. |
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | annuelle |
 | Milieux participants: | cantons |
@@ -1266,7 +1221,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | annuelle |
 | Milieux participants: | Société suisse de médecine de la reproduction, services des médecins cantonaux (autorités délivrant les autorisations) |
-| Informations supplémentaires: | art. 8 et 11, al. 2, de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée[^38] |
+| Informations supplémentaires: | art. 8 et 11, al. 2, de la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée[^37] |
 
 ### 05.07. Enquête pour la statistique des maladies infectieuses
 
@@ -1310,7 +1265,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | en continu, à partir de 2020 |
 | Milieux participants: | personnes et institutions soumises à l’obligation de déclarer les maladies oncologiques |
-| Informations supplémentaires: | art. 3, 4 et 9, al. 3, de la loi fédérale du 18 mars 2016 sur l’enregistrement des maladies oncologiques (LEMO)[^39] Transmission régulière aux registres cantonaux des tumeurs et au registre du cancer de l’enfant des données nécessaires à l’enregistrement des cas de maladies oncologiques non déclarés conformément aux art. 11 et 22, al. 2, et 3, LEMO. Les données collectées avant 2020 peuvent faire l’objet de travaux statistiques. |
+| Informations supplémentaires: | art. 3, 4 et 9, al. 3, de la loi fédérale du 18 mars 2016 sur l’enregistrement des maladies oncologiques (LEMO)[^38] Transmission régulière aux registres cantonaux des tumeurs et au registre du cancer de l’enfant des données nécessaires à l’enregistrement des cas de maladies oncologiques non déclarés conformément aux art. 11 et 22, al. 2, et 3, LEMO. Les données collectées avant 2020 peuvent faire l’objet de travaux statistiques. |
 
 ### 05.11. Enquête sur la résistance des agents pathogènes
 
@@ -1332,7 +1287,18 @@ Annexe 1
 | Renseignement: | facultatif |
 | Périodicité et date d’exécution: | quadriennale |
 | Milieux participants: | Addiction Suisse et OMS-Bureau régional de l’Europe (Copenhague) |
-| Informations supplémentaires: | art. 29*c* de la loi du 3 octobre 1951 sur les stupéfiants[^40] |
+| Informations supplémentaires: | art. 29*c* de la loi du 3 octobre 1951 sur les stupéfiants[^39] |
+
+### 05.13. Enquête pour la statistique de la prise en charge et du traitement des addictions en Suisse (act‑info)
+
+| Organe responsable: | Office fédéral de la santé publique |
+|---|---|
+| Objet: | déclarations d’entrée et de sortie; effectif des personnes en traitement pour une addiction; indications sociodémographiques des patients; comportement à risque; substances consommées et problèmes associés; intégration sociale |
+| Type et méthode: | enquête auprès des patients; relevé de données administratives auprès des autorités cantonales compétentes et des institutions pour personnes souffrant d’addiction |
+| Renseignement: | obligatoire pour les relevés dans le domaine des traitements de substitution (traitement agonistes opioïdes et traitement avec prescription d’héroïne) facultatif pour les enquêtes et les relevés dans le cadre du traitement de l’addiction |
+| Périodicité et date d’exécution: | en continu |
+| Milieux participants: | Addiction Suisse |
+| Dispositions particulières: | loi du 3 octobre 1951 sur les stupéfiants[^40] |
 
 ## 06. Mobilité et transports
 
@@ -1425,7 +1391,7 @@ Annexe 1
 | Milieux participants: | mandataires privés |
 | Informations supplémentaires: | – |
 
-### 06.09. Enquête sur le trafic de marchandises par véhicules de utilitaires légers
+### 06.09. Enquête sur le trafic de marchandises par véhicules utilitaires légers
 
 | Organe responsable: | Office fédéral de la statistique |
 |---|---|
@@ -1491,7 +1457,7 @@ Annexe 1
 | Milieux participants: | – |
 | Informations supplémentaires: | – |
 
-## 07. Territoire, environnement, développement durable et indicateurs de la législature
+## 07. Territoire, environnement, développement durable
 
 ### 07.01. Enquête sur les dépenses de protection de l’environnement
 
@@ -1500,7 +1466,7 @@ Annexe 1
 | Objet: | dépenses courantes, investissements, emplois |
 | Type et méthode: | enquête exhaustive auprès des grandes entreprises et échantillon représentatif auprès des PME |
 | Renseignement: | facultatif |
-| Périodicité et date d’exécution: | tous les deux ans |
+| Périodicité et date d’exécution: | tous les quatre ans |
 | Milieux participants: | – |
 | Informations supplémentaires: | – |
 
@@ -1526,12 +1492,12 @@ Annexe 1
 | Milieux participants: | instituts de sondage |
 | Informations supplémentaires: | Les résultats nominatifs de cette enquête sont publiés avec l’accord des milieux interrogés. |
 
-### 07.04. Relevé sur la statistique des déchets
+### 07.04. Relevé pour la statistique des déchets urbains
 
 | <br>Organe responsable: | Office fédéral de l’environnement |
 |---|---|
-| Objet: | les déchets urbains et leur traitement |
-| Type et méthode: | relevé exhaustif auprès des administrations cantonales de protection de l’environnement et des associations des usines d’incinération et de décharges |
+| Objet: | déchets urbains et leur traitement |
+| Type et méthode: | relevé exhaustif auprès des administrations cantonales de protection de l’environnement, des associations professionnelles et des installations d’incinération des déchets urbains |
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | annuelle |
 | Milieux participants: | – |
@@ -1548,27 +1514,27 @@ Annexe 1
 | Milieux participants: | – |
 | Informations supplémentaires: | ordonnance du 22 juin 2005 sur les mouvements de déchets[^44] |
 
-### 07.06. Enquête sur les HFC, PFC, SF6 pour l’inventaire des gaz à effets de serre
+### 07.06. Enquête sur les HFC, PFC, SF<sub>6</sub> et NF<sub>3</sub> pour l’inventaire des émissions de gaz à effets de serre
 
 | Organe responsable: | Office fédéral de l’environnement |
 |---|---|
-| Objet: | émissions d’hydrofluorocarbures partiellement halogénés (HFC), d’hydrocarbures perfluorés (PFC) et d’hexafluorures de soufre (SF<sub>6</sub>) |
-| Type et méthode: | relevé exhaustif auprès des associations professionnelles pour les HFC, PFC, SF<sub>6</sub>; enquête auprès des importateurs, relevé auprès de l’organe d’exécution au sens de l’art. 64 LEne |
+| Objet: | importations et exportations, application, traitement, recharge et élimination, volumes de remplissage, taux de fuite des hydrofluorocarbures partiellement halogénés (HFC), des hydrocarbures perfluorés (PFC), de l’hexafluorure de soufre (SF<sub>6</sub>) et du trifluorure d’azote (NF<sub>3</sub>) |
+| Type et méthode: | enquête exhaustive auprès des importateurs et exportateurs de HFC, PFC, SF<sub>6</sub> et NF<sub>3</sub>; enquête auprès des associations professionnelles, des fabricants et exploitants d’installations et des entreprises de service; relevé de données administratives sur les substances stables dans l’air |
 | Renseignement: | obligatoire |
-| Périodicité et date d’exécution: | annuelle |
+| Périodicité et date d’exécution: | enquête exhaustive et relevé de données administratives chaque année, enquête et relevés partiels tous les deux à cinq ans |
 | Milieux participants: | mandataires privés |
-| Informations supplémentaires: | lignes directrices du Groupe d’experts intergouvernemental sur l’évolution du climat et la Convention-cadre des Nations Unies du 9 mai 1992 sur les changements climatiques[^45] |
+| Informations supplémentaires: | annexe 1.5, ch. 7, de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^45], directives pour l’établissement des inventaires des gaz à effet de serre du Groupe d’experts intergouvernemental sur l’évolution du climat ( *2006 IPCC Guidelines for National Greenhouse Gas Inventories* [^46] et *2019 Refinement to the 2006 IPCC Guidelines* [^47]), de la Convention-cadre des Nations Unies du 9 mai 1992 sur les changements climatiques[^48] et de l’Accord du 12 décembre 2015 sur le climat[^49] |
 
 ### 07.07. Enquête sur les paramètres d’exploitation agricole pour le calcul des émissions d’ammoniac
 
 | Organe responsable: | Office fédéral de l’environnement |
 |---|---|
 | Objet: | aménagement des étables et utilisation des systèmes de stabulation pour différentes catégories d’animaux; affouragement des animaux de rente; durée de pacage; type de stockage; préparation et épandage d’engrais de ferme liquides et solides; quantités d’engrais minéraux utilisés |
-| Type et méthode: | enquête par échantillon représentatif d’exploitations agricoles tirées au sort par l’OFS sur la base du recensement structurel; relevé auprès des cantons et de l’organe d’exécution au sens de l’art. 64 LEne |
+| Type et méthode: | enquête par échantillon représentatif d’exploitations agricoles tirées au sort par l’OFS sur la base du relevé des structures agricoles |
 | Renseignement: | obligatoire |
-| Périodicité et date d’exécution: | en règle générale tous les cinq ans; pendant les années intermédiaires, interpolation des données et utilisation des résultats du recensement des exploitations agricoles (relevé de base et relevé supplémentaire) |
-| Milieux participants: | OFS, Haute école spécialisée bernoise: Haute école des sciences agronomiques, forestières et alimentaires; organe d’exécution au sens de l’art. 64 LEne |
-| Informations supplémentaires: | L’art. 44 de la loi du 7 octobre 1983 sur la protection de l’environnement[^46] oblige la Confédération à procéder à des enquêtes sur les nuisances grevant l’environnement; l’art. 12 de l’ordonnance du 16 décembre 1985 sur la protection de l’air[^47] prévoit une obligation de renseigner pour les exploitants d’installations qui émettent des polluants atmosphériques; l’art. 7 du Protocole de Göteborg du 30 novembre 1999[^48] oblige chaque partie, dont la Suisse, à rendre compte de ses émissions. |
+| Périodicité et date d’exécution: | en règle générale tous les cinq ans; pendant les années intermédiaires, interpolation des données et utilisation des résultats du relevé des structures agricoles |
+| Milieux participants: | OFS, Haute école spécialisée bernoise: Haute école des sciences agronomiques, forestières et alimentaires |
+| Informations supplémentaires: | Art. 44 de la loi du 7 octobre 1983 sur la protection de l’environnement[^50], l’art. 12 de l’ordonnance du 16 décembre 1985 sur la protection de l’air[^51], l’art. 7 du Protocole de Göteborg du 30 novembre 1999[^52] |
 
 ### 07.08. Relevé pour la statistique suisse des zones à bâtir
 
@@ -1579,7 +1545,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | tous les cinq ans, le 1<sup>er</sup> janvier |
 | Milieux participants: | – |
-| Informations supplémentaires: | art. 15 de la loi du 22 juin 1979 sur l’aménagement du territoire[^49] |
+| Informations supplémentaires: | art. 15 de la loi du 22 juin 1979 sur l’aménagement du territoire[^53] |
 
 ### 07.09. Enquête sur les relations de l’homme avec l’espace, le paysage et la nature
 
@@ -1597,11 +1563,11 @@ Annexe 1
 | Organe responsable: | Office fédéral de la statistique |
 |---|---|
 | Objet: | détermination de l’utilisation et de la couverture du sol selon 46 catégories d’utilisation et 27 catégories de couverture pour toute la Suisse |
-| Type et méthode: | relevé sur un réseau de points d’échantillonnage équidistant de 100 m; interprétation assistée par ordinateur de 4,1 millions de points reposant sur des photographies aériennes et des bandes d’images aériennes numériques; d’autres géodonnées de base librement accessibles selon le droit fédéral ou cantonal ainsi que des données satellites et des géodonnées de tiers disponibles sous licence ouverte sont utilisées comme données auxiliaires |
+| Type et méthode: | relevé sur un réseau de points d’échantillonnage équidistant de 100 m; interprétation assistée par ordinateur de 4,1 millions de points reposant sur des photographies aériennes et des bandes d’images aériennes numériques de l’Office fédéral de topographie; d’autres géodonnées de base issues du REE et du RegBL, utilisées comme données auxiliaires |
 | Renseignement: | – |
-| Périodicité et date d’exécution: | tous les six ans |
+| Périodicité et date d’exécution: | tous les neuf ans |
 | Milieux participants: | – |
-| Informations supplémentaires: | loi du 5 octobre 2007 sur la géoinformation[^50] et ordonnance du 21 mai 2008 sur la géoinformation[^51] |
+| Informations supplémentaires: | loi du 5 octobre 2007 sur la géoinformation[^54] et ordonnance du 21 mai 2008 sur la géoinformation[^55] |
 
 ### 07.11. Relevé pour la statistique suisse des surfaces d’assolement
 
@@ -1728,14 +1694,14 @@ Annexe 1
 | Milieux participants: | – |
 | Informations supplémentaires: | – |
 
-### 09.04. Enquête sur la structure des salaires
+### 09.04. Enquête sur la structure des salaires (ESS)
 
 | Organe responsable: | Office fédéral de la statistique |
 |---|---|
 | Objet: | salaires, durée du travail, différentes caractéristiques se rapportant aux personnes salariées et à leur place de travail |
-| Type et méthode: | enquête par sondage représentatif auprès des administrations publiques, entreprises privées et de droit public et autres corporations de droit public; relevé de données administratives: SYMIC, STATPOP |
+| Type et méthode: | enquête par sondage représentatif auprès des administrations publiques, entreprises privées et de droit public et autres corporations de droit public; relevé de données administratives: SYMIC, STATPOP, relevé de la statistique des Suisses de l’étranger, relevé des statistiques des diplômes |
 | Renseignement: | obligatoire |
-| Périodicité et date d’exécution: | bisannuelle; janvier à septembre |
+| Périodicité et date d’exécution: | bisannuelle |
 | Milieux participants: | – |
 | Informations supplémentaires: | – |
 
@@ -1748,7 +1714,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | en continu |
 | Milieux participants: | – |
-| Informations supplémentaires: | 1. Les directives édictées par le service de haute surveillance de surveillance LP de l’OFJ sont applicables.2. Les informations électroniques peuvent être exploitées conformément à l’o rdonnance du DFJP du 9 février 2011 concernant la communication électronique dans le domaine des poursuites [^52] et l’ordonnance FOSC du 15 février 2006[^53]. |
+| Informations supplémentaires: | 1. Les directives édictées par le service de haute surveillance de surveillance LP de l’OFJ sont applicables.2. Les informations électroniques peuvent être exploitées conformément à l’o rdonnance du DFJP du 9 février 2011 concernant la communication électronique dans le domaine des poursuites [^56] et l’ordonnance FOSC du 15 février 2006[^57]. |
 
 ### 09.06. Enquête sur l’indice des prix à la production et à l’importation
 
@@ -1838,16 +1804,16 @@ Annexe 1
 | Milieux participants: | – |
 | Informations supplémentaires: | – |
 
-### 09.14. Enquête pour le recensement des exploitations agricoles
+### 09.14. Relevé des structures agricoles
 
 | Organe responsable: | Office fédéral de la statistique |
 |---|---|
-| Objet: | surface de l’exploitation, effectifs du bétail, emplois et autres données sur la formation, activité lucrative en dehors de l’exploitation, conditions de propriété, diversification au sein de l’exploitation, mécanisation, équipements, irrigation et travail des sols |
-| Type et méthode: | le recensement des exploitations agricoles se compose comme suit:a. relevé structurel:via le système d’information sur la politique agricole de l’Office fédéral de l’agriculture, des données des exploitations agricoles concernées par la mise en œuvre des mesures de politique agricole et de lutte contre les épizooties;via la banque de données sur le trafic des animaux (BDTA) d’Identitas, des données sur les effectifs de bétail bovin, de buffles d’Asie, de bisons et d’équidés, de moutons et de chèvres;b. enquête complémentaire:enquête réalisée auprès de toutes les exploitations agricoles non concernées par la mise en œuvre des mesures de politique agricole et de lutte contre les épizooties;c. enquête supplémentaire:enquête auprès d’un échantillon concernant des caractères non disponibles dans les enquêtes visées aux let. a et b. |
+| Objet: | nombre d’exploitations agricoles, surface agricole utile, effectifs du bétail, emplois |
+| Type et méthode: | relevé de données administratives du système d’information pour les données sur les exploitations, les structures et les contributions (SIPA) de l’Office fédéral de l’agriculture; les exploitations agricoles sont définies par l’OFS. |
 | Renseignement: | obligatoire |
-| Périodicité et date d’exécution: | relevé structurel: les cantons sont tenus de livrer les données nécessaires au plus tard le 31 décembre de chaque année. enquête complémentaire au printemps, tous les trois ans (2022, 2025, 2028 et 2031) enquête supplémentaire en automne, tous les trois ou quatre ans (2020, 2023, 2026, 2030) |
-| Milieux participants: | cantons |
-| Informations supplémentaires: | Les exploitations agricoles sont définies par l’OFS Relevé structurel: les données sont relevées par les cantons dans le cadre de la mise en œuvre des mesures de politique agricole et de lutte contre les épizooties conformément à l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^54]. Enquête complémentaire et enquête supplémentaire: les données sont relevées directement par l’OFS. |
+| Périodicité et date d’exécution: | annuelle, données provisoires en décembre, données définitives en janvier. |
+| Milieux participants: | – |
+| Informations supplémentaires: | ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture[^58] |
 
 ### 09.15. Enquête pour la statistique sur les abattages
 
@@ -1906,13 +1872,13 @@ Annexe 1
 
 ### 09.20. Enquête sur le bois d’industrie
 
-| Organe responsable: | Office fédéral de l’environnement |
+| <br>Organe responsable: | Office fédéral de l’environnement |
 |---|---|
 | Objet: | approvisionnement, consommation et stocks de bois d’industrie |
 | Type et méthode: | enquête exhaustive auprès des fabriques de papier, de cellulose, de panneaux de particules et de fibres |
 | Renseignement: | facultatif |
 | Périodicité et date d’exécution: | annuelle; de février à mars |
-| Milieux participants: | – |
+| Milieux participants: | OFS |
 | Informations supplémentaires: | – |
 
 ### 09.21. Relevé pour la statistique fédérale de la chasse
@@ -1937,7 +1903,7 @@ Annexe 1
 | Milieux participants: | – |
 | Informations supplémentaires: | – |
 
-### 09.23. Enquête pour la statistique forestière (réseau d’exploitations forestières)
+### 09.23. Enquête pour le réseau d’exploitations forestières de Suisse (REF)
 
 | Organe responsable: | Office fédéral de l’environnement |
 |---|---|
@@ -1950,14 +1916,14 @@ Annexe 1
 
 ### 09.24. Enquête pour la statistique de la construction et du logement
 
-| <br>Organe responsable: | Office fédéral de la statistique |
+| <br><br>Organe responsable: | Office fédéral de la statistique |
 |---|---|
 | Objet: | coûts et caractéristiques des constructions projetées, commencées et terminées; dépenses publiques d’entretien; nombre et caractéristiques des bâtiments et des logements |
-| Type et méthode: | relevé exhaustif dans le cadre de la mise à jour du RegBL, Enquête auprès des maîtres d’ouvrage, architectes, services administratifs et entreprises |
+| Type et méthode: | relevé exhaustif dans le cadre de la mise à jour du RegBL, enquête auprès des maîtres d’ouvrage, architectes, services administratifs et entreprises |
 | Renseignement: | obligatoire |
-| Périodicité et date d’exécution: | trimestrielle ou annuelle |
+| Périodicité et date d’exécution: | annuelle |
 | Milieux participants: | – |
-| Informations supplémentaires: | ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements[^55] |
+| Informations supplémentaires: | ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements[^59] |
 
 ### 09.25. Enquête sur le recensement des logements vides ou vacants
 
@@ -2067,7 +2033,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | en continu |
 | Milieux participants: | – |
-| Informations supplémentaires: | Conformément à la loi du 9 octobre 1986 sur le tarif des douanes[^56], les importations et les exportations sont publiées selon les positions du tarif douanier suisse. |
+| Informations supplémentaires: | Conformément à la loi du 9 octobre 1986 sur le tarif des douanes[^60], les importations et les exportations sont publiées selon les positions du tarif douanier suisse. |
 
 ### 09.35. Enquête pour la statistique du transit
 
@@ -2089,7 +2055,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | en continu; fin du mois |
 | Milieux participants: | – |
-| Informations supplémentaires: | marchandises soumises à la loi du 21 juin 1996 sur l’imposition des huiles minérales[^57] |
+| Informations supplémentaires: | marchandises soumises à la loi du 21 juin 1996 sur l’imposition des huiles minérales[^61] |
 
 ### 09.37. Enquête sur les conflits collectifs du travail
 
@@ -2122,7 +2088,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | en continu |
 | Milieux participants: | – |
-| Informations supplémentaires: | ordonnance du 27 juin 1995 sur les épizooties[^58] ordonnance du 27 avril 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire[^59] |
+| Informations supplémentaires: | ordonnance du 27 juin 1995 sur les épizooties[^62] ordonnance du 27 avril 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire[^63] |
 
 ### 09.40. Relevé pour la statistique des expériences sur animaux
 
@@ -2133,7 +2099,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | en continu |
 | Milieux participants: | – |
-| Informations supplémentaires: | ordonnance du 23 avril 2008 sur la protection des animaux[^60] ordonnance animex-ch du 1<sup>er</sup> septembre 2010[^61] |
+| Informations supplémentaires: | ordonnance du 23 avril 2008 sur la protection des animaux[^64] ordonnance animex-ch du 1<sup>er</sup> septembre 2010[^65] |
 
 ### 09.41. Enquête sur le dépouillement centralisé des données comptables des exploitations agricoles
 
@@ -2144,7 +2110,7 @@ Annexe 1
 | Renseignement: | facultatif |
 | Périodicité et date d’exécution: | annuelle, janvier à septembre |
 | Milieux participants: | offices et fiduciaires agricoles, Association fiduciaire agricole suisse, instituts de sondage |
-| Informations supplémentaires: | art. 185, al. 1<sup>bis</sup>, de la loi du 29 avril 1998 sur l’agriculture[^62] et ordonnance du 7 décembre 1998 sur l’évaluation de la durabilité de l’agriculture[^63] |
+| Informations supplémentaires: | art. 185, al. 1<sup>bis</sup>, de la loi du 29 avril 1998 sur l’agriculture[^66] et ordonnance du 7 décembre 1998 sur l’évaluation de la durabilité de l’agriculture[^67] |
 
 ### 09.42. Enquête pour le monitoring agro-environnemental à l’échelon de la région et de l’exploitation MAUS
 
@@ -2166,7 +2132,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | annuelle; de début janvier à fin septembre |
 | Milieux participants: | cantons |
-| Informations supplémentaires: | Les cantons sont indemnisés pour leur travail. art. 185 de la loi sur l’agriculture et art. 9 de l’ordonnance du 23 octobre 2013 sur les fruits[^64] |
+| Informations supplémentaires: | Les cantons sont indemnisés pour leur travail. art. 185 de la loi sur l’agriculture et art. 9 de l’ordonnance du 23 octobre 2013 sur les fruits[^68] |
 
 ### 09.44. Relevé pour la statistique viticole
 
@@ -2177,7 +2143,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | annuelle, de novembre à janvier |
 | Milieux participants: | cantons |
-| Informations supplémentaires: | La statistique viticole repose sur les données relevées par les cantons conformément à l’ordonnance du 14 novembre 2007 sur le vin[^65]. |
+| Informations supplémentaires: | La statistique viticole repose sur les données relevées par les cantons conformément à l’ordonnance du 14 novembre 2007 sur le vin[^69]. |
 
 ### 09.45. Enquête sur les caisses de pensions
 
@@ -2221,7 +2187,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | en continu |
 | Milieux participants: | – |
-| Informations supplémentaires: | ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes[^66] ordonnance concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire |
+| Informations supplémentaires: | ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes[^70] ordonnance concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire |
 
 ### 09.49. Relevé «SI ABV Prescriptions d’antibiotiques pour les animaux en Suisse»
 
@@ -2232,7 +2198,7 @@ Annexe 1
 | Renseignement: | obligatoire |
 | Périodicité et date d’exécution: | en continu |
 | Milieux participants: | – |
-| Informations supplémentaires: | ordonnance du 31 octobre 2018 concernant le système d’information sur les antibiotiques en médecine vétérinaire[^67] |
+| Informations supplémentaires: | ordonnance du 31 octobre 2018 concernant le système d’information sur les antibiotiques en médecine vétérinaire[^71] |
 
 Annexe 2
 
@@ -2254,7 +2220,7 @@ Sont considérés comme organismes, établissements et autres personnes morales 
 - 2. le Service de centralisation des statistiques de l’assurance-accidents de la Caisse nationale suisse d’assurance en cas d’accidents;
 - 3. le Bureau suisse de prévention des accidents;
 - 4. le Service statistique de l’Union suisse des paysans;
-- 5. l’Institution commune LAMal;
+- 5. …
 - 6. la Commission fédérale des enquêtes auprès de la jeunesse et des recrues;
 - 7. l’organe national d’enregistrement du cancer.
 
@@ -2266,7 +2232,7 @@ Annexe 3
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^68]
+…[^72]
 
 [^1]: RS 431.01
 [^2]: RS 431.02
@@ -2278,61 +2244,65 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^8]: RS 431.112.1
 [^9]: RS 235.11
 [^10]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^11]: RS 0.431.026.81
-[^12]: Règlement (CE) n° 223/2009 du Parlement européen et du Conseil du 11 mars 2009 relatif aux statistiques européennes et abrogeant le règlement (CE, Euratom) no 1101/2008 relatif à la transmission à l’Office statistique des Communautés européennes d’informations statistiques couvertes par le secret, le règlement (CE) no 322/97 du Conseil relatif à la statistique communautaire et la décision 89/382/CEE, Euratom du Conseil instituant un comité du programme statistique des Communautés européennes, JO L 87 du 31.3.2009, p. 164; modifié par le règlement (CE) no 2015/759, version du JO L 123 du 19.5.2015, p. 90.
-[^13]: Règlement (UE) no 557/2013 de la Commission du 17 juin 2013 mettant en œuvre le règlement (CE) no 223/2009 du Parlement européen et du Conseil relatif aux statistiques européennes en ce qui concerne l’accès aux données confidentielles à des fins scientifiques et abrogeant le règlement (CE) n° 831/2002 de la Commission, version du JO L 164 du 18.6.2013, p. 16.
-[^14]: RS 172.019.1
-[^15]: [RO 1993 2093; 2006 2799;2008 3463;2022 568 annexe 2 ch. II 51; 2023 735 annexe 2 ch. II 25]
-[^16]: [RO 1993 2100; 2002 2067;2008 315; 2009 3967; 2010 1647, 3875; 2011 4035, 4921; 2012 3133, 4651; 2013 5399; 2014 3629; 2015 4311; 2016 3957; 2017 3459 annexe 2 ch. II 1; 2018 775, 2019 annexe 2 ch. 1, 4095; 2020 19; 2021 589, 657, 800 annexe ch. II 13; 2022 568 annexe 2 ch. II 52, 698 annexe 10 ch. II 17]
-[^17]: RS 510.625
-[^18]: RS 211.112.2
-[^19]: RS 431.112.1
+[^11]: Abrogé par le ch. I de l’O du 2 sept. 2026, avec effet au 15 oct. 2026 (RO 2026 472).
+[^12]: RS 172.019.1
+[^13]: [RO 1993 2093; 2006 2799;2008 3463;2022 568 annexe 2 ch. II 51; 2023 735 annexe 2 ch. II 25]
+[^14]: [RO 1993 2100; 2002 2067;2008 315; 2009 3967; 2010 1647, 3875; 2011 4035, 4921; 2012 3133, 4651; 2013 5399; 2014 3629; 2015 4311; 2016 3957; 2017 3459 annexe 2 ch. II 1; 2018 775, 2019 annexe 2 ch. 1, 4095; 2020 19; 2021 589, 657, 800 annexe ch. II 13; 2022 568 annexe 2 ch. II 52, 698 annexe 10 ch. II 17]
+[^15]: RS 510.625
+[^16]: RS 211.112.2
+[^17]: RS 431.112.1
+[^18]: RS 823.11
+[^19]: RS 837.0
 [^20]: RS 823.11
 [^21]: RS 837.063.1
-[^22]: RS 837.0
-[^23]: RS 221.213.11
-[^24]: RS 412.10
-[^25]: RS 420.171
-[^26]: RS 721.80
-[^27]: RS 730.0
-[^28]: RS 443.1
-[^29]: RS 443.11
-[^30]: RS 311.0
-[^31]: RS 312.5
-[^32]: RS 0.311.35
-[^33]: RS 512.21
-[^34]: RS 818.101.1
-[^35]: RS 818.101
-[^36]: RS 832.10
-[^37]: RS 832.102
-[^38]: RS 810.11
-[^39]: RS 818.33
+[^22]: RS 221.213.11
+[^23]: RS 412.10
+[^24]: RS 420.171
+[^25]: RS 721.80
+[^26]: RS 730.0
+[^27]: RS 443.1
+[^28]: RS 443.11
+[^29]: RS 311.0
+[^30]: RS 312.5
+[^31]: RS 0.311.35
+[^32]: RS 512.21
+[^33]: RS 818.101.1
+[^34]: RS 818.101
+[^35]: RS 832.10
+[^36]: RS 832.102
+[^37]: RS 810.11
+[^38]: RS 818.33
+[^39]: RS 812.121
 [^40]: RS 812.121
 [^41]: RS 725.116.2
 [^42]: RS 725.116.21
 [^43]: RS 814.600
 [^44]: RS 814.610
-[^45]: RS 0.814.01
-[^46]: RS 814.01
-[^47]: RS 814.318.142.1
-[^48]: RS 0.814.327
-[^49]: RS 700
-[^50]: RS 510.62
-[^51]: RS 510.620
-[^52]: RS 281.112.1
-[^53]: RS 221.415
-[^54]: RS 919.117.71
-[^55]: RS 431.841
-[^56]: RS 632.10
-[^57]: RS 641.61
-[^58]: RS 916.401
-[^59]: RS 916.408
-[^60]: RS 455.1
-[^61]: RS 455.61
-[^62]: RS 910.1
-[^63]: RS 919.118
-[^64]: RS 916.131.11
-[^65]: RS 916.140
-[^66]: RS 817.190
-[^67]: RS 812.214.4
-[^68]: Les mod. peuvent être consultées au RO 2025 318.
+[^45]: RS 814.81
+[^46]: Les directives peuvent être consultées gratuitement sur le site de l’IPCC à l’adresse suivante: www.ipcc-nggip.iges.or.jp > publications > 2006 IPCC Guidelines for National Greenhouse Gas Inventories (5 Volumes).
+[^47]: La révision de 2019 des lignes directrices de 2006 peut être consultée gratuitement sur le site de l’IPCC, à l’adresse suivante: www.ipcc-nggip.iges.or.jp > Publications > 2019 Refinement to the 2006 IPCC Guidelines for National Greenhouse Gas Inventories.
+[^48]: RS 0.814.01
+[^49]: RS 0.814.012
+[^50]: RS 814.01
+[^51]: RS 814.318.142.1
+[^52]: RS 0.814.327
+[^53]: RS 700
+[^54]: RS 510.62
+[^55]: RS 510.620
+[^56]: RS 281.112.1
+[^57]: RS 221.415
+[^58]: RS 919.117.71
+[^59]: RS 431.841
+[^60]: RS 632.10
+[^61]: RS 641.61
+[^62]: RS 916.401
+[^63]: RS 916.408
+[^64]: RS 455.1
+[^65]: RS 455.61
+[^66]: RS 910.1
+[^67]: RS 919.118
+[^68]: RS 916.131.11
+[^69]: RS 916.140
+[^70]: RS 817.190
+[^71]: RS 812.214.4
+[^72]: Les mod. peuvent être consultées au RO 2025 318.

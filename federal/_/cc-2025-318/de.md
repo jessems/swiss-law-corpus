@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/318"
 title: "Verordnung vom 30. April 2025 über die Bundesstatistik (Bundesstatistikverordnung, BStatV)"
 short: "BStatV"
 lang: "de"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/318/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2025-318-20250601-de-xml-8.xml"
+version: "2026-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/318/20261015/de/xml/fedlex-data-admin-ch-eli-cc-2025-318-20261015-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung über die Bundesstatistik
 
 (Bundesstatistikverordnung, BStatV)
 
-vom 30. April 2025 (Stand am 1. Juni 2025)
+vom 30. April 2025 (Stand am 15. Oktober 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -359,17 +359,12 @@ Die zuständigen Organe können die Personendaten und die Daten juristischer Per
 - b.
   Die Empfängerin oder der Empfänger verpflichtet sich in einem Datenschutzvertrag:
   - 1. die bekanntgegebenen Daten nicht ohne Zustimmung des zuständigen Organs an Dritte weiterzuleiten; und
-- 2. die Daten nach Beendigung der Arbeit zu vernichten oder, in begründeten Fällen, dem BFS oder dem zuständigen Organ zur Aufbewahrung zu geben.
+  - 2. die Daten nach Beendigung der Arbeit zu vernichten oder, in begründeten Fällen, dem BFS oder dem zuständigen Organ zur Aufbewahrung zu geben.
 - c. Es werden die nötigen Massnahmen zur Gewährleistung der Datensicherheit ergriffen.
 
 <sup>2</sup> Die zuständigen Organe dürfen personenbezogene Verwaltungsdaten, die einer spezialrechtlichen Geheimhaltungspflicht unterliegen und die sie gestützt auf Artikel 7 Absatz 2 oder Artikel 10 Absatz 5 BStatG erhalten haben, nur in vollständig anonymisierter Form weitergeben
 
-<sup>3</sup>
-
-Für die Bekanntgabe von Einzeldaten im Rahmen des Abkommens vom 26. Oktober 2004[^11] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik sind anwendbar:
-
-- a. die Bestimmungen der Verordnung (EG) Nr. 223/2009[^12];
-- b. die Bestimmungen der Verordnung (EG) Nr. 557/2013[^13].
+<sup>3</sup> …[^11]
 
 <sup>4</sup> Die zuständigen Organe dürfen Personendaten und Daten juristischer Personen an die Partner im System der Bundesstatistik (Art. 14 Abs. 3) weitergeben, wenn diese die Daten für statistische Arbeiten, namentlich für die Plausibilisierung von Daten und für Datenverknüpfungen im Sinne von Artikel 30, benötigen. Die Einzelheiten werden in einem Vertrag festgelegt.
 
@@ -402,7 +397,7 @@ Wer dem BFS Drittdaten liefert und es ersucht, diese untereinander oder mit Date
 
 ###### Art. 40 Veröffentlichung von statistischen Grundlagen und Ergebnissen (Art. 18 BStatG und Art. 10 Abs. 1 und 4 EMBAG)
 
-<sup>1</sup> Die Statistikproduzenten des Bundes veröffentlichen die statistischen Grundlagen und die wichtigsten im Portfolio nach Artikel 9 aufgeführten statistischen Ergebnisse als offene Daten nach Artikel 14 der Verordnung vom 2. April 2025[^14] über die digitalen Dienste und die digitale Transformation in der Bundesverwaltung.
+<sup>1</sup> Die Statistikproduzenten des Bundes veröffentlichen die statistischen Grundlagen und die wichtigsten im Portfolio nach Artikel 9 aufgeführten statistischen Ergebnisse als offene Daten nach Artikel 14 der Verordnung vom 2. April 2025[^12] über die digitalen Dienste und die digitale Transformation in der Bundesverwaltung.
 
 <sup>2</sup> Die Grafiken und die Tabellen eines nach Absatz 1 publizierten Datensatzes müssen nicht zusätzlich in maschinenlesbarer Form und in einem offenen Format veröffentlicht werden.
 
@@ -507,8 +502,8 @@ Telefonnummern von Personen, die nicht in einem öffentlichen Telefonverzeichnis
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 30. Juni 1993[^15] über die Organisation der Bundesstatistik;
-- 2. Statistikerhebungsverordnung vom 30. Juni 1993[^16].
+- 1. Verordnung vom 30. Juni 1993[^13] über die Organisation der Bundesstatistik;
+- 2. Statistikerhebungsverordnung vom 30. Juni 1993[^14].
 
 ###### Art. 48 Änderung anderer Erlasse
 
@@ -524,7 +519,7 @@ Anhang 1
 
 # Liste der Datenbeschaffungen nach Thema
 
-## 00. Register und weitere Grundlagen der statistischen Produktion
+## 00. Grundlagen des Statistiksystems
 
 ### 00.01. Befragung zur Aktualisierung des Betriebs- und Unternehmensregisters
 
@@ -557,7 +552,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Laufend |
 | Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | RHG Verordnung vom 21. Mai 2008[^17] über die geografischen Namen |
+| Weitere Informationen: | RHG Verordnung vom 21. Mai 2008[^15] über die geografischen Namen |
 
 ### 00.04. Erhebung für den Staaten- und Gebietsschlüssel für Statistiken des Bundes
 
@@ -579,7 +574,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Laufend |
 | Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | Artikel 1 Absatz 4 der Zivilstandsverordnung vom 28. April 2004[^18] |
+| Weitere Informationen: | Artikel 1 Absatz 4 der Zivilstandsverordnung vom 28. April 2004[^16] |
 
 ## 01. Bevölkerung
 
@@ -632,7 +627,7 @@ Anhang 1
 
 | Zuständiges Organ: | Bundesamt für Statistik |
 |---|---|
-| Gegenstand: | Merkmale nach Artikel 6 Absatz 2 Buchstabe a des Volkszählungsgesetzes vom 22. Juni 2007 und des Erhebungsprogramms nach Artikel der Volkszählungsverordnung vom 19. Dezember 2008[^19] |
+| Gegenstand: | Merkmale nach Artikel 6 Absatz 2 Buchstabe a des Volkszählungsgesetzes vom 22. Juni 2007 und des Erhebungsprogramms nach Artikel der Volkszählungsverordnung vom 19. Dezember 2008[^17] |
 | Art und Methode: | Schriftliche Befragung in Papier- und elektronischer Form einer repräsentativen Stichprobe von 200 000 Personen ab 15 Jahren in Privathaushalten; Erhebung von Administrativdaten und von Registern: STATPOP, GWR, GWS, BUR, AHV-Ausgleichskassen; Mitgliederliste der Christkatholischen Kirche |
 | Einschränkung der <br>Aufstockungsmöglichkeit: | Nach Artikel 21 der Volkszählungsverordnung |
 | Auskunftspflicht: | Obligatorisch |
@@ -669,7 +664,7 @@ Anhang 1
 | Zuständiges Organ: | Bundesamt für Statistik |
 |---|---|
 | Gegenstand: | Soziodemografische und ökonomische Merkmale, wechselnde Themenbereiche bei jeder Befragung |
-| Art und Methode: | Befragung einer Stichprobe von Personen in Privathaushalten, Erhebung von Administrativdaten und von Registern: STATPOP, BUR, GWS, NRS, Register der Sozialversicherungen (ZAS, AHV-Ausgleichskassen und SECO) und SHS |
+| Art und Methode: | Befragung einer Stichprobe von 3000 bis 10 000 Personen in Privathaushalten, Erhebung von Administrativdaten und von Registern: STATPOP, BUR, GWS, NRS, Register der Sozialversicherungen (ZAS, AHV-Ausgleichskassen und SECO) und SHS |
 | Auskunftspflicht: | Freiwillig |
 | Periodizität und Zeitpunkt der Durchführung: | Nach Bedarf |
 | Mitwirkende bei der Durchführung: | Befragungsinstitute |
@@ -680,7 +675,7 @@ Anhang 1
 | Zuständiges Organ: | Bundesamt für Statistik |
 |---|---|
 | Gegenstand: | Rassismus, Fremdenfeindlichkeit, Feindschaft gegenüber muslimischen Personen, Feindschaft gegenüber Personen schwarzer Hautfarbe, Feindschaft gegenüber jüdischen Personen, Diskriminierungserfahrung, soziodemografische und sozioökonomische Variablen |
-| Art und Methode: | Befragung einer repräsentativen Stichprobe von 3000 Personen zwischen 15 und 88 Jahren in Privathaushalten |
+| Art und Methode: | Befragung einer repräsentativen Stichprobe von 3000 bis 10 000 Personen zwischen 15 und 88 Jahren in Privathaushalten |
 | Auskunftspflicht: | Freiwillig |
 | Periodizität und Zeitpunkt der Durchführung: | Alle zwei Jahre |
 | Mitwirkende bei der Durchführung: | Befragungsinstitute |
@@ -691,7 +686,7 @@ Anhang 1
 | Zuständiges Organ: | Bundesamt für Statistik |
 |---|---|
 | Gegenstand: | Merkmale nach Artikel 6 RHG und des Erhebungsprogramms nach Artikel 9 der Volkszählungsverordnung sowie ausgewählte Angaben aus Personenregistern über den Bestand und die Bewegungen (Geburten, Todesfälle, Zivilstandswechsel, Wanderungsbewegungen, Erwerb des Schweizer Bürgerrechts, Wechsel des Aufenthaltsstatus usw.) der ständigen schweizerischen und ausländischen Wohnbevölkerung, der nichtständigen ausländischen Wohnbevölkerung und der Wohnbevölkerung am Nebenwohnsitz; Gebäude- und Wohnungsdaten (einschliesslich geographischer Koordinaten) sowie Angaben zur Erwerbstätigkeit und zum Einkommen |
-| Art und Methode: | Vollerhebung von Administrativdaten: kantonale und kommunale Einwohnerregister, Infostar, ZEMIS, Informationssystem Ordipro, Register der Sozialversicherungen (ZAS und SECO), BUR, GWR; GWS, BEVNAT, SE |
+| Art und Methode: | Vollerhebung von Administrativdaten: kantonale und kommunale Einwohnerregister, Infostar, ZEMIS, Informationssystem Ordipro, Register der Sozialversicherungen (ZAS und SECO), BUR, GWR; GWS, BEVNAT, SE, LABB, Erhebung für die Statistik der Sozialhilfeempfängerinnen und Sozialhilfeempfänger, Befragung: Lohnstrukturerhebung, eidgenössische Volkszählungen 1990 und 2000 |
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Vierteljährlich |
 | Mitwirkende bei der Durchführung: | – |
@@ -708,7 +703,7 @@ Anhang 1
 | Mitwirkende bei der Durchführung: | – |
 | Weitere Informationen: | Volkszählungsgesetz und Volkszählungsverordnung |
 
-### 01.12. Befragung zu den privaten und öffentlichen Arbeitsvermittlungen und zum Personalverleih
+### 01.12. Befragung zu den privaten Arbeitsvermittlungen und zum Personalverleih
 
 | <br>Zuständiges Organ: | Staatssekretariat für Wirtschaft |
 |---|---|
@@ -717,51 +712,20 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Jährlich |
 | Mitwirkende bei der Durchführung: | Kantone |
-| Weitere Informationen: | Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^20] |
+| Weitere Informationen: | Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^18] |
 
-### 01.13. Erhebung für die Statistik über die Arbeitslosenversicherung und die Insolvenzentschädigung
+### 01.13. Befragung für die Statistik der Arbeitslosigkeit und der Leistungen der Arbeitslosenversicherung
 
 | <br>Zuständiges Organ: | Staatssekretariat für Wirtschaft |
 |---|---|
-| Gegenstand: | Finanzen und Höhe der Leistungen der Arbeitslosenversicherung: Beiträge, Leistungen, Darlehen, Garantiefonds, Verwaltungsausgaben; Merkmale der Leistungsbezügerinnen und -bezüger |
-| Art und Methode: | Erhebung von Administrativdaten der Arbeitslosenkassen |
-| Auskunftspflicht: | Obligatorisch |
+| Gegenstand: | Arbeitslose und Stellensuchende, die bei den regionalen Arbeitsvermittlungszentren registriert sind, unter Berücksichtigung verschiedener soziodemografischer Kriterien; Bezügerinnen und Bezüger (natürliche und juristische Personen) von Leistungen der Arbeitslosenversicherung nach verschiedenen soziodemografischen und sozioökonomischen Kriterien; bei den regionalen Arbeitsvermittlungszentren gemeldete offene Stellen nach verschiedenen wirtschaftlichen Kriterien |
+| Art und Methode: | Vollbefragung aller bei den regionalen Arbeitsvermittlungsstellen gemeldeten Personen, Vollerhebung von Administrativdaten und Registern: Informationssysteme für die Arbeitslosenversicherung und die Arbeitsmarktanalyse (ALV-IsV), SE, Befragung für die Beschäftigungsstatistik, STATENT, GWR, BUR, amtliches Gemeindeverzeichnis der Schweiz |
+| Auskunftspflicht: | Obligatorisch für Anspruchsberechtigte der Arbeitslosenversicherung; freiwillig für andere Stellensuchende Obligatorisch für Stellenanzeigen, die meldepflichtige Berufe betreffen; freiwillig für andere Berufe |
 | Periodizität und Zeitpunkt der Durchführung: | Monatlich |
-| Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | ALV-Informationssystemeverordnung vom 26. Mai 2021[^21] |
+| Mitwirkende bei der Durchführung: | Regionale Arbeitsvermittlungszentren, Arbeitslosenkassen |
+| Weitere Informationen: | Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^19] Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^20] ALV-Informationssystemverordnung vom 26. Mai 2021[^21] |
 
-### 01.14. Erhebung der offenen Stellen
-
-| <br>Zuständiges Organ: | Staatssekretariat für Wirtschaft |
-|---|---|
-| Gegenstand: | Bei den Arbeitsämtern gemeldete offene Stellen |
-| Art und Methode: | Teilerhebung von Administrativdaten des Informationssystems PLASTA |
-| Auskunftspflicht: | Freiwillig |
-| Periodizität und Zeitpunkt der Durchführung: | Monatlich |
-| Mitwirkende bei der Durchführung: | Kantonale und kommunale Arbeitsämter |
-| Weitere Informationen: | ALV-Informationssystemeverordnung |
-
-### 01.15. Erhebung der registrierten arbeitslosen und der nicht arbeitslosen Stellensuchenden
-
-| <br>Zuständiges Organ: | Staatssekretariat für Wirtschaft |
-|---|---|
-| Gegenstand: | Stellensuchende nach sozioökonomischen Merkmalen |
-| Art und Methode: | Vollerhebung von Administrativdaten des Informationssystems PLASTA |
-| Auskunftspflicht: | Obligatorisch für Arbeitslose, die Anspruch auf eine Arbeitslosenentschädigung haben |
-| Periodizität und Zeitpunkt der Durchführung: | Monatlich |
-| Mitwirkende bei der Durchführung: | Kantonale und kommunale Arbeitsämter |
-| Weitere Informationen: | ALV-Informationssystemeverordnung |
-
-### 01.16. Erhebung der arbeitsmarktlichen Massnahmen (AM)
-
-| <br>Zuständiges Organ: | Staatssekretariat für Wirtschaft |
-|---|---|
-| Gegenstand: | Arbeitsmarktliche Massnahmen |
-| Art und Methode: | Vollerhebung von Administrativdaten des Informationssystems PLASTA |
-| Auskunftspflicht: | Obligatorisch |
-| Periodizität und Zeitpunkt der Durchführung: | Jährlich; Januar |
-| Mitwirkende bei der Durchführung: | Kantone |
-| Weitere Informationen: | Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^22] |
+### 01.14.0−01.16 ...
 
 ### 01.17. Erhebung zur Tätigkeit der paritätischen Schlichtungsbehörden
 
@@ -772,7 +736,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Halbjährlich; Ende des Semesters |
 | Mitwirkende bei der Durchführung: | Kantonale Justizdirektionen, kantonale Obergerichte |
-| Weitere Informationen: | Verordnung vom 9. Mai 1990[^23] über die Miete und Pacht von Wohn- und Geschäftsräumen |
+| Weitere Informationen: | Verordnung vom 9. Mai 1990[^22] über die Miete und Pacht von Wohn- und Geschäftsräumen |
 
 ## 02. Bildung und Wissenschaft
 
@@ -785,7 +749,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Jährlich |
 | Mitwirkende bei der Durchführung: | Kantone |
-| Weitere Informationen: | Nach dem Berufsbildungsgesetz vom 13. Dezember 2002[^24] geregelte Berufe Die Kantone sorgen für die Durchführung der Erhebung in ihrem Gebiet. |
+| Weitere Informationen: | Nach dem Berufsbildungsgesetz vom 13. Dezember 2002[^23] geregelte Berufe Die Kantone sorgen für die Durchführung der Erhebung in ihrem Gebiet. |
 
 ### 02.02. Erhebung der Bildungsabschlüsse
 
@@ -940,7 +904,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Jährlich; Januar bis Mai |
 | Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | ARAMIS-Verordnung vom 29. November 2013[^25] |
+| Weitere Informationen: | ARAMIS-Verordnung vom 29. November 2013[^24] |
 
 ### 02.16. Befragung zur Forschung und Entwicklung in Privatunternehmen
 
@@ -963,7 +927,7 @@ Anhang 1
 | Art und Methode: | Vollbefragung der Wasserkraftanlagen mit einer Leistung ab Generator oder mit einer Leistungsaufnahme der Pumpenmotoren von mindestens 300 kW |
 | Auskunftspflicht: | Freiwillig |
 | Periodizität und Zeitpunkt der Durchführung: | Jährlich |
-| Weitere Informationen: | Die erhobenen Daten dienen der Oberaufsicht über die Wasserkraftnutzung in der Schweiz im weiten Sinn und werden dementsprechend aufbewahrt. Die Namen der Unternehmen und die entsprechenden Daten werden nach Artikel 29*a* des Wasserrechtsgesetzes vom 22. Dezember 1916[^26] veröffentlicht. |
+| Weitere Informationen: | Die erhobenen Daten dienen der Oberaufsicht über die Wasserkraftnutzung in der Schweiz im weiten Sinn und werden dementsprechend aufbewahrt. Die Namen der Unternehmen und die entsprechenden Daten werden nach Artikel 29*a* des Wasserrechtsgesetzes vom 22. Dezember 1916[^25] veröffentlicht. |
 
 ### 03.02. Befragung für die Elektrizitätsstatistik
 
@@ -981,7 +945,7 @@ Anhang 1
 | <br>Zuständiges Organ: | Bundesamt für Energie |
 |---|---|
 | Gegenstand: | Produktion, Ein- und Ausfuhr, Energieumwandlung und -verbrauch nach Energieträger in den verschiedenen Sektoren; Anzahl und Leistung der Anlagen zur Erzeugung von Energie aus erneuerbaren und nicht erneuerbaren Energien; Informationen zu den Ausgaben der Endverbraucherinnen und Endverbraucher; weitere energierelevante Wirtschaftsdaten |
-| Art und Methode: | Voll- und Teilbefragung der Energieversorgungsunternehmen, der Betreiber von Energieproduktionsanlagen, der Unternehmen des sekundären und tertiären Sektors, der Haushalte und der Fachverbände; Erhebung bei den Kantonen und bei der Vollzugsstelle nach Artikel 64 des Energiegesetzes vom 30. September 2016[^27] |
+| Art und Methode: | Voll- und Teilbefragung der Energieversorgungsunternehmen, der Betreiber von Energieproduktionsanlagen, der Unternehmen des sekundären und tertiären Sektors, der Haushalte und der Fachverbände; Erhebung bei den Kantonen und bei der Vollzugsstelle nach Artikel 64 des Energiegesetzes vom 30. September 2016[^26] |
 | Auskunftspflicht: | Obligatorisch; für Private freiwillig |
 | Periodizität und Zeitpunkt der Durchführung: | Monatlich und jährlich; Januar bis Juni |
 | Mitwirkende bei der Durchführung: | Befragungsinstitute, beauftragte Fachinstitute und Fachorganisationen, Vollzugsorgan nach Artikel 64 des Energiegesetzes |
@@ -989,16 +953,7 @@ Anhang 1
 
 ## 04. Gesellschaft
 
-### 04.01. Befragung für die Schweizerische Bibliothekenstatistik
-
-| Zuständiges Organ: | Bundesamt für Statistik |
-|---|---|
-| Gegenstand: | Informationen über die Struktur, die Funktionsweise und die Entwicklung der Bibliotheken |
-| Art und Methode: | Vollbefragung aller öffentlich zugänglicher Bibliotheken |
-| Auskunftspflicht: | Freiwillig |
-| Periodizität und Zeitpunkt der Durchführung: | Jährlich; im Frühling |
-| Mitwirkende bei der Durchführung: | Kantone |
-| Weitere Informationen: | – |
+### 04.01. ...
 
 ### 04.02. Befragung für die Film- und Kinostatistik
 
@@ -1009,7 +964,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Laufend (Kinos), im Frühling (VoD‑Plattformen), im Winter (Produktion von Schweizer Filmen) |
 | Mitwirkende bei der Durchführung: | ProCinema |
-| Weitere Informationen: | Filmgesetz vom 14. Dezember 2001[^28]; Filmverordnung vom 3. Juli 2002[^29] |
+| Weitere Informationen: | Filmgesetz vom 14. Dezember 2001[^27]; Filmverordnung vom 3. Juli 2002[^28] |
 
 ### 04.03. Befragung für die Schweizerische Museumsstatistik
 
@@ -1136,7 +1091,7 @@ Anhang 1
 
 | Zuständiges Organ: | Bundesamt für Statistik |
 |---|---|
-| Gegenstand: | Alle Personen, die gemeinnützige Arbeit nach Artikel 79*a* des Strafgesetzbuchs[^30] leisten müssen; Identifikationscodes, soziodemografische Merkmale, Straftaten und Strafdauer, Angaben über den Anfang, das Ende und den Abbruch der Arbeit |
+| Gegenstand: | Alle Personen, die gemeinnützige Arbeit nach Artikel 79*a* des Strafgesetzbuchs[^29] leisten müssen; Identifikationscodes, soziodemografische Merkmale, Straftaten und Strafdauer, Angaben über den Anfang, das Ende und den Abbruch der Arbeit |
 | Art und Methode: | Vollerhebung bei den kantonalen Vollzugsbehörden für gemeinnützige Arbeit |
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Laufend |
@@ -1159,7 +1114,7 @@ Anhang 1
 | Zuständiges Organ: | Bundesamt für Statistik |
 |---|---|
 | Gegenstand: | Kontakte mit einer kantonalen Opferhilfeberatungsstelle pro Jahr; Personen, die bei einer kantonalen Behörde um eine Entschädigungs- oder Genugtuungsleistung ersucht haben; soziodemografische Merkmale von Opfer und Täterin oder Täter, Beziehung zwischen Opfer und Täterin oder Täter, Art der Straftatart, Art der Hilfe |
-| Art und Methode: | Vollerhebung bei den kantonalen Opferhilfeberatungsstellen nach dem Opferhilfegesetz vom 23. März 2007[^31] und den kantonalen Entschädigungsbehörden |
+| Art und Methode: | Vollerhebung bei den kantonalen Opferhilfeberatungsstellen nach dem Opferhilfegesetz vom 23. März 2007[^30] und den kantonalen Entschädigungsbehörden |
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Jährlich; im Januar für das Ende des Vorjahrs |
 | Mitwirkende bei der Durchführung: | – |
@@ -1174,7 +1129,7 @@ Anhang 1
 | Auskunftspflicht: | Freiwillig |
 | Periodizität und Zeitpunkt der Durchführung: | Alle fünf Jahre |
 | Mitwirkende bei der Durchführung: | Befragungsinstitute |
-| Weitere Informationen: | Istanbul-Konvention vom 11. Mai 2011[^32] |
+| Weitere Informationen: | Istanbul-Konvention vom 11. Mai 2011[^31] |
 
 ### 04.18. Erhebung für die Statistik der sportlichen Leistungsprüfung für die Rekrutierung
 
@@ -1185,7 +1140,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Jährlich |
 | Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | Verordnung vom 22. November 2017[^33] über die Militärdienstpflicht |
+| Weitere Informationen: | Verordnung vom 22. November 2017[^32] über die Militärdienstpflicht |
 
 ### 04.19. Befragung Sport Schweiz
 
@@ -1221,14 +1176,14 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Laufend |
 | Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | 1. Die Meldung der Todesursachen erfolgt elektronisch oder auf dem Papierweg von der Ärztin oder dem Arzt direkt an das BFS.2. Steht ein Todesfall in Zusammenhang mit einer übertragbaren Krankheit, die nach der der Epidemienverordnung vom 29. April 2015[^34] der Meldepflicht unterstellt ist, so übermittelt das BFS dem BAG die zur Erfüllung seiner Aufgaben notwendigen Angaben (nach Art. 61 des Epidemiengesetzes vom 28. September 2012[^35]). Das BAG darf die Personendaten nicht an Dritte weitergeben. Es vernichtet die Daten nach Abschluss der Abklärungen.3. Für die medizinische Forschung dürfen die Erhebungspapiere auch nach Abschluss der Verarbeitung aufbewahrt werden (Art. 58 des Epidemiengesetzes).4. Rückfragen von Statistikstellen, Forschenden oder Forschungsstellen kann das BFS auf deren Begehren an die zuständige Ärztin oder den zuständigen Arzt weiterleiten. |
+| Weitere Informationen: | 1. Die Meldung der Todesursachen erfolgt elektronisch oder auf dem Papierweg von der Ärztin oder dem Arzt direkt an das BFS.2. Steht ein Todesfall in Zusammenhang mit einer übertragbaren Krankheit, die nach der der Epidemienverordnung vom 29. April 2015[^33] der Meldepflicht unterstellt ist, so übermittelt das BFS dem BAG die zur Erfüllung seiner Aufgaben notwendigen Angaben (nach Art. 61 des Epidemiengesetzes vom 28. September 2012[^34]). Das BAG darf die Personendaten nicht an Dritte weitergeben. Es vernichtet die Daten nach Abschluss der Abklärungen.3. Für die medizinische Forschung dürfen die Erhebungspapiere auch nach Abschluss der Verarbeitung aufbewahrt werden (Art. 58 des Epidemiengesetzes).4. Rückfragen von Statistikstellen, Forschenden oder Forschungsstellen kann das BFS auf deren Begehren an die zuständige Ärztin oder den zuständigen Arzt weiterleiten. |
 
 ### 05.03. Erhebung für die Statistik der Gesundheitsversorgung
 
 | Zuständiges Organ: | Bundesamt für Statistik |
 |---|---|
 | Gegenstand: | Daten der Leistungserbringer im Gesundheitswesen zu: Aktivität, Personal, Patientinnen und Patienten, Leistungen, Fakturierung, Gestehungskosten und Erlös gemäss Kostenrechnung, Aufwand und Ertrag gemäss Finanzbuchhaltung (einschliesslich der Löhne und Sachanlagen) sowie Daten, die zur Berechnung der Indikatoren über die Qualität der Patientenversorgung benötigt werden; Daten zu den Unternehmen und zu den Standorten der Leistungserbringer; medizinische und soziodemografische Daten, Datum und Todesursache der im Gesundheitssystem versorgten Personen; Daten zu den Gesundheitsfachpersonen |
-| Art und Methode: | Vollerhebung von Administrativdaten: Daten der Leistungserbringer nach Artikel 59*a* des Bundesgesetzes vom 18. März 1994[^36] über die Krankenversicherung (KVG) sowie nach den Artikeln 30 und 30*a* der Verordnung vom 27. Juni 1995[^37] über die Krankenversicherung; Administrativdaten der Versicherer nach Artikel 21 KVG; Daten des BUR, der Gesundheitsberuferegister (MedReg, PsyReg, GesReg, NAREG), der AHV-Ausgleichskassen (ZAS); BEVNAT; STATPOP; Daten der Todesursachenstatistik; Daten der Nationalen Krebsstatistik; bei Bedarf werden diese Daten durch Informationen ergänzt, die direkt bei den Leistungserbringern erhoben werden. |
+| Art und Methode: | Vollerhebung von Administrativdaten: Daten der Leistungserbringer nach Artikel 59*a* des Bundesgesetzes vom 18. März 1994[^35] über die Krankenversicherung (KVG) sowie nach den Artikeln 30 und 30*a* der Verordnung vom 27. Juni 1995[^36] über die Krankenversicherung; Administrativdaten der Versicherer nach Artikel 21 KVG; Daten des BUR, der Gesundheitsberuferegister (MedReg, PsyReg, GesReg, NAREG), der AHV-Ausgleichskassen (ZAS); BEVNAT; STATPOP; Daten der Todesursachenstatistik; Daten der Nationalen Krebsstatistik; bei Bedarf werden diese Daten durch Informationen ergänzt, die direkt bei den Leistungserbringern erhoben werden. |
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Jährlich |
 | Mitwirkende bei der Durchführung: | Kantone |
@@ -1266,7 +1221,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Jährlich |
 | Mitwirkende bei der Durchführung: | Schweizerische Gesellschaft für Reproduktionsmedizin, Kantonsärztliche Dienste (Bewilligungsbehörde) |
-| Weitere Informationen: | Artikel 8 und 11 Absatz 2 des Fortpflanzungsmedizingesetzes vom 18. Dezember 1998[^38] |
+| Weitere Informationen: | Artikel 8 und 11 Absatz 2 des Fortpflanzungsmedizingesetzes vom 18. Dezember 1998[^37] |
 
 ### 05.07. Erhebung für die Statistik der Infektionskrankheiten
 
@@ -1310,7 +1265,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Seit 2020 laufend |
 | Mitwirkende bei der Durchführung: | Meldepflichtige Personen und Institutionen in Zusammenhang mit Krebserkrankungen |
-| Weitere Informationen: | Artikel 3, 4 und 9 Absatz 3 des Krebsregistrierungsgesetzes vom 18. März 2016[^39] (KRG) Regelmässige Weiterleitung der erforderlichen Daten für die Erfassung nicht gemeldeter Krebserkrankungen nach den Artikeln 11 und 22 Absätze 2 und 3 KRG an die kantonalen Krebsregister und das Kinderkrebsregister Die vor 2020 erhobenen Daten können weiterhin für statistische Berichte ausgewertet werden. |
+| Weitere Informationen: | Artikel 3, 4 und 9 Absatz 3 des Krebsregistrierungsgesetzes vom 18. März 2016[^38] (KRG) Regelmässige Weiterleitung der erforderlichen Daten für die Erfassung nicht gemeldeter Krebserkrankungen nach den Artikeln 11 und 22 Absätze 2 und 3 KRG an die kantonalen Krebsregister und das Kinderkrebsregister Die vor 2020 erhobenen Daten können weiterhin für statistische Berichte ausgewertet werden. |
 
 ### 05.11. Befragung zu den Resistenzen bei Krankheitserregern
 
@@ -1332,7 +1287,18 @@ Anhang 1
 | Auskunftspflicht: | Freiwillig |
 | Periodizität und Zeitpunkt der Durchführung: | Alle vier Jahre |
 | Mitwirkende bei der Durchführung: | Sucht Schweiz und Weltgesundheitsorganisation Europa (Kopenhagen) |
-| Weitere Informationen: | Artikel 29c des Betäubungsmittelgesetzes vom 3. Oktober 1951[^40] |
+| Weitere Informationen: | Artikel 29c des Betäubungsmittelgesetzes vom 3. Oktober 1951[^39] |
+
+### 05.13. Befragung für die Statistik der Suchtberatung und Suchtbehandlung in der Schweiz (act-info)
+
+| Zuständiges Organ: | Bundesamt für Gesundheit |
+|---|---|
+| Gegenstand: | Eintritts- und Austrittsmeldungen; Bestand an Personen in Suchthilfeinstitutionen; soziodemografische Angaben der Patientinnen und Patienten; Risikoverhalten; konsumierte Substanzen und damit verbundene Probleme; soziale Integration |
+| Art und Methode: | Befragung bei Patientinnen und Patienten; Erhebung von Administrativdaten bei den zuständigen kantonalen Behörden und Suchthilfeinstitutionen für Personen mit problematischem Konsum und anderen Abhängigkeiten |
+| Auskunftspflicht: | Obligatorisch für die Erhebungen im Bereich der Substitutionsbehandlung (Opioid-Agonisten-Therapie und Heroingestützte Behandlung) Freiwillig für die Befragungen und Erhebungen im Rahmen der Suchtbehandlung |
+| Periodizität und Zeitpunkt der Durchführung: | Laufend |
+| Mitwirkende bei der Durchführung: | Sucht Schweiz |
+| Besondere Bestimmungen: | Betäubungsmittelgesetz vom 3. Oktober 1951[^40] |
 
 ## 06. Mobilität und Verkehr
 
@@ -1491,7 +1457,7 @@ Anhang 1
 | Mitwirkende bei der Durchführung: | – |
 | Weitere Informationen: | – |
 
-## 07. Raum, Umwelt, nachhaltige Entwicklung und Legislaturindikatoren
+## 07. Raum, Umwelt, Nachhaltige Entwicklung
 
 ### 07.01. Befragung zu den Umweltschutzausgaben
 
@@ -1500,7 +1466,7 @@ Anhang 1
 | Gegenstand: | Laufende Ausgaben, Investitionen, Beschäftigte |
 | Art und Methode: | Vollbefragung grosser Unternehmen und repräsentative Stichprobe bei KMU |
 | Auskunftspflicht: | Freiwillig |
-| Periodizität und Zeitpunkt der Durchführung: | Alle zwei Jahre |
+| Periodizität und Zeitpunkt der Durchführung: | Alle vier Jahre |
 | Mitwirkende bei der Durchführung: | – |
 | Weitere Informationen: | – |
 
@@ -1526,12 +1492,12 @@ Anhang 1
 | Mitwirkende bei der Durchführung: | Befragungsinstitute |
 | Weitere Informationen: | Die Ergebnisse dieser Erhebung werden mit der Zustimmung der Befragten publiziert. |
 
-### 07.04. Erhebung für die Abfallstatistik
+### 07.04. Erhebung für die Siedlungsabfallstatistik
 
 | <br>Zuständiges Organ: | Bundesamt für Umwelt |
 |---|---|
 | Gegenstand: | Siedlungsabfälle und ihre Behandlung |
-| Art und Methode: | Vollerhebung bei den kantonalen Umweltschutzfachstellen und den Branchenverbänden der Verbrennungsanlagen und Deponien |
+| Art und Methode: | Vollerhebung bei den kantonalen Umweltschutzfachstellen, den Branchenverbänden sowie den Kehrichtverbrennungsanlagen |
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Jährlich |
 | Mitwirkende bei der Durchführung: | – |
@@ -1548,27 +1514,27 @@ Anhang 1
 | Mitwirkende bei der Durchführung: | – |
 | Weitere Informationen: | Verordnung vom 22. Juni 2005[^44] über den Verkehr mit Abfällen |
 
-### 07.06. Befragung zu den HFKW, PFKW und SF6 für das Treibhausgasinventar
+### 07.06. Befragung zu den HFKW, PFKW, SF<sub>6</sub> und NF<sub>3</sub> für das Treibhausgasinventar
 
 | Zuständiges Organ: | Bundesamt für Umwelt |
 |---|---|
-| Gegenstand: | Emissionen von teilhalogenierten Fluorkohlenwasserstoffen (HFKW), perfluorierten Kohlenwasserstoffen (PFKW) und Schwefelhexafluorid (SF<sub>6</sub>). |
-| Art und Methode: | Vollerhebung bei Fachverbänden für die HFKW, die PFKW und die SF<sub>6</sub>; Befragung der Importeure, Erhebung bei der Vollzugsstelle nach Artikel 64 des Energiegesetzes |
+| Gegenstand: | Importe und Exporte, Anwendungszweck, Aufbereitung, Nachfüllung und Entsorgung, Füllmengen, Leckageraten von teilhalogenierten Fluorkohlenwasserstoffen (HFKW), perfluorierten Kohlenwasserstoffen (PFKW), Schwefelhexafluorid (SF<sub>6</sub>) und Stickstofftrifluorid (NF<sub>3</sub>) |
+| Art und Methode: | Vollbefragung der Importeure und Exporteure von HFKW, PFKW, SF<sub>6</sub> und NF<sub>3</sub>; Befragung der Fachverbände, Anlagenhersteller und -betreiber und Serviceunternehmen; Erhebung von Administrativdaten zu in der Luft stabilen Stoffen |
 | Auskunftspflicht: | Obligatorisch |
-| Periodizität und Zeitpunkt der Durchführung: | Jährlich |
+| Periodizität und Zeitpunkt der Durchführung: | Vollbefragung und Erhebung Administrativdaten jährlich, Befragung und Teilerhebungen periodisch (alle zwei bis fünf Jahre) |
 | Mitwirkende bei der Durchführung: | Private Auftragnehmer |
-| Weitere Informationen: | Richtlinien des Zwischenstaatlichen Ausschusses für Klimaänderungen und des Rahmenübereinkommens der Vereinten Nationen vom 9. Mai 1992[^45] über Klimaänderungen |
+| Weitere Informationen: | Anhang 1.5 Ziffer 7 der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^45], Richtlinien für die Erstellung der Treibhausgasinventare des Zwischenstaatlichen Ausschusses für Klimaänderungen ( *2006 IPCC Guidelines for National Greenhouse Gas Inventories* [^46] und *2019 Refinement to the 2006 IPCC Guidelines* [^47]), des Rahmenübereinkommens der Vereinten Nationen vom 9. Mai 1992[^48] über Klimaänderungen und des Klimaübereinkommens vom 12. Dezember 2015[^49] |
 
 ### 07.07. Befragung zu den landwirtschaftlichen Betriebsparametern zur Berechnung der Ammoniak-Emissionen
 
 | Zuständiges Organ: | Bundesamt für Umwelt |
 |---|---|
 | Gegenstand: | Ausgestaltung und Nutzung von Stall-Systemen für verschiedene Tierkategorien; Fütterung der Nutztiere; Weidedauer; Art der Lagerung; Aufbereitung und Ausbringung der flüssigen und festen Hofdünger; eingesetzte Mineraldüngermengen |
-| Art und Methode: | Befragung einer repräsentativen Stichprobe von Landwirtschaftsbetrieben, die vom BFS auf der Grundlage der SE gezogen wird; Erhebung bei den Kantonen und bei der Vollzugsstelle nach Artikel 64 des Energiegesetzes |
+| Art und Methode: | Befragung einer repräsentativen Stichprobe von Landwirtschaftsbetrieben, die vom BFS auf der Grundlage der landwirtschaftlichen Strukturerhebung gezogen wird; |
 | Auskunftspflicht: | Obligatorisch |
-| Periodizität und Zeitpunkt der Durchführung: | In der Regel alle fünf Jahre; für die Zwischenjahre wird interpoliert und auf die landwirtschaftliche Betriebszählung (Grund- und Zusatzbefragung) abgestellt |
-| Mitwirkende bei der Durchführung: | BFS, Berner Fachhochschule: Hochschule für Agrar-, Forst- und Lebensmittelwissenschaften; Vollzugsstelle nach Artikel 64 des Energiegesetztes |
-| Weitere Informationen: | Der Bund ist nach Artikel 44 des Umweltschutzgesetzes vom 7. Oktober 1983[^46] verpflichtet, Erhebungen über die Umweltbelastung durchzuführen. Nach Artikel 12 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^47] besteht für Anlagebetreiber, die Luftverunreinigungen verursachen eine Auskunftspflicht. Die Schweiz ist nach Artikel 7 des Göteborg-Protokolls vom 30. November 1999[^48] verpflichtet, über die Emissionen Bericht zu erstatten. |
+| Periodizität und Zeitpunkt der Durchführung: | In der Regel alle fünf Jahre; für die Zwischenjahre wird interpoliert und auf die landwirtschaftliche Strukturerhebung abgestellt |
+| Mitwirkende bei der Durchführung: | BFS, Berner Fachhochschule: Hochschule für Agrar-, Forst- und Lebensmittelwissenschaften |
+| Weitere Informationen: | Artikel 44 des Umweltschutzgesetzes vom 7. Oktober 1983[^50], Artikel 12 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^51], Artikel 7 des Göteborg-Protokolls vom 30. November 1999[^52] |
 
 ### 07.08. Erhebung für die Bauzonenstatistik Schweiz
 
@@ -1579,7 +1545,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Alle fünf Jahre; 1. Januar |
 | Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | Artikel 15 des Raumplanungsgesetzes vom 22. Juni 1979[^49] |
+| Weitere Informationen: | Artikel 15 des Raumplanungsgesetzes vom 22. Juni 1979[^53] |
 
 ### 07.09. Befragung zum Verhältnis Mensch und Raum, Landschaft, Natur
 
@@ -1597,11 +1563,11 @@ Anhang 1
 | Zuständiges Organ: | Bundesamt für Statistik |
 |---|---|
 | Gegenstand: | Bestimmung der Bodennutzung und der Bodenbedeckung nach 46 Nutzungs- und 27 Bedeckungskategorien für das Gebiet der ganzen Schweiz |
-| Art und Methode: | Erhebung von Stichprobenpunkten im Abstand von je 100 m; computergestützte Interpretation von 4,1 Millionen Punkten auf der Grundlage von digitalen Luftaufnahmen und Bildstreifen; weitere Geobasisdaten, die gemäss dem eidgenössischen oder dem kantonalen Recht frei verfügbar sind, sowie als offene Daten verfügbare Satelliten- und Geodaten Dritter zur Verwendung als Hilfsdaten |
+| Art und Methode: | Erhebung von Stichprobenpunkten im Abstand von je 100 m; computergestützte Interpretation von 4,1 Millionen Punkten auf der Grundlage von digitalen Luftaufnahmen und Bildstreifen des Bundesamts für Landestopografie; weitere Geobasisdaten aus dem BUR und GWR als Hilfsdaten |
 | Auskunftspflicht: | – |
-| Periodizität und Zeitpunkt der Durchführung: | Alle sechs Jahre |
+| Periodizität und Zeitpunkt der Durchführung: | Alle neun Jahre |
 | Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | Geoinformationsgesetz vom 5. Oktober 2007[^50]) und Geoinformationsverordnung vom 21. Mai 2008[^51] |
+| Weitere Informationen: | Geoinformationsgesetz vom 5. Oktober 2007[^54] und Geoinformationsverordnung vom 21. Mai 2008[^55] |
 
 ### 07.11. Erhebung für die schweizerische Statistik zu den Fruchtfolgeflächen
 
@@ -1627,7 +1593,7 @@ Anhang 1
 
 ## 08. Soziales
 
-### 08.01. Haushaltsbudgetbefragung
+### 08.01. Befragung: Haushaltsbudgeterhebung (HABE)
 
 | <br>Zuständiges Organ: | Bundesamt für Statistik |
 |---|---|
@@ -1638,7 +1604,7 @@ Anhang 1
 | Mitwirkende bei der Durchführung: | Befragungsinstitute |
 | Weitere Informationen: | – |
 
-### 08.02. Erhebung über die Einkommen und die Lebensbedingungen (SILC)
+### 08.02. Befragung zum Einkommen und den Lebensbedingungen (SILC)
 
 | Zuständiges Organ: | Bundesamt für Statistik |
 |---|---|
@@ -1728,14 +1694,14 @@ Anhang 1
 | Mitwirkende bei der Durchführung: | – |
 | Weitere Informationen: | – |
 
-### 09.04. Befragung: Lohnstrukturerhebung
+### 09.04. Befragung: Lohnstrukturerhebung (LSE)
 
 | Zuständiges Organ: | Bundesamt für Statistik |
 |---|---|
 | Gegenstand: | Löhne, Arbeitszeit, personen- und arbeitsplatzbezogene Merkmale |
-| Art und Methode: | Befragung einer repräsentativen Stichprobe von öffentlichen Verwaltungen, Privatunternehmen, Betrieben des öffentlichen Rechts und anderen öffentlich-rechtlichen Körperschaften; Erhebung von Administrativdaten: ZEMIS, STATPOP |
+| Art und Methode: | Befragung einer repräsentativen Stichprobe von öffentlichen Verwaltungen, Privatunternehmen, Betrieben des öffentlichen Rechts und anderen öffentlich-rechtlichen Körperschaften; Erhebung von Administrativdaten: ZEMIS, STATPOP, Erhebung der Statistik der Auslandschweizerinnen und Auslandschweizer, Erhebung der Bildungsabschlüsse |
 | Auskunftspflicht: | Obligatorisch |
-| Periodizität und Zeitpunkt der Durchführung: | Alle zwei Jahre; Januar bis September |
+| Periodizität und Zeitpunkt der Durchführung: | Alle zwei Jahre |
 | Mitwirkende bei der Durchführung: | – |
 | Weitere Informationen: | – |
 
@@ -1748,7 +1714,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Laufend |
 | Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | 1. Es gelten die von der Oberaufsicht über Schuldbetreibung und Konkurs des Bundesamtes für Justiz erlassenen Richtlinien.2. Elektronische Daten können nach der Verordnung des EJPD vom 9. Februar 2011 [^52] über die elektronische Übermittlung im Betreibungswesen und der Verordnung SHAB vom 15. Februar 2006[^53] verwendet werden. |
+| Weitere Informationen: | 1. Es gelten die von der Oberaufsicht über Schuldbetreibung und Konkurs des Bundesamtes für Justiz erlassenen Richtlinien.2. Elektronische Daten können nach der Verordnung des EJPD vom 9. Februar 2011 [^56] über die elektronische Übermittlung im Betreibungswesen und der Verordnung SHAB vom 15. Februar 2006[^57] verwendet werden. |
 
 ### 09.06. Befragung für den Produzenten- und Importpreisindex
 
@@ -1838,16 +1804,16 @@ Anhang 1
 | Mitwirkende bei der Durchführung: | – |
 | Weitere Informationen: | – |
 
-### 09.14. Befragung für die landwirtschaftliche Betriebszählung
+### 09.14. Landwirtschaftliche Strukturerhebung
 
 | Zuständiges Organ: | Bundesamt für Statistik |
 |---|---|
-| Gegenstand: | Betriebsfläche, Tierbestand, Beschäftigte und weitere Daten zur Ausbildung, ausserbetriebliche Tätigkeiten, Betriebsverhältnisse, innerbetriebliche Diversifikation, Mechanisierung, Ausrüstung, Bewässerung und Bodenbearbeitung |
-| Art und Methode: | Die landwirtschaftliche Betriebszählung setzt sich zusammen aus:a. Strukturerhebung:via das Agrarinformationssystem des Bundesamtes für Landwirtschaft, Daten der Landwirtschaftsbetriebe, die von der Umsetzung von agrarpolitischen Massnahmen und Massnahmen zur Bekämpfung von Tierseuchen- betroffen sind;via Daten der Tierverkehrsdatenbank (TVD) von Identitas, Daten der Rindvieh-, Wasserbüffel-, Bisons-, Equiden-, Schaf- und Ziegenbestände;b. Ergänzungsbefragung:bei allen Landwirtschaftsbetrieben, die nicht von der Umsetzung von agrarpolitischen Massnahmen und Massnahmen zur Bekämpfung von Tierseuchen betroffen sind;c. Zusatzbefragung:bei einer Stichprobe zur Erhebung der aus den Buchstaben a und b nicht verfügbaren Merkmalen. |
+| Gegenstand: | Anzahl Landwirtschaftsbetriebe, landwirtschaftliche Nutzfläche, Tierbestand, Beschäftigte |
+| Art und Methode: | Erhebung von Administrativdaten aus dem Informationssystem für Betriebs-, Struktur- und Beitragsdaten (AGIS) des Bundesamts für Landwirtschaft; die Landwirtschaftsbetriebe werden vom BFS definiert |
 | Auskunftspflicht: | Obligatorisch |
-| Periodizität und Zeitpunkt der Durchführung: | Strukturerhebung: Die Kantone liefern die Daten bis spätestens am 31. Dezember jedes Kalenderjahrs. Ergänzungsbefragung: alle drei Jahre (2022, 2025, 2028, 2031); im Frühling Zusatzbefragung alle drei bis vier Jahre (2020, 2023, 2026, 2030); im Herbst |
-| Mitwirkende bei der Durchführung: | Kantone |
-| Weitere Informationen: | Die Landwirtschaftsbetriebe werden vom BFS definiert. Strukturerhebung: Die Daten werden gestützt auf die Verordnung vom 23. Oktober 2013[^54] über Informationssysteme im Bereich der Landwirtschaft im Rahmen der Umsetzung der agrarpolitischen Massnahmen und der Massnahmen zur Bekämpfung von Tierseuchen durch die Kantone erhoben. Ergänzungsbefragung und Zusatzbefragung: Die Daten werden direkt durch das BFS erhoben. |
+| Periodizität und Zeitpunkt der Durchführung: | Jährlich, Dezember provisorische Daten, Januar definitive Daten. |
+| Mitwirkende bei der Durchführung: | – |
+| Weitere Informationen: | Verordnung vom 23. Oktober 2013[^58] über Informationssysteme im Bereich der Landwirtschaft |
 
 ### 09.15. Befragung für die Statistik der Schlachtungen
 
@@ -1912,7 +1878,7 @@ Anhang 1
 | Art und Methode: | Vollbefragung der Papier-, der Zellstoff-, der Spanplatten- und der Faserplattenfabriken |
 | Auskunftspflicht: | Freiwillig |
 | Periodizität und Zeitpunkt der Durchführung: | Jährlich; Februar bis März |
-| Mitwirkende bei der Durchführung: | – |
+| Mitwirkende bei der Durchführung: | BFS |
 | Weitere Informationen: | – |
 
 ### 09.21. Erhebung für die eidgenössische Jagdstatistik
@@ -1937,7 +1903,7 @@ Anhang 1
 | Mitwirkende bei der Durchführung: | – |
 | Weitere Informationen: | – |
 
-### 09.23. Befragung für die schweizerische Forststatistik (Testbetriebsnetz)
+### 09.23. Befragung für das forstwirtschaftliche Testbetriebsnetz der Schweiz (TBN)
 
 | Zuständiges Organ: | Bundesamt für Umwelt |
 |---|---|
@@ -1955,9 +1921,9 @@ Anhang 1
 | Gegenstand: | Kosten und Merkmale der geplanten, der im Bau befindlichen sowie der abgeschlossenen Bauten; Ausgaben für öffentliche Unterhaltsarbeiten; Anzahl und Merkmale der Gebäude und der Wohnungen |
 | Art und Methode: | Vollerhebung im Rahmen der Aktualisierung des GWR, Befragung von Bauherrinnen und Bauherren, Architektinnen und Architekten, Amtsstellen sowie Unternehmen |
 | Auskunftspflicht: | Obligatorisch |
-| Periodizität und Zeitpunkt der Durchführung: | Vierteljährlich oder jährlich |
+| Periodizität und Zeitpunkt der Durchführung: | Jährlich |
 | Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | Verordnung vom 9. Juni 2017[^55] über das eidgenössische Gebäude- und Wohnungsregister |
+| Weitere Informationen: | Verordnung vom 9. Juni 2017[^59] über das eidgenössische Gebäude- und Wohnungsregister |
 
 ### 09.25. Befragung für die Zählung der leerstehenden Wohnungen
 
@@ -1970,7 +1936,7 @@ Anhang 1
 | Mitwirkende bei der Durchführung: | Kantone, Gemeinden (Mitwirkung obligatorisch) |
 | Weitere Informationen: | – |
 
-### 09.26. Befragung für die konjunkturelle Umsatzstatistik
+### 09.26. Befragung für die Konjunkturerhebung Umsatz
 
 | Zuständiges Organ: | Bundesamt für Statistik |
 |---|---|
@@ -2067,7 +2033,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Laufend |
 | Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | Nach dem Zolltarifgesetz vom 9. Oktober 1986[^56] werden die Ein- und Ausfuhren nach den Nummern des schweizerischen Gebrauchszolltarifs veröffentlicht. |
+| Weitere Informationen: | Nach dem Zolltarifgesetz vom 9. Oktober 1986[^60] werden die Ein- und Ausfuhren nach den Nummern des schweizerischen Gebrauchszolltarifs veröffentlicht. |
 
 ### 09.35. Befragung für die schweizerische Transitstatistik
 
@@ -2089,7 +2055,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Laufend; Ende des Monats |
 | Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | Waren, die dem Mineralölsteuergesetz vom 21. Juni 1996[^57] unterliegen |
+| Weitere Informationen: | Waren, die dem Mineralölsteuergesetz vom 21. Juni 1996[^61] unterliegen |
 
 ### 09.37. Befragung zu den kollektiven Arbeitsstreitigkeiten
 
@@ -2122,7 +2088,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Laufend |
 | Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | Tierseuchenverordnung vom 27. Juni 1995[^58] Verordnung vom 27. April 2022[^59] über Informationssysteme des BLV für die Lebensmittelkette |
+| Weitere Informationen: | Tierseuchenverordnung vom 27. Juni 1995[^62] Verordnung vom 27. April 2022[^63] über Informationssysteme des BLV für die Lebensmittelkette |
 
 ### 09.40. Erhebung für die Tierversuchsstatistik
 
@@ -2133,7 +2099,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Laufend |
 | Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | Tierschutzverordnung vom 23. April 2008[^60] Animex-ch-Verordnung vom 1. September 2010[^61] |
+| Weitere Informationen: | Tierschutzverordnung vom 23. April 2008[^64] Animex-ch-Verordnung vom 1. September 2010[^65] |
 
 ### 09.41. Befragung für die zentrale Auswertung von Buchhaltungsdaten landwirtschaftlicher Betriebe
 
@@ -2144,7 +2110,7 @@ Anhang 1
 | Auskunftspflicht: | Freiwillig |
 | Periodizität und Zeitpunkt der Durchführung: | Jährlich; Januar bis September |
 | Mitwirkende bei der Durchführung: | Landwirtschaftliche Treuhandstellen, Treuhandverband Landwirtschaft Schweiz Treuland, Befragungsinstitute |
-| Weitere Informationen: | Nach Artikel 185 Absatz 1<sup>bis</sup> des Landwirtschaftsgesetzes vom 29. April 1998[^62] und der Verordnung vom 7. Dezember 1998[^63] über die Beurteilung der Nachhaltigkeit in der Landwirtschaft |
+| Weitere Informationen: | Nach Artikel 185 Absatz 1<sup>bis</sup> des Landwirtschaftsgesetzes vom 29. April 1998[^66] und der Verordnung vom 7. Dezember 1998[^67] über die Beurteilung der Nachhaltigkeit in der Landwirtschaft |
 
 ### 09.42. Befragung für das regionale und betriebsspezifische Agrarumweltmonitoring MAUS
 
@@ -2166,7 +2132,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Jährlich; Anfang Januar bis Ende September |
 | Mitwirkende bei der Durchführung: | Kantone |
-| Weitere Informationen: | Die Kantone werden für ihre Arbeit entschädigt. Artikel 185 des Landwirtschaftsgesetzes und Artikel 9 der Obstverordnung vom 23. Oktober 2013[^64] |
+| Weitere Informationen: | Die Kantone werden für ihre Arbeit entschädigt. Artikel 185 des Landwirtschaftsgesetzes und Artikel 9 der Obstverordnung vom 23. Oktober 2013[^68] |
 
 ### 09.44. Erhebung für die Rebbau-Statistik
 
@@ -2177,7 +2143,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Jährlich; November bis Januar |
 | Mitwirkende bei der Durchführung: | Kantone |
-| Weitere Informationen: | Die Daten der Rebbaustatistik stammen aus den im Rahmen der Weinverordnung vom 14. November 2007[^65] erhobenen Daten der Kantone. |
+| Weitere Informationen: | Die Daten der Rebbaustatistik stammen aus den im Rahmen der Weinverordnung vom 14. November 2007[^69] erhobenen Daten der Kantone. |
 
 ### 09.45. Befragung für die Pensionskassenstatistik
 
@@ -2221,7 +2187,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Laufend |
 | Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | Verordnung vom 16. Dezember 2016[^66] über das Schlachten und die Fleischkontrolle Verordnung vom über Informationssysteme des BLV für die Lebensmittelkette |
+| Weitere Informationen: | Verordnung vom 16. Dezember 2016[^70] über das Schlachten und die Fleischkontrolle Verordnung vom über Informationssysteme des BLV für die Lebensmittelkette |
 
 ### 09.49. Erhebung «Informationssystem Antibiotikaverschreibungen für Tiere in der Schweiz»
 
@@ -2232,7 +2198,7 @@ Anhang 1
 | Auskunftspflicht: | Obligatorisch |
 | Periodizität und Zeitpunkt der Durchführung: | Laufend |
 | Mitwirkende bei der Durchführung: | – |
-| Weitere Informationen: | Verordnung vom 31. Oktober 2018[^67] über das Informationssystem Antibiotika in der Veterinärmedizin |
+| Weitere Informationen: | Verordnung vom 31. Oktober 2018[^71] über das Informationssystem Antibiotika in der Veterinärmedizin |
 
 Anhang 2
 
@@ -2242,20 +2208,21 @@ Anhang 2
 
 Als Körperschaften, Anstalten und übrige juristische Personen, die teilweise dem BStatG unterstellt sind, gelten:
 
-- 1 der Bereich der Eidgenössischen Technischen Hochschulen (ETH-Bereich) bestehend aus:
-- 1.1 dem ETH-Rat, einschliesslich seines Stabs,
-- 1.2 der Eidgenössischen Technischen Hochschule Zürich, einschliesslich der Konjunkturforschungsstelle
-- 1.3 der Eidgenössischen Technischen Hochschule Lausanne,
-- 1.4 dem Paul Scherrer Institut,
-- 1.5 der Eidgenössischen Materialprüfungs- und Forschungsanstalt,
-- 1.6 der Eidgenössischen Forschungsanstalt für Wald, Schnee und Landschaft,
-- 1.7 der Eidgenössischen Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz;
-- 2. der Sammelstelle für die Statistik der Unfallversicherung, geführt von der Schweizerischen Unfallversicherungsanstalt;
-- 3. der Schweizerischen Beratungsstelle für Unfallverhütung;
+- 1
+  der Bereich der Eidgenössischen Technischen Hochschulen (ETH-Bereich) bestehend aus:
+  - 1.1 dem ETH-Rat, einschliesslich seines Stabs,
+  - 1.2 der Eidgenössischen Technischen Hochschule Zürich, einschliesslich der Konjunkturforschungsstelle
+  - 1.3 der Eidgenössischen Technischen Hochschule Lausanne,
+  - 1.4 dem Paul Scherrer Institut,
+  - 1.5 der Eidgenössischen Materialprüfungs- und Forschungsanstalt,
+  - 1.6 der Eidgenössischen Forschungsanstalt für Wald, Schnee und Landschaft,
+  - 1.7 der Eidgenössischen Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz;
+- 2. die Sammelstelle für die Statistik der Unfallversicherung, geführt von der Schweizerischen Unfallversicherungsanstalt;
+- 3. die Schweizerische Beratungsstelle für Unfallverhütung;
 - 4. der Statistische Dienst des Schweizer Bauernverbandes;
-- 5. der Stiftung Gemeinsame Einrichtung KVG;
-- 6. der Eidgenössischen Kommission für Jugend- und Rekrutenbefragungen;
-- 7. der Nationalen Krebsregistrierungsstelle.
+- 5. …
+- 6. die Eidgenössische Kommission für Jugend- und Rekrutenbefragungen;
+- 7. die Nationale Krebsregistrierungsstelle.
 
 Anhang 3
 
@@ -2265,7 +2232,7 @@ Anhang 3
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^68]
+…[^72]
 
 [^1]: SR 431.01
 [^2]: SR 431.02
@@ -2277,61 +2244,65 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^8]: SR 431.112.1
 [^9]: SR 235.11
 [^10]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^11]: SR 0.431.026.81
-[^12]: Verordnung (EG) Nr. 223/2009 des Europäischen Parlaments und des Rates vom 11. März 2009 über Europäische Statistiken und zur Aufhebung der Verordnung (EG, Euratom) Nr. 1101/2008 des Europäischen Parlaments und des Rates über die Übermittlung von unter die Geheimhaltungspflicht fallenden Informationen an das Statistische Amt der Europäischen Gemeinschaften, der Verordnung (EG) Nr. 322/97 des Rates über die Gemeinschaftsstatistiken und des Beschlusses 89/382/EWG, Euratom des Rates zur Einsetzung eines Ausschusses für das Statistische Programm der Europäischen Gemeinschaften, ABl. L 87 vom 31.3.2009, S. 164; geändert durch Verordnung (EU) 2015/759, Fassung gemäss ABl. L 123 vom 19.5.2015, S. 90.
-[^13]: Verordnung (EU) Nr. 557/2013 der Kommission vom 17. Juni 2013 zur Durchführung der Verordnung (EG) Nr. 223/2009 des Europäischen Parlaments und des Rates über europäische Statistiken in Bezug auf den Zugang zu vertraulichen Daten für wissenschaftliche Zwecke und zur Aufhebung der Verordnung (EG) Nr. 831/2002 der Kommission, Fassung gemäss ABl. L 164 vom 18.6.2013, S. 16.
-[^14]: SR 172.019.1
-[^15]: [AS 1993 2093; 2006 2799;2008 3463;2022 568 Anhang 2 Ziff. II 51; 2023 735 Anhang 2 Ziff. II 25]
-[^16]: [AS 1993 2100; 2002 2067; 2008 315; 2009 3967; 2010 1647, 3875; 2011 4035, 4921; 2012 3133, 4651; 2013 5399; 2014 3629; 2015 4311; 2016 3957; 2017 3459 Anhang 2 Ziff. II 1; 2018 775, 2019 Anhang 2 Ziff. 1, 4095; 2020 19; 2021 589, 657, 800 Anhang Ziff. II 13; 2022 568 Anhang 2 Ziff. II 52, 698 Anhang 10 Ziff. II 17]
-[^17]: SR 510.625
-[^18]: SR 211.112.2
-[^19]: SR 431.112.1
+[^11]: Aufgehoben durch Ziff. I der V vom 2. Sept. 2026, mit Wirkung seit 15. Okt. 2026 (AS 2026 472).
+[^12]: SR 172.019.1
+[^13]: [AS 1993 2093; 2006 2799;2008 3463;2022 568 Anhang 2 Ziff. II 51; 2023 735 Anhang 2 Ziff. II 25]
+[^14]: [AS 1993 2100; 2002 2067; 2008 315; 2009 3967; 2010 1647, 3875; 2011 4035, 4921; 2012 3133, 4651; 2013 5399; 2014 3629; 2015 4311; 2016 3957; 2017 3459 Anhang 2 Ziff. II 1; 2018 775, 2019 Anhang 2 Ziff. 1, 4095; 2020 19; 2021 589, 657, 800 Anhang Ziff. II 13; 2022 568 Anhang 2 Ziff. II 52, 698 Anhang 10 Ziff. II 17]
+[^15]: SR 510.625
+[^16]: SR 211.112.2
+[^17]: SR 431.112.1
+[^18]: SR 823.11
+[^19]: SR 837.0
 [^20]: SR 823.11
 [^21]: SR 837.063.1
-[^22]: SR 837.0
-[^23]: SR 221.213.11
-[^24]: SR 412.10
-[^25]: SR 420.171
-[^26]: SR 721.80
-[^27]: SR 730.0
-[^28]: SR 443.1
-[^29]: SR 443.11
-[^30]: SR 311.0
-[^31]: SR 312.5
-[^32]: SR 0.311.35
-[^33]: SR 512.21
-[^34]: SR 818.101.1
-[^35]: SR 818.101
-[^36]: SR 832.10
-[^37]: SR 832.102
-[^38]: SR 810.11
-[^39]: SR 818.33
+[^22]: SR 221.213.11
+[^23]: SR 412.10
+[^24]: SR 420.171
+[^25]: SR 721.80
+[^26]: SR 730.0
+[^27]: SR 443.1
+[^28]: SR 443.11
+[^29]: SR 311.0
+[^30]: SR 312.5
+[^31]: SR 0.311.35
+[^32]: SR 512.21
+[^33]: SR 818.101.1
+[^34]: SR 818.101
+[^35]: SR 832.10
+[^36]: SR 832.102
+[^37]: SR 810.11
+[^38]: SR 818.33
+[^39]: SR 812.121
 [^40]: SR 812.121
 [^41]: SR 725.116.2
 [^42]: SR 725.116.21
 [^43]: SR 814.600
 [^44]: SR 814.610
-[^45]: SR 0.814.01
-[^46]: SR 814.01
-[^47]: SR 814.318.142.1
-[^48]: SR 0.814.327
-[^49]: SR 700
-[^50]: SR 510.62
-[^51]: SR 510.620
-[^52]: SR 281.112.1
-[^53]: SR 221.415
-[^54]: SR 919.117.71
-[^55]: SR 431.841
-[^56]: SR 632.10
-[^57]: SR 641.61
-[^58]: SR 916.401
-[^59]: SR 916.408
-[^60]: SR 455.1
-[^61]: SR 455.61
-[^62]: SR 910.1
-[^63]: SR 919.118
-[^64]: SR 916.131.11
-[^65]: SR 916.140
-[^66]: SR 817.190
-[^67]: SR 812.214.4
-[^68]: Die Änderungen können unter AS 2025 318 konsultiert werden.
+[^45]: SR 814.81
+[^46]: Die Richtlinien können abgerufen werden unter: www.ipcc-nggip.iges.or.jp > Publications > 2006 IPCC Guidelines for National Greenhouse Gas Inventories.
+[^47]: Die Weiterentwicklung des Jahres 2019 der Richtlinien kann abgerufen werden unter: www.ipcc-nggip.iges.or.jp > Publications > 2019 Refinement to the 2006 IPCC Guidelines for National Greenhouse Gas Inventories.
+[^48]: SR 0.814.01
+[^49]: SR 0.814.012
+[^50]: SR 814.01
+[^51]: SR 814.318.142.1
+[^52]: SR 0.814.327
+[^53]: SR 700
+[^54]: SR 510.62
+[^55]: SR 510.620
+[^56]: SR 281.112.1
+[^57]: SR 221.415
+[^58]: SR 919.117.71
+[^59]: SR 431.841
+[^60]: SR 632.10
+[^61]: SR 641.61
+[^62]: SR 916.401
+[^63]: SR 916.408
+[^64]: SR 455.1
+[^65]: SR 455.61
+[^66]: SR 910.1
+[^67]: SR 919.118
+[^68]: SR 916.131.11
+[^69]: SR 916.140
+[^70]: SR 817.190
+[^71]: SR 812.214.4
+[^72]: Die Änderungen können unter AS 2025 318 konsultiert werden.

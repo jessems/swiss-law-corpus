@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/318"
 title: "Ordinanza del 30 aprile 2025 sulla statistica federale (OStatF)"
 short: "OStatF"
 lang: "it"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/318/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2025-318-20250601-it-xml-8.xml"
+version: "2026-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/318/20261015/it/xml/fedlex-data-admin-ch-eli-cc-2025-318-20261015-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla statistica federale
 
 (OStatF)
 
-del 30 aprile 2025 (Stato 1° giugno 2025)
+del 30 aprile 2025 (Stato 15 ottobre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -364,12 +364,7 @@ Gli organi responsabili possono mettere, in maniera appropriata, i dati di perso
 
 <sup>2</sup> Gli organi responsabili possono trasmettere i dati amministrativi personali sottoposti all’obbligo di segreto in virtù di una legge speciale e ricevuti in virtù dell’articolo 7 capoverso 2 o dell’articolo 10 capoverso 5 LStat unicamente in forma completamente anonimizzata.
 
-<sup>3</sup>
-
-Le disposizioni seguenti regolano la comunicazione di dati individuali nel quadro dell’Accordo del 26 ottobre 2004[^11] tra la Confederazione Svizzera e la Comunità europea sulla cooperazione nel settore statistico:
-
-- a. le disposizioni del regolamento (CE) n. 223/2009[^12];
-- b. le disposizioni del regolamento (CE) n. 557/2013[^13].
+<sup>3</sup> …[^11]
 
 <sup>4</sup> Gli organi responsabili sono autorizzati a comunicare dati di persone fisiche e quelli di persone giuridiche ai partner del sistema della statistica federale (art. 14 cpv. 3) se questi ultimi hanno bisogno di tali dati per eseguire lavori statistici, ossia per plausibilizzare dati e per effettuare collegamenti ai sensi dell’articolo 30. I dettagli sono definiti in un contratto di protezione dei dati.
 
@@ -402,7 +397,7 @@ Il committente che fornisce dati di terzi da collegare tra loro o con dati racco
 
 ###### Art. 40 Pubblicazione delle basi e dei risultati statistici (art. 18 LStat nonché art. 10 cpv. 1 e 4 LMETA)
 
-<sup>1</sup> I produttori di statistiche della Confederazione pubblicano le basi e i principali risultati statistici elencati nel portafoglio ai sensi dell’articolo 9 sotto forma di dati aperti conformemente all’articolo 14 dell’ordinanza del 2 aprile 2025[^14] sui servizi digitali e la trasformazione digitale nell’Amministrazione federale.
+<sup>1</sup> I produttori di statistiche della Confederazione pubblicano le basi e i principali risultati statistici elencati nel portafoglio ai sensi dell’articolo 9 sotto forma di dati aperti conformemente all’articolo 14 dell’ordinanza del 2 aprile 2025[^12] sui servizi digitali e la trasformazione digitale nell’Amministrazione federale.
 
 <sup>2</sup> I grafici e le tabelle di un set di dati pubblicato conformemente alle disposizioni del capoverso 1 non devono essere pubblicati sotto forma leggibile a macchina né in un formato aperto.
 
@@ -507,8 +502,8 @@ I numeri di telefono di persone non iscritte in un elenco telefonico pubblico po
 
 Sono abrogate:
 
-- 1. l’ordinanza del 30 giugno 1993[^15] sull’organizzazione della statistica federale;
-- 2. l’ordinanza del 30 giugno 1993[^16] sulle rilevazioni statistiche.
+- 1. l’ordinanza del 30 giugno 1993[^13] sull’organizzazione della statistica federale;
+- 2. l’ordinanza del 30 giugno 1993[^14] sulle rilevazioni statistiche.
 
 ###### Art. 48 Modifica di altri atti normativi
 
@@ -524,7 +519,7 @@ Allegato 1
 
 # Elenco delle collezioni per tema
 
-## 00. Registri e altre basi per la produzione statistica
+## 00. Fondamenti del sistema statistico
 
 ### 00.01. Indagine per l’aggiornamento del Registro delle imprese e degli stabilimenti
 
@@ -557,7 +552,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | continuativa |
 | Partecipanti: | – |
-| Informazioni supplementari: | LArRa ordinanza del 21 maggio 2008[^17] sui nomi geografici |
+| Informazioni supplementari: | LArRa ordinanza del 21 maggio 2008[^15] sui nomi geografici |
 
 ### 00.04. Rilevazione dei codici degli Stati e dei territori utilizzati nelle statistiche della Confederazione
 
@@ -579,7 +574,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | continuativa |
 | Partecipanti: | – |
-| Informazioni supplementari: | articolo 1 capoverso 4 dell’ordinanza del 28 aprile 2004[^18] sullo stato civile |
+| Informazioni supplementari: | articolo 1 capoverso 4 dell’ordinanza del 28 aprile 2004[^16] sullo stato civile |
 
 ## 0.1 Popolazione
 
@@ -594,7 +589,7 @@ Allegato 1
 | Partecipanti: | – |
 | Informazioni supplementari: | 1. La notifica delle cause di natimortalità avviene per via elettronica o postale da parte del medico o del personale ostetrico direttamente all’UST2. L’UST può inviare al medico competente richieste di informazioni complementari per migliorare la qualità delle proprie statistiche |
 
-### 01.02. Indagine sulle forze di lavoro in Svizzera (RIFOS)
+### 01.02. Indagine per la rilevazione sulle forze di lavoro in Svizzera (RIFOS)
 
 | Organo responsabile: | Ufficio federale di statistica |
 |---|---|
@@ -628,11 +623,11 @@ Allegato 1
 | Partecipanti: | – |
 | Informazioni supplementari: | – |
 
-### 01.05. Indagine strutturale (RS)
+### 01.05. Indagine per la rilevazione strutturale (RS)
 
 | Organo responsabile: | Ufficio federale di statistica |
 |---|---|
-| Oggetto: | caratteristiche di cui all’articolo 6 capoverso 2 lettera a della legge del 22 giugno 2007 sul censimento e del programma di rilevazione di cui all’articolo 9 dell’ordinanza del 19 dicembre 2008[^19] sul censimento |
+| Oggetto: | caratteristiche di cui all’articolo 6 capoverso 2 lettera a della legge del 22 giugno 2007 sul censimento e del programma di rilevazione di cui all’articolo 9 dell’ordinanza del 19 dicembre 2008[^17] sul censimento |
 | Tipo e metodo: | indagine scritta condotta con questionari online e cartacei su un campione rappresentativo di 200 000 persone di almeno 15 anni viventi in un’economia domestica privata; rilevazione di dati amministrativi e dei registri: STATPOP, REA, SEA, RIS, casse di compensazione AVS, lista dei membri della Chiesa cattolico-cristiana |
 | Restrizione alla possibilità di ampliamento: | conformemente all’articolo 21 dell’ordinanza sul censimento |
 | Obbligo d’informare: | informazione obbligatoria |
@@ -669,7 +664,7 @@ Allegato 1
 | Organo responsabile: | Ufficio federale di statistica |
 |---|---|
 | Oggetto: | caratteristiche sociodemografiche ed economiche, moduli tematici differenti da un’indagine all’altra |
-| Tipo e metodo: | indagine su un campione di persone viventi in un’economia domestica privata, rilevazioni di dati amministrativi e di registri: STATPOP, RIS, SEA, NRS, registri delle assicurazioni sociali (UCC, casse AVS e SECO) e SHS |
+| Tipo e metodo: | indagine su un campione compreso tra 3000 e 10 000 persone viventi in un’economia domestica privata, rilevazioni di dati amministrativi e di registri: STATPOP, RIS, SEA, NRS, registri delle assicurazioni sociali (UCC, casse AVS e SECO) e SHS |
 | Obbligo d’informare: | informazione facoltativa |
 | Periodicità e data di esecuzione: | in base alle necessità |
 | Partecipanti: | istituti di sondaggio |
@@ -680,7 +675,7 @@ Allegato 1
 | Organo responsabile: | Ufficio federale di statistica |
 |---|---|
 | Oggetto: | razzismo, xenofobia, ostilità nei confronti delle persone musulmane, ostilità nei confronti delle persone di colore, ostilità nei confronti delle persone ebree, esperienza di discriminazione, variabili sociodemografiche ed economiche |
-| Tipo e metodo: | indagine su un campione rappresentativo di 3000 persone dai 15 agli 88 anni viventi in un’economia domestica privata |
+| Tipo e metodo: | indagine su un campione rappresentativo compreso tra 3000 e 10 000 persone dai 15 agli 88 anni viventi in un’economia domestica privata |
 | Obbligo d’informare: | informazione facoltativa |
 | Periodicità e data di esecuzione: | ogni due anni |
 | Partecipanti: | istituti di sondaggio |
@@ -690,8 +685,8 @@ Allegato 1
 
 | Organo responsabile: | Ufficio federale di statistica |
 |---|---|
-| Oggetto: | caratteristiche di cui all’articolo 6 della legge del 23 giugno 2006 sull’armonizzazione dei registri (LArRa) nonché del programma di rilevazione di cui all’articolo 9 dell’ordinanza sul censimento; dati selezionati tratti dai registri di persone sull’effettivo e sui movimenti (nascite, decessi, cambiamenti di stato civile, movimenti migratori, acquisto della cittadinanza svizzera, cambiamento dello statuto di soggiorno ecc.) della popolazione residente permanente di nazionalità svizzera e straniera, della popolazione residente non permanente di nazionalità straniera e della popolazione residente nel domicilio secondario; dati su edifici e abitazioni (comprese le coordinate geografiche) e dati su lavoro e reddito |
-| Tipo e metodo: | rilevazione totale di dati amministrativi: registri cantonali e comunali degli abitanti, Infostar, SIMIC; sistema di informazione Ordipro; registri delle assicurazioni sociali (UCC e SECO), RIS, REA; SEA; BEVNAT, SE |
+| Oggetto: | caratteristiche di cui all’articolo 6 LArRa nonché del programma di rilevazione di cui all’articolo 9 dell’ordinanza sul censimento; dati selezionati tratti dai registri di persone sull’effettivo e sui movimenti (nascite, decessi, cambiamenti di stato civile, movimenti migratori, acquisizione della cittadinanza svizzera, cambiamento dello statuto di soggiorno ecc.) della popolazione residente permanente di nazionalità svizzera e straniera, della popolazione residente non permanente di nazionalità straniera e della popolazione residente con domicilio secondario; dati su edifici e abitazioni (comprese le coordinate geografiche) e dati su lavoro e reddito |
+| Tipo e metodo: | rilevazione totale di dati amministrativi: registri cantonali e comunali degli abitanti, Infostar, SIMIC, sistema di informazione Ordipro, registri delle assicurazioni sociali (UCC e SECO), RIS, REA, SEA, BEVNAT, SE, LABB, rilevazione per la statistica dei beneficiari dell’aiuto sociale, indagine per la rilevazione della struttura dei salari, censimenti federali della popolazione del 1990 e del 2000 |
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | trimestrale |
 | Partecipanti: | – |
@@ -708,7 +703,7 @@ Allegato 1
 | Partecipanti: | – |
 | Informazioni supplementari: | legge sul censimento e ordinanza sul censimento |
 
-### 01.12. Indagine sui servizi di collocamento privati e pubblici e sulla fornitura di personale a prestito
+### 01.12. Indagine sui servizi di collocamento privati e sulla fornitura di personale a prestito
 
 | <br>Organo responsabile: | Segreteria di Stato dell’economia |
 |---|---|
@@ -717,51 +712,20 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | annuale |
 | Partecipanti: | Cantoni |
-| Informazioni supplementari: | legge federale del 6 ottobre 1989[^20] sul collocamento e il personale a prestito |
+| Informazioni supplementari: | legge federale del 6 ottobre 1989[^18] sul collocamento e il personale a prestito |
 
-### 01.13. Rilevazione per la statistica sull’assicurazione contro la disoccupazione e l’indennità d’insolvenza
+### 01.13. Indagine per la statistica sulla disoccupazione e sulle prestazioni dell’assicurazione contro la disoccupazione
 
 | <br>Organo responsabile: | Segreteria di Stato dell’economia |
 |---|---|
-| Oggetto: | finanze e ammontare delle prestazioni dell’assicurazione contro la disoccupazione: contributi, prestazioni, prestiti, fondi di garanzia, spese amministrative; caratteristiche dei beneficiari di prestazioni |
-| Tipo e metodo: | rilevazione di dati amministrativi presso le casse dell’assicurazione contro la disoccupazione |
-| Obbligo d’informare: | informazione obbligatoria |
+| Oggetto: | disoccupati e persone in cerca d’impiego iscritte presso gli uffici regionali di collocamento, tenuto conto di diversi criteri sociodemografici; beneficiari (persone fisiche e giuridiche) di prestazioni dell’assicurazione contro la disoccupazione in base a diversi criteri sociodemografici e socioeconomici; posti vacanti annunciati dagli uffici regionali di collocamento in base a diversi criteri economici |
+| Tipo e metodo: | indagine totale tra tutte le persone iscritte presso gli uffici regionali di collocamento, rilevazione totale dei dati amministrativi e dei registri: sistemi d’informazione per l’assicurazione contro la disoccupazione e l’analisi del mercato del lavoro (OSI-AD), RS, indagine per la statistica dell’impiego, STATENT, REA, RIS, elenco ufficiale dei Comuni della Svizzera |
+| Obbligo d’informare: | informazione obbligatoria per le persone aventi diritto alle prestazioni dell’assicurazione contro la disoccupazione; informazione facoltativa per altre persone in cerca d’impiego informazione obbligatoria per gli annunci di lavoro relativi a professioni soggette all’obbligo di annuncio; informazione facoltativa per altre professioni |
 | Periodicità e data di esecuzione: | mensile |
-| Partecipanti: | – |
-| Informazioni supplementari: | ordinanza del 26 maggio 2021[^21] sui sistemi d’informazione AD |
+| Partecipanti: | uffici regionali di collocamento, casse di disoccupazione |
+| Informazioni supplementari: | legge del 25 giugno 1982[^19] sull’assicurazione contro la disoccupazione legge del 6 ottobre 1989[^20] sul collocamento ordinanza del 26 maggio 2021[^21] sui sistemi d’informazione AD |
 
-### 01.14. Rilevazione dei posti liberi
-
-| <br>Organo responsabile: | Segreteria di Stato dell’economia |
-|---|---|
-| Oggetto: | posti liberi annunciati agli uffici del lavoro |
-| Tipo e metodo: | rilevazione parziale dei dati amministrativi del sistema di informazione COLSTA |
-| Obbligo d’informare: | informazione facoltativa |
-| Periodicità e data di esecuzione: | mensile |
-| Partecipanti: | uffici del lavoro cantonali e comunali |
-| Informazioni supplementari: | ordinanza sui sistemi d’informazione AD |
-
-### 01.15. Rilevazione delle persone disoccupate registrate e delle persone in cerca d’impiego non disoccupate
-
-| <br>Organo responsabile: | Segreteria di Stato dell’economia |
-|---|---|
-| Oggetto: | persone in cerca d’impiego secondo caratteristiche socioeconomiche |
-| Tipo e metodo: | rilevazione totale dei dati amministrativi del sistema d’informazione COLSTA |
-| Obbligo d’informare: | informazione obbligatoria per i disoccupati aventi diritto alle prestazioni dell’assicurazione contro la disoccupazione |
-| Periodicità e data di esecuzione: | mensile |
-| Partecipanti: | uffici del lavoro cantonali e comunali |
-| Informazioni supplementari: | ordinanza sui sistemi d’informazione AD |
-
-### 01.16. Rilevazione sui provvedimenti inerenti al mercato del lavoro (PML)
-
-| <br>Organo responsabile: | Segreteria di Stato dell’economia |
-|---|---|
-| Oggetto: | provvedimenti inerenti al mercato del lavoro |
-| Tipo e metodo: | rilevazione totale dei dati amministrativi del sistema d’informazione COLSTA |
-| Obbligo d’informare: | informazione obbligatoria |
-| Periodicità e data di esecuzione: | annuale; gennaio |
-| Partecipanti: | Cantoni |
-| Informazioni supplementari: | legge del 25 giugno 1982[^22] sull’assicurazione contro la disoccupazione |
+### 01.14.– 01.16.…
 
 ### 01.17. Rilevazione sull’attività delle autorità paritetiche di conciliazione
 
@@ -772,7 +736,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | semestrale; alla fine del semestre |
 | Partecipanti: | Divisioni cantonali della giustizia, tribunali d’appello cantonali |
-| Informazioni supplementari: | ordinanza del 9 maggio 1990[^23] concernente la locazione e l’affitto di locali d’abitazione o commerciali |
+| Informazioni supplementari: | ordinanza del 9 maggio 1990[^22] concernente la locazione e l’affitto di locali d’abitazione o commerciali |
 
 ## 02. Formazione e scienza
 
@@ -785,7 +749,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | annuale |
 | Partecipanti: | Cantoni |
-| Informazioni supplementari: | professioni disciplinate dalla legge federale del 13 dicembre 2002[^24] sulla formazione professionale i Cantoni provvedono all’esecuzione della rilevazione nel loro territorio |
+| Informazioni supplementari: | professioni disciplinate dalla legge federale del 13 dicembre 2002[^23] sulla formazione professionale i Cantoni provvedono all’esecuzione della rilevazione nel loro territorio |
 
 ### 02.02. Rilevazione degli esami finali
 
@@ -940,7 +904,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | annuale, da gennaio a maggio |
 | Partecipanti: | – |
-| Informazioni supplementari: | ordinanza ARAMIS del 29 novembre 2013[^25] |
+| Informazioni supplementari: | ordinanza ARAMIS del 29 novembre 2013[^24] |
 
 ### 02.16. Indagine sulla ricerca e lo sviluppo nelle imprese private
 
@@ -963,7 +927,7 @@ Allegato 1
 | Tipo e metodo: | indagine totale presso le centrali idroelettriche con una potenza ai morsetti dei generatori o con una potenza assorbita dai motori delle pompe di almeno 300 kW |
 | Obbligo d’informare: | informazione facoltativa |
 | Periodicità e data di esecuzione: | annuale |
-| Informazioni supplementari: | i dati rilevati servono, in senso lato, all’esercizio dell’alta sorveglianza sull’utilizzazione delle forze idriche in Svizzera e vengono conservati di conseguenza. I nomi delle aziende e i dati che le riguardano sono pubblicati in virtù dell’articolo 29*a* della legge del 22 dicembre 1916[^26] sull’utilizzazione delle forze idriche |
+| Informazioni supplementari: | i dati rilevati servono, in senso lato, all’esercizio dell’alta sorveglianza sull’utilizzazione delle forze idriche in Svizzera e vengono conservati di conseguenza. I nomi delle aziende e i dati che le riguardano sono pubblicati in virtù dell’articolo 29*a* della legge del 22 dicembre 1916[^25] sull’utilizzazione delle forze idriche |
 
 ### 03.02. Indagine per la statistica dell’elettricità
 
@@ -981,7 +945,7 @@ Allegato 1
 | <br>Organo responsabile: | Ufficio federale dell’energia |
 |---|---|
 | Oggetto: | produzione, importazione ed esportazione, trasformazione e consumo di energia per vettore energetico nei vari settori; numero e potenza degli impianti di produzione energetica da fonti rinnovabili e non rinnovabili; informazioni sulle spese dei consumatori finali, altri dati economici rilevanti sull’energia |
-| Tipo e metodo: | indagine totale e parziale presso le imprese di approvvigionamento energetico, i gestori di impianti di produzione energetica, le imprese dei settori secondario e terziario, le economie domestiche e le associazioni specializzate; rilevazione presso i Cantoni e l’organo d’esecuzione di cui all’articolo 64 della legge federale del 30 settembre 2016[^27] sull’energia (LEne) |
+| Tipo e metodo: | indagine totale e parziale presso le imprese di approvvigionamento energetico, i gestori di impianti di produzione energetica, le imprese dei settori secondario e terziario, le economie domestiche e le associazioni specializzate; rilevazione presso i Cantoni e l’organo d’esecuzione di cui all’articolo 64 della legge federale del 30 settembre 2016[^26] sull’energia (LEne) |
 | Obbligo d’informare: | informazione obbligatoria; facoltativa per le economie domestiche private |
 | Periodicità e data di esecuzione: | mensile e annuale (da gennaio a giugno) |
 | Partecipanti: | istituti di sondaggio, istituto e organizzazione specializzate, l’organo d’esecuzione di cui all’articolo 64 LEne |
@@ -989,16 +953,7 @@ Allegato 1
 
 ## 04. Società
 
-### 04.01. Indagine per la statistica svizzera delle biblioteche
-
-| Organo responsabile: | Ufficio federale di statistica |
-|---|---|
-| Oggetto: | informazioni su struttura, modalità di funzionamento ed evoluzione delle biblioteche |
-| Tipo e metodo: | indagine totale presso tutte le biblioteche aperte al pubblico |
-| Obbligo d’informare: | informazione facoltativa |
-| Periodicità e data di esecuzione: | annuale, in primavera |
-| Partecipanti: | Cantoni |
-| Informazioni supplementari: | – |
+### 04.01. …
 
 ### 04.02. Indagine per la statistica del film e del cinema
 
@@ -1009,7 +964,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | continuativa (cinema), in primavera (piattaforme VoD), in inverno (produzione cinematografica svizzera) |
 | Partecipanti: | ProCinema |
-| Informazioni supplementari: | legge del 14 dicembre 2001[^28] sul cinema; ordinanza del 3 luglio 2002[^29] sul cinema |
+| Informazioni supplementari: | legge del 14 dicembre 2001[^27] sul cinema; ordinanza del 3 luglio 2002[^28] sul cinema |
 
 ### 04.03. Indagine per la statistica svizzera dei musei
 
@@ -1136,7 +1091,7 @@ Allegato 1
 
 | Organo responsabile: | Ufficio federale di statistica |
 |---|---|
-| Oggetto: | tutte le persone che devono prestare un lavoro di pubblica utilità giusta l’articolo 79*a* del Codice penale[^30]; codici d’identificazione, caratteristiche sociodemografiche, alcuni reati commessi e durata delle pene, indicazioni sull’inizio, la fine e l’interruzione del lavoro |
+| Oggetto: | tutte le persone che devono prestare un lavoro di pubblica utilità giusta l’articolo 79*a* del Codice penale[^29]; codici d’identificazione, caratteristiche sociodemografiche, alcuni reati commessi e durata delle pene, indicazioni sull’inizio, la fine e l’interruzione del lavoro |
 | Tipo e metodo: | rilevazione totale presso le autorità cantonali d’esecuzione competenti per il lavoro di pubblica utilità |
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | continuativa |
@@ -1147,7 +1102,7 @@ Allegato 1
 
 | Organo responsabile: | Ufficio federale di statistica |
 |---|---|
-| Oggetto: | tutte le persone che eseguono una pena sotto forma di sorveglianza elettronica conformemente all’articolo 79*b* del Codice penale[^31]; codici d’identificazione, caratteristiche sociodemografiche, alcuni reati commessi e durata delle pene, indicazioni relative all’inizio, alla fine e all’eventuale interruzione di una pena eseguita sotto sorveglianza elettronica |
+| Oggetto: | tutte le persone che eseguono una pena sotto forma di sorveglianza elettronica conformemente all’articolo 79*b* del Codice penale[^30]; codici d’identificazione, caratteristiche sociodemografiche, alcuni reati commessi e durata delle pene, indicazioni relative all’inizio, alla fine e all’eventuale interruzione di una pena eseguita sotto sorveglianza elettronica |
 | Tipo e metodo: | rilevazione totale presso le autorità cantonali d’esecuzione competenti per la sorveglianza elettronica |
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | continuativa |
@@ -1159,7 +1114,7 @@ Allegato 1
 | Organo responsabile: | Ufficio federale di statistica |
 |---|---|
 | Oggetto: | consultazioni presso un centro cantonale di aiuto alle vittime di reati in un anno; tutte le persone che hanno richiesto un indennizzo o una riparazione morale a un’autorità cantonale di indennizzo; caratteristiche sociodemografiche delle vittime e degli autori di reati, rapporto vittima-autore, tipi di reato, tipi di aiuto |
-| Tipo e metodo: | rilevazione totale presso i centri cantonali di aiuto alle vittime di reati, ai sensi della legge federale del 23 marzo 2007[^32] concernente l’aiuto alle vittime di reati e presso le autorità cantonali di indennizzo |
+| Tipo e metodo: | rilevazione totale presso i centri cantonali di aiuto alle vittime di reati, ai sensi della legge federale del 23 marzo 2007[^31] concernente l’aiuto alle vittime di reati e presso le autorità cantonali di indennizzo |
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | annuale, a gennaio per la fine dell’anno precedente |
 | Partecipanti: | – |
@@ -1174,7 +1129,7 @@ Allegato 1
 | Obbligo d’informare: | informazione facoltativa |
 | Periodicità e data di esecuzione: | ogni cinque anni |
 | Partecipanti: | istituti di sondaggio |
-| Informazioni supplementari: | Convenzione di Istanbul dell’11 maggio 2011[^33] |
+| Informazioni supplementari: | Convenzione di Istanbul dell’11 maggio 2011[^32] |
 
 ### 04.18. Rilevazione per la statistica degli esami delle attitudini sportive per il reclutamento
 
@@ -1185,7 +1140,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | annuale |
 | Partecipanti: | – |
-| Informazioni supplementari | ordinanza del 22 novembre 2017[^34] concernente ’obbligo di prestare il servizio militare |
+| Informazioni supplementari | ordinanza del 22 novembre 2017[^33] concernente ’obbligo di prestare il servizio militare |
 
 ### 04.19. Indagine Sport Svizzera
 
@@ -1221,14 +1176,14 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | continuativa |
 | Partecipanti: | – |
-| Informazioni supplementari: | 1. La notifica delle cause di morte avviene per via elettronica o postale da parte del medico direttamente all’UST2. Nel caso in cui il decesso è legato ad una malattia trasmissibile sottoposta all’obbligo di notifica conformemente all’ordinanza del 29 aprile 2015[^35] sulle epidemie, l’UST trasmette all’UFSP i dati ad esso necessari per l’esecuzione dei propri compiti (conformemente all’art. 61 della legge del 28 settembre 2012[^36] sulle epidemie [LEp]). L’UFSP non è autorizzato a comunicare a terzi i dati personali. Esso li distrugge al termine della loro utilizzazione3. Dopo il loro trattamento, i documenti di rilevazione possono essere conservati per scopi di ricerca medica (art. 58 LEp)4. L’UST può trasmettere al medico competente, su espressa domanda degli interessati, le richieste di complementi d’informazione presentate da servizi statistici, ricercatori o centri di ricerca |
+| Informazioni supplementari: | 1. La notifica delle cause di morte avviene per via elettronica o postale da parte del medico direttamente all’UST2. Nel caso in cui il decesso è legato ad una malattia trasmissibile sottoposta all’obbligo di notifica conformemente all’ordinanza del 29 aprile 2015[^34] sulle epidemie, l’UST trasmette all’UFSP i dati ad esso necessari per l’esecuzione dei propri compiti (conformemente all’art. 61 della legge del 28 settembre 2012[^35] sulle epidemie [LEp]). L’UFSP non è autorizzato a comunicare a terzi i dati personali. Esso li distrugge al termine della loro utilizzazione3. Dopo il loro trattamento, i documenti di rilevazione possono essere conservati per scopi di ricerca medica (art. 58 LEp)4. L’UST può trasmettere al medico competente, su espressa domanda degli interessati, le richieste di complementi d’informazione presentate da servizi statistici, ricercatori o centri di ricerca |
 
 ### 05.03. Rilevazione per la statistica dell’assistenza sanitaria
 
 | Organo responsabile: | Ufficio federale di statistica |
 |---|---|
 | Oggetto: | dati dei fornitori di prestazioni dell’assistenza sanitaria relativi a: attività, personale, pazienti, prestazioni, fatturazione, costi di produzione e prodotti secondo la contabilità analitica, costi e ricavi della contabilità finanziaria (compresi salari e immobilizzazioni), nonché dati necessari per il calcolo degli indicatori di qualità della cura dei pazienti; dati relativi alle imprese e alle sedi di attività dei fornitori di prestazioni; dati medici e sociodemografici, date e cause di morte delle persone curate nel quadro del sistema sanitario; dati dei professionisti del settore sanitario |
-| Tipo e metodo: | rilevazione totale di dati amministrativi dei fornitori di prestazioni ai sensi dell’articolo 59*a* della legge federale del 18 marzo 1994[^37] sull’assicurazione malattie (LAMal) e degli articoli 30 e 30*a* dell’ordinanza del 27 giugno 1995[^38] sull’assicurazione malattie; dati amministrativi degli assicuratori ai sensi dell’articolo 21 LAMal; dati del Registro delle imprese e degli stabilimenti (RIS), dei registri delle professioni mediche (MedReg, PsyReg, GesReg, NAREG), dei registri delle casse AVS (UCC)*;* BEVNAT; STATPOP; dati della statistica delle cause di morte; dati della statistica nazionale sui tumori; se necessario questi dati sono integrati con informazioni rilevate direttamente presso i fornitori di prestazioni |
+| Tipo e metodo: | rilevazione totale di dati amministrativi dei fornitori di prestazioni ai sensi dell’articolo 59*a* della legge federale del 18 marzo 1994[^36] sull’assicurazione malattie (LAMal) e degli articoli 30 e 30*a* dell’ordinanza del 27 giugno 1995[^37] sull’assicurazione malattie; dati amministrativi degli assicuratori ai sensi dell’articolo 21 LAMal; dati del Registro delle imprese e degli stabilimenti (RIS), dei registri delle professioni mediche (MedReg, PsyReg, GesReg, NAREG), dei registri delle casse AVS (UCC)*;* BEVNAT; STATPOP; dati della statistica delle cause di morte; dati della statistica nazionale sui tumori; se necessario questi dati sono integrati con informazioni rilevate direttamente presso i fornitori di prestazioni |
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | annuale |
 | Partecipanti: | Cantoni |
@@ -1266,7 +1221,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | annuale |
 | Partecipanti: | Società svizzera per la medicina riproduttiva, Servizi medici cantonali (organo d’autorizzazione) |
-| Informazioni supplementari: | articoli 8 e 11 capoverso 2 della legge federale del 18 dicembre 1998[^39] concernente la procreazione con assistenza medica |
+| Informazioni supplementari: | articoli 8 e 11 capoverso 2 della legge federale del 18 dicembre 1998[^38] concernente la procreazione con assistenza medica |
 
 ### 05.07. Indagine per la statistica sulle malattie infettive
 
@@ -1310,7 +1265,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | continuativa, a partire dal 2020 |
 | Partecipanti: | persone e istituzioni soggette all’obbligo di notifica delle malattie oncologiche |
-| Informazioni supplementari: | articoli 3 4 e 9 capoverso 3 della legge federale del 18 marzo 2016[^40] sulla registrazione delle malattie tumorali trasmissione periodica ai registri cantonali dei tumori e al registro dei tumori pediatrici dei dati necessari alla rilevazione dei casi di malattie tumorali non notificate(LRMT) conformemente agli articoli 11 e 22 capoversi 2 e 3 LRTM i dati rilevati prima del 2020 possono essere analizzati per rapporti statistici |
+| Informazioni supplementari: | articoli 3 4 e 9 capoverso 3 della legge federale del 18 marzo 2016[^39] sulla registrazione delle malattie tumorali trasmissione periodica ai registri cantonali dei tumori e al registro dei tumori pediatrici dei dati necessari alla rilevazione dei casi di malattie tumorali non notificate(LRMT) conformemente agli articoli 11 e 22 capoversi 2 e 3 LRTM i dati rilevati prima del 2020 possono essere analizzati per rapporti statistici |
 
 ### 05.11. Indagine sulla resistenza agli agenti patogeni
 
@@ -1332,7 +1287,18 @@ Allegato 1
 | Obbligo d’informare: | informazione facoltativa |
 | Periodicità e data di esecuzione: | ogni quattro anni |
 | Partecipanti: | Dipendenze Svizzera e OMS ufficio regionale per l’Europa (Copenaghen) |
-| Informazioni supplementari: | articolo 29*c* della legge del 3 ottobre 1951[^41] sugli stupefacenti |
+| Informazioni supplementari: | articolo 29*c* della legge del 3 ottobre 1951[^40] sugli stupefacenti |
+
+### 05.13. Indagine per la statistica della consulenza e del trattamento delle dipendenze in Svizzera (act‑info)
+
+| Organo responsabile: | Ufficio federale della sanità pubblica |
+|---|---|
+| Oggetto: | notifiche di entrata e di uscita; numero di persone ospitate in istituzioni di aiuto in caso di dipendenza; dati sociodemografici dei pazienti; comportamenti a rischio; sostanze assunte e problemi ad esse correlati; integrazione sociale |
+| Tipo e metodo: | indagine tra i pazienti; rilevazione di dati amministrativi presso le autorità cantonali competenti e le istituzioni di aiuto alle persone con consumo problematico e altre dipendenze |
+| Obbligo d’informare: | informazione obbligatoria per le rilevazioni relative ai trattamenti sostitutivi (terapia con agonisti oppioidi e trattamento basato sulla prescrizione di eroina) informazione facoltativa per le indagini e le rilevazioni nel quadro del trattamento delle dipendenze |
+| Periodicità e data di esecuzione: | continuativa |
+| Partecipanti: | Dipendenze Svizzera |
+| Disposizioni particolari: | legge del 3 ottobre 1951[^41] sugli stupefacenti |
 
 ## 06. Mobilità e trasporti
 
@@ -1491,16 +1457,16 @@ Allegato 1
 | Partecipanti: | – |
 | Informazioni supplementari: | – |
 
-## 07. Territorio, ambiente, sviluppo sostenibile e indicatori della legislatura
+## 07. Territorio, ambiente, sviluppo sostenibile
 
 ### 07.01. Indagine sulle spese per la protezione dell’ambiente
 
 | Organo responsabile: | Ufficio federale di statistica |
 |---|---|
 | Oggetto: | spese correnti, investimenti, impieghi |
-| Tipo e metodo: | indagine totale per le grandi imprese, campione rappresentativo per le PMI |
+| Tipo e metodo: | indagine totale tra le grandi imprese e campione rappresentativo tra le PMI |
 | Obbligo d’informare: | informazione facoltativa |
-| Periodicità e data di esecuzione: | ogni due anni |
+| Periodicità e data di esecuzione: | ogni quattro anni |
 | Partecipanti: | – |
 | Informazioni supplementari: | – |
 
@@ -1526,12 +1492,12 @@ Allegato 1
 | Partecipanti: | istituti di sondaggio |
 | Informazioni supplementari: | i risultati nominali di questa indagine sono pubblicati con il consenso degli interpellati |
 
-### 07.04. Rilevazione per la statistica dei rifiuti
+### 07.04. Rilevazione per la statistica dei rifiuti urbani
 
 | <br>Organo responsabile: | Ufficio federale dell’ambiente |
 |---|---|
 | Oggetto: | rifiuti urbani e loro trattamento |
-| Tipo e metodo: | rilevazione totale presso i servizi cantonali di protezione dell’ambiente e le associazioni di impianti d’incenerimento e discariche |
+| Tipo e metodo: | rilevazione totale presso i servizi cantonali della protezione dell’ambiente, le associazioni di categoria e gli impianti d’incenerimento |
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | annuale |
 | Partecipanti: | – |
@@ -1548,27 +1514,27 @@ Allegato 1
 | Partecipanti: | – |
 | Informazioni supplementari: | ordinanza del 22 giugno 2005[^45] sul traffico di rifiuti |
 
-### 07.06. Indagine su HFC, PFC e SF<sub>6</sub> per l’inventario dei gas serra
+### 07.06 Indagine su HFC, PFC, SF<sub>6</sub> e NF<sub>3</sub> per l’inventario dei gas serra
 
 | Organo responsabile: | Ufficio federale dell’ambiente |
 |---|---|
-| Oggetto: | emissioni di idrofluorocarburi parzialmente alogenati (HFC), perfluorocarburi (PFC) ed esafluoro di zolfo (SF<sub>6</sub>) |
-| Tipo e metodo: | rilevazione totale presso le associazioni di categoria per HFC, PFC e SF<sub>6</sub>; indagine presso gli importatori, rilevazione presso l’organo d’esecuzione di cui all’articolo 64 LEne |
+| Oggetto: | importazioni ed esportazioni, destinazione d’uso, trattamento, ricarica e smaltimento, contenuto effettivo, tassi di perdita di idrofluorocarburi parzialmente alogenati (HFC), perfluorocarburi (PFC), esafluoruro di zolfo (SF<sub>6</sub>) e trifluoruro di azoto (NF<sub>3</sub>) |
+| Tipo e metodo: | indagine totale tra gli importatori e gli esportatori di HFC, PFC, SF<sub>6</sub> e NF<sub>3</sub>; indagine tra le associazioni di categoria, i produttori e i gestori di impianti e le imprese di servizi; rilevazione di dati amministrativi relativi alle sostanze stabili nell’aria |
 | Obbligo d’informare: | informazione obbligatoria |
-| Periodicità e data di esecuzione: | annuale |
+| Periodicità e data di esecuzione: | indagine totale e rilevazione di dati amministrativi su base annuale; indagine e rilevazioni parziali a cadenza periodica (ogni due–cinque anni) |
 | Partecipanti: | mandatari privati |
-| Informazioni supplementari: | direttive del Gruppo intergovernativo di esperti sul cambiamento climatico e Convenzione quadro delle Nazioni Unite del 9 maggio 1992[^46] sui cambiamenti climatici |
+| Informazioni supplementari: | allegato 1.5 numero 7 dell’ordinanza del 18 maggio 2005[^46] sulla riduzione dei rischi inerenti ai prodotti chimici, linee guida per la redazione degli inventari delle emissioni di gas serra del Gruppo intergovernativo sul cambiamento climatico ( *2006 IPCC Guidelines for National Greenhouse Gas Inventories* [^47] e *2019 Refinement to the 2006 IPCC* *Guide* *lines* [^48]), della Convenzione quadro delle Nazioni Unite del 9 maggio 1992[^49] sui cambiamenti climatici e dell’Accordo del 12 dicembre 2015[^50] sul clima |
 
 ### 07.07. Indagine sui parametri agricoli di esercizio per il calcolo delle emissioni di ammoniaca
 
 | Organo responsabile: | Ufficio federale dell’ambiente |
 |---|---|
 | Oggetto: | allestimento e utilizzo di sistemi di stabulazione per diverse categorie di animali; foraggiamento degli animali da reddito; durata del pascolo; tipo di stoccaggio; trattamento e spargimento di concimi aziendali fluidi e solidi; quantità di concimi minerali impiegata |
-| Tipo e metodo: | indagine su un campione rappresentativo di aziende agricole che l’UST ha estratto a sorte sulla base del censimento strutturale; rilevazione presso i Cantoni e l’organo d’esecuzione di cui all’articolo 64 LEne |
+| Tipo e metodo: | indagine su un campione rappresentativo di aziende agricole che l’UST ha estratto a sorte sulla base della rilevazione delle strutture agricole |
 | Obbligo d’informare: | informazione obbligatoria |
-| Periodicità e data di esecuzione: | di regola ogni cinque anni; per gli anni intermedi la rilevazione viene interpolata e conformata al censimento delle aziende agricole (rilevazione di base e rilevazione supplementare) |
-| Partecipanti: | UST, scuola universitaria professionale di Berna: Scuola universitaria professionale di scienze agrarie, forestali e alimentari; organo d’esecuzione di cui all’articolo 64 LEne |
-| Informazioni supplementari: | l’articolo 44 della legge del 7 ottobre 1983[^47] sulla protezione dell’ambiente obbliga la Confederazione a procedere a rilevazioni sul carico ambientale; l’articolo 12 dell’ordinanza del 16 dicembre 1985[^48] contro l’inquinamento atmosferico prevede l’obbligo d’informare per chi gestisce un impianto che causa inquinamenti atmosferici; l’articolo 7 del Protocollo di Göteborg del 30 novembre 1999[^49] obbliga ciascuna delle parti, tra cui la Svizzera, a comunicare informazioni sulle proprie emissioni |
+| Periodicità e data di esecuzione: | di regola ogni cinque anni; per gli anni intermedi la rilevazione viene interpolata e conformata alla rilevazione delle strutture agricole |
+| Partecipanti: | UST, scuola universitaria professionale di Berna: Scuola universitaria professionale di scienze agrarie, forestali e alimentari |
+| Informazioni supplementari: | articolo 44 della legge del 7 ottobre 1983[^51] sulla protezione dell’ambiente, articolo 12 dell’ordinanza del 16 dicembre 1985[^52] contro l’inquinamento atmosferico, articolo 7 del Protocollo di Göteborg del 30 novembre 1999[^53] |
 
 ### 07.08. Rilevazione per la statistica delle zone edificabili della Svizzera
 
@@ -1579,7 +1545,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | ogni cinque anni, il 1° gennaio |
 | Partecipanti: | – |
-| Informazioni supplementari: | articolo 15 della legge del 22 giugno 1979[^50] sulla pianificazione del territorio |
+| Informazioni supplementari: | articolo 15 della legge del 22 giugno 1979[^54] sulla pianificazione del territorio |
 
 ### 07.09. Indagine sulle interrelazioni tra uomo, spazio, paesaggio e natura
 
@@ -1597,11 +1563,11 @@ Allegato 1
 | Organo responsabile: | Ufficio federale di statistica |
 |---|---|
 | Oggetto: | determinazione dell’utilizzazione e della copertura del suolo secondo 46 categorie di utilizzazione e 27 categorie di copertura per l’intero territorio svizzero |
-| Tipo e metodo: | rilevazione di una rete di punti campionari con equidistanza di 100 m; interpretazione computerizzata di 4,1 milioni di punti basati su fotografie aeree e di strisce di immagini aeree digitali; come dati ausiliari vengono utilizzati altri geodati di base liberamente accessibili al pubblico in virtù di leggi federali o cantonali, nonché dati satellite e geodati di terzi disponibili con licenza open data |
+| Tipo e metodo: | rilevazione di una rete di punti campionari con equidistanza di 100 m; interpretazione computerizzata di 4,1 milioni di punti basati su fotografie aeree e di strisce di immagini aeree digitali dell’Ufficio federale di topografia; come dati ausiliari vengono utilizzati altri geodati di base tratti da RIS e REA |
 | Obbligo d’informare: | – |
-| Periodicità e data di esecuzione: | ogni sei anni |
+| Periodicità e data di esecuzione: | ogni nove anni |
 | Partecipanti: | – |
-| Informazioni supplementari: | legge del 5 ottobre 2007[^51] sulla geoinformazione e ordinanza del 21 maggio 2008[^52] sulla geoinformazione |
+| Informazioni supplementari: | legge del 5 ottobre 2007[^55] sulla geoinformazione e ordinanza del 21 maggio 2008[^56] sulla geoinformazione |
 
 ### 07.11. Rilevazione per la statistica svizzera delle superfici per l’avvicendamento delle colture
 
@@ -1728,14 +1694,14 @@ Allegato 1
 | Partecipanti: | – |
 | Informazioni supplementari: | – |
 
-### 09.04. Rilevazione della struttura dei salari
+### 09.04. Indagine per la rilevazione della struttura dei salari (RSS)
 
 | Organo responsabile: | Ufficio federale di statistica |
 |---|---|
 | Oggetto: | salari, durata del lavoro, caratteristiche riguardanti le persone salariate e i posti di lavoro |
-| Tipo e metodo: | indagine campionaria rappresentativa presso amministrazioni pubbliche, imprese private e di diritto pubblico e altre corporazioni di diritto pubblico; rilevazione di dati amministrativi: SIMIC, STATPOP |
+| Tipo e metodo: | indagine campionaria rappresentativa presso amministrazioni pubbliche, imprese private e di diritto pubblico e altre corporazioni di diritto pubblico; rilevazione di dati amministrativi: SIMIC, STATPOP, rilevazione della statistica sulle svizzere e sugli svizzeri all’estero, rilevazione degli esami finali |
 | Obbligo d’informare: | informazione obbligatoria |
-| Periodicità e data di esecuzione: | ogni due anni; gennaio–settembre |
+| Periodicità e data di esecuzione: | ogni due anni |
 | Partecipanti: | – |
 | Informazioni supplementari: | – |
 
@@ -1748,7 +1714,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | continuativa |
 | Partecipanti: | – |
-| Informazioni supplementari: | 1. si applicano le direttive emanate dal Servizio di alta vigilanza in materia di esecuzione e fallimento dell’UFG;2. le informazioni in formato elettronico possono essere utilizzate conformemente all’o rdinanza del DFGP del 9 febbraio 2011 [^53] sulla comunicazione per via elettronica nel settore esecuzione e l’ordinanza FUSC del 15 febbraio 2006[^54] |
+| Informazioni supplementari: | 1. si applicano le direttive emanate dal Servizio di alta vigilanza in materia di esecuzione e fallimento dell’UFG;2. le informazioni in formato elettronico possono essere utilizzate conformemente all’o rdinanza del DFGP del 9 febbraio 2011 [^57] sulla comunicazione per via elettronica nel settore esecuzione e l’ordinanza FUSC del 15 febbraio 2006[^58] |
 
 ### 09.06. Indagine sull’indice dei prezzi alla produzione e all’importazione
 
@@ -1838,17 +1804,16 @@ Allegato 1
 | Partecipanti: | – |
 | Informazioni supplementari: | – |
 
-### 09.14. Indagine per il censimento delle aziende agricole
+### 09.14. Rilevazione delle strutture agricole
 
 | Organo responsabile: | Ufficio federale di statistica |
 |---|---|
-| Oggetto: | superficie aziendale, effettivo del bestiame, impieghi e altri dati sulla formazione, attività lucrativa al di fuori dell’azienda, condizioni aziendali, diversificazione nell’azienda, meccanizzazione, equipaggiamento, irrigazione e lavorazione del suolo |
-| Tipo e metodo: | il censimento delle aziende agricole si compone come segue: |
-|  | a. rilevazione strutturale:tramite il sistema d’informazione sulla politica agricola dell’Ufficio federale dell’agricoltura, i dati delle aziende agricole interessate dall’attuazione delle misure di politica agricola e di lotta contro le epizoozie;tramite la banca dati sul traffico di animali (BDTA) di Identitas, i dati sull’effettivo di bovini, bufali, bisonti ed equini, ovini e capre;b. indagine complementarepresso tutte le aziende agricole non interessate dall’applicazione delle misure di politica agricola e contro le epizoozie;c. indagine supplementare:indagine su un campione per rilevare le caratteristiche non disponibili nelle indagini di cui alle lettere a e b |
+| Oggetto: | numero delle aziende agricole, superficie agricola utile, effettivo del bestiame, impieghi |
+| Tipo e metodo: | rilevazione di dati amministrativi dal sistema d’informazione per i dati su aziende, strutture e contributi (AGIS) dell’Ufficio federale dell’agricoltura; le aziende agricole sono definite dall’UST |
 | Obbligo d’informare: | informazione obbligatoria |
-| Periodicità e data di esecuzione: | rilevazione strutturale: i Cantoni sono tenuti a inviare i dati necessari alla statistica entro e non oltre il 31 dicembre di ogni anno indagine complementare: ogni tre anni (2022, 2025, 2028 e 2031) in primavera indagine supplementare: ogni tre o quattro anni (2020, 2023, 2026, 2030) in autunno |
-| Partecipanti: | Cantoni |
-| Informazioni supplementari: | aziende agricole secondo le norme dell’UST rilevazione strutturale: i dati sono rilevati dai Cantoni nell’ambito dell’attuazione delle misure di politica agricola e di lotta contro le epizoozie conformemente all’ordinanza del 23 ottobre 2013[^55] sui sistemi d’informazione nel campo dell’agricoltura indagine complementare e indagine supplementare: i dati sono rilevati direttamente dall’UST |
+| Periodicità e data di esecuzione: | annuale: dati provvisori a dicembre, dati definitivi a gennaio. |
+| Partecipanti: | – |
+| Informazioni supplementari: | ordinanza del 23 ottobre 2013[^59] sui sistemi d’informazione nel campo dell’agricoltura |
 
 ### 09.15. Indagine per la statistica delle macellazioni
 
@@ -1913,7 +1878,7 @@ Allegato 1
 | Tipo e metodo: | indagine totale presso le cartiere e le fabbriche di cellulosa, pannelli di particelle e pannelli di fibre di legno |
 | Obbligo d’informare: | informazione facoltativa |
 | Periodicità e data di esecuzione: | annuale; da febbraio a marzo |
-| Partecipanti: | – |
+| Partecipanti: | UST |
 | Informazioni supplementari: | – |
 
 ### 09.21. Rilevazione per il censimento federale della caccia
@@ -1938,7 +1903,7 @@ Allegato 1
 | Partecipanti: | – |
 | Informazioni supplementari: | – |
 
-### 09.23. Indagine per la statistica forestale (rete delle aziende forestali)
+### 09.23. Indagine per la rete di aziende forestali pilota della Svizzera (RAP)
 
 | Organo responsabile: | Ufficio federale dell’ambiente |
 |---|---|
@@ -1956,9 +1921,9 @@ Allegato 1
 | Oggetto: | costi e caratteristiche delle costruzioni progettate, iniziate o già terminate; spese pubbliche di manutenzione; numero e caratteristiche degli edifici e delle abitazioni |
 | Tipo e metodo: | rilevazione totale nell’ambito dell’aggiornamento del REA, indagine presso committenti, architetti, servizi amministrativi e imprese |
 | Obbligo d’informare: | informazione obbligatoria |
-| Periodicità e data di esecuzione: | trimestrale o annuale |
+| Periodicità e data di esecuzione: | annuale |
 | Partecipanti: | – |
-| Informazioni supplementari: | ordinanza del 9 giugno 2017[^56] sul Registro federale degli edifici e delle abitazioni |
+| Informazioni supplementari: | ordinanza del 9 giugno 2017[^60] sul Registro federale degli edifici e delle abitazioni |
 
 ### 09.25. Indagine sul censimento delle abitazioni vuote
 
@@ -2068,7 +2033,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | continuativa |
 | Partecipanti: | – |
-| Informazioni supplementari: | conformemente alla legge del 9 ottobre 1986[^57] sulla tariffa delle dogane, le importazioni e le esportazioni vengono pubblicate secondo le voci della tariffa doganale svizzera |
+| Informazioni supplementari: | conformemente alla legge del 9 ottobre 1986[^61] sulla tariffa delle dogane, le importazioni e le esportazioni vengono pubblicate secondo le voci della tariffa doganale svizzera |
 
 ### 09.35. Rilevazione per la statistica del transito
 
@@ -2090,7 +2055,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | continuativa, alla fine del mese |
 | Partecipanti: | – |
-| Informazioni supplementari: | merci sottoposte alla legge del 21 giugno 1996[^58] sull’imposizione degli oli minerali |
+| Informazioni supplementari: | merci sottoposte alla legge del 21 giugno 1996[^62] sull’imposizione degli oli minerali |
 
 ### 09.37. Indagine sui conflitti collettivi di lavoro
 
@@ -2123,7 +2088,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | continuativa |
 | Partecipanti: | – |
-| Informazioni supplementari: | ordinanza del 27 giugno 1995[^59] sulle epizoozie ordinanza del 27 aprile 2022[^60] concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare |
+| Informazioni supplementari: | ordinanza del 27 giugno 1995[^63] sulle epizoozie ordinanza del 27 aprile 2022[^64] concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare |
 
 ### 09.40. Rilevazione per la statistica degli esperimenti su animali
 
@@ -2134,7 +2099,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | continuativa |
 | Partecipanti: | – |
-| Informazioni supplementari: | ordinanza del 23 aprile 2008[^61] sulla protezione degli animali ordinanza animex-ch del 1° settembre 2010[^62] |
+| Informazioni supplementari: | ordinanza del 23 aprile 2008[^65] sulla protezione degli animali ordinanza animex-ch del 1° settembre 2010[^66] |
 
 ### 09.41. Indagine sull’analisi centralizzata di dati contabili delle aziende agricole
 
@@ -2145,7 +2110,7 @@ Allegato 1
 | Obbligo d’informare: | informazione facoltativa |
 | Periodicità e data di esecuzione: | annuale, da gennaio a settembre |
 | Partecipanti: | uffici fiduciari agricoli, Associazione svizzera dei fiduciari agricoli, istituti di sondaggio |
-| Informazioni supplementari: | articolo 185 capoverso 1<sup>bis</sup> della legge del 29 aprile 1998[^63] sull’agricoltura e ordinanza del 7 dicembre 1998[^64] concernente l’analisi della sostenibilità in agricoltura |
+| Informazioni supplementari: | articolo 185 capoverso 1<sup>bis</sup> della legge del 29 aprile 1998[^67] sull’agricoltura e ordinanza del 7 dicembre 1998[^68] concernente l’analisi della sostenibilità in agricoltura |
 
 ### 09.42. Indagine per il monitoraggio del sistema agroambientale a livello regionale e aziendale MAUS
 
@@ -2167,7 +2132,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | annuale; da inizio gennaio a fine settembre |
 | Partecipanti: | Cantoni |
-| Informazioni supplementari: | I Cantoni sono indennizzati per il loro lavoro. Articolo 185 della legge sull’agricoltura e articolo 9 dell’ordinanza del 23 ottobre 2013[^65] sulla frutta |
+| Informazioni supplementari: | I Cantoni sono indennizzati per il loro lavoro. Articolo 185 della legge sull’agricoltura e articolo 9 dell’ordinanza del 23 ottobre 2013[^69] sulla frutta |
 
 ### 09.44. Rilevazione per la statistica della viticoltura
 
@@ -2178,7 +2143,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | annuale, da novembre a gennaio |
 | Partecipanti: | Cantoni |
-| Informazioni supplementari: | La statistica viticola si basa sui dati rilevati dai Cantoni conformemente all’ordinanza del 14 novembre 2007[^66] sul vino |
+| Informazioni supplementari: | La statistica viticola si basa sui dati rilevati dai Cantoni conformemente all’ordinanza del 14 novembre 2007[^70] sul vino |
 
 ### 09.45. Indagine sulle casse pensioni
 
@@ -2222,7 +2187,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | continuativa |
 | Partecipanti: | – |
-| Informazioni supplementari: | ordinanza del 16 novembre 2016[^67] concernente la macellazione e il controllo delle carni ordinanza concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare |
+| Informazioni supplementari: | ordinanza del 16 novembre 2016[^71] concernente la macellazione e il controllo delle carni ordinanza concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare |
 
 ### 09.49. Rilevazione «SI AMV Prescrizioni di antibiotici per gli animali in Svizzera»
 
@@ -2233,7 +2198,7 @@ Allegato 1
 | Obbligo d’informare: | informazione obbligatoria |
 | Periodicità e data di esecuzione: | continuativa |
 | Partecipanti: | – |
-| Informazioni supplementari: | ordinanza del 31 ottobre 2018[^68] concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria |
+| Informazioni supplementari: | ordinanza del 31 ottobre 2018[^72] concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria |
 
 Allegato 2
 
@@ -2255,7 +2220,7 @@ Sono considerati corporazioni, istituti e altre persone giuridiche parzialmente 
 - 2. il Servizio centrale delle statistiche dell’assicurazione contro gli infortuni dell’Istituto nazionale svizzero di assicurazione contro gli infortuni;
 - 3. l’Ufficio svizzero per la prevenzione degli infortuni;
 - 4. il Servizio statistico dell’Unione Svizzera dei Contadini;
-- 5. l’Istituzione comune LAMal;
+- 5. …
 - 6. la Commissione federale delle inchieste presso i giovani e le reclute;
 - 7. il Servizio nazionale di registrazione dei tumori.
 
@@ -2267,7 +2232,7 @@ Allegato 3
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^69]
+…[^73]
 
 [^1]: RS 431.01
 [^2]: RS 431.02
@@ -2279,62 +2244,66 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^8]: RS 431.112.1
 [^9]: RS 235.11
 [^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^11]: RS 0.431.026.81
-[^12]: Regolamento (CE) n. 223/2009 del Parlamento europeo e del Consiglio dell’11 marzo 2009 relativo alle statistiche europee e che abroga il regolamento (CE, Euratom) n. 1101/2008 relativo alla trasmissione all’Istituto statistico delle Comunità europee di dati statistici protetti dal segreto, il regolamento (CE) n. 322/97 del Consiglio, relativo alle statistiche comunitarie, e la decisione 89/382/CEE, Euratom del Consiglio, che istituisce un comitato del programma statistico delle Comunità europee, GU L 87 del 31.3.2009, pag. 164; modificato dal regolamento (CE) n. 2015/759, nella versione della GU L 123 del 19.5.2015, pag. 90.
-[^13]: Regolamento (UE) n. 557/2013 della Commissione, del 17 giugno 2013, che applica il regolamento (CE) n. 223/2009 del Parlamento europeo e del Consiglio relativo alle statistiche europee per quanto riguarda l’accesso ai dati riservati destinati a fini scientifici e che abroga il regolamento (CE) n. 831/2002 della Commissione, nella versione della GU L 164 del 18.6.2013, pag. 16.
-[^14]: RS 172.019.1
-[^15]: [RU 1993 2093; 2006 2799;2008 3463;2022 568 all. 2 cifra II n. 51; 2023 735 all.2 cifra II n. 25]
-[^16]: [RU 1993 2100; 2002 2067;2008 315; 2009 3967; 2010 1647, 3875; 2011 4035, 4921; 2012 3133, 4651; 2013 5399; 2014 3629; 2015 4311; 2016 3957; 2017 3459 all. 2 cifra II n. 1; 2018 775, 2019 all. 2 n. 1, 4095; 2020 19; 2021 589, 657, 800 all. 2 cifra II n. 13; 2022 568 all. 2 cifra II n. 52, 698 all. 10 cifra II n. 17]
-[^17]: RS 510.625
-[^18]: RS 211.112.2
-[^19]: RS 431.112.1
+[^11]: Abrogato dalla cifra I dell’O del 2 set. 2026, con effetto dal 15 ott. 2026 (RU 2026 472).
+[^12]: RS 172.019.1
+[^13]: [RU 1993 2093; 2006 2799;2008 3463;2022 568 all. 2 cifra II n. 51; 2023 735 all.2 cifra II n. 25]
+[^14]: [RU 1993 2100; 2002 2067;2008 315; 2009 3967; 2010 1647, 3875; 2011 4035, 4921; 2012 3133, 4651; 2013 5399; 2014 3629; 2015 4311; 2016 3957; 2017 3459 all. 2 cifra II n. 1; 2018 775, 2019 all. 2 n. 1, 4095; 2020 19; 2021 589, 657, 800 all. 2 cifra II n. 13; 2022 568 all. 2 cifra II n. 52, 698 all. 10 cifra II n. 17]
+[^15]: RS 510.625
+[^16]: RS 211.112.2
+[^17]: RS 431.112.1
+[^18]: RS 823.11
+[^19]: RS 837.0
 [^20]: RS 823.11
 [^21]: RS 837.063.1
-[^22]: RS 837.0
-[^23]: RS 221.213.11
-[^24]: RS 412.10
-[^25]: RS 420.171
-[^26]: RS 721.80
-[^27]: RS 730.0
-[^28]: RS 443.1
-[^29]: RS 443.11
+[^22]: RS 221.213.11
+[^23]: RS 412.10
+[^24]: RS 420.171
+[^25]: RS 721.80
+[^26]: RS 730.0
+[^27]: RS 443.1
+[^28]: RS 443.11
+[^29]: RS 311.0
 [^30]: RS 311.0
-[^31]: RS 311.0
-[^32]: RS 312.5
-[^33]: RS 0.311.35
-[^34]: RS 512.21
-[^35]: RS 818.101.1
-[^36]: RS 818.101
-[^37]: RS 832.10
-[^38]: RS 832.102
-[^39]: RS 810.11
-[^40]: RS 818.33
+[^31]: RS 312.5
+[^32]: RS 0.311.35
+[^33]: RS 512.21
+[^34]: RS 818.101.1
+[^35]: RS 818.101
+[^36]: RS 832.10
+[^37]: RS 832.102
+[^38]: RS 810.11
+[^39]: RS 818.33
+[^40]: RS 812.121
 [^41]: RS 812.121
 [^42]: RS 725.116.2
 [^43]: RS 725.116.21
 [^44]: RS 814.600
 [^45]: RS 814.610
-[^46]: RS 0.814.01
-[^47]: RS 814.01
-[^48]: RS 814.318.142.1
-[^49]: RS 0.814.327
-[^50]: RS 700
-[^51]: RS 510.62
-[^52]: RS 510.620
-[^53]: RS 281.112.1
-[^54]: RS 221.415
-[^55]: RS 919.117.71
-[^56]: RS 431.841
-[^57]: RS 632.10
-[^58]: RS 641.61
-[^59]: RS 916.401
-[^60]: RS 916.408
-[^61]: RS 455.1
-[^62]: RS 455.61
-[^63]: RS 910.1
-[^64]: RS 919.118
-[^65]: RS 916.131.11
-[^66]: RS 916.140
-[^67]: RS 817.190
-[^68]: RS 812.214.4
-[^69]: Le mod. possono essere consultate nella RU 2025 318.
+[^46]: RS 814.81
+[^47]: Le linee guida sono disponibili all’indirizzo: www.ipcc-nggip.iges.or.jp > Publications > 2006 IPCC Guidelines for National Greenhouse Gas Inventories.
+[^48]: L’aggiornamento 2019 delle linee guida è disponibile all’indirizzo: www.ipcc ‑nggip.iges.or.jp > Publications > 2019 Refinement to the 2006 IPCC Guidelines for National Greenhouse Gas Inventories.
+[^49]: RS 0.814.01
+[^50]: RS 0.814.012
+[^51]: RS 814.01
+[^52]: RS 814.318.142.1
+[^53]: RS 0.814.327
+[^54]: RS 700
+[^55]: RS 510.62
+[^56]: RS 510.620
+[^57]: RS 281.112.1
+[^58]: RS 221.415
+[^59]: RS 919.117.71
+[^60]: RS 431.841
+[^61]: RS 632.10
+[^62]: RS 641.61
+[^63]: RS 916.401
+[^64]: RS 916.408
+[^65]: RS 455.1
+[^66]: RS 455.61
+[^67]: RS 910.1
+[^68]: RS 919.118
+[^69]: RS 916.131.11
+[^70]: RS 916.140
+[^71]: RS 817.190
+[^72]: RS 812.214.4
+[^73]: Le mod. possono essere consultate nella RU 2025 318.
