@@ -4,28 +4,32 @@ sr: "0.672.929.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/370"
 title: "Convenzione del 12 marzo 1999 tra la Confederazione Svizzera e la Repubblica di Croazia per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con Prot.)"
 lang: "it"
-version: "1999-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/370/19991220/it/xml/fedlex-data-admin-ch-eli-cc-2000-370-19991220-it-xml-2.xml"
+version: "2026-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/370/20261016/it/xml/fedlex-data-admin-ch-eli-cc-2000-370-20261016-it-xml.xml"
 format: "akn"
 ---
 
 0.672.929.11
 
-RU **2000**2319; FF **1998** 6530
+<sup></sup> RU **2000**2319; FF **1998** 6530
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione <br>tra la Confederazione Svizzera e la Repubblica di Croazia <br>per evitare le doppie imposizioni in materia di imposte <br>sul reddito e sul patrimonio
 
-Conclusa il 12 marzo 1999 <br>Approvata dall’Assemblea federale il 16 dicembre 1999[^2] <br>Entrata in vigore mediante scambio di note il 20 dicembre 1999
+Conclusa il 12 marzo 1999 <br>Approvata dall’Assemblea federale il 16 dicembre 1999[^1] <br>Entrata in vigore mediante scambio di note il 20 dicembre 1999
 
-(Stato 20 dicembre 1999)
+(Stato 16 ottobre 2026)
 
-Il Consiglio federale svizzero <br>e <br>il Governo della Repubblica di Croazia,
+Il Consiglio federale svizzero<br>e<br>il Governo della Repubblica di Croazia,
 
-animati dal desiderio di concludere una convenzione per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio,
+desiderosi di concludere una convenzione per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio,
 
-hanno convenuto quanto segue:
+desiderosi di sviluppare ulteriormente le loro relazioni economiche e di migliorare la cooperazione in materia fiscale,
+
+nell’intento di eliminare la doppia imposizione in materia di imposte sul reddito e sul patrimonio, senza creare opportunità di non imposizione o di ridotta imposizione attraverso l’evasione o l’elusione fiscali (incluse le strategie di abuso dei trattati fiscali [«treaty-shopping»] finalizzate a ottenere i benefici previsti dalla presente Convenzione a beneficio indiretto di residenti in Stati terzi),
+
+hanno convenuto quanto segue:[^2]
 
 ###### Art. 1 Persone considerate
 
@@ -43,11 +47,12 @@ Le imposte attuali cui si applica la Convenzione sono in particolare:
 
 - a)
   per quanto concerne la Repubblica di Croazia:
-  - (i) l’imposta sull’utile; e
+  - (i) l’imposta sull’utile, e
   - (ii) l’imposta sul reddito
   - [tab] (qui di seguito indicate quali «imposta croata»);
-- b) per quanto concerne la Svizzera: le imposte federali, cantonali e comunali
-  - (i) sul reddito (reddito complessivo, reddito del lavoro, reddito del patrimonio, utili industriali e commerciali, utili di capitale e altri redditi); e
+- b) per quanto concerne la Svizzera:
+- le imposte federali, cantonali e comunali
+  - (i) sul reddito (reddito complessivo, reddito del lavoro, reddito del patrimonio, utili industriali e commerciali, utili di capitale e altri redditi), e
   - (ii) sul patrimonio (patrimonio complessivo, patrimonio mobiliare ed immobiliare, patrimonio industriale e commerciale, capitale e riserve ed altri elementi del patrimonio),
   - [tab] (qui di seguito indicate quali «imposta svizzera»).
 
@@ -57,9 +62,11 @@ Le imposte attuali cui si applica la Convenzione sono in particolare:
 
 ###### Art. 3 Definizioni generali
 
-<sup>1.</sup> Ai fini della presente Convenzione, a meno che il contesto non richieda una diversa interpretazione,
+<sup>1.</sup>
 
-- a) (i) il termine «Croazia» designa il territorio della Repubblica di Croazia, comprese le zone marine adiacenti alle acque territoriali, il fondo e il sottosuolo marini, sul quale alla Repubblica di Croazia competono, in accordo con il diritto internazionale e con il suo diritto interno, i diritti di sovranità e il potere giurisdizionale;
+Ai fini della presente Convenzione, a meno che il contesto non richieda una diversa interpretazione:
+
+- a) (i) il termine «Croazia» designa il territorio della Repubblica di Croazia, comprese le zone marine adiacenti alle acque territoriali, il fondo e il sottosuolo marini, sul quale alla Repubblica di Croazia competono, in accordo con il diritto internazionale e con il suo diritto interno, i diritti di sovranità e il potere giurisdizionale,
   - (ii) il termine «Svizzera» designa la Confederazione Svizzera;
 - b) il termine «persona» comprende le persone fisiche, le società e ogni altra associazione di persone;
 - c) il termine «società» designa qualsiasi persona giuridica o qualsiasi ente che è considerato persona giuridica ai fini dell’imposizione;
@@ -67,12 +74,12 @@ Le imposte attuali cui si applica la Convenzione sono in particolare:
 - e) l’espressione «traffico internazionale» designa qualsiasi attività di trasporto effettuata per mezzo di una nave o di un aeromobile da parte di un’impresa la cui direzione effettiva sia situata in uno Stato contraente, a eccezione del caso in cui la nave o l’aeromobile siano utilizzati esclusivamente tra località situate nell’altro Stato contraente;
 - f)
   l’espressione «autorità competente» designa:
-  - (i) per quanto concerne la Croazia, il Ministro delle finanze o il suo rappresentante autorizzato;
-  - (ii) per quanto concerne la Svizzera, il direttore dell’Amministrazione federale delle contribuzioni o il suo rappresentante autorizzato.
+  - (i) per quanto concerne la Croazia, il Ministro delle finanze o il suo rappresentante autorizzato,
+  - (ii) per quanto concerne la Svizzera, il direttore dell’Amministrazione federale delle contribuzioni o il suo rappresentante autorizzato;
 - g)
-  Il termine «cittadini» designa:
-  - (i) tutte le persone fisiche che hanno la cittadinanza di uno Stato contraente;
-  - (ii) tutte le persone giuridiche, le società di persone e le altre associazioni costituite conformemente alla legislazione in vigore in uno Stato contraente;
+  il termine «cittadini» designa:
+  - (i) tutte le persone fisiche che hanno la cittadinanza di uno Stato contraente,
+  - (ii) tutte le persone giuridiche, le società di persone e le altre associazioni costituite conformemente alla legislazione in vigore in uno Stato contraente.
 
 <sup>2.</sup> Per l’applicazione della Convenzione da parte di uno Stato contraente, le espressioni non diversamente definite hanno, a meno che il contesto non richieda una diversa interpretazione, il significato che a esse è attribuito nel periodo di applicazione dalla legislazione di detto Stato relativa alle imposte oggetto della Convenzione, ove l’interpretazione attribuita a queste espressioni dal diritto fiscale di detto Stato prevale sull’interpretazione che a esse attribuiscono altre branche del diritto di questo Stato.
 
@@ -103,10 +110,10 @@ L’espressione «stabile organizzazione» comprende in particolare:
 - b) una succursale;
 - c) un ufficio;
 - d) un’officina;
-- e) un laboratorio, e
+- e) un laboratorio; e
 - f) una miniera, un pozzo di petrolio o di gas, una cava o qualsiasi altro luogo di estrazione di risorse naturali.
 
-<sup>3.</sup> Un cantiere di costruzione o una catena di montaggio, o le attività di supervisione a essi collegate, costituiscono una stabile organizzazione soltanto se la durata di tale cantiere, di detta catena o di dette attività supera i dodici mesi;
+<sup>3.</sup> Un cantiere di costruzione o una catena di montaggio, o le attività di supervisione a essi collegate, costituiscono una stabile organizzazione soltanto se la durata di tale cantiere, di detta catena o di dette attività supera i dodici mesi.
 
 <sup>4.</sup>
 
@@ -149,7 +156,9 @@ Nonostante le precedenti disposizioni del presente articolo non sono considerate
 
 <sup>6.</sup> Ai fini dell’applicazione dei paragrafi precedenti, gli utili da attribuire alla stabile organizzazione sono determinati annualmente con lo stesso metodo, a meno che non esistano validi e sufficienti motivi per procedere diversamente.
 
-<sup>7.</sup> Quando gli utili comprendono elementi di reddito considerati separatamente in altri articoli della presente Convenzione, le disposizioni di tali articoli non sono pregiudicate da quelle del presente articolo.
+<sup>7.</sup> Uno Stato contraente non può eseguire una rettifica degli utili attribuibili a una stabile organizzazione di un’impresa di uno Stato contraente decorsi sei anni dalla fine dell’anno fiscale in cui gli utili sarebbero stati attribuibili alla stabile organizzazione. Le disposizioni del presente paragrafo non sono applicabili in caso di frode, negligenza grave o omissione volontaria.[^3]
+
+<sup>8.</sup> Quando gli utili comprendono elementi di reddito considerati separatamente in altri articoli della presente Convenzione, le disposizioni di tali articoli non sono pregiudicate da quelle del presente articolo.[^4]
 
 ###### Art. 8 Navigazione marittima, navigazione interna e navigazione aerea
 
@@ -163,12 +172,18 @@ Nonostante le precedenti disposizioni del presente articolo non sono considerate
 
 ###### Art. 9 Imprese associate
 
-Allorché
+<sup>1.</sup>
 
-- a) un’impresa di uno Stato contraente partecipa, direttamente o indirettamente, alla direzione, al controllo o al capitale di un’impresa dell’altro Stato contraente, o
+Allorché:
+
+- a) un’impresa di uno Stato contraente partecipa, direttamente o indirettamente, alla direzione, al controllo o al capitale di un’impresa dell’altro Stato contraente; o
 - b) le medesime persone partecipano, direttamente o indirettamente, alla direzione, al controllo o al capitale di un’impresa di uno Stato contraente e di un’impresa dell’altro Stato contraente
 
 e, nell’uno e nell’altro caso, le due imprese, nelle loro relazioni commerciali o finanziarie, sono vincolate da condizioni accettate o imposte, diverse da quelle che sarebbero state convenute tra imprese indipendenti, gli utili che in mancanza di tali condizioni sarebbero stati realizzati da una delle imprese, ma che a causa di dette condizioni non lo sono stati, possono essere inclusi negli utili di questa impresa e tassati di conseguenza.
+
+<sup>2.</sup> Quando uno Stato contraente include negli utili di un’impresa di questo Stato, e tassa di conseguenza, utili sui quali un’impresa dell’altro Stato contraente è stata tassata in questo altro Stato e gli utili così inclusi sono utili che sarebbero stati conseguiti dall’impresa del primo Stato se le condizioni convenute tra le due imprese fossero state quelle che sarebbero state fissate tra imprese indipendenti, l’altro Stato procede a una rettifica appropriata dell’ammontare d’imposta prelevato su questi utili. Per determinare la rettifica occorre tener conto delle altre disposizioni della presente Convenzione; se necessario, le autorità competenti degli Stati contraenti si consultano.[^5]
+
+<sup>3.</sup> Uno Stato contraente non può rettificare gli utili di un’impresa nei casi previsti dal paragrafo 1 dopo lo spirare di sei anni a partire dalla fine dell’anno in cui gli utili oggetto di tale rettifica sarebbero stati conseguiti da un’impresa di questo Stato. Il presente paragrafo non è applicabile in caso di frode, negligenza grave o omissione volontaria.[^6]
 
 ###### Art. 10 Dividendi
 
@@ -345,15 +360,31 @@ Per quanto concerne la Svizzera, la doppia imposizione sarà evitata nel modo se
 
 <sup>4.</sup> Le autorità competenti degli Stati contraenti possono comunicare direttamente fra di loro al fine di pervenire a un accordo come indicato nei paragrafi precedenti. Qualora un colloquio possa facilitare tale accordo, è possibile ricorrervi nell’ambito di una commissione composta da rappresentanti delle autorità competenti degli Stati contraenti.
 
-###### Art. 26 Scambio di informazioni
+###### Art. 26[^7] Scambio di informazioni
 
-<sup>1.</sup> Le autorità competenti degli Stati contraenti si scambiano le informazioni (che le legislazioni fiscali degli Stati contraenti permettono di ottenere nel quadro della normale prassi amministrativa) necessarie per applicare le disposizioni della presente Convenzione con riferimento alle imposte oggetto della presente Convenzione. Le informazioni così scambiate devono essere tenute segrete e potranno essere accessibili soltanto a persone o autorità che si occupano dell’accertamento o della riscossione delle imposte alle quali si riferisce la presente Convenzione. Non potranno essere scambiate informazioni suscettibili di rivelare segreti commerciali, d’affari o bancari, industriali o professionali, oppure metodi commerciali.
+<sup>1.</sup> Le autorità competenti degli Stati contraenti si scambiano le informazioni verosimilmente rilevanti per l’esecuzione della presente Convenzione oppure per l’applicazione o l’esecuzione della legislazione nazionale relativa alle imposte di ogni natura e denominazione riscosse per conto degli Stati contraenti, delle loro suddivisioni politiche o dei loro enti locali nella misura in cui l’imposizione prevista non è contraria alla Convenzione. Lo scambio di informazioni non è limitato dagli articoli 1 e 2.
 
-<sup>2.</sup> Le disposizioni del presente articolo non possono in nessun caso essere interpretate nel senso di imporre a uno Stato contraente l’obbligo di adottare misure amministrative in deroga alla sua regolamentazione o alla sua prassi amministrativa, ovvero contrarie alla sua sovranità, alla sua sicurezza o all’ordine pubblico, oppure di fornire informazioni che non possano essere ottenute in base alla sua propria legislazione e a quella dello Stato che le chiede.
+<sup>2.</sup> Le informazioni ottenute in virtù del paragrafo 1 da uno Stato contraente sono tenute segrete allo stesso modo di quelle ottenute in applicazione della legislazione di questo Stato e sono accessibili soltanto alle persone o autorità (compresi i tribunali e gli organi amministrativi) incaricate dell’accertamento o della riscossione delle imposte di cui al paragrafo 1, dell’esecuzione o del perseguimento penale relativi a tali imposte, della decisione in merito ai ricorsi concernenti tali imposte o del controllo di quanto precede. Dette persone o autorità possono utilizzare le informazioni unicamente per questi fini. Possono rivelarle nell’ambito di una procedura giudiziaria pubblica o in una decisione giudiziaria. Nonostante le disposizioni precedenti, uno Stato contraente può utilizzare le informazioni ricevute per altri fini, se ciò è previsto dalla legislazione di entrambi gli Stati e se l’autorità competente dello Stato richiesto ne ha approvato l’impiego.
+
+<sup>3.</sup>
+
+Le disposizioni dei paragrafi 1 e 2 non possono essere interpretate nel senso che facciano obbligo a uno Stato contraente di:
+
+- a) eseguire misure amministrative in deroga alla sua legislazione e alla sua prassi amministrativa o a quelle dell’altro Stato contraente;
+- b) fornire informazioni che non possono essere ottenute in virtù della sua legislazione o nell’ambito della sua normale prassi amministrativa oppure di quelle dell’altro Stato contraente;
+- c) fornire informazioni che potrebbero rivelare segreti commerciali o d’affari, industriali o professionali oppure metodi commerciali o informazioni la cui comunicazione sarebbe contraria all’ordine pubblico.
+
+<sup>4.</sup> Qualora uno Stato contraente chieda informazioni ai sensi del presente articolo, l’altro Stato contraente usa i poteri a sua disposizione per ottenerle, anche qualora non gli fossero utili per fini fiscali propri. L’obbligo di cui al periodo precedente è soggetto alle limitazioni previste nel paragrafo 3, che tuttavia non possono essere interpretate in nessun caso come la facoltà di uno Stato contraente di rifiutare la comunicazione di informazioni unicamente perché, per tali informazioni, non sussiste alcun interesse nazionale.
+
+<sup>5.</sup> In nessun caso le disposizioni del paragrafo 3 possono essere interpretate come la facoltà di uno Stato contraente di rifiutare la comunicazione di informazioni unicamente perché tali informazioni sono detenute da una banca, un altro istituto finanziario, un mandatario o una persona operante come agente o fiduciario oppure perché dette informazioni si rifanno ai diritti di proprietà di una persona.
 
 ###### Art. 27 Membri di missioni diplomatiche e di agenzie consolari
 
 Le disposizioni della presente Convenzione non pregiudicano i privilegi fiscali di cui beneficiano i membri di missioni diplomatiche e di agenzie consolari in virtù delle regole generali del diritto internazionale o di accordi particolari.
+
+###### Art. 27a[^8] Diritto ai benefici
+
+Nonostante le altre disposizioni della presente Convenzione, un beneficio ai sensi della presente Convenzione non è concesso in relazione a un elemento di reddito o di patrimonio se è ragionevole concludere, tenuto conto di tutti i fatti e di tutte le circostanze pertinenti, che l’ottenimento di tale beneficio era uno degli scopi principali di qualsiasi accordo, strumento o transazione che ha portato direttamente o indirettamente a tale beneficio, a meno che venga stabilito che la concessione di tale beneficio in dette circostanze sarebbe conforme all’oggetto e allo scopo delle pertinenti disposizioni della presente Convenzione.
 
 ###### Art. 28 Entrata in vigore
 
@@ -377,9 +408,8 @@ La presente Convenzione rimane in vigore sino alla denuncia da parte di uno degl
 
 Fatto in duplice esemplare a Zagabria, il 12 marzo 1999, nelle lingue tedesca, croata e inglese, tutti i testi facenti egualmente fede. In caso di divergenze d’interpretazione fra il testo tedesco e quello croato, prevarrà il testo inglese.
 
-| Per il <br>Consiglio federale svizzero: | Per il Governo <br>della Repubblica di Croazia: |
+| Per il <br>Consiglio federale svizzero: Pascal Couchepin | Per il Governo <br>della Repubblica di Croazia: Borislav Skegro |
 |---|---|
-| Pascal Couchepin | Borislav Skegro |
 
 Protocollo
 
@@ -387,7 +417,11 @@ Il Consiglio federale svizzero <br>e <br>il Governo della Repubblica di Croazia,
 
 all’atto della firma della Convenzione conclusa a Zagabria, il 12 marzo 1999 tra i due Stati per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio, hanno convenuto le seguenti disposizioni che formano parte integrante della Convenzione.
 
-Ad art. 7
+1. In generale
+
+Resta inteso che le disposizioni della Convenzione non impediscono agli Stati contraenti di applicare le disposizioni del diritto interno sull’imposizione minima dei grandi gruppi di imprese multinazionali emanate sulla base delle norme tipo globali in materia di lotta all’erosione della base imponibile e al trasferimento degli utili («Global Anti-Base Erosion Model Rules» [«Pillar Two»]) elaborate *dall’Inclusive Framework on Base Erosion and Profit Shifting* dell’Organizzazione per la cooperazione e lo sviluppo economici e degli Stati del G20.
+
+2. Ad art. 7
 
 Con riferimento ai paragrafi 1 e 2 dell’articolo 7, resta inteso che, qualora un’impresa di uno Stato contraente, per il tramite di una stabile organizzazione nell’altro Stato contraente, venda beni o merci, oppure eserciti un’altra attività in quest’altro Stato, gli utili della stabile organizzazione non sono calcolati sulla base dell’importo complessivo conseguito bensì unicamente sulla base della parte di redditi complessivi che può essere imputata all’attività effettiva della stabile organizzazione per queste vendite o per queste altre attività.
 
@@ -395,11 +429,42 @@ Nei casi di contratti di supervisione, di fornitura, di montaggio o di costruzio
 
 Gli utili afferenti alla parte del contratto eseguita dalla sede principale dell’impresa sono imponibili soltanto nello Stato di cui quest’impresa è residente.
 
+3. Ad art. 26
+
+- a) Resta inteso che lo Stato richiedente presenta una domanda di scambio di informazioni solo dopo aver esaurito le fonti di informazione usuali secondo la sua procedura fiscale interna.
+- b)
+  Resta inteso che nella domanda di assistenza amministrativa ai sensi dell’articolo 26 le autorità fiscali dello Stato richiedente forniscono le seguenti informazioni alle autorità fiscali dello Stato richiesto:
+  - (i) l’identità della persona oggetto della verifica o dell’inchiesta;
+  - (ii) il periodo oggetto della domanda;
+  - (iii) una descrizione delle informazioni richieste, nonché indicazioni sulla forma nella quale lo Stato richiedente desidera ricevere tali informazioni dallo Stato richiesto;
+  - (iv) lo scopo fiscale per cui le informazioni sono richieste;
+  - (v) se sono noti, il nome e l’indirizzo del detentore presunto delle informazioni richieste.
+- c) Resta inteso che il riferimento alle informazioni «verosimilmente rilevanti» ha lo scopo di garantire uno scambio di informazioni in ambito fiscale il più ampio possibile, senza tuttavia consentire agli Stati contraenti di intraprendere una ricerca generalizzata e indiscriminata di informazioni («fishing expedition») o di domandare informazioni la cui rilevanza in merito agli affari fiscali di un determinato contribuente non è verosimile. Sebbene la lettera b) contenga importanti requisiti procedurali volti a impedire la «fishing expedition», i numeri (i)–(v) della lettera b) devono essere interpretati in modo da non ostacolare uno scambio effettivo di informazioni.
+- d) Resta inoltre inteso che, sulla base dell’articolo 26 della Convenzione, gli Stati contraenti non sono tenuti a procedere a uno scambio di informazioni spontaneo o automatico.
+- e) Resta inteso che nel caso di uno scambio di informazioni si applicano le norme di procedura amministrativa relative ai diritti del contribuente in vigore nello Stato richiesto. Resta inoltre inteso che queste norme servono a garantire al contribuente una procedura regolare e non mirano a ostacolare o ritardare indebitamente lo scambio di informazioni.
+
 Fatto in duplice esemplare a Zagabria, il 12 marzo 1999, nelle lingue tedesca, croata e inglese, tutti i testi facenti egualmente fede. In caso di divergenze d’interpretazione fra il testo tedesco e quello croato, prevarrà il testo inglese.
 
-| Per il <br>Consiglio federale svizzero: | Per il Governo <br>della Repubblica di Croazia: |
+| Per il <br>Consiglio federale svizzero: Pascal Couchepin | Per il Governo <br>della Repubblica di Croazia: Borislav Skegro |
 |---|---|
-| Pascal Couchepin | Borislav Skegro |
 
-[^1]: Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-[^2]: RU 2000 2318
+# Art. 7 cpv. 2–4 del Prot. del 18 luglio 2025[^9]
+
+2. Il Protocollo entrerà in vigore alla data in cui perviene l’ultima notificazione. Esso si applica:
+
+- a) con riferimento alle imposte trattenute alla fonte, ai redditi pagati o accreditati il 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore del Protocollo, o dopo tale data;
+- b) con riferimento alle altre imposte, agli anni fiscali che iniziano il 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore del Protocollo, o dopo tale data.
+
+3. Nonostante le disposizioni del paragrafo 2, le modifiche previste agli articoli 2 e 3 del presente Protocollo si applicano dalla data dell’entrata in vigore del Protocollo senza tenere conto del periodo fiscale considerato.
+
+4. Nonostante le disposizioni del paragrafo 2, le modifiche effettuate dagli articoli 4 e 6 del presente Protocollo relative all’articolo 26 (Scambio di informazioni) si applicano alle informazioni concernenti gli anni fiscali che iniziano il 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore del Protocollo, o dopo tale data.
+
+[^1]: RU 2000 2318
+[^2]: Nuovo testo giusta l’art. 1 del Prot. del 18 lug. 2025, approvato dall’AF il 19 giu. 2026, in vigore dal 16 ott. 2026 (RU 2026 608, 607; FF 2025 3556).
+[^3]: Introdotto dall’art. 2 para. 2 del Prot. del 18 lug. 2025, approvato dall’AF il 19 giu. 2026, in vigore dal 16 ott. 2026 (RU 2026 608, 607; FF 2025 3556).
+[^4]: Originario para. 7.
+[^5]: Introdotto dall’art. 3 para. 2 del Prot. del 18 lug. 2025, approvato dall’AF il 19 giu. 2026, in vigore dal 16 ott. 2026 (RU 2026 608, 607; FF 2025 3556).
+[^6]: Introdotto dall’art. 3 para. 2 del Prot. del 18 lug. 2025, approvato dall’AF il 19 giu. 2026, in vigore dal 16 ott. 2026 (RU 2026 608, 607; FF 2025 3556).
+[^7]: Nuovo testo giusta l’art. 4 del Prot. del 18 lug. 2025, approvato dall’AF il 19 giu. 2026, in vigore dal 16 ott. 2026 (RU 2026 608, 607; FF 2025 3556).
+[^8]: Introdotto dall’art. 5 del Prot. del 18 lug. 2025, approvato dall’AF il 19 giu. 2026, in vigore dal 16 ott. 2026 (RU 2026 608, 607; FF 2025 3556).
+[^9]: RU 2026 608, 607; FF 2025 3556
