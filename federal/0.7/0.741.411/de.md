@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Übereinkommen vom 20. März 1958 der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden (mit R und Anhängen)"
 lang: "de"
-version: "2026-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20260504/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20260504-de-xml-1.xml"
+version: "2026-10-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20261020/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20261020-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2017**5085
 
 Abgeschlossen in Genf am 20. März 1958 <br>Geändert am 10. November 1967 <br>Von der Bundesversammlung genehmigt um 15. März 1973[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 29. Juni 1973 <br>In Kraft getreten für die Schweiz am 28. August 1973 <br>Änderungen angenommen am 18. August 1994 <br>In Kraft getreten am 16. Oktober 1995 <br>Änderungen angenommen am 25. September 2015 <br>In Kraft getreten am 14. September 2017
 
-(Stand am 4. Mai 2026)
+(Stand am 20. Oktober 2026)
 
 *Präambel*
 
@@ -1661,6 +1661,36 @@ Angewendet durch die Schweiz seit dem 27. September 2025
 Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen der Klassen M1 und N1 hinsichtlich des Notfall-Spurhalteassistenten (ELKS)
 
 Angewendet durch die Schweiz seit dem 11. Januar 2026
+
+# Reglement Nr. 179 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich der Messung von Bremsemissionen von Personenwagen und leichten Nutzfahrzeugen im Prüfstand
+
+Angewendet durch die Schweiz seit dem 20. Oktober 2026
+
+# Reglement Nr. 180 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Personenwagen und leichten Nutzfahrzeugen hinsichtlich der On-Board-Überwachungssysteme (OBM-Systeme), des Umweltpasses für Fahrzeuge (EVP) und der bordeigenen Anzeige von Umweltdaten
+
+Angewendet durch die Schweiz seit dem 20. Oktober 2026
+
+# Reglement Nr. 181 zum Übereinkommen
+
+Einheitliche technische Vorschriften für die Genehmigung: I. von Brandunterdrückungssystemen für den Motorraum als Bauteile II. von Fahrzeugen hinsichtlich des Einbaus von Brandunterdrückungssystemen für den Motorraum eines zugelassenen Typs
+
+Angewendet durch die Schweiz seit dem 20. Oktober 2026
+
+# Reglement Nr. 182 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung eines Fahrzeugtyps hinsichtlich des Warnsystems bei Müdigkeit und nachlassender Aufmerksamkeit des Fahrers (DDAW-System)
+
+Angewendet durch die Schweiz seit dem 20. Oktober 2026
+
+# Reglement Nr. 183 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung eines Fahrzeugtyps hinsichtlich des hochentwickelten Warnsystems bei nachlassender Konzentration des Fahrers (ADDW-System)
+
+Angewendet durch die Schweiz seit dem 20. Oktober 2026
 
 [^1]: AS 1973 1465
 [^2]: AS 1973 1468, 1978 518; BBl 1972 II 315

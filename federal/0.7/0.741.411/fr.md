@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2026-05-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20260504/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20260504-fr-xml-1.xml"
+version: "2026-10-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20261020/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20261020-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>concernant l’adoption de Règlements techniques harmonisés de l’O
 
 Conclu à Genève le 20 mars 1958<br>Amendé le 10 novembre 1967<br>Approuvé par l’Assemblée fédérale le 15 mars 1973[^1]<br>Instrument d’adhésion déposé par la Suisse le 29 juin 1973<br>Entré en vigueur pour la Suisse le 28 août 1973<br>Amendements adoptés le 18 août 1994<br>Entrés en vigueur le 16 octobre 1995<br>Amendements adoptés le 25 septembre 2015<br>Entrés en vigueur le 14 septembre 2017
 
-(État le 4 mai 2026)
+(État le 20 octobre 2026)
 
 *Préambule*
 
@@ -1657,6 +1657,36 @@ Mis en application par la Suisse le 27 septembre 2025
 Prescriptions uniformes relatives à l’homologation des véhicules à moteur des catégories M1 et N1 en ce qui concerne le système d’urgence de maintien dans la voie (ELKS)
 
 Mis en application par la Suisse le 11 janvier 2026
+
+# Règlement n<sup>o</sup> 179 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des véhicules à moteur en ce qui concerne la mesure en laboratoire des émissions de freinage des voitures particulières et des véhicules utilitaires légers
+
+Mis en application par la Suisse le 20 octobre 2026
+
+# Règlement n<sup>o</sup> 180 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des voitures particulières et des véhicules utilitaires légers en ce qui concerne les systèmes de surveillance embarqués (OBM), le passeport environnemental du véhicule (PEV) et l’affichage des données environnementales à bord du véhicule
+
+Mis en application par la Suisse le 20 octobre 2026
+
+# Règlement n<sup>o</sup> 181 annexé à l’Accord
+
+Prescriptions techniques uniformes relatives à l’homologation: I. du système d’extinction d’incendie moteur des véhicules en tant que composant II. des véhicules en ce qui concerne l’installation de systèmes d’extinction d’incendie moteur de types homologués
+
+Mis en application par la Suisse le 20 octobre 2026
+
+# Règlement n<sup>o</sup> 182 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation d’un type de véhicule en ce qui concerne son système d’avertissement en cas de somnolence ou de perte d’attention du conducteur (DDAW)
+
+Mis en application par la Suisse le 20 octobre 2026
+
+# Règlement n<sup>o</sup> 183 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation d’un type de véhicule en ce qui concerne son système avancé d’avertissement en cas de distraction du conducteur (ADDW)
+
+Mis en application par la Suisse le 20 octobre 2026
 
 [^1]: RO 1973 1465
 [^2]: RO 1973 1468, 1978 518; FF 1972 II 305
