@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "0.946.291.271"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/248_248_248"
-title: "Accordo commerciale del 5 luglio 1963 tra la Confederazione Svizzera e la Repubblica algerina democratica e popolare (con All.)"
+title: "Accordo commerciale del 5 luglio 1963 tra la Confederazione Svizzera e la Repubblica algerina democratica e popolare (con elenchi)"
 lang: "it"
-version: "1963-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/248_248_248/19630701/it/xml/fedlex-data-admin-ch-eli-cc-1990-248_248_248-19630701-it-xml-8.xml"
+version: "2026-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/248_248_248/20261021/it/xml/fedlex-data-admin-ch-eli-cc-1990-248_248_248-20261021-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo commerciale <br>tra la Confederazione Svizzera e la Repubblica algerina 
 
 Conchiuso ad Algeri il 5 luglio 1963
 
-(Stato 1° luglio 1963)
+(Stato 21 ottobre 2026)
 
 Il Governo della Confederazione Svizzera<br>e<br>il Governo della Repubblica algerina democratica e popolare,
 
@@ -77,7 +77,7 @@ Elenco A
 | Prodotti contingentati |  |
 | Vini | p. m. |
 
-|  | Valori indicativi in 100 fr. svizzeri |
+|  | Valori indicativi in 1000 fr. svizzeri |
 |---|---|
 | Prodotti la cui importazione è controllata |  |
 | Verdura e frutta fresca o refrigerata | 3000[^2] |
