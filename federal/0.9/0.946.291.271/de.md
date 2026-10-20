@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "0.946.291.271"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/248_248_248"
-title: "Handelsabkommen vom 5. Juli 1963 zwischen der Schweizerischen Eidgenossenschaft und der Algerischen demokratischen Volksrepublik (mit Anhängen)"
+title: "Handelsabkommen vom 5. Juli 1963 zwischen der Schweizerischen Eidgenossenschaft und der Algerischen demokratischen Volksrepublik (mit Listen)"
 lang: "de"
-version: "1963-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/248_248_248/19630701/de/xml/fedlex-data-admin-ch-eli-cc-1990-248_248_248-19630701-de-xml-8.xml"
+version: "2026-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/248_248_248/20261021/de/xml/fedlex-data-admin-ch-eli-cc-1990-248_248_248-20261021-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Handelsabkommen <br>zwischen der Schweizerischen Eidgenossenschaft und der Alger
 
 Abgeschlossen in Algier am 5. Juli 1963
 
-(Stand am 1. Juli 1963)
+(Stand am 21. Oktober 2026)
 
 Die Regierung der Schweizerischen Eidgenossenschaft<br>und<br>die Regierung der Algerischen demokratischen Volksrepublik,
 
@@ -65,7 +65,7 @@ Die Gültigkeit dieses Abkommens erstreckt sich vom 1. Juli 1963 bis zum 31. Dez
 
 Geschehen in Algier in doppelter Ausfertigung am 5. Juli 1963.
 
-| Für die Regierung<br>der Schweizerischen Eidgenossenschaft:<br> Marcuard | Für die Regierung<br>der Algerischen demokratischen Volksrepublik: Bouattoura |
+| Für die Regierung <br>der Schweizerischen Eidgenossenschaft: <br> Marcuard | Für die Regierung <br>der Algerischen demokratischen Volksrepublik: Bouattoura |
 |---|---|
 
 Liste A
