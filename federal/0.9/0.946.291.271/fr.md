@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "0.946.291.271"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/248_248_248"
-title: "Accord commercial du 5 juillet 1963 entre la Confédération suisse et la République algérienne démocratique et populaire (avec annexes)"
+title: "Accord commercial du 5 juillet 1963 entre la Confédération suisse et la République algérienne démocratique et populaire (avec listes)"
 lang: "fr"
-version: "1963-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/248_248_248/19630701/fr/xml/fedlex-data-admin-ch-eli-cc-1990-248_248_248-19630701-fr-xml-8.xml"
+version: "2026-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/248_248_248/20261021/fr/xml/fedlex-data-admin-ch-eli-cc-1990-248_248_248-20261021-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord commercial <br>entre la Confédération suisse et la République algérie
 
 Conclu à Alger le 5 juillet 1963
 
-(État le 1<sup>er</sup> juillet 1963)
+(État le 21 octobre 2026)
 
 Le Gouvernement de la Confédération suisse<br>et<br>le Gouvernement de la République algérienne démocratique et populaire,
 
