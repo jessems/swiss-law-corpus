@@ -4,28 +4,30 @@ sr: "0.672.952.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/399"
 title: "Convenzione del 14 aprile 2000 tra il Consiglio federale svizzero e il Governo della Macedonia per evitare le doppie imposizioni in materia d'imposte sul reddito e sul patrimonio (con prot.)"
 lang: "it"
-version: "2000-12-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/399/20001227/it/xml/fedlex-data-admin-ch-eli-cc-2001-399-20001227-it-xml-2.xml"
+version: "2026-10-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/399/20261022/it/xml/fedlex-data-admin-ch-eli-cc-2001-399-20261022-it-xml.xml"
 format: "akn"
 ---
 
 0.672.952.01
 
-RU **2001**2679; FF **2000**3411
+<sup></sup>RU **2001**2679; FF **2000**3411
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione <br>tra il Consiglio federale svizzero e il Governo <br>della Macedonia per evitare le doppie imposizioni <br>in materia d’imposte sul reddito e sul patrimonio
 
-Conclusa il 14 aprile 2000 <br>Approvata dall’Assemblea federale l’11 dicembre 2000[^2] <br>Entrata in vigore mediante scambio di note il 27 dicembre 2000
+Conclusa il 14 aprile 2000 <br>Approvata dall’Assemblea federale l’11 dicembre 2000[^1] <br>Entrata in vigore mediante scambio di note il 27 dicembre 2000
 
-(Stato 27 dicembre 2000)
+(Stato 22 ottobre 2026)
 
-Il Consiglio federale svizzero <br>e <br>il Governo della Macedonia,
+Il Consiglio federale svizzero <br>e <br>il Governo della Repubblica della Macedonia del Nord,
 
-animati dal desiderio di concludere una convenzione per evitare le doppie imposizioni in materia d’imposte sul reddito e sul patrimonio,
+desiderosi di sviluppare ulteriormente le loro relazioni economiche e di migliorare la cooperazione in materia fiscale,
 
-hanno convenuto quanto segue:
+nell’intento di concludere una convenzione per evitare le doppie imposizioni in materia d’imposte sul reddito e sul patrimonio, senza creare opportunità di non imposizione o di ridotta imposizione attraverso l’evasione o l’elusione fiscale (incluse le strategie di abuso dei trattati fiscali («treaty-shopping») finalizzate a ottenere i benefici previsti dalla presente Convenzione a beneficio indiretto di residenti di Stati terzi),
+
+hanno convenuto quanto segue:[^2]
 
 ###### Art. 1 Soggetti considerati
 
@@ -43,12 +45,12 @@ Le imposte attuali cui si applica la Convenzione sono in particolare:
 
 - a)
   per quanto concerne la Macedonia:
-  - (i) l’imposta sul reddito delle persone fisiche;
-  - (ii) l’imposta sul reddito delle persone giuridiche;
+  - (i) l’imposta sul reddito delle persone fisiche,
+  - (ii) l’imposta sul reddito delle persone giuridiche,
   - (iii) l’imposta sul patrimonio
 - (qui di seguito indicate quali «imposta macedone»);
 - b) per quanto concerne la Svizzera: le imposte federali, cantonali e comunali
-  - (i) sul reddito (reddito complessivo, reddito del lavoro, reddito del patrimonio, utili industriali e commerciali, utili di capitale e altri redditi); e
+  - (i) sul reddito (reddito complessivo, reddito del lavoro, reddito del patrimonio, utili industriali e commerciali, utili di capitale e altri redditi), e
   - (ii) sul patrimonio (patrimonio complessivo, patrimonio mobiliare e immobiliare, patrimonio industriale e commerciale, capitale e riserve e altri elementi del patrimonio)
 - (qui di seguito indicate quali «imposta svizzera»).
 
@@ -58,20 +60,25 @@ Le imposte attuali cui si applica la Convenzione sono in particolare:
 
 ###### Art. 3 Definizioni generali
 
-<sup>1.</sup> Ai fini della presente Convenzione, a meno che il contesto non richieda una diversa interpretazione,
+<sup>1.</sup>
 
-- a) le espressioni «uno Stato contraente» e «l’altro Stato contraente» designano, secondo il contesto, la Macedonia o la Svizzera;
+Ai fini della presente Convenzione, a meno che il contesto non richieda una diversa interpretazione:
+
+- a)[^3]
+  le espressioni «uno Stato contraente» e «l’altro Stato contraente» designano, secondo il contesto, la Macedonia o la Svizzera:
+  - (i) con «Macedonia» s’intende il territorio della Repubblica della Macedonia del Nord, sul quale la Macedonia esercita, in accordo con il diritto internazionale e la sua legislazione nazionale, la sua giurisdizione e diritti sovrani ai fini dell’esplorazione, dello sfruttamento, della conservazione e della gestione delle risorse naturali,
+  - (ii) con «Svizzera» s’intende il territorio della Confederazione Svizzera in accordo con il diritto internazionale e la sua legislazione nazionale;
 - b) il termine «persona» comprende le persone fisiche, le società e tutte le altre associazioni di persone;
 - c) il termine «società» designa qualsiasi persona giuridica o qualsiasi ente che è considerato persona giuridica ai fini dell’imposizione;
 - d) le espressioni «impresa di uno Stato contraente» e «impresa dell’altro Stato contraente» designano, secondo il contesto, un’impresa esercitata da un residente di uno Stato contraente o un’impresa esercitata da un residente dell’altro Stato contraente;
 - e) per «traffico internazionale» s’intende qualsiasi attività di trasporto effettuata per mezzo di una nave, di un aeromobile o di un veicolo stradale da parte di un’impresa la cui sede di direzione effettiva è situata in uno Stato contraente, ad eccezione del caso in cui la nave, l’aeromobile o il veicolo stradale sia utilizzato esclusivamente tra località situate nell’altro Stato contraente;
 - f)
   l’espressione «autorità competente» designa:
-  - (i) per quanto concerne la Macedonia, il Ministro delle finanze o il suo rappresentante autorizzato;
-  - (ii) per quanto concerne la Svizzera, il direttore dell’Amministrazione federale delle contribuzioni o il suo rappresentante autorizzato.
+  - (i) per quanto concerne la Macedonia, il Ministro delle finanze o il suo rappresentante autorizzato,
+  - (ii)[^4] per quanto concerne la Svizzera, il capo del Dipartimento federale delle finanze o il suo rappresentante autorizzato;
 - g)
   il termine «cittadini» designa:
-  - (i) tutte le persone fisiche che hanno la cittadinanza di uno Stato contraente;
+  - (i) tutte le persone fisiche che hanno la cittadinanza di uno Stato contraente,
   - (ii) tutte le persone giuridiche, le società di persone e le altre associazioni costituite conformemente alla legislazione in vigore in uno Stato contraente.
 
 <sup>2.</sup> Per l’applicazione della Convenzione da parte di uno Stato contraente, a meno che il contesto non richieda una diversa interpretazione, le espressioni non definite nella Convenzione hanno il significato che, durante il periodo in cui sono usate, è ad esse attribuito dalla legislazione di detto Stato relativa alle imposte oggetto della Convenzione, ritenuto che il senso attribuito a queste espressioni dal diritto fiscale di questo Stato prevale sul senso loro attribuito da altre branche del diritto dello stesso Stato.
@@ -135,21 +142,17 @@ A prescindere dalle precedenti disposizioni del presente articolo non si conside
 
 <sup>4.</sup> Le disposizioni dei paragrafi 1 e 3 si applicano anche ai redditi derivanti da beni immobili di un’impresa nonché ai redditi dei beni immobili utilizzati per l’esercizio di una professione indipendente.
 
-###### Art. 7 Utili delle imprese
+###### Art. 7[^5] Utili delle imprese
 
-<sup>1.</sup> Gli utili di un’impresa di uno Stato contraente sono imponibili soltanto in detto Stato, a meno che l’impresa non eserciti la sua attività nell’altro Stato contraente per mezzo di una stabile organizzazione ivi situata. Se l’impresa svolge in tal modo la sua attività, gli utili dell’impresa sono imponibili nell’altro Stato ma soltanto nella misura in cui detti utili sono attribuibili a detta stabile organizzazione.
+<sup>1.</sup> Gli utili di un’impresa di uno Stato contraente sono imponibili soltanto in detto Stato, a meno che l’impresa non eserciti la sua attività nell’altro Stato contraente per mezzo di una stabile organizzazione ivi situata. Se l’impresa svolge in tal modo la sua attività, gli utili attribuibili alla stabile organizzazione conformemente alle disposizioni del paragrafo 2 sono imponibili nell’altro Stato.
 
-<sup>2.</sup> Fatte salve le disposizioni del paragrafo 3, quando un’impresa di uno Stato contraente svolge la sua attività nell’altro Stato contraente per mezzo di una stabile organizzazione ivi situata, in ciascuno Stato contraente sono attribuiti a detta stabile organizzazione gli utili che essa avrebbe potuto conseguire se fosse stata un’impresa distinta svolgente attività identiche o analoghe in condizioni identiche o analoghe e avesse trattato in piena indipendenza con l’impresa di cui è la stabile organizzazione.
+<sup>2.</sup> Ai fini del presente articolo e dell’articolo 23, gli utili che in ciascuno Stato contraente sono attribuibili alla stabile organizzazione di cui al paragrafo 1 sono quelli che l’impresa potrebbe conseguire, in particolare nell’ambito delle proprie relazioni economiche con altre parti dell’impresa, se si trattasse di un’impresa distinta e indipendente, svolgente attività identiche o analoghe in condizioni identiche o analoghe, tenuto conto delle funzioni esercitate, degli attivi impiegati e dei rischi assunti dall’impresa per il tramite della stabile organizzazione e delle altre parti dell’impresa.
 
-<sup>3.</sup> Nella determinazione degli utili di una stabile organizzazione sono ammesse in deduzione le spese sostenute per gli scopi perseguiti dalla stessa stabile organizzazione, comprese le spese di direzione e le spese generali di amministrazione, sia nello Stato in cui è situata la stabile organizzazione, sia altrove.
+<sup>3.</sup> Quando, conformemente al paragrafo 2, uno Stato contraente esegue una rettifica degli utili attribuibili a una stabile organizzazione di un’impresa situata in uno degli Stati contraenti e tassa di conseguenza utili dell’impresa che sono stati tassati nell’altro Stato, quest’ultimo procede, nella misura in cui ciò è necessario per eliminare la doppia imposizione di questi utili, a una rettifica appropriata, se l’autorità competente di questo Stato accetta la rettifica eseguita dal primo Stato contraente; in caso contrario, le autorità competenti degli Stati contraenti eliminano la doppia imposizione che ne risulta attraverso una procedura amichevole.
 
-<sup>4.</sup> Qualora uno degli Stati contraenti segua la prassi di determinare gli utili da attribuire a una stabile organizzazione in base al riparto degli utili complessivi dell’impresa fra le diverse parti di essa, le disposizioni del paragrafo 2 del presente articolo non impediscono a detto Stato contraente di determinare gli utili imponibili secondo la ripartizione in uso; tuttavia, il metodo di riparto adottato dovrà essere tale che il risultato sia conforme ai principi contenuti nel presente articolo.
+<sup>4.</sup> Uno Stato contraente non può eseguire una rettifica degli utili attribuibili a una stabile organizzazione di un’impresa di uno Stato contraente decorsi cinque anni dalla fine dell’anno fiscale in cui gli utili sarebbero stati attribuibili alla stabile organizzazione. Le disposizioni del presente paragrafo non sono applicabili in caso di frode, negligenza grave od omissione volontaria.
 
-<sup>5.</sup> Nessun utile può essere attribuito ad una stabile organizzazione per il solo fatto che essa ha acquistato beni o merci per l’impresa.
-
-<sup>6.</sup> Ai fini dell’applicazione dei paragrafi precedenti, gli utili da attribuire alla stabile organizzazione sono determinati annualmente con lo stesso metodo, a meno che non esistano validi e sufficienti motivi per procedere diversamente.
-
-<sup>7.</sup> Quando gli utili comprendono elementi di reddito considerati separatamente in altri articoli della presente Convenzione, le disposizioni di tali articoli non sono pregiudicate da quelle del presente articolo.
+<sup>5.</sup> Quando gli utili comprendono elementi di reddito considerati separatamente in altri articoli della presente Convenzione, le disposizioni di tali articoli non sono pregiudicate da quelle del presente articolo.
 
 ###### Art. 8 Trasporti internazionali
 
@@ -161,16 +164,18 @@ A prescindere dalle precedenti disposizioni del presente articolo non si conside
 
 ###### Art. 9 Imprese associate
 
-<sup>1.</sup> Allorché
+<sup>1.</sup>
 
-- a) un’impresa di uno Stato contraente partecipa, direttamente o indirettamente, alla direzione, al controllo o al capitale di un’impresa dell’altro Stato contraente, o
+Allorché:
+
+- a) un’impresa di uno Stato contraente partecipa, direttamente o indirettamente, alla direzione, al controllo o al capitale di un’impresa dell’altro Stato contraente; o
 - b) le medesime persone partecipano, direttamente o indirettamente, alla direzione, al controllo o al capitale di un’impresa di uno Stato contraente e di un’impresa dell’altro Stato contraente,
 
 e, nell’uno e nell’altro caso, le due imprese, nelle loro relazioni commerciali o finanziarie, sono vincolate da condizioni accettate o imposte, diverse da quelle che sarebbero state convenute tra imprese indipendenti, gli utili che in mancanza di tali condizioni sarebbero stati realizzati da una delle imprese, ma che a causa di dette condizioni non lo sono stati, possono essere inclusi negli utili di questa impresa e tassati in conseguenza.
 
-<sup>2.</sup> Quando utili in base ai quali un’impresa di uno Stato contraente è stata tassata in questo Stato sono inclusi anche negli utili di un’impresa dell’altro Stato contraente e tassati in conseguenza, e gli utili così inclusi sono utili che sarebbero stati conseguiti dall’impresa dell’altro Stato contraente se le condizioni convenute tra le due imprese fossero state quelle che sarebbero state fissate tra imprese indipendenti, le autorità competenti degli Stati contraenti possono consultarsi in vista di raggiungere un accordo sugli adeguamenti da apportare agli utili nei due Stati contraenti.
+<sup>2.</sup> Quando uno Stato contraente include negli utili di un’impresa di detto Stato, e tassa di conseguenza, utili sui quali un’impresa dell’altro Stato contraente è stata tassata in detto altro Stato e gli utili così inclusi sono utili che sarebbero stati conseguiti dall’impresa del primo Stato se le condizioni convenute tra le due imprese fossero state quelle che sarebbero state fissate tra imprese indipendenti, l’altro Stato procede a una rettifica appropriata dell’ammontare d’imposta prelevato su questi utili. Per determinare tale rettifica occorre tener conto delle altre disposizioni della presente Convenzione; se necessario, le autorità competenti degli Stati contraenti si consultano.[^6]
 
-<sup>3.</sup> Uno Stato contraente non rettificherà più gli utili di un’impresa nei casi previsti dal paragrafo 1 dopo lo spirare dei termini previsti dalla sua legislazione nazionale e, in ogni caso, non dopo lo spirare di cinque anni a partire dalla fine dell’anno in cui gli utili oggetto di tale rettifica sarebbero stati conseguiti da un’impresa di questo Stato. Il presente paragrafo non è applicabile in caso di frode od omissione intenzionale.
+<sup>3.</sup> Uno Stato contraente non può più rettificare gli utili di un’impresa nei casi indicati nel paragrafo 1 dopo lo spirare dei termini previsti dal suo diritto interno e, in ogni caso, se sono trascorsi più di cinque anni a partire dalla fine dell’anno in cui gli utili oggetto di tale rettifica sarebbero stati conseguiti da un’impresa di questo Stato. Il presente paragrafo non è applicabile in caso di frode, negligenza grave od omissione volontaria.[^7]
 
 ###### Art. 10 Dividendi
 
@@ -233,11 +238,18 @@ Nonostante le disposizioni del paragrafo 2, gli interessi provenienti da uno Sta
 
 <sup>3.</sup> Gli utili derivanti dall’alienazione di navi, aeromobili o veicoli stradali impiegati nel traffico internazionale o di beni mobili adibiti al loro esercizio, sono imponibili soltanto nello Stato contraente in cui è situata la sede della direzione effettiva dell’impresa.
 
-<sup>4.</sup> Gli utili derivanti dall’alienazione di ogni altro bene diverso da quelli indicati nei paragrafi 1, 2 e 3 sono imponibili soltanto nello Stato contraente di cui l’alienante è residente.
+<sup>4.</sup>
+
+Gli utili che un residente di uno Stato contraente ritrae dall’alienazione di partecipazioni al capitale di un’impresa il cui valore supera direttamente o indirettamente il 50 per cento dei beni immobili situati nell’altro Stato contraente sono imponibili in quest’ultimo Stato. Le disposizioni del periodo precedente non sono applicabili agli utili derivanti dall’alienazione di:
+
+- a) partecipazioni quotate in una borsa di uno Stato contraente o in una borsa riconosciuta come tale dalle autorità competenti degli Stati contraenti; o
+- b) partecipazioni a una società il cui valore consiste per oltre il 50 per cento in beni immobili in cui la società esercita la propria attività.[^8]
+
+<sup>5.</sup> Gli utili derivanti dall’alienazione di ogni altro bene diverso da quelli indicati nei paragrafi 1–4 sono imponibili soltanto nello Stato contraente di cui l’alienante è residente.[^9]
 
 ###### Art. 14 Professioni indipendenti
 
-<sup>1.</sup> I redditi che un residente di uno Stato contraente ritrae dall’esercizio di una libera professione o di altre attività indipendenti sono imponibili soltanto in detto Stato a meno che egli non disponga abitualmente di una base fissa nell’altro Stato contraente per l’esercizio della propria attività. Nel caso in cui disponga di una tale base fissa, i redditi sono imponibili nell’altro Stato, ma unicamente nella misura in cui essi sono imputabili a detta base fissa.
+<sup>1.</sup> I redditi che una persona fisica residente di uno Stato contraente ritrae dall’esercizio di una libera professione o di altre attività indipendenti sono imponibili soltanto in detto Stato, a meno che essa non disponga abitualmente di una base fissa nell’altro Stato contraente per l’esercizio della propria attività. Nel caso in cui disponga di una base fissa, i redditi sono imponibili nell’altro Stato, ma unicamente nella misura in cui detti redditi sono attribuibili a detta base fissa.[^10]
 
 <sup>2.</sup> L’espressione «libera professione» comprende, in particolare, le attività indipendenti di carattere scientifico, letterario, artistico, educativo o pedagogico, nonché le attività indipendenti di medici, avvocati, ingegneri, architetti, dentisti e periti contabili.
 
@@ -249,8 +261,8 @@ Nonostante le disposizioni del paragrafo 2, gli interessi provenienti da uno Sta
 
 Nonostante le disposizioni del paragrafo 1, le rimunerazioni che un residente di uno Stato contraente riceve in corrispettivo di un lavoro subordinato svolto nell’altro Stato contraente sono imponibili soltanto nel primo Stato contraente se:
 
-- a) il beneficiario soggiorna nell’altro Stato per un periodo o periodi che non oltrepassano in totale 183 giorni nel corso dell’anno civile considerato, e
-- b) le rimunerazioni sono pagate da, o per conto di, un datore di lavoro che non è residente dell’altro Stato, e
+- a) il beneficiario soggiorna nell’altro Stato per un periodo o periodi che non oltrepassano in totale 183 giorni nel corso dell’anno civile considerato; e
+- b) le rimunerazioni sono pagate da, o per conto di, un datore di lavoro che non è residente dell’altro Stato; e
 - c) l’onere delle rimunerazioni non è sostenuto da una stabile organizzazione o da una base fissa che il datore di lavoro ha nell’altro Stato.
 
 <sup>3.</sup> Nonostante le precedenti disposizioni del presente articolo, le rimunerazioni percepite in corrispettivo di un lavoro subordinato svolto a bordo di navi, aeromobili o veicoli stradali impiegati nel traffico internazionale sono imponibili nello Stato contraente in cui è situata la sede della direzione effettiva dell’impresa.
@@ -275,7 +287,7 @@ Fatte salve le disposizioni dell’articolo 19 paragrafo 2, le pensioni e le alt
 
 - 1. a) Gli stipendi, i salari e le rimunerazioni analoghe, diverse dalle pensioni, pagate da uno Stato contraente, da una sua suddivisione politica o da un suo ente locale a una persona fisica, in corrispettivo di servizi resi a tale Stato, suddivisione politica o ente locale, sono imponibili soltanto in questo Stato contraente.
 - b) Tuttavia, tali stipendi, salari e rimunerazioni analoghe sono imponibili soltanto nell’altro Stato contraente qualora i servizi siano resi in detto Stato e la persona fisica sia un residente di detto Stato contraente e
-  - (i) abbia la cittadinanza di detto Stato contraente, o
+  - (i) abbia la cittadinanza di detto Stato contraente; o
   - (ii) non sia divenuta residente di detto Stato al solo scopo di rendervi i servizi.
 - 2. a) Le pensioni corrisposte da uno Stato contraente, da una sua suddivisione politica o da un suo ente locale, direttamente o mediante prelevamento da fondi da essi costituiti, a una persona fisica in corrispettivo di servizi resi a tale Stato, suddivisione politica o ente locale, sono imponibili soltanto in questo Stato contraente.
 - b) Tuttavia, tali pensioni sono imponibili soltanto nell’altro Stato contraente qualora la persona fisica sia un residente di questo Stato e ne abbia la cittadinanza.
@@ -290,7 +302,7 @@ Fatte salve le disposizioni dell’articolo 19 paragrafo 2, le pensioni e le alt
 
 ###### Art. 21 Altri redditi
 
-1 Gli elementi di reddito di un residente di uno Stato contraente, di qualsiasi provenienza, che non sono stati trattati negli articoli precedenti della presente Convenzione sono imponibili soltanto in tale Stato contraente.
+<sup>1.</sup> Gli elementi di reddito di un residente di uno Stato contraente, di qualsiasi provenienza, che non sono stati trattati negli articoli precedenti della presente Convenzione sono imponibili soltanto in tale Stato contraente.
 
 <sup>2.</sup> Le disposizioni del paragrafo 1 non si applicano ai redditi diversi da quelli provenienti da beni immobili come sono definiti nell’articolo 6 paragrafo 2, nel caso in cui il beneficiario di tali redditi, residente di uno Stato contraente, eserciti nell’altro Stato contraente sia un’attività industriale o commerciale per mezzo di una stabile organizzazione ivi situata, sia una professione indipendente mediante una base fissa ivi situata, cui si ricollega effettivamente il diritto o il bene generatore dei redditi. In tale ipotesi trovano applicazione le disposizioni dell’articolo 7 o dell’articolo 14.
 
@@ -321,14 +333,14 @@ Per quanto concerne la Macedonia, la doppia imposizione è evitata nel modo segu
 
 Per quanto concerne la Svizzera, la doppia imposizione è evitata nel modo seguente:
 
-- a) Qualora un residente di Svizzera ritragga redditi o possieda un patrimonio che, giusta le disposizioni della presente Convenzione, sono imponibili in Macedonia, la Svizzera esenta da imposta detti redditi o detto patrimonio, fatte salve le disposizioni della lettera b), ma può, per determinare l’imposta sul rimanente reddito o sul rimanente patrimonio di questo residente, applicare l’aliquota corrispondente all’intero reddito o all’intero patrimonio, senza tener conto dell’esenzione.
+- a) Qualora un residente di Svizzera ritragga redditi o possieda un patrimonio che, giusta le disposizioni della presente Convenzione, sono imponibili in Macedonia, la Svizzera esenta da imposta detti redditi o detto patrimonio, fatte salve le disposizioni della lettera b), ma può, per determinare l’imposta sul rimanente reddito o sul rimanente patrimonio di questo residente, applicare l’aliquota corrispondente all’intero reddito o all’intero patrimonio, senza tener conto dell’esenzione. Tuttavia, questa esenzione si applica agli utili di cui al paragrafo 4 dell’articolo 13 unicamente se ne è comprovata l’effettiva imposizione in Macedonia.
 - b)
   Qualora un residente di Svizzera riceva dividendi o interessi che secondo le disposizioni degli articoli 10 o 11 sono imponibili in Macedonia, la Svizzera accorda, su domanda del residente, uno sgravio, che può avere le seguenti forme:
-  - (i) computo dell’imposta pagata in Macedonia, giusta le disposizioni degli articoli 10 e 11, sull’imposta svizzera sul reddito di suddetto residente; l’ammontare computato non può tuttavia eccedere la frazione dell’imposta svizzera, calcolata prima del computo, che corrisponde al reddito imponibile in Macedonia; o
+  - (i) computo dell’imposta pagata in Macedonia, giusta le disposizioni degli articoli 10 e 11, nell’imposta svizzera sul reddito di suddetto residente; l’ammontare computato non può tuttavia eccedere la frazione dell’imposta svizzera, calcolata prima del computo, che corrisponde al reddito imponibile in Macedonia;
   - (ii) riduzione forfettaria dell’imposta svizzera; o
   - (iii) esenzione parziale dall’imposta svizzera dei dividendi o degli interessi di cui si tratta, pari almeno all’imposta prelevata in Macedonia sull’ammontare lordo dei dividendi o degli interessi.
 - La Svizzera determina il tipo di sgravio applicabile e regola la procedura conformemente alle prescrizioni svizzere sull’applicazione delle convenzioni internazionali stipulate dalla Confederazione Svizzera per evitare le doppie imposizioni.
-- c) Qualora una società residente di Svizzera riceva dividendi da una società residente della Macedonia, fruisce, per quanto concerne la riscossione dell’imposta svizzera su detti dividendi, dei medesimi vantaggi di cui beneficerebbe se la società che paga i dividendi fosse residente di Svizzera.
+- c) Le disposizioni della lettera a) non si applicano ai redditi o al patrimonio di un residente di Svizzera se la Macedonia applica le disposizioni della presente Convenzione per esentare questi redditi o questo patrimonio dall’imposta oppure applica a questi redditi o a questo patrimonio le disposizioni di cui al paragrafo 2 dell’articolo 10 o al paragrafo 2 dell’articolo 11.[^11]
 
 ###### Art. 24 Non discriminazione
 
@@ -344,7 +356,7 @@ Per quanto concerne la Svizzera, la doppia imposizione è evitata nel modo segue
 
 ###### Art. 25 Procedura amichevole
 
-<sup>1.</sup> Quando ritiene che le misure adottate da uno o da entrambi gli Stati contraenti comportano o comporteranno per lei un’imposizione non conforme alla presente Convenzione, una persona può, indipendentemente dai mezzi giuridici previsti dalla legislazione nazionale di tali Stati contraenti, sottoporre il suo caso all’autorità competente dello Stato contraente di cui è residente o, se il suo caso ricade nell’ambito di applicazione dell’articolo 24 paragrafo 1, a quella dello Stato contraente di cui possiede la cittadinanza. Il caso deve essere sottoposto entro i tre anni che seguono la prima notificazione della misura che comporta un’imposizione non conforme alle disposizioni della presente Convenzione.
+<sup>1.</sup> Quando ritiene che le misure adottate da uno o da entrambi gli Stati contraenti comportano o comporteranno per lei un’imposizione non conforme alla presente Convenzione, una persona può, indipendentemente dai rimedi giuridici previsti dalla legislazione nazionale di tali Stati, sottoporre il caso all’autorità competente di uno dei due Stati contraenti. Il caso deve essere sottoposto entro i tre anni che seguono la prima notificazione della misura che comporta un’imposizione non conforme alle disposizioni della presente Convenzione.[^12]
 
 <sup>2.</sup> L’autorità competente, se il reclamo le appare fondato e se essa non è in grado di giungere a una soluzione soddisfacente, si adopera per regolare il caso in via di amichevole composizione con l’autorità competente dell’altro Stato contraente, al fine di evitare un’imposizione non conforme alla Convenzione.
 
@@ -352,11 +364,34 @@ Per quanto concerne la Svizzera, la doppia imposizione è evitata nel modo segue
 
 <sup>4.</sup> Le autorità competenti degli Stati contraenti possono comunicare direttamente fra di loro per giungere a un accordo ai sensi dei paragrafi precedenti. Qualora uno scambio orale di opinioni possa facilitare tale accordo, è possibile ricorrere a un colloquio nell’ambito di una commissione composta di rappresentanti delle autorità competenti degli Stati contraenti.
 
-###### Art. 26 Scambio di informazioni
+<sup>5.</sup>
 
-<sup>1.</sup> Le autorità competenti degli Stati contraenti potranno scambiarsi le informazioni (che le legislazioni fiscali degli Stati contraenti permettono di ottenere nel quadro della normale prassi amministrativa) necessarie per l’applicazione delle disposizioni della presente Convenzione relative alle imposte oggetto della presente Convenzione. Le informazioni così scambiate devono essere tenute segrete e non potranno essere rivelate a nessuno che non si occupi dell’accertamento o della riscossione delle imposte alle quali si riferisce la presente Convenzione. Non potranno essere scambiate informazioni suscettibili di rivelare segreti commerciali o d’affari, bancari, industriali o professionali o metodi commerciali.
+Quando:
 
-<sup>2.</sup> Le disposizioni del presente articolo non potranno in nessun caso essere interpretate nel senso di imporre ad uno Stato contraente l’obbligo di adottare misure amministrative in deroga alla sua regolamentazione o alla sua prassi amministrativa, ovvero contrarie alla sua sovranità, alla sua sicurezza o all’ordine pubblico oppure di fornire informazioni che non possano essere ottenute in base alla sua legislazione e a quella dello Stato contraente che le chiede.
+- a) in virtù del paragrafo 1, una persona ha sottoposto un caso all’autorità competente di uno Stato contraente in quanto le misure adottate da uno o da entrambi gli Stati contraenti hanno comportato per tale persona un’imposizione non conforme alle disposizioni della presente Convenzione; e
+- b) le autorità competenti non sono in grado di raggiungere un accordo per risolvere il caso secondo il paragrafo 2 entro tre anni dalla presentazione del caso all’autorità competente dell’altro Stato contraente,
+
+le questioni non risolte relative al caso sono sottoposte ad arbitrato, se la persona ne fa richiesta per scritto. Tuttavia, tali questioni non risolte non possono essere sottoposte a procedura arbitrale se una decisione sulle stesse è già stata resa in sede giudiziaria o davanti a un tribunale amministrativo di uno dei due Stati. Se una persona direttamente interessata dal caso non accetta l’accordo amichevole che dà attuazione alla decisione arbitrale o se le autorità competenti e le persone direttamente interessate non giungono a un’altra soluzione entro sei mesi dalla notifica della decisione arbitrale, tale decisione sarà vincolante per entrambi gli Stati contraenti e sarà attuata a prescindere dai termini previsti dalle loro legislazioni nazionali. Le autorità competenti degli Stati contraenti regolano di comune accordo le modalità di applicazione del presente paragrafo.[^13]
+
+<sup>6.</sup> Gli Stati contraenti possono mettere a disposizione del collegio arbitrale costituito secondo il paragrafo 5 le informazioni necessarie per l’esecuzione della procedura arbitrale. I membri di questo collegio sono vincolati alle prescrizioni del segreto d’ufficio secondo l’articolo 26 paragrafo 2.[^14]
+
+###### Art. 26[^15] Scambio di informazioni
+
+<sup>1.</sup> Le autorità competenti degli Stati contraenti si scambiano le informazioni verosimilmente rilevanti per l’esecuzione della presente Convenzione oppure per l’applicazione o l’esecuzione della legislazione nazionale relativa alle imposte di ogni natura o denominazione percepite per conto degli Stati contraenti, delle loro suddivisioni politiche o dei loro enti locali, nella misura in cui l’imposizione prevista da tale legislazione non sia contraria alla Convenzione. Lo scambio di informazioni non è limitato dagli articoli 1 e 2.
+
+<sup>2.</sup> Le informazioni ottenute in virtù del paragrafo 1 da uno Stato contraente sono tenute segrete allo stesso modo di quelle ottenute in applicazione della legislazione di questo Stato e sono accessibili soltanto alle persone o autorità (compresi i tribunali e le autorità amministrative) che si occupano dell’accertamento o della riscossione delle imposte di cui al paragrafo 1, dell’esecuzione o del perseguimento penale di queste imposte oppure della decisione di ricorrere a rimedi giuridici relativi a queste imposte, come pure della vigilanza su dette persone o autorità. Tali persone o autorità possono utilizzare le informazioni unicamente per questi fini. Possono rivelarle nell’ambito di una procedura giudiziaria pubblica o in una decisione giudiziaria. Nonostante le disposizioni precedenti, uno Stato contraente può utilizzare ad altri fini le informazioni ricevute, se tali informazioni possono essere impiegate per tali altri fini secondo la legislazione di entrambi gli Stati e se le autorità competenti dello Stato richiesto ne hanno approvato l’impiego.
+
+<sup>3.</sup>
+
+I paragrafi 1 e 2 non possono essere interpretati nel senso che facciano obbligo a uno Stato contraente di:
+
+- a) eseguire misure amministrative in deroga alla sua legislazione e alla sua prassi amministrativa o a quelle dell’altro Stato contraente;
+- b) fornire informazioni che non possono essere ottenute in virtù della sua legislazione o nell’ambito della sua prassi amministrativa normale oppure di quelle dell’altro Stato contraente;
+- c) fornire informazioni che potrebbero rivelare segreti commerciali o d’affari, industriali o professionali oppure metodi commerciali o informazioni la cui comunicazione sarebbe contraria all’ordine pubblico.
+
+<sup>4.</sup> Qualora, ai sensi del presente articolo, uno Stato contraente chieda informazioni, l’altro Stato contraente usa le possibilità a sua disposizione al fine di ottenere le informazioni richieste, anche qualora queste informazioni non gli siano utili a fini fiscali propri. L’obbligo di cui al periodo precedente è soggetto alle limitazioni previste nel paragrafo 3; esse non sono tuttavia da interpretare come il rifiuto di comunicare informazioni a uno Stato contraente unicamente poggiandosi sul fatto che queste ultime non presentano per tale Stato alcun interesse per la propria legislazione fiscale nazionale.
+
+<sup>5.</sup> In nessun caso le disposizioni del paragrafo 3 devono essere interpretate nel senso che permettono a uno Stato contraente di rifiutare di comunicare informazioni unicamente perché queste sono detenute da una banca, un altro istituto finanziario, un mandatario o una persona operante come agente o fiduciario oppure perché dette informazioni si rifanno ai diritti di proprietà di una persona.
 
 ###### Art. 27 Membri di missioni diplomatiche e di rappresentanze consolari
 
@@ -371,6 +406,10 @@ Ai fini della presente Convenzione, nonostante le disposizioni dell’articolo 4
 
 <sup>3.</sup> La presente Convenzione non si applica alle organizzazioni internazionali, ai loro organi o ai loro funzionari, né ai membri di una missione diplomatica, di una rappresentanza consolare o di una delegazione permanente di uno Stato terzo, che soggiornano sul territorio di uno Stato contraente e non sono trattati in materia d’imposta sul reddito o sul patrimonio come residenti dell’uno o dell’altro Stato contraente.
 
+###### Art. 27a[^16] Diritto ai benefici
+
+Nonostante le altre disposizioni della presente Convenzione, un beneficio ai sensi della presente Convenzione non è concesso in relazione a un elemento di reddito o di patrimonio, se è ragionevole concludere, tenuto conto di tutti i fatti e le circostanze pertinenti, che l’ottenimento di tale beneficio era uno degli scopi principali di qualsiasi accordo, strumento o transazione che ha portato direttamente o indirettamente a tale beneficio, tranne nel caso in cui sia stabilito che la concessione di tale beneficio in dette circostanze sarebbe conforme all’oggetto e allo scopo delle pertinenti disposizioni della presente Convenzione.
+
 ###### Art. 28 Entrata in vigore
 
 <sup>1.</sup>
@@ -380,7 +419,7 @@ I due Stati contraenti si notificano vicendevolmente per via diplomatica che son
 - a) alle imposte prelevate alla fonte sui redditi pagati o accreditati il, o dopo il, 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore della Convenzione;
 - b) alle rimanenti imposte per gli anni fiscali che iniziano il, o dopo il, 1° gennaio dell’anno nel corso del quale la Convenzione è entrata in vigore.
 
-<sup>2.</sup> Con l’entrata in vigore della presente Convenzione, l’Accordo fra la Svizzera e la Jugoslavia concernente l’imposizione delle imprese di navigazione marittima e aerea, concluso a Belgrado mediante scambio di note del 4 novembre e 29 dicembre 1964[^3], sarà abrogato per quanto concerne le relazioni fra la Macedonia e la Svizzera.
+<sup>2.</sup> Con l’entrata in vigore della presente Convenzione, l’Accordo fra la Svizzera e la Jugoslavia concernente l’imposizione delle imprese di navigazione marittima e aerea, concluso a Belgrado mediante scambio di note del 4 novembre e 29 dicembre 1964[^17], sarà abrogato per quanto concerne le relazioni fra la Macedonia e la Svizzera.
 
 ###### Art. 29 Denuncia
 
@@ -393,9 +432,8 @@ La presente Convenzione rimarrà in vigore sino alla denuncia da parte di uno de
 
 Fatto a Skopje, il 14 aprile 2000, in due esemplari in lingua tedesca, macedone e inglese, ciascun testo facente egualmente fede. In caso di divergenza d’interpretazione fra il testo tedesco e macedone, fa stato il testo inglese.
 
-| Per il <br>Consiglio federale svizzero: | Per il <br>Governo della Macedonia: |
+| Per il <br>Consiglio federale svizzero: Pascal Couchepin | Per il <br>Governo della Macedonia: Nikola Gruevski |
 |---|---|
-| Pascal Couchepin | Nikola Gruevski |
 
 Protocollo
 
@@ -403,7 +441,11 @@ Il Consiglio federale svizzero <br>e <br>il Governo della Macedonia
 
 il 14 aprile 2000 all’atto della firma della Convenzione conclusa a Skopje fra i due Stati per evitare le doppie imposizioni in materia d’imposte sul reddito e sul patrimonio, hanno convenuto le seguenti disposizioni che formano parte integrante della Convenzione.
 
-1. Ad art. 7
+1. Ad art. 4
+
+Con riferimento al paragrafo 1 dell’articolo 4 resta inteso e confermato che l’espressione «residente di uno Stato contraente» comprende in particolare gli istituti di previdenza costituiti in questo Stato nonché le organizzazioni fondate e gestite esclusivamente per scopi religiosi, caritatevoli, scientifici, culturali, sportivi o educativi (o per vari di detti scopi) le quali sono residenti di uno Stato contraente secondo la sua legislazione, nonostante il fatto che una parte o la totalità dei loro redditi o utili possano essere esenti da imposta secondo il diritto interno di questo Stato.
+
+2. Ad art. 7
 
 Con riferimento ai paragrafi 1 e 2 dell’articolo 7, resta inteso che, qualora un’impresa di uno Stato contraente venda merci o beni o eserciti un’altra attività nell’altro Stato contraente per mezzo di una stabile organizzazione ivi situata, gli utili di detta stabile organizzazione non possono essere determinati sulla base dell’importo complessivo ricevuto dall’impresa, bensì unicamente sulla base della rimunerazione attribuibile all’attività effettiva della stabile organizzazione per queste vendite o per quest’attività.
 
@@ -411,16 +453,54 @@ Nei casi di contratti di pianificazione, di fornitura, di montaggio o di costruz
 
 Gli utili afferenti alla parte del contratto eseguita dalla sede principale dell’impresa sono imponibili soltanto nello Stato di cui quest’impresa è residente.
 
-2. Ad art. 7 e 12
+3. Ad art. 7 e 12
 
 Resta inteso che i compensi pagati per l’uso o la concessione in uso di equipaggiamenti industriali, commerciali o scientifici sono considerati utili dell’impresa ai quali sono applicabili le disposizioni dell’articolo 7.
 
+4. Ad art. 26
+
+- a) Resta inteso che lo Stato richiedente deve sfruttare tutte le fonti d’informazione abituali previste dalla sua procedura fiscale interna prima di richiedere informazioni.
+- b)
+  Resta inteso che nella domanda di assistenza amministrativa ai sensi dell’articolo 26 della Convenzione le autorità fiscali dello Stato richiedente forniscono le seguenti informazioni alle autorità fiscali dello Stato richiesto:
+  - (i) l’identità della persona oggetto della verifica o dell’inchiesta;
+  - (ii) il periodo oggetto della domanda;
+  - (iii) una descrizione delle informazioni richieste, nonché indicazioni sulla forma nella quale lo Stato richiedente desidera ricevere tali informazioni dallo Stato richiesto;
+  - (iv) lo scopo fiscale per il quale le informazioni sono richieste;
+  - (v) se sono noti, il nome e l’indirizzo del detentore presunto delle informazioni richieste.
+- c) Resta inteso che il riferimento alle informazioni «verosimilmente rilevanti» ha lo scopo di garantire uno scambio di informazioni in ambito fiscale il più ampio possibile, senza tuttavia consentire agli Stati contraenti di intraprendere una ricerca generalizzata e indiscriminata di informazioni («fishing expedition») o di domandare informazioni la cui rilevanza in merito agli affari fiscali di un determinato contribuente non è verosimile. Sebbene la lettera b) contenga importanti requisiti procedurali volti a impedire la «fishing expedition», i numeri i–v devono essere interpretati in modo da non ostacolare uno scambio effettivo di informazioni.
+- d) Resta inteso che, sulla base dell’articolo 26 della Convenzione, gli Stati contraenti non sono tenuti a procedere a uno scambio di informazioni spontaneo o automatico.
+- e) Resta inteso che nel caso di uno scambio di informazioni si applicano nello Stato richiesto le norme di procedura amministrativa relative ai diritti del contribuente. Resta inoltre inteso che queste norme servono a garantire al contribuente una procedura regolare e non mirano a ostacolare o ritardare indebitamente lo scambio di informazioni.
+
 Fatto a Skopje, il 14 aprile 2000, in due esemplari in lingua tedesca, macedone e inglese, ciascun testo facente egualmente fede. In caso di divergenza d’interpretazione fra i testi tedesco e macedone, fa stato il testo inglese.
 
-| Per il <br>Consiglio federale svizzero: | Per il <br>Governo della Macedonia: |
+| Per il <br>Consiglio federale svizzero: Pascal Couchepin | Per il <br>Governo della Macedonia: Nikola Gruevski |
 |---|---|
-| Pascal Couchepin | Nikola Gruevski |
 
-[^1]: Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-[^2]: RU 2001 2678
-[^3]: RS 0.672.981.85
+# Art. XII para. 2 e 3 del Prot. del 19 maggio 2021[^18]
+
+2. Il presente Protocollo entrerà in vigore alla data di ricezione dell’ultima di queste notifiche. Le sue disposizioni si applicano:
+
+- a) per quanto concerne le imposte prelevate alla fonte, ai redditi pagati o accreditati il 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore del presente Protocollo, o dopo tale data;
+- b) per quanto concerne le rimanenti imposte, agli anni fiscali che iniziano il 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore del presente Protocollo, o dopo tale data;
+- c) per quanto concerne l’articolo IX del presente Protocollo, alle domande presentate dopo l’entrata in vigore del presente Protocollo che si riferiscono a informazioni riguardanti anni o esercizi fiscali che iniziano il 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore del presente Protocollo, o dopo tale data.
+
+3. Nonostante le disposizioni delle lettere a), b) e c) del paragrafo 2, le modifiche apportate dall’articolo VIII del presente Protocollo si applicano dalla data di entrata in vigore del presente Protocollo, indipendentemente dal periodo fiscale considerato.
+
+[^1]: RU 2001 2678
+[^2]: Nuovo testo giusta l’art. I del Prot. del 19 mag. 2021, approvato dall’AF il 17 giu. 2022, in vigore dal 22 ott. 2026 (RU 2026 610, 609; FF 2021 2845).
+[^3]: Nuovo testo giusta l’art. II para. 1 del Prot. del 19 mag. 2021, approvato dall’AF il 17 giu. 2022, in vigore dal 22 ott. 2026 (RU 2026 610, 609; FF 2021 2845).
+[^4]: Nuovo testo giusta l’art. II para. 2 del Prot. del 19 mag. 2021, approvato dall’AF il 17 giu. 2022, in vigore dal 22 ott. 2026 (RU 2026 610, 609; FF 2021 2845).
+[^5]: Nuovo testo giusta l’art. III del Prot. del 19 mag. 2021, approvato dall’AF il 17 giu. 2022, in vigore dal 22 ott. 2026 (RU 2026 610, 609; FF 2021 2845).
+[^6]: Nuovo testo giusta l’art. IV del Prot. del 19 mag. 2021, approvato dall’AF il 17 giu. 2022, in vigore dal 22 ott. 2026 (RU 2026 610, 609; FF 2021 2845).
+[^7]: Nuovo testo giusta l’art. IV del Prot. del 19 mag. 2021, approvato dall’AF il 17 giu. 2022, in vigore dal 22 ott. 2026 (RU 2026 610, 609; FF 2021 2845).
+[^8]: Introdotto dall’art. V para 2 del Prot. del 19 mag. 2021, approvato dall’AF il 17 giu. 2022, in vigore dal 22 ott. 2026 (RU 2026 610, 609; FF 2021 2845).
+[^9]: Originario para. 4.Nuovo testo giusta l’art. V para. 3 del Prot. del 19 mag. 2021, approvato dall’AF il 17 giu. 2022, in vigore dal 22 ott. 2026 (RU 2026 610, 609; FF 2021 2845).
+[^10]: Nuovo testo giusta l’art. VI del Prot. del 19 mag. 2021, approvato dall’AF il 17 giu. 2022, in vigore dal 22 ott. 2026 (RU 2026 610, 609; FF 2021 2845).
+[^11]: Nuovo testo giusta l’art. VII del Prot. del 19 mag. 2021, approvato dall’AF il 17 giu. 2022, in vigore dal 22 ott. 2026 (RU 2026 610, 609; FF 2021 2845).
+[^12]: Nuovo testo giusta l’art. VIII para. 1 del Prot. del 19 mag. 2021, approvato dall’AF il 17 giu. 2022, in vigore dal 22 ott. 2026 (RU 2026 610, 609; FF 2021 2845).
+[^13]: Introdotto dall’art. VIII para. 2 del Prot. del 19 mag. 2021, approvato dall’AF il 17 giu. 2022, in vigore dal 22 ott. 2026 (RU 2026 610, 609; FF 2021 2845).
+[^14]: Introdotto dall’art. VIII para. 2 del Prot. del 19 mag. 2021, approvato dall’AF il 17 giu. 2022, in vigore dal 22 ott. 2026 (RU 2026 610, 609; FF 2021 2845).
+[^15]: Nuovo testo giusta l’art. IX del Prot. del 19 mag. 2021, approvato dall’AF il 17 giu. 2022, in vigore dal 22 ott. 2026 (RU 2026 610, 609; FF 2021 2845).
+[^16]: Introdotto dall’art. X del Prot. del 19 mag. 2021, approvato dall’AF il 17 giu. 2022, in vigore dal 22 ott. 2026 (RU 2026 610, 609; FF 2021 2845).
+[^17]: RS 0.672.981.85
+[^18]: RU 2026 610, 609; FF 2021 2845
