@@ -4,8 +4,8 @@ sr: "0.672.952.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/399"
 title: "Abkommen vom 14. April 2000 zwischen dem Schweizerischen Bundesrat und der Mazedonischen Regierung zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Protokoll)"
 lang: "de"
-version: "2000-12-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/399/20001227/de/xml/fedlex-data-admin-ch-eli-cc-2001-399-20001227-de-xml-2.xml"
+version: "2026-10-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/399/20261022/de/xml/fedlex-data-admin-ch-eli-cc-2001-399-20261022-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,17 +15,19 @@ AS **2001** 2679; BBl **2000** 3919
 
 Originaltext
 
-Abkommen<br>zwischen dem Schweizerischen Bundesrat und der Mazedonischen <br>Regierung zur Vermeidung der Doppelbesteuerung auf dem Gebiet <br>der Steuern vom Einkommen und vom Vermögen
+Abkommen<br>zwischen dem Schweizerischen Bundesrat und der Mazedonischen Regierung zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen
 
 Abgeschlossen am 14. April 2000 <br>Von der Bundesversammlung genehmigt am 11. Dezember 2000[^1] <br>In Kraft getreten durch Notenaustausch am 27. Dezember 2000
 
-(Stand am 27. Dezember 2000)
+(Stand am 22. Oktober 2026)
 
-Der Schweizerische Bundesrat <br>und <br>die Mazedonische Regierung
+Der Schweizerische Bundesrat <br>und <br>die Regierung der Republik Nordmazedonien,
 
-vom Wunsche geleitet, ein Abkommen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen abzuschliessen,
+vom Wunsch geleitet, ihre wirtschaftlichen Beziehungen weiterzuentwickeln und die Zusammenarbeit in steuerlichen Angelegenheiten zu vertiefen,
 
-haben Folgendes vereinbart:
+in der Absicht, ein Abkommen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen abzuschliessen, ohne Möglichkeiten zur Nichtbesteuerung oder reduzierten Besteuerung durch Steuerhinterziehung oder -umgehung (unter anderem durch missbräuchliche Gestaltungen mit dem Ziel des Erhalts von in diesem Abkommen vorgesehenen Erleichterungen zum mittelbaren Nutzen von in Drittstaaten ansässigen Personen) zu schaffen,
+
+haben Folgendes vereinbart:[^2]
 
 ###### Art. 1 Unter das Abkommen fallende Personen
 
@@ -37,14 +39,16 @@ Dieses Abkommen gilt für Personen, die in einem Vertragsstaat oder in beiden Ve
 
 <sup>2.</sup> Als Steuern vom Einkommen und vom Vermögen gelten alle Steuern, die vom Gesamteinkommen, vom Gesamtvermögen oder von Teilen des Einkommens oder des Vermögens erhoben werden, einschliesslich der Steuern vom Gewinn aus der Veräusserung beweglichen oder unbeweglichen Vermögens, der Lohnsummensteuern sowie der Steuern vom Vermögenszuwachs.
 
-<sup>3.</sup> Zu den bestehenden Steuern, für die das Abkommen gilt, gehören insbesondere
+<sup>3.</sup>
+
+Zu den bestehenden Steuern, für die das Abkommen gilt, gehören insbesondere:
 
 - a)
   in Mazedonien:
   - (i) die Steuer vom Einkommen natürlicher Personen;
   - (ii) die Steuer vom Ertrag juristischer Personen;
   - (iii) die Steuer vom Vermögen
-  - [tab] (im Folgenden als «mazedonische Steuer» bezeichnet);
+- (im Folgenden als «mazedonische Steuer» bezeichnet);
 - b) in der Schweiz:
 - die von Bund, Kantonen und Gemeinden erhobenen Steuern
   - (i) vom Einkommen (Gesamteinkommen, Erwerbseinkommen, Vermögensertrag, Geschäftsertrag, Kapitalgewinn und andere Einkünfte), und
@@ -57,20 +61,25 @@ Dieses Abkommen gilt für Personen, die in einem Vertragsstaat oder in beiden Ve
 
 ###### Art. 3 Allgemeine Begriffsbestimmungen
 
-<sup>1.</sup> Im Sinne dieses Abkommens, wenn der Zusammenhang nichts anderes erfordert,
+<sup>1.</sup>
 
-- a) bedeuten die Ausdrücke «ein Vertragsstaat» und «der andere Vertragsstaat», je nachdem, Mazedonien oder die Schweiz;
+Im Sinne dieses Abkommens, wenn der Zusammenhang nichts anderes erfordert:
+
+- a)[^3]
+  bedeuten die Ausdrücke «ein Vertragsstaat» und «der andere Vertragsstaat», je nachdem, Mazedonien oder die Schweiz:
+  - (i) «Mazedonien» bedeutet das Hoheitsgebiet der Republik Nordmazedonien, auf dem sie in Übereinstimmung mit dem Völkerrecht und dem innerstaatlichen Recht die Gerichtshoheit und souveräne Rechte zum Zweck der Erforschung, Ausbeutung, Erhaltung und Bewirtschaftung der natürlichen Ressourcen ausübt,
+  - (ii) «Schweiz» bedeutet das Hoheitsgebiet der Schweizerischen Eidgenossenschaft in Übereinstimmung mit dem Völkerrecht und ihren innerstaatlichen Rechtsvorschriften;
 - b) umfasst der Ausdruck «Person» natürliche Personen, Gesellschaften und alle anderen Personenvereinigungen;
 - c) bedeutet der Ausdruck «Gesellschaft» juristische Personen oder Rechtsträger, die für die Besteuerung wie juristische Personen behandelt werden;
 - d) bedeuten die Ausdrücke «Unternehmen eines Vertragsstaats» und «Unternehmen des anderen Vertragsstaats», je nachdem, ein Unternehmen, das von einer in einem Vertragsstaat ansässigen Person betrieben wird, oder ein Unternehmen, das von einer im anderen Vertragsstaat ansässigen Person betrieben wird;
 - e) bedeutet der Ausdruck «internationaler Verkehr» jede Beförderung mit einem Seeschiff, Luftfahrzeug oder Strassenverkehrsfahrzeug, das von einem Unternehmen mit tatsächlicher Geschäftsleitung in einem Vertragsstaat betrieben wird, es sei denn, das Seeschiff, Luftfahrzeug oder Strassenverkehrsfahrzeug wird ausschliesslich zwischen Orten im anderen Vertragsstaat betrieben;
 - f)
   bedeutet der Ausdruck «zuständige Behörde»:
-  - (i) in Mazedonien den Finanzminister oder seinen bevollmächtigten Vertreter;
-  - (ii) in der Schweiz den Direktor der Eidgenössischen Steuerverwaltung oder seinen bevollmächtigten Vertreter;
+  - (i) in Mazedonien den Finanzminister oder seinen bevollmächtigten Vertreter,
+  - (ii)[^4] in der Schweiz den Vorsteher des Eidgenössischen Finanzdepartements oder seinen bevollmächtigten Vertreter;
 - g)
   bedeutet der Ausdruck «Staatsangehörige»:
-  - (i) alle natürlichen Personen, die die Staatsangehörigkeit eines Vertrags-staats besitzen;
+  - (i) alle natürlichen Personen, die die Staatsangehörigkeit eines Vertrags-staats besitzen,
   - (ii) alle juristischen Personen, Personengesellschaften und anderen Perso-nenvereinigungen, die nach dem in einem Vertragsstaat geltenden Recht errichtet worden sind.
 
 <sup>2.</sup> Bei der Anwendung des Abkommens durch einen Vertragsstaat hat, wenn der Zusammenhang nichts anderes erfordert, jeder im Abkommen nicht definierte Ausdruck die Bedeutung, die ihm im Anwendungszeitraum nach dem Recht dieses Staates über die Steuern zukommt, für die das Abkommen gilt, wobei die Bedeutung nach dem in diesem Staat anzuwendenden Steuerrecht den Vorrang vor einer Bedeutung hat, die der Ausdruck nach anderem Recht dieses Staates hat.
@@ -134,21 +143,17 @@ Ungeachtet der vorstehenden Bestimmungen dieses Artikels gelten nicht als Betrie
 
 <sup>4.</sup> Die Absätze 1 und 3 gelten auch für Einkünfte aus unbeweglichem Vermögen eines Unternehmens und für Einkünfte aus unbeweglichem Vermögen, das der Ausübung einer selbstständigen Arbeit dient.
 
-###### Art. 7 Unternehmensgewinne
+###### Art. 7[^5] Unternehmensgewinne
 
-<sup>1.</sup> Gewinne eines Unternehmens eines Vertragsstaats können nur in diesem Staat besteuert werden, es sei denn, das Unternehmen übt seine Tätigkeit im anderen Vertragsstaat durch eine dort gelegene Betriebsstätte aus. Übt das Unternehmen seine Tätigkeit auf diese Weise aus, so können die Gewinne des Unternehmens im anderen Staat besteuert werden, jedoch nur insoweit, als sie dieser Betriebsstätte zugerechnet werden können.
+<sup>1.</sup> Gewinne eines Unternehmens eines Vertragsstaats können nur in diesem Staat besteuert werden, es sei denn, das Unternehmen übt seine Tätigkeit im anderen Vertragsstaat durch eine dort gelegene Betriebsstätte aus. Übt das Unternehmen seine Tätigkeit auf diese Weise aus, so können die Gewinne, die der Betriebsstätte gemäss den Bestimmungen von Absatz 2 zurechenbar sind, im anderen Staat besteuert werden.
 
-<sup>2.</sup> Übt ein Unternehmen eines Vertragsstaats seine Tätigkeit im anderen Vertragsstaat durch eine dort gelegene Betriebsstätte aus, so werden vorbehaltlich des Absatzes 3 in jedem Vertragsstaat dieser Betriebsstätte die Gewinne zugerechnet, die sie hätte erzielen können, wenn sie eine gleiche oder ähnliche Tätigkeit unter gleichen oder ähnlichen Bedingungen als selbstständiges Unternehmen ausgeübt hätte und im Verkehr mit dem Unternehmen, dessen Betriebsstätte sie ist, völlig unabhängig gewesen wäre.
+<sup>2.</sup> Im Sinne dieses Artikels und von Artikel 23 können in jedem Vertragsstaat diejenigen Gewinne der in Absatz 1 erwähnten Betriebsstätte zugerechnet werden, die sie, insbesondere im Geschäftsverkehr mit anderen Teilen des Unternehmens, voraussichtlich hätte erzielen können, wenn sie die gleichen oder ähnliche Tätigkeiten unter gleichen oder ähnlichen Bedingungen als eigenständiges und unabhängiges Unternehmen ausgeübt hätte; bei der Gewinnzurechnung sind die vom Unternehmen über die Betriebsstätte und andere Teile des Unternehmens ausgeübten Funktionen, die verwendeten Aktiven und die übernommenen Risiken zu berücksichtigen.
 
-<sup>3.</sup> Bei der Ermittlung der Gewinne einer Betriebsstätte werden die für diese Betriebsstätte entstandenen Aufwendungen, einschliesslich der Geschäftsführungs‑ und allgemeinen Verwaltungskosten, zum Abzug zugelassen, gleichgültig, ob sie in dem Staat, in dem die Betriebsstätte liegt, oder anderswo entstanden sind.
+<sup>3.</sup> Berichtigt ein Vertragsstaat in Übereinstimmung mit Absatz 2 die Gewinne, die der Betriebsstätte eines Unternehmens eines der Vertragsstaaten zugerechnet werden können, und besteuert er deshalb Gewinne des Unternehmens, die bereits im anderen Staat besteuert wurden, so nimmt der andere Vertragsstaat, soweit dies zur Vermeidung der Doppelbesteuerung dieser Gewinne erforderlich ist, eine entsprechende Berichtigung der auf diesen Gewinnen erhobenen Steuer vor, wenn er der Berichtigung des erstgenannten Staats zustimmt; stimmt der andere Vertragsstaat nicht zu, so beseitigen die Vertragsstaaten eine daraus resultierende Doppelbesteuerung durch ein Verständigungsverfahren.
 
-<sup>4.</sup> Soweit es in einem Vertragsstaat üblich ist, die einer Betriebsstätte zuzurechnenden Gewinne durch Aufteilung der Gesamtgewinne des Unternehmens auf seine einzelnen Teile zu ermitteln, schliesst Absatz 2 nicht aus, dass dieser Vertragsstaat die zu besteuernden Gewinne nach der üblichen Aufteilung ermittelt; die gewählte Gewinnaufteilung muss jedoch derart sein, dass das Ergebnis mit den Grundsätzen dieses Artikels übereinstimmt.
+<sup>4.</sup> Ein Vertragsstaat darf keine Berichtigung der Gewinne, die einer Betriebsstätte eines Unternehmens eines der Vertragsstaaten zugerechnet werden können, nach Ablauf von fünf Jahren ab dem Ende des Steuerjahres vornehmen, in dem die Gewinne der Betriebsstätte hätten zugerechnet werden können. Dieser Absatz ist in Fällen von Betrug, grober Fahrlässigkeit oder vorsätzlicher Unterlassung nicht anzuwenden.
 
-<sup>5.</sup> Auf Grund des blossen Einkaufs von Gütern oder Waren für das Unternehmen wird einer Betriebsstätte kein Gewinn zugerechnet.
-
-<sup>6.</sup> Bei der Anwendung der vorstehenden Absätze sind die der Betriebsstätte zuzurechnenden Gewinne jedes Jahr auf dieselbe Art zu ermitteln, es sei denn, dass ausreichende Gründe dafür bestehen, anders zu verfahren.
-
-<sup>7.</sup> Gehören zu den Gewinnen Einkünfte, die in anderen Artikeln dieses Abkommens behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmungen dieses Artikels nicht berührt.
+<sup>5.</sup> Gehören zu den Gewinnen Einkünfte, die in anderen Artikeln dieses Abkommens behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmungen dieses Artikels nicht berührt.
 
 ###### Art. 8 Internationaler Transport
 
@@ -160,16 +165,18 @@ Ungeachtet der vorstehenden Bestimmungen dieses Artikels gelten nicht als Betrie
 
 ###### Art. 9 Verbundene Unternehmen
 
-<sup>1.</sup> Wenn
+<sup>1.</sup>
 
-- a) ein Unternehmen eines Vertragsstaats unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital eines Unternehmens des anderen Vertragsstaats beteiligt ist oder
-- b) dieselben Personen unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital eines Unternehmens eines Vertragsstaats und eines Unternehmens des anderen Vertragsstaats beteiligt sind
+Wenn:
+
+- a) ein Unternehmen eines Vertragsstaats unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital eines Unternehmens des anderen Vertragsstaats beteiligt ist; oder
+- b) dieselben Personen unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital eines Unternehmens eines Vertragsstaats und eines Unternehmens des anderen Vertragsstaats beteiligt sind;
 
 und in diesen Fällen die beiden Unternehmen in ihren kaufmännischen oder finanziellen Beziehungen an vereinbarte oder auferlegte Bedingungen gebunden sind, die von denen abweichen, die unabhängige Unternehmen miteinander vereinbaren würden, so dürfen die Gewinne, die eines der Unternehmen ohne diese Bedingungen erzielt hätte, wegen dieser Bedingungen aber nicht erzielt hat, den Gewinnen dieses Unternehmens zugerechnet und entsprechend besteuert werden.
 
-<sup>2.</sup> Werden Gewinne, mit denen ein Unternehmen eines Vertragsstaats besteuert worden ist, auch den Gewinnen eines Unternehmens des andern Vertragsstaats zugerechnet und entsprechend besteuert und handelt es sich dabei um Gewinne, die das Unternehmen des andern Vertragsstaats erzielt hätte, wenn die zwischen den beiden Unternehmen vereinbarten Bedingungen die gleichen gewesen wären, wie sie unabhängige Unternehmen miteinander vereinbaren würden, so können sich die zuständigen Behörden der Vertragsstaaten zur Herbeiführung einer Einigung über die Berichtigung der Gewinne in den beiden Vertragsstaaten konsultieren.
+<sup>2.</sup> Werden in einem Vertragsstaat den Gewinnen eines Unternehmens dieses Staates Gewinne zugerechnet und entsprechend besteuert, mit denen ein Unternehmen des anderen Vertragsstaats in diesem Staat besteuert worden ist, und handelt es sich bei den zugerechneten Gewinnen um solche, die das Unternehmen des erstgenannten Staates erzielt hätte, wenn die zwischen den beiden Unternehmen vereinbarten Bedingungen die gleichen gewesen wären, die unabhängige Unternehmen miteinander vereinbaren würden, so nimmt der andere Staat eine entsprechende Änderung der dort von diesen Gewinnen erhobenen Steuer vor. Bei dieser Änderung sind die übrigen Bestimmungen dieses Abkommens zu berücksichtigen; soweit erforderlich, konsultieren sich die zuständigen Behörden der Vertragsstaaten.[^6]
 
-<sup>3.</sup> Ein Vertragsstaat soll die Gewinne eines Unternehmens in den in Absatz 1 genannten Fällen nicht mehr berichtigen, wenn die in seinem internen Recht vorgesehenen Fristen abgelaufen sind und keinesfalls wenn seit dem Ende des Jahres, in dem ein Unternehmen dieses Staates die Gewinne, die Gegenstand einer solchen Berichtigung wären, erzielt hätte, mehr als fünf Jahre verflossen sind. Dieser Absatz ist in Fällen von Betrug oder vorsätzlicher Unterlassung nicht anzuwenden.
+<sup>3.</sup> Ein Vertragsstaat darf die Gewinne eines Unternehmens in den in Absatz 1 genannten Fällen nicht mehr berichtigen, wenn die in seinem innerstaatlichen Recht vorgesehenen Fristen abgelaufen sind, und keinesfalls, wenn seit dem Ende des Jahres, in dem ein Unternehmen dieses Staates die Gewinne, die Gegenstand einer solchen Berichtigung wären, erzielt hätte, mehr als fünf Jahre verflossen sind. Dieser Absatz ist in Fällen von Betrug, grober Fahrlässigkeit oder vorsätzlicher Unterlassung nicht anzuwenden.[^7]
 
 ###### Art. 10 Dividenden
 
@@ -198,7 +205,9 @@ Dieser Absatz berührt nicht die Besteuerung der Gesellschaft in Bezug auf die G
 
 <sup>2.</sup> Diese Zinsen können jedoch auch in dem Vertragsstaat, aus dem sie stammen, nach dem Recht dieses Staates besteuert werden; die Steuer darf aber, wenn der Nutzungsberechtigte der Zinsen eine im anderen Staat ansässige Person ist, 10 vom Hundert des Bruttobetrags der Zinsen nicht übersteigen. Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie diese Begrenzungsbestimmung durchzuführen ist.
 
-<sup>3.</sup> Ungeachtet der Bestimmungen von Absatz 2 können Zinsen, die aus einem Vertragsstaat stammen und an eine im anderen Vertragsstaat ansässige Person gezahlt werden, wenn diese Person der Nutzungsberechtigte ist, nur im anderen Staat besteuert werden, sofern diese Zinszahlung
+<sup>3.</sup>
+
+Ungeachtet der Bestimmungen von Absatz 2 können Zinsen, die aus einem Vertragsstaat stammen und an eine im anderen Vertragsstaat ansässige Person gezahlt werden, wenn diese Person der Nutzungsberechtigte ist, nur im anderen Staat besteuert werden, sofern diese Zinszahlung:
 
 - a) im Zusammenhang mit dem Verkauf gewerblicher, kaufmännischer oder wissenschaftlicher Ausrüstungen auf Kredit steht,
 - b) im Zusammenhang mit dem Verkauf von Waren durch ein Unternehmen an ein anderes Unternehmen auf Kredit steht oder
@@ -230,11 +239,18 @@ Dieser Absatz berührt nicht die Besteuerung der Gesellschaft in Bezug auf die G
 
 <sup>3.</sup> Gewinne aus der Veräusserung von Seeschiffen, Luftfahrzeugen oder Strassenverkehrsfahrzeugen, die im internationalen Verkehr betrieben werden, und von beweglichem Vermögen, das dem Betrieb dieser Schiffe, Luftfahrzeuge oder Strassenverkehrsfahrzeuge dient, können nur in dem Vertragsstaat besteuert werden, in dem sich der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.
 
-<sup>4.</sup> Gewinne aus der Veräusserung des in den Absätzen 1, 2 und 3 nicht genannten Vermögens können nur in dem Vertragsstaat besteuert werden, in dem der Veräusserer ansässig ist.
+<sup>4.</sup>
+
+Gewinne, die eine in einem Vertragsstaat ansässige Person aus der Veräusserung von Anteilen am Kapital einer Gesellschaft bezieht, deren Wert zu mehr als 50 Prozent unmittelbar oder mittelbar auf unbeweglichem Vermögen beruht, das im anderen Vertragsstaat liegt, können im anderen Staat besteuert werden. Die Bestimmungen des vorherigen Satzes sind nicht anzuwenden auf Gewinne aus der Veräusserung von:
+
+- a) Anteilen, die an einer in einem Vertragsstaat errichteten oder an einer von den zuständigen Behörden der Vertragsstaaten anerkannten Börse kotiert sind; oder
+- b) Anteilen an einer Gesellschaft, deren Wert zu mehr als 50 Prozent aus unbeweglichem Vermögen besteht, in welchem die Gesellschaft ihre Tätigkeit ausübt.[^8]
+
+<sup>5.</sup> Gewinne aus der Veräusserung des in den Absätzen 1–4 nicht genannten Vermögens können nur im Vertragsstaat besteuert werden, in dem die veräussernde Person ansässig ist.[^9]
 
 ###### Art. 14 Selbstständige Arbeit
 
-<sup>1.</sup> Einkünfte, die eine in einem Vertragsstaat ansässige Person aus einem freien Beruf oder aus sonstiger selbstständiger Tätigkeit bezieht, können nur in diesem Staat besteuert werden, es sei denn, dass der Person im anderen Vertragsstaat für die Ausübung ihrer Tätigkeit gewöhnlich eine feste Einrichtung zur Verfügung steht. Steht ihr eine solche feste Einrichtung zur Verfügung, so können die Einkünfte im anderen Staat besteuert werden, jedoch nur insoweit, als sie dieser festen Einrichtung zugerechnet werden können.
+<sup>1.</sup> Einkünfte, die eine in einem Vertragsstaat ansässige natürliche Person aus einem freien Beruf oder aus sonstiger selbstständiger Tätigkeit bezieht, können nur in diesem Staat besteuert werden, es sei denn, dass der Person im anderen Vertragsstaat für die Ausübung ihrer Tätigkeit gewöhnlich eine feste Einrichtung zur Verfügung steht. Steht ihr eine solche feste Einrichtung zur Verfügung, so können die Einkünfte im anderen Staat besteuert werden, jedoch nur insoweit, als sie dieser festen Einrichtung zugerechnet werden können.[^10]
 
 <sup>2.</sup> Der Ausdruck «freier Beruf» umfasst insbesondere die selbstständig ausgeübte wissenschaftliche, literarische, künstlerische, erzieherische oder unterrichtende Tätigkeit sowie die selbstständige Tätigkeit der Ärzte, Rechtsanwälte, Ingenieure, Architekten, Zahnärzte und Buchsachverständigen.
 
@@ -242,10 +258,12 @@ Dieser Absatz berührt nicht die Besteuerung der Gesellschaft in Bezug auf die G
 
 <sup>1.</sup> Vorbehaltlich der Artikel 16, 18 und 19 können Gehälter, Löhne und ähnliche Vergütungen, die eine in einem Vertragsstaat ansässige Person aus unselbstständiger Arbeit bezieht, nur in diesem Staat besteuert werden, es sei denn, die Arbeit wird im anderen Vertragsstaat ausgeübt. Wird die Arbeit dort ausgeübt, so können die dafür bezogenen Vergütungen im anderen Staat besteuert werden.
 
-<sup>2.</sup> Ungeachtet des Absatzes 1 können Vergütungen, die eine in einem Vertragsstaat ansässige Person für eine im anderen Vertragsstaat ausgeübte unselbstständige Arbeit bezieht, nur im erstgenannten Staat besteuert werden, wenn
+<sup>2.</sup>
 
-- a) der Empfänger sich im anderen Staat insgesamt nicht länger als 183 Tage während des betreffenden Kalenderjahres aufhält und
-- b) die Vergütungen von einem Arbeitgeber oder für einen Arbeitgeber gezahlt werden, der nicht im anderen Staat ansässig ist und
+Ungeachtet des Absatzes 1 können Vergütungen, die eine in einem Vertragsstaat ansässige Person für eine im anderen Vertragsstaat ausgeübte unselbstständige Arbeit bezieht, nur im erstgenannten Staat besteuert werden, wenn:
+
+- a) der Empfänger sich im anderen Staat insgesamt nicht länger als 183 Tage während des betreffenden Kalenderjahres aufhält; und
+- b) die Vergütungen von einem Arbeitgeber oder für einen Arbeitgeber gezahlt werden, der nicht im anderen Staat ansässig ist; und
 - c) die Vergütungen nicht von einer Betriebsstätte oder einer festen Einrichtung getragen werden, die der Arbeitgeber im anderen Staat hat.
 
 <sup>3.</sup> Ungeachtet der vorstehenden Bestimmungen dieses Artikels können Vergütungen für unselbstständige Arbeit, die an Bord eines Seeschiffes, Luftfahrzeuges oder Strassenverkehrsfahrzeuges, das im internationalen Verkehr betrieben wird, ausgeübt wird, in dem Vertragsstaat besteuert werden, in dem sich der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.
@@ -270,7 +288,7 @@ Vorbehaltlich des Artikels 19 Absatz 2 können Ruhegehälter und ähnliche Verg�
 
 - 1. a) Gehälter, Löhne und ähnliche Vergütungen, ausgenommen Ruhegehälter, die von einem Vertragsstaat oder einer seiner politischen Unterabteilungen oder lokalen Körperschaften an eine natürliche Person für die diesem Staat oder der politischen Unterabteilung oder lokalen Körperschaft geleisteten Dienste gezahlt werden, können nur in diesem Staat besteuert werden.
 - b) Diese Gehälter, Löhne und ähnliche Vergütungen können jedoch nur im anderen Vertragsstaat besteuert werden, wenn die Dienste in diesem Staat geleistet werden und die natürliche Person in diesem Staat ansässig ist und
-  - (i) ein Staatsangehöriger dieses Staates ist oder
+  - (i) ein Staatsangehöriger dieses Staates ist; oder
   - (ii) nicht ausschliesslich deshalb in diesem Staat ansässig geworden ist, um die Dienste zu leisten.
 - 2. a) Ruhegehälter, die von einem Vertragsstaat oder einer seiner politischen Unterabteilungen oder lokalen Körperschaften oder aus einem von diesem Staat oder der politischen Unterabteilung oder lokalen Körperschaft errichteten Sondervermögen an eine natürliche Person für die diesem Staat oder der politischen Unterabteilung oder lokalen Körperschaft geleisteten Dienste gezahlt werden, können nur in diesem Staat besteuert werden.
 - b) Diese Ruhegehälter können jedoch nur im anderen Vertragsstaat besteuert werden, wenn die natürliche Person in diesem Staat ansässig ist und ein Staatsangehöriger dieses Staates ist.
@@ -316,14 +334,14 @@ In Mazedonien wird die Doppelbesteuerung wie folgt vermieden:
 
 In der Schweiz wird die Doppelbesteuerung wie folgt vermieden:
 
-- a) Bezieht eine in der Schweiz ansässige Person Einkünfte oder hat sie Vermögen und können diese Einkünfte oder dieses Vermögen nach diesem Abkommen in Mazedonien besteuert werden, so nimmt die Schweiz, vorbehaltlich des Unterabsatzes b), diese Einkünfte oder dieses Vermögen von der Besteuerung aus; sie kann aber bei der Festsetzung der Steuer für das übrige Einkommen oder das übrige Vermögen dieser ansässigen Person den Steuersatz anwenden, der anzuwenden wäre, wenn die betreffenden Einkünfte oder das betreffende Vermögen nicht von der Besteuerung ausgenommen wären.
+- a) Bezieht eine in der Schweiz ansässige Person Einkünfte oder hat sie Vermögen und können diese Einkünfte oder dieses Vermögen nach diesem Abkommen in Mazedonien besteuert werden, so nimmt die Schweiz unter Vorbehalt von Buchstabe b diese Einkünfte oder dieses Vermögen von der Besteuerung aus; sie kann aber bei der Festsetzung der Steuer für das übrige Einkommen oder das übrige Vermögen dieser ansässigen Person den Steuersatz anwenden, der anzuwenden wäre, wenn die betreffenden Einkünfte oder das betreffende Vermögen nicht von der Besteuerung ausgenommen wären. Gewinne nach Artikel 13 Absatz 4 werden indessen nur von der Besteuerung ausgenommen, wenn ihre Besteuerung in Mazedonien nachgewiesen wird.
 - b)
-  Bezieht eine in der Schweiz ansässige Person Dividenden oder Zinsen, die nach den Artikeln 10 oder 11 in Mazedonien besteuert werden können, so gewährt die Schweiz dieser ansässigen Person auf Antrag eine Entlastung. Die Entlastung besteht:
-  - (i) in der Anrechnung der nach den Artikeln 10 und 11 in Mazedonien erhobenen Steuer auf die vom Einkommen dieser ansässigen Person geschuldete schweizerische Steuer; der anzurechnende Betrag darf jedoch den Teil der vor der Anrechnung ermittelten schweizerischen Steuer nicht übersteigen, der auf die Einkünfte entfällt, die in Mazedonien besteuert werden können; oder
+  Bezieht eine in der Schweiz ansässige Person Dividenden oder Zinsen, die nach Artikel 10 oder 11 in Mazedonien besteuert werden können, so gewährt die Schweiz dieser Person auf Antrag eine Entlastung. Die Entlastung besteht:
+  - (i) in der Anrechnung der nach den Artikeln 10 und 11 in Mazedonien erhobenen Steuer an die vom Einkommen dieser Person geschuldete schweizerische Steuer; der anzurechnende Betrag darf jedoch den Teil der vor der Anrechnung ermittelten schweizerischen Steuer nicht übersteigen, der auf die Einkünfte entfällt, die in Mazedonien besteuert werden können;
   - (ii) in einer pauschalen Ermässigung der schweizerischen Steuer; oder
   - (iii) in einer teilweisen Befreiung der betreffenden Dividenden oder Zinsen von der schweizerischen Steuer, mindestens aber im Abzug der in Mazedonien erhobenen Steuer vom Bruttobetrag der Dividenden oder Zinsen.
-- Die Schweiz wird gemäss den schweizerischen Vorschriften über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung die Art der Entlastung bestimmen und das Verfahren ordnen.
-- c) Eine in der Schweiz ansässige Gesellschaft, die Dividenden von einer in Mazedonien ansässigen Gesellschaft bezieht, geniesst bei der Erhebung der schweizerischen Steuer auf diesen Dividenden die gleichen Vergünstigungen, die ihr zustehen würden, wenn die die Dividenden zahlende Gesellschaft in der Schweiz ansässig wäre.
+- Die Schweiz bestimmt die Art der Entlastung nach den schweizerischen Vorschriften über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung und ordnet das Verfahren.
+- c) Buchstabe a gilt nicht für Einkünfte oder für Vermögen einer in der Schweiz ansässigen Person, wenn Mazedonien dieses Abkommen so anwendet, dass diese Einkünfte oder dieses Vermögen von der Steuer befreit sind, oder Artikel 10 Absatz 2 oder Artikel 11 Absatz 2 auf diese Einkünfte anwendet.[^11]
 
 ###### Art. 24 Gleichbehandlung
 
@@ -339,7 +357,7 @@ In der Schweiz wird die Doppelbesteuerung wie folgt vermieden:
 
 ###### Art. 25 Verständigungsverfahren
 
-<sup>1.</sup> Ist eine Person der Auffassung, dass Massnahmen eines Vertragsstaats oder beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie unbeschadet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel ihren Fall der zuständigen Behörde des Vertragsstaats, in dem sie ansässig ist, oder, sofern ihr Fall von Artikel 24 Absatz 1 erfasst wird, der zuständigen Behörde des Vertragsstaats unterbreiten, dessen Staatsangehöriger sie ist. Der Fall muss innerhalb von drei Jahren nach der ersten Mitteilung der Massnahme unterbreitet werden, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt.
+<sup>1.</sup> Ist eine Person der Auffassung, dass die Massnahmen eines Vertragsstaats oder beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie ungeachtet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel den Fall der zuständigen Behörde eines der beiden Vertragsstaaten unterbreiten. Der Fall muss innerhalb von drei Jahren nach der ersten Mitteilung der Massnahme unterbreitet werden, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt.[^12]
 
 <sup>2.</sup> Hält die zuständige Behörde die Einwendung für begründet und ist sie selbst nicht in der Lage, eine befriedigende Lösung herbeizuführen, so wird sie sich bemühen, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaats so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung vermieden wird.
 
@@ -347,22 +365,51 @@ In der Schweiz wird die Doppelbesteuerung wie folgt vermieden:
 
 <sup>4.</sup> Die zuständigen Behörden der Vertragsstaaten können zur Herbeiführung einer Einigung im Sinne der vorstehenden Absätze unmittelbar miteinander verkehren. Erscheint ein mündlicher Meinungsaustausch für die Herbeiführung der Einigung zweckmässig, so kann ein solcher Meinungsaustausch in einer Kommission durchgeführt werden, die aus Vertretern der zuständigen Behörden der Vertragsstaaten besteht.
 
-###### Art. 26 Informationsaustausch
+<sup>5.</sup>
 
-<sup>1.</sup> Die zuständigen Behörden der Vertragsstaaten werden unter sich diejenigen (gemäss den Steuergesetzgebungen der Vertragsstaaten im Rahmen der normalen Verwaltungspraxis erhältlichen) Auskünfte austauschen, die notwendig sind für die Durchführung dieses Abkommens mit Bezug auf die Gegenstand dieses Abkommens bildenden Steuern. Jede auf diese Weise ausgetauschte Auskunft soll geheimgehalten und niemandem zugänglich gemacht werden, der sich nicht mit der Veranlagung oder dem Bezug der Gegenstand dieses Abkommens bildenden Steuern befasst. Auskünfte, die irgendein Handels‑ oder Geschäfts‑, Bank-, gewerbliches oder Berufsgeheimnis oder ein Geschäftsverfahren offenbaren würden, dürfen nicht ausgetauscht werden.
+Wenn:
 
-<sup>2.</sup> Die Bestimmungen dieses Artikels dürfen auf keinen Fall dahin ausgelegt werden, dass sie einem der Vertragsstaaten die Verpflichtung auferlegen, Verwaltungsmassnahmen durchzuführen, die von seinen Vorschriften oder von seiner Verwaltungspraxis abweichen oder die seiner Souveränität, Sicherheit oder dem Ordre public widersprechen, oder Angaben zu vermitteln, die nicht auf Grund seiner eigenen und auf Grund der Gesetzgebung des ersuchenden Staates beschafft werden können.
+- a) eine Person aufgrund von Absatz 1 der zuständigen Behörde eines Vertragsstaats einen Fall mit der Begründung unterbreitet hat, dass die Massnahmen eines Vertragsstaats oder beider Vertragsstaaten für sie zu einer Besteuerung geführt haben, die diesem Abkommen nicht entspricht; und
+- b) die zuständigen Behörden nicht in der Lage sind, innerhalb von drei Jahren ab dem Tag, an dem alle von den zuständigen Behörden verlangten Informationen zur Behandlung des Falls beiden zuständigen Behörden zugestellt worden sind, eine einvernehmliche Lösung im Sinne von Absatz 2 herbeizuführen;
+
+sind alle ungelösten Streitpunkte des Falls auf schriftliches Ersuchen der Person einem Schiedsverfahren zuzuleiten. Diese ungelösten Streitpunkte dürfen jedoch dann nicht einem Schiedsverfahren zugeleitet werden, wenn in dieser Angelegenheit bereits eine Entscheidung durch ein Gericht oder ein Verwaltungsgericht eines der beiden Staaten ergangen ist. Sofern nicht eine vom Fall unmittelbar betroffene Person die Verständigungsregelung zur Umsetzung des Schiedsspruchs ablehnt oder die zuständigen Behörden und die unmittelbar betroffenen Personen sich nicht innerhalb von sechs Monaten nach Bekanntgabe des Schiedsspruchs auf eine abweichende Lösung einigen, ist dieser Schiedsspruch für beide Vertragsstaaten bindend und ungeachtet der Fristen ihres innerstaatlichen Rechts umzusetzen. Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie das Verfahren nach diesem Absatz durchzuführen ist.[^13]
+
+<sup>6.</sup> Die Vertragsstaaten können der nach Absatz 5 gebildeten Schiedsstelle die für die Durchführung des Schiedsverfahrens erforderlichen Informationen zugänglich machen. Die Mitglieder der Schiedsstelle unterliegen hinsichtlich dieser Informationen den Geheimhaltungsvorschriften nach Artikel 26 Absatz 2.[^14]
+
+###### Art. 26[^15] Informationsaustausch
+
+<sup>1.</sup> Die zuständigen Behörden der Vertragsstaaten tauschen die Informationen aus, die zur Durchführung dieses Abkommens oder zur Anwendung oder Durchsetzung des innerstaatlichen Rechts betreffend Steuern jeder Art und Bezeichnung, die für Rechnung der Vertragsstaaten, ihrer politischen Unterabteilungen oder ihrer lokalen Körperschaften erhoben werden, voraussichtlich erheblich sind, soweit die diesem Recht entsprechende Besteuerung nicht dem Abkommen widerspricht. Der Informationsaustausch ist durch die Artikel 1 und 2 nicht eingeschränkt.
+
+<sup>2.</sup> Alle Informationen, die ein Vertragsstaat nach Absatz 1 erhalten hat, sind ebenso geheim zu halten wie die aufgrund des innerstaatlichen Rechts dieses Staates beschafften Informationen; sie dürfen nur den Personen oder Behörden, einschliesslich der Gerichte und der Verwaltungsbehörden, zugänglich gemacht werden, die mit der Veranlagung oder der Erhebung, mit der Vollstreckung oder der Strafverfolgung oder mit der Entscheidung von Rechtsmitteln hinsichtlich der in Absatz 1 genannten Steuern oder mit der Aufsicht über die vorgenannten Personen oder Behörden befasst sind. Diese Personen oder Behörden dürfen die Informationen nur für diese Zwecke verwenden. Sie können die Informationen in einem öffentlichen Gerichtsverfahren oder in einer Gerichtsentscheidung offenlegen. Ungeachtet der vorstehenden Bestimmungen kann ein Vertragsstaat die erhaltenen Informationen für andere Zwecke verwenden, wenn solche Informationen nach dem Recht beider Staaten für solche andere Zwecke verwendet werden können und die zuständige Behörde des übermittelnden Staates dieser anderen Verwendung zustimmt.
+
+<sup>3.</sup>
+
+Die Absätze 1 und 2 sind nicht so auszulegen, als verpflichteten sie einen Vertragsstaat:
+
+- a) Verwaltungsmassnahmen durchzuführen, die von den Gesetzen und der Verwaltungspraxis dieses oder des anderen Vertragsstaats abweichen;
+- b) Informationen zu erteilen, die nach den Gesetzen oder im üblichen Verwaltungsverfahren dieses oder des anderen Vertragsstaats nicht beschafft werden können;
+- c) Informationen zu erteilen, die ein Handels-, Geschäfts-, Industrie-, Gewerbe- oder Berufsgeheimnis oder ein Geschäftsverfahren preisgeben würden oder deren Erteilung dem Ordre public widerspräche.
+
+<sup>4.</sup> Ersucht ein Vertragsstaat um Informationen nach diesem Artikel, so nutzt der andere Vertragsstaat die ihm zur Verfügung stehenden Möglichkeiten zur Beschaffung dieser Informationen, selbst wenn dieser andere Staat sie für seine eigenen steuerlichen Zwecke nicht benötigt. Die im vorhergehenden Satz enthaltene Verpflichtung unterliegt den Beschränkungen nach Absatz 3, die jedoch in keinem Fall so auszulegen sind, dass ein Vertragsstaat die Erteilung von Informationen nur deshalb ablehnen kann, weil er kein innerstaatliches Interesse an solchen Informationen hat.
+
+<sup>5.</sup> Absatz 3 ist in keinem Fall so auszulegen, als könne ein Vertragsstaat die Erteilung von Informationen nur deshalb ablehnen, weil sich die Informationen bei einer Bank, einem sonstigen Finanzinstitut, einem Bevollmächtigten, Beauftragten oder Treuhänder befinden oder weil sie sich auf Eigentumsrechte an einer Person beziehen.
 
 ###### Art. 27 Mitglieder diplomatischer Missionen und konsularischer <br>Vertretungen
 
 <sup>1.</sup> Dieses Abkommen berührt nicht die steuerlichen Vorrechte, die den Mitgliedern diplomatischer Missionen und konsularischer Vertretungen nach den allgemeinen Regeln des Völkerrechts oder auf Grund besonderer Vereinbarungen zustehen.
 
-<sup>2.</sup> Ungeachtet des Artikels 4 gilt eine natürliche Person, die Mitglied einer diplomatischen Mission, einer konsularischen Vertretung oder einer ständigen Vertretung eines Vertragsstaats ist, die im anderen Vertragsstaat oder in einem dritten Staat gelegen ist, für die Zwecke dieses Abkommens als im Entsendestaat ansässig, wenn sie
+<sup>2.</sup>
 
-- a) nach dem Völkerrecht im Empfangsstaat mit Einkünften aus Quellen ausserhalb dieses Staates oder mit ausserhalb dieses Staates gelegenem Vermögen nicht steuerpflichtig ist und
+Ungeachtet des Artikels 4 gilt eine natürliche Person, die Mitglied einer diplomatischen Mission, einer konsularischen Vertretung oder einer ständigen Vertretung eines Vertragsstaats ist, die im anderen Vertragsstaat oder in einem dritten Staat gelegen ist, für die Zwecke dieses Abkommens als im Entsendestaat ansässig, wenn sie:
+
+- a) nach dem Völkerrecht im Empfangsstaat mit Einkünften aus Quellen ausserhalb dieses Staates oder mit ausserhalb dieses Staates gelegenem Vermögen nicht steuerpflichtig ist; und
 - b) im Entsendestaat den gleichen Verpflichtungen bezüglich der Steuer von ihrem gesamten Einkommen oder vom Vermögen unterworfen ist wie in diesem Staat ansässige Personen.
 
 <sup>3.</sup> Das Abkommen gilt nicht für internationale Organisationen, deren Organe oder Beamte und für Personen, die Mitglieder einer diplomatischen Mission, einer konsularischen Vertretung oder einer ständigen Vertretung eines dritten Staates sind und die sich in einem Vertragsstaat aufhalten und in keinem der Vertragsstaaten für die Zwecke der Steuern vom Einkommen oder Vermögen als ansässig gelten.
+
+###### Art. 27a[^16] Anspruch auf Vorteile
+
+Ungeachtet der übrigen Bestimmungen dieses Abkommens wird ein Vorteil nach diesem Abkommen nicht für bestimmte Einkünfte oder Vermögenswerte gewährt, wenn unter Berücksichtigung aller massgeblichen Tatsachen und Umstände die Feststellung gerechtfertigt ist, dass der Erhalt dieses Vorteils einer der Hauptzwecke einer Gestaltung oder Transaktion war, die unmittelbar oder mittelbar zu diesem Vorteil geführt hat, es sei denn, es wird nachgewiesen, dass die Gewährung dieses Vorteils unter diesen Umständen mit dem Ziel und Zweck der einschlägigen Bestimmungen dieses Abkommens im Einklang steht.
 
 ###### Art. 28 Inkrafttreten
 
@@ -373,7 +420,7 @@ Jeder Vertragsstaat notifiziert dem anderen Vertragsstaat auf diplomatischem Weg
 - a) hinsichtlich der an der Quelle erhobenen Steuern auf Beträge, die am oder nach dem 1. Januar des auf das Inkrafttreten des Abkommens folgenden Jahres gezahlt oder gutgeschrieben werden;
 - b) hinsichtlich der übrigen Steuern auf Steuerjahre, die am oder nach dem 1. Januar des Jahres beginnen, in dem das Abkommen in Kraft getreten ist.
 
-<sup>2.</sup> Die zwischen der Schweiz und Jugoslawien mit Notenwechsel vom 4. November und 29. Dezember 1964[^2] in Belgrad abgeschlossene Vereinbarung betreffend die Besteuerung von Unternehmungen der Schiff- und Luftfahrt wird mit dem Inkrafttreten dieses Abkommens im Verhältnis zwischen Mazedonien und der Schweiz aufgehoben.
+<sup>2.</sup> Die zwischen der Schweiz und Jugoslawien mit Notenwechsel vom 4. November und 29. Dezember 1964[^17] in Belgrad abgeschlossene Vereinbarung betreffend die Besteuerung von Unternehmungen der Schiff- und Luftfahrt wird mit dem Inkrafttreten dieses Abkommens im Verhältnis zwischen Mazedonien und der Schweiz aufgehoben.
 
 ###### Art. 29 Kündigung
 
@@ -386,9 +433,8 @@ Dieses Abkommen bleibt in Kraft, solange es nicht von einem Vertragsstaat gekün
 
 Geschehen zu Skopje am 14. April 2000 im Doppel in deutscher, mazedonischer und englischer Sprache, wobei jeder Wortlaut gleicherweise verbindlich ist. Bei unterschiedlicher Auslegung des deutschen und des mazedonischen Wortlauts soll der englische Wortlaut massgebend sein.
 
-| Für den <br>Schweizerischen Bundesrat: | Für die <br>Mazedonische Regierung: |
+| Für den <br>Schweizerischen Bundesrat: Pascal Couchepin | Für die <br>Mazedonische Regierung: Nikola Gruevski |
 |---|---|
-| Pascal Couchepin | Nikola Gruevski |
 
 Protokoll
 
@@ -396,7 +442,11 @@ Der Schweizerische Bundesrat <br>und <br>die Mazedonische Regierung
 
 haben in Skopje am 14. April 2000 anlässlich der Unterzeichnung des Abkommens zwischen den beiden Staaten zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen die folgenden, einen integrierenden Bestandteil des Abkommens bildenden Bestimmungen vereinbart.
 
-1. zu Artikel 7
+1. Zu Art. 4
+
+Hinsichtlich Artikel 4 Absatz 1 besteht Einvernehmen darüber und wird bestätigt, dass der Ausdruck «eine in einem Vertragsstaat ansässige Person» insbesondere in diesem Staat errichtete Vorsorgeeinrichtungen sowie Organisationen einschliesst, die ausschliesslich zu religiösen, wohltätigen, wissenschaftlichen, kulturellen, sportlichen oder Ausbildungszwecken (oder zu mehreren dieser Zwecke) gegründet und geführt werden und die in einem Vertragsstaat gemäss seinem Recht ansässig sind, ungeachtet der Tatsache, dass ein Teil oder die Gesamtheit ihrer Einkünfte oder ihres Gewinns gemäss dem innerstaatlichen Recht dieses Staates steuerbefreit sein kann.
+
+2. zu Artikel 7
 
 In Bezug auf Artikel 7 Absätze 1 und 2 besteht Einvernehmen darüber, dass, soweit ein Unternehmen eines Vertragsstaates im andern Staat durch eine dort gelegene Betriebsstätte Güter oder Waren verkauft oder eine andere Geschäftstätigkeit ausübt, die Gewinne dieser Betriebsstätte nicht auf der Basis des vom Unternehmen bezogenen Gesamtbetrags berechnet werden dürfen, sondern nur auf demjenigen Teil der Gesamteinkünfte, der der Betriebsstätte für ihre effektive Tätigkeit bei diesen Verkäufen oder Geschäften zugerechnet werden kann.
 
@@ -404,15 +454,54 @@ Hat ein Unternehmen bei Verträgen über die Planung, Lieferung oder Montage ode
 
 Die Gewinne, die auf denjenigen Teil des Vertrags entfallen, der durch den Hauptsitz des Unternehmens erfüllt wird, können nur in dem Staat besteuert werden, in dem das Unternehmen ansässig ist.
 
-2. zu den Artikeln 7 und 12
+3. zu den Artikeln 7 und 12
 
 Es besteht Einvernehmen darüber, dass Vergütungen, die für die Benutzung oder das Recht auf Benutzung gewerblicher, kaufmännischer oder wissenschaftlicher Ausrüstungen gezahlt werden, Gewinne darstellen, auf die Artikel 7 anzuwenden ist.
 
+4. Zu Art. 26
+
+- a) Es besteht Einvernehmen darüber, dass der ersuchende Vertragsstaat ein Begehren um Austausch von Informationen erst dann stellt, wenn er alle in seinem innerstaatlichen Steuerverfahren vorgesehenen üblichen Mittel zur Beschaffung der Informationen ausgeschöpft hat.
+- b)
+  Es besteht Einvernehmen darüber, dass die Steuerbehörden des ersuchenden Staates bei der Stellung eines Amtshilfebegehrens nach Artikel 26 den Steuerbehörden des ersuchten Staates die nachstehenden Angaben zu liefern haben:
+  - (i) die Identität der in eine Überprüfung oder Untersuchung einbezogenen Person;
+  - (ii) die Zeitperiode, für welche die Informationen verlangt werden;
+  - (iii) eine Beschreibung der verlangten Informationen sowie Angaben hinsichtlich der Form, in der der ersuchende Staat diese Informationen vom ersuchten Staat zu erhalten wünscht;
+  - (iv) den Steuerzweck, für den die Informationen verlangt werden;
+  - (v) soweit bekannt, den Namen und die Adresse des mutmasslichen Inhabers der verlangten Informationen.
+- c) Es besteht Einvernehmen darüber, dass der Zweck der Verweisung auf Informationen, die voraussichtlich erheblich sind, darin besteht, einen möglichst weit gehenden Informationsaustausch in Steuerbelangen zu gewährleisten, ohne den Vertragsstaaten zu erlauben, «fishing expeditions» zu betreiben oder um Informationen zu ersuchen, deren Erheblichkeit hinsichtlich der Steuerbelange einer bestimmten steuerpflichtigen Person unwahrscheinlich ist. Während Buchstabe b wichtige verfahrenstechnische Anforderungen enthält, die «fishing expeditions» vermeiden sollen, sind die Ziffern i–v von Buchstabe b nicht so auszulegen, dass sie einen wirksamen Informationsaustausch behindern.
+- d) Es besteht Einvernehmen darüber, dass Artikel 26 die Vertragsstaaten nicht dazu verpflichtet, Informationen auf automatischer oder spontaner Basis auszutauschen.
+- e) Es besteht Einvernehmen darüber, dass im Fall des Austauschs von Informationen, die im ersuchten Staat geltenden Bestimmungen des Verwaltungsverfahrensrechts über die Rechte der Steuerpflichtigen vorbehalten bleiben. Es besteht im Weiteren Einvernehmen darüber, dass diese Bestimmungen dazu dienen, der steuerpflichtigen Person ein ordnungsgemässes Verfahren zu gewähren, und nicht bezwecken, den Informationsaustausch zu verhindern oder übermässig zu verzögern.
+
 Geschehen zu Skopje am 14. April 2000 im Doppel in deutscher, mazedonischer und englischer Sprache, wobei jeder Wortlaut gleicherweise verbindlich ist. Bei unterschiedlicher Auslegung des deutschen und des mazedonischen Wortlauts soll der englische Wortlaut massgebend sein.
 
-| Für den <br>Schweizerischen Bundesrat: | Für die <br>Mazedonische Regierung: |
+| Für den <br>Schweizerischen Bundesrat: Pascal Couchepin | Für die <br>Mazedonische Regierung: Nikola Gruevski |
 |---|---|
-| Pascal Couchepin | Nikola Gruevski |
+
+# Artikel XII Absätze 2 und 3 des Protokolls vom 19. Mai 2021[^18]
+
+2. Dieses Protokoll tritt am Tag des Eingangs der späteren dieser beiden Notifikationen in Kraft. Seine Bestimmungen finden Anwendung:
+
+- a) hinsichtlich der an der Quelle erhobenen Steuern auf Einkünfte, die am oder nach dem 1. Januar des auf das Inkrafttreten des Protokolls folgenden Kalenderjahres gezahlt oder gutgeschrieben werden;
+- b) hinsichtlich der übrigen Steuern auf Steuerjahre, die am oder nach dem 1. Januar des auf das Inkrafttreten des Protokolls folgenden Kalenderjahres beginnen;
+- c) hinsichtlich Artikel IX dieses Protokolls auf Ersuchen, die nach dem Inkrafttreten des Protokolls gestellt werden für Informationen über Steuerjahre oder Geschäftsjahre, die am oder nach dem 1. Januar des auf das Inkrafttreten des Protokolls folgenden Kalenderjahres beginnen.
+
+3. Ungeachtet von Absatz 2 Buchstaben a, b und c finden die in Artikel VIII dieses Protokolls vorgesehenen Änderungen vom Tag des Inkrafttretens dieses Protokolls an Anwendung ohne Berücksichtigung der Steuerperiode, auf die sich die Sache bezieht.
 
 [^1]: AS 2001 2678
-[^2]: SR 0.672.981.85
+[^2]: Fassung gemäss Art. I des Prot. vom 19. Mai 2021, von der BVers genehmigt am 17. Juni 2022 und in Kraft seit 22. Okt. 2026 (AS 2026 610, 609; BBl 2021 2845).
+[^3]: Fassung gemäss Art. II Abs. 1 des Prot. vom 19. Mai 2021, von der BVers genehmigt am 17. Juni 2022 und in Kraft seit 22. Okt. 2026 (AS 2026 610, 609; BBl 2021 2845).
+[^4]: Fassung gemäss Art. II Abs. 2 des Prot. vom 19. Mai 2021, von der BVers genehmigt am 17. Juni 2022 und in Kraft seit 22. Okt. 2026 (AS 2026 610, 609; BBl 2021 2845).
+[^5]: Fassung gemäss Art. III des Prot. vom 19. Mai 2021, von der BVers genehmigt am 17. Juni 2022 und in Kraft seit 22. Okt. 2026 (AS 2026 610, 609; BBl 2021 2845).
+[^6]: Fassung gemäss Art. IV des Prot. vom 19. Mai 2021, von der BVers genehmigt am 17. Juni 2022 und in Kraft seit 22. Okt. 2026 (AS 2026 610, 609; BBl 2021 2845).
+[^7]: Fassung gemäss Art. IV des Prot. vom 19. Mai 2021, von der BVers genehmigt am 17. Juni 2022 und in Kraft seit 22. Okt. 2026 (AS 2026 610, 609; BBl 2021 2845).
+[^8]: Eingefügt durch Art. V Abs. 2 des Prot. vom 19. Mai 2021, von der BVers genehmigt am 17. Juni 2022 und in Kraft seit 22. Okt. 2026 (AS 2026 610, 609; BBl 2021 2845).
+[^9]: Ursprünglich: Abs. 4. Fassung gemäss Art. V Abs. 3 des Prot. vom 19. Mai 2021, von der BVers genehmigt am 17. Juni 2022 und in Kraft seit 22. Okt. 2026 (AS 2026 610, 609; BBl 2021 2845).
+[^10]: Fassung gemäss Art. VI des Prot. vom 19. Mai 2021, von der BVers genehmigt am 17. Juni 2022 und in Kraft seit 22. Okt. 2026 (AS 2026 610, 609; BBl 2021 2845).
+[^11]: Fassung gemäss Art. VII des Prot. vom 19. Mai 2021, von der BVers genehmigt am 17. Juni 2022 und in Kraft seit 22. Okt. 2026 (AS 2026 610, 609; BBl 2021 2845).
+[^12]: Fassung gemäss Art. VIII Abs. 1 des Prot. vom 19. Mai 2021, von der BVers genehmigt am 17. Juni 2022 und in Kraft seit 22. Okt. 2026 (AS 2026 610, 609; BBl 2021 2845).
+[^13]: Eingefügt durch Art. VIII Abs. 2 des Prot. vom 19. Mai 2021, von der BVers genehmigt am 17. Juni 2022 und in Kraft seit 22. Okt. 2026 (AS 2026 610, 609; BBl 2021 2845).
+[^14]: Eingefügt durch Art. VIII Abs. 2 des Prot. vom 19. Mai 2021, von der BVers genehmigt am 17. Juni 2022 und in Kraft seit 22. Okt. 2026 (AS 2026 610, 609; BBl 2021 2845).
+[^15]: Fassung gemäss Art. IX des Prot. vom 19. Mai 2021, von der BVers genehmigt am 17. Juni 2022 und in Kraft seit 22. Okt. 2026 (AS 2026 610, 609; BBl 2021 2845).
+[^16]: Eingefügt durch Art. X des Prot. vom 19. Mai 2021, von der BVers genehmigt am 17. Juni 2022 und in Kraft seit 22. Okt. 2026 (AS 2026 610, 609; BBl 2021 2845).
+[^17]: SR 0.672.981.85
+[^18]: AS 2026 610, 609; BBl 2021 2845
