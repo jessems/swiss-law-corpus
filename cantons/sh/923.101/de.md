@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "923.101"
 title: "Verordnung über die Fischerei"
 lang: "de"
-version: "2026-05-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/923.101/versions/2081/show_as_json"
+version: "2026-10-23"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/923.101/versions/2133/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14638"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Fischerei
 
-Vom 30.11.1993 (Stand 01.05.2026)
+Vom 30.11.1993 (Stand 23.10.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -302,7 +302,7 @@ beschliesst:
 <sup>1</sup> Für die nachstehend angeführten Fischarten werden folgende Schonzeiten festgesetzt:
 
 - a) Forellen (einschliesslich Regenbogenforellen): 1. Oktober bis Ende Februar
-- b) Äschen: 1. Februar bis 30. April
+- b) \* Äschen: ganzjährig
 - c) Felchen: 15. November bis 31. Dezember
 - d) Hechte (nur unterhalb des Rheinfalls): 1. März bis 30. April
 - e) Zander: 1. April bis 31. Mai
@@ -318,7 +318,7 @@ beschliesst:
 - a) Forellen (einschliesslich Regenbogenforellen):
   -  in Bächen:
   -  in andern Gewässern:
-- b) Äschen:
+- b) \* …
 - c) Felchen:
 - d) Hechte:
 - e) Zander:
@@ -462,6 +462,8 @@ Abl. 1994, S. 107
 | 07.04.2026 | 01.05.2026 | § 13 Abs. 1<sup>bis</sup> | eingefügt | 2026-06 |
 | 07.04.2026 | 01.05.2026 | § 13 Abs. 2 | geändert | 2026-06 |
 | 07.04.2026 | 01.05.2026 | § 13 Abs. 2<sup>bis</sup> | eingefügt | 2026-06 |
+| 20.10.2026 | 23.10.2026 | § 35 Abs. 1, b) | geändert | 2026-28 |
+| 20.10.2026 | 23.10.2026 | § 36 Abs. 1, b) | aufgehoben | 2026-28 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -483,7 +485,9 @@ Abl. 1994, S. 107
 | § 19 | 18.12.2001 | 01.03.2002 | totalrevidiert | Abl. 2001, S. 1931 |
 | § 22 Abs. 4 | 16.12.2014 | 01.01.2015 | geändert | Abl. 2014, S. 1874 |
 | § 30 Abs. 4 | 18.12.2001 | 01.03.2002 | geändert | Abl. 2001, S. 1931 |
+| § 35 Abs. 1, b) | 20.10.2026 | 23.10.2026 | geändert | 2026-28 |
 | § 35 Abs. 3 | 11.05.2010 | 01.07.2010 | geändert | Abl. 2010, S. 726 |
+| § 36 Abs. 1, b) | 20.10.2026 | 23.10.2026 | aufgehoben | 2026-28 |
 | § 36 Abs. 1, i) | 10.08.2021 | 01.09.2021 | aufgehoben | Abl. 2021, S. 1486 |
 | § 42 Abs. 3 | 18.12.2001 | 01.03.2002 | geändert | Abl. 2001, S. 1931 |
 | § T1 | 18.12.2001 | 01.03.2002 | eingefügt | Abl. 2001, S. 1931 |
