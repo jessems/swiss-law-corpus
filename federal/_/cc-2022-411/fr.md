@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/411"
 title: "Ordonnance du DFI du 15 juin 2022 instituant un régime d’encouragement relatif au programme «Jeunes Talents Musique»"
 lang: "fr"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/411/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-2022-411-20220801-fr-xml-7.xml"
+version: "2026-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/411/20261027/fr/xml/fedlex-data-admin-ch-eli-cc-2022-411-20261027-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du DFI <br>instituant un régime d’encouragement relatif au programme «Jeunes Talents Musique»
 
-du 15 juin 2022 (Etat le 1<sup>er</sup> août 2022)
+du 15 juin 2022 (État le 27 octobre 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -182,7 +182,7 @@ Le service de coordination remplit les tâches suivantes:
 
 - a. il est l’interlocuteur de l’OFC en matière de mise en œuvre du programme «Jeunes Talents Musique»;
 - b. il se charge de verser les subventions aux jeunes talents;
-- c. il collecte et documente les données personnelles nécessaires pour la mise en œuvre du programme, notamment le nom, l’âge et le canton de domicile des bénéficiaires; il met ces données à la disposition de l’OFC.
+- c.[^2] il collecte les données personnelles nécessaires pour la mise en œuvre du programme et les met à la disposition de l’OFC sous une forme anonymisée; le nom et l’adresse des jeunes talents servent uniquement à verser les subventions.
 
 <sup>2</sup> Le canton détermine l’organisation du service de coordination.
 
@@ -193,3 +193,4 @@ Le service de coordination remplit les tâches suivantes:
 La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2022.
 
 [^1]: RS 442.1
+[^2]: Erratum du 27 oct. 2026 (RO 2026 568).
