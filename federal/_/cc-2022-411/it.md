@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/411"
 title: "Ordinanza del DFI del 15 giugno 2022 concernente il regime di promozione in favore del programma «Giovani Talenti Musica»"
 lang: "it"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/411/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2022-411-20220801-it-xml-7.xml"
+version: "2026-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/411/20261027/it/xml/fedlex-data-admin-ch-eli-cc-2022-411-20261027-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza del DFI<br>concernente il regime di promozione <br>in favore del programma «Giovani Talenti Musica»
 
-del 15 giugno 2022 (Stato 1° agosto 2022)
+del 15 giugno 2022 (Stato 27 ottobre 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -182,7 +182,7 @@ Il servizio di coordinamento ha i compiti seguenti:
 
 - a. è l’interlocutore dell’UFC per l’attuazione del programma «Giovani Talenti Musica»;
 - b. versa i contributi ai talenti;
-- c. rileva i dati personali necessari per la gestione del programma e li mette a disposizione dell’UFC in forma anonimizzata; il nome e l’indirizzo dei talenti sono impiegati esclusivamente per il versamento dei contributi.
+- c.[^2] rileva i dati personali necessari per la gestione del programma e li mette a disposizione dell’UFC in forma anonimizzata; il nome e l’indirizzo dei talenti sono impiegati esclusivamente per il versamento dei contributi.
 
 <sup>2</sup> Il Cantone definisce l’organizzazione del servizio di coordinamento.
 
@@ -193,3 +193,4 @@ Il servizio di coordinamento ha i compiti seguenti:
 La presente ordinanza entra in vigore il 1° agosto 2022.
 
 [^1]: RS 442.1
+[^2]: Correzione del 27 ott. 2026, concerne soltanto il testo francese (RU 2026 568).
