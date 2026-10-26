@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/411"
 title: "Verordnung des EDI vom 15. Juni 2022 über das Förderungskonzept zum Programm «Junge Talente Musik»"
 lang: "de"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/411/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2022-411-20220801-de-xml-6.xml"
+version: "2026-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/411/20261027/de/xml/fedlex-data-admin-ch-eli-cc-2022-411-20261027-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des EDI<br>über das Förderungskonzept zum Programm <br>«Junge Talente Musik»
 
-vom 15. Juni 2022 (Stand am 1. August 2022)
+vom 15. Juni 2022 (Stand am 27. Oktober 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -182,7 +182,7 @@ Die Koordinationsstelle hat folgende Aufgaben:
 
 - a. Sie ist für das BAK die Ansprechstelle für die Umsetzung des Programms «Junge Talente Musik».
 - b. Sie überweist die Beiträge an die Talente.
-- c. Sie erhebt die für die Steuerung des Programms notwendigen Personendaten und stellt sie dem BAK in anonymisierter Form zur Verfügung; die Namen und Adressen der Talente dienen ausschliesslich zur Ausrichtung der Beiträge.
+- c.[^2] Sie erhebt die für die Steuerung des Programms notwendigen Personendaten und stellt sie dem BAK in anonymisierter Form zur Verfügung; die Namen und Adressen der Talente dienen ausschliesslich zur Ausrichtung der Beiträge.
 
 <sup>2</sup> Der Kanton legt die Organisation der Koordinationsstelle fest.
 
@@ -193,3 +193,4 @@ Die Koordinationsstelle hat folgende Aufgaben:
 Diese Verordnung tritt am 1. August 2022 in Kraft.
 
 [^1]: SR 442.1
+[^2]: Die Berichtigung vom 27. Okt. 2026 betrifft nur den französischen Text (AS 2026 568).
