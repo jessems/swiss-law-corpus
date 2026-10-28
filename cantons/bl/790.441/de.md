@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BL"
 number: "790.441"
-title: "Verordnung über das Naturschutzgebiet «Meistelberg-Bohlberg», Liesberg"
+title: "Verordnung über das Naturschutzgebiet «Meistelberg-Bolberg», Liesberg"
 lang: "de"
-version: "2024-09-28"
-source: "https://www.lexfind.ch/tolv/259409/de"
+version: "2026-10-29"
+source: "https://www.lexfind.ch/tolv/265154/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3961"
 format: "pdf"
 ---
@@ -14,46 +14,45 @@ format: "pdf"
 790.441
 
 Verordnung
-über das Naturschutzgebiet «Meistelberg-Bohlberg»,
-Liesberg
-Vom 8. August 2000 (Stand 28. September 2024)
+über das Naturschutzgebiet «Meistelberg-Bolberg»,
+Liesberg *
+Vom 8. August 2000 (Stand 29. Oktober 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und das Gesetz über den Natur- und Landschaftsschutz vom
+20. November 19912), *
 beschliesst:
 § 1
 Schutzgebiet
 1
-Das Gebiet «Meistelberg-Bohlberg», Liesberg, bestehend aus den Parzellen
+Das Gebiet «Meistelberg-Bolberg», Liesberg, bestehend aus den Parzellen
 Nr. 343–354, 401, 412–422, 454, 457, 895, 896, 2746, 2747, 2920 und 2921
 sowie Teilflächen von Parzellen Nr. 340, 342, 410, 448, 451 und 453 wird als
-Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte
-des Kantons Basel-Landschaft aufgenommen.
+Objekt von nationaler Bedeutung in das Inventar der geschützten Naturobjekte
+des Kantons Basel-Landschaft aufgenommen. *
 2
-Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, der bei
-der kantonalen Naturschutzfachstelle eingesehen werden kann.
+Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
+einen integralen Bestandteil dieser Verordnung bildet und auf dem Geoportal
+des Kantons Basel-Landschaft eingesehen werden kann. *
 3
-Die Gesamtfläche des Naturschutzgebietes beträgt 64,59 ha.
+Die Gesamtfläche des Naturschutzgebiets beträgt 66,00 ha. *
 § 2
 Schutzziel
 1
 Für das Naturschutzgebiet gelten folgende Schutzziele:
-a.
-Erhaltung und Förderung des Steinbruches als Amphibienlaichgebiet von
-nationaler Bedeutung, insbesondere der wertgebenden Populationen von
-Kreuzkröte, Gelbbauchunke und Geburtshelferkröte;
-b.
-Förderung lichter Waldbestände am «Meistelberg» als Reptilien-Lebensräume;
+a. * Erhaltung und Förderung des Steinbruchs als Amphibienlaichgebiet von
+nationaler Bedeutung mit seinen spezifischen Lebensgemeinschaften;
+b. * Förderung lichter Waldbestände am «Meistelberg» als Reptilienlebensräume;
 c.
 Förderung strukturreicher, extensiv genutzter Waldbestände mit hohem
 Tot- und Altholzanteil;
-d.
-Erhaltung und Förderung der Fels- und Pionierstandorte mit ihren charakteristischen Lebensgemeinschaften;
+d. * Erhaltung und Förderung der Sand-, Schutt-, Fels- und Pionierstandorte
+mit ihren charakteristischen Lebensgemeinschaften;
 e.
 Förderung von Magerwiesen an geeigneten Standorten als Lebensräume
 seltener Tier- und Pflanzenarten;
-f.
-Förderung von naturnahen, stufig aufgebauten Waldrändern;
-1) GS 31.59, SGS 790
+1) SGS 100
+2) SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -63,15 +62,15 @@ GS 33.1313
 
 790.441
 
+f.
 g.
 
+Förderung von naturnahen, stufig aufgebauten Waldrändern;
 Erhaltung und Förderung naturnaher Fliessgewässer, Weiher, Tümpel
 und Quellfluren samt deren charakteristischen Lebensgemeinschaften;
-Erhaltung und Förderung der Tier- und Pflanzenarten der Roten Listen,
-insbesondere der Pionierarten, des Schneeballblättrigen Ahorns sowie
-der Schlangen-Populationen.
+Erhaltung und Förderung der seltenen und geschützten Tier- und Pflanzenarten gemäss Artenliste im Anhang.
 
-h.
+h. *
 
 § 3
 Schutzmassnahmen
@@ -84,9 +83,7 @@ a.
 Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
 jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept oder im
 Rahmen des bewilligten Steinabbaus vorgesehen sind;
-*
-b.
-Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern;
+b. * Campieren, Lagern in Gruppen, Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen, Klettern;
 c.
 Laufenlassen von Hunden, sowie Durchführen von Schiessübungen;
 d.
@@ -136,21 +133,23 @@ gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Natu
 Aufsicht, Pflege und Unterhalt
 1
 Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
-Forstamt beider Basel und den Grundeigentümern für die Betreuung des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20.November
-19912) über den Natur- und Landschaftsschutz.
+Amt für Wald und Wild beider Basel und den Grundeigentümern für die Betreuung des Naturschutzgebiets gemäss §§ 17, 27 und 28 des Gesetzes über den
+Natur- und Landschaftsschutz vom 20. November 19913) . *
 2
 In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten übertragen werden. Im Waldareal erfolgt die Aufsicht durch den
 Forstdienst.
 3
-Der von der kantonalen Naturschutzfachstelle, dem Forstamt und den Eigentümern gemeinsam erarbeitete Pflege- und Nutzungsplan, das Schutzkonzept
-von 1995 sowie die rechtskräftigen Bewilligungen für den Steinabbau bilden
-die Grundlagen für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
+Das von der kantonalen Naturschutzfachstelle, dem Amt für Wald und Wild
+beider Basel und den Eigentümern gemeinsam erarbeitete Nutz- und Schutzkonzept vom 24. März 2025 sowie die rechtskräftigen Bewilligungen für den
+Steinabbau bilden die Grundlagen für Nutzung, Pflege und Unterhalt des geschützten Gebiets. *
 4
 Der Pflege- und Nutzungsplan ist nach 25 Jahren von den beiden kantonalen
 Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen
 und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
 5
-Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen oder
+gefrorenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen
+Vorsichtsmassnahmen zu treffen. *
 § 5
 Haftung
 1
@@ -159,7 +158,7 @@ sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erf
 2
 Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 
-2) GS 31.59, SGS 790
+3) SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -195,9 +194,11 @@ Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 1
 Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
 2
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
-Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
-Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Amt
+für Wald und Wild beider Basel oder die kantonale Naturschutzfachstelle die
+Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen.
+Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu
+lassen. *
 § 10
 Inkrafttreten
 1
@@ -262,6 +263,156 @@ eingefügt
 
 GS 2024.057
 
+13.10.2026
+
+29.10.2026
+
+Erlasstitel
+
+geändert
+
+2026.056
+
+13.10.2026
+
+29.10.2026
+
+Ingress
+
+geändert
+
+2026.056
+
+13.10.2026
+
+29.10.2026
+
+§ 1 Abs. 1
+
+geändert
+
+2026.056
+
+13.10.2026
+
+29.10.2026
+
+§ 1 Abs. 2
+
+geändert
+
+2026.056
+
+13.10.2026
+
+29.10.2026
+
+§ 1 Abs. 3
+
+geändert
+
+2026.056
+
+13.10.2026
+
+29.10.2026
+
+§ 2 Abs. 1, Bst. a.
+
+geändert
+
+2026.056
+
+13.10.2026
+
+29.10.2026
+
+§ 2 Abs. 1, Bst. b.
+
+geändert
+
+2026.056
+
+13.10.2026
+
+29.10.2026
+
+§ 2 Abs. 1, Bst. d.
+
+geändert
+
+2026.056
+
+13.10.2026
+
+29.10.2026
+
+§ 2 Abs. 1, Bst. h.
+
+geändert
+
+2026.056
+
+13.10.2026
+
+29.10.2026
+
+§ 4 Abs. 1
+
+geändert
+
+2026.056
+
+13.10.2026
+
+29.10.2026
+
+§ 4 Abs. 3
+
+geändert
+
+2026.056
+
+13.10.2026
+
+29.10.2026
+
+§ 4 Abs. 5
+
+geändert
+
+2026.056
+
+13.10.2026
+
+29.10.2026
+
+§ 9 Abs. 2
+
+geändert
+
+2026.056
+
+13.10.2026
+
+29.10.2026
+
+Anhang 1
+
+eingefügt
+
+2026.056
+
+13.10.2026
+
+29.10.2026
+
+Anhang 2
+
+eingefügt
+
+2026.056
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1313
@@ -291,6 +442,96 @@ Erstfassung
 
 GS 33.1313
 
+Erlasstitel
+
+13.10.2026
+
+29.10.2026
+
+geändert
+
+2026.056
+
+Ingress
+
+13.10.2026
+
+29.10.2026
+
+geändert
+
+2026.056
+
+§ 1 Abs. 1
+
+13.10.2026
+
+29.10.2026
+
+geändert
+
+2026.056
+
+§ 1 Abs. 2
+
+13.10.2026
+
+29.10.2026
+
+geändert
+
+2026.056
+
+§ 1 Abs. 3
+
+13.10.2026
+
+29.10.2026
+
+geändert
+
+2026.056
+
+§ 2 Abs. 1, Bst. a.
+
+13.10.2026
+
+29.10.2026
+
+geändert
+
+2026.056
+
+§ 2 Abs. 1, Bst. b.
+
+13.10.2026
+
+29.10.2026
+
+geändert
+
+2026.056
+
+§ 2 Abs. 1, Bst. d.
+
+13.10.2026
+
+29.10.2026
+
+geändert
+
+2026.056
+
+§ 2 Abs. 1, Bst. h.
+
+13.10.2026
+
+29.10.2026
+
+geändert
+
+2026.056
+
 § 3 Abs. 2, Bst. b.
 
 27.08.2024
@@ -311,6 +552,36 @@ eingefügt
 
 GS 2024.057
 
+§ 4 Abs. 1
+
+13.10.2026
+
+29.10.2026
+
+geändert
+
+2026.056
+
+§ 4 Abs. 3
+
+13.10.2026
+
+29.10.2026
+
+geändert
+
+2026.056
+
+§ 4 Abs. 5
+
+13.10.2026
+
+29.10.2026
+
+geändert
+
+2026.056
+
 § 9 Abs. 1
 
 19.12.2006
@@ -321,6 +592,312 @@ geändert
 
 GS 35.1119
 
+§ 9 Abs. 2
+
+13.10.2026
+
+29.10.2026
+
+geändert
+
+2026.056
+
+Anhang 1
+
+13.10.2026
+
+29.10.2026
+
+eingefügt
+
+2026.056
+
+Anhang 2
+
+13.10.2026
+
+29.10.2026
+
+eingefügt
+
+2026.056
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1313
+
+SGS 790.441 - Anhang 2
+Stand: 29.10.2026
+
+Naturschutzgebiet "Meistelberg-Bolberg", Liesberg
+1. Vorkommende, prioritär zu erhaltende Arten:
+Organismengruppe
+
+Amphibien
+Amphibien
+Amphibien
+Amphibien
+Amphibien
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Gefässpflanzen
+Grossschmetterlinge
+Grossschmetterlinge
+Grossschmetterlinge
+Grossschmetterlinge
+Grossschmetterlinge
+Grossschmetterlinge
+Grossschmetterlinge
+Heuschrecken
+Heuschrecken
+Heuschrecken
+Heuschrecken
+Heuschrecken
+Heuschrecken
+Heuschrecken
+Heuschrecken
+Heuschrecken
+Libellen
+Libellen
+Pilze
+Pilze
+Pilze
+Pilze
+Pilze
+Pilze
+Pilze
+Pilze
+Reptilien
+Reptilien
+Reptilien
+Reptilien
+Mollusken
+
+Name wissenschaftlich
+
+Alytes obstetricans
+Bombina variegata
+Bufo bufo
+Lissotriton helveticus
+Salamandra salamandra
+Anacamptis pyramidalis
+Aster amellus
+Carlina vulgaris
+Centaurium pulchellum
+Cephalanthera damasonium
+Cephalanthera rubra
+Dactylorhiza maculata subsp. fuchsii
+Dianthus carthusianorum
+Eriophorum latifolium
+Galanthus nivalis
+Genista pilosa
+Gymnadenia conopsea
+Leucojum vernum
+Malus sylvestris
+Nymphaea alba
+Ophrys apifera
+Orchis mascula
+Orchis militaris
+Phyllitis scolopendrium
+Utricularia australis
+Arctia caja
+Callimorpha dominula
+Drepana curvatula
+Drymonia querna
+Dysauxes ancilla
+Euthrix potatoria
+Pericallia matronula
+Calliptamus italicus
+Chrysochraon dispar
+Metrioptera bicolor
+Oedipoda caerulescens
+Omocestus rufipes
+Phaneroptera falcata
+Platycleis albopunctata albopunctata
+Pteronemobius heydenii
+Sphingonotus caerulans
+Orthetrum albistylum
+Sympetrum pedemontanum
+Antrodia kuzyana
+Ceriporiopsis gilvescens
+Entoloma carneogriseum
+Hericium erinaceus
+Hypoxylon howeanum
+Nemania serpens
+Pluteus chrysophaeus
+Sarcodontia setosa
+Anguis fragilis
+Coronella austriaca
+Lacerta agilis
+Natrix helvetica
+Chilostoma cingulatum cingulatum
+
+Name deutsch
+
+Geburtshelferkröte
+Gelbbauchunke
+Erdkröte
+Fadenmolch
+Feuersalamander
+Spitzorchis
+Berg-Aster
+Golddistel
+Kleines Tausendgüldenkraut
+Weisses Waldvögelein
+Rotes Waldvögelein
+Fuchs' Gefleckte Fingerwurz
+Kartäuser-Nelke
+Breitblättriges Wollgras
+Schneeglöckchen
+Behaarter Ginster
+Langspornige Handwurz
+Märzenglöckchen
+Holz-Apfelbaum
+Weisse Seerose
+Bienen-Ragwurz
+Männliches Knabenkraut
+Helm-Knabenkraut
+Hirschzunge
+Südlicher Wasserschlauch
+Brauner Bär
+Schönbär
+Erlen-Sichelflügler
+Weissbinden-Zahnspinner
+Braunfleckwidderchen, Kammerjungfer
+Grasglucke, Trinkerin
+Augsburger Bär
+Italienische Schönschrecke
+Grosse Goldschrecke
+Zweifarbige Beissschrecke
+Blauflügelige Oedlandschrecke
+Buntbäuchiger Grashüpfer
+Gemeine Sichelschrecke
+Westliche Beissschrecke
+Sumpfgrille
+Blauflügelige Sandschrecke
+Östlicher Blaupfeil
+Gebänderte Heidelibelle
+Apfelbaum-Resupinatporling
+Fleckender Harzporling
+Lilagrauer Rötling
+Igel-Stachelbart
+Zimtbraune Kohlenbeere
+Gewundene Kohlenbeere
+Zimtfarbiger Dachpilz
+Krustenförmiger Stachelbart
+Blindschleiche
+Schlingnatter
+Zauneidechse
+Barrenringelnatter
+Grosse Felsenschnecke
+
+1/2
+
+SGS 790.441 - Anhang 2
+Stand: 29.10.2026
+
+Mollusken
+Mollusken
+Tagfalter und Widderchen
+Tagfalter und Widderchen
+Tagfalter und Widderchen
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+Vögel
+
+Helix pomatia
+Oxyloma elegans
+Iphiclides podalirius
+Nymphalis antiopa
+Satyrium spini
+Bubo bubo
+Columba oenas
+Corvus corax
+Dendrocoptes medius
+Dryobates minor
+Emberiza cirlus
+Emberiza citrinella
+Falco peregrinus
+Falco subbuteo
+Falco tinnunculus
+Ficedula hypoleuca
+Lanius collurio
+Linaria cannabina
+Pernis apivorus
+Phoenicurus phoenicurus
+Phylloscopus bonelli
+Phylloscopus sibilatrix
+Phylloscopus trochilus
+Picus canus
+Picus viridis
+Ptyonoprogne rupestris
+Sylvia borin
+
+Weinbergschnecke
+Schlanke Bernsteinschnecke
+Segelfalter
+Trauermantel
+Kreuzdorn-Zipfelfalter
+Uhu
+Hohltaube
+Kolkrabe
+Mittelspecht
+Kleinspecht
+Zaunammer
+Goldammer
+Wanderfalke
+Baumfalke
+Turmfalke
+Trauerschnäpper
+Neuntöter
+Bluthänfling
+Wespenbussard
+Gartenrotschwanz
+Berglaubsänger
+Waldlaubsänger
+Fitis
+Grauspecht
+Grünspecht
+Felsenschwalbe
+Gartengrasmücke
+
+Die Liste hat keinen Anspruch auf Vollständigkeit und basiert auf den zum Zeitpunkt der Unterschutzstellung im
+Gebiet vorkommenden Arten gemäss InfoSpecies.
+
+2/2
