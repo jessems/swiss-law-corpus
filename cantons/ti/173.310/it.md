@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2026-09-18"
-source: "https://www.lexfind.ch/tolv/262337/it"
+version: "2026-10-30"
+source: "https://www.lexfind.ch/tolv/262988/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.310
 Regolamento
 concernente le funzioni e le classificazioni dei dipendenti dello Stato
-dell’11 luglio 2017 (stato 18 settembre 2026)
+dell’11 luglio 2017 (stato 30 ottobre 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio 2017 (LStip),
@@ -857,13 +857,13 @@ Aiuto ortottista
 Ufficio del farmacista cantonale
 Farmacista cantonale
 Ispettore/trice farmaceutico/a
+Collaboratore/trice scientifico/a I
+Collaboratore/trice scientifico/a II
 Segretario/a II
 Assistente di farmacia
 Ufficio del veterinario cantonale
 Veterinario/a cantonale
 Veterinario/a cantonale aggiunto/a
-Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
 
 6
 
@@ -893,6 +893,8 @@ FD
 
 16
 13
+10
+9
 4
 2
 
@@ -900,10 +902,10 @@ FD
 
 16
 13
-10
-9
 
 173.310
+Collaboratore/trice scientifico/a I
+Collaboratore/trice scientifico/a II
 Segretario/a I
 Segretario/a II
 Organizzazione Sociopsichiatrica Cantonale
@@ -949,7 +951,6 @@ Docente di cultura III
 Infermiere/a insegnante assistente
 Capo servizio III
 Assistente del personale II
-Bibliotecario/a II
 Infermiere/a con specialità
 Operatore/trice sociale II
 Segretario/a I
@@ -979,6 +980,8 @@ Segretario/a II
 Laboratorista
 Custode
 
+10
+9
 5
 4
 FD
@@ -1033,7 +1036,6 @@ contratto speciale
 5
 5
 5
-5
 4
 4
 4
@@ -1065,6 +1067,7 @@ FD
 7
 
 173.310
+
 Registro cantonale dei tumori
 Responsabile registro tumori
 Collaboratore/trice scientifico/a I
@@ -1134,7 +1137,6 @@ Esattore/trice II
 Operaio/a specialista
 Ufficio degli anziani e delle cure a domicilio
 Capo ufficio III
-Capo settore I
 
 8
 
@@ -1217,9 +1219,9 @@ FD
 FD
 
 12
-10
 
 173.310
+Capo settore I
 Collaboratore/trice scientifico/a I
 Capo settore II
 Collaboratore/trice scientifico/a II
@@ -1245,6 +1247,7 @@ Governante
 Vegliatore/trice
 Personale ai servizi alberghieri
 
+10
 10
 9
 9
@@ -1357,7 +1360,6 @@ Direttore/trice Divisione della scuola
 Aggiunto/a al/alla direttore/trice I
 Capo ufficio II
 Capo ufficio III
-Responsabile di settore
 
 FD * 18
 FD
@@ -1366,11 +1368,11 @@ FD
 13
 FD
 12
-11
 
 9
 
 173.310
+Responsabile di settore
 Capo sede ufficio orientamento
 Collaboratore/trice scientifico/a I
 Economista I
@@ -1444,10 +1446,10 @@ Operatore/trice sociale I
 Docente di scuola comunale senza refezione
 Operatore/trice sociale II
 Segretario/a II
-Sezione dell’insegnamento medio
 
 10
 
+11
 10
 10
 10
@@ -1527,6 +1529,7 @@ FD
 4
 
 173.310
+Sezione dell’insegnamento medio
 Scuole medie
 Capo sezione II
 Direttore/trice SME
@@ -1543,6 +1546,7 @@ Bibliotecario/a I
 Educatore/trice (con diploma)
 Operatore/trice della differenziazione curricolare
 Docente di lingua e integrazione
+Bibliotecario/a II
 Segretario/a II
 Custode
 Sezione dell’insegnamento medio superiore
@@ -1561,7 +1565,6 @@ Bibliotecario/a I
 Capo servizio III
 Docente di lingua e integrazione
 Segretario/a I
-Bibliotecario/a II
 Segretario/a II
 Custode
 Sezione della pedagogia speciale
@@ -1600,7 +1603,6 @@ Direttore/trice di centro professionale
 Vicedirettore/trice di centro professionale con SSS
 Capo ufficio V
 Vicedirettore/trice di centro professionale
-Docente SSS con titolo accademico (BA o MA)
 
 FD
 FD
@@ -1621,6 +1623,7 @@ FD
 6
 6
 6
+5
 4
 3
 
@@ -1639,7 +1642,6 @@ FD
 6
 6
 6
-5
 5
 4
 3
@@ -1680,11 +1682,11 @@ FD
 FD
 10
 10
-10
 
 11
 
 173.310
+Docente SSS con titolo accademico (BA o MA)
 Esperto/a
 Capo settore I
 Docente SP con titolo accademico (BA o MA)
@@ -1700,7 +1702,6 @@ Ispettore/trice di formazione senza titolo
 Ispettore/trice del tirocinio (docente)
 Controllore/a di gestione
 Bibliotecario/a I
-Bibliotecario/a II
 Segretario/a II
 Custode
 Sezione della formazione industriale, agraria, artigianale e artistica
@@ -1765,6 +1766,7 @@ Consulente per l’accertamento professionale
 
 10
 10
+10
 9
 9
 9
@@ -1778,7 +1780,6 @@ Consulente per l’accertamento professionale
 secondo funzione di nomina
 6
 6
-5
 4
 3
 
@@ -3455,6 +3456,6 @@ Modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 20
 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115, 143, 237, 273, 279,
 305 e 313; BU 2022, 35, 44, 126, 139, 189, 216, 219, 231, 245, 246 e 247; BU 2023, 3, 27, 128, 193,
 259, 293, 317, 371 e 424; BU 2024, 24, 73, 126, 168, 263 e 325; BU 2025, 45, 53, 83, 160, 176 e 332;
-BU 2026, 3, 88, 129, 240 e 311.
+BU 2026, 3, 88, 129, 240, 311 e 344.
 
 23
