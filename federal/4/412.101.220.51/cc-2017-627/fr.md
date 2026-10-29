@@ -4,8 +4,8 @@ sr: "412.101.220.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/627"
 title: "Ordonnance du SEFRI du 12 octobre 2017 sur la formation professionnelle initiale de mécatronicienne d'automobiles/mécatronicien d'automobiles avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2026-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/627/20260201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-627-20260201-fr-xml-1.xml"
+version: "2026-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/627/20261030/fr/xml/fedlex-data-admin-ch-eli-cc-2017-627-20261030-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale de mécatronicienne d’automobiles/mécatronicien d’automobiles avec certificat fédéral de capacité (CFC)[^1]*
 
-du 12 octobre 2017 (État le 1<sup>er</sup> février 2026)
+du 12 octobre 2017 (État le 30 octobre 2026)
 
 | 46321 | Mécatronicienne d’automobiles CFC/ Mécatronicien d’automobiles CFC Automobil-Mechatronikerin EFZ/Automobil-Mechatroniker EFZ Meccatronica d’automobili AFC/Meccatronica d’automobili AFC |
 |---|---|
@@ -364,7 +364,7 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 <sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus l’enseignement des connaissances professionnelles, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
 
-<sup>5</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
+<sup>5</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.[^20]
 
 ###### Art. 21 Qualifications acquises hors du cadre d’une filière de formation réglementée (cas particulier)
 
@@ -386,7 +386,7 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 <sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé de «mécatronicienne d’automobiles»/«mécatronicien d’automobiles».
 
-<sup>2bis</sup> Le CFC mentionne l’orientation.[^20]
+<sup>2bis</sup> Le CFC mentionne l’orientation.[^21]
 
 <sup>3</sup>
 
@@ -398,11 +398,11 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 
 # Section 10 Développement de la qualité et organisation
 
-###### Art. 23 Commission suisse pour le développement des professions et la qualité de la formation dans les professions techniques de l’automobile[^21]
+###### Art. 23 Commission suisse pour le développement des professions et la qualité de la formation dans les professions techniques de l’automobile[^22]
 
 <sup>1</sup>
 
-La Commission suisse pour le développement des professions et la qualité de la formation dans les professions techniques de l’automobile comprend:[^22]
+La Commission suisse pour le développement des professions et la qualité de la formation dans les professions techniques de l’automobile comprend:[^23]
 
 - a. 7 à 9 représentants de l’UPSA;
 - b. au moins 1 représentant du «Verband Schweizerischer Werkstattlehrer» (VSW);
@@ -446,9 +446,9 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du 20 décembre 2006 sur la formation professionnelle initiale de mécanicien en maintenance d’automobiles avec certificat fédéral de capacité (CFC)[^23] est abrogée.
+L’ordonnance du 20 décembre 2006 sur la formation professionnelle initiale de mécanicien en maintenance d’automobiles avec certificat fédéral de capacité (CFC)[^24] est abrogée.
 
-###### Art. 26[^24] Dispositions transitoires de la modification du 7 novembre 2025 et première application de dispositions particulières
+###### Art. 26[^25] Dispositions transitoires de la modification du 7 novembre 2025 et première application de dispositions particulières
 
 <sup>1</sup> La compétence opérationnelle visées à l’art. 4, let. d, ch. 9, de la modification du 7 novembre 2025 est évaluée lors de la procédure de qualification avec examen final de mécatronicien d’automobiles CFC à partir du 1<sup>er</sup> janvier 2030.
 
@@ -481,8 +481,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 [^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 743).
 [^18]: RS 412.101.241
 [^19]: Abrogé par le ch. I de l’O du SEFRI du 7 nov. 2025, avec effet au 1er fév. 2026 (RO 2025 743).
-[^20]: Introduit par le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 743).
-[^21]: Nouvelle teneur selon ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 743).
+[^20]: Erratum de la 2e phrase du 30 oct. 2026 (RO 2026 582).
+[^21]: Introduit par le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 743).
 [^22]: Nouvelle teneur selon ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 743).
-[^23]: [RO 2007 725]
-[^24]: Nouvelle teneur selon ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 743).
+[^23]: Nouvelle teneur selon ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 743).
+[^24]: [RO 2007 725]
+[^25]: Nouvelle teneur selon ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 743).

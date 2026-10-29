@@ -4,8 +4,8 @@ sr: "412.101.220.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/627"
 title: "Ordinanza della SEFRI del 12 ottobre 2017 sulla formazione professionale di base. Meccatronica d'automobili/Meccatronico d'automobili con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2026-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/627/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2017-627-20260201-it-xml-1.xml"
+version: "2026-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/627/20261030/it/xml/fedlex-data-admin-ch-eli-cc-2017-627-20261030-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Meccatronica d’automobili/Meccatronico d’automobili <br>con attestato federale di capacità (AFC)
 
-del 12 ottobre 2017 (Stato 1° febbraio 2026)
+del 12 ottobre 2017 (Stato 30 ottobre 2026)
 
 | 46321 | Meccatronica d’automobili AFC/Meccatronico d’automobili AFC Automobil-Mechatronikerin EFZ/<br>Automobil-Mechatroniker EFZ Mécatronicienne d’automobiles CFC/<br>Mécatronicien d’automobiles CFC |
 |---|---|
@@ -360,11 +360,11 @@ Per il calcolo della nota complessiva valgono le note sottoelencate con la ponde
 
 <sup>2</sup> Qualora si debba ripetere un campo di qualificazione, esso va ripetuto interamente.
 
-<sup>3</sup> ...[^20]
+<sup>3</sup> …[^20]
 
 <sup>4</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente l’insegnamento delle conoscenze professionali, resta valida la nota conseguita in precedenza. Se si ripetono almeno due semestri di insegnamento delle conoscenze professionali, per il calcolo della nota dei luoghi di formazione fanno stato soltanto le nuove note.
 
-<sup>5</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato soltanto le nuove note.
+<sup>5</sup> Qualora si ripeta l’esame finale senza frequentare nuovamente i corsi interaziendali, resta valida la nota conseguita in precedenza. Se si ripetono gli ultimi due corsi interaziendali valutati, per il calcolo della nota dei luoghi di formazione fanno stato soltanto le nuove note.[^21]
 
 ###### Art. 21 Qualifiche acquisite al di fuori di un ciclo di formazione regolamentato (caso particolare)
 
@@ -386,7 +386,7 @@ In questo caso, per il calcolo della nota complessiva valgono le note sottoelenc
 
 <sup>2</sup> L’attestato federale di capacità conferisce il diritto di avvalersi del titolo legalmente protetto di «meccatronica d’automobili AFC»/«meccatronico d’automobili AFC».
 
-<sup>2bis</sup> L’attestato federale di capacità riporta l’indirizzo professionale.[^21]
+<sup>2bis</sup> L’attestato federale di capacità riporta l’indirizzo professionale.[^22]
 
 <sup>3</sup>
 
@@ -404,7 +404,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 
 La Commissione svizzera per lo sviluppo professionale e la qualità della formazione delle professioni tecniche dell’automobile è composta da:
 
-- a.[^22] da 7 a 9 rappresentanti dell’UPSA;
+- a.[^23] da 7 a 9 rappresentanti dell’UPSA;
 - b. almeno un rappresentante dell’Associazione svizzera maestri d’officina (*Verband Schweizerischer Werkstattlehrer - VSW*);
 - c. almeno un rappresentante dell’Associazione svizzera degli insegnanti professionali di tecnica automobilistica (ASITA – SVBA – ASETA);
 - d. un rappresentante di ciascuna delle parti sociali;
@@ -446,9 +446,9 @@ Essa svolge in particolare i seguenti compiti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 20 dicembre 2006[^23] sulla formazione professionale di base Meccatronica d’automobili/Meccatronico d’automobili con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 20 dicembre 2006[^24] sulla formazione professionale di base Meccatronica d’automobili/Meccatronico d’automobili con attestato federale di capacità (AFC) è abrogata.
 
-###### Art. 26[^24] Disposizioni transitorie della modifica del 7 novembre 2025 e prima applicazione di singole disposizioni
+###### Art. 26[^25] Disposizioni transitorie della modifica del 7 novembre 2025 e prima applicazione di singole disposizioni
 
 <sup>1</sup> La competenza operativa di cui all’articolo 4 lettera d numero 9 della modifica del 7 novembre 2025 è valutata nella procedura di qualificazione con esame finale per meccatronico d’automobili AFC a partire dal 1° gennaio 2030.
 
@@ -482,7 +482,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2018.
 [^18]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
 [^19]: RS 412.101.241
 [^20]: Abrogato dalla cifra I dell’O della SEFRI del 7 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 743).
-[^21]: Introdotto dalla cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026RU 2025 743).
-[^22]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
-[^23]: [RU 2007 725]
-[^24]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
+[^21]: La correzione del 30 ott. 2026 concerne soltanto il testo francese (RU 2026 582).
+[^22]: Introdotto dalla cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
+[^23]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).
+[^24]: [RU 2007 725]
+[^25]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 743).

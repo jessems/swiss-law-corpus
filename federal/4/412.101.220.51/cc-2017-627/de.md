@@ -4,8 +4,8 @@ sr: "412.101.220.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/627"
 title: "Verordnung des SBFI vom 12. Oktober 2017 über die berufliche Grundbildung. Automobil-Mechatronikerin/Automobil-Mechatroniker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2026-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/627/20260201/de/xml/fedlex-data-admin-ch-eli-cc-2017-627-20260201-de-xml-1.xml"
+version: "2026-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/627/20261030/de/xml/fedlex-data-admin-ch-eli-cc-2017-627-20261030-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<br>über die berufliche Grundbildung <br>Automobil-Mechatronikerin/Automobil-Mechatroniker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 12. Oktober 2017 (Stand am 1. Februar 2026)
+vom 12. Oktober 2017 (Stand am 30. Oktober 2026)
 
 | 46321 | Automobil-Mechatronikerin EFZ/Automobil-Mechatroniker EFZ Mécatronicienne d’automobiles CFC/Mécatronicien d’automobiles CFC Meccatronica d’automobili AFC/Meccatronico d’automobili AFC |
 |---|---|
@@ -364,7 +364,7 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>4</sup> Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufskenntnissen wiederholt, so wird die bisherige Note beibehalten. Wird der Unterricht in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
-<sup>5</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
+<sup>5</sup> Wird die Abschlussprüfung ohne erneuten Besuch von überbetrieblichen Kursen wiederholt, so wird die bisherige Note beibehalten. Werden die letzten zwei bewerteten überbetrieblichen Kurse wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.[^20]
 
 ###### Art. 21 Qualifikationen ausserhalb eines geregelten Bildungsganges (Spezialfall)
 
@@ -386,7 +386,7 @@ Für die Berechnung der Gesamtnote werden in diesem Fall die einzelnen Noten wie
 
 <sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Automobil-Mechatronikerin EFZ» oder «Automobil-Mechatroniker EFZ» zu führen.
 
-<sup>2bis</sup> Es führt die Fachrichtung auf.[^20]
+<sup>2bis</sup> Es führt die Fachrichtung auf.[^21]
 
 <sup>3</sup>
 
@@ -404,7 +404,7 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 
 Die Schweizerische Kommission für Berufsentwicklung und Qualität der technischen Automobilberufe setzt sich zusammen aus:
 
-- a.[^21] sieben bis neun Vertreterinnen oder Vertretern des AGVS;
+- a.[^22] sieben bis neun Vertreterinnen oder Vertretern des AGVS;
 - b. mindestens einer Vertreterin oder einem Vertreter des «Verbands Schweizerischer Werkstattlehrer» (VSW);
 - c. mindestens einer Vertreterin oder einem Vertreter der «Schweizerischen Vereinigung der Berufsschullehrer für Automobiltechnik» (SVBA – ASETA – ASITA);
 - d. je einer Vertreterin oder einem Vertreter der Sozialpartner;
@@ -446,9 +446,9 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 20. Dezember 2006[^22] über die berufliche Grundbildung Automobil-Mechatronikerin/Automobil-Mechatroniker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 20. Dezember 2006[^23] über die berufliche Grundbildung Automobil-Mechatronikerin/Automobil-Mechatroniker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
-###### Art. 26[^23] Übergangsbestimmungen zur Änderung vom 7. November 2025 und erstmalige Anwendung einzelner Bestimmungen
+###### Art. 26[^24] Übergangsbestimmungen zur Änderung vom 7. November 2025 und erstmalige Anwendung einzelner Bestimmungen
 
 <sup>1</sup> Die Handlungskompetenz nach Artikel 4 Buchstabe d Ziffer 9 der Änderung vom 7. November 2025 wird im Qualifikationsverfahren mit Abschlussprüfung für Automobil-Mechatronikerin oder -Mechatroniker EFZ erstmals ab dem 1. Januar 2030 geprüft.
 
@@ -481,7 +481,8 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^17]: SR 412.101.241
 [^18]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 743).
 [^19]: Aufgehoben durch Ziff. I der V des SBFI vom 7. Nov. 2025, mit Wirkung seit 1. Febr. 2026 (AS 2025 742).
-[^20]: Eingefügt durch Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 742).
-[^21]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 743).
-[^22]: [AS 2007 725]
-[^23]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 743).
+[^20]: Die Berichtigung vom 30. Okt. 2026 betrifft nur den französischen Text (AS 2026 582).
+[^21]: Eingefügt durch Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 742).
+[^22]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 743).
+[^23]: [AS 2007 725]
+[^24]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 743).
