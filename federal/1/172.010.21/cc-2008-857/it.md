@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Ordinanza del 5 dicembre 2008 sulla gestione immobiliare e la logistica della Confederazione (OILC)"
 short: "OILC"
 lang: "it"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2008-857-20250501-it-xml-1.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2008-857-20261101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla gestione immobiliare e<br>la logistica della Confederazione
 
 (OILC)
 
-del 5 dicembre 2008 (Stato 1° maggio 2025)
+del 5 dicembre 2008 (Stato 1° novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -104,7 +104,7 @@ Il portafoglio immobiliare dell’UFCL include tutti gli immobili della Confeder
 - a. dell’Assemblea federale nonché dei Servizi del Parlamento (art. 4 cpv. 1 lett. a);
 - b.[^15] dei Tribunali della Confederazione e del Ministero pubblico della Confederazione (art. 4 cpv. 1 lett. b);
 - c. della Confederazione all’estero;
-- d. delle commissioni extraparlamentari di cui all’articolo 57 capoverso 2 LOGA;
+- d. delle commissioni extraparlamentari di cui all’articolo 57 capoverso 2 LOGA[^16];
 - e. di altre istituzioni sulla base di convenzioni secondo gli articoli 4 e 5.
 
 <sup>2</sup>
@@ -146,13 +146,13 @@ Sono responsabili della gestione immobiliare i seguenti OCI:
 
 <sup>5</sup> Le istruzioni del Consiglio dei PF si fondano su un diagramma delle funzioni di cui all’allegato 1. In caso di divergenze l’allegato 1 è poziore agli articoli 9 e 12 della presente ordinanza.
 
-<sup>6</sup> Nella gestione finanziaria del portafoglio immobiliare del settore dei PF di proprietà della Confederazione, il Consiglio dei PF applica gli articoli 28–32, 34–39, nonché 49–52*a* dell’ordinanza del 5 aprile 2006[^16] sulle finanze della Confederazione.[^17]
+<sup>6</sup> Nella gestione finanziaria del portafoglio immobiliare del settore dei PF di proprietà della Confederazione, il Consiglio dei PF applica gli articoli 28–32, 34–39, nonché 49–52*a* dell’ordinanza del 5 aprile 2006[^17] sulle finanze della Confederazione.[^18]
 
 ###### Art. 9 Direzione della gestione immobiliare
 
 <sup>1</sup> Nella loro sfera di competenza, gli OCI sono responsabili della direzione strategica, tattica e operativa della gestione immobiliare.
 
-<sup>1bis</sup> Tengono conto in modo equilibrato, durante tutte le fasi della gestione immobiliare, delle tre dimensioni della sostenibilità, ossia della dimensione sociale, di quella economica e di quella ambientale. Ai sensi dell’articolo 27, il DFF emana istruzioni sulla gestione sostenibile degli immobili. Tali istruzioni e le corrispondenti raccomandazioni della Conferenza di coordinamento degli organi della costruzione e degli immobili dei committenti pubblici (KBOB)[^18] sono determinanti per l’attuazione della gestione sostenibile degli immobili.[^19]
+<sup>1bis</sup> Tengono conto in modo equilibrato, durante tutte le fasi della gestione immobiliare, delle tre dimensioni della sostenibilità, ossia della dimensione sociale, di quella economica e di quella ambientale. Ai sensi dell’articolo 27, il DFF emana istruzioni sulla gestione sostenibile degli immobili. Tali istruzioni e le corrispondenti raccomandazioni della Conferenza di coordinamento degli organi della costruzione e degli immobili dei committenti pubblici (KBOB)[^19] sono determinanti per l’attuazione della gestione sostenibile degli immobili.[^20]
 
 <sup>2</sup>
 
@@ -163,7 +163,7 @@ Nell’ambito della direzione strategica, essi adempiono segnatamente i seguenti
 - c. *gestione del portafoglio immobiliare:* definiscono strategie, concezioni globali, direttive e strumenti di supervisione per ottimizzare il rapporto costi-benefici del portafoglio immobiliare della Confederazione;
 - d. *trasparenza dei costi:*assicurano la trasparenza dei costi rendendo conto dei costi effettivi della Confederazione in qualità di proprietario e possessore d’immobili, come pure quale committente della costruzione, gestore ed esercente d’immobili;
 - e. *pianificazione pluriennale ed elaborazione degli obiettivi:*nel quadro di una pianificazione pluriennale continua, elaborano gli obiettivi strategici e, in sintonia con questi ultimi, definiscono annualmente gli obiettivi operativi.
-- f.[^20] *...*
+- f.[^21] …
 
 <sup>3</sup>
 
@@ -184,14 +184,14 @@ Nell’ambito della direzione tattica dei progetti gli OCI adempiono segnatament
 
 Nell’ambito della direzione operativa, gli OCI adempiono segnatamente i seguenti compiti:
 
-- a.[^21] *messa a disposizione di immobili, disinvestimento degli immobili e gestione commerciale degli edifici:*in particolare la gestione degli acquisti comprese le cooperazioni negli acquisti, la gestione dei locali e delle superfici, la contabilità relativa alle opere e agli immobili e la gestione dei contratti. L’UFCL e armasuisse tengono conto delle disposizioni relative al controllo gestionale degli acquisti dell’ordinanza del 24 ottobre 2012[^22] concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale.
+- a.[^22] *messa a disposizione di immobili, disinvestimento degli immobili e gestione commerciale degli edifici:*in particolare la gestione degli acquisti comprese le cooperazioni negli acquisti, la gestione dei locali e delle superfici, la contabilità relativa alle opere e agli immobili e la gestione dei contratti. L’UFCL e armasuisse tengono conto delle disposizioni relative al controllo gestionale degli acquisti dell’ordinanza del 24 ottobre 2012[^23] concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale.
 - b. *gestione tecnica degli edifici*: in particolare la gestione della manutenzione, la gestione tecnica aziendale, la gestione dell’energia e dei provvedimenti di sicurezza.;
 - c. *gestione dell’infrastruttura degli edifici:* in particolare l’acquisto, la prestazione, il coordinamento e la sorveglianza di tutti i servizi necessari alla gestione quotidiana degli edifici;
 - d. *studi preliminari e progettazione:*direzione delle diverse fasi relative agli studi di fattibilità, alle definizioni di progetti, alle procedure di selezione, ai progetti preliminari, ai progetti di costruzione, alle procedure d’autorizzazione e ai progetti di pubblicazione. L’ottimizzazione dei costi del ciclo di vita di un edificio dev’essere considerata in tutte le fasi di progetto;
 - e. *bando di concorso e realizzazione:*direzione delle diverse fasi relative al bando di concorso, al confronto delle offerte, all’aggiudicazione, ai progetti d’esecuzione, all’esecuzione, alla messa in servizio e alla conclusione dei lavori in considerazione dei costi del ciclo di vita di un edificio;
-- f. *utilizzazione delle risorse:* gli OCI mettono in atto una gestione delle risorse e dell’ambiente e allestiscono un rapporto periodico sull’utilizzazione delle risorse (calore, elettricità, acqua, rifiuti) per ogni superficie che richiede un consumo energetico e per ogni edificio del parco immobiliare rilevante ai fini di una valutazione affidabile, nonché sui provvedimenti pianificati. Gli OCI rendono disponibili tali informazioni alle OU interessate nell’ambito del programma RUMBA (gestione delle risorse e dell’ambiente).
+- f.[^24] *utilizzazione delle risorse:*gli OCI mettono in atto una gestione delle risorse e dell’ambiente e allestiscono un rapporto periodico sull’utilizzazione delle risorse.
 
-###### Art. 10[^23] Esigenze delle OU
+###### Art. 10[^25] Esigenze delle OU
 
 Gli OCI tengono conto in modo appropriato delle esigenze delle OU nell’ambito dei loro compiti. All’UFCL si applicano inoltre i disciplinamenti speciali di cui all’articolo 21.
 
@@ -211,7 +211,7 @@ Nel quadro dei crediti d’impegno e dei crediti a preventivo autorizzati dalle 
 - b. costituzione, modifica e soppressione di diritti di superficie e altri diritti reali limitati;
 - c. locazione e affitto di immobili o di loro parti, nonché riscossione delle pigioni e dei costi accessori corrispondenti;
 - d. locazione e affitto di immobili per l’Amministrazione federale;
-- e. conclusione di operazioni di leasing nei limiti dell’articolo 52 dell’ordinanza del 5 aprile 2006[^24] sulle finanze della Confederazione;
+- e. conclusione di operazioni di leasing nei limiti dell’articolo 52 dell’ordinanza del 5 aprile 2006[^26] sulle finanze della Confederazione;
 - f. definizione vincolante di norme in materia di costruzione, attribuzione delle superfici, sistemazione interna, gestione ed esercizio d’immobili;
 - g. utilizzazione economica e razionale dello spazio disponibile;
 - h. attribuzione vincolante di immobili e locali alle OU dopo aver consultato i dipartimenti interessati;
@@ -235,7 +235,7 @@ Fatti salvi eventuali diritti di prelazione e di ricupera, qualora un OCI intend
 
 <sup>3</sup> La vendita a Cantoni, Comuni o privati ha luogo di principio a prezzi di mercato.
 
-<sup>4</sup> Per l’acquisto e la vendita d’immobili l’Ufficio federale delle strade è equiparato agli altri OCI.[^25]
+<sup>4</sup> Per l’acquisto e la vendita d’immobili l’Ufficio federale delle strade è equiparato agli altri OCI.[^27]
 
 ###### Art. 14 Obblighi dell’UFCL
 
@@ -311,9 +311,9 @@ Esso mette a disposizione delle OU i necessari strumenti di pianificazione e di 
 
 ###### Art. 19 Diritti e obblighi delle OU nel quadro della collaborazione
 
-<sup>1</sup> Le OU dell’Amministrazione federale ai sensi degli articoli 7 e 7*a* capoverso 1 lettere a e b OLOGA[^26] devono ricevere le prestazioni complete dall’UFCL.[^27]
+<sup>1</sup> Le OU dell’Amministrazione federale ai sensi degli articoli 7 e 7*a* capoverso 1 lettere a e b OLOGA[^28] devono ricevere le prestazioni complete dall’UFCL.[^29]
 
-<sup>2</sup> Le OU dell’Amministrazione federale ai sensi dell’articolo 7*a* capoverso 1 lettere c e d OLOGA, nonché gli enti esterni incaricati di compiti amministrativi ai sensi dell’articolo 6 capoverso 3 primo periodo OLOGA e altre amministrazioni pubbliche possono ricevere le prestazioni dall’UFCL sulla base di una convenzione contrattuale.[^28]
+<sup>2</sup> Le OU dell’Amministrazione federale ai sensi dell’articolo 7*a* capoverso 1 lettere c e d OLOGA, nonché gli enti esterni incaricati di compiti amministrativi ai sensi dell’articolo 6 capoverso 3 primo periodo OLOGA e altre amministrazioni pubbliche possono ricevere le prestazioni dall’UFCL sulla base di una convenzione contrattuale.[^30]
 
 <sup>3</sup>
 
@@ -339,7 +339,7 @@ Esse informano regolarmente l’UFCL in merito:
 
 <sup>5</sup>
 
-Esse mettono annualmente a disposizione dell’UFCL i seguenti dati per l’allestimento di rapporti d’importanza superiore e di rapporti relativi al programma RUMBA:
+Esse mettono annualmente a disposizione dell’UFCL i seguenti dati per l’allestimento di rapporti d’importanza superiore:[^31]
 
 - a. effettivi del personale in considerazione dei posti a tempo pieno e a tempo parziale per immobile;
 - b. indicatori d’esercizio, per quanto la competenza dell’esercizio degli edifici sia data all’OU.
@@ -348,20 +348,20 @@ Esse mettono annualmente a disposizione dell’UFCL i seguenti dati per l’alle
 
 <sup>1</sup> Nel modello dei locatari orientato al mercato e ai costi per il settore di prestazione locazione di spazi, l’UFCL e le SG o i loro uffici corrispondenti definiscono i loro diritti e obblighi specifici in una convenzione quadro sulle prestazioni (Service Level Agreement), tenendo conto delle relative disposizioni generali contenute nella presente ordinanza.
 
-<sup>2</sup> Lo svolgimento è retto dalle direttive e raccomandazioni in materia di gestione finanziaria e contabilità dell’Amministrazione federale delle finanze[^29].
+<sup>2</sup> Lo svolgimento è retto dalle direttive e raccomandazioni in materia di gestione finanziaria e contabilità dell’Amministrazione federale delle finanze[^32].
 
 ###### Art. 21 Disciplinamenti speciali
 
 Si applicano disciplinamenti speciali:
 
-- a. per la gestione di posteggi, disciplinata nell’ordinanza del 20 maggio 1992[^30] concernente l’assegnazione di posteggi nell’Amministrazione federale;
+- a. per la gestione di posteggi, disciplinata nell’ordinanza del 20 maggio 1992[^33] concernente l’assegnazione di posteggi nell’Amministrazione federale;
 - b. per l’utilizzazione e l’esercizio di strutture per il vitto, i quali saranno disciplinati in una convenzione tra l’UFCL e l’Ufficio federale del personale;
-- c. per l’utilizzazione e l’esercizio di appartamenti di servizio, disciplinati nell’articolo 90 dell’ordinanza del 3 luglio 2001[^31] sul personale federale;
-- d.[^32] per l’utilizzazione e l’esercizio di costruzioni civili della Confederazione; l’UFCL emana istruzioni in proposito.
+- c. per l’utilizzazione e l’esercizio di appartamenti di servizio, disciplinati nell’articolo 90 dell’ordinanza del 3 luglio 2001[^34] sul personale federale;
+- d.[^35] per l’utilizzazione e l’esercizio di costruzioni civili della Confederazione; l’UFCL emana istruzioni in proposito.
 
 ## Sezione 5: Compiti speciali dell’UFCL
 
-###### Art. 22[^33] Servizi logistici per eventi
+###### Art. 22[^36] Servizi logistici per eventi
 
 L’UFCL fornisce servizi logistici di cui il Consiglio federale, i capi dei dipartimenti o il cancelliere della Confederazione, come pure altri magistrati di rango superiore della Confederazione, necessitano per realizzare eventi speciali, quali il ricevimento di Capodanno, i ricevimenti di Stato, le visite di lavoro, gli onori militari, la gita annuale del Consiglio federale e le conferenze stampa.
 
@@ -460,12 +460,12 @@ Il DFF emana, su proposta della KBOB, istruzioni nell’ambito della gestione im
 
 <sup>1</sup>
 
-Per tutti i progetti di investimento del suo OCI nel campo della gestione immobiliare, il dipartimento di cui fa parte l’OCI chiede ogni anno un credito d’impegno con i seguenti ambiti di attribuzione:[^34]
+Per tutti i progetti di investimento del suo OCI nel campo della gestione immobiliare, il dipartimento di cui fa parte l’OCI chiede ogni anno un credito d’impegno con i seguenti ambiti di attribuzione:[^37]
 
 - a. un credito d’impegno per tutti i progetti che richiedono spese per oltre 10 milioni di franchi ciascuno, con spiegazioni per ogni singolo progetto;
-- b.[^35] un credito d’impegno opportunamente articolato per tutti gli altri progetti di costruzione.
+- b.[^38] un credito d’impegno opportunamente articolato per tutti gli altri progetti di costruzione.
 
-<sup>2</sup> Il credito d’impegno è chiesto in un messaggio separato relativo agli immobili. Il credito per il settore dei PF è chiesto mediante il messaggio sul preventivo.[^36]
+<sup>2</sup> Il credito d’impegno è chiesto in un messaggio separato relativo agli immobili. Il credito per il settore dei PF è chiesto mediante il messaggio sul preventivo.[^39]
 
 <sup>3</sup> Il dipartimento di cui fa parte l’OCI chiede nel corrispondente preventivo i crediti a preventivo necessari per la realizzazione dei progetti pianificati, nonché per l’esercizio degli immobili.
 
@@ -485,28 +485,28 @@ Gli OCI allestiscono, ogni anno in modo continuo per la loro sfera di competenze
 
 # Capitolo 3: Logistica
 
-###### Art. 30[^37] Campo di applicazione
+###### Art. 30[^40] Campo di applicazione
 
-<sup>1</sup> Il presente capitolo si applica all’Amministrazione federale ai sensi degli articoli 7 e 7*a* capoverso 1 lettere a e b OLOGA[^38].
+<sup>1</sup> Il presente capitolo si applica all’Amministrazione federale ai sensi degli articoli 7 e 7*a* capoverso 1 lettere a e b OLOGA[^41].
 
 <sup>2</sup>
 
 I seguenti destinatari di prestazioni e servizi richiedenti non inclusi nel capoverso 1 possono, sulla base di convenzioni contrattuali e a prezzi che coprono i costi, ricevere dall’UFCL forniture dai suoi assortimenti nonché prestazioni editoriali:
 
 - a. le unità amministrative dell’Amministrazione federale ai sensi dell’articolo 7*a* capoverso 1 lettere c e d OLOGA;
-- b.[^39] i Tribunali della Confederazione e il Ministero pubblico della Confederazione;
+- b.[^42] i Tribunali della Confederazione e il Ministero pubblico della Confederazione;
 - c. gli enti esterni incaricati di compiti amministrativi ai sensi dell’articolo 6 capoverso 3 primo periodo OLOGA;
 - d. altre amministrazioni pubbliche.
 
 ###### Art. 31 Compiti e competenze dell’UFCL
 
-<sup>1</sup> L’UFCL costituisce per l’Amministrazione federale ai sensi degli articoli 7 e 7*a* capoverso 1 lettere a e b OLOGA[^40] il fornitore esclusivo di prestazioni in tutte le fasi del processo logistico.[^41]
+<sup>1</sup> L’UFCL costituisce per l’Amministrazione federale ai sensi degli articoli 7 e 7*a* capoverso 1 lettere a e b OLOGA[^43] il fornitore esclusivo di prestazioni in tutte le fasi del processo logistico.[^44]
 
 <sup>2</sup> Decide in merito alla produzione propria o agli acquisti, incluse le cooperazioni negli acquisti.
 
-<sup>3</sup> È un servizio centrale d’acquisto della Confederazione conformemente all’articolo 3 dell’ordinanza del 22 novembre 2006[^42] concernente l’organizzazione degli acquisti pubblici della Confederazione (Org–OAPub).
+<sup>3</sup> È un servizio centrale d’acquisto della Confederazione conformemente all’articolo 3 dell’ordinanza del 22 novembre 2006[^45] concernente l’organizzazione degli acquisti pubblici della Confederazione (Org–OAPub).
 
-<sup>4</sup> Mette a disposizione gli strumenti necessari al controllo gestionale degli acquisti.[^43]
+<sup>4</sup> Mette a disposizione gli strumenti necessari al controllo gestionale degli acquisti.[^46]
 
 <sup>5</sup> È un servizio specializzato e un organo di normalizzazione per l’equipaggiamento d’ufficio e l’arredamento dei locali nonché le pubblicazioni della Confederazione.
 
@@ -564,7 +564,7 @@ Le divergenze di opinione nel settore del portafoglio immobiliare dell’UFCL de
 
 ###### Art. 35 Gestione commerciale d’immobili (computo delle prestazioni)
 
-Nei casi di divergenze d’opinione nel settore della gestione commerciale d’immobili (computo delle prestazioni) sono applicate procedure secondo livelli gerarchici progressivi conformemente alle direttive e istruzioni relative alla gestione finanziaria e alla tenuta dei conti dell’Amministrazione federale delle finanze[^44].
+Nei casi di divergenze d’opinione nel settore della gestione commerciale d’immobili (computo delle prestazioni) sono applicate procedure secondo livelli gerarchici progressivi conformemente alle direttive e istruzioni relative alla gestione finanziaria e alla tenuta dei conti dell’Amministrazione federale delle finanze[^47].
 
 ###### Art. 36 Esercizio d’immobili
 
@@ -584,7 +584,7 @@ Per l’eliminazione di divergenze d’opinione nel settore della logistica sono
 
 - a. il capo della Divisione distribuzione, per i processi relativi all’equipaggiamento d’ufficio e alle pubblicazioni;
 - b. il capo della Divisione acquisti, per i processi relativi agli acquisti su mandato;
-- c.[^45] il capo della Divisione produzione, per i processi relativi alla produzione su mandato.
+- c.[^48] il capo della Divisione produzione, per i processi relativi alla produzione su mandato.
 
 <sup>2</sup> Nel secondo livello è competente in tutti i casi il capo del settore Logistica.
 
@@ -612,12 +612,12 @@ Rimangono salve le procedure derogatorie di conciliazione e d’arbitrato in cas
 
 L’UFCL emana istruzioni per il settore della logistica. Sono fatte salve:
 
-- a.[^46] l’ordinanza del 2 aprile 2025[^47] sulla digitalizzazione;
-- b.[^48] l’ordinanza dell’8 novembre 2023[^49]<sup></sup>sulla sicurezza delle informazioni.[^50]
+- a.[^49] l’ordinanza del 2 aprile 2025[^50] sulla digitalizzazione;
+- b.[^51] l’ordinanza dell’8 novembre 2023[^52]<sup></sup>sulla sicurezza delle informazioni.[^53]
 
 ###### Art. 42 Diritto previgente: abrogazione
 
-L’ordinanza del 14 dicembre 1998[^51] sulla gestione immobiliare e la logistica della Confederazione è abrogata.
+L’ordinanza del 14 dicembre 1998[^54] sulla gestione immobiliare e la logistica della Confederazione è abrogata.
 
 ###### Art. 43 Entrata in vigore
 
@@ -741,7 +741,7 @@ Allegato 3
 
 ## 3. Compiti dell’addetto alla logistica negli immobili utilizzati dalle OU (AL-U)
 
-L’addetto alla logistica presso gli immobili utilizzati dalle OU (AL-U) è subordinato all’AL-OU dal profilo specialistico e adempie i suoi compiti in collaborazione e d’intesa con l’AL-OUl; egli
+L’addetto alla logistica presso gli immobili utilizzati dalle OU (AL-U) è subordinato all’AL-OU dal profilo specialistico e adempie i suoi compiti in collaborazione e d’intesa con l’AL-OUl; egli:
 
 - 3.1. è l’interlocutore locale per tutti i bisogni di locali e infrastrutturali;
 - 3.2. gestisce le superfici locate presso l’UFCL o attribuite a scopo di utilizzazione (posti di lavoro) nell’immobile;
@@ -784,39 +784,42 @@ Compiti del rappresentante dell’OU nei progetti di costruzione (in caso di pro
 [^13]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
 [^14]: RS 172.010.1
 [^15]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5049).
-[^16]: RS 611.01
-[^17]: Introdotto dalla cifra I dell’O del 17 dic. 2014, in vigore dal 1° gen. 2015 (RU 2015 1).
-[^18]: www.kbob.ch > Pubblicazioni / Raccomandazioni / Modelli di contratti > Costruire in modo sostenibile
-[^19]: Introdotto dalla cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^20]: Abrogata dalla cifra I dell’O del 25 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5023).
-[^21]: Nuovo testo giusta l’art. 39 cpv. 2 dell’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale, in vigore dal 1° gen. 2013 (RU 2012 5935).
-[^22]: RS 172.056.15
-[^23]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^24]: RS 611.01
-[^25]: Introdotto dalla cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^26]: RS 172.010.1
-[^27]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^28]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^29]: www.accounting.admin.ch
-[^30]: RS 172.058.41
-[^31]: RS 172.220.111.3
-[^32]: Introdotta dalla cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^33]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^34]: Nuovo testo giusta l’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
-[^35]: Nuovo testo giusta l’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
-[^36]: Nuovo testo giusta l’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
-[^37]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^38]: RS 172.010.1
-[^39]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5049).
-[^40]: RS 172.010.1
-[^41]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^42]: [RU 2006 5613, 2007 2547, 2009 6149 cifra III n. 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2. RU 2012 5935 art. 39 cpv. 1]. Vedi ora l’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (RS 172.056.15).
-[^43]: Nuovo testo giusta la cifra III n. 1 dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4873).
-[^44]: http://intranet.accounting.admin.ch (Intranet dell’Amministrazione federale)
-[^45]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
-[^46]: Nuovo testo giusta l’all. 2 cifra II n. 2 dell’O del 2 apr. 2025 sulla digitalizzazione, in vigore dal 1° mag. 2025 (RU 2025 235).
-[^47]: RS 172.019.1
-[^48]: Nuovo testo giusta l’all. 2 cifra II n. 7 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^49]: RS 128.1
-[^50]: Nuovo testo giusta l’all. n. 6 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^51]: [RU 1999 1167; 2000 1227 all. cifra II n. 3; 2002 2047; 2003 4501 all. 2 n. 1, 5047 all. II 1; 2004 305 all. II 2; 2005 481, 2006 5613 art. 30 cpv. 2 n. 2; 2007 2819, 5957 all. 4 cifra II n. 1]
+[^16]: Questo cpv. è abrogato. Vedi dal 1° gen. 2009 gli art. 57a–57g LOGA.
+[^17]: RS 611.01
+[^18]: Introdotto dalla cifra I dell’O del 17 dic. 2014, in vigore dal 1° gen. 2015 (RU 2015 1).
+[^19]: www.k b o b .ch > Pubblicazioni / Raccomandazioni / Modelli di contratti > Costruire in modo sostenibile
+[^20]: Introdotto dalla cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^21]: Abrogata dalla cifra I dell’O del 25 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5023).
+[^22]: Nuovo testo giusta l’art. 39 cpv. 2 dell’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale, in vigore dal 1° gen. 2013 (RU 2012 5935).
+[^23]: RS 172.056.15
+[^24]: Nuovo testo giusta la cifra II dell’O del 9 set. 2026, in vigore dal 1° nov. 2026 (RU 2026 478).
+[^25]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^26]: RS 611.01
+[^27]: Introdotto dalla cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^28]: RS 172.010.1
+[^29]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^30]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^31]: Nuovo testo giusta la cifra II dell’O del 9 set. 2026, in vigore dal 1° nov. 2026 (RU 2026 478).
+[^32]: www.accounting.admin.ch
+[^33]: RS 172.058.41
+[^34]: RS 172.220.111.3
+[^35]: Introdotta dalla cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^36]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^37]: Nuovo testo giusta l’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
+[^38]: Nuovo testo giusta l’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
+[^39]: Nuovo testo giusta l’all. n. 2 dell’O del 10 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 807).
+[^40]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^41]: RS 172.010.1
+[^42]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5049).
+[^43]: RS 172.010.1
+[^44]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^45]: [RU 2006 5613, 2007 2547, 2009 6149 cifra III n. 2, 2010 3175 all. 3 n. 3, 2011 6093 all. n. 2. RU 2012 5935 art. 39 cpv. 1]. Vedi ora l’O del 24 ott. 2012 concernente l’organizzazione degli acquisti pubblici dell’Amministrazione federale (RS 172.056.15).
+[^46]: Nuovo testo giusta la cifra III n. 1 dell’O del 18 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4873).
+[^47]: http://intranet.accounting.admin.ch (Intranet dell’Amministrazione federale)
+[^48]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5023).
+[^49]: Nuovo testo giusta l’all. 2 cifra II n. 2 dell’O del 2 apr. 2025 sulla digitalizzazione, in vigore dal 1° mag. 2025 (RU 2025 235).
+[^50]: RS 172.019.1
+[^51]: Nuovo testo giusta l’all. 2 cifra II n. 7 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^52]: RS 128.1
+[^53]: Nuovo testo giusta l’all. n. 6 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^54]: [RU 1999 1167; 2000 1227 all. cifra II n. 3; 2002 2047; 2003 4501 all. 2 n. 1, 5047 all. II n. 1; 2004 305 all. II n. 2; 2005 481, 2006 5613 art. 30 cpv. 2 n. 2; 2007 2819, 5957 all. 4 cifra II n. 1]
