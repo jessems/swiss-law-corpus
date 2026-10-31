@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Ordonnance du DFI du 4 septembre 2013 sur le contrôle de la circulation des espèces de faune et de flore protégées (Ordonnance sur les contrôles CITES)"
 lang: "fr"
-version: "2026-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20260603/fr/xml/fedlex-data-admin-ch-eli-cc-2013-602-20260603-fr-xml.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20261101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-602-20261101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI<br>sur le contrôle de la circulation des espèces de faune et
 
 (Ordonnance sur les contrôles CITES)
 
-du 4 septembre 2013 (État le 3 juin 2026)
+du 4 septembre 2013 (État le 1<sup>er</sup> novembre 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -215,7 +215,7 @@ Annexe 1
 | ex 1602.9088 | préparations et conserves de crocodiles (*Crocodylia* spp.) |
 | ex 1604.1700 | préparations et conserves d’anguille européenne (*Anguilla anguilla*) |
 | ex 1604.1800 | préparations et conserves d’ailerons de: grand requin blanc (*Carcharodon carcharias*), petit requin-taupe (*Isurus paucus*)*,*requin baleine (*Rhinocodon typus*), requins marteaux (Sphyrnidae spp.), requin pèlerin (*Cetorhinus maximus*), requins-renards (*Alopias* spp.), requins-requiem (Carcharhinidae spp.), requin-taupe bleu (*Isurus oxyrinchus*) et requin-taupe commun (*Lamna nasus*) , requin-hâ (*Galeorhinus galeus*)[^40], émissoles (*Mustelus* spp.)[^41], squales-chagrins (Centrophoridae spp.)[^42], |
-| ex 1604.3100 | préparations et conserves de : caviar de toutes les espèces d’esturgeons (Acipenseriformes) |
+| ex 1604.3100 | préparations et conserves de: caviar de toutes les espèces d’esturgeons (Acipenseriformes) |
 | ex 1605.5600 | préparations et conserves de tridacnidés (Tridacnidae) |
 | ex 1605.5900 | préparations et conserves de strombes géants (Queen conch, *Strombus gigas*), Nautilidae |
 | ex 1605.6100 | préparations et conserves d’holothuries à mamelles |
@@ -320,14 +320,14 @@ Annexe 1
 | ex 1211.2000 | racines de ginseng, entières ou en parties reconnaissables, non transformées (ginseng d’Amérique [*Panax quinquefolius*] et ginseng asiatique [*Panax ginseng*] d’origine russe) |
 | ex 1211.6000 | écorce du prunier d’Afrique ou pygeum (*Prunus africana*) |
 | ex 1211.9000 | plantes et parties de plantes de: adonide de printemps (*Adonis vernalis*), agneau végétal (*Cibotium barometz*), aloès (aloé du Cap = *Aloe ferox*[sauf les produits finis emballés et prêts pour la vente au détail]; *Aloe*spp., ne concerne pas *Aloe vera* = *A. barbadensis*), bois d’agar ou bois d’aigle (*Aquilaria* spp. et *Gyrinops* spp.), cistanche des déserts (*Cistanche deserticola*), curcuma canadien (*Hydrastis**canadensis*), dionée attrape-mouche (*Dionaea muscipula*), espèces d’ifs asiatiques et leurs sous-espèces et hybrides (*Taxus chinensis*, *T. cuspidata*, *T. fuana*, *T. x media*, *T. sumatrana*; ne concerne pas l’if de l’Himalaya [*Taxus wallichiana*] ni les espèces américaines et européennes [*Taxus baccata*, *T. brevifolia*, *T. canadensis*, *T. globosa*, *T. floridana*]), igname du Delta *(Discorea deltoidea*), gaïac ou lignum vitae ou palo santo ou guaïac ou guayacol (*Guaiacum* spp., *Bulnesia sarmientoi*), nardostachide d’Inde (*Nardostachys jatamansi*), orchidées (p. ex. *Bletilla striata*, *Dendrobium* spp., *Gastrodia elata,* sauf fruits de *Vanilla* spp.), orpins (*Rhodiola* spp.), perce-neige (*Galanthus* spp.), peyote (*Lophophora williamsii*), *Picorhiza kurroa*, podophylle (*Podophyllum hexandrum*), prunier d’Afrique ou pygeum (*Prunus africana*), racine de serpent (*Rauvolfia serpentina*), reine de la nuit (*Selenicereus* = *Cereus grandiflorus*), San Pedro (*Trichocereus* = *Echinopsis*pachanoi), santal est-africain (*Osyris lanceolata*), santal rouge ou padouk (*Pterocarpus santalinus*), saussuréa (*Saussurea costus*) à l’exclusion des plantes entières et des parties de plantes sauvages |
-| ex 1301.9080 | résine d’aloès (aloès du Cap = *Aloe ferox*[sauf les produits finis emballés et prêts pour la vente au détail] ; *Aloe*spp., ne concerne pas *Aloe vera* = *A. barbadensis*), résine de gaïac (*Guaiacum* spp., *Bulnesia* *sarmientoi*), résine de gugulon (*Copmmiphora wightii*) |
+| ex 1301.9080 | résine d’aloès (aloès du Cap = *Aloe ferox*[sauf les produits finis emballés et prêts pour la vente au détail]; *Aloe*spp., ne concerne pas *Aloe vera* = *A. barbadensis*), résine de gaïac (*Guaiacum* spp., *Bulnesia* *sarmientoi*), résine de gugulon (*Copmmiphora wightii*) |
 | 2.3.2 Sèves et extraits végétaux |  |
-| ex 1302.1900 | lignum vitae d’Argentine ou palo santo (*Bulnesia sarmientoi* [sauf les produits finis emballés et prêts pour la vente au détail]), prunier d’Afrique ou pygeum (*Prunus africana*), santal est-africain (*Osyris lanceolata*), extrait de gaïac (*Guajacum* spp.), sève du cocotier du Chili (*Jubaea chilensis*), extrait de gugulon (*Commiphora wightii*), extrait de santal rouge ou padouk (*Pterocarpus**santalinus*), extrait de l’if, désigné aussi par les termes de taxol ou paclitaxel, d’espèces asiatiques et de leurs sous-espèces et hybrides (*Taxus chinensis*, *T. cuspidata*, *T. fuana*, *T. x media*; *T. sumatrana*; ne concerne pas l’if de l’Himalaya [*Taxus**wallichiana*] ni les espèces américaines et européennes [*Taxus baccata*, *T. brevifolia*, *T. canadensis*, *T. globosa*, *T. floridana*]), extrait des orpins (*Rhodiola* spp. [sauf les produits finis emballés et prêts pour la vente au détail], suc d’aloès (aloès du Cap = *Aloe ferox*[sauf les produits finis emballés et prêts pour la vente au détail] ; *Aloe* spp., ne concerne pas *Aloe vera* = *A. barbadensis*) |
+| ex 1302.1900 | lignum vitae d’Argentine ou palo santo (*Bulnesia sarmientoi* [sauf les produits finis emballés et prêts pour la vente au détail]), prunier d’Afrique ou pygeum (*Prunus africana*), santal est-africain (*Osyris lanceolata*), extrait de gaïac (*Guajacum* spp.), sève du cocotier du Chili (*Jubaea chilensis*), extrait de gugulon (*Commiphora wightii*), extrait de santal rouge ou padouk (*Pterocarpus**santalinus*), extrait de l’if, désigné aussi par les termes de taxol ou paclitaxel, d’espèces asiatiques et de leurs sous-espèces et hybrides (*Taxus chinensis*, *T. cuspidata*, *T. fuana*, *T. x media*; *T. sumatrana*; ne concerne pas l’if de l’Himalaya [*Taxus**wallichiana*] ni les espèces américaines et européennes [*Taxus baccata*, *T. brevifolia*, *T. canadensis*, *T. globosa*, *T. floridana*]), extrait des orpins (*Rhodiola* spp. [sauf les produits finis emballés et prêts pour la vente au détail], suc d’aloès (aloès du Cap = *Aloe ferox*[sauf les produits finis emballés et prêts pour la vente au détail]; *Aloe* spp., ne concerne pas *Aloe vera* = *A. barbadensis*) |
 | 2.3.3 Cire de candelilla |  |
 | ex 1521.1091; 1521.1092 | *Euphorbia antisyphilitica* (sauf les produits finis emballés et prêts pour la vente au détail) |
 | 2.3.4 Huiles essentielles et résinoïdes |  |
 | ex 3301.2900;<br>3302.1000–9000 | huiles essentielles d’espèces CITES |
-| ex 3304.3000; 3304.9900; 3307.9000 | produits de beauté ou préparations cosmétiques avec des extraits de plante (Orchidaceae [à l’exception des produits finis, emballés et prêts pour la vente au détail de cosmétiques, contenant des parties et produits issus de la reproduction artificielle, des espèces d’orchidées suivantes : *Bletilla striata*, *Cycnoches cooperi, Gastrodia elata, Phalaenopsis amabilis* ou *P. lobbii*]) |
+| ex 3304.3000; 3304.9900; 3307.9000 | produits de beauté ou préparations cosmétiques avec des extraits de plante (Orchidaceae [à l’exception des produits finis, emballés et prêts pour la vente au détail de cosmétiques, contenant des parties et produits issus de la reproduction artificielle, des espèces d’orchidées suivantes: *Bletilla striata*, *Cycnoches cooperi, Gastrodia elata, Phalaenopsis amabilis* ou *P. lobbii*]) |
 | 2.4 Bois et articles en bois |  |
 | 2.4.1 Sciures, déchets de bois |  |
 | ex 4401.3100–4900 | bois d’agar ou bois d’aigle (*Aquilaria* spp., *Gyrinops* spp.), gaïac ou lignum vitae ou palo santo (*Guaiacum* spp., *Bulnesia sarmientoi*), santal est-africain (*Osyris lanceolata*), santal rouge ou padouk (*Pterocarpus santalinus*) |
@@ -486,68 +486,60 @@ Annexe 3
 | Pays | Animal, plante, produit | Notification <sup>a</sup> |
 |---|---|---|
 | Afghanistan | Suspension de tout commerce | N<sup>o</sup> 2013/018 (17 mai 2013) |
-| Bangladesh | *Aves*spp. inscrits aux annexes I à III CITES à des fins commerciales | N<sup>o</sup> 2023/129 (23 novembre 2023) |
-| Belize | Myrmecophila tibicinis | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-| Bénin | Chamaeleo gracilis | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-|  | Chamaeleo senegalensis | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-|  | Klinixys homeana | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-|  | Pandinus imperator | N<sup>o</sup> 2026/004 (8 janvier 2026) |
+| Bangladesh | *Aves*spp. inscrits aux annexes I à III CITES à des fins commerciales | N<sup>o</sup> 2023/129 (23 nov. 2023) |
+| Belize | Myrmecophila tibicinis | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+| Bénin | *Centrochelys sulcata*: spécimens élevés en captivité | N<sup>o</sup> 2025/135 (12 déc. 2025) |
+|  | Chamaeleo gracilis | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+|  | Chamaeleo senegalensis | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+|  | Klinixys homeana | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+|  | Pandinus imperator | N<sup>o</sup> 2026/004 (8 janv. 2026) |
 | Cameroun | Pterocarpus erinaceus | N<sup>o</sup> 2022/045 (8 juin 2022) |
 | Comores | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2025/061 (2 mai 2025) |
-| Djibouti | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2011/010 (19 janvier 2011) |
-|  | Suspension de tout commerce | N<sup>o</sup> 2018/015 (30 janvier 2018) |
-| Dominique | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2024/030 (2 février 2024) |
-| Équateur | Alopias spp. | N<sup>o</sup> 2024/043 (11 mars 2024) |
-|  | Carcharhinus falciformis | N<sup>o</sup> 2024/043 (11 mars 2024) |
-|  | Carcharhinus longimanus | N<sup>o</sup> 2024/043 (11 mars 2024) |
-|  | Carcharodon carcharias | N<sup>o</sup> 2024/043 (11 mars 2024) |
-|  | Cetorhinus maximus | N<sup>o</sup> 2024/043 (11 mars 2024) |
-|  | Isurus oxyrinchus | N<sup>o</sup> 2024/043 (11 mars 2024) |
-|  | Isurus paucus | N<sup>o</sup> 2024/043 (11 mars 2024) |
-|  | Mobula spp. | N<sup>o</sup> 2024/043 (11 mars 2024) |
-|  | Sphyrna lewini | N<sup>o</sup> 2024/043 (11 mars 2024) |
-|  | Sphyrna mokarran | N<sup>o</sup> 2024/043 (11 mars 2024) |
-|  | Sphyrna zygaena | N<sup>o</sup> 2024/043 (11 mars 2024) |
-|  | Rhincodon typus | N<sup>o</sup> 2024/043 (11 mars 2024) |
+| Djibouti | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2011/010 (19 janv. 2011) |
+|  | Suspension de tout commerce | N<sup>o</sup> 2018/015 (30 janv. 2018) |
+| Dominique | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2024/030 (2 fév. 2024) |
+| Équateur | Alopias spp. | N<sup>o</sup> 2025/038 (20 mars 2025) |
+|  | Carcharhinus falciformis | N<sup>o</sup> 2025/038 (20 mars 2025) |
+|  | Isurus spp. | N<sup>o</sup> 2025/038 (20 mars 2025) |
 | Gambie | Pterocarpus erinaceus | N<sup>o</sup> 2022/045 (8 juin 2022) |
-| Ghana | Chamaeleo gracilis | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-|  | Chamaeleo senegalensis | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-|  | Pandinus imperator | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-| Grenade | Strombus gigas | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-|  | suspencion de tout commerce | N<sup>o</sup> 2016/022 (16 mars 2016) |
-| Guinée | Hippocampus algiricus | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-|  | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2023/128 (23 novembre 2023) |
+| Ghana | Chamaeleo gracilis | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+|  | Chamaeleo senegalensis | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+|  | Pandinus imperator | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+| Grenade | Strombus gigas | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+|  | Suspension de tout commerce | N<sup>o</sup> 2016/022 (16 mars 2016) |
+| Guinée | Hippocampus algiricus | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+|  | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2023/128 (23 nov. 2023) |
 | Guinée-Bissau | Pterocarpus erinaceus | N° 2022/045 (8 juin 2022) |
-| Guinée équatoriale | Prunus africana | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-| Haïti <br>(État non contractant) | Strombus gigas | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-| Îles Salomon | Corucia zebrata | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-|  | Ornithoptera priamus (autrefois O. urvillianus) | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-|  | Ornithoptera victoriae | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-| Laos | Dendrobium nobile | N<sup>o</sup> 2026/004 (8 janvier 2026) |
+| Guinée équatoriale | Prunus africana | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+| Haïti (État non contractant) | Strombus gigas | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+| Îles Salomon | Corucia zebrata | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+|  | Ornithoptera priamus (autrefois O. urvillianus) | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+|  | Ornithoptera victoriae | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+| Laos | Dendrobium nobile | N<sup>o</sup> 2026/004 (8 janv. 2026) |
 |  | toutes les importations, exportations et réexportations commerciales de *Fauna* spp. | N<sup>o</sup> 2025/032 (13 mars 2025) |
-| Libéria | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2018/012 (22 janvier 2018) |
-| Libye | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2024/031 (2 février 2024) |
-| Madagascar | Coracopsis vasa | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-|  | Furcifer labordi | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-|  | Phelsuma borai, P. gouldi, P. hoeschi et P. ravenala | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-| Mali | Pterocarpus erinaceus | N° 2022/045 (8 juin 2022) |
-|  | Uromastyx dispar | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-|  | Uromastyx geyri | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-| Mozambique | Cordylus tropidosternum | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-|  | Smaug mossambicus | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-| Niger | Chamaeleo africanus | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-| Nigéria | Pterocarpus erinaceus | N<sup>o</sup> 2018/084 (1<sup>er</sup> novembre 2018) |
-| Oman | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2024/032 (2 février 2024) |
+| Libéria | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2018/012 (22 janv. 2018) |
+| Libye | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2024/031 (2 fév. 2024) |
+| Madagascar | Coracopsis vasa | N<sup>o</sup> 2025/031 (13 mars 2025) |
+|  | Furcifer labordi | N<sup>o</sup> 2025/031 (13 mars 2025) |
+|  | Phelsuma borai, P. gouldi, P. hoeschi et P. ravenala | N<sup>o</sup> 2025/031 (13 mars 2025) |
+| Mali | *Centrochelys sulcata*: spécimens élevés en captivité | N<sup>o</sup> 2025/135 (12 déc. 2025) |
+|  | *Pterocarpus erinaceus*: à l’exception d’un volume de 4096 m<sup>3</sup> | N° 2026/093 (24 juin 2026) |
+|  | Uromastyx dispar | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+|  | Uromastyx geyri | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+| Mozambique | Cordylus tropidosternum | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+|  | Smaug mossambicus | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+| Niger | Chamaeleo africanus | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+| Nigéria | Pterocarpus erinaceus | N<sup>o</sup> 2018/084 (1<sup>er</sup> nov. 2018) |
 | République centrafricaine | Pterocarpus erinaceus | N<sup>o</sup> 2022/045 (8 juin 2022) |
-| République démocratique du Congo | Manis spp. | N<sup>o</sup> 2018/082 (1<sup>er</sup> novembre 2018) |
-|  | Poicephalus fuscicollis (autrefois Poicephalus robustus) | N<sup>o</sup> 2026/004 (8 janvier 2026) |
+| République démocratique du Congo | Manis spp. | N<sup>o</sup> 2018/082 (1<sup>er</sup> nov. 2018) |
+|  | Poicephalus fuscicollis (autrefois Poicephalus robustus) | N<sup>o</sup> 2026/004 (8 janv. 2026) |
 |  | Psittacus erithacus | N° 2022/017 (18 mars 2022) |
 | Sao Tomé-et-Principe | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2022/038 (17 mai 2022) |
-| Sénégal | Hippocampus algiricus | N<sup>o</sup> 2026/004 (8 janvier 2026) |
-| Somalie | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2019/035 (4 juillet 2019) |
-| Tanzanie | Balearica regulorum | N<sup>o</sup> 2026/004 (8 janvier 2026) |
+| Sénégal | Hippocampus algiricus | N<sup>o</sup> 2026/004 (8 janv. 2026) |
+| Somalie | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2019/035 (4 juil. 2019) |
+| Tanzanie | Balearica regulorum | N<sup>o</sup> 2026/004 (8 janv. 2026) |
 | Tchad | Pterocarpus erinaceus | N<sup>o</sup> 2022/045 (8 juin 2022) |
-| Togo | Poicephalus fuscicollis (autrefois P. robustus) | N<sup>o</sup> 2026/004 (8 janvier 2026) |
+| Togo | Poicephalus fuscicollis (autrefois P. robustus) | N<sup>o</sup> 2026/004 (8 janv. 2026) |
 |  | Pterocarpus erinaceus | N<sup>o</sup> 2022/045 (8 juin 2022) |
 | <sup>a</sup> Les notifications peuvent être consultées sur le site internet du Secrétariat CITES: www.cites.org > Français > Documents > Notifications aux Parties. |  |  |
 

@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Verordnung des EDI vom 4. September 2013 über die Kontrolle des Verkehrs mit Tieren und Pflanzen geschützter Arten (CITES-Kontrollverordnung)"
 lang: "de"
-version: "2026-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20260603/de/xml/fedlex-data-admin-ch-eli-cc-2013-602-20260603-de-xml.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2013-602-20261101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI<br>über die Kontrolle des Verkehrs mit Tieren und Pflanzen g
 
 (CITES-Kontrollverordnung)
 
-vom 4. September 2013 (Stand am 3. Juni 2026)
+vom 4. September 2013 (Stand am 1. November 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -505,7 +505,8 @@ Anhang 3
 | Äquatorialguinea | Prunus africana | Nr. 2026/004 (8. Jan. 2026) |
 | Bangladesch | *Aves* spp. nach den Anhängen I–III CITES zu kommerziellen Zwecken | Nr. 2023/129 (23. Nov. 2023) |
 | Belize | Myrmecophila tibicinis | Nr. 2026/004 (8. Jan. 2026) |
-| Benin | Chamaeleo gracilis | Nr. 2026/004 (8. Jan. 2026) |
+| Benin | *Centrochelys sulcata*: in Gefangenschaft gezüchtete Exemplare | Nr. 2025/135 (12. Dez. 2025) |
+|  | Chamaeleo gracilis | Nr. 2026/004 (8. Jan. 2026) |
 |  | Chamaeleo senegalensis | Nr. 2026/004 (8. Jan. 2026) |
 |  | Klinixys homeana | Nr. 2026/004 (8. Jan. 2026) |
 |  | Pandinus imperator | Nr. 2026/004 (8. Jan. 2026) |
@@ -515,18 +516,9 @@ Anhang 3
 | Dominica | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2024/030 (2. Febr. 2024) |
 | Dschibuti | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2011/010 (19. Jan. 2011) |
 |  | Gesamter Handel | Nr. 2018/015 (30. Jan. 2018) |
-| Ecuador | Alopias spp. | Nr. 2024/043 (11. März 2024) |
-|  | Carcharhinus falciformis | Nr. 2024/043 (11. März 2024) |
-|  | Carcharhinus longimanus | Nr. 2024/043 (11. März 2024) |
-|  | Carcharodon carcharias | Nr. 2024/043 (11. März 2024) |
-|  | Cetorhinus maximus | Nr. 2024/043 (11. März 2024) |
-|  | Isurus oxyrinchus | Nr. 2024/043 (11. März 2024) |
-|  | Isurus paucus | Nr. 2024/043 (11. März 2024) |
-|  | Mobula spp. | Nr. 2024/043 (11. März 2024) |
-|  | Sphyrna lewini | Nr. 2024/043 (11. März 2024) |
-|  | Sphyrna mokarran | Nr. 2024/043 (11. März 2024) |
-|  | Sphyrna zygaena | Nr. 2024/043 (11. März 2024) |
-|  | Rhincodon typus | Nr. 2024/043 (11. März 2024) |
+| Ecuador | Alopias spp. | Nr. 2025/038 (20. März 2025) |
+|  | Carcharhinus falciformis | Nr. 2025/038 (20. März 2025) |
+|  | Isurus spp. | Nr. 2025/038 (20. März 2025) |
 | Gambia | Pterocarpus erinaceus | Nr. 2022/045 (8. Juni 2022) |
 | Ghana | Chamaeleo gracilis | Nr. 2026/004 (8. Jan. 2026) |
 |  | Chamaeleo senegalensis | Nr. 2026/004 (8. Jan. 2026) |
@@ -536,24 +528,24 @@ Anhang 3
 | Guinea | Hippocampus algiricus | Nr. 2026/004 (8. Jan. 2026) |
 |  | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2023/128 (23. Nov. 2023) |
 | Guinea-Bissau | Pterocarpus erinaceus | Nr. 2022/045 (8. Juni 2022) |
-| Haiti <br>(Nicht-Vertragsstaat) | Strombus gigas | Nr. 2026/004 (8. Jan. 2026) |
+| Haiti (Nicht‑Vertragsstaat) | Strombus gigas | Nr. 2026/004 (8. Jan. 2026) |
 | Kamerun | Pterocarpus erinaceus | Nr. 2022/045 (8. Juni 2022) |
 | Komoren | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2025/061 (2. Mai 2025) |
 | Laos | Dendrobium nobile | Nr. 2026/004 (8. Jan. 2026) |
 |  | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren von *Fauna* spp. | Nr. 2025/032 (13. März 2025) |
 | Liberia | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2018/012 (22. Jan. 2018) |
 | Libyen | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2024/031 (2. Febr. 2024) |
-| Madagaskar | Coracopsis vasa | Nr. 2026/004 (8. Jan. 2026) |
-|  | Furcifer labordi | Nr. 2026/004 (8. Jan. 2026) |
-|  | Phelsuma borai, P. gouldi, P. hoeschi, P. ravenala | Nr. 2026/004 (8. Jan. 2026) |
-| Mali | Uromastyx dispar | Nr. 2026/004 (8. Jan. 2026) |
+| Madagaskar | Coracopsis vasa | Nr. 2025/031 (13. März 2025) |
+|  | Furcifer labordi | Nr. 2025/031 (13. März 2025) |
+|  | Phelsuma borai, P. gouldi, P. hoeschi, P. ravenala | Nr. 2025/031 (13. März 2025) |
+| Mali | *Centrochelys sulcata*: in Gefangenschaft gezüchtete Exemplare | Nr. 2025/135 (12. Dez. 2025) |
+|  | *Pterocarpus erinaceus*: mit Ausnahme einer Menge von 4096 m<sup>3</sup> | Nr. 2026/093 (24. Juni 2026) |
+|  | Uromastyx dispar | Nr. 2026/004 (8. Jan. 2026) |
 |  | Uromastyx geyri | Nr. 2026/004 (8. Jan. 2026) |
-|  | Pterocarpus erinaceus | Nr. 2022/045 (8. Juni 2022) |
-| Mosambik | Smaug mossambicus | Nr. 2026/004 (8. Jan. 2026) |
-|  | Cordylus tropidosternum | Nr. 2026/004 (8. Jan. 2026) |
+| Mosambik | Cordylus tropidosternum | Nr. 2026/004 (8. Jan. 2026) |
+|  | Smaug mossambicus | Nr. 2026/004 (8. Jan. 2026) |
 | Niger | Chamaeleo africanus | Nr. 2026/004 (8. Jan. 2026) |
 | Nigeria | Pterocarpus erinaceus | Nr. 2018/084 (1. Nov. 2018) |
-| Oman | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2024/032 (2. Febr. 2024) |
 | Salomoninseln | Corucia zebrata | Nr. 2026/004 (8. Jan. 2026) |
 |  | Ornithoptera priamus (vormals O. urvillianus) | Nr. 2026/004 (8. Jan. 2026) |
 |  | Ornithoptera victoriae | Nr. 2026/004 (8. Jan. 2026) |
