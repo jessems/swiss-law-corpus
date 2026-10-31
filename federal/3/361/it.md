@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
 title: "Legge federale del 13 giugno 2008 sui sistemi d'informazione di polizia della Confederazione (LSIP)"
 short: "LSIP"
 lang: "it"
-version: "2026-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2008-698-20261001-it-xml-1.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2008-698-20261101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sui sistemi d’informazione di polizia<br>della Confederazion
 
 (LSIP)
 
-del 13 giugno 2008 (Stato 1° ottobre 2026)
+del 13 giugno 2008 (Stato 1° novembre 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -170,17 +170,18 @@ Fedpol gestisce una rete di sistemi d’informazione; la rete comprende:
 Hanno accesso a questi dati mediante procedura di richiamo:[^29]
 
 - a.[^30] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
+- a<sup>bis</sup>.[^31] l’unità nazionale incaricata del trattamento dei dati dei passeggeri aerei (unità d’informazione sui passeggeri, UIP; art. 1 cpv. 1 lett. a della legge del 21 marzo 2025[^32] sui dati dei passeggeri aerei), per verificare le corrispondenze nel singolo caso;
 - b. il Ministero pubblico della Confederazione;
 - c. le autorità di polizia e di perseguimento penale dei Cantoni;
-- d.[^31] fedpol e il Servizio delle attività informative della Confederazione (SIC)[^32], per elaborare analisi e per pronunciare o revocare misure di allontanamento nei confronti di stranieri che minacciano la sicurezza interna o esterna della Svizzera;
-- e.[^33] fedpol, per trattare domande di autorizzazione, per verificare autorizzazioni e per trattare segnalazioni di eventi sospetti secondo la legge federale del 25 settembre 2020[^34] sui precursori di sostanze esplodenti (LPre);
-- f.[^35] l’Ufficio federale della dogana e della sicurezza dei confini (UDSC), nell’ambito dei suoi compiti di natura doganale e non doganale, per l’adempimento di compiti di sicurezza nell’area di confine volti a proteggere la popolazione e a salvaguardare la sicurezza.
+- d.[^33] fedpol e il Servizio delle attività informative della Confederazione (SIC)[^34], per elaborare analisi e per pronunciare o revocare misure di allontanamento nei confronti di stranieri che minacciano la sicurezza interna o esterna della Svizzera;
+- e.[^35] fedpol, per trattare domande di autorizzazione, per verificare autorizzazioni e per trattare segnalazioni di eventi sospetti secondo la legge federale del 25 settembre 2020[^36] sui precursori di sostanze esplodenti (LPre);
+- f.[^37] l’Ufficio federale della dogana e della sicurezza dei confini (UDSC), nell’ambito dei suoi compiti di natura doganale e non doganale, per l’adempimento di compiti di sicurezza nell’area di confine volti a proteggere la popolazione e a salvaguardare la sicurezza.
 
 <sup>5</sup> L’accesso ai dati concernenti un determinato procedimento penale può essere limitato per decisione del Ministero pubblico della Confederazione.
 
 ###### Art. 11 Sistema di trattamento dei dati relativi ai reati federali
 
-<sup>1</sup> Fedpol gestisce il sistema di trattamento dei dati relativi ai reati federali. Il sistema contiene dati raccolti dalla PGF nell’ambito dei suoi compiti d’informazione e di coordinamento al di fuori di un procedimento penale, previsti dalla legge federale del 7 ottobre 1994[^36] sugli Uffici centrali di polizia giudiziaria della Confederazione e dagli accordi internazionali di cooperazione di polizia.
+<sup>1</sup> Fedpol gestisce il sistema di trattamento dei dati relativi ai reati federali. Il sistema contiene dati raccolti dalla PGF nell’ambito dei suoi compiti d’informazione e di coordinamento al di fuori di un procedimento penale, previsti dalla legge federale del 7 ottobre 1994[^38] sugli Uffici centrali di polizia giudiziaria della Confederazione e dagli accordi internazionali di cooperazione di polizia.
 
 <sup>2</sup>
 
@@ -199,12 +200,13 @@ Il sistema contiene dati relativi a persone e organizzazioni sospettate di parte
 
 Hanno accesso a questi dati mediante procedura di richiamo:
 
-- a.[^37] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
-- b. l’Ufficio centrale nazionale Interpol Berna, l’Ufficio SIRENE, il centro nazionale di contatto con Europol e l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^38] sull’assistenza internazionale in materia penale;
+- a.[^39] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
+- b. l’Ufficio centrale nazionale Interpol Berna, l’Ufficio SIRENE, il centro nazionale di contatto con Europol e l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^40] sull’assistenza internazionale in materia penale;
+- b<sup>bis</sup>.[^41] l’UIP, per verificare le corrispondenze nel singolo caso;
 - c. i servizi di polizia dei Cantoni e i servizi della Confederazione designati dal Consiglio federale che, nell’ambito dei loro compiti legali, collaborano con la PGF;
-- d.[^39] fedpol e il SIC, per elaborare analisi e per pronunciare o revocare misure di allontanamento nei confronti di stranieri che minacciano la sicurezza interna o esterna della Svizzera;
-- e.[^40] fedpol, per trattare domande di autorizzazione, per verificare autorizzazioni e per trattare segnalazioni di eventi sospetti secondo la LPre[^41].
-- f[^42]. l’UDSC, nell’ambito dei suoi compiti di natura doganale e non doganale, per l’adempimento di compiti di sicurezza nell’area di confine volti a proteggere la popolazione e a salvaguardare la sicurezza interna.
+- d.[^42] fedpol e il SIC, per elaborare analisi e per pronunciare o revocare misure di allontanamento nei confronti di stranieri che minacciano la sicurezza interna o esterna della Svizzera;
+- e.[^43] fedpol, per trattare domande di autorizzazione, per verificare autorizzazioni e per trattare segnalazioni di eventi sospetti secondo la LPre[^44].
+- f[^45]. l’UDSC, nell’ambito dei suoi compiti di natura doganale e non doganale, per l’adempimento di compiti di sicurezza nell’area di confine volti a proteggere la popolazione e a salvaguardare la sicurezza interna.
 
 <sup>6</sup>
 
@@ -233,7 +235,7 @@ Fedpol gestisce il sistema di trattamento dei dati relativi alla cooperazione di
 Il sistema contiene:
 
 - a. dati trasmessi ad altre autorità di polizia e di perseguimento penale nell’ambito di Interpol, di Schengen e di Europol nonché nell’ambito di altri canali della cooperazione di polizia;
-- b. dati trattati nell’ambito del coordinamento di indagini nazionali e internazionali ai sensi dell’articolo 2 lettera b della legge federale del 7 ottobre 1994[^43] sugli Uffici centrali di polizia giudiziaria della Confederazione.
+- b. dati trattati nell’ambito del coordinamento di indagini nazionali e internazionali ai sensi dell’articolo 2 lettera b della legge federale del 7 ottobre 1994[^46] sugli Uffici centrali di polizia giudiziaria della Confederazione.
 
 <sup>3</sup>
 
@@ -251,11 +253,12 @@ Il sistema contiene dati su persone segnalate a fedpol:
 
 Hanno accesso a questi dati mediante procedura di richiamo:
 
-- a.[^44] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
-- b. l’Ufficio centrale nazionale Interpol Berna, l’Ufficio SIRENE, il centro nazionale di contatto con Europol e l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^45] sull’assistenza internazionale in materia penale;
+- a.[^47] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
+- b. l’Ufficio centrale nazionale Interpol Berna, l’Ufficio SIRENE, il centro nazionale di contatto con Europol e l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^48] sull’assistenza internazionale in materia penale;
+- b<sup>bis</sup>.[^49] l’UIP, per verificare le corrispondenze nel singolo caso;
 - c. i servizi di polizia dei Cantoni e i servizi della Confederazione designati dal Consiglio federale che, nell’ambito dei loro compiti, collaborano con la PGF;
-- d.[^46] fedpol, per trattare domande di autorizzazione, per verificare autorizzazioni e per trattare segnalazioni di eventi sospetti secondo la LPre[^47];
-- e[^48]. l’UDSC, nell’ambito dei suoi compiti di natura doganale e non doganale, per l’adempimento di compiti di sicurezza nell’area di confine volti a proteggere la popolazione e a salvaguardare la sicurezza interna.
+- d.[^50] fedpol, per trattare domande di autorizzazione, per verificare autorizzazioni e per trattare segnalazioni di eventi sospetti secondo la LPre[^51];
+- e[^52]. l’UDSC, nell’ambito dei suoi compiti di natura doganale e non doganale, per l’adempimento di compiti di sicurezza nell’area di confine volti a proteggere la popolazione e a salvaguardare la sicurezza interna.
 
 ###### Art. 13 Sistema di sostegno alle indagini dei Cantoni nei settori di loro competenza in materia di perseguimento penale
 
@@ -271,19 +274,19 @@ Hanno accesso a questi dati mediante procedura di richiamo:
 
 <sup>1</sup> Fedpol gestisce il sistema d’informazione per l’identificazione di persone nell’ambito di procedimenti penali e di ricerche di persone scomparse. Il sistema contiene dati relativi alle persone oggetto di una segnalazione (identità, motivo della segnalazione, informazioni concernenti il reato) e i dati relativi alle tracce rilevate sul luogo di un reato.
 
-<sup>2</sup> I profili del DNA e gli altri dati segnaletici (impronte digitali e palmari, tracce rilevate sui luoghi dei reati, fotografie e connotati) sono trattati in sistemi separati, disciplinati rispettivamente dalla legge del 20 giugno 2003[^49] sui profili del DNA e dall’articolo 354 del Codice penale (CP)[^50].[^51] I profili del DNA e i dati segnaletici sono collegati agli altri dati di cui al capoverso 1 mediante un numero di controllo. Soltanto fedpol è autorizzato a effettuare il collegamento fra il numero di controllo e gli altri dati.
+<sup>2</sup> I profili del DNA e gli altri dati segnaletici (impronte digitali e palmari, tracce rilevate sui luoghi dei reati, fotografie e connotati) sono trattati in sistemi separati, disciplinati rispettivamente dalla legge del 20 giugno 2003[^53] sui profili del DNA e dall’articolo 354 del Codice penale (CP)[^54].[^55] I profili del DNA e i dati segnaletici sono collegati agli altri dati di cui al capoverso 1 mediante un numero di controllo. Soltanto fedpol è autorizzato a effettuare il collegamento fra il numero di controllo e gli altri dati.
 
 <sup>3</sup>
 
 Il trattamento dei dati nel sistema d’informazione è riservato al personale di fedpol specializzato in materia d’identificazione. Hanno accesso a questi dati mediante procedura di richiamo:
 
-- a.[^52] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
-- b. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^53] sull’assistenza internazionale in materia penale;
+- a.[^56] la Polizia giudiziaria federale, le divisioni Interventi e ricerche, nonché Cooperazione operativa di polizia in seno alla divisione principale Cooperazione internazionale di polizia e la sezione Sistemi di polizia in seno alla divisione principale Servizi;
+- b. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^57] sull’assistenza internazionale in materia penale;
 - c. il servizio incaricato della gestione del sistema di ricerca informatizzato di polizia, per verificare l’identità delle persone oggetto di una ricerca.
 
-# Sezione 3: Sistema di ricerca informatizzato di polizia[^54]
+# Sezione 3: Sistema di ricerca informatizzato di polizia[^58]
 
-###### Art. 15[^55] …[^56]
+###### Art. 15[^59] …[^60]
 
 <sup>1</sup>
 
@@ -297,19 +300,19 @@ Fedpol gestisce, in collaborazione con i Cantoni, un sistema di ricerca informat
   - 2. prevenire il rapimento internazionale di minori, previo ordine di un’autorità giudiziaria o dell’autorità di protezione dei minori e degli adulti,
   - 3. trattenere adulti capaci di discernimento per garantirne l’incolumità, previo consenso dell’interessato o previo ordine delle autorità cantonali di polizia;
 - d. individuare il luogo di dimora di persone scomparse e trattenerle o prenderle in custodia;
-- e. eseguire misure di allontanamento e misure coercitive nei confronti di stranieri secondo l’articolo 121 capoverso 2 della Costituzione federale (Cost.), l’articolo 66*a* o 66*a*<sup>bis</sup> CP[^57] o l’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^58] (CPM), la LStrI[^59] e la legge del 26 giugno 1998[^60] sull’asilo (LAsi);
+- e. eseguire misure di allontanamento e misure coercitive nei confronti di stranieri secondo l’articolo 121 capoverso 2 della Costituzione federale (Cost.), l’articolo 66*a* o 66*a*<sup>bis</sup> CP[^61] o l’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^62] (CPM), la LStrI[^63] e la legge del 26 giugno 1998[^64] sull’asilo (LAsi);
 - f. confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il sistema di ricerca informatizzato di polizia, conformemente all’articolo 104*a* capoverso 4 LStrI;
 - g. comunicare divieti di far uso di licenze di condurre straniere non valide in Svizzera;
-- g<sup>bis</sup>. eseguire misure di polizia atte a prevenire attività terroristiche ai sensi della sezione 5 della legge federale del 21 marzo 1997[^61] sulle misure per la salvaguardia della sicurezza interna (LMSI);
+- g<sup>bis</sup>. eseguire misure di polizia atte a prevenire attività terroristiche ai sensi della sezione 5 della legge federale del 21 marzo 1997[^65] sulle misure per la salvaguardia della sicurezza interna (LMSI);
 - h. individuare il luogo di dimora di conducenti di veicoli a motore sprovvisti di un’assicurazione di responsabilità civile;
 - i. ricercare veicoli, aeromobili e natanti, inclusi i motori e altre parti identificabili, nonché container, documenti ufficiali, targhe di immatricolazione o altri oggetti;
 - j. segnalare le persone nei confronti delle quali è stato pronunciato un divieto di recarsi in un Paese determinato ai sensi dell’articolo 24*c* LMSI;
-- j<sup>bis</sup>. procedere alla sorveglianza discreta o al controllo mirato di persone, veicoli, natanti, aeromobili e container conformemente all’articolo 3*b* della legge federale del 7 ottobre 1994[^62] sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati o alle disposizioni del diritto cantonale al fine di avviare un procedimento penale o prevenire minacce per la pubblica sicurezza o per la sicurezza interna o esterna;
+- j<sup>bis</sup>. procedere alla sorveglianza discreta o al controllo mirato di persone, veicoli, natanti, aeromobili e container conformemente all’articolo 3*b* della legge federale del 7 ottobre 1994[^66] sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati o alle disposizioni del diritto cantonale al fine di avviare un procedimento penale o prevenire minacce per la pubblica sicurezza o per la sicurezza interna o esterna;
 - k. raccogliere e scambiare informazioni mediante sorveglianza discreta, controllo di indagine o controllo mirato di persone, veicoli o altri oggetti allo scopo di avviare un procedimento penale, eseguire una pena, prevenire minacce per la pubblica sicurezza o salvaguardare la sicurezza interna o esterna;
-- k<sup>bis</sup>.[^63] raccogliere e scambiare informazioni sul presunto coinvolgimento di cittadini di Paesi terzi in reati di terrorismo o altri reati gravi di cui all’allegato 4;
+- k<sup>bis</sup>.[^67] raccogliere e scambiare informazioni sul presunto coinvolgimento di cittadini di Paesi terzi in reati di terrorismo o altri reati gravi di cui all’allegato 4;
 - l. controllare le persone in esecuzione di pena o di misura che hanno commesso uno dei reati di cui all’articolo 64 capoverso 1 CP;
-- m. individuare il luogo di dimora di persone che devono prestare servizio civile o di persone astrette al lavoro conformemente all’articolo 80*b* capoverso 1 lettera g della legge federale del 6 ottobre 1995[^64] sul servizio civile sostitutivo;
-- n.[^65] esaminare le domande di autorizzazioni ai viaggi ETIAS ed elaborare l’elenco di controllo ETIAS secondo l’articolo 108*a* capoverso 2 LStrI.
+- m. individuare il luogo di dimora di persone che devono prestare servizio civile o di persone astrette al lavoro conformemente all’articolo 80*b* capoverso 1 lettera g della legge federale del 6 ottobre 1995[^68] sul servizio civile sostitutivo;
+- n.[^69] esaminare le domande di autorizzazioni ai viaggi ETIAS ed elaborare l’elenco di controllo ETIAS secondo l’articolo 108*a* capoverso 2 LStrI.
 
 <sup>2</sup> Il sistema informatizzato contiene i dati che permettono di identificare le persone e gli oggetti ricercati, i dati segnaletici e i dati relativi alle circostanze della ricerca, alle misure da adottare in caso di ritrovamento, alle autorità competenti, ai terzi implicati (testimoni, danneggiati, rappresentanti legali, detentori, persona che ha trovato l’oggetto) e ai reati non chiariti.
 
@@ -320,45 +323,46 @@ Le seguenti autorità possono diffondere segnalazioni per mezzo del sistema info
 - a. fedpol, per l’adempimento dei compiti secondo il capoverso 1;
 - b. la Commissione federale delle case da gioco, per l’adempimento dei compiti secondo il capoverso 1 lettere a e i;
 - c. il Ministero pubblico della Confederazione, per l’adempimento dei compiti secondo il capoverso 1 lettera a;
-- d. l’Autorità centrale in materia di rapimento internazionale di minori secondo la Convenzione del 25 ottobre 1980[^66] sugli aspetti civili del rapimento internazionale di minori, per l’adempimento dei compiti secondo il capoverso 1 lettera d;
+- d. l’Autorità centrale in materia di rapimento internazionale di minori secondo la Convenzione del 25 ottobre 1980[^70] sugli aspetti civili del rapimento internazionale di minori, per l’adempimento dei compiti secondo il capoverso 1 lettera d;
 - e. le autorità competenti per l’esecuzione dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM, per l’adempimento dei compiti di cui al capoverso 1 lettera e;
-- f. l’Ufficio federale di giustizia, nell’ambito dell’applicazione dalla legge federale del 20 marzo 1981[^67] sull’assistenza internazionale in materia penale, per l’adempimento dei compiti secondo il capoverso 1 lettere a e i;
+- f. l’Ufficio federale di giustizia, nell’ambito dell’applicazione dalla legge federale del 20 marzo 1981[^71] sull’assistenza internazionale in materia penale, per l’adempimento dei compiti secondo il capoverso 1 lettere a e i;
 - g. la SEM, per l’adempimento dei compiti secondo il capoverso 1 lettere e ed f;
 - h. la Direzione generale delle dogane, per l’adempimento dei compiti secondo il capoverso 1 lettere a e i;
 - i. le autorità della giustizia militare, per l’adempimento dei compiti secondo il capoverso 1 lettera a;
-- j.[^68] le autorità cantonali di polizia, per l’adempimento dei compiti secondo il capoverso 1 lettere a–k e l–n;
+- j.[^72] le autorità cantonali di polizia, per l’adempimento dei compiti secondo il capoverso 1 lettere a–k e l–n;
 - k. le altre autorità civili cantonali designate dal Consiglio federale mediante ordinanza, per l’adempimento dei compiti secondo il capoverso 1 lettere c, d, g, h e i;
-- l.[^69] fedpol, in qualità di autorità penale amministrativa, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
-- m.[^70] il SIC, per l’adempimento dei compiti secondo il capoverso 1 lettera k.
+- l.[^73] fedpol, in qualità di autorità penale amministrativa, per l’adempimento dei compiti secondo il capoverso 1 lettere a e g;
+- m.[^74] il SIC, per l’adempimento dei compiti secondo il capoverso 1 lettera k.
 
 <sup>4</sup>
 
 Nell’adempimento dei loro compiti, le autorità e i servizi seguenti possono consultare i dati del sistema informatizzato mediante procedura di richiamo:
 
 - a. le autorità menzionate nel capoverso 3;
+- a<sup>bis</sup>.[^75] l’UIP, per il confronto automatico e la verifica delle corrispondenze nel singolo caso;
 - b. il Corpo delle guardie di confine e gli uffici doganali;
 - c. le rappresentanze svizzere all’estero e la sezione Protezione consolare del Dipartimento federale degli affari esteri (DFAE);
 - d. la Segreteria generale di Interpol e gli Uffici centrali nazionali di Interpol di altri Stati, per quanto concerne la ricerca di veicoli e di oggetti, esclusi i dati relativi alle persone;
 - e. gli uffici della circolazione stradale e della navigazione, per quanto concerne i veicoli, i natanti nonché i relativi documenti e le targhe di immatricolazione;
-- f.[^71] …
+- f.[^76] …
 - g. la Segreteria di Stato dell’economia e le autorità cantonali e comunali competenti in materia di migrazione e di mercato del lavoro, per verificare se uno straniero è iscritto nel sistema informatizzato;
-- h. le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 2001[^72] sui documenti d’identità, per accertare se esistono eventuali motivi per rifiutare il rilascio di documenti d’identità;
-- i. il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli secondo la legge federale del 25 settembre 2015[^73] sulle attività informative (LAIn);
+- h. le autorità di rilascio di cui all’articolo 4 della legge del 22 giugno 2001[^77] sui documenti d’identità, per accertare se esistono eventuali motivi per rifiutare il rilascio di documenti d’identità;
+- i. il SIC, per la ricerca del luogo di dimora di persone e per la ricerca di veicoli secondo la legge federale del 25 settembre 2015[^78] sulle attività informative (LAIn);
 - j. l’Ufficio federale dell’aviazione civile, per quanto concerne gli aeromobili, inclusi i relativi documenti, motori e altre parti identificabili;
-- k.[^74] fedpol, per trattare domande di autorizzazione, per verificare autorizzazioni e per trattare segnalazioni di eventi sospetti secondo la LPre[^75];
-- k<sup>bis</sup>.[^76]
+- k.[^79] fedpol, per trattare domande di autorizzazione, per verificare autorizzazioni e per trattare segnalazioni di eventi sospetti secondo la LPre[^80];
+- k<sup>bis</sup>.[^81]
   la SEM nonché le autorità cantonali e comunali di migrazione:
   - 1. per la verifica delle condizioni per l’entrata e il soggiorno in Svizzera,
-  - 2. per le procedure concernenti l’acquisizione o la perdita della cittadinanza nel quadro della legge del 20 giugno 2014[^77] sulla cittadinanza (LCit);
-- k<sup>ter</sup>.[^78] la SEM, nell’ambito dell’adempimento dei suoi compiti in veste di unità nazionale ETIAS;
-- l.[^79] la polizia dei trasporti;
-- m.[^80] le altre autorità giudiziarie e amministrative designate dal Consiglio federale mediante ordinanza.
+  - 2. per le procedure concernenti l’acquisizione o la perdita della cittadinanza nel quadro della legge del 20 giugno 2014[^82] sulla cittadinanza (LCit);
+- k<sup>ter</sup>.[^83] la SEM, nell’ambito dell’adempimento dei suoi compiti in veste di unità nazionale ETIAS;
+- l.[^84] la polizia dei trasporti;
+- m.[^85] le altre autorità giudiziarie e amministrative designate dal Consiglio federale mediante ordinanza.
 
 <sup>5</sup> Il sistema di ricerca informatizzato di persone e oggetti può essere collegato con altri sistemi d’informazione per consentire agli utenti menzionati nel capoverso 4 di consultare gli altri sistemi d’informazione con un’unica interrogazione, sempre che essi dispongano dei necessari diritti d’accesso.
 
-# Sezione 3a: Sistemi d’informazione Schengen/Dublino[^81]
+# Sezione 3a: Sistemi d’informazione Schengen/Dublino[^86]
 
-###### Art. 16[^82] Parte nazionale del Sistema d’informazione Schengen
+###### Art. 16[^87] Parte nazionale del Sistema d’informazione Schengen
 
 <sup>1</sup> Fedpol gestisce il N-SIS, avvalendosi della collaborazione di altre autorità federali e cantonali. Il N-SIS è un sistema informatizzato di elaborazione dei dati per memorizzare segnalazioni internazionali.
 
@@ -367,32 +371,33 @@ Nell’adempimento dei loro compiti, le autorità e i servizi seguenti possono c
 Il N-SIS serve a sostenere gli uffici federali e cantonali nell’adempimento dei compiti seguenti:
 
 - a. arrestare una persona o, se ciò non è possibile, individuarne il luogo di dimora per un’inchiesta penale, eseguire una pena oppure una misura o procedere all’estradizione;
-- b.[^83] ordinare e controllare i divieti d’entrata nei confronti di persone che non sono cittadini di uno Stato vincolato da uno degli accordi di associazione alla normativa di Schengen di cui all’allegato 3;
-- c.[^84] ordinare, eseguire e controllare le misure di allontanamento e di respingimento secondo l’articolo 121 capoverso 2 Cost., l’articolo 66*a* o 66*a*<sup>bis</sup> CP[^85] o l’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^86], la LStrI[^87] o la LAsi[^88] nei confronti di persone che non sono cittadini di uno Stato vincolato da un accordo di associazione alla normativa di Schengen secondo l’allegato 3;
+- b.[^88] ordinare e controllare i divieti d’entrata nei confronti di persone che non sono cittadini di uno Stato vincolato da uno degli accordi di associazione alla normativa di Schengen di cui all’allegato 3;
+- c.[^89] ordinare, eseguire e controllare le misure di allontanamento e di respingimento secondo l’articolo 121 capoverso 2 Cost., l’articolo 66*a* o 66*a*<sup>bis</sup> CP[^90] o l’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^91], la LStrI[^92] o la LAsi[^93] nei confronti di persone che non sono cittadini di uno Stato vincolato da un accordo di associazione alla normativa di Schengen secondo l’allegato 3;
 - d. individuare il luogo di dimora di persone scomparse;
 - e. trattenere e prendere in custodia una persona per garantirne l’incolumità, per applicarle una misura di protezione dei minori o degli adulti, per ricoverarla a scopo di assistenza o per prevenire minacce;
 - f. individuare il domicilio o il luogo di dimora di testimoni nonché di persone accusate o imputate nell’ambito di un procedimento penale o condannate alla conclusione dello stesso;
 - g. raccogliere e scambiare informazioni mediante sorveglianza discreta, controllo di indagine o controllo mirato di persone, veicoli o altri oggetti allo scopo di avviare un procedimento penale, eseguire una pena, prevenire minacce per la pubblica sicurezza o salvaguardare la sicurezza interna o esterna;
-- g<sup>bis</sup>.[^89] raccogliere e scambiare informazioni sul presunto coinvolgimento di cittadini di Paesi terzi in reati di terrorismo o altri reati gravi di cui all’allegato 4;
+- g<sup>bis</sup>.[^94] raccogliere e scambiare informazioni sul presunto coinvolgimento di cittadini di Paesi terzi in reati di terrorismo o altri reati gravi di cui all’allegato 4;
 - h. ricercare veicoli, aeromobili e natanti, inclusi i motori e altre parti identificabili, nonché container, documenti ufficiali, targhe di immatricolazione o altri oggetti;
 - i. verificare se i veicoli, gli aeromobili e i natanti, inclusi i motori, presentati o sottoposti alla registrazione possono essere immatricolati;
-- j.[^90] prevenire l’uso abusivo di sostanze che possono essere utilizzate per fabbricare sostanze esplodenti;
-- j<sup>bis</sup>.[^91] verificare se vi sono aspetti da considerare nel quadro del rilascio di autorizzazioni relative ad armi da fuoco secondo la legge del 20 giugno 1997[^92] sulle armi (LArm) e la legge federale del 13 dicembre 1996[^93] sul materiale bellico (LMB);
+- j.[^95] prevenire l’uso abusivo di sostanze che possono essere utilizzate per fabbricare sostanze esplodenti;
+- j<sup>bis</sup>.[^96] verificare se vi sono aspetti da considerare nel quadro del rilascio di autorizzazioni relative ad armi da fuoco secondo la legge del 20 giugno 1997[^97] sulle armi (LArm) e la legge federale del 13 dicembre 1996[^98] sul materiale bellico (LMB);
 - k. confrontare in modo sistematico i dati del sistema d’informazione sui passeggeri con il N‑SIS, conformemente all’articolo 104*a* capoverso 4 LStrI;
+- k<sup>bis</sup>.[^99] confrontare automaticamente i dati dei passeggeri aerei e verificare le corrispondenze nel singolo caso;
 - l. verificare le condizioni di entrata e di soggiorno dei cittadini di Stati terzi in Svizzera e prendere le decisioni del caso;
 - m. identificare i cittadini di Stati terzi che sono entrati o soggiornano illegalmente in Svizzera;
 - n. identificare i richiedenti l’asilo;
-- o.[^94] controllare le frontiere secondo il regolamento (UE) 2016/399 (codice frontiere Schengen)[^95];
-- p. verificare le domande di visto e prendere le decisioni del caso secondo il regolamento (CE) n. 810/2009 (codice dei visti)[^96];
-- q. svolgere la procedura per l’acquisizione o la perdita della cittadinanza nel quadro della LCit[^97];
+- o.[^100] controllare le frontiere secondo il regolamento (UE) 2016/399 (codice frontiere Schengen)[^101];
+- p. verificare le domande di visto e prendere le decisioni del caso secondo il regolamento (CE) n. 810/2009 (codice dei visti)[^102];
+- q. svolgere la procedura per l’acquisizione o la perdita della cittadinanza nel quadro della LCit[^103];
 - r. procedere a controlli doganali sul territorio svizzero;
-- s.[^98] esaminare le domande di autorizzazioni ai viaggi ETIAS ed elaborare l’elenco di controllo ETIAS secondo l’articolo 108*a* capoverso 2 LStrI.
+- s.[^104] esaminare le domande di autorizzazioni ai viaggi ETIAS ed elaborare l’elenco di controllo ETIAS secondo l’articolo 108*a* capoverso 2 LStrI.
 
 <sup>3</sup> Il sistema contiene i dati di cui all’articolo 15 capoverso 2. A fini identificativi può contenere anche profili del DNA di persone scomparse.
 
 <sup>4</sup>
 
-I seguenti uffici possono comunicare segnalazioni da diffondere nel N-SIS per svolgere i compiti di cui al capoverso 2 lettere a–g e h–s:[^99]
+I seguenti uffici possono comunicare segnalazioni da diffondere nel N-SIS per svolgere i compiti di cui al capoverso 2 lettere a–g e h–s:[^105]
 
 - a. fedpol;
 - b. il Ministero pubblico della Confederazione;
@@ -405,7 +410,7 @@ I seguenti uffici possono comunicare segnalazioni da diffondere nel N-SIS per sv
 - i. le autorità della giustizia militare;
 - j. le altre autorità cantonali designate dal Consiglio federale tramite ordinanza che svolgono compiti di cui al capoverso 2 lettere d ed e.
 
-<sup>4bis</sup> Fedpol è responsabile della ricezione e dell’esame delle proposte di Europol secondo l’articolo 37 *bis* del regolamento (UE) 2018/1862[^100] nonché della registrazione delle segnalazioni di cui al capoverso 2 lettera g<sup>bis</sup> del presente articolo.[^101]
+<sup>4bis</sup> Fedpol è responsabile della ricezione e dell’esame delle proposte di Europol secondo l’articolo 37 *bis* del regolamento (UE) 2018/1862[^106] nonché della registrazione delle segnalazioni di cui al capoverso 2 lettera g<sup>bis</sup> del presente articolo.[^107]
 
 <sup>5</sup>
 
@@ -424,17 +429,17 @@ I seguenti uffici possono accedere, per mezzo di una procedura di richiamo, ai d
   - 1. verificare le condizioni di entrata e di soggiorno in Svizzera dei cittadini di Stati terzi e prendere le decisioni del caso,
   - 2. svolgere la procedura per l’acquisizione o la perdita della cittadinanza nel quadro della LCit;
 - g. la SEM e le autorità cantonali di migrazione e di polizia, per identificare i richiedenti l’asilo e i cittadini di Stati terzi che sono entrati o soggiornano illegalmente in Svizzera;
-- g<sup>bis</sup>.[^102] la SEM, nell’ambito dell’adempimento dei suoi compiti in veste di unità nazionale ETIAS;
+- g<sup>bis</sup>.[^108] la SEM, nell’ambito dell’adempimento dei suoi compiti in veste di unità nazionale ETIAS;
 - h. le autorità che pronunciano ed eseguono le misure di allontanamento e di respingimento secondo l’articolo 121 capoverso 2 Cost., l’articolo 66*a* o 66*a*<sup>bis</sup> CP o l’articolo 49*a* o 49*a*<sup>bis</sup> CPM, la LStrI o la LAsi;
 - i. fedpol, la SECO e gli uffici cantonali competenti per il rilascio di autorizzazioni relative alle armi da fuoco secondo la LArm e la LMB;
 - j. l’Ufficio federale dell’aviazione civile;
 - k. gli uffici della circolazione stradale e della navigazione.
 
-<sup>6</sup> …[^103]
+<sup>6</sup> …[^109]
 
 <sup>7</sup> I dati del N-SIS possono essere richiamati tramite un’interfaccia in comune utilizzando altri sistemi d’informazione, nella misura in cui gli utenti dispongano delle pertinenti autorizzazioni.
 
-<sup>8</sup> Per quanto necessario, i dati contenuti nel sistema di ricerca informatizzato di polizia, nel sistema automatizzato d’identificazione delle impronte digitali di cui all’articolo 354 CP e nel sistema d’informazione centrale sulla migrazione di cui all’articolo 1 della legge federale del 20 giugno 2003[^104] sul sistema d’informazione per il settore degli stranieri e dell’asilo possono essere trasferiti nel N-SIS per via informatizzata.
+<sup>8</sup> Per quanto necessario, i dati contenuti nel sistema di ricerca informatizzato di polizia, nel sistema automatizzato d’identificazione delle impronte digitali di cui all’articolo 354 CP e nel sistema d’informazione centrale sulla migrazione di cui all’articolo 1 della legge federale del 20 giugno 2003[^110] sul sistema d’informazione per il settore degli stranieri e dell’asilo possono essere trasferiti nel N-SIS per via informatizzata.
 
 <sup>9</sup>
 
@@ -452,13 +457,13 @@ Basandosi sugli Accordi di associazione alla normativa di Schengen, il Consiglio
   - 3. la comunicazione a posteriori non richiede mezzi sproporzionati;
 - g. la responsabilità degli organi federali e cantonali in materia di protezione dei dati.
 
-<sup>10</sup> Per quanto attiene ai diritti di cui al capoverso 9 lettere e ed f, sono fatti salvi l’articolo 8 della presente legge e gli articoli 63–66 LAIn[^105].
+<sup>10</sup> Per quanto attiene ai diritti di cui al capoverso 9 lettere e ed f, sono fatti salvi l’articolo 8 della presente legge e gli articoli 63–66 LAIn[^111].
 
-###### Art. 16a[^106] Servizio comune di confronto biometrico
+###### Art. 16a[^112] Servizio comune di confronto biometrico
 
 <sup>1</sup>
 
-Il servizio comune di confronto biometrico (sBMS) previsto dai regolamenti (UE) 2019/817[^107] e (UE) 2019/818[^108] contiene elementi relativi alle caratteristiche biometriche (template biometrici) ottenuti dai dati biometrici registrati nei seguenti sistemi d’informazione Schengen/Dublino:[^109]
+Il servizio comune di confronto biometrico (sBMS) previsto dai regolamenti (UE) 2019/817[^113] e (UE) 2019/818[^114] contiene elementi relativi alle caratteristiche biometriche (template biometrici) ottenuti dai dati biometrici registrati nei seguenti sistemi d’informazione Schengen/Dublino:[^115]
 
 - a. il Sistema d’informazione Schengen (SIS);
 - b. il sistema di ingressi e uscite (EES);
@@ -469,11 +474,11 @@ Il servizio comune di confronto biometrico (sBMS) previsto dai regolamenti (UE) 
 
 <sup>3</sup> Permette la consultazione trasversale dei sistemi d’informazione di cui al capoverso 1 sulla base di dati biometrici.
 
-<sup>4</sup> Se dal confronto dei dati biometrici dei sistemi di cui al capoverso 1 risulta un riscontro positivo, il servizio di fedpol responsabile per il trattamento di dati biometrici può verificarlo manualmente per confermarne l’esattezza.[^110]
+<sup>4</sup> Se dal confronto dei dati biometrici dei sistemi di cui al capoverso 1 risulta un riscontro positivo, il servizio di fedpol responsabile per il trattamento di dati biometrici può verificarlo manualmente per confermarne l’esattezza.[^116]
 
-###### Art. 16b[^111] Portale di ricerca europeo
+###### Art. 16b[^117] Portale di ricerca europeo
 
-<sup>1</sup> Il portale di ricerca europeo (ESP) previsto dai regolamenti (UE) 2019/817[^112] e (UE) 2019/818[^113] permette la consultazione trasversale del SIS, dell’EES, dell’ETIAS, del C‑VIS, dell’archivio comune di dati di identità (CIR) e dell’Eurodac di cui agli articoli 103*b*, 109*a*, 109*k*e 110*a* della legge federale del 16 dicembre 2005[^114] sugli stranieri e la loro integrazione (LStrI), delle banche dati di Interpol sui documenti di viaggio rubati e smarriti (ASF-SLTD) e sui documenti di viaggio associati a segnalazioni (TDAWN) nonché dei dati Europol.
+<sup>1</sup> Il portale di ricerca europeo (ESP) previsto dai regolamenti (UE) 2019/817[^118] e (UE) 2019/818[^119] permette la consultazione trasversale del SIS, dell’EES, dell’ETIAS, del C‑VIS, dell’archivio comune di dati di identità (CIR) e dell’Eurodac di cui agli articoli 103*b*, 109*a*, 109*k*e 110*a* della legge federale del 16 dicembre 2005[^120] sugli stranieri e la loro integrazione (LStrI), delle banche dati di Interpol sui documenti di viaggio rubati e smarriti (ASF-SLTD) e sui documenti di viaggio associati a segnalazioni (TDAWN) nonché dei dati Europol.
 
 <sup>2</sup> Le autorità che hanno accesso ad almeno uno dei sistemi d’informazione di cui al capoverso 1 possono accedere, mediante procedura di richiamo, all’ESP.
 
@@ -481,9 +486,9 @@ Il servizio comune di confronto biometrico (sBMS) previsto dai regolamenti (UE) 
 
 <sup>4</sup> Le autorità possono visualizzare soltanto i dati provenienti dai sistemi d’informazione di cui al capoverso 1 cui sono autorizzate ad accedere nonché il tipo di collegamento tra i dati secondo gli articoli 30–33 dei regolamenti (UE) 2019/817 e (UE) 2019/818.
 
-###### Art. 16c[^115] Rilevatore di identità multiple
+###### Art. 16c[^121] Rilevatore di identità multiple
 
-<sup>1</sup> Il rilevatore di identità multiple (MID) previsto dai regolamenti (UE) 2019/817[^116] e (EU) 2019/818[^117] serve a svolgere le verifiche di identità e a contrastare la frode di identità.
+<sup>1</sup> Il rilevatore di identità multiple (MID) previsto dai regolamenti (UE) 2019/817[^122] e (EU) 2019/818[^123] serve a svolgere le verifiche di identità e a contrastare la frode di identità.
 
 <sup>2</sup> Se sono registrati o aggiornati dati nel SIS, nell’EES, nell’ETIAS, nel C-VIS o nell’Eurodac, viene automaticamente avviata una procedura di rilevazione delle identità multiple nel CIR e nel SIS.
 
@@ -496,25 +501,25 @@ Tale procedura di rilevazione consiste nel confrontare i seguenti dati con i dat
 
 <sup>4</sup> Se tra i dati è presente un collegamento secondo gli articoli 30–33 dei regolamenti (UE) 2019/817 e (UE) 2019/818, nel MID viene creato e registrato un fascicolo di conferma dell’identità secondo l’articolo 34 di tali regolamenti.
 
-###### Art. 16d[^118] Verifica manuale delle identità diverse nel MID
+###### Art. 16d[^124] Verifica manuale delle identità diverse nel MID
 
-<sup>1</sup> Le autorità di cui all’articolo 110*c* capoverso 1 LStrI[^119] possono accedere ai dati registrati nel MID ai fini della verifica manuale delle identità diverse.
+<sup>1</sup> Le autorità di cui all’articolo 110*c* capoverso 1 LStrI[^125] possono accedere ai dati registrati nel MID ai fini della verifica manuale delle identità diverse.
 
 <sup>2</sup> La verifica manuale delle identità diverse compete all’autorità che ha registrato o aggiornato i dati nei sistemi d’informazione Schengen/Dublino di cui all’articolo 2 lettera b. In caso di collegamenti con segnalazioni nel SIS riguardanti il settore di polizia, è competente l’Ufficio SIRENE.
 
-<sup>3</sup> La verifica manuale delle identità diverse è eseguita conformemente all’articolo 29 dei regolamenti (UE) 2019/817[^120] e (UE) 2019/818[^121].
+<sup>3</sup> La verifica manuale delle identità diverse è eseguita conformemente all’articolo 29 dei regolamenti (UE) 2019/817[^126] e (UE) 2019/818[^127].
 
 <sup>4</sup> Se nell’ambito di una verifica manuale si accerta l’esistenza di un’identità multipla illecita o che una persona è registrata in più sistemi d’informazione Schengen/ Dublino, la procedura è retta rispettivamente dagli articoli 32 e 33 dei regolamenti (UE) 2019/817 e (UE) 2019/818.
 
-###### Art. 16e[^122] Comunicazione di dati dell’sBMS, del CIR e del MID
+###### Art. 16e[^128] Comunicazione di dati dell’sBMS, del CIR e del MID
 
-La comunicazione di dati dell’sBMS, del CIR e del MID è retta dall’articolo 50 dei regolamenti (UE) 2019/817[^123] e (UE) 2019/818[^124].
+La comunicazione di dati dell’sBMS, del CIR e del MID è retta dall’articolo 50 dei regolamenti (UE) 2019/817[^129] e (UE) 2019/818[^130].
 
-###### Art 16f[^125] Responsabilità per il trattamento di dati nell’sBMS, nel CIR e nel MID
+###### Art 16f[^131] Responsabilità per il trattamento di dati nell’sBMS, nel CIR e nel MID
 
-La responsabilità per il trattamento di dati nell’sBMS, nel CIR e nel MID è retta dall’articolo 40 dei regolamenti (UE) 2019/817[^126] e (UE) 2019/818[^127].
+La responsabilità per il trattamento di dati nell’sBMS, nel CIR e nel MID è retta dall’articolo 40 dei regolamenti (UE) 2019/817[^132] e (UE) 2019/818[^133].
 
-# Sezione 3b: Altri sistemi d’informazione di polizia[^128]
+# Sezione 3b: Altri sistemi d’informazione di polizia[^134]
 
 ###### Art. 17 Registro nazionale di polizia
 
@@ -541,24 +546,25 @@ Il registro contiene le seguenti informazioni:
 
 <sup>4</sup>
 
-Hanno accesso a questi dati mediante procedura di richiamo:[^129]
+Hanno accesso a questi dati mediante procedura di richiamo:[^135]
 
 - a. la PGF;
+- a<sup>bis</sup>.[^136] l’UIP, per la verifica delle corrispondenze nel singolo caso;
 - b. il Ministero pubblico della Confederazione e le autorità cantonali di perseguimento penale;
 - c. il SIC;
 - d. il Servizio federale di sicurezza;
 - e. l’Ufficio di comunicazione in materia di riciclaggio di denaro;
 - f. le autorità cantonali di polizia;
 - g. il servizio incaricato della gestione del sistema di ricerca informatizzato di polizia;
-- h. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^130] sull’assistenza internazionale in materia penale;
+- h. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^137] sull’assistenza internazionale in materia penale;
 - i. il Corpo delle guardie di confine e i servizi antifrode doganale;
 - j. la sicurezza militare;
 - k. le autorità della giustizia militare;
-- l.[^131] i servizi specializzati competenti per l’esecuzione dei controlli di sicurezza rela-tivi alle persone secondo l’articolo 31 capoverso 2 della legge del 18 dicembre 2020 sulla sicurezza delle informazioni, ai fini della valutazione del rischio per la sicurezza nel quadro di un controllo di sicurezza relativo alle persone, di una verifica dell’affidabilità o di una valutazione del potenziale di violenza;
-- m.[^132] fedpol, per trattare domande di autorizzazione, per verificare autorizzazioni e per trattare segnalazioni di eventi sospetti secondo la LPre[^133];
-- n.[^134] la SEM per l’adempimento dei compiti conferitile dagli articoli 5 capoverso 1 lettera c, 98*c*e 99 LStrI[^135] nonché dagli articoli 5*a*, 26 capoverso 2 e 53 lettera b della legge del 26 giugno 1998[^136] sull’asilo;
-- o.[^137] la SEM, nell’ambito dell’adempimento dei suoi compiti in veste di unità nazionale ETIAS;
-- p.[^138] il Dipartimento federale delle finanze, per l’adempimento dei compiti conferitigli dagli articoli 35–39 della legge del 26 settembre 2025[^139] sulla trasparenza delle persone giuridiche.
+- l.[^138] i servizi specializzati competenti per l’esecuzione dei controlli di sicurezza rela-tivi alle persone secondo l’articolo 31 capoverso 2 della legge del 18 dicembre 2020 sulla sicurezza delle informazioni, ai fini della valutazione del rischio per la sicurezza nel quadro di un controllo di sicurezza relativo alle persone, di una verifica dell’affidabilità o di una valutazione del potenziale di violenza;
+- m.[^139] fedpol, per trattare domande di autorizzazione, per verificare autorizzazioni e per trattare segnalazioni di eventi sospetti secondo la LPre[^140];
+- n.[^141] la SEM per l’adempimento dei compiti conferitile dagli articoli 5 capoverso 1 lettera c, 98*c*e 99 LStrI[^142] nonché dagli articoli 5*a*, 26 capoverso 2 e 53 lettera b della legge del 26 giugno 1998[^143] sull’asilo;
+- o.[^144] la SEM, nell’ambito dell’adempimento dei suoi compiti in veste di unità nazionale ETIAS;
+- p.[^145] il Dipartimento federale delle finanze, per l’adempimento dei compiti conferitigli dagli articoli 35–39 della legge del 26 settembre 2025[^146] sulla trasparenza delle persone giuridiche.
 
 <sup>5</sup> Il Consiglio federale può limitare l’accesso al registro da parte degli utenti menzionati nel capoverso 4. La limitazione può concernere sia la quantità dei dati di cui al capoverso 3, sia i sistemi di cui al capoverso 1.
 
@@ -573,7 +579,7 @@ Le autorità cantonali decidono autonomamente se collegare il proprio sistema al
 - a. i criteri stabiliti dalla Confederazione per il genere di reati da inserire nel registro; e
 - b. gli standard tecnici stabiliti dalla Confederazione per facilitare lo scambio di dati.
 
-###### Art. 17a[^140] Registro dei dati sul terrorismo
+###### Art. 17a[^147] Registro dei dati sul terrorismo
 
 <sup>1</sup>
 
@@ -582,16 +588,16 @@ Fedpol gestisce il registro dei dati sul terrorismo. Il registro contiene dati c
 - a. i dati concernono persone sospettate di essere coinvolte in attività criminali correlate al terrorismo;
 - b.
   i dati sono comunicati a fedpol sulla base:
-  - 1. dell’articolo 351 del Codice penale[^141],
-  - 2. del Trattato del 25 maggio 1973[^142] tra la Confederazione Svizzera e gli Stati Uniti d’America sull’assistenza giudiziaria in materia penale,
-  - 3. della legge federale del 3 ottobre 1975[^143] relativa al Trattato conchiuso con gli Stati Uniti d’America sull’assistenza giudiziaria in materia penale,
-  - 4. dell’articolo 75*a* della legge del 20 marzo 1981[^144] sull’assistenza internazionale in materia penale.
+  - 1. dell’articolo 351 del Codice penale[^148],
+  - 2. del Trattato del 25 maggio 1973[^149] tra la Confederazione Svizzera e gli Stati Uniti d’America sull’assistenza giudiziaria in materia penale,
+  - 3. della legge federale del 3 ottobre 1975[^150] relativa al Trattato conchiuso con gli Stati Uniti d’America sull’assistenza giudiziaria in materia penale,
+  - 4. dell’articolo 75*a* della legge del 20 marzo 1981[^151] sull’assistenza internazionale in materia penale.
 
 <sup>2</sup> In relazione a una determinata persona, fedpol può confrontare i dati con le altre informazioni messe a sua disposizione nell’ambito della cooperazione nazionale e internazionale di polizia.
 
 <sup>3</sup> Le informazioni raccolte sulla base di un riscontro positivo nel registro dei dati sul terrorismo sono trattate da fedpol negli appositi sistemi d’informazione.
 
-###### Art. 17b[^145] Comunicazione di dati
+###### Art. 17b[^152] Comunicazione di dati
 
 <sup>1</sup> In casi specifici, fedpol può comunicare ad autorità estere le informazioni ottenute in base al confronto nel registro dei dati sul terrorismo, al fine di adempiere i suoi compiti in qualità di Ufficio centrale nazionale Interpol.
 
@@ -599,16 +605,16 @@ Fedpol gestisce il registro dei dati sul terrorismo. Il registro contiene dati c
 
 Fedpol può comunicare, spontaneamente o su richiesta, le informazioni alle seguenti autorità nazionali:
 
-- a. al Ministero pubblico della Confederazione, per adempiere i compiti che gli sono assegnati dal CPP[^146];
-- b. al SIC, all’UDSC, alla SEM, alle autorità di controllo ai sensi dell’articolo 21 capoverso 1 LMSI[^147] e alle autorità cantonali di polizia e di perseguimento penale, nella misura in cui necessitano di tali informazioni per adempiere i loro compiti legali.
+- a. al Ministero pubblico della Confederazione, per adempiere i compiti che gli sono assegnati dal CPP[^153];
+- b. al SIC, all’UDSC, alla SEM, alle autorità di controllo ai sensi dell’articolo 21 capoverso 1 LMSI[^154] e alle autorità cantonali di polizia e di perseguimento penale, nella misura in cui necessitano di tali informazioni per adempiere i loro compiti legali.
 
 <sup>3</sup> La comunicazione di dati è registrata nel sistema di trattamento dei dati relativi alla cooperazione di polizia internazionale e intercantonale (art. 12).
 
-###### Art. 18[^148] Sistemi di gestione delle pratiche e degli atti di fedpol
+###### Art. 18[^155] Sistemi di gestione delle pratiche e degli atti di fedpol
 
-<sup>1</sup> Fedpol gestisce il sistema informatizzato per la gestione interna delle pratiche e degli atti, che può contenere dati personali degni di particolare protezione.[^149]
+<sup>1</sup> Fedpol gestisce il sistema informatizzato per la gestione interna delle pratiche e degli atti, che può contenere dati personali degni di particolare protezione.[^156]
 
-<sup>2</sup> Possono esservi registrate tutte le comunicazioni indirizzate a fedpol o provenienti da quest’ultimo, in particolare trascrizioni o registrazioni di telefonate, messaggi di posta elettronica, lettere, messaggi fax. I sistemi possono contenere dati personali degni di particolare protezione.[^150]
+<sup>2</sup> Possono esservi registrate tutte le comunicazioni indirizzate a fedpol o provenienti da quest’ultimo, in particolare trascrizioni o registrazioni di telefonate, messaggi di posta elettronica, lettere, messaggi fax. I sistemi possono contenere dati personali degni di particolare protezione.[^157]
 
 <sup>3</sup> I dati possono essere catalogati per persona, per oggetto o per evento e collegati ad altri sistemi d’informazione di polizia o ad altri sistemi d’informazione di fedpol. I dati collegati a un altro sistema d’informazione sottostanno alle medesime disposizioni di trattamento dei dati e alle medesime restrizioni circa l’accesso al sistema d’informazione principale.
 
@@ -619,12 +625,12 @@ Fedpol può comunicare, spontaneamente o su richiesta, le informazioni alle segu
 I sistemi contengono inoltre, separatamente dagli altri dati:
 
 - a. i dati concernenti pratiche dei servizi competenti in materia di documenti d’identità e di ricerca di persone scomparse;
-- b. le informazioni necessarie per ordinare misure atte a prevenire attività terroristiche ai sensi della sezione 5 LMSI[^151];
-- c. le decisioni di fedpol ai sensi degli articoli 67 capoverso 4 e 68 LStrI[^152].
+- b. le informazioni necessarie per ordinare misure atte a prevenire attività terroristiche ai sensi della sezione 5 LMSI[^158];
+- c. le decisioni di fedpol ai sensi degli articoli 67 capoverso 4 e 68 LStrI[^159].
 
 <sup>6</sup> I dati di cui al capoverso 5 lettere b e c sono conservati per una durata massima di 15 anni.
 
-<sup>7</sup> L’accesso a questi sistemi mediante procedura di richiamo informatizzata è riservato al personale di fedpol e all’UFG, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^153] sull’assistenza internazionale in materia penale. Hanno accesso ai sistemi allo scopo di trattare i dati di cui al capoverso 5 lettere b e c i collaboratori di fedpol responsabili del trattamento delle rispettive decisioni.
+<sup>7</sup> L’accesso a questi sistemi mediante procedura di richiamo informatizzata è riservato al personale di fedpol e all’UFG, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^160] sull’assistenza internazionale in materia penale. Hanno accesso ai sistemi allo scopo di trattare i dati di cui al capoverso 5 lettere b e c i collaboratori di fedpol responsabili del trattamento delle rispettive decisioni.
 
 # Sezione 4: Disposizioni finali
 
@@ -654,7 +660,7 @@ Il coordinamento tra la presente legge e le disposizioni di altri atti normativi
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 5 dicembre 2008[^154]
+Data dell’entrata in vigore: 5 dicembre 2008[^161]
 
 Allegato 1
 
@@ -662,13 +668,13 @@ Allegato 1
 
 # Modifica del diritto vigente
 
-…[^155]
+…[^162]
 
 Allegato 2
 
 (art. 21)
 
-…[^156]
+…[^163]
 
 Allegato 3
 
@@ -678,48 +684,48 @@ Allegato 3
 
 Gli Accordi di associazione alla normativa di Schengen comprendono:
 
-- a. l’Accordo del 26 ottobre 2004[^157] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
-- b. l’Accordo del 26 ottobre 2004[^158] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. la Convenzione del 22 settembre 2011[^159] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
-- d. l’Accordo del 17 dicembre 2004[^160] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- e. l’Accordo del 28 aprile 2005[^161] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- f. il Protocollo del 28 febbraio 2008[^162] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. l’Accordo del 26 ottobre 2004[^164] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
+- b. l’Accordo del 26 ottobre 2004[^165] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. la Convenzione del 22 settembre 2011[^166] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
+- d. l’Accordo del 17 dicembre 2004[^167] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- e. l’Accordo del 28 aprile 2005[^168] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- f. il Protocollo del 28 febbraio 2008[^169] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 Allegato 4
 
 (art. 15 cpv. 1 lett. k<sup>bis</sup> e 16 cpv. 2 lett. g<sup>bis</sup>)
 
-# Reati secondo la legislazione svizzera corrispondenti o equivalenti a quelli definiti dal regolamento 2016/794<sup>[^163]</sup>
+# Reati secondo la legislazione svizzera corrispondenti o equivalenti a quelli definiti dal regolamento 2016/794<sup>[^170]</sup>
 
 |  | Regolamento (UE) 2016/794 | Reati secondo la legislazione svizzera |
 |---|---|---|
-| 1. | Terrorismo | Pubblica intimidazione, pubblica istigazione a un crimine o alla violenza, sommossa, atti preparatori punibili, organizzazioni criminali e terroristiche, messa in pericolo della sicurezza pubblica con armi, finanziamento del terrorismo, reclutamento, addestramento e viaggi finalizzati alla commissione di un reato di terrorismo, attentati contro l’ordine costituzionale, atti di violenza criminali volti a intimidire la popolazione o a costringere uno Stato o un’organizzazione internazionale a fare o ad omettere un atto (art. 258–260<sup>sexies</sup> e 275 CP[^164]) Reati in favore di un’organizzazione vietata (art. 74 cpv. 4, 4<sup>bis</sup> e 5 LAIn[^165]) |
+| 1. | Terrorismo | Pubblica intimidazione, pubblica istigazione a un crimine o alla violenza, sommossa, atti preparatori punibili, organizzazioni criminali e terroristiche, messa in pericolo della sicurezza pubblica con armi, finanziamento del terrorismo, reclutamento, addestramento e viaggi finalizzati alla commissione di un reato di terrorismo, attentati contro l’ordine costituzionale, atti di violenza criminali volti a intimidire la popolazione o a costringere uno Stato o un’organizzazione internazionale a fare o ad omettere un atto (art. 258–260<sup>sexies</sup> e 275 CP[^171]) Reati in favore di un’organizzazione vietata (art. 74 cpv. 4, 4<sup>bis</sup> e 5 LAIn[^172]) |
 | 2. | Criminalità organizzata | Organizzazioni criminali e terroristiche (art. 260<sup>ter</sup> CP) |
-| 3. | Traffico di stupefacenti | Disposizioni penali (art. 19, 19<sup>bis</sup>, 20 e 21 cpv. 1 LStup[^166]) |
+| 3. | Traffico di stupefacenti | Disposizioni penali (art. 19, 19<sup>bis</sup>, 20 e 21 cpv. 1 LStup[^173]) |
 | 4. | Attività di riciclaggio del denaro | Riciclaggio di denaro (art. 305<sup>bis</sup> CP) |
-| 5. | Criminalità nel settore delle materie nucleari e radioattive | Pericolo dovuto all’energia nucleare, alla radioattività e a raggi ionizzanti, atti preparatori punibili (art. 226<sup>bis</sup> e 226<sup>ter</sup> CP) Inosservanza di provvedimenti di sicurezza interna ed esterna, infrazioni con beni nucleari e scorie radioattive, inosservanza degli obblighi di autorizzazione o licenza per impianti nucleari, violazione del segreto (art. 88, 89 cpv. 1 e 2, 90 cpv. 1 e 91 cpv. 1 LENu[^167]) |
-| 6. | Organizzazione del traffico di migranti | Incitazione all’entrata, alla partenza o al soggiorno illegali (art. 116 cpv. 1 lett. a<sup>bis</sup> e c in combinato disposto con cpv. 3 LStrI[^168]) |
+| 5. | Criminalità nel settore delle materie nucleari e radioattive | Pericolo dovuto all’energia nucleare, alla radioattività e a raggi ionizzanti, atti preparatori punibili (art. 226<sup>bis</sup> e 226<sup>ter</sup> CP) Inosservanza di provvedimenti di sicurezza interna ed esterna, infrazioni con beni nucleari e scorie radioattive, inosservanza degli obblighi di autorizzazione o licenza per impianti nucleari, violazione del segreto (art. 88, 89 cpv. 1 e 2, 90 cpv. 1 e 91 cpv. 1 LENu[^174]) |
+| 6. | Organizzazione del traffico di migranti | Incitazione all’entrata, alla partenza o al soggiorno illegali (art. 116 cpv. 1 lett. a<sup>bis</sup> e c in combinato disposto con cpv. 3 LStrI[^175]) |
 | 7. | Tratta di esseri umani | Matrimonio forzato, unione domestica registrata forzata, tratta di esseri umani (art. 181*a*e 182 cpv. 1, 2 e 4 CP) |
 | 8. | Criminalità connessa al traffico di veicoli rubati | Ricettazione (art. 160 CP) |
 | 9. | Omicidio volontario e lesioni personali gravi | Omicidio (omicidio intenzionale, assassinio, omicidio passionale, omicidio su richiesta della vittima, infanticidio), lesioni gravi, mutilazioni di organi genitali femminili, atti preparatori punibili (art. 111–114, 116, 122, 124 e 260<sup>bis</sup> cpv. 1 lett. a–c<sup>bis</sup>, nonché 2 e 3 CP) |
-| 10. | Traffico illecito di organi e tessuti umani | Crimini e delitti (art. 24 cpv. 1 e 2 LCel[^169]) Abuso di patrimonio germinale e applicazione senza consenso o autorizzazione (art. 32 e 34 LPAM[^170]) Crimini e delitti (art. 69 cpv. 1, 2 e 4 della legge sui trapianti[^171]) |
+| 10. | Traffico illecito di organi e tessuti umani | Crimini e delitti (art. 24 cpv. 1 e 2 LCel[^176]) Abuso di patrimonio germinale e applicazione senza consenso o autorizzazione (art. 32 e 34 LPAM[^177]) Crimini e delitti (art. 69 cpv. 1, 2 e 4 della legge sui trapianti[^178]) |
 | 11. | Rapimento, sequestro e presa di ostaggi | Sequestro di persona e rapimento, circostanze aggravanti, presa d’ostaggio, sparizione forzata, atti preparatori punibili (art. 183–185<sup>bis</sup> e 260<sup>bis</sup> cpv. 1 lett. e–f<sup>bis</sup>, nonché 2 e 3 CP) Atti compiuti senza autorizzazione per conto di uno Stato estero (art. 271 n. 2 CP) |
 | 12. | Razzismo e xenofobia | Discriminazione e incitamento all’odio (art. 261<sup>bis</sup> CP) |
 | 13. | Rapina e furto aggravato | Furto, rapina, atti preparatori punibili (art. 139 n. 3, 140 e 260<sup>bis</sup> cpv. 1 lett. d, nonché 2 e 3 CP) |
-| 14. | Traffico illecito di beni culturali, compresi gli oggetti d’antiquariato e le opere d’arte | Disposizioni penali (art. 24 cpv. 1 LTBC[^172]) |
-| 15. | Truffe e frodi, compresi i reati contro gli interessi finanziari dell’Unione | Truffa, abuso di un impianto per l’elaborazione di dati, abuso di carte-chèques o di credito, frode dello scotto, conseguimento fraudolento di una prestazione, danno patrimoniale procurato con astuzia, false indicazioni su attività commerciali, false comunicazioni alle autorità del registro di commercio, contraffazione di merci, bancarotta fraudolenta e frode nel pignoramento, conseguimento fraudolento di un concordato giudiziale (art. 146 cpv. 1 e 2, 147 cpv. 1 e 2, 148, 149 e 150, 151–153, 155, 163 e 170 CP) Truffa in materia di prestazioni e di tasse, falsità in documenti, conseguimento fraudolento di una falsa attestazione, soppressione di documenti (art. 14 cpv. 1–3, 15 e 16 DPA[^173]) Frode fiscale, appropriazione indebita d’imposte alla fonte (art. 186 cpv. 1 e 187 cpv. 1 LFID[^174]) Frode fiscale (art. 59 cpv. 1 LAID[^175]) Crimini e delitti (art. 148 cpv. 1 LICol[^176]) Falsificazioni, false attestazioni, conseguimento fraudolento di una falsa attestazione, uso di certificati falsi o inesatti, documenti esteri, rilascio illegittimo di dichiarazioni di conformità, apposizione e uso non autorizzato di marchi di conformità (art. 23–28 LOTC[^177]) |
-| 16. | Abuso di informazioni privilegiate e manipolazione del mercato finanziario | Sfruttamento di informazioni privilegiate e manipolazione del mercato (art. 142 in combinato disposto con art. 154 cpv. 1 e 2 nonché art. 143 in combinato disposto con art. 155 LInFi[^178]) |
+| 14. | Traffico illecito di beni culturali, compresi gli oggetti d’antiquariato e le opere d’arte | Disposizioni penali (art. 24 cpv. 1 LTBC[^179]) |
+| 15. | Truffe e frodi, compresi i reati contro gli interessi finanziari dell’Unione | Truffa, abuso di un impianto per l’elaborazione di dati, abuso di carte-chèques o di credito, frode dello scotto, conseguimento fraudolento di una prestazione, danno patrimoniale procurato con astuzia, false indicazioni su attività commerciali, false comunicazioni alle autorità del registro di commercio, contraffazione di merci, bancarotta fraudolenta e frode nel pignoramento, conseguimento fraudolento di un concordato giudiziale (art. 146 cpv. 1 e 2, 147 cpv. 1 e 2, 148, 149 e 150, 151–153, 155, 163 e 170 CP) Truffa in materia di prestazioni e di tasse, falsità in documenti, conseguimento fraudolento di una falsa attestazione, soppressione di documenti (art. 14 cpv. 1–3, 15 e 16 DPA[^180]) Frode fiscale, appropriazione indebita d’imposte alla fonte (art. 186 cpv. 1 e 187 cpv. 1 LFID[^181]) Frode fiscale (art. 59 cpv. 1 LAID[^182]) Crimini e delitti (art. 148 cpv. 1 LICol[^183]) Falsificazioni, false attestazioni, conseguimento fraudolento di una falsa attestazione, uso di certificati falsi o inesatti, documenti esteri, rilascio illegittimo di dichiarazioni di conformità, apposizione e uso non autorizzato di marchi di conformità (art. 23–28 LOTC[^184]) |
+| 16. | Abuso di informazioni privilegiate e manipolazione del mercato finanziario | Sfruttamento di informazioni privilegiate e manipolazione del mercato (art. 142 in combinato disposto con art. 154 cpv. 1 e 2 nonché art. 143 in combinato disposto con art. 155 LInFi[^185]) |
 | 17. | Racket e estorsioni | Estorsione (art. 156 CP) |
-| 18. | Contraffazione e pirateria in materia di prodotti | Contraffazione di merci (art. 155 CP) Violazione del diritto al marchio, uso fraudolento del marchio, uso contrario al regolamento di un marchio di garanzia o di un marchio collettivo, uso di indicazioni di provenienza non pertinenti (art. 61 cpv. 3, 62 cpv. 2, 63 cpv. 4 e 64 cpv. 2 LPM[^179]) Violazione del diritto di design (art. 41 cpv. 2 LDes[^180]) Violazione del diritto d’autore, lesione di diritti di protezione affini (art. 67 cpv. 2 e 69 cpv. 2 LDA[^181]) Violazione del brevetto (art. 81 cpv. 3 LBI[^182]) |
+| 18. | Contraffazione e pirateria in materia di prodotti | Contraffazione di merci (art. 155 CP) Violazione del diritto al marchio, uso fraudolento del marchio, uso contrario al regolamento di un marchio di garanzia o di un marchio collettivo, uso di indicazioni di provenienza non pertinenti (art. 61 cpv. 3, 62 cpv. 2, 63 cpv. 4 e 64 cpv. 2 LPM[^186]) Violazione del diritto di design (art. 41 cpv. 2 LDes[^187]) Violazione del diritto d’autore, lesione di diritti di protezione affini (art. 67 cpv. 2 e 69 cpv. 2 LDA[^188]) Violazione del brevetto (art. 81 cpv. 3 LBI[^189]) |
 | 19. | Falsificazione di atti amministrativi e traffico di documenti falsi | Falsificazione di valori di bollo ufficiali, falsificazione di marche ufficiali, falsificazione dei pesi e delle misure, falsità in documenti, falsità in certificati, conseguimento fraudolento di una falsa attestazione, falsità in atti formati da pubblici ufficiali o funzionari (art. 245, 246, 248, 251–253 e 317 n. 1 CP) |
 | 20. | Falsificazione di monete e di altri mezzi di pagamento | Contraffazione di monete, alterazione di monete, messa in circolazione di monete false, imitazione di biglietti di banca, monete o valori di bollo ufficiali senza fine di falsificazione, importazione, acquisto e deposito di monete false (art. 240–242, 243 cpv. 1 e 244 CP) |
 | 21. | Criminalità informatica | Acquisizione illecita di dati, accesso indebito a un sistema per l’elaborazione di dati, danneggiamento di dati, abuso di un impianto per l’elaborazione di dati, conseguimento fraudolento di una prestazione, sottrazione di dati personali (art. 143 cpv. 1, 143<sup>bis</sup>, 144<sup>bis</sup>, 147 cpv. 1 e 2, 150 e 179<sup>novies</sup> CP) |
 | 22. | Corruzione | Corruzione di pubblici ufficiali svizzeri (corruzione attiva, corruzione passiva, concessione di vantaggi, accettazione di vantaggi), corruzione di pubblici ufficiali stranieri (art. 322<sup>ter</sup>–322<sup>septies</sup> CP) |
-| 23. | Traffico illecito di armi, munizioni ed esplosivi | Messa in pericolo della sicurezza pubblica con armi (art. 260<sup>quater</sup> CP) Crimini e delitti (art. 33 cpv. 1 e 3 LArm[^183]) |
-| 24. | Traffico illecito di specie animali protette | Disposizioni penali (art. 26 cpv. 2 LF-CITES[^184]) |
+| 23. | Traffico illecito di armi, munizioni ed esplosivi | Messa in pericolo della sicurezza pubblica con armi (art. 260<sup>quater</sup> CP) Crimini e delitti (art. 33 cpv. 1 e 3 LArm[^190]) |
+| 24. | Traffico illecito di specie animali protette | Disposizioni penali (art. 26 cpv. 2 LF-CITES[^191]) |
 | 25. | Traffico illecito di specie e di essenze vegetali protette | Disposizioni penali (art. 26 cpv. 2 LF-CITES) |
-| 26. | Criminalità ambientale, compreso l’inquinamento provocato dalle navi | Crimini e delitti (art. 60 cpv. 1 e 1<sup>bis</sup> LPAmb[^185]) Delitti (art. 70 cpv. 1 LPAc[^186]) Disposizioni penali (art. 43 e 43*a* cpv. 1 LRaP[^187]) Disposizioni penali (art. 35 cpv. 1 LIG[^188]) |
-| 27. | Traffico illecito di sostanze ormonali ed altri fattori di crescita | Disposizioni penali (art. 22 LPSpo[^189]) Delitti e crimini (art. 63 cpv. 1 e 2 LDerr[^190]) Crimini e delitti (art. 86 cpv. 1–3 LATer[^191]) |
+| 26. | Criminalità ambientale, compreso l’inquinamento provocato dalle navi | Crimini e delitti (art. 60 cpv. 1 e 1<sup>bis</sup> LPAmb[^192]) Delitti (art. 70 cpv. 1 LPAc[^193]) Disposizioni penali (art. 43 e 43*a* cpv. 1 LRaP[^194]) Disposizioni penali (art. 35 cpv. 1 LIG[^195]) |
+| 27. | Traffico illecito di sostanze ormonali ed altri fattori di crescita | Disposizioni penali (art. 22 LPSpo[^196]) Delitti e crimini (art. 63 cpv. 1 e 2 LDerr[^197]) Crimini e delitti (art. 86 cpv. 1–3 LATer[^198]) |
 | 28. | Abuso e sfruttamento sessuale, compresi materiale pedopornografico e adescamento di minori per scopi sessuali | Atti sessuali con fanciulli, atti sessuali con persone dipendenti, aggressione e coazione sessuali, violenza carnale, atti sessuali con persone incapaci di discernimento o inette a resistere, promovimento della prostituzione, atti sessuali con minorenni contro rimunerazione, pornografia (art. 187–191, 195 lett. a, 196 e 197 cpv. 1–4, 5 comma 2, 8 e 8<sup>bis</sup> CP) |
 | 29. | Genocidio, crimini contro l’umanità e crimini di guerra | Genocidio, crimini contro l’umanità, gravi violazioni delle Convenzioni di Ginevra, altri crimini di guerra, rottura di un armistizio o della pace, reati contro un parlamentario, ritardo nel rimpatrio di prigionieri di guerra, altre violazioni del diritto internazionale umanitario, atti preparatori punibili (art. 260<sup>bis</sup> cpv. 1 lett. h–j, nonché 2 e 3, 264, 264*a* e 264*c*–264*j*CP) |
 
@@ -753,164 +759,171 @@ Allegato 4
 [^28]: Vedi l’all. 2 cifra I n. 2, qui appresso.
 [^29]: Nuovo testo giusta la cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
 [^30]: Nuovo testo giusta la cifra I n. 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^31]: Nuovo testo giusta la cifra I n. 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^32]: Nuova espr. giusta la cifra I n. 5 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921). Di detta mod. é tenuto conto in tutto il presente testo.
-[^33]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^34]: RS 941.42
-[^35]: Originaria lett. e. Introdotta dalla cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^36]: RS 360
-[^37]: Nuovo testo giusta la cifra I n. 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^38]: RS 351.1
+[^31]: Introdotta dall’all. 3 n. 6 della LF del 21 mar. 2025 sui dati dei passeggeri aerei, in vigore dal 1° nov. 2026 (RU 2025 739; 2026 510; FF 2024 1485).
+[^32]: RS 129
+[^33]: Nuovo testo giusta la cifra I n. 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^34]: Nuova espr. giusta la cifra I n. 5 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921). Di detta mod. é tenuto conto in tutto il presente testo.
+[^35]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^36]: RS 941.42
+[^37]: Originaria lett. e. Introdotta dalla cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^38]: RS 360
 [^39]: Nuovo testo giusta la cifra I n. 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^40]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^41]: RS 941.42
-[^42]: Originaria lett. e. Introdotta dalla cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^43]: RS 360
-[^44]: Nuovo testo giusta la cifra I n. 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^45]: RS 351.1
-[^46]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^47]: RS 941.42
-[^48]: Originaria lett. d. Introdotta dalla cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^49]: RS 363
-[^50]: RS 311.0
-[^51]: Nuovo testo giusta l’all. 1 n. 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 637; FF 2020 3117).
-[^52]: Nuovo testo giusta la cifra I n. 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^53]: RS 351.1
-[^54]: Nuovo testo giusta l’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^55]: Nuovo testo giusta l’all. 1 n. 5 e 2 n. 2 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 637; FF 2020 3117).
-[^56]: Abrogata dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^57]: RS 311.0
-[^58]: RS 321.0
-[^59]: RS 142.20
-[^60]: RS 142.31
-[^61]: RS 120
-[^62]: RS 360
-[^63]: Introdotta dall’all. cifra I del DF du 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2022/1190 che modifica il regolamento (UE) 2018/1862 per quanto riguarda l’inserimento, nell’interesse dell’Unione, di segnalazioni informative su cittadini di paesi terzi nel sistema d’informazione Schengen, in vigore dal 1° ott. 2026 (RU 2026 435; FF 2024 3015).
-[^64]: RS 824.0
-[^65]: Introdotta dall’all. n. 4 del DF del 16 dic. 2022 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2021/1150 e (UE) 2021/1152 che definiscono le condizioni di accesso agli altri sistemi di informazione UE ai fini del sistema europeo di informazione e autorizzazione ai viaggi (ETIAS), in vigore dal 15 giu. 2025 (RU 2025 349; FF 2022 1449).
-[^66]: RS 0.211.230.02
-[^67]: RS 351.1
-[^68]: Nuovo testo giusta l’all. cifra I del DF du 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2022/1190 che modifica il regolamento (UE) 2018/1862 per quanto riguarda l’inserimento, nell’interesse dell’Unione, di segnalazioni informative su cittadini di paesi terzi nel sistema d’informazione Schengen, in vigore dal 1° ott. 2026 (RU 2026 435; FF 2024 3015).
-[^69]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^70]: Originaria lett. l.
-[^71]: Abrogata dall’all. 2 n. 6 della L del 18 dic. 2020 sulla sicurezza delle informazioni, con effetto dal 1° gen. 2024 (RU 2022 232; 2023 650; FF 2017 2563).
-[^72]: RS 143.1
-[^73]: RS 121
-[^74]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^75]: RS 941.42
-[^76]: Originaria lett. k.
-[^77]: RS 141.0
-[^78]: Introdotta dall’all. n. 4 del DF del 16 dic. 2022 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2021/1150 e (UE) 2021/1152 che definiscono le condizioni di accesso agli altri sistemi di informazione UE ai fini del sistema europeo di informazione e autorizzazione ai viaggi (ETIAS), in vigore dal 15 giu. 2025 (RU 2025 349; FF 2022 1449).
-[^79]: Originaria lett. k. Introdotta dalla cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^80]: Originaria lett. l
-[^81]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^82]: Nuovo testo giusta l’all. 1 n. 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), i cpv. 6 -10 in vigore dal 1° lug. 2021, le altre disposizione dal 22 nov. 2022 (RU 2021 365; 2022 637; FF 2020 3117).
-[^83]: Nuovo testo giusta l’all. 2 cifra III del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^84]: Nuovo testo giusta l’all. 2 cifra III del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^85]: RS 311.0
-[^86]: RS 321.0
-[^87]: RS 142.20
-[^88]: RS 142.31
-[^89]: Introdotta dall’all. cifra I del DF du 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2022/1190 che modifica il regolamento (UE) 2018/1862 per quanto riguarda l’inserimento, nell’interesse dell’Unione, di segnalazioni informative su cittadini di paesi terzi nel sistema d’informazione Schengen, in vigore dal 1° ott. 2026 (RU 2026 435; FF 2024 3015).
-[^90]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^91]: Originaria lett. j.
-[^92]: RS 514.54
-[^93]: RS 514.51
-[^94]: Nuovo testo giusta l’all. n. 2 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1717 recante modifica del regolamento (UE) 2016/399 che istituisce un codice dell’Unione relativo al regime di attraversamento delle frontiere da parte delle persone, in vigore dal 12 giu. 2026 (RU 2026 198; FF 2025 1146).
-[^95]: Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 marzo 2016, che istituisce un codice unionale relativo al regime di attraversamento delle frontiere da parte delle persone (codice frontiere Schengen), GU L 77 del 23.3.2016, pag. 1; modificato da ultimo dal regolamento (UE) 2024/1717, GU L, 2024/1717, 20.6.2024.
-[^96]: Regolamento (CE) n. 810/2009 del Parlamento europeo e del Consiglio, del 13 luglio 2009, che istituisce un codice comunitario dei visti (codice dei visti), GU L 243 del 15.9.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1155, GU L 77 del 12.7.2019, pag. 25.
-[^97]: RS 141.0
-[^98]: Introdotta dall’all. n. 4 del DF del 16 dic. 2022 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2021/1150 e (UE) 2021/1152 che definiscono le condizioni di accesso agli altri sistemi di informazione UE ai fini del sistema europeo di informazione e autorizzazione ai viaggi (ETIAS), in vigore dal 15 giu. 2025 (RU 2025 349; FF 2022 1449).
-[^99]: Nuovo testo giusta l’all. cifra I del DF du 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2022/1190 che modifica il regolamento (UE) 2018/1862 per quanto riguarda l’inserimento, nell’interesse dell’Unione, di segnalazioni informative su cittadini di paesi terzi nel sistema d’informazione Schengen, in vigore dal 1° ott. 2026 (RU 2026 435; FF 2024 3015).
-[^100]: Regolamento (UE) 2018/1862 del Parlamento europeo e del Consiglio, del 28 novembre 2018, sull’istituzione, l’esercizio e l’uso del sistema d’informazione Schengen (SIS) nel settore della cooperazione di polizia e della cooperazione giudiziaria in materia penale, che modifica e abroga la decisione 2007/533/GAI del Consiglio e che abroga il regolamento (CE) n. 1986/2006 del Parlamento europeo e del Consiglio e la decisione 2010/261/UE della Commissione, GU L 312 del 7.12.2018, pag. 56; modificato da ultimo dal regolamento (UE) 2022/1190, GU L 185 del 12.7.2022, pag. 1.
-[^101]: Introdotto dall’all. cifra I del DF du 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2022/1190 che modifica il regolamento (UE) 2018/1862 per quanto riguarda l’inserimento, nell’interesse dell’Unione, di segnalazioni informative su cittadini di paesi terzi nel sistema d’informazione Schengen, in vigore dal 1° ott. 2026 (RU 2026 435; FF 2024 3015).
-[^102]: Introdotta dall’all. n. 4 del DF del 16 dic. 2022 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2021/1150 e (UE) 2021/1152 che definiscono le condizioni di accesso agli altri sistemi di informazione UE ai fini del sistema europeo di informazione e autorizzazione ai viaggi (ETIAS), in vigore dal 15 giu. 2025 (RU 2025 349; FF 2022 1449).
-[^103]: Abrogato dall’all. cifra I del DF du 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2022/1190 che modifica il regolamento (UE) 2018/1862 per quanto riguarda l’inserimento, nell’interesse dell’Unione, di segnalazioni informative su cittadini di paesi terzi nel sistema d’informazione Schengen, con effetto dal 1° ott. 2026 (RU 2026 435; FF 2024 3015).
-[^104]: RS 142.51
-[^105]: RS 121
-[^106]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^107]: Regolamento (UE) 2019/817 del Parlamento europeo e del Consiglio, del 20 maggio 2019, che istituisce un quadro per l’interoperabilità tra i sistemi di informazione dell’UE nel settore delle frontiere e dei visti e che modifica i regolamenti (CE) n. 767/2008, (UE) 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1726 e (UE) 2018/1861 del Parlamento europeo e del Consiglio e le decisioni 2004/512/CE e 2008/633/GAI del Consiglio, GU L 135 del 22.5.2019, pag. 27; modificato da ultimo dal regolamento (UE) 2024/1356, GU L, 2024/1356, 22.5.2024.
-[^108]: Regolamento (UE) 2019/818 del Parlamento europeo e del Consiglio, del 20 maggio 2019, che istituisce un quadro per l’interoperabilità tra i sistemi di informazione dell’UE nel settore della cooperazione di polizia e giudiziaria, asilo e migrazione, e che modifica i regolamenti (UE) 2018/1726, (UE) 2018/1862 e (UE) 2019/816, GU L 135 del 22.5.2019, pag. 85; modificato da ultimo dal regolamento (UE) 2024/1358, GU L, 2024/1358, 22.5.2024.
-[^109]: Nuovo testo giusta l’all. 1 n. 3 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1356 che introduce accertamenti nei confronti dei cittadini di paesi terzi alle frontiere esterne e modifica i regolamenti (CE) n. 767/2008, (UE) 2017/2226, (UE) 2018/1240 e (UE) 2019/817, in vigore dal 12 giu. 2026 (RU 2026 230; FF 2025 1478).
-[^110]: Introdotto dalla cifra II della LF del 16 dic. 2022 (Misure di garanzia della qualità nell’identificazione biometrica delle persone), in vigore dal 15 giu. 2025 (RU 2025 341; FF 2022 1449)
-[^111]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^112]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
-[^113]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
-[^114]: RS 142.20
-[^115]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^116]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
-[^117]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
-[^118]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^119]: RS 142.20
-[^120]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
-[^121]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
-[^122]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^40]: RS 351.1
+[^41]: Introdotta dall’all. 3 n. 6 della LF del 21 mar. 2025 sui dati dei passeggeri aerei, in vigore dal 1° nov. 2026 (RU 2025 739; 2026 510; FF 2024 1485).
+[^42]: Nuovo testo giusta la cifra I n. 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^43]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^44]: RS 941.42
+[^45]: Originaria lett. e. Introdotta dalla cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^46]: RS 360
+[^47]: Nuovo testo giusta la cifra I n. 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^48]: RS 351.1
+[^49]: Introdotta dall’all. 3 n. 6 della LF del 21 mar. 2025 sui dati dei passeggeri aerei, in vigore dal 1° nov. 2026 (RU 2025 739; 2026 510; FF 2024 1485).
+[^50]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^51]: RS 941.42
+[^52]: Originaria lett. d. Introdotta dalla cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^53]: RS 363
+[^54]: RS 311.0
+[^55]: Nuovo testo giusta l’all. 1 n. 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 637; FF 2020 3117).
+[^56]: Nuovo testo giusta la cifra I n. 4 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^57]: RS 351.1
+[^58]: Nuovo testo giusta l’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^59]: Nuovo testo giusta l’all. 1 n. 5 e 2 n. 2 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 637; FF 2020 3117).
+[^60]: Abrogata dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^61]: RS 311.0
+[^62]: RS 321.0
+[^63]: RS 142.20
+[^64]: RS 142.31
+[^65]: RS 120
+[^66]: RS 360
+[^67]: Introdotta dall’all. cifra I del DF du 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2022/1190 che modifica il regolamento (UE) 2018/1862 per quanto riguarda l’inserimento, nell’interesse dell’Unione, di segnalazioni informative su cittadini di paesi terzi nel sistema d’informazione Schengen, in vigore dal 1° ott. 2026 (RU 2026 435; FF 2024 3015).
+[^68]: RS 824.0
+[^69]: Introdotta dall’all. n. 4 del DF del 16 dic. 2022 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2021/1150 e (UE) 2021/1152 che definiscono le condizioni di accesso agli altri sistemi di informazione UE ai fini del sistema europeo di informazione e autorizzazione ai viaggi (ETIAS), in vigore dal 15 giu. 2025 (RU 2025 349; FF 2022 1449).
+[^70]: RS 0.211.230.02
+[^71]: RS 351.1
+[^72]: Nuovo testo giusta l’all. cifra I del DF du 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2022/1190 che modifica il regolamento (UE) 2018/1862 per quanto riguarda l’inserimento, nell’interesse dell’Unione, di segnalazioni informative su cittadini di paesi terzi nel sistema d’informazione Schengen, in vigore dal 1° ott. 2026 (RU 2026 435; FF 2024 3015).
+[^73]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^74]: Originaria lett. l.
+[^75]: Introdotta dall’all. 3 n. 6 della LF del 21 mar. 2025 sui dati dei passeggeri aerei, in vigore dal 1° nov. 2026 (RU 2025 739; 2026 510; FF 2024 1485).
+[^76]: Abrogata dall’all. 2 n. 6 della L del 18 dic. 2020 sulla sicurezza delle informazioni, con effetto dal 1° gen. 2024 (RU 2022 232; 2023 650; FF 2017 2563).
+[^77]: RS 143.1
+[^78]: RS 121
+[^79]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^80]: RS 941.42
+[^81]: Originaria lett. k.
+[^82]: RS 141.0
+[^83]: Introdotta dall’all. n. 4 del DF del 16 dic. 2022 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2021/1150 e (UE) 2021/1152 che definiscono le condizioni di accesso agli altri sistemi di informazione UE ai fini del sistema europeo di informazione e autorizzazione ai viaggi (ETIAS), in vigore dal 15 giu. 2025 (RU 2025 349; FF 2022 1449).
+[^84]: Originaria lett. k. Introdotta dalla cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^85]: Originaria lett. l
+[^86]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^87]: Nuovo testo giusta l’all. 1 n. 5 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), i cpv. 6 -10 in vigore dal 1° lug. 2021, le altre disposizione dal 22 nov. 2022 (RU 2021 365; 2022 637; FF 2020 3117).
+[^88]: Nuovo testo giusta l’all. 2 cifra III del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^89]: Nuovo testo giusta l’all. 2 cifra III del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^90]: RS 311.0
+[^91]: RS 321.0
+[^92]: RS 142.20
+[^93]: RS 142.31
+[^94]: Introdotta dall’all. cifra I del DF du 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2022/1190 che modifica il regolamento (UE) 2018/1862 per quanto riguarda l’inserimento, nell’interesse dell’Unione, di segnalazioni informative su cittadini di paesi terzi nel sistema d’informazione Schengen, in vigore dal 1° ott. 2026 (RU 2026 435; FF 2024 3015).
+[^95]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^96]: Originaria lett. j.
+[^97]: RS 514.54
+[^98]: RS 514.51
+[^99]: Introdotta dall’all. 3 n. 6 della LF del 21 mar. 2025 sui dati dei passeggeri aerei, in vigore dal 1° nov. 2026 (RU 2025 739; 2026 510; FF 2024 1485).
+[^100]: Nuovo testo giusta l’all. n. 2 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1717 recante modifica del regolamento (UE) 2016/399 che istituisce un codice dell’Unione relativo al regime di attraversamento delle frontiere da parte delle persone, in vigore dal 12 giu. 2026 (RU 2026 198; FF 2025 1146).
+[^101]: Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 marzo 2016, che istituisce un codice unionale relativo al regime di attraversamento delle frontiere da parte delle persone (codice frontiere Schengen), GU L 77 del 23.3.2016, pag. 1; modificato da ultimo dal regolamento (UE) 2024/1717, GU L, 2024/1717, 20.6.2024.
+[^102]: Regolamento (CE) n. 810/2009 del Parlamento europeo e del Consiglio, del 13 luglio 2009, che istituisce un codice comunitario dei visti (codice dei visti), GU L 243 del 15.9.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1155, GU L 77 del 12.7.2019, pag. 25.
+[^103]: RS 141.0
+[^104]: Introdotta dall’all. n. 4 del DF del 16 dic. 2022 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2021/1150 e (UE) 2021/1152 che definiscono le condizioni di accesso agli altri sistemi di informazione UE ai fini del sistema europeo di informazione e autorizzazione ai viaggi (ETIAS), in vigore dal 15 giu. 2025 (RU 2025 349; FF 2022 1449).
+[^105]: Nuovo testo giusta l’all. cifra I del DF du 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2022/1190 che modifica il regolamento (UE) 2018/1862 per quanto riguarda l’inserimento, nell’interesse dell’Unione, di segnalazioni informative su cittadini di paesi terzi nel sistema d’informazione Schengen, in vigore dal 1° ott. 2026 (RU 2026 435; FF 2024 3015).
+[^106]: Regolamento (UE) 2018/1862 del Parlamento europeo e del Consiglio, del 28 novembre 2018, sull’istituzione, l’esercizio e l’uso del sistema d’informazione Schengen (SIS) nel settore della cooperazione di polizia e della cooperazione giudiziaria in materia penale, che modifica e abroga la decisione 2007/533/GAI del Consiglio e che abroga il regolamento (CE) n. 1986/2006 del Parlamento europeo e del Consiglio e la decisione 2010/261/UE della Commissione, GU L 312 del 7.12.2018, pag. 56; modificato da ultimo dal regolamento (UE) 2022/1190, GU L 185 del 12.7.2022, pag. 1.
+[^107]: Introdotto dall’all. cifra I del DF du 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2022/1190 che modifica il regolamento (UE) 2018/1862 per quanto riguarda l’inserimento, nell’interesse dell’Unione, di segnalazioni informative su cittadini di paesi terzi nel sistema d’informazione Schengen, in vigore dal 1° ott. 2026 (RU 2026 435; FF 2024 3015).
+[^108]: Introdotta dall’all. n. 4 del DF del 16 dic. 2022 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2021/1150 e (UE) 2021/1152 che definiscono le condizioni di accesso agli altri sistemi di informazione UE ai fini del sistema europeo di informazione e autorizzazione ai viaggi (ETIAS), in vigore dal 15 giu. 2025 (RU 2025 349; FF 2022 1449).
+[^109]: Abrogato dall’all. cifra I del DF du 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2022/1190 che modifica il regolamento (UE) 2018/1862 per quanto riguarda l’inserimento, nell’interesse dell’Unione, di segnalazioni informative su cittadini di paesi terzi nel sistema d’informazione Schengen, con effetto dal 1° ott. 2026 (RU 2026 435; FF 2024 3015).
+[^110]: RS 142.51
+[^111]: RS 121
+[^112]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^113]: Regolamento (UE) 2019/817 del Parlamento europeo e del Consiglio, del 20 maggio 2019, che istituisce un quadro per l’interoperabilità tra i sistemi di informazione dell’UE nel settore delle frontiere e dei visti e che modifica i regolamenti (CE) n. 767/2008, (UE) 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1726 e (UE) 2018/1861 del Parlamento europeo e del Consiglio e le decisioni 2004/512/CE e 2008/633/GAI del Consiglio, GU L 135 del 22.5.2019, pag. 27; modificato da ultimo dal regolamento (UE) 2024/1356, GU L, 2024/1356, 22.5.2024.
+[^114]: Regolamento (UE) 2019/818 del Parlamento europeo e del Consiglio, del 20 maggio 2019, che istituisce un quadro per l’interoperabilità tra i sistemi di informazione dell’UE nel settore della cooperazione di polizia e giudiziaria, asilo e migrazione, e che modifica i regolamenti (UE) 2018/1726, (UE) 2018/1862 e (UE) 2019/816, GU L 135 del 22.5.2019, pag. 85; modificato da ultimo dal regolamento (UE) 2024/1358, GU L, 2024/1358, 22.5.2024.
+[^115]: Nuovo testo giusta l’all. 1 n. 3 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1356 che introduce accertamenti nei confronti dei cittadini di paesi terzi alle frontiere esterne e modifica i regolamenti (CE) n. 767/2008, (UE) 2017/2226, (UE) 2018/1240 e (UE) 2019/817, in vigore dal 12 giu. 2026 (RU 2026 230; FF 2025 1478).
+[^116]: Introdotto dalla cifra II della LF del 16 dic. 2022 (Misure di garanzia della qualità nell’identificazione biometrica delle persone), in vigore dal 15 giu. 2025 (RU 2025 341; FF 2022 1449)
+[^117]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^118]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
+[^119]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
+[^120]: RS 142.20
+[^121]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^122]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
 [^123]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
-[^124]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
-[^125]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^124]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^125]: RS 142.20
 [^126]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
 [^127]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
-[^128]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto sviz-zero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i si-stemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^129]: Nuovo testo giusta l’all. 1 n. 11 della LF del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2022 232, 2023 650; FF 2017 2563).
-[^130]: RS 351.1
-[^131]: Nuovo testo giusta l’all. 1 n. 11 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2022 232; 2023 650; FF 2017 2563).
-[^132]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^133]: RS 941.42
-[^134]: Originaria lett. m. Introdotta dalla cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^135]: RS 142.20
-[^136]: RS 142.31
-[^137]: Introdotta dall’all. n. 4 del DF del 16 dic. 2022 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2021/1150 e (UE) 2021/1152 che definiscono le condizioni di accesso agli altri sistemi di informazione UE ai fini del sistema europeo di informazione e autorizzazione ai viaggi (ETIAS), in vigore dal 15 giu. 2025 (RU 2025 349; FF 2022 1449).
-[^138]: Introdotta dall’all. n. 5 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
-[^139]: RS 955.3
-[^140]: Introdotto dalla cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^141]: RS 311.0
-[^142]: RS 0.351.933.6
-[^143]: RS 351.93
-[^144]: RS 351.1
-[^145]: Introdotto dalla cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^146]: RS 312.0
-[^147]: RS 120
-[^148]: Nuovo testo giusta la cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^149]: Nuovo testo giusta l’all. 1 cifra II n. 30 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^150]: Nuovo testo giusta l’all. n. 2 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° set. 2023 (RU 2021 565; 2022 300; 2021 491; FF 2019 3935).
-[^151]: RS 120
-[^152]: RS 142.20
-[^153]: RS 351.1
-[^154]: DCF del 15 ott. 2008.
-[^155]: Le mod. possono essere consultate alla RU 2008 4989.
-[^156]: Le disp. di coordinamento possono essere consultate alla RU 2008 4989.
-[^157]: RS 0.362.31
-[^158]: RS 0.362.1
-[^159]: RS 0.362.11
-[^160]: RS 0.362.32
-[^161]: RS 0.362.33
-[^162]: RS 0.362.311
-[^163]: Regolamento (UE) 2016/794 del Parlamento europeo e del Consiglio, dell’11 maggio 2016, che istituisce l’Agenzia dell’Unione europea per la cooperazione nell’attività di contrasto (Europol) e sostituisce e abroga le decisioni del Consiglio 2009/371/GAI, 2009/934/GAI, 2009/935/GAI, 2009/936/GAI e 2009/968/GAI, versione della GU L 135 del 24.5.2016, pag. 53; modificata da ultimo dal regolamento (UE) 2022/991, GU L 169 del 27.6.2022, pag. 1.
-[^164]: Codice penale (RS 311.0)
-[^165]: LF del 25 set. 2015 sulle attività informative (RS 121)
-[^166]: L del 3 ott. 1951 sugli stupefacenti (RS 812.121)
-[^167]: LF del 21 mar. 2003 sull’energia nucleare (RS 732.1)
-[^168]: LF del 16 dic. 2005 sugli stranieri e la loro integrazione (RS 142.20)
-[^169]: L del 19 dic. 2003 sulle cellule staminali (RS 810.31)
-[^170]: L del 18 dic. 1998 sulla medicina della procreazione (RS 810.11)
-[^171]: L dell’8 ott. 2004 sui trapianti (RS 810.21)
-[^172]: L del 20 giu. 2003 sul trasferimento dei beni culturali (RS 444.1)
-[^173]: LF del 22 mar. 1974 sul diritto penale amministrativo (RS 313.0)
-[^174]: LF del 14 dic. 1990 sull’imposta federale diretta (RS 642.11)
-[^175]: LF del 14 dic. 1990 sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni (RS 642.14)
-[^176]: L del 23 giu. 2006 sugli investimenti collettivi (RS 951.31)
-[^177]: LF del 6 ott. 1995 sugli ostacoli tecnici al commercio (RS 946.51)
-[^178]: L del 19 giu. 2015 sull’infrastruttura finanziaria (RS 958.1)
-[^179]: L del 28 ago. 1992 sulla protezione dei marchi (RS 232.11)
-[^180]: L del 5 ott. 2001 sul design (RS 232.12)
-[^181]: L del 9 ott. 1992 sul diritto d’autore (RS 231.1)
-[^182]: L del 25 giu. 1954 sui brevetti (RS 232.14)
-[^183]: L del 20 giu. 1997 sulle armi (RS 514.54)
-[^184]: LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette (RS 453)
-[^185]: L del 7 ott. 1983 sulla protezione dell’ambiente (RS 814.01)
-[^186]: LF del 24 gen. 1991 sulla protezione delle acque (RS 814.20)
-[^187]: L del 22 mar. 1991 sulla radioprotezione (RS 814.50)
-[^188]: L del 21 mar. 2003 sull’ingegneria genetica (RS 814.91)
-[^189]: L del 17 giu. 2011 sulla promozione dello sport (RS 415.0)
-[^190]: L del 20 giu. 2014 sulle derrate alimentari (RS 817.0)
-[^191]: L del 15 dic. 2000 sugli agenti terapeutici (RS 812.21)
+[^128]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^129]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
+[^130]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
+[^131]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^132]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
+[^133]: Cfr. nota a piè di pagina relativa all’art. 16a cpv. 1.
+[^134]: Introdotta dall’all. 1 n. 4 del DF del 19 mar. 2021 che approva e traspone nel diritto sviz-zero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i si-stemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^135]: Nuovo testo giusta l’all. 1 n. 11 della LF del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2022 232, 2023 650; FF 2017 2563).
+[^136]: Introdotta dall’all. 3 n. 6 della LF del 21 mar. 2025 sui dati dei passeggeri aerei, in vigore dal 1° nov. 2026 (RU 2025 739; 2026 510; FF 2024 1485).
+[^137]: RS 351.1
+[^138]: Nuovo testo giusta l’all. 1 n. 11 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2022 232; 2023 650; FF 2017 2563).
+[^139]: Introdotta dall’all. n. 3 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^140]: RS 941.42
+[^141]: Originaria lett. m. Introdotta dalla cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^142]: RS 142.20
+[^143]: RS 142.31
+[^144]: Introdotta dall’all. n. 4 del DF del 16 dic. 2022 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2021/1150 e (UE) 2021/1152 che definiscono le condizioni di accesso agli altri sistemi di informazione UE ai fini del sistema europeo di informazione e autorizzazione ai viaggi (ETIAS), in vigore dal 15 giu. 2025 (RU 2025 349; FF 2022 1449).
+[^145]: Introdotta dall’all. n. 5 della L del 26 set. 2025 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 323; FF 2024 1607).
+[^146]: RS 955.3
+[^147]: Introdotto dalla cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^148]: RS 311.0
+[^149]: RS 0.351.933.6
+[^150]: RS 351.93
+[^151]: RS 351.1
+[^152]: Introdotto dalla cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^153]: RS 312.0
+[^154]: RS 120
+[^155]: Nuovo testo giusta la cifra I n. 9 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^156]: Nuovo testo giusta l’all. 1 cifra II n. 30 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^157]: Nuovo testo giusta l’all. n. 2 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° set. 2023 (RU 2021 565; 2022 300; 2021 491; FF 2019 3935).
+[^158]: RS 120
+[^159]: RS 142.20
+[^160]: RS 351.1
+[^161]: DCF del 15 ott. 2008.
+[^162]: Le mod. possono essere consultate alla RU 2008 4989.
+[^163]: Le disp. di coordinamento possono essere consultate alla RU 2008 4989.
+[^164]: RS 0.362.31
+[^165]: RS 0.362.1
+[^166]: RS 0.362.11
+[^167]: RS 0.362.32
+[^168]: RS 0.362.33
+[^169]: RS 0.362.311
+[^170]: Regolamento (UE) 2016/794 del Parlamento europeo e del Consiglio, dell’11 maggio 2016, che istituisce l’Agenzia dell’Unione europea per la cooperazione nell’attività di contrasto (Europol) e sostituisce e abroga le decisioni del Consiglio 2009/371/GAI, 2009/934/GAI, 2009/935/GAI, 2009/936/GAI e 2009/968/GAI, versione della GU L 135 del 24.5.2016, pag. 53; modificata da ultimo dal regolamento (UE) 2022/991, GU L 169 del 27.6.2022, pag. 1.
+[^171]: Codice penale (RS 311.0).
+[^172]: LF del 25 set. 2015 sulle attività informative (RS 121).
+[^173]: L del 3 ott. 1951 sugli stupefacenti (RS 812.121).
+[^174]: LF del 21 mar. 2003 sull’energia nucleare (RS 732.1).
+[^175]: LF del 16 dic. 2005 sugli stranieri e la loro integrazione (RS 142.20).
+[^176]: L del 19 dic. 2003 sulle cellule staminali (RS 810.31).
+[^177]: L del 18 dic. 1998 sulla medicina della procreazione (RS 810.11).
+[^178]: L dell’8 ott. 2004 sui trapianti (RS 810.21).
+[^179]: L del 20 giu. 2003 sul trasferimento dei beni culturali (RS 444.1).
+[^180]: LF del 22 mar. 1974 sul diritto penale amministrativo (RS 313.0).
+[^181]: LF del 14 dic. 1990 sull’imposta federale diretta (RS 642.11).
+[^182]: LF del 14 dic. 1990 sull’armonizzazione delle imposte dirette dei Cantoni e dei Comuni (RS 642.14).
+[^183]: L del 23 giu. 2006 sugli investimenti collettivi (RS 951.31).
+[^184]: LF del 6 ott. 1995 sugli ostacoli tecnici al commercio (RS 946.51).
+[^185]: L del 19 giu. 2015 sull’infrastruttura finanziaria (RS 958.1).
+[^186]: L del 28 ago. 1992 sulla protezione dei marchi (RS 232.11).
+[^187]: L del 5 ott. 2001 sul design (RS 232.12).
+[^188]: L del 9 ott. 1992 sul diritto d’autore (RS 231.1).
+[^189]: L del 25 giu. 1954 sui brevetti (RS 232.14).
+[^190]: L del 20 giu. 1997 sulle armi (RS 514.54).
+[^191]: LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette (RS 453).
+[^192]: L del 7 ott. 1983 sulla protezione dell’ambiente (RS 814.01).
+[^193]: LF del 24 gen. 1991 sulla protezione delle acque (RS 814.20).
+[^194]: L del 22 mar. 1991 sulla radioprotezione (RS 814.50).
+[^195]: L del 21 mar. 2003 sull’ingegneria genetica (RS 814.91).
+[^196]: L del 17 giu. 2011 sulla promozione dello sport (RS 415.0).
+[^197]: L del 20 giu. 2014 sulle derrate alimentari (RS 817.0).
+[^198]: L del 15 dic. 2000 sugli agenti terapeutici (RS 812.21).
