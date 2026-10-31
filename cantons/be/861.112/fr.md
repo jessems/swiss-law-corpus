@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "861.112"
 title: "Verordnung über die Datenbearbeitung im Asyl-, Flüchtlings- und Ausländerbereich"
 lang: "fr"
-version: "2026-09-01"
-source: "https://www.lexfind.ch/tolv/262077/fr"
+version: "2026-11-01"
+source: "https://www.lexfind.ch/tolv/262925/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32692"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur le traitement des données dans le domaine de l'asile, des réfugiés et
 des étrangers (ODARE)
-du 20.05.2020 (état au 01.09.2026)
+du 20.05.2020 (état au 01.11.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 52 de la loi du 3 décembre 2019 sur l'aide sociale dans le domaine
@@ -153,19 +153,23 @@ et l'utilisation des fonctionnalités sont admissibles dans la mesure où l'acco
 3.1 Généralités
 Art. 9
 1
-L'OIAS assure la sécurité de l'information et la protection des données pour
-l'ensemble du système ARE. *
+L'OIAS veille à l'application des mesures de sécurité requises selon l'ordonnance du 9 septembre 2026 sur la sécurité de l'information et des données
+(OSID)5) en vue de la protection du système ARE dans son ensemble. Il établit
+en particulier les documents requis et les soumet pour contrôle préalable à l'autorité cantonale de protection des données (art. 20 LCPD). *
+5)
+
+RSB 152.091
+
+861.112
+
+4
+
 2
 
 L'OIAS et l'OPOP sont au surplus responsables, chacun dans son domaine
 de compétences, de la sécurité de l'information et de la protection des données
 (SIPD) du système ARE, en application de la législation sur la protection des
 données et de la législation spéciale.
-
-861.112
-
-4
-
 3
 
 Ils édictent les directives ou prononcent les décisions visant à mettre en
@@ -187,7 +191,7 @@ Art. 11 Saisie de données par l'assureur-maladie
 1
 Pour permettre au service d'exécution compétent de déterminer l'aide matérielle pour les frais médicaux de base selon l'article 25 de l'ordonnance du
 20 mai 2020 sur l'aide sociale dans le domaine de l'asile et des réfugiés
-(OAAR)5), l'assureur-maladie compétent en vertu de l'article 82a de la loi fédérale du 26 juin 1998 sur l'asile (LAsi)6) est autorisé à saisir les données personnelles suivantes dans le système ARE:
+(OAAR)6), l'assureur-maladie compétent en vertu de l'article 82a de la loi fédérale du 26 juin 1998 sur l'asile (LAsi)7) est autorisé à saisir les données personnelles suivantes dans le système ARE:
 a
 b
 c
@@ -203,23 +207,23 @@ Les données visées à l'annexe 1 ne sont conservées qu'aussi longtemps
 qu'elles sont appropriées et nécessaires à la réalisation du but de la LAAR et
 de la Li LFAE. La durée de conservation maximale est de
 a
-b
-c
-
-5)
 6)
+7)
 
 cinq ans après le décès de la personne concernée,
-dix ans après la naturalisation de la personne concernée,
-quinze ans après la fin du séjour en Suisse de la personne concernée ou
-après son départ du canton de Berne.
-
 RSB 861.111
 RS 142.31
 
 5
 
 861.112
+
+b
+c
+
+dix ans après la naturalisation de la personne concernée,
+quinze ans après la fin du séjour en Suisse de la personne concernée ou
+après son départ du canton de Berne.
 
 Art. 13 Archivage
 1
@@ -252,6 +256,7 @@ Décision
 24.06.2026
 24.06.2026
 24.06.2026
+09.09.2026
 
 Entrée en vigueur
 01.07.2020
@@ -260,6 +265,7 @@ Entrée en vigueur
 01.09.2026
 01.09.2026
 01.09.2026
+01.11.2026
 
 Elément
 
@@ -273,11 +279,13 @@ Art. 4 al. 2
 Art. 8
 Art. 8 al. 1
 Art. 9 al. 1
+Art. 9 al. 1
 
 première version
 modifié
 modifié
 titre modifié
+modifié
 modifié
 modifié
 
@@ -287,6 +295,7 @@ modifié
 26-047
 26-047
 26-047
+26-051
 
 7
 
@@ -302,6 +311,7 @@ Art. 4 al. 2
 Art. 8
 Art. 8 al. 1
 Art. 9 al. 1
+Art. 9 al. 1
 Art. 13 al. 1
 
 20.05.2020
@@ -309,6 +319,7 @@ Art. 13 al. 1
 24.06.2026
 24.06.2026
 24.06.2026
+09.09.2026
 18.12.2024
 
 Entrée en vigueur
@@ -317,6 +328,7 @@ Entrée en vigueur
 01.09.2026
 01.09.2026
 01.09.2026
+01.11.2026
 01.02.2025
 
 Modification
@@ -329,12 +341,14 @@ titre modifié
 modifié
 modifié
 modifié
+modifié
 
 20-056
 26-047
 26-047
 26-047
 26-047
+26-051
 25-002
 
 1
