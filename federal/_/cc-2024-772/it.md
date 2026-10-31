@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/772"
 title: "Ordinanza del 27 novembre 2024 concernente la legge federale sugli obiettivi in materia di protezione del clima, l’innovazione e il rafforzamento della sicurezza energetica (Ordinanza sulla protezione del clima, OOCli)"
 short: "OOCli"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/772/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2024-772-20260101-it-xml.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/772/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2024-772-20261101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza<br>concernente la legge federale sugli obiettivi in materia di protezi
 
 (Ordinanza sulla protezione del clima, OOCli)
 
-del 27 novembre 2024 (Stato 1° gennaio 2026)
+del 27 novembre 2024 (Stato 1° novembre 2026)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 3 capoverso 5, 4 capoverso 2, 6 capoverso 3, 7, 11 capoverso 1 <br>e 13 capoverso 1 della legge federale del 30 settembre 2022[^1] sugli obiettivi <br>in materia di protezione del clima, l’innovazione e il rafforzamento della sicurezza energetica (LOCli);<br>vista la legge del 23 dicembre 2011[^2] sul CO<sub>2</sub>,
+visti gli articoli 3 capoverso 5, 4 capoverso 2, 6 capoverso 3, 7, 10 capoverso 3, 11 capoverso 1 e 13 capoverso 1 della legge federale del 30 settembre 2022[^1] sugli obiettivi in materia di protezione del clima, l’innovazione e il rafforzamento della sicurezza energetica (LOCli);<br>vista la legge del 23 dicembre 2011[^2] sul CO<sub>2</sub>,[^3]
 
 ordina:
 
@@ -33,7 +33,8 @@ La presente ordinanza disciplina:
 - b. la promozione di tecnologie e processi innovativi destinati a favorire l’attuazione dei cronoprogrammi o di singole misure da essi previste (art. 6 LOCli);
 - c. la copertura dei rischi legati agli investimenti in infrastrutture pubbliche necessari per raggiungere l’obiettivo del saldo netto pari a zero (art. 7 LOCli);
 - d. la rete di coordinamento per l’adattamento agli effetti dei cambiamenti climatici e per la protezione contro tali effetti (art. 8 LOCli);
-- e. il test volontario per verificare l’orientamento dei flussi finanziari verso investimenti rispettosi del clima (art. 9 LOCli).
+- e. il test volontario per verificare l’orientamento dei flussi finanziari verso investimenti rispettosi del clima (art. 9 LOCli);
+- f.[^4] il ruolo esemplare di Confederazione e Cantoni (art. 10 LOCli).
 
 ###### Art. 2 Calcolo delle emissioni di gas serra
 
@@ -43,7 +44,7 @@ La presente ordinanza disciplina:
 
 <sup>3</sup> Il calcolo è effettuato sulla base delle attuali conoscenze scientifiche. L’Ufficio federale dell’ambiente (UFAM) pubblica raccomandazioni al riguardo.
 
-<sup>4</sup> Per la conversione delle emissioni di gas serra in CO<sub>2</sub> equivalenti (CO<sub>2</sub>eq) sono utilizzati i valori secondo l’allegato 1 dell’ordinanza del 30 novembre 2012[^3] sul CO<sub>2</sub>.
+<sup>4</sup> Per la conversione delle emissioni di gas serra in CO<sub>2</sub> equivalenti (CO<sub>2</sub>eq) sono utilizzati i valori secondo l’allegato 1 dell’ordinanza del 30 novembre 2012[^5] sul CO<sub>2</sub>.
 
 # Capitolo 2: Cronoprogrammi
 
@@ -60,7 +61,7 @@ I cronoprogrammi per imprese secondo l’articolo 5 LOCli comprendono almeno:
 - e. un percorso di riduzione per le emissioni dirette e indirette; tale percorso deve essere lineare per quanto possibile dal punto di vista tecnico, orientarsi ai valori indicativi di cui all’articolo 4 LOCli e contemplare obiettivi intermedi per gli anni 2030 e 2040;
 - f. un percorso di sviluppo delle capacità per l’impiego di NET con cui si prevede di compensare in Svizzera e all’estero, al più tardi entro il 2050, le emissioni di gas serra che non possono essere ridotte con i provvedimenti di cui alla lettera d.
 
-<sup>2</sup> Ai cronoprogrammi per l’orientamento dei flussi finanziari delle imprese del settore finanziario verso investimenti rispettosi del clima si applicano i requisiti minimi relativi a un piano di transizione di cui all’articolo 3 capoverso 3 lettera a dell’ordinanza del 23 novembre 2022[^4] concernente la relazione sulle questioni climatiche.
+<sup>2</sup> Ai cronoprogrammi per l’orientamento dei flussi finanziari delle imprese del settore finanziario verso investimenti rispettosi del clima si applicano i requisiti minimi relativi a un piano di transizione di cui all’articolo 3 capoverso 3 lettera a dell’ordinanza del 23 novembre 2022[^6] concernente la relazione sulle questioni climatiche.
 
 ###### Art. 4 Cronoprogrammi per settori
 
@@ -159,7 +160,7 @@ I provvedimenti devono soddisfare i seguenti requisiti:
 Agli operatori indicati di seguito è concesso un aiuto finanziario soltanto se soddisfano anche le seguenti condizioni:
 
 - a. operatori di impianti e di aeromobili che partecipano al sistema di scambio di quote di emissioni (SSQE) (art. 15–16*a* della legge del 23 dicembre 2011 sul CO<sub>2</sub>): se dimostrano in modo credibile e verificabile che i costi per l’attuazione dei provvedimenti sono eccessivamente elevati anche in una prospettiva di lungo periodo e che i provvedimenti non verrebbero realizzati senza l’aiuto finanziario;
-- b. operatori di impianti con un impegno di riduzione (art. 31 e 31*a* della legge sul CO<sub>2</sub>): se dimostrano in modo credibile e verificabile di rispettare il loro impegno di riduzione secondo l’articolo 67 o 68 dell’ordinanza del 30 novembre 2012[^5] sul CO<sub>2</sub> anche senza tenere conto dell’effetto dei provvedimenti promossi.
+- b. operatori di impianti con un impegno di riduzione (art. 31 e 31*a* della legge sul CO<sub>2</sub>): se dimostrano in modo credibile e verificabile di rispettare il loro impegno di riduzione secondo l’articolo 67 o 68 dell’ordinanza del 30 novembre 2012[^7] sul CO<sub>2</sub> anche senza tenere conto dell’effetto dei provvedimenti promossi.
 
 <sup>4</sup> Non sono concessi aiuti finanziari per i provvedimenti che non forniscono alcun contributo adeguato al raggiungimento degli obiettivi di cui all’articolo 3 LOCli o che non corrispondono alla politica energetica o climatica della Confederazione.
 
@@ -186,7 +187,7 @@ Agli operatori indicati di seguito è concesso un aiuto finanziario soltanto se 
 Un’associazione di categoria può presentare domanda per un programma di settore se i provvedimenti sono realizzati esclusivamente in imprese del settore che:
 
 - a. occupano meno di 250 collaboratori; e
-- b. presentano un consumo annuo di calore pari al massimo a 5 Gwh e di elettricità pari al massimo a 0,5 GWh.[^6]
+- b. presentano un consumo annuo di calore pari al massimo a 5 Gwh e di elettricità pari al massimo a 0,5 GWh.[^8]
 
 <sup>4</sup>
 
@@ -441,6 +442,88 @@ Ha in particolare i seguenti compiti:
 
 <sup>5</sup> Sulla base dei risultati del test, l’UFAM accerta lo stato dell’orientamento dei flussi finanziari verso investimenti rispettosi del clima e del contributo effettivo al raggiungimento degli obiettivi di cui all’articolo 3 LOCli. Pubblica tali risultati e la quota dei partecipanti in forma aggregata per settore.
 
+# Capitolo 5a:[^9] Ruolo esemplare di Confederazione e Cantoni
+
+###### Art. 30a Raggiungimento dell’obiettivo del saldo netto pari a zero
+
+<sup>1</sup> L’Amministrazione federale centrale secondo l’articolo 7 capoverso 1 dell’ordinanza del 25 novembre 1998[^10] sull’organizzazione del Governo e dell’Amministrazione (OLOGA), ad eccezione dell’Aggruppamento Difesa e dell’Ufficio federale dell’armamento (armasuisse), raggiunge o supera l’obiettivo del saldo netto pari a zero di cui all’articolo 3 capoverso 1 LOCli nelle sue sedi in Svizzera entro il 2040. Oltre alle emissioni dirette e indirette, considera gradualmente quelle a monte e a valle.
+
+<sup>2</sup> L’Amministrazione federale centrale per le sue sedi all’estero, l’esercito, l’Aggruppamento Difesa e armasuisse raggiungono o superano l’obiettivo del saldo netto pari a zero di cui all’articolo 3 capoverso 1 LOCli entro il 2050. Oltre alle emissioni dirette e indirette, considerano per quanto possibile quelle a monte e a valle.
+
+<sup>3</sup> L’UFAM acquista gli attestati nazionali o internazionali necessari per l’impiego di NET nell’Amministrazione federale centrale e nell’esercito.
+
+<sup>4</sup> Le amministrazioni centrali dei Cantoni, le unità amministrative dell’Amministrazione federale decentralizzata secondo l’allegato 1 OLOGA e le unità rese autonome della Confederazione secondo l’allegato 3 OLOGA si adoperano per raggiungere o superare a partire dal 2040 l’obiettivo del saldo netto pari a zero di cui all’articolo 3 capoverso 1 LOCli. Oltre alle emissioni dirette e indirette, considerano per quanto possibile quelle a monte e a valle.
+
+<sup>5</sup>
+
+L’Amministrazione federale centrale non deve considerare le seguenti emissioni negli obiettivi dei capoversi 1 e 2:
+
+- a. le emissioni a valle causate da attività sovvenzionate;
+- b. le emissioni a monte e a valle nel quadro di progetti legati alla cooperazione internazionale allo sviluppo e con i Paesi dell’Est, all’aiuto umanitario nonché al promovimento della pace e della sicurezza umana;
+- c. le emissioni dirette e indirette, nonché quelle a monte e a valle degli edifici sotto la responsabilità del settore dei PF secondo l’articolo 6 capoverso 3 dell’ordinanza del 5 dicembre 2008[^11] sulla gestione immobiliare e la logistica della Confederazione.
+
+###### Art. 30b Bilancio e visione complessiva da parte dell’Amministrazione federale centrale e dell’esercito
+
+<sup>1</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) provvede al bilancio delle emissioni dirette e indirette, nonché di quelle a monte e a valle, dell’Amministrazione federale centrale, ad eccezione dell’Aggruppamento Difesa e di armasuisse.
+
+<sup>2</sup> Elabora una visione complessiva del raggiungimento dell’obiettivo del saldo netto pari a zero da parte dell’Amministrazione federale centrale per le sedi in Svizzera, ad eccezione dell’Aggruppamento Difesa e di armasuisse, e ne coordina i necessari lavori. In particolare, definisce i metodi e gli standard applicati dall’Amministrazione federale centrale e dall’esercito.
+
+<sup>3</sup> Il Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS) provvede al bilancio delle emissioni dirette e indirette, nonché di quelle a monte e a valle, dell’esercito, dell’Aggruppamento Difesa e di armasuisse.
+
+<sup>4</sup> Elabora una visione complessiva del raggiungimento dell’obiettivo del saldo netto pari a zero da parte dell’esercito, dell’Aggruppamento Difesa e di armasuisse.
+
+###### Art. 30c Cronoprogrammi per l’Amministrazione federale centrale e l’esercito: coordinamento ed elaborazione
+
+<sup>1</sup> I dipartimenti e la Cancelleria federale sono responsabili del raggiungimento dell’obiettivo del saldo netto pari a zero nella loro sfera di competenza.
+
+<sup>2</sup> I dipartimenti designano le loro unità amministrative chiave che dispongono di leve importanti per il raggiungimento dell’obiettivo del saldo netto pari a zero e per l’attuazione delle misure e che possono contribuire in modo significativo alla riduzione delle emissioni.
+
+<sup>3</sup> I dipartimenti, la Cancelleria federale e le unità amministrative chiave elaborano per i loro settori i cronoprogrammi per il raggiungimento dell’obiettivo del saldo netto pari a zero.
+
+<sup>4</sup> Il DATEC elabora un cronoprogramma complessivo per le sedi dell’Amministrazione federale centrale in Svizzera, ad eccezione dell’Aggruppamento Difesa e di armasuisse; esso si basa sui cronoprogrammi dei dipartimenti e della Cancelleria federale. Per le sedi dell’Amministrazione federale centrale all’estero elabora un cronoprogramma distinto.
+
+<sup>5</sup> Il DDPS elabora un cronoprogramma distinto per l’esercito, l’Aggruppamento Difesa e armasuisse.
+
+<sup>6</sup> Il Consiglio federale approva il cronoprogramma complessivo e il cronoprogramma per le sedi all’estero di cui al capoverso 4 nonché il cronoprogramma del DDPS di cui al capoverso 5. Se necessario, incarica i dipartimenti e la Cancelleria federale di adeguare i loro cronoprogrammi di cui al capoverso 3 al cronoprogramma complessivo da esso approvato.
+
+<sup>7</sup> I cronoprogrammi per le sedi in Svizzera sono elaborati per la prima volta per la legislatura 2027–2031 e poi aggiornati in vista della legislatura successiva. Il primo cronoprogramma per le sedi dell’Amministrazione federale centrale all’estero è elaborato per la prima volta per la legislatura 2031–2035. Il cronoprogramma complessivo, il cronoprogramma per le sedi all’estero nonché il cronoprogramma del DDPS sono pubblicati.
+
+###### Art. 30d Cronoprogrammi per l’Amministrazione federale centrale e l’esercito: contenuto
+
+<sup>1</sup> Un cronoprogramma comprende le emissioni per le quali l’unità amministrativa che lo elabora ha la competenza decisionale e prende le decisioni di finanziamento.
+
+<sup>2</sup>
+
+Comprende almeno:
+
+- a. un bilancio delle emissioni dirette e indirette, nonché di quelle a monte e a valle;
+- b. una descrizione degli impianti e dei processi esistenti;
+- c. un’analisi indicante le soluzioni che consentono di ridurre le emissioni di gas serra per raggiungere l’obiettivo del saldo netto pari a zero e di impiegare NET e la misura in cui ciò è previsto;
+- d. i provvedimenti da adottare sulla base dell’analisi di cui alla lettera c per la riduzione delle emissioni di gas serra o l’impiego di NET;
+- e. un percorso di riduzione per le emissioni dirette e indirette, nonché quelle a monte e a valle; i percorsi di riduzione necessari per il raggiungimento dell’obiettivo del saldo netto pari a zero devono essere, per quanto possibile dal punto di vista tecnico e finanziario, continuativi e contemplare obiettivi intermedi;
+- f. in relazione a tutte le suddette emissioni, un percorso continuativo di sviluppo delle capacità per l’impiego di NET, per quanto possibile dal punto di vista finanziario, con cui si prevede di compensare, al più tardi entro l’anno dell’obiettivo del saldo netto pari a zero secondo l’articolo 30*a* capoversi 1 e 2, le emissioni dirette e indirette, nonché quelle a monte e a valle che non possono essere ridotte con i provvedimenti di cui alla lettera d;
+- g. le misure da adottare per l’adattamento agli effetti dei cambiamenti climatici di cui all’articolo 8 LOCli.
+
+###### Art. 30e Rapporto dell’Amministrazione federale centrale e dell’esercito
+
+<sup>1</sup> I dipartimenti e la Cancelleria federale provvedono a trasmettere annualmente al DATEC, tramite una piattaforma di collaborazione centrale, i dati grezzi necessari per il calcolo delle emissioni dirette e indirette e di quelle a monte e a valle dell’Amministrazione federale centrale, ad eccezione dell’Aggruppamento Difesa e di armasuisse.
+
+<sup>2</sup> Il DATEC calcola tutte le emissioni per l’Amministrazione federale centrale, ad eccezione dell’Aggruppamento Difesa e di armasuisse.
+
+<sup>3</sup> A partire dal 2027, negli anni in cui non viene presentato il rapporto di cui al capoverso 4, informa il Consiglio federale sullo stato del raggiungimento degli obiettivi da parte dell’Amministrazione federale centrale, ad eccezione dell’Aggruppamento Difesa e di armasuisse.
+
+<sup>4</sup> Al termine di ogni legislatura, per la prima volta nel 2032, riferisce al Consiglio federale sul raggiungimento degli obiettivi di riduzione delle emissioni dirette e indirette, nonché di quelle a monte e a valle, e sulle misure di adattamento ai cambiamenti climatici dell’Amministrazione federale centrale, ad eccezione dell’Aggruppamento Difesa e di armasuisse. Il rapporto è pubblicato.
+
+<sup>5</sup> Il DDPS calcola tutte le emissioni dell’esercito, dell’Aggruppamento Difesa e di armasuisse.
+
+<sup>6</sup> Al termine di ogni legislatura, per la prima volta nel 2032, riferisce al Consiglio federale sul raggiungimento degli obiettivi di riduzione delle emissioni dirette e indirette, nonché di quelle a monte e a valle, e sulle misure di adattamento ai cambiamenti climatici dell’esercito, dell’Aggruppamento Difesa e di armasuisse. Il rapporto è pubblicato.
+
+###### Art. 30f Basi per i Cantoni, l’Amministrazione federale decentralizzata e le unità rese autonome della Confederazione
+
+<sup>1</sup> I servizi specializzati competenti dell’Amministrazione federale centrale mettono a disposizione dei Cantoni, delle unità amministrative dell’Amministrazione federale decentralizzata secondo l’allegato 1 OLOGA[^12] e delle unità rese autonome della Confederazione secondo l’allegato 3 OLOGA, aiuti all’attuazione specifici per il bilancio delle emissioni di gas serra nonché basi, metodi e materiali per il raggiungimento dell’obiettivo del saldo netto pari a zero e promuovono il trasferimento di conoscenze.
+
+<sup>2</sup> Gli obiettivi strategici delle unità rese autonome della Confederazione secondo l’allegato 3 OLOGA prevedono prescrizioni per il raggiungimento dell’obiettivo del saldo netto pari a zero.
+
 # Capitolo 6: Disposizioni finali
 
 ###### Art. 31 Consulenza alle autorità esecutive
@@ -459,13 +542,13 @@ Ha in particolare i seguenti compiti:
 
 <sup>4</sup> L’UFAM pubblica ogni anno i risultati delle stime.
 
-###### Art. 33 Adeguamento dell’allegato 1
+###### Art. 33[^13] Adeguamento dell’allegato 1
 
-Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni adegua l’allegato 1 allo sviluppo scientifico.
+Il DATEC adegua l’allegato 1 allo sviluppo scientifico.
 
 ###### Art. 34 Modifica di un altro atto normativo
 
-La modifica dell’ordinanza del 1° novembre 2017[^7] sull’energia è disciplinata nell’allegato 3.
+La modifica dell’ordinanza del 1° novembre 2017[^14] sull’energia è disciplinata nell’allegato 3.
 
 ###### Art. 35 Entrata in vigore
 
@@ -479,7 +562,7 @@ Allegato 1
 
 ## 1 Categorizzazione: principio
 
-La categorizzazione delle emissioni a monte e a valle si basa sullo stato della scienza, segnatamente sullo standard «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» (2011)[^8] del Greenhouse Gas Protocol.
+La categorizzazione delle emissioni a monte e a valle si basa sullo stato della scienza, segnatamente sullo standard «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» (2011)[^15] del Greenhouse Gas Protocol.
 
 ## 2 Categorie di emissioni a monte
 
@@ -543,7 +626,7 @@ Allegato 2
 - 3.1
   Il CO<sub>2</sub> catturato deve provenire da uno degli impianti o da una delle fonti riportati qui di seguito:
   - a. impianti con emissioni di CO<sub>2</sub> derivanti da processi, come gli impianti per la produzione di clinker di cemento;
-  - b. impianti il cui scopo principale consiste nello smaltimento dei rifiuti urbani o speciali secondo l’articolo 3 lettere a e c dell’ordinanza del 4 dicembre 2015[^9] sui rifiuti;
+  - b. impianti il cui scopo principale consiste nello smaltimento dei rifiuti urbani o speciali secondo l’articolo 3 lettere a e c dell’ordinanza del 4 dicembre 2015[^16] sui rifiuti;
   - c. impianti esistenti per la produzione di calore di processo ad alta temperatura (800 gradi Celsius o superiore);
   - d. fonti biogene; o
   - e. l’atmosfera.
@@ -567,15 +650,22 @@ Allegato 3
 
 # Modifica di un altro atto normativo
 
-...[^10]
+…[^17]
 
 [^1]: RS 814.310
 [^2]: RS 641.71
-[^3]: RS 641.711
-[^4]: RS 221.434
+[^3]: Nuovo testo giusta la cifra I dell’O del 9 set. 2026, in vigore dal 1° nov. 2026 (RU 2026 478).
+[^4]: Introdotta dalla cifra I dell’O del 9 set. 2026, in vigore dal 1° nov. 2026 (RU 2026 478).
 [^5]: RS 641.711
-[^6]: Nuovo testo giusta la cifra III dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
-[^7]: RS 730.01
-[^8]: Lo standard «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» del Greenhouse Gas Protocol può essere consultato gratuitamente all’indirizzo Internet www.ghgprotocol.org > Standards & Guidance > Scope 3 Standard.
-[^9]: RS 814.600
-[^10]: La mod. può essere consultata nella RU 2024 772
+[^6]: RS 221.434
+[^7]: RS 641.711
+[^8]: Nuovo testo giusta la cifra III dell’O del 19 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 788).
+[^9]: Introdotto dalla cifra I dell’O del 9 set. 2026, in vigore dal 1° nov. 2026 (RU 2026 478).
+[^10]: RS 172.010.1
+[^11]: RS 172.010.21
+[^12]: RS 172.010.1
+[^13]: Nuovo testo giusta la cifra I dell’O del 9 set. 2026, in vigore dal 1° nov. 2026 (RU 2026 478).
+[^14]: RS 730.01
+[^15]: Lo standard «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» del Greenhouse Gas Protocol può essere consultato gratuitamente all’indirizzo Internet www.ghgprotocol.org > Standards & Guidance > Scope 3 Standard.
+[^16]: RS 814.600
+[^17]: La mod. può essere consultata nella RU 2024 772
