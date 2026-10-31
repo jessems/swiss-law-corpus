@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr)"
 short: "OFPr"
 lang: "it"
-version: "2026-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2003-748-20261001-it-xml-3.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2003-748-20261101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla formazione professionale
 
 (OFPr)
 
-del 19 novembre 2003 (Stato 1° ottobre 2026)
+del 19 novembre 2003 (Stato 1° novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -476,33 +476,50 @@ I formatori attivi in corsi interaziendali e in altri luoghi di formazione equiv
   - 1. 600 ore di studio se operano a titolo principale,
   - 2. 300 ore di studio se operano a titolo accessorio.
 
-###### Art. 46 Docenti attivi nella formazione scolastica di base e nella preparazione alla maturità professionale (art. 46 LFPr)
+###### Art. 46[^24] Docenti attivi nella formazione scolastica di base e nella preparazione alla maturità professionale (art. 46 LFPr)
 
-<sup>1</sup>
-
-I docenti attivi nella formazione scolastica di base e nella preparazione alla maturità professionale devono disporre di un’abilitazione all’insegnamento per il grado secondario II con le seguenti qualifiche:
-
-- a. formazione pedagogico-professionale a livello universitario;
-- b. formazione disciplinare convalidata da un diploma di grado terziario;
-- c. esperienza aziendale di sei mesi.
+<sup>1</sup> I docenti attivi nella formazione scolastica di base e nella preparazione alla maturità professionale devono essere abilitati all’insegnamento per il livello secondario II.
 
 <sup>2</sup>
 
-L’abilitazione all’insegnamento di materie professionali specifiche presuppone:
+Per docenti attivi nella formazione scolastica di base e nella preparazione alla maturità professionale si intendono:
 
-- a. un diploma corrispondente di formazione professionale superiore o di una scuola universitaria;
-- b.
-  una formazione pedagogico-professionale di:
-  - 1. 1800 ore di studio in caso di attività principale,
-  - 2. 300 ore di studio in caso di attività accessoria.
+- a. i docenti di materie professionali specifiche;
+- b. i docenti di cultura generale;
+- c. i docenti di educazione fisica;
+- d. i docenti di materie della maturità professionale.
 
 <sup>3</sup>
 
-Per insegnare la cultura generale, l’educazione fisica o materie che richiedono studi a livello universitario sono necessari:
+I docenti di materie professionali specifiche sono abilitati all’insegnamento per il livello secondario II se dispongono di un’esperienza aziendale di sei mesi nonché delle seguenti qualifiche:
 
-- a. un’abilitazione all’insegnamento nella scuola obbligatoria completata da una qualifica supplementare per l’insegnamento della cultura generale e dell’educazione fisica conformemente al programma d’insegnamento corrispondente nonché una formazione pedagogico-professionale di 300 ore di studio;
-- b. una corrispondente abilitazione all’insegnamento liceale, completata da una formazione pedagogico-professionale di 300 ore di studio; oppure
-- c. studi corrispondenti di livello universitario completati da una formazione pedagogico-professionale di 1800 ore di studio.[^24]
+- a.
+  una formazione pedagogico-professionale di:
+  - 1. 1800 ore di studio se esercitano un’attività di formazione a titolo principale,
+  - 2. 300 ore di studio se esercitano un’attività di formazione a titolo accessorio;
+- b. un diploma corrispondente di formazione professionale superiore o di una scuola universitaria.
+
+<sup>4</sup>
+
+I docenti di cultura generale sono abilitati all’insegnamento per il livello secondario II se dispongono di un’esperienza aziendale di sei mesi nonché di una delle seguenti qualifiche:
+
+- a. una formazione pedagogico-professionale di livello universitario di 1800 ore di studio e un diploma di una scuola universitaria; oppure
+- b. una formazione pedagogico-professionale di livello universitario di 300 ore di studio e un’abilitazione all’insegnamento nella scuola obbligatoria o un’abilitazione all’insegnamento liceale, entrambe completate da una qualifica in cultura generale con le competenze del programma d’insegnamento corrispondente.
+
+<sup>5</sup>
+
+I docenti di educazione fisica sono abilitati all’insegnamento per il livello secondario II se dispongono di un’esperienza aziendale di sei mesi nonché di una delle seguenti qualifiche:
+
+- a. una formazione pedagogico-professionale di livello universitario di 1800 ore di studio e un diploma di una scuola universitaria nel campo specifico insegnato;
+- b. una formazione pedagogico-professionale di livello universitario di 300 ore di studio e un’abilitazione all’insegnamento liceale per l’educazione fisica; oppure
+- c. una formazione pedagogico-professionale di livello universitario di 300 ore di studio e un’abilitazione all’insegnamento nella scuola obbligatoria, completata da una qualifica supplementare per l’insegnamento dell’educazione fisica.
+
+<sup>6</sup>
+
+I docenti di materie della maturità professionale sono abilitati all’insegnamento per il livello secondario II se dispongono di un’esperienza aziendale di sei mesi nonché di una delle seguenti qualifiche:
+
+- a. una formazione pedagogico-professionale di livello universitario di 1800 ore di studio e un diploma di una scuola universitaria nel campo specifico insegnato; oppure
+- b. una formazione pedagogico-professionale di livello universitario di 300 ore di studio e un’abilitazione all’insegnamento liceale nel campo specifico insegnato.
 
 ###### Art. 47 Attività di formazione a titolo accessorio (art. 45 e 46 LFPr)
 
@@ -510,7 +527,7 @@ Per insegnare la cultura generale, l’educazione fisica o materie che richiedon
 
 <sup>2</sup> L’attività professionale principale occupa almeno la metà dell’orario di lavoro settimanale.
 
-<sup>3</sup> Chi insegna mediamente meno di quattro ore settimanali non è soggetto alle prescrizioni di cui agli articoli 45 lettera c e 46 capoverso 2 lettera b numero 2.
+<sup>3</sup> Chi insegna mediamente meno di quattro ore settimanali non è soggetto alle prescrizioni di cui agli articoli 45 lettera c numero 2 e 46 capoverso 3 lettera a numero 2.[^25]
 
 ## Sezione 3: Formazione pedagogico-professionale
 
@@ -565,9 +582,9 @@ I diplomi e gli attestati di frequentazione dei corsi sono riconosciuti se:
 - a. il programma di formazione previsto concorda con i programmi quadro d’insegnamento conformemente all’articolo 49;
 - b. ne è garantito lo svolgimento ineccepibile.
 
-## Sezione 6: ...
+## Sezione 6: …
 
-###### Art. 53 e 54[^25]
+###### Art. 53 e 54[^26]
 
 # Capitolo 7: Orientamento professionale, negli studi e nella carriera
 
@@ -639,13 +656,13 @@ Nei costi netti non sono considerati:
 
 <sup>3</sup> La SEFRI può, mediante istruzioni, prevedere un’altra articolazione.
 
-###### Art. 61 Ripartizione della quota della Confederazione (art. 52 LFPr)[^26]
+###### Art. 61 Ripartizione della quota della Confederazione (art. 52 LFPr)[^27]
 
 La quota della Confederazione è suddivisa nel modo seguente:
 
 - a. prestazioni della Confederazione ai sensi degli articoli 4 capoverso 2 e 48 LFPr;
 - b. contributi ai sensi degli articoli 54 e 55 LFPr;
-- c.[^27] contributi ai sensi degli articoli 56 e 56*a* LFPr;
+- c.[^28] contributi ai sensi degli articoli 56 e 56*a* LFPr;
 - d. contributi forfettari ai sensi dell’articolo 53 LFPr.
 
 ## Sezione 2: Contributi forfettari (art. 53 LFPr)
@@ -663,13 +680,13 @@ Il credito della Confederazione per contributi forfettari a favore dei Cantoni s
 
 <sup>3</sup> A un Cantone che non assume compiti nel settore della formazione professionale superiore e della formazione professionale continua è versato un contributo forfettario conseguentemente inferiore.
 
-<sup>4</sup> …[^28]
+<sup>4</sup> …[^29]
 
 <sup>5</sup> La SEFRI versa i contributi annualmente in due rate.
 
-## Sezione 3: Contributi per progetti di sviluppo della formazione professionale e della qualità nonché per prestazioni particolari di interesse pubblico[^29]
+## Sezione 3: Contributi per progetti di sviluppo della formazione professionale e della qualità nonché per prestazioni particolari di interesse pubblico[^30]
 
-###### Art. 63 Contributi per progetti di sviluppo della formazione professionale e della qualità (art. 4 e 54 LFPr)[^30]
+###### Art. 63 Contributi per progetti di sviluppo della formazione professionale e della qualità (art. 4 e 54 LFPr)[^31]
 
 <sup>1</sup> I contributi federali per progetti di sviluppo della formazione professionale ai sensi dell’articolo 54 LFPr coprono al massimo il 60 per cento dei costi. In caso di eccezioni motivate possono raggiungere l’80 per cento.
 
@@ -686,7 +703,7 @@ I contributi sono calcolati:
 
 <sup>1</sup> I contributi federali per prestazioni particolari di interesse pubblico ai sensi dell’articolo 55 LFPr coprono al massimo il 60 per cento dei costi. In caso di eccezioni motivate possono raggiungere l’80 per cento.
 
-<sup>1bis</sup> ...[^31]
+<sup>1bis</sup> …[^32]
 
 <sup>2</sup>
 
@@ -698,15 +715,15 @@ I contributi sono commisurati:
 
 <sup>3</sup> I contributi sono concessi per al massimo cinque anni. È possibile una proroga.
 
-## Sezione 4: Contributi per lo svolgimento degli esami federali di professione e degli esami professionali federali superiori, nonché per i cicli di formazione delle scuole specializzate superiori[^32]
+## Sezione 4: Contributi per lo svolgimento degli esami federali di professione e degli esami professionali federali superiori, nonché per i cicli di formazione delle scuole specializzate superiori[^33]
 
-###### Art. 65[^33] Contributi per lo svolgimento di esami federali di professione<br>ed esami professionali federali superiori (art. 56 LFPr)
+###### Art. 65[^34] Contributi per lo svolgimento di esami federali di professione<br>ed esami professionali federali superiori (art. 56 LFPr)
 
 <sup>1</sup> I contributi federali ai sensi dell’articolo 56 LFPr per lo svolgimento di esami federali di professione ed esami professionali federali superiori coprono al massimo il 60 per cento dei costi.
 
 <sup>2</sup> Per gli esami che risultano particolarmente onerosi per ragioni legate alla materia, può essere concesso un contributo pari al massimo all’80 per cento dei costi. Le domande di contributo devono essere specialmente motivate.
 
-###### Art. 65a[^34] Contributi per i cicli di formazione delle scuole specializzate superiori (art. 56 LFPr)
+###### Art. 65a[^35] Contributi per i cicli di formazione delle scuole specializzate superiori (art. 56 LFPr)
 
 <sup>1</sup> I contributi federali ai sensi dell’articolo 56 LFPr per i cicli di formazione delle scuole specializzate superiori coprono al massimo il 25 per cento dei costi.
 
@@ -717,13 +734,13 @@ I contributi a favore di cicli di formazione delle scuole specializzate superior
 - a. i cicli di formazione sono offerti da organizzazioni del mondo del lavoro d’importanza nazionale e attive su tutto il territorio del Paese;
 - b. per i cicli di formazione non vengono pagati contributi cantonali.
 
-## Sezione 5: Procedura di concessione dei contributi (art. 57 LFPr)[^35]
+## Sezione 5: Procedura di concessione dei contributi (art. 57 LFPr)[^36]
 
-###### Art. 66 ...[^36]
+###### Art. 66 …[^37]
 
-<sup>1</sup> La SEFRI emana direttive sulla presentazione delle richieste, sul ricorso a esperti, sul preventivo e sul rendiconto di progetti ai sensi degli articoli 54–56 LFPr.[^37]
+<sup>1</sup> La SEFRI emana direttive sulla presentazione delle richieste, sul ricorso a esperti, sul preventivo e sul rendiconto di progetti ai sensi degli articoli 54–56 LFPr.[^38]
 
-<sup>2</sup> *...*[^38]
+<sup>2</sup> …[^39]
 
 <sup>3</sup>
 
@@ -742,7 +759,7 @@ Per un progetto ai sensi dell’articolo 54 LFPr, nella decisione la SEFRI stabi
 - b. i provvedimenti consequenziali e di attuazione;
 - c. l’informazione sui risultati e la loro divulgazione.
 
-## Sezione 6:[^39] Contributi alle persone che hanno seguito i corsi di preparazione (art. 56a e 56b LFPr)
+## Sezione 6:[^40] Contributi alle persone che hanno seguito i corsi di preparazione (art. 56a e 56b LFPr)
 
 ###### Art. 66a Domande di contributi e momento di presentazione
 
@@ -816,7 +833,7 @@ La SEFRI versa contributi parziali se:
 
 <sup>3</sup> La SEFRI versa i contributi esclusivamente alle persone che hanno seguito i corsi.
 
-<sup>4</sup> Se entro il termine stabilito nell’articolo 66*d* capoverso 1 lettera b numero 2 non perviene alcuna decisione concernente il superamento o il mancato superamento dell’esame federale di professione o dell’esame professionale federale superiore, il contributo versato diventa esigibile. Si applicano le disposizioni della legge del 5 ottobre 1990[^40] sui sussidi.
+<sup>4</sup> Se entro il termine stabilito nell’articolo 66*d* capoverso 1 lettera b numero 2 non perviene alcuna decisione concernente il superamento o il mancato superamento dell’esame federale di professione o dell’esame professionale federale superiore, il contributo versato diventa esigibile. Si applicano le disposizioni della legge del 5 ottobre 1990[^41] sui sussidi.
 
 ###### Art. 66f Tasso di contribuzione, tetto massimo e costi computabili dei corsi
 
@@ -831,11 +848,11 @@ Il tetto massimo dei costi computabili dei corsi per ogni persona avente diritto
 
 <sup>3</sup> È considerata computabile soltanto la parte dei costi del corso finalizzata direttamente alla trasmissione di conoscenze utili per l’esame federale di professione o l’esame professionale federale superiore. In particolare, non sono considerate computabili le spese per i viaggi, il vitto e il pernottamento.
 
-<sup>4</sup> Non sono computabili i costi dei corsi che ricevono contributi nell’ambito dell’Accordo intercantonale del 22 marzo 2012[^41] sui contributi per i cicli di formazione delle scuole specializzate superiori (ASSS).
+<sup>4</sup> Non sono computabili i costi dei corsi che ricevono contributi nell’ambito dell’Accordo intercantonale del 22 marzo 2012[^42] sui contributi per i cicli di formazione delle scuole specializzate superiori (ASSS).
 
 ###### Art. 66g Lista dei corsi di preparazione
 
-<sup>1</sup> La SEFRI gestisce una lista dei corsi di preparazione. La lista è parte integrante dell’ordinanza e viene pubblicata sotto forma di rinvio (art. 5 cpv. 1 lett. c della legge sulle pubblicazioni ufficiali del 18 giugno 2004[^42]). La lista è accessibile in forma elettronica[^43]. La SEFRI aggiorna la lista annualmente.
+<sup>1</sup> La SEFRI gestisce una lista dei corsi di preparazione. La lista è parte integrante dell’ordinanza e viene pubblicata sotto forma di rinvio (art. 5 cpv. 1 lett. c della legge sulle pubblicazioni ufficiali del 18 giugno 2004[^43]). La lista è accessibile in forma elettronica[^44]. La SEFRI aggiorna la lista annualmente.
 
 <sup>2</sup>
 
@@ -883,15 +900,15 @@ L’operatore del corso rilascia alle persone che hanno seguito il corso una ric
 
 <sup>2</sup> La delega è fatta tramite una convenzione sulle prestazioni.
 
-## Sezione 7: Riduzione o rifiuto dei contributi federali (art. 58 LFPr)[^44]
+## Sezione 7: Riduzione o rifiuto dei contributi federali (art. 58 LFPr)[^45]
 
 ###### Art. 67
 
 La riduzione o il rifiuto dei contributi federali secondo l’articolo 58 LFPr sono determinati in base alla gravità della violazione dei doveri da parte del beneficiario. La riduzione è di al massimo un terzo.
 
-## Sezione 8: Fondo per la formazione professionale[^45]
+## Sezione 8: Fondo per la formazione professionale[^46]
 
-###### Art. 68 Richiesta di dichiarazione di obbligatorietà[^46] (art. 60 LFPr)
+###### Art. 68 Richiesta di dichiarazione di obbligatorietà[^47] (art. 60 LFPr)
 
 <sup>1</sup>
 
@@ -912,9 +929,9 @@ La domanda è presentata per scritto alla SEFRI e contiene segnatamente le segue
 
 <sup>3</sup> L’organizzazione dispone di una propria istituzione di formazione ai sensi dell’articolo 60 capoverso 4 lettera b LFPr, se propone direttamente un’offerta che si occupa prevalentemente di formazione e di formazione continua nel ramo o se partecipa a una simile offerta.
 
-<sup>4 a <sup>7</sup></sup> …[^47]
+<sup>4–7</sup> …[^48]
 
-###### Art. 68a[^48] Riscossione dei contributi (art. 60 LFPr)
+###### Art. 68a[^49] Riscossione dei contributi (art. 60 LFPr)
 
 <sup>1</sup> L’organizzazione del mondo del lavoro addebita i contributi alle aziende assoggettate.
 
@@ -922,26 +939,26 @@ La domanda è presentata per scritto alla SEFRI e contiene segnatamente le segue
 
 <sup>3</sup> L’organizzazione del mondo del lavoro dispone in merito ai contributi mediante decisione se l’azienda lo richiede o è inadempiente.
 
-<sup>4</sup> Le decisioni sui contributi passate in giudicato sono parificate alle decisioni giudiziarie ai sensi dell’articolo 80 della legge federale dell’11 aprile 1889[^49] sulla esecuzione e sul fallimento.
+<sup>4</sup> Le decisioni sui contributi passate in giudicato sono parificate alle decisioni giudiziarie ai sensi dell’articolo 80 della legge federale dell’11 aprile 1889[^50] sulla esecuzione e sul fallimento.
 
-###### Art. 68b[^50] Verifica dell’utilizzazione delle risorse del fondo, tenuta dei conti e revisione (art. 60 LFPr)
+###### Art. 68b[^51] Verifica dell’utilizzazione delle risorse del fondo, tenuta dei conti e revisione (art. 60 LFPr)
 
 <sup>1</sup> L’utilizzazione delle risorse del fondo è verificata periodicamente.
 
-<sup>2</sup> Per la tenuta dei conti dei fondi per la formazione professionale dichiarati obbligatori dal Consiglio federale si applicano le disposizioni di cui agli articoli 957–964 del Codice delle obbligazioni[^51].
+<sup>2</sup> Per la tenuta dei conti dei fondi per la formazione professionale dichiarati obbligatori dal Consiglio federale si applicano le disposizioni di cui agli articoli 957–964 del Codice delle obbligazioni[^52].
 
 <sup>3</sup> I conti dei fondi dichiarati obbligatori dal Consiglio federale sono sottoposti annualmente a revisione da parte di servizi indipendenti. I rapporti di revisione sono trasmessi per conoscenza alla SEFRI.
 
-# Capitolo 9: Riconoscimento di titoli esteri[^52]
+# Capitolo 9: Riconoscimento di titoli esteri[^53]
 
-###### Art. 69[^53] Entrata nel merito (art. 68 LFPr)
+###### Art. 69[^54] Entrata nel merito (art. 68 LFPr)
 
 La SEFRI o terzi (conformemente all’art. 67 LFPr) confrontano, su richiesta, un titolo estero con il corrispondente diploma svizzero della formazione professionale se:
 
 - a. il titolo estero si basa su disposizioni legislative, regolamentari o amministrative statali ed è stato rilasciato dall’autorità o dall’istituzione competente nello Stato d’origine; e
 - b. il detentore del titolo estero dimostra di possedere le necessarie conoscenze linguistiche in una lingua ufficiale della Confederazione per l’esercizio della professione in Svizzera.
 
-###### Art. 69a[^54] Professioni regolamentate (art. 68 LFPr)
+###### Art. 69a[^55] Professioni regolamentate (art. 68 LFPr)
 
 <sup>1</sup>
 
@@ -956,15 +973,15 @@ La SEFRI o terzi riconoscono un titolo estero ai fini dell’esercizio di una pr
 
 <sup>3</sup> I costi dei provvedimenti di compensazione sono addebitati ai candidati.
 
-###### Art. 69b[^55] Professioni non regolamentate (art. 68 LFPr)
+###### Art. 69b[^56] Professioni non regolamentate (art. 68 LFPr)
 
 <sup>1</sup> Se, nel caso di un titolo estero di una professione il cui esercizio non è regolamentato, le condizioni di cui all’articolo 69*a* capoverso 1 lettera a e b sono soddisfatte, la SEFRI o terzi classificano il titolo in base al sistema di formazione svizzero mediante un’attestazione del livello.
 
 <sup>2</sup> Se sono soddisfatte tutte le condizioni di cui all’articolo 69*a* capoverso 1, la SEFRI o terzi riconoscono il titolo estero.
 
-###### Art. 69c[^56]
+###### Art. 69c[^57]
 
-###### Art. 70[^57]
+###### Art. 70[^58]
 
 # Capitolo 10: Disposizioni finali
 
@@ -978,12 +995,12 @@ La SEFRI o terzi riconoscono un titolo estero ai fini dell’esercizio di una pr
 
 La SEFRI è l’organo di contatto per il mutuo riconoscimento dei diplomi nell’ambito dell’esecuzione dei seguenti accordi internazionali:
 
-- a. Accordo del 21 giugno 1999[^58] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone**;**
-- b. Convenzione del 4 gennaio 1960[^59] istitutiva dell’Associazione europea di libero scambio.
+- a. Accordo del 21 giugno 1999[^59] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone**;**
+- b. Convenzione del 4 gennaio 1960[^60] istitutiva dell’Associazione europea di libero scambio.
 
-###### Art. 71a[^60] Emolumenti della SEFRI
+###### Art. 71a[^61] Emolumenti della SEFRI
 
-Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il campo d’attività della SEFRI sono disciplinati nell’ordinanza sugli emolumenti SEFRI del 16 giugno 2006[^61].
+Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il campo d’attività della SEFRI sono disciplinati nell’ordinanza sugli emolumenti SEFRI del 16 giugno 2006[^62].
 
 ###### Art. 72 Diritto d’accesso e obbligo d’informazione (art. 65 cpv. 4 LFPr)
 
@@ -995,13 +1012,13 @@ Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il
 
 <sup>1</sup> La SEFRI ritira certificati e titoli ottenuti illecitamente. È fatto salvo il perseguimento penale.
 
-<sup>2</sup> La revoca definitiva di un certificato è comunicata ai Cantoni; un’eventuale iscrizione nel registro pubblico è cancellata.[^62]
+<sup>2</sup> La revoca definitiva di un certificato è comunicata ai Cantoni; un’eventuale iscrizione nel registro pubblico è cancellata.[^63]
 
-###### Art. 73a[^63] Riconoscimento di diplomi cantonali e intercantonali retti dal diritto anteriore nell’ambito delle professioni sanitarie (art. 73a LFPr)
+###### Art. 73a[^64] Riconoscimento di diplomi cantonali e intercantonali retti dal diritto anteriore nell’ambito delle professioni sanitarie (art. 73a LFPr)
 
 <sup>1</sup> L’attuazione delle procedure per il riconoscimento di diplomi cantonali e intercantonali retti dal diritto anteriore nell’ambito della formazione professionale inerente alle professioni sanitarie è delegata alla Croce Rossa Svizzera. I dettagli della delega sono disciplinati da un contratto di diritto pubblico tra la SEFRI e la Croce Rossa Svizzera.
 
-<sup>2</sup> Per le procedure di riconoscimento dei diplomi si applicano gli emolumenti disciplinati dall’ordinanza del 16 giugno 2006[^64] sugli emolumenti SEFRI.
+<sup>2</sup> Per le procedure di riconoscimento dei diplomi si applicano gli emolumenti disciplinati dall’ordinanza del 16 giugno 2006[^65] sugli emolumenti SEFRI.
 
 ## Sezione 2: Abrogazione e modifica del diritto vigente
 
@@ -1009,7 +1026,7 @@ Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il
 
 <sup>1</sup> L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
 
-<sup>2</sup> La SEFRI è competente dell’abrogazione dei regolamenti di tirocinio emanati dal DEFR in base all’articolo 12 della legge federale del 19 aprile 1978[^65] sulla formazione professionale.
+<sup>2</sup> La SEFRI è competente dell’abrogazione dei regolamenti di tirocinio emanati dal DEFR in base all’articolo 12 della legge federale del 19 aprile 1978[^66] sulla formazione professionale.
 
 ## Sezione 3: Disposizioni transitorie
 
@@ -1025,19 +1042,19 @@ Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il
 
 ###### Art. 76 Responsabili della formazione professionale non soggetti al campo di applicazione del diritto anteriore (art. 73 LFPr)
 
-<sup>1</sup> I responsabili della formazione professionale non soggetti al campo di applicazione della legge federale del 19 aprile 1978[^66] sulla formazione professionale che hanno svolto un’attività formativa per almeno cinque anni sono considerati qualificati ai sensi degli articoli 44 e 45.
+<sup>1</sup> I responsabili della formazione professionale non soggetti al campo di applicazione della legge federale del 19 aprile 1978[^67] sulla formazione professionale che hanno svolto un’attività formativa per almeno cinque anni sono considerati qualificati ai sensi degli articoli 44 e 45.
 
-<sup>2 e <sup>3</sup></sup> ...[^67]
+<sup>2 e <sup>3</sup></sup> …[^68]
 
 <sup>4</sup> Eventuali qualificazioni complementari devono avvenire entro cinque anni dalla decisione della SEFRI.
 
-###### Art 76a[^68] Abilitazione all’insegnamento dell’educazione fisica
+###### Art 76a[^69] Abilitazione all’insegnamento dell’educazione fisica
 
-Il diploma di maestro di ginnastica e sport I o II ottenuto secondo il diritto anteriore, il diploma di «maestro di sport SUP» e il titolo di bachelor in sport della Scuola universitaria federale dello sport Macolin sono considerati abilitazioni all’insegnamento ai sensi dell’articolo 46 capoverso 3.
+Il diploma di maestro di ginnastica e sport I o II ottenuto secondo il diritto anteriore, il diploma di «maestro di sport SUP» e il titolo di bachelor in sport della Scuola universitaria federale dello sport di Macolin sono considerati abilitazioni all’insegnamento dell’educazione fisica ai sensi dell’articolo 46 capoverso 5.
 
-###### Art. 77 e 78[^69]
+###### Art. 77 e 78[^70]
 
-###### Art. 78a[^70] Disposizioni transitorie della modifica del 15 settembre 2017
+###### Art. 78a[^71] Disposizioni transitorie della modifica del 15 settembre 2017
 
 <sup>1</sup> È possibile richiedere i contributi di cui agli articoli 66*c* e 66*e* per i corsi di preparazione agli esami federali di professione e agli esami professionali federali superiori se tali corsi sono iniziati dopo il 1° gennaio 2017.
 
@@ -1057,13 +1074,13 @@ Allegato
 
 I
 
-L’ordinanza del 7 novembre 1979[^71] sulla formazione professionale (OFP) è abrogata.
+L’ordinanza del 7 novembre 1979[^72] sulla formazione professionale (OFP) è abrogata.
 
 II
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^72]
+…[^73]
 
 [^1]: RS 412.10
 [^2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
@@ -1088,52 +1105,53 @@ Le seguenti ordinanze sono modificate come segue:
 [^21]: www.bvz.admin.ch
 [^22]: Nuovo testo giusta la cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
 [^23]: Per. abrogato dall’all. n. 2 dell’O dal 16 giu. 2006 sugli emolumenti della SEFRI, con effetto dal 1° ago. 2006 (RU 2006 2639).
-[^24]: Nuovo testo giusta l’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore dal 1° ott. 2012 (RU 2012 3967).
-[^25]: Abrogati dall’all. n. 1 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
-[^26]: Nuovo testo giusta la cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+[^24]: Nuovo testo giusta la cifra I dell’O del 9 set. 2026, in vigore dal 1° nov. 2026 (RU 2026 471).
+[^25]: Nuovo testo giusta la cifra I dell’O del 9 set. 2026, in vigore dal 1° nov. 2026 (RU 2026 471).
+[^26]: Abrogati dall’all. n. 1 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
 [^27]: Nuovo testo giusta la cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
-[^28]: Abrogato dalla cifra I n. 1 dell’O del 7 nov. 2007 (nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^29]: Nuovo testo giusta la cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+[^28]: Nuovo testo giusta la cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+[^29]: Abrogato dalla cifra I n. 1 dell’O del 7 nov. 2007 (nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
 [^30]: Nuovo testo giusta la cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
-[^31]: Introdotto dalla cifra I dell’O del 25 set. 2015 (RU 2015 3807). Abrogato dall’art. 36 dell’O del 23 feb. 2022 sulla cooperazione e la mobilità internazionali in materia di formazione, con effetto dal 1° apr. 2022 (RU 2022 165).
-[^32]: Introdotto dalla cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
-[^33]: Nuovo testo giusta la cifra I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6473).
-[^34]: Introdotto dalla cifra I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6473).
-[^35]: Introdotto dalla cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
-[^36]: Abrogata dalla cifra I dell’O del 15 set. 2017, con effetto dal 1° gen. 2018 (RU 2017 5147).
-[^37]: Nuovo testo giusta la cifra I dell’O del 29 gen. 2025, in vigore dal 1° mar. 2025 (RU 2025 82).
-[^38]: Abrogata dalla cifra I dell’O del 29 gen. 2025, con effetto dal 1° mar. 2025 (RU 2025 82).
-[^39]: Introdotta dalla cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
-[^40]: RS 616.1
-[^41]: Consultabile sul sito della Conferenza dei direttori cantonali della pubblica educazione (CDPE) www.edk.ch > Attività > Accordi sui finanziamenti > Scuole specializzate superiori
-[^42]: RS 170.512
-[^43]: www.sbfi.admin.ch /fps-finanziamento
-[^44]: Nuovo testo giusta la cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+[^31]: Nuovo testo giusta la cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+[^32]: Introdotto dalla cifra I dell’O del 25 set. 2015 (RU 2015 3807). Abrogato dall’art. 36 dell’O del 23 feb. 2022 sulla cooperazione e la mobilità internazionali in materia di formazione, con effetto dal 1° apr. 2022 (RU 2022 165).
+[^33]: Introdotto dalla cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+[^34]: Nuovo testo giusta la cifra I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6473).
+[^35]: Introdotto dalla cifra I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6473).
+[^36]: Introdotto dalla cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+[^37]: Abrogata dalla cifra I dell’O del 15 set. 2017, con effetto dal 1° gen. 2018 (RU 2017 5147).
+[^38]: Nuovo testo giusta la cifra I dell’O del 29 gen. 2025, in vigore dal 1° mar. 2025 (RU 2025 82).
+[^39]: Abrogata dalla cifra I dell’O del 29 gen. 2025, con effetto dal 1° mar. 2025 (RU 2025 82).
+[^40]: Introdotta dalla cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+[^41]: RS 616.1
+[^42]: Consultabile sul sito della Conferenza dei direttori cantonali della pubblica educazione (CDPE) www.edk.ch > Attività > Accordi sui finanziamenti > Scuole specializzate superiori
+[^43]: RS 170.512
+[^44]: www.sbfi.admin.ch /fps-finanziamento
 [^45]: Nuovo testo giusta la cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
-[^46]: Introdotta dalla cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
-[^47]: Abrogati dalla cifra I dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 6005).
-[^48]: Introdotto dalla cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
-[^49]: RS 281.1
-[^50]: Introdotto dalla cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005). I cpv. 5–7 dell’art. 68 diventano cpv. 1–3 dell’art. 68b.
-[^51]: RS 220
-[^52]: Nuovo testo giusta l’all. n. 2 dell’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4137).
+[^46]: Nuovo testo giusta la cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+[^47]: Introdotta dalla cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
+[^48]: Abrogati dalla cifra I dell’O del 3 dic. 2010, con effetto dal 1° gen. 2011 (RU 2010 6005).
+[^49]: Introdotto dalla cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005).
+[^50]: RS 281.1
+[^51]: Introdotto dalla cifra I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6005). I cpv. 5–7 dell’art. 68 diventano cpv. 1–3 dell’art. 68b.
+[^52]: RS 220
 [^53]: Nuovo testo giusta l’all. n. 2 dell’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4137).
-[^54]: Introdotto dall’all. n. 2 dell’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4137).
+[^54]: Nuovo testo giusta l’all. n. 2 dell’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4137).
 [^55]: Introdotto dall’all. n. 2 dell’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4137).
-[^56]: Originario art. 69a. Introdotto dalla cifra II dell’O del 14 set. 2005 (RU 2005 4645). Abrogato dall’all. n. 2 dell’O del 21 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 5113).
-[^57]: Abrogato dall’all. n. 2 dell’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015 (RU 2014 4137).
-[^58]: RS 0.142.112.681
-[^59]: RS 0.632.31
-[^60]: Introdotto dall’all. n. 2 dell’O dal 16 giu. 2006 sugli emolumenti del SEFRI, in vigore dal 1° ago. 2006 (RU 2006 2639).
-[^61]: RS 412.109.3
-[^62]: La correzione dell’8 feb. 2021 concerne soltanto il testo francese (RU 2021 74).
-[^63]: Introdotto dalla cifra I dell’O dall’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 217).
-[^64]: RS 412.109.3
-[^65]: [RU 1979 1687; 1985 660 cifra I n. 21; 1987 600 art. 17 n. 3; 1991 857 all. n. 4; 1992 288 all. n. 17, 2521 art. 55 n. 1; 1996 2588 art. 25 n. 2 e all. n. 1; 1998 1822 art. 2; 1999 2374 cifra I n. 2; 2003 187 all. cifra II n. 2. RU 2003 4557 all. cifra I n. 1]
-[^66]: [RU 1979 1687]
-[^67]: Abrogati dall’all. n. 1 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
-[^68]: Introdotto dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport, in vigore dal 1° ott. 2012 (RU 2012 3967).
-[^69]: Abrogati dalla cifra I dell’O del 24 giu. 2026, con effetto dal 1° ott. 2026 (RU 2026 359).
-[^70]: Introdotto dalla cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
-[^71]: [RU 1979 1712, 1985 670 cifra I n. 1, 1993 7, 1996 208 art. 2 lett. b, 1998 1822 art. 26, 2001 979 cifra II]
-[^72]: Le mod. possono essere consultate alla RU 2003 5047.
+[^56]: Introdotto dall’all. n. 2 dell’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, in vigore dal 1° gen. 2015 (RU 2014 4137).
+[^57]: Originario art. 69a. Introdotto dalla cifra II dell’O del 14 set. 2005 (RU 2005 4645). Abrogato dall’all. n. 2 dell’O del 21 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 5113).
+[^58]: Abrogato dall’all. n. 2 dell’O del 12 nov. 2014 concernente la L sulla promozione e sul coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015 (RU 2014 4137).
+[^59]: RS 0.142.112.681
+[^60]: RS 0.632.31
+[^61]: Introdotto dall’all. n. 2 dell’O dal 16 giu. 2006 sugli emolumenti del SEFRI, in vigore dal 1° ago. 2006 (RU 2006 2639).
+[^62]: RS 412.109.3
+[^63]: La correzione dell’8 feb. 2021 concerne soltanto il testo francese (RU 2021 74).
+[^64]: Introdotto dalla cifra I dell’O dall’8 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 217).
+[^65]: RS 412.109.3
+[^66]: [RU 1979 1687; 1985 660 cifra I n. 21; 1987 600 art. 17 n. 3; 1991 857 all. n. 4; 1992 288 all. n. 17, 2521 art. 55 n. 1; 1996 2588 art. 25 n. 2 e all. n. 1; 1998 1822 art. 2; 1999 2374 cifra I n. 2; 2003 187 all. cifra II n. 2. RU 2003 4557 all. cifra I n. 1]
+[^67]: [RU 1979 1687]
+[^68]: Abrogati dall’all. n. 1 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
+[^69]: Introdotto dall’art. 82 n. 3 dell’O del 23 mag. 2012 sulla promozione dello sport (RU 2012 3967). Nuovo testo giusta la cifra I dell’O del 9 set. 2026, in vigore dal 1° nov. 2026 (RU 2026 471).
+[^70]: Abrogati dalla cifra I dell’O del 24 giu. 2026, con effetto dal 1° ott. 2026 (RU 2026 359).
+[^71]: Introdotto dalla cifra I dell’O del 15 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 5147).
+[^72]: [RU 1979 1712, 1985 670 cifra I n. 1, 1993 7, 1996 208 art. 2 lett. b, 1998 1822 art. 26, 2001 979 cifra II]
+[^73]: Le mod. possono essere consultate alla RU 2003 5047.
