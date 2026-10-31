@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.8"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2024-06-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.8/versions/2812/show_as_json"
+version: "2026-11-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/721.8/versions/3054/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17524"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wassernutzungsgesetz
 
 (WNG)
 
-vom 25.08.1999 (Stand 01.06.2024)
+vom 25.08.1999 (Stand 01.11.2026)
 
 # 1. Allgemeine Bestimmungen
 
@@ -149,6 +149,14 @@ vom 25.08.1999 (Stand 01.06.2024)
 
 <sup>4</sup> Mit der Beurteilung können Pflichtstrecken im Sinne von § 38 WBSNG festgelegt werden. \*
 
+###### § 15a \* Koordination zwischen Nutzungsplänen und Konzession
+
+<sup>1</sup> Bedarf die Errichtung, Änderung oder Erweiterung von Bauten oder Anlagen, die für die Ausübung einer konzessionspflichtigen Nutzung erforderlich sind, neben einer Bewilligung gemäss § 15 der Änderung der Nutzungsplanung nach Planungs- und Baugesetz (PBG)[^8], können die Verfahren zeitlich koordiniert werden.
+
+<sup>2</sup> Die neuen und abgeänderten Nutzungspläne sowie das Bewilligungsgesuch sind gemeinsam öffentlich aufzulegen.
+
+<sup>3</sup> Die Bewilligungsbehörde entscheidet gleichzeitig über das Gesuch um Genehmigung der Nutzungsplanung und über das Bewilligungsgesuch. Die Bewilligung erfolgt unter dem Vorbehalt der Inkraftsetzung der Nutzungsplanung.
+
 ###### § 16 Vorentscheid
 
 <sup>1</sup> Über grundlegende Fragen der Nutzung von öffentlichem Wasser können bei der Konzessions- oder Bewilligungsbehörde Vorentscheide eingeholt werden.
@@ -171,7 +179,7 @@ vom 25.08.1999 (Stand 01.06.2024)
 
 <sup>2</sup> Die Verleihungsgebühren betragen für die konzessionierte oder bewilligte Nutzungsdauer mindestens Fr. 200.
 
-<sup>3</sup> Für die öffentliche Wasserversorgung sowie für Bauten oder Anlagen, die nach § 10 des Gesetzes zum Schutz und zur Pflege der Natur und der Heimat[^8] geschützt sind, werden lediglich Verfahrensgebühren erhoben. \*
+<sup>3</sup> Für die öffentliche Wasserversorgung sowie für Bauten oder Anlagen, die nach § 10 des Gesetzes zum Schutz und zur Pflege der Natur und der Heimat[^9] geschützt sind, werden lediglich Verfahrensgebühren erhoben. \*
 
 # 3. Wasserversorgung
 
@@ -295,13 +303,13 @@ vom 25.08.1999 (Stand 01.06.2024)
 
 <sup>1</sup> Konzessionen oder Bewilligungen, die vor Inkrafttreten dieses Gesetzes auf unbestimmte Dauer erteilt wurden, sind bis Ende 2010 befristet.
 
-###### § 33 ...[^9]
+###### § 33 ...[^10]
 
-###### § 34 ...[^10]
+###### § 34 ...[^11]
 
 ###### § 35 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^11].
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^12].
 
 ABl. 35/1999
 
@@ -316,6 +324,7 @@ ABl. 35/1999
 | § 15 Abs. 2, 4. | 21.12.2011 | 01.01.2013 | geändert | 1/2012 |
 | § 15 Abs. 2, 5. | 19.04.2017 | 01.01.2018 | geändert | 17/2017 |
 | § 15 Abs. 4 | 19.04.2017 | 01.01.2018 | eingefügt | 17/2017 |
+| § 15a | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
 | § 17 Abs. 1, 1. | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
 | § 17 Abs. 1, 3. | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
 | § 17 Abs. 1, 4. | 22.04.2015 | 01.01.2016 | eingefügt | 18/2015 |
@@ -330,7 +339,8 @@ ABl. 35/1999
 [^5]: SR 700
 [^6]: SR 814.20
 [^7]: SR 923.0
-[^8]: RB 450.1
-[^9]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 1822.
+[^8]: RB 700
+[^9]: RB 450.1
 [^10]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 1822.
-[^11]: In Kraft gesetzt auf den 1. Januar 2000.
+[^11]: Änderung und Aufhebung bisherigen Rechtes, ABl. 1999, Seite 1822.
+[^12]: In Kraft gesetzt auf den 1. Januar 2000.
