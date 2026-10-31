@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI C/4/7"
 title: "Verordnung über die Gebühren der Arbeitsmarktbehörde"
 lang: "de"
-version: "2015-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/4/7/versions/1794/show_as_json"
+version: "2026-11-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/4/7/versions/2691/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6792"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ VI C/4/7
 
 Verordnung über die Gebühren der Arbeitsmarktbehörde \*
 
-Vom 18.10.2011 (Stand 01.07.2015)
+Vom 18.10.2011 (Stand 01.11.2026)
 
 der Regierungsrat,
 
-gestützt auf Artikel 9 der eidgenössischen Gebührenverordnung (GebV-AuG) und Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung[^1], \*
+gestützt auf Artikel 9 der eidgenössischen Gebührenverordnung (GebV-AIG)[^1] und Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung[^2], \*
 
 verordnet:
 
@@ -27,12 +27,14 @@ verordnet:
 
 ###### Art. 1a \* Gebühren
 
-<sup>1</sup>
+<sup>1</sup> Die Gebühren betragen: \*
 
-- a. Erstmaliger arbeitsmarktlicher Vorentscheid gemäss Artikel 40 Absatz 2 des eidgenössischen Ausländergesetzes (AuG) in Verbindung mit Artikel 83 Absatz 1 der eidgenössischen Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE):
-- b. Arbeitsmarktlicher Vorentscheid zur Bewilligungsverlängerung oder -erneuerung, insbesondere gemäss Artikel 19, 19a, 20, 20a und 53 in Verbindung mit Artikel 83 Absatz 2 VZAE:
-- c. Arbeitsmarktlicher Vorentscheid zur Verlängerung einer Bewilligung um sechs Monate gemäss Artikel 52 VZAE (Asylsuchende mit Bewilligung N) in Verbindung mit Artikel 83 Absatz 2 VZAE:
-- d. Verfügung einer administrativen Sanktion gemäss Artikel 122 Absätze 1 und 2 AuG:
+- a. \* für den arbeitsmarktlichen Vorentscheid für Drittstaatsangehörige mit Stellenantritt bei einem Schweizer Arbeitgeber gemäss Artikel 40 Absatz 2 des eidgenössischen Ausländer- und Integrationsgesetzes (AIG)[^3] in Verbindung mit Artikel 19, 20 und Artikel 83 Absatz 1 Buchstabe a der eidgenössischen Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)[^4]:
+- b. \* für den arbeitsmarktlichen Vorentscheid für grenzüberschreitende Dienstleistungserbringer mit Sitz in der EU/EFTA von mehr als 90 Tagen pro Jahr gemäss Artikel 40 Absatz 2 des eidgenössischen Ausländer- und Integrationsgesetzes (AIG) in Verbindung mit Artikel 19a, 20a und Artikel 83 Absatz 1 Buchstabe b der eidgenössischen Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE):
+- c. \* für den arbeitsmarktlichen Vorentscheid zur Erteilung einer Arbeitsbewilligung gemäss Artikel 52 VZAE (Asylsuchende mit Bewilligung N) in Verbindung mit Artikel 83 Absatz 2 VZAE sowie Artikel 14–17 der kantonalen Asyl- und Flüchtlingsverordnung (AFV)[^5]:
+- d. \* für die Verfügung einer administrativen Sanktion gemäss Artikel 122 Absätze 1 und 2 AIG:
+
+<sup>2</sup> Für ausserordentliche oder besonders aufwändige Abklärungen kann ein Zuschlag von bis zu 50 Prozent der jeweiligen Gebühr erhoben werden. \*
 
 ###### Art. 2–3 \* …
 
@@ -46,7 +48,7 @@ verordnet:
 
 ###### Art. 8 Andere Kosten \*
 
-<sup>1</sup> Soweit die Erhebung von Gebühren nicht durch diese Verordnung geregelt ist, richtet sie sich nach der Kostenverordnung[^2]. \*
+<sup>1</sup> Soweit die Erhebung von Gebühren nicht durch diese Verordnung geregelt ist, richtet sie sich nach der Kostenverordnung[^6]. \*
 
 ###### Art. 9 Inkrafttreten \*
 
@@ -94,6 +96,13 @@ SBE XII/3 188
 | 02.07.2015 | 01.07.2015 | Art. 8 Abs. 1 | geändert | SBE 2015 30 |
 | 02.07.2015 | 01.07.2015 | Art. 9 | Sachüberschrift geänd. | SBE 2015 30 |
 | 02.07.2015 | 01.07.2015 | Art. 10 | eingefügt | SBE 2015 30 |
+| 29.09.2026 | 01.11.2026 | Ingress | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 1 | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 1, a. | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 1, b. | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 1, c. | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 1, d. | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 2 | eingefügt | SBE 2026 48 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -104,6 +113,7 @@ SBE XII/3 188
 | Erlasstitel | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 30 |
 | Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Ingress | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 30 |
+| Ingress | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 48 |
 | Art. 1 | 02.07.2015 | 01.07.2015 | Sachüberschrift geänd. | SBE 2015 30 |
 | Art. 1 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 1 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 30 |
@@ -117,6 +127,12 @@ SBE XII/3 188
 | Art. 1 Abs. 1, d. | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 30 |
 | Art. 1 Abs. 1, e. | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 30 |
 | Art. 1a | 02.07.2015 | 01.07.2015 | eingefügt | SBE 2015 30 |
+| Art. 1a Abs. 1 | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 48 |
+| Art. 1a Abs. 1, a. | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 48 |
+| Art. 1a Abs. 1, b. | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 48 |
+| Art. 1a Abs. 1, c. | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 48 |
+| Art. 1a Abs. 1, d. | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 48 |
+| Art. 1a Abs. 2 | 29.09.2026 | 01.11.2026 | eingefügt | SBE 2026 48 |
 | Art. 2 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
 | Art. 3 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
 | Art. 4 Abs. 1 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 30 |
@@ -132,5 +148,9 @@ SBE XII/3 188
 | Art. 9 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 10 | 02.07.2015 | 01.07.2015 | eingefügt | SBE 2015 30 |
 
-[^1]: GS I A/1/1
-[^2]: GS III G/2
+[^1]: SR 142.209
+[^2]: GS I A/1/1
+[^3]: SR 142.20
+[^4]: SR 142.201
+[^5]: GS VIII E/21/4
+[^6]: GS III G/2
