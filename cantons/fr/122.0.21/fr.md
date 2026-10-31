@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.21"
 title: "Reglement über die Ausarbeitung der Erlasse"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.21/versions/7104/show_as_json"
+version: "2026-11-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.21/versions/8669/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6208"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'élaboration des actes législatifs
 
 (REAL)
 
-du 24.05.2005 (version entrée en vigueur le 01.01.2022)
+du 24.05.2005 (version entrée en vigueur le 01.11.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -174,6 +174,8 @@ Arrête:
 - c) les principales propositions;
 - d) les conséquences financières et en personnel;
 - e) la conformité au droit supérieur.
+
+<sup>3</sup> Les passages relatifs aux conséquences financières figurant dans les messages et rapports explicatifs sont formulés de manière à sensibiliser leurs destinataires à l'impact des décisions qui prévoient la gratuité de certaines prestations.
 
 ## 2.2 Soumission pour vérification
 
@@ -428,6 +430,7 @@ Arrête:
 | 27.11.2018 | Art. 39 al. 1 | modifié | 01.01.2019 | 2018_110 |
 | 27.11.2018 | Art. 39 al. 2 | abrogé | 01.01.2019 | 2018_110 |
 | 31.01.2022 | Art. 32 al. 2, a) | modifié | 01.01.2022 | 2022_010 |
+| 22.09.2026 | Art. 13 al. 3 | introduit | 01.11.2026 | 2026_067 |
 
 # Tableau des modifications – Par article
 
@@ -444,6 +447,7 @@ Arrête:
 | Art. 6a | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 6b | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 6c | introduit | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 13 al. 3 | introduit | 22.09.2026 | 01.11.2026 | 2026_067 |
 | Art. 21 al. 2 | modifié | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 25 al. 1 | modifié | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 25 al. 3 | modifié | 27.11.2018 | 01.01.2019 | 2018_110 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.21"
 title: "Reglement über die Ausarbeitung der Erlasse"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.21/versions/7104/show_as_json"
+version: "2026-11-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.21/versions/8669/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6208"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Ausarbeitung der Erlasse
 
 (AER)
 
-vom 24.05.2005 (Fassung in Kraft getreten am 01.01.2022)
+vom 24.05.2005 (Fassung in Kraft getreten am 01.11.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -174,6 +174,8 @@ beschliesst:
 - c) die wichtigsten Vorschläge;
 - d) die finanziellen und personellen Auswirkungen;
 - e) die Übereinstimmung mit dem übergeordneten Recht.
+
+<sup>3</sup> Die Abschnitte über die finanziellen Auswirkungen in den Botschaften und erläuternden Berichten sind so formuliert, dass sie die Adressatinnen und Adressaten für die Auswirkungen von Entscheiden, welche die Unentgeltlichkeit bestimmter Leistungen vorsehen, sensibilisieren.
 
 ## 2.2 Unterbreitung zur Kontrolle
 
@@ -428,6 +430,7 @@ beschliesst:
 | 27.11.2018 | Art. 39 Abs. 1 | geändert | 01.01.2019 | 2018_110 |
 | 27.11.2018 | Art. 39 Abs. 2 | aufgehoben | 01.01.2019 | 2018_110 |
 | 31.01.2022 | Art. 32 Abs. 2, a) | geändert | 01.01.2022 | 2022_010 |
+| 22.09.2026 | Art. 13 Abs. 3 | eingefügt | 01.11.2026 | 2026_067 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -444,6 +447,7 @@ beschliesst:
 | Art. 6a | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 6b | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 6c | eingefügt | 27.11.2018 | 01.01.2019 | 2018_110 |
+| Art. 13 Abs. 3 | eingefügt | 22.09.2026 | 01.11.2026 | 2026_067 |
 | Art. 21 Abs. 2 | geändert | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 25 Abs. 1 | geändert | 27.11.2018 | 01.01.2019 | 2018_110 |
 | Art. 25 Abs. 3 | geändert | 27.11.2018 | 01.01.2019 | 2018_110 |
