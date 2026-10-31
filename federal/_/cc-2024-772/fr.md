@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/772"
 title: "Ordonnance du 27 novembre 2024 relative à la loi fédérale sur les objectifs en matière de protection du climat, sur l’innovation et sur le renforcement de la sécurité énergétique (Ordonnance sur la protection du climat, OCl)"
 short: "OCI"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/772/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-772-20260101-fr-xml.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/772/20261101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-772-20261101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance<br>relative à la loi fédérale sur les objectifs en matière de pro
 
 (Ordonnance sur la protection du climat, OCl)
 
-du 27 novembre 2024 (État le 1<sup>er</sup> janvier 2026)
+du 27 novembre 2024 (État le 1<sup>er</sup> novembre 2026)
 
 Le Conseil fédéral suisse,
 
-vu les art. 3, al. 5, 4, al. 2, 6, al. 3, 7, 11, al. 1, et 13, al. 1, de la loi fédérale du 30 septembre 2022 sur les objectifs en matière de protection du climat, sur l’innovation et sur le renforcement de la sécurité énergétique (LCl)[^1], <br>vu la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^2],
+vu les art. 3, al. 5, 4, al. 2, 6, al. 3, 7, 10, al. 3, 11, al. 1, et 13, al. 1, de la loi fédérale du 30 septembre 2022 sur les objectifs en matière de protection du climat, sur l’innovation et sur le renforcement de la sécurité énergétique (LCl)[^1], <br>vu la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^2],[^3]
 
 arrête:
 
@@ -33,7 +33,8 @@ La présente ordonnance régit:
 - b. l’encouragement de technologies et de processus innovants permettant de mettre en œuvre les feuilles de route ou différentes mesures prévues par celles‑ci (art. 6 LCl);
 - c. la couverture des risques liés aux investissements dans les infrastructures publiques nécessaires pour atteindre l’objectif de zéro net (art. 7 LCl);
 - d. le réseau pour l’adaptation et la protection face aux effets des changements climatiques (art. 8 LCl);
-- e. les modalités du test facultatif visant à examiner la compatibilité des flux financiers avec les objectifs climatiques (art. 9 LCl).
+- e. les modalités du test facultatif visant à examiner la compatibilité des flux financiers avec les objectifs climatiques (art. 9 LCl);
+- f.[^4] le rôle de modèle de la Confédération et des cantons (art. 10 LCl).
 
 ###### Art. 2 Calcul des émissions de gaz à effet de serre
 
@@ -43,7 +44,7 @@ La présente ordonnance régit:
 
 <sup>3</sup> Le calcul est effectué sur la base des connaissances scientifiques actuelles. L’Office fédéral de l’environnement (OFEV) publie des recommandations à ce sujet.
 
-<sup>4</sup> La conversion des émissions de gaz à effet de serre en équivalents CO<sub>2</sub> (éq.‑CO<sub>2</sub>) repose sur les valeurs prévues à l’annexe 1 de l’ordonnance du 30 novembre 2012 sur le CO<sub>2</sub>[^3].
+<sup>4</sup> La conversion des émissions de gaz à effet de serre en équivalents CO<sub>2</sub> (éq.‑CO<sub>2</sub>) repose sur les valeurs prévues à l’annexe 1 de l’ordonnance du 30 novembre 2012 sur le CO<sub>2</sub>[^5].
 
 # Chapitre 2 Feuilles de route
 
@@ -60,7 +61,7 @@ Les feuilles de route pour les entreprises visées à l’art. 5 LCl contiennent
 - e. une trajectoire de réduction des émissions directes et indirectes; pour autant que cela soit techniquement réalisable, cette trajectoire est linéaire, se fonde sur les valeurs indicatives figurant à l’art. 4 LCl et prévoit des objectifs intermédiaires pour les années 2030 et 2040;
 - f. une trajectoire de développement du recours à des NET afin de compenser, en Suisse et à l’étranger d’ici à 2050 au plus tard, les émissions de gaz à effet de serre ne pouvant pas être réduites avec les mesures visées à la let. d.
 
-<sup>2</sup> Les feuilles de route élaborées par les entreprises du secteur financier afin de rendre les flux financiers compatibles avec les objectifs climatiques respectent les exigences minimales relatives aux plans de transition visés à l’art. 3, al. 3, let. a, de l’ordonnance du 23 novembre 2022 relative au rapport sur les questions climatiques[^4].
+<sup>2</sup> Les feuilles de route élaborées par les entreprises du secteur financier afin de rendre les flux financiers compatibles avec les objectifs climatiques respectent les exigences minimales relatives aux plans de transition visés à l’art. 3, al. 3, let. a, de l’ordonnance du 23 novembre 2022 relative au rapport sur les questions climatiques[^6].
 
 ###### Art. 4 Feuilles de route pour les branches
 
@@ -159,7 +160,7 @@ Les mesures respectent les exigences suivantes:
 Une aide financière est octroyée aux entreprises suivantes uniquement si elles remplissent en outre les conditions ci-après:
 
 - a. exploitants d’installations ou d’aéronefs participant au système d’échange de quotas d’émission (SEQE) (art. 15 à 16*a* de la loi sur le CO<sub>2</sub>): s’ils démontrent de manière transparente et compréhensible que les coûts liés à la mise en œuvre des mesures sont élevés même à long terme et que les mesures ne seraient pas mises en œuvre sans aide financière;
-- b. exploitants d’installations ayant pris un engagement de réduction (art. 31 et 31*a* de la loi sur le CO<sub>2</sub>): s’ils démontrent de manière transparente et compréhensible qu’ils remplissent leur engagement de réduction au sens de l’art. 67 ou de l’art. 68 de l’ordonnance du 30 novembre 2012 sur le CO<sub>2</sub>[^5] même sans tenir compte de l’effet des mesures encouragées.
+- b. exploitants d’installations ayant pris un engagement de réduction (art. 31 et 31*a* de la loi sur le CO<sub>2</sub>): s’ils démontrent de manière transparente et compréhensible qu’ils remplissent leur engagement de réduction au sens de l’art. 67 ou de l’art. 68 de l’ordonnance du 30 novembre 2012 sur le CO<sub>2</sub>[^7] même sans tenir compte de l’effet des mesures encouragées.
 
 <sup>4</sup> Aucune aide financière n’est octroyée pour des mesures qui n’apportent pas de contribution appropriée à la réalisation des objectifs prévus à l’art. 3 LCl ou qui ne sont pas conformes à la politique climatique ou énergétique de la Confédération.
 
@@ -186,7 +187,7 @@ Une aide financière est octroyée aux entreprises suivantes uniquement si elles
 Une association professionnelle peut déposer une demande pour un programme de branche, pour autant que les mesures sont mises en œuvre uniquement dans les entreprises de la branche qui:
 
 - a. emploient moins de 250 personnes, et
-- b. présentent par année une consommation de chaleur de 5 GWh au plus et une consommation d’électricité de 0,5 GWh au plus.[^6]
+- b. présentent par année une consommation de chaleur de 5 GWh au plus et une consommation d’électricité de 0,5 GWh au plus.[^8]
 
 <sup>4</sup>
 
@@ -271,7 +272,7 @@ Un rapport d’évaluation est remis à l’OFEN trois ans après la mise en œu
 
 L’OFEN et l’OFEV publient sur leurs sites Internet les feuilles de route pour les branches et des informations sur les mesures encouragées si elles ne compromettent ni le secret de fabrication ni le secret d’affaires.
 
-## Section 3 <br>Couverture des risques liés aux investissements dans les infrastructures publiques
+## Section 3 Couverture des risques liés aux investissements dans les infrastructures publiques
 
 ###### Art. 21 Champ d’application
 
@@ -405,7 +406,7 @@ Une couverture des risques octroyée n’est pas versée si:
 - b. la survenance du risque est due à une faute propre;
 - c. l’obligation de paiement incombant à la Confédération est inférieure à 250 000 francs.
 
-# Chapitre 4 <br>Adaptation et protection face aux effets des changements climatiques
+# Chapitre 4 Adaptation et protection face aux effets des changements climatiques
 
 ###### Art. 28 Stratégies
 
@@ -427,7 +428,7 @@ Il accomplit notamment les tâches suivantes:
 
 <sup>4</sup> L’OFEV dirige le réseau et en assure le secrétariat.
 
-# Chapitre 5 <br>Orientation des flux financiers de manière à les rendre compatibles avec les objectifs climatiques
+# Chapitre 5 Orientation des flux financiers de manière à les rendre compatibles avec les objectifs climatiques
 
 ###### Art. 30
 
@@ -440,6 +441,88 @@ Il accomplit notamment les tâches suivantes:
 <sup>4</sup> L’OFEV veille à ce que l’exhaustivité des données puisse être plausibilisée.
 
 <sup>5</sup> Il se base sur les résultats du test climatique pour déterminer l’état de compatibilité climatique des flux financiers et de la contribution effective à la réalisation des objectifs visés à l’art. 3 LCl. Il publie les résultats et la part de participants sous forme agrégée par secteur.
+
+# Chapitre 5a[^9] Rôle de modèle de la Confédération et des cantons
+
+###### Art. 30a Atteinte de l’objectif de zéro net
+
+<sup>1</sup> Les sites de l’administration fédérale centrale au sens de l’art. 7, al. 1, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)[^10] situés en Suisse, à l’exception du Groupement Défense et de l’Office fédéral de l’armement (armasuisse), atteignent ou surpassent l’objectif de zéro net fixé à l’art. 3, al. 1, LCl d’ici à 2040. Ils tiennent compte à cet égard non seulement des émissions directes et indirectes, mais aussi, de manière progressive, des émissions générées en amont et en aval.
+
+<sup>2</sup> Les sites de l’administration fédérale centrale situés à l’étranger, l’armée, le Groupement Défense et armasuisse atteignent ou surpassent l’objectif de zéro net fixé à l’art. 3, al. 1, LCl d’ici à 2050. Ils tiennent compte à cet égard non seulement des émissions directes et indirectes, mais aussi, autant que possible, des émissions générées en amont et en aval.
+
+<sup>3</sup> L’OFEV se charge d’obtenir les attestations nationales et internationales nécessaires pour que l’administration fédérale centrale et l’armée recourent à des NET.
+
+<sup>4</sup> Les administrations centrales des cantons, les unités de l’administration fédérale décentralisée au sens de l’annexe 1 OLOGA ainsi que les entités de la Confédération devenues autonomes au sens de l’annexe 3 OLOGA visent à atteindre ou à surpasser l’objectif de zéro net fixé à l’art. 3, al. 1, LCl d’ici à 2040. Elles tiennent compte à cet égard non seulement des émissions directes et indirectes, mais aussi, autant que possible, des émissions générées en amont et en aval.
+
+<sup>5</sup>
+
+L’administration fédérale centrale ne doit pas tenir compte des émissions suivantes concernant les objectifs fixés aux al. 1 et 2:
+
+- a. les émissions générées en aval par les activités subventionnées;
+- b. les émissions générées en amont et en aval dans le cadre de projets liés à la coopération internationale au développement, à la coopération avec l’Europe de l’Est, à l’aide humanitaire ainsi qu’à la promotion de la paix et de la sécurité humaine;
+- c. les émissions directes et indirectes ainsi que les émissions générées en amont et en aval par les bâtiments sous la responsabilité du domaine des EPF au sens de l’art. 6, al. 3, de l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la logistique de la Confédération[^11].
+
+###### Art. 30b Établissement du bilan et de l’aperçu de la trajectoire suivie par l’administration fédérale centrale et l’armée
+
+<sup>1</sup> Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) établit le bilan des émissions directes et indirectes ainsi que des émissions générées en amont et en aval par l’administration fédérale centrale, à l’exception du Groupement Défense et d’armasuisse.
+
+<sup>2</sup> Il établit un aperçu de la trajectoire vers l’atteinte de l’objectif de zéro net pour les sites de l’administration fédérale centrale situés en Suisse, à l’exception du Groupement Défense et d’armasuisse, et coordonne les travaux nécessaires à l’établissement de cet aperçu. Il définit notamment les méthodes et les normes utilisées par l’administration fédérale centrale et l’armée.
+
+<sup>3</sup> Le Département fédéral de la défense, de la protection de la population et des sports (DDPS) établit le bilan des émissions directes et indirectes ainsi que des émissions générées en amont et en aval par l’armée, le Groupement Défense et armasuisse.
+
+<sup>4</sup> Il établit un aperçu de la trajectoire vers l’atteinte de l’objectif de zéro net pour l’armée, le Groupement Défense et armasuisse.
+
+###### Art. 30c Feuilles de route pour l’administration fédérale centrale et l’armée: coordination et élaboration
+
+<sup>1</sup> Les départements et la Chancellerie fédérale sont responsables de l’atteinte de l’objectif de zéro net dans leur domaine de compétence.
+
+<sup>2</sup> Les départements désignent leurs unités administratives clés qui disposent de leviers importants pour atteindre l’objectif de zéro net et mettre en œuvre des mesures et qui peuvent contribuer de manière significative à la réduction des émissions.
+
+<sup>3</sup> Les départements, la Chancellerie fédérale et les unités administratives clés établissent les feuilles de route visant l’objectif de zéro net pour leur domaine.
+
+<sup>4</sup> Le DETEC établit une feuille de route générale pour les sites de l’administration fédérale centrale situés en Suisse, à l’exception du Groupement Défense et d’armasuisse; cette feuille de route générale se base sur les feuilles de route des départements et de la Chancellerie fédérale. Il établit une feuille de route séparée pour les sites de l’administration fédérale centrale situés à l’étranger.
+
+<sup>5</sup> Le DDPS établit une feuille de route séparée pour l’armée, le Groupement Défense et armasuisse.
+
+<sup>6</sup> Le Conseil fédéral approuve la feuille de route générale et la feuille de route pour les sites à l’étranger visées à l’al. 4 ainsi que la feuille de route du DDPS visée à l’al. 5. Au besoin, il charge les départements et la Chancellerie fédérale d’adapter leurs feuilles de route visées à l’al. 3 à la feuille de route générale qu’il a approuvée.
+
+<sup>7</sup> Les feuilles de route pour les sites en Suisse sont établies pour la première fois pour la législature 2027–2031 et sont ensuite mises à jour en vue de la législature suivante. La feuille de route pour les sites de l’administration fédérale centrale situés à l’étranger est établie pour la première fois pour la législature 2031–2035. La feuille de route générale, la feuille de route pour les sites à l’étranger ainsi que la feuille de route du DDPS sont publiées.
+
+###### Art. 30d Feuilles de route pour l’administration fédérale centrale et l’armée: contenu
+
+<sup>1</sup> Une feuille de route porte sur les émissions qui relèvent de la compétence de décision et de financement de l’unité administrative responsable de l’élaboration de la feuille de route.
+
+<sup>2</sup>
+
+Elle contient au moins:
+
+- a. un bilan des émissions directes et indirectes et des émissions générées en amont et en aval;
+- b. une description des installations et procédés existants;
+- c. une analyse présentant les solutions qui permettent de réduire les émissions de gaz à effet de serre en vue d’atteindre l’objectif de zéro net et qui permettent de recourir à des NET, et la mesure dans laquelle ces solutions permettent de le faire;
+- d. les mesures à prendre sur la base de l’analyse visée à la let. c afin de réduire les émissions de gaz à effet de serre ou de recourir à des NET;
+- e. une trajectoire de réduction des émissions directes et indirectes et des émissions générées en amont et en aval; les trajectoires de réduction nécessaires pour atteindre l’objectif de zéro net doivent être continues, pour autant que cela soit techniquement réalisable et finançable, et prévoir des objectifs intermédiaires;
+- f. une trajectoire continue de développement du recours à des NET, pour autant que cela soit finançable, afin de compenser d’ici aux années cibles visées à l’art. 30*a*, al. 1 et 2, les émissions directes et indirectes ainsi que les émissions générées en amont et en aval ne pouvant pas être réduites avec les mesures visées à la let. d;
+- g. les mesures à prendre pour l’adaptation aux effets des changements climatiques prévue à l’art. 8 LCl.
+
+###### Art. 30e Établissement du rapport de l’administration fédérale centrale et de l’armée
+
+<sup>1</sup> Les départements et la Chancellerie fédérale veillent à ce que les données brutes nécessaires au calcul des émissions directes et indirectes ainsi que des émissions générées en amont et en aval de l’administration fédérale centrale, à l’exception du Groupement Défense et d’armasuisse, soient transmises chaque année au DETEC par le biais d’une plateforme de collaboration centrale.
+
+<sup>2</sup> Le DETEC calcule toutes les émissions de l’administration fédérale centrale, à l’exception du Groupement Défense et d’armasuisse.
+
+<sup>3</sup> À partir de 2027, pour les années durant lesquelles aucun rapport au sens de l’al. 4 n’est établi, il informe le Conseil fédéral de l’avancement de la réalisation des objectifs de l’administration fédérale centrale, à l’exception du Groupement Défense et d’armasuisse.
+
+<sup>4</sup> À la fin de chaque législature, pour la première fois en 2032, il établit un rapport à l’intention du Conseil fédéral sur la réalisation des objectifs en matière de réduction des émissions directes et indirectes et des émissions générées en amont et en aval ainsi que sur les mesures pour l’adaptation aux changements climatiques destinées à l’administration fédérale centrale, à l’exception du Groupement Défense et d’armasuisse. Ce rapport est publié.
+
+<sup>5</sup> Le DDPS calcule toutes les émissions de l’armée, du Groupement Défense et d’armasuisse.
+
+<sup>6</sup> À la fin de chaque législature, pour la première fois en 2032, il établit un rapport à l’intention du Conseil fédéral sur la réalisation des objectifs en matière de réduction des émissions directes et indirectes et des émissions générées en amont et en aval ainsi que sur les mesures pour l’adaptation aux changements climatiques destinées à l’armée, au Groupement Défense et à armasuisse. Ce rapport est publié.
+
+###### Art. 30f Bases pour les cantons, l’administration fédérale décentralisée et les entités de la Confédération devenues autonomes
+
+<sup>1</sup> Les services spécialisés compétents de l’administration fédérale centrale mettent à la disposition des cantons, des unités de l’administration fédérale décentralisée au sens de l’annexe 1 OLOGA[^12] et des entités de la Confédération devenues autonomes au sens de l’annexe 3 OLOGA des aides à la mise en œuvre spécifiques à l’établissement du bilan des émissions de gaz à effet de serre ainsi que des bases, des méthodes et du matériel pour atteindre l’objectif de zéro net; ils encouragent également les échanges de connaissances.
+
+<sup>2</sup> Les objectifs stratégiques des entités de la Confédération devenues autonomes au sens de l’annexe 3 OLOGA contiennent des prescriptions visant à atteindre l’objectif de zéro net.
 
 # Chapitre 6 Dispositions finales
 
@@ -459,13 +542,13 @@ Il accomplit notamment les tâches suivantes:
 
 <sup>4</sup> L’OFEV publie chaque année les résultats des estimations.
 
-###### Art. 33 Adaptation de l’annexe 1
+###### Art. 33[^13] Adaptation de l’annexe 1
 
-Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication adapte l’annexe 1 en fonction de l’évolution des connaissances scientifiques.
+Le DETEC adapte l’annexe 1 en fonction de l’évolution des connaissances scientifiques.
 
 ###### Art. 34 Modification d’un autre acte
 
-La modification de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’énergie[^7] est réglée dans l’annexe 3.
+La modification de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’énergie[^14] est réglée dans l’annexe 3.
 
 ###### Art. 35 Entrée en vigueur
 
@@ -479,7 +562,7 @@ Annexe 1
 
 ## 1 Catégorisation: principe
 
-La catégorisation des émissions générées en amont et en aval se base sur l’état des connaissances scientifiques, à savoir sur la norme «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» (2011)[^8] du Greenhouse Gas Protocol.
+La catégorisation des émissions générées en amont et en aval se base sur l’état des connaissances scientifiques, à savoir sur la norme «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» (2011)[^15] du Greenhouse Gas Protocol.
 
 ## 2 Catégories d’émissions générées en amont
 
@@ -543,7 +626,7 @@ Annexe 2
 - 3.1
   Le CO<sub>2</sub> capté provient de l’une des installations ou sources suivantes:
   - a. installations générant des émissions de CO<sub>2</sub> issues de procédés, comme les installations de fabrication de clinker de ciment;
-  - b. installations principalement destinées à l’élimination des déchets urbains ou des déchets spéciaux au sens de l’art. 3, let. a et c, de l’ordonnance du 4 décembre 2015 sur les déchets[^9];
+  - b. installations principalement destinées à l’élimination des déchets urbains ou des déchets spéciaux au sens de l’art. 3, let. a et c, de l’ordonnance du 4 décembre 2015 sur les déchets[^16];
   - c. installations existantes destinées à la production de chaleur industrielle à haute température de 800 °C ou plus;
   - d. sources biogènes;
   - e. atmosphère.
@@ -567,15 +650,22 @@ Annexe 3
 
 # Modification d’un autre acte
 
-…[^10]
+…[^17]
 
 [^1]: RS 814.310
 [^2]: RS 641.71
-[^3]: RS 641.711
-[^4]: RS 221.434
+[^3]: Nouvelle teneur selon le ch. I de l’O du 9 sept. 2026, en vigueur depuis le 1er nov. 2026 (RO 2026 478).
+[^4]: Introduite par le ch. I de l’O du 9 sept. 2026, en vigueur depuis le 1er nov. 2026 (RO 2026 478).
 [^5]: RS 641.711
-[^6]: Nouvelle teneur selon le ch. III de l’O du 19 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 788).
-[^7]: RS 730.01
-[^8]: Le «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» du Greenhouse Gas Protocol peut être consulté gratuitement sur www.ghgprotocol.org > Standards & Guidance > Scope 3 Standard.
-[^9]: RS 814.600
-[^10]: La mod. peut être consultée au RO 2024 772.
+[^6]: RS 221.434
+[^7]: RS 641.711
+[^8]: Nouvelle teneur selon le ch. III de l’O du 19 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 788).
+[^9]: Introduit par le ch. I de l’O du 9 sept. 2026, en vigueur depuis le 1er nov. 2026 (RO 2026 478).
+[^10]: RS 172.010.1
+[^11]: RS 172.010.21
+[^12]: RS 172.010.1
+[^13]: Nouvelle teneur selon le ch. I de l’O du 9 sept. 2026, en vigueur depuis le 1er nov. 2026 (RO 2026 478).
+[^14]: RS 730.01
+[^15]: Le «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» du Greenhouse Gas Protocol peut être consulté gratuitement sur www.ghgprotocol.org > Standards & Guidance > Scope 3 Standard.
+[^16]: RS 814.600
+[^17]: La mod. peut être consultée au RO 2024 772.
