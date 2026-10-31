@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordonnance du 26 octobre 2016 sur le système de recherches informatisées de police (Ordonnance RIPOL)"
 lang: "fr"
-version: "2026-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2016-665-20261001-fr-xml-1.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20261101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-665-20261101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système de recherches informatisées de police
 
 (Ordonnance RIPOL)
 
-du 26 octobre 2016 (État le 1<sup>er</sup> octobre 2026)
+du 26 octobre 2016 (État le 1<sup>er</sup> novembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -352,41 +352,43 @@ Annexe 1
 
 # Autorisation de traiter ou visualiser les données enregistrées dans le RIPOL
 
-- A = Visualisation
-- M = Mutation
+A = Visualisation
+
+M = Mutation
 
 Abréviations
 
-- fedpol I Auprès de l’Office fédéral de la police: les services chargés du RIPOL, le Service Documents d’identité et la division Centrale d’engagement et d’alarme – SIRENE CH.
-- fedpol II Auprès de l’Office fédéral de la police: la division Droit, la division Conformité des données et le Service d’identité de l’État.
-- fedpol III Auprès de l’Office fédéral de la police: la Police judiciaire fédérale, le Service fédéral de sécurité, les services chargés du traitement des données signalétiques biométriques, le service chargé des mesures de police préventive et de police administrative visant à prévenir les menaces pour la sécurité intérieure ou extérieure, le service responsable de l’échange d’informations policières au niveau international lors de manifestations sportives, les services chargés de la correspondance Interpol, l’Office central des armes, l’Office central des explosifs, le domaine Technique numérique, standards et infrastructures à clé publique, le domaine Technologie, développement et analyse (y compris l’Office central de la fausse monnaie), le Bureau de communication en matière de blanchiment d’argent, la division Coopération policière opérationnelle et le commissariat Attachés de police.
-- MPC Ministère public de la Confédération
-- OFJ Office fédéral de la justice
-- SEM Secrétariat d’État aux migrations
-- SR DFJP Service des recours du DFJP
-- OFDF AD+Cgfr Office fédéral de la douane et de la sécurité des frontières, Antifraude douanière et Cgfr
-- OFDF civ Office fédéral de la douane et de la sécurité des frontières à l’exception de l’Antifraude douanière et du Cgfr
-- TPO Police des transports
-- OCE Office central d’encaissement de l’Administration des finances
-- CFMJ Commission fédérale des maisons de jeu
-- JM Autorités de la justice militaire
-- SRC Service de renseignement de la Confédération
-- SCSP Service chargé des contrôles de sécurité relatifs aux personnes
-- CIVI Office fédéral du service civil
-- SM Swissmedic
-- POCA Autorités cantonales de police
-- MIGRA Autorités cantonales, régionales et communales compétentes en matière d’étrangers et Autorités liechtensteinoises compétentes en matière d’étrangers
-- OCN Offices de la circulation routière et de la navigation
-- OFAC Office fédéral de l’aviation civile
-- SECO/OCT Secrétariat d’État à l’économie, offices cantonaux et communaux du travail
-- PMCR Polices communales, municipales et régionales
-- AEE Autorités chargées de l’exécution des expulsions pénales
-- EPM Autorités chargées de l’exécution des peines et mesures
-- DFAE Département fédéral des affaires étrangères
-- IP Service d’Interpol et Secrétariat général
-- Séc mil Sécurité militaire
-- AEDI Autorités d’établissement des documents d’identité
-- OCA Offices cantonaux des armes
+| fedpol I | Auprès de l’Office fédéral de la police: les services chargés du RIPOL, le domaine Documents d’identité et la division Centrale d’engagement et d’alarme – SIRENE CH (sans l’unité nationale chargée du traitement des données relatives aux passagers aériens (Unité d’information passagers, UIP). |
+|---|---|
+| fedpol II | Auprès de l’Office fédéral de la police: la division Droit, la division Conformité des données, le domaine Documents d’identité, le Service national d’identité et l’UIP |
+| fedpol III | Auprès de l’Office fédéral de la police: la Police judiciaire fédérale, le Service fédéral de sécurité, les services chargés du traitement des données signalétiques biométriques, le service chargé des mesures de police préventive et de police administrative visant à prévenir les menaces pour la sécurité intérieure ou extérieure, le service responsable de l’échange d’informations policières au niveau international lors de manifestations sportives, les services chargés de la correspondance Interpol, l’Office central des armes, l’Office central des explosifs, le domaine Technique numérique, standards et infrastructures à clé publique, le domaine Technologie, développement et analyse (y compris l’Office central de la fausse monnaie), le Bureau de communication en matière de blanchiment d’argent, la division Coopération policière opérationnelle, les CCPD et le commissariat Attachés de police |
+| SM | Swissmedic |
+| MPC | Ministère public de la Confédération |
+| POCA | Autorités cantonales de police |
+| OFJ | Office fédéral de la justice |
+| MIGRA | Autorités cantonales, régionales et communales compétentes en matière d’étrangers et Autorités liechtensteinoises compétentes en matière d’étrangers |
+| SEM | Secrétariat d’État aux migrations |
+| OCN | Offices de la circulation routière et de la navigation |
+| SR DFJP | Service des recours du DFJP |
+| OFAC | Office fédéral de l’aviation civile |
+| OFDF AD+Cgfr | Office fédéral de la douane et de la sécurité des frontières, Antifraude douanière et Cgfr |
+| SECO/OCT | Secrétariat d’État à l’économie, offices cantonaux et communaux du travail |
+| OFDF civ | Office fédéral de la douane et de la sécurité des frontières à l’exception de l’Antifraude douanière et du Cgfr |
+| PMCR | Polices communales, municipales et régionales |
+| TPO | Police des transports |
+| AEE | Autorités chargées de l’exécution des expulsions pénales |
+| OCE | Office central d’encaissement de l’Administration des finances |
+| EPM | Autorités chargées de l’exécution des peines et mesures |
+| CFMJ | Commission fédérale des maisons de jeu |
+| DFAE | Département fédéral des affaires étrangères |
+| JM | Autorités de la justice militaire |
+| IP | Service d’Interpol et Secrétariat général |
+| SRC | Service de renseignement de la Confédération |
+| SéMi | Sécurité militaire |
+| SCSP | Service chargé des contrôles de sécurité relatifs aux personnes |
+| AEDI | Autorités d’établissement des documents d’identité |
+| CIVI | Office fédéral du service civil |
+| OCA | Offices cantonaux des armes |
 
 |  | fedpol I | fedpol II | fedpol III | MPC | OFJ | SEM | SR DFJP | OFDF AD+Cgfr | OFDF civ | TPO | OCE | CFMJ | JM | SRC | SCSP | CIVI | SM | POCA | MIGRA | OCN | OFAC | SECO/OCT | PMCR | AEE | EPM | DFAE | IP | Séc mil | AEDI | OCA |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -406,8 +408,8 @@ Abréviations
 | WEB: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Document, n<sup>o</sup> du document, pays émetteur, provenance: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Indice d’identification, indice, provenance: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
-| N<sup>o</sup> d’enregistrement de la personne, pays émetteur: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
-| PCN: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
+| N<sup>o</sup> d’enregistrement de la personne, pays émetteur | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
+| PCN | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Dossier, n<sup>o</sup> du dossier, provenance: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Image (photo), nom de l’image, provenance, date de la saisie, nom du fichier: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | b. Identité complémentaire: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -424,7 +426,7 @@ Abréviations
 | Nom et prénom du conjoint: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Document, n<sup>o</sup> du document, pays émetteur, provenance: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Indice d’identification, indice, provenance: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
-| N<sup>o</sup> d’enregistrement de la personne, pays émetteur: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
+| N<sup>o</sup> d’enregistrement de la personne, pays émetteur | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Dossier, n<sup>o</sup> du dossier, provenance: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Date, motif et indice de la révocation: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | c. Signalement (personne connue): |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
