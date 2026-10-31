@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "813.500"
 title: "Altersbetreuungs- und Pflegegesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/813.500/versions/1578/show_as_json"
+version: "2026-11-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/813.500/versions/2137/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14538"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Altersbetreuungs- und Pflegegesetz \*
 
 (AbPG)
 
-Vom 02.07.2007 (Stand 01.01.2013)
+Vom 02.07.2007 (Stand 01.11.2026)
 
 Der Kantonsrat Schaffhausen,
 
@@ -185,9 +185,9 @@ beschliesst:
 
 ###### Art. 10d \* Zuständige Gemeinde
 
-<sup>1</sup> Die Zuständigkeit für die Restfinanzierung der Pflege in den Leistungsbereichen gemäss Art. 3 dieses Gesetzes (Heime und Pflege zu Hause) liegt grundsätzlich bei der Wohnsitzgemeinde der betroffenen Person. Massgeblich ist der steuerrechtliche Wohnsitz.
+<sup>1</sup> Die Zuständigkeit für die Restfinanzierung der Pflege in den Leistungsbereichen gemäss Art. 3 dieses Gesetzes (Heime und Pflege zu Hause) liegt grundsätzlich bei der Wohnsitzgemeinde der betroffenen Person. Massgeblich ist der zivilrechtliche Wohnsitz. \*
 
-<sup>2</sup> Der Heimeintritt einer pflegebedürftigen Person begründet keinen Wohnsitzwechsel.
+<sup>2</sup> Bei Pflegeleistungen von Pflegeheimen ist die Restfinanzierung von der Gemeinde zu leisten, in der die pflegebedürftige Person vor dem Eintritt in das Pflegeheim ihren zivilrechtlichen Wohnsitz hatte. Der Aufenthalt in einem Pflegeheim begründet keine neue Zuständigkeit. \*
 
 ###### Art. 10e \* Pflege in Heimen ohne Leistungsauftrag der Gemeinde
 
@@ -315,6 +315,8 @@ Abl. 2007, S. 969, S. 1872
 | 20.09.2010 | 01.01.2012 | Art. 14 Abs. 4 | eingefügt | Abl. 2011, S. 1547, S. 1552 |
 | 20.09.2010 | 01.01.2012 | Art. 15 Abs. 2 | aufgehoben | Abl. 2011, S. 1547, S. 1552 |
 | 21.11.2011 | 01.01.2013 | Art. 2 Abs. 1<sup>bis</sup> | eingefügt | Abl. 2011, S. 1591, 2012, S. 320 |
+| 29.06.2026 | 01.11.2026 | Art. 10d Abs. 1 | geändert | Abl. 03.07.2026, S.14, Abl. 23.10.2026, S. 10 |
+| 29.06.2026 | 01.11.2026 | Art. 10d Abs. 2 | geändert | Abl. 03.07.2026, S.14, Abl. 23.10.2026, S. 10 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -330,6 +332,8 @@ Abl. 2007, S. 969, S. 1872
 | Art. 10b | 20.09.2010 | 01.01.2012 | eingefügt | Abl. 2011, S. 1547, S. 1552 |
 | Art. 10c | 20.09.2010 | 01.01.2012 | eingefügt | Abl. 2011, S. 1547, S. 1552 |
 | Art. 10d | 20.09.2010 | 01.01.2012 | eingefügt | Abl. 2011, S. 1547, S. 1552 |
+| Art. 10d Abs. 1 | 29.06.2026 | 01.11.2026 | geändert | Abl. 03.07.2026, S.14, Abl. 23.10.2026, S. 10 |
+| Art. 10d Abs. 2 | 29.06.2026 | 01.11.2026 | geändert | Abl. 03.07.2026, S.14, Abl. 23.10.2026, S. 10 |
 | Art. 10e | 20.09.2010 | 01.01.2012 | eingefügt | Abl. 2011, S. 1547, S. 1552 |
 | Art. 11 | 20.09.2010 | 01.01.2012 | totalrevidiert | Abl. 2011, S. 1547, S. 1552 |
 | Art. 12 Abs. 2 | 20.09.2010 | 01.01.2012 | geändert | Abl. 2011, S. 1547, S. 1552 |
