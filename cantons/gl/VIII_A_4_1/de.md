@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/4/1"
 title: "Verordnung über den Vollzug der eidgenössischen Heil- und Betäubungsmittelgesetzgebung"
 lang: "de"
-version: "2024-10-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/4/1/versions/2502/show_as_json"
+version: "2026-11-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/4/1/versions/2687/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7540"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Vollzug der eidgenössischen Heil- und Betäubungsmittelges
 
 (Heil- und Betäubungsmittelvollzugsverordnung, HBVV)
 
-Vom 27.08.2024 (Stand 01.10.2024)
+Vom 27.08.2024 (Stand 01.11.2026)
 
 Der Regierungsrat,
 
@@ -118,17 +118,17 @@ erlässt:
 - c. diplomierten Chiropraktorinnen und Chiropraktoren;
 - d. diplomierten Rettungssanitäterinnen HF und Rettungssanitätern HF;
 - e. Fachleuten der Komplementärmedizin mit eidgenössischem Diplom;
-- f. Bachelor of Science in Optometrie HF.
+- f. \* Bachelor of Science in Optometrie FH.
 
 <sup>2</sup> Die Kantonsapothekerin oder der Kantonsapotheker bestimmt die Arzneimittel, welche die in Absatz 1 genannten Fachpersonen nach Artikel 52 Absatz 2 VAM anwenden dürfen.
 
-<sup>3</sup> Die Bewilligung zur Berufsausübung gemäss Artikel 11 ff. Gesundheitsberufegesetz[^8] in Verbindung mit Artikel 25 ff. GesG beinhaltet die Bewilligung zur Anwendung von verschreibungspflichtigen Arzneimitteln durch die in Absatz 1 genannten Fachpersonen.
+<sup>3</sup> Die Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung der in Absatz 1 genannten Fachpersonen beinhaltet die Bewilligung zur Anwendung verschreibungspflichtiger Arzneimittel. Fachpersonen nach Absatz 1, die keiner solchen Bewilligung bedürfen, benötigen für die Anwendung verschreibungspflichtiger Arzneimittel eine Bewilligung der Hauptabteilung. \*
 
 ###### Art. 10 Bewilligungspflicht
 
 <sup>1</sup> Einer Bewilligung bedarf, wer:
 
-- a. Arzneimittel abgibt (Art. 30 Heilmittelgesetz [HMG][^9]);
+- a. Arzneimittel abgibt (Art. 30 Heilmittelgesetz [HMG][^8]);
 - b. Arzneimittel herstellt, die einer kantonalen Bewilligungspflicht unterliegen (Art. 9 Abs. 2 Bst. a–c<sup>bis</sup> HMG und Art. 8 AMBV);
 - c. Blut oder Blutprodukte lagert (Art. 34 Abs. 4 HMG).
 
@@ -176,24 +176,29 @@ erlässt:
 
 <sup>1</sup> Es werden folgende Gebühren erhoben:
 
-- a. für eine Bewilligung gemäss Artikel 10 (exkl. Inspektionen):
-- b. für Inspektionen:
-  -  Grundtaxe:
-  -  Zusätzlich zur Grundtaxe: Aufwand für die Inspektion und die Bearbeitung des Massnahmenplans (aufgrund der Mängelliste) pro Stunde:
-  -  Mahnung, falls der Massnahmenplan nicht fristgerecht eingereicht wird:
+- a. \* für eine Bewilligung gemäss Artikel 9 Absatz 3 oder Artikel 10 sowie für eine Versandhandelsbewilligung gemäss Artikel 27 HMG:
+- b. \* für Inspektionen (je nach Aufwand):
 - c. für Arzneimittel nach eigener Formel (Hausspezialitäten):
   -  Meldebestätigung (erstmalig) pro Arzneimittel:
   -  Meldebestätigung (Änderung) pro Arzneimittel:
 - d. im Betäubungsmittelbereich:
   -  Bewilligung nach Artikel 14 BetmG:
   -  Betäubungsmittelrezeptblöcke pro Block:
-  -  Aufwand für Betäubungsmittelrücknahme von Herstellern mit Swissmedic-Bewilligung pro Stunde:
+  -  Aufwand für Betäubungsmittelrücknahme von Herstellern mit Swissmedic-Bewilligung (je nach Aufwand):
 - e. für die Ausstellung von Bescheinigungen:
 - f. für das Vornehmen von Mutationen (je nach Aufwand):
 
 <sup>2</sup> Die zuständige Vollzugsbehörde kann auf die Erhebung von Mutationsgebühren (Abs. 1 Bst. f) verzichten, wenn es sich um einen geringfügigen Aufwand handelt.
 
 <sup>3</sup> Sie kann ausserordentliche Aufwände zusätzlich verrechnen.
+
+# 5. Schlussbestimmungen \*
+
+###### Art. 16 \* Übergangsbestimmung zur Änderung vom 22. September 2026
+
+<sup>1</sup> Bewilligungen zur Abgabe nicht verschreibungspflichtiger Arzneimittel, die Heilpraktikerinnen und Heilpraktikern mit kantonal anerkannter Ausbildung erteilt wurden und am 30. September 2024 gültig waren, bleiben gültig und gelten als Bewilligungen nach Artikel 10.
+
+<sup>2</sup> Sie berechtigen im Rahmen der ihnen bewilligten Fachrichtung zur Abgabe der von Swissmedic gemäss Artikel 49 VAM bezeichneten nicht verschreibungspflichtigen Arzneimittel. Im Übrigen gilt das neue Recht.
 
 SBE 2024 26
 
@@ -202,12 +207,32 @@ SBE 2024 26
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 27.08.2024 | 01.10.2024 | Erlass | Erstfassung | SBE 2024 26 |
+| 22.09.2026 | 01.11.2026 | Art. 9 Abs. 1, f. | geändert | SBE 2026 46 |
+| 22.09.2026 | 01.11.2026 | Art. 9 Abs. 3 | geändert | SBE 2026 46 |
+| 22.09.2026 | 01.11.2026 | Art. 15 Abs. 1, a. | geändert | SBE 2026 46 |
+| 22.09.2026 | 01.11.2026 | Art. 15 Abs. 1, b. | geändert | SBE 2026 46 |
+| 22.09.2026 | 01.11.2026 | Art. 15 Abs. 1, b., 1. | aufgehoben | SBE 2026 46 |
+| 22.09.2026 | 01.11.2026 | Art. 15 Abs. 1, b., 2. | aufgehoben | SBE 2026 46 |
+| 22.09.2026 | 01.11.2026 | Art. 15 Abs. 1, b., 3. | aufgehoben | SBE 2026 46 |
+| 22.09.2026 | 01.11.2026 | Art. 15 Abs. 1, d., 3. | geändert | SBE 2026 46 |
+| 22.09.2026 | 01.11.2026 | Titel 5. | eingefügt | SBE 2026 46 |
+| 22.09.2026 | 01.11.2026 | Art. 16 | eingefügt | SBE 2026 46 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.08.2024 | 01.10.2024 | Erstfassung | SBE 2024 26 |
+| Art. 9 Abs. 1, f. | 22.09.2026 | 01.11.2026 | geändert | SBE 2026 46 |
+| Art. 9 Abs. 3 | 22.09.2026 | 01.11.2026 | geändert | SBE 2026 46 |
+| Art. 15 Abs. 1, a. | 22.09.2026 | 01.11.2026 | geändert | SBE 2026 46 |
+| Art. 15 Abs. 1, b. | 22.09.2026 | 01.11.2026 | geändert | SBE 2026 46 |
+| Art. 15 Abs. 1, b., 1. | 22.09.2026 | 01.11.2026 | aufgehoben | SBE 2026 46 |
+| Art. 15 Abs. 1, b., 2. | 22.09.2026 | 01.11.2026 | aufgehoben | SBE 2026 46 |
+| Art. 15 Abs. 1, b., 3. | 22.09.2026 | 01.11.2026 | aufgehoben | SBE 2026 46 |
+| Art. 15 Abs. 1, d., 3. | 22.09.2026 | 01.11.2026 | geändert | SBE 2026 46 |
+| Titel 5. | 22.09.2026 | 01.11.2026 | eingefügt | SBE 2026 46 |
+| Art. 16 | 22.09.2026 | 01.11.2026 | eingefügt | SBE 2026 46 |
 
 [^1]: GS VIII A/1/1
 [^2]: SR 812.212.27
@@ -216,5 +241,4 @@ SBE 2024 26
 [^5]: SR 812.121
 [^6]: SR 812.121.1
 [^7]: SR 812.213
-[^8]: SR 811.21
-[^9]: SR 812.21
+[^8]: SR 812.21
