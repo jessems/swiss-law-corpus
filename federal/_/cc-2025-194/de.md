@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/194"
 title: "Verordnung vom 21. März 2025 über Massnahmen gegenüber bestimmten Personen, Gruppen, Unternehmen und Organisationen, die mit den Organisationen ISIL (Da’esh) und Al-Kaida in Verbindung stehen"
 lang: "de"
-version: "2025-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/194/20250515/de/xml/fedlex-data-admin-ch-eli-cc-2025-194-20250515-de-xml-1.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/194/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2025-194-20261101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber bestimmten Personen, Gruppen, Unternehmen und Organisationen, die mit den Organisationen ISIL (Da’esh) und Al‑Kaida in Verbindung stehen
 
-vom 21. März 2025 (Stand am 15. Mai 2025)
+vom 21. März 2025 (Stand am 1. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -55,7 +55,7 @@ Gesperrt sind Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder u
 
 <sup>3</sup>
 
-Das Verbot nach Absatz 2 gilt nicht für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse durch:
+Absatz 1 und das Verbot nach Absatz 2 gelten nicht, wenn die Überweisung von Geldern oder die Bereitstellung von Geldern oder wirtschaftlichen Ressourcen erforderlich ist für die Erbringung humanitärer Hilfe oder für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse durch:[^4]
 
 - a. die Vereinten Nationen, einschliesslich ihrer Programme, Fonds und sonstiger Einrichtungen und Stellen, sowie ihre Sonderorganisationen und verwandte Organisationen;
 - b. internationale Organisationen;
@@ -63,6 +63,15 @@ Das Verbot nach Absatz 2 gilt nicht für die Erbringung humanitärer Hilfe und f
 - d. bilateral oder multilateral finanzierte nichtstaatliche Organisationen, die sich an den Plänen der Vereinten Nationen für humanitäre Hilfe, an den Plänen für Flüchtlingshilfemassnahmen, an anderen Appellen der Vereinten Nationen oder an vom Amt der Vereinten Nationen für die Koordinierung humanitärer Angelegenheiten (OCHA) koordinierten humanitären Strukturen beteiligen;
 - e. die Beschäftigten, Beitragsempfängerinnen und -empfänger, Tochtergesellschaften oder Durchführungspartner der in den Buchstaben a–d genannten Organisationen, soweit sie in dieser Eigenschaft handeln;
 - f. alle weiteren vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bestimmten Akteure.
+
+<sup>3bis</sup>
+
+Sofern die gutgeschriebenen Beträge ebenfalls gesperrt werden, gilt das Verbot nach Absatz 2 nicht für die Gutschrift auf gesperrte Konten von:
+
+- a. Zinsen und sonstigen Erträgen dieser Konten;
+- b. Zahlungen aufgrund von bestehenden Verträgen.[^5]
+
+<sup>3ter</sup> Gelder, die von Dritten an natürliche Personen, Unternehmen oder Organisationen nach Absatz 1 überwiesen werden, dürfengesperrten Konten gutgeschrieben werden, sofern die auf diesen Konten gutgeschriebenen Beträge ebenfalls gesperrt werden.[^6]
 
 <sup>4</sup>
 
@@ -96,11 +105,15 @@ Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen aus gesperrten Konte
 
 <sup>4</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen wie die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
-###### Art. 6 Meldepflichten
+###### Art. 6[^7] Meldepflichten
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder Kenntnis von wirtschaftlichen Ressourcen haben, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 3 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
+<sup>1</sup> Personen und Organisationen, die Gelder halten oder verwalten oder von Geldern oder wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 3 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 
-<sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+<sup>2</sup> Finanzinstitute, die dem SECO gemäss Absatz 1 von ihnen gehaltene oder verwaltete Gelder gemeldet haben, müssen dem SECO jährlich bis zum 15. Februar die Beträge per 31. Dezember des Vorjahres übermitteln.
+
+<sup>3</sup> Gutschriften nach Artikel 3 Absatz 3<sup>ter</sup> müssen dem SECO unverzüglich gemeldet werden.
+
+<sup>4</sup> Die Meldungen müssen die Namen der Begünstigten, Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen sowie bei Gutschriften die Namen der Aussteller enthalten.
 
 ###### Art. 7 Strafbestimmungen
 
@@ -122,7 +135,7 @@ Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen aus gesperrten Konte
 
 ###### Art. 9 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 2. Oktober 2000[^4] über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al‑Qaïda» oder den Taliban wird aufgehoben.
+Die Verordnung vom 2. Oktober 2000[^8] über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al‑Qaïda» oder den Taliban wird aufgehoben.
 
 ###### Art. 10 Inkrafttreten
 
@@ -136,13 +149,17 @@ Anhang
 
 ## Anmerkung
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Gruppen, Unternehmen und Organisationen.[^5]
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Gruppen, Unternehmen und Organisationen.[^9]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Manage-ment) aufgenommen.[^6]
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Manage-ment) aufgenommen.[^10]
 
 [^1]: SR 946.231
 [^2]: SR 946.202
 [^3]: SR 514.51
-[^4]: [AS 2000 2642; 2001 1353; 2002 155, 1646, 3955; 2004 2579; 2016 671 Ziff. I 1; 2021 589; 2023 236 Ziff. I 1]
-[^5]: Die Liste ist unter folgender Adresse abrufbar: www.un.org/en/sc > Sanctions Committees > ISIL (Da’esh) & Al‑Qaida Sanctions Committee > Sanctions List Materials > ISIL (Da’esh) & Al‑Qaida Sanctions List.
-[^6]: Die Datenbank SESAM ist zugänglich unter: www.seco.admin.ch >Aussenwirtschaft &Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/ Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
+[^4]: Fassung gemäss Ziff. I 2 der V vom 25. Sept. 2026 über die Änderung von Sanktionsverordnungen in Bezug auf die Proliferations und Terrorismusfinanzierung, in Kraft seit 1. Nov. 2026 (AS 2026 501).
+[^5]: Eingefügt durch Ziff. I 2 der V vom 25. Sept. 2026 über die Änderung von Sanktionsverordnungen in Bezug auf die Proliferations und Terrorismusfinanzierung, in Kraft seit 1. Nov. 2026 (AS 2026 501).
+[^6]: Eingefügt durch Ziff. I 2 der V vom 25. Sept. 2026 über die Änderung von Sanktionsverordnungen in Bezug auf die Proliferations und Terrorismusfinanzierung, in Kraft seit 1. Nov. 2026 (AS 2026 501).
+[^7]: Fassung gemäss Ziff. I 2 der V vom 25. Sept. 2026 über die Änderung von Sanktionsverordnungen in Bezug auf die Proliferations und Terrorismusfinanzierung, in Kraft seit 1. Nov. 2026 (AS 2026 501).
+[^8]: [AS 2000 2642; 2001 1353; 2002 155, 1646, 3955; 2004 2579; 2016 671 Ziff. I 1; 2021 589; 2023 236 Ziff. I 1]
+[^9]: Die Liste ist unter folgender Adresse abrufbar: www.un.org/en/sc > Sanctions Committees > ISIL (Da’esh) & Al‑Qaida Sanctions Committee > Sanctions List Materials > ISIL (Da’esh) & Al‑Qaida Sanctions List.
+[^10]: Die Datenbank SESAM ist zugänglich unter: www.seco.admin.ch >Aussenwirtschaft &Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/ Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
