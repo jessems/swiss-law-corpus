@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Verordnung vom 18. März 2004 zum Bundesgesetz über die Schweizerische Nationalbank (Nationalbankverordnung, NBV)"
 short: "NBV"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2004-233-20240701-de-xml-4.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2004-233-20261101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zum Bundesgesetz über die <br>Schweizerische Nationalbank
 
 (Nationalbankverordnung, NBV)
 
-vom 18. März 2004 (Stand am 1. Juli 2024)
+vom 18. März 2004 (Stand am 1. November 2026)
 
 Die Schweizerische Nationalbank (SNB),
 
@@ -280,7 +280,7 @@ Der Betreiber verfügt über angemessene Regeln und Verfahren zur Unternehmensf�
 
 <sup>2</sup> Der Betreiber verfügt über Mechanismen, die es erlauben, die Bedürfnisse der Teilnehmer in Bezug auf die Dienstleistungen der Finanzmarktinfrastruktur zu erheben.
 
-<sup>3</sup> und <sup>4</sup> …[^50]
+<sup>3 und <sup>4</sup></sup> …[^50]
 
 ###### Art. 22a Verwaltungsrat, Geschäftsführung und interne Revision
 
@@ -298,7 +298,7 @@ Der Betreiber verfügt über angemessene Regeln und Verfahren zur Unternehmensf�
 
 <sup>1</sup> Der Betreiber zeichnet die wesentlichen erbrachten Dienstleistungen und ausgeübten Tätigkeiten auf und bewahrt sämtliche Aufzeichnungen für einen Zeitraum von zehn Jahren auf.
 
-<sup>2</sup> und <sup>3</sup> …[^52]
+<sup>2 und <sup>3</sup></sup> …[^52]
 
 ###### Art. 23 Vertragliche Grundlagen
 
@@ -700,7 +700,7 @@ Anhang
 |---|---|
 | Erhebungsgegenstand: | Bilanzpositionen und Treuhandgeschäfte auf Grundlage der Vorschriften des Bundesrates[^84] und der FINMA über die Rechnungslegung der Banken[^85]; Untergliederung nach Restlaufzeiten, nach Währungen (Schweizer Franken, US-Dollar, Euro, Yen), nach Sitz oder Wohnsitz der Kunden im Inland oder im Ausland und nach Wirtschaftssektoren; Erfassung der bilanzierten monetären Forderungen und Verpflichtungen aus Repogeschäften sowie aus Barhinterlagen zur Sicherung von Leih- und übrigen Geschäften; Kredite, die in Kooperation mit Banken im Ausland vergeben werden, wobei die Kredite von den Banken im Ausland bilanziert werden |
 | Art der Erhebung: | Teilerhebung |
-| Auskunftspflichtige Institute: | Banken, deren Total aus Bilanzsumme und Treuhandgeschäften 500 Millionen Franken übersteigt<br><br>Gliederung nach Wirtschaftssektoren: Banken, deren Inlandaktiven 1,5 Milliarden Franken übersteigen |
+| Auskunftspflichtige Institute: | Banken, deren Total aus Bilanzsumme und Treuhandgeschäften 1 Milliarde Franken übersteigt. Gliederung nach Wirtschaftssektoren: Banken, deren Inlandaktiven 3 Milliarden Franken übersteigen. |
 | Erhebungsstufe: | Geschäftsstelle; Unternehmung |
 | Periodizität: | Monatlich |
 | Einreichefrist nach Stichtag: | 17 Tage |
@@ -710,7 +710,7 @@ Anhang
 |---|---|
 | Erhebungsgegenstand: | Erfassung derjenigen Bilanzpositionen, die eine frühzeitige Schätzung der Geldmengen zulassen |
 | Art der Erhebung: | Teilerhebung |
-| Auskunftspflichtige Institute: | Banken, deren Summe der M3-relevanten Bilanzpositionen 3 Milliarden Franken übersteigt |
+| Auskunftspflichtige Institute: | Banken, deren Summe der M3-relevanten Bilanzpositionen 4,4 Milliarden Franken übersteigt. |
 | Erhebungsstufe: | Geschäftsstelle |
 | Periodizität: | Monatlich |
 | Einreichefrist nach Stichtag: | 10 Tage |
@@ -725,6 +725,16 @@ Anhang
 | Periodizität: | Jährlich |
 | Einreichefrist nach Stichtag: | 3 Monate |
 | Besondere Bestimmungen: | – |
+
+| Bezeichnung der Erhebung: | Einzelkrediterhebung |
+|---|---|
+| Erhebungsgegenstand: | Aus dem Inland vergebene Kredite auf Einzelgeschäftsebene, die unter die Bilanzpositionen «Forderungen gegenüber Kunden» und «Hypothekarforderungen» fallen oder zukünftig fallen werden, sowie Ausserbilanzpositionen. Es werden Informationen zu Krediten, einschliesslich zugehöriger Gegenparteien, Sicherheiten, Eigenmittelunterlegung und Abschreibungen, erhoben. |
+| Art der Erhebung: | Teilerhebung |
+| Auskunftspflichtige Institute: | Banken und Finanzgruppen in der Schweiz, deren Geschäftsstellen im Inland insgesamt mehr als 4 Milliarden Franken in den Bilanzpositionen «Forderungen gegenüber Kunden» und «Hypothekarforderungen» ausweisen. Ausgenommen von der Auskunftspflicht sind Banken, welche die Vereinfachungen nach Artikel 47*a*der Eigenmittelverordnung vom 1. Juni 2012[^88] anwenden dürfen (Banken des Kleinbankenregimes), und Banken der Kategorie 5 nach Anhang 3 der Bankenverordnung vom 30. April 2014[^89]. Bei Finanzgruppen ist die höchste Konzerneinheit unter prudenzieller Aufsicht in der Schweiz auskunftspflichtig. Diese meldet für alle Banken in der Schweiz innerhalb der Finanzgruppe, einschliesslich für Banken des Kleinbankenregimes und für Banken der Kategorie 5. Ausgenommen von der Auskunftspflicht sind Finanzgruppen, deren Gruppengesellschaften ausschliesslich Banken des Kleinbankenregimes oder Banken der Kategorie 5 sind. |
+| Erhebungsstufe: | Geschäftsstelle |
+| Periodizität: | Quartalsweise |
+| Einreichefrist nach Stichtag: | 40 Tage |
+| Besondere Bestimmungen: | Die Erhebung erfolgt in Zusammenarbeit mit der FINMA. |
 
 | Bezeichnung der Erhebung: | Kreditvolumenstatistik |
 |---|---|
@@ -790,7 +800,7 @@ Anhang
 |---|---|
 | Erhebungsgegenstand: | Ausgewählte Bilanzpositionen, untergliedert nach dem Zinssatz sowie nach dem Sitz oder Wohnsitz der Gegenpartei im Inland oder im Ausland |
 | Art der Erhebung: | Teilerhebung |
-| Auskunftspflichtige Institute: | Banken, deren auf Schweizerfranken lautende Verpflichtungen aus Kundeneinlagen 4 Milliarden Franken übersteigen oder deren auf Schweizerfranken lautende Verpflichtungen gegenüber Banken 1,3 Milliarden Franken übersteigen |
+| Auskunftspflichtige Institute: | Banken, deren auf Franken lautende Verpflichtungen aus Kundeneinlagen 5,7 Milliarden Franken übersteigen oder deren auf Franken lautende Verpflichtungen gegenüber Banken 1,3 Milliarden Franken übersteigen. |
 | Erhebungsstufe: | Unternehmung |
 | Periodizität: | Quartalsweise |
 | Einreichefrist nach Stichtag: | 1 Monat |
@@ -806,7 +816,7 @@ Anhang
 | Einreichefrist nach Stichtag: | Monatliche Meldung: 25 Tage Jährliche Meldung: 3 Monate |
 | Besondere Bestimmungen: | – |
 
-| <br><br>Bezeichnung der Erhebung: | **Wertpapierumsätze** |
+| <br>Bezeichnung der Erhebung: | **Wertpapierumsätze** |
 |---|---|
 | Erhebungsgegenstand: | Umsätze in offenen Kundendepots aus Kauf- und Verkaufsgeschäften; Gliederung der Depotinhaber nach Sitz oder Wohnsitz im Inland oder im Ausland; Gliederung der Umsätze nach Wertpapierkategorien (insbesondere Geldmarktpapiere, Kassenobligationen, Obligationen, Aktien, Anteile an Kollektivanlagen, strukturierte Produkte), nach Herkunft <br>der Emittenten (Inland oder Ausland) und nach Währungen |
 | Art der Erhebung: | Teilerhebung |
@@ -820,7 +830,7 @@ Anhang
 |---|---|
 | Erhebungsgegenstand: | Vermögensbestand und Vermögensveränderung der kollektiven Kapitalanlagen; Wert der von den kollektiven Kapitalanlagen herausgegebenen und zurückgenommenen Anteilsscheine; Gliederung der Vermögenswerte nach Inland und Ausland, nach Währungen und nach Anlagekategorien (Geldmarktinstrumente, Forderungen aus Pensionsgeschäften, Obligationen, Aktien und andere Beteiligungspapiere, Anteile an anderen Kollektivanlagen, strukturierte Produkte, Grundstücke und Immobilien, übrige Wertpapiere); Gliederung der Verbindlichkeiten nach Inland und Ausland; Gliederung der kollektiven Kapitalanlagen nach Rechtsform und gesetzlichen Arten offener kollektiver Kapitalanlagen; Erfolgsrechnung |
 | Art der Erhebung: | Vollerhebung |
-| Auskunftspflichtige Institute: | Fondsleitungen schweizerischer Fonds und schweizerische Gesellschaften für kollektive Kapitalanlagen gemäss Artikel 13 Absatz 2 des Kollektivanlagengesetzes vom 23. Juni 2006[^88] |
+| Auskunftspflichtige Institute: | Fondsleitungen schweizerischer Fonds und schweizerische Gesellschaften für kollektive Kapitalanlagen gemäss Artikel 13 Absatz 2 des Kollektivanlagengesetzes vom 23. Juni 2006[^90] |
 | Erhebungsstufe: | – |
 | Periodizität: | Quartalsweise |
 | Einreichefrist nach Stichtag: | 20 Tage |
@@ -846,7 +856,7 @@ Anhang
 | Einreichefrist nach Stichtag: | 2 Monate |
 | Besondere Bestimmungen: | – |
 
-| <br>Bezeichnung der Erhebung: | **Länderweise Gliederung der Wertpapierbestände (IMF Coordinated Portfolio Investment Survey)** |
+| Bezeichnung der Erhebung: | **Länderweise Gliederung der Wertpapierbestände (IMF Coordinated Portfolio Investment Survey)** |
 |---|---|
 | Erhebungsgegenstand: | Erfassung der Wertpapierbestände ausländischer Emittenten in offenen Depots inländischer Kunden; Gliederung nach Wertpapierkategorien (Geldmarktpapiere, Obligationen, Aktien, Anteile an Kollektivanlagen, strukturierte Produkte und übrige Wertschriften) und nach Herkunftsland der Emittenten |
 | Art der Erhebung: | Teilerhebung |
@@ -860,7 +870,7 @@ Anhang
 |---|---|
 | Erhebungsgegenstand: | Länderweise Gliederung der Aktiv- und Passivpositionen sowie von Ausserbilanzpositionen; Erfassung der lokalen Forderungen und Verpflichtungen der Tochtergesellschaften und Filialen; Gliederung nach Sektoren, Restlaufzeiten und Sicherheiten. Die Erhebung folgt den Vorschriften der Bank für Internationalen Zahlungsausgleich |
 | Art der Erhebung: | Teilerhebung |
-| Auskunftspflichtige Institute: | Banken, welche die Eurodevisenstatistik einreichen müssen und entweder schweizerisch beherrscht sind oder deren ausländische Muttergesellschaft über keine Bankenbewilligung verfügt |
+| Auskunftspflichtige Institute: | Institute, welche die Eurodevisenstatistik einreichen müssen. Ist ein Institut Teil einer Finanzgruppe, so ist die höchste Konzerneinheit unter prudenzieller Aufsicht im Inland auskunftspflichtig. Wenn im Ausland eine höhere Konzerneinheit unter prudenzieller Aufsicht existiert, kann die Nationalbank nach Rücksprache mit der Bank für Internationalen Zahlungsausgleich Ausnahmen von der Auskunftspflicht gewähren. |
 | Erhebungsstufe: | Konzern |
 | Periodizität: | Quartalsweise |
 | Einreichefrist nach Stichtag: | 2 Monate |
@@ -870,7 +880,7 @@ Anhang
 |---|---|
 | Erhebungsgegenstand: | Länderweise Gliederung der Aktiv- und Passivpositionen sowie der Treuhandgeschäfte; Gliederung nach Sektoren, Währungen und Restlaufzeiten. Die Erhebung folgt den Vorschriften der Bank für Internationalen Zahlungsausgleich |
 | Art der Erhebung: | Teilerhebung |
-| Auskunftspflichtige Institute: | Banken, deren Summe aus den Aktiven und Treuhandaktiven gegenüber dem Ausland oder deren Summe aus den Passiven und Treuhandpassiven gegenüber dem Ausland 1 Milliarde Franken übersteigt |
+| Auskunftspflichtige Institute: | Banken, deren Summe aus den Aktiven und Treuhandaktiven gegenüber dem Ausland oder deren Summe aus den Passiven und Treuhandpassiven gegenüber dem Ausland 1,7 Milliarden Franken übersteigt. |
 | Erhebungsstufe: | Geschäftsstelle |
 | Periodizität: | Quartalsweise |
 | Einreichefrist nach Stichtag: | 25 Tage |
@@ -880,31 +890,31 @@ Anhang
 |---|---|
 | Erhebungsgegenstand: | Devisen- und Derivatgeschäfte entsprechend den Vorgaben der Bank für Internationalen Zahlungsausgleich; Bestände; Umsätze |
 | Art der Erhebung: | Teilerhebung |
-| Auskunftspflichtige Institute: | Halbjährliche Statistik: 2 grösste Bankkonzerne Alle drei Jahre: Banken, deren Kontraktvolumen der offenen derivativen Finanzinstrumente 8 Milliarden Franken (für Umsatzstatistik) beziehungsweise 30 Milliarden Schweizer Franken (für Bestandesstatistik) überschreitet |
+| Auskunftspflichtige Institute: | Halbjährliche Statistik: Banken, deren Kontraktvolumen der offenen derivativen Finanzinstrumente 2500 Milliarden Franken übersteigt. Alle drei Jahre: Banken, deren Kontraktvolumen der offenen derivativen Finanzinstrumente 8 Milliarden Franken (für Umsatzstatistik) beziehungsweise 30 Milliarden Franken (für Bestandesstatistik) übersteigt. |
 | Erhebungsstufe: | Geschäftsstelle (Umsätze); Konzern (Bestände) |
 | Periodizität: | Umsätze: alle drei Jahre Bestände: halbjährlich und alle drei Jahre |
 | Einreichefrist nach Stichtag: | 1 Monat (Umsätze); 2 Monate (Bestände) |
 | Besondere Bestimmungen: | – |
 
-| Bezeichnung der Erhebung: | Erhebungen der Leistungsbilanz |
+| Bezeichnung der Erhebung: | Leistungsbilanzerhebung |
 |---|---|
-| Erhebungsgegenstand: | Grenzüberschreitender Handel mit Waren (ohne Aussenhandel gemäss Erhebung des Bundesamts für Zoll und Grenzsicherheit[^89]) und Dienstleistungen, Transithandel, Handel im Zusammenhang mit Lohnveredelung und Produktion im Ausland, grenzüberschreitende Arbeits- und Vermögenseinkommen sowie Übertragungen gemäss den Richtlinien des Internationalen Währungsfonds (IWF) sowie den Anforderungen der Europäischen Union (EU) gemäss dem Abkommen vom 26. Oktober 2004[^90] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik. Gliederung nach Ländern, Art der Transaktionen sowie nach Wirtschaftssektoren |
+| Erhebungsgegenstand: | Transaktionen zwischen Akteuren mit Sitz in der Schweiz oder in Liechtenstein und Gegenparteien im Ausland:a. im Zusammenhang mit dem Handel mit Waren, Dienstleistungen und immateriellen Vermögenswerten;b. im Bank-, Versicherungs- und Leasingbereich;c. in Form von Übertragungen. Angaben, die zur Plausibilisierung der erhobenen Daten notwendig sind, wie Bilanzpositionen gegenüber Gegenparteien mit Sitz in der Schweiz oder in Liechtenstein. Die Erhebung erfolgt gemäss den jeweils geltenden Richtlinien des Internationalen Währungsfonds, insbesondere gemäss dem Zahlungsbilanzhandbuch «Balance of Payments and International Investment Position Manual», sowie gemäss dem Abkommen vom 26. Oktober 2004[^91] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik. |
 | Art der Erhebung: | Teilerhebungen |
-| Auskunftspflichtige Institute: | Juristische Personen und Gesellschaften, wenn der Transaktionswert 100 000 Franken je Erhebungsgegenstand überschreitet |
+| Auskunftspflichtige: | Juristische Personen und Gesellschaften, deren Transaktionen mit Gegenparteien im Ausland den Wert von 100 000 Franken übersteigen. |
 | Erhebungsstufe: | – |
 | Periodizität: | Quartalsweise oder jährlich |
 | Einreichefrist nach Stichtag: | Vierteljährliche Meldung: 1 Monat Jährliche Meldung: 3 Monate |
-| Besondere Bestimmungen: | Die Auskunftspflicht ist ebenfalls erfüllt, wenn die am Zahlungsverkehr beteiligte Bank die Transaktion meldet |
+| Besondere Bestimmungen: | – |
 
-| Bezeichnung der Erhebung: | Erhebungen der Kapitalverflechtungen <br>mit dem Ausland |
+| Bezeichnung der Erhebung: | Erhebungen der Kapitalverflechtungen mit dem Ausland |
 |---|---|
-| Erhebungsgegenstand: | Grenzüberschreitende Kapitalflüsse (Transaktionen), Kapitalbestände (Auslandaktiven und -passiven) und Kapitalerträge gemäss den Richtlinien des Internationalen Währungsfonds (IWF) sowie den Anforderungen der Europäischen Union (EU) gemäss dem Abkommen vom 26. Oktober 2004[^91] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik. Die Erhebung umfasst sowohl konzerninterne Beziehungen (Direktinvestitionen) als auch die Beziehungen zu Dritten Die Direktinvestoren melden auch operative Angaben über Mehrheitsbeteiligungen im Ausland (Personalbestand, Umsatz, Anzahl Unternehmen), die Direktinvestitionsunternehmen zusätzlich den Personalbestand im Inland. Gliederung nach Ländern, Kapitalarten, Währungen sowie nach Wirtschaftssektoren |
+| Erhebungsgegenstand: | Kapitalverflechtungen zwischen Akteuren mit Sitz in der Schweiz oder in Liechtenstein und Gegenparteien im Ausland in Form von:a. Kapitaltransaktionen;b. nicht transaktionsbedingten Bestandesänderungen;c. Kapitalbeständen*;*d. Kapitalerträgen. Operative Angaben zu multinationalen Unternehmen mit Sitz in der Schweiz oder in Liechtenstein sowie zu deren Beteiligungen im Ausland, insbesondere Personalbestand, Umsatz und Anzahl Unternehmen. Angaben, die zur Plausibilisierung der erhobenen Daten notwendig sind, wie Bilanzpositionen gegenüber Gegenparteien mit Sitz in der Schweiz oder in Liechtenstein. Die Erhebung erfolgt gemäss den jeweils geltenden Richtlinien des Internationalen Währungsfonds, insbesondere gemäss dem Zahlungsbilanzhandbuch «Balance of Payments and International Investment Position Manual», sowie gemäss dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik. |
 | Art der Erhebung: | Teilerhebungen |
-| Auskunftspflichtige Institute: | Juristische Personen und Gesellschaften, wenn der Transaktionswert 1 Million Franken je Erhebungsgegenstand überschreitet bzw. wenn die Auslandaktiven oder -passiven zum Erhebungszeitpunkt 10 Millionen Franken je Erhebungsgegenstand übersteigen |
+| Auskunftspflichtige: | Juristische Personen und Gesellschaften, die mindestens eines der folgenden Kriterien erfüllen:a. Die Kapitalbestände gegenüber Gegenparteien im Ausland übersteigen den Wert von 10 Millionen Franken.b. Die Kapitaltransaktionen mit Gegenparteien im Ausland übersteigen den Wert von 1 Million Franken. c. Der Umsatz, den im Ausland ansässige Tochtergesellschaften mit dem Verkauf von Waren und Dienstleistungen erzielen, übersteigt den Wert von 1 Million Franken. |
 | Erhebungsstufe: | – |
 | Periodizität: | Quartalsweise oder jährlich |
 | Einreichefrist nach Stichtag: | Vierteljährliche Meldung: 1 Monat Jährliche Meldung: 3 Monate |
-| Besondere Bestimmungen: | Die Auskunftspflicht ist ebenfalls erfüllt, wenn die am Zahlungsverkehr beteiligte oder mit der Verwahrung der Auslandaktiven beauftragte Bank den Erhebungsgegenstand meldet |
+| Besondere Bestimmungen: | – |
 
 | Bezeichnung der Erhebung: | Bargeldloser Zahlungsverkehr – Zahlungssysteme |
 |---|---|
@@ -935,6 +945,16 @@ Anhang
 | Periodizität: | Monatlich |
 | Einreichefrist nach Stichtag: | 1 Monat |
 | Besondere Bestimmungen: | – |
+
+| Bezeichnung der Erhebung: | Bargeldtransaktionen an Bargeldzugangsstellen |
+|---|---|
+| Erhebungsgegenstand: | Bargeldbezüge und -einzahlungen an Geldautomaten im Währungsraum des Frankens: Angaben zur Transaktion, zum Geldautomaten, zum Betreiber des Geldautomaten oder des Netzes, zu dem der Geldautomat gehört, sowie zur verwendeten Zahlungskarte. |
+| Art der Erhebung: | Teilerhebung |
+| Auskunftspflichtige Institute: | Betreiber von Geldautomaten im Währungsraum des Frankens sowie Betreiber von Netzen von Geldautomaten, wenn über das Netz Transaktionen in der Höhe von insgesamt über 2 Milliarden Franken pro Geschäftsjahr abgewickelt werden. |
+| Erhebungsstufe: | – |
+| Periodizität: | Täglich |
+| Einreichefrist nach Stichtag: | 1 Tag |
+| Besondere Bestimmungen: | Gehört ein Geldautomat zu einem Netz von Geldautomaten, so ist in erster Linie der Betreiber des Netzes auskunftspflichtig. |
 
 | Bezeichnung der Erhebung: | Geldausgabeautomaten (ATM) |
 |---|---|
@@ -1033,7 +1053,7 @@ Anhang
 [^85]: Rechnungslegungsverordnung-FINMA vom 31. Oktober 2019 (SR 952.024.1) sowie FINMA-Rundschreiben 2020/1 vom 31. Oktober 2019 betreffend Rechnungslegung ‒ Banken.
 [^86]: 4. Kapitel, Art. 25–42 der Bankenverordnung vom 30. April 2014 (SR 952.02)
 [^87]: Rechnungslegungsverordnung-FINMA vom 31. Oktober 2019 (SR 952.024.1) sowie FINMA-Rundschreiben 2020/1 vom 31. Oktober 2019 betreffend Rechnungslegung ‒ Banken.
-[^88]: SR 951.31
-[^89]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^90]: SR 0.431.026.81
+[^88]: SR 952.03
+[^89]: SR 952.02
+[^90]: SR 951.31
 [^91]: SR 0.431.026.81

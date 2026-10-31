@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordonnance du 18 mars 2004 relative à la loi fédérale sur la Banque nationale suisse (Ordonnance de la Banque nationale, OBN)"
 short: "OBN"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2004-233-20240701-fr-xml-4.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20261101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-233-20261101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la loi fédérale sur la Banque nationale suisse
 
 (Ordonnance de la Banque nationale, OBN)
 
-du 18 mars 2004 (État le 1<sup>er</sup> juillet 2024)
+du 18 mars 2004 (État le 1<sup>er</sup> novembre 2026)
 
 La Banque nationale suisse,
 
@@ -280,7 +280,7 @@ L’exploitant établit des règles et des procédures appropriées en matière 
 
 <sup>2</sup> Il se dote d’instruments permettant de déterminer les besoins des participants en matière de prestations de l’infrastructure des marchés financiers.
 
-<sup>3</sup> et <sup>4</sup> ...[^50]
+<sup>3 et <sup>4</sup></sup> ...[^50]
 
 ###### Art. 22a Conseil d’administration, direction et révision interne
 
@@ -298,7 +298,7 @@ L’exploitant établit des règles et des procédures appropriées en matière 
 
 <sup>1</sup> L’exploitant enregistre les principales prestations fournies et les principales activités exercées, et conserve la totalité des enregistrements pour une durée de dix ans.
 
-<sup>2</sup> et <sup>3</sup> ...[^52]
+<sup>2 et <sup>3</sup></sup> ...[^52]
 
 ###### Art. 23 Bases contractuelles
 
@@ -355,7 +355,7 @@ L’exploitant publie régulièrement les grandes lignes de toutes les informati
 
 Les règles et procédures prescrivent notamment:
 
-- a. dans quel ordre l'exploitant recourt aux garanties et autres ressources financières pour couvrir les pertes (modèle en cascade);
+- a. dans quel ordre l’exploitant recourt aux garanties et autres ressources financières pour couvrir les pertes (modèle en cascade);
 - b. les critères de répartition des pertes qui ne sont pas couvertes par des garanties ou d’autres ressources financières;
 - c. les critères de gestion des problèmes de liquidités;
 - d. les modalités de reconstitution des garanties et autres ressources financières utilisés pour couvrir des pertes ou surmonter des problèmes de liquidités après la défaillance d’un participant.
@@ -700,7 +700,7 @@ Annexe
 |---|---|
 | Objet de l’enquête: | postes du bilan et opérations fiduciaires sur la base des dispositions du Conseil fédéral[^84] et de la FINMA[^85] régissant l’établissement des comptes des banques; ventilation selon la durée résiduelle, selon la monnaie (franc, dollar des États-Unis, euro, yen), selon le siège ou le domicile des clients (Suisse ou étranger) et selon le secteur économique; créances et engagements monétaires inscrits au bilan résultant de pensions de titres et de garanties en espèces destinées à couvrir des prêts et d’autres opérations; crédits accordés en collaboration avec des banques non résidentes et portés au bilan de ces dernières |
 | Type d’enquête: | enquête partielle |
-| Établissements tenus <br>de renseigner: | banques dont le total du bilan et les opérations fiduciaires portent ensemble sur un montant supérieur à 500 millions de francs<br><br>ventilation selon le secteur économique: banques dont les actifs en Suisse dépassent 1,5 milliard de francs |
+| Établissements tenus <br>de renseigner: | banques dont le total du bilan et les opérations fiduciaires portent ensemble sur un montant supérieur à 1 milliard de francs ventilation selon le secteur économique: banques dont les actifs vis-à-vis de résidents dépassent 3 milliards de francs |
 | Niveau de consolidation: | comptoir; entreprise |
 | Fréquence: | mensuelle |
 | Délai de remise des données à compter de la date <br>de référence de l’enquête: | <br><br>17 jours |
@@ -710,7 +710,7 @@ Annexe
 |---|---|
 | Objet de l’enquête: | données sur les postes du bilan permettant une première estimation des agrégats monétaires |
 | Type d’enquête: | enquête partielle |
-| Établissements tenus <br>de renseigner: | banques dont les postes du bilan entrant dans M3 dépassent 3 milliards de francs |
+| Établissements tenus de renseigner: | banques dont les postes du bilan entrant dans M3 dépassent 4,4 milliards de francs |
 | Niveau de consolidation: | comptoir |
 | Fréquence: | mensuelle |
 | Délai de remise des données à compter de la date <br>de référence de l’enquête: | <br><br>10 jours |
@@ -725,6 +725,16 @@ Annexe
 | Fréquence: | annuelle |
 | Délai de remise des données à compter de la date <br>de référence de l’enquête: | 3 mois |
 | Dispositions particulières: | – |
+
+| Désignation de l’enquête: | Enquête granulaire sur les prêts |
+|---|---|
+| Objet de l’enquête: | recensement sur une base individuelle des prêts accordés par des entités domiciliées en Suisse, soit figurant au bilan sous «Créances sur la clientèle» et «Créances hypotécaires» ou devant y figurer ultérieurement, soit figurant dans les opérations hors bilan l’enquête collecte des informations sur les prêts, y compris les contreparties, les sûretés, la couverture en fonds propres et les amortissements |
+| Type d’enquête: | enquête partielle |
+| Établissements tenus de renseigner: | banques et groupes financiers domiciliés en Suisse dont les comptoirs résidents affichent un total supérieur à 4 milliards de francs aux postes du bilan «Créances sur la clientèle» et «Créances hypotécaires» sont dispensées de l’obligation de renseigner les banques autorisées à appliquer le régime des petites banques prévu à l’art. 47*a*de l’ordonnance du 1<sup>er</sup> juin 2012 sur les fonds propres[^88] et les banques de la catégorie 5 au sens de l’annexe 3 de l’ordonnance 30 avril 2014 sur les banques[^89] pour les groupes financiers, c’est l’entité la plus élevée soumise à la surveillance prudentielle en Suisse qui est tenue de fournir des données; elle transmet les données pour toutes les banques du groupe financier domiciliées en Suisse, y compris pour celles qui relèvent du régime des petites banques ou qui entrent dans la catégorie 5 sont dispensés de l’obligation de renseigner les groupes financiers constitués exclusivement de banques relevant du régime des petites banques ou exclusivement de banques de la catégorie 5 |
+| Niveau de consolidation: | comptoir |
+| Fréquence: | trimestrielle |
+| Délai de remise des données à compter de la date de référence de l’enquête: | 40 jours |
+| Dispositions particulières: | la Banque nationale mène l’enquête en collaboration avec la FINMA |
 
 | Désignation de l’enquête: | Statistique sur l’encours des crédits |
 |---|---|
@@ -788,7 +798,7 @@ Annexe
 |---|---|
 | Objet de l’enquête: | sélection de postes du bilan répartis selon le taux d’intérêt ainsi que selon le siège ou le domicile de la contrepartie (Suisse ou étranger) |
 | Type d’enquête: | enquête partielle |
-| Établissements tenus <br>de renseigner: | banques dont les engagements en francs résultant des dépôts de la clientèle dépassent 4 milliards de francs ou dont les engagements en francs envers les banques dépassent 1,3 milliard de francs |
+| Établissements tenus de renseigner: | banques dont les engagements en francs résultant des dépôts de la clientèle dépassent 5,7 milliards de francs ou dont les engagements en francs envers les banques dépassent 1,3 milliard de francs |
 | Niveau de consolidation: | entreprise |
 | Fréquence: | trimestrielle |
 | Délai de remise des données à compter de la date <br>de référence de l’enquête: | <br><br>1 mois |
@@ -816,7 +826,7 @@ Annexe
 |---|---|
 | Objet de l’enquête: | fortune et variation de la fortune des placements collectifs de capitaux; valeur des parts émises et rachetées par les placements collectifs de capitaux; ventilation de la fortune entre placements en Suisse et placements à lʼétranger, selon la monnaie et selon le genre de placement (instruments du marché monétaire, créances résultant de pensions de titres, obligations, actions et autres titres de participation, parts dʼautres placements collectifs de capitaux, produits structurés, immeubles [terrains et constructions], autres papiers-valeurs); ventilation entre engagements en Suisse et engagements envers lʼétranger; ventilation des placements collectifs de capitaux selon leur forme juridique et selon les types légaux de placements collectifs ouverts prévus par la loi; compte de résultat |
 | Type d’enquête: | enquête exhaustive |
-| Établissements tenus de renseigner: | directions des fonds suisses et sociétés suisses pour placements collectifs de capitaux selon l’art. 13, al. 2, de la loi du 23 juin 2006 sur les placements collectifs[^88] |
+| Établissements tenus de renseigner: | directions des fonds suisses et sociétés suisses pour placements collectifs de capitaux selon l’art. 13, al. 2, de la loi du 23 juin 2006 sur les placements collectifs[^90] |
 | Niveau de consolidation: | – |
 | Fréquence: | trimestrielle |
 | Délai de remise des données à compter de la date de référence de l’enquête: | 20 jours |
@@ -846,7 +856,7 @@ Annexe
 |---|---|
 | Objet de l’enquête: | répartition par pays des postes de l’actif et du passif et des opérations hors bilan; créances et engagements résultant des opérations locales des filiales et succursales; ventilation selon le secteur, la durée résiduelle et le type de garantie L’enquête repose sur les directives de la Banque des Règlements Internationaux |
 | Type d’enquête: | enquête partielle |
-| Établissements tenus de renseigner: | banques devant participer à l’enquête sur la statistique des euro-monnaies et qui sont en mains suisses ou dont la société mère à l’étranger ne dispose pas d’une autorisation bancaire |
+| Établissements tenus de renseigner: | banques devant participer à l’enquête sur la statistique des euro-monnaies pour les établissements faisant partie d’un groupe financier, c’est l’entité résidente la plus élevée soumise à la surveillance prudentielle qui est tenue de fournir des données lorsqu’une entité non résidente plus élevée est soumise à une surveillance prudentielle, la Banque nationale peut, en accord avec la Banque des Règlements Internationaux, exempter l’entité résidente de l’obligation de renseigner |
 | Niveau de consolidation: | groupe |
 | Fréquence: | trimestrielle |
 | Délai de remise des données à compter de la date de référence de l’enquête: | 2 mois |
@@ -866,7 +876,7 @@ Annexe
 |---|---|
 | Objet de l’enquête: | répartition par pays des postes de l’actif et du passif ainsi que des opérations à titre fiduciaire; ventilation par secteur, par monnaie et par durée résiduelle. L’enquête repose sur les directives de la Banque des Règlements Internationaux |
 | Type d’enquête: | enquête partielle |
-| Établissements tenus de renseigner: | banques dont la somme des actifs et des actifs à titre fiduciaire à l’étranger ou la somme des passifs et des passifs à titre fiduciaire envers l’étranger dépasse 1 milliard de francs |
+| Établissements tenus de renseigner: | banques dont la somme des actifs et des actifs à titre fiduciaire vis-à-vis de non-résidents ou la somme des passifs et des passifs à titre fiduciaire vis-à-vis de non-résidents dépasse 1,7 milliard de francs |
 | Niveau de consolidation: | comptoir |
 | Fréquence: | trimestrielle |
 | Délai de remise des données à compter de la date de référence de l’enquête: | 25 jours |
@@ -876,31 +886,31 @@ Annexe
 |---|---|
 | Objet de l’enquête: | opérations sur devises et produits dérivés, selon les règles fixées par la Banque des Règlements Internationaux; état à une date donnée; volume des opérations |
 | Type d’enquête: | enquête partielle |
-| Établissements tenus de renseigner: | statistique semestrielle: 2 principaux groupes bancaires tous les 3 ans: banques dont le volume du sous-jacent pour instruments financiers dérivés ouverts dépasse 8 milliards de francs (enquête sur volume des opérations) ou 30 milliards de francs (enquête sur lʼétat) |
+| Établissements tenus de renseigner: | statistique semestrielle: banques dont le volume du sous-jacent pour instruments financiers dérivés ouverts dépasse 2 500 milliards de francs statistique triennale: banques dont le volume du sous-jacent pour instruments financiers dérivés ouverts dépasse 8 milliards de francs (statistique sur le volume des opérations) ou 30 milliards de francs (statistique sur l’encours) |
 | Niveau de consolidation: | comptoir (volume des opérations); groupe (état) |
 | Fréquence: | volume des opérations: tous les trois ans état: semestriellement et tous les trois ans |
 | Délai de remise des donnée à compter de la date de référence de l’enquête: | 1 mois (volume des opérations); 2 mois (état) |
 | Dispositions particulières: | – |
 
-| Désignation de l’enquête: | Enquêtes en vue de dresser la balance des transactions courantes |
+| Désignation de l’enquête: | Enquête sur la balance des transactions courantes |
 |---|---|
-| Objet de l’enquête: | négoce transfrontière de marchandises (hors commerce extérieur, déjà recensé par l’Office fédéral de la douane et de la sécurité des frontières[^89]) et de services, commerce de transit, négoce en rapport avec les services de production manufacturière et la production à l’étranger, revenus transfrontières de facteurs (travail et capitaux) et transferts selon les règles du Fonds monétaire international (FMI) et les exigences de l’Union européenne (UE) telles qu’elles ressortent de l’accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif à la coopération dans le domaine statistique[^90]; ventilation par pays, selon le genre de transaction et selon le secteur économique |
+| Objet de l’enquête: | transactions entre entités domiciliées en Suisse ou au Liechtenstein et entités domiciliées dans le reste du monde:a. liées à des échanges de marchandises, de services et d’actifs incorporelsb. dans les domaines bancaire, assurantiel et du crédit-bailc. sous forme de transferts informations nécessaires au contrôle de la plausibilité des données collectées, telles que les postes du bilan concernant des contreparties domiciliées en Suisse ou au Liechtenstein l’enquête est conduite conformément aux principes applicables édictés par le Fonds monétaire international, notamment dans le Manuel de la balance des paiements et de la position extérieure globale, et conformément aux dispositions de l’Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif à la coopération dans le domaine statistique[^91] |
 | Type d’enquête: | enquêtes partielles |
-| Établissements tenus de <br>renseigner: | personnes morales et sociétés dont le montant des transactions dépasse 100 000 francs par objet |
+| Entités tenues de renseigner: | personnes morales et sociétés dont les transactions précitées avec des contreparties domiciliées dans le reste du monde dépassent 100 000 francs |
 | Niveau de consolidation: | – |
 | Fréquence: | trimestrielle ou annuelle |
 | Délai de remise des données à compter de la date de référence de l’enquête: | enquête trimestrielle: 1 mois enquête annuelle: 3 mois |
-| Dispositions particulières: | l’obligation de fournir des données est remplie également lorsque la banque participant au mouvement de fonds annonce la transaction |
+| Dispositions particulières: | – |
 
 | Désignation de l’enquête: | Enquêtes sur les relations financières avec l’étranger |
 |---|---|
-| Objet de l’enquête: | mouvements transfrontières de capitaux (transactions), encours (actifs à l’étranger et passifs envers l’étranger) et revenus de capitaux selon les règles du Fonds monétaire international (FMI) et les exigences de l’Union européenne (UE) telles qu’elles ressortent de l’accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif à la coopération dans le domaine statistique[^91]. L’enquête porte sur les relations aussi bien au sein d’un groupe (investissements directs) qu’avec des tiers; les investisseurs directs fournissent également des données opérationnelles sur les participations majoritaires à l’étranger (effectifs, chiffre d’affaires, nombre d’entreprises); les entreprises d’investissements directs déclarent en outre leurs effectifs en Suisse. Ventilation par pays, selon le type de capitaux, la monnaie et la branche économique |
+| Objet de l’enquête: | relations financières entre entités domiciliées en Suisse ou au Liechtenstein et entités domiciliées dans le reste du monde sous forme de:a. transactions financièresb. variation des stocks ne relevant pas de transactionsc. stocks d’actifs financiersd. revenus d’actifs financiers données opérationnelles sur les entreprises multinationales domiciliées en Suisse ou au Liechtenstein et sur les entités domiciliées dans le reste du monde dans lesquelles celles-ci détiennent des participations, notamment effectifs, chiffre d’affaires et nombre informations nécessaires au contrôle de la plausibilité des données collectées, telles que les postes du bilan concernant des contreparties domiciliées en Suisse ou au Liechtenstein l’enquête est conduite conformément aux principes applicables édictés par le Fonds monétaire international, notamment dans le Manuel de la balance des paiements et de la position extérieure globale, et conformément aux dispositions de l’Accord entre la Confédération suisse et la Communauté européenne relatif à la coopération dans le domaine statistique |
 | Type d’enquête: | enquêtes partielles |
-| Établissements tenus de renseigner: | personnes morales et sociétés dont le montant des transactions dépasse 1 million de francs par objet ou dont les actifs à l’étranger ou les passifs envers l’étranger dépassent 10 millions de francs par objet au moment de l’enquête |
+| Entités tenues de renseigner: | personnes morales et sociétés remplissant au moins l’un des critères suivants:a. la valeur des stocks d’actifs financiers envers des contreparties domiciliées dans le reste du monde dépasse 10 millions de francsb. la valeur de leurs transactions financières avec des contreparties domiciliées dans le reste du monde dépasse 1 million de francs c. le chiffre d’affaires réalisé par leurs filiales domiciliées dans le reste du monde par la vente de marchandises et de services dépasse 1 million de francs |
 | Niveau de consolidation: | – |
 | Fréquence: | trimestrielle ou annuelle |
 | Délai de remise des données à compter de la date de référence de l’enquête: | enquête trimestrielle: 1 mois enquête annuelle: 3 mois |
-| Dispositions particulières: | L’obligation de fournir des données est également remplie lorsque la banque participant au trafic des paiements ou chargée de conserver des actifs à l’étranger transmet elle-même les informations requises. |
+| Dispositions particulières: | – |
 
 | <br><br>Désignation de l’enquête: | Paiements sans numéraire – Systèmes de paiement |
 |---|---|
@@ -931,6 +941,14 @@ Annexe
 | Fréquence: | mensuelle |
 | Délai de remise des données à compter de la date <br>de référence de l’enquête: | <br><br>1 mois |
 | Dispositions particulières: | – |
+| Désignation de l’enquête: | Transactions en espèces effectuées aux points d’accès |
+| Objet de l’enquête: | versement et retrait d’espèces aux distributeurs automatiques de billets situés dans la zone monétaire du franc: informations sur les transactions, le distributeur automatique, l’exploitant du distributeur ou du réseau auquel il appartient et la carte utilisée |
+| Type d’enquête: | enquête partielle |
+| Établissements tenus de renseigner: | exploitants de distributeurs automatiques de billets actifs dans la zone monétaire du franc; exploitants de réseaux de distributeurs réalisant des transactions supérieures à 2 milliards de francs par exercice comptable |
+| Niveau de consolidation: | – |
+| Fréquence: | quotidienne |
+| Délai de remise des données à compter de la date de référence de l’enquête: | 1 jour |
+| Dispositions particulières: | lorsqu’un distributeur automatique de billets fait partie d’un réseau, c’est d’abord l’exploitant de ce dernier qui est tenu de fournir les données |
 
 | Désignation de l’enquête: | Distributeurs automatiques de billets (DAB) |
 |---|---|
@@ -1029,7 +1047,7 @@ Annexe
 [^85]: O de la FINMA du 31 octobre 2019 sur les comptes (RS 952.024.1) et circulaire-FINMA 2020/1 du 31 octobre 2019 «Comptabilité ‒ banques».
 [^86]: Chap. 4, art. 25 à 42 de l’O du 30 avr. 2014 sur les banques et les caisses d’épargne (RS 952.02).
 [^87]: O de la FINMA du 31 octobre 2019 sur les comptes (RS 952.024.1) et circulaire-FINMA 2020/1 du 31 octobre 2019 «Comptabilité ‒ banques».
-[^88]: RS 951.31
-[^89]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^90]: RS 0.431.026.81
+[^88]: RS 952.03
+[^89]: RS 952.02
+[^90]: RS 951.31
 [^91]: RS 0.431.026.81
