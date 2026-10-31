@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordinanza del 18 marzo 2004 relativa alla legge federale sulla Banca nazionale svizzera (Ordinanza sulla Banca nazionale, OBN)"
 short: "OBN"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2004-233-20240701-it-xml-4.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2004-233-20261101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>relativa alla legge federale sulla Banca nazionale svizzera
 
 (Ordinanza sulla Banca nazionale, OBN)
 
-del 18 marzo 2004 (Stato 1° luglio 2024)
+del 18 marzo 2004 (Stato 1° novembre 2026)
 
 La Banca nazionale svizzera,
 
@@ -49,7 +49,7 @@ Ai sensi della presente ordinanza si intendono per:
 - g. *società d’investimento e società holding*: ogni persona giuridica, società e corporazione di diritto pubblico, il cui scopo consiste principalmente nell’amministrazione duratura di partecipazioni e che adempie le condizioni stabilite nell’allegato alla presente ordinanza;
 - h*.*[^13] *infrastruttura del mercato finanziario di rilevanza sistemica:* un sistema di pagamento, un depositario centrale o una controparte centrale ai sensi dell’articolo 22 capoverso 1 della legge del 19 giugno 2015[^14] sull’infrastruttura finanziaria (LInFi);
 - i.[^15] *sistema di pagamento:* un’istituzione ai sensi dell’articolo 81 LInFi;
-- j.[^16] ...
+- j.[^16] …
 - k.[^17] *depositario centrale:* un gestore ai sensi dell’articolo 61 capoverso 1 LInFi;
 - l.[^18] *controparte centrale:* un’istituzione ai sensi dell’articolo 48 LInFi;
 - m.[^19] *esercente:* un depositario centrale nonché ogni persona e società che gestisce un sistema di pagamento o una controparte centrale;
@@ -105,7 +105,7 @@ L’allegato alla presente ordinanza stabilisce per ogni rilevazione:
 
 <sup>2</sup> Se la Banca nazionale ha assolutamente bisogno dei dati di una determinata rilevazione per l’adempimento di un suo compito legale, essa può, per un periodo limitato, stabilire il termine d’inoltro e la periodicità in deroga all’allegato.
 
-<sup>3</sup> ...[^30]
+<sup>3</sup> …[^30]
 
 ###### Art. 6 Rilevazioni supplementari
 
@@ -191,11 +191,11 @@ Per il calcolo delle riserve minime sono determinanti i seguenti impegni delle b
 - c.[^35] gli impegni risultanti da depositi revocabili della clientela, senza i fondi depositati nel quadro della previdenza vincolata;
 - d. altri impegni risultanti da depositi della clientela a vista o esigibili entro tre mesi (*call money* inclusa);
 - e. gli impegni risultanti da obbligazioni di cassa esigibili entro tre mesi;
-- f.[^36] ...
+- f.[^36] …
 
 <sup>1bis</sup> Non sono determinanti per il calcolo gli impegni nei confronti di banche tenute esse stesse a mantenere riserve minime conformemente agli articoli 17 e 18 della LBN.
 
-<sup>2</sup> ...[^37]
+<sup>2</sup> …[^37]
 
 <sup>3</sup> I termini utilizzati nel capoverso 1 lettere a–e si riferiscono alle prescrizioni della FINMA in materia di presentazione dei conti[^38].[^39]
 
@@ -256,7 +256,7 @@ Per determinare se un sistema di pagamento, un depositario centrale o una contro
 - g. la possibilità per i partecipanti dell’infrastruttura di ricorrere in tempi brevi a un’altra infrastruttura del mercato finanziario o ad un procedimento alternativo per la compensazione e il regolamento delle operazioni, e i rischi che ciò comporta;
 - h. i rischi di credito e di liquidità connessi con l’operatività dell’infrastruttura del mercato finanziario.
 
-###### Art. 20a e 21
+###### Art. 20a–21
 
 *Abrogati*
 
@@ -280,7 +280,7 @@ L’esercente dispone di regole e procedure adeguate in materia di governance az
 
 <sup>2</sup> L’esercente dispone di meccanismi che consentono di rilevare le esigenze dei partecipanti in ordine ai servizi dell’infrastruttura del mercato finanziario.
 
-<sup>3</sup> e <sup>4</sup> ...[^51]
+<sup>3 e <sup>4</sup></sup> …[^51]
 
 ###### Art. 22a Consiglio di amministrazione, direzione e revisione interna
 
@@ -292,13 +292,13 @@ L’esercente dispone di regole e procedure adeguate in materia di governance az
 
 <sup>4</sup> La revisione interna è indipendente dalla direzione e riferisce al consiglio di amministrazione o a uno dei suoi comitati. Essa dispone di risorse sufficienti e ha un diritto di verifica incondizionato, nonché un diritto di accesso illimitato a tutti i documenti, supporti di dati e sistemi di elaborazione delle informazioni.
 
-<sup>5</sup> ...[^52]
+<sup>5</sup> …[^52]
 
 ###### Art. 22b Documentazione e conservazione
 
 <sup>1</sup> L’esercente registra i servizi prestati e le attività svolte essenziali, e conserva la totalità delle registrazioni per un periodo di dieci anni.
 
-<sup>2</sup> e <sup>3</sup> ...[^53]
+<sup>2 e <sup>3</sup></sup> …[^53]
 
 ###### Art. 23 Basi contrattuali
 
@@ -326,9 +326,9 @@ L’esercente pubblica regolarmente in sintesi tutte le informazioni essenziali 
 - c. i diritti e gli obblighi dei partecipanti;
 - d. i presupposti per la partecipazione e i criteri per la sospensione e l’esclusione di un partecipante;
 - e. le regole e le procedure previste in caso di inadempienza di un partecipante;
-- f.[^54] ...
+- f.[^54] …
 - g. i volumi e gli importi aggregati delle transazioni;
-- h.[^55] ...
+- h.[^55] …
 - i. i prezzi e le tasse richiesti per i servizi prestati dall’infrastruttura del mercato finanziario, nonché le condizioni per la concessione di riduzioni.
 
 <sup>2</sup> L’esercente pubblica informazioni in conformità con le direttive emanate dai competenti organi internazionali.
@@ -700,8 +700,8 @@ Allegato
 |---|---|
 | Oggetto della rilevazione: | Poste di bilancio e operazioni fiduciarie conformemente alle disposizioni del Consiglio federale[^85] e della FINMA concernenti la presentazione dei conti di banche[^86]; suddivisione per durata residua, valuta (franco svizzero, dollaro USA, euro, yen), sede o domicilio dei clienti in Svizzera o all’estero nonché per settori economici; registrazione dei crediti e impegni monetari iscritti a bilancio risultanti da operazioni pronti contro termine, nonché da depositi in contante costituiti in garanzia per prestiti e altre operazioni; crediti concessi in cooperazione con banche all’estero, iscritti a bilancio dalle banche all’estero |
 | Tipo di rilevazione: | Rilevazione parziale |
-| Istituti tenuti a informare: | Banche in cui il totale dalla somma di bilancio e dalle operazioni fiduciarie supera 500 milioni di franchi <br>Ripartizione per settori economici: banche le cui attività in Svizzera superano 1,5 miliardi di franchi |
-| Livello della rilevazione: | Direzione; impresa |
+| Istituti tenuti a informare: | Banche in cui il totale della somma di bilancio e delle operazioni fiduciarie supera 1 miliardo di franchi Ripartizione per settori economici: banche le cui attività in Svizzera superano 3 miliardi di franchi |
+| Livello della rilevazione: | Ufficio; impresa |
 | Periodicità: | Mensile |
 | Termine d’inoltro dopo il giorno di riferimento: | 17 giorni |
 | Disposizioni speciali: | – |
@@ -710,8 +710,8 @@ Allegato
 |---|---|
 | Oggetto della rilevazione: | Registrazione delle poste di bilancio che consentono una valutazione tempestiva della massa monetaria |
 | Tipo di rilevazione: | Rilevazione parziale |
-| Istituti tenuti a informare: | Banche le cui somme delle poste di bilancio rilevanti per M3 superano 3 miliardi di franchi |
-| Livello della rilevazione: | Direzione |
+| Istituti tenuti a informare: | Banche le cui somme delle poste di bilancio rilevanti per M3 superano 4,4 miliardi di franchi |
+| Livello della rilevazione: | Ufficio |
 | Periodicità: | Mensile |
 | Termine d’inoltro dopo il giorno di riferimento: | 10 giorni |
 | Disposizioni speciali: | – |
@@ -721,17 +721,27 @@ Allegato
 | Oggetto della rilevazione: | Poste di bilancio e operazioni fuori bilancio conformemente alle prescrizioni del Consiglio federale[^87] e della FINMA concernenti la presentazione dei conti di banche[^88]; suddivisione per durata residua, valuta (franco svizzero, dollaro USA, euro, yen), sede o domicilio dei clienti in Svizzera o all’estero; conto economico e dati complementari; ripartizione per Stato delle attività, delle passività e delle operazioni fiduciarie; registrazione dei crediti e impegni monetari iscritti a bilancio risultanti da operazioni pronti contro termine, nonché da depositi in contante costituiti in garanzia per prestiti e altre operazioni |
 | Tipo di rilevazione: | Rilevazione totale Ripartizione per Stato: rilevazione parziale |
 | Istituti tenuti a informare: | Tutte le banche Ripartizione per Stato: banche che devono inoltrare la statistica delle divise in euro |
-| Livello della rilevazione: | Impresa; direzione e gruppo di società (conglomerato) per singoli settori |
+| Livello della rilevazione: | Impresa; ufficio e gruppo di società (conglomerato) per singoli settori |
 | Periodicità: | Annuale |
 | Termine d’inoltro dopo il giorno di riferimento: | 3 mesi |
 | Disposizioni speciali: | – |
+
+| Denominazione della rilevazione: | Rilevazione a livello di singolo prestito |
+|---|---|
+| Oggetto della rilevazione: | Prestiti concessi da istituti in Svizzera, a livello di singola operazione, che rientrano o rientreranno in futuro nelle poste di bilancio «Crediti nei confronti della clientela» e «Crediti ipotecari» nonché posizioni fuori bilancio Vengono raccolte informazioni sui prestiti, compresi le controparti e le garanzie nonché la copertura con fondi propri e gli ammortamenti ad essi relativi |
+| Tipo di rilevazione: | Rilevazione parziale |
+| Istituti tenuti a informare: | Banche e gruppi finanziari in Svizzera i cui uffici in Svizzera riportano in totale più di 4 miliardi di franchi nelle poste di bilancio «Crediti nei confronti della clientela» e «Crediti ipotecari» Sono esentate dall’obbligo di fornire informazioni le banche legittimate ad applicare le semplificazioni di cui all’articolo 47*a* dell’ordinanza del 1° giugno 2012[^89] sui fondi propri (banche del regime per le piccole banche) e le banche della categoria 5 secondo l’allegato 3 dell’ordinanza del 30 aprile 2014[^90] sulle banche Nei gruppi finanziari tale obbligo deve essere adempiuto dall’unità del gruppo di livello più alto sottoposta a vigilanza prudenziale in Svizzera Essa fornisce informazioni per tutte le banche del gruppo finanziario in Svizzera, comprese le banche del regime per le piccole banche e le banche della categoria 5 Sono esentati dall’obbligo di fornire informazioni i gruppi finanziari le cui società sono esclusivamente banche del regime per le piccole banche o banche della categoria 5 |
+| Livello della rilevazione: | Ufficio |
+| Periodicità: | Trimestrale |
+| Termine d’inoltro dopo il giorno di riferimento: | 40 giorni |
+| Disposizioni speciali: | La rilevazione è condotta in collaborazione con la FINMA |
 
 | Denominazione della rilevazione: | Statistica relativa al volume dei crediti |
 |---|---|
 | Oggetto della rilevazione: | Attività creditizia (limiti, impiego, rettifiche di valore, ammortamenti) e crediti a rischio; ripartizione dei crediti in crediti ipotecari e crediti (garantiti e non garantiti) verso la clientela, per durata residua, per rami economici, sede o domicilio dei clienti in Svizzera o all’estero nonché dimensioni dell’impresa debitrice |
 | Tipo di rilevazione: | Rilevazione parziale |
 | Istituti tenuti a informare: | Banche i cui crediti al settore non bancario in Svizzera superano 280 milioni di franchi |
-| Livello della rilevazione: | Direzione |
+| Livello della rilevazione: | Ufficio |
 | Periodicità: | Mensile |
 | Termine d’inoltro dopo il giorno di riferimento: | 20 giorni |
 | Disposizioni speciali: | – |
@@ -751,7 +761,7 @@ Allegato
 | Oggetto della rilevazione: | Forma del credito, ammontare del credito, garanzie, rating, saggio d’interesse, fissazione dell’interesse, commissioni, durata del credito e modalità di rimborso nonché caratteristiche del beneficiario del credito; devono essere notificate individualmente tutte le operazioni che si fondano su nuove stipulazioni di credito |
 | Tipo di rilevazione: | Rilevazione parziale |
 | Istituti tenuti a informare: | Banche i cui crediti a imprese non finanziarie in Svizzera superano 2 miliardi di franchi |
-| Livello della rilevazione: | Direzione |
+| Livello della rilevazione: | Ufficio |
 | Periodicità: | Mensile |
 | Termine d’inoltro dopo il giorno di riferimento: | 1 mese |
 | Disposizioni speciali: | – |
@@ -761,7 +771,7 @@ Allegato
 | Oggetto della rilevazione: | Indicazioni sulle modifiche dei criteri di concessione dei crediti, delle condizioni di credito e della domanda di crediti; ripartizione dei debitori nelle categorie imprese (con suddivisione per dimensioni dell’impresa) ed economie domestiche private, per tipo di credito, durata residua e sede o domicilio dei clienti in Svizzera o all’estero Indicazioni sui tassi d’interesse di mercato nella formazione dei prezzi; ripartizione secondo i diversi tassi d’interesse sul mercato, rispettivamente secondo le curve dei rendimenti, nonché secondo i tipi di credito |
 | Tipo di rilevazione: | Rilevazione parziale |
 | Istituti tenuti a informare: | Banche i cui crediti al settore non bancario in Svizzera superano 8 miliardi di franchi Inchiesta sulla concessione di crediti all’estero: banche in mani svizzere i cui crediti al settore non bancario all’estero superano 10 miliardi di franchi |
-| Livello della rilevazione: | Direzione Inchiesta sulla concessione di crediti all’estero: gruppo di società |
+| Livello della rilevazione: | Ufficio Inchiesta sulla concessione di crediti all’estero: gruppo di società |
 | Periodicità: | Trimestrale; ogni due anni |
 | Termine d’inoltro dopo il giorno di riferimento: | 20 giorni |
 | Disposizioni speciali: | – |
@@ -771,7 +781,7 @@ Allegato
 | Oggetto della rilevazione: | Nuovi crediti per il finanziamento di immobili in Svizzera per i tre tipi di operazioni seguenti: (i) finanziamento dell’acquisto di un immobile, (ii) riscatto di un credito concesso da un altro prestatore o (iii) finanziamento della costruzione di un immobile. La rilevazione concerne le caratteristiche generali del credito (p.es. mutuatario, tipo di operazione, limiti del credito, impiego, garanzie, reddito), le caratteristiche delle singole tranche (p.es. tipo di tasso di interesse, tasso di interesse, vincoli di interesse e di capitale) nonché le caratteristiche dei singoli immobili (p.es. tipo, luogo e valore dell’immobile, pigione netta) |
 | Tipo di rilevazione: | Rilevazione parziale |
 | Istituti tenuti a informare: | Banche il cui volume dei crediti ipotecari in Svizzera supera 6 miliardi di franchi |
-| Livello della rilevazione: | Direzione |
+| Livello della rilevazione: | Ufficio |
 | Periodicità: | Trimestrale |
 | Termine d’inoltro dopo il giorno di riferimento: | 40 giorni |
 | Disposizioni speciali: | – |
@@ -781,7 +791,7 @@ Allegato
 | Oggetto della rilevazione: | Tassi d’interesse pubblicati alla fine del mese per le nuove operazioni; tassi d’interesse su ipoteche variabili, ipoteche a tasso fisso, ipoteche legate ai tassi del mercato monetario e crediti al consumo; tassi d’interesse su depositi della clientela (ripartiti secondo le caratteristiche del prodotto), su investimenti finanziari a termine nonché su obbligazioni di cassa |
 | Tipo di rilevazione: | Rilevazione parziale |
 | Istituti tenuti a informare: | Banche il cui totale dei depositi della clientela e delle obbligazioni di cassa in franchi svizzeri su conti in Svizzera supera 500 milioni di franchi (senza i banchieri privati che non si rivolgono al pubblico per raccogliere depositi di capitali) |
-| Livello della rilevazione: | Direzione |
+| Livello della rilevazione: | Ufficio |
 | Periodicità: | Mensile |
 | Termine d’inoltro dopo il giorno di riferimento: | 10 giorni |
 | Disposizioni speciali: | – |
@@ -790,7 +800,7 @@ Allegato
 |---|---|
 | Oggetto della rilevazione: | Determinate poste di bilancio ripartite per tasso d’interesse e per sede o domicilio della controparte in Svizzera o all’estero |
 | Tipo di rilevazione: | Rilevazione parziale |
-| Istituti tenuti a informare: | Banche i cui impegni in franchi svizzeri risultanti da depositi della clientela superano 4 miliardi di franchi o i cui impegni in franchi svizzeri nei confronti di banche superano 1,3 miliardi di franchi |
+| Istituti tenuti a informare: | Banche i cui impegni in franchi risultanti da depositi della clientela superano 5,7 miliardi di franchi o i cui impegni in franchi nei confronti di banche superano 1,3 miliardi di franchi |
 | Livello della rilevazione: | Impresa |
 | Periodicità: | Trimestrale |
 | Termine d’inoltro dopo il giorno di riferimento: | 1 mese |
@@ -801,7 +811,7 @@ Allegato
 | Oggetto della rilevazione: | Entità dei titoli nei depositi aperti dei clienti; ripartizione per categorie di titoli (in particolare valori del mercato monetario, obbligazioni di cassa, obbligazioni, azioni, quote di investimenti collettivi di capitale, prodotti strutturati), per provenienza dell’emittente (Svizzera o estero) e per valuta; ripartizione dei titolari di deposito per settori economici e per sede o domicilio in Svizzera o all’estero; entità dei titoli prestati |
 | Tipo di rilevazione: | Rilevazione parziale; rilevazione totale |
 | Istituti tenuti a informare: | Le banche, i depositari centrali e le controparti centrali la cui situazione di deposito supera i 4,3 miliardi di franchi procedono a una notifica mensile. Le altre banche, gli altri depositari centrali e le altre controparti centrali procedono a una notifica annuale |
-| Livello della rilevazione: | Direzione |
+| Livello della rilevazione: | Ufficio |
 | Periodicità: | Mensile; annuale |
 | Termine d’inoltro dopo il giorno di riferimento: | Notifica mensile: 25 giorni Notifica annuale: 3 mesi |
 | Disposizioni speciali: | – |
@@ -811,7 +821,7 @@ Allegato
 | Oggetto della rilevazione: | Cifre d’affari concernenti depositi aperti dei clienti, provenienti da operazioni di compravendita; ripartizione dei titolari di deposito per sede o domicilio in Svizzera o all’estero; ripartizione delle cifre d’affari per categorie di titoli (in particolare valori del mercato monetario, obbligazioni di cassa, obbligazioni, azioni, quote di investimenti collettivi di capitale, prodotti strutturati), per provenienza dell’emittente (Svizzera o estero) e per valuta |
 | Tipo di rilevazione: | Rilevazione parziale |
 | Istituti tenuti a informare: | Le banche, i depositari centrali e le controparti centrali che devono notificare mensilmente la rilevazione delle entità dei portafogli titoli |
-| Livello della rilevazione: | Direzione |
+| Livello della rilevazione: | Ufficio |
 | Periodicità: | Trimestrale |
 | Termine d’inoltro dopo il giorno di riferimento: | 25 giorni |
 | Disposizioni speciali: | – |
@@ -820,7 +830,7 @@ Allegato
 |---|---|
 | Oggetto della rilevazione: | Situazione e variazione della sostanza degli investimenti collettivi di capitale; valore delle quote emesse e riscattate dagli investimenti collettivi di capitale; ripartizione dei valori patrimoniali in Svizzera e all’estero per valuta e categorie d’investimento (strumenti del mercato monetario, crediti da operazioni di pensione, obbligazioni, azioni e altri titoli di partecipazione, quote di altri investimenti collettivi di capitale, fondi e immobili, prodotti strutturati, altri titoli); ripartizione degli impegni in Svizzera e all’estero; ripartizione degli investimenti collettivi di capitale secondo la forma giuridica e secondo il tipo di investimento collettivo aperto previsto dalla legge; conto economico |
 | Tipo di rilevazione: | Rilevazione totale |
-| Istituti tenuti a informare: | Direzioni di fondi svizzeri e società svizzere per investimenti collettivi di capitale secondo l’articolo 13 capoverso 2 della legge del 23 giugno 2006[^89] sugli investimenti collettivi |
+| Istituti tenuti a informare: | Direzioni di fondi svizzeri e società svizzere per investimenti collettivi di capitale secondo l’articolo 13 capoverso 2 della legge del 23 giugno 2006[^91] sugli investimenti collettivi |
 | Livello della rilevazione: | – |
 | Periodicità: | Trimestrale |
 | Termine d’inoltro dopo il giorno di riferimento: | 20 giorni |
@@ -841,7 +851,7 @@ Allegato
 | Oggetto della rilevazione: | Annotazione delle entità dei titoli di emittenti esteri in depositi aperti dei clienti svizzeri; ripartizione per categorie delle entità di titoli (titoli del mercato monetario, obbligazioni, azioni, quote di investimen-ti collettivi di capitale, prodotti strutturati e altri titoli) e per Stato d’origine degli emittenti |
 | Tipo di rilevazione: | Rilevazione parziale |
 | Istituti tenuti a informare: | Banche, depositari centrali e controparti centrali la cui entità dei depositi da rilevare supera 1,8 miliardi di franchi |
-| Livello di rilevazione: | Direzione |
+| Livello di rilevazione: | Ufficio |
 | Periodicità: | Trimestrale |
 | Termine d’inoltro dopo il giorno di riferimento: | 25 giorni |
 | Disposizioni speciali: | – |
@@ -850,7 +860,7 @@ Allegato
 |---|---|
 | Oggetto della rilevazione: | Ripartizione per Stato delle posizioni attive, passive e fuori bilancio; rilevazione dei crediti e impegni locali delle filiali e succursali; ripartizione per settori, durata residua e garanzie. La rilevazione è effettuata conformemente alle prescrizioni della Banca dei regolamenti internazionali |
 | Tipo di rilevazione: | Rilevazione parziale |
-| Istituti tenuti a informare: | Banche in mani svizzere o la cui casa madre dispone dell’autorizzazione a operare come banca che devono inoltrare la statistica delle divise in euro |
+| Istituti tenuti a informare: | Istituti che devono inoltrare la statistica delle divise in euro Se un istituto fa parte di un gruppo finanziario, l’obbligo di fornire informazioni deve essere adempiuto dall’unità del gruppo di livello più alto in Svizzera sottoposta a vigilanza prudenziale Se esiste un’unità del gruppo di livello superiore all’estero sottoposta a vigilanza prudenziale, la Banca nazionale può concedere deroghe all’obbligo di fornire informazioni d’intesa con la Banca dei regolamenti internazionali |
 | Livello della rilevazione: | Gruppo di società |
 | Periodicità: | Trimestrale |
 | Termine d’inoltro dopo il giorno di riferimento: | 2 mesi |
@@ -870,8 +880,8 @@ Allegato
 |---|---|
 | Oggetto della rilevazione: | Ripartizione per Stato delle posizioni attive e passive, nonché delle operazioni fiduciarie; ripartizione per settori, valuta, e durata residua. La rilevazione è effettuata conformemente alle prescrizioni della Banca dei regolamenti internazionali |
 | Tipo di rilevazione: | Rilevazione parziale |
-| Istituti tenuti a informare: | Banche le cui attività e attività fiduciarie verso l’estero o le cui passività e passività fiduciarie verso l’estero superano complessivamente 1 miliardo di franchi |
-| Livello della rilevazione: | Direzione |
+| Istituti tenuti a informare: | Banche le cui attività e attività fiduciarie verso l’estero o le cui passività e passività fiduciarie verso l’estero superano complessivamente 1,7 miliardi di franchi |
+| Livello della rilevazione: | Ufficio |
 | Periodicità: | Trimestrale |
 | Termine d’inoltro dopo il giorno di riferimento: | 25 giorni |
 | Disposizioni speciali: | – |
@@ -880,31 +890,31 @@ Allegato
 |---|---|
 | Oggetto della rilevazione: | Operazioni di cambio e sui derivati conformemente alle disposizioni della Banca dei regolamenti internazionali; consistenze; cifre d’affari |
 | Tipo di rilevazione: | Rilevazione parziale |
-| Istituti tenuti a informare: | Statistica semestrale: i 2 maggiori gruppi di società bancari Ogni tre anni: banche il cui volume contrattuale degli strumenti finanziari derivati non scaduti supera 8 miliardi di franchi (per la statistica relativa alle cifre d’affari), rispettivamente 30 miliardi di franchi (per la statistica relativa alle consistenze) |
-| Livello della rilevazione: | Direzione (cifre d’affari); gruppo di società (consistenze) |
+| Istituti tenuti a informare: | Statistica semestrale: banche il cui volume contrattuale degli strumenti finanziari derivati non scaduti supera 2500 miliardi di franchi Ogni tre anni: banche il cui volume contrattuale degli strumenti finanziari derivati non scaduti supera 8 miliardi di franchi (per la statistica relativa alle cifre d’affari), rispettivamente 30 miliardi di franchi (per la statistica relativa alle consistenze) |
+| Livello della rilevazione: | Ufficio (cifre d’affari); gruppo di società (consistenze) |
 | Periodicità: | Cifre d’affari: ogni 3 anni Consistenze: semestralmente e ogni 3 anni |
 | Termine d’inoltro dopo il giorno di riferimento: | 1 mese (cifre d’affari); 2 mesi (consistenze) |
 | Disposizioni speciali: | – |
 
 | Denominazione della rilevazione: | Rilevazioni relative alla bilancia delle partite <br>correnti |
 |---|---|
-| Oggetto della rilevazione: | Commercio internazionale di merci (tranne il commercio con l’estero considerato per la rilevazione dell’Ufficio federale della dogana e della sicurezza dei confini[^90]) e servizi, commercio di transito, commercio legato alla lavorazione per conto di terzi e alla produzione all’estero, redditi internazionali da lavoro e capitale, nonché trasferimenti conformemente alle direttive del Fondo monetario internazionale (FMI) e ai requisiti dell’Unione europea (UE) secondo l’accordo del 26 ottobre 2004[^91] tra la Confederazione Svizzera e la Comunità europea sulla cooperazione nel settore statistico. Ripartizione per Stati, tipo di transazione e settori economici |
+| Oggetto della rilevazione: | Transazioni fra soggetti con sede in Svizzera o nel Liechtenstein e controparti all’estero:a. in relazione al commercio di merci, servizi e valori patrimoniali immateriali; b. in ambito bancario, assicurativo e di leasing;c. sotto forma di trasferimenti. Informazioni necessarie per il controllo della plausibilità dei dati rilevati, come le poste di bilancio nei confronti di controparti con sede in Svizzera o nel Liechtenstein. La rilevazione è condotta conformemente alle direttive vigenti del Fondo monetario internazionale, segnatamente in conformità al manuale della bilancia dei pagamenti «Balance of Payments and International Investment Position Manual», nonché secondo l’Accordo del 26 ottobre 2004[^92] tra la Confederazione Svizzera e la Comunità europea sulla cooperazione nel settore statistico. |
 | Tipo di rilevazione: | Rilevazioni parziali |
-| Istituti tenuti a informare: | Persone giuridiche e società se il valore della transazione supera 100 000 franchi per oggetto di rilevazione. |
+| Soggetti tenuti a informare: | Persone giuridiche e società le cui transazioni con controparti all’estero superano il valore di 100 000 franchi |
 | Livello della rilevazione: | – |
 | Periodicità: | Trimestrale o annuale |
 | Termine d’inoltro dopo il giorno di riferimento: | Notifica trimestrale: 1 mese Notifica annuale: 3 mesi |
-| Disposizioni speciali: | L’obbligo di fornire informazioni è adempiuto anche se la transazione è annunciata dalla banca che partecipa alle operazioni di pagamento |
+| Disposizioni speciali: | – |
 
-| Denominazione della rilevazione: | Rilevazione relative ai legami patrimoniali <br>internazionali |
+| Denominazione della rilevazione: | Rilevazioni relative ai legami patrimoniali <br>internazionali |
 |---|---|
-| Oggetto della rilevazione: | Flussi internazionali di capitali (transazioni), consistenze patrimoniali (attività e passività verso il resto del mondo) e redditi di capitale conformemente alle direttive del Fondo monetario internazionale (FMI) e ai requisiti dell’Unione europea (UE) secondo l’accordo del 26 ottobre 2004[^92] tra la Confederazione Svizzera e la Comunità europea sulla cooperazione nel settore statistico. La rilevazione include sia i rapporti interni al gruppo di società (investimenti diretti), sia i rapporti con terzi. Gli investitori diretti forniscono anche informazioni operative su partecipazioni maggioritarie all’estero (effettivi del personale, fatturato, numero di imprese), le imprese di investimento diretto comunicano inoltre gli effettivi del personale in Svizzera. Ripartizione per Stato, tipo di capitale, moneta e settore economico |
+| Oggetto della rilevazione: | Legami patrimoniali fra soggetti con sede in Svizzera o nel Liechtenstein e controparti all’estero sotto forma di:a. transazioni finanziarie;b. variazioni di consistenza non riconducibili a transazioni;c. consistenze finanziarie;d. redditi da capitale. Informazioni operative sulle imprese multinazionali con sede in Svizzera o nel Liechtenstein e sulle rispettive imprese partecipate all’estero, in particolare effettivi del personale, cifra d’affari e numero di imprese. Informazioni necessarie per il controllo della plausibilità dei dati rilevati, come le poste di bilancio nei confronti di controparti con sede in Svizzera o nel Liechtenstein. La rilevazione è condotta conformemente alle direttive vigenti del Fondo monetario internazionale, segnatamente in conformità al manuale della bilancia dei pagamenti «Balance of Payments and International Investment Position Manual», nonché secondo l’Accordo tra la Confederazione Svizzera e la Comunità europea sulla cooperazione nel settore statistico. |
 | Tipo di rilevazione: | Rilevazioni parziali |
-| Istituti tenuti a informare: | Persone giuridiche e società, se il valore di transazione supera 1 milione di franchi per oggetto di rilevazione o se, al momento della rilevazione, le attività o le passività all’estero superano 10 milioni di franchi per oggetto di rilevazione. |
+| Soggetti tenuti a informare: | Persone giuridiche e società che soddisfano almeno uno dei seguenti criteri:a. le consistenze finanziarie nei confronti delle controparti all’estero superano il valore di 10 milioni di franchi;b. le transazioni finanziarie con controparti all’estero superano il valore di 1 milione di franchi;c. la cifra d’affari conseguita dalle succursali con sede all’estero tramite la vendita di merci e servizi supera il valore di 1 milione di franchi. |
 | Livello della rilevazione: | – |
 | Periodicità: | Trimestrale o annuale |
 | Termine d’inoltro dopo il giorno di riferimento: | Notifica trimestrale: 1 mese Notifica annuale: 3 mesi |
-| Disposizioni speciali: | L’obbligo di fornire informazioni è adempiuto anche se l’oggetto della rilevazione è comunicato dalla banca che partecipa alle operazioni di pagamento o che è incaricata di custodire le attività all’estero |
+| Disposizioni speciali: | – |
 
 | Denominazione della rilevazione: | Traffico scritturale dei pagamenti – sistemi <br>di pagamento |
 |---|---|
@@ -931,10 +941,20 @@ Allegato
 | Oggetto della rilevazione: | Pagamenti della clientela presso le banche effettuati o ricevuti nel corso di un mese. Suddivisione tra pagamenti in uscita e pagamenti in entrata, distinti per tipo di ordine e ripartiti tra pagamenti interbancari in Svizzera e pagamenti con la partecipazione di una banca con sede all’estero nonché per moneta. Registrazione di specifiche operazioni di prelievo di contante e delle operazioni di versamento di contante della clientela, nonché di informazioni sull’infrastruttura presso le banche |
 | Tipo di rilevazione: | Rilevazione parziale |
 | Istituti tenuti a informare: | Banche il cui numero di transazioni nello Swiss Interbank Clearing supera 5 milioni all’anno |
-| Livello della rilevazione: | Direzione |
+| Livello della rilevazione: | Ufficio |
 | Periodicità: | Mensile |
 | Termine d’inoltro dopo il giorno di riferimento: | 1 mese |
 | Disposizioni speciali: | – |
+
+| Denominazione della rilevazione: | Transazioni in contante presso i punti di accesso al contante |
+|---|---|
+| Oggetto della rilevazione: | Prelievi e versamenti di contante presso distributori automatici di banconote nell’area valutaria del franco: informazioni su transazione, distributore automatico di banconote, esercente del distributore automatico o della rete alla quale esso appartiene e carta di pagamento utilizzata |
+| Tipo di rilevazione: | Rilevazione parziale |
+| Istituti tenuti a informare: | Esercenti di distributori automatici di banconote nell’area valutaria del franco ed esercenti di reti di distributori automatici di banconote se, tramite la rete, vengono regolate transazioni per un valore complessivo superiore a 2 miliardi di franchi per esercizio |
+| Livello della rilevazione: | – |
+| Periodicità: | Giornaliera |
+| Termine d’inoltro dopo il giorno di riferimento: | 1 giorno |
+| Disposizioni speciali: | Se un distributore automatico di banconote appartiene a una rete, l’obbligo di fornire informazioni deve essere adempiuto primariamente dall’esercente della stessa |
 
 | Denominazione della<br>rilevazione: | Distributori automatici di banconote |
 |---|---|
@@ -948,93 +968,93 @@ Allegato
 
 [^1]: Dal 1° gen. 2016: art. 20 cpv. 5.
 [^2]: RS 951.11
-[^3]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^3]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
 [^4]: RS 952.0
-[^5]: Nuovo testo giusta il n. I dell’O della BNS del 31 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3909).
+[^5]: Nuovo testo giusta la cifra I dell’O della BNS del 31 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3909).
 [^6]: RS 954.1
-[^7]: Nuovo testo giusta il n. I dell’O della BNS del 31 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3909).
-[^8]: Nuovo testo giusta il n. I dell’O della BNS del 31 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3909).
+[^7]: Nuovo testo giusta la cifra I dell’O della BNS del 31 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3909).
+[^8]: Nuovo testo giusta la cifra I dell’O della BNS del 31 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3909).
 [^9]: RS 951.31
-[^10]: Nuovo testo giusta il n. I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
+[^10]: Nuovo testo giusta la cifra I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
 [^11]: RS 961.01
 [^12]: RS 831.40
-[^13]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^13]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
 [^14]: RS 958.1
-[^15]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^16]: Abrogata dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
-[^17]: Introdotta dal n. I dell’O della BNS del 10 giu. 2013 (RU 2013 1987). Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^18]: Introdotta dal n. I dell’O della BNS del 10 giu. 2013 (RU 2013 1987). Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^19]: Introdotta dal n. I dell’O della BNS del 10 giu. 2013 (RU 2013 1987). Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^20]: Introdotta dal n. I dell’O della BNS del 10 giu. 2013 (RU 2013 1987). Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^21]: Introdotta dal n. I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
-[^22]: Introdotta dal n. I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
-[^23]: Introdotta dal n. I dell’O della BNS del 10 giu. 2013 (RU 2013 1987). Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^15]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^16]: Abrogata dalla cifra I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
+[^17]: Introdotta dalla cifra I dell’O della BNS del 10 giu. 2013 (RU 2013 1987). Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^18]: Introdotta dalla cifra I dell’O della BNS del 10 giu. 2013 (RU 2013 1987). Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^19]: Introdotta dalla cifra I dell’O della BNS del 10 giu. 2013 (RU 2013 1987). Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^20]: Introdotta dalla cifra I dell’O della BNS del 10 giu. 2013 (RU 2013 1987). Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^21]: Introdotta dalla cifra I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
+[^22]: Introdotta dalla cifra I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
+[^23]: Introdotta dalla cifra I dell’O della BNS del 10 giu. 2013 (RU 2013 1987). Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
 [^24]: RS 952.03
-[^25]: Introdotta dal n. I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
-[^26]: Introdotta dal n. I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
+[^25]: Introdotta dalla cifra I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
+[^26]: Introdotta dalla cifra I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
 [^27]: O FINMA del 31 ott. 2019 sui conti (RS 952.024.1) nonché circolare FINMA 2020/1 del 31 ott. 2019 Direttive contabili ‒ banche.
-[^28]: Nuovo testo giusta il n. I dell’O della BNS del 2 lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 4627).
-[^29]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^30]: Abrogato dal n. I dell’O della BNS del 10 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1987).
+[^28]: Nuovo testo giusta la cifra I dell’O della BNS del 2 lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 4627).
+[^29]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^30]: Abrogato dalla cifra I dell’O della BNS del 10 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1987).
 [^31]: RS 235.11
 [^32]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° set. 2023.
 [^33]: RS 152.1
-[^34]: Nuovo testo giusta il n. I dell’O della BNS del 7 mag. 2014, in vigore dal 1° gen. 2015 (RU 2014 3023).
-[^35]: Nuovo testo giusta il n. I dell’O della BNS dell’11 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 232).
-[^36]: Abrogata dal n. I dell’O della BNS del 31 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3909).
-[^37]: Abrogato dal n. I dell’O della BNS del 31 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3909).
+[^34]: Nuovo testo giusta la cifra I dell’O della BNS del 7 mag. 2014, in vigore dal 1° gen. 2015 (RU 2014 3023).
+[^35]: Nuovo testo giusta la cifra I dell’O della BNS dell’11 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 232).
+[^36]: Abrogata dalla cifra I dell’O della BNS del 31 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3909).
+[^37]: Abrogato dalla cifra I dell’O della BNS del 31 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3909).
 [^38]: O FINMA del 31 ott. 2019 sui conti (RS 952.024.1) nonché circolare FINMA 2020/1 del 31 ott. 2019 Direttive contabili ‒ banche.
-[^39]: Introdotto dal n. I dell’O della BNS del 2 lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 4627).
-[^40]: Introdotto dal n. I dell’O della BNS del 2 lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 4627).
-[^41]: Nuovo testo giusta il n. I dell’O della BNS dell’11 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 232).
-[^42]: Nuovo testo giusta il n. I dell’O della BNS del 3 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 6373).
-[^43]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^44]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^39]: Introdotto dalla cifra I dell’O della BNS del 2 lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 4627).
+[^40]: Introdotto dalla cifra I dell’O della BNS del 2 lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 4627).
+[^41]: Nuovo testo giusta la cifra I dell’O della BNS dell’11 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 232).
+[^42]: Nuovo testo giusta la cifra I dell’O della BNS del 3 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 6373).
+[^43]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^44]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
 [^45]: RS 958.1
 [^46]: RS 958.1
-[^47]: Nuovo testo giusta il n. I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
-[^48]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^49]: Introdotto dal n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^47]: Nuovo testo giusta la cifra I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
+[^48]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^49]: Introdotto dalla cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
 [^50]: RS 958.1
-[^51]: Abrogati dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
-[^52]: Abrogato dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
-[^53]: Abrogati dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
-[^54]: Abrogata dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
-[^55]: Abrogata dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
-[^56]: Abrogato dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
-[^57]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^58]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^59]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^60]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^61]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^62]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^63]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^51]: Abrogati dalla cifra I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
+[^52]: Abrogato dalla cifra I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
+[^53]: Abrogati dalla cifra I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
+[^54]: Abrogata dalla cifra I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
+[^55]: Abrogata dalla cifra I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
+[^56]: Abrogato dalla cifra I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
+[^57]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^58]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^59]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^60]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^61]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^62]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^63]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
 [^64]: RS 958.11
-[^65]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^66]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^67]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^68]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^69]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^70]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^71]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^72]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^73]: Nuovo testo giusta il n. I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
-[^74]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^75]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^76]: Nuovo testo giusta il n. I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
-[^77]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
-[^78]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^65]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^66]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^67]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^68]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^69]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^70]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^71]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^72]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^73]: Nuovo testo giusta la cifra I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
+[^74]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^75]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^76]: Nuovo testo giusta la cifra I dell’O della BNS del 10 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1987).
+[^77]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^78]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
 [^79]: RS 958.1
-[^80]: Abrogato dal n. I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
-[^81]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^80]: Abrogato dalla cifra I dell’O della BNS del 26 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 5307).
+[^81]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
 [^82]: RS 956.1
-[^83]: Nuovo testo giusta il n. I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
+[^83]: Nuovo testo giusta la cifra I dell’O della BNS del 26 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5307).
 [^84]: RS 958.1
 [^85]: Cap. 4 art. 25–42 dell’O del 30 apr. 2014 sulle banche (RS 952.02).
 [^86]: O FINMA del 31 ott. 2019 sui conti (RS 952.024.1) nonché circolare FINMA 2020/1 del 31 ott. 2019 Direttive contabili ‒ banche.
 [^87]: Cap. 4 art. 25–42 dell’O del 30 apr. 2014 sulle banche (RS 952.02).
 [^88]: O FINMA del 31 ott. 2019 sui conti (RS 952.024.1) nonché circolare FINMA 2020/1 del 31 ott. 2019 Direttive contabili ‒ banche.
-[^89]: RS 951.31
-[^90]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^91]: RS 0.431.026.81
+[^89]: RS 952.03
+[^90]: RS 952.02
+[^91]: RS 951.31
 [^92]: RS 0.431.026.81
