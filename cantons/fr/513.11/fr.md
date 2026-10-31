@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "513.11"
 title: "Verordnung über die Wehrpflichtersatzabgabe"
 lang: "fr"
-version: "2022-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/513.11/versions/7628/show_as_json"
+version: "2026-11-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/513.11/versions/8683/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6327"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la taxe d'exemption de l'obligation de servir
 
-du 06.10.2008 (version entrée en vigueur le 01.12.2022)
+du 06.10.2008 (version entrée en vigueur le 01.11.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,9 +29,13 @@ Arrête:
 
 <sup>1</sup> La présente ordonnance règle l'application de la législation fédérale sur la taxe d'exemption de l'obligation de servir.
 
-###### Art. 2 Autorité compétente
+###### Art. 2 Autorités compétentes
 
 <sup>1</sup> Le Service de la sécurité civile et militaire est l'autorité compétente pour prendre toutes les mesures et décisions en matière de taxe d'exemption de l'obligation de servir.
+
+<sup>2</sup> Le Ministère public est l'autorité chargée de la poursuite pénale, au sens de l'article 44 al. 2 de la loi fédérale du 12 juin 1959 sur la taxe d'exemption de l'obligation de servir (LTEO), conformément à la loi sur la justice.
+
+<sup>3</sup> Si le jugement d'un tribunal est demandé dans le délai légal au sens de l'article 44 al. 4 LTEO, le dossier est transmis au juge pénal désigné par la loi sur la justice.
 
 ###### Art. 3 Accès aux données du Service cantonal des contributions
 
@@ -65,6 +69,9 @@ Arrête:
 | 09.11.2010 | Art. 5 | modifié | 01.07.2010 | 2010_117 |
 | 08.11.2022 | Art. 2 al. 1 | modifié | 01.12.2022 | 2022_113 |
 | 08.11.2022 | Art. 5 al. 1 | modifié | 01.12.2022 | 2022_113 |
+| 31.08.2026 | Art. 2 | titre modifié | 01.11.2026 | 2026_072 |
+| 31.08.2026 | Art. 2 al. 2 | introduit | 01.11.2026 | 2026_072 |
+| 31.08.2026 | Art. 2 al. 3 | introduit | 01.11.2026 | 2026_072 |
 
 # Tableau des modifications – Par article
 
@@ -72,7 +79,10 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 06.10.2008 | 01.01.2009 | 2008_106 |
 | Art. 2 | modifié | 09.11.2010 | 01.07.2010 | 2010_117 |
+| Art. 2 | titre modifié | 31.08.2026 | 01.11.2026 | 2026_072 |
 | Art. 2 al. 1 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 2 al. 2 | introduit | 31.08.2026 | 01.11.2026 | 2026_072 |
+| Art. 2 al. 3 | introduit | 31.08.2026 | 01.11.2026 | 2026_072 |
 | Art. 5 | modifié | 24.10.2008 | 01.01.2009 | 2008_106a |
 | Art. 5 | modifié | 09.11.2010 | 01.07.2010 | 2010_117 |
 | Art. 5 al. 1 | modifié | 08.11.2022 | 01.12.2022 | 2022_113 |
