@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716"
 title: "Tierseuchenverordnung vom 27. Juni 1995 (TSV)"
 short: "TSV"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20260101-de-xml-2.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20261101/de/xml/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20261101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Tierseuchenverordnung
 
 (TSV)
 
-vom 27. Juni 1995 (Stand am 1. Januar 2026)
+vom 27. Juni 1995 (Stand am 1. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -2774,15 +2774,25 @@ Samen von Stieren, die serologisch positiv sind oder waren, darf nicht für die 
 
 ###### Art. 174b[^516] Amtliche Anerkennung und Überwachung
 
-<sup>1</sup> Alle Rinder-, Büffel- und Bisonbestände gelten als amtlich anerkannt BVD-frei. Bei Ansteckungsverdacht und im Verdachts- oder Seuchenfall wird dem betroffenen Bestand die amtliche Anerkennung bis zur Aufhebung aller Sperren suspendiert beziehungsweise entzogen.[^517]
+<sup>1</sup>
 
-<sup>2</sup> Das BLV erlässt Vorschriften technischer Art über die Durchführung der Überwachung der Tierbestände. Es kann darin vorschreiben, dass die neugeborenen Kälber und die Totgeburten bis spätestens fünf Tage nach der Geburt virologisch auf BVD untersucht und die neugeborenen Kälber unter Verbringungssperre gestellt werden, bis ein negatives Untersuchungsergebnis vorliegt.[^518]
+Rinder-, Büffel- und Bisonbestände gelten als amtlich anerkannt BVD-frei, wenn sie folgende Kriterien erfüllen:
 
-###### Art. 174c[^519] Ansteckungsverdacht
+- a. In den letzten 18 Monaten befand sich kein Tier, das persistent mit dem BVD‑Virus infiziert ist, im Bestand.
+- b. Kein Tier des Bestandes steht wegen BVD-Massnahmen unter Verbringungssperre.
+- c. Die Überwachung des Bestandes über eine von der Untersuchungsmethode abhängige Zeitspanne hat keine Hinweise auf eine Infektion ergeben.
+- d.
+  In den letzten 12 Monaten gab es ausschliesslich Zugänge von Tieren:
+  - 1. aus amtlich anerkannt BVD-freien Tierhaltungen; oder
+  - 2. die vor dem Verstellen mindestens einmal virologisch auf BVD untersucht worden sind und bei denen die Untersuchung einen negativen Befund ergeben hat.
+
+<sup>2</sup> Das BLV erlässt Vorschriften technischer Art über die Durchführung der Überwachung der Tierbestände. Es kann darin vorschreiben, dass die neugeborenen Kälber und die Totgeburten bis spätestens fünf Tage nach der Geburt virologisch auf BVD untersucht und die neugeborenen Kälber unter Verbringungssperre gestellt werden, bis ein negatives Untersuchungsergebnis vorliegt.[^517]
+
+###### Art. 174c[^518] Ansteckungsverdacht
 
 <sup>1</sup> Ansteckungsverdacht auf BVD liegt vor, wenn epidemiologische Hinweise auf eine mögliche Ansteckung von Tieren eines Bestandes mit dem BVD-Virus vorliegen, auch wenn die Ansteckungsquelle labordiagnostisch nicht mehr nachgewiesen werden kann.
 
-<sup>2</sup> Besteht ein Ansteckungsverdacht, so ordnet der Kantonstierarzt die Verbringungssperre über die Tiere an, die möglicherweise mit dem BVD-Virus Kontakt hatten und bei denen eine Trächtigkeit nicht ausgeschlossen werden kann.[^520]
+<sup>2</sup> Besteht ein Ansteckungsverdacht, so ordnet der Kantonstierarzt die Verbringungssperre über die Tiere an, die möglicherweise mit dem BVD-Virus Kontakt hatten und bei denen eine Trächtigkeit nicht ausgeschlossen werden kann.[^519]
 
 <sup>3</sup>
 
@@ -2791,29 +2801,29 @@ Die Verbringungssperre für ein Tier wird aufgehoben, sobald:
 - a. die Trächtigkeit widerlegt oder vorzeitig beendet ist;
 - b. die virologische Untersuchung des Kalbes oder der Totgeburt einen negativen Befund ergeben hat.
 
-<sup>4</sup> Vom Zeitpunkt des Abkalbens eines Tieres nach Absatz 2 bis zum Vorliegen eines negativen Befundes der virologischen Untersuchung des Kalbes oder der Totgeburt dürfen keine Tiere die betroffene Tierhaltung verlassen. Die Abgabe von Tieren direkt zur Schlachtung ist gestattet.[^521]
+<sup>4</sup> Vom Zeitpunkt des Abkalbens eines Tieres nach Absatz 2 bis zum Vorliegen eines negativen Befundes der virologischen Untersuchung des Kalbes oder der Totgeburt dürfen keine Tiere die betroffene Tierhaltung verlassen. Die Abgabe von Tieren direkt zur Schlachtung ist gestattet.[^520]
 
-###### Art. 174d[^522] Verdachtsfall
+###### Art. 174d[^521] Verdachtsfall
 
 <sup>1</sup>
 
 Verdacht auf BVD liegt vor, wenn:
 
 - a. die virologische Erstuntersuchung eines Tieres einen positiven Befund ergeben hat; oder
-- b.[^523] die serologische Untersuchung einer Gruppe von Tieren eines Bestandes im Rahmen der BVD-Überwachung oder -Bekämpfung einen positiven Befund ergeben hat.
+- b.[^522] die serologische Untersuchung einer Gruppe von Tieren eines Bestandes im Rahmen der BVD-Überwachung oder -Bekämpfung einen positiven Befund ergeben hat.
 
 <sup>2</sup>
 
-Der Kantonstierarzt ordnet im Verdachtsfall über alle Bestände der betroffenen Tierhaltung an:[^524]
+Der Kantonstierarzt ordnet im Verdachtsfall über alle Bestände der betroffenen Tierhaltung an:[^523]
 
 - a. die einfache Sperre 1. Grades bis zur Widerlegung des Verdachts;
 - b. die virologische Untersuchung aller verdächtigen Tiere auf BVD.
 
-<sup>3</sup> Der Kantonstierarzt kann die Massnahmen nach Absatz 2 auf andere Bestände ausdehnen, wenn epidemiologische Hinweise darauf vorliegen, dass die Ansteckungsquelle ausserhalb der betroffenen Tierhaltung liegt.[^525]
+<sup>3</sup> Der Kantonstierarzt kann die Massnahmen nach Absatz 2 auf andere Bestände ausdehnen, wenn epidemiologische Hinweise darauf vorliegen, dass die Ansteckungsquelle ausserhalb der betroffenen Tierhaltung liegt.[^524]
 
 <sup>4</sup> Der Verdacht gilt als widerlegt, wenn die virologische Untersuchung bei allen untersuchten Tieren einen negativen Befund ergeben hat.
 
-###### Art. 174e[^526] Seuchenfall
+###### Art. 174e[^525] Seuchenfall
 
 <sup>1</sup>
 
@@ -2838,6 +2848,37 @@ Er ordnet an, dass während 12 Monaten ab dem Zeitpunkt der Ausmerzung des letzt
 - b. die neugeborenen Kälber und die Totgeburten bis spätestens fünf Tage nach der Geburt virologisch auf BVD untersucht und die neugeborenen Kälber unter Verbringungssperre gestellt werden, bis die Untersuchung einen negativen Befund ergeben hat.
 
 <sup>4</sup> Vom Zeitpunkt des Abkalbens eines Tieres nach Absatz 1 Buchstabe d oder Absatz 3 Buchstabe a bis zum Vorliegen eines negativen Befundes der virologischen Untersuchung des Kalbes oder der Totgeburt dürfen keine Tiere die betroffene Tierhaltung verlassen. Die Abgabe von Tieren direkt zur Schlachtung ist gestattet.
+
+###### Art. 174e<sup>bis</sup>[^526] Verstellen von Tieren
+
+<sup>1</sup> Es dürfen nur Tiere aus amtlich anerkannt BVD-freien Tierhaltungen verstellt werden.
+
+<sup>2</sup>
+
+Ausgenommen sind Tiere, die:
+
+- a. vor dem Verstellen mindestens einmal virologisch auf BVD untersucht worden sind und bei denen die Untersuchung einen negativen Befund ergeben hat;
+- b. direkt zur Schlachtung abgegeben werden; oder
+- c. in Gemeinschaftsweide- oder Sömmerungsbetriebe mit ausschliesslich Tieren aus der gleichen Tierhaltung verstellt werden.
+
+<sup>3</sup>
+
+Weibliche Tiere, die über acht Monate alt sind und bei denen eine Trächtigkeit nicht ausgeschlossen werden kann, müssen zusätzlich zur Untersuchung nach Absatz 2 Buchstabe a auf Antikörper untersucht werden. Ergibt die Untersuchung auf Antikörper, dass eine Infektion während der Dauer der Trächtigkeit nicht ausgeschlossen werden kann, so dürfen die Tiere erst verstellt werden, wenn:
+
+- a. die Trächtigkeit widerlegt oder vorzeitig beendet ist; oder
+- b. die virologische Untersuchung des Kalbes oder der Totgeburt einen negativen Befund ergeben hat.
+
+<sup>4</sup> Das BLV kann den Zeitraum bestimmen, in dem die Tiere nach Absatz 2 Buchstabe a vor dem Verstellen untersucht worden sein müssen.
+
+<sup>5</sup>
+
+Die Ausnahme nach den Absätzen 2 Buchstabe a und 3 gilt nicht für:
+
+- a.
+  das Verstellen in folgende Tierhaltungen, wenn Tiere aus mehr als einer Tierhaltung miteinander in Kontakt kommen:
+  - 1. Gemeinschaftsweide- und Sömmerungsbetriebe,
+  - 2. Tierhaltungen, in die Tiere zur Aufzucht gegeben werden;
+- b. das Aufführen auf Viehmärkten und Viehausstellungen (Art. 174*f*).
 
 ###### Art. 174f[^527] Viehmärkte und Viehausstellungen
 
@@ -5622,17 +5663,17 @@ Alt- und Neuweltkameliden, die vor dem 1. November 2022 geboren wurden, müssen 
 [^513]: Eingefügt durch Ziff. I der V vom 12. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 4659).
 [^514]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
 [^515]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
-[^516]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
-[^517]: Berichtigung vom 22. Sept. 2023 (AS 2023 537).
-[^518]: Fassung gemäss Ziff. I der V vom 6. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2024 790).
-[^519]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^516]: Fassung gemäss Ziff. I der V vom 6. Dez. 2024, in Kraft seit 1. Febr. 2025, Abs. 1 in Kraft seit 1. Nov. 2026 (AS 2024 790).
+[^517]: Fassung gemäss Ziff. I der V vom 6. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2024 790).
+[^518]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^519]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
 [^520]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
-[^521]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
-[^522]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^521]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^522]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
 [^523]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
 [^524]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
-[^525]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 487).
-[^526]: Fassung gemäss Ziff. I der V vom 6. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2024 790).
+[^525]: Fassung gemäss Ziff. I der V vom 6. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2024 790).
+[^526]: Eingefügt durch Ziff. I der V vom 6. Dez. 2024, in Kraft seit 1. Nov. 2026 (AS 2024 790).
 [^527]: Fassung gemäss Ziff. I der V vom 6. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2024 790).
 [^528]: Fassung gemäss Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
 [^529]: Aufgehoben durch Ziff. I der V vom 30. Nov. 2012, mit Wirkung seit 15. Jan. 2013 (AS 2012 6859, 2013 203).
