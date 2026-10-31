@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2018-07-13"
-source: "https://lex.vs.ch/api/fr/texts_of_law/922.1/versions/2456/show_as_json"
+version: "2026-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/922.1/versions/3660/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19189"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Jagd und den Schutz wildlebender Säugetiere und Vögel
 
 (Jagdgesetz, kJSG)
 
-vom 30.01.1991 (Stand 13.07.2018)
+vom 30.01.1991 (Stand 01.11.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -326,6 +326,19 @@ beschliesst:
 
 <sup>2</sup> Die vereidigten Beamten des Jagddienstes sowie die Polizeiagenten können streunende Hunde, die Wild verfolgen, abschiessen, wenn diese nicht eingefangen werden können. Diese Handlung muss im öffentlichen Interesse liegen und dem Grundsatz der Verhältnismässigkeit entsprechen.
 
+###### Art. 28a \*
+
+<sup>1</sup> Videoüberwachungsanlagen dürfen von der Dienststelle im öffentlichen Raum eingesetzt werden, um die Beobachtung von Fauna und Flora zu gewährleisten. Die Dienststelle ist für die Videoüberwachungsanlagen verantwortlich.
+
+<sup>2</sup> Die Videoüberwachungsanlagen machen nur Bild- und Tonaufnahmen.
+
+<sup>3</sup> Die Bekanntgabe von Personendaten aus der Videoüberwachung an Auftragsbearbeiter kann unter den im Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung festgelegten Bedingungen erfolgen, ohne dass diese Daten unter das Amtsgeheimnis fallen.
+
+<sup>4</sup> Falls durch die Videoüberwachungsanlagen Personendaten gesammelt werden, die nicht sofort anonymisiert werden können, hat die für die Anlage verantwortliche Person geeignete Massnahmen zu ergreifen, um die Beeinträchtigungen für die betroffenen Personen zu begrenzen. Dabei gilt insbesondere Folgendes:
+
+- a) gesammelte Personendaten müssen innerhalb einer Frist von 7 Tagen, seit sie als solche identifiziert worden sind, vernichtet oder anonymisiert werden. Die maximale Aufbewahrungsdauer der Personendaten beträgt 90 Tage;
+- b) die Überwachungsmassnahme, die verantwortliche Dienststelle und deren Kontaktdaten müssen den von der Videoüberwachung betroffenen Personen durch eine Information in unmittelbarer Nähe des Bild- und Tonaufzeichnungsgeräts klar und angemessen mitgeteilt werden.
+
 ###### Art. 29 Strafverfolgung
 
 <sup>1</sup> Die vereidigten Mitglieder des Jagddienstes und die Polizeiagenten haben die Eigenschaft von Beamten der gerichtlichen Polizei.
@@ -578,6 +591,7 @@ CSW RO/AGS 1990 f 12, 268 | d 14, 291
 | 17.11.2017 | 13.07.2018 | Art. 13 Abs. 1, d) | geändert | BO/Abl. 49/2017, 29/2018 |
 | 17.11.2017 | 13.07.2018 | Art. 13 Abs. 1, e) | eingefügt | BO/Abl. 49/2017, 29/2018 |
 | 17.11.2017 | 13.07.2018 | Art. 16a | eingefügt | BO/Abl. 49/2017, 29/2018 |
+| 08.05.2025 | 01.11.2026 | Art. 28a | eingefügt | RO/AGS 2026-120 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -591,3 +605,4 @@ CSW RO/AGS 1990 f 12, 268 | d 14, 291
 | Art. 13 Abs. 1, d) | 17.11.2017 | 13.07.2018 | geändert | BO/Abl. 49/2017, 29/2018 |
 | Art. 13 Abs. 1, e) | 17.11.2017 | 13.07.2018 | eingefügt | BO/Abl. 49/2017, 29/2018 |
 | Art. 16a | 17.11.2017 | 13.07.2018 | eingefügt | BO/Abl. 49/2017, 29/2018 |
+| Art. 28a | 08.05.2025 | 01.11.2026 | eingefügt | RO/AGS 2026-120 |
