@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Ordinanza del DFI del 4 settembre 2013 sui controlli della circolazione delle specie di fauna e di flora protette (Ordinanza sui controlli CITES)"
 lang: "it"
-version: "2026-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20260603/it/xml/fedlex-data-admin-ch-eli-cc-2013-602-20260603-it-xml.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2013-602-20261101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI<br>sui controlli della circolazione delle specie di fauna<br>e
 
 (Ordinanza sui controlli CITES)
 
-del 4 settembre 2013 (Stato 3 giugno 2026)
+del 4 settembre 2013 (Stato 1° novembre 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -479,9 +479,10 @@ Allegato 3
 | Paese | Animale, pianta, prodotto | Notifica <sup>a</sup> |
 |---|---|---|
 | Afghanistan | Tutto il commercio | N. 2013/018 (17 mag. 2013) |
-| Bangladesh | *Aves* spp. di cui agli allegati I–III CITES per scopi commerciali | N. 2023/129 (23 nov. 2023) |
+| Bangladesh | Aves spp. di cui agli allegati I–III CITES per scopi commerciali | N. 2023/129 (23 nov. 2023) |
 | Belize | Myrmecophila tibicinis | N. 2026/004 (8 gen. 2026) |
-| Benin | Chamaeleo gracilis | N. 2026/004 (8 gen. 2026) |
+| Benin | *Centrochelys sulcata*: esemplari allevati in cattività | N. 2025/135 (12 dic. 2025) |
+|  | Chamaeleo gracilis | N. 2026/004 (8 gen. 2026) |
 |  | Chamaeleo senegalensis | N. 2026/004 (8 gen. 2026) |
 |  | Klinixys homeana | N. 2026/004 (8 gen. 2026) |
 |  | Pandinus imperator | N. 2026/004 (8 gen. 2026) |
@@ -489,21 +490,12 @@ Allegato 3
 | Ciad | Pterocarpus erinaceus | N. 2022/045 (8 giu. 2022) |
 | Comore | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2025/061 (2 mag. 2025) |
 | Repubblica Democratica del Congo | Manis spp. | N. 2018/082 (1° nov. 2018) |
-|  | Poicephalus fuscicollis (nome precedente P. robustus) | N. 2026/004 (8 gen. 2026) |
+|  | *Poicephalus fuscicollis* (nome precedente *P. robustus*) | N. 2026/004 (8 gen. 2026) |
 |  | Psittacus erithacus | N. 2022/017 (18 mar. 2022) |
 | Dominica | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2024/030 (2 feb. 2024) |
-| Ecuador | Alopias spp. | N. 2024/043 (11 mar. 2024) |
-|  | Carcharhinus falciformis | N. 2024/043 (11 mar. 2024) |
-|  | Carcharhinus longimanus | N. 2024/043 (11 mar. 2024) |
-|  | Carcharodon carcharias | N. 2024/043 (11 mar. 2024) |
-|  | Cetorhinus maximus | N. 2024/043 (11 mar. 2024) |
-|  | Isurus oxyrinchus | N. 2024/043 (11 mar. 2024) |
-|  | Isurus paucus | N. 2024/043 (11 mar. 2024) |
-|  | Mobula spp. | N. 2024/043 (11 mar. 2024) |
-|  | Sphyrna lewini | N. 2024/043 (11 mar. 2024) |
-|  | Sphyrna mokarran | N. 2024/043 (11 mar. 2024) |
-|  | Sphyrna zygaena | N. 2024/043 (11 mar. 2024) |
-|  | Rhincodon typus | N. 2024/043 (11 mar. 2024) |
+| Ecuador | Alopias spp. | N. 2025/038 (20 mar. 2025) |
+|  | Carcharhinus falciformis | N. 2025/038 (20 mar. 2025) |
+|  | Isurus spp. | N. 2025/038 (20 mar. 2025) |
 | Gambia | Pterocarpus erinaceus | N. 2022/045 (8 giu. 2022) |
 | Ghana | Chamaeleo gracilis | N. 2026/004 (8 gen. 2026) |
 |  | Chamaeleo senegalensis | N. 2026/004 (8 gen. 2026) |
@@ -518,31 +510,31 @@ Allegato 3
 | Guinea Equatoriale | Prunus africana | N. 2026/004 (8 gen. 2026) |
 | Haiti (Stato non contraente) | Strombus gigas | N. 2026/004 (8 gen. 2026) |
 | Isole Salomone | Corucia zebrata | N. 2026/004 (8 gen. 2026) |
-|  | Ornithoptera priamus (nome precedente O. urvillianus) | N. 2026/004 (8 gen. 2026) |
+|  | *Ornithoptera priamus* (nome precedente *O. urvillianus*) | N. 2026/004 (8 gen. 2026) |
 |  | Ornithoptera victoriae | N. 2026/004 (8 gen. 2026) |
 | Laos | Dendrobium nobile | N. 2026/004 (8 gen. 2026) |
 |  | Tutte le importazioni, esportazioni e riesportazioni commerciali di *Fauna* spp. | N. 2025/032 (13 mar. 2025) |
 | Liberia | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2018/012 (22 gen. 2018) |
 | Libia | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2024/031 (2 feb. 2024) |
-| Madagascar | Coracopis vasa | N. 2026/004 (8 gen. 2026) |
-|  | Furcifer labordi | N. 2026/004 (8 gen. 2026) |
-|  | Phelsuma borai, P. gouldi, P. hoeschi, P. ravenala | N. 2026/004 (8 gen. 2026) |
-| Mali | Pterocarpus erinaceus | N. 2022/045 (8 giu. 2022) |
+| Madagascar | Coracopsis vasa | N. 2025/031 (13 mar. 2025) |
+|  | Furcifer labordi | N. 2025/031 (13 mar. 2025) |
+|  | Phelsuma borai, P. gouldi, P. hoeschi, P. ravenala | N. 2025/031 (13 mar. 2025) |
+| Mali | *Centrochelys sulcata*: esemplari allevati in cattività | N. 2025/135 (12 dic. 2025) |
+|  | *Pterocarpus erinaceus*: ad eccezione di un volume pari a 4096 m<sup>3</sup> | N. 2026/093 (24 giu. 2026) |
 |  | Uromastyx dispar | N. 2026/004 (8 gen. 2026) |
 |  | Uromastyx geyri | N. 2026/004 (8 gen. 2026) |
-| Mozambico | Smaug mossambicus | N. 2026/004 (8 gen. 2026) |
-|  | Cordylus tropidosternum | N. 2026/004 (8 gen. 2026) |
+| Mozambico | Cordylus tropidosternum | N. 2026/004 (8 gen. 2026) |
+|  | Smaug mossambicus | N. 2026/004 (8 gen. 2026) |
 | Niger | Chamaeleo africanus | N. 2026/004 (8 gen. 2026) |
 | Nigeria | Pterocarpus erinaceus | N. 2018/084 (1° nov. 2018) |
-| Oman | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2024/032 (2 feb. 2024) |
 | Repubblica Centrafricana | Pterocarpus erinaceus | N. 2022/045 (8 giu. 2022) |
 | São Tomé e Príncipe | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2022/038 (17 mag. 2022) |
 | Senegal | Hippocampus algiricus | N. 2026/004 (8 gen. 2026) |
 | Somalia | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2019/035 (4 lug. 2019) |
 | Tanzania | Balearica regulorum | N. 2026/004 (8 gen. 2026) |
-| Togo | Poicephalus fuscicollis (nome precedente P. robustus) | N. 2026/004 (8 gen. 2026) |
+| Togo | *Poicephalus fuscicollis* (nome precedente *P. robustus*) | N. 2026/004 (8 gen. 2026) |
 |  | Pterocarpus erinaceus | N. 2022/045 (8 giu. 2022) |
-| <sup>a</sup> Le notifiche sono consultabili sul sito Internet del Segretariato CITES: <br> www.cites.org > Français > Documents > Notifications aux Parties. |  |  |
+| <sup>a</sup> Le notifiche sono consultabili sul sito Internet del Segretariato CITES: www.cites.org > Français > Documents > Notifications aux Parties. |  |  |
 
 Allegato 4
 
@@ -555,7 +547,7 @@ Allegato 4
 - 3. Reagenti e medicamenti contenenti veleno di serpente.
 - 4. Tessuti, campioni di cellule e di sangue delle specie di cui agli allegati I–III CITES esclusivamente per scopi di ricerca nelle scuole universitarie.
 - 5. Coralli rossi, coralli neri e perle di strombi giganti (Queen conch*, Strombus gigas*) di cui agli allegati II e III CITES.
-- 6. ...
+- 6. …
 - 7. Legno e prodotti di legno da *Dalbergia* spp. e *Guibourtia dmeusei, G. pellegriniana*e*G. tesmannii*; non sono rilasciate autorizzazioni permanenti per *Dalbergia nigra, Dalbergia cochinchinensis* e per la popolazione messicana di *Dalbergia* spp.
 
 Allegato 5
