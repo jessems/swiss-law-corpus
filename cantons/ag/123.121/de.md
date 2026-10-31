@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "123.121"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Ausweise für Schweizer Staatsangehörige"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/123.121/versions/3481/show_as_json"
+version: "2026-11-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/123.121/versions/4024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/64"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Vollziehungsverordnung zum Bundesgesetz über die Ausweise für Schweizer Staats
 
 (VV Ausweisgesetz)
 
-Vom 18.12.2002 (Stand 01.07.2024)
+Vom 18.12.2002 (Stand 01.11.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die Art. 4 Abs. 1, 4a Abs. 1, 5 Abs. 1 und 12 Abs. 2 lit. d und e des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (Ausweisgesetz, AwG) vom 22. Juni 2001[^1] sowie Art. 9 Abs. 2 der Verordnung über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG) vom 20. September 2002[^2], \*
+gestützt auf die Art. 4 Abs. 1, 4a Abs. 1, 5 Abs. 1 und 12 Abs. 2 lit. d und e des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (Ausweisgesetz, AwG) vom 22. Juni 2001[^1] sowie Art. 91 Abs. 2<sup>bis</sup> lit. a der Kantonsverfassung, \*
 
 beschliesst:
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### § 2a \*
 
-<sup>1</sup> Die antragstellende Person kann eine digitale Fotografie beibringen, die den bundesrechtlichen Anforderungen entspricht. \*
+<sup>1</sup> … \*
 
 ###### § 3 \*
 
@@ -41,13 +41,11 @@ beschliesst:
 
 ###### § 3a \*
 
-<sup>1</sup> Identitätskarten sind bei der Wohnsitzgemeinde zu beantragen. \*
+<sup>1</sup> Identitätskarten ohne Datenchip sind bei der Wohnsitzgemeinde zu beantragen. \*
 
 <sup>2</sup> Von den nach Abzug des Bundesanteils verbleibenden Gebühren gemäss Anhang 3 VAwG beansprucht der Kanton die Hälfte für die Deckung seiner Aufwendungen.
 
-###### § 4
-
-<sup>1</sup> Die Passverordnung vom 15. Dezember 1975[^3] ist aufgehoben.
+###### § 4 \* …
 
 ###### § 5
 
@@ -82,6 +80,10 @@ Pfirter
 | 23.09.2020 | 01.01.2021 | § 1 Abs. 1 | geändert | 2020/15-12 |
 | 27.09.2023 | 01.01.2024 | § 2a Abs. 1 | geändert | 2023/10-10 |
 | 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
+| 14.10.2026 | 01.11.2026 | Ingress | geändert | 2026/07-10 |
+| 14.10.2026 | 01.11.2026 | § 2a Abs. 1 | aufgehoben | 2026/07-10 |
+| 14.10.2026 | 01.11.2026 | § 3a Abs. 1 | geändert | 2026/07-10 |
+| 14.10.2026 | 01.11.2026 | § 4 | aufgehoben | 2026/07-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -91,14 +93,16 @@ Pfirter
 | Ingress | 16.12.2009 | 01.03.2010 | geändert | 2010 S. 24 |
 | Ingress | 21.12.2011 | 01.03.2012 | geändert | 2012/1-08 |
 | Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| Ingress | 14.10.2026 | 01.11.2026 | geändert | 2026/07-10 |
 | § 1 Abs. 1 | 23.09.2020 | 01.01.2021 | geändert | 2020/15-12 |
 | § 2 | 16.12.2009 | 01.03.2010 | totalrevidiert | 2010 S. 24 |
 | § 2a | 16.12.2009 | 01.03.2010 | eingefügt | 2010 S. 24 |
 | § 2a Abs. 1 | 27.09.2023 | 01.01.2024 | geändert | 2023/10-10 |
+| § 2a Abs. 1 | 14.10.2026 | 01.11.2026 | aufgehoben | 2026/07-10 |
 | § 3 | 16.12.2009 | 01.03.2010 | totalrevidiert | 2010 S. 24 |
 | § 3a | 16.12.2009 | 01.03.2010 | eingefügt | 2010 S. 24 |
 | § 3a Abs. 1 | 21.12.2011 | 01.03.2012 | geändert | 2012/1-08 |
+| § 3a Abs. 1 | 14.10.2026 | 01.11.2026 | geändert | 2026/07-10 |
+| § 4 | 14.10.2026 | 01.11.2026 | aufgehoben | 2026/07-10 |
 
 [^1]: SR 143.1
-[^2]: SR 143.11
-[^3]: AGS Bd. 9 S. 245; Bd. 10 S. 394, 695; Bd. 11 S. 504; Bd. 14 S. 692; 1999 S. 41
