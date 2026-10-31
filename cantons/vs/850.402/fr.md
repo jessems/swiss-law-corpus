@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.402"
 title: "Reglement über die verschiedenen Einrichtungen für die Jugend"
 lang: "fr"
-version: "2026-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.402/versions/3651/show_as_json"
+version: "2026-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.402/versions/3670/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19305"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>sur les différentes structures en faveur de la jeunesse \*
 
 (RDSJe)
 
-du 09.05.2001 (état 01.09.2026)
+du 09.05.2001 (état 01.11.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -53,9 +53,9 @@ arrête:
 
 - a) identifier les besoins des jeunes et des associations de jeunesse;
 - b) encourager et promouvoir les activités extra-scolaires (sportives, socioculturelles, etc.);
-- c) établir en début de chaque année un programme d'actions pour l'année à venir; ce programme d'actions sera présenté pour approbation et soutien à la Commission pour la promotion et la protection de la jeunesse;
+- c) \* …
 - d) donner aux jeunes l'occasion de proposer des projets, des idées d'activités;
-- e) permettre aux jeunes d'exercer des responsabilités dans le cadre de la réalisation du programme d'actions;
+- e) \* …
 - f) d'inciter les collectivités publiques à intensifier leurs efforts en matière d'activités de jeunesse.
 
 ###### Art. 4 Tâches
@@ -64,7 +64,7 @@ arrête:
 
 - a) aider les jeunes à élaborer des propositions et à les formaliser;
 - b) récolter et étudier les propositions;
-- c) promouvoir le dialogue et faire le lien entre les jeunes, les associations de jeunesse et les autorités en collaboration avec la Commission pour la promotion et la protection de la jeunesse;
+- c) \* …
 - d) soumettre des projets aux jeunes et aux associations de jeunesse;
 - e) \* préaviser les demandes de soutien financier à l'intention du chef du Département ou du chef du Service cantonal de la jeunesse (ci-après: le Service). La Commission peut déléguer cette compétence au délégué à la jeunesse;
 - f) soutenir le délégué à la jeunesse dans la mise en oeuvre de la politique de la jeunesse;
@@ -200,38 +200,40 @@ arrête:
 
 <sup>2</sup> Les attributions des membres du bureau sont précisées par le règlement interne.
 
-# 2 Commission pour la promotion et la protection de la jeunesse
+# 2 Observatoire cantonal de la jeunesse \*
 
 ###### Art. 5 Composition
 
-<sup>1</sup> La Commission pour la promotion et la protection de la jeunesse est composée de 9 à 15 membres représentatifs des milieux intéressés.
+<sup>1</sup> L’Observatoire cantonal de la jeunesse (ci-après: l’Observatoire) est composé notamment de membres issus de la police cantonale et des polices communales, de la justice des mineurs, des autorités et établissements en charge de la protection de l’enfant, de l'enseignement et de la formation professionnelle ainsi que d'autres entités en lien avec le domaine de la jeunesse. \*
 
-<sup>2</sup> Ses membres sont nommés par le Conseil d'Etat pour une période de 4 ans. Leur mandat est renouvelable deux fois.
+<sup>2</sup> Ses membres sont nommés par le Conseil d'Etat pour une période de 4 ans. Leur mandat est renouvelable deux fois sauf si, en raison de leur fonction, les membres ne sont pas remplaçables. \*
 
-<sup>3</sup> Le chef du Service, le chef de l'Office cantonal pour la protection de l'enfant, un juge des mineurs et un représentant de la Commission des jeunes en font partie de droit. \*
+<sup>3</sup> Le chef du Service, le chef de l'Office cantonal pour la protection de l'enfant, le doyen du tribunal des mineurs, le délégué à la jeunesse et un représentant au moins de la Commission des jeunes et du bureau du Parlement des jeunes en font partie de droit. \*
 
-<sup>4</sup> Le délégué à la jeunesse participe aux séances avec voix consultative.
+<sup>4</sup> … \*
 
 ###### Art. 6 Fonctionnement
 
-<sup>1</sup> La Commission pour la promotion et la protection de la jeunesse se réunit au minimum deux fois par année. Elle est présidée par le chef du Département. \*
+<sup>1</sup> L'Observatoire se réunit aussi souvent que les affaires l'exigent mais au moins une fois par année. Il est présidé par le chef du Département qui peut déléguer cette compétence au chef du Service. \*
 
-###### Art. 7 Mission
+<sup>2</sup> Dans le cadre de sa mission, l'Observatoire réalise en principe un rapport annuel ou biennal sur les questions relatives à l'enfance et à la jeunesse nécessitant une attention particulière. \*
 
-<sup>1</sup> La Commission pour la promotion et la protection de la jeunesse étudie les questions générales relatives à la promotion et à la protection de la jeunesse et assure la liaison entre les services publics et les institutions privées et semi-privées s'occupant de la jeunesse.
+<sup>3</sup> L'Observatoire peut collaborer avec d'autres entités analogues, régionales et nationales. \*
+
+###### Art. 7 \* …
 
 ###### Art. 8 Tâches
 
-<sup>1</sup> La Commission pour la promotion et la protection de la jeunesse a pour tâche notamment:
+<sup>1</sup> L'Observatoire a pour tâche notamment: \*
 
-- a) d'approuver le plan d'action que lui présentera la Commission des jeunes;
-- b) de soutenir le délégué à la jeunesse dans la mise en place d'une politique de la jeunesse;
-- c) de faire le lien entre les organismes de jeunesse ou s'occupant de la jeunesse, notamment les associations de parents, socioculturelles et sportives et les organes de décision politique en collaboration avec la Commission des jeunes;
-- d) de donner son préavis sur les actes législatifs ou administratifs concernant la promotion et la protection de la jeunesse, ainsi que sur toute question qui lui est soumise;
-- e) de présenter à l'autorité compétente les propositions et suggestions qui lui paraissent utiles, notamment au sujet de la création de nouvelles institutions ou du soutien d'institutions existantes;
-- f) de prendre connaissance du rapport de planification des institutions d'éducation spécialisée du canton;
-- g) de prendre connaissance des concepts et des programmes de prévention concernant les jeunes;
-- h) de donner son préavis sur toute question concernant la jeunesse lorsque le chef du Département le requiert.
+- a) \* …
+- b) \* de contribuer à la mise en œuvre d'une politique de la jeunesse;
+- c) \* de créer des synergies avec la Commission des jeunes et le Parlement des jeunes. À cet effet, il prend connaissance des travaux et recommandations réalisés par ces organes et soutient leur diffusion;
+- d) \* de donner son préavis sur les actes législatifs ou administratifs concernant la promotion et la protection de la jeunesse, ainsi que sur toute question qui lui est soumise;
+- e) \* de présenter à l'autorité compétente les propositions et suggestions qui lui paraissent utiles;
+- f) \* …
+- g) \* …
+- h) \* de donner son préavis sur toute question concernant la jeunesse lorsque le chef du Département le requiert.
 
 # 3 Office chargé de la protection de l'enfant
 
@@ -628,6 +630,27 @@ RCV BO/Abl. 20/2001
 | 21.08.2024 | 01.09.2024 | Art. 4f al. 2 | modifié | RO/AGS 2024-090 |
 | 21.08.2024 | 01.09.2024 | Art. 4f al. 3 | abrogé | RO/AGS 2024-090 |
 | 26.08.2026 | 01.09.2026 | Art. 4c al. 1 | modifié | RO/AGS 2026-108 |
+| 09.12.2026 | 01.11.2026 | Art. 3 al. 1, c) | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 3 al. 1, e) | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 4 al. 1, c) | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Titre 2 | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 al. 1 | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 al. 2 | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 al. 3 | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 al. 4 | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 6 al. 1 | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 6 al. 2 | introduit | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 6 al. 3 | introduit | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 7 | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1 | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, a) | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, b) | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, c) | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, d) | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, e) | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, f) | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, g) | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, h) | modifié | RO/AGS 2026-137 |
 
 # Tableau des modifications par disposition
 
@@ -637,6 +660,9 @@ RCV BO/Abl. 20/2001
 | Titre de l'acte législatif | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
 | Préambule | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
 | Art. 2 al. 1 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 3 al. 1, c) | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
+| Art. 3 al. 1, e) | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
+| Art. 4 al. 1, c) | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
 | Art. 4 al. 1, e) | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
 | Titre 1a | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
 | Art. 4a | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
@@ -655,8 +681,26 @@ RCV BO/Abl. 20/2001
 | Art. 4k | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
 | Art. 4l | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
 | Art. 4m | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Titre 2 | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 5 al. 1 | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 5 al. 2 | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
 | Art. 5 al. 3 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 5 al. 3 | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 5 al. 4 | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
 | Art. 6 al. 1 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 6 al. 1 | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 6 al. 2 | 09.12.2026 | 01.11.2026 | introduit | RO/AGS 2026-137 |
+| Art. 6 al. 3 | 09.12.2026 | 01.11.2026 | introduit | RO/AGS 2026-137 |
+| Art. 7 | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
+| Art. 8 al. 1 | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 8 al. 1, a) | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
+| Art. 8 al. 1, b) | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 8 al. 1, c) | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 8 al. 1, d) | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 8 al. 1, e) | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 8 al. 1, f) | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
+| Art. 8 al. 1, g) | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
+| Art. 8 al. 1, h) | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
 | Art. 10 al. 1, b) | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
 | Art. 10 al. 1, j) | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
 | Art. 10 al. 1, k) | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
