@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Verordnung vom 5. Dezember 2008 über das Immobilienmanagement und die Logistik des Bundes (VILB)"
 short: "VILB"
 lang: "de"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2008-857-20250501-de-xml-1.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2008-857-20261101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Immobilienmanagement und <br>die Logistik des Bundes
 
 (VILB)
 
-vom 5. Dezember 2008 (Stand am 1. Mai 2025)
+vom 5. Dezember 2008 (Stand am 1. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -104,7 +104,7 @@ Das BBL-Immobilienportfolio umfasst alle Immobilien des Bundes, die weder zum VB
 - a. der Bundesversammlung sowie der Parlamentsdienste (Art. 4 Abs. 1 Bst. a);
 - b.[^16] der eidgenössischen Gerichte und der Bundesanwaltschaft (Art. 4 Abs. 1 Bst. b);
 - c. des Bundes im Ausland;
-- d. der ausserparlamentarischen Kommissionen nach Artikel 57 Absatz 2 RVOG;
+- d. der ausserparlamentarischen Kommissionen nach Artikel 57 Absatz 2 RVOG[^17];
 - e. weiterer Institutionen aufgrund von Vereinbarungen nach den Artikeln 4 und 5.
 
 <sup>2</sup>
@@ -146,13 +146,13 @@ Für das Immobilienmanagement sind als BLO verantwortlich:
 
 <sup>5</sup> Die Weisungen des ETH-Rates beruhen auf dem Funktionendiagramm nach Anhang 1. Anhang 1 geht den Artikeln 9 und 12 dieser Verordnung bei Widersprüchen vor.
 
-<sup>6</sup> Der ETH-Rat wendet bei der finanziellen Führung des Immobilienportfolios des ETH-Bereichs im Eigentum des Bundes die Artikel 28–32, 34–39 sowie 49–52*a* der Finanzhaushaltverordnung vom 5. April 2006[^17] an.[^18]
+<sup>6</sup> Der ETH-Rat wendet bei der finanziellen Führung des Immobilienportfolios des ETH-Bereichs im Eigentum des Bundes die Artikel 28–32, 34–39 sowie 49–52*a* der Finanzhaushaltverordnung vom 5. April 2006[^18] an.[^19]
 
 ###### Art. 9 Steuerung des Immobilienmanagements
 
 <sup>1</sup> Die BLO sind in ihrem Zuständigkeitsbereich verantwortlich für die strategische, die dispositive und die operative Steuerung des Immobilienmanagements.
 
-<sup>1bis</sup> Sie berücksichtigen in allen Phasen des Immobilienmanagements in ausgewogener Weise die drei Nachhaltigkeitsdimensionen Gesellschaft, Wirtschaft und Umwelt. Das EFD erlässt im Sinne von Artikel 27 Weisungen über das nachhaltige Immobilienmanagement. Diese und die entsprechenden Empfehlungen der Koordinationskonferenz der Bau- und Liegenschaftsorgane der öffentlichen Bauherren (KBOB)[^19] sind für die Umsetzung des nachhaltigen Immobilienmanagements massgebend.[^20]
+<sup>1bis</sup> Sie berücksichtigen in allen Phasen des Immobilienmanagements in ausgewogener Weise die drei Nachhaltigkeitsdimensionen Gesellschaft, Wirtschaft und Umwelt. Das EFD erlässt im Sinne von Artikel 27 Weisungen über das nachhaltige Immobilienmanagement. Diese und die entsprechenden Empfehlungen der Koordinationskonferenz der Bau- und Liegenschaftsorgane der öffentlichen Bauherren (KBOB)[^20] sind für die Umsetzung des nachhaltigen Immobilienmanagements massgebend.[^21]
 
 <sup>2</sup>
 
@@ -163,7 +163,7 @@ Im Bereich der strategischen Steuerung erfüllen die BLO insbesondere folgende A
 - c. *Immobilien-Portfolio-Management:* Sie definieren Strategien, Gesamtkonzepte, Vorgaben und das Controlling zur Kosten-Nutzen-Optimierung des Immobilien-Portfolios des Bundes.
 - d. *Schaffung von Kostentransparenz:* Sie schaffen Kostentransparenz durch den Ausweis der effektiven Kosten des Bundes als Liegenschaftseigentümer und -besitzer sowie als Bauherr, Liegenschaftsbewirtschafter und -betreiber.
 - e. *Mehrjahresplanung und Zielsetzung:*Im Rahmen einer rollenden Mehrjahresplanung erarbeiten sie strategische Ziele und legen, auf diese abgestimmt, jedes Jahr die operativen Ziele fest.
-- f.[^21] …
+- f.[^22] …
 
 <sup>3</sup>
 
@@ -184,14 +184,14 @@ Im Bereich der dispositiven Steuerung der Projekte erfüllen die BLO insbesonder
 
 Im Bereich der operativen Steuerung erfüllen die BLO insbesondere folgende Aufgaben:
 
-- a.[^22] *Immobilien-Bereitstellung, Immobilien-Desinvestition und kaufmännisches Gebäudemanagement:* Dieses umfasst insbesondere das Beschaffungsmanagement einschliesslich Beschaffungskooperationen, das Raum- und Flächenmanagement, die Objektbuchhaltung und das Vertragsmanagement. Das BBL und die armasuisse berücksichtigen dabei die Vorgaben zum Beschaffungscontrolling gemäss der Verordnung vom 24. Oktober 2012[^23] über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung.
+- a.[^23] *Immobilien-Bereitstellung, Immobilien-Desinvestition und kaufmännisches Gebäudemanagement:* Dieses umfasst insbesondere das Beschaffungsmanagement einschliesslich Beschaffungskooperationen, das Raum- und Flächenmanagement, die Objektbuchhaltung und das Vertragsmanagement. Das BBL und die armasuisse berücksichtigen dabei die Vorgaben zum Beschaffungscontrolling gemäss der Verordnung vom 24. Oktober 2012[^24] über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung.
 - b. *Technisches* *Gebäudemanagement:* Dieses umfasst insbesondere das Instandhaltungsmanagement, die technische Betriebsführung, das Energiemanagement und das Sicherheitsmanagement.
 - c. *Infrastrukturelles* *Gebäudemanagement**:* Dieses umfasst die Beschaffung, Erbringung, Koordination und Überwachung aller Dienste, die für den täglichen Betrieb des Objektes erforderlich sind.
 - d. *Vorstudien und Projektierung:*Führung der Teilphasen Machbarkeitsstudien, Projektdefinitionen, Auswahlverfahren, Vorprojekte, Bauprojekte, Bewilligungsverfahren und Auflageprojekte. Die Optimierung der Lebenszykluskosten eines Gebäudes ist in allen Projektphasen zu berücksichtigen.
 - e. *Ausschreibung und Realisierung:*Führung der Teilphasen Ausschreibungen, Offertvergleiche, Vergaben, Ausführungsprojekte, Ausführung, Inbetriebnahme und Bauabschluss unter Berücksichtigung der Lebenswegkosten.
-- f. *Ressourcenverbrauch:* Die BLO führen ein Ressourcen- und Umweltmanagement und erstellen ein periodisches Reporting über den Ressourcenverbrauch (Wärme, Strom, Wasser, Abfall) pro Energiebezugsfläche und pro Gebäude des für eine aussagekräftige Auswertung relevanten Gebäudebestandes sowie über die geplanten Massnahmen. Den interessierten BO stellen sie diese Informationen im Rahmen des Programms RUMBA (Ressourcen- und Umweltmanagement der Bundesverwaltung) zur Verfügung.
+- f.[^25] *Ressourcenverbrauch:* Die BLO führen ein Ressourcen- und Umweltmanagement und erstellen ein periodisches Reporting über den Ressourcenverbrauch.
 
-###### Art. 10[^24] Bedürfnisse der BO
+###### Art. 10[^26] Bedürfnisse der BO
 
 Die BLO haben im Rahmen ihrer Aufgaben die Bedürfnisse der BO angemessen zu berücksichtigen. Für das BBL gelten zudem die besonderen Regelungen nach Artikel 21.
 
@@ -211,7 +211,7 @@ Die BLO können im Rahmen der von den eidgenössischen Räten bewilligten Verpfl
 - b. Begründung, Änderung und Aufhebung von Baurechten und anderen beschränkten dinglichen Rechten;
 - c. Vermietung und Verpachtung von Immobilien oder Teilen davon, sowie Einzug der entsprechenden Zinsen und Nebenkosten;
 - d. Miete und Pacht von Immobilien für die Bundesverwaltung;
-- e. Abschluss von Leasinggeschäften im Rahmen von Artikel 52 der Finanzhaushaltverordnung vom 5. April 2006[^25];
+- e. Abschluss von Leasinggeschäften im Rahmen von Artikel 52 der Finanzhaushaltverordnung vom 5. April 2006[^27];
 - f. verbindliche Definition von Standards bezüglich Bau, Flächenzuteilung, Inneneinrichtung, Liegenschaftsbewirtschaftung und -betrieb;
 - g. ökonomische Nutzung und angemessene Nutzungsverdichtung des verfügbaren Raums;
 - h. verbindliche Zuteilung von Immobilien und Räumlichkeiten an die BO nach Konsultation der betroffenen Departemente;
@@ -235,7 +235,7 @@ Beabsichtigt ein BLO, eine Liegenschaft zu verkaufen, so fragt es, unter dem Vor
 
 <sup>3</sup> Der Verkauf an Kantone, Gemeinden oder Private erfolgt grundsätzlich zu Marktpreisen.
 
-<sup>4</sup> Das Bundesamt für Strassen ist bei Kauf und Verkauf von Liegenschaften den BLO gleichgestellt.[^26]
+<sup>4</sup> Das Bundesamt für Strassen ist bei Kauf und Verkauf von Liegenschaften den BLO gleichgestellt.[^28]
 
 ###### Art. 14 Auflage an das BBL
 
@@ -311,9 +311,9 @@ Es stellt den BO die für ihre Bedürfnisse notwendigen Planungs- und Steuerungs
 
 ###### Art. 19 Rechte und Pflichten der BO im Rahmen der Zusammenarbeit
 
-<sup>1</sup> Die BO der Bundesverwaltung nach den Artikeln 7 und 7*a* Absatz 1 Buchstaben a und b RVOV[^27] müssen die Leistungen umfassend beim BBL beziehen.[^28]
+<sup>1</sup> Die BO der Bundesverwaltung nach den Artikeln 7 und 7*a* Absatz 1 Buchstaben a und b RVOV[^29] müssen die Leistungen umfassend beim BBL beziehen.[^30]
 
-<sup>2</sup> Die BO der Bundesverwaltung nach Artikel 7*a* Absatz 1 Buchstaben c und d RVOV sowie externe Träger von Verwaltungsaufgaben im Sinne von Artikel 6 Absatz 3 erster Satz RVOV und weitere öffentliche Verwaltungen können die Leistungen beim BBL aufgrund einer vertraglichen Vereinbarung beziehen.[^29]
+<sup>2</sup> Die BO der Bundesverwaltung nach Artikel 7*a* Absatz 1 Buchstaben c und d RVOV sowie externe Träger von Verwaltungsaufgaben im Sinne von Artikel 6 Absatz 3 erster Satz RVOV und weitere öffentliche Verwaltungen können die Leistungen beim BBL aufgrund einer vertraglichen Vereinbarung beziehen.[^31]
 
 <sup>3</sup>
 
@@ -339,7 +339,7 @@ Sie informieren das BBL regelmässig über:
 
 <sup>5</sup>
 
-Sie stellen dem BBL jährlich die folgenden Daten für übergeordnete Berichte und für Berichte zum Programm RUMBA zur Verfügung:
+Sie stellen dem BBL jährlich die folgenden Daten für übergeordnete Berichte zur Verfügung:[^32]
 
 - a. Personalbestände nach Voll- und Teilzeitstellen pro Standort;
 - b. Betriebskennzahlen, sofern die Zuständigkeit für den Gebäudebetrieb bei der BO liegt.
@@ -348,20 +348,20 @@ Sie stellen dem BBL jährlich die folgenden Daten für übergeordnete Berichte u
 
 <sup>1</sup> Im markt- und kostenorientierten Mietermodell für den Leistungsbereich Unterbringung legen das BBL und die GS oder die ihnen entsprechenden Stellen ihre spezifischen Rechte und Pflichten in einem besonderen «Rahmen-Service-Level-Agreement» (Rahmen-SLA) fest; dabei bilden die Rechte und Pflichten nach dieser Verordnung den Rahmen.
 
-<sup>2</sup> Die Abwicklung richtet sich nach den Richtlinien und Weisungen zur Haushalt- und Rechnungsführung Bund der Eidgenössischen Finanzverwaltung[^30].
+<sup>2</sup> Die Abwicklung richtet sich nach den Richtlinien und Weisungen zur Haushalt- und Rechnungsführung Bund der Eidgenössischen Finanzverwaltung[^33].
 
 ###### Art. 21 Besondere Regelungen
 
 Besondere Regelungen gelten für:
 
-- a. die Bewirtschaftung von Parkplätzen; sie ist in der Verordnung vom 20. Mai 1992[^31] über die Zuteilung von Parkplätzen in der Bundesverwaltung geregelt;
+- a. die Bewirtschaftung von Parkplätzen; sie ist in der Verordnung vom 20. Mai 1992[^34] über die Zuteilung von Parkplätzen in der Bundesverwaltung geregelt;
 - b. die Nutzung und den Betrieb von Verpflegungseinrichtungen; sie wird in einer Vereinbarung zwischen dem BBL und dem Eidgenössischen Personalamt geregelt;
-- c. die Nutzung und den Betrieb von Dienstwohnungen; für sie gilt Artikel 90 der Bundespersonalverordnung vom 3. Juli 2001[^32];
-- d.[^33] die Nutzung und den Betrieb von zivilen Bundesbauten; das BBL erlässt dazu Weisungen.
+- c. die Nutzung und den Betrieb von Dienstwohnungen; für sie gilt Artikel 90 der Bundespersonalverordnung vom 3. Juli 2001[^35];
+- d.[^36] die Nutzung und den Betrieb von zivilen Bundesbauten; das BBL erlässt dazu Weisungen.
 
 ## 5. Abschnitt: Besondere Aufgaben des BBL
 
-###### Art. 22[^34] Logistische Dienstleistungen für Anlässe
+###### Art. 22[^37] Logistische Dienstleistungen für Anlässe
 
 Das BBL erbringt logistische Dienstleistungen, welche der Bundesrat, die Departementsvorsteherinnen und Departementsvorsteher, die Bundeskanzlerin oder der Bundeskanzler sowie weitere Magistratspersonen auf höchster Bundesebene für die Durchführung von besonderen Anlässen wie Neujahrsempfang, Staatsempfänge, Arbeitsvisiten, militärische Ehren, jährlicher Bundesratsausflug und Pressekonferenzen benötigen.
 
@@ -460,12 +460,12 @@ Das EFD erlässt auf Antrag der KBOB im Bereich des Immobilienmanagements Weisun
 
 <sup>1</sup>
 
-Das Departement, dem das BLO angehört, beantragt für alle Investitionsvorhaben seines BLO im Bereich des Immobilienmanagements jährlich einen Verpflichtungskredit mit folgenden Spezifikationsbereichen:[^35]
+Das Departement, dem das BLO angehört, beantragt für alle Investitionsvorhaben seines BLO im Bereich des Immobilienmanagements jährlich einen Verpflichtungskredit mit folgenden Spezifikationsbereichen:[^38]
 
 - a. je einen Verpflichtungskredit für alle Vorhaben, die Ausgaben von mehr als 10 Millionen Franken im Einzelfall erfordern, mit Erläuterungen für jedes einzelne Vorhaben;
-- b.[^36] einen zweckmässig gegliederten Verpflichtungskredit für alle übrigen Bauvorhaben.
+- b.[^39] einen zweckmässig gegliederten Verpflichtungskredit für alle übrigen Bauvorhaben.
 
-<sup>2</sup> Der Verpflichtungskredit wird in einer separaten Immobilienbotschaft beantragt. Für den ETH-Bereich wird er als Bestandteil der Botschaft zum Voranschlag beantragt.[^37]
+<sup>2</sup> Der Verpflichtungskredit wird in einer separaten Immobilienbotschaft beantragt. Für den ETH-Bereich wird er als Bestandteil der Botschaft zum Voranschlag beantragt.[^40]
 
 <sup>3</sup> Das Departement, dem das BLO angehört, beantragt die zur Realisierung geplanter Vorhaben sowie zum Betrieb von Immobilien erforderlichen Voranschlagskredite im jeweiligen Voranschlag.
 
@@ -485,28 +485,28 @@ Die BLO erstellen für ihren jeweiligen Zuständigkeitsbereich jährlich rollend
 
 # 3. Kapitel: Logistik
 
-###### Art. 30[^38] Geltungsbereich
+###### Art. 30[^41] Geltungsbereich
 
-<sup>1</sup> Dieses Kapitel gilt für die Bundesverwaltung nach den Artikeln 7 und 7*a* Absatz 1 Buchstaben a und b RVOV[^39].
+<sup>1</sup> Dieses Kapitel gilt für die Bundesverwaltung nach den Artikeln 7 und 7*a* Absatz 1 Buchstaben a und b RVOV[^42].
 
 <sup>2</sup>
 
 Die folgenden Leistungsbezüger und Bedarfsstellen, die nicht von Absatz 1 erfasst sind, können vom BBL aufgrund vertraglicher Vereinbarungen zu kostendeckenden Preisen Lieferungen aus dessen Sortimenten sowie Verlagsleistungen beziehen:
 
 - a. die Einheiten der Bundesverwaltung nach Artikel 7*a* Absatz 1 Buchstaben c und d RVOV;
-- b.[^40] die eidgenössischen Gerichte und die Bundesanwaltschaft;
+- b.[^43] die eidgenössischen Gerichte und die Bundesanwaltschaft;
 - c. die externen Träger von Verwaltungsaufgaben im Sinne von Artikel 6 Absatz 3 erster Satz RVOV;
 - d. weitere öffentliche Verwaltungen.
 
 ###### Art. 31 Aufgaben und Befugnisse des BBL
 
-<sup>1</sup> Das BBL ist für die Bundesverwaltung nach den Artikeln 7 und 7*a* Absatz 1 Buchstaben a und b RVOV[^41] ausschliesslicher Leistungserbringer in allen Phasen des Logistikprozesses.[^42]
+<sup>1</sup> Das BBL ist für die Bundesverwaltung nach den Artikeln 7 und 7*a* Absatz 1 Buchstaben a und b RVOV[^44] ausschliesslicher Leistungserbringer in allen Phasen des Logistikprozesses.[^45]
 
 <sup>2</sup> Es entscheidet über Eigenproduktion oder Beschaffung einschliesslich Beschaffungskooperationen.
 
-<sup>3</sup> Es ist eine zentrale Beschaffungsstelle des Bundes gemäss Artikel 3 der Verordnung vom 22. November 2006[^43] über die Organisation des öffentlichen Beschaffungswesens des Bundes.
+<sup>3</sup> Es ist eine zentrale Beschaffungsstelle des Bundes gemäss Artikel 3 der Verordnung vom 22. November 2006[^46] über die Organisation des öffentlichen Beschaffungswesens des Bundes.
 
-<sup>4</sup> Es stellt die für das Beschaffungscontrolling notwendigen Instrumente zur Verfügung.[^44]
+<sup>4</sup> Es stellt die für das Beschaffungscontrolling notwendigen Instrumente zur Verfügung.[^47]
 
 <sup>5</sup> Es ist Fachstelle und Standardisierungsorgan für die Bereiche Büroausrüstung und Raumausstattung sowie für die Publikationen des Bundes.
 
@@ -564,7 +564,7 @@ Meinungsverschiedenheiten im Bereich des BBL-Immobilienportfolios sind in gegens
 
 ###### Art. 35 In der kaufmännischen Gebäudebewirtschaftung <br>(Leistungsverrechnung)
 
-Bei Meinungsverschiedenheiten in der kaufmännischen Gebäudebewirtschaftung (Leistungsverrechnung) kommt das Eskalationsverfahren gemäss den Richtlinien und Weisungen zur Haushalt- und Rechnungsführung Bund der Eidgenössischen Finanzverwaltung[^45] zur Anwendung.
+Bei Meinungsverschiedenheiten in der kaufmännischen Gebäudebewirtschaftung (Leistungsverrechnung) kommt das Eskalationsverfahren gemäss den Richtlinien und Weisungen zur Haushalt- und Rechnungsführung Bund der Eidgenössischen Finanzverwaltung[^48] zur Anwendung.
 
 ###### Art. 36 Im Immobilienbetrieb
 
@@ -584,7 +584,7 @@ Für die Bereinigung von Meinungsverschiedenheiten im Bereich der Logistik sind 
 
 - a. für die Geschäftsprozesse Büroausrüstung und Publikationen: die Abteilungsleiterin oder der Abteilungsleiter Vertrieb;
 - b. für den Geschäftsprozess Auftragsbeschaffung: die Abteilungsleiterin oder der Abteilungsleiter Beschaffung;
-- c.[^46] für den Geschäftsprozess Auftragsproduktion: die Abteilungsleiterin oder der Abteilungsleiter Produktion.
+- c.[^49] für den Geschäftsprozess Auftragsproduktion: die Abteilungsleiterin oder der Abteilungsleiter Produktion.
 
 <sup>2</sup> Auf zweiter Stufe ist in allen Fällen die Leiterin oder der Leiter des Bereichs Logistik zuständig.
 
@@ -612,12 +612,12 @@ Vorbehalten bleiben abweichende Vermittlungs- und Schiedsverfahren bei Streitigk
 
 Das BBL erlässt Weisungen für den Bereich Logistik. Vorbehalten bleiben:
 
-- a.[^47] die Digitalisierungsverordnung vom 2. April 2025[^48];
-- b.[^49] der Informationssicherheitsverordnung vom 8. November 2023[^50].[^51]
+- a.[^50] die Digitalisierungsverordnung vom 2. April 2025[^51];
+- b.[^52] der Informationssicherheitsverordnung vom 8. November 2023[^53].[^54]
 
 ###### Art. 42 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 14. Dezember 1998[^52] über das Immobilienmanagement und die Logistik des Bundes wird aufgehoben.
+Die Verordnung vom 14. Dezember 1998[^55] über das Immobilienmanagement und die Logistik des Bundes wird aufgehoben.
 
 ###### Art. 43 Inkrafttreten
 
@@ -682,7 +682,7 @@ Legende:
 | 7. Weiterbelastung Unterbringung | quartalsweise |  |  |  | D | M | i |
 | E. Berichterstattung |  |  |  |  |  |  |  |
 | 1. Berichterstattung Stufe Gesamtportfolio <br>inkl. Kennzahlen | jährlich |  |  | i | K2 | i | D/K/E |
-| 2. Nachweis der Wert- und Funktionserhaltung <br>Art. 35*b* ETH-Gesetz vom 4. Okt. 1991[^53] | jährlich |  |  | i | K2 | i | D/K/E |
+| 2. Nachweis der Wert- und Funktionserhaltung <br>Art. 35*b* ETH-Gesetz vom 4. Okt. 1991[^56] | jährlich |  |  | i | K2 | i | D/K/E |
 | 3. Quartalsreporting Wertveränderung Investitionsrechnung/Bilanz inkl. Eventualverbindlichkeiten/<br>Rückstellungen | quartalsweise |  |  | i | K2 |  | D/K/E |
 | 4. Stand der Verpflichtungs- und der Investitionskredite (Rechnung) | halbjährlich | i |  | i | K2 | i | D/K/E |
 | 5. Jahresabschluss: Angaben für Staatsrechnung/Bilanz | jährlich |  |  | i | K2 | i | D/K/E |
@@ -785,40 +785,43 @@ Aufgaben der Vertreterin oder des Vertreters der BO in Bauprojekten (bei grösse
 [^14]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
 [^15]: SR 172.010.1
 [^16]: Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5049).
-[^17]: SR 611.01
-[^18]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2015 1).
-[^19]: www.kbob.ch > Publikationen / Empfehlungen / Musterverträge > Empfehlungen Nachhaltiges Bauen
-[^20]: Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
-[^21]: Aufgehoben durch Ziff. I der V vom 25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5023).
-[^22]: Fassung gemäss Art. 39 Abs. 2 der V vom 24. Okt. 2012 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung, in Kraft seit 1. Jan. 2013 (AS 2012 5935).
-[^23]: SR 172.056.15
-[^24]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
-[^25]: SR 611.01
-[^26]: Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
-[^27]: SR 172.010.1
-[^28]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^29]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^30]: www.accounting.admin.ch
-[^31]: SR 172.058.41
-[^32]: SR 172.220.111.3
-[^33]: Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
-[^34]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
-[^35]: Fassung gemäss Anhang Ziff. 2 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
-[^36]: Fassung gemäss Anhang Ziff. 2 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
-[^37]: Fassung gemäss Anhang Ziff. 2 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
-[^38]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^39]: SR 172.010.1
-[^40]: Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5049).
-[^41]: SR 172.010.1
-[^42]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
-[^43]: [AS 2006 5613, 2009 6149 Ziff, III 2, 2010 3175 Anhang 3 Ziff. 3, 2011 6093 Anhang Ziff. 2. AS 2012 5935 Art. 39 Abs. 1]. Siehe heute: die V vom 24. Okt. 2012 (SR 172.056.15).
-[^44]: Fassung gemäss Ziff. III 1 der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4873).
-[^45]: http://intranet.accounting.admin.ch (Intranet Bundesverwaltung)
-[^46]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
-[^47]: Fassung gemäss Anhang 2 Ziff. II 2 der Digitalisierungsverordnung vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 235).
-[^48]: SR 172.019.1
-[^49]: Fassung gemäss Anhang 2 Ziff. II 7 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
-[^50]: SR 128.1
-[^51]: Fassung gemäss Anhang Ziff. 6 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^52]: [AS 1999 1167; 2000 1227 Anhang Ziff. II 3; 2002 2047; 2003 4501 Anhang 2 Ziff. 1, 5047 Anhang Ziff. II 1; 2004 305 Anhang Ziff. II 2; 2005 481; 2006 5613 Art. 30 Abs. 2 Ziff. 2; 2007 2819, 5957 Anhang 4 Ziff. II 1]
-[^53]: SR 414.110
+[^17]: Dieser Abs. ist heute aufgehoben. Siehe seit 1. Jan. 2009 die Art. 57a–57g RVOG.
+[^18]: SR 611.01
+[^19]: Eingefügt durch Ziff. I der V vom 17. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2015 1).
+[^20]: www.kbob.ch > Publikationen / Empfehlungen / Musterverträge > Empfehlungen Nachhaltiges Bauen
+[^21]: Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
+[^22]: Aufgehoben durch Ziff. I der V vom 25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5023).
+[^23]: Fassung gemäss Art. 39 Abs. 2 der V vom 24. Okt. 2012 über die Organisation des öffentlichen Beschaffungswesens der Bundesverwaltung, in Kraft seit 1. Jan. 2013 (AS 2012 5935).
+[^24]: SR 172.056.15
+[^25]: Fassung gemäss Ziff. II der V vom 9. Sept. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 478).
+[^26]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
+[^27]: SR 611.01
+[^28]: Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
+[^29]: SR 172.010.1
+[^30]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^31]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^32]: Fassung gemäss Ziff. II der V vom 9. Sept. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 478).
+[^33]: www.accounting.admin.ch
+[^34]: SR 172.058.41
+[^35]: SR 172.220.111.3
+[^36]: Eingefügt durch Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
+[^37]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
+[^38]: Fassung gemäss Anhang Ziff. 2 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^39]: Fassung gemäss Anhang Ziff. 2 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^40]: Fassung gemäss Anhang Ziff. 2 der V vom 10. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 807).
+[^41]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^42]: SR 172.010.1
+[^43]: Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5049).
+[^44]: SR 172.010.1
+[^45]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3175).
+[^46]: [AS 2006 5613, 2009 6149 Ziff, III 2, 2010 3175 Anhang 3 Ziff. 3, 2011 6093 Anhang Ziff. 2. AS 2012 5935 Art. 39 Abs. 1]. Siehe heute: die V vom 24. Okt. 2012 (SR 172.056.15).
+[^47]: Fassung gemäss Ziff. III 1 der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4873).
+[^48]: http://intranet.accounting.admin.ch (Intranet Bundesverwaltung)
+[^49]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
+[^50]: Fassung gemäss Anhang 2 Ziff. II 2 der Digitalisierungsverordnung vom 2. April 2025, in Kraft seit 1. Mai 2025 (AS 2025 235).
+[^51]: SR 172.019.1
+[^52]: Fassung gemäss Anhang 2 Ziff. II 7 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^53]: SR 128.1
+[^54]: Fassung gemäss Anhang Ziff. 6 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^55]: [AS 1999 1167; 2000 1227 Anhang Ziff. II 3; 2002 2047; 2003 4501 Anhang 2 Ziff. 1, 5047 Anhang Ziff. II 1; 2004 305 Anhang Ziff. II 2; 2005 481; 2006 5613 Art. 30 Abs. 2 Ziff. 2; 2007 2819, 5957 Anhang 4 Ziff. II 1]
+[^56]: SR 414.110
