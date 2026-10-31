@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "723.1"
 title: "Gesetz über die Nutzung des Untergrundes"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/723.1/versions/2216/show_as_json"
+version: "2026-11-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/723.1/versions/3055/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18572"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Nutzung des Untergrundes
 
 (UNG)
 
-vom 18.11.2015 (Stand 01.01.2021)
+vom 18.11.2015 (Stand 01.11.2026)
 
 # 1. Allgemeine Bestimmungen
 
@@ -173,6 +173,16 @@ vom 18.11.2015 (Stand 01.01.2021)
 
 <sup>3</sup> Die Gemeindebehörden, welche gemäss § 10 Abs. 1 die öffentliche Auflage durchführen, sind vor dem Entscheid anzuhören. Ihre Stellungnahmen sind zu berücksichtigen, soweit keine wesentlichen Gründe dagegen sprechen.
 
+###### § 12a \* Koordination zwischen Nutzungsplänen sowie Bewilligung und Konzession
+
+<sup>1</sup> Bedarf die Errichtung, Änderung oder Erweiterung von Bauten oder Anlagen, die für die Ausübung einer bewilligungs- oder konzessionspflichtigen Nutzung erforderlich sind, neben einer Bewilligung gemäss § 12 der Änderung der Nutzungsplanung nach Planungs- und Baugesetz (PBG)[^3], können die Verfahren zeitlich koordiniert werden.
+
+<sup>2</sup> Die neuen und abgeänderten Nutzungspläne sowie das Konzessions- oder Bewilligungsgesuch sind gemeinsam öffentlich aufzulegen.
+
+<sup>3</sup> Bedarf das Vorhaben einer Bewilligung, entscheidet die Behörde gleichzeitig über das Gesuch um Genehmigung der Nutzungsplanung und das Bewilligungsgesuch. Die Bewilligung erfolgt unter dem Vorbehalt der Inkraftsetzung der Nutzungsplanung.
+
+<sup>4</sup> Bedarf das Vorhaben einer Konzession, ist der Entscheid den Parteien zusammen mit den Genehmigungs- und Rechtsmittelentscheiden über die Nutzungsplanung zu eröffnen. Die Konzession erfolgt unter dem Vorbehalt der Inkraftsetzung der Nutzungsplanung.
+
 ###### § 13 Übertragung
 
 <sup>1</sup> Bewilligungen und Konzessionen nach diesem Gesetz können nur mit Zustimmung der Vollzugsbehörde übertragen werden.
@@ -201,7 +211,7 @@ vom 18.11.2015 (Stand 01.01.2021)
 
 <sup>1</sup> Eine Konzession kann aus Gründen öffentlicher Interessen gegen volle Entschädigung widerrufen werden. Der Konzessionär kann zum Rückbau von Bauten und Anlagen verpflichtet werden.
 
-<sup>2</sup> Das Verfahren richtet sich nach dem Gesetz über die Enteignung[^3].
+<sup>2</sup> Das Verfahren richtet sich nach dem Gesetz über die Enteignung[^4].
 
 ###### § 16 Enteignungsrecht
 
@@ -217,7 +227,7 @@ vom 18.11.2015 (Stand 01.01.2021)
 
 <sup>1</sup> Die Bewilligungsinhaber oder Konzessionäre haften für Schäden, welche im Zusammenhang mit der Ausübung der an sie erteilten Bewilligungen oder Konzessionen entstehen.
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verantwortlichkeit[^4].
+<sup>2</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Verantwortlichkeit[^5].
 
 ###### § 18 Versicherung
 
@@ -313,7 +323,7 @@ vom 18.11.2015 (Stand 01.01.2021)
 
 <sup>3</sup> Anstelle einer juristischen Person oder einer Personengesellschaft sind die natürlichen Personen strafbar, die für Erstere gehandelt haben oder hätten handeln sollen. Können diese nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
 
-<sup>4</sup> Zuständigkeit und Verfahren richten sich nach der Schweizerischen Strafprozessordnung[^5].
+<sup>4</sup> Zuständigkeit und Verfahren richten sich nach der Schweizerischen Strafprozessordnung[^6].
 
 # 9. Übergangs- und Schlussbestimmungen
 
@@ -335,9 +345,11 @@ vom 18.11.2015 (Stand 01.01.2021)
 |---|---|---|---|---|
 | Erlass | 18.11.2015 | 01.04.2016 | Erstfassung | 48/2015 |
 | § 4 Abs. 1, 4. | 12.08.2020 | 01.01.2021 | geändert | 34/2020 |
+| § 12a | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
 
 [^1]: SR 210
 [^2]: Bundesgesetz über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe; SR 746.1
-[^3]: RB 710
-[^4]: RB 170.3
-[^5]: SR 312.0
+[^3]: RB 700
+[^4]: RB 710
+[^5]: RB 170.3
+[^6]: SR 312.0
