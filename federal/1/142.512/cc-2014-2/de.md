@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Verordnung vom 18. Dezember 2013 über das zentrale Visa-Informationssystem und das nationale Visumsystem (Visa-Informationssystem-Verordnung, VISV)"
 short: "VISV"
 lang: "de"
-version: "2026-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2014-2-20261001-de-xml-4.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2014-2-20261101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das zentrale Visa-Informationssystem und<br>das nationale Vi
 
 (Visa-Informationssystem-Verordnung, VISV)
 
-vom 18. Dezember 2013 (Stand am 1. Oktober 2026)
+vom 18. Dezember 2013 (Stand am 1. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -154,24 +154,25 @@ Die folgenden Behörden haben zur Erfüllung der ihnen übertragenen Aufgaben on
     - – zur Prüfung der Eignung einer Person für ein Zeugenschutzprogramm und zur Durchführung von Gefährdungsanalysen,
   - 5. der Dienst Ausweisschriften und Nachforschungen nach vermissten Personen: zu Nachforschungen im Zusammenhang mit dem Aufenthalt dieser Personen,
   - 6. die für die Führung des automatisierten Fingerabdruck-Identifikationssystems (AFIS) zuständige Dienststelle: zur Personenidentifikation nach Artikel 102 Absatz 1 AIG,
-  - 7. der zuständige Dienst bei der Meldestelle Geldwäscherei: zur Identifikation von Personen und zur Feststellung ihres Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der Meldestelle im Kampf gegen Geldwäscherei und deren Vortaten, organisiertes Verbrechen und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 1997[^28];
-- g.[^29] die kantonalen und kommunalen Migrationsbehörden sowie die kantonalen und kommunalen Polizeibehörden: zur Erfüllung ihrer Aufgaben im Ausländerbereich;
+  - 7. der zuständige Dienst bei der Meldestelle Geldwäscherei: zur Identifikation von Personen und zur Feststellung ihres Aufenthaltsstatus im Zusammenhang mit der gesetzlichen Aufgabe der Meldestelle im Kampf gegen Geldwäscherei und deren Vortaten, organisiertes Verbrechen und Terrorismusfinanzierung nach Artikel 23 des Geldwäschereigesetzes vom 10. Oktober 1997[^28],
+  - 8.[^29] die nationale Stelle für die Bearbeitung von Flugpassagierdaten: zur Abklärung der Identität der Flugpassagierin oder des Flugpassagiers (Art. 6 Abs. 3 Bst. b Ziff. 2 Flugpassagierdatengesetz vom 21. März 2025[^30]);
+- g.[^31] die kantonalen und kommunalen Migrationsbehörden sowie die kantonalen und kommunalen Polizeibehörden: zur Erfüllung ihrer Aufgaben im Ausländerbereich;
 - h. die Zivilstandsämter und ihre Aufsichtsbehörden sowie das Eidgenössische Amt für Zivilstandswesen: zur Prüfung der Rechtmässigkeit des Aufenthalts in der Schweiz von Verlobten ohne schweizerische Staatsbürgerschaft sowie zur Mitteilung der Identität von Verlobten, die keinen Nachweis für die Rechtmässigkeit ihres Aufenthalts erbracht haben, an die zuständige Behörde;
 - i.
   beim Bundesamt für Justiz:
-  - 1. der Direktionsbereich Internationale Rechtshilfe: zur Erfüllung seiner Aufgaben im Zusammenhang mit Verfahren der internationalen Rechtshilfe nach dem Rechtshilfegesetz vom 20. März 1981[^30],
-  - 2. der Direktionsbereich Privatrecht: zur Erfüllung seiner Aufgaben im Zusammenhang mit Verfahren nach dem Bundesgesetz vom 21. Dezember 2007[^31] über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen;
-- j. der Nachrichtendienst des Bundes: zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach dem Bundesgesetz vom 21. März 1997[^32] über Massnahmen zur Wahrung der inneren Sicherheit;
+  - 1. der Direktionsbereich Internationale Rechtshilfe: zur Erfüllung seiner Aufgaben im Zusammenhang mit Verfahren der internationalen Rechtshilfe nach dem Rechtshilfegesetz vom 20. März 1981[^32],
+  - 2. der Direktionsbereich Privatrecht: zur Erfüllung seiner Aufgaben im Zusammenhang mit Verfahren nach dem Bundesgesetz vom 21. Dezember 2007[^33] über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen;
+- j. der Nachrichtendienst des Bundes: zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach dem Bundesgesetz vom 21. März 1997[^34] über Massnahmen zur Wahrung der inneren Sicherheit;
 - k. das Bundesverwaltungsgericht: für die Instruktion von Beschwerden nach dem AIG;
 - l.
   die Eidgenössische Steuerverwaltung: zur Erfüllung ihrer Aufgaben im Zusammenhang mit:
   - 1. der Erhebung der Mehrwertsteuer auf den im Inland von steuerpflichtigen Personen gegen Entgelt erbrachten Leistungen (Inlandsteuer) und auf dem Bezug von Leistungen von Unternehmen mit Sitz im Ausland durch Empfängerinnen und Empfänger im Inland (Bezugsteuer) sowie bei der Erhebung der Verrechnungssteuer,
   - 2. der Durchführung von Strafverfahren und von Amts- oder Rechtshilfeverfahren;
-- m.[^33]
-  das Bundesamt für Zoll und Grenzsicherheit[^34]:
+- m.[^35]
+  das Bundesamt für Zoll und Grenzsicherheit[^36]:
   - 1. zur Erfüllung ihrer Aufgaben bei der Erhebung der Mehrwertsteuer auf der Einfuhr von Gegenständen (Einfuhrsteuer),
   - 2. zur Personenidentifikation im Zusammenhang mit der Zollfahndung;
-- n.[^35] …
+- n.[^37] …
 
 <sup>2</sup> Die Zugangsberechtigungen sind in Anhang 2 geregelt.
 
@@ -190,22 +191,22 @@ Die folgenden Behörden können zur Erfüllung der ihnen übertragenen Aufgaben 
   - 1. die Abteilung Einreise und die Abteilung Zulassung Aufenthalt: zur Erfüllung ihrer Aufgaben im Visumbereich,
   - 2. die Dublin-Sektionen sowie die mit der Prüfung der Asylgesuche beauftragten Mitarbeiterinnen und Mitarbeiter der Empfangs- und Verfahrenszentren: zur Bestimmung des für die Prüfung eines Asylgesuchs zuständigen Dublin-Staates,
   - 3. der Direktionsbereich Asyl: zur Prüfung von Asylgesuchen, über die die Schweiz entscheiden muss,
-  - 4. der Statistikdienst: zur Erstellung von Visastatistiken nach Artikel 17 der EU-VIS-Verordnung[^36],
-  - 5.[^37] die Abteilung Identifikation und Sicherheitsprüfung: zur Erfüllung der Aufgaben im Rahmen der Überprüfung nach der Verordnung (EU) 2024/1356[^38],
-  - 6.[^39] der Direktionsbereich Bundesasylzentren: zur Erfüllung der Aufgaben im Rahmen der Überprüfung nach der Verordnung (EU) 2024/1356,
-  - 7.[^40] die nationale ETIAS-Stelle: zur Erfüllung der ihr übertragenen Aufgaben nach Artikel 108*c* Absatz 1 AIG;
+  - 4. der Statistikdienst: zur Erstellung von Visastatistiken nach Artikel 17 der EU-VIS-Verordnung[^38],
+  - 5.[^39] die Abteilung Identifikation und Sicherheitsprüfung: zur Erfüllung der Aufgaben im Rahmen der Überprüfung nach der Verordnung (EU) 2024/1356[^40],
+  - 6.[^41] der Direktionsbereich Bundesasylzentren: zur Erfüllung der Aufgaben im Rahmen der Überprüfung nach der Verordnung (EU) 2024/1356,
+  - 7.[^42] die nationale ETIAS-Stelle: zur Erfüllung der ihr übertragenen Aufgaben nach Artikel 108*c* Absatz 1 AIG;
 - b. die Grenzposten der kantonalen Polizeibehörden und das Grenzwachtkorps: zur Ausstellung von Ausnahmevisa;
 - c. die schweizerischen Vertretungen im Ausland und die Mission der Schweiz bei der UNO in Genf: zur Prüfung von Visumgesuchen;
 - d. das Staatssekretariat, die Konsularische Direktion und die Politische Direktion des EDA: zur Prüfung der Visumgesuche im Zuständigkeitsbereich des EDA;
 - e.
-  das Grenzwachtkorps und die zuständigen kantonalen und kommunalen Polizeibehörden:[^41]
+  das Grenzwachtkorps und die zuständigen kantonalen und kommunalen Polizeibehörden:[^43]
   - 1. zur Durchführung von Kontrollen an den Aussengrenzen des Schengen-Raums und im Hoheitsgebiet der Schweiz,
   - 2. zur Überprüfung der Identität von Visuminhaberinnen oder Visuminhabern, zur Prüfung der Echtheit von Visa oder zur Prüfung, ob die Voraussetzungen für eine Einreise in das Hoheitsgebiet der Schweiz oder für den dortigen Aufenthalt erfüllt sind,
   - 3. zur Identifikation von Personen ohne Visum, welche die Voraussetzungen für die Einreise in das Hoheitsgebiet der Schweiz oder für den dortigen Aufenthalt nicht oder nicht mehr erfüllen;
 - f. die kantonalen Migrationsbehörden und die Gemeinden, auf welche die entsprechenden Kompetenzen durch die Kantone übertragen wurden: zur Erfüllung der Aufgaben im Visumbereich;
-- g.[^42] die kantonalen Polizeibehörden, das Bundesamt für Zoll und Grenzsicherheit sowie die kantonalen Migrationsbehörden: zur Erfüllung der Aufgaben im Rahmen der Überprüfung nach der Verordnung (EU) 2024/1356.
+- g.[^44] die kantonalen Polizeibehörden, das Bundesamt für Zoll und Grenzsicherheit sowie die kantonalen Migrationsbehörden: zur Erfüllung der Aufgaben im Rahmen der Überprüfung nach der Verordnung (EU) 2024/1356.
 
-<sup>2</sup> Die Einsatz- und Alarmzentrale fedpol (EAZ fedpol[^43]) kann als zentrale Zugangsstelle online Daten des C-VIS abfragen (Art. 20).
+<sup>2</sup> Die Einsatz- und Alarmzentrale fedpol (EAZ fedpol[^45]) kann als zentrale Zugangsstelle online Daten des C-VIS abfragen (Art. 20).
 
 <sup>3</sup> Die Abfrageberechtigungen sind in Anhang 3 geregelt.
 
@@ -215,7 +216,7 @@ Die folgenden Behörden können zur Erfüllung der ihnen übertragenen Aufgaben 
 
 <sup>1</sup>
 
-Die Abfrage des C-VIS zur Prüfung von Visumgesuchen und für Visumentscheide erfolgt nach Artikel 15 Absatz 2 der EU-VIS-Verordnung[^44] anhand eines oder mehrerer der folgenden Daten:
+Die Abfrage des C-VIS zur Prüfung von Visumgesuchen und für Visumentscheide erfolgt nach Artikel 15 Absatz 2 der EU-VIS-Verordnung[^46] anhand eines oder mehrerer der folgenden Daten:
 
 - a. Gesuchsnummer;
 - b. Vorname, Nachname, Geburtsname (früherer Nachname), Geschlecht sowie Datum, Ort und Land der Geburt;
@@ -228,7 +229,7 @@ Die Abfrage des C-VIS zur Prüfung von Visumgesuchen und für Visumentscheide er
 
 ###### Art. 13 Abfrage bei Kontrollen an den Schengen-Aussengrenzen oder auf dem Hoheitsgebiet der Schweiz
 
-<sup>1</sup> Die Abfrage des C-VIS bei Kontrollen an den Übergangsstellen der Aussengrenzen des Schengen-Raums zur Überprüfung der Identität der Visuminhaberin oder des Visuminhabers oder der Echtheit des Visums oder zur Prüfung, ob die Voraussetzungen für eine Einreise in den Schengen-Raum erfüllt sind, erfolgt nach Artikel 18 Absatz 1 der EU-VIS-Verordnung[^45] anhand der Nummer der Visumvignette und der Fingerabdrücke der Visuminhaberin oder des Visuminhabers.
+<sup>1</sup> Die Abfrage des C-VIS bei Kontrollen an den Übergangsstellen der Aussengrenzen des Schengen-Raums zur Überprüfung der Identität der Visuminhaberin oder des Visuminhabers oder der Echtheit des Visums oder zur Prüfung, ob die Voraussetzungen für eine Einreise in den Schengen-Raum erfüllt sind, erfolgt nach Artikel 18 Absatz 1 der EU-VIS-Verordnung[^47] anhand der Nummer der Visumvignette und der Fingerabdrücke der Visuminhaberin oder des Visuminhabers.
 
 <sup>2</sup> Ergibt die Suche einen Treffer, so kann die Behörde nach Artikel 18 Absatz 4 der EU-VIS-Verordnung die Daten der Kategorien I, II und V–VII nach Anhang 3 abfragen.
 
@@ -240,7 +241,7 @@ Die Abfrage des C-VIS zur Prüfung von Visumgesuchen und für Visumentscheide er
 
 <sup>1</sup>
 
-Eine Abfrage im C-VIS ausschliesslich anhand der Fingerabdrücke kann nach Artikel 20 Absatz 1 der EU-VIS-Verordnung[^46] durchgeführt werden, wenn:
+Eine Abfrage im C-VIS ausschliesslich anhand der Fingerabdrücke kann nach Artikel 20 Absatz 1 der EU-VIS-Verordnung[^48] durchgeführt werden, wenn:
 
 - a. die Überprüfung einer Visuminhaberin oder eines Visuminhabers nach Artikel 13 nicht erfolgreich war;
 - b. Zweifel an der Identität der Visuminhaberin oder des Visuminhabers oder an der Echtheit des Visums oder des Reisedokuments bestehen;
@@ -259,11 +260,11 @@ Ist die Abfrage anhand der Fingerabdrücke nicht erfolgreich oder können diese 
 
 ###### Art. 15 Abfrage zur Bestimmung des zuständigen Dublin-Staates
 
-<sup>1</sup> Die Abfrage des C-VIS zur Bestimmung des nach den Artikeln 12 und 34 der Verordnung (EU) Nr. 604/2013[^47] (EU-Dublin-Verordnung) zuständigen Dublin-Staates erfolgt anhand der Fingerabdrücke der asylsuchenden Person.
+<sup>1</sup> Die Abfrage des C-VIS zur Bestimmung des nach den Artikeln 12 und 34 der Verordnung (EU) Nr. 604/2013[^49] (EU-Dublin-Verordnung) zuständigen Dublin-Staates erfolgt anhand der Fingerabdrücke der asylsuchenden Person.
 
 <sup>2</sup> Ist die Abfrage anhand der Fingerabdrücke nicht erfolgreich oder können diese nicht genutzt werden, so kann die Abfrage gemäss dem Verfahren nach Artikel 14 Absätze 2 und 3 durchgeführt werden.
 
-<sup>3</sup> Ergibt die Suche einen Treffer und wurde ein Visum erteilt oder verlängert, das nicht mehr als sechs Monate vor dem Datum der Einreichung des Asylgesuchs abgelaufen ist, so können nach Artikel 21 Absatz 2 der EU-VIS-Verordnung[^48] die Daten der Kategorien I, II, VI und VII nach Anhang 3 abgefragt werden.
+<sup>3</sup> Ergibt die Suche einen Treffer und wurde ein Visum erteilt oder verlängert, das nicht mehr als sechs Monate vor dem Datum der Einreichung des Asylgesuchs abgelaufen ist, so können nach Artikel 21 Absatz 2 der EU-VIS-Verordnung[^50] die Daten der Kategorien I, II, VI und VII nach Anhang 3 abgefragt werden.
 
 <sup>4</sup> Es können ausschliesslich Gesuche abgefragt werden, die aufgrund der Zugehörigkeit der Gesuchstellerinnen und Gesuchsteller zur gleichen Familie verknüpft wurden.
 
@@ -273,7 +274,7 @@ Ist die Abfrage anhand der Fingerabdrücke nicht erfolgreich oder können diese 
 
 <sup>2</sup> Ist die Abfrage anhand der Fingerabdrücke nicht erfolgreich oder können diese nicht genutzt werden, so kann eine Abfrage gemäss dem Verfahren nach Artikel 14 Absätze 2 und 3 durchgeführt werden.
 
-<sup>3</sup> Ergibt die Abfrage einen Treffer und wurde ein Visum erteilt, so können nach Artikel 22 Absatz 2 der EU-VIS-Verordnung[^49] die Daten der Kategorien I, II und V–VII nach Anhang 3 abgefragt werden.
+<sup>3</sup> Ergibt die Abfrage einen Treffer und wurde ein Visum erteilt, so können nach Artikel 22 Absatz 2 der EU-VIS-Verordnung[^51] die Daten der Kategorien I, II und V–VII nach Anhang 3 abgefragt werden.
 
 <sup>4</sup> Es können ausschliesslich Gesuche abgefragt werden, die aufgrund der Zugehörigkeit der Gesuchstellerinnen und Gesuchsteller zur gleichen Familie verknüpft wurden, sowie die verschiedenen verknüpften Gesuchsdatensätze der gleichen Gesuchstellerin oder des gleichen Gesuchstellers.
 
@@ -281,7 +282,7 @@ Ist die Abfrage anhand der Fingerabdrücke nicht erfolgreich oder können diese 
 
 ###### Art. 17 Bundesbehörden, die Daten beantragen können
 
-Folgende Stellen des Bundes nach Artikel 109*a* Absatz 3 Buchstaben a–c und e AIG können zur Verhütung, Aufdeckung oder Ermittlung terroristischer oder sonstiger schwerer Straftaten im Rahmen ihrer gesetzlichen Aufgaben bei der EAZ fedpol Daten des C-VIS beantragen:[^50]
+Folgende Stellen des Bundes nach Artikel 109*a* Absatz 3 Buchstaben a–c und e AIG können zur Verhütung, Aufdeckung oder Ermittlung terroristischer oder sonstiger schwerer Straftaten im Rahmen ihrer gesetzlichen Aufgaben bei der EAZ fedpol Daten des C-VIS beantragen:[^52]
 
 - a.
   bei fedpol:
@@ -297,11 +298,11 @@ Folgende Stellen des Bundes nach Artikel 109*a* Absatz 3 Buchstaben a–c und e 
   - 5. die Steuerung Extremismusabwehr,
   - 6. die Steuerung Nonproliferation,
   - 7. der Bereich Ausländerdienst;
-- c.[^51]
+- c.[^53]
   bei der Bundesanwaltschaft:
-  - 1.[^52] der Bereich Urteilsvollzug: für den Vollzug der Entscheide der Strafbehörden des Bundes, wenn nicht die Kantone zuständig sind, namentlich in Anwendung von Artikel 82 Absatz 1 der Verordnung vom 24. Oktober 2007[^53] über Zulassung, Aufenthalt und Erwerbstätigkeit,
-  - 2. die verfahrensführenden Abteilungen Staatsschutz und kriminelle Organisationen, Wirtschaftskriminalität, Rechtshilfe, Terrorismus, Völkerstrafrecht und Cyberkriminalität in Bern und in den Zweigstellen in Lausanne, Lugano und Zürich: für die Ermittlung und Anklageerhebung bei Straftaten, die nach den Artikeln 23 und 24 der Strafprozessordnung[^54] oder besonderen Bundesgesetzen der Bundesgerichtsbarkeit unterstehen;
-- d.[^55] beim Bundesamt für Zoll und Grenzsicherheit: die für die Strafverfolgung zuständigen Mitarbeitenden.
+  - 1.[^54] der Bereich Urteilsvollzug: für den Vollzug der Entscheide der Strafbehörden des Bundes, wenn nicht die Kantone zuständig sind, namentlich in Anwendung von Artikel 82 Absatz 1 der Verordnung vom 24. Oktober 2007[^55] über Zulassung, Aufenthalt und Erwerbstätigkeit,
+  - 2. die verfahrensführenden Abteilungen Staatsschutz und kriminelle Organisationen, Wirtschaftskriminalität, Rechtshilfe, Terrorismus, Völkerstrafrecht und Cyberkriminalität in Bern und in den Zweigstellen in Lausanne, Lugano und Zürich: für die Ermittlung und Anklageerhebung bei Straftaten, die nach den Artikeln 23 und 24 der Strafprozessordnung[^56] oder besonderen Bundesgesetzen der Bundesgerichtsbarkeit unterstehen;
+- d.[^57] beim Bundesamt für Zoll und Grenzsicherheit: die für die Strafverfolgung zuständigen Mitarbeitenden.
 
 ###### Art. 18 Kantonale und kommunale Behörden, die Daten beantragen können
 
@@ -313,13 +314,13 @@ Die folgenden kantonalen und kommunalen Behörden können im Sinne von Artikel 1
 
 ###### Art. 19 Verfahren für den Erhalt der Daten
 
-<sup>1</sup> Die Behörden nach den Artikeln 17 und 18 reichen bei der EAZ fedpol in Papierform oder elektronisch ein begründetes Gesuch um Zugang zu den Daten des C‑VIS und das Resultat der Abfrage des CIR ein.[^56]
+<sup>1</sup> Die Behörden nach den Artikeln 17 und 18 reichen bei der EAZ fedpol in Papierform oder elektronisch ein begründetes Gesuch um Zugang zu den Daten des C‑VIS und das Resultat der Abfrage des CIR ein.[^58]
 
 <sup>2</sup> In dringenden Ausnahmefällen kann eine Behörde ein Gesuch auch mündlich stellen. Die EAZ fedpol bearbeitet das Gesuch unverzüglich und überprüft nachträglich, ob die Voraussetzungen nach Artikel 20 erfüllt waren und ob es sich tatsächlich um einen dringenden Ausnahmefall handelte. Die nachträgliche Überprüfung ist unverzüglich nach der Bearbeitung des Gesuchs durchzuführen.
 
 <sup>3</sup> Fedpol legt in einem Bearbeitungsreglement die Modalitäten des Verfahrens fest.
 
-###### Art. 20[^57] Voraussetzungen für den Erhalt der Daten
+###### Art. 20[^59] Voraussetzungen für den Erhalt der Daten
 
 Die EAZ fedpol überprüft, ob:
 
@@ -329,13 +330,13 @@ Die EAZ fedpol überprüft, ob:
 
 ###### Art. 21 Abfrage und Übermittlung der Daten
 
-<sup>1</sup> Sind die Voraussetzungen nach Artikel 20 erfüllt, so fragt die EAZ fedpol die Daten des C-VIS ab. Die Abfrage darf ausschliesslich anhand der in Artikel 5 Absatz 2 des Beschlusses 2008/633/JI[^58] (EU-VIS-Beschluss) festgelegten Daten und gemäss den in Anhang 3 festgelegten Abfrageberechtigungen durchgeführt werden.
+<sup>1</sup> Sind die Voraussetzungen nach Artikel 20 erfüllt, so fragt die EAZ fedpol die Daten des C-VIS ab. Die Abfrage darf ausschliesslich anhand der in Artikel 5 Absatz 2 des Beschlusses 2008/633/JI[^60] (EU-VIS-Beschluss) festgelegten Daten und gemäss den in Anhang 3 festgelegten Abfrageberechtigungen durchgeführt werden.
 
 <sup>2</sup> Ergibt die Abfrage einen Treffer, so übermittelt die EAZ fedpol die in Artikel 5 Absatz 3 des EU-VIS-Beschlusses genannten Daten der Behörde auf gesichertem Weg.
 
 ###### Art. 22 Informationsaustausch mit den EU-Mitgliedstaaten, für welche die EU-VIS-Verordnung nicht in Kraft ist
 
-<sup>1</sup> Die EU-Mitgliedstaaten, für welche die EU-VIS-Verordnung[^59] nicht in Kraft ist, können Gesuche um Erhalt von Daten des C-VIS entweder direkt über die sicheren, für den kriminalpolizeilichen Schriftverkehr bestimmten Verbindungen an die EAZ fedpol oder an die anderen Behörden nach den Artikeln 17 und 18 richten.
+<sup>1</sup> Die EU-Mitgliedstaaten, für welche die EU-VIS-Verordnung[^61] nicht in Kraft ist, können Gesuche um Erhalt von Daten des C-VIS entweder direkt über die sicheren, für den kriminalpolizeilichen Schriftverkehr bestimmten Verbindungen an die EAZ fedpol oder an die anderen Behörden nach den Artikeln 17 und 18 richten.
 
 <sup>2</sup> Die EAZ fedpol überprüft die Gesuche und beantwortet sie direkt.
 
@@ -345,25 +346,25 @@ Die EAZ fedpol überprüft, ob:
 
 # 4. Kapitel: Abfrage anderer Datenbanken und VIS-Mail
 
-###### Art. 23[^60] Abfrage anderer Datenbanken
+###### Art. 23[^62] Abfrage anderer Datenbanken
 
 Sofern die Benutzerin oder der Benutzer die Berechtigung dazu hat, findet bei der Einreichung eines Visumgesuchs im ORBIS automatisch eine Abfrage in den folgenden Datenbanken statt:
 
-- a. im Zentralen Migrationsinformationssystem (ZEMIS) nach der ZEMIS-Verordnung vom 12. April 2006[^61];
-- b. im RIPOL nach der RIPOL-Verordnung vom 26. Oktober 2016[^62];
-- c. im Schengener Informationssystem (SIS) nach der N-SIS-Verordnung vom 8. März 2013[^63];
-- d. in der Interpol-Datenbank Automated Search Facility (ASF-Interpol) nach der Interpol-Verordnung vom 21. Juni 2013[^64];
-- e. im Einreise- und Ausreisesystem nach der Verordnung vom 10. November 2021[^65] über das Einreise- und Ausreisesystem.
+- a. im Zentralen Migrationsinformationssystem (ZEMIS) nach der ZEMIS-Verordnung vom 12. April 2006[^63];
+- b. im RIPOL nach der RIPOL-Verordnung vom 26. Oktober 2016[^64];
+- c. im Schengener Informationssystem (SIS) nach der N-SIS-Verordnung vom 8. März 2013[^65];
+- d. in der Interpol-Datenbank Automated Search Facility (ASF-Interpol) nach der Interpol-Verordnung vom 21. Juni 2013[^66];
+- e. im Einreise- und Ausreisesystem nach der Verordnung vom 10. November 2021[^67] über das Einreise- und Ausreisesystem.
 
 ###### Art. 24 VIS-Mail
 
 Die Visumbehörden des Bundes und der Kantone sowie die Gemeindebehörden, auf welche die entsprechenden Kompetenzen übertragen wurden, verwenden VIS-Mail zur Übermittlung folgender Arten von Informationen:
 
-- a. Mitteilungen im Rahmen der konsularischen Zusammenarbeit im Zusammenhang mit einem Visumgesuch oder Mitteilungen betreffend Ersuchen zur Übermittlung von Unterlagen im Zusammenhang mit dem Visumgesuch oder von Kopien dieser Unterlagen in elektronischer Form nach Artikel 16 Absatz 3 der EU-VIS-Verordnung[^66];
+- a. Mitteilungen im Rahmen der konsularischen Zusammenarbeit im Zusammenhang mit einem Visumgesuch oder Mitteilungen betreffend Ersuchen zur Übermittlung von Unterlagen im Zusammenhang mit dem Visumgesuch oder von Kopien dieser Unterlagen in elektronischer Form nach Artikel 16 Absatz 3 der EU-VIS-Verordnung[^68];
 - b. Mitteilungen zu unrichtigen Daten im C-VIS nach Artikel 24 Absatz 2 der EU-VIS-Verordnung;
 - c. Mitteilung nach Artikel 25 Absatz 2 der EU-VIS-Verordnung, dass eine Gesuchstellerin oder ein Gesuchsteller das Bürgerrecht eines Schengen-Staates erworben hat;
-- d.[^67] Konsultationsersuchen und Antworten bezüglich der vorherigen Konsultation der zentralen Visumbehörden nach Artikel 22 Absatz 1 des Visakodex[^68] und Artikel 16 Absatz 2 der EU-VIS-Verordnung;
-- e.[^69] Informationen über Visa, die von den Konsulaten gemäss Artikel 31 Absatz 1 des Visakodex und Artikel 16 Absatz 3 der EU-VIS-Verordnung an Staatsangehörige bestimmter Herkunftsstaaten oder an bestimmte Gruppen von Staatsangehörigen erteilt werden.
+- d.[^69] Konsultationsersuchen und Antworten bezüglich der vorherigen Konsultation der zentralen Visumbehörden nach Artikel 22 Absatz 1 des Visakodex[^70] und Artikel 16 Absatz 2 der EU-VIS-Verordnung;
+- e.[^71] Informationen über Visa, die von den Konsulaten gemäss Artikel 31 Absatz 1 des Visakodex und Artikel 16 Absatz 3 der EU-VIS-Verordnung an Staatsangehörige bestimmter Herkunftsstaaten oder an bestimmte Gruppen von Staatsangehörigen erteilt werden.
 
 # 5. Kapitel: Datenschutz, Datensicherheit und Aufsicht
 
@@ -407,9 +408,9 @@ Erwirbt eine Person das Schweizer Bürgerrecht, so:
 
 ###### Art. 29 Speicherung der Daten aus dem C-VIS
 
-<sup>1</sup> Daten des C-VIS dürfen nach Artikel 30 der EU-VIS-Verordnung[^70] im ZEMIS, im ORBIS, im Informationssystem RUMACA des Grenzwachtkorps oder in entsprechenden Informationssystemen der kantonalen und kommunalen Polizeibehörden gespeichert werden, wenn die Speicherung im Einzelfall erforderlich ist und solange der betreffende Fall bearbeitet wird.[^71]
+<sup>1</sup> Daten des C-VIS dürfen nach Artikel 30 der EU-VIS-Verordnung[^72] im ZEMIS, im ORBIS, im Informationssystem RUMACA des Grenzwachtkorps oder in entsprechenden Informationssystemen der kantonalen und kommunalen Polizeibehörden gespeichert werden, wenn die Speicherung im Einzelfall erforderlich ist und solange der betreffende Fall bearbeitet wird.[^73]
 
-<sup>2</sup> Die Behörden nach den Artikeln 17 und 18 müssen die von der EAZ fedpol erhaltenen Daten unverzüglich vernichten, ausser wenn sich diese für die Zwecke des EU-VIS-Beschlusses[^72] als erforderlich erweisen. Sie müssen die Daten vernichten, sobald diese nicht mehr erforderlich sind.
+<sup>2</sup> Die Behörden nach den Artikeln 17 und 18 müssen die von der EAZ fedpol erhaltenen Daten unverzüglich vernichten, ausser wenn sich diese für die Zwecke des EU-VIS-Beschlusses[^74] als erforderlich erweisen. Sie müssen die Daten vernichten, sobald diese nicht mehr erforderlich sind.
 
 <sup>3</sup> Jede Verwendung von Daten, die den Absätzen 1 und 2 widerspricht, gilt als Missbrauch im Sinne von Artikel 120*d* AIG.
 
@@ -419,7 +420,7 @@ Erwirbt eine Person das Schweizer Bürgerrecht, so:
 
 <sup>2</sup>
 
-Folgende Daten des C-VIS über eine Person dürfen Drittstaaten oder internationalen Organisationen nach dem Anhang der EU-VIS-Verordnung[^73] im Einzelfall zum Nachweis der Identität einer oder eines Drittstaatsangehörigen, auch zum Zweck der Rückführung, bekanntgegeben werden, wenn die Bedingungen nach Artikel 31 der EU-VIS-Verordnung erfüllt sind:
+Folgende Daten des C-VIS über eine Person dürfen Drittstaaten oder internationalen Organisationen nach dem Anhang der EU-VIS-Verordnung[^75] im Einzelfall zum Nachweis der Identität einer oder eines Drittstaatsangehörigen, auch zum Zweck der Rückführung, bekanntgegeben werden, wenn die Bedingungen nach Artikel 31 der EU-VIS-Verordnung erfüllt sind:
 
 - a. Vorname, Nachname, Geburtsname, Geschlecht sowie Datum, Ort und Land der Geburt;
 - b. derzeitige Staatsangehörigkeit und Staatsangehörigkeit bei der Geburt;
@@ -433,7 +434,7 @@ Folgende Daten des C-VIS über eine Person dürfen Drittstaaten oder internation
 
 ###### Art. 31 Recht auf Auskunft oder auf Berichtigung oder Löschung der Daten
 
-<sup>1</sup> Macht eine Person ihr Recht auf Auskunft von Daten im ORBIS oder im C-VIS geltend, so muss sie in der Form nach Artikel 16 der Datenschutzverordnung vom 31. August 2022[^74] (DSV) ein Gesuch beim SEM einreichen. Die Geltendmachung weiterer Ansprüche durch die betroffene Person richtet sich nach Artikel 41 des Datenschutzgesetzes vom 25. September 2020[^75].[^76]
+<sup>1</sup> Macht eine Person ihr Recht auf Auskunft von Daten im ORBIS oder im C-VIS geltend, so muss sie in der Form nach Artikel 16 der Datenschutzverordnung vom 31. August 2022[^76] (DSV) ein Gesuch beim SEM einreichen. Die Geltendmachung weiterer Ansprüche durch die betroffene Person richtet sich nach Artikel 41 des Datenschutzgesetzes vom 25. September 2020[^77].[^78]
 
 <sup>2</sup> Das SEM bearbeitet Auskunftsgesuche im Einvernehmen mit der Behörde, die die Daten im ORBIS erfasst hat, oder mit dem Staat, der die Daten ans C-VIS übermittelt hat.
 
@@ -449,11 +450,11 @@ Folgende Daten des C-VIS über eine Person dürfen Drittstaaten oder internation
 
 <sup>1</sup>
 
-Bei der Beschaffung von Personendaten der gesuchstellenden Person, einschliesslich biometrischer Daten, wird diese schriftlich informiert:[^77]
+Bei der Beschaffung von Personendaten der gesuchstellenden Person, einschliesslich biometrischer Daten, wird diese schriftlich informiert:[^79]
 
-- a.[^78] über die Identität und die Kontaktdaten des Verantwortlichen;
+- a.[^80] über die Identität und die Kontaktdaten des Verantwortlichen;
 - b. über den Zweck der Bearbeitung der Daten im ORBIS und im C-VIS;
-- c.[^79] über die Empfängerinnen und Empfänger oder die Kategorien von Empfängerinnen und Empfängern, denen Personendaten bekanntgegeben werden;
+- c.[^81] über die Empfängerinnen und Empfänger oder die Kategorien von Empfängerinnen und Empfängern, denen Personendaten bekanntgegeben werden;
 - d. über die Dauer der Speicherung der Daten im ORBIS und im C-VIS;
 - e. darüber, dass die Erfassung der Daten für die Prüfung des Gesuchs vorgeschrieben ist;
 - f. über das Bestehen des Auskunfts-, des Berichtigungs- und des Löschungsrechts, die Verfahren zur Geltendmachung dieser Rechte und die Kontaktinformationen des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB).
@@ -462,17 +463,17 @@ Bei der Beschaffung von Personendaten der gesuchstellenden Person, einschliessli
 
 ###### Art. 33 Haftung
 
-Die Haftung für Schäden im Zusammenhang mit dem Betrieb des ORBIS richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^80], insbesondere nach dessen Artikeln 19*a*–19*c*, die sinngemäss anwendbar sind.
+Die Haftung für Schäden im Zusammenhang mit dem Betrieb des ORBIS richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^82], insbesondere nach dessen Artikeln 19*a*–19*c*, die sinngemäss anwendbar sind.
 
 ## 3. Abschnitt: Datensicherheit, Datenschutzberatung und Aufsicht über die Datenbearbeitung
 
 ###### Art. 34 Datensicherheit
 
-Die Datensicherheit richtet sich nach Artikel 32 der EU-VIS-Verordnung[^81] und nach:[^82]
+Die Datensicherheit richtet sich nach Artikel 32 der EU-VIS-Verordnung[^83] und nach:[^84]
 
-- a.[^83] der DSV[^84];
-- b.[^85] der Informationssicherheitsverordnung vom 8. November 2023[^86];
-- c.[^87] …
+- a.[^85] der DSV[^86];
+- b.[^87] der Informationssicherheitsverordnung vom 8. November 2023[^88];
+- c.[^89] …
 
 ###### Art. 35 Statistiken
 
@@ -488,7 +489,7 @@ Die Datensicherheit richtet sich nach Artikel 32 der EU-VIS-Verordnung[^81] und 
 
 ###### Art. 36 Datenschutzberatung
 
-<sup>1</sup> Die Datenschutzberaterin oder der Datenschutzberater des EJPD unterstützt die Einhaltung der Datenschutzvorschriften. Sie oder er koordiniert mit den beteiligten Bundesämtern die Erfüllung der Aufgaben nach Absatz 2.[^88]
+<sup>1</sup> Die Datenschutzberaterin oder der Datenschutzberater des EJPD unterstützt die Einhaltung der Datenschutzvorschriften. Sie oder er koordiniert mit den beteiligten Bundesämtern die Erfüllung der Aufgaben nach Absatz 2.[^90]
 
 <sup>2</sup>
 
@@ -506,13 +507,13 @@ Die Datenschutzberaterinnen und Datenschutzberater der beteiligten Bundesämter 
 
 <sup>2</sup> Der EDÖB arbeitet bei der Wahrnehmung seiner Aufgaben mit dem Europäischen Datenschutzbeauftragten zusammen; für diesen ist er nationale Ansprechstelle.
 
-<sup>3</sup> Er ist die nationale Behörde nach Artikel 41 Absatz 1 der EU-VIS-Verordnung[^89] und den Artikeln 8 Absatz 5 und 11 des EU-VIS-Beschlusses[^90]. Er ist für die Wahrnehmung der in diesen Artikeln festgelegten Aufgaben verantwortlich.
+<sup>3</sup> Er ist die nationale Behörde nach Artikel 41 Absatz 1 der EU-VIS-Verordnung[^91] und den Artikeln 8 Absatz 5 und 11 des EU-VIS-Beschlusses[^92]. Er ist für die Wahrnehmung der in diesen Artikeln festgelegten Aufgaben verantwortlich.
 
 # 6. Kapitel: Schlussbestimmungen
 
 ###### Art. 38 Aufhebung eines anderen Erlasses
 
-Die Visa-Informationssystem-Verordnung vom 6. Juli 2011[^91] wird aufgehoben.
+Die Visa-Informationssystem-Verordnung vom 6. Juli 2011[^93] wird aufgehoben.
 
 ###### Art. 39 Änderung eines anderen Erlasses
 
@@ -532,22 +533,22 @@ Anhang 1
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. das Abkommen vom 26. Oktober 2004[^92] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. das Abkommen vom 26. Oktober 2004[^93] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. die Vereinbarung vom 22. September 2011[^94] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-- d. das Übereinkommen vom 17. Dezember 2004[^95] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- e. das Abkommen vom 28. April 2005[^96] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- f. das Protokoll vom 28. Februar 2008[^97] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands*.*
+- a. das Abkommen vom 26. Oktober 2004[^94] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. das Abkommen vom 26. Oktober 2004[^95] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. die Vereinbarung vom 22. September 2011[^96] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. das Übereinkommen vom 17. Dezember 2004[^97] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. das Abkommen vom 28. April 2005[^98] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. das Protokoll vom 28. Februar 2008[^99] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands*.*
 
 ## 2. Dublin-Assoziierungsabkommen
 
 Die Dublin-Assoziierungsabkommen umfassen:
 
-- a. das Abkommen vom 26. Oktober 2004[^98] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- b. das Übereinkommen vom 17. Dezember 2004[^99] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- c. das Protokoll vom 28. Februar 2008[^100] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- d. das Protokoll vom 28. Februar 2008[^101] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- e. das Protokoll vom 27. Juni 2019[^102] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags betreffend den Zugang zu Eurodac für Gefahrenabwehr- und Strafverfolgungszwecke.
+- a. das Abkommen vom 26. Oktober 2004[^100] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- b. das Übereinkommen vom 17. Dezember 2004[^101] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- c. das Protokoll vom 28. Februar 2008[^102] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- d. das Protokoll vom 28. Februar 2008[^103] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- e. das Protokoll vom 27. Juni 2019[^104] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags betreffend den Zugang zu Eurodac für Gefahrenabwehr- und Strafverfolgungszwecke.
 
 Anhang 2
 
@@ -557,122 +558,125 @@ Anhang 2
 
 ## Zeichenerklärung
 
-Zugangsstufen:
+Zugangsstufen
 
 - A Online-Abfragen
-- B Bearbeiten der Daten und Übermittlung an das C-VIS nach der EU-VIS-Verordnung[^103]
+- B Bearbeiten der Daten und Übermittlung an das C-VIS nach der EU‑VIS-Verordnung[^105]
 - Leer Kein Zugang
 
-Organisationseinheiten:
+Organisationseinheiten
 
-- AV schweizerische Vertretungen im Ausland und die Mission der Schweiz bei der UNO in Genf
-- – Versetzbare MA versetzbare Mitarbeiterinnen und Mitarbeiter oder Mitarbeiterinnen und Mitarbeiter mit Entscheidungskompetenzen in Bezug auf Visumgesuche
-- – Lokale MA lokale Mitarbeiterinnen und Mitarbeiter ohne Entscheidungskompetenzen
-- BAZG Bundesamt für Zoll und Grenzsicherheit, einschliesslich Direktionsbereich Strafverfolgung
-- BJ Bundesamt für Justiz: Abteilung Internationale Rechtshilfe, Direktionsbereich Privatrecht
-- BVGer Bundesverwaltungsgericht: vierte, fünfte und sechste Abteilung
-- EDA Eidgenössisches Departement für auswärtige Angelegenheiten: Staatssekretariat, Konsularische Direktion und Politische Direktion
-- ESTV Eidgenössische Steuerverwaltung
-- Fedpol Bundesamt für Polizei: Rechtsdienst, Bundeskriminalpolizei (BKP), Nationales Zentralbüro Interpol, Einsatz- und Alarmzentrale, Abteilung Ausweise und Zentralstellen, Abteilung biometrische Identifikation, Sektion MROS, Abteilung Fahndung und Aufsicht
-- GREPO Organe des Bundes und der Kantone, die an der Schengen-Aussengrenze und auf dem Hoheitsgebiet der Schweiz Kontrollen durchführen und Visa ausstellen
-- KAPO kantonale und kommunale Polizeibehörden, die im Rahmen von ausländerrechtlichen Aufgaben im Hoheitsgebiet der Schweiz tätig sind
-- MIGRA kantonale, regionale und kommunale Migrationsbehörden
-- NDB Nachrichtendienst des Bundes
-- SEM Staatssekretariat für Migration
-- – I Sektion Informatik und Statistikdienst, Abteilung Zulassung Aufenthalt und Abteilung Einreise, Registratur
-- – II Direktionsbereich Asyl, Abteilung Zulassung Arbeitsmarkt, Mitarbeitende der nationalen ETIAS-Stelle
-- ZA Zivilstandsämter, deren Aufsichtsbehörden und Eidgenössisches Amt für Zivilstandswesen
-- ZAS Zentrale Ausgleichsstelle
+| AV | schweizerische Vertretungen im Ausland und die Mission der Schweiz bei der UNO in Genf |
+|---|---|
+| – Versetzbare MA | versetzbare Mitarbeiterinnen und Mitarbeiter oder Mitarbeiterinnen und Mitarbeiter mit Entscheidungskompetenzen in Bezug auf Visumgesuche |
+| – Lokale MA | lokale Mitarbeiterinnen und Mitarbeiter ohne Entscheidungskompetenzen |
+| BAZG | Bundesamt für Zoll und Grenzsicherheit, einschliesslich Direktionsbereich Strafverfolgung |
+| BJ | Bundesamt für Justiz: Abteilung Internationale Rechtshilfe, Direktionsbereich Privatrecht |
+| BVGer | Bundesverwaltungsgericht: vierte, fünfte und sechste Abteilung |
+| EDA | Eidgenössisches Departement für auswärtige Angelegenheiten: Staatssekretariat, Konsularische Direktion und Politische Direktion |
+| ESTV | Eidgenössische Steuerverwaltung |
+| fedpol | Bundesamt für Polizei |
+| – I | Rechtsdienst, Bundeskriminalpolizei (BKP), Nationales Zentralbüro Interpol, Einsatzzentrale, Abteilung Ausweise und Zentralstellen, Abteilung biometrische Identifikation, Abteilung MROS, Abteilung Fahndung und Aufsicht |
+| – II | nationale Stelle für die Bearbeitung von Flugpassagierdaten (Passenger Information Unit, PIU) |
+| GREPO | Organe des Bundes und der Kantone, die an der Schengen-Aussengrenze und auf dem Hoheitsgebiet der Schweiz Kontrollen durchführen und Visa ausstellen |
+| KAPO | kantonale und kommunale Polizeibehörden, die im Rahmen von ausländerrechtlichen Aufgaben im Hoheitsgebiet der Schweiz tätig sind |
+| MIGRA | kantonale, regionale und kommunale Migrationsbehörden |
+| NDB | Nachrichtendienst des Bundes |
+| SEM | Staatssekretariat für Migration |
+| – I | Sektion Informatik und Statistikdienst, Abteilung Zulassung Aufenthalt und Abteilung Einreise, Registratur |
+| – II | Direktionsbereich Asyl, Abteilung Zulassung Arbeitsmarkt |
+| ZA | Zivilstandsämter, deren Aufsichtsbehörden und Eidgenössisches Amt für Zivilstandswesen |
+| ZAS | Zentrale Ausgleichsstelle |
 
 ## ORBIS
 
-| Bezeichnung der Datenfelder | SEM I | SEM II | MIGRA | GREPO | KAPO | ZA | Fedpol | NDB | BVGer | AV versetzbare MA | AV lokale MA | EDA | ZAS | BJ | ESTV | BAZG |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| I. Daten bei der Gesuchstellung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Gesuchsnummer | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
-| Statusinformation: Gesuch gestellt | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Im Namen eines anderen Schengen-Staats (ja/nein) | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Name und Adresse der Behörde | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Nachnamen | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Vornamen | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Geburtsdatum | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Geburtsort | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Derzeitige Staatsangehörigkeit und Staatsangehörigkeit bei der Geburt | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Geburtsland | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Geschlecht | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Art des Reisedokuments | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Ausstellende Behörde | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Nummer des Dokuments | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Ausstellungs- und Ablaufdatum | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Ort und Datum der Gesuchstellung | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Gastgeber/in oder Garant/in (Nachnamen, Vornamen, Anschrift); wenn Unternehmen oder Organisation: Name und Anschrift des Unternehmens oder der Organisation, Nachname und Vorname der Ansprechperson im Unternehmen bzw. in der Organisation | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Zielstaaten im Schengen-Raum | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Geplante Dauer des Aufenthalts oder der Durchreise | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Hauptzwecke der Reise | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Geplanter Tag der Einreise und der Ausreise aus dem Schengen-Raum | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Schengen-Staat der ersten Einreise | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Heimatadresse der Gesuchstellerin bzw. des Gesuchstellers | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Derzeitige Beschäftigung und Arbeitgeber; bei Studierenden: Name der Bildungseinrichtung | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Für Minderjährige: Nachname und Vorname der Inhaberin oder des Inhabers der elterlichen Sorge oder des Vormunds | B | A | B | B | A | A | A | A | A | B | B | B | A |  | A | A |
-| Foto Gesuchsteller/in | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Fingerabdrücke Gesuchsteller/in | B |  | B | B |  |  |  |  |  | B | B | B |  |  |  |  |
-| II. Daten bei der Visumerteilung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Statusinformation: erteilt | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Ort und Datum des Entscheids | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Im Namen eines anderen Schengen-Staats (ja/nein) | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Name und Adresse der Behörde | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Gebiet, in das die Visuminhaberin oder der der Visuminhaber nach dem Visakodex[^104] reisen darf | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Zahl der erlaubten Einreisen während der Gültigkeitsdauer | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Gültigkeitsdauer des Visums: Beginn- und Ablaufdatum | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Visumkategorie | B | A | B | B | A | A | A | A | A | B | A | A | A | A | A | A |
-| Nummer der Visumvignette | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Visum auf einem separaten Formblatt erteilt (ja/nein) | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Visumvignette handschriftlich ausgefüllt | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| III. Daten bei Nichtfortführung der Prüfung des Gesuchs |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Statusinformation: unterbrochen | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Ort und Datum des Entscheids | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Name und Adresse der Behörde | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Schengen-Staat, der für die Prüfung des Gesuchs zuständig ist | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| IV. Daten bei Ablehnung des Visums |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Statusinformation: abgelehnt | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Im Namen eines anderen Schengen-Staats (ja/nein) | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Ort und Datum des Entscheids | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Name und Adresse der Behörde | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Gründe für die Ablehnung | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| V. Daten bei Annullierung oder Aufhebung eines Visums |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Statusinformation: annulliert, aufgehoben | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Ort und Datum des Entscheids | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Name und Adresse der Behörde | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Neues Ablaufdatum | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Gründe für die Annullierung oder die Aufhebung | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| VI. Daten bei Verlängerung eines Visums |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Statusinformation: verlängert | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Ort und Datum des Entscheids | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Name und Adresse der Behörde | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Beginn- und Ablaufdatum der Verlängerung | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Nummer der Visumvignette des verlängerten Visums | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Verlängerte Dauer des erlaubten Aufenthalts | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Gebiet, in das die Visuminhaberin oder der Visuminhaber reisen darf, falls das verlängerte Visum eine andere räumliche Gültigkeit als das ursprüngliche Visum hat | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Kategorie des verlängerten Visums | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Gründe für die Verlängerung | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Übrige |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Verknüpfte Gesuchsdatensätze (Verwandtschaft: Ehepartner/in, Kinder) | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Verknüpfte Gesuchsdatensätze (Gruppe) | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Aufeinanderfolgende Gesuchsdatensätze der Gesuchstellerin oder des Gesuchstellers | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| VII Nützliche Daten für die Schweizer Behörden |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ausstelldatum Garantieerklärung (Verpflichtungserklärung) | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Personalien und Beruf von Familienangehörigen | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Verwandtschaft mit Bürger/in der EU/EFTA | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Zivilstand | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Art der Deckung der Aufenthaltskosten | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Garantieerklärung (ja/nein) | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Temporäre Übersteuerungsmitteilung | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Personen-ID ZEMIS | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Dauer des durch das Visum erlaubten Aufenthalts (> 90 Tage) | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
-| Visummeldung | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Dossier VIS-Mail (Meldungen) | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
-| Anhänge betreffend die Gesuchstellerin oder den Gesuchsteller[^105] | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
-| Visagebühren und Spesen | B |  | B | B |  |  |  |  |  | B | B | B |  |  |  |  |
+| Bezeichnung der Datenfelder | SEM I | SEM II | MIGRA | GREPO | KAPO | ZA | fedpol I | fedpol II | NDB | BVGer | AV <br>versetzbare MA | AV <br>lokale MA | EDA | ZAS | BJ | ESTV | BAZG |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| I. Daten bei der Gesuchstellung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Gesuchsnummer | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A |
+| Statusinformation: Gesuch gestellt | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Im Namen eines anderen Schengen-Staats (ja/nein) | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Name und Adresse der Behörde | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Nachnamen | B | A | B | B | A | A | A | A | A | A | B | B | B | A | A | A | A |
+| Vornamen | B | A | B | B | A | A | A | A | A | A | B | B | B | A | A | A | A |
+| Geburtsdatum | B | A | B | B | A | A | A | A | A | A | B | B | B | A | A | A | A |
+| Geburtsort | B | A | B | B | A | A | A | A | A | A | B | B | B | A | A | A | A |
+| Derzeitige Staatsangehörigkeit und Staatsangehörigkeit bei der Geburt | B | A | B | B | A | A | A | A | A | A | B | B | B | A | A | A | A |
+| Geburtsland | B | A | B | B | A | A | A | A | A | A | B | B | B | A | A | A | A |
+| Geschlecht | B | A | B | B | A | A | A | A | A | A | B | B | B | A | A | A | A |
+| Art des Reisedokuments | B | A | B | B | A | A | A | A | A | A | B | B | B | A | A | A | A |
+| Ausstellende Behörde | B | A | B | B | A | A | A | A | A | A | B | B | B | A | A | A | A |
+| Nummer des Dokuments | B | A | B | B | A | A | A | A | A | A | B | B | B | A | A | A | A |
+| Ausstellungs- und Ablaufdatum | B | A | B | B | A | A | A | A | A | A | B | B | B | A | A | A | A |
+| Ort und Datum der Gesuchstellung | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Gastgeber/in oder Garant/in (Nachnamen, Vornamen, Anschrift); wenn Unternehmen oder Organisation: Name und Anschrift des Unternehmens oder der Organisation, Nachname und Vorname der Ansprechperson im Unternehmen bzw. in der Organisation | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Zielstaaten im Schengen-Raum | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Geplante Dauer des Aufenthalts oder der Durchreise | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Hauptzwecke der Reise | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Geplanter Tag der Einreise und der Ausreise aus dem Schengen-Raum | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Schengen-Staat der ersten Einreise | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Heimatadresse der Gesuchstellerin bzw. des Gesuchstellers | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Derzeitige Beschäftigung und Arbeitgeber; bei Studierenden: Name der Bildungseinrichtung | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Für Minderjährige: Nachname und Vorname der Inhaberin oder des Inhabers der elterlichen Sorge oder des Vormunds | B | A | B | B | A | A | A | A | A | A | B | B | B | A |  | A | A |
+| Foto Gesuchsteller/in | B | A | B | B | A | A | A | A | A | A | B | B | B | A | A | A | A |
+| Fingerabdrücke Gesuchsteller/in | B |  | B | B |  |  |  |  |  |  | B | B | B |  |  |  |  |
+| II. Daten bei der Visumerteilung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Statusinformation: erteilt | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Ort und Datum des Entscheids | B | A | B | B | A | A | A | A | A | A | B | A | B | A | A | A | A |
+| Im Namen eines anderen Schengen-Staats (ja/nein) | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Name und Adresse der Behörde | B | A | B | B | A | A | A | A | A | A | B | A | B | A | A | A | A |
+| Gebiet, in das die Visuminhaberin oder der der Visuminhaber nach dem Visakodex[^106] reisen darf | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Zahl der erlaubten Einreisen während der Gültigkeitsdauer | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Gültigkeitsdauer des Visums: Beginn- und Ablaufdatum | B | A | B | B | A | A | A | A | A | A | B | A | B | A | A | A | A |
+| Visumkategorie | B | A | B | B | A | A | A | A | A | A | B | A | A | A | A | A | A |
+| Nummer der Visumvignette | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Visum auf einem separaten Formblatt erteilt (ja/nein) | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Visumvignette handschriftlich ausgefüllt | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| III. Daten bei Nichtfortführung der Prüfung des Gesuchs |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Statusinformation: unterbrochen | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Ort und Datum des Entscheids | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Name und Adresse der Behörde | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Schengen-Staat, der für die Prüfung des Gesuchs zuständig ist | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| IV. Daten bei Ablehnung des Visums |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Statusinformation: abgelehnt | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Im Namen eines anderen Schengen-Staats (ja/nein) | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Ort und Datum des Entscheids | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Name und Adresse der Behörde | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Gründe für die Ablehnung | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| V. Daten bei Annullierung oder Aufhebung eines Visums |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Statusinformation: annulliert, aufgehoben | B | A | B | B | A | A | A | A | A | A | B | A | B | A | A | A | A |
+| Ort und Datum des Entscheids | B | A | B | B | A | A | A | A | A | A | B | A | B | A | A | A | A |
+| Name und Adresse der Behörde | B | A | B | B | A | A | A | A | A | A | B | A | B | A | A | A | A |
+| Neues Ablaufdatum | B | A | B | B | A | A | A | A | A | A | B | A | B | A | A | A | A |
+| Gründe für die Annullierung oder die Aufhebung | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| VI. Daten bei Verlängerung eines Visums |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Statusinformation: verlängert | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Ort und Datum des Entscheids | B | A | B | B | A | A | A | A | A | A | B | A | B | A | A | A | A |
+| Name und Adresse der Behörde | B | A | B | B | A | A | A | A | A | A | B | A | B | A | A | A | A |
+| Beginn- und Ablaufdatum der Verlängerung | B | A | B | B | A | A | A | A | A | A | B | A | B | A | A | A | A |
+| Nummer der Visumvignette des verlängerten Visums | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Verlängerte Dauer des erlaubten Aufenthalts | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Gebiet, in das die Visuminhaberin oder der Visuminhaber reisen darf, falls das verlängerte Visum eine andere räumliche Gültigkeit als das ursprüngliche Visum hat | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Kategorie des verlängerten Visums | B | A | B | B | A | A | A | A | A | A | B | A | B | A | A | A | A |
+| Gründe für die Verlängerung | B | A | B | B | A | A | A |  | A | A | B | A | B | A | A | A | A |
+| Übrige |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Verknüpfte Gesuchsdatensätze (Verwandtschaft: Ehepartner/in, Kinder) | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Verknüpfte Gesuchsdatensätze (Gruppe) | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Aufeinanderfolgende Gesuchsdatensätze der Gesuchstellerin oder des Gesuchstellers | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| VII. Nützliche Daten für die Schweizer Behörden |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Ausstelldatum Garantieerklärung (Verpflichtungserklärung) | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Personalien und Beruf von Familienangehörigen | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Verwandtschaft mit Bürger/in der EU/EFTA | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Zivilstand | B | A | B | B | A | A | A | A | A | A | B | B | B | A | A | A | A |
+| Art der Deckung der Aufenthaltskosten | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Garantieerklärung (ja/nein) | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Temporäre Übersteuerungsmitteilung | B | A | B | B | A | A | A |  | A | A | B | B | B | A | A | A | A |
+| Personen-ID ZEMIS | B | A | B | B | A | A | A | A | A | A | B | B | B | A | A | A | A |
+| Dauer des durch das Visum erlaubten Aufenthalts (> 90 Tage) | B | A | B | B | A | A | A | A | A | A | B | B | B | A | A | A | A |
+| Visummeldung | B | A | B | B | A | A | A | A | A | A | B | A | B | A | A | A | A |
+| Dossier VIS-Mail (Meldungen) | B |  | B | B |  |  |  |  |  |  | B | A | B |  |  |  |  |
+| Anhänge betreffend die Gesuchstellerin oder den Gesuchsteller[^107] | B |  | B | B |  |  |  |  |  |  | B | A | B |  |  |  |  |
+| Visagebühren und Spesen | B |  | B | B |  |  |  |  |  |  | B | B | B |  |  |  |  |
 
 Anhang 3
 
@@ -707,7 +711,7 @@ Organisationseinheiten:
 
 ## C-VIS
 
-| Bezeichnung der Datenfelder | SEM I <br>Statistik | SEM II <br>Visa | SEM III <br>Asyl Anwendung <br>EU-Dublin-<br>Verordnung<sup>[^106]</sup> | SEM IV <br>Asyl Asyl-<br>verfahren | SEM V Bundesasylzentren | SEM VI Identifikation und <br>Sicherheitsprüfung | MIGRA <br>und GREPO <br>als Visa ausstellende Behörden | GREPO Grenzkontrolle | AV | EDA | KAPO im <br>Hoheits-<br>gebiet der <br>Schweiz | EAZ <br>fedpol |
+| Bezeichnung der Datenfelder | SEM I <br>Statistik | SEM II <br>Visa | SEM III <br>Asyl Anwendung <br>EU-Dublin-<br>Verordnung<sup>[^108]</sup> | SEM IV <br>Asyl Asyl-<br>verfahren | SEM V Bundesasylzentren | SEM VI Identifikation und <br>Sicherheitsprüfung | MIGRA <br>und GREPO <br>als Visa ausstellende Behörden | GREPO Grenzkontrolle | AV | EDA | KAPO im <br>Hoheits-<br>gebiet der <br>Schweiz | EAZ <br>fedpol |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | I. Daten bei der Gesuchstellung |  |  |  |  |  |  |  |  |  |  |  |  |
 | Gesuchsnummer |  | A | A | A | A | A | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
@@ -746,7 +750,7 @@ Organisationseinheiten:
 | Ort und Datum des Entscheids | A | A |  | A | A | A | A | A | A | A | A | A |
 | Im Namen eines anderen Schengen-Staats (ja/nein) |  | A | A | A | A | A | A | A | A | A | A | A |
 | Name und Adresse der Behörde | A | A | A | A | A | A | A | A | A | A | A | A |
-| Gebiet, in das die Visuminhaberin oder der Visuminhaber nach dem Visakodex[^107] reisen darf | A | A |  | A | A | A | A | A | A | A | A | A |
+| Gebiet, in das die Visuminhaberin oder der Visuminhaber nach dem Visakodex[^109] reisen darf | A | A |  | A | A | A | A | A | A | A | A | A |
 | Zahl der erlaubten Einreisen während der Gültigkeitsdauer |  | A |  | A | A | A | A | A | A | A | A | A |
 | Gültigkeitsdauer des Visums: Beginn- und Ablaufdatum |  | A | A | A | A | A | A | A | A | A | A | A |
 | Visumkategorie | A | A | A | A | A | A | A | A | A | A | A | A |
@@ -794,7 +798,7 @@ Anhang 4
 
 # Änderung eines anderen Erlasses
 
-…[^108]
+…[^110]
 
 [^1]: SR 142.20
 [^2]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
@@ -824,83 +828,85 @@ Anhang 4
 [^26]: SR 361.0
 [^27]: Ausdruck gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 221). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^28]: SR 955.0
-[^29]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 917).
-[^30]: SR 351.1
-[^31]: SR 211.222.32
-[^32]: SR 120
-[^33]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4567).
-[^34]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^35]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4567).
-[^36]: Siehe Fussnote zu Art. 2 Bst. a.
-[^37]: Eingefügt durch Ziff. I der V vom 20. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 267).
-[^38]: Verordnung (EU) 2024/1356 des Europäischen Parlaments und des Rates vom 14. Mai 2024 zur Einführung der Überprüfung von Drittstaatsangehörigen an den Aussengrenzen und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2017/2226, (EU) 2018/1240 und (EU) 2019/817, Fassung gemäss ABl. L, 2024/1356, 22.5.2024.
+[^29]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 512).
+[^30]: SR 129
+[^31]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 917).
+[^32]: SR 351.1
+[^33]: SR 211.222.32
+[^34]: SR 120
+[^35]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4567).
+[^36]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^37]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4567).
+[^38]: Siehe Fussnote zu Art. 2 Bst. a.
 [^39]: Eingefügt durch Ziff. I der V vom 20. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 267).
-[^40]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 26. Aug. 2026 über das europäische und das nationale Reiseinformations- und -genehmigungssystem, in Kraft seit 1. Okt. 2026 (AS 2026 474).
-[^41]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 917).
-[^42]: Eingefügt durch Ziff. I der V vom 20. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 267).
-[^43]: Ausdruck gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 221). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^44]: Siehe Fussnote zu Art. 2 Bst. a.
-[^45]: Siehe Fussnote zu Art. 2 Bst. a.
+[^40]: Verordnung (EU) 2024/1356 des Europäischen Parlaments und des Rates vom 14. Mai 2024 zur Einführung der Überprüfung von Drittstaatsangehörigen an den Aussengrenzen und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2017/2226, (EU) 2018/1240 und (EU) 2019/817, Fassung gemäss ABl. L, 2024/1356, 22.5.2024.
+[^41]: Eingefügt durch Ziff. I der V vom 20. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 267).
+[^42]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 26. Aug. 2026 über das europäische und das nationale Reiseinformations- und -genehmigungssystem, in Kraft seit 1. Okt. 2026 (AS 2026 474).
+[^43]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 917).
+[^44]: Eingefügt durch Ziff. I der V vom 20. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 267).
+[^45]: Ausdruck gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 221). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^46]: Siehe Fussnote zu Art. 2 Bst. a.
-[^47]: Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist(Neufassung), Fassung gemäss ABl. L 180 vom 29.6.2013, S. 31.
+[^47]: Siehe Fussnote zu Art. 2 Bst. a.
 [^48]: Siehe Fussnote zu Art. 2 Bst. a.
-[^49]: Siehe Fussnote zu Art. 2 Bst. a.
-[^50]: Fassung gemäss Anhang 3 Ziff. 4 der V vom 26. Aug. 2026 über das europäische und das nationale Reiseinformations- und -genehmigungssystem, in Kraft seit 1. Okt. 2026 (AS 2026 474).
-[^51]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Mai 2022 (AS 2022 735).
+[^49]: Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist(Neufassung), Fassung gemäss ABl. L 180 vom 29.6.2013, S. 31.
+[^50]: Siehe Fussnote zu Art. 2 Bst. a.
+[^51]: Siehe Fussnote zu Art. 2 Bst. a.
 [^52]: Fassung gemäss Anhang 3 Ziff. 4 der V vom 26. Aug. 2026 über das europäische und das nationale Reiseinformations- und -genehmigungssystem, in Kraft seit 1. Okt. 2026 (AS 2026 474).
-[^53]: SR 142.201
-[^54]: SR 312.0
-[^55]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 26. Aug. 2026 über das europäische und das nationale Reiseinformations- und -genehmigungssystem, in Kraft seit 1. Okt. 2026 (AS 2026 474).
-[^56]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 221).
-[^57]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 221).
-[^58]: Beschluss 2008/633/JI des Rates vom 23. Juni 2008 über den Zugang der benannten Behörden der Mitgliedstaaten und von Europol zum Visa-Informationssystem (VIS) für Datenabfragen zum Zwecke der Verhütung, Aufdeckung und Ermittlung terroristischer und sonstiger schwerwiegender Straftaten, Fassung gemäss ABl. L 218 vom 13.8.2008, S. 129.
-[^59]: Siehe Fussnote zu Art. 2 Bst. a.
-[^60]: Fassung gemäss Ziff. I der V vom 10. Mai 2023, in Kraft seit 15. Juni 2023 (AS 2023 246).
-[^61]: SR 142.513
-[^62]: SR 361.0
-[^63]: SR 362.0
-[^64]: SR 366.1
-[^65]: SR 142.206
-[^66]: Siehe Fussnote zu Art. 2 Bst. a.
-[^67]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4235).
-[^68]: Siehe Fussnote zu Art. 6 Abs. 1.
+[^53]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Mai 2022 (AS 2022 735).
+[^54]: Fassung gemäss Anhang 3 Ziff. 4 der V vom 26. Aug. 2026 über das europäische und das nationale Reiseinformations- und -genehmigungssystem, in Kraft seit 1. Okt. 2026 (AS 2026 474).
+[^55]: SR 142.201
+[^56]: SR 312.0
+[^57]: Eingefügt durch Anhang 3 Ziff. 4 der V vom 26. Aug. 2026 über das europäische und das nationale Reiseinformations- und -genehmigungssystem, in Kraft seit 1. Okt. 2026 (AS 2026 474).
+[^58]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 221).
+[^59]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 221).
+[^60]: Beschluss 2008/633/JI des Rates vom 23. Juni 2008 über den Zugang der benannten Behörden der Mitgliedstaaten und von Europol zum Visa-Informationssystem (VIS) für Datenabfragen zum Zwecke der Verhütung, Aufdeckung und Ermittlung terroristischer und sonstiger schwerwiegender Straftaten, Fassung gemäss ABl. L 218 vom 13.8.2008, S. 129.
+[^61]: Siehe Fussnote zu Art. 2 Bst. a.
+[^62]: Fassung gemäss Ziff. I der V vom 10. Mai 2023, in Kraft seit 15. Juni 2023 (AS 2023 246).
+[^63]: SR 142.513
+[^64]: SR 361.0
+[^65]: SR 362.0
+[^66]: SR 366.1
+[^67]: SR 142.206
+[^68]: Siehe Fussnote zu Art. 2 Bst. a.
 [^69]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4235).
-[^70]: Vgl. Fussnote zu Art. 2 Bst. a.
-[^71]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 917).
-[^72]: Siehe Fussnote zu Art. 21 Abs. 1.
-[^73]: Siehe Fussnote zu Art. 2 Bst. a.
-[^74]: SR 235.11
-[^75]: SR 235.1
-[^76]: Fassung gemäss Anhang 2 Ziff. II 7 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^77]: Fassung gemäss Anhang 2 Ziff. II 7 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^70]: Siehe Fussnote zu Art. 6 Abs. 1.
+[^71]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4235).
+[^72]: Vgl. Fussnote zu Art. 2 Bst. a.
+[^73]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 917).
+[^74]: Siehe Fussnote zu Art. 21 Abs. 1.
+[^75]: Siehe Fussnote zu Art. 2 Bst. a.
+[^76]: SR 235.11
+[^77]: SR 235.1
 [^78]: Fassung gemäss Anhang 2 Ziff. II 7 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^79]: Fassung gemäss Anhang 2 Ziff. II 7 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^80]: SR 170.32
-[^81]: Siehe Fussnote zu Art. 2 Bst. a.
-[^82]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 221).
-[^83]: Fassung gemäss Anhang 2 Ziff. II 7 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^84]: SR 235.11
-[^85]: Fassung gemäss Anhang 2 Ziff. II 5 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
-[^86]: SR 128.1
-[^87]: Aufgehoben durch Anhang Ziff. 4 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^88]: Fassung gemäss Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
-[^89]: Siehe Fussnote zu Art. 2 Bst. a.
-[^90]: Siehe Fussnote zu Art. 21 Abs. 1.
-[^91]: [AS 2011 3861, 4379, 4451]
-[^92]: SR 0.362.31
-[^93]: SR 0.362.1
-[^94]: SR 0.362.11
-[^95]: SR 0.362.32
-[^96]: SR 0.362.33
-[^97]: SR 0.362.311
-[^98]: SR 0.142.392.68
-[^99]: SR 0.362.32
-[^100]: SR 0.142.393.141
-[^101]: SR 0.142.395.141
-[^102]: SR 0.142.392.682
-[^103]: Vgl. Fussnote zu Art. 2 Bst. a.
-[^104]: Vgl. Fussnote zu Art. 6 Abs. 1.
-[^105]: Diese Anhänge (Dokumente der gesuchstellenden Person, Bemerkungen) sind im PDF-Format verfügbar und werden durch ein E-Dossier ersetzt, sobald alle Dokumente gescannt sind.
-[^106]: Vgl. Fussnote zu Art. 15 Abs. 1.
-[^107]: Vgl. Fussnote zu Art. 6 Abs. 1.
-[^108]: Die Änderung kann unter AS 2014 3 konsultiert werden.
+[^80]: Fassung gemäss Anhang 2 Ziff. II 7 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^81]: Fassung gemäss Anhang 2 Ziff. II 7 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^82]: SR 170.32
+[^83]: Siehe Fussnote zu Art. 2 Bst. a.
+[^84]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 221).
+[^85]: Fassung gemäss Anhang 2 Ziff. II 7 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^86]: SR 235.11
+[^87]: Fassung gemäss Anhang 2 Ziff. II 5 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^88]: SR 128.1
+[^89]: Aufgehoben durch Anhang Ziff. 4 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^90]: Fassung gemäss Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
+[^91]: Siehe Fussnote zu Art. 2 Bst. a.
+[^92]: Siehe Fussnote zu Art. 21 Abs. 1.
+[^93]: [AS 2011 3861, 4379, 4451]
+[^94]: SR 0.362.31
+[^95]: SR 0.362.1
+[^96]: SR 0.362.11
+[^97]: SR 0.362.32
+[^98]: SR 0.362.33
+[^99]: SR 0.362.311
+[^100]: SR 0.142.392.68
+[^101]: SR 0.362.32
+[^102]: SR 0.142.393.141
+[^103]: SR 0.142.395.141
+[^104]: SR 0.142.392.682
+[^105]: Vgl. Fussnote zu Art. 2 Bst. a.
+[^106]: Vgl. Fussnote zu Art. 6 Abs. 1.
+[^107]: Diese Anhänge (Dokumente der gesuchstellenden Person, Bemerkungen) sind im PDF‑Format verfügbar und werden durch ein E‑Dossier ersetzt, sobald alle Dokumente gescannt sind.
+[^108]: Vgl. Fussnote zu Art. 15 Abs. 1.
+[^109]: Vgl. Fussnote zu Art. 6 Abs. 1.
+[^110]: Die Änderung kann unter AS 2014 3 konsultiert werden.
