@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/280"
 title: "Ordinanza del 18 maggio 2016 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea"
 lang: "it"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2016-280-20230601-it-xml-8.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2016-280-20261101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti della<br>Repubblica popolare democratica di Corea
 
-del 18 maggio 2016 (Stato 1° giugno 2023)
+del 18 maggio 2016 (Stato 1° novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -123,9 +123,9 @@ Il carbone che ha origine al di fuori della Repubblica popolare democratica di C
 - a. il prodotto è stato trasportato attraverso la Repubblica popolare democratica di Corea esclusivamente per l’esportazione dal porto di Rason; e
 - b. la transazione non è legata al conseguimento di entrate per i programmi nucleari o missilistici della Repubblica popolare democratica di Corea o ad altre attività vietate secondo la presente ordinanza.[^17]
 
-<sup>2bis</sup> e <sup>2ter</sup> ...[^18]
+<sup>2bis e <sup>2ter</sup></sup> …[^18]
 
-<sup>3</sup> ...[^19]
+<sup>3</sup> …[^19]
 
 <sup>4</sup>
 
@@ -158,7 +158,7 @@ Il divieto di cui al capoverso 4 lettera c non si applica se:
 
 <sup>1</sup> Sono vietati l’acquisizione, l’acquisto, l’importazione, il transito e il trasporto di statue provenienti dalla Repubblica popolare democratica di Corea.
 
-<sup>2</sup> ...[^29]
+<sup>2</sup> …[^29]
 
 <sup>2bis</sup> Sono vietati l’acquisizione, l’acquisto, l’importazione, il transito e il trasporto di tessuti, comprese stoffe, capi d’abbigliamento semilavorati o finiti, provenienti dalla Repubblica popolare democratica di Corea.[^30]
 
@@ -184,59 +184,78 @@ Sono vietati la vendita, la fornitura, l’esportazione e il transito a destinaz
 
 <sup>2</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può concedere deroghe, in particolare per progetti infrastrutturali non commerciali
 
-###### Art. 9 Blocco degli averi e delle risorse economiche
+###### Art. 9[^35] Blocco degli averi e delle risorse economiche
 
 <sup>1</sup>
 
-Sono bloccati gli averi e le risorse economiche, incluse le navi di cui all’allegato 6, di proprietà o sotto il controllo di:
+Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo di:
 
 - a. persone fisiche, imprese o organizzazioni di cui all’allegato 1;
 - b. persone fisiche, imprese o organizzazioni che agiscono in nome o per conto di persone fisiche, imprese o organizzazioni di cui alla lettera a;
 - c. imprese o organizzazioni di proprietà o sotto il controllo di persone fisiche, imprese o organizzazioni di cui alle lettere a o b.
 
-<sup>2</sup>
+<sup>2</sup> Le navi di cui all’allegato 6 sono bloccate.
 
-Sono bloccati gli averi e le risorse economiche, incluse le navi di cui all’allegato 6, che presentano un legame con i programmi nucleari o missilistici della Repubblica popolare democratica di Corea o con altre attività vietate secondo la presente ordinanza, in particolare se gli averi o le risorse economiche, incluse le navi di cui all’allegato 6, sono di proprietà o sotto il controllo diretto o indiretto:
-
-- a. di istituzioni del Governo della Repubblica popolare democratica di Corea;
-- b. del Partito del lavoro della Repubblica popolare democratica di Corea;
-- c. di persone fisiche, imprese o organizzazioni che agiscono in nome o per conto di un’istituzione di cui alla lettera a o del Partito della Repubblica popolare democratica di Corea;
-- d. di imprese o organizzazioni di proprietà o sotto il controllo di un’istituzione di cui alla lettera a o del Partito del lavoro della Repubblica popolare democratica di Corea.
-
-<sup>3</sup> Sono esclusi dal divieto di cui al capoverso 2 i beni e le risorse economiche necessari per l’attività delle rappresentanze diplomatiche della Repubblica popolare democratica di Corea.
-
-###### Art. 10 Divieti concernenti servizi finanziari e trasferimenti di averi
-
-<sup>1</sup> È vietato fornire servizi finanziari, compreso il clearing, o mettere a disposizione averi e risorse economiche, inclusi denaro contante e oro, in relazione con i programmi nucleari o missilistici della Repubblica popolare democratica di Corea o con altre attività vietate secondo la presente ordinanza.[^35]
-
-<sup>2</sup> È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che sottostanno al blocco di cui all’articolo 9 oppure mettere altrimenti a loro disposizione, direttamente o indirettamente, averi e risorse economiche.
-
-<sup>3</sup> I divieti di cui ai capoversi 1 e 2 non si applicano alle transazioni finanziarie con la banca per il commercio estero o la compagnia d’assicurazioni nazionale della Repubblica popolare democratica di Corea necessarie per la gestione delle rappresentanze diplomatiche o consolari nella Repubblica popolare democratica di Corea o che d’intesa con le Nazioni Unite servono a scopi umanitari.[^36]
+<sup>3</sup> È vietato fornire averi alle persone fisiche, alle imprese e alle organizzazioni di cui al capoverso 1 oppure mettere a disposizione di queste ultime e delle navi di cui al capoverso 2, direttamente o indirettamente, averi e risorse economiche.
 
 <sup>4</sup>
 
-Il divieto di cui al capoverso 2 non si applica alla fornitura di aiuti umanitari e al sostegno di altre attività volte a soddisfare i bisogni umani fondamentali da parte di:
+I capoversi 1 e 2 e il divieto di cui al capoverso 3 non si applicano quando il trasferimento di averi o la messa a disposizione di averi o risorse economiche sono necessari per lo svolgimento di attività umanitarie o di altre attività volte a soddisfare bisogni umani fondamentali da parte di:
 
 - a. Organizzazione delle Nazioni Unite, anche per il tramite dei suoi programmi, fondi e altri enti e organismi, nonché sue agenzie specializzate e organizzazioni collegate;
 - b. organizzazioni internazionali;
 - c. organizzazioni umanitarie aventi status di osservatore presso l’Assemblea generale delle Nazioni Unite e membri di tali organizzazioni;
 - d. organizzazioni non governative finanziate a livello bilaterale o multilaterale che partecipano ai piani di risposta umanitaria delle Nazioni Unite, ai piani di risposta per i rifugiati, ad altri appelli delle Nazioni Unite o a strutture umanitarie coordinate dall’Ufficio delle Nazioni Unite per il coordinamento degli affari umanitari (OCHA);
-- e. membri del personale, beneficiari di sovvenzioni, organismi affiliati o partner esecutivi delle organizzazioni di cui alle lettere a−d nella misura in cui agiscono in tale veste;
-- f. ogni altro soggetto designato dal comitato competente del Consiglio di sicurezza delle Nazioni Unite.[^37]
+- e. membri del personale, beneficiari di sovvenzioni, organismi affiliati o partner esecutivi delle organizzazioni di cui alle lettere a–d nella misura in cui agiscono in tale veste;
+- f. ogni altro soggetto designato dal comitato competente del Consiglio di sicurezza delle Nazioni Unite.
 
-<sup>5</sup>
+<sup>5</sup> Il divieto di cui al capoverso 3 non si applica alle transazioni finanziarie con la banca per il commercio estero o la compagnia d’assicurazioni nazionale della Repubblica popolare democratica di Corea necessarie per la gestione delle rappresentanze diplomatiche o consolari nella Repubblica popolare democratica di Corea o che d’intesa con le Nazioni Unite servono a scopi umanitari.
+
+<sup>6</sup>
+
+Se anche gli importi accreditati vengono bloccati, il divieto di cui al capoverso 3 non si applica agli accrediti su conti bloccati di:
+
+- a. interessi e altri redditi di tali conti;
+- b. pagamenti basati su contratti esistenti;
+
+<sup>7</sup> Gli averi trasferiti da terzi a persone fisiche, imprese o organizzazioni di cui al capoverso 1 possono essere accreditati su conti bloccati, a condizione che anche gli importi accreditati su tali conti siano bloccati.
+
+###### Art. 9a[^36] Disposizioni derogatorie concernenti averi e risorse economiche bloccati
+
+<sup>1</sup>
 
 La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione di risorse economiche bloccate se servono a:
 
 - a. prevenire casi di rigore;
 - b. rispettare contratti esistenti;
-- c. onorare crediti oggetto di una sentenza giudiziaria, amministrativa o arbitrale;
+- c. onorare crediti oggetto di una sentenza giudiziaria, amministrativa o arbitrale esistente;
 - d. fornire aiuti umanitari;
-- e. contribuire alla denuclearizzazione.[^38]
+- e. contribuire alla denuclearizzazione.
 
-<sup>6</sup> La SECO autorizza le deroghe di cui al capoverso 5 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze, in conformità alle pertinenti risoluzioni del Consiglio di sicurezza delle Nazioni Unite e, se del caso, previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite.[^39]
+<sup>2</sup> La SECO autorizza le deroghe di cui al capoverso 1 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze, in conformità alle pertinenti risoluzioni del Consiglio di sicurezza delle Nazioni Unite e, se del caso, previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite.
 
-###### Art. 10a[^40] Divieti in materia di rappresentanze diplomatiche e consolari in Svizzera e nella Repubblica popolare democratica di Corea
+###### Art. 9b[^37] Blocco degli averi e delle risorse economiche collegati al programma nucleare o a quello missilistico balistico
+
+<sup>1</sup>
+
+Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo diretto o indiretto:
+
+- a. di istituzioni del Governo della Repubblica popolare democratica di Corea;
+- b. del Partito del lavoro della Repubblica popolare democratica di Corea;
+- c. di persone fisiche, imprese o organizzazioni che agiscono in nome o per conto di un’istituzione di cui alla lettera a o del Partito del lavoro della Repubblica popolare democratica di Corea;
+- d. di imprese o organizzazioni di proprietà o sotto il controllo di un’istituzione di cui alla lettera a o del Partito del lavoro della Repubblica popolare democratica di Corea.
+
+<sup>2</sup> Sono esclusi dal divieto di cui al capoverso 1 i beni e le risorse economiche necessari per l’attività delle rappresentanze diplomatiche della Repubblica popolare democratica di Corea.
+
+<sup>3</sup> La SECO ordina la liberazione degli averi e delle risorse economiche bloccati secondo il capoverso 1 qualora accerti che tali averi e risorse non sono collegati al programma nucleare o a quello missilistico balistico della Repubblica popolare democratica di Corea.
+
+<sup>4</sup> È possibile accreditare averi sui conti bloccati in applicazione del capoverso 1, a condizione che anche gli importi accreditati su questi conti siano bloccati.
+
+###### Art. 10[^38] Divieti concernenti i servizi finanziari
+
+È vietato fornire servizi finanziari, compreso il clearing, in relazione con le attività vietate dalla presente ordinanza.
+
+###### Art. 10a[^39] Divieti in materia di rappresentanze diplomatiche e consolari in Svizzera e nella Repubblica popolare democratica di Corea
 
 <sup>1</sup> Alle rappresentanze diplomatiche e consolari della Repubblica popolare democratica di Corea è vietato essere titolari di più di un conto bancario per singola rappresentanza.
 
@@ -258,7 +277,7 @@ Agli istituti finanziari operanti in Svizzera è vietato:
 
 <sup>3</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può concedere deroghe al divieto di cui al capoverso 2.
 
-###### Art. 12[^41] Succursali di banche svizzere nella Repubblica popolare democratica di Corea
+###### Art. 12[^40] Succursali di banche svizzere nella Repubblica popolare democratica di Corea
 
 <sup>1</sup> Sono vietate l’apertura e la gestione di succursali, filiali e rappresentanze nonché di conti bancari da parte di banche svizzere nella Repubblica popolare democratica di Corea.
 
@@ -271,7 +290,7 @@ D’intesa con gli uffici competenti del DFAE e previa autorizzazione del comita
 - c. garantire l’attività delle Nazioni Unite, delle sue agenzie specializzate e delle sue organizzazioni correlate;
 - d. ulteriori scopi compatibili con le pertinenti risoluzioni del Consiglio di sicurezza delle Nazioni Unite.
 
-###### Art. 13[^42] Divieto concernente il sostegno finanziario del commercio
+###### Art. 13[^41] Divieto concernente il sostegno finanziario del commercio
 
 <sup>1</sup> È vietato qualunque tipo di sostegno finanziario pubblico o privato del commercio con la Repubblica popolare democratica di Corea, inclusa la concessione di crediti, garanzie e assicurazioni alle esportazioni.
 
@@ -286,19 +305,19 @@ D’intesa con gli uffici competenti del DFAE e previa autorizzazione del comita
 - c. persone fisiche, imprese e organizzazioni di cui all’allegato 1;
 - d. persone fisiche, imprese e organizzazioni che operano in nome o per conto del Governo oppure persone, imprese e organizzazioni di cui alle lettere b e c.
 
-###### Art. 15[^43] Divieti concernenti il traffico marittimo[^44]
+###### Art. 15[^42] Divieti concernenti il traffico marittimo[^43]
 
-<sup>1</sup> È vietato stipulare con la Repubblica popolare democratica di Corea contratti di noleggio o di leasing per navi iscritte nel registro svizzero.[^45]
+<sup>1</sup> È vietato stipulare con la Repubblica popolare democratica di Corea contratti di noleggio o di leasing per navi iscritte nel registro svizzero.[^44]
 
-<sup>2</sup> È vietato fornire servizi di assistenza agli equipaggi di navi della Repubblica popolare democratica di Corea o fornire tali servizi nella Repubblica popolare democratica di Corea.[^46]
+<sup>2</sup> È vietato fornire servizi di assistenza agli equipaggi di navi della Repubblica popolare democratica di Corea o fornire tali servizi nella Repubblica popolare democratica di Corea.[^45]
 
 <sup>3</sup> I divieti di cui ai capoversi 1 e 2 valgono anche per le persone fisiche, le imprese e le organizzazioni di cui all’allegato 1, nonché per tutte le altre persone fisiche, imprese e organizzazioni che hanno violato le misure della presente ordinanza o che agiscono in nome o per conto delle suddette persone fisiche, imprese o organizzazioni.
 
 <sup>4</sup> D’intesa con gli uffici competenti del DFAE e in conformità alle decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 3.
 
-<sup>5</sup> È vietato registrare navi nella Repubblica popolare democratica di Corea, ottenere l’autorizzazione affinché una nave batta la bandiera della Repubblica popolare democratica di Corea o essere proprietario, assuntore di leasing o gestore di una nave battente bandiera della Repubblica popolare democratica di Corea, noleggiare una simile nave oppure fornire servizi correlati, inclusi servizi assicurativi.[^47]
+<sup>5</sup> È vietato registrare navi nella Repubblica popolare democratica di Corea, ottenere l’autorizzazione affinché una nave batta la bandiera della Repubblica popolare democratica di Corea o essere proprietario, assuntore di leasing o gestore di una nave battente bandiera della Repubblica popolare democratica di Corea, noleggiare una simile nave oppure fornire servizi correlati, inclusi servizi assicurativi.[^46]
 
-<sup>5bis</sup> È vietata qualsiasi attività di trasbordo da una nave a un’altra con navi che battono la bandiera della Repubblica popolare democratica di Corea di beni provenienti dalla Repubblica popolare democratica di Corea o ad essa destinati nonché fornire qualsiasi forma di assistenza a tali attività trasbordo.[^48]
+<sup>5bis</sup> È vietata qualsiasi attività di trasbordo da una nave a un’altra con navi che battono la bandiera della Repubblica popolare democratica di Corea di beni provenienti dalla Repubblica popolare democratica di Corea o ad essa destinati nonché fornire qualsiasi forma di assistenza a tali attività trasbordo.[^47]
 
 <sup>6</sup> è vietato fornire servizi di assicurazione o riassicurazione per navi appartenenti alla Repubblica popolare democratica di Corea o da essa controllate o gestite.
 
@@ -307,11 +326,11 @@ D’intesa con gli uffici competenti del DFAE e previa autorizzazione del comita
 È vietato fornire servizi di assicurazione o riassicurazione per navi se c’è motivo di ritenere che:
 
 - a. a bordo di queste navi ci siano stati beni la cui vendita, fornitura, esportazione o transito viola la presente ordinanza; o
-- b. con queste navi siano state svolte attività vietate secondo la presente ordinanza.[^49]
+- b. con queste navi siano state svolte attività vietate secondo la presente ordinanza.[^48]
 
 <sup>7</sup>
 
-D’intesa con gli uffici competenti del DFAE e in conformità alle decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 6 e 6<sup>bis</sup> se le attività delle navi servono esclusivamente:[^50]
+D’intesa con gli uffici competenti del DFAE e in conformità alle decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 6 e 6<sup>bis</sup> se le attività delle navi servono esclusivamente:[^49]
 
 - a. a soddisfare il fabbisogno vitale e non sono esercitate da persone e imprese della Repubblica popolare democratica di Corea per conseguire entrate; o
 - b. a scopi umanitari.
@@ -321,7 +340,7 @@ D’intesa con gli uffici competenti del DFAE e in conformità alle decisioni de
 Il Consiglio federale può decidere la cancellazione delle navi iscritte nel registro svizzero se c’è motivo di ritenere che:
 
 - a. a bordo di queste navi ci siano stati beni la cui vendita, fornitura, esportazione o transito viola la presente ordinanza; o
-- b. con queste navi siano state svolte attività vietate secondo la presente ordinanza.[^51]
+- b. con queste navi siano state svolte attività vietate secondo la presente ordinanza.[^50]
 
 <sup>9</sup>
 
@@ -331,11 +350,11 @@ Il Consiglio federale può decidere la cancellazione delle navi iscritte nel reg
 - b.
   iscrivere nel registro svizzero navi che sono state cancellate dal registro di un altro Paese perché c’è motivo di ritenere che:
   - 1. a bordo di queste navi ci siano stati beni la cui vendita, fornitura, esportazione o transito violano la presente ordinanza; o
-  - 2. con queste navi siano state svolte attività vietate secondo la presente ordinanza.[^52]
+  - 2. con queste navi siano state svolte attività vietate secondo la presente ordinanza.[^51]
 
-<sup>10</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare deroghe al divieto di cui al capoverso 9.[^53]
+<sup>10</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare deroghe al divieto di cui al capoverso 9.[^52]
 
-###### Art. 15a[^54] Divieti concernenti il traffico aereo
+###### Art. 15a[^53] Divieti concernenti il traffico aereo
 
 <sup>1</sup> È vietato stipulare con la Repubblica popolare democratica di Corea contratti di noleggio o di leasing per aerei iscritti in registri svizzeri.
 
@@ -353,39 +372,43 @@ Il Consiglio federale può decidere la cancellazione delle navi iscritte nel reg
 
 ###### Art. 16 Controllo ed esecuzione
 
-<sup>1</sup> La SECO sorveglia l’esecuzione dei provvedimenti di cui agli articoli 3–14, 15 capoversi 4, 6 e 7 e 18.[^55]
+<sup>1</sup> La SECO sorveglia l’esecuzione dei provvedimenti di cui agli articoli 3–14, 15 capoversi 4, 6 e 7 e 18.[^54]
 
-<sup>1bis</sup> L’Ufficio federale dell’aviazione civile sorveglia l’esecuzione dei provvedimenti di cui all’articolo 15*a*.[^56]
+<sup>1bis</sup> L’Ufficio federale dell’aviazione civile sorveglia l’esecuzione dei provvedimenti di cui all’articolo 15*a*.[^55]
 
-<sup>1ter</sup> L’Ufficio svizzero della navigazione marittima sorveglia l’esecuzione dei provvedimenti di cui all’articolo 15, per quanto concerne le navi battenti la bandiera della Svizzera.[^57]
+<sup>1ter</sup> L’Ufficio svizzero della navigazione marittima sorveglia l’esecuzione dei provvedimenti di cui all’articolo 15, per quanto concerne le navi battenti la bandiera della Svizzera.[^56]
 
-<sup>2</sup> La SEM sorveglia l’esecuzione dei provvedimenti di cui agli articoli 2, 2*a*e 2*b*.[^58]
+<sup>2</sup> La SEM sorveglia l’esecuzione dei provvedimenti di cui agli articoli 2, 2*a*e 2*b*.[^57]
 
-<sup>3</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^59].
+<sup>3</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^58].
 
 <sup>4</sup> Su ordine della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, quali la menzione nel registro fondiario di un divieto di disporre dei beni oppure il pignoramento o il suggellamento di beni di lusso.
 
 ###### Art. 17 Controlli dell’importazione, dell’esportazione e del transito
 
-<sup>1</sup> L’UDSC controlla materialmente l’importazione, l’esportazione e il transito di beni da e verso la Repubblica popolare democratica di Corea. In caso di dubbi l’UDSC blocca la spedizione e informa la SECO che decide l’iter da seguire. La SECO può ritirare o confiscare i beni.[^60]
+<sup>1</sup> L’UDSC controlla materialmente l’importazione, l’esportazione e il transito di beni da e verso la Repubblica popolare democratica di Corea. In caso di dubbi l’UDSC blocca la spedizione e informa la SECO che decide l’iter da seguire. La SECO può ritirare o confiscare i beni.[^59]
 
-<sup>2</sup> La persona soggetta all’obbligo di dichiarazione ai sensi dell’articolo 26 della legge del 18 marzo 2005[^61] sulle dogane notifica per iscritto alla SECO i beni da esportare verso la Repubblica popolare democratica di Corea almeno cinque giorni lavorativi prima dell’esportazione prevista. Conformemente alle istruzioni della SECO trasmette la spedizione a un ufficio doganale ai fini di una verifica.
+<sup>2</sup> La persona soggetta all’obbligo di dichiarazione ai sensi dell’articolo 26 della legge del 18 marzo 2005[^60] sulle dogane notifica per iscritto alla SECO i beni da esportare verso la Repubblica popolare democratica di Corea almeno cinque giorni lavorativi prima dell’esportazione prevista. Conformemente alle istruzioni della SECO trasmette la spedizione a un ufficio doganale ai fini di una verifica.
 
 <sup>3</sup> Le partite in transito da o verso la Repubblica popolare democratica di Corea devono essere notificate in anticipo analogamente al capoverso 2.
 
-###### Art. 18 Dichiarazioni obbligatorie
+###### Art. 18[^61] Dichiarazioni obbligatorie
 
-<sup>1</sup> Le persone fisiche, le imprese e le organizzazioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 9 capoversi 1 e 2 li dichiarano senza indugio alla SECO.
+<sup>1</sup> Le persone e le organizzazioni che detengono o amministrano averi oppure sono a conoscenza di averi o risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 9 capoversi 1 e 2 o all’articolo 9*b* capoverso 1 devono dichiararlo senza indugio alla SECO.
 
-<sup>1bis</sup> Le banche devono segnalare immediatamente alla SECO tutti i conti che amministrano per le rappresentanze diplomatiche e consolari della Repubblica popolare democratica di Corea e per i loro collaboratori.[^62]
+<sup>2</sup> Gli istituti finanziari che, conformemente al capoverso 1, hanno dichiarato alla SECO averi da essi detenuti o amministrati, devono comunicare alla SECO entro il 15 febbraio di ogni anno gli importi registrati al 31 dicembre dell’anno precedente.
 
-<sup>2</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, nonché l’oggetto e il valore degli averi e delle risorse economiche bloccati.
+<sup>3</sup> Gli accrediti secondo l’articolo 9 capoverso 7 devono essere dichiarati senza indugio alla SECO.
+
+<sup>4</sup> Gli istituti finanziari devono segnalare immediatamente alla SECO tutti i conti che amministrano per le rappresentanze diplomatiche e consolari della Repubblica popolare democratica di Corea, per i loro collaboratori e per i membri delle loro famiglie.
+
+<sup>5</sup> Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati nonché, per gli accrediti, i nomi degli ordinanti.
 
 ###### Art. 19 Disposizioni penali
 
-<sup>1</sup> Chiunque viola gli articoli 2–15*a*o 22 capoversi 1–5 è punito conformemente all’articolo 9 LEmb.[^63]
+<sup>1</sup> Chiunque viola gli articoli 2–15*a*o 22 capoversi 1–5 è punito conformemente all’articolo 9 LEmb.[^62]
 
-<sup>2</sup> Chiunque viola gli articoli 17 capoverso 2 o 3, 18 o 22 capoverso 6 è punito conformemente all’articolo 10 LEmb.[^64]
+<sup>2</sup> Chiunque viola gli articoli 17 capoverso 2 o 3, 18 o 22 capoverso 6 è punito conformemente all’articolo 10 LEmb.[^63]
 
 <sup>3</sup> Le violazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può ordinare sequestri e confische.
 
@@ -401,7 +424,7 @@ Il Consiglio federale può decidere la cancellazione delle navi iscritte nel reg
 
 ###### Art. 21 Abrogazione di un altro atto normativo
 
-L’ordinanza del 25 ottobre 2006[^65] che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea è abrogata.
+L’ordinanza del 25 ottobre 2006[^64] che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea è abrogata.
 
 ###### Art. 22 Disposizioni transitorie
 
@@ -409,15 +432,15 @@ L’ordinanza del 25 ottobre 2006[^65] che istituisce provvedimenti nei confront
 
 <sup>2</sup> Le partecipazioni e le relazioni esistenti secondo l’articolo 11 capoverso 2 devono essere interrotte definitivamente entro il 2 giugno 2016.
 
-<sup>3</sup> ...[^66]
+<sup>3</sup> …[^65]
 
-<sup>4</sup> Le succursali, le filiali e le rappresentanze nonché i conti bancari delle banche svizzere esistenti nella Repubblica popolare democratica di Corea devono essere chiusi entro il 31 marzo 2017.[^67]
+<sup>4</sup> Le succursali, le filiali e le rappresentanze nonché i conti bancari delle banche svizzere esistenti nella Repubblica popolare democratica di Corea devono essere chiusi entro il 31 marzo 2017.[^66]
 
-<sup>5</sup> I conti bancari in soprannumero secondo l’articolo 10*a* capoversi 1 e 2 devono essere chiusi entro il 31 marzo 2017.[^68]
+<sup>5</sup> I conti bancari in soprannumero secondo l’articolo 10*a* capoversi 1 e 2 devono essere chiusi entro il 31 marzo 2017.[^67]
 
-<sup>6</sup> La cessazione delle relazioni commerciali di cui ai capoversi 1–5 deve essere comunicata immediatamente alla SECO.[^69]
+<sup>6</sup> La cessazione delle relazioni commerciali di cui ai capoversi 1–5 deve essere comunicata immediatamente alla SECO.[^68]
 
-###### Art. 22a[^70] Disposizioni transitorie della modifica del 18 ottobre 2017
+###### Art. 22a[^69] Disposizioni transitorie della modifica del 18 ottobre 2017
 
 <sup>1</sup>
 
@@ -446,9 +469,9 @@ Allegato 1
 
 **Nota**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^71].
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^70].
 
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^72].
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^71].
 
 Allegato 2
 
@@ -456,8 +479,8 @@ Allegato 2
 
 # Materiale d’armamento e beni in relazione con armi di distruzione di massa
 
-- 1. Beni di cui all’allegato 1 dell’ordinanza del 25 febbraio 1998[^73] sul materiale bellico;
-- 2. beni di cui all’allegato 2 parte 1 dell’ordinanza del 3 giugno 2016[^74] sul controllo dei beni a duplice impiego (OBDI);
+- 1. Beni di cui all’allegato 1 dell’ordinanza del 25 febbraio 1998[^72] sul materiale bellico;
+- 2. beni di cui all’allegato 2 parte 1 dell’ordinanza del 3 giugno 2016[^73] sul controllo dei beni a duplice impiego (OBDI);
 - 3. beni di cui all’allegato 2 parte 2 OBDI;
 - 4. beni di cui all’allegato 3 OBDI;
 - 5. tutti i beni rimanenti non compresi nei numeri 1 e 4 che possono essere impiegati nell’ambito di attività militari, come materiale bellico o beni militari speciali;
@@ -569,9 +592,9 @@ Allegato 6
 
 ## Nota
 
-1. Il presente allegato corrisponde alla lista delle navi designate Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^75].
+1. Il presente allegato corrisponde alla lista delle navi designate Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^74].
 
-2. In generale, la SECO inserisce la lista nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^76].
+2. In generale, la SECO inserisce la lista nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^75].
 
 Allegato 7
 
@@ -602,77 +625,76 @@ Allegato 8
 
 [^1]: RS 946.231
 [^2]: Le risoluzioni sono consultabili in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
-[^3]: Nuovo testo giusta il n. I 6 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^3]: Nuovo testo giusta la cifra I n. 6 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
 [^4]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^5]: Nova espr. giusta il n. I 6 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236). Di detta mod. é tenuto conto in tutto il presente testo.
-[^6]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^7]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^8]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^9]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^10]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
+[^5]: Nova espr. giusta la cifra I n. 6 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236). Di detta mod. é tenuto conto in tutto il presente testo.
+[^6]: Introdotto dalla cifra II dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^7]: Introdotto dalla cifra II dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^8]: Nuovo testo giusta la cifra I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^9]: Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^10]: Nuovo testo giusta la cifra I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
 [^11]: RS 946.202
 [^12]: RS 514.51
-[^13]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^13]: Introdotto dalla cifra II dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
 [^14]: Correzione del 23 mag. 2018 (RU 2018 2137).
-[^15]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019 (RU 2019 3509).
-[^16]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
-[^17]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^18]: Introdotto dal n. I dell’O del 22 feb. 2017 (RU 2017 653). Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^19]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^20]: Introdotta dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^21]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^22]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^23]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^24]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^25]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^26]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^27]: Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^28]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^29]: Abrogato dal n. I dell’O del 25 apr. 2018, con effetto dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^30]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^31]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^32]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^33]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^34]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^35]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^36]: Nuovo testo giusta il n. I 6 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^37]: Nuovo testo giusta il n. I 6 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^38]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta il n. I 6 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^39]: Introdotto dal n. I 6 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
-[^40]: Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^41]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^42]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^43]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^44]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^45]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^46]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^47]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^48]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^49]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^50]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^51]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^52]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^53]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^54]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^55]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^56]: Introdotto dal n. I dell’O del 22 feb. 2017 (RU 2017 653). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^57]: Introdotto dal n. I dell’O del 22 feb. 2017 (RU 2017 653). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^58]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^59]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^60]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^61]: RS 631.0
-[^62]: Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^63]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^64]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^65]: [RU 2006 4237; 2009 3179; 2013 255 n. I 11, 2357; 2015 3119; 2016 671 n. I 9]
-[^66]: Abrogato dal n. I dell’O del 22 feb. 2017, con effetto dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^67]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^68]: Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^69]: Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^70]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^71]: La lista è consultabile sul sito www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1718 Sanctions Committee (DPRK) > Sanctions List Materials.
-[^72]: La banca dati SESAM è liberamente accessibile sul sito www.seco.admin.ch > Politica esterna & Cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. La versione cartacea della lista può essere ordinata presso la SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^73]: RS 514.511
-[^74]: RS 946.202.1
-[^75]: La lista delle navi designate può essere consultata sul sito: www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comités des sanctions 1718 > Matériaux relatifs à la liste de sanctions.
-[^76]: La banca dati SESAM è liberamente accessibile sul sito www.seco.admin.ch > Politica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo rivolgendosi a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^15]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° dic. 2019 (RU 2019 3509).
+[^16]: Nuovo testo giusta la cifra I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
+[^17]: Nuovo testo giusta la cifra I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^18]: Introdotto dalla cifra II dell’O del 22 feb. 2017 (RU 2017 653). Abrogato dalla cifra II dell’O del 18 ott. 2017, con effetto dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^19]: Abrogato dalla cifra II dell’O del 18 ott. 2017, con effetto dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^20]: Introdotta dalla cifra II dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^21]: Introdotto dalla cifra II dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^22]: Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^23]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^24]: Introdotto dalla cifra I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^25]: Introdotto dalla cifra I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^26]: Introdotto dalla cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^27]: Introdotto dalla cifra I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^28]: Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^29]: Abrogato dalla cifra I dell’O del 25 apr. 2018, con effetto dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^30]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^31]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^32]: Introdotto dalla cifra I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^33]: Introdotto dalla cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^34]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^35]: Nuovo testo giusta la cifra I n. 3 dell’O del 25 set. 2026 concernente la modifica di ordinanze sulle sanzioni in relazione alla proliferazione e al finanziamento del terrorismo, in vigore dal 1° nov. 2026 (RU 2026 501).
+[^36]: Introdotto dalla cifra I n. 3 dell’O del 25 set. 2026 concernente la modifica di ordinanze sulle sanzioni in relazione alla proliferazione e al finanziamento del terrorismo, in vigore dal 1° nov. 2026 (RU 2026 501).
+[^37]: Introdotto dalla cifra I n. 3 dell’O del 25 set. 2026 concernente la modifica di ordinanze sulle sanzioni in relazione alla proliferazione e al finanziamento del terrorismo, in vigore dal 1° nov. 2026 (RU 2026 501).
+[^38]: Nuovo testo giusta la cifra I n. 3 dell’O del 25 set. 2026 concernente la modifica di ordinanze sulle sanzioni in relazione alla proliferazione e al finanziamento del terrorismo, in vigore dal 1° nov. 2026 (RU 2026 501).
+[^39]: Introdotto dalla cifra I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^40]: Nuovo testo giusta la cifra I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^41]: Nuovo testo giusta la cifra I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^42]: Nuovo testo giusta la cifra I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^43]: Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^44]: Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^45]: Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^46]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^47]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^48]: Introdotto dalla cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^49]: Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^50]: Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^51]: Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^52]: Introdotto dalla cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^53]: Introdotto dalla cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^54]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^55]: Introdotto dalla cifra I dell’O del 22 feb. 2017 (RU 2017 653). Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^56]: Introdotto dalla cifra I dell’O del 22 feb. 2017 (RU 2017 653). Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^57]: Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^58]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^59]: Nuovo testo giusta la cifra I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^60]: RS 631.0
+[^61]: Nuovo testo giusta la cifra I n. 3 dell’O del 25 set. 2026 concernente la modifica di ordinanze sulle sanzioni in relazione alla proliferazione e al finanziamento del terrorismo, in vigore dal 1° nov. 2026 (RU 2026 501).
+[^62]: Nuovo testo giusta la cifra I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^63]: Nuovo testo giusta la cifra I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^64]: [RU 2006 4237; 2009 3179; 2013 255 cifra I n. 11, 2357; 2015 3119; 2016 671 cifra I n. 9]
+[^65]: Abrogato dalla cifra I dell’O del 22 feb. 2017, con effetto dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^66]: Nuovo testo giusta la cifra I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^67]: Introdotto dalla cifra I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^68]: Introdotto dalla cifra I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^69]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^70]: La lista è consultabile sul sito www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1718 Sanctions Committee (DPRK) > Sanctions List Materials.
+[^71]: La banca dati SESAM è liberamente accessibile sul sito www.seco.admin.ch > Politica esterna & Cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. La versione cartacea della lista può essere ordinata presso la SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^72]: RS 514.511
+[^73]: RS 946.202.1
+[^74]: La lista delle navi designate può essere consultata sul sito: www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comités des sanctions 1718 > Matériaux relatifs à la liste de sanctions.
+[^75]: La banca dati SESAM è liberamente accessibile sul sito www.seco.admin.ch > Politica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo rivolgendosi a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
