@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordonnance du 28 juin 2000 sur l'aménagement du territoire (OAT)"
 short: "OAT"
 lang: "fr"
-version: "2026-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2000-310-20260701-fr-xml-3.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20261101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-310-20261101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’aménagement du territoire
 
 (OAT)
 
-du 28 juin 2000 (État le 1<sup>er</sup> juillet 2026)
+du 28 juin 2000 (État le 1<sup>er</sup> novembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -508,26 +508,30 @@ Sauf disposition contraire du droit cantonal, elles doivent en sus remplir les c
 
 ###### Art. 32b Installations solaires sur des biens culturels
 
+<sup>1</sup>
+
 Sont considérés comme des biens culturels d’importance cantonale ou nationale (art. 18*a*, al. 3, LAT):
 
 - a.[^33] les biens culturels au sens de l’art. 1, let. a et b, de l’ordonnance du 29 octobre 2014 sur la protection des biens culturels en cas de conflit armé, de catastrophe ou de situation d’urgence[^34];
-- b. les périmètres, ensembles et éléments individuels figurant à l’Inventaire fédéral des sites construits d’importance nationale à protéger en Suisse et assortis d’un objectif de sauvegarde A[^35];
-- c. les biens culturels d’importance nationale ou régionale répertoriés dans un autre inventaire adopté par la Confédération sur la base de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)[^36];
+- b.[^35] les parties de site, respectivement les périmètres, ensembles et éléments individuels figurant à l’Inventaire fédéral des sites construits d’importance nationale à protéger en Suisse et assortis de l’objectif «sauvegarde de la substance» visé à l’art. 9, al. 4, let. a, première partie de la phrase, de l’ordonnance du 13 novembre 2019 concernant l’Inventaire fédéral des sites construits à protéger en Suisse[^36];
+- c. les biens culturels d’importance nationale ou régionale répertoriés dans un autre inventaire adopté par la Confédération sur la base de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)[^37];
 - d. les biens culturels d’importance nationale ou régionale auxquels des contributions fédérales au sens de l’art. 13 LPN ont été accordées;
 - e. les constructions et installations entrant dans le champ d’application de l’art. 24*d*, al. 2, LAT ou de l’art. 39, al. 2, de la présente ordonnance en raison de la protection dont elles bénéficient;
 - f. les objets qui, dans le plan directeur approuvé par la Confédération, sont désignés comme étant des biens culturels d’importance cantonale au sens de l’art. 18*a*, al. 3, LAT.
 
-###### Art. 32c[^37] Installations solaires liées à des constructions ou des installations hors de la zone à bâtir (art. 24 LAT)[^38]
+<sup>2</sup> Les nouvelles constructions et les constructions de remplacement édifiées dans une partie de site, respectivement un périmètre ou un ensemble visé à l’al. 1, let. b, font partie d’un bien culturel d’importance nationale dès le moment de la réception de l’ouvrage par l’autorité compétente. Si l’édification de la nouvelle construction ou de la construction de remplacement inclut la pose d’une installation solaire sur l’ouvrage ou contre celui-ci, l’art. 18*a*, al. 1, LAT s’applique. Sont réservées les dispositions du droit cantonal visées à l’art. 18*a*, al. 2, let. b, LAT.[^38]
 
-<sup>1</sup> Les installations solaires liées à des constructions ou des installations situées hors de la zone à bâtir et raccordées au réseau électrique peuvent notamment être autorisées comme étant imposées par leur destination lorsqu’elles forment une unité visuelle avec des constructions ou des installations qui existent légalement et dont l’existence à long terme est vraisemblable.[^39]
+###### Art. 32c[^39] Installations solaires liées à des constructions ou des installations hors de la zone à bâtir (art. 24 LAT)[^40]
 
-<sup>2</sup> Si l’installation solaire requiert une planification, le projet doit se fonder sur une base correspondante.[^40]
+<sup>1</sup> Les installations solaires liées à des constructions ou des installations situées hors de la zone à bâtir et raccordées au réseau électrique peuvent notamment être autorisées comme étant imposées par leur destination lorsqu’elles forment une unité visuelle avec des constructions ou des installations qui existent légalement et dont l’existence à long terme est vraisemblable.[^41]
+
+<sup>2</sup> Si l’installation solaire requiert une planification, le projet doit se fonder sur une base correspondante.[^42]
 
 <sup>3</sup> Une pesée des intérêts complète est effectuée dans tous les cas.
 
 <sup>4</sup> Les installations et les parties d’installation qui ne satisfont plus aux conditions d’autorisation sont démontées.
 
-###### Art. 32d[^41] Installations solaires indépendantes hors de la zone à bâtir qui ne revêtent pas un intérêt national (art. 24<sup>ter</sup> LAT)
+###### Art. 32d[^43] Installations solaires indépendantes hors de la zone à bâtir qui ne revêtent pas un intérêt national (art. 24<sup>ter</sup> LAT)
 
 <sup>1</sup> Hors de la zone à bâtir, les installations solaires indépendantes qui ne revêtent pas un intérêt national sont considérées comme imposées par leur destination aux conditions de l’art. 24<sup>ter</sup> LAT.
 
@@ -537,7 +541,7 @@ Sont considérés comme des biens culturels d’importance cantonale ou national
 
 <sup>4</sup> Le droit cantonal règle les compétences et la procédure pour l’exécution par substitution pour ce qui concerne l’obligation de démantèlement au sens de l’art. 24<sup>ter</sup>, al. 3, LAT.
 
-###### Art. 32e[^42] Installations destinées à l’utilisation de l’énergie issue de la biomasse (art. 24<sup>quater</sup> LAT)
+###### Art. 32e[^44] Installations destinées à l’utilisation de l’énergie issue de la biomasse (art. 24<sup>quater</sup> LAT)
 
 <sup>1</sup>
 
@@ -558,7 +562,7 @@ Le stockage temporaire de matières premières ou de produits finis hors de la z
 
 <sup>4</sup> Une pesée des intérêts complète est effectuée dans tous les cas.
 
-###### Art. 32f[^43] Installations destinées à transformer de l’énergie renouvelable en hydrogène, en méthane ou en d’autres hydrocarbures synthétiques (art. 24<sup>quater</sup> LAT)
+###### Art. 32f[^45] Installations destinées à transformer de l’énergie renouvelable en hydrogène, en méthane ou en d’autres hydrocarbures synthétiques (art. 24<sup>quater</sup> LAT)
 
 <sup>1</sup>
 
@@ -572,25 +576,25 @@ Les installations de transformation d’énergies renouvelables à base d’hydr
 
 <sup>3</sup> Une pesée des intérêts complète est effectuée dans tous les cas.
 
-###### Art. 32g[^44] Conduites de réseaux thermiques (art. 24<sup>quinquies</sup> LAT)
+###### Art. 32g[^46] Conduites de réseaux thermiques (art. 24<sup>quinquies</sup> LAT)
 
 <sup>1</sup> Les conduites de réseaux thermiques hors de la zone à bâtir peuvent en particulier être autorisées comme étant imposées par leur destination lorsque le tracé est aussi direct que possible et que cela permet ainsi une utilisation plus efficace de l’énergie.
 
 <sup>2</sup> Une pesée des intérêts complète est effectuée dans tous les cas.
 
-###### Art. 32h[^45] Installations de télécommunication mobile (art. 24<sup>bis</sup>, al. 1, 2<sup>e</sup> phrase, LAT)
+###### Art. 32h[^47] Installations de télécommunication mobile (art. 24<sup>bis</sup>, al. 1, 2<sup>e</sup> phrase, LAT)
 
 <sup>1</sup> En plus des cas prévus à l’art. 24<sup>bis</sup>, al. 2 et 3, LAT, les installations de télécommunication mobile nécessaires sont imposées par leur destination lorsqu’elles sont intégrées dans un pylône à haute tension ou aménagées d’une autre manière à l’intérieur de la silhouette d’une infrastructure existante ou nouvelle. L’autorisation doit dépendre de l’existence de l’installation dans laquelle l’installation de téléphonie mobile sera intégrée.
 
 <sup>2</sup> Une pesée des intérêts complète est effectuée dans tous les cas.
 
-## Section 4 Zones spéciales non constructibles[^46]
+## Section 4 Zones spéciales non constructibles[^48]
 
-###### Art. 33 Petites entités urbanisées hors de la zone à bâtir[^47]
+###### Art. 33 Petites entités urbanisées hors de la zone à bâtir[^49]
 
 Pour assurer le maintien de petites entités urbanisées sises hors de la zone à bâtir, des zones spéciales au sens de l’art. 18 LAT, telles que les zones de hameaux ou les zones de maintien de l’habitat rural, peuvent être délimitées si la carte ou le texte du plan directeur cantonal (art. 8 LAT) le prévoit.
 
-###### Art. 33a[^48] Zones non constructibles incluant des utilisations soumises à compensation (art. 18<sup>bis</sup> LAT)
+###### Art. 33a[^50] Zones non constructibles incluant des utilisations soumises à compensation (art. 18<sup>bis</sup> LAT)
 
 <sup>1</sup> L’amélioration de la situation générale s’évalue à l’aide d’une pesée des intérêts complète au regard des buts et des principes de l’aménagement du territoire et en tenant compte en particulier de la structure du milieu bâti, de la culture du bâti, du paysage, des terres cultivables et de la biodiversité.
 
@@ -598,7 +602,7 @@ Pour assurer le maintien de petites entités urbanisées sises hors de la zone �
 
 <sup>3</sup> Les utilisations soumises à compensation ne peuvent être réalisées et exercées que si les compensations et les améliorations nécessaires ont été effectuées ou garanties et aussi longtemps qu’elles existent.
 
-## Section 5 Conformité à l’affectation de la zone agricole[^49]
+## Section 5 Conformité à l’affectation de la zone agricole[^51]
 
 ###### Art. 34 Constructions et installations conformes à l’affectation de la zone agricole: conditions générales (art. 16a, al. 1 à 3, LAT)
 
@@ -629,7 +633,7 @@ Une autorisation ne peut être délivrée que:
 
 <sup>5</sup> Les constructions et installations qui servent à l’agriculture pratiquée en tant que loisir ne sont pas réputées conformes à l’affectation de la zone agricole.
 
-###### Art. 34a[^50] Constructions et installations nécessaires à la production d’énergie à partir de biomasse (art. 16a, al. 1<sup>bis</sup> LAT)
+###### Art. 34a[^52] Constructions et installations nécessaires à la production d’énergie à partir de biomasse (art. 16a, al. 1<sup>bis</sup> LAT)
 
 <sup>1</sup>
 
@@ -637,7 +641,7 @@ Sont admissibles les constructions et les installations nécessaires pour:
 
 - a. la production de carburant ou de combustible;
 - b. la production de courant par couplage chaleur-force à partir du carburant ou du combustible généré;
-- c.[^51] …
+- c.[^53] …
 - d. les conduites destinées au transport de l’énergie produite vers les utilisateurs adéquats, ainsi qu’à l’acheminement de la biomasse et à l’évacuation des résidus de la production d’énergie;
 - e. le traitement de la biomasse acheminée et des résidus de la production d’énergie.
 
@@ -646,23 +650,23 @@ Sont admissibles les constructions et les installations nécessaires pour:
 Sont également admissibles les constructions et les installations nécessaires pour la production de chaleur à partir de biomasse ligneuse et la distribution de la chaleur produite si:
 
 - a. les installations nécessaires sont placées dans des bâtiments centraux existant à l’intérieur de l’exploitation agricole et qui ne sont plus utilisés pour l’agriculture, et
-- b. les parties constitutives de ces installations répondent aux normes actuelles de haute efficacité énergétique.[^52]
+- b. les parties constitutives de ces installations répondent aux normes actuelles de haute efficacité énergétique.[^54]
 
 <sup>2</sup> Les substrats utilisés doivent provenir à raison de la moitié au moins de leur masse de l’exploitation elle-même ou d’entreprises agricoles distantes, en règle générale, de 15 km au maximum par la route. Cette partie doit représenter 10 % au moins de la valeur énergétique de tous les substrats utilisés. Les sources des autres substrats de la biomasse doivent être situées, en règle générale, à une distance de 50 km au maximum par la route. Des distances plus longues peuvent être autorisée à titre exceptionnel.
 
-<sup>3</sup> L’installation complète doit faire partie d’une exploitation agricole et contribuer à une utilisation efficace des énergies renouvelables.[^53]
+<sup>3</sup> L’installation complète doit faire partie d’une exploitation agricole et contribuer à une utilisation efficace des énergies renouvelables.[^55]
 
 <sup>4</sup> Les conditions de l’art. 34, al. 4, doivent être remplies.
 
-###### Art. 34b[^54] Constructions et installations pour la détention et l’utilisation de chevaux (art. 16a<sup>bis</sup> LAT)
+###### Art. 34b[^56] Constructions et installations pour la détention et l’utilisation de chevaux (art. 16a<sup>bis</sup> LAT)
 
-<sup>1</sup> Sont considérées comme des entreprises agricoles les entreprises au sens des art. 5 ou 7 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)[^55].
+<sup>1</sup> Sont considérées comme des entreprises agricoles les entreprises au sens des art. 5 ou 7 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)[^57].
 
 <sup>2</sup> Dans les exploitations agricoles existantes qui ne remplissent pas les conditions fixées aux art. 5 ou 7 LDFR relatives aux unités de main-d’œuvre standard, des travaux de transformation destinés à la détention de chevaux dans des constructions et installations existantes et les installations extérieures nécessaires pour une détention convenable des animaux peuvent être autorisés lorsqu’une base fourragère provenant majoritairement de l’exploitation et des pâturages pour la détention des chevaux sont disponibles.
 
 <sup>3</sup>
 
-L’enclos aménagé de façon à permettre aux animaux de s’y mouvoir librement tous les jours et par tous les temps au sens de l’art. 2, al. 3, let. f, de l’ordonnance du 23 avril 2008 sur la protection des animaux[^56] (aire de sortie toutes saisons) doit remplir les conditions suivantes:
+L’enclos aménagé de façon à permettre aux animaux de s’y mouvoir librement tous les jours et par tous les temps au sens de l’art. 2, al. 3, let. f, de l’ordonnance du 23 avril 2008 sur la protection des animaux[^58] (aire de sortie toutes saisons) doit remplir les conditions suivantes:
 
 - a. il doit être attenant à l’écurie; là où cela n’est pas possible, une éventuelle place pour l’utilisation des chevaux doit aussi faire office d’aire de sortie toutes saisons; si le nombre de chevaux nécessite une aire de sortie supplémentaire, celle-ci peut être séparée de l’écurie;
 - b. dans la mesure où l’aire de sortie toutes saisons excède la surface minimale prévue par la législation sur la protection des animaux, la consolidation du sol doit pouvoir être éliminée sans grands efforts; l’aire de sortie toutes saisons ne doit toutefois pas excéder la surface recommandée par la législation sur la protection des animaux.
@@ -688,7 +692,7 @@ Les places pour l’utilisation des chevaux, telles que les terrains d’équita
 
 Une construction ou une installation destinée à la garde d’animaux de rente et dont une seule personne physique est propriétaire peut être érigée pour plusieurs exploitations:
 
-- a.[^57] si les exploitations constituent une communauté d’exploitation ou une communauté partielle d’exploitation reconnue par l’autorité cantonale compétente;
+- a.[^59] si les exploitations constituent une communauté d’exploitation ou une communauté partielle d’exploitation reconnue par l’autorité cantonale compétente;
 - b. si le contrat signé par tous les membres de la communauté est joint à la demande, et
 - c. si la durée minimale du contrat est de dix ans au moment de l’octroi de l’autorisation de construire.
 
@@ -696,7 +700,7 @@ Une construction ou une installation destinée à la garde d’animaux de rente 
 
 <sup>1</sup>
 
-Est considérée comme un développement interne (art. 16*a*, al. 2, LAT) l’édification de constructions et installations destinées à la garde d’animaux de rente selon un mode de production indépendant du sol lorsque:[^58]
+Est considérée comme un développement interne (art. 16*a*, al. 2, LAT) l’édification de constructions et installations destinées à la garde d’animaux de rente selon un mode de production indépendant du sol lorsque:[^60]
 
 - a. la marge brute du secteur de production indépendante du sol est inférieure à celle de la production dépendante du sol, ou
 - b. le potentiel en matières sèches de la culture végétale représente au moins 70 % des besoins en matières sèches des animaux de rente.
@@ -707,7 +711,7 @@ Est considérée comme un développement interne (art. 16*a*, al. 2, LAT) l’é
 
 ###### Art. 37 Développement interne dans le domaine de la culture maraîchère et de l’horticulture productrice
 
-<sup>1</sup> L’édification de constructions et installations destinées à la culture maraîchère et à l’horticulture selon un mode de production indépendant du sol est réputée développement interne (art. 16*a*, al. 2, LAT) si la surface de production indépendante du sol n’excède pas 35 % de la surface maraîchère ou horticole cultivée et n’est pas supérieure à 5000 m<sup>2</sup>.[^59]
+<sup>1</sup> L’édification de constructions et installations destinées à la culture maraîchère et à l’horticulture selon un mode de production indépendant du sol est réputée développement interne (art. 16*a*, al. 2, LAT) si la surface de production indépendante du sol n’excède pas 35 % de la surface maraîchère ou horticole cultivée et n’est pas supérieure à 5000 m<sup>2</sup>.[^61]
 
 <sup>2</sup> La production est réputée indépendante du sol s’il n’y a pas de lien suffisamment étroit avec le sol.
 
@@ -715,7 +719,7 @@ Est considérée comme un développement interne (art. 16*a*, al. 2, LAT) l’é
 
 Les cantons déterminent, dans le cadre de l’élaboration de leur plan directeur ou par voie législative, les exigences à respecter lors de la délimitation de zones au sens de l’art. 16*a*, al. 3, LAT; à cet égard, les buts et les principes énoncés aux art. 1 et 3 LAT sont déterminants.
 
-## Section 5a[^60] Priorité de l’agriculture dans la zone agricole
+## Section 5a[^62] Priorité de l’agriculture dans la zone agricole
 
 (art. 16, al. 5, LAT)
 
@@ -742,11 +746,11 @@ En cas de plainte contre les odeurs ou le bruit, en cas de non-respect éventuel
 
 <sup>5</sup> Une autorisation de construire qui nécessite une protection plus élevée du point de vue du droit de l’environnement devient caduque si un conflit avec des émissions olfactives ou sonores provenant de l’agriculture survient ultérieurement.
 
-## Section 6[^61] Exceptions pour les constructions et installations hors de la zone à bâtir
+## Section 6[^63] Exceptions pour les constructions et installations hors de la zone à bâtir
 
-###### Art. 39 Constructions protégées en tant qu’éléments caractéristiques du paysage[^62]
+###### Art. 39 Constructions protégées en tant qu’éléments caractéristiques du paysage[^64]
 
-<sup>1</sup> …[^63]
+<sup>1</sup> …[^65]
 
 <sup>2</sup>
 
@@ -757,13 +761,13 @@ Les cantons peuvent autoriser, au titre de constructions dont l’implantation e
 - c. si la conservation à long terme de ces constructions ne peut être assurée d’une autre manière, et
 - d. si le plan directeur cantonal définit les critères permettant de juger si les paysages et les constructions sont dignes de protection.
 
-<sup>3</sup> Des autorisations ne peuvent être délivrées sur la base du présent article que si les caractéristiques essentielles de l’aspect extérieur, de la structure architecturale de la construction et des environs sont conservées.[^64]
+<sup>3</sup> Des autorisations ne peuvent être délivrées sur la base du présent article que si les caractéristiques essentielles de l’aspect extérieur, de la structure architecturale de la construction et des environs sont conservées.[^66]
 
-<sup>4</sup> Une autorisation fondée sur l’al. 2 devient caduque si la construction ou, pour autant que cela relève de la responsabilité du propriétaire, le paysage environnant n’est plus digne de protection.[^65]
+<sup>4</sup> Une autorisation fondée sur l’al. 2 devient caduque si la construction ou, pour autant que cela relève de la responsabilité du propriétaire, le paysage environnant n’est plus digne de protection.[^67]
 
-<sup>5</sup> En cas de modification illégale apportée dans un paysage au sens de l’al. 2, une autorité cantonale veille à ce qu’une décision de remise en état conforme au droit soit prise et exécutée.[^66]
+<sup>5</sup> En cas de modification illégale apportée dans un paysage au sens de l’al. 2, une autorité cantonale veille à ce qu’une décision de remise en état conforme au droit soit prise et exécutée.[^68]
 
-###### Art. 40[^67] Activités accessoires non agricoles (art. 24b LAT)
+###### Art. 40[^69] Activités accessoires non agricoles (art. 24b LAT)
 
 <sup>1</sup>
 
@@ -772,7 +776,7 @@ L’autorisation d’une activité accessoire non agricole présuppose:
 - a. que celle-ci soit effectuée dans les bâtiments centraux de l’entreprise agricole;
 - b. que celle-ci soit conçue de telle façon que l’exploitation de l’entreprise agricole reste assurée;
 - c. que le caractère agricole de la ferme reste pour l’essentiel inchangé;
-- d. qu’on soit en présence d’une entreprise agricole au sens de l’art. 5 ou 7 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^68].
+- d. qu’on soit en présence d’une entreprise agricole au sens de l’art. 5 ou 7 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^70].
 
 <sup>2</sup> La preuve que la survie de l’entreprise dépend d’un revenu complémentaire (art. 24*b*, al. 1, LAT) doit être apportée au moyen d’un concept de gestion.
 
@@ -787,64 +791,64 @@ Sont considérées comme des activités accessoires étroitement liées à l’e
 
 <sup>5</sup> Si les conditions pour une autorisation au sens de l’art. 24*b* LAT ne sont plus remplies, l’autorisation devient caduque. L’autorité compétente le constate par une décision. Sur requête, il sera décidé dans le cadre d’une nouvelle procédure d’autorisation si l’activité accessoire non agricole peut être autorisée en vertu d’une autre disposition.
 
-###### Art. 41[^69] Champ d’application de l’art. 24c LAT
+###### Art. 41[^71] Champ d’application de l’art. 24c LAT
 
 <sup>1</sup> L’art. 24*c* LAT est applicable aux constructions et installations qui ont été érigées ou transformées légalement avant l’attribution du bien-fonds à un territoire non constructible au sens du droit fédéral (constructions et installations érigées selon l’ancien droit).
 
 <sup>2</sup> Il n’est pas applicable aux constructions et installations agricoles isolées et inhabitées.
 
-###### Art. 42 Modifications apportées aux constructions et installations érigées selon l’ancien droit[^70]
+###### Art. 42 Modifications apportées aux constructions et installations érigées selon l’ancien droit[^72]
 
-<sup>1</sup> Une transformation est considérée comme partielle et un agrandissement est considéré comme mesuré lorsque l’identité de la construction ou de l’installation et de ses abords est respectée pour l’essentiel. Sont admises les améliorations de nature esthétique.[^71]
+<sup>1</sup> Une transformation est considérée comme partielle et un agrandissement est considéré comme mesuré lorsque l’identité de la construction ou de l’installation et de ses abords est respectée pour l’essentiel. Sont admises les améliorations de nature esthétique.[^73]
 
-<sup>2</sup> Le moment déterminant pour l’appréciation du respect de l’identité est l’état de la construction ou de l’installation au moment de l’attribution du bien-fonds à un territoire non constructible.[^72]
+<sup>2</sup> Le moment déterminant pour l’appréciation du respect de l’identité est l’état de la construction ou de l’installation au moment de l’attribution du bien-fonds à un territoire non constructible.[^74]
 
 <sup>3</sup>
 
 La question de savoir si l’identité de la construction ou de l’installation est respectée pour l’essentiel est à examiner en fonction de l’ensemble des circonstances. Les règles suivantes doivent en tout cas être respectées:
 
-- a.[^73] à l’intérieur du volume bâti existant, la surface brute de plancher imputable ne peut pas être agrandie de plus de 60 %; cette valeur peut être dépassée, dans la mesure nécessaire, dans les constructions utilisées en tant que résidence principale selon l’ancien droit, pour atteindre au total une surface brute de plancher imputable de 100 m<sup>2</sup>, pour autant que la construction soit entièrement équipée et qu’il soit garanti que l’habitation sera utilisée comme résidence principale;
+- a.[^75] à l’intérieur du volume bâti existant, la surface brute de plancher imputable ne peut pas être agrandie de plus de 60 %; cette valeur peut être dépassée, dans la mesure nécessaire, dans les constructions utilisées en tant que résidence principale selon l’ancien droit, pour atteindre au total une surface brute de plancher imputable de 100 m<sup>2</sup>, pour autant que la construction soit entièrement équipée et qu’il soit garanti que l’habitation sera utilisée comme résidence principale;
 - b. un agrandissement peut être réalisé à l’extérieur du volume bâti existant si les conditions de l’art. 24*c*, al. 4, LAT sont remplies; l’agrandissement total ne peut alors excéder ni 30 % ni 100 m<sup>2</sup>, qu’il s’agisse de la surface brute de plancher imputable ou de la surface totale (somme de la surface brute de plancher imputable et des surfaces brutes annexes); les agrandissements effectués à l’intérieur du volume bâti existant ne comptent que pour moitié;
-- c. les travaux de transformation ne doivent pas permettre une modification importante de l’utilisation de bâtiments habités initialement de manière temporaire.[^74]
+- c. les travaux de transformation ne doivent pas permettre une modification importante de l’utilisation de bâtiments habités initialement de manière temporaire.[^76]
 
-<sup>4</sup> Ne peut être reconstruite que la construction ou l’installation qui pouvait être utilisée conformément à sa destination au moment de sa destruction ou de sa démolition et dont l’utilisation répond toujours à un besoin. Le volume bâti ne peut être reconstruit que dans la mesure correspondant à la surface admissible au sens de l’al. 3, let. b. L’implantation de la construction ou de l’installation de remplacement peut légèrement différer de celle de la construction ou de l’installation antérieure s’il existe des raisons objectives à cela.[^75]
+<sup>4</sup> Ne peut être reconstruite que la construction ou l’installation qui pouvait être utilisée conformément à sa destination au moment de sa destruction ou de sa démolition et dont l’utilisation répond toujours à un besoin. Le volume bâti ne peut être reconstruit que dans la mesure correspondant à la surface admissible au sens de l’al. 3, let. b. L’implantation de la construction ou de l’installation de remplacement peut légèrement différer de celle de la construction ou de l’installation antérieure s’il existe des raisons objectives à cela.[^77]
 
-<sup>5</sup> Les installations solaires visées à l’art. 18*a*, al. 1, LAT ne sont pas prises en compte dans l’examen selon l’art. 24*c* LAT. Une isolation extérieure nécessaire à un assainissement énergétique, une surélévation de la toiture nécessaire à l’isolation ou l’aménagement d’une installation solaire peuvent être autorisés même s’ils entraînent un dépassement des limites fixées à l’al. 3, let. a ou b. Ils n’entraînent pas à eux seuls l’application de l’al. 3, let. b, au lieu de l’al. 3, let. a.[^76]
+<sup>5</sup> Les installations solaires visées à l’art. 18*a*, al. 1, LAT ne sont pas prises en compte dans l’examen selon l’art. 24*c* LAT. Une isolation extérieure nécessaire à un assainissement énergétique, une surélévation de la toiture nécessaire à l’isolation ou l’aménagement d’une installation solaire peuvent être autorisés même s’ils entraînent un dépassement des limites fixées à l’al. 3, let. a ou b. Ils n’entraînent pas à eux seuls l’application de l’al. 3, let. b, au lieu de l’al. 3, let. a.[^78]
 
-###### Art. 42a[^77] Transformation de bâtiments d’habitation agricoles érigés selon le nouveau droit (art. 24d, al. 1, LAT)[^78]
+###### Art. 42a[^79] Transformation de bâtiments d’habitation agricoles érigés selon le nouveau droit (art. 24d, al. 1, LAT)[^80]
 
-<sup>1</sup> Un agrandissement peut être admis conformément à l’art. 24*d*, al. 1 et 3, LAT s’il est nécessaire pour un usage d’habitation répondant aux normes usuelles ou pour un assainissement énergétique.[^79]
+<sup>1</sup> Un agrandissement peut être admis conformément à l’art. 24*d*, al. 1 et 3, LAT s’il est nécessaire pour un usage d’habitation répondant aux normes usuelles ou pour un assainissement énergétique.[^81]
 
-<sup>2</sup> …[^80]
+<sup>2</sup> …[^82]
 
-<sup>3</sup> La reconstruction peut être admise si la destruction était due à un cas de force majeure.[^81]
+<sup>3</sup> La reconstruction peut être admise si la destruction était due à un cas de force majeure.[^83]
 
-###### Art. 42b[^82] Détention d’animaux à titre de loisir (art. 24e LAT)[^83]
+###### Art. 42b[^84] Détention d’animaux à titre de loisir (art. 24e LAT)[^85]
 
-<sup>1</sup> La transformation destinée à la détention d’animaux à titre de loisir est assimilée à un agrandissement de l’utilisation à des fins d’habitation du bâtiment d’habitation situé à proximité. Elle ne doit être comptabilisée comme surfaces brutes annexes que dans les cas visés à l’art. 42, al. 3, let. b.[^84]
+<sup>1</sup> La transformation destinée à la détention d’animaux à titre de loisir est assimilée à un agrandissement de l’utilisation à des fins d’habitation du bâtiment d’habitation situé à proximité. Elle ne doit être comptabilisée comme surfaces brutes annexes que dans les cas visés à l’art. 42, al. 3, let. b.[^86]
 
-<sup>2</sup> …[^85]
+<sup>2</sup> …[^87]
 
-<sup>3</sup> Le nombre d’animaux détenus ne doit pas excéder la capacité des personnes qui résident à proximité de s’en occuper elles-mêmes.[^86]
+<sup>3</sup> Le nombre d’animaux détenus ne doit pas excéder la capacité des personnes qui résident à proximité de s’en occuper elles-mêmes.[^88]
 
-<sup>4</sup> Lorsque le droit fédéral fixe des exigences plus sévères que la législation sur la protection des animaux pour une détention respectueuse des animaux, les installations à l’intérieur des bâtiments doivent respecter ces exigences. Fait exception à cette règle la détention en groupes de chevaux selon l’annexe 6, let. A, ch. 2.1, let. a, de l’ordonnance du 23 octobre 2013 sur les paiements directs[^87].[^88]
+<sup>4</sup> Lorsque le droit fédéral fixe des exigences plus sévères que la législation sur la protection des animaux pour une détention respectueuse des animaux, les installations à l’intérieur des bâtiments doivent respecter ces exigences. Fait exception à cette règle la détention en groupes de chevaux selon l’annexe 6, let. A, ch. 2.1, let. a, de l’ordonnance du 23 octobre 2013 sur les paiements directs[^89].[^90]
 
 <sup>5</sup>
 
 Sont considérées comme des installations extérieures les installations qui sont nécessaires pour une détention convenable des animaux et qui ne sont ni couvertes ni entourées de parois, telles que les aires de sortie toutes saisons, les aires à fumier ou les clôtures. N’en font pas partie notamment:
 
 - a. les installations qui servent uniquement à des activités à titre de loisir avec les animaux, tels que les terrains d’équitation ou d’exercice;
-- b. les abris de pâturage.[^89]
+- b. les abris de pâturage.[^91]
 
-<sup>6</sup> L’aire de sortie toutes saisons ne peut être séparée de l’écurie que pour des raisons impératives. La surface admissible se détermine selon l’art. 34*b,*al. 3, let. b.[^90]
+<sup>6</sup> L’aire de sortie toutes saisons ne peut être séparée de l’écurie que pour des raisons impératives. La surface admissible se détermine selon l’art. 34*b,*al. 3, let. b.[^92]
 
-<sup>6bis</sup> Les étables pour petits animaux qui existaient légalement et qui ont été détruites par force majeure peuvent être reconstruites.[^91]
+<sup>6bis</sup> Les étables pour petits animaux qui existaient légalement et qui ont été détruites par force majeure peuvent être reconstruites.[^93]
 
-<sup>7</sup> Si les conditions fixées à l’art. 24*e* LAT ne sont plus remplies, l’autorisation est caduque. L’autorité compétente le constate par voie de décision.[^92]
+<sup>7</sup> Si les conditions fixées à l’art. 24*e* LAT ne sont plus remplies, l’autorisation est caduque. L’autorité compétente le constate par voie de décision.[^94]
 
-###### Art. 42c[^93]
+###### Art. 42c[^95]
 
-###### Art. 43 Constructions et installations à usage commercial érigées selon l’ancien droit (art. 37a LAT)[^94]
+###### Art. 43 Constructions et installations à usage commercial érigées selon l’ancien droit (art. 37a LAT)[^96]
 
 <sup>1</sup>
 
@@ -853,15 +857,15 @@ Les changements d’affectation et les agrandissements de constructions et insta
 - a. si la construction ou l’installation a été érigée ou transformée légalement;
 - b. s’il n’en résulte aucun nouvel impact important sur le territoire et l’environnement;
 - c. si la nouvelle utilisation ne contrevient à aucune autre loi fédérale;
-- [tab] d. à f.[^95]…
+- [tab] d. à f.[^97]…
 
 <sup>2</sup> La surface utilisée pour un usage non conforme à l’affectation de la zone peut être agrandie de 30 %, les agrandissements effectués à l’intérieur du volume bâti existant comptant pour moitié.
 
 <sup>3</sup> Si l’agrandissement de la surface utilisée pour un usage non conforme à l’affectation de la zone en dehors du volume bâti existant excède 100 m<sup>2</sup>, il ne pourra être autorisé que s’il est indispensable au maintien de l’entreprise.
 
-<sup>4</sup> La reconstruction pour les établissements de restauration et d’hébergement créés selon l’ancien droit est régie par les al. 1 à 3, et, pour les autres constructions et installations à usage commercial érigées selon l’ancien droit, par l’art. 42.[^96]
+<sup>4</sup> La reconstruction pour les établissements de restauration et d’hébergement créés selon l’ancien droit est régie par les al. 1 à 3, et, pour les autres constructions et installations à usage commercial érigées selon l’ancien droit, par l’art. 42.[^98]
 
-<sup>5</sup> Les constructions et les installations qui sont supprimées ailleurs dans le même compartiment de terrain et qui étaient légalement destinées à un usage commercial qui n’était pas imposé par sa destination peuvent donner droit à des agrandissements supplémentaires d’établissements de restauration et d’hébergement.[^97]
+<sup>5</sup> Les constructions et les installations qui sont supprimées ailleurs dans le même compartiment de terrain et qui étaient légalement destinées à un usage commercial qui n’était pas imposé par sa destination peuvent donner droit à des agrandissements supplémentaires d’établissements de restauration et d’hébergement.[^99]
 
 <sup>6</sup>
 
@@ -869,13 +873,13 @@ L’agrandissement supplémentaire d’un établissement d’hébergement ne doi
 
 - a. la nécessité pour l’exploitation;
 - b. l’ampleur des améliorations prévues, et
-- c. les améliorations qui peuvent être obtenues par des mesures compensatoires.[^98]
+- c. les améliorations qui peuvent être obtenues par des mesures compensatoires.[^100]
 
-<sup>7</sup> Les compensations et les améliorations nécessaires doivent être effectuées ou garanties avant le début des travaux.[^99]
+<sup>7</sup> Les compensations et les améliorations nécessaires doivent être effectuées ou garanties avant le début des travaux.[^101]
 
-<sup>8</sup> Les établissements de restauration et d’hébergement autorisés en vertu des al. 4 à 6 doivent continuer d’être destinés à l’usage autorisé ou, dès que le besoin ou l’intérêt disparaît, être démolis.[^100]
+<sup>8</sup> Les établissements de restauration et d’hébergement autorisés en vertu des al. 4 à 6 doivent continuer d’être destinés à l’usage autorisé ou, dès que le besoin ou l’intérêt disparaît, être démolis.[^102]
 
-###### Art. 43a[^101] Dispositions communes
+###### Art. 43a[^103] Dispositions communes
 
 <sup>1</sup>
 
@@ -887,9 +891,9 @@ Des autorisations ne peuvent être délivrées sur la base de la présente secti
 - d. l’exploitation agricole des terrains environnants n’est pas menacée;
 - e. aucun intérêt prépondérant ne s’y oppose.
 
-<sup>2</sup> Les assainissements énergétiques présentant un intérêt public prépondérant peuvent être autorisés sur la base d’une évaluation au cas par cas, pour autant que la présente section ne contienne pas de règles spéciales.[^102]
+<sup>2</sup> Les assainissements énergétiques présentant un intérêt public prépondérant peuvent être autorisés sur la base d’une évaluation au cas par cas, pour autant que la présente section ne contienne pas de règles spéciales.[^104]
 
-## Section 6a[^103] Police des constructions hors de la zone à bâtir
+## Section 6a[^105] Police des constructions hors de la zone à bâtir
 
 ###### Art. 43b Exigences en matière de droit cantonal
 
@@ -910,7 +914,7 @@ Le droit cantonal relatif à l’application de l’art. 25, al. 3, LAT doit au 
 
 <sup>2</sup> Quiconque fait valoir que des constructions ou des installations formellement illégales peuvent être autorisées a posteriori ou que le rétablissement de l’état conforme au droit est exceptionnellement disproportionné a l’obligation de le justifier. Il en va de même pour celui qui fait valoir qu’un délai plus long doit exceptionnellement être fixé pour une interdiction d’utilisation au sens de l’art. 43*b*, al. 1, let. a.
 
-## Section 6b[^104] Prime de démolition (art. 5a LAT)
+## Section 6b[^106] Prime de démolition (art. 5a LAT)
 
 ###### Art. 43d Contribution fédérale à la prime de démolition
 
@@ -928,7 +932,7 @@ Le droit cantonal relatif à l’application de l’art. 25, al. 3, LAT doit au 
 
 Les cantons ne doivent aucune prime de démolition à la Confédération.
 
-## Section 7[^105] Mention au registre foncier
+## Section 7[^107] Mention au registre foncier
 
 ###### Art. 44
 
@@ -944,7 +948,7 @@ L’autorité cantonale compétente qui octroie une autorisation relative à une
 
 <sup>3</sup> L’Office du registre foncier radie d’office les mentions lorsque le bien-fonds est définitivement classé en zone à bâtir. Dans les autres cas, il ne peut radier une mention que lorsque l’autorité compétente a pris une décision constatant que les conditions qui avaient justifié la mention n’existent plus.
 
-## Section 8[^106] Observation du territoire et information
+## Section 8[^108] Observation du territoire et information
 
 ###### Art. 45 Observation du territoire
 
@@ -952,7 +956,7 @@ L’autorité cantonale compétente qui octroie une autorisation relative à une
 
 <sup>2</sup> Les cantons transmettent à l’ARE les informations nécessaires à cet effet.
 
-###### Art. 46[^107] Communication des cantons
+###### Art. 46[^109] Communication des cantons
 
 <sup>1</sup>
 
@@ -963,13 +967,13 @@ Les cantons notifient à l’ARE les décisions relatives à l’approbation de 
 
 <sup>2</sup> L’ARE peut exiger que certains cantons lui notifient les décisions relatives à des domaines sectoriels déterminés.
 
-<sup>3</sup> Les cantons communiquent à l’Office fédéral de l’agriculture les décisions concernant l’approbation de plans d’affectation en vertu de l’art. 26 LAT ou les décisions sur recours prises par les instances inférieures lorsque celles-ci concernent des modifications de plans d’affectation qui réduisent les surfaces d’assolement de plus de trois hectares.[^108]
+<sup>3</sup> Les cantons communiquent à l’Office fédéral de l’agriculture les décisions concernant l’approbation de plans d’affectation en vertu de l’art. 26 LAT ou les décisions sur recours prises par les instances inférieures lorsque celles-ci concernent des modifications de plans d’affectation qui réduisent les surfaces d’assolement de plus de trois hectares.[^110]
 
 ###### Art. 47 Rapport à l’intention de l’autorité cantonale chargée de l’approbation des plans
 
 <sup>1</sup> L’autorité qui établit les plans d’affectation fournit à l’autorité cantonale chargée d’approuver ces plans (art. 26, al. 1, LAT), un rapport démontrant leur conformité aux buts et aux principes de l’aménagement du territoire (art. 1 et 3 LAT), ainsi que la prise en considération adéquate des observations émanant de la population (art. 4, al. 2, LAT), des conceptions et des plans sectoriels de la Confédération (art. 13 LAT), du plan directeur (art. 8 LAT) et des exigences découlant des autres dispositions du droit fédéral, notamment de la législation sur la protection de l’environnement.
 
-<sup>2</sup> Elle expose en particulier quelles réserves d’affectation subsistent dans les zones à bâtir existantes, quelles mesures sont nécessaires afin de mobiliser ces réserves ou d’obtenir sur ces surfaces un bâti conforme à l’affectation de la zone et dans quel ordre ces mesures seront prises.[^109]
+<sup>2</sup> Elle expose en particulier quelles réserves d’affectation subsistent dans les zones à bâtir existantes, quelles mesures sont nécessaires afin de mobiliser ces réserves ou d’obtenir sur ces surfaces un bâti conforme à l’affectation de la zone et dans quel ordre ces mesures seront prises.[^111]
 
 # Chapitre 6 Dispositions finales
 
@@ -981,27 +985,27 @@ Les cantons notifient à l’ARE les décisions relatives à l’approbation de 
 
 <sup>3</sup> Il dirige l’organisme de coordination de la Confédération institué par le Conseil fédéral.
 
-<sup>4</sup> Il a qualité pour recourir devant le Tribunal fédéral en matière d’aménagement du territoire conformément aux dispositions générales de la procédure fédérale.[^110]
+<sup>4</sup> Il a qualité pour recourir devant le Tribunal fédéral en matière d’aménagement du territoire conformément aux dispositions générales de la procédure fédérale.[^112]
 
 ###### Art. 49 Coordination des procédures
 
-L’obligation de coordonner les procédures découlant de l’art. 4*a* de l’ordonnance du 4 octobre 1993 sur le droit foncier rural[^111] incombe par analogie à l’autorité cantonale compétente en matière de construction hors de la zone à bâtir (art. 25, al. 2, LAT) lorsque celle-ci ne peut exclure la nécessité d’une exception à l’interdiction de partage matériel ou de morcellement au sens de l’art. 60 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^112] ou d’une décision constatant la non-soumission du bien-fonds concerné à cette loi.
+L’obligation de coordonner les procédures découlant de l’art. 4*a* de l’ordonnance du 4 octobre 1993 sur le droit foncier rural[^113] incombe par analogie à l’autorité cantonale compétente en matière de construction hors de la zone à bâtir (art. 25, al. 2, LAT) lorsque celle-ci ne peut exclure la nécessité d’une exception à l’interdiction de partage matériel ou de morcellement au sens de l’art. 60 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural[^114] ou d’une décision constatant la non-soumission du bien-fonds concerné à cette loi.
 
 ###### Art. 50 Abrogation du droit en vigueur
 
-L’ordonnance du 2 octobre 1989 sur l’aménagement du territoire[^113] est abrogée.
+L’ordonnance du 2 octobre 1989 sur l’aménagement du territoire[^115] est abrogée.
 
 ###### Art. 51 Modification du droit en vigueur
 
-…[^114]
+…[^116]
 
 ###### Art. 52 Dispositions transitoires
 
-<sup>1</sup> Les procédures en cours au moment de l’entrée en vigueur de la présente ordonnance et de la modification du 20 mars 1998[^115] de la loi fédérale sur l’aménagement du territoire sont soumises au nouveau droit.
+<sup>1</sup> Les procédures en cours au moment de l’entrée en vigueur de la présente ordonnance et de la modification du 20 mars 1998[^117] de la loi fédérale sur l’aménagement du territoire sont soumises au nouveau droit.
 
 <sup>2</sup> Les procédures de recours pendantes sont régies par l’ancien droit, sauf si le nouveau droit est plus favorable au requérant.
 
-###### Art. 52a[^116] Dispositions transitoires relatives à la modification du 2 avril 2014
+###### Art. 52a[^118] Dispositions transitoires relatives à la modification du 2 avril 2014
 
 <sup>1</sup> Si, à l’entrée en vigueur de la modification du 2 avril 2014, un recours contre la décision rendue par l’autorité cantonale sur l’approbation d’un classement en zone à bâtir conformément à l’art. 26 LAT est en suspens, l’art. 38*a*, al. 2, LAT ne s’applique pas à ce classement si le recours n’induit ni un réexamen ni une correction matérielle partielle de la décision d’approbation ou s’il a été déposé de façon téméraire.
 
@@ -1017,7 +1021,7 @@ Durant la période transitoire prévue à l’art. 38*a*, al. 2, LAT, un classem
 
 <sup>4</sup> Le gouvernement cantonal conserve la compétence d’abroger et de prolonger la validité des zones réservées déterminées selon l’al. 3, y compris après l’approbation de l’adaptation du plan directeur.
 
-<sup>5</sup> La désignation des cantons prévue à l’art. 38*a*, al. 5, 2<sup>e</sup> phrase, LAT est effectuée à l’échéance du délai fixé à l’annexe 3.[^117]
+<sup>5</sup> La désignation des cantons prévue à l’art. 38*a*, al. 5, 2<sup>e</sup> phrase, LAT est effectuée à l’échéance du délai fixé à l’annexe 3.[^119]
 
 <sup>6</sup> Tant que le plan directeur incluant les objets désignés conformément à l’art. 32*b*, let. f, n’a pas été approuvé par la Confédération, le gouvernement cantonal peut fixer provisoirement par décision simple la liste des biens culturels d’importance cantonale, avec un effet de cinq ans au plus à compter de l’entrée en vigueur de la présente modification.
 
@@ -1129,86 +1133,88 @@ Vu l’art. 38*a*, al. 5, LAT et l’art. 52*a*, al. 5, de la présente ordonnan
 [^32]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
 [^33]: Nouvelle teneur selon l’annexe ch. II 3 de l’O du 29 oct. 2014 sur la protection des biens culturels en cas de conflit armé, de catastrophe ou de situation d’urgence, en vigueur depuis le 1er janvier 2015 (RO 2014 3555).
 [^34]: RS 520.31
-[^35]: La carte des objets peut être consultée gratuitement sur le site de l’organe de coordination de la géoinformation au niveau fédéral à l’adresse suivante: map.geo.admin.ch > Géocatalogue > Population et économie > Société, culture > Inventaire fédéral ISOS.
-[^36]: RS 451
-[^37]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 357).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
+[^35]: Nouvelle teneur selon le ch. III de l’O du 18 sept. 2026, en vigueur depuis le 1er nov. 2026 (RO 2026 488).
+[^36]: RS 451.12
+[^37]: RS 451
+[^38]: Introduit par le ch. III de l’O du 18 sept. 2026, en vigueur depuis le 1er nov. 2026 (RO 2026 488).
+[^39]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 357).
 [^40]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
-[^41]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
-[^42]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
 [^43]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
 [^44]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
 [^45]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
-[^47]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
-[^48]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
-[^50]: Introduit par le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3641).
-[^51]: Abrogée par le ch. I de l’O du 10 oct. 2012, avec effet au 1er nov. 2012 (RO 2012 5537).
-[^52]: Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
-[^54]: Introduit par le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
-[^55]: RS 211.412.11
-[^56]: RS 455.1
-[^57]: Nouvelle teneur selon le ch. III de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3641).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3641).
-[^60]: Introduite par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
-[^61]: Anciennement section 4.
-[^62]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
-[^63]: Abrogé par le ch. I de l’O du 15 oct. 2025, avec effet au 1er janv. 2026 (RO 2025 659).
+[^46]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
+[^47]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^49]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^50]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
+[^52]: Introduit par le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3641).
+[^53]: Abrogée par le ch. I de l’O du 10 oct. 2012, avec effet au 1er nov. 2012 (RO 2012 5537).
+[^54]: Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
+[^56]: Introduit par le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
+[^57]: RS 211.412.11
+[^58]: RS 455.1
+[^59]: Nouvelle teneur selon le ch. III de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4873).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3641).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3641).
+[^62]: Introduite par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
+[^63]: Anciennement section 4.
 [^64]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
-[^65]: Introduit par l’art. 7 de l’O du 22 août 2012 sur les résidences secondaires (RO 2012 4583). Nouvelle teneur selon l’art. 12 ch. 2 de l’O du 4 déc. 2015 sur les résidences secondaires, en vigueur depuis le 1er janv. 2016 (RO 2015 5669).
-[^66]: Introduit par l’art. 7 de l’O du 22 août 2012 sur les résidences secondaires (RO 2012 4583). Nouvelle teneur selon l’art. 12 ch. 2 de l’O du 4 déc. 2015 sur les résidences secondaires, en vigueur depuis le 1er janv. 2016 (RO 2015 5669).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3641).
-[^68]: RS 211.412.11
-[^69]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
-[^70]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
+[^65]: Abrogé par le ch. I de l’O du 15 oct. 2025, avec effet au 1er janv. 2026 (RO 2025 659).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
+[^67]: Introduit par l’art. 7 de l’O du 22 août 2012 sur les résidences secondaires (RO 2012 4583). Nouvelle teneur selon l’art. 12 ch. 2 de l’O du 4 déc. 2015 sur les résidences secondaires, en vigueur depuis le 1er janv. 2016 (RO 2015 5669).
+[^68]: Introduit par l’art. 7 de l’O du 22 août 2012 sur les résidences secondaires (RO 2012 4583). Nouvelle teneur selon l’art. 12 ch. 2 de l’O du 4 déc. 2015 sur les résidences secondaires, en vigueur depuis le 1er janv. 2016 (RO 2015 5669).
+[^69]: Nouvelle teneur selon le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3641).
+[^70]: RS 211.412.11
 [^71]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
 [^72]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
 [^74]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
 [^75]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
-[^76]: Introduit par le ch. I de l’O du 3 juin 2022 (RO 2022 357). Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659). Erratum du 20 mai 2026 (RO 2026 227).
-[^77]: Introduit par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1489).
-[^78]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
-[^79]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
-[^80]: Abrogé par le ch. I de l’O du 10 oct. 2012, avec effet au 1er nov. 2012 (RO 2012 5537).
-[^81]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
-[^82]: Introduit par le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3641).
-[^83]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
-[^84]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
-[^85]: Abrogé par le ch. I de l’O du 15 oct. 2025, avec effet au 1er janv. 2026 (RO 2025 659).
-[^86]: Introduit par le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
-[^87]: RS 910.13
+[^76]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
+[^78]: Introduit par le ch. I de l’O du 3 juin 2022 (RO 2022 357). Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659). Erratum du 20 mai 2026 (RO 2026 227).
+[^79]: Introduit par le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er juil. 2003 (RO 2003 1489).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
+[^82]: Abrogé par le ch. I de l’O du 10 oct. 2012, avec effet au 1er nov. 2012 (RO 2012 5537).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
+[^84]: Introduit par le ch. I de l’O du 4 juil. 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3641).
+[^85]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
+[^86]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
+[^87]: Abrogé par le ch. I de l’O du 15 oct. 2025, avec effet au 1er janv. 2026 (RO 2025 659).
 [^88]: Introduit par le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
-[^89]: Introduit par le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
+[^89]: RS 910.13
 [^90]: Introduit par le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
-[^91]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
+[^91]: Introduit par le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
 [^92]: Introduit par le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
-[^93]: Introduit par le ch. I de l’O du 4 juil. 2007 (RO 2007 3641). Abrogé par le ch. I de l’O du 2 avr. 2014, avec effet au 1er mai 2014 (RO 2014 909).
-[^94]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
-[^95]: Abrogées par le ch. I de l’O du 10 oct. 2012, avec effet au 1er nov. 2012 (RO 2012 5537).
-[^96]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
-[^97]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^93]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
+[^94]: Introduit par le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
+[^95]: Introduit par le ch. I de l’O du 4 juil. 2007 (RO 2007 3641). Abrogé par le ch. I de l’O du 2 avr. 2014, avec effet au 1er mai 2014 (RO 2014 909).
+[^96]: Nouvelle teneur selon le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
+[^97]: Abrogées par le ch. I de l’O du 10 oct. 2012, avec effet au 1er nov. 2012 (RO 2012 5537).
 [^98]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
 [^99]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
 [^100]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
-[^101]: Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
-[^102]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
-[^103]: Introduite par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
-[^104]: Introduite par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
-[^105]: Anciennement section 5.
-[^106]: Anciennement section 6.
-[^107]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
-[^108]: Introduit par le ch. III de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3909).
+[^101]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^102]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^103]: Introduit par le ch. I de l’O du 10 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5537).
+[^104]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 659).
+[^105]: Introduite par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^106]: Introduite par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^107]: Anciennement section 5.
+[^108]: Anciennement section 6.
 [^109]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
-[^110]: Nouvelle teneur selon le ch. II 57 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^111]: RS 211.412.110
-[^112]: RS 211.412.11
-[^113]: [RO 1989 1985, 1996 1534]
-[^114]: La mod. peut être consultée au RO 2000 2047.
-[^115]: RO 2000 2042
-[^116]: Introduit par le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
-[^117]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^110]: Introduit par le ch. III de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 3909).
+[^111]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
+[^112]: Nouvelle teneur selon le ch. II 57 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^113]: RS 211.412.110
+[^114]: RS 211.412.11
+[^115]: [RO 1989 1985, 1996 1534]
+[^116]: La mod. peut être consultée au RO 2000 2047.
+[^117]: RO 2000 2042
+[^118]: Introduit par le ch. I de l’O du 2 avr. 2014, en vigueur depuis le 1er mai 2014 (RO 2014 909).
+[^119]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
