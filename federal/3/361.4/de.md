@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Verordnung vom 15. Oktober 2008 über den Nationalen Polizeiindex (Polizeiindex-Verordnung)"
 lang: "de"
-version: "2026-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2008-701-20261001-de-xml-1.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2008-701-20261101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über den Nationalen Polizeiindex
 
 (Polizeiindex-Verordnung)
 
-vom 15. Oktober 2008 (Stand am 1. Oktober 2026)
+vom 15. Oktober 2008 (Stand am 1. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -84,17 +84,18 @@ Zugriff auf die in Artikel 4 aufgeführten Daten mittels eines automatisierten A
 - c.[^4] der Nachrichtendienst des Bundes;
 - d. der Bundessicherheitsdienst;
 - e. die Meldestelle für Geldwäscherei;
+- e<sup>bis</sup>.[^5] die nationale Stelle für die Bearbeitung von Flugpassagierdaten (Passenger Information Unit, PIU);
 - f. der mit der Führung des RIPOL betraute Dienst;
-- g. das Bundesamt für Justiz, zur Erfüllung der Aufgaben nach dem Rechtshilfegesetz vom 20. März 1981[^5];
+- g. das Bundesamt für Justiz, zur Erfüllung der Aufgaben nach dem Rechtshilfegesetz vom 20. März 1981[^6];
 - h. das Grenzwachtkorps und die Zollfahndung;
 - i. die Militärjustizbehörden;
 - j. das Kommando Militärische Sicherheit zur Erfüllung seiner kriminal- und sicherheitspolizeilichen Aufgaben im Armeebereich;
-- k.[^6] die Behörden, die nach Artikel 21 Absatz 1 des Bundesgesetzes vom 21. März 1997[^7] über Massnahmen zur Wahrung der inneren Sicherheit mit der Durchführung von Personensicherheitsprüfungen betraut sind;
+- k.[^7] die Behörden, die nach Artikel 21 Absatz 1 des Bundesgesetzes vom 21. März 1997[^8] über Massnahmen zur Wahrung der inneren Sicherheit mit der Durchführung von Personensicherheitsprüfungen betraut sind;
 - l. die Datenschutzberaterin, bzw. der Datenschutzberater fedpol;
 - m die Projektleiterin, bzw. der Projektleiter und die Systemadministratoren des vom Eidgenössischen Justiz- und Polizeidepartement beauftragten Informatik-Leistungserbringers für den technischen Unterhalt des Systems;
-- n.[^8] die Stelle von fedpol, die für die Erfüllung der Aufgaben nach dem Vorläuferstoffgesetz vom 25. September 2020[^9] zuständig ist;
-- o.[^10] das Staatsekretariat für Migration zur Wahrnehmung der ihm übertragenen Aufgaben nach den Artikeln 5 Absatz 1 Buchstabe c, 98*c*, 99 und 108*c* Absatz 1 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^11] sowie nach den Artikeln 5*a*, 26 Absatz 2 und 53 Buchstabe b des Asylgesetzes vom 26. Juni 1998[^12];
-- p.[^13] das Eidgenössische Finanzdepartement zur Erfüllung der ihm obliegenden Aufgaben nach den Artikeln 35–39 des Bundesgesetzes vom 26. September 2025[^14] über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPG).
+- n.[^9] die Stelle von fedpol, die für die Erfüllung der Aufgaben nach dem Vorläuferstoffgesetz vom 25. September 2020[^10] zuständig ist;
+- o.[^11] das Staatsekretariat für Migration zur Wahrnehmung der ihm übertragenen Aufgaben nach den Artikeln 5 Absatz 1 Buchstabe c, 98*c*, 99 und 108*c* Absatz 1 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^12] sowie nach den Artikeln 5*a*, 26 Absatz 2 und 53 Buchstabe b des Asylgesetzes vom 26. Juni 1998[^13];
+- p.[^14] das Eidgenössische Finanzdepartement zur Erfüllung der ihm obliegenden Aufgaben nach den Artikeln 35–39 des Bundesgesetzes vom 26. September 2025[^15] über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen (TJPG).
 
 <sup>2</sup>
 
@@ -109,17 +110,17 @@ Zugriff auf die in Artikel 4 aufgeführten Daten mittels eines automatisierten A
 
 Die Aufbewahrungsdauer der Daten richtet sich:
 
-- a. für Daten aus dem Quellsystem IPAS nach Artikel 9 der IPAS-Verordnung vom 15. Oktober 2008[^15];
-- b.[^16] für Daten aus dem NES-Quellsystem nach Artikel 22 der Verordnung über das Nationale Ermittlungssystem vom 15. Oktober 2008[^17];
-- c. für Daten aus dem Quellsystem RIPOL nach Artikel 20 der RIPOL-Verordnung vom 15. Oktober 2008[^18];
-- d. für Daten aus dem Quellsystem N-SIS nach Artikel der 43–45 der N-SIS Verordnung vom 7. Mai 2008[^19];
+- a. für Daten aus dem Quellsystem IPAS nach Artikel 9 der IPAS-Verordnung vom 15. Oktober 2008[^16];
+- b.[^17] für Daten aus dem NES-Quellsystem nach Artikel 22 der Verordnung über das Nationale Ermittlungssystem vom 15. Oktober 2008[^18];
+- c. für Daten aus dem Quellsystem RIPOL nach Artikel 20 der RIPOL-Verordnung vom 15. Oktober 2008[^19];
+- d. für Daten aus dem Quellsystem N-SIS nach Artikel der 43–45 der N-SIS Verordnung vom 7. Mai 2008[^20];
 - e. für Daten aus den polizeilichen Informationssystemen der mitwirkenden Kantone nach dem anwendbaren kantonalen Recht.
 
 ###### Art. 7 Archivierung
 
-<sup>1</sup> Die Ablieferung von Daten aus den Informationssystemen nach Artikel 2 Absatz 2 Buchstabe a–c an das Bundesarchiv richtet sich nach Artikel 38 des Datenschutzgesetzes vom 25. September 2020[^20] und nach dem Archivierungsgesetz vom 26. Juni 1998[^21].[^22]
+<sup>1</sup> Die Ablieferung von Daten aus den Informationssystemen nach Artikel 2 Absatz 2 Buchstabe a–c an das Bundesarchiv richtet sich nach Artikel 38 des Datenschutzgesetzes vom 25. September 2020[^21] und nach dem Archivierungsgesetz vom 26. Juni 1998[^22].[^23]
 
-<sup>2</sup> Die Ablieferung von Daten aus den Informationssystemen nach Artikel 2 Absatz 2 Buchstabe d an das Bundesarchiv richtet sich nach Artikel 47 der N-SIS Verordnung vom 7. Mai 2008[^23].
+<sup>2</sup> Die Ablieferung von Daten aus den Informationssystemen nach Artikel 2 Absatz 2 Buchstabe d an das Bundesarchiv richtet sich nach Artikel 47 der N-SIS Verordnung vom 7. Mai 2008[^24].
 
 <sup>3</sup> Die Ablieferung von Daten zur Archivierung aus den polizeilichen Informationssystemen der mitwirkenden Kantone richtet sich nach dem anwendbaren kantonalen Recht.
 
@@ -129,12 +130,12 @@ Die Aufbewahrungsdauer der Daten richtet sich:
 
 <sup>1</sup>
 
-Das Recht der im Index aufgeführten Personen auf Auskunft, Berichtigung oder Vernichtung von Daten richtet sich:[^24]
+Das Recht der im Index aufgeführten Personen auf Auskunft, Berichtigung oder Vernichtung von Daten richtet sich:[^25]
 
-- a.[^25] bei Einträgen aus dem NES-Quellsystem nach Artikel 25 der Verordnung über das Nationale Ermittlungssystem vom 15. Oktober 2008[^26];
-- b. bei Einträgen aus dem Quellsystem IPAS nach Artikel 11 der IPAS-Verordnung vom 15. Oktober 2008[^27];
-- c.[^28] bei Einträgen aus dem Quellsystem RIPOL nach Artikel 13 der RIPOL-Verordnung vom 26. Oktober 2016[^29];
-- d.[^30] bei Einträgen aus dem Quellsystem N-SIS nach Artikel 50 der N‑SIS Verordnung vom 8. März 2013[^31];
+- a.[^26] bei Einträgen aus dem NES-Quellsystem nach Artikel 25 der Verordnung über das Nationale Ermittlungssystem vom 15. Oktober 2008[^27];
+- b. bei Einträgen aus dem Quellsystem IPAS nach Artikel 11 der IPAS-Verordnung vom 15. Oktober 2008[^28];
+- c.[^29] bei Einträgen aus dem Quellsystem RIPOL nach Artikel 13 der RIPOL-Verordnung vom 26. Oktober 2016[^30];
+- d.[^31] bei Einträgen aus dem Quellsystem N-SIS nach Artikel 50 der N‑SIS Verordnung vom 8. März 2013[^32];
 - e. bei Einträgen aus den polizeilichen Informationssystemen der mitwirkenden Kantone nach dem anwendbaren kantonalen Recht.
 
 <sup>2</sup> Personen, über die in den Quellsystemen keine Daten bearbeitet wurden, informiert fedpol drei Jahre nach Eingang ihres Gesuches über diese Tatsache.
@@ -149,16 +150,16 @@ Die am Index beteiligten Stellen sind bezüglich der Daten, die sie bearbeiten, 
 
 ###### Art. 11 Protokollierung
 
-<sup>1</sup> Jeder Zugriff auf den Index wird in einem Protokoll festgehalten. Das Protokoll ist ausschliesslich der Datenschutzberaterin oder dem Datenschutzberater fedpol zugänglich.[^32]
+<sup>1</sup> Jeder Zugriff auf den Index wird in einem Protokoll festgehalten. Das Protokoll ist ausschliesslich der Datenschutzberaterin oder dem Datenschutzberater fedpol zugänglich.[^33]
 
 <sup>2</sup>
 
-Die Datenschutzberaterin oder der Datenschutzberater kann die Protokollierung zu folgenden Zwecken auswerten:[^33]
+Die Datenschutzberaterin oder der Datenschutzberater kann die Protokollierung zu folgenden Zwecken auswerten:[^34]
 
 - a. personenbezogen: zur Feststellung von Datenschutzverletzungen;
 - b. statistisch und anonymisiert: zur Systementwicklung und ‑optimierung.
 
-<sup>3</sup> Die Protokollierungen werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^34]
+<sup>3</sup> Die Protokollierungen werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^35]
 
 ###### Art. 12 Datensicherheit
 
@@ -166,8 +167,8 @@ Die Datenschutzberaterin oder der Datenschutzberater kann die Protokollierung zu
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a.[^35] die Datenschutzverordnung vom 31. August 2022[^36];
-- b.[^37] die Informationssicherheitsverordnung vom 8. November 2023[^38].[^39]
+- a.[^36] die Datenschutzverordnung vom 31. August 2022[^37];
+- b.[^38] die Informationssicherheitsverordnung vom 8. November 2023[^39].[^40]
 
 <sup>2</sup> Die angeschlossenen Stellen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, um den Zugriff unbefugter Personen auf die Daten zu verhindern.
 
@@ -192,7 +193,7 @@ Die Kantone übernehmen:
 
 ###### Art. 15 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. November 2006[^40] über den Pilotbetrieb des Nationalen Polizeiindexes wird aufgehoben.
+Die Verordnung vom 22. November 2006[^41] über den Pilotbetrieb des Nationalen Polizeiindexes wird aufgehoben.
 
 ###### Art. 16 Inkrafttreten
 
@@ -247,10 +248,11 @@ leer = kein Zugriff
 
 ## Internationale Polizeikooperation (IPK)
 
-|  | Personenidentifizierung | Eintragungsdatum | Eintragungsgrund | Zuständige Behörde | Informationsquelle |
+|  | Personen-<br>identifizierung | Eintragungsdatum | Eintragungsgrund | Zuständige Behörde | Informationsquelle |
 |---|---|---|---|---|---|
-| Einsatz- und Alarmzentrale / SIRENE CH | X | X | X | X | X |
-| Operative Polizeikooperation | X | X | X | X | X |
+| Einsatz- und Alarmzentrale – SIRENE CH | X | X | X | X | X |
+| Nationale Stelle für die Bearbeitung von Flugpassagierdaten (Passenger Information Unit, PIU) | X | X | X | X | X |
+| Operative <br>Polizeikooperation | X | X | X | X | X |
 | Internationale Angelegenheiten | X | X | X | X | X |
 | Steuerung und Planung | X | X | X | X | X |
 | C IPK | X | X | X | X | X |
@@ -371,39 +373,40 @@ leer = kein Zugriff
 [^2]: Fassung gemäss Anhang 3 Ziff. 3 der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
 [^3]: SR 361.2
 [^4]: Fassung gemäss Anhang 4 Ziff. II 17 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^5]: SR 351.1
-[^6]: Fassung gemäss Anhang 3 Ziff. 5 der V vom 4. März 2011 über die Personensicherheitsprüfungen, in Kraft seit 1. April 2011 (AS 2011 1031).
-[^7]: SR 120
-[^8]: Eingefügt durch Anhang 2 Ziff. 8 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
-[^9]: SR 941.42
-[^10]: Eingefügt durch Anhang 3 Ziff. 3 der V vom 16. Aug. 2023 (AS 2023 464). Fassung gemäss Anhang 3 Ziff. 6 der V vom 26. Aug. 2026 über das europäische und das nationale Reiseinformations- und -genehmigungssystem, in Kraft seit 1. Okt. 2026 (AS 2026 474).
-[^11]: SR 142.20
-[^12]: SR 142.31
-[^13]: Eingefügt durch Anhang Ziff. 5 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
-[^14]: SR 955.3
-[^15]: SR 361.2
-[^16]: Fassung gemäss Anhang 3 Ziff. 3 der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
-[^17]: SR 360.2
-[^18]: SR 361.0
-[^19]: [AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute: die V vom 8. März 2013 (SR 362.0).
-[^20]: SR 235.1
-[^21]: SR 152.1
-[^22]: Fassung gemäss Anhang 2 Ziff. II 45 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^23]: [AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute: die V vom 8. März 2013 (SR 362.0).
-[^24]: Fassung gemäss Anhang 2 Ziff. II 45 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^25]: Fassung gemäss Anhang 3 Ziff. 3 der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
-[^26]: SR 360.2
-[^27]: SR 361.2
-[^28]: Fassung gemäss Anhang 2 Ziff. II 45 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^29]: SR 361.0
-[^30]: Fassung gemäss Anhang 2 Ziff. II 45 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^31]: SR 362.0
-[^32]: Fassung gemäss Anhang 2 Ziff. II 45 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^5]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 517).
+[^6]: SR 351.1
+[^7]: Fassung gemäss Anhang 3 Ziff. 5 der V vom 4. März 2011 über die Personensicherheitsprüfungen, in Kraft seit 1. April 2011 (AS 2011 1031).
+[^8]: SR 120
+[^9]: Eingefügt durch Anhang 2 Ziff. 8 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
+[^10]: SR 941.42
+[^11]: Eingefügt durch Anhang 3 Ziff. 3 der V vom 16. Aug. 2023 (AS 2023 464). Fassung gemäss Anhang 3 Ziff. 6 der V vom 26. Aug. 2026 über das europäische und das nationale Reiseinformations- und -genehmigungssystem, in Kraft seit 1. Okt. 2026 (AS 2026 474).
+[^12]: SR 142.20
+[^13]: SR 142.31
+[^14]: Eingefügt durch Anhang Ziff. 5 der V vom 12. Juni 2026 über die Transparenz juristischer Personen und die Identifikation der wirtschaftlich berechtigten Personen, in Kraft seit 1. Okt. 2026 (AS 2026 364).
+[^15]: SR 955.3
+[^16]: SR 361.2
+[^17]: Fassung gemäss Anhang 3 Ziff. 3 der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
+[^18]: SR 360.2
+[^19]: SR 361.0
+[^20]: [AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute: die V vom 8. März 2013 (SR 362.0).
+[^21]: SR 235.1
+[^22]: SR 152.1
+[^23]: Fassung gemäss Anhang 2 Ziff. II 45 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^24]: [AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute: die V vom 8. März 2013 (SR 362.0).
+[^25]: Fassung gemäss Anhang 2 Ziff. II 45 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^26]: Fassung gemäss Anhang 3 Ziff. 3 der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
+[^27]: SR 360.2
+[^28]: SR 361.2
+[^29]: Fassung gemäss Anhang 2 Ziff. II 45 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^30]: SR 361.0
+[^31]: Fassung gemäss Anhang 2 Ziff. II 45 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^32]: SR 362.0
 [^33]: Fassung gemäss Anhang 2 Ziff. II 45 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^34]: Fassung gemäss Anhang 2 Ziff. II 45 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^35]: Fassung gemäss Anhang 2 Ziff. II 45 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^36]: SR 235.11
-[^37]: Fassung gemäss Anhang 2 Ziff. II 21 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
-[^38]: SR 128.1
-[^39]: Fassung gemäss Anhang Ziff. 21 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^40]: [AS 2006 4875; 2008 3215]
+[^36]: Fassung gemäss Anhang 2 Ziff. II 45 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^37]: SR 235.11
+[^38]: Fassung gemäss Anhang 2 Ziff. II 21 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^39]: SR 128.1
+[^40]: Fassung gemäss Anhang Ziff. 21 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^41]: [AS 2006 4875; 2008 3215]

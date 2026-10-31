@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordinanza del 15 ottobre 2008 sul Registro nazionale di polizia"
 lang: "it"
-version: "2026-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2008-701-20261001-it-xml-1.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2008-701-20261101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>sul Registro nazionale di polizia
 
-del 15 ottobre 2008 (Stato 1° ottobre 2026)
+del 15 ottobre 2008 (Stato 1° novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -82,17 +82,18 @@ Ai dati elencati nell’articolo 4 hanno accesso, per mezzo di una procedura di 
 - c.[^4] il Servizio delle attività informative della Confederazione;
 - d. il Servizio federale di sicurezza;
 - e. l’Ufficio di comunicazione in materia di riciclaggio di denaro;
+- e<sup>bis</sup>.[^5] l’unità nazionale incaricata del trattamento dei dati dei passeggeri aerei (Unità d’informazione sui passeggeri, UIP);
 - f. il servizio incaricato della gestione del RIPOL;
-- g. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^5] sull’assistenza internazionale in materia penale;
-- h.[^6] il Corpo delle guardie di confine e la divisione principale Antifrode doganale;
+- g. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^6] sull’assistenza internazionale in materia penale;
+- h.[^7] il Corpo delle guardie di confine e la divisione principale Antifrode doganale;
 - i. le autorità della giustizia militare;
 - j. il Comando della sicurezza militare, per l’adempimento dei suoi compiti di polizia giudiziaria e di polizia di sicurezza in ambito militare;
-- k.[^7] le autorità incaricate di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 della legge federale del 21 marzo1997[^8] sulle misure per la salvaguardia della sicurezza interna (LMSI);
+- k.[^8] le autorità incaricate di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 della legge federale del 21 marzo1997[^9] sulle misure per la salvaguardia della sicurezza interna (LMSI);
 - l. il consulente per la protezione dei dati di fedpol;
 - m. il responsabile di progetto e gli amministratori di sistema del fornitore di servizi informatici incaricato dal Dipartimento federale di giustizia e polizia per la manutenzione tecnica del sistema;
-- n.[^9] il servizio di fedpol competente per l’adempimento dei compiti secondo la legge federale del 25 settembre 2020[^10] sui precursori di sostanze esplodenti;
-- o.[^11] la Segreteria di Stato della migrazione per l’adempimento dei compiti che le sono assegnati in virtù degli articoli 5 capoverso 1 lettera c, 98*c*, 99 e 108*c* capoverso 1 della legge federale del 16 dicembre 2005[^12] sugli stranieri e la loro integrazione nonché degli articoli 5*a*, 26 capoverso 2 e 53 lettera b della legge del 26 giugno 1998[^13] sull’asilo.
-- p.[^14] il Dipartimento federale delle finanze, per l’adempimento dei compiti conferitigli dagli articoli 35–39 della legge del 26 settembre 2025[^15] sulla trasparenza delle persone giuridiche (LTPG).
+- n.[^10] il servizio di fedpol competente per l’adempimento dei compiti secondo la legge federale del 25 settembre 2020[^11] sui precursori di sostanze esplodenti;
+- o.[^12] la Segreteria di Stato della migrazione per l’adempimento dei compiti che le sono assegnati in virtù degli articoli 5 capoverso 1 lettera c, 98*c*, 99 e 108*c* capoverso 1 della legge federale del 16 dicembre 2005[^13] sugli stranieri e la loro integrazione nonché degli articoli 5*a*, 26 capoverso 2 e 53 lettera b della legge del 26 giugno 1998[^14] sull’asilo.
+- p.[^15] il Dipartimento federale delle finanze, per l’adempimento dei compiti conferitigli dagli articoli 35–39 della legge del 26 settembre 2025[^16] sulla trasparenza delle persone giuridiche (LTPG).
 
 <sup>2</sup>
 
@@ -107,17 +108,17 @@ Ai dati elencati nell’articolo 4 hanno inoltre accesso per mezzo di una proced
 
 La durata di conservazione dei dati è retta:
 
-- a. per i dati del sistema IPAS, dall’articolo 9 dell’ordinanza IPAS del 15 ottobre 2008[^16];
-- b.[^17] per i dati del sistema SNI, dall’articolo 22 dell’ordinanza del 15 ottobre 2008<sup>[^18]</sup> sul sistema nazionale di indagine;
-- c. per i dati del sistema RIPOL, dall’articolo 20 dell’ordinanza RIPOL del 15 ottobre 2008[^19];
-- d. per i dati del sistema N-SIS, dagli articoli 43–45 dell’ordinanza N-SIS del 7 maggio 2008[^20];
+- a. per i dati del sistema IPAS, dall’articolo 9 dell’ordinanza IPAS del 15 ottobre 2008[^17];
+- b.[^18] per i dati del sistema SNI, dall’articolo 22 dell’ordinanza del 15 ottobre 2008<sup>[^19]</sup> sul sistema nazionale di indagine;
+- c. per i dati del sistema RIPOL, dall’articolo 20 dell’ordinanza RIPOL del 15 ottobre 2008[^20];
+- d. per i dati del sistema N-SIS, dagli articoli 43–45 dell’ordinanza N-SIS del 7 maggio 2008[^21];
 - e. per i dati dei sistemi d’informazione di polizia dei Cantoni partecipanti, dal diritto cantonale applicabile.
 
 ###### Art. 7 Archiviazione
 
-<sup>1</sup> La consegna all’Archivio federale di dati provenienti dai sistemi d’informazione di cui all’articolo 2 capoverso 2 lettere a–c è retta dall’articolo 38 della legge federale del 25 settembre 2020[^21] sulla protezione dei dati e dalla legge federale del 26 giugno 1998[^22] sull’archiviazione.[^23]
+<sup>1</sup> La consegna all’Archivio federale di dati provenienti dai sistemi d’informazione di cui all’articolo 2 capoverso 2 lettere a–c è retta dall’articolo 38 della legge federale del 25 settembre 2020[^22] sulla protezione dei dati e dalla legge federale del 26 giugno 1998[^23] sull’archiviazione.[^24]
 
-<sup>2</sup> La consegna all’Archivio federale di dati provenienti dai sistemi d’informazione di cui all’articolo 2 capoverso 2 lettera d è disciplinata dall’articolo 47 dell’ordinanza N-SIS del 7 maggio 2008[^24].
+<sup>2</sup> La consegna all’Archivio federale di dati provenienti dai sistemi d’informazione di cui all’articolo 2 capoverso 2 lettera d è disciplinata dall’articolo 47 dell’ordinanza N-SIS del 7 maggio 2008[^25].
 
 <sup>3</sup> La consegna per l’archiviazione di dati provenienti dai sistemi d’informazione di polizia dei Cantoni partecipanti è disciplinata dal diritto cantonale applicabile.
 
@@ -127,12 +128,12 @@ La durata di conservazione dei dati è retta:
 
 <sup>1</sup>
 
-Il diritto delle persone iscritte nel Registro all’accesso, alla rettifica e alla distruzione dei dati è retto:[^25]
+Il diritto delle persone iscritte nel Registro all’accesso, alla rettifica e alla distruzione dei dati è retto:[^26]
 
-- a.[^26] per le registrazioni del sistema SNI, dall’articolo 25 dell’ordinanza del 15 ottobre 2008[^27] sul sistema nazionale di indagine;
-- b. per le registrazioni del sistema IPAS, dall’articolo 11 dell’ordinanza IPAS del 15 ottobre 2008[^28];
-- c.[^29] per le registrazioni del sistema RIPOL, dall’articolo 13 dell’ordinanza RIPOL del 26 ottobre 2016[^30];
-- d.[^31] per le registrazioni del sistema N-SIS, dall’articolo 50 dell’ordinanza N-SIS dell’8 marzo 2013[^32];
+- a.[^27] per le registrazioni del sistema SNI, dall’articolo 25 dell’ordinanza del 15 ottobre 2008[^28] sul sistema nazionale di indagine;
+- b. per le registrazioni del sistema IPAS, dall’articolo 11 dell’ordinanza IPAS del 15 ottobre 2008[^29];
+- c.[^30] per le registrazioni del sistema RIPOL, dall’articolo 13 dell’ordinanza RIPOL del 26 ottobre 2016[^31];
+- d.[^32] per le registrazioni del sistema N-SIS, dall’articolo 50 dell’ordinanza N-SIS dell’8 marzo 2013[^33];
 - e. per le registrazioni dai sistemi d’informazione di polizia dei Cantoni partecipanti, dal diritto cantonale applicabile.
 
 <sup>2</sup> Le persone i cui dati non sono stati trattati nei sistemi ne sono informate da fedpol tre anni dopo la ricezione della loro richiesta.
@@ -156,7 +157,7 @@ Il consulente per la protezione dei dati può esaminare il verbale per i seguent
 - a. con riferimento a persone: per accertare violazioni della protezione dei dati;
 - b. in modo statistico e anonimo: per lo sviluppo e l’ottimizzazione del sistema.
 
-<sup>3</sup> I verbali sono conservati per un anno, separatamente dal sistema in cui sono trattati i dati personali.[^33]
+<sup>3</sup> I verbali sono conservati per un anno, separatamente dal sistema in cui sono trattati i dati personali.[^34]
 
 ###### Art. 12 Sicurezza dei dati
 
@@ -164,8 +165,8 @@ Il consulente per la protezione dei dati può esaminare il verbale per i seguent
 
 Per la salvaguardia della sicurezza dei dati si applicano:
 
-- a.[^34] l’ordinanza del 31 agosto 2022<sup>[^35]</sup> sulla protezione dei dati;
-- b.[^36] l’ordinanza dell’8 novembre 2023[^37] sulla sicurezza delle informazioni.[^38]
+- a.[^35] l’ordinanza del 31 agosto 2022<sup>[^36]</sup> sulla protezione dei dati;
+- b.[^37] l’ordinanza dell’8 novembre 2023[^38] sulla sicurezza delle informazioni.[^39]
 
 <sup>2</sup> I servizi collegati prendono i provvedimenti tecnici e organizzativi necessari conformemente alle disposizioni in materia di protezione dei dati, al fine di impedire l’accesso ai dati alle persone non autorizzate.
 
@@ -190,7 +191,7 @@ I Cantoni assumono le spese:
 
 ###### Art. 15 Diritto previgente: abrogazione
 
-L’ordinanza del 22 novembre 2006[^39] sulla fase pilota del Registro nazionale di polizia è abrogata.
+L’ordinanza del 22 novembre 2006[^40] sulla fase pilota del Registro nazionale di polizia è abrogata.
 
 ###### Art. 16 Entrata in vigore
 
@@ -247,7 +248,8 @@ vide = nessun accesso
 
 |  | Identificazione delle persone | Data dell’iscrizione | Motivo dell’iscrizione | Autorità competente | Fonte d’informazione |
 |---|---|---|---|---|---|
-| Centrale operativa e d’allarme / SIRENE CH | X | X | X | X | X |
+| Centrale operativa e d’allarme – SIRENE CH | X | X | X | X | X |
+| Unità nazionale incaricata del trattamento dei dati dei passeggeri aerei (Unità d’informazione sui passeggeri, UIP) | X | X | X | X | X |
 | Cooperazione operativa di polizia | X | X | X | X | X |
 | Affari internazionali | X | X | X | X | X |
 | Gestione e pianificazione | X | X | X | X | X |
@@ -369,38 +371,39 @@ vide = nessun accesso
 [^2]: Nuovo testo giusta l’all. 3 n. 3 dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
 [^3]: RS 361.2
 [^4]: Nuovo testo giusta l’all. 4 cifra II n. 17 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^5]: RS 351.1
-[^6]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4613).
-[^7]: Nuovo testo giusta l’all. 3 n. 5 dell’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
-[^8]: RS 120
-[^9]: Introdotta dall’all. 2 n. 8 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
-[^10]: RS 941.42
-[^11]: Introdotta dall’all. 3 n. 3 dell’O del 16 ago. 2023 (RU 2023 464). Nuovo testo giusta l’all. 3 n. 6 dell’O del 26 ago. 2026 sui sistemi europeo e nazionale di informazione e autorizzazione ai viaggi, in vigore dal 1° ott. 2026 (RU 2026 474).
-[^12]: RS 142.20
-[^13]: RS 142.31
-[^14]: Introdotta dall’all. n. 5 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
-[^15]: RS 955.3
-[^16]: RS 361.2
-[^17]: Nuovo testo giusta l’all. 3 n. 3 dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
-[^18]: RS 360.2
-[^19]: RS 361.0
-[^20]: [RU 2008 2229, 4943, 6305 all. n. 17; 2009 6937 all. 4 cifra II n. 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
-[^21]: RS 235.1
-[^22]: RS 152.1
-[^23]: Nuovo testo giusta l’all. 2 cifra II n. 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^24]: [RU 2008 2229, 4943, 6305 all. n. 17; 2009 6937 all. 4 cifra II n. 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
-[^25]: Nuovo testo giusta l’all. 2 cifra II n. 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^26]: Nuovo testo giusta l’all. 3 n. 3 dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
-[^27]: RS 360.2
-[^28]: RS 361.2
-[^29]: Nuovo testo giusta l’all. 2 cifra II n. 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^30]: RS 361.0
-[^31]: Nuovo testo giusta l’all. 2 cifra II n. 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^32]: RS 362.0
-[^33]: Nuovo testo giusta l’all. 2 cifra II n. 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^5]: Introdotta dalla cifra I dell’O del 18 set. 2026, in vigore dal 1° nov. 2026 (RU 2026 517).
+[^6]: RS 351.1
+[^7]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4613).
+[^8]: Nuovo testo giusta l’all. 3 n. 5 dell’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
+[^9]: RS 120
+[^10]: Introdotta dall’all. 2 n. 8 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
+[^11]: RS 941.42
+[^12]: Introdotta dall’all. 3 n. 3 dell’O del 16 ago. 2023 (RU 2023 464). Nuovo testo giusta l’all. 3 n. 6 dell’O del 26 ago. 2026 sui sistemi europeo e nazionale di informazione e autorizzazione ai viaggi, in vigore dal 1° ott. 2026 (RU 2026 474).
+[^13]: RS 142.20
+[^14]: RS 142.31
+[^15]: Introdotta dall’all. n. 5 dell’O del 12 giu. 2026 sulla trasparenza delle persone giuridiche, in vigore dal 1° ott. 2026 (RU 2026 364).
+[^16]: RS 955.3
+[^17]: RS 361.2
+[^18]: Nuovo testo giusta l’all. 3 n. 3 dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
+[^19]: RS 360.2
+[^20]: RS 361.0
+[^21]: [RU 2008 2229, 4943, 6305 all. n. 17; 2009 6937 all. 4 cifra II n. 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
+[^22]: RS 235.1
+[^23]: RS 152.1
+[^24]: Nuovo testo giusta l’all. 2 cifra II n. 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^25]: [RU 2008 2229, 4943, 6305 all. n. 17; 2009 6937 all. 4 cifra II n. 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
+[^26]: Nuovo testo giusta l’all. 2 cifra II n. 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^27]: Nuovo testo giusta l’all. 3 n. 3 dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
+[^28]: RS 360.2
+[^29]: RS 361.2
+[^30]: Nuovo testo giusta l’all. 2 cifra II n. 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^31]: RS 361.0
+[^32]: Nuovo testo giusta l’all. 2 cifra II n. 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^33]: RS 362.0
 [^34]: Nuovo testo giusta l’all. 2 cifra II n. 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^35]: RS 235.1
-[^36]: Nuovo testo giusta l’all. 2 cifra II n. 21 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^37]: RS 128.1
-[^38]: Nuovo testo giusta l’all. n. 21 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^39]: [RU 2006 4875, 2008 3215]
+[^35]: Nuovo testo giusta l’all. 2 cifra II n. 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^36]: RS 235.1
+[^37]: Nuovo testo giusta l’all. 2 cifra II n. 21 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^38]: RS 128.1
+[^39]: Nuovo testo giusta l’all. n. 21 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^40]: [RU 2006 4875, 2008 3215]
