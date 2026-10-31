@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordonnance du 15 octobre 2008 sur l'index national de police"
 lang: "fr"
-version: "2026-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2008-701-20261001-fr-xml-1.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20261101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-701-20261101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur l’index national de police
 
-du 15 octobre 2008 (État le 1<sup>er</sup> octobre 2026)
+du 15 octobre 2008 (État le 1<sup>er</sup> novembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -82,17 +82,18 @@ Les unités administratives suivantes de la Confédération disposent d’un acc
 - c.[^5] le Service de renseignement de la Confédération;
 - d. le Service fédéral de sécurité;
 - e. le Bureau de communication en matière de blanchiment d’argent;
+- e<sup>bis</sup>.[^6] l’unité nationale chargée du traitement des données relatives aux passagers aériens (Unité d’information passagers, UIP);
 - f. le service chargé de l’exploitation du RIPOL;
-- g. l’Office fédéral de la justice, pour l’accomplissement des tâches prévues par la loi fédérale du 20 mars 1981 sur l’entraide pénale internationale[^6];
-- h.[^7] le Corps des gardes-frontière et la division principale Antifraude douanière;
+- g. l’Office fédéral de la justice, pour l’accomplissement des tâches prévues par la loi fédérale du 20 mars 1981 sur l’entraide pénale internationale[^7];
+- h.[^8] le Corps des gardes-frontière et la division principale Antifraude douanière;
 - i. les autorités de justice militaire;
 - j. le commandement de la Sécurité militaire pour l’accomplissement de ses tâches de police judiciaire et de police de sécurité dans le domaine de l’armée;
-- k. [^8] les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes en vertu de l’art. 21, al. 1, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^9];
+- k. [^9] les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes en vertu de l’art. 21, al. 1, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^10];
 - l. le conseiller à la protection des données de fedpol;
 - m. le chef de projet et les administrateurs système du fournisseur de prestations informatiques mandaté par le Département fédéral de justice et police (DFJP) pour la maintenance technique du système;
-- n.[^10] le service de fedpol chargé de l’accomplissement des tâches prévues par la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles[^11];
-- o.[^12] le Secrétariat d’État aux migrations, pour l’accomplissement des tâches qui lui sont dévolues en vertu des art. 5, al. 1, let. c, 98*c*, 99 et 108*c*, al. 1, de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^13] et des art. 5*a*, 26, al. 2, et 53, let. b, de la loi du 26 juin 1998 sur l’asile[^14];
-- p.[^15] le Département fédéral des finances, pour l’accomplissement des tâches qui lui incombent en vertu des art. 35 à 39 de la loi du 26 septembre 2025 sur la transparence des personnes morales (LTPM)[^16].
+- n.[^11] le service de fedpol chargé de l’accomplissement des tâches prévues par la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles[^12];
+- o.[^13] le Secrétariat d’État aux migrations, pour l’accomplissement des tâches qui lui sont dévolues en vertu des art. 5, al. 1, let. c, 98*c*, 99 et 108*c*, al. 1, de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^14] et des art. 5*a*, 26, al. 2, et 53, let. b, de la loi du 26 juin 1998 sur l’asile[^15];
+- p.[^16] le Département fédéral des finances, pour l’accomplissement des tâches qui lui incombent en vertu des art. 35 à 39 de la loi du 26 septembre 2025 sur la transparence des personnes morales (LTPM)[^17].
 
 <sup>2</sup>
 
@@ -107,17 +108,17 @@ L’accès en ligne aux données désignées à l’art. 4 est également accord
 
 La durée de conservation des données découle:
 
-- a. pour les données issues du système-source IPAS, de l’art. 9 de l’ordonnance IPAS du 15 octobre 2008[^17];
-- b.[^18] pour les données issues du système-source SNE, de l’art. 22 de l’ordonnance du 15 octobre 2008 sur le Système national d’enquête[^19];
-- c. pour les données issues du système-source RIPOL, de l’art. 20 de l’ordonnance RIPOL du 15 octobre 2008[^20];
-- d. pour les données issues du système-source N-SIS, des art. 43 à 45 de l’ordonnance N-SIS du 7 mai 2008[^21];
+- a. pour les données issues du système-source IPAS, de l’art. 9 de l’ordonnance IPAS du 15 octobre 2008[^18];
+- b.[^19] pour les données issues du système-source SNE, de l’art. 22 de l’ordonnance du 15 octobre 2008 sur le Système national d’enquête[^20];
+- c. pour les données issues du système-source RIPOL, de l’art. 20 de l’ordonnance RIPOL du 15 octobre 2008[^21];
+- d. pour les données issues du système-source N-SIS, des art. 43 à 45 de l’ordonnance N-SIS du 7 mai 2008[^22];
 - e. pour les données issues des systèmes d’information de police des cantons participants, du droit cantonal applicable.
 
 ###### Art. 7 Archivage
 
-<sup>1</sup> Conformément à l’art. 38 de la loi fédérale du 25 septembre 2020 sur la protection des données[^22], la remise de données du système d’information aux Archives fédérales selon l’art. 2, al. 2, let. a à c, est régie par la loi fédérale du 26 juin 1998 sur l’archivage[^23].[^24]
+<sup>1</sup> Conformément à l’art. 38 de la loi fédérale du 25 septembre 2020 sur la protection des données[^23], la remise de données du système d’information aux Archives fédérales selon l’art. 2, al. 2, let. a à c, est régie par la loi fédérale du 26 juin 1998 sur l’archivage[^24].[^25]
 
-<sup>2</sup> La remise aux Archives fédérales de données issues du système d’information au sens de l’art 2, al. 2, let. d, est régie par l’art. 47 de l’ordonnance N-SIS du 7 mai 2008[^25].
+<sup>2</sup> La remise aux Archives fédérales de données issues du système d’information au sens de l’art 2, al. 2, let. d, est régie par l’art. 47 de l’ordonnance N-SIS du 7 mai 2008[^26].
 
 <sup>3</sup> La remise pour archivage de données issues des systèmes d’information de police des cantons participants est régie par le droit cantonal applicable.
 
@@ -127,12 +128,12 @@ La durée de conservation des données découle:
 
 <sup>1</sup>
 
-Le droit des personnes inscrites dans l’index à obtenir des informations sur des données les concernant, à les faire rectifier ou à les faire détruire découle:[^26]
+Le droit des personnes inscrites dans l’index à obtenir des informations sur des données les concernant, à les faire rectifier ou à les faire détruire découle:[^27]
 
-- a.[^27] pour les inscriptions issues du système-source SNE, de l’art. 25 de l’ordonnance du 15 octobre 2008 sur le Système national d’enquête [^28];
-- b. pour les inscriptions issues du système-source IPAS, de l’art. 11 de l’ordonnance IPAS du 15 octobre 2008[^29];
-- c.[^30] pour les inscriptions issues du système-source RIPOL, de l’art. 13 de l’ordonnance RIPOL du 26 octobre 2016[^31];
-- d.[^32] pour les inscriptions issues du système-source N-SIS, de l’art. 50 de l’ordonnance N-SIS du 8 mars 2013[^33];
+- a.[^28] pour les inscriptions issues du système-source SNE, de l’art. 25 de l’ordonnance du 15 octobre 2008 sur le Système national d’enquête [^29];
+- b. pour les inscriptions issues du système-source IPAS, de l’art. 11 de l’ordonnance IPAS du 15 octobre 2008[^30];
+- c.[^31] pour les inscriptions issues du système-source RIPOL, de l’art. 13 de l’ordonnance RIPOL du 26 octobre 2016[^32];
+- d.[^33] pour les inscriptions issues du système-source N-SIS, de l’art. 50 de l’ordonnance N-SIS du 8 mars 2013[^34];
 - e. pour les inscriptions issues des systèmes d’information de police des cantons participants, du droit cantonal applicable.
 
 <sup>2</sup> Les personnes dont les données n’ont pas été traitées dans les systèmes-sources sont informées en conséquence par fedpol trois ans après réception de leur demande.
@@ -147,7 +148,7 @@ Les organes participant à l’index répondent du respect des dispositions pert
 
 ###### Art. 11 Journalisation
 
-<sup>1</sup> Tout accès à l’index est consigné dans un procès-verbal de journalisation. Celui-ci peut être consulté uniquement par le conseiller à la protection des données de fedpol.[^34]
+<sup>1</sup> Tout accès à l’index est consigné dans un procès-verbal de journalisation. Celui-ci peut être consulté uniquement par le conseiller à la protection des données de fedpol.[^35]
 
 <sup>2</sup>
 
@@ -156,7 +157,7 @@ Le conseiller à la protection des données peut utiliser le procès-verbal aux 
 - a. avec référence nominale: afin de constater le non-respect de la protection des données;
 - b. de manière statistique et anonyme: afin de développer et d’optimiser le système.
 
-<sup>3</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^35]
+<sup>3</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^36]
 
 ###### Art. 12 Sécurité des données
 
@@ -164,8 +165,8 @@ Le conseiller à la protection des données peut utiliser le procès-verbal aux 
 
 La sécurité des données est garantie par:
 
-- a.[^36] l’ordonnance du 31 août 2022 sur la protection des données[^37];
-- b.[^38] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^39].[^40]
+- a.[^37] l’ordonnance du 31 août 2022 sur la protection des données[^38];
+- b.[^39] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^40].[^41]
 
 <sup>2</sup> Les organes rattachés à l’index prennent les mesures nécessaires du point de vue organisationnel et technique, conformément aux dispositions de la législation sur la protection des données, pour empêcher les tiers non autorisés d’accéder aux données.
 
@@ -190,7 +191,7 @@ Les cantons assument:
 
 ###### Art. 15 Abrogation du droit en vigueur
 
-L’ordonnance du 22 novembre 2006 sur l’exploitation pilote de l’index national de police[^41] est abrogée.
+L’ordonnance du 22 novembre 2006 sur l’exploitation pilote de l’index national de police[^42] est abrogée.
 
 ###### Art. 16 Entrée en vigueur
 
@@ -245,10 +246,11 @@ vide = pas d’accès
 
 ## Coopération policière internationale (CPI)
 
-|  | Identification de personnes | Date de l’inscription | Motif de l’inscription | Autorité compétente | Source des informations |
+|  | Identification de personnes | Date <br>de l’inscription | Motif <br>de l’inscription | Autorité compétente | Source <br>des informations |
 |---|---|---|---|---|---|
-| Centrale d’engagement et d’alarme / SIRENE CH | X | X | X | X | X |
-| Coopération policière opérationelle | X | X | X | X | X |
+| Centrale d’engagement et d’alarme – SIRENE CH | X | X | X | X | X |
+| Unité nationale chargée du traitement des données relatives aux passagers aériens (Unité d’information passagers, UIP) | X | X | X | X | X |
+| Coopération policière opérationnelle | X | X | X | X | X |
 | Affaires internationales | X | X | X | X | X |
 | Gestion et planification | X | X | X | X | X |
 | C CPI | X | X | X | X | X |
@@ -370,39 +372,40 @@ vide = pas d’accès
 [^3]: RS 361.2
 [^4]: Nouvelle teneur selon l’annexe 3 ch. 5 de l’O du 4 mars 2011 sur le contrôles de sécurité relatifs aux personnes, en vigueur depuis le 1er avr. 2011 (RO 2011 1031).
 [^5]: Nouvelle teneur selon le l’annexe 4 ch. II 17 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-[^6]: RS 351.1
-[^7]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4613).
-[^8]: Nouvelle teneur selon l’annexe 3 ch. 5 de l’O du 4 mars 2011 sur le contrôles de sécurité relatifs aux personnes, en vigueur depuis le 1er avr. 2011 (RO 2011 1031).
-[^9]: RS 120
-[^10]: Introduite par l’annexe 2 ch. 8 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
-[^11]: RS 941.42
-[^12]: Introduite par l’annexe 3 ch. 3 de l’O du 16 août 2023 (RO 2023 464). Nouvelle teneur selon l’annexe 3 ch. 6 de l’O du 26 août 2026 sur les systèmes européen et national d’information et d’autorisation concernant les voyages, en vigueur depuis le 1er oct. 2026 (RO 2026 474).
-[^13]: RS 142.20
-[^14]: RS 142.31
-[^15]: Introduite par l’annexe ch. 5 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
-[^16]: RS 955.3
-[^17]: RS 361.2
-[^18]: Nouvelle teneur selon l’annexe 3 ch. 3 de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
-[^19]: RS 360.2
-[^20]: RS 361.0
-[^21]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
-[^22]: RS 235.1
-[^23]: RS 152.1
-[^24]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^25]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
-[^26]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^27]: Nouvelle teneur selon l’annexe 3 ch. 3 de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
-[^28]: RS 360.2
-[^29]: RS 361.2
-[^30]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^31]: RS 361.0
-[^32]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^33]: RS 362.0
-[^34]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^6]: Introduite par le ch. I de l’O du 18 sept. 2026, en vigueur depuis le 1er nov. 2026 (RO 2026 517).
+[^7]: RS 351.1
+[^8]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4613).
+[^9]: Nouvelle teneur selon l’annexe 3 ch. 5 de l’O du 4 mars 2011 sur le contrôles de sécurité relatifs aux personnes, en vigueur depuis le 1er avr. 2011 (RO 2011 1031).
+[^10]: RS 120
+[^11]: Introduite par l’annexe 2 ch. 8 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^12]: RS 941.42
+[^13]: Introduite par l’annexe 3 ch. 3 de l’O du 16 août 2023 (RO 2023 464). Nouvelle teneur selon l’annexe 3 ch. 6 de l’O du 26 août 2026 sur les systèmes européen et national d’information et d’autorisation concernant les voyages, en vigueur depuis le 1er oct. 2026 (RO 2026 474).
+[^14]: RS 142.20
+[^15]: RS 142.31
+[^16]: Introduite par l’annexe ch. 5 de l’O du 12 juin 2026 sur la transparence des personnes morales, en vigueur depuis le 1er oct. 2026 (RO 2026 364).
+[^17]: RS 955.3
+[^18]: RS 361.2
+[^19]: Nouvelle teneur selon l’annexe 3 ch. 3 de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
+[^20]: RS 360.2
+[^21]: RS 361.0
+[^22]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
+[^23]: RS 235.1
+[^24]: RS 152.1
+[^25]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^26]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
+[^27]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^28]: Nouvelle teneur selon l’annexe 3 ch. 3 de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
+[^29]: RS 360.2
+[^30]: RS 361.2
+[^31]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^32]: RS 361.0
+[^33]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^34]: RS 362.0
 [^35]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^36]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^37]: RS 235.11
-[^38]: Nouvelle teneur selon l’annexe 2 ch. II 21 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
-[^39]: RS 128.1
-[^40]: Nouvelle teneur selon l’annexe ch. 21 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^41]: [RO 2006 4875; 2008 3215]
+[^37]: Nouvelle teneur selon l’annexe 2 ch. II 45 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^38]: RS 235.11
+[^39]: Nouvelle teneur selon l’annexe 2 ch. II 21 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^40]: RS 128.1
+[^41]: Nouvelle teneur selon l’annexe ch. 21 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^42]: [RO 2006 4875; 2008 3215]
