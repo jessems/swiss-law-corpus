@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/673"
 title: "Ordinanza del 13 novembre 2019 riguardante l'inventario federale degli insediamenti svizzeri da proteggere (OISOS)"
 short: "OISOS"
 lang: "it"
-version: "2026-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20260601/it/xml/fedlex-data-admin-ch-eli-cc-2019-673-20260601-it-xml-2.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2019-673-20261101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza <br>riguardante l’inventario federale degli <br>insediamenti svizzer
 
 (OISOS)
 
-del 13 novembre 2019 (Stato 1° giugno 2026)
+del 13 novembre 2019 (Stato 1° novembre 2026)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 5 della legge federale del 1° luglio 1966[^1] sulla protezione <br>della natura e del paesaggio (LPN),
+visti gli articoli 5 capoverso 1 e 26 della legge federale del 1° luglio 1966[^1] sulla protezione della natura e del paesaggio (LPN),[^2]
 
 ordina:
 
@@ -34,9 +34,9 @@ ordina:
 
 ###### Art. 2 Pubblicazione
 
-<sup>1</sup> Le indicazioni di cui all’articolo 1 capoverso 3 sono pubblicate nella Raccolta ufficiale delle leggi federali mediante rimando (art. 5 cpv. 1 lett. c della legge del 18 giugno 2004[^2] sulle pubblicazioni ufficiali). Sono accessibili in forma elettronica.
+<sup>1</sup> Le indicazioni di cui all’articolo 1 capoverso 3 sono pubblicate nella Raccolta ufficiale delle leggi federali mediante rimando (art. 5 cpv. 1 lett. c della legge del 18 giugno 2004[^3] sulle pubblicazioni ufficiali). Sono accessibili in forma elettronica.
 
-<sup>2</sup> L’ISOS può essere consultato gratuitamente sul geoportale della Confederazione[^3].
+<sup>2</sup> L’ISOS può essere consultato gratuitamente sul geoportale della Confederazione[^4].
 
 ###### Art. 3 Modifiche di lieve entità
 
@@ -84,7 +84,7 @@ L’ISOS distingue le seguenti categorie di agglomerato:
 
 In linea di principio possono essere iscritti nell’ISOS gli agglomerati abitati tutto l’anno che:
 
-- a. sulla prima edizione della carta Siegfried[^4] figurano con almeno dieci edifici principali; e
+- a. sulla prima edizione della carta Siegfried[^5] figurano con almeno dieci edifici principali; e
 - b. il cui nome è indicato sulla carta nazionale più recente al momento dell’inventariazione.
 
 <sup>2</sup> Le deroghe sono rilevate nella categoria di agglomerato «caso particolare».
@@ -139,9 +139,9 @@ I seguenti criteri secondari possono influire sulla valutazione di un insediamen
 
 Sulla base della valutazione, sono associate a uno dei seguenti obiettivi di conservazione:
 
-- a. *conservazione della sostanza* *rispettivamente* *della destinazione d’uso quale terreno coltivato o spazio libero:*conservazione della sostanza significa conservare integralmente tutti gli edifici, le parti di edificazioni e gli spazi liberi nonché eliminare gli elementi perturbanti; conservazione della destinazione d’uso quale terreno coltivato o spazio libero significa preservare la vegetazione e i vecchi edifici essenziali per l’insediamento nonché eliminare gli elementi perturbanti;
-- b. *conservazione della struttura:* conservazione della struttura significa preservare la disposizione e la forma degli edifici e degli spazi liberi nonché conservare integralmente gli elementi e le caratteristiche essenziali per la struttura;
-- c. *conservazione del caratter*e*:* conservazione del carattere significa preservare l’equilibrio tra vecchi e nuovi edifici nonché conservare integralmente gli elementi che illustrano la ragione originaria dell’edificazione e che sono essenziali per il carattere.
+- a. *conservazione della sostanza rispettivamente della superficie libera**:* conservazione della sostanza significa conservare integralmente tutti gli edifici, le parti di edificazioni e gli spazi liberi nonché eliminare gli elementi perturbanti; conservazione della superficie libera significa mantenere la destinazione d’uso quale terreno coltivato o spazio libero e conservare la vegetazione e i vecchi edifici essenziali per l’insediamento nonché eliminare gli elementi perturbanti;
+- b. *conservazione della struttura**:* conservazione della struttura significa preservare la disposizione e la forma degli edifici e degli spazi liberi nonché gli elementi e le caratteristiche essenziali per la struttura;
+- c. *conservazione del carattere**:* conservazione del carattere significa conservare o creare le qualità costruttivo-culturali attraverso l’interazione tra vecchi e nuovi edifici nonché conservare gli elementi che illustrano l’origine della componente dell’insediamento e che sono essenziali per il carattere.[^6]
 
 <sup>5</sup> Le componenti dell’insediamento con valore in rapporto ad altre sono valutate soltanto in base al loro valore all’interno dell’insediamento. Su queste devono essere evitati interventi con ripercussioni negative sulle componenti dell’insediamento con valore proprio.
 
@@ -151,21 +151,25 @@ Sulla base della valutazione, sono associate a uno dei seguenti obiettivi di con
 
 <sup>1</sup> Nell’adempimento di compiti della Confederazione, gli interventi che non hanno effetti sul raggiungimento degli obiettivi di conservazione non costituiscono un pregiudizio nei confronti degli oggetti e sono ammessi. Sono parimenti ammessi pregiudizi lievi a un oggetto se giustificati da un interesse preponderante.
 
+<sup>1bis</sup> Se, in caso di interventi all’interno delle zone edificabili, l’adempimento di un compito della Confederazione si fonda unicamente su un permesso previsto dal diritto federale ai sensi dell’articolo 2 capoverso 1 lettera b LPN, gli interventi sull’oggetto sono ammissibili dal punto di vista della protezione degli insediamenti purché l’elemento da valutare ai fini del permesso non abbia effetti sull’insediamento. Per questi interventi non sussiste l’obbligo di ottenere una perizia da una commissione federale ai sensi dell’articolo 7 capoverso 2 LPN.[^7]
+
 <sup>2</sup> In caso di interventi gravi su un oggetto nell’adempimento di un compito della Confederazione, può essere effettuata una ponderazione degli interessi solo in presenza di interessi d’importanza nazionale equivalenti o superiori. I pregiudizi gravi a un oggetto sono ammessi solo se giustificati da un interesse preponderante, anch’esso d’importanza nazionale.
 
 <sup>3</sup> Se più interventi giudicati singolarmente ammissibili hanno tra loro un rapporto materiale, spaziale o temporale oppure se sono da prevedere interventi successivi a un intervento ammesso, deve essere valutato anche l’effetto complessivo sull’oggetto.
 
 <sup>4</sup> Se dalla ponderazione degli interessi un pregiudizio risulta ammissibile, la sua portata deve essere il più contenuta possibile. Chi ne è resoponsabile deve tenere conto della regola secondo cui le qualità costruttivo−culturali dell’oggetto, in particolare quelle urbanistiche, devono essere salvaguardate per quanto possibile.
 
-###### Art. 11 Considerazione da parte dei Cantoni
+###### Art. 11 Considerazione da parte dei Cantoni e dei Comuni[^8]
 
-<sup>1</sup> I Cantoni tengono conto dell’ISOS nell’ambito della loro pianificazione, in particolare nell’allestimento dei piani direttori secondo gli articoli 6–12 della legge del 22 giugno 1979[^5] sulla pianificazione del territorio (LPT).
+<sup>1</sup> I Cantoni tengono conto dell’ISOS nell’ambito della loro pianificazione, in particolare nell’allestimento dei piani direttori secondo gli articoli 6–12 della legge del 22 giugno 1979[^9] sulla pianificazione del territorio (LPT).
 
 <sup>2</sup> Provvedono affinché l’ISOS sia preso in considerazione sulla base dei piani direttori cantonali, in particolare nell’ambito dell’elaborazione dei piani di utilizzazione secondo gli articoli 14–20 LPT.
 
+<sup>3</sup> Nella loro pianificazione, i Cantoni e i Comuni possono derogare agli obiettivi di conservazione se nella ponderazione degli interessi di cui all’articolo 3 dell’ordinanza del 28 giugno 2000[^10] sulla pianificazione del territorio prevalgono altri interessi.[^11]
+
 ###### Art. 12 Aiuti finanziari
 
-Gli aiuti finanziari concessi dalla Confederazione per provvedimenti volti a conservare e valorizzare gli oggetti si basano sugli articoli 13–14*a* LPN e sugli articoli 4–12*a* dell’ordinanza del 16 gennaio 1991[^6] sulla protezione della natura e del paesaggio.
+Gli aiuti finanziari concessi dalla Confederazione per provvedimenti volti a conservare e valorizzare gli oggetti si basano sugli articoli 13–14*a* LPN e sugli articoli 4–12*a* dell’ordinanza del 16 gennaio 1991[^12] sulla protezione della natura e del paesaggio.
 
 ###### Art. 13 Informazione e consulenza
 
@@ -173,7 +177,7 @@ L’UFC provvede all’informazione e alla consulenza delle autorità e del pubb
 
 ###### Art. 14 Abrogazione di un altro atto normativo
 
-L’ordinanza del 9 settembre 1981[^7] riguardante l’inventario degli insediamenti svizzeri da proteggere è abrogata.
+L’ordinanza del 9 settembre 1981[^13] riguardante l’inventario degli insediamenti svizzeri da proteggere è abrogata.
 
 ###### Art. 15 Entrata in vigore
 
@@ -358,7 +362,6 @@ Allegato 1
 | BE | 919 | Moosaffoltern (Rapperswil) | Weiler |
 | BE | 922 | Möriswil (Wohlen bei Bern) | Weiler |
 | BE | 927 | Mötschwil | Weiler |
-| BE | 929 | Moutier | village urbanisé |
 | BE | 931 | Mühleberg, Kraftwerk (Mühleberg) | Spezialfall |
 | BE | 934 | Mülchi | Dorf |
 | BE | 940 | Münchenwiler | Dorf |
@@ -554,11 +557,11 @@ Allegato 1
 | GR | 1934 | Almens (Domleschg) | Dorf |
 | GR | 1935 | Alvaneu (Albula/Alvra) | Dorf |
 | GR | 1937 | Alvaschein (Albula/Alvra) | Dorf |
-| GR | 1938 | Andeer | vitg |
+| GR | 1938 | Andeer | Dorf |
 | GR | 1943 | Ardez (Scuol) | vitg |
 | GR | 1946 | Augio (Rossa) | villaggio |
 | GR | 1950 | Bergün/Bravuogn (Bergün Filisur) | vitg |
-| GR | 1951 | Bever | vitg |
+| GR | 1951 | Bever | Dorf |
 | GR | 1953 | Bodio/Cauco (Calanca) | villaggio |
 | GR | 6292 | Bondo (Bregaglia) | villaggio |
 | GR | 2320 | Borgonovo (Bregaglia) | villaggio |
@@ -585,7 +588,9 @@ Allegato 1
 | GR | 2049 | Fürstenau | Kleinstadt/Flecken |
 | GR | 2059 | Guarda (Scuol) | vitg |
 | GR | 2060 | Haldenstein | Dorf |
+| GR | 2061 | Hinterrhein (Rheinwald) | Dorf |
 | GR | 2063 | Ilanz (Ilanz/Glion) | Kleinstadt/Flecken |
+| GR | 2065 | Jenaz | Dorf |
 | GR | 2066 | Jenins | Dorf |
 | GR | 2075 | Landarenca (Calanca) | casale/piccolo villaggio |
 | GR | 2080 | Latsch (Bergün Filisur) | vitg |
@@ -603,25 +608,24 @@ Allegato 1
 | GR | 2123 | Mulegns (Surses) | vitg |
 | GR | 2125 | Müstair (Val Müstair) | vitg |
 | GR | 2130 | Obermutten (Thusis) | Weiler |
-| GR | 2146 | Pignia (Andeer) | vitg |
-| GR | 2153 | Pontresina | cas spezial |
+| GR | 2146 | Pignia (Andeer) | Dorf |
+| GR | 2153 | Pontresina | Spezialfall |
 | GR | 2155 | Poschiavo | villaggio urbanizzato |
 | GR | 2159 | Präz (Cazis) | Dorf |
 | GR | 2326 | Promontogno (Bregaglia) | villaggio |
 | GR | 2161 | Punt, La (La Punt Chamues-ch) | cas spezial |
 | GR | 2163 | Putz (Luzein) | Weiler |
-| GR | 2171 | Reichenau (Tamins) | Spezialfall |
-| GR | 2172 | Reischen (Zillis-Reischen) | fracziun |
+| GR | 2171 | Reichenau (Tamins, Domat/Ems, Bonaduz) | Spezialfall |
+| GR | 2172 | Reischen (Zillis-Reischen) | Weiler |
 | GR | 2176 | Riom (Surses) | vitg |
 | GR | 2181 | Rossa | villaggio |
-| GR | 2183 | Roveredo con Ai Rogg, Beffeno, Carasole, Guerra, Mot, Rugno, San Fedele, San Giulio (Roveredo) | villaggio urbanizzato |
+| GR | 2188 | S-chanf | vitg |
 | GR | 2194 | Salouf (Surses) | vitg |
 | GR | 2201 | Santa Domenica (Rossa) | villaggio |
 | GR | 2195 | Samedan | vitg urban |
 | GR | 2199 | San Vittore | villaggio |
 | GR | 2203 | Santa Maria in Calanca | villaggio |
 | GR | 2202 | Santa Maria Val Müstair (Val Müstair) | vitg |
-| GR | 2188 | S-chanf | vitg |
 | GR | 2209 | Scharans | Dorf |
 | GR | 2213 | Schlans (Trun) | vitg |
 | GR | 6285 | Schloss Sins (Domleschg) | Spezialfall |
@@ -648,13 +652,14 @@ Allegato 1
 | GR | 2277 | Trun | vitg urban |
 | GR | 2283 | Tschlin (Valsot) | vitg |
 | GR | 2295 | Valendas (Safiental) | Dorf |
+| GR | 2296 | Vals-Platz (Vals) | Dorf |
 | GR | 2300 | Vella (Lumnezia) | vitg |
 | GR | 2331 | Vicosoprano (Bregaglia) | villaggio |
 | GR | 2305 | Vnà (Valsot) | vitg |
 | GR | 2306 | Vrin (Lumnezia) | vitg |
 | GR | 2309 | Waltensburg/Vuorz (Breil/Brigels) | vitg |
 | GR | 2313 | Zernez | vitg urban |
-| GR | 2315 | Zillis (Zillis-Reischen) | vitg |
+| GR | 2315 | Zillis (Zillis-Reischen) | Dorf |
 | GR | 2318 | Zuoz | vitg |
 | JU | 2332 | Alle | village urbanisé |
 | JU | 2338 | Beurnevésin | village |
@@ -676,6 +681,7 @@ Allegato 1
 | JU | 2399 | Miécourt (La Baroche) | village |
 | JU | 2402 | Montenol (Clos du Doubs) | hameau |
 | JU | 2405 | Montignez (Basse-Allaine) | village |
+| JU | 929 | Moutier | village urbanisé |
 | JU | 2410 | Muriaux | village |
 | JU | 2411 | Noirmont, Le | village urbanisé |
 | JU | 2415 | Peuchapatte, Le (Muriaux) | hameau |
@@ -1457,9 +1463,15 @@ Allegato 2
 | Spezialfall | cas particulier | caso particolare | cas spezial |
 
 [^1]: RS 451
-[^2]: RS 170.512
-[^3]: map.geo.admin.ch
-[^4]: La prima edizione della carta Siegfried può essere consultata su https://map.geo.admin.ch/ > Mappe visualizzate > Carta Siegfried Prima edizione .
-[^5]: RS 700
-[^6]: RS 451.1
-[^7]: [RU 1981 1680; 1984 175; 1986 77; 1987 622; 1988 934; 1991 1044; 1992 488, 1976; 1994 2726; 1995 2612; 1997 1628; 2000 1383; 2005 5023; 2009 1015; 2010 1477, 1593 all. n. 3; 2011 1659; 2012 1789, 6081; 2013 1339; 2014 2301; 2015 3165; 2016 3177]
+[^2]: Nuovo testo giusta la cifra I dell’O del 18 set. 2026, in vigore dal 1° nov. 2026 (RU 2026 488).
+[^3]: RS 170.512
+[^4]: map.geo.admin.ch
+[^5]: La prima edizione della carta Siegfried può essere consultata su https://map.geo.admin.ch/ > Mappe visualizzate > Carta Siegfried Prima edizione .
+[^6]: Nuovo testo giusta la cifra I dell’O del 18 set. 2026, in vigore dal 1° nov. 2026 (RU 2026 488).
+[^7]: Introdotto dalla cifra I dell’O del 18 set. 2026, in vigore dal 1° nov. 2026 (RU 2026 488).
+[^8]: Nuovo testo giusta la cifra I dell’O del 18 set. 2026, in vigore dal 1° nov. 2026 (RU 2026 488).
+[^9]: RS 700
+[^10]: RS 700.1
+[^11]: Introdotto dalla cifra I dell’O del 18 set. 2026, in vigore dal 1° nov. 2026 (RU 2026 488).
+[^12]: RS 451.1
+[^13]: [RU 1981 1680; 1984 175; 1986 77; 1987 622; 1988 934; 1991 1044; 1992 488, 1976; 1994 2726; 1995 2612; 1997 1628; 2000 1383; 2005 5023; 2009 1015; 2010 1477, 1593 all. n. 3; 2011 1659; 2012 1789, 6081; 2013 1339; 2014 2301; 2015 3165; 2016 3177]
