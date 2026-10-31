@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/193"
 title: "Verordnung vom 21. März 2025 über Massnahmen gegenüber bestimmten Personen und Gruppen, die mit den Taliban in Verbindung stehen"
 lang: "de"
-version: "2025-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/193/20250515/de/xml/fedlex-data-admin-ch-eli-cc-2025-193-20250515-de-xml-1.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/193/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2025-193-20261101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber bestimmten Personen und Gruppen, die mit den Taliban in Verbindung stehen
 
-vom 21. März 2025 (Stand am 15. Mai 2025)
+vom 21. März 2025 (Stand am 1. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -53,7 +53,16 @@ Gesperrt sind Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder u
 
 <sup>2</sup> Es ist verboten, natürlichen Personen, Gruppen, Unternehmen und Organisationen nach Absatz 1 Gelder zu überweisen oder ihnen Gelder und wirtschaftliche Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
 
-<sup>3</sup> Das Verbot nach Absatz 2 gilt nicht, wenn die Überweisung von Geldern oder die Bereitstellung von Geldern oder wirtschaftlichen Ressourcen erforderlich ist für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse in Afghanistan.
+<sup>3</sup> Absatz 1 und das Verbot nach Absatz 2 gelten nicht, wenn die Überweisung von Geldern oder die Bereitstellung von Geldern oder wirtschaftlichen Ressourcen erforderlich ist für die Erbringung humanitärer Hilfe oder für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse in Afghanistan.[^4]
+
+<sup>3bis</sup>
+
+Sofern die gutgeschriebenen Beträge ebenfalls gesperrt werden, gilt das Verbot nach Absatz 2 nicht für die Gutschrift auf gesperrte Konten von:
+
+- a. Zinsen und sonstigen Erträgen dieser Konten;
+- b. Zahlungen aufgrund von bestehenden Verträgen.[^5]
+
+<sup>3ter</sup> Gelder, die von Dritten an natürliche Personen, Unternehmen oder Organisationen nach Absatz 1 überwiesen werden, dürfen gesperrten Konten gutgeschrieben werden, sofern die auf diesen Konten gutgeschriebenen Beträge ebenfalls gesperrt werden.[^6]
 
 <sup>4</sup>
 
@@ -87,11 +96,15 @@ Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen aus gesperrten Konte
 
 <sup>4</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen wie die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
-###### Art. 6 Meldepflichten
+###### Art. 6[^7] Meldepflichten
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen Kenntnis haben, von denen anzunehmen ist, dass sie der Sperrung nach Artikel 3 Absatz 1 unterliegen, müssen dies dem SECO unverzüglich melden.
+<sup>1</sup> Personen und Organisationen, die Gelder halten oder verwalten oder von Geldern oder wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 3 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 
-<sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+<sup>2</sup> Finanzinstitute, die dem SECO gemäss Absatz 1 von ihnen gehaltene oder verwaltete Gelder gemeldet haben, müssen dem SECO jährlich bis zum 15. Februar die Beträge per 31. Dezember des Vorjahres übermitteln.
+
+<sup>3</sup> Gutschriften nach Artikel 3 Absatz 3<sup>ter</sup> müssen dem SECO unverzüglich gemeldet werden.
+
+<sup>4</sup> Die Meldungen müssen die Namen der Begünstigten, Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen sowie bei Gutschriften die Namen der Aussteller enthalten.
 
 ###### Art. 7 Strafbestimmungen
 
@@ -123,12 +136,16 @@ Anhang
 
 ## Anmerkung
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Natio-nen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Gruppen, Unternehmen und Organisationen.[^4]
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Natio-nen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Gruppen, Unternehmen und Organisationen.[^8]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Manage-ment) aufgenommen.[^5]
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Manage-ment) aufgenommen.[^9]
 
 [^1]: SR 946.231
 [^2]: SR 946.202
 [^3]: SR 514.51
-[^4]: Die Liste ist unter folgender Adresse abrufbar: www.un.org/en/sc > Sanctions Committees > 1988 Sanctions Committee > Sanctions List Materials > 1988 Sanctions List.
-[^5]: Die Datenbank SESAM ist zugänglich unter: www.seco.admin.ch >Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/ Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
+[^4]: Fassung gemäss Ziff. I 1 der V vom 25. Sept. 2026 über die Änderung von Sanktionsverordnungen in Bezug auf die Proliferations und Terrorismusfinanzierung, in Kraft seit 1. Nov. 2026 (AS 2026 501).
+[^5]: Eingefügt durch Ziff. I 1 der V vom 25. Sept. 2026 über die Änderung von Sanktionsverordnungen in Bezug auf die Proliferations und Terrorismusfinanzierung, in Kraft seit 1. Nov. 2026 (AS 2026 501).
+[^6]: Eingefügt durch Ziff. I 1 der V vom 25. Sept. 2026 über die Änderung von Sanktionsverordnungen in Bezug auf die Proliferations und Terrorismusfinanzierung, in Kraft seit 1. Nov. 2026 (AS 2026 501).
+[^7]: Fassung gemäss Ziff. I 1 der V vom 25. Sept. 2026 über die Änderung von Sanktionsverordnungen in Bezug auf die Proliferations und Terrorismusfinanzierung, in Kraft seit 1. Nov. 2026 (AS 2026 501).
+[^8]: Die Liste ist unter folgender Adresse abrufbar: www.un.org/en/sc > Sanctions Committees > 1988 Sanctions Committee > Sanctions List Materials > 1988 Sanctions List.
+[^9]: Die Datenbank SESAM ist zugänglich unter: www.seco.admin.ch >Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/ Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.

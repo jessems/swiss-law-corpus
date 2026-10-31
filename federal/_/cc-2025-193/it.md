@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/193"
 title: "Ordinanza del 21 marzo 2025 che istituisce provvedimenti nei confronti delle persone e dei gruppi legati ai Talebani"
 lang: "it"
-version: "2025-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/193/20250515/it/xml/fedlex-data-admin-ch-eli-cc-2025-193-20250515-it-xml-1.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/193/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2025-193-20261101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti delle persone e dei gruppi legati ai Talebani
 
-del 21 marzo 2025 (Stato 15 maggio 2025)
+del 21 marzo 2025 (Stato 1° novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -53,7 +53,16 @@ Sono bloccati gli averi e le risorse economiche di proprietà o sotto il control
 
 <sup>2</sup> È vietato fornire averi alle persone fisiche, ai gruppi, alle imprese e alle entità di cui al capoverso 1 oppure mettere a loro disposizione in altro modo, direttamente o indirettamente, averi e risorse economiche.
 
-<sup>3</sup> Il divieto di cui al capoverso 2 non si applica quando il trasferimento di averi o la messa a disposizione di averi o risorse economiche sono necessari per lo svolgimento di attività umanitarie o di altre attività volte a soddisfare bisogni umani fondamentali delle persone in Afghanistan.
+<sup>3</sup> Il capoverso 1 e il divieto di cui al capoverso 2 non si applicano quando il trasferimento di averi o la messa a disposizione di averi o risorse economiche sono necessari per lo svolgimento di attività umanitarie o di altre attività volte a soddisfare bisogni umani fondamentali delle persone in Afghanistan.[^4]
+
+<sup>3bis</sup>
+
+Se anche gli importi accreditati vengono bloccati, il divieto di cui al capoverso 2 non si applica agli accrediti su conti bloccati di:
+
+- a. interessi e altri redditi di tali conti;
+- b. pagamenti basati su contratti esistenti.[^5]
+
+<sup>3ter</sup> Gli averi trasferiti da terzi a persone fisiche, imprese o organizzazioni di cui al capoverso 1 possono essere accreditati su conti bloccati, a condizione che anche gli importi accreditati su tali conti siano bloccati.[^6]
 
 <sup>4</sup>
 
@@ -87,11 +96,15 @@ La Segreteria di Stato dell’economia (SECO) può, in via eccezionale, autorizz
 
 <sup>4</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
-###### Art. 6 Dichiarazione obbligatoria
+###### Art. 6[^7] Dichiarazioni obbligatorie
 
-<sup>1</sup> Le persone e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 3 capoverso 1 sono tenute a dichiararlo senza indugio alla SECO.
+<sup>1</sup> Le persone e le organizzazioni che detengono o amministrano averi oppure sono a conoscenza di averi o risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 3 capoverso 1 devono dichiararlo senza indugio alla SECO.
 
-<sup>2</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati.
+<sup>2</sup> Gli istituti finanziari che, conformemente al capoverso 1, hanno dichiarato alla SECO averi da essi detenuti o amministrati, devono comunicare alla SECO entro il 15 febbraio di ogni anno gli importi registrati al 31 dicembre dell’anno precedente.
+
+<sup>3</sup> Gli accrediti secondo l’articolo 3 capoverso 3<sup>ter</sup> devono essere dichiarati senza indugio alla SECO.
+
+<sup>4</sup> Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati nonché, per gli accrediti, i nomi degli ordinanti.
 
 ###### Art. 7 Disposizioni penali
 
@@ -123,12 +136,16 @@ Allegato
 
 ## Nota bene
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche, dei gruppi, delle imprese e delle entità designate del Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^4].
+1. Il presente allegato corrisponde alle liste delle persone fisiche, dei gruppi, delle imprese e delle entità designate del Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^8].
 
-2. Di norma la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) un giorno lavorativo dopo la comunicazione da parte delle Nazioni Unite[^5].
+2. Di norma la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) un giorno lavorativo dopo la comunicazione da parte delle Nazioni Unite[^9].
 
 [^1]: RS 946.231
 [^2]: RS 946.202
 [^3]: RS 514.51
-[^4]: La lista è consultabile al seguente indirizzo: www.un.org/en/sc > Sanction Committees > 1988 Sanctions Committee > Sanctions List Materials > 1988 Sanctions List.
-[^5]: La banca dati SESAM è accessibile al seguente indirizzo: www.seco.admin.ch > Economia esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^4]: Nuovo testo giusta la cifra I n. 1 dell’O del 25 set. 2026 concernente la modifica di ordinanze sulle sanzioni in relazione alla proliferazione e al finanziamento del terrorismo, in vigore dal 1° nov. 2026 (RU 2026 501).
+[^5]: Introdotto dalla cifra I n. 1 dell’O del 25 set. 2026 concernente la modifica di ordinanze sulle sanzioni in relazione alla proliferazione e al finanziamento del terrorismo, in vigore dal 1° nov. 2026 (RU 2026 501).
+[^6]: Introdotto dalla cifra I n. 1 dell’O del 25 set. 2026 concernente la modifica di ordinanze sulle sanzioni in relazione alla proliferazione e al finanziamento del terrorismo, in vigore dal 1° nov. 2026 (RU 2026 501).
+[^7]: Nuovo testo giusta la cifra I n. 1 dell’O del 25 set. 2026 concernente la modifica di ordinanze sulle sanzioni in relazione alla proliferazione e al finanziamento del terrorismo, in vigore dal 1° nov. 2026 (RU 2026 501).
+[^8]: La lista è consultabile al seguente indirizzo: www.un.org/en/sc > Sanction Committees > 1988 Sanctions Committee > Sanctions List Materials > 1988 Sanctions List.
+[^9]: La banca dati SESAM è accessibile al seguente indirizzo: www.seco.admin.ch > Economia esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
