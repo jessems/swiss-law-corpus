@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.11"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.11/versions/1173/show_as_json"
+version: "2026-11-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.11/versions/1647/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1951"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesundheitsgesetz
 
-vom 11.12.2007 (Stand 01.01.2017)
+vom 11.12.2007 (Stand 01.11.2026)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -175,6 +175,20 @@ verordnet:
 
 <sup>5</sup> … \*
 
+###### Art. 17a \* Vollzug der Tabakproduktegesetzgebung
+
+<sup>1</sup> Der Kantonschemiker vollzieht unter Vorbehalt von Abs. 2 die Bundesgesetzgebung über Tabakprodukte und elektronische Zigaretten[^24].
+
+<sup>2</sup> Das Amt für Gesundheit organisiert Testkäufe nach Art. 24 TabPG.
+
+###### Art. 17b \* Solarien
+
+<sup>1</sup> Der Kantonschemiker kontrolliert Solarien gemäss der Bundesgesetzgebung über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall[^25].
+
+###### Art. 17c \* Produkte für kosmetische Zwecke
+
+<sup>1</sup> Das Amt für Gesundheit kontrolliert die Verwendung von Produkten für kosmetische Zwecke gemäss der Bundesgesetzgebung über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall[^26].
+
 ###### Art. 18 Gesundheitsunterricht
 
 <sup>1</sup> Der Gesundheitsunterricht gemäss Art. 18 Gesundheitsgesetz umfasst namentlich den Unterricht über gesunde Ernährungs- und Lebensweise, Bewegung, natürliche Heilmethoden, psychische Gesundheit, Sexualkunde, Zahnhygiene sowie Ursachen und Folgen des Suchtmittelkonsums.
@@ -187,7 +201,7 @@ verordnet:
 
 <sup>2</sup> Ärztinnen und Ärzte sind ambulant tätig, wenn sie
 
-- a) als Leistungserbringer nach Art. 36 des Bundesgesetzes über die Krankenversicherung[^24] zugelassen sind,
+- a) als Leistungserbringer nach Art. 36 des Bundesgesetzes über die Krankenversicherung[^27] zugelassen sind,
 - b) in nach Art. 36a des Bundesgesetzes über die Krankenversicherung zugelassenen Einrichtungen arbeiten.
 
 # (5.) V. Schlussbestimmungen
@@ -237,6 +251,9 @@ Lf. Nr. / Abl. 1061
 | 27.09.2016 | 30.09.2016 | Art. 7 | Titel geändert | 1321 / 2016, S. 1332 |
 | 27.09.2016 | 30.09.2016 | Art. 7 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 | 20.12.2016 | 01.01.2017 | Art. 14 | aufgehoben | 1330 / 2016, S. 1710 |
+| 22.09.2026 | 01.11.2026 | Art. 17a | eingefügt | 1546 / 25.09.2026 |
+| 22.09.2026 | 01.11.2026 | Art. 17b | eingefügt | 1546 / 25.09.2026 |
+| 22.09.2026 | 01.11.2026 | Art. 17c | eingefügt | 1546 / 25.09.2026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -267,6 +284,9 @@ Lf. Nr. / Abl. 1061
 | Art. 17 Abs. 4 | 13.04.2010 | 01.05.2010 | geändert | 1152 / 2010, S. 430 |
 | Art. 17 Abs. 5 | 15.12.2009 | 01.05.2010 | eingefügt | 1146 / 2009, S. 1673 |
 | Art. 17 Abs. 5 | 13.04.2010 | 01.05.2010 | aufgehoben | 1152 / 2010, S. 430 |
+| Art. 17a | 22.09.2026 | 01.11.2026 | eingefügt | 1546 / 25.09.2026 |
+| Art. 17b | 22.09.2026 | 01.11.2026 | eingefügt | 1546 / 25.09.2026 |
+| Art. 17c | 22.09.2026 | 01.11.2026 | eingefügt | 1546 / 25.09.2026 |
 | Titel 4a. | 21.04.2015 | 24.04.2015 | eingefügt | 1286 / 2015, S. 492 |
 | Art. 18a | 21.04.2015 | 24.04.2015 | eingefügt | 1286 / 2015, S. 492 |
 | Art. 18a Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
@@ -295,4 +315,7 @@ Lf. Nr. / Abl. 1061
 [^21]: Vgl. Art. 8 Abs. 3 Gesundheitsgesetz
 [^22]: Vgl. Art. 16 Abs. 2 Gesundheitsgesetz
 [^23]: Vgl. Art. 17 Gesundheitsgesetz
-[^24]: KVG (SR 832.10)
+[^24]: Tabakproduktegesetz (TabPG; SR 818.32), Tabakprodukteverordnung (TabPV; SR 818.321)
+[^25]: NISSG (SR 814.71), V-NISSG (SR 814.711)
+[^26]: NISSG (SR 814.71), V-NISSG (SR 814.711)
+[^27]: KVG (SR 832.10)
