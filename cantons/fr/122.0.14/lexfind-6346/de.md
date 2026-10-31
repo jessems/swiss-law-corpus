@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.14"
 title: "Verordnung über das Corporate Design des Staates Freiburg"
 lang: "de"
-version: "2026-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.14/versions/8698/show_as_json"
+version: "2026-11-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.14/versions/8705/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6346"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Corporate Design des Staates Freiburg
 
 (CDV)
 
-vom 06.12.2011 (Fassung in Kraft getreten am 01.10.2026)
+vom 06.12.2011 (Fassung in Kraft getreten am 01.11.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -68,13 +68,15 @@ beschliesst:
 
 <sup>3</sup> Diese Einheiten können beschliessen, die Bestimmungen des Abschnitts 3 über die Verwendung der Marken «FRIBOURG» und «FREIBURG» ganz oder teilweise anzuwenden. Sie kommen jedoch nicht in den Genuss des Angebots von Werbegegenständen nach Art. 9d Abs. 1.
 
+<sup>4</sup> Diese Verordnung gilt auch nicht für eigenständige Internetseiten, die durch die Artikel 37b ff. der Verordnung über die Information über die Tätigkeit des Staatsrats und der Kantonsverwaltung (InfoV) geregelt werden; Absatz 2 gilt sinngemäss für diese Websites.
+
 # 2 Corporate Design des Staates
 
 ###### Art. 4 Grafikcharta
 
 <sup>1</sup> Eine Grafikcharta, die auf Internet und Intranet verfügbar ist, legt das Corporate Design des Staates Freiburg und dessen Anwendung fest. Sie ist verbindlich.
 
-<sup>2</sup> Die Charta bestimmt, wie das Corporate Design namentlich bei folgenden Gegenständen anzuwenden ist: Papeterie sowie gedruckte und elektronische Dokumente der Bürotechnik, Veröffentlichungen und andere Drucksachen, Mitteilungen und Stellenausschreibungen, Websites und elektronische Schnittstellen für die Öffentlichkeit, Produkte aus Informatik-Anwendungen und aus Datenbanken, Aufschriften und damit zusammenhängende Produkte.
+<sup>2</sup> Die Charta bestimmt, wie das Corporate Design namentlich bei folgenden Gegenständen anzuwenden ist: Papeterie sowie gedruckte und elektronische Dokumente der Bürotechnik, Veröffentlichungen und andere Drucksachen, Mitteilungen und Stellenausschreibungen, Website des Staates (Website fr.ch) und elektronische Schnittstellen für die Öffentlichkeit, die Kommunikation mithilfe der sozialen Medien, Produkte aus Informatik-Anwendungen und aus Datenbanken, Aufschriften und damit zusammenhängende Produkte.
 
 ###### Art. 5 Logo[^1]
 
@@ -176,7 +178,7 @@ beschliesst:
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Logo (Art. 5)](https://bdlf.fr.ch/api/annex_document_dictionaries/10091)
+- [Anhang 1: Logo (Art. 5)](https://bdlf.fr.ch/api/annex_document_dictionaries/10163)
 
 # Änderungstabelle – Nach Beschlussdatum
 
@@ -204,6 +206,8 @@ beschliesst:
 | 26.05.2026 | Art. 8 Abs. 1 | geändert | 01.06.2026 | 2026_039 |
 | 26.05.2026 | Art. 8 Abs. 2 | eingefügt | 01.06.2026 | 2026_039 |
 | 26.05.2026 | Art. 8 Abs. 3 | eingefügt | 01.06.2026 | 2026_039 |
+| 22.09.2026 | Art. 3 Abs. 4 | eingefügt | 01.11.2026 | 2026_067 |
+| 22.09.2026 | Art. 4 Abs. 2 | geändert | 01.11.2026 | 2026_067 |
 | 27.10.2026 | Art. 3 Abs. 1, c) | geändert | 01.10.2026 | 2026_080 |
 | 27.10.2026 | Art. 3 Abs. 1, c), 1. | eingefügt | 01.10.2026 | 2026_080 |
 | 27.10.2026 | Art. 3 Abs. 1, c), 2. | eingefügt | 01.10.2026 | 2026_080 |
@@ -232,7 +236,9 @@ beschliesst:
 | Art. 3 Abs. 1, l) | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
 | Art. 3 Abs. 1, m) | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
 | Art. 3 Abs. 3 | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Art. 3 Abs. 4 | eingefügt | 22.09.2026 | 01.11.2026 | 2026_067 |
 | Abschnitt 2 | eingefügt | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Art. 4 Abs. 2 | geändert | 22.09.2026 | 01.11.2026 | 2026_067 |
 | Art. 7 Abs. 2, c) | geändert | 26.05.2026 | 01.06.2026 | 2026_039 |
 | Art. 8 Abs. 1 | geändert | 26.05.2026 | 01.06.2026 | 2026_039 |
 | Art. 8 Abs. 2 | eingefügt | 26.05.2026 | 01.06.2026 | 2026_039 |

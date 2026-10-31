@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.14"
 title: "Verordnung über das Corporate Design des Staates Freiburg"
 lang: "fr"
-version: "2026-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.14/versions/8698/show_as_json"
+version: "2026-11-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.14/versions/8705/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6346"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance relative à l'identité visuelle de l'Etat de Fribourg
 
 (OIV)
 
-du 06.12.2011 (version entrée en vigueur le 01.10.2026)
+du 06.12.2011 (version entrée en vigueur le 01.11.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -68,13 +68,15 @@ Arrête:
 
 <sup>3</sup> Ces unités peuvent décider d'appliquer en tout ou en partie les dispositions de la section 3 relatives à l'utilisation des marques «FRIBOURG» et «FREIBURG». Elles ne bénéficient toutefois pas de l'offre d'objets promotionnels prévue à l'article 9d al. 1.
 
+<sup>4</sup> La présente ordonnance ne s'applique pas non plus aux sites Internet autonomes régis par les articles 37b et suivants de l'ordonnance du 14 décembre 2010 relative à l'information sur les activités du Conseil d'Etat et de l'administration (OInf); l'alinéa 2 s'applique par analogie à ces sites.
+
 # 2 Identité visuelle de l'Etat
 
 ###### Art. 4 Charte graphique
 
 <sup>1</sup> Une charte graphique, accessible sur Internet et Intranet, définit l'identité visuelle de l'Etat de Fribourg et règle sa mise en œuvre. Elle a un caractère obligatoire.
 
-<sup>2</sup> La charte précise l'application de l'identité visuelle notamment aux objets suivants: la papeterie et les produits imprimés et électroniques de la bureautique, les publications et autres imprimés, les annonces et offres d'emploi, les sites Internet et les interfaces informatiques destinées au public, les produits émanant des applications informatiques et des bases de données, la signalétique et les produits dérivés.
+<sup>2</sup> La charte précise l'application de l'identité visuelle notamment aux objets suivants: la papeterie et les produits imprimés et électroniques de la bureautique, les publications et autres imprimés, les annonces et offres d'emploi, le site Internet de l'Etat (site fr.ch) et les interfaces informatiques destinées au public, les communications effectuées à l'aide des médias sociaux, les produits émanant des applications informatiques et des bases de données, la signalétique et les produits dérivés.
 
 ###### Art. 5 Logotype[^1]
 
@@ -176,7 +178,7 @@ Arrête:
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Logotype (Art. 5)](https://bdlf.fr.ch/api/annex_document_dictionaries/10090)
+- [Annexe 1: Logotype (Art. 5)](https://bdlf.fr.ch/api/annex_document_dictionaries/10162)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -204,6 +206,8 @@ Arrête:
 | 26.05.2026 | Art. 8 al. 1 | modifié | 01.06.2026 | 2026_039 |
 | 26.05.2026 | Art. 8 al. 2 | introduit | 01.06.2026 | 2026_039 |
 | 26.05.2026 | Art. 8 al. 3 | introduit | 01.06.2026 | 2026_039 |
+| 22.09.2026 | Art. 3 al. 4 | introduit | 01.11.2026 | 2026_067 |
+| 22.09.2026 | Art. 4 al. 2 | modifié | 01.11.2026 | 2026_067 |
 | 27.10.2026 | Art. 3 al. 1, c) | modifié | 01.10.2026 | 2026_080 |
 | 27.10.2026 | Art. 3 al. 1, c), 1. | introduit | 01.10.2026 | 2026_080 |
 | 27.10.2026 | Art. 3 al. 1, c), 2. | introduit | 01.10.2026 | 2026_080 |
@@ -232,7 +236,9 @@ Arrête:
 | Art. 3 al. 1, l) | introduit | 03.12.2024 | 01.01.2025 | 2024_101 |
 | Art. 3 al. 1, m) | introduit | 03.12.2024 | 01.01.2025 | 2024_101 |
 | Art. 3 al. 3 | introduit | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Art. 3 al. 4 | introduit | 22.09.2026 | 01.11.2026 | 2026_067 |
 | Section 2 | introduit | 03.12.2024 | 01.01.2025 | 2024_101 |
+| Art. 4 al. 2 | modifié | 22.09.2026 | 01.11.2026 | 2026_067 |
 | Art. 7 al. 2, c) | modifié | 26.05.2026 | 01.06.2026 | 2026_039 |
 | Art. 8 al. 1 | modifié | 26.05.2026 | 01.06.2026 | 2026_039 |
 | Art. 8 al. 2 | introduit | 26.05.2026 | 01.06.2026 | 2026_039 |
