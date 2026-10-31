@@ -4,16 +4,16 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/821"
 title: "Ordinanza del 23 novembre 2011 concernente gli elementi di protezione industriale e gli elementi mobili applicabili all'importazione di prodotti agricoli trasformati"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-821-20220101-it-xml-5.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2011-821-20261101-it-xml.xml"
 format: "akn"
 ---
 
 632.111.722
 
-Ordinanza<br>concernente gli elementi di protezione industriale<br>e gli elementi mobili applicabili all’importazione<br>di prodotti agricoli trasformati
+Ordinanza<br>concernente gli elementi di protezione industriale <br>e gli elementi mobili applicabili all’importazione<br>di prodotti agricoli trasformati
 
-del 23 novembre 2011 (Stato 1° gennaio 2022)
+del 23 novembre 2011 (Stato 1° novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -41,6 +41,19 @@ Gli elementi di protezione industriale applicabili ai diversi prodotti sono stab
 
 <sup>2</sup> Il DFF, d’intesa con il DEFR, può adattare temporaneamente gli elementi mobili, in base alla differenza tra i prezzi nazionali e i prezzi del mercato UE o a una modifica delle aliquote di dazio dei rispettivi prodotti di base. Gli importi di base secondo la tabella IV del Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati non devono essere superati.
 
+###### Art. 4a[^5] Approvazione dei prezzi di riferimento, delle differenze di prezzo di riferimento e degli importi di base per importazioni in regime preferenziale da Paesi membri dell’UE
+
+<sup>1</sup>
+
+D’intesa con il Dipartimento federale degli affari esteri, il DEFR approva le seguenti decisioni del comitato misto in virtù dell’articolo 5 paragrafo 3 del Protocollo n. 2 del 22 luglio 1972[^6] riguardante taluni prodotti agricoli trasformati:
+
+- a. decisioni relative all’adeguamento dei prezzi di riferimento e delle differenze di prezzo di riferimento secondo la tabella III del Protocollo;
+- b. decisioni relative all’adeguamento degli importi di base secondo la tabella IV lettera b del Protocollo.
+
+<sup>2</sup> Il capoverso 1 si applica soltanto ai casi in cui l’adeguamento dei prezzi di riferimento, delle differenze di prezzo di riferimento o degli importi di base non si fonda su una modifica del metodo di calcolo che va oltre una semplice modifica tecnico-amministrativa.
+
+<sup>3</sup> Se non si giunge a un’intesa in merito all’approvazione di una decisione, il Consiglio federale decide in merito alla sua approvazione.
+
 ###### Art. 5 Calcolo degli elementi mobili per importazioni in regime preferenziale da Paesi non membri dell’UE
 
 <sup>1</sup>
@@ -58,15 +71,15 @@ Fatti salvi gli obblighi internazionali contrari, per le importazioni in regime 
 
 <sup>5</sup> Per le uova, il grasso vegetale e lo zucchero cristallizzato la differenza tra i prezzi nazionali e quelli esteri dei prodotti di base corrisponde ai tributi riscossi all’importazione di uova in guscio della voce 0407.2110, di olio di girasole o di cartamo della voce 1512.1998, rispettivamente di zucchero cristallizzato della voce 1701.9999 della tariffa doganale.
 
-<sup>6</sup> Alle importazioni in regime preferenziale dal Regno Unito si applicano gli elementi mobili conformemente all’articolo 4.[^5]
+<sup>6</sup> Alle importazioni in regime preferenziale dal Regno Unito si applicano gli elementi mobili conformemente all’articolo 4.[^7]
 
 ###### Art. 6 Pubblicazione
 
-L’Ufficio federale della dogana e della sicurezza dei confini[^6] pubblica le fonti rispettive dei prezzi rappresentativi dei prodotti di base nonché i prezzi nazionali ed esteri dei prodotti di base su cui si fonda il calcolo degli elementi mobili.
+L’Ufficio federale della dogana e della sicurezza dei confini[^8] pubblica le fonti rispettive dei prezzi rappresentativi dei prodotti di base nonché i prezzi nazionali ed esteri dei prodotti di base su cui si fonda il calcolo degli elementi mobili.
 
 ###### Art. 7 Diritto previgente: abrogazione
 
-L’ordinanza del 22 dicembre 2004[^7] concernente gli elementi di protezione industriale e gli elementi mobili applicabili all’importazione di prodotti agricoli trasformati è abrogata.
+L’ordinanza del 22 dicembre 2004[^9] concernente gli elementi di protezione industriale e gli elementi mobili applicabili all’importazione di prodotti agricoli trasformati è abrogata.
 
 ###### Art. 8 Entrata in vigore
 
@@ -315,9 +328,11 @@ Allegato
 | 3501.9099 | 1.— |  |  |  |  |  |  |  | 301 |  |  |  |  |  |
 
 [^1]: RS 632.111.72
-[^2]: Nuovo testo giusta il n. I dell’O del 27 feb. 2019, in vigore dal 1° gen. 2021 (RU 2020 6431).
+[^2]: Nuovo testo giusta la cifra I dell’O del 27 feb. 2019, in vigore dal 1° gen. 2021 (RU 2020 6431).
 [^3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 [^4]: RS 0.632.401.2
-[^5]: Introdotto dal n. I dell’O del 27 feb. 2019, in vigore dal 1° gen. 2021 (RU 2020 6431).
-[^6]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2015 3989), con effetto dal 1° gen. 2022.
-[^7]: [RU 2005 523, 2006 2861, 2010 3543]
+[^5]: Introdotto dalla cifra I dell’O del 2 ott. 2026, in vigore dal 1° nov. 2026 (RU 2026 524).
+[^6]: RS 0.632.401.2
+[^7]: Introdotto dalla cifra I dell’O del 27 feb. 2019, in vigore dal 1° gen. 2021 (RU 2020 6431).
+[^8]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2015 3989), con effetto dal 1° gen. 2022.
+[^9]: [RU 2005 523, 2006 2861, 2010 3543]

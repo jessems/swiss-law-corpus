@@ -4,8 +4,8 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/821"
 title: "Ordonnance du 23 novembre 2011 concernant les éléments de protection industrielle et les éléments mobiles applicables à l'importation de produits agricoles transformés"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-821-20220101-fr-xml-5.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20261101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-821-20261101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>concernant les éléments de protection industrielle <br>et les éléments mobiles applicables à l’importation <br>de produits agricoles transformés
 
-du 23 novembre 2011 (État le 1<sup>er</sup> janvier 2022)
+du 23 novembre 2011 (État le 1<sup>er</sup> novembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -41,6 +41,19 @@ Les éléments de protection industrielle applicables aux divers produits sont f
 
 <sup>2</sup> En accord avec le DEFR, le DFF peut adapter à titre provisoire les éléments mobiles, en se fondant sur la différence entre les prix suisses et ceux du marché de l’UE ou sur une modification des droits de douane perçus sur les produits de base correspondants; il veille à ce que les montants de base figurant dans le tableau IV du protocole n<sup>o</sup> 2 du 22 juillet 1972 concernant certains produits agricoles transformés ne soient pas dépassés.
 
+###### Art. 4a[^5] Approbation des prix de référence, des différences de prix de référence et des montants de base pour les importations provenant d’États membres de l’UE et bénéficiant d’un traitement préférentiel
+
+<sup>1</sup>
+
+Le DEFR approuve, en accord avec le Département fédéral des affaires étrangères, les décisions suivantes du Comité mixte en vertu de l’art. 5, par. 3, du Protocole n<sup>o</sup> 2 du 22 juillet 1972 concernant certains produits agricoles transformés[^6]:
+
+- a. décisions relatives à l’adaptation des prix de référence et des différences de prix de référence selon le tableau III du protocole;
+- b. décisions relatives à l’adaptation des montants de base selon le tableau IV, let. b, du protocole.
+
+<sup>2</sup> L’al. 1 ne s’applique qu’aux cas dans lesquels l’adaptation des prix de référence, des différences de prix de référence ou des montants de base ne repose pas sur une modification de la méthode de calcul allant au-delà d’une simple modification technico-administrative.
+
+<sup>3</sup> Si aucun accord n’est trouvé concernant l’approbation d’une décision, le Conseil fédéral statue sur son approbation.
+
 ###### Art. 5 Calcul des éléments mobiles pour les importations autres que celles provenant d’États membres de l’UE et bénéficiant d’un traitement préférentiel
 
 <sup>1</sup>
@@ -58,15 +71,15 @@ Pour les importations autres que celles provenant d’États membres de l’UE e
 
 <sup>5</sup> En ce qui concerne les œufs, la graisse végétale et le sucre cristallisé, la différence entre les prix suisses et étrangers des produits de base correspond aux droits perçus à l’importation des œufs en coquille du n<sup>o</sup> 0407.2110, de l’huile de tournesol ou de carthame du n<sup>o</sup> 1512.1998 et du sucre cristallisé du n<sup>o</sup> 1701.9999 du tarif des douanes.
 
-<sup>6</sup> Les éléments mobiles fixés à l’art. 4 s’appliquent aux importations provenant du Royaume-Uni et bénéficiant d’un traitement préférentiel.[^5]
+<sup>6</sup> Les éléments mobiles fixés à l’art. 4 s’appliquent aux importations provenant du Royaume-Uni et bénéficiant d’un traitement préférentiel.[^7]
 
 ###### Art. 6 Publication
 
-L’Office fédéral de la douane et de la sécurité des frontières[^6] publie les sources du relevé des prix représentatifs des produits de base et les prix suisses et étrangers des produits de base servant au calcul des éléments mobiles.
+L’Office fédéral de la douane et de la sécurité des frontières[^8] publie les sources du relevé des prix représentatifs des produits de base et les prix suisses et étrangers des produits de base servant au calcul des éléments mobiles.
 
 ###### Art. 7 Abrogation du droit en vigueur
 
-L’ordonnance du 22 décembre 2004 concernant les éléments de protection industrielle et les éléments mobiles applicables à l’importation de produits agricoles transformés[^7] est abrogée.
+L’ordonnance du 22 décembre 2004 concernant les éléments de protection industrielle et les éléments mobiles applicables à l’importation de produits agricoles transformés[^9] est abrogée.
 
 ###### Art. 8 Entrée en vigueur
 
@@ -318,6 +331,8 @@ Annexe
 [^2]: Nouvelle teneur selon le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6431).
 [^3]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^4]: RS 0.632.401.2
-[^5]: Introduit par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6431).
-[^6]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989), avec effet au 1er janv. 2022.
-[^7]: [RO 2005 523, 2006 2861, 2010 3543]
+[^5]: Introduit par le ch. I de l’O du 2 oct. 2026, en vigueur depuis le 1er nov. 2026 (RO 2026 524).
+[^6]: RS 0.632.401.2
+[^7]: Introduit par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6431).
+[^8]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989), avec effet au 1er janv. 2022.
+[^9]: [RO 2005 523, 2006 2861, 2010 3543]

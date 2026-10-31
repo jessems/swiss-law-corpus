@@ -4,8 +4,8 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/821"
 title: "Verordnung vom 23. November 2011 über die Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-821-20220101-de-xml-5.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/821/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2011-821-20261101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Industrieschutzelemente und <br>die beweglichen Teilbeträge bei der Einfuhr <br>von Erzeugnissen aus Landwirtschaftsprodukten
 
-vom 23. November 2011 (Stand am 1. Januar 2022)
+vom 23. November 2011 (Stand am 1. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -41,6 +41,19 @@ Die anwendbaren Industrieschutzelemente für die einzelnen Erzeugnisse sind im A
 
 <sup>2</sup> Das EFD kann im Einvernehmen mit dem WBF aufgrund des Unterschieds zwischen den inländischen Preisen und den EU-Marktpreisen oder aufgrund einer Änderung der Zollansätze der entsprechenden Grundstoffe die beweglichen Teilbeträge vorübergehend anpassen; dabei dürfen die Grundbeträge nach Tabelle IV des Protokolls Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse nicht überschritten werden.
 
+###### Art. 4a[^5] Genehmigung der Referenzpreise, der Referenzpreisdifferenzen und der Grundbeträge für präferenzberechtigte Einfuhren aus EU‑Mitgliedstaaten
+
+<sup>1</sup>
+
+Das WBF genehmigt im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten die folgenden Beschlüsse des Gemischten Ausschusses nach Artikel 5 Absatz 3 des Protokolls Nr. 2 vom 22. Juli 1972[^6] über bestimmte landwirtschaftliche Verarbeitungserzeugnisse:
+
+- a. Beschlüsse betreffend die Anpassung der Referenzpreise und der Referenzpreisdifferenzen nach Tabelle III des Protokolls;
+- b. Beschlüsse betreffend die Anpassung der Grundbeträge nach Tabelle IV Buchstabe b des Protokolls.
+
+<sup>2</sup> Absatz 1 gilt nur für Fälle, in denen der Anpassung der Referenzpreise, der Referenzpreisdifferenzen oder der Grundbeträge nicht eine Änderung der Berechnungsmethode zugrunde liegt, die über eine rein technisch-administrative Änderung hinausgeht.
+
+<sup>3</sup> Wird kein Einvernehmen über die Genehmigung eines Beschlusses erzielt, so entscheidet der Bundesrat über dessen Genehmigung.
+
 ###### Art. 5 Berechnung der beweglichen Teilbeträge für andere <br>als präferenzberechtigte Einfuhren aus EU-Mitgliedstaaten
 
 <sup>1</sup>
@@ -58,15 +71,15 @@ Für andere als präferenzberechtigte Einfuhren aus EU-Mitgliedstaaten wird der 
 
 <sup>5</sup> Bei Eiern, Pflanzenfett und Kristallzucker entspricht der Unterschied zwischen den inländischen und den ausländischen Grundstoffpreisen den Abgaben, die bei der Einfuhr von Eiern in Schalen der Zolltarif-Nummer 0407.2110, von Sonnenblumenöl oder Safloröl der Zolltarif-Nummer 1512.1998 beziehungsweise von Kristallzucker der Zolltarif-Nummer 1701.9999 erhoben werden.
 
-<sup>6</sup> Für präferenzberechtigte Einfuhren aus dem Vereinigten Königreich gelten die beweglichen Teilbeträge gemäss Artikel 4.[^5]
+<sup>6</sup> Für präferenzberechtigte Einfuhren aus dem Vereinigten Königreich gelten die beweglichen Teilbeträge gemäss Artikel 4.[^7]
 
 ###### Art. 6 Veröffentlichung
 
-Das Bundesamt für Zoll und Grenzsicherheit[^6] veröffentlicht die jeweiligen Quellen der repräsentativen Grundstoffpreise und die der Berechnung der beweglichen Teilbeträge zugrunde liegenden inländischen und ausländischen Grundstoffpreise.
+Das Bundesamt für Zoll und Grenzsicherheit[^8] veröffentlicht die jeweiligen Quellen der repräsentativen Grundstoffpreise und die der Berechnung der beweglichen Teilbeträge zugrunde liegenden inländischen und ausländischen Grundstoffpreise.
 
 ###### Art. 7 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. Dezember 2004[^7] über die Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten wird aufgehoben.
+Die Verordnung vom 22. Dezember 2004[^9] über die Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten wird aufgehoben.
 
 ###### Art. 8 Inkrafttreten
 
@@ -318,6 +331,8 @@ Anhang
 [^2]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6431).
 [^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^4]: SR 0.632.401.2
-[^5]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6431).
-[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (AS 2015 3989) auf den 1. Jan. 2022 angepasst.
-[^7]: [AS 2005 523; 2006 2861; 2010 3543]
+[^5]: Eingefügt durch Ziff. I der V vom 2. Okt. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 524).
+[^6]: SR 0.632.401.2
+[^7]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6431).
+[^8]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (AS 2015 3989) auf den 1. Jan. 2022 angepasst.
+[^9]: [AS 2005 523; 2006 2861; 2010 3543]
