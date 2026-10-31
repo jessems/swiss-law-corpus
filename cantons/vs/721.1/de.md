@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.1"
 title: "Gesetz über die Naturgefahren und den Wasserbau"
 lang: "de"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/721.1/versions/3147/show_as_json"
+version: "2026-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/721.1/versions/3659/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18681"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Naturgefahren und den Wasserbau
 
 (GNGWB)
 
-vom 10.06.2022 (Stand 01.01.2023)
+vom 10.06.2022 (Stand 01.11.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -346,6 +346,17 @@ verordnet:
 ###### Art. 26 Kantonales Überwachungs-, Warn- und Alarmierungsnetz
 
 <sup>1</sup> Um über die notwendigen Entscheidungsgrundlagen für die Vorhersage, Warnung und Alarmierung sowie für die Erkennung der Gefahren und deren Verfolgung zu verfügen, errichtet, betreibt und unterhält der Kanton in Zusammenarbeit mit den Gemeinden und in Ergänzung zum nationalen Messnetz ein kantonales Mess-, Vorhersage-, Warn- und Alarmierungsnetz für die Naturgefahren.
+
+<sup>2</sup> Videoüberwachungsanlagen dürfen von der zuständigen Stelle im Sinne von Artikel 4 Absatz 4 des vorliegenden Gesetzes im öffentlichen Raum eingesetzt werden, um zum kantonalen Mess-, Vorhersage-, Warn- und Alarmierungsnetz für Naturgefahren beizutragen. Diese Stelle ist für die Videoüberwachungsanlagen verantwortlich. \*
+
+<sup>3</sup> Die Videoüberwachungsanlagen sammeln nur Bilder und machen keine Tonaufnahmen. \*
+
+<sup>4</sup> Die Bekanntgabe von Personendaten aus der Videoüberwachung an Auftragsbearbeiter kann unter den im Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung festgelegten Bedingungen erfolgen, ohne dass diese Daten unter das Amtsgeheimnis fallen. \*
+
+<sup>5</sup> Falls durch die Videoüberwachungsanlagen Personendaten gesammelt werden, die nicht sofort anonymisiert werden können, hat die für die Anlage verantwortliche Person geeignete Massnahmen zu ergreifen, um die Beeinträchtigungen für die betroffenen Personen zu begrenzen. Dabei gilt insbesondere Folgendes: \*
+
+- a) gesammelte Personendaten müssen innerhalb einer Frist von 30 Tagen, seit sie als solche identifiziert worden sind, vernichtet oder anonymisiert werden. Die maximale Aufbewahrungsdauer der Personendaten beträgt 90 Tage;
+- b) die Überwachungsmassnahme, die für die Videoüberwachungsanlage verantwortliche Person und deren Kontaktdaten müssen den von der Videoüberwachung betroffenen Personen durch eine Information in unmittelbarer Nähe des Bildaufzeichnungsgeräts klar und angemessen mitgeteilt werden.
 
 ## 2.3 Bauliche Massnahmen
 
@@ -727,9 +738,17 @@ CSW RO/AGS 2022-112
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 10.06.2022 | 01.01.2023 | Erlass | Erstfassung | RO/AGS 2022-112 |
+| 08.05.2025 | 01.11.2026 | Art. 26 Abs. 2 | eingefügt | RO/AGS 2026-120 |
+| 08.05.2025 | 01.11.2026 | Art. 26 Abs. 3 | eingefügt | RO/AGS 2026-120 |
+| 08.05.2025 | 01.11.2026 | Art. 26 Abs. 4 | eingefügt | RO/AGS 2026-120 |
+| 08.05.2025 | 01.11.2026 | Art. 26 Abs. 5 | eingefügt | RO/AGS 2026-120 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 10.06.2022 | 01.01.2023 | Erstfassung | RO/AGS 2022-112 |
+| Art. 26 Abs. 2 | 08.05.2025 | 01.11.2026 | eingefügt | RO/AGS 2026-120 |
+| Art. 26 Abs. 3 | 08.05.2025 | 01.11.2026 | eingefügt | RO/AGS 2026-120 |
+| Art. 26 Abs. 4 | 08.05.2025 | 01.11.2026 | eingefügt | RO/AGS 2026-120 |
+| Art. 26 Abs. 5 | 08.05.2025 | 01.11.2026 | eingefügt | RO/AGS 2026-120 |
