@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Ordinanza del 15 ottobre 2008 sul sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli dell'Ufficio federale di polizia (Ordinanza IPAS)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2008-700-20240101-it-xml-3.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2008-700-20261101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema informatizzato di gestione e indice <br>informatizzato 
 
 (Ordinanza IPAS)
 
-del 15 ottobre 2008 (Stato 1° gennaio 2024)
+del 15 ottobre 2008 (Stato 1° novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -345,11 +345,15 @@ A = Add (visualizzare, introdurre dati, modificare e cancellare i dati registrat
 
 ## Cooperazione internazionale di polizia
 
-|  | AFIS-DNA |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | RICERCA SCOM-PARSI |  |  |  | DOC. D’IDENTI-TÀ |  |  |  | GPA |
+|  | AFIS-DNA | INTERPOL | EUROPOL | NSIS | RICERCA SCOMPARSI | DOC. D’IDENTITÀ | GPA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO |  |
-| Divisione Interventi e ricerche | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
-| Divisione Cooperazione operativa di polizia | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
+|  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |  |
+| Centrale operativa e d’allarme – SIRENE CH | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
+| Divisione Cooperazione operativa di polizia: commissariato Gestione informazioni | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
+| Commissariato CCPD/Europol | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
+| Commissariato Addetti di polizia | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | A |
+| Commissariato Identificazioni internazionali | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
+| Unità nazionale incaricata del trattamento dei dati dei passeggeri aerei (Unità d’informazione sui passeggeri, UIP) |  |  |  |  | G | G | G | G | G | G | G | G | G | G | G | G |  |  |  |  | G | G | G |  | A |
 
 ## Stato maggiore
 
@@ -425,37 +429,37 @@ GPA Sistema di gestione delle pratiche e degli atti di fedpol
 
 [^1]: RS 361
 [^2]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
-[^3]: Nuovo testo giusta l’all. 4 n. II 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^4]: Nuovo testo giusta l’all. l n. II 5 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
+[^3]: Nuovo testo giusta l’all. 4 cifra II n. 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^4]: Nuovo testo giusta l’all. l cifra II n. 5 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
 [^5]: RS 142.20
 [^6]: RS 141.0
 [^7]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^8]: Introdotta dall’all. 4 n. II 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^9]: Introdotta dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica (RU 2014 163). Nuovo testo giusta l’all. 10 n. II 14 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^8]: Introdotta dall’all. 4 cifra II n. 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^9]: Introdotta dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica (RU 2014 163). Nuovo testo giusta l’all. 10 cifra II n. 14 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
 [^10]: Introdotta dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 [^11]: RS 363
 [^12]: RS 361.3
-[^13]: Introdotto dall’all. 4 n. II 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^13]: Introdotto dall’all. 4 cifra II n. 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 [^14]: RS 361.3
 [^15]: RS 363.1
 [^16]: Nuovo testo giusta l’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 [^17]: Introdotto dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
 [^18]: RS 0.362.2
-[^19]: [RU 2008 2229, 4943 n. I 21, 6305 all. n. 17; 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
-[^20]: Introdotto dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica (RU 2014 163). Nuovo testo giusta l’all. 2 n. II 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^21]: Nuovo testo giusta l’all. 2 n. II 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^19]: [RU 2008 2229, 4943 cifra I n. 21, 6305 all. n. 17; 2009 6937 all. 4 cifra II n. 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
+[^20]: Introdotto dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica (RU 2014 163). Nuovo testo giusta l’all. 2 cifra II n. 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^21]: Nuovo testo giusta l’all. 2 cifra II n. 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^22]: RS 235.1
 [^23]: RS 152.1
 [^24]: RS 235.1
 [^25]: [RU 1986 2318, 1987 279, 1992 1618 all. n. 5, 1993 1962 art. 36 n. 7, 1996 3097, 1998 1561, 2001 3316, 2005 1351, 2008 4943 I 11, 2012 6731 all. n. 6. RU 2013 2201 art. 18]. Vedi ora l’art. 16 dell’O Interpol del 21 giu. 2013 (RS 366.1).
 [^26]: RS 0.362.2
-[^27]: [RU 2008 2229, 4943 n. I 21, 6305 all. n. 17; 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
+[^27]: [RU 2008 2229, 4943 cifra I n. 21, 6305 all. n. 17; 2009 6937 all. 4 cifra II n. 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
 [^28]: Nuovo testo giusta l’all. n. 19 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^29]: Nuovo testo giusta l’all. 2 n. II 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^29]: Nuovo testo giusta l’all. 2 cifra II n. 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^30]: RS 235.11
-[^31]: Nuovo testo giusta l’all. 2 n. II 19 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^31]: Nuovo testo giusta l’all. 2 cifra II n. 19 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
 [^32]: RS 128.1
-[^33]: Nuovo testo del per. giusta l’all. 2 n. II 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^33]: Nuovo testo del per. giusta l’all. 2 cifra II n. 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^34]: [RU 2002 111, 2004 4813 all. n.10, 2006 945]
 [^35]: I campi di dati di cui ai n. 1–6 sono utilizzati solo per la categoria «AFIS-DNA».
 [^36]: Il campo di dati di cui al n. 7 è utilizzato solo per le categorie «Interpol», «Ricerca di persone scomparse» e «Documenti d’identità».
