@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111"
 title: "Universitätsordnung der Universität Zürich"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249568/de"
+version: "2026-11-01"
+source: "https://www.lexfind.ch/tolv/262997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21925"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Lernfreiheit. Sie ist sowohl gegenüber der Trägerschaft und den Orga- von Fors
 und Lehre
 nen der Universität als auch gegenüber Dritten gewährleistet.
 
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 1
 
@@ -85,7 +85,8 @@ an der Universität angestellt.
 sie in der Regel befristet an der Universität angestellt. Im Übrigen haben
 sie die gleiche Stellung wie die Lehrstuhlinhaberinnen und -inhaber.
 4 Von Dritten bezahlte Professorinnen und Professoren haben dieselbe Stellung wie jene, die vom Staat entlöhnt werden.
-5 Voraussetzung für die Professur sind ausgewiesene Forschungsund Lehrleistungen. Diese können durch eine Habilitation ausgewiesen werden.21
+5 Voraussetzung für die Professur sind ein Abschluss auf Doktoratsstufe sowie ausgezeichnete Forschungs- und Lehrleistungen. Im Übrigen
+gilt § 10 Abs. 5.45
 
 2
 
@@ -108,7 +109,9 @@ und befristet an der Universität angestellt sind.23
 1bis Die Ernennung kann mit dem Anspruch auf Prüfung einer unbefristeten Anstellung (Tenure Track) verbunden werden.26
 2 Von Dritten bezahlte Assistenzprofessorinnen und -professoren
 haben dieselbe Stellung wie jene, die vom Staat entlöhnt werden.
-3 Voraussetzung für die Assistenzprofessur ist in der Regel die Habilitation oder eine gleichwertige wissenschaftliche Qualifikation.23
+3 Voraussetzung für die Assistenzprofessur ist ein Abschluss auf
+Doktoratsstufe. Die weiteren Beurteilungskriterien richten sich nach
+§ 10 Abs. 5.45
 4 Zur Assistenzprofessorin oder zum Assistenzprofessor kann in
 der Regel nur ernannt werden, wer im Zeitpunkt der Ernennung das
 45. Altersjahr noch nicht überschritten hat.
@@ -121,9 +124,8 @@ einen separaten Bericht einfordern.
 3bis In begründeten Fällen kann die Universitätsleitung auf Antrag
 der Fakultät ein Direktberufungsverfahren ohne Evaluation mehrerer
 Kandidatinnen und Kandidaten bewilligen.
-4 Auf Antrag des Fakultätsvorstands setzt die Universitätsleitung
-eine Berufungskommission ein, der mindestens zwei externe Expertinnen oder Experten angehören. An der Theologischen und Religionswissenschaftlichen Fakultät kann die Fakultätsversammlung die Aufgaben der Berufungskommission wahrnehmen.38
-1. 1. 25 - 127
+
+1. 1. 27 - 135
 
 3
 
@@ -131,6 +133,8 @@ eine Berufungskommission ein, der mindestens zwei externe Expertinnen oder Exper
 
 Universitätsordnung der Universität Zürich (UniO)
 
+4 Auf Antrag des Fakultätsvorstands setzt die Universitätsleitung
+eine Berufungskommission ein, der mindestens zwei externe Expertinnen oder Experten angehören. An der Theologischen und Religionswissenschaftlichen Fakultät kann die Fakultätsversammlung die Aufgaben der Berufungskommission wahrnehmen.38
 5 Die Berufungskommission erarbeitet einen Einer- bis Dreiervorschlag und stellt einen begründeten Antrag an die Universitätsleitung.
 Für die Auswahl der Kandidatinnen und Kandidaten sind deren wissenschaftliche Leistungen in Forschung und Lehre sowie deren soziale
 Kompetenzen und Führungsqualitäten massgebend. Für klinisch tätige
@@ -155,14 +159,15 @@ an der Universität angestellt sind.
 gastgebenden Instituts und der Fakultät.27
 3 Förderungsprofessorinnen und -professoren sind berechtigt, während der Dauer ihrer Anstellung den Professorentitel zu führen.
 4 Sie haben die gleichen Rechte und Pflichten wie Assistenzprofessorinnen und -professoren.
-5 Die Fakultät entscheidet über die Befugnis zur Abnahme von
-Prüfungen.
 
 4
 
 Universitätsordnung der Universität Zürich (UniO)
 
 415.111
+
+5 Die Fakultät entscheidet über die Befugnis zur Abnahme von
+Prüfungen.
 
 B. Mittelbau22
 § 10 b.22 1 Voraussetzung für eine Anstellung im Mittelbau bildet Angehörige des
@@ -187,15 +192,7 @@ selbstständige Betreuung eines Aufgabenbereichs übertragen werden.
 3 Die Anstellung ist in der Regel unbefristet.
 4 Befristete Anstellungen können insbesondere für die Durchführung zeitlich begrenzter Projekte vorgenommen werden.
 
-C. Administratives und technisches Personal22
-§ 10 e. 1 Das administrative und technische Personal setzt sich aus Aufgaben und
-den Personen zusammen, die an der Universität angestellt und in der Rechtsstellung
-Regel nicht in Forschung und Lehre tätig sind.27
-2 Das administrative und technische Personal stellt den Betrieb in
-den zentralen Diensten sowie in den Fakultäten sicher und unterstützt
-damit Forschung und Lehre.
-
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 5
 
@@ -203,6 +200,16 @@ damit Forschung und Lehre.
 
 Universitätsordnung der Universität Zürich (UniO)
 
+C. Administratives und technisches Personal22
+Aufgaben und
+Rechtsstellung
+
+§ 10 e. 1 Das administrative und technische Personal setzt sich aus
+den Personen zusammen, die an der Universität angestellt und in der
+Regel nicht in Forschung und Lehre tätig sind.27
+2 Das administrative und technische Personal stellt den Betrieb in
+den zentralen Diensten sowie in den Fakultäten sicher und unterstützt
+damit Forschung und Lehre.
 3 Die Anstellung ist in der Regel unbefristet. Die Anstellungsbedingungen richten sich nach der Personalverordnung der Universität8.
 4 Den Angehörigen des administrativen und technischen Personals
 wird im Rahmen ihrer Anstellung die Möglichkeit zur Weiterbildung
@@ -234,24 +241,21 @@ Studienprogrammen27
 2 Lehrveranstaltungen ausserhalb von Studienprogrammen werden nicht entschädigt.
 § 13.24
 
-B. Titularprofessorinnen und Titularprofessoren22
-Ernennung
-
-§ 14.23 1 Wissenschaftlich ausgewiesene Personen können auf Antrag der Fakultät durch die Erweiterte Universitätsleitung zur Titularprofessorin oder zum Titularprofessor ernannt werden.
-2 Sie erhalten damit das Recht, den Titel einer Professorin oder
-eines Professors zu führen.
-
 6
 
 Universitätsordnung der Universität Zürich (UniO)
 
 415.111
 
+B. Titularprofessorinnen und Titularprofessoren22
+§ 14.23 1 Wissenschaftlich ausgewiesene Personen können auf An- Ernennung
+trag der Fakultät durch die Erweiterte Universitätsleitung zur Titularprofessorin oder zum Titularprofessor ernannt werden.
+2 Sie erhalten damit das Recht, den Titel einer Professorin oder
+eines Professors zu führen.
 3 Voraussetzungen, Verfahren und Wirkungen der Ernennung zur
 Titularprofessorin oder zum Titularprofessor sowie Verlängerung und
 Entzug der Titularprofessur richten sich nach der Rahmenverordnung
 über die Titularprofessur an der Universität Zürich11.26
-
 §§ 14 a–14 c.28
 §§ 15 und 16.24
 
@@ -278,20 +282,24 @@ Gastprofessorinnen und
 
 §§ 19–21.24
 
-3. Abschnitt: Studierende
-§ 22.23 Die rechtliche Stellung der Studierenden richtet sich nach Rechtsstellung
-der Verordnung über die Zulassung zum Studium an der Universität der
-Studierenden
-Zürich (VZS)12.
-
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 7
 
 415.111
-VSUZH
 
 Universitätsordnung der Universität Zürich (UniO)
+
+3. Abschnitt: Studierende
+Rechtsstellung
+der
+Studierenden
+
+§ 22.23 Die rechtliche Stellung der Studierenden richtet sich nach
+der Verordnung über die Zulassung zum Studium an der Universität
+Zürich (VZS)12.
+
+VSUZH
 
 § 23.27 1 Der Verband der Studierenden der Universität Zürich
 (VSUZH) vertritt den Stand der Studierenden gegenüber den Universitätsorganen und der Öffentlichkeit und informiert sie über studentische und hochschulpolitische Angelegenheiten.
@@ -323,27 +331,21 @@ des Universitätspersonals
 
 § 24. 1 Anstellung sowie Rechte und Pflichten des Universitätspersonals richten sich nach den für das Staatspersonal geltenden Bestimmungen sowie der Personalverordnung der Universität.
 2 Die Personalverordnung kann, soweit es die universitären Verhältnisse erfordern, von den für das Staatspersonal geltenden Bestimmungen abweichen.
-
-Gleichstellung
-der
-Geschlechter
-
-§ 25. 1 Die Universität, die Fakultäten und Institute fördern durch
-geeignete Massnahmen die tatsächliche Gleichstellung der Geschlechter.
-
 8
 
 Universitätsordnung der Universität Zürich (UniO)
 
 415.111
 
+§ 25. 1 Die Universität, die Fakultäten und Institute fördern durch Gleichstellung
+geeignete Massnahmen die tatsächliche Gleichstellung der Geschlechter. der
+Geschlechter
 2 Sie streben eine ausgewogene Vertretung der Geschlechter in allen
 Funktionen und in allen Gremien an. Insbesondere in Habilitationsund Berufungskommissionen soll in der Regel eine Professorin Einsitz
 nehmen.27
 3 Beim Erlass und bei der Anwendung von Regelungen, insbesondere bezüglich Habilitation, Berufungs- und Beförderungskommissionen, ist der Gleichstellung der Geschlechter Rechnung zu tragen.23
 4 Die Universitätsleitung ernennt eine Gleichstellungsbeauftragte
 oder einen Gleichstellungsbeauftragten. Sie oder er berät und unterstützt die Angehörigen und Organe der Universität sowie der Fakultäten und Institute in Gleichstellungsfragen.
-
 § 25 a.22 1 Die Universität, die Fakultäten und Institute fördern Gleichstellung
 durch geeignete Massnahmen die tatsächliche Gleichstellung der Men- der Menschen
 mit Behinderunschen mit Behinderungen.
@@ -362,7 +364,7 @@ sie den entsprechenden Titel oder Grad führen.40
 versität angestellt sind.
 2 Für alle anderen Standesangehörigen wird der Stand bei der Anstellung bestimmt.
 
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 9
 
@@ -462,7 +464,7 @@ Mittel für die
 finanzierung für die Forschung.
 Forschung
 2 Deren Höhe wird periodisch überprüft.
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 11
 
@@ -548,7 +550,7 @@ Diese führen nicht zu einem universitären Abschluss.
 Zertifikate erlangt werden können.
 
 * vetsuisse.ch/dokumente
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 13
 
@@ -649,7 +651,7 @@ Vetsuisse-Fakultät,
 Philosophische Fakultät,
 Mathematisch-naturwissenschaftliche Fakultät.
 
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 Fakultäten
 
@@ -735,7 +737,7 @@ behandelt werden, wenn sie von mindestens vier Fünfteln der anwesenden Stimmber
 4 Der Senat kann bestimmte Geschäfte der Schweigepflicht unterstellen.
 5 Über die Verhandlungen des Senats führt das Generalsekretariat
 Protokoll.23
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 17
 
@@ -826,7 +828,7 @@ einer oder mehreren Kandidaturen.
 die Erweiterte Universitätsleitung statt.
 4 Die Universitätsleitung ernennt auf der Grundlage der Nominationsliste und der Anhörung die Verwaltungsdirektorinnen und -direktoren.27
 
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 19
 
@@ -903,7 +905,7 @@ des Jahresbudgets,
 3. Erlass der Rahmenverordnungen über die Habilitation10 und über
 die Titularprofessur11, der Rahmeninstitutsverordnung, der Rahmenverordnung über die Weiterbildung sowie weiterer Verordnungen im gesamtuniversitären Bereich,
 4. Erlass der Rahmenverordnungen für das Studium und der Promotionsverordnungen der Fakultäten.
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 21
 
@@ -980,7 +982,7 @@ G. Universitätsverwaltung27
 versitätsleitung zentrale Dienstleistungen für die Gesamtuniversität
 sowie für die Fakultäten und Institute.
 
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 23
 
@@ -1057,7 +1059,7 @@ versammlung gewählt werden, mindestens einer Vertretung der Stände
 sowie einem Mitglied der Universitätsleitung. Den Vorsitz führt das
 Mitglied der Universitätsleitung.
 
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 25
 
@@ -1141,7 +1143,7 @@ Institute und weiteren Organisationseinheiten,
 3. die Vorbereitung des Vorlesungsverzeichnisses für ihren Bereich,
 4. die Information nach innen und aussen über die Arbeit und Entwicklung in der Fakultät.
 
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 27
 
@@ -1228,7 +1230,7 @@ fakultärer Kommissionen,
 keiten und Aufgaben der fakultären Organe und Gremien sowie ihrer
 Mitglieder.
 
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 29
 
@@ -1317,7 +1319,7 @@ Vom Universitätsrat erlassen.
 6 LS 415.115.
 2
 
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 31
 
@@ -1399,7 +1401,9 @@ In Kraft seit 1. August 2024.
 Kraft seit 1. Januar 2025.
 44 Fassung gemäss URB vom 25. März 2024 (OS 79, 255; ABl 2024-04-05). In
 Kraft seit 1. Januar 2025.
+45 Fassung gemäss URB vom 7. Juli 2026 (OS 81, 435; ABl 2026-07-17). In Kraft
+seit 1. November 2026.
 
-1. 1. 25 - 127
+1. 1. 27 - 135
 
 33
