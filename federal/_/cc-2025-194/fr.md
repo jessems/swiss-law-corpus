@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/194"
 title: "Ordonnance du 21 mars 2025 instituant des mesures à l’encontre de personnes, groupes, entreprises et entités liés aux organisations EIIL (Daech) et Al-Qaïda"
 lang: "fr"
-version: "2025-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/194/20250515/fr/xml/fedlex-data-admin-ch-eli-cc-2025-194-20250515-fr-xml-1.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/194/20261101/fr/xml/fedlex-data-admin-ch-eli-cc-2025-194-20261101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre de personnes, groupes, entreprises et entités liés aux organisations EIIL (Daech) et Al‑Qaïda
 
-du 21 mars 2025 (État le 15 mai 2025)
+du 21 mars 2025 (État le 1<sup>er</sup> novembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -55,7 +55,7 @@ Sont gelés les avoirs et les ressources économiques qui sont la propriété ou
 
 <sup>3</sup>
 
-L’interdiction prévue à l’al. 2 ne s’applique pas à l’acheminement de l’aide humanitaire ou à l’appui d’autres activités visant à répondre aux besoins essentiels des personnes par:
+L’al. 1 et l’interdiction prévue à l’al. 2 ne s’appliquent pas lorsque la fourniture des avoirs ou la mise à disposition des avoirs ou des ressources économiques est nécessaire à l’acheminement de l’aide humanitaire ou à l’appui d’autres activités visant à répondre aux besoins essentiels des personnes par:[^4]
 
 - a. l’Organisation des Nations Unies, y compris ses programmes, fonds et autres entités et organes, ainsi que ses institutions spécialisées et organisations apparentées;
 - b. des organisations internationales;
@@ -63,6 +63,15 @@ L’interdiction prévue à l’al. 2 ne s’applique pas à l’acheminement de
 - d. les organisations non gouvernementales bénéficiant d’un financement bilatéral ou multilatéral qui participent aux plans d’aide humanitaire des Nations Unies, aux plans d’aide aux réfugiés, à d’autres appels à contributions des Nations Unies ou aux structures humanitaires coordonnées par le Bureau de la coordination des affaires humanitaires des Nations Unies (OCHA);
 - e. les employés, bénéficiaires, organes subsidiaires ou partenaires de réalisation des entités mentionnées aux let. a à d, lorsqu’ils agissent en cette qualité;
 - f. tous les autres acteurs tels que déterminés par le comité compétent du Conseil de sécurité des Nations Unies.
+
+<sup>3bis</sup>
+
+Pour autant que les montants crédités soient également bloqués, l’interdiction prévue à l’al. 2 ne s’applique pas au versement sur les comptes bloqués:
+
+- a. d’intérêts ou d’autres rémunérations de ces comptes;
+- b. de paiements dus en vertu de contrats existants.[^5]
+
+<sup>3ter</sup> Les avoirs versés par des tiers à des personnes physiques, entreprises ou entités visées à l’al. 1 peuvent être portés au crédit de comptes bloqués, à condition que les montants crédités sur ces comptes soient également bloqués.[^6]
 
 <sup>4</sup>
 
@@ -96,11 +105,15 @@ Le Secrétariat d’État à l’économie (SECO) peut, exceptionnellement, auto
 
 <sup>4</sup> Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires au gel des ressources économiques, par exemple en procédant à la mention d’un blocage dans le registre foncier ou à la saisie ou à la mise sous scellé de biens de luxe.
 
-###### Art. 6 Déclaration obligatoire
+###### Art. 6[^7] Déclaration obligatoire
 
-<sup>1</sup> Les personnes et les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils sont soumis au gel des avoirs et des ressources économiques prévu à l’art. 3, al. 1, doivent le déclarer sans délai au SECO.
+<sup>1</sup> Les personnes et les entités qui détiennent ou gèrent des avoirs ou qui ont connaissance d’avoirs ou de ressources économiques dont il faut présumer qu’ils sont soumis au gel prévu à l’art. 3, al. 1, doivent le déclarer sans délai au SECO.
 
-<sup>2</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés.
+<sup>2</sup> Les instituts financiers qui, conformément à l’al. 1, ont déclaré au SECO les avoirs qu’ils détiennent ou qu’ils gèrent doivent lui transmettre chaque année, au plus tard le 15 février, le montant de ces avoirs au 31 décembre de l’année précédente.
+
+<sup>3</sup> Les versements visés à l’art. 3, al. 3<sup>ter</sup>, doivent être déclarés sans délai au SECO.
+
+<sup>4</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés; pour les versements, elle doit également mentionner le nom de l’émetteur.
 
 ###### Art. 7 Dispositions pénales
 
@@ -122,7 +135,7 @@ Le Secrétariat d’État à l’économie (SECO) peut, exceptionnellement, auto
 
 ###### Art. 9 Abrogation d’un autre acte
 
-L’ordonnance du 2 octobre 2000 instituant des mesures à l’encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al‑Qaïda» ou aux Taliban[^4] est abrogée.
+L’ordonnance du 2 octobre 2000 instituant des mesures à l’encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al‑Qaïda» ou aux Taliban[^8] est abrogée.
 
 ###### Art. 10 Entrée en vigueur
 
@@ -136,13 +149,17 @@ Annexe
 
 ## Remarque
 
-1. La présente annexe correspond aux listes des personnes physiques, groupes, entreprises et entités désignés par le Conseil de sécurité des Nations Unies ou par son comité compétent[^5].
+1. La présente annexe correspond aux listes des personnes physiques, groupes, entreprises et entités désignés par le Conseil de sécurité des Nations Unies ou par son comité compétent[^9].
 
-2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^6].
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^10].
 
 [^1]: RS 946.231
 [^2]: RS 946.202
 [^3]: RS 514.51
-[^4]: [RO 2000 2642; 2001 1353; 2002 155, 1646 ch. I et III al. 1, 3955; 2004 2579; 2016 671 ch. I 1; 2020 3607; 2021 589; 2023 236 ch. I 1]
-[^5]: La liste peut être consultée à l’adresse suivante: www.un.org/fr/sc > Comités des sanctions > Comité des sanctions concernant l’EIIL (Daesh) et Al-Qaida > Matériaux relatifs à la liste de sanctions > Liste relative aux sanctions contre l’EIIL (Daech) et Al‑Qaida.
-[^6]: La banque de données SESAM est accessible à l’adresse suivante: www.seco.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^4]: Nouvelle teneur selon le ch. I 2 de l’O du 25 sept. 2026 sur la modification d’ordonnances relatives aux sanctions concernant le financement de la prolifération et du terrorisme, en vigueur depuis le 1er nov. 2026 (RO 2026 501).
+[^5]: Introduit par le ch. I 2 de l’O du 25 sept. 2026 sur la modification d’ordonnances relatives aux sanctions concernant le financement de la prolifération et du terrorisme, en vigueur depuis le 1er nov. 2026 (RO 2026 501).
+[^6]: Introduit par le ch. I 2 de l’O du 25 sept. 2026 sur la modification d’ordonnances relatives aux sanctions concernant le financement de la prolifération et du terrorisme, en vigueur depuis le 1er nov. 2026 (RO 2026 501).
+[^7]: Nouvelle teneur selon le ch. I 2 de l’O du 25 sept. 2026 sur la modification d’ordonnances relatives aux sanctions concernant le financement de la prolifération et du terrorisme, en vigueur depuis le 1er nov. 2026 (RO 2026 501).
+[^8]: [RO 2000 2642; 2001 1353; 2002 155, 1646 ch. I et III al. 1, 3955; 2004 2579; 2016 671 ch. I 1; 2020 3607; 2021 589; 2023 236 ch. I 1]
+[^9]: La liste peut être consultée à l’adresse suivante: www.un.org/fr/sc > Comités des sanctions > Comité des sanctions concernant l’EIIL (Daesh) et Al-Qaida > Matériaux relatifs à la liste de sanctions > Liste relative aux sanctions contre l’EIIL (Daech) et Al‑Qaida.
+[^10]: La banque de données SESAM est accessible à l’adresse suivante: www.seco.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
