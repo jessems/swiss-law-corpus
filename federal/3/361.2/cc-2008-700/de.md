@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Verordnung vom 15. Oktober 2008 über das informatisierte Personennachweis, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung)"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-700-20240101-de-xml-3.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2008-700-20261101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das informatisierte Personennachweis‑, <br>Aktennachweis-
 
 (IPAS-Verordnung)
 
-vom 15. Oktober 2008 (Stand am 1. Januar 2024)
+vom 15. Oktober 2008 (Stand am 1. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -345,14 +345,15 @@ A = Add (anzeigen, Daten erfassen, und die von der Verwaltungseinheit erfassten 
 
 ## Internationale Polizeikooperation
 
-|  | AFIS-DNA |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | VERMISSTE PERSONEN |  |  |  | ID-AUSWEIS |  |  |  | GAV |
+|  | AFIS-DNA | INTERPOL | Europol | NSIS | Vermisste Personen | ID-Ausweis | GAV |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |  |
-| Abteilung Einsatzzentrale | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
-| Abteilung Operative Polizeikooperation:<br>Kommissariat Infomanagement | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
+| Einsatz- und Alarmzentrale – SIRENE CH | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
+| Abteilung Operative Polizeikooperation: Kommissariat Infomanagement | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
 | Kommissariat CCPD/Europol | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
 | Kommissariat Polizeiattachés | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | A |
 | Kommissariat Internat. Identifizierungen | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
+| Nationale Stelle für die Bearbeitung von Flugpassagierdaten (Passenger Information Unit, PIU) |  |  |  |  | G | G | G | G | G | G | G | G | G | G | G | G |  |  |  |  | G | G | G |  | A |
 
 ## Stab
 

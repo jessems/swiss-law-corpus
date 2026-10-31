@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Ordonnance du 15 octobre 2008 sur le système informatisé de gestion et d'indexation de dossiers et de personnes de l'Office fédéral de la police (Ordonnance IPAS)"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-700-20240101-fr-xml-3.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20261101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-700-20261101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système informatisé de gestion et d’indexation de dossi
 
 (Ordonnance IPAS)
 
-du 15 octobre 2008 (État le 1<sup>er</sup> janvier 2024)
+du 15 octobre 2008 (État le 1<sup>er</sup> novembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -346,11 +346,15 @@ A = Add (visualiser, introduire des données, modifier et effacer les données s
 
 ## Coopération policière internationale
 
-|  | AFIS-ADN |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | RE-CHERCHE DISPARUS |  |  |  | DOC. D’IDENTI-TE |  |  |  | GAD |
+|  | AFIS-ADN | INTERPOL | EUROPOL | NSIS | RECHERCHE DISPARUS | DOC. D’IDENTITE | GAD |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | D-B | DO | AF | CO | D-B | DO | AF | CO | D-B | DO | AF | CO | D-B | DO | AF | CO | D-B | DO | AF | CO | D-B | DO | AF | CO |  |
-| Division Engagement et recherches | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
-| Division Coopération policière opérationnelle | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
+| Centrale d’engagement et d’alarme – SIRENE CH | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
+| Division Coopération policière opérationnelle: Commissariat Gestion des informations | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
+| Commissariat CCPD/Europol | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
+| Commissariat Attachés de police | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | A |
+| Commissariat Identifications internationales | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
+| Unité nationale chargée du traitement des données relatives aux passagers aériens (Unité d’information passagers, UIP) |  |  |  |  | G | G | G | G | G | G | G | G | G | G | G | G |  |  |  |  | G | G | G |  | A |
 
 ## État-major
 
