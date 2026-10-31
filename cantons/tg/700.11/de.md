@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700.11"
 title: "Weisung des Regierungsrates über die Abwicklung von Baugesuchs- und Planungsgeschäften in der kantonalen Verwaltung"
 lang: "de"
-version: "2025-12-13"
-source: "https://www.lexfind.ch/tolv/256465/de"
+version: "2026-11-01"
+source: "https://www.lexfind.ch/tolv/263101/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34526"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Weisung des Regierungsrates über die Abwicklung von
 Baugesuchs- und Planungsgeschäften in der kantonalen
 Verwaltung (BOA-Weisung)
-vom 19. Dezember 2023 (Stand 13. Dezember 2025)
+vom 19. Dezember 2023 (Stand 1. November 2026)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -102,6 +102,7 @@ der Hauptzirkulation bis zum Ausgang des Geschäfts die Bearbeitungsfristen gem�
 Anhang 1.
 2 Müssen die Stellungnahmen, Berichte oder Entscheide zu Baugesuchen mit weiteren Bewilligungen koordiniert werden, gelten die Bearbeitungsfristen gemäss Anhang 2.
 3 Bei Konzessionen gelten die Bearbeitungsfristen gemäss Anhang 3.
+3bis Im Meldeverfahren gelten die Bearbeitungsfristen gemäss Anhang 4. *
 4 Die BGZ informiert die Gemeinden in Absprache mit den Institutionen in geeigneter Weise über wesentliche Verzögerungen bei der Bearbeitung der Geschäfte.
 § 10
 Sistierung der Bearbeitungsfristen
@@ -127,13 +128,15 @@ die zuständige Gemeinde, setzt eine angemessene Frist zur Bereinigung und infor
 2 Mit der Fristansetzung wird darauf hingewiesen, dass das Geschäft nach unbenutzter Frist für zwei Monate sistiert und nach Ablauf der Sistierung abgeschlossen und
 retourniert wird.
 3 Die bereinigten Unterlagen sind via BGZ einzureichen und in der BOA abzulegen.
-4 Führt die Bereinigung zu einer Projektänderung, muss die Hauptzirkulation bei allen Institutionen neu gestartet werden.
 
 3
 
 700.11
 
 BOA-Weisung
+
+Führt die Bereinigung zu einer Projektänderung, muss die Hauptzirkulation bei allen Institutionen neu gestartet werden.
+4
 
 § 12
 Umgang mit Einsprachen
@@ -161,31 +164,26 @@ Vorprüfungsberichte zu Planungsgeschäften
 ist eine Bereinigung unter den betroffenen Institutionen anzustreben.
 2 Ist eine rasche Bereinigung nicht möglich, ist im Vorprüfungsbericht ausdrücklich
 auf die festgestellten Widersprüche hinzuweisen.
+
+4
+
+BOA-Weisung
+
+700.11
+
 § 16
 Geschäftsabschluss
 1 Liegen die Stellungnahmen oder Entscheide vollzählig vor, übermittelt die BGZ
 diese mit einem Begleitschreiben, allfälligen weiteren Akten und der Rechnung für
 die Gebühren an die zuständige Gemeinde oder im Fall von § 113 des Planungs- und
 Baugesetzes (PBG)1) an das DBU.
-1)
-
-4
-
-RB 700
-
-BOA-Weisung
-
-700.11
-
-Die BGZ stellt sicher, dass Pläne und Dokumente vor der Übermittlung gemäss
+2 Die BGZ stellt sicher, dass Pläne und Dokumente vor der Übermittlung gemäss
 den Anordnungen des Departementes für Bau und Umwelt mit den erforderlichen
 Genehmigungsvermerken versehen werden, soweit keine elektronische Signatur genügt.
 3 Sie schliesst das Geschäft innert fünf Arbeitstagen nach der Übermittlung gemäss
 Abs. 1 in BOA ab und informiert alle betroffenen Institutionen über den Abschluss.
 4 Die BGZ stellt die vorschriftsgemässe Archivierung der via BOA abgewickelten
 Baugesuchs- und Planungsgeschäfte sicher.
-2
-
 § 17
 Gebühren
 1 Die Institutionen erfassen die von ihnen erhobenen Gebühren in BOA.
@@ -204,11 +202,9 @@ Kann das Problem nicht gelöst werden, wird die Anfrage an den Third-Level-Suppo
 Betriebskommission BOA
 1 Die Betriebskommission BOA (BK BOA) koordiniert den Betrieb und die Weiterentwicklung von BOA, stellt die Einhaltung der Grundsätze nach § 20 sicher und
 entscheidet im Rahmen des Budgets über Anträge auf Ausweitung und Weiterentwicklung des Systems.
-2 Sie besteht aus je einer Vertreterin oder einem Vertreter des GS DBU, des Amtes
-für Raumentwicklung (ARE), des Amtes für Umwelt (AfU), des AFI und des Amtes
-für Geoinformation (AGI).
-3 Das GS DBU leitet die BK BOA und stellt die Geschäftsführung sicher.
-4 Die Institutionen können über das GS DBU Anträge an die BK BOA stellen.
+1)
+
+RB 700
 
 5
 
@@ -216,8 +212,13 @@ für Geoinformation (AGI).
 
 BOA-Weisung
 
-Bei Konflikten innerhalb der BK BOA entscheidet gemäss § 20 Abs. 1 der Informatikverordnung (ITV)1) der Steuerungsausschuss Informatik.
-5
+Sie besteht aus je einer Vertreterin oder einem Vertreter des GS DBU, des Amtes
+für Raumentwicklung (ARE), des Amtes für Umwelt (AfU), des AFI und des Amtes
+für Geoinformation (AGI).
+3 Das GS DBU leitet die BK BOA und stellt die Geschäftsführung sicher.
+4 Die Institutionen können über das GS DBU Anträge an die BK BOA stellen.
+5 Bei Konflikten innerhalb der BK BOA entscheidet gemäss § 20 Abs. 1 der Informatikverordnung (ITV)1) der Steuerungsausschuss Informatik.
+2
 
 § 20
 Grundsätze für Weiterentwicklungen
@@ -290,35 +291,45 @@ BOA-Weisung
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 9 Abs. 3bis
 Titel 4.
 § 24
 § 25
+Anhang 4
 
 8
 
 Beschluss
 19.12.2023
+27.10.2026
 09.12.2025
 09.12.2025
 09.12.2025
+27.10.2026
 
 Inkrafttreten
 01.01.2024
+01.11.2026
 13.12.2025
 13.12.2025
 13.12.2025
+01.11.2026
 
 Änderung
 Erstfassung
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 
 Amtsblatt
 51/2023
+44/2026
 50/2025
 50/2025
 50/2025
+44/2026
 
 700.11
 
@@ -690,5 +701,23 @@ Anhang 3: Bearbeitungsfristen bei Konzessionen
 10
 5
 130
+
+1
+
+Hauptzirkulation alle Institutionen
+Total (von Start Hauptzirkulation bis Ausgang)
+
+Meldeverfahren nach PBG
+Koordination BGZ inkl. Ausfertigung und Versand
+
+BOA-Weisung
+
+700.11
+
+Anhang 4: Bearbeitungsfristen bei Meldeverfahren
+
+5
+15
+20
 
 1
