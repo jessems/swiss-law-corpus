@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "314"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/251566/de"
+version: "2026-11-01"
+source: "https://www.lexfind.ch/tolv/263030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10278"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 314
 Kantonale Ordnungsbussenverordnung
 (KOBV)
-vom 26. November 2019 (Stand 1. April 2025)
+vom 26. November 2019 (Stand 1. November 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 5 des Übertretungsstrafgesetzes vom 14. September 19761,
@@ -131,62 +131,24 @@ Ziffer
 
 Übertretung
 
-10a
-
-Wegwerfen, Ablagern oder 40
-Zurücklassen von Abfällen
-ausserhalb von Abfallanlagen oder Sammelstellen:
-einzelne Kleinabfälle (wie
-Dosen, Flaschen, Verpackungen, Zigarettenstummel, Kaugummi, Essensreste)
-Wegwerfen, Ablagern oder 80
-Zurücklassen von Abfällen
-ausserhalb von Abfallanlagen oder Sammelstellen:
-Hundekot, Inhalt eines
-Aschenbechers
-Wegwerfen, Ablagern oder 80
-Zurücklassen von Abfällen
-ausserhalb von Abfallanlagen oder Sammelstellen:
-Kleinabfälle unter einer
-Menge von 5 Litern
-Wegwerfen, Ablagern oder 100
-Zurücklassen von Abfällen
-ausserhalb von Abfallanlagen oder Sammelstellen:
-Abfälle ab 5 Liter
-Wegwerfen, Ablagern oder 150
-Zurücklassen von Abfällen
-ausserhalb von Abfallanlagen oder Sammelstellen:
-Abfälle ab 17 Liter
-
-10b
-
-10c
-
-10d
-
-10e
-
 Busse in Fr.
 
-4
+10a *
+10b *
+10c *
+10d *
+10e *
+10f *
+10g *
+11
 
-Nr. 314
-
-Ziffer
-
-Übertretung
-
-Busse in Fr.
-
-10f
-
-Wegwerfen, Ablagern oder
-Zurücklassen von Abfällen
-ausserhalb von Abfallanlagen oder Sammelstellen:
-Abfälle ab 35 Liter
-Wegwerfen, Ablagern oder
-Zurücklassen von Abfällen
-ausserhalb von Abfallanlagen oder Sammelstellen:
-Abfälle ab 60 bis 110 Liter
+…
+…
+…
+…
+…
+…
+…
 Verrichten der Notdurft innerhalb von bewohntem
 Gebiet
 Betteln in aufdringlicher,
@@ -202,25 +164,30 @@ Zahlungsautomaten, Schulanlagen, Spielplätzen,
 Friedhöfen oder Unterführungen nach missachteter
 Wegweisung
 
-220
+…
+…
+…
+…
+…
+…
+…
+80
 
-10g
-
-11
 12a *
 12b *
 12c *
 
 12d *
 
-300
-
-80
 100
 100
 50
 
 50
+
+4
+
+Nr. 314
 
 Anhang 2 Ordnungsbussenliste für
 Widerhandlungen gegen Naturschutzrecht
@@ -228,11 +195,6 @@ Widerhandlungen gegen Naturschutzrecht
 1
 
 Es bestehen folgende Übertretungstatbestände mit Ordnungsbussen:
-
-Nr. 314
-
-5
-
 Ziffer
 
 Übertretung
@@ -267,9 +229,16 @@ Widerhandlungen gegen Fischereirecht
 
 4
 5
-6
 
 Es besteht folgender Übertretungstatbestand mit Ordnungsbusse:
+
+SRL Nr. 714b
+SRL Nr. 715
+
+Nr. 314
+
+5
+
 Ziffer
 
 Übertretung
@@ -284,14 +253,6 @@ Fischen (§ 20 Abs. 2 Fischereigesetz vom 30. Juni
 
 50
 
-SRL Nr. 714b
-SRL Nr. 715
-SRL Nr. 720
-
-6
-
-Nr. 314
-
 Anhang 4 Ordnungsbussenliste für
 Widerhandlungen gegen Jagdrecht
 § A4-1
@@ -302,67 +263,61 @@ Ziffer
 
 Übertretung
 
-Busse in Fr.
-
 40a
 
-Missachtung der Jagdbetriebsvorschriften (§ 10
+Missachtung der Jagdbe300
+triebsvorschriften (§ 10
 Abs. 3a Kantonales Jagdgesetz [KJSG] vom 4. Dezember 20177): führende
 Hirschkuh wurde fälschlicherweise als Galt- oder
 Schmaltier angesprochen
-Missachtung der Jagdbetriebsvorschriften (§ 19
+Missachtung der Jagdbe150
+triebsvorschriften (§ 19
 Abs. 3a KJSG): Kolbenhirsch wurde fälschlicherweise als gefegt angesprochen und erlegt
-Missachtung der Jagdbetriebsvorschriften (§ 19
+Missachtung der Jagdbe150
+triebsvorschriften (§ 19
 Abs. 3a KJSG): Gämse
 wurde fälschlicherweise als
 nicht milchtragend angesprochen und erlegt
-Rehgeiss wurde fälschlicherweise als Schmalreh
-angesprochen und erlegt
-(§ 15 Abs. 1b Kantonale
-Jagdverordnung [KJSV]
-vom 23. Januar 20188)
-Missachtung der Kennzeichnung von Fallen (§ 18
-Abs. 4 KJSV)
-
-300
 
 40b
 
 40c
 
-41
-
-42
-
+6
 7
-8
 
+SRL Nr. 720
 SRL Nr. 725
-SRL Nr. 725a
 
-150
+Busse in Fr.
 
-150
-
-150
-
-200
+6
 
 Nr. 314
-
-7
 
 Ziffer
 
 Übertretung
 
-43
+41
 
+Rehgeiss wurde fälschli150
+cherweise als Schmalreh
+angesprochen und erlegt
+(§ 15 Abs. 1b Kantonale
+Jagdverordnung [KJSV]
+vom 23. Januar 20188)
+Missachtung der Kenn200
+zeichnung von Fallen (§ 18
+Abs. 4 KJSV)
 Missachtung der Hundelei- 100
 nenpflicht vom 1. April bis
 31. Juli im Wald und näher
 als 50 m zum Waldrand
 (§ 27 Abs. 1 KJSV)
+
+42
+43
 
 Busse in Fr.
 
@@ -370,6 +325,9 @@ Anhang 5 Ordnungsbussenliste für
 Widerhandlungen gegen Hundehaltungsrecht
 § A5-1
 1
+
+8
+9
 
 Es bestehen folgende Übertretungstatbestände mit Ordnungsbussen:
 Ziffer
@@ -386,45 +344,55 @@ von Schulhausanlagen und
 Spiel- und Sportfeldern (§ 2
 Absatz 1 Verordnung über
 das Halten von Hunden
-vom 10. Dezember
+[HuV] vom 10. Dezember
 19739) *
+
+SRL Nr. 725a
+SRL Nr. 849
+
+Busse in Fr.
+
+Nr. 314
+
+7
+
+Ziffer
+
+Übertretung
+
+51a
+
 Missachtung des Leinen100
 zwangs in öffentlich zugänglichen Lokalen, wie
 namentlich in Wirtschaften
 und Verkaufsläden, in
 Parkanlagen, in öffentlichen Verkehrsmitteln und
 auf verkehrsreichen
-Strassen (§ 3 Absatz 1 Verordnung über das Halten
-von Hunden) *
+Strassen (§ 3 Absatz 1
+HuV) *
+Missachtung des Leinen150
+zwangs in Naturschutzgebieten (§ 3 Absatz 1
+HuV) *
+Verunreinigung von
+80
+Strassen, Gehwegen, Trottoirs, Parkanlagen, fremden
+Gärten oder landwirtschaftlichen Kulturen durch Zurücklassen von Hundekot
+ausserhalb von Abfallanlagen oder Sammelstellen (§
+8 Absatz 1 Übertretungsstrafgesetz vom 14. September 197610 und § 1 Absatz 1b HuV)
 
-51a
+51b
 
-9
+51c *
 
-SRL Nr. 849
+10
+
+SRL Nr. 300
 
 Busse in Fr.
 
 8
 
 Nr. 314
-
-Ziffer
-
-Übertretung
-
-Busse in Fr.
-
-51b
-
-Missachtung des Leinenzwangs in Naturschutzgebieten (§ 3 Absatz 1 Verordnung über das Halten
-von Hunden) *
-
-150
-
-Nr. 314
-
-9
 
 Änderungstabelle - nach Paragraf
 Element
@@ -433,6 +401,20 @@ Erlass
 § 4 Abs. 3
 § 4 Abs. 4
 Titel Anhang 1
+§ A1-1 Abs. 1, Tabelle,
+"10a"
+§ A1-1 Abs. 1, Tabelle,
+"10b"
+§ A1-1 Abs. 1, Tabelle,
+"10c"
+§ A1-1 Abs. 1, Tabelle,
+"10d"
+§ A1-1 Abs. 1, Tabelle,
+"10e"
+§ A1-1 Abs. 1, Tabelle,
+"10f"
+§ A1-1 Abs. 1, Tabelle,
+"10g"
 § A1-1 Abs. 1, Tabelle,
 "12a"
 § A1-1 Abs. 1, Tabelle,
@@ -444,9 +426,17 @@ Titel Anhang 1
 § A5-1 Abs. 1, Tabelle,
 "50" / "Übertretung"
 § A5-1 Abs. 1, Tabelle,
+"50" / "Übertretung"
+§ A5-1 Abs. 1, Tabelle,
+"51a" / "Übertretung"
+§ A5-1 Abs. 1, Tabelle,
 "51a" / "Übertretung"
 § A5-1 Abs. 1, Tabelle,
 "51b" / "Übertretung"
+§ A5-1 Abs. 1, Tabelle,
+"51b" / "Übertretung"
+§ A5-1 Abs. 1, Tabelle,
+"51c"
 
 Beschlussdatum
 26.11.2019
@@ -454,7 +444,7 @@ Beschlussdatum
 17.08.2020
 17.08.2020
 11.03.2025
-11.03.2025
+13.10.2026
 
 Inkrafttreten
 01.01.2020
@@ -462,7 +452,7 @@ Inkrafttreten
 01.09.2020
 01.09.2020
 01.04.2025
-01.04.2025
+01.11.2026
 
 Änderung
 Erstfassung
@@ -470,7 +460,7 @@ geändert
 eingefügt
 eingefügt
 geändert
-eingefügt
+aufgehoben
 
 Fundstelle G
 G 2019-061
@@ -478,6 +468,62 @@ G 2020-068
 G 2020-068
 G 2020-068
 G 2025-026
+2026-063
+
+13.10.2026
+
+01.11.2026
+
+aufgehoben
+
+2026-063
+
+13.10.2026
+
+01.11.2026
+
+aufgehoben
+
+2026-063
+
+13.10.2026
+
+01.11.2026
+
+aufgehoben
+
+2026-063
+
+13.10.2026
+
+01.11.2026
+
+aufgehoben
+
+2026-063
+
+13.10.2026
+
+01.11.2026
+
+aufgehoben
+
+2026-063
+
+13.10.2026
+
+01.11.2026
+
+aufgehoben
+
+2026-063
+
+11.03.2025
+
+01.04.2025
+
+eingefügt
+
 G 2025-026
 
 11.03.2025
@@ -512,6 +558,14 @@ geändert
 
 G 2022-068
 
+13.10.2026
+
+01.11.2026
+
+geändert
+
+2026-063
+
 15.11.2022
 
 01.01.2023
@@ -520,6 +574,14 @@ geändert
 
 G 2022-068
 
+13.10.2026
+
+01.11.2026
+
+geändert
+
+2026-063
+
 15.11.2022
 
 01.01.2023
@@ -528,9 +590,25 @@ geändert
 
 G 2022-068
 
-10
+13.10.2026
+
+01.11.2026
+
+geändert
+
+2026-063
+
+13.10.2026
+
+01.11.2026
+
+eingefügt
+
+2026-063
 
 Nr. 314
+
+9
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -573,6 +651,50 @@ Inkrafttreten
 
 01.04.2025
 
+13.10.2026
+
+01.11.2026
+
+13.10.2026
+
+01.11.2026
+
+13.10.2026
+
+01.11.2026
+
+13.10.2026
+
+01.11.2026
+
+13.10.2026
+
+01.11.2026
+
+13.10.2026
+
+01.11.2026
+
+13.10.2026
+
+01.11.2026
+
+13.10.2026
+
+01.11.2026
+
+13.10.2026
+
+01.11.2026
+
+13.10.2026
+
+01.11.2026
+
+13.10.2026
+
+01.11.2026
+
 Element
 Erlass
 § 4 Abs. 2
@@ -593,6 +715,28 @@ Titel Anhang 1
 "12c"
 § A1-1 Abs. 1, Tabelle,
 "12d"
+§ A1-1 Abs. 1, Tabelle,
+"10a"
+§ A1-1 Abs. 1, Tabelle,
+"10b"
+§ A1-1 Abs. 1, Tabelle,
+"10c"
+§ A1-1 Abs. 1, Tabelle,
+"10d"
+§ A1-1 Abs. 1, Tabelle,
+"10e"
+§ A1-1 Abs. 1, Tabelle,
+"10f"
+§ A1-1 Abs. 1, Tabelle,
+"10g"
+§ A5-1 Abs. 1, Tabelle,
+"50" / "Übertretung"
+§ A5-1 Abs. 1, Tabelle,
+"51a" / "Übertretung"
+§ A5-1 Abs. 1, Tabelle,
+"51b" / "Übertretung"
+§ A5-1 Abs. 1, Tabelle,
+"51c"
 
 Änderung
 Erstfassung
@@ -633,3 +777,47 @@ G 2025-026
 eingefügt
 
 G 2025-026
+
+aufgehoben
+
+2026-063
+
+aufgehoben
+
+2026-063
+
+aufgehoben
+
+2026-063
+
+aufgehoben
+
+2026-063
+
+aufgehoben
+
+2026-063
+
+aufgehoben
+
+2026-063
+
+aufgehoben
+
+2026-063
+
+geändert
+
+2026-063
+
+geändert
+
+2026-063
+
+geändert
+
+2026-063
+
+eingefügt
+
+2026-063
