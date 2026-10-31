@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG)"
 short: "AIG"
 lang: "de"
-version: "2026-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20260612/de/xml/fedlex-data-admin-ch-eli-cc-2007-758-20260612-de-xml-6.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2007-758-20261101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Ausländerinnen und Ausländer <br>und über die Integ
 
 (Ausländer- und Integrationsgesetz, AIG)<sup>[^1]</sup>
 
-vom 16. Dezember 2005 (Stand am 12. Juni 2026)
+vom 16. Dezember 2005 (Stand am 1. November 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -2559,13 +2559,14 @@ Das SEM kann folgenden Behörden einen Online-Zugang zu den Daten des ORBIS gew�
   - 2. zur Prüfung von Fernhaltemassnahmen zur Wahrung der inneren und äusseren Sicherheit der Schweiz nach dem Bundesgesetz vom 21. März 1997[^547] über Massnahmen zur Wahrung der inneren Sicherheit;
 - g. den Beschwerdeinstanzen des Bundes: für die Instruktion der bei ihnen eingegangenen Beschwerden;
 - h. den Zivilstandsämtern und ihren Aufsichtsbehörden: zur Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für die Vorbereitung einer Eheschliessung oder Eintragung der Partnerschaft sowie zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97*a* Absatz 1 ZGB[^548] und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 2004[^549];
-- i.[^550] der nationalen ETIAS-Stelle: im Rahmen der Erfüllung ihrer Aufgaben.
+- i.[^550] der nationalen ETIAS-Stelle: im Rahmen der Erfüllung ihrer Aufgaben;
+- j.[^551] der nationalen Stelle für die Bearbeitung von Flugpassagierdaten: zur Überprüfung der Identität von Flugpassagierinnen und -passagieren (Art. 6 Abs. 3 Bst. b des Flugpassagierdatengesetzes vom 21. März 2025[^552]).
 
-###### Art. 109d[^551] Informationsaustausch mit EU-Mitgliedstaaten, für welche die Verordnung (EG) Nr. 767/2008 noch nicht in Kraft ist
+###### Art. 109d[^553] Informationsaustausch mit EU-Mitgliedstaaten, für welche die Verordnung (EG) Nr. 767/2008 noch nicht in Kraft ist
 
-Die Mitgliedstaaten der EU, für welche die Verordnung (EG) Nr. 767/2008[^552] noch nicht in Kraft getreten ist, können ihre Anträge um Informationen an die Behörden nach Artikel 109*a* Absatz 3 richten.[^553]
+Die Mitgliedstaaten der EU, für welche die Verordnung (EG) Nr. 767/2008[^554] noch nicht in Kraft getreten ist, können ihre Anträge um Informationen an die Behörden nach Artikel 109*a* Absatz 3 richten.[^555]
 
-###### Art. 109e[^554] Ausführungsbestimmungen zu den Visa-Informationssystemen
+###### Art. 109e[^556] Ausführungsbestimmungen zu den Visa-Informationssystemen
 
 Der Bundesrat regelt:
 
@@ -2580,11 +2581,11 @@ Der Bundesrat regelt:
 - i. die Verantwortung für die Datenbearbeitung;
 - j. den Katalog der Straftaten nach Artikel 109*a* Absatz 3.
 
-## 5. Abschnitt: Informationssystem für die Durchführung der Rückkehr[^555]
+## 5. Abschnitt: Informationssystem für die Durchführung der Rückkehr[^557]
 
 ###### Art. 109f Grundsätze
 
-<sup>1</sup> Das SEM betreibt ein Informationssystem zur Erfüllung der Aufgaben im Zusammenhang mit dem Vollzug der Wegweisung, der Ausweisung nach diesem Gesetz oder der Landesverweisung nach Artikel 66*a*oder 66*a*<sup>bis</sup> StGB[^556] oder Artikel 49*a*oder 49*a*<sup>bis</sup> MStG[^557] sowie der freiwilligen Rückkehr, einschliesslich der Rückkehrhilfe und -beratung (System eRetour).
+<sup>1</sup> Das SEM betreibt ein Informationssystem zur Erfüllung der Aufgaben im Zusammenhang mit dem Vollzug der Wegweisung, der Ausweisung nach diesem Gesetz oder der Landesverweisung nach Artikel 66*a*oder 66*a*<sup>bis</sup> StGB[^558] oder Artikel 49*a*oder 49*a*<sup>bis</sup> MStG[^559] sowie der freiwilligen Rückkehr, einschliesslich der Rückkehrhilfe und -beratung (System eRetour).
 
 <sup>2</sup>
 
@@ -2593,7 +2594,7 @@ Das Informationssystem dient:
 - a. der Bearbeitung von Personendaten von Ausländerinnen und Ausländern im Rahmen des Vollzugs der Wegweisung, der Ausweisung oder der Landesverweisung sowie der freiwilligen Rückkehr oder im Zusammenhang mit Rückkehrhilfe oder -beratung, einschliesslich der Bearbeitung von besonders schützenswerten Personendaten;
 - b. der Verwaltung und Kontrolle der verschiedenen Phasen der Wegweisung, der Ausweisung oder der Landesverweisung und der Aufgaben im Rückkehrbereich, einschliesslich der Rückkehrhilfe und -beratung und der mit der Rückkehr verbundenen finanziellen Leistungen;
 - c. der Erstellung von Statistiken;
-- d.[^558] der Übermittlung von Statistiken und von Personendaten nach Artikel 105 Absatz 2 an die für die Überwachung der Schengen-Aussengrenzen zuständige Agentur der Europäischen Union gestützt auf die Verordnung (EU) 2019/1896[^559].
+- d.[^560] der Übermittlung von Statistiken und von Personendaten nach Artikel 105 Absatz 2 an die für die Überwachung der Schengen-Aussengrenzen zuständige Agentur der Europäischen Union gestützt auf die Verordnung (EU) 2019/1896[^561].
 
 ###### Art. 109g Inhalt
 
@@ -2611,12 +2612,12 @@ Es enthält folgende Datenkategorien:
 
 - a. den Namen und Vornamen, das Geburtsdatum und die Adresse (Grunddaten), das Geschlecht, den Geburtsort, die Staatsangehörigkeit, die Ethnie, die Religion, die Muttersprache und den Zivilstand der Ausländerin oder des Ausländers sowie den Namen der Eltern;
 - b. die biometrischen Daten;
-- c. den Teil des elektronischen Dossiers betreffend die Rückkehr nach Artikel 4 Absatz 1 Buchstabe d des Bundesgesetzes vom 20. Juni 2003[^560] über das Informationssystem für den Ausländer- und den Asylbereich;
+- c. den Teil des elektronischen Dossiers betreffend die Rückkehr nach Artikel 4 Absatz 1 Buchstabe d des Bundesgesetzes vom 20. Juni 2003[^562] über das Informationssystem für den Ausländer- und den Asylbereich;
 - d. die Art der Wegweisung oder die freiwillige Rückkehr, das verwendete Reisedokument und die finanziellen Leistungen, die bei der Abreise ausbezahlt werden;
 - e. die Daten betreffend die Rückkehrberatung und die Gewährung von Rückkehrhilfe;
 - f. die Daten betreffend die Massnahmen zur Beschaffung von Reisedokumenten;
 - g. die Daten, die für die Verwaltung und Kontrolle der verschiedenen Phasen der Ausreise aus der Schweiz erforderlich sind;
-- h.[^561] die medizinischen Daten, die vor einer Überstellung dem zuständigen Dublin-Staat bekanntgegeben werden müssen oder für die Beurteilung der Transportfähigkeit einer Person erforderlich sind;
+- h.[^563] die medizinischen Daten, die vor einer Überstellung dem zuständigen Dublin-Staat bekanntgegeben werden müssen oder für die Beurteilung der Transportfähigkeit einer Person erforderlich sind;
 - i. das Ergebnis der Abfrage im RIPOL und im SIS;
 - j. Ort, Dauer und Art der Inhaftierung;
 - k. die Verhaltensmerkmale der Person und die Zwangsmassnahmen, die während des Fluges verordnet werden können oder verordnet wurden;
@@ -2645,7 +2646,7 @@ Folgende Personen und Stellen haben, soweit dies für die Erfüllung ihrer Aufga
 
 ###### Art. 109i Beauftragte Dritte
 
-<sup>1</sup> Das SEM und die kantonalen Behörden, die mit der Durchführung der Rückkehr betraut sind, können im Rahmen der Rückkehrhilfe bestimmte Aufgaben den Rückkehrberatungsstellen (Art. 93 Abs. 1 Bst. a AsylG[^562]) sowie internationalen Organisationen (Art. 93 Abs. 3 AsylG) übertragen. Sie können im Bereich der Rückreiseorganisation nach Artikel 71 Buchstabe b dieses Gesetzes auch Aufgaben an weitere Dritte übertragen.
+<sup>1</sup> Das SEM und die kantonalen Behörden, die mit der Durchführung der Rückkehr betraut sind, können im Rahmen der Rückkehrhilfe bestimmte Aufgaben den Rückkehrberatungsstellen (Art. 93 Abs. 1 Bst. a AsylG[^564]) sowie internationalen Organisationen (Art. 93 Abs. 3 AsylG) übertragen. Sie können im Bereich der Rückreiseorganisation nach Artikel 71 Buchstabe b dieses Gesetzes auch Aufgaben an weitere Dritte übertragen.
 
 <sup>2</sup>
 
@@ -2672,13 +2673,13 @@ Der Bundesrat regelt:
 - c. die technischen und organisatorischen Schutzmassnahmen gegen unbefugtes Bearbeiten;
 - d. die Aufbewahrungsdauer und die Vernichtung der Daten.
 
-## 6. Abschnitt: Eurodac[^563]
+## 6. Abschnitt: Eurodac[^565]
 
-###### Art. 109k[^564] Informationssystem Eurodac
+###### Art. 109k[^566] Informationssystem Eurodac
 
 <sup>1</sup>
 
-Das Informationssystem Eurodac (Eurodac) enthält nach Massgabe der Verordnung (EU) 2024/1358[^565] die persönlichen Daten von Drittstaatsangehörigen, die mindestens sechs Jahre alt sind und:
+Das Informationssystem Eurodac (Eurodac) enthält nach Massgabe der Verordnung (EU) 2024/1358[^567] die persönlichen Daten von Drittstaatsangehörigen, die mindestens sechs Jahre alt sind und:
 
 - a. ein Asylgesuch gestellt haben;
 - b. an einem Verfahren zur Aufnahme von Flüchtlingsgruppen beteiligt sind oder im Rahmen eines solchen Verfahrens zugelassen werden;
@@ -2698,11 +2699,11 @@ Folgende Kategorien von Daten werden über eine einzige nationale Schnittstelle 
 
 <sup>3</sup> Die Daten nach Absatz 2 Buchstaben a und b werden automatisiert im gemeinsamen Speicher für Identitätsdaten (CIR) gespeichert.
 
-###### Art. 109l[^566] Erfassung, Abfrage und Bearbeitung der Daten in Eurodac
+###### Art. 109l[^568] Erfassung, Abfrage und Bearbeitung der Daten in Eurodac
 
 <sup>1</sup>
 
-Das Grenzwachtkorps und die zuständigen Ausländer- und Polizeibehörden der Kantone und Gemeinden nehmen von Ausländerinnen und Ausländern, die mindestens sechs Jahre alt sind, unverzüglich die Abdrücke aller Finger ab, erstellen das Gesichtsbild und erheben die weiteren in der Verordnung (EU) 2024/1358[^567] vorgesehenen Daten, wenn die betroffene Person:
+Das Grenzwachtkorps und die zuständigen Ausländer- und Polizeibehörden der Kantone und Gemeinden nehmen von Ausländerinnen und Ausländern, die mindestens sechs Jahre alt sind, unverzüglich die Abdrücke aller Finger ab, erstellen das Gesichtsbild und erheben die weiteren in der Verordnung (EU) 2024/1358[^569] vorgesehenen Daten, wenn die betroffene Person:
 
 - a. aus einem Staat, der durch keines der Dublin-Assoziierungsabkommen gebunden ist, illegal in die Schweiz einreist und nicht zurückgewiesen wird oder im Hinblick auf eine Ausschaffung während des gesamten Zeitraums zwischen ihrem Aufgreifen und der Wegweisung nicht festgehalten oder in Haft genommen wird;
 - b. sich illegal in der Schweiz aufhält.
@@ -2717,7 +2718,7 @@ Das Grenzwachtkorps und die zuständigen Ausländer- und Polizeibehörden der Ka
 
 <sup>6</sup> Wird die Datenübermittlung durch schwerwiegende technische Probleme verhindert, so wird eine Nachfrist von 48 Stunden gewährt, um die notwendigen Massnahmen zu treffen, damit das System wieder einwandfrei funktioniert.
 
-<sup>7</sup> Im Rahmen der Anwendung der Dublin-Assoziierungsabkommen[^568] ist das SEM die nationale Zugangsstelle. Es ist für die Übermittlung und Bearbeitung der Daten und die Kommunikation mit der Zentraleinheit zuständig.
+<sup>7</sup> Im Rahmen der Anwendung der Dublin-Assoziierungsabkommen[^570] ist das SEM die nationale Zugangsstelle. Es ist für die Übermittlung und Bearbeitung der Daten und die Kommunikation mit der Zentraleinheit zuständig.
 
 <sup>8</sup> Nach Vollzug der Wegweisung übermittelt das SEM den Zeitpunkt der Ausschaffung beziehungsweise der Ausreise aus dem Gebiet der Dublin-Staaten an die Zentraleinheit.
 
@@ -2730,15 +2731,15 @@ Folgende Behörden können die Daten von Eurodac abfragen:
 - a. das SEM: im Rahmen der Erfüllung seiner Aufgaben als nationale ETIAS-Stelle;
 - b. das SEM, die schweizerischen Vertretungen und die Missionen im Ausland, die für die Visa zuständigen kantonalen Migrationsbehörden und die Gemeindebehörden, auf welche die Kantone diese Kompetenzen übertragen haben, das Staatsekretariat und die Politische Direktion des EDA sowie das Grenzwachtkorps und die Grenzposten der kantonalen Polizeibehörden:im Rahmen des Visumverfahrens für den kurzfristigen Aufenthalt.
 
-<sup>11</sup> Auf die Verfahren nach den Absätzen 1–8 sind die Artikel 102*b*, 102*c* und 102*e* AsylG[^569] anwendbar.
+<sup>11</sup> Auf die Verfahren nach den Absätzen 1–8 sind die Artikel 102*b*, 102*c* und 102*e* AsylG[^571] anwendbar.
 
-###### Art. 109l<sup>bis</sup>[^570] Bekanntgabe von Eurodac-Daten
+###### Art. 109l<sup>bis</sup>[^572] Bekanntgabe von Eurodac-Daten
 
 <sup>1</sup> Die in Eurodac gespeicherten Personendaten dürfen nicht an Drittstaaten, internationale Organisationen, private Stellen oder natürliche Personen übermittelt werden.
 
-<sup>2</sup> Das SEM darf jedoch an einen Drittstaat Daten übermitteln, wenn dies zum Nachweis der Identität einer oder eines sich illegal in der Schweiz aufhaltenden Drittstaatsangehörigen zum Zweck der Rückkehr notwendig ist und die Bedingungen nach Artikel 50 der Verordnung (EU) 2024/1358[^571] erfüllt sind.
+<sup>2</sup> Das SEM darf jedoch an einen Drittstaat Daten übermitteln, wenn dies zum Nachweis der Identität einer oder eines sich illegal in der Schweiz aufhaltenden Drittstaatsangehörigen zum Zweck der Rückkehr notwendig ist und die Bedingungen nach Artikel 50 der Verordnung (EU) 2024/1358[^573] erfüllt sind.
 
-###### Art. 109l<sup>ter</sup>[^572] Ausführungsbestimmungen zu Eurodac
+###### Art. 109l<sup>ter</sup>[^574] Ausführungsbestimmungen zu Eurodac
 
 Der Bundesrat regelt:
 
@@ -2748,7 +2749,7 @@ Der Bundesrat regelt:
 - d. die Modalitäten in Bezug auf die Datensicherheit;
 - e. die Zusammenarbeit mit den Kantonen.
 
-###### Art. 109l<sup>quater</sup>[^573] Abgleich in Eurodac zum Zweck der Strafverfolgung
+###### Art. 109l<sup>quater</sup>[^575] Abgleich in Eurodac zum Zweck der Strafverfolgung
 
 <sup>1</sup>
 
@@ -2759,7 +2760,7 @@ Folgende Behörden können zur Verhütung, Aufdeckung oder Ermittlung terroristi
 - c. die Bundesanwaltschaft;
 - d. die kantonalen Polizei- und Strafverfolgungsbehörden und die Polizeibehörden der Städte Zürich, Winterthur, Lausanne, Chiasso und Lugano.
 
-<sup>2</sup> Die nationale Prüfstelle nach Artikel 8 der Verordnung (EU) 2024/1358[^574] ist die Einsatz- und Alarmzentrale fedpol. Sie prüft insbesondere, ob die Voraussetzungen für den Abgleich durch die Behörden in Eurodac nach Artikel 33 der Verordnung (EU) 2024/1358 erfüllt sind.
+<sup>2</sup> Die nationale Prüfstelle nach Artikel 8 der Verordnung (EU) 2024/1358[^576] ist die Einsatz- und Alarmzentrale fedpol. Sie prüft insbesondere, ob die Voraussetzungen für den Abgleich durch die Behörden in Eurodac nach Artikel 33 der Verordnung (EU) 2024/1358 erfüllt sind.
 
 <sup>3</sup> Sind diese Voraussetzungen erfüllt, so löst die nationale Prüfstelle die Abfrage in Eurodac aus. Der Abgleich der Fingerabdrücke oder der Gesichtsbilder oder die Abfrage mittels alphanumerischer Daten in Eurodac erfolgt automatisiert über die nationale Zugangsstelle.
 
@@ -2769,10 +2770,10 @@ Folgende Behörden können zur Verhütung, Aufdeckung oder Ermittlung terroristi
 
 Im Sinne von Absatz 1 gelten die nachstehenden Straftaten als:
 
-- a. terroristische Straftaten: die Tatbestände nach den Artikeln 258–260<sup>sexies</sup> und 275 StGB[^575] sowie nach Artikel 74 des Nachrichtendienstgesetzes vom 25. September 2015[^576];
-- b. schwere Straftaten: die in Anhang 1 des Schengen-Informationsaustausch-Gesetzes vom 12. Juni 2009[^577] aufgeführten Straftaten.
+- a. terroristische Straftaten: die Tatbestände nach den Artikeln 258–260<sup>sexies</sup> und 275 StGB[^577] sowie nach Artikel 74 des Nachrichtendienstgesetzes vom 25. September 2015[^578];
+- b. schwere Straftaten: die in Anhang 1 des Schengen-Informationsaustausch-Gesetzes vom 12. Juni 2009[^579] aufgeführten Straftaten.
 
-###### Art. 109l<sup>quinquies</sup>[^578] Überprüfung der Fingerabdrücke und Gesichtsbilder von Eurodac
+###### Art. 109l<sup>quinquies</sup>[^580] Überprüfung der Fingerabdrücke und Gesichtsbilder von Eurodac
 
 <sup>1</sup> Eine Expertin oder ein Experte nimmt eine Überprüfung der Fingerabdrücke vor, wenn die automatische Eurodac-Abfrage einen Treffer ergeben hat und dies für die Bestätigung des Treffers erforderlich ist.
 
@@ -2782,21 +2783,21 @@ Im Sinne von Absatz 1 gelten die nachstehenden Straftaten als:
 
 <sup>4</sup> Bestreitet die betroffene Person ein Ergebnis, das nicht durch eine Expertin oder einen Experten überprüft wurde, und liegen begründete Zweifel an der Richtigkeit der Datenerfassung oder an der Übereinstimmung der Daten vor, so ordnet das SEM eine solche Überprüfung an. Die von Eurodac gelieferten Fingerabdrücke und Gesichtsbilder können zu diesem Zweck während höchstens zwei Monaten im AFIS gespeichert werden.
 
-## 7. Abschnitt:[^579] Personendossier- und Dokumentationssystem
+## 7. Abschnitt:[^581] Personendossier- und Dokumentationssystem
 
 ###### Art. 109m
 
 Das SEM betreibt in Zusammenarbeit mit dem Bundesverwaltungsgericht und den zuständigen Behörden der Kantone ein automatisiertes Personendossier- und Dokumentationssystem.
 
-# 14b. Kapitel: Interoperabilität zwischen den Schengen/Dublin-Informationssystemen[^580]
+# 14b. Kapitel: Interoperabilität zwischen den Schengen/Dublin-Informationssystemen[^582]
 
-## 1. Abschnitt: Gemeinsamer Dienst für den Abgleich biometrischer Daten (sBMS)[^581]
+## 1. Abschnitt: Gemeinsamer Dienst für den Abgleich biometrischer Daten (sBMS)[^583]
 
-###### Art. 110[^582]
+###### Art. 110[^584]
 
 <sup>1</sup>
 
-Der gemeinsame Dienst für den Abgleich biometrischer Daten (sBMS) nach den Verordnungen (EU) 2019/817[^583] und (EU) 2019/818[^584] enthält die biometrischen Merkmalsdaten, die aus den biometrischen Daten der folgenden Schengen/Dublin-Informationssysteme generiert wurden:[^585]
+Der gemeinsame Dienst für den Abgleich biometrischer Daten (sBMS) nach den Verordnungen (EU) 2019/817[^585] und (EU) 2019/818[^586] enthält die biometrischen Merkmalsdaten, die aus den biometrischen Daten der folgenden Schengen/Dublin-Informationssysteme generiert wurden:[^587]
 
 - a. EES;
 - b. C-VIS;
@@ -2807,15 +2808,15 @@ Der gemeinsame Dienst für den Abgleich biometrischer Daten (sBMS) nach den Vero
 
 <sup>3</sup> Er ermöglicht die systemübergreifende Abfrage der Schengen/Dublin-Informationssysteme nach Absatz 1 anhand biometrischer Daten.
 
-<sup>4</sup> Ergibt der Abgleich der biometrischen Daten der Systeme nach Absatz 1 einen Treffer, so kann die bei fedpol für die Bearbeitung von biometrischen Daten zuständige Dienststelle diesen zur Bestätigung dessen Richtigkeit manuell überprüfen.[^586]
+<sup>4</sup> Ergibt der Abgleich der biometrischen Daten der Systeme nach Absatz 1 einen Treffer, so kann die bei fedpol für die Bearbeitung von biometrischen Daten zuständige Dienststelle diesen zur Bestätigung dessen Richtigkeit manuell überprüfen.[^588]
 
-## 2. Abschnitt:[^587] Gemeinsamer Speicher für Identitätsdaten (CIR)
+## 2. Abschnitt:[^589] Gemeinsamer Speicher für Identitätsdaten (CIR)
 
 ###### Art. 110a Inhalt des Gemeinsamen Speichers für Identitätsdaten
 
 <sup>1</sup>
 
-Der gemeinsame Speicher für Identitätsdaten (CIR) nach den Verordnungen (EU) 2019/817[^588] und (EU) 2019/818[^589] enthält die Identitätsdaten, die Daten zu den Reisedokumenten und die biometrischen Daten der Drittstaatsangehörigen, die in den folgenden Schengen/Dublin-Informationssystemen erfasst sind:
+Der gemeinsame Speicher für Identitätsdaten (CIR) nach den Verordnungen (EU) 2019/817[^590] und (EU) 2019/818[^591] enthält die Identitätsdaten, die Daten zu den Reisedokumenten und die biometrischen Daten der Drittstaatsangehörigen, die in den folgenden Schengen/Dublin-Informationssystemen erfasst sind:
 
 - a. EES;
 - b. ETIAS;
@@ -2830,7 +2831,7 @@ Der gemeinsame Speicher für Identitätsdaten (CIR) nach den Verordnungen (EU) 2
 
 Abfragen des CIR können durchgeführt werden zur Identifikation von:
 
-- a. Drittstaatsangehörigen, wenn die Bedingungen nach Artikel 20 Absatz 1 der Verordnungen (EU) 2019/817[^590] und (EU) 2019/818[^591] erfüllt sind;
+- a. Drittstaatsangehörigen, wenn die Bedingungen nach Artikel 20 Absatz 1 der Verordnungen (EU) 2019/817[^592] und (EU) 2019/818[^593] erfüllt sind;
 - b. unbekannten Personen im Fall von Unfällen, Naturkatastrophen und Gewalttaten.
 
 <sup>2</sup> Abfragen nach Absatz 1 Buchstabe a sind nur zulässig zur Verhütung und Bekämpfung illegaler Einwanderung, zum Schutz der öffentlichen Sicherheit und Ordnung sowie zur Wahrung der inneren Sicherheit.
@@ -2847,9 +2848,9 @@ Die folgenden Behörden können Abfragen durchführen:
 
 <sup>5</sup> Für Personen nach Absatz 1 Buchstabe b erfolgt die Abfrage anhand biometrischer Daten.
 
-###### Art. 110b<sup>bis</sup>[^592] Abfrage des CIR zur Identifizierung im Rahmen der Überprüfung
+###### Art. 110b<sup>bis</sup>[^594] Abfrage des CIR zur Identifizierung im Rahmen der Überprüfung
 
-<sup>1</sup> Der CIR darf im Rahmen der Überprüfung ausschliesslich zur Feststellung der Identität einer Person gemäss Artikel 14 der Verordnung (EU) 2024/1356[^593] abgefragt werden; die Abfrage muss in Anwesenheit der betroffenen Person begonnen werden.
+<sup>1</sup> Der CIR darf im Rahmen der Überprüfung ausschliesslich zur Feststellung der Identität einer Person gemäss Artikel 14 der Verordnung (EU) 2024/1356[^595] abgefragt werden; die Abfrage muss in Anwesenheit der betroffenen Person begonnen werden.
 
 <sup>2</sup>
 
@@ -2857,10 +2858,10 @@ Die folgenden Behörden können Abfragen durchführen:
 
 - a. das Grenzwachtkorps und die kantonalen Polizeibehörden, zur Überprüfung nach Artikel 9*b*, wenn Drittstaatsangehörige illegal die Schengen-Aussengrenze ausserhalb der vorgeschriebenen Grenzübergangsstelle überschreiten und dabei aufgegriffen werden;
 - b. die kantonalen und kommunalen Polizeibehörden und die zuständigen kantonalen Migrationsbehörden sowie das Grenzwachtkorps, soweit es für die Personenkontrolle zuständig ist, zur Überprüfung nach Artikel 9*c*, wenn Drittstaatsangehörige illegal die Schengen-Aussengrenze ausserhalb der vorgeschriebenen Grenzübergangsstelle überschritten haben und im Hoheitsgebiet aufgegriffen worden sind;
-- c. die zuständigen kantonalen Polizeibehörden sowie das Grenzwachtkorps, soweit es für die Grenzkontrollen zuständig ist, zur Überprüfung am Flughafen nach Artikel 21*a* AsylG[^594];
+- c. die zuständigen kantonalen Polizeibehörden sowie das Grenzwachtkorps, soweit es für die Grenzkontrollen zuständig ist, zur Überprüfung am Flughafen nach Artikel 21*a* AsylG[^596];
 - d. das SEM, zur Überprüfung in den Zentren des Bundes nach Artikel 26 Absatz 1<sup>bis</sup> AsylG.
 
-<sup>3</sup> Ergibt eine Abfrage, dass Daten über die betroffene Person im CIR gespeichert sind, so hat die zuständige Behörde Zugang zur Abfrage der in den Artikeln 18 Absatz 1 der Verordnungen (EU) 2019/817[^595] und (EU) 2019/818[^596] genannten Personendaten.
+<sup>3</sup> Ergibt eine Abfrage, dass Daten über die betroffene Person im CIR gespeichert sind, so hat die zuständige Behörde Zugang zur Abfrage der in den Artikeln 18 Absatz 1 der Verordnungen (EU) 2019/817[^597] und (EU) 2019/818[^598] genannten Personendaten.
 
 ###### Art. 110c Abfrage des CIR zwecks Aufdeckung von Mehrfachidentitäten
 
@@ -2869,16 +2870,16 @@ Die folgenden Behörden können Abfragen durchführen:
 Die folgenden Behörden können zur Aufdeckung von Mehrfachidentitäten von Drittstaatsangehörigen die im CIR gespeicherten Daten und Verweise abfragen:
 
 - a. das SIRENE-Büro: wenn eine Verknüpfung mit einer Ausschreibung im SIS vorliegt;
-- b. das BAZG und die kantonalen Polizeibehörden im Rahmen ihrer Kontrollaufgaben an der Schengen-Aussengrenze: wenn eine Verknüpfung mit einem persönlichen EES-Dossier, das die Personendaten nach den Artikeln 16–18 der Verordnung (EU) 2017/2226[^597] enthält, vorliegt;
+- b. das BAZG und die kantonalen Polizeibehörden im Rahmen ihrer Kontrollaufgaben an der Schengen-Aussengrenze: wenn eine Verknüpfung mit einem persönlichen EES-Dossier, das die Personendaten nach den Artikeln 16–18 der Verordnung (EU) 2017/2226[^599] enthält, vorliegt;
 - c. das SEM, die schweizerischen Vertretungen im Ausland und die Missionen, die für die Visa zuständigen kantonalen Migrationsbehörden und die Gemeindebehörden, auf welche die Kantone diese Kompetenzen übertragen haben, das Staatssekretariat und die Politische Direktion des EDA sowie das BAZG und die Grenzposten der kantonalen Polizeibehörden: wenn eine Verknüpfung mit einem persönlichen Dossier im C‑VIS vorliegt;
-- d. das SEM im Rahmen der Erfüllung seiner Aufgaben als nationale ETIAS-Stelle: wenn eine Verknüpfung mit einem persönlichen ETIAS-Gesuchsdatensatz vorliegt, der die Daten nach Artikel 19 Absatz 3 der Verordnung (EU) 2018/1240[^598] enthält;
-- e.[^599] das SEM, die kantonalen Migrations- und Polizeibehörden sowie das Grenzwachtkorps im Rahmen ihrer Aufgaben im Asyl- und Ausländerbereich in Zusammenhang mit dem Zugang zu den Eurodac-Daten: wenn eine Verknüpfung mit einem persönlichen Eurodac-Datensatz nach der Verordnung (EU) 2024/1358[^600] vorliegt.
+- d. das SEM im Rahmen der Erfüllung seiner Aufgaben als nationale ETIAS-Stelle: wenn eine Verknüpfung mit einem persönlichen ETIAS-Gesuchsdatensatz vorliegt, der die Daten nach Artikel 19 Absatz 3 der Verordnung (EU) 2018/1240[^600] enthält;
+- e.[^601] das SEM, die kantonalen Migrations- und Polizeibehörden sowie das Grenzwachtkorps im Rahmen ihrer Aufgaben im Asyl- und Ausländerbereich in Zusammenhang mit dem Zugang zu den Eurodac-Daten: wenn eine Verknüpfung mit einem persönlichen Eurodac-Datensatz nach der Verordnung (EU) 2024/1358[^602] vorliegt.
 
-<sup>2</sup> Besteht im CIR eine Verknüpfung zwischen Daten aus mehreren Informationssystemen, die auf einen Identitätsbetrug hinweist, so können die Behörden nach Absatz 1 die im CIR gespeicherten Daten und Verweise abfragen, soweit sie auf das EES, das ETIAS, das C-VIS, Eurodac oder das SIS Zugriff nach diesem Gesetz oder nach dem Bundesgesetz vom 13. Juni 2008[^601] über die polizeilichen Informationssysteme des Bundes haben.
+<sup>2</sup> Besteht im CIR eine Verknüpfung zwischen Daten aus mehreren Informationssystemen, die auf einen Identitätsbetrug hinweist, so können die Behörden nach Absatz 1 die im CIR gespeicherten Daten und Verweise abfragen, soweit sie auf das EES, das ETIAS, das C-VIS, Eurodac oder das SIS Zugriff nach diesem Gesetz oder nach dem Bundesgesetz vom 13. Juni 2008[^603] über die polizeilichen Informationssysteme des Bundes haben.
 
 ###### Art. 110d Abfrage des CIR zwecks Verhütung, Aufdeckung oder Ermittlung terroristischer oder sonstiger schwerer Straftaten
 
-<sup>1</sup> Abfragen des CIR können im Einzelfall durchgeführt werden zur Verhütung, Aufdeckung oder Ermittlung terroristischer oder sonstiger schwerer Straftaten, wenn die Bedingungen nach Artikel 22 Absatz 1 der Verordnungen (EU) 2019/817[^602] und (EU) 2019/818[^603] erfüllt sind.
+<sup>1</sup> Abfragen des CIR können im Einzelfall durchgeführt werden zur Verhütung, Aufdeckung oder Ermittlung terroristischer oder sonstiger schwerer Straftaten, wenn die Bedingungen nach Artikel 22 Absatz 1 der Verordnungen (EU) 2019/817[^604] und (EU) 2019/818[^605] erfüllt sind.
 
 <sup>2</sup>
 
@@ -2888,17 +2889,17 @@ Die folgenden Behörden können solche Abfragen durchführen:
 - b. der NDB;
 - c. die Bundesanwaltschaft;
 - d. die kantonalen Polizei- und Strafverfolgungsbehörden und die Polizeibehörden der Städte Zürich, Winterthur, Lausanne, Chiasso und Lugano.
-- e.[^604] die für die Strafverfolgung eingesetzten Mitarbeiterinnen und Mitarbeiter des BAZG.
+- e.[^606] die für die Strafverfolgung eingesetzten Mitarbeiterinnen und Mitarbeiter des BAZG.
 
 <sup>3</sup> Ergibt die Abfrage, dass im CIR Daten gespeichert sind, so wird als Ergebnis der Verweis auf das betreffende Schengen/Dublin-Informationssystem angezeigt.
 
 <sup>4</sup> Um die Daten aus diesem Informationssystem zu erhalten, müssen die Behörden nach Absatz 1 diese Daten bei der Einsatzzentrale von fedpol beantragen. Anwendbar sind die Voraussetzungen und Verfahren, die für das jeweilige Informationssystem gelten.
 
-## 3. Abschnitt:[^605] Europäisches Suchportal (ESP)
+## 3. Abschnitt:[^607] Europäisches Suchportal (ESP)
 
 ###### Art. 110e
 
-<sup>1</sup> Das Europäische Suchportal (ESP) nach den Verordnungen (EU) 2019/817[^606] und (EU) 2019/818[^607] ermöglicht die systemübergreifende Abfrage des EES, des ETIAS, des C‑VIS, von Eurodac, des SIS, der Datenbanken Stolen and Lost Travel Documents (ASF-SLTD) und Travel Documents Associated with Notices (TDAWN) von Interpol, von Europol-Daten sowie des CIR.
+<sup>1</sup> Das Europäische Suchportal (ESP) nach den Verordnungen (EU) 2019/817[^608] und (EU) 2019/818[^609] ermöglicht die systemübergreifende Abfrage des EES, des ETIAS, des C‑VIS, von Eurodac, des SIS, der Datenbanken Stolen and Lost Travel Documents (ASF-SLTD) und Travel Documents Associated with Notices (TDAWN) von Interpol, von Europol-Daten sowie des CIR.
 
 <sup>2</sup> Die Behörden, die auf mindestens eines der Informationssysteme nach Absatz 1 zugriffsberechtigt sind, dürfen im Abrufverfahren auf das ESP zugreifen.
 
@@ -2906,11 +2907,11 @@ Die folgenden Behörden können solche Abfragen durchführen:
 
 <sup>4</sup> Den Behörden werden nur die Daten aus denjenigen Informationssystemen nach Absatz 1 angezeigt, auf die sie zugriffsberechtigt sind, sowie die Art der Verknüpfung zwischen den Daten nach den Artikeln 30–33 der Verordnungen (EU) 2019/817 und (EU) 2019/818.
 
-## 4. Abschnitt:[^608] Detektor für Mehrfachidentitäten (MID)
+## 4. Abschnitt:[^610] Detektor für Mehrfachidentitäten (MID)
 
 ###### Art. 110f Inhalt des Detektors für Mehrfachidentitäten
 
-<sup>1</sup> Der Detektor für Mehrfachidentitäten (MID) nach den Verordnungen (EU) 2019/817[^609] und (EU) 2019/818[^610] dient der Identitätsprüfung und der Bekämpfung des Identitätsbetrugs.
+<sup>1</sup> Der Detektor für Mehrfachidentitäten (MID) nach den Verordnungen (EU) 2019/817[^611] und (EU) 2019/818[^612] dient der Identitätsprüfung und der Bekämpfung des Identitätsbetrugs.
 
 <sup>2</sup> Werden Daten im EES, ETIAS, C-VIS, SIS oder in Eurodac erfasst oder aktualisiert, so wird automatisiert eine Prüfung auf Mehrfachidentitäten im CIR und im SIS ausgelöst.
 
@@ -2929,33 +2930,33 @@ Bei dieser Prüfung werden die folgenden Daten mit den bereits vorhandenen Daten
 
 <sup>2</sup> Zuständig für die manuelle Verifizierung der verschiedenen Identitäten ist diejenige Behörde, die nach Artikel 110*f* Absatz 2 Daten in den Schengen/Dublin-Informationssystemen erfasst oder aktualisiert. Bei Verknüpfungen mit Ausschreibungen im SIS im Polizeibereich ist das SIRENE-Büro zuständig.
 
-<sup>3</sup> Die manuelle Verifizierung der verschiedenen Identitäten erfolgt nach Artikel 29 der Verordnungen (EU) 2019/817[^611] und (EU) 2019/818[^612].
+<sup>3</sup> Die manuelle Verifizierung der verschiedenen Identitäten erfolgt nach Artikel 29 der Verordnungen (EU) 2019/817[^613] und (EU) 2019/818[^614].
 
 <sup>4</sup> Wird im Rahmen der manuellen Verifizierung festgestellt, dass eine illegale Mehrfachidentität vorliegt oder dass eine Person in mehreren Schengen/Dublin-Informationssystemen erfasst ist, so richtet sich das Verfahren nach Artikel 32 beziehungsweise 33 der Verordnungen (EU) 2019/817 und (EU) 2019/818.
 
-## 5. Abschnitt: Datenbekanntgabe und Verantwortung für die Datenbearbeitung[^613]
+## 5. Abschnitt: Datenbekanntgabe und Verantwortung für die Datenbearbeitung[^615]
 
-###### Art. 110h[^614] Bekanntgabe von Daten des sBMS, des CIR und des MID
+###### Art. 110h[^616] Bekanntgabe von Daten des sBMS, des CIR und des MID
 
-Die Bekanntgabe von Daten des sBMS, des CIR und des MID richtet sich nach Artikel 50 der Verordnungen (EU) 2019/817[^615] und (EU) 2019/818[^616].
+Die Bekanntgabe von Daten des sBMS, des CIR und des MID richtet sich nach Artikel 50 der Verordnungen (EU) 2019/817[^617] und (EU) 2019/818[^618].
 
-###### Art. 110i[^617] Verantwortung für die Datenbearbeitung im sBMS, im CIR und im MID
+###### Art. 110i[^619] Verantwortung für die Datenbearbeitung im sBMS, im CIR und im MID
 
-Die Verantwortung für die Bearbeitung der Daten im sBMS, im CIR und im MID richtet sich nach Artikel 40 der Verordnungen (EU) 2019/817[^618] und (EU) 2019/818[^619].
+Die Verantwortung für die Bearbeitung der Daten im sBMS, im CIR und im MID richtet sich nach Artikel 40 der Verordnungen (EU) 2019/817[^620] und (EU) 2019/818[^621].
 
-###### Art. 111[^620]
+###### Art. 111[^622]
 
-# 14c. Kapitel:[^621] Datenschutz im Rahmen der Schengen- und Dublin-Assoziierungsabkommen[^622]
+# 14c. Kapitel:[^623] Datenschutz im Rahmen der Schengen- und Dublin-Assoziierungsabkommen[^624]
 
-###### Art. 111a Datenbekanntgabe[^623]
+###### Art. 111a Datenbekanntgabe[^625]
 
-<sup>1</sup> Die Bekanntgabe von Personendaten an die zuständigen Behörden von Staaten, die durch eines der Schengen- und Dublin-Assoziierungsabkommen gebunden sind, wird der Bekanntgabe von Personendaten zwischen Bundesorganen gleichgestellt.[^624]
+<sup>1</sup> Die Bekanntgabe von Personendaten an die zuständigen Behörden von Staaten, die durch eines der Schengen- und Dublin-Assoziierungsabkommen gebunden sind, wird der Bekanntgabe von Personendaten zwischen Bundesorganen gleichgestellt.[^626]
 
-<sup>2</sup> Das SEM übermittelt der für die Überwachung der Schengen-Aussengrenzen zuständigen Europäischen Agentur Personendaten nach Artikel 105 Absatz 2, sofern diese die Daten zur Erfüllung der Aufgaben nach Artikel 87 Absatz 1 Buchstabe b der Verordnung (EU) 2019/1896[^625] benötigt. Diese Bekanntgabe wird der Bekanntgabe von Personendaten zwischen Bundesorganen gleichgestellt.[^626]
+<sup>2</sup> Das SEM übermittelt der für die Überwachung der Schengen-Aussengrenzen zuständigen Europäischen Agentur Personendaten nach Artikel 105 Absatz 2, sofern diese die Daten zur Erfüllung der Aufgaben nach Artikel 87 Absatz 1 Buchstabe b der Verordnung (EU) 2019/1896[^627] benötigt. Diese Bekanntgabe wird der Bekanntgabe von Personendaten zwischen Bundesorganen gleichgestellt.[^628]
 
-<sup>3</sup> Der Informationsaustausch zwischen dem SEM und den zuständigen Behörden anderer Dublin-Staaten im Rahmen des Dublin-Assoziierungsabkommens erfolgt über das elektronische Kommunikationsnetz der EU zum Dublin-Verfahren.[^627]
+<sup>3</sup> Der Informationsaustausch zwischen dem SEM und den zuständigen Behörden anderer Dublin-Staaten im Rahmen des Dublin-Assoziierungsabkommens erfolgt über das elektronische Kommunikationsnetz der EU zum Dublin-Verfahren.[^629]
 
-###### Art. 111a<sup>bis</sup>[^628] Austausch von Informationen über den Gesundheitszustand einer Person vor ihrer Überstellung in den zuständigen Dublin-Staat
+###### Art. 111a<sup>bis</sup>[^630] Austausch von Informationen über den Gesundheitszustand einer Person vor ihrer Überstellung in den zuständigen Dublin-Staat
 
 <sup>1</sup>
 
@@ -2991,19 +2992,19 @@ In dieser Eigenschaft kann es mit Hilfe automatisierter Verfahren namentlich Dat
 
 <sup>3</sup> Die schweizerischen Auslandvertretungen können mit ihren Partnern aus den Staaten, die durch eines der Schengen-Assoziierungsabkommen gebunden sind, die für die konsularische Zusammenarbeit vor Ort notwendigen Daten austauschen, namentlich Informationen über die Verwendung gefälschter oder verfälschter Dokumente und über Schleppernetze sowie Daten der in Absatz 2 erwähnten Kategorien.
 
-<sup>4</sup> Der Bundesrat kann die in Absatz 2 erwähnten Kategorien von Personendaten an die neuesten Entwicklungen des Schengen-Besitzstands anpassen. Er konsultiert dazu den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB)[^629].
+<sup>4</sup> Der Bundesrat kann die in Absatz 2 erwähnten Kategorien von Personendaten an die neuesten Entwicklungen des Schengen-Besitzstands anpassen. Er konsultiert dazu den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB)[^631].
 
 ###### Art. 111c Datenaustausch
 
-<sup>1</sup> Die für die Grenzkontrollen zuständigen Behörden und die Transportunternehmen können die im Rahmen der Sorgfaltspflicht nach Artikel 92 und der Betreuungspflicht nach Artikel 93 notwendigen Personendaten austauschen.[^630]
+<sup>1</sup> Die für die Grenzkontrollen zuständigen Behörden und die Transportunternehmen können die im Rahmen der Sorgfaltspflicht nach Artikel 92 und der Betreuungspflicht nach Artikel 93 notwendigen Personendaten austauschen.[^632]
 
 <sup>2</sup> Zu diesem Zweck können sie namentlich die Personendaten nach Artikel 111*b* Absatz 2 Buchstaben b–d bekannt geben und abrufen.
 
-<sup>3</sup> Die Artikel 109*l*<sup>bis</sup>, 111*a* und 111*d* gelten sinngemäss.[^631]
+<sup>3</sup> Die Artikel 109*l*<sup>bis</sup>, 111*a* und 111*d* gelten sinngemäss.[^633]
 
 ###### Art. 111d Datenbekanntgabe an Drittstaaten
 
-<sup>1</sup> An Drittstaaten dürfen Personendaten nur bekannt gegeben werden, wenn sie ein angemessenes Datenschutzniveau nach Artikel 16 Absatz 1 DSG[^632] gewährleisten.[^633]
+<sup>1</sup> An Drittstaaten dürfen Personendaten nur bekannt gegeben werden, wenn sie ein angemessenes Datenschutzniveau nach Artikel 16 Absatz 1 DSG[^634] gewährleisten.[^635]
 
 <sup>2</sup>
 
@@ -3011,19 +3012,19 @@ Gewährleistet ein Drittstaat kein angemessenes Datenschutzniveau, so können ih
 
 - a. Die betroffene Person hat nach Artikel 6 Absatz 6 und gegebenenfalls Absatz 7 DSG eingewilligt.
 - b. Die Bekanntgabe ist notwendig, um das Leben oder die körperliche Unversehrtheit der betroffenen Person zu schützen, und es ist nicht möglich, innerhalb einer angemessenen Frist deren Einwilligung einzuholen.
-- c. Die Bekanntgabe ist notwendig zur Wahrung überwiegender öffentlicher Interessen oder zur Feststellung, Ausübung oder Durchsetzung von Rechtsansprüchen vor Gericht oder einer anderen zuständigen ausländischen Behörde.[^634]
+- c. Die Bekanntgabe ist notwendig zur Wahrung überwiegender öffentlicher Interessen oder zur Feststellung, Ausübung oder Durchsetzung von Rechtsansprüchen vor Gericht oder einer anderen zuständigen ausländischen Behörde.[^636]
 
 <sup>3</sup> Neben den in Absatz 2 genannten Fällen können Personendaten auch bekannt gegeben werden, wenn im Einzelfall hinreichende Garantien einen angemessenen Schutz der betroffenen Person gewährleisten.
 
 <sup>4</sup> Der Bundesrat bestimmt den Umfang der zu erbringenden Garantien und die Modalitäten der Garantieerbringung.
 
-<sup>5</sup> …[^635]
+<sup>5</sup> …[^637]
 
-###### Art. 111e[^636]
+###### Art. 111e[^638]
 
-###### Art. 111f[^637]
+###### Art. 111f[^639]
 
-###### Art. 111g[^638] Aufsicht über die Datenbearbeitung im Rahmen der Zusammenarbeit von Schengen
+###### Art. 111g[^640] Aufsicht über die Datenbearbeitung im Rahmen der Zusammenarbeit von Schengen
 
 <sup>1</sup> Die kantonalen Datenschutzbehörden und der EDÖB arbeiten im Rahmen ihrer jeweiligen Zuständigkeiten zusammen.
 
@@ -3031,25 +3032,25 @@ Gewährleistet ein Drittstaat kein angemessenes Datenschutzniveau, so können ih
 
 <sup>3</sup> Er arbeitet bei der Wahrnehmung seiner Aufgaben mit dem Europäischen Datenschutzbeauftragten zusammen; für diesen ist er nationale Aufsichtsbehörde.
 
-###### Art. 111h[^639]
+###### Art. 111h[^641]
 
-###### Art. 111i[^640]
+###### Art. 111i[^642]
 
-###### Art. 111j[^641]
+###### Art. 111j[^643]
 
 # 15. Kapitel: Rechtsschutz
 
-###### Art. 112 …[^642]
+###### Art. 112 …[^644]
 
 <sup>1</sup> Das Verfahren der Bundesbehörden richtet sich nach den allgemeinen Bestimmungen der Bundesrechtspflege.
 
 <sup>2</sup> Die Bestimmungen über den Fristenstillstand finden in den Verfahren nach den Artikeln 65 und 76 Absatz 1 Buchstabe b Ziffer 5 keine Anwendung.
 
-###### Art. 113 und 114[^643]
+###### Art. 113 und 114[^645]
 
 # 16. Kapitel: Strafbestimmungen und administrative Sanktionen
 
-## 1. Abschnitt: Strafbestimmungen[^644]
+## 1. Abschnitt: Strafbestimmungen[^646]
 
 ###### Art. 115 Rechtswidrige Ein- oder Ausreise, rechtswidriger Aufenthalt und Erwerbstätigkeit ohne Bewilligung
 
@@ -3062,15 +3063,15 @@ Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer:
 - c. eine nicht bewilligte Erwerbstätigkeit ausübt;
 - d. nicht über eine vorgeschriebene Grenzübergangsstelle ein- oder ausreist (Art. 7).
 
-<sup>2</sup> Die gleiche Strafdrohung gilt, wenn die Ausländerin oder der Ausländer nach der Ausreise aus der Schweiz oder aus den internationalen Transitzonen der Flughäfen in das Hoheitsgebiet eines anderen Staates unter Verletzung der dort geltenden Einreisebestimmungen einreist oder dazu Vorbereitungen trifft.[^645]
+<sup>2</sup> Die gleiche Strafdrohung gilt, wenn die Ausländerin oder der Ausländer nach der Ausreise aus der Schweiz oder aus den internationalen Transitzonen der Flughäfen in das Hoheitsgebiet eines anderen Staates unter Verletzung der dort geltenden Einreisebestimmungen einreist oder dazu Vorbereitungen trifft.[^647]
 
 <sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse.
 
-<sup>4</sup> Ist ein Weg- oder Ausweisungsverfahren hängig, so wird ein Strafverfahren, das einzig aufgrund einer Straftat nach Absatz 1 Buchstaben a, b oder d eingeleitet wurde, bis zum rechtskräftigen Abschluss des Weg- oder Ausweisungsverfahrens sistiert. Ist ein Weg- oder Ausweisungsverfahren vorgesehen, so kann das Strafverfahren sistiert werden.[^646]
+<sup>4</sup> Ist ein Weg- oder Ausweisungsverfahren hängig, so wird ein Strafverfahren, das einzig aufgrund einer Straftat nach Absatz 1 Buchstaben a, b oder d eingeleitet wurde, bis zum rechtskräftigen Abschluss des Weg- oder Ausweisungsverfahrens sistiert. Ist ein Weg- oder Ausweisungsverfahren vorgesehen, so kann das Strafverfahren sistiert werden.[^648]
 
-<sup>5</sup> Steht aufgrund einer Straftat nach Absatz 1 Buchstaben a, b oder d eine Strafe in Aussicht, deren Verhängung oder Vollzug dem unmittelbar bevorstehenden Vollzug einer rechtskräftigen Weg- oder Ausweisung entgegensteht, so sieht die zuständige Behörde von der Strafverfolgung, der Überweisung an das Gericht oder der Bestrafung ab.[^647]
+<sup>5</sup> Steht aufgrund einer Straftat nach Absatz 1 Buchstaben a, b oder d eine Strafe in Aussicht, deren Verhängung oder Vollzug dem unmittelbar bevorstehenden Vollzug einer rechtskräftigen Weg- oder Ausweisung entgegensteht, so sieht die zuständige Behörde von der Strafverfolgung, der Überweisung an das Gericht oder der Bestrafung ab.[^649]
 
-<sup>6</sup> Die Absätze 4 und 5 gelten nicht, wenn die betroffene Person unter Missachtung eines Einreiseverbots erneut in die Schweiz eingereist ist oder wenn eine Weg- oder Ausweisung aufgrund ihres Verhaltens nicht vollzogen werden konnte.[^648]
+<sup>6</sup> Die Absätze 4 und 5 gelten nicht, wenn die betroffene Person unter Missachtung eines Einreiseverbots erneut in die Schweiz eingereist ist oder wenn eine Weg- oder Ausweisung aufgrund ihres Verhaltens nicht vollzogen werden konnte.[^650]
 
 ###### Art. 116 Förderung der rechtswidrigen Ein- und Ausreise sowie des rechtswidrigen Aufenthalts
 
@@ -3079,28 +3080,28 @@ Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer:
 Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer:
 
 - a. im In- oder Ausland einer Ausländerin oder einem Ausländer die rechtswidrige Ein- oder Ausreise oder den rechtswidrigen Aufenthalt in der Schweiz erleichtert oder vorbereiten hilft;
-- a<sup>bis</sup>.[^649] vom Inland aus einer Ausländerin oder einem Ausländer die rechtswidrige Ein-, Durch- oder Ausreise oder den rechtswidrigen Aufenthalt in einem Schengen-Staat erleichtert oder vorbereiten hilft;
+- a<sup>bis</sup>.[^651] vom Inland aus einer Ausländerin oder einem Ausländer die rechtswidrige Ein-, Durch- oder Ausreise oder den rechtswidrigen Aufenthalt in einem Schengen-Staat erleichtert oder vorbereiten hilft;
 - b. Ausländerinnen oder Ausländern eine Erwerbstätigkeit in der Schweiz ohne die dazu erforderliche Bewilligung verschafft;
-- c.[^650] einer Ausländerin oder einem Ausländer nach der Ausreise aus der Schweiz oder aus den internationalen Transitzonen der Flughäfen die Einreise in das Hoheitsgebiet eines anderen Staates unter Verletzung der dort geltenden Einreisebestimmungen erleichtert oder vorbereiten hilft.
+- c.[^652] einer Ausländerin oder einem Ausländer nach der Ausreise aus der Schweiz oder aus den internationalen Transitzonen der Flughäfen die Einreise in das Hoheitsgebiet eines anderen Staates unter Verletzung der dort geltenden Einreisebestimmungen erleichtert oder vorbereiten hilft.
 
-<sup>2</sup> …[^651]
+<sup>2</sup> …[^653]
 
 <sup>3</sup>
 
-Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe, wenn die Täterin oder der Täter:[^652]
+Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe, wenn die Täterin oder der Täter:[^654]
 
 - a. mit der Absicht handelt, sich oder einen andern unrechtmässig zu bereichern; oder
 - b. für eine Vereinigung oder Gruppe handelt, die sich zur fortgesetzten Begehung dieser Tat zusammengefunden hat.
 
 ###### Art. 117 Beschäftigung von Ausländerinnen und Ausländern ohne Bewilligung
 
-<sup>1</sup> Wer als Arbeitgeberin oder Arbeitgeber vorsätzlich Ausländerinnen und Ausländer beschäftigt, die in der Schweiz nicht zur Ausübung einer Erwerbstätigkeit berechtigt sind, oder wer eine grenzüberschreitende Dienstleistung in der Schweiz in Anspruch nimmt, für welche der Dienstleistungserbringer keine Bewilligung besitzt, wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In schweren Fällen ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe. …[^653]
+<sup>1</sup> Wer als Arbeitgeberin oder Arbeitgeber vorsätzlich Ausländerinnen und Ausländer beschäftigt, die in der Schweiz nicht zur Ausübung einer Erwerbstätigkeit berechtigt sind, oder wer eine grenzüberschreitende Dienstleistung in der Schweiz in Anspruch nimmt, für welche der Dienstleistungserbringer keine Bewilligung besitzt, wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In schweren Fällen ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe. …[^655]
 
-<sup>2</sup> Wer nach Absatz 1 rechtskräftig verurteilt wurde und innert fünf Jahren erneut Straftaten nach Absatz 1 begeht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. …[^654]
+<sup>2</sup> Wer nach Absatz 1 rechtskräftig verurteilt wurde und innert fünf Jahren erneut Straftaten nach Absatz 1 begeht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft. …[^656]
 
-<sup>3</sup> Wird die Tat fahrlässig begangen, beträgt die Strafe Busse bis zu 20 000 Franken.[^655]
+<sup>3</sup> Wird die Tat fahrlässig begangen, beträgt die Strafe Busse bis zu 20 000 Franken.[^657]
 
-###### Art. 117a[^656] Verletzung der Pflichten bei der Stellenmeldung
+###### Art. 117a[^658] Verletzung der Pflichten bei der Stellenmeldung
 
 <sup>1</sup> Wer die Stellenmeldepflicht (Art. 21*a* Abs. 3) oder die Pflicht zur Durchführung eines Bewerbungsgesprächs oder einer Eignungsabklärung (Art. 21*a*Abs. 4) vorsätzlich verletzt, wird mit Busse bis zu 40 000 Franken bestraft.
 
@@ -3114,7 +3115,7 @@ Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe, wenn die Tä
 
 <sup>3</sup>
 
-Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe, wenn die Täterin oder der Täter:[^657]
+Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe, wenn die Täterin oder der Täter:[^659]
 
 - a. mit der Absicht handelt, sich oder einen andern unrechtmässig zu bereichern; oder
 - b. für eine Vereinigung oder Gruppe handelt, die sich zur fortgesetzten Begehung dieser Tat zusammengefunden hat.
@@ -3141,14 +3142,14 @@ Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
 - c. ohne erforderliche Bewilligung den Wohnort in einen anderen Kanton verlegt (Art. 37);
 - d. mit der Bewilligung verbundene Bedingungen nicht einhält (Art. 32, 33 und 35);
 - e. der Mitwirkungspflicht bei der Beschaffung der Ausweispapiere (Art. 90 Bst. c) nicht nachkommt;
-- f.[^658] die Meldepflicht nach Artikel 85*a* Absätze 2 und 3<sup>bis</sup> verletzt oder mit der Meldung verbundene Bedingungen nicht einhält (Art. 85*a* Abs. 2–3<sup>bis</sup>);
-- g.[^659] sich der Kontrolle durch ein Kontrollorgan nach Artikel 85*a*Absatz 4 widersetzt oder diese Kontrolle verunmöglicht.
+- f.[^660] die Meldepflicht nach Artikel 85*a* Absätze 2 und 3<sup>bis</sup> verletzt oder mit der Meldung verbundene Bedingungen nicht einhält (Art. 85*a* Abs. 2–3<sup>bis</sup>);
+- g.[^661] sich der Kontrolle durch ein Kontrollorgan nach Artikel 85*a*Absatz 4 widersetzt oder diese Kontrolle verunmöglicht.
 
 <sup>2</sup> Bei Widerhandlungen gegen die Ausführungsbestimmungen zu diesem Gesetz kann der Bundesrat Bussen bis zu 5000 Franken vorsehen.
 
-###### Art. 120a–120c[^660]
+###### Art. 120a–120c[^662]
 
-###### Art. 120d[^661] Zweckwidriges Bearbeiten von Personendaten in Informationssystemen
+###### Art. 120d[^663] Zweckwidriges Bearbeiten von Personendaten in Informationssystemen
 
 Mit Busse wird bestraft, wer vorsätzlich als Mitarbeiterin oder Mitarbeiter einer für die Datenbearbeitung zuständigen Behörde Personendaten:
 
@@ -3157,17 +3158,17 @@ Mit Busse wird bestraft, wer vorsätzlich als Mitarbeiterin oder Mitarbeiter ein
 - c. des ETIAS für andere als die in den Artikeln 108*e* und 108*f* vorgesehenen Zwecke bearbeitet;
 - d. des CIR für andere als die in den Artikeln 110*a*–110*d* vorgesehenen Zwecke bearbeitet;
 - e. des MID für andere als die in den Artikeln 110*f* und 110*g* vorgesehenen Zwecke bearbeitet;
-- f.[^662] von Eurodac für andere als die in den Artikeln 109*k*–109*l*<sup>quater</sup> dieses Gesetzes sowie in den Artikeln 102*a*<sup>bis</sup>–102*a*<sup>quater</sup> und 102*c* Absätze 5 und 6 AsylG vorgesehenen Zwecke bearbeitet.
+- f.[^664] von Eurodac für andere als die in den Artikeln 109*k*–109*l*<sup>quater</sup> dieses Gesetzes sowie in den Artikeln 102*a*<sup>bis</sup>–102*a*<sup>quater</sup> und 102*c* Absätze 5 und 6 AsylG vorgesehenen Zwecke bearbeitet.
 
-###### Art. 120e[^663] Strafverfolgung
+###### Art. 120e[^665] Strafverfolgung
 
 <sup>1</sup> Die Verfolgung und Beurteilung der Widerhandlungen nach den Artikeln 115–120 und 120*d* obliegt den Kantonen. Ist eine Widerhandlung in mehreren Kantonen begangen worden, so ist zur Verfolgung derjenige Kanton zuständig, der diese zuerst aufnimmt.
 
-<sup>2</sup> …[^664]
+<sup>2</sup> …[^666]
 
-## 2. Abschnitt: Administrative Sanktionen[^665]
+## 2. Abschnitt: Administrative Sanktionen[^667]
 
-###### Art. 121[^666] Sicherstellung und Einziehung von Dokumenten
+###### Art. 121[^668] Sicherstellung und Einziehung von Dokumenten
 
 <sup>1</sup> Verfälschte und gefälschte Reisedokumente und Identitätspapiere sowie echte Reisedokumente und Identitätspapiere, bei denen konkrete Hinweise für eine missbräuchliche Verwendung bestehen, können nach den Weisungen des SEM von Behörden und Amtsstellen eingezogen oder zur Weitergabe an die Berechtigte oder den Berechtigten sichergestellt werden.
 
@@ -3175,7 +3176,7 @@ Mit Busse wird bestraft, wer vorsätzlich als Mitarbeiterin oder Mitarbeiter ein
 
 <sup>3</sup> Als Identitätspapiere im Sinne von Absatz 1 gelten Identitätsausweise und weitere Dokumente, welche Hinweise auf die Identität einer ausländischen Person geben.
 
-###### Art. 122 Verstösse von Arbeitgebern[^667]
+###### Art. 122 Verstösse von Arbeitgebern[^669]
 
 <sup>1</sup> Hat ein Arbeitgeber wiederholt gegen Vorschriften dieses Gesetzes verstossen, so kann die zuständige Behörde dessen Gesuche um Zulassung ausländischer Arbeitnehmerinnen und Arbeitnehmer, die keinen Anspruch auf Erteilung einer Bewilligung haben, abweisen oder nur teilweise bewilligen.
 
@@ -3183,11 +3184,11 @@ Mit Busse wird bestraft, wer vorsätzlich als Mitarbeiterin oder Mitarbeiter ein
 
 <sup>3</sup> Der Arbeitgeber, der ausländische Arbeitnehmerinnen und Arbeitnehmer beschäftigt hat oder beschäftigen wollte, die nicht zur Ausübung einer Erwerbstätigkeit berechtigt sind, trägt die Kosten, die dem Gemeinwesen durch den Lebensunterhalt, bei Unfall und Krankheit und für die Rückreise der betreffenden Personen entstehen und nicht gedeckt sind.
 
-###### Art. 122a[^668] Sorgfaltspflichtverletzungen durch Luftverkehrsunternehmen
+###### Art. 122a[^670] Sorgfaltspflichtverletzungen durch Luftverkehrsunternehmen
 
-<sup>1</sup> Ein Luftverkehrsunternehmen, das seine Sorgfaltspflicht nach Artikel 92 Absatz 1 oder 1<sup>bis</sup> verletzt, wird mit 4000 Franken pro beförderte Person, die nicht über die erforderlichen Reisedokumente, ETIAS-Reisegenehmigungen, Visa oder Aufenthaltstitel verfügt oder einer Einreisebeschränkung unterliegt, die gemäss Artikel 65*a*angeordnet wurde oder gemäss einem Abkommen mit der Europäischen Union gilt, belastet. [^669] In schweren Fällen beträgt die Belastung 16 000 Franken pro Person. In leichten Fällen kann von der Eröffnung eines Verfahrens abgesehen werden.[^670]
+<sup>1</sup> Ein Luftverkehrsunternehmen, das seine Sorgfaltspflicht nach Artikel 92 Absatz 1 oder 1<sup>bis</sup> verletzt, wird mit 4000 Franken pro beförderte Person, die nicht über die erforderlichen Reisedokumente, ETIAS-Reisegenehmigungen, Visa oder Aufenthaltstitel verfügt oder einer Einreisebeschränkung unterliegt, die gemäss Artikel 65*a*angeordnet wurde oder gemäss einem Abkommen mit der Europäischen Union gilt, belastet. [^671] In schweren Fällen beträgt die Belastung 16 000 Franken pro Person. In leichten Fällen kann von der Eröffnung eines Verfahrens abgesehen werden.[^672]
 
-<sup>2</sup> Eine Verletzung der Sorgfaltspflicht wird vermutet, wenn das Luftverkehrsunternehmen Personen befördert, die nicht über die für die Einreise in den Schengen-Raum oder für die Durchreise durch die internationalen Transitzonen der Flughäfen erforderlichen Reisedokumente, ETIAS-Reisegenehmigungen, Visa oder Aufenthaltstitel verfügen und denen die Einreise verweigert wird.[^671]
+<sup>2</sup> Eine Verletzung der Sorgfaltspflicht wird vermutet, wenn das Luftverkehrsunternehmen Personen befördert, die nicht über die für die Einreise in den Schengen-Raum oder für die Durchreise durch die internationalen Transitzonen der Flughäfen erforderlichen Reisedokumente, ETIAS-Reisegenehmigungen, Visa oder Aufenthaltstitel verfügen und denen die Einreise verweigert wird.[^673]
 
 <sup>3</sup>
 
@@ -3198,17 +3199,17 @@ Keine Verletzung der Sorgfaltspflicht liegt vor, wenn:
   - 1. die Fälschung oder Verfälschung eines Reisedokuments, Visums oder Aufenthaltstitels nicht offensichtlich erkennbar war,
   - 2. nicht offensichtlich erkennbar war, dass ein Reisedokument, Visum oder Aufenthaltstitel nicht der beförderten Person zusteht,
   - 3. das Ermitteln der zulässigen Aufenthaltstage oder Einreisen aufgrund der Stempelung des Reisedokuments nicht ohne Weiteres möglich war,
-  - 4.[^672] es alle erforderlichen und zumutbaren organisatorischen Vorkehren getroffen hat, um zu verhindern, dass es Personen befördert, die nicht über die für die Einreise in den Schengen-Raum oder für die Durchreise durch die internationalen Transitzonen der Flughäfen erforderlichen Reisedokumente, ETIAS-Reisegenehmigungen, Visa und Aufenthaltstitel verfügen,
-  - 5.[^673] aufgrund einer Störung des ETIAS die Überprüfung, ob eine gültige ETIAS-Reisegenehmigung vorliegt, nicht möglich war;
+  - 4.[^674] es alle erforderlichen und zumutbaren organisatorischen Vorkehren getroffen hat, um zu verhindern, dass es Personen befördert, die nicht über die für die Einreise in den Schengen-Raum oder für die Durchreise durch die internationalen Transitzonen der Flughäfen erforderlichen Reisedokumente, ETIAS-Reisegenehmigungen, Visa und Aufenthaltstitel verfügen,
+  - 5.[^675] aufgrund einer Störung des ETIAS die Überprüfung, ob eine gültige ETIAS-Reisegenehmigung vorliegt, nicht möglich war;
 - b. das Luftverkehrsunternehmen glaubhaft macht, zur Beförderung einer Person genötigt worden zu sein.
 
 <sup>4</sup> Der Bundesrat kann Ausnahmen von der Belastung nach Absatz 1 vorsehen, insbesondere in Kriegssituationen oder bei Naturkatastrophen.
 
-###### Art. 122b[^674] Meldepflichtverletzungen durch Luftverkehrsunternehmen
+###### Art. 122b[^676] Meldepflichtverletzungen durch Luftverkehrsunternehmen
 
 <sup>1</sup> Ein Luftverkehrsunternehmen wird mit 4000 Franken pro Flug, für den es die Meldepflicht verletzt, belastet. In schweren Fällen beträgt die Belastung 12 000 Franken pro Flug. In leichten Fällen kann von der Eröffnung eines Verfahrens abgesehen werden.
 
-<sup>2</sup> Eine Verletzung der Meldepflicht wird vermutet, wenn das Luftverkehrsunternehmen die Daten nach Artikel 92*a* Absatz 3 nicht rechtzeitig, unvollständig oder falsch übermittelt.[^675]
+<sup>2</sup> Eine Verletzung der Meldepflicht wird vermutet, wenn das Luftverkehrsunternehmen die Daten nach Artikel 92*a* Absatz 3 nicht rechtzeitig, unvollständig oder falsch übermittelt.[^677]
 
 <sup>3</sup>
 
@@ -3217,7 +3218,7 @@ Keine Verletzung der Meldepflicht liegt vor, wenn das Luftverkehrsunternehmen be
 - a. die Übermittlung im Einzelfall aus technischen Gründen, die es nicht zu vertreten hat, nicht möglich war; oder
 - b. es alle erforderlichen und zumutbaren organisatorischen Vorkehren getroffen hat, um eine Verletzung der Meldepflicht zu verhindern.
 
-###### Art. 122c[^676] Gemeinsame Bestimmungen für die Sanktionierung der Luftverkehrsunternehmen
+###### Art. 122c[^678] Gemeinsame Bestimmungen für die Sanktionierung der Luftverkehrsunternehmen
 
 <sup>1</sup> Die Artikel 122*a* und 122*b* gelten unabhängig davon, ob die Sorgfalts- oder Meldepflicht in der Schweiz oder im Ausland verletzt wurde.
 
@@ -3225,10 +3226,10 @@ Keine Verletzung der Meldepflicht liegt vor, wenn das Luftverkehrsunternehmen be
 
 <sup>3</sup>
 
-Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^677]. Es muss eröffnet werden:
+Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^679]. Es muss eröffnet werden:
 
 - a. im Fall einer Verletzung der Sorgfaltspflicht: spätestens zwei Jahre nach der betreffenden Einreiseverweigerung;
-- b.[^678] im Fall einer Verletzung der Meldepflicht: spätestens zwei Jahre nach dem Datum, an dem nach Artikel 92*a* Absatz 1 die Daten hätten übermittelt werden müssen.
+- b.[^680] im Fall einer Verletzung der Meldepflicht: spätestens zwei Jahre nach dem Datum, an dem nach Artikel 92*a* Absatz 1 die Daten hätten übermittelt werden müssen.
 
 # 17. Kapitel: Gebühren
 
@@ -3248,9 +3249,9 @@ Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember
 
 <sup>2</sup> Die Kantone erlassen die notwendigen Bestimmungen zum Vollzug dieses Gesetzes.
 
-###### Art. 124a[^679] Verhältnis Landesverweisung und Richtlinie 2008/115/EG
+###### Art. 124a[^681] Verhältnis Landesverweisung und Richtlinie 2008/115/EG
 
-Die Richtlinie 2008/115/EG[^680] findet keine Anwendung auf die Anordnung und den Vollzug der Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB[^681] oder Artikel 49*a* oder 49*a*<sup>bis</sup> MStG[^682].
+Die Richtlinie 2008/115/EG[^682] findet keine Anwendung auf die Anordnung und den Vollzug der Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB[^683] oder Artikel 49*a* oder 49*a*<sup>bis</sup> MStG[^684].
 
 ###### Art. 125 Aufhebung und Änderung bisherigen Rechts
 
@@ -3266,13 +3267,13 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>4</sup> Auf Widerhandlungen, die vor dem Inkrafttreten dieses Gesetzes begangen wurden, sind dessen Strafbestimmungen anzuwenden, sofern sie für den Täter milder sind.
 
-<sup>5</sup> Artikel 102*e* gilt nur für die nach dem 1. März 1999 abgeschlossenen Rückübernahme- und Transitabkommen.[^683]
+<sup>5</sup> Artikel 102*e* gilt nur für die nach dem 1. März 1999 abgeschlossenen Rückübernahme- und Transitabkommen.[^685]
 
-<sup>6</sup> Mit dem Inkrafttreten des Bundesgesetzes vom 20. Juni 2003[^684] über das Informationssystem für den Ausländer- und den Asylbereich werden die Artikel 108 und 109 aufgehoben.
+<sup>6</sup> Mit dem Inkrafttreten des Bundesgesetzes vom 20. Juni 2003[^686] über das Informationssystem für den Ausländer- und den Asylbereich werden die Artikel 108 und 109 aufgehoben.
 
-###### Art. 126a[^685] Übergangsbestimmungen zur Änderung vom 16. Dezember 2005 des AsylG[^686]
+###### Art. 126a[^687] Übergangsbestimmungen zur Änderung vom 16. Dezember 2005 des AsylG[^688]
 
-<sup>1</sup> Entsteht vor Inkrafttreten der Änderung vom 16. Dezember 2005 des AsylG ein Zwischen- oder Schlussabrechnungsgrund nach Artikel 87 des AsylG in der Fassung vom 26. Juni 1998[^687], so erfolgen die Zwischen- oder Schlussabrechnung und die Saldierung des Kontos nach bisherigem Recht.
+<sup>1</sup> Entsteht vor Inkrafttreten der Änderung vom 16. Dezember 2005 des AsylG ein Zwischen- oder Schlussabrechnungsgrund nach Artikel 87 des AsylG in der Fassung vom 26. Juni 1998[^689], so erfolgen die Zwischen- oder Schlussabrechnung und die Saldierung des Kontos nach bisherigem Recht.
 
 <sup>2</sup> Der Bundesrat regelt das Abrechnungsverfahren sowie den Umfang und die Dauer der Sonderabgabe und der Abnahme von Vermögenswerten für vorläufig aufgenommene Personen, die vor Inkrafttreten der Änderung vom 16. Dezember 2005 des AsylG erwerbstätig waren und für die im Zeitpunkt der Änderung vom 16. Dezember 2005 des AsylG kein Schlussabrechnungsgrund nach Absatz 1 entstanden ist.
 
@@ -3282,35 +3283,35 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>5</sup> Für Personen, die im Zeitpunkt des Inkrafttretens der Änderung vom 16. Dezember 2005 des AsylG vorläufig aufgenommen sind, richtet der Bund den Kantonen während der Dauer der vorläufigen Aufnahme die Pauschalen nach den Artikeln 88 Absätze 1 und 2 und 89 des AsylG aus, während längstens sieben Jahren seit der Einreise. Der Bund richtet den Kantonen für Personen, die im Zeitpunkt des Inkrafttretens der Änderung vom 16. Dezember 2005 des AsylG vorläufig aufgenommen sind, zusätzlich einen einmaligen Beitrag aus, der namentlich die berufliche Integration erleichtern soll. Der Bundesrat legt die Höhe fest.
 
-<sup>6</sup> Für die im Zeitpunkt des Inkrafttretens der Änderung vom 16. Dezember 2005 des AsylG hängigen Verfahren nach Artikel 20 Absatz 1 Buchstabe b des Bundesgesetzes vom 26. März 1931 über Aufenthalt und Niederlassung der Ausländer (ANAG) in der Fassung vom 19. Dezember 2003[^688] gilt bisheriges Recht.
+<sup>6</sup> Für die im Zeitpunkt des Inkrafttretens der Änderung vom 16. Dezember 2005 des AsylG hängigen Verfahren nach Artikel 20 Absatz 1 Buchstabe b des Bundesgesetzes vom 26. März 1931 über Aufenthalt und Niederlassung der Ausländer (ANAG) in der Fassung vom 19. Dezember 2003[^690] gilt bisheriges Recht.
 
 <sup>7</sup> Ist die vorläufige Aufnahme vor Inkrafttreten der Änderung vom 16. Dezember 2005 des AsylG rechtskräftig aufgehoben worden, so zahlt der Bund den Kantonen eine einmalige Pauschale von 15 000 Franken, sofern diese Personen die Schweiz noch nicht verlassen haben.
 
-###### Art. 126b[^689] Übergangsbestimmungen zur Änderung vom 11. Dezember 2009
+###### Art. 126b[^691] Übergangsbestimmungen zur Änderung vom 11. Dezember 2009
 
 Bis zum Inkrafttreten des nationalen Visumsystems lauten die Artikel 109*c* und 120*d* wie folgt:
 
-…[^690]
+…[^692]
 
-###### Art. 126c[^691] Übergangsbestimmung zur Änderung vom 20. Juni 2014
+###### Art. 126c[^693] Übergangsbestimmung zur Änderung vom 20. Juni 2014
 
 Zum Zeitpunkt des Inkrafttretens der Änderung vom 20. Juni 2014 dieses Gesetzes hängige Verwaltungsstrafverfahren wegen Verletzung der Sorgfalts- oder Meldepflicht werden nach bisherigem Recht fortgeführt.
 
-###### Art. 126d[^692] Übergangsbestimmungen zur Änderung vom 25. September 2015 des AsylG
+###### Art. 126d[^694] Übergangsbestimmungen zur Änderung vom 25. September 2015 des AsylG
 
 <sup>1</sup> Für Asylsuchende, deren Asylgesuch nicht in den Zentren des Bundes behandelt werden kann, gilt während längstens zwei Jahren das bisherige Recht.
 
-<sup>2</sup> Bei hängigen Verfahren nach den Artikeln 76 Absatz 1 Buchstabe b Ziffer 5 und 76*a* Absatz 3 gelten die Artikel 80 Absatz 1 dritter Satz und Absatz 2<sup>bis</sup>, Artikel 80*a* Absätze 1 und 2 des vorliegenden Gesetzes sowie die Artikel 108 Absatz 4, 109 Absatz 3, 110 Absatz 4 Buchstabe b, 111 Buchstabe d AsylG[^693] in der bisherigen Fassung.
+<sup>2</sup> Bei hängigen Verfahren nach den Artikeln 76 Absatz 1 Buchstabe b Ziffer 5 und 76*a* Absatz 3 gelten die Artikel 80 Absatz 1 dritter Satz und Absatz 2<sup>bis</sup>, Artikel 80*a* Absätze 1 und 2 des vorliegenden Gesetzes sowie die Artikel 108 Absatz 4, 109 Absatz 3, 110 Absatz 4 Buchstabe b, 111 Buchstabe d AsylG[^695] in der bisherigen Fassung.
 
-###### Art. 126e[^694] Übergangsbestimmungen zur Änderung vom 25. September 2020
+###### Art. 126e[^696] Übergangsbestimmungen zur Änderung vom 25. September 2020
 
 <sup>1</sup> Die Pflicht, im Besitz einer gültigen ETIAS-Reisegenehmigung nach Artikel 5 Absatz 1 Buchstabe a<sup>bis</sup> zu sein, gilt erst sechs Monate nach Inkrafttreten der Änderung vom 25. September 2020. Der Bundesrat kann diese Frist verlängern.
 
 <sup>2</sup> In den sechs Monaten nach Ablauf der Frist gemäss Absatz 1 erlauben die zuständigen Grenzkontrollbehörden den dieser Pflicht unterliegenden Drittstaatsangehörigen, die nicht im Besitz einer gültigen ETIAS-Reisegenehmigung sind, die Einreise in die Schweiz, sofern diese alle übrigen Voraussetzungen nach Artikel 5 erfüllen und in diesen sechs Monaten das erste Mal in den Schengen-Raum einreisen. Der Bundesrat kann diese Frist um maximal sechs Monate verlängern.
 
-###### Art. 126f[^695]
+###### Art. 126f[^697]
 
-###### Art. 126g[^696] Übergangsbestimmung zur Änderung vom 14. Juni 2024
+###### Art. 126g[^698] Übergangsbestimmung zur Änderung vom 14. Juni 2024
 
 Auf Gesuche nach Artikel 50, die vor Inkrafttreten der Änderung vom 14. Juni 2024 eingereicht wurden, ist das neue Recht anwendbar.
 
@@ -3318,7 +3319,7 @@ Auf Gesuche nach Artikel 50, die vor Inkrafttreten der Änderung vom 14. Juni 20
 
 Mit dem Inkrafttreten der Schengen-Assoziierungsabkommen wird das vorliegende Gesetz wie folgt angepasst:
 
-…[^697]
+…[^699]
 
 ###### Art. 128 Referendum und Inkrafttreten
 
@@ -3326,9 +3327,9 @@ Mit dem Inkrafttreten der Schengen-Assoziierungsabkommen wird das vorliegende Ge
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2008[^698] <br>Artikel 92–95 sowie 127: 12. Dezember 2008[^699]
+Datum des Inkrafttretens: 1. Januar 2008[^700] <br>Artikel 92–95 sowie 127: 12. Dezember 2008[^701]
 
-# Übergangsbestimmungen zur Änderung vom 14. Dezember 2012<sup>[^700]</sup>
+# Übergangsbestimmungen zur Änderung vom 14. Dezember 2012<sup>[^702]</sup>
 
 <sup>1</sup> Für die im Zeitpunkt des Inkrafttretens der Änderung vom 14. Dezember 2012 dieses Gesetzes hängigen Verfahren gilt mit Ausnahme von Absatz 2 das neue Recht.
 
@@ -3344,21 +3345,21 @@ Anhang 1
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^701] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SAA);
-- b. Abkommen vom 26. Oktober 2004[^702] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Übereinkommen vom 17. Dezember 2004[^703] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- d. Abkommen vom 28. April 2005[^704] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- e. Protokoll vom 28. Februar 2008[^705] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. Abkommen vom 26. Oktober 2004[^703] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SAA);
+- b. Abkommen vom 26. Oktober 2004[^704] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Übereinkommen vom 17. Dezember 2004[^705] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- d. Abkommen vom 28. April 2005[^706] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- e. Protokoll vom 28. Februar 2008[^707] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 # 2. Dublin-Assoziierungsabkommen
 
 Die Dublin-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^706] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- b. Übereinkommen vom 17. Dezember 2004[^707] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- c. Protokoll vom 28. Februar 2008[^708] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- d. Protokoll vom 28. Februar 2008[^709] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- e. Protokoll vom 27. Juni 2019[^710] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags betreffend den Zugang zu Eurodac für Gefahrenabwehr- und Strafverfolgungszwecke.
+- a. Abkommen vom 26. Oktober 2004[^708] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- b. Übereinkommen vom 17. Dezember 2004[^709] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- c. Protokoll vom 28. Februar 2008[^710] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- d. Protokoll vom 28. Februar 2008[^711] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- e. Protokoll vom 27. Juni 2019[^712] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags betreffend den Zugang zu Eurodac für Gefahrenabwehr- und Strafverfolgungszwecke.
 
 Anhang 2
 
@@ -3368,13 +3369,13 @@ Anhang 2
 
 I
 
-Das Bundesgesetz vom 26. März 1931[^711] über Aufenthalt und Niederlassung der Ausländer wird aufgehoben.
+Das Bundesgesetz vom 26. März 1931[^713] über Aufenthalt und Niederlassung der Ausländer wird aufgehoben.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^712]
+…[^714]
 
 [^1]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2016 (Integration), in Kraft seit 1. Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
 [^2]: SR 101
@@ -3926,165 +3927,167 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^548]: SR 210
 [^549]: SR 211.231
 [^550]: Eingefügt durch Anhang Ziff. 1 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2021/1150 und 2021/1152 zur Festlegung der Bedingungen für den Zugang zu anderen EU Informationssystemen für die Zwecke des Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 349; BBl 2022 1449).
-[^551]: Eingefügt durch Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung und des Beschlusses über das Visa-Informationssystem (VIS) (AS 2010 2063; BBl 2009 4245). Fassung gemäss Ziff. I des BG vom 16. Dez. 2016 (Steuerung der Zuwanderung und Vollzugsverbesserungen bei den Freizügigkeitsabkommen), in Kraft seit 1. Juli 2018 (AS 2018 733; BBl 2016 3007).
-[^552]: Siehe Fussnote zu Art. 109a Abs. 1.
-[^553]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^554]: Eingefügt durch Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung und des Beschlusses über das Visa-Informationssystem (VIS), in Kraft seit 20. Jan. 2014 (AS 2010 2063, 2014 1; BBl 2009 4245).
-[^555]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^556]: SR 311.0
-[^557]: SR 321.0
-[^558]: Eingefügt durch Anhang Ziff. 1 des BB vom 1. Okt. 2021 betreffend die Übernahme der Verordnung (EU) 2019/1896 über die Europäische Grenz- und Küstenwache, in Kraft seit 1. Sept. 2022 (AS 2022 462; BBl 2020 7105).
-[^559]: Siehe Fussnote zu Art. 7 Abs. 1bis.
-[^560]: SR 142.51
-[^561]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1351 über das Asyl- und Migrationsmanagement und der Verordnung (EU) 2024/1359 über die Bewältigung von Krisensituationen und Situationen höherer Gewalt im Bereich Migration und Asyl, in Kraft seit 12. Juni 2026 (AS 2026 229; BBl 2025 1478).
-[^562]: SR 142.31
-[^563]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^564]: Ursprünglich: Art. 111i. Fassung gemäss Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
-[^565]: Verordnung (EU) 2024/1358 des Europäischen Parlaments und des Rates vom 14. Mai 2024 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten zur effektiven Anwendung der Verordnungen (EU) 2024/1351 und (EU) 2024/1350 des Europäischen Parlaments und des Rates und der Richtlinie 2001/55/EG sowie zur Feststellung der Identität illegal aufhältiger Drittstaatsangehöriger oder Staatenloser und über der Gefahrenabwehr und Strafverfolgung dienende Anträge der Gefahrenabwehr- und Strafverfolgungsbehörden der Mitgliedstaaten und Europols auf den Abgleich mit Eurodac-Daten, zur Änderung der Verordnungen (EU) 2018/1240 und (EU) 2019/818 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EU) Nr. 603/2013 des Europäischen Parlaments und des Rates, ABl. L, 2024/1358, 22.5.2024.
-[^566]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen (AS 2025 347; BBl 2020 7983). Fassung gemäss Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
-[^567]: Siehe Fussnote zu Art. 109k Abs. 1.
-[^568]: Diese Abkommen sind in Anhang 1 Ziffer 2 aufgeführt.
-[^569]: SR 142.31
-[^570]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
-[^571]: Siehe Fussnote zu Art. 109k Abs. 1.
+[^551]: Eingefügt als durch Anhang 3 Ziff. 2 des Flugpassagierdatengesetzes vom 21. März 2025, in Kraft seit 1. Nov. 2026 ( AS 2025 739 ; 2026 510; BBl 2024 1485).
+[^552]: SR 129
+[^553]: Eingefügt durch Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung und des Beschlusses über das Visa-Informationssystem (VIS) (AS 2010 2063; BBl 2009 4245). Fassung gemäss Ziff. I des BG vom 16. Dez. 2016 (Steuerung der Zuwanderung und Vollzugsverbesserungen bei den Freizügigkeitsabkommen), in Kraft seit 1. Juli 2018 (AS 2018 733; BBl 2016 3007).
+[^554]: Siehe Fussnote zu Art. 109a Abs. 1.
+[^555]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^556]: Eingefügt durch Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung und des Beschlusses über das Visa-Informationssystem (VIS), in Kraft seit 20. Jan. 2014 (AS 2010 2063, 2014 1; BBl 2009 4245).
+[^557]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^558]: SR 311.0
+[^559]: SR 321.0
+[^560]: Eingefügt durch Anhang Ziff. 1 des BB vom 1. Okt. 2021 betreffend die Übernahme der Verordnung (EU) 2019/1896 über die Europäische Grenz- und Küstenwache, in Kraft seit 1. Sept. 2022 (AS 2022 462; BBl 2020 7105).
+[^561]: Siehe Fussnote zu Art. 7 Abs. 1bis.
+[^562]: SR 142.51
+[^563]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1351 über das Asyl- und Migrationsmanagement und der Verordnung (EU) 2024/1359 über die Bewältigung von Krisensituationen und Situationen höherer Gewalt im Bereich Migration und Asyl, in Kraft seit 12. Juni 2026 (AS 2026 229; BBl 2025 1478).
+[^564]: SR 142.31
+[^565]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^566]: Ursprünglich: Art. 111i. Fassung gemäss Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
+[^567]: Verordnung (EU) 2024/1358 des Europäischen Parlaments und des Rates vom 14. Mai 2024 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten zur effektiven Anwendung der Verordnungen (EU) 2024/1351 und (EU) 2024/1350 des Europäischen Parlaments und des Rates und der Richtlinie 2001/55/EG sowie zur Feststellung der Identität illegal aufhältiger Drittstaatsangehöriger oder Staatenloser und über der Gefahrenabwehr und Strafverfolgung dienende Anträge der Gefahrenabwehr- und Strafverfolgungsbehörden der Mitgliedstaaten und Europols auf den Abgleich mit Eurodac-Daten, zur Änderung der Verordnungen (EU) 2018/1240 und (EU) 2019/818 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EU) Nr. 603/2013 des Europäischen Parlaments und des Rates, ABl. L, 2024/1358, 22.5.2024.
+[^568]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen (AS 2025 347; BBl 2020 7983). Fassung gemäss Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
+[^569]: Siehe Fussnote zu Art. 109k Abs. 1.
+[^570]: Diese Abkommen sind in Anhang 1 Ziffer 2 aufgeführt.
+[^571]: SR 142.31
 [^572]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
-[^573]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
-[^574]: Siehe Fussnote zu Art. 109k Abs. 1.
-[^575]: SR 311.0
-[^576]: SR 121
-[^577]: SR 362.2
-[^578]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
-[^579]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^580]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^573]: Siehe Fussnote zu Art. 109k Abs. 1.
+[^574]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
+[^575]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
+[^576]: Siehe Fussnote zu Art. 109k Abs. 1.
+[^577]: SR 311.0
+[^578]: SR 121
+[^579]: SR 362.2
+[^580]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
 [^581]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^582]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^583]: Verordnung (EU) 2019/817 des Europäischen Parlaments und des Rates vom 20. Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU-Informationssystemen in den Bereichen Grenzen und Visa und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1726 und (EU) 2018/1861 des Europäischen Parlaments und des Rates, der Entscheidung 2004/512/EG des Rates und des Beschlusses 2008/633/JI des Rates, ABl. L 135 vom 22.5.2019, S. 27; zuletzt geändert durch Verordnung (EU) 2024/1356, ABl. L, 2024/1356, 22.5.2024.
-[^584]: Verordnung (EU) 2019/818 des Europäischen Parlaments und des Rates vom 20. Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU-Informationssystemen (polizeiliche und justizielle Zusammenarbeit, Asyl und Migration) und zur Änderung der Verordnungen (EU) 2018/1726, (EU) 2018/1862 und (EU) 2019/816, ABl. L 135 vom 22.5.2019, S. 85; zuletzt geändert durch Verordnung (EU) 2024/1358, ABl. L, 2024/1358, 22.5.2024.
-[^585]: Fassung gemäss Anhang 1 Ziff. 1 und Anhang 2 Ziff. 4 Bst. a und b des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1356 zur Einführung der Überprüfung von Drittstaatsangehörigen an den Aussengrenzen und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2017/2226, (EU) 2018/1240 und (EU) 2019/817, in Kraft seit 12. Juni 2026 (AS 2026 230; BBl 2025 1478).
-[^586]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2022 (Qualitätssichernde Massnahmen bei der biometrischen Personenüberprüfung), in Kraft seit 15. Juni 2025 (AS 2025 341; BBl 2022 1449).
-[^587]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^588]: Siehe Fussnote zu Art. 110 Abs. 1.
-[^589]: Siehe Fussnote zu Art. 110 Abs. 1.
+[^582]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^583]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^584]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^585]: Verordnung (EU) 2019/817 des Europäischen Parlaments und des Rates vom 20. Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU-Informationssystemen in den Bereichen Grenzen und Visa und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1726 und (EU) 2018/1861 des Europäischen Parlaments und des Rates, der Entscheidung 2004/512/EG des Rates und des Beschlusses 2008/633/JI des Rates, ABl. L 135 vom 22.5.2019, S. 27; zuletzt geändert durch Verordnung (EU) 2024/1356, ABl. L, 2024/1356, 22.5.2024.
+[^586]: Verordnung (EU) 2019/818 des Europäischen Parlaments und des Rates vom 20. Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU-Informationssystemen (polizeiliche und justizielle Zusammenarbeit, Asyl und Migration) und zur Änderung der Verordnungen (EU) 2018/1726, (EU) 2018/1862 und (EU) 2019/816, ABl. L 135 vom 22.5.2019, S. 85; zuletzt geändert durch Verordnung (EU) 2024/1358, ABl. L, 2024/1358, 22.5.2024.
+[^587]: Fassung gemäss Anhang 1 Ziff. 1 und Anhang 2 Ziff. 4 Bst. a und b des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1356 zur Einführung der Überprüfung von Drittstaatsangehörigen an den Aussengrenzen und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2017/2226, (EU) 2018/1240 und (EU) 2019/817, in Kraft seit 12. Juni 2026 (AS 2026 230; BBl 2025 1478).
+[^588]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2022 (Qualitätssichernde Massnahmen bei der biometrischen Personenüberprüfung), in Kraft seit 15. Juni 2025 (AS 2025 341; BBl 2022 1449).
+[^589]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
 [^590]: Siehe Fussnote zu Art. 110 Abs. 1.
 [^591]: Siehe Fussnote zu Art. 110 Abs. 1.
-[^592]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1356 zur Einführung der Überprüfung von Drittstaatsangehörigen an den Aussengrenzen und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2017/2226, (EU) 2018/1240 und (EU) 2019/817, in Kraft seit 12. Juni 2026 (AS 2026 230; BBl 2025 1478).
-[^593]: Siehe Fussnote zu Art. 9b Abs. 2.
-[^594]: SR 142.31
-[^595]: Siehe Fussnote zu Art. 110 Abs. 1.
-[^596]: Siehe Fussnote zu Art. 110 Abs. 1.
-[^597]: Siehe Fussnote zu Art. 103b Abs. 1.
-[^598]: Siehe Fussnote zu Art. 5 Abs. 1 Bst. abis.
-[^599]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
-[^600]: Siehe Fussnote zu Art. 109k Abs. 1.
-[^601]: SR 361
-[^602]: Siehe Fussnote zu Art. 110 Abs. 1.
-[^603]: Siehe Fussnote zu Art. 110 Abs. 1.
-[^604]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2022 (Zugriff auf den CIR und Zugang zu den Daten von drei EU Informationssystemen), in Kraft seit 15. Juni 2025 (AS 2025 350; BBl 2022 1421).
-[^605]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^606]: Siehe Fussnote zu Art. 110 Abs. 1.
-[^607]: Siehe Fussnote zu Art. 110 Abs. 1.
-[^608]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^592]: Siehe Fussnote zu Art. 110 Abs. 1.
+[^593]: Siehe Fussnote zu Art. 110 Abs. 1.
+[^594]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1356 zur Einführung der Überprüfung von Drittstaatsangehörigen an den Aussengrenzen und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2017/2226, (EU) 2018/1240 und (EU) 2019/817, in Kraft seit 12. Juni 2026 (AS 2026 230; BBl 2025 1478).
+[^595]: Siehe Fussnote zu Art. 9b Abs. 2.
+[^596]: SR 142.31
+[^597]: Siehe Fussnote zu Art. 110 Abs. 1.
+[^598]: Siehe Fussnote zu Art. 110 Abs. 1.
+[^599]: Siehe Fussnote zu Art. 103b Abs. 1.
+[^600]: Siehe Fussnote zu Art. 5 Abs. 1 Bst. abis.
+[^601]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
+[^602]: Siehe Fussnote zu Art. 109k Abs. 1.
+[^603]: SR 361
+[^604]: Siehe Fussnote zu Art. 110 Abs. 1.
+[^605]: Siehe Fussnote zu Art. 110 Abs. 1.
+[^606]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2022 (Zugriff auf den CIR und Zugang zu den Daten von drei EU Informationssystemen), in Kraft seit 15. Juni 2025 (AS 2025 350; BBl 2022 1421).
+[^607]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^608]: Siehe Fussnote zu Art. 110 Abs. 1.
 [^609]: Siehe Fussnote zu Art. 110 Abs. 1.
-[^610]: Siehe Fussnote zu Art. 110 Abs. 1.
+[^610]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
 [^611]: Siehe Fussnote zu Art. 110 Abs. 1.
 [^612]: Siehe Fussnote zu Art. 110 Abs. 1.
-[^613]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^614]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^615]: Siehe Fussnote zu Art. 110 Abs. 1.
-[^616]: Siehe Fussnote zu Art. 110 Abs. 1.
-[^617]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^613]: Siehe Fussnote zu Art. 110 Abs. 1.
+[^614]: Siehe Fussnote zu Art. 110 Abs. 1.
+[^615]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^616]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^617]: Siehe Fussnote zu Art. 110 Abs. 1.
 [^618]: Siehe Fussnote zu Art. 110 Abs. 1.
-[^619]: Siehe Fussnote zu Art. 110 Abs. 1.
-[^620]: Aufgehoben durch Ziff. I des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), mit Wirkung seit 15. Okt. 2023 (AS 2019 1413; 2023 548; BBl 2018 1685).
-[^621]: Ursprünglich: 14bis., dann 14b. Kap. Eingefügt durch Art. 127 hiernach, in Kraft seit 12. Dez. 2008 (AS 2008 5405 Art. 2 Bst. a).
-[^622]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1351 über das Asyl- und Migrationsmanagement und der Verordnung (EU) 2024/1359 über die Bewältigung von Krisensituationen und Situationen höherer Gewalt im Bereich Migration und Asyl, in Kraft seit 12. Juni 2026 (AS 2026 229; BBl 2025 1478).
-[^623]: Fassung gemäss Anhang Ziff. 1 des BB vom 1. Okt. 2021 betreffend die Übernahme der Verordnung (EU) 2019/1896 über die Europäische Grenz- und Küstenwache, in Kraft seit 1. Sept. 2022 (AS 2022 462; BBl 2020 7105).
+[^619]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^620]: Siehe Fussnote zu Art. 110 Abs. 1.
+[^621]: Siehe Fussnote zu Art. 110 Abs. 1.
+[^622]: Aufgehoben durch Ziff. I des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), mit Wirkung seit 15. Okt. 2023 (AS 2019 1413; 2023 548; BBl 2018 1685).
+[^623]: Ursprünglich: 14bis., dann 14b. Kap. Eingefügt durch Art. 127 hiernach, in Kraft seit 12. Dez. 2008 (AS 2008 5405 Art. 2 Bst. a).
 [^624]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1351 über das Asyl- und Migrationsmanagement und der Verordnung (EU) 2024/1359 über die Bewältigung von Krisensituationen und Situationen höherer Gewalt im Bereich Migration und Asyl, in Kraft seit 12. Juni 2026 (AS 2026 229; BBl 2025 1478).
-[^625]: Siehe Fussnote zu Art. 7 Abs. 1bis.
-[^626]: Eingefügt durch Anhang Ziff. 1 des BB vom 1. Okt. 2021 betreffend die Übernahme der Verordnung (EU) 2019/1896 über die Europäische Grenz- und Küstenwache, in Kraft seit 1. Sept. 2022 (AS 2022 462; BBl 2020 7105).
-[^627]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1351 über das Asyl- und Migrationsmanagement und der Verordnung (EU) 2024/1359 über die Bewältigung von Krisensituationen und Situationen höherer Gewalt im Bereich Migration und Asyl, in Kraft seit 12. Juni 2026 (AS 2026 229; BBl 2025 1478).
-[^628]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1351 über das Asyl- und Migrationsmanagement und der Verordnung (EU) 2024/1359 über die Bewältigung von Krisensituationen und Situationen höherer Gewalt im Bereich Migration und Asyl, in Kraft seit 12. Juni 2026 (AS 2026 229; BBl 2025 1478).
-[^629]: Ausdruck gemäss Anhang 1 Ziff. II 4 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^630]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025 (Redaktionelle Anpassungen betreffend Schengener Grenzkodex), in Kraft seit 12. Juni 2026 (AS 2026 197; BBl 2025 1146).
-[^631]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
-[^632]: SR 235.1
-[^633]: Fassung gemäss Anhang 1 Ziff. II 4 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^634]: Fassung gemäss Anhang 1 Ziff. II 4 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^635]: Eingefügt durch Anhang Ziff. 1 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur) (AS 2015 2323; BBl 2014 2675). Aufgehoben durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, mit Wirkung seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^636]: Aufgehoben durch Ziff. 1 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010 (AS 2010 3387 3418; BBl 2009 6749).
-[^637]: Aufgehoben durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, mit Wirkung seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^638]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^639]: Aufgehoben durch Ziff. 1 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010 (AS 2010 3387 3418; BBl 2009 6749).
-[^640]: Aufgehoben durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, mit Wirkung seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^641]: Eingefügt durch Anhang Ziff. 1 des BB vom 1. Okt. 2021 über die Genehmigung und die Umsetzung des Abkommens zwischen der Schweiz und der EU zur Vertiefung der grenzüberschreitenden Zusammenarbeit (Prümer Zusammenarbeit) und des Eurodac-Protokolls zwischen der Schweiz, der EU und dem Fürstentum Liechtenstein betreffend den Zugang zu Eurodac für Gefahrenabwehr- und Strafverfolgungszwecke (AS 2025 348; BBl 2021 738). Aufgehoben durch Anhang 2 Ziff. II 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, mit Wirkung seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
-[^642]: Aufgehoben durch Ziff. I 1 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, mit Wirkung seit 1. Jan. 2008 (AS 2006 5599; BBl 2006 7759).
-[^643]: Aufgehoben durch Ziff. I 1 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, mit Wirkung seit 1. Jan. 2008 (AS 2006 5599; BBl 2006 7759).
-[^644]: Eingefügt durch Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
-[^645]: Fassung gemäss Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
-[^646]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), in Kraft seit 1. Juni 2019 (AS 2019 1413; BBl 2018 1685).
-[^647]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), in Kraft seit 1. Juni 2019 (AS 2019 1413; BBl 2018 1685).
-[^648]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), in Kraft seit 1. Juni 2019 (AS 2019 1413; BBl 2018 1685).
-[^649]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010 (Automatisierte Grenzkontrolle, Doku-mentenberaterinnen und Dokumentenberater, Informationssystem MIDES), in Kraft seit 1. Jan. 2011 (AS 2010 5755; BBl 2009 8881).
-[^650]: Fassung gemäss Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
-[^651]: Aufgehoben durch Ziff. I 3 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^652]: Fassung gemäss Ziff. I 3 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^653]: Dritter Satz aufgehoben durch Ziff. I 3 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^654]: Zweiter Satz aufgehoben durch Ziff. I 3 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^655]: Eingefügt durch Anhang Ziff. 1 des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^656]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2016 (Steuerung der Zuwanderung und Vollzugsverbesserungen bei den Freizügigkeitsabkommen), in Kraft seit 1. Juli 2018 (AS 2018 733; BBl 2016 3007).
-[^657]: Fassung gemäss Ziff. I 3 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^658]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2016 (Integration) (AS 2017 6521; BBl 2013 2397, 2016 2821). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Einschränkungen für Reisen ins Ausland und Anpassungen des Status der vorläufigen Aufnahme), in Kraft seit 1. Juni 2024 (AS 2024 188; BBl 2020 7457).
-[^659]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2016 (Integration), in Kraft seit 1. Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^660]: Eingefügt durch Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen) (AS 2008 5407; BBl 2007 7937). Aufgehoben durch Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), mit Wirkung seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
-[^661]: Eingefügt durch Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen) (AS 2008 5407; BBl 2007 7937). Fassung gemäss Anhang 2 Ziff. II des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^662]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
-[^663]: Eingefügt durch Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung und des Beschlusses über das Visa-Informationssystem (VIS), in Kraft seit 11. Okt. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-[^664]: Aufgehoben durch Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), mit Wirkung seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
-[^665]: Eingefügt durch Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
-[^666]: Fassung gemäss Anhang Ziff. 1 des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^667]: Fassung gemäss Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
-[^668]: Eingefügt durch Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
-[^669]: Fassung gemäss Anhang Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1717 zur Änderung der Verordnung (EU) 2016/399 über einen Unionskodex für das Überschreiten der Grenzen durch Personen, in Kraft seit 12. Juni 2026 (AS 2026 198; BBl 2025 1146).
-[^670]: Fassung gemäss Anhang Ziff. 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2018/1240 über das Europäische Reiseinformations- und -genehmigungssystem (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 346; BBl 2020 2885).
-[^671]: Fassung gemäss Anhang Ziff. 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2018/1240 über das Europäische Reiseinformations- und -genehmigungssystem (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 346; BBl 2020 2885).
+[^625]: Fassung gemäss Anhang Ziff. 1 des BB vom 1. Okt. 2021 betreffend die Übernahme der Verordnung (EU) 2019/1896 über die Europäische Grenz- und Küstenwache, in Kraft seit 1. Sept. 2022 (AS 2022 462; BBl 2020 7105).
+[^626]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1351 über das Asyl- und Migrationsmanagement und der Verordnung (EU) 2024/1359 über die Bewältigung von Krisensituationen und Situationen höherer Gewalt im Bereich Migration und Asyl, in Kraft seit 12. Juni 2026 (AS 2026 229; BBl 2025 1478).
+[^627]: Siehe Fussnote zu Art. 7 Abs. 1bis.
+[^628]: Eingefügt durch Anhang Ziff. 1 des BB vom 1. Okt. 2021 betreffend die Übernahme der Verordnung (EU) 2019/1896 über die Europäische Grenz- und Küstenwache, in Kraft seit 1. Sept. 2022 (AS 2022 462; BBl 2020 7105).
+[^629]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1351 über das Asyl- und Migrationsmanagement und der Verordnung (EU) 2024/1359 über die Bewältigung von Krisensituationen und Situationen höherer Gewalt im Bereich Migration und Asyl, in Kraft seit 12. Juni 2026 (AS 2026 229; BBl 2025 1478).
+[^630]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1351 über das Asyl- und Migrationsmanagement und der Verordnung (EU) 2024/1359 über die Bewältigung von Krisensituationen und Situationen höherer Gewalt im Bereich Migration und Asyl, in Kraft seit 12. Juni 2026 (AS 2026 229; BBl 2025 1478).
+[^631]: Ausdruck gemäss Anhang 1 Ziff. II 4 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^632]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025 (Redaktionelle Anpassungen betreffend Schengener Grenzkodex), in Kraft seit 12. Juni 2026 (AS 2026 197; BBl 2025 1146).
+[^633]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
+[^634]: SR 235.1
+[^635]: Fassung gemäss Anhang 1 Ziff. II 4 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^636]: Fassung gemäss Anhang 1 Ziff. II 4 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^637]: Eingefügt durch Anhang Ziff. 1 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur) (AS 2015 2323; BBl 2014 2675). Aufgehoben durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, mit Wirkung seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^638]: Aufgehoben durch Ziff. 1 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^639]: Aufgehoben durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, mit Wirkung seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^640]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
+[^641]: Aufgehoben durch Ziff. 1 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^642]: Aufgehoben durch Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, mit Wirkung seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^643]: Eingefügt durch Anhang Ziff. 1 des BB vom 1. Okt. 2021 über die Genehmigung und die Umsetzung des Abkommens zwischen der Schweiz und der EU zur Vertiefung der grenzüberschreitenden Zusammenarbeit (Prümer Zusammenarbeit) und des Eurodac-Protokolls zwischen der Schweiz, der EU und dem Fürstentum Liechtenstein betreffend den Zugang zu Eurodac für Gefahrenabwehr- und Strafverfolgungszwecke (AS 2025 348; BBl 2021 738). Aufgehoben durch Anhang 2 Ziff. II 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, mit Wirkung seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
+[^644]: Aufgehoben durch Ziff. I 1 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, mit Wirkung seit 1. Jan. 2008 (AS 2006 5599; BBl 2006 7759).
+[^645]: Aufgehoben durch Ziff. I 1 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, mit Wirkung seit 1. Jan. 2008 (AS 2006 5599; BBl 2006 7759).
+[^646]: Eingefügt durch Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
+[^647]: Fassung gemäss Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
+[^648]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), in Kraft seit 1. Juni 2019 (AS 2019 1413; BBl 2018 1685).
+[^649]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), in Kraft seit 1. Juni 2019 (AS 2019 1413; BBl 2018 1685).
+[^650]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), in Kraft seit 1. Juni 2019 (AS 2019 1413; BBl 2018 1685).
+[^651]: Eingefügt durch Ziff. I des BG vom 18. Juni 2010 (Automatisierte Grenzkontrolle, Doku-mentenberaterinnen und Dokumentenberater, Informationssystem MIDES), in Kraft seit 1. Jan. 2011 (AS 2010 5755; BBl 2009 8881).
+[^652]: Fassung gemäss Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
+[^653]: Aufgehoben durch Ziff. I 3 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^654]: Fassung gemäss Ziff. I 3 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^655]: Dritter Satz aufgehoben durch Ziff. I 3 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^656]: Zweiter Satz aufgehoben durch Ziff. I 3 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^657]: Eingefügt durch Anhang Ziff. 1 des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^658]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2016 (Steuerung der Zuwanderung und Vollzugsverbesserungen bei den Freizügigkeitsabkommen), in Kraft seit 1. Juli 2018 (AS 2018 733; BBl 2016 3007).
+[^659]: Fassung gemäss Ziff. I 3 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^660]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2016 (Integration) (AS 2017 6521; BBl 2013 2397, 2016 2821). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Einschränkungen für Reisen ins Ausland und Anpassungen des Status der vorläufigen Aufnahme), in Kraft seit 1. Juni 2024 (AS 2024 188; BBl 2020 7457).
+[^661]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2016 (Integration), in Kraft seit 1. Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^662]: Eingefügt durch Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen) (AS 2008 5407; BBl 2007 7937). Aufgehoben durch Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), mit Wirkung seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
+[^663]: Eingefügt durch Ziff. I des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen) (AS 2008 5407; BBl 2007 7937). Fassung gemäss Anhang 2 Ziff. II des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^664]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
+[^665]: Eingefügt durch Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung und des Beschlusses über das Visa-Informationssystem (VIS), in Kraft seit 11. Okt. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+[^666]: Aufgehoben durch Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), mit Wirkung seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
+[^667]: Eingefügt durch Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
+[^668]: Fassung gemäss Anhang Ziff. 1 des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^669]: Fassung gemäss Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
+[^670]: Eingefügt durch Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
+[^671]: Fassung gemäss Anhang Ziff. 1 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1717 zur Änderung der Verordnung (EU) 2016/399 über einen Unionskodex für das Überschreiten der Grenzen durch Personen, in Kraft seit 12. Juni 2026 (AS 2026 198; BBl 2025 1146).
 [^672]: Fassung gemäss Anhang Ziff. 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2018/1240 über das Europäische Reiseinformations- und -genehmigungssystem (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 346; BBl 2020 2885).
-[^673]: Eingefügt durch Anhang Ziff. 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2018/1240 über das Europäische Reiseinformations- und -genehmigungssystem (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 346; BBl 2020 2885).
-[^674]: Eingefügt durch Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
-[^675]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^673]: Fassung gemäss Anhang Ziff. 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2018/1240 über das Europäische Reiseinformations- und -genehmigungssystem (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 346; BBl 2020 2885).
+[^674]: Fassung gemäss Anhang Ziff. 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2018/1240 über das Europäische Reiseinformations- und -genehmigungssystem (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 346; BBl 2020 2885).
+[^675]: Eingefügt durch Anhang Ziff. 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2018/1240 über das Europäische Reiseinformations- und -genehmigungssystem (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 346; BBl 2020 2885).
 [^676]: Eingefügt durch Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
-[^677]: SR 172.021
-[^678]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^679]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^680]: Richtlinie 2008/115/EG des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über gemeinsame Normen und Verfahren in den Mitgliedstaaten zur Rückführung illegal aufhältiger Drittstaatsangehöriger, Fassung gemäss ABl. L 348 vom 24.12.2008, S. 98.
-[^681]: SR 311.0
-[^682]: SR 321.0
-[^683]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
-[^684]: SR 142.51
-[^685]: Eingefügt durch Ziff. IV 2 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 3709).
-[^686]: SR 142.31
-[^687]: AS 1999 2262
-[^688]: AS 2004 1633
-[^689]: Eingefügt durch Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung und des Beschlusses über das Visa-Informationssystem (VIS), in Kraft seit 11. Okt. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-[^690]: Die Änderungen können unter AS 2011 4449 konsultiert werden.
-[^691]: Eingefügt durch Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
-[^692]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^693]: SR 142.31
-[^694]: Eingefügt durch Anhang Ziff. 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2018/1240 über das Europäische Reiseinformations- und -genehmigungssystem (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 346; BBl 2020 2885).
-[^695]: Tritt zu einem späteren Zeitpunkt in Kraft (BBl 2021 2999).
-[^696]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Härtefallregelung bei häuslicher Gewalt), in Kraft seit 1. Jan. 2025 (AS 2024 713; BBl 2023 2418, 2851).
-[^697]: Die Änderungen können unter AS 2007 5437 konsultiert werden.
-[^698]: BRB vom 24. Okt. 2007
-[^699]: Art. 2 Bst. a der V vom 26. Nov. 2008 (AS 2008 5405 Art. 2 Bst. a)
-[^700]: AS 2013 4375; BBl 2010 4455, 2011 7325
-[^701]: SR 0.362.31
-[^702]: SR 0.362.1
-[^703]: SR 0.362.32
-[^704]: SR 0.362.33
-[^705]: SR 0.362.311
-[^706]: SR 0.142.392.68
-[^707]: SR 0.362.32
-[^708]: SR 0.142.393.141
-[^709]: SR 0.142.395.141
-[^710]: SR 0.142.392.682
-[^711]: [BS 1 121; AS 1949 221; 1987 1665; 1988 332; 1990 1587 Art. 3 Abs. 2; 1991 362 Ziff. II 11, 1034 Ziff. III; 1995 146; 1999 1111, 2262 Anhang Ziff. 1; 2000 1891 Ziff. IV 2; 2002 685 Ziff. I 1, 701 Ziff. I 1, 3988 Anhang Ziff. 3; 2003 4557 Anhang Ziff. II 2; 2004 1633 Ziff. I 1, 4655 Ziff. I 1; 2005 5685 Anhang Ziff. 2; 2006 979 Art. 2 Ziff. 1, 1931 Art. 18 Ziff. ,1 2197 Anhang Ziff. 3, 3459 Anhang Ziff. 1, 4745; 2007 359 Anhang Ziff. 1]
-[^712]: Die Änderungen können unter AS 2007 5437 konsultiert werden.
+[^677]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^678]: Eingefügt durch Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
+[^679]: SR 172.021
+[^680]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^681]: Eingefügt durch Anhang 1 Ziff. 1 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
+[^682]: Richtlinie 2008/115/EG des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über gemeinsame Normen und Verfahren in den Mitgliedstaaten zur Rückführung illegal aufhältiger Drittstaatsangehöriger, Fassung gemäss ABl. L 348 vom 24.12.2008, S. 98.
+[^683]: SR 311.0
+[^684]: SR 321.0
+[^685]: Fassung gemäss Anhang 1 Ziff. 1 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^686]: SR 142.51
+[^687]: Eingefügt durch Ziff. IV 2 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 3709).
+[^688]: SR 142.31
+[^689]: AS 1999 2262
+[^690]: AS 2004 1633
+[^691]: Eingefügt durch Art. 2 Ziff. 1 des BB vom 11. Dez. 2009 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung und des Beschlusses über das Visa-Informationssystem (VIS), in Kraft seit 11. Okt. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+[^692]: Die Änderungen können unter AS 2011 4449 konsultiert werden.
+[^693]: Eingefügt durch Ziff. I des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
+[^694]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^695]: SR 142.31
+[^696]: Eingefügt durch Anhang Ziff. 1 des BB vom 25. Sept. 2020 über die Genehmigung und die Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2018/1240 über das Europäische Reiseinformations- und -genehmigungssystem (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 346; BBl 2020 2885).
+[^697]: Tritt zu einem späteren Zeitpunkt in Kraft (BBl 2021 2999).
+[^698]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Härtefallregelung bei häuslicher Gewalt), in Kraft seit 1. Jan. 2025 (AS 2024 713; BBl 2023 2418, 2851).
+[^699]: Die Änderungen können unter AS 2007 5437 konsultiert werden.
+[^700]: BRB vom 24. Okt. 2007
+[^701]: Art. 2 Bst. a der V vom 26. Nov. 2008 (AS 2008 5405 Art. 2 Bst. a)
+[^702]: AS 2013 4375; BBl 2010 4455, 2011 7325
+[^703]: SR 0.362.31
+[^704]: SR 0.362.1
+[^705]: SR 0.362.32
+[^706]: SR 0.362.33
+[^707]: SR 0.362.311
+[^708]: SR 0.142.392.68
+[^709]: SR 0.362.32
+[^710]: SR 0.142.393.141
+[^711]: SR 0.142.395.141
+[^712]: SR 0.142.392.682
+[^713]: [BS 1 121; AS 1949 221; 1987 1665; 1988 332; 1990 1587 Art. 3 Abs. 2; 1991 362 Ziff. II 11, 1034 Ziff. III; 1995 146; 1999 1111, 2262 Anhang Ziff. 1; 2000 1891 Ziff. IV 2; 2002 685 Ziff. I 1, 701 Ziff. I 1, 3988 Anhang Ziff. 3; 2003 4557 Anhang Ziff. II 2; 2004 1633 Ziff. I 1, 4655 Ziff. I 1; 2005 5685 Anhang Ziff. 2; 2006 979 Art. 2 Ziff. 1, 1931 Art. 18 Ziff. ,1 2197 Anhang Ziff. 3, 3459 Anhang Ziff. 1, 4745; 2007 359 Anhang Ziff. 1]
+[^714]: Die Änderungen können unter AS 2007 5437 konsultiert werden.

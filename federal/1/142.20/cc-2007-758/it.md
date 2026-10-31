@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Legge federale del 16 dicembre 2005 sugli stranieri e la loro integrazione (LStrI)"
 short: "LStrI"
 lang: "it"
-version: "2026-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20260612/it/xml/fedlex-data-admin-ch-eli-cc-2007-758-20260612-it-xml-6.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2007-758-20261101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli stranieri e la loro integrazione
 
 (LStrI)[^1]
 
-del 16 dicembre 2005 (Stato 12 giugno 2026)
+del 16 dicembre 2005 (Stato 1° novembre 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1213,7 +1213,7 @@ Le segnalazioni ai fini del rifiuto d’entrata e di soggiorno di cui all’arti
 
 - a. la durata del divieto d’entrata o dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^211] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^212] è scaduta;
 - b. le decisioni sono state revocate o annullate; o
-- c. è noto che l’interessato ha ottenuto la cittadinanza di uno Stato membro <br> dell’UE o dell’AELS.
+- c. è noto che l’interessato ha ottenuto la cittadinanza di uno Stato membro dell’UE o dell’AELS.
 
 <sup>4</sup> Al momento della cancellazione delle segnalazioni ai fini del rimpatrio secondo il capoverso 1 lettera a o 2, è attivata senza indugio nel SIS un’eventuale segnalazione ai fini del rifiuto d’entrata e di soggiorno.
 
@@ -2559,13 +2559,14 @@ La SEM può permettere l’accesso online ai dati di ORBIS alle seguenti autorit
   - 2. per esaminare le misure di respingimento a salvaguardia della sicurezza interna ed esterna della Svizzera conformemente alla legge federale del 21 marzo 1997[^557] sulle misure per la salvaguardia della sicurezza interna;
 - g. autorità di ricorso della Confederazione: per l’istruzione dei ricorsi interposti presso di esse;
 - h. uffici dello stato civile e relative autorità di vigilanza: per l’identificazione delle persone in relazione con eventi di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione domestica, nonché per evitare l’elusione del diritto in materia di stranieri giusta l’articolo 97*a* capoverso 1 del Codice civile[^558] e l’articolo 6 capoverso 2 della legge del 18 giugno 2004[^559] sull’unione domestica registrata;
-- i.[^560] l’unità nazionale ETIAS: nell’ambito dell’adempimento dei suoi compiti.
+- i.[^560] l’unità nazionale ETIAS: nell’ambito dell’adempimento dei suoi compiti;
+- j.[^561] unità nazionale incaricata del trattamento dei dati dei passeggeri aerei: per la verifica dell’identità dei passeggeri aerei (art. 6 cpv. 3 lett. b della legge del 21 marzo 2025[^562] sui dati dei passeggeri aerei).
 
-###### Art. 109d [^561] Scambio d’informazioni con gli Stati membri dell’UE per i quali non è ancora entrato in vigore il regolamento (CE) n. 767/2008
+###### Art. 109d [^563] Scambio d’informazioni con gli Stati membri dell’UE per i quali non è ancora entrato in vigore il regolamento (CE) n. 767/2008
 
-Gli Stati membri dell’UE per i quali non è ancora entrato in vigore il regolamento (CE) n. 767/2008[^562] possono chiedere informazioni alle autorità di cui all’articolo 109*a* capoverso 3.[^563]
+Gli Stati membri dell’UE per i quali non è ancora entrato in vigore il regolamento (CE) n. 767/2008[^564] possono chiedere informazioni alle autorità di cui all’articolo 109*a* capoverso 3.[^565]
 
-###### Art. 109e[^564] Disposizioni esecutive per i sistemi d’informazione visti
+###### Art. 109e[^566] Disposizioni esecutive per i sistemi d’informazione visti
 
 Il Consiglio federale disciplina:
 
@@ -2580,11 +2581,11 @@ Il Consiglio federale disciplina:
 - i. la responsabilità del trattamento dei dati;
 - j. l’elenco dei reati secondo l’articolo 109*a* capoverso 3.
 
-## Sezione 5: Sistema d’informazione per l’attuazione del ritorno[^565]
+## Sezione 5: Sistema d’informazione per l’attuazione del ritorno[^567]
 
 ###### Art. 109f Principi
 
-<sup>1</sup> La SEM gestisce un sistema d’informazione per l’adempimento dei compiti relativi all’esecuzione dell’allontanamento, dell’espulsione secondo la presente legge o dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^566] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^567] e al ritorno volontario, inclusi l’aiuto al ritorno e la consulenza per il ritorno (sistema eRetour).
+<sup>1</sup> La SEM gestisce un sistema d’informazione per l’adempimento dei compiti relativi all’esecuzione dell’allontanamento, dell’espulsione secondo la presente legge o dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^568] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^569] e al ritorno volontario, inclusi l’aiuto al ritorno e la consulenza per il ritorno (sistema eRetour).
 
 <sup>2</sup>
 
@@ -2593,7 +2594,7 @@ Il sistema d’informazione serve a:
 - a. trattare dati personali, inclusi dati degni di particolare protezione, relativi agli stranieri nell’ambito dell’esecuzione dell’allontanamento, dell’espulsione secondo la presente legge o dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM, del ritorno volontario, dell’aiuto al ritorno e della consulenza per il ritorno;
 - b. gestire e controllare le diverse fasi dell’allontanamento, dell’espulsione secondo la presente legge o dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM, i compiti del settore del ritorno, inclusi l’aiuto al ritorno e la consulenza per il ritorno, nonché le prestazioni finanziarie legate al ritorno;
 - c. allestire statistiche;
-- d.[^568] trasmettere statistiche nonché i dati personali di cui all’articolo 105 capoverso 2 all’agenzia dell’Unione europea responsabile della sorveglianza delle frontiere esterne Schengen sulla base del regolamento (UE) 2019/1896[^569].
+- d.[^570] trasmettere statistiche nonché i dati personali di cui all’articolo 105 capoverso 2 all’agenzia dell’Unione europea responsabile della sorveglianza delle frontiere esterne Schengen sulla base del regolamento (UE) 2019/1896[^571].
 
 ###### Art. 109g Contenuto
 
@@ -2601,7 +2602,7 @@ Il sistema d’informazione serve a:
 
 Il sistema d’informazione contiene dati relativi agli stranieri:
 
-- a. il cui allontanamento deve essere eseguito o la cui espulsione secondo la presente legge o ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^570] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^571] deve essere eseguita;
+- a. il cui allontanamento deve essere eseguito o la cui espulsione secondo la presente legge o ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^572] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^573] deve essere eseguita;
 - b. che lasciano la Svizzera volontariamente;
 - c. che hanno chiesto una consulenza per il ritorno od ottenuto un aiuto al ritorno.
 
@@ -2611,12 +2612,12 @@ Il sistema d’informazione contiene le seguenti categorie di dati:
 
 - a. il cognome e il nome, la data di nascita e l’indirizzo (dati di base), il sesso, il luogo di nascita, la cittadinanza, l’etnia, la religione, la lingua madre, lo stato civile dello straniero e il nome dei suoi genitori;
 - b. i dati biometrici;
-- c. la parte del fascicolo in forma elettronica riguardante il ritorno, di cui all’articolo 4 capoverso 1 lettera d della legge federale del 20 giugno 2003[^572] sul sistema d’informazione per il settore degli stranieri e dell’asilo;
+- c. la parte del fascicolo in forma elettronica riguardante il ritorno, di cui all’articolo 4 capoverso 1 lettera d della legge federale del 20 giugno 2003[^574] sul sistema d’informazione per il settore degli stranieri e dell’asilo;
 - d. il tipo di allontanamento o il ritorno volontario, il documento di viaggio utilizzato e le prestazioni finanziarie da versare al momento della partenza;
 - e. i dati relativi alla consulenza per il ritorno e alla concessione di un aiuto al ritorno;
 - f. i dati relativi alle misure volte a ottenere i documenti di viaggio;
 - g. i dati necessari alla gestione e al controllo delle diverse fasi della partenza dalla Svizzera;
-- h.[^573] i dati medici che devono essere comunicati allo Stato Dublino competente prima di un trasferimento o che sono necessari alla valutazione dell’idoneità al trasporto di una persona;
+- h.[^575] i dati medici che devono essere comunicati allo Stato Dublino competente prima di un trasferimento o che sono necessari alla valutazione dell’idoneità al trasporto di una persona;
 - i. il risultato della consultazione del RIPOL e del SIS;
 - j. i dati relativi al luogo, alla durata e al tipo di carcerazione;
 - k. le caratteristiche comportamentali della persona e le misure coercitive che possono essere o sono state applicate durante il volo;
@@ -2645,7 +2646,7 @@ Hanno accesso al sistema d’informazione, limitatamente ai dati menzionati tra 
 
 ###### Art. 109i Terzi incaricati
 
-<sup>1</sup> La SEM e le autorità cantonali incaricate dell’attuazione del ritorno possono delegare determinati compiti nel quadro dell’aiuto al ritorno ai consultori per il ritorno (art. 93 cpv. 1 lett. a LAsi[^574]) e alle organizzazioni internazionali (art. 93 cpv. 3 LAsi). Inoltre possono delegare a terzi compiti nel quadro dell’organizzazione del viaggio di ritorno secondo l’articolo 71 lettera b della presente legge.
+<sup>1</sup> La SEM e le autorità cantonali incaricate dell’attuazione del ritorno possono delegare determinati compiti nel quadro dell’aiuto al ritorno ai consultori per il ritorno (art. 93 cpv. 1 lett. a LAsi[^576]) e alle organizzazioni internazionali (art. 93 cpv. 3 LAsi). Inoltre possono delegare a terzi compiti nel quadro dell’organizzazione del viaggio di ritorno secondo l’articolo 71 lettera b della presente legge.
 
 <sup>2</sup>
 
@@ -2672,13 +2673,13 @@ Il Consiglio federale disciplina:
 - c. le misure protettive tecniche e organizzative volte a impedire il trattamento non autorizzato dei dati personali;
 - d. la durata di conservazione e la distruzione dei dati.
 
-## Sezione 6: Eurodac[^575]
+## Sezione 6: Eurodac[^577]
 
-###### Art. 109k[^576] Sistema d’informazione Eurodac
+###### Art. 109k[^578] Sistema d’informazione Eurodac
 
 <sup>1</sup>
 
-In virtù del regolamento (UE) 2024/1358[^577] il Sistema d’informazione Eurodac (Eurodac) contiene i dati personali dei cittadini di Stati terzi di età non inferiore a sei anni che:
+In virtù del regolamento (UE) 2024/1358[^579] il Sistema d’informazione Eurodac (Eurodac) contiene i dati personali dei cittadini di Stati terzi di età non inferiore a sei anni che:
 
 - a. hanno depositato una domanda d’asilo;
 - b. partecipano a una procedura di ammissione di gruppi di rifugiati o sono ammessi nel quadro di una siffatta procedura;
@@ -2698,11 +2699,11 @@ Le seguenti categorie di dati vengono trasmesse all’Eurodac tramite un’inter
 
 <sup>3</sup> I dati di cui al capoverso 2 lettere a e b vengono registrati in modo automatizzato nell’archivio comune di dati di identità (CIR).
 
-###### Art. 109l[^578] Registrazione, consultazione e trattamento dei dati nell’Eurodac
+###### Art. 109l[^580] Registrazione, consultazione e trattamento dei dati nell’Eurodac
 
 <sup>1</sup>
 
-Il Corpo delle guardie di confine e le autorità cantonali e comunali di polizia o competenti in materia di stranieri rilevano senza indugio le impronte di tutte le dita, l’immagine del volto e gli altri dati previsti dal regolamento (UE) 2024/1358[^579] degli stranieri di età non inferiore a sei anni che:
+Il Corpo delle guardie di confine e le autorità cantonali e comunali di polizia o competenti in materia di stranieri rilevano senza indugio le impronte di tutte le dita, l’immagine del volto e gli altri dati previsti dal regolamento (UE) 2024/1358[^581] degli stranieri di età non inferiore a sei anni che:
 
 - a. entrano illegalmente in Svizzera da uno Stato che non è vincolato da un accordo di associazione alla normativa di Dublino e non vengono né respinti alla frontiera né trattenuti o incarcerati in vista del rinvio per l’intero periodo tra il rintraccio e l’allontanamento;
 - b. soggiornano illegalmente in Svizzera.
@@ -2717,7 +2718,7 @@ Il Corpo delle guardie di confine e le autorità cantonali e comunali di polizia
 
 <sup>6</sup> Se gravi problemi tecnici impediscono la trasmissione dei dati, è accordato un termine supplementare di 48 ore per adottare le misure necessarie al fine di garantire il funzionamento del sistema.
 
-<sup>7</sup> Nel quadro dell’applicazione degli Accordi di associazione alla normativa di Dublino[^580] la SEM è il punto di accesso nazionale. È responsabile della trasmissione e del trattamento dei dati e della comunicazione con l’unità centrale.
+<sup>7</sup> Nel quadro dell’applicazione degli Accordi di associazione alla normativa di Dublino[^582] la SEM è il punto di accesso nazionale. È responsabile della trasmissione e del trattamento dei dati e della comunicazione con l’unità centrale.
 
 <sup>8</sup> Se l’allontanamento è eseguito, la SEM comunica all’unità centrale la data dell’espulsione o della partenza dal territorio degli Stati Dublino.
 
@@ -2730,15 +2731,15 @@ Le autorità seguenti hanno accesso ai dati dell’Eurodac:
 - a. la SEM: per l’adempimento dei compiti che le incombono in quanto unità nazionale ETIAS;
 - b. la SEM, le rappresentanze e missioni svizzere all’estero, le autorità cantonali di migrazione competenti in materia di visti e le autorità comunali cui i Cantoni hanno delegato queste competenze, la Segreteria di Stato e la Direzione Politica del DFAE, nonché il Corpo delle guardie di confine e i posti di confine delle autorità di polizia dei Cantoni: nell’ambito della procedura di rilascio dei visti per il soggiorno di breve durata.
 
-<sup>11</sup> Gli articoli 102*b*, 102*c* e 102*e* LAsi[^581] si applicano alle procedure di cui ai capoversi 1–8.
+<sup>11</sup> Gli articoli 102*b*, 102*c* e 102*e* LAsi[^583] si applicano alle procedure di cui ai capoversi 1–8.
 
-###### Art. 109l<sup>bis</sup>[^582] Comunicazione di dati dell’Eurodac
+###### Art. 109l<sup>bis</sup>[^584] Comunicazione di dati dell’Eurodac
 
 <sup>1</sup> I dati personali registrati nell’Eurodac non possono essere trasmessi a Stati terzi, organizzazioni internazionali, enti privati o persone fisiche.
 
-<sup>2</sup> La SEM può tuttavia trasmettere dati a uno Stato terzo, se necessario per provare l’identità di cittadini di Stati terzi che soggiornano illegalmente in Svizzera ai fini del rimpatrio, purché siano rispettate le condizioni di cui all’articolo 50 del regolamento (UE) 2024/1358[^583].
+<sup>2</sup> La SEM può tuttavia trasmettere dati a uno Stato terzo, se necessario per provare l’identità di cittadini di Stati terzi che soggiornano illegalmente in Svizzera ai fini del rimpatrio, purché siano rispettate le condizioni di cui all’articolo 50 del regolamento (UE) 2024/1358[^585].
 
-###### Art. 109l<sup>ter</sup>[^584] Disposizioni esecutive relative all’Eurodac
+###### Art. 109l<sup>ter</sup>[^586] Disposizioni esecutive relative all’Eurodac
 
 Il Consiglio federale disciplina:
 
@@ -2748,7 +2749,7 @@ Il Consiglio federale disciplina:
 - d. le modalità relative alla sicurezza dei dati;
 - e. la collaborazione con i Cantoni.
 
-###### Art. 109l<sup>quater</sup>[^585] Confronto nell’Eurodac ai fini del perseguimento penale
+###### Art. 109l<sup>quater</sup>[^587] Confronto nell’Eurodac ai fini del perseguimento penale
 
 <sup>1</sup>
 
@@ -2759,7 +2760,7 @@ Nell’ambito dei loro compiti legali, le autorità seguenti possono chiedere al
 - c. il Ministero pubblico della Confederazione;
 - d. le autorità cantonali di polizia e di perseguimento penale nonché le autorità di polizia delle Città di Zurigo, Winterthur, Losanna, Chiasso e Lugano.
 
-<sup>2</sup> La Centrale operativa e d’allarme di fedpol costituisce l’autorità nazionale di verifica ai sensi dell’articolo 8 del regolamento (UE) 2024/1358[^586]. Verifica in particolare che le condizioni di cui all’articolo 33 del regolamento (UE) 2024/1358 relative al confronto da parte dell’autorità nell’Eurodac siano soddisfatte.
+<sup>2</sup> La Centrale operativa e d’allarme di fedpol costituisce l’autorità nazionale di verifica ai sensi dell’articolo 8 del regolamento (UE) 2024/1358[^588]. Verifica in particolare che le condizioni di cui all’articolo 33 del regolamento (UE) 2024/1358 relative al confronto da parte dell’autorità nell’Eurodac siano soddisfatte.
 
 <sup>3</sup> Se queste condizioni sono soddisfatte, l’autorità nazionale di verifica avvia una consultazione nell’Eurodac. Il confronto delle impronte digitali o dell’immagine del volto oppure la consultazione tramite dati alfanumerici nell’Eurodac avviene in modo automatizzato tramite il punto di accesso nazionale.
 
@@ -2769,10 +2770,10 @@ Nell’ambito dei loro compiti legali, le autorità seguenti possono chiedere al
 
 Ai sensi del capoverso 1, sono considerati:
 
-- a. reati di terrorismo: le fattispecie secondo gli articoli 258–260<sup>sexies</sup> e 275 CP[^587] nonché secondo l’articolo 74 della legge federale del 25 settembre 2015[^588] sulle attività informative;
-- b. reati gravi: i reati elencati nell’allegato 1 della legge del 12 giugno 2009[^589] sullo scambio di informazioni con gli Stati Schengen.
+- a. reati di terrorismo: le fattispecie secondo gli articoli 258–260<sup>sexies</sup> e 275 CP[^589] nonché secondo l’articolo 74 della legge federale del 25 settembre 2015[^590] sulle attività informative;
+- b. reati gravi: i reati elencati nell’allegato 1 della legge del 12 giugno 2009[^591] sullo scambio di informazioni con gli Stati Schengen.
 
-###### Art. 109l<sup>quinquies</sup>[^590] Controllo delle impronte digitali e dell’immagine del volto Eurodac
+###### Art. 109l<sup>quinquies</sup>[^592] Controllo delle impronte digitali e dell’immagine del volto Eurodac
 
 <sup>1</sup> Un esperto controlla le impronte digitali in caso di risultato positivo della consultazione automatica di Eurodac, se necessario per confermare tale risultato positivo.
 
@@ -2782,21 +2783,21 @@ Ai sensi del capoverso 1, sono considerati:
 
 <sup>4</sup> Se l’interessato contesta un risultato che non è stato controllato da un esperto, la SEM ordina un tale controllo qualora vi sia un fondato dubbio per quanto riguarda l’esattezza del rilevamento dei dati oppure la corrispondenza dei dati. Le impronte digitali e le immagini del volto fornite da Eurodac possono essere conservate a tal fine per un massimo di due mesi in AFIS.
 
-## Sezione 7:[^591] Sistema di gestione dei fascicoli personali e della documentazione
+## Sezione 7:[^593] Sistema di gestione dei fascicoli personali e della documentazione
 
 ###### Art. 109m
 
 La SEM, in collaborazione con il Tribunale amministrativo federale e le competenti autorità cantonali, gestisce un sistema di gestione automatizzata dei fascicoli personali e della documentazione.
 
-# Capitolo 14b: Interoperabilità tra i sistemi d’informazione Schengen/Dublino[^592]
+# Capitolo 14b: Interoperabilità tra i sistemi d’informazione Schengen/Dublino[^594]
 
-## Sezione 1: Servizio comune di confronto biometrico (sBMS)[^593]
+## Sezione 1: Servizio comune di confronto biometrico (sBMS)[^595]
 
-###### Art. 110[^594]
+###### Art. 110[^596]
 
 <sup>1</sup>
 
-Il servizio comune di confronto biometrico (sBMS) previsto dai regolamenti (UE) 2019/817[^595] e (UE) 2019/818[^596] contiene elementi relativi alle caratteristiche biometriche (template biometrici) ottenuti dai dati biometrici registrati nei seguenti sistemi d’informazione Schengen/Dublino:[^597]
+Il servizio comune di confronto biometrico (sBMS) previsto dai regolamenti (UE) 2019/817[^597] e (UE) 2019/818[^598] contiene elementi relativi alle caratteristiche biometriche (template biometrici) ottenuti dai dati biometrici registrati nei seguenti sistemi d’informazione Schengen/Dublino:[^599]
 
 - a. l’EES;
 - b. il C-VIS;
@@ -2807,15 +2808,15 @@ Il servizio comune di confronto biometrico (sBMS) previsto dai regolamenti (UE) 
 
 <sup>3</sup> Permette la consultazione trasversale dei sistemi d’informazione Schengen/Dublino di cui al capoverso 1 sulla base di dati biometrici.
 
-<sup>4</sup> Se dal confronto dei dati biometrici dei sistemi di cui al capoverso 1 risulta un riscontro positivo, il servizio di fedpol responsabile per il trattamento di dati biometrici può verificarlo manualmente per confermarne l’esattezza.[^598]
+<sup>4</sup> Se dal confronto dei dati biometrici dei sistemi di cui al capoverso 1 risulta un riscontro positivo, il servizio di fedpol responsabile per il trattamento di dati biometrici può verificarlo manualmente per confermarne l’esattezza.[^600]
 
-## Sezione 2:[^599] Archivio comune di dati di identità (CIR)
+## Sezione 2:[^601] Archivio comune di dati di identità (CIR)
 
 ###### Art. 110a Contenuto dell’archivio comune di dati di identità
 
 <sup>1</sup>
 
-L’archivio comune di dati di identità (CIR) previsto dai regolamenti (UE) 2019/817[^600] e (UE) 2019/818[^601] contiene i dati di identità, i dati relativi ai documenti di viaggio e i dati biometrici di cittadini di Stati terzi registrati nei seguenti sistemi d’informazione Schengen/Dublino:
+L’archivio comune di dati di identità (CIR) previsto dai regolamenti (UE) 2019/817[^602] e (UE) 2019/818[^603] contiene i dati di identità, i dati relativi ai documenti di viaggio e i dati biometrici di cittadini di Stati terzi registrati nei seguenti sistemi d’informazione Schengen/Dublino:
 
 - a. l’EES;
 - b. l’ETIAS;
@@ -2830,7 +2831,7 @@ L’archivio comune di dati di identità (CIR) previsto dai regolamenti (UE) 201
 
 Il CIR può essere consultato per identificare:
 
-- a. i cittadini di Stati terzi, se sono soddisfatte le condizioni di cui all’articolo 20 paragrafo 1 dei regolamenti (UE) 2019/817[^602] e (UE) 2019/818[^603];
+- a. i cittadini di Stati terzi, se sono soddisfatte le condizioni di cui all’articolo 20 paragrafo 1 dei regolamenti (UE) 2019/817[^604] e (UE) 2019/818[^605];
 - b. persone ignote in caso di incidenti, catastrofi naturali e atti violenti.
 
 <sup>2</sup> Le consultazioni di cui al capoverso 1 lettera a sono consentite soltanto per prevenire e contrastare l’immigrazione illegale, proteggere la sicurezza e l’ordine pubblici e salvaguardare la sicurezza interna.
@@ -2847,9 +2848,9 @@ Le autorità seguenti possono effettuare consultazioni:
 
 <sup>5</sup> La consultazione concernente le persone di cui al capoverso 1 lettera b è effettuata sulla base dei dati biometrici.
 
-###### Art. 110b<sup>bis</sup>[^604] Consultazione del CIR a fini di identificazione nell’ambito di accertamenti
+###### Art. 110b<sup>bis</sup>[^606] Consultazione del CIR a fini di identificazione nell’ambito di accertamenti
 
-<sup>1</sup> Il CIR può essere consultato nell’ambito di accertamenti al solo scopo di determinare l’identità di una persona secondo l’articolo 14 del regolamento (UE) 2024/1356[^605]; la consultazione deve essere avviata in presenza dell’interessato.
+<sup>1</sup> Il CIR può essere consultato nell’ambito di accertamenti al solo scopo di determinare l’identità di una persona secondo l’articolo 14 del regolamento (UE) 2024/1356[^607]; la consultazione deve essere avviata in presenza dell’interessato.
 
 <sup>2</sup>
 
@@ -2857,10 +2858,10 @@ Le autorità seguenti possono effettuare consultazioni:
 
 - a. il Corpo delle guardie di confine e le autorità cantonali e comunali di polizia per accertamenti secondo l’articolo 9*b*, se cittadini di Stati terzi attraversano illegalmente la frontiera esterna Schengen senza passare da un posto di confine autorizzato e vengono rintracciati;
 - b. le autorità cantonali e comunali di polizia nonché le autorità cantonali in materia di migrazione competenti e il Corpo delle guardie di confine, nella misura in cui a quest’ultimo incombano i controlli sulle persone, per accertamenti secondo l’articolo 9*c*, se cittadini di Stati terzi hanno attraversato illegalmente la frontiera esterna Schengen senza passare da un posto di confine autorizzato e sono stati rintracciati sul territorio nazionale;
-- c. le autorità cantonali di polizia competenti nonché il Corpo delle guardie di confine, nella misura in cui a quest’ultimo incomba il controllo alla frontiera, per accertamenti all’aeroporto secondo l’articolo 21*a* LAsi[^606];
+- c. le autorità cantonali di polizia competenti nonché il Corpo delle guardie di confine, nella misura in cui a quest’ultimo incomba il controllo alla frontiera, per accertamenti all’aeroporto secondo l’articolo 21*a* LAsi[^608];
 - d. la SEM per accertamenti nei centri della Confederazione secondo l’articolo 26 capoverso 1<sup>bis</sup> LAsi.
 
-<sup>3</sup> Se dalla consultazione emerge che i dati dell’interessato sono registrati nel CIR, l’autorità competente può consultare i dati personali menzionati negli articoli 18 paragrafo 1 dei regolamenti (UE) 2019/817[^607] e (UE) 2019/818[^608].
+<sup>3</sup> Se dalla consultazione emerge che i dati dell’interessato sono registrati nel CIR, l’autorità competente può consultare i dati personali menzionati negli articoli 18 paragrafo 1 dei regolamenti (UE) 2019/817[^609] e (UE) 2019/818[^610].
 
 ###### Art. 110c Consultazione del CIR ai fini dell’individuazione di identità multiple
 
@@ -2869,16 +2870,16 @@ Le autorità seguenti possono effettuare consultazioni:
 Le autorità seguenti possono consultare i dati e i riferimenti registrati nel CIR per individuare le identità multiple di cittadini di Stati terzi:
 
 - a. l’ufficio SIRENE, se è presente un collegamento con una segnalazione nel SIS;
-- b. l’UDSC e le autorità cantonali di polizia nell’ambito dei loro compiti di controllo alle frontiere esterne Schengen, se è presente un collegamento con un fascicolo individuale dell’EES contenente i dati personali di cui agli articoli 16–18 del regolamento (UE) 2017/2226[^609];
+- b. l’UDSC e le autorità cantonali di polizia nell’ambito dei loro compiti di controllo alle frontiere esterne Schengen, se è presente un collegamento con un fascicolo individuale dell’EES contenente i dati personali di cui agli articoli 16–18 del regolamento (UE) 2017/2226[^611];
 - c. la SEM, le rappresentanze svizzere all’estero e le missioni, le autorità cantonali di migrazione competenti in materia di visti e le autorità comunali cui i Cantoni hanno delegato queste competenze, la Segreteria di Stato e la Direzione politica del DFAE, l’UDSC e i posti di confine delle polizie cantonali, se è presente un collegamento con un fascicolo individuale del C‑VIS;
-- d. la SEM, nell’ambito dell’adempimento dei propri compiti in veste di unità nazionale ETIAS, se è presente un collegamento con un fascicolo di domanda ETIAS contenente i dati di cui all’articolo 19 paragrafo 3 del regolamento (UE) 2018/1240[^610];
-- e.[^611] la SEM, le autorità cantonali di migrazione e di polizia nonché il Corpo delle guardie di confine nell’ambito dei loro compiti nel settore dell’asilo e degli stranieri in relazione all’accesso ai dati Eurodac, se è presente un collegamento con una serie di dati personali Eurodac secondo il regolamento (UE) 2024/1358[^612].
+- d. la SEM, nell’ambito dell’adempimento dei propri compiti in veste di unità nazionale ETIAS, se è presente un collegamento con un fascicolo di domanda ETIAS contenente i dati di cui all’articolo 19 paragrafo 3 del regolamento (UE) 2018/1240[^612];
+- e.[^613] la SEM, le autorità cantonali di migrazione e di polizia nonché il Corpo delle guardie di confine nell’ambito dei loro compiti nel settore dell’asilo e degli stranieri in relazione all’accesso ai dati Eurodac, se è presente un collegamento con una serie di dati personali Eurodac secondo il regolamento (UE) 2024/1358[^614].
 
-<sup>2</sup> Se nel CIR è presente un collegamento tra dati di più sistemi d’informazione che indica una frode di identità, le autorità di cui al capoverso 1 possono consultare i dati e i riferimenti registrati nel CIR, nella misura in cui hanno accesso all’EES, all’ETIAS, al C‑VIS, all’Eurodac o al SIS in virtù della presente legge o della legge federale del 13 giugno 2008[^613] sui sistemi d’informazione di polizia della Confederazione.
+<sup>2</sup> Se nel CIR è presente un collegamento tra dati di più sistemi d’informazione che indica una frode di identità, le autorità di cui al capoverso 1 possono consultare i dati e i riferimenti registrati nel CIR, nella misura in cui hanno accesso all’EES, all’ETIAS, al C‑VIS, all’Eurodac o al SIS in virtù della presente legge o della legge federale del 13 giugno 2008[^615] sui sistemi d’informazione di polizia della Confederazione.
 
 ###### Art. 110d Consultazione del CIR ai fini della prevenzione, dell’individuazione e dell’investigazione di reati di terrorismo o altri reati gravi
 
-<sup>1</sup> Il CIR può essere consultato in singoli casi ai fini della prevenzione, dell’individuazione e dell’investigazione di reati di terrorismo o altri reati gravi, se le condizioni di cui all’articolo 22 paragrafo 1 dei regolamenti (UE) 2019/817[^614] e (UE) 2019/818[^615] sono adempiute.
+<sup>1</sup> Il CIR può essere consultato in singoli casi ai fini della prevenzione, dell’individuazione e dell’investigazione di reati di terrorismo o altri reati gravi, se le condizioni di cui all’articolo 22 paragrafo 1 dei regolamenti (UE) 2019/817[^616] e (UE) 2019/818[^617] sono adempiute.
 
 <sup>2</sup>
 
@@ -2888,17 +2889,17 @@ Le autorità seguenti possono effettuare tali consultazioni:
 - b. il SIC;
 - c. il Ministero pubblico della Confederazione;
 - d. le autorità cantonali di polizia e di perseguimento penale nonché le autorità di polizia delle Città di Zurigo, Winterthur, Losanna, Chiasso e Lugano.
-- e.[^616] i collaboratori dell’UDSC addetti al perseguimento penale.
+- e.[^618] i collaboratori dell’UDSC addetti al perseguimento penale.
 
 <sup>3</sup> Se dalla consultazione risulta che nel CIR sono presenti dati, il risultato viene visualizzato come riferimento al sistema d’informazione Schengen/Dublino interessato.
 
 <sup>4</sup> Per ottenere i dati del sistema d’informazione interessato, le autorità di cui al capoverso 1 devono richiederli alla Centrale operativa di fedpol. Si applicano le condizioni e le procedure previste per il sistema d’informazione in questione.
 
-## Sezione 3:[^617] Portale di ricerca europeo (ESP)
+## Sezione 3:[^619] Portale di ricerca europeo (ESP)
 
 ###### Art. 110e
 
-<sup>1</sup> Il portale di ricerca europeo (ESP) previsto dai regolamenti (UE) 2019/817[^618] e (UE) 2019/818[^619] permette la consultazione trasversale dell’EES, dell’ETIAS, del C‑VIS, dell’Eurodac, del SIS, delle banche dati di Interpol sui documenti di viaggio rubati e smarriti (ASF-SLTD) e sui documenti di viaggio associati a segnalazioni (TDAWN), dei dati Europol nonché del CIR.
+<sup>1</sup> Il portale di ricerca europeo (ESP) previsto dai regolamenti (UE) 2019/817[^620] e (UE) 2019/818[^621] permette la consultazione trasversale dell’EES, dell’ETIAS, del C‑VIS, dell’Eurodac, del SIS, delle banche dati di Interpol sui documenti di viaggio rubati e smarriti (ASF-SLTD) e sui documenti di viaggio associati a segnalazioni (TDAWN), dei dati Europol nonché del CIR.
 
 <sup>2</sup> Le autorità che hanno accesso ad almeno uno dei sistemi d’informazione di cui al capoverso 1 possono accedere, mediante procedura di richiamo, all’ESP.
 
@@ -2906,11 +2907,11 @@ Le autorità seguenti possono effettuare tali consultazioni:
 
 <sup>4</sup> Le autorità possono visualizzare soltanto i dati provenienti dai sistemi d’informazione di cui al capoverso 1 cui sono autorizzate ad accedere nonché il tipo di collegamento tra i dati secondo gli articoli 30–33 dei regolamenti (UE) 2019/817 e (UE) 2019/818.
 
-## Sezione 4:[^620] Rilevatore di identità multiple (MID)
+## Sezione 4:[^622] Rilevatore di identità multiple (MID)
 
 ###### Art. 110f Contenuto del rilevatore di identità multiple (MID)
 
-<sup>1</sup> Il rilevatore di identità multiple (MID) previsto dai regolamenti (UE) 2019/817[^621] e (EU) 2019/818[^622] serve a svolgere le verifiche di identità e a contrastare la frode di identità.
+<sup>1</sup> Il rilevatore di identità multiple (MID) previsto dai regolamenti (UE) 2019/817[^623] e (EU) 2019/818[^624] serve a svolgere le verifiche di identità e a contrastare la frode di identità.
 
 <sup>2</sup> Se vengono registrati o aggiornati dati nell’EES, nell’ETIAS, nel C-VIS, nel SIS o nell’Eurodac, è automaticamente avviata una procedura di rilevazione delle identità multiple nel CIR e nel SIS.
 
@@ -2929,33 +2930,33 @@ Tale procedura di rilevazione consiste nel confrontare i seguenti dati con i dat
 
 <sup>2</sup> La verifica manuale delle identità diverse compete all’autorità che ha registrato o aggiornato i dati nei sistemi d’informazione Schengen/Dublino di cui all’articolo 110*f* capoverso 2. In caso di collegamenti con segnalazioni nel SIS riguardanti il settore di polizia, è competente l’Ufficio SIRENE.
 
-<sup>3</sup> La verifica manuale delle identità diverse è eseguita conformemente all’articolo 29 dei regolamenti (UE) 2019/817[^623] e (UE) 2019/818[^624].
+<sup>3</sup> La verifica manuale delle identità diverse è eseguita conformemente all’articolo 29 dei regolamenti (UE) 2019/817[^625] e (UE) 2019/818[^626].
 
 <sup>4</sup> Se nell’ambito di una verifica manuale si accerta l’esistenza di un’identità multipla illecita o che una persona è registrata in più sistemi d’informazione Schengen/ Dublino, la procedura è retta rispettivamente dagli articoli 32 e 33 dei regolamenti (UE) 2019/817 e (UE) 2019/818.
 
-## Sezione 5: Comunicazione dei dati e responsabilità per il trattamento di dati[^625]
+## Sezione 5: Comunicazione dei dati e responsabilità per il trattamento di dati[^627]
 
-###### Art. 110h[^626] Comunicazione di dati dell’sBMS, del CIR e del MID
+###### Art. 110h[^628] Comunicazione di dati dell’sBMS, del CIR e del MID
 
-La comunicazione di dati dell’sBMS, del CIR e del MID è retta dall’articolo 50 dei regolamenti (UE) 2019/817[^627] e (UE) 2019/818[^628].
+La comunicazione di dati dell’sBMS, del CIR e del MID è retta dall’articolo 50 dei regolamenti (UE) 2019/817[^629] e (UE) 2019/818[^630].
 
-###### Art. 110i[^629] Responsabilità per il trattamento di dati nell’sBMS, nel CIR e nel MID
+###### Art. 110i[^631] Responsabilità per il trattamento di dati nell’sBMS, nel CIR e nel MID
 
-La responsabilità per il trattamento di dati nell’sBMS, nel CIR e nel MID è retta dall’articolo 40 dei regolamenti (UE) 2019/817[^630] e (UE) 2019/818[^631].
+La responsabilità per il trattamento di dati nell’sBMS, nel CIR e nel MID è retta dall’articolo 40 dei regolamenti (UE) 2019/817[^632] e (UE) 2019/818[^633].
 
-###### Art. 111[^632]
+###### Art. 111[^634]
 
-# Capitolo 14c:[^633] Protezione dei dati nell’ambito degli Accordi di associazione alla normativa di Schengen e di Dublino[^634]
+# Capitolo 14c:[^635] Protezione dei dati nell’ambito degli Accordi di associazione alla normativa di Schengen e di Dublino[^636]
 
-###### Art. 111a Comunicazione di dati[^635]
+###### Art. 111a Comunicazione di dati[^637]
 
-<sup>1</sup> La comunicazione di dati personali alle autorità competenti di Stati vincolati da un accordo di associazione alla normativa di Schengen e di Dublino è parificata alla comunicazione di dati personali tra organi federali.[^636]
+<sup>1</sup> La comunicazione di dati personali alle autorità competenti di Stati vincolati da un accordo di associazione alla normativa di Schengen e di Dublino è parificata alla comunicazione di dati personali tra organi federali.[^638]
 
-<sup>2</sup> La SEM trasmette i dati personali di cui all’articolo 105 capoverso 2 all’agenzia dell’Unione europea responsabile della sorveglianza delle frontiere esterne Schengen, se quest’ultima ne necessita per lo svolgimento dei compiti di cui all’articolo 87 paragrafo 1 lettera b del regolamento (UE) 2019/1896[^637]. Tale comunicazione è parificata alla comunicazione di dati personali tra organi federali.[^638]
+<sup>2</sup> La SEM trasmette i dati personali di cui all’articolo 105 capoverso 2 all’agenzia dell’Unione europea responsabile della sorveglianza delle frontiere esterne Schengen, se quest’ultima ne necessita per lo svolgimento dei compiti di cui all’articolo 87 paragrafo 1 lettera b del regolamento (UE) 2019/1896[^639]. Tale comunicazione è parificata alla comunicazione di dati personali tra organi federali.[^640]
 
-<sup>3</sup> Lo scambio d’informazioni tra la SEM e le autorità competenti di altri Stati Dublino nel quadro dell’Accordo di associazione alla normativa di Dublino avviene tramite la rete di comunicazione elettronica dell’Unione europea per la procedura Dublino.[^639]
+<sup>3</sup> Lo scambio d’informazioni tra la SEM e le autorità competenti di altri Stati Dublino nel quadro dell’Accordo di associazione alla normativa di Dublino avviene tramite la rete di comunicazione elettronica dell’Unione europea per la procedura Dublino.[^641]
 
-###### Art. 111a<sup>bis</sup>[^640] Scambio d’informazioni sullo stato di salute di una persona prima del suo trasferimento nello Stato Dublino competente
+###### Art. 111a<sup>bis</sup>[^642] Scambio d’informazioni sullo stato di salute di una persona prima del suo trasferimento nello Stato Dublino competente
 
 <sup>1</sup>
 
@@ -2991,19 +2992,19 @@ In tale qualità può servirsi di procedure informatizzate per comunicare e rich
 
 <sup>3</sup> Le rappresentanze svizzere all’estero possono scambiare con i servizi omologhi degli Stati vincolati da un accordo di associazione alla normativa di Schengen i dati necessari alla cooperazione consolare *in loco*, segnatamente informazioni relative all’impiego di documenti falsificati o contraffatti e a reti di passatori nonché dati appartenenti alle categorie indicate nel capoverso 2.
 
-<sup>4</sup> Il Consiglio federale può modificare le categorie di dati personali indicate nel capoverso 2 per adeguarle agli ultimi sviluppi dell’*acquis* di Schengen. Consulta in merito l’ Incaricato federale della protezione dei dati e della trasparenza (IFPDT)[^641].
+<sup>4</sup> Il Consiglio federale può modificare le categorie di dati personali indicate nel capoverso 2 per adeguarle agli ultimi sviluppi dell’*acquis* di Schengen. Consulta in merito l’ Incaricato federale della protezione dei dati e della trasparenza (IFPDT)[^643].
 
 ###### Art. 111c Scambio di dati
 
-<sup>1</sup> Le autorità competenti per i controlli di frontiera e le imprese di trasporto possono scambiarsi i dati personali necessari per soddisfare l’obbligo di diligenza di cui all’articolo 92 e l’obbligo di assistenza di cui all’articolo 93.[^642]
+<sup>1</sup> Le autorità competenti per i controlli di frontiera e le imprese di trasporto possono scambiarsi i dati personali necessari per soddisfare l’obbligo di diligenza di cui all’articolo 92 e l’obbligo di assistenza di cui all’articolo 93.[^644]
 
 <sup>2</sup> A tale scopo possono comunicare e richiamare segnatamente i dati personali di cui all’articolo 111*b* capoverso 2 lettere b–d.
 
-<sup>3</sup> Gli articoli 109*l*<sup>bis</sup>, 111*a* e 111*d* si applicano per analogia.[^643]
+<sup>3</sup> Gli articoli 109*l*<sup>bis</sup>, 111*a* e 111*d* si applicano per analogia.[^645]
 
 ###### Art. 111d Comunicazione di dati a Stati terzi
 
-<sup>1</sup> Dati personali possono essere comunicati a Stati terzi soltanto se questi garantiscono una protezione adeguata dei dati ai sensi dell’articolo 16 capoverso 1 LPD[^644].[^645]
+<sup>1</sup> Dati personali possono essere comunicati a Stati terzi soltanto se questi garantiscono una protezione adeguata dei dati ai sensi dell’articolo 16 capoverso 1 LPD[^646].[^647]
 
 <sup>2</sup>
 
@@ -3011,19 +3012,19 @@ Qualora non garantisca una protezione adeguata, allo Stato terzo possono essere 
 
 - a. la persona interessata ha dato il suo consenso conformemente all’articolo 6 capoversi 6 e, se del caso, 7 LPD;
 - b. la comunicazione è necessaria per proteggere la vita o l’integrità fisica della persona interessata e non è possibile ottenere il suo consenso entro un termine ragionevole; o
-- c. la comunicazione è necessaria per tutelare un interesse pubblico preponderante o per accertare, esercitare o far valere un diritto in giustizia o dinanzi a un’altra autorità estera competente.[^646]
+- c. la comunicazione è necessaria per tutelare un interesse pubblico preponderante o per accertare, esercitare o far valere un diritto in giustizia o dinanzi a un’altra autorità estera competente.[^648]
 
 <sup>3</sup> Oltre che nei casi indicati nel capoverso 2, possono essere comunicati dati personali anche quando, nel caso specifico, garanzie sufficienti assicurano una protezione adeguata della persona interessata.
 
 <sup>4</sup> Il Consiglio federale definisce la portata delle garanzie da prestare e le relative modalità.
 
-<sup>5</sup> … [^647]
+<sup>5</sup> … [^649]
 
-###### Art. 111e[^648]
+###### Art. 111e[^650]
 
-###### Art. 111f[^649]
+###### Art. 111f[^651]
 
-###### Art. 111g[^650] Vigilanza sul trattamento dei dati nell’ambito della cooperazione Schengen
+###### Art. 111g[^652] Vigilanza sul trattamento dei dati nell’ambito della cooperazione Schengen
 
 <sup>1</sup> Le autorità cantonali di protezione dei dati e l’IFPDT cooperano nell’ambito delle rispettive competenze.
 
@@ -3031,25 +3032,25 @@ Qualora non garantisca una protezione adeguata, allo Stato terzo possono essere 
 
 <sup>3</sup> Per l’esecuzione dei suoi compiti coopera con il Responsabile europeo della protezione dei dati, per il quale funge da autorità nazionale di vigilanza.
 
-###### Art. 111h[^651]
+###### Art. 111h[^653]
 
-###### Art. 111i[^652]
+###### Art. 111i[^654]
 
-###### Art. 111j[^653]
+###### Art. 111j[^655]
 
 # Capitolo 15: Rimedi giuridici
 
-###### Art. 112 …[^654]
+###### Art. 112 …[^656]
 
 <sup>1</sup> La procedura delle autorità federali è retta dalle disposizioni generali sull’organizzazione giudiziaria federale.
 
 <sup>2</sup> Le disposizioni relative alla sospensione dei termini non si applicano alle procedure previste negli articoli 65 e 76 capoverso 1 lettera b numero 5.
 
-###### Art. 113 e 114[^655]
+###### Art. 113–114[^657]
 
 # Capitolo 16: Disposizioni penali e sanzioni amministrative
 
-## Sezione 1: Disposizioni penali[^656]
+## Sezione 1: Disposizioni penali[^658]
 
 ###### Art. 115 Entrata, partenza o soggiorno illegali e attività lucrativa senza autorizzazione
 
@@ -3062,15 +3063,15 @@ Qualora non garantisca una protezione adeguata, allo Stato terzo possono essere 
 - c. esercita senza permesso un’attività lucrativa in Svizzera;
 - d. entra o lascia la Svizzera senza passare per un posto di confine prescritto (art. 7).
 
-<sup>2</sup> È punito con la stessa pena lo straniero che, lasciata la Svizzera o le zone di transito internazionali degli aeroporti, entra o fa preparativi per entrare nel territorio nazionale di un altro Stato violando le disposizioni ivi vigenti in materia d’entrata.[^657]
+<sup>2</sup> È punito con la stessa pena lo straniero che, lasciata la Svizzera o le zone di transito internazionali degli aeroporti, entra o fa preparativi per entrare nel territorio nazionale di un altro Stato violando le disposizioni ivi vigenti in materia d’entrata.[^659]
 
 <sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa.
 
-<sup>4</sup> Se è pendente una procedura di allontanamento o di espulsione, il procedimento penale avviato esclusivamente in seguito a un reato di cui al capoverso 1 lettera a, b o d è sospeso fino alla chiusura definitiva della procedura di allontanamento o di espulsione. Se è prevista una procedura di allontanamento o di espulsione, il procedimento penale può essere sospeso.[^658]
+<sup>4</sup> Se è pendente una procedura di allontanamento o di espulsione, il procedimento penale avviato esclusivamente in seguito a un reato di cui al capoverso 1 lettera a, b o d è sospeso fino alla chiusura definitiva della procedura di allontanamento o di espulsione. Se è prevista una procedura di allontanamento o di espulsione, il procedimento penale può essere sospeso.[^660]
 
-<sup>5</sup> Se la pronuncia o l’esecuzione di una pena prevista per un reato di cui al capoverso 1 lettera a, b o d ostacola l’immediata esecuzione di una decisione, passata in giudicato, di allontanamento o di espulsione, l’autorità competente prescinde dal procedimento penale, dal rinvio a giudizio o dalla punizione.[^659]
+<sup>5</sup> Se la pronuncia o l’esecuzione di una pena prevista per un reato di cui al capoverso 1 lettera a, b o d ostacola l’immediata esecuzione di una decisione, passata in giudicato, di allontanamento o di espulsione, l’autorità competente prescinde dal procedimento penale, dal rinvio a giudizio o dalla punizione.[^661]
 
-<sup>6</sup> I capoversi 4 e 5 non si applicano se lo straniero è di nuovo entrato in Svizzera violando un divieto d’entrata o se con il suo comportamento ha impedito l’esecuzione dell’allontanamento o dell’espulsione.[^660]
+<sup>6</sup> I capoversi 4 e 5 non si applicano se lo straniero è di nuovo entrato in Svizzera violando un divieto d’entrata o se con il suo comportamento ha impedito l’esecuzione dell’allontanamento o dell’espulsione.[^662]
 
 ###### Art. 116 Incitazione all’entrata, alla partenza o al soggiorno illegali
 
@@ -3079,28 +3080,28 @@ Qualora non garantisca una protezione adeguata, allo Stato terzo possono essere 
 È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiunque:
 
 - a. in Svizzera o all’estero, facilita o aiuta a preparare l’entrata, la partenza o il soggiorno illegali di uno straniero;
-- a<sup>bis</sup>.[^661] dalla Svizzera, facilita o aiuta a preparare l’entrata, il transito, la partenza o il soggiorno illegali di uno straniero in uno Stato Schengen;
+- a<sup>bis</sup>.[^663] dalla Svizzera, facilita o aiuta a preparare l’entrata, il transito, la partenza o il soggiorno illegali di uno straniero in uno Stato Schengen;
 - b. procura un’attività lucrativa in Svizzera a uno straniero sprovvisto del permesso necessario;
-- c.[^662] facilita o aiuta a preparare l’entrata illegale di uno straniero nel territorio nazionale di un altro Stato, violando le disposizioni ivi vigenti in materia d’entrata, dopo che questi ha lasciato la Svizzera o le zone di transito internazionali degli aeroporti.
+- c.[^664] facilita o aiuta a preparare l’entrata illegale di uno straniero nel territorio nazionale di un altro Stato, violando le disposizioni ivi vigenti in materia d’entrata, dopo che questi ha lasciato la Svizzera o le zone di transito internazionali degli aeroporti.
 
-<sup>2</sup> …[^663]
+<sup>2</sup> …[^665]
 
 <sup>3</sup>
 
-La pena è una pena detentiva sino a cinque anni o una pena pecuniaria se l’autore:[^664]
+La pena è una pena detentiva sino a cinque anni o una pena pecuniaria se l’autore:[^666]
 
 - a. ha agito nell’intento di procurare a sé o ad altri un indebito arricchimento; o
 - b. ha agito per un’associazione o un gruppo di persone costituitosi per commettere ripetutamente tali atti.
 
 ###### Art. 117 Impiego di stranieri sprovvisti di permesso
 
-<sup>1</sup> Chiunque, in qualità di datore di lavoro, impiega intenzionalmente stranieri non autorizzati a esercitare un’attività lucrativa in Svizzera o fa capo in Svizzera a servizi transfrontalieri prestati da una persona che non dispone del relativo permesso, è punito con una pena detentiva fino a un anno o con una pena pecuniaria. Nei casi gravi, la pena è una pena detentiva sino a tre anni o una pena pecuniaria. …[^665]
+<sup>1</sup> Chiunque, in qualità di datore di lavoro, impiega intenzionalmente stranieri non autorizzati a esercitare un’attività lucrativa in Svizzera o fa capo in Svizzera a servizi transfrontalieri prestati da una persona che non dispone del relativo permesso, è punito con una pena detentiva fino a un anno o con una pena pecuniaria. Nei casi gravi, la pena è una pena detentiva sino a tre anni o una pena pecuniaria. …[^667]
 
-<sup>2</sup> Chiunque è già stato oggetto di una condanna passata in giudicato ai sensi del capoverso 1 ed entro cinque anni commette nuovamente un reato secondo il capoverso 1, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. …[^666]
+<sup>2</sup> Chiunque è già stato oggetto di una condanna passata in giudicato ai sensi del capoverso 1 ed entro cinque anni commette nuovamente un reato secondo il capoverso 1, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria. …[^668]
 
-<sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 20 000 franchi.[^667]
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 20 000 franchi.[^669]
 
-###### Art. 117a[^668] Violazione degli obblighi riguardanti l’annuncio dei posti vacanti
+###### Art. 117a[^670] Violazione degli obblighi riguardanti l’annuncio dei posti vacanti
 
 <sup>1</sup> Chiunque viola intenzionalmente l’obbligo di annunciare i posti di lavoro vacanti (art. 21*a* cpv. 3) o l’obbligo di condurre un colloquio di assunzione o un test di attitudine professionale (art. 21*a* cpv. 4), è punito con la multa fino a 40 000 franchi.
 
@@ -3114,7 +3115,7 @@ La pena è una pena detentiva sino a cinque anni o una pena pecuniaria se l’au
 
 <sup>3</sup>
 
-La pena è una pena detentiva sino a cinque anni o una pena pecuniaria se l’autore:[^669]
+La pena è una pena detentiva sino a cinque anni o una pena pecuniaria se l’autore:[^671]
 
 - a. ha agito al fine di procurare a sé o ad altri un indebito arricchimento; o
 - b. ha agito per un’associazione o un gruppo costituitisi per commettere tali reati in modo continuato.
@@ -3141,14 +3142,14 @@ Si può prescindere dal procedimento penale, dal rinvio a giudizio o dalla puniz
 - c. senza il necessario permesso, trasferisce la sua residenza in un altro Cantone (art. 37);
 - d. disattende le condizioni connesse al permesso (art. 32, 33 e 35);
 - e. viola l’obbligo di cooperare all’acquisizione dei documenti d’identità (art. 90 lett. c);
-- f.[^670] viola l’obbligo di notifica di cui all’articolo 85*a* capoversi 2 e 3<sup>bis</sup> o non ne osserva le condizioni (art. 85*a* cpv. 2–3<sup>bis</sup>);
-- g.[^671] si oppone ai controlli degli organi di controllo di cui all’articolo 85*a* capoverso 4 o li rende impossibili.
+- f.[^672] viola l’obbligo di notifica di cui all’articolo 85*a* capoversi 2 e 3<sup>bis</sup> o non ne osserva le condizioni (art. 85*a* cpv. 2–3<sup>bis</sup>);
+- g.[^673] si oppone ai controlli degli organi di controllo di cui all’articolo 85*a* capoverso 4 o li rende impossibili.
 
 <sup>2</sup> Il Consiglio federale può prevedere multe fino a 5000 franchi per infrazioni alle disposizioni d’esecuzione della presente legge.
 
-###### Art. 120a a 120c [^672]
+###### Art. 120a–120c[^674]
 
-###### Art. 120d[^673] Trattamento indebito di dati personali nei sistemi d’informazione
+###### Art. 120d[^675] Trattamento indebito di dati personali nei sistemi d’informazione
 
 È punito con la multa chi intenzionalmente, quale collaboratore di un’autorità competente per il trattamento dei dati, tratta i dati personali:
 
@@ -3157,17 +3158,17 @@ Si può prescindere dal procedimento penale, dal rinvio a giudizio o dalla puniz
 - c. dell’ETIAS per uno scopo diverso da quelli di cui agli articoli 108*e* e 108*f*;
 - d. del CIR per uno scopo diverso da quelli di cui agli articoli 110a–110d;
 - e. del MID per uno scopo diverso da quelli di cui agli articoli 110f e 110g;
-- f.[^674] dell’Eurodac per uno scopo diverso da quelli di cui agli articoli 109*k*–109*l*<sup>quater</sup> della presente legge nonché agli articoli 102*a*<sup>bis</sup>–102*a*<sup>quater</sup> e 102*c* capoversi 5 e 6 LAsi.
+- f.[^676] dell’Eurodac per uno scopo diverso da quelli di cui agli articoli 109*k*–109*l*<sup>quater</sup> della presente legge nonché agli articoli 102*a*<sup>bis</sup>–102*a*<sup>quater</sup> e 102*c* capoversi 5 e 6 LAsi.
 
-###### Art. 120e[^675] Perseguimento penale
+###### Art. 120e[^677] Perseguimento penale
 
 <sup>1</sup> Le infrazioni di cui agli articoli 115–120 e 120*d* sono perseguite e giudicate dai Cantoni. Se un’infrazione è stata commessa in più Cantoni, la competenza spetta al Cantone che per primo ha iniziato il perseguimento.
 
-<sup>2</sup> …[^676]
+<sup>2</sup> …[^678]
 
-## Sezione 2: Sanzioni amministrative[^677]
+## Sezione 2: Sanzioni amministrative[^679]
 
-###### Art. 121[^678] Messa al sicuro e confisca di documenti
+###### Art. 121[^680] Messa al sicuro e confisca di documenti
 
 <sup>1</sup> Conformemente alle istruzioni della SEM, le autorità e i servizi amministrativi possono confiscare i documenti di viaggio e d’identità falsi o falsificati, nonché i documenti di viaggio e d’identità autentici se vi sono indizi concreti per ritenere che vengano utilizzati abusivamente, oppure possono metterli al sicuro per riconsegnarli all’avente diritto.
 
@@ -3175,7 +3176,7 @@ Si può prescindere dal procedimento penale, dal rinvio a giudizio o dalla puniz
 
 <sup>3</sup> Sono considerati documenti d’identità ai sensi del capoverso 1 i documenti di legittimazione o qualsiasi altro documento che possa fornire indicazioni sull’identità dello straniero.
 
-###### Art. 122 Violazioni commesse dai datori di lavoro[^679]
+###### Art. 122 Violazioni commesse dai datori di lavoro[^681]
 
 <sup>1</sup> L’autorità competente respinge o accoglie solo in parte le domande di ammissione a favore di lavoratori stranieri che non hanno diritto al rilascio di un permesso, se le stesse sono presentate da un datore di lavoro che ha violato reiteratamente la presente legge.
 
@@ -3183,11 +3184,11 @@ Si può prescindere dal procedimento penale, dal rinvio a giudizio o dalla puniz
 
 <sup>3</sup> Le spese non coperte occasionate all’ente pubblico dal sostentamento, dall’infortunio, dalla malattia oppure dal viaggio di ritorno del lavoratore straniero non autorizzato a esercitare un’attività lucrativa sono a carico del datore di lavoro che lo ha assunto o che aveva l’intenzione di assumerlo.
 
-###### Art. 122a[^680] Violazioni dell’obbligo di diligenza delle imprese di trasporto aereo
+###### Art. 122a[^682] Violazioni dell’obbligo di diligenza delle imprese di trasporto aereo
 
-<sup>1</sup> Alle imprese di trasporto aereo che violano l’obbligo di diligenza di cui all’articolo 92 capoverso 1 o 1<sup>bis</sup> sono addebitati 4000 franchi per passeggero sprovvisto dei documenti di viaggio, delle autorizzazioni ai viaggi ETIAS, dei visti o dei titoli di soggiorno necessari, oppure soggetto a una restrizione d’entrata secondo l’articolo 65*a* o applicabile sulla base di un accordo con l’Unione europea.[^681] Nei casi gravi l’importo addebitato è di 16 000 franchi per passeggero. Nei casi di lieve entità si può prescindere dal procedimento.[^682]
+<sup>1</sup> Alle imprese di trasporto aereo che violano l’obbligo di diligenza di cui all’articolo 92 capoverso 1 o 1<sup>bis</sup> sono addebitati 4000 franchi per passeggero sprovvisto dei documenti di viaggio, delle autorizzazioni ai viaggi ETIAS, dei visti o dei titoli di soggiorno necessari, oppure soggetto a una restrizione d’entrata secondo l’articolo 65*a* o applicabile sulla base di un accordo con l’Unione europea.[^683] Nei casi gravi l’importo addebitato è di 16 000 franchi per passeggero. Nei casi di lieve entità si può prescindere dal procedimento.[^684]
 
-<sup>2</sup> Una violazione dell’obbligo di diligenza è presunta se l’impresa di trasporto aereo trasporta passeggeri sprovvisti dei documenti di viaggio, delle autorizzazioni ai viaggi ETIAS, dei visti o dei titoli di soggiorno necessari per l’entrata nello spazio Schengen o per il transito nelle zone di transito internazionali degli aeroporti e ai quali è rifiutata l’entrata.[^683]
+<sup>2</sup> Una violazione dell’obbligo di diligenza è presunta se l’impresa di trasporto aereo trasporta passeggeri sprovvisti dei documenti di viaggio, delle autorizzazioni ai viaggi ETIAS, dei visti o dei titoli di soggiorno necessari per l’entrata nello spazio Schengen o per il transito nelle zone di transito internazionali degli aeroporti e ai quali è rifiutata l’entrata.[^685]
 
 <sup>3</sup>
 
@@ -3198,17 +3199,17 @@ Non vi è violazione dell’obbligo di diligenza se l’impresa di trasporto aer
   - 1. la falsificazione o la contraffazione di un documento di viaggio, di un visto o di un titolo di soggiorno non era manifestamente riconoscibile,
   - 2. non era manifestamente riconoscibile che un documento di viaggio, un visto o un titolo di soggiorno non appartenesse al passeggero,
   - 3. in base al timbro sul documento di viaggio non era possibile determinare con chiarezza i giorni di soggiorno o gli ingressi autorizzati,
-  - 4.[^684] ha adottato tutte le misure organizzative necessarie e ragionevolmente esigibili per impedire il trasporto di persone sprovviste dei documenti di viaggio, delle autorizzazioni ai viaggi ETIAS, dei visti o dei titoli di soggiorno necessari per l’entrata nello spazio Schengen o il transito nelle zone di transito internazionali degli aeroporti,
-  - 5.[^685] a causa di un guasto dell’ETIAS non è stato possibile verificare se sussisteva un’autorizzazione ai viaggi ETIAS valida;
+  - 4.[^686] ha adottato tutte le misure organizzative necessarie e ragionevolmente esigibili per impedire il trasporto di persone sprovviste dei documenti di viaggio, delle autorizzazioni ai viaggi ETIAS, dei visti o dei titoli di soggiorno necessari per l’entrata nello spazio Schengen o il transito nelle zone di transito internazionali degli aeroporti,
+  - 5.[^687] a causa di un guasto dell’ETIAS non è stato possibile verificare se sussisteva un’autorizzazione ai viaggi ETIAS valida;
 - b. rende verosimile di essere stata costretta a trasportare il passeggero.
 
 <sup>4</sup> Il Consiglio federale può prevedere deroghe all’addebito di cui al capoverso 1, in particolare in situazioni di guerra o in caso di catastrofi naturali.
 
-###### Art. 122b[^686] Violazioni dell’obbligo di comunicazione delle imprese di trasporto aereo
+###### Art. 122b[^688] Violazioni dell’obbligo di comunicazione delle imprese di trasporto aereo
 
 <sup>1</sup> Alle imprese di trasporto aereo sono addebitati 4000 franchi per ogni volo per il quale hanno violato l’obbligo di comunicazione. Nei casi gravi l’importo addebitato è di 12 000 franchi per volo. Nei casi di lieve entità si può prescindere dal procedimento.
 
-<sup>2</sup> Una violazione dell’obbligo di comunicazione è presunta se l’impresa di trasporto aereo non trasmette tempestivamente i dati di cui all’articolo 92*a* capoverso 3 oppure se i dati trasmessi sono incompleti o errati.[^687]
+<sup>2</sup> Una violazione dell’obbligo di comunicazione è presunta se l’impresa di trasporto aereo non trasmette tempestivamente i dati di cui all’articolo 92*a* capoverso 3 oppure se i dati trasmessi sono incompleti o errati.[^689]
 
 <sup>3</sup>
 
@@ -3217,7 +3218,7 @@ Non vi è violazione dell’obbligo di comunicazione se l’impresa di trasporto
 - a. nel caso specifico la trasmissione non era possibile per motivi tecnici a essa non imputabili; o
 - b. ha adottato tutte le misure organizzative necessarie e ragionevolmente esigibili per impedire una violazione dell’obbligo di comunicazione.
 
-###### Art. 122c[^688] Disposizioni comuni relative alle sanzioni nei confronti delle imprese di trasporto aereo
+###### Art. 122c[^690] Disposizioni comuni relative alle sanzioni nei confronti delle imprese di trasporto aereo
 
 <sup>1</sup> Gli articoli 122*a* e 122*b* si applicano indipendentemente dal fatto che l’obbligo di diligenza o di comunicazione sia stato violato in Svizzera o all’estero.
 
@@ -3225,10 +3226,10 @@ Non vi è violazione dell’obbligo di comunicazione se l’impresa di trasporto
 
 <sup>3</sup>
 
-La procedura è retta dalla legge federale del 20 dicembre 1968[^689] sulla procedura amministrativa. Il procedimento deve essere avviato:
+La procedura è retta dalla legge federale del 20 dicembre 1968[^691] sulla procedura amministrativa. Il procedimento deve essere avviato:
 
 - a. in caso di violazione dell’obbligo di diligenza: entro due anni dal rifiuto dell’entrata;
-- b.[^690] in caso di violazione dell’obbligo di comunicazione: entro due anni dalla data in cui i dati avrebbero dovuto essere trasmessi conformemente all’articolo 92*a* capoverso 1.
+- b.[^692] in caso di violazione dell’obbligo di comunicazione: entro due anni dalla data in cui i dati avrebbero dovuto essere trasmessi conformemente all’articolo 92*a* capoverso 1.
 
 # Capitolo 17: Emolumenti
 
@@ -3248,9 +3249,9 @@ La procedura è retta dalla legge federale del 20 dicembre 1968[^689] sulla proc
 
 <sup>2</sup> I Cantoni emanano le disposizioni necessarie per l’applicazione della presente legge.
 
-###### Art. 124a[^691] Relazione tra l’espulsione e la direttiva 2008/115/CE
+###### Art. 124a[^693] Relazione tra l’espulsione e la direttiva 2008/115/CE
 
-La direttiva 2008/115/CE[^692] non si applica alla decisione e all’esecuzione dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^693] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^694].
+La direttiva 2008/115/CE[^694] non si applica alla decisione e all’esecuzione dell’espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> CP[^695] o dell’articolo 49*a* o 49*a*<sup>bis</sup> CPM[^696].
 
 ###### Art. 125 Abrogazione e modifica del diritto vigente
 
@@ -3266,13 +3267,13 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>4</sup> Se più favorevoli all’autore, le disposizioni penali della presente legge si applicano anche alle infrazioni commesse prima della sua entrata in vigore.
 
-<sup>5</sup> L’articolo 102*e* vale unicamente per gli accordi di transito e di riammissione conclusi dopo il 1° marzo 1999.[^695]
+<sup>5</sup> L’articolo 102*e* vale unicamente per gli accordi di transito e di riammissione conclusi dopo il 1° marzo 1999.[^697]
 
-<sup>6</sup> Gli articoli 108 e 109 decadono con l’entrata in vigore della legge federale del 20 giugno 2003[^696] sul sistema d’informazione per il settore degli stranieri e dell’asilo.
+<sup>6</sup> Gli articoli 108 e 109 decadono con l’entrata in vigore della legge federale del 20 giugno 2003[^698] sul sistema d’informazione per il settore degli stranieri e dell’asilo.
 
-###### Art. 126a[^697] Disposizioni transitorie relative alla modifica del 16 dicembre 2005 della LAsi[^698]
+###### Art. 126a[^699] Disposizioni transitorie relative alla modifica del 16 dicembre 2005 della LAsi[^700]
 
-<sup>1</sup> Se, prima dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005, sorge un motivo per l’allestimento di un conteggio intermedio o finale secondo l’articolo 87 LAsi nel tenore del 26 giugno 1998[^699], il conteggio intermedio o finale e la liquidazione del saldo sono effettuati secondo il diritto previgente.
+<sup>1</sup> Se, prima dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005, sorge un motivo per l’allestimento di un conteggio intermedio o finale secondo l’articolo 87 LAsi nel tenore del 26 giugno 1998[^701], il conteggio intermedio o finale e la liquidazione del saldo sono effettuati secondo il diritto previgente.
 
 <sup>2</sup> Il Consiglio federale disciplina la procedura di conteggio, nonché l’entità e la durata del contributo speciale e del prelevamento di valori patrimoniali riguardo agli stranieri ammessi provvisoriamente che esercitavano un’attività lucrativa prima dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005 e nei cui confronti, al momento di tale entrata in vigore, non è insorto un motivo per l’allestimento di un conteggio finale.
 
@@ -3282,35 +3283,35 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>5</sup> Riguardo agli stranieri ammessi provvisoriamente in Svizzera al momento dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005, la Confederazione versa ai Cantoni, per la durata dell’ammissione provvisoria, ma al massimo per sette anni dall’arrivo in Svizzera, le somme forfettarie di cui agli articoli 88 capoversi 1 e 2 e 89 LAsi. La Confederazione versa inoltre ai Cantoni un contributo unico volto in particolare ad agevolare l’integrazione professionale di tali persone. Il Consiglio federale ne stabilisce l’ammontare.
 
-<sup>6</sup> Alle procedure secondo l’articolo 20 capoverso 1 lettera b della legge federale del 26 marzo 1931 concernente la dimora e il domicilio degli stranieri nel tenore del 19 dicembre 2003[^700], pendenti al momento dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005, si applica il diritto previgente.
+<sup>6</sup> Alle procedure secondo l’articolo 20 capoverso 1 lettera b della legge federale del 26 marzo 1931 concernente la dimora e il domicilio degli stranieri nel tenore del 19 dicembre 2003[^702], pendenti al momento dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005, si applica il diritto previgente.
 
 <sup>7</sup> Se l’ammissione provvisoria di uno straniero è stata soppressa prima dell’entrata in vigore della modifica della LAsi del 16 dicembre 2005 con decisione passata in giudicato, la Confederazione versa ai Cantoni una somma forfettaria unica di 15 000 franchi, sempreché tale persona non abbia ancora lasciato la Svizzera.
 
-###### Art. 126b[^701] Disposizioni transitorie della modifica dell’11 dicembre 2009
+###### Art. 126b[^703] Disposizioni transitorie della modifica dell’11 dicembre 2009
 
-Fino all’entrata in vigore del sistema nazionale visti, gli articoli 190*c* e 120*d* hanno il tenore seguente:
+Fino all’entrata in vigore del sistema nazionale visti, gli articoli 109*c* e 120*d* hanno il tenore seguente:
 
-…[^702]
+…[^704]
 
-###### Art. 126c[^703] Disposizione transitoria della modifica del 20 giugno 2014
+###### Art. 126c[^705] Disposizione transitoria della modifica del 20 giugno 2014
 
 I procedimenti penali amministrativi per violazione dell’obbligo di diligenza o di comunicazione pendenti al momento dell’entrata in vigore della modifica del 20 giugno 2014 della presente legge sono continuati secondo il diritto previgente.
 
-###### Art. 126d[^704] Disposizioni transitorie della modifica del 25 settembre 2015 della LAsi
+###### Art. 126d[^706] Disposizioni transitorie della modifica del 25 settembre 2015 della LAsi
 
 <sup>1</sup> Per i richiedenti l’asilo la cui domanda d’asilo non può essere trattata nei centri della Confederazione si applica per al massimo due anni il diritto anteriore.
 
-<sup>2</sup> Le procedure pendenti di cui agli articoli 76 capoverso 1 lettera b numero 5 e 76*a* capoverso 3 sono rette dagli articoli 80 capoversi 1 terzo periodo e 2<sup>bis</sup>e 80*a* capoversi 1 e 2 della presente legge, nonché dagli articoli 108 capoverso 4, 109 capoverso 3, 110 capoverso 4 lettera b e 111 lettera d LAsi[^705] nella loro versione anteriore.
+<sup>2</sup> Le procedure pendenti di cui agli articoli 76 capoverso 1 lettera b numero 5 e 76*a* capoverso 3 sono rette dagli articoli 80 capoversi 1 terzo periodo e 2<sup>bis</sup>e 80*a* capoversi 1 e 2 della presente legge, nonché dagli articoli 108 capoverso 4, 109 capoverso 3, 110 capoverso 4 lettera b e 111 lettera d LAsi[^707] nella loro versione anteriore.
 
-###### Art. 126e[^706] Disposizioni transitorie della modifica del 25 settembre 2020
+###### Art. 126e[^708] Disposizioni transitorie della modifica del 25 settembre 2020
 
 <sup>1</sup> L’obbligo di essere in possesso di un’autorizzazione ai viaggi ETIAS valida di cui all’articolo 5 capoverso 1 lettera a<sup>bis</sup> non si applica nei sei mesi che seguono l’entrata in vigore della modifica del 25 settembre 2020. Il Consiglio federale può prolungare questo termine.
 
 <sup>2</sup> Nei sei mesi successivi allo scadere del termine di cui al capoverso 1, le autorità competenti per i controlli alla frontiera consentono ai cittadini di uno Stato terzo che non sono in possesso di un’autorizzazione ai viaggi ETIAS valida, benché soggetti a tale obbligo, di entrare in Svizzera purché soddisfino tutte le altre condizioni di cui all’articolo 5 ed entrino per la prima volta nello spazio Schengen durante questi sei mesi. Il Consiglio federale può prolungare questo termine di al massimo sei mesi.
 
-###### Art. 126f[^707]
+###### Art. 126f[^709]
 
-###### Art. 126g[^708] Disposizione transitoria della modifica del 14 giugno 2024
+###### Art. 126g[^710] Disposizione transitoria della modifica del 14 giugno 2024
 
 Alle domande fondate sull’articolo 50 presentate prima dell’entrata in vigore della modifica del 14 giugno 2024 si applica il nuovo diritto.
 
@@ -3318,7 +3319,7 @@ Alle domande fondate sull’articolo 50 presentate prima dell’entrata in vigor
 
 Con l’entrata in vigore degli Accordi riguardanti l’associazione alla normativa di Schengen i seguenti articoli della presente legge sono adattati come segue:
 
-…[^709]
+…[^711]
 
 ###### Art. 128 Referendum ed entrata in vigore
 
@@ -3326,9 +3327,9 @@ Con l’entrata in vigore degli Accordi riguardanti l’associazione alla normat
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2008[^710] <br>Art. 92–95 e 127: 12 dicembre 2008[^711]
+Data dell’entrata in vigore: 1° gennaio 2008[^712] <br>Art. 92–95 e 127: 12 dicembre 2008[^713]
 
-# Disposizioni transitorie della modifica del 14 dicembre 2012[^712]
+# Disposizioni transitorie della modifica del 14 dicembre 2012[^714]
 
 <sup>1</sup> Fatto salvo il capoverso 2, le procedure pendenti al momento dell’entrata in vigore della modifica del 14 dicembre 2012 della presente legge sono rette dal nuovo diritto.
 
@@ -3344,21 +3345,21 @@ Allegato 1
 
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-- a. Accordo del 26 ottobre 2004[^713] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
-- b. Accordo del 26 ottobre 2004[^714] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i Comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. Accordo del 17 dicembre 2004[^715] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
-- d. Accordo del 28 aprile 2005[^716] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- e. Protocollo del 28 febbraio 2008[^717] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. Accordo del 26 ottobre 2004[^715] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (AAS);
+- b. Accordo del 26 ottobre 2004[^716] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i Comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. Accordo del 17 dicembre 2004[^717] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
+- d. Accordo del 28 aprile 2005[^718] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- e. Protocollo del 28 febbraio 2008[^719] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 # 2. Accordi di associazione alla normativa di Dublino
 
 Gli accordi di associazione alla normativa di Dublino comprendono:
 
-- a. Accordo del 26 ottobre 2004[^718] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera;
-- b. Accordo del 17 dicembre 2004[^719] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- c. Protocollo del 28 febbraio 2008[^720] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
-- d. Protocollo del 28 febbraio 2008[^721] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
-- e. Protocollo del 27 giugno 2019[^722] tra la Confederazione Svizzera, l’Unione europea e il Principato del Liechtenstein dell’Accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera riguardante l’accesso a Eurodac a fini di contrasto.
+- a. Accordo del 26 ottobre 2004[^720] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera;
+- b. Accordo del 17 dicembre 2004[^721] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. Protocollo del 28 febbraio 2008[^722] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- d. Protocollo del 28 febbraio 2008[^723] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- e. Protocollo del 27 giugno 2019[^724] tra la Confederazione Svizzera, l’Unione europea e il Principato del Liechtenstein dell’Accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera riguardante l’accesso a Eurodac a fini di contrasto.
 
 Allegato 2
 
@@ -3368,13 +3369,13 @@ Allegato 2
 
 I
 
-La legge federale del 26 marzo 1931[^723] concernente la dimora e il domicilio degli stranieri è abrogata.
+La legge federale del 26 marzo 1931[^725] concernente la dimora e il domicilio degli stranieri è abrogata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^724]
+…[^726]
 
 [^1]: Nuovo testo giusta la cifra I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
 [^2]: RS 101
@@ -3803,7 +3804,7 @@ Le leggi federali qui appresso sono modificate come segue:
 [^425]: Introdotto dalla cifra I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
 [^426]: Nuovo testo giusta l’all. 1 n. 1 DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
 [^427]: Originale art 103b. Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^428]: Abrogato dall’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, con effetto dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
+[^428]: Abrogato dall’all. 1 n. 1 DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, con effetto dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
 [^429]: Introdotto dall’all. 1 n. 1 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 636; FF 2020 3117).
 [^430]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
 [^431]: Introdotto dall’all. del DF del 21 giu. 2019 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali per l’istituzione e l’uso del sistema di ingressi e uscite (EES) (regolamenti [UE] 2017/2226 e 2017/2225), in vigore dal 1° mag. 2022 (RU 2021 732; FF 2019 171).
@@ -3936,167 +3937,169 @@ Le leggi federali qui appresso sono modificate come segue:
 [^558]: RS 210
 [^559]: RS 211.231
 [^560]: Introdotta dall’all. n. 1 del DF del 16 dic. 2022 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2021/1150 e (UE) 2021/1152 che definiscono le condizioni di accesso agli altri sistemi di informazione UE ai fini del sistema europeo di informazione e autorizzazione ai viaggi (ETIAS), in vigore dal 15 giu. 2025 (RU 2025 349; FF 2022 1449).
-[^561]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS) (RU 2010 2063; FF 2009 3629). Nuovo testo giusta la cifra I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
-[^562]: Cfr. nota a piè di pagina relativa all’art. 109a cpv. 1.
-[^563]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazi, in vigore dal 15 giu. 202 DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^564]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dal 20 gen. 2014 (RU 2010 2063, 2014 1; FF 2009 3629).
-[^565]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^566]: RS 311.0
-[^567]: RS 321.0
-[^568]: Introdotto dall’all. n. 1 del DF del 1° ott. 2021 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2019/1896 relativo alla guardia di frontiera e costiera europea, in vigore dal 1° set. 2022 (RU 2022 462; FF 2020 6219).
-[^569]: Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1bis.
-[^570]: RS 311.0
-[^571]: RS 321.0
-[^572]: RS 142.51
-[^573]: Nuovo testo giusta l’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento del regolamento (UE) 2024/1351 sulla gestione dell’asilo e della migrazione e del regolamento (UE) 2024/1359 concernente le situazioni di crisi e di forza maggiore nel settore della migrazione e dell’asilo, in vigore dal 12 giu. 2026 (RU 2026 229; FF 2025 1478).
-[^574]: RS 142.31
-[^575]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^576]: Originario art. 111i. Nuovo testo giusta l’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
-[^577]: Regolamento (UE) 2024/1358 del Parlamento europeo e del Consiglio, del 14 maggio 2024, che istituisce l’«Eurodac» per il confronto dei dati biometrici ai fini dell’applicazione efficace dei regolamenti (UE) 2024/1351 e (UE) 2024/1350 del Parlamento europeo e del Consiglio e della direttiva 2001/55/CE del Consiglio e ai fini dell’identificazione dei cittadini di paesi terzi e apolidi il cui soggiorno è irregolare, e per le richieste di confronto con i dati Eurodac presentate dalle autorità di contrasto degli Stati membri e da Europol a fini di contrasto, che modifica i regolamenti (UE) 2018/1240 e (UE) 2019/818 del Parlamento europeo e del Consiglio e che abroga il regolamento (UE) n. 603/2013 del Parlamento europeo e del Consiglio, GU L, 2024/1358, 22.5.2024.
-[^578]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE (RU 2025 347; FF 2020 7005). Nuovo testo giusta l’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
-[^579]: Cfr. nota a piè di pagina relativa all’art. 109k cpv. 1.
-[^580]: Tali Accordi sono elencati nell’all. 1 n. 2.
-[^581]: RS 142.31
-[^582]: Introdotto dall’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
-[^583]: Cfr. nota a piè di pagina relativa all’art. 109k cpv. 1.
+[^561]: Introdotta dall’all. 3 n. 2 della LF del 21 mar. 2025 sui dati dei passeggeri aerei, in vigore dal 1° nov. 2026 (RU 2025 739; 2026 510; FF 2024 1485).
+[^562]: RS 129
+[^563]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS) (RU 2010 2063; FF 2009 3629). Nuovo testo giusta la cifra I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
+[^564]: Cfr. nota a piè di pagina relativa all’art. 109a cpv. 1.
+[^565]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazi, in vigore dal 15 giu. 202 DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^566]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dal 20 gen. 2014 (RU 2010 2063, 2014 1; FF 2009 3629).
+[^567]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^568]: RS 311.0
+[^569]: RS 321.0
+[^570]: Introdotto dall’all. n. 1 del DF del 1° ott. 2021 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2019/1896 relativo alla guardia di frontiera e costiera europea, in vigore dal 1° set. 2022 (RU 2022 462; FF 2020 6219).
+[^571]: Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1bis.
+[^572]: RS 311.0
+[^573]: RS 321.0
+[^574]: RS 142.51
+[^575]: Nuovo testo giusta l’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento del regolamento (UE) 2024/1351 sulla gestione dell’asilo e della migrazione e del regolamento (UE) 2024/1359 concernente le situazioni di crisi e di forza maggiore nel settore della migrazione e dell’asilo, in vigore dal 12 giu. 2026 (RU 2026 229; FF 2025 1478).
+[^576]: RS 142.31
+[^577]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^578]: Originario art. 111i. Nuovo testo giusta l’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
+[^579]: Regolamento (UE) 2024/1358 del Parlamento europeo e del Consiglio, del 14 maggio 2024, che istituisce l’«Eurodac» per il confronto dei dati biometrici ai fini dell’applicazione efficace dei regolamenti (UE) 2024/1351 e (UE) 2024/1350 del Parlamento europeo e del Consiglio e della direttiva 2001/55/CE del Consiglio e ai fini dell’identificazione dei cittadini di paesi terzi e apolidi il cui soggiorno è irregolare, e per le richieste di confronto con i dati Eurodac presentate dalle autorità di contrasto degli Stati membri e da Europol a fini di contrasto, che modifica i regolamenti (UE) 2018/1240 e (UE) 2019/818 del Parlamento europeo e del Consiglio e che abroga il regolamento (UE) n. 603/2013 del Parlamento europeo e del Consiglio, GU L, 2024/1358, 22.5.2024.
+[^580]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE (RU 2025 347; FF 2020 7005). Nuovo testo giusta l’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
+[^581]: Cfr. nota a piè di pagina relativa all’art. 109k cpv. 1.
+[^582]: Tali Accordi sono elencati nell’all. 1 n. 2.
+[^583]: RS 142.31
 [^584]: Introdotto dall’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
-[^585]: Introdotto dall’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
-[^586]: Cfr. nota a piè di pagina relativa all’art. 109k cpv. 1.
-[^587]: RS 311.0
-[^588]: RS 121
-[^589]: RS 362.2
-[^590]: Introdotto dall’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
-[^591]: Introdotta dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazi, in vigore dal 15 giu. 2025 DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^592]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^593]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^594]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^595]: Regolamento (UE) 2019/817 del Parlamento europeo e del Consiglio, del 20 maggio 2019, che istituisce un quadro per l’interoperabilità tra i sistemi di informazione dell’UE nel settore delle frontiere e dei visti e che modifica i regolamenti (CE) n. 767/2008, (UE) 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1726 e (UE) 2018/1861 del Parlamento europeo e del Consiglio e le decisioni 2004/512/CE e 2008/633/GAI del Consiglio, GU L 135 del 22.5.2019, pag. 27; modificato da ultimo dal regolamento (UE) 2024/1356, GU L, 2024/1356, 22.5.2024.
-[^596]: Regolamento (UE) 2019/818 del Parlamento europeo e del Consiglio, del 20 maggio 2019, che istituisce un quadro per l’interoperabilità tra i sistemi di informazione dell’UE nel settore della cooperazione di polizia e giudiziaria, asilo e migrazione, e che modifica i regolamenti (UE) 2018/1726, (UE) 2018/1862 e (UE) 2019/816, GU L 135 del 22.5.2019, pag. 85; modificato da ultimo dal regolamento (UE) 2024/1358, GU L, 2024/1358, 22.5.2024.
-[^597]: Nuovo testo giusta l’all. 1 n. 1 e l’all. 2 n. 4 lett. a e b del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1356 che introduce accertamenti nei confronti dei cittadini di paesi terzi alle frontiere esterne e modifica i regolamenti (CE) n. 767/2008, (UE) 2017/2226, (UE) 2018/1240 e (UE) 2019/817, in vigore dal 12 giu. 2026 (RU 2026 230; FF 2025 1478).
-[^598]: Introdotto dalla cifra I della LF del 16 dic. 2022 (Misure di garanzia della qualità nell’identificazione biometrica delle persone), in vigore dal 15 giu. 2025 (RU 2025 341; FF 2022 1449).
-[^599]: Introdotta dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^600]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
-[^601]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
+[^585]: Cfr. nota a piè di pagina relativa all’art. 109k cpv. 1.
+[^586]: Introdotto dall’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
+[^587]: Introdotto dall’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
+[^588]: Cfr. nota a piè di pagina relativa all’art. 109k cpv. 1.
+[^589]: RS 311.0
+[^590]: RS 121
+[^591]: RS 362.2
+[^592]: Introdotto dall’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
+[^593]: Introdotta dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazi, in vigore dal 15 giu. 2025 DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^594]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^595]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^596]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^597]: Regolamento (UE) 2019/817 del Parlamento europeo e del Consiglio, del 20 maggio 2019, che istituisce un quadro per l’interoperabilità tra i sistemi di informazione dell’UE nel settore delle frontiere e dei visti e che modifica i regolamenti (CE) n. 767/2008, (UE) 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1726 e (UE) 2018/1861 del Parlamento europeo e del Consiglio e le decisioni 2004/512/CE e 2008/633/GAI del Consiglio, GU L 135 del 22.5.2019, pag. 27; modificato da ultimo dal regolamento (UE) 2024/1356, GU L, 2024/1356, 22.5.2024.
+[^598]: Regolamento (UE) 2019/818 del Parlamento europeo e del Consiglio, del 20 maggio 2019, che istituisce un quadro per l’interoperabilità tra i sistemi di informazione dell’UE nel settore della cooperazione di polizia e giudiziaria, asilo e migrazione, e che modifica i regolamenti (UE) 2018/1726, (UE) 2018/1862 e (UE) 2019/816, GU L 135 del 22.5.2019, pag. 85; modificato da ultimo dal regolamento (UE) 2024/1358, GU L, 2024/1358, 22.5.2024.
+[^599]: Nuovo testo giusta l’all. 1 n. 1 e l’all. 2 n. 4 lett. a e b del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1356 che introduce accertamenti nei confronti dei cittadini di paesi terzi alle frontiere esterne e modifica i regolamenti (CE) n. 767/2008, (UE) 2017/2226, (UE) 2018/1240 e (UE) 2019/817, in vigore dal 12 giu. 2026 (RU 2026 230; FF 2025 1478).
+[^600]: Introdotto dalla cifra I della LF del 16 dic. 2022 (Misure di garanzia della qualità nell’identificazione biometrica delle persone), in vigore dal 15 giu. 2025 (RU 2025 341; FF 2022 1449).
+[^601]: Introdotta dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
 [^602]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
 [^603]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
-[^604]: Introdotto dall’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1356 che introduce accertamenti nei confronti dei cittadini di paesi terzi alle frontiere esterne e modifica i regolamenti (CE) n. 767/2008, (UE) 2017/2226, (UE) 2018/1240 e (UE) 2019/817, in vigore dal 12 giu. 2026 (RU 2026 230; FF 2025 1478).
-[^605]: Cfr. nota a piè di pagina relativa all’art. 9b cpv. 2.
-[^606]: RS 142.31
-[^607]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
-[^608]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
-[^609]: Cfr. nota a piè di pagina relativa all’art. 103b cpv. 1.
-[^610]: Cfr. nota a piè di pagina relativa all’art. 5 cpv. 1 lett. abis.
-[^611]: Introdotta dall’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
-[^612]: Cfr. nota a piè di pagina relativa all’art. 109k cpv. 1
-[^613]: RS 361
-[^614]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
-[^615]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
-[^616]: Introdotta dalla cifra I della LF del 16 dic. 2022 (Accesso al CIR e ai dati di tre sistemi di informazione dell’UE), in vigore dal 15 giu. 2025 (RU 2025 350; FF 2022 1421).
-[^617]: Introdotta dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^618]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
-[^619]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
-[^620]: Introdotta dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^604]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
+[^605]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
+[^606]: Introdotto dall’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1356 che introduce accertamenti nei confronti dei cittadini di paesi terzi alle frontiere esterne e modifica i regolamenti (CE) n. 767/2008, (UE) 2017/2226, (UE) 2018/1240 e (UE) 2019/817, in vigore dal 12 giu. 2026 (RU 2026 230; FF 2025 1478).
+[^607]: Cfr. nota a piè di pagina relativa all’art. 9b cpv. 2.
+[^608]: RS 142.31
+[^609]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
+[^610]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
+[^611]: Cfr. nota a piè di pagina relativa all’art. 103b cpv. 1.
+[^612]: Cfr. nota a piè di pagina relativa all’art. 5 cpv. 1 lett. abis.
+[^613]: Introdotta dall’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
+[^614]: Cfr. nota a piè di pagina relativa all’art. 109k cpv. 1
+[^615]: RS 361
+[^616]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
+[^617]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
+[^618]: Introdotta dalla cifra I della LF del 16 dic. 2022 (Accesso al CIR e ai dati di tre sistemi di informazione dell’UE), in vigore dal 15 giu. 2025 (RU 2025 350; FF 2022 1421).
+[^619]: Introdotta dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^620]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
 [^621]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
-[^622]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
+[^622]: Introdotta dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
 [^623]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
 [^624]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
-[^625]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^626]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^627]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
-[^628]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
-[^629]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^625]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
+[^626]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
+[^627]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^628]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^629]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
 [^630]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
-[^631]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
-[^632]: Abrogato dalla cifra I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), con effetto dal 15 ott. 2023 (RU 2019 1413; 2023 548; FF 2018 1381).
-[^633]: Originario cap. 14ter poi Cap. 14b. Introdotto dall’art. 127 qui avanti, in vigore dal 12 dic. 2008 (RU 2008 5405 art. 2 lett. a).
-[^634]: Nuovo testo giusta l’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento del regolamento (UE) 2024/1351 sulla gestione dell’asilo e della migrazione e del regolamento (UE) 2024/1359 concernente le situazioni di crisi e di forza maggiore nel settore della migrazione e dell’asilo, in vigore dal 12 giu. 2026 (RU 2026 229; FF 2025 1478).
-[^635]: Nuovo testo giusta l’all. n. 1 del DF del 1° ott. 2021 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2019/1896 relativo alla guardia di frontiera e costiera europea, in vigore dal 1° set. 2022 (RU 2022 462; FF 2020 6219).
+[^631]: Introdotto dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^632]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
+[^633]: Cfr. nota a piè di pagina relativa all’art. 110 cpv. 1.
+[^634]: Abrogato dalla cifra I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), con effetto dal 15 ott. 2023 (RU 2019 1413; 2023 548; FF 2018 1381).
+[^635]: Originario cap. 14ter poi Cap. 14b. Introdotto dall’art. 127 qui avanti, in vigore dal 12 dic. 2008 (RU 2008 5405 art. 2 lett. a).
 [^636]: Nuovo testo giusta l’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento del regolamento (UE) 2024/1351 sulla gestione dell’asilo e della migrazione e del regolamento (UE) 2024/1359 concernente le situazioni di crisi e di forza maggiore nel settore della migrazione e dell’asilo, in vigore dal 12 giu. 2026 (RU 2026 229; FF 2025 1478).
-[^637]: Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1bis.
-[^638]: Introdotto dall’all. n. 1 del DF del 1° ott. 2021 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2019/1896 relativo alla guardia di frontiera e costiera europea, in vigore dal 1° set. 2022 (RU 2022 462; FF 2020 6219).
-[^639]: Introdotto dall’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento del regolamento (UE) 2024/1351 sulla gestione dell’asilo e della migrazione e del regolamento (UE) 2024/1359 concernente le situazioni di crisi e di forza maggiore nel settore della migrazione e dell’asilo, in vigore dal 12 giu. 2026 (RU 2026 229; FF 2025 1478).
+[^637]: Nuovo testo giusta l’all. n. 1 del DF del 1° ott. 2021 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2019/1896 relativo alla guardia di frontiera e costiera europea, in vigore dal 1° set. 2022 (RU 2022 462; FF 2020 6219).
+[^638]: Nuovo testo giusta l’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento del regolamento (UE) 2024/1351 sulla gestione dell’asilo e della migrazione e del regolamento (UE) 2024/1359 concernente le situazioni di crisi e di forza maggiore nel settore della migrazione e dell’asilo, in vigore dal 12 giu. 2026 (RU 2026 229; FF 2025 1478).
+[^639]: Cfr. nota a piè di pagina relativa all’art. 7 cpv. 1bis.
 [^640]: Introdotto dall’all. n. 1 del DF del 1° ott. 2021 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2019/1896 relativo alla guardia di frontiera e costiera europea, in vigore dal 1° set. 2022 (RU 2022 462; FF 2020 6219).
-[^641]: Nuova espr. giusta l’all. 1 cifra II n. 4 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^642]: Nuovo testo giusta la cifra I della LF del 26 set. 2025 (Adeguamenti redazionali relativi al codice frontiere Schengen), in vigore dal 12 giu. 2026 (RU 2026 197; FF 2025 1146).
-[^643]: Nuovo testo giusta l’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
-[^644]: RS 235.1
-[^645]: Nuovo testo giusta l’all. 1 cifra II n. 4 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^646]: Nuovo testo giusta l’all. 1 cifra II n. 4 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^647]: Introdotto dall’all. n. 1 del DF del 26 set. 2014 (recepimento del R [UE] n. 603/2013 che istituisce l’«Eurodac» e che modifica il R [UE] n. 1077/2011 che istituisce l’agenzia IT), (RU 2015 2323; FF 2014 2411). Abrogato dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^648]: Abrogato dal n. 1 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010 3387 3418; FF 2009 5873).
-[^649]: Abrogato dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^650]: Nuovo testo giusta l’all. 1 n. 1 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 636; FF 2020 3117).
-[^651]: Abrogato dal n. 1 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010 3387 3418; FF 2009 5873).
-[^652]: Abrogato dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^653]: Introdotto dall’all. n. 1 del DF del 1° ott. 2021 che approva e traspone nel diritto svizzero l’Accordo tra la Svizzera e l’UE sul potenziamento della cooperazione transfrontaliera (cooperazione Prüm) e il Protocollo tra la Svizzera, l’UE e il Principato del Liechtenstein riguardante l’accesso a Eurodac a fini di contrasto (RU 2025 348, 401; FF 2021 738). Abrogato dall’all. 2 cifra II n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, con effetto dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
-[^654]: Abrogata dalla cifra I n. 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, con effetto dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
-[^655]: Abrogati dalla cifra I n. 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, con effetto dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
-[^656]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^657]: Nuovo testo giusta la cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^658]: Nuovo testo giusta la cifra I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^659]: Introdotto dalla cifra I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^660]: Introdotto dalla cifra I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
-[^661]: Introdotta dalla cifra I della LF del 18 giu. 2010 (Controllo di confine automatizzato, consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal 1° gen. 2011 (RU 2010 5755; FF 2009 7737).
-[^662]: Nuovo testo giusta la cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^663]: Abrogato dalla cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^664]: Nuovo testo giusta la cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^665]: Terzo per. abrogato dalla cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^666]: Secondo per. abrogato dalla cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^667]: Introdotto dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
-[^668]: Introdotto dalla cifra I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
-[^669]: Nuovo testo giusta la cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^670]: Introdotta dalla cifra I della LF del 16 dic. 2016 (Integrazione) (RU 2017 6521; FF 2013 2045, 2016 2471). Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Limitazioni per i viaggi all’estero e adeguamenti dello statuto dell’ammissione provvisoria), in vigore dal 1° giu. 2024 (RU 2024 188; FF 2020 6543).
-[^671]: Introdotta dalla cifra I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^672]: Introdotti dalla cifra I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino) (RU 2008 5407; FF 2007 7149). Abrogati dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), con effetto dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^673]: Introdotto dalla cifra I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino) (RU 2008 5407; FF 2007 7149). Nuovo testo giusta l’all. 2 cifra II del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^674]: Introdotta dall’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
-[^675]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dall’11 ott. 2011 (RU 2010 2063, 2011 4449; FF 2009 3629).
-[^676]: Abrogato dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), con effetto dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^677]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^678]: Nuovo testo giusta l’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
-[^679]: Nuovo testo giusta la cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^680]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^681]: Nuovo testo giusta l’all. n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1717 recante modifica del regolamento (UE) 2016/399 che istituisce un codice dell’Unione relativo al regime di attraversamento delle frontiere da parte delle persone, in vigore dal 12 giu. 2026 (RU 2026 198; FF 2025 1146).
-[^682]: Nuovo testo giusta l’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
-[^683]: Nuovo testo giusta l’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
+[^641]: Introdotto dall’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento del regolamento (UE) 2024/1351 sulla gestione dell’asilo e della migrazione e del regolamento (UE) 2024/1359 concernente le situazioni di crisi e di forza maggiore nel settore della migrazione e dell’asilo, in vigore dal 12 giu. 2026 (RU 2026 229; FF 2025 1478).
+[^642]: Introdotto dall’all. n. 1 del DF del 1° ott. 2021 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2019/1896 relativo alla guardia di frontiera e costiera europea, in vigore dal 1° set. 2022 (RU 2022 462; FF 2020 6219).
+[^643]: Nuova espr. giusta l’all. 1 cifra II n. 4 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^644]: Nuovo testo giusta la cifra I della LF del 26 set. 2025 (Adeguamenti redazionali relativi al codice frontiere Schengen), in vigore dal 12 giu. 2026 (RU 2026 197; FF 2025 1146).
+[^645]: Nuovo testo giusta l’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
+[^646]: RS 235.1
+[^647]: Nuovo testo giusta l’all. 1 cifra II n. 4 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^648]: Nuovo testo giusta l’all. 1 cifra II n. 4 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^649]: Introdotto dall’all. n. 1 del DF del 26 set. 2014 (recepimento del R [UE] n. 603/2013 che istituisce l’«Eurodac» e che modifica il R [UE] n. 1077/2011 che istituisce l’agenzia IT), (RU 2015 2323; FF 2014 2411). Abrogato dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^650]: Abrogato dal n. 1 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010 3387 3418; FF 2009 5873).
+[^651]: Abrogato dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^652]: Nuovo testo giusta l’all. 1 n. 1 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 636; FF 2020 3117).
+[^653]: Abrogato dal n. 1 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010 3387 3418; FF 2009 5873).
+[^654]: Abrogato dall’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^655]: Introdotto dall’all. n. 1 del DF del 1° ott. 2021 che approva e traspone nel diritto svizzero l’Accordo tra la Svizzera e l’UE sul potenziamento della cooperazione transfrontaliera (cooperazione Prüm) e il Protocollo tra la Svizzera, l’UE e il Principato del Liechtenstein riguardante l’accesso a Eurodac a fini di contrasto (RU 2025 348, 401; FF 2021 738). Abrogato dall’all. 2 cifra II n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, con effetto dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
+[^656]: Abrogata dalla cifra I n. 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, con effetto dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
+[^657]: Abrogati dalla cifra I n. 1 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, con effetto dal 1° gen. 2008 (RU 2006 5599; FF 2006 7109).
+[^658]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^659]: Nuovo testo giusta la cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^660]: Nuovo testo giusta la cifra I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^661]: Introdotto dalla cifra I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^662]: Introdotto dalla cifra I della LF del 14 dic. 2018 (Norme procedurali e sistemi d’informazione), in vigore dal 1° giu. 2019 (RU 2019 1413; FF 2018 1381).
+[^663]: Introdotta dalla cifra I della LF del 18 giu. 2010 (Controllo di confine automatizzato, consulenti in materia di documenti, sistema d’informazione MIDES), in vigore dal 1° gen. 2011 (RU 2010 5755; FF 2009 7737).
+[^664]: Nuovo testo giusta la cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^665]: Abrogato dalla cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^666]: Nuovo testo giusta la cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^667]: Terzo per. abrogato dalla cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^668]: Secondo per. abrogato dalla cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^669]: Introdotto dall’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
+[^670]: Introdotto dalla cifra I della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° lug. 2018 (RU 2018 733; FF 2016 2621).
+[^671]: Nuovo testo giusta la cifra I n. 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^672]: Introdotta dalla cifra I della LF del 16 dic. 2016 (Integrazione) (RU 2017 6521; FF 2013 2045, 2016 2471). Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Limitazioni per i viaggi all’estero e adeguamenti dello statuto dell’ammissione provvisoria), in vigore dal 1° giu. 2024 (RU 2024 188; FF 2020 6543).
+[^673]: Introdotta dalla cifra I della LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^674]: Introdotti dalla cifra I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino) (RU 2008 5407; FF 2007 7149). Abrogati dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), con effetto dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^675]: Introdotto dalla cifra I della LF del 13 giu. 2008 (Complementi nel quadro della trasposizione degli accordi d’associazione alla normativa di Schengen e Dublino) (RU 2008 5407; FF 2007 7149). Nuovo testo giusta l’all. 2 cifra II del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^676]: Introdotta dall’all. 1 n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
+[^677]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dall’11 ott. 2011 (RU 2010 2063, 2011 4449; FF 2009 3629).
+[^678]: Abrogato dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), con effetto dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^679]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^680]: Nuovo testo giusta l’all. n. 1 della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
+[^681]: Nuovo testo giusta la cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^682]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^683]: Nuovo testo giusta l’all. n. 1 del DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1717 recante modifica del regolamento (UE) 2016/399 che istituisce un codice dell’Unione relativo al regime di attraversamento delle frontiere da parte delle persone, in vigore dal 12 giu. 2026 (RU 2026 198; FF 2025 1146).
 [^684]: Nuovo testo giusta l’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
-[^685]: Introdotto dall’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
-[^686]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^687]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^685]: Nuovo testo giusta l’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
+[^686]: Nuovo testo giusta l’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
+[^687]: Introdotto dall’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
 [^688]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^689]: RS 172.021
-[^690]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^691]: Introdotto dal’all. 1 n. 1 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 636; FF 2020 3117).
-[^692]: Direttiva 2008/115/CE del Parlamento europeo e del Consiglio, del 16 dicembre 2008, recante norme e procedure comuni applicabili negli Stati membri al rimpatrio di cittadini di paesi terzi il cui soggiorno è irregolare, versione della GU L 348 del 24.12.2008, pag. 98.
-[^693]: RS 311.0
-[^694]: RS 321.0
-[^695]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
-[^696]: RS 142.51
-[^697]: Introdotto dalla cifra IV n. 2 della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745, 2007 5573; FF 2002 6087).
-[^698]: RS 142.31
-[^699]: RU 1999 2262
-[^700]: RU 2004 1633
-[^701]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dall’11 ott. 2011 (RU 2010 2063, 2011 4449; FF 2009 3629).
-[^702]: Le mod. possono essere consultate alla RU 2010 2063.
-[^703]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
-[^704]: Introdotto dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
-[^705]: RS 142.31
-[^706]: Introdotto dall’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
-[^707]: Entra in vigore posteriormente (FF 2020 6963; 2021 2999).
-[^708]: Introdotto dalla cifra I della LF del 14 giu. 2024 (Disciplina dei casi di rigore in caso di violenza domestica), in vigore dal 1° gen. 2025 (RU 2024 713; 2023 2418, 2851).
-[^709]: Le mod. possono essere consultate alla RU 2007 5437.
-[^710]: DCF del 24 ott. 2007.
-[^711]: Art. 2 lett. a dell’O del 26 nov. 2008 (RU 2008 5405).
-[^712]: RU 2013 4375 5357; FF 2010 3889, 2011 6503
-[^713]: RS 0.362.31
-[^714]: RS 0.362.1
-[^715]: RS 0.362.32
-[^716]: RS 0.362.33
-[^717]: RS 0.362.311
-[^718]: RS 0.142.392.68
-[^719]: RS 0.362.32
-[^720]: RS 0.142.393.141
-[^721]: RS 0.142.395.141
-[^722]: RS 0.142.392.682
-[^723]: [CS 1 117; RU 1949 225; 1987 1665; 1988 332; 1990 1587 art. 3 cpv. 2; 1991 362 cifra II n. 11, 1034 cifra III; 1995 146; 1999 1111, 2253, 2262 all. n. 1; 2000 1891 cifra IV n. 2; 2002 685 cifra I n. 1, 701 cifra I n. 1, 3988 all. n. 3; 2003 4557 all. cifra II n. 2; 2004 1633 cifra I n. 1, 4655 cifra I n. 1; 2005 5685 all. n. 2; 2006 979 art. 2 n. 1, 1931 art. 18 n. 1, 2197 all. n. 3, 3459 all. n. 1, 4745 all. n. 1; 2007 359 all. n. 1]
-[^724]: Le mod. possono essere consultate alla RU 2007 5437.
+[^689]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^690]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^691]: RS 172.021
+[^692]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^693]: Introdotto dal’all. 1 n. 1 del DF del 18 dic. 2020 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento delle basi legali dell’istituzione, dell’esercizio e dell’uso del sistema d’informazione Schengen (SIS), in vigore dal 22 nov. 2022 (RU 2021 365; 2022 636; FF 2020 3117).
+[^694]: Direttiva 2008/115/CE del Parlamento europeo e del Consiglio, del 16 dicembre 2008, recante norme e procedure comuni applicabili negli Stati membri al rimpatrio di cittadini di paesi terzi il cui soggiorno è irregolare, versione della GU L 348 del 24.12.2008, pag. 98.
+[^695]: RS 311.0
+[^696]: RS 321.0
+[^697]: Nuovo testo giusta l’all. 1 n. 1 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^698]: RS 142.51
+[^699]: Introdotto dalla cifra IV n. 2 della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745, 2007 5573; FF 2002 6087).
+[^700]: RS 142.31
+[^701]: RU 1999 2262
+[^702]: RU 2004 1633
+[^703]: Introdotto dall’art. 2 n. 1 del DF dell’11 dic. 2009 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE in merito al recepimento del regolamento e della decisione relativi al sistema d’informazione visti (VIS), in vigore dall’11 ott. 2011 (RU 2010 2063, 2011 4449; FF 2009 3629).
+[^704]: Le mod. possono essere consultate alla RU 2010 2063.
+[^705]: Introdotto dalla cifra I della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+[^706]: Introdotto dall’all. n. 1 della LF del 25 set. 2015, in vigore dal 1° mar. 2019 (RU 2016 3101, 2018 2855; FF 2014 6917).
+[^707]: RS 142.31
+[^708]: Introdotto dall’all. n. 1 del DF che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2018/1240 che istituisce il sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) del 25 set. 2020, in vigore dal 15 giu. 2025 (RU 2025 346; FF 2020 2577).
+[^709]: Entra in vigore posteriormente (FF 2020 6963; 2021 2999).
+[^710]: Introdotto dalla cifra I della LF del 14 giu. 2024 (Disciplina dei casi di rigore in caso di violenza domestica), in vigore dal 1° gen. 2025 (RU 2024 713; 2023 2418, 2851).
+[^711]: Le mod. possono essere consultate alla RU 2007 5437.
+[^712]: DCF del 24 ott. 2007.
+[^713]: Art. 2 lett. a dell’O del 26 nov. 2008 (RU 2008 5405).
+[^714]: RU 2013 4375 5357; FF 2010 3889, 2011 6503
+[^715]: RS 0.362.31
+[^716]: RS 0.362.1
+[^717]: RS 0.362.32
+[^718]: RS 0.362.33
+[^719]: RS 0.362.311
+[^720]: RS 0.142.392.68
+[^721]: RS 0.362.32
+[^722]: RS 0.142.393.141
+[^723]: RS 0.142.395.141
+[^724]: RS 0.142.392.682
+[^725]: [CS 1 117; RU 1949 225; 1987 1665; 1988 332; 1990 1587 art. 3 cpv. 2; 1991 362 cifra II n. 11, 1034 cifra III; 1995 146; 1999 1111, 2253, 2262 all. n. 1; 2000 1891 cifra IV n. 2; 2002 685 cifra I n. 1, 701 cifra I n. 1, 3988 all. n. 3; 2003 4557 all. cifra II n. 2; 2004 1633 cifra I n. 1, 4655 cifra I n. 1; 2005 5685 all. n. 2; 2006 979 art. 2 n. 1, 1931 art. 18 n. 1, 2197 all. n. 3, 3459 all. n. 1, 4745 all. n. 1; 2007 359 all. n. 1]
+[^726]: Le mod. possono essere consultate alla RU 2007 5437.
