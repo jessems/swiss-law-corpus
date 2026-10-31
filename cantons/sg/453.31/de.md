@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "453.31"
 title: "Verordnung zur Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/453.31/versions/1497/show_as_json"
+version: "2026-11-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/453.31/versions/3943/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15927"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige
 
-vom 19.01.2010 (Stand 01.01.2014)
+vom 19.01.2010 (Stand 01.11.2026)
 
 Die Regierung des Kantons St.Gallen
 
@@ -25,19 +25,23 @@ als Verordnung:[^2]
 
 ###### Art. 1\* Ausstellende Behörde
 
-<sup>1</sup> Die kantonale Ausweisstelle stellt Ausweise für Schweizer Staatsangehörige mit Wohnsitz im Kanton St.Gallen und im Fürstentum Liechtenstein aus.[^3]
+<sup>1</sup> Die kantonale Ausweisstelle stellt Ausweise für Schweizer Staatsangehörige mit Wohnsitz im Kanton St.Gallen aus.[^3]\*
 
-<sup>2</sup> Es stellt provisorische Pässe während der ordentlichen Öffnungszeiten aus.
+<sup>2</sup> Sie stellt Notpässe während der ordentlichen Öffnungszeiten aus.\*
 
 ###### Art. 2\* Anträge a) Einreichestelle
 
-<sup>1</sup> Anträge auf Ausstellung eines Passes oder eines Passes in Kombination mit einer Identitätskarte werden bei der kantonalen Ausweisstelle eingereicht.
+<sup>1</sup> Bei der kantonalen Ausweisstelle eingereicht werden Anträge auf Ausstellung:\*
 
-<sup>2</sup> Anträge auf Ausstellung einer Identitätskarte allein werden eingereicht:
+- a)\* eines Passes;
+- b)\* eines Passes in Kombination mit einer Identitätskarte mit oder ohne Datenchip;
+- c)\* einer Identitätskarte mit Datenchip allein.
 
-- a)\* von Personen mit Wohnsitz im Kanton St.Gallen und ausserhalb der Stadt St.Gallen bei der kantonalen Ausweisstelle oder bei der Wohnsitzgemeinde;
+<sup>2</sup> Anträge auf Ausstellung einer Identitätskarte ohne Datenchip allein werden eingereicht:\*
+
+- a)\* von Personen mit Wohnsitz im Kanton St.Gallen und ausserhalb der Stadt St.Gallen bei der kantonalen Ausweisstelle oder bei der Wohnsitzgemeinde. Der Rat der Wohnsitzgemeinde kann durch Beschluss bestimmen, dass Anträge ausschliesslich bei der kantonalen Ausweisstelle eingereicht werden können;
 - a<sup>bis</sup>)\* von Personen mit Wohnsitz in der Stadt St.Gallen bei der kantonalen Ausweisstelle;
-- b) von Personen mit Wohnsitz im Fürstentum Liechtenstein bei der kantonalen Ausweisstelle oder beim Ausländer- und Passamt Vaduz.
+- b)\* …
 
 ###### Art. 3 b) Datenübermittlung vor persönlicher Vorsprache[^4]
 
@@ -77,9 +81,18 @@ nGS 45–35
 |---|---|---|---|---|
 | Erlass | Grunderlass | 45–35 | 19.01.2010 | 01.03.2010 |
 | Art. 1 | geändert | 46-60 | 11.01.2011 | *keine Angabe* |
+| Art. 1, Abs. 1 | geändert | 2026-038 | 22.09.2026 | 01.11.2026 |
+| Art. 1, Abs. 2 | geändert | 2026-038 | 22.09.2026 | 01.11.2026 |
 | Art. 2 | geändert | 46-96 | 16.08.2011 | *keine Angabe* |
+| Art. 2, Abs. 1 | geändert | 2026-038 | 22.09.2026 | 01.11.2026 |
+| Art. 2, Abs. 1, a) | eingefügt | 2026-038 | 22.09.2026 | 01.11.2026 |
+| Art. 2, Abs. 1, b) | eingefügt | 2026-038 | 22.09.2026 | 01.11.2026 |
+| Art. 2, Abs. 1, c) | eingefügt | 2026-038 | 22.09.2026 | 01.11.2026 |
+| Art. 2, Abs. 2 | geändert | 2026-038 | 22.09.2026 | 01.11.2026 |
 | Art. 2, Abs. 2, a) | geändert | 2014–033 | 17.12.2013 | 01.01.2014 |
+| Art. 2, Abs. 2, a) | geändert | 2026-038 | 22.09.2026 | 01.11.2026 |
 | Art. 2, Abs. 2, a<sup>bis</sup>) | eingefügt | 2014–033 | 17.12.2013 | 01.01.2014 |
+| Art. 2, Abs. 2, b) | aufgehoben | 2026-038 | 22.09.2026 | 01.11.2026 |
 | Art. 5 | geändert | 46-60 | 11.01.2011 | *keine Angabe* |
 | Art. 5 | aufgehoben | 2014–033 | 17.12.2013 | 01.01.2014 |
 | Art. 5<sup>bis</sup> | eingefügt | 46-96 | 16.08.2011 | *keine Angabe* |
@@ -96,6 +109,15 @@ nGS 45–35
 | 17.12.2013 | 01.01.2014 | Art. 2, Abs. 2, a) | geändert | 2014–033 |
 | 17.12.2013 | 01.01.2014 | Art. 2, Abs. 2, a<sup>bis</sup>) | eingefügt | 2014–033 |
 | 17.12.2013 | 01.01.2014 | Art. 5 | aufgehoben | 2014–033 |
+| 22.09.2026 | 01.11.2026 | Art. 1, Abs. 1 | geändert | 2026-038 |
+| 22.09.2026 | 01.11.2026 | Art. 1, Abs. 2 | geändert | 2026-038 |
+| 22.09.2026 | 01.11.2026 | Art. 2, Abs. 1 | geändert | 2026-038 |
+| 22.09.2026 | 01.11.2026 | Art. 2, Abs. 1, a) | eingefügt | 2026-038 |
+| 22.09.2026 | 01.11.2026 | Art. 2, Abs. 1, b) | eingefügt | 2026-038 |
+| 22.09.2026 | 01.11.2026 | Art. 2, Abs. 1, c) | eingefügt | 2026-038 |
+| 22.09.2026 | 01.11.2026 | Art. 2, Abs. 2 | geändert | 2026-038 |
+| 22.09.2026 | 01.11.2026 | Art. 2, Abs. 2, a) | geändert | 2026-038 |
+| 22.09.2026 | 01.11.2026 | Art. 2, Abs. 2, b) | aufgehoben | 2026-038 |
 
 [^1]: BG über die Ausweise für Schweizer Staatsangehörige vom 22. Juni 2001, SR 143.1; eidgV über die Ausweise für Schweizer Staatsangehörige vom 20. September 2002, SR 143.11.
 [^2]: Im Amtsblatt veröffentlicht am 1. Februar 2010, ABl 2010, 34; in Vollzug ab 1. März 2010.
