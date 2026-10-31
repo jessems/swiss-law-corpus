@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/673"
 title: "Verordnung vom 13. November 2019 über das Bundesinventar der schützenswerten Ortsbilder der Schweiz (VISOS)"
 short: "VISOS"
 lang: "de"
-version: "2026-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20260601/de/xml/fedlex-data-admin-ch-eli-cc-2019-673-20260601-de-xml-2.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2019-673-20261101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über das Bundesinventar der <br>schützenswerten Ortsbilder der 
 
 (VISOS)
 
-vom 13. November 2019 (Stand am 1. Juni 2026)
+vom 13. November 2019 (Stand am 1. November 2026)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 5 des Bundesgesetzes vom 1. Juli 1966[^1] über den Natur- und Heimatschutz (NHG),
+gestützt auf die Artikel 5 Absatz 1 und 26 des Bundesgesetzes vom 1. Juli 1966[^1] über den Natur- und Heimatschutz (NHG),[^2]
 
 verordnet:
 
@@ -34,9 +34,9 @@ verordnet:
 
 ###### Art. 2 Veröffentlichung
 
-<sup>1</sup> Die Angaben nach Artikel 1 Absatz 3 werden in der Amtlichen Sammlung des Bundesrechts durch Verweis veröffentlicht (Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 2004[^2]). Sie sind in elektronischer Form zugänglich.
+<sup>1</sup> Die Angaben nach Artikel 1 Absatz 3 werden in der Amtlichen Sammlung des Bundesrechts durch Verweis veröffentlicht (Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 2004[^3]). Sie sind in elektronischer Form zugänglich.
 
-<sup>2</sup> Das ISOS kann unentgeltlich auf dem Geoportal des Bundes[^3] eingesehen werden.
+<sup>2</sup> Das ISOS kann unentgeltlich auf dem Geoportal des Bundes[^4] eingesehen werden.
 
 ###### Art. 3 Geringfügige Änderung
 
@@ -84,7 +84,7 @@ Das ISOS unterscheidet folgende Siedlungskategorien:
 
 In das ISOS aufgenommen werden können grundsätzlich ganzjährig bewohnte Siedlungen, die:
 
-- a. auf der Erstausgabe der Siegfriedkarte[^4] mindestens zehn Hauptbauten enthalten; und
+- a. auf der Erstausgabe der Siegfriedkarte[^5] mindestens zehn Hauptbauten enthalten; und
 - b. auf der zum Zeitpunkt der Inventarisierung aktuellen Landeskarte mit Ortsbezeichnung versehen sind.
 
 <sup>2</sup> Ausnahmen hiervon werden unter der Siedlungskategorie «Spezialfall» erfasst.
@@ -139,9 +139,9 @@ Die folgenden Nebenkriterien können die Bewertung eines Ortsbilds beeinflussen:
 
 Gestützt auf die Bewertung wird ihnen eines der folgenden Erhaltungsziele zugewiesen:
 
-- a. *Erhalten der Substanz beziehungsweise der Beschaffenheit als Kulturland oder Freifläche:*Erhalten der Substanz bedeutet, alle Bauten, Anlageteile und Freiräume integral zu erhalten und bestehende Beeinträchtigungen zu beseitigen; Erhalten der Beschaffenheit als Kulturland oder Freifläche bedeutet, die für das Ortsbild wesentliche Vegetation und Altbauten zu bewahren und bestehende Beeinträchtigungen zu beseitigen;
-- b. *Erhalten der Struktur:* Erhalten der Struktur bedeutet, die Anordnung und die Gestalt der Bauten und Freiräume zu bewahren und die für die Struktur wesentlichen Elemente und Merkmale integral zu erhalten;
-- c. *Erhalten des Charakters:* Erhalten des Charakters bedeutet, das Gleichgewicht zwischen Alt- und Neubauten zu bewahren und die den ursprünglichen Erbauungsgrund illustrierenden und für den Charakter wesentlichen Elemente integral zu erhalten.
+- a. *Erhalten der Substanz beziehungsweise der Freifläche:* Erhalten der Substanz bedeutet, alle Bauten, Anlageteile und Freiräume integral zu erhalten und bestehende Beeinträchtigungen zu beseitigen; Erhalten der Freifläche bedeutet, die Beschaffenheit als Kulturland oder als Freiraum sowie die für das Ortsbild wesentliche Vegetation und wesentlichen Altbauten zu erhalten und bestehende Beeinträchtigungen zu beseitigen.
+- b. *Erhalten der Struktur:* Erhalten der Struktur bedeutet, die Anordnung und die Gestalt von Bauten und Freiräumen sowie die für die Struktur wesentlichen Elemente und Merkmale zu erhalten.
+- c. *Erhalten des Charakters:* Erhalten des Charakters bedeutet, baukulturelle Qualitäten im Zusammenwirken von Alt- und Neubauten zu erhalten oder herzustellen sowie die Elemente zu erhalten, die die Entstehung des Ortsbildteils illustrieren und für dessen Charakter wesentlich sind.[^6]
 
 <sup>5</sup> Ortsbildteile mit Beziehungswert werden einzig nach ihrem Stellenwert im Ortsbild bewertet. In ihnen sind negative Einwirkungen auf die Ortsbildteile mit Eigenwert zu vermeiden.
 
@@ -151,21 +151,25 @@ Gestützt auf die Bewertung wird ihnen eines der folgenden Erhaltungsziele zugew
 
 <sup>1</sup> Bei der Erfüllung von Bundesaufgaben stellen Eingriffe, die keine Auswirkungen auf die Erreichung der Erhaltungsziele haben, keine Beeinträchtigung der Objekte dar und sind zulässig. Ebenfalls zulässig sind geringfügige Beeinträchtigungen eines Objekts, wenn sie sich durch ein überwiegendes Interesse rechtfertigen lassen.
 
+<sup>1bis</sup> Beruht die Erfüllung einer Bundesaufgabe bei Eingriffen innerhalb der Bauzonen allein auf einer bundesrechtlichen Bewilligung im Sinne von Artikel 2 Absatz 1 Buchstabe b NHG, so sind solche Eingriffe in ein Objekt aus der Sicht des Ortsbildschutzes zulässig, sofern das mit der Bewilligung zu beurteilende Element keine Auswirkungen auf das Ortsbild hat. Für diese Eingriffe besteht keine Pflicht zur Begutachtung durch eine eidgenössische Kommission gemäss Artikel 7 Absatz 2 NHG.[^7]
+
 <sup>2</sup> Bei schwerwiegenden Eingriffen in ein Objekt bei Erfüllung einer Bundesaufgabe darf eine Interessenabwägung nur vorgenommen werden, wenn bestimmte gleich- oder höherwertige Interessen von nationaler Bedeutung vorliegen. Schwerwiegende Beeinträchtigungen eines Objekts sind nur zulässig, wenn sie sich durch ein überwiegendes Interesse von ebenfalls nationaler Bedeutung rechtfertigen lassen.
 
 <sup>3</sup> Hängen mehrere Eingriffe sachlich, räumlich oder zeitlich zusammen, die einzeln als zulässig zu beurteilen sind, oder sind Folgeeingriffe eines zulässigen Eingriffs zu erwarten, so ist auch die Gesamtwirkung auf das Objekt zu beurteilen.
 
 <sup>4</sup> Erweist sich eine Beeinträchtigung aufgrund der Interessenabwägung als zulässig, so muss sie sich auf ein Mindestmass beschränken. Dabei hat der Verursacher oder die Verursacherin das Gebot der grösstmöglichen Schonung der baukulturellen, insbesondere städtebaulichen Qualitäten des Objekts zu beachten.
 
-###### Art. 11 Berücksichtigung durch die Kantone
+###### Art. 11 Berücksichtigung durch die Kantone und Gemeinden[^8]
 
-<sup>1</sup> Die Kantone berücksichtigen das ISOS bei ihren Planungen, insbesondere in der Richtplanung nach den Artikeln 6–12 des Raumplanungsgesetzes vom 22. Juni 1979[^5] (RPG).
+<sup>1</sup> Die Kantone berücksichtigen das ISOS bei ihren Planungen, insbesondere in der Richtplanung nach den Artikeln 6–12 des Raumplanungsgesetzes vom 22. Juni 1979[^9] (RPG).
 
 <sup>2</sup> Sie sorgen dafür, dass das ISOS auf der Grundlage der kantonalen Richtpläne berücksichtigt wird, insbesondere bei der Nutzungsplanung nach den Artikeln 14–20 RPG.
 
+<sup>3</sup> Die Kantone und Gemeinden können bei ihren Planungen von den Erhaltungszielen abweichen, wenn aufgrund der Interessenabwägung nach Artikel 3 der Raumplanungsverordnung vom 28. Juni 2000[^10] andere Interessen überwiegen.[^11]
+
 ###### Art. 12 Finanzhilfen
 
-Finanzhilfen des Bundes für Massnahmen zur Erhaltung und Aufwertung der Objekte richten sich nach den Artikeln 13–14*a* NHG sowie nach den Artikeln 4–12*a* der Verordnung vom 16. Januar 1991[^6] über den Natur- und Heimatschutz.
+Finanzhilfen des Bundes für Massnahmen zur Erhaltung und Aufwertung der Objekte richten sich nach den Artikeln 13–14*a* NHG sowie nach den Artikeln 4–12*a* der Verordnung vom 16. Januar 1991[^12] über den Natur- und Heimatschutz.
 
 ###### Art. 13 Information und Beratung
 
@@ -173,7 +177,7 @@ Das BAK sorgt für die Information und Beratung der Behörden und der Öffentlic
 
 ###### Art. 14 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 9. September 1981[^7] über das Bundesinventar der schützenswerten Ortsbilder der Schweiz wird aufgehoben.
+Die Verordnung vom 9. September 1981[^13] über das Bundesinventar der schützenswerten Ortsbilder der Schweiz wird aufgehoben.
 
 ###### Art. 15 Inkrafttreten
 
@@ -358,7 +362,6 @@ Anhang 1
 | BE | 919 | Moosaffoltern (Rapperswil) | Weiler |
 | BE | 922 | Möriswil (Wohlen bei Bern) | Weiler |
 | BE | 927 | Mötschwil | Weiler |
-| BE | 929 | Moutier | village urbanisé |
 | BE | 931 | Mühleberg, Kraftwerk (Mühleberg) | Spezialfall |
 | BE | 934 | Mülchi | Dorf |
 | BE | 940 | Münchenwiler | Dorf |
@@ -554,11 +557,11 @@ Anhang 1
 | GR | 1934 | Almens (Domleschg) | Dorf |
 | GR | 1935 | Alvaneu (Albula/Alvra) | Dorf |
 | GR | 1937 | Alvaschein (Albula/Alvra) | Dorf |
-| GR | 1938 | Andeer | vitg |
+| GR | 1938 | Andeer | Dorf |
 | GR | 1943 | Ardez (Scuol) | vitg |
 | GR | 1946 | Augio (Rossa) | villaggio |
 | GR | 1950 | Bergün/Bravuogn (Bergün Filisur) | vitg |
-| GR | 1951 | Bever | vitg |
+| GR | 1951 | Bever | Dorf |
 | GR | 1953 | Bodio/Cauco (Calanca) | villaggio |
 | GR | 6292 | Bondo (Bregaglia) | villaggio |
 | GR | 2320 | Borgonovo (Bregaglia) | villaggio |
@@ -585,7 +588,9 @@ Anhang 1
 | GR | 2049 | Fürstenau | Kleinstadt/Flecken |
 | GR | 2059 | Guarda (Scuol) | vitg |
 | GR | 2060 | Haldenstein | Dorf |
+| GR | 2061 | Hinterrhein (Rheinwald) | Dorf |
 | GR | 2063 | Ilanz (Ilanz/Glion) | Kleinstadt/Flecken |
+| GR | 2065 | Jenaz | Dorf |
 | GR | 2066 | Jenins | Dorf |
 | GR | 2075 | Landarenca (Calanca) | casale/piccolo villaggio |
 | GR | 2080 | Latsch (Bergün Filisur) | vitg |
@@ -603,18 +608,17 @@ Anhang 1
 | GR | 2123 | Mulegns (Surses) | vitg |
 | GR | 2125 | Müstair (Val Müstair) | vitg |
 | GR | 2130 | Obermutten (Thusis) | Weiler |
-| GR | 2146 | Pignia (Andeer) | vitg |
-| GR | 2153 | Pontresina | cas spezial |
+| GR | 2146 | Pignia (Andeer) | Dorf |
+| GR | 2153 | Pontresina | Spezialfall |
 | GR | 2155 | Poschiavo | villaggio urbanizzato |
 | GR | 2159 | Präz (Cazis) | Dorf |
 | GR | 2326 | Promontogno (Bregaglia) | villaggio |
 | GR | 2161 | Punt, La (La Punt Chamues-ch) | cas spezial |
 | GR | 2163 | Putz (Luzein) | Weiler |
-| GR | 2171 | Reichenau (Tamins) | Spezialfall |
-| GR | 2172 | Reischen (Zillis-Reischen) | fracziun |
+| GR | 2171 | Reichenau (Tamins, Domat/Ems, Bonaduz) | Spezialfall |
+| GR | 2172 | Reischen (Zillis-Reischen) | Weiler |
 | GR | 2176 | Riom (Surses) | vitg |
 | GR | 2181 | Rossa | villaggio |
-| GR | 2183 | Roveredo con Ai Rogg, Beffeno, Carasole, Guerra, Mot, Rugno, San Fedele, San Giulio (Roveredo) | villaggio urbanizzato |
 | GR | 2194 | Salouf (Surses) | vitg |
 | GR | 2195 | Samedan | vitg urban |
 | GR | 2201 | Santa Domenica (Rossa) | villaggio |
@@ -648,13 +652,14 @@ Anhang 1
 | GR | 2277 | Trun | vitg urban |
 | GR | 2283 | Tschlin (Valsot) | vitg |
 | GR | 2295 | Valendas (Safiental) | Dorf |
+| GR | 2296 | Vals-Platz (Vals) | Dorf |
 | GR | 2300 | Vella (Lumnezia) | vitg |
 | GR | 2331 | Vicosoprano (Bregaglia) | villaggio |
 | GR | 2305 | Vnà (Valsot) | vitg |
 | GR | 2306 | Vrin (Lumnezia) | vitg |
 | GR | 2309 | Waltensburg/Vuorz (Breil/Brigels) | vitg |
 | GR | 2313 | Zernez | vitg urban |
-| GR | 2315 | Zillis (Zillis-Reischen) | vitg |
+| GR | 2315 | Zillis (Zillis-Reischen) | Dorf |
 | GR | 2318 | Zuoz | vitg |
 | JU | 2332 | Alle | village urbanisé |
 | JU | 2338 | Beurnevésin | village |
@@ -676,6 +681,7 @@ Anhang 1
 | JU | 2399 | Miécourt (La Baroche) | village |
 | JU | 2402 | Montenol (Clos du Doubs) | hameau |
 | JU | 2405 | Montignez (Basse-Allaine) | village |
+| JU | 929 | Moutier | village urbanisé |
 | JU | 2410 | Muriaux | village |
 | JU | 2411 | Noirmont, Le | village urbanisé |
 | JU | 2415 | Peuchapatte, Le (Muriaux) | hameau |
@@ -877,7 +883,7 @@ Anhang 1
 | SO | 3205 | St. Wolfgang (Balsthal) | Spezialfall |
 | SO | 3212 | Tscheppach | Dorf |
 | SO | 6182 | Verenaschlucht, Kulturlandschaft (Rüttenen) | Spezialfall |
-| SO | 3198 | Waldegg/Feldbrunnen (Feldbrunnen‑St. Niklaus) | Spezialfall |
+| SO | 3198 | Waldegg/Feldbrunnen (Feldbrunnen‑<br>St. Niklaus) | Spezialfall |
 | SZ | 3235 | Arth | Dorf |
 | SZ | 3241 | Biberegg (Rothenthurm) | Weiler |
 | SZ | 3242 | Brunnen (Ingenbohl) | Verstädtertes Dorf |
@@ -1421,7 +1427,7 @@ Anhang 1
 | ZH | 5629 | Richterswil | Verstädtertes Dorf |
 | ZH | 5648 | Rudolfingen (Trüllikon) | Dorf |
 | ZH | 5654 | Rüti mit Untertann (Rüti, Dürnten) | Verstädtertes Dorf |
-| ZH | 5662 | Schipf, Landgut mit Seeuferhang (Herrliberg, Erlenbach) | Spezialfall |
+| ZH | 5662 | Schipf, Landgut mit Seeuferhang (Herrliberg, <br>Erlenbach) | Spezialfall |
 | ZH | 5666 | Schlieren, Gaswerk (Schlieren) | Spezialfall |
 | ZH | 5681 | Seegräben | Spezialfall |
 | ZH | 5694 | Stadel | Dorf |
@@ -1436,7 +1442,7 @@ Anhang 1
 | ZH | 5760 | Wasterkingen | Dorf |
 | ZH | 5767 | Wellenau (Bauma) | Weiler |
 | ZH | 5776 | Wiesendangen | Dorf |
-| ZH | 5782 | Wilen bei Neunforn (Oberstammheim, Neunforn TG) | Dorf |
+| ZH | 5782 | Wilen bei Neunforn (Oberstammheim, <br>Neunforn TG) | Dorf |
 | ZH | 5791 | Winterthur | Stadt |
 | ZH | 5765 | Wissenbach (Mettmenstetten) | Weiler |
 | ZH | 5800 | Zürich | Stadt |
@@ -1457,9 +1463,15 @@ Anhang2
 | Spezialfall | cas particulier | caso particolare | cas spezial |
 
 [^1]: SR 451
-[^2]: SR 170.512
-[^3]: map.geo.admin.ch
-[^4]: Die Erstausgabe der Siegfriedkarte ist einsehbar unter map.geo.admin.ch > Dargestellte Karten > Siegfriedkarte Erstausgabe.
-[^5]: SR 700
-[^6]: SR 451.1
-[^7]: [AS 1981 1680; 1984 175; 1986 77; 1987 622; 1988 934; 1991 1044; 1992 488, 1976; 1994 2726; 1995 2612; 1997 1628; 2000 1383; 2005 5023; 2009 1015; 2010 1477, 1593 Anhang Ziff. 3; 2011 1659; 2012 1789, 6081; 2013 1339; 2014 2301; 2015 3165; 2016 3177]
+[^2]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 488).
+[^3]: SR 170.512
+[^4]: map.geo.admin.ch
+[^5]: Die Erstausgabe der Siegfriedkarte ist einsehbar unter map.geo.admin.ch > Dargestellte Karten > Siegfriedkarte Erstausgabe.
+[^6]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 488).
+[^7]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 488).
+[^8]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 488).
+[^9]: SR 700
+[^10]: SR 700.1
+[^11]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 488).
+[^12]: SR 451.1
+[^13]: [AS 1981 1680; 1984 175; 1986 77; 1987 622; 1988 934; 1991 1044; 1992 488, 1976; 1994 2726; 1995 2612; 1997 1628; 2000 1383; 2005 5023; 2009 1015; 2010 1477, 1593 Anhang Ziff. 3; 2011 1659; 2012 1789, 6081; 2013 1339; 2014 2301; 2015 3165; 2016 3177]
