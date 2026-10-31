@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "520.11"
 title: "Verordnung über den Schutz der wildlebenden Säugetiere und Vögel sowie deren Lebensräume und die Jagd"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/520.11/versions/3128/show_as_json"
+version: "2026-11-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/520.11/versions/4528/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2261"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Schutz der wildlebenden Säugetiere und Vögel sowie der
 
 (Wildtier- und Jagdverordnung, WJV)
 
-Vom 16.11.2021 (Stand 01.01.2022)
+Vom 16.11.2021 (Stand 01.11.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -184,7 +184,9 @@ beschliesst:
 
 <sup>2</sup> Die Ausstellung eines Jahresjagdpasses für ausserkantonale Gastjägerinnen und Gastjäger bedingt eine Gegenrechtsvereinbarung.
 
-<sup>3</sup> Als Tagesjagdpass werden für die Teilnahme an der lauten Jagd alle zum Zeitpunkt der Jagdausübung gültigen Jagdpässe und Jagdpatente aus der Schweiz für Gastjägerinnen und Gastjäger anerkannt.
+<sup>3</sup> Die Fachstelle anerkennt als Tagesjagdpass gültige Jagdpässe und Jagdpatente aus angrenzenden Kantonen sowie aus Kantonen, die das Gegenrecht gewähren. \*
+
+<sup>3<sup>bis</sup></sup> Für die Teilnahme an der lauten Jagd werden als Tagesjagdpass gültige Jagdpässe und Jagdpatente aus der ganzen Schweiz anerkannt. \*
 
 <sup>4</sup> Die Jagdberechtigten sind verpflichtet, den Jagdpass bei der Jagd auf sich zu tragen und auf Verlangen der Jagdaufsicht sowie berechtigten Mitarbeitenden der Fachstelle und der Polizei vorzuweisen.
 
@@ -447,8 +449,12 @@ beschliesst:
 
 <sup>1</sup> Die Beitragsempfängerinnen und Beitragsempfänger verpflichten sich:
 
-- a. den Zaun mit Diagonaldrahtgeflecht aus verzinktem Draht mit maximal 50 mm Maschenweite, 2 mm Drahtstärke und 120 cm Breite oder aus stabilem Knotengitter, das bis 120 cm Höhe eine maximale Maschenweite von 50 mm aufweist, zu erstellen;
-- b. zum Schutz vor dem Rothirsch den Zaun gemäss Bst. a mit einer Mindesthöhe von 200 cm zu erstellen;
+- a. \* den Zaun mit Diagonaldrahtgeflecht mit bis 75 mm Maschenweite oder doppelt verknotetem Knotengitter aus verzinktem Draht mit mindestens 2 mm Drahtstärke und mindestens 120 cm Höhe, zu erstellen; bei dem Knotengitter sind folgende Abstände erlaubt:
+  -  zwischen Vertikaldrähten: bis 75 mm;
+  -  zwischen Horizontaldrähten: bis 100 mm;
+- b. \* zum Schutz vor dem Rothirsch den Zaun gemäss Bst. a
+  -  auf mindestens 200 cm Höhe zu erweitern oder neu in dieser Höhe zu erstellen,
+  -  oder mit 2 zusätzlichen, gut sichtbaren Sprungdrähten bis mindestens 200 cm Höhe zu erweitern.
 - c. bei einem Hasenschutz ein eng am Boden anliegendes Drahtgeflecht zu verwenden und darüber 2 Fangdrähte bis zur Gesamthöhe von 150 cm zu installieren;
 - d. stabiles und dauerhaftes Pfahlmaterial im Abstand von ca. 4 m zu verwenden;
 - e. keine Änderungen an der Zaunanlage ohne Zustimmung der Fachstelle vorzunehmen, ansonsten sind die Beiträge ganz oder teilweise zurückzuerstatten.
@@ -611,7 +617,7 @@ beschliesst:
 
 <sup>4</sup> Bis zum 31. März 2022 nimmt die Jagd- und Revierschätzungskommission die Aufgaben gemäss § 4 WJG wahr. Die Kommission für Wildtiere und Jagd nimmt ihre Aufgaben ab dem 1. April 2022 wahr.
 
-<sup>5</sup> Bestehende Zaunanlagen ausserhalb der Bauzone sind spätestens bis Ende 2032 durch tierschutzgerechte Zäune zu ersetzen.
+<sup>5</sup> Bestehende Zaunanlagen ausserhalb der Bauzonen sind spätestens bis Ende 2032 durch wildtierfreundliche Zäune zu ersetzen. \*
 
 GS 2021.098
 
@@ -620,12 +626,30 @@ GS 2021.098
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 16.11.2021 | 01.01.2022 | Erlass | Erstfassung | GS 2021.098 |
+| 20.10.2026 | 01.11.2026 | § 11 Abs. 3 | geändert | 2026.047 |
+| 20.10.2026 | 01.11.2026 | § 11 Abs. 3<sup>bis</sup> | eingefügt | 2026.047 |
+| 20.10.2026 | 01.11.2026 | § 36 Abs. 1, Bst. a. | geändert | 2026.047 |
+| 20.10.2026 | 01.11.2026 | § 36 Abs. 1, Bst. a., 1. | eingefügt | 2026.047 |
+| 20.10.2026 | 01.11.2026 | § 36 Abs. 1, Bst. a., 2. | eingefügt | 2026.047 |
+| 20.10.2026 | 01.11.2026 | § 36 Abs. 1, Bst. b. | geändert | 2026.047 |
+| 20.10.2026 | 01.11.2026 | § 36 Abs. 1, Bst. b., 1. | eingefügt | 2026.047 |
+| 20.10.2026 | 01.11.2026 | § 36 Abs. 1, Bst. b., 2. | eingefügt | 2026.047 |
+| 20.10.2026 | 01.11.2026 | § 49 Abs. 5 | geändert | 2026.047 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 16.11.2021 | 01.01.2022 | Erstfassung | GS 2021.098 |
+| § 11 Abs. 3 | 20.10.2026 | 01.11.2026 | geändert | 2026.047 |
+| § 11 Abs. 3<sup>bis</sup> | 20.10.2026 | 01.11.2026 | eingefügt | 2026.047 |
+| § 36 Abs. 1, Bst. a. | 20.10.2026 | 01.11.2026 | geändert | 2026.047 |
+| § 36 Abs. 1, Bst. a., 1. | 20.10.2026 | 01.11.2026 | eingefügt | 2026.047 |
+| § 36 Abs. 1, Bst. a., 2. | 20.10.2026 | 01.11.2026 | eingefügt | 2026.047 |
+| § 36 Abs. 1, Bst. b. | 20.10.2026 | 01.11.2026 | geändert | 2026.047 |
+| § 36 Abs. 1, Bst. b., 1. | 20.10.2026 | 01.11.2026 | eingefügt | 2026.047 |
+| § 36 Abs. 1, Bst. b., 2. | 20.10.2026 | 01.11.2026 | eingefügt | 2026.047 |
+| § 49 Abs. 5 | 20.10.2026 | 01.11.2026 | geändert | 2026.047 |
 
 [^1]: SGS 100
 [^2]: SGS 520
