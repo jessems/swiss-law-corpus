@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinaziun dals 19 da november 2003 davart la furmaziun professiunala (OFPr)"
 short: "OFPr"
 lang: "rm"
-version: "2026-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20261001/rm/xml/fedlex-data-admin-ch-eli-cc-2003-748-20261001-rm-xml.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20261101/rm/xml/fedlex-data-admin-ch-eli-cc-2003-748-20261101-rm-xml.xml"
 format: "akn"
 ---
 
@@ -1065,7 +1065,7 @@ II
 
 Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 
-...[^71]
+## ...[^71]
 
 [^1]: SR 412.10
 [^2]: Designaziun da l’unitad administrativa tenor l’al. 3 da l’art. 16 da l’O da publicaziun dals 17 da nov. 2004 (AS 2004 4937), adattada per il 1. da schan. 2013. Questa adattaziun è vegnida fatga en tut il text.
