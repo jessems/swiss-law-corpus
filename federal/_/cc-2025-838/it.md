@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/838"
 title: "Ordinanza del 12 dicembre 2025 che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran"
 lang: "it"
-version: "2026-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/838/20260818/it/xml/fedlex-data-admin-ch-eli-cc-2025-838-20260818-it-xml-1.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/838/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2025-838-20261101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>della Repubblica Islamica dell’Iran
 
-del 12 dicembre 2025 (Stato 18 agosto 2026)
+del 12 dicembre 2025 (Stato 1° novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -156,7 +156,7 @@ La SECO può autorizzare deroghe al divieto di cui al capoverso 2, purché:
 
 ###### Art. 9 Divieti concernenti il petrolio greggio e i prodotti petroliferi provenienti dall’Iran
 
-<sup>1</sup> Sono vietati l’acquisto, l’importazione o il trasporto in Svizzera di petrolio greggio o prodotti petroliferi di cui all’allegato 8 provenienti dall’Iran o originari dell’Iran.
+<sup>1</sup> Sono vietati l’acquisto, l’importazione o il trasporto di petrolio greggio o prodotti petroliferi di cui all’allegato 8 provenienti dall’Iran o originari dell’Iran.[^4]
 
 <sup>2</sup> È vietata la concessione di mezzi finanziari o di assistenza finanziaria, compresi i prodotti finanziari derivati, assicurazioni e riassicurazioni, in relazione con le attività di cui al capoverso 1.
 
@@ -257,9 +257,9 @@ La SECO può autorizzare deroghe al divieto di cui al capoverso 1 lettera b, pur
   - 2. arricchiscono o ritrattano l’uranio,
   - 3.
     sviluppano o fabbricano i beni, le tecnologie o i software seguenti:
-    - – materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^4] sull’energia nucleare,
-    - – beni, tecnologie e software di cui all’allegato 2 parte 1 dell’Ordinanza del 3 giugno 2016[^5] sul controllo dei beni a duplice impiego (OBDI),
-    - – sistemi completi di razzi e aeromobili senza equipaggio, compresi sottosistemi completi nonché beni, tecnologie e software che possono essere impiegati in relazione con i beni citati e sono contemplati dall’allegato 2 parte 2 OBDI, dall’allegato 3 OBDI o dall’allegato 1 dell’ordinanza del 25 febbraio 1998[^6] concernente il materiale bellico (OMB),
+    - – materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^5] sull’energia nucleare,
+    - – beni, tecnologie e software di cui all’allegato 2 parte 1 dell’Ordinanza del 3 giugno 2016[^6] sul controllo dei beni a duplice impiego (OBDI),
+    - – sistemi completi di razzi e aeromobili senza equipaggio, compresi sottosistemi completi nonché beni, tecnologie e software che possono essere impiegati in relazione con i beni citati e sono contemplati dall’allegato 2 parte 2 OBDI, dall’allegato 3 OBDI o dall’allegato 1 dell’ordinanza del 25 febbraio 1998[^7] concernente il materiale bellico (OMB),
     - – i beni di cui all’allegato 2 parte 2 OBDI dal numero di controllo delle esportazioni codice 101−299;
 - b. concedere prestiti o crediti a imprese di cui alla lettera a.
 
@@ -280,7 +280,9 @@ Sono bloccati gli averi e le risorse economiche di proprietà o sotto il control
 
 - a. delle persone fisiche, delle imprese e delle organizzazioni di cui agli allegati 11 e 12;
 - b. delle persone fisiche, delle imprese e delle organizzazioni di cui all’allegato 13;
-- c. delle persone fisiche di cui all’allegato 14.
+- c. delle persone fisiche di cui all’allegato 14;
+- d. delle persone fisiche, delle imprese e delle organizzazioni che agiscono in nome o per conto delle persone fisiche, delle imprese e delle organizzazioni di cui alle lettere a, b o c;
+- e. delle imprese e organizzazioni di proprietà o sotto il controllo delle persone fisiche, delle imprese e delle organizzazioni di cui alle lettere a, b o c.[^8]
 
 <sup>2</sup>
 
@@ -292,7 +294,7 @@ Sono bloccati gli averi e le risorse economiche di proprietà o sotto il control
 
 <sup>3</sup>
 
-I divieti di cui al capoverso 2 non si applicano quando il trasferimento di averi o la messa a disposizione di averi o risorse economiche sono necessari per lo svolgimento di attività umanitarie o altre attività volte a soddisfare bisogni umani fondamentali da parte di:
+Il capoverso 1 e il divieto di cui al capoverso 2 non si applicano quando il trasferimento di averi o la messa a disposizione di averi o risorse economiche sono necessari per lo svolgimento di attività umanitarie o altre attività volte a soddisfare bisogni umani fondamentali da parte di:[^9]
 
 - a. l’Organizzazione delle Nazioni Unite, anche per il tramite dei suoi programmi, fondi e altri enti e organismi, nonché sue agenzie specializzate e organizzazioni collegate;
 - b. organizzazioni internazionali;
@@ -313,7 +315,7 @@ Se anche gli importi accreditati vengono bloccati, il divieto di cui al capovers
 
 <sup>6</sup> Gli averi trasferiti da terzi a persone fisiche, imprese od organizzazioni di cui al capoverso 1 possono essere accreditati su conti bloccati, a condizione che anche gli importi accreditati su tali conti siano bloccati.
 
-###### Art. 17 Disposizioni derogatorieconcernenti averi o risorse economiche bloccati
+###### Art. 17 Disposizioni derogatorie concernenti averi e risorse economiche bloccati[^10]
 
 <sup>1</sup>
 
@@ -354,7 +356,7 @@ Il blocco di cui all’articolo 16 capoverso 1 lettera b e il divieto di cui all
 - c. l’atterraggio, il decollo o il sorvolo di emergenza;
 - d. lo svolgimento di voli per le attività ufficiali di rappresentanze diplomatiche o consolari svizzere oppure di organizzazioni internazionali che godono di immunità conformemente al diritto internazionale.
 
-<sup>2</sup> La SECO può autorizzare deroghe al divieto di cui all’articolo 16 capoverso 2 lettera c per i numeri SSID 80-78476, 80-78484, 80-78492, se tali averi o risorse economiche sono necessari per i servizi di assistenza a terra secondo l’allegato dell’Accordo del 21 giugno 1999[^7] tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo.
+<sup>2</sup> La SECO può autorizzare deroghe al divieto di cui all’articolo 16 capoverso 2 lettera c per i numeri SSID 80-78476, 80-78484, 80-78492, se tali averi o risorse economiche sono necessari per i servizi di assistenza a terra secondo l’allegato dell’Accordo del 21 giugno 1999[^11] tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo.
 
 <sup>3</sup> La SECO può autorizzare deroghe al blocco di cui all’articolo 16 capoverso 1 lettera b e al divieto di cui all’articolo 16 capoverso 2 lettera c se tali deroghe sono necessarie per affrontare questioni critiche in materia di sicurezza aerea.
 
@@ -390,9 +392,9 @@ Il divieto di cui al capoverso 1 non si applica alle navi che necessitano di ass
 
 <sup>1</sup> I trasferimenti di averi superiori a 10 000 franchi da parte o a beneficio di una persona o un’organizzazione iraniana devono essere dichiarati per iscritto alla SECO entro cinque giorni lavorativi dalla data in cui sono stati effettuati o ricevuti.
 
-<sup>2</sup> I trasferimenti di averi superiori a 50 000 franchi da parte o a beneficio di una persona o un’organizzazione iraniana necessitano di un’autorizzazione della SECO. La SECO rilascia l’autorizzazione se il trasferimento di averi non viola la presente ordinanza, la legge del 13 dicembre 1996[^8] sul controllo dei beni a duplice impiego né la legge del 13 dicembre 1996[^9] sul materiale bellico.
+<sup>2</sup> I trasferimenti di averi superiori a 50 000 franchi da parte o a beneficio di una persona o un’organizzazione iraniana necessitano di un’autorizzazione della SECO. La SECO rilascia l’autorizzazione se il trasferimento di averi non viola la presente ordinanza, la legge del 13 dicembre 1996[^12] sul controllo dei beni a duplice impiego né la legge del 13 dicembre 1996[^13] sul materiale bellico.
 
-<sup>3</sup> La dichiarazione deve essere effettuata o la domanda di autorizzazione deve essere presentata dall’intermediario finanziario dell’ordinante o del beneficiario oppure, se l’intermediario finanziario non è residente in Svizzera, dal destinatario del pagamento o dall’ordinante stesso.[^10]
+<sup>3</sup> La dichiarazione deve essere effettuata o la domanda di autorizzazione deve essere presentata dall’intermediario finanziario dell’ordinante o del beneficiario oppure, se l’intermediario finanziario non è residente in Svizzera, dal destinatario del pagamento o dall’ordinante stesso.[^14]
 
 <sup>4</sup> I capoversi 1 e 2 si applicano anche se il trasferimento di averi è effettuato in più operazioni collegate.
 
@@ -400,10 +402,12 @@ Il divieto di cui al capoverso 1 non si applica alle navi che necessitano di ass
 
 I capoversi 1 e 2 non si applicano se:
 
-- a. il trasferimento di averi è necessario per lo svolgimento di attività umanitarie o per altre attività volte a soddisfare bisogni umani fondamentali da parte di organizzazioni secondo l’articolo 16 capoversi 3 e 4;
-- b.[^11] l’autorizzazione per un trasferimento di averi è stata concessa secondo gli articoli 2 capoversi 5 e 6, 3 capoverso 1, 4 capoverso 4, 5 capoversi 8 e 9, 14 capoverso 4, 17 capoversi 1–4 e 18 capoversi 2–4;
+- a. il trasferimento di averi è effettuato da o a favore di una rappresentanza diplomatica o consolare dell’Iran in Svizzera ed è necessario per l’attività di tale rappresentanza, anche a copertura delle spese di manutenzione e amministrazione;
+- b. il trasferimento di averi è effettuato da o a favore di un’organizzazione internazionale;
+- c. il trasferimento di averi è necessario per lo svolgimento di attività umanitarie o per altre attività volte a soddisfare bisogni umani fondamentali da parte delle organizzazioni di cui all’articolo 16 capoversi 3 lettere c–f e 4;
+- d. l’autorizzazione per il trasferimento di averi è stata rilasciata secondo gli articoli 2 capoversi 5 e 6, 3 capoverso 1, 4 capoverso 4, 5 capoversi 8 e 9, 14 capoverso 4, 17 capoversi 1–4 e 18 capoversi 2–4.[^15]
 
-<sup>6</sup> Il capoverso 2 non si applica ai trasferimenti di averi relativi a transazioni che concernono prodotti alimentari, prestazioni sanitarie e attrezzature mediche nonché scopi umanitari.[^12]
+<sup>6</sup> Il capoverso 2 non si applica ai trasferimenti di averi relativi a transazioni che concernono derrate alimentari, prodotti farmaceutici e dispositivi medici, prestazioni sanitarie e attrezzature mediche nonché scopi agricoli e umanitari.[^16]
 
 ###### Art. 22 Relazioni bancarie vietate con l’Iran
 
@@ -490,7 +494,7 @@ La SEM può concedere deroghe alle persone fisiche di cui agli allegati 12 e 13:
 
 ###### Art. 27 Divieto di soddisfare determinati crediti
 
-È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza, dall’ordinanza del 19 gennaio 2011[^13] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran, dall’ordinanza del 14 febbraio 2007[^14] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran, o dall’ordinanza dell’11 novembre 2015[^15] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran:
+È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza, dall’ordinanza del 19 gennaio 2011[^17] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran, dall’ordinanza del 14 febbraio 2007[^18] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran, o dall’ordinanza dell’11 novembre 2015[^19] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran:
 
 - a. persone od organizzazioni iraniane;
 - b. persone fisiche, imprese e organizzazioni di cui agli allegati 11–13 e persone fisiche di cui all’allegato 14;
@@ -530,7 +534,7 @@ Il contenuto degli allegati 12–14 è pubblicato nella Raccolta ufficiale delle
 
 ###### Art. 32 Abrogazione di un altro atto normativo
 
-L’ordinanza dell’11 novembre 2015[^16] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran è abrogata.
+L’ordinanza dell’11 novembre 2015[^20] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran è abrogata.
 
 ###### Art. 33 Disposizioni transitorie
 
@@ -557,8 +561,8 @@ Allegato 1
 
 ## A. Beni, tecnologie e software
 
-- 1. Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI[^17];
-- 2. Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^18] sull’energia nucleare.
+- 1. Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI[^21];
+- 2. Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^22] sull’energia nucleare.
 
 ## B. Altri beni
 
@@ -743,7 +747,7 @@ Nel presente allegato s’intende per:
 | ex 3505 10 | nitroamido (n. CAS 9056-38-6) |
 | ex 3601 00 | Polvere nera |
 | 3912 20 | nitrocellulosa (n. CAS 9004-70-0) |
-| ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 19<br>ex 7019 19 | Materiali fibrosi o filamentosi non sottoposti ad autorizzazione nell’allegato 2, parte 2, voci 1C010 o 1C210 OBDI[^19], destinati all’uso in strutture composite con modulo specifico di 3,18 × 10<sup>6</sup> m o più e carico di rottura specifico di 7,62 × 10<sup>4</sup> m o più. |
+| ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 19<br>ex 7019 19 | Materiali fibrosi o filamentosi non sottoposti ad autorizzazione nell’allegato 2, parte 2, voci 1C010 o 1C210 OBDI[^23], destinati all’uso in strutture composite con modulo specifico di 3,18 × 10<sup>6</sup> m o più e carico di rottura specifico di 7,62 × 10<sup>4</sup> m o più. |
 | ex 2805 30<br>ex 2846 10<br>ex 2846 90<br>ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 13<br>ex 6815 19<br>ex 7019 12<br>ex 7019 19 | Nanomateriali, come segue:a. nanomateriali semiconduttori;b. nanomateriali a base di compositi; oppurec. qualsiasi dei seguenti nanomateriali a base di carbonio:1. nanotubi di carbonio;2. nanofibre di carbonio;3. fullereni;4. grafeni; oppure5. nanoparticelle sferiche concentriche di carbonio (cipolle). Note Ai fini della presente autorizzazione, per nanomateriale si intende un materiale che soddisfa almeno uno dei criteri seguenti:1. consiste di particelle aventi una o più dimensioni esterne comprese fra 1 nm e 100 nm per oltre l’1 % della distribuzione dimensionale numerica;2. presenta strutture interne o di superficie aventi una o più dimensioni comprese fra 1 nm e 100 nm;3. ha una superficie specifica in volume superiore a 60 m<sup>2</sup>/cm<sup>3</sup>, ad esclusione dei materiali che consistono di particelle di dimensioni inferiori a 1 nm. |
 | ex 2849 90<br>ex 8101 10<br>ex 8101 94<br>ex 8101 97<br>ex 8101 99 | Tungsteno, carburo di tungsteno e leghe di tungsteno, non sottoposti ad autorizzazione nell’allegato 2, parte 2, voci 1C117 e 1C226 OBDI e nell’allegato 2, parte B, voce II.A1.013 o II.A1.017 della presente ordinanza, contenenti in peso più del 90 % di tungsteno. Nota 1 Ai fini della presente autorizzazione, sono esclusi i fili. Nota 2 Ai fini della presente autorizzazione, sono esclusi gli strumenti medici o chirurgici. |
 | ex 3901 20<br>ex 5402 39<br>ex 5402 49<br>ex 5402 59<br>ex 5402 69<br>ex 5404 90<br>ex 5407 20<br>ex 5501 90<br>ex 5503 90<br>ex 5506 90<br>ex 5601 30 | Polietilene ad altissimo peso molecolare (UHMWPE), non sottoposto ad autorizzazione nell’allegato 2, parte 2, voce 1C010 o 1C210 OBDI, presentato in una delle forme seguenti:a. forme primarie;b. filati o monofilamenti;c. fasci di filamenti;d. fasci di fibre (rovings);e. fibre in fiocco o tagliate;f. tessuti;g. pasta o borre. |
@@ -856,7 +860,7 @@ Allegato 4
 
 # Beni soggetti ai divieti concernenti la fornitura e l’acquisizione di materiale d’armamento e di beni che potrebbero essere utilizzati per la repressione interna
 
-- 1 Bombe e bombe a mano non menzionate nell’allegato 1 OMB[^20] e nell’allegato 3 OBDI[^21].
+- 1 Bombe e bombe a mano non menzionate nell’allegato 1 OMB[^24] e nell’allegato 3 OBDI[^25].
 - 2
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -1269,27 +1273,27 @@ Allegato 11
 
 Nota
 
-1. Il presente allegato corrisponde agli elenchi delle persone fisiche, delle imprese e delle organizzazioni designate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite.
+1. Il presente allegato corrisponde agli elenchi delle persone fisiche, delle imprese e delle organizzazioni designate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^26].
 
-2. Gli elenchi vengono inseriti dalla SECO nella banca dati SESAM (SECO Sanctions Management) di norma un giorno lavorativo dopo la comunicazione da parte delle Nazioni Unite.
+2. Gli elenchi vengono inseriti dalla SECO nella banca dati SESAM (SECO Sanctions Management) di norma un giorno lavorativo dopo la comunicazione da parte delle Nazioni Unite[^27].
 
 Allegato 12
 
 (art. 16 cpv. 1 lett. a, 2 lett. a e b, 4, 5 lett. c, 17 cpv. 3, <br>26 cpv. 1 e 3, 27 lett. b e 31)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di ingresso e di transito nonché imprese e organizzazioni soggette alle sanzioni finanziarie [^22]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di ingresso e di transito nonché imprese e organizzazioni soggette alle sanzioni finanziarie [^28]
 
 Allegato 13
 
 (art. 16 cpv. 1 lett. b, 2 lett. c, 4, 5 lett. c, 17 cpv. 3, 20 cpv. 4, <br>26 cpv. 1 e 3, 27 lett. b e 31)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di ingresso e di transito nonché imprese e organizzazioni soggette alle sanzioni finanziarie [^23]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di ingresso e di transito nonché imprese e organizzazioni soggette alle sanzioni finanziarie [^29]
 
 Allegato 14
 
 (art. 16 cpv. 1 lett. c, 2 lett. a, 4, 5 lett. c, 17 cpv. 3, 27 lett. b e 31)
 
-# Persone fisiche soggette alle sanzioni finanziarie[^24]
+# Persone fisiche soggette alle sanzioni finanziarie[^30]
 
 Allegato 15
 
@@ -1303,24 +1307,30 @@ Allegato 15
 [^1]: RS 946.231
 [^2]: RS 0.515.08
 [^3]: RS 0.515.08
-[^4]: RS 732.11
-[^5]: RS 946.202.1
-[^6]: RS 514.511
-[^7]: RS 0.748.127.192.68
-[^8]: RS 946.202
-[^9]: RS 514.51
-[^10]: Correzione del 10 feb. 2026 (RU 2026 64).
-[^11]: Correzione del 10 feb. 2026 (RU 2026 64).
-[^12]: Correzione del 10 feb. 2026 (RU 2026 64).
-[^13]: [RU 2011 383; 2012 3869; 2013 255 cifra I n. 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697; 2015 1369, 2727, 2843]
-[^14]: [RU 2007 403; 2008 1821, 4101; 2010 2879, 3569]
-[^15]: [RU 2016 59, 383, 1477, 1479, 3699; 2017 243, 2697; 2018 1657, 2421; 2019 1341, 1893, 4093; 2020 1411, 2831, 3607, 4933; 2021 248, 491, 589; 2022 316, 435; 2023 227, 236 cifra I n. 9, 555, 606, 817; 2024 177, 422, 616; 2025 41, 222, 231, 261, 514, 528 cifra I n. 8, 627]
-[^16]: [RU 2016 59, 383, 1477, 1479, 3699; 2017 243, 2697; 2018 1657, 2421; 2019 1341, 1893, 4093; 2020 1411, 2831, 3607, 4933; 2021 248, 491, 589; 2022 316, 435; 2023 227, 236 cifra I n. 9, 555, 606, 817; 2024 177, 422, 616; 2025 41, 222, 231, 261, 514, 528 cifra I n. 8, 627]
-[^17]: RS 946.202.1
-[^18]: RS 732.11
-[^19]: RS 946.202.1
-[^20]: RS 514.511
-[^21]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^22]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/422 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^23]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/422 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^24]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/422 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^4]: Nuovo testo giusta la cifra I n. 4 dell’O del 25 set. 2026 concernente la modifica di ordinanze sulle sanzioni in relazione alla proliferazione e al finanziamento del terrorismo, in vigore dal 1° nov. 2026 (RU 2026 501).
+[^5]: RS 732.11
+[^6]: RS 946.202.1
+[^7]: RS 514.511
+[^8]: Nuovo testo giusta la cifra I n. 4 dell’O del 25 set. 2026 concernente la modifica di ordinanze sulle sanzioni in relazione alla proliferazione e al finanziamento del terrorismo, in vigore dal 1° nov. 2026 (RU 2026 501).
+[^9]: Nuovo testo giusta la cifra I n. 4 dell’O del 25 set. 2026 concernente la modifica di ordinanze sulle sanzioni in relazione alla proliferazione e al finanziamento del terrorismo, in vigore dal 1° nov. 2026 (RU 2026 501).
+[^10]: Nuovo testo giusta la cifra I n. 4 dell’O del 25 set. 2026 concernente la modifica di ordinanze sulle sanzioni in relazione alla proliferazione e al finanziamento del terrorismo, in vigore dal 1° nov. 2026 (RU 2026 501).
+[^11]: RS 0.748.127.192.68
+[^12]: RS 946.202
+[^13]: RS 514.51
+[^14]: Correzione del 10 feb. 2026 (RU 2026 64).
+[^15]: Nuovo testo giusta la cifra I n. 4 dell’O del 25 set. 2026 concernente la modifica di ordinanze sulle sanzioni in relazione alla proliferazione e al finanziamento del terrorismo, in vigore dal 1° nov. 2026 (RU 2026 501).
+[^16]: Nuovo testo giusta la cifra I n. 4 dell’O del 25 set. 2026 concernente la modifica di ordinanze sulle sanzioni in relazione alla proliferazione e al finanziamento del terrorismo, in vigore dal 1° nov. 2026 (RU 2026 501).
+[^17]: [RU 2011 383; 2012 3869; 2013 255 cifra I n. 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697; 2015 1369, 2727, 2843]
+[^18]: [RU 2007 403; 2008 1821, 4101; 2010 2879, 3569]
+[^19]: [RU 2016 59, 383, 1477, 1479, 3699; 2017 243, 2697; 2018 1657, 2421; 2019 1341, 1893, 4093; 2020 1411, 2831, 3607, 4933; 2021 248, 491, 589; 2022 316, 435; 2023 227, 236 cifra I n. 9, 555, 606, 817; 2024 177, 422, 616; 2025 41, 222, 231, 261, 514, 528 cifra I n. 8, 627]
+[^20]: [RU 2016 59, 383, 1477, 1479, 3699; 2017 243, 2697; 2018 1657, 2421; 2019 1341, 1893, 4093; 2020 1411, 2831, 3607, 4933; 2021 248, 491, 589; 2022 316, 435; 2023 227, 236 cifra I n. 9, 555, 606, 817; 2024 177, 422, 616; 2025 41, 222, 231, 261, 514, 528 cifra I n. 8, 627]
+[^21]: RS 946.202.1
+[^22]: RS 732.11
+[^23]: RS 946.202.1
+[^24]: RS 514.511
+[^25]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^26]: L’elenco è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc > Sanctions Committees > 1737 Sanctions Committee > Sanctions List Materials.
+[^27]: La banca dati SESAM è liberamente accessibile in Internet: www.seco.admin.ch > Temi > Economia esterna > Controlli alle esportazioni, verifica degli investimenti e sanzioni > Sanzioni > Ricerca dei destinatari di sanzioni. È possibile ordinare l’elenco in formato cartaceo al seguente indirizzo: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^28]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/422 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^29]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/422 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^30]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/422 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
