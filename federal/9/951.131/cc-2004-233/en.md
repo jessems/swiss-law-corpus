@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordinance of 18 March 2004 on the Federal Act on the Swiss National Bank (National Bank Ordinance, NBO)"
 short: "NBO"
 lang: "en"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20240701/en/xml/fedlex-data-admin-ch-eli-cc-2004-233-20240701-en-xml-3.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20261101/en/xml/fedlex-data-admin-ch-eli-cc-2004-233-20261101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>to the Federal Act on the Swiss National Bank
 
 (National Bank Ordinance, NBO)
 
-of 18 March 2004 (Status as of 1 July 2024)
+of 18 March 2004 (Last amended on 1 November 2026)
 
 The Swiss National Bank (SNB),
 
@@ -49,7 +49,7 @@ In this Ordinance:
 - e.[^10] *Insurance company*means any institution pursuant to Article 2 of the Federal Act of 17 December 2004[^11] on the Oversight of Insurance Companies;
 - f. *Occupational pension scheme* means any pension scheme that is inscribed, pursuant to Article 48 of the Federal Act of 25 June 1982[^12] on Occupational Old Age, Survivors and Invalidity Insurance, in the occupational pensions register held by the supervisory authority;
 - g. *Investment and holding company* means any legal entity, company or public law institution, whose principal object is the ongoing administration of participations, and which meets the requirements laid down in the Annex to this Ordinance;
-- h.[^13] *Systemically important f**inancial market infrastructure* means a payment system, a central securities depository or a central counterparty pursuant to Article 22 paragraph 1 of the Financial Market Infrastructure Act of 19 June 2015[^14] (FinMIA);
+- h.[^13] *Systemically important financial market infrastructure* means a payment system, a central securities depository or a central counterparty pursuant to Article 22 paragraph 1 of the Financial Market Infrastructure Act of 19 June 2015[^14] (FinMIA);
 - i.[^15] *Payment system* means an entity pursuant to Article 81 FinMIA;
 - j.[^16] ...
 - k.[^17] *Central securities depository* means an entity pursuant to Article 61 paragraph 1 FinMIA;
@@ -282,7 +282,7 @@ The operator shall have appropriate corporate governance rules and procedures in
 
 <sup>2</sup> The operator shall have mechanisms in place that allow participants’ needs with regard to services provided by the financial market infrastructure to be surveyed.
 
-<sup>3</sup> and <sup>4</sup> ...[^50]
+<sup>3 and <sup>4</sup></sup> ...[^50]
 
 ###### Art. 22a Board of directors, senior management and internal audit
 
@@ -300,7 +300,7 @@ The operator shall have appropriate corporate governance rules and procedures in
 
 <sup>1</sup> The operator shall keep records on the main services provided and activities performed and shall retain all records for a period of ten years.
 
-<sup>2</sup> and <sup>3</sup> ...[^52]
+<sup>2 and <sup>3</sup></sup> ...[^52]
 
 ###### Art. 23 Contractual framework
 
@@ -702,7 +702,7 @@ Annex
 |---|---|
 | Coverage: | Balance sheet positions and fiduciary business based on the bank accounting regulations of the Federal Council[^84] and FINMA[^85]; breakdown by residual maturity, by currency (Swiss francs, US dollars, euros, yen), by domicile or residence of customers in Switzerland or abroad, and by economic sector; on-balance sheet monetary claims and liabilities arising from repo transactions and from cash collateral for lending and other transactions; loans granted in cooperation with banks abroad – these loans are recorded in the foreign bank’s balance sheet |
 | Type of survey: | Partial sample survey |
-| Reporting institutions: | Banks whose balance sheet total and fiduciary business combined exceed CHF 500 million <br> Breakdown by economic sector: banks whose domestic assets exceed CHF 1.5 billion |
+| Reporting institutions: | Banks whose balance sheet total and fiduciary business combined exceed CHF 1 billion. Breakdown by economic sector: banks whose domestic assets exceed CHF 3 billion. |
 | Reporting entity: | Bank office; parent company |
 | Frequency: | Monthly |
 | Submission deadline after survey date: | 17 days |
@@ -712,7 +712,7 @@ Annex
 |---|---|
 | Coverage: | Those balance sheet positions that permit monetary aggregates to be estimated at an early stage |
 | Type of survey: | Partial sample survey |
-| Reporting institutions: | Banks whose total M3-relevant balance sheet positions exceed CHF 3 billion |
+| Reporting institutions: | Banks whose total M3-relevant balance sheet positions exceed CHF 4.4 billion. |
 | Reporting entity: | Bank office |
 | Frequency: | Monthly |
 | Submission deadline after survey date: | 10 days |
@@ -727,6 +727,16 @@ Annex
 | Frequency: | Annually |
 | Submission deadline after survey date: | 3 months |
 | Special provisions: | – |
+
+| Name of survey: | Individual-loan survey |
+|---|---|
+| Coverage: | Loans granted by domestic entities at individual transaction level that fall, or will fall, under the balance sheet positions ‘Amounts due from customers’ and ‘Mortgage loans’, as well as off-balance-sheet items. Information on loans, including associated counterparties, collateral, capital backing and write-downs, is surveyed. |
+| Type of survey: | Partial sample survey |
+| Reporting institutions: | Banks and financial groups in Switzerland whose domestic bank offices report a total in excess of CHF 4 billion under the balance sheet positions ‘Amounts due from customers’ and ‘Mortgage loans’. Banks eligible to apply the simplifications in accordance with Article 47*a* of the Capital Adequacy Ordinance of 1 June 2012[^88] (banks subject to the small banks regime) and banks in category 5 in accordance with Annex 3 to the Banking Ordinance of 30 April 2014[^89] are exempt from the reporting obligation. In the case of financial groups, the highest group entity subject to prudential supervision in Switzerland is required to report. This entity reports for all banks in Switzerland within the financial group, including for banks subject to the small banks regime and banks in category 5. Financial groups whose group companies are exclusively banks subject to the small banks regime or banks in category 5 are exempt from the reporting obligation. |
+| Reporting entity: | Bank office |
+| Frequency: | Quarterly |
+| Submission deadline after survey date: | 40 days |
+| Special provisions: | The survey is conducted in cooperation with FINMA. |
 
 | Name of survey: | Credit volume statistics |
 |---|---|
@@ -788,11 +798,11 @@ Annex
 | Submission deadline after survey date: | 10 days |
 | Special provisions: | – |
 
-| Name of survey: | Breakdown of selected balance sheet items, by interest rate |
+| Name of survey: | Breakdown of selected balance sheet positions, by interest rate |
 |---|---|
 | Coverage: | Selected balance sheet positions broken down by interest rate and by domicile or residence of counterparty in Switzerland or abroad |
 | Type of survey: | Partial sample survey |
-| Reporting institutions: | Banks whose Swiss franc denominated liabilities arising from customer deposits exceed CHF 4 billion or whose Swiss franc denominated liabilities towards banks exceed CHF 1.3 billion |
+| Reporting institutions: | Banks whose Swiss franc denominated liabilities arising from customer deposits exceed CHF 5.7 billion or whose Swiss franc denominated liabilities towards banks exceed CHF 1.3 billion. |
 | Reporting entity: | Parent company |
 | Frequency: | Quarterly |
 | Submission deadline after survey date: | 1 month |
@@ -822,7 +832,7 @@ Annex
 |---|---|
 | Coverage: | Assets and changes in the assets of collective investment schemes; value of the units issued and reimbursed respectively by the collective investment schemes; breakdown of assets by Switzerland and other countries, by currency and by investment category (money market instruments, claims from repurchase transactions, bonds, shares and other equity securities, units in other collective investment schemes, structured products, land and buildings, other securities); breakdown of liabilities into Switzerland and abroad; breakdown of collective investment schemes by legal form and by the legal type of open-ended collective investment schemes; income statement |
 | Type of survey: | Full sample survey |
-| Reporting institutions: | Fund management companies of Swiss funds and Swiss companies offering collective investment schemes in accordance with Article 13 paragraph 2 of the Collective Investment Schemes Act of 23 June 2006[^88] |
+| Reporting institutions: | Fund management companies of Swiss funds and Swiss companies offering collective investment schemes in accordance with Article 13 paragraph 2 of the Collective Investment Schemes Act of 23 June 2006[^90] |
 | Reporting entity: | – |
 | Frequency: | Quarterly |
 | Submission deadline after survey date: | 20 days |
@@ -858,21 +868,21 @@ Annex
 | Submission deadline after survey date: | 25 days |
 | Special provisions: | – |
 
-| Name of survey: | BIS Locational Banking Statistics |
+| Name of survey: | BIS Consolidated Banking Statistics |
 |---|---|
 | Coverage: | Country breakdown of items on the assets and liabilities sides of the balance sheet, as well as off-balance-sheet items; recording of local claims and liabilities of subsidiaries and branches; breakdown by economic sector, residual maturity and collateral. The survey follows the requirements of the Bank for International Settlements (BIS) |
 | Type of survey: | Partial sample survey |
-| Reporting institutions: | Banks which are required to report for the BIS locational banking statistics, and which are either Swiss-controlled or whose foreign parent company has no banking licence |
+| Reporting institutions: | Institutions which are required to report for the BIS locational banking statistics. If an institution is part of a financial group, the highest resident group entity subject to prudential supervision is required to report. If there is a higher group entity abroad that is subject to prudential supervision, the SNB may grant exemptions from the reporting obligation in consultation with the Bank for International Settlements. |
 | Reporting entity: | Group |
 | Frequency: | Quarterly |
 | Submission deadline after survey date: | 2 months |
 | Special provisions: | – |
 
-| Name of survey: | BIS locational banking statistics |
+| Name of survey: | BIS Locational Banking Statistics |
 |---|---|
 | Coverage: | Country breakdown of the assets and liabilities sides of the balance sheet, as well as fiduciary transactions; breakdown by economic sector, currency and residual maturity. The survey follows the requirements of the Bank for International Settlements |
 | Type of survey: | Partial sample survey |
-| Reporting institutions: | Banks for which the sum of assets and fiduciary assets abroad or the sum of liabilities and fiduciary liabilities abroad exceeds CHF 1 billion |
+| Reporting institutions: | Banks for which the sum of assets and fiduciary assets abroad or the sum of liabilities and fiduciary liabilities abroad exceeds CHF 1.7 billion. |
 | Reporting entity: | Bank office |
 | Frequency: | Quarterly |
 | Submission deadline after survey date: | 25 days |
@@ -882,8 +892,8 @@ Annex
 |---|---|
 | Coverage: | Foreign exchange and derivatives transactions according to the requirements of the Bank for Inter-national Settlements; amounts outstanding; turnover |
 | Type of survey: | Partial sample survey |
-| Reporting institutions: | Half-yearly statistics: two largest bank groups |
-|  | Every three years: banks with contract volumes of open derivative financial instruments exceeding CHF 8 billion (for turnover) and CHF 30 billion (for amounts outstanding) |
+| Reporting institutions: | Half-yearly statistics: banks with contract volumes of open derivative financial instruments exceeding CHF 2,500 billion. |
+|  | Every three years: banks with contract volumes of open derivative financial instruments exceeding CHF 8 billion (for turnover) and CHF 30 billion (for amounts outstanding). |
 | Reporting entity: | Bank office (turnover); group (amounts outstanding) |
 | Frequency: | Turnover: every three years Amounts outstanding: semi-annually and every three years |
 | Submission deadline after survey date: | 1 month (turnover); 2 months (amounts outstanding) |
@@ -891,23 +901,23 @@ Annex
 
 | Name of survey: | Current account survey |
 |---|---|
-| Coverage: | Cross-border trade in goods (excluding foreign trade according to statistics from the Federal Office for Customs and Border Security[^89]) and services, merchanting, trade related to manufacturing services on physical inputs and production abroad, cross-border labour income and investment income, and transfers according to the guidelines of the International Monetary Fund and the European Union (EU) requirements under the Agreement of 26 October 2004[^90] between the Swiss Confederation and the European Community on Cooperation in the Field of Statistics. Breakdown by country, type of transaction and economic sector |
+| Coverage: | Transactions between entities domiciled in Switzerland or Liechtenstein and counterparties abroad:a. in connection with trade in goods, services and intangible assets;b. in the area of banking, insurance and leasing;c. in the form of transfers. Information that is required to validate the data collected, such as balance sheet positions vis-à-vis counterparties domiciled in Switzerland or Liechtenstein. The survey is carried out in accordance with the applicable guidelines of the International Monetary Fund, in particular the Balance of Payments and International Investment Position Manual, and the Agreement of 26 October 2004[^91] between the Swiss Confederation and the European Community on Cooperation in the Field of Statistics. |
 | Type of survey: | Partial sample survey |
-| Reporting institutions: | Legal entities and companies where the transaction value per reporting item exceeds CHF 100,000 |
+| Reporting institutions: | Legal entities and companies whose transactions with counterparties abroad exceed CHF 100,000. |
 | Reporting entity: | – |
 | Frequency: | Quarterly or annually |
 | Submission deadline after survey date: | Quarterly reporting: 1 month Annual reporting: 3 months |
-| Special provisions: | The reporting obligation is also fulfilled if the bank involved in the payment transactions reports the transaction |
+| Special provisions: | – |
 
 | Name of survey: | Survey on cross-border capital linkages |
 |---|---|
-| Coverage: | Cross-border capital flows (transactions), capital stocks (foreign assets and liabilities) and investment income according to the guidelines of the Inter-national Monetary Fund (IMF) and the European Union (EU) requirements under the Agreement of 26 October 2004[^91] between the Swiss Confederation and the European Community on Cooperation in the Field of Statistics. Breakdown by country, size of stocks and economic sector. The survey covers both intragroup relations (direct investment) and relations with third parties |
+| Coverage: | Capital linkages between entities domiciled in Switzerland or Liechtenstein and counterparties abroad in the form of:a. capital transactions;b. changes in stocks other than transactions;c. capital stocks;d. investment income. Operational data on multinational enterprises domiciled in Switzerland or Liechtenstein and on their participations abroad, in particular regarding number of staff, turnover and number of companies. Information that is required to validate the data collected, such as balance sheet positions vis-à-vis counterparties domiciled in Switzerland or Liechtenstein. The survey is carried out in accordance with the applicable guidelines of the International Monetary Fund, in particular the Balance of Payments and International Investment Position Manual, and the Agreement between the Swiss Confederation and the European Community on Cooperation in the Field of Statistics. |
 | Type of survey: | Partial sample survey |
-| Reporting institutions: | Legal entities and companies where the transaction value exceeds CHF 1 million per reporting item, or where the foreign assets or liabilities at the time of the survey exceed CHF 10 million per reporting item |
+| Reporting institutions: | Legal entities and companies that meet at least one of the following criteria:a. capital stocks vis-à-vis counterparties abroad exceed CHF 10 million.b. capital transactions with counterparties abroad exceed CHF 1 million.c. the turnover that subsidiaries abroad generate through the sale of goods and services exceeds CHF 1 million. |
 | Reporting entity: | – |
 | Frequency: | Quarterly or annually |
 | Submission deadline after survey date: | Quarterly reporting: 1 month Annual reporting: 3 months |
-| Special provisions: | The reporting obligation is also fulfilled if the bank entrusted with the payment transactions or the custody of the foreign assets reports the item |
+| Special provisions: | – |
 
 | Name of survey: | Cashless payment transactions – payment systems |
 |---|---|
@@ -938,6 +948,16 @@ Annex
 | Frequency: | Monthly |
 | Submission deadline after survey date: | 1 month |
 | Special provisions: | – |
+
+| Name of survey: | Cash transactions at cash access points |
+|---|---|
+| Coverage: | Cash withdrawals and deposits at ATMs within the Swiss franc currency area: information on the transaction, the ATM, the operator of the ATM or network to which the ATM belongs, and the payment card used. |
+| Type of survey: | Partial sample survey |
+| Reporting institutions: | Operators of ATMs within the Swiss franc currency area and operators of ATM networks the total transactions processed by the network exceed CHF 2 billion per financial year. |
+| Reporting entity: | – |
+| Frequency: | Daily |
+| Submission deadline after survey date: | 1 day |
+| Special provisions: | If an ATM is part of a network of ATMs, it is primarily the network operator that is required to report. |
 
 | Name of survey: | Automated teller machines (ATMs) |
 |---|---|
@@ -1036,7 +1056,7 @@ Annex
 [^85]: FINMA Accounting O of 31 Oct. 2019 (SR 952.024.1), as well as FINMA Circular 2020/1 ‘Accounting – Banks’ of 31 Oct. 2019.
 [^86]: Chap. 4, Art. 25–42 of the Banking O of 30 April 2014 (SR 952.02).
 [^87]: FINMA Accounting O of 31 Oct. 2019 (SR 952.024.1), as well as FINMA Circular 2020/1 ‘Accounting – Banks’ of 31 Oct. 2019.
-[^88]: SR 951.31
-[^89]: The name of this administrative unit was modified on 1 Jan.2022 in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589).
-[^90]: SR 0.431.026.81
+[^88]: SR 952.03
+[^89]: SR 952.02
+[^90]: SR 951.31
 [^91]: SR 0.431.026.81
