@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "513.11"
 title: "Verordnung über die Wehrpflichtersatzabgabe"
 lang: "de"
-version: "2022-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/513.11/versions/7628/show_as_json"
+version: "2026-11-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/513.11/versions/8683/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6327"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Wehrpflichtersatzabgabe
 
-vom 06.10.2008 (Fassung in Kraft getreten am 01.12.2022)
+vom 06.10.2008 (Fassung in Kraft getreten am 01.11.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,9 +29,13 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über die Wehrpflichtersatzabgabe.
 
-###### Art. 2 Zuständige Behörde
+###### Art. 2 Zuständige Behörden
 
 <sup>1</sup> Das Amt für zivile Sicherheit und Militär ist die für alle Massnahmen und Entscheide im Bereich der Wehrpflichtersatzabgabe zuständige Behörde.
+
+<sup>2</sup> Die Staatsanwaltschaft ist gemäss Justizgesetz die zuständige Strafverfolgungsbehörde im Sinne von Artikel 44 Abs. 2 des Bundesgesetzes vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG).
+
+<sup>3</sup> Wird innert der gesetzlichen Frist eine gerichtliche Beurteilung im Sinne von Artikel 44 Abs. 4 WPEG verlangt, so wird die Sache an das im Justizgesetz vorgesehene Strafgericht überwiesen.
 
 ###### Art. 3 Zugriff auf Daten der kantonalen Steuerverwaltung
 
@@ -65,6 +69,9 @@ beschliesst:
 | 09.11.2010 | Art. 5 | geändert | 01.07.2010 | 2010_117 |
 | 08.11.2022 | Art. 2 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
 | 08.11.2022 | Art. 5 Abs. 1 | geändert | 01.12.2022 | 2022_113 |
+| 31.08.2026 | Art. 2 | Titel geändert | 01.11.2026 | 2026_072 |
+| 31.08.2026 | Art. 2 Abs. 2 | eingefügt | 01.11.2026 | 2026_072 |
+| 31.08.2026 | Art. 2 Abs. 3 | eingefügt | 01.11.2026 | 2026_072 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -72,7 +79,10 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.10.2008 | 01.01.2009 | 2008_106 |
 | Art. 2 | geändert | 09.11.2010 | 01.07.2010 | 2010_117 |
+| Art. 2 | Titel geändert | 31.08.2026 | 01.11.2026 | 2026_072 |
 | Art. 2 Abs. 1 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
+| Art. 2 Abs. 2 | eingefügt | 31.08.2026 | 01.11.2026 | 2026_072 |
+| Art. 2 Abs. 3 | eingefügt | 31.08.2026 | 01.11.2026 | 2026_072 |
 | Art. 5 | geändert | 24.10.2008 | 01.01.2009 | 2008_106a |
 | Art. 5 | geändert | 09.11.2010 | 01.07.2010 | 2010_117 |
 | Art. 5 Abs. 1 | geändert | 08.11.2022 | 01.12.2022 | 2022_113 |
