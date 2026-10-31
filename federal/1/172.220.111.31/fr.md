@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordonnance du DFF du 6 décembre 2001 concernant l'ordonnance sur le personnel de la Confédération (O-OPers)"
 short: "O-OPers"
 lang: "fr"
-version: "2026-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-2001-485-20260801-fr-xml-1.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20261101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-485-20261101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>concernant l’ordonnance sur le personnel de la Confédér
 
 (O-OPers)
 
-du 6 décembre 2001 (État le 1<sup>er</sup> août 2026)
+du 6 décembre 2001 (État le 1<sup>er</sup> novembre 2026)
 
 Le Département fédéral des finances (DFF),[^1]
 
@@ -107,9 +107,9 @@ Les collaborateurs et leurs supérieurs directs confirment sur une plateforme nu
 
 <sup>1</sup> Les évolutions du salaire fondées sur l’évaluation personnelle prennent effet à partir du 1<sup>er</sup> janvier suivant.
 
-<sup>2</sup> Lorsque les rapports de travail ont débuté dans l’année, l’évolution du salaire pour l’année suivante est calculée au prorata. Lorsque des rapports de travail sont exercés pendant l’année d’évaluation auprès des employeurs visés à l’art. 2, al. 1, let. f et g, LPers ou au sein d’une unité administrative visée à l’art. 1, al. 1, OPers, leur durée est prise en compte.
+<sup>2</sup> Lorsque les rapports de travail ont débuté dans l’année, l’évolution du salaire pour l’année suivante est calculée au prorata. Il est possible de déroger à ce principe si l’évolution du salaire est prise en compte lors de la fixation du salaire de départ.[^19]
 
-###### Art. 9a[^19] Proposition d’évolution du salaire (art. 39, al. 2, OPers)
+###### Art. 9a[^20] Proposition d’évolution du salaire (art. 39, al. 2, OPers)
 
 <sup>1</sup> Si le salaire des employés se situe au-dessous de la courbe d’évolution salariale, la proposition d’évolution du salaire est calculée selon l’annexe 1, jusqu’à ce que le salaire atteigne la courbe d’évolution salariale.
 
@@ -119,7 +119,7 @@ Les collaborateurs et leurs supérieurs directs confirment sur une plateforme nu
 
 <sup>4</sup> Les employés sont informés du nombre d’années d’expérience prises en compte pour la proposition d’évolution du salaire.
 
-###### Art. 9b[^20] Analyse de l’évolution du salaire (art. 39a OPers)
+###### Art. 9b[^21] Analyse de l’évolution du salaire (art. 39a OPers)
 
 Les responsables du personnel analysent les écarts par rapport à l’évolution du salaire proposée visés à l’art. 39*a*, al. 1 à 3, OPers, en tenant compte notamment du sexe, de l’âge et de la langue de l’employé.
 
@@ -136,9 +136,9 @@ Sont versés en treize parts:
 - c. les allocations spéciales (art. 48 OPers);
 - d. les allocations liées au marché de l’emploi (art. 50 OPers);
 - e. la compensation du renchérissement sur le salaire et sur les suppléments sur le salaire qui sont énumérés aux let. a à d (art. 44 OPers);
-- f.[^21] l’indemnité en espèces liée à l’horaire de travail fondé sur la confiance.
+- f.[^22] l’indemnité en espèces liée à l’horaire de travail fondé sur la confiance.
 
-<sup>3</sup> L’indemnité de résidence (art. 43 OPers), l’allocation familiale (art. 51 OPers) et les allocations complétant l’allocation familiale (art. 51*a* OPers) sont versées en douze parts.[^22]
+<sup>3</sup> L’indemnité de résidence (art. 43 OPers), l’allocation familiale (art. 51 OPers) et les allocations complétant l’allocation familiale (art. 51*a* OPers) sont versées en douze parts.[^23]
 
 <sup>4</sup>
 
@@ -149,7 +149,7 @@ La 13<sup>e</sup> part des prestations visées à l’al. 2 est versée comme su
 
 <sup>5</sup> L’employé qui quitte l’administration fédérale avant le mois de novembre reçoit le montant proportionnel à sa 13<sup>e</sup> part de salaire avec son dernier salaire.
 
-###### Art. 10a[^23] Salaire des stagiaires des hautes écoles (art. 25a OPers)
+###### Art. 10a[^24] Salaire des stagiaires des hautes écoles (art. 25a OPers)
 
 Le salaire annuel des stagiaires des hautes écoles est le suivant:
 
@@ -167,17 +167,17 @@ Le salaire annuel des stagiaires des hautes écoles est le suivant:
 
 <sup>3</sup> Si l’indemnité de résidence du lieu de domicile de l’employé est supérieure à celle de son lieu de travail, c’est l’indemnité de résidence du lieu de domicile qui est versée.
 
-<sup>4</sup> En cas de changement de lieu de domicile au cours d’un mois, l’indemnité de résidence est modifiée en conséquence à compter du premier jour du mois suivant le changement. L’indemnité de résidence est modifiée immédiatement si un employé soumis à la discipline des transfert est transféré de l’étranger en Suisse ou inversément.[^24]
+<sup>4</sup> En cas de changement de lieu de domicile au cours d’un mois, l’indemnité de résidence est modifiée en conséquence à compter du premier jour du mois suivant le changement. L’indemnité de résidence est modifiée immédiatement si un employé soumis à la discipline des transfert est transféré de l’étranger en Suisse ou inversément.[^25]
 
 ###### Art. 12 Indemnité pour le travail effectué le dimanche et la nuit (art. 45 OPers)
 
 <sup>1</sup> Une indemnité égale à 33 % du salaire horaire est versée pour les heures de travail effectuées sur ordre le dimanche et les jours fériés.
 
-<sup>2</sup> Sont considérés comme des jours fériés donnant droit à une indemnisation les jours fériés mentionnés à l’art. 66, al. 2, OPers.[^25]
+<sup>2</sup> Sont considérés comme des jours fériés donnant droit à une indemnisation les jours fériés mentionnés à l’art. 66, al. 2, OPers.[^26]
 
-<sup>3</sup> Une indemnité de 7 fr. 07 est versée pour chaque heure de travail de nuit effectuée sur ordre entre 20 heures et 6 heures et, le samedi, à partir de 18 heures.[^26]
+<sup>3</sup> Une indemnité de 7 fr. 07 est versée pour chaque heure de travail de nuit effectuée sur ordre entre 20 heures et 6 heures et, le samedi, à partir de 18 heures.[^27]
 
-<sup>4</sup> Pour les employés des entreprises industrielles, les indemnités visées aux al. 1 et 3 sont en principe régies par la loi du 13 mars 1964 sur le travail[^27]. La désignation des entreprises industrielles et la fixation du montant de l’indemnité s’effectuent après entente avec l’OFPER.
+<sup>4</sup> Pour les employés des entreprises industrielles, les indemnités visées aux al. 1 et 3 sont en principe régies par la loi du 13 mars 1964 sur le travail[^28]. La désignation des entreprises industrielles et la fixation du montant de l’indemnité s’effectuent après entente avec l’OFPER.
 
 ###### Art. 13 Service de permanence
 
@@ -186,37 +186,37 @@ Le salaire annuel des stagiaires des hautes écoles est le suivant:
 L’indemnité pour le service de permanence s’élève aux montants suivants:
 
 - a. 7 fr. 07 par heure pour les employés rangés dans la 20<sup>e</sup> classe de salaire et en deçà;
-- b. 8 fr. 26 par heure pour les employés de la 21<sup>e</sup> classe de salaire et au-delà.[^28]
+- b. 8 fr. 26 par heure pour les employés de la 21<sup>e</sup> classe de salaire et au-delà.[^29]
 
-<sup>2</sup> L’autorité compétente peut allouer en lieu et place une compensation de 10 % sous la forme d’heures de congé et de 1 fr. 39 par heure.[^29]
+<sup>2</sup> L’autorité compétente peut allouer en lieu et place une compensation de 10 % sous la forme d’heures de congé et de 1 fr. 39 par heure.[^30]
 
-<sup>2bis</sup> Elle peut fixer une indemnité d’au plus 70 % moins élevée que celle prévue à l’al. 1 pour les employés dont la mobilité n’est pas réduite par le service de permanence.[^30]
+<sup>2bis</sup> Elle peut fixer une indemnité d’au plus 70 % moins élevée que celle prévue à l’al. 1 pour les employés dont la mobilité n’est pas réduite par le service de permanence.[^31]
 
-<sup>3</sup> Les art. 14 et 15 de l’ordonnance 1 du 10 mai 2000 concernant la loi sur le travail[^31] sont applicables au service de permanence.
+<sup>3</sup> Les art. 14 et 15 de l’ordonnance 1 du 10 mai 2000 concernant la loi sur le travail[^32] sont applicables au service de permanence.
 
-###### Art. 14[^32]
+###### Art. 14[^33]
 
-###### Art. 15[^33] Allocation pour les engagements effectués dans le cadre de plans de service fixes (art. 45, al. 1, let. c, OPers)
+###### Art. 15[^34] Allocation pour les engagements effectués dans le cadre de plans de service fixes (art. 45, al. 1, let. c, OPers)
 
-<sup>1</sup> Une allocation de 5 fr. 32 peut être versée pour chaque engagement effectué dans le cadre de plans de service fixes.[^34]
+<sup>1</sup> Une allocation de 5 fr. 32 peut être versée pour chaque engagement effectué dans le cadre de plans de service fixes.[^35]
 
 <sup>2</sup> Les départements désignent les unités d’organisation qui versent une allocation pour les engagements et fixent les conditions applicables en la matière.
 
-###### Art. 16[^35]
+###### Art. 16[^36]
 
 ###### Art. 17 Allocation liée au marché de l’emploi (art. 50 OPers)
 
 L’allocation liée au marché de l’emploi est examinée une fois par an au moins. Elle n’est plus versée si les conditions de son octroi ne sont plus remplies.
 
-###### Art. 18[^36]
+###### Art. 18[^37]
 
 ###### Art. 19 Salaire horaire et suppléments sur le salaire horaire
 
-<sup>1</sup> Le salaire horaire d’un employé s’élève au 2100<sup>e</sup> du montant constitué de son salaire annuel et de l’indemnité de résidence. Le 13<sup>e</sup> salaire est compris dans le salaire horaire.[^37]
+<sup>1</sup> Le salaire horaire d’un employé s’élève au 2100<sup>e</sup> du montant constitué de son salaire annuel et de l’indemnité de résidence. Le 13<sup>e</sup> salaire est compris dans le salaire horaire.[^38]
 
-<sup>1bis</sup> Le droit à l’allocation familiale et aux allocations complétant cette dernière sont réglés aux art. 51 et 51*a* OPers.[^38]
+<sup>1bis</sup> Le droit à l’allocation familiale et aux allocations complétant cette dernière sont réglés aux art. 51 et 51*a* OPers.[^39]
 
-<sup>2</sup> L’indemnité pour les jours fériés s’élève à 2,97 % du salaire horaire.[^39]
+<sup>2</sup> L’indemnité pour les jours fériés s’élève à 2,97 % du salaire horaire.[^40]
 
 <sup>3</sup>
 
@@ -224,35 +224,35 @@ L’indemnité remplaçant les vacances s’élève à:
 
 - a. 10,64 % si l’employé a 5 semaines de vacances;
 - b. 13,04 % si l’employé a 6 semaines de vacances;
-- c. 15,56 % si l’employé a 7 semaines de vacances.[^40]
+- c. 15,56 % si l’employé a 7 semaines de vacances.[^41]
 
 ## Section 3 Évaluation de la fonction
 
 ###### Art. 20 Bases d’évaluation des fonctions (art. 52 OPers)
 
-<sup>1</sup> L’évaluation d’une fonction se fonde sur le descriptif du poste (art. 2).[^41]
+<sup>1</sup> L’évaluation d’une fonction se fonde sur le descriptif du poste (art. 2).[^42]
 
 <sup>2</sup> L’évaluation se fait sur la base des exigences liées à la fonction, visées à l’art. 52, al. 3, OPers, et en comparaison avec d’autres postes.
 
-<sup>3</sup> …[^42]
+<sup>3</sup> …[^43]
 
-<sup>4</sup> …[^43]
+<sup>4</sup> …[^44]
 
-###### Art. 21 et 22[^44]
+###### Art. 21 et 22[^45]
 
 ## Section 4 Prestations sociales
 
-###### Art. 23[^45]
+###### Art. 23[^46]
 
 ###### Art. 24 Imputation des prestations des assurances sociales sur le traitement (art. 58 OPers)
 
-<sup>1</sup> Les prestations des assurances sociales auxquelles l’employé a droit en cas de maladie ou d’accident sont imputées sur les paiements faits à l’employé, en vertu de l’art. 56 OPers, jusquà cette date et au plus tard jusqu’à son départ de l’administration fédérale. Ne sont pas incluses dans le calcul les rentes du conjoint et des enfants de l’employé, qu’ils perçoivent en raison de leur propre invalidité.[^46]
+<sup>1</sup> Les prestations des assurances sociales auxquelles l’employé a droit en cas de maladie ou d’accident sont imputées sur les paiements faits à l’employé, en vertu de l’art. 56 OPers, jusquà cette date et au plus tard jusqu’à son départ de l’administration fédérale. Ne sont pas incluses dans le calcul les rentes du conjoint et des enfants de l’employé, qu’ils perçoivent en raison de leur propre invalidité.[^47]
 
 <sup>2</sup> La part des prestations des assurances sociales qui dépasse les paiements visés à l’art. 56 OPers reste entre les mains de l’employé, sous réserve des décomptes entre les assureurs sociaux.
 
-<sup>3</sup> Si l’employé séjourne dans un établissement de soins à la charge de l’assurance militaire ou de la SUVA, les droits prévus par l’art. 27 de l’ordonnance du 20 décembre 1982 sur l’assurance-accident[^47] ou par l’art. 21 de l’ordonnance du 10 novembre 1993 sur l’assurance militaire[^48] sont réduits.
+<sup>3</sup> Si l’employé séjourne dans un établissement de soins à la charge de l’assurance militaire ou de la SUVA, les droits prévus par l’art. 27 de l’ordonnance du 20 décembre 1982 sur l’assurance-accident[^48] ou par l’art. 21 de l’ordonnance du 10 novembre 1993 sur l’assurance militaire[^49] sont réduits.
 
-###### Art. 25[^49] Allocations sociales (art. 57, al. 1, 59, al. 5, et 60, al. 1, OPers)
+###### Art. 25[^50] Allocations sociales (art. 57, al. 1, 59, al. 5, et 60, al. 1, OPers)
 
 Sont considérées comme des allocations sociales l’allocation familiale, les allocations complétant l’allocation familiale, l’indemnité de résidence et les allocations liées au séjour à l’étranger.
 
@@ -264,14 +264,14 @@ Est réputé gain déterminant:
 
 - a.
   pour l’employé devenu invalide à la suite d’un accident professionnel:
-  - 1.[^50] le dernier salaire que l’employé a perçu avant l’accident (y compris l’indemnité de résidence, l’allocation familiale, les allocations complétant l’allocation familiale et la compensation du renchérissement),
-  - 2.[^51] les primes de fonction et de prestations touchées en vertu des art. 46 et 49 OPers durant l’année qui a précédé l’accident, ainsi que les indemnités versées en vertu de l’art. 45, al. 1, let. a, et de l’art. 70, al. 2, OPers,
-  - 3.[^52] les évolutions du salaire visées à l’art. 39, al. 1, OPers auxquelles l’employé pouvait s’attendre dans les trois années suivant l’accident,
+  - 1.[^51] le dernier salaire que l’employé a perçu avant l’accident (y compris l’indemnité de résidence, l’allocation familiale, les allocations complétant l’allocation familiale et la compensation du renchérissement),
+  - 2.[^52] les primes de fonction et de prestations touchées en vertu des art. 46 et 49 OPers durant l’année qui a précédé l’accident, ainsi que les indemnités versées en vertu de l’art. 45, al. 1, let. a, et de l’art. 70, al. 2, OPers,
+  - 3.[^53] les évolutions du salaire visées à l’art. 39, al. 1, OPers auxquelles l’employé pouvait s’attendre dans les trois années suivant l’accident,
   - 4. l’allocation liée au marché de l’emploi visé à l’art. 50 OPers,
   - 5. l’allocation spéciale visée à l’art. 48 OPers;
 - b.
   pour le conjoint ou le partenaire survivant:
-  - 1. ayant droit à une rente de survivant en vertu de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^53] et de la SUVA et ayant un ou plusieurs enfants: 100 % du gain déterminant en vertu de la let. a,
+  - 1. ayant droit à une rente de survivant en vertu de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^54] et de la SUVA et ayant un ou plusieurs enfants: 100 % du gain déterminant en vertu de la let. a,
   - 2. ayant droit à une rente de survivant en vertu de la LAVS et de la SUVA et n’ayant pas d’enfant: 85 % du gain déterminant en vertu de la let. a,
   - 3. n’ayant pas droit à une rente de survivant en vertu de la LAVS et de la SUVA et n’ayant pas d’enfant: 65 % du gain déterminant en vertu de la let. a;
 - c. pour les orphelins: 10 % du gain déterminant en vertu de la lettre a si le parent survivant n’a pas droit à une rente de survivant en vertu de la LAVS et de la SUVA;
@@ -292,17 +292,17 @@ La Confédération peut réduire temporairement ou durablement ses prestations, 
 - a. si l’employé a provoqué ou aggravé l’événement dommageable intentionnellement ou par un crime ou délit;
 - b. si l’employé s’est exposé intentionnellement à un risque exceptionnel ou s’est lancé dans une entreprise téméraire.
 
-<sup>2</sup> En cas de négligence grave les principes fixés à l’art. 37 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^54] sont déterminants.
+<sup>2</sup> En cas de négligence grave les principes fixés à l’art. 37 de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^55] sont déterminants.
 
 ## Section 5 Temps de travail, vacances, congé
 
-###### Art. 28[^55] Temps de travail (art. 64 et 64a OPers)[^56]
+###### Art. 28[^56] Temps de travail (art. 64 et 64a OPers)[^57]
 
-<sup>1</sup> Les employés travaillent en règle générale du lundi au vendredi, entre 6 heures et 22 heures. Si des raisons de service l’exigent, cet horaire peut être modifié ou étendu au samedi, ou des heures de travail fixes peuvent être arrêtées.[^57]
+<sup>1</sup> Les employés travaillent en règle générale du lundi au vendredi, entre 6 heures et 22 heures. Si des raisons de service l’exigent, cet horaire peut être modifié ou étendu au samedi, ou des heures de travail fixes peuvent être arrêtées.[^58]
 
 <sup>2</sup> Les heures de travail et de présence obligatoires peuvent être fixées dans la fourchette horaire définie à l’al. 1. Les intérêts des employés sont pris en compte dans la mesure des possibilités de l’exploitation.
 
-<sup>2bis</sup> Le travail peut exceptionnellement être effectué durant le déplacement entre le domicile et le lieu de travail si le contenu du travail, la durée et les conditions de déplacement permettent l’exécution du travail. Le temps de travail effectué à ce titre est alors entièrement pris en compte.[^58]
+<sup>2bis</sup> Le travail peut exceptionnellement être effectué durant le déplacement entre le domicile et le lieu de travail si le contenu du travail, la durée et les conditions de déplacement permettent l’exécution du travail. Le temps de travail effectué à ce titre est alors entièrement pris en compte.[^59]
 
 <sup>3</sup> Si la journée de travail dure plus de sept heures, le travail est interrompu pendant au moins 30 minutes. Cette pause compte comme temps de travail lorsque l’employé n’est pas autorisé à quitter sa place de travail.
 
@@ -310,35 +310,35 @@ La Confédération peut réduire temporairement ou durablement ses prestations, 
 
 <sup>5</sup> La durée hebdomadaire du travail ne peut dépasser une moyenne de 45 heures pendant une année civile.
 
-###### Art. 29[^59]
+###### Art. 29[^60]
 
-###### Art. 30[^60] Horaire à l’année (art. 64 OPers)
+###### Art. 30[^61] Horaire à l’année (art. 64 OPers)
 
 <sup>1</sup> Dans le cas de l’horaire à l’année, le solde à la fin de l’année civile doit se situer dans une fourchette de +50 heures à –25 heures.
 
 <sup>2</sup> Le solde horaire positif dépassant à la fin de l’année civile la limite supérieure de la fourchette est perdu sans donner droit à un dédommagement.
 
-<sup>2bis</sup> Si, à la fin de l’année civile, le solde horaire se situe en dessous de la limite inférieure de la fourchette, il convient de déterminer avec l’employé si et jusqu’à quand les heures négatives situées en dessous de la limite inférieure de la fourchette doivent être rattrapées ou si elles peuvent être compensées au moyen d’autres soldes. Si aucun accord ne peut être trouvé ou si les heures négatives ne sont pas rattrapées, le montant correspondant aux heures négatives est déduit du salaire du mois suivant conformément au salaire horaire selon l’art. 19, al. 1.[^61]
+<sup>2bis</sup> Si, à la fin de l’année civile, le solde horaire se situe en dessous de la limite inférieure de la fourchette, il convient de déterminer avec l’employé si et jusqu’à quand les heures négatives situées en dessous de la limite inférieure de la fourchette doivent être rattrapées ou si elles peuvent être compensées au moyen d’autres soldes. Si aucun accord ne peut être trouvé ou si les heures négatives ne sont pas rattrapées, le montant correspondant aux heures négatives est déduit du salaire du mois suivant conformément au salaire horaire selon l’art. 19, al. 1.[^62]
 
 <sup>3</sup> En accord avec leur supérieur hiérarchique, les employés peuvent fournir le nombre d’heures de travail dues dans l’année en moins de douze mois. Le salaire mensuel reste inchangé.
 
-<sup>4</sup> Si, à la fin des rapports de travail, le solde horaire de l’employé est négatif, le montant correspondant au nombre d’heures négatives est imputé sur le dernier salaire mensuel ou remboursé par l’employé conformément au salaire horaire selon l’art. 19, al. 1.[^62]
+<sup>4</sup> Si, à la fin des rapports de travail, le solde horaire de l’employé est négatif, le montant correspondant au nombre d’heures négatives est imputé sur le dernier salaire mensuel ou remboursé par l’employé conformément au salaire horaire selon l’art. 19, al. 1.[^63]
 
-<sup>5</sup> Si, à la fin des rapports de travail, le solde horaire de l’employé est positif, le montant correspondant au nombre d’heures positives lui est versé conformément au salaire horaire selon l’art. 19, al. 1.[^63]
+<sup>5</sup> Si, à la fin des rapports de travail, le solde horaire de l’employé est positif, le montant correspondant au nombre d’heures positives lui est versé conformément au salaire horaire selon l’art. 19, al. 1.[^64]
 
-###### Art. 31[^64] Horaire de travail mobile (art. 64 OPers)
+###### Art. 31[^65] Horaire de travail mobile (art. 64 OPers)
 
 <sup>1</sup> Dans le cas de l’horaire de travail mobile, le solde à la fin du mois doit se situer dans une fourchette de +50 heures à –25 heures.
 
 <sup>2</sup> Le solde horaire positif dépassant à la fin du mois la limite supérieure de la fourchette est perdu sans donner droit à un dédommagement.
 
-<sup>2bis</sup> Si, à la fin du mois, le solde horaire se situe en dessous de la limite inférieure de la fourchette, il convient de déterminer avec l’employé si et jusqu’à quand les heures négatives situées en dessous de la limite inférieure de la fourchette doivent être rattrapées ou si elles peuvent être compensées au moyen d’autres soldes. Si aucun accord ne peut être trouvé ou si les heures négatives ne sont pas rattrapées, le montant correspondant aux heures négatives est déduit du salaire du mois suivant conformément au salaire horaire selon l’art. 19, al. 1.[^65]
+<sup>2bis</sup> Si, à la fin du mois, le solde horaire se situe en dessous de la limite inférieure de la fourchette, il convient de déterminer avec l’employé si et jusqu’à quand les heures négatives situées en dessous de la limite inférieure de la fourchette doivent être rattrapées ou si elles peuvent être compensées au moyen d’autres soldes. Si aucun accord ne peut être trouvé ou si les heures négatives ne sont pas rattrapées, le montant correspondant aux heures négatives est déduit du salaire du mois suivant conformément au salaire horaire selon l’art. 19, al. 1.[^66]
 
-<sup>3</sup> Si, à la fin des rapports de travail, le solde horaire de l’employé est négatif, le montant correspondant au nombre d’heures négatives est imputé sur le dernier salaire mensuel ou remboursé par l’employé conformément au salaire horaire selon l’art. 19, al. 1.[^66]
+<sup>3</sup> Si, à la fin des rapports de travail, le solde horaire de l’employé est négatif, le montant correspondant au nombre d’heures négatives est imputé sur le dernier salaire mensuel ou remboursé par l’employé conformément au salaire horaire selon l’art. 19, al. 1.[^67]
 
-<sup>4</sup> Si, à la fin des rapports de travail, le solde horaire de l’employé est positif, le montant correspondant au nombre d’heures positives lui est versé conformément au salaire horaire selon l’art. 19, al. 1.[^67]
+<sup>4</sup> Si, à la fin des rapports de travail, le solde horaire de l’employé est positif, le montant correspondant au nombre d’heures positives lui est versé conformément au salaire horaire selon l’art. 19, al. 1.[^68]
 
-###### Art. 32[^68] Système des menus (art. 64 OPers)
+###### Art. 32[^69] Système des menus (art. 64 OPers)
 
 <sup>1</sup> Les employés travaillant selon l’horaire de travail mobile peuvent convenir avec leur supérieur hiérarchique d’augmenter leur durée de travail hebdomadaire d’une ou deux heures ou de réduire leur salaire de 2 ou 4 %.
 
@@ -348,29 +348,29 @@ La Confédération peut réduire temporairement ou durablement ses prestations, 
 
 <sup>4</sup> Si l’employé opte pour un système de menus avec réduction de salaire, les suppléments sur le salaire sont diminués au *prorata* de la réduction de salaire.
 
-###### Art. 33[^69]
+###### Art. 33[^70]
 
-###### Art. 34 Congé sabbatique (art. 64 et 64a OPers)[^70]
+###### Art. 34 Congé sabbatique (art. 64 et 64a OPers)[^71]
 
-<sup>1</sup> L’autorité compétente convient avec l’employé de l’ouverture d’un compte pour congé sabbatique et de la prise dudit congé, pour autant que le budget et la bonne marche du service le permettent.[^71]
+<sup>1</sup> L’autorité compétente convient avec l’employé de l’ouverture d’un compte pour congé sabbatique et de la prise dudit congé, pour autant que le budget et la bonne marche du service le permettent.[^72]
 
-<sup>1bis</sup> L’employé peut transférer au maximum 100 heures supplémentaires ou heures d’appoint par an sur un compte pour congé sabbatique.[^72]
+<sup>1bis</sup> L’employé peut transférer au maximum 100 heures supplémentaires ou heures d’appoint par an sur un compte pour congé sabbatique.[^73]
 
-<sup>2</sup> Le congé sabbatique est possible pour les employés rangés dans la 18<sup>e</sup> classe de salaire et au-delà. Dans des cas motivés, les employés rangés dans des classes de salaire inférieures peuvent également prendre un congé sabbatique.[^73]
+<sup>2</sup> Le congé sabbatique est possible pour les employés rangés dans la 18<sup>e</sup> classe de salaire et au-delà. Dans des cas motivés, les employés rangés dans des classes de salaire inférieures peuvent également prendre un congé sabbatique.[^74]
 
 <sup>3</sup> L’employé peut prendre une fois un congé sabbatique tous les cinq ans. Des congés supplémentaires peuvent être convenus avec l’employé.
 
 <sup>4</sup> Les soldes horaires positifs sont perdus cinq ans après leur mise en compte pour le congé sabbatique. Ce délai peut être prolongé pour des motifs importants.
 
-<sup>5</sup> …[^74]
+<sup>5</sup> …[^75]
 
-###### Art. 35[^75] Travail en équipe (art. 64 OPers)
+###### Art. 35[^76] Travail en équipe (art. 64 OPers)
 
-<sup>1</sup> Les dispositions concernant la protection des employés de la loi du 13 mars 1964 sur le travail[^76] et l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail[^77] s’appliquent au travail en équipe.
+<sup>1</sup> Les dispositions concernant la protection des employés de la loi du 13 mars 1964 sur le travail[^77] et l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail[^78] s’appliquent au travail en équipe.
 
 <sup>2</sup> Les départements ont la compétence d’autoriser le travail en équipe et d’approuver les plans d’équipe.
 
-###### Art. 35a[^78] Horaire de travail fondé sur la confiance (art. 64b OPers)
+###### Art. 35a[^79] Horaire de travail fondé sur la confiance (art. 64b OPers)
 
 <sup>1</sup>
 
@@ -385,9 +385,9 @@ Le salaire annuel servant de base au calcul de l’indemnité en espèces selon 
 
 <sup>1</sup> Les jours fériés qui tombent pendant une absence pour cause de maladie, d’accident ou de service obligatoire sont considérés comme pris.
 
-<sup>2</sup> Les jours fériés mentionnés à l’art. 66, al. 2, OPers qui tombent pendant les vacances ne comptent pas comme des jours de vacances.[^79]
+<sup>2</sup> Les jours fériés mentionnés à l’art. 66, al. 2, OPers qui tombent pendant les vacances ne comptent pas comme des jours de vacances.[^80]
 
-###### Art. 37[^80] Interruption des vacances (art. 67 OPers)
+###### Art. 37[^81] Interruption des vacances (art. 67 OPers)
 
 Les vacances sont interrompues dans les cas suivants:
 
@@ -407,7 +407,7 @@ Exceptionnellement, elles peuvent être compensées:
 
 <sup>3</sup> En cas de résiliation des rapports de travail à la suite d’un décès, les vacances ne peuvent être compensées.
 
-###### Art. 39[^81] Vacances en cas de modification du taux d’occupation (art. 67 OPers)
+###### Art. 39[^82] Vacances en cas de modification du taux d’occupation (art. 67 OPers)
 
 <sup>1</sup> Les jours de vacances doivent être pris *prorata temporis* avant toute modification du taux d’occupation.
 
@@ -435,25 +435,25 @@ Un congé payé peut être accordé en particulier pour les activités suivantes
 - d. perfectionnement, en particulier de nature syndicale: le temps nécessaire, mais 6 jours de travail en deux ans au maximum;
 - e. intervention à l’étranger dans le corps des volontaires en cas de catastrophe ou dans le cadre d’actions de maintien de la paix et de bons offices: le temps nécessaire, mais 6 mois en deux ans au maximum;
 - f. participation à des compétitions sportives internationales: le temps nécessaire, 30 jours de travail par an au maximum;
-- g.[^82] participation à des offres «Jeunesse et sport» (J+S) dans une fonction dirigeante et participation aux cours pour moniteurs J+S et aux cours pour moniteurs des partenaires J+S: le temps nécessaire, mais 6 jours de travail par an au maximum.
+- g.[^83] participation à des offres «Jeunesse et sport» (J+S) dans une fonction dirigeante et participation aux cours pour moniteurs J+S et aux cours pour moniteurs des partenaires J+S: le temps nécessaire, mais 6 jours de travail par an au maximum.
 
 <sup>3</sup>
 
 Un congé payé est accordé à l’employé lors des événements suivants:
 
-- a.[^83] son mariage, y compris le mariage civil: 1 jour de travail;
-- b.[^84] …
-- c.[^85] prise en charge d’un membre de la famille ou du partenaire tombé malade ou victime d’un accident si la prise en charge par l’employé est nécessaire: le temps nécessaire, jusqu’à 3 jours de travail par événement;
+- a.[^84] son mariage, y compris le mariage civil: 1 jour de travail;
+- b.[^85] …
+- c.[^86] prise en charge d’un membre de la famille ou du partenaire tombé malade ou victime d’un accident si la prise en charge par l’employé est nécessaire: le temps nécessaire, jusqu’à 3 jours de travail par événement;
 - d. décès de son conjoint, de son partenaire, de l’un de ses parents ou d’un de ses enfants: 3 jours de travail;
 - e. décès d’un autre parent ou d’un tiers et participation aux obsèques: le temps nécessaire, mais 1 jour de travail au maximum;
 - f. son déménagement: le temps nécessaire, mais 1 jour de travail au maximum;
 - g. convocation par les autorités: le temps nécessaire, pour autant que la convocation ne puisse être repoussée en dehors des heures de travail et qu’il ne s’agisse pas d’une affaire privée;
-- h.[^86] courte absence en cas de rendez-vous chez le médecin ou le dentiste: le temps nécessaire à la visite plus une heure de trajet aller et retour au maximum; le temps de travail effectué et la courte absence ne doivent pas dépasser ensemble le temps de travail quotidien réglementaire. Si des rendez-vous prévisibles chez le médecin ou le dentiste ne sont pas pris en début ou en fin de matinée ou d’après-midi ou pendant les jours de congé, et cela sans raison plausible, le congé peut être refusé;
-- i.[^87] participation à l’assemblée des délégués de PUBLICA.
+- h.[^87] courte absence en cas de rendez-vous chez le médecin ou le dentiste: le temps nécessaire à la visite plus une heure de trajet aller et retour au maximum; le temps de travail effectué et la courte absence ne doivent pas dépasser ensemble le temps de travail quotidien réglementaire. Si des rendez-vous prévisibles chez le médecin ou le dentiste ne sont pas pris en début ou en fin de matinée ou d’après-midi ou pendant les jours de congé, et cela sans raison plausible, le congé peut être refusé;
+- i.[^88] participation à l’assemblée des délégués de PUBLICA.
 
-<sup>4</sup> Les jours de congé prévus par les al. 2 et 3 accordés à l’employé sont pris en compte dans la durée de l’engagement.[^88]
+<sup>4</sup> Les jours de congé prévus par les al. 2 et 3 accordés à l’employé sont pris en compte dans la durée de l’engagement.[^89]
 
-<sup>4bis</sup> Les jours de congé prévus par les al. 2 et 3 non pris par l’employé à la fin des rapports de travail sont perdus sans donner droit à un dédommagement.[^89]
+<sup>4bis</sup> Les jours de congé prévus par les al. 2 et 3 non pris par l’employé à la fin des rapports de travail sont perdus sans donner droit à un dédommagement.[^90]
 
 <sup>5</sup>
 
@@ -463,9 +463,9 @@ Lorsqu’un congé est accordé, et notamment un congé non payé de longue dur�
 - b. de la prise en compte ou non du congé dans la durée de l’engagement;
 - c. de la poursuite ou non de la prévoyance professionnelle et si oui à quelles conditions, notamment en ce qui concerne l’obligation de cotiser.
 
-<sup>6</sup> En cas de modification du taux d’occupation, les jours de congé non pris sont transférés dans les nouveaux rapports de travail.[^90]
+<sup>6</sup> En cas de modification du taux d’occupation, les jours de congé non pris sont transférés dans les nouveaux rapports de travail.[^91]
 
-###### Art. 40a[^91] Temps consacré à l’allaitement (art. 68 OPers)
+###### Art. 40a[^92] Temps consacré à l’allaitement (art. 68 OPers)
 
 <sup>1</sup>
 
@@ -481,13 +481,13 @@ Pendant la première année de vie de l’enfant, les mères qui allaitent ou ti
 
 ###### Art. 41 Frais (art. 72 OPers)
 
-<sup>1</sup> Les frais occasionnés à l’employé par l’exercice de son activité professionnelle hors d’un rayon de 10 kilomètres à vol d’oiseau du lieu de travail et du lieu de domicile sont indemnisés, pour autant qu’ils ne soient pas pris en charge par des tiers ou par un autre service compétent de la Confédération ou qu’ils ne soient pas directement réglés par l’employeur.[^92]
+<sup>1</sup> Les frais occasionnés à l’employé par l’exercice de son activité professionnelle hors d’un rayon de 10 kilomètres à vol d’oiseau du lieu de travail et du lieu de domicile sont indemnisés, pour autant qu’ils ne soient pas pris en charge par des tiers ou par un autre service compétent de la Confédération ou qu’ils ne soient pas directement réglés par l’employeur.[^93]
 
-<sup>1bis</sup> Les frais occasionnés à l’employé par l’utilisation des transports publics pour des raisons professionnelles peuvent être remboursés même si le lieu où l’activité est exercée se situe dans un rayon de 10 kilomètres à vol d’oiseau du lieu de travail et du lieu de domicile.[^93]
+<sup>1bis</sup> Les frais occasionnés à l’employé par l’utilisation des transports publics pour des raisons professionnelles peuvent être remboursés même si le lieu où l’activité est exercée se situe dans un rayon de 10 kilomètres à vol d’oiseau du lieu de travail et du lieu de domicile.[^94]
 
 <sup>2</sup> Les employés à temps partiel reçoivent les mêmes indemnités que les employés à plein temps.
 
-###### Art. 41a[^94] Voyages de service: principes (art. 10 OPers)
+###### Art. 41a[^95] Voyages de service: principes (art. 10 OPers)
 
 <sup>1</sup> Les voyages de service ne sont autorisés que s’ils sont nécessaires et si le recours aux technologies de l’information et de la communication ou une optimisation de l’organisation du travail ne permettent pas d’en atteindre le but.
 
@@ -495,24 +495,24 @@ Pendant la première année de vie de l’enfant, les mères qui allaitent ou ti
 
 <sup>3</sup> Si l’employé utilise un véhicule automobile de la Confédération, il est tenu de choisir, dans le parc de véhicules appropriés qui sont disponibles, le modèle présentant la consommation d’énergie et les émissions de CO<sub>2</sub> les plus faibles.
 
-###### Art. 42 Voyages de service: autorisation d’autres moyens de transport (art. 10 et 72, al. 2, let. a et b, OPers)[^95]
+###### Art. 42 Voyages de service: autorisation d’autres moyens de transport (art. 10 et 72, al. 2, let. a et b, OPers)[^96]
 
-<sup>1</sup> …[^96]
+<sup>1</sup> …[^97]
 
-<sup>2</sup> L’utilisation de véhicules automobiles privés peut être autorisée pour des voyages de service si elle permet d’économiser beaucoup de temps ou d’argent et qu’aucun véhicule approprié de la Confédération n’est disponible.[^97]
+<sup>2</sup> L’utilisation de véhicules automobiles privés peut être autorisée pour des voyages de service si elle permet d’économiser beaucoup de temps ou d’argent et qu’aucun véhicule approprié de la Confédération n’est disponible.[^98]
 
-<sup>3</sup> Dans les cas justifiés, l’autorité compétente peut accorder une autorisation générale d’utiliser des véhicules privés pour les voyages de service. Cette autorisation doit être limitée à un an. La durée de cette autorisation peut être limitée à une période plus longue lorsque, pour des raisons de service, l’employé est constamment appelé à utiliser un véhicule privé.[^98]
+<sup>3</sup> Dans les cas justifiés, l’autorité compétente peut accorder une autorisation générale d’utiliser des véhicules privés pour les voyages de service. Cette autorisation doit être limitée à un an. La durée de cette autorisation peut être limitée à une période plus longue lorsque, pour des raisons de service, l’employé est constamment appelé à utiliser un véhicule privé.[^99]
 
 <sup>4</sup>
 
 Des voyages en avion peuvent être autorisés si la durée du voyage en avion est plus courte qu’en train, et:
 
 - a. lorsque la durée du voyage en train est d’au moins 6 heures, ou
-- b. lorsque la durée du voyage en train est inférieure à 6 heures, mais qu’un voyage en train entraîne une ou plusieurs nuits d’hôtel supplémentaires.[^99]
+- b. lorsque la durée du voyage en train est inférieure à 6 heures, mais qu’un voyage en train entraîne une ou plusieurs nuits d’hôtel supplémentaires.[^100]
 
-<sup>5</sup> La Centrale des voyages de la Confédération définit, en accord avec l’OFPER, les durées de voyage déterminantes pour les voyages de service en train à partir de Berne vers les principales destinations en Europe. L’OFPER publie la liste sur son site Intranet.[^100]
+<sup>5</sup> La Centrale des voyages de la Confédération définit, en accord avec l’OFPER, les durées de voyage déterminantes pour les voyages de service en train à partir de Berne vers les principales destinations en Europe. L’OFPER publie la liste sur son site Intranet.[^101]
 
-<sup>6</sup> Dans les cas justifiés, l’autorité compétente peut autoriser un voyage en avion à la place d’un voyage en train. Elle tient compte en l’occurrence de la conciliation entre vie familiale et vie professionnelle, des atteintes à la santé du voyageur ainsi que des exigences du service.[^101]
+<sup>6</sup> Dans les cas justifiés, l’autorité compétente peut autoriser un voyage en avion à la place d’un voyage en train. Elle tient compte en l’occurrence de la conciliation entre vie familiale et vie professionnelle, des atteintes à la santé du voyageur ainsi que des exigences du service.[^102]
 
 ###### Art. 43 Indemnités pour repas (art. 72, al. 2, let. a, OPers)
 
@@ -521,13 +521,13 @@ Des voyages en avion peuvent être autorisés si la durée du voyage en avion es
 Les frais déboursés pour les repas pris en dehors du lieu de domicile ou du lieu de travail donnent lieu au versement des forfaits suivants:
 
 - a. 15 francs pour le petit-déjeuner;
-- b. 30 francs pour le repas de midi ou celui du soir.[^102]
+- b. 30 francs pour le repas de midi ou celui du soir.[^103]
 
 <sup>2</sup> L’instance compétente peut rembourser les frais déboursés pour des repas pris au lieu de travail pour des raisons de service sur la base de ces forfaits
 
-<sup>3</sup> Dans certains cas justifiés, le forfait peut être remplacé par le montant effectif des frais déboursés.[^103]
+<sup>3</sup> Dans certains cas justifiés, le forfait peut être remplacé par le montant effectif des frais déboursés.[^104]
 
-###### Art. 44[^104] Remboursement des nuitées
+###### Art. 44[^105] Remboursement des nuitées
 
 <sup>1</sup> Pour les nuits passées à l’hôtel et comprenant le petit-déjeuner, les employés se font rembourser leurs dépenses effectives jusqu’à un maximum de 200 francs par nuit, ou de 275 francs par nuit dans des cas exceptionnels justifiés.
 
@@ -535,26 +535,28 @@ Les frais déboursés pour les repas pris en dehors du lieu de domicile ou du li
 
 ###### Art. 45 Remboursement de billets de train (art. 72, al. 2, let. a, OPers)
 
-<sup>1</sup> Les employés ont droit au remboursement du prix des billets de train.[^105]
+<sup>1</sup> Les employés ont droit au remboursement du prix des billets de train.[^106]
 
 <sup>2</sup> Les employés rangés dans la 16<sup>e</sup> classe de salaire et au-delà peuvent voyager en première classe dans les transports publics.
 
-###### Art. 46[^106] Remboursement pour l’utilisation de véhicules privés (art. 72, al. 2, let. a, OPers)
+###### Art. 46[^107] Remboursement pour l’utilisation de véhicules privés (art. 72, al. 2, let. a, OPers)
 
 Lorsque l’autorisation d’utiliser un véhicule privé pour des voyages de service est accordée, l’indemnité kilométrique se monte à 70 centimes pour une voiture et à 30 centimes pour une moto ou un scooter.
 
-###### Art. 47[^107] Voyages en avion (art. 72, al. 2, let. a et b, OPers)
+###### Art. 47[^108] Voyages en avion (art. 72, al. 2, let. a et b, OPers)
 
 <sup>1</sup> Les voyages en avion ont en principe lieu en classe «Economy» la meilleur marché d’une compagnie aérienne membre de l’IATA.
 
-- [tab] <sup>2</sup> Dans les cas justifiés, l’autorité compétente peut autoriser un voyage en classe «Business» à la place de la classe «Economy» (classe «Business» la meilleur marché d’une compagnie aérienne membre de l’IATA). Le cas est justifié notamment:
+<sup>2</sup>
+
+Dans les cas justifiés, l’autorité compétente peut autoriser un voyage en classe «Business» à la place de la classe «Economy» (classe «Business» la meilleur marché d’une compagnie aérienne membre de l’IATA). Le cas est justifié notamment:
+
 - a. lorsque la durée du voyage est d’au moins 9 heures pour les vols directs (du décollage à l’atterrissage à la destination finale) ou d’au moins 11 heures pour les vols avec une ou plusieurs escales, y compris un temps de correspondance d’au plus 2 heures, ou
+- b. lorsque des motifs l’exigent, comme la conciliation entre vie familiale et vie professionnelle, des atteintes à la santé du voyageur ainsi que des exigences du service.
 
-b. lorsque des motifs l’exigent, comme la conciliation entre vie familiale et vie professionnelle, des atteintes à la santé du voyageur ainsi que des exigences du service.
+<sup>3</sup> Les al. 1 et 2, let. a, ainsi que l’art. 42, al. 4, ne sont pas applicables aux personnes autorisées conformément à l’art. 2, al. 2, let. a et b, de l’ordonnance du 24 juin 2009 concernant le service de transport aérien de la Confédération (O-STAC)[^109], dans la mesure où elles peuvent faire appel à des prestations selon l’O-STAC afin d’éviter des vols à vide.
 
-<sup>3</sup> Les al. 1 et 2, let. a, ainsi que l’art. 42, al. 4, ne sont pas applicables aux personnes autorisées conformément à l’art. 2, al. 2, let. a et b, de l’ordonnance du 24 juin 2009 concernant le service de transport aérien de la Confédération (O-STAC)[^108], dans la mesure où elles peuvent faire appel à des prestations selon l’O-STAC afin d’éviter des vols à vide.
-
-<sup>4</sup> Avec l’accord de l’autorité compétente, les employés peuvent également réserver des vols avec une compagnie aérienne non-membre de l’IATA par le biais de la Centrale des voyages de la Confédération. Les compagnies aériennes figurant sur la liste de l’UE des compagnies interdites[^109] ne peuvent entrer en ligne de compte qu’à la condition que la destination ne puisse être atteinte avec aucune autre compagnie.
+<sup>4</sup> Avec l’accord de l’autorité compétente, les employés peuvent également réserver des vols avec une compagnie aérienne non-membre de l’IATA par le biais de la Centrale des voyages de la Confédération. Les compagnies aériennes figurant sur la liste de l’UE des compagnies interdites[^110] ne peuvent entrer en ligne de compte qu’à la condition que la destination ne puisse être atteinte avec aucune autre compagnie.
 
 <sup>5</sup> Si l’arrangement choisi pour le vol par l’employé comprend obligatoirement un séjour d’un ou plusieurs jours au lieu de destination (arrangement spécial) et si ces jours ne sont pas considérés comme un temps de travail, l’employé peut se faire rembourser ses frais d’hôtel pour la première journée de congé passée sur place. L’ensemble des frais de vol et d’hébergement ne doit toutefois pas dépasser le coût de l’arrangement pour le vol proposé par la Centrale des voyages de la Confédération.
 
@@ -562,13 +564,13 @@ b. lorsque des motifs l’exigent, comme la conciliation entre vie familiale et 
 
 <sup>7</sup> Les employés ne peuvent utiliser les miles accumulés lors de leurs voyages de service en avion que dans le cadre professionnel. Ils établissent par écrit une liste des miles accumulés et utilisés lors de ces voyages et la présentent sur demande à leurs supérieurs hiérarchiques.
 
-###### Art. 48 Remboursement des frais engendrés par les voyages de service à l’étranger et par la participation à des conférences internationales[^110] (art. 72, al. 2, let. b et c, OPers)
+###### Art. 48 Remboursement des frais engendrés par les voyages de service à l’étranger et par la participation à des conférences internationales[^111] (art. 72, al. 2, let. b et c, OPers)
 
 <sup>1</sup> Le remboursement des repas et des nuits d’hôtel est fonction des prix locaux raisonnables qui sont en usage.
 
-<sup>1bis</sup> Les frais engendrés par les voyages de service à l’étranger sont payés au moyen de la Travelcard de la Confédération (carte de crédit d’entreprise destinée aux employés de la Confédération).[^111]
+<sup>1bis</sup> Les frais engendrés par les voyages de service à l’étranger sont payés au moyen de la Travelcard de la Confédération (carte de crédit d’entreprise destinée aux employés de la Confédération).[^112]
 
-<sup>2</sup> Sont réservées les réglementations de l’indemnisation des frais régies par les directives du Conseil fédéral du 9 décembre 2022 concernant l’envoi de délégations à des conférences internationales[^112].[^113]
+<sup>2</sup> Sont réservées les réglementations de l’indemnisation des frais régies par les directives du Conseil fédéral du 9 décembre 2022 concernant l’envoi de délégations à des conférences internationales[^113].[^114]
 
 ###### Art. 49 Remboursement de frais de déménagement pour des raisons de service (art. 72, al. 2, let. d, OPers)
 
@@ -603,26 +605,26 @@ Les départements règlent dans leur domaine le remboursement:
 - b. des frais engendrés par la réception d’hôtes suisses ou étrangers;
 - c. des frais engendrés par la représentation de la Confédération.
 
-###### Art. 51a[^114] Accueil extrafamilial des enfants (art. 75a, al. 1, OPers)[^115]
+###### Art. 51a[^115] Accueil extrafamilial des enfants (art. 75a, al. 1, OPers)[^116]
 
-<sup>1</sup> L’employeur participe aux coûts de l’accueil extrafamilial d’enfants sous la forme de remboursements.[^116]
+<sup>1</sup> L’employeur participe aux coûts de l’accueil extrafamilial d’enfants sous la forme de remboursements.[^117]
 
 <sup>2</sup>
 
 Les départements peuvent:
 
-- a.[^117] …
+- a.[^118] …
 - b. financer des places de crèche dans des structures externes et les réserver aux enfants de leurs employés.
 
-###### Art. 51b[^118] Remboursement du coût de l’accueil extrafamilial d’enfants (art. 75a, al. 2, OPers)
+###### Art. 51b[^119] Remboursement du coût de l’accueil extrafamilial d’enfants (art. 75a, al. 2, OPers)
 
-<sup>1</sup> La part remboursée des coûts de l’accueil extrafamilial d’enfants est calculée conformément à l’annexe 2. Elle ne doit pas dépasser les coûts effectifs de l’accueil extrafamilial.[^119]
+<sup>1</sup> La part remboursée des coûts de l’accueil extrafamilial d’enfants est calculée conformément à l’annexe 2. Elle ne doit pas dépasser les coûts effectifs de l’accueil extrafamilial.[^120]
 
-<sup>2 et <sup>3</sup></sup> …[^120]
+<sup>2 et <sup>3</sup></sup> …[^121]
 
-<sup>4</sup> Le remboursement proportionnel par enfant correspond à la somme des taux d’occupation des personnes formant un ménage commun visées à l’art. 75*b*, let. a, OPers moins 100 %.[^121]
+<sup>4</sup> Le remboursement proportionnel par enfant correspond à la somme des taux d’occupation des personnes formant un ménage commun visées à l’art. 75*b*, let. a, OPers moins 100 %.[^122]
 
-###### Art. 51c[^122] Remboursement des frais liés au travail mobile (art. 72, al. 2, let. f, OPers)
+###### Art. 51c[^123] Remboursement des frais liés au travail mobile (art. 72, al. 2, let. f, OPers)
 
 <sup>1</sup> Les employés auxquels l’employeur ne met plus à disposition un poste de travail dans ses locaux pour la totalité du temps de travail réglementaire contractuel reçoivent un forfait annuel. Ce forfait comprend l’indemnité destinée à couvrir la partie de la location des locaux privés utilisés, les coûts liés au mobilier, à l’augmentation de la consommation d’électricité et aux moyens de communication, et d’autres charges éventuelles.
 
@@ -630,11 +632,11 @@ Les départements peuvent:
 
 ###### Art. 52 Prime de fidélité (art. 73 OPers)
 
-<sup>1</sup> La prime de fidélité est échue le jour où l’employé a accompli les années de travail nécessaires.[^123]
+<sup>1</sup> La prime de fidélité est échue le jour où l’employé a accompli les années de travail nécessaires.[^124]
 
 <sup>2</sup> Le congé payé doit être pris dans les cinq années qui suivent la date à laquelle la prime est échue.
 
-<sup>3</sup> Le montant en espèces est fonction des éléments du salaire assurable selon l’annexe 2 OPers perçus par l’employé le jour de l’échéance. La prime de prestations selon l’annexe 2, let. h, OPers n’est pas prise en compte.[^124]
+<sup>3</sup> Le montant en espèces est fonction des éléments du salaire assurable selon l’annexe 2 OPers perçus par l’employé le jour de l’échéance. La prime de prestations selon l’annexe 2, let. h, OPers n’est pas prise en compte.[^125]
 
 <sup>4</sup> En cas d’horaire de travail irrégulier ou de taux d’occupation qui ont varié, la prime de fidélité correspond à la moyenne des taux d’occupation des cinq années précédentes. Le calcul du montant versé en espèces est basé sur un salaire annuel pour un taux d’activité de 100 % à la date à laquelle la prime est échue.
 
@@ -642,19 +644,19 @@ Les départements peuvent:
 
 Si, au moment du versement de la prime de fidélité, l’employé a un taux d’occupation inférieur à la moyenne des taux d’occupation des cinq dernières années, au maximum les jours de congé payé suivants lui sont accordés:
 
-- a.[^125] …
+- a.[^126] …
 - b. 11 jours après dix ou quinze années de travail;
-- c. 22 jours après chaque nouvelle tranche de cinq années de travail;[^126]
+- c. 22 jours après chaque nouvelle tranche de cinq années de travail;[^127]
 
-<sup>6</sup> Le reste de la prime de fidélité selon l’al. 5 est versé en espèces.[^127]
+<sup>6</sup> Le reste de la prime de fidélité selon l’al. 5 est versé en espèces.[^128]
 
-<sup>7</sup> En cas de modification du taux d’occupation, le nombre des jours de congé pouvant être pris s’obtient en divisant le total du temps de travail réglementaire des jours de congé non encore pris en vertu de l’ancien taux d’occupation, par le temps de travail réglementaire quotidien en vertu du nouveau taux d’occupation. Les al. 5 et 6 s’appliquent par analogie en ce qui concerne le nombre maximal de jours de congé pouvant être pris.[^128]
+<sup>7</sup> En cas de modification du taux d’occupation, le nombre des jours de congé pouvant être pris s’obtient en divisant le total du temps de travail réglementaire des jours de congé non encore pris en vertu de l’ancien taux d’occupation, par le temps de travail réglementaire quotidien en vertu du nouveau taux d’occupation. Les al. 5 et 6 s’appliquent par analogie en ce qui concerne le nombre maximal de jours de congé pouvant être pris.[^129]
 
-###### Art. 53[^129] Abonnement général et abonnement demi-tarif des CFF (art. 76 OPers)
+###### Art. 53[^130] Abonnement général et abonnement demi-tarif des CFF (art. 76 OPers)
 
 <sup>1</sup>
 
-Les employés ont droit à:[^130]
+Les employés ont droit à:[^131]
 
 - a. un abonnement demi-tarif des CFF remis gratuitement, ou
 - b. un abonnement général «Adulte» des CFF à un prix réduit.
@@ -664,22 +666,22 @@ Les employés ont droit à:[^130]
 L’employeur détermine les réductions sur l’abonnement général. Pour l’abonnement général «Adulte», les réductions suivantes sont accordées aux employés qui, avec cet abonnement, effectueront:
 
 - a. jusqu’à 59 voyages de service par an: 25 %;
-- b. 60 voyages de service ou plus par an: 100 %.[^131]
+- b. 60 voyages de service ou plus par an: 100 %.[^132]
 
-<sup>2bis</sup> L’abonnement doit être utilisé pour les voyages de service. Est considéré comme voyage de service selon l’al. 2 l’exercice de l’activité professionnelle hors d’un rayon de 10 kilomètres à vol d’oiseau du lieu de travail et du lieu de domicile de l’employé.[^132]
+<sup>2bis</sup> L’abonnement doit être utilisé pour les voyages de service. Est considéré comme voyage de service selon l’al. 2 l’exercice de l’activité professionnelle hors d’un rayon de 10 kilomètres à vol d’oiseau du lieu de travail et du lieu de domicile de l’employé.[^133]
 
-<sup>3</sup> Exceptionnellement, un abonnement de parcours ou un autre titre de transport peut être délivré en lieu et place de l’abonnement général selon l’al. 2, let. b, si cette solution est meilleur marché pour la Confédération.[^133]
+<sup>3</sup> Exceptionnellement, un abonnement de parcours ou un autre titre de transport peut être délivré en lieu et place de l’abonnement général selon l’al. 2, let. b, si cette solution est meilleur marché pour la Confédération.[^134]
 
 <sup>4</sup>
 
 L’abonnement général obtenu à prix réduit en vertu de l’al. 2, let. b, doit être retourné à l’employeur:
 
 - a. à la fin des rapports de travail;
-- b. lorsque les conditions visées à l’al. 2 ne sont plus remplies.[^134]
+- b. lorsque les conditions visées à l’al. 2 ne sont plus remplies.[^135]
 
-<sup>5</sup> Les employés qui acquièrent un abonnement général à titre privé se voient rembourser 15 % du prix de l’abonnement général «Adulte».[^135]
+<sup>5</sup> Les employés qui acquièrent un abonnement général à titre privé se voient rembourser 15 % du prix de l’abonnement général «Adulte».[^136]
 
-###### Art. 54[^136]
+###### Art. 54[^137]
 
 ## Section 7 Management d’idées
 
@@ -701,13 +703,13 @@ Le management d’idées vise à encourager et exploiter le potentiel de créati
 
 <sup>6</sup> Les primes et les mesures sont inscrites à l’article de compte «rétribution du personnel» et portées à la charge de l’unité d’organisation à qui profite l’idée.
 
-###### Art. 57[^137] Compétences (art. 74 OPers)
+###### Art. 57[^138] Compétences (art. 74 OPers)
 
 Les départements définissent le cercle des participants, l’organisation, les compétences, le système de primes et des prestations, les compétences financières et les domaines d’innovation à encourager.
 
 # Chapitre 5 Devoirs du personnel
 
-###### Art. 58[^138]
+###### Art. 58[^139]
 
 ###### Art. 59 Logement de service (art. 90 OPers)
 
@@ -719,7 +721,7 @@ Les départements définissent le cercle des participants, l’organisation, les
 
 <sup>1</sup> Le revenu obtenu pour une activité exercée au profit de tiers et pris en compte dans le calcul du montant à remettre est calculé une fois par an.
 
-<sup>2</sup> Il correspond aux prestations financières, uniques ou périodiques, obtenues pour l’activité exercée au profit de tiers. Les frais remboursés ne sont pas pris en compte.[^139]
+<sup>2</sup> Il correspond aux prestations financières, uniques ou périodiques, obtenues pour l’activité exercée au profit de tiers. Les frais remboursés ne sont pas pris en compte.[^140]
 
 <sup>3</sup> Le montant à remettre est déduit du salaire mensuel de l’employé, après entente avec lui.
 
@@ -727,21 +729,21 @@ Les départements définissent le cercle des participants, l’organisation, les
 
 <sup>1</sup> L’employé informe l’autorité compétente de son absence pour cause de maladie ou d’accident.
 
-<sup>2</sup> Lorsque son absence dure plus de cinq jours ouvrés, il fournit un certificat médical à l’autorité compétente.[^140] Celle-ci peut raccourcir ce délai en cas d’absences répétées pour cause de maladie.
+<sup>2</sup> Lorsque son absence dure plus de cinq jours ouvrés, il fournit un certificat médical à l’autorité compétente.[^141] Celle-ci peut raccourcir ce délai en cas d’absences répétées pour cause de maladie.
 
-<sup>2bis</sup> Lors de pandémies représentant une menace pour la santé publique, le délai visé à l’al. 2 est étendu à 10 jours ouvrés. Le DFF fixe le début et la fin de la mesure.[^141]
+<sup>2bis</sup> Lors de pandémies représentant une menace pour la santé publique, le délai visé à l’al. 2 est étendu à 10 jours ouvrés. Le DFF fixe le début et la fin de la mesure.[^142]
 
-<sup>2ter</sup> Si l’employé est en incapacité de travail pour cause de maladie ou d’accident pendant au moins trois jours de vacances consécutifs, les jours de vacances concernés peuvent être rattrapés. Si l’incapacité de travail dure plus de cinq jours de vacances consécutifs, les jours de vacances concernés ne peuvent être rattrapés que sur présentation d’un certificat médical. En cas de rattrapage répété de vacances pour cause de maladie ou d’accident, ce délai peut être raccourci.[^142]
+<sup>2ter</sup> Si l’employé est en incapacité de travail pour cause de maladie ou d’accident pendant au moins trois jours de vacances consécutifs, les jours de vacances concernés peuvent être rattrapés. Si l’incapacité de travail dure plus de cinq jours de vacances consécutifs, les jours de vacances concernés ne peuvent être rattrapés que sur présentation d’un certificat médical. En cas de rattrapage répété de vacances pour cause de maladie ou d’accident, ce délai peut être raccourci.[^143]
 
 <sup>3</sup> Au cas où le retour d’un voyage à l’étranger est rendu impossible par une maladie ou par un accident, un médecin doit attester la durée de l’incapacité de voyager.
 
-<sup>4</sup> Lorsqu’une cure ou un séjour de repos est prescrit, l’employé doit adresser une demande par écrit à l’autorité compétente.[^143]
+<sup>4</sup> Lorsqu’une cure ou un séjour de repos est prescrit, l’employé doit adresser une demande par écrit à l’autorité compétente.[^144]
 
 ###### Art. 62 Obligation d’aviser
 
 <sup>1</sup> L’employé communique à son unité d’organisation les données conformes à la vérité qui sont nécessaires à la fixation et au versement des prestations de l’employeur, et notamment son domicile, l’âge de ses enfants et les activités qu’il exerce éventuellement au profit de tiers.
 
-<sup>2</sup> Si l’employé a résilié ses rapports de travail et qu’il perçoit des prestations en vertu de l’art. 63 OPers, il communique à l’unité d’organisation dans laquelle il était engagé le montant d’autres rentes ou revenus.[^144]
+<sup>2</sup> Si l’employé a résilié ses rapports de travail et qu’il perçoit des prestations en vertu de l’art. 63 OPers, il communique à l’unité d’organisation dans laquelle il était engagé le montant d’autres rentes ou revenus.[^145]
 
 <sup>3</sup> Les employés doivent être rendus attentifs à leur devoir visé aux al. 1 et 2.
 
@@ -759,11 +761,11 @@ Le comité de suivi des partenaires sociaux assure l’accompagnement de la rém
 
 # Chapitre 7 Dispositions finales
 
-###### Art. 64 et 65[^145]
+###### Art. 64 et 65[^146]
 
-###### Art. 66[^146]
+###### Art. 66[^147]
 
-###### Art. 67[^147]
+###### Art. 67[^148]
 
 ###### Art. 68 Entrée en vigueur
 
@@ -3352,132 +3354,133 @@ Si le taux d’accueil, le nombre de jours par semaine ou le nombre d’heures p
 [^16]: Abrogé par le ch. I de l’O du DFF du 11 déc. 2009, avec effet au 1er janv. 2010 (RO 2009 6575).
 [^17]: Abrogé par le ch. I de l’O du DFF du 21 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 796).
 [^18]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
-[^19]: Introduit par le ch. I de l’O du DFF du 24 juin 2026, en vigueur depuis le 1er août 2026 (RO 2026 377).
-[^20]: Anciennnement art. 9a. Introduit par le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
-[^21]: Introduite par le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
-[^22]: Nouvelle teneur selon le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
-[^23]: Introduit par le ch. I de l’O du DFF du 5 déc. 2016 (RO 2016 4515). Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
-[^24]: Introduit par le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
-[^25]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
-[^26]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
-[^27]: RS 822.11
-[^28]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
+[^19]: Nouvelle teneur selon le ch. I de l’O du DFF du 8 sept. 2026, en vigueur depuis le 1er nov. 2026 (RO 2026 463).
+[^20]: Introduit par le ch. I de l’O du DFF du 24 juin 2026, en vigueur depuis le 1er août 2026 (RO 2026 377).
+[^21]: Anciennnement art. 9a. Introduit par le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
+[^22]: Introduite par le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
+[^23]: Nouvelle teneur selon le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
+[^24]: Introduit par le ch. I de l’O du DFF du 5 déc. 2016 (RO 2016 4515). Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
+[^25]: Introduit par le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
+[^26]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
+[^27]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
+[^28]: RS 822.11
 [^29]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
-[^30]: Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
-[^31]: RS 822.111
-[^32]: Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009 (RO 2009 6575). Abrogé par le ch. I de l’O du DFF du 15 oct. 2014, avec effet au 1er janv. 2015 (RO 2014 3405).
-[^33]: Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
-[^34]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
-[^35]: Abrogé par le ch. I 1 de l’O du DFF du 20 janv. 2009 sur l’optimisation du système salarial du personnel fédéral, avec effet au 1er fév. 2009 (RO 2009 351).
-[^36]: Abrogé par le ch. I de l’O du DFF du 16 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6413).
-[^37]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
-[^38]: Introduit par le ch. I de l’O du DFF du 5 déc. 2016 (RO 2016 4515). Nouvelle teneur selon le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
-[^39]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
-[^40]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
-[^41]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
-[^42]: Abrogé par le ch. I de l’O du DFF du 25 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4013).
-[^43]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
-[^44]: Abrogés par le ch. I 1 de l’O du DFF du 20 janv. 2009 sur l’optimisation du système salarial du personnel fédéral, avec effet au 1er fév. 2009 (RO 2009 351).
-[^45]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
-[^46]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
-[^47]: RS 832.202
-[^48]: RS 833.11
-[^49]: Nouvelle teneur selon le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
+[^30]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
+[^31]: Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
+[^32]: RS 822.111
+[^33]: Abrogé par le ch. I de l’O du DFF du 15 oct. 2014, avec effet au 1er janv. 2015 (RO 2014 3405).
+[^34]: Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
+[^35]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
+[^36]: Abrogé par le ch. I 1 de l’O du DFF du 20 janv. 2009 sur l’optimisation du système salarial du personnel fédéral, avec effet au 1er fév. 2009 (RO 2009 351).
+[^37]: Abrogé par le ch. I de l’O du DFF du 16 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6413).
+[^38]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
+[^39]: Introduit par le ch. I de l’O du DFF du 5 déc. 2016 (RO 2016 4515). Nouvelle teneur selon le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
+[^40]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
+[^41]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
+[^42]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
+[^43]: Abrogé par le ch. I de l’O du DFF du 25 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4013).
+[^44]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
+[^45]: Abrogés par le ch. I 1 de l’O du DFF du 20 janv. 2009 sur l’optimisation du système salarial du personnel fédéral, avec effet au 1er fév. 2009 (RO 2009 351).
+[^46]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
+[^47]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
+[^48]: RS 832.202
+[^49]: RS 833.11
 [^50]: Nouvelle teneur selon le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
-[^51]: Nouvelle teneur selon le ch. I 1 de l’O du DFF du 20 janv. 2009 sur l’optimisation du système salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2009 351).
-[^52]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
-[^53]: RS 831.10
-[^54]: RS 832.20
-[^55]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
-[^56]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
-[^57]: Nouvelle teneur selon le ch. I de l’O du DFF du 25 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4013).
-[^58]: Introduit par le ch. I de l’O du DFF du 14 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 301).
-[^59]: Abrogé par le ch. I de l’O du DFF du 25 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4013).
-[^60]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
-[^61]: Introduit par le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
-[^62]: Introduit par le ch. I de l’O du DFF du 25 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4013).
+[^51]: Nouvelle teneur selon le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
+[^52]: Nouvelle teneur selon le ch. I 1 de l’O du DFF du 20 janv. 2009 sur l’optimisation du système salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2009 351).
+[^53]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
+[^54]: RS 831.10
+[^55]: RS 832.20
+[^56]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
+[^57]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
+[^58]: Nouvelle teneur selon le ch. I de l’O du DFF du 25 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4013).
+[^59]: Introduit par le ch. I de l’O du DFF du 14 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 301).
+[^60]: Abrogé par le ch. I de l’O du DFF du 25 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4013).
+[^61]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
+[^62]: Introduit par le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
 [^63]: Introduit par le ch. I de l’O du DFF du 25 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4013).
-[^64]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
-[^65]: Introduit par le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
-[^66]: Introduit par le ch. I de l’O du DFF du 25 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4013).
+[^64]: Introduit par le ch. I de l’O du DFF du 25 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4013).
+[^65]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
+[^66]: Introduit par le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
 [^67]: Introduit par le ch. I de l’O du DFF du 25 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4013).
-[^68]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
-[^69]: Abrogé par le ch. I de l’O du DFF du 14 mai 2021, avec effet au 1er juil. 2021 (RO 2021 301).
-[^70]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
-[^71]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
-[^72]: Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
-[^73]: Nouvelle teneur selon le ch. I de l’O du DFF du 20 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 618).
-[^74]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er janv. 2014 (RO 2013 1605).
-[^75]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
-[^76]: RS 822.11
-[^77]: RS 822.111
-[^78]: Introduit par le ch. I de l’O du DFF du 16 déc. 2008 (RO 2008 6413). Nouvelle teneur selon le ch. I de l’O du DFF du 25 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4013).
-[^79]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
-[^80]: Nouvelle teneur selon le ch. I de l’O du DFF du 20 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 618).
-[^81]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
-[^82]: Introduite par le ch. I de l’O du DFF du 18 nov. 2020 (RO 2020 5399). Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
-[^83]: Nouvelle teneur selon le ch. I de l’O du DFF du 20 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 618).
-[^84]: Abrogée par le ch. I de l’O du DFF du 14 mai 2021, avec effet au 1er janv. 2022 (RO 2021 301).
-[^85]: Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
-[^86]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
-[^87]: Introduite par le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
-[^88]: Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
-[^89]: Introduit par le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
-[^90]: Introduit par le ch. I de l’O du DFF du 25 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4013).
-[^91]: Introduit par le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
-[^92]: Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
-[^93]: Introduit par le ch. I de l’O du DFF du 31 mai 2013 (RO 2013 1605). Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
-[^94]: Introduit par le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
-[^95]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
-[^96]: Abrogé par le ch. I de l’O du DFF du 21 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 796).
-[^97]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
-[^98]: Introduit par le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
-[^99]: Introduit par le ch. I de l’O du DFF du 5 juin 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2225).
+[^68]: Introduit par le ch. I de l’O du DFF du 25 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4013).
+[^69]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
+[^70]: Abrogé par le ch. I de l’O du DFF du 14 mai 2021, avec effet au 1er juil. 2021 (RO 2021 301).
+[^71]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
+[^72]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
+[^73]: Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
+[^74]: Nouvelle teneur selon le ch. I de l’O du DFF du 20 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 618).
+[^75]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er janv. 2014 (RO 2013 1605).
+[^76]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
+[^77]: RS 822.11
+[^78]: RS 822.111
+[^79]: Introduit par le ch. I de l’O du DFF du 16 déc. 2008 (RO 2008 6413). Nouvelle teneur selon le ch. I de l’O du DFF du 25 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4013).
+[^80]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1605).
+[^81]: Nouvelle teneur selon le ch. I de l’O du DFF du 20 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 618).
+[^82]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
+[^83]: Introduite par le ch. I de l’O du DFF du 18 nov. 2020 (RO 2020 5399). Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
+[^84]: Nouvelle teneur selon le ch. I de l’O du DFF du 20 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 618).
+[^85]: Abrogée par le ch. I de l’O du DFF du 14 mai 2021, avec effet au 1er janv. 2022 (RO 2021 301).
+[^86]: Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
+[^87]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
+[^88]: Introduite par le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
+[^89]: Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
+[^90]: Introduit par le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
+[^91]: Introduit par le ch. I de l’O du DFF du 25 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4013).
+[^92]: Introduit par le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
+[^93]: Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
+[^94]: Introduit par le ch. I de l’O du DFF du 31 mai 2013 (RO 2013 1605). Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
+[^95]: Introduit par le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
+[^96]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
+[^97]: Abrogé par le ch. I de l’O du DFF du 21 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 796).
+[^98]: Nouvelle teneur selon le ch. I de l’O du DFF du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 796).
+[^99]: Introduit par le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
 [^100]: Introduit par le ch. I de l’O du DFF du 5 juin 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2225).
 [^101]: Introduit par le ch. I de l’O du DFF du 5 juin 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2225).
-[^102]: Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
-[^103]: Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
-[^104]: Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
-[^105]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
-[^106]: Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6413).
-[^107]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 juin 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2225).
-[^108]: RS 172.010.331
-[^109]: La version actuelle de cette liste peut être consultée sur le site Internet de l’Office fédéral de l’aviation civile www.bazl.admin.ch > Services > Compagnies interdites en Suisse.
-[^110]: Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
-[^111]: Introduit par le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
-[^112]: FF 2022 3078. Le renvoi a été adapté au 9 déc. 2022 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^113]: Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
-[^114]: Introduit par le ch. I de l’O du DFF du 8 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5967).
-[^115]: Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er août 2021 (RO 2020 5399).
-[^116]: Nouvelle teneur selon le ch. I de l’O du DFF du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 844).
-[^117]: Abrogée par le ch. I de l’O du DFF du 25 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4013).
-[^118]: Introduit par le ch. I de l’O du DFF du 8 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5967).
-[^119]: Nouvelle teneur selon le ch. I de l’O du DFF du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 844).
-[^120]: Abrogés par le ch. I de l’O du DFF du 18 nov. 2020, avec effet au 1er août 2021 (RO 2020 5399).
-[^121]: Nouvelle teneur selon le ch. I de l’O du DFF du 26 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4401).
-[^122]: Introduit par le ch. I de l’O du DFF du 14 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 301).
-[^123]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
+[^102]: Introduit par le ch. I de l’O du DFF du 5 juin 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2225).
+[^103]: Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
+[^104]: Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
+[^105]: Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
+[^106]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
+[^107]: Nouvelle teneur selon le ch. I de l’O du DFF du 16 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6413).
+[^108]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 juin 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2225).
+[^109]: RS 172.010.331
+[^110]: La version actuelle de cette liste peut être consultée sur le site Internet de l’Office fédéral de l’aviation civile www.bazl.admin.ch > Services > Compagnies interdites en Suisse.
+[^111]: Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
+[^112]: Introduit par le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
+[^113]: FF 2022 3078. Le renvoi a été adapté au 9 déc. 2022 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^114]: Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
+[^115]: Introduit par le ch. I de l’O du DFF du 8 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5967).
+[^116]: Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er août 2021 (RO 2020 5399).
+[^117]: Nouvelle teneur selon le ch. I de l’O du DFF du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 844).
+[^118]: Abrogée par le ch. I de l’O du DFF du 25 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 4013).
+[^119]: Introduit par le ch. I de l’O du DFF du 8 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5967).
+[^120]: Nouvelle teneur selon le ch. I de l’O du DFF du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 844).
+[^121]: Abrogés par le ch. I de l’O du DFF du 18 nov. 2020, avec effet au 1er août 2021 (RO 2020 5399).
+[^122]: Nouvelle teneur selon le ch. I de l’O du DFF du 26 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4401).
+[^123]: Introduit par le ch. I de l’O du DFF du 14 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 301).
 [^124]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
-[^125]: Abrogée par le ch. I de l’O du DFF du 7 sept. 2015, avec effet au 1er janv. 2016 (RO 2015 3157).
-[^126]: Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
+[^125]: Nouvelle teneur selon le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
+[^126]: Abrogée par le ch. I de l’O du DFF du 7 sept. 2015, avec effet au 1er janv. 2016 (RO 2015 3157).
 [^127]: Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
-[^128]: Introduit par le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
-[^129]: Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6575).
-[^130]: Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
+[^128]: Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
+[^129]: Introduit par le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
+[^130]: Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6575).
 [^131]: Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
-[^132]: Introduit par le ch. I de l’O du DFF du 31 mai 2013 (RO 2013 1605). Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
-[^133]: Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5399). Erratum du 8 juin 2021 (RO 2021 326).
-[^134]: Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
-[^135]: Introduit par le ch. I de l’O du DFF du 31 mai 2013 (RO 2013 1605). Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5399).
-[^136]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
-[^137]: Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6575).
-[^138]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
-[^139]: Nouvelle teneur selon le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
-[^140]: Nouvelle teneur selon le ch. I de l’O du DFF du 22 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4771).
-[^141]: Introduit par le ch. I de l’O du DFF du 22 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4771).
-[^142]: Introduit par le ch. I de l’O du DFF du 31 mai 2013 (RO 2013 1605). Nouvelle teneur selon le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
-[^143]: Nouvelle teneur selon le ch. I de l’O du DFF du 20 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 618).
-[^144]: Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
-[^145]: Abrogés par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
-[^146]: Abrogé par le ch. I 1 de l’O du DFF du 16 juin 2008 modifiant le droit fédéral à la suite du changement de régime de prévoyance de PUBLICA, avec effet au 1er juil. 2008 (RO 2008 2739).
-[^147]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
+[^132]: Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
+[^133]: Introduit par le ch. I de l’O du DFF du 31 mai 2013 (RO 2013 1605). Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
+[^134]: Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5399). Erratum du 8 juin 2021 (RO 2021 326).
+[^135]: Nouvelle teneur selon le ch. I de l’O du DFF du 30 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 755).
+[^136]: Introduit par le ch. I de l’O du DFF du 31 mai 2013 (RO 2013 1605). Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5399).
+[^137]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
+[^138]: Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6575).
+[^139]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
+[^140]: Nouvelle teneur selon le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
+[^141]: Nouvelle teneur selon le ch. I de l’O du DFF du 22 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4771).
+[^142]: Introduit par le ch. I de l’O du DFF du 22 sept. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4771).
+[^143]: Introduit par le ch. I de l’O du DFF du 31 mai 2013 (RO 2013 1605). Nouvelle teneur selon le ch. I de l’O du DFF du 13 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3811).
+[^144]: Nouvelle teneur selon le ch. I de l’O du DFF du 20 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 618).
+[^145]: Nouvelle teneur selon le ch. I de l’O du DFF du 12 juin 2015, en vigueur depuis le 1er août 2015 (RO 2015 2249).
+[^146]: Abrogés par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
+[^147]: Abrogé par le ch. I 1 de l’O du DFF du 16 juin 2008 modifiant le droit fédéral à la suite du changement de régime de prévoyance de PUBLICA, avec effet au 1er juil. 2008 (RO 2008 2739).
+[^148]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
