@@ -3,241 +3,256 @@ jurisdiction: "TI"
 number: "173.180"
 title: "Regolamento concernente la formazione continua degli impiegati"
 lang: "it"
-version: "2016-03-25"
-source: "https://www.lexfind.ch/tolv/117256/it"
+version: "2026-11-01"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/889"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21336"
-format: "pdf"
+format: "portal-html"
 ---
 
-173.180
-
 Regolamento
-concernente la formazione continua degli impiegati1
-(del 29 aprile 2003)
+
+concernente la formazione continua degli impiegati
+
+del 2 settembre 2026 (stato 1° novembre 2026)
+
 IL CONSIGLIO DI STATO
+
 DELLA REPUBBLICA E CANTONE TICINO
-Richiamata la Legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995,
-in particolare gli articoli 49, 50, 54 e 55,
+
+vista la legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 (LORD), in particolare gli articoli 49, 50, 54 e 55,
+
 decreta:
-Campo di applicazione
-Art. 12
-Questo regolamento disciplina gli interventi dello Stato a favore della formazione
-continua dei propri impiegati.
-Obiettivi
-a) in generale
-1La formazione continua ha lo scopo di contribuire a migliorare la capacità degli
-Art. 23
-impiegati di rispondere in modo professionale alle esigenze richieste dalla funzione.
-2Nella formazione l’obiettivo primario è il miglioramento e lo sviluppo delle conoscenze
-professionali e delle competenze necessarie per svolgere i compiti affidati in modo efficiente ed
-efficace.
-b) in particolare
-1La formazione dei funzionari dirigenti mira allo sviluppo delle capacità di gestione,
-Art. 34
-conduzione e organizzazione delle proprie unità amministrative.
-2La formazione e l’introduzione degli impiegati neoassunti è primariamente responsabilità dei
-funzionari dirigenti i quali devono favorire il loro inserimento professionale mettendo l’accento sui
-compiti, le competenze, le responsabilità e l’atteggiamento richiesto nella relazione con gli utenti e
-i colleghi.
-3Per i funzionari dirigenti di nuova nomina è previsto un percorso formativo obbligatorio.5
-Art. 4
 
-…6
+# Capitolo primo Disposizioni generali
 
-Competenze
-a) degli impiegati
-Art. 5
-Il perfezionamento professionale è compito di ogni dipendente ed in particolare di ogni
-funzionario dirigente.
-b) della Sezione delle risorse umane7
-Art. 68
-La Sezione delle risorse umane è competente per:
-a) l’analisi dei bisogni nel campo del perfezionamento e dello sviluppo professionale,
-assicurando direttamente o per il tramite di altri enti l’organizzazione e l’erogazione di
-interventi formativi generali o specificamente richiesti dalle singole unità amministrative;
-b) …;
-c) l’organizzazione e l’erogazione di interventi formativi e di sviluppo specifici richiesti dalle
-singole unità amministrative;
+###### Art. 1 Campo di applicazione
 
-Titolo modificato dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 611.
-Art. modificato dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 611.
-3 Art. modificato dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 611.
-4 Art. modificato dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 611.
-5 Cpv. modificato dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 182.
-6 Art. abrogato dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 182; precedente modifica: BU 2011,
-611.
-7 Nota marginale modificata dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 182.
-8 Art. modificato dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 182; precedente modifica: BU
-2011, 611.
-1
-2
+<sup>1</sup> Il presente regolamento disciplina gli interventi dello Stato a favore della formazione continua di tutto il personale dell’Amministrazione cantonale e delle Magistrature permanenti.
 
-1
+<sup>2</sup> Per il personale ausiliario la Sezione delle risorse umane del Dipartimento delle finanze e dell’economia si riserva di valutare la fattispecie specifica.
 
-173.180
-d)
-e)
+<sup>3</sup> Sono escluse dal presente regolamento le formazioni settoriali già regolamentate da norme speciali (ad es. scuola di polizia, scuola di agenti di custodia ecc.).
 
-la consulenza e l’assistenza alle singole unità amministrative per ogni questione inerente alla
-formazione e allo sviluppo manageriale;
-la valutazione delle offerte del mercato, il loro grado di rispondenza e le possibili opportunità
-per le necessità dell’amministrazione cantonale.
+###### Art. 2 Obiettivi – a) in generale
 
-Art. 7
+La formazione continua, intesa come formazione successiva a quella di base, ha lo scopo di:
 
-…9
+- a) migliorare e sviluppare conoscenze e competenze professionali, nel proprio ambito di attività, necessarie allo svolgimento efficiente ed efficace dei compiti affidati;
+- b) garantire il mantenimento e l’adeguato aggiornamento professionale per rispondere alle richieste professionali presenti e future, anche in ottica di favorire la mobilità interna e la collocabilità in funzione delle necessità dello Stato;
+- c) facilitare l’adattamento del personale alle esigenze mutevoli del mercato del lavoro, rendendoli attivi e partecipi;
+- d) valorizzare e motivare del personale nell’ambito del proprio contesto lavorativo.
 
-Formazione con partecipazione finanziaria del datore
-di lavoro
-a) per esigenze della funzione10
-1Per esigenze della funzione la Sezione delle risorse umane può considerare
-Art. 811
-obbligatorio un percorso formativo.
-2In questo caso è concesso il congedo pagato e sono riconosciute le tasse di iscrizione o
-frequenza. È applicabile il regolamento concernente le indennità ai dipendenti dello Stato del 27
-settembre 2011.
-3Il capoverso 2 si applica anche alle attività di formazione necessarie per il mantenimento di un
-titolo professionale (ad esempio, il titolo FMH).
-b) concordata
-1Su richiesta dell'impiegato può esser concesso congedo pagato e possono essere
-Art. 912
-rimborsate eventuali tasse d’iscrizione o frequenza se i seguenti presupposti sono adempiuti
-cumulativamente:
-a) esiste un interesse diretto per l’Amministrazione, nel senso che l’esercizio della funzione ne
-trae un evidente e significativo vantaggio;
-b) le condizioni di servizio lo permettono;
-c) l’impiegato dimostra impegno nello svolgimento delle proprie mansioni.
-2La partecipazione alle spese e in tempo viene concordata di volta in volta con l’impiegato.
-3Se la richiesta di congedo concerne la frequentazione di percorsi formativi quali CAS (Certificate
-of Advanced Studies), DAS (Diploma of Advanced Studies), MAS (Master of Advanced Studies) o
-equivalenti, viene concesso il congedo pagato e vengono riconosciute le tasse di iscrizione o
-frequenza se, oltre all’adempimento dei presupposti, indicati al cpv. 1 lett. a), b) e c), la richiesta si
-inserisce all’interno di un piano di sviluppo professionale concordato in forma scritta tra il
-richiedente e il rispettivo funzionario dirigente.
-c) procedura
-Art. 1013 1I congedi pagati sono decisi:
-a) fino a 5 giorni, dal funzionario dirigente;
-b) oltre 5 giorni, dal Direttore della divisione o dal Segretario generale, sentito il funzionario
-dirigente del richiedente;
-c) oltre 20 giorni, dal Coordinatore dipartimentale o dal Segretario generale su proposta del
-competente direttore di divisione, sentiti i rispettivi funzionari dirigenti;
-d) richieste concernenti percorsi formativi quali CAS (Certificate of Advanced Studies), DAS
-(Diploma of Advanced Studies), MAS (Master of Advanced Studies) o equivalenti richiedono il
-preavviso favorevole dell’Ufficio dello sviluppo manageriale (USM).
-2…
-3…
-4Qualsiasi richiesta di congedo pagato per formazione viene formulata compilando l’apposito
+###### Art. 3 b) in particolare
 
-formulario elettronico.
+<sup>1</sup> Per i funzionari dirigenti di nuova nomina è previsto un percorso formativo obbligatorio.
 
-Art. abrogato dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 182; precedente modifica: BU 2011,
-611.
-10 Nota marginale modificata dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 611.
-11 Art. modificato dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 182; precedente modifica: BU
-2011, 611.
-12 Art. modificato dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 182; precedente modifica: BU
-2012, 563.
-13 Art. modificato dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 182; precedente modifica: BU
-2013, 296.
-9
+<sup>2</sup> La formazione dei funzionari dirigenti mira al miglioramento e allo sviluppo delle capacità di gestione, conduzione e organizzazione delle proprie unità amministrative.
 
-2
+<sup>3</sup> L’introduzione e la formazione del personale neoassunto è primariamente delegata ai funzionari dirigenti i quali devono favorire il loro inserimento professionale mettendo l’accento in particolare sui compiti, le competenze, le responsabilità e l’atteggiamento richiesto nella relazione con gli utenti e i colleghi.
 
-173.180
-Formazione senza partecipazione finanziaria
-del datore di lavoro
-a) in generale
-1I funzionari dirigenti possono autorizzare la partecipazione a corsi facoltativi di
-Art. 11
-formazione e perfezionamento durante l’orario di lavoro con congedo non pagato se i seguenti
-presupposti sono adempiuti cumulativamente:
-a) esiste un interesse per l’Amministrazione;
-b) le condizioni di servizio lo permettono, segnatamente per quanto concerne la sostituzione
-interna o la supplenza;
-c) l’impiegato dimostra impegno nello svolgimento delle proprie mansioni.
-2Per questi congedi non è riconosciuta alcuna partecipazione alle spese di ogni genere.
-3Qualsiasi richiesta di congedo non pagato per formazione viene formulata compilando l’apposito
-formulario elettronico.14
-b) esami e soggiorni linguistici
-Art. 1215 Per la preparazione e lo svolgimento di esami ai fini dell’ottenimento di diplomi non
-richiesti per l’esercizio della funzione svolta e per i soggiorni linguistici può essere concesso
-congedo non pagato senza alcuna partecipazione alle spese di ogni genere.
-c) procedura
-Art. 1316 1I congedi non pagati sono decisi:
-a) fino a 1 mese dal funzionario dirigente;
-b) oltre 1 mese, dal Direttore della divisione o dal Segretario generale, sentito il funzionario
-dirigente del richiedente;
-c) …
-2Copia della decisione di autorizzazione è trasmessa dal richiedente all’Ufficio degli stipendi e
-delle assicurazioni e all’Area della gestione amministrativa.
-Casi particolari
-1La partecipazione a congressi, simposi e giornate di studio, se autorizzata, è
-Art. 14
-considerata missione d’ufficio.17
-2La decisione è di competenza del funzionario dirigente.
-Attività professionale esterna
-Art. 1518 1Con i periodi di attività professionale esterna all’Amministrazione cantonale si
-promuove lo scambio di esperienze professionali e si favorisce la valorizzazione del potenziale dei
-dipendenti.
-2Se è dimostrato l’interesse diretto dell’Amministrazione e se l’attività svolta non costituisce
-pregiudizio per lo Stato, è riconosciuta quale attività professionale esterna il lavoro svolto a tempo
-pieno o parziale per un periodo variabile tra i 6 e i 18 mesi.
-3Le modalità vengono decise di volta in volta dal Consiglio di Stato, su proposta del funzionario
-dirigente almeno a livello di Divisione (o Segreteria generale), sentita la Sezione delle risorse
-umane.
+# Capitolo secondo
 
-Cpv. introdotto dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 182.
-Art. modificato dal R 28.11.2012; in vigore dal 30.11.2012 - BU 2012, 563.
-16 Art. modificato dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 182; precedente modifica: BU
-2013, 296.
-17 Cpv. modificato dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 182; precedente modifica: BU
-2011, 611.
-18 Cpv. modificato dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 182; precedente modifica: BU
-2013, 296.
-14
-15
+## Ruoli e responsabilità
 
-3
+###### Art. 4 Collaboratori
 
-173.180
-Ricupero delle spese e dei giorni di congedo
-a) principio19
-Art. 1620 1In caso di dimissioni come da art. 58 lett. b) LORD, o di disdetta come da art. 60 cpv.
-1 lett. c ), d), e), f), g) e cpv. 4 LORD, prima della scadenza di un termine di 3 anni dalla fine di un
-corso, la Sezione delle risorse umane chiede il rimborso di parte delle spese e dei giorni di
-congedo concessi.
-2Se il congedo è stato concesso per il conseguimento di una certificazione, il termine decorre a
-partire dall’ottenimento della stessa.
-3Non è richiesto alcun rimborso nei casi di cui all’art. 8 del presente regolamento.
-b) calcolo
-Art. 1721 1L’ammontare del rimborso dei giorni di congedo e delle spese è espresso
-percentualmente ed è in funzione della durata del rapporto d’impiego, così calcolato a partire dalla
-fine del corso o dall’ottenimento della certificazione:
-a) fino a 12 mesi, il 100%;
-b) da 12 mesi e 1 giorno fino a 24 mesi, il 60%;
-c) da 24 mesi e 1 giorno fino a 36 mesi, il 30%.
-2L’Ufficio stipendi e assicurazioni, su segnalazione dell’Area della gestione amministrativa è
-responsabile del ricupero del rimborso.
-Entrata in vigore
-1Questo Regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti
-Art. 18
-esecutivi del Cantone Ticino.
-2Esso entra in vigore con effetto immediato22 e abroga il Regolamento concernente la formazione
-permanente degli impiegati del 23 dicembre 1996.
+<sup>1</sup> Il personale è tenuto all’aggiornamento e allo sviluppo delle competenze professionali necessarie per lo svolgimento della loro funzione.
 
-Norma transitoria
-Nei casi in cui la dichiarazione d’impegno al rimborso dei costi di formazione sia antecedente
-l’entrata in vigore del presente regolamento, si applicano le norme più favorevoli al dipendente.
+<sup>2</sup> A tale scopo propongono al funzionario dirigente i corsi di formazione continua più adatti allo svolgimento delle loro mansioni.
 
-Pubblicato nel BU 2003, 163.
+###### Art. 5 Superiori gerarchici (funzionari dirigenti)
 
-Nota marginale modificata dal R 20.12.2011; in vigore dal 1.1.2012 - BU 2011, 611.
-Art. modificato dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 182; precedenti modifiche: BU
-2011, 611; BU 2012, 563.
-21 Cpv. modificato dal R 22.3.2016; in vigore dal 25.3.2016 - BU 2016, 182; precedenti modifiche: BU
-2011, 611; BU 2012, 563.
-22 Entrata in vigore: 2 maggio 2003 - BU 2003, 163.
-19
-20
+<sup>1</sup> I funzionari dirigenti identificano i bisogni di formazione continua dei propri collaboratori, sulla base della valutazione delle prestazioni e delle richieste da essi formulate, considerando l’interesse prevalente del datore di lavoro e la disponibilità finanziaria.
 
-4
+<sup>2</sup> I funzionari dirigenti possono considerare un percorso formativo come obbligatorio, se ritenuto indispensabile per l’esercizio della funzione.
+
+###### Art. 6 Sezione delle risorse umane
+
+<sup>1</sup> La Sezione delle risorse umane collabora con l’Istituto della formazione continua nel promuovere la formazione continua del personale dello Stato.
+
+<sup>2</sup> La Sezione delle risorse umane è responsabile della formazione del personale dirigente e dei quadri intermedi, della supervisione delle richieste di formazione continua, nonché del recupero delle spese inerenti la formazione secondo quanto indicato nel capitolo sesto. In particolare, è competente per:
+
+- a) la consulenza, l’assistenza e l’analisi dei bisogni nel campo del perfezionamento e dello sviluppo manageriale, assicurando direttamente o per il tramite di altri enti l’organizzazione e l’erogazione di interventi formativi generali o specificamente richiesti dalle singole unità amministrative;
+- b) la valutazione delle offerte del mercato, il loro grado di rispondenza e le possibili opportunità per le necessità dell’Amministrazione cantonale.
+
+###### Art. 7 Istituto della formazione continua
+
+L’Istituto della formazione continua è competente per:
+
+- a) la formazione continua del personale dello Stato;
+- b) l’analisi dei bisogni formativi nel campo del perfezionamento e dello sviluppo professionale del personale impiegato;
+- c) la definizione, pianificazione e realizzazione del programma di formazione continua;
+- d) l’organizzazione e l’erogazione diretta, o per il tramite di altri enti di interventi formativi generali o specificatamente richiesti dalle singole unità amministrative;
+- e) la consulenza e l’assistenza alle singole unità amministrative per ogni questione inerente alla formazione e allo sviluppo.
+
+# Capitolo terzo
+
+## Tipologie di formazioni
+
+###### Art. 8 Formazione continua interna all’Amministrazione cantonale
+
+Il personale può proporre al proprio funzionario dirigente la partecipazione a formazioni, della durata massima 5 giorni per richiesta formativa, organizzate internamente all’Amministrazione cantonale e/o offerte dall’Istituto della formazione continua e dedicate al personale dello Stato.
+
+###### Art. 9 Formazione continua obbligatoria richiesta dal datore di lavoro
+
+<sup>1</sup> Per esigenze della funzione un percorso formativo può essere considerato obbligatorio dal funzionario dirigente al fine di aggiornare e/o di acquisire nuove competenze professionali ritenute indispensabili per l’esercizio della stessa.
+
+<sup>2</sup> La formazione continua obbligatoria deve essere corredata di una documentazione che ne attesti l’indispensabilità.
+
+<sup>3</sup> Rientrano nella formazione continua obbligatoria anche le attività di formazione per il mantenimento di un titolo professionale necessario all’esercizio dell’attività (ad es. il titolo FMH).
+
+###### Art. 10 Formazione continua concordata di interesse comune
+
+<sup>1</sup> Il funzionario dirigente o il collaboratore possono proporre la partecipazione ad un corso di formazione continua se soddisfa le seguenti condizioni:
+
+- a) l’esercizio della funzione ne trae un evidente e significativo vantaggio attraverso l’aumento dell’efficacia e la qualità delle prestazioni;
+- b) le condizioni di servizio lo permettono, segnatamente per quanto concerne la sostituzione interna o la supplenza;
+- c) l’impiegato dimostra motivazione e impegno nello svolgimento delle proprie mansioni, attestati dalla valutazione delle prestazioni.
+
+<sup>2</sup> Rientrano in questa categoria anche le formazioni proposte all’interno della definizione degli obiettivi nel contesto della valutazione periodica fatto salvo per quelle previste dall’articolo 9.
+
+<sup>3</sup> La richiesta relativa a percorsi formativi quali CAS (Certificate of Advanced Studies), DAS (Diploma of Advanced Studies), MAS (Master of Advanced Studies), APF (Attestato professionale federale) oppure a formazioni della durata superiore a 10 giorni di congedo pagato viene corredata di un piano di sviluppo individuale concordato in forma scritta e vistato digitalmente, tra il richiedente e il rispettivo funzionario dirigente. Il piano di sviluppo deve essere sottoposto per autorizzazione all’Ufficio dello sviluppo manageriale, della selezione e del coaching.
+
+###### Art. 11 Formazione continua facoltativa
+
+I funzionari dirigenti possono autorizzare la partecipazione a corsi di formazione e perfezionamento facoltativi, durante l’orario di lavoro, se i seguenti presupposti sono adempiuti cumulativamente:
+
+- a) esiste un interesse anche indiretto per l’Amministrazione cantonale;
+- b) le condizioni di servizio lo permettono, segnatamente per quanto concerne la sostituzione interna o la supplenza;
+- c) l’impiegato dimostra impegno nello svolgimento delle proprie mansioni.
+
+###### Art. 12 Casi particolari
+
+<sup>1</sup> La partecipazione a congressi, simposi e giornate di studio, se autorizzata, è considerata missione d’ufficio.
+
+<sup>2</sup> La decisione è di competenza del funzionario dirigente.
+
+###### Art. 13 Attività professionale esterna
+
+<sup>1</sup> Con i periodi di attività professionale esterna all’Amministrazione cantonale si promuove lo scambio di esperienze professionali e si favorisce la valorizzazione del potenziale del personale.
+
+<sup>2</sup> Se è dimostrato l’interesse diretto dell’Amministrazione cantonale e se l’attività svolta non costituisce pregiudizio per lo Stato, essa può essere svolta a tempo pieno o parziale per un periodo variabile tra 3 e 12 mesi.
+
+<sup>3</sup> Le modalità di assunzione delle spese di formazione vengono decise di volta in volta dal Consiglio di Stato, su proposta del Direttore di Divisione (o della Segreteria generale), sentita la Sezione delle risorse umane.
+
+# Capitolo quarto
+
+## Spese di formazione
+
+###### Art. 14 Definizione delle spese di formazione
+
+Nella definizione delle spese di formazione continua, possono essere riconosciuti:
+
+- a) giorni di congedo pagato per la frequenza delle lezioni;
+- b) giorni di congedo pagato per la preparazione degli esami fino ad un massimo di 5 giorni;
+- c) tasse di iscrizione;
+- d) tasse degli esami;
+- e) spese inerenti al materiale strettamente necessario per lo svolgimento della formazione fino a un massimo di 100 franchi per richiesta formativa.
+
+###### Art. 15 Assunzione delle spese di formazione per tipologia di formazione
+
+In base alla tipologia di formazione continua l’Amministrazione cantonale può assumere le spese di formazione nelle seguenti modalità:
+
+- a) formazione continua interna all’Amministrazione cantonale: è concesso congedo pagato e sono riconosciute le eventuali tasse di iscrizione. Per le indennità pasti e trasferte è applicabile il regolamento concernente le indennità ai dipendenti dello Stato del 27 settembre 2011;
+- b) formazione continua obbligatoria richiesta dal datore di lavoro: è concesso congedo pagato e sono riconosciute le spese di formazione di cui all’articolo 14. Per le indennità pasti e trasferte è applicabile il regolamento concernente le indennità ai dipendenti dello Stato del 27 settembre 2011;
+- c) formazione continua concordata di interesse comune: può essere concesso congedo pagato e possono essere riconosciute totalmente o parzialmente le spese di formazione;
+- d) formazione continua facoltativa: può essere concesso unicamente congedo non pagato.
+
+# Capitolo quinto
+
+## Procedura di autorizzazione
+
+###### Art. 16 Richiesta di formazione continua e congedo formazione
+
+Ogni richiesta di formazione con o senza congedo di formazione, pagato e non pagato, deve essere formulata compilando l’apposito formulario elettronico almeno un mese prima dell’inizio del corso, indicando specificatamente:
+
+- a) il descrittivo dettagliato della formazione oggetto dell’autorizzazione (comprensivo delle date delle lezioni);
+- b) i benefici della formazione per la funzione svolta in termini di acquisizione di competenze;
+- c) la tipologia della formazione (obbligatoria, concordata ecc.);
+- d) la durata della formazione;
+- e) le spese di formazione (tassa di iscrizione, tassa d’esame ecc.)
+
+###### Art. 17 Decisione di autorizzazione – a) congedi pagati
+
+<sup>1</sup> I congedi pagati sono decisi:
+
+- a) fino a 5 giorni, dal funzionario dirigente;
+- b) oltre 5 giorni, dal Direttore di divisione, dal Segretario generale del Dipartimento delle istituzioni, dal Segretario del Gran Consiglio, dal Cancelliere del Tribunale di appello, dal Procuratore generale, dal Presidente della Pretura penale o dal Magistrato dei minorenni, sentiti il funzionario dirigente e il funzionario dirigente superiore del richiedente;
+- c) oltre 20 giorni, dal Coordinatore dipartimentale su proposta del competente Direttore di divisione, sentiti i rispettivi funzionari dirigenti.
+
+<sup>2</sup> Nel caso delle Magistrature permanenti copia della decisione di autorizzazione è trasmessa alla Divisione della giustizia.
+
+###### Art. 18 b) congedi non pagati
+
+<sup>1</sup> I congedi non pagati sono decisi:
+
+- a) fino a un mese dal funzionario dirigente;
+- b) oltre un mese, dal Direttore di divisione, dal Segretario generale del Dipartimento delle istituzioni, dal Segretario del Gran Consiglio, dal Cancelliere del Tribunale di appello, dal Procuratore generale, dal Presidente della pretura penale o dal Magistrato dei minorenni, sentiti il funzionario dirigente e il funzionario dirigente superiore del richiedente.
+
+<sup>2</sup> Copia della decisione di autorizzazione è trasmessa dal funzionario dirigente all’Ufficio degli stipendi e delle assicurazioni, all’Area della gestione amministrativa e nel caso delle Magistrature permanenti alla Divisione della giustizia.
+
+# Capitolo sesto
+
+## Procedure recupero spese e giorni di congedo per formazione
+
+###### Art. 19 Interruzione del rapporto di impiego
+
+<sup>1</sup> In caso di dimissioni o disdetta di cui all’articolo 60 capoversi 1, 3 lettere c–h e 4 LORD, prima della scadenza di un termine di 3 anni, la Sezione delle risorse umane richiede il recupero parziale o totale delle spese sostenute.
+
+<sup>2</sup> I giorni di congedo pagato sono computati a partire dal giorno in cui sono stati effettuati; per le tasse di iscrizione il termine decorre dalla data di ottenimento del diploma o della certificazione oppure, in caso di formazione senza certificazione, dall’ultima lezione frequentata.
+
+<sup>3</sup> L’ammontare del rimborso dei giorni di congedo e delle spese è espresso percentualmente in funzione alla durata del rapporto d’impiego, così calcolato:
+
+- a) fino a 12 mesi, il 100%;
+- b) da 12 mesi e un giorno fino a 24 mesi, il 60%;
+- c) da 24 mesi e un giorno fino a 36 mesi, il 30%.
+
+<sup>4</sup> Per importi inferiori o pari a 500 franchi la Sezione delle risorse umane non procede al recupero delle spese.
+
+<sup>5</sup> Non è richiesto alcun rimborso nei casi di cui agli articoli 8 e 9 e per le formazioni inerenti la prevenzione della salute e della sicurezza sul luogo di lavoro.
+
+###### Art. 20 Abbandono della formazione
+
+<sup>1</sup> In caso di abbandono della formazione concordata e di interesse comune senza giustificati motivi il collaboratore è tenuto a rimborsare il 100% delle spese di formazione sostenute dal datore di lavoro.
+
+<sup>2</sup> Per giustificati motivi s’intendono in particolare malattia, infortunio o gravi motivi familiari. In tali casi il collaboratore è tenuto ad informare il proprio funzionario dirigente e la Sezione delle risorse umane entro 10 giorni dall’assenza e trasmettere il certificato medico all’Ufficio del medico del personale.
+
+<sup>3</sup> In caso di formazioni continue obbligatorie la Sezione delle risorse umane si riserva di valutare la fattispecie specifica.
+
+###### Art. 21 Mancato superamento esame finale
+
+<sup>1</sup> In caso di non superamento degli esami nell’ambito di una formazione continua concordata e di interesse comune, e in assenza di giustificati motivi, l’impiegato è tenuto a rimborsare il 50% del totale delle spese di formazione sostenute dal datore di lavoro, a meno che il collaboratore non si impegni a sostenere e superare nuovamente l’esame entro un termine stabilito.
+
+<sup>2</sup> Per giustificati motivi s’intendono in particolare malattia, infortunio o gravi motivi familiari.
+
+<sup>3</sup> La tassa di iscrizione per la ripetizione degli esami è a carico dell’impiegato.
+
+<sup>4</sup> In caso di rifiuto di partecipazione agli esami nell’ambito di una formazione continua concordata e di interesse comune, l’impiegato è tenuto a rimborsare il 100% delle spese di formazione sostenute dal datore di lavoro.
+
+<sup>5</sup> In caso di formazioni continue obbligatorie la Sezione delle risorse umane si riserva di valutare la fattispecie specifica.
+
+###### Art. 22 Responsabili del recupero spese
+
+<sup>1</sup> Il funzionario dirigente trasmette all’Ufficio dello sviluppo manageriale della selezione e del coaching le informazioni relative alle formazioni per le quali si devono recuperare le spese sostenute secondo gli articoli 19–21.
+
+<sup>2</sup> L’Ufficio stipendi e assicurazioni della Sezione delle risorse umane è responsabile del recupero dei giorni di congedo pagati.
+
+<sup>3</sup> Le singole unità amministrative provvedono al recupero delle tasse di iscrizione e di altre eventuali spese di formazione da loro assunte.
+
+# Capitolo settimo
+
+## Disposizioni finali
+
+###### Art. 23 Abrogazione
+
+Il regolamento concernente la formazione continua degli impiegati del 29 aprile 2003 è abrogato.
+
+###### Art. 24 Disposizioni transitorie
+
+Alle procedure avviate rispettivamente alle richieste inoltrate prima dell’entrata in vigore del presente regolamento si applica il regolamento sulla formazione continua degli impiegati del 29 aprile 2003.
+
+###### Art. 25 Entrata in vigore
+
+Il presente regolamento entra in vigore il 1º novembre 2026.
+
+Pubblicato nel BU **2026**, 300.
