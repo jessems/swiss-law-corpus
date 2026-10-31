@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII C/21/2"
 title: "Verordnung über die Gebühren des kantonalen Arbeitsinspektorats"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20C/21/2/versions/1517/show_as_json"
+version: "2026-11-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20C/21/2/versions/2690/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7111"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII C/21/2
 
 Verordnung über die Gebühren des kantonalen Arbeitsinspektorats \*
 
-Vom 01.04.2003 (Stand 01.09.2014)
+Vom 01.04.2003 (Stand 01.11.2026)
 
 Der Regierungsrat,
 
@@ -38,14 +38,24 @@ verordnet:
 - c. \* …
 - d. \* Gesetz vom 6. Mai 1979 über die nicht eidgenössisch konzessionierten Transportanlagen[^2]
 
-<sup>2</sup> Die Gebühren nach Absatz 1 Buchstabe d. richten sich nach dem Interkantonalen Konkordat für Seilbahnen und Skilifte (IKSS). \*
+<sup>2</sup> Die Gebühren nach Absatz 1 Buchstabe d richten sich nach dem Interkantonalen Konkordat für Seilbahnen und Skilifte (IKSS). Der zusätzlich zu erhebende Verwaltungszuschlag richtet sich folgendermassen nach der Anlagenkategorie: \*
+
+| Anlagenkategorie | Verwaltungszuschlag | Inspektionsintervall |
+|---|---|---|
+| 0 \* | 5 % | 4 Jahre |
+| 1 \* | 5 % | 4 Jahre |
+| 2 \* | 20 % | 2 Jahre |
+| 3 \* | 20 % | 2 Jahre |
+| 4 \* | 20 % | 2 Jahre |
+| 5 \* | 30 % | 1 Jahr |
+| 6 \* | 30 % | 1 Jahr |
 
 ###### Art. 2
 
 <sup>1</sup> Für Plangenehmigungen und Betriebsbewilligung dürfen die Gebühren ausnahmsweise wie folgt angepasst werden: \*
 
 - a. \* bei Bauvorhaben mit ausserordentlich hohem Arbeitsaufwand Erhöhung um maximal 50 Prozent;
-- b. \* bei Bauvorhaben mit geringem Arbeitsaufwand Reduktion um maximal 50 Prozent bis zur Mindestgebühr von 100 Franken.
+- b. \* …
 
 ###### Art. 3
 
@@ -81,6 +91,19 @@ SBE VIII/7 392
 | 22.04.2014 | 01.09.2014 | Art. 2 Abs. 1, b. | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 4 Abs. 1 | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 1, a., 1. | geändert | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 1, a., 2. | geändert | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 1, b., 1. | geändert | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 1, b., 2. | geändert | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2 | geändert | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2, Tabelle, "0" | eingefügt | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2, Tabelle, "1" | eingefügt | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2, Tabelle, "2" | eingefügt | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2, Tabelle, "3" | eingefügt | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2, Tabelle, "4" | eingefügt | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2, Tabelle, "5" | eingefügt | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 1 Abs. 2, Tabelle, "6" | eingefügt | SBE 2026 47 |
+| 29.09.2026 | 01.11.2026 | Art. 2 Abs. 1, b. | aufgehoben | SBE 2026 47 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -91,15 +114,28 @@ SBE VIII/7 392
 | Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 1 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 1 Abs. 1, a. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 Abs. 1, a., 1. | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 47 |
+| Art. 1 Abs. 1, a., 2. | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 47 |
 | Art. 1 Abs. 1, b. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 Abs. 1, b., 1. | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 47 |
+| Art. 1 Abs. 1, b., 2. | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 47 |
 | Art. 1 Abs. 1, c. | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
 | Art. 1 Abs. 1, d. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 1 Abs. 1, d., 1. | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
 | Art. 1 Abs. 1, d., 2. | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
 | Art. 1 Abs. 2 | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 26 |
+| Art. 1 Abs. 2 | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 47 |
+| Art. 1 Abs. 2, Tabelle, "0" | 29.09.2026 | 01.11.2026 | eingefügt | SBE 2026 47 |
+| Art. 1 Abs. 2, Tabelle, "1" | 29.09.2026 | 01.11.2026 | eingefügt | SBE 2026 47 |
+| Art. 1 Abs. 2, Tabelle, "2" | 29.09.2026 | 01.11.2026 | eingefügt | SBE 2026 47 |
+| Art. 1 Abs. 2, Tabelle, "3" | 29.09.2026 | 01.11.2026 | eingefügt | SBE 2026 47 |
+| Art. 1 Abs. 2, Tabelle, "4" | 29.09.2026 | 01.11.2026 | eingefügt | SBE 2026 47 |
+| Art. 1 Abs. 2, Tabelle, "5" | 29.09.2026 | 01.11.2026 | eingefügt | SBE 2026 47 |
+| Art. 1 Abs. 2, Tabelle, "6" | 29.09.2026 | 01.11.2026 | eingefügt | SBE 2026 47 |
 | Art. 2 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 2 Abs. 1, a. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 2 Abs. 1, b. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 2 Abs. 1, b. | 29.09.2026 | 01.11.2026 | aufgehoben | SBE 2026 47 |
 | Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 
