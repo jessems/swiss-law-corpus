@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.402"
 title: "Reglement über die verschiedenen Einrichtungen für die Jugend"
 lang: "de"
-version: "2026-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.402/versions/3651/show_as_json"
+version: "2026-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.402/versions/3670/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19305"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die verschiedenen Einrichtungen für die Jugend \*
 
 (RüvEJ)
 
-vom 09.05.2001 (Stand 01.09.2026)
+vom 09.05.2001 (Stand 01.11.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -53,9 +53,9 @@ beschliesst:
 
 - a) die Feststellung der Bedürfnisse der jungen Menschen und der Jugendvereine;
 - b) die Ermunterung und die Förderung der Aktivitäten im schulexternen Bereich (sportlich, soziokulturell, usw.);
-- c) die Erstellung eines Aktionsplanes am Jahresanfang; dieses Aktionsprogramm wird der beratenden Kommission zur Jugendförderung und zum Jugendschutz zur Genehmigung und Unterstützung unterbreitet;
+- c) \* …
 - d) der Jugend die Möglichkeit eröffnen, Projekte und Ideen für Aktivitäten vorzuschlagen;
-- e) der Jugend die Möglichkeit geben, im Rahmen des Aktionsprogramms Verantwortung wahrzunehmen;
+- e) \* …
 - f) die öffentlichen Körperschaften anzuhalten, ihre Anstrengungen im Bereiche der Jugendarbeit zu verstärken.
 
 ###### Art. 4 Aufgaben
@@ -64,7 +64,7 @@ beschliesst:
 
 - a) die Unterstützung von jungen Menschen zwecks Erarbeitung von Vorschlägen und deren systematische Darstellung;
 - b) die Sammlung und das Studium der eingebrachten Vorschläge;
-- c) die Förderung des Dialogs und der Verbindung zwischen den jungen Menschen, den Jugendvereinen und den Behörden in Zusammenarbeit mit der Kommission zur Jugendförderung und zum Jugendschutz;
+- c) \* …
 - d) die Unterbreitung von Projekten der jungen Menschen und der Jugendvereine;
 - e) \* die Abfassung einer Vormeinung zuhanden des Departementvorstehers oder des Chefs der kantonalen Dienststelle für die Jugend (nachfolgend: die Dienststelle) zu Finanzierungsbegehren. Die Kommission kann diese Zuständigkeit an den Jugenddelegierten übertragen;
 - f) die Unterstützung des Jugenddelegierten zur Durchführung der Jugendpolitik;
@@ -200,38 +200,40 @@ beschliesst:
 
 <sup>2</sup> Die Zuständigkeiten der Mitglieder des Büros sind im internen Reglement aufgeführt.
 
-# 2 Kommission zur Jugendförderung und zum Jugendschutz
+# 2 Kantonales Jugendobservatorium \*
 
 ###### Art. 5 Zusammensetzung
 
-<sup>1</sup> Die Kommission zur Jugendförderung und zum Jugendschutz setzt sich aus 9 bis 15 repräsentativen Mitgliedern der interessierten Kreise zusammen.
+<sup>1</sup> Das kantonale Jugendobservatorium (nachfolgend: das Observatorium) setzt sich namentlich aus Mitgliedern der Kantonspolizei und der Gemeindepolizeien, der Jugendgerichtsbarkeit, den für das Kindesschutz, das Unterrichtswesen und die Berufsbildung zuständigen Behörden und Einrichtungen sowie andere Partner aus dem Jugendbereich zusammen. \*
 
-<sup>2</sup> Seine Mitglieder werden durch den Staatsrat für eine Zeitdauer von 4 Jahren ernannt. Ihr Mandat kann zweimal erneuert werden.
+<sup>2</sup> Seine Mitglieder werden vom Staatsrat für eine Amtsdauer von 4 Jahren ernannt. Ihr Mandat kann zweimal erneuert werden, es sei denn, die Mitglieder sind aufgrund ihrer Funktion nicht ersetzbar. \*
 
-<sup>3</sup> Der Chef der Dienststelle, der Chef des kantonalen Amtes für Kindesschutz, ein Jugendrichter und ein Vertreter der Jugendkommission sind von Amtes wegen Mitglieder. \*
+<sup>3</sup> Der Chef der Dienststelle, der Chef des kantonalen Amtes für Kindesschutz, der Doyen des Jugendgerichts, der Jugenddelegierte und mindestens ein Vertreter der Jugendkommission und des Büros des Jugendparalments sind von Amtes wegen Mitglieder. \*
 
-<sup>4</sup> Der Jugenddelegierte nimmt an den Sitzungen mit beratender Stimme teil.
+<sup>4</sup> … \*
 
 ###### Art. 6 Betrieb
 
-<sup>1</sup> Die Kommission zur Jugendförderung und zum Jugendschutz versammelt sich im Minimum zweimal pro Jahr. Sie wird vom Departementvorsteher präsidiert. \*
+<sup>1</sup> Das Observatorium versammelt sich so oft, wie es die Geschäfte erfordern, jedoch mindestens einmal pro Jahr. Den Vorsitz führt der Departementvorsteher, der diese Zuständigkeit an den Dienstchef delegieren kann. \*
 
-###### Art. 7 Auftrag
+<sup>2</sup> Im Rahmen seines Auftrags erstellt das Observatorium grundsätzlich einen Jahres- oder Zweijahresbericht über Fragen im Zusammenhang mit Kindern und Jugendlichen, die besondere Aufmerksamkeit erfordern. \*
 
-<sup>1</sup> Die Kommission zur Jugendförderung und zum Jugendschutz studiert die allgemeinen Fragen bezüglich der Förderung und Schutz der Jugend und sichert die Verbindung zwischen der Behörde und den privaten oder halbprivaten Einrichtungen, welche sich mit jungen Menschen beschäftigen.
+<sup>3</sup> Das Observatorium kann mit anderen ähnlichen regionalen oder nationalen Stellen zusammenarbeiten. \*
+
+###### Art. 7 \* …
 
 ###### Art. 8 Aufgaben
 
-<sup>1</sup> Die beratende Kommission zur Jugendförderung und zum Jugendschutz hat namentlich folgende Aufgaben:
+<sup>1</sup> Das Observatorium hat namentlich folgende Aufgaben: \*
 
-- a) die Genehmigung des Aktionsplanes, welcher von der Jugendkommission vorgestellt wird;
-- b) den Jugenddelegierten bei der Durchführung der Jugendpolitik unterstützen;
-- c) in Zusammenarbeit mit der Jugendkommission die Verbindung zwischen den Jugendorganisationen und solchen die sich mit der Jugend befassen, namentlich die Elternvereinigungen, soziokulturelle und sportliche Vereine, und den politischen Entscheidungsorganen sicherzustellen;
-- d) ihre Vormeinung zu gesetzgeberischen Entwürfen und Verwaltungsakten bezüglich der Jugendförderung und dem Jugendschutz abgeben sowie zu allen ihr unterbreiteten Fragen Stellung beziehen;
-- e) an die zuständige Behörde die Vorschläge und Anregungen vorbringen, welche ihr zweckmässig erscheinen, namentlich zur Schaffung neuer Einrichtungen und der Unterstützung bestehender Einrichtungen;
-- f) die Kenntnisnahme des Planungsberichtes der sozialpädagogischen Einrichtungen des Kantons;
-- g) die Kenntnisnahme des Präventionskonzepts und der Präventionsprogramme, welche für die Jugend bestimmt sind;
-- h) die Einreichung ihrer Vormeinung über alle Fragen bezüglich der Jugend, welche der Departementsvorsteher ihr vorlegt.
+- a) \* …
+- b) \* die Umsetzung einer Jugendpolitik unterstützen;
+- c) \* Synergien mit der Jugendkommission und dem Jugendparlament schaffen. Zu diesem Zweck nimmt es Kenntnis von den Arbeiten und Empfehlungen dieser Organe und unterstützt deren Verbreitung;
+- d) \* seine Vormeinung zu gesetzgeberischen Entwürfen und Verwaltungsakten bezüglich der Jugendförderung und dem Jugendschutz abgeben sowie zu allen ihm unterbreiteten Fragen Stellung beziehen;
+- e) \* an die zuständige Behörde die Vorschläge und Anregungen vorbringen, welche ihm zweckmässig erscheinen;
+- f) \* …
+- g) \* …
+- h) \* seine Vormeinung abgeben zu allen Fragen bezüglich der Jugend, welche der Departementsvorsteher ihm vorlegt.
 
 # 3 Amt für Kindesschutz
 
@@ -628,6 +630,27 @@ CSW BO/Abl. 20/2001
 | 21.08.2024 | 01.09.2024 | Art. 4f Abs. 2 | geändert | RO/AGS 2024-090 |
 | 21.08.2024 | 01.09.2024 | Art. 4f Abs. 3 | aufgehoben | RO/AGS 2024-090 |
 | 26.08.2026 | 01.09.2026 | Art. 4c Abs. 1 | geändert | RO/AGS 2026-108 |
+| 09.12.2026 | 01.11.2026 | Art. 3 Abs. 1, c) | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 3 Abs. 1, e) | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 4 Abs. 1, c) | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Titel 2 | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 Abs. 1 | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 Abs. 2 | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 Abs. 3 | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 Abs. 4 | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 6 Abs. 1 | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 6 Abs. 2 | eingefügt | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 6 Abs. 3 | eingefügt | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 7 | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1 | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, a) | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, b) | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, c) | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, d) | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, e) | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, f) | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, g) | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, h) | geändert | RO/AGS 2026-137 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -637,6 +660,9 @@ CSW BO/Abl. 20/2001
 | Erlasstitel | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
 | Ingress | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
 | Art. 2 Abs. 1 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 3 Abs. 1, c) | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
+| Art. 3 Abs. 1, e) | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
+| Art. 4 Abs. 1, c) | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
 | Art. 4 Abs. 1, e) | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
 | Titel 1a | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
 | Art. 4a | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
@@ -655,8 +681,26 @@ CSW BO/Abl. 20/2001
 | Art. 4k | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
 | Art. 4l | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
 | Art. 4m | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Titel 2 | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 5 Abs. 1 | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 5 Abs. 2 | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
 | Art. 5 Abs. 3 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 5 Abs. 3 | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 5 Abs. 4 | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
 | Art. 6 Abs. 1 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 6 Abs. 1 | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 6 Abs. 2 | 09.12.2026 | 01.11.2026 | eingefügt | RO/AGS 2026-137 |
+| Art. 6 Abs. 3 | 09.12.2026 | 01.11.2026 | eingefügt | RO/AGS 2026-137 |
+| Art. 7 | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
+| Art. 8 Abs. 1 | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, a) | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, b) | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, c) | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, d) | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, e) | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, f) | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, g) | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, h) | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
 | Art. 10 Abs. 1, b) | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
 | Art. 10 Abs. 1, j) | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
 | Art. 10 Abs. 1, k) | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
