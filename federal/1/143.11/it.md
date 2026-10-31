@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordinanza del 20 settembre 2002 sui documenti d'identità dei cittadini svizzeri (Ordinanza sui documenti d'identità, ODI)"
 short: "ODI"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2002-468-20230901-it-xml-10.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2002-468-20261101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui documenti d’identità dei cittadini svizzeri
 
 (Ordinanza sui documenti d’identità, ODI)
 
-del 20 settembre 2002 (Stato 1° settembre 2023)
+del 20 settembre 2002 (Stato 1° novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -40,31 +40,35 @@ Esistono i seguenti tipi di documenti d’identità:
 Esistono i seguenti tipi di passaporto:
 
 - a. passaporto ordinario;
-- b. passaporto provvisorio;
+- b. passaporto di emergenza;
 - c. passaporto diplomatico ordinario;
-- d. passaporto diplomatico provvisorio;
-- e. passaporto di servizio ordinario;
-- f. passaporto di servizio provvisorio.
+- d. passaporto diplomatico di emergenza;
+- e. passaporto di servizio ordinario.[^3]
 
 <sup>2</sup> I passaporti ordinari, i passaporti diplomatici ordinari e i passaporti di servizio ordinari sono muniti di un microchip.
 
-###### Art. 2a[^3]
+###### Art. 2a[^4] Tipi di carte d’identità
 
-###### Art. 3 Passaporto provvisorio
+Esistono i seguenti tipi di carte d’identità:
+
+- a. carta d’identità non contenente dati registrati elettronicamente (carta d’identità senza microchip);
+- b. carta d’identità contenente dati registrati elettronicamente (carta d’identità con microchip).
+
+###### Art. 3 Passaporto di emergenza[^5]
 
 <sup>1</sup>
 
-Un passaporto provvisorio è rilasciato in casi urgenti, se:
+Un passaporto di emergenza è rilasciato in casi urgenti, se:
 
 - a. non vi è sufficiente tempo per rilasciare un passaporto ordinario;
 - b. non è momentaneamente possibile reperire o presentare un documento d’identità valido;
 - c. un documento d’identità valido non soddisfa le esigenze del paese di destinazione.
 
-<sup>2</sup> Un passaporto provvisorio può essere rilasciato se altrimenti il rientro in Svizzera non è possibile.
+<sup>2</sup> Un passaporto di emergenza può essere rilasciato se altrimenti il rientro in Svizzera non è possibile.
 
-###### Art. 4 Forma ed edizione
+###### Art. 4[^6] Forma ed edizione
 
-Il Dipartimento federale di giustizia e polizia (Dipartimento) stabilisce la forma e l’aspetto dei documenti d’identità e ne cura l’edizione.
+Il Dipartimento federale di giustizia e polizia (DFGP) stabilisce la forma e l’aspetto dei documenti d’identità e ne cura l’edizione.
 
 ###### Art. 5 Validità
 
@@ -72,49 +76,49 @@ Il Dipartimento federale di giustizia e polizia (Dipartimento) stabilisce la for
 
 Il passaporto ordinario e la carta d’identità sono rilasciati per:
 
-- a.[^4] dieci anni, alle persone che al momento della richiesta hanno compiuto 18 anni;
-- b.[^5] cinque anni, alle persone che al momento della richiesta non hanno ancora compiuto 18 anni;
-- c.[^6] ...
+- a.[^7] dieci anni, alle persone che al momento della richiesta hanno compiuto 18 anni;
+- b.[^8] cinque anni, alle persone che al momento della richiesta non hanno ancora compiuto 18 anni;
+- c.[^9] …
 
-<sup>1bis</sup> ...[^7]
+<sup>1bis</sup> …[^10]
 
-<sup>2</sup> Il passaporto provvisorio è rilasciato per la durata del soggiorno all’estero, eventualmente per la durata richiesta dal paese di soggiorno, in ogni caso però per un massimo di 12 mesi.
+<sup>2</sup> Il passaporto di emergenza è rilasciato per la durata del soggiorno all’estero, eventualmente per la durata richiesta dal paese di soggiorno, in ogni caso però per un massimo di 12 mesi.
 
-<sup>3</sup> In caso di perdita di tre o più documenti d’identità dello stesso tipo nell’arco di cinque anni, la validità del nuovo documento d’identità è limitata a due anni, salvo se la persona rende verosimile che ha trattato i documenti d’identità con la dovuta cura. La validità ridotta non influisce sull’ammontare degli emolumenti.[^8]
+<sup>3</sup> In caso di perdita di tre o più documenti d’identità dello stesso tipo nell’arco di cinque anni, la validità del nuovo documento d’identità è limitata a due anni, salvo se la persona rende verosimile che ha trattato i documenti d’identità con la dovuta cura. La validità ridotta non influisce sull’ammontare degli emolumenti.[^11]
 
 <sup>4</sup> La validità di un documento d’identità non è prorogabile.
 
-<sup>5</sup> Se per un lungo periodo non è possibile produrre nuovi passaporti, i passaporti ancora validi possono essere prorogati di 3 anni al massimo e i passaporti provvisori possono essere rilasciati per 3 anni. Il Dipartimento disciplina i dettagli.
+<sup>5</sup> …[^12]
 
-###### Art. 5a[^9] Lettura del microchip
+###### Art. 5a[^13] Lettura del microchip
 
-Il Dipartimento può stipulare accordi internazionali concernenti la lettura delle impronte digitali memorizzate nel microchip con gli Stati che rispettano il regolamento (CE) n. 2252/2004[^10] e le relative disposizioni d’esecuzione.[^11]
+Il DFGP[^14] può stipulare accordi internazionali concernenti la lettura delle impronte digitali memorizzate nel microchip con gli Stati che rispettano il regolamento (CE) n. 2252/2004[^15] e le relative disposizioni d’esecuzione.[^16]
 
-###### Art. 5b[^12] Conclusione di trattati internazionali concernenti le norme sulle caratteristiche di sicurezza e sui dati biometrici dei passaporti e dei documenti di viaggio
+###### Art. 5b[^17] Conclusione di trattati internazionali concernenti le norme sulle caratteristiche di sicurezza e sui dati biometrici dei passaporti e dei documenti di viaggio
 
-Fedpol è competente per la conclusione di trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea, sempre che questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* della legge del 21 marzo 1997[^13] sull’organizzazione del Governo e dell’Amministrazione (LOGA) e sempre che gli atti di esecuzione siano emanati sulla base dell’articolo 2 del regolamento (CE) n. 2252/2004[^14] e disciplinino, per quanto concerne i passaporti e i documenti di viaggio:
+Fedpol è competente per la conclusione di trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea, sempre che questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* della legge del 21 marzo 1997[^18] sull’organizzazione del Governo e dell’Amministrazione (LOGA) e sempre che gli atti di esecuzione siano emanati sulla base dell’articolo 2 del regolamento (CE) n. 2252/2004[^19] e disciplinino, per quanto concerne i passaporti e i documenti di viaggio:
 
 - a. ulteriori caratteristiche e requisiti di sicurezza;
 - b. le specifiche tecniche relative al supporto di memorizzazione dei dati biometrici e alla relativa sicurezza;
 - c. i requisiti qualitativi e le norme comuni relativi all’immagine del viso e alle impronte digitali.
 
-# Capitolo 2: Richiesta, rilascio, perdita e restituzione[^15]
+# Capitolo 2: Richiesta, rilascio, perdita e restituzione[^20]
 
-## Sezione 1:[^16] Autorità di rilascio
+## Sezione 1:[^21] Autorità di rilascio
 
 ###### Art. 6 Documenti d’identità ordinari
 
 <sup>1</sup> Le autorità di rilascio competenti in Svizzera sono i servizi designati dai Cantoni di domicilio.
 
-<sup>2</sup> L’autorità di rilascio competente all’estero è la rappresentanza diplomatica o consolare svizzera presso cui la persona richiedente è annunciata.[^17]
+<sup>2</sup> L’autorità di rilascio competente all’estero è la rappresentanza diplomatica o consolare svizzera presso cui la persona richiedente è annunciata.[^22]
 
-<sup>3</sup> Le persone che non sono annunciate presso una rappresentanza diplomatica o consolare e che non hanno un domicilio in Svizzera chiedono il documento d’identità all’autorità di rilascio competente del loro luogo di dimora attuale.[^18]
+<sup>3</sup> Le persone che non sono annunciate presso una rappresentanza diplomatica o consolare e che non hanno un domicilio in Svizzera chiedono il documento d’identità all’autorità di rilascio competente del loro luogo di dimora attuale.[^23]
 
 <sup>4</sup> In casi motivati, anche l’autorità di rilascio del luogo di dimora può accettare, previo accordo con l’autorità di rilascio competente, una domanda di rilascio di un documento d’identità.
 
-###### Art. 7 Passaporti provvisori
+###### Art. 7 Passaporti di emergenza
 
-<sup>1</sup> Il passaporto provvisorio va chiesto all’autorità di rilascio competente (art. 6). Esso è preparato dall’autorità di rilascio competente e consegnato alla persona richiedente. L’articolo 6 capoversi 3 e 4 si applica per analogia. È possibile rinunciare all’accordo di cui all’articolo 6 capoverso 4 se non sussiste alcun dubbio sull’identità e sui dati personali della persona richiedente.
+<sup>1</sup> Il passaporto di emergenza va chiesto all’autorità di rilascio competente (art. 6). Esso è preparato dall’autorità di rilascio competente e consegnato alla persona richiedente. L’articolo 6 capoversi 3 e 4 si applica per analogia. È possibile rinunciare all’accordo di cui all’articolo 6 capoverso 4 se non sussiste alcun dubbio sull’identità e sui dati personali della persona richiedente.
 
 <sup>2</sup> I Cantoni possono designare in particolare negli aeroporti le autorità di rilascio che emettono esclusivamente passaporti provvisori. Questi servizi possono essere gestiti sotto la vigilanza del Cantone, segnatamente dal Corpo delle guardie di confine o dalla polizia.
 
@@ -126,17 +130,17 @@ Fedpol è competente per la conclusione di trattati internazionali in vista del 
 
 <sup>3</sup> Se tra i servizi competenti secondo l’articolo 4 capoverso 1 LDI e le autorità di rilascio secondo l’articolo 4 capoverso 2 LDI vi sono dubbi o controversie sull’autorità competente, decide l’Ufficio federale.
 
-## Sezione 2: Procedura di richiesta e di rilascio[^19]
+## Sezione 2: Procedura di richiesta e di rilascio[^24]
 
-###### Art. 9[^20] Richiesta di rilascio
+###### Art. 9[^25] Richiesta di rilascio
 
 <sup>1</sup> Chi intende richiedere un documento d’identità, può trasmettere i propri dati personali all’autorità di rilascio competente tramite Internet o telefonicamente prima di presentarsi personalmente (art. 12), oppure può mostrarli quando si presenta di persona. Le autorità di rilascio competenti stabiliscono i metodi di richiesta da loro consentiti.
 
-<sup>2</sup> I Cantoni stabiliscono se la persona richiedente può portare una fotografia digitale. I requisiti concernenti la fotografia sono fissati dal Dipartimento. Le autorità di rilascio controllano la qualità della fotografia e decidono se soddisfa i requisiti.
+<sup>2</sup> …[^26]
 
-###### Art. 10[^21] Richiamo e controllo dei dati personali
+###### Art. 10[^27] Richiamo e controllo dei dati personali
 
-<sup>1</sup> L’autorità di rilascio competente richiama i dati personali contenuti nel registro elettronico dello stato civile (Infostar) e li inserisce nel sistema d’informazione per documenti d’identità (ISA) di cui all’articolo 11 LDI. Se questo non è possibile, i dati personali possono essere richiamati dal registro del controllo degli abitanti, sempre che esso sia tenuto in base agli atti d’origine o al registro delle famiglie.
+<sup>1</sup> L’autorità di rilascio competente richiama i dati personali contenuti nel registro elettronico dello stato civile (Infostar) e li inserisce nel sistema d’informazione per documenti d’identità (ISA) di cui all’articolo 11 LDI. Se questo non è possibile, i dati personali possono essere richiamati dal registro del controllo degli abitanti.[^28]
 
 <sup>2</sup> I dati personali già registrati in ISA possono essere riutilizzati per una nuova richiesta, se il richiamo dai registri di cui al capoverso 1 non è possibile. È obbligatorio confrontare i dati personali con una seconda fonte di dati. Le autorità di rilascio competenti possono a questo scopo esigere dalla persona richiedente di presentare un documento (p. es. documento dell’ufficio di stato civile o certificato di domicilio).
 
@@ -155,7 +159,7 @@ I dati personali seguenti possono essere richiamati da Infostar:
 - e. cittadinanza;
 - f. luogo o luoghi d’origine;
 - g. stato di vita;
-- h. numero AVS[^22].
+- h. numero AVS[^29].
 
 ###### Art. 11 Consenso del rappresentante legale
 
@@ -163,27 +167,27 @@ I dati personali seguenti possono essere richiamati da Infostar:
 
 <sup>2</sup> Se le circostanze non permettono di presumerlo con certezza, il consenso dell’altro genitore va richiesto.
 
-###### Art. 12[^23] Obbligo di presentarsi personalmente
+###### Art. 12[^30] Obbligo di presentarsi personalmente
 
 <sup>1</sup> La persona richiedente deve presentarsi personalmente all’autorità di rilascio competente, portare i documenti eventualmente richiesti dall’autorità di rilascio e dimostrare la propria identità. L’autorità di rilascio verifica l’identità del richiedente.
 
 <sup>2</sup> La persona richiedente può presentarsi presso l’autorità di rilascio di un altro Cantone, sempre che tra i due Cantoni in questione vi sia un accordo in tal senso. In singoli casi e con l’accordo delle autorità interessate, la persona richiedente può presentarsi presso l’autorità di rilascio di un altro Cantone. La richiesta di cui all’articolo 9 capoverso 1 va presentata presso l’autorità di rilascio competente del Cantone di domicilio.
 
-<sup>3</sup> Una persona annunciata all’estero può presentarsi personalmente presso qualsiasi autorità di rilascio all’estero. In singoli casi e con l’accordo delle autorità interessate, la persona richiedente può presentarsi presso l’autorità di rilascio di un Cantone. La richiesta di cui all’articolo 9 capoverso 1 va presentata alla rappresentanza diplomatica o consolare svizzera presso cui la persona richiedente è annunciata.[^24]
+<sup>3</sup> Una persona annunciata all’estero può presentarsi personalmente presso qualsiasi autorità di rilascio all’estero. In singoli casi e con l’accordo delle autorità interessate, la persona richiedente può presentarsi presso l’autorità di rilascio di un Cantone. La richiesta di cui all’articolo 9 capoverso 1 va presentata alla rappresentanza diplomatica o consolare svizzera presso cui la persona richiedente è annunciata.[^31]
 
-<sup>4</sup> L’autorità di rilascio competente può, in casi di grave infermità fisica o psichica, esonerare la persona richiedente dall’obbligo di presentarsi personalmente se può stabilire inequivocabilmente l’identità in altro modo e se si può procurare i dati necessari in altro modo.
+<sup>4</sup> L’autorità di rilascio competente può, in casi di grave infermità fisica o psichica, esonerare la persona richiedente dall’obbligo di presentarsi personalmente se può stabilire inequivocabilmente l’identità in altro modo e se si può procurare i dati necessari, compresa la fotografia, in altro modo. I requisiti concernenti la fotografia sono stabiliti dal DFGP.[^32]
 
-###### Art. 13[^25] Registrazione della fotografia e delle impronte digitali
+###### Art. 13[^33] Registrazione della fotografia e delle impronte digitali
 
-<sup>1</sup> L’autorità di rilascio competente effettua una fotografia digitale della persona richiedente, sempre che quest’ultima non ne abbia portata una o che quella portata non soddisfi i requisiti di cui all’articolo 9 capoverso 2.
+<sup>1</sup> L’autorità di rilascio competente effettua una fotografia digitale della persona richiedente.
 
-<sup>2</sup> Essa registra due impronte digitali della persona richiedente sotto forma di impronta piatta dell’indice sinistro e destro. Se manca un indice, se la qualità dell’impronta digitale non è sufficiente o il polpastrello è ferito, in via sostitutiva è possibile registrare l’impronta piatta del dito medio, dell’anulare o del pollice.
+<sup>2</sup> Per il rilascio di un passaporto o di una carta d’identità con microchip essa registra due impronte digitali della persona richiedente sotto forma di impronta piatta dell’indice sinistro e destro. Se manca un indice, se la qualità dell’impronta digitale non è sufficiente o il polpastrello è ferito, in via sostitutiva è possibile registrare l’impronta piatta del dito medio, dell’anulare o del pollice. Per le richieste di rilascio di una carta d’identità senza microchip le impronte digitali non sono registrate.
 
-<sup>3</sup> Le impronte digitali non sono registrate se la persona richiedente non ha ancora compiuto 12 anni o se non è possibile rilevarle per motivi medici di natura non temporanea. Per le richieste di rilascio di una carta d’identità le impronte digitali non sono registrate.
+<sup>3</sup> Le impronte digitali non sono registrate se la persona richiedente non ha ancora compiuto 12 anni o se non è possibile rilevarle per motivi medici di natura non temporanea.
 
-<sup>4</sup> Se le impronte digitali non possono essere registrate per motivi medici di natura temporanea, è rilasciato un passaporto con una validità ridotta a un anno. La validità ridotta non influisce sull’importo degli emolumenti.
+<sup>4</sup> Se le impronte digitali non possono essere registrate per motivi medici di natura temporanea, è rilasciato un passaporto o una carta d’identità con microchip con una validità ridotta a un anno. La validità ridotta non influisce sull’importo degli emolumenti.
 
-###### Art. 13a[^26] Ulteriori controlli e decisione di rilascio
+###### Art. 13a[^34] Ulteriori controlli e decisione di rilascio
 
 <sup>1</sup>
 
@@ -197,13 +201,13 @@ L’autorità di rilascio competente esamina se:
 
 <sup>2</sup> Per l’esame dei criteri di cui al capoverso 1 lettere b–e l’autorità di rilascio competente si basa su ISA, su Infostar e sul sistema informatizzato di ricerca RIPOL.
 
-<sup>3</sup> L’autorità di rilascio competente esamina la completezza e la correttezza della richiesta. Dopo aver approvato la richiesta, la trasmette senza indugio al servizio preposto all’allestimento[^27].
+<sup>3</sup> L’autorità di rilascio competente esamina la completezza e la correttezza della richiesta. Dopo aver approvato la richiesta, la trasmette senza indugio al servizio preposto all’allestimento[^35].
 
 <sup>4</sup> Essa notifica alla persona richiedente l’eventuale decisione di rifiuto con l’indicazione dei rimedi giuridici.
 
-###### Art. 14[^28] Contenuto del documento d’identità
+###### Art. 14[^36] Contenuto del documento d’identità
 
-<sup>1</sup> Sono considerati dati secondo l’articolo 2 capoverso 1 lettere a–f LDI i dati registrati in Infostar, nel registro delle famiglie o eccezionalmente in ISA (cfr. art. 10 cpv. 1 e 2). La persona richiedente può tuttavia domandare l’iscrizione del proprio cognome d’affinità.
+<sup>1</sup> Sono considerati dati secondo l’articolo 2 capoverso 1 lettere a–f LDI i dati registrati in Infostar o eccezionalmente in ISA (cfr. art. 10 cpv. 1 e 2). La persona richiedente può tuttavia domandare l’iscrizione del proprio cognome d’affinità.[^37]
 
 <sup>2</sup> Nel documento d’identità può essere registrato un solo luogo d’origine. Se ha più luoghi d’origine, la persona richiedente stabilisce quale iscrivere nel documento d’identità. Soltanto quest’ultimo è registrato in ISA.
 
@@ -215,39 +219,39 @@ L’autorità di rilascio competente esamina se:
 
 <sup>6</sup> Sulla carta d’identità non sono possibili iscrizioni aggiuntive particolari di cui all’articolo 2 capoverso 4 e 5 LDI, fatta salva quella concernente il cognome d’affinità.
 
-###### Art. 14a[^29] Contenuto ulteriore del passaporto
+###### Art. 14a[^38] Contenuto ulteriore del passaporto e della carta d’identità con microchip[^39]
 
 <sup>1</sup>
 
-Sul microchip dei passaporti di cui all’articolo 2 capoverso 2 sono registrati i dati seguenti:
+Sul microchip dei passaporti di cui all’articolo 2 capoverso 2 e delle carte d’identità di cui all’articolo 2*a* lettera b sono registrati i dati seguenti:[^40]
 
-- a.[^30] i dati di cui all’articolo 2 capoverso 1 lettere a–d, f e l–m LDI;
+- a.[^41] i dati di cui all’articolo 2 capoverso 1 lettere a–d, f e l–m LDI;
 - b. una fotografia del viso; e
 - c. due impronte digitali.
 
 <sup>2</sup> Il contenuto del microchip è protetto da una firma elettronica.
 
-<sup>3</sup> È applicabile il regolamento (CE) n. 2252/2004 del Consiglio, del 13 dicembre 2004[^31], relativo alle norme sulle caratteristiche di sicurezza e sugli elementi biometrici dei passaporti e dei documenti di viaggio rilasciati dagli Stati membri.
+<sup>3</sup> Ai passaporti è applicabile il regolamento (CE) n. 2252/2004[^42].[^43]
 
-###### Art. 14b[^32]
+###### Art. 14b[^44]
 
-## Sezione 2a:[^33] Procedura di richiesta per il rilascio delle carte d’identità presso il Comune di domicilio
+## Sezione 2a:[^45] Procedura di richiesta per il rilascio delle carte d’identità senza microchip presso il Comune di domicilio[^46]
 
-###### Art. 14c[^34] Requisiti applicabili al Comune di domicilio
+###### Art. 14c[^47] Requisiti applicabili al Comune di domicilio
 
-<sup>1</sup> Il Comune di domicilio utilizza per trattare le richieste di carte d’identità l’applicazione ISA-NAVIG messa a disposizione dalla Confederazione.
+<sup>1</sup> Il Comune di domicilio utilizza per trattare le richieste di carte d’identità senza microchip l’applicazione ISA-NAVIG messa a disposizione dalla Confederazione.[^48]
 
 <sup>2</sup> Il Comune di domicilio assume i costi per l’hardware necessario e l’installazione dell’applicazione ISA-NAVIG.
 
 <sup>3</sup> Il Comune di domicilio è responsabile del trattamento dei dati. Al termine della procedura di rilascio, cancella i dati trattati al di fuori dell’applicazione ISA-NAVIG, a condizione che non siano soggetti all’obbligo di conservazione.
 
-<sup>4</sup> Il Dipartimento disciplina i requisiti applicabili ai Comuni di domicilio in materia di infrastruttura tecnica, in particolare per quanto concerne la connessione Internet, la protezione antivirus, nonché i software e gli hardware da utilizzare.
+<sup>4</sup> Il DFGP disciplina i requisiti applicabili ai Comuni di domicilio in materia di infrastruttura tecnica, in particolare per quanto concerne la connessione Internet, la protezione antivirus, nonché i software e gli hardware da utilizzare.
 
-###### Art. 14d[^35] Richiesta
+###### Art. 14d[^49] Richiesta
 
 <sup>1</sup> I Cantoni possono autorizzare i Comuni di domicilio a ricevere le richieste di rilascio di carte d’identità senza microchip.
 
-<sup>2</sup> La persona richiedente si presenta personalmente al Comune di domicilio, porta i documenti eventualmente richiesti e certifica la propria identità. Il Comune di domicilio decide se la persona richiedente deve portare una fotografia o se può farla in loco. I requisiti concernenti la fotografia sono stabiliti dal Dipartimento.
+<sup>2</sup> La persona richiedente si presenta personalmente al Comune di domicilio, porta i documenti eventualmente richiesti e certifica la propria identità. Il Comune di domicilio decide se la persona richiedente deve portare una fotografia o se può farla in loco. I requisiti concernenti la fotografia sono stabiliti dal DFGP.
 
 <sup>3</sup> Il Comune di domicilio compila la richiesta elettronica in modo completo e corretto secondo le indicazioni dei registri degli abitanti, i quali si basano sui dati contenuti nel registro dello stato civile Infostar. Esso integra inoltre la fotografia nella richiesta.
 
@@ -257,7 +261,7 @@ Sul microchip dei passaporti di cui all’articolo 2 capoverso 2 sono registrati
 
 <sup>6</sup> La richiesta è cancellata automaticamente da ISA-NAVIG un mese dopo la scadenza del termine per la segnalazione di eventuali difetti di cui all’articolo 52 capoverso 1.
 
-###### Art. 14e[^36] Controllo della richiesta e rilascio
+###### Art. 14e[^50] Controllo della richiesta e rilascio
 
 <sup>1</sup> L’autorità di rilascio competente controlla la completezza e la correttezza delle richieste, nonché la qualità della fotografia e della firma.
 
@@ -265,19 +269,19 @@ Sul microchip dei passaporti di cui all’articolo 2 capoverso 2 sono registrati
 
 <sup>3</sup> L’autorità di rilascio competente procede ai controlli di cui all’articolo 13*a*, ad eccezione del controllo della corrispondenza delle impronte digitali di cui al capoverso 1 lettera e.
 
-###### Art. 14f[^37] Applicazione per analogia
+###### Art. 14f[^51] Applicazione per analogia
 
 Sempre che la presente sezione non disponga diversamente, alla procedura di richiesta presso il Comune di domicilio si applicano per analogia le altre disposizioni della ODI.
 
-## Sezione 3: Servizi preposti all’allestimento dei documenti d’identità, appaltatori generali, prestatori di servizi e fornitori[^38]
+## Sezione 3: Servizi preposti all’allestimento dei documenti d’identità, appaltatori generali, prestatori di servizi e fornitori[^52]
 
-###### Art. 15[^39] Prova della buona reputazione
+###### Art. 15[^53] Prova della buona reputazione
 
 <sup>1</sup>
 
 Per la verifica della buona reputazione, oltre a poter disporre un controllo di sicurezza relativo alle persone, l’Ufficio federale può chiedere alle persone fisiche e giuridiche di cui all’articolo 6*a* capoversi 1 e 2 LDI, o ai rispettivi organi, di presentare in particolare i seguenti documenti:
 
-- a.[^40] l’estratto per privati del casellario giudiziale informatizzato VOSTRA;
+- a.[^54] l’estratto per privati del casellario giudiziale informatizzato VOSTRA;
 - b. l’estratto del registro di commercio;
 - c. gli estratti degli ultimi dieci anni del registro esecuzioni e fallimenti;
 - d. il curriculum vitae, compresi tutti gli impegni d’affari;
@@ -290,7 +294,7 @@ Per la verifica della buona reputazione, oltre a poter disporre un controllo di 
 
 <sup>4</sup> L’Ufficio federale può esigere che i servizi di cui all’articolo 6*a* capoverso 1 LDI verifichino periodicamente in modo autonomo la buona reputazione della persona interessata e ne diano conferma.
 
-###### Art. 16[^41] Obbligo di presentazione e di verifica
+###### Art. 16[^55] Obbligo di presentazione e di verifica
 
 <sup>1</sup>
 
@@ -303,15 +307,15 @@ L’Ufficio federale può chiedere ai servizi di cui all’articolo 6*a* capover
 - e. un piano relativo alla sicurezza che illustra in particolare come sono garantite la protezione dei dati e la sicurezza dei documenti d’identità da produrre e delle loro parti;
 - f. una descrizione delle misure adottate per acquisire, salvaguardare e sviluppare le conoscenze specialistiche e le qualifiche nel settore dei documenti d’identità.
 
-<sup>2</sup> I conti annuali vanno sottoposti a un ufficio di revisione indipendente dal profilo economico e giuridico, nell’ambito di una revisione ordinaria. Possono esercitare la funzione di ufficio di revisione le imprese di revisione che dispongono di un’abilitazione di perito revisore ai sensi dell’ordinanza del 22 agosto 2007[^42] sull’abilitazione e la sorveglianza dei revisori. Per le società con sede all’estero sono applicabili le prescrizioni equivalenti dei rispettivi Paesi.
+<sup>2</sup> I conti annuali vanno sottoposti a un ufficio di revisione indipendente dal profilo economico e giuridico, nell’ambito di una revisione ordinaria. Possono esercitare la funzione di ufficio di revisione le imprese di revisione che dispongono di un’abilitazione di perito revisore ai sensi dell’ordinanza del 22 agosto 2007[^56] sull’abilitazione e la sorveglianza dei revisori. Per le società con sede all’estero sono applicabili le prescrizioni equivalenti dei rispettivi Paesi.
 
 <sup>3</sup> I servizi di cui all’articolo 6*a* capoverso 1 LDI forniscono periodicamente le prove dell’osservanza e dell’attualità del sistema di gestione della qualità e del piano relativo alla sicurezza.
 
-###### Art. 17[^43]
+###### Art. 17[^57]
 
-###### Art. 17a[^44]
+###### Art. 17a[^58]
 
-###### Art. 18 e 19[^45]
+###### Art. 18–19[^59]
 
 ## Sezione 4: Passaporti sostitutivi
 
@@ -348,7 +352,7 @@ Chi richiede un documento d’identità sostitutivo deve presentare la denuncia 
 - a. di un ufficio di polizia svizzero, se è in Svizzera;
 - b. dell’ufficio di polizia straniero competente, se è all’estero.
 
-###### Art. 24[^46] Documenti d’identità persi e documenti d’identità ritrovati
+###### Art. 24[^60] Documenti d’identità persi e documenti d’identità ritrovati
 
 <sup>1</sup> La perdita di un documento d’identità ai sensi dell’articolo 22 comporta il suo annullamento. Il documento d’identità non è più utilizzabile.
 
@@ -358,23 +362,23 @@ Chi richiede un documento d’identità sostitutivo deve presentare la denuncia 
 
 ###### Art. 25 Principio
 
-<sup>1</sup> Il vecchio documento d’identità è consegnato all’autorità presso la quale la persona richiedente ha l’obbligo di presentarsi personalmente secondo l’articolo 12. L’autorità rende il vecchio documento inservibile prima di approvare la richiesta.[^47]
+<sup>1</sup> Il vecchio documento d’identità è consegnato all’autorità presso la quale la persona richiedente ha l’obbligo di presentarsi personalmente secondo l’articolo 12. L’autorità rende il vecchio documento inservibile prima di approvare la richiesta.[^61]
 
-<sup>2</sup> Se al momento della richiesta il vecchio documento d’identità non può essere consegnato perché ad esempio serve ancora per un viaggio o per un atto giuridico, lo scambio dei documenti deve essere effettuato tramite un’altra autorità.[^48]
+<sup>2</sup> Se al momento della richiesta il vecchio documento d’identità non può essere consegnato perché ad esempio serve ancora per un viaggio o per un atto giuridico, lo scambio dei documenti deve essere effettuato tramite un’altra autorità.[^62]
 
 <sup>3</sup> Su richiesta e se non siano da temere abusi, il documento d’identità reso inservibile può essere lasciato al titolare o, se di una persona deceduta, al parente.
 
-<sup>4</sup> L’Ufficio federale può esigere la consegna di vecchi documenti d’identità inalterati a fini di controllo e di valutazione.[^49]
+<sup>4</sup> L’Ufficio federale può esigere la consegna di vecchi documenti d’identità inalterati a fini di controllo e di valutazione.[^63]
 
-###### Art. 26 Restituzione dei passaporti provvisori
+###### Art. 26 Restituzione dei passaporti di emergenza
 
-<sup>1</sup> I passaporti provvisori vanno restituiti all’autorità di rilascio dopo il rientro in Svizzera
+<sup>1</sup> I passaporti di emergenza vanno restituiti all’autorità di rilascio dopo il rientro in Svizzera
 
-<sup>2</sup> In casi motivati un passaporto provvisorio può continuare ad essere utilizzato fino alla scadenza della validità.
+<sup>2</sup> In casi motivati un passaporto di emergenza può continuare ad essere utilizzato fino alla scadenza della validità.
 
-## Sezione 7: Consegna, controllo e trattamento[^50]
+## Sezione 7: Consegna, controllo e trattamento[^64]
 
-###### Art. 27[^51] Consegna
+###### Art. 27[^65] Consegna
 
 <sup>1</sup> Il servizio preposto all’allestimento consegna il documento d’identità direttamente all’indirizzo di consegna indicato dalla persona richiedente.
 
@@ -384,11 +388,11 @@ Chi richiede un documento d’identità sostitutivo deve presentare la denuncia 
 
 <sup>4</sup> Prima di inviarlo al titolare, il servizio preposto all’allestimento dei documenti verifica il buon funzionamento del passaporto.
 
-###### Art. 27a[^52] Controllo
+###### Art. 27a[^66] Controllo
 
 <sup>1</sup> Il destinatario controlla subito che il documento d’identità consegnatogli non contenga errori e non sia danneggiato.
 
-<sup>2</sup> Il titolare di un passaporto può verificare il suo buon funzionamento e accedere al contenuto del microchip. Le autorità di rilascio mettono a disposizione gli apparecchi di controllo necessari.[^53]
+<sup>2</sup> Il titolare di un passaporto può verificare il suo buon funzionamento e accedere al contenuto del microchip. Le autorità di rilascio mettono a disposizione gli apparecchi di controllo necessari.[^67]
 
 <sup>3</sup>
 
@@ -396,9 +400,9 @@ Il servizio preposto all’allestimento dei documenti informa il titolare:
 
 - a. dell’obbligo di controllare il documento d’identità secondo il capoverso 1;
 - b. dell’obbligo di trattare il documento d’identità con cura secondo l’articolo 27*b*; e
-- c. [^54] della possibilità di controllare il buon funzionamento del passaporto secondo il capoverso 2.
+- c. [^68] della possibilità di controllare il buon funzionamento del passaporto secondo il capoverso 2.
 
-###### Art. 27b[^55] Trattamento dei documenti d’identità
+###### Art. 27b[^69] Trattamento dei documenti d’identità
 
 I documenti d’identità devono essere trattati con cura.
 
@@ -410,7 +414,7 @@ I documenti d’identità devono essere trattati con cura.
 
 ISA serve in particolare per:
 
-- a.[^56] verificare l’identità asserita in base al documento presentato o ai dati biometrici;
+- a.[^70] verificare l’identità asserita in base al documento presentato o ai dati biometrici;
 - b. controllare documenti d’identità esistenti validi e non validi;
 - c. impedire il rilascio e la modifica illeciti di documenti d’identità;
 - d. decidere il ritiro di documenti d’identità non validi o utilizzati illecitamente;
@@ -418,8 +422,8 @@ ISA serve in particolare per:
 - f. impedire il rilascio di documenti d’identità usati per sottrarre una persona al perseguimento penale;
 - g. verificare l’autenticità dei documenti;
 - h. amministrare i documenti in bianco e i documenti campione
-- i.[^57] identificare le vittime di incidenti, di catastrofi naturali e di atti violenti nonché le persone scomparse;
-- k.[^58] registrare i risultati dei controlli dei passaporti previsti dall’articolo 27*a* capoverso 2.
+- i.[^71] identificare le vittime di incidenti, di catastrofi naturali e di atti violenti nonché le persone scomparse;
+- k.[^72] registrare i risultati dei controlli dei passaporti previsti dall’articolo 27*a* capoverso 2.
 
 ###### Art. 29 Contenuto
 
@@ -441,9 +445,9 @@ Per impedire abusi e il rilascio multiplo non autorizzato, i dati delle persone 
 
 <sup>1</sup> L’accesso a ISA da parte delle autorità coinvolte e l’estensione dei loro diritti sono disciplinati nell’allegato 1.
 
-<sup>2</sup> La consultazione dei dati in ISA per la verifica dell’identità avviene esclusivamente mediante il numero del documento d’identità da controllare. Se una persona non può presentare un documento d’identità, il Corpo delle guardie di confine e i servizi di polizia designati dalla Confederazione e dai Cantoni possono consultare i dati ISA mediante il cognome e i dati biometrici, sempre che la persona vi acconsenta. È vietata la consultazione per verificare l’identità unicamente in base al cognome o ai dati biometrici.[^59]
+<sup>2</sup> La consultazione dei dati in ISA per la verifica dell’identità avviene esclusivamente mediante il numero del documento d’identità da controllare. Se una persona non può presentare un documento d’identità, il Corpo delle guardie di confine e i servizi di polizia designati dalla Confederazione e dai Cantoni possono consultare i dati ISA mediante il cognome e i dati biometrici, sempre che la persona vi acconsenta. È vietata la consultazione per verificare l’identità unicamente in base al cognome o ai dati biometrici.[^73]
 
-<sup>3</sup> La consultazione dei dati in ISA per la verifica dell’identità di vittime di incidenti, di catastrofi naturali, di atti violenti oppure di persone scomparse, può avvenire unicamente in base al cognome e al nome.[^60]
+<sup>3</sup> La consultazione dei dati in ISA per la verifica dell’identità di vittime di incidenti, di catastrofi naturali, di atti violenti oppure di persone scomparse, può avvenire unicamente in base al cognome e al nome.[^74]
 
 ###### Art. 31 Comunicazione dei dati per scopi amministrativi
 
@@ -451,7 +455,7 @@ I dati di ISA sono periodicamente trasmessi elettronicamente alle autorità di r
 
 ###### Art. 32 Comunicazione dei dati per la registrazione delle notifiche di perdita
 
-<sup>1</sup> Gli uffici cantonali registrano le perdite dei documenti d’identità nel RIPOL.[^61]
+<sup>1</sup> Gli uffici cantonali registrano le perdite dei documenti d’identità nel RIPOL.[^75]
 
 <sup>2</sup> ISA mette a disposizione un’interfaccia affinché gli uffici cantonali possano trasferire da ISA al loro sistema cantonale i dati di cui hanno bisogno per preparare la registrazione RIPOL.
 
@@ -485,9 +489,9 @@ In singoli casi l’Ufficio federale comunica i dati personali alle autorità st
 
 <sup>2</sup> I dati relativi al blocco e al deposito del documento d’identità sono distrutti il giorno stesso in cui perviene la decisione di revoca.
 
-## Sezione 3:[^62] Sicurezza dei dati e controllo
+## Sezione 3:[^76] Sicurezza dei dati e controllo
 
-###### Art. 37a[^63] Requisiti delle autorità di rilascio
+###### Art. 37a[^77] Requisiti delle autorità di rilascio
 
 <sup>1</sup> L’autorità di rilascio competente provvede affinché il trattamento della richiesta sia effettuato da almeno due persone (principio dei quattro occhi).
 
@@ -507,7 +511,7 @@ La trasmissione dei dati è effettuata interamente in forma cifrata.
 
 <sup>1</sup> Ogni elaborazione dei dati è verbalizzata.
 
-<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^64]
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^78]
 
 ###### Art. 41 Vigilanza della Confederazione
 
@@ -521,21 +525,21 @@ La trasmissione dei dati è effettuata interamente in forma cifrata.
 
 ###### Art. 42 Diritto d’informazione e diritto di rettifica
 
-<sup>1</sup> Chiunque può domandare all’Ufficio federale nella forma prevista dall’articolo 16 dell’ordinanza del 31 agosto 2022<sup>[^65]</sup> sulla protezione dei dati se sono elaborati dati a suo riguardo.[^66]
+<sup>1</sup> Chiunque può domandare all’Ufficio federale nella forma prevista dall’articolo 16 dell’ordinanza del 31 agosto 2022<sup>[^79]</sup> sulla protezione dei dati se sono elaborati dati a suo riguardo.[^80]
 
 <sup>2</sup> L’informazione è data per scritto ed è gratuita. Comprende tutti i dati memorizzati nel sistema d’informazione sul richiedente.
 
-<sup>3</sup> Al rifiuto, alla limitazione o al differimento dell’informazione è applicabile l’articolo 26 della legge federale del 25 settembre 2020<sup>[^67]</sup> sulla protezione dei dati (LPD).[^68]
+<sup>3</sup> Al rifiuto, alla limitazione o al differimento dell’informazione è applicabile l’articolo 26 della legge federale del 25 settembre 2020<sup>[^81]</sup> sulla protezione dei dati (LPD).[^82]
 
 <sup>4</sup> Chiunque può esigere che i dati inesatti sul suo conto siano rettificati.
 
-###### Art. 43[^69] Altri diritti delle persone interessate
+###### Art. 43[^83] Altri diritti delle persone interessate
 
-Gli altri diritti delle persone interessate sono retti dall’articolo 41 LPD[^70].
+Gli altri diritti delle persone interessate sono retti dall’articolo 41 LPD[^84].
 
 ## Sezione 5: Ripartizione dei costi tra Confederazione e Cantoni
 
-###### Art. 44[^71]
+###### Art. 44[^85]
 
 <sup>1</sup> La Confederazione finanzia l’allacciamento e la gestione delle linee di trasmissione dei dati dal computer centrale a un raccordo centrale (distributore principale) del capoluogo cantonale.
 
@@ -543,13 +547,13 @@ Gli altri diritti delle persone interessate sono retti dall’articolo 41 LPD[^7
 
 <sup>3</sup> I Cantoni e le altre autorità collegate a ISA assumono i costi per la manutenzione e la sostituzione degli apparecchi acquistati per l’introduzione del passaporto 03.
 
-<sup>4</sup> La Confederazione designa gli apparecchi di registrazione e di controllo dei dati biometrici e i loro fornitori. L’acquisto di tali apparecchi avviene conformemente alla legge federale del 16 dicembre 1994[^72] sugli acquisti pubblici.
+<sup>4</sup> La Confederazione designa gli apparecchi di registrazione e di controllo dei dati biometrici e i loro fornitori. L’acquisto di tali apparecchi avviene conformemente alla legge federale del 16 dicembre 1994[^86] sugli acquisti pubblici.
 
 <sup>5</sup> I Cantoni acquistano esclusivamente gli apparecchi designati dalla Confederazione presso i fornitori designati dalla stessa. I Cantoni assumono i costi per l’acquisto, la manutenzione e la sostituzione dell’infrastruttura necessaria per rilasciare e controllare i documenti d’identità.
 
 # Capitolo 4: Emolumenti
 
-###### Art. 45[^73] Emolumenti per i documenti d’identità
+###### Art. 45[^87] Emolumenti per i documenti d’identità
 
 Chi richiede un documento d’identità versa un emolumento.
 
@@ -560,14 +564,14 @@ Chi richiede un documento d’identità versa un emolumento.
 Per le seguenti altre prestazioni sono riscossi emolumenti:
 
 - a. iscrizioni aggiuntive giusta l’articolo 2 capoverso 4 LDI;
-- b. rilascio di passaporti provvisori presso le autorità di rilascio, al di fuori delle fasce orarie normali di lavoro nonché di sabato, di domenica e in un giorno festivo legale;
-- c. rilascio di passaporti provvisori in un aeroporto.
+- b. rilascio di passaporti di emergenza presso le autorità di rilascio, al di fuori delle fasce orarie normali di lavoro nonché di sabato, di domenica e in un giorno festivo legale;
+- c. rilascio di passaporti di emergenza i in un aeroporto.
 
 <sup>2</sup>
 
 Per le seguenti altre prestazioni possono essere riscossi emolumenti:
 
-- a.[^74] ulteriori chiarimenti in relazione al rilascio di un documento d’identità ordinario o di un passaporto provvisorio secondo l’articolo 6 capoverso 4;
+- a.[^88] ulteriori chiarimenti in relazione al rilascio di un documento d’identità ordinario o di un passaporto di emergenza secondo l’articolo 6 capoverso 4;
 - b. ritiro di un documento d’identità;
 - c. restituzione di un documento d’identità ritirato;
 - d. richiesta di documenti supplementari e trasmissione di documenti.
@@ -578,7 +582,7 @@ Le tariffe figurano nell’allegato 2.
 
 ###### Art. 48 Adeguamento degli emolumenti
 
-<sup>1</sup> Dopo una fase di consolidamento il Consiglio federale verifica se gli emolumenti coprono i costi.[^75]
+<sup>1</sup> Dopo una fase di consolidamento il Consiglio federale verifica se gli emolumenti coprono i costi.[^89]
 
 <sup>2</sup> Gli emolumenti sono arrotondati ai cinque franchi superiori o inferiori.
 
@@ -612,9 +616,9 @@ Se il documento d’identità richiesto non può essere rilasciato, l’autorit�
 
 <sup>2</sup> In Svizzera il termine di consegna del documento d’identità è di dieci giorni lavorativi e all’estero di 30 giorni lavorativi dall’approvazione della richiesta da parte dell’autorità competente. La rappresentanza all’estero può fissare in singoli casi un termine di consegna più lungo.
 
-<sup>3</sup> In casi motivati, segnatamente se vi sono problemi tecnici, il Dipartimento può disporre un termine più lungo. La proroga del termine è pubblicata sul Foglio federale.
+<sup>3</sup> In casi motivati, segnatamente se vi sono problemi tecnici, il DFGP può disporre un termine più lungo. La proroga del termine è pubblicata sul Foglio federale.
 
-<sup>4</sup> Se il termine di consegna non è rispettato, la persona richiedente può reclamare entro cinque giorni. In questo caso ha diritto al rilascio gratuito di un passaporto provvisorio, se ne ha bisogno per un viaggio o per altri scopi. Se la persona richiedente non riceve il passaporto richiesto oppure se si può presumere che non lo riceverà, ha diritto al rilascio gratuito di un nuovo documento.
+<sup>4</sup> Se il termine di consegna non è rispettato, la persona richiedente può reclamare entro cinque giorni. In questo caso ha diritto al rilascio gratuito di un passaporto di emergenza, se ne ha bisogno per un viaggio o per altri scopi. Se la persona richiedente non riceve il passaporto richiesto oppure se si può presumere che non lo riceverà, ha diritto al rilascio gratuito di un nuovo documento.
 
 <sup>5</sup> Se il servizio preposto all’allestimento è responsabile degli errori nel documento d’identità o del ritardo nella consegna, l’autorità di rilascio competente gli fornisce i documenti che giustificano la stesura gratuita del documento d’identità.
 
@@ -632,7 +636,7 @@ Se il documento d’identità richiesto non può essere rilasciato, l’autorit�
 
 ###### Art. 54
 
-<sup>1</sup> Contro le decisioni delle autorità cantonali competenti può essere interposto ricorso conformemente al diritto cantonale. Le decisioni cantonali di ultima istanza sono impugnabili con ricorso dinanzi al Tribunale federale.[^76]
+<sup>1</sup> Contro le decisioni delle autorità cantonali competenti può essere interposto ricorso conformemente al diritto cantonale. Le decisioni cantonali di ultima istanza sono impugnabili con ricorso dinanzi al Tribunale federale.[^90]
 
 <sup>2</sup> L’autorità di decisione per i documenti d’identità richiesti all’estero è l’Ufficio federale.
 
@@ -653,17 +657,17 @@ I passaporti diplomatici e di servizio possono essere rilasciati:
 - e. ai membri del Consiglio federale, compreso il cancelliere della Confederazione, in carica o in pensione, nonché ai membri delle loro famiglie e ai loro accompagnatori;
 - f. ai presidenti del Consiglio nazionale e del Consiglio degli Stati e alle persone che esercitano una funzione in seno alle Camere federali e che viaggiano all’estero nell’ambito di una commissione parlamentare.
 
-<sup>2</sup> Essi possono essere consegnati all’avente diritto per una durata limitata o illimitata.[^77]
+<sup>2</sup> Essi possono essere consegnati all’avente diritto per una durata limitata o illimitata.[^91]
 
-<sup>3</sup> ...[^78]
+<sup>3</sup> …[^92]
 
-<sup>4</sup> Il DFAE disciplina i dettagli.[^79]
+<sup>4</sup> Il DFAE disciplina i dettagli.[^93]
 
-###### Art. 56[^80] Particolarità
+###### Art. 56[^94] Particolarità
 
 <sup>1</sup> Il DFAE disciplina le particolarità per i passaporti diplomatici e di servizio secondo i capitoli 1–5 della presente ordinanza.
 
-<sup>2</sup> Per il rilascio e il controllo dei documenti d’identità esso gestisce una propria autorità di rilascio.[^81]
+<sup>2</sup> Per il rilascio e il controllo dei documenti d’identità esso gestisce una propria autorità di rilascio.[^95]
 
 ###### Art. 57 Decisioni
 
@@ -671,38 +675,42 @@ Le decisioni e gli ordini di servizio del DFAE relativi al rilascio e alla conse
 
 # Capitolo 7: Disposizioni finali
 
-###### Art. 58[^82] Esecuzione
+###### Art. 58[^96] Esecuzione
 
-<sup>1</sup> Il Dipartimento esegue la presente ordinanza.
+<sup>1</sup> Il DFGP esegue la presente ordinanza.
 
 <sup>2</sup> Esso emana le istruzioni relative ai documenti d’identità necessarie all’esecuzione della presente ordinanza.
 
-<sup>3 e <sup>4</sup></sup> ... [^83]
+<sup>3 e<sup>4</sup></sup> …[^97]
 
-###### Art. 58a[^84]
+###### Art. 58a[^98]
 
 ###### Art. 59 Abrogazione del diritto previgente
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. Ordinanza del 17 luglio 1959[^85] concernente il passaporto svizzero;
-- 2. Ordinanza del 18 maggio 1994[^86] relativa alla carta d’identità svizzera.
+- 1. Ordinanza del 17 luglio 1959[^99] concernente il passaporto svizzero;
+- 2. Ordinanza del 18 maggio 1994[^100] relativa alla carta d’identità svizzera.
 
 ###### Art. 60 Modifica del diritto vigente
 
-...[^87]
+…[^101]
 
-###### Art. 61[^88]
+###### Art. 61[^102]
 
-###### Art. 61<sup>bis</sup> [^89]
+###### Art. 61<sup>bis</sup> [^103]
 
-###### Art. 61<sup>ter</sup> e 61<sup>quater</sup> [^90]
+###### Art. 61<sup>ter</sup>–61<sup>quater</sup> [^104]
 
 ###### Art. 62 Entrata in vigore
 
 <sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° ottobre 2002.
 
 <sup>2</sup> Gli articoli 59 e 60 entrano in vigore il 1° gennaio 2003.
+
+# Disposizione transitoria della modifica del 26 agosto 2026[^105]
+
+I passaporti provvisori, i passaporti diplomatici provvisori e i passaporti di servizio provvisori rilasciati prima dell’entrata in vigore della modifica del 26 agosto 2026 rimangono validi fino alla loro scadenza. Si applicano per analogia le disposizioni concernenti i passaporti di emergenza.
 
 Allegato 1
 
@@ -712,71 +720,85 @@ Allegato 1
 
 A = consultazione; E = registrazione e consultazione
 
-| Nome del campo dei dati | Confederazione |  |  |  |  |  | Cantoni |  | Terzi |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Fedpol DEI | Fedpol Pol. | DFAE A. est. rilascio | DFAE A. int. rilascio | DFAE A. int. rilascio sost. | Cgcf | Cant. A. rilascio | Cant. UFP | Uff. Pol. CID chiarimenti | Uff. Pol perdita | S. allestimento |
-| Record doc. d’id. + banca dati |  |  |  |  |  |  |  |  |  |  |  |
-| I. Dati del documento d’identità |  |  |  |  |  |  |  |  |  |  |  |
-| Cognome ufficiale secondo l’art. 2 cpv. 1 lett. a LDI o cognome d’affinità | E | A | E | E | A | A | E | E | A | A |  |
-| Nome(i), lett. b | E | A | E | E | A | A | E | E | A | A |  |
-| Sesso, lett. c | E | A | E | E | A | A | E | E | A | A |  |
-| Data di nascita, lett. d | E | A | E | E | A | A | E | E | A | A |  |
-| Luogo d’origine, lett. e | E | A | E | E | A | A | E | E | A | A |  |
-| Cittadinanza, lett. f | E | A | E | E | A | A | E | E | A | A | E |
-| Statura, lett. g | E | A | E | E | A | A | E | E | A | A |  |
-| Firma, lett. h | E | A | E | E | A | A | E | E | A | A |  |
-| Fotografia, lett. i/fotografia digitale, art. 14*a* cpv. 1 lett. b ODI | E | A | E | E | A | A | E | E | A | A | E |
-| Impronte digitali, art. 14*a* cpv. 1 lett. c ODI | E | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> |  | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> | A<sup>1</sup> |  |  |
-| Autorità di rilascio, lett. j LDI | E | A | E | E | A | A | E | E | A | A |  |
-| Data di rilascio, lett. k | E | A | E | E | A | A | E | E | A | A | E |
-| Data di scadenza della validità, lett. l | E | A | E | E | A | A | E | E | A | A | E |
-| Numero del documento, lett. m | E | A | E | E | A | A | E | E | A | A | E |
-| Tipo di documento, lett. m | E | A | E | E | A | A | E | E | A | A |  |
-| <sup>1</sup> Solo confronto, non si possono visualizzare sullo schermo e non si possono esportare i dati. |  |  |  |  |  |  |  |  |  |  |  |
-| Zona leggibile elettronicamente, art. 2 cpv. 2 LDI | E | A | E | E | A | A | E | E | A | A | E |
-| Limitazione della validità, cpv. 3 | E | A | E | E | A | A | E | E | A | A |  |
-| Registrazione su domanda del richiedente, cpv. 4 | E | A | E | E | A | A | E | E | A | A |  |
-| Rappresentanti legali dei minorenni, <br>cpv. 5 | E | A | E | E | A | A | E | E | A | A |  |
-| II. Dati supplementari nella banca dati |  |  |  |  |  |  |  |  |  |  |  |
-| Autorità richiedente, art. 11 cpv. 1 <br>lett. a LDI | E | A | E | E | A | A | E | E | A | A |  |
-| Numero della richiesta | E | A | E | E | A | A | E | E | A | A |  |
-| Data della richiesta | E | A | E | E | A | A | E | E | A | A |  |
-| Numero di pratica | E |  | E | E | A |  | E | E |  |  |  |
-| Numero di fascicolo | E |  | E | E | A |  | E | E |  |  |  |
-| Tipo di richiesta | E |  | E | E | A |  | E | E |  |  |  |
-| Motivo della richiesta | E |  | E | E | A |  | E | E |  |  |  |
-| Osservazioni sulla richiesta | E |  | E | E | A |  | E | E |  |  |  |
-| Documenti relativi alla richiesta | E |  | E | E | A |  | E | E |  |  |  |
-| Documenti di viaggio sostitutivi | E |  | E |  | A | A | A | A | A |  |  |
-| Data della registrazione | E |  | E | E | A |  | E | E |  |  |  |
-| Servizio di produzione | E |  | E | E | A |  | E | E |  |  | E |
-| Stato della produzione | E | A | E | E | A | A | E | E | A | A | E |
-| Numero dell’invio | E |  | E | E | A |  | E | A |  |  | E |
-| Codice della lingua | E | A | E | E | A | A | E | E | A | A |  |
-| Data dell’incarico | E |  | E | E | A |  | E |  |  |  | E |
-| Tipo di emolumento | E |  | E | E | A |  | E | E |  |  |  |
-| Conferma della produzione | E |  | E | E | A |  | E |  |  |  | E |
-| Data dell’invio | E |  | E | E | A |  | E |  |  |  | E |
-| Indirizzo del domicilio | E |  | E | E | A |  | E | E |  |  |  |
-| Recapito | E |  | E | E | A |  | E | E |  |  |  |
-| Indirizzo dell’invio | E |  | E | E | A |  | E | E |  |  |  |
-| Luogo di nascita, art. 11 cpv. 1 lett. b LDI | E | A | E | E | A | A | E | E | A | A |  |
-| Cognomi e nomi dei genitori, lett. d | E | A | E | E | A | A | E | E | A | A |  |
-| Numero AVS | A |  |  |  |  |  |  |  |  |  |  |
-| Data del primo e del nuovo rilascio, <br>lett. e | E | A | E | E | A | A | E | E | A | A |  |
-| Modifica dei dati contenuti nel documento | E | A | E | E | A | A | E | E | A | A |  |
-| Iscrizioni inerenti al blocco, lett. f | E |  | E | E | A |  | E | A |  |  |  |
-| Deposito di un documento | E | A | E | E | A | A | E | A | A | A |  |
-| Rifiuto | E | A | E | E | A |  | E | A |  |  |  |
-| Notifica o revoca della perdita | E |  | E | E | A |  | E | A |  | E |  |
-| Ritiro | E | A | E | E | A | A | E | A | A | A |  |
-| Misure di protezione di minorenni o interdetti, lett. g | E |  | E | E | A |  | E | A |  |  |  |
-| Firma/e del/i rappresentante/i legale/i per documenti intestati a minorenni, lett. h | E |  | E | E | A |  | E | E |  |  |  |
-| Perdita e revoca della cittadinanza, lett. i | E |  | E | E | A |  | E | A |  |  |  |
-| Particolarità dei documenti d’identità diplomatici e consolari, lett. j <br>(campo particolare) | A |  |  | E |  |  |  |  |  |  |  |
-| Stato del documento | E | A | E | E | A | A | E | A | A | A |  |
+| Nome del campo dei dati | Confederazione | Cantoni | Terzi |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | Fedpol DEI | Fedpol UIP | Fedpol Pol. | DFAE A. est. rilascio | DFAE A. int. rilascio | DFAE A. int. rilascio sost. | Cgcf | Cant. A. rilascio | Cant. UPP | Uff. Pol. CID chiarimenti | Uff. Pol perdita | S. allestimento |
+| Record doc. d’id. + banca dati |  |  |  |  |  |  |  |  |  |  |  |  |
+| I. Dati del documento d’identità |  |  |  |  |  |  |  |  |  |  |  |  |
+| Cognome ufficiale secondo l’art. 2 cpv. 1 lett. a LDI o cognome d’affinità | E | A | A | E | E | A | A | E | E | A | A |  |
+| Nome/i, lett. b | E | A | A | E | E | A | A | E | E | A | A |  |
+| Sesso, lett. c | E | A | A | E | E | A | A | E | E | A | A |  |
+| Data di nascita, lett. d | E | A | A | E | E | A | A | E | E | A | A |  |
+| Luogo d’origine, lett. e | E | A | A | E | E | A | A | E | E | A | A |  |
+| Cittadinanza, lett. f | E | A | A | E | E | A | A | E | E | A | A | E |
+| Statura, lett. g | E | A | A | E | E | A | A | E | E | A | A |  |
+| Firma, lett. h | E | A | A | E | E | A | A | E | E | A | A |  |
+| Fotografia, lett. i/fotografia digitale, art. 14*a* cpv. 1 lett. b ODI | E | A | A | E | E | A | A | E | E | A | A | E |
+| Impronte digitali, art. 14*a* cpv. 1 lett. c ODI | E |  | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> |  | A<sup>1</sup> | E<sup>1</sup> | E<sup>1</sup> | A<sup>1</sup> |  |  |
+| Autorità di rilascio, lett. j LDI | E | A | A | E | E | A | A | E | E | A | A |  |
+| Data di rilascio, lett. k | E | A | A | E | E | A | A | E | E | A | A | E |
+| Data di scadenza della validità, lett. l | E | A | A | E | E | A | A | E | E | A | A | E |
+| Numero del documento, lett. m | E | A | A | E | E | A | A | E | E | A | A | E |
+| Tipo di documento, lett. m | E | A | A | E | E | A | A | E | E | A | A |  |
+| <sup>1</sup> Solo confronto, non si possono visualizzare sullo schermo e non si possono esportare i dati. |  |  |  |  |  |  |  |  |  |  |  |  |
+| Zona leggibile elettronicamente, art. 2 cpv. 2 LDI | E | A | A | E | E | A | A | E | E | A | A | E |
+| Limitazione della validità, cpv. 3 | E |  | A | E | E | A | A | E | E | A | A |  |
+| Registrazione su domanda del richiedente, cpv. 4 | E |  | A | E | E | A | A | E | E | A | A |  |
+| Rappresentanti legali dei minorenni, <br>cpv. 5 | E | A | A | E | E | A | A | E | E | A | A |  |
+| II. Dati supplementari nella banca dati |  |  |  |  |  |  |  |  |  |  |  |  |
+| Autorità richiedente, art. 11 cpv. 1 <br>lett. a LDI | E |  | A | E | E | A | A | E | E | A | A |  |
+| Numero della richiesta | E |  | A | E | E | A | A | E | E | A | A |  |
+| Data della richiesta | E |  | A | E | E | A | A | E | E | A | A |  |
+| Numero di pratica | E |  |  | E | E | A |  | E | E |  |  |  |
+| Numero di fascicolo | E |  |  | E | E | A |  | E | E |  |  |  |
+| Tipo di richiesta | E |  |  | E | E | A |  | E | E |  |  |  |
+| Motivo della richiesta | E |  |  | E | E | A |  | E | E |  |  |  |
+| Osservazioni sulla richiesta | E |  |  | E | E | A |  | E | E |  |  |  |
+| Documenti relativi alla richiesta | E |  |  | E | E | A |  | E | E |  |  |  |
+| Documenti di viaggio sostitutivi | E | A |  | E |  | A | A | A | A | A |  |  |
+| Data della registrazione | E | A |  | E | E | A |  | E | E |  |  |  |
+| Servizio di produzione | E |  |  | E | E | A |  | E | E |  |  | E |
+| Stato della produzione | E |  | A | E | E | A | A | E | E | A | A | E |
+| Numero dell’invio | E |  |  | E | E | A |  | E | A |  |  | E |
+| Codice della lingua | E |  | A | E | E | A | A | E | E | A | A |  |
+| Data dell’incarico | E |  |  | E | E | A |  | E |  |  |  | E |
+| Tipo di emolumento | E |  |  | E | E | A |  | E | E |  |  |  |
+| Conferma della produzione | E |  |  | E | E | A |  | E |  |  |  | E |
+| Data dell’invio | E |  |  | E | E | A |  | E |  |  |  | E |
+| Indirizzo del domicilio | E | A |  | E | E | A |  | E | E |  |  |  |
+| Recapito | E | A |  | E | E | A |  | E | E |  |  |  |
+| Indirizzo dell’invio | E |  |  | E | E | A |  | E | E |  |  |  |
+| Luogo di nascita, art. 11 cpv. 1 lett. b LDI | E | A | A | E | E | A | A | E | E | A | A |  |
+| Cognomi e nomi dei genitori, lett. d | E | A | A | E | E | A | A | E | E | A | A |  |
+| Numero AVS | A |  |  |  |  |  |  |  |  |  |  |  |
+| Data del primo e del nuovo rilascio, <br>lett. e | E |  | A | E | E | A | A | E | E | A | A |  |
+| Modifica dei dati contenuti nel documento | E | A | A | E | E | A | A | E | E | A | A |  |
+| Iscrizioni inerenti al blocco, lett. f | E |  |  | E | E | A |  | E | A |  |  |  |
+| Deposito di un documento | E |  | A | E | E | A | A | E | A | A | A |  |
+| Rifiuto | E |  | A | E | E | A |  | E | A |  |  |  |
+| Notifica o revoca della perdita | E | A |  | E | E | A |  | E | A |  | E |  |
+| Ritiro | E |  | A | E | E | A | A | E | A | A | A |  |
+| Misure di protezione di minorenni o interdetti, lett. g | E |  |  | E | E | A |  | E | A |  |  |  |
+| Firma/e del/i rappresentante/i legale/i per documenti intestati a minorenni, lett. h | E |  |  | E | E | A |  | E | E |  |  |  |
+| Perdita e revoca della cittadinanza, lett. i | E |  |  | E | E | A |  | E | A |  |  |  |
+| Particolarità dei documenti d’identità diplomatici e consolari, lett. j <br>(campo particolare) | A | A |  |  | E |  |  |  |  |  |  |  |
+| Stato del documento | E |  | A | E | E | A | A | E | A | A | A |  |
 
-Abbreviazioni:Fedpol DEI: Ufficio federale di polizia, settore Documenti d’identità<br>(servizio competente della Confederazione, art. 12 cpv. 1 lett. a LDI)Fedpol Pol: Ufficio federale di polizia come servizio di polizia competente della Confederazione (art. 12 cpv. 2 lett. d e f nonché cpv. 3 LDI)DFAE A. est. rilascio: Autorità di rilascio esterne del DFAE per i documenti d’identità, i passaporti provvisori e i passaporti biometrici (art. 12 cpv. 1 lett. b LDI) = rappresentanze estereDFAE A. int. rilascio: Autorità di rilascio interne del DFAE per passaporti diplomatici biometrici, passaporti di servizio biometrici e passaporti provvisori (art. 12 cpv. 1 lett. b LDI)DFAE A. int. rilascio sost.: Autorità di rilascio interna del DFAE per documenti di viaggio sostitutiviCgcf: Corpo delle guardie di confine (art. 12 cpv. 2 lett. c LDI)Cant. A. rilascio: Autorità cantonale di rilascio (art. 12 cpv. 1 lett. b LDI)Cant. UPP: Autorità cantonale di rilascio per passaporti provvisori<br>(art. 12 cpv. 1 lett. b LDI)Uff. pol. CID chiarimenti: Uffici di polizia designati dai Cantoni per la verifica dell’identità (art. 12 cpv. 2 lett. d LDI)Uff. pol. perdita: Uffici di polizia designati dai Cantoni per la registrazione delle comunicazioni concernenti la perdita (art. 12 cpv. 2 lett. e LDI)S. allestimento: Servizio preposto all’allestimento dei documenti d’identità ordinari (art. 12 cpv. 1 lett. c LDI)
+Abbreviazioni
+
+| fedpol DEI: | Ufficio federale di polizia, settore Documenti d’identità (art. 12 cpv. 1 lett. a LDI) |
+|---|---|
+| fedpol UIP: | Ufficio federale di polizia, unità nazionale incaricata del trattamento dei dati dei passeggeri aerei (Unità d’informazione sui passeggeri, UIP), art. 12 cpv. 2 lett. a LDI |
+| fedpol Pol: | Ufficio federale di polizia come servizio di polizia competente della Confederazione (art. 12 cpv. 2 lett. d e f nonché cpv. 3 LDI) |
+| DFAE A. est. rilascio: | Autorità di rilascio esterne del DFAE per i documenti d’identità, i passaporti provvisori e i passaporti biometrici (art. 12 cpv. 1 lett. b LDI) = rappresentanze estere |
+| DFAE A. int. rilascio: | Autorità di rilascio interne del DFAE per passaporti diplomatici biometrici, passaporti di servizio biometrici e passaporti provvisori (art. 12 cpv. 1 lett. b LDI) |
+| DFAE A. int. rilascio sost.: | Autorità di rilascio interna del DFAE per documenti di viaggio sostitutivi |
+| Cgcf: | Corpo delle guardie di confine (art. 12 cpv. 2 lett. c LDI) |
+| Cant. A. rilascio: | Autorità cantonale di rilascio (art. 12 cpv. 1 lett. b LDI) |
+| Cant. UPP: | Autorità cantonale di rilascio per passaporti provvisori (art. 12 cpv. 1 lett. b LDI) |
+| Uff. pol. CID chiarimenti: | Uffici di polizia designati dai Cantoni per la verifica dell’identità (art. 12 cpv. 2 lett. d LDI) |
+| Uff. pol. perdita: | Uffici di polizia designati dai Cantoni per la registrazione delle comunicazioni concernenti la perdita (art. 12 cpv. 2 lett. e LDI) |
+| S. allestimento: | Servizio preposto all’allestimento dei documenti d’identità ordinari (art. 12 cpv. 1 lett. c LDI) |
 
 Allegato 2
 
@@ -784,11 +806,14 @@ Allegato 2
 
 # Emolumenti per i documenti d’identità (art. 45)
 
-|  | CID<br><br>Fr. | Passaporto<br><br>Fr. | Passaporto + CID<br>assieme<br>Fr. | Passaporto provvisorio<br>Fr. |  |
-|---|---|---|---|---|---|
-| Bambini* | 30.– | 60.– | 68.– | 100.– |  |
-| Adulti* | 65.– | 140.– | 148.– | 100.– |  |
-| * Passaporto: bambini = persone che non hanno ancora compiuto 18 anni; adulti = persone che hanno compiuto 18 anni.. |  |  |  |  |  |
+| Documento d’identità | Bambini<br>Persone che non hanno ancora <br>compiuto 18 anni Fr. | Adulti<br>Persone che hanno <br>compiuto 18 anni Fr. |
+|---|---|---|
+| CID senza microchip | 30.— | 65.— |
+| CID con microchip | 30.— | 65.— |
+| Passaporto | 60.— | 140.— |
+| Passaporto + CID senza microchip | 68.— | 148.— |
+| Passaporto + CID con microchip | 68.— | 148.— |
+| Passaporto di emergenza | 100.— | 100.— |
 
 # Emolumenti per altre prestazioni (art. 46)
 
@@ -796,12 +821,12 @@ Allegato 2
 |---|---|
 | Supplementi obbligatori (giusta il capoverso 1): |  |
 | a. registrazioni successive presso un’autorità di rilascio; | 20.– |
-| b. rilascio di un passaporto provvisorio: |  |
+| b. rilascio di un passaporto di emergenza: |  |
 | – al di fuori degli orari d’ufficio ordinari, | 25.– |
 | – il sabato, la domenica e nei giorni festivi legali; | 50.– |
-| c. rilascio di un passaporto provvisorio in un aeroporto. | 50.– |
+| c. rilascio di un passaporto di emergenza in un aeroporto. | 50.– |
 | Supplementi facoltativi (giusta il capoverso 2): |  |
-| a. per particolari verifiche in relazione al rilascio di un documento d’identità ordinario o di un passaporto provvisorio: |  |
+| a. per particolari verifiche in relazione al rilascio di un documento d’identità ordinario o di un passaporto di emergenza: |  |
 | – tempo di lavoro/tariffa oraria; | 80.– |
 | b. ritiro di un documento; | 40.– |
 | c. restituzione di un documento; | 40.– |
@@ -815,107 +840,128 @@ Allegato 3
 
 # Ripartizione degli emolumenti tra Confederazione e Cantoni
 
-| Documenti d’identità | Confederazione |  | Cantoni o rappresentanze svizzere<br>all’estero |
+| Documento d’identità | Quota dell’autorità di rilascio | Quota della Confederazione |  |
 |---|---|---|---|
-|  | Quota per <br>la produzione<br><br>Fr. | Quota della<br>Confederazione<br>in senso stretto<br>Fr. | Fr. |
-| CID |  |  |  |
-| Bambini | 3.80 | 2.40 | 23.80 |
-| Adulti | 8.25 | 5.15 | 51.60 |
+|  | (Cantoni o <br>rappresentanze svizzere all’estero) Fr. | Quota del servizio preposto all’allestimento <br>dei documenti d’identità Fr. | Quota di fedpol<br><br> Fr. |
+| CID senza microchip |  |  |  |
+| Bambini | 23.80 | 5.— | 1.20 |
+| Adulti | 51.60 | 11.— | 2.40 |
+| CID con microchip |  |  |  |
+| Bambini | 23.80 | 5.— | 1.20 |
+| Adulti | 51.60 | 11.— | 2.40 |
 | Passaporto |  |  |  |
-| Bambini | 17.70 | 11.10 | 31.20 |
-| Adulti | 45.90 | 24.20 | 69.90 |
-| Passaporto + CID assieme |  |  |  |
-| Bambini | 25.70 | 11.10 | 31.20 |
-| Adulti | 53.90 | 24.20 | 69.90 |
-| Passaporto provvisorio | 30.— | 0.— | 70.— |
+| Bambini | 31.20 | 20.— | 8.80 |
+| Adulti | 69.90 | 49.— | 21.10 |
+| Passaporto + CID senza microchip |  |  |  |
+| Bambini | 31.20 | 28.— | 8.80 |
+| Adulti | 69.90 | 57.— | 21.10 |
+| Passaporto + CID con microchip |  |  |  |
+| Bambini | 31.20 | 28.— | 8.80 |
+| Adulti | 69.90 | 57.— | 21.10 |
+| Passaporto di emergenza | 70.— | 30.— | 0.— |
 
 [^1]: RS 143.1
-[^2]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^3]: Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611). Abrogato dal n. I dell’O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
-[^4]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^5]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^6]: Abrogata dal n. I dell’O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
-[^7]: Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611). Abrogato dal n. I dell’O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
-[^8]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^9]: Introdotto dal n. I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 455).
-[^10]: Regolamento (CE) n. 2252/2004 del Consiglio, del 13 dicembre 2004, relativo alle norme sulle caratteristiche di sicurezza e sugli elementi biometrici dei passaporti e dei documenti di viaggio rilasciati dagli Stati membri, GU L 385 del 29.12.2004, pag. 1; modificato dal regolamento (CE) n. 444/2009, GU L 142 del 6.6.2009, pag. 1.
-[^11]: Nuovo testo giusta il n. II dell’O del 1° lug. 2020, in vigore dal 1° ago. 2020 (RU 2020 2841).
-[^12]: Introdotto dal n. II dell’O del 1° lug. 2020, in vigore dal 1° ago. 2020 (RU 2020 2841).
-[^13]: RS 172.010
-[^14]: Cfr. nota a piè di pagina relativa all’art. 5a
-[^15]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^16]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^17]: Nuovo testo giusta l’art. 76 n. 1 dell’O del 7 ott. 2015 sugli Svizzeri all’estero, in vigore dal 1° nov. 2015 (RU 2015 3879).
-[^18]: Nuovo testo giusta l’art. 76 n. 1 dell’O del 7 ott. 2015 sugli Svizzeri all’estero, in vigore dal 1° nov. 2015 (RU 2015 3879).
-[^19]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^20]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^21]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^22]: Nuova espr. giusta l’all. n. II 4 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^23]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^24]: Nuovo testo giusta l’art. 76 n. 1 dell’O del 7 ott. 2015 concernente persone e istituzioni svizzere all’estero, in vigore dal 1° nov. 2015 (RU 2015 3879).
-[^25]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^26]: Introdotto dal n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^27]: Nuova espr. giusta il n. I dell’O del 29 gen. 2014, con effetto dal 1° mar. 2014 (RU 2014 455). Di detta mod. é tenuto conto in tutto il presente testo.
-[^28]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^29]: Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611). Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^30]: Nuovo testo giusta il n. I dell’O del 1° feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 779).
-[^31]: GU L 385 del 29.12.2004, pag. 1. R. modificato in ultimo dal R (CE) n. 444/2009, GU L 142 del 6.6.2009, pag. 1.
-[^32]: Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611). Abrogato dal n. I dell’O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
-[^33]: Introdotta dal n. I dell’O del 1° feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 779).
-[^34]: Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 455).
-[^35]: Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 455).
-[^36]: Introdotto dal n. I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 455).
-[^37]: Introdotto dal n. I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 455).
-[^38]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^39]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^40]: Nuovo testo giusta l’all. 10 n. II 3 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
-[^41]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-[^42]: RS 221.302.3
-[^43]: Abrogato dal n. I dell’O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
-[^44]: Introdotto dal n. I dell’O del 17 mar. 1006 (RU 2006 2611). Abrogato dal n. I dell’O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
-[^45]: Abrogati dal n. I dell’O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
-[^46]: Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-[^47]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^48]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^49]: Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-[^50]: Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-[^51]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^52]: Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-[^53]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^54]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^55]: Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-[^56]: Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-[^57]: Introdotta dal n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^58]: Introdotta dal n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^59]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^60]: Introdotto dal n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^61]: Nuovo testo giusta il n. I 7 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
-[^62]: Originaria Sez. avanti art. 38.
-[^63]: Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-[^64]: Nuovo testo giusta l’all. 2 n. II 9 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^65]: RS 235.11
-[^66]: Nuovo testo giusta l’all. 2 n. II 9 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^67]: RS 235.1
-[^68]: Nuovo testo giusta l’all. 2 n. II 9 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^69]: Nuovo testo giusta l’all. 2 n. II 9 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^70]: RS 235.1
-[^71]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^72]: [RU 1996 508; 1997 2465 all. n. 3; 2006 2197 all. n. 11; 2007 5635 art. 25 n. 1; 2011 5659 all. n. 1, 6515 art. 26 n. 1; 2012 3655 n. I 2; 2015 773; 2017 777 n. II 1, 7563 all. n. II 1; 2019 4101 art. 1. RU 2020 641 all. 7 n. I]. Vedi ora la LF del 21 giugno 2019 (RS 172.056.1).
-[^73]: Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-[^74]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^75]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^76]: Nuovo testo giusta il n. IV 1 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
-[^77]: Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-[^78]: Abrogato dal n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^79]: Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-[^80]: Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-[^81]: Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^82]: Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-[^83]: Abrogati dal n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^84]: Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611). Abrogato dal n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-[^85]: [RU 1959 583, 1969 81 n. II lett. C n. 1]
-[^86]: [RU 1994 1412]
-[^87]: Le mod. possono essere consultate alla RU 2002 3151.
-[^88]: Abrogato dal n. I dell’O del 2 dic. 2022, con effetto dal 1° feb. 2023 (RU 2022 781).
-[^89]: Introdotto dal n. I dell’O del 2 lug. 2003 (RU 2003 2195). Abrogato dal n. I dell’O del 2 dic. 2022, con effetto dal 1° feb. 2023 (RU 2022 781).
-[^90]: Introdotti dal n. I dell’O del 21 ott. 2009 (RU 2009 5535). Abrogati dal n. I dell’O del 1° feb. 2012, con effetto dal 1° mar. 2012 (RU 2012 779).
+[^2]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^3]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 436).
+[^4]: Introdotto dalla cifra I dell’O del 17 mar. 2006 (RU 2006 2611). Nuovo testo giusta la cifra I dell’O del 26 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 436).
+[^5]: Nuova espr. giusta la cifra I cpv. 1 dell’O del 26 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 436). Di detta mod. é tenuto conto in tutto il presente testo.
+[^6]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 436).
+[^7]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^8]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^9]: Abrogata dalla cifra I dell’O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
+[^10]: Introdotto dalla cifra I dell’O del 17 mar. 2006 (RU 2006 2611). Abrogato dalla cifra I dell’O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
+[^11]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^12]: Abrogato dalla cifra I dell’O del 26 ago. 2026, con effetto dal 1° nov. 2026 (RU 2026 436).
+[^13]: Introdotto dalla cifra I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 455).
+[^14]: Nuova espr. giusta la cifra I cpv. 2 dell’O del 26 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 436). Di detta mod. é tenuto conto in tutto il presente testo.
+[^15]: Regolamento (CE) n. 2252/2004 del Consiglio, del 13 dicembre 2004, relativo alle norme sulle caratteristiche di sicurezza e sugli elementi biometrici dei passaporti e dei documenti di viaggio rilasciati dagli Stati membri, GU L 385 del 29.12.2004, pag. 1; modificato dal regolamento (CE) n. 444/2009, GU L 142 del 6.6.2009, pag. 1.
+[^16]: Nuovo testo giusta la cifra II dell’O del 1° lug. 2020, in vigore dal 1° ago. 2020 (RU 2020 2841).
+[^17]: Introdotto dalla cifra II dell’O del 1° lug. 2020, in vigore dal 1° ago. 2020 (RU 2020 2841).
+[^18]: RS 172.010
+[^19]: Cfr. nota a piè di pagina relativa all’art. 5a.
+[^20]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^21]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^22]: Nuovo testo giusta l’art. 76 n. 1 dell’O del 7 ott. 2015 sugli Svizzeri all’estero, in vigore dal 1° nov. 2015 (RU 2015 3879).
+[^23]: Nuovo testo giusta l’art. 76 n. 1 dell’O del 7 ott. 2015 sugli Svizzeri all’estero, in vigore dal 1° nov. 2015 (RU 2015 3879).
+[^24]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^25]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^26]: Abrogato dalla cifra I dell’O del 26 ago. 2026, con effetto dal 1° nov. 2026 (RU 2026 436).
+[^27]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^28]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 436).
+[^29]: Nuova espr. giusta l’all. cifra II n. 4 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^30]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^31]: Nuovo testo giusta l’art. 76 n. 1 dell’O del 7 ott. 2015 concernente persone e istituzioni svizzere all’estero, in vigore dal 1° nov. 2015 (RU 2015 3879).
+[^32]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 436).
+[^33]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 436).
+[^34]: Introdotto dalla cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^35]: Nuova espr. giusta la cifra I dell’O del 29 gen. 2014, con effetto dal 1° mar. 2014 (RU 2014 455). Di detta mod. é tenuto conto in tutto il presente testo.
+[^36]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^37]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 436).
+[^38]: Introdotto dalla cifra I dell’O del 17 mar. 2006 (RU 2006 2611). Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^39]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 436).
+[^40]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 436).
+[^41]: Nuovo testo giusta la cifra I dell’O del 1° feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 779).
+[^42]: Regolamento (CE) n. 2252/2004 del Consiglio, del 13 dicembre 2004, relativo alle norme sulle caratteristiche di sicurezza e sugli elementi biometrici dei passaporti e dei documenti di viaggio rilasciati dagli Stati membri, GU L 385 del 29.12.2004, pag. 1; modificato da ultimo dal regolamento (CE) n. 444/2009, GU L 142 del 6.6.2009, pag. 1.
+[^43]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 436).
+[^44]: Introdotto dalla cifra I dell’O del 17 mar. 2006 (RU 2006 2611). Abrogato dalla cifra I dell’O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
+[^45]: Introdotta dalla cifra I dell’O del 1° feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 779).
+[^46]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 436).
+[^47]: Nuovo testo giusta la cifra I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 455).
+[^48]: Nuovo testo giusta la cifra I dell’O del 26 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 436).
+[^49]: Nuovo testo giusta la cifra I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 455).
+[^50]: Introdotto dalla cifra I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 455).
+[^51]: Introdotto dalla cifra I dell’O del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 455).
+[^52]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^53]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^54]: Nuovo testo giusta l’all. 10 cifra II n. 3 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^55]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+[^56]: RS 221.302.3
+[^57]: Abrogato dalla cifra I dell’O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
+[^58]: Introdotto dalla cifra I dell’O del 17 mar. 1006 (RU 2006 2611). Abrogato dalla cifra I dell’O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
+[^59]: Abrogati dalla cifra I dell’O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
+[^60]: Nuovo testo giusta la cifra I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+[^61]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^62]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^63]: Introdotto dalla cifra I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+[^64]: Nuovo testo giusta la cifra I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+[^65]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^66]: Introdotto dalla cifra I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+[^67]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^68]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^69]: Introdotto dalla cifra I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+[^70]: Nuovo testo giusta la cifra I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+[^71]: Introdotta dalla cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^72]: Introdotta dalla cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^73]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^74]: Introdotto dalla cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^75]: Nuovo testo giusta la cifra I n. 7 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+[^76]: Originaria Sez. avanti art. 38.
+[^77]: Introdotto dalla cifra I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+[^78]: Nuovo testo giusta l’all. 2 cifra II n. 9 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^79]: RS 235.11
+[^80]: Nuovo testo giusta l’all. 2 cifra II n. 9 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^81]: RS 235.1
+[^82]: Nuovo testo giusta l’all. 2 cifra II n. 9 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^83]: Nuovo testo giusta l’all. 2 cifra II n. 9 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^84]: RS 235.1
+[^85]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^86]: [RU 1996 508; 1997 2465 all. n. 3; 2006 2197 all. n. 11; 2007 5635 art. 25 n. 1; 2011 5659 all. n. 1, 6515 art. 26 n. 1; 2012 3655 cifra I n. 2; 2015 773; 2017 777 cifra II n. 1, 7563 all. cifra II n. 1; 2019 4101 art. 1. RU 2020 641 all. 7 cifra I]. Vedi ora la LF del 21 giugno 2019 (RS 172.056.1).
+[^87]: Nuovo testo giusta la cifra I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+[^88]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^89]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^90]: Nuovo testo giusta la cifra IV n. 1 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+[^91]: Nuovo testo giusta la cifra I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+[^92]: Abrogato dalla cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^93]: Introdotto dalla cifra I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+[^94]: Nuovo testo giusta la cifra I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+[^95]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^96]: Nuovo testo giusta la cifra I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+[^97]: Abrogati dalla cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^98]: Introdotto dalla cifra I dell’O del 17 mar. 2006 (RU 2006 2611). Abrogato dalla cifra I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+[^99]: [RU 1959 583, 1969 81 cifra II lett. C n. 1]
+[^100]: [RU 1994 1412]
+[^101]: Le mod. possono essere consultate alla RU 2002 3151.
+[^102]: Abrogato dalla cifra I dell’O del 2 dic. 2022, con effetto dal 1° feb. 2023 (RU 2022 781).
+[^103]: Introdotto dalla cifra I dell’O del 2 lug. 2003 (RU 2003 2195). Abrogato dalla cifra I dell’O del 2 dic. 2022, con effetto dal 1° feb. 2023 (RU 2022 781).
+[^104]: Introdotti dalla cifra I dell’O del 21 ott. 2009 (RU 2009 5535). Abrogati dalla cifra I dell’O del 1° feb. 2012, con effetto dal 1° mar. 2012 (RU 2012 779).
+[^105]: RU 2026 436
