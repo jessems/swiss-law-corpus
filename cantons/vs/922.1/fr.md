@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "fr"
-version: "2018-07-13"
-source: "https://lex.vs.ch/api/fr/texts_of_law/922.1/versions/2456/show_as_json"
+version: "2026-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/922.1/versions/3660/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19189"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la chasse et la protection des mammifères et oiseaux sauvages
 
 (Loi sur la chasse, LcChP)
 
-du 30.01.1991 (état 13.07.2018)
+du 30.01.1991 (état 01.11.2026)
 
 Le Grand Conseil du canton du Valais
 
@@ -326,6 +326,19 @@ décrète:
 
 <sup>2</sup> Les membres assermentés du service et les agents de police peuvent abattre un chien errant à la poursuite du gibier et qu'il n'est pas possible de capturer. Cette intervention doit être dictée par un motif d'intérêt public et respecter le principe de proportionnalité.
 
+###### Art. 28a \* Vidéosurveillance
+
+<sup>1</sup> Des systèmes de vidéosurveillance peuvent être mis en oeuvre sur le domaine public par le service afin d'assurer la surveillance de la faune et de la flore. Le service est responsable des systèmes de vidéosurveillance.
+
+<sup>2</sup> Les systèmes de vidéosurveillance ne collectent que des images et du son.
+
+<sup>3</sup> La communication de données personnelles issues de la vidéosurveillance à des sous-traitants peut être réalisée aux conditions de la loi sur l'information du public, la protection des données et l'archivage, sans qu'elles ne soient couvertes par le secret de fonction.
+
+<sup>4</sup> Si des données personnelles sont collectées par les systèmes de vidéosurveillance et ne peuvent pas faire l'objet d'une anonymisation immédiate, le responsable du système prend les mesures nécessaires pour limiter les atteintes aux personnes concernées et notamment:
+
+- a) les données personnelles collectées doivent être détruites ou anonymisées dans un délai de 7 jours dès qu'elles sont identifiées comme telles. La durée maximale de conservation des données est de 90 jours;
+- b) la mesure de surveillance, le service responsable et ses données de contact doivent être indiquées de manière claire et adéquate aux personnes concernées par la vidéosurveillance par une information à proximité immédiate du dispositif de captation d'image et de son.
+
 ###### Art. 29 Poursuite des infractions
 
 <sup>1</sup> Les membres assermentés du service et les agents de police ont qualité de fonctionnaires de la police judiciaire.
@@ -578,6 +591,7 @@ RCV RO/AGS 1990 f 12, 268 | d 14, 291
 | 17.11.2017 | 13.07.2018 | Art. 13 al. 1, d) | modifié | BO/Abl. 49/2017, 29/2018 |
 | 17.11.2017 | 13.07.2018 | Art. 13 al. 1, e) | introduit | BO/Abl. 49/2017, 29/2018 |
 | 17.11.2017 | 13.07.2018 | Art. 16a | introduit | BO/Abl. 49/2017, 29/2018 |
+| 08.05.2025 | 01.11.2026 | Art. 28a | introduit | RO/AGS 2026-120 |
 
 # Tableau des modifications par disposition
 
@@ -591,3 +605,4 @@ RCV RO/AGS 1990 f 12, 268 | d 14, 291
 | Art. 13 al. 1, d) | 17.11.2017 | 13.07.2018 | modifié | BO/Abl. 49/2017, 29/2018 |
 | Art. 13 al. 1, e) | 17.11.2017 | 13.07.2018 | introduit | BO/Abl. 49/2017, 29/2018 |
 | Art. 16a | 17.11.2017 | 13.07.2018 | introduit | BO/Abl. 49/2017, 29/2018 |
+| Art. 28a | 08.05.2025 | 01.11.2026 | introduit | RO/AGS 2026-120 |
