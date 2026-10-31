@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700.1"
 title: "Verordnung zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe"
 lang: "de"
-version: "2024-07-06"
-source: "https://www.lexfind.ch/tolv/241509/de"
+version: "2026-11-01"
+source: "https://www.lexfind.ch/tolv/263100/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18438"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung zum Planungs- und Baugesetz und zur
 Interkantonalen Vereinbarung über die Harmonisierung
 der Baubegriffe * (PBV)
-vom 18. September 2012 (Stand 6. Juli 2024)
+vom 18. September 2012 (Stand 1. November 2026)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -154,7 +154,8 @@ nicht beeinträchtigt wird.
 Naturschutzzonen
 1 Naturschutzzonen umfassen Gebiete, die dem integralen Schutz, der Pflege und
 dem Unterhalt seltener und gefährdeter Pflanzenarten und Tieren dienen.
-2 Bauten und Anlagen sind nur zulässig, wenn sie für Unterhalt und Pflege der Na turschutzzone nötig sind.
+2 Bauten und Anlagen sind nur zulässig, wenn sie für Unterhalt und Pflege der
+Naturschutzzone nötig sind.
 3 Eingriffe wie Düngungen, Ablagerungen sowie Deponierungen oder Entwässerungen mit dem Zweck der Trockenlegung eines Gebietes sind nicht gestattet.
 
 2.2.4. Weitere Zonen
@@ -268,6 +269,10 @@ Menschen, Tiere und erhebliche Sachwerte nicht gefährdet sind. Die Massnahmen
 richten sich nach der Gefahrenart und deren Intensität.
 2 Die Baubewilligungsbehörde stellt eine Ausfertigung der Baubewilligung der Gebäudeversicherung Thurgau zu und teilt dieser die Fertigstellung des Bauvorhabens
 mit.
+§ 21a * Zonen mit besonderen Geruchsbestimmungen
+1 Zonen mit besonderen Geruchsbestimmungen erfassen Gebiete in Bauzonen, in denen die Geruchsbestimmungen nach Ein- oder Umzonungen weiterhin der ursprünglichen Nutzung entsprechen, sodass bestehende landwirtschaftliche und gewerbliche
+Betriebe erhalten und erneuert sowie zugunsten des Tierwohls angepasst werden
+können.
 
 3. Begriffe und Messweisen
 3.1. Ergänzende Vorschriften zur Interkantonalen Vereinbarung
@@ -275,16 +280,7 @@ mit.
 § 22
 Kleinbauten, Anbauten
 1 Klein- und Anbauten dürfen das Mass von 40 m² Gebäudefläche und die traufseitige Fassadenhöhe von 3.50 m nicht überschreiten.
-§ 23
-Unterniveaubauten
-1 Unterniveaubauten dürfen mit Ausnahme der Erschliessung das massgebende Terrain und bei Abgrabungen das tiefer gelegte Terrain, gemessen in der Fassadenflucht
-zwischen massgebendem Terrain und der darüber hinausragenden Decke der Unterniveaubaute (Mass f gemäss Figur 2.5 Anhang 2 IVHB), um nicht mehr als 1.00 m
-überschreiten.
-§ 24
-Vorspringende und unbedeutend rückspringende Gebäudeteile
-1 Vorspringende Gebäudeteile dürfen wie folgt über den dazugehörigen Fassadenabschnitt hinausragen: *
-1. * ausserhalb des Grenzabstandes auf der ganzen Länge um maximal 3.00 m
-2. * innerhalb des Grenzabstandes auf 1/3 der Länge um maximal 1.50 m
+
 1)
 
 RB 700.2
@@ -295,10 +291,18 @@ RB 700.2
 
 PBV
 
-Unbedeutend rückspringende Gebäudeteile dürfen höchstens eine Tiefe von 1.00 m
+§ 23
+Unterniveaubauten
+1 Unterniveaubauten dürfen mit Ausnahme der Erschliessung das massgebende Terrain und bei Abgrabungen das tiefer gelegte Terrain, gemessen in der Fassadenflucht
+zwischen massgebendem Terrain und der darüber hinausragenden Decke der Unterniveaubaute (Mass f gemäss Figur 2.5 Anhang 2 IVHB), um nicht mehr als 1.00 m
+überschreiten.
+§ 24
+Vorspringende und unbedeutend rückspringende Gebäudeteile
+1 Vorspringende Gebäudeteile dürfen wie folgt über den dazugehörigen Fassadenabschnitt hinausragen: *
+1. * ausserhalb des Grenzabstandes auf der ganzen Länge um maximal 3.00 m
+2. * innerhalb des Grenzabstandes auf 1/3 der Länge um maximal 1.50 m
+2 Unbedeutend rückspringende Gebäudeteile dürfen höchstens eine Tiefe von 1.00 m
 und eine maximale Breite von 1.00 m aufweisen.
-2
-
 § 25
 Gebäudelänge, Gebäudebreite
 1 Bei der Ermittlung der Gebäudelänge und der Gebäudebreite sind Anbauten nicht
@@ -317,6 +321,13 @@ Gesamt- oder Fassadenhöhe die Isolation bei der Dachkonstruktion bis zu einer S
 § 27
 Untergeschosse
 1 Untergeschosse dürfen im Mittel aller Fassaden (Mass b gemäss Figur 6.2 Anhang 2 IVHB) höchstens 0.80 m über die Fassadenlinie hinausragen.
+
+8
+
+PBV
+
+700.1
+
 § 28
 Dachgeschosse
 1 Dachgeschosse gemäss Anhang 1 und Anhang 2 IVHB dürfen die kleine Kniestockhöhe von 1.00 m und die grosse Kniestockhöhe von 4.00 m nicht überschreiten.
@@ -326,13 +337,6 @@ Attikageschosse
 1 Attikageschosse müssen bei einer der Längsfassaden um mindestens das Mass ihrer
 Höhe oder auf einer der Stirnseiten um mindestens 1/3 der Längsfassade von der
 Fassadenflucht zurückversetzt sein. *
-
-8
-
-PBV
-
-700.1
-
 § 30
 Gebäudeabstand
 1 Die Gemeinden legen im Baureglement das Mass des Gebäudeabstandes fest.
@@ -342,8 +346,8 @@ gewahrt, sofern die Brandschutzrichtlinien der Vereinigung kantonaler Feuerversi
 Abstände, Ausnahmen
 1 Bestehende Bauten und Anlagen dürfen nach aussen nachisoliert werden, auch
 wenn dadurch der vorgeschriebene Grenz- oder Gebäudeabstand unterschritten wird.
-1bis Luft/Wasser-Wärmepumpen dürfen den vorgeschriebenen Grenzabstand bis zu
-einem Abstand von 1.50 m unterschreiten. *
+1bis Luft/Wasser- und Luft/Luft-Wärmepumpen (inklusive Klimageräte) dürfen den
+vorgeschriebenen Grenzabstand bis zu einem Abstand von 1.50 m unterschreiten. *
 2 … *
 3 Dachvorsprünge dürfen den vorgeschriebenen Grenzabstand auf der ganzen Fassadenlänge maximal 1.00 m unterschreiten.
 4 Die Messweise der Abstände für Gebäude gemäss Ziff. 7.1 bis Ziff. 7.4 Anhang 1
@@ -356,6 +360,12 @@ unter 1.50 m liegt, nicht angerechnet werden.
 Baumassenziffer
 1 Bei der Berechnung der Baumassenziffer werden die Volumen offener Gebäudeteile, die weniger als zur Hälfte durch Abschlüsse im Sinne von Ziff. 8.3 Anhang 1 IVHB umgrenzt sind, nicht angerechnet.
 
+9
+
+700.1
+
+PBV
+
 3.2. Übrige Begriffe und Messweisen
 § 34
 Privilegierte Parkierungsanlagen *
@@ -365,13 +375,6 @@ festgelegte Nutzungsziffer geltend gemacht werden. *
 2 Ist als Nutzungsziffer die Geschossflächenziffer festgelegt, kann für unterirdische
 Parkierungsanlagen zusätzlich die Differenz zwischen der zulässigen Geschossflächenziffer für das Bauwerk samt Parkierungsanlage und der Geschossflächenziffer
 des Bauwerks ohne Parkierungsanlage als Nutzungsbonus geltend gemacht werden. *
-
-9
-
-700.1
-
-PBV
-
 § 35
 Zuschlag für energieeffizientes Bauen
 1 Für energieeffizientes Bauen werden auf die im Baureglement oder in Sondernutzungsplänen festgelegten Nutzungsziffern folgende Zuschläge gewährt:
@@ -396,23 +399,21 @@ Erschliessung und einer hohen Siedlungsqualität zusammengefügt.
 Zusammenbau
 1 Bei halboffener und geschlossener Bauweise ist jeder Eigentümer berechtigt, eine
 Scheidmauer so zu erstellen, dass Mauermitte und Grenze zusammenfallen.
-2 Die Mauer ist als Brandmauer auszugestalten und hat den Anforderungen über den
+
+10
+
+PBV
+
+700.1
+
+Die Mauer ist als Brandmauer auszugestalten und hat den Anforderungen über den
 Schallschutz nach Art. 32 der Lärmschutz-Verordnung (LSV)1) zu genügen.
 3 Der Miteigentümer einer gemeinsamen Mauer ist berechtigt, diese in ihrer ganzen
 Stärke zu unterfangen oder zu erhöhen, sofern dies für die Baute des Nachbarn ohne
 Gefahr oder Schaden möglich ist
 4 Über die Art der Benutzung der Scheidmauer und den Einkauf entscheidet im
 Streitfall die zuständige Gemeindebehörde.
-
-1)
-
-10
-
-SR 814.41
-
-PBV
-
-700.1
+2
 
 § 38
 Höhere Häuser, Hochhäuser
@@ -437,6 +438,17 @@ Anschluss an öffentliche Verkehrsmittel
 1 Verkehrsintensive Einrichtungen gemäss § 73 des Gesetzes sind gut erreichbar,
 wenn während deren Öffnungszeiten eine mindestens halbstündlich bediente Haltestelle eines öffentlichen Verkehrsmittels nicht mehr als 500 m Wegstrecke entfernt
 liegt.
+
+1)
+
+SR 814.41
+
+11
+
+700.1
+
+PBV
+
 § 41
 Hindernisfreies Bauen
 1 Die Norm SN 521 500, Ausgabe 2009, des Schweizerischen Ingenieur- und Architektenvereins (SIA) betreffend hindernisfreie Bauten ist für öffentlich zugängliche
@@ -446,13 +458,6 @@ als 50 Arbeitsplätzen verbindlich.
 Gesundheit
 1 Wohnbauten sind mit den erforderlichen Nebenräumen, sanitären Einrichtungen
 und der notwendigen natürlichen Belichtung zu versehen.
-
-11
-
-700.1
-
-PBV
-
 § 43
 Waldabstand1)
 1 Der Waldabstand und der Abstand gegenüber Ufergehölzen werden ab der nach § 2
@@ -475,13 +480,6 @@ Fliessgewässern beträgt mindestens 5 m ab Oberkante der Böschung oder Eindolu
 6 Über Zustimmungen zur Unterschreitung der Abstände nach § 76 PBG entscheidet
 das Amt für Umwelt.
 
-4. Mehrwertabgabe
-§ 44a * Höhe, Bemessung
-1 Der nach § 64 Abs. 2 PBG berechnete Bodenmehrwert reduziert sich um den Betrag, der innert zwei Jahren seit der rechtskräftigen Zuweisung zu Bauzonen gemäss
-§ 63 PBG zur Beschaffung einer landwirtschaftlichen Ersatzbaute zur Selbstbewirtschaftung verwendet wird.
-2 Eine rechtskräftig festgesetzte Mehrwertabgabe wird bei der Beschaffung einer
-landwirtschaftlichen Ersatzbaute nach Abs. 1 auf Gesuch hin revidiert. Das Revisionsbegehren ist innert 90 Tagen seit der Beschaffung der Steuerverwaltung einzureichen. Als Beschaffung gilt die Fertigstellung der landwirtschaftlichen Ersatzbaute
-oder der Grundbucheintrag für deren Erwerb.
 1)
 2)
 3)
@@ -496,11 +494,16 @@ PBV
 
 700.1
 
-Für die Bemessung des Bodenmehrwerts nach § 64 Abs. 2 PBG wird der Verkehrswert nach der Zuweisung zur Bauzone auch für Grundstücke, die dem Bundesgesetz
+4. Mehrwertabgabe
+§ 44a * Höhe, Bemessung
+1 Der nach § 64 Abs. 2 PBG berechnete Bodenmehrwert reduziert sich um den Betrag, der innert zwei Jahren seit der rechtskräftigen Zuweisung zu Bauzonen gemäss
+§ 63 PBG zur Beschaffung einer landwirtschaftlichen Ersatzbaute zur Selbstbewirtschaftung verwendet wird.
+2 Eine rechtskräftig festgesetzte Mehrwertabgabe wird bei der Beschaffung einer
+landwirtschaftlichen Ersatzbaute nach Abs. 1 auf Gesuch hin revidiert. Das Revisionsbegehren ist innert 90 Tagen seit der Beschaffung der Steuerverwaltung einzureichen. Als Beschaffung gilt die Fertigstellung der landwirtschaftlichen Ersatzbaute
+oder der Grundbucheintrag für deren Erwerb.
+3 Für die Bemessung des Bodenmehrwerts nach § 64 Abs. 2 PBG wird der Verkehrswert nach der Zuweisung zur Bauzone auch für Grundstücke, die dem Bundesgesetz
 über das bäuerliche Bodenrecht1) unterliegen, nach den Bestimmungen für nichtlandwirtschaftliche Grundstücke gemäss § 12 bis § 19 der Schätzungsverordnung2)
 bestimmt. *
-3
-
 § 45
 Verwendung
 1 Raumplanerische Massnahmen, an welche Beiträge aus den Mitteln der Spezialfinanzierungsfonds gemäss § 66 PBG geleistet werden können, sind insbesondere:
@@ -508,8 +511,7 @@ Verwendung
 Zuweisung von Boden im Baugebiet zu Nichtbaugebiet
 2.
 Sanierungen von Industriebrachen
-3.
-der Rückbau von Altbauten in der Landwirtschaftszone
+3. * der Abbruch von Bauten und Anlagen, die ausserhalb der Bauzone liegen
 4.
 Gewässerrenaturierungen und ökologische Aufwertungsmassnahmen
 5.
@@ -525,20 +527,6 @@ Spezialplanungen wie Entwicklungsschwerpunkte
 Erschliessungsanlagen sind nicht zulässig.
 § 45a * Freibetrag
 1 Von der Erhebung der Mehrwertabgabe nach § 64 Abs. 1 PBG wird abgesehen, soweit der Abgabebetrag Fr. 100 nicht übersteigt.
-§ 46
-Kantonaler Spezialfinanzierungsfonds
-1 Über die Entnahmen aus dem kantonalen Spezialfinanzierungsfonds entscheidet im
-Rahmen der verfügbaren Mittel:
-1.
-das Departement bis zu einem Betrag von Fr. 100'000
-2.
-der Regierungsrat über höhere Entnahmen
-§ 47
-Mitteilung
-1 Die Gemeindebehörde teilt der Steuerverwaltung den Zeitpunkt der Rechtskraft der
-Zuweisung gemäss § 63 PBG und den Zeitpunkt der Fälligkeit nach § 65 Abs. 2
-PBG möglichst frühzeitig, spätestens innert 14 Tagen seit Kenntnis schriftlich mit.
-
 1)
 2)
 
@@ -551,6 +539,21 @@ RB 640.12
 
 PBV
 
+§ 46
+Kantonaler Spezialfinanzierungsfonds
+1 Über die Entnahmen aus dem kantonalen Spezialfinanzierungsfonds entscheidet im
+Rahmen der verfügbaren Mittel:
+1.
+das Departement bis zu einem Betrag von Fr. 100'000
+2.
+der Regierungsrat über höhere Entnahmen
+2 Beim Ausrichten der Abbruchprämie nach Art. 5a RPG entscheidet das Amt für
+Raumentwicklung über Entnahmen nach § 55h PBV. In den übrigen Fällen entscheidet das Departement für Bau und Umwelt. *
+§ 47
+Mitteilung
+1 Die Gemeindebehörde teilt der Steuerverwaltung den Zeitpunkt der Rechtskraft der
+Zuweisung gemäss § 63 PBG und den Zeitpunkt der Fälligkeit nach § 65 Abs. 2
+PBG möglichst frühzeitig, spätestens innert 14 Tagen seit Kenntnis schriftlich mit.
 § 48
 Stundung
 1 Für die Beurteilung der wirtschaftlichen Lage im Zusammenhang mit Stundungsgesuchen gemäss § 67 Abs. 1 PBG können die bei der Steuerverwaltung vorhandenen Daten beigezogen werden.
@@ -568,20 +571,15 @@ in Abzug gebracht wird.
 2 Die Steuerverwaltung veranlasst nach Abzug der Pauschalen gemäss Abs. 1 durch
 quartalsweise Abrechnung die Zuweisung der Mehrwertabgaben je hälftig an die
 Spezialfinanzierungskonten von Gemeinde und Kanton.
-§ 50a * Baubewilligungspflicht Solaranlagen
-1 Die Baubewilligungspflicht für Solaranlagen mit einer Fläche von mehr als 35 m²
-richtet sich zusätzlich nach Art. 18a Abs. 1 RPG in Verbindung mit Art. 32a und
-Art. 32b RPV.
-§ 50b * Meldepflicht bewilligungsfreier Solaranlagen
-1 Baubewilligungsfreie Solaranlagen gemäss Art. 18a Abs. 1 RPG in Verbindung
-mit Art. 32a Abs. 3 RPV mit einer Fläche von mehr als 35 m² sind unter Beilage eines Beschriebs von Art und Einpassung der Anlage 20 Tage vor Baubeginn der Baubewilligungsbehörde zu melden.
-2 In Arbeitszonen genügt eine Mitteilung über Fläche und Leistung der zur Installation vorgesehenen Anlage.
+§ 50a–50b *
 
 1)
 
 14
 
 RB 640.1
+
+…
 
 PBV
 
@@ -672,9 +670,9 @@ für energieeffizientes Bauen beantragt wird
 SR 814.318.142.1
 RB 731.11
 
-PBV
-
 700.1
+
+PBV
 
 14. Objektschutznachweis nach § 21
 3 Bei einfachen Bauvorhaben kann die Gemeindebehörde die Anforderungen an die
@@ -696,24 +694,13 @@ kantonalen Stellungnahmen oder Entscheide und übermittelt diese der Gemeindebeh
 3 Die Gemeindebehörde entscheidet über das Baugesuch und die Einsprachen nach
 Vorliegen aller erforderlichen Stellungnahmen oder Entscheide. *
 4 Sie eröffnet den Parteien den Entscheid über die Baubewilligung und die Einspracheentscheide zusammen mit den weiteren erforderlichen Entscheiden und Stellungnahmen. *
-§ 53
-Bauvorhaben ausserhalb der Bauzone
-1 Die Auflage von Gesuchen für Bauvorhaben ausserhalb der Bauzone, mit Ausnahme geringfügiger Um- oder Anbauten ohne Auswirkungen auf die Umgebung und
-die Nutzungsordnung, ist rechtzeitig im kantonalen Amtsblatt zu publizieren.
-2 … *
-3 Das Amt für Raumentwicklung entscheidet bei allen Bauvorhaben ausserhalb der
-Bauzone, ob sie zonenkonform sind oder ob eine Ausnahmebewilligung nach
-Art. 24 ff. RPG erteilt werden kann. *
+§ 53 *
+
+…
+
 § 53a * Zustimmung
 1 Das Amt für Raumentwicklung entscheidet über Zustimmungen zu Bewilligungen
 gemäss § 21 Abs. 3 PBG.
-
-17
-
-700.1
-
-PBV
-
 § 54
 Baukontrolle
 1 Der Gemeindebehörde sind folgende Vorgänge rechtzeitig zur Baukontrolle zu
@@ -724,9 +711,17 @@ der Baubeginn
 die Erstellung des Schnurgerüstes
 3.
 die Fertigstellung der Fundamente
+
+17
+
+700.1
+
+PBV
+
 4.
-die Vollendung des Rohbaues
 5.
+
+die Vollendung des Rohbaues
 die Fertigstellung der Anschlüsse an Werkleitungen und Kanalisationen vor
 dem Eindecken
 6.
@@ -741,30 +736,210 @@ Vorprüfung
 1 Als ausserordentlicher Aufwand im Sinne von § 120 PBG gelten Geschäfte, die zusätzlicher Besprechungen, Abklärungen oder Korrespondenz bedürfen oder besondere Schwierigkeiten aufweisen.
 2 Bemessung und Ansätze richten sich nach § 5 und § 9 Abs. 1 Ziff. 2 der Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden1).
 
-6. Übergangs- und Schlussbestimmungen
-§ 56
-Anwendung bisherigen Rechtes
-1 Die Begriffe und Messweisen gemäss § 4 bis § 12 und § 12a Abs. 2 der Verordnung des Regierungsrates zum Planungs- und Baugesetz vom 26. März 1996 in der
-Fassung vom 20. Mai 2008 bleiben bis zur Anpassung der kommunalen Rahmennutzungspläne und Sondernutzungspläne, längstens aber bis zum Ablauf der Frist gemäss § 122 des Planungs- und Baugesetzes vom 1. Januar 2013, anwendbar.2) *
-2 Die Gemeinden bestimmen im Baureglement das anwendbare Recht für Baugesuche, die im Zeitpunkt des Inkrafttretens des revidierten kommunalen Rechts hängig
-sind. Die Hängigkeit bestimmt sich nach dem Zeitpunkt der Einreichung des Baugesuchs. *
-
+5a. Meldeverfahren *
+§ 55a * Meldepflichtige Bauten und Anlagen
+1 Der Meldepflicht nach § 107a PBG unterliegen unter Vorbehalt von Abs. 2:
+1.
+Solaranlagen auf Dächern oder an Fassaden gemäss Art. 18a Abs. 1 RPG
+i.V.m. Art. 32a und Art. 32abis RPV. Davon ausgenommen sind Anlagen, die
+gestützt auf § 99 Abs. 1 Ziff. 7 PBG keiner Bewilligung bedürfen.
+2.
+Vollständig in Gebäuden aufgestellte Luft/Wasser- und Luft/Luft-Wärmepumpen (inklusive Klimageräte) sowie damit verbundene geringfügige bauliche
+Anpassungen.
+3.
+Aussen aufgestellte Luft/Wasser- und Luft/Luft-Wärmepumpen (inklusive
+Klimageräte), sofern sie ein Volumen von 2 m³ nicht überschreiten.
+4.
+Erdwärmesondenanlagen, sofern alle neu zu erstellenden Erdwärmesonden
+einen Grenzabstand von mindestens 2.5 m aufweisen, nicht im Bereich von
+Bau- oder Gewässerraumlinien liegen und keine kantonalen Abstandsregelungen tangieren; vorbehalten bleibt in jedem Fall die gewässerschutzrechtliche
+Bewilligung.
+5.
+Ladestationen für Elektrofahrzeuge an bestehenden Fahrzeugabstellplätzen.
+Davon
+ausgenommen
+sind
+Ladestationen,
+die
+gestützt
+auf
+§ 99 Abs. 1 Ziff. 7a PBG keiner Bewilligung bedürfen.
 1)
-2)
 
 18
 
 RB 631.1
-Die entsprechenden Bestimmungen sind abgedruckt in Anhang 2.
 
 PBV
 
 700.1
 
+Bewilligungspflichtig nach § 98 PBG sind:
+1.
+Solaranlagen gemäss Art. 18a Abs. 3 RPG.
+2.
+Vollständig in Gebäuden aufgestellte Luft/Wasser- und Luft/Luft-Wärmepumpen (inklusive Klimageräte) und Erdwärmesondenanlagen gemäss
+Abs. 1 Ziff. 2 und Ziff. 4 bei Gebäuden, die im Hinweisinventar Bauten als
+«wertvoll» oder «besonders wertvoll» klassiert und mit den Vermerken
+«rechtskräftig unter Schutz gestellt» oder «noch kein Entscheid über den
+Schutz gefällt» versehen sind.
+3.
+Aussen aufgestellte Luft/Wasser- und Luft/Luft-Wärmepumpen (inklusive
+Klimageräte) gemäss Abs. 1 Ziff. 3 in ISOS-Gebieten mit dem Erhaltungsziel
+A sowie bei Gebäuden, die im Hinweisinventar Bauten als «wertvoll» oder
+«besonders wertvoll» klassiert und mit den Vermerken «rechtskräftig unter
+Schutz gestellt» oder «noch kein Entscheid über den Schutz gefällt» versehen
+sind.
+2
+
+§ 55b * Einzureichende Unterlagen
+1 Mit der Meldung für eine Solaranlage (§ 55a Abs. 1 Ziff. 1) sind bei der Gemeinde
+folgende Unterlagen einzureichen:
+1.
+Meldeformular «Solaranlagen»
+2.
+Situationsplan im Massstab 1:1000 oder 1:500 mit rot eingetragener Anlage
+3.
+Skizze, Fotos oder Pläne der projektierten Anlage auf oder am Gebäude
+4.
+Produktebeschrieb des Herstellers und Abbildungen der zur Anwendung kommenden Module und Anlageteile
+2 In Arbeitszonen genügt eine Mitteilung über Fläche und Leistung der zur Installation vorgesehenen Solaranlage.
+3 Mit der Meldung für eine Luft/Wasser- und Luft/Luft-Wärmepumpe (inklusive
+Klimageräte) (§ 55a Abs. 1 Ziff. 2 und Ziff. 3) sind bei der Gemeinde folgende Unterlagen einzureichen:
+1.
+Meldeformular «Wärmepumpen/Klimageräte»
+2.
+Situationsplan im Massstab 1:1000 oder 1:500 mit rot eingetragener Anlage
+3.
+Lärmschutznachweis einschliesslich Situationsplan mit vermassten Abständen
+der Lärmquelle zum massgebenden Empfangspunkt
+4.
+Grundriss des Gebäudes mit Angaben zur Raumnutzung (Beurteilung der
+Eigenbeschallung)
+5.
+Technisches Datenblatt der gewählten Wärmepumpe oder des gewählten Klimagerätes
+6.
+Bei einer aussen aufgestellten Anlage Skizze, Fotos oder Pläne der projektierten Anlage
+7.
+Energienachweis Haustechnik (Eingabequittung aus EVEN)
+
+19
+
+700.1
+
+PBV
+
+Mit der Meldung für eine Erdwärmesondenanlage (§ 55a Abs. 1 Ziff. 4) sind bei
+der Gemeinde folgende Unterlagen einzureichen:
+1.
+Meldeformular «Erdwärmesondenanlagen»
+2.
+Situationsplan im Massstab 1:1000 oder 1:500 mit rot eingetragener Wärmepumpe und den Standorten der Erdwärmesonden
+3.
+Technisches Datenblatt der gewählten Wärmepumpe
+4.
+Energienachweis Haustechnik (Eingabequittung aus EVEN)
+5.
+Bewilligungsgesuch für Erdwärmesondenbohrungen
+5 Mit der Meldung für eine Ladestation für Elektrofahrzeuge (§ 55a Abs. 1 Ziff. 5)
+sind bei der Gemeinde folgende Unterlagen einzureichen:
+1.
+Meldeformular «E-Ladestationen»
+2.
+Situationsplan im Massstab 1:1000 oder 1:500 mit rot eingetragener Ladestation
+3.
+Skizze, Fotos oder Pläne der projektierten Anlage
+4.
+Produktebeschrieb des Herstellers der Ladestation
+4
+
+5b. Bauten und Anlagen ausserhalb der Bauzone *
+§ 55c *
+Verfahren
+1 Die Auflage von Gesuchen für Bauvorhaben ausserhalb der Bauzone, mit Ausnahme geringfügiger Um- oder Anbauten ohne Auswirkungen auf die Umgebung und
+die Nutzungsordnung, ist rechtzeitig im kantonalen Amtsblatt zu publizieren.
+2 Werden Erleichterungen von den Bestimmungen des Umweltschutzgesetzes
+gewährt und ist in der Publikation nicht darauf hingewiesen worden, ist die Baubewilligung auch den Anstössern zu eröffnen.
+3 Das Amt für Raumentwicklung entscheidet bei allen Bauvorhaben ausserhalb der
+Bauzone, ob sie zonenkonform sind oder ob eine Ausnahmebewilligung nach
+Art. 24 ff. RPG erteilt werden kann.
+§ 55d * Unbewilligte Nutzungen
+1 Werden ausserhalb der Bauzone unbewilligte Nutzungen festgestellt, so ordnet die
+Gemeindebehörde ein Nutzungsverbot an, sofern nicht glaubhaft gemacht wird, dass
+die Nutzung rechtmässig ist. Die Anordnung ist sofort vollstreckbar.
+2 Die zur Vollstreckung der Anordnung notwendigen vorsorglichen Massnahmen
+sind in der Regel innert 30 Tagen nach Eröffnung des Entscheids durchzusetzen.
+3 Die Gemeindebehörde fordert die Grundeigentümerin oder den Grundeigentümer
+auf, innert angemessener Frist die Baugesuchsunterlagen einzureichen.
+
+20
+
+PBV
+
+700.1
+
+§ 55e *
+
+Entscheid über nachträgliche Baugesuche und die Wiederherstellung des
+rechtmässigen Zustandes
+1 Die Gemeindebehörde entscheidet gleichzeitig über das nachträgliche Baugesuch
+und die Wiederherstellung des rechtmässigen Zustandes.
+2 Beabsichtigt die Gemeindebehörde, ausnahmsweise auf die Wiederherstellung des
+rechtmässigen Zustands zu verzichten, stellt sie Antrag beim Amt für Raumentwicklung. Dieses entscheidet über den Verzicht.
+§ 55f *
+Berichterstattung
+1 Die Gemeinden dokumentieren die Erfüllung ihrer baupolizeilichen Aufgaben ausserhalb der Bauzonen zuhanden des Kantons.
+§ 55g * Abbruchprämie
+1 Das Amt für Raumentwicklung entscheidet im Rahmen des Bewilligungsverfahrens nach § 55c Abs. 3 über den Anspruch auf eine Abbruchprämie nach Art. 5a
+RPG und deren Höhe. Die Gemeinde, in der die abzubrechende Baute oder Anlage
+liegt, ist vorgängig anzuhören.
+2 Ein Anspruch besteht nur, wenn
+1.
+die abzubrechenden Bauten und Anlagen rechtmässig bestehen,
+2.
+es sich um stabilisierungszielrelevante Bauten und Anlagen handelt
+(Art. 8d Abs. 2 RPG und Art. 25a RPV),
+3.
+die abzubrechenden Bauten und Anlagen nicht der Ausübung von Nutzungsrechten gedient haben und
+4.
+der Abbruch freiwillig und auf der Grundlage einer rechtskräftigen Baubewilligung erfolgt.
+3 Keinen Anspruch haben:
+1.
+der Kanton und die Gemeinden
+2.
+Dritte beim Abbruch von Bauten und Anlagen, die unmittelbar der öffentlichen Aufgabenerfüllung gedient haben
+4 Die Abbruchprämie nach Art. 5a RPG wird zur Hälfte aus der Spezialfinanzierung
+des Kantons getragen und zur Hälfte von derjenigen Gemeinde, in der die abzubrechende Baute oder Anlage liegt.
+§ 55h * Prämienhöhe
+1 Die Prämienhöhe bestimmt sich pauschal nach Art, Bauweise sowie Volumen und
+Flächen der abzubrechenden und zu rekultivierenden Bauten und Anlagen. Das Departement für Bau und Umwelt legt die Ansätze fest.
+
+21
+
+700.1
+
+PBV
+
+§ 55i *
+Auszahlungsgesuch
+1 Das Auszahlungsgesuch ist mit dem ausgefüllten kantonalen Formular bei der Gemeindebehörde einzureichen. Diese leitet die Unterlagen an das Generalsekretariat
+des Departementes für Bau und Umwelt weiter.
+2 Die Abbruchprämie wird erst ausbezahlt, wenn die Gemeinde auf dem kantonalen
+Formular bestätigt hat, dass die Baute oder Anlage vollständig und in Übereinstimmung mit der Baubewilligung abgebrochen wurde.
+3 Der Anspruch auf das Auszahlen der Abbruchprämie verjährt fünf Jahre nach dem
+Eintritt der Rechtskraft der Abbruchbewilligung.
+
+6. Übergangs- und Schlussbestimmungen
+§ 56
+Anwendung bisherigen Rechtes
+1 Die Begriffe und Messweisen gemäss § 4 bis § 12 und § 12a Abs. 2 der Verordnung des Regierungsrates zum Planungs- und Baugesetz vom 26. März 1996 in der
+Fassung vom 20. Mai 2008 bleiben bis zur Anpassung der kommunalen Rahmennutzungspläne und Sondernutzungspläne, längstens aber bis zum Ablauf der Frist gemäss § 122 des Planungs- und Baugesetzes vom 1. Januar 2013, anwendbar.1) *
+2 Die Gemeinden bestimmen im Baureglement das anwendbare Recht für Baugesuche, die im Zeitpunkt des Inkrafttretens des revidierten kommunalen Rechts hängig
+sind. Die Hängigkeit bestimmt sich nach dem Zeitpunkt der Einreichung des Baugesuchs. *
 § 56a * Übergangsbestimmung zur Aufhebung der Weilerzonen
 1 Für Weilerzonen gilt die Regelung des bisherigen § 6, wenn
 1.
-sie nicht in den Anwendungsbereich der Kleinsiedlungsverordnung (KSV)1)
+sie nicht in den Anwendungsbereich der Kleinsiedlungsverordnung (KSV)2)
 fallen,
 2.
 das kommunale Baureglement auf den bisherigen § 6 verweist und
@@ -780,21 +955,35 @@ vorhandenen Bausubstanz und der Freiräume.
 Neu-, An- und Umbauten sind sorgfältig in das Ortsbild einzuordnen.
 3.
 Zulässig sind Wohnbauten, mässig störende Gewerbe- und Dienstleistungsbetriebe, Mischbauten und landwirtschaftliche Betriebe.
+1)
+2)
+
+22
+
+Die entsprechenden Bestimmungen sind abgedruckt in Anhang 2.
+RB 700.3
+
+700.1
+
+PBV
+
 4.
+
 In Weilerzonen können die gemäss Ziff. 3 zulässigen Nutzungen eingeschränkt werden.
+
 § 57
 Umrechnungswerte
 1 Die Umrechnungswerte gemäss § 122 Abs. 4 PBG sind für die Nutzungsziffern im
 Anhang festgelegt.
 2 Als Umrechnungswert gemäss § 122 Abs. 4 PBG gilt für das Höhenmass der Gebäudehöhe die auf der Talseite gemessene traufseitige Fassadenhöhe.
 3 Für den Erlass von Sondernutzungsplänen gemäss § 122 Abs. 3 PBG gelten als Basis die Umrechnungswerte gemäss § 122 Abs. 4 PBG.
+§ 57a * Übergangsbestimmungen zur Abbruchprämie
+1 Bei Bauten und Anlagen, deren Abbruch vor dem Inkrafttreten dieser Änderung
+bewilligt und nach dem Inkrafttreten von Art. 5a RPG ausgeführt wurde, sind § 55g
+bis § 55i sinngemäss anwendbar.
 § 58–59 * …
 
-1)
-
-RB 700.3
-
-19
+23
 
 700.1
 
@@ -818,11 +1007,13 @@ Titel 2.2.4.1.
 § 15c
 § 15d
 Titel 2.2.4.2.
+§ 21a
 § 24 Abs. 1
 § 24 Abs. 1, 1.
 § 24 Abs. 1, 2.
 § 26 Abs. 6
 § 29 Abs. 1
+§ 31 Abs. 1bis
 § 31 Abs. 1bis
 § 31 Abs. 2
 § 31 Abs. 4
@@ -838,16 +1029,14 @@ Titel 2.2.4.2.
 § 44 Abs. 3
 § 44a
 § 44a Abs. 3
+§ 45 Abs. 1, 3.
 § 45a
+§ 46 Abs. 2
+§ 50a
 § 50a
 § 50b
-Titel 4a.
-§ 50c
-§ 50d
-§ 50e
-§ 51 Abs. 1
 
-20
+24
 
 Beschluss
 18.09.2012
@@ -866,12 +1055,14 @@ Beschluss
 04.10.2022
 04.10.2022
 04.10.2022
+20.10.2026
 22.04.2014
 22.04.2014
 22.04.2014
 14.04.2020
 22.04.2014
 06.02.2024
+27.10.2026
 22.04.2014
 22.04.2014
 22.04.2014
@@ -886,14 +1077,12 @@ Beschluss
 12.12.2017
 22.04.2014
 06.03.2018
+20.10.2026
 22.04.2014
+20.10.2026
 22.04.2014
+27.10.2026
 22.04.2014
-02.07.2024
-02.07.2024
-02.07.2024
-02.07.2024
-02.07.2024
 
 Inkrafttreten
 01.01.2013
@@ -912,12 +1101,14 @@ Inkrafttreten
 08.10.2022
 08.10.2022
 08.10.2022
+01.11.2026
 01.05.2014
 01.05.2014
 01.05.2014
 01.07.2020
 01.05.2014
 10.02.2024
+01.11.2026
 01.05.2014
 01.05.2014
 01.05.2014
@@ -932,14 +1123,12 @@ Inkrafttreten
 01.01.2018
 01.05.2014
 10.03.2018
+01.11.2026
 01.05.2014
+01.11.2026
 01.05.2014
+01.11.2026
 01.05.2014
-06.07.2024
-06.07.2024
-06.07.2024
-06.07.2024
-06.07.2024
 
 Änderung
 Erstfassung
@@ -958,12 +1147,14 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
 geändert
 geändert
 eingefügt
+geändert
 aufgehoben
 eingefügt
 Titel geändert
@@ -978,14 +1169,12 @@ geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
 
 Amtsblatt
 38/2012
@@ -1004,12 +1193,14 @@ Amtsblatt
 40/2022
 40/2022
 40/2022
+43/2026
 17/2014
 17/2014
 17/2014
 16/2020
 17/2014
 6/2024
+44/2026
 17/2014
 17/2014
 17/2014
@@ -1024,77 +1215,138 @@ Amtsblatt
 50/2017
 17/2014
 10/2018
+43/2026
 17/2014
+43/2026
 17/2014
+44/2026
 17/2014
-27/2024
-27/2024
-27/2024
-27/2024
-27/2024
 
 700.1
 
 PBV
 
 Element
+§ 50b
+Titel 4a.
+§ 50c
+§ 50d
+§ 50e
+§ 51 Abs. 1
 § 51 Abs. 1bis
 § 52 Abs. 1
 § 52 Abs. 1bis
 § 52 Abs. 2
 § 52 Abs. 3
 § 52 Abs. 4
+§ 53
 § 53 Abs. 2
 § 53 Abs. 3
 § 53a
+Titel 5a.
+§ 55a
+§ 55b
+Titel 5b.
+§ 55c
+§ 55d
+§ 55e
+§ 55f
+§ 55g
+§ 55h
+§ 55i
 § 56 Abs. 1
 § 56 Abs. 1
 § 56 Abs. 2
 § 56a
+§ 57a
 § 58
 § 59
 Anhang 1
 Anhang 2
 
 Beschluss
+27.10.2026
+02.07.2024
+02.07.2024
+02.07.2024
+02.07.2024
+02.07.2024
 02.07.2024
 16.05.2023
 16.05.2023
 16.05.2023
 16.05.2023
 16.05.2023
+20.10.2026
 16.05.2023
 16.05.2023
 22.04.2014
+27.10.2026
+27.10.2026
+27.10.2026
+20.10.2026
+20.10.2026
+20.10.2026
+20.10.2026
+20.10.2026
+20.10.2026
+20.10.2026
+20.10.2026
 22.04.2014
 22.12.2020
 06.03.2018
 04.10.2022
+20.10.2026
 04.10.2022
 04.10.2022
 22.04.2014
 22.12.2020
 
 Inkrafttreten
+01.11.2026
+06.07.2024
+06.07.2024
+06.07.2024
+06.07.2024
+06.07.2024
 06.07.2024
 27.05.2023
 27.05.2023
 27.05.2023
 27.05.2023
 27.05.2023
+01.11.2026
 27.05.2023
 27.05.2023
 01.05.2014
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
 01.05.2014
 01.01.2021
 10.03.2018
 08.10.2022
+01.11.2026
 08.10.2022
 08.10.2022
 01.05.2014
 01.01.2021
 
 Änderung
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 geändert
 eingefügt
@@ -1102,10 +1354,23 @@ geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -1114,25 +1379,44 @@ Inhalt geändert
 eingefügt
 
 Amtsblatt
+44/2026
+27/2024
+27/2024
+27/2024
+27/2024
+27/2024
 27/2024
 21/2023
 21/2023
 21/2023
 21/2023
 21/2023
+43/2026
 21/2023
 21/2023
 17/2014
+44/2026
+44/2026
+44/2026
+43/2026
+43/2026
+43/2026
+43/2026
+43/2026
+43/2026
+43/2026
+43/2026
 17/2014
 53/2020
 10/2018
 40/2022
+43/2026
 40/2022
 40/2022
 17/2014
 53/2020
 
-21
+25
 
 700.1
 
