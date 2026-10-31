@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2024-06-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/700/versions/2784/show_as_json"
+version: "2026-11-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/700/versions/3053/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17563"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Baugesetz
 
 (PBG)
 
-vom 21.12.2011 (Stand 01.06.2024)
+vom 21.12.2011 (Stand 01.11.2026)
 
 # 1. Teil: Allgemeine Bestimmungen
 
@@ -191,19 +191,70 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 <sup>3</sup> Baubewilligungen innerhalb strategischer Arbeitszonen bedürfen der Zustimmung des Kantons. Die Zustimmung wird erteilt, sofern das zu beurteilende Bauvorhaben dem Zonenzweck und den Vorgaben des kantonalen Richtplans entspricht.
 
-###### § 22 Kantonale Nutzungszonen
+##### 2.2.2.1.3. Kantonale Nutzungszonen \*
 
-<sup>1</sup> Kantonale Nutzungszonen sind Bauzonen und können ausgeschieden werden, sofern sie im kantonalen Richtplan festgesetzt und vorgemerkt sind.
+###### § 22 Voraussetzung, Inhalt, Wirkung \*
 
-<sup>2</sup> Die kantonalen Nutzungszonen legen Zweck, Lage, Grösse, Erschliessung und wo nötig die Grenz- und Gebäudeabstände sowie die Gestaltung der Gebäude und Anlagen fest.
+<sup>1</sup> Kantonale Nutzungszonen sind je nach ihrem Zweck Zonen des Bau- oder des Nichtbaugebiets und können ausgeschieden werden, sofern sie im kantonalen Richtplan festgesetzt sind. \*
 
-<sup>3</sup> Die Behörden der betroffenen Gemeinden sind vor der Planauflage anzuhören.
+<sup>2</sup> Sie enthalten alle notwendigen Festlegungen, insbesondere: \*
 
-<sup>4</sup> Die Gemeinden sorgen für die öffentliche Auflage der Nutzungspläne. Über Einsprachen entscheidet das Departement. Im Übrigen gilt § 30 sinngemäss.
+- 1. \* Zweck
+- 2. \* Lage
+- 3. \* Grösse
+- 4. \* Nutzung
+- 5. \* Etappierung
+- 6. \* Erschliessung
+- 7. \* Grenz- und Gebäudeabstände
+- 8. \* Gestaltung der Gebäude und Anlagen
+- 9. \* Überbauungs- und Nutzungsfristen
+- 10. \* Vorgaben für Gewässerkorrektionen
+- 11. \* technische und funktionale Anforderungen
+- 12. \* Folgegestaltung bei Abbau- oder Deponievorhaben
+
+<sup>3–4</sup> … \*
 
 <sup>5</sup> Für die Dauer der Rechtskraft der kantonalen Nutzungszonen sind die kommunalen Planungserlasse im betreffenden Gebiet aufgehoben.
 
 <sup>6</sup> Wer zur zonengemässen Nutzung des Gebietes berechtigt ist, kann vom Departement ermächtigt werden, die notwendigen Erschliessungsanlagen auf eigene Kosten zu erstellen und an die übergeordneten Anlagen anzuschliessen.
+
+###### § 22a \* Landumlegung, Erwerb von Rechten
+
+<sup>1</sup> Die für die Umsetzung einer kantonalen Nutzungszone benötigten Rechte können freihändig, im Landumlegungsverfahren oder nötigenfalls durch Enteignung erworben werden.
+
+<sup>2</sup> Sofern zweckmässig und erforderlich, führt das Departement auf Anordnung des Regierungsrats ein Landumlegungsverfahren durch. Dieses richtet sich sinngemäss nach § 51 ff. Ein vorgängiger Einleitungsbeschluss ist nicht erforderlich.
+
+###### § 22b \* Zustimmungserfordernis
+
+<sup>1</sup> Die Vorschriften einer kantonalen Nutzungszone können vorsehen, dass Baubewilligungen der Zustimmung des Kantons bedürfen.
+
+<sup>2</sup> Die Zustimmung wird erteilt, sofern das zu beurteilende Bauvorhaben dem Zonenzweck und den Vorgaben der kantonalen Nutzungszone entspricht.
+
+###### § 22c \* Fristen
+
+<sup>1</sup> Die Vorschriften einer kantonalen Nutzungszone können angemessene Fristen vorsehen, namentlich für die Überbauung oder die Nutzung.
+
+<sup>2</sup> Verstreicht die Frist ungenutzt, können die für die Umsetzung erforderlichen Rechte freihändig oder nötigenfalls durch Enteignung erworben werden.
+
+<sup>3</sup> Die erworbenen Rechte stellt der Kanton zu marktorientierten, mindestens aber zu kostendeckenden Preisen für die Umsetzung von zonenkonformen Vorhaben zur Verfügung.
+
+###### § 22d \* Gewässerkorrektionen
+
+<sup>1</sup> Die Vorschriften einer kantonalen Nutzungszone können vorsehen, dass der Kanton anstelle der Gemeinde Gewässerkorrektionen durchführt.
+
+<sup>2</sup> Die Kostentragung richtet sich nach § 24 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren (WBSNG)[^6].
+
+###### § 22e \* Besondere Verfahrensbestimmungen
+
+<sup>1</sup> Die betroffenen Gemeindebehörden sind vor der Planauflage anzuhören.
+
+<sup>2</sup> Die Gemeinden legen die Nutzungspläne auf Anordnung des Departements öffentlich auf. Die Publikation gemäss § 30 erfolgt durch das Departement.
+
+<sup>3</sup> Über Einsprachen entscheidet das Departement.
+
+###### § 22f \* Kostenverlegung
+
+<sup>1</sup> Das Departement kann die Grundeigentümer je nach ihrer Interessenlage und ihrem Flächenanteil verpflichten, angemessene Beiträge an die Planungskosten und die Kosten für die Kompensation von Fruchtfolgeflächen zu leisten oder diese zu übernehmen.
 
 #### 2.2.2.2. Sondernutzungspläne
 
@@ -220,7 +271,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 - 3. die Reihenfolge der Verwirklichung von Bauten und Anlagen
 - 4. die Bauweise
 - 5. Standort, Art und Grösse von Gemeinschaftsanlagen
-- 6. Grünflächen, Bepflanzungen, Ruheplätze, Spielplätze, Freizeitflächen, Parkfelder sowie Garagen
+- 6. \* Grünflächen, Bepflanzungen, Ruheplätze, Spielplätze, Freizeitflächen und Parkfelder, jeweils unter Berücksichtigung der Biodiversität, sowie Garagen
 - 7. technische und funktionelle Anforderungen, insbesondere die energietechnischen Standards von Bauten und Anlagen wie Minergie oder Minergie-P
 - 8. Massnahmen zum Schutz von Kultur- oder Naturobjekten
 - 9. bauliche und gestalterische Massnahmen zur Bekämpfung von Emissionen oder Immissionen
@@ -311,9 +362,9 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 ###### § 32 Planungszone
 
-<sup>1</sup> Zur Sicherstellung planerischer Massnahmen oder der Erschliessung kann die Gemeindebehörde für eine Dauer bis zu zwei Jahren Planungszonen festlegen.
+<sup>1</sup> Zur Sicherstellung planerischer Massnahmen oder der Erschliessung kann die zuständige Behörde für eine Dauer von bis zu fünf Jahren Planungszonen festlegen. \*
 
-<sup>2</sup> Diese Frist kann aus triftigen Gründen um höchstens zwei Jahre verlängert werden.
+<sup>2</sup> Diese Frist kann aus triftigen Gründen um höchstens vier Jahre bis zu einer Gesamtdauer von höchstens sieben Jahren verlängert werden. \*
 
 <sup>3</sup> Sind bei Ablauf der Fristen die Planung betreffende Rechtsmittel hängig, verlängert sich die Geltungsdauer der Planungszone bis zur rechtskräftigen Erledigung.
 
@@ -363,7 +414,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 <sup>4</sup> Untersteht die Ausübung des Vorkaufsrechts dem fakultativen oder obligatorischen Referendum, muss die Abstimmung innerhalb eines Jahres nach Geltendmachung des Anspruchs durchgeführt werden. Läuft diese Frist ungenutzt ab oder lehnen die Stimmberechtigten die Ausübung des Vorkaufsrechts ab, gilt das Vorkaufsrecht als nicht ausgeübt.
 
-<sup>5</sup> Im Übrigen sind Art. 680 bis Art. 681b des Schweizerischen Zivilgesetzbuchs (ZGB)[^6] sinngemäss anwendbar.
+<sup>5</sup> Im Übrigen sind Art. 680 bis Art. 681b des Schweizerischen Zivilgesetzbuchs (ZGB)[^7] sinngemäss anwendbar.
 
 ###### § 37 Gebundene Ausgaben
 
@@ -405,7 +456,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 ###### § 42 Verjährung
 
-<sup>1</sup> Die Veranlagungs- und die Bezugsverjährung von Beiträgen und Gebühren betragen fünf Jahre. Im Übrigen gelten § 152 und § 153 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz; StG)[^7] sinngemäss.
+<sup>1</sup> Die Veranlagungs- und die Bezugsverjährung von Beiträgen und Gebühren betragen fünf Jahre. Im Übrigen gelten § 152 und § 153 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz; StG)[^8] sinngemäss.
 
 <sup>2</sup> Während der Stundung steht die Verjährung still.
 
@@ -454,7 +505,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 <sup>2</sup> Für die Erneuerung, den Betrieb oder den Unterhalt von Werken und Anlagen können wiederkehrende Gebühren erhoben werden. Die Festlegung der Tarife kann an die Gemeindebehörde delegiert werden.
 
-<sup>3</sup> Die Finanzierung von Abwasseranlagen richtet sich nach § 10 bis § 12 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer (EG GSchG)[^8].
+<sup>3</sup> Die Finanzierung von Abwasseranlagen richtet sich nach § 10 bis § 12 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer (EG GSchG)[^9].
 
 ###### § 50 Anspruch
 
@@ -502,7 +553,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 ###### § 56 Amtliche Schätzung
 
-<sup>1</sup> Erfolgt die Neuzuteilung ganz oder teilweise nach dem Verhältnis der Werte und können sich die Beteiligten nicht darüber einigen, lässt die Gemeindebehörde eine amtliche Schätzung gemäss der Grundstückschätzungsverordnung (SchäV)[^9] vornehmen.
+<sup>1</sup> Erfolgt die Neuzuteilung ganz oder teilweise nach dem Verhältnis der Werte und können sich die Beteiligten nicht darüber einigen, lässt die Gemeindebehörde eine amtliche Schätzung gemäss der Grundstückschätzungsverordnung (SchäV)[^10] vornehmen.
 
 <sup>2</sup> Massgebend für die Schätzung ist der Verkehrswert der Grundstücke zum Zeitpunkt des Beschlusses über die Durchführung der Landumlegung.
 
@@ -586,7 +637,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 <sup>1</sup> Die nach § 64 geleisteten Mehrwertabgaben sind bei Auszonung durch das Gemeinwesen zurückzuerstatten.
 
-<sup>2</sup> Entschädigungen für Eigentumsbeschränkungen, die einer Enteignung gleichkommen, richten sich nach dem Gesetz über die Enteignung[^10].
+<sup>2</sup> Entschädigungen für Eigentumsbeschränkungen, die einer Enteignung gleichkommen, richten sich nach dem Gesetz über die Enteignung[^11].
 
 ###### § 69 Anspruch, Gesuche
 
@@ -637,9 +688,9 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 ###### § 74 Öffentliche Verkehrsflächen
 
-<sup>1</sup> Der Abstand von Bauten und Anlagen gegenüber öffentlichen Verkehrsflächen richtet sich nach dem Gesetz über Strassen und Wege (StrWG)[^11].
+<sup>1</sup> Der Abstand von Bauten und Anlagen gegenüber öffentlichen Verkehrsflächen richtet sich nach dem Gesetz über Strassen und Wege (StrWG)[^12].
 
-###### § 75 Wald und Ufergehölze[^12]
+###### § 75 Wald und Ufergehölze[^13]
 
 <sup>1</sup> Der Abstand von Bauten und Anlagen beträgt gegenüber Wald 25 m, gegenüber Ufergehölzen 15 m.
 
@@ -647,7 +698,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 ###### § 76 Gewässer
 
-<sup>1</sup> Ist die Lage von Bauten und Anlagen nicht durch Gewässerraumlinien gemäss § 34 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren (WBSNG)[^13] bestimmt, beträgt der Abstand gegenüber Seen, Weihern und Flüssen 30 m, gegenüber Bächen und Kanälen 15 m. \*
+<sup>1</sup> Ist die Lage von Bauten und Anlagen nicht durch Gewässerraumlinien gemäss § 34 des Gesetzes über den Wasserbau und den Schutz vor gravitativen Naturgefahren (WBSNG)[^14] bestimmt, beträgt der Abstand gegenüber Seen, Weihern und Flüssen 30 m, gegenüber Bächen und Kanälen 15 m. \*
 
 <sup>2</sup> Die Gemeindebehörde kann aus besonderen Gründen in Sondernutzungsplänen andere Abstände vorsehen.
 
@@ -691,7 +742,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 ###### § 84 Hindernisfreies Bauen
 
-<sup>1</sup> Bauvorhaben sind im Verfahren nach § 98 ff. auf ihre Übereinstimmung mit den Vorschriften des Bundesgesetzes über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz)[^14] zu überprüfen und zu erstellen. Diese Bestimmung gilt auch für Neubauten und Erneuerungen aller Gebäude mit sechs oder mehr Wohnungen. Diese Wohnungen werden im Grundriss und hinsichtlich der Türbreite so gestaltet, dass sie im Bedarfsfall den Bedürfnissen Behinderter angepasst werden können.
+<sup>1</sup> Bauvorhaben sind im Verfahren nach § 98 ff. auf ihre Übereinstimmung mit den Vorschriften des Bundesgesetzes über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz)[^15] zu überprüfen und zu erstellen. Diese Bestimmung gilt auch für Neubauten und Erneuerungen aller Gebäude mit sechs oder mehr Wohnungen. Diese Wohnungen werden im Grundriss und hinsichtlich der Türbreite so gestaltet, dass sie im Bedarfsfall den Bedürfnissen Behinderter angepasst werden können.
 
 <sup>2</sup> Der Regierungsrat kann Richtlinien erlassen oder Richtlinien von Fachverbänden verbindlich erklären.
 
@@ -788,7 +839,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 ###### § 96 Abweichung vom Gesetz über Flur und Garten
 
-<sup>1</sup> In Baureglement und Sondernutzungsplänen sowie kantonalen Nutzungszonen können Bestimmungen über Pflanzungen und Einzäunungen aufgenommen werden, die vom Gesetz über Flur und Garten[^15] abweichen.
+<sup>1</sup> In Baureglement und Sondernutzungsplänen sowie kantonalen Nutzungszonen können Bestimmungen über Pflanzungen und Einzäunungen aufgenommen werden, die vom Gesetz über Flur und Garten[^16] abweichen.
 
 ###### § 97 Ablagerungsverbot
 
@@ -825,7 +876,8 @@ vom 21.12.2011 (Stand 01.06.2024)
 - 4. fest installierte Spielgeräte im Freien, die nicht zu einem bewilligungspflichtigen Spielplatz gehören
 - 5. Verteilkabinen mit einer Höhe von maximal 1.50 m und einer Breite von maximal 2.00 m
 - 6. Farbanstriche ausserhalb von Ortsbild-, Dorf- und Kernzonen sowie von nicht unter Schutz gestellten Objekten
-- 7. Anlagen zur Gewinnung von Solarenergie bis zu einer Fläche von 35 m², ausgenommen an Kultur- und Naturdenkmälern gemäss Art. 18a des Bundesgesetzes über die Raumplanung (RPG)[^16]
+- 7. Anlagen zur Gewinnung von Solarenergie bis zu einer Fläche von 35 m², ausgenommen an Kultur- und Naturdenkmälern gemäss Art. 18a des Bundesgesetzes über die Raumplanung (RPG)[^17]
+- 7a. \* nicht öffentlich zugängliche Ladestationen für Elektrofahrzeuge an bestehenden Fahrzeugabstellplätzen
 - 8. Aussenantennen für den Empfang
 - 9. unbeleuchtete Eigenreklameanlagen mit einer Fläche bis zu 1.00 m²
 - 10. geringfügige Änderungen an Fassaden und im Innern bestehender Gebäude
@@ -864,23 +916,15 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 <sup>4</sup> Im Einspracheverfahren können den Einsprechern bei querulatorischen oder trölerischen Einsprachen amtliche Kosten auferlegt werden.
 
-###### § 104 Privatrechtliche Einsprachen gegen übermässige Einwirkungen
+###### § 104 \* …
 
-<sup>1</sup> Privatrechtliche Einsprachen gegen die Erstellung von Bauten und Anlagen sind, soweit der Tatbestand einer übermässigen Einwirkung auf fremdes Eigentum gemäss Art. 684 ZGB streitig ist, im öffentlich-rechtlichen Verfahren zu entscheiden.
+###### § 105 Privatrechtliche Einsprachen \*
 
-<sup>2</sup> Die zuständige Behörde beurteilt Einsprachen nach Abs. 1 gleichzeitig mit dem Entscheid über die Baubewilligung.
+<sup>1</sup> Will ein Einsprecher an seiner Einsprache festhalten, soweit sie privatrechtlicher Natur ist, hat er innert 30 Tagen auf Unterlassung des Bauvorhabens zu klagen. Die Frist beginnt mit Zustellung des Entscheids, durch den das Bauvorhaben erstinstanzlich bewilligt wird. \*
 
-<sup>3</sup> Im Rekurs- und Beschwerdeverfahren sind neue Rechtsbegehren, Behauptungen und Beweisanträge zulässig, soweit sie den Tatbestand einer übermässigen Einwirkung betreffen. Auf Begehren einer Partei hat das Verwaltungsgericht eine mündliche Verhandlung durchzuführen.
+<sup>2</sup> Die für das Zivilverfahren zuständige Behörde informiert die Gemeindebehörde umgehend über den Eingang einer Klage. \*
 
-<sup>4</sup> Gegen die Entscheide des Verwaltungsgerichts über die Anwendung von Art. 684 ZGB sind die gleichen Rechtsmittel an das Bundesgericht zulässig, wie sie gegen kantonal letztinstanzliche Entscheidungen in anderen Zivilstreitigkeiten gegeben sind.
-
-###### § 105 Andere privatrechtliche Einsprachen
-
-<sup>1</sup> Will ein Einsprecher an seiner Einsprache festhalten, soweit sie privatrechtlicher Natur ist und nicht den Tatbestand der übermässigen Einwirkung im Sinne von Art. 684 ZGB betrifft, hat er innert 30 Tagen auf Unterlassung des Bauvorhabens zu klagen. Die Frist beginnt mit Zustellung des Entscheides, durch den das Bauvorhaben erstinstanzlich bewilligt wird.
-
-<sup>2</sup> Der Baustreit ist beim Friedensrichteramt am Ort der gelegenen Sache anhängig zu machen. Das Amt orientiert die Gemeindebehörde umgehend über den Eingang der Klage.
-
-<sup>3</sup> Die Gemeindebehörde hat die Einsprecher auf die Vorschriften von Abs. 1 und Abs. 2 schriftlich hinzuweisen.
+<sup>3</sup> Die Gemeindebehörde hat die Einsprecher auf die Vorschriften von Abs. 1 schriftlich hinzuweisen. \*
 
 ### 6.4.2. Baubewilligung
 
@@ -892,9 +936,21 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 ###### § 107 Vereinfachtes Verfahren
 
-<sup>1</sup> Die Gemeindebehörde kann Abbrüche, geringfügige Bauvorhaben oder Projektänderungen, die keine öffentlichen oder nachbarlichen Interessen berühren, ohne Auflage, Veröffentlichung oder Visierung bewilligen.
+<sup>1</sup> Abbrüche, geringfügige Bauvorhaben oder Projektänderungen, die keine wesentlichen öffentlichen oder nachbarlichen Interessen berühren, kann die Gemeindebehörde ohne Auflage, Veröffentlichung oder Visierung bewilligen. \*
 
 <sup>2</sup> Die Bewilligung ist auch den Anstössern zu eröffnen, sofern von ihnen noch keine schriftliche Zustimmung vorliegt.
+
+###### § 107a \* Meldeverfahren
+
+<sup>1</sup> Geringfügige Bauvorhaben, die keine wesentlichen öffentlichen oder nachbarlichen Interessen berühren, können dem Meldeverfahren unterstellt werden.
+
+<sup>2</sup> Meldepflichtige Bauten und Anlagen sind unter Beilage der für die Beurteilung erforderlichen Unterlagen spätestens 30 Tage vor Baubeginn bei der zuständigen Behörde einzureichen.
+
+<sup>3</sup> Das Projekt darf ausgeführt werden, wenn die zuständige Behörde nicht innert 30 Tagen nach Eingang der Meldung schriftlich mitteilt, dass ein Bewilligungsverfahren durchgeführt werden muss oder für die Realisierung weitere Bewilligungen oder Zustimmungen erforderlich sind.
+
+<sup>4</sup> Bedarf die Realisierung des Projekts der Bewilligung oder Zustimmung weiterer Behörden, richtet sich das Verfahren sinngemäss nach § 112.
+
+<sup>5</sup> Der Regierungsrat bestimmt die der Meldepflicht unterliegenden Bauten und Anlagen, die Behörde, an welche die Meldung zu richten ist, sowie die mit der Meldung einzureichenden Unterlagen.
 
 ###### § 108 Vorentscheid
 
@@ -914,7 +970,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 ###### § 110 Beginn, Fortsetzung
 
-<sup>1</sup> Das Bauvorhaben darf erst mit rechtskräftiger Baubewilligung und nach Erledigung der privatrechtlichen Einsprachen begonnen und nur nach Genehmigung der meldepflichtigen Bauvorgänge durch die Gemeindebehörde fortgesetzt werden. Es ist ohne erhebliche Verzögerung zu Ende zu führen.
+<sup>1</sup> Das Bauvorhaben darf erst mit rechtskräftiger Baubewilligung und nach rechtskräftiger Erledigung der privatrechtlichen Einsprachen gemäss § 105 Abs. 1 begonnen und nur nach Genehmigung der meldepflichtigen Bauvorgänge durch die Gemeindebehörde fortgesetzt werden. Es ist ohne erhebliche Verzögerung zu Ende zu führen. \*
 
 <sup>2</sup> Die Gemeindebehörde kann nach Ablauf der Einsprachefrist in Abwägung der beteiligten Interessen einen vorzeitigen Baubeginn bewilligen, sofern dadurch die Entscheidungsfreiheit in Einsprache- und Rechtsmittelverfahren nicht beeinträchtigt wird. Ein Rekurs gegen die Bewilligung des vorzeitigen Baubeginns hat keine aufschiebende Wirkung. Vorbehalten bleibt die Wiedererteilung durch die Rekursinstanz.
 
@@ -926,7 +982,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 ## 7.1. Verfahrensbestimmungen
 
-###### § 112 Koordination
+###### § 112 Koordination zwischen Baubewilligung und weiteren Bewilligungen oder behördlichen Zustimmungen \*
 
 <sup>1</sup> Bedarf die Realisierung einer Baute oder einer Anlage neben der Baubewilligung weiterer Bewilligungen oder der Zustimmung kantonaler oder kommunaler Behörden, sind die Verfahren zur inhaltlichen und zeitlichen Abstimmung der Entscheide zu koordinieren. Der Regierungsrat erlässt die Verfahrensvorschriften.
 
@@ -936,9 +992,21 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 <sup>4</sup> Sind Entscheide von Departementen mit der Baubewilligung zu koordinieren, ist gegen sämtliche koordinierten Entscheide nur Beschwerde an das Verwaltungsgericht zulässig.
 
+###### § 112a \* Koordination zwischen Nutzungsplänen und Baubewilligung
+
+<sup>1</sup> Bedarf die Realisierung einer Baute oder einer Anlage neben der Baubewilligung auch der Änderung der Nutzungsplanung, können die Verfahren zeitlich koordiniert werden.
+
+<sup>2</sup> Die neuen und abgeänderten Nutzungspläne sowie das Baugesuch sind gemeinsam öffentlich aufzulegen.
+
+<sup>3</sup> Die Gemeindebehörde entscheidet gleichzeitig über die Einsprachen gegen die Nutzungsplanung und über die Einsprachen gegen das Baugesuch. Die Baubewilligung erfolgt unter dem Vorbehalt der Inkraftsetzung der Nutzungsplanung.
+
+<sup>4</sup> Unterliegt der Erlass der Nutzungsplanung der Gemeindeabstimmung, richten sich Zuständigkeit und Verfahren für die Anfechtung der Baubewilligung nach dem Rechtsmittel, das gegen die Gemeindeabstimmung zulässig ist.
+
 ###### § 113 Parteistellung von Gemeinwesen
 
 <sup>1</sup> Ist eine Gemeinde in einem umstrittenen Bewilligungsverfahren Partei und wäre für die Bewilligung ihre Behörde zuständig, tritt das Departement an deren Stelle. Die Gebühren des Departements richten sich in diesen Fällen nach der Gebührenordnung der betroffenen Gemeinde.
+
+<sup>1<sup>bis</sup></sup> In den Fällen von § 112a entscheidet das Departement gleichzeitig über das Bauvorhaben und über das Gesuch um Genehmigung der Nutzungsplanung. Die Baubewilligung erfolgt unter dem Vorbehalt der Inkraftsetzung der Nutzungsplanung. \*
 
 <sup>2</sup> Ist der Staat oder eine seiner unselbständigen öffentlichen Anstalten in einem Bewilligungsverfahren Partei, wird der Rekurs durch das Verwaltungsgericht entschieden.
 
@@ -952,7 +1020,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 <sup>1</sup> Werden Arbeiten an Bauten und Anlagen widerrechtlich begonnen oder fortgesetzt, ordnet die Gemeindebehörde deren Einstellung an. Die Anordnung ist sofort vollstreckbar.
 
-<sup>2</sup> Kann der Mangel nicht durch eine nachträgliche Bewilligung behoben werden, hat die Gemeindebehörde dem Grundeigentümer oder Bauherrn eine angemessene Frist zur Beseitigung oder Anpassung der widerrechtlich erstellten Bauten oder Anlagen anzusetzen und die Ersatzvornahme im Sinne von § 86 des Gesetzes über die Verwaltungsrechtspflege (VRG)[^17] anzudrohen.
+<sup>2</sup> Kann der Mangel nicht durch eine nachträgliche Bewilligung behoben werden, hat die Gemeindebehörde dem Grundeigentümer oder Bauherrn eine angemessene Frist zur Beseitigung oder Anpassung der widerrechtlich erstellten Bauten oder Anlagen anzusetzen und die Ersatzvornahme im Sinne von § 86 des Gesetzes über die Verwaltungsrechtspflege (VRG)[^18] anzudrohen.
 
 ###### § 116 Säumnis der Gemeinde
 
@@ -1004,7 +1072,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 ###### § 122 Anpassung kommunaler Vorschriften und Pläne
 
-<sup>1</sup> Die Gemeinden passen ihre Rahmennutzungspläne innert fünf Jahren und Sondernutzungspläne innert 15 Jahren an die Bestimmungen dieses Gesetzes und an die Interkantonale Vereinbarung zur Harmonisierung der Baubegriffe (IVHB)[^18] an.
+<sup>1</sup> Die Gemeinden passen ihre Rahmennutzungspläne innert fünf Jahren und Sondernutzungspläne innert 15 Jahren an die Bestimmungen dieses Gesetzes und an die Interkantonale Vereinbarung zur Harmonisierung der Baubegriffe (IVHB)[^19] an.
 
 <sup>2</sup> Der Kanton kann diese Fristen auf begründetes Gesuch um höchstens fünf Jahre verlängern.
 
@@ -1014,7 +1082,7 @@ vom 21.12.2011 (Stand 01.06.2024)
 
 ###### § 122a \* Gesamtfläche des Siedlungsgebietes
 
-<sup>1</sup> Nach der Anpassung des kantonalen Richtplans an Art. 38a Abs. 1 und Art. 8a Abs. 1 RPG[^19] darf die im Richtplan festgesetzte Gesamtfläche des Siedlungsgebietes bis zum 31. Dezember 2040 nicht vergrössert werden.
+<sup>1</sup> Nach der Anpassung des kantonalen Richtplans an Art. 38a Abs. 1 und Art. 8a Abs. 1 RPG[^20] darf die im Richtplan festgesetzte Gesamtfläche des Siedlungsgebietes bis zum 31. Dezember 2040 nicht vergrössert werden.
 
 ###### § 123 Aufhebung kommunaler Regelungen
 
@@ -1040,14 +1108,53 @@ ABl. 1/2012
 |---|---|---|---|---|
 | Erlass | 21.12.2011 | 01.01.2013 | Erstfassung | ABl. 1/2012 |
 | § 18 Abs. 1, 1a. | 17.08.2016 | 01.04.2017 | eingefügt | 38/2016 |
+| Titel 2.2.2.1.3. | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22 | 05.03.2025 | 01.11.2026 | Titel geändert | 11/2025 |
+| § 22 Abs. 1 | 05.03.2025 | 01.11.2026 | geändert | 11/2025 |
+| § 22 Abs. 2 | 05.03.2025 | 01.11.2026 | geändert | 11/2025 |
+| § 22 Abs. 2, 1. | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22 Abs. 2, 2. | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22 Abs. 2, 3. | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22 Abs. 2, 4. | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22 Abs. 2, 5. | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22 Abs. 2, 6. | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22 Abs. 2, 7. | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22 Abs. 2, 8. | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22 Abs. 2, 9. | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22 Abs. 2, 10. | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22 Abs. 2, 11. | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22 Abs. 2, 12. | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22 Abs. 3 | 05.03.2025 | 01.11.2026 | aufgehoben | 11/2025 |
+| § 22 Abs. 4 | 05.03.2025 | 01.11.2026 | aufgehoben | 11/2025 |
+| § 22a | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22b | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22c | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22d | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22e | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 22f | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 24 Abs. 1, 6. | 05.03.2025 | 01.11.2026 | geändert | 11/2025 |
 | § 24 Abs. 1, 15. | 19.04.2017 | 01.01.2018 | geändert | 17/2017 |
 | § 24 Abs. 1, 16. | 19.04.2017 | 01.01.2018 | eingefügt | 17/2017 |
 | § 27a | 28.05.2014 | 01.01.2015 | eingefügt | 23/2014 |
+| § 32 Abs. 1 | 05.03.2025 | 01.11.2026 | geändert | 11/2025 |
+| § 32 Abs. 2 | 05.03.2025 | 01.11.2026 | geändert | 11/2025 |
 | § 36a | 24.01.2024 | 01.06.2024 | eingefügt | 5/2024 |
 | § 36b | 24.01.2024 | 01.06.2024 | eingefügt | 5/2024 |
 | § 76 Abs. 1 | 19.04.2017 | 01.01.2018 | geändert | 17/2017 |
 | § 93 Abs. 1 | 19.04.2017 | 01.01.2018 | geändert | 17/2017 |
+| § 99 Abs. 1, 7a. | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
 | § 99 Abs. 1, 11. | 08.12.2021 | 01.04.2022 | geändert | 50/2021 |
+| § 104 | 05.03.2025 | 01.11.2026 | aufgehoben | 11/2025 |
+| § 105 | 05.03.2025 | 01.11.2026 | Titel geändert | 11/2025 |
+| § 105 Abs. 1 | 05.03.2025 | 01.11.2026 | geändert | 11/2025 |
+| § 105 Abs. 2 | 05.03.2025 | 01.11.2026 | geändert | 11/2025 |
+| § 105 Abs. 3 | 05.03.2025 | 01.11.2026 | geändert | 11/2025 |
+| § 107 Abs. 1 | 05.03.2025 | 01.11.2026 | geändert | 11/2025 |
+| § 107a | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 110 Abs. 1 | 05.03.2025 | 01.11.2026 | geändert | 11/2025 |
+| § 112 | 05.03.2025 | 01.11.2026 | Titel geändert | 11/2025 |
+| § 112a | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
+| § 113 Abs. 1<sup>bis</sup> | 05.03.2025 | 01.11.2026 | eingefügt | 11/2025 |
 | § 122a | 17.08.2016 | 01.04.2017 | eingefügt | 38/2016 |
 | Titel 8.2. | 24.01.2024 | 01.06.2024 | aufgehoben | 5/2024 |
 | § 125 | 24.01.2024 | 01.06.2024 | aufgehoben | 5/2024 |
@@ -1060,17 +1167,18 @@ ABl. 1/2012
 [^3]: SR 814.01
 [^4]: SR 451
 [^5]: RB 450.1
-[^6]: SR 210
-[^7]: RB 640.1
-[^8]: RB 814.20
-[^9]: RB 640.12
-[^10]: RB 710
-[^11]: RB 725.1
-[^12]: Vom Bund genehmigt am 27. September 2012.
-[^13]: RB 721.1
-[^14]: SR 151.3
-[^15]: RB 913.1
-[^16]: SR 700
-[^17]: RB 170.1
-[^18]: RB 700.2
-[^19]: SR 700
+[^6]: RB 721.1
+[^7]: SR 210
+[^8]: RB 640.1
+[^9]: RB 814.20
+[^10]: RB 640.12
+[^11]: RB 710
+[^12]: RB 725.1
+[^13]: Vom Bund genehmigt am 27. September 2012.
+[^14]: RB 721.1
+[^15]: SR 151.3
+[^16]: RB 913.1
+[^17]: SR 700
+[^18]: RB 170.1
+[^19]: RB 700.2
+[^20]: SR 700
