@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2026-10-01"
-source: "https://www.lexfind.ch/tolv/262488/de"
+version: "2026-11-01"
+source: "https://www.lexfind.ch/tolv/262931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.11
 Ausführungsreglement zum Raumplanungs- und Baugesetz
 (RPBR)
-vom 01.12.2009 (Fassung in Kraft getreten am 01.10.2026)
+vom 01.12.2009 (Fassung in Kraft getreten am 01.11.2026)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Raumplanungs- und Baugesetz vom 2. Dezember 2008
@@ -415,6 +415,10 @@ Pläne, einen zusätzlichen erläuternden Bericht und die allfälligen Stellungn
 Die Direktion genehmigt die Wiederherstellung der ursprünglichen Nutzung
 der Grundstücke, wenn diese den rechtlichen Anforderungen und den übergeordneten Planungen entspricht und angemessen ist. Sie veröffentlicht ihren
 Entscheid innert zehn Tagen ab dem Datum der Genehmigung im Amtsblatt.
+Art. 25a Wohnungen im öffentlichen Interesse (Art. 55 RPBG)
+1
+Das Gemeindereglement kann in Zonen von allgemeinem Interesse Wohnungen im öffentlichen Interesse zulassen, die sich mehrheitlich im Eigentum
+der Gemeinde befinden.
 Art. 26
 Gemeindereglement (Art. 60 RPBG) – Allgemein
 1
@@ -424,17 +428,17 @@ b) die Ziele, die mit den im Rahmen des Zonennutzungsplans obligatorisch erklär
 c) die Möglichkeiten, die Einschränkungen und Bauverbote wie auch die
 anderen Einschränkungen des Eigentumsrechts;
 d) die Bodennutzungsdichte;
-e) die Bauweise und die Ausmasse der Bauten;
-f)
-die Abstände;
-g) andere Bestimmungen über Standort und Volumen der Gebäude;
-h) Vorschriften zum architektonischen Charakter;
 9
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 
+e) die Bauweise und die Ausmasse der Bauten;
+f)
+die Abstände;
+g) andere Bestimmungen über Standort und Volumen der Gebäude;
+h) Vorschriften zum architektonischen Charakter;
 i)
 die Dimensionierung und Bewirtschaftung der Parkplätze.
 2
@@ -470,7 +474,6 @@ c) Sportzentren von regionalem Interesse;
 d) Häfen, die der Umweltverträglichkeitsprüfung unterstehen;
 e) Camping- und Wohnwagenplätze mit einer Fläche von 5000 m² und
 mehr.
-
 10
 
 710.11
@@ -1630,15 +1633,13 @@ Solaranlagen, sofern sie nicht gemäss dem Bundesrecht bewilligungsfrei sind; in
 Schutzzone gemäss Artikel 59 RPBG oder in einem Schutzperimeter
 gemäss Artikel 72 Abs. 1 RPBG befinden, der Baubewilligungspflicht
 unterstellt;
-f1) Ladestationen für Elektrofahrzeuge unter Vorbehalt von Artikel 87 Abs.
-1 Bst. b1;
+f1) …
 g) Abgrabungen und Aufschüttungen bis zu einer maximalen Höhe von
 1,20 m ab gewachsenem Boden und deren Fläche 500 m² nicht überschreitet;
 h) Tafeln und andere Reklameträger unter Vorbehalt von Artikel 84 Bst. i;
 i)
 Automaten;
-bis
-i ) die Standorte für das Aufstellen mobiler Küchen;
+ibis) die Standorte für das Aufstellen mobiler Küchen;
 j)
 die übrigen geringfügigen Bauten und Anlagen, die nicht zu Wohn- und
 Arbeitszwecken genutzt werden und auch nicht als solche nutzbar sind,
@@ -1686,7 +1687,7 @@ verändern;
 b) kleinere Nebenanlagen wie Parabolantennen, nicht überdachte Gartenterrassen, private Gartenkamine, private Kinderspielplätze und
 Schwimmbäder mit saisonalem Charakter, die bei Saisonende wieder
 abgebaut werden;
-b1) Ladestationen für Elektrofahrzeuge in Zusammenhang mit einem Einzelwohnhaus gemäss Artikel 55 und 56;
+b1) Ladestationen für Elektrofahrzeuge;
 c) Garten- und Aussenraumgestaltungen oder Anlagen wie Treppen, Brunnen, Skulpturen;
 c1) Gipfelkreuze mit einer maximalen Höhe von 2 Meter;
 d) …
@@ -1736,28 +1737,9 @@ gemeldet werden. Welche Pläne und Unterlagen der Meldung beigelegt werden müss
 Umnutzungen nach der Bundesgesetzgebung über Zweitwohnungen (Art. 7
 ZWV) müssen innerhalb von 30 Tagen ab Wohnungsbezug der Oberamtsperson schriftlich gemeldet werden. Die Oberamtsperson informiert das Grundbuchamt von Amtes wegen über die Umnutzung, damit dieses die Anmerkung ändern kann.
 Art. 87a
-
-Befreiung von der Bewilligung (Art. 135 Abs. 3 RPBG) – Mobilfunk
-1
-Geringfügige Änderungen an Sendeanlagen für den Mobilfunk sind von der
-Baubewilligungspflicht befreit.
-2
-Als geringfügig gelten Änderungen, die nicht zu einer nennenswerten Erhöhung der Immissionen an Orten mit empfindlicher Nutzung im Sinne der eidgenössischen Gesetzgebung zum Schutz vor nichtionisierender Strahlung
-führen.
-
-38
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
-Geringfügige Änderungen im Sinne der Absätze 1 und 2 müssen dem Amt
-für Umwelt gemeldet werden. Die geringfügige Änderung darf erst vorgenommen werden, wenn dieses Amt seine Zustimmung erteilt hat, die höchstens dreissig Tage nach Eingang der Meldung zu erfolgen hat.
-4
-Die geringfügigen Änderungen und die Pläne und Unterlagen, die der Meldung beigelegt werden müssen, werden in einer Richtlinie der Direktion festgelegt.
-3
-
 3.2.2
+
+…
 
 Baubewilligungsverfahren (Art. 137, 140, 144, 147–149 RPBG)
 
@@ -1765,18 +1747,29 @@ Art. 88
 Vorprüfungsgesuch (Art. 137 RPBG)
 1
 Das Vorprüfungsgesuch wird mit Hilfe der Informatikanwendung für das
-Baubewilligungsverfahren bei der Gemeinde eingereicht. Der Gemeinderat
-nimmt Stellung zum Gesuch und übergibt das Dossier dem BRPA.
+Baubewilligungsverfahren beim BRPA eingereicht.
 2
 Sämtliche Bestandteile des Gesuchs müssen elektronisch erfasst und mit
 Hilfe der Anwendung für das Baubewilligungsverfahren eingereicht werden.
-3
-Das Gesuch muss ebenfalls in Papierform eingereicht werden. Die Direktion legt in einer Richtlinie die Anzahl der in Papierform einzureichenden Dossiers fest.
-4
-Das BRPA holt die Stellungnahmen der interessierten Amtsstellen und Organe ein. Es gibt diese sowie die eigene Stellungnahme dem Gesuchsteller
-oder der Gesuchstellerin, der Gemeinde und der Oberamtsperson bekannt.
+38
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
+…
+Das BRPA konsultiert unverzüglich die Gemeinde sowie die interessierten
+Amtsstellen und Organe, die über eine Frist von 30 Tagen nach Empfang des
+Dossiers verfügen, um ihr Gutachten zu erstellen.
+4a
+Nach Erhalt des letzten Gutachtens verfügt das BRPA über eine Frist von
+30 Tagen, um sein Gesamtgutachten zu erstellen und alle Gutachten der Gesuchstellerin oder dem Gesuchsteller bekannt zu geben, wobei es gleichzeitig
+die Gemeinde und die Oberamtsperson informiert.
 5
 Für die Fälle nach Artikel 155 RPBG ist ein Vorprüfungsgesuch obligatorisch.
+3
+4
+
 Art. 89
 Hinterlegung des Baugesuchs
 1
@@ -1786,18 +1779,10 @@ sie oder er ein Baugesuch mit der Anwendung für das Baubewilligungsverfahren be
 Sämtliche Bestandteile des Gesuchs müssen elektronisch erfasst und mit
 Hilfe der Anwendung für das Baubewilligungsverfahren eingereicht werden.
 3
-Das Gesuch muss ebenfalls in Papierform eingereicht werden.
+…
 4
 Im Gesuch müssen sämtliche zur Prüfung erforderlichen Angaben und Dokumente gemäss den Richtlinien der Direktion enthalten sein. Diese stellt sicher, dass sich die Formerfordernisse für das vereinfachte Verfahren auf die
 Angaben beschränken, die für die Bearbeitung des Gesuchs erforderlich sind.
-In diesen Richtlinien wird auch die Anzahl der in Papierform einzureichenden Dossiers festgelegt.
-
-39
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 89a Erfassung der Dokumente
 1
 Grundsätzlich wird das Gesuch mit den Plänen und Anhängen von der Gesuchstellerin oder vom Gesuchsteller oder von der Person, die sie oder ihn
@@ -1809,18 +1794,24 @@ seine Vertretung nicht über die notwendigen technischen Mittel oder Kenntnisse 
 Art. 90
 Prüfung des Baugesuchs
 1
-Die Gemeinde prüft das Gesuch formell und materiell; nötigenfalls beantragt sie die erforderlichen Ergänzungen.
-2
-Falls sie einen Formmangel feststellt, schickt sie der Gesuchstellerin oder
-dem Gesuchsteller das Gesuch zur Verbesserung zurück. Auf ein zweites mit
-Formmängeln behaftetes Gesuch tritt sie nicht ein.
+Die Gemeinde prüft das Gesuch formell und materiell innert einer Frist von
+15 Tagen nach Empfang des Dossiers; nötigenfalls beantragt sie die erforderlichen Ergänzungen.
+
+39
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
+Falls sie feststellt, dass das Dossier Formmängel enthält und/oder das
+Projekt offensichtlich den Vorschriften des öffentlichen Baurechts widerspricht oder nur mit einer Abweichung bewilligt werden könnte, die nicht beantragt worden ist, schickt sie der Gesuchstellerin oder dem Gesuchsteller
+das Gesuch zur Verbesserung und/oder Ergänzung zurück.
 3
-Widerspricht ein Projekt offensichtlich dem öffentlichen Baurecht oder
-könnte es nur mit einer Abweichung bewilligt werden, die nicht beantragt
-wurde, benachrichtigt die Gemeinde die Gesuchstellerin oder den Gesuchsteller oder die Person, die sie oder ihn vertritt, schriftlich darüber. Das Verfahren wird fortgesetzt, sofern die Gesuchstellerin oder der Gesuchsteller
-oder die Person, die sie oder ihn vertritt, die Gemeindebehörde innert dreissig
-Tagen ab Eröffnung des Mangels darüber informiert, am Gesuch festhalten
-zu wollen. Ansonsten gilt das Gesuch als zurückgezogen.
+Die Gesuchstellerin oder der Gesuchsteller verfügt über eine Frist von 15
+Tagen nach Mitteilung durch die Gemeinde, um die erforderlichen Korrekturen und Ergänzungen vorzunehmen oder über das weitere Vorgehen in Bezug
+auf das Gesuch Stellung zu nehmen. Bei Ausbleiben einer Stellungnahme innerhalb dieser Frist gilt das Gesuch als unverändert aufrechterhalten.
+2
+
 Art. 91
 Aufstellen von Baugespannen
 1
@@ -1834,19 +1825,11 @@ Je nach Art und Bedeutung des Baus kann die Gemeinde die Gesuchstellerin oder de
 4
 Die Gemeinde kann das Aufstellen von Baugespannen für die Auflage eines
 Detailbebauungsplans verlangen.
-
-40
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 92
 Veröffentlichung
 1
-Die Gemeinde veranlasst nach Annahme des vollständigen Dossiers so
-rasch als möglich die Veröffentlichung im Amtsblatt. Sie kann überdies die
-Anzeige mit anderen zur Verfügung stehenden Kommunikationsmitteln veröffentlichen.
+Sobald die Prüfung des Baugesuchs nach Artikel 90 abgeschlossen ist, veranlasst die Gemeinde unverzüglich die Veröffentlichung im Amtsblatt. Sie
+kann überdies die Anzeige mit anderen zur Verfügung stehenden Kommunikationsmitteln veröffentlichen.
 2
 Die Anzeige der öffentlichen Auflage oder im Falle des vereinfachten Verfahrens der eingeschriebene Brief enthält den Namen der Gesuchstellerin
 oder des Gesuchstellers, der Grundeigentümerschaft (gegebenenfalls den Namen der Nutzniesserin oder des Nutzniessers eines Verkaufsversprechens),
@@ -1855,36 +1838,45 @@ oder einer anderen projektverantwortlichen Person, die kartographischen Koordina
 3
 Ein allfälliges Abweichungsgesuch und ein allfälliger Umweltverträglichkeitsbericht müssen ebenfalls in der Anzeige oder im Falle des vereinfachten
 Verfahrens im eingeschriebenen Brief enthalten sein.
+
+40
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Art. 93
 Einsprache (Art. 140 Abs. 3 RPBG)
 1
-Wird eine Einsprache eingereicht, so informiert die Gemeinde die Gesuchstellerin oder den Gesuchsteller darüber und leitet ihr oder ihm eine Kopie
-der Einsprache zu.
+Wird eine Einsprache eingereicht, übermittelt die Gemeinde diese zur Information an die Gesuchstellerin oder den Gesuchsteller.
 2
 Im Falle einer Einsprache kann die Gemeinde oder die Oberamtsperson die
 Parteien zu einer Einigungsverhandlung einladen.
 Art. 94
 Stellungnahmen und Vorentscheide – Im ordentlichen Verfahren
 1
-Die Gemeinde begutachtet die Baubewilligungsgesuche und nimmt Stellung
-zu den allfälligen Einsprachen. Sie übergibt das Dossier dem BRPA innert einer Frist von 20 Tagen nach Ablauf der öffentlichen Auflage; besondere Umstände bleiben vorbehalten.
+Nach Ablauf der öffentlichen Auflage und Erfassung allfälliger Einsprachen
+in der Informatikanwendung für das Bewilligungsverfahren, übergibt die
+Gemeinde das Baugesuch dem BRPA.
+1a
+Wenn die Gemeinde eine Einigungsverhandlung durchführt, übergibt sie
+das Baugesuch innerhalb von zehn Tagen nach dieser Sitzung.
 2
-Das BRPA konsultiert die betroffenen Amtsstellen und Organe; diese erstellen ihre Stellungnahmen in einer Frist von dreissig Tagen nach Empfang des
-Dossiers. Wenn es aufgrund des besonderen Schwierigkeitsgrads oder weil
-das Projekt nicht den Vorschriften entspricht, gerechtfertigt ist, kann auf Antrag eine Verlängerung von fünfzehn Tagen gewährt werden.
+Das BRPA konsultiert unverzüglich die Gemeinde sowie die interessierten
+Amtsstellen und Organe, die innerhalb von 30 Tagen nach Empfang des Dossiers ihr Gutachten erstellen und sich dabei ausführlich zu allfälligen Einsprachen äussern. Innerhalb derselben Frist entscheidet die Gemeinde über mögliche Abweichungsgesuche hinsichtlich des Bauabstands zu Mobilitätsrouten
+in Anwendung der Spezialgesetzgebung.
+2a
+Wenn es aufgrund des besonderen Schwierigkeitsgrads oder weil das
+Projekt nicht den Vorschriften entspricht, gerechtfertigt ist, kann der
+Gemeinde sowie den interessierten Amtsstellen und Organen auf Antrag eine
+Verlängerung von fünfzehn Tagen gewährt werden.
 3
 Es wird angenommen, dass die Amtsstelle oder das Organ, die oder das die
 anfängliche oder verlängerte Frist nicht einhält, auf eine Stellungnahme verzichtet.
 4
 Das BRPA vergewissert sich gegebenenfalls, dass es die Vorentscheide erhalten hat. Es leitet das Dossier mit seinem Gesamtgutachten der Oberamtsperson zum Entscheid weiter.
 5
-Im Übrigen gilt Artikel 90 Abs. 1 und 2 sinngemäss.
-41
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
+…
 Art. 95
 
 Stellungnahmen und Vorentscheide – Im vereinfachten Verfahren
@@ -1896,10 +1888,17 @@ ein Verzeichnis aufgenommene Objekte oder Gebiete handelt, wenn das Objekt in ei
 Naturgefahrengebiet befindet, ein Fliessgewässer und dessen Ufer berührt
 oder Gegenstand einer Schutzmassnahme bildet. Sie vergewissert sich, dass
 allfällige Vorentscheide erteilt wurden.
-2
+41
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Die speziellen Bestimmungen für die Gehölze ausserhalb des Waldareals
 (Art. 18 Abs. 1 Bst. b des Reglements vom 27. Mai 2014 über den Natur- und
 Landschaftsschutz) bleiben vorbehalten.
+2
+
 Art. 96
 Entscheide
 1
@@ -1927,20 +1926,19 @@ Art. 98
 Mitteilung
 1
 Die Bewilligung wird mit dem Dossier der Gesuchstellerin oder dem Gesuchsteller, der Verfasserin oder dem Verfasser der Pläne und im ordentlichen Verfahren der Gemeinde übermittelt.
+2
+Im vereinfachten Verfahren übermittelt der Gemeinderat die Bewilligung
+der Oberamtsperson, den konsultierten Amtsstellen und, für Bauten ausserhalb der Bauzone, dem BRPA.
+3
+In der Regel verwenden die Behörden für Mitteilungen die elektronische
+Übermittlung. Die Vorschriften über die Zustellung von Entscheiden bleiben
+vorbehalten.
 
 42
 
 710.11
 
 Raumplanungs- und Baugesetz – R
-
-Im vereinfachten Verfahren übermittelt der Gemeinderat eine Kopie der Bewilligung der Oberamtsperson, den konsultierten Amtsstellen und, für Bauten
-ausserhalb der Bauzone, dem BRPA.
-3
-In der Regel verwenden die Behörden für Mitteilungen die elektronische
-Übermittlung. Die Vorschriften über die Zustellung von Entscheiden bleiben
-vorbehalten.
-2
 
 Art. 99
 Vorzeitiger Baubeginn (Art. 144 RPBG)
@@ -1970,13 +1968,6 @@ Weiterführung aufgewendet hat, wie namentlich bedeutende Erdarbeiten, Erstellun
 2
 Schreiten die Arbeiten nicht ausreichend rasch voran, so kann die Bewilligungsinhaberin oder der Bewilligungsinhaber auf andere Weise dartun, dass
 er oder sie den ernsthaften Willen hat, mit den Arbeiten ohne Verzug fortzufahren.
-
-43
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-
 Art. 101
 
 Abweichungen (Art. 147 ff. RPBG) – Stellungnahme der Anstösserinnen und Anstösser und der Gemeinde
@@ -1984,10 +1975,18 @@ Abweichungen (Art. 147 ff. RPBG) – Stellungnahme der Anstösserinnen und Anst�
 Die Gemeinde benachrichtigt die betroffenen Anstösserinnen und Anstösser
 und setzt ihnen eine Frist von 14 Tagen, um zum Abweichungsbegehren Stellung zu nehmen und einen allfälligen Entschädigungsanspruch geltend zu
 machen. Die Frist beträgt 30 Tage in den Fällen von Artikel 3 Abs. 2.
-2
+
+43
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+
 Ist für die Abweichung die Oberamtsperson zuständig, so nimmt die
 Gemeinde zur Abweichung im Rahmen ihres Gutachtens zum Baugesuch
 Stellung.
+2
+
 Art. 102
 
 Abweichungen (Art. 147 ff. RPBG) – Entscheid und Wirkung
@@ -2018,15 +2017,16 @@ Art. 104 Abweichungen (Art. 147 ff. RPBG) – Verzicht
 1
 Die Gesuchstellerin oder der Gesuchsteller kann jederzeit auf die bewilligte
 Abweichung verzichten.
+2
+Wurde die Schadenersatzklage bereits eingereicht, so wird sie hinfällig und
+die Kosten fallen zu Lasten der oder des Verzichtenden.
+
 44
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 
-Wurde die Schadenersatzklage bereits eingereicht, so wird sie hinfällig und
-die Kosten fallen zu Lasten der oder des Verzichtenden.
-3
 Wurde über die Schadenersatzklage bereits ein Urteil gefällt, so wird die
 Entschädigung nur geschuldet, wenn der Bau, der sie begründet, erstellt worden ist. Andernfalls kann die Person, der die Kosten auferlegt wurden, von
 der Richterin oder vom Richter verlangen, dass erneut und summarisch über
@@ -2034,7 +2034,7 @@ die Kosten entschieden wird.
 4
 Wird eine Beschwerde gegen den Baubewilligungsentscheid gutgeheissen,
 so gelten die Absätze 2 und 3 sinngemäss.
-2
+3
 
 3.3
 
@@ -2062,6 +2062,12 @@ Mit seinem Gesuch um Übertragung der Bewilligungen reicht die neue Betreiberin 
 Die nach Artikel 158 Abs. 1 und 2 RPBG zuständigen Direktionen verlangen von der neuen Betreiberin oder vom neuen Betreiber genügende finanzielle Sicherheiten.
 3
 In Koordination mit der Oberamtsperson hört die Direktion die interessierten Amtsstellen und die Gemeinde an.
+Art. 108
+
+Form und Freigabe der finanziellen Sicherheiten (Art. 158 und
+159 RPBG)
+1
+Die finanziellen Sicherheiten müssen in der Form unwiderruflicher Garantien, die auf erstes Verlangen hin ausbezahlt werden, ausgestaltet sein.
 
 45
 
@@ -2069,15 +2075,10 @@ In Koordination mit der Oberamtsperson hört die Direktion die interessierten Am
 
 Raumplanungs- und Baugesetz – R
 
-Art. 108
-
-Form und Freigabe der finanziellen Sicherheiten (Art. 158 und
-159 RPBG)
-1
-Die finanziellen Sicherheiten müssen in der Form unwiderruflicher Garantien, die auf erstes Verlangen hin ausbezahlt werden, ausgestaltet sein.
-2
 Zu gegebener Zeit führen die betroffenen Amtsstellen die zur Freigabe der
 geforderten Sicherheiten nötigen Kontrollen durch.
+2
+
 Art. 109 Betriebsreglement für Aufschüttungen (Art. 163 RPBG)
 1
 Die Betreiberin oder der Betreiber erstellt ein Betriebsreglement für Aufschüttungen, das folgende Elemente enthält:
@@ -2109,6 +2110,12 @@ b) Verlegen der äusseren Kanalisationen;
 c) Rohbau;
 d) Beendigung der Arbeiten;
 e) Umgebungsarbeiten.
+3
+Die von den Behörden ausgeführten Kontrollen befreien die Bauherrschaft
+oder deren Beauftragte in keiner Weise von ihrer Verantwortung.
+4
+Die Gemeindebehörde und die Organe nach Artikel 165 RPBG können die
+Mitarbeit eines qualifizierten Dritten in Anspruch nehmen.
 
 46
 
@@ -2116,12 +2123,6 @@ e) Umgebungsarbeiten.
 
 Raumplanungs- und Baugesetz – R
 
-Die von den Behörden ausgeführten Kontrollen befreien die Bauherrschaft
-oder deren Beauftragte in keiner Weise von ihrer Verantwortung.
-4
-Die Gemeindebehörde und die Organe nach Artikel 165 RPBG können die
-Mitarbeit eines qualifizierten Dritten in Anspruch nehmen.
-5
 Für Bauten an der Grundstücksgrenze oder Bauten, bei denen der gesetzliche oder reglementarische Abstand genau eingehalten oder unterschritten
 wird, muss das Schnürgerüst von einer patentierten Ingenieur-Geometerin
 oder einem patentierten Ingenieur-Geometer kontrolliert werden
@@ -2131,7 +2132,7 @@ jederzeit zum Betreten der Baustelle berechtigt; auf Verlangen muss die Bau herr
 7
 Nach Abschluss der Bauarbeiten hat die Bauherrschaft das Gelände innert
 nützlicher Frist instand zu stellen.
-3
+5
 
 Art. 111 Wiederherstellung der Marksteine und Fixpunkte
 1
@@ -2161,6 +2162,7 @@ und kraft des Raumplanungs- und Baugesetzes vom 9. Mai 1983 befähigt
 sind, Planungsdossiers oder Baubewilligungsgesuche einzureichen, haben
 sich innert einer Frist von zwei Jahren einzutragen, damit ihre Befähigung
 gemäss den Artikeln 5 und 6 anerkannt werden kann.
+
 47
 
 710.11
@@ -2802,6 +2804,28 @@ Beschluss
 20.02.2024
 20.02.2024
 20.02.2024
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
 22.09.2026
 22.09.2026
 22.09.2026
@@ -2826,6 +2850,28 @@ Art. 53 Abs. 2
 Art. 110 Abs. 5
 Art. 111 Abs. 1
 Art. 111 Abs. 2
+Art. 25a
+Art. 30a
+Art. 85 Abs. 1, f1)
+Art. 87 Abs. 1, b1)
+Art. 87a
+Art. 88 Abs. 1
+Art. 88 Abs. 3
+Art. 88 Abs. 4
+Art. 88 Abs. 4a
+Art. 89 Abs. 3
+Art. 89 Abs. 4
+Art. 90 Abs. 1
+Art. 90 Abs. 2
+Art. 90 Abs. 3
+Art. 92 Abs. 1
+Art. 93 Abs. 1
+Art. 94 Abs. 1
+Art. 94 Abs. 1a
+Art. 94 Abs. 2
+Art. 94 Abs. 2a
+Art. 94 Abs. 5
+Art. 98 Abs. 2
 Art. 51a Abs. 1
 Art. 51a Abs. 3, a)
 Art. 51dbis
@@ -2850,6 +2896,28 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
 geändert
 geändert
 eingefügt
@@ -2874,6 +2942,28 @@ Inkrafttreten
 01.03.2024
 01.03.2024
 01.03.2024
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
 01.10.2026
 01.10.2026
 01.10.2026
@@ -2898,65 +2988,54 @@ Quelle (ASF seit 2002)
 2024_017
 2024_017
 2024_017
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
 2026_069
 2026_069
 2026_069
 2026_069
-2026_069
-
-Inkrafttreten
-01.01.2010
-01.02.2022
-01.01.2015
-01.07.2014
-01.01.2018
-01.01.2019
-01.03.2024
-01.01.2023
-01.01.2023
-01.01.2018
-01.01.2018
-01.01.2024
-01.01.2018
-01.03.2024
-01.03.2024
-01.01.2018
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2018
-01.01.2024
-01.01.2024
-01.10.2026
-
-Quelle (ASF seit 2002)
-2009_133
-2022_032
-2014_100
-2014_052
-2017_114
-2018_113
-2024_017
-2022_147
-2022_147
-2017_114
-2017_114
-2023_119
-2017_114
-2024_017
-2024_017
-2017_114
-2023_119
-2023_119
-2023_119
-2017_114
-2023_119
-2023_119
 2026_069
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+01.12.2009
+
+52
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2010
+2009_133
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+Berührtes Element
 Art. 1 Abs. 3
 Art. 2
 Art. 3
@@ -2966,7 +3045,9 @@ Art. 20 Abs. 1
 Art. 24 Abs. 2, a)
 Art. 24 Abs. 2, a)bis
 Art. 25
+Art. 25a
 Art. 27a
+Art. 30a
 Art. 30a
 Art. 36
 Abschnitt 2.4
@@ -2979,63 +3060,6 @@ Art. 51a
 Art. 51a
 Art. 51a Abs. 1
 Art. 51a Abs. 1
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-
-Beschluss
-01.12.2009
-18.03.2022
-10.12.2014
-27.05.2014
-11.12.2017
-04.12.2018
-20.02.2024
-20.12.2022
-20.12.2022
-11.12.2017
-11.12.2017
-12.12.2023
-11.12.2017
-20.02.2024
-20.02.2024
-11.12.2017
-12.12.2023
-12.12.2023
-12.12.2023
-11.12.2017
-12.12.2023
-12.12.2023
-22.09.2026
-
-52
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-Berührtes Element
 Art. 51a Abs. 3, a)
 Art. 51a Abs. 3, b)
 Art. 51b
@@ -3064,6 +3088,229 @@ Art. 53
 Art. 53 Abs. 1
 Art. 53 Abs. 2
 Art. 56
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+18.03.2022
+10.12.2014
+27.05.2014
+11.12.2017
+04.12.2018
+20.02.2024
+20.12.2022
+20.12.2022
+11.12.2017
+30.06.2026
+11.12.2017
+12.12.2023
+30.06.2026
+11.12.2017
+20.02.2024
+20.02.2024
+11.12.2017
+12.12.2023
+12.12.2023
+12.12.2023
+11.12.2017
+12.12.2023
+12.12.2023
+22.09.2026
+22.09.2026
+04.12.2018
+11.12.2017
+12.12.2023
+12.12.2023
+11.12.2017
+12.12.2023
+12.12.2023
+11.12.2017
+12.12.2023
+12.12.2023
+22.09.2026
+22.09.2026
+11.12.2017
+04.12.2018
+12.12.2023
+04.12.2018
+11.12.2017
+11.12.2017
+11.12.2017
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+11.12.2017
+20.02.2024
+20.02.2024
+11.12.2017
+
+53
+
+Inkrafttreten
+01.02.2022
+01.01.2015
+01.07.2014
+01.01.2018
+01.01.2019
+01.03.2024
+01.01.2023
+01.01.2023
+01.01.2018
+01.11.2026
+01.01.2018
+01.01.2024
+01.11.2026
+01.01.2018
+01.03.2024
+01.03.2024
+01.01.2018
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2018
+01.01.2024
+01.01.2024
+01.10.2026
+01.10.2026
+01.01.2019
+01.01.2018
+01.01.2024
+01.01.2024
+01.01.2018
+01.01.2024
+01.01.2024
+01.01.2018
+01.01.2024
+01.01.2024
+01.10.2026
+01.10.2026
+01.01.2018
+01.01.2019
+01.01.2024
+01.01.2019
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2018
+01.03.2024
+01.03.2024
+01.01.2018
+
+Quelle (ASF seit 2002)
+2022_032
+2014_100
+2014_052
+2017_114
+2018_113
+2024_017
+2022_147
+2022_147
+2017_114
+2026_053
+2017_114
+2023_119
+2026_053
+2017_114
+2024_017
+2024_017
+2017_114
+2023_119
+2023_119
+2023_119
+2017_114
+2023_119
+2023_119
+2026_069
+2026_069
+2018_113
+2017_114
+2023_119
+2023_119
+2017_114
+2023_119
+2023_119
+2017_114
+2023_119
+2023_119
+2026_069
+2026_069
+2017_114
+2018_113
+2023_119
+2018_113
+2017_114
+2017_114
+2017_114
+2023_119
+2023_119
+2023_119
+2023_119
+2017_114
+2024_017
+2024_017
+2017_114
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+Berührtes Element
 Art. 59
 Art. 59 Abs. 1
 Art. 60
@@ -3088,36 +3335,36 @@ Art. 84 Abs. 1, d)
 Art. 84 Abs. 1, d)
 Art. 84 Abs. 1, f)
 Art. 84 Abs. 1, f)
+Art. 84 Abs. 1, i)
+Art. 84 Abs. 1, k)
+Art. 85
+Art. 85
+Art. 85
+Art. 85
+Art. 85 Abs. 1, a)
+Art. 85 Abs. 1, b)
+Art. 85 Abs. 1, b1)
+Art. 85 Abs. 1, d)
+Art. 85 Abs. 1, d)
+Art. 85 Abs. 1, d1)
+Art. 85 Abs. 1, e)
+Art. 85 Abs. 1, f1)
+Art. 85 Abs. 1, f1)
+Art. 85 Abs. 1, j)
+Art. 86 Abs. 1, d)
+Art. 87
+Art. 87
+Art. 87
+Art. 87 Abs. 1, a)
+Art. 87 Abs. 1, b)
+Art. 87 Abs. 1, b1)
+Art. 87 Abs. 1, b1)
+Art. 87 Abs. 1, c1)
+Art. 87 Abs. 1, d)
+Art. 87 Abs. 1, e1)
+Art. 87 Abs. 1, e2)
 
 Änderungstyp
-geändert
-geändert
-eingefügt
-Titel geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -3142,36 +3389,36 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
 
 Beschluss
-22.09.2026
-04.12.2018
-11.12.2017
-12.12.2023
-12.12.2023
-11.12.2017
-12.12.2023
-12.12.2023
-11.12.2017
-12.12.2023
-12.12.2023
-22.09.2026
-22.09.2026
-11.12.2017
-04.12.2018
-12.12.2023
-04.12.2018
-11.12.2017
-11.12.2017
-11.12.2017
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-11.12.2017
-20.02.2024
-20.02.2024
-11.12.2017
 11.12.2017
 20.12.2022
 11.12.2017
@@ -3196,38 +3443,38 @@ Beschluss
 12.12.2023
 20.12.2022
 12.12.2023
+12.12.2023
+12.12.2023
+21.06.2011
+10.12.2014
+27.06.2017
+11.12.2017
+12.12.2023
+12.12.2023
+12.12.2023
+05.11.2019
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+30.06.2026
+12.12.2023
+20.12.2022
+10.12.2014
+27.06.2017
+12.12.2022
+12.12.2023
+12.12.2023
+12.12.2023
+30.06.2026
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
 
-53
+54
 
 Inkrafttreten
-01.10.2026
-01.01.2019
-01.01.2018
-01.01.2024
-01.01.2024
-01.01.2018
-01.01.2024
-01.01.2024
-01.01.2018
-01.01.2024
-01.01.2024
-01.10.2026
-01.10.2026
-01.01.2018
-01.01.2019
-01.01.2024
-01.01.2019
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2018
-01.03.2024
-01.03.2024
-01.01.2018
 01.01.2018
 01.01.2023
 01.01.2018
@@ -3252,36 +3499,36 @@ Inkrafttreten
 01.01.2024
 01.01.2023
 01.01.2024
+01.01.2024
+01.01.2024
+01.07.2011
+01.01.2015
+01.09.2017
+01.01.2018
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2020
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.11.2026
+01.01.2024
+01.01.2023
+01.01.2015
+01.09.2017
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2024
+01.11.2026
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 
 Quelle (ASF seit 2002)
-2026_069
-2018_113
-2017_114
-2023_119
-2023_119
-2017_114
-2023_119
-2023_119
-2017_114
-2023_119
-2023_119
-2026_069
-2026_069
-2017_114
-2018_113
-2023_119
-2018_113
-2017_114
-2017_114
-2017_114
-2023_119
-2023_119
-2023_119
-2023_119
-2017_114
-2024_017
-2024_017
-2017_114
 2017_114
 2022_147
 2017_114
@@ -3306,217 +3553,6 @@ Quelle (ASF seit 2002)
 2023_119
 2022_147
 2023_119
-
-710.11
-
-Raumplanungs- und Baugesetz – R
-Berührtes Element
-Art. 84 Abs. 1, i)
-Art. 84 Abs. 1, k)
-Art. 85
-Art. 85
-Art. 85
-Art. 85
-Art. 85 Abs. 1, a)
-Art. 85 Abs. 1, b)
-Art. 85 Abs. 1, b1)
-Art. 85 Abs. 1, d)
-Art. 85 Abs. 1, d)
-Art. 85 Abs. 1, d1)
-Art. 85 Abs. 1, e)
-Art. 85 Abs. 1, f1)
-Art. 85 Abs. 1, j)
-Art. 86 Abs. 1, d)
-Art. 87
-Art. 87
-Art. 87
-Art. 87 Abs. 1, a)
-Art. 87 Abs. 1, b)
-Art. 87 Abs. 1, b1)
-Art. 87 Abs. 1, c1)
-Art. 87 Abs. 1, d)
-Art. 87 Abs. 1, e1)
-Art. 87 Abs. 1, e2)
-Art. 87 Abs. 1, g)
-Art. 87 Abs. 2
-Art. 87 Abs. 2, a)
-Art. 87 Abs. 2, b)
-Art. 87 Abs. 2, c)
-Art. 87 Abs. 2, d)
-Art. 87 Abs. 2, e)
-Art. 87 Abs. 2, f)
-Art. 87 Abs. 2, g)
-Art. 87 Abs. 3
-Art. 87a
-Art. 88
-Art. 89
-Art. 89 Abs. 4
-Art. 89a
-Art. 94
-Art. 95
-Art. 98
-Art. 110 Abs. 5
-Art. 111 Abs. 1
-Art. 111 Abs. 2
-Art. 113a
-Anhang 4
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-Beschluss
-12.12.2023
-12.12.2023
-21.06.2011
-10.12.2014
-27.06.2017
-11.12.2017
-12.12.2023
-12.12.2023
-12.12.2023
-05.11.2019
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-20.12.2022
-10.12.2014
-27.06.2017
-12.12.2022
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2023
-12.12.2022
-19.06.2017
-19.06.2017
-12.12.2023
-19.06.2017
-10.12.2014
-27.05.2014
-19.06.2017
-20.02.2024
-20.02.2024
-20.02.2024
-12.12.2023
-22.09.2026
-
-54
-
-Inkrafttreten
-01.01.2024
-01.01.2024
-01.07.2011
-01.01.2015
-01.09.2017
-01.01.2018
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2020
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2023
-01.01.2015
-01.09.2017
-01.01.2023
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2023
-01.07.2017
-01.07.2017
-01.01.2024
-01.07.2017
-01.01.2015
-01.07.2014
-01.07.2017
-01.03.2024
-01.03.2024
-01.03.2024
-01.01.2024
-01.10.2026
-
-Quelle (ASF seit 2002)
 2023_119
 2023_119
 2011_061
@@ -3531,6 +3567,7 @@ Quelle (ASF seit 2002)
 2023_119
 2023_119
 2023_119
+2026_053
 2023_119
 2022_147
 2014_100
@@ -3539,10 +3576,190 @@ Quelle (ASF seit 2002)
 2023_119
 2023_119
 2023_119
+2026_053
 2023_119
 2023_119
 2023_119
 2023_119
+
+710.11
+
+Raumplanungs- und Baugesetz – R
+Berührtes Element
+Art. 87 Abs. 1, g)
+Art. 87 Abs. 2
+Art. 87 Abs. 2, a)
+Art. 87 Abs. 2, b)
+Art. 87 Abs. 2, c)
+Art. 87 Abs. 2, d)
+Art. 87 Abs. 2, e)
+Art. 87 Abs. 2, f)
+Art. 87 Abs. 2, g)
+Art. 87 Abs. 3
+Art. 87a
+Art. 87a
+Art. 88
+Art. 88 Abs. 1
+Art. 88 Abs. 3
+Art. 88 Abs. 4
+Art. 88 Abs. 4a
+Art. 89
+Art. 89 Abs. 3
+Art. 89 Abs. 4
+Art. 89 Abs. 4
+Art. 89a
+Art. 90 Abs. 1
+Art. 90 Abs. 2
+Art. 90 Abs. 3
+Art. 92 Abs. 1
+Art. 93 Abs. 1
+Art. 94
+Art. 94 Abs. 1
+Art. 94 Abs. 1a
+Art. 94 Abs. 2
+Art. 94 Abs. 2a
+Art. 94 Abs. 5
+Art. 95
+Art. 98
+Art. 98 Abs. 2
+Art. 110 Abs. 5
+Art. 111 Abs. 1
+Art. 111 Abs. 2
+Art. 113a
+Anhang 4
+
+Änderungstyp
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+Beschluss
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2023
+12.12.2022
+30.06.2026
+19.06.2017
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+19.06.2017
+30.06.2026
+12.12.2023
+30.06.2026
+19.06.2017
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+10.12.2014
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+30.06.2026
+27.05.2014
+19.06.2017
+30.06.2026
+20.02.2024
+20.02.2024
+20.02.2024
+12.12.2023
+22.09.2026
+
+55
+
+Inkrafttreten
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2023
+01.11.2026
+01.07.2017
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.07.2017
+01.11.2026
+01.01.2024
+01.11.2026
+01.07.2017
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.01.2015
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.11.2026
+01.07.2014
+01.07.2017
+01.11.2026
+01.03.2024
+01.03.2024
+01.03.2024
+01.01.2024
+01.10.2026
+
+Quelle (ASF seit 2002)
 2023_119
 2023_119
 2023_119
@@ -3554,13 +3771,31 @@ Quelle (ASF seit 2002)
 2023_119
 2023_119
 2022_129
+2026_053
 2017_054
+2026_053
+2026_053
+2026_053
+2026_053
 2017_054
+2026_053
 2023_119
+2026_053
 2017_054
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
 2014_100
+2026_053
+2026_053
+2026_053
+2026_053
+2026_053
 2014_052
 2017_054
+2026_053
 2024_017
 2024_017
 2024_017
