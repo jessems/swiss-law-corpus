@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/772"
 title: "Verordnung vom 27. November 2024 zum Bundesgesetz über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit (Klimaschutz-Verordnung, KlV)"
 short: "KlV"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/772/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2024-772-20260101-de-xml.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/772/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2024-772-20261101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung <br>zum Bundesgesetz über die Ziele im Klimaschutz, die Innovation u
 
 (Klimaschutz-Verordnung, KlV)
 
-vom 27. November 2024 (Stand am 1. Januar 2026)
+vom 27. November 2024 (Stand am 1. November 2026)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 3 Absatz 5, 4 Absatz 2, 6 Absatz 3, 7, 11 Absatz 1 und 13 Absatz 1 des Bundesgesetzes vom 30. September 2022[^1] über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit (KlG) <br>und auf das CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^2],
+gestützt auf die Artikel 3 Absatz 5, 4 Absatz 2, 6 Absatz 3, 7, 10 Absatz 3, 11 Absatz 1 und 13 Absatz 1 des Bundesgesetzes vom 30. September 2022[^1] über die Ziele im Klimaschutz, die Innovation und die Stärkung der Energiesicherheit (KlG) <br>und auf das CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^2],[^3]
 
 verordnet:
 
@@ -33,7 +33,8 @@ Diese Verordnung regelt:
 - b. die Förderung von neuartigen Technologien und Prozessen, die der Umsetzung der Fahrpläne oder einzelner Massnahmen davon dienen (Art. 6 KlG);
 - c. die Absicherung von Risiken von Investitionen in öffentliche Infrastrukturbauten, die für die Erreichung des Netto-Null-Ziels notwendig sind (Art. 7 KlG);
 - d. das Netzwerk für die Anpassung an die und den Schutz vor den Auswirkungen des Klimawandels (Art. 8 KlG);
-- e. den freiwilligen Klimatest zur Überprüfung der klimaverträglichen Ausrichtung der Finanzmittelflüsse (Art. 9 KlG).
+- e. den freiwilligen Klimatest zur Überprüfung der klimaverträglichen Ausrichtung der Finanzmittelflüsse (Art. 9 KlG);
+- f.[^4] die Vorbildfunktion des Bundes und der Kantone (Art. 10 KlG).
 
 ###### Art. 2 Berechnung der Treibhausgasemissionen
 
@@ -43,7 +44,7 @@ Diese Verordnung regelt:
 
 <sup>3</sup> Die Berechnung muss nach den aktuellen wissenschaftlichen Erkenntnissen erfolgen. Das Bundesamt für Umwelt (BAFU) veröffentlicht dazu Empfehlungen.
 
-<sup>4</sup> Für die Umrechnung der Treibhausgasemissionen in CO<sub>2</sub>-Äquivalente (CO<sub>2</sub>eq) sind die Werte gemäss Anhang 1 der CO<sub>2</sub>-Verordnung vom 30. November 2012[^3] zu verwenden.
+<sup>4</sup> Für die Umrechnung der Treibhausgasemissionen in CO<sub>2</sub>-Äquivalente (CO<sub>2</sub>eq) sind die Werte gemäss Anhang 1 der CO<sub>2</sub>-Verordnung vom 30. November 2012[^5] zu verwenden.
 
 # 2. Kapitel: Fahrpläne
 
@@ -60,7 +61,7 @@ Fahrpläne für Unternehmen gemäss Artikel 5 KlG müssen mindestens enthalten:
 - e. einen Absenkpfad für die direkten und die indirekten Emissionen; der Absenkpfad muss soweit technisch möglich linear sein, sich an den Richtwerten nach Artikel 4 KlG orientieren und Zwischenziele für die Jahre 2030 und 2040 beinhalten;
 - f. einen Aufbaupfad für die Anwendung von NET, mit denen die Treibhausgasemissionen, die mit den Massnahmen nach Buchstabe d nicht vermindert werden können, im In- und Ausland bis spätestens 2050 ausgeglichen werden.
 
-<sup>2</sup> Für Fahrpläne für die klimaverträgliche Ausrichtung der Finanzmittelflüsse von Unternehmen der Finanzbranche gelten die Mindestanforderungen an den Transitionsplan nach Artikel 3 Absatz 3 Buchstabe a der Verordnung vom 23. November 2022[^4] über die Berichterstattung über Klimabelange.
+<sup>2</sup> Für Fahrpläne für die klimaverträgliche Ausrichtung der Finanzmittelflüsse von Unternehmen der Finanzbranche gelten die Mindestanforderungen an den Transitionsplan nach Artikel 3 Absatz 3 Buchstabe a der Verordnung vom 23. November 2022[^6] über die Berichterstattung über Klimabelange.
 
 ###### Art. 4 Branchenfahrpläne
 
@@ -159,7 +160,7 @@ Die Massnahmen müssen die folgenden Anforderungen erfüllen:
 Den folgenden Betreibern wird eine Finanzhilfe nur ausgerichtet, wenn sie zusätzlich die nachstehenden Voraussetzungen erfüllen:
 
 - a. Betreiber von Anlagen und Luftfahrzeugen, die am Emissionshandelssystem (EHS) teilnehmen (Art. 15–16*a* CO<sub>2</sub>-Gesetz): wenn sie glaubhaft und nachvollziehbar darlegen, dass die Kosten für die Umsetzung der Massnahmen auch langfristig unverhältnismässig hoch sind und die Massnahmen ohne Finanzhilfe nicht umgesetzt würden;
-- b. Betreiber von Anlagen mit einer Verminderungsverpflichtung (Art. 31 und 31*a* CO<sub>2</sub>-Gesetz): wenn sie glaubhaft und nachvollziehbar darlegen, dass sie ihre Verminderungsverpflichtung nach Artikel 67 oder 68 der CO<sub>2</sub>-Verordnung vom 30. November 2012[^5] auch ohne Berücksichtigung der Wirkung der geförderten Massnahmen einhalten.
+- b. Betreiber von Anlagen mit einer Verminderungsverpflichtung (Art. 31 und 31*a* CO<sub>2</sub>-Gesetz): wenn sie glaubhaft und nachvollziehbar darlegen, dass sie ihre Verminderungsverpflichtung nach Artikel 67 oder 68 der CO<sub>2</sub>-Verordnung vom 30. November 2012[^7] auch ohne Berücksichtigung der Wirkung der geförderten Massnahmen einhalten.
 
 <sup>4</sup> Für Massnahmen, die keinen angemessenen Beitrag an die Erreichung der Ziele nach Artikel 3 KlG leisten oder der Energie- oder Klimapolitik des Bundes nicht entsprechen, werden keine Finanzhilfen ausgerichtet.
 
@@ -186,7 +187,7 @@ Den folgenden Betreibern wird eine Finanzhilfe nur ausgerichtet, wenn sie zusät
 Ein Branchenverband kann ein Gesuch für ein Branchenprogramm einreichen, sofern die Massnahmen ausschliesslich in Unternehmen der Branche umgesetzt werden, die:
 
 - a. weniger als 250 Mitarbeitende beschäftigen; und
-- b. jährlich höchstens fünf Gigawattstunden Wärme und jährlich höchstens eine halbe Gigawattstunde Elektrizität verbrauchen.[^6]
+- b. jährlich höchstens fünf Gigawattstunden Wärme und jährlich höchstens eine halbe Gigawattstunde Elektrizität verbrauchen.[^8]
 
 <sup>4</sup>
 
@@ -441,6 +442,88 @@ Es hat insbesondere folgende Aufgaben:
 
 <sup>5</sup> Es stellt anhand der Ergebnisse des Klimatests den Stand der klimaverträglichen Ausrichtung der Finanzmittelflüsse und des effektiven Beitrags an die Erreichung der Ziele nach Artikel 3 KlG fest. Es veröffentlicht die Ergebnisse und den Anteil der Teilnehmenden in aggregierter Form pro Branche.
 
+# 5a. Kapitel:[^9] Vorbildfunktion von Bund und Kantonen
+
+###### Art. 30a Erreichung des Netto-Null-Ziels
+
+<sup>1</sup> Die zentrale Bundesverwaltung nach Artikel 7 Absatz 1 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^10] (RVOV) mit Ausnahme der Gruppe Verteidigung und des Bundesamtes für Rüstung (armasuisse) erreicht oder übertrifft an ihren Standorten in der Schweiz das Netto-Null-Ziel nach Artikel 3 Absatz 1 KlG bis zum Jahr 2040. Dabei berücksichtigt sie neben den direkten und indirekten Emissionen schrittweise die vor- und nachgelagerten Emissionen.
+
+<sup>2</sup> Die zentrale Bundesverwaltung für ihre Standorte im Ausland, die Armee, die Gruppe Verteidigung und armasuisse erreichen oder übertreffen das Netto-Null-Ziel nach Artikel 3 Absatz 1 KlG bis zum Jahr 2050. Dabei berücksichtigen sie neben den direkten und indirekten Emissionen so weit wie möglich die vor- und nachgelagerten Emissionen.
+
+<sup>3</sup> Das BAFU beschafft die erforderlichen nationalen oder internationalen Bescheinigungen für die Anwendung von NET für die zentrale Bundesverwaltung und die Armee.
+
+<sup>4</sup> Die zentralen Verwaltungen der Kantone, die Verwaltungseinheiten der dezentralen Bundesverwaltung gemäss Anhang 1 RVOV und die verselbstständigten Einheiten des Bundes gemäss Anhang 3 RVOV streben an, das Netto-Null-Ziel nach Artikel 3 Absatz 1 KlG ab dem Jahr 2040 zu erreichen oder zu übertreffen. Dabei berücksichtigen sie neben den direkten und indirekten Emissionen so weit wie möglich die vor- und nachgelagerten Emissionen.
+
+<sup>5</sup>
+
+Die folgenden Emissionen sind in den Zielen der Absätze 1 und 2 durch die zentrale Bundesverwaltung nicht zu berücksichtigen:
+
+- a. nachgelagerte Emissionen, die durch subventionierte Tätigkeiten ausgelöst werden;
+- b. vor- und nachgelagerte Emissionen bei Projekten der internationalen Entwicklungs- und Ostzusammenarbeit, der humanitären Hilfe sowie der Förderung des Friedens und der menschlichen Sicherheit;
+- c. direkte und indirekte sowie vor- und nachgelagerte Emissionen der Gebäude in der Verantwortung des ETH-Bereichs nach Artikel 6 Absatz 3 der Verordnung vom 5. Dezember 2008[^11] über das Immobilienmanagement und die Logistik des Bundes.
+
+###### Art. 30b Bilanzierung und Gesamtsicht durch die zentrale Bundesverwaltung und die Armee
+
+<sup>1</sup> Das Departement für Umwelt, Energie und Kommunikation (UVEK) stellt die Bilanzierung der direkten und indirekten sowie der vor- und nachgelagerten Emissionen der zentralen Bundesverwaltung mit Ausnahme der Gruppe Verteidigung und von armasuisse sicher.
+
+<sup>2</sup> Es erstellt eine Gesamtsicht über die Erreichung des Netto-Null-Ziels der zentralen Bundesverwaltung für die Standorte im Inland mit Ausnahme der Gruppe Verteidigung und armasuisse und koordiniert die Arbeiten, die zur Erstellung der Gesamtsicht erforderlich sind. Dazu definiert es insbesondere die durch die zentrale Bundesverwaltung und die Armee angewandten Methoden und Standards.
+
+<sup>3</sup> Das Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) stellt die Bilanzierung der direkten und indirekten sowie der vor- und nachgelagerten Emissionen der Armee, der Gruppe Verteidigung und von armasuisse sicher.
+
+<sup>4</sup> Es erstellt eine Gesamtsicht über die Erreichung des Netto-Null-Ziels durch die Armee, die Gruppe Verteidigung und armasuisse.
+
+###### Art. 30c Fahrpläne für die zentrale Bundesverwaltung und die Armee: Koordination und Erarbeitung
+
+<sup>1</sup> Die Departemente und die Bundeskanzlei sind für die Erreichung des Netto-Null-Ziels in ihrem jeweiligen Zuständigkeitsbereich verantwortlich.
+
+<sup>2</sup> Die Departemente bestimmen ihre Schlüsselverwaltungseinheiten, die über wichtige Hebel für die Erreichung des Netto-Null-Ziels sowie für die Umsetzung von Massnahmen verfügen und wesentlich zur Reduktion der Emissionen beitragen können.
+
+<sup>3</sup> Die Departemente, die Bundeskanzlei und die Schlüsselverwaltungseinheiten erstellen für ihre Bereiche die Fahrpläne für die Erreichung des Netto-Null-Ziels.
+
+<sup>4</sup> Das UVEK erstellt für die Standorte der zentralen Bundesverwaltung im Inland mit Ausnahme der Gruppe Verteidigung und armasuisse einen Gesamtfahrplan; dieser basiert auf den Fahrplänen der Departemente und der Bundeskanzlei. Für die Standorte der zentralen Bundesverwaltung im Ausland erstellt es einen separaten Fahrplan.
+
+<sup>5</sup> Das VBS erstellt für die Armee, die Gruppe Verteidigung und armasuisse einen separaten Fahrplan.
+
+<sup>6</sup> Der Bundesrat beschliesst den Gesamtfahrplan und den Fahrplan für die Standorte im Ausland nach Absatz 4 sowie den Fahrplan des VBS nach Absatz 5. Bei Bedarf beauftragt er die Departemente und die Bundeskanzlei, ihre Fahrpläne nach Absatz 3 an den von ihm beschlossenen Gesamtfahrplan anzupassen.
+
+<sup>7</sup> Die Fahrpläne für die Standorte im Inland werden erstmals für die Legislaturperiode 2027–2031 erstellt und danach im Hinblick auf die jeweils nächste Legislaturperiode aktualisiert. Der erste Fahrplan für die Standorte der zentralen Bundesverwaltung im Ausland wird erstmals für die Legislaturperiode 2031–2035 erstellt. Der Gesamtfahrplan, der Fahrplan für die Standorte im Ausland sowie der Fahrplan des VBS werden publiziert.
+
+###### Art. 30d Fahrpläne für die zentrale Bundesverwaltung und die Armee: Inhalt
+
+<sup>1</sup> Ein Fahrplan umfasst die Emissionen, für welche die erstellende Verwaltungseinheit die Entscheidkompetenz hat und die Finanzierungsentscheide trifft.
+
+<sup>2</sup>
+
+Er muss mindestens enthalten:
+
+- a. eine Bilanzierung der direkten und indirekten sowie vor- und nachgelagerten Emissionen;
+- b. eine Beschreibung der bestehenden Anlagen und Prozesse;
+- c. eine Analyse, die zeigt, mit welchen Lösungen in welchem Umfang Treibhausgasemissionen zur Erreichung des Netto-Null-Ziels vermindert und NET angewendet werden können;
+- d. die gestützt auf die Analyse nach Buchstabe c zu ergreifenden Massnahmen zur Verminderung der Treibhausgasemissionen oder zur Anwendung von NET;
+- e. einen Absenkpfad für die direkten und die indirekten sowie die vor- und nachgelagerten Emissionen; die für die Erreichung des Netto-Null-Ziels erforderlichen Absenkpfade müssen, soweit technisch möglich und finanzierbar, kontinuierlich sein und Zwischenziele beinhalten;
+- f. je einen, so weit finanzierbar, kontinuierlichen Aufbaupfad für die Anwendung von NET, mit denen die direkten und die indirekten respektive die vor- und nachgelagerten Emissionen, die mit den Massnahmen nach Buchstabe d nicht vermindert werden können, bis spätestens im Netto-Null-Zieljahr gemäss Artikel 30*a* Absätze 1 und 2 ausgeglichen werden;
+- g. die zu ergreifenden Massnahmen zur Anpassung an den Klimawandel nach Artikel 8 KlG.
+
+###### Art. 30e Berichterstattung der zentralen Bundesverwaltung und der Armee
+
+<sup>1</sup> Die Departemente und die Bundeskanzlei sorgen dafür, dass die Rohdaten, die für die Berechnung der direkten und indirekten sowie vor- und nachgelagerten Emissionen der zentralen Bundesverwaltung mit Ausnahme der Gruppe Verteidigung und von armasuisse nötig sind, dem UVEK jährlich mittels zentraler Kollaborationsplattform übermittelt werden.
+
+<sup>2</sup> Das UVEK berechnet sämtliche Emissionen für die zentrale Bundesverwaltung mit Ausnahme der Gruppe Verteidigung und von armasuisse.
+
+<sup>3</sup> Es informiert den Bundesrat ab 2027 in den Jahren, in welchen keine Berichterstattung nach Absatz 4 erfolgt, über den Stand der Zielerreichung der zentralen Bundesverwaltung mit Ausnahme der Gruppe Verteidigung und von armasuisse.
+
+<sup>4</sup> Es erstattet dem Bundesrat nach Abschluss jeder Legislaturperiode, erstmals 2032, Bericht über die Zielerreichung bei der Reduktion der direkten und indirekten sowie der vor- und nachgelagerten Emissionen sowie über die Massnahmen zur Anpassung an den Klimawandel in der zentralen Bundesverwaltung mit Ausnahme der Gruppe Verteidigung und von armasuisse. Der Bericht wird publiziert.
+
+<sup>5</sup> Das VBS berechnet sämtliche Emissionen der Armee, der Gruppe Verteidigung und von armasuisse.
+
+<sup>6</sup> Es erstattet dem Bundesrat nach Abschluss jeder Legislaturperiode, erstmals 2032, Bericht über die Zielerreichung bei der Reduktion der direkten und indirekten sowie der vor- und nachgelagerten Emissionen und über die Massnahmen zur Anpassung an den Klimawandel in der Armee, der Gruppe Verteidigung und bei armasuisse. Der Bericht wird publiziert.
+
+###### Art. 30f Grundlagen für die Kantone, die dezentrale Bundesverwaltung und die verselbstständigten Einheiten des Bundes
+
+<sup>1</sup> Die zuständigen Fachstellen der zentralen Bundesverwaltung stellen den Kantonen, den Verwaltungseinheiten der dezentralen Bundesverwaltung gemäss Anhang 1 RVOV[^12] und den verselbstständigten Einheiten des Bundes gemäss Anhang 3 RVOV themenspezifische Umsetzungshilfen zur Bilanzierung von Treibhausgasemissionen sowie Grundlagen, Methoden und Materialien für die Erreichung des Netto-Null-Ziels zur Verfügung und fördern den Wissenstransfer.
+
+<sup>2</sup> Die strategischen Zielen der verselbstständigten Einheiten des Bundes gemäss Anhang 3 RVOV enthalten Vorgaben für die Erreichung des Netto-Null-Ziels.
+
 # 6. Kapitel: Schlussbestimmungen
 
 ###### Art. 31 Beratung der Vollzugsbehörden
@@ -459,13 +542,13 @@ Es hat insbesondere folgende Aufgaben:
 
 <sup>4</sup> Das BAFU veröffentlicht jährlich die Ergebnisse der Schätzungen.
 
-###### Art. 33 Anpassung von Anhang 1
+###### Art. 33[^13] Anpassung von Anhang 1
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation passt Anhang 1 an die wissenschaftliche Entwicklung an.
+Das UVEK passt Anhang 1 an die wissenschaftliche Entwicklung an.
 
 ###### Art. 34 Änderungen eines anderen Erlasses
 
-Die Änderung der Energieverordnung vom 1. November 2017[^7] wird in Anhang 3 geregelt.
+Die Änderung der Energieverordnung vom 1. November 2017[^14] wird in Anhang 3 geregelt.
 
 ###### Art. 35 Inkrafttreten
 
@@ -479,7 +562,7 @@ Anhang 1
 
 ## 1 Kategorisierung: Grundsatz
 
-Die Kategorisierung der vor- und nachgelagerten Emissionen richtet sich nach dem Stand der Wissenschaft, namentlich nach dem Standard «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» (2011)[^8] des Greenhouse Gas Protocol.
+Die Kategorisierung der vor- und nachgelagerten Emissionen richtet sich nach dem Stand der Wissenschaft, namentlich nach dem Standard «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» (2011)[^15] des Greenhouse Gas Protocol.
 
 ## 2 Kategorien vorgelagerter Emissionen
 
@@ -543,7 +626,7 @@ Anhang 2
 - 3.1
   Das abgeschiedene CO<sub>2</sub> muss aus einer der folgenden Anlagen oder Quellen stammen:
   - a. Anlagen mit prozessbedingten CO<sub>2</sub>-Emissionen, wie Anlagen zur Herstellung von Zementklinkern;
-  - b. Anlagen, deren Hauptzweck die Entsorgung von Siedlungs- oder Sonderabfällen nach Artikel 3 Buchstaben a und c der Abfallverordnung vom 4. Dezember 2015[^9] ist;
+  - b. Anlagen, deren Hauptzweck die Entsorgung von Siedlungs- oder Sonderabfällen nach Artikel 3 Buchstaben a und c der Abfallverordnung vom 4. Dezember 2015[^16] ist;
   - c. bestehende Anlagen für die Produktion von Hochtemperaturprozesswärme von 800 Grad Celsius oder mehr;
   - d. biogene Quellen;
   - e. Atmosphäre.
@@ -567,15 +650,22 @@ Anhang 3
 
 # Änderung eines anderen Erlasses
 
-…[^10]
+…[^17]
 
 [^1]: SR 814.310
 [^2]: SR 641.71
-[^3]: SR 641.711
-[^4]: SR 221.434
+[^3]: Fassung gemäss Ziff. I der V vom 9. Sept. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 478).
+[^4]: Eingefügt durch Ziff. I der V vom 9. Sept. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 478).
 [^5]: SR 641.711
-[^6]: Fassung gemäss Ziff. III der V vom 19. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 788).
-[^7]: SR 730.01
-[^8]: Der «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» des Greenhouse Gas Protocol kann kostenlos abgerufen werden unter: www.ghgprotocol.org > Standards & Guidance > Scope 3 Standard.
-[^9]: SR 814.600
-[^10]: Die Änd. kann unter AS 2024 772 konsultiert werden.
+[^6]: SR 221.434
+[^7]: SR 641.711
+[^8]: Fassung gemäss Ziff. III der V vom 19. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 788).
+[^9]: Eingefügt durch Ziff. I der V vom 9. Sept. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 478).
+[^10]: SR 172.010.1
+[^11]: SR 172.010.21
+[^12]: SR 172.010.1
+[^13]: Fassung gemäss Ziff. I der V vom 9. Sept. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 478).
+[^14]: SR 730.01
+[^15]: Der «Corporate Value Chain (Scope 3) Accounting and Reporting Standard» des Greenhouse Gas Protocol kann kostenlos abgerufen werden unter: www.ghgprotocol.org > Standards & Guidance > Scope 3 Standard.
+[^16]: SR 814.600
+[^17]: Die Änd. kann unter AS 2024 772 konsultiert werden.
