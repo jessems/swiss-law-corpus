@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Verordnung vom 26. Oktober 2016 über das automatisierte Polizeifahndungssystem (RIPOL-Verordnung)"
 lang: "de"
-version: "2026-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2016-665-20261001-de-xml-1.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2016-665-20261101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das automatisierte Polizeifahndungssystem
 
 (RIPOL-Verordnung)
 
-vom 26. Oktober 2016 (Stand am 1. Oktober 2026)
+vom 26. Oktober 2016 (Stand am 1. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -352,41 +352,43 @@ Anhang 1
 
 # Berechtigung zur Bearbeitung oder Ansicht von im RIPOL gespeicherten Daten
 
-- A = Ansicht
-- M = Mutation
+A = Ansicht
+
+M = Mutation
 
 Abkürzungen
 
-- fedpol I Im Bundesamt für Polizei: die für das RIPOL zuständigen Dienststellen, der Bereich Ausweise sowie die Abteilung Einsatz- und Alarmzentrale–SIRENE CH.
-- fedpol II Im Bundesamt für Polizei: die Abteilung Recht, die Abteilung Data Compliance sowie die Staatliche Identitätsstelle.
-- fedpol III Im Bundesamt für Polizei: die Bundeskriminalpolizei, der Bundessicherheitsdienst, die für die Bearbeitung von biometrischen erkennungsdienstlichen Daten zuständigen Dienststellen, die für präventiv-polizeiliche bzw. verwaltungspolizeiliche Massnahmen zur Abwendung einer Gefahr der inneren oder äusseren Sicherheit zuständige Dienststelle, die für den internationalen polizeilichen Informationsaustausch bei Sportveranstaltungen zuständige Dienststelle, die für den Interpol-Schriftverkehr zuständigen Dienststellen, die Zentralstelle Waffen, die Zentralstelle Explosivstoffe, der Bereich Digitaltechnik, Standards und Public Key Infrastrukturen, der Bereich Technologie, Entwicklung und Analyse (einschliesslich der Zentralstelle Falschgeld), die Meldestelle Geldwäscherei, die Abteilung Operative Polizeikooperation sowie das Kommissariat Polizeiattachés.
-- BA Bundesanwaltschaft
-- BJ Bundesamt für Justiz
-- SEM Staatssekretariat für Migration
-- BD EJPD Beschwerdedienst des EJPD
-- BAZG ZoG Bundesamt für Zoll und Grenzsicherheit, Zollfahndung und GWK
-- BAZG ZIV Bundesamt für Zoll und Grenzsicherheit ohne Zollfahndung und GWK
-- TPO Transportpolizei
-- ZISt Zentrale Inkassostelle der Finanzverwaltung
-- ESBK Eidgenössische Spielbankenkommission
-- MJ Militärjustizbehörden
-- NDB Nachrichtendienst des Bundes
-- PPSP für Personensicherheitsprüfungen zuständige Behörden des Bundes
-- ZIVI Bundesamt für Zivildienst
-- SM Swissmedic
-- KAPO Staatsanwaltschaften und Polizeibehörden der Kantone
-- MIGRA Kantonale, regionale und kommunale Ausländerbehörden, Einbürgerungsbehörden, Ausländerbehörden des Fürstentums Liechtenstein
-- SVSA Strassenverkehrs- und Schifffahrtsämter
-- BAZL Bundesamt für Zivilluftfahrt
-- SECO/KAA Staatssekretariat für Wirtschaft, Kantonale und kommunale Arbeitsämter
-- GSR Gemeinde-, Stadt- und Regionalpolizei
-- LV Vollzugbehörden von Landesverweisungen LV
-- StraMa Straf- und Massnahmenvollzugsbehörden
-- EDA Eidgenössisches Departement für auswärtige Angelegenheiten
-- IP Interpolstellen und Generalsekretariat
-- Mil Sich Militärische Sicherheit
-- AwGB Ausstellende Behörden gem. Ausweisgesetz
-- KW Kantonale Waffenbüros
+| fedpol I | Im Bundesamt für Polizei: die für das RIPOL zuständigen Dienststellen, der Bereich Ausweise sowie die Abteilung Einsatz- und Alarmzentrale – SIRENE CH, ohne die nationale Stelle für die Bearbeitung von Flugpassagierdaten (Passenger Information Unit, PIU). |
+|---|---|
+| fedpol II | Im Bundesamt für Polizei: die Abteilung Recht, die Abteilung Data Compliance, die Staatliche Identitätsstelle sowie PIU. |
+| fedpol III | Im Bundesamt für Polizei: die Bundeskriminalpolizei, der Bundessicherheitsdienst, die für die Bearbeitung von biometrischen erkennungsdienstlichen Daten zuständigen Dienststellen, die für präventiv-polizeiliche bzw. verwaltungspolizeiliche Massnahmen zur Abwendung einer Gefahr der inneren oder äusseren Sicherheit zuständige Dienststelle, die für den internationalen polizeilichen Informationsaustausch bei Sportveranstaltungen zuständige Dienststelle, die für den Interpol-Schriftverkehr zuständigen Dienststellen, die Zentralstelle Waffen, die Zentralstelle Explosivstoffe, der Bereich Digitaltechnik, Standards und Public Key Infrastrukturen, der Bereich Technologie, Entwicklung und Analyse (einschliesslich der Zentralstelle Falschgeld), die Meldestelle Geldwäscherei, die Abteilung Operative Polizeikooperation sowie das Kommissariat Polizeiattachés. |
+| BA | Bundesanwaltschaft |
+| BJ | Bundesamt für Justiz |
+| SEM | Staatssekretariat für Migration |
+| BD EJPD | Beschwerdedienst des EJPD |
+| BAZG ZoG | Bundesamt für Zoll und Grenzsicherheit, Zollfahndung und GWK |
+| BAZG ZIV | Bundesamt für Zoll und Grenzsicherheit ohne Zollfahndung und GWK |
+| TPO | Transportpolizei |
+| ZISt | Zentrale Inkassostelle der Finanzverwaltung |
+| ESBK | Eidgenössische Spielbankenkommission |
+| MJ | Militärjustizbehörden |
+| NDB | Nachrichtendienst des Bundes |
+| PPSP | für Personensicherheitsprüfungen zuständige Behörden des Bundes |
+| ZIVI | Bundesamt für Zivildienst |
+| SM | Swissmedic |
+| KAPO | Staatsanwaltschaften und Polizeibehörden der Kantone |
+| MIGRA | Kantonale, regionale und kommunale Ausländerbehörden, Einbürgerungsbehörden, Ausländerbehörden des Fürstentums Liechtenstein |
+| SVSA | Strassenverkehrs- und Schifffahrtsämter |
+| BAZL | Bundesamt für Zivilluftfahrt |
+| SECO/KAA | Staatssekretariat für Wirtschaft, Kantonale und kommunale Arbeitsämter |
+| GSR | Gemeinde-, Stadt- und Regionalpolizei |
+| LV | Vollzugbehörden von Landesverweisungen LV |
+| StraMa | Straf- und Massnahmenvollzugsbehörden |
+| EDA | Eidgenössisches Departement für auswärtige Angelegenheiten |
+| IP | Interpolstellen und Generalsekretariat |
+| Mil Sich | Militärische Sicherheit |
+| AwGB | Ausstellende Behörden gem. Ausweisgesetz |
+| KW | Kantonale Waffenbüros |
 
 |  | fedpol I | fedpol II | fedpol III | BA | BJ | SEM | BD EJPD | BAZG ZoG | BAZG ZIV | TPO | ZISt | ESBK | MJ | NDB | PPSP | ZIVI | SM | KAPO | MIGRA | SVSA | BAZL | SECO/KAA | GSR | LV | StraMa | EDA | IP | Mil Sich | AwGB | KW |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -406,8 +408,8 @@ Abkürzungen
 | WEB: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Ausweis, -nummer, Ausstellungsland, Herkunft: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Identifikationshinweis, Hinweis, Herkunft: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
-| Personenregistrierungsnummer Ausstellungsland: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
-| PCN: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
+| Personenregistrierungsnummer Ausstellungsland | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
+| PCN | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Akte, Aktennummer, Herkunft: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Bild (Foto), -name, Herkunft, Eingabedatum, Dateiname: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | b. Zusatzpersonalie: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -424,9 +426,9 @@ Abkürzungen
 | Name Ehepartner, Vorname Ehepartner | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Ausweis, -nummer, Ausstellungsland, Herkunft: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Identifikationshinweis, Hinweis, Herkunft: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
-| Personenregistrierungsnummer mit Ausstellungsland: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
+| Personenregistrierungsnummer mit Ausstellungsland | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Akte, Aktennummer, Herkunft: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
-| Revokationsdatum, -grund und ‑hinweis: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
+| Revokationsdatum, -grund und -hinweis: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | c. Signalement (bekannte Person): |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Signalement (automatisch generierte Nummer): | A | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A |  |  | A | A |
 | Erfassung (Erfasser, Eingabedatum und ‑zeit): | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
@@ -440,10 +442,10 @@ Abkürzungen
 | Sprache, gesprochene Worte: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Weitere Details: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | Körpermerkmal, Körperteil, Position und Beschreibung: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
-| Revokationsdatum, -grund und ‑hinweis: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
+| Revokationsdatum, -grund und -hinweis: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  | A | M | A | A | A |  |  | A | A |
 | d. Fahndung: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Fall-Nr. (automatisch generierte Nummer), Version: | A | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  |  | A | A | A | A |  |  | A | A |
-| Art des Verschwindens: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
+| Art des Verschwindens | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
 | Erfassung (Erfasser, Eingabedatum und ‑zeit): | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
 | Original- und aktiver Datenbesitzer: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
 | Mutation (Mutierender, Mutationsdatum und ‑zeit): | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
@@ -466,14 +468,14 @@ Abkürzungen
 | Entweichdatum, -ort: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
 | Fallverbindung, Verbindungsgrund, Fahndungsart, Herkunft: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
 | Dateiname, Dokumenttyp des Anhangs: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
-| Revokationsdatum, -grund, und ‑hinweis: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
-| Erfassung des Anhangs <br>(Erfasser, Eingabedatum und ‑zeit), Dateiname und Beschreibung zum Dokument: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
-| Frist zur freiwilligen Ausreise gewährt: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
-| Rückkehrentscheid mit Einreiseverbot: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
-| Gefährdung durch Drittstaatangehörige: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
-| Rückkehrentscheid ausgesetzt oder aufgeschoben: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
-| Einreise- und Aufenthaltsverweigerungsgrund: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
-| EU-Familienangehörige: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
+| Revokationsdatum, -grund, und -hinweis: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
+| Erfassung des Anhangs (Erfasser, Eingabedatum und ‑zeit), Dateiname und Beschreibung zum Dokument: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
+| Frist zur freiwilligen Ausreise gewährt | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
+| Rückkehrentscheid mit Einreiseverbot | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
+| Gefährdung durch Drittstaatangehörige | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
+| Rückkehrentscheid ausgesetzt oder aufgeschoben | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
+| Einreise- und Aufenthaltsverweigerungsgrund | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
+| EU-Familienangehörige | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
 | Meldung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Gültigkeit der Meldung: | A | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  |  | A | A | A | A |  |  | A | A |
 | Meldungstext: | M | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
@@ -491,7 +493,7 @@ Abkürzungen
 | Anzeigedatum: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
 | Rapportersteller und -datum: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
 | Dienststelle: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
-| Aktenart, -nummer und ‑besitzer: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
+| Aktenart, -nummer und -besitzer: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
 | Auftragsbehörde: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
 | Tatort und -datum, Strasse, Koordinaten: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
 | Warnung: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
@@ -499,7 +501,7 @@ Abkürzungen
 | Modus Operandi, Sachverhalt, Tathilfsmittel, Örtlichkeit, Bemerkung: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
 | Deliktsgut und -betrag, Sachschaden: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
 | Deliktsgut - Codekategorie: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
-| Spurart und -beschreibung, PCN: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
+| Spurart und -beschreibung, PCN | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
 | Deliktsart, Tätergruppe, Phänomen | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
 | Erfassung des Anhangs (Erfasser, Eingabedatum und ‑zeit), Dateiname und Beschreibung zum Dokument: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
 | Fahndung und Verbindungsgrund (Verbindungen zu anderen Fällen), Detail, Besitzer: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A | A |
@@ -550,7 +552,7 @@ Abkürzungen
 | Masseinheit, Kaliber, Material, Sachfarbe: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | A | M |  | A | A | A | A | A | A |
 | Bargeld (Währung und Betrag): | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | A | M |  | A | A | A | A | A | A |
 | Beschreibung, Werk von, Sachwert: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | A | M |  | A | A | A | A | A | A |
-| Steinanzahl, -art, -farbe, und ‑beschreibung, Masseinheit: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | A | M |  | A | A | A | A | A | A |
+| Steinanzahl, -art, -farbe, und -beschreibung, Masseinheit: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | A | M |  | A | A | A | A | A | A |
 | Datenherkunft: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | A | M |  | A | A | A | A | A | A |
 | Foto und -nummer: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | A | M |  | A | A | A | A | A | A |
 | Erfassung (Erfasser, Eingabedatum und ‑zeit), Dateiname, Standard und Beschreibung zum Foto: | M | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | A | A | A | M |  | A | A | A | A | A | A |
@@ -576,7 +578,7 @@ Abkürzungen
 | Erfassung (Erfasser, Eingabedatum und ‑zeit): | M |  | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A |  |
 | Mutation (Mutierender, Mutationsdatum und ‑zeit): | M |  | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A |  |
 | Erfassungsgrund: | M |  | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A |  |
-| Kennzeichen, Kennzeichenart und ‑farbe: | M |  | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A |  |
+| Kennzeichen, Kennzeichenart und -farbe: | M |  | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A |  |
 | Position Kennzeichen, Nation: | M |  | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A |  |
 | Datenherkunft, weitere Details: | M |  | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A |  |
 | Revokationsdatum und -grund: | M |  | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | M | A | M | A | A | M |  | A | A | A | A | A |  |
