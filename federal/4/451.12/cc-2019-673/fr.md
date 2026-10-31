@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/673"
 title: "Ordonnance du 13 novembre 2019 concernant l'Inventaire fédéral des sites construits à protéger en Suisse (OISOS)"
 short: "OISOS"
 lang: "fr"
-version: "2026-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2019-673-20260601-fr-xml-2.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20261101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-673-20261101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance <br>concernant l’Inventaire fédéral des sites construits <br>à p
 
 (OISOS)
 
-du 13 novembre 2019 (État le 1<sup>er</sup> juin 2026)
+du 13 novembre 2019 (État le 1<sup>er</sup> novembre 2026)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 5 de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature <br>et du paysage (LPN)[^1],
+vu les art. 5, al. 1, et 26 de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)[^1],[^2]
 
 arrête:
 
@@ -34,9 +34,9 @@ arrête:
 
 ###### Art. 2 Publication
 
-<sup>1</sup> Les indications prescrites à l’art. 1, al. 3, sont publiées dans le Recueil officiel du droit fédéral sous la forme d’un renvoi (art. 5, al. 1, let. c, de la loi du 18 juin 2004 sur les publications officielles[^2]). Elles sont accessibles en ligne.
+<sup>1</sup> Les indications prescrites à l’art. 1, al. 3, sont publiées dans le Recueil officiel du droit fédéral sous la forme d’un renvoi (art. 5, al. 1, let. c, de la loi du 18 juin 2004 sur les publications officielles[^3]). Elles sont accessibles en ligne.
 
-<sup>2</sup> L’ISOS peut être consulté gratuitement sur le géoportail de la Confédération[^3].
+<sup>2</sup> L’ISOS peut être consulté gratuitement sur le géoportail de la Confédération[^4].
 
 ###### Art. 3 Modifications mineures
 
@@ -84,7 +84,7 @@ L’ISOS distingue entre les catégories d’agglomérations suivantes:
 
 Peuvent en principe être inscrites à l’ISOS les agglomérations habitées en permanence qui:
 
-- a. comptent au moins dix bâtiments principaux sur la première édition de la carte Siegfried[^4], et qui
+- a. comptent au moins dix bâtiments principaux sur la première édition de la carte Siegfried[^5], et qui
 - b. figurent nommément sur la version la plus récente de la carte nationale au moment où l’inventaire est dressé.
 
 <sup>2</sup> Les objets qui font exception à cette règle sont répertoriés dans la catégorie d’agglomération des «cas particuliers».
@@ -139,9 +139,9 @@ Les critères supplémentaires suivants peuvent influer sur l’évaluation d’
 
 Elles reçoivent un des objectifs de sauvegarde suivants sur la base de leur évaluation:
 
-- a. *sauvegarde de la substance ou, respectivement, de l’état existant en tant qu’espace agricole ou libre:* la sauvegarde de la substance signifie sauvegarder intégralement toutes les constructions et installations et tous les espaces libres ainsi que supprimer les interventions parasites; la sauvegarde de l’état existant en tant qu’espace agricole ou libre signifie conserver la végétation et les constructions anciennes essentielles pour l’image du site construit ainsi que supprimer les interventions parasites;
-- b. *sauvegarde de la structure:* la sauvegarde de la structure signifie conserver la disposition et la forme des constructions et des espaces libres ainsi que sauvegarder intégralement les caractéristiques et les éléments essentiels pour la structure;
-- c. *sauvegarde du caractère:*la sauvegarde du caractère signifie maintenir l’équilibre entre les constructions anciennes et nouvelles ainsi que sauvegarder intégralement les éléments qui illustrent le substrat bâti originel et qui sont essentiels pour le caractère.
+- a. *sauvegarde de la substance ou, respectivement, de la surface libre:* la sauvegarde de la substance signifie conserver intégralement toutes les constructions et installations et tous les espaces libres ainsi que supprimer les interventions parasites; la sauvegarde de la surface libre signifie conserver l’état existant en tant que terre agricole ou espace libre, de même que la végétation et les constructions anciennes essentielles pour le site construit, ainsi que supprimer les interventions parasites;
+- b. *sauvegarde de la structure:* la sauvegarde de la structure signifie conserver la disposition et la forme des constructions et des espaces libres ainsi que les éléments et les caractéristiques essentiels pour la structure;
+- c. *sauvegarde du caractère:* la sauvegarde du caractère signifie conserver ou renforcer les qualités du tissu bâti par une association de constructions anciennes et nouvelles, et conserver les éléments qui illustrent la genèse de la partie de site et qui sont essentiels pour le caractère.[^6]
 
 <sup>5</sup> Les parties de site qui ont une valeur relationnelle ne sont évaluées que du point de vue de leur signification pour le site. Il convient d’éviter à l’intérieur de celles-ci toute intervention qui pourrait avoir des répercussions négatives sur les parties de site qui ont une valeur propre.
 
@@ -151,21 +151,25 @@ Elles reçoivent un des objectifs de sauvegarde suivants sur la base de leur év
 
 <sup>1</sup> Dans le cadre de l’accomplissement de tâches de la Confédération, les interventions qui n’ont pas d’effets sur la réalisation des objectifs de sauvegarde ne représentent pas une atteinte et sont admissibles. De légères atteintes sont également admissibles si elles sont justifiées par un intérêt qui prime l’intérêt à protéger l’objet.
 
+<sup>1bis</sup> Si, en cas d’interventions en zone à bâtir, l’accomplissement d’une tâche de la Confédération repose uniquement sur une autorisation fédérale au sens de l’art. 2, al. 1, let. b, LPN, ces interventions dans un objet sont admissibles à l’égard de la protection des sites construits si l’élément à évaluer pour l’autorisation n’a pas d’effet sur le site construit. Elles ne sont pas subordonnées à l’obligation d’expertise par une commission fédérale au sens de l’art 7, al. 2, LPN.[^7]
+
 <sup>2</sup> Lors d’interventions sensibles dans le cadre de l’accomplissement d’une tâche de la Confédération, on ne peut procéder à une pesée des intérêts qu’en présence d’intérêts équivalents ou supérieurs, d’importance nationale également. Des atteintes sensibles à un objet ne sont admissibles que si elles sont justifiées par un intérêt d’importance nationale qui prime l’intérêt à protéger l’objet.
 
 <sup>3</sup> Lorsque plusieurs interventions susceptibles d’être autorisées individuellement sont liées, du point de vue matériel, spatial ou temporel, ou lorsqu’il est prévisible qu’une intervention admissible en entraîne d’autres, il convient d’évaluer aussi leurs effets cumulés sur l’objet.
 
 <sup>4</sup> Lorsqu’une atteinte est considérée comme admissible suite à la pesée des intérêts, elle doit être aussi limitée que possible. Son auteur doit tenir compte de la règle selon laquelle les qualités culturelles des objets, notamment leurs qualités urbanistiques, méritent d’être ménagées le plus possible.
 
-###### Art. 11 Prise en compte par les cantons
+###### Art. 11 Prise en compte par les cantons et les communes[^8]
 
-<sup>1</sup> Les cantons tiennent compte de l’ISOS lors de l’établissement de leurs planifications, en particulier des plans directeurs, conformément aux art. 6 à 12 de la loi du 22 juin 1979 sur l’aménagement du territoire (LAT)[^5].
+<sup>1</sup> Les cantons tiennent compte de l’ISOS lors de l’établissement de leurs planifications, en particulier des plans directeurs, conformément aux art. 6 à 12 de la loi du 22 juin 1979 sur l’aménagement du territoire (LAT)[^9].
 
 <sup>2</sup> Ils veillent à ce que l’ISOS soit pris en compte sur la base des plans directeurs cantonaux, en particulier lors de l’établissement des plans d’affectation au sens des art. 14 à 20 LAT.
 
+<sup>3</sup> Lors de l’établissement de leurs planifications, les cantons et les communes ont la possibilité de s’écarter des objectifs de sauvegarde si une pesée des intérêts effectuée conformément à l’art. 3 de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire[^10] permet d’établir que d’autres intérêts prévalent.[^11]
+
 ###### Art. 12 Aides financières
 
-Les aides financières accordées par la Confédération pour les mesures de conservation et de valorisation des objets sont régies par les art. 13 à 14*a* LPN et 4 à 12*a* de l’ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage[^6].
+Les aides financières accordées par la Confédération pour les mesures de conservation et de valorisation des objets sont régies par les art. 13 à 14*a* LPN et 4 à 12*a* de l’ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage[^12].
 
 ###### Art. 13 Informations et conseils
 
@@ -173,7 +177,7 @@ L’OFC veille à informer et à conseiller les autorités et le grand public qu
 
 ###### Art. 14 Abrogation d’un autre acte
 
-L’ordonnance du 9 septembre 1981 concernant l’Inventaire fédéral des sites construits à protéger en Suisse[^7] est abrogée.
+L’ordonnance du 9 septembre 1981 concernant l’Inventaire fédéral des sites construits à protéger en Suisse[^13] est abrogée.
 
 ###### Art. 15 Entrée en vigueur
 
@@ -358,7 +362,6 @@ Annexe 1
 | BE | 919 | Moosaffoltern (Rapperswil) | Weiler |
 | BE | 922 | Möriswil (Wohlen bei Bern) | Weiler |
 | BE | 927 | Mötschwil | Weiler |
-| BE | 929 | Moutier | village urbanisé |
 | BE | 931 | Mühleberg, Kraftwerk (Mühleberg) | Spezialfall |
 | BE | 934 | Mülchi | Dorf |
 | BE | 940 | Münchenwiler | Dorf |
@@ -554,11 +557,11 @@ Annexe 1
 | GR | 1934 | Almens (Domleschg) | Dorf |
 | GR | 1935 | Alvaneu (Albula/Alvra) | Dorf |
 | GR | 1937 | Alvaschein (Albula/Alvra) | Dorf |
-| GR | 1938 | Andeer | vitg |
+| GR | 1938 | Andeer | Dorf |
 | GR | 1943 | Ardez (Scuol) | vitg |
 | GR | 1946 | Augio (Rossa) | villaggio |
 | GR | 1950 | Bergün/Bravuogn (Bergün Filisur) | vitg |
-| GR | 1951 | Bever | vitg |
+| GR | 1951 | Bever | Dorf |
 | GR | 1953 | Bodio/Cauco (Calanca) | villaggio |
 | GR | 6292 | Bondo (Bregaglia) | villaggio |
 | GR | 2320 | Borgonovo (Bregaglia) | villaggio |
@@ -585,7 +588,9 @@ Annexe 1
 | GR | 2049 | Fürstenau | Kleinstadt/Flecken |
 | GR | 2059 | Guarda (Scuol) | vitg |
 | GR | 2060 | Haldenstein | Dorf |
+| GR | 2061 | Hinterrhein (Rheinwald) | Dorf |
 | GR | 2063 | Ilanz (Ilanz/Glion) | Kleinstadt/Flecken |
+| GR | 2065 | Jenaz | Dorf |
 | GR | 2066 | Jenins | Dorf |
 | GR | 2075 | Landarenca (Calanca) | casale/piccolo villaggio |
 | GR | 2080 | Latsch (Bergün Filisur) | vitg |
@@ -603,18 +608,17 @@ Annexe 1
 | GR | 2123 | Mulegns (Surses) | vitg |
 | GR | 2125 | Müstair (Val Müstair) | vitg |
 | GR | 2130 | Obermutten (Thusis) | Weiler |
-| GR | 2146 | Pignia (Andeer) | vitg |
-| GR | 2153 | Pontresina | cas spezial |
+| GR | 2146 | Pignia (Andeer) | Dorf |
+| GR | 2153 | Pontresina | Spezialfall |
 | GR | 2155 | Poschiavo | villaggio urbanizzato |
 | GR | 2159 | Präz (Cazis) | Dorf |
 | GR | 2326 | Promontogno (Bregaglia) | villaggio |
 | GR | 2161 | Punt, La (La Punt Chamues-ch) | cas spezial |
 | GR | 2163 | Putz (Luzein) | Weiler |
-| GR | 2171 | Reichenau (Tamins) | Spezialfall |
-| GR | 2172 | Reischen (Zillis-Reischen) | fracziun |
+| GR | 2171 | Reichenau (Tamins, Domat/Ems, Bonaduz) | Spezialfall |
+| GR | 2172 | Reischen (Zillis-Reischen) | Weiler |
 | GR | 2176 | Riom (Surses) | vitg |
 | GR | 2181 | Rossa | villaggio |
-| GR | 2183 | Roveredo con Ai Rogg, Beffeno, Carasole, Guerra, Mot, Rugno, San Fedele, San Giulio (Roveredo) | villaggio urbanizzato |
 | GR | 2194 | Salouf (Surses) | vitg |
 | GR | 2195 | Samedan | vitg urban |
 | GR | 2199 | San Vittore | villaggio |
@@ -648,13 +652,14 @@ Annexe 1
 | GR | 2277 | Trun | vitg urban |
 | GR | 2283 | Tschlin (Valsot) | vitg |
 | GR | 2295 | Valendas (Safiental) | Dorf |
+| GR | 2296 | Vals-Platz (Vals) | Dorf |
 | GR | 2300 | Vella (Lumnezia) | vitg |
 | GR | 2331 | Vicosoprano (Bregaglia) | villaggio |
 | GR | 2305 | Vnà (Valsot) | vitg |
 | GR | 2306 | Vrin (Lumnezia) | vitg |
 | GR | 2309 | Waltensburg/Vuorz (Breil/Brigels) | vitg |
 | GR | 2313 | Zernez | vitg urban |
-| GR | 2315 | Zillis (Zillis-Reischen) | vitg |
+| GR | 2315 | Zillis (Zillis-Reischen) | Dorf |
 | GR | 2318 | Zuoz | vitg |
 | JU | 2332 | Alle | village urbanisé |
 | JU | 2338 | Beurnevésin | village |
@@ -676,6 +681,7 @@ Annexe 1
 | JU | 2399 | Miécourt (La Baroche) | village |
 | JU | 2402 | Montenol (Clos du Doubs) | hameau |
 | JU | 2405 | Montignez (Basse-Allaine) | village |
+| JU | 929 | Moutier | village urbanisé |
 | JU | 2410 | Muriaux | village |
 | JU | 2411 | Noirmont, Le | village urbanisé |
 | JU | 2415 | Peuchapatte, Le (Muriaux) | hameau |
@@ -1457,9 +1463,15 @@ Annexe 2
 | Spezialfall | cas particulier | caso particolare | cas spezial |
 
 [^1]: RS 451
-[^2]: RS 170.512
-[^3]: map.geo.admin.ch
-[^4]: La première édition de la carte Siegfried est accessible sur map.geo.admin.ch > Cartes affichées > Carte Siegfried Première édition
-[^5]: RS 700
-[^6]: RS 451.1
-[^7]: [RO 1981 1680; 1984 175; 1986 77; 1987 622; 1988 934; 1991 1044; 1992 488, 1976; 1994 2726; 1995 2612; 1997 1628; 2000 1383; 2005 5023; 2009 1015; 2010 1477, 1593 annexe ch. 3; 2011 1659; 2012 1789, 6081; 2013 1339; 2014 2301; 2015 3165; 2016 3177]
+[^2]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2026, en vigueur depuis le 1er nov. 2026 (RO 2026 488).
+[^3]: RS 170.512
+[^4]: map.geo.admin.ch
+[^5]: La première édition de la carte Siegfried est accessible sur map.geo.admin.ch > Cartes affichées > Carte Siegfried Première édition
+[^6]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2026, en vigueur depuis le 1er nov. 2026 (RO 2026 488).
+[^7]: Introduit par le ch. I de l’O du 18 sept. 2026, en vigueur depuis le 1er nov. 2026 (RO 2026 488, 507).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2026, en vigueur depuis le 1er nov. 2026 (RO 2026 488).
+[^9]: RS 700
+[^10]: RS 700.1
+[^11]: Introduit par le ch. I de l’O du 18 sept. 2026, en vigueur depuis le 1er nov. 2026 (RO 2026 488).
+[^12]: RS 451.1
+[^13]: [RO 1981 1680; 1984 175; 1986 77; 1987 622; 1988 934; 1991 1044; 1992 488, 1976; 1994 2726; 1995 2612; 1997 1628; 2000 1383; 2005 5023; 2009 1015; 2010 1477, 1593 annexe ch. 3; 2011 1659; 2012 1789, 6081; 2013 1339; 2014 2301; 2015 3165; 2016 3177]
