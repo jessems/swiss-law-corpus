@@ -3,752 +3,154 @@ jurisdiction: "GL"
 number: "VI C/4/7"
 title: "Verordnung über die Gebühren der Arbeitsmarktbehörde"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/243085/de"
+version: "2026-11-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/4/7/versions/2691/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6792"
-format: "pdf"
+format: "lexwork"
 ---
 
 VI C/4/7
-Verordnung über die Gebühren der
-Arbeitsmarktbehörde *
-Vom 18. Oktober 2011 (Stand 1. Juli 2015)
+
+Verordnung über die Gebühren der Arbeitsmarktbehörde \*
+
+Vom 18.10.2011 (Stand 01.11.2026)
 
 der Regierungsrat,
-gestützt auf Artikel 9 der eidgenössischen Gebührenverordnung (GebV-AuG)
-und Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung1), *
+
+gestützt auf Artikel 9 der eidgenössischen Gebührenverordnung (GebV-AIG)[^1] und Artikel 99 Absatz 1 Buchstabe b der Kantonsverfassung[^2], \*
+
 verordnet:
-Gegenstand und Geltungsbereich *
 
-Art. 1
+###### Art. 1 Gegenstand und Geltungsbereich \*
 
-Für Verfügungen der Arbeitsmarktbehörde aufgrund der ausländerrechtlichen Bestimmungen, insbesondere für die arbeitsmarktlichen Vorentscheide, werden Gebühren erhoben. *
-1
+<sup>1</sup> Für Verfügungen der Arbeitsmarktbehörde aufgrund der ausländerrechtlichen Bestimmungen, insbesondere für die arbeitsmarktlichen Vorentscheide, werden Gebühren erhoben. \*
 
-Art. 1a *
+###### Art. 1a \* Gebühren
 
-Gebühren
+<sup>1</sup> Die Gebühren betragen: \*
 
-1
+- a. \* für den arbeitsmarktlichen Vorentscheid für Drittstaatsangehörige mit Stellenantritt bei einem Schweizer Arbeitgeber gemäss Artikel 40 Absatz 2 des eidgenössischen Ausländer- und Integrationsgesetzes (AIG)[^3] in Verbindung mit Artikel 19, 20 und Artikel 83 Absatz 1 Buchstabe a der eidgenössischen Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)[^4]:
+- b. \* für den arbeitsmarktlichen Vorentscheid für grenzüberschreitende Dienstleistungserbringer mit Sitz in der EU/EFTA von mehr als 90 Tagen pro Jahr gemäss Artikel 40 Absatz 2 des eidgenössischen Ausländer- und Integrationsgesetzes (AIG) in Verbindung mit Artikel 19a, 20a und Artikel 83 Absatz 1 Buchstabe b der eidgenössischen Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE):
+- c. \* für den arbeitsmarktlichen Vorentscheid zur Erteilung einer Arbeitsbewilligung gemäss Artikel 52 VZAE (Asylsuchende mit Bewilligung N) in Verbindung mit Artikel 83 Absatz 2 VZAE sowie Artikel 14–17 der kantonalen Asyl- und Flüchtlingsverordnung (AFV)[^5]:
+- d. \* für die Verfügung einer administrativen Sanktion gemäss Artikel 122 Absätze 1 und 2 AIG:
 
-a.
+<sup>2</sup> Für ausserordentliche oder besonders aufwändige Abklärungen kann ein Zuschlag von bis zu 50 Prozent der jeweiligen Gebühr erhoben werden. \*
 
-b.
+###### Art. 2–3 \* …
 
-c.
+###### Art. 4
 
-d.
+###### Art. 5
 
-Erstmaliger arbeitsmarktlicher Vorentscheid gemäss
-Artikel 40 Absatz 2 des eidgenössischen Ausländergesetzes (AuG) in Verbindung mit Artikel 83 Absatz 1
-der eidgenössischen Verordnung über Zulassung,
-Aufenthalt und Erwerbstätigkeit (VZAE):
-Arbeitsmarktlicher Vorentscheid zur Bewilligungsverlängerung oder -erneuerung, insbesondere gemäss Artikel 19, 19a, 20, 20a und 53 in Verbindung
-mit Artikel 83 Absatz 2 VZAE:
-Arbeitsmarktlicher Vorentscheid zur Verlängerung
-einer Bewilligung um sechs Monate gemäss Artikel
-52 VZAE (Asylsuchende mit Bewilligung N) in Verbindung mit Artikel 83 Absatz 2 VZAE:
-Verfügung einer administrativen Sanktion gemäss
-Artikel 122 Absätze 1 und 2 AuG:
+###### Art. 6
 
-Fr. 95.–
+###### Art. 7
 
-Fr. 95.–
+###### Art. 8 Andere Kosten \*
 
-Fr. 50.–
-Fr. 95.–
+<sup>1</sup> Soweit die Erhebung von Gebühren nicht durch diese Verordnung geregelt ist, richtet sie sich nach der Kostenverordnung[^6]. \*
 
-Art. 2–3 * …
+###### Art. 9 Inkrafttreten \*
 
-1)
+<sup>1</sup> Diese Verordnung tritt am 1. November 2011 in Kraft. Sie ersetzt den Gebührentarif vom 17. September 1990 für Verfügungen des Kantonalen Arbeitsamtes. \*
 
-GS I A/1/1
+###### Art. 10 \* Übergangsbestimmung
+
+<sup>1</sup> Für Gesuche, die zum Zeitpunkt des Inkrafttretens hängig sind, gilt der alte Gebührentarif.
 
 SBE XII/3 188
 
-1
-
-VI C/4/7
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-
-Andere Kosten *
-
-Soweit die Erhebung von Gebühren nicht durch diese Verordnung geregelt
-ist, richtet sie sich nach der Kostenverordnung2). *
-1
-
-Art. 9
-
-Inkrafttreten *
-
-Diese Verordnung tritt am 1. November 2011 in Kraft. Sie ersetzt den Gebührentarif vom 17. September 1990 für Verfügungen des Kantonalen
-Arbeitsamtes. *
-1
-
-Art. 10 *
-
-Übergangsbestimmung
-
-Für Gesuche, die zum Zeitpunkt des Inkrafttretens hängig sind, gilt der alte
-Gebührentarif.
-1
-
-2)
-
-2
-
-GS III G/2
-
-VI C/4/7
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-SBE Fundstelle
-
-22.04.2014
-
-01.09.2014
-
-Erlasstitel
-
-geändert
-
-SBE 2014 26
-
-22.04.2014
-
-01.09.2014
-
-Ingress
-
-geändert
-
-SBE 2014 26
-
-22.04.2014
-
-01.09.2014
-
-Art. 1 Abs. 1
-
-geändert
-
-SBE 2014 26
-
-22.04.2014
-
-01.09.2014
-
-Art. 1 Abs. 1, a.
-
-geändert
-
-SBE 2014 26
-
-22.04.2014
-
-01.09.2014
-
-Art. 1 Abs. 1, b.
-
-geändert
-
-SBE 2014 26
-
-22.04.2014
-
-01.09.2014
-
-Art. 1 Abs. 1, c.
-
-geändert
-
-SBE 2014 26
-
-22.04.2014
-
-01.09.2014
-
-Art. 1 Abs. 1, d.
-
-geändert
-
-SBE 2014 26
-
-22.04.2014
-
-01.09.2014
-
-Art. 2
-
-aufgehoben
-
-SBE 2014 26
-
-22.04.2014
-
-01.09.2014
-
-Art. 3
-
-aufgehoben
-
-SBE 2014 26
-
-22.04.2014
-
-01.09.2014
-
-Art. 5 Abs. 1
-
-geändert
-
-SBE 2014 26
-
-22.04.2014
-
-01.09.2014
-
-Art. 6 Abs. 1
-
-geändert
-
-SBE 2014 26
-
-22.04.2014
-
-01.09.2014
-
-Art. 8 Abs. 1
-
-geändert
-
-SBE 2014 26
-
-22.04.2014
-
-01.09.2014
-
-Art. 9 Abs. 1
-
-geändert
-
-SBE 2014 26
-
-02.07.2015
-
-01.07.2015
-
-Erlasstitel
-
-geändert
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Ingress
-
-geändert
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 1
-
-Sachüberschrift geänd.
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 1 Abs. 1
-
-geändert
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 1 Abs. 1, a.
-
-aufgehoben
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 1 Abs. 1, b.
-
-aufgehoben
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 1 Abs. 1, c.
-
-aufgehoben
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 1 Abs. 1, d.
-
-aufgehoben
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 1 Abs. 1, e.
-
-aufgehoben
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 1a
-
-eingefügt
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 4 Abs. 1
-
-aufgehoben
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 5 Abs. 1
-
-aufgehoben
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 6 Abs. 1
-
-aufgehoben
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 7 Abs. 1
-
-aufgehoben
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 8
-
-Sachüberschrift geänd.
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 8 Abs. 1
-
-geändert
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 9
-
-Sachüberschrift geänd.
-
-SBE 2015 30
-
-02.07.2015
-
-01.07.2015
-
-Art. 10
-
-eingefügt
-
-SBE 2015 30
-
-3
-
-VI C/4/7
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
-Erlasstitel
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 26
-
-Erlasstitel
-
-02.07.2015
-
-01.07.2015
-
-geändert
-
-SBE 2015 30
-
-Ingress
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 26
-
-Ingress
-
-02.07.2015
-
-01.07.2015
-
-geändert
-
-SBE 2015 30
-
-Art. 1
-
-02.07.2015
-
-01.07.2015
-
-Sachüberschrift geänd.
-
-SBE 2015 30
-
-Art. 1 Abs. 1
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 26
-
-Art. 1 Abs. 1
-
-02.07.2015
-
-01.07.2015
-
-geändert
-
-SBE 2015 30
-
-Art. 1 Abs. 1, a.
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 26
-
-Art. 1 Abs. 1, a.
-
-02.07.2015
-
-01.07.2015
-
-aufgehoben
-
-SBE 2015 30
-
-Art. 1 Abs. 1, b.
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 26
-
-Art. 1 Abs. 1, b.
-
-02.07.2015
-
-01.07.2015
-
-aufgehoben
-
-SBE 2015 30
-
-Art. 1 Abs. 1, c.
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 26
-
-Art. 1 Abs. 1, c.
-
-02.07.2015
-
-01.07.2015
-
-aufgehoben
-
-SBE 2015 30
-
-Art. 1 Abs. 1, d.
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 26
-
-Art. 1 Abs. 1, d.
-
-02.07.2015
-
-01.07.2015
-
-aufgehoben
-
-SBE 2015 30
-
-Art. 1 Abs. 1, e.
-
-02.07.2015
-
-01.07.2015
-
-aufgehoben
-
-SBE 2015 30
-
-Art. 1a
-
-02.07.2015
-
-01.07.2015
-
-eingefügt
-
-SBE 2015 30
-
-Art. 2
-
-22.04.2014
-
-01.09.2014
-
-aufgehoben
-
-SBE 2014 26
-
-Art. 3
-
-22.04.2014
-
-01.09.2014
-
-aufgehoben
-
-SBE 2014 26
-
-Art. 4 Abs. 1
-
-02.07.2015
-
-01.07.2015
-
-aufgehoben
-
-SBE 2015 30
-
-Art. 5 Abs. 1
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 26
-
-Art. 5 Abs. 1
-
-02.07.2015
-
-01.07.2015
-
-aufgehoben
-
-SBE 2015 30
-
-Art. 6 Abs. 1
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 26
-
-Art. 6 Abs. 1
-
-02.07.2015
-
-01.07.2015
-
-aufgehoben
-
-SBE 2015 30
-
-Art. 7 Abs. 1
-
-02.07.2015
-
-01.07.2015
-
-aufgehoben
-
-SBE 2015 30
-
-Art. 8
-
-02.07.2015
-
-01.07.2015
-
-Sachüberschrift geänd.
-
-SBE 2015 30
-
-Art. 8 Abs. 1
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 26
-
-Art. 8 Abs. 1
-
-02.07.2015
-
-01.07.2015
-
-geändert
-
-SBE 2015 30
-
-Art. 9
-
-02.07.2015
-
-01.07.2015
-
-Sachüberschrift geänd.
-
-SBE 2015 30
-
-Art. 9 Abs. 1
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 26
-
-Art. 10
-
-02.07.2015
-
-01.07.2015
-
-eingefügt
-
-SBE 2015 30
-
-4
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 18.10.2011 | 01.11.2011 | Erlass | Erstfassung | SBE XII/3 188 |
+| 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Ingress | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 1, a. | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 1, b. | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 1, c. | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 1 Abs. 1, d. | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 2 | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 3 | aufgehoben | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 6 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 8 Abs. 1 | geändert | SBE 2014 26 |
+| 22.04.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 26 |
+| 02.07.2015 | 01.07.2015 | Erlasstitel | geändert | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Ingress | geändert | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 1 | Sachüberschrift geänd. | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 1 Abs. 1 | geändert | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 1 Abs. 1, a. | aufgehoben | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 1 Abs. 1, b. | aufgehoben | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 1 Abs. 1, c. | aufgehoben | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 1 Abs. 1, d. | aufgehoben | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 1 Abs. 1, e. | aufgehoben | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 1a | eingefügt | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 4 Abs. 1 | aufgehoben | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 5 Abs. 1 | aufgehoben | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 6 Abs. 1 | aufgehoben | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 7 Abs. 1 | aufgehoben | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 8 | Sachüberschrift geänd. | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 8 Abs. 1 | geändert | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 9 | Sachüberschrift geänd. | SBE 2015 30 |
+| 02.07.2015 | 01.07.2015 | Art. 10 | eingefügt | SBE 2015 30 |
+| 29.09.2026 | 01.11.2026 | Ingress | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 1 | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 1, a. | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 1, b. | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 1, c. | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 1, d. | geändert | SBE 2026 48 |
+| 29.09.2026 | 01.11.2026 | Art. 1a Abs. 2 | eingefügt | SBE 2026 48 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.10.2011 | 01.11.2011 | Erstfassung | SBE XII/3 188 |
+| Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Erlasstitel | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 30 |
+| Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Ingress | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 30 |
+| Ingress | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 48 |
+| Art. 1 | 02.07.2015 | 01.07.2015 | Sachüberschrift geänd. | SBE 2015 30 |
+| Art. 1 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 30 |
+| Art. 1 Abs. 1, a. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 Abs. 1, a. | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 30 |
+| Art. 1 Abs. 1, b. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 Abs. 1, b. | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 30 |
+| Art. 1 Abs. 1, c. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 Abs. 1, c. | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 30 |
+| Art. 1 Abs. 1, d. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 Abs. 1, d. | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 30 |
+| Art. 1 Abs. 1, e. | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 30 |
+| Art. 1a | 02.07.2015 | 01.07.2015 | eingefügt | SBE 2015 30 |
+| Art. 1a Abs. 1 | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 48 |
+| Art. 1a Abs. 1, a. | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 48 |
+| Art. 1a Abs. 1, b. | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 48 |
+| Art. 1a Abs. 1, c. | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 48 |
+| Art. 1a Abs. 1, d. | 29.09.2026 | 01.11.2026 | geändert | SBE 2026 48 |
+| Art. 1a Abs. 2 | 29.09.2026 | 01.11.2026 | eingefügt | SBE 2026 48 |
+| Art. 2 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 3 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 4 Abs. 1 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 30 |
+| Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 5 Abs. 1 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 30 |
+| Art. 6 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 6 Abs. 1 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 30 |
+| Art. 7 Abs. 1 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 30 |
+| Art. 8 | 02.07.2015 | 01.07.2015 | Sachüberschrift geänd. | SBE 2015 30 |
+| Art. 8 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 8 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 30 |
+| Art. 9 | 02.07.2015 | 01.07.2015 | Sachüberschrift geänd. | SBE 2015 30 |
+| Art. 9 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 10 | 02.07.2015 | 01.07.2015 | eingefügt | SBE 2015 30 |
+
+[^1]: SR 142.209
+[^2]: GS I A/1/1
+[^3]: SR 142.20
+[^4]: SR 142.201
+[^5]: GS VIII E/21/4
+[^6]: GS III G/2
