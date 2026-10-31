@@ -4,8 +4,8 @@ sr: "143.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/96"
 title: "Ordinanza del DFGP del 16 febbraio 2010 sui documenti d'identità dei cittadini svizzeri"
 lang: "it"
-version: "2024-11-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20241111/it/xml/fedlex-data-admin-ch-eli-cc-2010-96-20241111-it-xml.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2010-96-20261101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordinanza del DFGP<br>sui documenti d’identità dei cittadini svizzeri
 
-del 16 febbraio 2010 (Stato 11 novembre 2024)
+del 16 febbraio 2010 (Stato 1° novembre 2026)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
-visti gli articoli 4, 9 capoverso 2 e 58 capoverso 1 dell’ordinanza<br>del 20 settembre 2002[^1] sui documenti d’identità (ODI),
+visti gli articoli 4, 12 capoverso 4 secondo periodo, 14*d* capoverso 2 terzo periodo e 58 capoverso 1 dell’ordinanza del 20 settembre 2002[^1] sui documenti d’identità (ODI),[^2]
 
 ordina:
 
@@ -27,9 +27,9 @@ ordina:
 
 <sup>1</sup> La presente ordinanza si applica ai documenti d’identità di cui all’articolo 1 ODI.
 
-<sup>2</sup> Sono fatte salve le disposizioni dell’ordinanza del DFAE del 13 novembre 2002[^2] concernente l’ordinanza sui documenti d’identità.
+<sup>2</sup> Sono fatte salve le disposizioni dell’ordinanza del DFAE del 13 novembre 2002[^3] concernente l’ordinanza sui documenti d’identità.
 
-###### Art. 2[^3]
+###### Art. 2[^4]
 
 # Capitolo 2: Forma e contenuto
 
@@ -37,23 +37,23 @@ ordina:
 
 ###### Art. 3 Forma
 
-<sup>1</sup> Il passaporto ordinario e quello provvisorio sono rilasciati sotto forma di libretto in formato ID-3[^4].[^5]
+<sup>1</sup> Il passaporto ordinario e quello di emergenza[^5] sono rilasciati sotto forma di libretto in formato ID-3[^6].[^7]
 
-<sup>2</sup> La carta d’identità (CID) è rilasciata in formato carta di credito in formato ID-1[^6].[^7]
+<sup>2</sup> La carta d’identità (CID) è rilasciata in formato carta di credito in formato ID-1[^8].[^9]
 
 ## Sezione 2: Contenuto del documento d’identità
 
 ###### Art. 4 Cognome
 
-<sup>1</sup> Il cognome ufficiale è iscritto in base a quanto figura in Infostar, nel registro del controllo degli abitanti, nell’atto d’origine, nel registro delle famiglie o nel sistema d’informazione per documenti d’identità (ISA).
+<sup>1</sup> Il cognome ufficiale è iscritto in base a quanto figura in Infostar, nel registro del controllo degli abitanti o nel sistema d’informazione per documenti d’identità (ISA).[^10]
 
-<sup>2</sup> Per il rilascio di un passaporto o di una carta d’identità sono disponibili per il cognome al massimo 50 caratteri compresi gli spazi vuoti.[^8]
+<sup>2</sup> Per il rilascio di un passaporto o di una carta d’identità sono disponibili per il cognome al massimo 50 caratteri compresi gli spazi vuoti.[^11]
 
 <sup>3</sup> Se per ragioni di spazio non rientra nel campo disponibile, il cognome usuale è anticipato e iscritto nel campo come ultima componente del cognome, d’intesa con la persona richiedente. I cognomi abbreviati sono iscritti interamente e nell’ordine corretto nella rubrica delle integrazioni d’ufficio del passaporto.
 
-<sup>4</sup> ...[^9]
+<sup>4</sup> …[^12]
 
-###### Art. 4a[^10] Cognome d’affinità
+###### Art. 4a[^13] Cognome d’affinità
 
 <sup>1</sup> Il cognome d’affinità ai sensi della presente ordinanza evidenzia il legame tra due persone coniugate o due partner di un’unione domestica registrata. Su richiesta della persona richiedente, esso può essere iscritto come cognome nel passaporto e nella carta d’identità oppure come complemento ufficiale nel passaporto.
 
@@ -68,9 +68,9 @@ La prima parte del cognome d’affinità è costituita dall’attuale cognome uf
 
 ###### Art. 5 Nome
 
-<sup>1</sup> Il nome è iscritto nello stesso ordine figurante in Infostar, nel registro del controllo degli abitanti, nell’atto d’origine, nel registro delle famiglie o in ISA. Il nome usuale non è contrassegnato.
+<sup>1</sup> Il nome è iscritto nello stesso ordine figurante in Infostar, nel registro del controllo degli abitanti o in ISA. Il nome usuale non è contrassegnato.[^14]
 
-<sup>2</sup> Per il rilascio di un passaporto o di una carta d’identità sono disponibili per il nome al massimo 50 caratteri compresi gli spazi vuoti.[^11]
+<sup>2</sup> Per il rilascio di un passaporto o di una carta d’identità sono disponibili per il nome al massimo 50 caratteri compresi gli spazi vuoti.[^15]
 
 <sup>3</sup> Se per ragioni di spazio non rientra nel campo disponibile, il nome usuale è anticipato e iscritto nel campo come ultima componente non abbreviata del nome, d’intesa con la persona richiedente. I nomi abbreviati sono iscritti interamente e nell’ordine corretto nella rubrica delle integrazioni d’ufficio del passaporto. Su richiesta della persona richiedente il nome usuale può essere iscritto nella rubrica delle integrazioni d’ufficio del passaporto.
 
@@ -80,7 +80,7 @@ La prima parte del cognome d’affinità è costituita dall’attuale cognome uf
 
 <sup>1</sup> La data di nascita è indicata nella successione giorno, mese, anno, con otto cifre e due punti di separazione (gg.mm.aaaa).
 
-<sup>2</sup> Se in Infostar figura soltanto l’anno di nascita, il giorno e il mese di nascita possono essere ripresi da documenti ufficiali esistenti. Se non esistono documenti ufficiali recanti il giorno e il mese di nascita, può essere iscritto il 1° gennaio.[^12]
+<sup>2</sup> Se in Infostar figura soltanto l’anno di nascita, il giorno e il mese di nascita possono essere ripresi da documenti ufficiali esistenti. Se non esistono documenti ufficiali recanti il giorno e il mese di nascita, può essere iscritto il 1° gennaio.[^16]
 
 ###### Art. 7 Sesso
 
@@ -90,7 +90,7 @@ Il sesso è iscritto nel documento d’identità in forma abbreviata (F = femmin
 
 La statura è iscritta in centimetri (cm). Se la statura è omessa in virtù dell’articolo 14 capoverso 4 ODI, nel documento d’identità si iscrivono tre asterischi (***).
 
-###### Art. 9[^13] Luogo d’origine
+###### Art. 9[^17] Luogo d’origine
 
 Il luogo d’origine in Svizzera è iscritto conformemente alla grafia dell’elenco ufficiale dei Comuni della Svizzera dell’Ufficio federale di statistica, seguito dalla sigla ufficiale del relativo Cantone.
 
@@ -98,11 +98,11 @@ Il luogo d’origine in Svizzera è iscritto conformemente alla grafia dell’el
 
 <sup>1</sup> La rubrica delle integrazioni d’ufficio è disponibile unicamente nel passaporto e comprende al massimo 380 caratteri compresi gli spazi vuoti.
 
-<sup>2</sup> Su richiesta della persona richiedente è consentito inserire integrazioni d’ufficio in una lingua nazionale svizzera o in un’altra lingua, se ciò agevola i viaggi della persona richiedente.[^14]
+<sup>2</sup> Su richiesta della persona richiedente è consentito inserire integrazioni d’ufficio in una lingua nazionale svizzera o in un’altra lingua, se ciò agevola i viaggi della persona richiedente.[^18]
 
 <sup>3</sup> Le limitazioni della validità del passaporto sono iscritte sotto forma di integrazioni d’ufficio.
 
-<sup>4</sup> La successiva iscrizione di un complemento ufficiale[^15] o la sua cancellazione dev’essere richiesta all’autorità di rilascio competente, che la documenta. La persona richiedente deve portare con sé il passaporto quando si presenta personalmente all’autorità.
+<sup>4</sup> La successiva iscrizione di un complemento ufficiale[^19] o la sua cancellazione dev’essere richiesta all’autorità di rilascio competente, che la documenta. La persona richiedente deve portare con sé il passaporto quando si presenta personalmente all’autorità.
 
 ###### Art. 11 Firma
 
@@ -112,29 +112,11 @@ Il luogo d’origine in Svizzera è iscritto conformemente alla grafia dell’el
 
 <sup>3</sup> I documenti d’identità non possono essere firmati da un’altra persona.
 
-###### Art. 12 Fotografia
+###### Art. 12[^20] Fotografia
 
-<sup>1</sup> L’autorità di rilascio può consentire di portare con sé una fotografia digitale. Se la persona richiedente intende avvalersi di questa possibilità, lo deve comunicare nel momento in cui richiede il rilascio di un documento d’identità. In questo caso, l’autorità di rilascio invia un link per posta elettronica, tramite il quale è possibile caricare la fotografia digitale nel sistema relativo ai documenti d’identità.[^16]
+I requisiti concernenti la fotografia di cui agli articoli 12 capoverso 4 secondo periodo e 14*d* capoverso 2 terzo periodo ODI sono stabiliti nell’allegato.
 
-<sup>2</sup> La fotografia dev’essere consegnata come immagine a colori (8 bit/pixel) in formato JPEG compresso e di qualità elevata (dimensioni del file pari a circa 700 KB) nonché in formato Baseline (standard). È vietato ritoccarla.[^17]
-
-<sup>3</sup> Ad eccezione dei requisiti riguardanti il formato si devono rispettare le prescrizioni del campionario di fotografie di cui all’articolo 13.
-
-<sup>4</sup>
-
-Per il formato valgono i requisiti seguenti:
-
-- a. la dimensione dell’immagine deve essere di 1980 × 1440 pixel (altezza × larghezza);
-- b. la distanza fra gli occhi (da pupilla a pupilla) deve corrispondere al 15–20 per cento della larghezza dell’immagine;
-- c.[^18] gli occhi devono essere situati in una zona compresa tra il 50 e il 60 per cento dell’altezza dell’immagine misurata dal margine inferiore.
-
-<sup>5</sup> La fotografia portata dalla persona richiedente è controllata con l’ausilio di un’immagine registrata sul posto e ulteriormente trattata nel sistema. Non esiste alcun diritto all’uso della fotografia se essa non soddisfa tutti i requisiti.
-
-<sup>6</sup> Il fatto di portare una fotografia non comporta una riduzione dell’emolumento. Alla persona richiedente non sono rimborsate le spese.
-
-###### Art. 13 Campionario di fotografie
-
-In virtù dell’articolo 5 della legge del 18 giugno 2004[^19] sulle pubblicazioni ufficiali il campionario di fotografie non è pubblicato nella Raccolta ufficiale delle leggi federali. Esso è accessibile in forma elettronica[^20] e può essere consultato gratuitamente presso le autorità di rilascio.
+###### Art. 13[^21]
 
 ###### Art. 14 Impronte digitali
 
@@ -146,7 +128,7 @@ Se non è possibile rilevare le impronte digitali di una mano, si registrano due
 
 <sup>2</sup> Determinante per il calcolo della validità è l’età della persona richiedente al momento in cui si presenta personalmente. È fatta salva la riduzione della validità di cui agli articoli 5 capoverso 3 e 13 capoverso 4 ODI.
 
-###### Art. 16[^21] Numero del documento d’identità
+###### Art. 16[^22] Numero del documento d’identità
 
 Il servizio preposto all’allestimento assegna un numero unico a ogni documento d’identità, creato secondo il principio di casualità.
 
@@ -156,7 +138,7 @@ Il servizio preposto all’allestimento assegna un numero unico a ogni documento
 
 <sup>1</sup> Il luogo di nascita in Svizzera è iscritto conformemente alla grafia dell’elenco ufficiale dei Comuni della Svizzera dell’Ufficio federale di statistica, seguito dalla sigla ufficiale del relativo Cantone.
 
-<sup>2</sup> La grafia di un luogo di nascita all’estero si basa su quella riportata in Infostar, sull’atto d’origine o nel registro delle famiglie.
+<sup>2</sup> La grafia di un luogo di nascita all’estero si basa su quella riportata in Infostar.[^23]
 
 <sup>3</sup> Se il luogo di nascita è sconosciuto, si iscrivono tre asterischi (***).
 
@@ -166,7 +148,7 @@ Il servizio preposto all’allestimento assegna un numero unico a ogni documento
 
 <sup>2</sup> Se la madre o il padre non ha un cognome o un nome, se vi sono dubbi sui nomi o i cognomi oppure se il cognome, il nome o entrambi sono sconosciuti, si iscrivono tre asterischi (***).
 
-###### Art. 19[^22] Tutela o curatela generale
+###### Art. 19[^24] Tutela o curatela generale
 
 Se la persona richiedente è sotto tutela o curatela generale, si registrano anche i seguenti dati:
 
@@ -184,7 +166,7 @@ Al momento della presentazione della richiesta, è consentito in particolare esi
 - – un documento dell’ufficio di stato civile;
 - – il consenso del rappresentante legale;
 - – la decisione sull’assegnazione dell’autorità parentale;
-- – le motivazioni delle integrazioni d’ufficio effettuate secondo l’articolo 2 capoverso 4 della legge del 22 giugno 2001[^23] sui documenti d’identità (LDI) e l’articolo 14 capoverso 5 ODI;
+- – le motivazioni delle integrazioni d’ufficio effettuate secondo l’articolo 2 capoverso 4 della legge del 22 giugno 2001[^25] sui documenti d’identità (LDI) e l’articolo 14 capoverso 5 ODI;
 - – i documenti scaduti o validi che devono essere invalidati;
 - – la motivazione alla base del rilascio di un passaporto sostitutivo ai sensi dell’articolo 20 ODI;
 - – i documenti di cui all’articolo 25 relativi alla perdita di documenti d’identità.
@@ -193,15 +175,15 @@ Al momento della presentazione della richiesta, è consentito in particolare esi
 
 ###### Art. 21 Registrazioni in ISA per le persone cui non è ancora stato rilasciato alcun documento d’identità ai sensi della LDI
 
-In relazione al trattamento dei dati previsto all’articolo 13 LDI[^24] e all’articolo 29 ODI, sono registrati in ISA cognome/i, nome/i, data e luogo di nascita, luogo d’origine, sesso e cognome dei genitori.
+In relazione al trattamento dei dati previsto all’articolo 13 LDI[^26] e all’articolo 29 ODI, sono registrati in ISA cognome/i, nome/i, data e luogo di nascita, luogo d’origine, sesso e cognome dei genitori.
 
 # Capitolo 3: Richiesta, rilascio e perdita
 
 ## Sezione 1: Procedura di richiesta e di rilascio
 
-###### Art. 22[^25] Set di caratteri
+###### Art. 22[^27] Set di caratteri
 
-I dati sono registrati con il set di caratteri ISO-Norm 8859-1 + Latin Extended-A[^26].
+I dati sono registrati con il set di caratteri ISO-Norm 8859-1 + Latin Extended-A[^28].
 
 ###### Art. 23 Consenso del rappresentante legale
 
@@ -257,11 +239,11 @@ In caso di perdite frequenti di documenti d’identità ai sensi dell’articolo
 
 Se le autorità di rilascio constatano o hanno ragione di sospettare falsificazioni o contraffazioni di documenti d’identità oppure tentativi di ottenerli in modo fraudolento, ne informano senza indugio l’Ufficio federale.
 
-# Capitolo 4: Passaporto provvisorio
+# Capitolo 4: Passaporto di emergenza
 
 ###### Art. 30 Conservazione di passaporti vergini
 
-<sup>1</sup> Le autorità di rilascio ritirano i passaporti provvisori non ancora personalizzati (passaporti vergini) presso il servizio preposto all’allestimento adottando misure di sicurezza adeguate.
+<sup>1</sup> Le autorità di rilascio ritirano i passaporti di emergenza non ancora personalizzati (passaporti vergini) presso il servizio preposto all’allestimento adottando misure di sicurezza adeguate.
 
 <sup>2</sup> Le autorità di rilascio gestiscono e conservano i passaporti vergini in modo sicuro e documentato.
 
@@ -269,7 +251,7 @@ Se le autorità di rilascio constatano o hanno ragione di sospettare falsificazi
 
 ###### Art. 31 Casi speciali
 
-Se una persona richiede ripetutamente passaporti provvisori e vi è motivo di sospettare che siano stati utilizzati in maniera abusiva, l’autorità di rilascio ne informa l’Ufficio federale mediante un rapporto sulle circostanze, illustrando in particolare l’urgenza del rilascio e le misure adottate.
+Se una persona richiede ripetutamente passaporti di emergenza e vi è motivo di sospettare che siano stati utilizzati in maniera abusiva, l’autorità di rilascio ne informa l’Ufficio federale mediante un rapporto sulle circostanze, illustrando in particolare l’urgenza del rilascio e le misure adottate.
 
 # Capitolo 5: Lasciapassare
 
@@ -285,15 +267,15 @@ Se una persona richiede ripetutamente passaporti provvisori e vi è motivo di so
 
 <sup>2</sup> Il settore di validità è limitato al viaggio di rientro diretto in Svizzera. Il testo del lasciapassare deve essere redatto in almeno una delle lingue nazionali svizzere nonché nella lingua compresa nello Stato in cui opera l’autorità di rilascio.
 
-# Capitolo 6: Richiesta di una CID presso il Comune di domicilio[^27]
+# Capitolo 6: Richiesta di una CID presso il Comune di domicilio[^29]
 
 ###### Art. 34 Applicazione analoga
 
 Ovunque il presente capitolo non disponga diversamente, si applicano per analogia le disposizioni del capitolo precedente.
 
-###### Art. 35[^28]
+###### Art. 35[^30]
 
-###### Art. 35a[^29] Requisiti di hardware e software
+###### Art. 35a[^31] Requisiti di hardware e software
 
 <sup>1</sup>
 
@@ -310,20 +292,20 @@ Il software utilizzato dal Comune di domicilio deve soddisfare i seguenti requis
 - a. sistema operativo: Windows 7 o versioni successive;
 - b. terminal server: Citrix Xenapp 6.5 con Windows 2008 R2 o versioni successive;
 - c. software antivirus aggiornato;
-- d.[^30] ...
+- d.[^32] …
 - e. architettura interamente a 32 o 64 bit.
 
 ###### Art. 36 Data della presentazione della richiesta
 
-<sup>1</sup> La data in cui la persona richiedente si presenta personalmente presso l’autorità è considerata come data della richiesta e costituisce la base per il calcolo della validità ai sensi dell’articolo 5 capoverso 1 ODI.[^31]
+<sup>1</sup> La data in cui la persona richiedente si presenta personalmente presso l’autorità è considerata come data della richiesta e costituisce la base per il calcolo della validità ai sensi dell’articolo 5 capoverso 1 ODI.[^33]
 
-<sup>2</sup> ...[^32]
+<sup>2</sup> …[^34]
 
 ###### Art. 37 Fotografia
 
 I requisiti che la fotografia deve soddisfare si basano sul campionario di fotografie (art. 13).
 
-###### Art. 38 e 39[^33]
+###### Art. 38–39[^35]
 
 # Capitolo 7: Entrata in vigore
 
@@ -333,36 +315,103 @@ La presente ordinanza entra in vigore il 1° marzo 2010.
 
 Allegato
 
+(art. 12)
+
+# Requisiti concernenti la fotografia
+
+Formato
+
+Le dimensioni della fotografia devono essere di 35 × 45 mm (senza margine).
+
+La lunghezza del viso dal mento alla scatola cranica deve essere di almeno 29 mm e al massimo 34 mm. Eccezionalmente i capelli possono oltrepassare il margine della fotografia.
+
+Per i bambini di età inferiore a 11 anni, la lunghezza del viso dal mento alla scatola cranica deve essere di almeno 23 mm.
+
+Postura del corpo, posizione della testa, espressione del viso e direzione dello sguardo
+
+La persona deve essere seduta con le spalle diritte di fronte alla macchina fotografica e guardare direttamente nell’obiettivo. La testa non deve essere inclinata, girata verso un lato o piegata in avanti. Il naso deve trovarsi sulla linea verticale al centro della sagoma.
+
+Entrambi gli occhi devono essere aperti, alla stessa altezza e chiaramente visibili; lo stesso vale anche per i portatori di occhiali.
+
+L’espressione del viso deve essere neutrale.
+
+La bocca deve essere chiusa.
+
+Il viso non deve essere in parte coperto da una mano, un oggetto (p. es. una pipa) o un’altra persona.
+
+Portatori di occhiali
+
+La montatura degli occhiali non deve coprire gli occhi. Le lenti non devono creare riflessi. È vietato l’uso di lenti colorate. È vietato indossare occhiali da sole. Le persone ipovedenti sono autorizzate a portare lenti scure.
+
+Illuminazione, nitidezza e contrasto
+
+La fotografia deve essere nitida e ricca di contrasti e l’illuminazione deve essere regolare; il viso non deve presentare ombre.
+
+Il tono della pelle deve essere naturale. La pelle non deve presentare riflessi e gli occhi non devono essere rossi.
+
+Sfondo
+
+Lo sfondo deve essere monocromatico, unitario e neutrale. La persona non deve causare ombre. Lo sfondo deve distinguersi chiaramente dalla testa.
+
+Copricapo
+
+I copricapo sono di principio vietati. Non è nemmeno consentito indossare fasce frontali, fasce vistose nei capelli o occhiali spostati sopra la testa ecc.
+
+Sono consentite eccezioni solo per comprovati motivi di ordine medico o religioso, per esempio per le donne affiliate a ordini religiosi o persone che fanno parte di congregazioni che prescrivono di portare un copricapo in pubblico. In questi casi il viso deve essere visibile almeno dalla parte inferiore del mento all’attaccatura dei capelli. Il viso non deve presentare ombre.
+
+Qualità della fotografia e altri requisiti
+
+Sono consentite fotografie in bianco e nero e a colori. La fotografia sul documento d’identità è riprodotta in una scala di grigi.
+
+La carta della fotografia deve avere una superficie liscia (lucida o semi-opaca). La superficie non deve avere rilievi percettibili al tatto (effetto perlato o ricamo).
+
+Per sviluppare le fotografie è consentito utilizzare unicamente la carta speciale prevista per tale scopo.
+
+La fotografia può risalire al massimo a un anno prima.
+
+Non deve avere alcuna piegatura, scalfittura o macchia. Gli angoli non devono essere smussati. La struttura dei pixel non deve essere visibile.
+
+Non sono ammesse fotografie in cui la persona raffigurata porta un’uniforme.
+
+Le fotografie di bambini piccoli o di persone con disabilità non devono necessariamente soddisfare tutti i requisiti. Sono consentite lievi divergenze in particolare per quanto riguarda lo sguardo diretto all’obiettivo, l’espressione neutrale del viso e la grandezza della testa.
+
+## Campionario di fotografie
+
+Gli esempi fotografici contenuti nel campionario di fotografie[^36] illustrano requisiti aggiuntivi.
+
 [^1]: RS 143.11
-[^2]: RS 143.116
-[^3]: Abrogato dalla cifra I dell’O del DFGP del 20 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4711).
-[^4]: ISO/IEC 7810; formato ID-3; OACI 9303; la norma può essere ottenuta a pagamento all’indirizzo Internet www.iso.org/store.html > Standards catalogue > 35 > 35.240 > 35.240.15 oppure consultata gratuitamente presso l’Associazione svizzera di normalizzazione (SNV) Sulzerallee 70, 8404 Winterthur.
-[^5]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
-[^6]: ISO/IEC 7810; formato ID-1; OACI 9303; la norma può essere ottenuta a pagamento all’indirizzo Internet www.iso.org/store.html > Standards catalogue > 35 > 35.240 > 35.240.15 oppure consultata gratuitamente presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur.
+[^2]: Nuovo testo giusta la cifra I dell’O del DFGP del 25 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 437).
+[^3]: RS 143.116
+[^4]: Abrogato dalla cifra I dell’O del DFGP del 20 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4711).
+[^5]: Nuova espr. giusta la cifra I dell’O del DFGP del 25 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 437). Di detta mod. é tenuto conto in tutto il presente testo.
+[^6]: ISO/IEC 7810; formato ID-3; OACI 9303; la norma può essere ottenuta a pagamento all’indirizzo Internet www.iso.org/store.html > Standards catalogue > 35 > 35.240 > 35.240.15 oppure consultata gratuitamente presso l’Associazione svizzera di normalizzazione (SNV) Sulzerallee 70, 8404 Winterthur.
 [^7]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
-[^8]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
-[^9]: Abrogato dalla cifra I dell’O del DFGP del 29 gen. 2014, con effetto dal 1° mar. 2014 (RU 2014 459).
-[^10]: Introdotto dalla cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
+[^8]: ISO/IEC 7810; formato ID-1; OACI 9303; la norma può essere ottenuta a pagamento all’indirizzo Internet www.iso.org/store.html > Standards catalogue > 35 > 35.240 > 35.240.15 oppure consultata gratuitamente presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur.
+[^9]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
+[^10]: Nuovo testo giusta la cifra I dell’O del DFGP del 25 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 437).
 [^11]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
-[^12]: Nuovo testo giusta la cifra I dell’O del DFGP del 20 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4711).
-[^13]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
-[^14]: Nuovo testo giusta la cifra I dell’O del DFGP del 13 apr. 2025, in vigore dall’11 nov. 2024 (RU 2025 265).
-[^15]: Nuova espr. giusta la cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
-[^16]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
+[^12]: Abrogato dalla cifra I dell’O del DFGP del 29 gen. 2014, con effetto dal 1° mar. 2014 (RU 2014 459).
+[^13]: Introdotto dalla cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
+[^14]: Nuovo testo giusta la cifra I dell’O del DFGP del 25 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 437).
+[^15]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
+[^16]: Nuovo testo giusta la cifra I dell’O del DFGP del 20 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4711).
 [^17]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
-[^18]: Nuovo testo giusta la cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
-[^19]: RS 170.512
-[^20]: www.passaportosvizzero.ch
-[^21]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
-[^22]: Nuovo testo giusta la cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
-[^23]: RS 143.1
-[^24]: RS 143.1
-[^25]: Nuovo testo giusta la cifra I dell’O del DFGP del 13 apr. 2025, in vigore dall’11 nov. 2024 (RU 2025 265).
-[^26]: La norma può essere ottenuta a pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8404 Winterthur; www.snv.ch o consultata gratuitamente sul sito Internet dell’Organizzazione internazionale di normazione all’indirizzo www.iso.org .
-[^27]: Nuovo testo giusta la cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
-[^28]: Abrogato dalla cifra I dell’O del DFGP del 29 gen. 2014, con effetto dal 31 dic. 2014 (RU 2014 459).
-[^29]: Introdotto dalla cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
-[^30]: Abrogata dalla cifra I dell’O del DFGP del 12 mag. 2023, con effetto dal 1° lug. 2023 (RU 2023 267).
-[^31]: Nuovo testo giusta la cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
-[^32]: Abrogato dalla cifra I dell’O del DFGP del 29 gen. 2014, con effetto dal 31 dic. 2014 (RU 2014 459).
-[^33]: Abrogati dalla cifra I dell’O del DFGP del 29 gen. 2014, con effetto dal 31 dic. 2014 (RU 2014 459).
+[^18]: Nuovo testo giusta la cifra I dell’O del DFGP del 13 apr. 2025, in vigore dall’11 nov. 2024 (RU 2025 265).
+[^19]: Nuova espr. giusta la cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
+[^20]: Nuovo testo giusta la cifra I dell’O del DFGP del 25 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 437).
+[^21]: Abrogato dalla cifra I dell’O del DFGP del 25 ago. 2026, con effetto dal 1° nov. 2026 (RU 2026 437).
+[^22]: Nuovo testo giusta la cifra I dell’O del DFGP del 12 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 267).
+[^23]: Nuovo testo giusta la cifra I dell’O del DFGP del 25 ago. 2026, in vigore dal 1° nov. 2026 (RU 2026 437).
+[^24]: Nuovo testo giusta la cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
+[^25]: RS 143.1
+[^26]: RS 143.1
+[^27]: Nuovo testo giusta la cifra I dell’O del DFGP del 13 apr. 2025, in vigore dall’11 nov. 2024 (RU 2025 265).
+[^28]: La norma può essere ottenuta a pagamento presso l’Associazione svizzera di normalizzazione, Sulzerallee 70, 8404 Winterthur; www.snv.ch o consultata gratuitamente sul sito Internet dell’Organizzazione internazionale di normazione all’indirizzo www.iso.org .
+[^29]: Nuovo testo giusta la cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
+[^30]: Abrogato dalla cifra I dell’O del DFGP del 29 gen. 2014, con effetto dal 31 dic. 2014 (RU 2014 459).
+[^31]: Introdotto dalla cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
+[^32]: Abrogata dalla cifra I dell’O del DFGP del 12 mag. 2023, con effetto dal 1° lug. 2023 (RU 2023 267).
+[^33]: Nuovo testo giusta la cifra I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014 (RU 2014 459).
+[^34]: Abrogato dalla cifra I dell’O del DFGP del 29 gen. 2014, con effetto dal 31 dic. 2014 (RU 2014 459).
+[^35]: Abrogati dalla cifra I dell’O del DFGP del 29 gen. 2014, con effetto dal 31 dic. 2014 (RU 2014 459).
+[^36]: Il contenuto del campionario di fotografie è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo: https://fedlex.data.admin.ch/eli/oc/2026/437 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.

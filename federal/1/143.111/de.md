@@ -4,8 +4,8 @@ sr: "143.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/96"
 title: "Verordnung des EJPD vom 16. Februar 2010 über die Ausweise für Schweizer Staatsangehörige"
 lang: "de"
-version: "2024-11-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20241111/de/xml/fedlex-data-admin-ch-eli-cc-2010-96-20241111-de-xml.xml"
+version: "2026-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2010-96-20261101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung des EJPD <br>über die Ausweise für Schweizer Staatsangehörige
 
-vom 16. Februar 2010 (Stand am 11. November 2024)
+vom 16. Februar 2010 (Stand am 1. November 2026)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
-gestützt auf die Artikel 4, 9 Absatz 2 und 58 Absatz 1 der Ausweisverordnung <br>vom 20. September 2002[^1] (VAwG),
+gestützt auf die Artikel 4, 12 Absatz 4 zweiter Satz, 14*d* Absatz 2 dritter Satz und 58 Absatz 1 der Ausweisverordnung vom 20. September 2002[^1] (VAwG),[^2]
 
 verordnet:
 
@@ -27,9 +27,9 @@ verordnet:
 
 <sup>1</sup> Diese Verordnung gilt für alle Ausweise nach Artikel 1 VAwG.
 
-<sup>2</sup> Die Bestimmungen der Verordnung des EDA vom 13. November 2002[^2] zur Ausweisverordnung bleiben vorbehalten.
+<sup>2</sup> Die Bestimmungen der Verordnung des EDA vom 13. November 2002[^3] zur Ausweisverordnung bleiben vorbehalten.
 
-###### Art. 2[^3]
+###### Art. 2[^4]
 
 # 2. Kapitel: Form und Inhalt
 
@@ -37,23 +37,23 @@ verordnet:
 
 ###### Art. 3 Erscheinungsform
 
-<sup>1</sup> Der ordentliche und provisorische Pass werden in Form eines Büchleins nach dem ID-3-Format[^4] ausgestellt.[^5]
+<sup>1</sup> Der ordentliche und der Notpass[^5] werden in Form eines Büchleins nach dem ID-3-Format[^6] ausgestellt.[^7]
 
-<sup>2</sup> Die Identitätskarte (IDK) wird im Kreditkartenformat nach dem ID-1-Format[^6] ausgestellt.[^7]
+<sup>2</sup> Die Identitätskarte (IDK) wird im Kreditkartenformat nach dem ID-1-Format[^8] ausgestellt.[^9]
 
 ## 2. Abschnitt: Inhalt des Ausweises
 
 ###### Art. 4 Name
 
-<sup>1</sup> Der amtliche Name wird gemäss Infostar, Einwohnerkontrollregister, Heimatschein, Familienregister oder dem Informationssystem Ausweisschriften (ISA) eingetragen.
+<sup>1</sup> Der amtliche Name wird gemäss Infostar, Einwohnerkontrollregister oder dem Informationssystem Ausweisschriften (ISA) eingetragen.[^10]
 
-<sup>2</sup> Bei der Ausstellung eines Passes oder einer Identitätskarte stehen für den Namen inklusive Leerzeichen maximal 50 Zeichen zur Verfügung.[^8]
+<sup>2</sup> Bei der Ausstellung eines Passes oder einer Identitätskarte stehen für den Namen inklusive Leerzeichen maximal 50 Zeichen zur Verfügung.[^11]
 
 <sup>3</sup> Ist der meistverwendete Name innerhalb der verfügbaren Zeilenlänge nicht enthalten, so wird er in Absprache mit der antragstellenden Person vorgezogen und als letzter Name eingetragen. Gekürzte Namen sind im Pass in der Rubrik amtliche Ergänzungen vollständig und in der korrekten Reihenfolge aufzuführen.
 
-<sup>4</sup> …[^9]
+<sup>4</sup> …[^12]
 
-###### Art. 4a[^10] Allianzname
+###### Art. 4a[^13] Allianzname
 
 <sup>1</sup> Der Allianzname im Sinne dieser Verordnung zeigt die Verbindung von zwei verheirateten oder in eingetragener Partnerschaft lebenden Personen auf. Er kann auf Verlangen der antragstellenden Person als Name im Pass und auf der Identitätskarte oder als amtliche Ergänzung im Pass eingetragen werden.
 
@@ -68,9 +68,9 @@ Als erster Teil des Allianznamens steht der aktuelle amtliche Name der antragste
 
 ###### Art. 5 Vorname
 
-<sup>1</sup> Der Vorname wird gemäss Reihenfolge im Infostar, Einwohnerkontrollregister, Heimatschein, Familienregister oder ISA eingetragen. Der Rufname wird nicht gekennzeichnet.
+<sup>1</sup> Der Vorname wird gemäss Reihenfolge im Infostar, Einwohnerkontrollregister oder ISA eingetragen. Der Rufname wird nicht gekennzeichnet.[^14]
 
-<sup>2</sup> Bei der Ausstellung eines Passes oder einer Identitätskarte stehen für den Vornamen inklusive Leerzeichen maximal 50 Zeichen zur Verfügung.[^11]
+<sup>2</sup> Bei der Ausstellung eines Passes oder einer Identitätskarte stehen für den Vornamen inklusive Leerzeichen maximal 50 Zeichen zur Verfügung.[^15]
 
 <sup>3</sup> Ist der Rufname innerhalb der verfügbaren Zeilenlänge nicht enthalten, so wird er in Absprache mit der antragstellenden Person vorgezogen und als letzter ungekürzter Vorname eingetragen. Gekürzte Vornamen sind im Pass in der Rubrik amtliche Ergänzungen vollständig und in der korrekten Reihenfolge aufzuführen. Im Pass kann der Rufname auf Verlangen der antragstellenden Person in der Rubrik amtliche Ergänzungen eingetragen werden.
 
@@ -80,7 +80,7 @@ Als erster Teil des Allianznamens steht der aktuelle amtliche Name der antragste
 
 <sup>1</sup> Das Geburtsdatum ist in der Reihenfolge Tag, Monat, Jahr mit 8 Ziffern und zwei Zwischenpunkten (TT.MM.JJJJ) anzugeben.
 
-<sup>2</sup> Führt Infostar nur das Geburtsjahr, so können der genaue Tag und der Geburtsmonat von bestehenden amtlichen Dokumenten übernommen werden. Bestehen keine amtlichen Dokumente mit genauem Tag und Geburtsmonat, kann der 01.01. eingetragen werden.[^12]
+<sup>2</sup> Führt Infostar nur das Geburtsjahr, so können der genaue Tag und der Geburtsmonat von bestehenden amtlichen Dokumenten übernommen werden. Bestehen keine amtlichen Dokumente mit genauem Tag und Geburtsmonat, kann der 01.01. eingetragen werden.[^16]
 
 ###### Art. 7 Geschlecht
 
@@ -98,7 +98,7 @@ Die Schreibweise des Heimatortes richtet sich nach dem amtlichen Gemeindeverzeic
 
 <sup>1</sup> Die Rubrik amtliche Ergänzungen steht nur im Pass zur Verfügung und umfasst maximal 380 Zeichen inklusive Leerzeichen.
 
-<sup>2</sup> Auf Gesuch der antragstellenden Person können amtliche Ergänzungen in einer schweizerischen Landessprache oder in einer anderen Sprache aufgeführt werden, wenn damit das Reisen für die antragstellende Person erleichtert wird.[^13]
+<sup>2</sup> Auf Gesuch der antragstellenden Person können amtliche Ergänzungen in einer schweizerischen Landessprache oder in einer anderen Sprache aufgeführt werden, wenn damit das Reisen für die antragstellende Person erleichtert wird.[^17]
 
 <sup>3</sup> Einschränkungen des Geltungsbereiches des Passes sind als amtliche Ergänzungen einzutragen.
 
@@ -112,29 +112,11 @@ Die Schreibweise des Heimatortes richtet sich nach dem amtlichen Gemeindeverzeic
 
 <sup>3</sup> Ausweise dürfen nicht stellvertretend unterschrieben werden.
 
-###### Art. 12 Fotografie
+###### Art. 12[^18] Fotografie
 
-<sup>1</sup> Die ausstellende Behörde kann das Mitbringen einer digitalen Fotografie zulassen. Will die antragstellende Person diese Möglichkeit nutzen, so muss sie dies beim Antrag auf Ausstellung eines Ausweises mitteilen. Die ausstellende Behörde versendet diesfalls einen Link per E-Mail, über den die digitale Fotografie in das Ausweissystem hochgeladen werden kann.[^14]
+Die Anforderungen an die Fotografie nach den Artikeln 12 Absatz 4 zweiter Satz und 14*d* Absatz 2 dritter Satz VAwG sind im Anhang festgelegt.
 
-<sup>2</sup> Die Fotografie muss als Farbbild (8 Bit/Pixel) im Format JPEG mit Kompression mit hoher Qualität (Dateigrösse ca. 700 kB) und Baseline (Standard)-Format beigebracht werden. Sie darf nicht retouchiert sein.[^15]
-
-<sup>3</sup> Mit Ausnahme der Anforderungen betreffend Format müssen die Vorgaben der Fotomustertafel nach Artikel 13 eingehalten werden.
-
-<sup>4</sup>
-
-Es gelten folgende Anforderungen bezüglich Format:
-
-- a. Die Grösse des Bildes muss 1980 × 1440 Pixel (Höhe × Breite) betragen;
-- b. Der Augenabstand (Pupille zu Pupille) muss zwischen 15 und 20 Prozent der Bildbreite betragen;
-- c.[^16] Die Augen müssen im Bereich von 50–60 Prozent der Bildhöhe, gemessen vom unteren Bildrand, liegen.
-
-<sup>5</sup> Die mitgebrachte Fotografie wird mit einem vor Ort erfassten Bild verifiziert und im System nachbearbeitet. Es besteht kein Anspruch auf Verwendung der Fotografie, wenn diese nicht alle Anforderungen erfüllt.
-
-<sup>6</sup> Das Mitbringen einer Fotografie hat keine Gebührenreduktion zu Folge. Der antragstellenden Person wird kein Ersatz für ihre Auslagen erstattet.
-
-###### Art. 13 Fotomustertafel
-
-Die Fotomustertafel wird nach Artikel 5 des Publikationsgesetzes vom 18. Juni 2004[^17] nicht in der Amtlichen Sammlung des Bundesrechts veröffentlicht. Sie ist in elektronischer Form[^18] zugänglich und kann unentgeltlich bei den ausstellenden Behörden eingesehen werden.
+###### Art. 13[^19]
 
 ###### Art. 14 Fingerabdrücke
 
@@ -146,7 +128,7 @@ Können von einer Hand keine Fingerabdrücke genommen werden, müssen zwei Finge
 
 <sup>2</sup> Massgebend für die Berechnung der Gültigkeitsdauer ist das Alter der antragstellenden Person im Zeitpunkt der persönlichen Vorsprache. Die Verkürzung der Gültigkeitsdauer nach Artikel 5 Absatz 3 und Artikel 13 Absatz 4 VAwG bleibt vorbehalten.
 
-###### Art. 16[^19] Ausweisnummer
+###### Art. 16[^20] Ausweisnummer
 
 Jedem Ausweis wird durch die Ausfertigungsstelle eine einmalige Ausweisnummer zugewiesen, die zufällig generiert wird.
 
@@ -156,7 +138,7 @@ Jedem Ausweis wird durch die Ausfertigungsstelle eine einmalige Ausweisnummer zu
 
 <sup>1</sup> Die Schreibweise des Geburtsortes in der Schweiz richtet sich nach dem amtlichen Gemeindeverzeichnis der Schweiz des Bundesamtes für Statistik, gefolgt von der offiziellen Abkürzung des betreffenden Kantons.
 
-<sup>2</sup> Die Schreibweise eines Geburtsortes im Ausland richtet sich nach dem Eintrag im Infostar, dem Heimatschein oder dem Familienregister.
+<sup>2</sup> Die Schreibweise eines Geburtsortes im Ausland richtet sich nach dem Eintrag im Infostar.[^21]
 
 <sup>3</sup> Ist der Geburtsort unbekannt, so werden drei Sterne (***) eingetragen.
 
@@ -166,7 +148,7 @@ Jedem Ausweis wird durch die Ausfertigungsstelle eine einmalige Ausweisnummer zu
 
 <sup>2</sup> Hat die Mutter oder der Vater keinen Namen oder Vornamen, bestehen Unsicherheiten über Namen oder Vornamen oder sind entweder der Name oder der Vorname oder beide unbekannt, so werden drei Sterne (***) eingetragen.
 
-###### Art. 19[^20] Vormundschaft oder umfassende Beistandschaft
+###### Art. 19[^22] Vormundschaft oder umfassende Beistandschaft
 
 Besteht für die antragstellende Person eine Vormundschaft oder umfassende Beistandschaft, so werden zusätzlich folgende Daten erfasst:
 
@@ -184,7 +166,7 @@ Bei der Antragstellung können namentlich folgende Dokumente von der antragstell
 - – Zivilstandsamtliches Dokument;
 - – Nachweis der gesetzlichen Vertretung;
 - – Entscheid über die Zusprechung der elterlichen Sorge;
-- – Begründungen für amtliche Ergänzungen nach Artikel 2 Absatz 4 des Ausweisgesetzes vom 22. Juni 2001[^21] (AwG) und Artikel 14 Absatz 5 VAwG;
+- – Begründungen für amtliche Ergänzungen nach Artikel 2 Absatz 4 des Ausweisgesetzes vom 22. Juni 2001[^23] (AwG) und Artikel 14 Absatz 5 VAwG;
 - – Abgelaufene oder gültige Ausweise, die entwertet werden müssen;
 - – Begründung für Austauschpass nach Artikel 20 VAwG;
 - – Dokumente im Zusammenhang mit Ausweisverlusten nach Artikel 25.
@@ -193,15 +175,15 @@ Bei der Antragstellung können namentlich folgende Dokumente von der antragstell
 
 ###### Art. 21 Eintragungen im ISA für Personen, für die noch kein Ausweis nach AwG ausgestellt wurde
 
-In Zusammenhang mit der Datenbearbeitung nach Artikel 13 AwG[^22] und Artikel 29 VAwG werden im ISA Name(n), Vorname(n), Geburtsdatum und -ort, Heimatort sowie Geschlecht und Elternnamen erfasst.
+In Zusammenhang mit der Datenbearbeitung nach Artikel 13 AwG[^24] und Artikel 29 VAwG werden im ISA Name(n), Vorname(n), Geburtsdatum und -ort, Heimatort sowie Geschlecht und Elternnamen erfasst.
 
 # 3. Kapitel: Antrag, Ausstellung und Verlust
 
 ## 1. Abschnitt: Antrags- und Ausstellungsverfahren
 
-###### Art. 22[^23] Zeichensatz
+###### Art. 22[^25] Zeichensatz
 
-Die Daten werden nach dem hinterlegten Standardzeichensatz erfasst (ISO-Norm 8859-1 + Latin Extended-A[^24]).
+Die Daten werden nach dem hinterlegten Standardzeichensatz erfasst (ISO-Norm 8859-1 + Latin Extended-A[^26]).
 
 ###### Art. 23 Zustimmung der gesetzlichen Vertretung
 
@@ -257,11 +239,11 @@ Bei häufigen Ausweisverlusten nach Artikel 5 Absatz 3 VAwG verlangt die zustän
 
 Stellen ausstellende Behörden Fälschungen und Verfälschungen oder den Versuch der Erschleichung von Ausweisen fest oder liegen Verdachtsgründe vor, so ist das Bundesamt unverzüglich zu informieren.
 
-# 4. Kapitel: Provisorischer Pass
+# 4. Kapitel: Notpass
 
 ###### Art. 30 Aufbewahrung von Blankopässen
 
-<sup>1</sup> Noch nicht personalisierte provisorische Pässe (Blankopässe) sind von den ausstellenden Behörden unter Zuzug von angemessenen Sicherheitsmassnahmen bei der Ausfertigungsstelle abzuholen.
+<sup>1</sup> Noch nicht personalisierte Notpässe (Blankopässe) sind von den ausstellenden Behörden unter Zuzug von angemessenen Sicherheitsmassnahmen bei der Ausfertigungsstelle abzuholen.
 
 <sup>2</sup> Blankopässe sind von den ausstellenden Behörden sicher und in dokumentierter Form zu verwalten bzw. aufzubewahren.
 
@@ -269,7 +251,7 @@ Stellen ausstellende Behörden Fälschungen und Verfälschungen oder den Versuch
 
 ###### Art. 31 Besondere Fälle
 
-Beantragt eine Person wiederholt provisorische Pässe und liegen Verdachtsgründe vor, dass die provisorischen Pässen zu missbräuchlichen Zwecken verwendet wurden, ist dies durch die ausstellende Behörde mit Bericht über die Umstände, insbesondere die Dringlichkeit der Ausstellung und angeordneten Massnahmen, dem Bundesamt zu melden.
+Beantragt eine Person wiederholt Notpässe und liegen Verdachtsgründe vor, dass die Notpässe zu missbräuchlichen Zwecken verwendet wurden, ist dies durch die ausstellende Behörde mit Bericht über die Umstände, insbesondere die Dringlichkeit der Ausstellung und angeordneten Massnahmen, dem Bundesamt zu melden.
 
 # 5. Kapitel: Laissez-passer
 
@@ -285,15 +267,15 @@ Beantragt eine Person wiederholt provisorische Pässe und liegen Verdachtsgründ
 
 <sup>2</sup> Der Geltungsbereich wird auf die direkte Rückreise in die Schweiz beschränkt. Der Text des Laissez-passer ist neben mindestens einer schweizerischen Landessprache auch in der Sprache aufzuführen, die im Staat, in dem die ausstellende Behörde tätig ist, verstanden wird.
 
-# 6. Kapitel: IDK-Antrag bei den Wohnsitzgemeinden[^25]
+# 6. Kapitel: IDK-Antrag bei den Wohnsitzgemeinden[^27]
 
 ###### Art. 34 Analoge Anwendbarkeit
 
 Wo dieses Kapitel nicht etwas anderes bestimmt, sind die Bestimmungen der vorangehenden Kapitel analog anwendbar.
 
-###### Art. 35[^26]
+###### Art. 35[^28]
 
-###### Art. 35a[^27] Anforderungen an Hard- und Software
+###### Art. 35a[^29] Anforderungen an Hard- und Software
 
 <sup>1</sup>
 
@@ -310,20 +292,20 @@ Die von der Wohnsitzgemeinde eingesetzte Software muss folgende Mindestanforderu
 - a. Betriebssystem: Windows 7 oder höher;
 - b. Terminalserver: Citrix Xenapp 6.5 mit Windows 2008 R2 oder höher;
 - c. aktueller Virenscanner;
-- d.[^28] …
+- d.[^30] …
 - e. durchgängige 32-Bit oder 64-Bit Architektur.
 
 ###### Art. 36 Datum der Antragstellung
 
-<sup>1</sup> Das Datum der persönlichen Vorsprache der antragstellenden Person gilt als Antragsdatum und dient als Grundlage für die Berechnung der Gültigkeitsdauer nach Artikel 5 Absatz 1 VAwG.[^29]
+<sup>1</sup> Das Datum der persönlichen Vorsprache der antragstellenden Person gilt als Antragsdatum und dient als Grundlage für die Berechnung der Gültigkeitsdauer nach Artikel 5 Absatz 1 VAwG.[^31]
 
-<sup>2</sup> …[^30]
+<sup>2</sup> …[^32]
 
 ###### Art. 37 Fotografie
 
 Die Anforderungen an die mitzubringende Fotografie richten sich nach der Fotomustertafel (Art. 13).
 
-###### Art. 38 und 39[^31]
+###### Art. 38 und 39[^33]
 
 # 7. Kapitel: Inkrafttreten
 
@@ -333,34 +315,101 @@ Diese Verordnung tritt am 1. März 2010 in Kraft.
 
 Anhang
 
+(Art. 12)
+
+# Anforderungen an die Fotografie
+
+Format
+
+Die Grösse der Fotografie muss 35 × 45 mm (ohne Rand) betragen.
+
+Die Gesichtshöhe vom Kinn bis zur Schädeldecke muss mindestens 29 mm und darf höchstens 34 mm betragen. Die Haare dürfen ausnahmsweise den Rand der Fotografie überschreiten.
+
+Bei Kindern unter 11 Jahren muss die Gesichtshöhe vom Kinn bis zur Schädeldecke mindestens 23 mm betragen.
+
+Körperhaltung, Kopfposition, Gesichtsausdruck und Blickrichtung
+
+Die Person muss aufrecht mit geraden Schultern vor der Kamera sitzen und direkt in die Kamera blicken. Die Kopfhaltung darf nicht geneigt, gedreht oder gekippt sein. Die Nase muss auf der gekennzeichneten Vertikal-Mittellinie der Schablone liegen.
+
+Beide Augen müssen offen, auf gleicher Höhe und deutlich sichtbar sein; dies gilt auch für Brillenträgerinnen und -träger.
+
+Der Gesichtsausdruck muss neutral sein.
+
+Der Mund muss geschlossen sein.
+
+Das Gesicht darf nicht teilweise durch eine Hand, einen Gegenstand (z. B. eine Pfeife) oder eine andere Person abgedeckt sein.
+
+Brillenträgerinnen und -träger
+
+Bei Brillenträgerinnen und -trägern dürfen die Augen nicht durch Brillengestelle verdeckt werden. Die Brillengläser dürfen nicht spiegeln. Die Gläser dürfen nicht getönt sein. Es darf keine Sonnenbrille getragen werden. Bei Menschen mit einer Sehbehinderung sind verdunkelte Brillengläser gestattet.
+
+Ausleuchtung, Schärfe und Kontrast
+
+Die Fotografie muss scharf und kontrastreich sowie gleichmässig ausgeleuchtet sein; es dürfen keine Schatten auf dem Gesicht liegen.
+
+Die Hauttöne müssen natürlich sein. Es dürfen keine Spiegelungen auf der Haut und keine roten Augen vorliegen.
+
+Hintergrund
+
+Der Hintergrund muss einfarbig, einheitlich und neutral sein. Die Person darf keine Schatten werfen. Kopf und Hintergrund müssen klar getrennt sein.
+
+Kopfbedeckung
+
+Kopfbedeckungen sind grundsätzlich nicht erlaubt. Nicht zulässig sind auch das Tragen eines Stirnbands oder eines augenfälligen Haarbands oder eine auf den Kopf geschobene Brille etc.
+
+Ausnahmen sind nur aus nachgewiesenen medizinischen oder religiösen Gründen gestattet, beispielsweise bei Ordensfrauen oder Personen, die einer Glaubensgemeinschaft angehören, die das Tragen einer Kopfbedeckung in der Öffentlichkeit vorschreibt. In diesen Fällen muss das Gesicht mindestens von der unteren Kinnkante bis zum Haaransatz erkennbar sein. Es dürfen keine Schatten auf dem Gesicht entstehen.
+
+Fotoqualität und weitere Anforderungen
+
+Zugelassen sind Schwarzweiss- und Farbfotografien. Im Ausweis wird die Fotografie als Graustufenbild abgebildet.
+
+Die Oberfläche des Fotopapiers muss glatt sein (hochglanz oder halbmatt). Die Oberfläche darf keine mit dem Finger spürbare Struktur haben (sog. Pearl- oder Seidenraster-Effekt).
+
+Für die Herstellung der Bilder darf nur speziell für Fotoabbildungen vorgesehenes Papier verwendet werden.
+
+Die Fotografie darf nicht älter als ein Jahr sein.
+
+Sie darf keine Knicke, Unebenheiten oder Verunreinigungen aufweisen. Die Ecken dürfen nicht abgerundet sein. Es darf keine Pixelstruktur ersichtlich sein.
+
+Fotografien mit Personen in Uniform sind nicht gestattet.
+
+Bei Kleinkindern oder Menschen mit einer Behinderung müssen nicht alle Anforderungen erfüllt sein. Insbesondere bezüglich Blick in die Kamera, neutralem Gesichtsausdruck und Kopfgrösse sind Abweichungen akzeptabel.
+
+## Fotomustertafel
+
+Zusätzliche Vorgaben ergeben sich aus den Muster-Bildern in der Fotomustertafel.[^34]
+
 [^1]: SR 143.11
-[^2]: SR 143.116
-[^3]: Aufgehoben durch Ziff. I der V des EJPD vom 20. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4711).
-[^4]: ISO/IEC 7810; ID-3-Format; ICAO 9303; die Norm kann im Internet unter www.iso.org /store.html > Standards catalogue > 35 > 35.240 > 35.240.15 gegen Bezahlung abgerufen oder kostenlos eingesehen werden bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8404 Winterthur.
-[^5]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
-[^6]: ISO/IEC 7810; ID-1-Format; ICAO 9303; die Norm kann im Internet unter www.iso.org /store.html > Standards catalogue > 35 > 35.240 > 35.240.15 gegen Bezahlung abgerufen oder kostenlos eingesehen werden bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8404 Winterthur.
+[^2]: Fassung gemäss Ziff. I der V des EJPD vom 25. Aug. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 437).
+[^3]: SR 143.116
+[^4]: Aufgehoben durch Ziff. I der V des EJPD vom 20. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4711).
+[^5]: Ausdruck gemäss Ziff. I der V des EJPD vom 25. Aug. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 437). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^6]: ISO/IEC 7810; ID-3-Format; ICAO 9303; die Norm kann im Internet unter www.iso.org /store.html > Standards catalogue > 35 > 35.240 > 35.240.15 gegen Bezahlung abgerufen oder kostenlos eingesehen werden bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8404 Winterthur.
 [^7]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
-[^8]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
-[^9]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 1. März 2014 (AS 2014 459).
-[^10]: Eingefügt durch Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^8]: ISO/IEC 7810; ID-1-Format; ICAO 9303; die Norm kann im Internet unter www.iso.org /store.html > Standards catalogue > 35 > 35.240 > 35.240.15 gegen Bezahlung abgerufen oder kostenlos eingesehen werden bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8404 Winterthur.
+[^9]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
+[^10]: Fassung gemäss Ziff. I der V des EJPD vom 25. Aug. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 437).
 [^11]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
-[^12]: Fassung gemäss Ziff. I der V des EJPD vom 20. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4711).
-[^13]: Fassung gemäss Ziff. I der V des EJPD vom 13. April 2025, in Kraft seit 11. Nov. 2024 (AS 2025 265).
-[^14]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
+[^12]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 1. März 2014 (AS 2014 459).
+[^13]: Eingefügt durch Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^14]: Fassung gemäss Ziff. I der V des EJPD vom 25. Aug. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 437).
 [^15]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
-[^16]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
-[^17]: SR 170.512
-[^18]: www.schweizerpass.ch
-[^19]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
-[^20]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
-[^21]: SR 143.1
-[^22]: SR 143.1
-[^23]: Fassung gemäss Ziff. I der V des EJPD vom 13. April 2025, in Kraft seit 11. Nov. 2024 (AS 2025 265).
-[^24]: Die Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8404 Winterthur; www.snv.ch gegen Bezahlung bezogen oder im Internet auf der Homepage der Internationalen Organisation für Normung unter: www.iso.org kostenlos abgerufen werden.
-[^25]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
-[^26]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 31. Dez. 2014 (AS 2014 459).
-[^27]: Eingefügt durch Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
-[^28]: Aufgehoben durch Ziff. I der V des EJPD vom 13. Mai 2023, mit Wirkung seit 1. Juli 2023 (AS 2023 267).
-[^29]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
-[^30]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 31. Dez. 2014 (AS 2014 459).
-[^31]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 31. Dez. 2014 (AS 2014 459).
+[^16]: Fassung gemäss Ziff. I der V des EJPD vom 20. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4711).
+[^17]: Fassung gemäss Ziff. I der V des EJPD vom 13. April 2025, in Kraft seit 11. Nov. 2024 (AS 2025 265).
+[^18]: Fassung gemäss Ziff. I der V des EJPD vom 25. Aug. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 437).
+[^19]: Aufgehoben durch Ziff. I der V des EJPD vom 25. Aug. 2026, mit Wirkung seit 1. Nov. 2026 (AS 2026 437).
+[^20]: Fassung gemäss Ziff. I der V des EJPD vom 13. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 267).
+[^21]: Fassung gemäss Ziff. I der V des EJPD vom 25. Aug. 2026, in Kraft seit 1. Nov. 2026 (AS 2026 437).
+[^22]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^23]: SR 143.1
+[^24]: SR 143.1
+[^25]: Fassung gemäss Ziff. I der V des EJPD vom 13. April 2025, in Kraft seit 11. Nov. 2024 (AS 2025 265).
+[^26]: Die Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8404 Winterthur; www.snv.ch gegen Bezahlung bezogen oder im Internet auf der Homepage der Internationalen Organisation für Normung unter: www.iso.org kostenlos abgerufen werden.
+[^27]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^28]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 31. Dez. 2014 (AS 2014 459).
+[^29]: Eingefügt durch Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^30]: Aufgehoben durch Ziff. I der V des EJPD vom 13. Mai 2023, mit Wirkung seit 1. Juli 2023 (AS 2023 267).
+[^31]: Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014 (AS 2014 459).
+[^32]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 31. Dez. 2014 (AS 2014 459).
+[^33]: Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit 31. Dez. 2014 (AS 2014 459).
+[^34]: Der Inhalt der Fotomustertafel wird in der AS und in der SR nur durch Verweis veröffentlicht. Sie kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/437 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
