@@ -3,2153 +3,751 @@ jurisdiction: "VS"
 number: "850.402"
 title: "Reglement über die verschiedenen Einrichtungen für die Jugend"
 lang: "fr"
-version: "2026-09-01"
-source: "https://www.lexfind.ch/tolv/262117/fr"
+version: "2026-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.402/versions/3670/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19305"
-format: "pdf"
+format: "lexwork"
 ---
 
 850.402
 
-Règlement
-sur les différentes structures en faveur de la
-jeunesse *
+Règlement<br>sur les différentes structures en faveur de la jeunesse \*
+
 (RDSJe)
-du 09.05.2001 (état 01.09.2026)
+
+du 09.05.2001 (état 01.11.2026)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l'article 57 alinéa 1 de la Constitution cantonale;
-vu l'article 8, 9, 9a, 18, 48, 49, 50, 56 et 57 de la loi en faveur de la jeunesse
-du 11 mai 2000 (LJe);
-sur la proposition du département en charge de la formation, *
+
+vu l'article 8, 9, 9a, 18, 48, 49, 50, 56 et 57 de la loi en faveur de la jeunesse du 11 mai 2000 (LJe);
+
+sur la proposition du département en charge de la formation, \*
+
 arrête:
 
-1 Commission des jeunes
-Art. 1
+# 1 Commission des jeunes
 
-Composition
+###### Art. 1 Composition
 
-La Commission des jeunes se compose de 7 à 15 membres représentatifs
-de la jeunesse valaisanne.
-1
+<sup>1</sup> La Commission des jeunes se compose de 7 à 15 membres représentatifs de la jeunesse valaisanne.
 
-Son président ainsi que ses membres sont nommés par le Conseil d'Etat
-pour une période de 2 ans. Leur mandat est renouvelable trois fois.
-2
+<sup>2</sup> Son président ainsi que ses membres sont nommés par le Conseil d'Etat pour une période de 2 ans. Leur mandat est renouvelable trois fois.
 
-La majorité des membres de cette commission doit être âgée de moins de
-30 ans au moment de leur renouvellement.
-3
+<sup>3</sup> La majorité des membres de cette commission doit être âgée de moins de 30 ans au moment de leur renouvellement.
 
-Art. 2
+###### Art. 2 Fonctionnement
 
-Fonctionnement
+<sup>1</sup> La Commission des jeunes se réunit au minimum quatre fois par année. Elle doit être convoquée si 5 membres en font la demande. \*
 
-La Commission des jeunes se réunit au minimum quatre fois par année.
-Elle doit être convoquée si 5 membres en font la demande. *
-1
+<sup>2</sup> Les décisions sont prises à la majorité des membres présents. Le président prend part au vote; en cas d'égalité des voix, il départage. A la demande d'un membre, le vote a lieu au bulletin secret.
 
-Les décisions sont prises à la majorité des membres présents. Le président prend part au vote; en cas d'égalité des voix, il départage. A la demande d'un membre, le vote a lieu au bulletin secret.
-2
+<sup>3</sup> En cas de vote concernant une organisation ou un organisme au sein duquel un membre de la Commission exerce des responsabilités, ce dernier doit se récuser.
 
-* Tableaux des modifications à la fin du document
+<sup>4</sup> Le secrétariat de la Commission est assumé par le délégué à la jeunesse, qui participe aux séances avec voix consultative.
 
-1
+###### Art. 3 Mandat général
 
-850.402
-En cas de vote concernant une organisation ou un organisme au sein duquel un membre de la Commission exerce des responsabilités, ce dernier
-doit se récuser.
-3
+<sup>1</sup> La Commission des jeunes vise notamment les objectifs suivants:
 
-Le secrétariat de la Commission est assumé par le délégué à la jeunesse,
-qui participe aux séances avec voix consultative.
-4
+- a) identifier les besoins des jeunes et des associations de jeunesse;
+- b) encourager et promouvoir les activités extra-scolaires (sportives, socioculturelles, etc.);
+- c) \* …
+- d) donner aux jeunes l'occasion de proposer des projets, des idées d'activités;
+- e) \* …
+- f) d'inciter les collectivités publiques à intensifier leurs efforts en matière d'activités de jeunesse.
 
-Art. 3
-1
+###### Art. 4 Tâches
 
-La Commission des jeunes vise notamment les objectifs suivants:
+<sup>1</sup> La Commission des jeunes veille notamment à:
 
-a)
-b)
-c)
+- a) aider les jeunes à élaborer des propositions et à les formaliser;
+- b) récolter et étudier les propositions;
+- c) \* …
+- d) soumettre des projets aux jeunes et aux associations de jeunesse;
+- e) \* préaviser les demandes de soutien financier à l'intention du chef du Département ou du chef du Service cantonal de la jeunesse (ci-après: le Service). La Commission peut déléguer cette compétence au délégué à la jeunesse;
+- f) soutenir le délégué à la jeunesse dans la mise en oeuvre de la politique de la jeunesse;
+- g) assumer toute autre tâche dans la but de promouvoir et soutenir la jeunesse.
 
-d)
-e)
-f)
+# 1a Parlement des jeunes \*
 
-identifier les besoins des jeunes et des associations de jeunesse;
-encourager et promouvoir les activités extra-scolaires (sportives, socioculturelles, etc.);
-établir en début de chaque année un programme d'actions pour l'année à venir; ce programme d'actions sera présenté pour approbation
-et soutien à la Commission pour la promotion et la protection de la jeunesse;
-donner aux jeunes l'occasion de proposer des projets, des idées d'activités;
-permettre aux jeunes d'exercer des responsabilités dans le cadre de la
-réalisation du programme d'actions;
-d'inciter les collectivités publiques à intensifier leurs efforts en matière
-d'activités de jeunesse.
+###### Art. 4a \* Attributions du Service
 
-Art. 4
-1
+<sup>1</sup> Le Parlement des jeunes est rattaché au Service.
 
-Mandat général
+<sup>2</sup> Le Service, par le délégué à la jeunesse, veille au bon fonctionnement du Parlement des jeunes, par un accompagnement et un soutien adapté de ses activités. Dans ce cadre, le Service dispose notamment des attributions suivantes:
 
-Tâches
+- a) il est habilité à assister aux séances des organes du Parlement des jeunes, avec voix consultative;
+- b) il donne des recommandations et accompagne le Parlement des jeunes dans la gestion des crédits alloués;
+- c) il peut proposer des personnes susceptibles d'assister aux séances des organes du Parlement des jeunes en qualité d'invité ou d'expert;
+- d) il apporte son soutien au Parlement des jeunes, notamment en répondant aux questions d'ordre général, en apportant un éclairage sur une question à titre consultatif, en facilitant et en soutenant les démarches du Parlement des jeunes auprès de personnes externes;
+- e) il participe à l'élaboration et aux modifications du règlement interne du Parlement des jeunes.
 
-La Commission des jeunes veille notamment à:
+###### Art. 4b \* Relais dans les établissements de formation
 
-a)
-b)
-c)
+<sup>1</sup> Le Parlement des jeunes bénéficie de relais dans les établissements de formation. À cet effet, un correspondant est désigné par les établissements de formation. Le Service de l'enseignement et le Service de la formation professionnelle collaborent dans ce sens.
 
-aider les jeunes à élaborer des propositions et à les formaliser;
-récolter et étudier les propositions;
-promouvoir le dialogue et faire le lien entre les jeunes, les associations
-de jeunesse et les autorités en collaboration avec la Commission pour
-la promotion et la protection de la jeunesse;
-d)
-soumettre des projets aux jeunes et aux associations de jeunesse;
-e) * préaviser les demandes de soutien financier à l'intention du chef du
-Département ou du chef du Service cantonal de la jeunesse (ci-après:
-le Service). La Commission peut déléguer cette compétence au délégué à la jeunesse;
-f)
-soutenir le délégué à la jeunesse dans la mise en oeuvre de la politique de la jeunesse;
+<sup>2</sup> Le correspondant désigné met en place le dispositif permettant l'élection des membres du Parlement des jeunes parmi les personnes en formation dans l'établissement.
 
-2
+<sup>3</sup> Le correspondant désigné collabore avec les membres élus de son établissement et relaye les informations provenant du Parlement des jeunes, en s'assurant que celles-ci soient données en tenant compte des deux communautés linguistiques.
 
-850.402
-g)
+###### Art. 4c \* Composition
 
-assumer toute autre tâche dans la but de promouvoir et soutenir la jeunesse.
+<sup>1</sup> Le Parlement des jeunes se compose de 65 membres issus des différents établissements de formation du secondaire II, élus pour un mandat de 2 ans, selon une répartition au prorata du nombre d’élèves. \*
 
-1a Parlement des jeunes *
-Art. 4a *
-1
+<sup>2</sup> Les membres sont élus par les personnes en formation selon un dispositif d’élection propre à chaque établissement.
 
-Attributions du Service
+<sup>3</sup> Aucun parti politique n'est représenté au sein du Parlement des jeunes.
 
-Le Parlement des jeunes est rattaché au Service.
+<sup>4</sup> Les membres du Parlement des jeunes sont âgés entre 14 ans et 20 ans et domiciliés dans le canton du Valais.
 
-Le Service, par le délégué à la jeunesse, veille au bon fonctionnement du
-Parlement des jeunes, par un accompagnement et un soutien adapté de ses
-activités. Dans ce cadre, le Service dispose notamment des attributions suivantes:
-2
+<sup>5</sup> Le Parlement des jeunes est intégralement renouvelé à l’échéance du mandat. Le mandat est renouvelable en principe une fois pour les membres de moins de 18 ans.
 
-a)
-b)
-c)
-d)
+<sup>6</sup> Le règlement interne prévoit une équitable représentation des genres, des deux communautés linguistiques, des régions, des courants d’idées et des milieux socio-professionnels
 
-e)
+<sup>7</sup> Les membres du Parlement des jeunes entrent en fonction lors de la session parlementaire qui suit les élections.
 
-il est habilité à assister aux séances des organes du Parlement des
-jeunes, avec voix consultative;
-il donne des recommandations et accompagne le Parlement des
-jeunes dans la gestion des crédits alloués;
-il peut proposer des personnes susceptibles d'assister aux séances
-des organes du Parlement des jeunes en qualité d'invité ou d'expert;
-il apporte son soutien au Parlement des jeunes, notamment en répondant aux questions d'ordre général, en apportant un éclairage sur une
-question à titre consultatif, en facilitant et en soutenant les démarches
-du Parlement des jeunes auprès de personnes externes;
-il participe à l'élaboration et aux modifications du règlement interne du
-Parlement des jeunes.
+<sup>8</sup> Le mandat des membres du Parlement des jeunes prend fin:
 
-Art. 4b *
+- a) à l'expiration de sa durée fixée à l'article 4c alinéa 1 du présent règlement;
+- b) par démission, adressée par écrit au président qui en informe le Service, en mentionnant la date à laquelle elle prend effet, ou
+- c) à l'âge de 20 ans révolus.
 
-Relais dans les établissements de formation
+###### Art. 4d \* Assemblée générale a) Dispositions générales
 
-Le Parlement des jeunes bénéficie de relais dans les établissements de
-formation. À cet effet, un correspondant est désigné par les établissements
-de formation. Le Service de l'enseignement et le Service de la formation professionnelle collaborent dans ce sens.
-1
+<sup>1</sup> L'assemblée générale est l'organe suprême du Parlement des jeunes. Elle réunit tous les membres en fonction.
 
-Le correspondant désigné met en place le dispositif permettant l'élection
-des membres du Parlement des jeunes parmi les personnes en formation
-dans l'établissement.
-2
+<sup>2</sup> Le règlement interne prévoit le défraiement des membres du Parlement des jeunes présents lors des sessions.
 
-Le correspondant désigné collabore avec les membres élus de son établissement et relaye les informations provenant du Parlement des jeunes, en
-s'assurant que celles-ci soient données en tenant compte des deux communautés linguistiques.
-3
+###### Art. 4e \* b) Convocation
 
-3
+<sup>1</sup> L'assemblée générale est convoquée par le bureau ou lorsque le tiers de ses membres en fait la demande, par écrit, auprès de la direction.
 
-850.402
-Art. 4c *
+<sup>2</sup> La convocation a lieu dans les cas prévus par le règlement interne, mais au minimum trois fois par année. Elle doit être adressée au moins 3 semaines avant la date prévue pour la séance.
 
-Composition
+###### Art. 4f \* c) Délibérations
 
-Le Parlement des jeunes se compose de 65 membres issus des différents
-établissements de formation du secondaire II, élus pour un mandat de 2 ans,
-selon une répartition au prorata du nombre d’élèves. *
-1
+<sup>1</sup> Pour délibérer valablement, une majorité de membres au moins (50% + 1) doit être présente.
 
-Les membres sont élus par les personnes en formation selon un dispositif
-d’élection propre à chaque établissement.
-2
+<sup>2</sup> Les votes et les élections ont lieu à la majorité des membres présents. En cas d’égalité, la voix du président est prépondérante. \*
 
-3
+<sup>3</sup> … \*
 
-Aucun parti politique n'est représenté au sein du Parlement des jeunes.
+###### Art. 4g \* d) Participation de tiers
 
-Les membres du Parlement des jeunes sont âgés entre 14 ans et 20 ans et
-domiciliés dans le canton du Valais.
-4
+<sup>1</sup> Quand il le juge utile, le bureau peut inviter ponctuellement des personnes externes (observateurs, experts et journalistes) à assister aux séances plénières et à s’y exprimer.
 
-Le Parlement des jeunes est intégralement renouvelé à l’échéance du
-mandat. Le mandat est renouvelable en principe une fois pour les membres
-de moins de 18 ans.
-5
+###### Art. 4h \* e) Compétences
 
-Le règlement interne prévoit une équitable représentation des genres, des
-deux communautés linguistiques, des régions, des courants d’idées et des
-milieux socio-professionnels
-6
+<sup>1</sup> L’assemblée générale règle les affaires qui ne sont pas du ressort du bureau selon le présent règlement. Il s’agit en particulier des tâches suivantes:
 
-Les membres du Parlement des jeunes entrent en fonction lors de la session parlementaire qui suit les élections.
-7
+- a) élire le bureau parmi ses membres, pour l’intégralité de la période de 2 ans ou jusqu’à l’échéance du mandat (art. 4c al. 8);
+- b) composer des groupes de travail parmi ses membres dans le but d’étudier des thématiques particulières, présenter un rapport et des propositions au bureau, préparer ou réaliser les décisions prises;
+- c) établir un programme d’activités pour l’année à venir, notamment sur des thèmes d’actualité en lien avec la politique de la jeunesse;
+- d) adopter le rapport d’activité, le budget et les comptes;
+- e) mener des actions concrètes;
+- f) adopter le règlement interne du Parlement des jeunes sur la proposition du bureau.
 
-8
+###### Art. 4i \* f) Propositions
 
-Le mandat des membres du Parlement des jeunes prend fin:
+<sup>1</sup> Les objets à traiter par le plénum sont introduits par une proposition émanant d’un ou de plusieurs membres, des autorités cantonales ou encore de personnes externes, mais dont la proposition est portée par un ou plusieurs membres.
 
-a)
-b)
-c)
+<sup>2</sup> Si la proposition est acceptée par le plénum, le dossier est attribué au bureau ou à un groupe de travail, qui présente un rapport sur ses travaux ainsi qu’une proposition lors d’une séance plénière ultérieure lors de laquelle une décision est prise.
 
-à l'expiration de sa durée fixée à l'article 4c alinéa 1 du présent règlement;
-par démission, adressée par écrit au président qui en informe le Service, en mentionnant la date à laquelle elle prend effet, ou
-à l'âge de 20 ans révolus.
+###### Art. 4j \* g) Décisions
 
-Art. 4d *
+<sup>1</sup> La décision prise par le plénum prend la forme:
 
-Assemblée générale
-a) Dispositions générales
+- a) d’un renvoi du dossier au bureau ou à un groupe de travail pour nouvelle proposition;
+- b) d'une mise en place d'un projet en faveur de la jeunesse;
+- c) d'une proposition à adresser aux autorités cantonales;
+- d) d'une prise de position à adresser aux autorités cantonales;
+- e) d'un abandon du dossier;
+- f) d'une adoption d'une résolution.
 
-L'assemblée générale est l'organe suprême du Parlement des jeunes. Elle
-réunit tous les membres en fonction.
-1
+<sup>2</sup> Toute dépense votée par le plénum doit correspondre à un intérêt public. Le caissier informe l’assemblée de l’état actuel des comptes.
 
-Le règlement interne prévoit le défraiement des membres du Parlement
-des jeunes présents lors des sessions.
-2
+###### Art. 4k \* Bureau a) Dispositions générales
 
-Art. 4e *
+<sup>1</sup> Le bureau est l’organe exécutif du Parlement des jeunes. Il se compose:
 
-b) Convocation
+- a) du président;
+- b) de 2 vice-présidents;
+- c) du secrétaire;
+- d) du caissier.
 
-L'assemblée générale est convoquée par le bureau ou lorsque le tiers de
-ses membres en fait la demande, par écrit, auprès de la direction.
-1
+<sup>2</sup> Les membres du bureau sont rééligibles, en principe, une fois pour les membres de moins de 18 ans.
 
-4
+###### Art. 4l \* b) Convocation
 
-850.402
-La convocation a lieu dans les cas prévus par le règlement interne, mais
-au minimum trois fois par année. Elle doit être adressée au moins 3 semaines avant la date prévue pour la séance.
-2
+<sup>1</sup> Le bureau se réunit sur convocation du président ou à la demande de 3 membres du bureau aussi souvent que les affaires l’exigent, mais au moins 4 fois par an.
 
-Art. 4f *
+###### Art. 4m \* c) Compétences
 
-c) Délibérations
+<sup>1</sup> Le bureau assure la gestion administrative du Parlement des jeunes et sa représentation. Il a les attributions suivantes:
 
-Pour délibérer valablement, une majorité de membres au moins (50% + 1)
-doit être présente.
-1
+- a) proposer à l’assemblée générale un programme d’activités pour l’année à venir, notamment sur des thèmes d’actualité en lien avec la politique de la jeunesse;
+- b) établir le rapport d’activité, le budget et les comptes du Parlement des jeunes;
+- c) proposer des actions concrètes;
+- d) après validation par le plénum, répondre aux consultations émanant des autorités cantonales, des groupes de travail, d’un ou de plusieurs membres ou de personnes externes dont les propositions sont portées par un ou plusieurs membres;
+- e) après validation par le plénum, adresser des propositions aux services concernés, au Conseil d’Etat ou au Grand Conseil;
+- f) veiller au bon fonctionnement du Parlement des jeunes et au bon déroulement des séances plénières, en particulier en les planifiant à temps et en arrêtant la liste des objets à traiter;
+- g) élaborer le règlement interne du Parlement des jeunes, appelé à compléter les dispositions du présent règlement;
+- h) informer régulièrement le service sur ses projets et activités, notamment par l’envoi systématique des convocations aux séances des organes du Parlement des jeunes, des procès-verbaux y relatifs, du rapport d’activité, des propositions, des prises de position, du budget et des comptes;
+- i) honorer les invitations adressées au Parlement des jeunes;
+- j) informer régulièrement les membres du Parlement des jeunes sur les affaires courantes.
 
-Les votes et les élections ont lieu à la majorité des membres présents. En
-cas d’égalité, la voix du président est prépondérante. *
-2
+<sup>2</sup> Les attributions des membres du bureau sont précisées par le règlement interne.
 
-3
+# 2 Observatoire cantonal de la jeunesse \*
 
-…*
+###### Art. 5 Composition
 
-Art. 4g *
+<sup>1</sup> L’Observatoire cantonal de la jeunesse (ci-après: l’Observatoire) est composé notamment de membres issus de la police cantonale et des polices communales, de la justice des mineurs, des autorités et établissements en charge de la protection de l’enfant, de l'enseignement et de la formation professionnelle ainsi que d'autres entités en lien avec le domaine de la jeunesse. \*
 
-d) Participation de tiers
+<sup>2</sup> Ses membres sont nommés par le Conseil d'Etat pour une période de 4 ans. Leur mandat est renouvelable deux fois sauf si, en raison de leur fonction, les membres ne sont pas remplaçables. \*
 
-Quand il le juge utile, le bureau peut inviter ponctuellement des personnes
-externes (observateurs, experts et journalistes) à assister aux séances plénières et à s’y exprimer.
-1
+<sup>3</sup> Le chef du Service, le chef de l'Office cantonal pour la protection de l'enfant, le doyen du tribunal des mineurs, le délégué à la jeunesse et un représentant au moins de la Commission des jeunes et du bureau du Parlement des jeunes en font partie de droit. \*
 
-Art. 4h *
+<sup>4</sup> … \*
 
-e) Compétences
+###### Art. 6 Fonctionnement
 
-L’assemblée générale règle les affaires qui ne sont pas du ressort du bureau selon le présent règlement. Il s’agit en particulier des tâches suivantes:
-1
+<sup>1</sup> L'Observatoire se réunit aussi souvent que les affaires l'exigent mais au moins une fois par année. Il est présidé par le chef du Département qui peut déléguer cette compétence au chef du Service. \*
 
-a)
-b)
+<sup>2</sup> Dans le cadre de sa mission, l'Observatoire réalise en principe un rapport annuel ou biennal sur les questions relatives à l'enfance et à la jeunesse nécessitant une attention particulière. \*
 
-c)
-d)
-e)
-f)
+<sup>3</sup> L'Observatoire peut collaborer avec d'autres entités analogues, régionales et nationales. \*
 
-élire le bureau parmi ses membres, pour l’intégralité de la période de 2
-ans ou jusqu’à l’échéance du mandat (art. 4c al. 8);
-composer des groupes de travail parmi ses membres dans le but
-d’étudier des thématiques particulières, présenter un rapport et des
-propositions au bureau, préparer ou réaliser les décisions prises;
-établir un programme d’activités pour l’année à venir, notamment sur
-des thèmes d’actualité en lien avec la politique de la jeunesse;
-adopter le rapport d’activité, le budget et les comptes;
-mener des actions concrètes;
-adopter le règlement interne du Parlement des jeunes sur la proposition du bureau.
+###### Art. 7 \* …
 
-Art. 4i *
+###### Art. 8 Tâches
 
-f) Propositions
+<sup>1</sup> L'Observatoire a pour tâche notamment: \*
 
-Les objets à traiter par le plénum sont introduits par une proposition émanant d’un ou de plusieurs membres, des autorités cantonales ou encore de
-personnes externes, mais dont la proposition est portée par un ou plusieurs
-membres.
-1
+- a) \* …
+- b) \* de contribuer à la mise en œuvre d'une politique de la jeunesse;
+- c) \* de créer des synergies avec la Commission des jeunes et le Parlement des jeunes. À cet effet, il prend connaissance des travaux et recommandations réalisés par ces organes et soutient leur diffusion;
+- d) \* de donner son préavis sur les actes législatifs ou administratifs concernant la promotion et la protection de la jeunesse, ainsi que sur toute question qui lui est soumise;
+- e) \* de présenter à l'autorité compétente les propositions et suggestions qui lui paraissent utiles;
+- f) \* …
+- g) \* …
+- h) \* de donner son préavis sur toute question concernant la jeunesse lorsque le chef du Département le requiert.
 
-5
+# 3 Office chargé de la protection de l'enfant
 
-850.402
-Si la proposition est acceptée par le plénum, le dossier est attribué au bureau ou à un groupe de travail, qui présente un rapport sur ses travaux ainsi
-qu’une proposition lors d’une séance plénière ultérieure lors de laquelle une
-décision est prise.
-2
+###### Art. 9 Office compétent
 
-Art. 4j *
-1
+<sup>1</sup> L'Office chargé de la protection des enfants au sens de l'article 18 de la LJe est l'Office cantonal pour la protection de l'enfant.
 
-g) Décisions
+<sup>2</sup> La responsabilité de cet office est la protection des enfants domiciliés ou séjournant sur le territoire valaisan.
 
-La décision prise par le plénum prend la forme:
+###### Art. 10 Partenaires
 
-a)
-b)
-c)
-d)
-e)
-f)
+<sup>1</sup> Outre les parents et les enfants, les partenaires de l'Office sont:
 
-d’un renvoi du dossier au bureau ou à un groupe de travail pour nouvelle proposition;
-d'une mise en place d'un projet en faveur de la jeunesse;
-d'une proposition à adresser aux autorités cantonales;
-d'une prise de position à adresser aux autorités cantonales;
-d'un abandon du dossier;
-d'une adoption d'une résolution.
+- a) les autorités judiciaires;
+- b) \* les autorités de protection de l'enfant et de l'adulte;
+- c) les autorités administratives communales et cantonales;
+- d) les autorités scolaires et le corps enseignant;
+- e) les associations et fondations d'aide à l'enfance;
+- f) les organisations de jeunesse;
+- g) les associations de parents et les associations socioculturelles et sportives;
+- h) les offices d'orientation scolaire et professionnelle;
+- i) les centres médico-sociaux régionaux;
+- j) \* les professionnels de la santé, les hôpitaux, les institutions de santé mentale;
+- k) \* les services officiels de la curatelle.
 
-Toute dépense votée par le plénum doit correspondre à un intérêt public.
-Le caissier informe l’assemblée de l’état actuel des comptes.
-2
+###### Art. 11 Mission
 
-Art. 4k *
-1
+<sup>1</sup> La mission de l'Office est:
 
-Bureau
-a) Dispositions générales
+- a) de développer des actions de prévention;
+- b) d'assurer la protection des enfants domiciliés ou séjournant dans le canton;
+- c) de surveiller le placement d'enfants conformément aux dispositions fédérales et cantonales en la matière;
+- d) \* de réaliser des évaluations sociales et des expertises en collaboration avec le Centre pour le développement et la thérapie de l'enfant et de l'adolescent (ci-après: CDTEA) à la demande des autorités judiciaires, administratives et de protection de l'enfant et de l'adulte lorsque l'intérêt d'un enfant le requiert;
+- e) \* d'assumer dans la mesure de ses disponibilités les mesures de protection infanto-juvénile au sens des articles 307 ainéa 3 et 308 CC et/ou collaborer à la mise en application de celles-ci lorsqu'elles sont assumées par des tiers;
+- f) d'assurer la coordination des différentes instances lors d'enlèvements internationaux d'enfants;
+- g) d'apporter soutien et conseils aux parents et aux enfants lorsqu'ils le demandent;
+- h) d'effectuer lors de requête de placement en vue d'adoption une évaluation des capacités et des ressources éducatives des futurs parents adoptifs conformément au CC et à l'ordonnance fédérale sur le placement d'enfants;
+- i) procéder lorsque l'intérêt de l'enfant le requiert à l'audition de l'enfant conformément à la Convention des droits de l'enfant;
+- j) \* …
+- k) \* …
+- l) d'assumer dans la mesure de ses disponibilités des mandats de curatelle de représentation lorsque l'intérêt de l'enfant l'exige;
+- m) \* d'effectuer des placements d'urgence au sens de l'article 23 LJe;
+- n) \* d'assumer des mandats de garde (art. 310 CC) lorsque l'intérêt de l'enfant l'exige;
+- o) d'assumer d'autres tâches particulières lorsque l'intérêt d'un enfant l'exige.
 
-Le bureau est l’organe exécutif du Parlement des jeunes. Il se compose:
+###### Art. 12 Chef d'Office \*
 
-a)
-b)
-c)
-d)
+<sup>1</sup> L'Office est placé sous la responsabilité d'un chef d'Office cantonal. \*
 
-du président;
-de 2 vice-présidents;
-du secrétaire;
-du caissier.
+###### Art. 13 Centres régionaux
 
-Les membres du bureau sont rééligibles, en principe, une fois pour les
-membres de moins de 18 ans.
-2
+<sup>1</sup> L'Office est composé de centres régionaux.
 
-Art. 4l *
+<sup>2</sup> Les centres régionaux se trouvent à Monthey, Martigny, Sion, Sierre, Viège et Brigue. Si les circonstances l'exigent, cette localisation peut être modifiée.
 
-b) Convocation
+###### Art. 14 Responsable de centre \*
 
-Le bureau se réunit sur convocation du président ou à la demande de 3
-membres du bureau aussi souvent que les affaires l’exigent, mais au moins
-4 fois par an.
-1
+<sup>1</sup> Un responsable de centre est nommé. \*
 
-6
+###### Art. 15 Qualification professionnelle
 
-850.402
-Art. 4m *
+<sup>1</sup> Les collaborateurs de l'Office sont notamment au bénéfice d'une formation universitaire ou d'une haute école dans les domaines du travail social ou dans un domaine jugé équivalent par le Département.
 
-c) Compétences
+<sup>2</sup> Ils doivent posséder une formation théorique et pratique correspondant à leur fonction.
 
-Le bureau assure la gestion administrative du Parlement des jeunes et sa
-représentation. Il a les attributions suivantes:
-1
+<sup>3</sup> Il leur incombe d'actualiser régulièrement leurs connaissances et compétences par une formation continue.
 
-a)
+<sup>4</sup> Des directives internes règlent le perfectionnement et la formation continue au sein de l'Office.
 
-b)
-c)
-d)
+###### Art. 16 Dossiers
 
-e)
-f)
+<sup>1</sup> Le dossier au nom de l'enfant est conservé jusqu'à sa majorité. Dans tous les cas, il doit s'être écoulé au moins 10 ans entre la dernière intervention et l'archivage ou la destruction du dossier. \*
 
-g)
-h)
+<sup>2</sup> Le jeune capable de discernement - à défaut de celui-ci, les parents ou le représentant légal - a(ont) le droit de consulter le dossier et de s'en faire expliquer le contenu.
 
-i)
-j)
+<sup>3</sup> Ce droit ne s'étend pas aux données concernant des tiers ou provenant de tiers couvertes par le secret professionnel ou de fonction.
 
-proposer à l’assemblée générale un programme d’activités pour l’année à venir, notamment sur des thèmes d’actualité en lien avec la politique de la jeunesse;
-établir le rapport d’activité, le budget et les comptes du Parlement des
-jeunes;
-proposer des actions concrètes;
-après validation par le plénum, répondre aux consultations émanant
-des autorités cantonales, des groupes de travail, d’un ou de plusieurs
-membres ou de personnes externes dont les propositions sont portées
-par un ou plusieurs membres;
-après validation par le plénum, adresser des propositions aux services
-concernés, au Conseil d’Etat ou au Grand Conseil;
-veiller au bon fonctionnement du Parlement des jeunes et au bon déroulement des séances plénières, en particulier en les planifiant à
-temps et en arrêtant la liste des objets à traiter;
-élaborer le règlement interne du Parlement des jeunes, appelé à compléter les dispositions du présent règlement;
-informer régulièrement le service sur ses projets et activités, notamment par l’envoi systématique des convocations aux séances des organes du Parlement des jeunes, des procès-verbaux y relatifs, du rapport d’activité, des propositions, des prises de position, du budget et
-des comptes;
-honorer les invitations adressées au Parlement des jeunes;
-informer régulièrement les membres du Parlement des jeunes sur les
-affaires courantes.
+<sup>4</sup> Le collaborateur en charge du dossier, à défaut le chef de l'Office cantonal, est présent lors de la consultation du dossier. \*
 
-Les attributions des membres du bureau sont précisées par le règlement
-interne.
-2
+<sup>5</sup> Lorsqu'une instance spécialisée souhaite accéder au dossier, l'accord préalable du jeune capable de discernement - à défaut de celui-ci, les parents ou le représentant légal - est nécessaire.
 
-2 Commission pour la promotion et la protection de la jeunesse
-Art. 5
+<sup>6</sup> Une directive du département règle la consultation, l'enregistrement et la conservation des données contenues dans les dossiers ainsi que l'archivage et la transmission des dossiers aux autorités pénales et judiciaires. \*
 
-Composition
+# 4 Office chargé des mesures de pédagogie spécialisée (logopédie et psychomotricité), du conseil éducatif et de la psychologie scolaire \*
 
-La Commission pour la promotion et la protection de la jeunesse est composée de 9 à 15 membres représentatifs des milieux intéressés.
-1
+## 4.1 … \*
 
-7
+###### Art. 17 Office compétent
 
-850.402
-Ses membres sont nommés par le Conseil d'Etat pour une période de 4
-ans. Leur mandat est renouvelable deux fois.
-2
+<sup>1</sup> L'Office chargé des mesures de pédagogie spécialisée (logopédie et psychomotricité), du conseil éducatif et de la psychologie scolaire au sens de l'article 49 LJe est le CDTEA. \*
 
-Le chef du Service, le chef de l'Office cantonal pour la protection de l'enfant, un juge des mineurs et un représentant de la Commission des jeunes
-en font partie de droit. *
-3
+- a) \* …
+- b) \* …
 
-4
+<sup>2</sup> Le mandat de cet office est de promouvoir le développement harmonieux des enfants et des adolescents par des mesures préventives et thérapeutiques ambulatoires sur l'ensemble du territoire cantonal.
 
-Le délégué à la jeunesse participe aux séances avec voix consultative.
+<sup>3</sup> Le chef du CDTEA est placé sous la responsabilité directe du chef du Service. \*
 
-Art. 6
+###### Art. 18 Partenaires
 
-Fonctionnement
+<sup>1</sup> Outre les enfants et les jeunes, les partenaires de l'Office sont:
 
-La Commission pour la promotion et la protection de la jeunesse se réunit
-au minimum deux fois par année. Elle est présidée par le chef du Département. *
-1
+- a) les parents et leurs associations;
+- b) les enseignants et les autorités scolaires;
+- c) les professionnels de la santé, les hôpitaux, les institutions de santé mentale;
+- d) \* les autorités judiciaires et les autorités de protection de l'enfant et de l'adulte;
+- e) les associations, les institutions, les services spécialisés privés ou publics.
 
-Art. 7
+###### Art. 19 Mission
 
-Mission
+<sup>1</sup> La mission de l'Office est d'effectuer de la prévention, des consultations, des examens, des expertises, des traitements et de la formation. Lui incombent plus particulièrement les tâches suivantes:
 
-La Commission pour la promotion et la protection de la jeunesse étudie les
-questions générales relatives à la promotion et à la protection de la jeunesse
-et assure la liaison entre les services publics et les institutions privées et semi-privées s'occupant de la jeunesse.
-1
+- a) celles dont la visée est préventive;
+- b) celles qui exigent les compétences d'une équipe pluridisciplinaire;
+- c) celles qui concernent la formation des praticiens de la santé mentale.
 
-Art. 8
+## 4.2 … \*
 
-Tâches
+###### Art. 20 Tâches du CDTEA \*
 
-La Commission pour la promotion et la protection de la jeunesse a pour
-tâche notamment:
-1
+<sup>1</sup> Les tâches suivantes relèvent du CDTEA:
 
-a)
-b)
-c)
+- a) \* prévention: la prévention des troubles du développement (psychiques, relationnels, comportementaux, psychomoteurs, du langage oral et écrit, de l'apprentissage) et de la maltraitance infantile; la formation, formation continue et supervision des médiateurs scolaires pour le canton du Valais;
+- b) \* supervision et conseil: le conseil éducatif aux parents, la collaboration structurée ou occasionnelle avec l'école (primaire, secondaire I et II, professionnelle), les structures d'accueil à la journée, les institutions d'éducation spécialisée, les centres spécialisés, les équipes sociales, le service de permanence psychologique durant les heures d'ouverture;
+- c) \* examen et expertise: les tests psychologiques et le psychodiagnostic; les évaluations psychologiques, logopédiques et de psychomotricité; les expertises concernant les troubles du développement, les situations familiales à risque, les différentes formes de la maltraitance de l'enfant et les auditions de l'enfant et de l'adolescent en collaboration avec l'Office pour la protection de l'enfant et/ou sur demande des autorités compétentes; la participation aux auditions audiovisuelles en qualité de spécialiste au sens de l'article 154 alinéa 4 lettre d CPP;
+- d) consultation et thérapie: les thérapies et les consultations à propos des troubles du développement (psychiques, relationnels, comportementaux, logopédiques, psychomoteurs et de l'apprentissage); les psychothérapies individuelles, familiales et de groupe; le soutien psychologique aux victimes;
+- e) formation: les stages pratiques pour logopédistes, psychomotriciens et psychologues; les stages de formation pour psychothérapeutes.
 
-d)
+###### Art. 21 \* …
 
-e)
+###### Art. 22 \* …
 
-f)
+###### Art. 23 \* …
 
-8
+## 4.3 … \*
 
-d'approuver le plan d'action que lui présentera la Commission des
-jeunes;
-de soutenir le délégué à la jeunesse dans la mise en place d'une politique de la jeunesse;
-de faire le lien entre les organismes de jeunesse ou s'occupant de la
-jeunesse, notamment les associations de parents, socioculturelles et
-sportives et les organes de décision politique en collaboration avec la
-Commission des jeunes;
-de donner son préavis sur les actes législatifs ou administratifs concernant la promotion et la protection de la jeunesse, ainsi que sur toute
-question qui lui est soumise;
-de présenter à l'autorité compétente les propositions et suggestions
-qui lui paraissent utiles, notamment au sujet de la création de nouvelles institutions ou du soutien d'institutions existantes;
-de prendre connaissance du rapport de planification des institutions
-d'éducation spécialisée du canton;
+###### Art. 24 Chef d'Office \*
 
-850.402
-g)
-h)
+<sup>1</sup> Le CDTEA est placé sous la responsabilité d'un chef d'Office cantonal. \*
 
-de prendre connaissance des concepts et des programmes de prévention concernant les jeunes;
-de donner son préavis sur toute question concernant la jeunesse
-lorsque le chef du Département le requiert.
+###### Art. 25 Centres régionaux
 
-3 Office chargé de la protection de l'enfant
-Art. 9
+<sup>1</sup> Le CDTEA est composé d'équipes pluridisciplinaires régionales. Ces équipes constituent un centre régional.
 
-Office compétent
+<sup>2</sup> Les centres régionaux se trouvent à Monthey, Martigny, Sion, Sierre, Viège et Brigue. Si les circonstances l'exigent, cette localisation peut être modifiée. En principe, des antennes régionales fournissent des prestations pédago-thérapeutiques, en particulier la logopédie, dans chaque bassin versant des établissements scolaires, conformément au principe de proximité. \*
 
-L'Office chargé de la protection des enfants au sens de l'article 18 de la
-LJe est l'Office cantonal pour la protection de l'enfant.
-1
+###### Art. 26 Responsable de centre \*
 
-La responsabilité de cet office est la protection des enfants domiciliés ou
-séjournant sur le territoire valaisan.
-2
+<sup>1</sup> Le responsable de centre est choisi parmi les professions citées à l'article 27. \*
 
-Art. 10
-1
+###### Art. 26a \* Coordinateur pédago-thérapeutique
 
-Outre les parents et les enfants, les partenaires de l'Office sont:
+<sup>1</sup> Le responsable de centre est assisté d'un coordinateur pédago-thérapeutique.
 
-a)
-b) *
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j) *
-k) *
+###### Art. 27 Qualification professionnelle
 
-les autorités judiciaires;
-les autorités de protection de l'enfant et de l'adulte;
-les autorités administratives communales et cantonales;
-les autorités scolaires et le corps enseignant;
-les associations et fondations d'aide à l'enfance;
-les organisations de jeunesse;
-les associations de parents et les associations socioculturelles et sportives;
-les offices d'orientation scolaire et professionnelle;
-les centres médico-sociaux régionaux;
-les professionnels de la santé, les hôpitaux, les institutions de santé
-mentale;
-les services officiels de la curatelle.
+<sup>1</sup> Les collaborateurs du CDTEA sont notamment des logopédistes, des psychologues, des psychomotriciens et des psychothérapeutes. Ils doivent posséder une formation théorique et pratique correspondant à leur fonction. Il leur incombe d'actualiser régulièrement leurs connaissances et compétences par une formation continue. Des directives internes, coordonnées avec les dispositions des associations faîtières de ces professions au niveau national, règlent le perfectionnement et la formation continue au sein du CDTEA.
 
-Art. 11
-1
+###### Art. 28 Dossiers
 
-Partenaires
+<sup>1</sup> Le dossier au nom de l'enfant ou du jeune est conservé jusqu'à sa majorité. Dans tous les cas, il doit s'être écoulé au moins 10 ans entre la dernière intervention et l'archivage ou la destruction du dossier. \*
 
-Mission
+<sup>2</sup> L'enfant ou le jeune capable de discernement - à défaut de celui-ci, les parents ou le représentant légal - a(ont) le droit de consulter le dossier et de s'en faire expliquer le contenu. Ce droit ne s'étend pas aux données concernant des tiers ou provenant de tiers couvertes par le secret professionnel et/ou le secret de fonction. Le collaborateur en charge du dossier, à défaut son supérieur, a la faculté d'exiger que la consultation se fasse en sa présence.
 
-La mission de l'Office est:
+<sup>3</sup> Lorsqu'une instance spécialisée (service spécialisé, médecin, etc.) souhaite accéder au dossier, l'accord préalable du jeune capable de discernement - à défaut de celui-ci, les parents ou le représentant légal - est nécessaire.
 
-a)
-b)
+## 4.4 … \*
 
-de développer des actions de prévention;
-d'assurer la protection des enfants domiciliés ou séjournant dans le
-canton;
-9
+###### Art. 29 \* …
 
-850.402
-c)
+###### Art. 30 \* …
 
-de surveiller le placement d'enfants conformément aux dispositions fédérales et cantonales en la matière;
-d) * de réaliser des évaluations sociales et des expertises en collaboration
-avec le Centre pour le développement et la thérapie de l'enfant et de
-l'adolescent (ci-après: CDTEA) à la demande des autorités judiciaires,
-administratives et de protection de l'enfant et de l'adulte lorsque l'intérêt d'un enfant le requiert;
-e) * d'assumer dans la mesure de ses disponibilités les mesures de protection infanto-juvénile au sens des articles 307 ainéa 3 et 308 CC et/ou
-collaborer à la mise en application de celles-ci lorsqu'elles sont assumées par des tiers;
-f)
-d'assurer la coordination des différentes instances lors d'enlèvements
-internationaux d'enfants;
-g)
-d'apporter soutien et conseils aux parents et aux enfants lorsqu'ils le
-demandent;
-h)
-d'effectuer lors de requête de placement en vue d'adoption une évaluation des capacités et des ressources éducatives des futurs parents
-adoptifs conformément au CC et à l'ordonnance fédérale sur le placement d'enfants;
-i)
-procéder lorsque l'intérêt de l'enfant le requiert à l'audition de l'enfant
-conformément à la Convention des droits de l'enfant;
-j) * …
-k) * …
-l)
-d'assumer dans la mesure de ses disponibilités des mandats de curatelle de représentation lorsque l'intérêt de l'enfant l'exige;
-m) * d'effectuer des placements d'urgence au sens de l'article 23 LJe;
-n) * d'assumer des mandats de garde (art. 310 CC) lorsque l'intérêt de l'enfant l'exige;
-o)
-d'assumer d'autres tâches particulières lorsque l'intérêt d'un enfant
-l'exige.
-Art. 12
-1
+###### Art. 31 \* …
 
-L'Office est placé sous la responsabilité d'un chef d'Office cantonal. *
+###### Art. 32 \* …
 
-Art. 13
-1
+###### Art. 33 \* …
 
-10
+# 4a Secteur chargé des réseaux d'accueil à la journée \*
 
-Chef d'Office *
+###### Art. 33a \* Secteur compétent
 
-Centres régionaux
+<sup>1</sup> Le secteur chargé des réseaux d'accueil à la journée au sens des articles 30 et suivants LJe est le Secteur Accueil à la journée, lequel est rattaché au Service.
 
-L'Office est composé de centres régionaux.
+<sup>2</sup> Le mandat du Secteur Accueil à la journée est de veiller au développement homogène des réseaux d'accueil à la journée sur le territoire cantonal et d'exercer la haute surveillance des structures d'accueil à la journée.
 
-850.402
-Les centres régionaux se trouvent à Monthey, Martigny, Sion, Sierre, Viège
-et Brigue. Si les circonstances l'exigent, cette localisation peut être modifiée.
-2
+###### Art. 33b \* Partenaires
 
-Art. 14
-1
+<sup>1</sup> Outre les parents et les enfants, les partenaires du secteur sont:
 
-Responsable de centre *
+- a) les communes;
+- b) les structures d'accueil à la journée;
+- c) la fédération valaisanne d'accueil familial à la journée;
+- d) les associations régionales d'accueil familial de jour.
 
-Un responsable de centre est nommé. *
+###### Art. 33c \* Mission
 
-Art. 15
+<sup>1</sup> La mission du secteur est:
 
-Qualification professionnelle
+- a) de conseiller et soutenir les communes et les associations d'accueil familial de jour dans la planification et la mise en place d'un réseau d'accueil à la journée;
+- b) d'évaluer, autoriser et surveiller les structures d'accueil à la journée;
+- c) de conseiller et soutenir les responsables des structures d'accueil à la journée dans l'accomplissement de leur mission;
+- d) d'assurer la formation continue du personnel éducatif des structures d'accueil à la journée en collaboration avec les établissements de formation;
 
-Les collaborateurs de l'Office sont notamment au bénéfice d'une formation
-universitaire ou d'une haute école dans les domaines du travail social ou
-dans un domaine jugé équivalent par le Département.
-1
+###### Art. 33d \* Responsable cantonal
 
-Ils doivent posséder une formation théorique et pratique correspondant à
-leur fonction.
-2
+<sup>1</sup> Un responsable cantonal est nommé.
 
-Il leur incombe d'actualiser régulièrement leurs connaissances et compétences par une formation continue.
-3
+# 5 Médiateur
 
-Des directives internes règlent le perfectionnement et la formation continue
-au sein de l'Office.
-4
+###### Art. 34 Principe
 
-Art. 16
+<sup>1</sup> Toute personne qui estime que les droits qui lui sont reconnus par la LJe n'ont pas été respectés peut s'adresser à un médiateur. L'indépendance de ce dernier doit être garantie.
 
-Dossiers
+###### Art. 35 Mission
 
-Le dossier au nom de l'enfant est conservé jusqu'à sa majorité. Dans tous
-les cas, il doit s'être écoulé au moins 10 ans entre la dernière intervention et
-l'archivage ou la destruction du dossier. *
-1
+<sup>1</sup> Le médiateur est un organe désigné par le Conseil d'Etat, dont la mission est d'entendre les personnes concernées et de tenter de les concilier.
 
-Le jeune capable de discernement - à défaut de celui-ci, les parents ou le
-représentant légal - a(ont) le droit de consulter le dossier et de s'en faire expliquer le contenu.
-2
+<sup>2</sup> Il nomme une personne par région linguistique. Des suppléants peuvent être nommés.
 
-Ce droit ne s'étend pas aux données concernant des tiers ou provenant de
-tiers couvertes par le secret professionnel ou de fonction.
-3
+<sup>3</sup> Le médiateur peut notamment recevoir des plaintes concernant un éventuel comportement professionnel incorrect d'un collaborateur d'une institution ou d'un service s'occupant d'enfants. En ce cas, il n'entre en matière que si la plainte a préalablement été portée à la connaissance du supérieur hiérarchique du collaborateur concerné.
 
-Le collaborateur en charge du dossier, à défaut le chef de l'Office cantonal,
-est présent lors de la consultation du dossier. *
-4
+###### Art. 36 Récusation
 
-Lorsqu'une instance spécialisée souhaite accéder au dossier, l'accord
-préalable du jeune capable de discernement - à défaut de celui-ci, les parents ou le représentant légal - est nécessaire.
-5
+<sup>1</sup> Le médiateur doit se récuser s'il existe des raisons de douter de son impartialité. L'affaire est alors traitée par un suppléant.
 
-Une directive du département règle la consultation, l'enregistrement et la
-conservation des données contenues dans les dossiers ainsi que l'archivage
-et la transmission des dossiers aux autorités pénales et judiciaires. *
-6
+###### Art. 37 Secret de fonction
 
-11
+<sup>1</sup> Le médiateur et son(ses) suppléant(s) sont liés par le secret de fonction pour les informations dont ils ont connaissance à l'occasion de leurs médiations.
 
-850.402
-4 Office chargé des mesures de pédagogie spécialisée
-(logopédie et psychomotricité), du conseil éducatif et de la
-psychologie scolaire *
-4.1 … *
-Art. 17
+###### Art. 38 Procédure
 
-Office compétent
+<sup>1</sup> La personne qui entend s'adresser au médiateur lui fait parvenir une plainte écrite.
 
-L'Office chargé des mesures de pédagogie spécialisée (logopédie et psychomotricité), du conseil éducatif et de la psychologie scolaire au sens de
-l'article 49 LJe est le CDTEA. *
-1
+<sup>2</sup> Le médiateur qui a reçu une plainte convoque les parties. La convocation adressée au professionnel concerné par la plainte contient une brève description du motif de la plainte.
 
-a) * …
-b) * …
-Le mandat de cet office est de promouvoir le développement harmonieux
-des enfants et des adolescents par des mesures préventives et thérapeutiques ambulatoires sur l'ensemble du territoire cantonal.
-2
+<sup>3</sup> Le médiateur peut recourir à tout moyen qui lui semble raisonnablement utile à résoudre le différend qui sépare les parties.
 
-Le chef du CDTEA est placé sous la responsabilité directe du chef du Service. *
-3
+<sup>4</sup> Les parties doivent comparaître personnellement.
 
-Art. 18
-1
+<sup>5</sup> Si l'affaire est conciliée, les parties signent un protocole qui en atteste. Si le différend subsiste, le médiateur remet aux parties un document constatant l'échec de la médiation et les informe des instances qu'elles peuvent saisir.
 
-Partenaires
+###### Art. 39 Emolument
 
-Outre les enfants et les jeunes, les partenaires de l'Office sont:
+<sup>1</sup> A l'occasion d'une démarche de conciliation un émolument modeste est perçu. Le chef du Service peut y renoncer ou le réduire si les circonstances le justifient.
 
-a)
-b)
-c)
+# 6 Protection des enfants à l'égard des représentations cinématographiques et autres supports médiatiques
 
-les parents et leurs associations;
-les enseignants et les autorités scolaires;
-les professionnels de la santé, les hôpitaux, les institutions de santé
-mentale;
-d) * les autorités judiciaires et les autorités de protection de l'enfant et de
-l'adulte;
-e)
-les associations, les institutions, les services spécialisés privés ou publics.
-Art. 19
+###### Art. 40 Principes
 
-Mission
+<sup>1</sup> La Commission pour la protection des enfants à l'égard des représentations cinématographiques et autres supports médiatiques surveille et limite l'accès à la diffusion des représentations cinématographiques et autres supports médiatiques lorsqu'ils sont proposés dans un lieu public.
 
-La mission de l'Office est d'effectuer de la prévention, des consultations,
-des examens, des expertises, des traitements et de la formation. Lui incombent plus particulièrement les tâches suivantes:
-1
+###### Art. 41 Mission et tâches
 
-a)
-b)
-12
+<sup>1</sup> Le Département fixe l'âge d'admission et l'âge légal suggéré des enfants aux représentations cinématographiques, sur préavis de la Commission.
 
-celles dont la visée est préventive;
-celles qui exigent les compétences d'une équipe pluridisciplinaire;
+<sup>2</sup> Dès le début de l'année où ils atteignent l'âge de 7 ans, les enfants peuvent assister à des représentations cinématographiques qui leur sont expressément destinées ou qui présentent un caractère instructif ou éducatif.
 
-850.402
-c)
+<sup>3</sup> Dès le début de l'année où ils atteignent l'âge de 12 ans, les enfants sont admis à voir des films de divertissement ne comportant pas de scènes de violence ou d'érotisme susceptibles de les troubler.
 
-celles qui concernent la formation des praticiens de la santé mentale.
+<sup>4</sup> Lors de ces séances, la projection de publicité pour l'alcool ou le tabac ainsi que la publication de scènes ou de texte de nature à exalter la violence, à offenser la décence sexuelle ou à traumatiser les enfants sont interdits.
 
-4.2 … *
-Art. 20
-1
+<sup>5</sup> Lorsque le genre de films projetés le justifie, le Département peut interdire la projection de films à des enfants n'ayant pas 18 ans révolus, notamment lorsque le film projeté est de nature à perturber leur sensibilité ou leur jugement, soit en raison de son caractère violent ou pornographique, soit parce qu'il fait l'apologie de comportements dégradants contraires à la dignité humaine.
 
-Tâches du CDTEA *
+<sup>6</sup> L'exploitant ou le diffuseur ambulant peut, de cas en cas, autoriser l'accès d'un enfant accompagné de son père et/ou mère, ou d'un proche, lorsque la différence entre l'âge fixé et celui de l'enfant n'est pas supérieure à 2 ans.
 
-Les tâches suivantes relèvent du CDTEA:
+###### Art. 42 Composition
 
-a) * prévention: la prévention des troubles du développement (psychiques,
-relationnels, comportementaux, psychomoteurs, du langage oral et
-écrit, de l'apprentissage) et de la maltraitance infantile; la formation,
-formation continue et supervision des médiateurs scolaires pour le
-canton du Valais;
-b) * supervision et conseil: le conseil éducatif aux parents, la collaboration
-structurée ou occasionnelle avec l'école (primaire, secondaire I et II,
-professionnelle), les structures d'accueil à la journée, les institutions
-d'éducation spécialisée, les centres spécialisés, les équipes sociales,
-le service de permanence psychologique durant les heures d'ouverture;
-c) * examen et expertise: les tests psychologiques et le psychodiagnostic;
-les évaluations psychologiques, logopédiques et de psychomotricité;
-les expertises concernant les troubles du développement, les situations familiales à risque, les différentes formes de la maltraitance de
-l'enfant et les auditions de l'enfant et de l'adolescent en collaboration
-avec l'Office pour la protection de l'enfant et/ou sur demande des autorités compétentes; la participation aux auditions audiovisuelles en qualité de spécialiste au sens de l'article 154 alinéa 4 lettre d CPP;
-d)
-consultation et thérapie: les thérapies et les consultations à propos des
-troubles du développement (psychiques, relationnels, comportementaux, logopédiques, psychomoteurs et de l'apprentissage); les psychothérapies individuelles, familiales et de groupe; le soutien psychologique aux victimes;
-e)
-formation: les stages pratiques pour logopédistes, psychomotriciens et
-psychologues; les stages de formation pour psychothérapeutes.
-Art. 21 *
+<sup>1</sup> La Commission se compose de 3 membres et de 5 suppléants.
 
-…
+<sup>2</sup> Les membres de la Commission et le président sont nommés pour 4 ans par le Conseil d'Etat. Leur mandat peut être renouvelé.
 
-Art. 22 *
+<sup>3</sup> Le Département peut adjoindre à la Commission un ou plusieurs experts.
 
-…
+<sup>4</sup> Le secrétariat de la Commission est assuré par le Département.
 
-Art. 23 *
+###### Art. 43 Fonctionnement
 
-…
-13
+<sup>1</sup> La Commission peut valablement délibérer lorsque 3 de ses membres sont présents. La voix du président est prépondérante. Les experts ont voix consultative.
 
-850.402
-4.3 … *
-Art. 24
-1
+<sup>2</sup> La Commission donne au Département un préavis motivé concernant l'âge légal et l'âge suggéré d'admission des enfants dans les salles de cinéma.
 
-Chef d'Office *
+<sup>3</sup> Les membres de la Commission ainsi que les fonctionnaires cantonaux spécialement désignés par le Conseil d'Etat ont libre accès à toutes les représentations cinématographiques données dans le canton afin d'y effectuer des contrôles, moyennant présentation d'une carte de légitimation délivrée par le Département.
 
-Le CDTEA est placé sous la responsabilité d'un chef d'Office cantonal. *
+<sup>4</sup> Les membres de la Commission sont tenus au secret de fonction.
 
-Art. 25
+<sup>5</sup> Un rapport d'activité est remis annuellement au Département.
 
-Centres régionaux
+###### Art. 44 Obligations des exploitants de cinéma permanent et autres organisateurs de représentations cinématographiques
 
-Le CDTEA est composé d'équipes pluridisciplinaires régionales. Ces
-équipes constituent un centre régional.
-1
+<sup>1</sup> Les exploitants de cinéma permanent et autres organisateurs de représentations cinématographiques sont tenus d'annoncer spontanément au Département, au moins 15 jours à l'avance, tout film susceptible de faire l'objet d'une mesure restrictive.
 
-Les centres régionaux se trouvent à Monthey, Martigny, Sion, Sierre, Viège
-et Brigue. Si les circonstances l'exigent, cette localisation peut être modifiée.
-En principe, des antennes régionales fournissent des prestations pédagothérapeutiques, en particulier la logopédie, dans chaque bassin versant des
-établissements scolaires, conformément au principe de proximité. *
-2
+<sup>2</sup> Ils produisent le scénario complet du film sous son titre original ainsi que tout document utile. Toute traduction ou tout changement de titre doit être signalé au Département.
 
-Art. 26
+<sup>3</sup> L'âge minimum d'admission fixé par la Commission est porté à la connaissance du public par un avis affiché à l'entrée du cinéma.
 
-Responsable de centre *
+<sup>4</sup> L'exploitant a la responsabilité de vérifier que l'enfant qui assiste à une représentation cinématographique a l'âge requis pour assister à cette représentation. A défaut, il leur interdit d'y assister.
 
-Le responsable de centre est choisi parmi les professions citées à l'article
-27. *
-1
+###### Art. 45 Frais
 
-Art. 26a * Coordinateur pédago-thérapeutique
-Le responsable de centre est assisté d'un coordinateur pédago-thérapeutique.
-1
+<sup>1</sup> Les frais de la projection des films devant être visionnés par la Commission sont à la charge de l'exploitant ou du loueur.
 
-Art. 27
+<sup>2</sup> Le Département peut mettre à la charge de l'exploitant ou du loueur les frais de la Commission lorsque, par la faute de l'un d'eux, la Commission se réunit mais ne peut pas prendre de décision.
 
-Qualification professionnelle
+<sup>3</sup> Le Département peut exiger l'avance des frais.
 
-Les collaborateurs du CDTEA sont notamment des logopédistes, des psychologues, des psychomotriciens et des psychothérapeutes. Ils doivent posséder une formation théorique et pratique correspondant à leur fonction. Il
-leur incombe d'actualiser régulièrement leurs connaissances et compétences par une formation continue. Des directives internes, coordonnées
-avec les dispositions des associations faîtières de ces professions au niveau
-national, règlent le perfectionnement et la formation continue au sein du CD TEA.
-1
+###### Art. 46 Sanctions
 
-Art. 28
+<sup>1</sup> Les sanctions prévues par la LJe s'appliquent à l'exploitant ou au diffuseur ambulant qui viole les dispositions du présent règlement ou qui néglige son devoir de contrôle.
 
-Dossiers
+###### Art. 47 Exécution et entrée en vigueur
 
-Le dossier au nom de l'enfant ou du jeune est conservé jusqu'à sa majorité. Dans tous les cas, il doit s'être écoulé au moins 10 ans entre la dernière
-intervention et l'archivage ou la destruction du dossier. *
-1
+<sup>1</sup> Le présent règlement sera publié au Bulletin officiel et entre en vigueur en même temps que la loi.
 
-14
+<sup>2</sup> Le Département est chargé de son application.
 
-850.402
-L'enfant ou le jeune capable de discernement - à défaut de celui-ci, les parents ou le représentant légal - a(ont) le droit de consulter le dossier et de
-s'en faire expliquer le contenu. Ce droit ne s'étend pas aux données concernant des tiers ou provenant de tiers couvertes par le secret professionnel
-et/ou le secret de fonction. Le collaborateur en charge du dossier, à défaut
-son supérieur, a la faculté d'exiger que la consultation se fasse en sa présence.
-2
+RCV BO/Abl. 20/2001
 
-Lorsqu'une instance spécialisée (service spécialisé, médecin, etc.) souhaite accéder au dossier, l'accord préalable du jeune capable de discernement - à défaut de celui-ci, les parents ou le représentant légal - est nécessaire.
-3
+# Tableau des modifications par date de décision
 
-4.4 … *
-Art. 29 *
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 09.05.2001 | 01.06.2001 | Acte législatif | première version | BO/Abl. 20/2001 |
+| 08.11.2023 | 01.09.2023 | Titre de l'acte législatif | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Préambule | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 2 al. 1 | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4 al. 1, e) | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Titre 1a | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4a | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4b | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4c | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4d | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4e | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4f | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4g | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4h | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4i | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4j | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4k | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4l | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4m | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 5 al. 3 | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 6 al. 1 | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 10 al. 1, b) | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 10 al. 1, j) | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 10 al. 1, k) | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 11 al. 1, d) | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 11 al. 1, e) | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 11 al. 1, j) | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 11 al. 1, k) | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 11 al. 1, m) | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 11 al. 1, n) | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 12 | titre modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 12 al. 1 | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 14 | titre modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 14 al. 1 | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 16 al. 1 | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 16 al. 4 | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 16 al. 6 | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Titre 4 | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Titre 4.1 | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 17 al. 1 | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 17 al. 1, a) | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 17 al. 1, b) | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 17 al. 3 | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 18 al. 1, d) | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Titre 4.2 | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 20 | titre modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 20 al. 1, a) | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 20 al. 1, b) | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 20 al. 1, c) | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 21 | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 22 | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 23 | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Titre 4.3 | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 24 | titre modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 24 al. 1 | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 25 al. 2 | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 26 | titre modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 26 al. 1 | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 26a | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 28 al. 1 | modifié | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Titre 4.4 | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 29 | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 30 | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 31 | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 32 | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 33 | abrogé | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Titre 4a | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 33a | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 33b | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 33c | introduit | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 33d | introduit | RO/AGS 2023-104 |
+| 21.08.2024 | 01.09.2024 | Art. 4f al. 2 | modifié | RO/AGS 2024-090 |
+| 21.08.2024 | 01.09.2024 | Art. 4f al. 3 | abrogé | RO/AGS 2024-090 |
+| 26.08.2026 | 01.09.2026 | Art. 4c al. 1 | modifié | RO/AGS 2026-108 |
+| 09.12.2026 | 01.11.2026 | Art. 3 al. 1, c) | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 3 al. 1, e) | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 4 al. 1, c) | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Titre 2 | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 al. 1 | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 al. 2 | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 al. 3 | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 al. 4 | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 6 al. 1 | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 6 al. 2 | introduit | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 6 al. 3 | introduit | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 7 | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1 | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, a) | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, b) | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, c) | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, d) | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, e) | modifié | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, f) | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, g) | abrogé | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 al. 1, h) | modifié | RO/AGS 2026-137 |
 
-…
+# Tableau des modifications par disposition
 
-Art. 30 *
-
-…
-
-Art. 31 *
-
-…
-
-Art. 32 *
-
-…
-
-Art. 33 *
-
-…
-
-4a Secteur chargé des réseaux d'accueil à la journée *
-Art. 33a * Secteur compétent
-Le secteur chargé des réseaux d'accueil à la journée au sens des articles
-30 et suivants LJe est le Secteur Accueil à la journée, lequel est rattaché au
-Service.
-1
-
-Le mandat du Secteur Accueil à la journée est de veiller au développement
-homogène des réseaux d'accueil à la journée sur le territoire cantonal et
-d'exercer la haute surveillance des structures d'accueil à la journée.
-2
-
-15
-
-850.402
-Art. 33b * Partenaires
-1
-
-Outre les parents et les enfants, les partenaires du secteur sont:
-
-a)
-b)
-c)
-d)
-
-les communes;
-les structures d'accueil à la journée;
-la fédération valaisanne d'accueil familial à la journée;
-les associations régionales d'accueil familial de jour.
-
-Art. 33c * Mission
-1
-
-La mission du secteur est:
-
-a)
-
-b)
-c)
-d)
-
-de conseiller et soutenir les communes et les associations d'accueil familial de jour dans la planification et la mise en place d'un réseau d'accueil à la journée;
-d'évaluer, autoriser et surveiller les structures d'accueil à la journée;
-de conseiller et soutenir les responsables des structures d'accueil à la
-journée dans l'accomplissement de leur mission;
-d'assurer la formation continue du personnel éducatif des structures
-d'accueil à la journée en collaboration avec les établissements de formation;
-
-Art. 33d * Responsable cantonal
-1
-
-Un responsable cantonal est nommé.
-
-5 Médiateur
-Art. 34
-
-Principe
-
-Toute personne qui estime que les droits qui lui sont reconnus par la LJe
-n'ont pas été respectés peut s'adresser à un médiateur. L'indépendance de
-ce dernier doit être garantie.
-1
-
-Art. 35
-
-Mission
-
-Le médiateur est un organe désigné par le Conseil d'Etat, dont la mission
-est d'entendre les personnes concernées et de tenter de les concilier.
-1
-
-Il nomme une personne par région linguistique. Des suppléants peuvent
-être nommés.
-2
-
-16
-
-850.402
-Le médiateur peut notamment recevoir des plaintes concernant un éventuel comportement professionnel incorrect d'un collaborateur d'une institution ou d'un service s'occupant d'enfants. En ce cas, il n'entre en matière
-que si la plainte a préalablement été portée à la connaissance du supérieur
-hiérarchique du collaborateur concerné.
-3
-
-Art. 36
-
-Récusation
-
-Le médiateur doit se récuser s'il existe des raisons de douter de son impartialité. L'affaire est alors traitée par un suppléant.
-1
-
-Art. 37
-
-Secret de fonction
-
-Le médiateur et son(ses) suppléant(s) sont liés par le secret de fonction
-pour les informations dont ils ont connaissance à l'occasion de leurs médiations.
-1
-
-Art. 38
-
-Procédure
-
-La personne qui entend s'adresser au médiateur lui fait parvenir une
-plainte écrite.
-1
-
-Le médiateur qui a reçu une plainte convoque les parties. La convocation
-adressée au professionnel concerné par la plainte contient une brève description du motif de la plainte.
-2
-
-Le médiateur peut recourir à tout moyen qui lui semble raisonnablement
-utile à résoudre le différend qui sépare les parties.
-3
-
-4
-
-Les parties doivent comparaître personnellement.
-
-Si l'affaire est conciliée, les parties signent un protocole qui en atteste. Si le
-différend subsiste, le médiateur remet aux parties un document constatant
-l'échec de la médiation et les informe des instances qu'elles peuvent saisir.
-5
-
-Art. 39
-
-Emolument
-
-A l'occasion d'une démarche de conciliation un émolument modeste est
-perçu. Le chef du Service peut y renoncer ou le réduire si les circonstances
-le justifient.
-1
-
-17
-
-850.402
-6 Protection des enfants à l'égard des représentations
-cinématographiques et autres supports médiatiques
-Art. 40
-
-Principes
-
-La Commission pour la protection des enfants à l'égard des représentations cinématographiques et autres supports médiatiques surveille et limite
-l'accès à la diffusion des représentations cinématographiques et autres supports médiatiques lorsqu'ils sont proposés dans un lieu public.
-1
-
-Art. 41
-
-Mission et tâches
-
-Le Département fixe l'âge d'admission et l'âge légal suggéré des enfants
-aux représentations cinématographiques, sur préavis de la Commission.
-1
-
-Dès le début de l'année où ils atteignent l'âge de 7 ans, les enfants
-peuvent assister à des représentations cinématographiques qui leur sont expressément destinées ou qui présentent un caractère instructif ou éducatif.
-2
-
-Dès le début de l'année où ils atteignent l'âge de 12 ans, les enfants sont
-admis à voir des films de divertissement ne comportant pas de scènes de
-violence ou d'érotisme susceptibles de les troubler.
-3
-
-Lors de ces séances, la projection de publicité pour l'alcool ou le tabac ainsi que la publication de scènes ou de texte de nature à exalter la violence, à
-offenser la décence sexuelle ou à traumatiser les enfants sont interdits.
-4
-
-Lorsque le genre de films projetés le justifie, le Département peut interdire
-la projection de films à des enfants n'ayant pas 18 ans révolus, notamment
-lorsque le film projeté est de nature à perturber leur sensibilité ou leur jugement, soit en raison de son caractère violent ou pornographique, soit parce
-qu'il fait l'apologie de comportements dégradants contraires à la dignité humaine.
-5
-
-L'exploitant ou le diffuseur ambulant peut, de cas en cas, autoriser l'accès
-d'un enfant accompagné de son père et/ou mère, ou d'un proche, lorsque la
-différence entre l'âge fixé et celui de l'enfant n'est pas supérieure à 2 ans.
-6
-
-Art. 42
-1
-
-Composition
-
-La Commission se compose de 3 membres et de 5 suppléants.
-
-Les membres de la Commission et le président sont nommés pour 4 ans
-par le Conseil d'Etat. Leur mandat peut être renouvelé.
-2
-
-3
-
-18
-
-Le Département peut adjoindre à la Commission un ou plusieurs experts.
-
-850.402
-4
-
-Le secrétariat de la Commission est assuré par le Département.
-
-Art. 43
-
-Fonctionnement
-
-La Commission peut valablement délibérer lorsque 3 de ses membres sont
-présents. La voix du président est prépondérante. Les experts ont voix
-consultative.
-1
-
-La Commission donne au Département un préavis motivé concernant l'âge
-légal et l'âge suggéré d'admission des enfants dans les salles de cinéma.
-2
-
-Les membres de la Commission ainsi que les fonctionnaires cantonaux
-spécialement désignés par le Conseil d'Etat ont libre accès à toutes les représentations cinématographiques données dans le canton afin d'y effectuer
-des contrôles, moyennant présentation d'une carte de légitimation délivrée
-par le Département.
-3
-
-4
-
-Les membres de la Commission sont tenus au secret de fonction.
-
-5
-
-Un rapport d'activité est remis annuellement au Département.
-
-Art. 44
-
-Obligations des exploitants de cinéma permanent et autres organisateurs de représentations cinématographiques
-
-Les exploitants de cinéma permanent et autres organisateurs de représentations cinématographiques sont tenus d'annoncer spontanément au Département, au moins 15 jours à l'avance, tout film susceptible de faire l'objet
-d'une mesure restrictive.
-1
-
-Ils produisent le scénario complet du film sous son titre original ainsi que
-tout document utile. Toute traduction ou tout changement de titre doit être signalé au Département.
-2
-
-L'âge minimum d'admission fixé par la Commission est porté à la connaissance du public par un avis affiché à l'entrée du cinéma.
-3
-
-L'exploitant a la responsabilité de vérifier que l'enfant qui assiste à une représentation cinématographique a l'âge requis pour assister à cette représentation. A défaut, il leur interdit d'y assister.
-4
-
-Art. 45
-
-Frais
-
-Les frais de la projection des films devant être visionnés par la Commission
-sont à la charge de l'exploitant ou du loueur.
-1
-
-19
-
-850.402
-Le Département peut mettre à la charge de l'exploitant ou du loueur les
-frais de la Commission lorsque, par la faute de l'un d'eux, la Commission se
-réunit mais ne peut pas prendre de décision.
-2
-
-3
-
-Le Département peut exiger l'avance des frais.
-
-Art. 46
-
-Sanctions
-
-Les sanctions prévues par la LJe s'appliquent à l'exploitant ou au diffuseur
-ambulant qui viole les dispositions du présent règlement ou qui néglige son
-devoir de contrôle.
-1
-
-Art. 47
-
-Exécution et entrée en vigueur
-
-Le présent règlement sera publié au Bulletin officiel et entre en vigueur en
-même temps que la loi.
-1
-
-2
-
-20
-
-Le Département est chargé de son application.
-
-850.402
-
-Tableau des modifications par date de décision
-Adoption
-
-Entrée en vigueur Elément
-
-09.05.2001 01.06.2001
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-08.11.2023 01.09.2023
-
-Modification
-
-Source
-publication
-Acte législatif
-première version BO/Abl. 20/2001
-Titre de l'acte législatif modifié
-RO/AGS 2023104
-Préambule
-modifié
-RO/AGS 2023104
-Art. 2 al. 1
-modifié
-RO/AGS 2023104
-Art. 4 al. 1, e)
-modifié
-RO/AGS 2023104
-Titre 1a
-introduit
-RO/AGS 2023104
-Art. 4a
-introduit
-RO/AGS 2023104
-Art. 4b
-introduit
-RO/AGS 2023104
-Art. 4c
-introduit
-RO/AGS 2023104
-Art. 4d
-introduit
-RO/AGS 2023104
-Art. 4e
-introduit
-RO/AGS 2023104
-Art. 4f
-introduit
-RO/AGS 2023104
-Art. 4g
-introduit
-RO/AGS 2023104
-Art. 4h
-introduit
-RO/AGS 2023104
-Art. 4i
-introduit
-RO/AGS 2023104
-Art. 4j
-introduit
-RO/AGS 2023104
-Art. 4k
-introduit
-RO/AGS 2023104
-Art. 4l
-introduit
-RO/AGS 2023104
-Art. 4m
-introduit
-RO/AGS 2023104
-Art. 5 al. 3
-modifié
-RO/AGS 2023104
-Art. 6 al. 1
-modifié
-RO/AGS 2023104
-Art. 10 al. 1, b)
-modifié
-RO/AGS 2023104
-Art. 10 al. 1, j)
-modifié
-RO/AGS 2023104
-Art. 10 al. 1, k)
-introduit
-RO/AGS 2023104
-Art. 11 al. 1, d)
-modifié
-RO/AGS 2023104
-
-21
-
-850.402
-Adoption
-
-Entrée en vigueur Elément
-
-Modification
-
-08.11.2023 01.09.2023
-
-Art. 11 al. 1, e)
-
-modifié
-
-08.11.2023 01.09.2023
-
-Art. 11 al. 1, j)
-
-abrogé
-
-08.11.2023 01.09.2023
-
-Art. 11 al. 1, k)
-
-abrogé
-
-08.11.2023 01.09.2023
-
-Art. 11 al. 1, m)
-
-modifié
-
-08.11.2023 01.09.2023
-
-Art. 11 al. 1, n)
-
-modifié
-
-08.11.2023 01.09.2023
-
-Art. 12
-
-titre modifié
-
-08.11.2023 01.09.2023
-
-Art. 12 al. 1
-
-modifié
-
-08.11.2023 01.09.2023
-
-Art. 14
-
-titre modifié
-
-08.11.2023 01.09.2023
-
-Art. 14 al. 1
-
-modifié
-
-08.11.2023 01.09.2023
-
-Art. 16 al. 1
-
-modifié
-
-08.11.2023 01.09.2023
-
-Art. 16 al. 4
-
-modifié
-
-08.11.2023 01.09.2023
-
-Art. 16 al. 6
-
-introduit
-
-08.11.2023 01.09.2023
-
-Titre 4
-
-modifié
-
-08.11.2023 01.09.2023
-
-Titre 4.1
-
-abrogé
-
-08.11.2023 01.09.2023
-
-Art. 17 al. 1
-
-modifié
-
-08.11.2023 01.09.2023
-
-Art. 17 al. 1, a)
-
-abrogé
-
-08.11.2023 01.09.2023
-
-Art. 17 al. 1, b)
-
-abrogé
-
-08.11.2023 01.09.2023
-
-Art. 17 al. 3
-
-modifié
-
-08.11.2023 01.09.2023
-
-Art. 18 al. 1, d)
-
-modifié
-
-08.11.2023 01.09.2023
-
-Titre 4.2
-
-abrogé
-
-08.11.2023 01.09.2023
-
-Art. 20
-
-titre modifié
-
-08.11.2023 01.09.2023
-
-Art. 20 al. 1, a)
-
-modifié
-
-08.11.2023 01.09.2023
-
-Art. 20 al. 1, b)
-
-modifié
-
-08.11.2023 01.09.2023
-
-Art. 20 al. 1, c)
-
-modifié
-
-08.11.2023 01.09.2023
-
-Art. 21
-
-abrogé
-
-08.11.2023 01.09.2023
-
-Art. 22
-
-abrogé
-
-08.11.2023 01.09.2023
-
-Art. 23
-
-abrogé
-
-22
-
-Source
-publication
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-
-850.402
-Adoption
-
-Entrée en vigueur Elément
-
-Modification
-
-08.11.2023 01.09.2023
-
-Titre 4.3
-
-abrogé
-
-08.11.2023 01.09.2023
-
-Art. 24
-
-titre modifié
-
-08.11.2023 01.09.2023
-
-Art. 24 al. 1
-
-modifié
-
-08.11.2023 01.09.2023
-
-Art. 25 al. 2
-
-modifié
-
-08.11.2023 01.09.2023
-
-Art. 26
-
-titre modifié
-
-08.11.2023 01.09.2023
-
-Art. 26 al. 1
-
-modifié
-
-08.11.2023 01.09.2023
-
-Art. 26a
-
-introduit
-
-08.11.2023 01.09.2023
-
-Art. 28 al. 1
-
-modifié
-
-08.11.2023 01.09.2023
-
-Titre 4.4
-
-abrogé
-
-08.11.2023 01.09.2023
-
-Art. 29
-
-abrogé
-
-08.11.2023 01.09.2023
-
-Art. 30
-
-abrogé
-
-08.11.2023 01.09.2023
-
-Art. 31
-
-abrogé
-
-08.11.2023 01.09.2023
-
-Art. 32
-
-abrogé
-
-08.11.2023 01.09.2023
-
-Art. 33
-
-abrogé
-
-08.11.2023 01.09.2023
-
-Titre 4a
-
-introduit
-
-08.11.2023 01.09.2023
-
-Art. 33a
-
-introduit
-
-08.11.2023 01.09.2023
-
-Art. 33b
-
-introduit
-
-08.11.2023 01.09.2023
-
-Art. 33c
-
-introduit
-
-08.11.2023 01.09.2023
-
-Art. 33d
-
-introduit
-
-21.08.2024 01.09.2024
-
-Art. 4f al. 2
-
-modifié
-
-21.08.2024 01.09.2024
-
-Art. 4f al. 3
-
-abrogé
-
-26.08.2026 01.09.2026
-
-Art. 4c al. 1
-
-modifié
-
-Source
-publication
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2024090
-RO/AGS 2024090
-RO/AGS 2026108
-
-23
-
-850.402
-
-Tableau des modifications par disposition
-Elément
-
-Adoption
-
-Entrée en vigueur Modification
-
-Acte législatif
-09.05.2001 01.06.2001
-Titre de l'acte législatif 08.11.2023 01.09.2023
-Préambule
-
-08.11.2023 01.09.2023
-
-Art. 2 al. 1
-
-08.11.2023 01.09.2023
-
-Art. 4 al. 1, e)
-
-08.11.2023 01.09.2023
-
-Titre 1a
-
-08.11.2023 01.09.2023
-
-Art. 4a
-
-08.11.2023 01.09.2023
-
-Art. 4b
-
-08.11.2023 01.09.2023
-
-Art. 4c
-
-08.11.2023 01.09.2023
-
-Art. 4c al. 1
-
-26.08.2026 01.09.2026
-
-Art. 4d
-
-08.11.2023 01.09.2023
-
-Art. 4e
-
-08.11.2023 01.09.2023
-
-Art. 4f
-
-08.11.2023 01.09.2023
-
-Art. 4f al. 2
-
-21.08.2024 01.09.2024
-
-Art. 4f al. 3
-
-21.08.2024 01.09.2024
-
-Art. 4g
-
-08.11.2023 01.09.2023
-
-Art. 4h
-
-08.11.2023 01.09.2023
-
-Art. 4i
-
-08.11.2023 01.09.2023
-
-Art. 4j
-
-08.11.2023 01.09.2023
-
-Art. 4k
-
-08.11.2023 01.09.2023
-
-Art. 4l
-
-08.11.2023 01.09.2023
-
-Art. 4m
-
-08.11.2023 01.09.2023
-
-Art. 5 al. 3
-
-08.11.2023 01.09.2023
-
-Art. 6 al. 1
-
-08.11.2023 01.09.2023
-
-Art. 10 al. 1, b)
-
-08.11.2023 01.09.2023
-
-24
-
-Source
-publication
-première version BO/Abl. 20/2001
-modifié
-RO/AGS 2023104
-modifié
-RO/AGS 2023104
-modifié
-RO/AGS 2023104
-modifié
-RO/AGS 2023104
-introduit
-RO/AGS 2023104
-introduit
-RO/AGS 2023104
-introduit
-RO/AGS 2023104
-introduit
-RO/AGS 2023104
-modifié
-RO/AGS 2026108
-introduit
-RO/AGS 2023104
-introduit
-RO/AGS 2023104
-introduit
-RO/AGS 2023104
-modifié
-RO/AGS 2024090
-abrogé
-RO/AGS 2024090
-introduit
-RO/AGS 2023104
-introduit
-RO/AGS 2023104
-introduit
-RO/AGS 2023104
-introduit
-RO/AGS 2023104
-introduit
-RO/AGS 2023104
-introduit
-RO/AGS 2023104
-introduit
-RO/AGS 2023104
-modifié
-RO/AGS 2023104
-modifié
-RO/AGS 2023104
-modifié
-RO/AGS 2023104
-
-850.402
-Elément
-
-Adoption
-
-Entrée en vigueur Modification
-
-Art. 10 al. 1, j)
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 10 al. 1, k)
-
-08.11.2023 01.09.2023
-
-introduit
-
-Art. 11 al. 1, d)
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 11 al. 1, e)
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 11 al. 1, j)
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Art. 11 al. 1, k)
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Art. 11 al. 1, m)
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 11 al. 1, n)
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 12
-
-08.11.2023 01.09.2023
-
-titre modifié
-
-Art. 12 al. 1
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 14
-
-08.11.2023 01.09.2023
-
-titre modifié
-
-Art. 14 al. 1
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 16 al. 1
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 16 al. 4
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 16 al. 6
-
-08.11.2023 01.09.2023
-
-introduit
-
-Titre 4
-
-08.11.2023 01.09.2023
-
-modifié
-
-Titre 4.1
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Art. 17 al. 1
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 17 al. 1, a)
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Art. 17 al. 1, b)
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Art. 17 al. 3
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 18 al. 1, d)
-
-08.11.2023 01.09.2023
-
-modifié
-
-Titre 4.2
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Art. 20
-
-08.11.2023 01.09.2023
-
-titre modifié
-
-Art. 20 al. 1, a)
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 20 al. 1, b)
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 20 al. 1, c)
-
-08.11.2023 01.09.2023
-
-modifié
-
-Source
-publication
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-
-25
-
-850.402
-Elément
-
-Adoption
-
-Art. 21
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Art. 22
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Art. 23
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Titre 4.3
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Art. 24
-
-08.11.2023 01.09.2023
-
-titre modifié
-
-Art. 24 al. 1
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 25 al. 2
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 26
-
-08.11.2023 01.09.2023
-
-titre modifié
-
-Art. 26 al. 1
-
-08.11.2023 01.09.2023
-
-modifié
-
-Art. 26a
-
-08.11.2023 01.09.2023
-
-introduit
-
-Art. 28 al. 1
-
-08.11.2023 01.09.2023
-
-modifié
-
-Titre 4.4
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Art. 29
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Art. 30
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Art. 31
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Art. 32
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Art. 33
-
-08.11.2023 01.09.2023
-
-abrogé
-
-Titre 4a
-
-08.11.2023 01.09.2023
-
-introduit
-
-Art. 33a
-
-08.11.2023 01.09.2023
-
-introduit
-
-Art. 33b
-
-08.11.2023 01.09.2023
-
-introduit
-
-Art. 33c
-
-08.11.2023 01.09.2023
-
-introduit
-
-Art. 33d
-
-08.11.2023 01.09.2023
-
-introduit
-
-26
-
-Entrée en vigueur Modification
-
-Source
-publication
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
-RO/AGS 2023104
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 09.05.2001 | 01.06.2001 | première version | BO/Abl. 20/2001 |
+| Titre de l'acte législatif | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Préambule | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 2 al. 1 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 3 al. 1, c) | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
+| Art. 3 al. 1, e) | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
+| Art. 4 al. 1, c) | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
+| Art. 4 al. 1, e) | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Titre 1a | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 4a | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 4b | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 4c | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 4c al. 1 | 26.08.2026 | 01.09.2026 | modifié | RO/AGS 2026-108 |
+| Art. 4d | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 4e | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 4f | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 4f al. 2 | 21.08.2024 | 01.09.2024 | modifié | RO/AGS 2024-090 |
+| Art. 4f al. 3 | 21.08.2024 | 01.09.2024 | abrogé | RO/AGS 2024-090 |
+| Art. 4g | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 4h | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 4i | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 4j | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 4k | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 4l | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 4m | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Titre 2 | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 5 al. 1 | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 5 al. 2 | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 5 al. 3 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 5 al. 3 | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 5 al. 4 | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
+| Art. 6 al. 1 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 6 al. 1 | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 6 al. 2 | 09.12.2026 | 01.11.2026 | introduit | RO/AGS 2026-137 |
+| Art. 6 al. 3 | 09.12.2026 | 01.11.2026 | introduit | RO/AGS 2026-137 |
+| Art. 7 | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
+| Art. 8 al. 1 | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 8 al. 1, a) | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
+| Art. 8 al. 1, b) | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 8 al. 1, c) | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 8 al. 1, d) | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 8 al. 1, e) | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 8 al. 1, f) | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
+| Art. 8 al. 1, g) | 09.12.2026 | 01.11.2026 | abrogé | RO/AGS 2026-137 |
+| Art. 8 al. 1, h) | 09.12.2026 | 01.11.2026 | modifié | RO/AGS 2026-137 |
+| Art. 10 al. 1, b) | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 10 al. 1, j) | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 10 al. 1, k) | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 11 al. 1, d) | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 11 al. 1, e) | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 11 al. 1, j) | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Art. 11 al. 1, k) | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Art. 11 al. 1, m) | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 11 al. 1, n) | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 12 | 08.11.2023 | 01.09.2023 | titre modifié | RO/AGS 2023-104 |
+| Art. 12 al. 1 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 14 | 08.11.2023 | 01.09.2023 | titre modifié | RO/AGS 2023-104 |
+| Art. 14 al. 1 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 16 al. 1 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 16 al. 4 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 16 al. 6 | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Titre 4 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Titre 4.1 | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Art. 17 al. 1 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 17 al. 1, a) | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Art. 17 al. 1, b) | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Art. 17 al. 3 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 18 al. 1, d) | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Titre 4.2 | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Art. 20 | 08.11.2023 | 01.09.2023 | titre modifié | RO/AGS 2023-104 |
+| Art. 20 al. 1, a) | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 20 al. 1, b) | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 20 al. 1, c) | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 21 | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Art. 22 | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Art. 23 | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Titre 4.3 | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Art. 24 | 08.11.2023 | 01.09.2023 | titre modifié | RO/AGS 2023-104 |
+| Art. 24 al. 1 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 25 al. 2 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 26 | 08.11.2023 | 01.09.2023 | titre modifié | RO/AGS 2023-104 |
+| Art. 26 al. 1 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Art. 26a | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 28 al. 1 | 08.11.2023 | 01.09.2023 | modifié | RO/AGS 2023-104 |
+| Titre 4.4 | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Art. 29 | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Art. 30 | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Art. 31 | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Art. 32 | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Art. 33 | 08.11.2023 | 01.09.2023 | abrogé | RO/AGS 2023-104 |
+| Titre 4a | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 33a | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 33b | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 33c | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |
+| Art. 33d | 08.11.2023 | 01.09.2023 | introduit | RO/AGS 2023-104 |

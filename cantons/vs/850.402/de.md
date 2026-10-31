@@ -3,1939 +3,751 @@ jurisdiction: "VS"
 number: "850.402"
 title: "Reglement über die verschiedenen Einrichtungen für die Jugend"
 lang: "de"
-version: "2026-09-01"
-source: "https://www.lexfind.ch/tolv/262117/de"
+version: "2026-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.402/versions/3670/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19305"
-format: "pdf"
+format: "lexwork"
 ---
 
 850.402
 
-Reglement
-über die verschiedenen Einrichtungen für die
-Jugend *
+Reglement<br>über die verschiedenen Einrichtungen für die Jugend \*
+
 (RüvEJ)
-vom 09.05.2001 (Stand 01.09.2026)
+
+vom 09.05.2001 (Stand 01.11.2026)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen den Artikel 57 Absatz 1 der Kantonsverfassung;
-eingesehen die Artikel 8, 9, 9a, 18, 48, 49, 50, 56 und 57 des Jugendgeset zes vom 11. Mai 2000 (JG);
-auf Antrag des für die Bildung zuständigen Departements, *
+
+eingesehen die Artikel 8, 9, 9a, 18, 48, 49, 50, 56 und 57 des Jugendgesetzes vom 11. Mai 2000 (JG);
+
+auf Antrag des für die Bildung zuständigen Departements, \*
+
 beschliesst:
 
-1 Jugendkommission
-Art. 1
+# 1 Jugendkommission
 
-Zusammensetzung
+###### Art. 1 Zusammensetzung
 
-Die Jugendkommission setzt sich aus 7 bis 15 repräsentativen Mitgliedern
-der Walliser Jugend zusammen.
-1
+<sup>1</sup> Die Jugendkommission setzt sich aus 7 bis 15 repräsentativen Mitgliedern der Walliser Jugend zusammen.
 
-Der Präsident und die Mitglieder werden durch den Staatsrat für eine Zeitdauer von 2 Jahren ernannt. Ihr Mandat kann dreimal erneuert werden.
-2
+<sup>2</sup> Der Präsident und die Mitglieder werden durch den Staatsrat für eine Zeitdauer von 2 Jahren ernannt. Ihr Mandat kann dreimal erneuert werden.
 
-Die Mehrheit der Kommissionsmitglieder müssen im Zeitpunkt der Erneuerungswahl jünger als 30 Jahre alt sein.
-3
+<sup>3</sup> Die Mehrheit der Kommissionsmitglieder müssen im Zeitpunkt der Erneuerungswahl jünger als 30 Jahre alt sein.
 
-Art. 2
+###### Art. 2 Betrieb
 
-Betrieb
+<sup>1</sup> Die Jugendkommission versammelt sich mindestens viermal pro Jahr. Sie muss einberufen werden, wenn 5 Mitglieder dies verlangen. \*
 
-Die Jugendkommission versammelt sich mindestens viermal pro Jahr. Sie
-muss einberufen werden, wenn 5 Mitglieder dies verlangen. *
-1
+<sup>2</sup> Die Entscheide werden nach dem Mehrheitsprinzip der anwesenden Mitglieder gefällt. Der Präsident nimmt an den Abstimmungen teil; im Falle von Stimmengleichheit obliegt ihm die Entscheidung. Auf Antrag eines Mitglieds erfolgt die Abstimmung mittels Stimmzettel.
 
-Die Entscheide werden nach dem Mehrheitsprinzip der anwesenden Mitglieder gefällt. Der Präsident nimmt an den Abstimmungen teil; im Falle von
-Stimmengleichheit obliegt ihm die Entscheidung. Auf Antrag eines Mitglieds
-erfolgt die Abstimmung mittels Stimmzettel.
-2
+<sup>3</sup> Im Falle von Abstimmungen bezüglich einer Organisation oder einer Körperschaft, in welcher ein Kommissionsmitglied in Verantwortung steht, muss letzteres in Ausstand treten.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>4</sup> Das Kommissionssekretariat wird durch den Jugenddelegierten sichergestellt, welcher an den Sitzungen mit beratender Stimme teilnimmt.
 
-1
+###### Art. 3 Allgemeiner Auftrag
 
-850.402
-Im Falle von Abstimmungen bezüglich einer Organisation oder einer Körperschaft, in welcher ein Kommissionsmitglied in Verantwortung steht, muss
-letzteres in Ausstand treten.
-3
+<sup>1</sup> Die Jugendkommission verfolgt namentlich folgende Ziele:
 
-Das Kommissionssekretariat wird durch den Jugenddelegierten sichergestellt, welcher an den Sitzungen mit beratender Stimme teilnimmt.
-4
+- a) die Feststellung der Bedürfnisse der jungen Menschen und der Jugendvereine;
+- b) die Ermunterung und die Förderung der Aktivitäten im schulexternen Bereich (sportlich, soziokulturell, usw.);
+- c) \* …
+- d) der Jugend die Möglichkeit eröffnen, Projekte und Ideen für Aktivitäten vorzuschlagen;
+- e) \* …
+- f) die öffentlichen Körperschaften anzuhalten, ihre Anstrengungen im Bereiche der Jugendarbeit zu verstärken.
 
-Art. 3
-1
+###### Art. 4 Aufgaben
 
-Die Jugendkommission verfolgt namentlich folgende Ziele:
+<sup>1</sup> Die Jugendkommission sorgt namentlich für:
 
-a)
-b)
-c)
+- a) die Unterstützung von jungen Menschen zwecks Erarbeitung von Vorschlägen und deren systematische Darstellung;
+- b) die Sammlung und das Studium der eingebrachten Vorschläge;
+- c) \* …
+- d) die Unterbreitung von Projekten der jungen Menschen und der Jugendvereine;
+- e) \* die Abfassung einer Vormeinung zuhanden des Departementvorstehers oder des Chefs der kantonalen Dienststelle für die Jugend (nachfolgend: die Dienststelle) zu Finanzierungsbegehren. Die Kommission kann diese Zuständigkeit an den Jugenddelegierten übertragen;
+- f) die Unterstützung des Jugenddelegierten zur Durchführung der Jugendpolitik;
+- g) die Übernahme anderer Aufgaben mit dem Ziel, die Jugend zu fördern und zu unterstützen.
 
-d)
-e)
-f)
+# 1a Jugendparlament \*
 
-die Feststellung der Bedürfnisse der jungen Menschen und der Jugendvereine;
-die Ermunterung und die Förderung der Aktivitäten im schulexternen
-Bereich (sportlich, soziokulturell, usw.);
-die Erstellung eines Aktionsplanes am Jahresanfang; dieses Aktionsprogramm wird der beratenden Kommission zur Jugendförderung und
-zum Jugendschutz zur Genehmigung und Unterstützung unterbreitet;
-der Jugend die Möglichkeit eröffnen, Projekte und Ideen für Aktivitäten
-vorzuschlagen;
-der Jugend die Möglichkeit geben, im Rahmen des Aktionsprogramms
-Verantwortung wahrzunehmen;
-die öffentlichen Körperschaften anzuhalten, ihre Anstrengungen im Bereiche der Jugendarbeit zu verstärken.
+###### Art. 4a \* Zuständigkeiten der Dienststelle
 
-Art. 4
-1
+<sup>1</sup> Das Jugendparlament ist der Dienststelle zugeordnet.
 
-Allgemeiner Auftrag
+<sup>2</sup> Die Dienststelle sorgt durch den Jugenddelegierten für einen reibungslosen Jugendparlamentsbetrieb, indem sie dessen Tätigkeiten angemessen begleitet und unterstützt. In diesem Rahmen verfügt die Dienststelle insbesondere über folgende Zuständigkeiten:
 
-Aufgaben
+- a) sie ist berechtigt, an den Sitzungen der Jugendparlamentsorgane mit beratender Stimme teilzunehmen;
+- b) sie gibt Empfehlungen ab und begleitet das Jugendparlament bei der Verwaltung der gewährten Kredite;
+- c) sie kann Personen vorschlagen, die als Gäste oder Sachverständige an den Sitzungen der Jugendparlamentsorgane teilnehmen dürfen;
+- d) sie unterstützt das Jugendparlament insbesondere dadurch, dass sie allgemeine Fragen beantwortet oder in beratender Funktion beleuchtet, das Vorgehen des Jugendparlaments im Zusammenhang mit externen Personen erleichtert und unterstützt;
+- e) sie beteiligt sich an der Ausarbeitung und an etwaigen Änderungen des internen Reglements des Jugendparlaments.
 
-Die Jugendkommission sorgt namentlich für:
+###### Art. 4b \* Ansprechpartner in Bildungseinrichtungen
 
-a)
+<sup>1</sup> Das Jugendparlament verfügt über Ansprechpartner in den Bildungseinrichtungen. Zu diesem Zweck bezeichnen die Bildungseinrichtungen eine Ansprechperson. Die Dienststelle für Unterrichtswesen und die Dienststelle für Berufsbildung arbeiten hierfür zusammen.
 
-die Unterstützung von jungen Menschen zwecks Erarbeitung von Vorschlägen und deren systematische Darstellung;
-b)
-die Sammlung und das Studium der eingebrachten Vorschläge;
-c)
-die Förderung des Dialogs und der Verbindung zwischen den jungen
-Menschen, den Jugendvereinen und den Behörden in Zusammenarbeit mit der Kommission zur Jugendförderung und zum Jugendschutz;
-d)
-die Unterbreitung von Projekten der jungen Menschen und der Jugendvereine;
-e) * die Abfassung einer Vormeinung zuhanden des Departementvorstehers oder des Chefs der kantonalen Dienststelle für die Jugend (nachfolgend: die Dienststelle) zu Finanzierungsbegehren. Die Kommission
-kann diese Zuständigkeit an den Jugenddelegierten übertragen;
+<sup>2</sup> Die bezeichnete Ansprechperson führt in den Einrichtungen ein Wahlverfahren ein, mit dem die Mitglieder des Jugendparlaments unter den Personen in Ausbildung bestimmt werden können.
 
-2
+<sup>3</sup> Die bezeichnete Ansprechperson arbeitet mit den gewählten Mitgliedern ihrer Einrichtung zusammen, gibt Informationen aus dem Jugendparlament weiter und stellt dabei sicher, dass unter Berücksichtigung beider Sprachgemeinschaften kommuniziert wird.
 
-850.402
-f)
-g)
+###### Art. 4c \* Zusammensetzung
 
-die Unterstützung des Jugenddelegierten zur Durchführung der Jugendpolitik;
-die Übernahme anderer Aufgaben mit dem Ziel, die Jugend zu fördern
-und zu unterstützen.
+<sup>1</sup> Das Jugendparlament setzt sich aus 65 Mitgliedern aus den verschiedenen Bildungseinrichtungen der Sekundarstufe II zusammen, die für ein 2-jähriges Mandat gewählt werden und deren Verteilung im Verhältnis zur Anzahl Schülerinnen und Schüler erfolgt. \*
 
-1a Jugendparlament *
-Art. 4a *
-1
+<sup>2</sup> Die Mitglieder werden von den Personen in Ausbildung jeweils nach einem schuleigenen Wahlverfahren bestimmt.
 
-Zuständigkeiten der Dienststelle
+<sup>3</sup> Im Jugendparlament sind keine Parteien vertreten.
 
-Das Jugendparlament ist der Dienststelle zugeordnet.
+<sup>4</sup> Die Jugendparlamentsmitglieder sind zwischen 14 und 20 Jahre alt und im Kanton Wallis wohnhaft.
 
-Die Dienststelle sorgt durch den Jugenddelegierten für einen reibungslosen
-Jugendparlamentsbetrieb, indem sie dessen Tätigkeiten angemessen begleitet und unterstützt. In diesem Rahmen verfügt die Dienststelle insbesondere über folgende Zuständigkeiten:
-2
+<sup>5</sup> Das Jugendparlament wird nach Ende der Mandatszeit komplett neu gewählt. Für Mitglieder unter 18 Jahren kann das Mandat in der Regel einmal erneuert werden.
 
-a)
-b)
-c)
-d)
+<sup>6</sup> Das interne Reglement sieht eine ausgeglichene Vertretung der Geschlechter, der beiden Sprachgemeinschaften, der Regionen, der ideologischen Ansichten und der sozialen und beruflichen Hintergründe vor.
 
-e)
+<sup>7</sup> Die Mitglieder des Jugendparlaments treten ihr Amt in der Parlamentssession an, die auf die Wahlen folgt.
 
-sie ist berechtigt, an den Sitzungen der Jugendparlamentsorgane mit
-beratender Stimme teilzunehmen;
-sie gibt Empfehlungen ab und begleitet das Jugendparlament bei der
-Verwaltung der gewährten Kredite;
-sie kann Personen vorschlagen, die als Gäste oder Sachverständige
-an den Sitzungen der Jugendparlamentsorgane teilnehmen dürfen;
-sie unterstützt das Jugendparlament insbesondere dadurch, dass sie
-allgemeine Fragen beantwortet oder in beratender Funktion beleuchtet, das Vorgehen des Jugendparlaments im Zusammenhang mit externen Personen erleichtert und unterstützt;
-sie beteiligt sich an der Ausarbeitung und an etwaigen Änderungen
-des internen Reglements des Jugendparlaments.
+<sup>8</sup> Das Mandat der Mitglieder im Jugendparlament endet:
 
-Art. 4b *
+- a) nach Ablauf der in Artikel 4c Absatz 1 des vorliegenden Reglements festgesetzten Dauer;
+- b) durch Rücktritt, der schriftlich an die Präsidentin oder den Präsidenten gerichtet wird, die oder der die Dienststelle darüber informiert und das Datum nennt, an dem der Rücktritt wirksam wird, oder
+- c) sobald das 20. Lebensjahr vollendet ist.
 
-Ansprechpartner in Bildungseinrichtungen
+###### Art. 4d \* Generalversammlung a) Allgemeine Bestimmungen
 
-Das Jugendparlament verfügt über Ansprechpartner in den Bildungseinrichtungen. Zu diesem Zweck bezeichnen die Bildungseinrichtungen eine
-Ansprechperson. Die Dienststelle für Unterrichtswesen und die Dienststelle
-für Berufsbildung arbeiten hierfür zusammen.
-1
+<sup>1</sup> Die Generalversammlung ist das oberste Organ des Jugendparlaments. Sie vereint alle amtierenden Mitglieder.
 
-Die bezeichnete Ansprechperson führt in den Einrichtungen ein Wahlverfahren ein, mit dem die Mitglieder des Jugendparlaments unter den Personen in Ausbildung bestimmt werden können.
-2
+<sup>2</sup> Das interne Reglement bestimmt die Entschädigung, die an die Jugendparlamentsmitglieder für das Beiwohnen an den Sessionen ausgerichtet wird.
 
-3
+###### Art. 4e \* b) Einberufung
 
-850.402
-Die bezeichnete Ansprechperson arbeitet mit den gewählten Mitgliedern ihrer Einrichtung zusammen, gibt Informationen aus dem Jugendparlament
-weiter und stellt dabei sicher, dass unter Berücksichtigung beider Sprachgemeinschaften kommuniziert wird.
-3
+<sup>1</sup> Die Generalversammlung wird vom Büro einberufen oder wenn ein Drittel ihrer Mitglieder dies schriftlich bei der Direktion beantragt.
 
-Art. 4c *
+<sup>2</sup> Die Einberufung erfolgt in Fällen, die im internen Reglement festgelegt sind, mindestens jedoch dreimal pro Jahr. Sie muss mindestens drei Wochen vor dem geplanten Sitzungsdatum verschickt werden.
 
-Zusammensetzung
+###### Art. 4f \* c) Beschlussfassung
 
-Das Jugendparlament setzt sich aus 65 Mitgliedern aus den verschiedenen
-Bildungseinrichtungen der Sekundarstufe II zusammen, die für ein 2-jähriges
-Mandat gewählt werden und deren Verteilung im Verhältnis zur Anzahl
-Schülerinnen und Schüler erfolgt. *
-1
+<sup>1</sup> Um beschlussfähig zu sein, muss mindestens eine Mehrheit der Mitglieder (50% + 1) anwesend sein.
 
-Die Mitglieder werden von den Personen in Ausbildung jeweils nach einem
-schuleigenen Wahlverfahren bestimmt.
-2
+<sup>2</sup> Bei Abstimmungen und Wahlen gilt das Mehrheitsprinzip der anwesenden Mitglieder. Bei Stimmengleichheit steht der Präsidentin oder dem Präsidenten der Stichentscheid zu. \*
 
-3
+<sup>3</sup> … \*
 
-Im Jugendparlament sind keine Parteien vertreten.
+###### Art. 4g \* d) Teilnahme Dritter
 
-Die Jugendparlamentsmitglieder sind zwischen 14 und 20 Jahre alt und im
-Kanton Wallis wohnhaft.
-4
+<sup>1</sup> Wenn es ihm zweckmässig erscheint, kann das Büro punktuell externe Personen (Beobachtende, Sachverständige und Medienschaffende) einladen, an den Plenarsitzungen teilzunehmen und dort zu sprechen.
 
-Das Jugendparlament wird nach Ende der Mandatszeit komplett neu
-gewählt. Für Mitglieder unter 18 Jahren kann das Mandat in der Regel einmal erneuert werden.
-5
+###### Art. 4h \* e) Zuständigkeiten
 
-Das interne Reglement sieht eine ausgeglichene Vertretung der Geschlechter, der beiden Sprachgemeinschaften, der Regionen, der ideologischen Ansichten und der sozialen und beruflichen Hintergründe vor.
-6
+<sup>1</sup> Die Generalversammlung behandelt Angelegenheiten, die gemäss vorliegendem Reglement nicht in den Zuständigkeitsbereich des Büros fallen. Dabei handelt es sich namentlich um folgende Aufgaben:
 
-Die Mitglieder des Jugendparlaments treten ihr Amt in der Parlamentssession an, die auf die Wahlen folgt.
-7
+- a) das Büro aus den Reihen der Mitglieder für die gesamte Zweijahresperiode oder bis zum Ende des Mandats wählen (Art. 4c Abs. 1);
+- b) aus den Reihen der Mitglieder Arbeitsgruppen bilden, um bestimmte Themen zu untersuchen, dem Büro einen Bericht und Vorschläge zu unterbreiten und die getroffenen Beschlüsse vorzubereiten oder umzusetzen;
+- c) ein Tätigkeitsprogramm für das kommende Jahr erstellen, insbesondere zu aktuellen Themen im Zusammenhang mit der Jugendpolitik;
+- d) Tätigkeitsbericht, Budget und Jahresrechnung verabschieden;
+- e) konkrete Massnahmen ergreifen;
+- f) das interne Reglement des Jugendparlaments auf Antrag des Büros verabschieden.
 
-8
+###### Art. 4i \* f) Vorschläge
 
-Das Mandat der Mitglieder im Jugendparlament endet:
+<sup>1</sup> Die vom Plenum zu behandelnden Geschäfte werden von einem oder mehreren Mitgliedern, den kantonalen Behörden oder aber externen Personen vorgeschlagen; in diesem Fall wird der Vorschlag von einem oder mehreren Mitgliedern eingebracht.
 
-a)
-b)
+<sup>2</sup> Wenn der Vorschlag vom Plenum angenommen wird, wird das Dossier dem Büro oder einer Arbeitsgruppe zugewiesen, die einen Bericht über ihre Arbeit sowie einen Vorschlag in einer späteren Plenarsitzung vorlegt, in der ein Beschluss gefasst wird.
 
-c)
+###### Art. 4j \* g) Beschlüsse
 
-nach Ablauf der in Artikel 4c Absatz 1 des vorliegenden Reglements
-festgesetzten Dauer;
-durch Rücktritt, der schriftlich an die Präsidentin oder den Präsidenten
-gerichtet wird, die oder der die Dienststelle darüber informiert und das
-Datum nennt, an dem der Rücktritt wirksam wird, oder
-sobald das 20. Lebensjahr vollendet ist.
+<sup>1</sup> Der vom Plenum gefasste Beschluss erfolgt in Form:
 
-Art. 4d *
+- a) einer Rücksendung des Dossiers ans Büro oder eine Arbeitsgruppe für einen neuen Vorschlag;
+- b) einer Umsetzung eines Projekts für die Jugend;
+- c) eines Vorschlags, der an die kantonalen Behörden gerichtet wird;
+- d) einer Stellungnahme, die an die kantonalen Behörden gerichtet wird;
+- e) einer Schliessung des Dossiers;
+- f) einer Verabschiedung einer Resolution.
 
-Generalversammlung
-a) Allgemeine Bestimmungen
+<sup>2</sup> Jede vom Plenum beschlossene Ausgabe muss im öffentlichen Interesse getätigt werden. Die Kassierin oder der Kassier informiert die Versammlung über den aktuellen Stand der Konten.
 
-Die Generalversammlung ist das oberste Organ des Jugendparlaments.
-Sie vereint alle amtierenden Mitglieder.
-1
+###### Art. 4k \* Büro a) Allgemeine Bestimmungen
 
-4
+<sup>1</sup> Das Büro ist das ausführende Organ des Parlaments. Es setzt sich zusammen aus:
 
-850.402
-Das interne Reglement bestimmt die Entschädigung, die an die Jugendparlamentsmitglieder für das Beiwohnen an den Sessionen ausgerichtet wird.
-2
+- a) der Präsidentin oder dem Präsidenten;
+- b) 2 Vizepräsidentinnen oder Vizepräsidenten;
+- c) der Sekretärin oder dem Sekretär;
+- d) der Kassierin oder dem Kassier.
 
-Art. 4e *
+<sup>2</sup> Die Mitglieder des Büros können grundsätzlich einmal wiedergewählt werden, wenn die Mitglieder unter 18 Jahre alt sind.
 
-b) Einberufung
+###### Art. 4l \* b) Einberufung
 
-Die Generalversammlung wird vom Büro einberufen oder wenn ein Drittel
-ihrer Mitglieder dies schriftlich bei der Direktion beantragt.
-1
+<sup>1</sup> Das Büro versammelt sich auf Einberufung der Präsidentin oder des Präsidenten oder auf Antrag von drei Mitgliedern des Büros so oft, wie es die Geschäfte erfordern, mindestens aber viermal pro Jahr.
 
-Die Einberufung erfolgt in Fällen, die im internen Reglement festgelegt
-sind, mindestens jedoch dreimal pro Jahr. Sie muss mindestens drei Wochen vor dem geplanten Sitzungsdatum verschickt werden.
-2
+###### Art. 4m \* c) Zuständigkeiten
 
-Art. 4f *
+<sup>1</sup> Das Büro ist für die Verwaltung des Parlaments und dessen Vertretung zuständig. Es hat folgende Zuständigkeiten:
 
-c) Beschlussfassung
+- a) der Generalversammlung ein Tätigkeitsprogramm für das kommende Jahr vorschlagen, insbesondere zu aktuellen Themen im Zusammenhang mit der Jugendpolitik;
+- b) Tätigkeitsbericht, Budget und Jahresrechnung des Jugendparlaments verfassen;
+- c) konkrete Massnahmen voerschlagen;
+- d) nach Validierung durch das Plenum Vernehmlassungen beantworten, die von kantonalen Behörden, Arbeitsgruppen, einem oder mehreren Mitgliedern oder externen Personen ausgehen, deren Vorschläge von einem oder mehreren Mitgliedern eingebracht werden;
+- e) nach Validierung durch das Plenum Vorschläge an die zuständigen Dienststellen, den Staatsrat oder den Grossen Rat richten;
+- f) für den reibungslosen Jugendparlamentsbetrieb und Verlauf der Plenarsitzungen sorgen, insbesondere durch deren rechtzeitige Planung und die Festlegung der Liste der zu behandelnden Geschäfte;
+- g) das interne Reglement des Parlaments ausarbeiten, das die Bestimmungen des vorliegenden Reglements ergänzen soll;
+- h) die Dienststelle regelmässig über seine Projekte und Tätigkeiten informieren, insbesondere durch die systematische Zusendung der Einberufungen zu den Sitzungen der Parlamentsorgane, der entsprechenden Protokolle, des Tätigkeitsberichts, der Vorschläge, der Stellungnahmen, des Budgets und der Jahresrechnung;
+- i) Einladungen zuhanden des Jugendparlaments annehmen;
+- j) die Jugendparlamentsmitglieder regelmässig über laufende Geschäfte informieren.
 
-Um beschlussfähig zu sein, muss mindestens eine Mehrheit der Mitglieder
-(50% + 1) anwesend sein.
-1
+<sup>2</sup> Die Zuständigkeiten der Mitglieder des Büros sind im internen Reglement aufgeführt.
 
-Bei Abstimmungen und Wahlen gilt das Mehrheitsprinzip der anwesenden
-Mitglieder. Bei Stimmengleichheit steht der Präsidentin oder dem Präsidenten der Stichentscheid zu. *
-2
+# 2 Kantonales Jugendobservatorium \*
 
-3
+###### Art. 5 Zusammensetzung
 
-…*
+<sup>1</sup> Das kantonale Jugendobservatorium (nachfolgend: das Observatorium) setzt sich namentlich aus Mitgliedern der Kantonspolizei und der Gemeindepolizeien, der Jugendgerichtsbarkeit, den für das Kindesschutz, das Unterrichtswesen und die Berufsbildung zuständigen Behörden und Einrichtungen sowie andere Partner aus dem Jugendbereich zusammen. \*
 
-Art. 4g *
+<sup>2</sup> Seine Mitglieder werden vom Staatsrat für eine Amtsdauer von 4 Jahren ernannt. Ihr Mandat kann zweimal erneuert werden, es sei denn, die Mitglieder sind aufgrund ihrer Funktion nicht ersetzbar. \*
 
-d) Teilnahme Dritter
+<sup>3</sup> Der Chef der Dienststelle, der Chef des kantonalen Amtes für Kindesschutz, der Doyen des Jugendgerichts, der Jugenddelegierte und mindestens ein Vertreter der Jugendkommission und des Büros des Jugendparalments sind von Amtes wegen Mitglieder. \*
 
-Wenn es ihm zweckmässig erscheint, kann das Büro punktuell externe
-Personen (Beobachtende, Sachverständige und Medienschaffende) einladen, an den Plenarsitzungen teilzunehmen und dort zu sprechen.
-1
+<sup>4</sup> … \*
 
-Art. 4h *
+###### Art. 6 Betrieb
 
-e) Zuständigkeiten
+<sup>1</sup> Das Observatorium versammelt sich so oft, wie es die Geschäfte erfordern, jedoch mindestens einmal pro Jahr. Den Vorsitz führt der Departementvorsteher, der diese Zuständigkeit an den Dienstchef delegieren kann. \*
 
-Die Generalversammlung behandelt Angelegenheiten, die gemäss vorliegendem Reglement nicht in den Zuständigkeitsbereich des Büros fallen. Dabei handelt es sich namentlich um folgende Aufgaben:
-1
+<sup>2</sup> Im Rahmen seines Auftrags erstellt das Observatorium grundsätzlich einen Jahres- oder Zweijahresbericht über Fragen im Zusammenhang mit Kindern und Jugendlichen, die besondere Aufmerksamkeit erfordern. \*
 
-a)
-b)
+<sup>3</sup> Das Observatorium kann mit anderen ähnlichen regionalen oder nationalen Stellen zusammenarbeiten. \*
 
-c)
-d)
+###### Art. 7 \* …
 
-das Büro aus den Reihen der Mitglieder für die gesamte Zweijahresperiode oder bis zum Ende des Mandats wählen (Art. 4c Abs. 1);
-aus den Reihen der Mitglieder Arbeitsgruppen bilden, um bestimmte
-Themen zu untersuchen, dem Büro einen Bericht und Vorschläge zu
-unterbreiten und die getroffenen Beschlüsse vorzubereiten oder umzusetzen;
-ein Tätigkeitsprogramm für das kommende Jahr erstellen, insbesondere zu aktuellen Themen im Zusammenhang mit der Jugendpolitik;
-Tätigkeitsbericht, Budget und Jahresrechnung verabschieden;
-5
+###### Art. 8 Aufgaben
 
-850.402
-e)
-f)
+<sup>1</sup> Das Observatorium hat namentlich folgende Aufgaben: \*
 
-konkrete Massnahmen ergreifen;
-das interne Reglement des Jugendparlaments auf Antrag des Büros
-verabschieden.
+- a) \* …
+- b) \* die Umsetzung einer Jugendpolitik unterstützen;
+- c) \* Synergien mit der Jugendkommission und dem Jugendparlament schaffen. Zu diesem Zweck nimmt es Kenntnis von den Arbeiten und Empfehlungen dieser Organe und unterstützt deren Verbreitung;
+- d) \* seine Vormeinung zu gesetzgeberischen Entwürfen und Verwaltungsakten bezüglich der Jugendförderung und dem Jugendschutz abgeben sowie zu allen ihm unterbreiteten Fragen Stellung beziehen;
+- e) \* an die zuständige Behörde die Vorschläge und Anregungen vorbringen, welche ihm zweckmässig erscheinen;
+- f) \* …
+- g) \* …
+- h) \* seine Vormeinung abgeben zu allen Fragen bezüglich der Jugend, welche der Departementsvorsteher ihm vorlegt.
 
-Art. 4i *
+# 3 Amt für Kindesschutz
 
-f) Vorschläge
+###### Art. 9 Zuständiges Amt
 
-Die vom Plenum zu behandelnden Geschäfte werden von einem oder
-mehreren Mitgliedern, den kantonalen Behörden oder aber externen Personen vorgeschlagen; in diesem Fall wird der Vorschlag von einem oder mehreren Mitgliedern eingebracht.
-1
+<sup>1</sup> Das Amt im Sinne des Artikel 18 JG ist das kantonale Amt für Kindesschutz (AK).
 
-Wenn der Vorschlag vom Plenum angenommen wird, wird das Dossier
-dem Büro oder einer Arbeitsgruppe zugewiesen, die einen Bericht über ihre
-Arbeit sowie einen Vorschlag in einer späteren Plenarsitzung vorlegt, in der
-ein Beschluss gefasst wird.
-2
+<sup>2</sup> Der Verantwortungsbereich dieser Amtsstelle ist der Schutz der Kinder, die auf dem Territorium des Kantons Wallis wohnen oder sich aufhalten.
 
-Art. 4j *
-1
+###### Art. 10 Partner
 
-g) Beschlüsse
+<sup>1</sup> Nebst den Eltern und Kinder sind die Partner der Amtsstelle:
 
-Der vom Plenum gefasste Beschluss erfolgt in Form:
+- a) die Gerichtsbehörden;
+- b) \* die Kindes- und Erwachsenenschutzbehörden;
+- c) die kommunalen und kantonalen Verwaltungsbehörden;
+- d) die Schulbehörden und die Lehrerschaft;
+- e) die Vereine und Stiftungen für die Kinderhilfe;
+- f) die Jugendorganisationen;
+- g) die Elternvereine, die soziokulturellen und sportlichen Vereine;
+- h) die Amtsstelle für die Studien- und Berufsberatung;
+- i) die sozialmedizinischen Regionalzentren;
+- j) \* die Gesundheitsfachleute, die Spitäler, die Institutionen für psychische Gesundheit;
+- k) \* die Berufsbeistandschaften.
 
-a)
-b)
-c)
-d)
-e)
-f)
+###### Art. 11 Auftrag
 
-einer Rücksendung des Dossiers ans Büro oder eine Arbeitsgruppe für
-einen neuen Vorschlag;
-einer Umsetzung eines Projekts für die Jugend;
-eines Vorschlags, der an die kantonalen Behörden gerichtet wird;
-einer Stellungnahme, die an die kantonalen Behörden gerichtet wird;
-einer Schliessung des Dossiers;
-einer Verabschiedung einer Resolution.
+<sup>1</sup> Der Auftrag der Amtsstelle ist es:
 
-Jede vom Plenum beschlossene Ausgabe muss im öffentlichen Interesse
-getätigt werden. Die Kassierin oder der Kassier informiert die Versammlung
-über den aktuellen Stand der Konten.
-2
+- a) präventive Massnahmen zu ergreifen;
+- b) den Schutz von Kindern, die im Kanton wohnansässig oder sich aufhalten, sicherzustellen;
+- c) die Platzierung von Kindern gemäss den entsprechenden kantonalen und bundesrechtlichen Bestimmungen zu überwachen;
+- d) \* Sozialabklärungen und Gutachten in Zusammenarbeit mit dem Zentrum für Entwicklung und Therapie des Kindes und Jugendlichen (nachfolgend: ZET) auf Gesuch von Gerichts-, Verwaltungs-, Kindes- und Erwachsenenschutzbehörden vornehmen, sofern dies im Interesse eines Kindes liegt;
+- e) \* im Rahmen seiner Möglichkeiten Massnahmen zum Schutze von Kindern und Jugendlichen im Sinne der Artikel 307 Absatz 3 und 308 ZGB ergreifen und/oder beim Vollzug dieser mitzuwirken, wenn diese durch Drittpersonen vorgenommen werden;
+- f) die Koordination der verschiedenen Instanzen im Falle internationaler Entführung von Kindern sicherzustellen;
+- g) den Eltern und Kindern Unterstützung und Beratung zukommen zu lassen, sofern sie dies anfordern;
+- h) bei einem Platzierungsgesuch im Hinblick auf eine Adoption, eine Abklärung der erzieherischen Ressourcen der zukünftigen Adoptiveltern gemäss den Bestimmungen des ZGB und der eidgenössischen Verordnung über die Platzierung von Kindern vornehmen;
+- i) sofern es das Interesse des Kindes erfordert, eine Anhörung des Kindes gemäss der Konvention über die Rechte der Kinder vornehmen;
+- j) \* …
+- k) \* …
+- l) im Rahmen seiner Möglichkeiten die Beiratsvertretung im Interesse des Kindes wahrzunehmen;
+- m) \* die Notplatzierungen im Sinne von Artikel 23 JG vorzunehmen;
+- n) \* die Obhut (Art. 310 ZGB) im Interesse des Kindes sicherzustellen;
+- o) weitere Sonderaufgaben im Interesse des Kindes wahrnehmen.
 
-Art. 4k *
+###### Art. 12 Amtschef \*
 
-Büro
-a) Allgemeine Bestimmungen
+<sup>1</sup> Die Amtsstelle steht unter der Leitung des Chefs des kantonalen Amtes. \*
 
-Das Büro ist das ausführende Organ des Parlaments. Es setzt sich zusammen aus:
-1
+###### Art. 13 Regionalzentren
 
-a)
-b)
-c)
-d)
-6
+<sup>1</sup> Die Amtsstelle setzt sich aus Regionalzentren zusammen.
 
-der Präsidentin oder dem Präsidenten;
-2 Vizepräsidentinnen oder Vizepräsidenten;
-der Sekretärin oder dem Sekretär;
-der Kassierin oder dem Kassier.
+<sup>2</sup> Die Regionalzentren befinden sich in Monthey, Martinach, Sitten, Siders, Visp und Brig. Sofern die Umstände es erfordern, kann diese Lokalisation verändert und Subzentren gegründet werden.
 
-850.402
-Die Mitglieder des Büros können grundsätzlich einmal wiedergewählt werden, wenn die Mitglieder unter 18 Jahre alt sind.
-2
+###### Art. 14 Leiter des Zentrums \*
 
-Art. 4l *
+<sup>1</sup> Ein Leiter des Zentrums wird ernannt. \*
 
-b) Einberufung
+###### Art. 15 Berufliche Qualifikation
 
-Das Büro versammelt sich auf Einberufung der Präsidentin oder des Präsidenten oder auf Antrag von drei Mitgliedern des Büros so oft, wie es die Ge schäfte erfordern, mindestens aber viermal pro Jahr.
-1
+<sup>1</sup> Die Mitarbeiter der Amtsstelle verfügen namentlich über eine universitäre Ausbildung oder eine Ausbildung einer Fachhochschule im Bereiche der Sozialarbeit oder in einem durch das Departement als gleichwertig beurteilten Bereiche.
 
-Art. 4m *
+<sup>2</sup> Sie müssen sich über eine theoretische und praktische Ausbildung in bezug auf ihre Funktion ausweisen können.
 
-c) Zuständigkeiten
+<sup>3</sup> Es obliegt ihnen, ihre Kenntnisse und Kompetenzen mittels Weiterbildung regelmässig zu aktualisieren.
 
-Das Büro ist für die Verwaltung des Parlaments und dessen Vertretung zuständig. Es hat folgende Zuständigkeiten:
-1
+<sup>4</sup> Interne Weisungen regeln die Fort- und die Weiterbildung innerhalb der Amtsstelle.
 
-a)
+###### Art. 16 Akten
 
-b)
-c)
-d)
+<sup>1</sup> Die Akte lautend auf den Namen des Kindes wird bis zum Zeitpunkte der Erreichung der Mündigkeit aufbewahrt. In allen Fällen müssen mindestens 10 Jahre zwischen dem letzten Eintrag und der Archivierung oder Vernichtung der Akte verstrichen sein. \*
 
-e)
-f)
+<sup>2</sup> Der junge Mensch, der urteilsfähig ist - im gegenteiligen Falle die Eltern oder der gesetzliche Vertreter - hat das Recht, Einblick in die Akte zu nehmen und sich den Inhalt erklären zu lassen.
 
-g)
-h)
+<sup>3</sup> Dieses Recht erstreckt sich nicht auf Angaben von oder betreffend Drittpersonen, welche der beruflichen oder behördlichen Geheimhaltungspflicht unterstehen.
 
-i)
-j)
+<sup>4</sup> Der mit der Aktenführung beauftragte Mitarbeiter, bei dessen Abwesenheit der Chef der kantonalen Amtsstelle, ist anwesend bei der Konsultation der Akte. \*
 
-der Generalversammlung ein Tätigkeitsprogramm für das kommende
-Jahr vorschlagen, insbesondere zu aktuellen Themen im Zusammenhang mit der Jugendpolitik;
-Tätigkeitsbericht, Budget und Jahresrechnung des Jugendparlaments
-verfassen;
-konkrete Massnahmen voerschlagen;
-nach Validierung durch das Plenum Vernehmlassungen beantworten,
-die von kantonalen Behörden, Arbeitsgruppen, einem oder mehreren
-Mitgliedern oder externen Personen ausgehen, deren Vorschläge von
-einem oder mehreren Mitgliedern eingebracht werden;
-nach Validierung durch das Plenum Vorschläge an die zuständigen
-Dienststellen, den Staatsrat oder den Grossen Rat richten;
-für den reibungslosen Jugendparlamentsbetrieb und Verlauf der Plenarsitzungen sorgen, insbesondere durch deren rechtzeitige Planung
-und die Festlegung der Liste der zu behandelnden Geschäfte;
-das interne Reglement des Parlaments ausarbeiten, das die Bestimmungen des vorliegenden Reglements ergänzen soll;
-die Dienststelle regelmässig über seine Projekte und Tätigkeiten informieren, insbesondere durch die systematische Zusendung der Einberufungen zu den Sitzungen der Parlamentsorgane, der entsprechenden Protokolle, des Tätigkeitsberichts, der Vorschläge, der Stellungnahmen, des Budgets und der Jahresrechnung;
-Einladungen zuhanden des Jugendparlaments annehmen;
-die Jugendparlamentsmitglieder regelmässig über laufende Geschäfte
-informieren.
+<sup>5</sup> Wenn eine spezialisierte Instanz Einsicht in die Akte wünscht, ist vorgängig die Zustimmung des urteilsfähigen jungen Menschen - im gegenteiligen Falle die der Eltern oder des gesetzlichen Vertreters - einzuholen.
 
-Die Zuständigkeiten der Mitglieder des Büros sind im internen Reglement
-aufgeführt.
-2
+<sup>6</sup> Eine Weisung des Departements regelt die Einsichtnahme, Aufzeichnung und Aufbewahrung der in den Akten enthaltenen Daten sowie die Archivierung und Übermittlung der Akten an Strafverfolgungs- und Justizbehörden. \*
 
-7
+# 4 Amt, das für sonderpädagogische Massnahmen (Logopädie und Psychomotorik), Erziehungsberatung und Schulpsychologie zuständig ist \*
 
-850.402
-2 Kommission zur Jugendförderung und zum Jugendschutz
-Art. 5
+## 4.1 … \*
 
-Zusammensetzung
+###### Art. 17 Zuständige Amtsstelle
 
-Die Kommission zur Jugendförderung und zum Jugendschutz setzt sich
-aus 9 bis 15 repräsentativen Mitgliedern der interessierten Kreise zusammen.
-1
+<sup>1</sup> Das für sonderpädagogische Massnahmen (Logopädie und Psychomotorik) sowie Erziehungsberatung und Schulpsychologie zuständige Amt gemäss Artikel 49 JG ist das ZET. \*
 
-Seine Mitglieder werden durch den Staatsrat für eine Zeitdauer von 4
-Jahren ernannt. Ihr Mandat kann zweimal erneuert werden.
-2
+- a) \* …
+- b) \* …
 
-Der Chef der Dienststelle, der Chef des kantonalen Amtes für Kindesschutz, ein Jugendrichter und ein Vertreter der Jugendkommission sind von
-Amtes wegen Mitglieder. *
-3
+<sup>2</sup> Diese Amtsstelle wird beauftragt durch präventive und ambulante therapeutische Leistungen die ganzheitliche Entwicklung der Kinder und der Jugendlichen auf dem Kantonsgebiet zu fördern.
 
-4
+<sup>3</sup> Der Chef des ZET untersteht direkt dem Dienstchef. \*
 
-Der Jugenddelegierte nimmt an den Sitzungen mit beratender Stimme teil.
+###### Art. 18 Partner
 
-Art. 6
+<sup>1</sup> Die Partner der Amtsstelle sind ausser den Kindern und den jungen Menschen:
 
-Betrieb
+- a) die Eltern und ihre Vereinigungen;
+- b) die Lehrerschaft und die Schulbehörden;
+- c) die Gesundheitsfachleute, die Spitäler, die Institutionen für psychische Gesundheit;
+- d) \* die Gerichts- und die Kindes- und Erwachsenenschutzbehörden;
+- e) die Vereinigungen, die Institutionen, die privaten und öffentlichen Fachleute.
 
-Die Kommission zur Jugendförderung und zum Jugendschutz versammelt
-sich im Minimum zweimal pro Jahr. Sie wird vom Departementvorsteher präsidiert. *
-1
+###### Art. 19 Auftrag
 
-Art. 7
+<sup>1</sup> Der Auftrag der Amtsstelle ist die Durchführung präventiver Massnahmen, von Konsultationen, Abklärungen, Expertisen, Behandlungen und der Ausbildung. Es obliegen ihr im besonderen folgende Aufgaben:
 
-Auftrag
+- a) die Verfolgung präventiver Ziele;
+- b) Behandlungen, welche die Kompetenzen eines pluridisziplinären Teams erfordern;
+- c) die Ausbildung von Fachleuten im Bereiche der psychischen Gesundheit.
 
-Die Kommission zur Jugendförderung und zum Jugendschutz studiert die
-allgemeinen Fragen bezüglich der Förderung und Schutz der Jugend und sichert die Verbindung zwischen der Behörde und den privaten oder halbprivaten Einrichtungen, welche sich mit jungen Menschen beschäftigen.
-1
+## 4.2 … \*
 
-Art. 8
+###### Art. 20 Aufgaben des ZET \*
 
-Aufgaben
+<sup>1</sup> Folgende Aufgaben obliegen dem ZET:
 
-Die beratende Kommission zur Jugendförderung und zum Jugendschutz
-hat namentlich folgende Aufgaben:
-1
+- a) \* Prävention: die Prävention von Entwicklungsstörungen (psychische, beziehungsmässige, verhaltensbezogene, psychomotorische, der gesprochenen und geschriebenen Sprache, Lernstörungen) und der Kindsmisshandlung; die Aus-, Weiterbildung und ,Aufsicht der schulischen Mediatoren für den Kanton Wallis;
+- b) \* Aufsicht und Beratung: die Erziehungsberatung für Eltern; die strukturierte oder gelegentliche Zusammenarbeit mit der Schule (Kindergarten, Primarschule, Orientierungsschule, Mittelschule und Berufsschule), den Einrichtungen für die familienexterne Tagesbetreuung von Kindern, den sozialpädagogischen Einrichtungen, den heilpädagogischen Institutionen, den im Sozialbereich tätigen Fachleuten; die Bereitschaftsdienst während der Öffnungszeiten;
+- c) \* Abklärungen und Expertisen: Psychologische Tests und Psychodiagnostik; die psychologischen, logopädischen und psychomotorischen Abklärungen; die Expertisen betreffend die Entwicklungsstörungen, die Situation von Risikofamilien, die verschiedenen Formen der Kindsmisshandlung und die Anhörung des Kindes und des Jugendlichen in Zusammenarbeit mit dem Amt für Kindesschutz und/oder auf Verlangen der dafür zuständigen Behörden; Teilnahme an den audiovisuellen Befragungen als definierte Fachperson im Sinne von Artikel 154 Absatz 4 Buchstabe d StPO;
+- d) Konsultation und Therapie: die Therapien und die Konsultationen bezüglich Entwicklungsstörungen (psychische, beziehungsmässige, verhaltensbezogene, logopädische, psychomotorische und lernpsychologische); die Einzel-, Familien- und Gruppenpsychotherapien; die psychologische Unterstützung von Gewaltopfern;
+- e) Ausbildung: die Praktika für Logopäden, Psychologen, Psychomotoriktherapeuten sowie Ausbildungspraktika für Psychotherapeuten.
 
-a)
-b)
-c)
+###### Art. 21 \* …
 
-8
+###### Art. 22 \* …
 
-die Genehmigung des Aktionsplanes, welcher von der Jugendkommission vorgestellt wird;
-den Jugenddelegierten bei der Durchführung der Jugendpolitik unterstützen;
-in Zusammenarbeit mit der Jugendkommission die Verbindung zwischen den Jugendorganisationen und solchen die sich mit der Jugend
-befassen, namentlich die Elternvereinigungen, soziokulturelle und
-sportliche Vereine, und den politischen Entscheidungsorganen sicherzustellen;
+###### Art. 23 \* …
 
-850.402
-d)
+## 4.3 … \*
 
-e)
+###### Art. 24 Amtschef \*
 
-f)
-g)
-h)
+<sup>1</sup> Das ZET steht unter der Leitung des Chefs des kantonalen Amtes. \*
 
-ihre Vormeinung zu gesetzgeberischen Entwürfen und Verwaltungsakten bezüglich der Jugendförderung und dem Jugendschutz abgeben
-sowie zu allen ihr unterbreiteten Fragen Stellung beziehen;
-an die zuständige Behörde die Vorschläge und Anregungen vorbringen, welche ihr zweckmässig erscheinen, namentlich zur Schaffung
-neuer Einrichtungen und der Unterstützung bestehender Einrichtungen;
-die Kenntnisnahme des Planungsberichtes der sozialpädagogischen
-Einrichtungen des Kantons;
-die Kenntnisnahme des Präventionskonzepts und der Präventionsprogramme, welche für die Jugend bestimmt sind;
-die Einreichung ihrer Vormeinung über alle Fragen bezüglich der Jugend, welche der Departementsvorsteher ihr vorlegt.
+###### Art. 25 Regionalzentren
 
-3 Amt für Kindesschutz
-Art. 9
+<sup>1</sup> Das ZET besteht aus regionalen pluridisziplinären Teams. Diese Teams bilden ein Regionalzentrum.
 
-Zuständiges Amt
+<sup>2</sup> Die Regionalzentren befinden sich in Monthey, Martinach, Sitten, Siders, Visp und Brig. Falls die Umstände es erfordern, kann der Standort verändert werden. Im Prinzip wird pro Schulregionen eine Aussenstelle für die pädagogisch-therapeutischen Massnahmen, insbesondere die Logopädie, gemäss dem Prinzip der Nähe bedient. \*
 
-Das Amt im Sinne des Artikel 18 JG ist das kantonale Amt für Kindesschutz (AK).
-1
+###### Art. 26 Leiter der Zentren \*
 
-Der Verantwortungsbereich dieser Amtsstelle ist der Schutz der Kinder, die
-auf dem Territorium des Kantons Wallis wohnen oder sich aufhalten.
-2
+<sup>1</sup> Der Leiter des Zentrums wird unter den in Artikel 27 aufgeführten Berufsleuten ausgewählt. \*
 
-Art. 10
-1
+###### Art. 26a \* Pädagogisch-therapeutischer Koordinator
 
-Partner
+<sup>1</sup> Der Leiter des Zentrums wird von einem pädagogisch-therapeutischen Koordinator unterstützt.
 
-Nebst den Eltern und Kinder sind die Partner der Amtsstelle:
+###### Art. 27 Berufliche Qualifikationen
 
-a)
-b) *
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j) *
+<sup>1</sup> Die Mitarbeiter des ZET sind namentlich Logopäden, Psychologen, Psychomotoriktherapeuten und Psychotherapeuten. Sie müssen eine theoretische und praktische Ausbildung in Bezug auf ihre Funktion besitzen. Es obliegt ihnen, ihre Kenntnisse und Kompetenzen durch eine regelmässige Weiterbildung auf den neuesten Stand zu bringen. Interne Weisungen, die mit den Bestimmungen der Berufsverbände auf nationaler Ebene koordiniert sind, regeln die Fort- und Weiterbildung innerhalb des ZET.
 
-die Gerichtsbehörden;
-die Kindes- und Erwachsenenschutzbehörden;
-die kommunalen und kantonalen Verwaltungsbehörden;
-die Schulbehörden und die Lehrerschaft;
-die Vereine und Stiftungen für die Kinderhilfe;
-die Jugendorganisationen;
-die Elternvereine, die soziokulturellen und sportlichen Vereine;
-die Amtsstelle für die Studien- und Berufsberatung;
-die sozialmedizinischen Regionalzentren;
-die Gesundheitsfachleute, die Spitäler, die Institutionen für psychische
-Gesundheit;
-9
+###### Art. 28 Dossier
 
-850.402
-k) *
+<sup>1</sup> Das Dossier lautend auf den Namen des Kindes oder des Jugendlichen wird bis zum Zeitpunkt der Volljährigkeit aufbewahrt. In allen Fällen müssen 10 Jahre zwischen dem letzten Eintrag und der Archivierung oder Vernichtung des Dossiers verstrichen sein. \*
 
-die Berufsbeistandschaften.
+<sup>2</sup> Das Kind oder der Jugendliche, der urteilsfähig ist - andernfalls die Eltern oder der gesetzliche Vertreter - hat das Recht Einblick in das Dossier zu nehmen und sich dessen Inhalt erklären zu lassen. Dieses Recht erstreckt sich nicht auf Angaben von oder betreffend Drittpersonen, welche dem Amtsgeheimnis und der beruflichen Geheimhaltungspflicht unterstehen. Der betroffene Mitarbeiter beziehungsweise sein Vorgesetzter haben das Recht zu verlangen, bei der Konsultation anwesend zu sein.
 
-Art. 11
-1
+<sup>3</sup> Sobald eine spezialisierte Instanz (spezialisierter Dienst, Arzt, usw.) den Zugang zum Dossier wünscht, bedarf es notwendigerweise der vorgängigen Zustimmung des jungen Menschen, der urteilsfähig ist - andernfalls der Eltern oder des gesetzlichen Vertreters.
 
-Auftrag
+## 4.4 … \*
 
-Der Auftrag der Amtsstelle ist es:
+###### Art. 29 \* …
 
-a)
-b)
+###### Art. 30 \* …
 
-präventive Massnahmen zu ergreifen;
-den Schutz von Kindern, die im Kanton wohnansässig oder sich aufhalten, sicherzustellen;
-c)
-die Platzierung von Kindern gemäss den entsprechenden kantonalen
-und bundesrechtlichen Bestimmungen zu überwachen;
-d) * Sozialabklärungen und Gutachten in Zusammenarbeit mit dem
-Zentrum für Entwicklung und Therapie des Kindes und Jugendlichen
-(nachfolgend: ZET) auf Gesuch von Gerichts-, Verwaltungs-, Kindesund Erwachsenenschutzbehörden vornehmen, sofern dies im Interesse eines Kindes liegt;
-e) * im Rahmen seiner Möglichkeiten Massnahmen zum Schutze von Kindern und Jugendlichen im Sinne der Artikel 307 Absatz 3 und 308 ZGB
-ergreifen und/oder beim Vollzug dieser mitzuwirken, wenn diese durch
-Drittpersonen vorgenommen werden;
-f)
-die Koordination der verschiedenen Instanzen im Falle internationaler
-Entführung von Kindern sicherzustellen;
-g)
-den Eltern und Kindern Unterstützung und Beratung zukommen zu lassen, sofern sie dies anfordern;
-h)
-bei einem Platzierungsgesuch im Hinblick auf eine Adoption, eine Abklärung der erzieherischen Ressourcen der zukünftigen Adoptiveltern
-gemäss den Bestimmungen des ZGB und der eidgenössischen Verordnung über die Platzierung von Kindern vornehmen;
-i)
-sofern es das Interesse des Kindes erfordert, eine Anhörung des Kindes gemäss der Konvention über die Rechte der Kinder vornehmen;
-j) * …
-k) * …
-l)
-im Rahmen seiner Möglichkeiten die Beiratsvertretung im Interesse
-des Kindes wahrzunehmen;
-m) * die Notplatzierungen im Sinne von Artikel 23 JG vorzunehmen;
-n) * die Obhut (Art. 310 ZGB) im Interesse des Kindes sicherzustellen;
-o)
-weitere Sonderaufgaben im Interesse des Kindes wahrnehmen.
+###### Art. 31 \* …
 
-10
+###### Art. 32 \* …
 
-850.402
-Art. 12
-1
+###### Art. 33 \* …
 
-Die Amtsstelle steht unter der Leitung des Chefs des kantonalen Amtes. *
+# 4a Bereich Tagesbetreuung \*
 
-Art. 13
-1
+###### Art. 33a \* Zuständiger Bereich
 
-Amtschef *
+<sup>1</sup> Der Bereich Tagesbetreuung ist im Sinne von Artikel 30 und folgenden JG für das Netzwerk der familienergänzenden Betreuung zuständig und der Dienststelle angegliedert.
 
-Regionalzentren
+<sup>2</sup> Dieser Bereich hat den Auftrag, sich um eine einheitliche Entwicklung des Netzwerks der familienergänzenden Betreuung im Kanton zu kümmern und die Oberaufsicht über die Tagesbetreuungsstrukturen auszuüben.
 
-Die Amtsstelle setzt sich aus Regionalzentren zusammen.
+###### Art. 33b \* Partner
 
-Die Regionalzentren befinden sich in Monthey, Martinach, Sitten, Siders,
-Visp und Brig. Sofern die Umstände es erfordern, kann diese Lokalisation
-verändert und Subzentren gegründet werden.
-2
+<sup>1</sup> Nebst Eltern und Kindern sind die Partner des Bereichs:
 
-Art. 14
-1
+- a) die Gemeinden;
+- b) die Tagesbetreuungsstrukturen;
+- c) der Walliser Dachverband für Tageseltern;
+- d) die regionalen Tageselternvereine.
 
-Leiter des Zentrums *
+###### Art. 33c \* Auftrag
 
-Ein Leiter des Zentrums wird ernannt. *
+<sup>1</sup> Der Auftrag des Bereichs besteht darin:
 
-Art. 15
+- a) die Gemeinden und Tageselternvereine bei der Planung und Einrichtung eines Netzwerks der familienergänzenden Betreuung zu beraten und zu unterstützen;
+- b) die Tagesbetreuungsstrukturen zu bewerten, zu genehmigen und zu überwachen;
+- c) die Verantwortlichen von Tagesbetreuungsstrukturen bei der Erfüllung ihrer Aufgaben zu beraten und zu unterstützen;
+- d) die Weiterbildung des pädagogischen Personals in den Tagesbetreuungsstrukturen in Zusammenarbeit mit den Bildungseinrichtungen zu gewährleisten.
 
-Berufliche Qualifikation
+###### Art. 33d \* Kantonaler Leiter
 
-Die Mitarbeiter der Amtsstelle verfügen namentlich über eine universitäre
-Ausbildung oder eine Ausbildung einer Fachhochschule im Bereiche der
-Sozialarbeit oder in einem durch das Departement als gleichwertig beurteilten Bereiche.
-1
+<sup>1</sup> Es wird ein kantonaler Leiter ernannt.
 
-Sie müssen sich über eine theoretische und praktische Ausbildung in bezug auf ihre Funktion ausweisen können.
-2
+# 5 Mediator
 
-Es obliegt ihnen, ihre Kenntnisse und Kompetenzen mittels Weiterbildung
-regelmässig zu aktualisieren.
-3
+###### Art. 34 Grundsatz
 
-Interne Weisungen regeln die Fort- und die Weiterbildung innerhalb der
-Amtsstelle.
-4
+<sup>1</sup> Jedermann, der annimmt, in seinen Rechten gemäss JG verletzt zu sein, kann sich an einen Mediator wenden. Die Unabhängigkeit dieser Person muss gewährleistet sein.
 
-Art. 16
+###### Art. 35 Auftrag
 
-Akten
+<sup>1</sup> Der Mediator ist ein durch den Staatsrat bezeichnetes Organ, dessen Aufgabe darin besteht, die betroffenen Personen anzuhören und sie zu einer Versöhnung zu führen.
 
-Die Akte lautend auf den Namen des Kindes wird bis zum Zeitpunkte der
-Erreichung der Mündigkeit aufbewahrt. In allen Fällen müssen mindestens
-10 Jahre zwischen dem letzten Eintrag und der Archivierung oder Vernichtung der Akte verstrichen sein. *
-1
+<sup>2</sup> Er ernennt eine Person pro Sprachregion. Stellvertreter können ernannt werden.
 
-Der junge Mensch, der urteilsfähig ist - im gegenteiligen Falle die Eltern
-oder der gesetzliche Vertreter - hat das Recht, Einblick in die Akte zu nehmen und sich den Inhalt erklären zu lassen.
-2
+<sup>3</sup> Der Mediator kann Klagen namentlich über mögliche berufliche Fehlverhalten von Institutionen oder Diensten, welche Kinder betreuen, entgegennehmen. Im gegebenen Falle tritt er auf die Klage ein, wenn diese vorgängig dem Vorgesetzten des Beklagten zur Kenntnis gebracht worden ist.
 
-Dieses Recht erstreckt sich nicht auf Angaben von oder betreffend Drittpersonen, welche der beruflichen oder behördlichen Geheimhaltungspflicht unterstehen.
-3
+###### Art. 36 Ausstand
 
-11
+<sup>1</sup> Der Mediator muss in Ausstand treten, sobald Gründe bestehen, die an seiner Unparteilichkeit zweifeln lassen. Die Angelegenheit wird dann durch seinen Stellvertreter behandelt.
 
-850.402
-Der mit der Aktenführung beauftragte Mitarbeiter, bei dessen Abwesenheit
-der Chef der kantonalen Amtsstelle, ist anwesend bei der Konsultation der
-Akte. *
-4
+###### Art. 37 Amtsgeheimnis
 
-Wenn eine spezialisierte Instanz Einsicht in die Akte wünscht, ist vorgängig
-die Zustimmung des urteilsfähigen jungen Menschen - im gegenteiligen Falle die der Eltern oder des gesetzlichen Vertreters - einzuholen.
-5
+<sup>1</sup> Der Mediator und sein Stellvertreter sind an das Amtsgeheimnis für diejenigen Informationen gebunden, welche sie im Rahmen ihrer Mediationstätigkeit zur Kenntnis nehmen.
 
-Eine Weisung des Departements regelt die Einsichtnahme, Aufzeichnung
-und Aufbewahrung der in den Akten enthaltenen Daten sowie die Archivierung und Übermittlung der Akten an Strafverfolgungs- und Justizbehörden. *
-6
+###### Art. 38 Verfahren
 
-4 Amt, das für sonderpädagogische Massnahmen (Logopädie
-und Psychomotorik), Erziehungsberatung und
-Schulpsychologie zuständig ist *
-4.1 … *
-Art. 17
+<sup>1</sup> Die Person, welche sich an den Mediator wenden will, muss eine schriftliche Klage einreichen.
 
-Zuständige Amtsstelle
+<sup>2</sup> Der Mediator lädt nach Erhalt der Klage die Parteien ein. Die Vorladung, welche sich an die von der Klage betroffenen Berufsleute richtet, enthält eine summarische Begründung der Klage.
 
-Das für sonderpädagogische Massnahmen (Logopädie und Psychomotorik) sowie Erziehungsberatung und Schulpsychologie zuständige Amt gemäss Artikel 49 JG ist das ZET. *
-1
+<sup>3</sup> Der Mediator kann beliebige Mittel zu Hilfe ziehen, sofern dies vernünftigerweise zur Lösung der Differenzen führt, welche die Parteien entzweien.
 
-a) * …
-b) * …
-Diese Amtsstelle wird beauftragt durch präventive und ambulante therapeutische Leistungen die ganzheitliche Entwicklung der Kinder und der Jugendlichen auf dem Kantonsgebiet zu fördern.
-2
+<sup>4</sup> Die Parteien müssen persönlich erscheinen.
 
-3
+<sup>5</sup> Falls ein Vergleich erzielt wird, unterzeichnen die Parteien ein Protokoll, welches den Vergleich festhält. Falls die Differenz bestehen bleibt, übergibt der Mediator den Parteien ein Dokument, welches das Scheitern der Mediation festhält und informiert diese über die Instanzen, an welche sie gelangen können.
 
-Der Chef des ZET untersteht direkt dem Dienstchef. *
+###### Art. 39 Gebühren
 
-Art. 18
+<sup>1</sup> Für die Aussöhnungsschritte wird eine bescheidene Gebühr erhoben. Der Dienstchef kann darauf verzichten oder sie vermindern, wenn die Umstände dies rechtfertigen.
 
-Partner
+# 6 Kinderschutz im Zusammenhang mit kinematographischen Vorstellungen und anderen Medienerzeugnissen
 
-Die Partner der Amtsstelle sind ausser den Kindern und den jungen Menschen:
-1
+###### Art. 40 Grundsätze
 
-a)
-b)
-c)
+<sup>1</sup> Die Kommission zum Schutze der Kinder im Zusammenhang mit kinematographischen Vorstellungen und anderen Medienerzeugnissen überwacht und beschränkt den Zutritt von Filmvorführungen und Vorführungen auf anderen Medienträgern, wenn diese an einem öffentlichen Orte angeboten werden.
 
-die Eltern und ihre Vereinigungen;
-die Lehrerschaft und die Schulbehörden;
-die Gesundheitsfachleute, die Spitäler, die Institutionen für psychische
-Gesundheit;
-d) * die Gerichts- und die Kindes- und Erwachsenenschutzbehörden;
-12
+###### Art. 41 Auftrag und Aufgaben
 
-850.402
-e)
+<sup>1</sup> Das Departement legt das Zutrittsalter und das vorgeschlagene gesetzliche Alter der Kinder für Filmaufführungen auf Vormeinung der Kommission fest.
 
-die Vereinigungen, die Institutionen, die privaten und öffentlichen
-Fachleute.
+<sup>2</sup> Ab Jahresbeginn, in dem sie das 7. Altersjahr erreichen, können die Kinder an Filmvorführungen teilnehmen, welche ausdrücklich für sie bestimmt sind oder solche, die einen instruktiven oder erzieherischen Charakter aufweisen.
 
-Art. 19
+<sup>3</sup> Ab Jahresbeginn, in dem sie das 12. Altersjahr erreichen, werden die Kinder zur Besichtigung von Unterhaltungsfilmen zugelassen, welche keine Gewalt- oder Erotikszenen beinhalten, welche geeignet wären, Kinder in ihrem Schamgefühl zu verletzen.
 
-Auftrag
+<sup>4</sup> Während diesen Vorführungen sind die Ausstrahlung von Alkohol- oder Tabakwerbung sowie die Publikation von Szenen oder Texten, welche die Gewalt preisen, den sexuellen Anstand verletzen oder das Kind traumatisieren, verboten.
 
-Der Auftrag der Amtsstelle ist die Durchführung präventiver Massnahmen,
-von Konsultationen, Abklärungen, Expertisen, Behandlungen und der Ausbildung. Es obliegen ihr im besonderen folgende Aufgaben:
-1
+<sup>5</sup> Bei Filmen, welche namentlich aufgrund von gewalttätigen oder pornographischen Szenen die Empfindsamkeit oder die Urteilsfähigkeit eines Kindes verwirren oder aufgrund der Verherrlichung von Verhalten, welche der menschlichen Würde widersprechen, kann das Departement die Ausstrahlung eines Filmes für Kinder verbieten.
 
-a)
-b)
-c)
+<sup>6</sup> Der Bewirtschafter oder der mobile Anbieter von Filmaufführungen kann in Einzelfällen den Zutritt eines Kindes in Begleitung seiner Eltern, eines Elternteils, oder eines Angehörigen, zulassen, wenn der Unterschied des festgelegten Alters und demjenigen des Kindes nicht grösser als 2 Jahre ist.
 
-die Verfolgung präventiver Ziele;
-Behandlungen, welche die Kompetenzen eines pluridisziplinären
-Teams erfordern;
-die Ausbildung von Fachleuten im Bereiche der psychischen Gesundheit.
+###### Art. 42 Zusammensetzung
 
-4.2 … *
-Art. 20
-1
+<sup>1</sup> Die Kommission setzt sich aus 3 Mitgliedern und 5 Ersatzleuten zusammen.
 
-Aufgaben des ZET *
+<sup>2</sup> Die Kommissionsmitglieder und der Präsident sind für 4 Jahre durch den Staatsrat ernannt. Ihr Mandat kann erneuert werden.
 
-Folgende Aufgaben obliegen dem ZET:
+<sup>3</sup> Das Departement kann der Kommission ein oder mehrere Experten zur Seite stellen.
 
-a) * Prävention: die Prävention von Entwicklungsstörungen (psychische,
-beziehungsmässige, verhaltensbezogene, psychomotorische, der gesprochenen und geschriebenen Sprache, Lernstörungen) und der
-Kindsmisshandlung; die Aus-, Weiterbildung und ,Aufsicht der schulischen Mediatoren für den Kanton Wallis;
-b) * Aufsicht und Beratung: die Erziehungsberatung für Eltern; die strukturierte oder gelegentliche Zusammenarbeit mit der Schule (Kindergarten, Primarschule, Orientierungsschule, Mittelschule und Berufsschule), den Einrichtungen für die familienexterne Tagesbetreuung von Kindern, den sozialpädagogischen Einrichtungen, den heilpädagogischen
-Institutionen, den im Sozialbereich tätigen Fachleuten; die Bereitschaftsdienst während der Öffnungszeiten;
-c) * Abklärungen und Expertisen: Psychologische Tests und Psychodiagnostik; die psychologischen, logopädischen und psychomotorischen
-Abklärungen; die Expertisen betreffend die Entwicklungsstörungen, die
-Situation von Risikofamilien, die verschiedenen Formen der Kindsmisshandlung und die Anhörung des Kindes und des Jugendlichen in
-Zusammenarbeit mit dem Amt für Kindesschutz und/oder auf Verlangen der dafür zuständigen Behörden; Teilnahme an den audiovisuellen
-Befragungen als definierte Fachperson im Sinne von Artikel 154 Absatz 4 Buchstabe d StPO;
-13
+<sup>4</sup> Das Kommissionssekretariat wird durch das Departement sichergestellt.
 
-850.402
-d)
+###### Art. 43 Arbeitsweise
 
-e)
+<sup>1</sup> Die Kommission kann gültig entscheiden, wenn 3 seiner Mitglieder anwesend sind. Bei Stimmengleichheit entscheidet der Präsident. Die Experten haben beratende Stimme.
 
-Konsultation und Therapie: die Therapien und die Konsultationen bezüglich Entwicklungsstörungen (psychische, beziehungsmässige, verhaltensbezogene, logopädische, psychomotorische und lernpsychologische); die Einzel-, Familien- und Gruppenpsychotherapien; die
-psychologische Unterstützung von Gewaltopfern;
-Ausbildung: die Praktika für Logopäden, Psychologen, Psychomotoriktherapeuten sowie Ausbildungspraktika für Psychotherapeuten.
+<sup>2</sup> Die Kommission gibt dem Departement eine begründete Vormeinung bezüglich des gesetzlichen Alters und dem vorgeschlagenen Zutrittsalter der Kinder zu Filmvorführungen in Kinosälen.
 
-Art. 21 *
+<sup>3</sup> Um Kontrollen vorzunehmen haben die Kommissionsmitglieder sowie die eigens vom Staatsrat bezeichneten kantonalen Beamten, mittels Vorzeigen eines vom Departement ausgestellten Ausweises freien Zugang zu allen Filmaufführungen, welche im Kanton gezeigt werden.
 
-…
+<sup>4</sup> Die Kommissionsmitglieder sind an das Amtsgeheimnis gebunden.
 
-Art. 22 *
+<sup>5</sup> Dem Departement ist jährlich ein Tätigkeitsbericht zu unterbreiten.
 
-…
+###### Art. 44 Verpflichtungen eines Kinobetriebsführers und anderer Organisatoren von Filmaufführungen
 
-Art. 23 *
+<sup>1</sup> Die Kinobetriebsführer und die anderen Organisatoren von Filmaufführun- gen sind verpflichtet dem Departement von sich aus alle Filme, welche Gegenstand einer restriktiven Massnahme bilden könnten, mindestens 15 Tage vor deren Aufführung zu melden.
 
-…
+<sup>2</sup> Sie reichen das vollständige Szenario des Filmes unter seinem Originaltitel sowie aller nützlicher Unterlagen ein. Jede Übersetzung oder jede Änderung des Titels muss dem Departement mitgeteilt werden.
 
-4.3 … *
-Art. 24
-1
+<sup>3</sup> Das Mindestzutrittsalter, welches durch die Kommission festgelegt wird, ist dem Publikum mittels Bekanntmachung zur Kenntnis zu bringen. Es wird am Kinoeingang angeschlagen.
 
-Amtschef *
+<sup>4</sup> Der Betriebsführer obliegt die Kontrolle, dass das Kind, welches der Filmaufführung beiwohnt, das zulässige Alter für diese Vorstellung hat. Im gegenteiligen Falle verbietet er ihm die Teilnahme an der Filmaufführung .
 
-Das ZET steht unter der Leitung des Chefs des kantonalen Amtes. *
+###### Art. 45 Kosten
 
-Art. 25
+<sup>1</sup> Die Kosten für die Projektion der Filme, welche durch die Kommission vor der öffentlichen Aufführung angesehen werden, fallen zu Lasten des Betriebsführers oder Mieters.
 
-Regionalzentren
+<sup>2</sup> Das Departement kann die Kosten der Kommission dem Betriebsführer oder Mieter in Rechnung stellen, wenn aufgrund eines Fehlers von einem der beiden keine Entscheidung gefällt werden kann.
 
-Das ZET besteht aus regionalen pluridisziplinären Teams. Diese Teams
-bilden ein Regionalzentrum.
-1
+<sup>3</sup> Das Departement kann einen Kostenvorschuss verlangen.
 
-Die Regionalzentren befinden sich in Monthey, Martinach, Sitten, Siders,
-Visp und Brig. Falls die Umstände es erfordern, kann der Standort verändert
-werden. Im Prinzip wird pro Schulregionen eine Aussenstelle für die
-pädagogisch-therapeutischen Massnahmen, insbesondere die Logopädie,
-gemäss dem Prinzip der Nähe bedient. *
-2
+###### Art. 46 Sanktionen
 
-Art. 26
+<sup>1</sup> Die im JG vorgesehenen Sanktionen, können auf den Betriebsführer oder den mobilen Anbieter von Filmaufführungen angewandt werden, wenn sie die Vorschriften dieses Reglements verletzen oder ihre Kontrollverpflichtungen vernachlässigt.
 
-Leiter der Zentren *
+###### Art. 47 Inkrafttreten und Vollzug
 
-Der Leiter des Zentrums wird unter den in Artikel 27 aufgeführten Berufsleuten ausgewählt. *
-1
+<sup>1</sup> Dieses Reglement wird im Amtsblatt veröffentlicht und tritt gleichzeitig mit dem Gesetz in Kraft.
 
-Art. 26a * Pädagogisch-therapeutischer Koordinator
-Der Leiter des Zentrums wird von einem pädagogisch-therapeutischen Koordinator unterstützt.
-1
+<sup>2</sup> Das Departement ist mit dem Vollzug dieses Reglements beauftragt.
 
-14
+CSW BO/Abl. 20/2001
 
-850.402
-Art. 27
+# Änderungstabelle - Nach Beschluss
 
-Berufliche Qualifikationen
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 09.05.2001 | 01.06.2001 | Erlass | Erstfassung | BO/Abl. 20/2001 |
+| 08.11.2023 | 01.09.2023 | Erlasstitel | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Ingress | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 2 Abs. 1 | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4 Abs. 1, e) | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Titel 1a | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4a | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4b | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4c | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4d | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4e | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4f | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4g | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4h | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4i | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4j | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4k | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4l | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 4m | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 5 Abs. 3 | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 6 Abs. 1 | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 10 Abs. 1, b) | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 10 Abs. 1, j) | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 10 Abs. 1, k) | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 11 Abs. 1, d) | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 11 Abs. 1, e) | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 11 Abs. 1, j) | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 11 Abs. 1, k) | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 11 Abs. 1, m) | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 11 Abs. 1, n) | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 12 | Titel geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 12 Abs. 1 | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 14 | Titel geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 14 Abs. 1 | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 16 Abs. 1 | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 16 Abs. 4 | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 16 Abs. 6 | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Titel 4 | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Titel 4.1 | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 17 Abs. 1 | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 17 Abs. 1, a) | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 17 Abs. 1, b) | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 17 Abs. 3 | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 18 Abs. 1, d) | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Titel 4.2 | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 20 | Titel geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 20 Abs. 1, a) | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 20 Abs. 1, b) | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 20 Abs. 1, c) | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 21 | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 22 | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 23 | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Titel 4.3 | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 24 | Titel geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 24 Abs. 1 | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 25 Abs. 2 | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 26 | Titel geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 26 Abs. 1 | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 26a | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 28 Abs. 1 | geändert | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Titel 4.4 | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 29 | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 30 | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 31 | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 32 | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 33 | aufgehoben | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Titel 4a | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 33a | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 33b | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 33c | eingefügt | RO/AGS 2023-104 |
+| 08.11.2023 | 01.09.2023 | Art. 33d | eingefügt | RO/AGS 2023-104 |
+| 21.08.2024 | 01.09.2024 | Art. 4f Abs. 2 | geändert | RO/AGS 2024-090 |
+| 21.08.2024 | 01.09.2024 | Art. 4f Abs. 3 | aufgehoben | RO/AGS 2024-090 |
+| 26.08.2026 | 01.09.2026 | Art. 4c Abs. 1 | geändert | RO/AGS 2026-108 |
+| 09.12.2026 | 01.11.2026 | Art. 3 Abs. 1, c) | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 3 Abs. 1, e) | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 4 Abs. 1, c) | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Titel 2 | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 Abs. 1 | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 Abs. 2 | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 Abs. 3 | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 5 Abs. 4 | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 6 Abs. 1 | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 6 Abs. 2 | eingefügt | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 6 Abs. 3 | eingefügt | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 7 | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1 | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, a) | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, b) | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, c) | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, d) | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, e) | geändert | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, f) | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, g) | aufgehoben | RO/AGS 2026-137 |
+| 09.12.2026 | 01.11.2026 | Art. 8 Abs. 1, h) | geändert | RO/AGS 2026-137 |
 
-Die Mitarbeiter des ZET sind namentlich Logopäden, Psychologen,
-Psychomotoriktherapeuten und Psychotherapeuten. Sie müssen eine theoretische und praktische Ausbildung in Bezug auf ihre Funktion besitzen. Es
-obliegt ihnen, ihre Kenntnisse und Kompetenzen durch eine regelmässige
-Weiterbildung auf den neuesten Stand zu bringen. Interne Weisungen, die
-mit den Bestimmungen der Berufsverbände auf nationaler Ebene koordiniert
-sind, regeln die Fort- und Weiterbildung innerhalb des ZET.
-1
+# Änderungstabelle - Nach Artikel
 
-Art. 28
-
-Dossier
-
-Das Dossier lautend auf den Namen des Kindes oder des Jugendlichen
-wird bis zum Zeitpunkt der Volljährigkeit aufbewahrt. In allen Fällen müssen
-10 Jahre zwischen dem letzten Eintrag und der Archivierung oder Vernichtung des Dossiers verstrichen sein. *
-1
-
-Das Kind oder der Jugendliche, der urteilsfähig ist - andernfalls die Eltern
-oder der gesetzliche Vertreter - hat das Recht Einblick in das Dossier zu
-nehmen und sich dessen Inhalt erklären zu lassen. Dieses Recht erstreckt
-sich nicht auf Angaben von oder betreffend Drittpersonen, welche dem
-Amtsgeheimnis und der beruflichen Geheimhaltungspflicht unterstehen. Der
-betroffene Mitarbeiter beziehungsweise sein Vorgesetzter haben das Recht
-zu verlangen, bei der Konsultation anwesend zu sein.
-2
-
-Sobald eine spezialisierte Instanz (spezialisierter Dienst, Arzt, usw.) den
-Zugang zum Dossier wünscht, bedarf es notwendigerweise der vorgängigen
-Zustimmung des jungen Menschen, der urteilsfähig ist - andernfalls der Eltern oder des gesetzlichen Vertreters.
-3
-
-4.4 … *
-Art. 29 *
-
-…
-
-Art. 30 *
-
-…
-
-Art. 31 *
-
-…
-
-Art. 32 *
-
-…
-
-Art. 33 *
-
-…
-15
-
-850.402
-4a Bereich Tagesbetreuung *
-Art. 33a * Zuständiger Bereich
-Der Bereich Tagesbetreuung ist im Sinne von Artikel 30 und folgenden JG
-für das Netzwerk der familienergänzenden Betreuung zuständig und der
-Dienststelle angegliedert.
-1
-
-Dieser Bereich hat den Auftrag, sich um eine einheitliche Entwicklung des
-Netzwerks der familienergänzenden Betreuung im Kanton zu kümmern und
-die Oberaufsicht über die Tagesbetreuungsstrukturen auszuüben.
-2
-
-Art. 33b * Partner
-1
-
-Nebst Eltern und Kindern sind die Partner des Bereichs:
-
-a)
-b)
-c)
-d)
-
-die Gemeinden;
-die Tagesbetreuungsstrukturen;
-der Walliser Dachverband für Tageseltern;
-die regionalen Tageselternvereine.
-
-Art. 33c * Auftrag
-1
-
-Der Auftrag des Bereichs besteht darin:
-
-a)
-
-b)
-c)
-d)
-
-die Gemeinden und Tageselternvereine bei der Planung und Einrichtung eines Netzwerks der familienergänzenden Betreuung zu beraten
-und zu unterstützen;
-die Tagesbetreuungsstrukturen zu bewerten, zu genehmigen und zu
-überwachen;
-die Verantwortlichen von Tagesbetreuungsstrukturen bei der Erfüllung
-ihrer Aufgaben zu beraten und zu unterstützen;
-die Weiterbildung des pädagogischen Personals in den Tagesbetreuungsstrukturen in Zusammenarbeit mit den Bildungseinrichtungen zu
-gewährleisten.
-
-Art. 33d * Kantonaler Leiter
-1
-
-16
-
-Es wird ein kantonaler Leiter ernannt.
-
-850.402
-5 Mediator
-Art. 34
-
-Grundsatz
-
-Jedermann, der annimmt, in seinen Rechten gemäss JG verletzt zu sein,
-kann sich an einen Mediator wenden. Die Unabhängigkeit dieser Person
-muss gewährleistet sein.
-1
-
-Art. 35
-
-Auftrag
-
-Der Mediator ist ein durch den Staatsrat bezeichnetes Organ, dessen Aufgabe darin besteht, die betroffenen Personen anzuhören und sie zu einer
-Versöhnung zu führen.
-1
-
-Er ernennt eine Person pro Sprachregion. Stellvertreter können ernannt
-werden.
-2
-
-Der Mediator kann Klagen namentlich über mögliche berufliche Fehlverhalten von Institutionen oder Diensten, welche Kinder betreuen, entgegennehmen. Im gegebenen Falle tritt er auf die Klage ein, wenn diese vorgängig
-dem Vorgesetzten des Beklagten zur Kenntnis gebracht worden ist.
-3
-
-Art. 36
-
-Ausstand
-
-Der Mediator muss in Ausstand treten, sobald Gründe bestehen, die an
-seiner Unparteilichkeit zweifeln lassen. Die Angelegenheit wird dann durch
-seinen Stellvertreter behandelt.
-1
-
-Art. 37
-
-Amtsgeheimnis
-
-Der Mediator und sein Stellvertreter sind an das Amtsgeheimnis für diejenigen Informationen gebunden, welche sie im Rahmen ihrer Mediationstätigkeit zur Kenntnis nehmen.
-1
-
-Art. 38
-
-Verfahren
-
-Die Person, welche sich an den Mediator wenden will, muss eine schriftliche Klage einreichen.
-1
-
-Der Mediator lädt nach Erhalt der Klage die Parteien ein. Die Vorladung,
-welche sich an die von der Klage betroffenen Berufsleute richtet, enthält eine summarische Begründung der Klage.
-2
-
-17
-
-850.402
-Der Mediator kann beliebige Mittel zu Hilfe ziehen, sofern dies vernünftigerweise zur Lösung der Differenzen führt, welche die Parteien entzweien.
-3
-
-4
-
-Die Parteien müssen persönlich erscheinen.
-
-Falls ein Vergleich erzielt wird, unterzeichnen die Parteien ein Protokoll,
-welches den Vergleich festhält. Falls die Differenz bestehen bleibt, übergibt
-der Mediator den Parteien ein Dokument, welches das Scheitern der Mediation festhält und informiert diese über die Instanzen, an welche sie gelangen
-können.
-5
-
-Art. 39
-
-Gebühren
-
-Für die Aussöhnungsschritte wird eine bescheidene Gebühr erhoben. Der
-Dienstchef kann darauf verzichten oder sie vermindern, wenn die Umstände
-dies rechtfertigen.
-1
-
-6 Kinderschutz im Zusammenhang mit kinematographischen
-Vorstellungen und anderen Medienerzeugnissen
-Art. 40
-
-Grundsätze
-
-Die Kommission zum Schutze der Kinder im Zusammenhang mit kinematographischen Vorstellungen und anderen Medienerzeugnissen überwacht
-und beschränkt den Zutritt von Filmvorführungen und Vorführungen auf
-anderen Medienträgern, wenn diese an einem öffentlichen Orte angeboten
-werden.
-1
-
-Art. 41
-
-Auftrag und Aufgaben
-
-Das Departement legt das Zutrittsalter und das vorgeschlagene gesetzliche
-Alter der Kinder für Filmaufführungen auf Vormeinung der Kommission fest.
-1
-
-Ab Jahresbeginn, in dem sie das 7. Altersjahr erreichen, können die Kinder
-an Filmvorführungen teilnehmen, welche ausdrücklich für sie bestimmt sind
-oder solche, die einen instruktiven oder erzieherischen Charakter aufweisen.
-2
-
-Ab Jahresbeginn, in dem sie das 12. Altersjahr erreichen, werden die Kinder zur Besichtigung von Unterhaltungsfilmen zugelassen, welche keine
-Gewalt- oder Erotikszenen beinhalten, welche geeignet wären, Kinder in ihrem Schamgefühl zu verletzen.
-3
-
-18
-
-850.402
-Während diesen Vorführungen sind die Ausstrahlung von Alkohol- oder Tabakwerbung sowie die Publikation von Szenen oder Texten, welche die
-Gewalt preisen, den sexuellen Anstand verletzen oder das Kind traumatisieren, verboten.
-4
-
-Bei Filmen, welche namentlich aufgrund von gewalttätigen oder pornographischen Szenen die Empfindsamkeit oder die Urteilsfähigkeit eines Kindes
-verwirren oder aufgrund der Verherrlichung von Verhalten, welche der
-menschlichen Würde widersprechen, kann das Departement die Ausstrahlung eines Filmes für Kinder verbieten.
-5
-
-Der Bewirtschafter oder der mobile Anbieter von Filmaufführungen kann in
-Einzelfällen den Zutritt eines Kindes in Begleitung seiner Eltern, eines Elternteils, oder eines Angehörigen, zulassen, wenn der Unterschied des festgelegten Alters und demjenigen des Kindes nicht grösser als 2 Jahre ist.
-6
-
-Art. 42
-
-Zusammensetzung
-
-Die Kommission setzt sich aus 3 Mitgliedern und 5 Ersatzleuten zusammen.
-1
-
-Die Kommissionsmitglieder und der Präsident sind für 4 Jahre durch den
-Staatsrat ernannt. Ihr Mandat kann erneuert werden.
-2
-
-Das Departement kann der Kommission ein oder mehrere Experten zur
-Seite stellen.
-3
-
-4
-
-Das Kommissionssekretariat wird durch das Departement sichergestellt.
-
-Art. 43
-
-Arbeitsweise
-
-Die Kommission kann gültig entscheiden, wenn 3 seiner Mitglieder anwesend sind. Bei Stimmengleichheit entscheidet der Präsident. Die Experten
-haben beratende Stimme.
-1
-
-Die Kommission gibt dem Departement eine begründete Vormeinung bezüglich des gesetzlichen Alters und dem vorgeschlagenen Zutrittsalter der
-Kinder zu Filmvorführungen in Kinosälen.
-2
-
-Um Kontrollen vorzunehmen haben die Kommissionsmitglieder sowie die
-eigens vom Staatsrat bezeichneten kantonalen Beamten, mittels Vorzeigen
-eines vom Departement ausgestellten Ausweises freien Zugang zu allen
-Filmaufführungen, welche im Kanton gezeigt werden.
-3
-
-4
-
-Die Kommissionsmitglieder sind an das Amtsgeheimnis gebunden.
-
-5
-
-Dem Departement ist jährlich ein Tätigkeitsbericht zu unterbreiten.
-19
-
-850.402
-Art. 44
-
-Verpflichtungen eines Kinobetriebsführers und anderer Organisatoren von Filmaufführungen
-
-Die Kinobetriebsführer und die anderen Organisatoren von Filmaufführungen sind verpflichtet dem Departement von sich aus alle Filme, welche Gegenstand einer restriktiven Massnahme bilden könnten, mindestens 15 Tage
-vor deren Aufführung zu melden.
-1
-
-Sie reichen das vollständige Szenario des Filmes unter seinem Originaltitel
-sowie aller nützlicher Unterlagen ein. Jede Übersetzung oder jede Änderung
-des Titels muss dem Departement mitgeteilt werden.
-2
-
-Das Mindestzutrittsalter, welches durch die Kommission festgelegt wird, ist
-dem Publikum mittels Bekanntmachung zur Kenntnis zu bringen. Es wird am
-Kinoeingang angeschlagen.
-3
-
-Der Betriebsführer obliegt die Kontrolle, dass das Kind, welches der Filmaufführung beiwohnt, das zulässige Alter für diese Vorstellung hat. Im gegenteiligen Falle verbietet er ihm die Teilnahme an der Filmaufführung .
-4
-
-Art. 45
-
-Kosten
-
-Die Kosten für die Projektion der Filme, welche durch die Kommission vor
-der öffentlichen Aufführung angesehen werden, fallen zu Lasten des
-Betriebsführers oder Mieters.
-1
-
-Das Departement kann die Kosten der Kommission dem Betriebsführer
-oder Mieter in Rechnung stellen, wenn aufgrund eines Fehlers von einem
-der beiden keine Entscheidung gefällt werden kann.
-2
-
-3
-
-Das Departement kann einen Kostenvorschuss verlangen.
-
-Art. 46
-
-Sanktionen
-
-Die im JG vorgesehenen Sanktionen, können auf den Betriebsführer oder
-den mobilen Anbieter von Filmaufführungen angewandt werden, wenn sie
-die Vorschriften dieses Reglements verletzen oder ihre Kontrollverpflichtungen vernachlässigt.
-1
-
-Art. 47
-
-Inkrafttreten und Vollzug
-
-Dieses Reglement wird im Amtsblatt veröffentlicht und tritt gleichzeitig mit
-dem Gesetz in Kraft.
-1
-
-2
-
-20
-
-Das Departement ist mit dem Vollzug dieses Reglements beauftragt.
-
-850.402
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-09.05.2001
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-
-Inkrafttreten
-01.06.2001
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-
-Element
-Erlass
-Erlasstitel
-Ingress
-Art. 2 Abs. 1
-Art. 4 Abs. 1, e)
-Titel 1a
-Art. 4a
-Art. 4b
-Art. 4c
-Art. 4d
-Art. 4e
-Art. 4f
-Art. 4g
-Art. 4h
-Art. 4i
-Art. 4j
-Art. 4k
-Art. 4l
-Art. 4m
-Art. 5 Abs. 3
-Art. 6 Abs. 1
-Art. 10 Abs. 1, b)
-Art. 10 Abs. 1, j)
-Art. 10 Abs. 1, k)
-Art. 11 Abs. 1, d)
-Art. 11 Abs. 1, e)
-Art. 11 Abs. 1, j)
-Art. 11 Abs. 1, k)
-Art. 11 Abs. 1, m)
-Art. 11 Abs. 1, n)
-Art. 12
-Art. 12 Abs. 1
-Art. 14
-Art. 14 Abs. 1
-Art. 16 Abs. 1
-Art. 16 Abs. 4
-Art. 16 Abs. 6
-Titel 4
-Titel 4.1
-Art. 17 Abs. 1
-Art. 17 Abs. 1, a)
-Art. 17 Abs. 1, b)
-Art. 17 Abs. 3
-Art. 18 Abs. 1, d)
-Titel 4.2
-Art. 20
-Art. 20 Abs. 1, a)
-Art. 20 Abs. 1, b)
-Art. 20 Abs. 1, c)
-Art. 21
-Art. 22
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-Titel geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-
-Quelle Publikation
-BO/Abl. 20/2001
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-
-21
-
-850.402
-Beschluss
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-21.08.2024
-21.08.2024
-26.08.2026
-
-22
-
-Inkrafttreten
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2024
-01.09.2024
-01.09.2026
-
-Element
-Art. 23
-Titel 4.3
-Art. 24
-Art. 24 Abs. 1
-Art. 25 Abs. 2
-Art. 26
-Art. 26 Abs. 1
-Art. 26a
-Art. 28 Abs. 1
-Titel 4.4
-Art. 29
-Art. 30
-Art. 31
-Art. 32
-Art. 33
-Titel 4a
-Art. 33a
-Art. 33b
-Art. 33c
-Art. 33d
-Art. 4f Abs. 2
-Art. 4f Abs. 3
-Art. 4c Abs. 1
-
-Änderung
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-
-Quelle Publikation
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2024-090
-RO/AGS 2024-090
-RO/AGS 2026-108
-
-850.402
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Erlasstitel
-Ingress
-Art. 2 Abs. 1
-Art. 4 Abs. 1, e)
-Titel 1a
-Art. 4a
-Art. 4b
-Art. 4c
-Art. 4c Abs. 1
-Art. 4d
-Art. 4e
-Art. 4f
-Art. 4f Abs. 2
-Art. 4f Abs. 3
-Art. 4g
-Art. 4h
-Art. 4i
-Art. 4j
-Art. 4k
-Art. 4l
-Art. 4m
-Art. 5 Abs. 3
-Art. 6 Abs. 1
-Art. 10 Abs. 1, b)
-Art. 10 Abs. 1, j)
-Art. 10 Abs. 1, k)
-Art. 11 Abs. 1, d)
-Art. 11 Abs. 1, e)
-Art. 11 Abs. 1, j)
-Art. 11 Abs. 1, k)
-Art. 11 Abs. 1, m)
-Art. 11 Abs. 1, n)
-Art. 12
-Art. 12 Abs. 1
-Art. 14
-Art. 14 Abs. 1
-Art. 16 Abs. 1
-Art. 16 Abs. 4
-Art. 16 Abs. 6
-Titel 4
-Titel 4.1
-Art. 17 Abs. 1
-Art. 17 Abs. 1, a)
-Art. 17 Abs. 1, b)
-Art. 17 Abs. 3
-Art. 18 Abs. 1, d)
-Titel 4.2
-Art. 20
-Art. 20 Abs. 1, a)
-Art. 20 Abs. 1, b)
-
-Beschluss
-09.05.2001
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-26.08.2026
-08.11.2023
-08.11.2023
-08.11.2023
-21.08.2024
-21.08.2024
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-
-Inkrafttreten
-01.06.2001
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2026
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2024
-01.09.2024
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-Titel geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 20/2001
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2026-108
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2024-090
-RO/AGS 2024-090
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-
-23
-
-850.402
-Element
-Art. 20 Abs. 1, c)
-Art. 21
-Art. 22
-Art. 23
-Titel 4.3
-Art. 24
-Art. 24 Abs. 1
-Art. 25 Abs. 2
-Art. 26
-Art. 26 Abs. 1
-Art. 26a
-Art. 28 Abs. 1
-Titel 4.4
-Art. 29
-Art. 30
-Art. 31
-Art. 32
-Art. 33
-Titel 4a
-Art. 33a
-Art. 33b
-Art. 33c
-Art. 33d
-
-24
-
-Beschluss
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-08.11.2023
-
-Inkrafttreten
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-01.09.2023
-
-Änderung
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
-RO/AGS 2023-104
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 09.05.2001 | 01.06.2001 | Erstfassung | BO/Abl. 20/2001 |
+| Erlasstitel | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Ingress | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 2 Abs. 1 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 3 Abs. 1, c) | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
+| Art. 3 Abs. 1, e) | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
+| Art. 4 Abs. 1, c) | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
+| Art. 4 Abs. 1, e) | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Titel 1a | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 4a | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 4b | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 4c | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 4c Abs. 1 | 26.08.2026 | 01.09.2026 | geändert | RO/AGS 2026-108 |
+| Art. 4d | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 4e | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 4f | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 4f Abs. 2 | 21.08.2024 | 01.09.2024 | geändert | RO/AGS 2024-090 |
+| Art. 4f Abs. 3 | 21.08.2024 | 01.09.2024 | aufgehoben | RO/AGS 2024-090 |
+| Art. 4g | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 4h | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 4i | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 4j | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 4k | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 4l | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 4m | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Titel 2 | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 5 Abs. 1 | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 5 Abs. 2 | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 5 Abs. 3 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 5 Abs. 3 | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 5 Abs. 4 | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
+| Art. 6 Abs. 1 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 6 Abs. 1 | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 6 Abs. 2 | 09.12.2026 | 01.11.2026 | eingefügt | RO/AGS 2026-137 |
+| Art. 6 Abs. 3 | 09.12.2026 | 01.11.2026 | eingefügt | RO/AGS 2026-137 |
+| Art. 7 | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
+| Art. 8 Abs. 1 | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, a) | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, b) | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, c) | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, d) | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, e) | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, f) | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, g) | 09.12.2026 | 01.11.2026 | aufgehoben | RO/AGS 2026-137 |
+| Art. 8 Abs. 1, h) | 09.12.2026 | 01.11.2026 | geändert | RO/AGS 2026-137 |
+| Art. 10 Abs. 1, b) | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 10 Abs. 1, j) | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 10 Abs. 1, k) | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 11 Abs. 1, d) | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 11 Abs. 1, e) | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 11 Abs. 1, j) | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Art. 11 Abs. 1, k) | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Art. 11 Abs. 1, m) | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 11 Abs. 1, n) | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 12 | 08.11.2023 | 01.09.2023 | Titel geändert | RO/AGS 2023-104 |
+| Art. 12 Abs. 1 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 14 | 08.11.2023 | 01.09.2023 | Titel geändert | RO/AGS 2023-104 |
+| Art. 14 Abs. 1 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 16 Abs. 1 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 16 Abs. 4 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 16 Abs. 6 | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Titel 4 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Titel 4.1 | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Art. 17 Abs. 1 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 17 Abs. 1, a) | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Art. 17 Abs. 1, b) | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Art. 17 Abs. 3 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 18 Abs. 1, d) | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Titel 4.2 | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Art. 20 | 08.11.2023 | 01.09.2023 | Titel geändert | RO/AGS 2023-104 |
+| Art. 20 Abs. 1, a) | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 20 Abs. 1, b) | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 20 Abs. 1, c) | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 21 | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Art. 22 | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Art. 23 | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Titel 4.3 | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Art. 24 | 08.11.2023 | 01.09.2023 | Titel geändert | RO/AGS 2023-104 |
+| Art. 24 Abs. 1 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 25 Abs. 2 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 26 | 08.11.2023 | 01.09.2023 | Titel geändert | RO/AGS 2023-104 |
+| Art. 26 Abs. 1 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Art. 26a | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 28 Abs. 1 | 08.11.2023 | 01.09.2023 | geändert | RO/AGS 2023-104 |
+| Titel 4.4 | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Art. 29 | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Art. 30 | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Art. 31 | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Art. 32 | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Art. 33 | 08.11.2023 | 01.09.2023 | aufgehoben | RO/AGS 2023-104 |
+| Titel 4a | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 33a | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 33b | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 33c | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
+| Art. 33d | 08.11.2023 | 01.09.2023 | eingefügt | RO/AGS 2023-104 |
