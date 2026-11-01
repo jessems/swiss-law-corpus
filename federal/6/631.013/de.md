@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/253"
 title: "Zollverordnung des BAZG vom 4. April 2007 (ZV-BAZG)"
 short: "ZV-BAZG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-253-20220101-de-xml-7.xml"
+version: "2026-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20261102/de/xml/fedlex-data-admin-ch-eli-cc-2007-253-20261102-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Zollverordnung des BAZG<sup>[^1]</sup>
 
 (ZV-BAZG)
 
-vom 4. April 2007 (Stand am 1. Januar 2022)
+vom 4. April 2007 (Stand am 2. November 2026)
 
 Das Bundesamt für Zoll und Grenzsicherheit (BAZG),
 
@@ -46,7 +46,7 @@ Die Kosten für die Vernichtung von Waren im Zollgebiet trägt die Gesuchsteller
 
 <sup>1</sup> Die summarische Anmeldung muss in Papierform oder elektronisch erfolgen. Ausgenommen davon sind Waren des Reiseverkehrs.
 
-<sup>2</sup> ...[^5]
+<sup>2</sup> …[^5]
 
 ###### Art. 4 Frist zur Zollanmeldung (Art. 25 Abs. 1 ZG)
 
@@ -250,13 +250,13 @@ Beim Selektionsergebnis «gesperrt» muss die anmeldepflichtige Person die Dokum
 
 <sup>2</sup> Die anmeldepflichtige Person muss die berichtigte oder ergänzte Zollanmeldung spätestens am zehnten Arbeitstag nach der Zurückweisung erneut vorlegen. In begründeten Fällen kann die Zollstelle diese Frist verlängern.[^35]
 
-<sup>3<sup>3</sup></sup> Reicht die anmeldepflichtige Person die berichtigte oder ergänzte Zollanmeldung nicht fristgerecht ein, so kann die Zollstelle die Waren von Amtes wegen veranlagen. Bei der Einfuhr wendet sie dabei den höchsten Zollansatz und die höchsten Bemessungsgrundlagen an, die für die betreffenden Waren anwendbar sind.[^36]
+<sup>3</sup> Reicht die anmeldepflichtige Person die berichtigte oder ergänzte Zollanmeldung nicht fristgerecht ein, so kann die Zollstelle die Waren von Amtes wegen veranlagen. Bei der Einfuhr wendet sie dabei den höchsten Zollansatz und die höchsten Bemessungsgrundlagen an, die für die betreffenden Waren anwendbar sind.[^36]
 
 ###### Art. 20a[^37] Eröffnung der Veranlagungsverfügung (Art. 38 ZG; Art. 92 ZV)
 
 <sup>1</sup> Die Veranlagungsverfügung wird auf dem System «e-dec» beziehungsweise dem System «NCTS» aufgeschaltet und gilt ab diesem Zeitpunkt als eröffnet. Sobald die anmeldepflichtige Person die Veranlagungsverfügung herunterlädt, wird dies im betreffenden System festgehalten.
 
-<sup>2</sup> ...[^38]
+<sup>2</sup> …[^38]
 
 <sup>3</sup> Im Anwendungsbereich Ausfuhr des Systems «NCTS/Ausfuhr» wird die Veranlagungsverfügung durch das BAZG in Papierform ausgestellt.
 
@@ -350,7 +350,7 @@ Die Zollanmeldung in Papierform ist zulässig:
   - 18. Geschenksendungen (Art. 1 der Zollverordnung des EFD vom 4. April 2007[^49]), sofern sie keinen Abgaben unterliegen,
   - 19. Waren aus den Freizonen Hochsavoyen und der Landschaft Gex, sofern sie über eine Bewilligung der Zollkreisdirektion Genf verfügen,
   - 20. anderen Waren in geringen Mengen, sofern sie keinen Abgaben unterliegen und nicht für den Handel bestimmt sind;
-- b.[^50] ...
+- b.[^50] …
 - c. bei der Überführung von Waren in das Verfahren der vorübergehenden Verwendung (Art. 58 ZG);
 - d. bei der Überführung von Waren in das Verfahren der aktiven Veredelung nach dem vereinfachten Nichterhebungs- und Rückerstattungsverfahren (Art. 59 ZG; Art. 168 Abs. 3 ZV);
 - e.[^51] bei der Überführung in das Ausfuhrverfahren (Art. 61 ZG) von Waren nach Buchstabe a, mit Ausnahme der Ziffern 7–9, 15, 16 und 19;
@@ -743,7 +743,7 @@ Die Veredelung der nachfolgend aufgeführten Waren wird von den Zollstellen bewi
 [^5]: Aufgehoben durch Ziff. I der V der EZV vom 18. Okt. 2018, mit Wirkung seit 1. Dez. 2018 (AS 2018 4045).
 [^6]: Fassung gemäss Ziff. I der V der EZV vom 20. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4933).
 [^7]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
-[^8]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
+[^8]: Eingefügt durch Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
 [^9]: Eingefügt durch Ziff. I der V der EZV vom 20. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4933).
 [^10]: Urspränglich Art. 6a.
 [^11]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
@@ -809,7 +809,7 @@ Die Veredelung der nachfolgend aufgeführten Waren wird von den Zollstellen bewi
 [^71]: Fassung gemäss Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
 [^72]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
 [^73]: Eingefügt durch Ziff. I der V der EZV vom 18. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4045).
-[^74]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
+[^74]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219). Die Berichtigung vom 2. Nov. 2026 betrifft nur den französischen Text (AS 2026 590).
 [^75]: SR 631.011
 [^76]: Fassung gemäss Ziff. I der V der EZV vom 10. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 219).
 [^77]: Fassung gemäss Ziff. I der V der EZV vom 20. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4933).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/253"
 title: "Ordonnance de l’OFDF du 4 avril 2007 sur les douanes (OD-OFDF)"
 short: "OD-OFDF"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-253-20220101-fr-xml-7.xml"
+version: "2026-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20261102/fr/xml/fedlex-data-admin-ch-eli-cc-2007-253-20261102-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFDF<sup>[^1]</sup><br>sur les douanes
 
 (OD-OFDF)
 
-du 4 avril 2007 (État le 1<sup>er</sup> janvier 2022)
+du 4 avril 2007 (État le 2 novembre 2026)
 
 L’Office fédéral de la douane et de la sécurité des frontières (OFDF),
 
@@ -562,7 +562,7 @@ L’enlèvement de la marchandise peut être autorisé sur le vu:
 
 ###### Art. 38 Délai de déclaration en douane (art. 25, al. 1, et 42, al. 1, let. a et d, LD)
 
-<sup>1</sup> Le destinataire agréé doit déclarer les marchandises conduites, présentées et déclarées sommairement en douane au bureau de douane de contrôle au plus tard le trentième jour ouvrable suivant la présentation en douane.[^76]
+<sup>1</sup> Le destinataire agréé doit déclarer au bureau de douane de contrôle les marchandises conduites, présentées et déclarées sommairement en douane dans un délai de trente jours suivant la présentation en douane.[^76]
 
 <sup>2</sup> Au surplus, l’art. 4, al. 2, est applicable.
 
@@ -811,7 +811,7 @@ Le perfectionnement des marchandises énumérées ci-après est autorisé par le
 [^73]: Nouvelle teneur selon le ch. I de l’O de l’AFD du 18 oct. 2018, en vigueur depuis le 1er déc. 2018 (RO 2018 4045).
 [^74]: Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 219).
 [^75]: Introduite par le ch. I de l’O de l’AFD du 18 oct. 2018, en vigueur depuis le 1er déc. 2018 (RO 2018 4045).
-[^76]: Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 219).
+[^76]: Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 219). Erratum du 2 nov. 2026 (RO 2026 590).
 [^77]: RS 631.011
 [^78]: Nouvelle teneur selon le ch. I de l’O de l’AFD du 10 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 219).
 [^79]: Nouvelle teneur selon le ch. I de l’O de l’AFD du 20 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4933).
