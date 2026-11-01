@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/454"
 title: "ELIXIR-Konsortialvereinbarung vom 26. Juni 2013 über die Einrichtung der European Life-Science Infrastructure for Biological Information"
 lang: "de"
-version: "2014-01-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/454/20140112/de/xml/fedlex-data-admin-ch-eli-cc-2023-454-20140112-de-xml-3.xml"
+version: "2026-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/454/20261102/de/xml/fedlex-data-admin-ch-eli-cc-2023-454-20261102-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ format: "akn"
 
 ELIXIR-Konsortialvereinbarung <br>über die Einrichtung der European Life-Science Infrastructure for Biological Information
 
-Abgeschlossen am 26. Juni 2013<br>Für die Schweiz in Kraft getreten am 12. Januar 2014
+Abgeschlossen am 26. Juni 2013 <br>Für die Schweiz in Kraft getreten am 12. Januar 2014
 
-(Stand am 12. Januar 2014)
+(Stand am 2. November 2026)
 
 *Präambel*
 
@@ -773,7 +773,7 @@ Anhang 2
 | Gesamtaufwand |  |  |  |
 | Jahresergebnis |  |  |  |
 
-## Geltungsbereich am 3. August 2023[^1]
+Geltungsbereich am 2. November 2026
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -781,7 +781,7 @@ Anhang 2
 | Deutschland | 2. August | 2016 | 2. August | 2016 |
 | Dänemark | 20. März | 2014 | 20. März | 2014 |
 | Estland | 13. Dezember | 2013 | 12. Januar | 2014 |
-| Europäische Organisation für Molekularbiologie (EMBO) | 9. September | 2013 | 12. Januar | 2014 |
+| Europäisches Laboratorium <br> für Molekularbiologie (EMBL) | 9. September | 2013 | 12. Januar | 2014 |
 | Finnland | 1. September | 2014 | 1. September | 2014 |
 | Frankreich <sup>a</sup> | – | – | – | – |
 | Griechenland | 28. September | 2021 | 28. September | 2021 |
@@ -789,16 +789,16 @@ Anhang 2
 | Israel | 29. April | 2014 | 29. April | 2014 |
 | Italien | 22. Dezember | 2015 | 22. Dezember | 2015 |
 | Luxemburg | 28. Juni | 2016 | 28. Juni | 2016 |
+| Malta | 16. Juni | 2026 | 16. Juni | 2026 |
 | Niederlande | 26. Januar | 2014 | 26. Januar | 2014 |
 | Norwegen | 20. Dezember | 2013 | 19. Januar | 2014 |
 | Portugal | 26. Juni | 2014 | 26. Juni | 2014 |
 | Schweden | 24. September | 2013 | 12. Januar | 2014 |
 | Schweiz | 29. Oktober | 2013 | 12. Januar | 2014 |
+| Slowakei | 21. November | 2025 | 21. November | 2025 |
 | Slowenien | 28. September | 2015 | 28. September | 2015 |
 | Spanien | 13. Oktober | 2017 | 13. Oktober | 2017 |
 | Tschechische Republik | 21. November | 2013 | 12. Januar | 2014 |
 | Ungarn | 21. Dezember | 2016 | 21. Dezember | 2016 |
 | Vereinigtes Königreich | 5. Juli | 2013 | 12. Januar | 2014 |
-| <sup>a</sup> Provisorisches Mitglied seit Oktober 2015[tab] |  |  |  |  |
-
-[^1]: Eine aktualisierte Fassung des Geltungsbereichs ist auf der Publikationsplattform des Bundesrechts «Fedlex» unter folgender Adresse veröffentlicht www.fedlex.admin.ch/de/treaty
+| <sup>a</sup> Provisorisches Mitglied seit Oktober 2015 |  |  |  |  |
