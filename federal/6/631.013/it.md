@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/253"
 title: "Ordinanza dell’UDSC del 4 aprile 2007 sulle dogane (OD-UDSC)"
 short: "OD-UDSC"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-253-20220101-it-xml-7.xml"
+version: "2026-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20261102/it/xml/fedlex-data-admin-ch-eli-cc-2007-253-20261102-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UDSC<br>sulle dogane
 
 (OD-UDSC)
 
-del 4 aprile 2007 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 4 aprile 2007 (Stato 2 novembre 2026)
 
 L’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^1],
 
@@ -46,7 +46,7 @@ Le spese per la distruzione di merci nel territorio doganale sono assunte dal ri
 
 <sup>1</sup> La dichiarazione sommaria deve essere presentata in forma cartacea o elettronica. Fanno eccezione le merci del traffico turistico.
 
-<sup>2</sup> ...[^5]
+<sup>2</sup> …[^5]
 
 ###### Art. 4 Termine per la dichiarazione doganale (art. 25 cpv. 1 LD)
 
@@ -256,7 +256,7 @@ Se il risultato della selezione è «bloccato», la persona soggetta all’obbli
 
 <sup>1</sup> La decisione d’imposizione è pubblicata nel sistema «e-dec» o «NCTS» e da quel momento è considerata notificata. Il sistema registra immediatamente il momento in cui la persona soggetta all’obbligo di dichiarazione scarica la decisione d’imposizione.
 
-<sup>2</sup> ... [^39]
+<sup>2</sup> …[^39]
 
 <sup>3</sup> Nel sistema «NCTS Esportazione» l’UDSC rilascia la decisione d’imposizione in forma cartacea.
 
@@ -633,7 +633,7 @@ Al più tardi il giorno lavorativo seguente la presentazione in dogana, il depos
 
 Sono considerate merci di gran consumo le merci in quantità pari ad almeno 10 000 chilogrammi di massa netta che, a causa delle loro proprietà fisiche uniformi, sono atte a essere trasbordate e trasportate sfuse.
 
-###### Art. 50 e 51[^80]
+###### Art. 50–51[^80]
 
 ## Capitolo 7: Regime di ammissione temporanea
 
@@ -741,87 +741,87 @@ Gli uffici doganali autorizzano il perfezionamento delle merci menzionate qui ap
 [^1]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
 [^2]: RS 631.0
 [^3]: RS 631.01
-[^4]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^5]: Abrogato dal n. I dell’O dell’AFD del 18 ott. 2018, con effetto dal 1° dic. 2018 (RU 2018 4045).
-[^6]: Nuovo testo giusta il n. I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
-[^7]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^8]: Introdotta dal n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^9]: Introdotto dal n. I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
+[^4]: Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^5]: Abrogato dalla cifra I dell’O dell’AFD del 18 ott. 2018, con effetto dal 1° dic. 2018 (RU 2018 4045).
+[^6]: Nuovo testo giusta la cifra I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
+[^7]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^8]: Introdotta dalla cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^9]: Introdotto dalla cifra I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
 [^10]: Originario 6a.
-[^11]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^11]: Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
 [^12]: Originaria avanti l’art. 7.
-[^13]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^14]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^15]: Nuovo testo giusta il n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
-[^16]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^17]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^18]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^19]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^20]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^21]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^22]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^23]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^24]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^25]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^26]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^27]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^28]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^29]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^30]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^31]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^32]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^33]: Introdotto dal n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^34]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^35]: Introdotto dal n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^36]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 apr. 2008, in vigore dal 1° lug. 2008 (RU 2008 2119).
-[^37]: Nuovo testo giusta il n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
-[^38]: Introdotto dal n. I dell’O dell’AFD del 27 feb. 2009 (RU 2009 1147). Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^39]: Abrogato dal n. I dell’O dell’AFD del 18 ott. 2018, con effetto dal 1° dic. 2018 (RU 2018 4045).
-[^40]: Introdotto dal n. I dell’O dell’AFD del 27 feb. 2009 (RU 2009 1147). Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^41]: Introdotta dal n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^42]: Introdotta dal n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^13]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^14]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^15]: Nuovo testo giusta la cifra I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
+[^16]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^17]: Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^18]: Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^19]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^20]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^21]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^22]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^23]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^24]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^25]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^26]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^27]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^28]: Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^29]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^30]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^31]: Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^32]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^33]: Introdotto dalla cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^34]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^35]: Introdotto dalla cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^36]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 apr. 2008, in vigore dal 1° lug. 2008 (RU 2008 2119).
+[^37]: Nuovo testo giusta la cifra I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
+[^38]: Introdotto dalla cifra I dell’O dell’AFD del 27 feb. 2009 (RU 2009 1147). Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^39]: Abrogato dalla cifra I dell’O dell’AFD del 18 ott. 2018, con effetto dal 1° dic. 2018 (RU 2018 4045).
+[^40]: Introdotto dalla cifra I dell’O dell’AFD del 27 feb. 2009 (RU 2009 1147). Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^41]: Introdotta dalla cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^42]: Introdotta dalla cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
 [^43]: RS 0.631.242.04
 [^44]: RS 0.631.252.512
 [^45]: RS 0.631.244.57
 [^46]: RS 0.631.24
 [^47]: Originaria Sez. 3
-[^48]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^49]: Nuovo testo giusta il n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
+[^48]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^49]: Nuovo testo giusta la cifra I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
 [^50]: RS 631.011
-[^51]: Abrogata dal n. I dell’O dell’AFD del 25 feb. 2015, con effetto dal 1° mag. 2015 (RU 2015 853).
-[^52]: Nuovo testo giusta il n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
-[^53]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^54]: Introdotto dal n. I dell’O dell’AFD del 10 dic. 2012 (RU 2013 219). Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^55]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^56]: Introdotta dal n. I dell’O dell’AFD dell’11 apr. 2008, in vigore dal 1° mag. 2008 (RU 2008 1811).
+[^51]: Abrogata dalla cifra I dell’O dell’AFD del 25 feb. 2015, con effetto dal 1° mag. 2015 (RU 2015 853).
+[^52]: Nuovo testo giusta la cifra I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
+[^53]: Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^54]: Introdotto dalla cifra I dell’O dell’AFD del 10 dic. 2012 (RU 2013 219). Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^55]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^56]: Introdotta dalla cifra I dell’O dell’AFD dell’11 apr. 2008, in vigore dal 1° mag. 2008 (RU 2008 1811).
 [^57]: Originaria Sez. 4.
-[^58]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^59]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^58]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^59]: Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
 [^60]: RS 0.631.24
-[^61]: Introdotta dal n. I dell’O dell’AFD del 16 dic. 2010 (RU 2011 5). Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^62]: Introdotta dal n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
-[^63]: Introdotta dal n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^64]: Introdotta dal n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^61]: Introdotta dalla cifra I dell’O dell’AFD del 16 dic. 2010 (RU 2011 5). Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^62]: Introdotta dalla cifra I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2307).
+[^63]: Introdotta dalla cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^64]: Introdotta dalla cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
 [^65]: Originaria Sez. 5.
 [^66]: Originaria Sez. 6.
-[^67]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^68]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^67]: Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^68]: Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
 [^69]: Originaria Sez. 7.
 [^70]: Originaria Sez. 8.
-[^71]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^72]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^73]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^74]: Introdotta dal n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^75]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^71]: Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^72]: Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^73]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^74]: Introdotta dalla cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^75]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219). La correzione del 2 nov. 2026 concerne soltanto il testo francese (RU 2026 590).
 [^76]: RS 631.011
-[^77]: Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
-[^78]: Nuovo testo giusta il n. I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
-[^79]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^80]: Abrogati dal n. I dell’O dell’AFD del 18 ott. 2018, con effetto dal 1° dic. 2018 (RU 2018 4045).
-[^81]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^82]: Nuovo testo giusta il n. I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
-[^83]: Introdotto dal n. I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
-[^84]: Nuovo testo giusta il n. I dell’O dell’AFD del 16 dic. 2010, in vigore dal 1° gen. 2011 (RU 2011 5).
+[^77]: Nuovo testo giusta la cifra I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 219).
+[^78]: Nuovo testo giusta la cifra I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
+[^79]: Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^80]: Abrogati dalla cifra I dell’O dell’AFD del 18 ott. 2018, con effetto dal 1° dic. 2018 (RU 2018 4045).
+[^81]: Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^82]: Nuovo testo giusta la cifra I dell’O dell’AFD del 18 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4045).
+[^83]: Introdotto dalla cifra I dell’O dell’AFD del 20 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4933).
+[^84]: Nuovo testo giusta la cifra I dell’O dell’AFD del 16 dic. 2010, in vigore dal 1° gen. 2011 (RU 2011 5).
 [^85]: [RU 1987 2668]
 [^86]: Testo, disponibile solo in tedesco e francese, non pubblicato nella RU.
 [^87]: RS 631.016
