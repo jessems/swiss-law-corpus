@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "143.112"
 title: "Vollziehungsverordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige"
 lang: "de"
-version: "2012-08-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/143.112/versions/655/show_as_json"
+version: "2026-11-02"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/143.112/versions/2091/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14464"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Vollziehungsverordnung über die Ausstellung von Ausweisen für Schweizer Staats
 
 (Ausweisverordnung)
 
-Vom 01.12.2009 (Stand 01.08.2012)
+Vom 01.12.2009 (Stand 02.11.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
-gestützt auf Art. 4 Abs. 1, 5 Abs. 1 und 12 Abs. 2 lit. d und e des Bundesgesetzes über Ausweise für Schweizer Staatsangehörige vom 22. Juni 2001 (AwG)[^1] sowie Art. 6 Abs. 1, 9 Abs. 2, 54 Abs. 1 und 61<sup>ter</sup> der Verordnung des Bundesrates über die Ausweise für Schweizer Staatsangehörige vom 20. September 2002 (VAwG)[^2],
+gestützt auf Art. 4 Abs. 1, 5 Abs. 1 und 12 Abs. 2 lit. d und e des Bundesgesetzes über Ausweise für Schweizer Staatsangehörige vom 22. Juni 2001 (AwG)[^1] sowie Art. 6 Abs. 1 und Art. 14d Abs. 1 der Verordnung des Bundesrates über die Ausweise für Schweizer Staatsangehörige vom 20. September 2002 (VAwG)[^2], \*
 
 beschliesst:
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>2</sup> Die Personendaten können der ausstellenden Behörde vor der persönlichen Vorsprache mittels Internet oder Telefon übermittelt werden.
 
-<sup>3</sup> Die antragstellende Person kann eine digitale Fotografie mitbringen. Die ausstellende Behörde prüft die Qualität der Fotografie und entscheidet endgültig, ob diese den Anforderungen genügt.
+<sup>3</sup> … \*
 
 <sup>4</sup> Das weitere Verfahren richtet sich nach den Bestimmungen des Bundesrechts.
 
@@ -55,29 +55,13 @@ beschliesst:
 
 <sup>1</sup> Polizeistelle im Sinne von Art. 12 Abs. 2 lit. d und e AwG ist die Schaffhauser Polizei.
 
-###### § 7 Gebühren für den ordentlichen Pass und die Identitätskarte
-
-<sup>1</sup> Der nach Abzug der Produktionskosten und des Anteils des Bundes verbleibende Ertrag aus der Gebühr für den Ausweis fällt an den Kanton.
-
-<sup>2</sup> Weitere Gebühren verbleiben derjenigen Stelle, die sie erhebt.
-
-###### § 8 Gebühren für provisorische Pässe
-
-<sup>1</sup> Der nach Abzug der Produktionskosten verbleibende Ertrag aus der Gebühr für den Ausweis fällt an den Kanton.
-
-###### § 9 Gebühren für nachträgliche Einträge im Ausweis
-
-<sup>1</sup> Die Gebühr für nachträgliche Einträge in Ausweise fällt an den Kanton.
+###### § 7–9 \* …
 
 ###### § 10 Übrige Gebühren und Auslagen
 
 <sup>1</sup> Gebühren und Auslagen für im Zusammenhang mit Ausweisen stehende Amtshandlungen, die durch die bundesrechtliche Gebührenverordnung nicht abgedeckt werden, werden nach den Bestimmungen des kantonalen Rechts erhoben.
 
-###### § 11 Antrag auf Identitätskarte bei der Wohnsitzgemeinde \*
-
-<sup>1</sup> Die Einwohnerkontrollen der Wohnsitzgemeinden werden ermächtigt, Anträge für Identitätskarten ohne Chip entgegenzunehmen. \*
-
-<sup>2</sup> Wird die Identitätskarte ohne Chip bei der Wohnsitzgemeinde beantragt, fällt der nach Abzug der Produktionskosten und des Anteils des Bundes verbleibende Ertrag aus der Gebühr für den Ausweis zu 60% an die Gemeinde und zu 40% an den Kanton. Die ausstellende Behörde kann monatlich, mindestens aber jährlich mit den Wohnsitzgemeinden abrechnen.
+###### § 11 \* … \*
 
 ###### § 12 Inkrafttreten und bisheriges Recht
 
@@ -96,13 +80,25 @@ Abl. 2009, S. 1809
 | 01.12.2009 | 01.03.2010 | Erlass | Erstfassung | Abl. 2009, S. 1809 |
 | 28.02.2012 | 01.03.2012 | § 11 | Titel geändert | Abl. 2012, S. 319 |
 | 10.07.2012 | 01.08.2012 | § 11 Abs. 1 | geändert | Abl. 2012, S. 994 |
+| 05.05.2026 | 02.11.2026 | Ingress | geändert | 2026-10 |
+| 05.05.2026 | 02.11.2026 | § 2 Abs. 3 | aufgehoben | 2026-10 |
+| 05.05.2026 | 02.11.2026 | § 7 | aufgehoben | 2026-10 |
+| 05.05.2026 | 02.11.2026 | § 8 | aufgehoben | 2026-10 |
+| 05.05.2026 | 02.11.2026 | § 9 | aufgehoben | 2026-10 |
+| 05.05.2026 | 02.11.2026 | § 11 | aufgehoben | 2026-10 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.12.2009 | 01.03.2010 | Erstfassung | Abl. 2009, S. 1809 |
+| Ingress | 05.05.2026 | 02.11.2026 | geändert | 2026-10 |
+| § 2 Abs. 3 | 05.05.2026 | 02.11.2026 | aufgehoben | 2026-10 |
+| § 7 | 05.05.2026 | 02.11.2026 | aufgehoben | 2026-10 |
+| § 8 | 05.05.2026 | 02.11.2026 | aufgehoben | 2026-10 |
+| § 9 | 05.05.2026 | 02.11.2026 | aufgehoben | 2026-10 |
 | § 11 | 28.02.2012 | 01.03.2012 | Titel geändert | Abl. 2012, S. 319 |
+| § 11 | 05.05.2026 | 02.11.2026 | aufgehoben | 2026-10 |
 | § 11 Abs. 1 | 10.07.2012 | 01.08.2012 | geändert | Abl. 2012, S. 994 |
 
 [^1]: SR 143.1.
