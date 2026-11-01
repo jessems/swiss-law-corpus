@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/454"
 title: "Accord de consortium ELIXIR du 26 juin 2013 instituant l’infrastructure européenne des sciences de la vie pour l’information biologique"
 lang: "fr"
-version: "2014-01-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/454/20140112/fr/xml/fedlex-data-admin-ch-eli-cc-2023-454-20140112-fr-xml-3.xml"
+version: "2026-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/454/20261102/fr/xml/fedlex-data-admin-ch-eli-cc-2023-454-20261102-fr-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Accord de consortium ELIXIR <br>instituant l’infrastructure européenne des sc
 
 Conclu le 26 juin 2013<br>Entré en vigueur pour la Suisse le 12 janvier 2014
 
-(État le 12 janvier 2014)
+(État le 2 novembre 2026)
 
 Préambule
 
@@ -673,7 +673,7 @@ Le présent Accord est ouvert à la signature des entités admissibles conformé
 
 Tout nouveau membre d’ELIXIR adhère au présent Accord à la date de la signature de celui-ci.
 
-### 12.3 Durée
+## 12.3 Durée
 
 Sans préjudice des dispositions de l’art. 4, paragraphes 4.3 et 4.4, et de l’art. 12, par. 12.1, le présent Accord demeure pleinement en vigueur jusqu’au 31 décembre 2017 et est par la suite tacitement reconduit.
 
@@ -773,7 +773,7 @@ Annexe 2
 | **Total****des****dépenses** |  |  |  |
 | Excédent/(Déficit) de l’année |  |  |  |
 
-## Champ d’application le 3 août 2023[^1]
+Champ d’application le 2 novembre 2026
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -789,16 +789,16 @@ Annexe 2
 | Irlande | 28 juillet | 2016 | 28 juillet | 2016 |
 | Israël | 29 avril | 2014 | 29 avril | 2014 |
 | Italie | 22 décembre | 2015 | 22 décembre | 2015 |
+| Laboratoire européen de biologie <br> moléculaire (EMBL) | 9 septembre | 2013 | 12 janvier | 2014 |
 | Luxembourg | 28 juin | 2016 | 28 juin | 2016 |
+| Malte | 16 juin | 2026 | 16 juin | 2026 |
 | Norvège | 20 décembre | 2013 | 19 janvier | 2014 |
-| Organisation européenne de biologie moléculaire (OEBM) | 9 septembre | 2013 | 12 janvier | 2014 |
 | Pays-Bas | 26 janvier | 2014 | 26 janvier | 2014 |
 | Portugal | 26 juin | 2014 | 26 juin | 2014 |
 | Royaume-Uni | 5 juillet | 2013 | 12 janvier | 2014 |
 | République tchèque | 21 novembre | 2013 | 12 janvier | 2014 |
+| Slovaquie | 21 novembre | 2025 | 21 novembre | 2025 |
 | Slovénie | 28 septembre | 2015 | 28 septembre | 2015 |
 | Suisse | 29 octobre | 2013 | 12 janvier | 2014 |
 | Suède | 24 septembre | 2013 | 12 janvier | 2014 |
-| <sup>a</sup> Membre provisoire depuis octobre 2015[tab] |  |  |  |  |
-
-[^1]: Une version du champ d’application mise à jour est publiée sur la plateforme de publication du droit fédéral «Fedlex» à l’adresse suivante: www.fedlex.admin.ch/fr/treaty
+| <sup>a</sup> Membre provisoire depuis octobre 2015 |  |  |  |  |
