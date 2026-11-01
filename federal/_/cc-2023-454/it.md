@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/454"
 title: "Accordo di consorzio ELIXIR del 26 giugno 2013 che istituisce l’infrastruttura europea per le informazioni biologiche in materia di scienze della vita"
 lang: "it"
-version: "2014-01-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/454/20140112/it/xml/fedlex-data-admin-ch-eli-cc-2023-454-20140112-it-xml-3.xml"
+version: "2026-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/454/20261102/it/xml/fedlex-data-admin-ch-eli-cc-2023-454-20261102-it-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Accordo di consorzio ELIXIR <br>che istituisce l’infrastruttura europea per le
 
 Concluso il 26 giugno 2013<br>Entrato in vigore per la Svizzera il 12 gennaio 2014
 
-(Stato 12 gennaio 2014)
+(Stato 2 novembre 2026)
 
 Preambolo
 
@@ -360,15 +360,15 @@ Gli osservatori possono assistere alle riunioni del Consiglio direttivo di ELIXI
 
 Il Consiglio direttivo di ELIXIR dispone del potere esclusivo di adottare le decisioni elencate qui di seguito. Ogni decisione deve essere votata durante una riunione del Consiglio direttivo in cui il quorum di cui all’articolo 6.2.6 è raggiunto. Salvo disposizioni contrarie del presente Accordo, qualsiasi decisione può essere presa soltanto con una maggioranza dei due terzi dei membri di ELIXIR presenti e votanti.
 
-Membri e osservatori:
+Membri e osservatori
 
 - a. esaminare e approvare l’adesione di un’entità interessata a diventare membro di ELIXIR e definire le condizioni della sua adesione con voto all’unanimità dei membri di ELIXIR;
 - b. esaminare e approvare gli obblighi delle organizzazioni intergovernative (EMBL escluso) con voto all’unanimità dei membri di ELIXIR;
 - c. decidere sull’esclusione di un membro di ELIXIR inadempiente conformemente all’articolo 4.4.1;
 - d. decidere sulla sospensione dei diritti di uno Stato membro di ELIXIR inadempiente come membro del Consiglio direttivo in caso di ritardo nel versamento dei contributi;
-- e. approvare le candidature allo status di osservatore.
+- e. approvare le candidature allo status di osservatore;
 
-Finanziamento di ELIXIR:
+Finanziamento di ELIXIR
 
 - f. approvare il piano di finanziamento con voto all’unanimità dei membri di ELIXIR;
 - g. approvare ogni anno il budget di ELIXIR alla maggioranza qualificata dei membri di ELIXIR;
@@ -376,13 +376,13 @@ Finanziamento di ELIXIR:
 - i. decidere con voto all’unanimità e astensione del Paese interessato di adeguare i contributi finanziari di uno Stato membro di ELIXIR nel caso di circostanze particolari portate a conoscenza del Consiglio direttivo di ELIXIR come stabilito all’articolo 5.1.5;
 - j. decidere se raccomandare al Consiglio dell’EMBL di accettare doni o contributi speciali, se le norme e i regolamenti finanziari dell’EMBL lo richiedono e come specificato all’articolo 7.6.2;
 - k. approvare il rapporto finanziario annuale riguardante l’impiego del budget di ELIXIR;
-- l. approvare i rapporti dei revisori dei conti in relazione a ELIXIR.
+- l. approvare i rapporti dei revisori dei conti in relazione a ELIXIR;
 
-Strategia scientifica:
+Strategia scientifica
 
-- m. approvare e modificare il Programma di ELIXIR con voto all’unanimità dei membri di ELIXIR.
+- m. approvare e modificare il Programma di ELIXIR con voto all’unanimità dei membri di ELIXIR;
 
-Cooperazione con i nodi di ELIXIR, l’EMBL e altre cooperazioni:
+Cooperazione con i nodi di ELIXIR, l’EMBL e altre cooperazioni
 
 - n. decidere se accettare la candidatura di un istituto di ricerca allo status di nodo di ELIXIR;
 - o. approvare la proposta di conclusione di un accordo di collaborazione con un nodo di ELIXIR;
@@ -399,25 +399,25 @@ Cooperazione con i nodi di ELIXIR, l’EMBL e altre cooperazioni:
 - t. decidere se porre fine alla fornitura da parte dell’EMBL di servizi commissionati o di altri servizi di cui agli articoli 5.4.2 e 5.4.3;
 - u. stabilire una cooperazione con Stati non membri, organismi nazionali di tali Stati e organizzazioni internazionali governative o non governative (come istituti nazionali di ricerca) e definire le condizioni e le modalità di tale cooperazione con voto all’unanimità dei membri di ELIXIR;
 
-Norme e regolamenti:
+Norme e regolamenti
 
 - v. stabilire il regolamento interno;
 - w. fatti salvi il quadro generale delle decisioni del Consiglio dell’EMBL, le sue norme e i suoi regolamenti finanziari e sul personale e le sue politiche interne, il Consiglio direttivo di ELIXIR può adottare e rivedere tali norme, regolamenti e politiche per quanto necessario per le attività di ELIXIR, a condizione che siano compatibili con le norme, i regolamenti e le politiche dell’EMBL summenzionati;
 
-Organi e comitati consultivi:
+Organi e comitati consultivi
 
 - x. istituire organi, comitati e gruppi di lavoro consultivi nonché altre entità sussidiarie o consultive ritenute necessarie per il buon funzionamento di ELIXIR e il raggiungimento dei suoi obiettivi. Gli organi sussidiari adottano il proprio regolamento interno;
 - y. nominare i membri del Comitato consultivo scientifico;
 
-Direttore di ELIXIR:
+Direttore di ELIXIR
 
 - z. nominare e destituire il direttore di ELIXIR;
 
-Varie:
+Varie
 
 - aa. approvare i rapporti;
 
-In generale:
+In generale
 
 - bb. decidere alla maggioranza semplice su ogni questione riguardante ELIXIR o le sue attività sottopostagli dal direttore di ELIXIR o da un membro di ELIXIR e non soggetta ad altre condizioni di maggioranza secondo il presente articolo 6.2.4.
 
@@ -476,7 +476,7 @@ Il direttore di ELIXIR:
 
 ## 6.4 Comitato consultivo scientifico
 
-## 6.4.1 Ruolo e scopo
+### 6.4.1 Ruolo e scopo
 
 Il Comitato consultivo scientifico fornisce al Consiglio direttivo di ELIXIR e al direttore di ELIXIR consulenze scientifiche relative alle attività di ELIXIR.
 
@@ -774,7 +774,7 @@ Allegato 2
 | Totale spese |  |  |  |
 | Eccedenze/(deficit) dell’anno |  |  |  |
 
-## Campo d’applicazione il 3 agosto 2023[^1]
+Campo d’applicazione il 2 novembre 2026
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -788,9 +788,10 @@ Allegato 2
 | Irlanda | 28 luglio | 2016 | 28 luglio | 2016 |
 | Israele | 29 aprile | 2014 | 29 aprile | 2014 |
 | Italia | 22 dicembre | 2015 | 22 dicembre | 2015 |
+| Laboratorio europeo di biologia<br> molecolare (EMBL) | 9 settembre | 2013 | 12 gennaio | 2014 |
 | Lussemburgo | 28 giugno | 2016 | 28 giugno | 2016 |
+| Malta | 16 giugno | 2026 | 16 giugno | 2026 |
 | Norvegia | 20 dicembre | 2013 | 19 gennaio | 2014 |
-| Organizzazione Europea per<br> la Biologia Molecolare (EMBO) | 9 settembre | 2013 | 12 gennaio | 2014 |
 | Paesi Bassi | 26 gennaio | 2014 | 26 gennaio | 2014 |
 | Portogallo | 26 giugno | 2014 | 26 giugno | 2014 |
 | Regno Unito | 5 luglio | 2013 | 12 gennaio | 2014 |
@@ -799,7 +800,6 @@ Allegato 2
 | Spagna | 13 ottobre | 2017 | 13 ottobre | 2017 |
 | Svezia | 24 settembre | 2013 | 12 gennaio | 2014 |
 | Svizzera | 29 ottobre | 2013 | 12 gennaio | 2014 |
+| Slovacchia | 21 novembre | 2025 | 21 novembre | 2025 |
 | Ungheria | 21 dicembre | 2016 | 21 dicembre | 2016 |
-| <sup>a</sup> Membro provvisorio da ottobre 2015[tab] |  |  |  |  |
-
-[^1]: Una versione aggiornata del campo d’applicazione è pubblicata sulla piattaforma di pubblicazione del diritto federale «Fedlex» all’indirizzo seguente: https://www.fedlex.admin.ch/it/treaty.
+| <sup>a</sup> Membro provvisorio da ottobre 2015 |  |  |  |  |
