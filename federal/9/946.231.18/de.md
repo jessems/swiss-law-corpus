@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
-title: "Verordnung vom 25. Mai 2005 über Massnahmen gegenüber Sudan"
+title: "Verordnung vom 25. Mai 2005 über Massnahmen gegenüber dem Sudan"
 lang: "de"
-version: "2026-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20260910/de/xml/fedlex-data-admin-ch-eli-cc-2005-371-20260910-de-xml-1.xml"
+version: "2026-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20261103/de/xml/fedlex-data-admin-ch-eli-cc-2005-371-20261103-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber dem Sudan[^1]
 
-vom 25. Mai 2005 (Stand am 10. September 2026)
+vom 25. Mai 2005 (Stand am 3. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -254,4 +254,4 @@ Anhang 4
 [^33]: Eingefügt durch Ziff. I 9 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 [^34]: Die Liste ist auf Französisch abrufbar unter: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions concernant le Soudan > Matériaux relatifs à la liste de sanctions.
 [^35]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
-[^36]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/413 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^36]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/596 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
