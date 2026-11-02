@@ -4,8 +4,8 @@ sr: "946.231.158.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/470"
 title: "Ordonnance du 24 juin 2020 instituant des mesures à l'encontre du Nicaragua"
 lang: "fr"
-version: "2025-10-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20251021/fr/xml/fedlex-data-admin-ch-eli-cc-2020-470-20251021-fr-xml-1.xml"
+version: "2026-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20261103/fr/xml/fedlex-data-admin-ch-eli-cc-2020-470-20261103-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Nicaragua
 
-du 24 juin 2020 (État le 21 octobre 2025)
+du 24 juin 2020 (État le 3 novembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -167,4 +167,4 @@ Annexe
 [^8]: Introduit par le ch. I 11 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
 [^9]: Introduit par le ch. I 11 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
 [^10]: Nouvelle teneur selon le ch. I 11 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
-[^11]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/626 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^11]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/595 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
