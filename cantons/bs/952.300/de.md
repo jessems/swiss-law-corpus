@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.300"
 title: "Verordnung betreffend die ausnahmsweise Zufahrt in die Innenstadt"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/241000/de"
+version: "2026-11-03"
+source: "https://www.lexfind.ch/tolv/263002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5179"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Strassenverkehr
 
 Verordnung betreffend die ausnahmsweise Zufahrt in die Innenstadt *
 (Zufahrtsverordnung)
-Vom 13. August 2013 (Stand 1. Juli 2023)
+Vom 13. August 2013 (Stand 3. November 2026)
 Der Regierungsrat des Kantons Basel-Stadt,
 in Vollziehung des Bundesgesetzes über den Strassenverkehr vom 19. Dezember 1958 1) und gestützt auf § 2 Abs. 2 und § 14 des Gesetzes über die Inanspruchnahme der Allmend durch die Verwal tung und durch Private vom 24. März 1927 2), *
 beschliesst:
@@ -655,6 +655,26 @@ Inhalt geändert
 
 KB 01.07.2020
 
+20.10.2026
+
+03.11.2026
+
+Anhang 952.300_Anhang 1
+
+Inhalt geändert
+
+KB 24.10.2026
+
+20.10.2026
+
+03.11.2026
+
+Anhang 952.300_Anhang 2 Zufahrt Innenstadt V
+
+Inhalt geändert
+
+KB 24.10.2026
+
 bis
 
 ter
@@ -1030,6 +1050,16 @@ Name und Inhalt geändert
 
 KB 01.07.2020
 
+Anhang 952.300_Anhang 1
+
+20.10.2026
+
+03.11.2026
+
+Inhalt geändert
+
+KB 24.10.2026
+
 Anhang 952.300_Anhang 1 Zufahrt Innenstadt V
 
 19.08.2013
@@ -1050,6 +1080,16 @@ Inhalt geändert
 
 KB 01.07.2020
 
+Anhang 952.300_Anhang 2 Zufahrt Innenstadt V
+
+20.10.2026
+
+03.11.2026
+
+Inhalt geändert
+
+KB 24.10.2026
+
 ter
 
 6
@@ -1062,7 +1102,7 @@ Anhang 11)
 Übersichtsplan "Motorfahrzeugfreie Kernzone"
 (ohne Massstab)
 
-1) Fassung vom 27. Juni 2023, in Kraft seit 1. Juli 2023 (KB 1. 7.2023)
+1) Fassung vom 20.10.2026, in Kraft seit 3. November 2026 (KB 24.10.2026)
 
 1
 
@@ -1111,8 +1151,10 @@ Steinenberg
 
 (nördliche Strassenseite, zwischen Theaterstrasse und Barfüsserplatz)
 
-1) Fassung vom 27. Juni 2023, in Kraft seit 1. Juli 2023 (KB 1. 7.2023)
-2) Offensichtlich nicht für den Fahrverkehr geeignete Strassen (z.B. Martinsgässlein, Kellergässlein etc.) werden nicht aufgeführt.
+1) Fassung vom 20.10.2026, in Kraft seit 3. November 2026 (KB 24.10.2026)
+2)
+
+Offensichtlich nicht für den Fahrverkehr geeignete Strassen (z.B. Martinsgässlein, Kellergässlein etc.) werden nicht aufgeführt.
 
 1
 
@@ -1218,6 +1260,10 @@ Klingental
 (zwischen Kasernenstrasse und Webergasse)
 
 Grossbasel
+Am Birsigbogen
+
+(zwischen Stänzlergasse und Nr. 4)
+
 Archivgässlein
 Barfüssergasse
 Bäumleingasse
@@ -1265,18 +1311,19 @@ Spalenberg
 Stapfelberg
 Stänzlergasse
 
-(zwischen Steinenvorstadt und Birsig-Parkplatz)
+(zwischen Steinenvorstadt und Am Birsigbogen)
 
 Steinenbachgässlein
-Steinenvorstadt
-
-(zwischen Birsig-Parkplatz und Barfüsserplatz)
 
 4
 
+Anhang 2 952.300
+
 Zufahrt in die Innenstadt
 
-Anhang 2 952.300
+Steinenvorstadt
+
+(zwischen Am Birsigbogen und Barfüsserplatz)
 
 Streitgasse
 Theatergässlein
