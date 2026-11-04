@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/172"
 title: "Verordnung vom 16. März 2022 über Massnahmen gegenüber Belarus"
 lang: "de"
-version: "2026-11-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20261104/de/xml/fedlex-data-admin-ch-eli-cc-2022-172-20261104-de-xml.xml"
+version: "2026-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20261105/de/xml/fedlex-data-admin-ch-eli-cc-2022-172-20261105-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Belarus
 
-vom 16. März 2022 (Stand am 4. November 2026)
+vom 16. März 2022 (Stand am 5. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -192,7 +192,7 @@ Das SECO kann Ausnahmen von den Verboten nach den Artikeln 4 Absätze 1 Buchstab
 - b. die zwischenstaatliche Zusammenarbeit bei Raumfahrtprogrammen;
 - c. den Betrieb, die Instandhaltung und die Wiederaufbereitung von Brennelementen, die Sicherheit ziviler nuklearer Kapazitäten sowie die zivile nukleare Zusammenarbeit, insbesondere im Bereich der Forschung und Entwicklung;
 - d. die maritime Sicherheit;
-- e.[^31] zivile, nicht öffentlich zugängliche elektronische Kommunikationsnetze, sofern diese nicht einer Organisation gehören, die von einer staatlichen Stelle kontrolliert wird oder an der eine staatliche Stelle zu über fünfzig Prozent beteiligt ist;
+- e.[^31] zivile elektronische Kommunikationsnetze und Internetdienste, die nicht einer Organisation gehören, die von einer staatlichen Stelle kontrolliert wird oder an der eine staatliche Stelle zu über fünfzig Prozent beteiligt ist;
 - f. die Verwendung durch Organisationen, die sich im Eigentum oder unter der alleinigen oder gemeinsamen Kontrolle einer nach Schweizer Recht oder dem Recht eines Partners gegründeten oder eingetragenen juristischen Person, Organisation oder Einrichtung befinden;
 - g. diplomatische Vertretungen der Schweiz oder ihrer Partner;
 - h.[^32] die Gewährleistung der Cybersicherheit und der Informationssicherheit für juristische Personen, Organisationen und Einrichtungen in Belarus, die sich im Eigentum oder unter der alleinigen oder gemeinsamen Kontrolle einer nach Schweizer Recht oder dem Recht eines Partners gegründeten oder eingetragenen juristischen Person, Organisation oder Einrichtung befinden;
@@ -208,7 +208,7 @@ Das SECO kann Ausnahmen von den Verboten nach den Artikeln 4 Absätze 1 Buchstab
 Es kann Ausnahmen von den Verboten nach Artikel 6 Absätze 1 und 2 bewilligen für:
 
 - a. die Erfüllung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen oder internationaler Organisationen, die nach dem Völkerrecht Immunität geniessen;
-- b. nichtmilitärische Zwecke und nichtmilitärische Endempfänger, sofern Maschinen der Zolltarifnummer 8471 80 betroffen sind und die Maschinen oder die damit verbundene technische Hilfe oder Finanzhilfe für zivile, nicht öffentlich zugängliche elektronische Kommunikationsnetze bestimmt sind.[^38]
+- b.[^38] nichtmilitärische Zwecke und nichtmilitärische Endempfänger, sofern Maschinen der Zolltarifnummer 8471 80 betroffen sind und die Maschinen oder die damit verbundene technische Hilfe oder Finanzhilfe für zivile elektronische Kommunikationsnetze und Internetdienste bestimmt sind.[^39]
 
 <sup>2quater</sup>
 
@@ -221,7 +221,7 @@ Es kann Ausnahmen vom Verbot nach Artikel 6 Absatz 1<sup>bis</sup> bewilligen, f
   - 1. die Einrichtung und den Betrieb ziviler nuklearer Kapazitäten, ihre Instandhaltung, ihre Versorgung mit und die Wiederaufbereitung von Brennelementen und ihre Sicherheit,
   - 2. die Weiterführung der Planung, des Baus und der Abnahmetests für die Indienststellung ziviler Atomanlagen,
   - 3. die Lieferung von Ausgangsstoffen zur Herstellung medizinischer Radioisotope und ähnlicher medizinischer Anwendungen oder kritischer Technologien zur radiologischen Umweltüberwachung,
-  - 4. die zivile nukleare Zusammenarbeit, insbesondere im Bereich Forschung und Entwicklung.[^39]
+  - 4. die zivile nukleare Zusammenarbeit, insbesondere im Bereich Forschung und Entwicklung.[^40]
 
 <sup>3</sup>
 
@@ -229,15 +229,15 @@ Das SECO verweigert die Bewilligung von Ausnahmen nach Absatz 2, wenn Grund zur 
 
 - a. einen militärischen Endempfänger oder eine natürliche Person, ein Unternehmen oder eine Organisation gemäss Anhang 5;
 - b. eine militärische Endverwendung; oder
-- c. die Luft- oder Raumfahrtindustrie.[^40]
+- c. die Luft- oder Raumfahrtindustrie.[^41]
 
-<sup>4</sup> Absatz 3 Buchstaben a und b gilt nicht für Güter, Technologien und Dienstleistungen, die für die dringende Abwendung oder Eindämmung eines Ereignisses, das voraussichtlich schwerwiegende und wesentliche Auswirkungen auf die Gesundheit und Sicherheit von Menschen oder die Umwelt haben wird, oder die Bewältigung von Naturkatastrophen erforderlich sind.[^41]
+<sup>4</sup> Absatz 3 Buchstaben a und b gilt nicht für Güter, Technologien und Dienstleistungen, die für die dringende Abwendung oder Eindämmung eines Ereignisses, das voraussichtlich schwerwiegende und wesentliche Auswirkungen auf die Gesundheit und Sicherheit von Menschen oder die Umwelt haben wird, oder die Bewältigung von Naturkatastrophen erforderlich sind.[^42]
 
-<sup>5</sup> …[^42]
+<sup>5</sup> …[^43]
 
 ###### Art. 8 Bewilligungsverfahren
 
-Das Verfahren für Bewilligungen von Ausnahmen nach Artikel 7 Absatz 2 richtet sich nach den Bestimmungen der GKV[^43], sofern nicht anders vorgesehen.
+Das Verfahren für Bewilligungen von Ausnahmen nach Artikel 7 Absatz 2 richtet sich nach den Bestimmungen der GKV[^44], sofern nicht anders vorgesehen.
 
 ###### Art. 9 Sistierung und Widerruf von Bewilligungen
 
@@ -249,11 +249,11 @@ Bewilligungen von Ausnahmen von den Verboten nach Artikel 7 Absatz 2 werden sist
 
 <sup>2</sup> Die direkte oder indirekte Bereitstellung von technischer Hilfe, Vermittlungsdiensten, Finanzmitteln oder finanzieller Unterstützung, einschliesslich Finanzderivaten, sowie von Versicherungen und Rückversicherungen im Zusammenhang mit den Tätigkeiten nach Absatz 1 ist verboten
 
-###### Art. 10a[^44] Güter für die Luft- und Raumfahrt
+###### Art. 10a[^45] Güter für die Luft- und Raumfahrt
 
 <sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Gütern zur Verwendung in der Luft- oder Raumfahrtindustrie gemäss Anhang 16 nach oder zur Verwendung in Belarus sind verboten.
 
-<sup>1bis</sup> Die Durchfuhr durch Belarus von Gütern nach Anhang 16 ist verboten.[^45]
+<sup>1bis</sup> Die Durchfuhr durch Belarus von Gütern nach Anhang 16 ist verboten.[^46]
 
 <sup>2</sup> Die unmittelbare oder mittelbare Bereitstellung von Versicherungen und Rückversicherungen in Bezug auf Güter gemäss Anhang 16 für natürliche oder juristische Personen oder Organisationen in Belarus oder zur Verwendung in Belarus ist verboten.
 
@@ -263,19 +263,19 @@ Bewilligungen von Ausnahmen von den Verboten nach Artikel 7 Absatz 2 werden sist
 
 <sup>5</sup> Die Bereitstellung von Finanzmitteln oder Finanzhilfen im Zusammenhang mit dem Verkauf, der Lieferung, der Ausfuhr oder der Durchfuhr von Gütern gemäss Anhang 16 oder damit verbundene Dienstleistungen zugunsten von Personen oder Organisationen in Belarus oder zur Verwendung in Belarus ist verboten.
 
-<sup>5bis</sup> Der mittelbare und unmittelbare Verkauf von Rechten des geistigen Eigentums oder Geschäftsgeheimnissen, die Erteilung von Lizenzen für solche Rechte und Geheimnisse, die anderweitige Weitergabe solcher Rechte und Geheimnisse sowie die Gewährung von Rechten auf den Zugang zu oder auf die Weiterverwendung von Materialien oder Informationen, die durch Rechte des geistigen Eigentums geschützt sind oder Geschäftsgeheimnisse darstellen, im Zusammenhang mit Gütern nach Absatz 1 oder mit der Bereitstellung, Herstellung, Wartung oder Verwendung dieser Güter an natürliche oder juristische Personen, Organisationen oder Einrichtungen in Belarus oder zur Verwendung in Belarus sind verboten.[^46]
+<sup>5bis</sup> Der mittelbare und unmittelbare Verkauf von Rechten des geistigen Eigentums oder Geschäftsgeheimnissen, die Erteilung von Lizenzen für solche Rechte und Geheimnisse, die anderweitige Weitergabe solcher Rechte und Geheimnisse sowie die Gewährung von Rechten auf den Zugang zu oder auf die Weiterverwendung von Materialien oder Informationen, die durch Rechte des geistigen Eigentums geschützt sind oder Geschäftsgeheimnisse darstellen, im Zusammenhang mit Gütern nach Absatz 1 oder mit der Bereitstellung, Herstellung, Wartung oder Verwendung dieser Güter an natürliche oder juristische Personen, Organisationen oder Einrichtungen in Belarus oder zur Verwendung in Belarus sind verboten.[^47]
 
 <sup>6</sup> Das SECO kann Ausnahmen von den Verboten nach den Absätzen 1, 4 und 5 bewilligen für Güter der Zolltarifnummern 8517 71 00, 8517 79 00 und 9026, falls diese für medizinische, pharmazeutische oder humanitäre Zwecke erforderlich sind.
 
-<sup>7</sup> Es kann Ausnahmen von den Verboten nach den Absätzen 1, 4 und 5 bewilligen für Güter nach Absatz 1, sofern diese erforderlich sind für die Herstellung von Titangütern, die in der Luftfahrtindustrie benötigt werden und nicht anders beschafft werden können.[^47]
+<sup>7</sup> Es kann Ausnahmen von den Verboten nach den Absätzen 1, 4 und 5 bewilligen für Güter nach Absatz 1, sofern diese erforderlich sind für die Herstellung von Titangütern, die in der Luftfahrtindustrie benötigt werden und nicht anders beschafft werden können.[^48]
 
-<sup>8</sup> Es kann für die Bereitstellung technischer Hilfe im Zusammenhang mit der Verwendung von Gütern nach Absatz 1 Ausnahmen von den Verboten nach Absatz 4 bewilligen, falls dies erforderlich ist, um Kollisionen zwischen Satelliten oder deren unbeabsichtigtes Wiedereintreten in die Atmosphäre zu verhindern.[^48]
+<sup>8</sup> Es kann für die Bereitstellung technischer Hilfe im Zusammenhang mit der Verwendung von Gütern nach Absatz 1 Ausnahmen von den Verboten nach Absatz 4 bewilligen, falls dies erforderlich ist, um Kollisionen zwischen Satelliten oder deren unbeabsichtigtes Wiedereintreten in die Atmosphäre zu verhindern.[^49]
 
-<sup>9</sup> Es kann Ausnahmen von den Verboten nach Absatz 1 bewilligen für Güter nach Absatz 1, sofern diese für die ausschliessliche Nutzung durch die Schweiz bestimmt sind und deren vollständiger Kontrolle unterliegen, damit die Schweiz ihre Unterhaltungsverpflichtungen in Bereichen erfüllen kann, die einem langfristigen Mietvertrag zwischen der Schweiz und Belarus unterliegen.[^49]
+<sup>9</sup> Es kann Ausnahmen von den Verboten nach Absatz 1 bewilligen für Güter nach Absatz 1, sofern diese für die ausschliessliche Nutzung durch die Schweiz bestimmt sind und deren vollständiger Kontrolle unterliegen, damit die Schweiz ihre Unterhaltungsverpflichtungen in Bereichen erfüllen kann, die einem langfristigen Mietvertrag zwischen der Schweiz und Belarus unterliegen.[^50]
 
-<sup>10</sup> Es kann Ausnahmen vom Verbot nach Absatz 1<sup>bis</sup>bewilligen für Güter nach Absatz 1, sofern diese für die Zwecke nach den Absätzen 6, 7 und 8 bestimmt sind.[^50]
+<sup>10</sup> Es kann Ausnahmen vom Verbot nach Absatz 1<sup>bis</sup>bewilligen für Güter nach Absatz 1, sofern diese für die Zwecke nach den Absätzen 6, 7 und 8 bestimmt sind.[^51]
 
-###### Art. 10b[^51] Güter und Technologien der Seeschifffahrt
+###### Art. 10b[^52] Güter und Technologien der Seeschifffahrt
 
 <sup>1</sup> Der Verkauf, die Bereitstellung, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Gütern und Technologien der Seeschifffahrt gemäss Anhang 17 nach oder zur Verwendung in Belarus oder auf einem Schiff unter der Flagge von Belarus sind verboten.
 
@@ -285,7 +285,7 @@ Bewilligungen von Ausnahmen von den Verboten nach Artikel 7 Absatz 2 werden sist
 
 <sup>4</sup> Die Verbote nach den Absätzen 1 und 2 gelten nicht für den Verkauf, die Bereitstellung, die Lieferung, die Ausfuhr, die Durchfuhr und den Transport der Güter und Technologien nach Absatz 1 und die Bereitstellung von damit verbundener technischer Hilfe oder Finanzhilfe für nichtmilitärische Zwecke und für nichtmilitärische Endempfänger, wenn die Güter und Technologien für humanitäre Zwecke, gesundheitliche Notlagen, die dringende Abwendung oder Eindämmung eines Ereignisses, das voraussichtlich schwerwiegende und wesentliche Auswirkungen auf die Gesundheit und Sicherheit von Menschen oder auf die Umwelt haben wird, oder für die Bewältigung von Naturkatastrophen bestimmt sind.
 
-###### Art. 10c[^52] Güter für die Ölraffination und die Verflüssigung von Erdgas
+###### Art. 10c[^53] Güter für die Ölraffination und die Verflüssigung von Erdgas
 
 <sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Gütern für die Ölraffination und die Verflüssigung von Erdgas gemäss Anhang 18 nach oder zur Verwendung in Belarus sind verboten.
 
@@ -297,7 +297,7 @@ Bewilligungen von Ausnahmen von den Verboten nach Artikel 7 Absatz 2 werden sist
 
 <sup>5</sup> In hinreichend begründeten dringenden Fällen kann der Verkauf, die Lieferung, die Ausfuhr oder die Durchfuhr von Gütern nach Anhang 18 ohne vorherige Bewilligung erfolgen, sofern der Exporteur das SECO innerhalb von fünf Arbeitstagen über den Verkauf, die Lieferung, die Ausfuhr oder die Durchfuhr unterrichtet und die einschlägigen Gründe darlegt.
 
-###### Art. 10c<sup>bis</sup>[^53] Software für den Energiesektor
+###### Art. 10c<sup>bis</sup>[^54] Software für den Energiesektor
 
 <sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Bereitstellung von Software für den Energiesektor nach Anhang 7*b* nach oder zur Verwendung in Belarus sind verboten.
 
@@ -307,7 +307,7 @@ Bewilligungen von Ausnahmen von den Verboten nach Artikel 7 Absatz 2 werden sist
 
 <sup>4</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und, wo Finanzdienstleistungen oder die Energieversorgung betroffen sind, des Eidgenössischen Finanzdepartements (EFD) beziehungsweise des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen, falls dies notwendig ist, um bei einer unmittelbar drohenden oder bereits bestehenden schweren Mangellage die Energieversorgung der Schweiz oder eines EWR-Mitgliedstaates sicherzustellen.
 
-###### Art. 10d[^54] Güter zur Stärkung der Industrie
+###### Art. 10d[^55] Güter zur Stärkung der Industrie
 
 <sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Gütern zur Stärkung der Industrie gemäss Anhang 19 nach oder zur Verwendung in Belarus sind verboten.
 
@@ -323,7 +323,7 @@ Bewilligungen von Ausnahmen von den Verboten nach Artikel 7 Absatz 2 werden sist
 
 <sup>7</sup>
 
-Das SECO kann Ausnahmen von den Verboten nach den Absätzen 1–3 bewilligen, falls dies erforderlich ist für:[^55]
+Das SECO kann Ausnahmen von den Verboten nach den Absätzen 1–3 bewilligen, falls dies erforderlich ist für:[^56]
 
 - a. medizinische oder pharmazeutische Zwecke bei einer Endverwendung nichtmilitärischer Art;
 - b. humanitäre Zwecke oder für Evakuierungen;
@@ -332,20 +332,20 @@ Das SECO kann Ausnahmen von den Verboten nach den Absätzen 1–3 bewilligen, fa
 
 <sup>8</sup>
 
-Es kann Ausnahmen von den Verboten nach den Absätzen 1–3 bewilligen für:[^56]
+Es kann Ausnahmen von den Verboten nach den Absätzen 1–3 bewilligen für:[^57]
 
-- a.[^57] …
+- a.[^58] …
 - b. Güter der Zolltarifnummern 3917, 8523 und 8536, falls diese für die Instandhaltung oder Reparatur von Medizinprodukten erforderlich sind;
 - c. Güter der Zolltarifnummern 7411 oder 7412 mit einem inneren Durchmesser von bis zu 50 mm, falls diese von natürlichen Personen im Haushalt verwendet werden;
 - d. Güter der Zolltarifnummer 3917 10, falls diese ausschliesslich für die Herstellung von Lebensmitteln benötigt werden, die für den menschlichen Verzehr bestimmt sind;
-- e.[^58] Güter der Zolltarifnummer 8414 60, falls diese von natürlichen Personen im Haushalt verwendet werden;
-- f.[^59] Güter der Zolltarifnummer 3916 20, falls diese für den Verkauf von PVC-Bodenbelägen an natürliche Personen zur Verwendung im Haushalt erforderlich sind.
+- e.[^59] Güter der Zolltarifnummer 8414 60, falls diese von natürlichen Personen im Haushalt verwendet werden;
+- f.[^60] Güter der Zolltarifnummer 3916 20, falls diese für den Verkauf von PVC-Bodenbelägen an natürliche Personen zur Verwendung im Haushalt erforderlich sind.
 
-<sup>9</sup> Es kann Ausnahmen von den Verboten nach den Absätzen 1 und 3 bewilligen für Güter der Zolltarifnummern 8517 62 und 8523 52 für nichtmilitärische Zwecke und nichtmilitärische Endempfänger, falls diese für zivile, nicht öffentlich zugängliche elektronische Kommunikationsnetze bestimmt sind.[^60]
+<sup>9</sup> Es kann Ausnahmen von den Verboten nach den Absätzen 1 und 3 bewilligen für Güter der Zolltarifnummern 8517 62 und 8523 52 für nichtmilitärische Zwecke und nichtmilitärische Endempfänger, falls diese für zivile elektronische Kommunikationsnetze und Internetdienste bestimmt sind, die nicht einer Organisation gehören, die von einer staatlichen Stelle kontrolliert wird oder an der eine staatliche Stelle zu über fünfzig Prozent beteiligt ist.[^61]
 
-<sup>10</sup> Es verweigert die Bewilligung von Ausnahmen für Güter und Dienstleistungen nach den Absätzen 7 und 8, wenn diese ganz oder teilweise für militärische Zwecke oder für militärische Endempfänger bestimmt sind.[^61]
+<sup>10</sup> Es verweigert die Bewilligung von Ausnahmen für Güter und Dienstleistungen nach den Absätzen 7 und 8, wenn diese ganz oder teilweise für militärische Zwecke oder für militärische Endempfänger bestimmt sind.[^62]
 
-###### Art. 10e[^62] Luxusgüter
+###### Art. 10e[^63] Luxusgüter
 
 <sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Luxusgütern gemäss Anhang 21 nach oder zur Verwendung in Belarus sind verboten.
 
@@ -359,11 +359,11 @@ Das Verbot nach Absatz 1 gilt nicht für Güter, die:
 
 - a. für die amtliche Tätigkeit diplomatischer oder konsularischer Vertretungen der Schweiz oder ihrer Partner in Belarus oder internationaler Organisationen, die nach dem Völkerrecht Immunität geniessen, erforderlich sind;
 - b. für den persönlichen Gebrauch durch Mitarbeitende der in Buchstabe a genannten Vertretungen und Organisationen bestimmt sind;
-- c.[^63] …
+- c.[^64] …
 
 <sup>5</sup> Das SECO kann für die Lieferung oder die Ausfuhr von Kulturgütern nach Belarus Ausnahmen vom Verbot nach Absatz 1 bewilligen, wenn es sich dabei um Leihgaben im Rahmen der offiziellen kulturellen Zusammenarbeit mit Belarus handelt.
 
-###### Art. 10f[^64] Wirtschaftlich bedeutende Güter
+###### Art. 10f[^65] Wirtschaftlich bedeutende Güter
 
 <sup>1</sup> Der Kauf von für Belarus wirtschaftlich bedeutenden Gütern gemäss Anhang 22 aus Belarus oder mit Ursprung in Belarus und die Einfuhr, die Durchfuhr und der Transport dieser Güter in und durch die Schweiz sind verboten.
 
@@ -397,7 +397,7 @@ Das SECO kann Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen:
   - 4. die zivile nukleare Zusammenarbeit, insbesondere im Bereich Forschung und Entwicklung;
 - b. für die Wartung, Reparatur oder Rückgabe fehlerhafter Teile in der Schweiz von Gütern der Zolltarifnummern 8471, 8523, 8536 und 9027, die Bestandteile von Medizinprodukten sind und die sich vor dem Geltungsbeginn der Verbote in Belarus befanden.
 
-###### Art. 10g[^65] Gold sowie Gold enthaltende Erzeugnisse
+###### Art. 10g[^66] Gold sowie Gold enthaltende Erzeugnisse
 
 <sup>1</sup> Der Kauf von Gold gemäss Anhang 23 mit Ursprung in Belarus, das nach dem 31. Oktober 2024 aus Belarus ausgeführt wurde, und die Einfuhr, die Durchfuhr und der Transport solchen Goldes in und durch die Schweiz sind verboten.
 
@@ -413,7 +413,7 @@ Das SECO kann Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen:
 
 <sup>7</sup> Das SECO kann für die Einfuhr oder den Transport von Kulturgütern aus Belarus Ausnahmen von den Verboten nach den Absätzen 1–3 bewilligen, wenn es sich dabei um Leihgaben im Rahmen der offiziellen kulturellen Zusammenarbeit mit Belarus handelt.
 
-###### Art. 10h[^66] Diamanten und Erzeugnisse mit Diamanten
+###### Art. 10h[^67] Diamanten und Erzeugnisse mit Diamanten
 
 <sup>1</sup> Der Kauf von Diamanten und Erzeugnissen mit Diamanten gemäss Anhang 25 aus Belarus oder mit Ursprung in Belarus und die Einfuhr, die Durchfuhr und der Transport dieser Güter in und durch die Schweiz sind verboten.
 
@@ -429,10 +429,10 @@ Das SECO kann Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen:
 
 <sup>1</sup>
 
-Die Einfuhr, der Transport und der Kauf folgender Güter aus Belarus oder mit Ursprung in Belarus sind verboten:[^67]
+Die Einfuhr, der Transport und der Kauf folgender Güter aus Belarus oder mit Ursprung in Belarus sind verboten:[^68]
 
 - a. Erdöl und Erdölprodukte gemäss Anhang 7;
-- a<sup>bis</sup>.[^68] Rohöl gemäss Anhang 7*a*;
+- a<sup>bis</sup>.[^69] Rohöl gemäss Anhang 7*a*;
 - b. Kaliumchloridprodukte gemäss Anhang 8;
 - c. Holzprodukte gemäss Anhang 9;
 - d. Zementprodukte gemäss Anhang 10;
@@ -449,7 +449,7 @@ Das Verbot nach Absatz 1 Buchstabe a gilt nicht für den Kauf von Erdöl und Erd
 - b. für humanitäre Projekte notwendig sind; oder
 - c. zur Ausübung der amtlichen Tätigkeiten von diplomatischen und konsularischen Vertretungen der Schweiz und zur Erfüllung offizieller Missionen des Bundes notwendig sind.
 
-###### Art. 11a[^69] Pflicht zum vertraglichen Verbot der Wiederausfuhr von Gütern
+###### Art. 11a[^70] Pflicht zum vertraglichen Verbot der Wiederausfuhr von Gütern
 
 <sup>1</sup> Bei dem Verkauf, der Lieferung, der Ausfuhr, der Durchfuhr und dem Transport von Gütern nach den Anhängen 16 und 26 sowie von Gütern mit hoher Priorität gemäss Anhang 11*a* nach einem Drittstaat ausserhalb des EWR oder eines Partners müssen die Exporteure die Wiederausfuhr dieser Güter nach oder zur Verwendung in Belarus der Gegenpartei vertraglich verbieten.
 
@@ -479,13 +479,13 @@ Gesperrt sind Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder u
 
 - a. natürlichen Personen, Unternehmen und Organisationen nach Anhang 13;
 - b. natürlichen Personen, Unternehmen und Organisationen, die im Namen oder auf Anweisung der natürlichen Personen, Unternehmen und Organisationen nach Buchstabe a handeln;
-- c. Unternehmen und Organisationen, die sich im Eigentum oder unter Kontrolle der natürlichen Personen, Unternehmen und Organisationen nach Buchstabe a oder b befinden.[^70]
+- c. Unternehmen und Organisationen, die sich im Eigentum oder unter Kontrolle der natürlichen Personen, Unternehmen und Organisationen nach Buchstabe a oder b befinden.[^71]
 
 <sup>2</sup> Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unternehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
 
-<sup>2bis</sup> Absatz 1 gilt nicht, wenn die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourcen erforderlich ist für die Entgegennahme und die Gutschrift von Überweisungen in die Schweiz oder innerhalb der Schweiz, bei denen ein Unternehmen oder eine Organisation nach Absatz 1 als sendende oder zwischengeschaltete Bank an der Überweisung beteiligt ist, sofern die Überweisung zwischen natürlichen Personen, Unternehmen oder Organisationen erfolgt, die nicht unter Absatz 1 fallen.[^71]
+<sup>2bis</sup> Absatz 1 gilt nicht, wenn die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourcen erforderlich ist für die Entgegennahme und die Gutschrift von Überweisungen in die Schweiz oder innerhalb der Schweiz, bei denen ein Unternehmen oder eine Organisation nach Absatz 1 als sendende oder zwischengeschaltete Bank an der Überweisung beteiligt ist, sofern die Überweisung zwischen natürlichen Personen, Unternehmen oder Organisationen erfolgt, die nicht unter Absatz 1 fallen.[^72]
 
-<sup>2ter</sup> Das Verbot nach Absatz 2 gilt nicht, wenn die Überweisung von Geldern oder das Zurverfügungstellen von Geldern oder wirtschaftlichen Ressourcen erforderlich ist zur Durchführung humanitärer Aktivitäten durch öffentliche Stellen oder durch Unternehmen und Organisationen, die für die Durchführung humanitärer Aktivitäten Beiträge des Bundes erhalten.[^72]
+<sup>2ter</sup> Das Verbot nach Absatz 2 gilt nicht, wenn die Überweisung von Geldern oder das Zurverfügungstellen von Geldern oder wirtschaftlichen Ressourcen erforderlich ist zur Durchführung humanitärer Aktivitäten durch öffentliche Stellen oder durch Unternehmen und Organisationen, die für die Durchführung humanitärer Aktivitäten Beiträge des Bundes erhalten.[^73]
 
 <sup>2quater</sup>
 
@@ -493,9 +493,9 @@ Sofern die gutgeschriebenen Beträge ebenfalls gesperrt werden, gilt das Verbot 
 
 - a. Zinsen und sonstigen Erträgen dieser Konten;
 - b. Zahlungen aufgrund von bestehenden Verträgen;
-- c. Zahlungen aufgrund von schiedsgerichtlichen Entscheidungen oder von in der Schweiz, dem EWR oder dem Vereinigten Königreich ergangenen oder darin vollstreckbaren gerichtlichen oder behördlichen Entscheidungen.[^73]
+- c. Zahlungen aufgrund von schiedsgerichtlichen Entscheidungen oder von in der Schweiz, dem EWR oder dem Vereinigten Königreich ergangenen oder darin vollstreckbaren gerichtlichen oder behördlichen Entscheidungen.[^74]
 
-<sup>2quinquies</sup> Gelder, die von Dritten an natürliche Personen, Unternehmen oder Organisationen nach Absatz 1 überwiesen werden, dürfen gesperrten Konten gutgeschrieben werden, sofern die auf diesen Konten gutgeschriebenen Beträge ebenfalls gesperrt werden.[^74]
+<sup>2quinquies</sup> Gelder, die von Dritten an natürliche Personen, Unternehmen oder Organisationen nach Absatz 1 überwiesen werden, dürfen gesperrten Konten gutgeschrieben werden, sofern die auf diesen Konten gutgeschriebenen Beträge ebenfalls gesperrt werden.[^75]
 
 <sup>3</sup>
 
@@ -505,7 +505,7 @@ Das SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermög
 - b.
   Erfüllung von Forderungen, die Gegenstand sind:
   - 1. einer bestehenden Entscheidung eines Schiedsgerichts, oder
-  - 2. einer Entscheidung einer Verwaltungsstelle oder eines Gerichts, welche in der Schweiz, einem EWR-Mitgliedstaat[^75] oder dem Vereinigten Königreich ergangen oder vollstreckbar ist.[^76]
+  - 2. einer Entscheidung einer Verwaltungsstelle oder eines Gerichts, welche in der Schweiz, einem EWR-Mitgliedstaat[^76] oder dem Vereinigten Königreich ergangen oder vollstreckbar ist.[^77]
 
 <sup>4</sup>
 
@@ -521,18 +521,18 @@ Es kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourc
   - 1. eine Lösung der Krise in Belarus zu erreichen, oder
   - 2. die mit den Zwangsmassnahmen verfolgten politischen Ziele zu unterstützen;
 - g. für Notlandungen, Notstarts oder Notüberflüge von Luftfahrzeugen eines Luftfahrtunternehmens aus der Schweiz oder der EU;
-- h für Angelegenheiten, welche die Flugsicherheit betreffen.[^77]
+- h für Angelegenheiten, welche die Flugsicherheit betreffen.[^78]
 
-<sup>4bis</sup> Es bewilligt Ausnahmen nach den Absätzen 3 und 4 nach Rücksprache mit den zuständigen Stellen des EDA und des EFD.[^78]
+<sup>4bis</sup> Es bewilligt Ausnahmen nach den Absätzen 3 und 4 nach Rücksprache mit den zuständigen Stellen des EDA und des EFD.[^79]
 
 <sup>5</sup>
 
 Es kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourcen, die sich im Eigentum oder unter der Kontrolle von natürlichen Personen, Unternehmen und Organisationen nach Anhang 13 befinden, oder die Erbringung von Dienstleistungen für solche natürliche Personen, Unternehmen oder Organisationen bewilligen, wenn es festgestellt hat, dass dies unbedingt erforderlich ist für die Errichtung, Zertifizierung oder Bewertung eines Systems, mit dem:
 
 - a. die Kontrolle aufgehoben wird, die von einer natürlichen Person, einem Unternehmen oder einer Organisation gemäss Anhang 13 ausgeübt wird über die Vermögenswerte einer nach Schweizer Recht oder dem Recht eines EWR‑Mitgliedstaates gegründeten oder eingetragenen Organisation oder eines Unternehmens, die oder das nicht in Anhang 13 aufgeführt ist und sich im Eigentum einer der Erstgenannten befindet oder von ihr kontrolliert wird; und
-- b. sichergestellt wird, dass der natürlichen Person, dem Unternehmen oder der Organisation nach Buchstabe a keine weiteren Gelder oder wirtschaftlichen Ressourcen zugutekommen.[^79]
+- b. sichergestellt wird, dass der natürlichen Person, dem Unternehmen oder der Organisation nach Buchstabe a keine weiteren Gelder oder wirtschaftlichen Ressourcen zugutekommen.[^80]
 
-###### Art. 13[^80] Meldepflichten betreffend die Sperrung von Geldern und wirtschaftlichen Ressourcen
+###### Art. 13[^81] Meldepflichten betreffend die Sperrung von Geldern und wirtschaftlichen Ressourcen
 
 <sup>1</sup> Personen und Organisationen, die Gelder halten oder verwalten oder von Geldern oder wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 12 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 
@@ -549,7 +549,7 @@ Es kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourc
 Die Bereitstellung von Versicherungen oder Rückversicherungen für folgende Personen, Institutionen und Organisationen ist verboten:
 
 - a. Belarus, seine Regierung oder seine öffentlichen Stellen, Unternehmen oder Agenturen;
-- b. natürliche oder juristische Personen oder Organisationen, wenn sie im Namen oder auf Anweisung einer unter Buchstabe a genannten juristischen Person oder Organisation handeln.[^81]
+- b. natürliche oder juristische Personen oder Organisationen, wenn sie im Namen oder auf Anweisung einer unter Buchstabe a genannten juristischen Person oder Organisation handeln.[^82]
 
 <sup>2</sup>
 
@@ -567,10 +567,10 @@ Die Verbote nach Absatz 1 gelten nicht für:
 Das Verbot nach Absatz 1 gilt nicht für:
 
 - a. verbindliche Verpflichtungen betreffend die Bereitstellung von Finanzmitteln oder Finanzhilfen, die vor dem 17. März 2022 eingegangen wurden;
-- b.[^82] …
+- b.[^83] …
 - c. die Bereitstellung öffentlicher Finanzmittel oder Finanzhilfen für den Handel mit Lebensmitteln sowie für landwirtschaftliche, medizinische oder humanitäre Zwecke.
 
-<sup>3</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen vom Verbot nach Absatz 1 bewilligen für die Bereitstellung öffentlicher Finanzmittel oder Finanzhilfen von jeweils bis zu 10 Millionen Franken für Projekte, die in der Schweiz niedergelassenen kleinen und mittleren Unternehmen zugutekommen.[^83]
+<sup>3</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen vom Verbot nach Absatz 1 bewilligen für die Bereitstellung öffentlicher Finanzmittel oder Finanzhilfen von jeweils bis zu 10 Millionen Franken für Projekte, die in der Schweiz niedergelassenen kleinen und mittleren Unternehmen zugutekommen.[^84]
 
 ###### Art. 16 Ausgabe von und Handel mit Finanzinstrumenten
 
@@ -585,22 +585,22 @@ Die Ausgabe von Finanzinstrumenten mit einer Laufzeit von mehr als 90 Tagen sowi
 
 <sup>2</sup> Der Handel mit Finanzinstrumenten mit einer Laufzeit von mehr als 90 Tagen, die von Banken, Unternehmen oder Organisationen nach Absatz 1 Buchstaben a–d nach dem 29. Juni 2021 ausgegeben wurden, ist verboten.
 
-<sup>3</sup> Es ist verboten, an Handelsplätzen Effekten von in Belarus niedergelassenen Banken, Unternehmen oder Organisationen, die sich zu über 50 Prozent in öffentlicher Inhaberschaft befinden, zu notieren und Dienstleistungen dafür zu erbringen.[^84]
+<sup>3</sup> Es ist verboten, an Handelsplätzen Effekten von in Belarus niedergelassenen Banken, Unternehmen oder Organisationen, die sich zu über 50 Prozent in öffentlicher Inhaberschaft befinden, zu notieren und Dienstleistungen dafür zu erbringen.[^85]
 
-###### Art. 17 Verbot der Gewährung von Darlehen und Krediten[^85]
+###### Art. 17 Verbot der Gewährung von Darlehen und Krediten[^86]
 
-<sup>1</sup> Die direkte oder indirekte Gewährung von Darlehen und Krediten mit einer Laufzeit von mehr als 90 Tagen an Empfänger nach Artikel 16 Absatz 1 Buchstaben a–d sowie die Beteiligung an entsprechenden Vereinbarungen sind verboten.[^86]
+<sup>1</sup> Die direkte oder indirekte Gewährung von Darlehen und Krediten mit einer Laufzeit von mehr als 90 Tagen an Empfänger nach Artikel 16 Absatz 1 Buchstaben a–d sowie die Beteiligung an entsprechenden Vereinbarungen sind verboten.[^87]
 
-<sup>2</sup> Das Verbot nach Absatz 1 gilt nicht für die Gewährung von Darlehen und Krediten zur Finanzierung des durch diese Verordnung nicht betroffenen Handels zwischen der Schweiz oder der EU und Drittstaaten.[^87]
+<sup>2</sup> Das Verbot nach Absatz 1 gilt nicht für die Gewährung von Darlehen und Krediten zur Finanzierung des durch diese Verordnung nicht betroffenen Handels zwischen der Schweiz oder der EU und Drittstaaten.[^88]
 
 <sup>3</sup>
 
-Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen von den Verboten nach Absatz 1 bewilligen für die Vergabe von Darlehen und Krediten, die:[^88]
+Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen von den Verboten nach Absatz 1 bewilligen für die Vergabe von Darlehen und Krediten, die:[^89]
 
 - a. dem Zweck dienen, Hilfe für die Zivilbevölkerung in Belarus bereitzustellen, einschliesslich humanitärer Hilfe, der Unterstützung von Umweltprojekten und der Gewährleistung der nuklearen Sicherheit;
 - b. erforderlich sind, um die gesetzlich vorgeschriebene Liquidität von Finanzunternehmen in Belarus sicherzustellen, die sich mehrheitlich im Eigentum von Finanzinstituten mit Sitz in der Schweiz oder der EU befinden.
 
-###### Art. 18 Verbot der Entgegennahme von Einlagen und der Erbringung von Krypto-Dienstleistungen[^89]
+###### Art. 18 Verbot der Entgegennahme von Einlagen und der Erbringung von Krypto-Dienstleistungen[^90]
 
 <sup>1</sup>
 
@@ -609,7 +609,7 @@ Personen und Einrichtungen, die gewerbsmässig Einlagen entgegennehmen und Kredi
 - a. belarussischen Staatsangehörigen;
 - b. in Belarus ansässigen natürlichen Personen;
 - c. in Belarus niedergelassenen Banken, Unternehmen und Organisationen;
-- d. ausserhalb der Schweiz oder des EWR niedergelassenen Banken, Unternehmen oder Organisationen, deren Anteile zu über 50 Prozent unmittelbar oder mittelbar von belarussischen Staatsangehörigen oder in Belarus ansässigen natürlichen Personen gehalten werden.[^90]
+- d. ausserhalb der Schweiz oder des EWR niedergelassenen Banken, Unternehmen oder Organisationen, deren Anteile zu über 50 Prozent unmittelbar oder mittelbar von belarussischen Staatsangehörigen oder in Belarus ansässigen natürlichen Personen gehalten werden.[^91]
 
 <sup>1bis</sup>
 
@@ -617,19 +617,19 @@ Die unmittelbare oder mittelbare gewerbsmässige Erbringung der folgenden Dienst
 
 - a. Krypto-Dienstleistungen;
 - b. Ausgabe von Zahlungsinstrumenten, Annahme und Abrechnung von Zahlungsvorgängen oder Zahlungsauslösung;
-- c. Ausgabe von E-Geld.[^91]
+- c. Ausgabe von E-Geld.[^92]
 
 <sup>1ter</sup>
 
 Es ist verboten, belarussischen Staatsangehörigen oder in Belarus ansässigen natürlichen Personen Folgendes zu ermöglichen:
 
-- a. Erwerb von direktem oder indirektem Eigentum an nach dem Recht der Schweiz oder eines EWR-Mitgliedstaates gegründeten oder eingetragenen juristischen Personen, Unternehmen oder Organisationen, die Dienstleistungen im Zusammenhang mit Krypto-Wallets, Krypto-Konten oder Krypto-Verwahrung erbringen;
+- a.[^93] den Erwerb von direktem oder indirektem Eigentum an nach dem Recht der Schweiz oder eines EWR-Mitgliedstaates gegründeten oder eingetragenen juristischen Personen, Unternehmen oder Organisationen, die Krypto-Dienstleistungen erbringen;
 - b. die direkte oder indirekte Kontrolle über juristische Personen, Unternehmen oder Organisationen nach Buchstabe a;
-- c. das Ausüben einer Funktion in Leitungsgremien von juristischen Personen, Unternehmen oder Organisationen nach Buchstabe a.[^92]
+- c. das Ausüben einer Funktion in Leitungsgremien von juristischen Personen, Unternehmen oder Organisationen nach Buchstabe a.[^94]
 
-<sup>2</sup> Die Verbote nach den Absätzen 1–1<sup>ter</sup> gelten nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaates oder des Vereinigten Königreichs und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz, eines EWR-Mitgliedstaates oder des Vereinigten Königreichs verfügen.[^93]
+<sup>2</sup> Die Verbote nach den Absätzen 1–1<sup>ter</sup> gelten nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaates oder des Vereinigten Königreichs und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz, eines EWR-Mitgliedstaates oder des Vereinigten Königreichs verfügen.[^95]
 
-<sup>2bis</sup> Die Verbote nach Absatz 1<sup>bis</sup> Buchstaben b und c gelten nicht für die Bereitstellung personalisierter Sicherheitsmerkmale, die erforderlich sind für den Zugang zu einem Konto bei einem Finanzinstitut oder E-Geld-Institut in der Schweiz, einem EWR-Mitgliedstaat oder einem Partner.[^94]
+<sup>2bis</sup> Die Verbote nach Absatz 1<sup>bis</sup> Buchstaben b und c gelten nicht für die Bereitstellung personalisierter Sicherheitsmerkmale, die erforderlich sind für den Zugang zu einem Konto bei einem Finanzinstitut oder E-Geld-Institut in der Schweiz, einem EWR-Mitgliedstaat oder einem Partner.[^96]
 
 <sup>3</sup>
 
@@ -641,15 +641,15 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
 - d. die Bezahlung von Gebühren oder Kosten für die routinemässige Verwahrung oder Verwaltung eingefrorener Gelder oder wirtschaftlicher Ressourcen;
 - e. die Erfüllung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen oder internationaler Organisationen;
 - f. die Wahrung schweizerischer Interessen;
-- g. den nicht verbotenen grenzüberschreitenden Handel mit Gütern und Dienstleistungen zwischen der Schweiz und Belarus, der Schweiz und dem EWR oder dem EWR und Belarus.[^95]
+- g. den nicht verbotenen grenzüberschreitenden Handel mit Gütern und Dienstleistungen zwischen der Schweiz und Belarus, der Schweiz und dem EWR oder dem EWR und Belarus.[^97]
 
-<sup>4</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen von den Verboten nach Absatz 1<sup>bis</sup> Buchstaben b und c bewilligen für Dienstleistungen, die zur ausschliesslichen Nutzung durch juristische Personen, Unternehmen oder Organisationen in Belarus bestimmt sind, die sich im Eigentum oder unter der alleinigen oder gemeinsamen Kontrolle von juristischen Personen, Unternehmen oder Organisationen befinden, die nach Schweizer Recht, dem Recht eines EWR-Mitgliedstaates oder dem Recht eines Partners gegründet oder eingetragen sind.[^96]
+<sup>4</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen von den Verboten nach Absatz 1<sup>bis</sup> Buchstaben b und c bewilligen für Dienstleistungen, die zur ausschliesslichen Nutzung durch juristische Personen, Unternehmen oder Organisationen in Belarus bestimmt sind, die sich im Eigentum oder unter der alleinigen oder gemeinsamen Kontrolle von juristischen Personen, Unternehmen oder Organisationen befinden, die nach Schweizer Recht, dem Recht eines EWR-Mitgliedstaates oder dem Recht eines Partners gegründet oder eingetragen sind.[^98]
 
-###### Art. 18a[^97] Verbot von Transaktionen mit gewissen Kryptowerten oder digitalen Zentralbankwährungen
+###### Art. 18a[^99] Verbot von Transaktionen mit gewissen Kryptowerten oder digitalen Zentralbankwährungen
 
 Die unmittelbare oder mittelbare Beteiligung an Transaktionen im Zusammenhang mit Kryptowerten oder digitalen Zentralbankwährungen nach Anhang 14*a* oder die Unterstützung bei der Entwicklung solcher Kryptowerte oder digitalen Zentralbankwährungen sind verboten.
 
-###### Art. 18b[^98] Verbot von Transaktionen im Zusammenhang mit Krypto‑Dienstleistungen
+###### Art. 18b[^100] Verbot von Transaktionen im Zusammenhang mit Krypto‑Dienstleistungen
 
 <sup>1</sup> Juristischen Personen, einschliesslich Finanzinstituten, ist es verboten, unmittelbar oder mittelbar Transaktionen zu tätigen mit in Belarus niedergelassenen juristischen Personen, Organisationen oder Einrichtungen, die Krypto-Dienstleistungen erbringen oder mit dort niedergelassenen Plattformen, die den Austausch oder Transfer von Kryptowerten ermöglichen.
 
@@ -659,7 +659,7 @@ Die unmittelbare oder mittelbare Beteiligung an Transaktionen im Zusammenhang mi
 
 ###### Art. 19 Meldepflicht für bestehende Einlagen
 
-<sup>1</sup> Banken oder nach Artikel 1*b* des Bankengesetzes vom 8. November 1934[^99] bewilligte Personen sind verpflichtet, dem SECO bis zum 3. Juni 2022 eine Liste der 100 000 Franken übersteigenden Einlagen von belarussischen Staatsangehörigen, in Belarus ansässigen natürlichen Personen und in Belarus niedergelassenen Banken, Unternehmen oder Organisationen zu übermitteln.
+<sup>1</sup> Banken oder nach Artikel 1*b* des Bankengesetzes vom 8. November 1934[^101] bewilligte Personen sind verpflichtet, dem SECO bis zum 3. Juni 2022 eine Liste der 100 000 Franken übersteigenden Einlagen von belarussischen Staatsangehörigen, in Belarus ansässigen natürlichen Personen und in Belarus niedergelassenen Banken, Unternehmen oder Organisationen zu übermitteln.
 
 <sup>2</sup> Sie legen alle zwölf Monate aktuelle Informationen über die Höhe dieser Einlagen vor.
 
@@ -667,13 +667,13 @@ Die unmittelbare oder mittelbare Beteiligung an Transaktionen im Zusammenhang mi
 
 <sup>1</sup> Zentralverwahrern ist es verboten, ihre Dienstleistungen für Effekten zu erbringen, die nach dem 12. April 2022 an belarussische Staatsangehörige, in Belarus ansässige natürliche Personen oder in Belarus niedergelassene Banken, Unternehmen oder Organisationen ausgegeben werden.
 
-<sup>2</sup> Das Verbot nach Absatz 1 gilt nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaates oder des Vereinigten Königreichs und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz, eines EWR-Mitgliedstaates oder des Vereinigten Königreichs verfügen.[^100]
+<sup>2</sup> Das Verbot nach Absatz 1 gilt nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaates oder des Vereinigten Königreichs und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz, eines EWR-Mitgliedstaates oder des Vereinigten Königreichs verfügen.[^102]
 
 ###### Art. 21 Verkauf von Effekten
 
-<sup>1</sup> Der Verkauf von auf Schweizerfranken oder auf eine amtliche Währung eines Mitgliedsstaates der Europäischen Union lautenden Effekten, die nach dem 12. April 2022 ausgegeben wurden, oder von Anteilen an kollektiven Kapitalanlagen, die in diesen Effekten investiert sind, an belarussische Staatsangehörige, in Belarus ansässige natürliche Personen oder in Belarus niedergelassene Banken, Unternehmen oder Organisationen ist verboten.[^101]
+<sup>1</sup> Der Verkauf von auf Schweizerfranken oder auf eine amtliche Währung eines Mitgliedsstaates der Europäischen Union lautenden Effekten, die nach dem 12. April 2022 ausgegeben wurden, oder von Anteilen an kollektiven Kapitalanlagen, die in diesen Effekten investiert sind, an belarussische Staatsangehörige, in Belarus ansässige natürliche Personen oder in Belarus niedergelassene Banken, Unternehmen oder Organisationen ist verboten.[^103]
 
-<sup>2</sup> Das Verbot nach Absatz 1 gilt nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaates oder des Vereinigten Königreiches und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz, eines EWR-Mitgliedstaates oder des Vereinigten Königreichs verfügen.[^102]
+<sup>2</sup> Das Verbot nach Absatz 1 gilt nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaates oder des Vereinigten Königreiches und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz, eines EWR-Mitgliedstaates oder des Vereinigten Königreichs verfügen.[^104]
 
 ###### Art. 22 Transaktionen mit der Nationalbank der Republik Belarus
 
@@ -681,7 +681,7 @@ Die unmittelbare oder mittelbare Beteiligung an Transaktionen im Zusammenhang mi
 
 <sup>2</sup> Das SECO kann nach Rücksprache mit dem EDA und dem EFD Ausnahmen vom Verbot nach Absatz 1 bewilligen, soweit dies zur Gewährleistung der Finanzstabilität der Schweiz unbedingt erforderlich ist.
 
-###### Art. 23[^103] Verbot von Transaktionen mit bestimmten Banken
+###### Art. 23[^105] Verbot von Transaktionen mit bestimmten Banken
 
 <sup>1</sup>
 
@@ -694,20 +694,20 @@ Es ist verboten, unmittelbar oder mittelbar Transaktionen zu tätigen mit:
 
 Das Verbot nach Absatz 1 gilt nicht für Transaktionen, die:
 
-- a.[^104]
+- a.[^106]
   erforderlich sind für:
   - 1. die amtliche Tätigkeit diplomatischer oder konsularischer Vertretungen der Schweiz oder ihrer Partner oder internationaler Organisationen, die nach dem Völkerrecht Immunität geniessen, in Belarus,
   - 2. den Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr oder den Transport von pharmazeutischen Erzeugnissen, Medizinprodukten sowie landwirtschaftlichen Erzeugnissen und Lebensmitteln, einschliesslich Weizen und Düngemitteln, sofern dies nach dieser Verordnung gestattet ist,
   - 3. die Gewährleistung des Zugangs zu Gerichts-, Verwaltungs- oder Schiedsverfahren in der Schweiz oder in einem EWR-Mitgliedstaat oder die Anerkennung oder Vollstreckung eines Gerichtsurteils oder eines Schiedsspruchs aus der Schweiz oder einem EWR-Mitgliedstaat,
   - 4. humanitäre Zwecke oder Evakuierungen,
-  - 5.[^105] die Entgegennahme von Zahlungen, die von den juristischen Personen, Unternehmen oder Organisationen nach Anhang 15 aufgrund von vor dem 19. September 2026 erfüllten Verträgen und Verpflichtungen geschuldet werden,
-  - 6.[^106] die Bezahlung angemessener Honorare oder die Rückerstattung von Ausgaben im Zusammenhang mit der Erbringung juristischer Dienstleistungen,
-  - 7.[^107] den Bedarf staatlich finanzierter Organisationen für die Kulturpolitik der Schweiz in Belarus;
+  - 5.[^107] die Entgegennahme von Zahlungen, die von den juristischen Personen, Unternehmen oder Organisationen nach Anhang 15 aufgrund von vor dem 19. September 2026 erfüllten Verträgen und Verpflichtungen geschuldet werden,
+  - 6.[^108] die Bezahlung angemessener Honorare oder die Rückerstattung von Ausgaben im Zusammenhang mit der Erbringung juristischer Dienstleistungen,
+  - 7.[^109] den Bedarf staatlich finanzierter Organisationen für die Kulturpolitik der Schweiz in Belarus;
 - b. von Schweizer Staatsangehörigen oder Staatsangehörigen eines EWR-Mitgliedstaates, die in Belarus ansässig sind und dies bereits vor dem 24. Februar 2022 waren, getätigt werden.
 
 ###### Art. 24 Banknoten
 
-<sup>1</sup> Der Verkauf, die Lieferung, die Verbringung und die Ausfuhr von auf Schweizerfranken oder eine amtliche Währung eines Mitgliedsstaates der Europäischen Union lautenden Banknoten an Belarus oder an natürliche oder juristische Personen, Organisationen oder Unternehmen in Belarus, einschliesslich der Regierung und der Nationalbank der Republik Belarus, oder zur Verwendung in Belarus sind verboten.[^108]
+<sup>1</sup> Der Verkauf, die Lieferung, die Verbringung und die Ausfuhr von auf Schweizerfranken oder eine amtliche Währung eines Mitgliedsstaates der Europäischen Union lautenden Banknoten an Belarus oder an natürliche oder juristische Personen, Organisationen oder Unternehmen in Belarus, einschliesslich der Regierung und der Nationalbank der Republik Belarus, oder zur Verwendung in Belarus sind verboten.[^110]
 
 <sup>2</sup>
 
@@ -715,9 +715,9 @@ Das Verbot nach Absatz 1 gilt nicht für den Verkauf, die Lieferung, die Ausfuhr
 
 - a. die persönliche Verwendung durch Personen, die nach Belarus reisen;
 - b. die Erfüllung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen oder internationaler Organisationen in Belarus; oder
-- c. Tätigkeiten der Zivilgesellschaft und der Medien, mit denen Demokratie, Menschenrechte oder Rechtsstaatlichkeit in Belarus unmittelbar gefördert werden und die öffentliche Mittel der Schweiz, eines EWR-Mitgliedstaates oder eines Partners erhalten.[^109]
+- c. Tätigkeiten der Zivilgesellschaft und der Medien, mit denen Demokratie, Menschenrechte oder Rechtsstaatlichkeit in Belarus unmittelbar gefördert werden und die öffentliche Mittel der Schweiz, eines EWR-Mitgliedstaates oder eines Partners erhalten.[^111]
 
-###### Art. 24a[^110] Verbote im Zusammenhang mit Unternehmen im Energiesektor in Belarus
+###### Art. 24a[^112] Verbote im Zusammenhang mit Unternehmen im Energiesektor in Belarus
 
 <sup>1</sup>
 
@@ -735,7 +735,7 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA, des Eidgen
 - a. erforderlich sind, um bei einer unmittelbar drohenden oder bereits bestehenden schweren Mangellage die Energieversorgung der Schweiz oder eines EWR-Mitgliedstaates sicherzustellen und Erdgas und Erdöl, einschliesslich raffinierter Erdölerzeugnisse, aus oder durch Belarus in die Schweiz oder in die EWR-Mitgliedstaaten zu befördern; oder
 - b. ausschliesslich zugunsten einer juristischen Person, eines Unternehmens oder einer Organisation erfolgen, die oder das im Energiesektor in Belarus tätig ist und sich im Eigentum eines oder einer nach Schweizer Recht oder dem Recht eines EWR-Mitgliedstaates gegründeten oder eingetragenen Unternehmens oder Organisation befindet.
 
-###### Art. 24b[^111] Verbote betreffend Dienstleistungen und Software
+###### Art. 24b[^113] Verbote betreffend Dienstleistungen und Software
 
 <sup>1</sup>
 
@@ -750,7 +750,7 @@ Die direkte oder indirekte Erbringung von Dienstleistungen in den folgenden Bere
 - g. Dienstleistungen im Bereich der künstlichen Intelligenz in Bezug auf den Zugang zu Modellen oder Plattformen für deren Training, Feinabstimmung und Inferenz;
 - h. Hochleistungsrechendienste, einschliesslich des Zugangs zu durch Grafikprozessoren beschleunigter Rechentechnik, und Quanteninformatikdienstleistungen.
 
-<sup>1bis</sup> Die Erbringung von Dienstleistungen in direktem Zusammenhang mit touristischen Aktivitäten in Belarus ist verboten.[^112]
+<sup>1bis</sup> Die Erbringung von Dienstleistungen in direktem Zusammenhang mit touristischen Aktivitäten in Belarus ist verboten.[^114]
 
 <sup>2</sup> Der Verkauf, die Lieferung, die Ausfuhr, der Transport und die Bereitstellung von Software für die Unternehmensführung, für Industriedesign und Fertigung sowie für den Banken- und Finanzsektor nach Anhang 27 an die Republik Belarus, ihre Regierung, ihre öffentlichen Stellen, Unternehmen und Agenturen oder natürliche oder juristische Personen, Organisationen oder Einrichtungen, die im Namen oder auf Weisung der Republik Belarus, ihrer Regierung, ihrer öffentlichen Stellen, Unternehmen oder Agenturen handeln, sowie die Durchfuhr dieser Software durch die Schweiz sind verboten.
 
@@ -758,7 +758,7 @@ Die direkte oder indirekte Erbringung von Dienstleistungen in den folgenden Bere
 
 <sup>4</sup> Der mittelbare und unmittelbare Verkauf von Rechten des geistigen Eigentums oder Geschäftsgeheimnissen, die Erteilung von Lizenzen für solche Rechte und Geheimnisse, die anderweitige Weitergabe solcher Rechte und Geheimnisse sowie die Gewährung von Rechten auf den Zugang zu oder auf die Weiterverwendung von Materialien oder Informationen, die durch Rechte des geistigen Eigentums geschützt sind oder Geschäftsgeheimnisse darstellen, im Zusammenhang mit Software nach Absatz 2 oder mit der Bereitstellung, Herstellung, Wartung oder Verwendung dieser Software an die Republik Belarus, ihre Regierung, ihre öffentlichen Stellen, Unternehmen und Agenturen oder natürliche oder juristische Personen, Organisationen oder Einrichtungen, die im Namen oder auf Weisung der Republik Belarus, ihrer Regierung, ihrer öffentlichen Stellen, Unternehmen oder Agenturen handeln, sind verboten.
 
-<sup>5</sup> Die direkte oder indirekte Erbringung in den Absätzen 1 und 1<sup>bis</sup> nicht genannter Dienstleistungen für die Republik Belarus, ihre Regierung, ihre öffentlichen Stellen, Unternehmen oder Agenturen unterliegt einer Bewilligungspflicht. Das SECO erteilt nach Rücksprache mit den zuständigen Stellen des EDA und des EFD die Bewilligung, sofern dies mit den Zielen dieser Verordnung in Einklang steht.[^113]
+<sup>5</sup> Die direkte oder indirekte Erbringung in den Absätzen 1 und 1<sup>bis</sup> nicht genannter Dienstleistungen für die Republik Belarus, ihre Regierung, ihre öffentlichen Stellen, Unternehmen oder Agenturen unterliegt einer Bewilligungspflicht. Das SECO erteilt nach Rücksprache mit den zuständigen Stellen des EDA und des EFD die Bewilligung, sofern dies mit den Zielen dieser Verordnung in Einklang steht.[^115]
 
 <sup>6</sup>
 
@@ -817,7 +817,7 @@ Es kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausna
 
 <sup>13</sup> Es kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen von den Verboten nach den Absätzen 1 Buchstaben g und h sowie 2 bewilligen für Dienstleistungen und Software, die erforderlich sind für den Beitrag belarussischer Staatsangehöriger in Belarus zu internationalen Open-Source-Projekten.
 
-###### Art. 24c[^114] Verbot von Transaktionen im Zusammenhang mit der Durchsetzung bestimmter Forderungen in Drittländern
+###### Art. 24c[^116] Verbot von Transaktionen im Zusammenhang mit der Durchsetzung bestimmter Forderungen in Drittländern
 
 <sup>1</sup>
 
@@ -857,29 +857,29 @@ Das Staatssekretariat für Migration (SEM) kann Ausnahmen gewähren:
 
 <sup>3</sup> Das Bundesamt für Zivilluftfahrt (BAZL) kann nach Rücksprache mit den zuständigen Stellen des SECO und des EDA für humanitäre Zwecke oder zur Wahrung schweizerischer Interessen Ausnahmen vom Verbot nach Absatz 1 gewähren.
 
-###### Art. 27 Verbot der Erfüllung bestimmter Forderungen[^115]
+###### Art. 27 Verbot der Erfüllung bestimmter Forderungen[^117]
 
 <sup>1</sup>
 
-Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung durch Massnahmen nach dieser Verordnung direkt oder indirekt verhindert oder beeinträchtigt wurde; dieses Verbot gilt für Forderungen von:[^116]
+Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung durch Massnahmen nach dieser Verordnung direkt oder indirekt verhindert oder beeinträchtigt wurde; dieses Verbot gilt für Forderungen von:[^118]
 
 - a. Belarus, seiner Regierung oder seinen öffentlichen Einrichtungen, Unternehmen oder Agenturen;
 - b. natürlichen Personen, Unternehmen oder Organisationen in Belarus;
 - c. natürlichen Personen, Unternehmen und Organisationen gemäss Anhang 13;
 - d. natürlichen Personen, Unternehmen und Organisationen, die im Auftrag oder zugunsten einer Person, Unternehmung oder Organisation nach den Buchstaben a–c handeln;
-- e.[^117] natürlichen Personen eines Drittstaats ausserhalb der Schweiz, des EWR und der Partner, die nicht belarussische Staatsangehörige sind, und juristischen Personen, Unternehmen oder Organisationen, die in einem solchen Drittstaat niedergelassen sind, die Güter, Technologien und Dienstleistungen, deren Verkauf, Lieferung und Ausfuhr durch Massnahmen nach dieser Verordnung verboten ist, an Personen nach Buchstabe a, b, c oder d oder zur Verwendung in Belarus verkaufen, liefern oder ausführen.
+- e.[^119] natürlichen Personen eines Drittstaats ausserhalb der Schweiz, des EWR und der Partner, die nicht belarussische Staatsangehörige sind, und juristischen Personen, Unternehmen oder Organisationen, die in einem solchen Drittstaat niedergelassen sind, die Güter, Technologien und Dienstleistungen, deren Verkauf, Lieferung und Ausfuhr durch Massnahmen nach dieser Verordnung verboten ist, an Personen nach Buchstabe a, b, c oder d oder zur Verwendung in Belarus verkaufen, liefern oder ausführen.
 
-<sup>2</sup> In Verfahren zur Durchsetzung einer Forderung trägt die natürliche Person, das Unternehmen oder die Organisation, die den Anspruch geltend macht, die Beweislast dafür, dass die Erfüllung des Anspruchs nicht nach Absatz 1 verboten ist.[^118]
+<sup>2</sup> In Verfahren zur Durchsetzung einer Forderung trägt die natürliche Person, das Unternehmen oder die Organisation, die den Anspruch geltend macht, die Beweislast dafür, dass die Erfüllung des Anspruchs nicht nach Absatz 1 verboten ist.[^120]
 
-# 4a. Abschnitt:[^119] Ausnahmebewilligungen für den Abzug von Investitionen aus Belarus
+# 4a. Abschnitt:[^121] Ausnahmebewilligungen für den Abzug von Investitionen aus Belarus
 
 ###### Art. 27a Ausnahmen von Verboten betreffend die Einfuhr, den Verkauf, die Lieferung, die Durchfuhr und den Transport von Gütern
 
 <sup>1</sup>
 
-Das SECO kann bis zum 31. März 2025 Ausnahmen von den Verboten nach den Artikeln 4, 5, 6, 10, 10*a*, 10*b,* 10*c*, 10*d* und 10*e* bewilligen betreffend den Verkauf, die Lieferung, die Durchfuhr oder den Transport von in den entsprechenden Anhängen 3, 4, 6, 16, 17, 18, 19 und 21 aufgeführten Gütern und Technologien und von Gütern nach Anhang 2 GKV[^120], sofern:
+Das SECO kann bis zum 31. März 2025 Ausnahmen von den Verboten nach den Artikeln 4, 5, 6, 10, 10*a*, 10*b,* 10*c*, 10*d* und 10*e* bewilligen betreffend den Verkauf, die Lieferung, die Durchfuhr oder den Transport von in den entsprechenden Anhängen 3, 4, 6, 16, 17, 18, 19 und 21 aufgeführten Gütern und Technologien und von Gütern nach Anhang 2 GKV[^122], sofern:
 
-- a. die genannten Tätigkeiten für den Abzug von Investitionen aus Belarus oder die Beendigung von Geschäftstätigkeiten[^121] in Belarus unbedingt erforderlich sind;
+- a. die genannten Tätigkeiten für den Abzug von Investitionen aus Belarus oder die Beendigung von Geschäftstätigkeiten[^123] in Belarus unbedingt erforderlich sind;
 - b.
   sich die Güter und Technologien im Eigentum befinden von:
   - 1. Schweizer Staatsangehörigen,
@@ -914,31 +914,31 @@ Das SECO kann bis zum 31. März 2025 nach Rücksprache mit den zuständigen Stel
 
 <sup>2</sup> Es lehnt das Gesuch um Bewilligung einer Ausnahme nach Absatz 1 ab, wenn es hinreichende Gründe zur Annahme hat, dass die Dienstleistungen oder die Software mittelbar oder unmittelbar für die Regierung von Belarus, für militärische Endnutzerinnen und Endnutzer oder eine militärische Endverwendung in Belarus bestimmt sein könnten.
 
-###### Art. 27b <sup>bi</sup><sup>s</sup>[^122] Ausnahme vom Verbot von Transaktionen mit bestimmten Banken
+###### Art. 27b <sup>bi</sup><sup>s</sup>[^124] Ausnahme vom Verbot von Transaktionen mit bestimmten Banken
 
 Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen vom Verbot nach Artikel 23 Absatz 1 bewilligen, falls dies erforderlich ist für den Abzug von Investitionen aus Belarus oder die Beendigung von Geschäftstätigkeiten in Belarus.
 
-# 4b. Abschnitt:[^123] Schadenersatz und Schutz für Schweizer Personen und Organisationen
+# 4b. Abschnitt:[^125] Schadenersatz und Schutz für Schweizer Personen und Organisationen
 
-###### Art. 27c[^124]
+###### Art. 27c[^126]
 
 <sup>1</sup>
 
 Schweizer Staatsangehörige, in der Schweiz ansässige natürliche Personen und in der Schweiz niedergelassene juristische Personen, Organisationen und Einrichtungen haben das Recht, vor den zuständigen Schweizer Gerichten Schadenersatz für direkte oder indirekte Schäden, einschliesslich Rechtskosten, einzufordern, die ihnen oder einer juristischen Person, Organisation oder Einrichtung, die sich in deren Eigentum oder unter deren Kontrolle befindet, entstanden sind infolge von:
 
-- a. Forderungen von natürlichen Personen, Unternehmen und Organisationen nach Artikel 27 Absatz 1 Buchstaben a–d, die bei Gerichten ausserhalb der Schweiz und des EWR im Zusammenhang mit Verträgen oder Geschäften geltend gemacht wurden, deren Durchführung direkt oder indirekt verhindert oder beeinträchtigt wurde durch Massnahmen nach dieser Verordnung, sofern kein wirksamer Zugang zu den Rechtsbehelfen im betreffenden Hoheitsgebiet besteht;
-- b. Urteilen und anderen Gerichts- oder Verwaltungsentscheidungen in anderen Drittstaaten als Belarus zur Durchsetzung von Forderungen nach Buchstabe a, sofern kein wirksamer Zugang zu den Rechtsbehelfen im betreffenden Hoheitsgebiet besteht.
+- a. Forderungen von natürlichen Personen, Unternehmen und Organisationen nach Artikel 27 Absatz 1 Buchstaben a–e, die bei Gerichten ausserhalb der Schweiz und des EWR im Zusammenhang mit Verträgen oder Geschäften geltend gemacht wurden, deren Durchführung direkt oder indirekt verhindert oder beeinträchtigt wurde durch Massnahmen nach dieser Verordnung, nach der Verordnung vom 28. Juni 2006[^127] über Massnahmen gegenüber Belarus, der Verordnung vom 11. Dezember 2020[^128] über Massnahmen gegenüber Belarus oder der Verordnung vom 11. August 2021[^129] über Massnahmen gegenüber Belarus, sofern kein wirksamer Zugang zu den Rechtsbehelfen im betreffenden Hoheitsgebiet besteht;
+- b. Gerichts- oder Verwaltungsentscheidungen in anderen Drittstaaten als Belarus zur Durchsetzung von Gerichts- oder Verwaltungsentscheidungen über Forderungen nach Buchstabe a, sofern kein wirksamer Zugang zu den Rechtsbehelfen im betreffenden Hoheitsgebiet besteht.[^130]
 
 <sup>2</sup>
 
 Der Schadenersatz kann von folgenden natürlichen Personen, Unternehmen und Organisationen eingefordert werden:
 
-- a. für Schadenersatz nach Absatz 1 Buchstabe a: von natürlichen Personen, Unternehmen und Organisationen nach Artikel 27 Absatz 1 Buchstaben a–d, die ihre Forderungen bei den Gerichten in dem Drittstaat geltend gemacht haben, oder von natürlichen Personen, Unternehmen und Organisationen, die Eigentümer dieser Unternehmen oder Organisationen sind oder Kontrolle über diese ausüben, mit Ausnahme ihrer Rechtsanwältinnen und Rechtsanwälte sowie von Angehörigen des Justizwesens;
+- a.[^131] für Schadenersatz nach Absatz 1 Buchstabe a: von natürlichen Personen, Unternehmen und Organisationen nach Artikel 27 Absatz 1 Buchstaben a–e, die ihre Forderungen bei Gerichten ausserhalb der Schweiz und des EWR geltend gemacht haben, oder von natürlichen Personen, Unternehmen und Organisationen, die Eigentümer dieser Unternehmen oder Organisationen sind oder Kontrolle über diese ausüben, mit Ausnahme ihrer Rechtsanwältinnen und Rechtsanwälte sowie von Angehörigen des Justizwesens;
 - b. für Schadenersatz nach Absatz 1 Buchstabe b: von natürlichen Personen, Unternehmen und Organisationen, die die Durchsetzung von einer Forderung nach Absatz 1 Buchstabe a in einem anderen Land als Belarus anstreben oder dabei mitwirken, oder von Personen, Unternehmen und Organisationen, die Eigentümer dieser Unternehmen oder Organisationen sind oder diese kontrollieren, mit Ausnahme ihrer Rechtsanwältinnen und Rechtsanwälte sowie von Angehörigen des Justizwesens.
 
 <sup>3</sup> Sehen andere Bestimmungen des Schweizer Rechts keine Zuständigkeit in der Schweiz vor, so kann die Zuständigkeit für ein schweizerisches Gericht für Schadenersatzforderungen nach diesem Artikel dennoch an einem Ort begründet werden, mit dem der Sachverhalt einen genügenden Zusammenhang aufweist.
 
-# 4c. Abschnitt:[^125] Bestimmungen im Zusammenhang mit Verfahren zur Beilegung von Investor-Staat-Streitigkeiten
+# 4c. Abschnitt:[^132] Bestimmungen im Zusammenhang mit Verfahren zur Beilegung von Investor-Staat-Streitigkeiten
 
 ###### Art. 27d Keine Anerkennung und keine Vollstreckung von Urteilen sowie Ablehnung von Rechtshilfegesuchen
 
@@ -998,9 +998,9 @@ Der Anspruch richtet sich gegen:
 
 <sup>5</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen, namentlich die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
-###### Art. 29a[^126] Bestimmungen zur Überführung von Gütern in ein Zollverfahren
+###### Art. 29a[^133] Bestimmungen zur Überführung von Gütern in ein Zollverfahren
 
-<sup>1</sup> Güter, die sich physisch in der Schweiz befinden und deren Gestellung gemäss Artikel 24 des Zollgesetzes vom 18. März 2005[^127] (ZG) vor dem Geltungsbeginn eines Einfuhrverbots erfolgt ist, dürfen durch das Bundesamt für Zoll und Grenzsicherheit (BAZG) in ein Zollverfahren nach den Artikeln 47 und 48 ZG überführt werden.
+<sup>1</sup> Güter, die sich physisch in der Schweiz befinden und deren Gestellung gemäss Artikel 24 des Zollgesetzes vom 18. März 2005[^134] (ZG) vor dem Geltungsbeginn eines Einfuhrverbots erfolgt ist, dürfen durch das Bundesamt für Zoll und Grenzsicherheit (BAZG) in ein Zollverfahren nach den Artikeln 47 und 48 ZG überführt werden.
 
 <sup>2</sup> Alle Verfahrensschritte, die für die Überführung von Gütern nach Absatz 1 in ein Zollverfahren erforderlich sind, sind zulässig.
 
@@ -1010,50 +1010,50 @@ Der Anspruch richtet sich gegen:
 
 ###### Art. 30 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 11. August 2021[^128] über Massnahmen gegenüber Belarus wird aufgehoben.
+Die Verordnung vom 11. August 2021[^135] über Massnahmen gegenüber Belarus wird aufgehoben.
 
 ###### Art. 31 Übergangsbestimmungen
 
-<sup>1 und <sup>2</sup></sup> …[^129]
+<sup>1 und <sup>2</sup></sup> …[^136]
 
 <sup>3</sup> Das SECO bewilligt in Abweichung von den Verboten nach Artikel 4 Absätze 1 und 2 und Artikel 5 Absätze 1 und 2 bis zum 15. Mai 2022 gestellte Gesuche für Tätigkeiten, die für zivile Zwecke und zivile Endempfänger bestimmt sind und auf Verträgen beruhen, die vor dem 17. März 2022 abgeschlossen wurden. Die Artikel 8 und 9 über das Verfahren gelten sinngemäss.
 
-<sup>4–6</sup> …[^130]
+<sup>4–6</sup> …[^137]
 
 <sup>7</sup>
 
 Das SECO kann für die Erfüllung von Finanzierungsleasingverträgen für Luftfahrzeuge, die vor dem 31. August 2023 abgeschlossen wurden, Ausnahmen von den Verboten gemäss Artikel 10*a* Absätze 1, 4 und 5 bewilligen, falls:
 
 - a. dies erforderlich ist für die Zahlung der Leasingraten an nach Schweizer Recht oder dem Recht eines EWR-Mitgliedstaates gegründete oder eingetragene juristische Personen, Unternehmen oder Organisationen, die nicht unter Massnahmen nach dieser Verordnung fallen; und
-- b. dem belarussischen Vertragspartner ausser der Übertragung des Eigentums an dem Luftfahrzeug nach der vollständigen Begleichung der Leasingverbindlichkeiten keine weiteren wirtschaftlichen Ressourcen zur Verfügung gestellt werden.[^131]
+- b. dem belarussischen Vertragspartner ausser der Übertragung des Eigentums an dem Luftfahrzeug nach der vollständigen Begleichung der Leasingverbindlichkeiten keine weiteren wirtschaftlichen Ressourcen zur Verfügung gestellt werden.[^138]
 
-<sup>8</sup> …[^132]
+<sup>8</sup> …[^139]
 
-<sup>9</sup> Artikel 10*d* Absätze 1, 3 und 4 ist nicht auf Geschäfte über Güter der Zolltarifnummer 2602 anwendbar, die vor dem 31. Oktober 2024 vertraglich vereinbart wurden und bis zum 2. Dezember 2025 erfüllt sind.[^133]
+<sup>9</sup> Artikel 10*d* Absätze 1, 3 und 4 ist nicht auf Geschäfte über Güter der Zolltarifnummer 2602 anwendbar, die vor dem 31. Oktober 2024 vertraglich vereinbart wurden und bis zum 2. Dezember 2025 erfüllt sind.[^140]
 
-<sup>10</sup> Artikel 10*d* Absätze 1, 3 und 4 ist nicht auf Geschäfte der Zolltarifnummer 8708 99 anwendbar, die vor dem 31. Oktober 2024 vertraglich vereinbart wurden und bis zum 2. Mai 2025 erfüllt sind.[^134]
+<sup>10</sup> Artikel 10*d* Absätze 1, 3 und 4 ist nicht auf Geschäfte der Zolltarifnummer 8708 99 anwendbar, die vor dem 31. Oktober 2024 vertraglich vereinbart wurden und bis zum 2. Mai 2025 erfüllt sind.[^141]
 
-<sup>11</sup> …[^135]
+<sup>11</sup> Artikel 10*f* Absätze 1 und 2 ist nicht anwendbar auf Geschäfte im Zusammenhang mit Gütern der Zolltarifnummern 3803, 7006, 7008, 7009, 7011, 7013, 7014, 7017, 7018, 7020, 8707 und 8708, die vor dem 4. November 2026 vereinbart und bis zum 5. Februar 2027 erfüllt sind.[^142]
 
-<sup>12</sup> Artikel 10*f* Absätze 1 und 2 ist nicht anwendbar auf Geschäfte im Zusammenhang mit Gütern der Zolltarifnummern 2501, 2517, 2522, 2530, 2620, 2815, 2833, 2916, 2926, 4016, 7403, 7404, 7406 und 7610, die vor dem 19. September 2026 vereinbart und bis zum 20. März 2027 erfüllt sind.[^136]
+<sup>12</sup> Artikel 10*f* Absätze 1 und 2 ist nicht anwendbar auf Geschäfte im Zusammenhang mit Gütern der Zolltarifnummern 2501, 2517, 2522, 2530, 2620, 2815, 2833, 2916, 2926, 4016, 7403, 7404, 7406 und 7610, die vor dem 19. September 2026 vereinbart und bis zum 20. März 2027 erfüllt sind.[^143]
 
-<sup>13</sup> Artikel 11*a* Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 1. Juli 2024 vertraglich vereinbart wurden, bis zu ihrem Ablaufdatum.[^137]
+<sup>13</sup> Artikel 11*a* Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 1. Juli 2024 vertraglich vereinbart wurden, bis zu ihrem Ablaufdatum.[^144]
 
-<sup>14</sup> …[^138]
+<sup>14</sup> …[^145]
 
-<sup>15</sup> Artikel 10*c*<sup>bis</sup> Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 1. Juni 2025 vereinbart wurden und bis zum 2. September 2025 erfüllt sind.[^139]
+<sup>15</sup> Artikel 10*c*<sup>bis</sup> Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 1. Juni 2025 vereinbart wurden und bis zum 2. September 2025 erfüllt sind.[^146]
 
-<sup>16</sup> Artikel 2 Absatz 2<sup>ter</sup> ist nicht auf Geschäfte anwendbar, die vor dem 30. Oktober 2025 vertraglich vereinbart wurden.[^140]
+<sup>16</sup> Artikel 2 Absatz 2<sup>ter</sup> ist nicht auf Geschäfte anwendbar, die vor dem 30. Oktober 2025 vertraglich vereinbart wurden.[^147]
 
-<sup>17</sup> Artikel 10*d* Absätze 1 und 3 ist nicht anwendbar auf Geschäfte im Zusammenhang mit Gütern der Zolltarifnummern 2931, 2932, 4001, 4015, 4016, 6805, 7318, 7325, 8209 und 8311, die vor dem 19. September 2026 vertraglich vereinbart wurden und bis zum 20. Dezember 2026 erfüllt sind.[^141]
+<sup>17</sup> Artikel 10*d* Absätze 1 und 3 ist nicht anwendbar auf Geschäfte im Zusammenhang mit Gütern der Zolltarifnummern 2931, 2932, 4001, 4015, 4016, 6805, 7318, 7325, 8209 und 8311, die vor dem 19. September 2026 vertraglich vereinbart wurden und bis zum 20. Dezember 2026 erfüllt sind.[^148]
 
-<sup>18</sup> Artikel 10*d* Absätze 1 und 3 ist nicht auf Geschäfte im Zusammenhang mit Gütern der Zolltarifnummern 9032 89 anwendbar, die vor dem 30. Oktober 2025 vertraglich vereinbart wurden und bis zum 21. Januar 2026 erfüllt sind.[^142]
+<sup>18</sup> Artikel 10*d* Absätze 1 und 3 ist nicht auf Geschäfte im Zusammenhang mit Gütern der Zolltarifnummern 9032 89 anwendbar, die vor dem 30. Oktober 2025 vertraglich vereinbart wurden und bis zum 21. Januar 2026 erfüllt sind.[^149]
 
-<sup>19</sup> Artikel 24*b* Absatz 1<sup>bis</sup> ist nicht anwendbar auf die Erfüllung von vor dem 19. September 2026 geschlossenen Verträgen bis zum 20. Dezember 2026.[^143]
+<sup>19</sup> Artikel 24*b* Absatz 1<sup>bis</sup> ist nicht anwendbar auf die Erfüllung von vor dem 19. September 2026 geschlossenen Verträgen bis zum 20. Dezember 2026.[^150]
 
-<sup>20</sup> Artikel 24*b*Absatz 5 ist nicht anwendbar auf die Erfüllung von vor dem 26. Februar 2026 geschlossenen Verträgen bis zum 1. Mai 2026.[^144]
+<sup>20</sup> Artikel 24*b*Absatz 5 ist nicht anwendbar auf die Erfüllung von vor dem 26. Februar 2026 geschlossenen Verträgen bis zum 1. Mai 2026.[^151]
 
-###### Art. 32[^145] Veröffentlichung
+###### Art. 32[^152] Veröffentlichung
 
 Die Inhalte der Anhänge 3, 5, 13–15 und 28 werden in der Amtlichen Sammlung und in der Systematischen Sammlung des Bundesrechts nur durch Verweis veröffentlicht.
 
@@ -1074,7 +1074,7 @@ Anhang 1
 
 # Güter zur internen Repression
 
-- 1 Bomben und Granaten, die weder von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^146] (KMV) noch von Anhang 3 GKV[^147] erfasst werden.
+- 1 Bomben und Granaten, die weder von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^153] (KMV) noch von Anhang 3 GKV[^154] erfasst werden.
 - 2 Waffenzielgeräte aller Art, die weder von Anhang 1 KMV noch von den Anhängen 3 und 5 GKV erfasst werden.
 - 3
   Folgende Fahrzeuge und Bestandteile, es sei denn, sie sind besonders konstruiert für die Brandbekämpfung:
@@ -1161,7 +1161,7 @@ Anhang 3
 
 (Art. 5 Abs. 1, 1<sup>bis</sup> und 3 sowie 27*a* Abs. 1)
 
-# Güter zur militärischen und technologischen Stärkung oder zur Entwicklung des Verteidigungs- und Sicherheitssektors[^148]
+# Güter zur militärischen und technologischen Stärkung oder zur Entwicklung des Verteidigungs- und Sicherheitssektors[^155]
 
 Anhang 4
 
@@ -1278,7 +1278,7 @@ Anhang 5
 
 (Art. 7 Abs. 3)
 
-# Natürliche Personen, Unternehmen und Organisationen, denen eine Bewilligung von Ausnahmen nach Artikel 7 Absatz 2 verweigert wird[^149]
+# Natürliche Personen, Unternehmen und Organisationen, denen eine Bewilligung von Ausnahmen nach Artikel 7 Absatz 2 verweigert wird[^156]
 
 Anhang 6
 
@@ -1382,7 +1382,7 @@ Anhang 11a
 
 (Art. 11*a* Abs. 1)
 
-# Güter mit hoher Priorität[^150]
+# Güter mit hoher Priorität[^157]
 
 Anhang 12
 
@@ -1398,13 +1398,13 @@ Anhang 13
 
 (Art. 12 Abs. 1 Bst. a und 5, 25 Abs. 1 sowie 27 Bst. c)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^151]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^158]
 
 Anhang 14
 
 (Art. 16 Abs. 1 Bst. b)
 
-# Banken und andere Unternehmen und Organisationen, die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^152]
+# Banken und andere Unternehmen und Organisationen, die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^159]
 
 Anhang 14a
 
@@ -1418,7 +1418,7 @@ Anhang 15
 
 (Art. 23)
 
-# Banken und andere Unternehmen und Organisationen, die dem Verbot der Bereitstellung spezialisierter Nachrichtenübermittlungsdienste für den Zahlungsverkehr unterliegen[^153]
+# Banken und andere Unternehmen und Organisationen, die dem Verbot der Bereitstellung spezialisierter Nachrichtenübermittlungsdienste für den Zahlungsverkehr unterliegen[^160]
 
 Anhang 16
 
@@ -1483,7 +1483,7 @@ Anhang 19
 
 (Art. 10*d* Abs. 1 und 27*a*Abs. 1)
 
-# Güter zur Stärkung der Industrie[^154]
+# Güter zur Stärkung der Industrie[^161]
 
 Anhang 20
 
@@ -1648,6 +1648,10 @@ Anhang 22
 |  | 2523 | Zement (einschl. Zementklinker), auch gefärbt |
 |  | 2530 | Mineralische Stoffe, anderweit weder genannt noch inbegriffen |
 |  | 2601 | Eisenerze und ihre Konzentrate, einschliesslich Schwefelkiesabbrände |
+|  | 2603 | Kupfererze und ihre Konzentrate |
+|  | 2604 | Nickelerze und ihre Konzentrate |
+|  | 2607 | Bleierze und ihre Konzentrate |
+|  | 2616 | Edelmetallerze und ihre Konzentrate |
 |  | 2619 | Schlacken (ausg. granulierte Schlacke), Zunder und andere Abfälle der Eisen- und Stahlherstellung |
 |  | 2620 | Schlacken, Aschen und Rückstände (ausg. solche der Eisen- und Stahlherstellung), die Metalle, Arsen oder deren Verbindungen enthalten |
 |  | 2621 | Andere Schlacken und Aschen, einschliesslich Seetangasche; Aschen und Rückstände vom Verbrennen von Siedlungsabfällen |
@@ -1675,8 +1679,10 @@ Anhang 22
 |  | 2814 | Ammoniak, wasserfrei oder in wässriger Lösung |
 |  | 2815 | Natriumhydroxid (Ätznatron) Kaliumhydroxid (Ätzkali) Natrium- oder Kaliumperoxid |
 |  | 2816 | Magnesiumhydroxid und -peroxid Strontium- und Bariumoxid, -hydroxid und -peroxid |
+|  | 2817 | Zinkoxid; Zinkperoxid |
 |  | 2818 | Künstlicher Korund, auch chemisch nicht einheitlich; Aluminiumoxid; Aluminiumhydroxid |
-| ex | 2825 | Hydrazin und Hydroxylamin und ihre anorganischen Salze; andere anorganische Basen; andere Metalloxide, -hydroxide und -peroxide, ausgenommen solche des KN-Codes 2825 30 00 |
+|  | 2819 | Chromoxide und -hydroxide |
+| ex | 2825 | Hydrazin und Hydroxylamin und ihre anorganischen Salze; andere anorganische Basen; andere Metalloxide, <br>-hydroxide und -peroxide, ausgenommen solche <br>des KN-Codes 2825 30 00 |
 |  | 2833 | Sulfate; Alaune Peroxosulfate (Persulfate) |
 |  | 2834 | Nitrite; Nitrate |
 | ex | 2835 | Phosphinate (Hypophosphite), Phosphonate (Phosphite) und Phosphate; Polyphosphate, auch chemisch einheitlich, ausgenommen solche der Nr. 2835 26 |
@@ -1712,6 +1718,7 @@ Anhang 22
 |  | 3402 | Organische grenzflächenaktive Stoffe (ausg. Seifen); grenzflächenaktive Zubereitungen, zubereitete Waschmittel (einschl. Waschhilfsmittel) und zubereitete Reinigungsmittel, auch Seife enthaltend, ausgenommen solche der Nr. 3401 |
 |  | 3404 | Künstliche Wachse und zubereitete Wachse |
 |  | 3801 | Künstlicher Grafit; kolloider oder halbkolloider Grafit; Zubereitungen auf der Grundlage von Grafit oder anderem Kohlenstoff, in Form von Pasten, Blöcken, Plättchen oder anderen Halberzeugnissen |
+|  | 3803 | Tallöl, auch raffiniert |
 |  | 3811 | Antiklopfmittel, Antioxidantien, Antigums, Viskositätsverbesserer, Antikorrosivadditive und andere zubereitete Additive für Mineralöle (einschl. Treibstoffe) oder für andere zu gleichen Zwecken wie Mineralöle verwendete Flüssigkeiten |
 |  | 3812 | Zubereitete Vulkanisationsbeschleuniger; zusammengesetzte Weichmacher für Kautschuk oder Kunststoffe, anderweit weder genannt noch inbegriffen; zubereitete Antioxidationsmittel und andere zusammengesetzte Stabilisatoren für Kautschuk oder Kunststoffe |
 |  | 3817 | Alkylbenzol-Gemische und Alkylnaphthalin-Gemische, ausgenommen solche der Nr. 2707 oder 2902 |
@@ -1728,7 +1735,7 @@ Anhang 22
 |  | 3917 | Rohre und Schläuche und Zubehör dazu (z. B. Nippel, Bogen, Verbindungsstücke), aus Kunststoffen |
 |  | 3919 | Platten, Blätter, Streifen, Bänder, Folien und andere flache Erzeugnisse, selbstklebend, aus Kunststoffen, auch in Rollen |
 |  | 3920 | Andere Platten, Blätter, Folien, Bänder und Streifen, nicht aus Zellkunststoff, weder verstärkt, geschichtet noch auf ähnliche Weise mit anderen Stoffen vereinigt, ohne Unterlage |
-|  | 3921 | Andere Platten, Blätter, Folien, Bänder und Streifen, aus kompakten Kunststoffen, weder verstärkt, geschichtet noch auf ähnliche Weise mit anderen Stoffen vereinigt, ohne Unterlage |
+|  | 3921 | Andere Platten, Blätter, Folien, Bänder und Streifen, aus Kunststoffen |
 |  | 3923 | Transport- oder Verpackungsmittel, aus Kunststoffen; Stöpsel, Deckel, Kapseln und andere Verschlüsse, aus Kunststoffen |
 |  | 3925 | Waren zu Bauzwecken, aus Kunststoffen, anderweit weder genannt noch inbegriffen |
 |  | 3926 | Andere Waren aus Kunststoffen und Waren aus anderen Stoffen der Nrn. 3901–3914 |
@@ -1746,7 +1753,7 @@ Anhang 22
 |  | 4802 | Papiere und Pappen, weder gestrichen noch überzogen, der zum Schreiben, Bedrucken oder zu anderen grafischen Zwecken verwendeten Art, und Papiere und Pappen für Lochkarten oder Lochstreifen, nicht perforiert, in Rollen oder quadratischen oder rechteckigen Bogen, in allen Grössen und Formaten, ausgenommen Papiere der Nr. 4801 oder 4803; Büttenpapiere und Büttenpappen (handgeschöpft) |
 |  | 4803 | Papier in der für Toilettenpapier, Abschminktüchlein, Handtücher, Servietten und ähnliche Papiere für den Haushalt, zu hygienischen Zwecken oder für die Körperpflege verwendeten Art, Zellstoffwatte und Vliese aus Zellstoff, auch gekreppt, gefältelt, gaufriert, perforiert, auf der Oberfläche gefärbt, verziert oder bedruckt, in Rollen oder Bogen |
 |  | 4804 | Kraftpapier und Kraftpappe, weder gestrichen noch überzogen, in Rollen oder Bogen, andere als solche der Nr. 4802 oder 4803 |
-|  | 4805 | Andere Papiere und Pappen, weder gestrichen noch überzogen, in Rollen oder Bogen, die keine andere als die in Anmerkung 3 dieses Kapitels genannten Bearbeitungen erfahren haben |
+|  | 4805 | Andere Papiere und Pappen, weder gestrichen noch überzogen, in Rollen oder Bogen, die keine andere als die in Anmerkung 3 von Kapitel 48 genannten Bearbeitungen erfahren haben |
 |  | 4810 | Papiere und Pappen, ein- oder beidseitig mit Kaolin oder anderen anorganischen Stoffen gestrichen, auch mit Bindemitteln, ausgenommen solche mit anderem Strich oder Überzug, auch auf der Oberfläche gefärbt, verziert oder bedruckt, in Rollen oder quadratischen oder rechteckigen Bogen, in allen Grössen und Formaten |
 |  | 4811 | Papiere, Pappen, Zellstoffwatte und Vliese aus Zellstofffasern, gestrichen, überzogen, imprägniert, beschichtet, auf der Oberfläche gefärbt, verziert oder bedruckt, in Rollen oder quadratischen oder rechteckigen Bogen, in allen Grössen und Formaten, andere als solche der Nr. 4803, 4809 oder 4810 |
 |  | 4818 | Papier in der für Toilettenpapier und für ähnliche Papiere verwendeten Art, Zellstoffwatte oder Vliese aus Zellstofffasern, in der für den Haushalt oder zu hygienischen Zwecken verwendeten Art, in Rollen mit einer Breite von nicht mehr als 36 cm oder auf ein bestimmtes Format zugeschnitten; Taschentücher, Abschminktücher, Handtücher, Tischtücher, Tischservietten, Betttücher und ähnliche Waren für den Haushalt, für die Körperpflege, zu hygienischen Zwecken oder für den Spitalbedarf, Bekleidung und Bekleidungszubehör, aus Papierhalbstoff, Papier, Zellstoffwatte oder Vliesen aus Zellstofffasern |
@@ -1766,10 +1773,25 @@ Anhang 22
 |  | 6815 | Waren aus Steinen oder anderen mineralischen Stoffen (einschl. Kohlenstofffasern und Waren daraus sowie Waren aus Torf), anderweit weder genannt noch inbegriffen |
 |  | 6902 | Feuerfeste Steine, Platten, Fliesen und ähnliche keramische Bauteile, andere als solche aus kieselsaurem Fossilienmehl oder aus ähnlichen kieselsauren Erden |
 |  | 6907 | Fliesen, Boden- und Wandplatten, aus Keramik; Würfel, Steinchen und ähnliche Waren für Mosaike, aus Keramik, auch auf Unterlage; Stücke für die Endbearbeitung, aus Keramik |
+|  | 7001 | Bruchglas und andere Abfälle und Scherben von Glas, ausgenommen Glas von Kathodenstrahlröhren und anderes beschichtetes Glas der Nr. 8549; Glas in Brocken |
+|  | 7002 | Glas in massiven Kugeln (andere als Mikrokugeln der Nr. 7018), Stangen, Stäben oder Röhren, nicht bearbeitet |
+|  | 7003 | Gegossenes oder gewalztes Glas, in Platten, Tafeln oder Profilen, auch mit absorbierender, reflektierender oder nicht reflektierender Schicht, aber nicht anders bearbeitet |
+|  | 7004 | Gezogenes oder geblasenes Glas, in Tafeln, auch mit absorbierender, reflektierender oder nicht reflektierender Schicht, aber nicht anders bearbeitet |
 |  | 7005 | Float-Glas und auf einer oder beiden Seiten geschliffenes oder poliertes Glas, in Platten oder Tafeln, auch mit absorbierender, reflektierender oder nicht reflektierender Schicht, aber nicht anders bearbeitet |
+|  | 7006 | Glas der Nrn. 7003, 7004 oder 7005, gebogen, facettiert, graviert, gelocht, emailliert oder anders bearbeitet, aber weder gerahmt noch in Verbindung mit anderem Material |
 |  | 7007 | Sicherheitsglas, aus gehärtetem Glas oder mehrschichtigem Glas (Verbundglas) |
+|  | 7008 | Isolierverglasungen, mehrschichtig |
+|  | 7009 | Spiegel aus Glas, auch gerahmt, einschliesslich Rückspiegel |
 |  | 7010 | Ballons, Korbflaschen, Flaschen, Flakons, Einmachgläser, Töpfe, Verpackungsröhrchen, Ampullen und andere Behältnisse zu Transport- oder Verpackungszwecken, aus Glas; Konservengläser; Stöpsel, Deckel und andere Verschlüsse, aus Glas |
+|  | 7011 | Offene Glaskolben und Glasröhren sowie Glasteile dazu, ohne Ausrüstung, für elektrische Lampen und Lichtquellen, Kathodenstrahlröhren oder dergleichen |
+|  | 7013 | Glaswaren zur Verwendung bei Tisch, in der Küche, bei der Toilette, im Büro, zum Ausschmücken von Wohnungen oder zu ähnlichen Zwecken, ausgenommen Waren der Nrn. 7010 oder 7018 |
+|  | 7014 | Glaswaren für Signalvorrichtungen und optische Elemente aus Glas (andere als solche der Nr. 7015), nicht optisch bearbeitet |
+|  | 7015 | Gläser für Uhren und ähnliche Gläser, Gläser für einfache oder medizinische Brillen, gewölbt, gebogen, hohl oder dergleichen, nicht optisch bearbeitet; Hohlkugeln und Segmente davon, aus Glas, zum Herstellen solcher Gläser |
+|  | 7016 | Pflastersteine, Bausteine, Fliesen, Dachziegel und andere Waren, aus gepresstem oder geformtem Glas, auch armiert, zu Bauzwecken; Glaswürfel, Glassteinchen und anderes Kleinglas, auch auf Unterlage, für Mosaike oder zu ähnlichen Zierzwecken; Kunstverglasungen; vielzelliges Glas oder Schaumglas in Form von Blöcken, Tafeln, Platten, Kokillen oder in ähnlichen Formen |
+|  | 7017 | Bedarfsartikel für Laboratorien, für hygienische oder pharmazeutische Zwecke, aus Glas, auch mit Skalen oder Eichzeichen |
+|  | 7018 | Glasperlen, Nachahmungen von echten Perlen oder Zuchtperlen, Nachahmungen von Edelsteinen und Schmucksteinen und ähnliche Glaskurzwaren, sowie Waren daraus (andere als Phantasieschmuck); Glasaugen, ausgenommen Prothesen; Statuetten und andere Ziergegenstände aus lampengeblasenem (gesponnenem) Glas, andere als Phantasieschmuck; Mikrokugeln aus Glas mit einem Durchmesser von nicht mehr als 1 mm |
 |  | 7019 | Glasfasern (einschl. Glaswolle) und Waren daraus (z. B. Garne, Glasseidenstränge [Rovings], Gewebe): |
+|  | 7020 | Andere Glaswaren |
 |  | 7104 | Synthetische oder rekonstituierte Steine, auch bearbeitet oder assortiert, jedoch weder aufgereiht noch montiert oder gefasst; synthetische oder rekonstituierte Steine, nicht assortiert, zur Erleichterung des Transportes vorübergehend aufgereiht |
 |  | 7106 | Silber (einschl. vergoldetes oder platiniertes Silber), in Rohform oder in Form von Halbzeug oder Pulver |
 |  | ex 7110 | Platin, in Rohform oder als Halbzeug oder Pulver, ausgenommen KN-Codes 7110 21 und 7110 29 |
@@ -1783,7 +1805,7 @@ Anhang 22
 |  | 7402 | Nicht raffiniertes Kupfer; Kupferanoden zum elektrolytischen Raffinieren |
 |  | 7403 | Raffiniertes Kupfer und Kupferlegierungen, in Rohform |
 |  | 7404 | Abfälle und Schrott, aus Kupfer |
-|  | ex 7406 | Pulver und Flitter, aus Kupfer, ausgenommen dendritisches Pulver aus Kupfer |
+| ex | 7406 | Pulver und Flitter, aus Kupfer, ausgenommen dendritisches Pulver aus Kupfer |
 |  | 7408 | Draht aus Kupfer |
 |  | 7503 | Abfälle und Schrott, aus Nickel |
 |  | 7504 | Pulver und Flitter, aus Nickel |
@@ -1799,6 +1821,7 @@ Anhang 22
 |  | 7610 | Konstruktionen und Konstruktionsteile (z. B. Brücken und Brückenelemente, Türme, Gittermaste, Pfeiler, Säulen, Gerüste, Dächer, Dachstühle, Tore, Türen, Fenster, und deren Rahmen und Verkleidungen, Tor- und Türschwellen, Geländer), aus Aluminium, ausgenommen vorgefertigte Gebäude der Position 9406; zu Konstruktionszwecken vorgearbeitete Bleche, Stangen (Stäbe), Profile, Rohre und dergleichen, aus Aluminium |
 |  | 7612 | Sammelbehälter, Fässer, Trommeln, Kannen, Dosen und ähnliche Behälter (einschl. Verpackungsröhrchen und Tuben), aus Aluminium, für Stoffe aller Art (ausg. verdichtete oder verflüssigte Gase), mit einem Fassungsvermögen von 300 l oder weniger, ohne mechanische oder wärmetechnische Einrichtungen, auch mit Innenauskleidung oder Wärmeschutzverkleidung |
 |  | 7801 | Blei in Rohform |
+|  | 7901 | Zink in Rohform |
 |  | 8102 | Molybdän und Waren daraus, einschliesslich Abfälle und Schrott |
 |  | 8104 | Magnesium und Waren daraus, einschliesslich Abfälle und Schrott |
 |  | 8105 | Cobaltmatte und andere Zwischenerzeugnisse der Cobaltmetallurgie; Cobalt und Waren daraus, einschliesslich Abfälle und Schrott |
@@ -1809,9 +1832,9 @@ Anhang 22
 |  | 8407 | Hubkolben- oder Kreiskolbenmotoren mit Funkenzündung (Verbrennungsmotoren) |
 |  | 8408 | Kolbenmotoren mit Kompressionszündung (Diesel- oder Halbdieselmotoren) |
 |  | 8409 | Teile, erkennbar als ausschliesslich oder hauptsächlich für Motoren der Nr. 8407 oder 8408 bestimmt |
-| ex | 8411 | Turbo-Strahltriebwerke, Turbo-Propellertriebwerke und andere Gasturbinen, ausgenommen Teile von Turbo-Strahltriebwerken und Turbo-Propellertriebwerken der Nr. 8411 91 00 |
+| ex | 8411 | Turbostrahltriebwerke, Turbopropellertriebwerke und andere Gasturbinen, ausgenommen Teile von Turbo-Strahltriebwerken und Turbo-Propellertriebwerken der Nr. 8411 91 00 |
 |  | 8412 | Andere Motoren und Kraftmaschinen |
-|  | 8413 | Pumpen für Flüssigkeiten, auch mit Flüssigkeitsmesser (ausg. medizinische Sekret-Absaugpumpen oder am Körper zu tragende oder implantierbare medizinische Pumpen); Hebewerke für Flüssigkeiten (ausg. Pumpen) |
+|  | 8413 | Pumpen für Flüssigkeiten, auch mit Flüssigkeitsmesser; Hebewerke für Flüssigkeiten |
 |  | 8414 | Luft- oder Vakuumpumpen, Luft- oder andere Gaskompressoren und Ventilatoren; Abluft- oder Umluftabzugshauben, mit eingebautem Ventilator, auch mit Filter; gasdichte biologische Sicherheitswerkbänke, auch mit Filter |
 |  | 8418 | Kühlschränke, Gefrierschränke und andere Einrichtungen, Maschinen, Apparate und Geräte zur Kälteerzeugung, mit elektrischer oder anderer Ausrüstung; Wärmepumpen, andere als Klimageräte der Nr. 8415; Teile davon |
 |  | 8419 | Apparate, Vorrichtungen oder Laboreinrichtungen, auch elektrisch beheizt (ausg. Öfen und andere Apparate der Nr. 8514), zum Behandeln von Stoffen durch auf einer Temperaturänderung beruhende Vorgänge, wie Heizen, Kochen, Rösten, Destillieren, Rektifizieren, Sterilisieren, Pasteurisieren, Dämpfen, Trocknen, Verdampfen, Kondensieren oder Kühlen, ausgenommen Haushaltapparate; nichtelektrische Warmwasserbereiter (Durchlauferhitzer oder Heisswasserspeicher) |
@@ -1859,6 +1882,8 @@ Anhang 22
 |  | 8701 | Traktoren (ausg. Zugkarren der Nr. 8709) |
 |  | 8703 | Personenautomobile und andere hauptsächlich zum Befördern von Personen gebaute Automobile (andere als solche der Nr. 8702), einschliesslich «Breaks» und Rennwagen |
 |  | 8704 | Automobile zum Befördern von Waren |
+|  | 8707 | Karosserien für Motorfahrzeuge der Nrn. 8701 bis 8705, einschliesslich Führerkabinen |
+|  | 8708 | Teile und Zubehör für Kraftfahrzeuge der Positionen 8701 bis 8705 |
 |  | 8716 | Anhänger, einschliesslich Sattelanhänger, für Fahrzeuge aller Art; andere nicht selbstfahrende Fahrzeuge; Teile davon |
 |  | 8802 | Andere Luftfahrzeuge (z. B. Hubschrauber, Flugzeuge), ausgenommen Luftfahrzeuge ohne Besatzung der Nr. 8806; Raumfahrzeuge (einschl. Satelliten) und ihre Trägerraketen und suborbitale Fahrzeuge |
 |  | 8901 | Passagierschiffe, Schiffe für Kreuzfahrten, Fährschiffe, Frachtschiffe, Lastkähne und ähnliche Schiffe zum Befördern von Personen oder Waren |
@@ -2015,7 +2040,7 @@ Anhang 28
 
 (Art. 24*c* Abs. 1 Bst. a)
 
-# Personen, Unternehmen oder Einrichtungen, die an der Durchsetzung bestimmter Forderungen in Drittländern beteiligt sind[^155]
+# Personen, Unternehmen und Organisationen, die an der Durchsetzung bestimmter Forderungen in Drittländern beteiligt sind[^162]
 
 [^1]: SR 946.231
 [^2]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
@@ -2047,21 +2072,21 @@ Anhang 28
 [^28]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024 (AS 2024 598). Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316, 320).
 [^29]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
 [^30]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^31]: Fassung gemäss Ziff. I der V vom 30. Aug. 2023, in Kraft seit 30. Aug. 2023 um 18.00 Uhr (AS 2023 475).
+[^31]: Fassung gemäss Ziff. I der V vom 4. Nov. 2026, in Kraft seit 5. Nov. 2026 (AS 2026 600).
 [^32]: Eingefügt durch Ziff. I der V vom 30. Aug. 2023 (AS 2023 475). Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
 [^33]: Eingefügt durch Ziff. I der V vom 30. Aug. 2023, in Kraft seit 31. Okt. 2024 (AS 2024 598).
 [^34]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
 [^35]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
 [^36]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
 [^37]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024 (AS 2024 598). Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316, 320).
-[^38]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024 (AS 2024 598). Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
-[^39]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
-[^40]: Fassung gemäss Ziff. I der V vom 30. Aug. 2023, in Kraft seit 30. Aug. 2023 um 18.00 Uhr (AS 2023 475).
-[^41]: Eingefügt durch Ziff. I der V vom 30. Aug. 2023, in Kraft seit 30. Aug. 2023 um 18.00 Uhr (AS 2023 475).
-[^42]: Eingefügt durch Ziff. I der V vom 30. Aug. 2023 (AS 2023 475). Aufgehoben durch Ziff. I der V vom 14. Mai 2025, mit Wirkung seit 1. Juni 2025 (AS 2025 316).
-[^43]: SR 946.202.1
-[^44]: Eingefügt durch Ziff. I der V vom 30. Aug. 2023, in Kraft seit 30. Aug. 2023 um 18.00 Uhr (AS 2023 475).
-[^45]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
+[^38]: Fassung gemäss Ziff. I der V vom 4. Nov. 2026, in Kraft seit 5. Nov. 2026 (AS 2026 600).
+[^39]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024 (AS 2024 598). Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
+[^40]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
+[^41]: Fassung gemäss Ziff. I der V vom 30. Aug. 2023, in Kraft seit 30. Aug. 2023 um 18.00 Uhr (AS 2023 475).
+[^42]: Eingefügt durch Ziff. I der V vom 30. Aug. 2023, in Kraft seit 30. Aug. 2023 um 18.00 Uhr (AS 2023 475).
+[^43]: Eingefügt durch Ziff. I der V vom 30. Aug. 2023 (AS 2023 475). Aufgehoben durch Ziff. I der V vom 14. Mai 2025, mit Wirkung seit 1. Juni 2025 (AS 2025 316).
+[^44]: SR 946.202.1
+[^45]: Eingefügt durch Ziff. I der V vom 30. Aug. 2023, in Kraft seit 30. Aug. 2023 um 18.00 Uhr (AS 2023 475).
 [^46]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
 [^47]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
 [^48]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
@@ -2069,106 +2094,113 @@ Anhang 28
 [^50]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
 [^51]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
 [^52]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
-[^53]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
-[^54]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
-[^55]: Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
+[^53]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
+[^54]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
+[^55]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
 [^56]: Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
-[^57]: Aufgehoben durch Ziff. I der V vom 25. Febr. 2026, mit Wirkung seit 26. Febr. 2026 (AS 2026 91).
-[^58]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 661).
+[^57]: Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
+[^58]: Aufgehoben durch Ziff. I der V vom 25. Febr. 2026, mit Wirkung seit 26. Febr. 2026 (AS 2026 91).
 [^59]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 661).
-[^60]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
-[^61]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^62]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
-[^63]: Aufgehoben durch Ziff. I der V vom 25. Febr. 2026, mit Wirkung seit 26. Febr. 2026 (AS 2026 91).
-[^64]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
+[^60]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 661).
+[^61]: Eingefügt durch Ziff. I der V vom 14. Mai 2025 (AS 2025 316). Fassung gemäss Ziff. I der V vom 4. Nov. 2026, in Kraft seit 5. Nov. 2026 (AS 2026 600).
+[^62]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^63]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
+[^64]: Aufgehoben durch Ziff. I der V vom 25. Febr. 2026, mit Wirkung seit 26. Febr. 2026 (AS 2026 91).
 [^65]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
 [^66]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
-[^67]: Fassung gemäss Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
-[^68]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
+[^67]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
+[^68]: Fassung gemäss Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
 [^69]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
-[^70]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^71]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
-[^72]: Eingefügt durch Ziff. I 3 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^70]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
+[^71]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^72]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
 [^73]: Eingefügt durch Ziff. I 3 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
 [^74]: Eingefügt durch Ziff. I 3 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
-[^75]: Ausdruck gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^76]: Fassung gemäss Ziff. I 3 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^75]: Eingefügt durch Ziff. I 3 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^76]: Ausdruck gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^77]: Fassung gemäss Ziff. I 3 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
-[^78]: Eingefügt durch Ziff. I 3 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
-[^79]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
-[^80]: Fassung gemäss Ziff. I 3 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
-[^81]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
-[^82]: Aufgehoben durch Ziff. I der V vom 14. Mai 2025, mit Wirkung seit 1. Juni 2025 (AS 2025 316).
-[^83]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
-[^84]: In Kraft seit 12. April 2022 (Art. 33 Abs. 2 Bst. a).
-[^85]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^78]: Fassung gemäss Ziff. I 3 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^79]: Eingefügt durch Ziff. I 3 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^80]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
+[^81]: Fassung gemäss Ziff. I 3 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^82]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
+[^83]: Aufgehoben durch Ziff. I der V vom 14. Mai 2025, mit Wirkung seit 1. Juni 2025 (AS 2025 316).
+[^84]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
+[^85]: In Kraft seit 12. April 2022 (Art. 33 Abs. 2 Bst. a).
 [^86]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
 [^87]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
 [^88]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^89]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
-[^90]: Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
-[^91]: Eingefügt durch Ziff. I der V vom 14. Mai 2025 (AS 2025 316). Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
+[^89]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^90]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
+[^91]: Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
 [^92]: Eingefügt durch Ziff. I der V vom 14. Mai 2025 (AS 2025 316). Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
-[^93]: Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
-[^94]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
-[^95]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
+[^93]: Fassung gemäss Ziff. I der V vom 4. Nov. 2026, in Kraft seit 5. Nov. 2026 (AS 2026 600).
+[^94]: Eingefügt durch Ziff. I der V vom 14. Mai 2025 (AS 2025 316). Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
+[^95]: Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
 [^96]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
-[^97]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^98]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^99]: SR 952.0
-[^100]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^101]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 259).
+[^97]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
+[^98]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
+[^99]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^100]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^101]: SR 952.0
 [^102]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^103]: Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 661).
-[^104]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
-[^105]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^106]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^103]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 259).
+[^104]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^105]: Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 661).
+[^106]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 91).
 [^107]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^108]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 259).
-[^109]: Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
-[^110]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
-[^111]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024 (AS 2024 598). Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026, Abs. 1 Bst. f–h in Kraft seit 27. März 2026 (AS 2026 91).
-[^112]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^113]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^108]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^109]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^110]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 259).
+[^111]: Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
+[^112]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
+[^113]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024 (AS 2024 598). Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026, Abs. 1 Bst. f–h in Kraft seit 27. März 2026 (AS 2026 91).
 [^114]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^115]: Fassung gemäss Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
-[^116]: Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 661).
-[^117]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^118]: Eingefügt durch Ziff. I 3 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
-[^119]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
-[^120]: SR 946.202.1
-[^121]: Ausdruck gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 661). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^122]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 661).
-[^123]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
-[^124]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^125]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 661).
-[^126]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
-[^127]: SR 631.0
-[^128]: [AS 2021 481, 585, 888]
-[^129]: Aufgehoben durch Ziff. I der V vom 14. Mai 2025, mit Wirkung seit 1. Juni 2025 (AS 2025 316).
-[^130]: Eingefügt durch Ziff. I der V vom 30. Aug. 2023 (AS 2023 475). Aufgehoben durch Ziff. I der V vom 14. Mai 2025, mit Wirkung seit 1. Juni 2025 (AS 2025 316).
-[^131]: Eingefügt durch Ziff. I der V vom 30. Aug. 2023, in Kraft seit 30. Aug. 2023 um 18.00 Uhr (AS 2023 475).
-[^132]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024 (AS 2024 598). Aufgehoben durch Ziff. I der V vom 14. Mai 2025, mit Wirkung seit 1. Juni 2025 (AS 2025 316).
+[^115]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^116]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^117]: Fassung gemäss Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
+[^118]: Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 661).
+[^119]: Eingefügt durch Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^120]: Eingefügt durch Ziff. I 3 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
+[^121]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
+[^122]: SR 946.202.1
+[^123]: Ausdruck gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 661). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^124]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 661).
+[^125]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
+[^126]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^127]: AS 2006 2749; 2013 255, 2071, 2447, 5497; 2014 795, 2473, 4419, 4689; 2015 2725, 4817; 2016 659; 2020 4143
+[^128]: AS 2020 5381, 6393; 2021 158, 422
+[^129]: AS 2021 481, 585, 888
+[^130]: Fassung gemäss Ziff. I der V vom 4. Nov. 2026, in Kraft seit 5. Nov. 2026 (AS 2026 600).
+[^131]: Fassung gemäss Ziff. I der V vom 4. Nov. 2026, in Kraft seit 5. Nov. 2026 (AS 2026 600).
+[^132]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 661).
 [^133]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
-[^134]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
-[^135]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024 (AS 2024 598). Aufgehoben durch Ziff. I der V vom 14. Mai 2025, mit Wirkung seit 1. Juni 2025 (AS 2025 316).
-[^136]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024 (AS 2024 598). Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^137]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
-[^138]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024 (AS 2024 598). Aufgehoben durch Ziff. I der V vom 14. Mai 2025, mit Wirkung seit 1. Juni 2025 (AS 2025 316).
-[^139]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
-[^140]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 661).
-[^141]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025 (AS 2025 661). Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^142]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025 (AS 2025 661). Aufgehoben durch Ziff. I der V vom 18. Sept. 2026, mit Wirkung seit 19. Sept. 2026 (AS 2026 480).
-[^143]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026 (AS 2026 91). Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^144]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026 (AS 2026 91). Aufgehoben durch Ziff. I der V vom 18. Sept. 2026, mit Wirkung seit 19. Sept. 2026 (AS 2026 480).
-[^145]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
-[^146]: SR 514.511
-[^147]: SR 946.202.1
-[^148]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/480 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^149]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/597 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^150]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/598 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^151]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/597 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^152]: Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^153]: Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^154]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/480 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^155]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/480 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^134]: SR 631.0
+[^135]: [AS 2021 481, 585, 888]
+[^136]: Aufgehoben durch Ziff. I der V vom 14. Mai 2025, mit Wirkung seit 1. Juni 2025 (AS 2025 316).
+[^137]: Eingefügt durch Ziff. I der V vom 30. Aug. 2023 (AS 2023 475). Aufgehoben durch Ziff. I der V vom 14. Mai 2025, mit Wirkung seit 1. Juni 2025 (AS 2025 316).
+[^138]: Eingefügt durch Ziff. I der V vom 30. Aug. 2023, in Kraft seit 30. Aug. 2023 um 18.00 Uhr (AS 2023 475).
+[^139]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024 (AS 2024 598). Aufgehoben durch Ziff. I der V vom 14. Mai 2025, mit Wirkung seit 1. Juni 2025 (AS 2025 316).
+[^140]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
+[^141]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
+[^142]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024 (AS 2024 598). Fassung gemäss Ziff. I der V vom 4. Nov. 2026, in Kraft seit 5. Nov. 2026 (AS 2026 600).
+[^143]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024 (AS 2024 598). Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^144]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 31. Okt. 2024 (AS 2024 598).
+[^145]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024 (AS 2024 598). Aufgehoben durch Ziff. I der V vom 14. Mai 2025, mit Wirkung seit 1. Juni 2025 (AS 2025 316).
+[^146]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 1. Juni 2025 (AS 2025 316).
+[^147]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 661).
+[^148]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025 (AS 2025 661). Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^149]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025 (AS 2025 661). Aufgehoben durch Ziff. I der V vom 18. Sept. 2026, mit Wirkung seit 19. Sept. 2026 (AS 2026 480).
+[^150]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026 (AS 2026 91). Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^151]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026 (AS 2026 91). Aufgehoben durch Ziff. I der V vom 18. Sept. 2026, mit Wirkung seit 19. Sept. 2026 (AS 2026 480).
+[^152]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 19. Sept. 2026 (AS 2026 480).
+[^153]: SR 514.511
+[^154]: SR 946.202.1
+[^155]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/600 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^156]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/597 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^157]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/598 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^158]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/597 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^159]: Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+[^160]: Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+[^161]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/480 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^162]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/480 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
