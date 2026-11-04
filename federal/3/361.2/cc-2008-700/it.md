@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Ordinanza del 15 ottobre 2008 sul sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli dell'Ufficio federale di polizia (Ordinanza IPAS)"
 lang: "it"
-version: "2026-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2008-700-20261101-it-xml.xml"
+version: "2026-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20261105/it/xml/fedlex-data-admin-ch-eli-cc-2008-700-20261105-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema informatizzato di gestione e indice <br>informatizzato 
 
 (Ordinanza IPAS)
 
-del 15 ottobre 2008 (Stato 1° novembre 2026)
+del 15 ottobre 2008 (Stato 5 novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -29,7 +29,7 @@ ordina:
 
 <sup>1</sup>
 
-La presente ordinanza disciplina, per il sistema informatizzato IPAS, ai sensi degli articoli 12, 14 e 18 LSIP:
+La presente ordinanza disciplina, per il sistema informatizzato IPAS, ai sensi degli articoli 12 e 14 LSIP:[^2]
 
 - a. l’autorità responsabile e la vigilanza;
 - b. la struttura e il contenuto;
@@ -42,7 +42,7 @@ Il sistema d’informazione IPAS è composto dai seguenti sottosistemi:
 
 - a. il sistema di trattamento dei dati relativi alla cooperazione di polizia internazionale e intercantonale di cui all’articolo 12 LSIP;
 - b. il sistema d’informazione per l’identificazione di persone nell’ambito di perseguimenti penali e di ricerche di persone scomparse di cui all’articolo 14 LSIP;
-- c. il sistema di gestione delle pratiche e degli atti di fedpol di cui all’articolo 18 LSIP.
+- c. [^3] …
 
 ###### Art. 2 Autorità responsabile e vigilanza
 
@@ -75,7 +75,7 @@ Ogni categoria si suddivide nelle seguenti sottocategorie:
 - b. «Fascicoli», in cui sono registrati l’ubicazione dei fascicoli cartacei, i diritti d’accesso ai fascicoli e le indicazioni relative al prestito;
 - c. «Pratiche», in cui sono registrati la categoria secondo l’articolo 4 capoverso 1 cui appartengono i fascicoli, il loro stato d’avanzamento nonché dati sulla persona incaricata del fascicolo;
 - d. «Contenuto», in cui sono registrati i dati più dettagliati sugli antecedenti riguardanti le persone fisiche, le persone giuridiche e gli oggetti;
-- e. «Gestione delle pratiche e degli atti», funzione di gestione delle pratiche e degli atti.
+- e.[^4] …
 
 ###### Art. 4 Dati trattati in IPAS
 
@@ -94,21 +94,7 @@ L’IPAS contiene i seguenti dati e documenti:
 
 <sup>3</sup> I dati specifici sono elencati nell’allegato 1.
 
-###### Art. 5 Sistema di gestione delle pratiche e degli atti di fedpol
-
-<sup>1</sup> Il sistema di gestione delle pratiche e degli atti di fedpol serve a facilitare la gestione dei documenti e dei fascicoli relativi a pratiche concernenti persone fisiche, persone giuridiche od oggetti, eccetto i documenti e le iscrizioni relativi ai casi trattati nel sistema nazionale di indagine.[^2]
-
-<sup>2</sup> Esso può contenere tutte le comunicazioni, segnatamente le comunicazioni telefoniche, i messaggi di posta elettronica, le lettere e le comunicazioni via telefax indirizzati a fedpol o provenienti da quest’ultimo. Contiene in particolare le comunicazioni scambiate nel quadro della cooperazione con l’Ufficio europeo di polizia (Europol).
-
-<sup>3</sup>
-
-Esso dà accesso:
-
-- a. ai documenti specifici informatizzati, sotto forma di testo o di immagine, che si riferiscono a pratiche trattate da fedpol;
-- b. ai dati relativi alla trasmissione e allo stato dell’elaborazione dei documenti e dei fascicoli nonché a eventuali ricerche effettuate nei sistemi d’informazione accessibili a fedpol; e
-- c. all’ubicazione dei fascicoli e alle indicazioni relative al prestito.
-
-<sup>4</sup> I dati trattati nel sistema di gestione delle pratiche e degli atti di fedpol possono essere indicizzati per persona, oggetto o evento e connessi alle altre sottocategorie o ad altri sistemi d’informazione di fedpol. I dati che sono connessi ad altre sottocategorie o a un altro sistema d’informazione sottostanno alle regole di trattamento e alle restrizioni d’accesso applicabili a questi ultimi.
+###### Art. 5[^5]
 
 # Sezione 3: Diritti d’accesso e trattamento dei dati
 
@@ -122,19 +108,19 @@ Esso dà accesso:
 
 <sup>1</sup>
 
-Fedpol può, nell’ambito dell’assistenza amministrativa, trasmettere su richiesta le informazioni registrate nell’IPAS alle seguenti autorità, a condizione che tali dati siano necessari per l’adempimento dei loro compiti legali:[^3]
+Fedpol può, nell’ambito dell’assistenza amministrativa, trasmettere su richiesta le informazioni registrate nell’IPAS alle seguenti autorità, a condizione che tali dati siano necessari per l’adempimento dei loro compiti legali:[^6]
 
 - a. le autorità di polizia o di perseguimento penale federali, cantonali ed estere;
 - b. gli uffici centrali nazionali Interpol e la segreteria generale di Interpol;
-- c.[^4] i servizi della Segreteria di Stato della migrazione competenti per l’identificazione dei richiedenti l’asilo e delle persone bisognose di protezione e per l’adempimento dei compiti previsti dalla legge federale del 16 dicembre 2005[^5] sugli stranieri e dalla legge del 20 giugno 2014[^6] sulla cittadinanza;
+- c.[^7] i servizi della Segreteria di Stato della migrazione competenti per l’identificazione dei richiedenti l’asilo e delle persone bisognose di protezione e per l’adempimento dei compiti previsti dalla legge federale del 16 dicembre 2005[^8] sugli stranieri e dalla legge del 20 giugno 2014[^9] sulla cittadinanza;
 - d. Europol;
-- e. i servizi competenti dell’Ufficio federale della dogana e della sicurezza dei confini[^7];
+- e. i servizi competenti dell’Ufficio federale della dogana e della sicurezza dei confini[^10];
 - f. le rappresentanze svizzere all’estero competenti per il rilascio dei visti;
-- g.[^8] il Servizio delle attività informative della Confederazione, nel quadro delle sue attività secondo la LMSI;
-- h.[^9] il Servizio del casellario giudiziale dell’Ufficio federale di giustizia per l’identificazione di persone registrate nel casellario giudiziale informatizzato VOSTRA qualora si sospetti un errore nel collegamento dei dati;
-- i.[^10] i servizi centrali di coordinamento dei Cantoni per determinare se sussistono i presupposti legali per cancellare un profilo del DNA ai sensi degli articoli 16–19 della legge del 20 giugno 2003[^11] sui profili del DNA, nonché per cancellare i dati segnaletici di natura biometrica ai sensi degli articoli 17–21 dell’ordinanza del 6 dicembre 2013[^12] sul trattamento dei dati segnaletici di natura biometrica.
+- g.[^11] il Servizio delle attività informative della Confederazione, nel quadro delle sue attività secondo la LMSI;
+- h.[^12] il Servizio del casellario giudiziale dell’Ufficio federale di giustizia per l’identificazione di persone registrate nel casellario giudiziale informatizzato VOSTRA qualora si sospetti un errore nel collegamento dei dati;
+- i.[^13] i servizi centrali di coordinamento dei Cantoni per determinare se sussistono i presupposti legali per cancellare un profilo del DNA ai sensi degli articoli 16–19 della legge del 20 giugno 2003[^14] sui profili del DNA, nonché per cancellare i dati segnaletici di natura biometrica ai sensi degli articoli 17–21 dell’ordinanza del 6 dicembre 2013[^15] sul trattamento dei dati segnaletici di natura biometrica.
 
-<sup>2</sup> Sono fatte salve le disposizioni legali che disciplinano il trattamento di dati segnaletici, dati provenienti da Interpol, Europol, N-SIS, nonché dati sulla ricerca di persone scomparse e documenti d’identità.[^13]
+<sup>2</sup> Sono fatte salve le disposizioni legali che disciplinano il trattamento di dati segnaletici, dati provenienti da Interpol, Europol, N-SIS, nonché dati sulla ricerca di persone scomparse e documenti d’identità.[^16]
 
 ###### Art. 8 Ulteriori disposizioni sulla trasmissione dei dati
 
@@ -150,9 +136,9 @@ Fedpol può, nell’ambito dell’assistenza amministrativa, trasmettere su rich
 
 ###### Art. 9 Durata di conservazione dei dati
 
-<sup>1</sup> I dati registrati nell’IPAS che sono in correlazione con i dati dattiloscopici memorizzati nel sistema automatico d’identificazione delle impronte digitali (O del 6 dic. 2013[^14] sul trattamento dei dati segnaletici di natura biometrica) o con profili del DNA memorizzati nel sistema d’informazione basato sui profili del DNA (O del 3 dic. 2004[^15] sui profili del DNA) sono cancellati contemporaneamente ai dati corrispondenti memorizzati in questi sistemi d’informazione.[^16]
+<sup>1</sup> I dati registrati nell’IPAS che sono in correlazione con i dati dattiloscopici memorizzati nel sistema automatico d’identificazione delle impronte digitali (O del 6 dic. 2013[^17] sul trattamento dei dati segnaletici di natura biometrica) o con profili del DNA memorizzati nel sistema d’informazione basato sui profili del DNA (O del 3 dic. 2004[^18] sui profili del DNA) sono cancellati contemporaneamente ai dati corrispondenti memorizzati in questi sistemi d’informazione.[^19]
 
-<sup>1bis</sup> Sono escluse dalla cancellazione ai sensi del capoverso 1 le pratiche «hit» di cui all’allegato 1. Esse restano memorizzate finché nell’IPAS figura almeno una pratica con il numero di controllo del processo delle categorie «AFIS» o «DNA». Dopo la cancellazione degli ultimi dati ancora rimasti delle categorie «AFIS» o «DNA», la pratica «hit» resta memorizzata nell’IPAS per una durata massima di cinque anni.[^17]
+<sup>1bis</sup> Sono escluse dalla cancellazione ai sensi del capoverso 1 le pratiche «hit» di cui all’allegato 1. Esse restano memorizzate finché nell’IPAS figura almeno una pratica con il numero di controllo del processo delle categorie «AFIS» o «DNA». Dopo la cancellazione degli ultimi dati ancora rimasti delle categorie «AFIS» o «DNA», la pratica «hit» resta memorizzata nell’IPAS per una durata massima di cinque anni.[^20]
 
 <sup>2</sup> Al momento della cancellazione dei profili del DNA sono cancellati anche tutti gli altri dati conservati nell’IPAS relativi alla persona in questione, se non vi è altro materiale segnaletico che si riferisca alla stessa persona. Se gli altri dati conservati in IPAS non possono essere cancellati, la nota riguardante l’esistenza di un profilo del DNA nell’IPAS è cancellata contemporaneamente al profilo del DNA.
 
@@ -162,42 +148,42 @@ Fedpol può, nell’ambito dell’assistenza amministrativa, trasmettere su rich
 
 <sup>5</sup> I dati della categoria «Interpol» sono cancellati dopo dieci anni.
 
-<sup>6</sup> I dati della categoria «Europol» sono cancellati conformemente all’articolo 9 paragrafo 8 dell’Accordo del 24 settembre 2004[^18] tra la Confederazione svizzera e l’Ufficio europeo di polizia.
+<sup>6</sup> I dati della categoria «Europol» sono cancellati conformemente all’articolo 9 paragrafo 8 dell’Accordo del 24 settembre 2004[^21] tra la Confederazione svizzera e l’Ufficio europeo di polizia.
 
-<sup>7</sup> I dati della categoria «NSIS» trasmessi come informazioni supplementari nell’ambito della cooperazione con altri Stati Schengen sono cancellati conformemente all’articolo 45 dell’ordinanza N-SIS del 7 maggio 2008[^19].
+<sup>7</sup> I dati della categoria «NSIS» trasmessi come informazioni supplementari nell’ambito della cooperazione con altri Stati Schengen sono cancellati conformemente all’articolo 45 dell’ordinanza N-SIS del 7 maggio 2008[^22].
 
-<sup>8</sup> I dati del sistema di gestione delle pratiche e degli atti che non sono in correlazione con altre categorie sono cancellati dopo tre anni.
+<sup>8</sup> …[^23]
 
-###### Art. 9a[^20] Verbalizzazione delle cancellazioni
+###### Art. 9a[^24] Verbalizzazione delle cancellazioni
 
 I verbali delle cancellazioni sono conservati per un anno, a partire dal momento della cancellazione dei dati, separatamente dal sistema in cui sono trattati i dati personali. I verbali sono accessibili esclusivamente al consulente per la protezione dei dati dell’Ufficio e possono essere utilizzati unicamente per sorvegliare il rispetto delle disposizioni in materia di protezione dei dati.
 
-###### Art. 10[^21] Archiviazione
+###### Art. 10[^25] Archiviazione
 
-La consegna all’Archivio federale di dati contenuti nel sistema d’informazione è retta dall’articolo 38 della legge federale del 25 settembre 2020[^22] sulla protezione dei dati (LPD) e dalla legge federale del 26 giugno 1998[^23] sull’archiviazione.
+La consegna all’Archivio federale di dati contenuti nel sistema d’informazione è retta dall’articolo 38 della legge federale del 25 settembre 2020[^26] sulla protezione dei dati (LPD) e dalla legge federale del 26 giugno 1998[^27] sull’archiviazione.
 
 # Sezione 4: Protezione dei dati e sicurezza dei dati
 
 ###### Art. 11 Diritti delle persone interessate
 
-Il diritto d’accesso, il diritto alla rettifica e alla cancellazione dei dati è retto dalle disposizioni della LPD[^24]. Per i dati comunicati da Interpol è fatto salvo l’articolo 13 dell’ordinanza del 1° dicembre 1986[^25] sull’Ufficio centrale nazionale Interpol Berna. Per i dati comunicati da Europol è fatto salvo l’articolo 7 paragrafo 5 dell’Accordo del 24 settembre 2004[^26] tra la Confederazione Svizzera e l’Ufficio europeo di polizia. Per i dati che hanno una correlazione con una segnalazione in N-SIS è fatto salvo l’articolo 49 dell’ordinanza N-SIS del 7 maggio 2008[^27]. Per le iscrizioni nel sistema di gestione delle pratiche e degli atti di fedpol di dati che rientrano nella competenza della PGF è fatto salvo l’articolo 8 LSIP.
+Il diritto d’accesso, il diritto alla rettifica e alla cancellazione dei dati è retto dalle disposizioni della LPD[^28]. Per i dati comunicati da Interpol è fatto salvo l’articolo 13 dell’ordinanza del 1° dicembre 1986[^29] sull’Ufficio centrale nazionale Interpol Berna. Per i dati comunicati da Europol è fatto salvo l’articolo 7 paragrafo 5 dell’Accordo del 24 settembre 2004[^30] tra la Confederazione Svizzera e l’Ufficio europeo di polizia. Per i dati che hanno una correlazione con una segnalazione in N-SIS è fatto salvo l’articolo 49 dell’ordinanza N-SIS del 7 maggio 2008[^31]. …[^32]
 
-###### Art. 12[^28] Sicurezza dei dati
+###### Art. 12[^33] Sicurezza dei dati
 
 La sicurezza dei dati è garantita:
 
-- a.[^29] dall’ordinanza del 31 agosto 2022[^30] sulla protezione dei dati;
-- b.[^31] dall’ordinanza dell’8 novembre 2023[^32] sulla sicurezza delle informazioni.
+- a.[^34] dall’ordinanza del 31 agosto 2022[^35] sulla protezione dei dati;
+- b.[^36] dall’ordinanza dell’8 novembre 2023[^37] sulla sicurezza delle informazioni.
 
 ###### Art. 13 Verbalizzazione
 
-Ogni trattamento di dati nell’IPAS è verbalizzato. I verbali devono essere conservati per un anno. I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^33]
+Ogni trattamento di dati nell’IPAS è verbalizzato. I verbali devono essere conservati per un anno. I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^38]
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 14 Diritto previgente: abrogazione
 
-L’ordinanza IPAS del 21 novembre 2001[^34] è abrogata.
+L’ordinanza IPAS del 21 novembre 2001[^39] è abrogata.
 
 ###### Art. 15 Entrata in vigore
 
@@ -205,13 +191,13 @@ La presente ordinanza entra in vigore il 5 dicembre 2008.
 
 Allegato 1
 
-(art. 4 cpv. 3)
+(Art. 4 cpv. 3)
 
 # Catalogo dei dati
 
-## IPAS<br>(Categorie «AFIS-DNA», «Interpol», «Europol», «NSIS», «Ricerca di persone scomparse» e «Documenti d’identità»)
+## IPAS <br>(Categorie «AFIS-DNA», «Interpol», «Europol», «NSIS», «Ricerca di persone scomparse» e «Documenti d’identità»)
 
-## Sottocategoria «Dati di base» relativa alle persone fisiche
+Sottocategoria «Dati di base» relativa alle persone fisiche
 
 - 1. Numero
 - 2. Cognome
@@ -228,12 +214,12 @@ Allegato 1
 - 13. Documenti d’identità
 - 14. Nomi controllati/identità accertata
 - 15. Data del decesso
-- 16. Connotati <br> (segni particolari, altezza, colore degli occhi, della pelle e dei capelli)
+- 16. Connotati<br> (segni particolari, altezza, colore degli occhi, della pelle e dei capelli)
 - 17. Pseudonimi e caratteristiche
 - 18. Identità o non identità con un’altra persona dallo stesso nome registrata nel sistema
 - 19. Persone che vivono nella stessa economia domestica
 
-## Sottocategoria «Dati di base» relativa alle persone giuridiche
+Sottocategoria «Dati di base» relativa alle persone giuridiche
 
 - 1. Numero
 - 2. Nome
@@ -246,7 +232,7 @@ Allegato 1
 - 9. Altri nomi e caratteristiche
 - 10. Identità o non identità con un’altra persona dallo stesso nome registrata nel sistema
 
-## Sottocategoria «Dati di base» relativa agli oggetti
+Sottocategoria «Dati di base» relativa agli oggetti
 
 - 1. Numero
 - 2. Nome dell’oggetto
@@ -257,7 +243,7 @@ Allegato 1
 - 7. Indirizzo
 - 8. Identità o non identità con un altro oggetto dallo stesso nome registrato nel sistema
 
-## Sottocategoria «Fascicoli» relativa alle persone fisiche o giuridiche e agli oggetti
+Sottocategoria «Fascicoli» relativa alle persone fisiche o giuridiche e agli oggetti
 
 - 1. Numero
 - 2. Collaboratore che ha aperto il fascicolo
@@ -268,7 +254,7 @@ Allegato 1
 - 7. Data dei documenti del fascicolo
 - 8. Osservazioni
 
-## Sottocategoria «Pratiche» relativa alle persone fisiche o giuridiche e agli oggetti
+Sottocategoria «Pratiche» relativa alle persone fisiche o giuridiche e agli oggetti
 
 - 1. Numero
 - 2. Tipo (entrata/uscita, autorità emittente o destinatario)
@@ -288,34 +274,22 @@ Allegato 1
 - 16. Numero del documento
 - 17. Testo della fase
 
-## Sottocategoria «Contenuti» relativa alle persone fisiche o giuridiche e agli oggetti
+Sottocategoria «Contenuti» relativa alle persone fisiche o giuridiche e agli oggetti
 
 - 1. Numero del controllo del processo (impronte digitali e/o DNA)
 - 2. Esistenza di un profilo di DNA in CODIS
 - 3. Tipo (informazioni sulle fotografie, le impronte digitali e i profili di DNA disponibili)
 - 4. Osservazioni (domande e risposte inerenti alla pratica)
 - 5. «Hit» (confronti effettuati, risultato)
-- 6. Misure[^35]
-- 7. Osservazioni (testo libero di 600 caratteri con antecedenti e fattispecie relativi alla persona o all’oggetto)[^36]
+- 6. Misure[^40]
+- 7. Osservazioni (testo libero di 600 caratteri con antecedenti e fattispecie relativi alla persona o all’oggetto)[^41]
 - 8. Ulteriori osservazioni
-
-## Sistema di gestione delle pratiche e degli atti di fedpol
-
-- 1. Operazione (nome, descrizione dell’operazione; data e nome d’utente)
-- 2. Fascicolo (numero, genere, categoria e descrizione del fascicolo; data d’esecuzione, osservazioni e nome d’utente)
-- 3. Comunicazione (numero, tipo e genere di comunicazione; collegamento con il sistema principale o con un altro sistema d’informazione; data, ora e autore della registrazione; data e luogo d’entrata/uscita; mittente/destinatario; descrizione sommaria della comunicazione; termine; utente e data d’esecuzione)
-- 4. Attribuzione della comunicazione (destinatari per il trattamento, termine per il trattamento, indicazioni in merito ai lavori effettuati)
-- 5. Documenti (numero, titolo e tipo di documenti, ubicazione, beneficiari di un prestito, data del prestito)
-- 6. Persone fisiche (identità completa, verifica dell’identità, nome dei genitori, stato civile, indirizzo, luogo di nascita, pseudonimi, persone che vivono nella stessa economia domestica)
-- 7. Persone giuridiche (nome, forma giuridica, verifica dell’identità, indirizzo)
-- 8. Veicoli (tipo, genere, marca, Paese, numero di targa, descrizione del veicolo, indicazioni relative al proprietario)
-- 9. Oggetti (numero, tipo, osservazioni)
 
 Allegato 2
 
-(art. 6 cpv. 2)
+(Art. 6 cpv. 2)
 
-# Diritti d’accesso a IPAS
+# Diritti di accesso a IPAS
 
 G = Get (visualizzare)
 
@@ -323,85 +297,83 @@ A = Add (visualizzare, introdurre dati, modificare e cancellare i dati registrat
 
 ## Servizi
 
-|  | AFIS-DNA |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | RICERCA SCOM-PARSI |  |  |  | DOC. D’IDENTI-TÀ |  |  |  | GPA |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO |  |
-| Divisione Sistemi nazionali di polizia | G |  | G |  | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | A |
-| Divisione AFIS-DNA | A | A | A | A | A | G | G | G | A | G | G | G | A | G | G | G | A | G | G |  | A | G | G |  | A |
-| Sezione Documenti d’identità e ricerca di persone scomparse | G |  |  |  | A | G | G |  | A | G | G |  | A | G | G |  | A | A | A | A | A | A | A | A | A |
-| Uffici centrali Esplosivi e Armi | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Settore Tifoseria violenta | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
+|  | AFIS-DNA | INTERPOL | EUROPOL | NSIS | RICERCA SCOMPARSI | DOC. D’IDENTITÀ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO |
+| Divisione Sistemi nazionali di polizia | G |  | G |  | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  |
+| Divisione AFIS-DNA | A | A | A | A | A | G | G | G | A | G | G | G | A | G | G | G | A | G | G |  | A | G | G |  |
+| Sezione Documenti d’identità e ricerca di persone scomparse | G | G | G |  | A | G | G |  | A | G | G |  | A | G | G |  | A | A | A | A | A | A | A | A |
+| Uffici centrali Esplosivi e Armi | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Settore Tifoseria violenta | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
 
 ## Polizia giudiziaria federale
 
-|  | AFIS-DNA |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | RICERCA<br> SCOMPARSI |  |  | DOC.<br> D’IDENTITÀ |  |  | GPA |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO |  |
-| PGF | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | A |
-| Servizio di protezione dei testimoni | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | G |
-| Divisione Coordinazione | G | G | G | G | A | A | A | A | A | G | G | G | A | G | G | G | A | G | G |  | A | G | G |  | A |
-| Commissariato Controllo JANUS & IPAS | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | A |
-| Controllo IPAS | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+|  | AFIS-DNA | INTERPOL | EUROPOL | NSIS | RICERCA SCOMPARSI | DOC. D’IDENTITÀ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO |
+| PGF | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  |
+| Servizio di protezione dei testimoni | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  |
+| Divisione Coordinazione | G | G | G | G | A | A | A | A | A | G | G | G | A | G | G | G | A | G | G |  | A | G | G |  |
+| Commissariato Controllo JANUS & IPAS | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  |
+| Controllo IPAS | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 
 ## Cooperazione internazionale di polizia
 
-|  | AFIS-DNA | INTERPOL | EUROPOL | NSIS | RICERCA SCOMPARSI | DOC. D’IDENTITÀ | GPA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |  |
-| Centrale operativa e d’allarme – SIRENE CH | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
-| Divisione Cooperazione operativa di polizia: commissariato Gestione informazioni | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
-| Commissariato CCPD/Europol | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
-| Commissariato Addetti di polizia | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | A |
-| Commissariato Identificazioni internazionali | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
-| Unità nazionale incaricata del trattamento dei dati dei passeggeri aerei (Unità d’informazione sui passeggeri, UIP) |  |  |  |  | G | G | G | G | G | G | G | G | G | G | G | G |  |  |  |  | G | G | G |  | A |
+|  | AFIS-DNA | INTERPOL | EUROPOL | NSIS | RICERCA SCOMPARSI | DOC. D’IDENTITÀ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO |
+| Centrale operativa e d’allarme – SIRENE CH | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  |
+| Divisione Cooperazione operativa di polizia: commissariato Gestione informazioni | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  |
+| Commissariato CCPD/Europol | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  |
+| Commissariato Addetti di polizia | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  |
+| Commissariato Identificazioni internazionali | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  |
+| Unità nazionale incaricata del trattamento dei dati dei passeggeri aerei (Unità d’informazione sui passeggeri, UIP) |  |  |  |  | G | G | G | G | G | G | G | G | G | G | G | G |  |  |  |  | G | G | G |  |
 
 ## Stato maggiore
 
-|  | AFIS-DNA |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | RICERCA SCOM-PARSI |  |  |  | DOC. D’IDENTI-TÀ |  |  |  | GPA |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO |  |
-| Consulente per la protezione dei dati | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |
-| Servizio giuridico | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Ufficio di comunicazione in materia di riciclaggio di denaro | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | A |
+|  | AFIS-DNA | INTERPOL | EUROPOL | NSIS | RICERCA SCOMPARSI | DOC. D’IDENTITÀ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO |
+| Consulente per la protezione dei dati | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |
+| Servizio giuridico | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Ufficio di comunicazione in materia di riciclaggio di denaro | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
 
 ## Servizio federale di sicurezza
 
-|  | AFIS-DNA |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | RICERCA SCOM-PARSI |  |  |  | DOC. D’IDENTI-TÀ |  |  |  | GPA |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO |  |
-| Settore Analisi dei rischi | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Commissariato Sicurezza dei magistrati e delle rappresentanze estere | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Commissariato Sicurezza dei visitatori stranieri | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
+|  | AFIS-DNA | INTERPOL | EUROPOL | NSIS | RICERCA SCOMPARSI | DOC. D’IDENTITÀ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO |
+| Settore Analisi dei rischi | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Commissariato Sicurezza dei magistrati e delle rappresentanze estere | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Commissariato Sicurezza dei visitatori stranieri | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
 
 ## Fornitore di servizi informatici
 
-|  | AFIS-DNA |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | RICERCA SCOM-PARSI |  |  |  | DOC. D’IDENTI-TÀ |  |  |  | GPA |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO |  |
-| Responsabile di progetto e amministratori <br>del sistema | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |
+|  | AFIS-DNA | INTERPOL | EUROPOL | NSIS | RICERCA SCOMPARSI | DOC. D’IDENTITÀ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO |
+| Responsabile di progetto e amministratori del sistema | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |
 
 ## Dipartimento federale della difesa, della protezione della popolazione e dello sport
 
 ### Servizio delle attività informative della Confederazione
 
-|  | AFIS-DNA |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | RICERCA SCOM-PARSI |  |  |  | DOC. D’IDENTI-TÀ |  |  |  | GPA |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO |  |
-| Lotta contro il terrorismo | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Lotta contro l’estremismo | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| SI/Controspionaggio | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Non proliferazione | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Centro federale di situazione | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Ricerca Svizzera | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| OPSEC | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Sensori trasversali | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Rilevamento dei dati/smistamento | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| OSINT | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Servizio degli stranieri | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-|  | AFIS-DNA |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | RICERCA SCOM-PARSI |  |  |  | DOC. D’IDENTI-TÀ |  |  |  | GPA |
-|  | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO |  |
-| analisi | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| ComCenter | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
+|  | AFIS-DNA | INTERPOL | EUROPOL | NSIS | RICERCA SCOMPARSI | DOC. D’IDENTITÀ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO | D-B | FA | PR | CO |
+| Lotta contro il terrorismo | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Lotta contro l’estremismo | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| SI/Controspionaggio | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Non proliferazione | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Centro federale di situazione | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Ricerca Svizzera | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| OPSEC | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Sensori trasversali | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Rilevamento dei dati/smistamento | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| OSINT | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Servizio degli stranieri | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Analisi | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| ComCenter | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
 
 Legenda
 
@@ -425,41 +397,44 @@ PR Pratiche
 
 CO Contenuto
 
-GPA Sistema di gestione delle pratiche e degli atti di fedpol
-
 [^1]: RS 361
-[^2]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
-[^3]: Nuovo testo giusta l’all. 4 cifra II n. 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^4]: Nuovo testo giusta l’all. l cifra II n. 5 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
-[^5]: RS 142.20
-[^6]: RS 141.0
-[^7]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^8]: Introdotta dall’all. 4 cifra II n. 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^9]: Introdotta dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica (RU 2014 163). Nuovo testo giusta l’all. 10 cifra II n. 14 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
-[^10]: Introdotta dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^11]: RS 363
-[^12]: RS 361.3
-[^13]: Introdotto dall’all. 4 cifra II n. 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^14]: RS 361.3
-[^15]: RS 363.1
-[^16]: Nuovo testo giusta l’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^17]: Introdotto dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^18]: RS 0.362.2
-[^19]: [RU 2008 2229, 4943 cifra I n. 21, 6305 all. n. 17; 2009 6937 all. 4 cifra II n. 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
-[^20]: Introdotto dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica (RU 2014 163). Nuovo testo giusta l’all. 2 cifra II n. 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^21]: Nuovo testo giusta l’all. 2 cifra II n. 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^22]: RS 235.1
-[^23]: RS 152.1
-[^24]: RS 235.1
-[^25]: [RU 1986 2318, 1987 279, 1992 1618 all. n. 5, 1993 1962 art. 36 n. 7, 1996 3097, 1998 1561, 2001 3316, 2005 1351, 2008 4943 I 11, 2012 6731 all. n. 6. RU 2013 2201 art. 18]. Vedi ora l’art. 16 dell’O Interpol del 21 giu. 2013 (RS 366.1).
-[^26]: RS 0.362.2
-[^27]: [RU 2008 2229, 4943 cifra I n. 21, 6305 all. n. 17; 2009 6937 all. 4 cifra II n. 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
-[^28]: Nuovo testo giusta l’all. n. 19 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^29]: Nuovo testo giusta l’all. 2 cifra II n. 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^30]: RS 235.11
-[^31]: Nuovo testo giusta l’all. 2 cifra II n. 19 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^32]: RS 128.1
-[^33]: Nuovo testo del per. giusta l’all. 2 cifra II n. 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^34]: [RU 2002 111, 2004 4813 all. n.10, 2006 945]
-[^35]: I campi di dati di cui ai n. 1–6 sono utilizzati solo per la categoria «AFIS-DNA».
-[^36]: Il campo di dati di cui al n. 7 è utilizzato solo per le categorie «Interpol», «Ricerca di persone scomparse» e «Documenti d’identità».
+[^2]: Nuovo testo giusta la cifra I dell’O del 18 set. 2026, in vigore dal 5 nov. 2026 (RU 2026 504).
+[^3]: Abrogata dalla cifra I dell’O del 18 set. 2026, con effetto dal 5 nov. 2026 (RU 2026 504).
+[^4]: Abrogata dalla cifra I dell’O del 18 set. 2026, con effetto dal 5 nov. 2026 (RU 2026 504).
+[^5]: Abrogato dalla cifra I dell’O del 18 set. 2026, con effetto dal 5 nov. 2026 (RU 2026 504).
+[^6]: Nuovo testo giusta l’all. 4 cifra II n. 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^7]: Nuovo testo giusta l’all. l cifra II n. 5 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
+[^8]: RS 142.20
+[^9]: RS 141.0
+[^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^11]: Introdotta dall’all. 4 cifra II n. 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^12]: Introdotta dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica (RU 2014 163). Nuovo testo giusta l’all. 10 cifra II 14 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^13]: Introdotta dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^14]: RS 363
+[^15]: RS 361.3
+[^16]: Introdotto dall’all. 4 cifra II n. 16 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^17]: RS 361.3
+[^18]: RS 363.1
+[^19]: Nuovo testo giusta l’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^20]: Introdotto dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^21]: RS 0.362.2
+[^22]: [RU 2008 2229, 4943 n. I 21, 6305 all. n. 17; 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
+[^23]: Abrogato dalla cifra I dell’O del 18 set. 2026, con effetto dal 5 nov. 2026 (RU 2026 504).
+[^24]: Introdotto dall’all. n. 2 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica (RU 2014 163). Nuovo testo giusta l’all. 2 cifra II n. 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^25]: Nuovo testo giusta l’all. 2 cifra II n. 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^26]: RS 235.1
+[^27]: RS 152.1
+[^28]: RS 235.1
+[^29]: [RU 1986 2318, 1987 279, 1992 1618 all. n. 5, 1993 1962 art. 36 n. 7, 1996 3097, 1998 1561, 2001 3316, 2005 1351, 2008 4943 I 11, 2012 6731 all. n. 6. RU 2013 2201 art. 18]. Vedi ora l’art. 16 dell’O Interpol del 21 giu. 2013 (RS 366.1).
+[^30]: RS 0.362.2
+[^31]: [RU 2008 2229, 4943 n. I 21, 6305 all. n. 17; 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
+[^32]: Ultimo per. abrogato dalla cifra I dell’O del 18 set. 2026, con effetto dal 5 nov. 2026 (RU 2026 504).
+[^33]: Nuovo testo giusta l’all. n. 19 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^34]: Nuovo testo giusta l’all. 2 cifra II n. 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^35]: RS 235.11
+[^36]: Nuovo testo giusta l’all. 2 cifra II n. 19 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^37]: RS 128.1
+[^38]: Nuovo testo del per. giusta l’all. 2 cifra II n. 43 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^39]: [RU 2002 111, 2004 4813 all. n.10, 2006 945]
+[^40]: I campi di dati di cui ai n. 1–6 sono utilizzati solo per la categoria «AFIS-DNA».
+[^41]: Il campo di dati di cui al n. 7 è utilizzato solo per le categorie «Interpol», «Ricerca di persone scomparse» e «Documenti d’identità».
