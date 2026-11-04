@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Verordnung vom 15. Oktober 2008 über das informatisierte Personennachweis, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung)"
 lang: "de"
-version: "2026-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2008-700-20261101-de-xml.xml"
+version: "2026-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20261105/de/xml/fedlex-data-admin-ch-eli-cc-2008-700-20261105-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das informatisierte Personennachweis‑, <br>Aktennachweis-
 
 (IPAS-Verordnung)
 
-vom 15. Oktober 2008 (Stand am 1. November 2026)
+vom 15. Oktober 2008 (Stand am 5. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -29,7 +29,7 @@ verordnet:
 
 <sup>1</sup>
 
-Diese Verordnung regelt für das Informationssystem IPAS nach Artikel 12, 14 und 18 BPI:
+Diese Verordnung regelt für das Informationssystem IPAS nach den Artikeln 12 und 14 BPI:[^2]
 
 - a. die verantwortliche Behörde und die Aufsicht;
 - b. die Struktur und den Inhalt;
@@ -42,7 +42,7 @@ Das Informationssystem IPAS setzt sich aus folgenden Subsystemen zusammen:
 
 - a. System internationale und interkantonale Polizeikooperation nach Artikel 12 BPI;
 - b. System zur Personenidentifikation im Rahmen der Strafverfolgung und bei der Suche nach vermissten Personen nach Artikel 14 BPI;
-- c. Geschäfts- und Aktenverwaltungssystem von fedpol nach Artikel 18 BPI.
+- c.[^3] ...
 
 ###### Art. 2 Verantwortliche Behörde und Aufsicht
 
@@ -75,7 +75,7 @@ Jede Kategorie ist in die folgenden Unterkategorien unterteilt:
 - b. *Dossiers*; darin werden der Standort der Akten, Angaben über das Recht auf Dossierzugriff und Angaben über die Aktenausleihe gespeichert;
 - c. *Geschäfte*; darin werden die Kategorie des Dossiers gemäss Artikel 4 Absatz 1, der Stand der Arbeit und Angaben über die mit der Bearbeitung des Dossiers betraute Person gespeichert.
 - d. *Geschäftsinhalt*; darin werden Detailangaben über Vorgänge betreffend natürliche und juristische Personen beziehungsweise Objekte gespeichert.
-- e. *Geschäfts- und Aktenverwaltung*; eine Funktion für die Geschäfts- und Aktenverwaltung.
+- e.[^4] ...
 
 ###### Art. 4 Im IPAS bearbeitete Daten
 
@@ -94,21 +94,7 @@ Das IPAS enthält die folgenden Daten und Unterlagen:
 
 <sup>3</sup> Die spezifischen Daten, werden in Anhang 1 aufgelistet.
 
-###### Art. 5 Geschäfts- und Aktenverwaltungssystem von fedpol
-
-<sup>1</sup> Das Geschäfts- und Aktenverwaltungssystem von fedpol dient dazu, die Verwaltung der Unterlagen und Dossiers zu erleichtern, die sich auf Geschäfte beziehen, die natürliche und juristische Personen oder Objekte betreffen; ausgenommen sind Unterlagen und fallbezogene Einträge zu Geschäften, die im Nationalen Ermittlungssystem bearbeitet werden.[^2]
-
-<sup>2</sup> Das Geschäfts- und Aktenverwaltungssystem von fedpol kann alle Mitteilungen umfassen, insbesondere solche, die per Telefon, E-Mails, Briefe und Fax an fedpol gerichtet sind oder von ihm ausgehen. Es umfasst insbesondere die im Rahmen der Zusammenarbeit mit dem Europäischen Polizeiamt (Europol) ergangenen Mitteilungen.
-
-<sup>3</sup>
-
-Es erlaubt den Zugriff auf:
-
-- a. spezifische, in Text- oder Bildform gespeicherte Unterlagen, die sich auf Geschäfte von fedpol beziehen;
-- b. Daten über die Übermittlung und Bearbeitung von Unterlagen und Dossiers wie auch über allfällige Recherchen die in den von fedpol zugänglichen Informationssystemen gemacht wurden;
-- c. den Standort der Akten und Angaben über die Aktenausleihe.
-
-<sup>4</sup> Die im Geschäfts- und Aktenverwaltungssystem von fedpol bearbeiteten Daten können nach Personen, Objekten oder Ereignissen klassifiziert und mit anderen Unterkategorien oder Informationssystemen von fedpol verknüpft werden. Für Daten, die mit anderen Unterkategorien oder einem anderen Informationssystem verknüpft sind, gelten die Bearbeitungsbestimmungen und Zugriffsbeschränkungen der jeweiligen Systeme.
+###### Art. 5[^5]
 
 # 3. Abschnitt: Zugriffsberechtigungen und Datenbearbeitung
 
@@ -122,19 +108,19 @@ Es erlaubt den Zugriff auf:
 
 <sup>1</sup>
 
-Fedpol kann im Rahmen der Amtshilfe aus dem IPAS stammende Daten folgenden Behörden auf Anfrage bekannt geben, soweit die Daten zur Erfüllung der gesetzlichen Aufgabe der anfragenden Behörde erforderlich sind:[^3]
+Fedpol kann im Rahmen der Amtshilfe aus dem IPAS stammende Daten folgenden Behörden auf Anfrage bekannt geben, soweit die Daten zur Erfüllung der gesetzlichen Aufgabe der anfragenden Behörde erforderlich sind:[^6]
 
 - a. den Polizei- oder Strafverfolgungsbehörden des Bundes, der Kantone und des Auslandes;
 - b. dem Nationalen Zentralbüros Interpol und das Generalsekretariat Interpol;
-- c.[^4] den Diensten des Staatssekretariates für Migration, die für die Identifikation von Flüchtlingen und Schutzbedürftigen sowie für die Erfüllung der Aufgaben laut Bundesgesetz vom 16. Dezember 2005[^5] über die Ausländerinnen und Ausländer und laut Bürgerrechtsgesetz vom 20. Juni 2014[^6] zuständig sind;
+- c.[^7] den Diensten des Staatssekretariates für Migration, die für die Identifikation von Flüchtlingen und Schutzbedürftigen sowie für die Erfüllung der Aufgaben laut Bundesgesetz vom 16. Dezember 2005[^8] über die Ausländerinnen und Ausländer und laut Bürgerrechtsgesetz vom 20. Juni 2014[^9] zuständig sind;
 - d. Europol;
-- e. den zuständigen Diensten des Bundesamtes für Zoll und Grenzsicherheit[^7];
+- e. den zuständigen Diensten des Bundesamtes für Zoll und Grenzsicherheit[^10];
 - f. den für die Erteilung von Visa zuständigen schweizerischen Vertretungen im Ausland;
-- g.[^8] dem Nachrichtendienst des Bundes, im Rahmen seiner Tätigkeiten nach dem BWIS;
-- h.[^9] der registerführenden Stelle im Bundesamt für Justiz für die Personenidentifikation im Strafregister-Informationssystem VOSTRA beim Verdacht auf falsch verknüpfte Daten;
-- i.[^10] den zentralen Koordinationsstellen der Kantone für die Abklärung der gesetzlichen Voraussetzungen für die Löschung von Profilen nach den Artikeln 16–19 des DNA-Profil-Gesetzes vom 20. Juni 2003[^11] sowie für die Löschung der biometrischen erkennungsdienstlichen Daten nach den Artikeln 17–21 der Verordnung vom 6. Dezember 2013[^12] über die Bearbeitung biometrischer erkennungsdienstlicher Daten.
+- g.[^11] dem Nachrichtendienst des Bundes, im Rahmen seiner Tätigkeiten nach dem BWIS;
+- h.[^12] der registerführenden Stelle im Bundesamt für Justiz für die Personenidentifikation im Strafregister-Informationssystem VOSTRA beim Verdacht auf falsch verknüpfte Daten;
+- i.[^13] den zentralen Koordinationsstellen der Kantone für die Abklärung der gesetzlichen Voraussetzungen für die Löschung von Profilen nach den Artikeln 16–19 des DNA-Profil-Gesetzes vom 20. Juni 2003[^14] sowie für die Löschung der biometrischen erkennungsdienstlichen Daten nach den Artikeln 17–21 der Verordnung vom 6. Dezember 2013[^15] über die Bearbeitung biometrischer erkennungsdienstlicher Daten.
 
-<sup>2</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Behandlung von erkennungsdienstlichen Daten, Daten aus Interpol, Europol, N-SIS sowie Daten über die Nachforschung nach vermissten Personen und Ausweisen.[^13]
+<sup>2</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Behandlung von erkennungsdienstlichen Daten, Daten aus Interpol, Europol, N-SIS sowie Daten über die Nachforschung nach vermissten Personen und Ausweisen.[^16]
 
 ###### Art. 8 Weitere Bestimmungen zur Weitergabe von Daten
 
@@ -150,9 +136,9 @@ Fedpol kann im Rahmen der Amtshilfe aus dem IPAS stammende Daten folgenden Behö
 
 ###### Art. 9 Aufbewahrungsdauer
 
-<sup>1</sup> Die im IPAS gespeicherten Daten, die einen Bezug aufweisen zu den im Automatischen Fingerabdruck-Identifizierungssystem (V vom 6. Dez. 2013[^14] über die Bearbeitung biometrischer erkennungsdienstlicher Daten) gespeicherten Daten oder zu den im DNA-Profil-Informationssystem (DNA-Profil-Verordnung vom 3. Dez. 2004[^15]) gespeicherten DNA-Profilen, werden gleichzeitig mit den entsprechenden, in diesen Informationssystemen abgelegten Daten gelöscht.[^16]
+<sup>1</sup> Die im IPAS gespeicherten Daten, die einen Bezug aufweisen zu den im Automatischen Fingerabdruck-Identifizierungssystem (V vom 6. Dez. 2013[^17] über die Bearbeitung biometrischer erkennungsdienstlicher Daten) gespeicherten Daten oder zu den im DNA-Profil-Informationssystem (DNA-Profil-Verordnung vom 3. Dez. 2004[^18]) gespeicherten DNA-Profilen, werden gleichzeitig mit den entsprechenden, in diesen Informationssystemen abgelegten Daten gelöscht.[^19]
 
-<sup>1bis</sup> Ausgenommen von der Löschung nach Absatz 1 sind die «Hit»-Geschäfte nach Anhang 1. Sie bleiben gespeichert, solange mindestens ein Geschäft mit einer Prozesskontrollnummer der Kategorie AFIS oder DNA im IPAS verbleibt. Nach der Löschung der letzten noch verbliebenen Daten der Kategorien AFIS oder DNA bleibt das «Hit»-Geschäft noch während einer Dauer von höchstens 5 Jahren im IPAS gespeichert.[^17]
+<sup>1bis</sup> Ausgenommen von der Löschung nach Absatz 1 sind die «Hit»-Geschäfte nach Anhang 1. Sie bleiben gespeichert, solange mindestens ein Geschäft mit einer Prozesskontrollnummer der Kategorie AFIS oder DNA im IPAS verbleibt. Nach der Löschung der letzten noch verbliebenen Daten der Kategorien AFIS oder DNA bleibt das «Hit»-Geschäft noch während einer Dauer von höchstens 5 Jahren im IPAS gespeichert.[^20]
 
 <sup>2</sup> Bei der Löschung der DNA-Profile werden auch alle anderen, im IPAS aufbewahrten Daten der betroffenen Person gelöscht, wenn sich kein weiteres erkennungsdienstliches Material auf dieselbe Person bezieht. Können die weiteren im IPAS gespeicherten Daten nicht gelöscht werden, so ist gleichzeitig mit der Löschung des DNA-Profils auch der Vermerk über das Bestehen eines solchen Profils im IPAS zu löschen.
 
@@ -162,42 +148,42 @@ Fedpol kann im Rahmen der Amtshilfe aus dem IPAS stammende Daten folgenden Behö
 
 <sup>5</sup> Die in der Kategorie *Interpol* gespeicherten Daten werden nach zehn Jahren gelöscht.
 
-<sup>6</sup> Die in der Kategorie *Europol* gespeicherten Daten werden entsprechend Artikel 9 Ziffer 8 des Abkommen vom 24. September 2004[^18] zwischen der Schweiz und dem Europäischen Polizeiamt gelöscht.
+<sup>6</sup> Die in der Kategorie *Europol* gespeicherten Daten werden entsprechend Artikel 9 Ziffer 8 des Abkommen vom 24. September 2004[^21] zwischen der Schweiz und dem Europäischen Polizeiamt gelöscht.
 
-<sup>7</sup> Die in der Kategorie *N-SIS* gespeicherten Daten, die als Zusatzinformation im Rahmen der Zusammenarbeit mit anderen Schengen-Staaten übermittelt wurden, werden gemäss Artikel 45 der N-SIS Verordnung vom 7. Mai 2008[^19] gelöscht.
+<sup>7</sup> Die in der Kategorie *N-SIS* gespeicherten Daten, die als Zusatzinformation im Rahmen der Zusammenarbeit mit anderen Schengen-Staaten übermittelt wurden, werden gemäss Artikel 45 der N-SIS Verordnung vom 7. Mai 2008[^22] gelöscht.
 
-<sup>8</sup> Die im Geschäfts- und Aktenverwaltungssystem, gespeicherten Daten, die keinen Bezug aufweisen zu anderen Kategorien werden nach drei Jahren gelöscht.
+<sup>8</sup> ... [^23]
 
-###### Art. 9a[^20] Protokollierung der Löschmutationen
+###### Art. 9a[^24] Protokollierung der Löschmutationen
 
 Die Löschmutationen werden ab dem Zeitpunkt der Löschung der Daten während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt. Sie sind ausschliesslich der Datenschutzberaterin oder dem Datenschutzberater des Amtes zugänglich und dürfen nur zur Überwachung der Datenschutzvorschriften verwendet werden.
 
-###### Art. 10[^21] Archivierung
+###### Art. 10[^25] Archivierung
 
-Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv richtet sich nach Artikel 38 des Datenschutzgesetzes vom 25. September 2020[^22] (DSG) und nach dem Archivierungsgesetz vom 26. Juni 1998[^23].
+Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv richtet sich nach Artikel 38 des Datenschutzgesetzes vom 25. September 2020[^26] (DSG) und nach dem Archivierungsgesetz vom 26. Juni 1998[^27].
 
 # 4. Abschnitt: Datenschutz und Datensicherheit
 
 ###### Art. 11 Rechte der Betroffenen
 
-Das Recht auf Auskunft, Berichtigung oder Löschung von Daten richtet sich nach den Bestimmungen des DSG[^24]. Für Daten, die durch Interpol vermittelt wurden, bleibt Artikel 13 der Verordnung vom 1. Dezember 1986[^25] über das Nationale Zentralbüro Interpol Bern vorbehalten. Für Daten, die durch Europol vermittelt wurden, bleibt Artikel 7 Ziffer 5 des Abkommens vom 24. September 2004[^26] zwischen der Schweiz und dem Europäischen Polizeiamt vorbehalten. Für Daten, die einen Bezug aufweisen zu einer Ausschreibung im N-SIS, bleibt Artikel 49 der N-SIS-Verordnung vom 7. Mai 2008[^27] vorbehalten. Für den Eintrag von Daten ins Geschäfts- und Aktenverwaltungssystem von fedpol, die in die Zuständigkeit der BKP fallen, bleibt Artikel 8 BPI vorbehalten.
+Das Recht auf Auskunft, Berichtigung oder Löschung von Daten richtet sich nach den Bestimmungen des DSG[^28]. Für Daten, die durch Interpol vermittelt wurden, bleibt Artikel 13 der Verordnung vom 1. Dezember 1986[^29] über das Nationale Zentralbüro Interpol Bern vorbehalten. Für Daten, die durch Europol vermittelt wurden, bleibt Artikel 7 Ziffer 5 des Abkommens vom 24. September 2004[^30] zwischen der Schweiz und dem Europäischen Polizeiamt vorbehalten. Für Daten, die einen Bezug aufweisen zu einer Ausschreibung im N-SIS, bleibt Artikel 49 der N-SIS-Verordnung vom 7. Mai 2008[^31] vorbehalten. ... [^32]
 
-###### Art. 12[^28] Datensicherheit
+###### Art. 12[^33] Datensicherheit
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a.[^29] die Datenschutzverordnung vom 31. August 2022[^30];
-- b.[^31] der Informationssicherheitsverordnung vom 8. November 2023[^32].
+- a.[^34] die Datenschutzverordnung vom 31. August 2022[^35];
+- b.[^36] der Informationssicherheitsverordnung vom 8. November 2023[^37].
 
 ###### Art. 13 Protokollierung
 
-Jede Bearbeitung von Daten im IPAS ist in einem Protokoll festzuhalten. Die Protokollierungen werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^33]
+Jede Bearbeitung von Daten im IPAS ist in einem Protokoll festzuhalten. Die Protokollierungen werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^38]
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 14 Aufhebung bisherigen Rechts
 
-Die IPAS-Verordnung vom 21. November 2001[^34] wird aufgehoben.
+Die IPAS-Verordnung vom 21. November 2001[^39] wird aufgehoben.
 
 ###### Art. 15 Inkrafttreten
 
@@ -209,7 +195,7 @@ Anhang 1
 
 # Datenkatalog
 
-## IPAS <br>(Kategorien AFIS-DNA, Interpol, EUROPOL, NSIS, Nachforschung <br>nach vermissten Personen und Identitätsausweise)
+## IPAS <br>(Kategorien AFIS-DNA, Interpol, EUROPOL, NSIS, Nachforschung nach vermissten Personen und Identitätsausweise)
 
 Stämme natürlicher Personen
 
@@ -275,9 +261,9 @@ Geschäfte der natürlichen und juristischen Personen und der Objekte
 - 3. Geschäftsdatum
 - 4. Erfassungsdatum und -verantwortliche(r)
 - 5. Für die erkennungsdienstliche Behandlung zuständige Behörde
-- 6. Grund der Meldung/Grund der erkennungsdienstlichen Behandlung
-- 7. Datum der Meldung/Datum der erkennungsdienstlichen Behandlung
-- 8. Ort der Meldung/Ort der erkennungsdienstlichen Behandlung
+- 6. Grund der Meldung / Grund der erkennungsdienstlichen Behandlung
+- 7. Datum der Meldung / Datum der erkennungsdienstlichen Behandlung
+- 8. Ort der Meldung / Ort der erkennungsdienstlichen Behandlung
 - 9. Priorität
 - 10. Frist
 - 11. Referenz
@@ -295,21 +281,9 @@ Geschäftsinhalt der natürlichen und juristischen Personen und der Objekte
 - 3. Angaben über vorhandene Fotos, Fingerabdrücke und DNA-Profile
 - 4. Anmerkungen (Fragen und Antworten in Bezug auf das Geschäft)
 - 5. «Hits» (Vergleiche, Ergebnisse)
-- 6. Massnahmen[^35]
-- 7. Anmerkungen (Text bestehend aus 600 Zeichen über Vorgänge und Tatbestände, die die Person oder das Objekt betreffen.)[^36]
+- 6. Massnahmen[^40]
+- 7. Anmerkungen (Text bestehend aus 600 Zeichen über Vorgänge und Tatbestände, die die Person oder das Objekt betreffen)[^41]
 - 8. Besondere Bemerkungen
-
-Geschäfts- und Aktenverwaltungssystem von fedpol
-
-- 1. Vorgang (Name, Beschreibung des Vorgangs; Datum und Benutzername)
-- 2. Dossier (Nummer, Art, Kategorie und Beschreibung des Dossiers; Erstellungsdatum, Anmerkungen und Benutzername)
-- 3. Meldung (Nummer, Typ und Art der Meldung; Verknüpfung mit dem Hauptsystem oder einem anderen Informationssystem; Datum, Zeit und Name der erfassenden Person; Datum und Eingangs-/Ausgangsort; Absender/Empfänger; zusammenfassende Beschreibung der Meldung; Fristen; Benutzername und Erstellungsdatum)
-- 4. Zuweisung der Meldung (mit der Bearbeitung betraute Empfänger, Bearbeitungsfristen, Vermerke zu ausgeführten Arbeiten)
-- 5. Unterlagen (Nummer, Titel und Art von Unterlagen, Standort, leihnehmende Stelle, Datum der Ausleihe)
-- 6. Natürliche Personen (vollständige Identität, Überprüfung der Identität, Elternnamen, Zivilstand, Adresse, Geburtsort, Aliasnamen, Personen im selben Haushalt wie die physische Person)
-- 7. Juristische Personen (Name, Rechtsform, Überprüfung der Identität, Adresse)
-- 8. Fahrzeuge (Typ, Art, Marke, Land, Kennnummern, Fahrzeugbeschreibung, Angaben zur Person, auf die das Fahrzeug zugelassen ist)
-- 9. Objekte (Nummer, Typ, Anmerkungen)
 
 Anhang 2
 
@@ -323,131 +297,144 @@ A = Add (anzeigen, Daten erfassen, und die von der Verwaltungseinheit erfassten 
 
 ## Dienste
 
-|  | AFIS-DNA |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | VERMISSTE PERSONEN |  |  |  | ID-AUSWEISE |  |  |  | GAV |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| <br> | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |  |
-| Abteilung Nationale Polizeisysteme | G |  | G |  | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | A |
-| Abteilung AFIS-DNA | A | A | A | A | A | G | G | G | A | G | G | G | A | G | G | G | A | G | G |  | A | G | G |  | A |
-| Sektion Ausweisschriften Nachforschungen nach vermissten Personen | G | G | G |  | A | G | G |  | A | G | G |  | A | G | G |  | A | A | A | A | A | A | A | A | A |
-| Zentralstellen Explosivstoffe und Waffen | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Fachbereich Hooliganismus | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
+|  | AFIS‑DNA | INTERPOL | EUROPOL | NSIS | VERMISSTE PERSONEN | ID‑AUSWEISE |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |
+| Abteilung Nationale Polizeisysteme | G |  | G |  | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  |
+| Abteilung AFIS-DNA | A | A | A | A | A | G | G | G | A | G | G | G | A | G | G | G | A | G | G |  | A | G | G |  |
+| Sektion Ausweisschriften Nachforschungen nach vermissten Personen | G | G | G |  | A | G | G |  | A | G | G |  | A | G | G |  | A | A | A | A | A | A | A | A |
+| Zentralstellen Explosivstoffe und Waffen | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Fachbereich Hooliganismus | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
 
 ## Bundeskriminalpolizei
 
-|  | AFIS-DNA |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | VERMISSTE PERSONEN |  |  |  | ID-AUSWEIS |  |  | GAV |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |  |
-| BKP | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | A |
-| Zeugenschutzstelle | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | G |
-| Abteilung Koordination: <br>Kommissariat PP, BM, MM und AOK | G | G | G | G | A | A | A | A | A | G | G | G | A | G | G | G | A | G | G |  | A | G | G |  | A |
-| Abteilung EFI: <br>Kommissariat Kontrolle JANUS&IPAS | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | A |
-| Kontrolle IPAS (inkl. Admin) | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+|  | AFIS‑DNA | INTERPOL | EUROPOL | NSIS | VERMISSTE PERSONEN | ID‑AUSWEIS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |
+| BKP | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  |
+| Zeugenschutzstelle | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  |
+| Abteilung Koordination: <br>Kommissariat PP, BM, MM und AOK | G | G | G | G | A | A | A | A | A | G | G | G | A | G | G | G | A | G | G |  | A | G | G |  |
+| Abteilung EFI: <br>Kommissariat Kontrolle JANUS&IPAS | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  |
+| Kontrolle IPAS (inkl. Admin) | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 
 ## Internationale Polizeikooperation
 
-|  | AFIS-DNA | INTERPOL | Europol | NSIS | Vermisste Personen | ID-Ausweis | GAV |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |  |
-| Einsatz- und Alarmzentrale – SIRENE CH | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
-| Abteilung Operative Polizeikooperation: Kommissariat Infomanagement | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
-| Kommissariat CCPD/Europol | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
-| Kommissariat Polizeiattachés | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  | A |
-| Kommissariat Internat. Identifizierungen | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  | A |
-| Nationale Stelle für die Bearbeitung von Flugpassagierdaten (Passenger Information Unit, PIU) |  |  |  |  | G | G | G | G | G | G | G | G | G | G | G | G |  |  |  |  | G | G | G |  | A |
+|  | AFIS‑DNA | INTERPOL | EUROPOL | NSIS | VERMISSTE PERSONEN | ID‑AUSWEIS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |
+| Abteilung Einsatzzentrale | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  |
+| Abteilung Operative Polizeikooperation: <br>Kommissariat Infomanagement | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  |
+| Kommissariat CCPD/Europol | G | G | G | G | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  |
+| Kommissariat Polizeiattachés | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |  | G | G | G |  |
+| Kommissariat Internat. Identifizierungen | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | G | G |  | A | G | G |  |
+| Nationale Stelle für die Bearbeitung von Flugpassagierdaten (Passenger Information Unit, PIU) |  |  |  |  | G | G | G | G | G | G | G | G | G | G | G | G |  |  |  |  | G | G | G |  |
 
 ## Stab
 
-|  | AFIS-DNA |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | VERMISSTE PERSONEN |  |  |  | ID-AUSWEIS |  |  |  | GAV |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |  |
-| Datenschutzberater/-in | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |
-| Rechtsdienst | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Meldestelle für Geldwäscherei | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |
+|  | AFIS‑DNA | INTERPOL | EUROPOL | NSIS | VERMISSTE PERSONEN | ID‑AUSWEIS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |
+| Datenschutzberater/-in | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |
+| Rechtsdienst | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Meldestelle für Geldwäscherei | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
 
 ## Bundessicherheitsdienst
 
-|  | AFIS-DNA |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | VERMISSTE PERSONEN |  |  |  | ID-AUSWEIS |  |  |  | GAV |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |  |
-| Fachbereich Gefährdungslage | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Kommissariat Sicherheit Magistraten und ausländische Vertretungen (SMAV) | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Kommissariat Sicherheit ausländische Besucher (SAB) | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
+|  | AFIS‑DNA | INTERPOL | EUROPOL | NSIS | VERMISSTE PERSONEN | ID‑AUSWEIS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |
+| Fachbereich Gefährdungslage | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Kommissariat Sicherheit Magistraten und ausländische Vertretungen (SMAV) | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Kommissariat Sicherheit ausländische Besucher (SAB) | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
 
 ## Informatik-Leistungserbringer
 
-|  | AFIS-DNA |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | VERMISSTE PERSONEN |  |  |  | ID-AUSWEIS |  |  |  | GAV |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |  |
-| Projektleiterin, resp. Projektleiter und Systemadministratoren | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |
+|  | AFIS‑DNA | INTERPOL | EUROPOL | NSIS | VERMISSTE PERSONEN | ID‑AUSWEIS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |
+| Projektleiterin, resp. Projektleiter und Systemadministratoren | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G | G |
 
 ## Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
 
 ### Nachrichtendienst des Bundes
 
-|  | AFIS-DNA |  |  |  | INTERPOL |  |  |  | EUROPOL |  |  |  | NSIS |  |  |  | VERMISSTE PERSONEN |  |  |  | ID-AUSWEIS |  |  |  | GAV |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |  |
-| Terrorismusabwehr | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Extremismusabwehr | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| ND / Spionageabwehr | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Non-Proliferation | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Bundeslagezentrum | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Beschaffung Inland | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| OPSEC und Sicherheit | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Querschnittsensoren | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Datenerfassung / Triage | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| OSINT | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Ausländerdienst | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| Auswertung / Analyse | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
-| ComCenter | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | – |
+|  | AFIS‑DNA | INTERPOL | EUROPOL | NSIS | VERMISSTE PERSONEN | ID‑AUSWEIS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI | ST | DO | GS | GI |
+| Terrorismusabwehr | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Extremismusabwehr | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| ND/Spionageabwehr | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Non-Proliferation | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Bundeslagezentrum | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Beschaffung Inland | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| OPSEC und Sicherheit | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Querschnittsensoren | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Datenerfassung/Triage | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| OSINT | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Ausländerdienst | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| Auswertung/Analyse | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
+| ComCenter | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  | G |  |  |  |
 
 Legende
 
-- AFIS-DNA Kategorie «AFIS-DNA»
-- INTERPOL Kategorie «Interpol»
-- EUROPOL Kategorie «Europol»
-- NSIS Kategorie «N-SIS »
-- VERMISSTE PERSONEN Kategorie «Nachforschungen nach vermissten Personen»
-- ID-AUSWEISE Kategorie «Identitätsausweise»
-- ST Stämme
-- DO Dossiers
-- GS Geschäfte
-- GI Geschäftsinhalt
-- GAV Geschäfts- und Aktenverwaltungssystem von fedpol
+AFIS-DNA Kategorie «AFIS-DNA»
+
+INTERPOL Kategorie «Interpol»
+
+EUROPOL Kategorie «Europol»
+
+NSIS Kategorie «N-SIS»
+
+VERMISSTE PERSONEN Kategorie «Nachforschungen nach vermissten Personen»
+
+ID-AUSWEISE Kategorie «Identitätsausweise»
+
+ST Stämme
+
+DO Dossiers
+
+GS Geschäfte
+
+GI Geschäftsinhalt
 
 [^1]: SR 361
-[^2]: Fassung gemäss Anhang 3 Ziff. 2 der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
-[^3]: Fassung gemäss Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^4]: Fassung gemäss Anhang Ziff. II 5 der Bürgerrechtsverordnung vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 2577).
-[^5]: SR 142.20
-[^6]: SR 141.0
-[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^8]: Eingefügt durch Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^9]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten (AS 2014 163). Fassung gemäss Anhang 10 Ziff. II 14 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
-[^10]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-[^11]: SR 363
-[^12]: SR 361.3
-[^13]: Eingefügt durch Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^14]: SR 361.3
-[^15]: SR 363.1
-[^16]: Fassung gemäss Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-[^17]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-[^18]: SR 0.362.2
-[^19]: [AS 2008 2229, 4943 Ziff. I 21, 6305 Anhang Ziff. 17; 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute die V vom 8. März 2013 (SR 362.0).
-[^20]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten (AS 2014 163). Fassung gemäss Anhang 2 Ziff. II 43 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^21]: Fassung gemäss Anhang 2 Ziff. II 43 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^22]: SR 235.1
-[^23]: SR 152.1
-[^24]: SR 235.1
-[^25]: [AS 1986 2318; 1987 279; 1992 1618 Anhang Ziff. 5; 1993 1962 Art. 36 Ziff. 7; 1996 3097; 1998 1561; 2001 3316; 2005 1351; 2008 4943 Ziff. I 11; 2012 6731 Anhang Ziff. 6. AS 2013 2201 Art. 18]. Siehe heute: Art. 16 der Interpol-Verordnung vom 21. Juni 2013 (SR 366.1).
-[^26]: SR 0.362.2
-[^27]: [AS 2008 2229, 4943 Ziff. I 21, 6305 Anhang Ziff. 17; 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute die V vom 8. März 2013 (SR 362.0).
-[^28]: Fassung gemäss Anhang Ziff. 19 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^29]: Fassung gemäss Anhang 2 Ziff. II 43 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^30]: SR 235.11
-[^31]: Fassung gemäss Anhang 2 Ziff. II 19 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
-[^32]: SR 128.1
-[^33]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 43 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^34]: [AS 2002 111; 2004 4813 Anhang Ziff. 10; 2006 945]
-[^35]: Die unter Punkte 1–6 aufgeführten Datenfelder werden nur für die Kategorie AFIS-DNA verwendet.
-[^36]: Das unter Punkt 7 aufgeführte Datenfeld wird nur für die Kategorien Interpol, Nachforschung nach vermissten Personen und Identitätsausweise verwendet.
+[^2]: Fassung gemäss Ziff. I der V vom 18. Sept. 2026, in Kraft seit 5. Nov. 2026 (AS 2026 504).
+[^3]: Aufgehoben durch Ziff. I der V vom 18. Sept. 2026, mit Wirkung seit 5. Nov. 2026 (AS 2026 504).
+[^4]: Aufgehoben durch Ziff. I der V vom 18. Sept. 2026, mit Wirkung seit 5. Nov. 2026 (AS 2026 504).
+[^5]: Aufgehoben durch Ziff. I der V vom 18. Sept. 2026, mit Wirkung seit 5. Nov. 2026 (AS 2026 504).
+[^6]: Fassung gemäss Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+[^7]: Fassung gemäss Anhang Ziff. II 5 der Bürgerrechtsverordnung vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 2577).
+[^8]: SR 142.20
+[^9]: SR 141.0
+[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^11]: Eingefügt durch Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+[^12]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten (AS 2014 163). Fassung gemäss Anhang 10 Ziff. II 14 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^13]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+[^14]: SR 363
+[^15]: SR 361.3
+[^16]: Eingefügt durch Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+[^17]: SR 361.3
+[^18]: SR 363.1
+[^19]: Fassung gemäss Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+[^20]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+[^21]: SR 0.362.2
+[^22]: [AS 2008 2229, 4943 Ziff. I 21, 6305 Anhang Ziff. 17; 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute die V vom 8. März 2013 (SR 362.0).
+[^23]: Aufgehoben durch Ziff. I der V vom 18. Sept. 2026, mit Wirkung seit 5. Nov. 2026 (AS 2026 504).
+[^24]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten (AS 2014 163). Fassung gemäss Anhang 2 Ziff. II 43 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^25]: Fassung gemäss Anhang 2 Ziff. II 43 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^26]: SR 235.1
+[^27]: SR 152.1
+[^28]: SR 235.1
+[^29]: [AS 1986 2318; 1987 279; 1992 1618 Anhang Ziff. 5; 1993 1962 Art. 36 Ziff. 7; 1996 3097; 1998 1561; 2001 3316; 2005 1351; 2008 4943 Ziff. I 11; 2012 6731 Anhang Ziff. 6. AS 2013 2201 Art. 18]. Siehe heute: Art. 16 der Interpol-Verordnung vom 21. Juni 2013 (SR 366.1).
+[^30]: SR 0.362.2
+[^31]: [AS 2008 2229, 4943 Ziff. I 21, 6305 Anhang Ziff. 17; 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute die V vom 8. März 2013 (SR 362.0).
+[^32]: Letzter Satz aufgehoben durch Ziff. I der V vom 18. Sept. 2026, mit Wirkung seit 5. Nov. 2026 (AS 2026 504).
+[^33]: Fassung gemäss Anhang Ziff. 19 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^34]: Fassung gemäss Anhang 2 Ziff. II 43 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^35]: SR 235.11
+[^36]: Fassung gemäss Anhang 2 Ziff. II 19 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^37]: SR 128.1
+[^38]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 43 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^39]: [AS 2002 111; 2004 4813 Anhang Ziff. 10; 2006 945]
+[^40]: Die unter Punkte 1–6 aufgeführten Datenfelder werden nur für die Kategorie AFIS‑DNA verwendet.
+[^41]: Das unter Punkt 7 aufgeführte Datenfeld wird nur für die Kategorien Interpol, Nachforschung nach vermissten Personen und Identitätsausweise verwendet.
