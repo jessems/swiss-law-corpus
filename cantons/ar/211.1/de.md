@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2026-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/211.1/versions/1582/show_as_json"
+version: "2026-11-06"
+source: "https://ar.clex.ch/api/de/texts_of_law/211.1/versions/1651/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2298"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einführung des Schweizerischen Zivilgesetzbuches
 
 (EG zum ZGB)
 
-vom 27.04.1969 (Stand 01.01.2026)
+vom 27.04.1969 (Stand 06.11.2026)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 
@@ -156,7 +156,7 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinden eines Zivilstandskreises führen gemeinsam ein Zivilstandsamt. Sie schliessen zu diesem Zweck eine Vereinbarung ab, welche zu ihrer Verbindlichkeit der Genehmigung durch den Regierungsrat bedarf. Darin bestimmen sie namentlich den Amtssitz, und sie regeln die Zusammenarbeit und die Aufteilung der Kosten.
 
-<sup>3</sup> Aufsichtsbehörde im Zivilstandswesen ist das Departement Inneres und Sicherheit.[^21] \*
+<sup>3</sup> Der Regierungsrat bestellt eine kantonale Aufsichtsbehörde für das Zivilstandswesen.[^21] Er kann die Aufgaben der Aufsichtsbehörde ganz oder teilweise einem anderen Kanton übertragen. \*
 
 <sup>4</sup> Der Regierungsrat regelt durch Verordnung die Grundzüge der Organisation der Zivilstandsämter und deren Beaufsichtigung. Er kann weitere Ausführungsbestimmungen im Rahmen des Bundesrechtes erlassen.[^22] \*
 
@@ -1775,6 +1775,7 @@ Lf. Nr. / Abl. 1176
 | 24.09.2018 | 01.01.2019 | Art. 62 Abs. 2<sup>bis</sup> | eingefügt | 1366 / 2018, S. 1330 |
 | 24.02.2025 | 01.01.2026 | Titel 2.6.4 | eingefügt | 1503 / 10.05.2024 |
 | 24.02.2025 | 01.01.2026 | Art. 268a | eingefügt | 1503 / 10.05.2024 |
+| 24.08.2026 | 06.11.2026 | Art. 18 Abs. 3 | geändert | 1548 / 06.11.2026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1800,6 +1801,7 @@ Lf. Nr. / Abl. 1176
 | Art. 16 | 26.10.2009 | 01.02.2010 | aufgehoben | 1140 / 2009, S. 1428 |
 | Art. 18 | 09.09.2002 | 01.01.2003 | totalrevidiert | 780 / 2002, S. 820 |
 | Art. 18 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 18 Abs. 3 | 24.08.2026 | 06.11.2026 | geändert | 1548 / 06.11.2026 |
 | Art. 18 Abs. 4 | 25.04.1993 | 01.01.1995 | geändert | 433 / 1992, S. 948 |
 | Art. 31 | 28.04.1985 | 01.01.1986 | totalrevidiert | 174 / 1985, S. 210 |
 | Art. 32 Abs. 1 | 25.04.1993 | 01.01.1995 | geändert | 433 / 1992, S. 948 |
