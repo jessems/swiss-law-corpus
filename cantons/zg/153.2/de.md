@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug"
 lang: "de"
-version: "2025-07-11"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/2703/show_as_json"
+version: "2026-11-06"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/3079/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>betreffend die Organisation und die Zuständigkeiten der Staatsver
 
 (Organisationsverordnung, OV)
 
-Vom 2. Oktober 2018 (Stand 11. Juli 2025)
+Vom 2. Oktober 2018 (Stand 6. November 2026)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -114,7 +114,8 @@ beschliesst:
 - 3. Strassenverkehrsamt (STVA);
 - 4. Zuger Polizei (ZUPO);
 - 5. Amt für Migration (AFM);
-- 6. Amt für Justizvollzug (AJV).
+- 6. \* Amt für Justizvollzug (AJV);
+- 7. \* Kantonales Kompetenzzentrum Cybersicherheit (KKC).
 
 <sup>2</sup> Administrativ zugeordnet sind der Sicherheitsdirektion:
 
@@ -172,6 +173,8 @@ GS 2018/060
 | 01.12.2020 | 05.12.2020 | § 8 Abs. 1, 5. | geändert | GS 2020/081 |
 | 12.01.2021 | 01.02.2021 | § 10 Abs. 2, 3. | aufgehoben | GS 2021/003 |
 | 08.07.2025 | 11.07.2025 | § 7 Abs. 1, 2. | geändert | GS 2025/026 |
+| 15.09.2026 | 06.11.2026 | § 7 Abs. 1, 6. | geändert | GS 2026/055 |
+| 15.09.2026 | 06.11.2026 | § 7 Abs. 1, 7. | eingefügt | GS 2026/055 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -179,6 +182,8 @@ GS 2018/060
 |---|---|---|---|---|
 | Erlass | 02.10.2018 | 01.01.2019 | Erstfassung | GS 2018/060 |
 | § 7 Abs. 1, 2. | 08.07.2025 | 11.07.2025 | geändert | GS 2025/026 |
+| § 7 Abs. 1, 6. | 15.09.2026 | 06.11.2026 | geändert | GS 2026/055 |
+| § 7 Abs. 1, 7. | 15.09.2026 | 06.11.2026 | eingefügt | GS 2026/055 |
 | § 7 Abs. 2, 2. | 20.10.2020 | 24.10.2020 | geändert | GS 2020/059 |
 | § 8 Abs. 1, 5. | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 | § 10 Abs. 2, 3. | 12.01.2021 | 01.02.2021 | aufgehoben | GS 2021/003 |
