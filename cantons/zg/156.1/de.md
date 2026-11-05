@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "156.1"
 title: "Gesetz über die Ombudsstelle"
 lang: "de"
-version: "2014-05-03"
-source: "https://bgs.zg.ch/api/de/texts_of_law/156.1/versions/1312/show_as_json"
+version: "2026-11-06"
+source: "https://bgs.zg.ch/api/de/texts_of_law/156.1/versions/3074/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21271"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über die Ombudsstelle
 
 (Ombudsgesetz)
 
-Vom 27. Mai 2010 (Stand 3. Mai 2014)
+Vom 27. Mai 2010 (Stand 6. November 2026)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b der Kantonsverfassung[^1],
+gestützt auf § 41 Abs. 1 Bst. b der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1], \*
 
 beschliesst:
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton trägt die Kosten der Ombudsstelle und der von ihr beigezogenen Sachverständigen und Dritten.
 
-<sup>2</sup> Die Ombudsstelle erstellt ein eigenes Budget und leitet es an den Regierungsrat zuhanden des Kantonsrats weiter. Der Regierungsrat kann dem Kantonsrat einen davon abweichenden Antrag vorlegen. \*
+<sup>2</sup> Die Ombudsstelle erstellt ein eigenes Budget und leitet es an den Regierungsrat zuhanden des Kantonsrats weiter. Der Regierungsrat kann sich gegenüber dem Kantonsrat dazu äussern. \*
 
 <sup>3</sup> Die Ombudsperson vertritt das Budget der Ombudsstelle im Kantonsrat. \*
 
@@ -171,21 +171,11 @@ beschliesst:
 
 # 4. Schluss- und Übergangsbestimmungen
 
-###### § 18 Übergangsbestimmung
+###### § 18 \* …
 
-<sup>1</sup> Die Wahl der Ombudsperson und der Stellvertretung untersteht bis am 31. Dezember 2014 bisherigem Recht. \*
+###### § 19 \* …
 
-<sup>2</sup> Die bisherige Ombudsperson und die bisherige Stellvertretung können vom Kantonsrat unter Wahrung des Besitzstands für die Amtsperiode 2015–2018 nach neuem Recht gewählt werden. \*
-
-<sup>3</sup> … \*
-
-###### § 19 Änderung bisherigen Rechts[^2]
-
-###### § 20 Referendum, Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz unterliegt dem fakultativen Referendum gemäss § 34 der Kantonsverfassung.
-
-<sup>2</sup> Es tritt nach unbenütztem Ablauf der Referendumsfrist oder nach Annahme durch das Volk auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^3].
+###### § 20 \* …
 
 GS 30, 551
 
@@ -203,22 +193,30 @@ GS 30, 551
 | 30.01.2014 | 03.05.2014 | § 18 Abs. 1 | geändert | GS 2014/015 |
 | 30.01.2014 | 03.05.2014 | § 18 Abs. 2 | geändert | GS 2014/015 |
 | 30.01.2014 | 03.05.2014 | § 18 Abs. 3 | aufgehoben | GS 2014/015 |
+| 27.08.2026 | 06.11.2026 | Ingress | geändert | GS 2026/052 |
+| 27.08.2026 | 06.11.2026 | § 4 Abs. 2 | geändert | GS 2026/052 |
+| 27.08.2026 | 06.11.2026 | § 18 | aufgehoben | GS 2026/052 |
+| 27.08.2026 | 06.11.2026 | § 19 | aufgehoben | GS 2026/052 |
+| 27.08.2026 | 06.11.2026 | § 20 | aufgehoben | GS 2026/052 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.05.2010 | 04.08.2010 | Erstfassung | GS 30, 551 |
+| Ingress | 27.08.2026 | 06.11.2026 | geändert | GS 2026/052 |
 | § 4 Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
+| § 4 Abs. 2 | 27.08.2026 | 06.11.2026 | geändert | GS 2026/052 |
 | § 4 Abs. 3 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 12 Abs. 3 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 12 Abs. 4 | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
 | § 16 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 16 Abs. 3 | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 18 | 27.08.2026 | 06.11.2026 | aufgehoben | GS 2026/052 |
 | § 18 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 18 Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/015 |
 | § 18 Abs. 3 | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/015 |
+| § 19 | 27.08.2026 | 06.11.2026 | aufgehoben | GS 2026/052 |
+| § 20 | 27.08.2026 | 06.11.2026 | aufgehoben | GS 2026/052 |
 
 [^1]: BGS 111.1
-[^2]: Die Änderungen sind bei den entsprechenden Erlassen publiziert.
-[^3]: In-Kraft-Treten am 4. August 2010
