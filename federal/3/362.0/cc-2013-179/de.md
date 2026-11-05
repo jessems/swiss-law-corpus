@@ -4,8 +4,8 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/179"
 title: "Verordnung vom 8. März 2013 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung)"
 lang: "de"
-version: "2026-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2013-179-20261101-de-xml-2.xml"
+version: "2026-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20261106/de/xml/fedlex-data-admin-ch-eli-cc-2013-179-20261106-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über den nationalen Teil des Schengener <br>Informationssystems (
 
 (N-SIS-Verordnung)
 
-vom 8. März 2013 (Stand am 1. November 2026)
+vom 8. März 2013 (Stand am 6. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1268,7 +1268,8 @@ Abkürzungen für Behörden
 | SEM II | Im Staatssekretariat für Migration: der Direktionsbereich Zuwanderung und Integration für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe f Ziffer 2 |
 | SEM III | Im Staatssekretariat für Migration: die Direktionsbereiche Zuwanderung und Integration sowie Asyl für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe f<sup>bis</sup>, sowie der Direktionsbereich Internationales für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe f<sup>ter</sup> |
 | SEM IV | SEM IV Im Staatssekretariat für Migration: der Direktionsbereich Zuwanderung und Integration für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe f Ziffer 3 |
-| SEM V | Im Staatsekretariat für Migration: der Direktionsbereich Zuwanderung und Integration für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe f Ziffer 4 |
+| SEM V | Im Staatssekretariat für Migration: der Direktionsbereich Zuwanderung und Integration für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe f Ziffer 4 |
+| SEM VI | Im Staatssekretariat für Migration: der Direktionsbereich Zuwanderung und Integration für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe f Ziffer 5 |
 | GWK | Grenzwachtkorps |
 | BAZG I | Im Bundesamt für Zoll und Grenzsicherheit: Hauptabteilung Zollfahndung |
 | BAZG II | Im Bundesamt für Zoll und Grenzsicherheit: die Zollstellen |
@@ -1282,50 +1283,50 @@ Abkürzungen für Behörden
 | SVSA | Strassenverkehrs- und Schifffahrtsämter für die Aufgaben nach Artikel 7 Absatz 1 Buchstabe k |
 | OAS | Schweizerische Vertretungen im Ausland |
 
-| Datenfeldnamen | Bund | Kantone | Ausland |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | fedpol I | fedpol II | fedpol III | fedpol IV | fedpol V | fedpol VI | fedpol VII | fedpol VIII* | fedpol IX | fedpol X | fedpol XI | NDB | BA | BJ I | BJ II | SEM I | SEM II | SEM III | SEM IV | SEM V | GWK | BAZG I | BAZG II | BAZG III | BAZL | SECO | KAPO | WAFF | FREPO | NAT | SVSA | OAS |
-| 1. Personenausschreibungen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| a. Drittstaatsangehörige zur Einreise‑ und Aufenthaltsverweigerung | A | A | B | B | A |  | B | A |  | A | A | A | A | A |  | B | A | A | A | A | A | A |  | A |  |  | A |  | B | A |  | A |
-| b. Drittstaatsangehörige zur Rückkehr | A | A | B | B | A |  | B | A |  | A | A | A | A | A |  | B | A | B | A | A | A | A |  | A |  |  | A |  | B | A |  | A |
-| c. Personen zur Festnahme zum Zweck der Auslieferung | A | A | B | B | A |  | B | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  | A |  | A | B | A | A | A |  | A |
-| d. Vermisste | A | A | B | B | A |  | B | A |  | A | A | A | A | A | A | A | A |  | A | A | A | A |  | A |  |  | B |  | A | A |  | A |
-| e. Personen, die im Hinblick auf ihre Teilnahme an einem Strafverfahren gesucht werden | A | A | B | B | A |  | B | A |  | A | A | A | A | A | A | A | A |  | A | A | A | A |  | A |  |  | B |  | A | A |  | A |
-| f. Personen zum Zweck der verdeckten Registrierung, der Ermittlungsanfrage oder der gezielten Kontrolle | A | A | B | B | A |  | B | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  | A |  | A | B | A | A | A |  | A |
-| g. Tatverdächtige Personen, deren Identität unbekannt ist |  |  | B | B |  |  | B |  |  |  | A |  |  |  |  |  |  |  | A |  | A | A |  |  |  |  | B |  |  |  |  |  |
-| h. Schutzbedürftige Personen | A | A | B | B | A |  | B | A |  | A | A | A | A | A | A | A | A |  | A | A | A | A |  | A |  |  | B |  | A | A |  | A |
-| i. Informationsausschreibung von Europol | A | A | B | B | B |  | B | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  | A |  | A | A | A | A | A |  | A |
-| 2. Sachausschreibungen zur Sicherstellung und Beweissicherung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| a. Motorfahrzeuge | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| b. Wasserfahrzeuge | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| c. Wasserfahrzeugmotoren | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| d. Luftfahrzeuge | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A | A |  | B |  |  |  |  |  |
-| e. Flugzeugmotoren | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A | A |  | B |  |  |  |  |  |
-| f. Anhänger mit Leergewicht > 750 kg | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| g. Wohnwagen | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| h. industrielle Ausrüstung wie Arbeitsmaschinen | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| i. Container | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| j. Feuerwaffen | A | A | B |  | A |  | B | A | A |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  | A | B | A |  |  |  |  |
-| k. Amtliche Blankodokumente | A | A | B |  | A | A | B | A |  |  |  | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  | B |  | A | A | A | A |
-| l. Identitätsdokumente wie Pässe, Personalausweise, Führerausweise, Aufenthaltstitel und Reisedokumente | A | A | B |  | A | A | B | A |  |  | A | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  | B |  | A | A | A | A |
-| m. Fahrzeugpapiere | A | A | B |  | A | A | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| n. Motorfahrzeug-Kennzeichen | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| o. Banknoten | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| p. Gegenstände der Informationstechnik | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| q. identifizierbare Teile von Motorfahrzeugen | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| r. identifizierbare Teile von industrieller Ausrüstung | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| s. andere hochwertige identifizierbare Gegenstände | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| 3. Sachausschreibungen zum Zweck der verdeckten Registrierung, der Ermittlungsanfrage oder der gezielten Kontrolle |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| a. Motorfahrzeuge | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| b. Wasserfahrzeuge | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| c. Luftfahrzeuge | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| d. Anhänger mit Leergewicht > 750 kg | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| e. Wohnwagen | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| f. Container | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| g. Feuerwaffen | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| h. Amtliche Blankodokumente | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  | B |  | A | A |  | A |
-| i. Identitätsdokumente wie Pässe, Personalausweise, Führerausweise, Aufenthaltstitel und Reisedokumente | A | A | B |  | A |  | B | A |  | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  | B |  | A | A |  | A |
-| j. bargeldlose Zahlungsmittel | A | A | B |  | A |  | B | A |  | A | A | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| Datenfeldnamen | Bund | Kantone | Ausland |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | fedpol I | fedpol II | fedpol III | fedpol IV | fedpol V | fedpol VI | fedpol VII | fedpol VIII* | fedpol IX | fedpol X | fedpol XI | NDB | BA | BJ I | BJ II | SEM I | SEM II | SEM III | SEM IV | SEM V | SEM VI | GWK | BAZG I | BAZG II | BAZG III | BAZL | SECO | KAPO | WAFF | FREPO | NAT | SVSA | OAS |
+| 1. Personenausschreibungen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Drittstaatsangehörige zur Einreise‑ und Aufenthaltsverweigerung | A | A | B | B | A |  | B | A |  | A | A | A | A | A |  | B | A | A | A | A | A | A | A |  | A |  |  | A |  | B | A |  | A |
+| b. Drittstaatsangehörige zur Rückkehr | A | A | B | B | A |  | B | A |  | A | A | A | A | A |  | B | A | B | A | A | A | A | A |  | A |  |  | A |  | B | A |  | A |
+| c. Personen zur Festnahme zum Zweck der Auslieferung | A | A | B | B | A |  | B | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A |  | A |  | A | B | A | A | A |  | A |
+| d. Vermisste | A | A | B | B | A |  | B | A |  | A | A | A | A | A | A | A | A |  | A | A |  | A | A |  | A |  |  | B |  | A | A |  | A |
+| e. Personen, die im Hinblick auf ihre Teilnahme an einem Strafverfahren gesucht werden | A | A | B | B | A |  | B | A |  | A | A | A | A | A | A | A | A |  | A | A |  | A | A |  | A |  |  | B |  | A | A |  | A |
+| f. Personen zum Zweck der verdeckten Registrierung, der Ermittlungsanfrage oder der gezielten Kontrolle | A | A | B | B | A |  | B | A | A | A | A | A | A | A | A | A | A |  | A | A |  | A | A |  | A |  | A | B | A | A | A |  | A |
+| g. Tatverdächtige Personen, deren Identität unbekannt ist |  |  | B | B |  |  | B |  |  |  | A |  |  |  |  |  |  |  | A |  |  | A | A |  |  |  |  | B |  |  |  |  |  |
+| h. Schutzbedürftige Personen | A | A | B | B | A |  | B | A |  | A | A | A | A | A | A | A | A |  | A | A |  | A | A |  | A |  |  | B |  | A | A |  | A |
+| i. Informationsausschreibung von Europol | A | A | B | B | B |  | B | A | A | A | A | A | A | A | A | A | A |  | A | A |  | A | A |  | A |  | A | A | A | A | A |  | A |
+| 2. Sachausschreibungen zur Sicherstellung und Beweissicherung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Motorfahrzeuge | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| b. Wasserfahrzeuge | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| c. Wasserfahrzeugmotoren | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| d. Luftfahrzeuge | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A | A |  | B |  |  |  |  |  |
+| e. Flugzeugmotoren | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A | A |  | B |  |  |  |  |  |
+| f. Anhänger mit Leergewicht > 750 kg | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| g. Wohnwagen | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| h. industrielle Ausrüstung wie Arbeitsmaschinen | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| i. Container | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| j. Feuerwaffen | A | A | B |  | A |  | B | A | A |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  | A | B | A |  |  |  |  |
+| k. Amtliche Blankodokumente | A | A | B |  | A | A | B | A |  |  |  | A | A |  |  | A | A | A | A | A | A | A | A | A | A |  |  | B |  | A | A | A | A |
+| l. Identitätsdokumente wie Pässe, Personalausweise, Führerausweise, Aufenthaltstitel und Reisedokumente | A | A | B |  | A | A | B | A |  |  | A | A | A |  |  | A | A | A | A | A | A | A | A | A | A |  |  | B |  | A | A | A | A |
+| m. Fahrzeugpapiere | A | A | B |  | A | A | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| n. Motorfahrzeug-Kennzeichen | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| o. Banknoten | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| p. Gegenstände der Informationstechnik | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| q. identifizierbare Teile von Motorfahrzeugen | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| r. identifizierbare Teile von industrieller Ausrüstung | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| s. andere hochwertige identifizierbare Gegenstände | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| 3. Sachausschreibungen zum Zweck der verdeckten Registrierung, der Ermittlungsanfrage oder der gezielten Kontrolle |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Motorfahrzeuge | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| b. Wasserfahrzeuge | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| c. Luftfahrzeuge | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| d. Anhänger mit Leergewicht > 750 kg | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| e. Wohnwagen | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| f. Container | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| g. Feuerwaffen | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| h. Amtliche Blankodokumente | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  | A | A | A | A | A |  | A | A | A | A |  |  | B |  | A | A |  | A |
+| i. Identitätsdokumente wie Pässe, Personalausweise, Führerausweise, Aufenthaltstitel und Reisedokumente | A | A | B |  | A |  | B | A |  | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A |  |  | B |  | A | A |  | A |
+| j. bargeldlose Zahlungsmittel | A | A | B |  | A |  | B | A |  | A | A | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
 
 # 2. Im SIS gespeicherte Daten
 
