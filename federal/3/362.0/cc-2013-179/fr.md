@@ -4,8 +4,8 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/179"
 title: "Ordonnance du 8 mars 2013 sur la partie nationale du Système d'information Schengen (N-SIS) et sur le bureau SIRENE (Ordonnance N-SIS)"
 lang: "fr"
-version: "2026-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20261101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-179-20261101-fr-xml-2.xml"
+version: "2026-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20261106/fr/xml/fedlex-data-admin-ch-eli-cc-2013-179-20261106-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur la partie nationale du Système d’information Schengen (N-SI
 
 (Ordonnance N-SIS)
 
-du 8 mars 2013 (État le 1<sup>er</sup> novembre 2026)
+du 8 mars 2013 (État le 6 novembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1269,6 +1269,7 @@ Abréviations des autorités
 | SEM III | Auprès du Secrétariat d’État aux migrations: le domaine de direction Immigration et intégration et le domaine de direction Asile pour les tâches visées à l’art. 7, al. 1, let. f<sup>bis</sup>, ainsi que le domaine de direction Affaires internationales pour les tâches visées à l’art. 7, al. 1, let. f<sup>ter</sup> |
 | SEM IV | Auprès du Secrétariat d’État aux migrations: le domaine de direction Immigration et intégration pour les tâches visées à l’art. 7, al. 1, let. f, ch. 3 |
 | SEM V | Auprès du Secrétariat d’État aux migrations: le domaine de direction Immigration et intégration pour les tâches visées à l’art. 7, al. 1, let. f, ch. 4 |
+| SEM VI | Auprès du Secrétariat d’État aux migrations: le domaine de direction Immigration et intégration pour les tâches visées à l’art. 7, al. 1, let. f, ch. 5 |
 | Cgfr | Corps des gardes-frontière |
 | OFDF I | Auprès de l’Office fédéral de la douane et de la sécurité des frontières: la division principale Antifraude douanière |
 | OFDF II | Auprès de l’Office fédéral de la douane et de la sécurité des frontières: les bureaux de douane |
@@ -1282,50 +1283,50 @@ Abréviations des autorités
 | OCN | Offices de la circulation routière et de la navigation pour les tâches visées à l’art. 7, al. 1, let. k |
 | RSE | Représentations suisses à l’étranger |
 
-| Dénomination des champs de données | Confédération | Cantons | Étranger |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | fedpol I | fedpol II | fedpol III | fedpol IV | fedpol V | fedpol VI | fedpol VII | fedpol VIII* | fedpol IX | fedpol X | fedpol XI | SRC | MPC | OFJ I | OFJ II | SEM I | SEM II | SEM III | SEM IV | SEM V | Cgfr | OFDF I | OFDF II | OFDF III | OFAC | SECO | Pol. cant. | OCA | Pol. étr. | NAT | OCN | RSE |
-| 1. Signalements de personnes |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| a. Ressortissants d’États tiers aux fins de non-admission et d’interdiction de séjour | A | A | B | B | A |  | B | A |  | A | A | A | A | A |  | B | A | A | A | A | A | A |  | A |  |  | A |  | B | A |  | A |
-| b. Ressortissants d’États tiers aux fins de retour | A | A | B | B | A |  | B | A |  | A | A | A | A | A |  | B | A | B | A | A | A | A |  | A |  |  | A |  | B | A |  | A |
-| c. Personnes en vue d’une arrestation aux fins d’extradition | A | A | B | B | A |  | B | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  | A |  | A | B | A | A | A |  | A |
-| d. Personnes disparues | A | A | B | B | A |  | B | A |  | A | A | A | A | A | A | A | A |  | A | A | A | A |  | A |  |  | B |  | A | A |  | A |
-| e. Personnes recherchées en vue de leur participation à une procédure pénale | A | A | B | B | A |  | B | A |  | A | A | A | A | A | A | A | A |  | A | A | A | A |  | A |  |  | B |  | A | A |  | A |
-| f. Personnes aux fins de surveillance discrète, de contrôles d’investigation ou de contrôle ciblé | A | A | B | B | A |  | B | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  | A |  | A | B | A | A | A |  | A |
-| g. Personnes suspectes dont l’identité est inconnue |  |  | B | B |  |  | B |  |  |  | A |  |  |  |  |  |  |  | A |  | A | A |  |  |  |  | B |  |  |  |  |  |
-| h. Personnes à protéger | A | A | B | B | A |  | B | A |  | A | A | A | A | A | A | A | A |  | A | A | A | A |  | A |  |  | B |  | A | A |  | A |
-| i. Signalement pour information d’Europol | A | A | B | B | B |  | B | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  | A |  | A | A | A | A | A |  | A |
-| 2. Signalements d’objets en vue de leur saisie ou de la sauvegarde de preuves |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| a. Véhicules à moteur | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| b. Embarcations | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| c. Moteurs d’embarcation | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| d. Aéronefs | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A | A |  | B |  |  |  |  |  |
-| e. Moteurs d’aéronef | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A | A |  | B |  |  |  |  |  |
-| f. Remorques (poids à vide > 750 kg) | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| g. Caravanes | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| h. Matériel industriel (par ex. machines) | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| i. Conteneurs | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| j. Armes à feu | A | A | B |  | A |  | B | A | A |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  | A | B | A |  |  |  |  |
-| k. Documents officiels vierges | A | A | B |  | A | A | B | A |  |  |  | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  | B |  | A | A | A | A |
-| l. Documents d’identité tels que passeports, cartes d’identité, permis de conduire, titres de séjour, et documents de voyage | A | A | B |  | A | A | B | A |  |  |  | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  | B |  | A | A | A | A |
-| m. Papiers de véhicule | A | A | B |  | A | A | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| n. Plaques d’immatriculation | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| o. Billets de banque | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| p. Objets de la technologie de l’information | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| q. Pièces identifiables de véhicules à moteur | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| r. Pièces identifiables d’équipements industriels | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| s. Autres objets identifiables et de grande valeur | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
-| 3. Signalements d’objets aux fins de surveillance discrète, de contrôles d’investigation ou de contrôle ciblé |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| a. Véhicules à moteur | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| b. Embarcations | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| c. Aéronefs | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| d. Remorques (poids à vide > 750 kg) | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| e. Caravanes | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| f. Conteneurs | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| g. Armes à feu | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
-| h. Documents officiels vierges | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  | B |  | A | A |  | A |
-| i. Documents d’identité tels que passeports, cartes d’identité, permis de conduire, titres de séjour, et documents de voyage | A | A | B |  | A |  | B | A |  | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  | B |  | A | A |  | A |
-| j. moyens de paiement scripturaux | A | A | B |  | A |  | B | A |  | A | A | A | A |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| Dénomination des champs de données | Confédération | Cantons | Étranger |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | fedpol I | fedpol II | fedpol III | fedpol IV | fedpol V | fedpol VI | fedpol VII | fedpol VIII* | fedpol IX | fedpol X | fedpol XI | SRC | MPC | OFJ I | OFJ II | SEM I | SEM II | SEM III | SEM IV | SEM V | SEM VI | Cgfr | OFDF I | OFDF II | OFDF III | OFAC | SECO | Pol. cant. | OCA | Pol. étr. | NAT | OCN | RSE |
+| 1. Signalements de personnes |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Ressortissants d’États tiers aux fins de non-admission et d’interdiction de séjour | A | A | B | B | A |  | B | A |  | A | A | A | A | A |  | B | A | A | A | A | A | A | A |  | A |  |  | A |  | B | A |  | A |
+| b. Ressortissants d’États tiers aux fins de retour | A | A | B | B | A |  | B | A |  | A | A | A | A | A |  | B | A | B | A | A | A | A | A |  | A |  |  | A |  | B | A |  | A |
+| c. Personnes en vue d’une arrestation aux fins d’extradition | A | A | B | B | A |  | B | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A |  | A |  | A | B | A | A | A |  | A |
+| d. Personnes disparues | A | A | B | B | A |  | B | A |  | A | A | A | A | A | A | A | A |  | A | A |  | A | A |  | A |  |  | B |  | A | A |  | A |
+| e. Personnes recherchées en vue de leur participation à une procédure pénale | A | A | B | B | A |  | B | A |  | A | A | A | A | A | A | A | A |  | A | A |  | A | A |  | A |  |  | B |  | A | A |  | A |
+| f. Personnes aux fins de surveillance discrète, de contrôles d’investigation ou de contrôle ciblé | A | A | B | B | A |  | B | A | A | A | A | A | A | A | A | A | A |  | A | A |  | A | A |  | A |  | A | B | A | A | A |  | A |
+| g. Personnes suspectes dont l’identité est inconnue |  |  | B | B |  |  | B |  |  |  | A |  |  |  |  |  |  |  | A |  |  | A | A |  |  |  |  | B |  |  |  |  |  |
+| h. Personnes à protéger | A | A | B | B | A |  | B | A |  | A | A | A | A | A | A | A | A |  | A | A |  | A | A |  | A |  |  | B |  | A | A |  | A |
+| i. Signalement pour information d’Europol | A | A | B | B | B |  | B | A | A | A | A | A | A | A | A | A | A |  | A | A |  | A | A |  | A |  | A | A | A | A | A |  | A |
+| 2. Signalements d’objets en vue de leur saisie ou de la sauvegarde de preuves |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Véhicules à moteur | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| b. Embarcations | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| c. Moteurs d’embarcation | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| d. Aéronefs | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A | A |  | B |  |  |  |  |  |
+| e. Moteurs d’aéronef | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A | A |  | B |  |  |  |  |  |
+| f. Remorques (poids à vide > 750 kg) | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| g. Caravanes | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| h. Matériel industriel (par ex. machines) | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| i. Conteneurs | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| j. Armes à feu | A | A | B |  | A |  | B | A | A |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  | A | B | A |  |  |  |  |
+| k. Documents officiels vierges | A | A | B |  | A | A | B | A |  |  |  | A | A |  |  | A | A | A | A | A | A | A | A | A | A |  |  | B |  | A | A | A | A |
+| l. Documents d’identité tels que passeports, cartes d’identité, permis de conduire, titres de séjour, et documents de voyage | A | A | B |  | A | A | B | A |  |  |  | A | A |  |  | A | A | A | A | A | A | A | A | A | A |  |  | B |  | A | A | A | A |
+| m. Papiers de véhicule | A | A | B |  | A | A | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| n. Plaques d’immatriculation | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| o. Billets de banque | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| p. Objets de la technologie de l’information | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| q. Pièces identifiables de véhicules à moteur | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| r. Pièces identifiables d’équipements industriels | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| s. Autres objets identifiables et de grande valeur | A | A | B |  | A |  | B | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  | A |  |
+| 3. Signalements d’objets aux fins de surveillance discrète, de contrôles d’investigation ou de contrôle ciblé |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Véhicules à moteur | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| b. Embarcations | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| c. Aéronefs | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| d. Remorques (poids à vide > 750 kg) | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| e. Caravanes | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| f. Conteneurs | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| g. Armes à feu | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
+| h. Documents officiels vierges | A | A | B |  | A |  | B | A |  | A |  | A | A |  |  | A | A | A | A | A |  | A | A | A | A |  |  | B |  | A | A |  | A |
+| i. Documents d’identité tels que passeports, cartes d’identité, permis de conduire, titres de séjour, et documents de voyage | A | A | B |  | A |  | B | A |  | A | A | A | A |  |  | A | A | A | A | A |  | A | A | A | A |  |  | B |  | A | A |  | A |
+| j. moyens de paiement scripturaux | A | A | B |  | A |  | B | A |  | A | A | A | A |  |  |  |  |  |  |  |  | A | A | A | A |  |  | B |  |  |  |  |  |
 
 # 2. Données enregistrées dans le SIS
 
