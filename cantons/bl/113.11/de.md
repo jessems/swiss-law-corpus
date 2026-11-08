@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "113.11"
 title: "Verordnung über das Ausstellen von Ausweisen für Schweizer Staatsangehörige"
 lang: "de"
-version: "2020-11-15"
-source: "https://bl.clex.ch/api/de/texts_of_law/113.11/versions/2742/show_as_json"
+version: "2026-11-09"
+source: "https://bl.clex.ch/api/de/texts_of_law/113.11/versions/4530/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3240"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Ausstellen von Ausweisen für Schweizer Staatsangehörige
 
-Vom 09.12.2002 (Stand 15.11.2020)
+Vom 09.12.2002 (Stand 09.11.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -27,9 +27,9 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>1<sup>bis</sup></sup> Verantwortliche Stelle gemäss Art. 4 Abs. 1 AwG[^4] ist das Passbüro in Liestal. \*
 
-<sup>2</sup> Die Entgegennahme der Anträge für Identitätskarten ohne Chip und deren Weiterleitung an die ausstellende Behörde gemäss Abs. 1 ist Sache der Gemeinden. \*
+<sup>2</sup> Anträge können über das Internet oder per Telefon oder durch persönliche Vorsprache beim Passbüro in Liestal gestellt werden. \*
 
-<sup>3</sup> Anträge können über das Internet oder per Telefon oder durch persönliche Vorsprache beim Passbüro in Liestal gestellt werden. \*
+<sup>3</sup> Gemeinden können Anträge für Identitätskarten ohne Chip entgegennehmen und diese an die ausstellende Behörde gemäss Abs. 1 weiterleiten. \*
 
 ###### § 3
 
@@ -85,6 +85,8 @@ GS 34.0735
 | 20.10.2020 | 15.11.2020 | § 3 Abs. 2, Bst. e. | aufgehoben | GS 2020.079 |
 | 20.10.2020 | 15.11.2020 | § 3 Abs. 2, Bst. f. | aufgehoben | GS 2020.079 |
 | 20.10.2020 | 15.11.2020 | § 3 Abs. 2, Bst. g. | aufgehoben | GS 2020.079 |
+| 27.10.2026 | 09.11.2026 | § 2 Abs. 2 | geändert | 2026.049 |
+| 27.10.2026 | 09.11.2026 | § 2 Abs. 3 | geändert | 2026.049 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -96,7 +98,9 @@ GS 34.0735
 | § 2 Abs. 1 | 20.10.2020 | 15.11.2020 | geändert | GS 2020.079 |
 | § 2 Abs. 1<sup>bis</sup> | 20.10.2020 | 15.11.2020 | eingefügt | GS 2020.079 |
 | § 2 Abs. 2 | 20.10.2020 | 15.11.2020 | geändert | GS 2020.079 |
+| § 2 Abs. 2 | 27.10.2026 | 09.11.2026 | geändert | 2026.049 |
 | § 2 Abs. 3 | 20.10.2020 | 15.11.2020 | eingefügt | GS 2020.079 |
+| § 2 Abs. 3 | 27.10.2026 | 09.11.2026 | geändert | 2026.049 |
 | § 3 Abs. 1 | 20.10.2020 | 15.11.2020 | geändert | GS 2020.079 |
 | § 3 Abs. 2 | 21.01.2003 | 01.02.2003 | eingefügt | GS 34.815 |
 | § 3 Abs. 2 | 20.10.2020 | 15.11.2020 | geändert | GS 2020.079 |
