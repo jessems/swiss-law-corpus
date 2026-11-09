@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2026-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20260908/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20260908-it-xml-1.xml"
+version: "2026-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20261110/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20261110-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente l’importazione, il transito e l’esportazion
 
 (OITE-PT-DFI)
 
-del 18 novembre 2015 (Stato 8 settembre 2026)
+del 18 novembre 2015 (Stato 10 novembre 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -132,8 +132,8 @@ Allegato 1
 | 31. Regolamento di esecuzione (UE) 2020/2235 | Regolamento di esecuzione (UE) 2020/2235 della Commissione, del 16 dicembre 2020, recante modalità di applicazione dei regolamenti (UE) 2016/429 e (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati sanitari, i modelli di certificati ufficiali e i modelli di certificati sanitari/ufficiali per l’ingresso nell’Unione e i movimenti all’interno dell’Unione di partite di determinate categorie di animali e merci nonché la certificazione ufficiale relativa a tali certificati e che abroga il regolamento (CE) n. 599/2004, i regolamenti di esecuzione (UE) n. 636/2014 e (UE) 2019/628, la direttiva 98/68/CE e le decisioni 2000/572/CE, 2003/779/CE e 2007/240/CE, GU L 442 del 30.12.2020, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2026/318, GU L, 2026/318, 20.2.2026. |
 | 32. Regolamento di esecuzione (UE) 2020/2236 | Regolamento di esecuzione (UE) 2020/2236 della Commissione, del 16 dicembre 2020, recante modalità di applicazione dei regolamenti (UE) 2016/429 e (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati sanitari per l’ingresso nell’Unione e i movimenti all’interno dell’Unione di partite di animali acquatici e di determinati prodotti di origine animale ottenuti da animali acquatici nonché la certificazione ufficiale relativa a tali certificati e che abroga il regolamento (CE) n. 1251/2008, GU L 442 del 30.12.2020, pag. 410; modificato da ultimo dal regolamento di esecuzione (UE) 2023/516, GU L 71 del 9.3.2023, pag. 27. |
 | 33. Regolamento di esecuzione (UE) 2021/403 | Regolamento di esecuzione (UE) 2021/403 della Commissione, del 24 marzo 2021, recante modalità di applicazione dei regolamenti (UE) 2016/429 e (UE) 2017/625 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati sanitari e i modelli di certificati sanitari/ufficiali per l’ingresso nell’Unione e i movimenti tra Stati membri di partite di determinate categorie di animali terrestri e del relativo materiale germinale nonché la certificazione ufficiale relativa a tali certificati e che abroga la decisione 2010/470/UE, GU L 113 del 31.3.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2026/848, GU L, 2026/848, 16.4.2026. |
-| 34. Regolamento di esecuzione (UE) 2021/404 | Regolamento di esecuzione (UE) 2021/404 della Commissione, del 24 marzo 2021, che stabilisce gli elenchi di paesi terzi, territori o loro zone da cui è autorizzato l’ingresso nell’Unione di animali, materiale germinale e prodotti di origine animale conformemente al regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2026/1959, GU L, 2026/1959, 24.8.2026. |
-| 35. Regolamento di esecuzione (UE) 2021/405 | Regolamento di esecuzione (UE) 2021/405 della Commissione, del 24 marzo 2021, che istituisce gli elenchi dei paesi terzi o loro regioni da cui è autorizzato l’ingresso nell’Unione di determinati animali e merci destinati al consumo umano in conformità al regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 118; modificato da ultimo dal regolamento di esecuzione (UE) 2026/1189, GU L, 2026/1189, 5.6.2026. |
+| 34. Regolamento di esecuzione (UE) 2021/404 | Regolamento di esecuzione (UE) 2021/404 della Commissione, del 24 marzo 2021, che stabilisce gli elenchi di paesi terzi, territori o loro zone da cui è autorizzato l’ingresso nell’Unione di animali, materiale germinale e prodotti di origine animale conformemente al regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2026/2466, GU L, 2026/2466, 29.10.2026. |
+| 35. Regolamento di esecuzione (UE) 2021/405 | Regolamento di esecuzione (UE) 2021/405 della Commissione, del 24 marzo 2021, che istituisce gli elenchi dei paesi terzi o loro regioni da cui è autorizzato l’ingresso nell’Unione di determinati animali e merci destinati al consumo umano in conformità al regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, GU L 114 del 31.3.2021, pag. 118; modificato da ultimo dal regolamento di esecuzione (UE) 2026/2228, GU L, 2026/2228, 15.10.2026. |
 | 36. Regolamento di esecuzione (UE) 2021/1938 | Regolamento di esecuzione (UE) 2021/1938 della Commissione, del 9 novembre 2021, che stabilisce il modello di documento di identificazione per i movimenti a carattere non commerciale di uccelli da compagnia verso uno Stato membro da un territorio o un paese terzo e che abroga la decisione 2007/25/CE, versione della GU L 396 del 10.11.2021, pag. 47. |
 | 37. Regolamento di esecuzione (UE) 2022/478 | Regolamento di esecuzione (UE) 2022/478 della Commissione, del 24 marzo 2022, relativo al mantenimento di misure di protezione sulle importazioni di molluschi bivalvi originari della Turchia destinati al consumo umano, GU L 98 del 25.3.2022, pag. 54; modificato dal regolamento di esecuzione (UE) 2024/360, GU L, 2024/360, 25.1.2024. |
 | 38. Decisione di esecuzione (UE) 2022/575 | Decisione di esecuzione (UE) 2022/575 della Commissione, del 6 aprile 2022, relativa a misure di emergenza volte a impedire l’introduzione nell’Unione dell’afta epizootica tramite partite di fieno e paglia provenienti da paesi terzi o territori e che abroga il regolamento di esecuzione (UE) 2020/2208, versione della GU L 109 dell’8.4.2022, pag. 69. |
@@ -209,7 +209,7 @@ I. Non possono essere importati o fatti transitare:
 
 II. Possono essere importate o fatte transitare senza restrizioni le seguenti derrate alimentari:
 
-- a. ...
+- a. …
 - b. brodi di carne e aromi per minestre confezionati per i consumatori finali;
 - c.
   le seguenti derrate alimentari, se non contengono carne o preparati a base di carne:
@@ -267,7 +267,7 @@ Allegato 6
 - 6 Eventuali modifiche si effettuano depennando le indicazioni erronee e aggiungendo la firma e il timbro della persona autorizzata a firmare.
 - 7 I certificati sanitari devono essere rilasciati prima che la partita cui si riferiscono esca dal controllo dell’autorità competente.
 
-## 2 Requisiti formali per i certificati sanitari in forma elettronica<br>trasmessi mediante TRACES
+## 2 Requisiti formali per i certificati sanitari in forma elettronica<br> trasmessi mediante TRACES
 
 - 1 I certificati sanitari devono corrispondere al modello stabilito per l’animale o il prodotto animale e il Paese in questione.
 - 2 I certificati sanitari devono essere trasmessi mediante TRACES prima che la partita cui si riferiscono esca dal controllo dell’autorità competente.
@@ -312,7 +312,7 @@ Allegato 8
 
 # Requisiti per i locali, le installazioni e gli impianti dei posti d’ispezione frontalieri riconosciuti
 
-## 1 Requisiti generali per i locali, le installazioni e gli impianti<br>dei posti d’ispezione frontalieri riconosciuti
+## 1 Requisiti generali per i locali, le installazioni e gli impianti<br> dei posti d’ispezione frontalieri riconosciuti
 
 - 1.1
   I posti d’ispezione frontalieri riconosciuti devono disporre:
@@ -350,7 +350,7 @@ Allegato 8
 - 1.5 Laddove necessario, devono essere disponibili le istruzioni dettagliate sul campionamento per l’analisi e il trasporto di tali campioni al laboratorio.
 - 1.6 I posti d’ispezione frontalieri riconosciuti presso lo stesso ufficio doganale devono essere situati a una distanza reciproca operativamente efficace.
 
-## 2 Requisiti specifici per i posti d’ispezione frontalieri riconosciuti<br>per il controllo degli animali
+## 2 Requisiti specifici per i posti d’ispezione frontalieri riconosciuti<br> per il controllo degli animali
 
 - 2.1
   Oltre ai requisiti di cui al punto 1, i posti d’ispezione frontalieri riconosciuti per il controllo degli animali devono disporre:
@@ -361,7 +361,7 @@ Allegato 8
   - e. spogliatoi con docce utilizzabili unicamente dalle persone che partecipano ai controlli ufficiali.
 - 2.2 I locali e le zone di scarico devono essere sufficientemente ampi, luminosi e ventilati.
 
-## 3 Requisiti specifici per i posti d’ispezione frontalieri riconosciuti<br>per il controllo dei prodotti animali
+## 3 Requisiti specifici per i posti d’ispezione frontalieri riconosciuti<br> per il controllo dei prodotti animali
 
 - 3.1
   Oltre ai requisiti di cui al punto 1, i posti d’ispezione frontalieri riconosciuti per il controllo dei prodotti animali devono disporre:

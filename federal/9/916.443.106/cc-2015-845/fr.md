@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2026-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20260908/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20260908-fr-xml-1.xml"
+version: "2026-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20261110/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20261110-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>réglant les échanges d’importation, de transit et d’e
 
 (OITE-PT-DFI)
 
-du 18 novembre 2015 (État le 8 septembre 2026)
+du 18 novembre 2015 (État le 10 novembre 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -132,8 +132,8 @@ Annexe 1
 | 31. Règlement d’exécution (UE) 2020/2235 | Règlement d’exécution (UE) 2020/2235 de la Commission du 16 décembre 2020 portant modalités d’application des règlements (UE) 2016/429 et (UE) 2017/625 du Parlement européen et du Conseil en ce qui concerne les modèles de certificat zoosanitaire, les modèles de certificat officiel et les modèles de certificat zoosanitaire/officiel pour l’entrée dans l’Union et les mouvements au sein de l’Union d’envois de certaines catégories d’animaux et de biens, ainsi qu’en ce qui concerne la certification officielle relative à ces certificats, et abrogeant le règlement (CE) n<sup>o</sup> 599/2004, les règlements d’exécution (UE) n<sup>o</sup> 636/2014 et (UE) 2019/628, la directive 98/68/CE et les décisions 2000/572/CE, 2003/779/CE et 2007/240/CE, JO L 442 du 30.12.2020, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2026/318, JO L, 2026/318, 20.2.2026. |
 | 32. Règlement d’exécution (UE) 2020/2236 | Règlement d’exécution (UE) 2020/2236 de la Commission du 16 décembre 2020 portant modalités d’application des règlements (UE) 2016/429 et (UE) 2017/625 du Parlement européen et du Conseil en ce qui concerne les modèles de certificat zoosanitaire pour l’entrée dans l’Union et les mouvements au sein de l’Union d’envois d’animaux aquatiques et de certains produits d’origine animale issus d’animaux aquatiques, ainsi qu’en ce qui concerne la certification officielle relative à ces certificats, et abrogeant le règlement (CE) n<sup>o</sup> 1251/2008, JO L 442 du 30.12.2020, p. 410; modifié en dernier lieu par le règlement d’exécution (UE) 2023/516, JO L 71 du 9.3.2023, p. 27. |
 | 33. Règlement d’exécution (UE) 2021/403 | Règlement d’exécution (UE) 2021/403 de la Commission du 24 mars 2021 portant modalités d’application des règlements (UE) 2016/429 et (UE) 2017/625 du Parlement européen et du Conseil en ce qui concerne les modèles de certificat zoosanitaire et les modèles de certificat zoosanitaire/officiel pour l’entrée dans l’Union et les mouvements entre les États membres d’envois de certaines catégories d’animaux terrestres et de leurs produits germinaux, ainsi qu’en ce qui concerne la certification officielle relative à ces certificats, et abrogeant la décision 2010/470/UE, JO L 113 du 31.3.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2026/848, JO L, 2026/848, 16.4.2026. |
-| 34. Règlement d’exécution (UE) 2021/404 | Règlement d’exécution (UE) 2021/404 de la Commission du 24 mars 2021 établissant les listes des pays tiers, territoires et zones de pays tiers et territoires en provenance desquels l’entrée dans l’Union d’animaux, de produits germinaux et de produits d’origine animale est autorisée conformément au règlement (UE) 2016/429 du Parlement européen et du Conseil, JO L 114 du 31.3.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2026/1959, JO L, 2026/1959, 24.8.2026. |
-| 35. Règlement d’exécution (UE) 2021/405 | Règlement d’exécution (UE) 2021/405 de la Commission du 24 mars 2021 établissant les listes des pays tiers ou régions de pays tiers en provenance desquels l’entrée dans l’Union de certains animaux et biens destinés à la consommation humaine est autorisée conformément au règlement (UE) 2017/625 du Parlement européen et du Conseil, JO L 114 du 31.3.2021, p. 118; modifié en dernier lieu par le règlement d’exécution (UE) 2026/1189, JO L, 2026/1189, 5.6.2026. |
+| 34. Règlement d’exécution (UE) 2021/404 | Règlement d’exécution (UE) 2021/404 de la Commission du 24 mars 2021 établissant les listes des pays tiers, territoires et zones de pays tiers et territoires en provenance desquels l’entrée dans l’Union d’animaux, de produits germinaux et de produits d’origine animale est autorisée conformément au règlement (UE) 2016/429 du Parlement européen et du Conseil, JO L 114 du 31.3.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2026/2466, JO L, 2026/2466, 29.10.2026. |
+| 35. Règlement d’exécution (UE) 2021/405 | Règlement d’exécution (UE) 2021/405 de la Commission du 24 mars 2021 établissant les listes des pays tiers ou régions de pays tiers en provenance desquels l’entrée dans l’Union de certains animaux et biens destinés à la consommation humaine est autorisée conformément au règlement (UE) 2017/625 du Parlement européen et du Conseil, JO L 114 du 31.3.2021, p. 118; modifié en dernier lieu par le règlement d’exécution (UE) 2026/2228, JO L, 2026/2228, 15.10.2026. |
 | [tab]36. Règlement d’exécution (UE) 2021/1938 | Règlement d’exécution (UE) 2021/1938 de la Commission du 9 novembre 2021 établissant le modèle de document d’identification relatif aux mouvements non commerciaux d’oiseaux de compagnie depuis un territoire ou un pays tiers à destination d’un État membre et abrogeant la décision 2007/25/CE, version du JO L 396 du 10.11.2021, p. 47. |
 | 37. Règlement d’exécution (UE) 2022/478 | Règlement d’exécution (UE) 2022/478 de la Commission du 24 mars 2022 concernant le maintien de mesures de protection sur les importations de mollusques bivalves de Turquie destinés à la consommation humaine, JO L 98 du 25.3.2022, p. 54; modifié par le règlement d’exécution (UE) 2024/360, JO L, 2024/360, 25.1.2024. |
 | 38. Décision d’exécution (UE) 2022/575 | Décision d’exécution (UE) 2022/575 de la Commission du 6 avril 2022 concernant des mesures d’urgence destinées à prévenir l’introduction dans l’Union de la fièvre aphteuse par des lots de foin et de paille en provenance de certains pays tiers ou territoires et abrogeant le règlement d’exécution (UE) 2020/2208, version du JO L 109 du 8.4.2022, p. 69. |
@@ -253,7 +253,7 @@ Annexe 6
 
 # Exigences formelles auxquelles doivent satisfaire les certificats sanitaires
 
-## 1 Exigences formelles auxquelles doivent satisfaire les certificats<br>sanitaires sous forme papier
+## 1 Exigences formelles auxquelles doivent satisfaire les certificats<br> sanitaires sous forme papier
 
 - 1 Les certificats sanitaires doivent être munis de la signature de la personne habilitée à les signer et d’un cachet officiel. La couleur de la signature doit être différente de celle du texte imprimé. Cette règle vaut également pour les cachets, à l’exclusion des reliefs et des filigranes. On y ajoutera le nom et le titre de fonction du signataire en caractères lisibles et en capitales.
 - 2 Les certificats sanitaires doivent être conformes au modèle fixé pour l’animal, le produit animal et l’État en question. Ils doivent être remplis entièrement et ne peuvent être établis que pour un seul établissement de destination. Les mentions non pertinentes doivent être biffées et paraphées par la personne habilitée à signer le certificat et cachetées ou être entièrement supprimées.
@@ -267,7 +267,7 @@ Annexe 6
 - 6 Les éventuelles modifications doivent être effectuées au moyen de ratures signées par la personne habilitée à signer et munies d’un cachet officiel.
 - 7 Les certificats sanitaires doivent être délivrés avant que le lot auquel ils se réfèrent ne quitte le service de contrôle de l’autorité compétente.
 
-## 2 Exigences formelles auxquelles doivent satisfaire<br>les certificats sanitaires sous forme électronique qui sont<br>transmis via TRACES
+## 2 Exigences formelles auxquelles doivent satisfaire<br> les certificats sanitaires sous forme électronique qui sont<br> transmis via TRACES
 
 - 1 Les certificats sanitaires doivent être conformes au modèle fixé pour l’animal, le produit animal et l’État en question.
 - 2 Les certificats sanitaires doivent être transmis via TRACES avant que le lot auquel ils se réfèrent ne quitte le service de contrôle de l’autorité compétente.
@@ -312,7 +312,7 @@ Annexe 8
 
 # Exigences auxquelles doivent satisfaire les locaux, les équipements et les installations des postes d’inspection frontaliers agréés
 
-## 1 Exigences générales auxquelles doivent satisfaire les locaux,<br>les équipements et les installations des postes d’inspection<br>frontaliers agréés
+## 1 Exigences générales auxquelles doivent satisfaire les locaux,<br> les équipements et les installations des postes d’inspection<br> frontaliers agréés
 
 - 1.1
   Les postes d’inspection frontaliers agréés doivent disposer:
