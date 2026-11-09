@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2026/402"
 title: "Notenaustausch vom 29. Juni/10. Juli 2026 zwischen der Schweiz und Norwegen betreffend die Anwendung der Schengen-relevanten Bestimmungen des Übereinkommens über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2026-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/402/20260710/de/xml/fedlex-data-admin-ch-eli-cc-2026-402-20260710-de-xml-1.xml"
+version: "2026-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/402/20261110/de/xml/fedlex-data-admin-ch-eli-cc-2026-402-20261110-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,11 +12,11 @@ format: "akn"
 
 <sup></sup>AS **2026** 402
 
-Notenaustausch vom 29. Juni/10. Juli 2026<br>zwischen der Schweiz und Norwegen betreffend die Anwendung <br>der Schengen-relevanten Bestimmungen des Übereinkommens <br>vom 27. September 1996 über die Auslieferung zwischen <br>den Mitgliedstaaten der Europäischen Union
+Notenaustausch vom 29. Juni/10. Juli 2026<br>zwischen der Schweiz und Norwegen betreffend die Anwendung <br>der Schengen-relevanten Bestimmungen des Übereinkommens <br>vom 27. September 1996 über die Auslieferung zwischen <br>den Mitgliedstaaten der Europäischen Union[^1]
 
 In Kraft getreten am 10. Juli 2026
 
-(Stand am 10. Juli 2026)
+(Stand am 10. November 2026)
 
 Übersetzung
 
@@ -27,7 +27,7 @@ Das Eidgenössische Departement für auswärtige Angelegenheiten entbietet der B
 
 «Die Botschaft des Königreichs Norwegen entbietet dem Eidgenössischen Departement für auswärtige Angelegenheiten der Schweizerischen Eidgenossenschaft ihre Hochachtung und beehrt sich, Bezug zu nehmen auf die jüngsten Gespräche zwischen dem Bundesamt für Justiz der Schweiz und dem Norwegischen Ministerium für Justiz und Öffentliche Sicherheit über den Abschluss einer Vereinbarung zur Anwendung der einschlägigen Bestimmungen im EU-Auslieferungsübereinkommen vom 27. September 1996, die eine Entwicklung des Schengen-Besitzstands darstellen, zwischen Norwegen und der Schweiz.
 
-Der Zweck dieses Notenaustausches besteht darin, die Zusammenarbeit zwischen Norwegen und der Schweiz in Bezug auf die Auslieferung unter Berücksichtigung des Schengen-Besitzstands und des Übereinkommens vom 17. Dezember 2004[^1] zwischen Norwegen, Island und der Schweiz unter anderem über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands zu präzisieren, zu ergänzen und zu erleichtern.
+Der Zweck dieses Notenaustausches besteht darin, die Zusammenarbeit zwischen Norwegen und der Schweiz in Bezug auf die Auslieferung unter Berücksichtigung des Schengen-Besitzstands und des Übereinkommens vom 17. Dezember 2004[^2] zwischen Norwegen, Island und der Schweiz unter anderem über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands zu präzisieren, zu ergänzen und zu erleichtern.
 
 Die Botschaft beehrt sich, im Namen der Regierung des Königreichs Norwegen vorzuschlagen, dass Artikel 2, Artikel 6, Artikel 8, Artikel 9 und Artikel 13 des Übereinkommens vom 27. September 1996 über die Auslieferung zwischen den Mitgliedstaaten der Europäischen Union, die Bestandteil des Schengen-Besitzstands sind, *mutatis mutandis* in Auslieferungsfällen zwischen Norwegen und der Schweiz anwendbar sind.
 
@@ -37,4 +37,5 @@ Die Botschaft des Königreichs Norwegen nutzt auch diesen Anlass, um das Eidgen�
 
 Das Departement beehrt sich, der Botschaft das Einverständnis des Schweizerischen Bundesrates zu dem vorstehenden Vorschlag zu bestätigen. Die Note der Botschaft und die vorliegende Antwortnote bilden eine Vereinbarung zwischen den beiden Regierungen, welche mit dem Datum der vorliegenden Note, nämlich am 10. Juli 2026, in Kraft tritt.
 
-[^1]: SR 0.362.32
+[^1]: Die Berichtigung vom 10. Nov. 2026 betrifft nur den französischen Text (AS 2026 617).
+[^2]: SR 0.362.32
