@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/723"
 title: "Verordnung vom 29. Oktober 2025 über die Tierzucht (Tierzuchtverordnung, TZV)"
 short: "TZV"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/723/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2025-723-20260101-de-xml.xml"
+version: "2026-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/723/20261110/de/xml/fedlex-data-admin-ch-eli-cc-2025-723-20261110-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Tierzucht
 
 (Tierzuchtverordnung, TZV)
 
-vom 29. Oktober 2025 (Stand am 1. Januar 2026)
+vom 29. Oktober 2025 (Stand am 10. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -744,15 +744,15 @@ Das Schweizer Nationalgestüt nach Artikel 121 LwG hat die folgenden Aufgaben:
 
 ###### Art. 67 Grundsatz
 
-<sup>1</sup> Zuchttiere der Gattungen Rinder, inklusive Wasserbüffel, Equiden, Schweine, Schafe und Ziegen sowie deren Samen, unbefruchteten Eizellen und Embryonen dürfen nur mit einem Abstammungsausweis einer anerkannten Zuchtorganisation eingeführt, ausgeführt und in Verkehr gebracht werden.
+<sup>1</sup> Zuchttiere der Gattungen Rinder, inklusive Wasserbüffel, Equiden, Schweine, Schafe und Ziegen sowie deren Samen, unbefruchteten Eizellen und Embryonen dürfen nur mit einem Abstammungsausweis einer anerkannten Zuchtorganisation eingeführt, ausgeführt und in Verkehr gebracht werden.[^6]
 
 <sup>2</sup> Für das Inverkehrbringen von weiblichen Zuchttieren, unbefruchteten Eizellen und Embryonen ist der Abstammungsausweis nur auf Verlangen der Abnehmerin oder des Abnehmers erforderlich.
 
 ###### Art. 68 Einfuhr aus einem EU-Mitgliedstaat und Ausfuhr in einen EU‑Mitgliedstaat
 
-<sup>1</sup> Der Abstammungsausweis für Zuchttiere der Gattungen Rinder, inklusive Wasserbüffel, Schweine, Schafe und Ziegen sowie deren Samen, unbefruchteten Eizellen und Embryonen muss für die Einfuhr aus einem EU-Mitgliedstaat oder die Ausfuhr in einen EU-Mitgliedstaat den Mustern nach der Durchführungsverordnung (EU) 2017/717[^6] entsprechen.
+<sup>1</sup> Der Abstammungsausweis für Zuchttiere der Gattungen Rinder, inklusive Wasserbüffel, Schweine, Schafe und Ziegen sowie deren Samen, unbefruchteten Eizellen und Embryonen muss für die Einfuhr aus einem EU-Mitgliedstaat oder die Ausfuhr in einen EU-Mitgliedstaat den Mustern nach der Durchführungsverordnung (EU) 2017/717[^7] entsprechen.
 
-<sup>2</sup> Der Abstammungsausweis für Zuchttiere der Gattung Equiden muss für die Einfuhr aus einem EU-Mitgliedstaat oder die Ausfuhr in einen EU-Mitgliedstaat dem Muster nach der Delegierten Verordnung (EU) 2017/1940[^7] entsprechen und Teil des Equidenpasses nach Artikel 15*c* TSV[^8] sein.
+<sup>2</sup> Der Abstammungsausweis für Zuchttiere der Gattung Equiden muss für die Einfuhr aus einem EU-Mitgliedstaat oder die Ausfuhr in einen EU-Mitgliedstaat dem Muster nach der Delegierten Verordnung (EU) 2017/1940[^8] entsprechen und Teil des Equidenpasses nach Artikel 15*c* TSV[^9] sein.
 
 ###### Art. 69 Inverkehrbringen von Zuchttieren der Gattungen Rinder, inklusive Wasserbüffel, Schweine, Schafe und Ziegen
 
@@ -781,7 +781,7 @@ Der Abstammungsausweis für Zuchttiere der Gattungen Rinder, inklusive Wasserbü
 
 ###### Art. 70 Inverkehrbringen von Zuchttieren der Gattung Equiden
 
-<sup>1</sup> Der Abstammungsausweis für Zuchttiere der Gattung Equiden muss für das Inverkehrbringen Teil des Equidenpasses nach Artikel 15*c* TSV[^9] sein.
+<sup>1</sup> Der Abstammungsausweis für Zuchttiere der Gattung Equiden muss für das Inverkehrbringen Teil des Equidenpasses nach Artikel 15*c* TSV[^10] sein.
 
 <sup>2</sup>
 
@@ -840,7 +840,7 @@ Zu folgenden Zwecken können auch Tiere innerhalb der Zollkontingenten eingefüh
 - b. zur Erhaltung von Schweizer Rassen mit kritischem oder gefährdetem Status;
 - c. zum Bestandesaufbau von bisher in der Schweiz nicht gehaltenen Rassen.
 
-<sup>3</sup> Die Einfuhr von Equiden richtet sich nach der Agrareinfuhrverordnung vom 26. Oktober 2011[^10].
+<sup>3</sup> Die Einfuhr von Equiden richtet sich nach der Agrareinfuhrverordnung vom 26. Oktober 2011[^11].
 
 ###### Art. 74 Einfuhr vonNachkommen bei Fuss der Mutter
 
@@ -903,7 +903,7 @@ Das BLW vollzieht diese Verordnung, soweit damit nicht andere Behörden betraut 
 
 ###### Art. 81
 
-<sup>1</sup> Die Tierzuchtverordnung vom 31. Oktober 2012[^11] wird aufgehoben.
+<sup>1</sup> Die Tierzuchtverordnung vom 31. Oktober 2012[^12] wird aufgehoben.
 
 <sup>2</sup> Die Änderung anderer Erlasse wird in Anhang 4 geregelt.
 
@@ -911,7 +911,7 @@ Das BLW vollzieht diese Verordnung, soweit damit nicht andere Behörden betraut 
 
 ###### Art. 82 Ausrichtung von Finanzhilfen nach den Artikeln 15–21 der bisherigen Tierzuchtverordnung
 
-<sup>1</sup> Finanzhilfen nach den Artikeln 15–21 der Tierzuchtverordnung vom 31. Oktober 2012[^12] (bisherige Tierzuchtverordnung) werden bis zum 31. Oktober 2026 nach bisherigem Recht ausgerichtet. Dabei wird jedoch bei den Gattungen Rinder, inklusive Wasserbüffel, Schweine, Neuweltkameliden und Bienen der Stichtag für die Finanzhilfen für die Herdebuchführung auf den 31. Oktober 2026 und die Frist für die Einreichung der Gesuche und Abrechnungen an das BLW auf den 15. November 2026 vorverschoben.
+<sup>1</sup> Finanzhilfen nach den Artikeln 15–21 der Tierzuchtverordnung vom 31. Oktober 2012[^13] (bisherige Tierzuchtverordnung) werden bis zum 31. Oktober 2026 nach bisherigem Recht ausgerichtet. Dabei wird jedoch bei den Gattungen Rinder, inklusive Wasserbüffel, Schweine, Neuweltkameliden und Bienen der Stichtag für die Finanzhilfen für die Herdebuchführung auf den 31. Oktober 2026 und die Frist für die Einreichung der Gesuche und Abrechnungen an das BLW auf den 15. November 2026 vorverschoben.
 
 <sup>2</sup> Für Sportpferde werden Finanzhilfen nach Artikel 16 der bisherigen Tierzuchtverordnung längstens bis zum 31. Oktober 2028 ausgerichtet. Hierzu werden von den zur Verfügung stehenden Mitteln höchstens 250 000 Franken vor der Aufteilung der Mittel nach Artikel 26 der vorliegenden Verordnung reserviert.
 
@@ -1185,18 +1185,19 @@ Anhang 4
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^13]
+…[^14]
 
 [^1]: SR 910.1
 [^2]: SR 916.401
 [^3]: SR 916.401
 [^4]: SR 916.401
 [^5]: SR 910.11
-[^6]: Durchführungsverordnung (EU) 2017/717 der Kommission vom 10. April 2017 mit Bestimmungen für die Anwendung der Verordnung (EU) 2016/1012 des Europäischen Parlaments und des Rates im Hinblick auf die Muster für Tierzuchtbescheinigungen für Zuchttiere und deren Zuchtmaterial, ABl. L 109 vom 26.4.2017, S. 9; zuletzt geändert durch Durchführungsverordnung (EU) 2021/761, ABl. L 162 vom 10.5.2021, S. 46.
-[^7]: Delegierte Verordnung (EU) 2017/1940 der Kommission vom 13. Juli 2017 zur Ergänzung der Verordnung (EU) 2016/1012 des Europäischen Parlaments und des Rates in Bezug auf Inhalt und Form der als Teil des einzigen, lebenslang gültigen Identifizierungsdokuments für Equiden ausgestellten Zuchtbescheinigungen für reinrassige Zuchtequiden, Fassung gemäss ABl. L 275 vom 25.10.2017, S. 1.
-[^8]: SR 916.401
+[^6]: Die Berichtigung vom 10. Nov. 2026 betrifft nur den französischen Text (AS 2026 616).
+[^7]: Durchführungsverordnung (EU) 2017/717 der Kommission vom 10. April 2017 mit Bestimmungen für die Anwendung der Verordnung (EU) 2016/1012 des Europäischen Parlaments und des Rates im Hinblick auf die Muster für Tierzuchtbescheinigungen für Zuchttiere und deren Zuchtmaterial, ABl. L 109 vom 26.4.2017, S. 9; zuletzt geändert durch Durchführungsverordnung (EU) 2021/761, ABl. L 162 vom 10.5.2021, S. 46.
+[^8]: Delegierte Verordnung (EU) 2017/1940 der Kommission vom 13. Juli 2017 zur Ergänzung der Verordnung (EU) 2016/1012 des Europäischen Parlaments und des Rates in Bezug auf Inhalt und Form der als Teil des einzigen, lebenslang gültigen Identifizierungsdokuments für Equiden ausgestellten Zuchtbescheinigungen für reinrassige Zuchtequiden, Fassung gemäss ABl. L 275 vom 25.10.2017, S. 1.
 [^9]: SR 916.401
-[^10]: SR 916.01
-[^11]: [AS 2012 6407; 2013 3975; 2014 1687, 2243 Anhang Ziff. 1; 2015 1821; 2021 697; 2022 758; 2023 184, 702]
+[^10]: SR 916.401
+[^11]: SR 916.01
 [^12]: [AS 2012 6407; 2013 3975; 2014 1687, 2243 Anhang Ziff. 1; 2015 1821; 2021 697; 2022 758; 2023 184, 702]
-[^13]: Die Änderungen können unter AS 2025 723 eingesehen werden.
+[^13]: [AS 2012 6407; 2013 3975; 2014 1687, 2243 Anhang Ziff. 1; 2015 1821; 2021 697; 2022 758; 2023 184, 702]
+[^14]: Die Änderungen können unter AS 2025 723 eingesehen werden.

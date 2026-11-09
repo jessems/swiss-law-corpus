@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/723"
 title: "Ordinanza del 29 ottobre 2025 sull’allevamento di animali (OAlle)"
 short: "OAlle"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/723/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2025-723-20260101-it-xml.xml"
+version: "2026-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/723/20261110/it/xml/fedlex-data-admin-ch-eli-cc-2025-723-20261110-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sull’allevamento di animali
 
 (OAlle)
 
-del 29 ottobre 2025 (Stato 1° gennaio 2026)
+del 29 ottobre 2025 (Stato 10 novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -744,15 +744,15 @@ L’Istituto nazionale svizzero di allevamento equino di cui all’articolo 121 
 
 ###### Art. 67 Principio
 
-<sup>1</sup> Gli animali da allevamento delle specie bovina, inclusi i bufali, equina, suina, ovina e caprina, nonché lo sperma, gli ovuli non fecondati e gli embrioni da loro prelevati, possono essere importati, esportati e immessi in commercio soltanto accompagnati da un certificato di ascendenza di un’organizzazione di allevamento riconosciuta.
+<sup>1</sup> Gli animali da allevamento delle specie bovina, inclusi i bufali, equina, suina, ovina e caprina, nonché lo sperma, gli ovuli non fecondati e gli embrioni da loro prelevati, possono essere importati, esportati e immessi in commercio soltanto accompagnati da un certificato di ascendenza di un’organizzazione di allevamento riconosciuta.[^6]
 
 <sup>2</sup> Per l’immissione in commercio di animali da allevamento femmine, ovuli non fecondati ed embrioni il certificato di ascendenza è necessario solo su richiesta dell’acquirente.
 
 ###### Art. 68 Importazione da uno Stato membro dell’UE ed esportazione verso uno Stato membro dell’UE
 
-<sup>1</sup> Il certificato di ascendenza per l’importazione da uno Stato membro dell’UE o per l’esportazione verso uno Stato membro dell’UE di animali da allevamento delle specie bovina, inclusi i bufali, suina, ovina e caprina, nonché di sperma, ovuli non fecondati ed embrioni da loro prelevati deve essere conforme ai modelli dell’UE di cui al Regolamento di esecuzione (UE) 2017/717[^6].
+<sup>1</sup> Il certificato di ascendenza per l’importazione da uno Stato membro dell’UE o per l’esportazione verso uno Stato membro dell’UE di animali da allevamento delle specie bovina, inclusi i bufali, suina, ovina e caprina, nonché di sperma, ovuli non fecondati ed embrioni da loro prelevati deve essere conforme ai modelli dell’UE di cui al Regolamento di esecuzione (UE) 2017/717[^7].
 
-<sup>2</sup> Il certificato di ascendenza per l’importazione da uno Stato membro dell’UE o per l’esportazione verso uno Stato membro dell’UE di animali da allevamento della specie equina deve essere conforme al modello dell’UE di cui al Regolamento delegato (UE) 2017/1940[^7] e fare parte del passaporto per equide di cui all’articolo 15*c* OFE.[^8]
+<sup>2</sup> Il certificato di ascendenza per l’importazione da uno Stato membro dell’UE o per l’esportazione verso uno Stato membro dell’UE di animali da allevamento della specie equina deve essere conforme al modello dell’UE di cui al Regolamento delegato (UE) 2017/1940[^8] e fare parte del passaporto per equide di cui all’articolo 15*c* OFE.[^9]
 
 ###### Art. 69 Immissione in commercio di animali da allevamento delle specie bovina, inclusi i bufali, suina, ovina e caprina
 
@@ -781,7 +781,7 @@ Il certificato di ascendenza per l’immissione in commercio di animali da allev
 
 ###### Art. 70 Immissione in commercio di animali da allevamento della specie equina
 
-<sup>1</sup> Il certificato di ascendenza per l’immissione in commercio di animali da allevamento della specie equina deve far parte del passaporto per equide di cui all’articolo 15*c*OFE[^9].
+<sup>1</sup> Il certificato di ascendenza per l’immissione in commercio di animali da allevamento della specie equina deve far parte del passaporto per equide di cui all’articolo 15*c*OFE[^10].
 
 <sup>2</sup>
 
@@ -840,7 +840,7 @@ Per i seguenti scopi è consentito importare nell’ambito dei contingenti dogan
 - b. conservazione delle razze svizzere il cui stato è «in pericolo critico» o «minacciata»;
 - c. creazione di effettivi di razze finora non detenute in Svizzera.
 
-<sup>3</sup> L’importazione di equidi è disciplinata ai sensi dell’ordinanza del 26 ottobre 2011[^10] sulle importazioni agricole.
+<sup>3</sup> L’importazione di equidi è disciplinata ai sensi dell’ordinanza del 26 ottobre 2011[^11] sulle importazioni agricole.
 
 ###### Art. 74 Importazione di discendenti accompagnati dalla madre
 
@@ -903,7 +903,7 @@ L’UFAG esegue la presente ordinanza, sempreché non ne siano incaricate altre 
 
 ###### Art. 81
 
-<sup>1</sup> L’ordinanza del 31 ottobre 2012[^11] sull’allevamento di animali è abrogata.
+<sup>1</sup> L’ordinanza del 31 ottobre 2012[^12] sull’allevamento di animali è abrogata.
 
 <sup>2</sup> La modifica di altri atti normativi è disciplinata all’allegato 4.
 
@@ -911,7 +911,7 @@ L’UFAG esegue la presente ordinanza, sempreché non ne siano incaricate altre 
 
 ###### Art. 82 Versamento degli aiuti finanziari di cui agli articoli 15–21 dell’ordinanza sull’allevamento di animali vigente
 
-<sup>1</sup> Gli aiuti finanziari di cui agli articoli 15–21 dell’ordinanza del 31 ottobre 2012[^12] sull’allevamento di animali (ordinanza sull’allevamento di animali previgente) sono versati secondo il diritto anteriore fino al 31 ottobre 2026. Tuttavia, per i bovini, inclusi i bufali, i suini, i camelidi del Nuovo Mondo e le api, il giorno di riferimento degli aiuti finanziari per la tenuta del libro genealogico è anticipato al 31 ottobre 2026 e il termine per la presentazione delle domande e dei conteggi all’UFAG al 15 novembre 2026.
+<sup>1</sup> Gli aiuti finanziari di cui agli articoli 15–21 dell’ordinanza del 31 ottobre 2012[^13] sull’allevamento di animali (ordinanza sull’allevamento di animali previgente) sono versati secondo il diritto anteriore fino al 31 ottobre 2026. Tuttavia, per i bovini, inclusi i bufali, i suini, i camelidi del Nuovo Mondo e le api, il giorno di riferimento degli aiuti finanziari per la tenuta del libro genealogico è anticipato al 31 ottobre 2026 e il termine per la presentazione delle domande e dei conteggi all’UFAG al 15 novembre 2026.
 
 <sup>2</sup> Per i cavalli da sport gli aiuti finanziari di cui all’articolo 16 dell’ordinanza sull’allevamento di animali previgente sono fino al 31 ottobre 2028 al massimo. A tal fine, prima della ripartizione dei fondi disponibili ai sensi dell’articolo 26, viene riservato un importo massimo di 250 000 franchi.
 
@@ -1185,18 +1185,19 @@ Allegato 4
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^13]
+…[^14]
 
 [^1]: RS 910.1
 [^2]: RS 916.401
 [^3]: RS 916.401
 [^4]: RS 916.401
 [^5]: RS 910.11
-[^6]: Regolamento di esecuzione (UE) 2017/717 della Commissione, del 10 aprile 2017, recante modalità di applicazione del regolamento (UE) 2016/1012 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati zootecnici per gli animali riproduttori e per il loro materiale germinale, GU L 109 del 26.4.2017, pag. 9; modificato da ultimo dal regolamento di esecuzione (UE) 2021/761, GU L 162 del 10.5.2021, pag. 46.
-[^7]: Regolamento delegato (UE) 2017/1940 della Commissione, del 13 luglio 2017, che integra il regolamento (UE) 2016/1012 del Parlamento europeo e del Consiglio per quanto riguarda il contenuto e il formato dei certificati zootecnici emessi per gli animali riproduttori di razza pura della specie equina che figurano in un documento unico di identificazione a vita per gli equidi, GU L 275 del 25.10.2017, pag. 1.
-[^8]: RS 916.401
+[^6]: La correzione del 10 nov. 2026 concerne soltanto il testo francese (RU 2026 616).
+[^7]: Regolamento di esecuzione (UE) 2017/717 della Commissione, del 10 aprile 2017, recante modalità di applicazione del regolamento (UE) 2016/1012 del Parlamento europeo e del Consiglio per quanto riguarda i modelli di certificati zootecnici per gli animali riproduttori e per il loro materiale germinale, GU L 109 del 26.4.2017, pag. 9; modificato da ultimo dal regolamento di esecuzione (UE) 2021/761, GU L 162 del 10.5.2021, pag. 46.
+[^8]: Regolamento delegato (UE) 2017/1940 della Commissione, del 13 luglio 2017, che integra il regolamento (UE) 2016/1012 del Parlamento europeo e del Consiglio per quanto riguarda il contenuto e il formato dei certificati zootecnici emessi per gli animali riproduttori di razza pura della specie equina che figurano in un documento unico di identificazione a vita per gli equidi, GU L 275 del 25.10.2017, pag. 1.
 [^9]: RS 916.401
-[^10]: RS 916.01
-[^11]: [RU 2012 6407; 2013 3975; 2014 1687, 2243 all. n. 1; 2015 1821; 2021 697; 2022 758; 2023 184, 702]
+[^10]: RS 916.401
+[^11]: RS 916.01
 [^12]: [RU 2012 6407; 2013 3975; 2014 1687, 2243 all. n. 1; 2015 1821; 2021 697; 2022 758; 2023 184, 702]
-[^13]: Le mod. possono essere consultate alla RU 2025 723.
+[^13]: [RU 2012 6407; 2013 3975; 2014 1687, 2243 all. n. 1; 2015 1821; 2021 697; 2022 758; 2023 184, 702]
+[^14]: Le mod. possono essere consultate alla RU 2025 723.
