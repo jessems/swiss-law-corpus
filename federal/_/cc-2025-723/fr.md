@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/723"
 title: "Ordonnance du 29 octobre 2025 sur l’élevage (OE)"
 short: "OE"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/723/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2025-723-20260101-fr-xml.xml"
+version: "2026-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/723/20261110/fr/xml/fedlex-data-admin-ch-eli-cc-2025-723-20261110-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur l’élevage
 
 (OE)
 
-du 29 octobre 2025 (État le 1<sup>er</sup> janvier 2026)
+du 29 octobre 2025 (État le 10 novembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -61,7 +61,7 @@ Au sens de la présente ordonnance, on entend par:
 - l. *registre généalogique**:* registre tenu par une organisation ou entreprise d’élevage détenant des reproducteurs porcins de race pure ou hybrides, dans lequel sont inscrits les animaux reproducteurs, ainsi que leur ascendance, leurs caractères de sélection et les caractéristiques du programme de sélection;
 - m. *mise en circulation**:* cession ou transfert d’un animal, à titre onéreux ou gratuit.
 
-# Chapitre 2 <br>Reconnaissance des organisations et entreprises d’élevage et extension de l’aire géographique
+# Chapitre 2 Reconnaissance des organisations et entreprises d’élevage et extension de l’aire géographique
 
 ## Section 1 Reconnaissance des organisations et entreprises d’élevage
 
@@ -214,7 +214,7 @@ L’OFAG publie la liste des organisations et entreprises d’élevage reconnues
 
 <sup>2</sup> Si l’OFAG n’émet pas de réserves dans un délai de 30 jours, la modification est considérée comme approuvée.
 
-## Section 2 <br>Extension de l’aire géographique à un État membre de l’UE
+## Section 2 Extension de l’aire géographique à un État membre de l’UE
 
 ###### Art. 12 Demande d’extension de l’aire géographique
 
@@ -244,7 +244,7 @@ L’OFAG statue sur la demande. Ce faisant, il tient compte de l’avis de l’a
 
 L’OFAG publie la liste des organisations et entreprises d’élevage reconnues dont l’aire géographique a été étendue à un État membre de l’UE.
 
-## Section 3 <br>Extension de l’aire géographique des organisations et entreprises d’élevage européennes
+## Section 3 Extension de l’aire géographique des organisations et entreprises d’élevage européennes
 
 ###### Art. 17 Extension de l’aire géographique d’organisations et entreprises d’élevage ayant leur siège dans l’UE
 
@@ -267,7 +267,7 @@ L’OFAG rejette la demande d’extension de l’aire géographique dès lors qu
 
 L’OFAG publie la liste des organisations et entreprises d’élevage étrangères dont l’aire géographique a été étendue à la Suisse.
 
-# Chapitre 3 <br>Encouragement des mesures zootechniques au moyen d’aides financières
+# Chapitre 3 Encouragement des mesures zootechniques au moyen d’aides financières
 
 ## Section 1 Principe
 
@@ -300,7 +300,7 @@ Elles sont versées pour les espèces d’animaux suivantes:
 
 <sup>4</sup> En ce qui concerne les équidés, les contributions sont versées uniquement pour les animaux de la race des Franches-Montagnes. Tous les animaux qui étaient inscrits à la section Pure race du herd-book de la Fédération suisse du Franches-Montagnes le 1<sup>er</sup> janvier 1999 sont considérés comme des animaux ayant un pourcentage génétique de 100 % de la race des Franches-Montagnes.
 
-## Section 2 <br>Gestion du herd-book; recensement et évaluation des caractères de sélection
+## Section 2 Gestion du herd-book; recensement et évaluation des caractères de sélection
 
 ###### Art. 20 Droit aux contributions
 
@@ -436,7 +436,7 @@ Au plus tard le 31 octobre, les organisations d’élevage reconnues communiquen
 - a. l’estimation du nombre d’animaux inscrits au herd-book qui donnent droit aux aides financières;
 - b. le nombre de caractères de sélection qui doivent être recensés et évalués, y compris l’estimation du nombre de recensements par caractère de sélection.
 
-## Section 3 <br>Aides financières pour des projets de recherche de durée limitée dans le domaine de la sélection animale
+## Section 3 Aides financières pour des projets de recherche de durée limitée dans le domaine de la sélection animale
 
 ###### Art. 31 Droit aux contributions
 
@@ -453,7 +453,7 @@ Un montant total de un million de francs par période de référence est disponi
 
 L’OFAG publie, pour chaque projet de recherche, le montant de l’aide financière versée et le nom du bénéficiaire.
 
-## Section 4 <br>Projets de durée limitée pour la préservation des races suisses
+## Section 4 Projets de durée limitée pour la préservation des races suisses
 
 ###### Art. 34 Mesures soutenues
 
@@ -483,7 +483,7 @@ Un montant maximal de 500 000 francs par période de référence est disponible 
 
 L’OFAG publie, pour chaque projet de préservation, le montant des aides financières versées et le nom de l’organisation d’élevage reconnue.
 
-## Section 5 <br>Préservation des races suisses dont le statut est «critique» ou «menacé»
+## Section 5 Préservation des races suisses dont le statut est «critique» ou «menacé»
 
 ###### Art. 39 Mesure soutenue
 
@@ -621,7 +621,7 @@ L’organisation d’élevage reconnue communique à l’OFAG, au plus tard le 3
 
 <sup>3</sup> Les instituts rattachés à des écoles supérieures fédérales ou cantonales doivent participer à hauteur de 20 % au minimum aux coûts attestés et reconnus par l’OFAG pour les projets de recherche zootechniques de durée limitée.
 
-# Chapitre 4 <br>Soutien aux mesures zootechniques par l’intermédiaire d’indemnités pour la gestion de banques de gènes nationales
+# Chapitre 4 Soutien aux mesures zootechniques par l’intermédiaire d’indemnités pour la gestion de banques de gènes nationales
 
 ## Section 1 Gestion de banques de gènes nationales
 
@@ -663,7 +663,7 @@ L’exploitant d’une banque de gènes a les obligations suivantes:
   - 4. les protocoles de fabrication,
   - 5. les lieux de stockage et les lieux de dépôt à l’intérieur du lieu de stockage.
 
-## Section 2 <br>Utilisation du matériel cryogéné stocké dans les banques de gènes nationales
+## Section 2 Utilisation du matériel cryogéné stocké dans les banques de gènes nationales
 
 ###### Art. 56 Principe
 
@@ -696,7 +696,7 @@ L’OFAG peut autoriser sur demande une utilisation du matériel cryogéné à d
 
 Le montant que l’exploitant de la banque de gènes concernée facture au titulaire de l’autorisation pour la mise à disposition du matériel cryogéné ne doit pas dépasser les coûts de production de ce matériel.
 
-# Chapitre 5 <br>Traitement des données relatives aux caractères de sélection
+# Chapitre 5 Traitement des données relatives aux caractères de sélection
 
 ###### Art. 61 Transmission des données relatives aux caractères de sélection
 
@@ -744,15 +744,15 @@ Le Haras national suisse visé à l’art. 121 LAgr a les tâches suivantes:
 
 ###### Art. 67 Principe
 
-<sup>1</sup> Les animaux reproducteurs des espèces bovine, y compris les buffles d’Asie, porcine, ovine et caprine, de même que leur semence, leurs ovules non fécondés et leurs embryons, ne peuvent être exportés ou mis en circulation que s’ils sont accompagnés d’un certificat d’ascendance délivré par une organisation d’élevage reconnue.
+<sup>1</sup> Les animaux reproducteurs des espèces bovine, y compris les buffles d’Asie, équine, porcine, ovine et caprine, de même que leur semence, leurs ovules non fécondés et leurs embryons, ne peuvent être importés, exportés ou mis en circulation que s’ils sont accompagnés d’un certificat d’ascendance délivré par une organisation d’élevage reconnue.[^6]
 
 <sup>2</sup> Lors de la mise en circulation d’animaux reproducteurs femelles, ainsi que leurs ovules non fécondés et de leurs embryons, le certificat d’ascendance n’est requis que sur demande de l’acquéreur.
 
 ###### Art. 68 Importation à partir d’un État membre de l’UE et exportation vers un État membre de l’UE
 
-<sup>1</sup> Le certificat d’ascendance des animaux reproducteurs des espèces bovine, y compris les buffles d’Asie, porcine, ovine et caprine, de même que de leur semence, leurs ovules non fécondés et leurs embryons, destinés à être importés à partir d’un État membre de l’UE ou à être exportés dans un État membre de l’UE doit être conforme aux modèles du Règlement d’exécution (UE) 2017/717[^6].
+<sup>1</sup> Le certificat d’ascendance des animaux reproducteurs des espèces bovine, y compris les buffles d’Asie, porcine, ovine et caprine, de même que de leur semence, leurs ovules non fécondés et leurs embryons, destinés à être importés à partir d’un État membre de l’UE ou à être exportés dans un État membre de l’UE doit être conforme aux modèles du Règlement d’exécution (UE) 2017/717[^7].
 
-<sup>2</sup> Le certificat d’ascendance des équidés reproducteurs destinés à être importés à partir d’un État membre de l’UE ou à être exportés dans un État membre de l’UE doit correspondre au modèle du Règlement délégué (UE) 2017/1940[^7] et fait partie du passeport équin visé à l’art. 15*c* OFE[^8].
+<sup>2</sup> Le certificat d’ascendance des équidés reproducteurs destinés à être importés à partir d’un État membre de l’UE ou à être exportés dans un État membre de l’UE doit correspondre au modèle du Règlement délégué (UE) 2017/1940[^8] et fait partie du passeport équin visé à l’art. 15*c* OFE[^9].
 
 ###### Art. 69 Mise en circulation d’animaux reproducteurs des espèces bovine, y compris les buffles d’Asie, porcine, ovine et caprine
 
@@ -781,7 +781,7 @@ Le certificat d’ascendance des animaux reproducteurs des espèces bovine, y co
 
 ###### Art. 70 Mise en circulation d’équidés reproducteurs
 
-<sup>1</sup> Le certificat d’ascendance pour les équidés reproducteurs destinés à la mise en circulation fait partie du passeport équin selon l’art. 15*c* OFE[^9].
+<sup>1</sup> Le certificat d’ascendance pour les équidés reproducteurs destinés à la mise en circulation fait partie du passeport équin selon l’art. 15*c* OFE[^10].
 
 <sup>2</sup>
 
@@ -821,7 +821,7 @@ Le certificat d’ascendance pour les embryons d’animaux reproducteurs des esp
 
 <sup>2</sup> Si un récipient contient plusieurs embryons, le certificat d’ascendance doit le mentionner. Tous les embryons d’un même récipient doivent avoir la même ascendance.
 
-# Chapitre 8 <br>Importation d’animaux reproducteurs, ainsi que de semence de taureaux, dans le cadre des contingents tarifaires
+# Chapitre 8 Importation d’animaux reproducteurs, ainsi que de semence de taureaux, dans le cadre des contingents tarifaires
 
 ###### Art. 73 Importation d’animaux reproducteurs des espèces bovine, y compris les buffles d’Asie, porcine, ovine, caprine ainsi que des équidés dans le cadre des contingents tarifaires
 
@@ -840,7 +840,7 @@ Les animaux qui ne remplissent pas une ou plusieurs des conditions visées à l�
 - b. préservation de races suisses dont le statut est «critique» ou «menacé»;
 - c. constitution d’un cheptel d’une race qui n’a pas encore fait l’objet d’élevage en Suisse.
 
-<sup>3</sup> L’importation des équidés est régie par l’ordonnance du 26 octobre 2011 sur les importations agricoles[^10].
+<sup>3</sup> L’importation des équidés est régie par l’ordonnance du 26 octobre 2011 sur les importations agricoles[^11].
 
 ###### Art. 74 Importation de descendants sous la mère
 
@@ -887,7 +887,7 @@ Les attestations et preuves visées dans le présent chapitre doivent être dép
 
 # Chapitre 9 Dispositions finales
 
-## Section 1 <br>Exécution ainsi que surveillance des organisations et entreprises d’élevage
+## Section 1 Exécution ainsi que surveillance des organisations et entreprises d’élevage
 
 ###### Art. 79 Exécution
 
@@ -903,7 +903,7 @@ L’OFAG est chargé de l’exécution de la présente ordonnance, dans la mesur
 
 ###### Art. 81
 
-<sup>1</sup> L’ordonnance du 31 octobre 2012 sur l’élevage[^11] est abrogée.
+<sup>1</sup> L’ordonnance du 31 octobre 2012 sur l’élevage[^12] est abrogée.
 
 <sup>2</sup> La modification d’autres actes est réglée dans l’annexe 4.
 
@@ -911,7 +911,7 @@ L’OFAG est chargé de l’exécution de la présente ordonnance, dans la mesur
 
 ###### Art. 82 Versement des aides financières conformément aux art. 15 à 21 de l’ancien droit
 
-<sup>1</sup> Les aides financières visées aux art. 15 à 21 de l’ordonnance du 31 octobre 2012 sur l’élevage[^12] (ancienne ordonnance sur l’élevage) sont encore versées conformément à l’ancien droit jusqu’au 31 octobre 2026. En ce qui concerne les bovins et les porcins, ainsi que les camélidés du Nouveau Monde et les abeilles, le jour de référence des aides financières pour la gestion du herd-book est avancé au 31 octobre 2026 et celui du dépôt des demandes et des décomptes auprès de l’OFAG au 15 novembre 2026.
+<sup>1</sup> Les aides financières visées aux art. 15 à 21 de l’ordonnance du 31 octobre 2012 sur l’élevage[^13] (ancienne ordonnance sur l’élevage) sont encore versées conformément à l’ancien droit jusqu’au 31 octobre 2026. En ce qui concerne les bovins et les porcins, ainsi que les camélidés du Nouveau Monde et les abeilles, le jour de référence des aides financières pour la gestion du herd-book est avancé au 31 octobre 2026 et celui du dépôt des demandes et des décomptes auprès de l’OFAG au 15 novembre 2026.
 
 <sup>2</sup> Les chevaux de sport peuvent encore donner droit à des aides financières conformément à l’art. 16 de l’ancien droit jusqu’au 31 octobre 2028. Un montant maximum de 250 000 francs est réservé à cet effet sur les fonds disponibles avant la répartition des moyens visée à l’art. 26 de la présente ordonnance.
 
@@ -1185,18 +1185,19 @@ Annexe 4
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^13]
+…[^14]
 
 [^1]: RS 910.1
 [^2]: RS 916.401
 [^3]: RS 916.401
 [^4]: RS 916.401
 [^5]: RS 910.11
-[^6]: Règlement d’exécution (UE) 2017/717 de la Commission du 10 avril 2017 portant modalités d’application du règlement (UE) 2016/1012 du Parlement européen et du Conseil en ce qui concerne les modèles de formulaires des certificats zootechniques pour les animaux reproducteurs et leurs produits germinaux, JO L 109 du 26.4.2017, pp. 9 à 63; modifié en dernier lieu par le règlement d’exécution (UE) 2021/761, JO L 162 du 10.5.2021, p. 46.
-[^7]: Règlement délégué (UE) 2017/1940 de la Commission du 13 juillet 2017 complétant le règlement (UE) 2016/1012 du Parlement européen et du Conseil en ce qui concerne le contenu et la forme des certificats zootechniques délivrés pour les reproducteurs de race pure de l’espèce équine figurant dans un document d’identification unique à vie pour les équidés, version du JO L 275 du 25.10.2017, p. 1.
-[^8]: RS 916.401
+[^6]: Erratum du 10 nov. 2026 (RO 2026 616).
+[^7]: Règlement d’exécution (UE) 2017/717 de la Commission du 10 avril 2017 portant modalités d’application du règlement (UE) 2016/1012 du Parlement européen et du Conseil en ce qui concerne les modèles de formulaires des certificats zootechniques pour les animaux reproducteurs et leurs produits germinaux, JO L 109 du 26.4.2017, pp. 9 à 63; modifié en dernier lieu par le règlement d’exécution (UE) 2021/761, JO L 162 du 10.5.2021, p. 46.
+[^8]: Règlement délégué (UE) 2017/1940 de la Commission du 13 juillet 2017 complétant le règlement (UE) 2016/1012 du Parlement européen et du Conseil en ce qui concerne le contenu et la forme des certificats zootechniques délivrés pour les reproducteurs de race pure de l’espèce équine figurant dans un document d’identification unique à vie pour les équidés, version du JO L 275 du 25.10.2017, p. 1.
 [^9]: RS 916.401
-[^10]: RS 916.01
-[^11]: [RO 2012 6407; 2013 3975; 2014 1687, 2243 annexe ch. 1; 2015 1821; 2021 697; 2022 758; 2023 184, 702]
-[^12]: [RO 2012 6407 ; 2013 3975; 2014 1687, 2243 annexe ch. 1; 2015 1821; 2021 697; 2022 758; 2023 184, 702]
-[^13]: Les mod. peuvent être consultées au RO 2025 723.
+[^10]: RS 916.401
+[^11]: RS 916.01
+[^12]: [RO 2012 6407; 2013 3975; 2014 1687, 2243 annexe ch. 1; 2015 1821; 2021 697; 2022 758; 2023 184, 702]
+[^13]: [RO 2012 6407 ; 2013 3975; 2014 1687, 2243 annexe ch. 1; 2015 1821; 2021 697; 2022 758; 2023 184, 702]
+[^14]: Les mod. peuvent être consultées au RO 2025 723.
