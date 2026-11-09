@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2026-09-01"
-source: "https://www.lexfind.ch/tolv/262294/de"
+version: "2026-11-10"
+source: "https://www.lexfind.ch/tolv/263540/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 1. September 2026)
+vom 4. Juli 2017 (Stand 10. November 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 20131
@@ -225,6 +225,7 @@ Eschenbach *
 Zell *
 Entlebuch *
 Gisikon *
+Schötz *
 
 30. Oktober 2023
 9. Juni 2024
@@ -242,6 +243,7 @@ Gisikon *
 22. August 2024
 24. November 2024
 18. November 2025
+24. September 2025
 
 24. Januar 2025
 4. Februar 2025
@@ -259,6 +261,7 @@ Gisikon *
 23. September 2025
 17. August 2026
 1. September 2026
+10. November 2026
 
 4
 
@@ -634,6 +637,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Entlebuch"
 Ziff. 1 Abs. 1, Tabelle,
 "Gisikon"
+Ziff. 1 Abs. 1, Tabelle,
+"Schötz"
 
 5
 Beschlussdatum
@@ -847,6 +852,14 @@ eingefügt
 eingefügt
 
 2026-053
+
+10.11.2026
+
+10.11.2026
+
+eingefügt
+
+2026-076
 
 6
 
@@ -1278,6 +1291,10 @@ Inkrafttreten
 
 01.09.2026
 
+10.11.2026
+
+10.11.2026
+
 Element
 Ziff. 1 Abs. 1, Tabelle,
 "Schwarzenberg"
@@ -1331,6 +1348,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Entlebuch"
 Ziff. 1 Abs. 1, Tabelle,
 "Gisikon"
+Ziff. 1 Abs. 1, Tabelle,
+"Schötz"
 
 Änderung
 eingefügt
@@ -1437,3 +1456,7 @@ eingefügt
 eingefügt
 
 2026-053
+
+eingefügt
+
+2026-076
