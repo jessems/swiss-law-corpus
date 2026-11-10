@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.401"
 title: "Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik"
 lang: "de"
-version: "2026-07-01"
-source: "https://www.lexfind.ch/tolv/260957/de"
+version: "2026-11-11"
+source: "https://www.lexfind.ch/tolv/263733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17236"
 format: "pdf"
 ---
@@ -71,9 +71,7 @@ SRSZ 1.2.2027
 
 213.401
 §55
-
 II. Technische Ausführungsbestimmungen
-
 §6
 
 Schnittstellen
@@ -96,8 +94,20 @@ b) der Primärschlüssel des Quellsystems als Fremdschlüssel,
 c) (aufgehoben)
 d) der Zivilstand,
 e) der Güterstand.
-
 §87
+
+Elektronische Eingaben
+
+Eingaben an das Grundbuchamt sind entweder vollständig in Papierform oder
+elektronischer Form einzureichen.
+2
+Bei elektronischen Eingaben sind alle für den Vollzug des Geschäfts nötigen
+Belege zuhanden des Grundbuchamts elektronisch zu übermitteln.
+3
+Zu einer elektronischen Eingabe gehörende Papierschuldbriefe sind dem
+Grundbuchamt unter Angabe der elektronischen Referenznummer innert zehn
+Tagen nachzureichen.
+1
 
 §98
 
@@ -106,20 +116,22 @@ Elektronische Einsichtnahme
 Im Rahmen der Möglichkeiten, welche das informatisierte Grundbuch im Kanton
 Schwyz bietet, sind die nach Art. 26 Abs. 1 Bst. a GBV ohne Interessennachweis
 einsehbaren Daten des Hauptbuchs im Internet öffentlich zugänglich.
-
 § 10 9
 
 Erweiterter Zugang
 
 Der Regierungsrat ist zuständig für den Abschluss von besonderen Vereinbarungen über den erweiterten Zugang mit den in Art. 28 Abs. 1 GBV aufgeführten
 Personen. Er kann seine Kompetenzen delegieren.
-2
-Die Vereinbarungen regeln die Einzelheiten nach Art. 29 GBV, die Kostenfolgen gemäss Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen 10 und allfällige weitere Modalitäten (z.B. Nutzerprofile).
+
 1
 
 2
 
 213.401
+Die Vereinbarungen regeln die Einzelheiten nach Art. 29 GBV, die Kostenfolgen gemäss Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen 10 und allfällige weitere Modalitäten (z.B. Nutzerprofile).
+
+2
+
 § 11 11
 
 Missbräuche beim Datenbezug
@@ -154,6 +166,7 @@ mit den Bezirken in einem Geschäftsreglement.
 
 Fachaufsicht
 
+1
 Das Kantonsgericht
 a) erlässt die erforderlichen Fachweisungen an die Grundbuchverwalter für die
 Ersterfassung und das Führen des Grundbuchs mit Informatikmitteln,
@@ -164,7 +177,6 @@ a) überwacht die Einführung des Informatikgrundbuchs im Kanton Schwyz,
 b) entwirft und beantragt die erforderlichen Fachweisungen,
 c) berichtet dem Kantonsgericht alljährlich über den Stand der Ersterfassung
 und den Betrieb des Informatikgrundbuchs.
-1
 
 § 14 12
 
@@ -172,12 +184,7 @@ Kosten
 
 Die aus der gemeinsamen Führung des Grundbuchs mit Informatikmitteln
 entstehenden Kosten werden anteilmässig von allen Bezirken getragen.
-2
-Jeder Bezirk trägt die Kosten der Datenersterfassung sowie jene Kosten selber,
-welche aus Zusatzprojekten des betreffenden Bezirks entstehen. Sie werden der
-Geschäftsstelle zu Handen der Vollkostenrechnung jährlich gemeldet.
-3
-Das Sicherheitsdepartement legt dem Regierungsrat nach Anhörung der Bezirke einen Kostenverteilschlüssel zum Entscheid vor.
+
 1
 
 SRSZ 1.2.2027
@@ -185,6 +192,13 @@ SRSZ 1.2.2027
 3
 
 213.401
+Jeder Bezirk trägt die Kosten der Datenersterfassung sowie jene Kosten selber,
+welche aus Zusatzprojekten des betreffenden Bezirks entstehen. Sie werden der
+Geschäftsstelle zu Handen der Vollkostenrechnung jährlich gemeldet.
+3
+Das Sicherheitsdepartement legt dem Regierungsrat nach Anhörung der Bezirke einen Kostenverteilschlüssel zum Entscheid vor.
+2
+
 § 15
 
 Datensicherheit
@@ -221,8 +235,9 @@ Sie tritt rückwirkend auf den 14. Dezember 2005 in Kraft. 15
 
 1
 
-GS 21-62 mit Änderungen vom 17. Juni 2008 (GS 22-22e), vom 13. Dezember 2011 (Umsetzung Teilrevision ZGB, GS 23-23a), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7b) und vom 27. Mai 2026 (RRB über die Anpassung
-von Vollzugsrecht zur amtlichen Vermessung und Geoinformation, GS 28-9b).
+GS 21-62 mit Änderungen vom 17. Juni 2008 (GS 22-22e), vom 13. Dezember 2011 (Umsetzung Teilrevision ZGB, GS 23-23a), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7b), vom 27. Mai 2026 (RRB über die Anpassung von
+Vollzugsrecht zur amtlichen Vermessung und Geoinformation, GS 28-9b) und vom 25. August
+2026 (GS 28-23).
 2
 Fassung vom 13. Dezember 2011.
 3
@@ -234,7 +249,7 @@ Aufgehoben am 13. Dezember 2011.
 6
 Fassung vom 13. Dezember 2011.
 7
-Aufgehoben am 27. Mai 2026.
+Überschrift, Abs. 1 bis 3 in der Fassung vom 25. August 2026.
 8
 Fassung vom 13. Dezember 2011.
 9
@@ -244,15 +259,22 @@ Fassung vom 13. Dezember 2011.
 SRSZ 213.512.
 11
 Abs. 1 und 2 in der Fassung vom und bisheriger Abs. 3 aufgehoben am 13. Dezember 2011.
+4
+
+213.401
 12
+
 Abs. 3 in der Fassung vom 17. Juni 2008.
-13
 Abs. 2 in der Fassung vom 17. Dezember 2013.
 14
 SRSZ 213.410.
 15
 Abl 2006 517; Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 13.
 Dezember 2011 am 1. Januar 2012 (Abl 2011 2676), vom 17. Dezember 2013 am 1. Januar
-2014 (Abl 2013 2974), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) und vom 27. Mai
-2026 am 1. Juli 2026 (Abl RE-SZ19-0000000045) in Kraft getreten.
-4
+2014 (Abl 2013 2974), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 27. Mai
+2026 am 1. Juli 2026 (Abl RE-SZ19-0000000045) und vom 25. August 2026 am 11. November 2026 (Abl RE-SZ19-0000000101) in Kraft getreten
+13
+
+SRSZ 1.2.2027
+
+5
