@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.401"
 title: "Verordnung über die Ersterfassung und Führung des Grundbuchs mittels Informatik"
 lang: "de"
-version: "2026-07-01"
-source: "https://www.lexfind.ch/tolv/260957/de"
+version: "2026-11-11"
+source: "https://www.lexfind.ch/tolv/263733/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17236"
 format: "pdf-layout"
 ---
@@ -69,7 +69,13 @@ Neben den in Art. 13 Abs. 1 sowie 90 Abs. 1 Bst. a GBV vorgesehenen Personendate
 - d) der Zivilstand,
 - e) der Güterstand.
 
-###### § 8[^7]
+###### § 8[^7] Elektronische Eingaben
+
+<sup>1</sup> Eingaben an das Grundbuchamt sind entweder vollständig in Papierform oder elektronischer Form einzureichen.
+
+<sup>2</sup> Bei elektronischen Eingaben sind alle für den Vollzug des Geschäfts nötigen Belege zuhanden des Grundbuchamts elektronisch zu übermitteln.
+
+<sup>3</sup> Zu einer elektronischen Eingabe gehörende Papierschuldbriefe sind dem Grundbuchamt unter Angabe der elektronischen Referenznummer innert zehn Tagen nachzureichen.
 
 ###### § 9[^8] Elektronische Einsichtnahme
 
@@ -140,13 +146,13 @@ Im Rahmen der Möglichkeiten, welche das informatisierte Grundbuch im Kanton Sch
 
 <sup>2</sup> Sie tritt rückwirkend auf den 14. Dezember 2005 in Kraft.[^15]
 
-[^1]: GS 21-62 mit Änderungen vom 17. Juni 2008 (GS 22-22e), vom 13. Dezember 2011 (Umsetzung Teilrevision ZGB, GS 23-23a), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7b) und vom 27. Mai 2026 (RRB über die Anpassung von Vollzugsrecht zur amtlichen Vermessung und Geoinformation, GS 28-9b).
+[^1]: GS 21-62 mit Änderungen vom 17. Juni 2008 (GS 22-22e), vom 13. Dezember 2011 (Umsetzung Teilrevision ZGB, GS 23-23a), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7b), vom 27. Mai 2026 (RRB über die Anpassung von Vollzugsrecht zur amtlichen Vermessung und Geoinformation, GS 28-9b) und vom 25. August 2026 (GS 28-23).
 [^2]: Fassung vom 13. Dezember 2011.
 [^3]: SR 211.432.1.
 [^4]: SRSZ 210.100.
 [^5]: Aufgehoben am 13. Dezember 2011.
 [^6]: Fassung vom 13. Dezember 2011.
-[^7]: Aufgehoben am 27. Mai 2026.
+[^7]: Überschrift, Abs. 1 bis 3 in der Fassung vom 25. August 2026.
 [^8]: Fassung vom 13. Dezember 2011.
 [^9]: Überschrift und Abs. 1 und 2 in der Fassung vom und bisherige Abs. 3 und 4 aufgehoben am 13. Dezember 2011.
 [^10]: SRSZ 213.512.
@@ -154,4 +160,4 @@ Im Rahmen der Möglichkeiten, welche das informatisierte Grundbuch im Kanton Sch
 [^12]: Abs. 3 in der Fassung vom 17. Juni 2008.
 [^13]: Abs. 2 in der Fassung vom 17. Dezember 2013.
 [^14]: SRSZ 213.410.
-[^15]: Abl 2006 517; Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2676), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) und vom 27. Mai 2026 am 1. Juli 2026 (Abl RE-SZ19-0000000045) in Kraft getreten.
+[^15]: Abl 2006 517; Änderungen vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2676), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 27. Mai 2026 am 1. Juli 2026 (Abl RE-SZ19-0000000045) und vom 25. August 2026 am 11. November 2026 (Abl RE-SZ19-0000000101) in Kraft getreten
