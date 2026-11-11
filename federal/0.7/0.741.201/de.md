@@ -4,8 +4,8 @@ sr: "0.741.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/604_604_604"
 title: "Europäisches Zusatzübereinkommen vom 1. Mai 1971 zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang)"
 lang: "de"
-version: "2026-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20260710/de/xml/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20260710-de-xml-5.xml"
+version: "2026-11-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20261112/de/xml/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20261112-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
 
 In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 10. Juli 2026)
+(Stand am 12. November 2026)
 
 Die Vertragsparteien,
 
@@ -158,12 +158,6 @@ Buchstabe b
 
 Dieser Buchstabe lautet: «‘Ortschaft’ ist ein Gebiet, das bebaute Grundstücke umfasst und dessen Ein- und Ausfahrten als solche gekennzeichnet sind;»
 
-Zusätzlicher Buchstabe, der unmittelbar nach Buchstabe b) einzufügen ist
-
-Dieser Buchstabe lautet:
-
-«‘Verkehrsberuhigter Wohnbereich’ ist ein besonderes Gebiet, in dem besondere Verkehrsregeln gelten und das an seinen Ein- und Ausfahrten als solches besonders gekennzeichnet ist.»
-
 Buchstabe l
 
 Dreirädrige Fahrzeuge mit einem Leergewicht von nicht mehr als 400 kg (900 Pfund) sind den Krafträdern gleichgestellt.
@@ -176,7 +170,7 @@ Dieser Buchstabe lautet: «Den Fussgängern gleichgestellt sind Personen, die ei
 
 Absatz 3
 
-Dieser Absatz lautet: «Alle dem im Übereinkommen oder im Zusatzübereinkommen festgelegten System nicht entsprechenden Zeichen, Symbole, Einrichtungen oder Markierungen sind innerhalb von zehn Jahren nach dem Inkrafttreten des Zusatzübereinkommens zu ersetzen. Im Laufe dieses Zeitraums und um die Verkehrsteilnehmer an das im Übereinkommen und im Zusatzübereinkommen festgelegte System zu gewöhnen, können die bisherigen Zeichen und Symbole und Aufschriften neben den im Übereinkommen oder im Zusatzübereinkommen vorgesehenen beibehalten werden.»
+Dieser Absatz lautet: «Alle dem im Übereinkommen oder im Zusatzübereinkommen festgelegten System nicht entsprechenden Zeichen, Symbole, Einrichtungen oder Markierungen sind von einer Vertragspartei innerhalb von zehn Jahren nach dem Inkrafttreten des Zusatzübereinkommens in ihrem Hoheitsgebiet zu ersetzen. Im Laufe dieses Zeitraums und um die Verkehrsteilnehmer an das im Übereinkommen und im Zusatzübereinkommen festgelegte System zu gewöhnen, können die bisherigen Zeichen und Symbole und Aufschriften neben den im Übereinkommen oder im Zusatzübereinkommen vorgesehenen beibehalten werden.»
 
 5. Zu Absatz 6 des Übereinkommens
 
@@ -196,41 +190,21 @@ Dieser Satz lautet: «Ferner wird hinsichtlich dieser Zeichen empfohlen, beleuch
 
 Absatz 3
 
-Dieser Absatz lautet: «Während des zehnjährigen Übergangszeitraums nach Nummer 4 dieses Anhanges zum Zusatzübereinkommen sowie danach in Ausnahmefällen, kann eine Aufschrift auf einem rechteckigen Schild unter den Zeichen oder auf einem rechteckigen Schild, das das Zeichen enthält, hinzugefügt werden, um die Verständlichkeit der Zeichen zu erleichtern; eine solche Aufschrift kann auch auf das Zeichen selbst gesetzt werden, sofern seine Verständlichkeit für die Führer nicht beeinträchtigt wird, die die Aufschrift nicht verstehen können.»
+Dieser Absatz lautet: «Während des zehnjährigen Übergangszeitraums nach Nummer 4 dieses Anhangs kann eine Aufschrift auf einem Zusatzschild hinzugefügt werden, um die Verständlichkeit der Zeichen zu erleichtern; eine solche Aufschrift kann auch auf das Zeichen selbst gesetzt werden, sofern seine Verständlichkeit für die Führer nicht beeinträchtigt wird, die die Aufschrift nicht verstehen können.»
 
 8. Zu Art. 9 des Übereinkommens
 
 Absatz 1
 
-Jeder Staat wählt das Muster A<sup>a</sup> als Gefahrenwarnzeichen.
+Jeder Staat wählt das Muster des Typs Eins (gleichseitiges Dreieck) für Gefahrenwarnzeichen.
 
-9. Zu Art. 10 des Übereinkommens (Vorfahrtzeichen)
-
-Absatz 3
-
-Jeder Staat wählt das Muster B 2a für das Zeichen «Halt».
-
-Absatz 6
-
-Die Vorankündigung des Zeichens B 1 erfolgt mit demselben Zeichen, ergänzt durch ein Zusatzschild nach Muster H 1 des Anhangs 1 Abschnitt H des Übereinkommens. Die Vorankündigung des Zeichens B 2<sup>a</sup> erfolgt mit dem Zeichen B 1, das durch ein rechteckiges Schild mit dem Symbol «Stop» und einer Zahl ergänzt wird, die die Entfernung vom Zeichen B 2<sup>a</sup> anzeigt.
-
-9<sup>bis</sup>. Zu Art. 13<sup>bis</sup> des Übereinkommens (Besondere Vorschriftzeichen)
-
-Absatz 2
-
-Dieser Absatz lautet: «Die Zeichen E 7<sup>a</sup>, E 7<sup>b</sup> oder E 7<sup>c</sup> und E 8<sup>a</sup>, E 8<sup>b</sup> oder E 8<sup>c</sup> zeigen den Verkehrsteilnehmern die allgemeine Verkehrsregelung an, die im Hoheitsgebiet des Staates in den Ortschaften von den Zeichen E 7<sup>a</sup>, E 7<sup>b</sup> oder E 7<sup>c</sup> bis zu den Zeichen E 8<sup>a</sup>, E 8<sup>b</sup> oder E 8<sup>c</sup> gilt, soweit nicht durch andere Zeichen auf bestimmten Strassenabschnitten der Ortschaft eine andere Regelung angezeigt worden ist. Sie enthalten Aufschriften in dunkler Farbe auf weissem oder hellem Grund und werden jeweils an den Ortseingängen und Ortsausgängen aufgestellt. Das Zeichen B 4 muss jedoch immer aufgestellt werden, wenn auf den mit dem Zeichen B 3 gekennzeichneten Vorfahrtstrassen die Vorfahrt bei der Durchfahrt innerhalb dieser Ortschaft endet.»
-
-10. Zu Art. 18 des Übereinkommens (Ortshinweistafeln)
-
-Die Ortshinweistafeln müssen Aufschriften in weisser oder heller Farbe auf dunklem Grund enthalten.
-
-11. Zu Art. 23 des Übereinkommens (Zeichen für die Regelung des<br>Fahrzeugverkehrs)
+9. Zu Art. 23 des Übereinkommens (Zeichen für die Regelung des<br>Fahrzeugverkehrs)
 
 Zusätzlicher Absatz, der unmittelbar nach Absatz 11 einzufügen ist:
 
 Dieser Absatz lautet: «In besonderen Fällen, wenn die ständige Verwendung von Lichtzeichen nicht notwendig ist, kann ein aus einem nichtblinkenden gelben Licht bestehendes Zeichen, dem ein nichtblickendes rotes Licht folgt, verwendet werden; dem nichtblinkenden gelben Zeichen kann ein gelbes Blinklicht vorangehen.»
 
-12. Zu Art. 24 des Übereinkommens (Nur für Fussgänger bestimmte Zeichen)
+10. Zu Art. 24 des Übereinkommens (Nur für Fussgänger bestimmte Zeichen)
 
 Absatz 1, Buchstabe a Ziffer ii
 
@@ -244,13 +218,13 @@ Absatz 3
 
 Dieser Absatz lautet: «Die Lichter sind senkrecht untereinander anzuordnen, wobei das rote Licht immer oben und das grüne Licht immer unten ist. Das rote Licht hat die Form eines stehenden Fussgängers oder stehender Fussgänger und das grüne Licht die Form eines gehenden Fussgängers oder gehender Fussgänger.»
 
-13. Zu Art. 31 des Übereinkommens (Kennzeichnung der Baustellen)
+11. Zu Artikel 31 des Übereinkommens (Baustellen)
 
 Absatz 2
 
 Die Schranken dürfen nicht mit schwarzen und weissen oder schwarzen und gelben Streifen bemalt sein.
 
-14. Zu Art. 32 des Übereinkommens (Kennzeichnung durch Lichter oder Rückstrahlvorrichtungen)
+12. Zu Artikel 32 des Übereinkommens (Beleuchtungsvorrichtungen oder Rückstrahlvorrichtungen zur Kennzeichnung des Fahrbahnrands)
 
 Dieser Art. lautet:
 
@@ -263,7 +237,7 @@ Dieser Art. lautet:
 
 3. Jede Vertragspartei des Zusatzübereinkommens hat für ihr gesamtes Hoheitsgebiet dieselbe Farbe oder dasselbe Farbensystem für die in diesem Artikel genannten Lichter oder Rückstrahlvorrichtungen anzunehmen.»
 
-15. Zu Art. 33 des Übereinkommens (Bahnübergänge)
+13. Zu Art. 33 des Übereinkommens (Bahnübergänge)
 
 Absatz 1 Buchstabe a
 
@@ -276,20 +250,13 @@ Absatz 2
 
 Dieser Absatz lautet: «Die Lichtzeichen sind an dem der Verkehrsrichtung entsprechenden Fahrbahnrand aufzustellen; wenn die Umstände – beispielsweise die Sichtbarkeit der Zeichen oder die Verkehrsdichte – es verlangen, sind die Lichter auf der anderen Strassenseite zu wiederholen. Wenn es jedoch auf Grund der örtlichen Verhältnisse zweckmässig ist, können die Lichter über die Fahrbahn oder auf einer Verkehrsinsel in der Fahrbahn wiederholt werden.»
 
-16. Zu Art. 35 des Übereinkommens
+14. Zu Art. 35 des Übereinkommens
 
 Absatz 1
 
 Die Schranken und Halbschranken der Bahnübergänge dürfen nicht mit schwarzen und weissen oder schwarzen und gelben Streifen gekennzeichnet sein.
 
-17. Zu Anhang 1 Abschnitt A Unterabschnitt II des Übereinkommens
-
-*Nummer 2*(Gefährliches Gefälle)
-
-Diese Nummer lautet:
-
-- «a) Um ein starkes Gefälle anzuzeigen, ist das Symbol A 2<sup>a</sup> zu verwenden.
-- b) Der linke Teil des Symbols A 2<sup>a</sup> füllt die linke Ecke des Schildes aus; seine Grundlinie erstreckt sich über die gesamte Breite des Schildes; die Zahl bezeichnet das Gefälle in Prozenten.»
+15. Zu Anhang 1 Abschnitt A Unterabschnitt II des Übereinkommens
 
 Nummer 3 (Starke Steigung)
 
@@ -298,216 +265,93 @@ Diese Nummer lautet:
 - «a) Um eine starke Steigung anzuzeigen, ist das Symbol A 3<sup>a</sup> zu verwenden.
 - b) Der rechte Teil des Symbols A 3<sup>a</sup> füllt die rechte Ecke des Schildes aus; seine Grundlinie erstreckt sich über die gesamte Breite des Schildes; die Zahl bezeichnet die Steigung in Prozenten.»
 
-Nummer 12 (Fussgängerüberweg)
-
-Diese Nummer lautet:
-
-- «a) Um einen Fussgängerüberweg anzuzeigen, ist das Symbol A 12<sup>a</sup> zu verwenden.
-- b) Das Symbol kann umgekehrt werden.»
-
 Nummer 18 (Kreuzung, an der die Vorfahrt durch die allgemein geltende Regel bestimmt wird)
 
-Diese Nummer lautet: «Um eine Kreuzung anzuzeigen, an der die Vorfahrt durch die in dem betreffenden Land allgemein geltende Regel bestimmt wird, ist das Symbol A 18<sup>a</sup> zu verwenden.»
+Das Zeichen A-18.1 muss verwendet werden.
 
-Nummer 20 (Kreuzung mit einer Strasse, deren Benutzer Vorfahrt haben)
+Nummer 23 (Andere Bahnübergänge)
 
-Diese Nummer lautet: «In diesem Fall sind die Zeichen B 1 oder B 2<sup>a</sup> nach Nummer 9 dieses Anhangs zum Zusatzübereinkommen zu verwenden.»
+Das Zeichen A-23.2 muss verwendet werden.
 
-Nummer 22 (Kreuzung, an der der Verkehr durch Lichtzeichen geregelt wird)
+Nummer 26 (Zeichen in unmittelbarer Nähe der Bahnübergänge)
 
-Diese Nummer lautet: «Falls der Verkehr an der Kreuzung durch Lichtzeichen geregelt wird, kann ergänzend oder an der Stelle der in den Nummern 18 bis 21 beschriebenen Zeichen ein Zeichen A<sup>a</sup> mit dem in Nummer 17 beschriebenen Symbol A 17 aufgestellt werden.»
+Die Zeichen A-25.1 und A-25.3 müssen verwendet werden.
 
-Nummer 26 (andere Bahnübergänge)
+Die Zeichen A-25.1 und A-25.3 können rote Streifen aufweisen, wenn dadurch weder das allgemeine Erscheinungsbild noch die Wirksamkeit der Zeichen beeinträchtigt wird.
 
-Buchstabe b)
+16. Zu Anhang 1 Abschnitt B des Übereinkommens
 
-Dieser Buchstabe lautet: «Um andere Bahnübergänge anzuzeigen, ist je nach Fall das Symbol A 26<sup>a</sup> oder das Symbol A 27 zu verwenden.»
+Nummer 1 (Vorfahrt gewähren)
 
-Nummer 28 (Zeichen in unmittelbarer Nähe der Bahnübergänge)
+Das Zeichen B-01.0 trägt keine Aufschrift.
 
-Das Muster A 28<sup>c</sup> des Zeichens A 28 wird nicht verwendet.
+17. Zu Anhang 1 Abschnitt C Unterabschnitte I und II des Übereinkommens
 
-Die Muster A 28<sup>a</sup> und A 28<sup>b</sup> können rote Streifen zeigen, wenn dadurch weder das allgemeine Erscheinungsbild noch die Wirksamkeit der Zeichen beeinträchtigt wird.
+Nummer 3 des Unterabschnitts I lautet:
 
-18. Zu Anhang 1 Abschnitt B des Übereinkommens
+Kein Staat darf den roten Schrägstreifen auf den Zeichen C-03.1 bis C-03.14, C‑04.1 und C-04.2 anbringen.
 
-*Nummer 1*(Zeichen «Vorfahrt gewähren»)
-
-Das Zeichen B 1 trägt weder Symbol noch Aufschrift.
-
-Nummer 2 (Zeichen «Halt»)
-
-Diese Nummer lautet: «Das Zeichen «Halt» ist das Zeichen B 2 Muster B 2<sup>a</sup>. Das Zeichen B 2 Muster B 2<sup>a</sup> ist achteckig mit rotem Grund und schmalem weissem oder hellgelbem Rand und enthält das Symbol «Stop» in Weiss oder Hellgelb; die Höhe des Symbols beträgt mindestens ein Drittel der Höhe des Schildes. Die Höhe des Zeichens B 2<sup>a</sup> im Normalformat beträgt etwa 0,90 m; bei Zeichen im Kleinformat beträgt sie nicht weniger als 0,60 m.»
-
-19. Zu Anhang 1 Abschnitt C Unterabschnitt II des Übereinkommens
+Unterabschnitt II
 
 *Nummer 1*(Verkehrsverbote und Verkehrsbeschränkungen)
 
-Das Muster C 1<sup>b</sup> des Zeichens C 1 wird nicht verwendet.
+Das Zeichen C-01.1 muss verwendet werden.
 
-Die beiden in der Anlage dieses Anhangs zum Zusatzübereinkommen wiedergegebenen Zeichen C 3<sup>m</sup> und C 3<sup>n</sup>, die die folgende Bedeutung haben, können verwendet werden:
+Nummer 5 (Überholverbot)
 
-C 3<sup>m</sup> «Einfahrt verboten für Fahrzeuge, die mehr als eine bestimmte Menge von Sprengstoffen oder leicht entzündbaren Stoffen befördern»
+Die Zeichen C-13.1 et C-13.3 ohne roten Schrägstreifen müssen verwendet werden.
 
-C 3<sup>n</sup> «Einfahrt verboten für Fahrzeuge, die mehr als eine bestimmte Menge von wasserverunreinigenden Stoffen befördern».
+Nummer 10 (Parken Verboten)
 
-Die Anmerkung am Ende des Buchstabens c) lautet: «Die Zeichen C 3<sup>a</sup> bis C 3<sup>l</sup> sowie die vorgenannten Zeichen C 3<sup>m</sup> und C 3<sup>n</sup> dürfen keinen roten Schrägbalken enthalten.»
+Das Zeichen C-18.0 darf nicht ersetzt werden durch ein rundes Zeichen mit rotem Rand und von links oben nach rechts unten verlaufendem rotem Schrägbalken, das in Schwarz oder Dunkelblau auf weissem oder gelbem Grund das in dem einzelnen Staat übliche Symbol für das Parken trägt.
 
-Nummer 4 (Überholverbot)
+Nummer 10 (Zusätzliche Vorschriften für das Verbot oder die Beschränkung des Haltens oder Parkens)
 
-Die Muster C 13<sup>ab</sup> und C 13<sup>bb</sup> der Zeichen C 13<sup>a</sup> und C 13<sup>b</sup> werden nicht verwendet.
+Die folgende Vorschrift gilt nicht: «Vertragsparteien, die die Zeichen C-19.0, C-20.1, C-20.2 und C-20.3 nicht annehmen, können stattdessen das durch zusätzliche Aufschriften ergänzte Zeichen C-18.0 nach Artikel 8 Absatz 4 des Übereinkommens verwenden.»
 
-Nummer 9 Buchstabe a) Ziffer ii)
+Die Möglichkeit, dort, wo das Verbot nur auf einer kurzen Strecke gilt, nur ein einziges Zeichen aufzustellen, das im roten Rand die Länge der Strecke angibt, auf der es gilt, wird nicht genutzt.
 
-Diese Bestimmung wird nicht angewendet.
+18. Zu Anhang 1 Abschnitt E Unterabschnitt II des Übereinkommens
 
-Nummer 9 Buchstabe b) Ziffer iii)
+Nummer 4 (Einbahn)
 
-Diese Bestimmung wird nicht angewendet.
-
-Nummer 9 Buchstabe c) Ziffer v):
-
-Die Möglichkeit, dort, wo sich das Verbot nur auf eine bestimmte kurze Strecke bezieht, nur ein Zeichen mit einem roten Kreis aufzustellen, in dem die Länge der Verbotsstrecke angegeben ist, wird nicht genutzt.
-
-20. Zu Anhang 1 Abschnitt D Unterabschnitt I des Übereinkommens
-
-Nummer 2
-
-Diese Nummer lautet: «Wenn nichts anderes bestimmt ist, sind die Zeichen blau, die Symbole weiss oder von heller Farbe.»
-
-21. Zu Anhang 1 Abschnitt D Unterabschnitt II des Übereinkommens
-
-*Nummer 1*(Vorgeschriebene Fahrtrichtung)
-
-Das Zeichen D 1<sup>b</sup> wird nicht verwendet.
-
-22. Zu Anhang 1 Abschnitt E Unterabschnitt II des Übereinkommens
-
-*Nummer 3* (Zeichen «Einbahnstrasse»), Buchstabe a) Ziffer ii)
-
-Der Pfeil des Zeichens E 3<sup>b</sup> darf nur dann eine Aufschrift enthalten, wenn seine Wirksamkeit dadurch nicht beeinträchtigt wird.
+Der Pfeil des Zeichens E-04.2 darf nur dann eine Aufschrift enthalten, wenn seine Wirksamkeit dadurch nicht beeinträchtigt wird.
 
 Nummer 5 (Zeichen, die die Zufahrt zu oder die Ausfahrt aus einer Autobahn<br>anzeigen)
 
-Zusätzlicher Absatz, der unmittelbar nach dem Buchstaben a) einzufügen ist
-
-Dieser Absatz lautet: «Das Zeichen E 5<sup>a</sup> kann verwendet und wiederholt werden, um die Annäherung an eine Autobahn anzukündigen; jedes so verwendete Zeichen muss entweder in seinem unteren Teil die Entfernung zwischen seinem Aufstellungspunkt und dem Beginn der Autobahn angeben oder mit einem Zusatzschild des Musters H 1 nach Anhang 1 Abschnitt H des Übereinkommens versehen sein.»
-
-*Nummer 6*(Zeichen, die die Einfahrt zu oder die Ausfahrt aus einer Strasse anzeigen, wo die Verkehrsvorschriften die gleichen sind wie auf einer Autobahn)
-
-Zusätzlicher Absatz, der unmittelbar nach dem Buchstaben a) dieser Nummer einzufügen ist
-
-Dieser Absatz lautet: «Das Zeichen E 6<sup>a</sup> kann verwendet und wiederholt werden, um die Annäherung an eine Strasse anzukündigen, wo die Verkehrsvorschriften die gleichen sind wie auf einer Autobahn; jedes so verwendete Zeichen muss entweder in seinem unteren Teil die Entfernung zwischen seinem Aufstellungspunkt und dem Beginn der Strasse anzeigen, wo die Verkehrsvorschriften die gleichen sind wie auf einer Autobahn, oder mit einem Zusatzschild des Musters H 1 nach Anhang 1 Abschnitt H des Übereinkommens versehen sein.»
-
-Nummer 7 (Zeichen, das den Beginn und das Ende einer Ortschaft anzeigt)
-
-Diese Nummer lautet:
-
-- «a) Das Zeichen, das den Beginn einer Ortschaft anzeigt, trägt den Namen der Ortschaft oder das Symbol mit der Silhouette einer Ortschaft oder beides zusammen.
-- Die Zeichen enthalten Aufschriften in dunkler Farbe auf weissem oder hellem Grund sowie einen dunklen Rand.
-- Die Zeichen E 7<sup>a</sup>, E 7<sup>b</sup> und E 7<sup>c</sup> sind Beispiele für Zeichen, die den Beginn einer Ortschaft anzeigen.
-- b) Das Zeichen, das das Ende einer Ortschaft anzeigt, ist identisch, ausser dass es einen roten Schrägbalken oder parallele rote Linien aufweist, die von der oberen rechten Ecke zur unteren linken Ecke verlaufen.
-- Die Zeichen E 8<sup>a</sup>, E 8<sup>b</sup> und E 8<sup>c</sup> sind Beispiele für Zeichen, die das Ende einer Ortschaft ankündigen.
-- Abweichend von Artikel 6 Absatz 1 können diese Zeichen auf der Rückseite der Tafeln angebracht werden, die den Beginn der Ortschaft anzeigen.
-- c) Die unter diesen Abschnitt fallenden Zeichen werden gemäss Artikel 13<sup>bis</sup> Absatz 2 verwendet.»
-
-Nummer 10 (Fussgängerüberweg)
-
-Das Zeichen E 12<sup>b</sup> wird nicht verwendet.
-
-Nummer 12 (Zeichen «Parken»)
-
-Das im ersten Absatz dieser Nummer genannte quadratische Schild trägt den Buchstaben «P».
-
-Zusätzlicher Text, der am Ende dieser Nummer eingefügt wird:
-
-Zusätzlicher Absatz, der unmittelbar nach Nummer 13 eingefügt wird
+Ein zusätzlicher Absatz wird eingefügt:
 
 Dieser Absatz lautet:
 
-«Zeichen, die die Einfahrt oder die Ausfahrt aus einem Wohngebiet mit besonderer Verkehrsregelung anzeigen
+«Das Zeichen E-05.1 kann verwendet und wiederholt werden, um die Annäherung an eine Autobahn anzukündigen; jedes so verwendete Zeichen muss entweder in seinem unteren Teil die Entfernung zwischen seinem Aufstellungspunkt und dem Beginn der Autobahn angeben oder mit einem Zusatzschild des Musters H-01.0 nach Anhang 1 Abschnitt H des Übereinkommens versehen sein.»
 
-Das Zeichen E 17<sup>a</sup> «Verkehrsberuhigter Wohnbereich» ist an der Stelle aufzustellen, von der an die besonderen Verkehrsvorschriften gelten, die in einem verkehrsberuhigten Wohnbereich zu beachten sind und auf die Artikel 27<sup>bis</sup> des Übereinkommens über Strassenverkehrszeichen, in der Fassung des Europäischen Zusatzübereinkommens ergänzt wird, Bezug nimmt. Das Zeichen E 17<sup>b</sup> «Ende des verkehrsberuhigten Wohnbereichs» ist an der Stelle aufzustellen, von der an diese Vorschriften nicht mehr gelten.»
+*Nummer**6* (Zeichen, die die Zufahrt zu oder die Ausfahrt aus einer Strasse, wo die Verkehrsvorschriften die gleichen sind wie auf einer Autobahn, anzeigen)
 
-23. Zu Anhang 1 Abschnitt F Unterabschnitt II des Übereinkommens
+Ein zusätzlicher Absatz wird eingefügt:
 
-*Nummer 1*(Symbol «Erste Hilfe»)
+Dieser Absatz lautet: «Das Zeichen E-06.1 kann verwendet und wiederholt werden, um die Annäherung an eine Strasse anzukündigen, wo die Verkehrsvorschriften die gleichen sind wie auf einer Autobahn; jedes so verwendete Zeichen muss entweder in seinem unteren Teil die Entfernung zwischen seinem Aufstellungspunkt und dem Beginn der Strasse anzeigen, wo die Verkehrsvorschriften die gleichen sind wie auf einer Autobahn, oder mit einem Zusatzschild des Musters H-01.0 nach Anhang 1 Abschnitt H des Übereinkommens versehen sein.»
 
-Die Symbole F 1<sup>b</sup> und F 1<sup>c</sup> werden nicht verwendet.
+Nummer 7 (Zeichen, die den Beginn und das Ende einer Ortschaft anzeigen)
 
-Nummer 2 (Verschiedene Symbole)
+Die Zeichen E-07.1, E-07.2, E-07.3, E-07.4, E-07.5 und E-07.6 enthalten Aufschriften in dunkler Farbe auf weissem oder hellem Grund sowie einen dunklen Rand.
 
-Am Ende des Textes ist einzufügen:
+Nummer 12 (Parken)
 
-Zusätzliche Symbole, die am Ende dieses Absatzes einzufügen sind
+Der Buchstabe «P» muss verwendet werden.
 
-F 14 «Rundfunkstationen, die Verkehrsinformationen senden»
+Die Zeichen E-12.3 und E-12.4 dürfen nicht verwendet werden, wenn mehr als ein öffentliches Verkehrsmittel für die Weiterfahrt zur Verfügung steht.
 
-*Aufschrift auf weissem Quadrat:*Unter dem Wort «Radio» kann, erforderlichenfalls in abgekürzter Form, auf den Namen oder das Kürzel des Senders und die Nummer des Programms hingewiesen werden. Das Wort «Radio» kann auch in der Landessprache wiederholt werden.
+19. Zu Anhang 1 Abschnitt F Unterabschnitt II des Übereinkommens
 
-*Aufschrift auf blauem Grund:*Angabe der Frequenz und, wenn erforderlich, der Wellenlänge des lokalen Rundfunksenders.
+Nummer 1 (Symbol «Erste Hilfe»)
 
-Es bleibt den Ländern überlassen, ob sie im Fall von UKW-Stationen den Hinweis «MHz» oder den regionalen Code und im Fall von Stationen auf Mittel- oder Langwelle den Hinweis «kc/s» hinzufügen wollen.
+Das Symbol mit einem Kreuz muss verwendet werden.
 
-Die Wellenlänge kann in Zahlen mit dem Buchstaben m (z. B. 1500 m) angegeben werden.
+20. Zu Anhang 1 Abschnitt G Unterabschnitt II des Übereinkommens
 
-F 15 «Öffentliche Toiletten»
+Nummer 4 (Ort)
 
-F 16 «Strand oder Schwimmbad»
-
-24. Zu Anhang 1 Abschnitt G Unterabschnitt II des Übereinkommens
-
-Nummer 2 (Sonderfälle), Buchstabe a)
-
-Der rote Balken der Zeichen G 2<sup>a</sup> und G 2<sup>b</sup> ist mit einem schmalen weissen Rand zu versehen.
-
-25. Zu Anhang 1 Abschnitt G Unterabschnitt III des Übereinkommens
-
-Nummer 1
-
-Das Zeichen G 4<sup>c</sup> wird nicht verwendet.
-
-Nummer 2
-
-Das Zeichen G 6<sup>c</sup> wird nicht verwendet.
-
-26. Zu Anhang 1 Abschnitt G Unterabschnitt V des Übereinkommens
-
-*Nummer 3*(Zeichen «Sackgasse»)
-
-Der rote Balken des Zeichens G 13 ist mit einem weissen Rand zu versehen.
-
-27. Zu Anhang 1 Abschnitt H des Übereinkommens
-
-Zusätzlicher Absatz, der unmittelbar nach Nummer 1 einzufügen ist
-
-Dieser Absatz lautet: «Der Grund der Zusatzschilder sollte vorzugsweise dem Grund der einzelnen Zeichengruppen entsprechen, mit denen sie verwendet werden.»
-
-Anlage zum Anhang
-
-Zusätzliches Zeichen C 3<sup>m</sup>
-
-Einfahrt verboten für Fahrzeuge, die mehr als eine bestimmte Menge von Sprengstoffen oder leicht entzündbaren Stoffen befördern.
-
-[Bild]
-
-Zusätzliches Zeichen C 3<sup>n</sup>
-
-Einfahrt verboten für Fahrzeuge, die mehr als eine bestimmte Menge von wasserverunreinigenden Stoffen befördern.
-
-[Bild]
-
-| [Bild] E, 17<sup>a</sup> |  | [Bild] E, 17<sup>b</sup> |
-|---|---|---|
-| [Bild] F 14 | [Bild] F 15 | [Bild] F 16 |
-
-Farblegende
-
-[Bild] = rot
-
-[Bild]= blau
-
-[Bild]= orange
+Ortstafeln enthalten Aufschriften in weisser oder heller Farbe auf dunklem Grund.
 
 Geltungsbereich am 10. Juli 2026
 
@@ -556,17 +400,25 @@ Vorbehalte und Erklärungen
 
 **Schweiz**
 
-Zu Ziffer 9 des Anhangs (Artikel 10 Absatz 6 des Übereinkommens)
-
-Die Schweiz behält sich das Recht vor, durch nationales Recht zur Vorankündigung des Zeichens B 2<sup>a</sup> das gleiche Zeichen, verbunden mit einem Zusatzschild gemäss Anhang 1 Abschnitt H, Muster H 1 vorzusehen.
-
-Zu Ziffer 9<sup>bis</sup> und 22 des Anhangs (Artikel 13<sup>bis</sup> und Anhang 1 Abschnitt E Unterabschnitt II Nummer 7 des Übereinkommens)
-
-Die Schweiz betrachtet sich nicht an die Ziffern 9<sup>bis</sup> und 22 des Anhangs gebunden.
-
-Zu Ziffer 12 des Anhangs (Artikel 24 Absatz 2 des Übereinkommens)
+Zu Ziffer 10 des Anhangs (Artikel 24 Absatz 2 des Übereinkommens)
 
 Die Schweiz behält sich das Recht vor, durch nationales Recht für Fussgängerlichtzeichen das Drei-Farben-System nach Artikel 24 Absatz 2 des Übereinkommens vorzusehen.
+
+Zu Ziffer 13 des Anhangs (Artikel 23 Absatz 1 Buchstabe a Ziffer i des Übereinkommens)
+
+Die Schweiz betrachtet sich nicht an Ziffer 13 des Anhangs gebunden.
+
+Zu Ziffer 15 des Anhangs (Anhang 1 Abschnitt A Unterabschnitt II Ziffer 26 des Übereinkommens)
+
+Die Schweiz behält sich das Recht vor, durch nationales Recht zur Kennzeichnung von Bahnübergängen das Zeichen A-25.1 vorzusehen, unabhängig davon, ob es sich um einen Bahnübergang mit einem Gleis oder mit mehreren Gleisen handelt.
+
+Zu Ziffer 17 des Anhangs (Anhang 1 Abschnitt C Unterabschnitt I Ziffer 3 des Übereinkommens)
+
+Die Schweiz behält sich das Recht vor, durch nationales Recht vorzusehen, dass wenn Verkehrsverbote oder Verkehrsbeschränkungen nur eine bestimmte Art von Fahrzeugen oder Verkehrsteilnehmern betreffen, die Fahrzeugart bzw. eine entsprechende Aufschrift auch auf einem Zusatzschild dargestellt werden kann. Auch behält sich die Schweiz das Recht vor, durch nationales Recht zu verordnen, dass die dargestellten Fahrzeugarten auf den Zeichen C-04.1 und C-04.2 durch rote Balken abgegrenzt werden.
+
+Zu Ziffer 18 des Anhangs (Artikel 13<sup>bis</sup> Absatz 2 und Anhang 1 Abschnitt E Unterabschnitt II Ziffer 7 des Übereinkommens)
+
+Die Schweiz betrachtet sich nicht an Artikel 13<sup>bis</sup> Absatz 2 und Anhang 1 Abschnitt E II. Ziffer 7 des Übereinkommens gebunden und behält sich das Recht vor, durch nationales Recht bei den Zeichen E-07.1 und E-07.2 gegebenenfalls einen blauen Hintergrund vorzusehen.
 
 [^1]: Art. 1 Abs. 1 Bst. d des BB vom 15. Dez. 1978 (AS 1993 400).
 [^2]: SR 0.741.20

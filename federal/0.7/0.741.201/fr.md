@@ -4,8 +4,8 @@ sr: "0.741.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/604_604_604"
 title: "Accord européen du 1<sup>er</sup> mai 1971 complétant la Convention sur la signalisation routière ouverte à la signature à Vienne le 8 novembre 1968 (avec annexe)"
 lang: "fr"
-version: "2026-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20260710/fr/xml/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20260710-fr-xml-5.xml"
+version: "2026-11-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20261112/fr/xml/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20261112-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 11 décembre 1991
 
 Entré en vigueur pour la Suisse le 11 décembre 1992
 
-(État le 10 juillet 2026)
+(État le 12 novembre 2026)
 
 Les Parties contractantes,
 
@@ -143,17 +143,15 @@ Fait à Genève, le premier mai mil neuf cent soixante et onze, en un seul exemp
 
 Annexe
 
-1. Pour l’application des dispositions de la présente annexe, le terme «Convention» désigne la Convention sur la signalisation routière ouverte à la signature, à Vienne, le 8 novembre 1968.
+*1.* Pour l’application des dispositions de la présente annexe, le terme «Convention» désigne la Convention sur la signalisation routière ouverte à la signature, à Vienne, le 8 novembre 1968.
 
-2. La présente annexe ne contient que des compléments et modifications apportés aux dispositions correspondantes de la Convention.
+*2.* La présente annexe ne contient que des compléments et modifications apportés aux dispositions correspondantes de la Convention.
 
 3. Ad Art. 1 de la Convention (Définitions)
 
 Al. b)
 
 Cet alinéa se lira comme suit: «Le terme «agglomération» désigne un espace qui comprend des immeubles bâtis et dont les entrées et les sorties sont spécialement désignées comme telles.»
-
-«Le terme «zone résidentielle désigne une zone spécialement conçue où des règles de circulation spéciales s’appliquent et où les entrées et les sorties sont signalées comme telles.»
 
 Al. 1)
 
@@ -167,7 +165,7 @@ Cet alinéa se lira comme suit: «Sont assimilées aux piétons les personnes qu
 
 Par. 3
 
-Ce paragraphe se lira comme suit: «Tout signal, symbole, installation ou marque non conforme au système défini à la Convention et au présent Accord sera remplacé dans les dix ans à dater de l’entrée en vigueur de l’Accord. Au cours de cette période, et afin d’habituer les usagers de la route au système défini à la Convention et au présent Accord, les signaux, symboles et inscriptions antérieurs pourront être maintenus à côté de ceux prévus à la Convention et au présent Accord.»
+Ce paragraphe se lira comme suit: «Tout signal, symbole, installation ou marque non conforme au système défini à la Convention et au présent Accord sera remplacé par une Partie contractante dans les dix ans à dater de l’entrée en vigueur du présent Accord sur son territoire. Au cours de cette période, et afin d’habituer les usagers de la route au système défini à la Convention et au présent Accord, les signaux, symboles et inscriptions antérieurs pourront être maintenus à côté de ceux prévus à la Convention et au présent Accord.»
 
 5. Ad Art. 6 de la Convention
 
@@ -187,43 +185,21 @@ Cette phrase se lira comme suit: «De plus, en ce qui concerne les signaux en ca
 
 Par. 3
 
-Ce paragraphe se lira comme suit: «Pendant la période transitoire de dix ans indiquée au point 4 de la présente annexe, ainsi qu’ensuite dans des circonstances exceptionnelles pour faciliter l’interprétation des signaux, il peut être ajouté une inscription dans un panneau rectangulaire placé au-dessous des signaux ou à l’intérieur d’un panneau rectangulaire englobant le signal; une telle inscription peut également être placée sur le signal lui-même dans le cas où la compréhension de celui-ci n’en est pas gênée pour les conducteurs incapables de comprendre l’inscription.»
+Ce paragraphe se lira comme suit: «Pendant la période transitoire de dix ans indiquée au point 4 de la présente annexe, pour faciliter l’interprétation des signaux, il peut être ajouté une inscription dans un panneau additionnel; une telle inscription peut également être placée sur le signal lui-même dans le cas où la compréhension de celui-ci n’en est pas gênée pour les conducteurs incapables de comprendre l’inscription.»
 
 8. Ad Art. 9 de la Convention
 
 Par. 1
 
-Chaque État choisira le modèle A<sup>a</sup> comme signal d’avertissement.
+Chaque État choisira le modèle de type un (triangle équilatéral) pour les signaux d’avertissement.
 
-9. Ad Art. 10 de la Convention (Signaux de priorité)
-
-Par. 3
-
-Chaque État choisira le modèle B, 2<sup>a</sup> pour le signal «ARRET».
-
-Par. 6
-
-La présignalisation du signal B, 1 se fait à l’aide du même signal complété par un panneau additionnel du modèle H, 1 décrit à la section H de l’Annexe 1 de la Convention.
-
-La présignalisation du signal B, 2<sup>a</sup> se fera à l’aide du signal B, 1 complété par un panneau rectangulaire qui portera le symbole «STOP» et un chiffre indiquant à quelle distance se trouve le signal B, 2<sup>a</sup>.
-
-9<sup>bis</sup>. Ad art. 13<sup>bis</sup> de la Convention (Signaux de réglementation spéciale)
-
-Par. 2
-
-Lire ce paragraphe comme suit: «Les signaux E, 7<sup>a</sup>, E, 7<sup>b</sup> ou E, 7<sup>c</sup> et E, 8<sup>a</sup>, E, 8<sup>b</sup> ou E, 8<sup>c</sup> notifient aux usagers de la route que la réglementation générale de la circulation en vigueur dans les agglomérations situées sur le territoire de l’État est applicable à partir des signaux E, 7<sup>a</sup>, E, 7<sup>b</sup> ou E, 7<sup>c</sup> jusqu’aux signaux E, 8<sup>a</sup>, E, 8<sup>b</sup> ou E, 8<sup>c</sup>, sauf dans la mesure où une autre réglementation serait notifiée par d’autres signaux sur certaines sections des routes des agglomérations. Ils montrent des inscriptions de couleur foncée sur fond blanc ou de couleur claire et sont placés respectivement aux entrées et aux sorties de l’agglomération. Toutefois, le signal B, 4 devra toujours être placé, pour autant que la priorité cesse à la traversée de l’agglomération, sur les routes à priorité signalées par le signal B, 3.»
-
-10. Ad Art. 18 de la Convention (Signaux de localisation)
-
-Les signaux de localisation montrent des inscriptions de couleur blanche ou claire sur fond de couleur foncée.
-
-11. Ad Art. 23 de la Convention (Signaux destinés à régler la circulation<br>des véhicules)
+9. Ad Art. 23 de la Convention (Signaux destinés à régler la circulation<br>des véhicules)
 
 Paragraphe additionnel à insérer immédiatement après le par. 11 de cet Article
 
 Ce paragraphe se lira comme suit: «Dans des cas spéciaux, lorsqu’il n’est pas nécessaire d’utiliser des signaux lumineux en permanence, il peut être utilisé un signal composé d’un feu rouge non clignotant précédé d’un feu jaune non clignotant; ce dernier peut être précédé d’un feu jaune clignotant.»
 
-12. Ad Art. 24 de la Convention (Signaux à l’intention des seuls piétons)
+10. Ad Art. 24 de la Convention (Signaux à l’intention des seuls piétons)
 
 Par. 1, al. a) ii)
 
@@ -237,15 +213,15 @@ Par. 3
 
 Ce paragraphe se lira comme suit: «Les feux seront disposés verticalement, le feu rouge étant toujours en haut et le feu vert toujours en bas. Le feu rouge aura la forme d’un piéton immobile, ou de piétons immobiles, et le feu vert, la forme d’un piéton en marche, ou de piétons en marche.»
 
-13. Ad Art. 31 de la Convention (Signalisation des chantiers)
+11. Ad Art. 31 de la Convention (Chantiers)
 
 Par. 2
 
 Les barrières ne seront pas peintes en bandes alternées noires et blanches ou noires et jaunes.
 
-14. Ad Art. 32 de la Convention (Marquage lumineux ou réfléchissant)
+12. Ad Art. 32 de la Convention (Dispositifs d’éclairage ou dispositifs réfléchissants délimitant les bords de la chaussée)
 
-Cet article se lira comme suit:
+*Cet article se lira comme suit:*
 
 «1. Il est recommandé de signaler la présence sur la chaussée de bornes ou de refuges au moyen de feux ou de dispositifs réfléchissants blancs ou jaunes.
 
@@ -256,7 +232,7 @@ Cet article se lira comme suit:
 
 3. Chaque État Partie au présent Accord adoptera pour l’ensemble de son territoire la même couleur ou le même système de couleurs pour les feux ou les dispositifs réfléchissants visés au présent Article.»
 
-15. Ad Art. 33 de la Convention
+13. Ad Art. 33 de la Convention
 
 Par. 1, al. a)
 
@@ -269,20 +245,13 @@ Par. 2
 
 Ce paragraphe se lira comme suit: «Les signaux lumineux seront implantés au bord de la chaussée correspondant au sens de la circulation; lorsque les circonstances l’exigent, par exemple les conditions de visibilité des signaux ou l’intensité de la circulation, les signaux seront répétés de l’autre côté de la route. Toutefois, si les conditions locales le font juger préférable, les feux pourront être répétés au-dessus de la chaussée, ou sur un refuge sur la chaussée.»
 
-16. Ad Art. 35 de la Convention
+14. Ad Art. 35 de la Convention
 
 Par. 1
 
 Les barrières et les demi-barrières des passages à niveau ne seront pas marquées par des bandes alternées de couleurs noire et blanche, ou noire et jaune.
 
-17. Ad Annexe 1 – Section A, sous-section II, de la Convention
-
-Par. 2 (Descente dangereuse)
-
-Ce paragraphe se lira comme suit:
-
-- «a) Pour annoncer une descente à forte inclinaison, il sera employé le symbole A, 2<sup>a</sup>.
-- b) La partie gauche du symbole A, 2<sup>a</sup> occupe l’angle gauche du panneau du signal et sa base s’étend sur toute la largeur de ce panneau; le chiffre indique la pente en pourcentage.»
+15. Ad Annexe 1 – Section A, sous-section II, de la Convention
 
 *Par. 3*(Montée à forte inclinaison)
 
@@ -291,218 +260,91 @@ Ce paragraphe se lira comme suit:
 - «a) Pour annoncer une montée à forte inclinaison, il sera employé le symbole A, 3<sup>a</sup>.
 - b) La partie droite du symbole A, 3<sup>a</sup> occupe l’angle droit du panneau du signal et sa base s’étend sur toute la largeur de ce panneau; le chiffre indique la pente en pourcentage.»
 
-*Par. 12*(Passage pour piétons)
-
-Ce paragraphe se lira comme suit:
-
-- «a) Pour annoncer un passage pour piétons, il sera employé le symbole A, 12<sup>a</sup>.
-- b) Le symbole peut être inversé.»
-
 *Par. 18*(Intersection où la priorité est celle qui est définie par la règle générale de priorité)
 
-*Ce paragraphe se lira comme suit:*«Pour annoncer une intersection où la priorité est celle qui est définie par la règle générale de priorité en vigueur dans le pays, il sera employé le symbole A, 18<sup>a</sup>.»
+Le signal A-18.1 doit être employé.
 
-*Par. 20*(Intersection avec une route aux usagers de laquelle le passage doit être cédé)
+*Par. 23* (Autres passages à niveau)
 
-*Ce paragraphe se lira comme suit:*«Les signaux B, 1 ou B, 2<sup>a</sup> seront employés conformément aux dispositions du point 9 de la présente annexe.»
+Le signal A-23.2 doit être employé.
 
-*Par. 22*(Intersection où la circulation est réglée par une signalisation lumineuse)
+*Par. 26* (Signaux à placer au voisinage immédiat des passages à niveau)
 
-*Ce paragraphe se lira comme suit:*«Dans le cas où la circulation est réglée à l’intersection par une signalisation lumineuse, il pourra être placé, en supplément ou en remplacement des signaux décrits aux par. 18 à 21 ci-dessus, un signal A<sup>a</sup> portant le symbole A, 17 décrit au par. 17 ci-dessus.»
+Les signaux A-25.1 et A-25.3 doivent être employés.
 
-*Par. 26*(Autres passages à niveau) <br>*Al. b)*
+Les signaux A-25.1 et A-25.3 pourront présenter des bandes de couleur rouge, à condition que l’apparence générale et l’efficacité des signaux n’en pâtissent pas.
 
-Lire cet alinéa comme suit: «Pour annoncer les autres passages à niveau, il sera employé le symbole A, 26<sup>a</sup> ou le symbole A, 27, selon le cas.»
+16. Ad annexe 1, section B, de la Convention
 
-*Par. 28*(Signaux à placer au voisinage immédiat des passages à niveau)
+*Par. 1* (Cédez le passage)
 
-Le modèle A, 28<sup>c</sup> du signal A, 28 ne sera pas utilisé.
+Le signal B-01.0 ne portera pas d’inscription.
 
-Les modèles A, 28<sup>a</sup> et A, 28<sup>b</sup> pourront montrer des bandes de couleur rouge, à condition que l’apparence générale et l’efficacité des signaux n’en souffrent pas.
+17. Ad annexe 1, section C, sous-sections I et II, de la Convention
 
-18. Ad annexe 1, section B, de la Convention
+Le paragraphe 3 de la sous-section I se lira comme suit:
 
-*Par. 1*(Signal «Cédez le passage»)
+«3. Aucun État ne fera figurer la bande rouge oblique sur les signaux C-03.1 à C‑03.14, C-04.1 et C-04.2.»
 
-Le signal B, 1 ne portera ni symbole, ni inscription.
+Sous-section II
 
-*Par. 2*(Signal «Arrêt»)
+*Par. 1* (Interdiction et restriction d’accès)
 
-*Ce paragraphe se lira comme suit:*«Le signal «Arrêt» est le signal B, 2, modèle B, 2<sup>a</sup>. Le signal B, 2, modèle B, 2<sup>a</sup> est octogonal à fond rouge avec une petite bordure blanche ou jaune clair et il porte le symbole «Stop» en blanc ou jaune clair; la hauteur du symbole est au moins égale au tiers de la hauteur du panneau. La hauteur du signal B, 2<sup>a</sup> de dimensions normales est d’environ 0,90 m; celle des signaux de petites dimensions ne doit pas être inférieure à 0,60 m.»
+Le C-01.1 doit être employé.
 
-19. Ad annexe 1, section C, sous-section II, de la Convention
+*Par. 5* (Interdiction de dépassement)
 
-*Par. 1*(Interdiction et restriction d’accès)
+Les C-13.1 et C-13.3 sans la barre oblique rouge doivent être employés.
 
-Le modèle C, 1<sup>b</sup> du signal C, 1 ne sera pas utilisé.
+*Par. 10* (Interdiction de Stationnement)
 
-Les deux signaux C, 3<sup>m</sup> et C, 3<sup>n</sup> reproduits à l’appendice de la présente annexe et qui ont la signification suivante pourront être utilisés:
+Le signal C-18.0 ne peut pas être remplacé par un signal circulaire à bordure rouge et barre transversale oblique rouge, inclinée vers le bas de gauche à droite, portant en noir ou en bleu foncé sur fond blanc ou jaune la lettre ou l’idéogramme qui désigne le stationnement dans l’État intéressé.
 
-C, 3<sup>m</sup>: «Accès interdit aux véhicules transportant plus d’une certaine quantité de produits explosifs ou facilement inflammables»
+*Par. 10* (Dispositions supplémentaires applicables à l’interdiction ou à la limitation de l’arrêt ou du stationnement)
 
-C, 3<sup>n</sup>: «Accès interdit aux véhicules transportant plus d’une certaine quantité de produits de nature à polluer les eaux».
+La disposition prévoyant que «les Parties contractantes qui n’adoptent pas les signaux C-19.0, C-20.1, C-20.2 et C-20.3 peuvent utiliser à la place le signal C-18.0 complété par des inscriptions additionnelles, conformément aux dispositions du par. 4 de l’art. 8 de la Convention» ne s’applique pas.
 
-La note qui figure à la fin de l’al. c) se lira comme suit: «Les signaux C, 3<sup>a</sup> à C, 3<sup>l</sup> ainsi que les signaux C, 3<sup>m</sup> et C, 3<sup>n</sup> mentionnés sous ce point ne comporteront pas de barre oblique rouge.»
+Si l’interdiction ne s’applique que sur une courte longueur, la faculté de n’apposer qu’un seul signal portant dans la bordure rouge l’indication de la longueur sur laquelle l’interdiction s’applique ne sera pas utilisée.
 
-*Par. 4*(Interdiction de dépassement)
+18. Ad annexe 1, section E, sous-section II, de la Convention
 
-Les modèles C, 13<sup>ab</sup> et C, 13<sup>bb</sup> des signaux C, 13<sup>a</sup> et C, 13<sup>b</sup> ne seront pas utilisés.
+*Par. 4* (Voie à sens unique)
 
-Par. 9, al. a) ii)
+La flèche du signal E-04.2 ne pourra comporter une inscription que si l’efficacité du signal n’en est pas diminuée.
 
-Cette disposition ne sera pas appliquée.
+*Par. 5* (Signaux annonçant l’entrée ou la sortie d’une autoroute)
 
-Par. 9, al. b) iii)
+Ajout d’un alinéa
 
-Cette disposition ne sera pas appliquée.
+Cet alinéa se lira comme suit: «Le signal E-05.1 pourra être employé et répété pour annoncer l’approche d’une autoroute. Chaque signal ainsi implanté portera, soit dans sa partie inférieure la distance entre son point d’implantation et le commencement de l’autoroute, soit un panneau additionnel H-01.0 décrit à la section H de l’annexe 1 de la Convention.»
 
-Par. 9, al. c) v)
+*Par. 6* (Signaux annonçant l’entrée ou la sortie d’une route où les règles de circulation sont les mêmes que sur une autoroute)
 
-Si l’interdiction ne s’applique que sur une courte longueur, la faculté de n’apposer qu’un seul signal portant dans le cercle rouge l’indication de la longueur sur laquelle l’interdiction s’applique ne sera pas utilisée.
+Ajout d’un alinéa
 
-20. Ad annexe 1, section D, sous-section I, de la Convention
+Cet alinéa se lira comme suit: «Le signal E-06.1 pourra être employé et répété pour annoncer l’approche d’une route où les règles de la circulation sont les mêmes que sur une autoroute. Chaque signal ainsi implanté portera, soit dans sa partie inférieure la distance entre son point d’implantation et le commencement de la route où les règles de la circulation sont les mêmes que sur une autoroute, soit un panneau additionnel H-01.0 décrit à la section H de l’annexe 1 de la Convention.»
 
-Par. 2
+*Par. 7* (Signaux indiquant l’entrée ou la sortie d’une agglomération)
 
-*Ce paragraphe se lira comme suit:*«Sauf disposition contraire, les signaux sont de couleur bleue et les symboles sont blancs ou de couleur claire.»
+Les inscriptions sur les signaux E-07.1, E-07.2, E-07.3, E-07.4, E-07.5, E-07.6 sont de couleur foncée sur fond blanc ou de couleur claire et la bordure du signal est de couleur foncée.
 
-21. Ad annexe 1, section D, sous-section II, de la Convention
+*Par. 12* (Parcage)
 
-*Par. 1*(Direction obligatoire)
+La lettre «P» doit être utilisée.
 
-Le signal D, 1<sup>b</sup> ne sera pas employé.
+Les signaux E-12.3 et E-12.4 ne doivent pas être utilisés si plus d’un moyen de transport public est disponible pour continuer son trajet.
 
-22. Ad annexe 1, section E, sous-section II, de la Convention
-
-*Par. 3*(Signal «Voie à sens unique»), *al. a) ii)*
-
-La flèche du signal E, 3<sup>b</sup> ne pourra comporter une inscription que si l’efficacité du signal n’en est pas diminuée.
-
-*Par. 5*(Signaux annonçant l’entrée ou la sortie d’une autoroute)
-
-Alinéa additionnel, à insérer immédiatement après l’al. a) de ce paragraphe
-
-Cet alinéa se lira comme suit: «Le signal E, 5<sup>a</sup> pourra être employé et répété pour annoncer l’approche d’une autoroute. Chaque signal ainsi implanté portera, soit dans sa partie inférieure la distance entre son point d’implantation et le commencement de l’autoroute, soit un panneau additionnel H, 1 décrit à la section H de l’annexe 1 de la Convention.»
-
-*Par. 6*(Signaux annonçant l’entrée ou la sortie d’une route où les règles de circulation sont les mêmes que sur une autoroute)
-
-Alinéa additionnel, à insérer immédiatement après l’al. a) de ce paragraphe
-
-Cet alinéa se lira comme suit: «Le signal E, 6<sup>a</sup> pourra être employé et répété pour annoncer l’approche d’une route où les règles de la circulation sont les mêmes que sur une autoroute. Chaque signal ainsi implanté portera, soit dans sa partie inférieure la distance entre son point d’implantation et le commencement de la route où les règles de la circulation sont les mêmes que sur une autoroute, soit un panneau additionnel H, 1 décrit à la section H de l’annexe 1 de la Convention.»
-
-*Par. 7*(Signaux indiquant l’entrée ou la sortie d’une agglomération)
-
-Lire ce paragraphe comme suit:
-
-- «a) Le signal indiquant l’entrée d’une agglomération porte le nom de l’agglomération ou le symbole représentant la silhouette d’une agglomération ou les deux à la fois.
-
-Les inscriptions sont de couleur foncée sur fond blanc ou de couleur claire et la bordure du signal est de couleur foncée.
-
-Les signaux E, 7<sup>a</sup>, E, 7<sup>b</sup> et E, 7<sup>c</sup> sont des exemples de signaux indiquant l’entrée d’une agglomération.
-
-- b) Le signal indiquant la fin d’une agglomération est identique, sauf qu’il est traversé par une barre oblique de couleur rouge ou constituée de lignes parallèles de couleur rouge allant du coin supérieur droit au coin inférieur gauche.
-
-Les signaux E, 8<sup>a</sup>, E, 8<sup>b</sup> et E, 8<sup>c</sup> sont des exemples de signaux indiquant la fin d’une agglomération.
-
-Par dérogation aux dispositions du par. 1 de l’art. 6 de la Convention, ces signaux peuvent être placés au revers des signaux de localisation d’une agglomération.
-
-- c) Les signaux visés par la présente section sont utilisés conformément aux dispositions du par. 2 de l’art. 13<sup>bis</sup> de la Convention.»
-
-*Par. 10*(Passage pour piétons)
-
-Le signal E, 12<sup>b</sup> ne sera pas utilisé.
-
-*Par. 12*(Signal «Parcage»)
-
-Le panneau carré mentionné au premier alinéa de ce paragraphe portera la let. «P».
-
-Ajouter à la fin du texte:
-
-Paragraphe additionnel à insérer immédiatement après le par. 13
-
-Lire ce paragraphe comme suit: «Signaux annonçant l’entrée ou la sortie d’une zone résidentielle où s’appliquent des règles de circulation particulières.
-
-Le signal E, 17<sup>a</sup> «Zone résidentielle» sera placé à l’endroit où commencent à s’appliquer les règles particulières à observer dans une zone résidentielle qui sont indiquées dans l’art. 27<sup>bis</sup> de la Convention sur la circulation routière, complétée par l’Accord européen. Le signal E, 17<sup>b</sup> «Fin de zone résidentielle» sera placé à l’endroit où ces règles cessent de s’appliquer.»
-
-23. Ad annexe 1, section F, sous-section II, de la Convention
+19. Ad annexe 1, section F, sous-section II, de la Convention
 
 *Par. 1*(Symbole «Poste de secours»)
 
-Les symboles F, 1<sup>b</sup> et F, 1<sup>c</sup> ne seront pas utilisés.
+Le symbole représentant une croix doit être utilisé.
 
-*Par. 2*(Symboles divers)
+20. Ad annexe 1, section G, sous-section II, de la Convention
 
-Ajouter à la fin du texte:
+*Par. 4*(«Localisation»)
 
-Symboles additionnels à ajouter à la fin du présent paragraphe
-
-F, 14 «Station de radiodiffusion donnant des informations sur la circulation routière»
-
-*Inscription sur carré blanc:*Sous le message «Radio», mention du nom ou de l’indicatif de la station peut être faite en abrégé ainsi que du numéro de programme. Le mot «Radio» peut aussi être répété dans la langue nationale.
-
-*Inscription sur fond bleu:*Indication de la fréquence et, s’il y a lieu, de la longueur d’onde de l’émetteur local.
-
-L’indication du sigle «MHz» ou «kHz» ou, pour les émetteurs en ondes métriques, le code régional «kc/s», est laissé à l’appréciation des autorités nationales.
-
-La longueur d’onde peut être exprimée en chiffres suivis de la let. m (p. ex., 1500 m).
-
-F, 15 «Toilettes publiques»
-
-F, 16 «Plage ou piscine»
-
-24. Ad annexe 1, section G, sous-section II, de la Convention
-
-*Par. 2* (Cas particuliers), al. a)
-
-La barre rouge des signaux G, 2<sup>a</sup> et G, 2<sup>b</sup> sera entourée d’un listel blanc.
-
-25. Ad annexe 1, section G, sous-section III, de la Convention
-
-Par. 1
-
-Le signal G, 4<sup>c</sup> ne sera pas employé.
-
-Par. 2
-
-Le signal G, 6<sup>c</sup> ne sera pas employé.
-
-26. Ad annexe 1, section G, sous-section V, de la Convention
-
-*Par. 3*(Signal «Route sans issue»)
-
-La barre rouge du signal G, 13 sera entourée d’un listel blanc.
-
-27. Ad annexe 1, section H, de la Convention
-
-Paragraphe additionnel à insérer immédiatement après le par. 1
-
-Ce paragraphe se lira comme suit: «Le fond des panneaux additionnels doit de préférence correspondre au fond des groupes particuliers de signaux avec lesquels ils sont utilisés.
-
-Annexe – Appendice
-
-C, 3<sup>m</sup>
-
-[Bild]
-
-Accès interdit aux véhicules transportant plus d’une certaine quantité de produits explosifs ou facilement inflammables.
-
-C, 3<sup>n</sup>
-
-[Bild]
-
-Accès interdit aux véhicules transportant plus d’une certaine quantité de produits de nature à polluer les eaux.
-
-| [Bild] E, 17<sup>a</sup> |  | [Bild] E, 17<sup>b</sup> |
-|---|---|---|
-| [Bild] F 14 | [Bild] F 15 | [Bild] F 16 |
-
-Légende des couleurs
-
-[Bild] =rouge
-
-[Bild] =bleu
-
-[Bild] =orange
+Les signaux de localisation montrent des inscriptions de couleur blanche ou claire sur fond de couleur foncée.
 
 Champ d’application le 10 juillet 2026
 
@@ -547,21 +389,31 @@ Champ d’application le 10 juillet 2026
 | Ukraine* | 30 décembre | 1974 A | 3 août | 1979 |
 | * Réserves et déclarations.** Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
-Réserves et déclarations
+Réserves
 
 **Suisse**
 
-Ad ch. 9 de l’annexe (art. 10, par. 6, de la convention)
+La Suisse formule les réserves suivantes lors de la notification d’acceptation des amendements, conformément à l’art. 6, par. 1, de l’Accord:
 
-La Suisse se réserve de prévoir dans sa législation nationale, pour présignaler le signal B, 2<sup>a</sup>, un signal identique complété par un panneau additionnel du modèle H, 1, conformément à l’annexe 1 section H.
+Ad ch. 10 de l’annexe (art. 24, par. 2, de la Convention)
 
-Ad ch. 9<sup>bis</sup> et 22 de l’annexe (art. 13<sup>bis</sup> et annexe 1, section E, sous-section II, par. 7, de la Convention)
+La Suisse se réserve le droit de prévoir, dans sa législation nationale, le système tricolore pour les signaux lumineux destinés aux piétons, conformément à l’art. 24, par. 2, de la Convention.
 
-La Suisse ne se considère pas liée par les ch. 9<sup>bis</sup> et 22 de l’annexe.
+Ad ch. 13 de l’annexe (art. 23, par. 1, al. a, ch. i de la Convention)
 
-Ad ch. 12 de l’annexe (art. 24, par. 2, de la convention)
+La Suisse ne se considère pas liée par le ch. 13 de l’annexe.
 
-La Suisse se réserve de prévoir, dans sa législation nationale, le système tricolore pour les signaux lumineux destinés aux piétons, conformément à l’art.24, par. 2, de la convention.
+Ad ch. 15 de l’annexe (annexe 1, section A, sous-section II, ch. 26, de la Convention)
+
+La Suisse se réserve le droit de prévoir, dans sa législation nationale, l’emploi du signal A-25.1 pour signaler des passages à niveau, indépendamment du fait qu’ils comportent une ou plusieurs voies.
+
+Ad ch. 17 de l’annexe (annexe 1, section C, sous-section I, ch. 3, de la Convention)
+
+La Suisse se réserve le droit de prévoir, dans sa législation nationale, la possibilité de représenter la catégorie de véhicules concernée ou une inscription correspondante également sur un panneau additionnel lorsque des interdictions ou des restrictions de circulation ne concernent qu’une seule catégorie de véhicules ou d’usagers de la route. Elle se réserve également le droit de prescrire, dans sa législation nationale, que les catégories de véhicules représentées sur les signaux C-04.1 et C-04.2 doivent être délimitées par des bandes rouges.
+
+Ad ch. 18 de l’annexe (art. 13<sup>bis</sup>, par. 2, et annexe 1, section E, sous-section II, ch. 7, de la Convention)
+
+La Suisse ne se considère liée ni par l’art. 13<sup>bis</sup>, par. 2, ni par l’annexe 1, section E, sous-section II, ch. 7, de la Convention et se réserve le droit de prévoir, dans sa législation nationale, éventuellement un fond bleu pour les signaux E-07.1 et E-07.2.
 
 [^1]: Art. 1 al. 1 let. d. de l’AF du 15 déc. 1978 (RO 1993 400).
 [^2]: RS 0.741.20
