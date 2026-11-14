@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/841"
 title: "Ordinanza del 22 dicembre 2023 concernente l’imposizione minima dei grandi gruppi di imprese (Ordinanza sull’imposizione minima, OImM)"
 short: "OImM"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/841/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2023-841-20260101-it-xml.xml"
+version: "2026-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/841/20261115/it/xml/fedlex-data-admin-ch-eli-cc-2023-841-20261115-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente l’imposizione minima dei grandi gruppi di imprese
 
 (Ordinanza sull’imposizione minima, OImM)
 
-del 22 dicembre 2023 (Stato 1° gennaio 2026)
+del 22 dicembre 2023 (Stato 15 novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -38,10 +38,10 @@ La presente ordinanza disciplina l’imposizione minima dei grandi gruppi di imp
 
 Disciplina in particolare:
 
-- a. l’attuazione delle norme tipo globali del 14 dicembre 2021[^3] in materia di lotta all’erosione della base imponibile e al trasferimento degli utili dell’*Inclusive Framework on Base Erosion and Profit Shifting* dell’Organizzazione per la cooperazione e lo sviluppo economici (OCSE) e del G20 (*Global Anti-Base Erosion Model Rules [Pillar Two]*, norme tipo GloBE);
-- b. lo scambio automatico delle dichiarazioni volte a sostenere l’applicazione delle norme tipo GloBE (dichiarazioni GloBE, *GloBE Information Returns [GIR]*) tra la Svizzera e i suoi Stati partner.[^4]
+- a.[^3] l’attuazione delle norme tipo globali del 14 dicembre 2021[^4] in materia di lotta all’erosione della base imponibile e al trasferimento degli utili (*Global Anti-Base Erosion Model Rules [Pillar Two]*, norme tipo GloBE) pubblicate dall’*Inclusive Framework on Base Erosion and Profit Shifting* dell’Organizzazione per la cooperazione e lo sviluppo economici (OCSE) e del G20 (*In**clusive Framework*);
+- b. lo scambio automatico delle dichiarazioni volte a sostenere l’applicazione delle norme tipo GloBE (dichiarazioni GloBE, *GloBE Information Returns [GIR]*) tra la Svizzera e i suoi Stati partner.[^5]
 
-###### Art. 2[^5] Diritto applicabile
+###### Art. 2[^6] Diritto applicabile
 
 <sup>1</sup> Fatto salvo il capoverso 2, le norme tipo GloBE si applicano direttamente all’imposta integrativa internazionale e per analogia all’imposta integrativa svizzera.
 
@@ -52,7 +52,20 @@ Non sono applicabili:
 - a. l’articolo 9.3.5 delle norme tipo GloBE;
 - b. per l’imposta integrativa svizzera, l’articolo 6.4 delle norme tipo GloBE.
 
-<sup>3</sup> Le norme tipo GloBE devono essere interpretate in particolare secondo i relativi commentari[^6] e le pertinenti normative dell’*Inclusive Framework on Base Erosion and Profit Shifting*dell’OCSE e del G20.
+<sup>3</sup> Le norme tipo GloBE devono essere interpretate in particolare secondo i relativi commentari[^7] e le pertinenti normative dell’*Inclusive Framework*.[^8]
+
+<sup>3bis</sup> Per quanto riguarda gli esercizi ai sensi dell’articolo 10.1 delle norme tipo GloBE che sono iniziati prima del 1° gennaio 2025, deve essere consultato il commentario nella versione del 9 maggio 2025, fatta eccezione per le modifiche introdotte con gli orientamenti amministrativi sull’articolo 9.1 delle norme tipo GloBE pubblicati dall’*Inclusive Framework* il 13 gennaio 2025[^9].[^10]
+
+<sup>3ter</sup>
+
+Per il periodo di transizione ai sensi dell’articolo 9.1.2 paragrafo 8.8 lettera a) del commentario nella versione del 9 maggio 2025 è applicabile quanto segue:
+
+- a. per quanto riguarda gli esercizi ai sensi dell’articolo 10.1 delle norme tipo GloBE che iniziano a partire dal 1° gennaio 2025, nel restante periodo di transizione può essere presa in considerazione la passività fiscale differita esposta nel conto economico che deriva dallo storno totale o parziale di un’attività fiscale differita iscritta a bilancio ai sensi dell’articolo 9.1.2 paragrafo 8.5 del commentario nella versione del 9 maggio 2025;
+- b. è considerato al massimo l’importo ai sensi dell’articolo 9.1.2 paragrafi 8.9–8.12 del commentario nella versione del 9 maggio 2025, includendo anche la passività fiscale differita esposta nel conto economico che deriva dallo storno totale o parziale di un’attività fiscale differita iscritta a bilancio degli esercizi ai sensi dell’articolo 10.1 delle norme tipo GloBE che sono iniziati a partire dal 1° gennaio 2024;
+- c.
+  alla scadenza del periodo di transizione, in particolare la passività fiscale differita esposta nel conto economico che deriva dallo storno totale o parziale di un’attività fiscale differita iscritta a bilancio ai sensi dell’articolo 9.1.2 paragrafo 8.5 del commentario nella versione del 9 maggio 2025 non deve essere presa in considerazione nei calcoli seguenti:
+  - 1. calcolo delle imposte determinanti ai sensi del capitolo 4 delle norme tipo GloBE,
+  - 2. calcolo delle imposte semplificate determinanti nel quadro del regime transitorio Safe Harbour per la rendicontazione Paese per Paese secondo il documento *Safe Harbours and Penalty Relief: Global Anti-Base Erosion Rules (Pillar Two)* pubblicato dall’*Inclusive Framework* il 15 dicembre 2022, completato dagli orientamenti amministrativi pubblicati dall’*Inclusive Framework* il 15 dicembre 2023[^11].[^12]
 
 <sup>4</sup> Nell’applicazione delle norme tipo GloBE, la Svizzera è considerata «implementing jurisdiction» ai sensi delle norme tipo GloBE.
 
@@ -60,7 +73,7 @@ Non sono applicabili:
 
 Lo scambio automatico delle dichiarazioni GloBE tra la Svizzera e gli Stati partner è effettuato secondo:
 
-- a. l’Accordo multilaterale del 28 agosto 2025[^7] tra Autorità competenti concernente lo scambio di Dichiarazioni di informazioni *Global Anti-Base Erosion* (Accordo GloBE);
+- a. l’Accordo multilaterale del 28 agosto 2025[^13] tra Autorità competenti concernente lo scambio di Dichiarazioni di informazioni *Global Anti-Base Erosion* (Accordo GloBE);
 - b. altri trattati internazionali che prevedono uno scambio automatico di rendicontazioni Paese per Paese.
 
 <sup>6</sup> Sono fatte salve le disposizioni derogatorie del trattato internazionale applicabile nel singolo caso.
@@ -69,7 +82,7 @@ Lo scambio automatico delle dichiarazioni GloBE tra la Svizzera e gli Stati part
 
 <sup>1</sup> Sono considerate entità costitutive le «constituent entities» secondo l’articolo 1.3 delle norme tipo GloBE.
 
-<sup>2</sup> L’appartenenza fiscale delle entità costitutive a un Cantone è determinata per analogia secondo gli articoli 105 capoverso 3 e 106 della legge federale del 14 dicembre 1990[^8] sull’imposta federale diretta (LIFD) concernenti la competenza territoriale. In deroga agli articoli 105 capoverso 3 e 106 LIFD è determinante la situazione all’inizio di ciascun esercizio (Fiscal Year) ai sensi dell’articolo 10.1 delle norme tipo GloBE. Se un’entità costitutiva è stata costituita dopo l’inizio dell’esercizio, è determinate la situazione al momento della costituzione.[^9]
+<sup>2</sup> L’appartenenza fiscale delle entità costitutive a un Cantone è determinata per analogia secondo gli articoli 105 capoverso 3 e 106 della legge federale del 14 dicembre 1990[^14] sull’imposta federale diretta (LIFD) concernenti la competenza territoriale. In deroga agli articoli 105 capoverso 3 e 106 LIFD è determinante la situazione all’inizio di ciascun esercizio (Fiscal Year) ai sensi dell’articolo 10.1 delle norme tipo GloBE. Se un’entità costitutiva è stata costituita dopo l’inizio dell’esercizio, è determinate la situazione al momento della costituzione.[^15]
 
 ###### Art. 4 Imposta integrativa svizzera in caso di joint venture e entità costitutive partecipate in via minoritaria
 
@@ -82,13 +95,13 @@ Ai fini dell’imposta integrativa svizzera, sono considerate come gruppo di imp
 
 ###### Art. 5
 
-<sup>1</sup> L’assoggettamento all’imposta integrativa internazionale secondo la regola di inclusione del reddito (*Income Inclusion Rule*, IIR) è determinato secondo gli articoli 2.1–2.3 delle norme tipo GloBE. In deroga all’articolo 2.1 delle norme tipo GloBE, l’obbligo fiscale sussiste indipendentemente dal fatto che le partecipazioni detenute durante un esercizio in altre giurisdizioni fiscali riguardino un’entità costitutiva a bassa imposizione.[^10]
+<sup>1</sup> L’assoggettamento all’imposta integrativa internazionale secondo la regola di inclusione del reddito (*Income Inclusion Rule*, IIR) è determinato secondo gli articoli 2.1–2.3 delle norme tipo GloBE. In deroga all’articolo 2.1 delle norme tipo GloBE, l’obbligo fiscale sussiste indipendentemente dal fatto che le partecipazioni detenute durante un esercizio in altre giurisdizioni fiscali riguardino un’entità costitutiva a bassa imposizione.[^16]
 
-<sup>1bis</sup> L’entità costitutiva appartenente fiscalmente alla Svizzera assoggettata all’imposta integrativa internazionale secondo l’IIR è assoggettata anche all’imposta integrativa svizzera e all’imposta integrativa internazionale secondo la regola sui profitti a bassa imposizione (UTPR).[^11]
+<sup>1bis</sup> L’entità costitutiva appartenente fiscalmente alla Svizzera assoggettata all’imposta integrativa internazionale secondo l’IIR è assoggettata anche all’imposta integrativa svizzera e all’imposta integrativa internazionale secondo la regola sui profitti a bassa imposizione (UTPR).[^17]
 
-<sup>2</sup> Se in Svizzera non è assoggettata all’imposta integrativa internazionale secondo l’IIR alcuna entità costitutiva, è assoggettata all’imposta integrativa svizzera e all’imposta integrativa internazionale secondo l’UTPR l’entità costitutiva con la somma di bilancio media più elevata dei tre conti annuali precedenti secondo l’articolo 125 capoverso 2 lettera a LIFD[^12], escludendo le sue partecipazioni. Questa entità costitutiva rimane assoggettata all’imposta integrativa per tre esercizi ai sensi dell’articolo 10.1 delle norme tipo GloBE.
+<sup>2</sup> Se in Svizzera non è assoggettata all’imposta integrativa internazionale secondo l’IIR alcuna entità costitutiva, è assoggettata all’imposta integrativa svizzera e all’imposta integrativa internazionale secondo l’UTPR l’entità costitutiva con la somma di bilancio media più elevata dei tre conti annuali precedenti secondo l’articolo 125 capoverso 2 lettera a LIFD[^18], escludendo le sue partecipazioni. Questa entità costitutiva rimane assoggettata all’imposta integrativa per tre esercizi ai sensi dell’articolo 10.1 delle norme tipo GloBE.
 
-<sup>3</sup> Se in Svizzera è assoggettata all’imposta integrativa internazionale secondo l’IIR più di un’entità costitutiva, di tali entità costitutive, escludendo una casa madre in proprietà parziale, è assoggettata all’imposta integrativa svizzera e all’imposta integrativa internazionale secondo l’UTPR l’entità costitutiva con la somma di bilancio media più elevata dei tre conti annuali precedenti secondo l’articolo 125 capoverso 2 lettera a LIFD[^13], escludendo le sue partecipazioni. Questa entità costitutiva rimane assoggettata all’imposta integrativa per tre esercizi ai sensi dell’articolo 10.1 delle norme tipo GloBE.[^14]
+<sup>3</sup> Se in Svizzera è assoggettata all’imposta integrativa internazionale secondo l’IIR più di un’entità costitutiva, di tali entità costitutive, escludendo una casa madre in proprietà parziale, è assoggettata all’imposta integrativa svizzera e all’imposta integrativa internazionale secondo l’UTPR l’entità costitutiva con la somma di bilancio media più elevata dei tre conti annuali precedenti secondo l’articolo 125 capoverso 2 lettera a LIFD[^19], escludendo le sue partecipazioni. Questa entità costitutiva rimane assoggettata all’imposta integrativa per tre esercizi ai sensi dell’articolo 10.1 delle norme tipo GloBE.[^20]
 
 <sup>4</sup> Nel caso di una joint venture o di un’entità costitutiva partecipata in via minoritaria secondo l’articolo 4, è assoggettata all’imposta integrativa svizzera la sua entità costitutiva più elevata appartenente fiscalmente alla Svizzera. Se nessuna delle entità costitutive appartenenti fiscalmente alla Svizzera può essere considerata la più elevata, l’obbligo di assoggettamento all’imposta integrativa è retto dal capoverso 2.
 
@@ -97,7 +110,7 @@ Ai fini dell’imposta integrativa svizzera, sono considerate come gruppo di imp
 Se, in un caso concreto, è controverso quale entità costitutiva di un gruppo di imprese sia assoggettata all’imposta integrativa, questa entità viene stabilita dalla seguente autorità:
 
 - a. nei casi in cui le entità costitutive di un gruppo di imprese appartengono fiscalmente allo stesso Cantone, dall’amministrazione cantonale dell’imposta integrativa; la decisione dell’amministrazione cantonale dell’imposta integrativa è impugnabile con reclamo secondo gli articoli 14 e 24 nonché con ricorso secondo l’articolo 25;
-- b. in tutti gli altri casi, dall’Amministrazione federale delle contribuzioni (AFC); la decisione dell’AFC è impugnabile con ricorso secondo le disposizioni generali sull’amministrazione della giustizia federale.[^15]
+- b. in tutti gli altri casi, dall’Amministrazione federale delle contribuzioni (AFC); la decisione dell’AFC è impugnabile con ricorso secondo le disposizioni generali sull’amministrazione della giustizia federale.[^21]
 
 <sup>6</sup> L’accertamento dell’entità costitutiva assoggettata all’imposta integrativa può essere richiesto dall’autorità di tassazione dell’imposta integrativa, dall’amministrazione cantonale dell’imposta integrativa o da un’entità costitutiva interessata del relativo gruppo di imprese. A tale scopo, le entità costitutive appartenenti fiscalmente alla Svizzera del gruppo di imprese devono designare una rappresentanza comune in Svizzera.
 
@@ -123,15 +136,15 @@ L’imposta integrativa non può essere fatta valere come onere giustificato dal
 
 <sup>3</sup> Gli utili di un’ entità costitutiva appartenente fiscalmente alla Svizzera sono assoggettati all’imposta integrativa svizzera indipendentemente dalla giurisdizione fiscale cui appartiene fiscalmente la società madre capogruppo.
 
-<sup>4</sup> Nella fase iniziale della sua attività internazionale conformemente agli articoli 9.3.1–9.3.4 delle norme tipo GloBE, un’entità costitutiva appartenente fiscalmente alla Svizzera di un gruppo di imprese è assoggettata soltanto all’imposta integrativa svizzera se agli utili delle entità costitutive interessate è applicabile un’IIR estera.[^16]
+<sup>4</sup> Nella fase iniziale della sua attività internazionale conformemente agli articoli 9.3.1–9.3.4 delle norme tipo GloBE, un’entità costitutiva appartenente fiscalmente alla Svizzera di un gruppo di imprese è assoggettata soltanto all’imposta integrativa svizzera se agli utili delle entità costitutive interessate è applicabile un’IIR estera.[^22]
 
 ###### Art. 9 Calcolo
 
 <sup>1</sup> L’imposta integrativa svizzera è calcolata per analogia conformemente agli articoli 5.1–5.6 delle norme tipo GloBE; per analogia sono parimenti applicabili le disposizioni speciali delle norme tipo GloBE. Nel calcolo secondo l’articolo 5.2.3 delle norme tipo GloBE l’imposta integrativa svizzera non viene dedotta.
 
-<sup>2</sup> Se i conti annuali di tutte le entità costitutive fiscalmente appartenenti alla Svizzera sono allestiti in base alle raccomandazioni relative alla presentazione dei conti della Fondazione per le raccomandazioni relative alla presentazione dei conti (Swiss GAAP RPC)[^17] e sottostanno a una verifica di un ufficio di revisione esterno, l’imposta integrativa svizzera è calcolata sulla base di tali conti annuali.
+<sup>2</sup> Se i conti annuali di tutte le entità costitutive fiscalmente appartenenti alla Svizzera sono allestiti in base alle raccomandazioni relative alla presentazione dei conti della Fondazione per le raccomandazioni relative alla presentazione dei conti (Swiss GAAP RPC)[^23] e sottostanno a una verifica di un ufficio di revisione esterno, l’imposta integrativa svizzera è calcolata sulla base di tali conti annuali.
 
-<sup>3</sup> Se non tutte le entità costitutive appartenenti fiscalmente alla Svizzera soddisfano le condizioni di cui al capoverso 2 oppure se gli esercizi per i quali sono stati allestiti i conti annuali secondo il capoverso 2 di una o più entità costitutive appartenenti fiscalmente alla Svizzera non coincidono con l’esercizio ai sensi dell’articolo 10.1 delle norme tipo GloBE, l’imposta integrativa svizzera è calcolata per tale esercizio, secondo gli articoli 3.1.2 e 3.1.3 delle norme tipo GloBE, sulla base dell’utile o della perdita registrati.[^18]
+<sup>3</sup> Se non tutte le entità costitutive appartenenti fiscalmente alla Svizzera soddisfano le condizioni di cui al capoverso 2 oppure se gli esercizi per i quali sono stati allestiti i conti annuali secondo il capoverso 2 di una o più entità costitutive appartenenti fiscalmente alla Svizzera non coincidono con l’esercizio ai sensi dell’articolo 10.1 delle norme tipo GloBE, l’imposta integrativa svizzera è calcolata per tale esercizio, secondo gli articoli 3.1.2 e 3.1.3 delle norme tipo GloBE, sulla base dell’utile o della perdita registrati.[^24]
 
 # Capitolo 5: Imposta integrativa internazionale
 
@@ -151,21 +164,21 @@ L’imposta integrativa internazionale è calcolata conformemente agli articoli 
 
 ###### Art. 12
 
-<sup>1</sup> L’imposta integrativa svizzera di un gruppo di imprese è imputata alle singole entità costitutive proporzionalmente all’importo dell’imposta integrativa che risulterebbe da un calcolo basato sulle chiusure contabili singole di queste entità costitutive. Per il calcolo vengono determinati le imposte determinanti, l’utile determinante così come l’utile eccedente per ogni entità costitutiva sulla base della chiusura contabile singola allestita conformemente alle norme tipo GloBE.[^19]
+<sup>1</sup> L’imposta integrativa svizzera di un gruppo di imprese è imputata alle singole entità costitutive proporzionalmente all’importo dell’imposta integrativa che risulterebbe da un calcolo basato sulle chiusure contabili singole di queste entità costitutive. Per il calcolo vengono determinati le imposte determinanti, l’utile determinante così come l’utile eccedente per ogni entità costitutiva sulla base della chiusura contabile singola allestita conformemente alle norme tipo GloBE.[^25]
 
-<sup>2</sup> Se un’imputazione secondo il capoverso 1 non è possibile, l’importo dell’imposta integrativa svizzera deve essere imputato alle entità costitutive proporzionalmente all’utile determinante delle singole entità costitutive.[^20]
+<sup>2</sup> Se un’imputazione secondo il capoverso 1 non è possibile, l’importo dell’imposta integrativa svizzera deve essere imputato alle entità costitutive proporzionalmente all’utile determinante delle singole entità costitutive.[^26]
 
 <sup>3</sup> Se un’entità costitutiva dispone di oggetti dell’imposta in più Cantoni, l’imposta integrativa svizzera viene ripartita su tali oggetti conformemente ai principi del diritto federale concernenti il divieto della doppia imposizione intercantonale.
 
-<sup>4</sup> L’importo dell’imposta integrativa internazionale secondo l’UTPR viene imputato alle entità costitutive per analogia conformemente all’articolo 2.6 delle norme tipo GloBE.[^21]
+<sup>4</sup> L’importo dell’imposta integrativa internazionale secondo l’UTPR viene imputato alle entità costitutive per analogia conformemente all’articolo 2.6 delle norme tipo GloBE.[^27]
 
 # Capitolo 7: Ripartizione del gettito lordo
 
 ###### Art. 13
 
-<sup>1</sup> Il gettito lordo dell’imposta integrativa svizzera su attività delle entità costitutive di Confederazione, Cantoni e Comuni esenti dall’imposta sull’utile conformemente all’articolo 56 LIFD[^22], assoggettate all’imposizione minima secondo le norme tipo GloBE, spetta al rispettivo ente pubblico.
+<sup>1</sup> Il gettito lordo dell’imposta integrativa svizzera su attività delle entità costitutive di Confederazione, Cantoni e Comuni esenti dall’imposta sull’utile conformemente all’articolo 56 LIFD[^28], assoggettate all’imposizione minima secondo le norme tipo GloBE, spetta al rispettivo ente pubblico.
 
-<sup>2</sup> Per il resto la quota cantonale del gettito lordo dell’imposta integrativa spetta ai Cantoni in base all’appartenenza fiscale delle entità costitutive cui è stata imputata l’imposta integrativa. Se un’entità costitutiva dispone di oggetti dell’imposta in più Cantoni, il gettito lordo spetta ai Cantoni in base all’imputazione a tali oggetti dell’imposta. Se durante l’esercizio ai sensi dell’articolo 10.1 delle norme tipo GloBE interviene un cambiamento dell’appartenenza fiscale di un’entità costitutiva, il gettito lordo spetta ai Cantoni sulla base delle regole del diritto federale concernenti il divieto di doppia imposizione intercantonale.[^23]
+<sup>2</sup> Per il resto la quota cantonale del gettito lordo dell’imposta integrativa spetta ai Cantoni in base all’appartenenza fiscale delle entità costitutive cui è stata imputata l’imposta integrativa. Se un’entità costitutiva dispone di oggetti dell’imposta in più Cantoni, il gettito lordo spetta ai Cantoni in base all’imputazione a tali oggetti dell’imposta. Se durante l’esercizio ai sensi dell’articolo 10.1 delle norme tipo GloBE interviene un cambiamento dell’appartenenza fiscale di un’entità costitutiva, il gettito lordo spetta ai Cantoni sulla base delle regole del diritto federale concernenti il divieto di doppia imposizione intercantonale.[^29]
 
 # Capitolo 8: Procedura
 
@@ -173,7 +186,7 @@ L’imposta integrativa internazionale è calcolata conformemente agli articoli 
 
 ###### Art. 14
 
-Con riserva delle disposizioni della presente ordinanza, gli articoli 102–106, 108–135 e 140–172 LIFD[^24] concernenti la procedura sono applicabili per analogia.
+Con riserva delle disposizioni della presente ordinanza, gli articoli 102–106, 108–135 e 140–172 LIFD[^30] concernenti la procedura sono applicabili per analogia.
 
 ## Sezione 2: Autorità cantonali
 
@@ -186,7 +199,7 @@ Se il diritto cantonale non designa un’altra autorità:
 
 ###### Art. 16 Competenza territoriale
 
-<sup>1</sup> Gli articoli 105–108 LIFD[^25] sulla competenza territoriale non sono applicabili.
+<sup>1</sup> Gli articoli 105–108 LIFD[^31] sulla competenza territoriale non sono applicabili.
 
 <sup>2</sup> Le autorità cantonali tassano e riscuotono l’imposta integrativa dalle entità costitutive assoggettate che all’inizio dell’esercizio ai sensi dell’articolo 10.1 delle norme tipo GloBE appartengono fiscalmente al Cantone.
 
@@ -200,7 +213,7 @@ Se il diritto cantonale non designa un’altra autorità:
 
 ###### Art. 17 Organizzazione, contenuto
 
-<sup>1</sup> I Cantoni gestiscono congiuntamente un sistema d’informazione per la tassazione e la riscossione dell’imposta integrativa (sistema d’informazione dell’imposta integrativa).[^26]
+<sup>1</sup> I Cantoni gestiscono congiuntamente un sistema d’informazione per la tassazione e la riscossione dell’imposta integrativa (sistema d’informazione dell’imposta integrativa).[^32]
 
 <sup>2</sup> Le autorità cantonali competenti possono trattare nel sistema i dati personali degni di particolare protezione riguardanti procedimenti o sanzioni amministrativi e penali, se tali dati sono necessari all’adempimento dei loro compiti secondo la presente ordinanza.
 
@@ -237,7 +250,7 @@ L’elenco centrale dell’imposta integrativa contiene segnatamente i seguenti 
 
 ###### Art. 18 Diritti di trattamento
 
-<sup>1</sup> L’autorità di tassazione dell’imposta integrativa e l’amministrazione cantonale dell’imposta integrativa possono trattare i loro dati nel sistema d’informazione dell’imposta integrativa per adempiere i loro compiti secondo la presente ordinanza.[^27]
+<sup>1</sup> L’autorità di tassazione dell’imposta integrativa e l’amministrazione cantonale dell’imposta integrativa possono trattare i loro dati nel sistema d’informazione dell’imposta integrativa per adempiere i loro compiti secondo la presente ordinanza.[^33]
 
 <sup>2</sup>
 
@@ -256,7 +269,7 @@ Le amministrazioni cantonali delle contribuzioni possono consultare:
 
 ###### Art. 19 Obblighi dall’entità costitutiva assoggettata all’imposta integrativa
 
-<sup>1</sup> L’entità costitutiva assoggettata all’imposta integrativa deve annunciarsi spontaneamente nel sistema d’informazione entro i termini previsti dall’articolo 20.[^28]
+<sup>1</sup> L’entità costitutiva assoggettata all’imposta integrativa deve annunciarsi spontaneamente nel sistema d’informazione entro i termini previsti dall’articolo 20.[^34]
 
 <sup>2</sup> Deve presentare per via elettronica i suoi dati secondo l’articolo 17 capoversi 5 lettere a e d nonché 6.
 
@@ -290,9 +303,9 @@ Il reclamo presentato dall’entità costitutiva assoggettata all’imposta inte
 
 ###### Art. 25 Ricorso
 
-<sup>1</sup> Gli articoli 140–146 LIFD[^29] sulla procedura di ricorso davanti alla commissione cantonale di ricorso in materia d’imposta, a un’altra autorità cantonale di ricorso o al Tribunale federale non sono applicabili.
+<sup>1</sup> Gli articoli 140–146 LIFD[^35] sulla procedura di ricorso davanti alla commissione cantonale di ricorso in materia d’imposta, a un’altra autorità cantonale di ricorso o al Tribunale federale non sono applicabili.
 
-<sup>2</sup> L’entità costitutiva assoggettata all’imposta integrativa può ricorrere presso il Tribunale amministrativo federale conformemente alla legge del 17 giugno 2005[^30] sul Tribunale amministrativo federale (LTAF) contro la decisione su reclamo pronunciata dall’autorità di tassazione dell’imposta integrativa.
+<sup>2</sup> L’entità costitutiva assoggettata all’imposta integrativa può ricorrere presso il Tribunale amministrativo federale conformemente alla legge del 17 giugno 2005[^36] sul Tribunale amministrativo federale (LTAF) contro la decisione su reclamo pronunciata dall’autorità di tassazione dell’imposta integrativa.
 
 <sup>3</sup> L’amministrazione cantonale dell’imposta integrativa del Cantone competente per la tassazione e l’AFC possono ricorrere presso il Tribunale amministrativo federale conformemente alla LTAF contro ogni decisione di tassazione e ogni decisione su reclamo pronunciate dall’autorità di tassazione dell’imposta integrativa.
 
@@ -305,33 +318,33 @@ Il termine di ricorso secondo il capoverso 3 è:
 
 <sup>5</sup> La revisione delle sentenze del Tribunale amministrativo federale è disciplinata dalla LTAF.
 
-<sup>6</sup> Le decisioni del Tribunale amministrativo federale possono essere impugnate con ricorso al Tribunale federale conformemente alla legge del 17 giugno 2005[^31] sul Tribunale federale. Anche l’amministrazione cantonale dell’imposta integrativa e l’AFC hanno diritto di interporre ricorso in materia di diritto pubblico.
+<sup>6</sup> Le decisioni del Tribunale amministrativo federale possono essere impugnate con ricorso al Tribunale federale conformemente alla legge del 17 giugno 2005[^37] sul Tribunale federale. Anche l’amministrazione cantonale dell’imposta integrativa e l’AFC hanno diritto di interporre ricorso in materia di diritto pubblico.
 
 ## Sezione 6: Inventario
 
 ###### Art. 26
 
-Gli articoli 154–159 LIFD[^32] sull’inventario non sono applicabili.
+Gli articoli 154–159 LIFD[^38] sull’inventario non sono applicabili.
 
 ## Sezione 7: Scadenza e condono dell’imposta
 
 ###### Art. 27 Scadenza
 
-<sup>1</sup> L’articolo 161 capoversi 1 e 2 LIFD[^33] sulla scadenza dell’imposta non è applicabile.
+<sup>1</sup> L’articolo 161 capoversi 1 e 2 LIFD[^39] sulla scadenza dell’imposta non è applicabile.
 
 <sup>2</sup> L’imposta integrativa diventa esigibile allo scadere dei termini per la dichiarazione dell’imposta integrativa secondo l’articolo 20 capoverso 1.
 
 ###### Art. 28 Condono
 
-Gli articoli 167–167*g* LIFD[^34] sul condono dell’imposta non sono applicabili.
+Gli articoli 167–167*g* LIFD[^40] sul condono dell’imposta non sono applicabili.
 
-# Capitolo 8a:[^35] Dichiarazione GloBE
+# Capitolo 8a:[^41] Dichiarazione GloBE
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 28a Contenuto e forma
+###### Art. 28a[^42] Contenuto e forma
 
-Il contenuto e la forma della dichiarazione GloBE sono disciplinati dagli articoli 8.1.4–8.1.5 delle norme tipo GloBE e dalle pertinenti normative emanate dall’*Inclusive Framework on Base Erosion and Profit Shifting* dell’OCSE e del G20.
+Il contenuto e la forma della dichiarazione GloBE sono disciplinati dagli articoli 8.1.4–8.1.5 delle norme tipo GloBE e dalle pertinenti normative emanate dall’*Inclusive Framework*.
 
 ###### Art. 28b Lingua
 
@@ -373,7 +386,7 @@ Se l’entità costitutiva assoggettata all’imposta integrativa o l’entità 
 
 ###### Art. 28f Trasmissione e impiego delle dichiarazioni GloBE
 
-<sup>1</sup> L’AFC trasmette le dichiarazioni GloBE ricevute dalle entità costitutive entro i termini stabiliti dall’Accordo GloBE[^36] e secondo le relative disposizioni alle autorità competenti degli Stati partner cui appartiene fiscalmente almeno un’entità costitutiva dello stesso gruppo di imprese multinazionali.
+<sup>1</sup> L’AFC trasmette le dichiarazioni GloBE ricevute dalle entità costitutive entro i termini stabiliti dall’Accordo GloBE[^43] e secondo le relative disposizioni alle autorità competenti degli Stati partner cui appartiene fiscalmente almeno un’entità costitutiva dello stesso gruppo di imprese multinazionali.
 
 <sup>2</sup> L’AFC segnala alle autorità competenti degli Stati partner le restrizioni inerenti all’impiego delle dichiarazioni GloBE e l’obbligo del segreto previsto dalle disposizioni in materia di assistenza amministrativa del trattato internazionale applicabile.
 
@@ -529,13 +542,13 @@ L’AFC può agire soltanto con l’autorizzazione del Consiglio federale se, in
 
 # Capitolo 9: Disposizioni penali
 
-## Sezione 1:[^37] Contravvenzioni in materia di dichiarazione GloBE
+## Sezione 1:[^44] Contravvenzioni in materia di dichiarazione GloBE
 
 ###### Art. 28r Indicazioni inesatte o incomplete nella dichiarazione GloBE
 
 <sup>1</sup> È punito con la multa sino a 100 000 franchi chiunque fornisce nella dichiarazione GloBE intenzionalmente indicazioni inesatte o incomplete che alterano in modo sostanziale le informazioni richieste e danno un’immagine non veritiera della situazione.
 
-<sup>2</sup> Se la multa applicabile non supera i 25 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 della legge del 22 marzo 1974[^38] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, si può prescindere da un procedimento contro dette persone e, in loro vece, condannare l’entità costitutiva al pagamento della multa (art. 7 DPA).
+<sup>2</sup> Se la multa applicabile non supera i 25 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 della legge del 22 marzo 1974[^45] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, si può prescindere da un procedimento contro dette persone e, in loro vece, condannare l’entità costitutiva al pagamento della multa (art. 7 DPA).
 
 ###### Art. 28s Infrazioni contro decisioni dell’autorità
 
@@ -543,11 +556,11 @@ L’AFC può agire soltanto con l’autorizzazione del Consiglio federale se, in
 
 ###### Art. 28t Competenza e procedura
 
-<sup>1</sup> Il perseguimento e il giudizio di infrazioni agli articoli 28*r* e 28*s* sono disciplinati dalla DPA[^39].
+<sup>1</sup> Il perseguimento e il giudizio di infrazioni agli articoli 28*r* e 28*s* sono disciplinati dalla DPA[^46].
 
 <sup>2</sup> L’autorità di perseguimento e di giudizio è l’AFC.
 
-## Sezione 1a: Contravvenzioni in materia di riscossione dell’imposta integrativa[^40]
+## Sezione 1a: Contravvenzioni in materia di riscossione dell’imposta integrativa[^47]
 
 ###### Art. 29 Violazione di obblighi procedurali
 
@@ -567,13 +580,13 @@ L’AFC può agire soltanto con l’autorizzazione del Consiglio federale se, in
 L’entità costitutiva assoggettata all’imposta integrativa è punita con la multa se, intenzionalmente o per negligenza:
 
 - a. fa in modo che una tassazione sia indebitamente omessa o che una tassazione passata in giudicato sia incompleta;
-- b.[^41] ottiene una restituzione illecita dell’imposta integrativa.
+- b.[^48] ottiene una restituzione illecita dell’imposta integrativa.
 
 <sup>2</sup> La multa equivale di regola all’importo dell’imposta integrativa sottratta. In caso di colpa lieve, può essere ridotta a un terzo e, in caso di colpa grave, aumentata sino al triplo dell’imposta sottratta.
 
 <sup>3</sup> Sono fatte salve le pene inflitte agli organi o ai rappresentanti della persona giuridica secondo l’articolo 31.
 
-<sup>4</sup> All’autodenuncia è applicabile per analogia l’articolo 181*a* LIFD[^42].
+<sup>4</sup> All’autodenuncia è applicabile per analogia l’articolo 181*a* LIFD[^49].
 
 <sup>5</sup> L’entità costitutiva assoggettata all’imposta integrativa è punita con la multa se tenta di sottrarre un’imposta integrativa. La multa è pari a due terzi della multa che sarebbe inflitta nel caso di sottrazione intenzionale e consumata dell’imposta integrativa.
 
@@ -583,23 +596,23 @@ L’entità costitutiva assoggettata all’imposta integrativa è punita con la 
 
 <sup>2</sup> La multa è di 10 000 franchi al massimo e, in casi gravi o di recidiva, di 50 000 franchi al massimo.
 
-<sup>3</sup> All’autodenuncia sono applicabili per analogia gli articoli 177 capoverso 3 e 181*a* LIFD[^43].
+<sup>3</sup> All’autodenuncia sono applicabili per analogia gli articoli 177 capoverso 3 e 181*a* LIFD[^50].
 
 <sup>4</sup> I capoversi 1–3 sono applicabili alla persona giuridica che, nell’esercizio della sua attività, ha istigato, prestato aiuto o partecipato a sottrazioni dell’imposta integrativa commesse dall’entità costitutiva assoggettata all’imposta integrativa.
 
-###### Art. 32[^44] Competenza e procedura
+###### Art. 32[^51] Competenza e procedura
 
-<sup>1</sup> Se il diritto cantonale non prevede diversamente, l’autorità incaricata del procedimento conformemente all’articolo 182 capoverso 4 LIFD[^45] è responsabile anche per l’imposta integrativa.
+<sup>1</sup> Se il diritto cantonale non prevede diversamente, l’autorità incaricata del procedimento conformemente all’articolo 182 capoverso 4 LIFD[^52] è responsabile anche per l’imposta integrativa.
 
 <sup>2</sup> La procedura è disciplinata per analogia dagli articoli 182 capoversi 1, 3 e 4 nonché 183 LIFD.
 
 <sup>3</sup> Contro una decisione su reclamo è possibile presentare ricorso al Tribunale amministrativo federale conformemente all’articolo 25.
 
-###### Art. 32a[^46] Prescrizione e riscossione
+###### Art. 32a[^53] Prescrizione e riscossione
 
-Alla prescrizione dell’azione penale e alla riscossione e prescrizione delle multe e delle spese sono applicabili per analogia gli articoli 184 e 185 LIFD[^47].
+Alla prescrizione dell’azione penale e alla riscossione e prescrizione delle multe e delle spese sono applicabili per analogia gli articoli 184 e 185 LIFD[^54].
 
-## Sezione 2: Delitti[^48]
+## Sezione 2: Delitti[^55]
 
 ###### Art. 33 Frode dell’imposta integrativa
 
@@ -607,11 +620,11 @@ Alla prescrizione dell’azione penale e alla riscossione e prescrizione delle m
 
 <sup>2</sup> È fatta salva la pena per sottrazione dell’imposta integrativa.
 
-<sup>3</sup> All’autodenuncia è applicabile per analogia l’articolo 186 capoverso 3 LIFD[^49].
+<sup>3</sup> All’autodenuncia è applicabile per analogia l’articolo 186 capoverso 3 LIFD[^56].
 
 ###### Art. 34 Procedura
 
-La procedura è disciplinata per analogia dall’articolo 188 LIFD[^50].
+La procedura è disciplinata per analogia dall’articolo 188 LIFD[^57].
 
 ###### Art. 35 Prescrizione dell’azione penale
 
@@ -623,7 +636,7 @@ La procedura è disciplinata per analogia dall’articolo 188 LIFD[^50].
 
 ###### Art. 36
 
-Gli articoli 190–195 LIFD[^51] sui provvedimenti speciali d’inchiesta dell’AFC in caso di sospetto di gravi infrazioni fiscali sono applicabili per analogia.
+Gli articoli 190–195 LIFD[^58] sui provvedimenti speciali d’inchiesta dell’AFC in caso di sospetto di gravi infrazioni fiscali sono applicabili per analogia.
 
 # Capitolo 10: Ripartizione tra la Confederazione e i Cantoni e tra i Cantoni
 
@@ -653,21 +666,21 @@ I Cantoni competenti per la tassazione possono trattenere per ogni decisione di 
 
 <sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza si applica agli esercizi ai sensi dell’articolo 10.1 delle norme tipo GloBE che iniziano a partire dalla data di entrata in vigore della stessa.
 
-<sup>2</sup> Ad eccezione dell’articolo 10 capoverso 3, le disposizioni sull’imposta integrativa internazionale si applicano agli esercizi ai sensi dell’articolo 10.1 delle norme tipo GloBE che iniziano a partire dal 1°gennaio 2025. L’articolo 10 capoverso 3 si applica a partire da una data ulteriore.[^52]
+<sup>2</sup> Ad eccezione dell’articolo 10 capoverso 3, le disposizioni sull’imposta integrativa internazionale si applicano agli esercizi ai sensi dell’articolo 10.1 delle norme tipo GloBE che iniziano a partire dal 1°gennaio 2025. L’articolo 10 capoverso 3 si applica a partire da una data ulteriore.[^59]
 
-<sup>3</sup> La sanzione amministrativa in caso di inosservanza di cui all’articolo 28*e* e la punibilità in caso di violazione per negligenza degli obblighi procedurali o di sottrazione d’imposta per negligenza secondo gli articoli 29 e 30 vengono meno per gli esercizi ai sensi dell’articolo 10.1 delle norme tipo GloBE che iniziano prima del 31 dicembre 2026 e terminano prima del 30 giugno 2028.[^53]
+<sup>3</sup> La sanzione amministrativa in caso di inosservanza di cui all’articolo 28*e* e la punibilità in caso di violazione per negligenza degli obblighi procedurali o di sottrazione d’imposta per negligenza secondo gli articoli 29 e 30 vengono meno per gli esercizi ai sensi dell’articolo 10.1 delle norme tipo GloBE che iniziano prima del 31 dicembre 2026 e terminano prima del 30 giugno 2028.[^60]
 
-###### Art. 40a[^54] Disposizioni transitorie concernenti la modifica del 26 novembre 2025
+###### Art. 40a[^61] Disposizioni transitorie concernenti la modifica del 26 novembre 2025
 
 <sup>1</sup> Gli articoli 5 capoversi 1, 1<sup>bis</sup> e 3 nonché 13 capoverso 2 della modifica del 26 novembre 2025 non sono applicabili alle procedure di tassazione per le quali al momento dell’entrata in vigore della presente modifica era già stata emanata una decisione di tassazione.
 
 <sup>2</sup> Le disposizioni concernenti la dichiarazione GloBE si applicano agli esercizi ai sensi dell’articolo 10.1 delle norme tipo GloBE che iniziano a partire dal 1° gennaio 2024.
 
-<sup>3</sup> Le disposizioni concernenti lo scambio automatico delle dichiarazioni GloBE tra la Svizzera e i suoi Stati partner entrano in vigore soltanto se è entrato in vigore l’Accordo GloBE[^55].
+<sup>3</sup> Le disposizioni concernenti lo scambio automatico delle dichiarazioni GloBE tra la Svizzera e i suoi Stati partner entrano in vigore soltanto se è entrato in vigore l’Accordo GloBE[^62].
 
 ###### Art. 41 Modifica di un altro atto normativo
 
-...[^56]
+…[^63]
 
 ###### Art. 42 Entrata in vigore
 
@@ -675,57 +688,64 @@ La presente ordinanza entra in vigore il 1° gennaio 2024.
 
 [^1]: RS 101
 [^2]: Nuova espr. giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 692). Di detta mod. è tenuto conto in tutto il presente testo.
-[^3]: Le norme tipo GloBE sono consultabili gratuitamente all’indirizzo: www.oecd.org/en/ topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two .
-[^4]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^5]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^6]: I commentari è consultabile gratuitamente all’indirizzo: www.oecd.org/en/topics/ sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two .
-[^7]: RS 0.653.3
-[^8]: RS 642.11
-[^9]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^10]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^11]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^12]: RS 642.11
-[^13]: RS 642.11
-[^14]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^15]: Nuova testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 692).
-[^16]: Nuova testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 692).
-[^17]: Le raccomandazioni possono essere consultate gratuitamente o ottenute a pagamento presso: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zurigo ( www.verlagskv.ch ).
-[^18]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^19]: Nuova testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 692).
-[^20]: Nuova testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 692).
-[^21]: Nuova testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 692).
-[^22]: RS 642.11
-[^23]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^24]: RS 642.11
-[^25]: RS 642.11
-[^26]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^27]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^28]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^29]: RS 642.11
-[^30]: RS 173.32
-[^31]: RS 173.110
-[^32]: RS 642.11
-[^33]: RS 642.11
-[^34]: RS 642.11
-[^35]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^36]: RS 0.653.3
-[^37]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^38]: RS 313.0
-[^39]: RS 313.0
-[^40]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^41]: Nuova testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 692).
-[^42]: RS 642.11
-[^43]: RS 642.11
+[^3]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2026, in vigore dal 15 nov. 2026 (RU 2026 578).
+[^4]: Le norme tipo GloBE sono consultabili gratuitamente all’indirizzo: www.oecd.org/en/ topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two .
+[^5]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^6]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^7]: I commentari sono consultabili gratuitamente all’indirizzo: www.oecd.org/en/topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two .
+[^8]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2026, in vigore dal 15 nov. 2026 (RU 2026 578).
+[^9]: Gli orientamenti amministrativi sono consultabili gratuitamente all’indirizzo: www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-minimum-tax/administrative-guidance-article-9-1-globe-rules-pillar-two-january-2025.pdf .
+[^10]: Introdotto dalla cifra I dell’O del 21 ott. 2026, in vigore dal 15 nov. 2026 (RU 2026 578).
+[^11]: Entrambi i documenti sono consultabili gratuitamente all’indirizzo: www.oecd.org/en/topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html#administrative-guidance .
+[^12]: Introdotto dalla cifra I dell’O del 21 ott. 2026, in vigore dal 15 nov. 2026 (RU 2026 578).
+[^13]: RS 0.653.3
+[^14]: RS 642.11
+[^15]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^16]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^17]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^18]: RS 642.11
+[^19]: RS 642.11
+[^20]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^21]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 692).
+[^22]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 692).
+[^23]: Le raccomandazioni possono essere consultate gratuitamente o ottenute a pagamento presso: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zurigo ( www.verlagskv.ch ).
+[^24]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^25]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 692).
+[^26]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 692).
+[^27]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 692).
+[^28]: RS 642.11
+[^29]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^30]: RS 642.11
+[^31]: RS 642.11
+[^32]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^33]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^34]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^35]: RS 642.11
+[^36]: RS 173.32
+[^37]: RS 173.110
+[^38]: RS 642.11
+[^39]: RS 642.11
+[^40]: RS 642.11
+[^41]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^42]: Nuovo testo giusta la cifra I dell’O del 21 ott. 2026, in vigore dal 15 nov. 2026 (RU 2026 578).
+[^43]: RS 0.653.3
 [^44]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^45]: RS 642.11
-[^46]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^47]: RS 642.11
-[^48]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^45]: RS 313.0
+[^46]: RS 313.0
+[^47]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^48]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 692).
 [^49]: RS 642.11
 [^50]: RS 642.11
-[^51]: RS 642.11
-[^52]: Nuova testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 692).
-[^53]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^54]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
-[^55]: RS 0.653.3
-[^56]: Le modifiche possono essere consultate alla RU 2023 841.
+[^51]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^52]: RS 642.11
+[^53]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^54]: RS 642.11
+[^55]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^56]: RS 642.11
+[^57]: RS 642.11
+[^58]: RS 642.11
+[^59]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 692).
+[^60]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^61]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 792).
+[^62]: RS 0.653.3
+[^63]: Le mod. possono essere consultate alla RU 2023 841.
