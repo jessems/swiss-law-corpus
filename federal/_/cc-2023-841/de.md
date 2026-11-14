@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/841"
 title: "Verordnung vom 22. Dezember 2023 über die Mindestbesteuerung grosser Unternehmensgruppen (Mindestbesteuerungsverordnung, MindStV)"
 short: "MindStV"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/841/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2023-841-20260101-de-xml.xml"
+version: "2026-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/841/20261115/de/xml/fedlex-data-admin-ch-eli-cc-2023-841-20261115-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Mindestbesteuerung grosser Unternehmensgruppen
 
 (Mindestbesteuerungsverordnung, MindStV)
 
-vom 22. Dezember 2023 (Stand am 1. Januar 2026)
+vom 22. Dezember 2023 (Stand am 15. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -38,10 +38,10 @@ Diese Verordnung regelt die Mindestbesteuerung grosser multinationaler Unternehm
 
 Sie regelt insbesondere:
 
-- a. die Umsetzung der Mustervorschriften zur weltweiten Bekämpfung der Gewinnverkürzung und Gewinnverlagerung des*Inclusive Framework on Base Erosion and Profit Shifting* der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung und der G20 vom 14. Dezember 2021[^2] (*Global Anti-Base Erosion Model Rules* *[Pillar Two]*, GloBE-Mustervorschriften);
-- b. den automatischen Austausch der Erklärungen zur Unterstützung der Anwendung der GloBE-Mustervorschriften (GloBE-Erklärungen, *GloBE Information Returns*, GIR) zwischen der Schweiz und ihren Partnerstaaten.[^3]
+- a.[^2] die Umsetzung der Mustervorschriften vom 14. Dezember 2021[^3] zur weltweiten Bekämpfung der Gewinnverkürzung und Gewinnverlagerung (*Global Anti-Base Erosion Model Rules [Pillar Two]*, GloBE-Mustervorschriften) des *Inclusive Framework on Base Erosion and Profit Shifting* der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung und der G20 (*Inclusive Framework*);
+- b. den automatischen Austausch der Erklärungen zur Unterstützung der Anwendung der GloBE-Mustervorschriften (GloBE-Erklärungen, *GloBE Information Returns*, GIR) zwischen der Schweiz und ihren Partnerstaaten.[^4]
 
-###### Art. 2[^4] Anwendbares Recht
+###### Art. 2[^5] Anwendbares Recht
 
 <sup>1</sup> Die GloBE-Mustervorschriften sind unter Vorbehalt von Absatz 2 direkt für die internationale Ergänzungssteuer und sinngemäss für die schweizerische Ergänzungssteuer anwendbar.
 
@@ -52,7 +52,20 @@ Nicht anwendbar sind:
 - a. Artikel 9.3.5 der GloBE-Mustervorschriften;
 - b. für die schweizerische Ergänzungssteuer: Artikel 6.4 der GloBE-Mustervorschriften.
 
-<sup>3</sup> Die GloBE-Mustervorschriften sind insbesondere nach Massgabe der zugehörigen Kommentare[^5] und zugehöriger Regelwerke des *Inclusive Framework on Base Erosion and Profit Shifting*der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung und der G20 auszulegen.
+<sup>3</sup> Die GloBE-Mustervorschriften sind insbesondere nach Massgabe der zugehörigen Kommentare[^6] und zugehöriger Regelwerke des *Inclusive Framework* auszulegen.[^7]
+
+<sup>3bis</sup> In Bezug auf Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften, die vor dem 1. Januar 2025 begonnen haben, ist der Kommentar in der Fassung vom 9. Mai 2025 mit Ausnahme der Änderungen, die mit der administrativen Leitlinie des *Inclusive Framework* vom 13. Januar 2025[^8] zu Artikel 9.1 der GloBE-Mustervorschriften eingeführt wurden, beizuziehen.[^9]
+
+<sup>3ter</sup>
+
+Für den Übergangszeitraum nach Artikel 9.1.2 Ziffer 8.8 Buchstabe a des Kommentars in der Fassung vom 9. Mai 2025 gilt Folgendes:
+
+- a. In Bezug auf Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften, die ab dem 1. Januar 2025 beginnen, kann während des verbleibenden Übergangszeitraums der latente Steueraufwand in der Erfolgsrechnung, der auf die ganze oder teilweise Auflösung eines latenten Steueranspruchs in der Bilanz nach Artikel 9.1.2 Ziffer 8.5 des Kommentars in der Fassung vom 9. Mai 2025 zurückzuführen ist, berücksichtigt werden.
+- b. Berücksichtigt wird höchstens der Betrag nach Artikel 9.1.2 Ziffern 8.9–8.12 des Kommentars in der Fassung vom 9. Mai 2025; dabei wird auch der latente Steueraufwand in der Erfolgsrechnung einbezogen, der auf die ganze oder teilweise Auflösung eines latenten Steueranspruchs in der Bilanz der Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften, die ab dem 1. Januar 2024 begonnen haben, zurückzuführen ist.
+- c.
+  Nach Ablauf des Übergangszeitraums ist insbesondere der latente Steueraufwand in der Erfolgsrechnung, der auf die ganze oder teilweise Auflösung eines latenten Steueranspruchs in der Bilanz nach Artikel 9.1.2 Ziffer 8.5 des Kommentars in der Fassung vom 9. Mai 2025 zurückzuführen ist, bei den folgenden Berechnungen nicht zu berücksichtigen:
+  - 1. Berechnung der massgebenden Steuern nach Kapitel 4 der GloBE-Mustervorschriften;
+  - 2. Berechnung der vereinfachten massgebenden Steuern im Rahmen der temporären Safe-Harbour-Regelung bei länderbezogener Berichterstattung nach dem Dokument *Safe Harbours and Penalty Relief: Global Anti-Base Erosion Rules (Pillar Two)* des *Inclusive Framework* vom 15. Dezember 2022, ergänzt durch die administrative Leitlinie des Inclusive Framework vom 15. Dezember 2023[^10].[^11]
 
 <sup>4</sup> Bei der Anwendung der GloBE-Mustervorschriften gilt die Schweiz als «Implementing Jurisdiction» im Sinne der GloBE-Mustervorschriften.
 
@@ -60,7 +73,7 @@ Nicht anwendbar sind:
 
 Der automatische Austausch der GIR zwischen der Schweiz und einem Partnerstaat erfolgt nach:
 
-- a. der Multilateralen Vereinbarung vom 28. August 2025[^6] der zuständigen Behörden über den Austausch von *Global-Anti-Base-Erosion*-Erklärungen (GloBE-Vereinbarung);
+- a. der Multilateralen Vereinbarung vom 28. August 2025[^12] der zuständigen Behörden über den Austausch von *Global-Anti-Base-Erosion*-Erklärungen (GloBE-Vereinbarung);
 - b. anderen völkerrechtlichen Verträgen, die einen automatischen Austausch länderbezogener Berichte vorsehen.
 
 <sup>6</sup> Vorbehalten sind die abweichenden Bestimmungen des im Einzelfall anwendbaren völkerrechtlichen Vertrags.
@@ -69,7 +82,7 @@ Der automatische Austausch der GIR zwischen der Schweiz und einem Partnerstaat e
 
 <sup>1</sup> Als Geschäftseinheiten gelten die «Constituent Entities» nach Artikel 1.3 der GloBE-Mustervorschriften.
 
-<sup>2</sup> Die steuerliche Zugehörigkeit der Geschäftseinheiten zu einem Kanton bestimmt sich sinngemäss nach den Artikeln 105 Absatz 3 und 106 des Bundesgesetzes vom 14. Dezember 1990[^7] über die direkte Bundessteuer (DBG) betreffend die örtliche Zuständigkeit. In Abweichung der Artikel 105 Absatz 3 und 106 DBG sind die Verhältnisse zu Beginn des jeweiligen Geschäftsjahres nach Artikel 10.1 der GloBE-Mustervorschriften massgebend. Wird eine Geschäftseinheit erst nach Beginn des Geschäftsjahres gegründet, so sind die Verhältnisse zum Zeitpunkt der Gründung massgebend.[^8]
+<sup>2</sup> Die steuerliche Zugehörigkeit der Geschäftseinheiten zu einem Kanton bestimmt sich sinngemäss nach den Artikeln 105 Absatz 3 und 106 des Bundesgesetzes vom 14. Dezember 1990[^13] über die direkte Bundessteuer (DBG) betreffend die örtliche Zuständigkeit. In Abweichung der Artikel 105 Absatz 3 und 106 DBG sind die Verhältnisse zu Beginn des jeweiligen Geschäftsjahres nach Artikel 10.1 der GloBE-Mustervorschriften massgebend. Wird eine Geschäftseinheit erst nach Beginn des Geschäftsjahres gegründet, so sind die Verhältnisse zum Zeitpunkt der Gründung massgebend.[^14]
 
 ###### Art. 4 Schweizerische Ergänzungssteuer bei Joint Ventures und in Minderheitseigentum stehenden Geschäftseinheiten
 
@@ -82,13 +95,13 @@ Für die Zwecke der schweizerischen Ergänzungssteuer gelten als separate Untern
 
 ###### Art. 5
 
-<sup>1</sup> Die Steuerpflicht für die internationale Ergänzungssteuer nach der Primärergänzungssteuerregelung (*Income Inclusion Rule*, IIR) bestimmt sich nach den Artikeln 2.1–2.3 der GloBE-Mustervorschriften. In Abweichung von Artikel 2.1 der GloBE-Mustervorschriften besteht die Steuerpflicht unabhängig davon, ob die im Geschäftsjahr in anderen Steuerhoheitsgebieten gehaltenen Beteiligungen eine niedrig besteuerte Geschäftseinheit umfassen.[^9]
+<sup>1</sup> Die Steuerpflicht für die internationale Ergänzungssteuer nach der Primärergänzungssteuerregelung (*Income Inclusion Rule*, IIR) bestimmt sich nach den Artikeln 2.1–2.3 der GloBE-Mustervorschriften. In Abweichung von Artikel 2.1 der GloBE-Mustervorschriften besteht die Steuerpflicht unabhängig davon, ob die im Geschäftsjahr in anderen Steuerhoheitsgebieten gehaltenen Beteiligungen eine niedrig besteuerte Geschäftseinheit umfassen.[^15]
 
-<sup>1bis</sup> Die steuerlich der Schweiz zugehörige Geschäftseinheit, die für die internationale Ergänzungssteuer nach der IIR steuerpflichtig ist, ist überdies für die schweizerische Ergänzungssteuer und die internationale Ergänzungssteuer nach der Sekundärergänzungssteuerregelung (UTPR) steuerpflichtig.[^10]
+<sup>1bis</sup> Die steuerlich der Schweiz zugehörige Geschäftseinheit, die für die internationale Ergänzungssteuer nach der IIR steuerpflichtig ist, ist überdies für die schweizerische Ergänzungssteuer und die internationale Ergänzungssteuer nach der Sekundärergänzungssteuerregelung (UTPR) steuerpflichtig.[^16]
 
-<sup>2</sup> Ist in der Schweiz keine Geschäftseinheit für die internationale Ergänzungssteuer nach der IIR steuerpflichtig, so ist für die schweizerische Ergänzungssteuer und die internationale Ergänzungssteuer nach der UTPR die Geschäftseinheit mit der höchsten durchschnittlichen Bilanzsumme der letzten drei Jahresrechnungen nach Artikel 125 Absatz 2 Buchstabe a DBG[^11] unter Ausklammerung ihrer Beteiligungen steuerpflichtig. Diese Geschäftseinheit bleibt für drei Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften ergänzungssteuerpflichtig.
+<sup>2</sup> Ist in der Schweiz keine Geschäftseinheit für die internationale Ergänzungssteuer nach der IIR steuerpflichtig, so ist für die schweizerische Ergänzungssteuer und die internationale Ergänzungssteuer nach der UTPR die Geschäftseinheit mit der höchsten durchschnittlichen Bilanzsumme der letzten drei Jahresrechnungen nach Artikel 125 Absatz 2 Buchstabe a DBG[^17] unter Ausklammerung ihrer Beteiligungen steuerpflichtig. Diese Geschäftseinheit bleibt für drei Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften ergänzungssteuerpflichtig.
 
-<sup>3</sup> Ist in der Schweiz mehr als eine Geschäftseinheit für die internationale Ergänzungssteuer nach der IIR steuerpflichtig, so ist, unter Ausschluss einer in Teileigentum stehenden Muttergesellschaft, diejenige dieser Geschäftseinheiten mit der höchsten durchschnittlichen Bilanzsumme der letzten drei Jahresrechnungen nach Artikel 125 Absatz 2 Buchstabe a DBG[^12] unter Ausklammerung ihrer Beteiligungen für die schweizerische Ergänzungssteuer und die internationale Ergänzungssteuer nach der UTPR steuerpflichtig. Diese Geschäftseinheit bleibt für drei Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften ergänzungssteuerpflichtig.[^13]
+<sup>3</sup> Ist in der Schweiz mehr als eine Geschäftseinheit für die internationale Ergänzungssteuer nach der IIR steuerpflichtig, so ist, unter Ausschluss einer in Teileigentum stehenden Muttergesellschaft, diejenige dieser Geschäftseinheiten mit der höchsten durchschnittlichen Bilanzsumme der letzten drei Jahresrechnungen nach Artikel 125 Absatz 2 Buchstabe a DBG[^18] unter Ausklammerung ihrer Beteiligungen für die schweizerische Ergänzungssteuer und die internationale Ergänzungssteuer nach der UTPR steuerpflichtig. Diese Geschäftseinheit bleibt für drei Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften ergänzungssteuerpflichtig.[^19]
 
 <sup>4</sup> Bei einem Joint Venture oder einer in Minderheitseigentum stehenden Geschäftseinheit nach Artikel 4 ist für die schweizerische Ergänzungssteuer dessen beziehungsweise deren oberste steuerlich der Schweiz zugehörige Geschäftseinheit steuerpflichtig. Ist keine steuerlich der Schweiz zugehörige Geschäftseinheit oberste Geschäftseinheit, so richtet sich die Ergänzungssteuerpflicht nach Absatz 2.
 
@@ -129,9 +142,9 @@ Die Ergänzungssteuer kann bei den Gewinnsteuern von Bund und Kantonen nicht als
 
 <sup>1</sup> Die schweizerische Ergänzungssteuer wird sinngemäss nach den Artikeln 5.1–5.6 der GloBE-Mustervorschriften berechnet; diesbezügliche Sonderregelungen der GloBE-Mustervorschriften sind ebenfalls sinngemäss anwendbar. Bei der Berechnung nach Artikel 5.2.3 der GloBE-Mustervorschriften wird die schweizerische Ergänzungssteuer nicht abgezogen.
 
-<sup>2</sup> Werden die Jahresrechnungen aller steuerlich der Schweiz zugehörigen Geschäftseinheiten auf der Grundlage der Fachempfehlungen zur Rechnungslegung der Stiftung für Fachempfehlungen zur Rechnungslegung (Swiss GAAP FER)[^14] erstellt und unterliegen sie einer Prüfung durch eine externe Revisionsstelle, so wird die schweizerische Ergänzungssteuer auf der Grundlage dieser Jahresrechnungen berechnet.
+<sup>2</sup> Werden die Jahresrechnungen aller steuerlich der Schweiz zugehörigen Geschäftseinheiten auf der Grundlage der Fachempfehlungen zur Rechnungslegung der Stiftung für Fachempfehlungen zur Rechnungslegung (Swiss GAAP FER)[^20] erstellt und unterliegen sie einer Prüfung durch eine externe Revisionsstelle, so wird die schweizerische Ergänzungssteuer auf der Grundlage dieser Jahresrechnungen berechnet.
 
-<sup>3</sup> Erfüllen nicht alle steuerlich der Schweiz zugehörigen Geschäftseinheiten die Voraussetzungen nach Absatz 2 oder stimmen die Geschäftsjahre, für welche die Jahresrechnungen nach Absatz 2 erstellt werden, von einer oder mehreren steuerlich der Schweiz zugehörigen Geschäftseinheiten nicht mit dem Geschäftsjahr nach Artikel 10.1 der GloBE-Mustervorschriften überein, so wird die schweizerische Ergänzungssteuer auf der Grundlage des Gewinns oder Verlusts nach den Artikeln 3.1.2 und 3.1.3 der GloBE-Mustervorschriften für das Geschäftsjahr berechnet.[^15]
+<sup>3</sup> Erfüllen nicht alle steuerlich der Schweiz zugehörigen Geschäftseinheiten die Voraussetzungen nach Absatz 2 oder stimmen die Geschäftsjahre, für welche die Jahresrechnungen nach Absatz 2 erstellt werden, von einer oder mehreren steuerlich der Schweiz zugehörigen Geschäftseinheiten nicht mit dem Geschäftsjahr nach Artikel 10.1 der GloBE-Mustervorschriften überein, so wird die schweizerische Ergänzungssteuer auf der Grundlage des Gewinns oder Verlusts nach den Artikeln 3.1.2 und 3.1.3 der GloBE-Mustervorschriften für das Geschäftsjahr berechnet.[^21]
 
 # 5. Kapitel: Internationale Ergänzungssteuer
 
@@ -163,9 +176,9 @@ Die internationale Ergänzungssteuer wird nach den Artikeln 5.1–5.6 der GloBE-
 
 ###### Art. 13
 
-<sup>1</sup> Der Rohertrag der schweizerischen Ergänzungssteuer aus nach Artikel 56 DBG[^16] gewinnsteuerbefreiten Tätigkeiten von Geschäftseinheiten von Bund, Kantonen und Gemeinden, die nach den GloBE-Mustervorschriften der Mindestbesteuerung unterliegen, steht dem jeweiligen Gemeinwesen zu.
+<sup>1</sup> Der Rohertrag der schweizerischen Ergänzungssteuer aus nach Artikel 56 DBG[^22] gewinnsteuerbefreiten Tätigkeiten von Geschäftseinheiten von Bund, Kantonen und Gemeinden, die nach den GloBE-Mustervorschriften der Mindestbesteuerung unterliegen, steht dem jeweiligen Gemeinwesen zu.
 
-<sup>2</sup> Im Übrigen steht der kantonale Anteil den Kantonen entsprechend der steuerlichen Zugehörigkeit der Geschäftseinheiten zu, denen die Ergänzungssteuer zugerechnet wurde. Verfügt eine Geschäftseinheit über Steuerobjekte in mehreren Kantonen, so steht der Rohertrag den Kantonen entsprechend der Zurechnung zu diesen Steuerobjekten zu. Kommt es während eines Geschäftsjahres nach Artikel 10.1 der GloBE-Mustervorschriften zu einem Wechsel der steuerlichen Zugehörigkeit einer Geschäftseinheit, so steht der Rohertrag den Kantonen nach den bundesrechtlichen Grundsätzen betreffend das Verbot der interkantonalen Doppelbesteuerung zu.[^17]
+<sup>2</sup> Im Übrigen steht der kantonale Anteil den Kantonen entsprechend der steuerlichen Zugehörigkeit der Geschäftseinheiten zu, denen die Ergänzungssteuer zugerechnet wurde. Verfügt eine Geschäftseinheit über Steuerobjekte in mehreren Kantonen, so steht der Rohertrag den Kantonen entsprechend der Zurechnung zu diesen Steuerobjekten zu. Kommt es während eines Geschäftsjahres nach Artikel 10.1 der GloBE-Mustervorschriften zu einem Wechsel der steuerlichen Zugehörigkeit einer Geschäftseinheit, so steht der Rohertrag den Kantonen nach den bundesrechtlichen Grundsätzen betreffend das Verbot der interkantonalen Doppelbesteuerung zu.[^23]
 
 # 8. Kapitel: Verfahrensrecht
 
@@ -173,7 +186,7 @@ Die internationale Ergänzungssteuer wird nach den Artikeln 5.1–5.6 der GloBE-
 
 ###### Art. 14
 
-Unter Vorbehalt der Bestimmungen dieser Verordnung sind die Artikel 102–106, 108–135 und 140–172 DBG[^18] über das Verfahrensrecht sinngemäss anwendbar.
+Unter Vorbehalt der Bestimmungen dieser Verordnung sind die Artikel 102–106, 108–135 und 140–172 DBG[^24] über das Verfahrensrecht sinngemäss anwendbar.
 
 ## 2. Abschnitt: Kantonale Behörden
 
@@ -186,7 +199,7 @@ Soweit das kantonale Recht keine andere Behörde bestimmt, gilt:
 
 ###### Art. 16 Örtliche Zuständigkeit
 
-<sup>1</sup> Die Artikel 105–108 DBG[^19] über die örtliche Zuständigkeit sind nicht anwendbar.
+<sup>1</sup> Die Artikel 105–108 DBG[^25] über die örtliche Zuständigkeit sind nicht anwendbar.
 
 <sup>2</sup> Die kantonalen Behörden veranlagen und beziehen die Ergänzungssteuer von den ergänzungssteuerpflichtigen Geschäftseinheiten, die zu Beginn des Geschäftsjahres nach Artikel 10.1 der GloBE-Mustervorschriften steuerlich dem Kanton zugehörig sind.
 
@@ -200,7 +213,7 @@ Soweit das kantonale Recht keine andere Behörde bestimmt, gilt:
 
 ###### Art. 17 Organisation, Inhalt
 
-<sup>1</sup> Die Kantone betreiben gemeinsam ein Informationssystem zur Veranlagung und zum Bezug der Ergänzungssteuer (Informationssystem Ergänzungssteuer).[^20]
+<sup>1</sup> Die Kantone betreiben gemeinsam ein Informationssystem zur Veranlagung und zum Bezug der Ergänzungssteuer (Informationssystem Ergänzungssteuer).[^26]
 
 <sup>2</sup> Die zuständigen kantonalen Behörden können darin die folgenden besonders schützenswerten Personendaten bearbeiten, sofern diese Daten für die Erfüllung ihrer Aufgaben nach dieser Verordnung erforderlich sind: Daten über verwaltungs- und strafrechtliche Verfolgungen oder Sanktionen.
 
@@ -237,7 +250,7 @@ Das zentrale Ergänzungssteuerverzeichnis enthält namentlich folgende Daten der
 
 ###### Art. 18 Bearbeitungsrechte
 
-<sup>1</sup> Die Veranlagungsbehörde für die Ergänzungssteuer und die kantonale Verwaltung für die Ergänzungssteuer können zur Erfüllung ihrer Aufgaben nach dieser Verordnung ihre Daten im Informationssystem Ergänzungssteuer bearbeiten.[^21]
+<sup>1</sup> Die Veranlagungsbehörde für die Ergänzungssteuer und die kantonale Verwaltung für die Ergänzungssteuer können zur Erfüllung ihrer Aufgaben nach dieser Verordnung ihre Daten im Informationssystem Ergänzungssteuer bearbeiten.[^27]
 
 <sup>2</sup>
 
@@ -256,7 +269,7 @@ Die kantonalen Steuerverwaltungen haben Einsicht in:
 
 ###### Art. 19 Pflichten der ergänzungssteuerpflichtigen Geschäftseinheit
 
-<sup>1</sup> Die ergänzungssteuerpflichtige Geschäftseinheit muss sich innert der Fristen nach Artikel 20 unaufgefordert im Informationssystem Ergänzungssteuer anmelden.[^22]
+<sup>1</sup> Die ergänzungssteuerpflichtige Geschäftseinheit muss sich innert der Fristen nach Artikel 20 unaufgefordert im Informationssystem Ergänzungssteuer anmelden.[^28]
 
 <sup>2</sup> Sie muss ihre Eingaben nach Artikel 17 Absätze 5 Buchstaben a und d sowie 6 elektronisch einreichen.
 
@@ -290,9 +303,9 @@ Richtet sich die Einsprache der ergänzungssteuerpflichtigen Geschäftseinheit g
 
 ###### Art. 25 Beschwerde
 
-<sup>1</sup> Die Artikel 140–146 DBG[^23] über die Beschwerde vor der kantonalen Steuerrekurskommission, vor einer weiteren kantonalen Beschwerdeinstanz oder vor dem Bundesgericht sind nicht anwendbar.
+<sup>1</sup> Die Artikel 140–146 DBG[^29] über die Beschwerde vor der kantonalen Steuerrekurskommission, vor einer weiteren kantonalen Beschwerdeinstanz oder vor dem Bundesgericht sind nicht anwendbar.
 
-<sup>2</sup> Die ergänzungssteuerpflichtige Geschäftseinheit kann gegen den Einspracheentscheid der Veranlagungsbehörde für die Ergänzungssteuer nach Massgabe des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^24] (VGG) beim Bundesverwaltungsgericht Beschwerde erheben.
+<sup>2</sup> Die ergänzungssteuerpflichtige Geschäftseinheit kann gegen den Einspracheentscheid der Veranlagungsbehörde für die Ergänzungssteuer nach Massgabe des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^30] (VGG) beim Bundesverwaltungsgericht Beschwerde erheben.
 
 <sup>3</sup> Die kantonale Verwaltung für die Ergänzungssteuer des veranlagenden Kantons und die ESTV können gegen jede Veranlagungsverfügung und jeden Einspracheentscheid der Veranlagungsbehörde für die Ergänzungssteuer nach Massgabe des VGG beim Bundesverwaltungsgericht Beschwerde erheben.
 
@@ -305,33 +318,33 @@ Die Frist für die Beschwerde nach Absatz 3 beträgt:
 
 <sup>5</sup> Die Revision bundesverwaltungsgerichtlicher Urteile richtet sich nach dem VGG.
 
-<sup>6</sup> Gegen Entscheide des Bundesverwaltungsgerichts kann nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005[^25] beim Bundesgericht Beschwerde geführt werden. Zur Beschwerde in öffentlich-rechtlichen Angelegenheiten sind auch die kantonale Verwaltung für die Ergänzungssteuer und die ESTV berechtigt.
+<sup>6</sup> Gegen Entscheide des Bundesverwaltungsgerichts kann nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005[^31] beim Bundesgericht Beschwerde geführt werden. Zur Beschwerde in öffentlich-rechtlichen Angelegenheiten sind auch die kantonale Verwaltung für die Ergänzungssteuer und die ESTV berechtigt.
 
 ## 6. Abschnitt: Inventar
 
 ###### Art. 26
 
-Die Artikel 154–159 DBG[^26] über das Inventar sind nicht anwendbar.
+Die Artikel 154–159 DBG[^32] über das Inventar sind nicht anwendbar.
 
 ## 7. Abschnitt: Fälligkeit und Erlass der Steuer
 
 ###### Art. 27 Fälligkeit
 
-<sup>1</sup> Artikel 161 Absätze 1 und 2 DBG[^27] über die Fälligkeit der Steuer ist nicht anwendbar.
+<sup>1</sup> Artikel 161 Absätze 1 und 2 DBG[^33] über die Fälligkeit der Steuer ist nicht anwendbar.
 
 <sup>2</sup> Die Ergänzungssteuer wird gleichzeitig mit Ablauf der Fristen nach Artikel 20 Absatz 1 für die Ergänzungssteuererklärung fällig.
 
 ###### Art. 28 Erlass
 
-Die Artikel 167–167*g* DBG[^28] über den Erlass der Steuer sind nicht anwendbar.
+Die Artikel 167–167*g* DBG[^34] über den Erlass der Steuer sind nicht anwendbar.
 
-# 8a. Kapitel:[^29] GIR
+# 8a. Kapitel:[^35] GIR
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 28a Inhalt und Form
+###### Art. 28a[^36] Inhalt und Form
 
-Inhalt und Form der GIR richten sich nach den Artikeln 8.1.4–8.1.5 der GloBE-Mustervorschriften sowie nach den zugehörigen vom*Inclusive Framework on Base Erosion and Profit Shifting* der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung und der G20 verabschiedeten Regelwerken.
+Inhalt und Form der GIR richten sich nach den Artikeln 8.1.4–8.1.5 der GloBE-Mustervorschriften sowie nach den zugehörigen vom *Inclusive Framework* verabschiedeten Regelwerken.
 
 ###### Art. 28b Sprache
 
@@ -373,7 +386,7 @@ Versäumt die ergänzungssteuerpflichtige Geschäftseinheit oder die Geschäftse
 
 ###### Art. 28f Übermittlung und Verwendung der GIR
 
-<sup>1</sup> Die ESTV übermittelt die von den Geschäftseinheiten erhaltenen GIR innerhalb der in der GloBE-Vereinbarung[^30] festgelegten Fristen und gemäss den Vorgaben der GloBE-Vereinbarung an die zuständigen Behörden der Partnerstaaten, welchen mindestens eine Geschäftseinheit derselben multinationalen Unternehmensgruppe steuerlich zugehörig ist.
+<sup>1</sup> Die ESTV übermittelt die von den Geschäftseinheiten erhaltenen GIR innerhalb der in der GloBE-Vereinbarung[^37] festgelegten Fristen und gemäss den Vorgaben der GloBE-Vereinbarung an die zuständigen Behörden der Partnerstaaten, welchen mindestens eine Geschäftseinheit derselben multinationalen Unternehmensgruppe steuerlich zugehörig ist.
 
 <sup>2</sup> Sie weist die zuständigen Behörden der Partnerstaaten auf die Einschränkungen bei der Verwendung der GIR sowie auf die Geheimhaltungspflichten nach den Amtshilfebestimmungen des anwendbaren völkerrechtlichen Vertrags hin.
 
@@ -527,15 +540,15 @@ Die ESTV darf nur mit Ermächtigung des Bundesrates handeln, wenn sie gestützt 
 
 <sup>3</sup> Hält das EFD den Antrag für unbegründet, so erlässt es eine Feststellungsverfügung darüber, dass keine Verletzung der im anwendbaren völkerrechtlichen Vertrag vorgesehenen Bestimmungen betreffend Geheimhaltung und Einschränkungen bei der Verwendung der GIR durch den Partnerstaat festgestellt wurde. Heisst die Beschwerdeinstanz eine dagegen erhobene Beschwerde gut, so unterbreitet das EFD den Antrag dem Bundesrat zum Entscheid. Der Bundesrat entscheidet endgültig.
 
-# 9. Kapitel: Strafbestimmungen[^31]
+# 9. Kapitel: Strafbestimmungen[^38]
 
-## 1. Abschnitt:[^32] Übertretungen betreffend die GIR
+## 1. Abschnitt:[^39] Übertretungen betreffend die GIR
 
 ###### Art. 28r Unwahre oder unvollständige Angaben in der GIR
 
 <sup>1</sup> Wer in der GIR vorsätzlich unwahre oder unvollständige Angaben macht, welche die gewünschten Informationen wesentlich verfälschen und ein falsches Bild der tatsächlichen Verhältnisse wiedergeben, wird mit Busse bis zu 100 000 Franken bestraft.
 
-<sup>2</sup> Fällt eine Busse von höchstens 25 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^33] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die angedrohte Strafe unverhältnismässig wären, so kann von einer Verfolgung dieser Personen abgesehen und an ihrer Stelle die Geschäftseinheit zur Bezahlung der Busse verurteilt werden (Art. 7 VStrR).
+<sup>2</sup> Fällt eine Busse von höchstens 25 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^40] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die angedrohte Strafe unverhältnismässig wären, so kann von einer Verfolgung dieser Personen abgesehen und an ihrer Stelle die Geschäftseinheit zur Bezahlung der Busse verurteilt werden (Art. 7 VStrR).
 
 ###### Art. 28s Widerhandlungen gegen amtliche Verfügungen
 
@@ -543,11 +556,11 @@ Wer im Rahmen einer Überprüfung nach Artikel 28*o* einer amtlichen Verfügung,
 
 ###### Art. 28t Zuständigkeit und Verfahren
 
-<sup>1</sup> Für die Verfolgung und Beurteilung von Widerhandlungen gegen die Artikel 28*r* und 28*s* ist das VStrR[^34] anwendbar.
+<sup>1</sup> Für die Verfolgung und Beurteilung von Widerhandlungen gegen die Artikel 28*r* und 28*s* ist das VStrR[^41] anwendbar.
 
 <sup>2</sup> Verfolgende und urteilende Behörde ist die ESTV.
 
-## 1a. Abschnitt: Übertretungen betreffend die Erhebung der Ergänzungssteuer[^35]
+## 1a. Abschnitt: Übertretungen betreffend die Erhebung der Ergänzungssteuer[^42]
 
 ###### Art. 29 Verletzung von Verfahrenspflichten
 
@@ -573,7 +586,7 @@ Die ergänzungssteuerpflichtige Geschäftseinheit wird mit Busse bestraft, wenn 
 
 <sup>3</sup> Die Bestrafung der handelnden Organe oder Vertreterinnen und Vertreter nach Artikel 31 bleibt vorbehalten.
 
-<sup>4</sup> Für die Selbstanzeige gilt Artikel 181*a* DBG[^36] sinngemäss.
+<sup>4</sup> Für die Selbstanzeige gilt Artikel 181*a* DBG[^43] sinngemäss.
 
 <sup>5</sup> Die ergänzungssteuerpflichtige Geschäftseinheit wird mit Busse bestraft, wenn sie versucht, eine Ergänzungssteuer zu hinterziehen. Die Busse beträgt zwei Drittel der Busse, die bei vorsätzlicher und vollendeter Ergänzungssteuerhinterziehung festzusetzen wäre.
 
@@ -583,23 +596,23 @@ Die ergänzungssteuerpflichtige Geschäftseinheit wird mit Busse bestraft, wenn 
 
 <sup>2</sup> Die Busse beträgt bis zu 10 000 Franken, in schweren Fällen oder im Wiederholungsfall bis zu 50 000 Franken.
 
-<sup>3</sup> Für die Selbstanzeige gelten die Artikel 177 Absatz 3 und 181*a* DBG[^37] sinngemäss.
+<sup>3</sup> Für die Selbstanzeige gelten die Artikel 177 Absatz 3 und 181*a* DBG[^44] sinngemäss.
 
 <sup>4</sup> Werden im Geschäftsbereich einer juristischen Person Teilnahmehandlungen (Anstiftung, Gehilfenschaft, Mitwirkung) an Ergänzungssteuerhinterziehungen der ergänzungssteuerpflichtigen Geschäftseinheit begangen, so sind die Absätze 1–3 auf die juristische Person anwendbar.
 
-###### Art. 32[^38] Zuständigkeit und Verfahren
+###### Art. 32[^45] Zuständigkeit und Verfahren
 
-<sup>1</sup> Soweit das kantonale Recht keine andere Behörde bestimmt, ist die Behörde, welcher die Verfolgung gemäss Artikel 182 Absatz 4 DBG[^39] obliegt, auch für die Verfolgung und Beurteilung von Übertretungen betreffend die Ergänzungssteuer zuständig.
+<sup>1</sup> Soweit das kantonale Recht keine andere Behörde bestimmt, ist die Behörde, welcher die Verfolgung gemäss Artikel 182 Absatz 4 DBG[^46] obliegt, auch für die Verfolgung und Beurteilung von Übertretungen betreffend die Ergänzungssteuer zuständig.
 
 <sup>2</sup> Das Verfahren richtet sich sinngemäss nach den Artikeln 182 Absätze 1, 3 und 4 sowie 183 DBG.
 
 <sup>3</sup> Gegen den Einspracheentscheid der kantonalen Behörde kann gemäss Artikel 25 beim Bundesverwaltungsgericht Beschwerde erhoben werden.
 
-###### Art. 32a[^40] Verjährung und Bezug
+###### Art. 32a[^47] Verjährung und Bezug
 
-Für die Verjährung der Strafverfolgung sowie den Bezug und die Verjährung der Bussen und Kosten gelten die Artikel 184 und 185 DBG[^41] sinngemäss.
+Für die Verjährung der Strafverfolgung sowie den Bezug und die Verjährung der Bussen und Kosten gelten die Artikel 184 und 185 DBG[^48] sinngemäss.
 
-## 2. Abschnitt: Vergehen[^42]
+## 2. Abschnitt: Vergehen[^49]
 
 ###### Art. 33 Ergänzungssteuerbetrug
 
@@ -607,11 +620,11 @@ Für die Verjährung der Strafverfolgung sowie den Bezug und die Verjährung der
 
 <sup>2</sup> Die Bestrafung wegen Ergänzungssteuerhinterziehung bleibt vorbehalten.
 
-<sup>3</sup> Für die Selbstanzeige gilt Artikel 186 Absatz 3 DBG[^43] sinngemäss.
+<sup>3</sup> Für die Selbstanzeige gilt Artikel 186 Absatz 3 DBG[^50] sinngemäss.
 
 ###### Art. 34 Verfahren
 
-Das Verfahren richtet sich sinngemäss nach Artikel 188 DBG[^44].
+Das Verfahren richtet sich sinngemäss nach Artikel 188 DBG[^51].
 
 ###### Art. 35 Verjährung der Strafverfolgung
 
@@ -623,7 +636,7 @@ Das Verfahren richtet sich sinngemäss nach Artikel 188 DBG[^44].
 
 ###### Art. 36
 
-Die Artikel 190–195 DBG[^45] über die besonderen Untersuchungsmassnahmen der ESTV bei Verdacht auf schwere Steuerwiderhandlungen gelten sinngemäss.
+Die Artikel 190–195 DBG[^52] über die besonderen Untersuchungsmassnahmen der ESTV bei Verdacht auf schwere Steuerwiderhandlungen gelten sinngemäss.
 
 # 10. Kapitel: Abrechnung zwischen Bund und Kantonen sowie unter den Kantonen
 
@@ -653,73 +666,80 @@ Die veranlagenden Kantone können pro Veranlagungsverfügung eine Entschädigung
 
 <sup>1</sup> Diese Verordnung findet unter Vorbehalt von Absatz 2 Anwendung auf Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften, die ab dem Tag ihres Inkrafttretens beginnen.
 
-<sup>2</sup> Die Bestimmungen über die internationale Ergänzungssteuer finden, mit Ausnahme von Artikel 10 Absatz 3, Anwendung auf Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften, die ab dem 1. Januar 2025 beginnen. Artikel 10 Absatz 3 findet zu einem späteren Zeitpunkt Anwendung.[^46]
+<sup>2</sup> Die Bestimmungen über die internationale Ergänzungssteuer finden, mit Ausnahme von Artikel 10 Absatz 3, Anwendung auf Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften, die ab dem 1. Januar 2025 beginnen. Artikel 10 Absatz 3 findet zu einem späteren Zeitpunkt Anwendung.[^53]
 
-<sup>3</sup> Die Verwaltungssanktion bei Säumnis nach Artikel 28*e* sowie die Strafbarkeit bei fahrlässiger Verletzung von Verfahrenspflichten oder fahrlässiger Steuerhinterziehung nach den Artikeln 29 und 30 entfallen für alle Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften, die bis am 31. Dezember 2026 beginnen und bis am 30. Juni 2028 enden.[^47]
+<sup>3</sup> Die Verwaltungssanktion bei Säumnis nach Artikel 28*e* sowie die Strafbarkeit bei fahrlässiger Verletzung von Verfahrenspflichten oder fahrlässiger Steuerhinterziehung nach den Artikeln 29 und 30 entfallen für alle Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften, die bis am 31. Dezember 2026 beginnen und bis am 30. Juni 2028 enden.[^54]
 
-###### Art. 40a[^48] Übergangsbestimmungen zur Änderung vom 26. November 2025
+###### Art. 40a[^55] Übergangsbestimmungen zur Änderung vom 26. November 2025
 
 <sup>1</sup> Die Artikel 5 Absätze 1, 1<sup>bis</sup> und 3 sowie 13 Absatz 2 der Änderung vom 26. November 2025 finden keine Anwendung auf Veranlagungsverfahren, zu denen zum Zeitpunkt des Inkrafttretens dieser Änderung bereits eine Veranlagungsverfügung erlassen wurde.
 
 <sup>2</sup> Die Bestimmungen über die GIR finden Anwendung auf Geschäftsjahre nach Artikel 10.1 der GloBE-Mustervorschriften, die ab dem 1. Januar 2024 beginnen.
 
-<sup>3</sup> Die Bestimmungen betreffend den automatischen Austausch der GIR zwischen der Schweiz und ihren Partnerstaaten treten erst in Kraft, wenn die GloBE-Vereinbarung[^49] in Kraft getreten ist.
+<sup>3</sup> Die Bestimmungen betreffend den automatischen Austausch der GIR zwischen der Schweiz und ihren Partnerstaaten treten erst in Kraft, wenn die GloBE-Vereinbarung[^56] in Kraft getreten ist.
 
 ###### Art. 41 Änderung eines anderen Erlasses
 
-…[^50]
+…[^57]
 
 ###### Art. 42 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 
 [^1]: SR 101
-[^2]: Die GloBE-Mustervorschriften können kostenlos abgerufen werden unter: www.oecd.org/en/topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html .
-[^3]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^4]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^5]: Die Kommentare können kostenlos abgerufen werden unter: www.oecd.org/en/topics/ sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html .
-[^6]: SR 0.653.3
-[^7]: SR 642.11
-[^8]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^9]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^10]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^11]: SR 642.11
-[^12]: SR 642.11
-[^13]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^14]: Die Empfehlungen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei: Verlag SKV, Reitergasse 9, Postfach, 8021 Zürich ( www.verlagskv.ch ).
+[^2]: Fassung gemäss Ziff. I der V vom 21. Okt. 2026, in Kraft seit 15. Nov. 2026 (AS 2026 578).
+[^3]: Die GloBE-Mustervorschriften können kostenlos abgerufen werden unter: www.oecd.org/en/topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html .
+[^4]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^5]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^6]: Die Kommentare können kostenlos abgerufen werden unter: www.oecd.org/en/topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html .
+[^7]: Fassung gemäss Ziff. I der V vom 21. Okt. 2026, in Kraft seit 15. Nov. 2026 (AS 2026 578).
+[^8]: Die administrative Leitlinie kann kostenlos abgerufen werden unter: www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-minimum-tax/administrative-guidance-article-9-1-globe-rules-pillar-two-january-2025.pdf .
+[^9]: Eingefügt durch Ziff. I der V vom 21. Okt. 2026, in Kraft seit 15. Nov. 2026 (AS 2026 578).
+[^10]: Beide Dokumente können kostenlos abgerufen werden unter: www.oecd.org/en/topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html#administrative-guidance .
+[^11]: Eingefügt durch Ziff. I der V vom 21. Okt. 2026, in Kraft seit 15. Nov. 2026 (AS 2026 578).
+[^12]: SR 0.653.3
+[^13]: SR 642.11
+[^14]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
 [^15]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^16]: SR 642.11
-[^17]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^16]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^17]: SR 642.11
 [^18]: SR 642.11
-[^19]: SR 642.11
-[^20]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^19]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^20]: Die Empfehlungen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei: Verlag SKV, Reitergasse 9, Postfach, 8021 Zürich ( www.verlagskv.ch ).
 [^21]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^22]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^23]: SR 642.11
-[^24]: SR 173.32
-[^25]: SR 173.110
-[^26]: SR 642.11
-[^27]: SR 642.11
-[^28]: SR 642.11
-[^29]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^30]: SR 0.653.3
-[^31]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^32]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^33]: SR 313.0
-[^34]: SR 313.0
+[^22]: SR 642.11
+[^23]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^24]: SR 642.11
+[^25]: SR 642.11
+[^26]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^27]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^28]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^29]: SR 642.11
+[^30]: SR 173.32
+[^31]: SR 173.110
+[^32]: SR 642.11
+[^33]: SR 642.11
+[^34]: SR 642.11
 [^35]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^36]: SR 642.11
-[^37]: SR 642.11
+[^36]: Fassung gemäss Ziff. I der V vom 21. Okt. 2026, in Kraft seit 15. Nov. 2026 (AS 2026 578).
+[^37]: SR 0.653.3
 [^38]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^39]: SR 642.11
-[^40]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^41]: SR 642.11
-[^42]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^39]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^40]: SR 313.0
+[^41]: SR 313.0
+[^42]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
 [^43]: SR 642.11
 [^44]: SR 642.11
-[^45]: SR 642.11
-[^46]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 692).
-[^47]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^48]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
-[^49]: SR 0.653.3
-[^50]: Die Änderung kann unter AS 2023 841 konsultiert werden.
+[^45]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^46]: SR 642.11
+[^47]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^48]: SR 642.11
+[^49]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^50]: SR 642.11
+[^51]: SR 642.11
+[^52]: SR 642.11
+[^53]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 692).
+[^54]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^55]: Eingefügt durch Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 792).
+[^56]: SR 0.653.3
+[^57]: Die Änderung kann unter AS 2023 841 konsultiert werden.
