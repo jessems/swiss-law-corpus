@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/841"
 title: "Ordonnance du 22 décembre 2023 sur l’imposition minimale des grands groupes d’entreprises (Ordonnance sur l’imposition minimale, OIMin)"
 short: "OIMin"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/841/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-841-20260101-fr-xml.xml"
+version: "2026-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/841/20261115/fr/xml/fedlex-data-admin-ch-eli-cc-2023-841-20261115-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur l’imposition minimale des grands groupes d’entreprises
 
 (Ordonnance sur l’imposition minimale, OIMin)
 
-du 22 décembre 2023 (État le 1<sup>er</sup> janvier 2026)
+du 22 décembre 2023 (État le 15 novembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -38,10 +38,10 @@ La présente ordonnance régit l’imposition minimale des grands groupes d’en
 
 Elle régit notamment:
 
-- a. la mise en œuvre des règles types visant à lutter à l’échelle mondiale contre l’érosion de la base d’imposition et le transfert de bénéfice (règles types GloBE; *Global Anti-Base Erosion Model Rules [Pillar Two]*)[^2], approuvées le 14 décembre 2021 par le Cadre inclusif sur le BEPS (*Base Erosion and Profit Shifting*) de l’Organisation de coopération et de développement économiques (OCDE) et du G20;
-- b. l’échange automatique des déclarations visant à faciliter la mise en œuvre des règles types GloBE (déclarations d’information GloBE; *GloBE Information Returns*, GIR) entre la Suisse et ses États partenaires.[^3]
+- a.[^2] la mise en œuvre des règles types du 14 décembre 2021[^3] visant à lutter à l’échelle mondiale contre l’érosion de la base d’imposition et le transfert de bénéfice (règles types GloBE; *Global Anti-Base Erosion Model Rules [Pillar Two]*) du Cadre inclusif sur le BEPS (*Base Erosion and Profit Shifting*) de l’Organisation de coopération et de développement économiques (OCDE) et du G20 (Cadre inclusif);
+- b. l’échange automatique des déclarations visant à faciliter la mise en œuvre des règles types GloBE (déclarations d’information GloBE; *GloBE Information Returns*, GIR) entre la Suisse et ses États partenaires.[^4]
 
-###### Art. 2[^4] Droit applicable
+###### Art. 2[^5] Droit applicable
 
 <sup>1</sup> Les règles types GloBE sont applicables directement à l’impôt complémentaire international et, par analogie, à l’impôt complémentaire suisse, sous réserve de l’al. 2.
 
@@ -52,7 +52,20 @@ Ne sont pas applicables:
 - a. l’art. 9.3.5 des règles types GloBE;
 - b. pour l’impôt complémentaire suisse, l’art. 6.4 des règles types GloBE.
 
-<sup>3</sup> L’interprétation des règles types GloBE se fonde en particulier sur les commentaires y afférents[^5] et sur les réglementations pertinentes adoptées par le Cadre inclusif sur le BEPS de l’OCDE et du G20.
+<sup>3</sup> L’interprétation des règles types GloBE se fonde en particulier sur les commentaires y afférents[^6] et sur les réglementations pertinentes du Cadre inclusif.[^7]
+
+<sup>3bis</sup> Pour les années fiscales au sens de l’art. 10.1 des règles types GloBE qui ont commencé avant le 1<sup>er</sup> janvier 2025, le commentaire dans sa version du 9 mai 2025 s’applique, exception faite des modifications apportées par l’instruction administrative du Cadre inclusif du 13 janvier 2025 relative à l’art. 9.1 des règles types GloBE[^8].[^9]
+
+<sup>3ter</sup>
+
+Les dispositions suivantes s’appliquent pendant la période transitoire prévue à l’art. 9.1.2, ch. 8.8, let. a, du commentaire dans sa version du 9 mai 2025:
+
+- a. pour les années fiscales au sens de l’art. 10.1 des règles types GloBE qui commencent le 1<sup>er</sup> janvier 2025 ou plus tard, la charge d’impôt différé figurant dans le compte de résultats qui découle de l’annulation totale ou partielle d’un impôt différé actif et porté au bilan visé à l’art. 9.1.2, ch. 8.5, du commentaire dans sa version du 9 mai 2025 peut être prise en compte pendant le reste de la période transitoire;
+- b. le montant pris en compte ne peut dépasser le montant fixé à l’art. 9.1.2, ch. 8.9 à 8.12, du commentaire dans sa version du 9 mai 2025; il comprend également la charge d’impôt différé figurant dans le compte de résultats qui découle de l’annulation totale ou partielle d’un impôt différé actif porté au bilan des années fiscales au sens de l’art. 10.1 des règles types GloBE qui ont commencé le 1<sup>er</sup> janvier 2024 ou plus tard;
+- c.
+  à l’issue de la période transitoire, la charge d’impôt différé figurant dans le compte de résultats qui découle de l’annulation totale ou partielle d’un impôt différé actif et porté au bilan visé à l’art. 9.1.2, ch. 8.5, du commentaire dans sa version du 9 mai 2025, en particulier, n’est plus prise en compte dans les calculs suivants:
+  - 1. calcul des impôts déterminants selon le chap. 4 des règles types GloBE,
+  - 2. calcul des impôts déterminants simplifiés dans le cadre du régime de protection transitoire sur la base de la déclaration pays par pays selon le document *Safe Harbours and Penalty Relief: Global Anti-Base Erosion Rules (Pillar Two)*, du Cadre inclusif du 15 décembre 2022, complété par l’instruction administrative du Cadre inclusif du 15 décembre 2023[^10].[^11]
 
 <sup>4</sup> Dans le cadre de l’application des règles types GloBE, la Suisse est réputée juridiction de mise en œuvre (*implementing jurisdiction*) au sens des règles types GloBE.
 
@@ -60,7 +73,7 @@ Ne sont pas applicables:
 
 L’échange automatique des GIR entre la Suisse et un État partenaire s’effectue conformément à:
 
-- a. l’Accord multilatéral du 28 août 2025 entre autorités compétentes portant sur l’échange de la Déclaration d’information Global Anti-Base Erosion (accord GloBE)[^6];
+- a. l’Accord multilatéral du 28 août 2025 entre autorités compétentes portant sur l’échange de la Déclaration d’information Global Anti-Base Erosion (accord GloBE)[^12];
 - b. d’autres traités internationaux qui prévoient un échange automatique des déclarations pays par pays.
 
 <sup>6</sup> Les dispositions dérogatoires du traité applicable en l’espèce sont réservées.
@@ -69,41 +82,41 @@ L’échange automatique des GIR entre la Suisse et un État partenaire s’effe
 
 <sup>1</sup> Par entités constitutives, on entend les *constituent entities* visées à l’art. 1.3 des règles types GloBE.
 
-<sup>2</sup> Les art. 105, al. 3, et 106 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct (LIFD)[^7] concernant la compétence territoriale s’appliquent par analogie au rattachement fiscal des entités constitutives à un canton. En dérogation aux art. 105, al. 3, et 106 LIFD, les rapports en place au début de l’année fiscale au sens de l’art. 10.1 des règles types GloBE sont déterminants. Pour les entités constitutives créées après le début de l*’*année fiscale, les rapports en place au moment de la création de l*’*entité sont déterminants.[^8]
+<sup>2</sup> Les art. 105, al. 3, et 106 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct (LIFD)[^13] concernant la compétence territoriale s’appliquent par analogie au rattachement fiscal des entités constitutives à un canton. En dérogation aux art. 105, al. 3, et 106 LIFD, les rapports en place au début de l’année fiscale au sens de l’art. 10.1 des règles types GloBE sont déterminants. Pour les entités constitutives créées après le début de l*’*année fiscale, les rapports en place au moment de la création de l*’*entité sont déterminants.[^14]
 
 ###### Art. 4 Impôt complémentaire suisse dans le cadre des coentreprises et des entités constitutives à détention minoritaire
 
 Sont considérées comme des groupes d’entreprises distincts aux fins de l’impôt complémentaire suisse:
 
-- a.[^9] une coentreprise (*joint venture*) au sens de l’art. 10.1 des règles types GloBE avec ses entités constitutives, dès lors qu’au moins un détenteur de participations dans la coentreprise entre dans le champ d’application des règles types GloBE;
+- a.[^15] une coentreprise (*joint venture*) au sens de l’art. 10.1 des règles types GloBE avec ses entités constitutives, dès lors qu’au moins un détenteur de participations dans la coentreprise entre dans le champ d’application des règles types GloBE;
 - b. une entité constitutive à détention minoritaire au sens de l’art. 10.1 des règles types GloBE avec ses entités constitutives, dès lors que le détenteur de participations dans l’entité constitutive à détention minoritaire entre dans le champ d’application des règles types GloBE.
 
 # Chapitre 2 Entités constitutives assujetties à l’impôt complémentaire
 
 ###### Art. 5
 
-<sup>1</sup> L’assujettissement à l’impôt complémentaire international en vertu de la règle d’inclusion du revenu (*Income Inclusion Rule*, IIR) est déterminé d’après les art. 2.1 à 2.3 des règles types GloBE. En dérogation à l’art. 2.1 des règles types GloBE, l’entité constitutive est assujettie indépendamment de la question de savoir si, dans l’année fiscale, elle a détenu ou non dans d’autres juridictions fiscales des participations dans une entité constitutive faiblement imposée.[^10]
+<sup>1</sup> L’assujettissement à l’impôt complémentaire international en vertu de la règle d’inclusion du revenu (*Income Inclusion Rule*, IIR) est déterminé d’après les art. 2.1 à 2.3 des règles types GloBE. En dérogation à l’art. 2.1 des règles types GloBE, l’entité constitutive est assujettie indépendamment de la question de savoir si, dans l’année fiscale, elle a détenu ou non dans d’autres juridictions fiscales des participations dans une entité constitutive faiblement imposée.[^16]
 
-<sup>1bis</sup> L’entité constitutive rattachée fiscalement à la Suisse qui est assujettie à l’impôt complémentaire international en vertu de l’IIR est également assujettie à l’impôt complémentaire suisse et à l’impôt complémentaire international en application de la règle relative aux bénéfices insuffisamment imposés (UTPR).[^11]
+<sup>1bis</sup> L’entité constitutive rattachée fiscalement à la Suisse qui est assujettie à l’impôt complémentaire international en vertu de l’IIR est également assujettie à l’impôt complémentaire suisse et à l’impôt complémentaire international en application de la règle relative aux bénéfices insuffisamment imposés (UTPR).[^17]
 
-<sup>2</sup> Si aucune entité constitutive n’est assujettie à l’impôt complémentaire international en vertu de l’IIR en Suisse, l’entité constitutive présentant le bilan moyen le plus élevé au vu des trois derniers comptes annuels en application de l’art. 125, al. 2, let. a, LIFD[^12], en ne tenant pas compte de ses participations, est assujettie à l’impôt complémentaire suisse et à l’impôt complémentaire international en application de l’UTPR. Cette entité constitutive reste assujettie à l’impôt complémentaire pendant trois années fiscales au sens de l’art. 10.1 des règles types GloBE.[^13]
+<sup>2</sup> Si aucune entité constitutive n’est assujettie à l’impôt complémentaire international en vertu de l’IIR en Suisse, l’entité constitutive présentant le bilan moyen le plus élevé au vu des trois derniers comptes annuels en application de l’art. 125, al. 2, let. a, LIFD[^18], en ne tenant pas compte de ses participations, est assujettie à l’impôt complémentaire suisse et à l’impôt complémentaire international en application de l’UTPR. Cette entité constitutive reste assujettie à l’impôt complémentaire pendant trois années fiscales au sens de l’art. 10.1 des règles types GloBE.[^19]
 
-<sup>3</sup> Si plusieurs entités constitutives sont assujetties à l’impôt complémentaire international en vertu de l’IIR en Suisse, l’entité constitutive qui n’est pas une société mère partiellement détenue et qui présente le bilan moyen le plus élevé au vu des trois derniers comptes annuels en application de l’art. 125, al. 2, let. a, LIFD[^14], en ne tenant pas compte de ses participations, est assujettie à l’impôt complémentaire suisse et à l’impôt complémentaire international en application de l’UTPR. Cette entité constitutive reste assujettie à l’impôt complémentaire pendant trois années fiscales au sens de l’art. 10.1 des règles types GloBE.[^15]
+<sup>3</sup> Si plusieurs entités constitutives sont assujetties à l’impôt complémentaire international en vertu de l’IIR en Suisse, à l’exclusion d’une entité mère partiellement détenue, celle qui, parmi ces entités constitutives, présente le bilan moyen le plus élevé au vu des trois derniers comptes annuels en application de l’art. 125, al. 2, let. a, LIFD[^20], en ne tenant pas compte de ses participations, est assujettie à l’impôt complémentaire suisse et à l’impôt complémentaire international en application de l’UTPR. Cette entité constitutive reste assujettie à l’impôt complémentaire pendant trois années fiscales au sens de l’art. 10.1 des règles types GloBE.[^21]
 
-<sup>4</sup> Dans le cas d’une coentreprise ou d’une entité constitutive à détention minoritaire au sens de l’art. 4, c’est son entité constitutive la plus élevée rattachée fiscalement à la Suisse qui est assujettie à l’impôt complémentaire suisse. Si aucune entité constitutive rattachée fiscalement à la Suisse ne peut être considérée comme la plus élevée, l’assujettissement à l’impôt complémentaire est régi par l’al. 2.[^16]
+<sup>4</sup> Dans le cas d’une coentreprise ou d’une entité constitutive à détention minoritaire au sens de l’art. 4, c’est son entité constitutive la plus élevée rattachée fiscalement à la Suisse qui est assujettie à l’impôt complémentaire suisse. Si aucune entité constitutive rattachée fiscalement à la Suisse ne peut être considérée comme la plus élevée, l’assujettissement à l’impôt complémentaire est régi par l’al. 2.[^22]
 
 <sup>5</sup>
 
 Les autorités suivantes désignent l’entité constitutive d’un groupe d’entreprises assujettie à l’impôt complémentaire en cas de litige portant sur un cas concret:
 
 - a. l’administration cantonale de l’impôt complémentaire quand toutes les entités constitutives du groupe d’entreprises sont rattachées fiscalement au même canton, la décision de l’administration cantonale pouvant faire l’objet d’une réclamation selon les art. 14 et 24 et d’un recours selon l’art. 25;
-- b. l’Administration fédérale des contributions (AFC) dans les autres cas, la décision de l’AFC pouvant faire l’objet d’un recours conformément aux dispositions générales de la procédure fédérale.[^17]
+- b. l’Administration fédérale des contributions (AFC) dans les autres cas, la décision de l’AFC pouvant faire l’objet d’un recours conformément aux dispositions générales de la procédure fédérale.[^23]
 
-<sup>6</sup> La désignation de l’entité constitutive assujettie à l’impôt complémentaire peut être demandée par l’autorité chargée de la taxation de l’impôt complémentaire, par l’administration cantonale de l’impôt complémentaire ou par une entité constitutive concernée du groupe d’entreprises en question. Les entités constitutives du groupe d’entreprises qui sont rattachées fiscalement à la Suisse doivent désigner une représentation commune en Suisse pour cette procédure.[^18]
+<sup>6</sup> La désignation de l’entité constitutive assujettie à l’impôt complémentaire peut être demandée par l’autorité chargée de la taxation de l’impôt complémentaire, par l’administration cantonale de l’impôt complémentaire ou par une entité constitutive concernée du groupe d’entreprises en question. Les entités constitutives du groupe d’entreprises qui sont rattachées fiscalement à la Suisse doivent désigner une représentation commune en Suisse pour cette procédure.[^24]
 
 <sup>7</sup> L’autorité qui a traité un cas qui ne relevait pas de sa compétence territoriale transmet le dossier à l’autorité compétente.
 
-# Chapitre 3 <br>Responsabilité solidaire, charges justifiées par l’usage commercial
+# Chapitre 3 Responsabilité solidaire, charges justifiées par l’usage commercial
 
 ###### Art. 6 Responsabilité solidaire
 
@@ -129,9 +142,9 @@ L’impôt complémentaire ne peut pas être déduit à titre de charges justifi
 
 <sup>1</sup> Les art. 5.1 à 5.6 des règles types GloBE s’appliquent par analogie au calcul de l’impôt complémentaire suisse; les dispositions spéciales en la matière des règles types GloBE s’appliquent également par analogie. Lors du calcul selon l’art. 5.2.3 des règles types GloBE, l’impôt complémentaire suisse n’est pas déduit.
 
-<sup>2</sup> Pour autant que toutes les entités constitutives rattachées fiscalement à la Suisse présentent leurs comptes annuels selon les recommandations de la Fondation pour les recommandations relatives à la présentation des comptes (Swiss GAAP RPC)[^19] et que ces comptes soient contrôlés par un organe de révision externe, l’impôt complémentaire suisse se calcule sur la base de ces comptes annuels.
+<sup>2</sup> Pour autant que toutes les entités constitutives rattachées fiscalement à la Suisse présentent leurs comptes annuels selon les recommandations de la Fondation pour les recommandations relatives à la présentation des comptes (Swiss GAAP RPC)[^25] et que ces comptes soient contrôlés par un organe de révision externe, l’impôt complémentaire suisse se calcule sur la base de ces comptes annuels.
 
-<sup>3</sup> Si toutes les entités constitutives rattachées fiscalement à la Suisse ne remplissent pas les conditions fixées à l’al. 2, ou si l’année fiscale pour laquelle sont établis les comptes annuels visés à l’al. 2 d’une ou de plusieurs entités constitutives rattachées fiscalement à la Suisse diffère de l’année fiscale au sens de l’art. 10.1 des règles types GloBE, l’impôt complémentaire suisse est calculé sur la base du résultat (bénéfice ou perte) enregistré pour l’année fiscale selon les art. 3.1.2 et 3.1.3 des règles types GloBE.[^20]
+<sup>3</sup> Si toutes les entités constitutives rattachées fiscalement à la Suisse ne remplissent pas les conditions fixées à l’al. 2, ou si l’année fiscale pour laquelle sont établis les comptes annuels visés à l’al. 2 d’une ou de plusieurs entités constitutives rattachées fiscalement à la Suisse diffère de l’année fiscale au sens de l’art. 10.1 des règles types GloBE, l’impôt complémentaire suisse est calculé sur la base du résultat (bénéfice ou perte) enregistré pour l’année fiscale selon les art. 3.1.2 et 3.1.3 des règles types GloBE.[^26]
 
 # Chapitre 5 Impôt complémentaire international
 
@@ -147,11 +160,11 @@ L’impôt complémentaire ne peut pas être déduit à titre de charges justifi
 
 L’impôt complémentaire international se calcule selon les art. 5.1 à 5.6 des règles types GloBE; les dispositions spéciales en la matière des règles types GloBE s’appliquent également.
 
-# Chapitre 6 <br>Imputation de l’impôt complémentaire aux entités constitutives
+# Chapitre 6 Imputation de l’impôt complémentaire aux entités constitutives
 
 ###### Art. 12
 
-<sup>1</sup> L’impôt complémentaire suisse d’un groupe d’entreprises est imputé aux différentes entités constitutives en fonction du montant de l’impôt complémentaire qui résulterait d’un calcul fondé sur les états financiers individuels de ces entités constitutives. À cette fin, les impôts déterminants, le bénéfice déterminant ainsi que l’excédent de bénéfice pour chaque entité constitutive sont calculés sur la base de l’état financier individuel établi pour chaque entité constitutive selon les règles types GloBE.[^21]
+<sup>1</sup> L’impôt complémentaire suisse d’un groupe d’entreprises est imputé aux différentes entités constitutives en fonction du montant de l’impôt complémentaire qui résulterait d’un calcul fondé sur les états financiers individuels de ces entités constitutives. À cette fin, les impôts déterminants, le bénéfice déterminant ainsi que l’excédent de bénéfice pour chaque entité constitutive sont calculés sur la base de l’état financier individuel établi pour chaque entité constitutive selon les règles types GloBE.[^27]
 
 <sup>2</sup> Si une imputation en vertu de l’al. 1 ne peut pas se faire, le montant de l’impôt complémentaire suisse calculé selon le bénéfice déterminant de chaque entité constitutive doit leur être imputé.
 
@@ -163,9 +176,9 @@ L’impôt complémentaire international se calcule selon les art. 5.1 à 5.6 de
 
 ###### Art. 13
 
-<sup>1</sup> Le produit brut de l’impôt complémentaire suisse provenant des activités exonérées de l’impôt sur le bénéfice en vertu de l’art. 56 LIFD[^22] exercées par des entités constitutives de la Confédération, des cantons et des communes qui sont soumises à l’imposition minimale en vertu des règles types GloBE revient à la collectivité publique concernée.
+<sup>1</sup> Le produit brut de l’impôt complémentaire suisse provenant des activités exonérées de l’impôt sur le bénéfice en vertu de l’art. 56 LIFD[^28] exercées par des entités constitutives de la Confédération, des cantons et des communes qui sont soumises à l’imposition minimale en vertu des règles types GloBE revient à la collectivité publique concernée.
 
-<sup>2</sup> Au surplus, la part cantonale revient aux cantons en fonction du rattachement fiscal des entités constitutives auxquelles l’impôt complémentaire a été imputé. Si une entité constitutive a des objets fiscaux dans plusieurs cantons, le produit brut revient aux cantons en fonction de l’imputation à ces objets. Si le rattachement fiscal d’une entité constitutive change au cours de l’année fiscale au sens de l’art. 10.1 des règles types GloBE, le produit brut est réparti entre les cantons selon les principes du droit fédéral concernant l’interdiction de la double imposition intercantonale.[^23]
+<sup>2</sup> Au surplus, la part cantonale revient aux cantons en fonction du rattachement fiscal des entités constitutives auxquelles l’impôt complémentaire a été imputé. Si une entité constitutive a des objets fiscaux dans plusieurs cantons, le produit brut revient aux cantons en fonction de l’imputation à ces objets. Si le rattachement fiscal d’une entité constitutive change au cours de l’année fiscale au sens de l’art. 10.1 des règles types GloBE, le produit brut est réparti entre les cantons selon les principes du droit fédéral concernant l’interdiction de la double imposition intercantonale.[^29]
 
 # Chapitre 8 Droit de procédure
 
@@ -173,11 +186,11 @@ L’impôt complémentaire international se calcule selon les art. 5.1 à 5.6 de
 
 ###### Art. 14
 
-Sous réserve des dispositions de la présente ordonnance, les art. 102 à 106, 108 à 135 et 140 à 172 LIFD[^24] relatifs au droit procédural sont applicables par analogie.
+Sous réserve des dispositions de la présente ordonnance, les art. 102 à 106, 108 à 135 et 140 à 172 LIFD[^30] relatifs au droit procédural sont applicables par analogie.
 
 ## Section 2 Autorités cantonales
 
-###### Art. 15[^25] Organisation
+###### Art. 15[^31] Organisation
 
 À moins que le droit cantonal ne désigne une autre autorité:
 
@@ -186,21 +199,21 @@ Sous réserve des dispositions de la présente ordonnance, les art. 102 à 106, 
 
 ###### Art. 16 Compétence territoriale
 
-<sup>1</sup> Les art. 105 à 108 LIFD[^26] concernant la compétence territoriale ne sont pas applicables.
+<sup>1</sup> Les art. 105 à 108 LIFD[^32] concernant la compétence territoriale ne sont pas applicables.
 
 <sup>2</sup> Les autorités cantonales taxent et perçoivent l’impôt complémentaire auprès des entités constitutives assujetties qui sont fiscalement rattachées à leur canton au début de l’année fiscale au sens de l’art. 10.1 des règles types GloBE.
 
-<sup>3</sup> Lorsque, dans un cas concret, le for fiscal ne peut être déterminé avec certitude ou qu’il est litigieux, il revient à l’AFC de trancher. Un recours peut être formé contre la décision de l’AFC conformément aux dispositions générales de la procédure fédérale.[^27]
+<sup>3</sup> Lorsque, dans un cas concret, le for fiscal ne peut être déterminé avec certitude ou qu’il est litigieux, il revient à l’AFC de trancher. Un recours peut être formé contre la décision de l’AFC conformément aux dispositions générales de la procédure fédérale.[^33]
 
-<sup>4</sup> La désignation du for fiscal peut être demandée par l’autorité chargée de la taxation de l’impôt complémentaire, par l’administration cantonale de l’impôt complémentaire ou par l’entité constitutive assujettie. L’entité constitutive assujettie doit désigner un domicile de notification en Suisse pour cette procédure.[^28]
+<sup>4</sup> La désignation du for fiscal peut être demandée par l’autorité chargée de la taxation de l’impôt complémentaire, par l’administration cantonale de l’impôt complémentaire ou par l’entité constitutive assujettie. L’entité constitutive assujettie doit désigner un domicile de notification en Suisse pour cette procédure.[^34]
 
 <sup>5</sup> L’autorité qui a traité un cas qui ne relevait pas de sa compétence territoriale transmet le dossier à l’autorité compétente.
 
-## Section 3 <br>Système d’information en matière d’impôt complémentaire
+## Section 3 Système d’information en matière d’impôt complémentaire
 
 ###### Art. 17 Organisation, contenu
 
-<sup>1</sup> Les cantons exploitent un système d’information commun pour la taxation et la perception de l’impôt complémentaire (système d’information en matière d’impôt complémentaire).[^29]
+<sup>1</sup> Les cantons exploitent un système d’information commun pour la taxation et la perception de l’impôt complémentaire (système d’information en matière d’impôt complémentaire).[^35]
 
 <sup>2</sup> Les autorités cantonales compétentes peuvent y traiter les données personnelles sensibles suivantes, dans la mesure où ces données sont nécessaires à l’accomplissement de leurs tâches conformément à la présente ordonnance: données relatives à des poursuites ou à des sanctions administratives ou pénales.
 
@@ -208,7 +221,7 @@ Sous réserve des dispositions de la présente ordonnance, les art. 102 à 106, 
 
 <sup>4</sup>
 
-Le système d’information sert notamment pour les tâches suivantes:[^30]
+Le système d’information sert notamment pour les tâches suivantes:[^36]
 
 - a. tenue d’un registre central des entités constitutives assujetties à l’impôt complémentaire (registre central de l’impôt complémentaire);
 - b. remise électronique et traitement de la déclaration d’impôt complémentaire ainsi que d’autres documents fournis par les entités constitutives assujetties aux autorités chargées de la taxation de l’impôt complémentaire;
@@ -217,7 +230,7 @@ Le système d’information sert notamment pour les tâches suivantes:[^30]
 
 <sup>5</sup>
 
-Il contient notamment les données suivantes:[^31]
+Il contient notamment les données suivantes:[^37]
 
 - a. les déclarations relatives à l’impôt complémentaire avec les annexes;
 - b. les décisions de taxation et autres décisions prises par les autorités chargées de la taxation de l’impôt complémentaire;
@@ -237,7 +250,7 @@ Le registre central de l’impôt complémentaire contient notamment les donnée
 
 ###### Art. 18 Droit de traiter les données
 
-<sup>1</sup> Pour accomplir les tâches qui leur incombent en vertu de la présente ordonnance, l’autorité chargée de la taxation de l’impôt complémentaire et l’administration cantonale de l’impôt complémentaire peuvent traiter leurs données dans le système d’information en matière d’impôt complémentaire.[^32]
+<sup>1</sup> Pour accomplir les tâches qui leur incombent en vertu de la présente ordonnance, l’autorité chargée de la taxation de l’impôt complémentaire et l’administration cantonale de l’impôt complémentaire peuvent traiter leurs données dans le système d’information en matière d’impôt complémentaire.[^38]
 
 <sup>2</sup>
 
@@ -256,7 +269,7 @@ Les administrations fiscales cantonales peuvent consulter:
 
 ###### Art. 19 Obligations des entités constitutives assujetties
 
-<sup>1</sup> L’entité constitutive assujettie à l’impôt complémentaire doit s’inscrire spontanément dans le système d’information en matière d’impôt complémentaire avant la fin des délais prévus à l’art. 20.[^33]
+<sup>1</sup> L’entité constitutive assujettie à l’impôt complémentaire doit s’inscrire spontanément dans le système d’information en matière d’impôt complémentaire avant la fin des délais prévus à l’art. 20.[^39]
 
 <sup>2</sup> Elle doit transmettre les données visées à l’art. 17, al. 5, let. a et d, et 6, par voie électronique.
 
@@ -290,9 +303,9 @@ La réclamation déposée par l’entité constitutive assujettie à l’impôt 
 
 ###### Art. 25 Recours
 
-<sup>1</sup> Les art. 140 à 146 LIFD[^34] concernant les recours devant la commission cantonale de recours en matière d’impôt, devant une autre instance de recours cantonale ou devant le Tribunal fédéral ne sont pas applicables.
+<sup>1</sup> Les art. 140 à 146 LIFD[^40] concernant les recours devant la commission cantonale de recours en matière d’impôt, devant une autre instance de recours cantonale ou devant le Tribunal fédéral ne sont pas applicables.
 
-<sup>2</sup> Conformément à la loi du 17 juin 2005 sur le Tribunal administratif fédéral (LTAF)[^35], l’entité constitutive assujettie à l’impôt complémentaire peut former un recours devant le Tribunal administratif fédéral contre la décision sur réclamation de l’autorité chargée de la taxation de l’impôt complémentaire.
+<sup>2</sup> Conformément à la loi du 17 juin 2005 sur le Tribunal administratif fédéral (LTAF)[^41], l’entité constitutive assujettie à l’impôt complémentaire peut former un recours devant le Tribunal administratif fédéral contre la décision sur réclamation de l’autorité chargée de la taxation de l’impôt complémentaire.
 
 <sup>3</sup> Conformément à la LTAF, l’administration cantonale de l’impôt complémentaire dans le canton de la taxation et l’AFC peuvent former un recours devant le Tribunal administratif fédéral contre toute décision de taxation et toute décision sur réclamation de l’autorité chargée de la taxation de l’impôt complémentaire.
 
@@ -305,33 +318,33 @@ Le délai pour le dépôt du recours énoncé à l’al. 3 est:
 
 <sup>5</sup> La révision des arrêts du Tribunal administratif fédéral est régie par la LTAF.
 
-<sup>6</sup> Les jugements rendus par le Tribunal administratif fédéral peuvent faire l’objet d’un recours devant le Tribunal fédéral, conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^36]. L’administration cantonale de l’impôt complémentaire et l’AFC ont également qualité pour recourir dans les causes de droit public.
+<sup>6</sup> Les jugements rendus par le Tribunal administratif fédéral peuvent faire l’objet d’un recours devant le Tribunal fédéral, conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^42]. L’administration cantonale de l’impôt complémentaire et l’AFC ont également qualité pour recourir dans les causes de droit public.
 
 ## Section 6 Inventaire
 
 ###### Art. 26
 
-Les art. 154 à 159 LIFD[^37] concernant l’inventaire ne sont pas applicables.
+Les art. 154 à 159 LIFD[^43] concernant l’inventaire ne sont pas applicables.
 
 ## Section 7 Échéance et remise de l’impôt
 
 ###### Art. 27 Échéance de l’impôt
 
-<sup>1</sup> L’art. 161, al. 1 et 2, LIFD[^38] concernant l’échéance de l’impôt n’est pas applicable.
+<sup>1</sup> L’art. 161, al. 1 et 2, LIFD[^44] concernant l’échéance de l’impôt n’est pas applicable.
 
 <sup>2</sup> L’impôt complémentaire échoit en même temps que l’expiration des délais prévus par l’art. 20, al. 1, concernant la déclaration de l’impôt complémentaire.
 
 ###### Art. 28 Remise de l’impôt
 
-Les art. 167 à 167*g* LIFD[^39] concernant la remise de l’impôt ne sont pas applicables.
+Les art. 167 à 167*g* LIFD[^45] concernant la remise de l’impôt ne sont pas applicables.
 
-# Chapitre 8a[^40] GIR
+# Chapitre 8a[^46] GIR
 
 ## Section 1 Dispositions générales
 
-###### Art. 28a Contenu et forme
+###### Art. 28a[^47] Contenu et forme
 
-Le contenu et la forme des GIR sont régis par les art. 8.1.4 à 8.1.5 des règles types GloBE et par les réglementations pertinentes adoptées par le Cadre inclusif sur le BEPS de l’OCDE et du G20.
+Le contenu et la forme des GIR sont régis par les art. 8.1.4 à 8.1.5 des règles types GloBE et par les réglementations pertinentes adoptées par le Cadre inclusif.
 
 ###### Art. 28b Langue
 
@@ -373,7 +386,7 @@ Si l’entité constitutive assujettie à l’impôt complémentaire ou l’enti
 
 ###### Art. 28f Transmission et utilisation des GIR
 
-<sup>1</sup> L’AFC transmet, dans les délais fixés dans l’accord GloBE[^41] et selon les prescriptions de ce dernier, les GIR qu’elle a reçues des entités constitutives aux autorités compétentes des États partenaires auxquels au moins une entité constitutive du même groupe d’entreprises multinational est rattachée fiscalement.
+<sup>1</sup> L’AFC transmet, dans les délais fixés dans l’accord GloBE[^48] et selon les prescriptions de ce dernier, les GIR qu’elle a reçues des entités constitutives aux autorités compétentes des États partenaires auxquels au moins une entité constitutive du même groupe d’entreprises multinational est rattachée fiscalement.
 
 <sup>2</sup> Elle rappelle à ces autorités les restrictions à l’utilisation des GIR et l’obligation de maintenir le secret prévue par les dispositions régissant l’assistance administrative du traité applicable.
 
@@ -527,15 +540,15 @@ L’AFC ne peut agir qu’avec l’autorisation du Conseil fédéral lorsqu’en
 
 <sup>3</sup> Si le DFF considère que la demande est infondée, il rend une décision en constatation sur l’absence de violation par l’État partenaire des dispositions prévues par le traité applicable relatives à la confidentialité des GIR et aux restrictions quant à leur utilisation. Si l’instance de recours admet un recours contre cette décision, le DFF soumet la demande au Conseil fédéral pour décision. Celui-ci statue définitivement.
 
-# Chapitre 9 Dispositions pénales[^42]
+# Chapitre 9 Dispositions pénales[^49]
 
-## Section 1[^43] Contraventions en lien avec les GIR
+## Section 1[^50] Contraventions en lien avec les GIR
 
 ###### Art. 28r Indications inexactes ou incomplètes dans la GIR
 
 <sup>1</sup> Quiconque donne intentionnellement, dans la GIR, des indications inexactes ou incomplètes qui faussent fondamentalement les informations souhaitées et donnent une image fallacieuse de la situation est puni d’une amende de 100 000 francs au plus.
 
-<sup>2</sup> Lorsque l’amende entrant en ligne de compte ne dépasse pas 25 000 francs et que l’enquête rendrait nécessaires à l’égard des personnes punissables selon l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^44] des mesures d’instruction hors de proportion avec la peine encourue, il est loisible de renoncer à poursuivre ces personnes et de condamner l’entité administrative au paiement de l’amende à leur place (art. 7 DPA).
+<sup>2</sup> Lorsque l’amende entrant en ligne de compte ne dépasse pas 25 000 francs et que l’enquête rendrait nécessaires à l’égard des personnes punissables selon l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^51] des mesures d’instruction hors de proportion avec la peine encourue, il est loisible de renoncer à poursuivre ces personnes et de condamner l’entité administrative au paiement de l’amende à leur place (art. 7 DPA).
 
 ###### Art. 28s Insoumission à une décision de l’autorité
 
@@ -543,11 +556,11 @@ Quiconque, dans le cadre d’un contrôle selon l’art. 28*o*, omet intentionne
 
 ###### Art. 28t Compétence et procédure
 
-<sup>1</sup> La poursuite et le jugement des infractions aux art. 28*r* et 28*s* sont régis par la DPA[^45].
+<sup>1</sup> La poursuite et le jugement des infractions aux art. 28*r* et 28*s* sont régis par la DPA[^52].
 
 <sup>2</sup> L’AFC est l’autorité de poursuite et de jugement.
 
-## Section 1a <br>Contraventions en lien avec la perception de l’impôt complémentaire[^46]
+## Section 1a Contraventions en lien avec la perception de l’impôt complémentaire[^53]
 
 ###### Art. 29 Violation des obligations de procédure
 
@@ -573,7 +586,7 @@ L’entité constitutive assujettie à l’impôt complémentaire est punie d’
 
 <sup>3</sup> La poursuite pénale des organes ou des représentants visés à l’art. 31 est réservée.
 
-<sup>4</sup> Pour la dénonciation spontanée, l’art. 181*a* LIFD[^47] est applicable par analogie.
+<sup>4</sup> Pour la dénonciation spontanée, l’art. 181*a* LIFD[^54] est applicable par analogie.
 
 <sup>5</sup> L’entité constitutive assujettie à l’impôt complémentaire est punie d’une amende si elle tente de se soustraire à l’impôt complémentaire. L’amende est fixée aux deux tiers de celle qui serait infligée si la soustraction de l’impôt complémentaire avait été commise intentionnellement et consommée.
 
@@ -583,23 +596,23 @@ L’entité constitutive assujettie à l’impôt complémentaire est punie d’
 
 <sup>2</sup> L’amende est de 10 000 francs au plus; elle est de 50 000 francs au plus dans les cas graves ou en cas de récidive.
 
-<sup>3</sup> En cas de dénonciation spontanée, les art. 177, al. 3, et 181*a* LIFD[^48] sont applicables par analogie.
+<sup>3</sup> En cas de dénonciation spontanée, les art. 177, al. 3, et 181*a* LIFD[^55] sont applicables par analogie.
 
 <sup>4</sup> Les al. 1 à 3 sont applicables à la personne morale qui a incité, prêté son assistance ou participé, dans l’exercice de son activité, à la soustraction de l’impôt complémentaire commise par une entité constitutive assujettie à cet impôt.
 
-###### Art. 32[^49] Compétence et procédure
+###### Art. 32[^56] Compétence et procédure
 
-<sup>1</sup> À moins que le droit cantonal ne désigne une autre autorité, l’autorité chargée de la poursuite conformément à l’art. 182, al. 4, LIFD[^50] est aussi l’autorité chargée de la poursuite et du jugement des contraventions liées à l’impôt complémentaire.
+<sup>1</sup> À moins que le droit cantonal ne désigne une autre autorité, l’autorité chargée de la poursuite conformément à l’art. 182, al. 4, LIFD[^57] est aussi l’autorité chargée de la poursuite et du jugement des contraventions liées à l’impôt complémentaire.
 
 <sup>2</sup> La procédure est régie, par analogie, par les art. 182, al. 1, 3 et 4, et 183 LIFD.
 
 <sup>3</sup> Une décision sur réclamation de l’autorité cantonale peut faire l’objet d’un recours auprès du Tribunal administratif fédéral en vertu de l’art. 25.
 
-###### Art. 32a[^51] Prescription et perception
+###### Art. 32a[^58] Prescription et perception
 
-Concernant la prescription de la poursuite pénale ainsi que la perception et la prescription des amendes et des frais, les art. 184 et 185 LIFD[^52] s’appliquent par analogie.
+Concernant la prescription de la poursuite pénale ainsi que la perception et la prescription des amendes et des frais, les art. 184 et 185 LIFD[^59] s’appliquent par analogie.
 
-## Section 2 Délits[^53]
+## Section 2 Délits[^60]
 
 ###### Art. 33 Usage de faux
 
@@ -607,11 +620,11 @@ Concernant la prescription de la poursuite pénale ainsi que la perception et la
 
 <sup>2</sup> La répression de la soustraction de l’impôt complémentaire est réservée.
 
-<sup>3</sup> Pour la dénonciation spontanée, l’art. 186, al. 3, LIFD[^54] est applicable par analogie.
+<sup>3</sup> Pour la dénonciation spontanée, l’art. 186, al. 3, LIFD[^61] est applicable par analogie.
 
 ###### Art. 34 Procédure
 
-La procédure est régie, par analogie, par l’art. 188 LIFD[^55].
+La procédure est régie, par analogie, par l’art. 188 LIFD[^62].
 
 ###### Art. 35 Prescription de la poursuite pénale
 
@@ -623,9 +636,9 @@ La procédure est régie, par analogie, par l’art. 188 LIFD[^55].
 
 ###### Art. 36
 
-Les art. 190 à 195 LIFD[^56] concernant les mesures spéciales d’enquête de l’AFC en cas de soupçon de graves infractions fiscales sont applicables par analogie.
+Les art. 190 à 195 LIFD[^63] concernant les mesures spéciales d’enquête de l’AFC en cas de soupçon de graves infractions fiscales sont applicables par analogie.
 
-# Chapitre 10 <br>Répartition entre la Confédération et les cantons et répartition entre les cantons
+# Chapitre 10 Répartition entre la Confédération et les cantons et répartition entre les cantons
 
 ###### Art. 37 Part de la Confédération
 
@@ -653,84 +666,91 @@ Les cantons qui procèdent à la taxation peuvent retenir, sur chaque décision 
 
 <sup>1</sup> Sous réserve de l’al. 2, la présente ordonnance s’applique aux années fiscales, au sens de l’art. 10.1 des règles types GloBE, qui commencent le jour de son entrée en vigueur ou plus tard.
 
-<sup>2</sup> À l’exception de l’art. 10, al. 3, les dispositions relatives à l’impôt complémentaire international s’appliquent aux années fiscales, au sens de l’art. 10.1 des règles types GloBE, qui commencent le 1<sup>er</sup> janvier 2025 ou plus tard. L’art. 10, al. 3, s’appliquera à une date ultérieure.[^57]
+<sup>2</sup> À l’exception de l’art. 10, al. 3, les dispositions relatives à l’impôt complémentaire international s’appliquent aux années fiscales, au sens de l’art. 10.1 des règles types GloBE, qui commencent le 1<sup>er</sup> janvier 2025 ou plus tard. L’art. 10, al. 3, s’appliquera à une date ultérieure.[^64]
 
-<sup>3</sup> La sanction administrative en cas de défaut visée à l’art. 28*e* et les sanctions prévues aux art. 29 et 30 en cas de violation par négligence des obligations de procédure et de soustraction d’impôt par négligence ne s’appliquent pas pour toutes les années fiscales au sens de l’art. 10.1 des règles types GloBE qui commencent le 31 décembre 2026 au plus tard et se terminent le 30 juin 2028 au plus tard.[^58]
+<sup>3</sup> La sanction administrative en cas de défaut visée à l’art. 28*e* et les sanctions prévues aux art. 29 et 30 en cas de violation par négligence des obligations de procédure et de soustraction d’impôt par négligence ne s’appliquent pas pour toutes les années fiscales au sens de l’art. 10.1 des règles types GloBE qui commencent le 31 décembre 2026 au plus tard et se terminent le 30 juin 2028 au plus tard.[^65]
 
-###### Art. 40a[^59] Dispositions transitoires relatives à la modification du 26 novembre 2025
+###### Art. 40a[^66] Dispositions transitoires relatives à la modification du 26 novembre 2025
 
 <sup>1</sup> Les art. 5, al. 1, 1<sup>bis</sup> et 3, et 13, al. 2, de la modification du 26 novembre 2025 ne s’appliquent pas aux procédures de taxation pour lesquelles une décision de taxation a déjà été établie au moment de l’entrée en vigueur de ladite modification.
 
 <sup>2</sup> Les dispositions relatives aux GIR s’appliquent aux années fiscales au sens de l’art. 10.1 des règles types GloBE qui commencent à partir du 1<sup>er</sup> janvier 2024.
 
-<sup>3</sup> Les dispositions relatives à l’échange automatique des GIR entre la Suisse et ses États partenaires n’entrent en vigueur que lorsque l’accord GloBE[^60] est entré en vigueur.
+<sup>3</sup> Les dispositions relatives à l’échange automatique des GIR entre la Suisse et ses États partenaires n’entrent en vigueur que lorsque l’accord GloBE[^67] est entré en vigueur.
 
 ###### Art. 41 Modification d’un autre acte
 
-…[^61]
+…[^68]
 
 ###### Art. 42 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2024.
 
 [^1]: RS 101
-[^2]: Les règles types GloBE peuvent être consultées gratuitement sous: www.oecd.org/fr/ topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html .
-[^3]: Introduit par le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^5]: Les commentaires peut être consulté gratuitement sous: www.oecd.org/fr/topics/ sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html .
-[^6]: RS 0.653.3
-[^7]: RS 642.11
-[^8]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^11]: Introduit par le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^12]: RS 642.11
-[^13]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
-[^14]: RS 642.11
-[^15]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
-[^19]: Les recommandations peuvent être consultées gratuitement et obtenues contre paiement auprès de Verlag SKV, Reitergasse 9, Postfach, 8021 Zürich ( www.verlagskv.ch ).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
-[^22]: RS 642.11
-[^23]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^24]: RS 642.11
-[^25]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
-[^26]: RS 642.11
+[^2]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2026, en vigueur depuis le 15 nov. 2026 (RO 2026 578).
+[^3]: Les règles types GloBE peuvent être consultées gratuitement sous: www.oecd.org/fr/topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html .
+[^4]: Introduit par le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
+[^6]: Les commentaires peuvent être consultés gratuitement sous: www.oecd.org/fr/topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html .
+[^7]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2026, en vigueur depuis le 15 nov. 2026 (RO 2026 578).
+[^8]: L’instruction administrative peut être consultée gratuitement sous: www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-minimum-tax/administrative-guidance-article-9-1-globe-rules-pillar-two-january-2025.pdf .
+[^9]: Introduit par le ch. I de l’O du 21 oct. 2026, en vigueur depuis le 15 nov. 2026 (RO 2026 578).
+[^10]: Les deux documents peuvent être consultés gratuitement sous: www.oecd.org/en/topics/sub-issues/global-minimum-tax/global-anti-base-erosion-model-rules-pillar-two.html#administrative-guidance .
+[^11]: Introduit par le ch. I de l’O du 21 oct. 2026, en vigueur depuis le 15 nov. 2026 (RO 2026 578).
+[^12]: RS 0.653.3
+[^13]: RS 642.11
+[^14]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
+[^17]: Introduit par le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
+[^18]: RS 642.11
+[^19]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
+[^20]: RS 642.11
+[^21]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2026, en vigueur depuis le 15 nov. 2026 (RO 2026 578).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
+[^25]: Les recommandations peuvent être consultées gratuitement et obtenues contre paiement auprès de Verlag SKV, Reitergasse 9, Postfach, 8021 Zürich ( www.verlagskv.ch ).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
 [^27]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
+[^28]: RS 642.11
 [^29]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
+[^30]: RS 642.11
 [^31]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^34]: RS 642.11
-[^35]: RS 173.32
-[^36]: RS 173.110
-[^37]: RS 642.11
-[^38]: RS 642.11
-[^39]: RS 642.11
-[^40]: Introduit par le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^41]: RS 0.653.3
-[^42]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^44]: RS 313.0
-[^45]: RS 313.0
+[^32]: RS 642.11
+[^33]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
+[^40]: RS 642.11
+[^41]: RS 173.32
+[^42]: RS 173.110
+[^43]: RS 642.11
+[^44]: RS 642.11
+[^45]: RS 642.11
 [^46]: Introduit par le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^47]: RS 642.11
-[^48]: RS 642.11
+[^47]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2026, en vigueur depuis le 15 nov. 2026 (RO 2026 578).
+[^48]: RS 0.653.3
 [^49]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^50]: RS 642.11
-[^51]: Introduit par le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^52]: RS 642.11
-[^53]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
+[^51]: RS 313.0
+[^52]: RS 313.0
+[^53]: Introduit par le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
 [^54]: RS 642.11
 [^55]: RS 642.11
-[^56]: RS 642.11
-[^57]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^59]: Introduit par le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
-[^60]: RS 0.653.3
-[^61]: La mod. peut être consultée au RO 2023 841.
+[^56]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
+[^57]: RS 642.11
+[^58]: Introduit par le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
+[^59]: RS 642.11
+[^60]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
+[^61]: RS 642.11
+[^62]: RS 642.11
+[^63]: RS 642.11
+[^64]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 692).
+[^65]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
+[^66]: Introduit par le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 792).
+[^67]: RS 0.653.3
+[^68]: La mod. peut être consultée au RO 2023 841.
