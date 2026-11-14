@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.50"
 title: "Verordnung Digitale Transformation"
 lang: "de"
-version: "2026-07-01"
-source: "https://www.lexfind.ch/tolv/263863/de"
+version: "2026-11-15"
+source: "https://www.lexfind.ch/tolv/265156/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34542"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 Digitale Transformation (VoDiT)
-Vom 23. Januar 2024 (Stand 1. Juli 2026)
+Vom 23. Januar 2024 (Stand 15. November 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und das Gesetz über die Organisation des Regierungsrats und
@@ -303,6 +303,16 @@ Inhalt geändert
 
 2026.050
 
+03.11.2026
+
+15.11.2026
+
+Anhang 1
+
+Inhalt geändert
+
+2026.057
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2024.006
@@ -352,14 +362,25 @@ Inhalt geändert
 
 2026.050
 
+Anhang 1
+
+03.11.2026
+
+15.11.2026
+
+Inhalt geändert
+
+2026.057
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2024.006
 
 SGS 140.50 – Anhang 1
-Stand: 01.07.2026
+Stand: 15.11.2026
 
 Anhang 1: Kompetenzteams gemäss § 10 Abs. 4 VoDiT
+(Stand 14. März 2024)
 
 Kompetenzteam
 
@@ -411,7 +432,7 @@ Geoinformation
 1/3
 
 SGS 140.50 – Anhang 1
-Stand: 01.07.2026
+Stand: 15.11.2026
 zur Datenerhebung, -analyse und -visualisierung
 
 Kompetenzteam
@@ -460,15 +481,11 @@ SAP Systeme
 * SAP SuccessFactors
 * SAP Business Technology Platform
 * SAP Business Data Cloud
-* SAP Cloud Connect
-
-Weiterentwicklung der SAP
-Systeme (Mitwirkung bei Projekten und Neueinführungen)
-
 2/3
 
 SGS 140.50 – Anhang 1
-Stand: 01.07.2026
+Stand: 15.11.2026
+* SAP Cloud Connect
 * SAP IdM
 * SAP Process Integration (PI)
 * SAP Solution Manager
@@ -477,5 +494,18 @@ Stand: 01.07.2026
 * SAP Composition Environment
 (CE)
 * SAP Cloud ALM (CALM)
+Kompetenzteam
+Informationsplattformen (KT OIP)
+
+Landeskanzlei
+
+Kantonaler Web-/Internetauftritt inkl. Unterstützende/integrierte Tools/Anwendungen
+wie Chatbots und Webassistenten.
+
+Kantonaler Webauftritt (www.bl.ch)
+
+Kantonales Intranet inkl. IntranetPOL
+
+IntranetBL und IntranetPOL
 
 3/3
