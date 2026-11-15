@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordinanza dell' 8 marzo 2002 sulla protezione del design (Ordinanza sul design, ODes)"
 short: "ODes"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2002-183-20250701-it-xml-1.xml"
+version: "2026-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20261116/it/xml/fedlex-data-admin-ch-eli-cc-2002-183-20261116-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione del design
 
 (Ordinanza sul design, ODes)
 
-dell’8 marzo 2002 (Stato 1° luglio 2025)
+dell’8 marzo 2002 (Stato 16 novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -172,9 +172,9 @@ La tassa di registrazione si compone:
 
 - a. della tassa di base;
 - b. eventualmente della tassa per la pubblicazione;
-- c. e d.[^23] ...
+- c. e d.[^23] …
 
-<sup>3</sup> ...[^24]
+<sup>3</sup> …[^24]
 
 <sup>4</sup> Qualora la registrazione debba essere pubblicata dopo la scadenza del differimento, prima della pubblicazione va pagata la tassa per la pubblicazione.[^25]
 
@@ -226,7 +226,7 @@ Se è stata presentata una domanda di rinnovo, ma la protezione non è rinnovata
 
 <sup>2</sup> I documenti di prova che rendono pubblici segreti di fabbricazione o d’affari oppure contengono altre indicazioni sulle quali il depositante ha un legittimo interesse alla tutela del segreto sono conservati separatamente su domanda. Tale fatto è menzionato nel fascicolo.[^33]
 
-<sup>3</sup> ...[^34]
+<sup>3</sup> …[^34]
 
 ###### Art. 23 Consultazione degli atti
 
@@ -242,9 +242,9 @@ Prima dell’iscrizione del design nel registro e durante il periodo del differi
 
 <sup>3</sup> Dopo l’iscrizione del design nel registro, sempre che la pubblicazione non sia stata differita, chiunque può consultare il fascicolo.
 
-<sup>4</sup> Circa la consultazione dei documenti di prova conservati separatamente giusta l’articolo 22 capoverso 2 decide l’IPI dopo aver sentito il titolare del diritto.
+<sup>4</sup> Circa la consultazione dei documenti di prova conservati separatamente giusta l’articolo 22 capoverso 2 decide l’IPI dopo aver sentito il titolare del diritto.[^35]
 
-<sup>5</sup> Su domanda, la consultazione è autorizzata mediante la consegna di copie.[^35]
+<sup>5</sup> Su domanda, la consultazione è autorizzata mediante la consegna di copie.[^36]
 
 ###### Art. 24 Conservazione degli atti
 
@@ -252,9 +252,9 @@ Prima dell’iscrizione del design nel registro e durante il periodo del differi
 
 <sup>2</sup> Conserva, per cinque anni dopo il ritiro, dopo il rigetto o dopo la non entrata nel merito, l’originale o la copia degli atti delle domande di registrazione che sono state ritirate o respinte o sulle quali l’IPI non è entrato nel merito.
 
-<sup>3</sup> ...[^36]
+<sup>3</sup> …[^37]
 
-<sup>4</sup> Su domanda, l’IPI restituisce al titolare del diritto, una volta scaduto il termine di conservazione, gli esemplari del design presentati. La domanda va presentata prima della scadenza del termine di conservazione.[^37]
+<sup>4</sup> Su domanda, l’IPI restituisce al titolare del diritto, una volta scaduto il termine di conservazione, gli esemplari del design presentati. La domanda va presentata prima della scadenza del termine di conservazione.[^38]
 
 ## Sezione 2: Registro
 
@@ -268,7 +268,7 @@ L’iscrizione del design nel registro contiene:
 - b. la data di deposito;
 - c. il cognome e il nome o la ragione sociale così come l’indirizzo del titolare del diritto;
 - d. il cognome e l’indirizzo di un eventuale rappresentante;
-- e.[^38] il cognome e il domicilio delle persone che hanno creato il design;
+- e.[^39] il cognome e il domicilio delle persone che hanno creato il design;
 - f. le indicazioni dei prodotti ai quali è destinato il design;
 - g. un numero d’ordine per ogni design depositato;
 - h. le riproduzioni del design;
@@ -290,22 +290,22 @@ Nel registro sono inoltre iscritti:
 - a. il rinnovo del periodo di protezione, con l’indicazione della data a partire dalla quale il rinnovo ha effetto;
 - b. la cancellazione completa o parziale dell’iscrizione nel registro, con l’indicazione del motivo;
 - c. il trasferimento totale o parziale del diritto di design;
-- d.[^39] la concessione di una licenza o sublicenza, con l’indicazione del cognome e nome o della ragione sociale così come dell’indirizzo della persona cui è concessa la licenza (titolare della licenza) e, se è il caso, con l’indicazione che si tratta di una licenza esclusiva o di una licenza parziale.
+- d.[^40] la concessione di una licenza o sublicenza, con l’indicazione del cognome e nome o della ragione sociale così come dell’indirizzo della persona cui è concessa la licenza (titolare della licenza) e, se è il caso, con l’indicazione che si tratta di una licenza esclusiva o di una licenza parziale.
 - e. l’usufrutto e il diritto di pegno che gravano sul design;
 - f. le restrizioni della facoltà di disporre decise dal giudice e da autorità preposte alle procedure esecutive;
 - g. le modifiche concernenti le indicazioni registrate.
 
 <sup>4</sup> L IPI vi può iscrivere altre indicazioni d’interesse pubblico.
 
-<sup>5</sup> ...[^40]
+<sup>5</sup> …[^41]
 
 ###### Art. 26 Consultazione del registro ed estratti
 
 <sup>1</sup> Fatte salve le registrazioni la cui pubblicazione è differita, il registro può essere consultato da chiunque.
 
-<sup>2</sup> L’IPI allestisce estratti del registro.[^41]
+<sup>2</sup> L’IPI allestisce estratti del registro.[^42]
 
-<sup>3</sup> ...[^42]
+<sup>3</sup> …[^43]
 
 ## Sezione 3: Modifiche nella registrazione del design
 
@@ -318,7 +318,7 @@ Nel registro sono inoltre iscritti:
 Essa comprende:
 
 - a. una dichiarazione esplicita del precedente titolare del diritto o un altro documento sufficiente dal quale risulti che il diritto di design è trasferito interamente o parzialmente all’acquirente;
-- b.[^43] il cognome e il nome o la ragione sociale così come l’indirizzo dell’acquirente ed eventualmente il suo recapito in Svizzera.
+- b.[^44] il cognome e il nome o la ragione sociale così come l’indirizzo dell’acquirente ed eventualmente il suo recapito in Svizzera.
 
 ###### Art. 28 Licenza
 
@@ -335,14 +335,14 @@ Essa comprende:
 
 <sup>3</sup> Per la registrazione di una sublicenza, i capoversi 1 e 2 sono applicabili per analogia. Inoltre deve essere comprovato che il titolare della licenza è autorizzato a concedere sublicenze.
 
-<sup>4</sup> Fintanto che è iscritta nel registro una licenza esclusiva, nessun’altra licenza incompatibile con quest’ultima vi è iscritta per il medesimo design.[^44]
+<sup>4</sup> Fintanto che è iscritta nel registro una licenza esclusiva, nessun’altra licenza incompatibile con quest’ultima vi è iscritta per il medesimo design.[^45]
 
 ###### Art. 29 Altre modifiche nel registro
 
 L’IPI, in base a una relativa dichiarazione del titolare del diritto o a un altro documento sufficiente, registra:
 
 - a. l’usufrutto e la costituzione in pegno del diritto di design;
-- b.[^45] le restrizioni alla facoltà di disporre decise dal giudice e da autorità preposte alle procedure esecutive;
+- b.[^46] le restrizioni alla facoltà di disporre decise dal giudice e da autorità preposte alle procedure esecutive;
 - c. le modifiche che concernono indicazioni registrate.
 
 ###### Art. 30 Cancellazione di diritti di terzi
@@ -351,21 +351,21 @@ Su domanda, l’IPI cancella il diritto registrato in favore di terzi qualora il
 
 ###### Art. 31 Rettifiche
 
-<sup>1</sup> Su domanda del titolare del design, le registrazioni erronee sono rettificate senza indugio.[^46]
+<sup>1</sup> Su domanda del titolare del design, le registrazioni erronee sono rettificate senza indugio.[^47]
 
 <sup>2</sup> Se l’errore è imputabile a una svista dell’IPI, la rettifica avviene d’ufficio.
 
 ###### Art. 32
 
-<sup>1</sup> ...[^47]
+<sup>1</sup> …[^48]
 
-<sup>2 e <sup>3</sup></sup> ...[^48]
+<sup>2 e <sup>3</sup></sup> …[^49]
 
-###### Art. 33[^49]
+###### Art. 33[^50]
 
 ## Sezione 4: Cancellazione del design
 
-###### Art. 34[^50]
+###### Art. 34[^51]
 
 <sup>1</sup> L’IPI cancella di moto proprio un design quando, nell’ambito di un differimento della pubblicazione, non vengono fornite raffigurazioni (art. 19 cpv. 3 LDes).
 
@@ -382,13 +382,13 @@ L’IPI pubblica, fatto salvo il differimento della pubblicazione:
 - a. la registrazione del design, con le indicazioni giusta l’articolo 25 capoversi 1 lettere a–h e 2;
 - b. le indicazioni giusta l’articolo 25 capoversi 3 e 4, sempre che la loro pubblicazione appaia opportuna.
 
-###### Art. 36[^51] Organo di pubblicazione
+###### Art. 36[^52] Organo di pubblicazione
 
 <sup>1</sup> L’IPI designa l’organo di pubblicazione.
 
 <sup>2</sup> Su domanda e previo rimborso delle spese, l’IPI esegue copie su carta dei dati pubblicati esclusivamente in forma elettronica.
 
-# Capitolo 5:[^52] Intervento in caso di introduzione di oggetti nel territorio doganale o di asportazione di oggetti dal territorio doganale
+# Capitolo 5:[^53] Intervento in caso di introduzione di oggetti nel territorio doganale o di asportazione di oggetti dal territorio doganale
 
 ###### Art. 37 Campo d’applicazione
 
@@ -461,15 +461,15 @@ Le autorità competenti per l’esecuzione dell’intervento sono autorizzate a 
 
 ###### Art. 40 Emolumenti e tasse
 
-<sup>1</sup> Gli emolumenti per l’intervento dell’UDSC sono retti dall’ordinanza del 4 aprile 2007[^53] sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini.
+<sup>1</sup> Gli emolumenti per l’intervento dell’UDSC sono retti dall’ordinanza del 4 aprile 2007[^54] sugli emolumenti dell’Ufficio federale della dogana e della sicurezza dei confini.
 
-<sup>2</sup> Se l’IPI è competente per l’esecuzione della procedura, le tasse sono rette dall’ordinanza dell’IPI del 14 giugno 2016[^54] sulle tasse.
+<sup>2</sup> Se l’IPI è competente per l’esecuzione della procedura, le tasse sono rette dall’ordinanza dell’IPI del 14 giugno 2016[^55] sulle tasse.
 
 # Capitolo 6: Disposizioni finali
 
 ###### Art. 41 Diritto previgente: abrogazione
 
-L’ordinanza del 27 luglio 1900[^55] sui disegni e modelli industriali è abrogata.
+L’ordinanza del 27 luglio 1900[^56] sui disegni e modelli industriali è abrogata.
 
 ###### Art. 42 Modifica del diritto vigente
 
@@ -479,7 +479,7 @@ Il diritto vigente è modificato secondo quanto disposto nel testo qui allegato.
 
 I termini fissati dall’IPI e in corso il giorno dell’entrata in vigore della presente ordinanza restano immutati.
 
-###### Art. 43a[^56]
+###### Art. 43a[^57]
 
 ###### Art. 44 Entrata in vigore
 
@@ -493,7 +493,7 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^57]
+…[^58]
 
 [^1]: RS 232.12
 [^2]: RS 172.010.31
@@ -529,26 +529,27 @@ Le ordinanze qui appresso sono modificate come segue:
 [^32]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
 [^33]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4481).
 [^34]: Abrogato dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
-[^35]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^36]: Abrogato dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
-[^37]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^35]: La correzione del 16 nov. 2026 concerne soltanto il testo francese (RU 2026 647).
+[^36]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^37]: Abrogato dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
 [^38]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
 [^39]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^40]: Abrogato dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
-[^41]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^42]: Abrogato dalla cifra I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
-[^43]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2245).
-[^44]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^45]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^40]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^41]: Abrogato dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
+[^42]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^43]: Abrogato dalla cifra I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+[^44]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2245).
+[^45]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
 [^46]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^47]: Abrogato dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
-[^48]: Abrogati dalla cifra I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
-[^49]: Abrogato dalla cifra I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
-[^50]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
-[^51]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5023).
-[^52]: Nuovo testo giusta la cifra I n. 4 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 376).
-[^53]: RS 631.035
-[^54]: RS 232.148
-[^55]: [CS 2 885; RU 1956 874; 1962 481; 1968 619; 1972 2277; 1977 1994; 1995 1789,5161; 1996 1340]
-[^56]: Introdotto dalla cifra I dell’O del 18 ott. 2006 (RU 2006 4481). Abrogato dalla cifra I dell’O del 14 mar. 2008, con effetto dal 1° lug. 2008 (RU 2008 1895).
-[^57]: Le mod. possono essere consultate alla RU 2002 1122.
+[^47]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^48]: Abrogato dalla cifra I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5023).
+[^49]: Abrogati dalla cifra I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+[^50]: Abrogato dalla cifra I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4481).
+[^51]: Nuovo testo giusta la cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4833).
+[^52]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5023).
+[^53]: Nuovo testo giusta la cifra I n. 4 dell’O del 14 mag. 2025 che introduce una procedura semplificata per la distruzione di piccoli invii nel diritto della proprietà intellettuale, in vigore dal 1° lug. 2025 (RU 2025 376).
+[^54]: RS 631.035
+[^55]: RS 232.148
+[^56]: [CS 2 885; RU 1956 874; 1962 481; 1968 619; 1972 2277; 1977 1994; 1995 1789,5161; 1996 1340]
+[^57]: Introdotto dalla cifra I dell’O del 18 ott. 2006 (RU 2006 4481). Abrogato dalla cifra I dell’O del 14 mar. 2008, con effetto dal 1° lug. 2008 (RU 2008 1895).
+[^58]: Le mod. possono essere consultate alla RU 2002 1122.
