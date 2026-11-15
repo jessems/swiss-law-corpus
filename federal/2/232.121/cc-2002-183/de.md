@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Verordnung vom 8. März 2002 über den Schutz von Design (Designverordnung, DesV)"
 short: "DesV"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2002-183-20250701-de-xml-1.xml"
+version: "2026-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20261116/de/xml/fedlex-data-admin-ch-eli-cc-2002-183-20261116-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Schutz von Design
 
 (Designverordnung, DesV)
 
-vom 8. März 2002 (Stand am 1. Juli 2025)
+vom 8. März 2002 (Stand am 16. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -242,9 +242,9 @@ Vor der Eintragung des Designs in das Register und während der Dauer des Aufsch
 
 <sup>3</sup> Nach der Eintragung des Designs in das Register kann unter Vorbehalt der aufgeschobenen Veröffentlichung jede Person Einsicht in das Aktenheft nehmen.
 
-<sup>4</sup> Über die Einsicht in ausgesonderte Beweisurkunden nach Artikel 22 Absatz 2 entscheidet das IGE nach Anhörung der Rechtsinhaberin.
+<sup>4</sup> Über die Einsicht in ausgesonderte Beweisurkunden nach Artikel 22 Absatz 2 entscheidet das IGE nach Anhörung der Rechtsinhaberin.[^33]
 
-<sup>5</sup> Auf Antrag wird die Einsichtnahme durch Abgabe von Kopien gewährt.[^33]
+<sup>5</sup> Auf Antrag wird die Einsichtnahme durch Abgabe von Kopien gewährt.[^34]
 
 ###### Art. 24 Aktenaufbewahrung
 
@@ -252,9 +252,9 @@ Vor der Eintragung des Designs in das Register und während der Dauer des Aufsch
 
 <sup>2</sup> Es bewahrt die Akten von Eintragungsgesuchen, die zurückgezogen oder abgewiesen wurden oder auf die das IGE nicht eingetreten ist, im Original oder in Kopie während fünf Jahren nach der Zurückziehung, Abweisung oder dem Nichteintreten auf.
 
-<sup>3</sup> …[^34]
+<sup>3</sup> …[^35]
 
-<sup>4</sup> Auf Antrag gibt das IGE die eingereichten Exemplare der Designs nach Ablauf der Aufbewahrungsfrist der Rechtsinhaberin zurück. Der Antrag ist vor Ablauf der Aufbewahrungsfrist zu stellen.[^35]
+<sup>4</sup> Auf Antrag gibt das IGE die eingereichten Exemplare der Designs nach Ablauf der Aufbewahrungsfrist der Rechtsinhaberin zurück. Der Antrag ist vor Ablauf der Aufbewahrungsfrist zu stellen.[^36]
 
 ## 2. Abschnitt: Das Register
 
@@ -268,7 +268,7 @@ Die Eintragung des Designs im Register enthält:
 - b. das Datum der Hinterlegung;
 - c. den Namen und Vornamen oder die Firma sowie die Adresse der Rechtsinhaberin;
 - d. den Namen und die Adresse einer allfälligen Vertretung;
-- e.[^36] den Namen und den Wohnsitz der Personen, die das Design entworfen haben;
+- e.[^37] den Namen und den Wohnsitz der Personen, die das Design entworfen haben;
 - f. die Angabe der Erzeugnisse, bei denen das Design verwendet werden soll;
 - g. eine Ordnungsnummer für jedes hinterlegte Design;
 - h. die Reproduktionen des Designs;
@@ -290,22 +290,22 @@ Im Register werden ferner eingetragen:
 - a. die Verlängerung der Schutzdauer, mit der Angabe des Datums, an dem die Verlängerung wirksam wird;
 - b. die vollständige oder teilweise Löschung der Registereintragung, mit der Angabe des Grundes der Löschung;
 - c. die vollständige oder teilweise Übertragung des Designrechts;
-- d.[^37] die Erteilung einer Lizenz oder Unterlizenz, unter Angabe des Namens und Vornamens oder der Firma sowie der Adresse der Person, welcher die Lizenz erteilt wird (Lizenznehmerin), gegebenenfalls mit der Angabe, dass es sich um eine ausschliessliche Lizenz beziehungsweise eine Teillizenz handelt;
+- d.[^38] die Erteilung einer Lizenz oder Unterlizenz, unter Angabe des Namens und Vornamens oder der Firma sowie der Adresse der Person, welcher die Lizenz erteilt wird (Lizenznehmerin), gegebenenfalls mit der Angabe, dass es sich um eine ausschliessliche Lizenz beziehungsweise eine Teillizenz handelt;
 - e. die Nutzniessung am Design und die Verpfändung des Designs;
 - f. Verfügungsbeschränkungen von Gerichten und Zwangsvollstreckungsbehörden;
 - g. Änderungen, die eingetragene Angaben betreffen.
 
 <sup>4</sup> Das IGE kann weitere Angaben von öffentlichem Interesse eintragen.
 
-<sup>5</sup> …[^38]
+<sup>5</sup> …[^39]
 
 ###### Art. 26 Einsichtnahme und Registerauszüge
 
 <sup>1</sup> Das Register steht jeder Person zur Einsichtnahme offen, unter Vorbehalt derjenigen Eintragungen, deren Veröffentlichung aufgeschoben ist.
 
-<sup>2</sup> Das IGE erstellt Auszüge aus dem Register.[^39]
+<sup>2</sup> Das IGE erstellt Auszüge aus dem Register.[^40]
 
-<sup>3</sup> …[^40]
+<sup>3</sup> …[^41]
 
 ## 3. Abschnitt: Änderungen der Designeintragung
 
@@ -318,7 +318,7 @@ Im Register werden ferner eingetragen:
 Er umfasst:
 
 - a. eine ausdrückliche Erklärung der bisherigen Rechtsinhaberin oder eine andere genügende Urkunde, nach der das Designrecht ganz oder teilweise auf die Erwerberin übergegangen ist;
-- b*.*[^41] den Namen und Vornamen oder die Firma, die Adresse der Erwerberin und gegebenenfalls ihr Zustellungsdomizil in der Schweiz;
+- b*.*[^42] den Namen und Vornamen oder die Firma, die Adresse der Erwerberin und gegebenenfalls ihr Zustellungsdomizil in der Schweiz;
 
 ###### Art. 28 Lizenz
 
@@ -335,14 +335,14 @@ Er umfasst:
 
 <sup>3</sup> Für die Eintragung einer Unterlizenz gelten die Absätze 1 und 2 sinngemäss. Ausserdem muss nachgewiesen werden, dass die Lizenznehmerin zur Erteilung von Unterlizenzen berechtigt ist.
 
-<sup>4</sup> Solange eine ausschliessliche Lizenz im Register eingetragen ist, werden für das gleiche Design keine weiteren Lizenzen eingetragen, die mit der ausschliesslichen Lizenz nicht vereinbar sind.[^42]
+<sup>4</sup> Solange eine ausschliessliche Lizenz im Register eingetragen ist, werden für das gleiche Design keine weiteren Lizenzen eingetragen, die mit der ausschliesslichen Lizenz nicht vereinbar sind.[^43]
 
 ###### Art. 29 Sonstige Änderungen im Register
 
 Das IGE trägt auf Grund einer entsprechenden Erklärung der Rechtsinhaberin oder einer anderen genügenden Urkunde ein:
 
 - a. die Nutzniessung am Designrecht und die Verpfändung des Designrechts;
-- b.[^43] Verfügungsbeschränkungen von Gerichten und Zwangsvollstreckungsbehörden;
+- b.[^44] Verfügungsbeschränkungen von Gerichten und Zwangsvollstreckungsbehörden;
 - c. Änderungen, die eingetragene Angaben betreffen.
 
 ###### Art. 30 Löschung von Rechten Dritter
@@ -351,21 +351,21 @@ Das IGE löscht auf Antrag das zu Gunsten einer Drittperson eingetragene Recht, 
 
 ###### Art. 31 Berichtigungen
 
-<sup>1</sup> Fehlerhafte Eintragungen werden auf Antrag der Rechtsinhaberin unverzüglich berichtigt.[^44]
+<sup>1</sup> Fehlerhafte Eintragungen werden auf Antrag der Rechtsinhaberin unverzüglich berichtigt.[^45]
 
 <sup>2</sup> Beruht der Fehler auf einem Versehen des IGE, so erfolgt die Berichtigung von Amtes wegen.
 
 ###### Art. 32
 
-<sup>1</sup> …[^45]
+<sup>1</sup> …[^46]
 
-<sup>2</sup> und <sup>3</sup> …[^46]
+<sup>2</sup> und <sup>3</sup> …[^47]
 
-###### Art. 33[^47]
+###### Art. 33[^48]
 
 ## 4. Abschnitt: Löschung des Designs
 
-###### Art. 34[^48]
+###### Art. 34[^49]
 
 <sup>1</sup> Das IGE löscht von sich aus ein Design, wenn bei der aufgeschobenen Veröffentlichung keine Abbildungen eingereicht werden (Art. 19 Abs. 3 DesG).
 
@@ -382,13 +382,13 @@ Das IGE veröffentlicht unter dem Vorbehalt des Aufschubs der Veröffentlichung:
 - a. die Eintragung des Designs, mit den Angaben nach Artikel 25 Absätze 1 Buchstaben a–h und 2;
 - b. Angaben nach Artikel 25 Absätze 3 und 4, soweit deren Veröffentlichung zweckmässig erscheint.
 
-###### Art. 36[^49] Publikationsorgan
+###### Art. 36[^50] Publikationsorgan
 
 <sup>1</sup> Das IGE bestimmt das Publikationsorgan.
 
 <sup>2</sup> Auf Antrag und gegen Kostenersatz erstellt es Papierkopien von ausschliesslich elektronisch veröffentlichten Daten.
 
-# 5. Kapitel:[^50] Hilfeleistung beim Verbringen von Gegenständen ins Zollgebiet oder aus dem Zollgebiet
+# 5. Kapitel:[^51] Hilfeleistung beim Verbringen von Gegenständen ins Zollgebiet oder aus dem Zollgebiet
 
 ###### Art. 37 Geltungsbereich
 
@@ -461,15 +461,15 @@ Die für den Vollzug der Hilfeleistung zuständigen Behörden sind berechtigt, d
 
 ###### Art. 40 Gebühren
 
-<sup>1</sup> Die Gebühren für die Hilfeleistung des BAZG richten sich nach der Verordnung vom 4. April 2007[^51] über die Gebühren des Bundesamts für Zoll und Grenzsicherheit.
+<sup>1</sup> Die Gebühren für die Hilfeleistung des BAZG richten sich nach der Verordnung vom 4. April 2007[^52] über die Gebühren des Bundesamts für Zoll und Grenzsicherheit.
 
-<sup>2</sup> Ist das IGE für den Vollzug des Verfahrens zuständig, so richten sich die Gebühren nach der Verordnung des IGE vom 14. Juni 2016[^52] über Gebühren.
+<sup>2</sup> Ist das IGE für den Vollzug des Verfahrens zuständig, so richten sich die Gebühren nach der Verordnung des IGE vom 14. Juni 2016[^53] über Gebühren.
 
 # 6. Kapitel: Schlussbestimmungen
 
 ###### Art. 41 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 27. Juli 1900[^53] über die gewerblichen Muster und Modelle wird aufgehoben.
+Die Verordnung vom 27. Juli 1900[^54] über die gewerblichen Muster und Modelle wird aufgehoben.
 
 ###### Art. 42 Änderung bisherigen Rechts
 
@@ -479,7 +479,7 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 Fristen, die vom IGE angesetzt wurden und die am Tag des Inkrafttretens dieser Verordnung laufen, bleiben unverändert.
 
-###### Art. 43a[^54]
+###### Art. 43a[^55]
 
 ###### Art. 44 Inkrafttreten
 
@@ -493,7 +493,7 @@ Anhang
 
 Die nachfolgenden Erlasse werden wie folgt geändert:
 
-…[^55]
+…[^56]
 
 [^1]: SR 232.12
 [^2]: SR 172.010.31
@@ -527,26 +527,27 @@ Die nachfolgenden Erlasse werden wie folgt geändert:
 [^30]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
 [^31]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4481).
 [^32]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5023).
-[^33]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
-[^34]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5023).
-[^35]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^33]: Die Berichtigung vom 16. Nov. 2026 betrifft nur den französischen Text (AS 2026 647).
+[^34]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^35]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5023).
 [^36]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
 [^37]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
-[^38]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5023).
-[^39]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
-[^40]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4481).
-[^41]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1 Juli 2011 (AS 2011 2245).
-[^42]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
-[^43]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^38]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^39]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5023).
+[^40]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^41]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4481).
+[^42]: Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1 Juli 2011 (AS 2011 2245).
+[^43]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
 [^44]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
-[^45]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5023).
-[^46]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4481).
+[^45]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^46]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 5023).
 [^47]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4481).
-[^48]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
-[^49]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5023).
-[^50]: Fassung gemäss Ziff. I 4 der V vom 14. Mai 2025 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 376).
-[^51]: SR 631.035
-[^52]: SR 232.148
-[^53]: [BS 2 881; AS 1956 806;1962 460; 1968 603; 1972 2447; 1977 1994; 1978 20; 1995 1789, 5161]
-[^54]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006 (AS 2006 4481). Aufgehoben durch Ziff. I der V vom 14. März 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 1895).
-[^55]: Die Änderungen können unter AS 2002 1122 konsultiert werden.
+[^48]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 4481).
+[^49]: Fassung gemäss Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4833).
+[^50]: Fassung gemäss Ziff. I der V vom 3. Dez. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 5023).
+[^51]: Fassung gemäss Ziff. I 4 der V vom 14. Mai 2025 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in Kraft seit 1. Juli 2025 (AS 2025 376).
+[^52]: SR 631.035
+[^53]: SR 232.148
+[^54]: [BS 2 881; AS 1956 806;1962 460; 1968 603; 1972 2447; 1977 1994; 1978 20; 1995 1789, 5161]
+[^55]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006 (AS 2006 4481). Aufgehoben durch Ziff. I der V vom 14. März 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 1895).
+[^56]: Die Änderungen können unter AS 2002 1122 konsultiert werden.

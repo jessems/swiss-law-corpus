@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordinance of 8 March 2002 on the Protection of Designs (Designs Ordinance, DesO)"
 short: "DesO"
 lang: "en"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20250701/en/xml/fedlex-data-admin-ch-eli-cc-2002-183-20250701-en-xml.xml"
+version: "2026-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20261116/en/xml/fedlex-data-admin-ch-eli-cc-2002-183-20261116-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Protection of Designs
 
 (Designs Ordinance, DesO)
 
-of 8 March 2002 (Status as of 1 July 2025)
+of 8 March 2002 (Last amended on 16 November 2026)
 
 The Swiss Federal Council,
 
@@ -246,9 +246,9 @@ Prior to the entry of the design in the Register and during the period of deferm
 
 <sup>3</sup> Anyone may inspect the dossier after the design has been entered in the Register, provided that the publication has not been deferred.
 
-<sup>4</sup> The IPI shall make a decision regarding the inspection of separately filed official documents of evidence in accordance with Article 22 paragraph 2 following consultation with the right holder.
+<sup>4</sup> The IPI shall make a decision regarding the inspection of separately filed official documents of evidence in accordance with Article 22 paragraph 2 following consultation with the right holder.[^33]
 
-<sup>5</sup> On request, the files to be inspected shall be issued in the form of copies.[^33]
+<sup>5</sup> On request, the files to be inspected shall be issued in the form of copies.[^34]
 
 ###### Art. 24 Retention of files
 
@@ -256,9 +256,9 @@ Prior to the entry of the design in the Register and during the period of deferm
 
 <sup>2</sup> The IPI shall retain the originals or copies of the files of applications for registration that have been withdrawn or rejected, or which have been dismissed by the IPI, for five years following the withdrawal, rejection or dismissal.
 
-<sup>3</sup> ...[^34]
+<sup>3</sup> ...[^35]
 
-<sup>4</sup> On request, the IPI shall return submitted design specimens to the right holder after expiry of the retention period. The request must be made prior to the expiry of the retention period.[^35]
+<sup>4</sup> On request, the IPI shall return submitted design specimens to the right holder after expiry of the retention period. The request must be made prior to the expiry of the retention period.[^36]
 
 ## Section 2 The Register
 
@@ -272,7 +272,7 @@ The entry of a design in the Register shall include:
 - b. the filing date;
 - c. the surname and first name or the company name as well as the address of the right holder;
 - d. the surname and address of the representative, where applicable;
-- e.[^36] the surname and domicile of the persons who created the design;
+- e.[^37] the surname and domicile of the persons who created the design;
 - f. information about the products for which the designs are to be used;
 - g. a reference number for each filed design;
 - h. the reproductions of the designs;
@@ -294,22 +294,22 @@ The following shall also be entered in the Register:
 - a. the renewal of the term of protection and the date on which the renewal comes into effect;
 - b. the complete or partial cancellation of the registration with the reason for the cancellation;
 - c. the complete or partial transfer of the design right;
-- d.[^37] the grant of a licence or sub-licence with the surname and first name or company name as well as the address of the person to whom the license is granted (licensee), and an indication as to whether it concerns an exclusive licence or a partial licence;
+- d.[^38] the grant of a licence or sub-licence with the surname and first name or company name as well as the address of the person to whom the license is granted (licensee), and an indication as to whether it concerns an exclusive licence or a partial licence;
 - e. the usufruct of the design right and pledging of the design right;
 - f. restrictions on powers of disposal ordered by the courts and compulsory enforcement authorities;
 - g. amendments concerning registered information.
 
 <sup>4</sup> The IPI may enter other information of public interest.
 
-<sup>5</sup> ...[^38]
+<sup>5</sup> ...[^39]
 
 ###### Art. 26 Inspection and extracts from the Register
 
 <sup>1</sup> The entries in the Register, with the exception of entries whose publication has been deferred, are open for anyone to inspect.
 
-<sup>2</sup> The IPI shall issue extracts from the Register.[^39]
+<sup>2</sup> The IPI shall issue extracts from the Register.[^40]
 
-<sup>3</sup> ...[^40]
+<sup>3</sup> ...[^41]
 
 ## Section 3 Amendments to the Design Registration
 
@@ -322,7 +322,7 @@ The following shall also be entered in the Register:
 It shall include:
 
 - a. an express declaration by the former right holder or another satisfactory document showing that the design right is entirely or partially transferred to the acquirer;
-- b*.*[^41] the surname and first name or company name, the address of the person acquiring the design right and, where applicable, their address for service in Switzerland;
+- b*.*[^42] the surname and first name or company name, the address of the person acquiring the design right and, where applicable, their address for service in Switzerland;
 
 ###### Art. 28 Licence
 
@@ -339,14 +339,14 @@ It shall include:
 
 <sup>3</sup> For the registration of a sub-licence, paragraphs 1 and 2 apply by analogy. In addition, it must be proven that the licensee is authorised to grant sub-licences.
 
-<sup>4</sup> If an exclusive licence is entered in the Register, no other licenses that are incompatible with the exclusive license will be entered in the Register for the same design.[^42]
+<sup>4</sup> If an exclusive licence is entered in the Register, no other licenses that are incompatible with the exclusive license will be entered in the Register for the same design.[^43]
 
 ###### Art. 29 Other Register amendments
 
 On the basis of an appropriate declaration by the right holder or another satisfactory document, the IPI shall register:
 
 - a. the usufruct of the design right and pledging of the design right;
-- b.[^43] restrictions on powers of disposal ordered by the courts and compulsory enforcement authorities;
+- b.[^44] restrictions on powers of disposal ordered by the courts and compulsory enforcement authorities;
 - c. amendments concerning registered information.
 
 ###### Art. 30 Cancellation of third party rights
@@ -355,21 +355,21 @@ On request, the IPI shall cancel a right registered in favour of a third party i
 
 ###### Art. 31 Rectifications
 
-<sup>1</sup> Incorrect register entries shall be rectified without delay at the request of the right holder.[^44]
+<sup>1</sup> Incorrect register entries shall be rectified without delay at the request of the right holder.[^45]
 
 <sup>2</sup> If the error results from an oversight by the IPI, it shall be rectified *ex officio*.
 
 ###### Art. 32
 
-<sup>1</sup> ...[^45]
+<sup>1</sup> ...[^46]
 
-<sup>2<sup>−</sup><sup>3</sup></sup> ...[^46]
+<sup>2<sup>−</sup><sup>3</sup></sup> ...[^47]
 
-###### Art. 33[^47]
+###### Art. 33[^48]
 
 ## Section 4 Cancellation of a Design
 
-###### Art. 34[^48]
+###### Art. 34[^49]
 
 <sup>1</sup> The IPI shall cancel a design on its own initiative if, in the event of the deferment of publication, no representations are submitted (Art. 19 para. 3 DesA).
 
@@ -386,13 +386,13 @@ Unless deferment of publication has been requested, the IPI shall publish:
 - a. the registration of the design including the information under Article 25 paragraphs 1 letters a–h and 2;
 - b. the information under Article 25 paragraph 3 and 4 where its publication appears appropriate.
 
-###### Art. 36[^49] Organ of publication
+###### Art. 36[^50] Organ of publication
 
 <sup>1</sup> The IPI shall determine the organ of publication.
 
 <sup>2</sup> On request and subject to a fee, it shall make paper copies of data that has only been published electronically.
 
-# Chapter 5[^50] Assistance in connection with Items being brought into or taken out of the Customs Territory
+# Chapter 5[^51] Assistance in connection with Items being brought into or taken out of the Customs Territory
 
 ###### Art. 37 Scope
 
@@ -466,15 +466,15 @@ information and documents on assistance, including the detention and destruction
 
 ###### Art. 40 Fees
 
-<sup>1</sup> The fees for assistance provided by the FOCBS are governed by the Ordinance of 4 April 2007[^51] on the Fees of the Federal Office for Customs and Border Security.
+<sup>1</sup> The fees for assistance provided by the FOCBS are governed by the Ordinance of 4 April 2007[^52] on the Fees of the Federal Office for Customs and Border Security.
 
-<sup>2</sup> If the IPI is responsible for carrying out the procedure, the fees are based on the IPI Fee Ordinance of 14 June 2016[^52].
+<sup>2</sup> If the IPI is responsible for carrying out the procedure, the fees are based on the IPI Fee Ordinance of 14 June 2016[^53].
 
 # Chapter 6 Final Provisions
 
 ###### Art. 41 Repeal of current law
 
-The Ordinance of 27 July 1900[^53] on Industrial Designs and Models is repealed.
+The Ordinance of 27 July 1900[^54] on Industrial Designs and Models is repealed.
 
 ###### Art. 42 Amendment of current law
 
@@ -484,7 +484,7 @@ The amendment of the current law is regulated in the Annex.
 
 Time limits set by the IPI that are running on the day this Ordinance comes into force shall remain unchanged.
 
-###### Art. 43a[^54]
+###### Art. 43a[^55]
 
 ###### Art. 44 Commencement
 
@@ -498,7 +498,7 @@ Annex
 
 The legislation below is amended as follows:
 
-...[^55]
+...[^56]
 
 [^1]: SR 232.12
 [^2]: SR 172.010.31
@@ -532,26 +532,27 @@ The legislation below is amended as follows:
 [^30]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
 [^31]: Amended by No I of the O of 18 Oct. 2006, in force since 1 Jan. 2007 (AS 2006 4481).
 [^32]: Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5023).
-[^33]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^34]: Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5023).
-[^35]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^33]: The correction of 16 Nov. 2026 concerns the French text only (AS 2026 647).
+[^34]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^35]: Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5023).
 [^36]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
 [^37]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^38]: Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5023).
-[^39]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^40]: Repealed by No I of the O of 18 Oct. 2006, with effect from 1 Jan. 2007 (AS 2006 4481).
-[^41]: Amended by No I of the O of 11 May 2011, in force since 1 July 2011(AS 2011 2245).
-[^42]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^43]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^38]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^39]: Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5023).
+[^40]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^41]: Repealed by No I of the O of 18 Oct. 2006, with effect from 1 Jan. 2007 (AS 2006 4481).
+[^42]: Amended by No I of the O of 11 May 2011, in force since 1 July 2011(AS 2011 2245).
+[^43]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
 [^44]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^45]: Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5023).
-[^46]: Repealed by No I of the O of 18 Oct. 2006, with effect from 1 Jan. 2007 (AS 2006 4481).
+[^45]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^46]: Repealed by No I of the O of 3 Dec. 2004, with effect from 1 Jan. 2005 (AS 2004 5023).
 [^47]: Repealed by No I of the O of 18 Oct. 2006, with effect from 1 Jan. 2007 (AS 2006 4481).
-[^48]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
-[^49]: Amended by No I of the O of 3 Dec. 2004, in force since 1 Jan. 2005 (AS 2004 5023).
-[^50]: Amended by No I 4 of the O of 14 May 2025 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in force since 1 July 2025 (AS 2025 376).
-[^51]: SR 631.035
-[^52]: SR 232.148
-[^53]: [BS 2 881; AS 1956 806;1962 460; 1968 603; 1972 2447; 1977 1994; 1978 20; 1995 1789, 5161]
-[^54]: Inserted by No I of the O of 18 Oct. 2006 (AS 2006 4481). Repealed by No I of the O of 14 March 2008, with effect from 1 July 2008 (AS 2008 1895).
-[^55]: The amendments can be consulted under AS 2002 1122.
+[^48]: Repealed by No I of the O of 18 Oct. 2006, with effect from 1 Jan. 2007 (AS 2006 4481).
+[^49]: Amended by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2017 (AS 2016 4833).
+[^50]: Amended by No I of the O of 3 Dec. 2004, in force since 1 Jan. 2005 (AS 2004 5023).
+[^51]: Amended by No I 4 of the O of 14 May 2025 über die Einführung eines vereinfachten Verfahrens zur Vernichtung von Kleinsendungen im Immaterialgüterrecht, in force since 1 July 2025 (AS 2025 376).
+[^52]: SR 631.035
+[^53]: SR 232.148
+[^54]: [BS 2 881; AS 1956 806;1962 460; 1968 603; 1972 2447; 1977 1994; 1978 20; 1995 1789, 5161]
+[^55]: Inserted by No I of the O of 18 Oct. 2006 (AS 2006 4481). Repealed by No I of the O of 14 March 2008, with effect from 1 July 2008 (AS 2008 1895).
+[^56]: The amendments can be consulted under AS 2002 1122.
