@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/183"
 title: "Ordonnance du 8 mars 2002 sur la protection des designs (Ordonnance sur les designs, ODes)"
 short: "ODes"
 lang: "fr"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2002-183-20250701-fr-xml-1.xml"
+version: "2026-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/183/20261116/fr/xml/fedlex-data-admin-ch-eli-cc-2002-183-20261116-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection des designs
 
 (Ordonnance sur les designs, ODes)
 
-du 8 mars 2002 (État le 1<sup>er</sup> juillet 2025)
+du 8 mars 2002 (État le 16 novembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -242,9 +242,9 @@ Avant l’enregistrement du design dans le registre et aussi longtemps que la pu
 
 <sup>3</sup> Après l’enregistrement du design dans le registre, toute personne peut consulter le dossier, à moins que l’ajournement de la publication n’ait été requis.
 
-<sup>4</sup> La consultation des documents justificatifs classés à part (art. 21, al. 2) relève de la compétence de l’IPI, qui se prononce après avoir consulté le titulaire.
+<sup>4</sup> La consultation des documents justificatifs classés à part (art. 22, al. 2) relève de la compétence de l’IPI, qui se prononce après avoir consulté le titulaire.[^36]
 
-<sup>5</sup> Sur demande, les pièces à consulter sont délivrées sous forme de copies.[^36]
+<sup>5</sup> Sur demande, les pièces à consulter sont délivrées sous forme de copies.[^37]
 
 ###### Art. 24 Conservation des pièces
 
@@ -252,9 +252,9 @@ Avant l’enregistrement du design dans le registre et aussi longtemps que la pu
 
 <sup>2</sup> Lorsque une demande d’enregistrement a été retirée ou lorsque l’IPI l’a rejetée ou jugée irrecevable, ce dernier conserve les pièces originales ou une copie de ces pièces pendant cinq ans à compter du retrait, du rejet ou de l’irrecevabilité.
 
-<sup>3</sup> …[^37]
+<sup>3</sup> …[^38]
 
-<sup>4</sup> À l’expiration du délai de conservation, l’IPI rend au titulaire les exemplaires des designs déposés si ce dernier en fait la demande. La requête doit être présentée avant l’expiration du délai de conservation.[^38]
+<sup>4</sup> À l’expiration du délai de conservation, l’IPI rend au titulaire les exemplaires des designs déposés si ce dernier en fait la demande. La requête doit être présentée avant l’expiration du délai de conservation.[^39]
 
 ## Section 2 Registre
 
@@ -268,7 +268,7 @@ L’inscription du design dans le registre doit mentionner:
 - b. la date du dépôt;
 - c. le nom et le prénom ou la raison sociale du titulaire ainsi que son adresse;
 - d. le nom et l’adresse du mandataire, s’il a été constitué;
-- e.[^39] le nom et le domicile des personnes qui ont créé le design;
+- e.[^40] le nom et le domicile des personnes qui ont créé le design;
 - f. les produits pour lesquels le design sera utilisé;
 - g. un numéro attribué à chaque design déposé;
 - h. les reproductions du design;
@@ -290,22 +290,22 @@ Sont en outre inscrits dans le registre:
 - a. la prolongation de la protection et l’indication de la date à laquelle celle-ci prend effet;
 - b. la radiation complète ou partielle de l’enregistrement et l’indication du motif de la radiation;
 - c. le transfert de tout ou partie du droit sur le design;
-- d.[^40] l’octroi d’une licence ou d’une sous-licence et l’indication du nom et du prénom ou de la raison sociale du preneur de licence ainsi que de son adresse; il est aussi précisé s’il s’agit d’une licence exclusive ou d’une licence partielle;
+- d.[^41] l’octroi d’une licence ou d’une sous-licence et l’indication du nom et du prénom ou de la raison sociale du preneur de licence ainsi que de son adresse; il est aussi précisé s’il s’agit d’une licence exclusive ou d’une licence partielle;
 - e. l’usufruit du design ou sa mise en gage;
 - f. les limitations du droit de disposer ordonnées par un tribunal ou par une autorité chargée de l’exécution forcée;
 - g. les modifications des inscriptions figurant dans le registre.
 
 <sup>4</sup> L’IPI peut inscrire d’autres indications d’intérêt public.
 
-<sup>5</sup> …[^41]
+<sup>5</sup> …[^42]
 
 ###### Art. 26 Consultation du registre et extraits
 
 <sup>1</sup> Toute personne peut consulter le registre, à l’exception des enregistrements dont la publication a été ajournée.
 
-<sup>2</sup> L’IPI établit des extraits du registre.[^42]
+<sup>2</sup> L’IPI établit des extraits du registre.[^43]
 
-<sup>3</sup> …[^43]
+<sup>3</sup> …[^44]
 
 ## Section 3 Modifications de l’enregistrement du design
 
@@ -318,7 +318,7 @@ Sont en outre inscrits dans le registre:
 Celle-ci doit contenir:
 
 - a. une déclaration expresse de l’ancien titulaire ou toute autre pièce jugée suffisante de laquelle ressort le transfert de tout ou partie du droit sur le design à l’acquéreur;
-- b.[^44] le nom et le prénom ou la raison de commerce, l’adresse de l’acquéreur et, le cas échéant, son domicile de notification en Suisse.
+- b.[^45] le nom et le prénom ou la raison de commerce, l’adresse de l’acquéreur et, le cas échéant, son domicile de notification en Suisse.
 
 ###### Art. 28 Licence
 
@@ -335,14 +335,14 @@ Celle-ci doit contenir:
 
 <sup>3</sup> Les al. 1 et 2 s’appliquent par analogie à l’inscription d’une sous-licence. En outre, il faut apporter la preuve que le preneur de licence est habilité à octroyer des sous-licences.
 
-<sup>4</sup> Tant qu’une licence exclusive est inscrite dans le registre, aucune autre licence incompatible avec elle n’y est inscrite pour le même design.[^45]
+<sup>4</sup> Tant qu’une licence exclusive est inscrite dans le registre, aucune autre licence incompatible avec elle n’y est inscrite pour le même design.[^46]
 
 ###### Art. 29 Autres modifications inscrites dans le registre
 
 Sur la base d’une déclaration du titulaire ou de toute autre pièce jugée suffisante, l’IPI procède aux inscriptions suivantes:
 
 - a. l’usufruit du droit sur le design et sa mise en gage;
-- b.[^46] les restrictions au pouvoir de disposition ordonnées par des tribunaux ou des autorités chargées de l’exécution forcée;
+- b.[^47] les restrictions au pouvoir de disposition ordonnées par des tribunaux ou des autorités chargées de l’exécution forcée;
 - c. les modifications des inscriptions figurant dans le registre.
 
 ###### Art. 30 Radiation de droits de tiers
@@ -351,21 +351,21 @@ Sur requête, l’IPI radie les droits inscrits en faveur de tiers à condition 
 
 ###### Art. 31 Rectifications
 
-<sup>1</sup> À la demande du titulaire du design, les inscriptions erronées sont rectifiées sans délai.[^47]
+<sup>1</sup> À la demande du titulaire du design, les inscriptions erronées sont rectifiées sans délai.[^48]
 
 <sup>2</sup> S’il commet une erreur par inadvertance, l’IPI rectifie l’inscription d’office.
 
 ###### Art. 32
 
-<sup>1</sup> …[^48]
+<sup>1</sup> …[^49]
 
-<sup>2 et <sup>3</sup></sup> …[^49]
+<sup>2 et <sup>3</sup></sup> …[^50]
 
-###### Art. 33[^50]
+###### Art. 33[^51]
 
 ## Section 4 Radiation du design
 
-###### Art. 34[^51]
+###### Art. 34[^52]
 
 <sup>1</sup> L’IPI radie le design lorsqu’aucune représentation du design n’a pas été remise dans le cadre d’un ajournement de la publication (art. 19, al. 3, LDes).
 
@@ -382,13 +382,13 @@ Sur requête, l’IPI radie les droits inscrits en faveur de tiers à condition 
 - a. l’enregistrement du design et les indications énumérées à l’art. 25, al. 1, let a à h, et 2;
 - b. les indications énumérées à l’art. 25, al. 3 et 4, si leur publication paraît appropriée.
 
-###### Art. 36[^52] Organe de publication
+###### Art. 36[^53] Organe de publication
 
 <sup>1</sup> L’IPI détermine l’organe de publication.
 
 <sup>2</sup> Sur demande et contre indemnisation des frais, l’IPI établit des copies sur papier de données publiées exclusivement sous forme électronique.
 
-# Chapitre 5[^53] Interventions lors de l’introduction d’objets sur le territoire douanier ou de leur acheminement hors de celui-ci
+# Chapitre 5[^54] Interventions lors de l’introduction d’objets sur le territoire douanier ou de leur acheminement hors de celui-ci
 
 ###### Art. 37 Domaine d’application
 
@@ -461,15 +461,15 @@ Les autorités chargées de l’exécution des interventions sont autorisées à
 
 ###### Art. 40 Émoluments et taxes
 
-<sup>1</sup> Les émoluments perçus pour l’intervention de l’OFDF sont fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières[^54].
+<sup>1</sup> Les émoluments perçus pour l’intervention de l’OFDF sont fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Office fédéral de la douane et de la sécurité des frontières[^55].
 
-<sup>2</sup> Lorsque l’exécution de la procédure relève de la compétence de l’IPI, les taxes perçues sont celles qui sont fixées dans l’ordonnance de l’IPI du 14 juin 2016 sur les taxes[^55].
+<sup>2</sup> Lorsque l’exécution de la procédure relève de la compétence de l’IPI, les taxes perçues sont celles qui sont fixées dans l’ordonnance de l’IPI du 14 juin 2016 sur les taxes[^56].
 
 # Chapitre 6 Dispositions finales
 
 ###### Art. 41 Abrogation du droit en vigueur
 
-L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels[^56] est abrogée.
+L’ordonnance du 27 juillet 1900 sur les dessins et modèles industriels[^57] est abrogée.
 
 ###### Art. 42 Modification du droit en vigueur
 
@@ -479,7 +479,7 @@ La modification du droit en vigueur est réglée en annexe.
 
 Les délais impartis par l’IPI qui courent au moment de l’entrée en vigueur de la présente ordonnance restent inchangés.
 
-###### Art. 43a[^57]
+###### Art. 43a[^58]
 
 ###### Art. 44 Entrée en vigueur
 
@@ -493,7 +493,7 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^58]
+…[^59]
 
 [^1]: RS 232.12
 [^2]: RS 172.010.31
@@ -530,26 +530,27 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^33]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
 [^34]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4481).
 [^35]: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^37]: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^36]: Erratum du 16 nov. 2026 (RO 2026 647).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^38]: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
 [^39]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
 [^40]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^41]: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^43]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2245).
-[^45]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^42]: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^44]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 2245).
+[^46]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^48]: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
-[^49]: Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
-[^50]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5023).
-[^53]: Nouvelle teneur selon le ch. I 4 de l’O du 14 mai 2025 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 376).
-[^54]: RS 631.035
-[^55]: RS 232.148
-[^56]: [RS 2 874; RO 1956 863;1962 467; 1968 627; 1970 256; 1972 2501; 1977 1994; 1978 20; 1995 1789, 5161]
-[^57]: Introduit par le le ch. I de l’O du 18 oct. 2006 (RO 2006 4481). Abrogé par le ch. I de l’O du 14 mars 2008, avec effet au 1er juil. 2008 (RO 2008 1895).
-[^58]: Les mod. peuvent être consultées au RO 2002 1122.
+[^48]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^49]: Abrogé par le ch. I de l’O du 3 déc. 2004, avec effet au 1er janv. 2005 (RO 2004 5023).
+[^50]: Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
+[^51]: Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4481).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4833).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 5023).
+[^54]: Nouvelle teneur selon le ch. I 4 de l’O du 14 mai 2025 sur l’introduction d’une procédure simplifiée de destruction de petits envois dans le droit de la propriété intellectuelle, en vigueur depuis le 1er juil. 2025 (RO 2025 376).
+[^55]: RS 631.035
+[^56]: RS 232.148
+[^57]: [RS 2 874; RO 1956 863;1962 467; 1968 627; 1970 256; 1972 2501; 1977 1994; 1978 20; 1995 1789, 5161]
+[^58]: Introduit par le le ch. I de l’O du 18 oct. 2006 (RO 2006 4481). Abrogé par le ch. I de l’O du 14 mars 2008, avec effet au 1er juil. 2008 (RO 2008 1895).
+[^59]: Les mod. peuvent être consultées au RO 2002 1122.
