@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2026-10-14"
-source: "https://www.lexfind.ch/tolv/262773/fr"
+version: "2026-11-17"
+source: "https://www.lexfind.ch/tolv/263624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 14 octobre 2026
+Dernières modifications au 17 novembre 2026
 
 Règlement d'exécution de la loi
 sur la restauration, le débit de
@@ -432,7 +432,7 @@ possèdent les connaissances nécessaires au regard des buts poursuivis par la l
 a notamment les missions suivantes :
 a) élaborer le plan d'étude pour les examens de diplôme et de diplôme partiel;
 b) actualiser le plan d'étude, notamment en raison de modifications légales ou de l’évolution d’autres
-conditions cadres des secteurs concernés;
+conditions-cadres des secteurs concernés;
 c) déterminer les données légales, réglementaires et documentaires qui doivent servir de base aux questions
 figurant dans les épreuves ainsi que les supports à la disposition des candidats lors de l’examen;
 d) préparer les épreuves d’examen, les corriger, les évaluer et statuer sur les résultats d’ensemble des
@@ -629,8 +629,8 @@ d’autorisation sollicitée et la catégorie de l’établissement, parmi les a
 a) autorités de police (autorités cantonales et municipales), notamment pour les aspects liés à l'ordre public;
 b) service du médecin cantonal, pour les aspects de santé publique en lien avec l’article 31, alinéa 8, de la
 loi;
-c) service de la consommation et des affaires vétérinaires, pour les aspects liés à la sécurité et à l'hygiène
-alimentaires;
+c) direction de la sécurité sanitaire et de la santé environnementale (19), pour les aspects liés à la sécurité et à
+l'hygiène alimentaires;
 d) service de l'air, du bruit et des rayonnements non ionisants, pour les aspects environnementaux;
 e) direction de l’inspection du travail(13), pour les aspects liés à la santé et à la sécurité des travailleurs, ainsi
 que des conditions de travail;
@@ -1698,6 +1698,8 @@ phr. 1, 33/6, 33/7, 33/8, 33/12, 33/15,
 16. n. : 7A
 17. n.t. : rectification selon 7C/1, B 2 05 (3/1)
 18. n.t. : 46/3
+19. n.t. : rectification selon 7C/1, B 2 05
+(31/7c)
 
 03.09.2019
 
@@ -1720,11 +1722,13 @@ phr. 1, 33/6, 33/7, 33/8, 33/12, 33/15,
 21.01.2026
 27.02.2026
 07.10.2026
+17.11.2026
 
 01.01.2025
 21.05.2025
 28.01.2026
 27.02.2026
 14.10.2026
+17.11.2026
 
 Source SILGENEVE PUBLIC, 25
