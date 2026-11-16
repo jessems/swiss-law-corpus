@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 25.03"
 title: "Règlement sur l'organisation des offices cantonaux chargés de l’agriculture, de la nature et de l’eau"
 lang: "fr"
-version: "2026-06-24"
-source: "https://www.lexfind.ch/tolv/260709/fr"
+version: "2026-11-17"
+source: "https://www.lexfind.ch/tolv/263660/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31349"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 5 25.03: Règlement sur l'organisation des offices cantonaux chargés de 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 24 juin 2026
+Dernières modifications au 17 novembre 2026
 
 Règlement sur l'organisation des
 offices cantonaux chargés de
@@ -78,9 +78,9 @@ Art. 1A(7) Dissémination dans l'environnement
 41, 46, alinéa 4, 49, 51, 52 et 56, alinéa 2, de l'ordonnance fédérale sur l'utilisation d'organismes dans
 l'environnement, du 10 septembre 2008.
 2 Il assure le contrôle ultérieur au sens des articles 47 et 48 de l'ordonnance fédérale sur l'utilisation
-d'organismes dans l'environnement, du 10 septembre 2008, dans les cas où le service du pharmacien cantonal
-ou le service de la consommation et des affaires vétérinaires ne l’effectuent pas déjà en vertu d’autres
-prescriptions.
+d'organismes dans l'environnement, du 10 septembre 2008, dans les cas où la direction de la santé publique(12)
+ou la direction de la sécurité sanitaire et de la santé environnementale (12) ne l’effectuent pas déjà en vertu
+d’autres prescriptions.
 
 Chapitre II
 
@@ -454,6 +454,8 @@ chap. III, 10 phr. 1, 11 phr. 1, 12/1, 13,
 10. n.t. : 6/d, 8 phr 1, 8/d
 11. n. : 12A, 12B, 12C, 12D, 14A/2, 14A/3;
 n.t. : 12
+12. n.t. : rectification selon 7C/1, B 2 05
+(1A/2)
 
 Date
 d'adoption
@@ -496,5 +498,9 @@ vigueur
 01.01.2026
 17.06.2026
 24.06.2026
+
+17.11.2026
+
+17.11.2026
 
 Source SILGENEVE PUBLIC, 7
