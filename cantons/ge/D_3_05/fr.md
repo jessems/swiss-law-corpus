@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/261979/fr"
+version: "2026-11-17"
+source: "https://www.lexfind.ch/tolv/263621/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2026
+Dernières modifications au 17 novembre 2026
 
 Loi générale sur les contributions
 publiques
@@ -293,7 +293,7 @@ la réception de la requête de l’aliénateur.
 physiques ou le bénéfice des personnes morales, la somme à consigner correspond au montant du bénéfice
 résultant de l’opération multiplié par le taux maximum de l’impôt sur le revenu ou le bénéfice, compte tenu des
 centimes additionnels cantonaux et communaux. L’aliénateur peut être dispensé de la consignation moyennant
-remise d’une garantie bancaire dont les termes et conditions sont fixés par le département.(225)
+remise d’une garantie bancaire dont les termes et conditions sont fixés par le département. (225)
 Art. 86B(187) Provision
 1 Le bénéfice réalisé par le promoteur d’une opération immobilière soumise à la loi générale sur le logement et
 la protection des locataires, du 4 décembre 1977, peut être affecté à la constitution d’une provision.
@@ -1087,7 +1087,7 @@ f) les procès-verbaux des employés et fonctionnaires régulièrement autorisé
 g) les actes émanant des autorités législatives et administratives du canton ou d’autorités étrangères;
 h) les actes ayant une date certaine antérieure au 20 novembre 1816;
 i) les ventes publiques de meubles faites par les établissements de charité;
-j) les actes de nomination des tuteurs d’enfants et des curateurs; (241)
+j) les actes de nomination des tuteurs d’enfants et des curateurs;(241)
 k) les règlements de comptes, reconnaissances, papiers, comptes et autres documents servant à établir la
 comptabilité des tuteurs d’enfants et des curateurs;(241)
 l) les actes, titres, pièces et documents décrits dans un inventaire;
@@ -1181,7 +1181,7 @@ civile, l’inventaire est valable pour le département, à la condition que ce 
 et à toutes vacations ultérieures.
 3 Le juge de paix ou le notaire procèdent conformément aux articles 106 à 109 de la loi d'application du code
 civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, et consignent toutes observations
-faites par le représentant du département. L'Etat peut toujours faire compléter l'inventaire.(241)
+faites par le représentant du département. L'Etat peut toujours faire compléter l'inventaire. (241)
 4 La signature de l’inventaire officiel par les héritiers ne comporte pas pour eux l’acceptation de la succession.
 5 L’inventaire doit être clos dans le mois du décès; ce délai peut être prolongé par le juge de paix.
 6 Les dispositions ci-dessus sont applicables aux successions de personnes ayant leur domicile à Genève qui
@@ -1772,7 +1772,7 @@ et perception afférentes aux impôts dus pour ce même exercice. Elle s’appli
 la perception des centimes additionnels complémentaires (frais de perception, remises et irrécouvrables).
 Art. 304(258) Modalités de perception et de répartition
 Le département perçoit et répartit les centimes additionnels complémentaires en suivant les mêmes modalités
-que celle prévues pour les centimes additionnels communaux afférents aux impôts sur les personnes morales,
+que celles prévues pour les centimes additionnels communaux afférents aux impôts sur les personnes morales,
 au sens du titre II de la 2e partie de la présente loi.
 [Art. 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310,
 310A, 310B, 310C, 310D, 311](258)
@@ -1852,7 +1852,7 @@ vertu des lois en vigueur, est poursuivi contre la partie d’après le mode fix
 contributions directes.
 2 Les frais faits d'office par les communes pour l'entretien ou la correction des chemins privés sont privilégiés
 sur l'immeuble et recouvrés conformément à l'article 36 de la loi relative à la perception et aux garanties des
-impôts des personnes physiques et des personnes morales, du 26 juin 2008.(225)
+impôts des personnes physiques et des personnes morales, du 26 juin 2008. (225)
 
 Titre VIII
 
@@ -1868,7 +1868,7 @@ Source SILGENEVE PUBLIC, 30
 
 rsGE D 3 05: Loi générale sur les contributions publiques (LCP)
 c) le titre I (Droits d’enregistrement, de transcription et de timbre) de la loi générale sur les contributions
-publiques, du 9 novembre 1887, collationnée suivant arrêté législatif du 13 mai 1908, à l’exception des
+publiques, du 9 novembre 1887, collationnée suivant l’arrêté législatif du 13 mai 1908, à l’exception des
 articles 215 à 228 et de la loi du 17 juin 1941, lesquels sont maintenus sous réserve de la loi fédérale sur
 les droits de timbre, du 4 octobre 1917;
 d) la loi du 15 juin 1891, modifiant la loi générale du 9 novembre 1887 sur les contributions publiques;
@@ -1983,11 +1983,11 @@ frontières, de garde de l'environnement et de sauvetage.
 2 Sont réservés les privilèges fiscaux accordés en vertu de l'article 2, alinéa 2, de la loi fédérale sur les
 privilèges, les immunités et les facilités, ainsi que sur les aides financières accordés par la Suisse en tant qu’Etat
 hôte, du 22 juin 2007.
-3 Pour bénéficier de l'exonération, le détenteur doit présenter les documents justifiant l'exonération au service
-de la consommation et des affaires vétérinaires.
+3 Pour bénéficier de l'exonération, le détenteur doit présenter les documents justifiant l'exonération à la direction
+de la sécurité sanitaire et de la santé environnementale(267).
 Art. 395(237) Collaboration entre autorités
-1 Le département chargé du service de la consommation et des affaires vétérinaires transmet au département (251)
-les données nécessaires à la taxation et à la perception de l'impôt.
+1 Le département chargé de la direction de la sécurité sanitaire et de la santé environnementale (267) transmet au
+département(251) les données nécessaires à la taxation et à la perception de l'impôt.
 2 Ces données, de nature fiscale, sont consignées dans un fichier constitué sur la base de la banque de données
 visée à l'article 34 de la loi sur les chiens, du 18 mars 2011.
 3 Les départements concernés se communiquent toute information nécessaire à la mise à jour du fichier
@@ -2236,7 +2236,7 @@ b) les véhicules des forains;
 c) (262)
 d) les véhicules spécialement aménagés pour le transport professionnel de personnes en situation de
 handicap utilisés pour exercer les activités régies par la loi sur les taxis et les voitures de transport avec
-chauffeur, du 28 janvier 2022, pour une durée correspondant aux frais de transformation engagés.(256)
+chauffeur, du 28 janvier 2022, pour une durée correspondant aux frais de transformation engagés. (256)
 Art. 427 Plaques interchangeables
 Lorsqu’un jeu de plaques de contrôle interchangeables est délivré pour plusieurs véhicules qui n’utilisent jamais
 simultanément la voie publique, l’impôt n’est perçu que sur celui de ces véhicules qui est le plus fortement taxé.
@@ -2281,7 +2281,7 @@ canton de Genève.
 Art. 433(115) Débiteur
 L’impôt est dû par le détenteur du bateau.
 Art. 433A(115) Paiement de l’impôt
-1 L’impôt est payable en une fois par période annuelle, avant le 31 mars. (228)
+1 L’impôt est payable en une fois par période annuelle, avant le 31 mars.(228)
 2 Si le permis de navigation est délivré en cours d’année fiscale, l’impôt est dû dès le premier jour du mois où
 l’immatriculation a lieu et est calculé jusqu’au 31 mars de l’année suivante.(228)
 3 Lorsque le permis de navigation est remis à l’autorité émettrice, l’impôt cesse d’être dû et le montant
@@ -2441,7 +2441,7 @@ communes au titre de la taxe professionnelle communale, au sens du titre III de 
 de la présente loi, sur les exercices 2020, 2021 et 2022.(258)
 4 Lors de la première année de cette période transitoire, la répartition en proportion de la production moyenne
 de la taxe professionnelle communale compte pour 90% et la répartition selon l’article 303 pour 10%; pour
-chaque année subséquente, ces pourcentages diminuent, respectivement augmentent de 10%.(258)
+chaque année subséquente, ces pourcentages diminuent, respectivement augmentent de 10%. (258)
 5 Lors des 6 premières années de cette période transitoire, les montants suivants sont versés aux communes
 de Bellevue, Meyrin et Versoix par le fonds intercommunal institué par la loi sur le renforcement de la
 péréquation financière intercommunale et le développement de l’intercommunalité, du 3 avril 2009, sans
@@ -3949,6 +3949,8 @@ a. : 426/2c
 265. n. : 415A, 459/6, 459/7
 266. n. : (d. : 422/3-6 >> 422/4-7) 422/3;
 n.t. : 422/2
+267. n.t. : rectification selon 7C/1, B 2 05
+(394/3, 395/1)
 
 23.06.2023
 29.08.2023
@@ -3971,5 +3973,9 @@ n.t. : 422/2
 21.11.2024
 13.12.2024
 01.01.2026
+
+17.11.2026
+
+17.11.2026
 
 Source SILGENEVE PUBLIC, 51
