@@ -3,190 +3,101 @@ jurisdiction: "GE"
 number: "K 4 25.02"
 title: "Règlement d’exécution de la loi fédérale sur les produits chimiques"
 lang: "fr"
-version: "2026-02-27"
-source: "https://www.lexfind.ch/tolv/259236/fr"
+version: "2026-11-17"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_k4_25p02.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31100"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE K 4 25.02: Règlement d’exécution de la loi fédérale sur les produits chimiques (RaLChim)
+**Dernières modifications au 17 novembre 2026**
 
-Source SILGENEVE PUBLIC
-
-Dernières modifications au 27 février 2026
-
-Règlement d’exécution de la loi
-fédérale sur les produits
-chimiques
-(RaLChim)
-
-K 4 25.02
+Règlement d’exécution de la loi fédérale sur les produits chimiques<br>(RaLChim)
 
 du 26 juillet 2006
+
 (Entrée en vigueur : 3 août 2006)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi fédérale sur la protection contre les substances et les préparations dangereuses (loi sur les produits
-chimiques), du 15 décembre 2000 (ci-après : la loi fédérale);
-vu l'ordonnance fédérale sur la protection contre les substances et les préparations dangereuses, du 5 juin
-2015 (ci-après : l’ordonnance fédérale sur les produits chimiques);(14)
+
+vu la loi fédérale sur la protection contre les substances et les préparations dangereuses (loi sur les produits chimiques), du 15 décembre 2000 (ci-après : la loi fédérale);
+
+vu l'ordonnance fédérale sur la protection contre les substances et les préparations dangereuses, du 5 juin 2015 (ci-après : l’ordonnance fédérale sur les produits chimiques);[^1]
+
 vu l'ordonnance fédérale concernant la mise sur le marché et l'utilisation des produits biocides, du 18 mai 2005;
-vu l'ordonnance fédérale sur la mise en circulation des produits phytosanitaires, du 12 mai 2010, (14)
+
+vu l'ordonnance fédérale sur la mise en circulation des produits phytosanitaires, du 12 mai 2010,[^1]
+
 arrête :
 
-Chapitre I
+# Chapitre I Autorités d'exécution et procédure
 
-Autorités d'exécution et procédure
+###### Art. 1 Autorités compétentes
 
-Art. 1
-Autorités compétentes
-1 Le département de la santé et des mobilités, soit pour lui le service de la consommation et des affaires
-vétérinaires, est l'autorité compétente pour l'exécution de la loi fédérale et des ordonnances fédérales dans le
-canton de Genève. Les alinéas 2, 3 et 4 du présent article sont réservés. (14)
-2 L’office cantonal de l’agriculture et de la nature du département du territoire est l'autorité compétente pour le
-contrôle des dispositions relatives à l'application des produits phytosanitaires en agriculture et horticulture
-productrice. En cas d'infraction à ces dispositions, il dénonce les faits au service de la consommation et des
-affaires vétérinaires afin que ce dernier prenne les mesures prévues par la loi fédérale. (14)
-3 Le service de l'air, du bruit et des rayonnements non ionisants du département du territoire est l'autorité
-compétente pour l'application de l'article 75, alinéa 6, de l'ordonnance fédérale sur les produits chimiques. (14)
-4 L'office cantonal de l'inspection et des relations du travail du département de l’économie, de l’emploi et de
-l’énergie(15) est l'autorité compétente pour le contrôle des dispositions relatives à la sécurité et à la santé des
-travailleurs découlant de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars
-1964, et de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, dans les entreprises et les
-établissements d'enseignement lors de l'utilisation de substances ou préparations, ainsi que prévu à l'article 25,
-alinéa 2, de la loi fédérale.
-Art. 2
-Echange d'informations et collaboration
-Les autorités d'exécution échangent toute information nécessaire à l'accomplissement de leurs tâches et
-collaborent afin de garantir une exécution optimale du règlement.
-Art. 3
-Contrôle ultérieur
-1 Dans le cadre du contrôle ultérieur, les autorités contrôlent, notamment par le biais d'inspections, toute
-personne physique ou morale utilisant des produits chimiques.
-2 Elles peuvent prélever des émoluments pour les inspections qu'elles effectuent en cas de non-respect réitéré
-des dispositions légales.
-3 L'émolument est de 250 francs par heure et par inspecteur.
-Art. 4
-Prélèvement d'échantillon
-1 A titre d'expertise, les autorités peuvent prélever des échantillons ainsi que prévu à l'article 42 de la loi fédérale.
-Source SILGENEVE PUBLIC, 1
+<sup>1</sup> Le département de la santé et des mobilités, soit pour lui la direction de la sécurité sanitaire et de la santé environnementale[^2], est l'autorité compétente pour l'exécution de la loi fédérale et des ordonnances fédérales dans le canton de Genève. Les alinéas 2, 3 et 4 du présent article sont réservés.[^1]
 
-rsGE K 4 25.02: Règlement d’exécution de la loi fédérale sur les produits chimiques (RaLChim)
-2 Elles peuvent les faire analyser, notamment par le service de la consommation et des affaires vétérinaires ou
+<sup>2</sup> L’office cantonal de l’agriculture et de la nature du département du territoire est l'autorité compétente pour le contrôle des dispositions relatives à l'application des produits phytosanitaires en agriculture et horticulture productrice. En cas d'infraction à ces dispositions, il dénonce les faits à la direction de la sécurité sanitaire et de la santé environnementale[^2] afin que cette dernière prenne les mesures prévues par la loi fédérale.[^1]
 
-le service de l'air, du bruit et des rayonnements non ionisants. Ces services sont consultés au préalable sur le
-choix des campagnes d'analyses.(8)
-3 Les services précités facturent les analyses non conformes directement à la personne auprès de laquelle
-l'échantillon a été prélevé.
-Art. 5
-Décisions et voie de recours
-Les décisions prises par les autorités cantonales d'exécution selon l'article 42 de la loi fédérale peuvent faire
-l'objet d'un recours auprès de la chambre administrative de la Cour de justice (4). Le recours est régi par l’article
-132 de la loi sur l'organisation judiciaire, du 26 septembre 2010 (4), et par la loi sur la procédure administrative,
-du 12 septembre 1985.
-Art. 6
-Tribunal pénal(4)
-Le Tribunal pénal(4) connaît des infractions prévues par la loi fédérale.
+<sup>3</sup> Le service de l'air, du bruit et des rayonnements non ionisants du département du territoire est l'autorité compétente pour l'application de l'article 75, alinéa 6, de l'ordonnance fédérale sur les produits chimiques.[^1]
 
-Chapitre II
+<sup>4</sup> L'office cantonal de l'inspection et des relations du travail du département de l’économie, de l’emploi et de l’énergie[^3] est l'autorité compétente pour le contrôle des dispositions relatives à la sécurité et à la santé des travailleurs découlant de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, et de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, dans les entreprises et les établissements d'enseignement lors de l'utilisation de substances ou préparations, ainsi que prévu à l'article 25, alinéa 2, de la loi fédérale.
 
-Dispositions finales et transitoires
+###### Art. 2 Echange d'informations et collaboration
 
-Art. 7
-Clause abrogatoire
-Le règlement d'exécution de la loi fédérale sur le commerce des toxiques et de son ordonnance d'exécution,
-du 21 février 1973, est abrogé.
-Art. 8
-Entrée en vigueur
+Les autorités d'exécution échangent toute information nécessaire à l'accomplissement de leurs tâches et collaborent afin de garantir une exécution optimale du règlement.
+
+###### Art. 3 Contrôle ultérieur
+
+<sup>1</sup> Dans le cadre du contrôle ultérieur, les autorités contrôlent, notamment par le biais d'inspections, toute personne physique ou morale utilisant des produits chimiques.
+
+<sup>2</sup> Elles peuvent prélever des émoluments pour les inspections qu'elles effectuent en cas de non-respect réitéré des dispositions légales.
+
+<sup>3</sup> L'émolument est de 250 francs par heure et par inspecteur.
+
+###### Art. 4 Prélèvement d'échantillon
+
+<sup>1</sup> A titre d'expertise, les autorités peuvent prélever des échantillons ainsi que prévu à l'article 42 de la loi fédérale.
+
+<sup>2</sup> Elles peuvent les faire analyser, notamment par la direction de la sécurité sanitaire et de la santé environnementale[^2] ou le service de l'air, du bruit et des rayonnements non ionisants. Ces derniers sont consultés au préalable sur le choix des campagnes d'analyses.[^4]
+
+<sup>3</sup> Les services précités facturent les analyses non conformes directement à la personne auprès de laquelle l'échantillon a été prélevé.
+
+###### Art. 5 Décisions et voie de recours
+
+Les décisions prises par les autorités cantonales d'exécution selon l'article 42 de la loi fédérale peuvent faire l'objet d'un recours auprès de la chambre administrative de la Cour de justice[^5]. Le recours est régi par l’article 132 de la loi sur l'organisation judiciaire, du 26 septembre 2010[^5], et par la loi sur la procédure administrative, du 12 septembre 1985.
+
+###### Art. 6 Tribunal pénal[^5]
+
+Le Tribunal pénal[^5] connaît des infractions prévues par la loi fédérale.
+
+# Chapitre II Dispositions finales et transitoires
+
+###### Art. 7 Clause abrogatoire
+
+Le règlement d'exécution de la loi fédérale sur le commerce des toxiques et de son ordonnance d'exécution, du 21 février 1973, est abrogé.
+
+###### Art. 8 Entrée en vigueur
+
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
-RSG
+# Tableau des modifications
 
-Intitulé
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| K 4 25.02 R d’exécution de la loi fédérale sur les produits chimiques | 26.07.2006 | 03.08.2006 |
 
-K 4 25.02 R d’exécution de la loi fédérale
-sur les produits chimiques
-Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (1/2,
-1/3, 4/2)
-2. n.t. : rectification selon 7C/1, B 2 05 (1/1,
-1/2, 1/3)
-3. n.t. : 1/3
-4. n.t. : rectification selon 7C/1, B 2 05 (5,
-6 (note), 6)
-5. n.t. : rectification selon 7C/1, B 2 05 (1/2,
-1/3)
-6. n.t. : rectification selon 7C/1, B 2 05 (1/1,
-1/2, 1/3, 1/4)
-7. n.t. : 1/2
-8. n.t. : 1/3, 4/2
-9. n.t. : rectification selon 7C/1, B 2 05 (1/1,
-1/2, 1/3, 1/4)
-10. n.t. : rectification selon 7C/1, B 2 05 (1/2)
-11. n.t. : rectification selon 7C/1, B 2 05 (1/1,
-1/4)
-12. n.t. : rectification selon 7C/1, B 2 05 (1/1,
-1/4)
-13. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-14. n.t. : 2°cons., 4°cons., 1/1, 1/2, 1/3
-15. n.t. : rectification selon 7C/1, B 2 05 (1/4)
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-26.07.2006
-
-03.08.2006
-
-11.11.2008
-
-11.11.2008
-
-18.05.2010
-
-18.05.2010
-
-22.12.2010
-01.01.2011
-
-01.01.2011
-01.01.2011
-
-03.09.2012
-
-03.09.2012
-
-15.05.2014
-
-15.05.2014
-
-25.11.2015
-15.06.2016
-04.09.2018
-
-17.05.2016
-01.07.2016
-04.09.2018
-
-18.02.2019
-14.05.2019
-
-18.02.2019
-14.05.2019
-
-31.08.2021
-
-31.08.2021
-
-29.08.2023
-27.03.2024
-27.02.2026
-
-29.08.2023
-03.04.2024
-27.02.2026
-
-Source SILGENEVE PUBLIC, 2
+[^1]: *n.t.* : 2°cons., 4°cons., 1/1, 1/2, 1/3 (adopté 27.03.2024, en vigueur 03.04.2024)
+[^2]: *n.t.* : rectification selon 7C/1, B 2 05 (1/1, 1/2, 4/2) (adopté 17.11.2026, en vigueur 17.11.2026)
+[^3]: *n.t.* : rectification selon 7C/1, B 2 05 (1/4) (adopté 27.02.2026, en vigueur 27.02.2026)
+[^4]: *n.t.* : 1/3, 4/2 (adopté 15.06.2016, en vigueur 01.07.2016)
+[^5]: *n.t.* : rectification selon 7C/1, B 2 05 (5, 6 (note), 6) (adopté 01.01.2011, en vigueur 01.01.2011)
+[^6]: *n.t.* : rectification selon 7C/1, B 2 05 (1/2, 1/3, 4/2) (adopté 11.11.2008, en vigueur 11.11.2008)
+[^7]: *n.t.* : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3) (adopté 18.05.2010, en vigueur 18.05.2010)
+[^8]: *n.t.* : 1/3 (adopté 22.12.2010, en vigueur 01.01.2011)
+[^9]: *n.t.* : rectification selon 7C/1, B 2 05 (1/2, 1/3) (adopté 03.09.2012, en vigueur 03.09.2012)
+[^10]: *n.t.* : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3, 1/4) (adopté 15.05.2014, en vigueur 15.05.2014)
+[^11]: *n.t.* : 1/2 (adopté 25.11.2015, en vigueur 17.05.2016)
+[^12]: *n.t.* : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3, 1/4) (adopté 04.09.2018, en vigueur 04.09.2018)
+[^13]: *n.t.* : rectification selon 7C/1, B 2 05 (1/2) (adopté 18.02.2019, en vigueur 18.02.2019)
+[^14]: *n.t.* : rectification selon 7C/1, B 2 05 (1/1, 1/4) (adopté 14.05.2019, en vigueur 14.05.2019)
+[^15]: *n.t.* : rectification selon 7C/1, B 2 05 (1/1, 1/4) (adopté 31.08.2021, en vigueur 31.08.2021)
+[^16]: *n.t.* : rectification selon 7C/1, B 2 05 (1/1) (adopté 29.08.2023, en vigueur 29.08.2023)
