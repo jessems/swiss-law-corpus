@@ -3,248 +3,204 @@ jurisdiction: "GE"
 number: "K 1 70.14"
 title: "Règlement sur les substances dangereuses dans l'environnement bâti"
 lang: "fr"
-version: "2026-05-05"
-source: "https://www.lexfind.ch/tolv/260124/fr"
+version: "2026-11-17"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_k1_70p14.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30956"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE K 1 70.14: Règlement sur les substances dangereuses dans l'environnement bâti (RSDEB)
+**Dernières modifications au 17 novembre 2026**
 
-Source SILGENEVE PUBLIC
-
-Dernières modifications au 5 mai 2026
-
-Règlement sur les substances
-dangereuses dans
-l'environnement bâti
-(RSDEB)
-
-K 1 70.14
+Règlement sur les substances dangereuses dans l'environnement bâti<br>(RSDEB)
 
 du 10 septembre 2008
+
 (Entrée en vigueur : 18 septembre 2008)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
+
 vu la constitution de la République et canton de Genève, du 24 mai 1847;
+
 vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983;
-vu la loi fédérale sur la protection contre les substances et les préparations dangereuses, du 15 décembre
-2000;
+
+vu la loi fédérale sur la protection contre les substances et les préparations dangereuses, du 15 décembre 2000;
+
 vu la loi fédérale sur l’assurance-accidents, du 20 mars 1981;
+
 vu la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964;
+
 vu l'ordonnance fédérale sur la protection de l'air, du 16 décembre 1985;
+
 vu l'ordonnance fédérale sur le traitement des déchets, du 10 décembre 1990;
+
 vu l'ordonnance fédérale sur les mouvements de déchets, du 22 juin 2005;
+
 vu l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques, du 18 mai 2005;
-vu l'ordonnance fédérale sur la protection contre les substances et les préparations dangereuses, du 18 mai
-2005;
+
+vu l'ordonnance fédérale sur la protection contre les substances et les préparations dangereuses, du 18 mai 2005;
+
 vu l'ordonnance fédérale sur la radioprotection, du 22 juin 1994;
+
 vu la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997,
+
 arrête :
 
-Chapitre I
+# Chapitre I Dispositions générales
 
-Dispositions générales
+###### Art. 1 But
 
-Art. 1
-But
-Le présent règlement a pour but de désigner les autorités d'exécution en matière de substances dangereuses
-et autres substances dans l'environnement bâti et de définir les prestations fournies par le canton sur la base
-des législations fédérale et cantonale en la matière.
-Art. 2
-Compétences
-1 Le département chargé de la protection de l'environnement (ci-après : département) est chargé de l’exécution
-du présent règlement.
-2 Le service de l'air, du bruit et des rayonnements non ionisants (ci-après : service) est le service spécialisé de
-la protection de l'environnement.(4)
-3 Les compétences des autres services du domaine de la protection de l'environnement et du service du
-pharmacien cantonal sont réservées.
-4 Le service peut confier certaines tâches d'exécution à des tiers, notamment des analyses et prélèvements.
-Art. 3
-Missions du service
-1 Le service s'assure du respect de la législation en matière de substances dangereuses et autres substances
-dans l'environnement bâti et de l'application correcte des directives émises par les autorités fédérales; il élabore
-les éventuelles directives cantonales complémentaires.
-2 Il accomplit les tâches et prend les mesures prévues dans le présent règlement.
-3 Il collabore avec les services cantonaux concernés, en particulier l'office cantonal de l'inspection et des
-relations du travail, l’office des autorisations de construire, l’office cantonal de la protection de la population et
-Source SILGENEVE PUBLIC, 1
+Le présent règlement a pour but de désigner les autorités d'exécution en matière de substances dangereuses et autres substances dans l'environnement bâti et de définir les prestations fournies par le canton sur la base des législations fédérale et cantonale en la matière.
 
-rsGE K 1 70.14: Règlement sur les substances dangereuses dans l'environnement bâti (RSDEB)
-des affaires militaires, le service du pharmacien cantonal, le service de géologie, sols et déchets et le service
-de prévention et de santé au travail(7).
-Art. 4
-Définitions
-1 Les substances dangereuses dans l'environnement bâti sont l'amiante, les biphényles polychlorés (PCB) et
-les substances figurant dans l'annexe 1 de l'ordonnance fédérale sur la réduction des risques liés aux produits
-chimiques, du 18 mai 2005.
-2 Les autres substances sont celles qui se trouvent dans l'air ambiant et qui, à certaines doses, présentent un
-danger pour les personnes. Ce sont, en particulier, les composés organiques volatils (COV), le monoxyde de
-carbone (CO), le formaldéhyde, le gaz radon et les poussières de métaux.
-Art. 5
-Accès aux bâtiments et chantiers
-1 Le département est habilité à effectuer les visites, les prélèvements et les enquêtes nécessaires à l'application
-du présent règlement, sur l'ensemble du territoire cantonal.
-2 Les détenteurs des bâtiments et les exploitants des chantiers doivent permettre en tout temps l'accès aux
-représentants du département.
+###### Art. 2 Compétences
 
-Chapitre II
+<sup>1</sup> Le département chargé de la protection de l'environnement (ci-après : département) est chargé de l’exécution du présent règlement.
 
-Prestations
+<sup>2</sup> Le service de l'air, du bruit et des rayonnements non ionisants (ci-après : service) est le service spécialisé de la protection de l'environnement.[^1]
 
-Art. 6
-Plan de mesures
-1 Le département établit le plan des mesures nécessaires en matière de substances dangereuses et autres
-substances dans l'environnement bâti.
-2 Le Conseil d'Etat arrête le plan de mesures proposé. (6)
-3 Le département est chargé du suivi du plan de mesures.
-4 Il prépare, à l'intention du Conseil d'Etat, un bilan tous les 4 ans et, au besoin, une révision du plan de mesures.
-Art. 7
-Information du public et des autorités
-1 Le département informe et conseille les particuliers, les autorités cantonales et communales et les
-établissements publics en matière de substances dangereuses et autres substances dans l'environnement bâti.
-2 Il informe des résultats des relevés et des analyses portant sur la qualité de l'air ambiant des locaux l'organe
-fédéral de réception des notifications des produits chimiques conformément à l'ordonnance fédérale sur la
-protection contre les substances et les préparations dangereuses, du 18 mai 2005.
-Art. 8
-Campagnes d'information des corps de métier concernés
-Le département organise, en coordination avec l'office cantonal de l'inspection et des relations du travail, des
-campagnes d'information et de sensibilisation des corps de métier concernés par les substances dangereuses
-dans l'environnement bâti.
-Art. 9
-Expertises
-1 Le département peut effectuer, en tout temps ou sur demande, des expertises des matériaux présents dans
-l'environnement bâti, y compris lors de travaux portant sur des bâtiments existants.
-2 Il peut effectuer, en tout temps ou sur demande, des expertises de la qualité de l'air ambiant des locaux.
-3 Il rend un rapport d'expertise qui comprend une analyse des risques et des propositions d'éléments de gestion
-du risque; le rapport est transmis aux services fédéraux et cantonaux concernés.
-4 Il peut établir des directives, des normes techniques et des listes de spécialistes recommandés en matière
-d'expertise de substances dangereuses et d'autres substances dans l'environnement bâti.
-Art. 10
-Analyses et prélèvements
-1 Le département procède aux analyses qui lui sont confiées par le service du pharmacien cantonal dans le
-cadre de l'application de la loi fédérale sur la protection contre les substances et les préparations dangereuses,
-du 15 décembre 2000, et de ses ordonnances d'application.
-2 Il participe, en collaboration avec le service du pharmacien cantonal, aux choix des campagnes fédérales
-d'analyses et à leur mise en œuvre.
-3 Il peut effectuer des analyses et des prélèvements en tout temps ou sur demande des autorités fédérales,
-cantonales et communales ainsi que des particuliers.
-4 Les analyses suivantes sont notamment effectuées par le service :
-a) amiante dans les matériaux;
-b) amiante dans l'air, prélèvement VDI;
-c) solvants dans l'air;
-d) brouillards d'huile;
-Source SILGENEVE PUBLIC, 2
+<sup>3</sup> Les compétences des autres services du domaine de la protection de l'environnement et de la direction de la santé publique[^2] sont réservées.
 
-rsGE K 1 70.14: Règlement sur les substances dangereuses dans l'environnement bâti (RSDEB)
-e) composés organiques volatils (COV) dans l'air;
-f) composés carbonylés dans l'air;
-g) métaux dans l'air prélevés sur filtre (ICP/MS);
-h) métaux dans plastiques, bois, peintures (ICP/MS);
-i) biphényles polychlorés (PCB) dans joints de mastic;
-j) biphényles polychlorés (PCP) et tétrachlorophénol (TeCP) dans bois, cuir et textiles;
-k) poussières fines et ultrafines dans l'air.
-Art. 11
-Experts agréés en matière de diagnostic amiante
-1 Le département établit une liste des experts agréés en matière de diagnostic de présence d'amiante.
-2 Les conditions pour obtenir l'agrément du département sont les suivantes :
-a) être au bénéfice d'une formation reconnue par le service;
-b) établir son diagnostic sur la base du cahier des charges de l'expertise établi par le service.
-3 Le département peut en tout temps contrôler la qualité du diagnostic d'un expert agréé. En cas de mauvais
-diagnostic répété, le département peut retirer son agrément et retirer l'expert de la liste.
-Art. 12
-Liste des bâtiments contenant de l'amiante floqué
-1 Le département met à jour, en fonction des nouveaux assainissements, la liste élaborée par l'Office fédéral
-de l'environnement en mars 1985 répertoriant un certain nombre de bâtiments contenant de l'amiante floqué
-sur le territoire du canton.
-2 Le département la met à jour en fonction des nouveaux assainissements.
+<sup>4</sup> Le service peut confier certaines tâches d'exécution à des tiers, notamment des analyses et prélèvements.
 
-Chapitre III
+###### Art. 3 Missions du service
 
-Mesures et émoluments
+<sup>1</sup> Le service s'assure du respect de la législation en matière de substances dangereuses et autres substances dans l'environnement bâti et de l'application correcte des directives émises par les autorités fédérales; il élabore les éventuelles directives cantonales complémentaires.
 
-Art. 13
-Nature des mesures
-1 Le département prend les mesures nécessaires en cas de présence ou de suspicion de présence de
-substances dangereuses et d'autres substances dans l'environnement bâti.
-2 Il peut notamment ordonner :
-a) la mesure de la concentration de fibres d'amiante respirables (FAR) dans l'air selon la méthode VDI;
-b) la mesure de la concentration de gaz radon et les assainissements nécessaires selon l'ordonnance
-fédérale sur la radioprotection, du 22 juin 1994;
-c) les mesures nécessaires selon l'ordonnance fédérale sur la réduction des risques liés aux produits
-chimiques, du 18 mai 2005.
-3 En cas de diagnostic de présence de substances dangereuses dans l'environnement bâti, le département peut
-notamment ordonner :
-a) la pose d'une étiquette d'avertissement sur les éléments de construction contenant des substances
-dangereuses;
-b) la prise de mesures permettant de rendre les substances dangereuses inaccessibles;
-c) la prise de précautions particulières lors de travaux ou de la maintenance des bâtiments;
-d) l'arrêt d'un chantier;
-e) l'enlèvement des substances dangereuses.
-4 Il notifie aux intéressés les mesures qu'il ordonne par lettre recommandée. Il fixe un délai pour leur exécution,
-à moins que l'urgence ne soit invoquée.
-5 Le département peut également émettre des recommandations.
-Art. 14
-Frais des mesures
-Le propriétaire d'une construction ou d'une installation supporte les frais des mesures ordonnées en cas de
-présence de substances dangereuses ou pour en déterminer la présence dans ladite construction ou
-installation.
-Art. 15(5) Emoluments
-Le règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de
-toxicologie de l'environnement bâti, du 12 septembre 2018, régit la perception des émoluments.
+<sup>2</sup> Il accomplit les tâches et prend les mesures prévues dans le présent règlement.
 
-Chapitre IV
+<sup>3</sup> Il collabore avec les services cantonaux concernés, en particulier l'office cantonal de l'inspection et des relations du travail, l’office des autorisations de construire, l’office cantonal de la protection de la population et des affaires militaires, la direction de la santé publique[^2], le service de géologie, sols et déchets et le service de prévention et de santé au travail[^3].
 
-Dispositions finales et transitoires
+###### Art. 4 Définitions
 
-Art. 16
-Entrée en vigueur
+<sup>1</sup> Les substances dangereuses dans l'environnement bâti sont l'amiante, les biphényles polychlorés (PCB) et les substances figurant dans l'annexe 1 de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques, du 18 mai 2005.
+
+<sup>2</sup> Les autres substances sont celles qui se trouvent dans l'air ambiant et qui, à certaines doses, présentent un danger pour les personnes. Ce sont, en particulier, les composés organiques volatils (COV), le monoxyde de carbone (CO), le formaldéhyde, le gaz radon et les poussières de métaux.
+
+###### Art. 5 Accès aux bâtiments et chantiers
+
+<sup>1</sup> Le département est habilité à effectuer les visites, les prélèvements et les enquêtes nécessaires à l'application du présent règlement, sur l'ensemble du territoire cantonal.
+
+<sup>2</sup> Les détenteurs des bâtiments et les exploitants des chantiers doivent permettre en tout temps l'accès aux représentants du département.
+
+# Chapitre II Prestations
+
+###### Art. 6 Plan de mesures
+
+<sup>1</sup> Le département établit le plan des mesures nécessaires en matière de substances dangereuses et autres substances dans l'environnement bâti.
+
+<sup>2</sup> Le Conseil d'Etat arrête le plan de mesures proposé.[^4]
+
+<sup>3</sup> Le département est chargé du suivi du plan de mesures.
+
+<sup>4</sup> Il prépare, à l'intention du Conseil d'Etat, un bilan tous les 4 ans et, au besoin, une révision du plan de mesures.
+
+###### Art. 7 Information du public et des autorités
+
+<sup>1</sup> Le département informe et conseille les particuliers, les autorités cantonales et communales et les établissements publics en matière de substances dangereuses et autres substances dans l'environnement bâti.
+
+<sup>2</sup> Il informe des résultats des relevés et des analyses portant sur la qualité de l'air ambiant des locaux l'organe fédéral de réception des notifications des produits chimiques conformément à l'ordonnance fédérale sur la protection contre les substances et les préparations dangereuses, du 18 mai 2005.
+
+###### Art. 8 Campagnes d'information des corps de métier concernés
+
+Le département organise, en coordination avec l'office cantonal de l'inspection et des relations du travail, des campagnes d'information et de sensibilisation des corps de métier concernés par les substances dangereuses dans l'environnement bâti.
+
+###### Art. 9 Expertises
+
+<sup>1</sup> Le département peut effectuer, en tout temps ou sur demande, des expertises des matériaux présents dans l'environnement bâti, y compris lors de travaux portant sur des bâtiments existants.
+
+<sup>2</sup> Il peut effectuer, en tout temps ou sur demande, des expertises de la qualité de l'air ambiant des locaux.
+
+<sup>3</sup> Il rend un rapport d'expertise qui comprend une analyse des risques et des propositions d'éléments de gestion du risque; le rapport est transmis aux services fédéraux et cantonaux concernés.
+
+<sup>4</sup> Il peut établir des directives, des normes techniques et des listes de spécialistes recommandés en matière d'expertise de substances dangereuses et d'autres substances dans l'environnement bâti.
+
+###### Art. 10 Analyses et prélèvements
+
+<sup>1</sup> Le département procède aux analyses qui lui sont confiées par la direction de la santé publique[^2] dans le cadre de l'application de la loi fédérale sur la protection contre les substances et les préparations dangereuses, du 15 décembre 2000, et de ses ordonnances d'application.
+
+<sup>2</sup> Il participe, en collaboration avec la direction de la santé publique[^2], aux choix des campagnes fédérales d'analyses et à leur mise en œuvre.
+
+<sup>3</sup> Il peut effectuer des analyses et des prélèvements en tout temps ou sur demande des autorités fédérales, cantonales et communales ainsi que des particuliers.
+
+<sup>4</sup> Les analyses suivantes sont notamment effectuées par le service :
+
+- a) amiante dans les matériaux;
+- b) amiante dans l'air, prélèvement VDI;
+- c) solvants dans l'air;
+- d) brouillards d'huile;
+- e) composés organiques volatils (COV) dans l'air;
+- f) composés carbonylés dans l'air;
+- g) métaux dans l'air prélevés sur filtre (ICP/MS);
+- h) métaux dans plastiques, bois, peintures (ICP/MS);
+- i) biphényles polychlorés (PCB) dans joints de mastic;
+- j) biphényles polychlorés (PCP) et tétrachlorophénol (TeCP) dans bois, cuir et textiles;
+- k) poussières fines et ultrafines dans l'air.
+
+###### Art. 11 Experts agréés en matière de diagnostic amiante
+
+<sup>1</sup> Le département établit une liste des experts agréés en matière de diagnostic de présence d'amiante.
+
+<sup>2</sup> Les conditions pour obtenir l'agrément du département sont les suivantes :
+
+- a) être au bénéfice d'une formation reconnue par le service;
+- b) établir son diagnostic sur la base du cahier des charges de l'expertise établi par le service.
+
+<sup>3</sup> Le département peut en tout temps contrôler la qualité du diagnostic d'un expert agréé. En cas de mauvais diagnostic répété, le département peut retirer son agrément et retirer l'expert de la liste.
+
+###### Art. 12 Liste des bâtiments contenant de l'amiante floqué
+
+<sup>1</sup> Le département met à jour, en fonction des nouveaux assainissements, la liste élaborée par l'Office fédéral de l'environnement en mars 1985 répertoriant un certain nombre de bâtiments contenant de l'amiante floqué sur le territoire du canton.
+
+<sup>2</sup> Le département la met à jour en fonction des nouveaux assainissements.
+
+# Chapitre III Mesures et émoluments
+
+###### Art. 13 Nature des mesures
+
+<sup>1</sup> Le département prend les mesures nécessaires en cas de présence ou de suspicion de présence de substances dangereuses et d'autres substances dans l'environnement bâti.
+
+<sup>2</sup> Il peut notamment ordonner :
+
+- a) la mesure de la concentration de fibres d'amiante respirables (FAR) dans l'air selon la méthode VDI;
+- b) la mesure de la concentration de gaz radon et les assainissements nécessaires selon l'ordonnance fédérale sur la radioprotection, du 22 juin 1994;
+- c) les mesures nécessaires selon l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques, du 18 mai 2005.
+
+<sup>3</sup> En cas de diagnostic de présence de substances dangereuses dans l'environnement bâti, le département peut notamment ordonner :
+
+- a) la pose d'une étiquette d'avertissement sur les éléments de construction contenant des substances dangereuses;
+- b) la prise de mesures permettant de rendre les substances dangereuses inaccessibles;
+- c) la prise de précautions particulières lors de travaux ou de la maintenance des bâtiments;
+- d) l'arrêt d'un chantier;
+- e) l'enlèvement des substances dangereuses.
+
+<sup>4</sup> Il notifie aux intéressés les mesures qu'il ordonne par lettre recommandée. Il fixe un délai pour leur exécution, à moins que l'urgence ne soit invoquée.
+
+<sup>5</sup> Le département peut également émettre des recommandations.
+
+###### Art. 14 Frais des mesures
+
+Le propriétaire d'une construction ou d'une installation supporte les frais des mesures ordonnées en cas de présence de substances dangereuses ou pour en déterminer la présence dans ladite construction ou installation.
+
+###### Art. 15[^5] Emoluments
+
+Le règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de toxicologie de l'environnement bâti, du 12 septembre 2018, régit la perception des émoluments.
+
+# Chapitre IV Dispositions finales et transitoires
+
+###### Art. 16 Entrée en vigueur
+
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
-Source SILGENEVE PUBLIC, 3
+# Tableau des modifications
 
-rsGE K 1 70.14: Règlement sur les substances dangereuses dans l'environnement bâti (RSDEB)
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| K 1 70.14 R sur les substances dangereuses dans l’environnement bâti | 10.09.2008 | 18.09.2008 |
 
-RSG
-
-Intitulé
-
-K 1 70.14 R sur les substances
-dangereuses dans
-l’environnement bâti
-Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (3/3)
-2. n.t. : rectification selon 7C/1, B 2 05 (3/3)
-3. n.t. : 3/3
-4. n.t. : 2/2, 15
-5. n.t. : 15
-6. n.t. : 6/2
-7. n.t. : rectification selon 7C/1, B 2 05 (3/3)
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-10.09.2008
-
-18.09.2008
-
-03.09.2012
-04.03.2013
-29.10.2014
-15.06.2016
-12.09.2018
-15.12.2021
-05.05.2026
-
-03.09.2012
-04.03.2013
-05.11.2014
-01.07.2016
-19.09.2018
-22.12.2021
-05.05.2026
-
-Source SILGENEVE PUBLIC, 4
+[^1]: *n.t.* : 2/2, 15 (adopté 15.06.2016, en vigueur 01.07.2016)
+[^2]: *n.t.* : rectification selon 7C/1, B 2 05 (2/3, 3/3, 10/1, 10/2) (adopté 17.11.2026, en vigueur 17.11.2026)
+[^3]: *n.t.* : rectification selon 7C/1, B 2 05 (3/3) (adopté 05.05.2026, en vigueur 05.05.2026)
+[^4]: *n.t.* : 6/2 (adopté 15.12.2021, en vigueur 22.12.2021)
+[^5]: *n.t.* : 15 (adopté 12.09.2018, en vigueur 19.09.2018)
+[^6]: *n.t.* : rectification selon 7C/1, B 2 05 (3/3) (adopté 03.09.2012, en vigueur 03.09.2012)
+[^7]: *n.t.* : rectification selon 7C/1, B 2 05 (3/3) (adopté 04.03.2013, en vigueur 04.03.2013)
+[^8]: *n.t.* : 3/3 (adopté 29.10.2014, en vigueur 05.11.2014)
