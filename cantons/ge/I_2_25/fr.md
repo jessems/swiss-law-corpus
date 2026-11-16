@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 25"
 title: "Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac"
 lang: "fr"
-version: "2026-10-14"
-source: "https://www.lexfind.ch/tolv/262764/fr"
+version: "2026-11-17"
+source: "https://www.lexfind.ch/tolv/263625/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32713"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de b
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 14 octobre 2026
+Dernières modifications au 17 novembre 2026
 
 Loi sur la remise à titre gratuit et
 la vente à l’emporter de boissons
@@ -186,8 +186,8 @@ Conditions relatives aux locaux
 a) ne soient pas susceptibles de troubler concrètement l’ordre public, en particulier la tranquillité publique, du
 fait de leur construction, de leur aménagement et de leur implantation manifestement inappropriés;
 b) ne permettent pas à des mineurs d’accéder sans surveillance aux produits qui leur sont interdits;
-c) fassent l’objet, le cas échéant, d’un préavis favorable du service de la consommation et des affaires
-vétérinaires.
+c) fassent l’objet, le cas échéant, d’un préavis favorable de la direction de la sécurité sanitaire et de la santé
+environnementale(6).
 Art. 9
 Caducité
 1 L’autorisation est caduque :
@@ -395,6 +395,8 @@ a. Ordonnances du TF du 16 juillet 2026
 admettant les requêtes d’effet suspensif
 (ad 6/5) 2C_328/2026, 2C_329/2026,
 2C_330/2026, 2C_331/2026
+6. n.t. : rectification selon 7C/1, B 2 05
+(8/2c)
 
 Date
 d'adoption
@@ -423,5 +425,9 @@ vigueur
 16.07.2026
 
 16.07.2026
+
+17.11.2026
+
+17.11.2026
 
 Source SILGENEVE PUBLIC, 6
