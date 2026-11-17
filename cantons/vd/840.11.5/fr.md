@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.11.5"
 title: "RÈGLEMENT sur les prêts et les cautionnements pour les logements"
 lang: "fr"
-version: "2020-11-13"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ce337d31-8c9e-49be-94f2-cdf25a90774b/html"
+version: "2026-11-18"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/840.11.5?id=5bae1385-d47d-46b4-b76b-529179fbb18c"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20659"
 format: "portal-html"
 ---
@@ -131,7 +131,7 @@ arrête
 
 <sup>1</sup> Les LP dont le financement est facilité par l'octroi d'un prêt ou d'un cautionnement de l'Etat doivent être occupés par des locataires dont la candidature a été admise par la commission d'attribution instituée par la convention d'exploitation que le service en charge de la cohésion sociale signe avec le maître de l'ouvrage.
 
-<sup>2</sup> Les LE dont le financement est facilité par l'octroi d'un prêt ou d'un cautionnement de l'Etat doivent être occupés par des étudiants immatriculés à l'Université de Lausanne (Unil), à l'Ecole polytechnique fédérale de Lausanne (EPFL), dans une haute école vaudoise de type HES ou à la Haute école pédagogique du Canton de Vaud. Si des logements demeurent libres, ils peuvent être occupés par des élèves majeurs immatriculés dans un établissement de formation professionnelle vaudois. Le service peut demander au bailleur en tout temps des attestations d'immatriculation.
+<sup>2</sup> Les LE dont le financement est facilité par l'octroi d'un prêt ou d'un cautionnement de l'Etat doivent être occupés par des étudiants immatriculés à l'Université de Lausanne (Unil), à l'Ecole polytechnique de Lausanne (EPFL), dans une haute école vaudoise de type HES, à la Haute école pédagogique du Canton de Vaud ou par des élèves majeurs immatriculés dans un gymnase ou un établissement de formation professionnelle vaudois (apprentis). Le service peut demander au bailleur en tout temps des attestations d'immatriculation.
 
 <sup>3</sup> Les conditions d'occupation des LLM sont soumises au règlement spécifique sur l'aide à la pierre.
 
