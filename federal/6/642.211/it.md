@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Ordinanza del 19 dicembre 1966 sull'imposta preventiva (OIPrev)"
 short: "OIPrev"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20250101-it-xml-6.xml"
+version: "2026-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20261119/it/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20261119-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’imposta preventiva
 
 (OIPrev)[^1]
 
-del 19 dicembre 1966 (Stato 1° gennaio 2025)
+del 19 dicembre 1966 (Stato 19 novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -118,7 +118,7 @@ Quando il beneficiario della prestazione imponibile chiede un’attestazione spe
 
 #### 2. Garanzie
 
-##### a. Società <br>dominate da stranieri
+##### a. Società dominate da stranieri
 
 ###### Art. 9
 
@@ -142,7 +142,7 @@ l’AFC può esigere delle garanzie, l’esazione dell’imposta apparendo in pe
 
 <sup>3</sup> …[^11]
 
-#### 3. Radiazione dal registro <br>di commercio
+#### 3. Radiazione dal registro di commercio
 
 ###### Art. 11
 
@@ -176,7 +176,7 @@ L’AFC può compensare con l’imposta preventiva, di cui il debitore chiede il
 
 #### I. Oggetto dell’imposta
 
-##### 1. Reddito <br>imponibile
+##### 1. Reddito imponibile
 
 ###### Art. 14
 
@@ -184,7 +184,7 @@ L’AFC può compensare con l’imposta preventiva, di cui il debitore chiede il
 
 <sup>2</sup> …[^15]
 
-##### 1a. Averi all’interno di <br>un gruppo
+##### 1a. Averi all’interno di un gruppo
 
 ###### Art. 14a[^16]
 
@@ -199,7 +199,7 @@ Il capoverso 1 non è applicabile se:
 - a. una società svizzera di un gruppo garantisce un’obbligazione di una società estera di un gruppo; e
 - b. i fondi trasferiti dalla società estera del gruppo alla società svizzera del gruppo superano, alla data di chiusura del bilancio, l’ammontare del capitale proprio della società estera del gruppo.[^18]
 
-##### 2. Obbligazioni <br>e titoli emessi <br>in serie
+##### 2. Obbligazioni e titoli emessi in serie
 
 ###### Art. 15
 
@@ -212,13 +212,13 @@ Si considerano obbligazioni, al portatore, all’ordine o nominative:
 
 <sup>2</sup> Si considerano cartelle ipotecarie e rendite fondiarie emesse in serie, le cartelle ipotecarie e le rendite fondiarie emesse in più esemplari, a condizioni uguali, stipulate al portatore o all’ordine, o provviste di cedole al portatore o all’ordine, e che economicamente possono essere equiparate alle quote di prestiti.
 
-##### 3. Averi <br>di clienti
+##### 3. Averi di clienti
 
 ###### Art. 16[^19]
 
 La franchigia di cui all’articolo 5 capoverso 1 lettera c LIP è applicabile agli interessi versati una volta per anno civile per gli averi di clienti.
 
-#### II. Iscrizione come <br>contribuente
+#### II. Iscrizione come contribuente
 
 ###### Art. 17
 
@@ -232,7 +232,7 @@ La franchigia di cui all’articolo 5 capoverso 1 lettera c LIP è applicabile a
 
 #### III. Rendiconto d’imposta
 
-##### 1. Obbligazioni di prestiti; ecc.
+#### 1. Obbligazioni di prestiti; ecc.
 
 ###### Art. 18
 
@@ -263,11 +263,11 @@ Per evitare complicazioni sproporzionate, l’AFC può consentire o prescrivere 
 
 <sup>2</sup> Si considera reddito imponibile di buoni di partecipazione, buoni di godimento e buoni di partecipazione di una banca cooperativa ogni prestazione valutabile in denaro corrisposta ai titolari di buoni di partecipazione, buoni di godimento o buoni di partecipazione di una banca cooperativa; il rimborso del valore nominale dei buoni di partecipazione o dei buoni di partecipazione di una banca cooperativa emessi gratuitamente non costituisce reddito imponibile in quanto la società o la banca cooperativa provi di aver pagato l’imposta preventiva sul valore nominale al momento dell’emissione dei titoli.[^25]
 
-<sup>3</sup> ...[^26]
+<sup>3</sup> …[^26]
 
 #### II. Rendiconto d’imposta
 
-##### 1. Società <br>anonime e <br>società a <br>garanzia limitata
+##### 1. Società anonime e società a garanzia limitata
 
 ##### a. In generale
 
@@ -305,7 +305,7 @@ Ogni società anonima o società a garanzia limitata svizzera (art. 9 cpv. 1 LIP
 
 <sup>5</sup> Se vuol trasferire la sede all’estero, la società deve informarne senza indugio l’AFC, inviarle il bilancio e il conto dei profitti e delle perdite compilati al giorno del trasferimento della sede e, in pari tempo, pagare l’imposta dovuta sulla sostanza eccedente il capitale sociale versato. Tale disposizione si applica parimente alla società che, avendo la sede statutaria all’estero, vi vuole trasferire anche la direzione effettiva.
 
-##### 2. Società<br>cooperative
+##### 2. Società cooperative
 
 ###### Art. 23
 
@@ -313,9 +313,9 @@ Ogni società anonima o società a garanzia limitata svizzera (art. 9 cpv. 1 LIP
 
 <sup>2</sup> Gli articoli 21 e 22 si applicano per analogia al rendiconto d’imposta, alla presentazione del conto annuale e allo scioglimento della società cooperativa.[^34]
 
-<sup>3</sup> a <sup>5</sup> …[^35]
+<sup>3 a <sup>5</sup></sup> …[^35]
 
-#### III. Notifica <br>sostitutiva del pagamento dell’imposta
+#### III. Notifica sostitutiva del pagamento dell’imposta
 
 ##### 1. Casi d’applicazione
 
@@ -332,7 +332,7 @@ La società può essere autorizzata, su richiesta, a soddisfare alle sue obbliga
 
 <sup>2</sup> La procedura della notifica è ammessa soltanto se è accertato che le persone a carico delle quali l’imposta dovrebbe essere trasferita (beneficiari della prestazione) avrebbero diritto al suo rimborso, ai termini della LIP o della presente ordinanza[^36], e se il loro numero non supera venti persone.
 
-##### 2. Notifica <br>nel caso di <br>riscatto dei <br>propri diritti di partecipazione
+##### 2. Notifica nel caso di riscatto dei propri diritti di partecipazione
 
 ###### Art. 24a[^37]
 
@@ -343,7 +343,7 @@ La società o la società cooperativa può essere autorizzata, su richiesta, a s
 - c. al momento della vendita il venditore era assoggettato illimitatamente all’imposta in Svizzera; e
 - d. la vendita è stata contabilizzata correttamente dal venditore.
 
-##### 3. Istanza; <br>autorizzazione<sup>[^38]</sup>
+##### 3. Istanza; autorizzazione<sup>[^38]</sup>
 
 ###### Art. 25
 
@@ -358,7 +358,7 @@ L’istanza deve essere presentata per iscritto all’AFC; essa deve menzionare:
 
 <sup>3</sup> L’autorizzazione non dispensa la società dall’obbligo di assicurarsi, prima di fare la notifica, che il beneficiario aveva ancora in Svizzera il domicilio o la dimora durevole alla scadenza della prestazione.
 
-##### 4. Notifica; riscossione <br>posticipata dell’imposta<sup>[^39]</sup>
+##### 4. Notifica; riscossione posticipata dell’imposta<sup>[^39]</sup>
 
 ###### Art. 26
 
@@ -370,7 +370,7 @@ L’istanza deve essere presentata per iscritto all’AFC; essa deve menzionare:
 
 <sup>4</sup> Se al beneficiario della prestazione non compete il diritto al rimborso dell’imposta, l’AFC esige l’imposta dalla società o dai corresponsabili. È riservata l’apertura del procedimento penale.
 
-##### 5. Notifica <br>sostitutiva del pagamento <br>dell’imposta <br>per i dividendi all’interno di <br>un gruppo
+##### 5. Notifica sostitutiva del pagamento dell’imposta per i dividendi all’interno di un gruppo
 
 ###### Art. 26a[^40]
 
@@ -392,9 +392,9 @@ L’istanza deve essere presentata per iscritto all’AFC; essa deve menzionare:
 
 ### C. Imposta sui redditi delle quote in investimento collettivo di capitale[^43]
 
-#### I. Oggetto <br>dell’imposta
+#### I. Oggetto dell’imposta
 
-##### 1. Reddito imponibile
+#### 1. Reddito imponibile
 
 ###### Art. 28[^44]
 
@@ -404,7 +404,7 @@ L’istanza deve essere presentata per iscritto all’AFC; essa deve menzionare:
 
 <sup>3</sup> Se sono state emesse quote senza cedole o se la prestazione è corrisposta dietro consegna della quota, i profitti in capitale, i versamenti di capitale e i proventi derivanti dal possesso fondiario diretto sono esentati dall’imposta qualora figurino separatamente nel conteggio destinato al portatore delle quote.[^45]
 
-##### 2. Ripartizione delle perdite <br>e delle spese
+##### 2. Ripartizione delle perdite e delle spese
 
 ###### Art. 29
 
@@ -418,7 +418,7 @@ Le perdite subite da un investimento collettivo di capitale e le spese relative 
 
 <sup>2</sup> Le disposizioni che trattano di «direzione del fondo» o di «banca depositaria», si applicano per analogia alle persone che esercitano queste funzioni.
 
-#### II. Iscrizione come <br>contribuente
+#### II. Iscrizione come contribuente
 
 ###### Art. 31
 
@@ -465,7 +465,7 @@ La dichiarazione deve essere corredata dei seguenti documenti:
 
 <sup>4</sup> Se il contribuente vuol trasferire la sede all’estero e se un’altra persona domiciliata in Svizzera non gli succede nelle sue obbligazioni fiscali, conformemente all’articolo 10 capoverso 2 LIP, egli è tenuto ad informarne senza indugio l’AFC.
 
-#### IV. Non <br>riscossione dell’imposta dietro <br>presentazione <br>di una <br>dichiarazione di domicilio[^56]
+#### IV. Non riscossione dell’imposta dietro presentazione di una dichiarazione di domicilio[^56]
 
 ##### 1. Condizioni
 
@@ -547,7 +547,7 @@ Nella dichiarazione l’istituto è tenuto ad attestare per iscritto che:[^64]
 
 ### I. e II. …
 
-###### Art. 39 e 40[^73]
+###### Art. 39–40[^73]
 
 ### III. Pagamento dell’imposta; attestazione
 
@@ -583,7 +583,7 @@ L’imposta è calcolata sulle singole vincite in denaro a lotterie e giochi di 
 
 Le vincite in natura a lotterie e giochi di destrezza destinati a promuovere le vendite imponibili secondo l’articolo 6 capoverso 2 LIP devono essere dichiarate spontaneamente su modulo ufficiale all’AFC entro 90 giorni dalla determinazione del risultato. Al modulo va allegato un certificato di domicilio valido del vincitore.
 
-### IV. Rimborso dell’imposta <br>riscossa sui premi non ritirati
+### IV. Rimborso dell’imposta riscossa sui premi non ritirati
 
 ###### Art. 42
 
@@ -631,7 +631,7 @@ Le vincite in natura a lotterie e giochi di destrezza destinati a promuovere le 
 
 <sup>5</sup> Il presente articolo si applica per analogia alle assicurazioni individuali concluse da un’istituzione di previdenza in quanto stipulante.
 
-### II. Iscrizione come <br>contribuente
+### II. Iscrizione come contribuente
 
 ###### Art. 46
 
@@ -643,7 +643,7 @@ Le vincite in natura a lotterie e giochi di destrezza destinati a promuovere le 
 
 <sup>4</sup> Le modificazioni sopravvenute dopo l’inizio dell’attività relativamente ai fatti da dichiarare o ai giustificativi da inviare conformemente ai capoversi 2 e 3, in particolare la partecipazione di nuovi assicuratori di gruppo, devono essere dichiarate spontaneamente all’AFC.
 
-### III. Notifica <br>sostitutiva del pagamento dell’imposta
+### III. Notifica sostitutiva del pagamento dell’imposta
 
 #### 1. Notifica
 
@@ -685,7 +685,7 @@ Nella notifica delle prestazioni derivanti da assicurazioni di rendita vitalizia
 
 L’imposta sulle prestazioni d’assicurazione, alla cui notifica è stata fatta opposizione, deve essere pagata spontaneamente all’AFC entro 30 giorni dopo la fine di ogni mese, per le prestazioni eseguite nello stesso, in base a un rendiconto da farsi su modulo ufficiale.
 
-#### 2. Attestazione quanto alla <br>deduzione dell’imposta
+#### 2. Attestazione quanto alla deduzione dell’imposta
 
 ###### Art. 50
 
@@ -701,7 +701,7 @@ L’imposta sulle prestazioni d’assicurazione, alla cui notifica è stata fatt
 
 ### I. Aventi diritto
 
-#### 1. Persone <br>in soggiorno; assoggettamento limitato alle <br>imposte
+### 1. Persone in soggiorno; assoggettamento limitato alle imposte
 
 ###### Art. 51
 
@@ -721,7 +721,7 @@ L’imposta sulle prestazioni d’assicurazione, alla cui notifica è stata fatt
 
 <sup>3</sup> ...[^83]
 
-#### 3. Casse <br>d’assicurazioni e istituzioni <br>di previdenza
+#### 3. Casse d’assicurazioni e istituzioni di previdenza
 
 ###### Art. 53
 
@@ -733,7 +733,7 @@ L’imposta sulle prestazioni d’assicurazione, alla cui notifica è stata fatt
 
 <sup>4</sup> L’articolo 25 LIP, concernente la perdita del diritto al rimborso quando non si dia registrazione dei redditi, si applica per analogia alle istituzioni che non sono giuridicamente indipendenti.
 
-#### 4. Associazioni di risparmio <br>e casse di <br>risparmio <br>aziendali
+#### 4. Associazioni di risparmio e casse di risparmio aziendali
 
 ###### Art. 54
 
@@ -743,7 +743,7 @@ L’imposta sulle prestazioni d’assicurazione, alla cui notifica è stata fatt
 
 <sup>3</sup> Per evitare complicazioni sproporzionate, l’AFC può, con gli oneri e alle condizioni da essa stabiliti, consentire che un’associazione o una cassa chieda il rimborso senza tener conto dell’ammontare della quota ai redditi spettanti ai depositanti.
 
-#### 5. Unioni di <br>persone e masse patrimoniali <br>senza personalità giuridica
+#### 5. Unioni di persone e masse patrimoniali senza personalità giuridica
 
 ###### Art. 55
 
@@ -805,7 +805,7 @@ Alla stessa stregua delle persone giuridiche hanno diritto al rimborso dell’im
 
 <sup>4</sup> Se l’attestazione quanto alla deduzione dell’imposta menziona che il diritto derivante dall’assicurazione era costituito in pegno all’atto del versamento della prestazione, l’imposta preventiva è rimborsata all’avente diritto o al creditore pignoratizio, ma soltanto con il consenso dell’uno o dell’altro.
 
-#### 5. Rapporti<br>fiduciari
+#### 5. Rapporti fiduciari
 
 ###### Art. 61
 
@@ -813,7 +813,7 @@ Alla stessa stregua delle persone giuridiche hanno diritto al rimborso dell’im
 
 <sup>2</sup> L’istanza di rimborso deve essere presentata dal fiduciante; essa menzionerà il rapporto fiduciario e designerà le persone che vi partecipano, con i loro dati personali e l’indirizzo.
 
-#### 6. Operazioni <br>a termine <br>in o fuori borsa
+#### 6. Operazioni a termine in o fuori borsa
 
 ###### Art. 62
 
@@ -839,9 +839,9 @@ Se il reddito fruttato da un titolo che è oggetto di un’operazione a termine 
 
 <sup>3</sup> Gli istanti che hanno l’obbligo di avere i libri di commercio devono organizzare e tenere la contabilità in modo che, senza particolari difficoltà, sia possibile accertare e provare con certezza i fatti determinanti per il diritto al rimborso; l’articolo 2 capoversi 2 e 3 si applica per analogia.
 
-### III. Rimborso <br>per acconti
+### III. Rimborso per acconti
 
-#### 1. Condizioni e procedura<sup>[^93]</sup>
+### 1. Condizioni e procedura<sup>[^93]</sup>
 
 ###### Art. 65
 
@@ -865,7 +865,7 @@ Se il reddito fruttato da un titolo che è oggetto di un’operazione a termine 
 
 ### I. Autorità
 
-#### 1. AFC
+### 1. AFC
 
 ###### Art. 66
 
@@ -882,7 +882,7 @@ L’AFC vigila che le prescrizioni federali siano applicate in modo uniforme ed 
 
 <sup>3</sup> L’AFC ha facoltà di ricorrere davanti al Tribunale federale.[^96]
 
-#### 2. Autorità <br>cantonali
+#### 2. Autorità cantonali
 
 ###### Art. 67
 
@@ -945,104 +945,104 @@ La presente modifica è applicabile alle prestazioni imponibili che scadono a de
 
 Alle istanze pendenti al momento dell’entrata in vigore della modifica del 4 maggio 2022 è applicabile l’articolo 26*a* capoversi 1 e 3 del diritto anteriore.
 
-[^1]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
+[^1]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
 [^2]: RS 642.21
-[^3]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
-[^4]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
-[^5]: Introdotto dal n. II 46 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^6]: Nuova espr. giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307). Di detta mod. è tenuto conto in tutto il presente testo.
-[^7]: Nuova espr. giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307). Di detta mod. è tenuto conto in tutto il presente testo.
-[^8]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
+[^3]: Nuovo testo giusta la cifra I n. 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
+[^4]: Nuovo testo giusta la cifra I n. 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
+[^5]: Introdotto dalla cifra II n. 46 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^6]: Nuova espr. giusta la cifra I n. 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307). Di detta mod. è tenuto conto in tutto il presente testo.
+[^7]: Nuova espr. giusta la cifra I n. 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307). Di detta mod. è tenuto conto in tutto il presente testo.
+[^8]: Nuovo testo giusta la cifra I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
 [^9]: RS 611.01
-[^10]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
+[^10]: Nuovo testo giusta la cifra I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
 [^11]: Abrogato dall’all. 3 n. 14 dell’O del 3 feb. 1993 concernente l’organizzazione e la procedura delle commissioni federali di ricorso e di arbitrato, con effetto dal 1° gen. 1994 (RU 1993 879).
 [^12]: RS 221.411
-[^13]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^14]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
-[^15]: Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2994). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^16]: Introdotto dal n. I 2 dell’O del 18 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 2963).
-[^17]: Nuovo testo giusta il n. I dell’O del 10 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 775).
-[^18]: Nuovo testo giusta il n. I dell’O del 10 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 775).
-[^19]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
-[^20]: Nuovo testo giusta il n. II dell’O del 15 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 791).
-[^21]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
-[^22]: Nuovo testo giusta il n. II dell’O del 15 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 791).
-[^23]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^24]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^25]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^26]: Abrogato dal n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, con effetto dal 1° gen. 2023 (RU 2022 307).
+[^13]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^14]: Nuovo testo giusta la cifra I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
+[^15]: Abrogato dalla cifra I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2994). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^16]: Introdotto dalla cifra I n. 2 dell’O del 18 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 2963).
+[^17]: Nuovo testo giusta la cifra I dell’O del 10 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 775).
+[^18]: Nuovo testo giusta la cifra I dell’O del 10 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 775).
+[^19]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
+[^20]: Nuovo testo giusta la cifra II dell’O del 15 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 791).
+[^21]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^22]: Nuovo testo giusta la cifra II dell’O del 15 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 791).
+[^23]: Nuovo testo giusta l’all. 1 cifra II n. 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^24]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^25]: Nuovo testo giusta l’all. 1 cifra II n. 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^26]: Abrogato dalla cifra I n. 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, con effetto dal 1° gen. 2023 (RU 2022 307).
 [^27]: RS 642.11
 [^28]: RS 642.14
-[^29]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^30]: Introdotto dal n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^29]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^30]: Introdotto dalla cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
 [^31]: RS 220
-[^32]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
-[^33]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^34]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^35]: Abrogati dal n. I 2 dell’O del 15 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5073).
-[^36]: Nuova espr. giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
-[^37]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^38]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
-[^39]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
-[^40]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
-[^41]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^42]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^43]: Nuova espr. giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073). Di detta mod. è tenuto conto in tutto il presente testo.
-[^44]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^45]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
-[^46]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^47]: Abrogato dal n. I 2 dell’O del 15 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5073).
-[^48]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^49]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^50]: Introdotto dal n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^51]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^32]: Nuovo testo giusta la cifra I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
+[^33]: Nuovo testo giusta l’all. 1cifra II n. 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^34]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^35]: Abrogati dalla cifra I n. 2 dell’O del 15 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5073).
+[^36]: Nuova espr. giusta la cifra I n. 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
+[^37]: Introdotto dalla cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^38]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^39]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^40]: Introdotto dalla cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^41]: Nuovo testo giusta la cifra I n. 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^42]: Nuovo testo giusta la cifra I n. 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^43]: Nuova espr. giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073). Di detta mod. è tenuto conto in tutto il presente testo.
+[^44]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^45]: Nuovo testo giusta la cifra I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
+[^46]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^47]: Abrogato dalla cifra I n. 2 dell’O del 15 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5073).
+[^48]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^49]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^50]: Introdotto dalla cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^51]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
 [^52]: RS 951.31
-[^53]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^54]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^53]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^54]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
 [^55]: Nuovo testo giusta l’all. 1 n. 9 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
-[^56]: Nuova espr. giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073). Di detta mod. é tenuto conto in tutto il presente testo.
-[^57]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^56]: Nuova espr. giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073). Di detta mod. é tenuto conto in tutto il presente testo.
+[^57]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
 [^58]: RS 952.0
-[^59]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^59]: Nuovo testo giusta l’all. 1 cifra II n. 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
 [^60]: RS 954.1
-[^61]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^62]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^63]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^64]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^65]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^66]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^67]: Introdotto dal n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^68]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^69]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^70]: Introdotto dal n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^71]: Nuova espr. giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
-[^72]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^73]: Abrogati dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, con effetto dal 1° gen. 2019 (RU 2018 5155).
-[^74]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^75]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
-[^76]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^77]: Abrogato dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, con effetto dal 1° gen. 2019 (RU 2018 5155).
-[^78]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro (RU 2018 5155). Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 616).
-[^79]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro (RU 2018 5155). Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 616).
-[^80]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro (RU 2018 5155). Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 616).
+[^61]: Nuovo testo giusta l’all. 1 cifra II n. 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^62]: Nuovo testo giusta l’all. 1 cifra II n. 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^63]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^64]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^65]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^66]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^67]: Introdotto dalla cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^68]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^69]: Nuovo testo giusta la cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^70]: Introdotto dalla cifra I n. 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^71]: Nuova espr. giusta la cifra I n. 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
+[^72]: Nuovo testo giusta l’all. 2 cifra II n. 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^73]: Abrogati dall’all. 2 cifra II n. 3 dell’O del 7 nov. 2018 sui giochi in denaro, con effetto dal 1° gen. 2019 (RU 2018 5155).
+[^74]: Nuovo testo giusta l’all. 2 cifra II n. 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^75]: Nuovo testo giusta ila cifra I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
+[^76]: Nuovo testo giusta l’all. 2 cifra II n. 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^77]: Abrogato dall’all. 2 cifra II n. 3 dell’O del 7 nov. 2018 sui giochi in denaro, con effetto dal 1° gen. 2019 (RU 2018 5155).
+[^78]: Introdotto dall’all. 2 cifra II n. 3 dell’O del 7 nov. 2018 sui giochi in denaro (RU 2018 5155). Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 161).
+[^79]: Introdotto dall’all. 2 cifra II n. 3 dell’O del 7 nov. 2018 sui giochi in denaro (RU 2018 5155). Nuovo testo giusta la cifra dell’O del 10 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 161). La correzione del 19 nov. 2026 concerne soltanto il testo francese (RU 2026 660).
+[^80]: Introdotto dall’all. 2 cifra II n. 3 dell’O del 7 nov. 2018 sui giochi in denaro (RU 2018 5155). Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 161).
 [^81]: RS 221.229.1
-[^82]: Introdotto dal n. I dell’O del 9 giu. 2023, in vigore dal 1° gen. 2025 (RU 2023 305).
-[^83]: Abrogato dal n. I dell’O del 3 feb. 2021, con effetto dal 1° gen 2022 (RU 2021 77).
-[^84]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
-[^85]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
-[^86]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^82]: Introdotto dalla cifra I dell’O del 9 giu. 2023, in vigore dal 1° gen. 2025 (RU 2023 305).
+[^83]: Abrogato dalla cifra I dell’O del 3 feb. 2021, con effetto dal 1° gen 2022 (RU 2021 77).
+[^84]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
+[^85]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
+[^86]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
 [^87]: RS 210
 [^88]: RS 952.0
-[^89]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
-[^90]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° gen 2022 (RU 2021 77).
-[^91]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^92]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^93]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
-[^94]: Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2994).
-[^95]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
-[^96]: Nuovo testo giusta il n. II 46 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^97]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^98]: Abrogato dall’all. n. II 4 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
+[^89]: Nuovo testo giusta la cifra I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
+[^90]: Nuovo testo giusta la cifra I dell’O del 3 feb. 2021, in vigore dal 1° gen 2022 (RU 2021 77).
+[^91]: Nuovo testo giusta l’all. 2 cifra II n. 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^92]: Nuovo testo giusta l’all. 2 cifra II n. 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^93]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^94]: Abrogato dalla cifra I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2994).
+[^95]: Introdotto dalla cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^96]: Nuovo testo giusta la cifra II n. 46 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^97]: Nuovo testo giusta l’all. 2 cifra II n. 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^98]: Abrogato dall’all. cifra II n. 4 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
 [^99]: [CS 6 346]
 [^100]: [CS 6 349]
 [^101]: [CS 6 351]
