@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Verordnung vom 19. Dezember 1966 über die Verrechnungssteuer (Verrechnungssteuerverordnung, VStV)"
 short: "VStV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20250101-de-xml-6.xml"
+version: "2026-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20261119/de/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20261119-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Verrechnungssteuer
 
 (Verrechnungssteuerverordnung, VStV)<sup>[^1]</sup>
 
-vom 19. Dezember 1966 (Stand am 1. Januar 2025)
+vom 19. Dezember 1966 (Stand am 19. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -661,7 +661,7 @@ Bei der Meldung von Leistungen aus Leibrentenversicherungen, die dem Versicherun
 - b. die Höhe der garantierten Leibrente;
 - c. die Überschussleistungen;
 - d. den Ertragsanteil aus den Überschussleistungen; und
-- [tab] e. den gesamten steuerbaren Ertragsanteil.[^81]
+- e. den gesamten steuerbaren Ertragsanteil.[^81]
 
 #### 2. Einspruch <br>gegen die Meldung
 
@@ -1016,7 +1016,7 @@ Auf Gesuche, die beim Inkrafttreten der Änderung vom 4. Mai 2022 hängig sind, 
 [^75]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
 [^76]: Aufgehoben durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 5155).
 [^77]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018 (AS 2018 5155). Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 161).
-[^78]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018 (AS 2018 5155). Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 161).
+[^78]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018 (AS 2018 5155). Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 161). Die Berichtigung vom 19. Nov. 2026 betrifft nur den französischen Text (AS 2026 660).
 [^79]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018 (AS 2018 5155). Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 161).
 [^80]: SR 221.229.1
 [^81]: Eingefügt durch Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Jan. 2025 (AS 2023 305).
