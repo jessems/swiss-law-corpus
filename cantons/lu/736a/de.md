@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2026-11-17"
-source: "https://www.lexfind.ch/tolv/263678/de"
+version: "2026-11-24"
+source: "https://www.lexfind.ch/tolv/263773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 17. November 2026)
+vom 4. Juli 2017 (Stand 24. November 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 20131
@@ -227,6 +227,7 @@ Entlebuch *
 Gisikon *
 Schötz *
 Triengen *
+Grosswangen *
 
 30. Oktober 2023
 9. Juni 2024
@@ -246,6 +247,7 @@ Triengen *
 18. November 2025
 24. September 2025
 24. November 2025
+22. April 2026
 
 24. Januar 2025
 4. Februar 2025
@@ -265,6 +267,7 @@ Triengen *
 1. September 2026
 10. November 2026
 17. November 2026
+24. November 2026
 
 4
 
@@ -644,6 +647,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Schötz"
 Ziff. 1 Abs. 1, Tabelle,
 "Triengen"
+Ziff. 1 Abs. 1, Tabelle,
+"Grosswangen"
 
 5
 Beschlussdatum
@@ -873,6 +878,14 @@ eingefügt
 eingefügt
 
 2026-081
+
+24.11.2026
+
+24.11.2026
+
+eingefügt
+
+2026-082
 
 6
 
@@ -1312,6 +1325,10 @@ Inkrafttreten
 
 17.11.2026
 
+24.11.2026
+
+24.11.2026
+
 Element
 Ziff. 1 Abs. 1, Tabelle,
 "Schwarzenberg"
@@ -1369,6 +1386,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Schötz"
 Ziff. 1 Abs. 1, Tabelle,
 "Triengen"
+Ziff. 1 Abs. 1, Tabelle,
+"Grosswangen"
 
 Änderung
 eingefügt
@@ -1483,3 +1502,7 @@ eingefügt
 eingefügt
 
 2026-081
+
+eingefügt
+
+2026-082
