@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1980/522_522_522"
 title: "Loi fédérale du 25 mars 1977 sur les explosifs (LExpl)"
 short: "LExpl"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20230101-fr-xml-8.xml"
+version: "2026-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20261124/fr/xml/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20261124-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les explosifs
 
 (LExpl)[^1]
 
-du 25 mars 1977 (Etat le 1<sup>er</sup> janvier 2023)
+du 25 mars 1977 (État le 24 novembre 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -480,7 +480,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> juin 1980[^73]
 [^27]: Introduit par le ch. I de la LF du 13 déc. 1996 (RO 1998 990; FF 1996 II 1023). Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
 [^28]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
 [^29]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
-[^30]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
+[^30]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643). Erratum de la CdR de l’Ass. féd. du 18 nov. 2026, publié le 24 nov. 2026, ne concerne que le texte italien (RO 2026 676).
 [^31]: Nouvelle teneur selon le ch. I de la LF du 13 déc. 1996, en vigueur depuis le 1er avr. 1998 (RO 1998 990; FF 1996 II 1023).
 [^32]: Nouvelle teneur de la phrase selon l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
 [^33]: Introduit par l’annexe ch. 5 de la LF du 12 juin 2009, en vigueur depuis le 1er juil. 2010 (RO 2010 2617; FF 2008 6643).
