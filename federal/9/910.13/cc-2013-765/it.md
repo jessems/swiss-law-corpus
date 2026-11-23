@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Ordinanza del 23 ottobre 2013 concernente i pagamenti diretti all'agricoltura (Ordinanza sui pagamenti diretti, OPD)"
 short: "OPD"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2013-765-20260101-it-xml-14.xml"
+version: "2026-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20261124/it/xml/fedlex-data-admin-ch-eli-cc-2013-765-20261124-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i pagamenti diretti all’agricoltura
 
 (Ordinanza sui pagamenti diretti, OPD)
 
-del 23 ottobre 2013 (Stato 1° gennaio 2026)
+del 23 ottobre 2013 (Stato 24 novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -52,7 +52,7 @@ I pagamenti diretti comprendono i seguenti tipi di pagamenti diretti:
   - 2. contributo per le difficoltà di produzione,
   - 3. contributo per la superficie coltiva aperta e per le colture perenni;
 - c.[^2] contributo per la biodiversità;
-- d.[^3] ...
+- d.[^3] …
 - e.[^4]
   contributi per i sistemi di produzione:
   - 1. contributo per l’agricoltura biologica,
@@ -64,7 +64,7 @@ I pagamenti diretti comprendono i seguenti tipi di pagamenti diretti:
   - 7. contributi per il benessere degli animali,
   - 8. contributo per la durata d’utilizzo prolungata delle vacche;
 - e<sup>bis</sup>.[^5] contributo per la biodiversità regionale e la qualità del paesaggio;
-- f.[^6] ...
+- f.[^6] …
 - g. contributo di transizione.
 
 ## Capitolo 2: Condizioni
@@ -275,7 +275,7 @@ Se la convenzione contempla soltanto parti della PER, i seguenti elementi della 
 - a. il bilancio di concimazione equilibrato secondo l’articolo 13;
 - b. la quota adeguata di superfici per la promozione della biodiversità secondo l’articolo 14;
 - c. le esigenze di cui agli articoli 16–18 congiuntamente;
-- d.[^36] ...
+- d.[^36] …
 
 <sup>3</sup>
 
@@ -728,8 +728,8 @@ Il contributo per la biodiversità è concesso per ettaro alle seguenti superfic
 - m.[^90] …
 - n. vigneti con biodiversità naturale;
 - o. superfici inerbite e terreni da strame ricchi di specie nella regione d’estivazione;
-- p.[^91] ...
-- q.[^92] ...
+- p.[^91] …
+- q.[^92] …
 
 <sup>1bis</sup> Il contributo per la biodiversità è concesso per albero da frutto ad alto fusto nei campi di proprietà o in affitto.[^93]
 
@@ -772,7 +772,7 @@ Il gestore è tenuto a gestire in maniera corrispondente le superfici per la pro
 - a.[^103] …
 - b. maggesi da rotazione: per almeno un anno;
 - c. maggesi fioriti, fasce di colture estensive in campicoltura e strisce su superficie coltiva: per almeno due anni;
-- c<sup>bis</sup>.[^104] ...
+- c<sup>bis</sup>.[^104] …
 - d. tutte le altre superfici: per almeno otto anni.
 
 <sup>1bis</sup>
@@ -802,7 +802,7 @@ Sulle superfici per la promozione della biodiversità non devono essere utilizza
 - b. trattamenti fitosanitari nei pascoli boschivi su autorizzazione degli organi forestali cantonali competenti e attenendosi ai divieti e alle limitazioni d’utilizzazione vigenti;
 - c. trattamenti fitosanitari nei vigneti con biodiversità naturale conformemente all’allegato 4 numero 14.1.4;
 - d. trattamenti fitosanitari per gli alberi da frutto ad alto fusto nei campi conformemente all’allegato 1 numero 8.1.2 lettera b;
-- e.[^108] ...[^109]
+- e.[^108] …[^109]
 
 <sup>5</sup> La vegetazione tagliata delle superfici per la promozione della biodiversità deve essere asportata, eccetto la vegetazione tagliata delle strisce su superficie coltiva, dei maggesi fioriti, dei maggesi da rotazione e dei vigneti con biodiversità naturale.[^110]
 
@@ -846,13 +846,13 @@ Sulle superfici per la promozione della biodiversità non devono essere utilizza
 
 ###### Art. 60[^126]
 
-### Sezione 3: ...
+### Sezione 3: …
 
-###### Art. 61 e 62[^127]
+###### Art. 61–62[^127]
 
-## Capitolo 4: ...
+## Capitolo 4: …
 
-###### Art. 63 e 64[^128]
+###### Art. 63–64[^128]
 
 ## Capitolo 5: Contributi per i sistemi di produzione
 
@@ -1435,15 +1435,15 @@ Per superfici, a favore delle quali è versato un contributo per la biodiversit�
 
 ###### Art. 81[^194]
 
-## Capitolo 6: ...
+## Capitolo 6: …
 
 ###### Art. 82[^195]
 
 ###### Art 82a[^196]
 
-###### Art 82b e c[^197]
+###### Art 82b–82c[^197]
 
-###### Art 82d a 82g[^198]
+###### Art 82d–82g[^198]
 
 ## Capitolo 6a:[^199] Coordinamento con i programmi sulle risorse di cui agli articoli 77a e 77b LAgr
 
@@ -1558,7 +1558,7 @@ Per la pianificazione coordinata dei controlli conformemente all’ordinanza del
 - a. la PER;
 - b.[^205] il contributo per la biodiversità;
 - c. i contributi per i sistemi di produzione;
-- d.[^206] ...
+- d.[^206] …
 
 <sup>2</sup> Con la notifica il gestore deve stabilire un organo di controllo secondo l’articolo 7 OCoC per il controllo della PER.[^207]
 
@@ -1583,7 +1583,7 @@ La domanda deve contenere in particolare i seguenti dati:
 
 - a. i tipi di pagamenti diretti secondo l’articolo 2 di cui si fa richiesta;
 - b.[^212] i dati aziendali e strutturali presumibili al 1° maggio conformemente all’OSIAgr;
-- c.[^213] ...
+- c.[^213] …
 - d.
   per i contributi nella regione d’estivazione:[^214]
   - 1.[^215] la categoria e il numero di lama e alpaca estivati,
@@ -1647,7 +1647,7 @@ I gestori che presentano una domanda per determinati tipi di pagamenti diretti s
 
 <sup>2</sup> I controlli sulla protezione degli animali nell’ambito della PER vanno svolti secondo le disposizioni della legislazione sulla protezione degli animali.
 
-<sup>3 e <sup>4</sup></sup> ...[^228]
+<sup>3 e <sup>4</sup></sup> …[^228]
 
 ###### Art. 103 Risultati dei controlli
 
@@ -1821,7 +1821,7 @@ I Cantoni registrano nei sistemi cantonali d’informazione geografica le superf
 
 <sup>9</sup> Per i progetti per la qualità del paesaggio di cui all’articolo 64, con inizio del periodo d’attuazione previsto nel 2014, il rapporto sul progetto e la domanda di attuazione devono essere presentati all’UFAG entro il 31 gennaio 2014.
 
-<sup>10</sup> ...[^250]
+<sup>10</sup> …[^250]
 
 <sup>11</sup> Nel 2014 la prova dell’adempimento della PER è retta dalle disposizioni dell’ordinanza del 7 dicembre 1998 sui pagamenti diretti, eccetto la disposizione di cui al numero 2.1 capoverso 1 dell’allegato; anziché questa devono essere adempiute le disposizioni di cui all’allegato 1 numeri 2.1.1 e 2.1.3 della presente ordinanza.
 
@@ -1906,7 +1906,7 @@ Per il calcolo della correzione lineare secondo il modulo complementare 6 e del 
 
 <sup>1</sup> Se si constatano lacune di cui all’allegato 8 numero 2.2.9a lettera d, i pagamenti diretti per il 2025 e il 2026 non vengono ridotti.
 
-<sup>2</sup> ... [^264]
+<sup>2</sup> …[^264]
 
 ###### Art. 115i[^265] Disposizioni transitorie della modifica del 6 novembre 2024
 
@@ -2112,7 +2112,7 @@ Allegato 1
   - f. lambda-Cialotrina;
   - g. Metazaclor;
   - h. Nicosulfuron;
-  - i. ...
+  - i. …
   - j. Terbutilazina.
 - 6.1.2 Per le seguenti colture contro i seguenti agenti patogeni possono essere utilizzati i rispettivi principi attivi di cui al numero 6.1.1:
 
@@ -2554,7 +2554,7 @@ Allegato 4
 
 - 12.2.11 I criteri del livello qualitativo II possono essere adempiuti congiuntamente da più aziende. I Cantoni disciplinano la procedura.
 
-### 13 ...
+### 13 …
 
 ### 14 Vigneti con biodiversità naturale
 
@@ -2586,7 +2586,7 @@ Allegato 4
 - 15.1.4 Durante il periodo obbligatorio la qualità floristica e la dimensione della superficie devono rimanere almeno costanti.
 - 15.1.5 Una concimazione della superficie secondo le disposizioni dell’articolo 30 è ammessa se è mantenuta la qualità floristica.
 
-## B ...
+## B …
 
 ### 2 Definizione degli obiettivi
 
@@ -2627,8 +2627,7 @@ Allegato 4
 ### 5 Continuazione di progetti di interconnessione
 
 - 5.1 Prima della scadenza degli otto anni di durata del progetto occorre verificare il grado di raggiungimento degli obiettivi. Ai fini della continuazione del progetto, gli obiettivi d’attuazione definiti devono essere raggiunti nella misura dell’80 per cento. In casi motivati si può derogare a tale disposizione.
-
-## 5.2 Le finalità (obiettivi d’attuazione e provvedimenti) vanno verificate e adeguate. Il rapporto relativo al progetto deve essere conforme alle esigenze minime per l’interconnessione (n. 2–4).
+- 5.2 Le finalità (obiettivi d’attuazione e provvedimenti) vanno verificate e adeguate. Il rapporto relativo al progetto deve essere conforme alle esigenze minime per l’interconnessione (n. 2–4).
 
 Allegato 4a
 
@@ -3202,11 +3201,11 @@ Allegato 7
 |  | I | II |
 |  | fr./ albero e anno | fr./ albero e anno |
 | *1.* *Alberi da frutto ad alto fusto nei campi* *Noci* | 13.50 13.50 | 31.50 16.50 |
-| *2.* *...* |  |  |
+| *2.* … |  |  |
 
-### 3.2 ...
+### 3.2 …
 
-## 4 ...
+## 4 …
 
 ## 5 Contributi per i sistemi di produzione
 
@@ -3469,7 +3468,7 @@ Allegato 8
 | Inadempimento delle esigenze relative alle pause colturali (solo aziende biologiche) (art. 16 cpv. 4) |  | 100 punti x superficie coltiva aperta interessata/SAU In totale per tutte le lacune di cui alla lettera d max. 30 punti |
 | e. Copertura del suolo non presente (art. 17) | [tab]Coltura autunnale o coltura intercalare / sovescio invernale mancante | [tab]600 fr./ha × superficie della particella in ha |
 | f. Visibile perdita di suolo dovuta alla gestione sulla stessa superficie o particella gestita (art. 17 e all. 1 n. 5) |  | Nessuna riduzione la prima volta e in caso di recidiva, se si osserva un piano di misure riconosciuto dal Cantone. In caso di recidiva, se non esiste alcun piano di misure riconosciuto dal Cantone o non si osserva un piano di misure riconosciuto: 900 fr./ha x superficie della particella gestita in ha, min. 500 fr., max. 5000 fr. Nel caso di uno scambio di superfici la riduzione si effettua per il gestore tenuto ad applicare il piano di misure o le misure sotto la propria responsabilità. |
-| g. ... |  |  |
+| g. … |  |  |
 | h. Lotta senza considerare o senza superare la soglia nociva (art. 18 cpv. 2, all. 1 n. 6.2.3) |  | Ogni lacuna: 600 fr./ha × superficie interessata in ha |
 | i. Impiego di prodotti fitosanitari non autorizzati (art. 18 cpv. 3) |  |  |
 | j. Impiego di prodotti fitosanitari tra il 15 novembre e il 15 febbraio senza autorizzazione speciale (all. 1 n. 6.2.1) |  |  |
@@ -3499,7 +3498,7 @@ Allegato 8
 | Lacuna per il punto di controllo | Riduzione |
 |---|---|
 | a. Irroratrici a presa di forza o semoventi utilizzate per la protezione dei vegetali, dotate di un serbatoio di oltre 400 litri, non equipaggiate con un serbatoio d’acqua o un sistema automatico di pulizia interna (all. 1 n. 6.1a.2) | 500 fr. |
-| b. ... |  |
+| b. … |  |
 | c. Punteggio minimo di 1 punto non raggiunto con le misure per la riduzione della deriva (all. 1 n. 6.1a.4) | 600 fr./ha × superficie interessata in ha |
 | d. Punteggio minimo di 1 punto non raggiunto con le misure per la riduzione del dilavamento (all. 1 n. 6.1a.4) | 600 fr./ha × superficie interessata in ha |
 
@@ -3654,7 +3653,7 @@ Allegato 8
 | c. Q II: assenza o numero insufficiente di strutture che promuovono la biodiversità secondo le istruzioni, meno di 10 alberi in almeno 20 are, meno di 30 alberi per ha e più di 30 m di distanza tra gli alberi, nessuno sfalcio a regola d’arte, superficie computabile combinata localmente a una distanza maggiore di 50 m, meno di una cavità ogni 10 alberi (art. 59, all. 4 n. 12.2) | Nessuna riduzione: versamento del CQ II solo per alberi da frutto ad alto fusto nei campi che adempiono le esigenze |
 | d. CQ II: diminuzione del numero di alberi (art. 59, all. 4 n. 12.2.7) | Per albero mancante: 200 % CQ II |
 
-- 2.4.18 ...
+- 2.4.18 …
 - 2.4.19 Vigneti con biodiversità naturale
 
 | Lacuna per il punto di controllo | Riduzione |
@@ -3663,7 +3662,7 @@ Allegato 8
 | b. Q I: concimazione non soltanto sotto i ceppi, impiego di prodotti fitosanitari (tranne gli erbicidi sotto i ceppi), impiego di pesticidi non biologici e non della classe N contro insetti, acari e funghi (art. 57, all. 4 n. 14.1) | Ogni lacuna: 1000 fr. |
 | c. Q II: presenza insufficiente di piante indicatrici oppure presenza insufficiente o assenza di strutture favorevoli alla biodiversità (art. 59, all. 4 n. 14.2) | Nessuna riduzione; versamento del CQ II solo per superfici con presenza di un numero sufficiente di piante indicatrici o strutture |
 
-- 2.4.20 ...
+- 2.4.20 …
 - 2.4.21 …
 - 2.4.22 Fossati umidi, stagni, pozze
 
@@ -3683,7 +3682,7 @@ Allegato 8
 |---|---|
 | Inadempimento di condizioni e oneri;<br>larghezza della fascia tampone inferiore a 50 cm;<br>impiego di concimi o prodotti fitosanitari<br>(all. 1 n. 3.1 e 3.2.3) | Ogni lacuna: 200 fr. |
 
-### 2.5 ...
+### 2.5 …
 
 ### 2.5a Contributi per l’agricoltura biologica
 
@@ -4162,7 +4161,7 @@ Allegato 9
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^296]
+…[^296]
 
 Allegato 1 Prova che le esigenze ecologiche sono rispettate
 
