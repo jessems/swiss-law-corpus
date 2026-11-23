@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1980/522_522_522"
 title: "Legge federale del 25 marzo 1977 sugli esplosivi (LEspl)"
 short: "LEspl"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20230101-it-xml-8.xml"
+version: "2026-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20261124/it/xml/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20261124-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sugli esplosivi
 
 (LEspl)[^1]
 
-del 25 marzo 1977 (Stato 1° gennaio 2023)
+del 25 marzo 1977 (Stato 24 novembre 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -96,7 +96,7 @@ Per polvere da fuoco s’intende:
 
 <sup>2</sup> Il Consiglio federale può escludere i propellenti che servono anche ad altri scopi.
 
-# Sezione 2: ...
+# Sezione 2: …
 
 ###### Art. 8[^18]
 
@@ -149,7 +149,7 @@ L’esportazione e il transito di esplosivi e polvere da fuoco sono disciplinati
 
 <sup>4</sup> Chiunque voglia utilizzare per sé ordigni esplosivi da lui fabbricati o importati deve dare alle autorità competenti del luogo d’uso le indicazioni di cui al capoverso 2.
 
-<sup>5</sup> Il Consiglio federale emana prescrizioni concernenti l’acquisto di pezzi pirotecnici destinati a fini industriali, tecnici o agricoli. Può agevolarne le modalità oppure liberalizzarlo completamente, sempreché la sicurezza sia garantita da altre misure.[^30]
+<sup>5</sup> Il Consiglio federale emana prescrizioni concernenti l’acquisto di pezzi pirotecnici per i quali è richiesto un permesso d’uso ai sensi dell’articolo 14 capoverso 2.[^30] Può agevolarne le modalità oppure liberalizzarlo completamente, sempreché la sicurezza sia garantita da altre misure.[^31]
 
 ###### Art. 13 Piccolo utilizzatore
 
@@ -163,7 +163,7 @@ L’esportazione e il transito di esplosivi e polvere da fuoco sono disciplinati
 
 <sup>1</sup> Le cariche esplosive possono essere preparate e fatte brillare soltanto da parte di persone titolari di un permesso d’uso o sotto la loro sorveglianza.
 
-<sup>2</sup> La stessa norma s’applica all’impiego di pezzi pirotecnici che servono a fini industriali, tecnici o agricoli. Il Consiglio federale può limitare tale esigenza a pezzi pirotecnici di un determinato genere o estenderla a pezzi pirotecnici da spettacolo.[^31]
+<sup>2</sup> La stessa norma s’applica all’impiego di pezzi pirotecnici che servono a fini industriali, tecnici o agricoli. Il Consiglio federale può limitare tale esigenza a pezzi pirotecnici di un determinato genere o estenderla a pezzi pirotecnici da spettacolo.[^32]
 
 <sup>3</sup>
 
@@ -172,15 +172,15 @@ Il Consiglio federale, uditi i Cantoni, l’Istituto nazionale svizzero d’assi
 - a. le categorie di permesso,
 - b. le esigenze in materia di formazione e di esami.
 
-<sup>3bis</sup> Il Consiglio federale può delegare alle associazioni professionali l’emanazione delle prescrizioni di cui al capoverso 3 lettera b, purché preveda la vigilanza da parte di un servizio federale.[^32]
+<sup>3bis</sup> Il Consiglio federale può delegare alle associazioni professionali l’emanazione delle prescrizioni di cui al capoverso 3 lettera b, purché preveda la vigilanza da parte di un servizio federale.[^33]
 
 <sup>4</sup> I Cantoni organizzano gli esami se le cerchie economiche non possono provvedervi.
 
-<sup>5</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca[^33] esercita la vigilanza sugli esami.
+<sup>5</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca[^34] esercita la vigilanza sugli esami.
 
-<sup>6</sup> ...[^34]
+<sup>6</sup> …[^35]
 
-###### Art. 14a[^35] Rifiuto di autorizzazioni, di permessi d’acquisto e di permessi d’uso
+###### Art. 14a[^36] Rifiuto di autorizzazioni, di permessi d’acquisto e di permessi d’uso
 
 <sup>1</sup>
 
@@ -195,23 +195,23 @@ L’autorità competente può rifiutare o revocare a una persona l’autorizzazi
 
 ###### Art. 15 Commercio vietato
 
-<sup>1</sup> Gli esplosivi e i pezzi pirotecnici poco stabili o particolarmente sensibili alle influenze esterne non possono essere né fabbricati né importati. Nei casi dubbi deve essere dapprima presentato un campione all’ufficio centrale dell’Ufficio federale di polizia[^36].
+<sup>1</sup> Gli esplosivi e i pezzi pirotecnici poco stabili o particolarmente sensibili alle influenze esterne non possono essere né fabbricati né importati. Nei casi dubbi deve essere dapprima presentato un campione all’ufficio centrale dell’Ufficio federale di polizia[^37].
 
 <sup>2</sup> La vendita, ambulante o su mercati, di esplosivi o pezzi pirotecnici è vietata.
 
 <sup>3</sup> È vietato consegnare esplosivi e fuochi d’artificio pericolosi a persone minori di 18 anni.
 
-<sup>4</sup> Chiunque acquisti esplosivi per proprio uso non ha diritto di consegnarli a terzi.
+<sup>4</sup> Chiunque acquisti per proprio uso esplosivi o pezzi pirotecnici per i quali è richiesto un permesso d’uso ai sensi dell’articolo 14 capoverso 2 non ha diritto di consegnarli a terzi.[^38]
 
 <sup>5</sup> È vietato l’uso al fine di spettacolo di esplosivi e pezzi pirotecnici destinati ad altri scopi. I Cantoni possono permettere eccezionalmente l’impiego di polvere da fuoco per commemorare ricorrenze storiche o per manifestazioni analoghe, se esiste garanzia per un uso a regola d’arte.
 
-###### Art. 16[^37] Casi speciali
+###### Art. 16[^39] Casi speciali
 
 Il Consiglio federale può agevolare le operazioni con esplosivi e, nel caso di quantità esigue, esentarle dall’obbligo d’autorizzazione, se detti esplosivi servono in Svizzera a fini scientifici, di ricerca o di formazione
 
 # Sezione 4: Prescrizioni di protezione e di sicurezza
 
-###### Art. 17[^38] Principio
+###### Art. 17[^40] Principio
 
 Chiunque effettua operazioni con esplosivi o pezzi pirotecnici deve, per la sicurezza di questi ultimi nonché per la protezione della vita e dei beni, adottare tutti i provvedimenti che, secondo le circostanze, si possono ragionevolmente pretendere.
 
@@ -259,7 +259,7 @@ Il Consiglio federale può agevolare le condizioni relative al deposito e alla c
 
 <sup>1</sup> I proprietari di aziende e imprese che commerciano con esplosivi o pezzi pirotecnici sono inoltre tenuti a prendere, a favore dei lavoratori, tutti i provvedimenti protettivi dettati dall’esperienza, applicabili secondo l’evoluzione tecnologica e adeguati alle condizioni dell’azienda o dell’impresa.
 
-<sup>2</sup> Sono riservate le disposizioni sulla prevenzione degli infortuni giusta la legge federale del 20 marzo 1981[^39] sull’assicurazione contro gli infortuni.[^40]
+<sup>2</sup> Sono riservate le disposizioni sulla prevenzione degli infortuni giusta la legge federale del 20 marzo 1981[^41] sull’assicurazione contro gli infortuni.[^42]
 
 ###### Art. 24 Trasporto
 
@@ -283,31 +283,31 @@ Il Consiglio federale, uditi i Cantoni, l’Istituto nazionale svizzero d’assi
 
 ###### Art. 27 Responsabilità civile
 
-<sup>1</sup> Il proprietario di un’azienda o di un impianto in cui sono fabbricati, depositati o impiegati esplosivi o pezzi pirotecnici è responsabile del danno provocato dalla loro esplosione. Per il resto sono applicabili le disposizioni generali del codice delle obbligazioni[^41], concernenti gli atti illeciti.
+<sup>1</sup> Il proprietario di un’azienda o di un impianto in cui sono fabbricati, depositati o impiegati esplosivi o pezzi pirotecnici è responsabile del danno provocato dalla loro esplosione. Per il resto sono applicabili le disposizioni generali del codice delle obbligazioni[^43], concernenti gli atti illeciti.
 
 <sup>2</sup> È liberato dalla responsabilità chi prova che il danno è dovuto a forza maggiore, colpa grave della parte lesa o di un terzo.
 
 <sup>3</sup> Anche la Confederazione, i Cantoni e i Comuni sottostanno a queste disposizioni.
 
-# Sezione 6: Vigilanza sulle operazioni con esplosivi e pezzi pirotecnici[^42]
+# Sezione 6: Vigilanza sulle operazioni con esplosivi e pezzi pirotecnici[^44]
 
 ###### Art. 28 Competenza
 
-<sup>1</sup> I Cantoni sorvegliano le operazioni con esplosivi e pezzi pirotecnici.[^43] È fatto salvo l’articolo 33 capoverso 3.[^44]
+<sup>1</sup> I Cantoni sorvegliano le operazioni con esplosivi e pezzi pirotecnici.[^45] È fatto salvo l’articolo 33 capoverso 3.[^46]
 
-<sup>2</sup> L’Ufficio federale della dogana e della sicurezza dei confini vigila sull’importazione di esplosivi e pezzi pirotecnici.[^45]
+<sup>2</sup> L’Ufficio federale della dogana e della sicurezza dei confini vigila sull’importazione di esplosivi e pezzi pirotecnici.[^47]
 
-<sup>3</sup> La vigilanza sulle operazioni con esplosivi nell’esercito e nelle amministrazioni militari federali e cantonali spetta alla Confederazione.[^46]
+<sup>3</sup> La vigilanza sulle operazioni con esplosivi nell’esercito e nelle amministrazioni militari federali e cantonali spetta alla Confederazione.[^48]
 
 ###### Art. 29 Inventari
 
-<sup>1</sup> I titolari d’autorizzazioni di fabbricazione, importazione e vendita di esplosivi devono tenere inventari distinti circa le loro transazioni commerciali riguardanti le materie esplosive e i mezzi di innesco.[^47]
+<sup>1</sup> I titolari d’autorizzazioni di fabbricazione, importazione e vendita di esplosivi devono tenere inventari distinti circa le loro transazioni commerciali riguardanti le materie esplosive e i mezzi di innesco.[^49]
 
 <sup>2</sup> I grossi utilizzatori di esplosivi hanno pure l’obbligo di tenere l’inventario.
 
 <sup>3</sup> Negli inventari devono essere indicati esattamente il tipo e la quantità degli esplosivi, la loro provenienza, la loro destinazione o il loro uso.
 
-<sup>4</sup> Gli inventari con gli atti devono essere custoditi in buon ordine durante cinque anni con i rispettivi giustificativi. Il Consiglio federale può prevedere un termine di conservazione più lungo.[^48]
+<sup>4</sup> Gli inventari con gli atti devono essere custoditi in buon ordine durante cinque anni con i rispettivi giustificativi. Il Consiglio federale può prevedere un termine di conservazione più lungo.[^50]
 
 <sup>5</sup> Il Consiglio federale disciplina la tenuta degli inventari dei pezzi pirotecnici. Esso può restringerla a determinati tipi.
 
@@ -317,7 +317,7 @@ Il Consiglio federale, uditi i Cantoni, l’Istituto nazionale svizzero d’assi
 
 <sup>2</sup> Se in un’impresa che commercia esplosivi o pezzi pirotecnici avviene un’esplosione provocante pregiudizio all’integrità delle persone o danno considerevole alle cose, i superiori responsabili devono avvisare senza indugio la polizia.
 
-<sup>3</sup> È riservato l’obbligo di annunciare l’infortunio conformemente all’articolo 45 della legge federale del 20 marzo 1981[^49] sull’assicurazione contro gli infortuni.[^50]
+<sup>3</sup> È riservato l’obbligo di annunciare l’infortunio conformemente all’articolo 45 della legge federale del 20 marzo 1981[^51] sull’assicurazione contro gli infortuni.[^52]
 
 ###### Art. 31 Obbligo d’informare
 
@@ -327,19 +327,19 @@ Chiunque commercia con esplosivi o pezzi pirotecnici deve informare gli organi i
 
 Gli organi d’esecuzione possono, durante le ore di lavoro, entrare senza preavviso nei locali di aziende e depositi per ispezionarli, esaminare inventari e rispettivi documenti nonché chiedere o prelevare campioni. Essi mettono al sicuro il materiale che può servire come mezzo di prova.
 
-###### Art. 33[^51] Ufficio centrale, elenco delle materie esplosive
+###### Art. 33[^53] Ufficio centrale, elenco delle materie esplosive
 
 <sup>1</sup> Per reprimere reati commessi con esplosivi, è istituito un Ufficio centrale presso l’unità amministrativa designata dal Consiglio federale.
 
 <sup>2</sup> L’Ufficio centrale allestisce un elenco degli esplosivi. L’elenco ha carattere informativo ed è comunicato periodicamente ai Cantoni e all’Istituto nazionale svizzero d’assicurazione contro gli infortuni.
 
-<sup>3</sup> In collaborazione con le autorità cantonali competenti, l’Ufficio centrale verificamediante controlli per campionatura che gli esplosivi e i pezzi pirotecnici siano conformi alle prescrizioni legali. Le verifiche sono effettuate segnatamente presso i fabbricanti, gli importatori e i commercianti.[^52]
+<sup>3</sup> In collaborazione con le autorità cantonali competenti, l’Ufficio centrale verificamediante controlli per campionatura che gli esplosivi e i pezzi pirotecnici siano conformi alle prescrizioni legali. Le verifiche sono effettuate segnatamente presso i fabbricanti, gli importatori e i commercianti.[^54]
 
-###### Art. 34[^53] Legge sull’assicurazione contro gli infortuni
+###### Art. 34[^55] Legge sull’assicurazione contro gli infortuni
 
-I provvedimenti intesi a garantire protezione ai lavoratori sono eseguiti secondo la legge federale del 20 marzo 1981[^54] sull’assicurazione contro gli infortuni.
+I provvedimenti intesi a garantire protezione ai lavoratori sono eseguiti secondo la legge federale del 20 marzo 1981[^56] sull’assicurazione contro gli infortuni.
 
-# Sezione 6a:[^55] Tasse
+# Sezione 6a:[^57] Tasse
 
 ###### Art. 34a
 
@@ -353,13 +353,13 @@ Per le autorizzazioni previste nella presente legge sono riscosse tasse. Il Cons
 
 <sup>2</sup> L’autorità può segnatamente ordinare provvedimenti a protezione di terzi nonché, in caso di violazione grave delle prescrizioni di protezione o di sicurezza, mettere al sicuro gli esplosivi e i pezzi pirotecnici, revocare le autorizzazioni e far sospendere l’attività delle aziende di fabbricazione.
 
-###### Art. 36[^56] Protezione giuridica
+###### Art. 36[^58] Protezione giuridica
 
-Le decisioni inerenti ai permessi d’uso ai sensi dell’articolo 14 possono essere impugnate mediante ricorso alla Segreteria di Stato per la formazione, la ricerca e l’innovazione[^57].
+Le decisioni inerenti ai permessi d’uso ai sensi dell’articolo 14 possono essere impugnate mediante ricorso alla Segreteria di Stato per la formazione, la ricerca e l’innovazione[^59].
 
-# Sezione 8: Disposizioni penali[^58]
+# Sezione 8: Disposizioni penali[^60]
 
-###### Art. 37[^59] Operazioni non autorizzate
+###### Art. 37[^61] Operazioni non autorizzate
 
 <sup>1</sup>
 
@@ -373,7 +373,7 @@ Le decisioni inerenti ai permessi d’uso ai sensi dell’articolo 14 possono es
 
 <sup>3</sup> Chiunque, senza autorizzazione, fabbrica, importa o commercia polvere da fuoco oppure semifabbricati o prodotti finiti che la contengono è punito con la multa.
 
-###### Art. 38[^60] Altre infrazioni
+###### Art. 38[^62] Altre infrazioni
 
 <sup>1</sup>
 
@@ -395,17 +395,17 @@ Le decisioni inerenti ai permessi d’uso ai sensi dell’articolo 14 possono es
 
 ###### Art. 40 Rapporto con altre leggi penali
 
-<sup>1</sup> Gli articoli 224 a 226 del Codice penale[^61] escludono l’irrogazione di pene giusta la presente legge soltanto se ricoprono l’atto in tutti i suoi aspetti, sia sul piano dell’illecito sia su quello della colpa.
+<sup>1</sup> Gli articoli 224 a 226 del Codice penale[^63] escludono l’irrogazione di pene giusta la presente legge soltanto se ricoprono l’atto in tutti i suoi aspetti, sia sul piano dell’illecito sia su quello della colpa.
 
-<sup>2 e <sup>3</sup></sup> ...[^62]
+<sup>2 e <sup>3</sup></sup> …[^64]
 
-<sup>4</sup> Le disposizioni penali della presente legge prevalgono sugli articoli 49 e 50 della legge del 15 dicembre 2000[^63] sui prodotti chimici e sugli articoli 112 e 113 della legge del 20 marzo 1981[^64] sull’assicurazione contro gli infortuni.[^65]
+<sup>4</sup> Le disposizioni penali della presente legge prevalgono sugli articoli 49 e 50 della legge del 15 dicembre 2000[^65] sui prodotti chimici e sugli articoli 112 e 113 della legge del 20 marzo 1981[^66] sull’assicurazione contro gli infortuni.[^67]
 
 ###### Art. 41 Perseguimento penale
 
 <sup>1</sup> Il perseguimento penale incombe ai Cantoni.
 
-<sup>2</sup> ...[^66]
+<sup>2</sup> …[^68]
 
 # Sezione 9: Disposizioni finali
 
@@ -413,9 +413,9 @@ Le decisioni inerenti ai permessi d’uso ai sensi dell’articolo 14 possono es
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione.
 
-<sup>2</sup> I Cantoni designano le competenti autorità esecutive e emanano le necessarie disposizioni organizzative.[^67]
+<sup>2</sup> I Cantoni designano le competenti autorità esecutive e emanano le necessarie disposizioni organizzative.[^69]
 
-<sup>3</sup> Nella misura in cui non è espressamente attribuita alla Confederazione, l’esecuzione della presente legge compete ai Cantoni. ...[^68]
+<sup>3</sup> Nella misura in cui non è espressamente attribuita alla Confederazione, l’esecuzione della presente legge compete ai Cantoni. …[^70]
 
 <sup>4</sup> La Confederazione esercita l’alta vigilanza sull’esecuzione della legge.
 
@@ -433,7 +433,7 @@ Le decisioni inerenti ai permessi d’uso ai sensi dell’articolo 14 possono es
 
 <sup>6</sup> Per i grandi utilizzatori, tale termine è stabilito a cinque anni. Successivamente, l’effettivo degli operai titolari di un permesso d’uso dovrà corrispondere, in tali aziende, alle ordinazioni da eseguire.
 
-<sup>7</sup> Fino all’entrata in vigore della legislazione della Confederazione sulle armi, gli articoli 9, 10, 15, 17, 27–32 e 34–41 sono applicabili anche per munizioni che non sottostanno alla legge del 13 dicembre 1996[^69] sul materiale bellico; il Consiglio federale disciplina i particolari.[^70]
+<sup>7</sup> Fino all’entrata in vigore della legislazione della Confederazione sulle armi, gli articoli 9, 10, 15, 17, 27–32 e 34–41 sono applicabili anche per munizioni che non sottostanno alla legge del 13 dicembre 1996[^71] sul materiale bellico; il Consiglio federale disciplina i particolari.[^72]
 
 ###### Art. 44 Riserva in favore dei Cantoni
 
@@ -441,7 +441,7 @@ I Cantoni possono limitare il commercio al dettaglio di pezzi pirotecnici da spe
 
 ###### Art. 45 Abrogazione
 
-La legge federale del 30 aprile 1849[^71] concernente il diritto regale della polvere da fuoco è abrogata.
+La legge federale del 30 aprile 1849[^73] concernente il diritto regale della polvere da fuoco è abrogata.
 
 ###### Art. 46 Referendum ed entrata in vigore
 
@@ -449,14 +449,14 @@ La legge federale del 30 aprile 1849[^71] concernente il diritto regale della po
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° giugno 1980[^72]
+Data dell’entrata in vigore: 1° giugno 1980[^74]
 
 [^1]: Introdotta dell’all. n. 5 della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^2]: RS 101
 [^3]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
 [^4]: FF 1975 II 1261
 [^5]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^6]: Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
+[^6]: Nuovo testo giusta la cifra I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
 [^7]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
 [^8]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
 [^9]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
@@ -467,59 +467,61 @@ Data dell’entrata in vigore: 1° giugno 1980[^72]
 [^14]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
 [^15]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
 [^16]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^17]: Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
-[^18]: Abrogato dal n. I della LF del 13 dic. 1996, con effetto dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
+[^17]: Introdotto dalla cifra I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
+[^18]: Abrogato dalla cifra I della LF del 13 dic. 1996, con effetto dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
 [^19]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^20]: Introdotto dal n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
+[^20]: Introdotto dalla cifra I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
 [^21]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
 [^22]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^23]: Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^24]: Introdotto dal n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^25]: Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
+[^23]: Nuovo testo giusta la cifra I n. 3 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
+[^24]: Introdotto dalla cifra I n. 3 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
+[^25]: Nuovo testo giusta la cifra I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
 [^26]: RS 941.42
-[^27]: Introdotto dal n. I della LF del 13 dic. 1996 (RU 1998 990; FF 1996 II 922). Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^28]: Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
+[^27]: Introdotto dalla cifra I della LF del 13 dic. 1996 (RU 1998 990; FF 1996 II 922). Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^28]: Nuovo testo giusta la cifra I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
 [^29]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^30]: Nuovo testo giusta il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
-[^31]: Nuovo testo del per. giusta l’all. n. 5 della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^32]: Introdotto dall’all. n. 5 della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^33]: Nuova espr. giusta il n. I 32 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
-[^34]: Introdotto dall’all. n. 5 della LF del 12 giu. 2009 (RU 2010 2617; FF 2008 6385). Abrogato dall’all. n. 37 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^35]: Introdotto dall’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^36]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^37]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^38]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^39]: RS 832.20
-[^40]: Nuovo testo giusta l’all. n. 14 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art.1 cpv. 1; FF 1976 III 155).
-[^41]: RS 220
-[^42]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^43]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^44]: Per. introdotto dall’all. n. 5 della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^45]: Nuovo testo giusta il n. I 37 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamenot della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^46]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^47]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^48]: Per. introdotto dell’all. n. 5 della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^49]: RS 832.20
-[^50]: Nuovo testo giusta l’all. n. 14 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art. 1 cpv. 1; FF 1976 III 155).
-[^51]: Nuovo testo giusta il n. I 3 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^52]: Introdotto dall’all. n. 5 della LF del 12 giu. 2009 (RU 2010 2617; FF 2008 6385). Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^53]: Nuovo testo giusta l’all. n. 14 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art.1 cpv. 1; FF 1976 III 155).
-[^54]: RS 832.20
-[^55]: Introdotta dal n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
-[^56]: Nuovo testo giusta l’all. n. 5 della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^57]: Nuova espr. giusta il n. I 32 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
-[^58]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
-[^59]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^60]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
-[^61]: RS 311.0
-[^62]: Abrogati dall’art. 45 della LF del 13 dic. 1996 sul materiale bellico, con effetto dal 1° apr. 1998 (RU 1998 794; FF 1995 II 864).
-[^63]: RS 813.1
-[^64]: RS 832.20
-[^65]: Nuovo testo giusta l’all. n. II 5 della L del 15 dic. 2000 sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2004 4763 2005 2293; FF 2000 590).
-[^66]: Abrogato dal n. I della LF del 13 dic. 1996, con effetto dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
-[^67]: Nuovo testo giusta il n. II 54 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^68]: Secondo per. abrogato dal n. II 54 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^69]: RS 514.51
-[^70]: Introdotto dal il n. I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
-[^71]: [CS 5 658; RU 1974 1857 all. n. 5]
-[^72]: DCF del 26 mar. 1980.
+[^30]: Correzione della CdR dell’AF del 18 nov. 2026, pubblicata il 24 nov. 2026 (RU 2026 676).
+[^31]: Nuovo testo giusta la cifra I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
+[^32]: Nuovo testo del per. giusta l’all. n. 5 della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
+[^33]: Introdotto dall’all. n. 5 della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
+[^34]: Nuova espr. giusta la cifra I n. 32 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
+[^35]: Introdotto dall’all. n. 5 della LF del 12 giu. 2009 (RU 2010 2617; FF 2008 6385). Abrogato dall’all. n. 37 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^36]: Introdotto dall’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^37]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^38]: Correzione della CdR dell’AF del 18 nov. 2026, pubblicata il 24 nov. 2026 (RU 2026 676).
+[^39]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^40]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^41]: RS 832.20
+[^42]: Nuovo testo giusta l’all. n. 14 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art.1 cpv. 1; FF 1976 III 155).
+[^43]: RS 220
+[^44]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^45]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^46]: Per. introdotto dall’all. n. 5 della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
+[^47]: Nuovo testo giusta la cifra I n. 37 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamenot della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^48]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^49]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^50]: Per. introdotto dell’all. n. 5 della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
+[^51]: RS 832.20
+[^52]: Nuovo testo giusta l’all. n. 14 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art. 1 cpv. 1; FF 1976 III 155).
+[^53]: Nuovo testo giusta la cifra I n. 3 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
+[^54]: Introdotto dall’all. n. 5 della LF del 12 giu. 2009 (RU 2010 2617; FF 2008 6385). Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^55]: Nuovo testo giusta l’all. n. 14 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1982 1676 1724 art.1 cpv. 1; FF 1976 III 155).
+[^56]: RS 832.20
+[^57]: Introdotta dalla cifra I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
+[^58]: Nuovo testo giusta l’all. n. 5 della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
+[^59]: Nuova espr. giusta la cifra I n. 32 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
+[^60]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
+[^61]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^62]: Nuovo testo giusta l’all. n. 5 della LF del 25 set. 2020 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 352; FF 2020 151).
+[^63]: RS 311.0
+[^64]: Abrogati dall’art. 45 della LF del 13 dic. 1996 sul materiale bellico, con effetto dal 1° apr. 1998 (RU 1998 794; FF 1995 II 864).
+[^65]: RS 813.1
+[^66]: RS 832.20
+[^67]: Nuovo testo giusta l’all. cifra II n. 5 della L del 15 dic. 2000 sui prodotti chimici, in vigore dal 1° ago. 2005 (RU 2004 4763 2005 2293; FF 2000 590).
+[^68]: Abrogato dalla cifra I della LF del 13 dic. 1996, con effetto dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
+[^69]: Nuovo testo giusta la cifra II n. 54 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^70]: Secondo per. abrogato dalla cifra II n. 54 della LF del 15 dic. 1989 concernente l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^71]: RS 514.51
+[^72]: Introdotto dalla cifra I della LF del 13 dic. 1996, in vigore dal 1° apr. 1998 (RU 1998 990; FF 1996 II 922).
+[^73]: [CS 5 658; RU 1974 1857 all. n. 5]
+[^74]: DCF del 26 mar. 1980.
