@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1980/522_522_522"
 title: "Bundesgesetz vom 25. März 1977 über Sprengstoffe (Sprengstoffgesetz, SprstG)"
 short: "SprstG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20230101-de-xml-8.xml"
+version: "2026-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/522_522_522/20261124/de/xml/fedlex-data-admin-ch-eli-cc-1980-522_522_522-20261124-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über Sprengstoffe
 
 (Sprengstoffgesetz, SprstG)[^1]
 
-vom 25. März 1977 (Stand am 1. Januar 2023)
+vom 25. März 1977 (Stand am 24. November 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -481,7 +481,7 @@ Datum des Inkrafttretens: 1. Juni 1980[^71]
 [^26]: Eingefügt durch Ziff. I 3 des BG vom 13 Dez. 1996 (AS 1998 990; BBl 1996 II 1042). Fassung gemäss Anhang Ziff. 5 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 352; BBl 2020 161).
 [^27]: Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. April 1998 (AS 1998 990; BBl 1996 II 1042).
 [^28]: Fassung gemäss Anhang Ziff. 5 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 352; BBl 2020 161).
-[^29]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^29]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275). Die Berichtigung der Redk der BVers vom 18. Nov. 2026, publiziert am 24. Nov. 2026 betrifft nur den italienischen Text (AS 2026 676).
 [^30]: Fassung gemäss Ziff. I des BG vom 13. Dez. 1996, in Kraft seit 1. April 1998 (AS 1998 990; BBl 1996 II 1042).
 [^31]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
 [^32]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
@@ -491,7 +491,7 @@ Datum des Inkrafttretens: 1. Juni 1980[^71]
 [^36]: Eingefügt durch Anhang Ziff. 5 des BG vom 12. Juni 2009 (AS 2010 2617; BBl 2008 7275). Aufgehoben durch Anhang Ziff. 37 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), mit Wirkung seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
 [^37]: Eingefügt durch Anhang Ziff. 5 des Vorläuferstoffgesetzes vom 25. Sept. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 352; BBl 2020 161).
 [^38]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
-[^39]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^39]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275). Die Berichtigung der Redk der BVers vom 18. Nov. 2026, publiziert am 24. Nov. 2026 betrifft nur den italienischen Text (AS 2026 676).
 [^40]: Fassung gemäss Anhang Ziff. 5 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
 [^41]: SR 832.20
 [^42]: Fassung gemäss Anhang Ziff. 14 des BG vom 20. März 1981 über die Unfallversicherung, in Kraft seit 1. Jan. 1984 (AS 1982 1676, 1724 Art. 1 Abs. 1; BBl 1976 III 141).
