@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs, OPD)"
 short: "OPD"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-765-20260101-fr-xml-14.xml"
+version: "2026-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20261124/fr/xml/fedlex-data-admin-ch-eli-cc-2013-765-20261124-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les paiements directs versés dans l’agriculture
 
 (Ordonnance sur les paiements directs, OPD)
 
-du 23 octobre 2013 (État le 1<sup>er</sup> janvier 2026)
+du 23 octobre 2013 (État le 24 novembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -2588,47 +2588,6 @@ Annexe 4
 
 ## B …
 
-### 2 Définition des objectifs
-
-- 2.1 Les objectifs en matière de promotion de la diversité floristique et faunistique doivent être définis. Ils se fondent sur les inventaires nationaux, régionaux ou locaux ou sur les documents, objectifs ou modèles scientifiques publiés. Ils tiennent compte du potentiel de développement spécifique de la flore et de la faune dans la région concernée.
-- 2.2
-  Les objectifs doivent satisfaire aux conditions suivantes:
-  - a. Les espèces-cibles et les espèces caractéristiques doivent être définies. Les espèces-cibles sont des espèces menacées envers lesquelles la zone du projet de mise en réseau assume une responsabilité particulière. Les espèces caractéristiques sont ou étaient des espèces propres à la zone du projet de mise en réseau. Lorsque des espèces-cibles sont présentes dans le périmètre, elles doivent être prises en considération. Le choix et la présence effective ou potentielle des espèces-cibles et des espèces caractéristiques doivent être contrôlés au cours de visites sur le terrain.
-  - b. Des objectifs liés aux effets doivent être définis. Ils informent sur l’effet visé en ce qui concerne les espèces cibles et les espèces caractéristiques définies. Le projet doit servir à conserver ou à promouvoir les espèces cibles et les espèces caractéristiques.
-  - c.
-    Des objectifs quantitatifs de mise en œuvre doivent être définis. Pour ce qui concerne les SPB, le type, la quantité minimale ainsi que la situation géographique doivent être définis. Dans la région de plaine et dans les zones de montagne I et II, il convient de viser l’objectif suivant: 5 % au moins (valeur cible) de la SAU par zone doivent être des SPB de haute qualité écologique, au terme de la première période de mise en réseau de huit ans. Pour les périodes suivantes de mise en réseau, une valeur cible de 12 à 15 % SPB de la SAU par zone doit être prescrite, dont 50 % au moins doivent être de haute qualité écologique. Sont considérées comme surfaces de promotion de la biodiversité de haute qualité écologique, les surfaces qui:
-    - – satisfont aux exigences du niveau de qualité II;
-    - – satisfont aux exigences des jachères florales, des jachères tournantes, des bandes culturales extensives ou des ourlets sur terres assolées, ou
-    - – qui sont exploitées conformément aux exigences liées à l’habitat naturel des espèces sélectionnées.
-  - d. Des objectifs qualitatifs de mise en œuvre (mesures) doivent être définis. Des mesures pour les espèces-cible et les espèces caractéristiques courantes sont mentionnées dans l’aide à l’exécution relative à la mise en réseau. D’autres mesures peuvent également être définies pour autant qu’elles soient équivalentes.
-  - e. Les objectifs doivent être mesurables et des délais doivent être fixés.
-- 2.3
-  Des surfaces doivent notamment être aménagées:
-  - a. le long des cours d’eau et des plans d’eau; on veillera alors à aménager l’espace nécessaire pour qu’ils puissent remplir leur fonction naturelle;
-  - b. le long des forêts;
-  - c. comme extension à des surfaces de protection de la nature et comme zones tampons.
-- 2.4 Il convient d’utiliser les synergies avec des projets d’utilisation durable des ressources naturelles, d’aménagement du paysage et de promotion des espèces.
-
-### 3 État souhaité
-
-- 3.1 L’état souhaité de l’aménagement spatial des SPB doit être reporté sur un plan.
-
-### 4 Mise en œuvre
-
-- 4.1
-  Le plan de mise en œuvre doit indiquer:
-  - – le porteur du projet;
-  - – les responsables du projet;
-  - – les besoins financiers et le concept de financement;
-  - – la planification de mise en œuvre.
-- 4.2 Pour qu’une exploitation puisse bénéficier de contributions pour la mise en réseau, elle doit avoir recours à des conseils professionnels individualisés ou à une vulgarisation équivalente par petits groupes. Le porteur du projet conclut des conventions avec les exploitants.
-- 4.3 Après un délai de quatre ans, un rapport intermédiaire doit être établi, qui documente la réalisation des objectifs.
-
-### 5 Poursuite des projets de mise en réseau
-
-- 5.1 Le degré de réalisation des objectifs doit être examiné avant l’échéance de la durée du projet, qui est de 8 ans. Pour que le projet puisse être poursuivi, 80 % des objectifs définis doivent être atteints. Il peut être dérogé à cette règle dans des cas dûment fondés.
-- 5.2 Les objectifs (objectifs de mise en œuvre et mesures) doivent être contrôlés et adaptés. Le rapport de projet doit correspondre aux exigences minimales en matière de mise en réseau (ch. 2 à 4).
-
 Annexe 4a
 
 (art. 58*a*, al. 1 et 2, 71*b*, al. 5 et 5<sup>bis</sup>)
@@ -3893,7 +3852,7 @@ Annexe 8
 
 | Manquement concernant le point de contrôle | Réduction |
 |---|---|
-| [tab]Conditions et charges non respectées (art. 71*f*) | 200 % des contributions |
+| [tab]Conditions et charges non respectées (art. 71*e*) | 200 % des contributions |
 
 ### 2.7c Contribution pour la production de lait et de viande basée sur les herbages
 
