@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Verordnung vom 23. Oktober 2013 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV)"
 short: "DZV"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2013-765-20260101-de-xml-14.xml"
+version: "2026-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20261124/de/xml/fedlex-data-admin-ch-eli-cc-2013-765-20261124-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Direktzahlungen an die Landwirtschaft
 
 (Direktzahlungsverordnung, DZV)
 
-vom 23. Oktober 2013 (Stand am 1. Januar 2026)
+vom 23. Oktober 2013 (Stand am 24. November 2026)
 
 Der Schweizerische Bundesrat,
 
