@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2026-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2007-159-20261001-de-xml-2.xml"
+version: "2026-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20261125/de/xml/fedlex-data-admin-ch-eli-cc-2007-159-20261125-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Präferenz-Zollansätze <br>zugunsten der Entwicklungsl
 
 (Zollpräferenzenverordnung)
 
-vom 16. März 2007 (Stand am 1. Oktober 2026)
+vom 16. März 2007 (Stand am 25. November 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -235,45 +235,41 @@ Anhang 2
 
 # Liste der Zollpräferenzen
 
-| Tarif-Nr.[^17] | Präferenz-Zollansatz | Zollkontingente; besondere Bestimmungen |  |
-|---|---|---|---|
-|  | anwendbar | Normalansatz minus |  |
-|  | Fr./Stück | Fr./Stück |  |
-| 0101. 21 10 | frei |  |  |
-| 29 11 |  | 10.— |  |
-| 29 91 | frei |  |  |
-| 0102. 29 11 |  | 10.— |  |
-| 39 11 |  | 10.— |  |
-| 90 12 |  | 10.— |  |
-| 29 91 | frei |  |  |
-| 39 91 | frei |  |  |
-| 90 92 | frei |  |  |
-| 0103. 91 10/91 20 |  | 33.— |  |
-| 92 10/92 20 |  | 10.— |  |
-| 0104. 10 10/10 20 |  | 5.— |  |
-| 20 10/20 20 |  | 3.— |  |
-|  | Fr./100 kg brutto | Fr./100 kg brutto |  |
-| 0105. 99 00 | frei |  |  |
-| 0201. 10 11, 10 91 |  | 9.— |  |
-| 20 11, 20 91 |  | 9.— |  |
-| 30 11, 30 91 |  | 9.— |  |
-| 0202. 10 11, 10 91 |  | 9.— |  |
-| 20 11, 20 91 |  | 9.— |  |
-| 30 11, 30 91 |  | 9.— |  |
-| 0203. 11 10 | frei |  |  |
-| 11 91 |  | 13.— |  |
-| 12 10 | frei |  |  |
-| 12 91 |  | 10.— |  |
-| 19 10 | frei |  |  |
-| 19 81 |  | 10.— |  |
-| 21 10 | frei |  |  |
-| 21 91 |  | 13.— |  |
-| 22 10 | frei |  |  |
-| 22 91 |  | 10.— |  |
-
-| Tarif-Nr. | Präferenz-Zollansatz | Zollkontingente; besondere Bestimmungen |  |  |
+| Tarif-Nr.[^17] | Präferenz-Zollansatz | Zollkontingente; besondere Bestimmungen |  |  |
 |---|---|---|---|---|
 |  | anwendbar | Normalansatz minus |  |  |
+|  | Fr./Stück | Fr./Stück |  |  |
+| 0101. 21 10 | frei |  |  |  |
+| 29 11 |  | 10.— |  |  |
+| 29 91 | frei |  |  |  |
+| 0102. 29 11 |  | 10.— |  |  |
+| 39 11 |  | 10.— |  |  |
+| 90 12 |  | 10.— |  |  |
+| 29 91 | frei |  |  |  |
+| 39 91 | frei |  |  |  |
+| 90 92 | frei |  |  |  |
+| 0103. 91 10/91 20 |  | 33.— |  |  |
+| 92 10/92 20 |  | 10.— |  |  |
+| 0104. 10 10/10 20 |  | 5.— |  |  |
+| 20 10/20 20 |  | 3.— |  |  |
+|  | Fr./100 kg brutto | Fr./100 kg brutto |  |  |
+| 0105. 99 00 | frei |  |  |  |
+| 0201. 10 11, 10 91 |  | 9.— |  |  |
+| 20 11, 20 91 |  | 9.— |  |  |
+| 30 11, 30 91 |  | 9.— |  |  |
+| 0202. 10 11, 10 91 |  | 9.— |  |  |
+| 20 11, 20 91 |  | 9.— |  |  |
+| 30 11, 30 91 |  | 9.— |  |  |
+| 0203. 11 10 | frei |  |  |  |
+| 11 91 |  | 13.— |  |  |
+| 12 10 | frei |  |  |  |
+| 12 91 |  | 10.— |  |  |
+| 19 10 | frei |  |  |  |
+| 19 81 |  | 10.— |  |  |
+| 21 10 | frei |  |  |  |
+| 21 91 |  | 13.— |  |  |
+| 22 10 | frei |  |  |  |
+| 22 91 |  | 10.— |  |  |
 | 29 10 | frei |  |  |  |
 | 29 81 |  | 10.— |  |  |
 | 0204. 10 10, 21 10 |  | 10.— |  |  |
@@ -516,7 +512,7 @@ Anhang 2
 | 0813. 10 00 |  | 15.50 |  |  |
 | 40 99 | frei |  |  |  |
 | 50 29 | frei |  |  |  |
-| 0901. 11 00/22 00 | frei |  |  |  |
+| 0901. 12 00/22 00 | frei |  |  |  |
 | 90 20 | frei |  |  |  |
 | 0904. 12 00, 22 00 | frei |  |  |  |
 | 0906. 20 00 | frei |  |  |  |

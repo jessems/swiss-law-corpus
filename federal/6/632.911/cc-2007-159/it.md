@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2026-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20261001/it/xml/fedlex-data-admin-ch-eli-cc-2007-159-20261001-it-xml-2.xml"
+version: "2026-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20261125/it/xml/fedlex-data-admin-ch-eli-cc-2007-159-20261125-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente le aliquote di dazio preferenziali<br>a favore dei Paes
 
 (Ordinanza sulle preferenze tariffali)
 
-del 16 marzo 2007 (Stato 1° ottobre 2026)
+del 16 marzo 2007 (Stato 25 novembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -268,10 +268,6 @@ Allegato 2
 |  | 19 81 |  | 10.— |  |  |
 |  | 21 10 | esente |  |  |  |
 |  | 21 91 |  | 13.— |  |  |
-
-| Voce di tariffa | Aliquota di dazio preferenziale |  | Contingenti doganali; disposizioni particolari |  |  |
-|---|---|---|---|---|---|
-|  | applicabile | Aliquota normale meno |  |  |  |
 |  | 22 10 | esente |  |  |  |
 |  | 22 10 | esente |  |  |  |
 |  | 22 91 |  | 10.— |  |  |
