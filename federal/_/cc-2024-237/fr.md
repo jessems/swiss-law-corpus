@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/237"
 title: "Ordonnance du SEFRI du 3 mai 2024 sur la formation professionnelle initiale de praticienne en denrées alimentaires AFP / praticien en denrées alimentaires AFP"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/237/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-237-20260101-fr-xml.xml"
+version: "2026-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/237/20261126/fr/xml/fedlex-data-admin-ch-eli-cc-2024-237-20261126-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale de <br>praticienne en denrées alimentaires AFP / <br>praticien en denrées alimentaires AFP
 
-du 3 mai 2024 (État le 1<sup>er</sup> janvier 2026)
+du 3 mai 2024 (État le 26 novembre 2026)
 
 | 21417 | Praticienne en denrées alimentaires AFP / <br>Praticien en denrées alimentaires AFP Lebensmittelpraktikerin EBA / Lebensmittelpraktiker EBA Addetta alimentarista CFP / Addetto alimentarista CFP |
 |---|---|
@@ -214,7 +214,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
   - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
   - 2. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art en fonction des besoins et de la situation,
   - 3. le dossier de formation peut être utilisé comme aide,
-  - 4. le domaine de qualification porte sur les domaines de compétences opérationnelles ci-après ainsi que sur l’entretien professionnel d’une durée de 30 minutes, pondérés de la manière suivante:
+  - 4.[^7] le domaine de qualification porte sur les domaines de compétences opérationnelles ci-après ainsi que sur l’entretien professionnel d’une durée de 30 minutes, pondérés de la manière suivante:
 
 | Point <br>d’appréciation | Domaines de compétences opérationnelles | Pondération |
 |---|---|---|
@@ -222,7 +222,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Conduite d’une installation de production Optimisation d’une installation de production | 50 % |
 | 3 | Entretien professionnel | 20 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^7] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^8] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
@@ -309,7 +309,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 21 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 25 juillet 2007 sur la formation professionnelle initiale de praticienne en denrées alimentaires / praticien en denrées alimentaires avec attestation fédérale de formation professionnelle (AFP)[^9] est abrogée.
+L’ordonnance du SEFRI du 25 juillet 2007 sur la formation professionnelle initiale de praticienne en denrées alimentaires / praticien en denrées alimentaires avec attestation fédérale de formation professionnelle (AFP)[^10] est abrogée.
 
 ###### Art. 22 Dispositions transitoires et première application de dispositions particulières
 
@@ -331,6 +331,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2025.
 [^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^5]: RS 412.101.241
 [^6]: Le plan de formation du 3 mai 2024 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^7]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
-[^8]: SR 412.101.241
-[^9]: [RO 2007 5099; 2017 7331 ch I 37 et II 37; 2024 156]
+[^7]: Erratum du 26 nov. 2026, ne concerne que le texte italien (RO 2026 681)
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^9]: SR 412.101.241
+[^10]: [RO 2007 5099; 2017 7331 ch I 37 et II 37; 2024 156]
