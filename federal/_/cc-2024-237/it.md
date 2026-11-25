@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/237"
 title: "Ordinanza della SEFRI del 3 maggio 2024 sulla formazione professionale di base Addetta alimentarista CFP / Addetto alimentarista CFP"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/237/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2024-237-20260101-it-xml.xml"
+version: "2026-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/237/20261126/it/xml/fedlex-data-admin-ch-eli-cc-2024-237-20261126-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Addetta alimentarista CFP / Addetto alimentarista CFP
 
-del 3 maggio 2024 (Stato 1° gennaio 2026)
+del 3 maggio 2024 (Stato 26 novembre 2026)
 
 | 21417 | Addetta alimentarista CFP / Addetto alimentarista CFP Lebensmittelpraktikerin EBA / Lebensmittelpraktiker EBA Praticienne en denrées alimentaires AFP / <br>Praticien en denrées alimentaires AFP |
 |---|---|
@@ -218,11 +218,11 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 
 | Voce | Campi di competenze operative | Ponderazione |
 |---|---|---|
-| 1 | Preparazione e coordinamento della produzione Gestione di un impianto di produzione | 30 % |
-| 2 | Completamento della produzione Ottimizzazione di un impianto di produzione | 50 % |
-| 3 | Colloquio professionale | 20 % |
+| 1 | Preparazione e coordinamento della produzione Completamento della produzione | 30 % |
+| 2 | Gestione di un impianto di produzione Ottimizzazione di un impianto di produzione | 50 % |
+| 3 | Colloquio professionale | 20 %.[^7] |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^8].
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -309,7 +309,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 21 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 25 luglio 2007[^9] sulla formazione professionale di base Addetta alimentarista / Addetto alimentarista con certificato federale di formazione pratica (CFP) è abrogata.
+L’ordinanza della SEFRI del 25 luglio 2007[^10] sulla formazione professionale di base Addetta alimentarista / Addetto alimentarista con certificato federale di formazione pratica (CFP) è abrogata.
 
 ###### Art. 22 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -331,6 +331,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2025.
 [^4]: RS 412.101.241
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
 [^6]: Il piano del 3 maggio 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^7]: RS 412.101.241
-[^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
-[^9]: [RU 2007 5099; 2017 7331 cifra I n. 37, cifra II n. 37; 2024 156]
+[^7]: Correzione del 26 nov. 2026 (RU 2026 681).
+[^8]: RS 412.101.241
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: [RU 2007 5099; 2017 7331 cifra I n. 37, cifra II n. 37; 2024 156]
