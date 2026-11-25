@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/237"
 title: "Verordnung des SBFI vom 3. Mai 2024 über die berufliche Grundbildung Lebensmittelpraktikerin EBA / Lebensmittelpraktiker EBA"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/237/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2024-237-20260101-de-xml.xml"
+version: "2026-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/237/20261126/de/xml/fedlex-data-admin-ch-eli-cc-2024-237-20261126-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Lebensmittelpraktikerin EBA / Lebensmittelpraktiker EBA
 
-vom 3. Mai 2024 (Stand am 1. Januar 2026)
+vom 3. Mai 2024 (Stand am 26. November 2026)
 
 | 21417 | Lebensmittelpraktikerin EBA / Lebensmittelpraktiker EBA Praticienne en denrées alimentaires AFP / <br>Praticien en denrées alimentaires AFP Addetta alimentarista CFP / Addetto alimentarista CFP |
 |---|---|
@@ -214,7 +214,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
   - 1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
   - 2. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen.
   - 3. Die Lerndokumentation darf als Hilfsmittel verwendet werden.
-  - 4. Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche sowie das Fachgespräch im Umfang von 30 Minuten mit den nachstehenden Gewichtungen:
+  - 4.[^7] Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche sowie das Fachgespräch im Umfang von 30 Minuten mit den nachstehenden Gewichtungen:
 
 | Position | Handlungskompetenzbereiche | Gewichtung |
 |---|---|---|
@@ -222,7 +222,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2 | Führen einer Produktionsanlage Optimieren einer Produktionsanlage | 50 % |
 | 3 | Fachgespräch | 20 % |
 
-- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^8].
+- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -309,7 +309,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 21 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 25. Juli 2007[^9] über die berufliche Grundbildung Lebensmittelpraktikerin/Lebensmittelpraktiker mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
+Die Verordnung des SBFI vom 25. Juli 2007[^10] über die berufliche Grundbildung Lebensmittelpraktikerin/Lebensmittelpraktiker mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
 
 ###### Art. 22 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -331,6 +331,7 @@ Diese Verordnung tritt am 1. Januar 2025 in Kraft.
 [^4]: SR 412.101.241
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^6]: Der Bildungsplan vom 3. Mai 2024 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^7]: SR 412.101.241
-[^8]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
-[^9]: [AS 2007 5099; 2017 7331 Ziff. I 37 und II 37; 2024 156]
+[^7]: Die Berichtigung vom 26. Nov. 2026 betrifft nur den italienischen Text (AS 2026 681).
+[^8]: SR 412.101.241
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: [AS 2007 5099; 2017 7331 Ziff. I 37 und II 37; 2024 156]
