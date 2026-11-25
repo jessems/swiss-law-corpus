@@ -5,14 +5,14 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/1073"
 title: "Befristetes Abkommen vom 14. Dezember 2020 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Mobilität von Dienstleistungserbringern (mit Anhängen und Briefwechsel)"
 short: "SMA"
 lang: "de"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1073/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2020-1073-20251201-de-xml.xml"
+version: "2026-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1073/20261126/de/xml/fedlex-data-admin-ch-eli-cc-2020-1073-20261126-de-xml-2.xml"
 format: "akn"
 ---
 
 0.946.293.671.2
 
-AS **2020** 6675
+AS **2020** 6675; BBl **2021** 1775
 
 Übersetzung
 
@@ -22,15 +22,17 @@ Abgeschlossen am 14. Dezember 2020
 
 Vorläufig angewendet ab 1. Januar 2021
 
-Inkrafttreten durch Notenaustausch am 1. Dezember 2022[^1]
+Von der Bundesversammlung genehmigt am 18. März 2022[^1]
 
-(Stand am 1. Dezember 2025)
+Inkrafttreten durch Notenaustausch am 1. Dezember 2022[^2]
+
+(Stand am 26. November 2026)
 
 Die Schweizerische Eidgenossenschaft (die «Schweiz») <br>und <br>das Vereinigte Königreich von Grossbritannien und Nordirland <br>(das «Vereinigte Königreich»),
 
 gemeinsam als die «Vertragsparteien» bezeichnet;
 
-in Anerkennung der Tatsache, dass die Anwendung des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit[^2] (das «FZA») zwischen der Schweiz und dem Vereinigten Königreich infolge des Austritts des Vereinigten Königreichs aus der Europäischen Union endet;
+in Anerkennung der Tatsache, dass die Anwendung des Abkommens zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit[^3] (das «FZA») zwischen der Schweiz und dem Vereinigten Königreich infolge des Austritts des Vereinigten Königreichs aus der Europäischen Union endet;
 
 in dem Wunsch, die Rechte und Pflichten zwischen ihnen hinsichtlich der Grenzüberschreitung natürlicher Personen zur Erbringung einer Dienstleistung so weit wie möglich zu wahren;
 
@@ -38,7 +40,7 @@ in dem Wunsch, die Anerkennung von Berufsqualifikationen in Ergänzung zu besteh
 
 in Bekräftigung der gemeinsamen Absicht, weiter auf die Entwicklung der Anerkennung von Berufsqualifikationen im Hinblick auf ein künftiges umfassendes Abkommen oder eine künftige umfassende Vereinbarung hinzuarbeiten, sowie der Verpflichtung der Vertragsparteien, diese Absicht im Rahmen der bestehenden Arbeitsgruppe über die Anerkennung von Berufsqualifikationen weiterzuverfolgen;
 
-in Bekräftigung der Rechte und Pflichten der Vertragsparteien aus dem Übereinkommen von Marrakesch zur Errichtung der Welthandelsorganisation[^3] (das «WTO-Abkommen») und dem Allgemeinen Abkommen über den Handel mit Dienstleistungen (GATS), aus dem am 25. Februar 2019[^4] in Bern abgeschlossenen Abkommen zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Rechte der Bürgerinnen und Bürger infolge des Austritts des Vereinigten Königreichs aus der Europäischen Union und des Wegfalls des Freizügigkeitsabkommens (das «Abkommen über die erworbenen Rechte der Bürgerinnen und Bürger») und aus dem in Bern am 11. Februar 2019[^5] abgeschlossenen Handelsabkommen zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland (das «Handelsabkommen»); und
+in Bekräftigung der Rechte und Pflichten der Vertragsparteien aus dem Übereinkommen von Marrakesch zur Errichtung der Welthandelsorganisation[^4] (das «WTO-Abkommen») und dem Allgemeinen Abkommen über den Handel mit Dienstleistungen (GATS), aus dem am 25. Februar 2019[^5] in Bern abgeschlossenen Abkommen zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Rechte der Bürgerinnen und Bürger infolge des Austritts des Vereinigten Königreichs aus der Europäischen Union und des Wegfalls des Freizügigkeitsabkommens (das «Abkommen über die erworbenen Rechte der Bürgerinnen und Bürger») und aus dem in Bern am 11. Februar 2019[^6] abgeschlossenen Handelsabkommen zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland (das «Handelsabkommen»); und
 
 in Bekräftigung der Verpflichtung der Vertragsparteien nach Artikel 8 des Handelsabkommens, exploratorische Gespräche aufzunehmen, um das Handelsabkommen zu ersetzen, zu modernisieren oder weiterzuentwickeln und dabei unter anderem zusätzliche Bereiche wie den Handel mit Dienstleistungen zu berücksichtigen;
 
@@ -128,9 +130,9 @@ Dieses Kapitel gilt nicht für Massnahmen, die:
 
 <sup>4.</sup> Soweit in diesem Kapitel keine Verpflichtungen eingegangen werden, finden alle Anforderungen, die sich aus den Gesetzen und Vorschriften einer Vertragspartei für die Einreise und den vorübergehenden Aufenthalt ergeben, einschliesslich der die Aufenthaltsdauer betreffenden Gesetze und Vorschriften, weiterhin Anwendung.
 
-<sup>5.</sup> Ungeachtet der Bestimmungen dieses Kapitels finden alle in den Gesetzen und Vorschriften einer Vertragspartei vorgesehenen Anforderungen betreffend Sozialversicherungs- und Arbeitsmassnahmen, einschliesslich der Lohnbedingungen sowie der Gesetze und Vorschriften über Mindestlöhne und Gesamtarbeitsverträge, weiterhin Anwendung.[^6]
+<sup>5.</sup> Ungeachtet der Bestimmungen dieses Kapitels finden alle in den Gesetzen und Vorschriften einer Vertragspartei vorgesehenen Anforderungen betreffend Sozialversicherungs- und Arbeitsmassnahmen, einschliesslich der Lohnbedingungen sowie der Gesetze und Vorschriften über Mindestlöhne und Gesamtarbeitsverträge, weiterhin Anwendung.[^7]
 
-<sup>6.</sup> Dieses Kapitel hindert eine Vertragspartei nicht daran, Massnahmen zur Regelung der Einreise oder des vorübergehenden Aufenthalts natürlicher Personen in ihrem Hoheitsgebiet einschliesslich solcher Massnahmen zu treffen, die zum Schutz der Unversehrtheit seiner Grenzen und zur Gewährleistung der ordnungsgemässen Grenzüberschreitung natürlicher Personen erforderlich sind; jedoch dürfen solche Massnahmen nicht auf eine Weise angewendet werden, dass sie die Vorteile, die einer Vertragspartei aufgrund der Bedingungen dieses Kapitels zustehen, zunichtemachen oder schmälern.[^7]
+<sup>6.</sup> Dieses Kapitel hindert eine Vertragspartei nicht daran, Massnahmen zur Regelung der Einreise oder des vorübergehenden Aufenthalts natürlicher Personen in ihrem Hoheitsgebiet einschliesslich solcher Massnahmen zu treffen, die zum Schutz der Unversehrtheit seiner Grenzen und zur Gewährleistung der ordnungsgemässen Grenzüberschreitung natürlicher Personen erforderlich sind; jedoch dürfen solche Massnahmen nicht auf eine Weise angewendet werden, dass sie die Vorteile, die einer Vertragspartei aufgrund der Bedingungen dieses Kapitels zustehen, zunichtemachen oder schmälern.[^8]
 
 <sup>7.</sup> Jede Vertragspartei wendet ihre Massnahmen im Zusammenhang mit den Bestimmungen dieses Kapitels im Einklang mit dem in Absatz 1 dargelegten Wunsch an; insbesondere wendet sie diese Massnahmen so an, dass dabei der Handel im Rahmen dieses Abkommens nicht unangemessen beeinträchtigt oder verzögert wird.
 
@@ -227,7 +229,7 @@ Bis zum Inkrafttreten dieses Abkommens können die Vertragsparteien dieses Abkom
 
 <sup>5.</sup> Eine Vertragspartei kann dieses Abkommen beenden, indem sie die andere Vertragspartei über ihre Absicht notifiziert. Es tritt sechs Monate nach Erhalt dieser Notifikation ausser Kraft.
 
-<sup>6.</sup> Dieses Abkommen endet zwei Jahre nach seinem Inkrafttreten, sofern die Vertragsparteien nichts anderes vereinbaren.[^8]
+<sup>6.</sup> Dieses Abkommen endet zwei Jahre nach seinem Inkrafttreten, sofern die Vertragsparteien nichts anderes vereinbaren.[^9]
 
 *Zu Urkund dessen* haben die hierzu von ihrer jeweiligen Regierung gehörig befugten Unterzeichnenden dieses Abkommen unterzeichnet.
 
@@ -300,12 +302,12 @@ Gemäss Artikel 12 Absatz 2
   «Erbringer vertraglicher Dienstleistungen» eine natürliche Person, die bei einer juristischen Person der Schweiz beschäftigt ist, welche:
   - (i) selbst keine Agentur für die Vermittlung und Beschaffung von Personal ist und auch nicht über eine solche tätig ist,
   - (ii) nicht im Hoheitsgebiet des Vereinigten Königreichs niedergelassen ist, und
-  - (iii) einen Bona-fide-Vertrag über die Erbringung einer Dienstleistung für einen Endkonsumenten im Vereinigten Königreich abgeschlossen hat, zu dessen Erfüllung die vorübergehende Präsenz ihrer Arbeitnehmenden im Hoheitsgebiet des Vereinigten Königreichs erforderlich ist;[^9]
+  - (iii) einen Bona-fide-Vertrag über die Erbringung einer Dienstleistung für einen Endkonsumenten im Vereinigten Königreich abgeschlossen hat, zu dessen Erfüllung die vorübergehende Präsenz ihrer Arbeitnehmenden im Hoheitsgebiet des Vereinigten Königreichs erforderlich ist;[^10]
 - (b)
   «Selbstständigerwerbende» natürliche Personen, die:
   - (i) eine Dienstleistung erbringen und im Hoheitsgebiet der Schweiz als Selbstständige niedergelassen sind,
   - (ii) nicht im Hoheitsgebiet des Vereinigten Königreichs niedergelassen sind, und
-  - (iii) einen Bona-fide-Vertrag über die Erbringung einer Dienstleistung für einen Endkonsumenten im Vereinigten Königreich abgeschlossen haben (nicht über eine Agentur für die Vermittlung und Beschaffung von Personal), zu dessen Erfüllung die vorübergehende Präsenz im Hoheitsgebiet des Vereinigten Königreichs erforderlich ist;[^10]
+  - (iii) einen Bona-fide-Vertrag über die Erbringung einer Dienstleistung für einen Endkonsumenten im Vereinigten Königreich abgeschlossen haben (nicht über eine Agentur für die Vermittlung und Beschaffung von Personal), zu dessen Erfüllung die vorübergehende Präsenz im Hoheitsgebiet des Vereinigten Königreichs erforderlich ist;[^11]
 - (c) «juristische Person der Schweiz» eine juristische Person, die im Hoheitsgebiet der Schweiz in erheblichem Umfang Geschäfte tätigt, wobei «im Hoheitsgebiet der Schweiz in erheblichem Umfang Geschäfte tätigt» heisst, dass die juristische Person eine echte Verbindung zur Wirtschaft der Schweiz aufweisen muss;
 - (d) «natürliche Person der Schweiz» einen Staatsangehörigen der Schweiz oder einen dauerhaft Gebietsansässigen der Schweiz nach ihren geltenden Gesetzen und Vorschriften; und
 - (e) «Dienstleistungserbringer der Schweiz» eine natürliche Person der Schweiz, die ein Erbringer vertraglicher Dienstleistungen oder ein Selbstständigerwerbender ist.
@@ -366,10 +368,10 @@ Erbringer vertraglicher Dienstleistungen
 10. Die Erbringer vertraglicher Dienstleistungen erfüllen die folgenden Bedingungen:
 
 - (a) Die natürlichen Personen erbringen als Arbeitnehmende einer juristischen Person, die einen Dienstleistungsvertrag mit einer Laufzeit von höchstens 12 Monaten abgeschlossen hat, vorübergehend eine Dienstleistung;
-- (b) die in das Vereinigte Königreich einreisenden natürlichen Personen bieten die betreffenden Dienstleistungen seit mindestens einem Jahr, gerechnet ab Beantragung der Einreise in das Vereinigte Königreich, als Arbeitnehmende der die Dienstleistungen erbringenden juristischen Person an und verfügen zum Zeitpunkt der Beantragung der Einreise in das Vereinigte Königreich über mindestens drei Jahre Berufserfahrung<sup>[^11]</sup> in dem Tätigkeitsbereich, auf den sich der Vertrag erstreckt;
+- (b) die in das Vereinigte Königreich einreisenden natürlichen Personen bieten die betreffenden Dienstleistungen seit mindestens einem Jahr, gerechnet ab Beantragung der Einreise in das Vereinigte Königreich, als Arbeitnehmende der die Dienstleistungen erbringenden juristischen Person an und verfügen zum Zeitpunkt der Beantragung der Einreise in das Vereinigte Königreich über mindestens drei Jahre Berufserfahrung<sup>[^12]</sup> in dem Tätigkeitsbereich, auf den sich der Vertrag erstreckt;
 - (c)
   die in das Vereinigte Königreich einreisenden natürlichen Personen verfügen über:
-  - (i) einen Hochschulabschluss oder eine gleichwertige Qualifikation,[^12] und
+  - (i) einen Hochschulabschluss oder eine gleichwertige Qualifikation,[^13] und
   - (ii) die Berufsqualifikation zur Ausübung einer Tätigkeit, sofern dies nach den Gesetzen, Vorschriften oder rechtlichen Anforderungen des Vereinigten Königreichs erforderlich ist;
 - (d) die natürliche Person erhält für die Dienstleistungserbringung im Hoheitsgebiet des Vereinigten Königreichs keine andere Vergütung als die Vergütung durch das Unternehmen, das die natürliche Person beschäftigt;
 - (e) der gewährte Zugang bezieht sich ausschliesslich auf die Dienstleistung, die Gegenstand des Vertrags ist und verleiht nicht das Recht, die Berufsbezeichnung des Vereinigten Königreichs zu führen, wo die Dienstleistung erbracht wird; und
@@ -404,7 +406,7 @@ Selbstständigerwerbende
 - (b) die in das Hoheitsgebiet des Vereinigten Königreichs einreisenden natürlichen Personen verfügen bei Beantragung der Einreise in das Vereinigte Königreich in dem Tätigkeitsbereich, auf den sich der Vertrag erstreckt, über mindestens sechs Jahre Berufserfahrung;
 - (c)
   die in das Vereinigte Königreich einreisenden natürlichen Personen verfügen über Folgendes:
-  - (i) einen Hochschulabschluss oder eine gleichwertige Qualifikation,[^13] und
+  - (i) einen Hochschulabschluss oder eine gleichwertige Qualifikation,[^14] und
   - (ii) die Berufsqualifikationen zur Ausübung einer Tätigkeit, sofern dies nach den Gesetzen, Vorschriften oder anderen rechtlichen Anforderungen des Vereinigten Königreichs erforderlich ist; und
 - (d) der gewährte Zugang bezieht sich ausschliesslich auf die Dienstleistung, die Gegenstand des Vertrags ist und verleiht nicht das Recht, die Berufsbezeichnung des Vereinigten Königreichs zu führen.
 
@@ -412,15 +414,15 @@ Selbstständigerwerbende
 
 15. Das Vereinigte Königreich listet in der nachfolgenden Tabelle die Vorbehalte gemäss Absatz 1 auf:
 
-| Sektor oder Teilsektor[^14] | Beschreibung der Vorbehalte |
+| Sektor oder Teilsektor[^15] | Beschreibung der Vorbehalte |
 |---|---|
 | Rechtsberatung im Bereich des Völkerrechts und des ausländischen Rechts (Teil von CPC 861) | EVD: Keine.SE: Keine. |
 | Dienstleistungen von Rechnungslegern, Wirtschaftsprüfern und Buchhaltern (CPC 86211, 86212, 86213, 86219 und 86220) | EVD: Keine.SE: Ungebunden. |
-| Dienstleistungen von Steuerberatern (CPC 863)[^15] | EVD: Keine.SE: Ungebunden. |
+| Dienstleistungen von Steuerberatern (CPC 863)[^16] | EVD: Keine.SE: Ungebunden. |
 | Dienstleistungen von Architekten und Dienstleistungen von Städteplanern und Landschaftsarchitekten (CPC 8671 und <br>8674) | EVD: Keine.SE: Keine. |
 | Ingenieurdienstleistungen und integrierte Ingenieurdienstleistungen (CPC 8672 und 8673) | EVD: Keine.SE: Keine. |
 | Computer- und verwandte Dienstleistungen (CPC 84) | EVD: Keine.SE: Keine. |
-| Dienstleistungen im Bereich Forschung und Entwicklung (CPC 851, 852 ausser Dienstleistungen von Psychologen[^16] <br>und 853) | EVD: Keine.SE: Keine. |
+| Dienstleistungen im Bereich Forschung und Entwicklung (CPC 851, 852 ausser Dienstleistungen von Psychologen[^17] <br>und 853) | EVD: Keine.SE: Keine. |
 | Werbedienstleistungen (CPC 871) | EVD: Keine.SE: Ungebunden. |
 | Dienstleistungen der Marktforschung und Erhebung der öffentlichen Meinung (CPC 864) | EVD: Keine.SE: Keine. |
 
@@ -435,7 +437,7 @@ Selbstständigerwerbende
 | Wartung und Instandsetzung von Eisenbahnausrüstungen (Teil von CPC 8868) | EVD: Keine.SE: Ungebunden. |
 | Wartung und Instandsetzung von Kraftfahrzeugen, Krafträdern, Schneemobilen und Ausrüstung für den Strassenverkehr (CPC 6112, 6122, Teil von 8867 und Teil von 8868) | EVD: Keine.SE: Ungebunden. |
 | Wartung und Instandsetzung von Luftfahrzeugen und Teilen davon (Teil von CPC 8868) | EVD: Keine.SE: Ungebunden. |
-| Wartung und Instandsetzung von Metallerzeugnissen, Maschinen (ausser Büromaschinen), Ausrüstungen (ausser Fahrzeugen und Büroeinrichtungen) und Gebrauchsgütern[^17](CPC 633, 7545, 8861, 8862, 8864, 8865 und 8866) | EVD: Keine.SE: Ungebunden. |
+| Wartung und Instandsetzung von Metallerzeugnissen, Maschinen (ausser Büromaschinen), Ausrüstungen (ausser Fahrzeugen und Büroeinrichtungen) und Gebrauchsgütern[^18](CPC 633, 7545, 8861, 8862, 8864, 8865 und 8866) | EVD: Keine.SE: Ungebunden. |
 | Übersetzungs- und Dolmetschdienstleistungen (CPC 87905, ausgenommen Tätigkeiten amtlich bestellter oder ermächtigter Übersetzer und Dolmetscher) | EVD: Keine.SE: Keine. |
 | Telekommunikationsdienstleistungen (CPC 7544, nur Beratungsdienstleistungen) | EVD: Keine.SE: Keine. |
 | Post- und Kurierdienstleistungen (CPC 751, nur Beratungsdienstleistungen) | EVD: Keine.SE: Keine. |
@@ -444,7 +446,7 @@ Selbstständigerwerbende
 | Versicherungsdienstleistungen und damit verwandte Dienstleistungen (nur Beratungsdienstleistungen) | EVD: Keine.SE: Keine. |
 | Sonstige Finanzdienstleistungen (nur Beratungsdienstleistungen) | EVD: Keine.SE: Keine. |
 | Verkehr (CPC 71, 72, 73 und 74, nur Beratungsdienstleistungen) | EVD: Keine.SE: Keine. |
-| Dienstleistungen von Reiseagenturen und Reiseveranstaltern (einschliesslich Reiseleitern[^18]) (CPC 7471) | EVD: Keine.SE: Ungebunden. |
+| Dienstleistungen von Reiseagenturen und Reiseveranstaltern (einschliesslich Reiseleitern[^19]) (CPC 7471) | EVD: Keine.SE: Ungebunden. |
 | Dienstleistungen von Fremdenführern (CPC 7472) | EVD: Keine.SE: Ungebunden. |
 | Verarbeitendes Gewerbe (CPC 884 und 885, nur Beratungsdienstleistungen) | EVD: Keine.SE: Keine. |
 
@@ -476,21 +478,22 @@ Als Antwort beehre ich mich, Ihnen, Frau Ministerin, mitzuteilen, dass die Schwe
 
 Ich benutze diesen Anlass, um Sie, Frau Ministerin, meiner ausgezeichneten Hochachtung zu versichern.
 
-[^1]: AS 2022 621
-[^2]: SR 0.142.112.681
-[^3]: SR 0.632.20
-[^4]: SR 0.142.113.672
-[^5]: SR 0.946.293.671
-[^6]: In Bezug auf die Schweiz bezieht sich der Begriff «Arbeitsmassnahmen» auf im Sektor und am Ort der Tätigkeit bestehende Massnahmen, die in Gesetzen, Vorschriften und Gesamtarbeitsverträgen (in Bezug auf Entlöhnung, Arbeitszeit usw.) vorgesehen sind.
-[^7]: Allein die Tatsache, dass für natürliche Personen eines bestimmten Landes im Gegensatz zu natürlichen Personen anderer Länder ein Visum gefordert wird, wird nicht als Zunichtemachung oder Schmälerung von Vorteilen aus diesem Kapitel betrachtet.
-[^8]: Das Abk. wurde verlängert bis zum 31. Dez. 2025 durch Notenaustausch vom 14. und 17. Nov. 2022 (AS 2022 717) und bis zum 31. Dez. 2029 durch Notenaustausch vom 21. Okt. 2025, in Kraft seit 1. Dez 2025 (AS 2025 693).
-[^9]: Der in Unterabsatz (a)(iii) genannte Vertrag über die Erbringung von Dienstleistungen muss den Anforderungen der Gesetze und Vorschriften genügen, die am Ort der Vertragsausführung gelten.
-[^10]: Der in Unterabsatz (b)(iii) genannte Vertrag über die Erbringung von Dienstleistungen muss den Anforderungen der Gesetze und Vorschriften genügen, die am Ort der Vertragsausführung gelten.
-[^11]: Die Berufserfahrung muss nach Erreichen der Volljährigkeit erworben werden.
-[^12]: Wurde der Abschluss oder die Qualifikation nicht im Vereinigten Königreich erworben, kann das Vereinigte Königreich prüfen, ob der Abschluss oder die Qualifikation dem in seinem Gebiet erforderlichen Hochschulabschluss gleichwertig sind.
+[^1]: AS 2026 685
+[^2]: AS 2022 621
+[^3]: SR 0.142.112.681
+[^4]: SR 0.632.20
+[^5]: SR 0.142.113.672
+[^6]: SR 0.946.293.671
+[^7]: In Bezug auf die Schweiz bezieht sich der Begriff «Arbeitsmassnahmen» auf im Sektor und am Ort der Tätigkeit bestehende Massnahmen, die in Gesetzen, Vorschriften und Gesamtarbeitsverträgen (in Bezug auf Entlöhnung, Arbeitszeit usw.) vorgesehen sind.
+[^8]: Allein die Tatsache, dass für natürliche Personen eines bestimmten Landes im Gegensatz zu natürlichen Personen anderer Länder ein Visum gefordert wird, wird nicht als Zunichtemachung oder Schmälerung von Vorteilen aus diesem Kapitel betrachtet.
+[^9]: Das Abk. wurde verlängert bis zum 31. Dez. 2025 durch Notenaustausch vom 14. und 17. Nov. 2022 (AS 2022 717) und bis zum 31. Dez. 2029 durch Notenaustausch vom 21. Okt. 2025, in Kraft seit 1. Dez 2025 (AS 2025 693).
+[^10]: Der in Unterabsatz (a)(iii) genannte Vertrag über die Erbringung von Dienstleistungen muss den Anforderungen der Gesetze und Vorschriften genügen, die am Ort der Vertragsausführung gelten.
+[^11]: Der in Unterabsatz (b)(iii) genannte Vertrag über die Erbringung von Dienstleistungen muss den Anforderungen der Gesetze und Vorschriften genügen, die am Ort der Vertragsausführung gelten.
+[^12]: Die Berufserfahrung muss nach Erreichen der Volljährigkeit erworben werden.
 [^13]: Wurde der Abschluss oder die Qualifikation nicht im Vereinigten Königreich erworben, kann das Vereinigte Königreich prüfen, ob der Abschluss oder die Qualifikation dem in seinem Gebiet erforderlichen Hochschulabschluss gleichwertig sind.
-[^14]: «CPC» bezeichnet die vorläufige Zentrale Gütersystematik (Statistical Papers Series M No. 77, Departement für internationale wirtschaftliche und soziale Angelegenheiten, Statistisches Amt der Vereinten Nationen, New York, 1991).
-[^15]: Die Dienstleistungen von Steuerberatern umfassen keine Rechtsberatungs- und Rechtsvertretungsleistungen in Steuerangelegenheiten, die unter Rechtsberatung im Bereich des Völkerrechts und des ausländischen Rechts fallen.
-[^16]: Teil von CPC 85201, unter medizinische und zahnmedizinische Dienstleistungen.
-[^17]: Wartung und Instandsetzung von Büromaschinen und -einrichtungen einschliesslich Computern (CPC 845) ist unter Computerdienstleistungen zu finden.
-[^18]: 16 Dienstleistungserbringer, deren Aufgabe es ist, eine Reisegruppe von mindestens zehn natürlichen Personen zu begleiten, ohne als Führer an bestimmten Orten tätig zu sein.
+[^14]: Wurde der Abschluss oder die Qualifikation nicht im Vereinigten Königreich erworben, kann das Vereinigte Königreich prüfen, ob der Abschluss oder die Qualifikation dem in seinem Gebiet erforderlichen Hochschulabschluss gleichwertig sind.
+[^15]: «CPC» bezeichnet die vorläufige Zentrale Gütersystematik (Statistical Papers Series M No. 77, Departement für internationale wirtschaftliche und soziale Angelegenheiten, Statistisches Amt der Vereinten Nationen, New York, 1991).
+[^16]: Die Dienstleistungen von Steuerberatern umfassen keine Rechtsberatungs- und Rechtsvertretungsleistungen in Steuerangelegenheiten, die unter Rechtsberatung im Bereich des Völkerrechts und des ausländischen Rechts fallen.
+[^17]: Teil von CPC 85201, unter medizinische und zahnmedizinische Dienstleistungen.
+[^18]: Wartung und Instandsetzung von Büromaschinen und -einrichtungen einschliesslich Computern (CPC 845) ist unter Computerdienstleistungen zu finden.
+[^19]: 16 Dienstleistungserbringer, deren Aufgabe es ist, eine Reisegruppe von mindestens zehn natürlichen Personen zu begleiten, ohne als Führer an bestimmten Orten tätig zu sein.
