@@ -5,14 +5,14 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/1073"
 title: "Accord temporaire du 14 décembre 2020 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord sur la mobilité des fournisseurs de services (avec annexes et échange de lettres)"
 short: "AMFS"
 lang: "fr"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1073/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1073-20251201-fr-xml.xml"
+version: "2026-11-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1073/20261126/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1073-20261126-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.946.293.671.2
 
-RO **2020** 6675
+RO **2020** 6675; FF **2021** 1775
 
 Traduction
 
@@ -24,13 +24,15 @@ Conclu le 14 décembre 2020
 
 Appliqué provisoirement dès le 1<sup>er</sup> janvier 2021
 
-Entré en vigueur par échange de notes le 1<sup>er</sup> décembre 2022[^1]
+Approuvé par l’Assemblée fédérale le 18 mars 2022[^1]
 
-(État le 1<sup>er</sup> décembre 2025)
+Entré en vigueur par échange de notes le 1<sup>er</sup> décembre 2022[^2]
+
+(État le 26 novembre 2026)
 
 La Confédération suisse (la «Suisse»)<br>et<br>le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord (le «Royaume-Uni»), dénommés collectivement les «Parties»;
 
-reconnaissant que l’Accord entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^2] («ALCP») ne s’applique plus entre la Suisse et le Royaume-Uni attendu que le Royaume-Uni s’est retiré de l’Union européenne,
+reconnaissant que l’Accord entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^3] («ALCP») ne s’applique plus entre la Suisse et le Royaume-Uni attendu que le Royaume-Uni s’est retiré de l’Union européenne,
 
 désireux de maintenir entre eux, dans la mesure du possible, les droits et obligations afférant à la circulation des personnes physiques en vue de la fourniture d’un service,
 
@@ -38,7 +40,7 @@ désireux de faciliter la reconnaissance des qualifications professionnelles au-
 
 réaffirmant leur volonté commune de continuer à œuvrer au développement de la reconnaissance des qualifications professionnelles dans l’optique de la conclusion d’un accord ou arrangement de large portée ainsi que leur engagement à concrétiser cette volonté dans le cadre du groupe de travail en place sur la reconnaissance des qualifications professionnelles,
 
-réaffirmant les droits et obligations des Parties découlant de l’Accord de Marrakech instituant l’Organisation mondiale du commerce[^3] («Accord sur l’OMC») et de l’Accord général sur le commerce des services («AGCS»), de l’Accord entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’Union européenne et de la fin de l’applicabilité de l’accord sur la libre circulation des personnes[^4], fait à Berne le 25 février 2019 («Accord sur les droits acquis des citoyens»), et de l’Accord commercial entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord[^5], fait à Berne le 11 février 2019 («Accord commercial»), et
+réaffirmant les droits et obligations des Parties découlant de l’Accord de Marrakech instituant l’Organisation mondiale du commerce[^4] («Accord sur l’OMC») et de l’Accord général sur le commerce des services («AGCS»), de l’Accord entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’Union européenne et de la fin de l’applicabilité de l’accord sur la libre circulation des personnes[^5], fait à Berne le 25 février 2019 («Accord sur les droits acquis des citoyens»), et de l’Accord commercial entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord[^6], fait à Berne le 11 février 2019 («Accord commercial»), et
 
 réaffirmant l’obligation des Parties découlant de l’art. 8 de l’Accord commercial d’engager des entretiens exploratoires pour remplacer, moderniser ou développer ledit accord entre autres dans des domaines tels que le commerce des services,
 
@@ -130,9 +132,9 @@ Le présent chapitre ne s’applique pas aux mesures:
 
 <sup>4.</sup> Dans la mesure où aucun engagement n’est pris dans le présent chapitre, toutes les exigences prévues dans les lois et réglementations d’une Partie relatives à l’admission et au séjour temporaire continuent de s’appliquer, y compris les lois et réglementations concernant la durée du séjour.
 
-<sup>5.</sup> Nonobstant les dispositions du présent chapitre, toutes les exigences prévues par les lois et réglementations d’une Partie concernant les mesures ayant trait à la sécurité sociale et au travail continuent de s’appliquer, y compris les conditions salariales ainsi que les lois et réglementations concernant le salaire minimum et les conventions collectives de travail[^6].
+<sup>5.</sup> Nonobstant les dispositions du présent chapitre, toutes les exigences prévues par les lois et réglementations d’une Partie concernant les mesures ayant trait à la sécurité sociale et au travail continuent de s’appliquer, y compris les conditions salariales ainsi que les lois et réglementations concernant le salaire minimum et les conventions collectives de travail[^7].
 
-<sup>6.</sup> Le présent chapitre n’empêche pas une Partie d’appliquer des mesures pour réglementer l’admission ou le séjour temporaire de personnes physiques sur son territoire, y compris les mesures nécessaires pour protéger l’intégrité de ses frontières et assurer le passage ordonné par les personnes physiques, à condition que ces mesures ne soient pas appliquées de manière à annuler ou à compromettre les avantages découlant pour l’autre Partie des modalités du présent chapitre[^7].
+<sup>6.</sup> Le présent chapitre n’empêche pas une Partie d’appliquer des mesures pour réglementer l’admission ou le séjour temporaire de personnes physiques sur son territoire, y compris les mesures nécessaires pour protéger l’intégrité de ses frontières et assurer le passage ordonné par les personnes physiques, à condition que ces mesures ne soient pas appliquées de manière à annuler ou à compromettre les avantages découlant pour l’autre Partie des modalités du présent chapitre[^8].
 
 <sup>7.</sup> Chaque Partie applique ses mesures se rapportant aux dispositions du présent chapitre conformément au souhait des Parties formulé au par. 1, et, en particulier, elle applique ces mesures de manière à ne pas compromettre ou retarder indûment les échanges en vertu du présent Accord.
 
@@ -229,7 +231,7 @@ Jusqu’à l’entrée en vigueur du présent Accord, les Parties peuvent appliq
 
 <sup>5.</sup> Une Partie peut dénoncer le présent Accord en notifiant à l’autre Partie ses intentions. Le présent Accord cesse d’être en vigueur 6 mois après la réception de cette notification.
 
-<sup>6.</sup> Le présent Accord prend fin 2 ans après son entrée en vigueur, à moins que les Parties n’en conviennent autrement.[^8]
+<sup>6.</sup> Le présent Accord prend fin 2 ans après son entrée en vigueur, à moins que les Parties n’en conviennent autrement.[^9]
 
 *En foi de quoi,* les soussignés, dûment autorisés à cet effet par leurs gouvernements respectifs, ont signé le présent Accord.
 
@@ -302,12 +304,12 @@ Visée à l’art. 12, par. 2
   «fournisseur de services contractuel» une personne physique employée par une personne morale de la Suisse:
   - (i) qui n’est pas une agence de placement et de fourniture de personnel et qui n’agit pas par l’intermédiaire d’une telle agence,
   - (ii) qui n’est pas établie sur le territoire du Royaume-Uni, et
-  - (iii) qui a conclu un contrat valable en vue de fournir un service à un consommateur final du Royaume-Uni, lequel contrat nécessite la présence à titre temporaire de ses employés sur le territoire du Royaume-Uni afin d’exécuter le contrat de fourniture du service en question[^9];
+  - (iii) qui a conclu un contrat valable en vue de fournir un service à un consommateur final du Royaume-Uni, lequel contrat nécessite la présence à titre temporaire de ses employés sur le territoire du Royaume-Uni afin d’exécuter le contrat de fourniture du service en question[^10];
 - (b)
   «professionnels indépendants» des personnes physiques:
   - (i) qui prennent part à la fourniture d’un service et qui sont établies en tant que travailleurs indépendants sur le territoire de la Suisse,
   - (ii) qui ne sont pas établies sur le territoire du Royaume-Uni, et
-  - (iii) qui ont conclu un contrat valable (autrement que par l’intermédiaire d’une agence de placement et de fourniture de personnel) en vue de fournir un service à un consommateur final du Royaume-Uni, lequel contrat nécessite sa présence à titre temporaire sur le territoire du Royaume-Uni afin d’exécuter le contrat de fourniture du service en question[^10];
+  - (iii) qui ont conclu un contrat valable (autrement que par l’intermédiaire d’une agence de placement et de fourniture de personnel) en vue de fournir un service à un consommateur final du Royaume-Uni, lequel contrat nécessite sa présence à titre temporaire sur le territoire du Royaume-Uni afin d’exécuter le contrat de fourniture du service en question[^11];
 - (c) «personne morale de la Suisse» une personne morale qui exerce des activités commerciales substantielles sur le territoire de la Suisse, la notion d’activités commerciales substantielles sur le territoire de la Suisse supposant que la personne morale a un lien réel avec l’économie de la Suisse;
 - (d) «personne physique de la Suisse» un ressortissant ou un résident permanent de la Suisse conformément à ses lois et réglementations applicables, et
 - (e) «fournisseur de services de la Suisse» une personne physique de la Suisse qui est un fournisseur de services contractuel ou un professionnel indépendant.
@@ -368,10 +370,10 @@ Fournisseurs de services contractuels
 10. Les fournisseurs de services contractuels respectent les conditions suivantes:
 
 - (a) les personnes physiques prennent part à la fourniture d’un service à titre temporaire en qualité d’employés d’une personne morale ayant obtenu un contrat de services d’une durée ne dépassant pas 12 mois;
-- (b) les personnes physiques entrant au Royaume-Uni ont assuré ces services en qualité d’employés de la personne morale qui fournit les services pendant au moins l’année précédant immédiatement la date de dépôt de la demande d’admission au Royaume-Uni et elles possèdent, à la date de dépôt de la demande d’admission au Royaume-Uni, une expérience professionnelle[^11] d’au moins 3 ans dans le secteur d’activité faisant l’objet du contrat;
+- (b) les personnes physiques entrant au Royaume-Uni ont assuré ces services en qualité d’employés de la personne morale qui fournit les services pendant au moins l’année précédant immédiatement la date de dépôt de la demande d’admission au Royaume-Uni et elles possèdent, à la date de dépôt de la demande d’admission au Royaume-Uni, une expérience professionnelle[^12] d’au moins 3 ans dans le secteur d’activité faisant l’objet du contrat;
 - (c)
   les personnes physiques entrant au Royaume-Uni ont:
-  - (i) un diplôme universitaire ou un titre démontrant des connaissances d’un niveau équivalent[^12], et
+  - (i) un diplôme universitaire ou un titre démontrant des connaissances d’un niveau équivalent[^13], et
   - (ii) les qualifications professionnelles pour pouvoir exercer une activité lorsque celles-ci sont requises en vertu des lois, réglementations ou exigences légales du Royaume-Uni;
 - (d) les personnes physiques ne reçoivent pas d’autre rémunération pour la fourniture des services sur le territoire du Royaume-Uni que celle qui leur est versée par la société qui les emploie;
 - (e) l’accès accordé ne concerne que l’activité de service qui fait l’objet du contrat et ne confère pas le droit d’exercer avec le titre professionnel reconnu au Royaume-Uni où le service est fourni, et
@@ -406,7 +408,7 @@ Professionnels indépendants
 - (b) les personnes physiques entrant au Royaume-Uni possèdent, à la date de dépôt d’une demande d’admission au Royaume-Uni, une expérience professionnelle d’au moins 6 ans dans le secteur d’activité faisant l’objet du contrat;
 - (c)
   les personnes physiques entrant au Royaume-Uni ont:
-  - (i) un diplôme universitaire ou un titre démontrant des connaissances d’un niveau équivalent[^13], et
+  - (i) un diplôme universitaire ou un titre démontrant des connaissances d’un niveau équivalent[^14], et
   - (ii) les qualifications professionnelles pour pouvoir exercer une activité lorsque celles-ci sont requises en vertu des lois, réglementations ou autres exigences légales du Royaume-Uni, et
 - (d) l’accès accordé ne concerne que l’activité de service qui fait l’objet du contrat et ne confère pas le droit d’exercer avec le titre professionnel reconnu au Royaume-Uni.
 
@@ -414,15 +416,15 @@ Professionnels indépendants
 
 15. La liste de réserves du Royaume-Uni visées au par. 1 est la suivante:
 
-| Secteur ou sous-secteur[^14] | Description des réserves |
+| Secteur ou sous-secteur[^15] | Description des réserves |
 |---|---|
 | Services de conseils juridiques en matière de droit international public et de droit étranger (partie de CPC 861) | FSC: néant.PI: néant. |
 | Services comptables, d’audit et de tenue de livres (CPC 86211, 86212, 86213, 86219 et 86220) | FSC: néant.PI: non consolidé. |
-| Services de conseil fiscal (CPC 863)[^15] | FSC: néant.PI: non consolidé. |
+| Services de conseil fiscal (CPC 863)[^16] | FSC: néant.PI: non consolidé. |
 | Services d’architecture et services d’aménagement urbain et d’architecture paysagère (CPC 8671 et 8674) | FSC: néant.PI: néant. |
 | Services d’ingénierie et services intégrés d’ingénierie (CPC 8672 et 8673) | FSC: néant.PI: néant. |
 | Services informatiques et services connexes (CPC 84) | FSC: néant.PI: néant. |
-| Services de recherche-développement (CPC 851, 852, à l’exclusion des services des psychologues[^16], et 853) | FSC: néant.PI: néant. |
+| Services de recherche-développement (CPC 851, 852, à l’exclusion des services des psychologues[^17], et 853) | FSC: néant.PI: néant. |
 | Services de publicité (CPC 871) | FSC: néant.PI: non consolidé. |
 | Services d’études de marché et de sondages (CPC 864) | FSC: néant.PI: néant. |
 | Services de consultation en matière de gestion (CPC 865) | FSC: néant.PI: néant. |
@@ -437,7 +439,7 @@ Professionnels indépendants
 | Maintenance et réparation de matériel de transport ferroviaire (partie de CPC 8868) | FSC: néant.PI: non consolidé. |
 | Maintenance et réparation de véhicules automobiles, de motocycles, de motoneiges et de matériel de transport routier (CPC 6112, 6122, partie de 8867 et partie de 8868) | FSC: néant.PI: non consolidé. |
 | Maintenance et réparation d’aéronefs et de leurs parties (partie de CPC 8868) | FSC: néant.PI: non consolidé. |
-| Maintenance et réparation d’ouvrages en métaux, de machines (autres que les machines de bureau), de matériel (autre que le matériel de transport et le matériel de bureau) et d’articles <br>personnels et domestiques[^17] (CPC 633, 7545, 8861, 8862, 8864, 8865 et 8866) | FSC: néant.PI: non consolidé. |
+| Maintenance et réparation d’ouvrages en métaux, de machines (autres que les machines de bureau), de matériel (autre que le matériel de transport et le matériel de bureau) et d’articles <br>personnels et domestiques[^18] (CPC 633, 7545, 8861, 8862, 8864, 8865 et 8866) | FSC: néant.PI: non consolidé. |
 | Services de traduction et d’interprétation (CPC 87905, à l’exclusion des activités officielles ou certifiées) | FSC: néant.PI: néant. |
 | Services de télécommunication (CPC 7544, services de conseils et de consultation seulement) | FSC: néant.PI: néant. |
 | Services postaux et de courrier (CPC 751, services de conseils et de consultation seulement) | FSC: néant.PI: néant. |
@@ -446,7 +448,7 @@ Professionnels indépendants
 | Services d’assurance et services connexes (services de conseils et de consultation seulement) | FSC: néant.PI: néant. |
 | Autres services financiers (services de conseils et de consultation seulement) | FSC: néant.PI: néant. |
 | Transports (CPC 71, 72, 73 et 74, services de conseils et de consultation seulement) | FSC: néant.PI: néant. |
-| Services d’agences de voyages et d’organisateurs touristiques (y compris les accompagnateurs[^18]) (CPC 7471) | FSC: néant.PI: non consolidé. |
+| Services d’agences de voyages et d’organisateurs touristiques (y compris les accompagnateurs[^19]) (CPC 7471) | FSC: néant.PI: non consolidé. |
 | Secteur ou sous-secteur | Description des réserves |
 | Services de guides touristiques (CPC 7472). | FSC: néant.PI: non consolidé. |
 | Industries manufacturières (CPC 884 et 885, services de conseils et de consultation seulement) | FSC: néant.PI: néant. |
@@ -479,21 +481,22 @@ J’ai l’honneur de vous informer, Madame la Ministre, que la proposition qui 
 
 Je saisis l’occasion pour vous réitérer, Madame la Ministre, l’assurance de ma très haute considération.
 
-[^1]: RO 2022 621
-[^2]: RS 0.142.112.681
-[^3]: RS 0.632.20
-[^4]: RS 0.142.113.672
-[^5]: RS 0.946.293.671
-[^6]: Pour la Suisse, les mesures ayant trait au travail se réfèrent aux mesures en vigueur dans le secteur et le lieu de l’activité et fixées par les lois, réglementations et conventions collectives (en ce qui concerne la rémunération, la durée du travail, etc.).
-[^7]: Le seul fait d’exiger un visa pour les personnes physiques de certains pays et non d’autres n’est pas considéré comme annulant ou compromettant les avantages découlant du présent chapitre.
-[^8]: L’Ac. a été prolongé jusqu’au 31 déc. 2025 par l’échange de notes des 14 et 17 nov. 2022 (RO 2022 717), puis jusqu’au 31 déc. 2029 par l’échange de notes du 21 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 693).
-[^9]: Le contrat de fourniture de services visé à l’al. (a)(iii) doit être conforme aux exigences prévues par les lois et réglementations en vigueur au lieu de son exécution.
-[^10]: Le contrat de fourniture de services visé à l’al. (b)(iii) doit être conforme aux exigences prévues par les lois et réglementations en vigueur au lieu de son exécution.
-[^11]: Expérience professionnelle obtenue après avoir atteint l’âge de la majorité.
-[^12]: Lorsque le diplôme ou le titre n’a pas été obtenu au Royaume-Uni, ce dernier peut évaluer si le diplôme ou le titre est équivalent au diplôme universitaire requis sur son territoire.
+[^1]: RO 2026 685.
+[^2]: RO 2022 621
+[^3]: RS 0.142.112.681
+[^4]: RS 0.632.20
+[^5]: RS 0.142.113.672
+[^6]: RS 0.946.293.671
+[^7]: Pour la Suisse, les mesures ayant trait au travail se réfèrent aux mesures en vigueur dans le secteur et le lieu de l’activité et fixées par les lois, réglementations et conventions collectives (en ce qui concerne la rémunération, la durée du travail, etc.).
+[^8]: Le seul fait d’exiger un visa pour les personnes physiques de certains pays et non d’autres n’est pas considéré comme annulant ou compromettant les avantages découlant du présent chapitre.
+[^9]: L’Ac. a été prolongé jusqu’au 31 déc. 2025 par l’échange de notes des 14 et 17 nov. 2022 (RO 2022 717), puis jusqu’au 31 déc. 2029 par l’échange de notes du 21 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 693).
+[^10]: Le contrat de fourniture de services visé à l’al. (a)(iii) doit être conforme aux exigences prévues par les lois et réglementations en vigueur au lieu de son exécution.
+[^11]: Le contrat de fourniture de services visé à l’al. (b)(iii) doit être conforme aux exigences prévues par les lois et réglementations en vigueur au lieu de son exécution.
+[^12]: Expérience professionnelle obtenue après avoir atteint l’âge de la majorité.
 [^13]: Lorsque le diplôme ou le titre n’a pas été obtenu au Royaume-Uni, ce dernier peut évaluer si le diplôme ou le titre est équivalent au diplôme universitaire requis sur son territoire.
-[^14]: On entend par «CPC» la Classification centrale de produits provisoire (Études statistiques, série M, noo 77, Département des affaires économiques et sociales internationales, Bureau de statistique des Nations Unies, New York, 1991).
-[^15]: Les services de conseil fiscal ne comprennent pas les services de conseils juridiques et de représentation juridique relatifs à des questions d’ordre fiscal, qui sont classés sous les services de conseils juridiques en matière de droit international public et de droit étranger.
-[^16]: Partie de CPC 85201 qui est classée sous les services médicaux et dentaires.
-[^17]: Les services de maintenance et de réparation de machines et de matériel de bureau, y compris les ordinateurs (CPC 845), sont classés sous les services informatiques.
-[^18]: Fournisseurs de services dont la fonction consiste à accompagner des groupes de touristes constitués d’au moins dix personnes physiques et qui ne font pas office de guides dans des endroits particuliers.
+[^14]: Lorsque le diplôme ou le titre n’a pas été obtenu au Royaume-Uni, ce dernier peut évaluer si le diplôme ou le titre est équivalent au diplôme universitaire requis sur son territoire.
+[^15]: On entend par «CPC» la Classification centrale de produits provisoire (Études statistiques, série M, noo 77, Département des affaires économiques et sociales internationales, Bureau de statistique des Nations Unies, New York, 1991).
+[^16]: Les services de conseil fiscal ne comprennent pas les services de conseils juridiques et de représentation juridique relatifs à des questions d’ordre fiscal, qui sont classés sous les services de conseils juridiques en matière de droit international public et de droit étranger.
+[^17]: Partie de CPC 85201 qui est classée sous les services médicaux et dentaires.
+[^18]: Les services de maintenance et de réparation de machines et de matériel de bureau, y compris les ordinateurs (CPC 845), sont classés sous les services informatiques.
+[^19]: Fournisseurs de services dont la fonction consiste à accompagner des groupes de touristes constitués d’au moins dix personnes physiques et qui ne font pas office de guides dans des endroits particuliers.
