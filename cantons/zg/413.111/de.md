@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.111"
 title: "Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung"
 lang: "de"
-version: "2026-08-28"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.111/versions/3059/show_as_json"
+version: "2026-11-27"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.111/versions/3081/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20190"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung
 
-Vom 13. Juli 2026 (Stand 28. August 2026)
+Vom 13. Juli 2026 (Stand 27. November 2026)
 
 Das Amt für Berufsbildung des Kantons Zug,
 
@@ -150,9 +150,19 @@ beschliesst:
 
 <sup>4</sup> Allfällige durch den Schulortkanton auferlegte zusätzliche Kosten werden von der lernenden Person übernommen.
 
+###### § 11a \* Allgemeinbildender Unterricht für Erwachsene
+
+<sup>1</sup> Das Amt für Berufsbildung entscheidet über die Aufnahme zu Angeboten für den Allgemeinbildenden Unterricht (ABU) für Erwachsene. Es legt die Aufnahmevoraussetzungen fest und kann Kostengutsprachen an ergänzende Bedingungen knüpfen.
+
 ###### § 12 Kostenübernahme beim Schulbesuch von Repetentinnen und Repetenten ohne Lehrvertrag
 
 <sup>1</sup> Die Kosten für den Schulbesuch von Repetentinnen und Repetenten ohne Lehrvertrag, welche die ursprüngliche Lehrzeit im Kanton Zug absolviert haben, werden vom Kanton Zug übernommen. \*
+
+###### § 12a \* Ergänzende Angebote für Lernende
+
+<sup>1</sup> Das Amt für Berufsbildung kann Lernende unabhängig von Art und Dauer der beruflichen Grundbildung zu ergänzenden Betreuungsangeboten (insbesondere Schulische Coachings oder Fachkundige individuelle Begleitung) zulassen. Es kann den Entscheid zur Zulassung zu ergänzenden Betreuungsangeboten und deren Durchführung an Dritte delegieren.
+
+<sup>2</sup> Die Kosten für die in Abs. 1 erwähnten ergänzenden Betreuungsangeboten werden vom Kanton Zug übernommen.
 
 ###### § 13 Kosten bei Schulortwechsel aufgrund einer Disziplinarmassnahme
 
@@ -166,13 +176,17 @@ GS 2026/036
 |---|---|---|---|---|
 | 13.07.2026 | 01.08.2026 | Erlass | Erstfassung | GS 2026/036 |
 | 25.08.2026 | 28.08.2026 | § 12 Abs. 1 | geändert | GS 2026/043 |
+| 25.11.2026 | 27.11.2026 | § 11a | eingefügt | GS 2026/057 |
+| 25.11.2026 | 27.11.2026 | § 12a | eingefügt | GS 2026/057 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.07.2026 | 01.08.2026 | Erstfassung | GS 2026/036 |
+| § 11a | 25.11.2026 | 27.11.2026 | eingefügt | GS 2026/057 |
 | § 12 Abs. 1 | 25.08.2026 | 28.08.2026 | geändert | GS 2026/043 |
+| § 12a | 25.11.2026 | 27.11.2026 | eingefügt | GS 2026/057 |
 
 [^1]: BGS 413.11
 [^2]: BGS 412.113
