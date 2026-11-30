@@ -1,27 +1,25 @@
 ---
 jurisdiction: "LU"
 number: "545j"
-title: "Reglement über den Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Artificial Intelligence Management for Business Value an der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern»"
+title: "Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Artificial Intelligence Management for Business Value der Universität Luzern»"
 lang: "de"
-version: "2023-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/545j/versions/4045/show_as_json"
+version: "2026-12-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/545j/versions/4954/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34182"
 format: "lexwork"
 ---
 
 545j
 
-Reglement<br>über den Zertifikatslehrgang «Certificate of Advanced Studies (CAS) in Artificial Intelligence Management for Business Value an der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern»
+Reglement<br>zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Artificial Intelligence Management for Business Value der Universität Luzern» \*
 
-(CAS Artificial Intelligence Management for Business Value)
-
-vom 21.12.2022 (Stand 01.02.2023)
+vom 21.12.2022 (Stand 01.12.2026)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^1],
+gestützt auf § 12 Absatz 2b des Statuts der Universität Luzern vom 13. Dezember 2023 (Universitätsstatut[^1],
 
-auf Antrag des Senats,
+auf Antrag des Senats, \*
 
 beschliesst:
 
@@ -29,13 +27,15 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Der Zertifikatslehrgang «CAS in Artificial Intelligence Management for Business Value» (im Folgenden: Lehrgang) ist ein universitäres Weiterbildungsangebot der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern und der Hochschule Luzern (HSLU).
+<sup>1</sup> Der Zertifikatslehrgang «CAS in Artificial Intelligence Management for Business Value» (im Folgenden: Lehrgang) ist ein universitäres Weiterbildungsangebot der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern (im Folgenden: Fakultät) und der Hochschule Luzern (HSLU). \*
 
 <sup>2</sup> Der Lehrgang befähigt Führungs- und Fachkräfte, verschiedene Artificial Intelligence (AI)-basierte Technologie- und Prozessinnovationen in Unternehmen zu implementieren wie auch erfolgreich und effizient zu managen, um langfristig Unternehmenswert und Wettbewerbsvorteile zu generieren.
 
 ###### § 2 Gegenstand und Geltungsbereich
 
 <sup>1</sup> Dieses Reglement regelt die Zulassung zum Lehrgang, die Organisation und die Voraussetzungen zur Titelverleihung des Lehrgangs.
+
+<sup>1<sup>bis</sup></sup> Es ist möglich, einzelne Module als Weiterbildungskurse des Lehrgangs ohne Vergabe von ECTS-Punkten separat zu besuchen. Die Bestimmungen dieses Reglements sind sinngemäss anwendbar. \*
 
 <sup>2</sup> Einzelheiten können in einer Wegleitung geregelt werden.
 
@@ -45,21 +45,24 @@ beschliesst:
 
 ###### § 3 Trägerschaft
 
-<sup>1</sup> Das Institut für Marketing und Analytics (IMA) der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern übt als Trägerschaft die Aufsicht über den Lehrgang aus. Dieser unterliegt den Qualitätsanforderungen der Universität Luzern.
+<sup>1</sup> Das Institut für Marketing und Analytics (IMA) der Fakultät übt als Trägerschaft die Aufsicht über den Lehrgang aus. Dieser unterliegt den Qualitätsanforderungen der Universität Luzern. \*
 
 <sup>2</sup> Die Fakultätsversammlung wählt die Studienleitung.
 
 ###### § 4 Studienleitung
 
-<sup>1</sup> Die Studienleitung setzt sich aus zwei bis vier Personen der Universität Luzern und der HSLU zusammen. Die Mitglieder der Studienleitung werden für vier Jahre gewählt. Eine Wiederwahl ist zulässig. Der Vorstand kann weitere Mitglieder als Beisitzer ernennen.
+<sup>1</sup> Die Studienleitung setzt sich aus zwei bis vier Personen der Universität Luzern und der HSLU zusammen. Die Mitglieder der Studienleitung werden für vier Jahre gewählt. Eine Wiederwahl ist zulässig. Die Studienleitung kann weitere Mitglieder als Beisitzer ernennen. \*
 
 <sup>2</sup> Die Studienleitung übernimmt unter anderem die folgenden Aufgaben:
 
 - a. Ausrichtung, Weiterentwicklung und Qualitätssicherung des Lehrgangs,
-- b. Entscheid über das Lehrangebot und über die Anrechnung und Zuordnung von ECTS-Punkten,
-- c. Zulassung von Studierenden,
-- d. Genehmigung des Budgets, der Gebühren, der Honorare, der Jahresrechnung, des Jahresberichtes zuhanden des IMA und der Wirtschaftswissenschaftlichen Fakultät sowie Bewilligung von Ausgaben ausserhalb des Budgets,
-- e. Entscheid über die Annahme und Verwendung von Drittmitteln und die Vergabe von Stipendien.
+- b. \* Entscheid über das Lehrangebot und über die Anrechnung und Zuordnung von ECTS-Punkten (European Credit Transfer and Accumulation System),
+- c. \* Zulassung von Weiterbildungsteilnehmenden,
+- d. \* Genehmigung des Budgets, der Gebühren, der Honorare, der Jahresrechnung, des Jahresberichtes zuhanden des IMA und der Fakultät sowie Bewilligung von Ausgaben ausserhalb des Budgets,
+- e. \* Entscheid über die Annahme und Verwendung von Drittmitteln und die Vergabe von Stipendien,
+- f. \* Antragstellung an die Fakultät zur Verleihung der Titel,
+- g. \* Vorschlag an die Fakultät für die Wahl der Mitglieder der Studienleitung,
+- h. \* Besetzung der Programmleitung.
 
 <sup>3</sup> Die Programmleiterin bzw. der Programmleiter nimmt an den Sitzungen der Studienleitung mit beratender Stimme teil.
 
@@ -71,16 +74,16 @@ beschliesst:
 
 - a. Auswahl, Anleitung und Förderung der Zusammenarbeit der Dozierenden
 - b. Leitung der Programmadministration und Instruktion und Führung der Programmkoordination
-- c. Antrag an die Studienleitung zur Zulassung von Studierenden,
-- d. Beratung der Studierenden,
+- c. \* Antrag an die Studienleitung zur Zulassung von Weiterbildungsteilnehmenden,
+- d. \* Beratung der Weiterbildungsteilnehmenden,
 - e. Ausarbeitung von Vorschlägen für das Lehrangebot und von Massnahmen der Qualitätssicherung,
 - f. Evaluation des Lehrgangs sowie der Dozierenden,
 - g. Regelung der Leistungsnachweise und Organisation des ECTS-Systems,
-- h. Erstellung des Budgets und der Rechnungsabschlüsse sowie des Jahresberichts zuhanden der Studienleitung.
+- h. \* Erstellung des Budgets und der Rechnungsabschlüsse sowie des Jahresberichtes zuhanden der Studienleitung und der Fakultät.
 
 ###### § 6 Lehrkörper
 
-<sup>1</sup> Der Lehrkörper besteht sowohl aus Dozierenden der Universität Luzern und der HSLU sowie aus beigezogenen Referentinnen und Referenten anderer Universitäten und weiteren Fachpersonen aus dem Bereich Artificial Intelligence und affinen Bereichen. Der Vorstand ist für die Auswahl des Lehrkörpers verantwortlich, die nach wissenschaftlichen und didaktischen Kriterien erfolgt.
+<sup>1</sup> Der Lehrkörper besteht sowohl aus Dozierenden der Universität Luzern und der HSLU als auch aus beigezogenen Referentinnen und Referenten anderer Universitäten und weiteren Fachpersonen aus dem Bereich Artificial Intelligence und affinen Bereichen. Die Studienleitung ist für die Auswahl des Lehrkörpers verantwortlich, die nach wissenschaftlichen und didaktischen Kriterien erfolgt. \*
 
 # 3 Weiterbildungsangebot
 
@@ -92,37 +95,44 @@ beschliesst:
 
 ###### § 8 Zulassung
 
-<sup>1</sup> Zum Lehrgang kann zugelassen werden, wer über ein abgeschlossenes Universitäts- oder Fachhochschulstudium, unter Einschluss der pädagogischen Hochschulen, sowie über ausreichend Praxiserfahrung verfügt. Teilnehmerinnen und Teilnehmer ohne entsprechenden Abschluss können von der Studienleitung «sur dossier» zugelassen werden, wenn sie ausreichende berufliche Erfahrungen vorweisen können.
+<sup>1</sup> Zum Lehrgang kann zugelassen werden, wer über ein abgeschlossenes Universitäts- oder Fachhochschulstudium, unter Einschluss der pädagogischen Hochschulen, sowie über ausreichend Praxiserfahrung verfügt. Weiterbildungsteilnehmende ohne entsprechenden Abschluss können von der Studienleitung «sur dossier» zugelassen werden, wenn sie ausreichende berufliche Erfahrungen vorweisen können. \*
 
 <sup>2</sup> Die Studienleitung entscheidet über die Zulassung auf Antrag des Programmleiters bzw. der Programmleiterin.
 
 <sup>3</sup> Über die Äquivalenz von Abschlüssen entscheidet die Studienleitung aufgrund der Zulassungsrichtlinien der Universität Luzern nach Rücksprache mit den Studiendiensten.
 
-###### § 9 Leistungsnachweise und ECTS
+###### § 9 Leistungsnachweise und ECTS-Punkte \*
 
-<sup>1</sup> Der Lehrgang umfasst 18 ECTS-Punkte und gliedert sich in mehrere Module.
+<sup>1</sup> Der Lehrgang umfasst 18 ECTS-Punkte und gliedert sich in mehrere Module: \*
 
-<sup>2</sup> Der Abschluss des Lehrgangs setzt grundsätzlich den erfolgreichen Besuch aller Module voraus. Absolviert ein Teilnehmer mehrere CAS-Lehrgänge mit sich teilweise überschneidenden Inhalten, kann die Programmleitung eine Teildispens gewähren.
+- a. \* 1. Modul: Anwendungsfälle für KI,
+- b. \* 2. Modul: KI-Technologien verstehen und beurteilen können,
+- c. \* 3. Modul: AI und Marketing Automation,
+- d. \* 4. Modul: KI-Projektmanagement in der Praxis,
+- e. \* 5. Modul: KI-Trends,
+- f. \* 6. Modul: AI Action Plan.
 
-<sup>3</sup> Für den erfolgreichen Abschluss des Lehrgangs sind Leistungsnachweise erforderlich, die bewertet werden. Ungenügende Leistungsnachweise können einmal wiederholt werden.
+<sup>2</sup> Der Abschluss des Lehrgangs setzt grundsätzlich den erfolgreichen Besuch aller Module und das Bestehen der bewerteten Abschlussarbeit als Leistungsnachweis über alle Module voraus. Es gilt eine Anwesenheitspflicht für die Lehrveranstaltungen von mindestens 80 Prozent. Absolviert eine Weiterbildungsteilnehmerin oder ein Weiterbildungsteilnehmer mehrere CAS-Lehrgänge mit sich teilweise überschneidenden Inhalten, kann die Programmleitung eine Teildispens gewähren. \*
+
+<sup>3</sup> Ein ungenügender Leistungsnachweis kann einmal wiederholt werden. Für die Wiederholung eines Leistungsnachweises stehen der oder dem Weiterbildungsteilnehmenden vier Wochen Zeit ab dem Tag der Notenrückmeldung zur Verfügung. Für den wiederholten Leistungsnachweis kann maximal die Note 4.0 vergeben werden. Die Prüfungsgebühren sind erneut geschuldet. \*
 
 <sup>4</sup> Wer ohne wichtigen Grund einem Leistungsnachweis fernbleibt, hat ihn nicht bestanden. Die Programmleitung entscheidet in dieser Sache.
 
 ###### § 10 Qualitätssicherung und Reporting
 
-<sup>1</sup> Der Lehrgang wird durch systematische Rückmeldeverfahren und Auswertungen kontrolliert und evaluiert.
+<sup>1</sup> Der Lehrgang wird durch systematische Feedback- und Evaluationsverfahren kontrolliert und evaluiert. \*
 
-<sup>2</sup> Die Studienleitung berücksichtigt die Erkenntnisse aus den Qualitätskontrollen bei der fortlaufenden Planung und Entwicklung sowie bei der Verpflichtung von Lehrpersonen.
+<sup>2</sup> Die Studienleitung berücksichtigt die Erkenntnisse aus den Qualitätskontrollen bei der fortlaufenden Planung und Entwicklung sowie bei der Verpflichtung von Dozierenden. \*
 
-<sup>3</sup> Die Studienleitung erstattet der Fakultät jährlich einen Bericht.
+<sup>3</sup> Die Studienleitung erstattet der Fakultät zuhanden der Fakultätsversammlung jährlich einen Bericht. \*
 
 # 4 Abschluss und Urkunde
 
 ###### § 11 Zertifikat
 
-<sup>1</sup> Wer einen Lehrgang erfolgreich abschliesst, erwirbt ein Zertifikat, das von der Studienleitung ausgestellt und von der Dekanin oder dem Dekan der Wirtschaftswissenschaftlichen Fakultät und der oder dem Vorsitzenden der Studienleitung unterzeichnet wird.
+<sup>1</sup> Wer einen Lehrgang erfolgreich abschliesst, erwirbt ein Zertifikat, das im Namen der Fakultät ausgestellt und von der Dekanin oder dem Dekan der Fakultät und der oder dem Vorsitzenden der Studienleitung unterzeichnet wird. \*
 
-<sup>2</sup> Für den Erwerb eines «Certificate of Advanced Studies in Artificial Intelligence Management for Business Value of the University of Lucerne», muss der erfolgreiche Abschluss des Lehrgangs im Umfang von 18 ECTS-Punkten nachgewiesen werden.
+<sup>2</sup> Für den Erwerb eines «Certificate of Advanced Studies in Artificial Intelligence Management for Business Value der Universität Luzern» muss der erfolgreiche Abschluss des Lehrgangs im Umfang von 18 ECTS-Punkten nachgewiesen werden. \*
 
 # 5 Finanzen
 
@@ -134,13 +144,13 @@ beschliesst:
 
 ###### § 13 Honorare und Entschädigungen
 
-<sup>1</sup> Die Honorare werden von der Programmleitung im Rahmen der durch den Universitätsrat verabschiedeten Richtlinie für Honorare im Bereich der Weiterbildung und bei wissenschaftlichen Tagungen an der Universität Luzern[^4] festgelegt.
+<sup>1</sup> Die Honorare der Dozierenden werden von der Studienleitung im Einklang mit den vom Universitätsrat verabschiedeten Richtlinien für Honorare im Bereich der Weiterbildung und bei wissenschaftlichen Tagungen an der Universität Luzern[^4] definiert. \*
 
 # 6 Schlussbestimmungen
 
 ###### § 14 Rechtspflege
 
-<sup>1</sup> Gegen Verfügungen im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^5] beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
+<sup>1</sup> Gegen Verfügungen im Zusammenhang mit diesem Reglement kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^5] beim Bildungs- und Kulturdepartement des Kantons Luzern Verwaltungsbeschwerde geführt werden. \*
 
 <sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
 
@@ -151,14 +161,84 @@ G 2023-014
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 21.12.2022 | 01.02.2023 | Erstfassung | G 2023-014 |
+| Erlasstitel | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| Ingress | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 1 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 2 Abs. 1<sup>bis</sup> | 22.10.2026 | 01.12.2026 | eingefügt | 2026-069 |
+| § 3 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 4 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 4 Abs. 2, b. | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 4 Abs. 2, c. | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 4 Abs. 2, d. | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 4 Abs. 2, e. | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 4 Abs. 2, f. | 22.10.2026 | 01.12.2026 | eingefügt | 2026-069 |
+| § 4 Abs. 2, g. | 22.10.2026 | 01.12.2026 | eingefügt | 2026-069 |
+| § 4 Abs. 2, h. | 22.10.2026 | 01.12.2026 | eingefügt | 2026-069 |
+| § 5 Abs. 1, c. | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 5 Abs. 1, d. | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 5 Abs. 1, h. | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 6 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 8 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 9 | 22.10.2026 | 01.12.2026 | Titel geändert | 2026-069 |
+| § 9 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 9 Abs. 1, a. | 22.10.2026 | 01.12.2026 | eingefügt | 2026-069 |
+| § 9 Abs. 1, b. | 22.10.2026 | 01.12.2026 | eingefügt | 2026-069 |
+| § 9 Abs. 1, c. | 22.10.2026 | 01.12.2026 | eingefügt | 2026-069 |
+| § 9 Abs. 1, d. | 22.10.2026 | 01.12.2026 | eingefügt | 2026-069 |
+| § 9 Abs. 1, e. | 22.10.2026 | 01.12.2026 | eingefügt | 2026-069 |
+| § 9 Abs. 1, f. | 22.10.2026 | 01.12.2026 | eingefügt | 2026-069 |
+| § 9 Abs. 2 | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 9 Abs. 3 | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 10 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 10 Abs. 2 | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 10 Abs. 3 | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 11 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 11 Abs. 2 | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 13 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
+| § 14 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-069 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 21.12.2022 | 01.02.2023 | Erlass | Erstfassung | G 2023-014 |
+| 22.10.2026 | 01.12.2026 | Erlasstitel | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | Ingress | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 1 Abs. 1 | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 2 Abs. 1<sup>bis</sup> | eingefügt | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 3 Abs. 1 | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 4 Abs. 1 | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 4 Abs. 2, b. | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 4 Abs. 2, c. | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 4 Abs. 2, d. | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 4 Abs. 2, e. | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 4 Abs. 2, f. | eingefügt | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 4 Abs. 2, g. | eingefügt | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 4 Abs. 2, h. | eingefügt | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 5 Abs. 1, c. | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 5 Abs. 1, d. | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 5 Abs. 1, h. | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 6 Abs. 1 | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 8 Abs. 1 | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 9 | Titel geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 9 Abs. 1 | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 9 Abs. 1, a. | eingefügt | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 9 Abs. 1, b. | eingefügt | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 9 Abs. 1, c. | eingefügt | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 9 Abs. 1, d. | eingefügt | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 9 Abs. 1, e. | eingefügt | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 9 Abs. 1, f. | eingefügt | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 9 Abs. 2 | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 9 Abs. 3 | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 10 Abs. 1 | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 10 Abs. 2 | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 10 Abs. 3 | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 11 Abs. 1 | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 11 Abs. 2 | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 13 Abs. 1 | geändert | 2026-069 |
+| 22.10.2026 | 01.12.2026 | § 14 Abs. 1 | geändert | 2026-069 |
 
-[^1]: SRL Nr. 539
+[^1]: SRL Nr. 539c
 [^2]: SRL Nr. 539i
 [^3]: SRL Nr. 539i
 [^4]: Beschluss des Universitätsrates vom 17. Dezember 2021
