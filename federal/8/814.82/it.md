@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinanza del 10 novembre 2004 relativa alla Convenzione di Rotterdam sulla procedura di assenso preliminare in conoscenza di causa per taluni prodotti chimici nel commercio internazionale (Ordinanza PIC, OPICChim)"
 short: "OPICChim"
 lang: "it"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2004-725-20241001-it-xml-4.xml"
+version: "2026-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20261201/it/xml/fedlex-data-admin-ch-eli-cc-2004-725-20261201-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa alla Convenzione di Rotterdam sulla procedura<br>di assens
 
 (Ordinanza PIC, OPICChim)
 
-del 10 novembre 2004 (Stato 1° ottobre 2024)
+del 10 novembre 2004 (Stato 1° dicembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -117,7 +117,7 @@ Chi esporta una sostanza pericolosa o un preparato pericoloso ai sensi dell’ar
   - 3. le iscrizioni relative ai pericoli per l’essere umano e l’ambiente e le corrispondenti misure di protezione;
 - b. fornire a ogni destinatario una scheda di dati di sicurezza contenente le più recenti informazioni disponibili.[^19]
 
-<sup>2</sup> ...[^20]
+<sup>2</sup> …[^20]
 
 <sup>3</sup> L’etichetta secondo il capoverso 1 e la scheda di dati di sicurezza devono essere redatte in almeno una lingua ufficiale del Paese importatore, sempre che ciò sia fattibile con un onere ragionevole. In caso contrario, occorre scegliere la lingua straniera più diffusa nel Paese importatore.
 
@@ -286,7 +286,7 @@ Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono an
 | Carbaril | 63-25-2 | Pesticida |
 | Carbendazim | 10605-21-7 | Pesticida |
 | Carbofuran # | 1563-66-2 | Pesticida |
-| Carbosulfan | 55285-14-8 | Pesticida |
+| Carbosulfan # | 55285-14-8 | Pesticida |
 | Clordano # | 57-74-9 | Pesticida |
 | Clordecone (Kepon) | 143-50-0 | Pesticida |
 | Clorfenvinfos | 470-90-6 | Pesticida |
@@ -329,7 +329,7 @@ Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono an
 | Fenbutatin ossido | 13356-08-6 | Pesticida |
 | Fenitrotione | 122-14-5 | Pesticida |
 | Fenpropatrin | 39515-41-8 | Pesticida |
-| Fention | 55-38-9 | Pesticida |
+| Fention # | 55-38-9 | Pesticida |
 | Fentin idrossido | 76-87-9 | Pesticida |
 | Fentin acetato | 900-95-8 | Pesticida |
 | Fenvalerate | 51630-58-1 | Pesticida |
@@ -459,6 +459,7 @@ Appendice 2
 | Binapacril | 485-31-4 | Pesticida |
 | Captafol | 2425-06-1 | Pesticida |
 | Carbofuran | 1563-66-2 | Pesticida |
+| Carbosulfan | 55285-14-8 | Pesticida |
 | Clordano | 57-74-9 | Pesticida |
 | Clorodimeform | 6164-98-3 | Pesticida |
 | Clorobenzilato | 510-15-6 | Pesticida |
@@ -485,9 +486,10 @@ Appendice 2
 | Toxafene | 8001-35-2 | Pesticida |
 | Triclorfone | 52-68-6 | Pesticida |
 | Formulati di polveri nebulizzabili che contengono una miscela: |  | Formulato pesticida altamente pericoloso |
-| – di benomile a una concentrazione uguale o superiore al 7 % | 17804-35-2 |  |
-| – di carbofurano a una concentrazione uguale o superiore al 10 % | 1563-66-2 |  |
-| – di tirame a una concentrazione uguale o superiore al 15 % | 137-26-8 |  |
+| – di benomyl a una concentrazione uguale o superiore al 7 % | 17804-35-2 |  |
+| – di carbofuran a una concentrazione uguale o superiore al 10 % | 1563-66-2 |  |
+| – di thiram a una concentrazione uguale o superiore al 15 % | 137-26-8 |  |
+| Fention (formulati a volume ultra basso che contengono l’ingrediente attivo in quantità pari o superiore a 640 g/l) | 55-38-9 | Formulato pesticida altamente pericoloso |
 | Phosphamidon (formulati liquidi solubili della sostanza con oltre 1000 g/l di ingrediente attivo) | 13171-21-6 (miscela, [E] e [Z]-isomeri) 23783-98-4 ([Z]-isomero) 297-99-4 ([E]-isomero) | Formulato pesticida altamente pericoloso |
 | Methylparathion (alcuni formulati di concentrati emulsionabili (EC) con il 19,5 % o più di ingrediente attivo e polveri contenenti l’1,5 % o più di ingrediente attivo) | 298-00-0 | Formulato pesticida altamente pericoloso |
 | Amianto: |  | Prodotto chimico <br>industriale |
@@ -532,37 +534,37 @@ Appendice 2
 [^2]: RS 814.01
 [^3]: RS 0.916.21
 [^4]: RS 813.11
-[^5]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^6]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^7]: Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^5]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^6]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^7]: Introdotto dalla cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
 [^8]: RS 813.11
-[^9]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^10]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^11]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^9]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^10]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^11]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
 [^12]: RS 813.11
 [^13]: RS 814.81
-[^14]: Nuovo testo giusta il n. II dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4675).
-[^15]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^16]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^17]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^14]: Nuovo testo giusta la cifra II dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4675).
+[^15]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^16]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^17]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
 [^18]: RS 813.11
-[^19]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^20]: Abrogato dal n. I dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
-[^21]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^22]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^23]: Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^24]: Abrogato dal n. I dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
+[^19]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^20]: Abrogato dalla cifra I dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
+[^21]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^22]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^23]: Introdotto dalla cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^24]: Abrogato dalla cifra I dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
 [^25]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^26]: Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^26]: Introdotto dalla cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
 [^27]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo
-[^28]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^29]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^30]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^31]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^32]: www.bafu.admin.ch >Temi > Prodotti chimici > Informazioni per gli specialisti > Disposizioni e procedure > PIC
-[^33]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^34]: L’elenco in questione è ottenibile a pagamento presso l’UFAM, 3003 Berna, oppure può essere visionato gratuitamente o letto sul sito Internet: www.pic.int/Countries.
-[^35]: Nuovo testo giusta il n. II 7 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
+[^28]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^29]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^30]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^31]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^32]: www .bafu.admin.ch >Temi > Prodotti chimici > Informazioni per gli specialisti > Disposizioni e procedure > PIC
+[^33]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^34]: L’elenco in questione è ottenibile a pagamento presso l’UFAM, 3003 Berna, oppure può essere visionato gratuitamente o letto sul sito Internet: www.pic.int/Countries .
+[^35]: Nuovo testo giusta la cifra II n. 7 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005 (RU 2005 2695).
 [^36]: RS 813.153.1
 [^37]: Sono escluse le benzine con un contenuto di benzolo massimo pari all’1 per cento del volume utilizzate come carburanti in veicoli e aeromobili.
 [^38]: I testi di questi documenti sono ottenibili a pagamento presso l’UFAM, 3003 Berna, o possono essere consultati gratuitamente sul sito Internet: www.pic.int > The Convention > Chemicals.
