@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordonnance 2 du 10 mai 2000 relative à la loi sur le travail (OLT 2) (Dispositions spéciales pour certaines catégories d'entreprises ou de travailleurs)"
 short: "OLT 2"
 lang: "fr"
-version: "2026-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20260201/fr/xml/fedlex-data-admin-ch-eli-cc-2000-244-20260201-fr-xml.xml"
+version: "2026-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20261201/fr/xml/fedlex-data-admin-ch-eli-cc-2000-244-20261201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordonnance 2<br>relative à la loi sur le travail
 
 (Dispositions spéciales pour certaines catégories d’entreprises ou de travailleurs)
 
-du 10 mai 2000 (État le 1<sup>er</sup> février 2026)
+du 10 mai 2000 (État le 1<sup>er</sup> décembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -404,6 +404,42 @@ Les règles suivantes s’appliquent au repos quotidien des travailleurs visés 
 
 <sup>3</sup> Sont réputées entreprises actives dans les technologies de l’information et de la communication les entreprises qui proposent à des tiers des produits ou services relevant des technologies de l’information et de la communication, comme le développement, l’adaptation, le test et la maintenance de logiciels, la planification et la conception de systèmes informatiques englobant les technologies du matériel informatique, des logiciels et de la communication, ainsi que l’administration et l’exploitation de tels systèmes ou d’autres installations de traitement de données pour un client dans ses propres locaux.
 
+###### Art. 32c[^55] Travailleurs de jeunes entreprises détenant des participations dans l’entreprise
+
+<sup>1</sup>
+
+Dans les jeunes entreprises, les dispositions spéciales suivantes s’appliquent à l’occupation des travailleurs remplissant les conditions visées à l’al. 2:
+
+- a. l’intervalle dans lequel s’inscrit la période de travail de jour et de travail du soir peut, pour chaque travailleur, être prolongé jusqu’à un maximum de 17 heures, pauses et travail supplémentaire inclus;
+- b. le repos quotidien doit durer au moins 9 heures et atteindre 11 heures en moyenne sur quatre semaines; il peut être interrompu si les circonstances du travail ne permettent pas une autre organisation; dans ce cas, l’art. 19, al. 3, de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail[^56] s’applique par analogie;
+- c. les travailleurs peuvent être occupés pendant six dimanches et dix nuits par année, sans autorisation officielle, si leur affectation est indispensable;
+- d. la durée quotidienne du travail effectivement fourni doit être enregistrée; l’art. 73*a*de l’ordonnance 1 relative à la loi sur le travail n’est pas applicable.
+
+<sup>2</sup>
+
+L’al. 1 s’applique aux travailleurs adultes qui remplissent les conditions suivantes:
+
+- a. ils disposent de compétences spécifiques indispensables à l’entreprise ou à la réalisation des projets mentionnés à la let. d;
+- b. ils disposent d’une grande autonomie dans leur travail et peuvent, dans la majorité des cas, fixer eux-mêmes leurs horaires de travail;
+- c. ils participent à l’entreprise conformément à un plan de participation des collaborateurs documenté; cette participation est appropriée en ce qui concerne la part détenue dans l’entreprise ou la valeur des parts sur le marché et correspond aux taux usuels, à la maturité et à la phase de financement de l’entreprise;
+- d.
+  ils sont engagés dans des projets limités dans le temps et soumis à des échéances:
+  - 1. dans le cadre d’une collaboration internationale, en particulier lorsque les horaires de travail des personnes concernées diffèrent, ou
+  - 2. lors de phases temporaires décisives pour la pérennité de l’entreprise ou le lancement sur le marché d’un produit, d’un composant de produit ou d’un service déterminé.
+
+<sup>3</sup>
+
+Sont réputées jeunes entreprises (*start-up*) au sens du présent article les sociétés anonymes qui remplissent les conditions suivantes:
+
+- a. elles sont axées sur la technologie, se trouvent en phase de développement et présentent un modèle d’affaires évolutif;
+- b. elles ont été créées il y a cinq ans ou moins, ou dix ans ou moins si elles n’ont pas encore dégagé un flux de trésorerie positif de leur activité opérationnelle;
+- c. elles développent des produits ou des services innovants nécessitant des connaissances pointues;
+- d. elles connaissent en général plusieurs phases de financement principalement assurées par du capital-risque.
+
+<sup>4</sup> L’employeur qui occupe des travailleurs sur la base du présent article doit tenir à la disposition des autorités d’exécution et de surveillance le plan de participation des collaborateurs, le registre des actions et les accords individuels ainsi que la liste des travailleurs bénéficiant du plan de participation.
+
+<sup>5</sup> Il doit, avec la collaboration des travailleurs ou de leurs représentants dans l’entreprise, prendre des mesures de prévention dans le domaine de la protection de la santé; celles-ci couvrent en particulier les risques psychosociaux.
+
 ###### Art. 33 Centraux téléphoniques
 
 <sup>1</sup> Est applicable aux centraux téléphoniques et aux travailleurs qu’ils occupent l’art. 4 pour toute la nuit et tout le dimanche ainsi que pour le travail continu.
@@ -412,11 +448,11 @@ Les règles suivantes s’appliquent au repos quotidien des travailleurs visés 
 
 <sup>3</sup> Sont réputées centraux téléphoniques les entreprises dont l’activité consiste à fournir des renseignements ou à recevoir et à transmettre des appels ou des ordres à partir d’un central.
 
-###### Art. 34[^55] Banques, commerce des valeurs mobilières, infrastructures des marchés financiers, de même que leurs sociétés communes
+###### Art. 34[^57] Banques, commerce des valeurs mobilières, infrastructures des marchés financiers, de même que leurs sociétés communes
 
 S’applique aux travailleurs occupés dans les banques, le commerce des valeurs mobilières, les infrastructures des marchés financiers et leurs sociétés communes l’art. 4 pour toute la nuit et pour les jours fériés légaux tombant un jour ouvrable, pour autant que le travail effectué de nuit ou un jour férié légal soit nécessaire pour prévenir toute interruption du fonctionnement des systèmes de trafic des paiements, de commerce des valeurs mobilières et de règlement internationaux.
 
-###### Art. 34a[^56] Entreprises de services dans les domaines de l’audit, de l’activité fiduciaire et du conseil fiscal
+###### Art. 34a[^58] Entreprises de services dans les domaines de l’audit, de l’activité fiduciaire et du conseil fiscal
 
 <sup>1</sup>
 
@@ -427,7 +463,7 @@ Les entreprises qui proposent principalement des services dans les domaines de l
 - c.
   ils disposent:
   - 1. d’un salaire annuel brut dépassant 120 000 francs (bonus compris) ou la part correspondante en cas de travail à temps partiel, ou
-  - 2. d’un diplôme au moins du niveau bachelor ou du niveau 6 du cadre national des certifications selon l’art. 3 de l’ordonnance du 27 août 2014 sur le cadre national des certifications pour les diplômes de la formation professionnelle[^57] ou d’un diplôme équivalent.
+  - 2. d’un diplôme au moins du niveau bachelor ou du niveau 6 du cadre national des certifications selon l’art. 3 de l’ordonnance du 27 août 2014 sur le cadre national des certifications pour les diplômes de la formation professionnelle[^59] ou d’un diplôme équivalent.
 
 <sup>2</sup> Le travailleur et l’employeur doivent convenir par écrit de l’application du régime d’horaire annualisé selon le présent article. L’accord fixe en particulier le nombre d’heures de travail convenues par année civile ou par exercice et le mode de compensation des heures dépassant ce seuil. Le travailleur et l’employeur peuvent révoquer l’accord à tout moment pour la fin d’un mois en respectant un délai de trois mois.
 
@@ -441,15 +477,15 @@ Les dispositions spéciales suivantes s’appliquent à l’occupation de travai
 - d.
   les règles suivantes s’appliquent au repos quotidien:
   - 1. il doit durer au moins neuf heures et atteindre onze heures en moyenne sur quatre semaines,
-  - 2. il peut être interrompu pour des activités liées à des projets ou soumises à des échéances; dans ce cas, l’art. 19, al. 3, de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail<sup>[^58]</sup> s’applique par analogie;
+  - 2. il peut être interrompu pour des activités liées à des projets ou soumises à des échéances; dans ce cas, l’art. 19, al. 3, de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail<sup>[^60]</sup> s’applique par analogie;
 - e. le travail du dimanche est possible sans autorisation officielle durant cinq heures au maximum pendant neuf dimanches au plus par année;
 - f. la durée quotidienne du travail effectivement fourni doit être enregistrée; l’art. 73*a* de l’ordonnance 1 relative à la loi sur le travail n’est pas applicable.
 
 <sup>4</sup> L’employeur qui occupe des travailleurs sur la base du régime d’horaire annualisé selon le présent article doit, avec la collaboration des travailleurs ou de leurs représentants dans l’entreprise, prendre des mesures de prévention dans le domaine de la protection de la santé; celles-ci couvrent en particulier les risques psychosociaux.
 
-###### Art. 35[^59] Théâtres professionnels
+###### Art. 35[^61] Théâtres professionnels
 
-<sup>1</sup> Sont applicables aux théâtres professionnels et aux travailleurs qu’ils affectent à la création artistique des spectacles l’art. 4 pour la nuit jusqu’à 1 heure et pour tout le dimanche, ainsi que les art. 11, 12, al. 1 ou 2, 13, 14, al. 2 ou 2<sup>bis</sup>, et, pour la préparation de premières, l’art. 7, al. 1.[^60]
+<sup>1</sup> Sont applicables aux théâtres professionnels et aux travailleurs qu’ils affectent à la création artistique des spectacles l’art. 4 pour la nuit jusqu’à 1 heure et pour tout le dimanche, ainsi que les art. 11, 12, al. 1 ou 2, 13, 14, al. 2 ou 2<sup>bis</sup>, et, pour la préparation de premières, l’art. 7, al. 1.[^62]
 
 <sup>2</sup> Sont applicables aux travailleurs affectés à des activités nécessaires aux représentations ou au service et à l’assistance aux spectateurs l’art. 4 pour la nuit jusqu’à 1 heure et pour tout le dimanche, ainsi que les art. 10, al. 3, 12, al. 1 ou 2, 13, 14, al. 2, et, pour la préparation de premières, l’art. 7, al. 1.
 
@@ -469,7 +505,7 @@ Sont applicables aux établissements cinématographiques, dont l’activité con
 
 ###### Art. 38 Cirques
 
-<sup>1</sup> Sont applicables aux cirques et aux travailleurs qu’ils occupent l’art. 4 pour toute la nuit et tout le dimanche, ainsi que les art. 8, al. 1, 9, 10, al. 3, 12, al. 2, 13 et 14, al. 1.[^61]
+<sup>1</sup> Sont applicables aux cirques et aux travailleurs qu’ils occupent l’art. 4 pour toute la nuit et tout le dimanche, ainsi que les art. 8, al. 1, 9, 10, al. 3, 12, al. 2, 13 et 14, al. 1.[^63]
 
 <sup>2</sup> L’application des art. 4, al. 1, et 10, al. 3, se limite aux cas dans lesquels le travail de nuit est nécessaire pour monter et démonter les tentes, pour soigner les animaux et pour effectuer les déplacements.
 
@@ -481,25 +517,25 @@ Sont applicables aux établissements cinématographiques, dont l’activité con
 
 <sup>2</sup> Sont réputées entreprises foraines les entreprises dont l’activité consiste, moyennant finance, à offrir lors de kermesses, de marchés ou de manifestations analogues, des spectacles au public ou à mettre à sa disposition des jeux ou d’autres installations de divertissement.
 
-###### Art. 40 Installations et équipements de sport et de loisir[^62]
+###### Art. 40 Installations et équipements de sport et de loisir[^64]
 
-<sup>1</sup> Sont applicables aux travailleurs affectés à l’entretien des installations et équipements de sport et de loisir, ainsi qu’au service à la clientèle, à son assistance et à son instruction, l’art. 4 pour toute la nuit et tout le dimanche, ainsi que les art. 8, al. 1, 10, al. 3, 12, al. 2, et 14, al. 1.[^63]
+<sup>1</sup> Sont applicables aux travailleurs affectés à l’entretien des installations et équipements de sport et de loisir, ainsi qu’au service à la clientèle, à son assistance et à son instruction, l’art. 4 pour toute la nuit et tout le dimanche, ainsi que les art. 8, al. 1, 10, al. 3, 12, al. 2, et 14, al. 1.[^65]
 
 <sup>2</sup> L’application des art. 4, al. 1, et 10, al. 3, se limite aux cas où le travail de nuit est nécessaire pour entretenir les installations.
 
 ###### Art. 41 Remontées mécaniques
 
-<sup>1</sup> Sont applicables aux remontées mécaniques et aux travailleurs qu’elles affectent à l’exploitation et à l’entretien technique l’art. 4 pour toute la nuit et tout le dimanche, ainsi que les art. 8, al. 1, 12, al. 2, 13 et 14, al. 1.[^64]
+<sup>1</sup> Sont applicables aux remontées mécaniques et aux travailleurs qu’elles affectent à l’exploitation et à l’entretien technique l’art. 4 pour toute la nuit et tout le dimanche, ainsi que les art. 8, al. 1, 12, al. 2, 13 et 14, al. 1.[^66]
 
 <sup>2</sup> L’application de l’art. 4, al. 1, se limite aux cas dans lesquels le travail de nuit est nécessaire pour entretenir les installations.
 
 <sup>3</sup> Sont réputées remontées mécaniques les entreprises non titulaires d’une concession fédérale, dont l’activité consiste à exploiter des installations de transport de personnes.
 
-###### Art. 42[^65] Campings
+###### Art. 42[^67] Campings
 
 Sont applicables aux campings et aux travailleurs qu’ils affectent à l’exploitation, à l’entretien des équipements ainsi qu’au service et à l’assistance de la clientèle l’art. 4, al. 2, pour tout le dimanche, ainsi que les art. 8, al. 1, 9, 12, al. 2, 13 et 14, al. 1.
 
-###### Art. 43[^66] Manifestations
+###### Art. 43[^68] Manifestations
 
 <sup>1</sup> Sont applicables aux entreprises de conférence, de congrès ou de foire et aux travailleurs qu’elles affectent au service et à l’assistance aux visiteurs l’art. 4 pour toute la nuit et pour tout le dimanche, ainsi que les art. 7, al. 1, 12, al. 1, et 13.
 
@@ -513,7 +549,7 @@ Sont applicables aux campings et aux travailleurs qu’ils affectent à l’expl
 
 <sup>6</sup> Sont réputées manifestations les événements destinés au public et organisés notamment dans un but culturel, politique, scientifique ou sportif, ainsi que les foires réunissant plusieurs exposants qui présentent et vendent leurs produits.
 
-###### Art. 43a[^67]
+###### Art. 43a[^69]
 
 ###### Art. 44 Musées et entreprises d’exposition
 
@@ -521,7 +557,7 @@ Sont applicables aux campings et aux travailleurs qu’ils affectent à l’expl
 
 <sup>2</sup> Sont réputées musées et entreprises d’exposition les entreprises dont l’activité consiste à organiser des expositions culturelles.
 
-###### Art. 45[^68] Personnel en charge de la surveillance et du gardiennage
+###### Art. 45[^70] Personnel en charge de la surveillance et du gardiennage
 
 Sont applicables aux travailleurs affectés à des tâches de surveillance et de gardiennage l’art. 4 pour toute la nuit, tout le dimanche et pour le travail continu, ainsi que les art. 6, 8, al. 1, 9, 10, al. 4 et 5, 12, al. 2, et 13.
 
@@ -531,25 +567,25 @@ Est applicable aux entreprises de la branche automobile et aux travailleurs qu�
 
 ###### Art. 47 Personnel au sol du secteur de la navigation aérienne
 
-<sup>1</sup> Sont applicables au personnel au sol du secteur de la navigation aérienne l’art. 4 pour toute la nuit, pour tout le dimanche et pour le travail continu, ainsi que les art. 5, 10, al. 3, 12, al. 1<sup>bis</sup>, et 13.[^69]
+<sup>1</sup> Sont applicables au personnel au sol du secteur de la navigation aérienne l’art. 4 pour toute la nuit, pour tout le dimanche et pour le travail continu, ainsi que les art. 5, 10, al. 3, 12, al. 1<sup>bis</sup>, et 13.[^71]
 
 <sup>2</sup> L’application des art. 5 et 10, al. 3, se limite aux cas où elle permet d’éviter des perturbations des services de vol ou d’y remédier.
 
 <sup>3</sup> Sont réputés personnel au sol du secteur de la navigation aérienne les travailleurs qui fournissent des prestations servant à garantir la bonne marche des services de vol.
 
-###### Art. 48[^70] Entreprise de construction et d’entretien d’installations de transports publics
+###### Art. 48[^72] Entreprise de construction et d’entretien d’installations de transports publics
 
-<sup>1</sup> Sont applicables aux entreprises de construction et d’entretien qui interviennent sur mandat d’une entreprise soumise à la loi du 8 octobre 1971 sur la durée du travail[^71], ainsi qu’aux travailleurs qu’elles occupent sur ou à proximité immédiate des voies, pour l’approvisionnement en énergie ou sur les dispositifs de commande ou de sécurité du transport, l’art. 4 pour toute la nuit et pour tout le dimanche, ainsi que l’art. 12, al. 1, pour autant que le travail de nuit ou du dimanche soit nécessaire à la bonne marche des services de transport.
+<sup>1</sup> Sont applicables aux entreprises de construction et d’entretien qui interviennent sur mandat d’une entreprise soumise à la loi du 8 octobre 1971 sur la durée du travail[^73], ainsi qu’aux travailleurs qu’elles occupent sur ou à proximité immédiate des voies, pour l’approvisionnement en énergie ou sur les dispositifs de commande ou de sécurité du transport, l’art. 4 pour toute la nuit et pour tout le dimanche, ainsi que l’art. 12, al. 1, pour autant que le travail de nuit ou du dimanche soit nécessaire à la bonne marche des services de transport.
 
 <sup>2</sup> Les travaux concernés par l’al. 1 doivent impliquer l’arrêt partiel ou total d’une installation de transport existante et être en lien direct avec cette dernière.
 
-###### Art. 48a[^72] Entreprises de construction et d’entretien intervenant sur des routes nationales
+###### Art. 48a[^74] Entreprises de construction et d’entretien intervenant sur des routes nationales
 
-<sup>1</sup> Est applicable aux entreprises de construction et d’entretien et aux travailleurs qu’elles affectent aux travaux d’exploitation, d’entretien, d’aménagement et de rénovation qui sont en lien direct avec des travaux effectués sur des tunnels, des galeries et des ponts appartenant aux routes nationales selon les art. 2 à 4 de la loi fédérale du 8 mars 1960 sur les routes nationales[^73] l’art. 4, al. 1, pour toute la nuit, pour autant que le travail de nuit soit nécessaire pour des raisons de sécurité, en particulier lorsqu’une voie de circulation doit être fermée.
+<sup>1</sup> Est applicable aux entreprises de construction et d’entretien et aux travailleurs qu’elles affectent aux travaux d’exploitation, d’entretien, d’aménagement et de rénovation qui sont en lien direct avec des travaux effectués sur des tunnels, des galeries et des ponts appartenant aux routes nationales selon les art. 2 à 4 de la loi fédérale du 8 mars 1960 sur les routes nationales[^75] l’art. 4, al. 1, pour toute la nuit, pour autant que le travail de nuit soit nécessaire pour des raisons de sécurité, en particulier lorsqu’une voie de circulation doit être fermée.
 
 <sup>2</sup> L’entreprise doit publier les chantiers occupant des travailleurs la nuit en application de l’al. 1 dans la Feuille officielle suisse du commerce au moins 14 jours avant le début des travaux. La publication doit indiquer le nom de l’entreprise, le lieu d’intervention, le nombre de travailleurs concernés et la durée du travail de nuit prévu.
 
-###### Art. 48b[^74] Entreprises de marquage de routes, de mise en place de la signalisation et d’installation de systèmes de protection passive
+###### Art. 48b[^76] Entreprises de marquage de routes, de mise en place de la signalisation et d’installation de systèmes de protection passive
 
 Est applicable aux entreprises de marquage de routes, de mise en place de la signalisation et d’installation de systèmes de protection passive et aux travailleurs qu’elles occupent l’art. 4, al. 1 et 2, pour toute la nuit et tout le dimanche, pour autant qu’il s’agisse de travaux sur des routes publiques sur mandat de la Confédération, des cantons ou des communes et que le travail de nuit ou du dimanche soit nécessaire pour des raisons de sécurité ou liées aux exigences du trafic.
 
@@ -561,7 +597,7 @@ Est applicable aux entreprises qui assurent l’approvisionnement en électricit
 
 Est applicable aux entreprises de traitement des ordures ménagères et des eaux usées et aux travailleurs qu’elles affectent à l’exploitation et à l’entretien des installations l’art. 4 pour toute la nuit et tout le dimanche ainsi que pour le travail continu.
 
-###### Art. 51[^75] Entreprises de nettoyage
+###### Art. 51[^77] Entreprises de nettoyage
 
 Sont applicables aux entreprises de nettoyage et aux travailleurs qu’elles occupent pour le nettoyage l’art. 4 pour toute la nuit et pour tout le dimanche, ainsi que l’art. 12, al. 1, pour autant que l’intervention:
 
@@ -572,7 +608,7 @@ Sont applicables aux entreprises de nettoyage et aux travailleurs qu’elles occ
   - 2. qui est au bénéfice d’un permis autorisant un système d’organisation du temps de travail 24 heures sur 24, 7 jours sur 7, ou
   - 3. pour laquelle le travail de nuit et le travail du dimanche est prévu par une loi.
 
-###### Art. 51a[^76] Personnel effectuant des travaux de maintenance
+###### Art. 51a[^78] Personnel effectuant des travaux de maintenance
 
 <sup>1</sup>
 
@@ -583,11 +619,11 @@ Est applicable aux travailleurs qui effectuent des travaux de maintenance l’ar
 
 <sup>2</sup> Sont réputés travaux de maintenance notamment les réparations, les rénovations et les mesures visant à prévenir les interruptions telles que les inspections.
 
-###### Art. 51b[^77] Entreprises effectuant le service d’hiver
+###### Art. 51b[^79] Entreprises effectuant le service d’hiver
 
 Est applicable aux entreprises effectuant des travaux liés au service d’hiver et aux travailleurs qu’elles affectent aux travaux de salage et de déblaiement de la neige l’art. 4 pour toute la nuit et pour tout le dimanche.
 
-###### Art. 52[^78] Entreprises de traitement de produits de l’agriculture
+###### Art. 52[^80] Entreprises de traitement de produits de l’agriculture
 
 <sup>1</sup> Sont applicables aux entreprises de traitement de produits de l’agriculture et aux travailleurs qu’elles occupent l’art. 4 pour toute la nuit et tout le dimanche, les art. 5, 8, al. 1, 9, 10, al. 1, 11, 12, al. 2<sup>bis</sup>, 13 et 14, al. 2, pour autant que le maintien de la qualité des produits exige leur traitement sans délai.
 
@@ -597,9 +633,9 @@ Est applicable aux entreprises effectuant des travaux liés au service d’hiver
 
 ###### Art. 53 Abrogation de l’ancien droit
 
-L’ordonnance II du 14 janvier 1966 concernant l’exécution de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (Dispositions spéciales pour certaines catégories d’entreprises ou de travailleurs)[^79] est abrogée.
+L’ordonnance II du 14 janvier 1966 concernant l’exécution de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (Dispositions spéciales pour certaines catégories d’entreprises ou de travailleurs)[^81] est abrogée.
 
-###### Art. 54[^80]
+###### Art. 54[^82]
 
 ###### Art. 55 Entrée en vigueur
 
@@ -659,29 +695,31 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2000.
 [^52]: Introduit par le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 941).
 [^53]: Introduit par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 260).
 [^54]: RS 822.111
-[^55]: Nouvelle teneur selon l’annexe 1 ch. 10 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
-[^56]: Introduit par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 260).
-[^57]: RS 412.105.1
-[^58]: RS 822.111
-[^59]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6549).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 30 août 2023, en vigueur depuis le 15 oct. 2023 (RO 2023 489).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3045).
-[^62]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 941).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 941).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3045).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3045).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
-[^67]: Introduit par le ch. I de l’O du 20 août 2014 (RO 2014 2765). Abrogé par le ch. I de l’O du 2 fév. 2022, avec effet au 1er avr. 2022 (RO 2022 101).
-[^68]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3045).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2119).
-[^70]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
-[^71]: RS 822.21
-[^72]: Introduit par le ch.I de l’O du 1er sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 543).
-[^73]: RS 725.11
-[^74]: Introduit par le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 848).
-[^75]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
-[^76]: Introduit par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
-[^77]: Introduit par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
-[^78]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er sept. 2016 (RO 2016 2949).
-[^79]: [RO 1966 119 1587 ch. III]
-[^80]: Abrogé par le ch. IV 38 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^55]: Introduit par le ch. I de l’O du 28 oct. 2026, en vigueur depuis le 1er déc. 2026 (RO 2026 594).
+[^56]: RS 822.111
+[^57]: Nouvelle teneur selon l’annexe 1 ch. 10 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5413).
+[^58]: Introduit par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 260).
+[^59]: RS 412.105.1
+[^60]: RS 822.111
+[^61]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6549).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 30 août 2023, en vigueur depuis le 15 oct. 2023 (RO 2023 489).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3045).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 941).
+[^65]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 941).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3045).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3045).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
+[^69]: Introduit par le ch. I de l’O du 20 août 2014 (RO 2014 2765). Abrogé par le ch. I de l’O du 2 fév. 2022, avec effet au 1er avr. 2022 (RO 2022 101).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3045).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2119).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
+[^73]: RS 822.21
+[^74]: Introduit par le ch.I de l’O du 1er sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 543).
+[^75]: RS 725.11
+[^76]: Introduit par le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 848).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
+[^78]: Introduit par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
+[^79]: Introduit par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
+[^80]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er sept. 2016 (RO 2016 2949).
+[^81]: [RO 1966 119 1587 ch. III]
+[^82]: Abrogé par le ch. IV 38 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
