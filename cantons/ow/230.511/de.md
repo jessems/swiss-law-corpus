@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "230.511"
 title: "Ausführungsbestimmungen zur eidgenössischen Wappenschutzgesetzgebung"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/236777/de"
+version: "2026-12-01"
+source: "https://www.lexfind.ch/tolv/263799/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32299"
 format: "pdf"
 ---
@@ -12,13 +12,13 @@ format: "pdf"
 230.511
 Ausführungsbestimmungen
 zur eidgenössischen Wappenschutzgesetzgebung
-vom 28. Januar 2020 (Stand 1. März 2020)
+vom 28. Januar 2020 (Stand 1. Dezember 2026)
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 5, Artikel 18 Absatz 3, Artikel 22 Absatz 3, Artikel 24 und Artikel 35 Absatz 5 des Bundesgesetzes vom 21. Juni 2013
-über den Schutz des Schweizerwappens und anderer öffentlicher Zeichen
-(Wappenschutzgesetz, WSchG)1),
+in Ausführung von Artikel 5, Artikel 8 Absatz 5, Artikel 18 Absatz 3, Artikel
+22 Absatz 3, Artikel 24 und Artikel 35 Absatz 5 des Bundesgesetzes vom
+21. Juni 2013 über den Schutz des Schweizerwappens und anderer öffentlicher Zeichen (Wappenschutzgesetz, WSchG)1),
 gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 1968
-(KV)2),
+(KV)2), *
 beschliesst:
 Art. 1
 
@@ -87,6 +87,15 @@ Gebrauch des Kantonswappens und der Gemeindewappen
 Der Gebrauch des Obwaldner Kantonswappens ist dem Kanton Obwalden, der Gebrauch des Gemeindewappens, sofern keine Ausnahmebewilligung nach Absatz 2 vorliegt, der Einwohnergemeinde vorbehalten. Es
 gelten die Bestimmungen des Bundesgesetzes über den Schutz des
 Schweizerwappens und anderer öffentlicher Zeichen.3)
+1a
+
+Die Staatskanzlei kann folgenden Körperschaften und Organisationen
+den Gebrauch des Kantonswappens bewilligen, wenn keine Verwechslungsgefahr mit der hoheitlichen Funktion des Kantons besteht: *
+a.
+dem Bund sowie seinen Organisationen und Unternehmen;
+b.
+interkantonalen Organisationen und Unternehmen, an denen der
+Kanton beteiligt ist.
 2
 
 Der Einwohnergemeinderat kann den Gebrauch des Gemeindewappens
@@ -106,13 +115,6 @@ geschützten Zeichen oder seiner amtlichen Bezeichnungen zu.
 
 Den Einwohnergemeinden, handelnd durch die Gemeindekanzlei, steht
 das Klagerecht beim widerrechtlichen Gebrauch ihrer geschützten Zeichen oder ihrer amtlichen Bezeichnungen zu.
-Art. 7
-1
-
-Zuständiges Gericht (Art. 24 WSchG)
-
-Das Obergericht ist als einzige Instanz zuständig für Zivilklagen nach
-dem Wappenschutzgesetz.
 
 3)
 
@@ -121,6 +123,14 @@ dem Wappenschutzgesetz.
 SR 232.21
 
 230.511
+Art. 7
+
+Zuständiges Gericht (Art. 24 WSchG)
+
+1
+
+Das Obergericht ist als einzige Instanz zuständig für Zivilklagen nach
+dem Wappenschutzgesetz.
 Art. 8
 
 Meldung an das Institut für geistiges Eigentum (Art. 18 Abs.
@@ -147,6 +157,12 @@ Einwohnergemeinden gilt Art. 35 Abs. 1 bis 4 WSchG sinngemäss.
 
 Die Staatskanzlei ist die zuständige kantonale Behörde, um die Weiterbenützung des Kantonswappens, die Einwohnergemeindekanzlei die zuständige kommunale Behörde, um die Weiterbenützung des Gemeindewappens, zu gestatten.
 
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2020, 002
+Ursprüngliches Inkrafttreten: 1. März 2020
+Geändert durch:
+- Nachtrag vom 24. November 2026 (OGS 2026, 029), in Kraft seit 1. Dezember 2026
+
 3
 
 230.511
@@ -163,14 +179,24 @@ Element
 Fundstelle
 
 28.01.2020
+24.11.2026
+24.11.2026
 
 01.03.2020
+01.12.2026
+01.12.2026
 
 Erlass
+Ingress
+Art. 5 Abs. 1a
 
 Erstfassung
+geändert
+eingefügt
 
 OGS 2020, 2
+2026, 029
+2026, 029
 
 4
 
@@ -188,14 +214,24 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Ingress
+Art. 5 Abs. 1a
 
 28.01.2020
+24.11.2026
+24.11.2026
 
 01.03.2020
+01.12.2026
+01.12.2026
 
 Erstfassung
+geändert
+eingefügt
 
 OGS 2020, 2
+2026, 029
+2026, 029
 
 5
 
