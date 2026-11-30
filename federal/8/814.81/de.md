@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2026-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20260716/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20260716-de-xml-1.xml"
+version: "2026-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20261201/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20261201-de-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zur Reduktion von Risiken beim Umgang <br>mit bestimmten besonders
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
 
-vom 18. Mai 2005 (Stand am 16. Juli 2026)
+vom 18. Mai 2005 (Stand am 1. Dezember 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1171,7 +1171,7 @@ Das BAFU ist für die Datenberichterstattung gemäss Artikel 7 Absatz 3 des Mont
 
 <sup>2</sup> Wer Stoffe nach Ziffer 1 Absatz 1<sup>bis</sup> herstellt, muss als Nebenprodukt entstehendes Distickstoffoxid nach dem Stand der Technik umwandeln, wenn dies technisch und betrieblich möglich und wirtschaftlich tragbar ist.
 
-## 9<sup>bis</sup> Überwachung der Umwandlung von Distickstoffoxid <br>aus Herstellungsprozessen
+## 9<sup>bis</sup> Überwachung der Umwandlung von Distickstoffoxid <br> aus Herstellungsprozessen
 
 <sup>1</sup> Das BAFU überwacht die Einhaltung der Pflicht nach Ziffer 9 Absatz 2.
 
@@ -2097,7 +2097,7 @@ Die Verbote nach Ziffer 2.2 gelten nicht für die Herstellung, das Inverkehrbrin
 
 <sup>1</sup> Verboten sind die Herstellung und das Inverkehrbringen von:
 
-- a. kosmetischen Mitteln nach Artikel 53 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^111] (LGV), wenn ihr Massengehalt an PFHxA 0,0000025 Prozent (25 ppb) oder ihr Massengehalt an der Summe von PFHxA-Vorläuferverbindungen 0,0001 Prozent (1000 ppb) übersteigt;
+- a. kosmetischen Mitteln nach Artikel 53 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^111] (LGV), wenn ihr Massen-gehalt an PFHxA 0,0000025 Prozent (25 ppb) oder ihr Massengehalt an der Summe von PFHxA-Vorläuferverbindungen 0,0001 Prozent (1000 ppb) übersteigt;
 - b. Bedarfsgegenständen nach Artikel 48 der LGV aus Papier oder Karton, wenn ihr Massengehalt an PFHxA 0,0000025 Prozent (25 ppb) oder ihr Massengehalt an der Summe von PFHxA-Vorläuferverbindungen 0,0001 Prozent (1000 ppb) im homogenen Material übersteigt.
 
 <sup>2</sup> Verboten ist das Inverkehrbringen von für die breite Öffentlichkeit bestimmten Textil-, Leder-, Pelz-, Haut- und Schuhwaren, wenn der Massengehalt an PFHxA der Ware 0,0000025 Prozent (25 ppb) oder der Massengehalt an der Summe von PFHxA-Vorläuferverbindungen der Ware 0,0001 Prozent (1000 ppb) im homogenen Material übersteigt.
@@ -3080,7 +3080,7 @@ Biozidprodukte gegen Algen und Moose dürfen nicht verwendet werden:
 
 <sup>2</sup> Die Information nach Absatz 1 muss folgende Angaben enthalten: «Die Verwendung auf Dächern und Terrassen, auf Lagerplätzen, auf und an Strassen, Wegen und Plätzen, auf Böschungen und Grünstreifen entlang von Strassen und Gleisanlagen ist verboten».
 
-## 4ter Biozidprodukte gegen Arthropoden und Mikroorganismen
+## 4<sup>ter</sup> Biozidprodukte gegen Arthropoden und Mikroorganismen
 
 ### 4<sup>ter</sup>.1 Begriffe
 
@@ -3118,7 +3118,7 @@ Als Biozidprodukte gegen Arthropoden und Mikroorganismen gelten:
 
 <sup>2</sup> Kleinmengen von Biozidprodukten werden unentgeltlich zurückgenommen.
 
-## 6 Ausnahmen für Biozidprodukte zu Forschungs- und<br>Entwicklungszwecken
+## 6 Ausnahmen für Biozidprodukte zu Forschungs- und<br> Entwicklungszwecken
 
 Die Verbote dieses Anhangs gelten nicht für das Inverkehrbringen von Biozidprodukten zu Forschungs- und Entwicklungszwecken.
 
@@ -3672,7 +3672,7 @@ Die in Ziffer 2.2.1.10 festgelegten Qualitätsanforderungen gelten auch für Kom
 
 <sup>2</sup> Auf einer Hektare dürfen innert zehn Jahren nicht mehr als 100 t Bodenverbesserungsmittel mit einem Gehalt an C<sub>org</sub> über 7,5 %, Kompost oder festes Gärgut als Bodenverbesserer, als Substrat, als Erosionsschutz, für Rekultivierungen oder für künstliche Kulturerden verwendet werden.
 
-#### 3.2.3 Rückstände aus kleinen Abwasserreinigungsanlagen<br>und aus nichtlandwirtschaftlichen Abwassergruben<br>ohne Abfluss
+#### 3.2.3 Rückstände aus kleinen Abwasserreinigungsanlagen<br> und aus nichtlandwirtschaftlichen Abwassergruben<br> ohne Abfluss
 
 <sup>1</sup> Rückstände aus nichtlandwirtschaftlichen Abwasserreinigungsanlagen mit höchstens 200 Einwohnerwerten und aus nichtlandwirtschaftlichen Abwassergruben ohne Abfluss dürfen mit Bewilligung der kantonalen Behörde ausserhalb von Grundwasserschutzzonen auf Futterflächen in weit abgelegenen oder verkehrstechnisch schlecht erschlossenen Gebieten verwendet werden.
 
@@ -3885,7 +3885,19 @@ Verboten ist das Inverkehrbringen von Mikroplastik und von Zubereitungen, deren 
 - c. das Mikroplastik während seiner bestimmungsgemässen Verwendung seine physikalischen Eigenschaften dauerhaft so ändert, dass das Polymer begrifflich nicht mehr unter Ziffer 1.1 Absatz 1 fällt;
 - d. das Mikroplastik in eine feste Matrix eingebettet ist, in der es während seiner Nutzungsphase dauerhaft verbleibt.
 
-### 1.4[^170] …
+### 1.4 Informationspflichten gegenüber der Verwenderin
+
+<sup>1</sup> Wer für das Inverkehrbringen die Ausnahme für In-vitro-Diagnostika im Sinne der Ziffer 1.3 Absatz 1 Buchstabe a, für Lebensmittelzusatzstoffe im Sinne von Buchstabe b oder eine Ausnahme nach Absatz 2 in Anspruch nimmt, muss Informationen für die Verwendung und Entsorgung bereitstellen, in denen erläutert wird, wie die Freisetzung von Mikroplastik in die Umwelt verhindert werden kann.
+
+<sup>2</sup> Wer für das Inverkehrbringen die Ausnahme nach Ziffer 1.3 Absatz 2 Buchstabe a in Anspruch nimmt, muss zudem folgende Informationen bereitstellen:
+
+- a. den Hinweis «Die gelieferten synthetischen Polymermikropartikel unterliegen den Bedingungen des Eintrags 78 in Anhang XVII der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates»; Produkte, die für die Verwendung in der Schweiz bestimmt sind, dürfen in Abweichung von Satz 1 mit folgendem Hinweis versehen sein: «Die gelieferten synthetischen Polymermikropartikel unterliegen den Bedingungen der Ziffer 1 in Anhang 2.9 der Chemikalien-Risikoreduktions-Verordnung»;
+- b. Informationen zur Identität des Mikroplastiks;
+- c. Angaben zur Menge oder zum Gehalt an Mikroplastik in den Zubereitungen.
+
+<sup>3</sup> …[^170]
+
+<sup>4</sup> Die Informationen nach den Absätzen 1–3 sind auf der Verpackung oder in der Packungsbeilage anzubringen oder dürfen bei Inverkehrbringen des Produkts zur beruflichen oder gewerblichen Verwendung in einer anderen zweckmässigen Form vermittelt werden.
 
 ### 1.5 Informationspflichten gegenüber der Vollzugsbehörde
 
@@ -4518,7 +4530,7 @@ Ozonschichtabbauende oder in der Luft stabile Löschmittel gelten als Abfälle, 
 
 Das BAFU erlässt für die Vollzugsbehörden Empfehlungen über die Ausfuhr und die sachgerechte Entsorgung ozonschichtabbauender Löschmittel.
 
-## 6 Geräte und Anlagen mit ozonschichtabbauenden <br>oder in der Luft stabilen Löschmitteln
+## 6 Geräte und Anlagen mit ozonschichtabbauenden <br> oder in der Luft stabilen Löschmitteln
 
 ### 6.1 Information des BAFU
 
@@ -5686,7 +5698,7 @@ Das BAFU erlässt nach Anhörung der betroffenen Branche und der für den Vollzu
 [^167]: SR 817.0
 [^168]: SR 916.307
 [^169]: SR 812.21
-[^170]: Abs. 1, 2 und 4 treten am 1. Dez. 2026 und Abs. 3 tritt am 17. Okt. 2031 in Kraft (AS 2025 747).
+[^170]: Tritt am 17. Okt. 2031 in Kraft (AS 2025 747).
 [^171]: Tritt am 1. Jan. 2033 in Kraft (AS 2025 747).
 [^172]: Siehe Fussnote zu Anhang 1.4 Ziffer 3.1 Absatz 2.
 [^173]: Siehe Fussnote zu Anhang 1.16 Ziffer 4.3 Absatz 1 Buchstabe a.
