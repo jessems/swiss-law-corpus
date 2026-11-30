@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau- und Verkehrsdirektion"
 lang: "de"
-version: "2026-09-01"
-source: "https://www.lexfind.ch/tolv/262050/de"
+version: "2026-12-01"
+source: "https://www.lexfind.ch/tolv/263782/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Bau- und Verkehrsdirektion *
 (Organisationsverordnung BVD, OrV BVD)
-vom 18.10.1995 (Stand 01.09.2026)
+vom 18.10.1995 (Stand 01.12.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b, Artikel 25 Absatz 2a, Artikel 25a Absatz 2
@@ -82,8 +82,9 @@ und in den Betrieb Nationalstrassen gegliedert. *
 Art. 3 Kommissionen
 1
 Der Bau- und Verkehrsdirektion sind die folgenden, durch die besondere Gesetzgebung eingesetzten ständigen Kommissionen zugeordnet: *
+a–f * …
+g * Kantonaler Verkehrsrat.
 2
-
 Der Regierungsrat und die Bau- und Verkehrsdirektion können nichtständige
 beratende Kommissionen einsetzen. *
 3
@@ -100,20 +101,20 @@ einem Amt oder einer anderen Organisationseinheit übertragen ist.
 
 Sie oder er erlässt eine Geschäftsordnung und regelt die Organisation der Direktion im einzelnen. Mögliche Regelungsgegenstände sind insbesondere:
 a
-b
-c
 
 die Gliederung der Ämter in Stäbe und Abteilungen;
-die Zuweisung der einzelnen Aufgaben an die Stäbe und Abteilungen;
-die Vertretungsbefugnisse und die Unterschriftsberechtigung;
 
 3
 
 152.221.191
 
+b
+c
 d
 e
 
+die Zuweisung der einzelnen Aufgaben an die Stäbe und Abteilungen;
+die Vertretungsbefugnisse und die Unterschriftsberechtigung;
 die Stellvertretung;
 die Information nach innen und aussen.
 3
@@ -804,6 +805,7 @@ Beschluss
 26.11.2025
 26.11.2025
 24.06.2026
+21.10.2026
 
 10
 Inkrafttreten
@@ -817,6 +819,7 @@ Inkrafttreten
 01.01.2026
 01.01.2026
 01.09.2026
+01.12.2026
 
 Element
 Art. 10 Abs. 1, e
@@ -829,6 +832,7 @@ Art. 3 Abs. 1, a
 Art. 3 Abs. 1, b
 Art. 3 Abs. 2
 Art. 7 Abs. 1, e
+Art. 3 Abs. 1, g
 
 Änderung
 geändert
@@ -841,6 +845,7 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+eingefügt
 
 BAG-Fundstelle
 19-057
@@ -853,6 +858,7 @@ BAG-Fundstelle
 25-110
 25-110
 26-047
+26-057
 
 11
 
@@ -899,9 +905,9 @@ Art. 3 Abs. 1, e1
 Art. 3 Abs. 1, e1
 Art. 3 Abs. 1, f
 Art. 3 Abs. 1, f
+Art. 3 Abs. 1, g
 Art. 3 Abs. 2
 Art. 3 Abs. 2
-Art. 4 Abs. 4
 
 Beschluss
 18.10.1995
@@ -943,9 +949,9 @@ Beschluss
 23.10.2019
 15.09.2010
 23.10.2019
+21.10.2026
 23.10.2019
 26.11.2025
-10.11.1999
 
 Inkrafttreten
 01.01.1996
@@ -987,9 +993,9 @@ Inkrafttreten
 01.01.2020
 01.01.2011
 01.01.2020
+01.12.2026
 01.01.2020
 01.01.2026
-01.02.2000
 
 Änderung
 Erstfassung
@@ -1031,9 +1037,9 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+eingefügt
 geändert
 geändert
-aufgehoben
 
 BAG-Fundstelle
 95-96
@@ -1075,12 +1081,13 @@ BAG-Fundstelle
 19-057
 10-70
 19-057
+26-057
 19-057
 25-110
-00-1
 
 152.221.191
 Element
+Art. 4 Abs. 4
 Art. 6
 Art. 6
 Art. 6 Abs. 1, g
@@ -1125,10 +1132,10 @@ Art. 14 Abs. 1, a
 Art. 14 Abs. 1, c
 Art. 14 Abs. 1, d
 Art. 14 Abs. 1, f
-Art. 14 Abs. 1, f
 
 12
 Beschluss
+10.11.1999
 02.07.1997
 23.10.2019
 29.10.2014
@@ -1173,9 +1180,9 @@ Beschluss
 29.10.2014
 29.10.2014
 05.11.2014
-17.02.2016
 
 Inkrafttreten
+01.02.2000
 01.01.1998
 01.01.2020
 01.01.2015
@@ -1220,23 +1227,23 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
-01.04.2016
 
 Änderung
-geändert
-Titel geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 aufgehoben
 geändert
 Titel geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
 aufgehoben
 geändert
 geändert
@@ -1267,9 +1274,9 @@ geändert
 geändert
 aufgehoben
 eingefügt
-geändert
 
 BAG-Fundstelle
+00-1
 97-54
 19-057
 14-100
@@ -1314,10 +1321,10 @@ BAG-Fundstelle
 14-100
 14-100
 14-109
-16-019
 
 13
 Element
+Art. 14 Abs. 1, f
 Art. 14 Abs. 1, g
 Art. 15
 Art. 15 Abs. 1
@@ -1332,6 +1339,7 @@ Anhang 1
 152.221.191
 Beschluss
 17.02.2016
+17.02.2016
 26.10.2005
 23.10.2019
 18.01.2017
@@ -1344,6 +1352,7 @@ Beschluss
 
 Inkrafttreten
 01.04.2016
+01.04.2016
 01.01.2006
 01.01.2020
 01.03.2017
@@ -1355,6 +1364,7 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+geändert
 eingefügt
 geändert
 geändert
@@ -1367,6 +1377,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+16-019
 16-019
 05-129
 19-057
