@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 short: "ChemPICV"
 lang: "de"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2004-725-20241001-de-xml-4.xml"
+version: "2026-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20261201/de/xml/fedlex-data-admin-ch-eli-cc-2004-725-20261201-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zum Rotterdamer Übereinkommen über das Verfahren <br>der vorheri
 
 (PIC-Verordnung, ChemPICV)
 
-vom 10. November 2004 (Stand am 1. Oktober 2024)
+vom 10. November 2004 (Stand am 1. Dezember 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -286,7 +286,7 @@ Stoffe, die in diesem Anhang mit dem Symbol # gekennzeichnet sind, sind zugleich
 | Carbaryl | 63-25-2 | Pestizid |
 | Carbendazim | 10605-21-7 | Pestizid |
 | Carbofuran # | 1563-66-2 | Pestizid |
-| Carbosulfan | 55285-14-8 | Pestizid |
+| Carbosulfan # | 55285-14-8 | Pestizid |
 | Chlordan # | 57-74-9 | Pestizid |
 | Chlordecon (Kepon) | 143-50-0 | Pestizid |
 | Chlorfenvinphos | 470-90-6 | Pestizid |
@@ -329,7 +329,7 @@ Stoffe, die in diesem Anhang mit dem Symbol # gekennzeichnet sind, sind zugleich
 | Fenbutatinoxid | 13356-08-6 | Pestizid |
 | Fenitrothion | 122-14-5 | Pestizid |
 | Fenpropathrin | 39515-41-8 | Pestizid |
-| Fenthion | 55-38-9 | Pestizid |
+| Fenthion # | 55-38-9 | Pestizid |
 | Fentinhydroxid | 76-87-9 | Pestizid |
 | Fentinacetat | 900-95-8 | Pestizid |
 | Fenvalerat | 51630-58-1 | Pestizid |
@@ -459,6 +459,7 @@ Anhang 2
 | Binapacryl | 485-31-4 | Pestizid |
 | Captafol | 2425-06-1 | Pestizid |
 | Carbofuran | 1563-66-2 | Pestizid |
+| Carbosulfan | 55285-14-8 | Pestizid |
 | Chlordan | 57-74-9 | Pestizid |
 | Chlordimeform | 6164-98-3 | Pestizid |
 | Chlorbenzilat | 510-15-6 | Pestizid |
@@ -488,6 +489,7 @@ Anhang 2
 | – Benomyl 7 % oder mehr | 17804-35-2 |  |
 | – Carbofuran 10 % oder mehr | 1563-66-2 |  |
 | – Thiram 15 % oder mehr | 137-26-8 |  |
+| Fenthion (Formulierungen mit extrem geringem Volumen mit 640 g/L oder mehr Wirkstoff) | 55-38-9 | Sehr gefährliche Pestizidformulierung |
 | Phosphamidon (lösliche flüssige Formulierungen des Stoffes, deren Wirkstoffgehalt 1000 g/l übersteigt) | 13171-21-6 (Gemisch, [E] &<br>[Z]-Isomere) 23783-98-4 ([Z]-Isomer) 297-99-4 ([E]-Isomer) | sehr gefährliche Pestizidformulierung |
 | Methylparathion <br>(Emulsionskonzentrate (EC) mit einem Wirkstoffgehalt von 19,5 % oder mehr und Stäube mit einem Wirkstoffgehalt von 1,5 % oder mehr) | 298-00-0 | sehr gefährliche Pestizidformulierung |
 | Asbest: |  | Industriechemikalie |
@@ -517,7 +519,7 @@ Anhang 2
 | – N-Ethyl-N-(2-hydroxyethyl)-Perfluoroctansulfonamid | 1691-99-2 |  |
 | – N-(2-hydroxyethyl)-N-Methyl-Perfluoroctansulfonamid | 24448-09-7 |  |
 | – Perfluoroctansulfonylfluorid | 307-35-7 |  |
-| Perfluoroctansäure (PFOA), ihre Salze und PFOA-verwandte Verbindungen <br>einschliesslich:– jeder verwandte Stoff sowie dessen Salze und Polymere mit einer linearen oder verzweigten Perfluorheptyl-Gruppe der Formel C<sub>7</sub>F<sub>15</sub>-, die als Strukturelement direkt an ein anderes Kohlenstoffatom gebunden ist,jeder verwandte Stoff sowie dessen Salze und Polymere mit einer linearen oder verzweigten Perfluoroctyl-Gruppe der Formel C<sub>8</sub>F<sub>17</sub>- als Strukturelement; ausgenommen sind:– Verbindungen mit der Formel C<sub>8</sub>F<sub>17</sub>-X, wobei X = F, Cl, oder Br,Verbindungen mit der Formel <br>C<sub>8</sub>F<sub>17</sub>-C(=O)OH, C<sub>8</sub>F<sub>17</sub>-C(=O)O-X′ oder C<sub>8</sub>F<sub>17</sub>-CF<sub>2</sub>-X′ (wobei X′ jegliche Gruppe, einschliesslich Salze bedeutet),Perfluoroctansulfonsäure (PFOS) und ihre Derivate; als solche gelten Verbindungen mit der Summenformel C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (wobei X bedeutet: OH, Metallsalze (O-M<sup>+</sup>), Halogenide, Amide und andere Derivate, einschliesslich Polymere). | 335-67-1 | Industriechemikalie |
+| Perfluoroctansäure (PFOA), ihre Salze und PFOA-verwandte Verbindungen <br>einschliesslich:– jeder verwandte Stoff sowie dessen Salze und Polymere mit einer linearen oder verzweigten Perfluorheptyl-Gruppe der Formel C<sub>7</sub>F<sub>15</sub>-, die als Strukturelement direkt an ein anderes Kohlenstoffatom gebunden ist,jeder verwandte Stoff sowie dessen Salze und Polymere mit einer linearen oder verzweigten Perfluoroctyl-Gruppe der Formel C<sub>8</sub>F<sub>17</sub>- als Strukturelement; ausgenommen sind:– Verbindungen mit der Formel C<sub>8</sub>F<sub>17</sub>-X, wobei X = F, Cl, oder Br,Verbindungen mit der Formel <br>C<sub>8</sub>F<sub>17</sub>-C(=O)OH, C<sub>8</sub>F<sub>17</sub>-C(=O)O-X′ oder C<sub>8</sub>F<sub>17</sub>-CF<sub>2</sub>-X′ (wobei X′ jegliche Gruppe, einschliesslich Salze bedeutet),Perfluoroctansulfonsäure (PFOS) und ihre Derivate; als solche gelten Verbindungen mit der Summenformel C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (wobei X bedeutet: OH, Metallsalze (O-M<sup>+</sup>), Halogenide, Amide und andere Derivate, einschliesslich Polymere). | 335-67-1 | Industriechemikalie |
 | Polybromierte Biphenyle (PBB) | 36355-01-8 (hexa-) 27858-07-7 (octa-) 13654-09-6 (deca-) | Industriechemikalie |
 | Polychlorierte Biphenyle (PCB) | 1336-36-3 | Industriechemikalie |
 | Polychlorierte Terphenyle (PCT) | 61788-33-8 | Industriechemikalie |

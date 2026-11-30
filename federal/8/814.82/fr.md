@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2004-725-20241001-fr-xml-4.xml"
+version: "2026-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20261201/fr/xml/fedlex-data-admin-ch-eli-cc-2004-725-20261201-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la Convention de Rotterdam sur la procédure de consen
 
 (Ordonnance PIC, OPICChim)
 
-du 10 novembre 2004 (État le 1<sup>er</sup> octobre 2024)
+du 10 novembre 2004 (État le 1<sup>er</sup> décembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -286,7 +286,7 @@ Les substances suivies du symbole # sont simultanément des substances ou des co
 | Carbaryl | 63-25-2 | Pesticide |
 | Carbendazime | 10605-21-7 | Pesticide |
 | Carbofuran # | 1563-66-2 | Pesticide |
-| Carbosulfan | 55285-14-8 | Pesticide |
+| Carbosulfan # | 55285-14-8 | Pesticide |
 | Chlordane # | 57-74-9 | Pesticide |
 | Chlordécone (képone) | 143-50-0 | Pesticide |
 | Chlorfenvinphos | 470-90-6 | Pesticide |
@@ -329,7 +329,7 @@ Les substances suivies du symbole # sont simultanément des substances ou des co
 | Oxyde de fenbutatine | 13356-08-6 | Pesticide |
 | Fénitrothion | 122-14-5 | Pesticide |
 | Fenpropathrine | 39515-41-8 | Pesticide |
-| Fenthion | 55-38-9 | Pesticide |
+| Fenthion # | 55-38-9 | Pesticide |
 | Hydroxyde de fentine | 76-87-9 | Pesticide |
 | Acétate de fentine | 900-95-8 | Pesticide |
 | Fenvalérate | 51630-58-1 | Pesticide |
@@ -459,6 +459,7 @@ Annexe 2
 | Binapacryl | 485-31-4 | Pesticide |
 | Captafol | 2425-06-1 | Pesticide |
 | Carbofuran | 1563-66-2 | Pesticide |
+| Carbosulfan | 55285-14-8 | Pesticide |
 | Chlordane | 57-74-9 | Pesticide |
 | Chlordiméforme | 6164-98-3 | Pesticide |
 | Chlorobenzilate | 510-15-6 | Pesticide |
@@ -488,6 +489,7 @@ Annexe 2
 | – de bénomyle à une concentration égale ou supérieure à 7 % | 17804-35-2 |  |
 | – de carbofurane à une concentration égale ou supérieure à 10 % | 1563-66-2 |  |
 | – de thiram à une concentration égale ou supérieure à 15 % | 137-26-8 |  |
+| Fenthion (préparations à ultra bas volume contenant des concentrations d’ingrédient actif supérieures ou égales à 640 g/L) | 55-38-9 | Préparation pesticide extrêmement dangereuse |
 | Phosphamidon (formulations liquides solubles de la substance qui contiennent plus de 1000 g de principe actif par litre) | 13171-21-6 (mélange, isomères [E] & [Z]) 23783-98-4 (isomère [Z]) 297-99-4 (isomère [E]) | Préparation pesticide extrêmement dangereuse |
 | Méthyle parathion (concentrés émulsifiables (CE) comprenant 19,5 % ou plus de principe actif et poudres contenant 1,5 % ou plus de principe actif) | 298-00-0 | Préparation pesticide extrêmement dangereuse |
 | Amiante: |  | Produit à usage industriel |
@@ -517,7 +519,7 @@ Annexe 2
 | – N-éthyl-N-(2-hydroxyéthyl) perfluorooctane sulfonamide | 1691-99-2 |  |
 | – N-(2-hydroxyéthyl)-N-méthylperfluorooctane sulfonamide | 24448-09-7 |  |
 | – fluorure de perfluorooctane sulfonyle | 307-35-7 |  |
-| Acide perfluorooctanoïque (APFO), ses sels et les composés apparentés, y compris les substances suivantes:tout composé apparenté y compris ses sels et polymères dont l’un des éléments structurels est un groupe perfluoroheptyle linéaire ou ramifié de formule C<sub>7</sub>F<sub>15</sub>- directement rattaché à un autre atome de carbone,tout composé apparenté y compris ses sels et polymères dont l’un des éléments structurels est un groupe perfluorooctyle linéaire ou ramifié de formule C<sub>8</sub>F<sub>17</sub>-; Les substances exclues sont les suivantes:les composés de formule C<sub>8</sub>F<sub>17</sub>-X, où X = F, Cl, Br,les composés de formule C<sub>8</sub>F<sub>17</sub>-C(=O)OH, C<sub>8</sub>F<sub>17</sub>-C(=O)O-X′ ou C<sub>8</sub>F<sub>17</sub>-CF<sub>2</sub>-X′ (où X′ désigne un groupe quelconque, y compris des sels),l’acide perfluorooctane sulfonique (SPFO) et ses dérivés; (C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (X = OH, sel métallique (O-M+), halogénure, amide, et autres dérivés y compris les polymères)). | 335-67-1 | Produit à usage industriel |
+| Acide perfluorooctanoïque (APFO), ses sels et les composés apparentés, y compris les substances suivantes:tout composé apparenté y compris ses sels et polymères dont l’un des éléments structurels est un groupe perfluoroheptyle linéaire ou ramifié de formule C<sub>7</sub>F<sub>15</sub>- directement rattaché à un autre atome de carbone,tout composé apparenté y compris ses sels et polymères dont l’un des éléments structurels est un groupe perfluorooctyle linéaire ou ramifié de formule C<sub>8</sub>F<sub>17</sub>-; Les substances exclues sont les suivantes:les composés de formule C<sub>8</sub>F<sub>17</sub>-X, où X = F, Cl, Br,les composés de formule C<sub>8</sub>F<sub>17</sub>-C(=O)OH, C<sub>8</sub>F<sub>17</sub>-C(=O)O-X′ ou C<sub>8</sub>F<sub>17</sub>-CF<sub>2</sub>-X′ (où X′ désigne un groupe quelconque, y compris des sels),l’acide perfluorooctane sulfonique (SPFO) et ses dérivés; (C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (X = OH, sel métallique (O-M+), halogénure, amide, et autres dérivés y compris les polymères)). | 335-67-1 | Produit à usage industriel |
 | Biphényles polybromés (PBB) | 36355-01-8 (hexa-) 27858-07-7 (octa-) 13654-09-6 (deca-) | Produit à usage industriel |
 | Biphényles polychlorés (PCB) | 1336-36-3 | Produit à usage industriel |
 | Terphényles polychlorés (PCT) | 61788-33-8 | Produit à usage industriel |
