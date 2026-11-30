@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2026-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20260716/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20260716-it-xml-1.xml"
+version: "2026-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20261201/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20261201-it-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la riduzione dei rischi nell’utilizzazione di determi
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)
 
-del 18 maggio 2005 (Stato 16 luglio 2026)
+del 18 maggio 2005 (Stato 1° dicembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1171,7 +1171,7 @@ L’UFAM è responsabile per la comunicazione dei dati secondo l’articolo 7 ca
 
 <sup>2</sup> Chi fabbrica sostanze di cui al numero 1 capoverso 1<sup>bis</sup> deve trasformare secondo lo stato della tecnica l’ossido di diazoto generato come sottoprodotto nella misura in cui ciò sia possibile dal punto di vista tecnico e operativo ed economicamente sostenibile.
 
-## 9<sup>bis</sup> Sorveglianza della trasformazione dell’ossido di diazoto <br>generato dai processi di fabbricazione
+## 9<sup>bis</sup> Sorveglianza della trasformazione dell’ossido di diazoto <br> generato dai processi di fabbricazione
 
 <sup>1</sup> L’UFAM sorveglia il rispetto dell’obbligo di cui al numero 9 capoverso 2.
 
@@ -3887,7 +3887,19 @@ Allegato 2.9
 - c. durante l’impiego conforme alla destinazione, la microplastica modifica durevolmente le sue proprietà fisiche in modo tale che il polimero non rientra più nella definizione di cui al numero 1.1 capoverso 1;
 - d. la microplastica è incorporata in una matrice solida nella quale rimane durevolmente nella fase di utilizzo.
 
-### 1.4[^171] …
+### 1.4 Obblighi di informazione nei confronti degli utilizzatori
+
+<sup>1</sup> Chi per l’immissione sul mercato ricorre alla deroga per i dispositivi diagnostici in vitro ai sensi del numero 1.3 capoverso 1 lettera a, per gli additivi alimentari ai sensi della lettera b o a una deroga secondo il capoverso 2 deve mettere a disposizione informazioni per l’impiego e lo smaltimento nelle quali è spiegato come impedire il rilascio di microplastica nell’ambiente.
+
+<sup>2</sup> Chi per l’immissione sul mercato ricorre alla deroga secondo il numero 1.3 capoverso 2 lettera a deve mettere a disposizione le seguenti informazioni:
+
+- a. la dicitura «Le microparticelle di polimeri sintetici fornite sono assoggettate alle condizioni di cui alla voce 78 dell’allegato XVII del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio»; i prodotti destinati all’uso in Svizzera possono, in deroga al primo periodo, essere etichettati con la seguente dicitura: «Le microparticelle di polimeri sintetici fornite sono assoggettate alle condizioni di cui al numero 1 dell’allegato 2.9 dell’ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici»;
+- b. informazioni sull’identità della microplastica;
+- c. indicazioni sulla quantità o sul tenore di microplastica nei preparati.
+
+<sup>3</sup> ... [^171]
+
+<sup>4</sup> Le informazioni secondo i capoversi 1–3 devono essere apposte sull’imballaggio o nel foglietto illustrativo oppure possono essere comunicate in un’altra forma appropriata in caso di immissione del prodotto sul mercato per un impiego professionale o commerciale.
 
 ### 1.5 Obblighi di informazione nei confronti dell’autorità esecutiva
 
@@ -4639,7 +4651,7 @@ Allegato 2.12
 
 Chi riempie per proprio conto confezioni aerosol con sostanze stabili nell’aria oppure importa tali confezioni deve notificare all’UFAM, su richiesta, le quantità di ogni singola sostanza impiegate negli ultimi tre anni; le indicazioni vanno suddivise secondo le categorie seguenti: importazione, consumo in Svizzera, esportazione e tipi d’impiego.
 
-**6****...**
+## 6 ...
 
 ## 7 Disposizioni transitorie
 
@@ -5689,7 +5701,7 @@ Dopo aver consultato il settore interessato e le autorità cantonali responsabil
 [^168]: RS 817.0
 [^169]: RS 916.307
 [^170]: RS 812.21
-[^171]: I cpv. 1, 2 e 4 entrano in vigore il 1° dec. 2026 e cpv. 3 entra in vigore il 17 ott. 2031 (RU 2025 747).
+[^171]: Entra in vigore il 17 ott. 2031 (RU 2025 747).
 [^172]: Entra in vigore il 1° gen. 2033 (RU 2025 747).
 [^173]: Cfr. nota a piè di pagina relativa all’all. 1.4 n. 3.1 cpv. 2.
 [^174]: Cfr. nota a piè di pagina relativa all’all. 1.16 n. 4.3 cpv. 1 lett. a.
