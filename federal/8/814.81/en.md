@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinance of 18 May 2005 on the Reduction of Risks relating to the Use of Certain Particularly Dangerous Substances, Preparations and Articles (Chemical Risk Reduction Ordinance, ORRChem)"
 short: "ORRChem"
 lang: "en"
-version: "2026-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20260716/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20260716-en-xml.xml"
+version: "2026-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20261201/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20261201-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Reduction of Risks relating to the Use of Certain Particula
 
 (Chemical Risk Reduction Ordinance, ORRChem)
 
-of 18 May 2005 (Last amended on 16 July 2026)
+of 18 May 2005 (Last amended on 1 December 2026)
 
 The Swiss Federal Council,
 
@@ -3889,7 +3889,19 @@ It is prohibited to place on the market microplastics and preparations with a mi
 - c. the microplastic permanently changes its physical properties during its intended use in such a way that the polymer no longer falls under Number 1.1 paragraph 1;
 - d. the microplastic is embedded in a solid matrix in which it remains permanently while in use.
 
-### 1.4[^170] …
+### 1.4 Duty to provide information to the user
+
+<sup>1</sup> Any person who makes use of the exemption for in vitro diagnostic medical devices in accordance with Number 1.3 paragraph 1 letter a, for food additives in accordance with letter b or an exemption in accordance with paragraph 2 for placing on the market must provide information for use and disposal that explains how the release of microplastics into the environment can be prevented.
+
+<sup>2</sup> Any person who makes use of the exemption for placing on the market in accordance with Number 1.3 paragraph 2 letter a must also provide the following information:
+
+- a. the text ‘The synthetic polymer microparticles supplied are subject to conditions laid down by entry 78 of Annex XVII to Regulation (EC) No 1907/2006 of the European Parliament and of the Council’; products intended for use in Switzerland may, in derogation from the foregoing sentence, be labelled with the following text: ‘The synthetic polymer microparticles supplied are subject to conditions laid down by Number 1 in Annex 2.9 of the Chemical Risk Reduction Ordinance’;
+- b. information on the identity of the microplastic;
+- c. information on the quantity or content of microplastics in the preparations.
+
+<sup>3</sup> …[^170]
+
+<sup>4</sup> The information referred to in paragraphs 1–3 must be provided on the packaging or in the product leaflet or may be provided in another appropriate form when the product is placed on the market for professional or commercial use.
 
 ### 1.5 Duty to provide information to the enforcement authority
 
@@ -3927,8 +3939,6 @@ For aerosol dispensers used to produce foams, Annex 2.12 applies.
 <sup>1</sup> It is prohibited to manufacture, place on the market and use foams and articles containing foams in the manufacture of which ozone-depleting substances as defined in Annex 1.4 number 1 paragraph 1 are used.
 
 <sup>2</sup>It is prohibited to manufacture, place on the market and use foams and articles containing foams in the manufacture of which substances stable in the atmosphere in accordance with Annex 1.5 number 1 paragraph 1 are used.
-
-<sup>3</sup>It is prohibited to manufacture, place on the market and use foams and articles containing foams that are manufactured using hydrofluorocarbons (HFOs) and substances that are neither ozone-depleting nor stable in the atmosphere.
 
 ### 3.3 Exceptions
 
@@ -5691,7 +5701,7 @@ After consulting the relevant industry and the cantonal authorities responsible 
 [^167]: SR 817.0
 [^168]: SR 916.307
 [^169]: SR 812.21
-[^170]: Paras 1, 2 and 4 come into force on 1 Dec. 2026 and para. 3 comes into force on 17 Oct. 2031 (AS 2025 747).
+[^170]: Comes into force on 17 Oct. 2031 (AS 2025 747).
 [^171]: Comes into force on 1 Jan. 2033 (AS 2025 747).
 [^172]: See footnote to Annex 1.5 number 4.1 paragraph 2.
 [^173]: See footnote to Annex 1.16 number 4.3 paragraph 1 letter a.

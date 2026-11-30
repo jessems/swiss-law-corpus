@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2026-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20260716/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20260716-fr-xml-1.xml"
+version: "2026-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20261201/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20261201-fr-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la réduction des risques liés à l’utilisation <br>de subs
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)
 
-du 18 mai 2005 (État le 16 juillet 2026)
+du 18 mai 2005 (État le 1<sup>er</sup> décembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -419,7 +419,7 @@ Annexe 1.1
 - a. leur teneur en alcanes en C<sub>10</sub>–C<sub>13</sub>, chloro- n’excède pas 1 % masse;
 - b. leur teneur en chacune des substances de diphényléthers bromés au sens du ch. 3, let. d, n’excède pas 0,001 % masse (10 mg/kg).
 
-<sup>2</sup> L’interdiction au sens du ch. 1, al. 2, ne s’applique pas aux objets et à leurs composants si:
+<sup>2</sup> L’interdiction au sens du ch. 1, al. 2, ne s’applique pas aux objets et à leurs compo-sants si:
 
 - a. leur teneur en alcanes en C<sub>10</sub>–C<sub>13</sub>, chloro- n’excède pas 0,15 % masse;
 - b. leurs teneurs en chacune des substances tétrabromodiphényléther, pentabromodiphényléther, hexabromodiphényléther et heptabromodiphényléther au sens du ch. 3, let. d, ne dépassent pas 0,001 % masse (10 mg/kg).
@@ -1171,7 +1171,7 @@ Il incombe à l’OFEV de communiquer les données visées à l’art. 7, par. 3
 
 <sup>2</sup> Toute personne qui fabrique des substances au sens du ch. 1, al. 1<sup>bis</sup>, doit transformer selon l’état de la technique l’oxyde nitreux généré comme sous-produit si cela est possible du point de vue de la technique et de l’exploitation et économiquement supportable.
 
-## 9<sup>bis</sup> Surveillance de la transformation de l’oxyde nitreux issu <br>des procédés de fabrication
+## 9<sup>bis</sup> Surveillance de la transformation de l’oxyde nitreux issu <br> des procédés de fabrication
 
 <sup>1</sup> L’OFEV surveille le respect de l’obligation visée au ch. 9, al. 2.
 
@@ -3118,7 +3118,7 @@ On entend par produits biocides contre les arthropodes et les microorganismes:
 
 <sup>2</sup> En petites quantités, les produits biocides sont repris gratuitement.
 
-## 6 Exceptions pour les produits biocides destinés à la rechercheet au développement
+## 6 Exceptions pour les produits biocides destinés à la recherche et<br> au développement
 
 Les interdictions au sens de la présente annexe ne s’appliquent pas à la mise sur le marché de produits biocides à des fins de recherche et de développement.
 
@@ -3885,7 +3885,19 @@ Il est interdit de mettre sur le marché des microplastiques et des préparation
 - c. les propriétés physiques des microplastiques sont modifiées de manière permanente, au cours de l’emploi conformément à l’usage prévu, de telle sorte que le polymère ne relève plus du ch. 1.1, al. 1;
 - d. les microplastiques sont incorporés dans une matrice solide, dans laquelle ils demeurent de manière permanente au cours de la phase d’utilisation.
 
-### 1.4[^167] …
+### 1.4 Obligations d’informer l’utilisateur
+
+<sup>1</sup> Toute personne qui fait valoir, à des fins de mise sur le marché, l’exception relative aux dispositifs médicaux de diagnostic *in vitro* prévue au ch. 1.3, al. 1, let. a, l’exception relative aux additifs alimentaires prévue au ch. 1.3, al. 1, let. b, ou l’une des exceptions prévues au ch. 1.3, al. 2, doit fournir des informations sur l’emploi et l’élimination qui précisent comment éviter les rejets de microplastiques dans l’environnement.
+
+<sup>2</sup> Toute personne qui fait valoir, à des fins de mise sur le marché, l’exception prévue au ch. 1.3, al. 2, let. a, doit en outre:
+
+- a. faire figurer sur les produits la mention «Les microparticules de polymère synthétique fournies sont soumises aux conditions fixées par l’entrée 78 de l’annexe XVII du règlement (CE) n<sup>o</sup> 1907/2006 du Parlement européen et du Conseil.»; les produits destinés à être utilisés en Suisse peuvent, par dérogation à la 1<sup>re</sup> phrase, porter la mention suivante: «Les microparticules de polymère synthétique fournies sont soumises aux dispositions de l’annexe 2.9, ch. 1, de l’ordonnance sur la réduction des risques liés aux produits chimiques.»;
+- b. fournir des informations sur l’identité des microplastiques;
+- c. fournir des informations sur la quantité ou la part de microplastiques présente dans les préparations.
+
+<sup>3</sup> …[^167]
+
+<sup>4</sup> Les informations visées aux al. 1 à 3 doivent figurer sur l’emballage ou la notice des produits ou peuvent, en cas de mise sur le marché du produit pour un usage professionnel ou commercial, être transmises sous une autre forme appropriée.
 
 ### 1.5 Obligations d’informer l’autorité d’exécution
 
@@ -4637,7 +4649,7 @@ Annexe 2.12
 
 Toute personne qui remplit elle-même des générateurs d’aérosols de substances stables dans l’air ou qui importe ce type de générateurs d’aérosols doit communiquer sur demande à l’OFEV les quantités des différentes substances employées durant les trois années précédentes; les données doivent être ventilées entre importation, consommation dans le pays et exportation, ainsi que selon les usages prévus.
 
-**6****…**
+## 6 …
 
 ## 7 Dispositions transitoires
 
@@ -5683,7 +5695,7 @@ Après avoir consulté le secteur d’activité concerné et les autorités cant
 [^164]: RS 817.0
 [^165]: RS 916.307
 [^166]: RS 812.21
-[^167]: Al. 1, 2 et 4: entrent en vigueur le 1er déc. 2026 Al. 3: entre en vigueur le 17 oct. 2031 (RO 2025 747)
+[^167]: Entre en vigueur le 17 oct. 2031 (RO 2025 747)
 [^168]: Entre en vigueur le 1er janvier 2033 (RO 2025 747).
 [^169]: Voir la note relative à l’annexe 1.4, ch. 3.1, al. 2.
 [^170]: Voir la note relative à l’annexe 1.16, ch. 4.3, al. 1, let. a.
