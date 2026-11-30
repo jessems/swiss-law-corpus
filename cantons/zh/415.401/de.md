@@ -1,22 +1,22 @@
 ---
 jurisdiction: "ZH"
 number: "415.401"
-title: "Organisationsreglement der Theologischen Fakultät der Universität Zürich"
+title: "Organisationsreglement der Theologischen und Religionswissenschaftlichen Fakultät"
 lang: "de"
-version: "2021-07-01"
-source: "https://zh.odat.ch/cc/415.401-113.html"
+version: "2026-12-01"
+source: "https://zh.odat.ch/cc/415.401-135.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22462"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Organisationsreglement der Theologischen Fakultät der Universität Zürich (OrgR ThF)
+Organisationsreglement der Theologischen und Religionswissenschaftlichen Fakultät (OrgR TRF)[^1]
 
-(vom 5. März 2021)[^1]
+(vom 5. März 2021)[^2]
 
 Die Fakultätsversammlung,
 
-gestützt auf § 34 Abs. 3 Ziff. 3 des Universitätsgesetzes vom 15. März 1998 (UniG)[^2] und § 79 der Universitätsordnung der Universität Zürich vom 4. Dezember 1998 (UniO)[^3],
+gestützt auf § 34 Abs. 3 Ziff. 3 des Universitätsgesetzes vom 15. März 1998 (UniG)[^3] und § 79 der Universitätsordnung der Universität Zürich vom 4. Dezember 1998 (UniO)[^4],
 
 beschliesst:
 
@@ -26,24 +26,26 @@ beschliesst:
 
 ###### § 1 Seminare
 
-<sup>1</sup> Die Theologische Fakultät gliedert sich in das Theologische Seminar und das Religionswissenschaftliche Seminar.
+<sup>1</sup> Die Theologische und Religionswissenschaftliche Fakultät gliedert sich in das Theologische Seminar und das Religionswissenschaftliche Seminar.[^1]
 
 <sup>2</sup> Das Theologische Seminar und das Religionswissenschaftliche Seminar sind den Instituten gemäss § 23 Abs. 1 UniG gleichgestellte Organisationseinheiten.
 
 ## B. Fakultätsversammlung
 
-###### § 2 Zusammensetzung
+###### § 2[^1] Zusammensetzung
 
 <sup>1</sup> Die Fakultätsversammlung setzt sich zusammen aus der Gesamtheit der Professorenschaft gemäss § 8 a UniG.
 
 <sup>2</sup> Dazu kommt eine Anzahl von Delegierten jedes Standes, die 5% der Anzahl der Professorinnen und der Professoren entspricht, mindestens aber je zwei Delegierte umfasst.
 
-<sup>3</sup> Die Fakultätsversammlung wird bei wichtigen, die Religionswissenschaft betreffenden Angelegenheiten um drei stimmberechtigte Delegierte der Philosophischen Fakultät erweitert, insbesondere bei
+<sup>3</sup> Die Fakultätsversammlung wird bei wichtigen, die Religionswissenschaft betreffenden Angelegenheiten um bis zu drei stimmberechtigte Delegierte der Philosophischen Fakultät erweitert, insbesondere bei
 
 - a. der Behandlung von fakultätsübergreifenden Angelegenheiten und reglementarischen Änderungen in Bezug auf die religionswissenschaftlichen Studienprogramme,
-- b. religionswissenschaftlichen Promotionen und Habilitationen.
+- b. religionswissenschaftlichen Habilitationen.
 
 <sup>4</sup> Die Geschäftsleiterin oder der Geschäftsleiter des Dekanats nimmt mit beratender Stimme an den Sitzungen teil.
+
+<sup>5</sup> Die Fakultätsversammlung kann weitere Personen, die ihr nicht angehören, mit beratender Stimme an ihren Sitzungen teilnehmen lassen.
 
 ###### § 3 Aufgaben
 
@@ -136,7 +138,7 @@ beschliesst:
 - n. Entwicklung und Umsetzung der fakultären Strategie,
 - o. Anstellung der Geschäftsleiterin oder des Geschäftsleiters des Dekanats.
 
-<sup>6</sup> Die Dekanin oder der Dekan erfüllt die ihr oder ihm zugewiesenen Aufgaben gemäss UniG, UniO und Personalverordnung der Universität Zürich vom 29. September 2014 (PVO-UZH)[^4]. Sie oder er ist zuständig für alle Angelegenheiten, die keinem anderen Organ übertragen sind.
+<sup>6</sup> Die Dekanin oder der Dekan erfüllt die ihr oder ihm zugewiesenen Aufgaben gemäss UniG, UniO und Personalverordnung der Universität Zürich vom 29. September 2014 (PVO-UZH)[^5]. Sie oder er ist zuständig für alle Angelegenheiten, die keinem anderen Organ übertragen sind.
 
 ## D. Fakultätsvorstand
 
@@ -198,13 +200,13 @@ beschliesst:
 
 <sup>3</sup> Die Findungskommission ergänzt oder spezifiziert das Amtsprofil zuhanden der Fakultätsversammlung und schlägt ihr Kandidatinnen und Kandidaten zur Wahl vor.
 
-<sup>4</sup> Jedes stimmberechtigte Mitglied der Fakultät kann gegenüber der Findungskommission Kandidatinnen und Kandidaten vorschlagen.
+<sup>4</sup> Jedes stimmberechtigte Mitglied der Fakultätsversammlung kann gegenüber der Findungskommission Kandidatinnen und Kandidaten vorschlagen.[^1]
 
 <sup>5</sup> Bei einer Wiederwahl kann die Fakultät im Einvernehmen mit der Universitätsleitung auf die Einsetzung einer Findungskommission verzichten.
 
-###### § 13 Vorbereitung der Wahl der Prodekaninnen oder Prodekane
+###### § 13[^1] Vorbereitung der Wahl der Prodekaninnen oder Prodekane
 
-Stellt sich eine Prodekanin oder ein Prodekan für die Wiederwahl nicht mehr zur Verfügung, schlägt die Dekanin oder der Dekan der Fakultätsversammlung Kandidatinnen oder Kandidaten zur Wahl vor. Daneben ist jedes weitere Mitglied der Fakultätsversammlung berechtigt, Kandidatinnen und Kandidaten vorzuschlagen.
+Stellt sich eine Prodekanin oder ein Prodekan für die Wiederwahl nicht mehr zur Verfügung, schlägt die Dekanin oder der Dekan der Fakultätsversammlung Kandidatinnen oder Kandidaten zur Wahl vor. Daneben ist jedes weitere stimmberechtigte Mitglied der Fakultätsversammlung berechtigt, Kandidatinnen und Kandidaten vorzuschlagen.
 
 ###### § 14 Freistellung
 
@@ -226,17 +228,15 @@ Stellt sich eine Prodekanin oder ein Prodekan für die Wiederwahl nicht mehr zur
 
 <sup>4</sup> Zur Erfüllung zeitlich begrenzter Aufgaben können nichtständige Kommissionen eingesetzt werden.
 
-###### § 16 Berufungs- und Beförderungskommissionen
+###### § 16[^1] Berufungs- und Beförderungskommissionen
 
 <sup>1</sup> Die Berufungs- und Beförderungskommissionen sind nichtständige Kommissionen.
 
-<sup>2</sup> Sie setzen sich zusammen aus mindestens zwei Vertreterinnen und Vertretern der Professorenschaft aus dem Seminar der zu besetzenden Professur, mindestens einer weiteren Vertreterin oder einem weiteren Vertreter aus der Professorenschaft und mindestens zwei nicht der Universität Zürich angehörigen Professorinnen und Professoren aus dem jeweiligen Fachgebiet. Dazu kommt je eine Delegierte oder ein Dele- gierter des Standes der Studierenden, des Standes des wissenschaftlichen Nachwuchses und des Standes der fortgeschrittenen Forschenden und Lehrenden.
+<sup>2</sup> Sie setzen sich zusammen aus mindestens zwei Vertreterinnen und Vertretern der Professorenschaft aus dem Seminar der zu besetzenden Professur, mindestens einer weiteren Vertreterin oder einem weiteren Vertreter aus der Professorenschaft und mindestens zwei nicht der Universität Zürich angehörigen Professorinnen und Professoren aus dem jeweiligen Fachgebiet. Dazu kommt je eine Delegierte oder ein Delegierter jedes Standes.
 
-<sup>3</sup> In Berufungs- und Beförderungskommissionen für Professuren in Religionswissenschaft bestimmt der Fakultätsvorstand in der Regel drei Mitglieder der Philosophischen Fakultät.
+<sup>3</sup> In Berufungs- und Beförderungskommissionen für Professuren in Religionswissenschaft bestimmt der Fakultätsvorstand in der Regel bis zu drei Mitglieder der Philosophischen Fakultät.
 
 <sup>4</sup> Dem Kirchenrat der Evangelisch-reformierten Landeskirche des Kantons Zürich wird Gelegenheit gegeben, zu Berufungsanträgen Stellung zu nehmen.
-
-<sup>5</sup> Der Fakultätsvorstand kann vorschlagen, die Fakultätsversammlung unter Beizug mindestens zweier nicht der Universität Zürich angehöriger Expertinnen oder Experten als Berufungskommission einzusetzen.
 
 # 3. Abschnitt: Verfahrensvorschriften
 
@@ -244,7 +244,7 @@ Stellt sich eine Prodekanin oder ein Prodekan für die Wiederwahl nicht mehr zur
 
 ###### § 17 Ordentliche Sitzungen
 
-<sup>1</sup> Die Fakultätsversammlung tritt in der Regel viermal im Semester zusammen.
+<sup>1</sup> Die Fakultätsversammlung tritt in der Regel viermal im Semester auf Einladung der Dekanin oder des Dekans zusammen.[^1]
 
 <sup>2</sup> Der Fakultätsvorstand tritt nach Bedarf und auf Einladung der Dekanin oder des Dekans zusammen.
 
@@ -260,9 +260,9 @@ Einladungen und Traktandenliste für die Fakultätsversammlung sind spätestens 
 
 <sup>1</sup> Die schriftliche und elektronische Durchführung von Versammlungen und Sitzungen richtet sich nach der UniO.
 
-<sup>2</sup> Anwesenheitsquoren und Teilnahmepflichten gemäss diesem Reglement gelten sinngemäss.
+<sup>2</sup> ...[^6]
 
-<sup>3</sup> Die Stimmberechtigten werden bei der elektronischen Wahl oder Abstimmung vorgängig in geeigneter Weise über die Handhabung instruiert.
+<sup>3</sup> ...[^6]
 
 ###### § 21 Traktanden
 
@@ -290,7 +290,7 @@ Einladungen und Traktandenliste für die Fakultätsversammlung sind spätestens 
 
 <sup>3</sup> Die oder der Vorsitzende stimmt mit; bei Stimmengleichheit hat sie oder er den Stichentscheid.
 
-<sup>4</sup> Abstimmungen erfolgen durch Handerheben, wenn nicht ein Drittel der anwesenden Mitglieder, der Fakultätsvorstand oder die Dekanin bzw. der Dekan eine geheime Abstimmung wünscht.
+<sup>4</sup> Abstimmungen erfolgen offen, wenn nicht ein Drittel der anwesenden Mitglieder, der Fakultätsvorstand oder die Dekanin bzw. der Dekan eine geheime Abstimmung wünscht.[^1]
 
 <sup>5</sup> Abstimmungen über Berufungen, Promotionen, Habilitationen und Ehrenpromotionen sind geheim.
 
@@ -330,6 +330,8 @@ Die Teilnahme an den Sitzungen der Fakultätsversammlung und des Fakultätsvorst
 
 <sup>2</sup> Unter den gleichen Voraussetzungen darf sie oder er andere Personen ermächtigen, Informationen weiterzugeben.
 
+<sup>3</sup> Die Delegierten der Stände haben das Recht, die Angehörigen ihres jeweiligen Standes mündlich oder schriftlich über die in den Seminargremien zu beratenden Traktanden sowie über die gefällten und protokollierten Beschlüsse zu orientieren, und sind diesbezüglich von der Geheimhaltungspflicht befreit. Dabei dürfen sie die Stimmenverhältnisse, die wesentlichen Anträge und die während der Sitzung vertretenen hauptsächlichen Ansichten mitteilen. Personen dürfen aus der Kommunikation nicht identifizierbar sein.[^7]
+
 ###### § 29 Archivierung
 
 Das Dekanat bewahrt die Sitzungsakten der Fakultätsgremien, die Dossiers über Dozierende und Studierende sowie wichtige Korrespondenz während zehn Jahren auf. Anschliessend übergibt es die Akten dem Universitätsarchiv.
@@ -338,14 +340,17 @@ Das Dekanat bewahrt die Sitzungsakten der Fakultätsgremien, die Dossiers über 
 
 ###### § 30 Inkrafttreten
 
-Dieses Reglement tritt nach Genehmigung[^5] durch die Erweiterte Universitätsleitung am 1. Juli 2021 in Kraft.
+Dieses Reglement tritt nach Genehmigung[^8] durch die Erweiterte Universitätsleitung am 1. Juli 2021 in Kraft.
 
 ###### § 31 Aufhebung bisherigen Rechts
 
 Das Organisationsreglement der Theologischen Fakultät der Universität Zürich vom 11. Mai 2007 wird auf den 1. Juli 2021 aufgehoben.
 
-[^1]: OS 76, 206; Begründung siehe ABl 2021-05-21.
-[^2]: LS 415.11.
-[^3]: LS 415.111.
-[^4]: LS 415.21.
-[^5]: Von der Erweiterten Universitätsleitung genehmigt am 11. Mai 2021.
+[^1]: Fassung gemäss B vom 22. Mai 2026 (OS 81, 482; ABl 2026-09-04). In Kraft seit 1. Dezember 2026.
+[^2]: OS 76, 206; Begründung siehe ABl 2021-05-21.
+[^3]: LS 415.11.
+[^4]: LS 415.111.
+[^5]: LS 415.21.
+[^6]: Aufgehoben durch B vom 22. Mai 2026 (OS 81, 482; ABl 2026-09-04). In Kraft seit 1. Dezember 2026.
+[^7]: Eingefügt durch B vom 22. Mai 2026 (OS 81, 482; ABl 2026-09-04). In Kraft seit 1. Dezember 2026.
+[^8]: Von der Erweiterten Universitätsleitung genehmigt am 11. Mai 2021.
