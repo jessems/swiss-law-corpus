@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Legge federale del 7 ottobre 1983 sulla protezione dell'ambiente (Legge sulla protezione dell'ambiente, LPAmb)"
 short: "LPAmb"
 lang: "it"
-version: "2026-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20260801/it/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20260801-it-xml-4.xml"
+version: "2026-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20261201/it/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20261201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sulla protezione dell’ambiente
 
 (Legge sulla protezione dell’ambiente, LPAmb[^1])
 
-del 7 ottobre 1983 (Stato 1° agosto 2026)
+del 7 ottobre 1983 (Stato 1° dicembre 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -590,7 +590,7 @@ Se non riescono a trovare un accordo, i Cantoni propongono soluzioni alla Confed
 
 <sup>3</sup> Il detentore deve consegnare i rifiuti nell’ambito delle azioni di raccolta previste dai Cantoni oppure nei posti di raccolta stabiliti dai Cantoni.
 
-<sup>4–6</sup> …[^54]
+<sup>4 a<sup>6</sup></sup> …[^54]
 
 <sup>7</sup> È vietato gettare o abbandonare rifiuti, anche in piccole quantità, come imballaggi o mozziconi di sigaretta, al di fuori dei posti di raccolta. I Cantoni possono prevedere eccezioni per le manifestazioni soggette ad autorizzazione.[^55]
 
@@ -1626,9 +1626,13 @@ Le prescrizioni concernenti l’ambiente, emanate in virtù di altre leggi feder
 
 In deroga all’articolo 36 della legge del 5 ottobre 1990[^218] sui sussidi, le domande di indennità per le spese risultanti dai provvedimenti secondo l’articolo 32*e*<sup>bis</sup> capoversi 3, 4 lettera a, 5 e 12 sono esaminate secondo il diritto vigente al momento della presentazione della domanda se i provvedimenti sono stati avviati o si sono già conclusi prima dell’entrata in vigore della presente modifica. Le domande devono essere presentate all’Ufficio federale al più tardi due anni dopo l’entrata in vigore della presente modifica.
 
+###### Art. 65b[^219] Disposizione transitoria del 19 giugno 2026
+
+In deroga all’articolo 36 della legge del 5 ottobre 1990[^220] sui sussidi, le domande di indennità per le spese risultanti dai provvedimenti secondo l’articolo 32*e*<sup>bis</sup> capoversi 10 e 11 sono esaminate secondo il diritto vigente al momento della presentazione della domanda se i provvedimenti sono stati avviati o si sono già conclusi prima dell’entrata in vigore della modifica del 27 settembre 2024[^221]. Le domande devono essere presentate all’Ufficio federale al più tardi due anni dopo l’entrata in vigore della presente modifica.
+
 ###### Art. 66 Modificazione di leggi federali
 
-…[^219]
+…[^222]
 
 ###### Art. 67 Referendum e entrata in vigore
 
@@ -1636,7 +1640,7 @@ In deroga all’articolo 36 della legge del 5 ottobre 1990[^218] sui sussidi, le
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1985[^220]
+Data dell’entrata in vigore: 1° gennaio 1985[^223]
 
 [^1]: Nuova abbreviazione giusta l’art. 1 lett. e dell’O del 10 gen. 1996 che rettifica alcune abbreviazioni di titoli di atti normativi, in vigore dal 1° feb. 1996 (RU 1996 208).
 [^2]: RS 101
@@ -1856,5 +1860,8 @@ Data dell’entrata in vigore: 1° gennaio 1985[^220]
 [^216]: Nuovo testo giusta l’all. n. 4 della LF del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 [^217]: Introdotto dalla cifra I della LF del 26 set. 2014 (RU 2015 865; FF 2014 3151 3163). Nuovo testo giusta la cifra I della LF del 27 set. 2024, in vigore dal 1° apr. 2025 (RU 2025 178; FF 2023 239).
 [^218]: RS 616.1
-[^219]: Le mod. possono essere consultate alla RU 1984 1122.
-[^220]: DCF del 12 set. 1984.
+[^219]: Introdotto dalla cifra I della LF del 19 giu. 2016, in vigore dal 1° dic. 2026 (RU 2026 688; FF 2025 3443, 3534).
+[^220]: RS 616.1
+[^221]: RU 2025 178
+[^222]: Le mod. possono essere consultate alla RU 1984 1122.
+[^223]: DCF del 12 set. 1984.

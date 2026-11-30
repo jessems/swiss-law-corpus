@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)"
 short: "USG"
 lang: "de"
-version: "2026-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20260801/de/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20260801-de-xml-4.xml"
+version: "2026-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20261201/de/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20261201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über den Umweltschutz
 
 (Umweltschutzgesetz, USG)
 
-vom 7. Oktober 1983 (Stand am 1. August 2026)
+vom 7. Oktober 1983 (Stand am 1. Dezember 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1626,9 +1626,13 @@ Wenn aufgrund anderer Bundesgesetze erlassene Umweltvorschriften diesem Gesetz w
 
 Gesuche um Abgeltungen an die Kosten von Massnahmen nach Artikel 32*e*<sup>bis</sup> Absätze 3, 4 Buchstabe a, 5 und 12 werden in Abweichung von Artikel 36 des Subventionsgesetzes vom 5. Oktober 1990[^211] nach dem im Zeitpunkt der Gesuchseinreichung geltenden Recht beurteilt, wenn mit den Massnahmen vor Inkrafttreten der Änderung vom 27. September 2024 begonnen wurde oder diese bereits abgeschlossen sind. Sie sind spätestens bis zwei Jahre nach Inkrafttreten dieser Änderung beim Bundesamt einzureichen.
 
+###### Art. 65b[^212] Übergangsbestimmung vom 19. Juni 2026
+
+Gesuche um Abgeltungen an die Kosten von Massnahmen nach Artikel 32*e*<sup>bis</sup> Absätze 10 und 11 werden in Abweichung von Artikel 36 des Subventionsgesetzes vom 5. Oktober 1990[^213] nach dem im Zeitpunkt der Gesuchseinreichung geltenden Recht beurteilt, wenn mit den Massnahmen vor Inkrafttreten der Änderung vom 27. September 2024[^214] begonnen wurde oder diese bereits abgeschlossen sind. Sie sind spätestens bis zwei Jahre nach Inkrafttreten dieser Bestimmung beim Bundesamt einzureichen.
+
 ###### Art. 66 Änderung von Bundesgesetzen
 
-…[^212]
+…[^215]
 
 ###### Art. 67 Referendum und Inkrafttreten
 
@@ -1636,7 +1640,7 @@ Gesuche um Abgeltungen an die Kosten von Massnahmen nach Artikel 32*e*<sup>bis</
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1985[^213]
+Datum des Inkrafttretens: 1. Januar 1985[^216]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
@@ -1849,5 +1853,8 @@ Datum des Inkrafttretens: 1. Januar 1985[^213]
 [^209]: Fassung gemäss Anhang Ziff. 4 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^210]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2014 (AS 2015 865; BBl 2014 3673, 3685). Fassung gemäss Ziff. I des BG vom 27. Sept. 2024, in Kraft seit 1. April 2025 (AS 2025 178; BBl 2023 239).
 [^211]: SR 616.1
-[^212]: Die Änderungen können unter AS 1984 1122 konsultiert werden.
-[^213]: BRB vom 12. Sept. 1984
+[^212]: Eingefügt durch Ziff. I des BG vom 19. Juni 2026, in Kraft seit 1. Dez. 2026 (AS 2026688; BBl 2025 3443, 3534).
+[^213]: SR 616.1
+[^214]: AS 2025 178
+[^215]: Die Änderungen können unter AS 1984 1122 konsultiert werden.
+[^216]: BRB vom 12. Sept. 1984
