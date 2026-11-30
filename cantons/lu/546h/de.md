@@ -1,19 +1,19 @@
 ---
 jurisdiction: "LU"
 number: "546h"
-title: "Reglement über den Zertifikatslehrgang CAS «Rehabilitationsmanagement» der Universität Luzern in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum, der Schweizerischen Unfallversicherungsanstalt und dem Luzerner Kantonsspital"
+title: "Reglement zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Patientenzentriertem Rehabilitationsmanagement» der Universität Luzern in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum, der Schweizerischen Unfallversicherungsanstalt und dem Luzerner Kantonsspital"
 lang: "de"
-version: "2025-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/546h/versions/4385/show_as_json"
+version: "2026-12-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/546h/versions/4953/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34346"
 format: "lexwork"
 ---
 
 546h
 
-Reglement<br>über den Zertifikatslehrgang CAS «Rehabilitationsmanagement» der Universität Luzern in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum, der Schweizerischen Unfallversicherungsanstalt und dem Luzerner Kantonsspital \*
+Reglement<br>zum Weiterbildungsangebot «Certificate of Advanced Studies (CAS) in Patientenzentriertem Rehabilitationsmanagement» der Universität Luzern in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum, der Schweizerischen Unfallversicherungsanstalt und dem Luzerner Kantonsspital \*
 
-vom 23.06.2023 (Stand 01.02.2025)
+vom 23.06.2023 (Stand 01.12.2026)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -27,15 +27,17 @@ beschliesst:
 
 ###### § 1 Zweck und Lernziele
 
-<sup>1</sup> Das universitäre Weiterbildungsangebot CAS «Rehabilitationsmanagement» ist ein Zertifikatslehrgang der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern (Fakultät) in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum (SPZ), der Schweizerischen Unfallversicherungsanstalt (Suva) und dem Luzerner Kantonsspital (LUKS). \*
+<sup>1</sup> Das universitäre Weiterbildungsangebot «CAS in Patientenzentriertem Rehabilitationsmanagement» (Zertifikatslehrgang) ist ein Zertifikatslehrgang der Fakultät für Gesundheitswissenschaften und Medizin der Universität Luzern (Fakultät) in Zusammenarbeit mit dem Schweizer Paraplegiker Zentrum (SPZ), der Schweizerischen Unfallversicherungsanstalt (Suva) und dem Luzerner Kantonsspital (LUKS). \*
 
-<sup>2</sup> Ziel des Zertifikatslehrgangs ist es, die Teilnehmenden zu befähigen, eine aktive und führende Rolle als Spezialistin oder Spezialist für Rehabilitationsmanagement entlang des Patientenpfades in einem interprofessionellen Rehabilitationssetting zu übernehmen sowie Partnerschaften und ein Netzwerk im Schweizer Gesundheits- und Rehabilitationssektor aufzubauen. \*
+<sup>2</sup> Ziel des Zertifikatslehrgangs ist es, die Teilnehmenden zu befähigen, eine aktive und führende Rolle als Spezialistin oder Spezialist für Rehabilitationsmanagement in einem interprofessionellen Rehabilitationssetting zu übernehmen sowie Partnerschaften und ein Netzwerk im Schweizer Gesundheits- und Rehabilitationssektor aufzubauen. \*
 
-<sup>3</sup> Der erfolgreiche Abschluss befähigt Absolvierende, eine aktive und führende Rolle als Spezialistin oder Spezialist im Management in der Rehabilitation und in der klinischen Rehabilitation in einem interprofessionellen Rehabilitationssetting verantwortungsvoll einzunehmen.
+<sup>3</sup> Der erfolgreiche Abschluss befähigt Absolvierende, eine aktive und führende Rolle als Spezialistin oder Spezialist für Rehabilitationsmanagement entlang des Patientenpfades in einem interprofessionellen Rehabilitationssetting verantwortungsvoll einzunehmen. \*
 
 ###### § 2 Gegenstand
 
 <sup>1</sup> Dieses Reglement regelt die Zulassung zum Zertifikatslehrgang, die Organisation und die Voraussetzungen zur Titelverleihung.
+
+<sup>1<sup>bis</sup></sup> Es ist möglich, bestimmte im Rahmen des Zertifikatslehrgangs angebotene Module einzeln in Form von Microcredentials zu absolvieren. Ein Microcredential besteht aus Studienleistungen im Umfang von mindestens 1 ECTS-Punkt. Die Bestimmungen dieses Reglements sind sinngemäss anwendbar. \*
 
 <sup>2</sup> Einzelheiten können in der Wegleitung zum Zertifikatslehrgang geregelt werden.
 
@@ -55,7 +57,7 @@ beschliesst:
 
 <sup>3</sup> Die Studienleitung hat insbesondere folgende Aufgaben:
 
-- a. Ausrichtung, Weiterentwicklung und wissenschaftliche Qualitätssicherung des Zertifikatlehrgangs,
+- a. \* Ausrichtung, Weiterentwicklung und wissenschaftliche Qualitätssicherung des Zertifikatlehrgangs und der dazugehörigen Module als Microcredentials,
 - b. Entscheid über den Zertifikatslehrgang und über die Anrechnung und Zuordnung von ECTS-Punkten,
 - c. Zulassung von Teilnehmenden,
 - d. \* Genehmigung des Budgets, der Honorare für die Dozierenden, der Jahresrechnung, des Jahresberichts zuhanden des SPZ, der Suva, des LUKS und der Fakultät sowie Bewilligung von Ausgaben ausserhalb des Budgets,
@@ -78,9 +80,9 @@ beschliesst:
 - b. Leitung der Studienadministration und gegebenenfalls Instruktion und Führung der Assistenz,
 - c. Marketing und Werbung,
 - d. Antrag an die Studienleitung zur Zulassung von Teilnehmenden,
-- e. Beratung der Teilnehmenden für die Anmeldung zu diesem Zertifikatslehrgang,
+- e. \* Beratung der Teilnehmenden für die Anmeldung zu diesem Zertifikatslehrgang oder zu den einzelnen Modulen,
 - f. Ausarbeitung von Vorschlägen für Massnahmen der betrieblichen Qualitätssicherung zuhanden der Studienleitung,
-- g. Evaluation des Lehrgangs sowie der Lehrleistung der Dozierenden,
+- g. \* Evaluation des Lehrgangs, der einzelnen Module sowie der Lehrleistung der Dozierenden,
 - h. Koordination der Leistungsnachweise in Absprache mit der Modulleitung,
 - i. Erstellung des Budgets und der Rechnungsabschlüsse sowie des Jahresberichts zuhanden der Studienleitung.
 
@@ -88,21 +90,21 @@ beschliesst:
 
 ###### § 6 Lehrkörper
 
-<sup>1</sup> Der Lehrkörper besteht sowohl aus Dozierenden der Universität Luzern, des SPZ, der Suva und des LUKS als auch aus beigezogenen Referentinnen und Referenten anderer Universitäten und weiteren Fachpersonen aus dem Bereich Rehabilitation und affinen Bereichen. Die Studienleitung ist für die Auswahl des Lehrkörpers verantwortlich, die nach fachlichen und didaktischen Kriterien erfolgt. \*
+<sup>1</sup> Der Lehrkörper besteht sowohl aus Dozierenden der Universität Luzern, des SPZ, der Suva und des LUKS als auch aus beigezogenen Dozierenden anderer Universitäten und weiteren Fachpersonen aus dem Bereich Rehabilitation und affinen Bereichen. Die Studienleitung ist für die Auswahl des Lehrkörpers verantwortlich, die nach fachlichen und didaktischen Kriterien erfolgt. \*
 
 <sup>2</sup> Für die Dozierenden der Universität Luzern besteht keine Verpflichtung und kein Anspruch zur Mitwirkung am Zertifikatslehrgang.
 
 ###### § 7 Zulassung
 
-<sup>1</sup> Zum Zertifikatslehrgang kann zugelassen werden, wer einen Abschluss an einer anerkannten Universität oder Fachhochschule erworben hat und mindestens drei Jahre qualifizierte Berufserfahrung im Bereich Rehabilitation oder in einem affinen Bereich nachweisen kann.
+<sup>1</sup> Zum Zertifikatslehrgang und zu den Microcredentials (§ 2 Abs. 1<sup>bis</sup>) kann zugelassen werden, wer einen Abschluss an einer anerkannten Universität oder Fachhochschule erworben hat und mindestens drei Jahre qualifizierte Berufserfahrung im Bereich Rehabilitation oder in einem affinen Bereich nachweisen kann. \*
 
 <sup>2</sup> Die Studienleitung kann darüber hinaus Personen «sur dossier» zulassen, wenn sie über einen vergleichbaren Bildungs- und Erfahrungshintergrund verfügen und diesen nachweisen können. Personen, die sich «sur dossier» anmelden, sollen mit den Anmeldungsunterlagen einen Motivationsbrief sowie eine Referenz einreichen.
 
 <sup>3</sup> Die Studienleitung entscheidet über die Zulassung auf Antrag der Programmleitung. Es besteht kein Anspruch auf Zulassung.
 
-<sup>4</sup> Einzelne Module oder Teile des ganzen Zertifikatslehrgangs können für weitere interessierte Fachpersonen geöffnet werden. Der Besuch einzelner Module führt nicht zu einem Abschluss. Es werden die für das jeweilige Modul entsprechenden ECTS-Punkte vergeben.
+<sup>4</sup> Die Pflichtmodule des Zertifikatslehrgangs sind für weitere interessierte Fachpersonen in Form von Microcredentials offen (§ 2 Abs. 1<sup>bis</sup>). Der Besuch einzelner Module führt nicht zu einem Abschluss. Es werden die für das jeweilige Modul entsprechenden ECTS-Punkte vergeben. \*
 
-<sup>5</sup> Pro Zertifikatslehrgang werden in der Regel 15 bis 25 Teilnehmende zugelassen. Bei weniger als 12 zugelassenen Teilnehmenden entscheidet die Studienleitung über die Durchführung des Zertifikatslehrgangs.
+<sup>5</sup> Pro Zertifikatslehrgang und Modul werden in der Regel 15 bis 25 Teilnehmende zugelassen. Bei weniger als 12 zugelassenen Teilnehmenden entscheidet die Studienleitung über die Durchführung des Zertifikatslehrgangs beziehungsweise des Moduls. \*
 
 ###### § 8 Anrechnung von Vorleistungen
 
@@ -114,11 +116,11 @@ beschliesst:
 
 ###### § 9 Rückzug der Anmeldung und Abbruch des Zertifikatslehrgangs
 
-<sup>1</sup> Der Rückzug der Anmeldung zum Zertifikatslehrgang und dessen vorzeitige Beendigung sind der Programmleitung schriftlich mitzuteilen.
+<sup>1</sup> Der Rückzug der Anmeldung zum Zertifikatslehrgang oder zu einem Modul und dessen vorzeitige Beendigung sind der Programmleitung schriftlich mitzuteilen. \*
 
-<sup>2</sup> Wird die Anmeldung zum Zertifikatslehrgang nach Erhalt der Aufnahmebestätigung zurückgezogen, ist eine Aufwandentschädigung zu entrichten.
+<sup>2</sup> Wird die Anmeldung zum Zertifikatslehrgang oder zu einem Modul nach Erhalt der Aufnahmebestätigung zurückgezogen, ist eine Aufwandentschädigung zu entrichten. \*
 
-<sup>3</sup> Wer den Zertifikatslehrgang vorzeitig abbricht oder die Anmeldung innerhalb der zwei Monate vor Beginn des Zertifikatslehrgangs zurückzieht, hat die gesamten Kosten beziehungsweise die Kosten eines Semesters des Zertifikatslehrgangs zu bezahlen. Vorbehalten bleibt ein teilweiser Erlass bei Vorliegen triftiger Gründe.
+<sup>3</sup> Wer den Zertifikatslehrgang oder ein Modul im Rahmen von Microcredentials vorzeitig abbricht oder die Anmeldung innerhalb der zwei Monate vor Beginn des Zertifikatslehrgangs zurückzieht, hat die gesamten Kosten des Zertifikatslehrgangs oder des jeweiligen Moduls zu bezahlen. Vorbehalten bleibt ein teilweiser Erlass bei Vorliegen triftiger Gründe. \*
 
 # 3 Zertifikatslehrgang
 
@@ -128,23 +130,33 @@ beschliesst:
 
 <sup>2</sup> Der Zertifikatslehrgang umfasst 12 ECTS-Punkte.
 
-<sup>3</sup> Der Zertifikatslehrgang besteht aus Präsenzstunden vor Ort oder online sowie Vor- und Nachbereitungszeit.
+<sup>2<sup>bis</sup></sup> Der Zertifikatslehrgang setzt sich aus Pflicht- und Wahlmodulen zusammen. Die Teilnehmenden haben alle für den Zertifikatslehrgang vorgesehenen Pflichtmodule sowie die vorgegebene Anzahl Wahlmodule aus der dafür vorgesehenen Auswahl zu absolvieren. Einschliesslich der Zertifikatsarbeit sind Leistungen im Umfang von insgesamt 12 ECTS-Punkten nachzuweisen. \*
 
-<sup>4</sup> Zusätzlich zur Absolvierung der Module muss eine schriftliche Arbeit (Zertifikatsarbeit) verfasst werden.
+<sup>3</sup> Die zum Zertifikatslehrgang gehörenden Module umfassen Präsenzunterricht vor Ort oder online, die erforderliche Vor- und Nachbereitungszeit sowie einen Leistungsnachweis. \*
+
+<sup>4</sup> Zusätzlich zur Absolvierung der Module muss eine schriftliche Arbeit (Zertifikatsarbeit) verfasst werden. Die Anforderungen an die Zertifikatsarbeit sind in der Wegleitung zum Zertifikatslehrgang umschrieben. \*
 
 ###### § 11 Leistungsnachweise und ECTS-Punkte
 
-<sup>1</sup> Kreditpunkte werden nur nach bestandenen Leistungsnachweisen vergeben.
+<sup>1</sup> Die Vergabe von ECTS-Punkten setzt das Bestehen der entsprechenden Leistungsnachweise sowie eine Teilnahme an mindestens 80 Prozent der Präsenzstunden voraus. \*
 
-<sup>2</sup> Die jeweilige Form des Leistungsnachweises wird von der Studienleitung in Absprache mit den zuständigen Dozierenden festgelegt. Jeder Lern- und Bewertungseinheit wird im Voraus eine Anzahl ECTS-Punkte zugeordnet.
+<sup>2</sup> Die jeweilige Form des Leistungsnachweises wird von der Studienleitung in Absprache mit den zuständigen Dozierenden festgelegt. Jedem Modul und der Zertifikatsarbeit wird im Voraus eine Anzahl ECTS-Punkte zugeordnet. \*
 
-<sup>3</sup> Die Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewertet. Ein Modul gilt dann als bestanden, wenn der dazugehörige Leistungsnachweis mit Erfolg erbracht worden ist.
+<sup>3</sup> Die Leistungsnachweise der Module werden mit «bestanden» oder «nicht bestanden» bewertet. Ein Modul gilt dann als bestanden, wenn der dazugehörige Leistungsnachweis mit Erfolg erbracht worden ist. \*
 
-<sup>4</sup> Ein ungenügender Leistungsnachweis kann einmal wiederholt werden.
+<sup>3<sup>bis</sup></sup> Die Teilnehmenden werden durch die Programm- oder Modulleitung über die Bewertung ihrer Leistungsnachweise und Zertifikatsarbeit schriftlich informiert. \*
+
+<sup>4</sup> Ein ungenügender Leistungsnachweis im Rahmen eines Moduls kann einmal wiederholt werden. \*
 
 <sup>5</sup> Teilnehmende, deren Leistungsnachweise als ungenügend bewertet werden, können Einsicht in die Bewertungsunterlagen und eine Besprechung verlangen.
 
-<sup>6</sup> Für den erfolgreichen Abschluss ist eine Zertifikatsarbeit zu verfassen. Die Anforderungen an die Zertifikatsarbeit sind in der Wegleitung zum Zertifikatslehrgang beschrieben.
+<sup>6</sup> Die Zertifikatsarbeit wird mit Noten von 6 bis 1 in ganzen oder halben Noten bewertet. Eine Note unter 4 ist eine ungenügende Note. \*
+
+<sup>7</sup> Eine nicht bestandene Zertifikatsarbeit kann innerhalb von sechs Monaten überarbeitet und erneut eingereicht werden. Wird die überarbeitete Fassung erneut nicht bestanden, gilt die Zertifikatsarbeit endgültig als nicht bestanden. \*
+
+###### § 11a \* Regelstudienzeit und Studienzeitbeschränkung
+
+<sup>1</sup> Die Regelstudienzeit des Zertifikatslehrgangs beträgt zwei Jahre. Die maximale Studienzeit beträgt fünf Jahre. Die Studienleitung kann in begründeten Fällen auf schriftliches Gesuch hin Ausnahmen bewilligen. Wer ohne Bewilligung die maximale Studienzeit überschreitet, wird vom Zertifikatslehrgang ausgeschlossen.
 
 ###### § 12 Qualitätssicherung und Reporting
 
@@ -162,9 +174,11 @@ beschliesst:
 
 ###### § 13 Certificate of Advanced Studies (CAS)
 
-<sup>1</sup> Für den Erwerb eines «Certificate of Advanced Studies in Rehabilitationsmanagement der Universität Luzern» muss der erfolgreiche Abschluss des entsprechenden Zertifikatlehrgangs im Umfang von 12 ECTS-Punkten nachgewiesen werden. \*
+<sup>1</sup> Für den Erwerb eines «Certificate of Advanced Studies in Patientenzentriertem Rehabilitationsmanagement der Universität Luzern» muss der erfolgreiche Abschluss des entsprechenden Zertifikatlehrgangs im Umfang von 12 ECTS-Punkten (§ 10) nachgewiesen werden. \*
 
 <sup>2</sup> Ein Diploma Supplement wird mit dem Abschluss ausgestellt; es gibt Aufschluss über Inhalt und Umfang des Studiengangs sowie über die Thematik der schriftlichen Arbeit.
+
+<sup>3</sup> Der erfolgreiche Abschluss eines oder mehrerer Module in Form von Microcredentials wird mit einer Teilnahmebestätigung bescheinigt. Die Teilnahmebestätigung enthält Angaben zu den thematischen Schwerpunkten des jeweiligen Moduls sowie zur Anzahl der vergebenen ECTS-Punkte. \*
 
 ###### § 14 Abschlussurkunde
 
@@ -178,13 +192,13 @@ beschliesst:
 
 <sup>1</sup> Die einzelnen Module sind kostendeckend durchzuführen.
 
-<sup>2</sup> Die Studiengebühren werden von der Studienleitung im Rahmen der finanziellen Vorgaben der Schulgeldverordnung vom 3. März 2015[^3] festgelegt.
+<sup>2</sup> Die Studiengebühren werden von der Studienleitung im Rahmen der finanziellen Vorgaben der Schulgeldverordnung vom 3. März 2015[^3] festgelegt. Sie sind vor Beginn des Zertifikatslehrgangs zu bezahlen. \*
 
-<sup>3</sup> Die Studiengebühren können durch die Studienleitung auf Antrag teilweise erlassen werden. Es besteht kein Anspruch auf Reduktion der Studiengebühren bei einem freiwilligen Verzicht der Teilnehmenden auf Leistungen des Studiengangs.
+<sup>3</sup> Es besteht kein Anspruch auf Reduktion der Studiengebühren bei einem freiwilligen Verzicht der Teilnehmenden auf Leistungen des Studiengangs. Im Falle des Nichtbestehens eines vorgeschriebenen Leistungsnachweises oder der Zertifikatsarbeit des Studiengangs und im Falle eines Studienabbruchs oder eines Ausschlusses vom Studiengang besteht kein Anspruch auf Rückerstattung der Studiengebühren. \*
 
 <sup>4</sup> Die Höhe der Honorare der Dozierenden wird im Rahmen der durch den Universitätsrat verabschiedeten Richtlinie für Honorare im Bereich der Weiterbildung und bei wissenschaftlichen Tagungen an der Universität Luzern[^4] von der Studienleitung festgelegt.
 
-<sup>5</sup> Die beanspruchten Querschnittsleistungen der Universität Luzern im Sinne von § 22 Absatz 4 des Rahmenreglements für die Weiterbildung an der Universität Luzern[^5] werden durch eine Strukturkostenpauschale von 6 Prozent auf den eingenommenen Studiengebühren abgegolten, jene des SPZ, der Suva und des LUKS gemäss den entsprechenden Vereinbarungen. \*
+<sup>5</sup> Die beanspruchten Querschnittsleistungen der Universität Luzern im Sinne von § 22 Absatz 4 des Rahmenreglements für die Weiterbildung an der Universität Luzern[^5] werden durch eine Strukturkostenpauschale von 6 Prozent auf den eingenommenen Studiengebühren abgegolten. \*
 
 ###### § 16 Ertragsüberschuss und Defizit
 
@@ -192,7 +206,7 @@ beschliesst:
 
 - a. \* als Abdeckung der Fixkosten bei rückläufigem und damit nicht mehr kostendeckendem Geschäftsgang,
 - b. \* zur Reinvestition in das bestehende und die Erweiterung des künftigen Weiterbildungsangebotes,
-- c. \* für Forschungsprojekte im Bereich Palliative Care im Zusammenhang mit dem Zertifikatslehrgang «CAS Palliative Care»[^6], z.B. auch in Kombination mit einer Masterarbeit.
+- c. \* für Forschungsprojekte im Bereich Palliative Care im Zusammenhang mit dem Zertifikatslehrgang «CAS Palliative Care»[^6], z. B. auch in Kombination mit einer Masterarbeit und/oder Research Internship.
 
 <sup>2</sup> Der restliche Ertragsüberschuss wird in der Rechnung der Fakultät ausgewiesen.
 
@@ -214,21 +228,53 @@ G 2023-070
 |---|---|---|---|---|
 | Erlass | 23.06.2023 | 01.08.2023 | Erstfassung | G 2023-070 |
 | Erlasstitel | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| Erlasstitel | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
 | Ingress | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
 | § 1 Abs. 1 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 1 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
 | § 1 Abs. 2 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 1 Abs. 2 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 1 Abs. 3 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 2 Abs. 1<sup>bis</sup> | 22.10.2026 | 01.12.2026 | eingefügt | 2026-068 |
 | § 2 Abs. 3 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
 | § 4 Abs. 1 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 4 Abs. 3, a. | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
 | § 4 Abs. 3, d. | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
 | § 4 Abs. 5 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 5 Abs. 2, e. | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 5 Abs. 2, g. | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
 | § 6 Abs. 1 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 6 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 7 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 7 Abs. 4 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 7 Abs. 5 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 9 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 9 Abs. 2 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 9 Abs. 3 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 10 Abs. 2<sup>bis</sup> | 22.10.2026 | 01.12.2026 | eingefügt | 2026-068 |
+| § 10 Abs. 3 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 10 Abs. 4 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 11 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 11 Abs. 2 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 11 Abs. 3 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 11 Abs. 3<sup>bis</sup> | 22.10.2026 | 01.12.2026 | eingefügt | 2026-068 |
+| § 11 Abs. 4 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 11 Abs. 6 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 11 Abs. 7 | 22.10.2026 | 01.12.2026 | eingefügt | 2026-068 |
+| § 11a | 22.10.2026 | 01.12.2026 | eingefügt | 2026-068 |
 | § 13 Abs. 1 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 13 Abs. 1 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 13 Abs. 3 | 22.10.2026 | 01.12.2026 | eingefügt | 2026-068 |
 | § 14 Abs. 1 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 15 Abs. 2 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
+| § 15 Abs. 3 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
 | § 15 Abs. 5 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 15 Abs. 5 | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
 | § 16 Abs. 1 | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
 | § 16 Abs. 1, a. | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
 | § 16 Abs. 1, b. | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
 | § 16 Abs. 1, c. | 18.12.2024 | 01.02.2025 | geändert | G 2025-008 |
+| § 16 Abs. 1, c. | 22.10.2026 | 01.12.2026 | geändert | 2026-068 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -251,6 +297,38 @@ G 2023-070
 | 18.12.2024 | 01.02.2025 | § 16 Abs. 1, a. | geändert | G 2025-008 |
 | 18.12.2024 | 01.02.2025 | § 16 Abs. 1, b. | geändert | G 2025-008 |
 | 18.12.2024 | 01.02.2025 | § 16 Abs. 1, c. | geändert | G 2025-008 |
+| 22.10.2026 | 01.12.2026 | Erlasstitel | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 1 Abs. 1 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 1 Abs. 2 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 1 Abs. 3 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 2 Abs. 1<sup>bis</sup> | eingefügt | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 4 Abs. 3, a. | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 5 Abs. 2, e. | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 5 Abs. 2, g. | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 6 Abs. 1 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 7 Abs. 1 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 7 Abs. 4 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 7 Abs. 5 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 9 Abs. 1 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 9 Abs. 2 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 9 Abs. 3 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 10 Abs. 2<sup>bis</sup> | eingefügt | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 10 Abs. 3 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 10 Abs. 4 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 11 Abs. 1 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 11 Abs. 2 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 11 Abs. 3 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 11 Abs. 3<sup>bis</sup> | eingefügt | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 11 Abs. 4 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 11 Abs. 6 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 11 Abs. 7 | eingefügt | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 11a | eingefügt | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 13 Abs. 1 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 13 Abs. 3 | eingefügt | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 15 Abs. 2 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 15 Abs. 3 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 15 Abs. 5 | geändert | 2026-068 |
+| 22.10.2026 | 01.12.2026 | § 16 Abs. 1, c. | geändert | 2026-068 |
 
 [^1]: SRL Nr. 539c
 [^2]: SRL Nr. 539i
