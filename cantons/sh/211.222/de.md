@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "211.222"
 title: "Verordnung über die Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder"
 lang: "de"
-version: "2017-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/211.222/versions/1745/show_as_json"
+version: "2026-12-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/211.222/versions/2138/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14578"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen f�
 
 (Alimentenbevorschussungsverordnung)
 
-Vom 14.12.2010 (Stand 01.01.2017)
+Vom 14.12.2010 (Stand 01.12.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -114,7 +114,7 @@ beschliesst:
   -  Fr. 22'490.00 Reinvermögen
   -  Von dem Fr. 22'490.00 übersteigenden Reinvermögen wird 1/15 dem Einkommen angerechnet
 
-<sup>2</sup> Die oben stehenden Einkommens- und Vermögensgrenzen gelten für einen Stand des Landesindexes der Konsumentenpreise von 103.9 Punkten (Indexstand Oktober 2010; Basis Dezember 2005 = 100). Sie verändern sich per 1. Januar des folgenden Jahres aufgrund der Veränderung des Landesindexes der Konsumentenpreise des laufenden Jahres, sofern diese mindestens ein Prozent beträgt. Grundlage für die Berechnung bildet der Oktober-Index des laufenden Jahres. Das zuständige Departement teilt den Gemeinden jeweils die massgebenden Einkommens- und Vermögensgrenzen mit.
+<sup>2</sup> Die oben stehenden Einkommens- und Vermögensgrenzen gelten für einen Stand des Landesindexes der Konsumentenpreise von 103.9 Punkten (Indexstand Oktober 2010; Basis Dezember 2005 = 100). Sie werden per 1. Januar des folgenden Jahres angepasst, sofern die Veränderung des Landesindexes der Konsumentenpreise seit der letzten Anpassung mindestens ein Prozent beträgt. Massgebend für die Berechnung ist der Oktober-Index des laufenden Jahres im Vergleich zum Oktober-Index, der der letzten Anpassung zugrunde lag; die Anpassung erfolgt im Umfang der gesamten seit der letzten Anpassung eingetretenen Indexveränderung. Das zuständige Departement teilt den Gemeinden jeweils die massgebenden Einkommens- und Vermögensgrenzen mit. \*
 
 <sup>3</sup> Zum Bruttoeinkommen gehören namentlich Erwerbseinkommen vor Abzug der Beiträge an die obligatorischen Sozialversicherungen, Kinderzulagen, Leistungen von privaten oder öffentlichrechtlichen Versicherungen, Vermögenserträge sowie erhältliche familienrechtliche Unterhaltsbeiträge ohne Kinderunterhaltsbeiträge, um deren Bevorschussung nachgesucht wird. Nicht zu berücksichtigen sind öffentliche Sozialhilfeleistungen, freiwillige Zuwendungen Dritter und Stipendien. Der Ausbildungslohn des minderjährigen unterhaltsberechtigten Kindes, welcher die Höhe von Fr. 400.00 pro Monat übersteigt, wird im übersteigenden Betrag zur Hälfte dem Bruttoeinkommen des nicht verpflichteten Elternteils angerechnet.
 
@@ -215,6 +215,7 @@ Abl. 2010, S. 1809
 | 04.12.2012 | 01.01.2013 | § 4 Abs. 1, b) | geändert | Abl. 2012, S. 1817 |
 | 27.09.2016 | 01.01.2017 | § 3 Abs. 2 | geändert | Abl. 2016, S. 1518 |
 | 27.09.2016 | 01.01.2017 | § 3 Abs. 3 | geändert | Abl. 2016, S. 1518 |
+| 10.11.2026 | 01.12.2026 | § 9 Abs. 2 | geändert | 2026-29 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -225,6 +226,7 @@ Abl. 2010, S. 1809
 | § 3 Abs. 2 | 27.09.2016 | 01.01.2017 | geändert | Abl. 2016, S. 1518 |
 | § 3 Abs. 3 | 27.09.2016 | 01.01.2017 | geändert | Abl. 2016, S. 1518 |
 | § 4 Abs. 1, b) | 04.12.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1817 |
+| § 9 Abs. 2 | 10.11.2026 | 01.12.2026 | geändert | 2026-29 |
 
 [^1]: SHR 210.100.
 [^2]: SHR 210.100.
