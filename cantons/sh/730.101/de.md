@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "730.101"
 title: "Energieverordnung"
 lang: "de"
-version: "2026-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/730.101/versions/2052/show_as_json"
+version: "2026-12-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/730.101/versions/2132/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35177"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energieverordnung \*
 
 (Energieverordnung, EnerV)
 
-Vom 15.02.2005 (Stand 01.01.2026)
+Vom 15.02.2005 (Stand 01.12.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -390,10 +390,15 @@ beschliesst:
 
 ###### § 25a \* Effizienzanforderungen Rechenzentren
 
-<sup>1</sup> Rechenzentren gemäss Art. 23 des Energiegesetzes haben mindestens nachfolgende Effizienzanforderungen zu erfüllen oder sind wie folgt zu zertifizieren:
+<sup>1</sup> Rechenzentren gemäss Art. 23 des Energiegesetzes haben mindestens nachfolgende Effizienzanforderungen zu erfüllen: \*
 
-- 1. PUE+ ≤ 1.20, spätestens 3 Jahre nach Inbetriebnahme
-- 2. SDEA-Label Stufe Gold.
+- 1. \* PUE+ ≤ 1.20
+- 2. \* WUE+ ≤ 0.10
+- 3. \* CUE+ ≤ 0.10.
+
+<sup>2</sup> Die Einhaltung der Anforderungen gemäss Abs. 1 ist spätestens 3 Jahre nach Inbetriebnahme durch den Betreiber nachzuweisen. \*
+
+<sup>3</sup> Die Energiefachstelle überprüft regelmässig die Einhaltung der Anforderungen gemäss Abs. 1. \*
 
 ###### § 26 \* …
 
@@ -921,6 +926,12 @@ Abl. 2005, S. 261
 | 09.09.2025 | 01.01.2026 | § A5-1 Abs. 1, d) | geändert | 2025-19 |
 | 09.09.2025 | 01.01.2026 | § A5-1 Abs. 1, f) | geändert | 2025-19 |
 | 16.12.2025 | 01.01.2026 | § 26d Abs. 2, 4. | geändert | 2025-36 |
+| 20.10.2026 | 01.12.2026 | § 25a Abs. 1 | geändert | 2026-27 |
+| 20.10.2026 | 01.12.2026 | § 25a Abs. 1, 1. | geändert | 2026-27 |
+| 20.10.2026 | 01.12.2026 | § 25a Abs. 1, 2. | geändert | 2026-27 |
+| 20.10.2026 | 01.12.2026 | § 25a Abs. 1, 3. | eingefügt | 2026-27 |
+| 20.10.2026 | 01.12.2026 | § 25a Abs. 2 | eingefügt | 2026-27 |
+| 20.10.2026 | 01.12.2026 | § 25a Abs. 3 | eingefügt | 2026-27 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1016,6 +1027,12 @@ Abl. 2005, S. 261
 | § 25 Abs. 1, 3. | 09.09.2025 | 01.01.2026 | eingefügt | 2025-19 |
 | § 25 Abs. 2 | 09.09.2025 | 01.01.2026 | eingefügt | 2025-19 |
 | § 25a | 09.09.2025 | 01.01.2026 | eingefügt | 2025-19 |
+| § 25a Abs. 1 | 20.10.2026 | 01.12.2026 | geändert | 2026-27 |
+| § 25a Abs. 1, 1. | 20.10.2026 | 01.12.2026 | geändert | 2026-27 |
+| § 25a Abs. 1, 2. | 20.10.2026 | 01.12.2026 | geändert | 2026-27 |
+| § 25a Abs. 1, 3. | 20.10.2026 | 01.12.2026 | eingefügt | 2026-27 |
+| § 25a Abs. 2 | 20.10.2026 | 01.12.2026 | eingefügt | 2026-27 |
+| § 25a Abs. 3 | 20.10.2026 | 01.12.2026 | eingefügt | 2026-27 |
 | § 26 | 14.12.2010 | 01.01.2011 | aufgehoben | Abl. 2010, S. 1837 |
 | § 26a | 14.12.2010 | 01.01.2011 | eingefügt | Abl. 2010, S. 1837 |
 | § 26a | 02.03.2021 | 01.04.2021 | totalrevidiert | Abl. 2021, S. 395 |
