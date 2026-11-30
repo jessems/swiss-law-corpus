@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "540b"
 title: "Studien- und Prüfungsordnung der Rechtswissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2024-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/540b/versions/4426/show_as_json"
+version: "2026-12-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/540b/versions/4951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9891"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studien- und Prüfungsordnung<br>der Rechtswissenschaftlichen Fakultät der Universität Luzern
 
-vom 28.09.2016 (Stand 01.08.2024)
+vom 28.09.2016 (Stand 01.12.2026)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -131,7 +131,7 @@ beschliesst:
 - c. keine Note unter 3,5 erzielt und
 - d. die ERJA mit «passed» abschliesst.
 
-<sup>2</sup> Bei Nichtbestehen kann jede ungenügende Leistungskontrolle einmal wiederholt werden. Ist das Assessment bestanden, kann die ungenügende Prüfung nicht mehr wiederholt werden.
+<sup>2</sup> Jede ungenügende Leistungskontrolle kann einmal wiederholt werden. Ist das Assessment bestanden, kann die ungenügende Leistungskontrolle nicht mehr wiederholt werden. \*
 
 <sup>3</sup> Solange das Assessment nicht bestanden ist, dürfen keine Prüfungen des Aufbaustudiums und des Masterstudiums absolviert werden; ausgenommen ist die Prüfung in den Grundlagen des Rechts.
 
@@ -167,7 +167,7 @@ beschliesst:
 - b. nicht mehr als zwei ungenügende Noten erzielt, von denen höchstens eine auf eine Prüfung nach den Modulen gemäss § 12 Absatz 2a-d fällt, und
 - c. die mit «passed/failed» bewerteten Module mit «passed» abschliesst.
 
-<sup>2</sup> Bei Nichtbestehen kann jede ungenügende Leistungskontrolle einmal wiederholt werden. Die nicht bestandene schriftliche Falllösung kann mehrmals im selben oder in einem anderen Modul (Privatrecht, Öffentliches Recht, Strafrecht) wiederholt werden. Ist das Bachelorstudium bestanden, können ungenügende Leistungskontrollen nicht mehr wiederholt werden.
+<sup>2</sup> Jede ungenügende Leistungskontrolle kann einmal wiederholt werden. Die nicht bestandene schriftliche Falllösung kann mehrmals im selben oder in einem anderen Modul (Privatrecht, Öffentliches Recht, Strafrecht) wiederholt werden. Ist das Bachelorstudium bestanden, können ungenügende Leistungskontrollen nicht mehr wiederholt werden. \*
 
 <sup>3</sup> Wer das Bachelorstudium endgültig nicht besteht, erhält auf Wunsch eine Bestätigung über die bestandenen Leistungskontrollen.
 
@@ -271,7 +271,7 @@ beschliesst:
 - c. einen genügenden Notendurchschnitt (§ 50) erreicht und
 - d. nicht mehr als zwei ungenügende Noten erzielt.
 
-<sup>2</sup> Bei Nichtbestehen können die Masterarbeit und die schriftliche Falllösung sowie jede ungenügende Leistungskontrolle in einem Wahlfach je einmal wiederholt werden. Eine ungenügende Note in einem Wahlfach kann nicht durch eine Note in einem anderen Wahlfach ersetzt werden. Ist der Master bestanden, können ungenügende Leistungskontrollen nicht mehr wiederholt werden.
+<sup>2</sup> Jede ungenügende Leistungskontrolle in einem Wahlfach sowie die Masterarbeit und die schriftliche Falllösung können je einmal wiederholt werden. Eine ungenügende Note in einem Wahlfach kann nicht durch eine Note in einem anderen Wahlfach ersetzt werden. Ist das Masterstudium bestanden, können ungenügende Leistungskontrollen nicht mehr wiederholt werden. \*
 
 <sup>3</sup> Muss die Masterarbeit wiederholt werden, ist die zweite Masterarbeit zu einem anderen Thema zu verfassen. Wird die zweite Masterarbeit wiederum als ungenügend bewertet, erfolgt eine Zweitbegutachtung durch ein Mitglied der Fakultätsversammlung mit unbefristeter Professur.
 
@@ -516,6 +516,8 @@ beschliesst:
 
 <sup>1</sup> Zur Vermeidung von Härtefällen kann die Dekanin oder der Dekan auf schriftliches Gesuch hin ausnahmsweise von einzelnen Bestimmungen dieser Ordnung abweichen.
 
+<sup>1<sup>bis</sup></sup> Das Gesuch ist innert 30 Tagen nach Eintreten des Härtefalls schriftlich einzureichen. Nach Ablauf dieser Frist kann auf das Gesuch nicht mehr eingetreten werden, es sei denn, die gesuchstellende Person weist nach, dass sie die Frist ohne ihr Verschulden nicht einhalten konnte. \*
+
 <sup>2</sup> Das definitive Nichtbestehen des Studiums stellt als solches keinen Härtefall dar.
 
 ## 3.8 Rechtspflege
@@ -558,7 +560,9 @@ G 2016-48
 | § 7 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | G 2024-034 |
 | § 8 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | G 2024-034 |
 | § 9 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | G 2024-034 |
+| § 11 Abs. 2 | 22.10.2026 | 01.12.2026 | geändert | 2026-066 |
 | § 13 Abs. 1, a. | 26.06.2024 | 01.08.2024 | geändert | G 2024-034 |
+| § 13 Abs. 2 | 22.10.2026 | 01.12.2026 | geändert | 2026-066 |
 | § 14 Abs. 2 | 26.06.2024 | 01.08.2024 | geändert | G 2024-034 |
 | § 15 Abs. 2 | 26.06.2024 | 01.08.2024 | geändert | G 2024-034 |
 | § 16 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | G 2024-034 |
@@ -572,6 +576,7 @@ G 2016-48
 | § 21a | 26.06.2024 | 01.08.2024 | eingefügt | G 2024-034 |
 | § 22 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | G 2024-034 |
 | § 22 Abs. 2 | 26.06.2024 | 01.08.2024 | aufgehoben | G 2024-034 |
+| § 23 Abs. 2 | 22.10.2026 | 01.12.2026 | geändert | 2026-066 |
 | § 25 Abs. 2 | 26.06.2024 | 01.08.2024 | geändert | G 2024-034 |
 | § 26 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | G 2024-034 |
 | § 28 Abs. 2 | 26.06.2024 | 01.08.2024 | geändert | G 2024-034 |
@@ -604,6 +609,7 @@ G 2016-48
 | § 53 Abs. 1<sup>bis</sup> | 26.06.2024 | 01.08.2024 | eingefügt | G 2024-034 |
 | § 53 Abs. 2 | 26.06.2024 | 01.08.2024 | geändert | G 2024-034 |
 | § 53 Abs. 4 | 26.06.2024 | 01.08.2024 | geändert | G 2024-034 |
+| § 55 Abs. 1<sup>bis</sup> | 22.10.2026 | 01.12.2026 | eingefügt | 2026-066 |
 | § 58 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | G 2024-034 |
 | § 58 Abs. 2 | 26.06.2024 | 01.08.2024 | aufgehoben | G 2024-034 |
 | § 58 Abs. 3 | 26.06.2024 | 01.08.2024 | aufgehoben | G 2024-034 |
@@ -673,6 +679,10 @@ G 2016-48
 | 26.06.2024 | 01.08.2024 | § 58 Abs. 1 | geändert | G 2024-034 |
 | 26.06.2024 | 01.08.2024 | § 58 Abs. 2 | aufgehoben | G 2024-034 |
 | 26.06.2024 | 01.08.2024 | § 58 Abs. 3 | aufgehoben | G 2024-034 |
+| 22.10.2026 | 01.12.2026 | § 11 Abs. 2 | geändert | 2026-066 |
+| 22.10.2026 | 01.12.2026 | § 13 Abs. 2 | geändert | 2026-066 |
+| 22.10.2026 | 01.12.2026 | § 23 Abs. 2 | geändert | 2026-066 |
+| 22.10.2026 | 01.12.2026 | § 55 Abs. 1<sup>bis</sup> | eingefügt | 2026-066 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539c
