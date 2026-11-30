@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.17"
 title: "Verordnung über die Staatsratssitzungen"
 lang: "fr"
-version: "2024-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.17/versions/7980/show_as_json"
+version: "2026-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.17/versions/8715/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4836"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur la gestion des séances du Conseil d'Etat
 
 (OGSCE)
 
-du 08.04.2014 (version entrée en vigueur le 01.04.2024)
+du 08.04.2014 (version entrée en vigueur le 01.12.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -110,7 +110,9 @@ Arrête:
 - c) la Délégation pour les questions du personnel;
 - d) la Délégation de la santé;
 - e) la Délégation pour les agglomérations et les structures territoriales;
-- f) la Délégation en matière de digitalisation et de systèmes d'information.
+- f) la Délégation en matière de digitalisation et de systèmes d'information;
+- g) la Délégation pour la durabilité;
+- h) la Délégation pour les affaires environnementales.
 
 ###### Art. 8 Délégations temporaires
 
@@ -469,6 +471,8 @@ Arrête:
 | 27.02.2024 | Art. 12 al. 3 | introduit | 01.04.2024 | 2024_020 |
 | 27.02.2024 | Art. 12a | introduit | 01.04.2024 | 2024_020 |
 | 27.02.2024 | Art. 33 al. 1 | modifié | 01.04.2024 | 2024_020 |
+| 10.11.2026 | Art. 7 al. 2, g) | introduit | 01.12.2026 | 2026_082 |
+| 10.11.2026 | Art. 7 al. 2, h) | introduit | 01.12.2026 | 2026_082 |
 
 # Tableau des modifications – Par article
 
@@ -495,6 +499,8 @@ Arrête:
 | Art. 7 al. 2, d) | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 7 al. 2, e) | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 7 al. 2, f) | introduit | 14.12.2020 | 01.01.2021 | 2020_185 |
+| Art. 7 al. 2, g) | introduit | 10.11.2026 | 01.12.2026 | 2026_082 |
+| Art. 7 al. 2, h) | introduit | 10.11.2026 | 01.12.2026 | 2026_082 |
 | Art. 9 al. 2, b) | modifié | 04.04.2023 | 01.05.2023 | 2023_039 |
 | Art. 12 al. 3 | introduit | 27.02.2024 | 01.04.2024 | 2024_020 |
 | Art. 12a | introduit | 27.02.2024 | 01.04.2024 | 2024_020 |
