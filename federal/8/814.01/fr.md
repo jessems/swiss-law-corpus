@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Loi fédérale du 7 octobre 1983 sur la protection de l'environnement (Loi sur la protection de l'environnement, LPE)"
 short: "LPE"
 lang: "fr"
-version: "2026-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20260801/fr/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20260801-fr-xml-4.xml"
+version: "2026-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20261201/fr/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20261201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur la protection de l’environnement
 
 (Loi sur la protection de l’environnement, LPE)
 
-du 7 octobre 1983 (État le 1<sup>er</sup> août 2026)
+du 7 octobre 1983 (État le 1<sup>er</sup> décembre 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1626,9 +1626,13 @@ Lorsqu’elles ne sont pas conformes aux dispositions de la présente loi, les p
 
 Les demandes d’indemnités pour les coûts des mesures prévues à l’art. 32*e*<sup>bis</sup>, al. 3, 4, let. a, 5 et 12, sont, en dérogation à l’art. 36 de la loi du 5 octobre 1990 sur les subventions[^214], évaluées selon le droit en vigueur au moment du dépôt de la demande si les mesures ont commencé à être mises en œuvre ou ont été achevées avant l’entrée en vigueur de la modification du 27 septembre 2024. Elles doivent être déposées auprès de l’Office deux ans au plus tard après l’entrée en vigueur de cette modification.
 
+###### Art. 65b[^215] Disposition transitoire du 19 juin 2026
+
+Les demandes d’indemnités pour les coûts des mesures prévues à l’art. 32*e*<sup>bis</sup>, al. 10 et 11, sont, en dérogation à l’art. 36 de la loi du 5 octobre 1990 sur les subventions[^216], évaluées selon le droit en vigueur au moment du dépôt de la demande si les mesures ont commencé à être mises en œuvre ou ont été achevées avant l’entrée en vigueur de la modification du 27 septembre 2024[^217]. Elles doivent être déposées auprès de l’Office deux ans au plus tard après l’entrée en vigueur de la présente modification.
+
 ###### Art. 66 Modification de lois fédérales
 
-…[^215]
+…[^218]
 
 ###### Art. 67 Délai référendaire et entrée en vigueur
 
@@ -1636,7 +1640,7 @@ Les demandes d’indemnités pour les coûts des mesures prévues à l’art. 32
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1985[^216]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1985[^219]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
@@ -1852,5 +1856,8 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1985[^216]
 [^212]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 [^213]: Introduit par le ch. I de la LF du 26 sept. 2014 (RO 2015 865; FF 2014 3505, 3517). Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
 [^214]: RS 616.1
-[^215]: Les mod. peuvent être consultées au RO 1984 1122.
-[^216]: ACF du 12 sept. 1984
+[^215]: Introduit par le ch. I de la LF du 19 juin 2026, en vigueur depuis le 1er déc. 2026 (RO 2026 688; FF 2025 3443, 3534).
+[^216]: RS 616.1
+[^217]: RO 2025 178
+[^218]: Les mod. peuvent être consultées au RO 1984 1122.
+[^219]: ACF du 12 sept. 1984
