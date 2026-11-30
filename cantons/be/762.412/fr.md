@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.412"
 title: "Verordnung über das Angebot im öffentlichen Verkehr"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/253649/fr"
+version: "2026-12-01"
+source: "https://www.lexfind.ch/tolv/263780/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20225"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'offre de transports publics (OOT)
-du 10.09.1997 (état au 01.02.2022)
+du 10.09.1997 (état au 01.12.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 12, 5e alinéa et 15 de la loi du 16 septembre 1993 sur les transports publics1),
@@ -109,30 +109,32 @@ RSB 762.415
 Art. 5 Niveaux d'offre
 1
 L’exploitation de ligne distingue quatre niveaux d’offre: *
-a
-
-offre de niveau 1 garantissant une mobilité minimale dans les zones à
-faible densité de population, comprenant de 4 à 15 allers retours quotidiens;
-b
-offre de niveau 2 à cadence horaire pour la desserte des axes de liaison
-régionaux traversant des zones à densité de population moyenne, comprenant de 16 à 25 allers retours quotidiens;
-c
-offre de niveau 3 à cadence semi-horaire pour les liaisons régionales
-dans des couloirs à forte densité de population et dans les pôles urbains,
-comprenant de 26 à 39 allers retours quotidiens;
-d
-offre de niveau 4 à cadence semi-horaire au moins dans les agglomérations étendues à forte concentration de population et d'emplois, comprenant 40 allers retours quotidiens et plus.
+a * offre de niveau 1 garantissant la desserte de base dans les zones à faible
+densité de population, comprenant de 4 à 18 allers retours quotidiens;
+b * offre de niveau 2 avec une cadence horaire à semi-horaire pour la desserte des axes de liaison régionaux traversant des zones à densité de population moyenne, comprenant de 19 à 39 allers retours quotidiens;
+c * offre de niveau 3 avec une cadence semi-horaire jusqu’à une cadence au
+quart d’heure pour les liaisons régionales dans des zones à forte densité
+de population et dans les pôles urbains, comprenant de 40 à 74 allers retours quotidiens;
+d * offre de niveau 4 avec une cadence au quart d'heure au moins dans les
+agglomérations étendues à forte concentration de population et d'emplois,
+comprenant 75 allers retours quotidiens et plus.
 2–3
 …*
 Art. 5a * Commande et indemnisation de l'offre de nuit
 1
 Les courses qui arrivent au lieu de destination avant 5 h 30 et celles qui
-quittent ce lieu après 1 h 00 ne seront, en règle générale, ni commandées ni indemnisées par le canton. Fait exception l'offre de nuit au sens de l'alinéa 2.
+quittent ce lieu après 1 h 00 ne seront, en règle générale, ni commandées ni indemnisées par le canton. Font exception l'offre de nuit au sens de l'alinéa 2 et
+les courses de raccordement au sens de l’alinéa 3. *
 2
 
 Les lignes de l'offre de nuit sont définies dans l’arrêté sur l’offre. L’offre de nuit
 comprend en particulier les courses pendant les nuits de vendredi à samedi et
 de samedi à dimanche entre 1 h 00 et 5 h 30.
+3
+
+Les courses de raccordement du trafic local et régional faisant la liaison avec
+des correspondances vers le trafic longue distance peuvent également être
+commandées et indemnisées en dehors des horaires au sens de l’alinéa 1. *
 
 3 Principes d'offre
 Art. 6 Elaboration de l'offre et de l'horaire
@@ -141,23 +143,18 @@ L'offre de transports publics constitue un système global qu'il convient d'opti
 2
 
 L'élaboration de l'offre de transports publics se fait sur la base des besoins de
-la clientèle.
+la clientèle. *
 3
 
 Il y a lieu d'harmoniser les différentes offres pour créer ou améliorer les
 chaînes de transport.
-4
-
-Il convient d’éviter les dessertes multiples au sens de l’article 6, 1er alinéa,
-lettre b de l’ordonnance fédérale du 11 novembre 2009 sur l’indemnisation du
-trafic régional de voyageurs (OITRV)6). *
-6)
-
-RS 745.16
 
 762.412
+4
 
 4
+
+…*
 
 5
 
@@ -205,16 +202,15 @@ et de les exploiter, notamment les infrastructures telles que les points de
 vente et d'information, les possibilités de restauration dans les gares et
 dans les trains, les possibilités de transport de bicyclettes et autres services du même ordre.
 
+5
+
+762.412
+
 Art. 8 Tarifs
 1
 Les entreprises de transport fixent leurs tarifs. Les tarifs ainsi que les réseaux
 de vente et de distribution doivent, autant que possible, être les mêmes sur
 l'ensemble de la zone de transport. *
-
-5
-
-762.412
-
 2
 
 Le canton s'efforce de compenser les différences de tarif dans le cas d'offres
@@ -230,7 +226,9 @@ avec les entreprises de transport des conventions d'offre et de prestations qui
 fixent en particulier l'offre commandée ou les prestations d'infrastructure et l'indemnité à payer. *
 2
 
-La procédure de commande est régie par les articles 11 à 29 OITRV et s'applique également par analogie au trafic local. *
+La procédure de commande est régie par les articles 28 à 49 de l’ordonnance
+fédérale du 16 octobre 2024 sur l’indemnisation et la présentation des comptes
+du transport régional de voyageurs (OITRV)6) et s'applique également par analogie au trafic local. *
 3
 
 L'Office des transports publics et de la coordination des transports négocie
@@ -252,7 +250,17 @@ de la coordination des transports leurs offres pour la nouvelle période d'offre
 dans les délais fixés par l'Office fédéral des transports. *
 6
 
+6)
+7)
+
 …*
+
+RS 745.16
+RSB 731.2-1
+
+762.412
+
+6
 
 4 Evaluation de l'efficacité de la gestion et examen de l'opportunité
 Art. 10 Objectifs
@@ -262,74 +270,64 @@ de telle manière que le taux d'utilisation exprimé en nombre de personnes par
 course et le taux de couverture des coûts de toute une ligne (ou d'un groupe de
 lignes géré comme un tout) respectent les objectifs figurant aux tableaux 1 et
 2: *
-7)
-
-RSB 731.2-1
-
-762.412
-
-6
-
 1a
 
 Tableau 1 (taux d'utilisation moyen exprimé en nombre de personnes par
 course sur le tronçon le plus fréquenté d'une ligne, objectifs): *
-Niveau d'offre 1 Minibus
+Niveau d'offre
 
-2 Midibus et
-3 Bus articulé 4 Train à voie 5 Train à voie
-bus standard, et mégabus
-étroite et
+1 Minibus
+
+2 Bus (sauf mini- 4 Train à voie
+bus), téléphéétroite et tram
+rique *
+
+5 Train à voie
 normale
-téléphérique *
-tram
 
-1 (4 à 15 allers 3
-retours / jour)
+1 (4 à 18 allers
+retours / jour) *
+
+3
 
 6
 
-8
-
 20
 
 25
 
-2 (de 16 à 25 5
-allers retours /
-jour)
+2 (de 19 à 39 allers retours /
+jour) *
+
+5
 
 10
 
-15
+30 *
 
-25
+40 *
 
-35
+3 (de 40 à 74 allers retours /
+jour) *
 
-3 (de 26 à 39 6
-allers retours /
-jour)
+6
 
-13
+15 *
 
-20
+40 *
 
-30
+60 *
 
-50
+4 (75 allers retours / jour et
+plus) *
 
-4 (40 allers re- 8
-tours / jour et
-plus)
+7*
 
-16
+20 *
 
-25
+45 *
 
-40
-
-60
+65 *
 
 1b
 
@@ -339,46 +337,37 @@ Niveau d'offre
 
 Taux de couverture des coûts, objectifs
 
-1 (4 à 15 allers retours / jour)
+1 (4 à 18 allers retours / jour) *
 
 35%
 
-2 (de 16 à 25 allers retours / jour)
+2 (de 19 à 39 allers retours / jour) *
 
-40%
+45% *
 
-3 (de 26 à 39 allers retours / jour)
+3 (de 40 à 74 allers retours / jour) *
 
-45%
+50% *
 
-4 (40 allers retours / jour et plus)
+4 (75 allers retours / jour et plus) *
 
-50%
+55% *
 
 Pour les minibus, l'objectif visé est un taux de couverture des coûts réduit de
 dix pour cent.
+
+7
 2
+
+762.412
+Les catégories de bus sont définies comme ci-après: *
 
 a
 
-b
-
-8)
-
-Les catégories de bus sont définies comme ci-après: *
 Les minibus sont des véhicules d’un poids total de cinq tonnes au maximum (catégorie M2 au sens de l’art. 12, 1 er al., lit. b de l’ordonnance fédérale du 19 juin 1995 concernant les exigences techniques requises pour
 les véhicules routiers [OETV]8));
-Les midibus et bus standard sont des véhicules d’un poids total de plus
-de cinq tonnes et d’une longueur de 13 mètres au maximum;
-RS 741.41
-
-7
-
-762.412
-
-c
-
-Les bus articulés et les mégabus sont des véhicules d’une longueur supérieure à 13 mètres.
+b–c *
+…
 3
 Les objectifs du niveau d'offre 1 s'appliquent aux lignes de l'offre de nuit. *
 4–5
@@ -394,58 +383,56 @@ au sens de l'article 12 et de leur efficacité sur la base d'indicateurs. *
 
 Tableau 3 (taux d'utilisation moyen exprimé en nombre de personnes par
 course sur le tronçon le plus fréquenté d'une ligne, exigences minimales): *
-Niveau d'offre 1 Minibus
+Niveau d'offre
 
-2 Midibus et
-3 Bus articulé 4 Train à voie 5 Train à voie
-bus standard, et mégabus
-étroite et
+1 Minibus
+
+2 Bus (sauf mini- 4 Train à voie
+bus), téléphéétroite et tram
+rique *
+
+5 Train à voie
 normale
-téléphérique *
-tram
 
-1 (4 à 15 allers 2
-retours / jour)
+1 (4 à 18 allers
+retours / jour) *
+
+2
 
 4
-
-5
 
 12
 
 15
 
-2 (de 16 à 25 3
-allers retours /
-jour)
+2 (de 19 à 39 allers retours /
+jour) *
+
+3
 
 6
-
-9
 
 15
 
 20
 
-3 (de 26 à 39 4
-allers retours /
-jour)
+3 (de 40 à 74 allers retours /
+jour) *
+
+4
 
 8
-
-12
 
 20
 
 30
 
-4 (40 allers re- 5
-tours / jour et
-plus)
+4 (75 allers retours / jour et
+plus) *
+
+5
 
 10
-
-15
 
 25
 
@@ -460,25 +447,33 @@ Niveau d'offre
 
 Taux minimal de couverture des coûts
 
-1 (4 à 15 allers retours / jour)
+1 (4 à 18 allers retours / jour) *
 
 20%
 
-2 (de 16 à 25 allers retours / jour)
+8)
 
-20%
-
-3 (de 26 à 39 allers retours / jour)
-
-25%
-
-4 (40 allers retours / jour et plus)
-
-30%
+RS 741.41
 
 762.412
 
 8
+
+Niveau d'offre
+
+Taux minimal de couverture des coûts
+
+2 (de 19 à 39 allers retours / jour) *
+
+20%
+
+3 (de 40 à 74 allers retours / jour) *
+
+30% *
+
+4 (75 allers retours / jour et plus) *
+
+30%
 
 Pour les minibus, un taux minimal de couverture réduit de cinq pour cent s'applique. Pour les lignes de l’offre de nuit, un taux minimal de couverture de dix
 pour cent s'applique.
@@ -491,7 +486,8 @@ atteindre les exigences minimales des tableaux 3 et 4. *
 
 Si cela s'avère nécessaire, elles proposent des modifications fondamentales
 telles que le changement de tracé, de moyen de transport, de type de véhicule,
-de mode d'exploitation, y compris les formes d'exploitation non conventionnelles prévues à l'article 14.
+de mode d'exploitation, y compris les modes d'exploitation non conventionnels
+prévus à l'article 14. *
 4
 
 L'Office des transports publics et de la coordination des transports examine
@@ -499,7 +495,7 @@ les propositions des entreprises de transport en collaboration avec les confére
 Art. 12 Opportunité
 1
 Les lignes qui ne satisfont pas aux exigences minimales des tableaux 3 et 4
-sont opportunes si elles remplissent les conditions minimales en vertu de l’article 7, 2e alinéa OITRV. Des lignes peuvent en outre être considérées comme
+sont opportunes si elles remplissent les conditions minimales en vertu de l’article 8, alinéa 2 OITRV. Des lignes peuvent en outre être considérées comme
 telles si *
 a
 
@@ -511,6 +507,11 @@ c* …
 d
 leur suppression ne permet pas, compte tenu des conséquences sur
 d'autres lignes, de réaliser une économie nette effective.
+
+9
+
+762.412
+
 Art. 13 Décisions sur les modifications fondamentales
 1
 L'Office des transports publics et de la coordination des transports soumet,
@@ -518,10 +519,6 @@ pour décision, à l'organe compétent, les propositions de modifications fondam
 2
 
 …*
-
-9
-
-762.412
 
 Art. 14 Solutions particulières
 1
@@ -536,9 +533,8 @@ aux méthodes d'exploitation en trafic de ligne traditionnelles, le canton parti
 3
 
 Il est possible, à cette fin, d'exiger une subvention supplémentaire de la part
-de la commune afin de couvrir les coûts d'exploitation (art. 12, 4 e al. de la loi
-sur les transports publics) ou de convenir d'une indemnité forfaitaire (art. 7, 8e
-al. OITRV). *
+de la commune afin de couvrir les coûts d'exploitation (art. 12, al. 4 de la loi sur
+les transports publics). *
 Art. 15 Exploitations pilotes
 1
 De nouvelles offres ne faisant pas partie de l’arrêté sur l’offre du Grand
@@ -560,18 +556,64 @@ et à la couverture des coûts au sens de l'article 11 seront atteintes.
 Le canton peut participer aux coûts d'exploitation jusqu'à hauteur d'un tiers.
 Les autres coûts seront financés par le produit des transports et par des contributions des communes ou de tiers. *
 3
-4
 
 …*
+
+762.412
+
+10
+
+4
 
 Les offres qui ont été révisées à la suite d'une réorganisation de l'exploitation
 (chemin de fer/autobus), qui permettent au canton de réaliser des économies
 ou qui répondent à un intérêt supérieur du canton, seront financées en vertu
 des articles 6 et 12, 1er alinéa de la loi sur les transports publics. *
 
-762.412
+4a Conseil cantonal des transports *
+Art. 15a *
+But et tâches
+1
+Le Conseil cantonal des transports est un organe d’information et d’échange
+entre le canton et les principaux acteurs des transports publics locaux et régionaux.
+2
 
-10
+Le Conseil cantonal des transports est notamment chargé des tâches suivantes:
+a
+
+b
+c
+
+échange d’informations entre les autorités, les conférences régionales
+des transports ou les conférences régionales et les autres groupes d’intérêt ainsi que les entreprises de transport pour les questions d’actualité en
+lien avec les transports publics,
+coordination d’une approche commune pour les projets d’actualité en lien
+avec les transports publics,
+conseil relatif à d’autres questions essentielles en lien avec les transports
+publics.
+
+Art. 15b *
+Organisation et composition
+1
+En règle générale, le Conseil cantonal des transports se réunit tous les six
+mois sous la présidence de la directrice ou du directeur de la Direction des travaux publics et des transports. Les membres ne reçoivent pas de jetons de
+présence pour les séances.
+2
+
+La conduite du secrétariat est assurée par l’Office des transports publics et de
+la coordination des transports.
+3
+
+Font partie du Conseil cantonal des transports des représentantes et représentants des autorités fédérales et cantonales, des conférences régionales des
+transports ou des conférences régionales et d’autres groupes d’intérêt ainsi
+que des entreprises de transport.
+4
+
+Les membres du Conseil cantonal des transports sont nommés par la directrice ou le directeur de la Direction des travaux publics et des transports.
+
+11
+
+762.412
 
 5 Dispositions transitoires et finales
 Art. 16 Modification d'un acte législatif
@@ -608,9 +650,9 @@ Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
 
-11
-
 762.412
+
+12
 
 Tableau des modifications par date de décision
 Décision
@@ -831,10 +873,10 @@ introduit
 21-078
 21-078
 
-762.412
+13
 Décision
 
-12
+762.412
 
 22.09.2021
 22.09.2021
@@ -880,6 +922,16 @@ Entrée en vigueur
 22.09.2021
 22.09.2021
 17.11.2021
+21.10.2026
+21.10.2026
+21.10.2026
+21.10.2026
+21.10.2026
+21.10.2026
+21.10.2026
+21.10.2026
+21.10.2026
+21.10.2026
 
 01.11.2021
 01.11.2021
@@ -890,6 +942,16 @@ Entrée en vigueur
 01.11.2021
 01.11.2021
 01.02.2022
+01.12.2026
+01.12.2026
+01.12.2026
+01.12.2026
+01.12.2026
+01.12.2026
+01.12.2026
+01.12.2026
+01.12.2026
+01.12.2026
 
 Elément
 
@@ -905,17 +967,15 @@ Art. 9 al. 1
 Art. 9 al. 2
 Art. 9 al. 4
 Art. 9 al. 5
-Art. 10 al. 1a, Tableau, "2 Midibus
-et bus standard,
-téléphérique"
+Art. 10 al. 1a, Tableau, "2 Bus
+(sauf minibus), téléphérique"
 Art. 10 al. 3
 Art. 10 al. 4
 Art. 10 al. 5
 Art. 11 al. 1
 Art. 11 al. 1a
-Art. 11 al. 1a, Tableau, "2 Midibus
-et bus standard,
-téléphérique"
+Art. 11 al. 1a, Tableau, "2 Bus
+(sauf minibus), téléphérique"
 Art. 11 al. 1b
 Art. 11 al. 2
 Art. 12 al. 1, b
@@ -925,6 +985,18 @@ Art. 15 al. 2
 Art. 15 al. 3
 Art. 15 al. 4
 Art. 9 al. 4
+Art. 5 al. 1, a
+Art. 5 al. 1, b
+Art. 5 al. 1, c
+Art. 5 al. 1, d
+Art. 5a al. 1
+Art. 5a al. 3
+Art. 6 al. 2
+Art. 6 al. 4
+Art. 9 al. 2
+Art. 10 al. 1a, Tableau, "1 (4 à 18
+allers retours /
+jour)"
 
 modifié
 modifié
@@ -969,6 +1041,16 @@ modifié
 abrogé
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+renommé
 
 21-078
 21-078
@@ -979,19 +1061,517 @@ modifié
 21-078
 21-078
 21-111
-
-13
+26-057
+26-057
+26-057
+26-057
+26-057
+26-057
+26-057
+26-057
+26-057
+26-057
 
 762.412
+Décision
+
+14
+
+21.10.2026
+
+Entrée en vigueur
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 10 al. 1a, Tableau, "2 Bus
+(sauf minibus), téléphérique"
+Art. 10 al. 1a, Tableau, "3..."
+Art. 10 al. 1a, Tableau, "2 (de 19 à
+39 allers retours /
+jour)"
+Art. 10 al. 1a, Tableau, "2 (de 19 à
+39 allers retours /
+jour)" / "4 Train à
+voie étroite et
+tram"
+Art. 10 al. 1a, Tableau, "2 (de 19 à
+39 allers retours /
+jour)" / "5 Train à
+voie normale"
+Art. 10 al. 1a, Tableau, "3 (de 40 à
+74 allers retours /
+jour)"
+Art. 10 al. 1a, Tableau, "3 (de 40 à
+74 allers retours /
+jour)" / "2 Bus
+(sauf minibus), téléphérique"
+Art. 10 al. 1a, Tableau, "3 (de 40 à
+74 allers retours /
+jour)" / "4 Train à
+voie étroite et
+tram"
+Art. 10 al. 1a, Tableau, "3 (de 40 à
+74 allers retours /
+jour)" / "5 Train à
+voie normale"
+Art. 10 al. 1a, Tableau, "4 (75 allers retours / jour
+et plus)"
+
+renommé
+
+26-057
+
+abrogé
+
+26-057
+
+renommé
+
+26-057
+
+modifié
+
+26-057
+
+modifié
+
+26-057
+
+renommé
+
+26-057
+
+modifié
+
+26-057
+
+modifié
+
+26-057
+
+modifié
+
+26-057
+
+renommé
+
+26-057
+
+15
+Décision
+
+762.412
+
+21.10.2026
+
+Entrée en vigueur
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 10 al. 1a, Tableau, "4 (75 allers retours / jour
+et plus)" / "1 Minibus"
+Art. 10 al. 1a, Tableau, "4 (75 allers retours / jour
+et plus)" / "2 Bus
+(sauf minibus), téléphérique"
+Art. 10 al. 1a, Tableau, "4 (75 allers retours / jour
+et plus)" / "4 Train
+à voie étroite et
+tram"
+Art. 10 al. 1a, Tableau, "4 (75 allers retours / jour
+et plus)" / "5 Train
+à voie normale"
+Art. 10 al. 1b, Tableau, "1 (4 à 18
+allers retours /
+jour)"
+Art. 10 al. 1b, Tableau, "2 (de 19 à
+39 allers retours /
+jour)"
+Art. 10 al. 1b, Tableau, "2 (de 19 à
+39 allers retours /
+jour)" / "Taux de
+couverture des
+coûts, objectifs"
+Art. 10 al. 1b, Tableau, "3 (de 40 à
+74 allers retours /
+jour)"
+Art. 10 al. 1b, Tableau, "3 (de 40 à
+74 allers retours /
+jour)" / "Taux de
+couverture des
+coûts, objectifs"
+
+modifié
+
+26-057
+
+modifié
+
+26-057
+
+modifié
+
+26-057
+
+modifié
+
+26-057
+
+renommé
+
+26-057
+
+renommé
+
+26-057
+
+modifié
+
+26-057
+
+renommé
+
+26-057
+
+modifié
+
+26-057
+
+762.412
+Décision
+
+16
+
+21.10.2026
+
+Entrée en vigueur
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+21.10.2026
+21.10.2026
+
+01.12.2026
+01.12.2026
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 10 al. 1b, Tableau, "4 (75 allers retours / jour
+et plus)"
+Art. 10 al. 1b, Tableau, "4 (75 allers retours / jour
+et plus)" / "Taux
+de couverture des
+coûts, objectifs"
+Art. 10 al. 2, b
+Art. 10 al. 2, c
+Art. 11 al. 1a, Tableau, "1 (4 à 18
+allers retours /
+jour)"
+Art. 11 al. 1a, Tableau, "2 Bus
+(sauf minibus), téléphérique"
+Art. 11 al. 1a, Tableau, "3..."
+Art. 11 al. 1a, Tableau, "2 (de 19 à
+39 allers retours /
+jour)"
+Art. 11 al. 1a, Tableau, "3 (de 40 à
+74 allers retours /
+jour)"
+Art. 11 al. 1a, Tableau, "4 (75 allers retours / jour
+et plus)"
+Art. 11 al. 1b, Tableau, "1 (4 à 18
+allers retours /
+jour)"
+Art. 11 al. 1b, Tableau, "2 (de 19 à
+39 allers retours /
+jour)"
+Art. 11 al. 1b, Tableau, "3 (de 40 à
+74 allers retours /
+jour)"
+
+renommé
+
+26-057
+
+modifié
+
+26-057
+
+abrogé
+abrogé
+renommé
+
+26-057
+26-057
+26-057
+
+renommé
+
+26-057
+
+abrogé
+
+26-057
+
+renommé
+
+26-057
+
+renommé
+
+26-057
+
+renommé
+
+26-057
+
+renommé
+
+26-057
+
+renommé
+
+26-057
+
+renommé
+
+26-057
+
+17
+Décision
+
+762.412
+
+21.10.2026
+
+Entrée en vigueur
+01.12.2026
+
+21.10.2026
+
+01.12.2026
+
+21.10.2026
+21.10.2026
+21.10.2026
+21.10.2026
+21.10.2026
+21.10.2026
+
+01.12.2026
+01.12.2026
+01.12.2026
+01.12.2026
+01.12.2026
+01.12.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 11 al. 1b, Tableau, "3 (de 40 à
+74 allers retours /
+jour)" / "Taux minimal de couverture des coûts"
+Art. 11 al. 1b, Tableau, "4 (75 allers retours / jour
+et plus)"
+Art. 11 al. 3
+Art. 12 al. 1
+Art. 14 al. 3
+Titre 4a
+Art. 15a
+Art. 15b
+
+modifié
+
+26-057
+
+renommé
+
+26-057
+
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+
+26-057
+26-057
+26-057
+26-057
+26-057
+26-057
+
+762.412
+
+18
 
 Tableau des modifications par disposition
 Elément
 
 Décision
 
-Modification
-
-Référence ROB
+Texte législatif
+Préambule
+Art. 1 al. 1, b
+Art. 1 al. 1, c
+Art. 2 al. 1
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 3 al. 1
+Art. 3 al. 3
+Art. 5 al. 1
+Art. 5 al. 1, a
+Art. 5 al. 1, b
+Art. 5 al. 1, c
+Art. 5 al. 1, d
+Art. 5 al. 2
+Art. 5 al. 3
+Art. 5 al. 3
+Art. 5a
+Art. 5a al. 1
+Art. 5a al. 3
+Art. 6 al. 2
+Art. 6 al. 4
+Art. 6 al. 4
+Art. 6 al. 5, d
+Art. 6 al. 5, d
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 1
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9 al. 2
+Art. 9 al. 2
+Art. 9 al. 3
+Art. 9 al. 3, a
+Art. 9 al. 4
+Art. 9 al. 4
+Art. 9 al. 4
+Art. 9 al. 5
+Art. 9 al. 5
 
 10.09.1997
 21.12.2011
@@ -1003,11 +1583,19 @@ Référence ROB
 21.12.2011
 22.09.2021
 21.12.2011
+21.10.2026
+21.10.2026
+21.10.2026
+21.10.2026
 21.12.2011
 21.12.2011
 22.09.2021
 22.09.2021
+21.10.2026
+21.10.2026
+21.10.2026
 21.12.2011
+21.10.2026
 21.12.2011
 22.09.2021
 22.09.2021
@@ -1018,6 +1606,7 @@ Référence ROB
 22.09.2021
 21.12.2011
 22.09.2021
+21.10.2026
 29.10.2014
 21.12.2011
 21.12.2011
@@ -1025,11 +1614,6 @@ Référence ROB
 17.11.2021
 21.12.2011
 29.10.2014
-22.09.2021
-21.12.2011
-21.12.2011
-21.12.2011
-22.09.2021
 
 Entrée en vigueur
 01.11.1997
@@ -1042,11 +1626,19 @@ Entrée en vigueur
 01.03.2012
 01.11.2021
 01.03.2012
+01.12.2026
+01.12.2026
+01.12.2026
+01.12.2026
 01.03.2012
 01.03.2012
 01.11.2021
 01.11.2021
+01.12.2026
+01.12.2026
+01.12.2026
 01.03.2012
+01.12.2026
 01.03.2012
 01.11.2021
 01.11.2021
@@ -1057,6 +1649,7 @@ Entrée en vigueur
 01.11.2021
 01.03.2012
 01.11.2021
+01.12.2026
 01.01.2015
 01.03.2012
 01.03.2012
@@ -1064,54 +1657,16 @@ Entrée en vigueur
 01.02.2022
 01.03.2012
 01.01.2015
-01.11.2021
-01.03.2012
-01.03.2012
-01.03.2012
-01.11.2021
 
-Texte législatif
-Préambule
-Art. 1 al. 1, b
-Art. 1 al. 1, c
-Art. 2 al. 1
-Art. 2 al. 1
-Art. 2 al. 2
-Art. 3 al. 1
-Art. 3 al. 3
-Art. 5 al. 1
-Art. 5 al. 2
-Art. 5 al. 3
-Art. 5 al. 3
-Art. 5a
-Art. 6 al. 4
-Art. 6 al. 5, d
-Art. 6 al. 5, d
-Art. 8 al. 1
-Art. 8 al. 2
-Art. 9
-Art. 9 al. 1
-Art. 9 al. 1
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 9 al. 2
-Art. 9 al. 3
-Art. 9 al. 3, a
-Art. 9 al. 4
-Art. 9 al. 4
-Art. 9 al. 4
-Art. 9 al. 5
-Art. 9 al. 5
-Art. 9 al. 5
-Art. 9 al. 6
-Art. 10 al. 1
-Art. 10 al. 1a
-Art. 10 al. 1a, Tableau, "2 Midibus
-et bus standard,
-téléphérique"
-Art. 10 al. 1b
+Modification
+
+Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1126,6 +1681,10 @@ modifié
 abrogé
 introduit
 modifié
+introduit
+modifié
+modifié
+abrogé
 modifié
 modifié
 modifié
@@ -1144,10 +1703,6 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-modifié
-modifié
-renommé
 
 97-74
 12-13
@@ -1159,11 +1714,19 @@ renommé
 12-13
 21-078
 12-13
+26-057
+26-057
+26-057
+26-057
 12-13
 12-13
 21-078
 21-078
+26-057
+26-057
+26-057
 12-13
+26-057
 12-13
 21-078
 21-078
@@ -1174,6 +1737,7 @@ renommé
 21-078
 12-13
 21-078
+26-057
 14-100
 12-13
 12-13
@@ -1181,23 +1745,10 @@ renommé
 21-111
 12-13
 14-100
-21-078
-12-13
-12-13
-12-13
-21-078
 
-21.12.2011
-
-01.03.2012
-
-modifié
-
-12-13
+19
 
 762.412
-
-14
 
 Elément
 
@@ -1207,30 +1758,286 @@ Modification
 
 Référence ROB
 
-21.12.2011
-22.09.2021
-22.09.2021
-29.10.2014
 22.09.2021
 21.12.2011
-22.09.2021
 21.12.2011
-22.09.2021
-22.09.2021
+21.12.2011
+21.10.2026
 
 Entrée en vigueur
-01.03.2012
-01.11.2021
-01.11.2021
-01.01.2015
 01.11.2021
 01.03.2012
-01.11.2021
 01.03.2012
-01.11.2021
+01.03.2012
+01.12.2026
+
+Art. 9 al. 5
+Art. 9 al. 6
+Art. 10 al. 1
+Art. 10 al. 1a
+Art. 10 al. 1a, Tableau, "1 (4 à 18
+allers retours /
+jour)"
+Art. 10 al. 1a, Tableau, "2 Bus
+(sauf minibus), téléphérique"
+Art. 10 al. 1a, Tableau, "2 Bus
+(sauf minibus), téléphérique"
+Art. 10 al. 1a, Tableau, "3..."
+Art. 10 al. 1a, Tableau, "2 (de 19 à
+39 allers retours /
+jour)"
+Art. 10 al. 1a, Tableau, "2 (de 19 à
+39 allers retours /
+jour)" / "4 Train à
+voie étroite et
+tram"
+Art. 10 al. 1a, Tableau, "2 (de 19 à
+39 allers retours /
+jour)" / "5 Train à
+voie normale"
+Art. 10 al. 1a, Tableau, "3 (de 40 à
+74 allers retours /
+jour)"
+Art. 10 al. 1a, Tableau, "3 (de 40 à
+74 allers retours /
+jour)" / "2 Bus
+(sauf minibus), téléphérique"
+
+modifié
+abrogé
+modifié
+modifié
+renommé
+
+21-078
+12-13
+12-13
+12-13
+26-057
+
+22.09.2021
+
 01.11.2021
 
+renommé
+
+21-078
+
+21.10.2026
+
+01.12.2026
+
+renommé
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+abrogé
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+renommé
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+modifié
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+modifié
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+renommé
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+modifié
+
+26-057
+
+762.412
+
+20
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+21.10.2026
+
+Entrée en vigueur
+01.12.2026
+
+Art. 10 al. 1a, Tableau, "3 (de 40 à
+74 allers retours /
+jour)" / "4 Train à
+voie étroite et
+tram"
+Art. 10 al. 1a, Tableau, "3 (de 40 à
+74 allers retours /
+jour)" / "5 Train à
+voie normale"
+Art. 10 al. 1a, Tableau, "4 (75 allers retours / jour
+et plus)"
+Art. 10 al. 1a, Tableau, "4 (75 allers retours / jour
+et plus)" / "1 Minibus"
+Art. 10 al. 1a, Tableau, "4 (75 allers retours / jour
+et plus)" / "2 Bus
+(sauf minibus), téléphérique"
+Art. 10 al. 1a, Tableau, "4 (75 allers retours / jour
+et plus)" / "4 Train
+à voie étroite et
+tram"
+Art. 10 al. 1a, Tableau, "4 (75 allers retours / jour
+et plus)" / "5 Train
+à voie normale"
+Art. 10 al. 1b
+Art. 10 al. 1b, Tableau, "1 (4 à 18
+allers retours /
+jour)"
+Art. 10 al. 1b, Tableau, "2 (de 19 à
+39 allers retours /
+jour)"
+
+modifié
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+modifié
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+renommé
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+modifié
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+modifié
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+modifié
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+modifié
+
+26-057
+
+21.12.2011
+21.10.2026
+
+01.03.2012
+01.12.2026
+
+modifié
+renommé
+
+12-13
+26-057
+
+21.10.2026
+
+01.12.2026
+
+renommé
+
+26-057
+
+21
+
+762.412
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+21.10.2026
+
+Entrée en vigueur
+01.12.2026
+
+Art. 10 al. 1b, Tableau, "2 (de 19 à
+39 allers retours /
+jour)" / "Taux de
+couverture des
+coûts, objectifs"
+Art. 10 al. 1b, Tableau, "3 (de 40 à
+74 allers retours /
+jour)"
+Art. 10 al. 1b, Tableau, "3 (de 40 à
+74 allers retours /
+jour)" / "Taux de
+couverture des
+coûts, objectifs"
+Art. 10 al. 1b, Tableau, "4 (75 allers retours / jour
+et plus)"
+Art. 10 al. 1b, Tableau, "4 (75 allers retours / jour
+et plus)" / "Taux
+de couverture des
+coûts, objectifs"
 Art. 10 al. 2
+Art. 10 al. 2, b
+Art. 10 al. 2, c
 Art. 10 al. 3
 Art. 10 al. 4
 Art. 10 al. 5
@@ -1239,28 +2046,77 @@ Art. 11 al. 1
 Art. 11 al. 1
 Art. 11 al. 1a
 Art. 11 al. 1a
-Art. 11 al. 1a, Tableau, "2 Midibus
-et bus standard,
-téléphérique"
-Art. 11 al. 1b
-Art. 11 al. 1b
-Art. 11 al. 2
-Art. 11 al. 4
-Art. 12 al. 1
-Art. 12 al. 1, b
-Art. 12 al. 1, c
-Art. 13 al. 1
-Art. 13 al. 2
-Art. 14 al. 3
-Art. 15 al. 1
-Art. 15 al. 2
-Art. 15 al. 2
-Art. 15 al. 3
-Art. 15 al. 3
-Art. 15 al. 4
-Art. 15 al. 4
+Art. 11 al. 1a, Tableau, "1 (4 à 18
+allers retours /
+jour)"
+Art. 11 al. 1a, Tableau, "2 Bus
+(sauf minibus), téléphérique"
 
 modifié
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+renommé
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+modifié
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+renommé
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+modifié
+
+26-057
+
+21.12.2011
+21.10.2026
+21.10.2026
+22.09.2021
+22.09.2021
+29.10.2014
+22.09.2021
+21.12.2011
+22.09.2021
+21.12.2011
+22.09.2021
+21.10.2026
+
+01.03.2012
+01.12.2026
+01.12.2026
+01.11.2021
+01.11.2021
+01.01.2015
+01.11.2021
+01.03.2012
+01.11.2021
+01.03.2012
+01.11.2021
+01.12.2026
+
+modifié
+abrogé
+abrogé
 modifié
 abrogé
 modifié
@@ -1272,6 +2128,8 @@ modifié
 renommé
 
 12-13
+26-057
+26-057
 21-078
 21-078
 14-100
@@ -1280,18 +2138,202 @@ renommé
 21-078
 12-13
 21-078
+26-057
+
+22.09.2021
+
+01.11.2021
+
+renommé
+
 21-078
 
+762.412
+
+22
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+21.10.2026
+
+Entrée en vigueur
+01.12.2026
+
+Art. 11 al. 1a, Tableau, "2 Bus
+(sauf minibus), téléphérique"
+Art. 11 al. 1a, Tableau, "3..."
+Art. 11 al. 1a, Tableau, "2 (de 19 à
+39 allers retours /
+jour)"
+Art. 11 al. 1a, Tableau, "3 (de 40 à
+74 allers retours /
+jour)"
+Art. 11 al. 1a, Tableau, "4 (75 allers retours / jour
+et plus)"
+Art. 11 al. 1b
+Art. 11 al. 1b
+Art. 11 al. 1b, Tableau, "1 (4 à 18
+allers retours /
+jour)"
+Art. 11 al. 1b, Tableau, "2 (de 19 à
+39 allers retours /
+jour)"
+Art. 11 al. 1b, Tableau, "3 (de 40 à
+74 allers retours /
+jour)"
+Art. 11 al. 1b, Tableau, "3 (de 40 à
+74 allers retours /
+jour)" / "Taux minimal de couverture des coûts"
+Art. 11 al. 1b, Tableau, "4 (75 allers retours / jour
+et plus)"
+Art. 11 al. 2
+Art. 11 al. 3
+Art. 11 al. 4
+Art. 12 al. 1
+
+renommé
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+abrogé
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+renommé
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+renommé
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+renommé
+
+26-057
+
 21.12.2011
+22.09.2021
+21.10.2026
+
+01.03.2012
+01.11.2021
+01.12.2026
+
+modifié
+modifié
+renommé
+
+12-13
+21-078
+26-057
+
+21.10.2026
+
+01.12.2026
+
+renommé
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+renommé
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+modifié
+
+26-057
+
+21.10.2026
+
+01.12.2026
+
+renommé
+
+26-057
+
+22.09.2021
+21.10.2026
+29.10.2014
+21.12.2011
+
+01.11.2021
+01.12.2026
+01.01.2015
+01.03.2012
+
+modifié
+modifié
+modifié
+modifié
+
+21-078
+26-057
+14-100
+12-13
+
+23
+
+762.412
+
+Elément
+
+Décision
+
+Art. 12 al. 1
+Art. 12 al. 1, b
+Art. 12 al. 1, c
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 14 al. 3
+Art. 14 al. 3
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 2
+Art. 15 al. 3
+Art. 15 al. 3
+Art. 15 al. 4
+Art. 15 al. 4
+Titre 4a
+Art. 15a
+Art. 15b
+
+21.10.2026
 22.09.2021
 22.09.2021
 29.10.2014
-21.12.2011
-22.09.2021
-22.09.2021
-29.10.2014
 22.09.2021
 21.12.2011
+21.10.2026
 21.12.2011
 21.12.2011
 22.09.2021
@@ -1299,17 +2341,18 @@ renommé
 22.09.2021
 21.12.2011
 22.09.2021
+21.10.2026
+21.10.2026
+21.10.2026
 
-01.03.2012
-01.11.2021
-01.11.2021
-01.01.2015
-01.03.2012
+Entrée en vigueur
+01.12.2026
 01.11.2021
 01.11.2021
 01.01.2015
 01.11.2021
 01.03.2012
+01.12.2026
 01.03.2012
 01.03.2012
 01.11.2021
@@ -1317,13 +2360,16 @@ renommé
 01.11.2021
 01.03.2012
 01.11.2021
+01.12.2026
+01.12.2026
+01.12.2026
+
+Modification
+
+Référence ROB
 
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
 abrogé
 modifié
 abrogé
@@ -1332,20 +2378,21 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 modifié
+introduit
+introduit
+introduit
 
-12-13
-21-078
-21-078
-14-100
-12-13
+26-057
 21-078
 21-078
 14-100
 21-078
 12-13
+26-057
 12-13
 12-13
 21-078
@@ -1353,3 +2400,6 @@ modifié
 21-078
 12-13
 21-078
+26-057
+26-057
+26-057
