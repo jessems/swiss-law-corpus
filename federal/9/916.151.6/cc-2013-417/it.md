@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/417"
 title: "Ordinanza dell'UFAG del 12 giugno 2013 concernente i cataloghi delle varietà e gli elenchi delle varietà di specie vegetali utilizzate a scopo agricolo (Ordinanza sulle varietà)"
 lang: "it"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2013-417-20251201-it-xml.xml"
+version: "2026-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20261201/it/xml/fedlex-data-admin-ch-eli-cc-2013-417-20261201-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’UFAG<br>concernente i cataloghi delle varietà e gli elenchi <b
 
 (Ordinanza sulle varietà)
 
-del 12 giugno 2013 (Stato 1° dicembre 2025)
+del 12 giugno 2013 (Stato 1° dicembre 2026)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 
@@ -50,7 +50,7 @@ L’ordinanza del 7 dicembre 1998[^2] sul catalogo delle varietà è abrogata.
 
 ###### Art. 3 Modifica del diritto previgente
 
-...[^3]
+…[^3]
 
 ###### Art. 4 Entrata in vigore
 
@@ -69,7 +69,7 @@ Allegato 1
 | 1. Avena/*Avena sativa* L. |  |  |  |
 | Canyon | 2018 | Forma primaverile | 93 |
 | 2. Orzo*/Hordeum vulgare*L. |  |  |  |
-| Landi | 1997 | Forma autunnale, 6 ranghi | 150 |
+| Barbie | 2026 | Forma autunnale, 6 ranghi | 989 |
 | 3. Segale/*Secale cereale* L. |  |  |  |
 | – |  |  |  |
 | 4. Grano tenero (frumento)/*Triticum aestivum* L. |  |  |  |
@@ -87,6 +87,7 @@ Allegato 1
 | Baretta | 2016 | Forma autunnale | 41 |
 | Barillette | 2025 | Forma primaverile | 41 |
 | Barme | 2025 | Forma primaverile | 41 |
+| Bernardino | 2026 | Forma autunnale | 41 |
 | Bimis | 2021 | Forma autunnale | 41 |
 | Bishorn | 2021 | Forma autunnale | 41 |
 | Bodeli | 2021 | Forma autunnale | 41 |
@@ -94,19 +95,16 @@ Allegato 1
 | Cadlimo | 2018 | Forma autunnale | 41 |
 | Cambrena | 2009 | Forma autunnale | 41 |
 | Caminada | 2022 | Forma autunnale | 41 |
-| Campanile | 2019 | Forma autunnale | 41 |
-| Campello | 2016 | Forma autunnale | 41 |
 | Cardinello | 2025 | Forma autunnale | 41 |
 | Caroti | 2010 | Forma autunnale | 266 |
 | Cassagno | 2019 | Forma primaverile | 41 |
 | CH 211.14074 | 2023 | Forma autunnale, componente di varietà | 41 |
-| CH Camedo | 2007 | Forma autunnale | 41 |
 | CH Campala | 2008 | Forma primaverile | 41 |
 | CH Claro | 2007 | Forma autunnale | 41 |
 | CH Combin | 2007 | Forma autunnale | 41 |
 | CH Nara | 2007 | Forma autunnale | 41 |
-| CH Rubli | 2007 | Forma primaverile | 41 |
 | Changins 125 | 2024 | Forma autunnale | 41 |
+| Chasseron | 2026 | Forma autunnale | 41 |
 | Chilly | 2018 | Forma autunnale | 131 |
 | Cian | 2022 | Forma autunnale | 56 |
 | Colinta | 2021 | Forma autunnale | 41 |
@@ -125,19 +123,14 @@ Allegato 1
 | Gagnone | 2019 | Forma primaverile | 41 |
 | Galaxie | 1991 | Forma autunnale | 116 |
 | Gibloux | 2021 | Forma primaverile | 41 |
-| Glaruna | 2017 | Forma primaverile | 41 |
 | Grammont | 2024 | Forma primaverile | 41 |
 | Hanswin | 2013 | Forma autunnale | 41 |
 | Haruki | 2022 | Forma primaverile | 56 |
-| Lagalp | 2016 | Forma autunnale | 41 |
-| Lamotta | 2016 | Forma primaverile | 41 |
-| Levis | 1997 | Forma autunnale | 41 |
-| Linard | 2017 | Forma autunnale | 41 |
-| Logia | 2006 | Forma autunnale | 41 |
+| Loranco | 2026 | Forma autunnale | 41 |
 | Lorenzo | 2011 | Forma autunnale | 41 |
 | Luteus | 2010 | Forma autunnale | 266 |
 | Mashatu | 2023 | Forma autunnale | 41 |
-| Mayen | 2007 | Forma autunnale | 41 |
+| Merun | 2026 | Forma autunnale | 56 |
 | Mischabel | 2023 | Forma autunnale, miscuglio di linee | 41 |
 | Molinera | 2010 | Forma autunnale | 41 |
 | Montalbano | 2016 | Forma autunnale | 41 |
@@ -145,7 +138,6 @@ Allegato 1
 | Mossette | 2020 | Forma autunnale | 41 |
 | Nufenen | 2018 | Forma primaverile | 41 |
 | Ometto | 2024 | Forma primaverile | 41 |
-| Paradisin | 2016 | Forma autunnale | 41 |
 | Pianalto | 2023 | Forma autunnale | 41 |
 | Pilatus | 2022 | Forma autunnale | 41 |
 | Piznair | 2018 | Forma autunnale | 41 |
@@ -155,31 +147,26 @@ Allegato 1
 | Posmeda | 2017 | Forma autunnale | 41 |
 | Prim | 2018 | Forma autunnale | 56 |
 | Prosa | 2011 | Forma primaverile | 41 |
+| Ropi | 2026 | Forma primaverile | 41 |
 | Rosatch | 2017 | Forma autunnale | 41 |
 | Royal | 2016 | Forma autunnale | 56 |
 | Runal | 1995 | Forma autunnale | 41 |
 | Russi | 2019 | Forma autunnale | 41 |
-| Scaro | 2006 | Forma autunnale | 56 |
 | Schilthorn | 2021 | Forma autunnale | 41 |
 | Segor | 2003 | Forma autunnale | 41 |
-| Sella | 2007 | Forma primaverile | 41 |
 | Selvi | 2024 | Forma autunnale | 56 |
 | Sertori | 2009 | Forma autunnale | 41 |
 | Siala | 2005 | Forma autunnale | 41 |
 | Simano | 2011 | Forma autunnale | 41 |
-| Spigolo | 2017 | Forma autunnale | 41 |
 | Spinas | 2023 | Forma autunnale | 41 |
-| Spluga | 2017 | Forma autunnale | 41 |
 | Stanga | 2011 | Forma primaverile | 41 |
 | SU Hymonta | 2022 | Forma autunnale, ibrida | 987 |
 | Suretta | 2009 | Forma autunnale | 41 |
 | Tamborello | 2020 | Forma autunnale | 41 |
-| Tenca | 2017 | Forma primaverile | 41 |
 | Tengri | 2007 | Forma autunnale | 56 |
 | Tinzen | 2019 | Forma autunnale | 41 |
 | Titlis | 1996 | Forma autunnale | 41 |
 | Togano | 2004 | Forma primaverile | 41 |
-| Toronit | 1996 | Forma primaverile | 41 |
 | Turettas | 2024 | Forma primaverile | 41 |
 | Vadret | 2024 | Forma autunnale | 41 |
 | Vanilnoir | 2014 | Forma autunnale | 41 |
@@ -203,12 +190,12 @@ Allegato 1
 | Zürcher Oberländer Rotkorn | 2012 |  | 56 |
 | 6. Triticale/*X Triticosecale*Wittm. |  |  |  |
 | Balino | 2018 | Forma autunnale | 41 |
+| Gesero | 2025 | Forma autunnale | 41 |
 | Larossa | 2014 | Forma autunnale | 41 |
 | Lerma | 2021 | Forma autunnale | 41 |
-| Triangoli | 2021 | Forma autunnale | 41 |
-| Prader | 1997 | Forma autunnale | 41 |
 | Trado | 1998 | Forma alternativa | 41 |
 | Trialdo | 2011 | Forma autunnale | 41 |
+| Triangoli | 2021 | Forma autunnale | 41 |
 | Villars | 2013 | Forma primaverile | 41 |
 
 | Designazione della varietà | Ammissione | Tipo di utilizzazione* | Regione di prova** | Precocità | Responsabile della selezione per la conservazione delle varietà |
@@ -227,7 +214,7 @@ Allegato 1
 
 | Designazione della varietà | Ammissione | Osservazioni | Responsabile della selezione per la conservazione delle varietà |
 |---|---|---|---|
-| 1. ... |  |  |  |
+| 1. … |  |  |  |
 | 2. Triticale/*X Triticosecale Wittm* |  |  |  |
 | – |  |  |  |
 
@@ -264,6 +251,7 @@ Allegato 3
 | Bromo d’Alasca/*Bromus sitchensis Trin.* |  |  |  |
 | – |  |  |  |
 | Erba mazzolina/*Dactylis glomerata L.* |  |  |  |
+| Belenus | 2026 | Da semitardiva a tardiva | 162 |
 | Beluga | 2008 | Da semitardiva a tardiva | 162 |
 | Pizza | 2013 | Da semitardiva a tardiva | 192 |
 | Prato | 1986 | Da semitardiva a tardiva | 162 |
@@ -318,7 +306,6 @@ Allegato 3
 | Bubaris | 2024 | Tardiva, tetraploide | 162 |
 | Calibra | 2001 | Tardiva | 192 |
 | Koala | 2018 | Tardiva, diploide | 162 |
-| Lacerta | 1996 | Precoce | 162 |
 | Salamandra | 2001 | Precoce | 162 |
 | Salenia | 2023 | Precoce, tetraploide | 162 |
 | Salmo | 2013 | Precoce | 162 |
@@ -341,10 +328,11 @@ Allegato 3
 | Rusa | 2000 |  | 162 |
 | Salaria | 2022 |  | 162 |
 | Sorex | 2011 |  | 162 |
-| Fleolo/*Phleum pratense L.* |  |  |  |
+| Poa pratense/*Poa pratensis* L. |  |  |  |
 | Anjo | 2005 |  | 263 |
 | Comer | 1998 |  | 202 |
 | Moverdi | 2004 |  | 192 |
+| Sialis | 2026 |  | 162 |
 | Poa pratense/*Poa pratensis L.* |  |  |  |
 | Hitobia | 2021 |  | 162 |
 | Selista | 2014 |  | 162 |
@@ -394,6 +382,7 @@ Allegato 3
 | Beaumont | 2015 | Grandi foglie | 193 |
 | Bombus | 2000 | Grandi foglie | 162 |
 | Fiona | 2008 | Grandi foglie | 162 |
+| Minona | 2026 | Foglie piccole-medie | 162 |
 | Munida | 2014 | Grandi foglie | 162 |
 | Trifoglio persico/*Trifolium resupinatum L.* |  |  |  |
 | Lightning | 2001 |  | 193 |
@@ -410,19 +399,19 @@ Allegato 4
 
 | Designazione della varietà | Ammissione | Responsabile della selezione per la conservazione delle varietà |  |
 |---|---|---|---|
-| 1. ... |  |  |  |
+| 1. … |  |  |  |
 | 2. Soia /*Glycine max* (L.) Merr. |  |  |  |
 | Alambix | 2023 | 41 |  |
 | Amandine | 2012 | 41 |  |
+| Archeopterix | 2026 | 41 |  |
 | Arnold | 2023 | 41 |  |
-| Bagera | 2007 | 41 |  |
-| Cataline | 2007 | 41 |  |
+| Canarix | 2026 | 41 |  |
+| Comix | 2025 | 41 |  |
 | Coraline | 2014 | 41 |  |
 | Elgin | 2025 | 41 |  |
 | Farmosa | 2024 | 41 |  |
 | Galice | 2015 | 41 |  |
 | Gallec | 2000 | 41 |  |
-| Kalinka | 2017 | 41 |  |
 | Miraculix | 2024 | 41 |  |
 | Navaro | 2020 | 41 |  |
 | Noa | 2025 | 41 |  |
@@ -467,6 +456,7 @@ Allegato 5
 | Contra KWS | 2024 | 78 |
 | Dunant | 2021 | 990 |
 | Escadia KWS | 2021 | 78 |
+| Imposana KWS | 2026 | 78 |
 | Interessa KWS | 2022 | 78 |
 | Ivonetta KWS | 2024 | 78 |
 | Michelangelo | 2023 | 990 |
@@ -968,6 +958,8 @@ Allegato 8
 |  | RAC 47 |  |
 | Doral B |  |  |
 |  | RAC 13 |  |
+| Durize N |  | Rouge de Fully |
+|  | RAC 105 | VS 28 |
 | Galotta N |  |  |
 |  | RAC 29 |  |
 | Gamarello |  |  |
@@ -981,6 +973,7 @@ Allegato 8
 |  | RAC 55 |  |
 | Gamay de Chaudenay N |  | Färbertraube/Gamay teinturier |
 |  | RAC 37 |  |
+|  | RAC 104 |  |
 | Garanoir N |  |  |
 |  | RAC 15 |  |
 | Gewürztraminer RS |  | Roter Traminer/Savagnin rose aromatique/Traminer |
@@ -993,6 +986,8 @@ Allegato 8
 |  | RAC 38 |  |
 | Johanniter B |  |  |
 |  | FR 340 |  |
+| Lafnetscha B |  |  |
+|  | RAC 103 |  |
 | Malbec N |  |  |
 |  | RAC 86 |  |
 | Mara N |  | Riesling x Sylvaner |
@@ -1014,7 +1009,13 @@ Allegato 8
 |  | RAC 21 |  |
 |  | RAC 65 |  |
 |  | RAC 77 |  |
+| Muscat à petits grains blancs B |  | Muscat blanc, Muscat en Valais |
+|  | RAC 106 | VS 104 |
+| Muscat vert B |  | Moscato giallo, Muscat du Pays, Muscat Italien,<br>Goldmuskateller |
+|  | RAC 107 |  |
 | Müller-Thurgau B |  | Rivaner |
+|  | A.12 |  |
+|  | A.15 |  |
 |  | FR1 |  |
 |  | FR2 |  |
 |  | FR3 |  |
@@ -1031,6 +1032,8 @@ Allegato 8
 |  | RAC 57 |  |
 |  | RAC 58 |  |
 | Pinot noir N |  | Blauburgunder/Blauer Burgunder/Blauer Spätburgunder/Clevner/Frühburgunder/Klevner/Pinot nero |
+|  | A.15.22 |  |
+|  | A.21.07 |  |
 |  | FAW 1 |  |
 |  | RAC 11 |  |
 |  | RAC 12 |  |
@@ -1048,6 +1051,8 @@ Allegato 8
 |  | RAC 80 |  |
 | Räuschling B |  |  |
 |  | RAC 49 |  |
+|  | RAC 101 |  |
+|  | RAC 102 |  |
 | Rheinriesling B |  | Weisser Riesling |
 |  | FR 52 |  |
 |  | Gm 239-25 |  |
@@ -1113,7 +1118,6 @@ Oltre al materiale di moltiplicazione delle seguenti varietà, anche il material
 | Dornfelder N |  |
 | Douce noire N | Corbeau |
 | Dunkelfelder N |  |
-| Durize N | Rouge de Fully |
 | Exalta B |  |
 | Fanny B |  |
 | Ferdinand de Lesseps B |  |
@@ -1139,10 +1143,8 @@ Oltre al materiale di moltiplicazione delle seguenti varietà, anche il material
 | Maréchal Foch N |  |
 | Marselan N |  |
 | Mondeuse N | Mondeuse noire |
-| Muscat à petits grains blancs B | Muscat blanc, Muscat en Valais, Seidentraube |
 | Muscat bleu N |  |
 | Muscat rouge à petits grains N | Muscat rouge |
-| Muscat vert B | Moscato giallo, Muscat du Pays, Muscat Italien, <br>Goldmuskateller |
 | Negrara Trentina N | Cabonera |
 | Nero N |  |
 | New York Muscat N |  |
@@ -1173,6 +1175,7 @@ Oltre al materiale di moltiplicazione delle seguenti varietà, anche il material
 | Scheurebe B |  |
 | Sémillon B |  |
 | Seyval blanc B |  |
+| Siramé |  |
 | Trollinger N | Blauer Trollinger, Schiava, Schiava gentile, <br>Schiava grossa, Vernatsch |
 | Uccelina nera N | Uva Uccelina, Uselina, Ucelina, Ocellino, Levantina, Uva Marina |
 | Uva Tosca N | Agrifone, Strozzaprete |
@@ -1189,15 +1192,10 @@ Allegato 9
 
 | Designazione della varietà | Commercializzabile fino al |
 |---|---|
-
-| Grano tenero (frumento)/*Triticum aestivum* L. |  |
-|---|---|
-| Pollux | 30 novembre 2026 |
-
 | Spelta/*Triticum aestivum*L. subsp.*spelta*(L.) Thell. |  |
-|---|---|
-| Tauro | 30 novembre 2026 |
 | Titan | 30 novembre 2027 |
+| Grano tenero (frumento)/*Triticum aestivum* L. |  |
+| Scaro | 30 novembre 2028 |
 
 Allegato 10
 
@@ -1225,6 +1223,7 @@ Allegato 10
 | 263 | Institute for Agricultural and Fisheries Research (ILVO), Melle, BE |
 | 266 | Saaten-Zentrum Schöndorf, Weimar/Thür., DE |
 | 987 | ASUR Plant Breeding s.a.s., Estrées-Saint-Denis, FR |
+| 989 | Deutsche Saatveredelung AG, Lippstadt, DE |
 | 990 | Strube D&S GmbH, Söllingen, DE |
 | 992 | Betaseed GmbH, Frankfurt/Main, DE |
 
