@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2026-07-01"
-source: "https://www.lexfind.ch/tolv/260974/de"
+version: "2026-12-01"
+source: "https://www.lexfind.ch/tolv/263832/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 1
 
@@ -133,7 +133,7 @@ Beilagen als Teil des Geschäftsberichtes.
 Erreichen seiner Legislaturziele sowie zur Einhaltung des Budgets des
 laufenden Jahres erforderlichen Korrekturmassnahmen.
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 3
 
@@ -220,7 +220,7 @@ dem jeweils massgebenden Rechnungslegungsstandard.
 § 15. 1 Die Direktionen berichten im Rahmen der jährlichen Be- d.53 Vermögensrichterstattung über die für die Werterhaltung erforderlichen Massnah- controlling
 men.
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 5
 
@@ -309,7 +309,7 @@ Unterstützung der Mitglieder des Regierungsrates bei der Wahrnehmung ihrer Vert
 b. Betreuung von Aussenbeziehungen, die nicht in den Zuständigkeitsbereich einer Direktion fallen,
 a.
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 7
 
@@ -395,7 +395,7 @@ ein Semester.
 mittwochs statt. Die Staatskanzlei erstellt am Ende der Vorwoche die Klausurtagungen
 Traktandenliste.
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 9
 
@@ -497,7 +497,7 @@ und nimmt dazu innert sechs Monaten Stellung. Betrifft die Petition
 ein hängiges Rechtsmittelverfahren, wird lediglich der Eingang der
 Petition bestätigt und dabei auf die Hängigkeit dieses Verfahrens hingewiesen.
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 11
 
@@ -589,7 +589,7 @@ nach der Behandlung durch den Regierungsrat geändert, ist die neue neue Anträg
 Fassung als geänderter Antrag zu bezeichnen. Die Änderungen sind
 nachvollziehbar zu kennzeichnen.35
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 13
 
@@ -675,7 +675,7 @@ a. Herausgabe der amtlichen Publikationsorgane,
 b. Förderung und Koordination der Nutzung von elektronischen Mitteln für den durchgängigen Geschäftsverkehr mit der Öffentlichkeit
 (E-Government) sowie der digitalen Transformation der Verwaltung (Digitale Verwaltung),
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 15
 
@@ -779,7 +779,7 @@ zuständig ist,
 b. die Unterstellung der Leitungen der Verwaltungseinheiten gemäss
 Anhang 2 dieser Verordnung,
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 17
 
@@ -867,7 +867,7 @@ Unterschriftsberechtigung.
 3 Sie stellen in ihren Verwaltungseinheiten die Geschäftskontrolle
 und die Nachvollziehbarkeit des Verwaltungshandelns sicher.
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 19
 
@@ -952,7 +952,7 @@ Geschäften interkantonaler und internationaler Konferenzen und
 Gremien und zu Europa- und grenzüberschreitenden Fragen,
 b. Koordination der Umsetzung von interkantonalen und internationalen Verträgen und bei Bedarf Begleitung ihres Vollzugs,
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 21
 
@@ -1045,7 +1045,7 @@ seit 1. Juli 2010.
 seit 1. Juli 2011.
 2
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 23
 
@@ -1151,7 +1151,7 @@ Kraft seit 1. Januar 2021.
 56 Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 650; ABl 2020-12-11). In
 Kraft seit 1. Januar 2021.
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 25
 
@@ -1190,6 +1190,8 @@ Kraft seit 1. April 2025.
 seit 1. Januar 2026.
 71 Fassung gemäss RRB vom 25. März 2026 (OS 81, 304; ABl 2026-04-17). In
 Kraft seit 1. Juli 2026.
+72 Eingefügt durch RRB vom 2. September 2026 (OS 81, 427; ABl 2026-09-18).
+In Kraft seit 1. Dezember 2026.
 
 26
 
@@ -1217,15 +1219,16 @@ A. Direktion der Justiz und des Innern14, 16, 17, 19, 27
 15. Integrationsfragen
 16. Kirchenwesen und Religionsfragen
 17. Datenschutz
-18. Staatsrechtliche Massnahmen im Bereich der nationalen und internationalen Aussenbeziehungen
-19.64 Verfassungsrecht, Gerichtsorganisation, Zivilrecht einschliesslich Kindes- und
+18.72 Kantonale Datengovernance und Datenbewirtschaftung
+19. Staatsrechtliche Massnahmen im Bereich der nationalen und internationalen Aussenbeziehungen
+20.64 Verfassungsrecht, Gerichtsorganisation, Zivilrecht einschliesslich Kindes- und
 Erwachsenenschutzrecht, Strafrecht, Zivil-, Straf- und Verwaltungsverfahrensrecht, Schuldbetreibungsrecht und Konkursrecht, je unter Vorbehalt der Zuständigkeit anderer Direktionen
-20. Politische Rechte
-21. Enteignungsrecht
-22. Rechtsetzungstechnik
-23. Übertretungsstrafrecht und Aufsicht über die Statthalterämter
+21. Politische Rechte
+22. Enteignungsrecht
+23. Rechtsetzungstechnik
+24. Übertretungsstrafrecht und Aufsicht über die Statthalterämter
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 27
 
@@ -1304,7 +1307,7 @@ Arbeitszeitbewilligungen (Vollzug ArG und UVG)
 weiterer Risikoaktivitäten
 18. Aufsicht über das Konsumkreditgewerbe sowie die private Arbeitsvermittlung und den Personalverleih
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 29
 
@@ -1393,7 +1396,7 @@ Beiträge)
 17. Wasserbau, Gewässernutzung, Gewässerschutz
 18. Abfallwirtschaft
 19. Störfallvorsorge und biologische Sicherheit
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 31
 
@@ -1446,7 +1449,7 @@ d. Amt für Militär und Zivilschutz
 e. Sozialamt
 f.21 Sportamt
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 33
 
@@ -1508,7 +1511,7 @@ f. Amt für Landschaft und Natur
 7.2 Weitere Verwaltungseinheiten
 a.32 Koordination Bau und Umwelt
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 35
 
@@ -1613,7 +1616,7 @@ Gesamter Aufgabenbereich.
 6.1 Hochschulamt
 6.2 Mittelschul- und Berufsbildungsamt
 
-1. 7. 26 - 133
+1. 1. 27 - 135
 
 Anordnungen im Vollzug des Fachhochschulgesetzes.
 Gesamter Aufgabenbereich der Mittelschulen
