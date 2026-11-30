@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.420"
 title: "Verordnung über den Schwangerschafts- und Mutterschaftsurlaub"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.420/versions/6456/show_as_json"
+version: "2026-12-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.420/versions/7164/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4409"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Schwangerschafts- und Mutterschaftsurlaub \*
 
 (SMUV)
 
-Vom 13. Oktober 1987 (Stand 1. Januar 2025)
+Vom 13. Oktober 1987 (Stand 1. Dezember 2026)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>3</sup> Dauerte das Anstellungsverhältnis bis zum Antritt des Schwangerschaftsurlaubes weniger als drei Monate oder wurde für weniger als drei Monate eingegangen, so finden die Leistungsvoraussetzungen des Erwerbsersatzgesetzes Anwendung. Der Lohnanspruch reduziert sich auf 80%. \*
 
-<sup>4</sup> Bei befristeten Arbeitsverhältnissen endet der Lohnanspruch mit Ablauf der Befristung. \*
+<sup>4</sup> … \*
 
 ###### § 2 Dauer
 
@@ -66,6 +66,14 @@ beschliesst:
 ###### § 2b \* Ende des Anspruchs bei Wiederaufnahme der Arbeit
 
 <sup>1</sup> Der Anspruch auf Entschädigung endet vorzeitig am Tag der Wiederaufnahme einer Erwerbstätigkeit, unabhängig vom Beschäftigungsgrad. \*
+
+###### § 2c \* Befristete Arbeitsverhältnisse
+
+<sup>1</sup> Endet ein befristetes Arbeitsverhältnis während des bezahlten Mutterschaftsurlaubs, verlängert sich dieses bis zum Ende des 14-wöchigen Mutterschaftsurlaubs, längstens jedoch bis zur Aufnahme einer Erwerbstätigkeit.
+
+<sup>2</sup> Die Mitarbeiterin informiert die Anstellungsbehörde unverzüglich, sobald der Zeitpunkt der Aufnahme einer Erwerbstätigkeit feststeht.
+
+<sup>3</sup> Kommt die Mitarbeiterin ihrer Informationspflicht nicht oder nicht rechtzeitig nach, wird der zu viel ausbezahlte Lohn zurückgefordert.
 
 ###### § 3 \* Stillurlaub
 
@@ -184,6 +192,8 @@ KB 17.10.1987
 | 28.05.2024 | 01.01.2025 | § 2 Abs. 4 | geändert | KB 29.06.2024 |
 | 28.05.2024 | 01.01.2025 | § 2 Abs. 5 | aufgehoben | KB 29.06.2024 |
 | 28.05.2024 | 01.01.2025 | § 2 Abs. 6 | geändert | KB 29.06.2024 |
+| 24.11.2026 | 01.12.2026 | § 1 Abs. 4 | aufgehoben | KB 28.11.2026 |
+| 24.11.2026 | 01.12.2026 | § 2c | eingefügt | KB 28.11.2026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -196,6 +206,7 @@ KB 17.10.1987
 | § 1 Abs. 2 | 06.06.2000 | 01.07.2000 | geändert | - |
 | § 1 Abs. 3 | 22.03.2005 | 26.03.2005 | geändert | - |
 | § 1 Abs. 4 | 22.03.2005 | 26.03.2005 | geändert | - |
+| § 1 Abs. 4 | 24.11.2026 | 01.12.2026 | aufgehoben | KB 28.11.2026 |
 | § 2 Abs. 1 | 22.03.2005 | 26.03.2005 | geändert | - |
 | § 2 Abs. 1 | 22.06.2021 | 01.07.2021 | geändert | KB 26.06.2021 |
 | § 2 Abs. 1 | 28.05.2024 | 01.01.2025 | geändert | KB 29.06.2024 |
@@ -220,6 +231,7 @@ KB 17.10.1987
 | § 2a Abs. 2 | 22.06.2021 | 01.07.2021 | geändert | KB 26.06.2021 |
 | § 2b | 22.03.2005 | 26.03.2005 | eingefügt | - |
 | § 2b Abs. 1 | 22.06.2021 | 01.07.2021 | geändert | KB 26.06.2021 |
+| § 2c | 24.11.2026 | 01.12.2026 | eingefügt | KB 28.11.2026 |
 | § 3 | 05.07.2011 | 10.07.2011 | aufgehoben | - |
 | § 5 Abs. 1 | 24.11.2020 | 01.07.2021 | geändert | KB 28.11.2020 |
 | § 6 Abs. 1 | 22.03.2005 | 26.03.2005 | geändert | - |
