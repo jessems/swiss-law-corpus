@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "741.012"
 title: "Standeskommissionsbeschluss über das gebührenpflichtige Parkieren"
 lang: "de"
-version: "2026-07-07"
-source: "https://www.lexfind.ch/tolv/261108/de"
+version: "2026-12-01"
+source: "https://www.lexfind.ch/tolv/263836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über das
 gebührenpflichtige Parkieren
 (StKB Parkgebühren)
-vom 2. Juli 2019 (Stand 7. Juli 2026)
+vom 2. Juli 2019 (Stand 1. Dezember 2026)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 6 Abs. 1 des Einführungsgesetzes zum Strassenverkehrsgesetz vom 26. April 1992 (EG SVG),
 beschliesst:
@@ -55,6 +55,10 @@ für Motorfahrräder auf für sie vorgesehenen Flächen erhoben.
 
 Die gebührenpflichtigen Parkierungsflächen sind mit dem Signal «Parkieren gegen Gebühr» zu kennzeichnen. Die Parkiermöglichkeit kann durch polizeiliche Anordnung zeitlich begrenzt oder anderweitig eingeschränkt werden.
 2
+
+An Tagen mit Skiliftbetrieb ist das Parkieren auf bestimmten Parkplätzen
+gemäss Anhang gebührenfrei. Die Skiliftbetreiberin macht die temporäre Gebührenfreiheit vor Ort in geeigneter Weise kenntlich. *
+3
 
 1
 * vgl. Änderungstabelle am Schluss des Erlasses
@@ -462,6 +466,26 @@ Inhalt geändert
 
 2026-21
 
+01.12.2026
+
+01.12.2026
+
+Art. 3 Abs. 3
+
+eingefügt
+
+2026-30
+
+01.12.2026
+
+01.12.2026
+
+Anhang 1
+
+Inhalt geändert
+
+2026-30
+
 4
 
 741.012
@@ -488,6 +512,16 @@ Erlass
 Erstfassung
 
 2019-8
+
+Art. 3 Abs. 3
+
+01.12.2026
+
+01.12.2026
+
+eingefügt
+
+2026-30
 
 Art. 4 Abs. 3
 
@@ -688,6 +722,16 @@ Inhalt geändert
 
 2026-21
 
+Anhang 1
+
+01.12.2026
+
+01.12.2026
+
+Inhalt geändert
+
+2026-30
+
 Anhang 741.012A1
 
 31.03.2020
@@ -735,7 +779,7 @@ Kanton Appenzell Innerrhoden
 741.012-A1
 
 Anhang
-(Stand 7. Juli 2026)
+(Stand 1. Dezember 2026)
 
 Parkplätze
 Zielparkplatz, Parzelle Nr. 221, Grundbuchkreis Appenzell
@@ -743,8 +787,8 @@ Brauereiparkplatz, Parzellen Nr. 203, Grundbuchkreis Appenzell, und Nr. 25, Grun
 Hallenbadparkplatz, Parzellen Nr. 1489, Grundbuchkreis Appenzell, und Nr. 1982, Grundbuchkreis Rüte
 Parkplätze zwischen Wühre- und Jakob Signer-Strasse auf der Parzelle Nr. 1859, Grundbuchkreis Appenzell
 Spitalparkplätze auf der Parzelle Nr. 1144, Grundbuchkreis Appenzell
-Parkplatz auf der Parzelle Nr. 377, Grundbuchkreis Schwende
-Parkplatz auf der Parzelle Nr. 488, Grundbuchkreis Schwende
+Parkplatz auf der Parzelle Nr. 377, Grundbuchkreis Schwende 1)
+Parkplatz auf der Parzelle Nr. 488, Grundbuchkreis Schwende 1)
 Parkplatz auf der Parzelle Nr. 1296, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 1297, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 232, Grundbuchkreis Gonten
@@ -756,9 +800,9 @@ Parkplatz auf der Parzelle Nr. 327, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 646, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 1375, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 1673, Grundbuchkreis Rüte
-Parkplatz auf der Parzelle Nr. 1797 Grundbuchkreis Rüte
+Parkplatz auf der Parzelle Nr. 1797 Grundbuchkreis Rüte 2)
 Parkplatz auf der Parzelle Nr. 1801, Grundbuchkreis Rüte
-Parkplatz auf der Parzelle Nr. 1802, Grundbuchkreis Rüte
+Parkplatz auf der Parzelle Nr. 1802, Grundbuchkreis Rüte 2)
 Parkplatz auf der Parzelle Nr. 1803, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 2388, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 2387, Grundbuchkreis Rüte
@@ -770,5 +814,7 @@ Parkplatz auf der Parzelle Nr. 755, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 811, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 1066, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 1252 Grundbuchkreis Schwende
+1) Gebührenfrei an Tagen mit Skiliftbetrieb auf der Ebenalp
+2) Gebührenfrei an Tagen mit Skiliftbetrieb an der Leugangen
 
 1
