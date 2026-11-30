@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2026-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/4797/show_as_json"
+version: "2026-12-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/4962/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Luzerner Polizei \*
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.07.2026)
+vom 06.04.2004 (Stand 01.12.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -200,7 +200,7 @@ beschliesst:
 
 <sup>1</sup> Das Kantonsgebiet wird in Bezug auf die Sicherheitspolizei in folgende Polizeiregionen und Postenkreise aufgeteilt:
 
-- a. \* Polizeiregion Stadt Luzern
+- a. \* Polizeiregion Stadt Luzern (inklusive Ortsteile Littau und Reussbühl)
 - b. \* Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
   -  …
   -  Ebikon: Ebikon, Adligenswil, Buchrain, Dierikon, Gisikon, Meggen, Meierskappel, Root, Udligenswil
@@ -208,9 +208,9 @@ beschliesst:
   -  …
   -  Weggis: Weggis, Greppen, Vitznau
 - c. \* Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden und Gemeindeteilen:
-  -  Reussbühl: Ortsteil Littau von Luzern
-  -  Emmenbrücke: Emmen
-  -  Rothenburg: Rothenburg
+  -  …
+  -  Emmenbrücke: Emmen und Rothenburg
+  -  …
 - d. \* Polizeiregion Kriens-Horw mit folgenden Postenkreisen und zugeteilten Gemeinden:
   -  Horw: Horw
   -  Kriens: Kriens
@@ -374,6 +374,7 @@ G 2004 293
 | § 8a Abs. 1 | 27.11.2018 | 01.01.2019 | geändert | G 2018-097 |
 | § 8a Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
 | § 9 Abs. 1, a. | 10.11.2009 | 01.01.2010 | eingefügt | G 2009 369 |
+| § 9 Abs. 1, a. | 27.11.2026 | 01.12.2026 | geändert | 2026-083 |
 | § 9 Abs. 1, b. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
 | § 9 Abs. 1, b., 1. | 10.11.2020 | 01.01.2021 | aufgehoben | G 2020-085 |
 | § 9 Abs. 1, b., 2. | 18.08.2025 | 01.12.2025 | geändert | G 2025-073 |
@@ -383,8 +384,11 @@ G 2004 293
 | § 9 Abs. 1, b., 4. | 07.01.2025 | 01.01.2025 | geändert | G 2025-002 |
 | § 9 Abs. 1, b., 4. | 18.08.2025 | 01.12.2025 | aufgehoben | G 2025-073 |
 | § 9 Abs. 1, c. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
+| § 9 Abs. 1, c., 1. | 27.11.2026 | 01.12.2026 | aufgehoben | 2026-083 |
+| § 9 Abs. 1, c., 2. | 27.11.2026 | 01.12.2026 | geändert | 2026-083 |
 | § 9 Abs. 1, c., 3. | 15.12.2009 | 01.01.2010 | geändert | G 2009 460 |
 | § 9 Abs. 1, c., 3. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
+| § 9 Abs. 1, c., 3. | 27.11.2026 | 01.12.2026 | aufgehoben | 2026-083 |
 | § 9 Abs. 1, d. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
 | § 9 Abs. 1, e., 1. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
 | § 9 Abs. 1, e., 2. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
@@ -499,6 +503,10 @@ G 2004 293
 | 18.11.2025 | 01.01.2026 | § 11 Abs. 2 | geändert | G 2025-084 |
 | 26.05.2026 | 01.07.2026 | § 9 Abs. 1, b., 2. | geändert | 2026-031 |
 | 26.05.2026 | 01.07.2026 | § 9 Abs. 1, b., 3. | aufgehoben | 2026-031 |
+| 27.11.2026 | 01.12.2026 | § 9 Abs. 1, a. | geändert | 2026-083 |
+| 27.11.2026 | 01.12.2026 | § 9 Abs. 1, c., 1. | aufgehoben | 2026-083 |
+| 27.11.2026 | 01.12.2026 | § 9 Abs. 1, c., 2. | geändert | 2026-083 |
+| 27.11.2026 | 01.12.2026 | § 9 Abs. 1, c., 3. | aufgehoben | 2026-083 |
 
 [^1]: SRL Nr. 350
 [^2]: SRL Nr. 51
