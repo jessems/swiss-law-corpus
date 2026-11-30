@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/417"
 title: "Verordnung des BLW vom 12. Juni 2013 über Sortenkataloge und Sortenlisten landwirtschaftlich genutzter Pflanzenarten (Sortenverordnung)"
 lang: "de"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2013-417-20251201-de-xml.xml"
+version: "2026-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20261201/de/xml/fedlex-data-admin-ch-eli-cc-2013-417-20261201-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW <br>über Sortenkataloge und Sortenlisten landwirtschaftlich 
 
 (Sortenverordnung)
 
-vom 12. Juni 2013 (Stand am 1. Dezember 2025)
+vom 12. Juni 2013 (Stand am 1. Dezember 2026)
 
 Das Bundesamt für Landwirtschaft (BLW),
 
@@ -69,7 +69,7 @@ Anhang 1
 | 1. Hafer/*Avena sativa* L. |  |  |  |
 | Canyon | 2018 | Sommerform | 93 |
 | 2. Gerste/*Hordeum vulgare* L. |  |  |  |
-| Landi | 1997 | mehrzeilige Winterform | 150 |
+| Barbie | 2026 | mehrzeilige Winterform | 989 |
 | 3. Roggen/*Secale cereale* L. |  |  |  |
 | – |  |  |  |
 | 4. Weichweizen (Weizen)/*Triticum aestivum* L. |  |  |  |
@@ -87,6 +87,7 @@ Anhang 1
 | Baretta | 2016 | Winterform | 41 |
 | Barillette | 2025 | Sommerform | 41 |
 | Barme | 2025 | Sommerform | 41 |
+| Bernardino | 2026 | Winterform | 41 |
 | Bimis | 2021 | Winterform | 41 |
 | Bishorn | 2021 | Winterform | 41 |
 | Bodeli | 2021 | Winterform | 41 |
@@ -95,18 +96,16 @@ Anhang 1
 | Cambrena | 2009 | Winterform | 41 |
 | Caminada | 2022 | Winterform | 41 |
 | Campanile | 2019 | Winterform | 41 |
-| Campello | 2016 | Winterform | 41 |
 | Cardinello | 2025 | Winterform | 41 |
 | Caroti | 2010 | Winterform | 266 |
 | Cassagno | 2019 | Sommerform | 41 |
 | CH 211.14074 | 2023 | Winterform, Sortenkomponente | 41 |
-| CH Camedo | 2007 | Winterform | 41 |
 | CH Campala | 2008 | Sommerform | 41 |
 | CH Claro | 2007 | Winterform | 41 |
 | CH Combin | 2007 | Winterform | 41 |
 | CH Nara | 2007 | Winterform | 41 |
-| CH Rubli | 2007 | Sommerform | 41 |
 | Changins 125 | 2024 | Winterform | 41 |
+| Chasseron | 2026 | Winterform | 41 |
 | Chilly | 2018 | Winterform | 131 |
 | Cian | 2022 | Winterform | 56 |
 | Colinta | 2021 | Winterform | 41 |
@@ -125,19 +124,14 @@ Anhang 1
 | Gagnone | 2019 | Sommerform | 41 |
 | Galaxie | 1991 | Winterform | 116 |
 | Gibloux | 2021 | Sommerform | 41 |
-| Glaruna | 2017 | Sommerform | 41 |
 | Grammont | 2024 | Sommerform | 41 |
 | Hanswin | 2013 | Winterform | 41 |
 | Haruki | 2022 | Sommerform | 56 |
-| Lagalp | 2016 | Winterform | 41 |
-| Lamotta | 2016 | Sommerform | 41 |
-| Levis | 1997 | Winterform | 41 |
-| Linard | 2017 | Winterform | 41 |
-| Logia | 2006 | Winterform | 41 |
+| Loranco | 2026 | Winterform | 41 |
 | Lorenzo | 2011 | Winterform | 41 |
 | Luteus | 2010 | Winterform | 266 |
 | Mashatu | 2023 | Winterform | 41 |
-| Mayen | 2007 | Winterform | 41 |
+| Merun | 2026 | Winterform | 56 |
 | Mischabel | 2023 | Winterform, Linienmischung | 41 |
 | Molinera | 2010 | Winterform | 41 |
 | Montalbano | 2016 | Winterform | 41 |
@@ -145,7 +139,6 @@ Anhang 1
 | Mossette | 2020 | Winterform | 41 |
 | Nufenen | 2018 | Sommerform | 41 |
 | Ometto | 2024 | Sommerform | 41 |
-| Paradisin | 2016 | Winterform | 41 |
 | Pianalto | 2023 | Winterform | 41 |
 | Pilatus | 2022 | Winterform | 41 |
 | Piznair | 2018 | Winterform | 41 |
@@ -155,31 +148,26 @@ Anhang 1
 | Posmeda | 2017 | Winterform | 41 |
 | Prim | 2018 | Winterform | 56 |
 | Prosa | 2011 | Sommerform | 41 |
+| Ropi | 2026 | Sommerform | 41 |
 | Rosatch | 2017 | Winterform | 41 |
 | Royal | 2016 | Winterform | 56 |
 | Runal | 1995 | Winterform | 41 |
 | Russi | 2019 | Winterform | 41 |
-| Scaro | 2006 | Winterform | 56 |
 | Schilthorn | 2021 | Winterform | 41 |
 | Segor | 2003 | Winterform | 41 |
-| Sella | 2007 | Sommerform | 41 |
 | Selvi | 2024 | Winterform | 56 |
 | Sertori | 2009 | Winterform | 41 |
 | Siala | 2005 | Winterform | 41 |
 | Simano | 2011 | Winterform | 41 |
-| Spigolo | 2017 | Winterform | 41 |
 | Spinas | 2023 | Winterform | 41 |
-| Spluga | 2017 | Winterform | 41 |
 | Stanga | 2011 | Sommerform | 41 |
 | SU Hymonta | 2022 | Winterform, Hybride | 987 |
 | Suretta | 2009 | Winterform | 41 |
 | Tamborello | 2020 | Winterform | 41 |
-| Tenca | 2017 | Sommerform | 41 |
 | Tengri | 2007 | Winterform | 56 |
 | Tinzen | 2019 | Winterform | 41 |
 | Titlis | 1996 | Winterform | 41 |
 | Togano | 2004 | Sommerform | 41 |
-| Toronit | 1996 | Sommerform | 41 |
 | Turettas | 2024 | Sommerform | 41 |
 | Vadret | 2024 | Winterform | 41 |
 | Vanilnoir | 2014 | Winterform | 41 |
@@ -203,9 +191,9 @@ Anhang 1
 | Zürcher Oberländer Rotkorn | <br>2012 |  | <br> 56 |
 | 6. Triticale/*X Triticosecale* Wittm. |  |  |  |
 | Balino | 2018 | Winterform | 41 |
+| Gesero | 2025 | Winterform | 41 |
 | Larossa | 2014 | Winterform | 41 |
 | Lerma | 2021 | Winterform | 41 |
-| Prader | 1997 | Winterform | 41 |
 | Trado | 1998 | Wechselform | 41 |
 | Trialdo | 2011 | Winterform | 41 |
 | Triangoli | 2021 | Winterform | 41 |
@@ -264,6 +252,7 @@ Anhang 3
 | Sitkatrespe/*Bromus sitchensis* Trin. |  |  |  |
 | – |  |  |  |
 | Knaulgras/*Dactylis glomerata* L. |  |  |  |
+| Belenus | 2026 | mittelspät bis spät | 162 |
 | Beluga | 2008 | mittelspät bis spät | 162 |
 | Pizza | 2013 | mittelspät bis spät | 192 |
 | Prato | 1986 | mittelspät bis spät | 162 |
@@ -319,7 +308,6 @@ Anhang 3
 | Bubaris | 2024 | spät, tetraploid | 162 |
 | Calibra | 2001 | spät | 192 |
 | Koala | 2018 | spät, diploid | 162 |
-| Lacerta | 1996 | früh | 162 |
 | Salamandra | 2001 | früh | 162 |
 | Salenia | 2023 | früh, tetraploid | 162 |
 | Salmo | 2013 | früh | 162 |
@@ -349,6 +337,7 @@ Anhang 3
 | Wiesenrispengras/*Poa pratensis* L. |  |  |  |
 | Hitobia | 2021 |  | 162 |
 | Selista | 2014 |  | 162 |
+| Sialis | 2026 |  | 162 |
 | Goldhafer/*Trisetum flavescens* L. |  |  |  |
 | – |  |  |  |
 | 2. Leguminosen/*Leguminosae* |  |  |  |
@@ -395,6 +384,7 @@ Anhang 3
 | Beaumont | 2015 | grossblättrig | 193 |
 | Bombus | 2000 | grossblättrig | 162 |
 | Fiona | 2008 | grossblättrig | 162 |
+| Minona | 2026 | mittel- bis kleinblättrig | 162 |
 | Munida | 2014 | grossblättrig | 162 |
 | Perserklee/*Trifolium resupinatum* L. |  |  |  |
 | Lightning | 2001 |  | 193 |
@@ -416,15 +406,15 @@ Anhang 4
 | 2. Soja/*Glycine max* (L.) Merr. |  |  |
 | Alambix | 2023 | 41 |
 | Amandine | 2012 | 41 |
+| Archeopterix | 2026 | 41 |
 | Arnold | 2023 | 41 |
-| Bagera | 2007 | 41 |
-| Cataline | 2007 | 41 |
+| Canarix | 2026 | 41 |
+| Comix | 2025 | 41 |
 | Coraline | 2014 | 41 |
 | Elgin | 2025 | 41 |
 | Farmosa | 2024 | 41 |
 | Galice | 2015 | 41 |
 | Gallec | 2000 | 41 |
-| Kalinka | 2017 | 41 |
 | Miraculix | 2024 | 41 |
 | Navaro | 2020 | 41 |
 | Noa | 2025 | 41 |
@@ -469,6 +459,7 @@ Anhang 5
 | Contra KWS | 2024 | 78 |
 | Dunant | 2021 | 990 |
 | Escadia KWS | 2021 | 78 |
+| Imposana KWS | 2026 | 78 |
 | Interessa KWS | 2022 | 78 |
 | Ivonetta KWS | 2024 | 78 |
 | Michelangelo | 2023 | 990 |
@@ -970,6 +961,8 @@ Anhang 8
 |  | RAC 47 |  |
 | Doral B |  |  |
 |  | RAC 13 |  |
+| Durize N |  | Rouge de Fully |
+|  | RAC 105 | VS 28 |
 | Galotta N |  |  |
 |  | RAC 29 |  |
 | Gamarello |  |  |
@@ -983,6 +976,7 @@ Anhang 8
 |  | RAC 55 |  |
 | Gamay de Chaudenay N |  | Färbertraube/Gamay teinturier |
 |  | RAC 37 |  |
+|  | RAC 104 |  |
 | Garanoir N |  |  |
 |  | RAC 15 |  |
 | Gewürztraminer RS |  | Roter Traminer/Savagnin rose aromatique/<br>Traminer |
@@ -995,6 +989,8 @@ Anhang 8
 |  | RAC 38 |  |
 | Johanniter B |  |  |
 |  | FR 340 |  |
+| Lafnetscha B |  |  |
+|  | RAC 103 |  |
 | Malbec N |  |  |
 |  | RAC 86 |  |
 | Mara N |  |  |
@@ -1015,11 +1011,17 @@ Anhang 8
 |  | RAC 65 |  |
 |  | RAC 77 |  |
 | Müller-Thurgau B |  | Riesling x Sylvaner |
+|  | A.12 |  |
+|  | A.15 |  |
 |  | FR1 |  |
 |  | FR2 |  |
 |  | FR3 |  |
 |  | RAC 48 |  |
 |  | RAC 79 |  |
+| Muscat à petits grains blancs B |  | Muscat blanc, Muscat en Valais |
+|  | RAC 106 | VS 104 |
+| Muscat vert B |  | Moscato giallo, Muscat du Pays, Muscat Italien,<br>Goldmuskateller |
+|  | RAC 107 |  |
 | Nerolo |  |  |
 |  | RAC 54 |  |
 | Pinot blanc B |  | Weissburgunder/Weisser Burgunder/<br>Pinot bianco |
@@ -1033,6 +1035,8 @@ Anhang 8
 |  | RAC 57 |  |
 |  | RAC 58 |  |
 | Pinot noir N |  | Blauburgunder/Blauer Burgunder/Blauer <br>Spätburgunder/Clevner/Frühburgunder/Klevner/<br>Pinot nero |
+|  | A.15.22 |  |
+|  | A.21.07 |  |
 |  | FAW 1 |  |
 |  | RAC 11 |  |
 |  | RAC 12 |  |
@@ -1050,6 +1054,8 @@ Anhang 8
 |  | RAC 80 |  |
 | Räuschling B |  |  |
 |  | RAC 49 |  |
+|  | RAC 101 |  |
+|  | RAC 102 |  |
 | Rheinriesling B |  | Weisser Riesling |
 |  | FR 52 |  |
 |  | Gm 239-25 |  |
@@ -1115,7 +1121,6 @@ Nebst dem Vermehrungsmaterial der folgenden Sorten darf auch das Vermehrungsmate
 | Dornfelder N |  |
 | Douce noire N | Corbeau |
 | Dunkelfelder N |  |
-| Durize N | Rouge de Fully |
 | Exalta B |  |
 | Fanny B |  |
 | Ferdinand de Lesseps B |  |
@@ -1141,10 +1146,8 @@ Nebst dem Vermehrungsmaterial der folgenden Sorten darf auch das Vermehrungsmate
 | Maréchal Foch N |  |
 | Marselan N |  |
 | Mondeuse N | Mondeuse noire |
-| Muscat à petits grains blancs B | Muscat blanc, Muscat en Valais, Seidentraube |
 | Muscat bleu N |  |
 | Muscat rouge à petits grains N | Muscat rouge |
-| Muscat vert B | Moscato giallo, Muscat du Pays, Muscat Italien, <br>Goldmuskateller |
 | Negrara Trentina N | Cabonera |
 | Nero N |  |
 | New York Muscat N |  |
@@ -1175,6 +1178,7 @@ Nebst dem Vermehrungsmaterial der folgenden Sorten darf auch das Vermehrungsmate
 | Scheurebe B |  |
 | Sémillon B |  |
 | Seyval blanc B |  |
+| Siramé |  |
 | Trollinger N | Blauer Trollinger, Schiava, Schiava gentile, <br>Schiava grossa, Vernatsch |
 | Uccelina nera N | Uva Uccelina, Uselina, Ucelina, Ocellino, Levantina, Uva Marina |
 | Uva Tosca N | Agrifone, Strozzaprete |
@@ -1191,11 +1195,10 @@ Anhang 9
 
 | Sortenbezeichnung | Darf in Verkehr gebracht werden bis |
 |---|---|
-| Dinkel/Triticum aestivum L. subsp. spelta (L.) Thell. |  |
-| Tauro | 30. November 2026 |
+| Dinkel/*Triticum aestivum* L. subsp. *spelta*(L.) Thell. |  |
 | Titan | 30. November 2027 |
-| Weichweizen (Weizen)/*Triticum aestivum*L. |  |
-| Pollux | 30. November 2026 |
+| Weichweizen (Weizen)*/Triticum aestivum*L. |  |
+| Scaro | 30. November 2028 |
 
 Anhang 10
 
@@ -1223,6 +1226,7 @@ Anhang 10
 | 263 | Institute for Agricultural and Fisheries Research (ILVO), Melle, BE |
 | 266 | Saaten-Zentrum Schöndorf, Weimar/Thür., DE |
 | 987 | ASUR Plant Breeding s.a.s., Estrées-Saint-Denis, FR |
+| 989 | Deutsche Saatveredelung AG, Lippstadt, DE |
 | 990 | Strube D&S GmbH, Söllingen, DE |
 | 992 | Betaseed GmbH, Frankfurt/Main, DE |
 
