@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Federal Act of 7 October 1983 on the Protection of the Environment (Environmental Protection Act, EPA)"
 short: "EPA"
 lang: "en"
-version: "2026-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20260801/en/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20260801-en-xml-3.xml"
+version: "2026-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20261201/en/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20261201-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Protection of the Environment
 
 (Environmental Protection Act, EPA)
 
-of 7 October 1983 (Last amended on 1 August 2026)
+of 7 October 1983 (Last amended on 1 December 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -1628,9 +1628,13 @@ If regulations relating to environmental protection enacted under other federal 
 
 Applications for payments towards the costs of measures under Article 32*e*<sup>bis</sup> paragraphs 3, 4 letter a, 5 and 12 shall in derogation from Article 36 of the Subsidies Act of 5 October 1990[^211] be assessed in accordance with the law applicable after the date on which the application is filed if work on the measures began or was already completed before the Amendment of 27 September 2024 comes into force. They must be filed with the Federal Office two years at the latest after the Amendment comes into force.
 
+###### Art. 65b[^212] Transitional provision of 19 June 2026
+
+Applications for payments towards the costs of measures under Article 32*e*<sup>bis</sup> paragraphs 10 and 11 shall, in derogation from Article 36 of the Subsidies Act of 5 October 1990[^213], be assessed in accordance with the law applicable after the date on which the application is filed if work on the measures began or was already completed before the Amendment of 27 September 2024[^214] came into force. They must be filed with the Federal Office two years at the latest after this provision comes into force.
+
 ###### Art. 66 Amendment of federal legislation
 
-…[^212]
+…[^215]
 
 ###### Art. 67 Referendum and commencement
 
@@ -1638,7 +1642,7 @@ Applications for payments towards the costs of measures under Article 32*e*<sup>
 
 <sup>2</sup> The Federal Council determines the commencement date.
 
-Commencement date: 1 January 1985[^213]
+Commencement date: 1 January 1985[^216]
 
 [^1]: SR 101
 [^2]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
@@ -1851,5 +1855,8 @@ Commencement date: 1 January 1985[^213]
 [^209]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^210]: Inserted by No I of the FA of 26 Sept. 2014 (AS 2015 865; BBl 2014 3673, 3685). Amended by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
 [^211]: SR 616.1
-[^212]: The amendments may be consulted under AS 1984 1122.
-[^213]: FCD of 12 Sept. 1984.
+[^212]: Inserted by No I of the FA of 19 June 2026, in force since 1 Dec. 2026 (AS 2026 688; BBl 2025 3443, 3534).
+[^213]: SR 616.1
+[^214]: AS 2025 178
+[^215]: The amendments may be consulted under AS 1984 1122.
+[^216]: FCD of 12 Sept. 1984.
