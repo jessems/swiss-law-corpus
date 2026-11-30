@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "737.1"
 title: "Gesetz über Wohnbau- und Eigentumsförderung"
 lang: "de"
-version: "2005-01-25"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/737.1/versions/3238/show_as_json"
+version: "2026-12-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/737.1/versions/3954/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15629"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Wohnbau- und Eigentumsförderung
 
 (GWE)
 
-vom 09.01.1992 (Stand 25.01.2005)
+vom 09.01.1992 (Stand 01.12.2026)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -44,14 +44,14 @@ als Gesetz:[^2]
 
 <sup>1</sup> Zuschüsse werden nach Anhörung des Gemeinderates von der zuständigen Stelle des Kantons zugesichert, wenn der Bund Leistungen nach eidgenössischem Wohnbau- und Eigentumsförderungsgesetz[^6] zusichert.\*
 
-<sup>2</sup> Der Eigentümer kann verpflichtet werden:
+<sup>2</sup> Die Eigentümerin oder der Eigentümer kann verpflichtet werden:\*
 
 - a) bei Eigentumswohnungen und Eigenheimen auf Verzinsung des investierten Eigenkapitals zu verzichten;
 - b) bei Mietwohnungen einen angemessenen Teil Personen zu vermieten, welche die Voraussetzungen nach eidgenössischem Wohnbau- und Eigentumsförderungsgesetz erfüllen.[^7]
 
 ###### Art. 4 2. Auszahlung
 
-<sup>1</sup> Zuschüsse werden für Wohnungen ausbezahlt, deren Bewohner die Voraussetzungen nach eidgenössischem Wohnbau- und Eigentumsförderungsgesetz[^8] erfüllen.
+<sup>1</sup> Zuschüsse werden für Wohnungen ausbezahlt, deren Bewohnerin oder Bewohner die Voraussetzungen nach eidgenössischem Wohnbau- und Eigentumsförderungsgesetz[^8] erfüllen.\*
 
 ###### Art. 5\* c) Höhe
 
@@ -59,17 +59,17 @@ als Gesetz:[^2]
 
 <sup>2</sup> Sie betragen 1,2 Prozent der Anlagekosten bei Zuschüssen nach Art. 2 Bst. c dieses Gesetzes vom 16. bis 20. Jahr.
 
-###### Art. 6 d) Empfänger
+###### Art. 6 d) Empfängerin oder Empfänger\*
 
-<sup>1</sup> Zuschüsse werden dem Eigentümer ausgerichtet.
+<sup>1</sup> Zuschüsse werden der Eigentümerin oder dem Eigentümer ausgerichtet.\*
 
 <sup>2</sup> Zuschüsse für Mietwohnungen zur Ergänzung der Zusatzverbilligung I des Bundes[^9] nach Art. 2 lit. a dieses Gesetzes werden einem Mietwohnungsfond zugewiesen.
 
 ###### Art. 7 e) Verwendung
 
-<sup>1</sup> Vermietet der Eigentümer die Wohnung, so ermässigt er den Mietzins um die erhaltenen Zuschüsse.
+<sup>1</sup> Vermietet die Eigentümerin oder der Eigentümer die Wohnung, so ermässigt sie oder er den Mietzins um die erhaltenen Zuschüsse.\*
 
-<sup>2</sup> Bei Eigentumswohnungen und Eigenheimen verwendet er die Hälfte der vom Bund ausgerichteten Zusatzverbilligungen[^10] und die Zuschüsse nach Art. 2 lit. a dieses Gesetzes zur zusätzlichen Rückzahlung grundpfändlich sichergestellter Darlehen.
+<sup>2</sup> Bei Eigentumswohnungen und Eigenheimen verwendet sie oder er die Hälfte der vom Bund ausgerichteten Zusatzverbilligungen[^10] und die Zuschüsse nach Art. 2 lit. a dieses Gesetzes zur zusätzlichen Rückzahlung grundpfändlich sichergestellter Darlehen.\*
 
 ###### Art. 8\* f) Finanzierung 1. Beteiligung
 
@@ -87,13 +87,15 @@ als Gesetz:[^2]
 
 <sup>2</sup> Zuschüsse nach Art. 2 Bst. c dieses Gesetzes werden vom 21. bis 25. Jahr dem Mietwohnungsfonds nach Art. 6 Abs. 2 dieses Gesetzes entnommen.
 
+<sup>3</sup> Der Mietwohnungsfonds wird innert sechs Monaten nach Vollzugsbeginn des II. Nachtrags vom 10. November 2026 zu diesem Gesetz aufgelöst. Das darin befindliche Vermögen wird anteilmässig an den Kanton und die betreffenden politischen Gemeinden ausbezahlt. Die Anteile der politischen Gemeinden am Vermögen bemessen sich nach den vom Bundesamt für Wohnungswesen genehmigten Anlagekosten je Wohnung.\*
+
 ###### Art. 11\* Mietzins- und Finanzierungsplan
 
 <sup>1</sup> Die zuständige Stelle des Kantons[^12] erstellt für 25 Jahre den Mietzins- und Finanzierungsplan für die nach diesem Gesetz geförderten Wohnungen.
 
 ###### Art. 12\* Prüfung
 
-<sup>1</sup> Die politische Gemeinde prüft nach jeder neuen Veranlagung für die direkte Bundessteuer, ob die Bewohner der nach diesem Gesetz geförderten Wohnungen die Voraussetzungen nach eidgenössischem Wohnbau- und Eigentumsförderungsgesetz[^13] erfüllen.
+<sup>1</sup> Die politische Gemeinde prüft nach jeder neuen Veranlagung für die direkte Bundessteuer, ob die Bewohnerinnen oder Bewohner der nach diesem Gesetz geförderten Wohnungen die Voraussetzungen nach eidgenössischem Wohnbau- und Eigentumsförderungsgesetz[^13] erfüllen.\*
 
 <sup>2</sup> Sie teilt das Ergebnis der zuständigen Stelle des Kantons[^14] mit.
 
@@ -105,7 +107,7 @@ als Gesetz:[^2]
 
 <sup>1</sup> Zur Sicherung des Zweckentfremdungsverbots steht der politischen Gemeinde subsidiär zum Bund ein gesetzliches Kaufs- und Vorkaufsrecht in der Höhe der Selbstkosten zu.
 
-<sup>2</sup> Kaufs- und Vorkaufsrecht können Trägern des gemeinnützigen Wohnungsbaus abgetreten werden.
+<sup>2</sup> Kaufs- und Vorkaufsrecht können Trägerinnen oder Trägern des gemeinnützigen Wohnungsbaus abgetreten werden.\*
 
 ###### Art. 15 c) Anmerkung
 
@@ -148,12 +150,21 @@ nGS 28–18
 | Art. 1 | geändert | 40–29 | 25.01.2005 | *keine Angabe* |
 | Art. 3 | geändert | 40–29 | 25.01.2005 | *keine Angabe* |
 | Art. 3, Abs. 1 | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
+| Art. 3, Abs. 2 | geändert | 2026-057 | 10.11.2026 | 01.12.2026 |
+| Art. 4, Abs. 1 | geändert | 2026-057 | 10.11.2026 | 01.12.2026 |
 | Art. 5 | geändert | 40–29 | 25.01.2005 | *keine Angabe* |
+| Art. 6 | Artikeltitel geändert | 2026-057 | 10.11.2026 | 01.12.2026 |
+| Art. 6, Abs. 1 | geändert | 2026-057 | 10.11.2026 | 01.12.2026 |
+| Art. 7, Abs. 1 | geändert | 2026-057 | 10.11.2026 | 01.12.2026 |
+| Art. 7, Abs. 2 | geändert | 2026-057 | 10.11.2026 | 01.12.2026 |
 | Art. 8 | geändert | 40–29 | 25.01.2005 | *keine Angabe* |
 | Art. 9 | geändert | 40–29 | 25.01.2005 | *keine Angabe* |
 | Art. 10 | geändert | 40–29 | 25.01.2005 | *keine Angabe* |
+| Art. 10, Abs. 3 | eingefügt | 2026-057 | 10.11.2026 | 01.12.2026 |
 | Art. 11 | geändert | 40–29 | 25.01.2005 | *keine Angabe* |
 | Art. 12 | geändert | 40–29 | 25.01.2005 | *keine Angabe* |
+| Art. 12, Abs. 1 | geändert | 2026-057 | 10.11.2026 | 01.12.2026 |
+| Art. 14, Abs. 2 | geändert | 2026-057 | 10.11.2026 | 01.12.2026 |
 | Art. 18 | geändert | 40–29 | 25.01.2005 | *keine Angabe* |
 | Art. 20 | geändert | 40–29 | 25.01.2005 | *keine Angabe* |
 
@@ -173,6 +184,15 @@ nGS 28–18
 | 25.01.2005 | *keine Angabe* | Art. 12 | geändert | 40–29 |
 | 25.01.2005 | *keine Angabe* | Art. 18 | geändert | 40–29 |
 | 25.01.2005 | *keine Angabe* | Art. 20 | geändert | 40–29 |
+| 10.11.2026 | 01.12.2026 | Art. 3, Abs. 2 | geändert | 2026-057 |
+| 10.11.2026 | 01.12.2026 | Art. 4, Abs. 1 | geändert | 2026-057 |
+| 10.11.2026 | 01.12.2026 | Art. 6 | Artikeltitel geändert | 2026-057 |
+| 10.11.2026 | 01.12.2026 | Art. 6, Abs. 1 | geändert | 2026-057 |
+| 10.11.2026 | 01.12.2026 | Art. 7, Abs. 1 | geändert | 2026-057 |
+| 10.11.2026 | 01.12.2026 | Art. 7, Abs. 2 | geändert | 2026-057 |
+| 10.11.2026 | 01.12.2026 | Art. 10, Abs. 3 | eingefügt | 2026-057 |
+| 10.11.2026 | 01.12.2026 | Art. 12, Abs. 1 | geändert | 2026-057 |
+| 10.11.2026 | 01.12.2026 | Art. 14, Abs. 2 | geändert | 2026-057 |
 
 [^1]: ABl 1991, 513.
 [^2]: Abgekürzt GWE. nGS 28–18. Vom Grossen Rat erlassen am 27. November 1991; nach unbenützter Referendumsfrist rechtsgültig geworden am 9. Januar 1992; in Vollzug ab 1. März 1993.
