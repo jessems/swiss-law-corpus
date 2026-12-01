@@ -3,57 +3,42 @@ jurisdiction: "VD"
 number: "800.032.1"
 title: "ARRÊTÉ fixant les émoluments prévus par le décret du 29 septembre 2015 sur la régulation des équipements médico-techniques lourds"
 lang: "fr"
-version: "2020-12-15"
-source: "https://www.lexfind.ch/tolv/200726/fr"
+version: "2026-12-02"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/800.032.1?id=aef13025-5235-4d66-87c4-88cdb395c7eb"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24340"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 15.12.2020 (Actuelle)
-Document généré le : 26.03.2021
-
 ARRÊTÉ
-800.032.1
-fixant les émoluments prévus par le décret
-du 29 septembre 2015 sur la régulation des équipements
-médico-techniques lourds
+
+fixant les émoluments prévus par le décret du 29 septembre 2015 sur la régulation des équipements médico-techniques lourds
+
 (AE-REMTL)
-du 9 décembre 2015
+
+du 2 décembre 2026
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu le décret du 29 septembre 2015 sur la régulation des équipements médico-techniques
-lourds
+
+vu le décret du 29 septembre 2015 sur la régulation des équipements médico-techniques lourds[^1]
+
 vu le préavis du Département de la santé et de l'action sociale
+
 arrête
-Art. 1
 
-But
+###### Art. 1 But
 
-1 Le présent arrêté fixe le montant des émoluments prévus à l'article 10 du décret
+<sup>1</sup> Le présent arrêté fixe le montant des émoluments prévus à l'article 10 du décret du 29 septembre 2015 sur la régulation des équipements médico-techniques lourds[^1] (ci-après : décret).
 
-du 29 septembre 2015 sur la régulation des équipements médico-techniques lourds (ci-après : décret).
+###### Art. 2 Émoluments
 
-Art. 2
+<sup>1</sup> Le refus ou la délivrance d'une autorisation en application du décret donne lieu à la perception d'un émolument à charge du requérant d'un montant maximal de CHF 3'000.-.
 
-Emoluments
+<sup>2</sup> L'autorité compétente pour la fixation de l'émolument est celle qui statue sur la demande d'autorisation.
 
-1 Le refus ou la délivrance d'une autorisation en application du décret donne lieu à la perception d'un
+###### Art. 3 Mise en vigueur
 
-émolument à charge du requérant d'un montant maximal de CHF 3'000.-.
+<sup>1</sup> Le Département de la santé et de l'action sociale est chargé de l'exécution du présent arrêté qui entre en vigueur le jour de son adoption par le Conseil d'Etat et échoit le jour de fin de validité du décret.
 
-2 L'autorité compétente pour la fixation de l'émolument est celle qui statue sur la demande
+<sup>2</sup> Le présent arrêté s'applique aux requêtes déposées entre le 15 décembre 2025 et son entrée en vigueur.
 
-d'autorisation.
-
-Art. 3
-
-Mise en vigueur 1
-
-1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent arrêté qui entre
-
-en vigueur le 15 décembre 2015 pour une durée de dix ans.
-
-1
-
-Modifié par le arrêté du 17.03.2021 entré en vigueur le 15.12.2020
-
-1
+[^1]: Décret du 29.09.2015 sur la régulation des équipements médico-techniques lourds (BLV 800.032)
