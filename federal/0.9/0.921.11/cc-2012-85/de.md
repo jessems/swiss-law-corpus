@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/85"
 title: "Internationales Tropenholz-Übereinkommen von 2006 vom 27. Januar 2006 (mit Anlagen)"
 lang: "de"
-version: "2026-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20260527/de/xml/fedlex-data-admin-ch-eli-cc-2012-85-20260527-de-xml.xml"
+version: "2026-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20261207/de/xml/fedlex-data-admin-ch-eli-cc-2012-85-20261207-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 27. April 2007
 
 Für die Schweiz in Kraft getreten am 7. Dezember 2011
 
-(Stand am 27. Mai 2026)
+(Stand am 7. Dezember 2026)
 
 *Präambel*
 
@@ -599,7 +599,7 @@ Der Rat regelt die Kontenabrechnung mit einem Mitglied, das als Vertragspartei d
 
 ###### Art. 44 Geltungsdauer, Verlängerung und Ausserkrafttreten
 
-<sup>1.</sup> Dieses Übereinkommen bleibt für einen Zeitabschnitt von zehn Jahren nach seinem Inkrafttreten in Kraft[^9], sofern der Rat nicht durch besondere Abstimmung nach Artikel 12 beschliesst, es aufgrund des vorliegenden Artikels zu verlängern, neu auszuhandeln oder ausser Kraft zu setzen.
+<sup>1.</sup> Dieses Übereinkommen bleibt für einen Zeitabschnitt von zehn Jahren nach seinem Inkrafttreten in Kraft, sofern der Rat nicht durch besondere Abstimmung nach Artikel 12 beschliesst, es aufgrund des vorliegenden Artikels zu verlängern, neu auszuhandeln oder ausser Kraft zu setzen.[^9]
 
 <sup>2.</sup> Der Rat kann durch besondere Abstimmung nach Artikel 12 beschliessen, dieses Übereinkommen zweimal und zwar um einen ersten Zeitabschnitt von fünf Jahren und um einen weiteren Zeitabschnitt von drei Jahren zu verlängern.
 
@@ -825,7 +825,7 @@ Geltungsbereich am 27. Mai 2026
 | Vietnam | 10. April | 2014 B | 10. April | 2014 |
 | Zentralafrikanische Republik | 4. November | 2014 | 4. November | 2014 |
 | Zypern | 9. Juli | 2010 | 7. Dezember | 2011 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Hong Kong.<sup>b</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland.<sup>c</sup> Das Übereinkommen gilt nicht für Tokelau.<sup>d</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Hong Kong<sup>b</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland.<sup>c</sup> Das Übereinkommen gilt nicht für Tokelau.<sup>d</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 2012 549
 [^2]: [AS 1991 1827]
@@ -835,4 +835,4 @@ Geltungsbereich am 27. Mai 2026
 [^6]: SR 0.451.1
 [^7]: SR 0.120
 [^8]: ITTO
-[^9]: Mit dem anlässlich seiner siebenundfünfzigsten Tagung vom 3. Dez. 2021 angenommenen Beschluss 4 (LVII) hat der Internationale Tropenholzrat beschlossen, das Übereink. gemäss Art. 44 Abs. 2 bis zum 6. Dez. 2026 zu verlängern (AS 2022 31).
+[^9]: Gemäss Art. 44 Abs. 2 vom Internationalen Tropenholzrat mit Beschluss 4 (LVII) vom 3. Dez. 2021 verlängert bis zum 6. Dez. 2026 (AS 2022 31) und mit Beschluss 1 (LIX.1) vom 27. Mai 2024 verlängert bis zum 6. Dez. 2029 (AS 2024 368).
