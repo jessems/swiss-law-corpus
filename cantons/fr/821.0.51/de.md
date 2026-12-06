@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.51"
 title: "Verordnung über die Inbetriebnahme schwerer technischer und anderer spitzenmedizinischer Ausrüstungen"
 lang: "de"
-version: "2021-12-07"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.51/versions/7009/show_as_json"
+version: "2026-12-07"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.51/versions/8749/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6644"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Inbetriebnahme schwerer technischer und anderer spitzenmedizinischer Ausrüstungen
 
-vom 14.03.2016 (Fassung in Kraft getreten am 07.12.2021)
+vom 14.03.2016 (Fassung in Kraft getreten am 07.12.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -54,7 +54,7 @@ beschliesst:
 
 ###### Art. 5 Geltungsdauer
 
-<sup>1</sup> Diese Verordnung gilt bis 31. Dezember 2026.
+<sup>1</sup> Diese Verordnung gilt bis 31. Dezember 2028.
 
 2016_040
 
@@ -67,6 +67,7 @@ beschliesst:
 | 07.12.2021 | Art. 4 Abs. 3 | geändert | 07.12.2021 | 2021_168 |
 | 07.12.2021 | Art. 5 | Titel geändert | 07.12.2021 | 2021_168 |
 | 07.12.2021 | Art. 5 Abs. 1 | geändert | 07.12.2021 | 2021_168 |
+| 07.12.2026 | Art. 5 Abs. 1 | geändert | 07.12.2026 | 2026_104 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -77,3 +78,4 @@ beschliesst:
 | Art. 5 | geändert | 11.12.2017 | 01.01.2018 | 2017_112 |
 | Art. 5 | Titel geändert | 07.12.2021 | 07.12.2021 | 2021_168 |
 | Art. 5 Abs. 1 | geändert | 07.12.2021 | 07.12.2021 | 2021_168 |
+| Art. 5 Abs. 1 | geändert | 07.12.2026 | 07.12.2026 | 2026_104 |

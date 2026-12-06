@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.51"
 title: "Verordnung über die Inbetriebnahme schwerer technischer und anderer spitzenmedizinischer Ausrüstungen"
 lang: "fr"
-version: "2021-12-07"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.51/versions/7009/show_as_json"
+version: "2026-12-07"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.51/versions/8749/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6644"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la mise en service d'équipements techniques lourds et d'autres équipements de médecine de pointe
 
-du 14.03.2016 (version entrée en vigueur le 07.12.2021)
+du 14.03.2016 (version entrée en vigueur le 07.12.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -54,7 +54,7 @@ Arrête:
 
 ###### Art. 5 Durée de validité
 
-<sup>1</sup> La présente ordonnance porte effet jusqu'au 31 décembre 2026.
+<sup>1</sup> La présente ordonnance porte effet jusqu'au 31 décembre 2028.
 
 2016_040
 
@@ -67,6 +67,7 @@ Arrête:
 | 07.12.2021 | Art. 4 al. 3 | modifié | 07.12.2021 | 2021_168 |
 | 07.12.2021 | Art. 5 | titre modifié | 07.12.2021 | 2021_168 |
 | 07.12.2021 | Art. 5 al. 1 | modifié | 07.12.2021 | 2021_168 |
+| 07.12.2026 | Art. 5 al. 1 | modifié | 07.12.2026 | 2026_104 |
 
 # Tableau des modifications – Par article
 
@@ -77,3 +78,4 @@ Arrête:
 | Art. 5 | modifié | 11.12.2017 | 01.01.2018 | 2017_112 |
 | Art. 5 | titre modifié | 07.12.2021 | 07.12.2021 | 2021_168 |
 | Art. 5 al. 1 | modifié | 07.12.2021 | 07.12.2021 | 2021_168 |
+| Art. 5 al. 1 | modifié | 07.12.2026 | 07.12.2026 | 2026_104 |
