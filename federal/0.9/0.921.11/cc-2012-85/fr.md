@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/85"
 title: "Accord international de 2006 sur les bois tropicaux, du 27 janvier 2006 (avec annexes)"
 lang: "fr"
-version: "2026-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20260527/fr/xml/fedlex-data-admin-ch-eli-cc-2012-85-20260527-fr-xml.xml"
+version: "2026-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20261207/fr/xml/fedlex-data-admin-ch-eli-cc-2012-85-20261207-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 27 avril 2007
 
 Entré en vigueur pour la Suisse le 7 décembre 2011
 
-(État le 27 mai 2026)
+(État le 7 décembre 2026)
 
 *Préambule*
 
@@ -805,18 +805,18 @@ Champ d’application le 27 mai 2026
 | Panama | 14 février | 2008 | 7 décembre | 2011 |
 | Papouasie-Nouvelle-Guinée | 16 décembre | 2010 | 7 décembre | 2011 |
 | Pays-Bas <sup>d</sup> | 30 septembre | 2009 | 7 décembre | 2011 |
+| Pérou | 16 juin | 2010 | 7 décembre | 2011 |
 | Philippines | 8 juillet | 2009 | 7 décembre | 2011 |
 | Pologne | 5 novembre | 2010 | 7 décembre | 2011 |
 | Portugal | 17 décembre | 2009 | 7 décembre | 2011 |
-| Pérou | 16 juin | 2010 | 7 décembre | 2011 |
-| Roumanie | 17 décembre | 2009 | 7 décembre | 2011 |
-| Royaume-Uni | 5 mars | 2009 | 7 décembre | 2011 |
 | République centrafricaine | 4 novembre | 2014 | 4 novembre | 2014 |
 | République tchèque | 17 décembre | 2009 | 7 décembre | 2011 |
+| Roumanie | 17 décembre | 2009 | 7 décembre | 2011 |
+| Royaume-Uni | 5 mars | 2009 | 7 décembre | 2011 |
 | Slovaquie | 17 décembre | 2009 | 7 décembre | 2011 |
 | Slovénie | 17 décembre | 2009 | 7 décembre | 2011 |
-| Suisse | 27 avril | 2007 | 7 décembre | 2011 |
 | Suède | 28 octobre | 2008 | 7 décembre | 2011 |
+| Suisse | 27 avril | 2007 | 7 décembre | 2011 |
 | Suriname | 28 février | 2014 A | 28 février | 2014 |
 | Thaïlande | 1<sup>er</sup> septembre | 2015 A | 1<sup>er</sup> septembre | 2015 |
 | Trinité-et-Tobago | 5 novembre | 2012 A | 5 janvier | 2012 |
@@ -832,4 +832,4 @@ Champ d’application le 27 mai 2026
 [^5]: RS 0.451.43
 [^6]: RS 0.451.1
 [^7]: RS 0.120
-[^8]: Par Décision 4 (LVII), adoptée lors de sa cinquante-septième session le 3 déc. 2021, le Conseil international des bois tropicaux a décidé, conformément au deuxième paragraphe de l’art. 44, de proroger l’Accord jusqu’au 6 déc. 2026 (RO 2022 31).
+[^8]: Par Décision 4 (LVII), adoptée lors de sa cinquante-septième session le 3 déc. 2021, le Conseil international des bois tropicaux a décidé, conformément au deuxième paragraphe de l’art. 44, de proroger l’Accord jusqu’au 6 déc. 2026 (RO 2022 31), puis, par Décision 1 (LIX.1), adoptée le 27 mai 2024, jusqu’au 6 déc. 2029 (RO 2024 368).
