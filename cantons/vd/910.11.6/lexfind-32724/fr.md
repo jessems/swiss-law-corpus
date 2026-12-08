@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "910.11.6"
 title: "RÈGLEMENT fixant les conditions à l'octroi d'un soutien financier cantonal à une production laitière différenciée"
 lang: "fr"
-version: "2022-11-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/95bf4825-a5bf-4f84-8c33-37c88732ce0a/html"
+version: "2026-12-09"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/910.11.6?id=46d0afda-a583-40f1-838f-4b4daba318f6"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32724"
 format: "portal-html"
 ---
@@ -156,6 +156,8 @@ arrête
 <sup>1</sup> Le présent règlement, y compris le versement des aides financières, échoit le 31 décembre 2023.
 
 <sup>2</sup> La durée de validité du présent règlement est prolongée jusqu'au 31 décembre 2025.
+
+<sup>3</sup> La durée de validité du présent règlement est prolongée jusqu'au 31 décembre 2027.
 
 [^1]: Loi du 07.09.2010 sur l'agriculture vaudoise (BLV 910.03)
 [^2]: Règlement du 15.12.2010 d'application de la loi sur l'agriculture vaudoise (BLV 910.03.1)
