@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.41.11"
 title: "Beschluss über die Bekämpfung übertragbarer Krankheiten und weitere gesundheitspolizeiliche Massnahmen"
 lang: "fr"
-version: "2014-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.41.11/versions/6310/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.41.11/versions/8767/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4646"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté sur la lutte contre les maladies transmissibles et autres mesures de police sanitaire
 
-du 05.12.2000 (version entrée en vigueur le 01.05.2014)
+du 05.12.2000 (version entrée en vigueur le 11.12.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -47,7 +47,7 @@ Arrête:
 
 <sup>1</sup> Le Service du médecin cantonal établit un tableau des maladies transmissibles qui nécessitent l'éviction d'un enfant placé en structure d'accueil préscolaire ou soumis à la scolarité obligatoire. Le tableau contient également la durée et les autres modalités de l'éviction en fonction de la maladie. Il tient compte des recommandations intercantonales en la matière.
 
-<sup>2</sup> Le Service du médecin cantonal tient le tableau à la disposition des personnes responsables des structures d'accueil extrafamilial ainsi que des enseignants et enseignantes. Il le publie de manière adéquate, notamment sur son site Internet.
+<sup>2</sup> Le Service du médecin cantonal tient le tableau à la disposition des personnes responsables des structures d'accueil extrafamilial ainsi que des enseignants et enseignantes. Il le publie de manière adéquate, notamment sur ses pages internet.
 
 <sup>3</sup> Pour les maladies transmissibles qui ne sont pas inscrites au tableau mentionné à l'alinéa 1, le ou la médecin cantonal-e peut émettre des instructions quant au traitement nécessaire et à la durée des évictions scolaires.
 
@@ -126,6 +126,7 @@ BL/AGS 2000 f 784 / d 764
 | 03.12.2012 | Art. 2 | modifié | 01.01.2013 | 2012_115 |
 | 03.12.2012 | Art. 10 | modifié | 01.01.2013 | 2012_115 |
 | 08.04.2014 | Art. 10 | abrogé | 01.05.2014 | 2014_038 |
+| 09.12.2026 | Art. 3 al. 2 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
@@ -140,6 +141,7 @@ BL/AGS 2000 f 784 / d 764
 | Art. 3 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 3 | modifié | 18.12.2007 | 01.01.2008 | 2007_142 |
 | Art. 3 | modifié | 27.09.2011 | 01.10.2011 | 2011_090 |
+| Art. 3 al. 2 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Art. 4 | modifié | 18.12.2007 | 01.01.2008 | 2007_142 |
 | Art. 4 | modifié | 27.09.2011 | 01.10.2011 | 2011_090 |
 | Art. 5 | modifié | 18.12.2007 | 01.01.2008 | 2007_142 |

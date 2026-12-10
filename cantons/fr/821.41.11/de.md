@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.41.11"
 title: "Beschluss über die Bekämpfung übertragbarer Krankheiten und weitere gesundheitspolizeiliche Massnahmen"
 lang: "de"
-version: "2014-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.41.11/versions/6310/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.41.11/versions/8767/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4646"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Bekämpfung übertragbarer Krankheiten und weitere gesundheitspolizeiliche Massnahmen
 
-vom 05.12.2000 (Fassung in Kraft getreten am 01.05.2014)
+vom 05.12.2000 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>1</sup> Das Kantonsarztamt erstellt eine Tabelle der übertragbaren Krankheiten, bei deren Auftreten das betroffene Kind vom Besuch der familienergänzenden Betreuungseinrichtung oder der Schule ausgeschlossen werden muss. Die Tabelle enthält auch die Dauer und die übrigen Modalitäten des Ausschlusses je nach Krankheit. Sie berücksichtigt die einschlägigen interkantonalen Empfehlungen.
 
-<sup>2</sup> Das Kantonsarztamt hält die Tabelle für die verantwortlichen Personen der familienergänzenden Betreuungseinrichtungen und die Lehrpersonen bereit. Es veröffentlicht sie in geeigneter Weise, namentlich auf seiner Website.
+<sup>2</sup> Das Kantonsarztamt hält die Tabelle für die verantwortlichen Personen der familienergänzenden Betreuungseinrichtungen und die Lehrpersonen bereit. Es veröffentlicht sie in geeigneter Weise, namentlich auf seinen Internetseiten.
 
 <sup>3</sup> Bei übertragbaren Krankheiten, die in der Tabelle nach Absatz 1 nicht aufgeführt sind, kann die Kantonsärztin oder der Kantonsarzt Weisungen für die nötige Behandlung und die Dauer des Schulausschlusses erlassen.
 
@@ -126,6 +126,7 @@ BL/AGS 2000 f 784 / d 764
 | 03.12.2012 | Art. 2 | geändert | 01.01.2013 | 2012_115 |
 | 03.12.2012 | Art. 10 | geändert | 01.01.2013 | 2012_115 |
 | 08.04.2014 | Art. 10 | aufgehoben | 01.05.2014 | 2014_038 |
+| 09.12.2026 | Art. 3 Abs. 2 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -140,6 +141,7 @@ BL/AGS 2000 f 784 / d 764
 | Art. 3 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 3 | geändert | 18.12.2007 | 01.01.2008 | 2007_142 |
 | Art. 3 | geändert | 27.09.2011 | 01.10.2011 | 2011_090 |
+| Art. 3 Abs. 2 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Art. 4 | geändert | 18.12.2007 | 01.01.2008 | 2007_142 |
 | Art. 4 | geändert | 27.09.2011 | 01.10.2011 | 2011_090 |
 | Art. 5 | geändert | 18.12.2007 | 01.01.2008 | 2007_142 |
