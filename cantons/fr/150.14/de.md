@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.14"
 title: "Reglement des Kantonsgerichts über den elektronischen Rechtsverkehr im verwaltungsrechtlichen Verfahren"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.14/versions/8408/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.14/versions/8756/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6680"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement des Kantonsgerichts über den elektronischen Rechtsverkehr im verwaltungsrechtlichen Verfahren
 
-vom 14.09.2017 (Fassung in Kraft getreten am 01.01.2018)
+vom 14.09.2017 (Fassung in Kraft getreten am 11.12.2026)
 
 Das Kantonsgericht des Kantons Freiburg
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### Art. 2 Eintrag auf einer Zustellplattform
 
-<sup>1</sup> Parteien, die elektronisch kommunizieren möchten, müssen sich auf einer anerkannten Plattform für die sichere Zustellung eintragen, wie sie auf der Website des Kantonsgerichts veröffentlicht ist.
+<sup>1</sup> Parteien, die elektronisch kommunizieren möchten, müssen sich auf einer anerkannten Plattform für die sichere Zustellung eintragen, wie sie auf den Internetseiten des Kantonsgerichts veröffentlicht ist.
 
 <sup>2</sup> Der Eintrag auf einer anerkannten Plattform für die sichere Zustellung gilt als Einverständnis, dass Zustellungen auf elektronischem Weg erfolgen können.
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### Art. 4 Offizielle elektronische Adresse der Behörden
 
-<sup>1</sup> Die elektronischen Eingaben und die Beilagen müssen an die auf der Website des Kantonsgerichts veröffentlichten elektronischen Adressen gesendet werden.
+<sup>1</sup> Die elektronischen Eingaben und die Beilagen müssen an die auf den Internetseiten des Kantonsgerichts veröffentlichten elektronischen Adressen gesendet werden.
 
 ###### Art. 5 Einhaltung der Fristen
 
@@ -98,11 +98,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 14.09.2017 | Erlass | Grunderlass | 01.01.2018 | 2018_002 |
+| 09.12.2026 | Art. 2 Abs. 1 | geändert | 11.12.2026 | 2026_105 |
+| 09.12.2026 | Art. 4 Abs. 1 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.09.2017 | 01.01.2018 | 2018_002 |
+| Art. 2 Abs. 1 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
+| Art. 4 Abs. 1 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
 
 [^1]: SR 943.03
