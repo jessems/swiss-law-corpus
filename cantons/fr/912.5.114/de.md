@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.5.114"
 title: "Verordnung ILFD über Bekämpfungsmassnahmen bei einem Befall mit dem Asiatischen Laubholzbockkäfer"
 lang: "de"
-version: "2024-11-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.114/versions/8059/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.114/versions/8769/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6565"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung ILFD über Bekämpfungsmassnahmen bei einem Befall mit dem Asiatischen Laubholzbockkäfer
 
-vom 10.10.2024 (Fassung in Kraft getreten am 01.11.2024)
+vom 10.10.2024 (Fassung in Kraft getreten am 11.12.2026)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -75,7 +75,7 @@ beschliesst:
 
 <sup>3</sup> Bei der Gebietsabgrenzung werden die Schwere des Befalls, die Eigenschaften des Geländes und praktische Aspekte für die Durchführung der Bekämpfungsmassnahmen berücksichtigt. Die effektive Fläche der einzelnen Zonen hängt von diesen Kriterien ab. Bei der Grössenordnung nach Absatz 2 handelt es sich um einen Richtwert.
 
-<sup>4</sup> Die Liste der Hauptwirtspflanzen wird vom WNA festgelegt und auf der Website des WNA veröffentlicht.
+<sup>4</sup> Die Liste der Hauptwirtspflanzen wird vom WNA festgelegt und auf den Internetseiten des WNA veröffentlicht.
 
 <sup>5</sup> Der Übersichtsplan, die darin enthaltenen Zonen und die Liste der Hauptwirtspflanzen werden entsprechend der Entwicklung der Situation angepasst.
 
@@ -146,9 +146,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 10.10.2024 | Erlass | Grunderlass | 01.11.2024 | 2024_072 |
+| 09.12.2026 | Art. 2 Abs. 4 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 10.10.2024 | 01.11.2024 | 2024_072 |
+| Art. 2 Abs. 4 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |

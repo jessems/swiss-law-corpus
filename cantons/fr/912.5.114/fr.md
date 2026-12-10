@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.5.114"
 title: "Verordnung ILFD über Bekämpfungsmassnahmen bei einem Befall mit dem Asiatischen Laubholzbockkäfer"
 lang: "fr"
-version: "2024-11-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.114/versions/8059/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.114/versions/8769/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6565"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DIAF instituant des mesures de lutte en cas d'attaque par le capricorne asiatique
 
-du 10.10.2024 (version entrée en vigueur le 01.11.2024)
+du 10.10.2024 (version entrée en vigueur le 11.12.2026)
 
 La Direction des institutions, de l'agriculture et des forêts
 
@@ -75,7 +75,7 @@ Adopte ce qui suit:
 
 <sup>3</sup> Les zones sont délimitées en tenant compte de la gravité de l'infestation, des caractéristiques du terrain et des aspects pratiques pour mener à bien les mesures de lutte. La surface effective de chacune des zones dépend de ces critères. L'ordre de grandeur indiqué à l'alinéa 2 est indicatif.
 
-<sup>4</sup> La liste des plantes hôtes prioritaires est fixée par le SFN et publiée sur le site internet du SFN.
+<sup>4</sup> La liste des plantes hôtes prioritaires est fixée par le SFN et publiée sur les pages internet du SFN.
 
 <sup>5</sup> Le plan de situation, les zones y figurant ainsi que la liste des plantes hôtes prioritaires sont adaptés selon l'évolution de la situation.
 
@@ -146,9 +146,11 @@ Adopte ce qui suit:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 10.10.2024 | Acte | acte de base | 01.11.2024 | 2024_072 |
+| 09.12.2026 | Art. 2 al. 4 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 10.10.2024 | 01.11.2024 | 2024_072 |
+| Art. 2 al. 4 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
