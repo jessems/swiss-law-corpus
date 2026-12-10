@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.11"
 title: "Reglement für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht"
 lang: "fr"
-version: "2025-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/8549/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/8761/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement relatif au personnel enseignant de la Direction de la formation et de
 
 (RPEns)
 
-du 14.03.2016 (version entrée en vigueur le 01.08.2025)
+du 14.03.2016 (version entrée en vigueur le 11.12.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -76,7 +76,7 @@ Arrête:
 
 ###### Art. 7 Publication
 
-<sup>1</sup> La mise au concours est publiée sur le site Internet de la Direction.
+<sup>1</sup> La mise au concours est publiée sur les pages Internet de la Direction.
 
 <sup>2</sup> Elle peut être étendue à d'autres sites Internet, à des journaux ou à des revues spécialisées.
 
@@ -509,6 +509,7 @@ Arrête:
 | 04.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_026 |
 | 17.06.2025 | Art. 2 al. 2 | modifié | 01.08.2025 | 2025_038 |
 | 17.06.2025 | Art. 31 al. 1, b) | modifié | 01.08.2025 | 2025_038 |
+| 09.12.2026 | Art. 7 al. 1 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
@@ -519,6 +520,7 @@ Arrête:
 | Art. 2 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 2 al. 2 | modifié | 17.06.2025 | 01.08.2025 | 2025_038 |
 | Art. 3 al. 1, b) | modifié | 26.05.2021 | 01.08.2021 | 2021_056 |
+| Art. 7 al. 1 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Art. 14 al. 1, d) | abrogé | 30.11.2021 | 01.01.2022 | 2021_158 |
 | Art. 14 al. 1, e) | modifié | 30.11.2021 | 01.01.2022 | 2021_158 |
 | Art. 14 al. 3 | modifié | 30.11.2021 | 01.01.2022 | 2021_158 |
