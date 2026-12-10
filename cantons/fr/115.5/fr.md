@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.5"
 title: "Gesetz über die Politikfinanzierung"
 lang: "fr"
-version: "2023-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.5/versions/8160/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.5/versions/8750/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33328"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur le financement de la politique
 
 (LFiPol)
 
-du 16.12.2020 (version entrée en vigueur le 01.06.2023)
+du 16.12.2020 (version entrée en vigueur le 11.12.2026)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -155,7 +155,7 @@ Décrète:
 
 ###### Art. 13 Publication
 
-<sup>1</sup> Les informations sur le financement des organisations politiques, des campagnes électorales et des votations ainsi que celles qui sont relatives aux revenus des personnes élues sont publiées par la Chancellerie d'Etat sur son site Internet ou mises à disposition sur papier.
+<sup>1</sup> Les informations sur le financement des organisations politiques, des campagnes électorales et des votations ainsi que celles qui sont relatives aux revenus des personnes élues sont publiées par la Chancellerie d'Etat sur ses pages internet ou mises à disposition sur papier.
 
 <sup>2</sup> Les budgets des campagnes pour les élections et votations sont publiés ou mis à disposition sur papier au plus tard au moment de l'envoi aux électeurs et électrices du matériel de vote et du matériel électoral. Les décomptes finals sont publiés au plus tard deux mois après leur dépôt auprès de la Chancellerie d'Etat.
 
@@ -165,7 +165,7 @@ Décrète:
 
 ###### Art. 14 Mode, durée de publication ou de mise à disposition et destruction
 
-<sup>1</sup> Tous les documents électroniques relatifs au financement des organisations politiques et des campagnes pour les élections et votations, de même que ceux qui sont relatifs aux revenus tirés du mandat et aux revenus tirés des activités en lien avec le mandat, sont retirés du site Internet un an après leur publication et aussitôt détruits.
+<sup>1</sup> Tous les documents électroniques relatifs au financement des organisations politiques et des campagnes pour les élections et votations, de même que ceux qui sont relatifs aux revenus tirés du mandat et aux revenus tirés des activités en lien avec le mandat, sont retirés des pages internet un an après leur publication et aussitôt détruits.
 
 <sup>2</sup> Tous les documents papier relatifs au financement des organisations politiques et des campagnes pour les élections et votations, de même que ceux qui sont relatifs aux revenus tirés du mandat et aux revenus tirés des activités en lien avec le mandat, doivent cesser d'être mis à disposition et être détruits après une année.
 
@@ -204,6 +204,8 @@ Décrète:
 | 16.12.2020 | Acte | acte de base | 01.01.2021 | 2020_193 |
 | 24.03.2023 | Art. 10 al. 1, a) | abrogé | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 11 al. 1, a) | abrogé | 01.06.2023 | 2023_038 |
+| 09.12.2026 | Art. 13 al. 1 | modifié | 11.12.2026 | 2026_105 |
+| 09.12.2026 | Art. 14 al. 1 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
@@ -212,6 +214,8 @@ Décrète:
 | Acte | acte de base | 16.12.2020 | 01.01.2021 | 2020_193 |
 | Art. 10 al. 1, a) | abrogé | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 11 al. 1, a) | abrogé | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 13 al. 1 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
+| Art. 14 al. 1 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 
 [^1]: RSF 10.1
 [^2]: RSF 115.6

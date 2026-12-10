@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.5"
 title: "Gesetz über die Politikfinanzierung"
 lang: "de"
-version: "2023-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.5/versions/8160/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.5/versions/8750/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33328"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Politikfinanzierung
 
 (PolFiG)
 
-vom 16.12.2020 (Fassung in Kraft getreten am 01.06.2023)
+vom 16.12.2020 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -155,7 +155,7 @@ beschliesst:
 
 ###### Art. 13 Veröffentlichung
 
-<sup>1</sup> Die Informationen zur Finanzierung politischer Organisationen und von Wahl- und Abstimmungskampagnen sowie zu den Einkommen der gewählten Mandatsträgerinnen und Mandatsträger werden von der Staatskanzlei auf ihrer Website veröffentlicht oder in Papierform zur Verfügung gestellt.
+<sup>1</sup> Die Informationen zur Finanzierung politischer Organisationen und von Wahl- und Abstimmungskampagnen sowie zu den Einkommen der gewählten Mandatsträgerinnen und Mandatsträger werden von der Staatskanzlei auf ihren Internetseiten veröffentlicht oder in Papierform zur Verfügung gestellt.
 
 <sup>2</sup> Die Budgets der Wahl- und Abstimmungskampagnen werden spätestens zum Zeitpunkt des Versands des Stimm- und Wahlmaterials an die Stimmberechtigten veröffentlicht oder zur Verfügung gestellt. Die Schlussabrechnungen werden spätestens zwei Monate nach ihrer Einreichung bei der Staatskanzlei veröffentlicht.
 
@@ -165,7 +165,7 @@ beschliesst:
 
 ###### Art. 14 Art und Dauer der Veröffentlichung oder Zurverfügungstellung und Vernichtung
 
-<sup>1</sup> Alle elektronischen Dokumente zur Finanzierung politischer Organisationen und der Wahl- und Abstimmungskampagnen sowie jene zu den mit dem Mandat und in Zusammenhang mit dem Mandat erzielten Einkommen werden ein Jahr nach ihrer Veröffentlichung von der Website entfernt und unverzüglich vernichtet.
+<sup>1</sup> Alle elektronischen Dokumente zur Finanzierung politischer Organisationen und der Wahl- und Abstimmungskampagnen sowie jene zu den mit dem Mandat und in Zusammenhang mit dem Mandat erzielten Einkommen werden ein Jahr nach ihrer Veröffentlichung von den Internetseiten entfernt und unverzüglich vernichtet.
 
 <sup>2</sup> Alle Unterlagen in Papierform zur Finanzierung politischer Organisationen und der Wahl- und Abstimmungskampagnen sowie jene zu den mit dem Mandat und in Zusammenhang mit dem Mandat erzielten Einkommen dürfen nach einem Jahr nicht mehr zur Verfügung gestellt werden und müssen vernichtet werden.
 
@@ -204,6 +204,8 @@ beschliesst:
 | 16.12.2020 | Erlass | Grunderlass | 01.01.2021 | 2020_193 |
 | 24.03.2023 | Art. 10 Abs. 1, a) | aufgehoben | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 11 Abs. 1, a) | aufgehoben | 01.06.2023 | 2023_038 |
+| 09.12.2026 | Art. 13 Abs. 1 | geändert | 11.12.2026 | 2026_105 |
+| 09.12.2026 | Art. 14 Abs. 1 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -212,6 +214,8 @@ beschliesst:
 | Erlass | Grunderlass | 16.12.2020 | 01.01.2021 | 2020_193 |
 | Art. 10 Abs. 1, a) | aufgehoben | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 11 Abs. 1, a) | aufgehoben | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 13 Abs. 1 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
+| Art. 14 Abs. 1 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
 
 [^1]: SGF 10.1
 [^2]: SGF 115.6
