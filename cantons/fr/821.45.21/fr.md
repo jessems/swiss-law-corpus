@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.45.21"
 title: "Verordnung über die Impfung gegen das Humane Papillomavirus"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.21/versions/5858/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.21/versions/8768/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6317"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la vaccination contre le papillomavirus humain
 
-du 08.07.2008 (version entrée en vigueur le 01.01.2019)
+du 08.07.2008 (version entrée en vigueur le 11.12.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -51,7 +51,7 @@ Arrête:
 
 <sup>1</sup> Les médecins qui souhaitent participer au programme cantonal de vaccination contre le HPV doivent s'annoncer auprès du Service du médecin cantonal. Peuvent être admis les médecins spécialistes en pédiatrie, en gynécologie, en médecine générale ou interne ainsi que les médecins praticiens.
 
-<sup>2</sup> Le Service du médecin cantonal tient la liste des médecins et la publie de manière adéquate, notamment sur son site Internet.
+<sup>2</sup> Le Service du médecin cantonal tient la liste des médecins et la publie de manière adéquate, notamment sur ses pages internet.
 
 <sup>3</sup> Les médecins qui veulent mettre fin à leur participation au programme de vaccination le font par annonce écrite adressée au Service du médecin cantonal, pour la fin d'un mois, avec préavis de trois mois. D'éventuels stocks de vaccins achetés dans le cadre du programme cantonal de vaccination subsistant à la fin de la participation au programme du ou de la médecin lui seront facturés au prix hors programme par le fournisseur du vaccin et pourront être utilisés par le ou la médecin en dehors du programme cantonal de vaccination.
 
@@ -137,6 +137,7 @@ Arrête:
 | 18.12.2018 | Art. 2 al. 1 | modifié | 01.01.2019 | 2018_128 |
 | 18.12.2018 | Art. 2 al. 1<sup>bis</sup> | modifié | 01.01.2019 | 2018_128 |
 | 18.12.2018 | Art. 2 al. 1<sup>ter</sup> | introduit | 01.01.2019 | 2018_128 |
+| 09.12.2026 | Art. 3 al. 2 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
@@ -153,6 +154,7 @@ Arrête:
 | Art. 2 al. 1<sup>bis</sup> | modifié | 18.12.2018 | 01.01.2019 | 2018_128 |
 | Art. 2 al. 1<sup>ter</sup> | introduit | 18.12.2018 | 01.01.2019 | 2018_128 |
 | Art. 3 | modifié | 06.07.2010 | 01.07.2010 | 2010_081 |
+| Art. 3 al. 2 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Art. 4 | modifié | 30.06.2009 | 01.07.2009 | 2009_078 |
 | Art. 4 | modifié | 06.07.2010 | 01.07.2010 | 2010_081 |
 | Art. 4 | modifié | 21.08.2012 | 01.09.2012 | 2012_067 |

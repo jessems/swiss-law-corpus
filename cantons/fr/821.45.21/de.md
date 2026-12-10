@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.45.21"
 title: "Verordnung über die Impfung gegen das Humane Papillomavirus"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.21/versions/5858/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.45.21/versions/8768/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6317"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Impfung gegen das Humane Papillomavirus
 
-vom 08.07.2008 (Fassung in Kraft getreten am 01.01.2019)
+vom 08.07.2008 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -51,7 +51,7 @@ beschliesst:
 
 <sup>1</sup> Ärztinnen und Ärzte, die sich am kantonalen HPV-Impfprogramm beteiligen möchten, müssen sich beim Kantonsarztamt melden. Es können Fachärztinnen und -ärzte für Pädiatrie, Gynäkologie, Allgemeinmedizin oder innere Medizin sowie praktische Ärztinnen und Ärzte zugelassen werden.
 
-<sup>2</sup> Das Kantonsarztamt führt das Verzeichnis der Ärztinnen und Ärzte und veröffentlicht es in geeigneter Weise, namentlich auf seiner Website.
+<sup>2</sup> Das Kantonsarztamt führt das Verzeichnis der Ärztinnen und Ärzte und veröffentlicht es in geeigneter Weise, namentlich auf seinen Internetseiten.
 
 <sup>3</sup> Die Ärztin oder der Arzt kann die Beteiligung am Impfprogramm auf das Ende jeden Monats einstellen; das Ende der Beteiligung muss dem Kantonsarztamt drei Monate im Voraus schriftlich gemeldet werden. Allfällige Impfstoffbestände, die im Rahmen des kantonalen Impfprogramms angeschafft worden sind und am Ende der Teilnahme der Ärztin oder des Arztes am Programm noch übrig bleiben, werden der Ärztin oder dem Arzt vom Impfstofflieferanten zum programmexternen Preis verrechnet und können von der Ärztin oder vom Arzt ausserhalb des kantonalen Impfprogramms eingesetzt werden.
 
@@ -137,6 +137,7 @@ beschliesst:
 | 18.12.2018 | Art. 2 Abs. 1 | geändert | 01.01.2019 | 2018_128 |
 | 18.12.2018 | Art. 2 Abs. 1<sup>bis</sup> | geändert | 01.01.2019 | 2018_128 |
 | 18.12.2018 | Art. 2 Abs. 1<sup>ter</sup> | eingefügt | 01.01.2019 | 2018_128 |
+| 09.12.2026 | Art. 3 Abs. 2 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -153,6 +154,7 @@ beschliesst:
 | Art. 2 Abs. 1<sup>bis</sup> | geändert | 18.12.2018 | 01.01.2019 | 2018_128 |
 | Art. 2 Abs. 1<sup>ter</sup> | eingefügt | 18.12.2018 | 01.01.2019 | 2018_128 |
 | Art. 3 | geändert | 06.07.2010 | 01.07.2010 | 2010_081 |
+| Art. 3 Abs. 2 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Art. 4 | geändert | 30.06.2009 | 01.07.2009 | 2009_078 |
 | Art. 4 | geändert | 06.07.2010 | 01.07.2010 | 2010_081 |
 | Art. 4 | geändert | 21.08.2012 | 01.09.2012 | 2012_067 |
