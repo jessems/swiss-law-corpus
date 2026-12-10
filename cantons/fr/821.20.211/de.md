@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.20.211"
 title: "Verordnung GSD über die berufliche Anwendung von Arzneimitteln"
 lang: "de"
-version: "2016-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.20.211/versions/5488/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.20.211/versions/8765/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6646"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung GSD über die berufliche Anwendung von Arzneimitteln
 
-vom 22.04.2016 (Fassung in Kraft getreten am 01.05.2016)
+vom 22.04.2016 (Fassung in Kraft getreten am 11.12.2026)
 
 Die Direktion für Gesundheit und Soziales
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>2</sup> Sie oder er erstellt ausserdem die Liste der Arzneimittel, die im Rahmen der Berufstätigkeit von anderen Personen, wie z. B. Kosmetikerinnen und Kosmetikern oder Tätowiererinnen und Tätowierern, angewandt werden dürfen.
 
-<sup>3</sup> Sie oder er stellt die Listen den interessierten Personen zur Verfügung und veröffentlicht sie in geeigneter Weise, namentlich auf der Website des Amtes für Gesundheit.
+<sup>3</sup> Sie oder er stellt die Listen den interessierten Personen zur Verfügung und veröffentlicht sie in geeigneter Weise, namentlich auf den Internetseiten des Amtes für Gesundheit.
 
 ###### Art. 2
 
@@ -62,9 +62,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 22.04.2016 | Erlass | Grunderlass | 01.05.2016 | 2016_066 |
+| 09.12.2026 | Art. 1 Abs. 3 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 22.04.2016 | 01.05.2016 | 2016_066 |
+| Art. 1 Abs. 3 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |

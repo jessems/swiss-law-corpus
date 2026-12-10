@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.20.211"
 title: "Verordnung GSD über die berufliche Anwendung von Arzneimitteln"
 lang: "fr"
-version: "2016-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.20.211/versions/5488/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.20.211/versions/8765/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6646"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DSAS concernant l'utilisation professionnelle de médicaments
 
-du 22.04.2016 (version entrée en vigueur le 01.05.2016)
+du 22.04.2016 (version entrée en vigueur le 11.12.2026)
 
 La Direction de la santé et des affaires sociales
 
@@ -33,7 +33,7 @@ Adopte ce qui suit:
 
 <sup>2</sup> Il ou elle établit également la liste des médicaments pouvant être utilisés professionnellement par d'autres personnes, comme les esthéticiens et esthéticiennes ou les tatoueurs et tatoueuses.
 
-<sup>3</sup> Il ou elle tient les listes à la disposition des personnes intéressées et les publie de manière adéquate, notamment sur le site Internet du Service de la santé publique.
+<sup>3</sup> Il ou elle tient les listes à la disposition des personnes intéressées et les publie de manière adéquate, notamment sur les pages internet du Service de la santé publique.
 
 ###### Art. 2
 
@@ -62,9 +62,11 @@ Adopte ce qui suit:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 22.04.2016 | Acte | acte de base | 01.05.2016 | 2016_066 |
+| 09.12.2026 | Art. 1 al. 3 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 22.04.2016 | 01.05.2016 | 2016_066 |
+| Art. 1 al. 3 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
