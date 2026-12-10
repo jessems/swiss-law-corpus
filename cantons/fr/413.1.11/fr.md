@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "413.1.11"
 title: "Reglement über die Berufs-, Studien- und Laufbahnberatung"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.1.11/versions/8515/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.1.11/versions/8760/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5843"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement sur l'orientation professionnelle, universitaire et de carrière
 
-du 11.05.2010 (version entrée en vigueur le 01.02.2022)
+du 11.05.2010 (version entrée en vigueur le 11.12.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -65,7 +65,7 @@ Arrête:
 - b) en collaboration avec les conseillers et conseillères en orientation, il définit les méthodes, instruments et programmes utilisés pour assurer les prestations de l'orientation;
 - c) il coordonne, sur le plan cantonal, les contacts avec les milieux économiques;
 - d) il est responsable de l'organisation de la formation continue obligatoire du personnel;
-- e) dans le cadre de la production documentaire, il élabore la documentation d'intérêt cantonal, collabore à la production documentaire intercantonale, assure la mise à jour du site Internet du Service et coopère au site national.
+- e) dans le cadre de la production documentaire, il élabore la documentation d'intérêt cantonal, collabore à la production documentaire intercantonale, assure la mise à jour des pages Internet du Service et coopère au site national.
 
 <sup>2</sup> Il peut confier aux conseillers et conseillères en orientation des tâches particulières.
 
@@ -144,12 +144,14 @@ Arrête:
 | 11.05.2010 | Acte | acte de base | 01.09.2010 | 2010_057 |
 | 04.03.2022 | Art. 8 al. 4 | modifié | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 15 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 09.12.2026 | Art. 7 al. 1, e) | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 11.05.2010 | 01.09.2010 | 2010_057 |
+| Art. 7 al. 1, e) | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Art. 8 al. 4 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 15 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 
