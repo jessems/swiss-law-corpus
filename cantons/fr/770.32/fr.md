@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.32"
 title: "Verordnung über die obligatorische Kontrolle der Feuerungsanlagen"
 lang: "fr"
-version: "2021-10-08"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.32/versions/7543/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.32/versions/8764/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4655"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur le contrôle obligatoire des installations de combustion
 
 (OCIC)
 
-du 31.08.2021 (version entrée en vigueur le 08.10.2021)
+du 31.08.2021 (version entrée en vigueur le 11.12.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -125,7 +125,7 @@ Arrête:
 
 <sup>1</sup> Le Service tient une liste des contrôleurs et contrôleuses officiels ainsi qu'une liste des entreprises et tiers reconnus avec lesquels il collabore.
 
-<sup>2</sup> Ces listes sont réactualisées une fois par an et publiées sur le site Internet du Service.
+<sup>2</sup> Ces listes sont réactualisées une fois par an et publiées sur les pages internet du Service.
 
 ###### Art. 15 Surveillance
 
@@ -191,12 +191,14 @@ Les articles 9 et 10 de la présente ordonnance ont été approuvés par le Dép
 | 07.12.2021 | Art. A1-1 al. 1, b), 2. | modifié | 08.10.2021 | 2021_162 |
 | 07.12.2021 | Art. A1-1 al. 1, c), 1. | modifié | 08.10.2021 | 2021_162 |
 | 07.12.2021 | Art. A1-1 al. 1, c), 2. | modifié | 08.10.2021 | 2021_162 |
+| 09.12.2026 | Art. 14 al. 2 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 31.08.2021 | 08.10.2021 | 2021_118 |
+| Art. 14 al. 2 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Art. A1-1 al. 1, b), 1. | modifié | 07.12.2021 | 08.10.2021 | 2021_162 |
 | Art. A1-1 al. 1, b), 2. | modifié | 07.12.2021 | 08.10.2021 | 2021_162 |
 | Art. A1-1 al. 1, c), 1. | modifié | 07.12.2021 | 08.10.2021 | 2021_162 |
