@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.6"
 title: "Gesetz über die finanzielle Beteiligung des Staates an den Wahlkampfkosten"
 lang: "fr"
-version: "2023-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.6/versions/7771/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.6/versions/8751/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6053"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la participation de l'Etat aux frais de campagne électorale
 
 (LPFC)
 
-du 22.06.2001 (version entrée en vigueur le 01.06.2023)
+du 22.06.2001 (version entrée en vigueur le 11.12.2026)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -97,7 +97,7 @@ Décrète:
 
 ###### Art. 4c Mise sous pli et envoi du matériel de propagande électorale – Versement de la prise en charge
 
-<sup>1</sup> Le versement total, le versement partiel ou le refus de versement font l'objet d'une décision de la Chancellerie d'Etat. Cette décision est publiée dans la Feuille officielle et sur le site Internet de la Chancellerie d'Etat aux fins d'information du public, en application de la loi sur l'information et l'accès aux documents.
+<sup>1</sup> Le versement total, le versement partiel ou le refus de versement font l'objet d'une décision de la Chancellerie d'Etat. Cette décision est publiée dans la Feuille officielle et sur les pages internet de la Chancellerie d'Etat aux fins d'information du public, en application de la loi sur l'information et l'accès aux documents.
 
 <sup>2</sup> Les partis politiques et groupes d'électeurs et électrices qui n'ont pas pris part, de manière volontaire, aux opérations en commun n'ont aucun droit à une prise en charge.
 
@@ -171,6 +171,7 @@ BL/AGS 2001 f 290 / d 293
 | 24.03.2023 | Art. 2 al. 1 | modifié | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 3 al. 1 | modifié | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 8a | introduit | 01.06.2023 | 2023_038 |
+| 09.12.2026 | Art. 4c al. 1 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
@@ -196,6 +197,7 @@ BL/AGS 2001 f 290 / d 293
 | Art. 4b | introduit | 07.09.2011 | 01.09.2011 | 2011_083 |
 | Art. 4b | modifié | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 4c | introduit | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 4c al. 1 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Section 2 | abrogé | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Section 3 | abrogé | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 8 | modifié | 07.09.2011 | 01.09.2011 | 2011_083 |

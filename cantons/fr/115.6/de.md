@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.6"
 title: "Gesetz über die finanzielle Beteiligung des Staates an den Wahlkampfkosten"
 lang: "de"
-version: "2023-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.6/versions/7771/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.6/versions/8751/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6053"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die finanzielle Beteiligung des Staates an den Wahlkampfkosten
 
 (BWKG)
 
-vom 22.06.2001 (Fassung in Kraft getreten am 01.06.2023)
+vom 22.06.2001 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -97,7 +97,7 @@ beschliesst:
 
 ###### Art. 4c Verpacken und Versand des Wahlpropagandamaterials – Überweisung der übernommenen Kosten
 
-<sup>1</sup> Die Überweisung des gesamten Betrags, eines Teils des Betrags oder die Verweigerung der Überweisung sind Gegenstand eines Entscheids der Staatskanzlei. Dieser Entscheid wird in Anwendung des Gesetzes über die Information und den Zugang zu Dokumenten zur Information der Öffentlichkeit im Amtsblatt und auf der Website der Staatskanzlei veröffentlicht.
+<sup>1</sup> Die Überweisung des gesamten Betrags, eines Teils des Betrags oder die Verweigerung der Überweisung sind Gegenstand eines Entscheids der Staatskanzlei. Dieser Entscheid wird in Anwendung des Gesetzes über die Information und den Zugang zu Dokumenten zur Information der Öffentlichkeit im Amtsblatt und auf den Internetseiten der Staatskanzlei veröffentlicht.
 
 <sup>2</sup> Die politischen Parteien und Wählergruppen, die aus eigenem Entschluss nicht an den gemeinsamen Arbeiten teilgenommen haben, haben kein Anrecht auf eine Kostenübernahme.
 
@@ -169,6 +169,7 @@ BL/AGS 2001 f 290 / d 293
 | 24.03.2023 | Art. 2 Abs. 1 | geändert | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 3 Abs. 1 | geändert | 01.06.2023 | 2023_038 |
 | 24.03.2023 | Art. 8a | eingefügt | 01.06.2023 | 2023_038 |
+| 09.12.2026 | Art. 4c Abs. 1 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -194,6 +195,7 @@ BL/AGS 2001 f 290 / d 293
 | Art. 4b | eingefügt | 07.09.2011 | 01.09.2011 | 2011_083 |
 | Art. 4b | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 4c | eingefügt | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 4c Abs. 1 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Abschnitt 2 | aufgehoben | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Abschnitt 3 | aufgehoben | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 8 | geändert | 07.09.2011 | 01.09.2011 | 2011_083 |
