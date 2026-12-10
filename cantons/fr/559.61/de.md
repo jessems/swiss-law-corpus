@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "559.61"
 title: "Ausführungsbeschluss zum Konkordat über die Sicherheitsunternehmen"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/559.61/versions/7453/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/559.61/versions/8762/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4776"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbeschluss zum Konkordat über die Sicherheitsunternehmen
 
-vom 15.12.1998 (Fassung in Kraft getreten am 01.02.2022)
+vom 15.12.1998 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -107,7 +107,7 @@ beschliesst:
 
 ###### Art. 13 Bearbeiten der Daten von Personen, die dem Konkordat unterstellt sind
 
-<sup>1</sup> Die Kantonspolizei führt die Datensammlung über die Unternehmen, die Zweigstellen, ihre Vertreter sowie das Sicherheitspersonal und das Aufsichtspersonal in öffentlichen Gaststätten und Geschäften, denen im Kanton eine Bewilligung erteilt wurde. Die Datensammlung über die Sicherheitsunternehmen und die Zweigstellen wird auf der Website der Kantonspolizei veröffentlicht.
+<sup>1</sup> Die Kantonspolizei führt die Datensammlung über die Unternehmen, die Zweigstellen, ihre Vertreter sowie das Sicherheitspersonal und das Aufsichtspersonal in öffentlichen Gaststätten und Geschäften, denen im Kanton eine Bewilligung erteilt wurde. Die Datensammlung über die Sicherheitsunternehmen und die Zweigstellen wird auf den Internetseiten der Kantonspolizei veröffentlicht.
 
 <sup>2</sup> …
 
@@ -196,6 +196,7 @@ BL/AGS 1998 f 647 / d 657
 | 11.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
 | 11.03.2022 | Art. 4 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
 | 11.03.2022 | Art. 5 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
+| 09.12.2026 | Art. 13 Abs. 1 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -232,6 +233,7 @@ BL/AGS 1998 f 647 / d 657
 | Art. 12 | geändert | 01.04.2014 | 01.04.2014 | 2014_035 |
 | Art. 13 | geändert | 29.06.2010 | 01.08.2010 | 2010_076 |
 | Art. 13 | geändert | 01.04.2014 | 01.04.2014 | 2014_035 |
+| Art. 13 Abs. 1 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Art. 14 | geändert | 23.06.2004 | 01.07.2004 | 2004_077 |
 | Art. 14 | geändert | 16.12.2008 | 01.01.2009 | 2008_158 |
 | Art. 14 | geändert | 01.04.2014 | 01.04.2014 | 2014_035 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "559.61"
 title: "Ausführungsbeschluss zum Konkordat über die Sicherheitsunternehmen"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/559.61/versions/7453/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/559.61/versions/8762/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4776"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté d'exécution du concordat sur les entreprises de sécurité
 
-du 15.12.1998 (version entrée en vigueur le 01.02.2022)
+du 15.12.1998 (version entrée en vigueur le 11.12.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -107,7 +107,7 @@ Arrête:
 
 ###### Art. 13 Traitement des données concernant les personnes soumises au concordat
 
-<sup>1</sup> La Police cantonale tient le fichier des entreprises, des succursales d'entreprises et de leurs représentants ainsi que des agents de sécurité et des surveillants d'établissements publics ou de commerces titulaires d'une autorisation délivrée par le canton. Le fichier des entreprises de sécurité et des succursales d'entreprises est publié sur le site Internet de la Police cantonale.
+<sup>1</sup> La Police cantonale tient le fichier des entreprises, des succursales d'entreprises et de leurs représentants ainsi que des agents de sécurité et des surveillants d'établissements publics ou de commerces titulaires d'une autorisation délivrée par le canton. Le fichier des entreprises de sécurité et des succursales d'entreprises est publié sur les pages internet de la Police cantonale.
 
 <sup>2</sup> …
 
@@ -196,6 +196,7 @@ BL/AGS 1998 f 647 / d 657
 | 11.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_030 |
 | 11.03.2022 | Art. 4 al. 1 | modifié | 01.02.2022 | 2022_030 |
 | 11.03.2022 | Art. 5 al. 1 | modifié | 01.02.2022 | 2022_030 |
+| 09.12.2026 | Art. 13 al. 1 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
@@ -232,6 +233,7 @@ BL/AGS 1998 f 647 / d 657
 | Art. 12 | modifié | 01.04.2014 | 01.04.2014 | 2014_035 |
 | Art. 13 | modifié | 29.06.2010 | 01.08.2010 | 2010_076 |
 | Art. 13 | modifié | 01.04.2014 | 01.04.2014 | 2014_035 |
+| Art. 13 al. 1 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Art. 14 | modifié | 23.06.2004 | 01.07.2004 | 2004_077 |
 | Art. 14 | modifié | 16.12.2008 | 01.01.2009 | 2008_158 |
 | Art. 14 | modifié | 01.04.2014 | 01.04.2014 | 2014_035 |
