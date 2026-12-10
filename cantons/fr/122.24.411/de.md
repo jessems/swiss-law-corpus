@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.24.411"
 title: "Verordnung ILFD über die Organisation und die Arbeitsweise des Jugendrates"
 lang: "de"
-version: "2024-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.24.411/versions/8076/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.24.411/versions/8753/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6341"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung ILFD über die Organisation und die Arbeitsweise des Jugendrates
 
-vom 09.12.2016 (Fassung in Kraft getreten am 01.12.2024)
+vom 09.12.2016 (Fassung in Kraft getreten am 11.12.2026)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -230,7 +230,7 @@ beschliesst:
 
 <sup>2</sup> Sie wird für die Jugendlichen des Kantons Freiburg verfasst und produziert und an sie verteilt.
 
-<sup>3</sup> Sie wird in den beiden Amtssprachen des Kantons verfasst und ist auf der Website des Rates zugänglich.
+<sup>3</sup> Sie wird in den beiden Amtssprachen des Kantons verfasst und ist auf den Internetseiten des Rates zugänglich.
 
 <sup>4</sup> Bevor sie verteilt oder veröffentlicht wird, wird sie der Direktion vorgestellt.
 
@@ -333,6 +333,7 @@ beschliesst:
 | 05.11.2024 | Art. 28 Abs. 2 | geändert | 01.12.2024 | 2024_087 |
 | 05.11.2024 | Art. 30 Abs. 1 | geändert | 01.12.2024 | 2024_087 |
 | 05.11.2024 | Art. 30 Abs. 2 | geändert | 01.12.2024 | 2024_087 |
+| 09.12.2026 | Art. 23 Abs. 3 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -354,6 +355,7 @@ beschliesst:
 | Art. 13 Abs. 3 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
 | Art. 17 Abs. 2 | geändert | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 18 Abs. 2 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 23 Abs. 3 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Art. 23 Abs. 4 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
 | Art. 27 Abs. 4 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
 | Art. 28 Abs. 2 | geändert | 05.11.2024 | 01.12.2024 | 2024_087 |
