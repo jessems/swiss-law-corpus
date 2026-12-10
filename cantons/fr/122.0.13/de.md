@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2026-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/8619/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/8752/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei
 
-vom 09.07.2002 (Fassung in Kraft getreten am 01.06.2026)
+vom 09.07.2002 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -197,7 +197,7 @@ beschliesst:
 - a) weitere Aspekte der grafischen Darstellung der Organigramme der Direktionen, die nötig sind, damit diese im Internet und in anderen Publikationen verbreitet werden können;
 - b) Darstellung der Organigramme der Verwaltungseinheiten nach den Regeln des Corporate Design des Staates;
 - c) Erstellungs- und Nachführungsprozess der Organigramme;
-- d) Grundsätze der Veröffentlichung der Organigramme auf den Websites des Staates und in anderen Publikationen.
+- d) Grundsätze der Veröffentlichung der Organigramme auf der Internetseite des Staates und in anderen Publikationen.
 
 ###### Art. 11 Vollzug und Inkrafttreten
 
@@ -207,7 +207,7 @@ beschliesst:
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Organigramme (Art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/9421)
+- [Anhang 1: Organigramme (Art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/10296)
 
 # Änderungstabelle – Nach Beschlussdatum
 
@@ -318,6 +318,7 @@ beschliesst:
 | 17.06.2025 | Art. 1 Abs. 2, b) | aufgehoben | 01.08.2025 | 2025_038 |
 | 26.05.2026 | Art. 8 Abs. 1, b) | aufgehoben | 01.06.2026 | 2026_039 |
 | 26.05.2026 | Art. 9 Abs. 1, f) | aufgehoben | 01.06.2026 | 2026_039 |
+| 09.12.2026 | Art. 10 Abs. 2, d) | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -400,6 +401,7 @@ beschliesst:
 | Art. 9 Abs. 1, f) | aufgehoben | 26.05.2026 | 01.06.2026 | 2026_039 |
 | Art. 9 Abs. 1, h) | eingefügt | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Art. 10 | geändert | 13.03.2012 | 15.03.2012 | 2012_023 |
+| Art. 10 Abs. 2, d) | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Anhang 1 | Inhalt geändert | 12.12.2006 | 01.01.2007 | 2006_161 |
 | Anhang 1 | Inhalt geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Anhang 1 | Inhalt geändert | 03.07.2007 | 01.07.2007 | 2007_072 |
