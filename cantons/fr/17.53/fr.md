@@ -3,386 +3,234 @@ jurisdiction: "FR"
 number: "17.53"
 title: "Reglement des Kantonsgerichts über die Information der Öffentlichkeit in Gerichtssachen"
 lang: "fr"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257134/fr"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.53/versions/8757/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6451"
-format: "pdf"
+format: "lexwork"
 ---
 
 17.53
-Règlement du Tribunal cantonal sur l'information du public
-en matière judiciaire (RTCInf)
-du 13.11.2025 (version entrée en vigueur le 01.01.2026)
+
+Règlement du Tribunal cantonal sur l'information du public en matière judiciaire
+
+(RTCInf)
+
+du 13.11.2025 (version entrée en vigueur le 11.12.2026)
 
 Le Tribunal cantonal de l'Etat de Fribourg
+
 Vu les articles 30, 48 et 138 de la loi du 31 mai 2010 sur la justice (LJ);
-Vu les articles 18 al. 1, 23 al. 4, 35 al. 1 et 37 al. 1 de la loi du 9 septembre
-2009 sur l'information et l'accès aux documents (LInf);
+
+Vu les articles 18 al. 1, 23 al. 4, 35 al. 1 et 37 al. 1 de la loi du 9 septembre 2009 sur l'information et l'accès aux documents (LInf);
 
 Adopte ce qui suit:
-1
 
-Dispositions générales
+# 1 Dispositions générales
 
-Art. 1
-Objet
-1
-Le présent règlement régit l'information du public sur l'activité des autorités
-judiciaires, à savoir la publicité des séances, l'accréditation des journalistes,
-la publication des jugements et l'accès aux documents officiels.
-2
-Sous réserve d'autres dispositions spéciales, il s'applique à toutes les autorités judiciaires du canton mentionnées à l'article 3 LJ 1).
-3
-Les autorités judiciaires peuvent édicter des directives complémentaires.
-Art. 2
-Principes
-1
-Les autorités judiciaires mènent une politique d'information active et ouverte, conformément à la législation y relative et dans le respect des codes de
-procédure applicables.
-2
-Ce faisant, elles veillent au respect des droits de la personnalité des parties
-et des autres personnes concernées par une procédure.
-3
-Si plusieurs autorités judiciaires ou de la juridiction administrative ont la
-charge d'une affaire, elles coordonnent l'information dans la mesure nécessaire.
-4
-Les dispositions des codes de procédure sont réservées.
+###### Art. 1 Objet
 
-1)
+<sup>1</sup> Le présent règlement régit l'information du public sur l'activité des autorités judiciaires, à savoir la publicité des séances, l'accréditation des journalistes, la publication des jugements et l'accès aux documents officiels.
 
-RSF 130.1
+<sup>2</sup> Sous réserve d'autres dispositions spéciales, il s'applique à toutes les autorités judiciaires du canton mentionnées à l'article 3 LJ[^1].
 
-1
+<sup>3</sup> Les autorités judiciaires peuvent édicter des directives complémentaires.
 
-17.53
+###### Art. 2 Principes
 
-Information du public en matière judiciaire – R
+<sup>1</sup> Les autorités judiciaires mènent une politique d'information active et ouverte, conformément à la législation y relative et dans le respect des codes de procédure applicables.
 
-Art. 3
-Langue de l'information
-1
-Toute information de caractère général destinée au public est diffusée simultanément dans les deux langues officielles.
-2
-Il est, dans la mesure du possible, répondu aux demandes de renseignements
-dans la langue officielle dans laquelle la demande a été formulée.
-3
-Les conférences de presse sont organisées de manière qu'il puisse être répondu aux journalistes dans les deux langues officielles.
-4
-La langue de la procédure est régie, selon la nature de l'affaire, par les articles 115 à 120 LJ 2) et 36 à 40 du code du 23 mai 1991 de procédure et de
-juridiction administrative (CPJA) 3).
-Art. 4
-Objet de l'information
-1
-L'information porte sur les activités juridictionnelles et administratives des
-autorités judiciaires ainsi que sur les questions générales concernant l'ordre
-judiciaire.
-2
-Les attributions du Conseil de la magistrature demeurent réservées.
-2
+<sup>2</sup> Ce faisant, elles veillent au respect des droits de la personnalité des parties et des autres personnes concernées par une procédure.
 
-Moyens d'information
+<sup>3</sup> Si plusieurs autorités judiciaires ou de la juridiction administrative ont la charge d'une affaire, elles coordonnent l'information dans la mesure nécessaire.
 
-Art. 5
-Publicité des séances
-1
-L'information du public est assurée en particulier par la publicité des débats
-et des prononcés de jugement, conformément aux articles 4 ss LInf 4) et dans
-le respect des codes de procédure applicables.
-2
-Les séances publiques doivent être portées à la connaissance du public de
-manière appropriée; les listes des séances publiques contiennent l'objet des
-débats sans indication du nom des parties. Pour le Tribunal cantonal, la date,
-l'heure, le lieu et l'objet des audiences publiques sont publiés sur son site Internet.
-3
-Sauf autorisation, la prise d'images ou de son est interdite dans la salle d'audience et dans les bâtiments des autorités judiciaires ainsi que sur les lieux où
-se déroulent des opérations de procédure. Est aussi interdite toute forme de
-communication en direct (tweet, blog, etc.) des actes de procédure durant
-l'audience.
+<sup>4</sup> Les dispositions des codes de procédure sont réservées.
 
-2)
-3)
-4)
+###### Art. 3 Langue de l'information
 
-RSF 130.1
-RSF 150.1
-RSF 17.5
+<sup>1</sup> Toute information de caractère général destinée au public est diffusée simultanément dans les deux langues officielles.
 
-2
+<sup>2</sup> Il est, dans la mesure du possible, répondu aux demandes de renseignements dans la langue officielle dans laquelle la demande a été formulée.
 
-17.53
+<sup>3</sup> Les conférences de presse sont organisées de manière qu'il puisse être répondu aux journalistes dans les deux langues officielles.
 
-Information du public en matière judiciaire – R
+<sup>4</sup> La langue de la procédure est régie, selon la nature de l'affaire, par les articles 115 à 120 LJ[^2] et 36 à 40 du code du 23 mai 1991 de procédure et de juridiction administrative (CPJA)[^3].
 
-Art. 6
-Autres modes
-1
-L'information est également assurée par:
-a) la publication des jugements sur Internet et dans des revues spécialisées;
-b) la mise à disposition du public de la page de garde et du dispositif des
-jugements;
-c) l'accès aux documents officiels;
-d) le travail avec les médias;
-e) les rapports d'activité annuels.
-Art. 7
-Responsable de l'information
-1
-Chaque autorité judiciaire dispose d'un ou d'une responsable de l'information ainsi que d'un suppléant ou d'une suppléante du ou de la responsable.
-2
-Le ou la responsable de l'information est:
-a) pour le Tribunal cantonal: le ou la secrétaire général-e;
-b) pour les autres autorités judiciaires: le greffier-chef ou la greffièrecheffe ou une autre personne désignée par l'autorité, dont la désignation
-est communiquée au Tribunal cantonal.
-3
-Le ou la responsable de l'information réceptionne les demandes, les transmet à qui de droit, coordonne la réponse à donner et informe cas échéant la
-personne à l'origine de la demande. Demeurent réservées d'autres compétences fondées sur le règlement d'organisation de l'autorité concernée ou sur
-une délégation, en particulier celle du président ou de la présidente du Tribunal, du président ou de la présidente d'une cour, de la direction de la procé dure ou d'un ou d'une juge délégué-e.
-3
+###### Art. 4 Objet de l'information
 
-Médias
+<sup>1</sup> L'information porte sur les activités juridictionnelles et administratives des autorités judiciaires ainsi que sur les questions générales concernant l'ordre judiciaire.
 
-Art. 8
-Accréditation générale
-1
-Les journalistes qui ont l'intention de tenir régulièrement la chronique judiciaire cantonale peuvent déposer, auprès du Tribunal cantonal, une demande
-écrite d'accréditation générale.
-2
-La demande doit être accompagnée d'un curriculum vitæ, d'une photo, de
-l'adresse électronique ainsi que d'un dossier contenant la carte de presse, une
-attestation de l'employeur ou tout autre document équivalent.
+<sup>2</sup> Les attributions du Conseil de la magistrature demeurent réservées.
 
-3
+# 2 Moyens d'information
 
-17.53
+###### Art. 5 Publicité des séances
 
-Information du public en matière judiciaire – R
+<sup>1</sup> L'information du public est assurée en particulier par la publicité des débats et des prononcés de jugement, conformément aux articles 4 ss LInf[^4] et dans le respect des codes de procédure applicables.
 
-Le ou la secrétaire général-e du Tribunal cantonal est compétent-e pour traiter la demande d'accréditation. Il ou elle la refuse si les pièces mentionnées à
-l'alinéa 2 ne sont pas déposées ou lorsqu'il existe de sérieux doutes que la
-personne n'est pas digne de confiance.
-4
-L'accréditation est personnelle et non transmissible.
-5
-L'accréditation générale est valable trois ans; le renouvellement doit être requis trente jours avant l'échéance.
-6
-Le Tribunal cantonal tient une liste des journalistes au bénéfice d'une accréditation générale. Cette liste est publiée sur le site Internet du Pouvoir judiciaire.
-3
+<sup>2</sup> Les séances publiques doivent être portées à la connaissance du public de manière appropriée; les listes des séances publiques contiennent l'objet des débats sans indication du nom des parties. Pour le Tribunal cantonal, la date, l'heure, le lieu et l'objet des audiences publiques sont publiés sur ses pages Internet.
 
-Art. 9
-Accréditation pour un cas particulier
-1
-Les journalistes remplissant les conditions énumérées à l'article 8 al. 2
-peuvent demander à la direction de la procédure une accréditation pour un
-cas particulier.
-2
-Les articles 8 al. 3 et 4 sont appliqués par analogie.
-Art. 10
-Droits des journalistes accrédités
-1
-Les journalistes au bénéfice d'une accréditation générale reçoivent communication, en principe par voie électronique:
-a) du jour, de l'heure, du lieu, du nom des parties et de l'objet des audiences publiques;
-b) des communiqués de presse;
-c) des rapports de gestion publics.
-2
-Sur demande, les prestations suivantes peuvent aussi leur être accordées:
-a) dans la mesure où aucun intérêt public ou privé prépondérant ne s'y oppose et si la direction de la procédure le juge utile, la remise de documents existants (acte d'accusation, présentation de l'état de fait, jugement de première instance, etc.) en vue des débats publics, en principe
-dix jours avant la séance;
-b) le dispositif du jugement et/ou de ses considérants essentiels pour les
-journalistes présents aux débats ou dont l'absence est justifiée, si la direction de la procédure a décidé de les leur remettre (sous forme non
-anonymisée, dans la mesure où aucun intérêt public ou privé prépondérant ne s'y oppose);
-c) d'éventuels renseignements complémentaires.
-3
-Les autorités judiciaires peuvent prévoir un embargo sur les informations
-privilégiées qu'elles fournissent aux journalistes accrédités.
-4
+<sup>3</sup> Sauf autorisation, la prise d'images ou de son est interdite dans la salle d'audience et dans les bâtiments des autorités judiciaires ainsi que sur les lieux où se déroulent des opérations de procédure. Est aussi interdite toute forme de communication en direct (tweet, blog, etc.) des actes de procédure durant l'audience.
 
-17.53
+###### Art. 6 Autres modes
 
-Information du public en matière judiciaire – R
+<sup>1</sup> L'information est également assurée par:
 
-Art. 11
-Obligations des journalistes
-1
-Les journalistes doivent exercer leur activité selon les règles établies par
-leur fédération ou leur association professionnelle. Dans tous les cas, ils respectent les droits de la personnalité ainsi que tous les autres intérêts publics
-ou privés prépondérants et s'imposent la retenue nécessaire dans la diffusion
-des noms des personnes impliquées. En matière pénale, ils respectent la présomption d'innocence; ils marquent dans leurs comptes rendus la différence
-entre prévenus et condamnés.
-2
-Les documents remis aux journalistes ne doivent pas être transmis à des
-tiers ni leur être accessibles. Ils sont détruits au plus tard à la fin de la procé dure, dans la mesure où ils ne sont pas accessibles au public en vertu des articles 14 et suivants.
-Art. 12
-Violation des obligations
-1
-La Commission administrative du Tribunal cantonal adresse un avertissement à la personne qui a contrevenu à ses obligations. En cas de violations
-graves ou répétées, la Commission retire provisoirement ou définitivement
-l'accréditation.
-2
-Réalise une violation grave le ou la journaliste qui, notamment:
-a) donne un compte rendu contraire à la vérité;
-b) transgresse les instructions de l'autorité judiciaire, notamment l'embargo;
-c) transmet des documents à des tiers ou leur en permet l'accès;
-d) ne respecte pas le prescrit de l'article 5 al. 3.
-3
-Les autorités judiciaires informent le Tribunal cantonal de telles violations.
-Art. 13
-Relations avec les médias
-1
-A intervalles réguliers, pour faire le point sur les relations mutuelles et discuter des améliorations possibles, une délégation du Tribunal cantonal rencontre les représentants et représentantes des médias dont des journalistes au
-bénéfice d'une accréditation générale.
-2
-Des représentants et représentantes d'autres autorités judiciaires peuvent être
-invités à participer à cette rencontre.
-4
+- a) la publication des jugements sur Internet et dans des revues spécialisées;
+- b) la mise à disposition du public de la page de garde et du dispositif des jugements;
+- c) l'accès aux documents officiels;
+- d) le travail avec les médias;
+- e) les rapports d'activité annuels.
 
-Publication des jugements
+###### Art. 7 Responsable de l'information
 
-Art. 14
-Publication d'office
-1
-La publication des jugements sur Internet ou dans des revues spécialisées se
-fait d'ordinaire sous forme anonymisée et éventuellement condensée.
-5
+<sup>1</sup> Chaque autorité judiciaire dispose d'un ou d'une responsable de l'information ainsi que d'un suppléant ou d'une suppléante du ou de la responsable.
 
-17.53
+<sup>2</sup> Le ou la responsable de l'information est:
 
-Information du public en matière judiciaire – R
+- a) pour le Tribunal cantonal: le ou la secrétaire général-e;
+- b) pour les autres autorités judiciaires: le greffier-chef ou la greffière-cheffe ou une autre personne désignée par l'autorité, dont la désignation est communiquée au Tribunal cantonal.
 
-La publication sur Internet d'une forme non-anonymisée est autorisée, notamment lorsque qu'aucun intérêt digne de protection n'est manifestement
-touché ou que les parties ont donné leur accord. La décision incombe au ou à
-la juge unique ou au président ou à la présidente de l'autorité collégiale qui a
-statué.
-3
-Sont en principe publiés d'office sur Internet:
-a) par le Tribunal cantonal: tous les arrêts finaux et partiels rendus sur le
-fond et, exceptionnellement, les décisions préjudicielles ou incidentes
-ainsi que les radiations du rôle désignées par le président ou la présidente de la cour compétente; une directive interne assure la préparation
-et la mise en ligne uniformes des décisions;
-b) par les autres autorités judiciaires: les jugements et autres décisions
-mettant fin à l'instance qui présentent un intérêt public ou juridique particulier.
-2
+<sup>3</sup> Le ou la responsable de l'information réceptionne les demandes, les transmet à qui de droit, coordonne la réponse à donner et informe cas échéant la personne à l'origine de la demande. Demeurent réservées d'autres compétences fondées sur le règlement d'organisation de l'autorité concernée ou sur une délégation, en particulier celle du président ou de la présidente du Tribunal, du président ou de la présidente d'une cour, de la direction de la procédure ou d'un ou d'une juge délégué-e.
 
-Art. 15
-Information sur demande
-1
-Sur demande, la page de garde et le dispositif des jugements et autres décisions qui mettent fin à l'instance sont mis à la disposition au siège de l'autorité qui a statué, pendant trente jours à compter de la notification du dispositif.
-2
-La mise à disposition a lieu sous une forme non-anonyme, à moins que la
-protection de la personnalité ou d'autres intérêts privés ou publics n'imposent
-leur anonymisation. La décision incombe au ou à la juge unique ou au président ou à la présidente de l'autorité collégiale qui a statué.
-3
-La consultation est exclue s'agissant notamment des procédures de conciliation, des procédures pénales devant le Tribunal des mesures de contrainte, en
-matière de droit pénal des mineurs, de droit de la famille ou de placement à
-des fins d'assistance.
-5
+# 3 Médias
 
-Accès aux documents officiels
+###### Art. 8 Accréditation générale
 
-Art. 16
-Principe
-1
-Les demandes d'accès aux documents officiels doivent être adressées par
-écrit au ou à la juge unique ou au président ou à la présidente de l'autorité
-collégiale, lequel ou laquelle est appelé-e à statuer.
+<sup>1</sup> Les journalistes qui ont l'intention de tenir régulièrement la chronique judiciaire cantonale peuvent déposer, auprès du Tribunal cantonal, une demande écrite d'accréditation générale.
 
-6
+<sup>2</sup> La demande doit être accompagnée d'un curriculum vitæ, d'une photo, de l'adresse électronique ainsi que d'un dossier contenant la carte de presse, une attestation de l'employeur ou tout autre document équivalent.
 
-17.53
+<sup>3</sup> Le ou la secrétaire général-e du Tribunal cantonal est compétent-e pour traiter la demande d'accréditation. Il ou elle la refuse si les pièces mentionnées à l'alinéa 2 ne sont pas déposées ou lorsqu'il existe de sérieux doutes que la personne n'est pas digne de confiance.
 
-Information du public en matière judiciaire – R
+<sup>4</sup> L'accréditation est personnelle et non transmissible.
 
-Art. 17
-Procédures pendantes
-1
-La consultation des documents relatifs à des procédures civiles, pénales, de
-juridiction administrative et d'arbitrage pendantes n'est pas soumise aux
-règles sur le droit d'accès conformément à l'article 21 al. 1 let. a LInf 5). Elle
-est régie par le code de procédure applicable ou par la législation spéciale.
-Art. 18
-Procédures closes
-1
-Lorsque les procédures civiles, pénales, de juridiction administrative et d'arbitrage sont closes, la consultation du dossier et des documents qu'il contient
-est soumise aux règles du droit d'accès aux documents officiels prévues par
-les articles 20 ss LInf 6) et par l'ordonnance du 14 décembre 2010 sur l'accès
-aux documents (OAD) 7).
-2
-L'étendue de l'accès au dossier est régie par les articles 25 ss LInf 8). La
-consultation se fait d'ordinaire sous forme anonymisée.
-3
-Si la demande émane d'une personne qui était partie à la procédure, l'accès
-au jugement et/ou au dossier lui est donné dans la même mesure que lorsque
-la procédure était pendante.
-Art. 19
-Documents administratifs
-1
-La consultation des documents officiels administratifs des autorités judiciaires est régie par la LInf 9) et l'OAD 10).
-2
-La demande d'accès à un document officiel administratif est traitée par le ou
-la responsable de l'information.
-6
+<sup>5</sup> L'accréditation générale est valable trois ans; le renouvellement doit être requis trente jours avant l'échéance.
 
-Voies de droit
+<sup>6</sup> Le Tribunal cantonal tient une liste des journalistes au bénéfice d'une accréditation générale. Cette liste est publiée sur les pages Internet du Pouvoir judiciaire.
 
-Art. 20
-1
-Les décisions prises en application du présent règlement, y compris celles
-prises en première instance par un ou une juge du Tribunal cantonal, sont sujettes à recours dans les trente jours auprès du Tribunal cantonal, conformément aux règles ordinaires de la juridiction administrative.
+###### Art. 9 Accréditation pour un cas particulier
 
-RSF 17.5
-RSF 17.5
-7)
-RSF 17.54
-8)
-RSF 17.5
-9)
-RSF 17.5
-10)
-RSF 17.54
-5)
-6)
+<sup>1</sup> Les journalistes remplissant les conditions énumérées à l'article 8 al. 2 peuvent demander à la direction de la procédure une accréditation pour un cas particulier.
 
-7
+<sup>2</sup> Les articles 8 al. 3 et 4 sont appliqués par analogie.
 
-17.53
+###### Art. 10 Droits des journalistes accrédités
 
-Information du public en matière judiciaire – R
-Tableau des modifications – Par date d'adoption
-Adoption
+<sup>1</sup> Les journalistes au bénéfice d'une accréditation générale reçoivent communication, en principe par voie électronique:
 
-Elément touché
+- a) du jour, de l'heure, du lieu, du nom des parties et de l'objet des audiences publiques;
+- b) des communiqués de presse;
+- c) des rapports de gestion publics.
 
-13.11.2025
+<sup>2</sup> Sur demande, les prestations suivantes peuvent aussi leur être accordées:
 
-Acte
+- a) dans la mesure où aucun intérêt public ou privé prépondérant ne s'y oppose et si la direction de la procédure le juge utile, la remise de documents existants (acte d'accusation, présentation de l'état de fait, jugement de première instance, etc.) en vue des débats publics, en principe dix jours avant la séance;
+- b) le dispositif du jugement et/ou de ses considérants essentiels pour les journalistes présents aux débats ou dont l'absence est justifiée, si la direction de la procédure a décidé de les leur remettre (sous forme non anonymisée, dans la mesure où aucun intérêt public ou privé prépondérant ne s'y oppose);
+- c) d'éventuels renseignements complémentaires.
 
-Type de
-modification
-acte de base
+<sup>3</sup> Les autorités judiciaires peuvent prévoir un embargo sur les informations privilégiées qu'elles fournissent aux journalistes accrédités.
 
-Entrée en
-vigueur
-01.01.2026
+###### Art. 11 Obligations des journalistes
 
-Source (ROF depuis 2002)
+<sup>1</sup> Les journalistes doivent exercer leur activité selon les règles établies par leur fédération ou leur association professionnelle. Dans tous les cas, ils respectent les droits de la personnalité ainsi que tous les autres intérêts publics ou privés prépondérants et s'imposent la retenue nécessaire dans la diffusion des noms des personnes impliquées. En matière pénale, ils respectent la présomption d'innocence; ils marquent dans leurs comptes rendus la différence entre prévenus et condamnés.
 
-Entrée en
-vigueur
-01.01.2026
+<sup>2</sup> Les documents remis aux journalistes ne doivent pas être transmis à des tiers ni leur être accessibles. Ils sont détruits au plus tard à la fin de la procédure, dans la mesure où ils ne sont pas accessibles au public en vertu des articles 14 et suivants.
 
-Source (ROF depuis 2002)
+###### Art. 12 Violation des obligations
+
+<sup>1</sup> La Commission administrative du Tribunal cantonal adresse un avertissement à la personne qui a contrevenu à ses obligations. En cas de violations graves ou répétées, la Commission retire provisoirement ou définitivement l'accréditation.
+
+<sup>2</sup> Réalise une violation grave le ou la journaliste qui, notamment:
+
+- a) donne un compte rendu contraire à la vérité;
+- b) transgresse les instructions de l'autorité judiciaire, notamment l'embargo;
+- c) transmet des documents à des tiers ou leur en permet l'accès;
+- d) ne respecte pas le prescrit de l'article 5 al. 3.
+
+<sup>3</sup> Les autorités judiciaires informent le Tribunal cantonal de telles violations.
+
+###### Art. 13 Relations avec les médias
+
+<sup>1</sup> A intervalles réguliers, pour faire le point sur les relations mutuelles et discuter des améliorations possibles, une délégation du Tribunal cantonal rencontre les représentants et représentantes des médias dont des journalistes au bénéfice d'une accréditation générale.
+
+<sup>2</sup> Des représentants et représentantes d'autres autorités judiciaires peuvent être invités à participer à cette rencontre.
+
+# 4 Publication des jugements
+
+###### Art. 14 Publication d'office
+
+<sup>1</sup> La publication des jugements sur Internet ou dans des revues spécialisées se fait d'ordinaire sous forme anonymisée et éventuellement condensée.
+
+<sup>2</sup> La publication sur Internet d'une forme non-anonymisée est autorisée, notamment lorsque qu'aucun intérêt digne de protection n'est manifestement touché ou que les parties ont donné leur accord. La décision incombe au ou à la juge unique ou au président ou à la présidente de l'autorité collégiale qui a statué.
+
+<sup>3</sup> Sont en principe publiés d'office sur Internet:
+
+- a) par le Tribunal cantonal: tous les arrêts finaux et partiels rendus sur le fond et, exceptionnellement, les décisions préjudicielles ou incidentes ainsi que les radiations du rôle désignées par le président ou la présidente de la cour compétente; une directive interne assure la préparation et la mise en ligne uniformes des décisions;
+- b) par les autres autorités judiciaires: les jugements et autres décisions mettant fin à l'instance qui présentent un intérêt public ou juridique particulier.
+
+###### Art. 15 Information sur demande
+
+<sup>1</sup> Sur demande, la page de garde et le dispositif des jugements et autres décisions qui mettent fin à l'instance sont mis à la disposition au siège de l'autorité qui a statué, pendant trente jours à compter de la notification du dispositif.
+
+<sup>2</sup> La mise à disposition a lieu sous une forme non-anonyme, à moins que la protection de la personnalité ou d'autres intérêts privés ou publics n'imposent leur anonymisation. La décision incombe au ou à la juge unique ou au président ou à la présidente de l'autorité collégiale qui a statué.
+
+<sup>3</sup> La consultation est exclue s'agissant notamment des procédures de conciliation, des procédures pénales devant le Tribunal des mesures de contrainte, en matière de droit pénal des mineurs, de droit de la famille ou de placement à des fins d'assistance.
+
+# 5 Accès aux documents officiels
+
+###### Art. 16 Principe
+
+<sup>1</sup> Les demandes d'accès aux documents officiels doivent être adressées par écrit au ou à la juge unique ou au président ou à la présidente de l'autorité collégiale, lequel ou laquelle est appelé-e à statuer.
+
+###### Art. 17 Procédures pendantes
+
+<sup>1</sup> La consultation des documents relatifs à des procédures civiles, pénales, de juridiction administrative et d'arbitrage pendantes n'est pas soumise aux règles sur le droit d'accès conformément à l'article 21 al. 1 let. a LInf[^5]. Elle est régie par le code de procédure applicable ou par la législation spéciale.
+
+###### Art. 18 Procédures closes
+
+<sup>1</sup> Lorsque les procédures civiles, pénales, de juridiction administrative et d'arbitrage sont closes, la consultation du dossier et des documents qu'il contient est soumise aux règles du droit d'accès aux documents officiels prévues par les articles 20 ss LInf[^6] et par l'ordonnance du 14 décembre 2010 sur l'accès aux documents (OAD)[^7].
+
+<sup>2</sup> L'étendue de l'accès au dossier est régie par les articles 25 ss LInf[^8]. La consultation se fait d'ordinaire sous forme anonymisée.
+
+<sup>3</sup> Si la demande émane d'une personne qui était partie à la procédure, l'accès au jugement et/ou au dossier lui est donné dans la même mesure que lorsque la procédure était pendante.
+
+###### Art. 19 Documents administratifs
+
+<sup>1</sup> La consultation des documents officiels administratifs des autorités judiciaires est régie par la LInf[^9] et l'OAD[^10].
+
+<sup>2</sup> La demande d'accès à un document officiel administratif est traitée par le ou la responsable de l'information.
+
+# 6 Voies de droit
+
+###### Art. 20
+
+<sup>1</sup> Les décisions prises en application du présent règlement, y compris celles prises en première instance par un ou une juge du Tribunal cantonal, sont sujettes à recours dans les trente jours auprès du Tribunal cantonal, conformément aux règles ordinaires de la juridiction administrative.
 
 2025_101
 
-Tableau des modifications – Par article
-Elément touché
-Acte
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 13.11.2025 | Acte | acte de base | 01.01.2026 | 2025_101 |
+| 09.12.2026 | Art. 5 al. 2 | modifié | 11.12.2026 | 2026_105 |
+| 09.12.2026 | Art. 8 al. 6 | modifié | 11.12.2026 | 2026_105 |
 
-Adoption
-13.11.2025
+# Tableau des modifications – Par article
 
-8
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 13.11.2025 | 01.01.2026 | 2025_101 |
+| Art. 5 al. 2 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
+| Art. 8 al. 6 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 
-2025_101
+[^1]: RSF 130.1
+[^2]: RSF 130.1
+[^3]: RSF 150.1
+[^4]: RSF 17.5
+[^5]: RSF 17.5
+[^6]: RSF 17.5
+[^7]: RSF 17.54
+[^8]: RSF 17.5
+[^9]: RSF 17.5
+[^10]: RSF 17.54

@@ -3,377 +3,234 @@ jurisdiction: "FR"
 number: "17.53"
 title: "Reglement des Kantonsgerichts über die Information der Öffentlichkeit in Gerichtssachen"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257134/de"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.53/versions/8757/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6451"
-format: "pdf"
+format: "lexwork"
 ---
 
 17.53
-Reglement des Kantonsgerichts über die Information der
-Öffentlichkeit in Gerichtssachen (InfoRKG)
-vom 13.11.2025 (Fassung in Kraft getreten am 01.01.2026)
+
+Reglement des Kantonsgerichts über die Information der Öffentlichkeit in Gerichtssachen
+
+(InfoRKG)
+
+vom 13.11.2025 (Fassung in Kraft getreten am 11.12.2026)
 
 Das Kantonsgericht des Staates Freiburg
-gestützt auf die Artikel 30, 48 und 138 des Justizgesetzes vom 31. Mai 2010
-(JG);
-gestützt auf die Artikel 18 Abs. 1, 23 Abs. 4, 35 Abs. 1 und 37 Abs. 1 des
-Gesetzes vom 9. September 2009 über die Information und den Zugang zu
-Dokumenten (InfoG);
+
+gestützt auf die Artikel 30, 48 und 138 des Justizgesetzes vom 31. Mai 2010 (JG);
+
+gestützt auf die Artikel 18 Abs. 1, 23 Abs. 4, 35 Abs. 1 und 37 Abs. 1 des Gesetzes vom 9. September 2009 über die Information und den Zugang zu Dokumenten (InfoG);
 
 beschliesst:
-1
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Art. 1
-Gegenstand
-1
-Dieses Reglement regelt die Information der Öffentlichkeit über die Tätigkeit der Gerichtsbehörden, d. h. die Öffentlichkeit der Verhandlungen, die
-Akkreditierung der Medienschaffenden, die Veröffentlichung der Urteile und
-den Zugang zu amtlichen Dokumenten.
-2
-Unter Vorbehalt anderer besonderer Bestimmungen gilt es für alle Gerichtsbehörden des Kantons nach Artikel 3 JG 1).
-3
-Die Gerichtsbehörden können ergänzende Bestimmungen erlassen.
-Art. 2
-Grundsätze
-1
-Die Gerichtsbehörden betreiben eine aktive und offene Informationspolitik,
-die der einschlägigen Gesetzgebung entspricht und mit den anwendbaren
-Verfahrensordnungen im Einklang steht.
-2
-Sie wahren dabei die Persönlichkeitsrechte der Parteien und der übrigen von
-einem Verfahren betroffenen Personen.
-3
-Befassen sich mehrere Gerichtsbehörden mit der gleichen Angelegenheit, so
-sorgen sie nötigenfalls für eine Koordination der Information.
-4
-Die Bestimmungen der Verfahrensordnungen bleiben vorbehalten.
-1)
+###### Art. 1 Gegenstand
 
-SGF 130.1
+<sup>1</sup> Dieses Reglement regelt die Information der Öffentlichkeit über die Tätigkeit der Gerichtsbehörden, d. h. die Öffentlichkeit der Verhandlungen, die Akkreditierung der Medienschaffenden, die Veröffentlichung der Urteile und den Zugang zu amtlichen Dokumenten.
 
-1
+<sup>2</sup> Unter Vorbehalt anderer besonderer Bestimmungen gilt es für alle Gerichtsbehörden des Kantons nach Artikel 3 JG[^1].
 
-Information der Öffentlichkeit in Gerichtssachen – R
+<sup>3</sup> Die Gerichtsbehörden können ergänzende Bestimmungen erlassen.
 
-17.53
+###### Art. 2 Grundsätze
 
-Art. 3
-Sprache der Information
-1
-Jede allgemeine Information, die für die Öffentlichkeit bestimmt ist, wird
-gleichzeitig in beiden Amtssprachen veröffentlicht.
-2
-Soweit möglich werden Auskunftsbegehren in der Amtssprache beantwortet, in der sie eingereicht wurden.
-3
-Medienkonferenzen werden so organisiert, dass es möglich ist, die Fragen
-der Medienschaffenden in beiden Amtssprachen zu beantworten.
-4
-Die Verfahrenssprache ist je nach Art der Angelegenheit in den Artikeln
-115–120 JG 2) und 36–40 des Gesetzes vom 23. Mai 1991 über die Verwaltungsrechtspflege (VRG) 3) geregelt.
-Art. 4
-Gegenstand der Information
-1
-Die Information umfasst die Rechtsprechungs- und die Verwaltungstätigkeit
-der Gerichtsbehörden sowie allgemeine Fragen im Zusammenhang mit dem
-Gerichtswesen.
-2
-Die Befugnisse des Justizrates bleiben vorbehalten.
-2
+<sup>1</sup> Die Gerichtsbehörden betreiben eine aktive und offene Informationspolitik, die der einschlägigen Gesetzgebung entspricht und mit den anwendbaren Verfahrensordnungen im Einklang steht.
 
-Arten der Information
+<sup>2</sup> Sie wahren dabei die Persönlichkeitsrechte der Parteien und der übrigen von einem Verfahren betroffenen Personen.
 
-Art. 5
-Öffentlichkeit der Verhandlungen
-1
-Die Information der Öffentlichkeit wird insbesondere durch die Öffentlichkeit der Verhandlungen und Urteilsverkündungen gemäss Artikel 4 ff. InfoG 4) und unter Beachtung der anwendbaren Verfahrensordnungen sichergestellt.
-2
-Die öffentlichen Verhandlungen werden in geeigneter Weise angekündigt;
-die Verhandlungslisten enthalten den Gegenstand der Verhandlung, ohne Angabe von Parteinamen. Das Kantonsgericht veröffentlicht das Datum, die
-Uhrzeit, den Ort und den Gegenstand der öffentlichen Verhandlungen auf
-seiner Website.
-3
-Im Gerichtssaal, in den Gebäuden der Gerichtsbehörden und überall, wo
-Verfahrenshandlungen stattfinden, sind Bild- und Tonaufnahmen untersagt;
-ausser bei einer Genehmigung. Ebenso ist jegliche Form der direkten Mitteilung von Verfahrenshandlungen (Twitter, Blog usw.) während der Verhandlung untersagt.
+<sup>3</sup> Befassen sich mehrere Gerichtsbehörden mit der gleichen Angelegenheit, so sorgen sie nötigenfalls für eine Koordination der Information.
 
-2)
-3)
-4)
+<sup>4</sup> Die Bestimmungen der Verfahrensordnungen bleiben vorbehalten.
 
-SGF 130.1
-SGF 150.1
-SGF 17.5
+###### Art. 3 Sprache der Information
 
-2
+<sup>1</sup> Jede allgemeine Information, die für die Öffentlichkeit bestimmt ist, wird gleichzeitig in beiden Amtssprachen veröffentlicht.
 
-Information der Öffentlichkeit in Gerichtssachen – R
+<sup>2</sup> Soweit möglich werden Auskunftsbegehren in der Amtssprache beantwortet, in der sie eingereicht wurden.
 
-17.53
+<sup>3</sup> Medienkonferenzen werden so organisiert, dass es möglich ist, die Fragen der Medienschaffenden in beiden Amtssprachen zu beantworten.
 
-Art. 6
-Weitere Arten der Information
-1
-Die Information der Öffentlichkeit wird ausserdem sichergestellt durch:
-a) die Veröffentlichung der Urteile im Internet und in Fachpublikationen;
-b) die Zurverfügungstellung der Titelseite und des Urteilsdispositivs;
-c) den Zugang zu amtlichen Dokumenten;
-d) die Medienarbeit;
-e) die jährlichen Tätigkeitsberichte.
-Art. 7
-Informationsverantwortliche/r
-1
-Jede Gerichtsbehörde verfügt über eine Informationsverantwortliche oder
-einen Informationsverantwortlichen sowie über eine Stellvertreterin oder
-einen Stellvertreter der oder des Verantwortlichen.
-2
-Informationsverantwortliche sind:
-a) für das Kantonsgericht: die Generalsekretärin oder der Generalsekretär;
-b) für die übrigen Gerichtsbehörden: die Chef-Gerichtsschreiberin oder
-der Chef-Gerichtsschreiber oder eine andere von der Behörde bezeichnete Person, deren Ernennung dem Kantonsgericht bekannt gegeben
-wird.
-3
-Die oder der Informationsverantwortliche nimmt Anfragen entgegen, leitet
-sie weiter, koordiniert die Antwort und informiert gegebenenfalls die um
-Auskunft ersuchende Person. Vorbehalten bleiben andere, im Organisationsreglement der betreffenden Behörde vorgesehene oder auf Delegation beruhende Zuständigkeiten, insbesondere jene des Gerichtspräsidiums, des Präsidiums eines Hofs, der Verfahrensleitung oder einer delegierten Richterin oder
-eines delegierten Richters.
-3
+<sup>4</sup> Die Verfahrenssprache ist je nach Art der Angelegenheit in den Artikeln 115–120 JG[^2] und 36–40 des Gesetzes vom 23. Mai 1991 über die Verwaltungsrechtspflege (VRG)[^3] geregelt.
 
-Medien
+###### Art. 4 Gegenstand der Information
 
-Art. 8
-Allgemeine Akkreditierung
-1
-Medienschaffende, die regelmässig über die Rechtsprechung der kantonalen
-Gerichtsbehörden Bericht erstatten wollen, können beim Kantonsgericht ein
-schriftliches Gesuch um allgemeine Akkreditierung einreichen.
-2
-Dem Gesuch muss ein Lebenslauf, ein Foto, eine E-Mail-Adresse und ein
-Dossier mit dem Presseausweis, einer Bestätigung des Arbeitgebers oder der
-Arbeitgeberin oder ein gleichwertiges Dokument beigelegt werden.
+<sup>1</sup> Die Information umfasst die Rechtsprechungs- und die Verwaltungstätigkeit der Gerichtsbehörden sowie allgemeine Fragen im Zusammenhang mit dem Gerichtswesen.
 
-3
+<sup>2</sup> Die Befugnisse des Justizrates bleiben vorbehalten.
 
-Information der Öffentlichkeit in Gerichtssachen – R
+# 2 Arten der Information
 
-17.53
+###### Art. 5 Öffentlichkeit der Verhandlungen
 
-Die Generalsekretärin oder der Generalsekretär des Kantonsgerichts ist für
-die Bearbeitung des Akkreditierungsgesuchs zuständig. Sie oder er lehnt die
-Akkreditierung ab, wenn die in Absatz 2 genannten Unterlagen nicht eingereicht wurden oder wenn ernsthafte Zweifel an der Vertrauenswürdigkeit der
-gesuchstellenden Person bestehen.
-4
-Die Akkreditierung ist persönlich und nicht übertragbar.
-5
-Die allgemeine Akkreditierung gilt für drei Jahre; eine Erneuerung ist
-30 Tage vor Ablauf dieser Frist zu beantragen.
-6
-Das Kantonsgericht führt eine Liste der allgemein akkreditierten Medienschaffenden. Diese Liste wird auf der Website der Gerichtsbehörden veröffentlicht.
-3
+<sup>1</sup> Die Information der Öffentlichkeit wird insbesondere durch die Öffentlichkeit der Verhandlungen und Urteilsverkündungen gemäss Artikel 4 ff. InfoG[^4] und unter Beachtung der anwendbaren Verfahrensordnungen sichergestellt.
 
-Art. 9
-Akkreditierung für einen bestimmten Fall
-1
-Medienschaffende, welche die Voraussetzungen nach Artikel 8 Abs. 2 erfüllen, können bei der Verfahrensleitung eine Akkreditierung für einen bestimmten Fall beantragen.
-2
-Die Artikel 8 Abs. 3 und 4 gelten sinngemäss.
-Art. 10
-Rechte der akkreditierten Medienschaffenden
-1
-Medienschaffende, die über eine allgemeine Akkreditierung verfügen, erhalten in der Regel auf elektronischem Weg:
-a) Informationen über den Tag, die Uhrzeit, den Ort, die Namen der Parteien und den Gegenstand der öffentlichen Verhandlungen;
-b) Medienmitteilungen;
-c) öffentliche Geschäftsberichte.
-2
-Auf Anfrage können ihnen ausserdem folgende Informationen gegeben werden:
-a) sofern kein überwiegendes öffentliches oder privates Interesse dem entgegensteht und es die Verfahrensleitung für nützlich erachtet: Abgabe
-vorhandener Unterlagen (Anklageschrift, Sachverhaltsdarstellungen,
-erstinstanzliches Urteil usw.) im Hinblick auf eine öffentliche Verhandlung; die Abgabe erfolgt grundsätzlich zehn Tage vor der Verhandlung;
-b) Abgabe des Urteilsdispositivs und/oder der schriftlichen Urteilserwägungen an Medienschaffende, die an der Verhandlung anwesend waren
-oder deren Abwesenheit gerechtfertigt war, wenn die Verfahrensleitung
-die Abgabe beschlossen hat; sofern kein überwiegendes öffentliches
-oder privates Interesse entgegensteht, erfolgt die Abgabe in nicht anonymisierter Form;
-c) etwaige zusätzliche Auskünfte.
-4
+<sup>2</sup> Die öffentlichen Verhandlungen werden in geeigneter Weise angekündigt; die Verhandlungslisten enthalten den Gegenstand der Verhandlung, ohne Angabe von Parteinamen. Das Kantonsgericht veröffentlicht das Datum, die Uhrzeit, den Ort und den Gegenstand der öffentlichen Verhandlungen auf seinen Internetseiten.
 
-Information der Öffentlichkeit in Gerichtssachen – R
+<sup>3</sup> Im Gerichtssaal, in den Gebäuden der Gerichtsbehörden und überall, wo Verfahrenshandlungen stattfinden, sind Bild- und Tonaufnahmen untersagt; ausser bei einer Genehmigung. Ebenso ist jegliche Form der direkten Mitteilung von Verfahrenshandlungen (Twitter, Blog usw.) während der Verhandlung untersagt.
 
-17.53
+###### Art. 6 Weitere Arten der Information
 
-Die Gerichtsbehörden können für die Informationen, die sie den akkreditierten Medienschaffenden bevorzugt liefern, eine Sperrfrist vorsehen.
-3
+<sup>1</sup> Die Information der Öffentlichkeit wird ausserdem sichergestellt durch:
 
-Art. 11
-Pflichten der Medienschaffenden
-1
-Die Medienschaffenden müssen ihre Tätigkeit nach den Regeln ihres
-Berufsverbandes oder ihrer Berufsorganisation ausüben. Auf jeden Fall müssen sie auf die Persönlichkeitsrechte sowie sonstige überwiegende öffentliche
-oder private Interessen Rücksicht nehmen und sich bei der Verbreitung von
-Namen der beteiligten Personen die nötige Zurückhaltung auferlegen. In
-Strafsachen müssen sie die Unschuldsvermutung wahren; bei der Berichterstattung muss zwischen Beschuldigten und Verurteilten unterschieden werden.
-2
-Schriftliche Unterlagen, die den Medienschaffenden ausgehändigt wurden,
-dürfen nicht an Dritte übergeben oder diesen zugänglich gemacht werden. Sie
-müssen spätestens am Ende des Verfahrens vernichtet werden, sofern sie
-nicht gemäss den Artikeln 14 ff. der Öffentlichkeit zugänglich sind.
-Art. 12
-Pflichtverletzung
-1
-Die Verwaltungskommission des Kantonsgerichts verwarnt Medienschaffende, die ihre Pflichten verletzt haben. In schweren Fällen oder bei wiederholter Pflichtverletzung entzieht die Kommission die Akkreditierung vorübergehend oder dauerhaft.
-2
-Eine schwere Pflichtverletzung liegt insbesondere vor, wenn die oder der
-Medienschaffende:
-a) wahrheitswidrig berichtet;
-b) die Weisungen der Gerichtsbehörde, insbesondere eine Sperrfrist, missachtet;
-c) Dokumente Dritten übergibt oder zugänglich macht;
-d) die Vorschrift von Artikel 5 Abs. 3 nicht einhält.
-3
-Die Gerichtsbehörden informieren das Kantonsgericht über solche Verletzungen.
-Art. 13
-Beziehung zu den Medien
-1
-Eine Delegation des Kantonsgerichts trifft sich regelmässig mit Vertreterinnen und Vertretern von Medien, deren Medienschaffende über eine allgemeine Akkreditierung verfügen, um sich über die Zusammenarbeit auszutauschen und mögliche Verbesserungen zu diskutieren.
-2
-Zu diesem Treffen können auch Vertreterinnen und Vertreter anderer Gerichtsbehörden eingeladen werden.
-5
+- a) die Veröffentlichung der Urteile im Internet und in Fachpublikationen;
+- b) die Zurverfügungstellung der Titelseite und des Urteilsdispositivs;
+- c) den Zugang zu amtlichen Dokumenten;
+- d) die Medienarbeit;
+- e) die jährlichen Tätigkeitsberichte.
 
-Information der Öffentlichkeit in Gerichtssachen – R
+###### Art. 7 Informationsverantwortliche/r
 
-4
+<sup>1</sup> Jede Gerichtsbehörde verfügt über eine Informationsverantwortliche oder einen Informationsverantwortlichen sowie über eine Stellvertreterin oder einen Stellvertreter der oder des Verantwortlichen.
 
-17.53
+<sup>2</sup> Informationsverantwortliche sind:
 
-Veröffentlichung der Urteile
+- a) für das Kantonsgericht: die Generalsekretärin oder der Generalsekretär;
+- b) für die übrigen Gerichtsbehörden: die Chef-Gerichtsschreiberin oder der Chef-Gerichtsschreiber oder eine andere von der Behörde bezeichnete Person, deren Ernennung dem Kantonsgericht bekannt gegeben wird.
 
-Art. 14
-Veröffentlichung von Amtes wegen
-1
-Die Urteile werden grundsätzlich in anonymisierter und eventuell gekürzter
-Form im Internet oder in Fachpublikationen veröffentlicht.
-2
-Die Veröffentlichung im Internet in nicht anonymisierter Form ist zulässig,
-insbesondere wenn keine offensichtlich schutzwürdigen Interessen berührt
-werden oder die Parteien ihre Zustimmung gegeben haben. Der Entscheid obliegt der Einzelrichterin oder dem Einzelrichter oder dem Präsidium der
-Kollegialbehörde, die das Urteil gefällt hat.
-3
-Grundsätzlich werden von Amtes wegen im Internet veröffentlicht:
-a) vom Kantonsgericht: alle materiellen End- und Teilentscheide; ausnahmsweise auch die vom Präsidium eines Hofs bezeichneten Vor- und
-Zwischenentscheide sowie Abschreibungsverfügungen; die einheitliche
-Vorbereitung und Aufschaltung der Entscheide bildet Gegenstand einer
-internen Weisung;
-b) von den übrigen Gerichtsbehörden: Urteile und weitere verfahrensabschliessende Entscheide, die von besonderem öffentlichem oder rechtlichem Interesse sind.
-Art. 15
-Information auf Anfrage
-1
-Die Titelseite und das Urteilsdispositiv aller verfahrensabschliessenden Entscheide und Verfügungen können auf Anfrage während 30 Tagen nach der
-Zustellung des Dispositivs am Sitz der Gerichtsbehörde eingesehen werden.
-2
-Die Einsichtnahme erfolgt in nicht-anonymisierter Form, es sei denn, der
-Schutz der Persönlichkeit oder andere private oder öffentliche Interessen erfordern die Anonymisierung. Der Entscheid über die Einsichtnahme obliegt
-der Einzelrichterin oder dem Einzelrichter oder dem Präsidium der Kollegialbehörde, die das Urteil gefällt hat.
-3
-Die Einsichtnahme ist insbesondere dann ausgeschlossen, wenn es sich um
-Schlichtungsverfahren, Strafverfahren vor dem Zwangsmassnahmengericht,
-jugendstrafrechtliche oder familienrechtliche Verfahren sowie um Verfahren
-betreffend die fürsorgerische Unterbringung handelt.
-5
+<sup>3</sup> Die oder der Informationsverantwortliche nimmt Anfragen entgegen, leitet sie weiter, koordiniert die Antwort und informiert gegebenenfalls die um Auskunft ersuchende Person. Vorbehalten bleiben andere, im Organisationsreglement der betreffenden Behörde vorgesehene oder auf Delegation beruhende Zuständigkeiten, insbesondere jene des Gerichtspräsidiums, des Präsidiums eines Hofs, der Verfahrensleitung oder einer delegierten Richterin oder eines delegierten Richters.
 
-Zugang zu amtlichen Dokumenten
+# 3 Medien
 
-Art. 16
+###### Art. 8 Allgemeine Akkreditierung
 
-Grundsatz
+<sup>1</sup> Medienschaffende, die regelmässig über die Rechtsprechung der kantonalen Gerichtsbehörden Bericht erstatten wollen, können beim Kantonsgericht ein schriftliches Gesuch um allgemeine Akkreditierung einreichen.
 
-Gesuche um Zugang zu amtlichen Dokumenten sind schriftlich an die Einzelrichterin oder den Einzelrichter oder an das Präsidium der Kollegialbehörde zu richten, die, der oder das über das Gesuch entscheidet.
-1
+<sup>2</sup> Dem Gesuch muss ein Lebenslauf, ein Foto, eine E-Mail-Adresse und ein Dossier mit dem Presseausweis, einer Bestätigung des Arbeitgebers oder der Arbeitgeberin oder ein gleichwertiges Dokument beigelegt werden.
 
-6
+<sup>3</sup> Die Generalsekretärin oder der Generalsekretär des Kantonsgerichts ist für die Bearbeitung des Akkreditierungsgesuchs zuständig. Sie oder er lehnt die Akkreditierung ab, wenn die in Absatz 2 genannten Unterlagen nicht eingereicht wurden oder wenn ernsthafte Zweifel an der Vertrauenswürdigkeit der gesuchstellenden Person bestehen.
 
-Information der Öffentlichkeit in Gerichtssachen – R
+<sup>4</sup> Die Akkreditierung ist persönlich und nicht übertragbar.
 
-17.53
+<sup>5</sup> Die allgemeine Akkreditierung gilt für drei Jahre; eine Erneuerung ist 30 Tage vor Ablauf dieser Frist zu beantragen.
 
-Art. 17
-Hängige Verfahren
-1
-Die Einsicht in die Akten eines hängigen Zivil-, Straf-, Verwaltungsgerichts- und Schiedsverfahrens unterliegt gemäss Artikel 21 Abs. 1 Bst. a InfoG 5) nicht den Regeln über den Zugang zu amtlichen Dokumenten. Sie wird
-in der anwendbaren Verfahrensordnung oder in der Sondergesetzgebung geregelt.
-Art. 18
-Abgeschlossene Verfahren
-1
-Wenn ein Zivil-, Straf-, Verwaltungsgerichts- oder Schiedsverfahren abgeschlossen ist, unterliegt die Einsicht in die Akten und die darin enthaltenen
-Dokumente den Regeln über den Zugang zu amtlichen Dokumenten, wie sie
-in den Artikeln 20 ff. InfoG 6) und in der Verordnung vom 14. Dezember 2010 über den Zugang zu Dokumenten (DZV) 7) vorgesehen sind.
-2
-Der Umfang der Akteneinsicht wird in den Artikeln 25 ff. InfoG 8) geregelt.
-Die Einsichtnahme erfolgt in der Regel in anonymisierter Form.
-3
-Wird der Antrag von einer Person gestellt, die Partei des Verfahrens war, so
-wird ihr im gleichen Umfang Zugang zum Urteil und/oder zu den Akten
-gewährt, wie während des hängigen Verfahrens.
-Art. 19
-Verwaltungsdokumente
-1
-Die Einsichtnahme in amtliche Verwaltungsdokumente von Gerichtsbehörden wird im InfoG 9) und in der DZV 10) geregelt.
-2
-Über das Gesuch um Zugang zu einem amtlichen Verwaltungsdokument
-entscheidet die oder der Informationsverantwortliche.
-6
+<sup>6</sup> Das Kantonsgericht führt eine Liste der allgemein akkreditierten Medienschaffenden. Diese Liste wird auf den Internetseiten der richterlichen Gewalt veröffentlicht.
 
-Rechtsmittel
+###### Art. 9 Akkreditierung für einen bestimmten Fall
 
-Art. 20
-1
-Gegen die in Anwendung dieses Reglements getroffenen Entscheide, einschliesslich der erstinstanzlichen Entscheide einer Richterin oder eines Richters des Kantonsgerichts, kann innert dreissig Tagen beim Kantonsgericht
-nach den ordentlichen Regeln der Verwaltungsrechtspflege Beschwerde eingereicht werden.
+<sup>1</sup> Medienschaffende, welche die Voraussetzungen nach Artikel 8 Abs. 2 erfüllen, können bei der Verfahrensleitung eine Akkreditierung für einen bestimmten Fall beantragen.
 
-SGF 17.5
-SGF 17.5
-7)
-SGF 17.54
-8)
-SGF 17.5
-9)
-SGF 17.5
-10)
-SGF 17.54
-5)
-6)
+<sup>2</sup> Die Artikel 8 Abs. 3 und 4 gelten sinngemäss.
 
-7
+###### Art. 10 Rechte der akkreditierten Medienschaffenden
 
-Information der Öffentlichkeit in Gerichtssachen – R
+<sup>1</sup> Medienschaffende, die über eine allgemeine Akkreditierung verfügen, erhalten in der Regel auf elektronischem Weg:
 
-17.53
+- a) Informationen über den Tag, die Uhrzeit, den Ort, die Namen der Parteien und den Gegenstand der öffentlichen Verhandlungen;
+- b) Medienmitteilungen;
+- c) öffentliche Geschäftsberichte.
 
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-13.11.2025
+<sup>2</sup> Auf Anfrage können ihnen ausserdem folgende Informationen gegeben werden:
 
-Berührtes Element
-Erlass
+- a) sofern kein überwiegendes öffentliches oder privates Interesse dem entgegensteht und es die Verfahrensleitung für nützlich erachtet: Abgabe vorhandener Unterlagen (Anklageschrift, Sachverhaltsdarstellungen, erstinstanzliches Urteil usw.) im Hinblick auf eine öffentliche Verhandlung; die Abgabe erfolgt grundsätzlich zehn Tage vor der Verhandlung;
+- b) Abgabe des Urteilsdispositivs und/oder der schriftlichen Urteilserwägungen an Medienschaffende, die an der Verhandlung anwesend waren oder deren Abwesenheit gerechtfertigt war, wenn die Verfahrensleitung die Abgabe beschlossen hat; sofern kein überwiegendes öffentliches oder privates Interesse entgegensteht, erfolgt die Abgabe in nicht anonymisierter Form;
+- c) etwaige zusätzliche Auskünfte.
 
-Änderungstyp
-Grunderlass
+<sup>3</sup> Die Gerichtsbehörden können für die Informationen, die sie den akkreditierten Medienschaffenden bevorzugt liefern, eine Sperrfrist vorsehen.
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2026
+###### Art. 11 Pflichten der Medienschaffenden
+
+<sup>1</sup> Die Medienschaffenden müssen ihre Tätigkeit nach den Regeln ihres Berufsverbandes oder ihrer Berufsorganisation ausüben. Auf jeden Fall müssen sie auf die Persönlichkeitsrechte sowie sonstige überwiegende öffentliche oder private Interessen Rücksicht nehmen und sich bei der Verbreitung von Namen der beteiligten Personen die nötige Zurückhaltung auferlegen. In Strafsachen müssen sie die Unschuldsvermutung wahren; bei der Berichterstattung muss zwischen Beschuldigten und Verurteilten unterschieden werden.
+
+<sup>2</sup> Schriftliche Unterlagen, die den Medienschaffenden ausgehändigt wurden, dürfen nicht an Dritte übergeben oder diesen zugänglich gemacht werden. Sie müssen spätestens am Ende des Verfahrens vernichtet werden, sofern sie nicht gemäss den Artikeln 14 ff. der Öffentlichkeit zugänglich sind.
+
+###### Art. 12 Pflichtverletzung
+
+<sup>1</sup> Die Verwaltungskommission des Kantonsgerichts verwarnt Medienschaffende, die ihre Pflichten verletzt haben. In schweren Fällen oder bei wiederholter Pflichtverletzung entzieht die Kommission die Akkreditierung vorübergehend oder dauerhaft.
+
+<sup>2</sup> Eine schwere Pflichtverletzung liegt insbesondere vor, wenn die oder der Medienschaffende:
+
+- a) wahrheitswidrig berichtet;
+- b) die Weisungen der Gerichtsbehörde, insbesondere eine Sperrfrist, missachtet;
+- c) Dokumente Dritten übergibt oder zugänglich macht;
+- d) die Vorschrift von Artikel 5 Abs. 3 nicht einhält.
+
+<sup>3</sup> Die Gerichtsbehörden informieren das Kantonsgericht über solche Verletzungen.
+
+###### Art. 13 Beziehung zu den Medien
+
+<sup>1</sup> Eine Delegation des Kantonsgerichts trifft sich regelmässig mit Vertreterinnen und Vertretern von Medien, deren Medienschaffende über eine allgemeine Akkreditierung verfügen, um sich über die Zusammenarbeit auszutauschen und mögliche Verbesserungen zu diskutieren.
+
+<sup>2</sup> Zu diesem Treffen können auch Vertreterinnen und Vertreter anderer Gerichtsbehörden eingeladen werden.
+
+# 4 Veröffentlichung der Urteile
+
+###### Art. 14 Veröffentlichung von Amtes wegen
+
+<sup>1</sup> Die Urteile werden grundsätzlich in anonymisierter und eventuell gekürzter Form im Internet oder in Fachpublikationen veröffentlicht.
+
+<sup>2</sup> Die Veröffentlichung im Internet in nicht anonymisierter Form ist zulässig, insbesondere wenn keine offensichtlich schutzwürdigen Interessen berührt werden oder die Parteien ihre Zustimmung gegeben haben. Der Entscheid obliegt der Einzelrichterin oder dem Einzelrichter oder dem Präsidium der Kollegialbehörde, die das Urteil gefällt hat.
+
+<sup>3</sup> Grundsätzlich werden von Amtes wegen im Internet veröffentlicht:
+
+- a) vom Kantonsgericht: alle materiellen End- und Teilentscheide; ausnahmsweise auch die vom Präsidium eines Hofs bezeichneten Vor- und Zwischenentscheide sowie Abschreibungsverfügungen; die einheitliche Vorbereitung und Aufschaltung der Entscheide bildet Gegenstand einer internen Weisung;
+- b) von den übrigen Gerichtsbehörden: Urteile und weitere verfahrensabschliessende Entscheide, die von besonderem öffentlichem oder rechtlichem Interesse sind.
+
+###### Art. 15 Information auf Anfrage
+
+<sup>1</sup> Die Titelseite und das Urteilsdispositiv aller verfahrensabschliessenden Entscheide und Verfügungen können auf Anfrage während 30 Tagen nach der Zustellung des Dispositivs am Sitz der Gerichtsbehörde eingesehen werden.
+
+<sup>2</sup> Die Einsichtnahme erfolgt in nicht-anonymisierter Form, es sei denn, der Schutz der Persönlichkeit oder andere private oder öffentliche Interessen erfordern die Anonymisierung. Der Entscheid über die Einsichtnahme obliegt der Einzelrichterin oder dem Einzelrichter oder dem Präsidium der Kollegialbehörde, die das Urteil gefällt hat.
+
+<sup>3</sup> Die Einsichtnahme ist insbesondere dann ausgeschlossen, wenn es sich um Schlichtungsverfahren, Strafverfahren vor dem Zwangsmassnahmengericht, jugendstrafrechtliche oder familienrechtliche Verfahren sowie um Verfahren betreffend die fürsorgerische Unterbringung handelt.
+
+# 5 Zugang zu amtlichen Dokumenten
+
+###### Art. 16 Grundsatz
+
+<sup>1</sup> Gesuche um Zugang zu amtlichen Dokumenten sind schriftlich an die Einzelrichterin oder den Einzelrichter oder an das Präsidium der Kollegialbehörde zu richten, die, der oder das über das Gesuch entscheidet.
+
+###### Art. 17 Hängige Verfahren
+
+<sup>1</sup> Die Einsicht in die Akten eines hängigen Zivil-, Straf-, Verwaltungsgerichts- und Schiedsverfahrens unterliegt gemäss Artikel 21 Abs. 1 Bst. a InfoG[^5] nicht den Regeln über den Zugang zu amtlichen Dokumenten. Sie wird in der anwendbaren Verfahrensordnung oder in der Sondergesetzgebung geregelt.
+
+###### Art. 18 Abgeschlossene Verfahren
+
+<sup>1</sup> Wenn ein Zivil-, Straf-, Verwaltungsgerichts- oder Schiedsverfahren abgeschlossen ist, unterliegt die Einsicht in die Akten und die darin enthaltenen Dokumente den Regeln über den Zugang zu amtlichen Dokumenten, wie sie in den Artikeln 20 ff. InfoG [^6] und in der Verordnung vom 14. Dezember 2010 über den Zugang zu Dokumenten (DZV)[^7] vorgesehen sind.
+
+<sup>2</sup> Der Umfang der Akteneinsicht wird in den Artikeln 25 ff. InfoG[^8] geregelt. Die Einsichtnahme erfolgt in der Regel in anonymisierter Form.
+
+<sup>3</sup> Wird der Antrag von einer Person gestellt, die Partei des Verfahrens war, so wird ihr im gleichen Umfang Zugang zum Urteil und/oder zu den Akten gewährt, wie während des hängigen Verfahrens.
+
+###### Art. 19 Verwaltungsdokumente
+
+<sup>1</sup> Die Einsichtnahme in amtliche Verwaltungsdokumente von Gerichtsbehörden wird im InfoG[^9] und in der DZV[^10] geregelt.
+
+<sup>2</sup> Über das Gesuch um Zugang zu einem amtlichen Verwaltungsdokument entscheidet die oder der Informationsverantwortliche.
+
+# 6 Rechtsmittel
+
+###### Art. 20
+
+<sup>1</sup> Gegen die in Anwendung dieses Reglements getroffenen Entscheide, einschliesslich der erstinstanzlichen Entscheide einer Richterin oder eines Richters des Kantonsgerichts, kann innert dreissig Tagen beim Kantonsgericht nach den ordentlichen Regeln der Verwaltungsrechtspflege Beschwerde eingereicht werden.
+
 2025_101
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
+# Änderungstabelle – Nach Beschlussdatum
 
-Änderungstyp
-Grunderlass
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 13.11.2025 | Erlass | Grunderlass | 01.01.2026 | 2025_101 |
+| 09.12.2026 | Art. 5 Abs. 2 | geändert | 11.12.2026 | 2026_105 |
+| 09.12.2026 | Art. 8 Abs. 6 | geändert | 11.12.2026 | 2026_105 |
 
-Beschluss
-13.11.2025
+# Änderungstabelle – Nach Artikel
 
-8
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 13.11.2025 | 01.01.2026 | 2025_101 |
+| Art. 5 Abs. 2 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
+| Art. 8 Abs. 6 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2026
-2025_101
+[^1]: SGF 130.1
+[^2]: SGF 130.1
+[^3]: SGF 150.1
+[^4]: SGF 17.5
+[^5]: SGF 17.5
+[^6]: SGF 17.5
+[^7]: SGF 17.54
+[^8]: SGF 17.5
+[^9]: SGF 17.5
+[^10]: SGF 17.54
