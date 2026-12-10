@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.90.21"
 title: "Verordnung über die Nachführung und die Veröffentlichung der Leistungskataloge"
 lang: "de"
-version: "2025-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.21/versions/8225/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.21/versions/8754/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6354"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Nachführung und die Veröffentlichung der Leistungskataloge
 
-vom 09.06.2009 (Fassung in Kraft getreten am 01.08.2025)
+vom 09.06.2009 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>1</sup> Die Veröffentlichung der in den Leistungskatalogen enthaltenen Angaben bedarf der Zustimmung des Staatsrates,
 
-<sup>2</sup> Die Direktionen veröffentlichen auf ihrer Website einen Auszug aus dem Leistungskatalog ihrer Verwaltungseinheiten. Sie halten sich dabei an die vom Staatsrat beschlossenen Modalitäten.
+<sup>2</sup> Die Direktionen veröffentlichen auf ihren Internetseiten einen Auszug aus dem Leistungskatalog ihrer Verwaltungseinheiten. Sie halten sich dabei an die vom Staatsrat beschlossenen Modalitäten.
 
 ###### Art. 5 Sonderfälle
 
@@ -63,10 +63,12 @@ beschliesst:
 |---|---|---|---|---|
 | 09.06.2009 | Erlass | Grunderlass | 01.07.2009 | 2009_064 |
 | 17.06.2025 | Art. 5 Abs. 2 | geändert | 01.08.2025 | 2025_038 |
+| 09.12.2026 | Art. 4 Abs. 2 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.06.2009 | 01.07.2009 | 2009_064 |
+| Art. 4 Abs. 2 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Art. 5 Abs. 2 | geändert | 17.06.2025 | 01.08.2025 | 2025_038 |

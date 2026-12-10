@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.90.21"
 title: "Verordnung über die Nachführung und die Veröffentlichung der Leistungskataloge"
 lang: "fr"
-version: "2025-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.21/versions/8225/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.90.21/versions/8754/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6354"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative à la gestion de la mise à jour et de la publication des catalogues de prestations
 
-du 09.06.2009 (version entrée en vigueur le 01.08.2025)
+du 09.06.2009 (version entrée en vigueur le 11.12.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -43,7 +43,7 @@ Arrête:
 
 <sup>1</sup> La publication des informations contenues dans les catalogues de prestations est soumise à l'approbation du Conseil d'Etat.
 
-<sup>2</sup> Un extrait du catalogue des prestations des unités administratives est publié sur le site Internet de chaque Direction, selon des modalités fixées par le Conseil d'Etat.
+<sup>2</sup> Un extrait du catalogue des prestations des unités administratives est publié sur les pages internet de chaque Direction, selon des modalités fixées par le Conseil d'Etat.
 
 ###### Art. 5 Cas particuliers
 
@@ -63,10 +63,12 @@ Arrête:
 |---|---|---|---|---|
 | 09.06.2009 | Acte | acte de base | 01.07.2009 | 2009_064 |
 | 17.06.2025 | Art. 5 al. 2 | modifié | 01.08.2025 | 2025_038 |
+| 09.12.2026 | Art. 4 al. 2 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 09.06.2009 | 01.07.2009 | 2009_064 |
+| Art. 4 al. 2 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Art. 5 al. 2 | modifié | 17.06.2025 | 01.08.2025 | 2025_038 |
