@@ -3,239 +3,148 @@ jurisdiction: "FR"
 number: "921.12"
 title: "Verordnung über die Bekämpfung des Borkenkäfers"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/20911/de"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.12/versions/8771/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4781"
-format: "pdf"
+format: "lexwork"
 ---
 
 921.12
+
 Verordnung über die Bekämpfung des Borkenkäfers
-vom 14.03.2005 (Fassung in Kraft getreten am 01.04.2019)
+
+vom 14.03.2005 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Staatsrat des Kantons Freiburg
+
 gestützt auf das Bundesgesetz vom 4. Oktober 1991 über den Wald (WaG);
-gestützt auf die Bundesverordnung vom 30. November 1992 über den Wald
-(WaV), insbesondere die Artikel 28, 29, 44 und 45;
-gestützt auf das Gesetz vom 2. März 1999 über den Wald und den Schutz vor
-Naturereignissen (WSG), insbesondere die Artikel 5 Abs. 2, 58, 64 Abs. 1
-und 66;
-gestützt auf das Reglement vom 11. Dezember 2001 über den Wald und den
-Schutz vor Naturereignissen (WSR), insbesondere die Artikel 53 und 65;
-gestützt auf die Verordnung vom 30. März 2004 über die Kantonsbeiträge für
-den Wald und den Schutz vor Naturereignissen;
+
+gestützt auf die Bundesverordnung vom 30. November 1992 über den Wald (WaV), insbesondere die Artikel 28, 29, 44 und 45;
+
+gestützt auf das Gesetz vom 2. März 1999 über den Wald und den Schutz vor Naturereignissen (WSG), insbesondere die Artikel 5 Abs. 2, 58, 64 Abs. 1 und 66;
+
+gestützt auf das Reglement vom 11. Dezember 2001 über den Wald und den Schutz vor Naturereignissen (WSR), insbesondere die Artikel 53 und 65;
+
+gestützt auf die Verordnung vom 30. März 2004 über die Kantonsbeiträge für den Wald und den Schutz vor Naturereignissen;
+
 in Erwägung:
-Die Vermehrung der Borkenkäferart Buchdrucker gefährdet die Walderhaltung. In den Bergwäldern, die gemäss der Terminologie des Bundes Schutzwäldern und Pufferzonen entsprechen, müssen Bekämpfungsmassnahmen ergriffen werden. Die angeordneten Massnahmen werden von Bund und
-Kanton entschädigt. Die Direktion der Institutionen und der Land- und Forstwirtschaft kann über die Gewährung einer kantonalen Finanzhilfe für die in
-den anderen Wäldern empfohlenen Bekämpfungsmassnahmen entscheiden.
+
+Die Vermehrung der Borkenkäferart Buchdrucker gefährdet die Walderhaltung. In den Bergwäldern, die gemäss der Terminologie des Bundes Schutzwäldern und Pufferzonen entsprechen, müssen Bekämpfungsmassnahmen ergriffen werden. Die angeordneten Massnahmen werden von Bund und Kanton entschädigt. Die Direktion der Institutionen und der Land- und Forstwirtschaft kann über die Gewährung einer kantonalen Finanzhilfe für die in den anderen Wäldern empfohlenen Bekämpfungsmassnahmen entscheiden.
+
 Auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
 beschliesst:
-1 Zweck
-Art. 1
-1
-Diese Verordnung regelt die Massnahmen, die zur Bekämpfung des Borkenkäfers angezeigt sind.
-2
-Sie bestimmt zudem, welche Massnahmen subventioniert werden können.
 
-1
+# 1 Zweck
 
-921.12
+###### Art. 1
 
-Bekämpfung des Borkenkäfers – V
+<sup>1</sup> Diese Verordnung regelt die Massnahmen, die zur Bekämpfung des Borkenkäfers angezeigt sind.
 
-Sie findet auf Bergwälder Anwendung, die östlich der folgenden Grenze liegen: Autobahn Vevey–Bulle, von der Kantonsgrenze bis zur Kreuzung mit
-der Eisenbahnlinie südlich von Vaulruz; Eisenbahnlinie Vaulruz–Bulle–
-Gruyères bis zur Kreuzung mit der Kantonsstrasse Pringy–Epagny; Kantonsstrasse Epagny–Broc–Corbières–La Roche–Le Mouret–St. Silvester; Nebenstrasse von St. Silvester nach Plasselb via Roggeli-Brücke über die Ärgera
-bis zur Kreuzung mit der Kantonsstrasse Plasselb–Plaffeien; Kantonsstrasse
-Plasselb–Plaffeien–Zollhaus bis zur Kantonsgrenze beim Zusammenfluss der
-Warmen und der Kalten Sense.
-3
+<sup>2</sup> Sie bestimmt zudem, welche Massnahmen subventioniert werden können.
 
-2 Bekämpfungsmassnahmen
-Art. 2
-Informationspflicht
-1
-Die Waldeigentümerinnen und -eigentümer sind verpflichtet, neue Käfernester in ihrem Wald der zuständigen Revierförsterin oder dem zuständigen
-Revierförster zu melden.
-2
-Die Revierförsterinnen und Revierförster melden der Waldeigentümerin
-oder dem Waldeigentümer jedes Käfernest, das sie in ihrem Revier vorfinden
-und beraten sie oder ihn über die zu treffenden Bekämpfungsmassnahmen.
-Art. 3
-Holznutzung
-1
-Die Holznutzung muss so geplant und durchgeführt werden, dass das Ziel
-der Borkenkäferbekämpfung, d.h. die möglichst weitgehende Erhaltung der
-gesunden Bestände, erreicht werden kann.
-Art. 4
-Nutzungspflicht in den Bergwäldern
-1
-In den Bergwäldern sind die Waldeigentümerinnen und -eigentümer verpflichtet, die vom Borkenkäfer befallenen Fichten zu nutzen. Diese Pflicht
-besteht nicht für Wälder in einem Perimter ohne Beiträge im Sinne von Artikel 8 Abs. 3 und 4.
-2
-Sie treffen alle zweckdienlichen Massnahmen zur Bekämpfung der Borkenkäfervermehrung, d.h.:
-a) Fällen der vom Borkenkäfer befallenen Bäume;
-b) Entasten der vom Borkenkäfer befallenen Bäume;
-c) Entrinden der vom Borkenkäfer befallenen Bäume im Wald;
-d) Schlagräumung und Vernichtung der Insekten durch Verbrennen oder
-Häckseln der Kronen, der Holzabfälle in Rinde und der Rinde.
+<sup>3</sup> Sie findet auf Bergwälder Anwendung, die östlich der folgenden Grenze liegen: Autobahn Vevey–Bulle, von der Kantonsgrenze bis zur Kreuzung mit der Eisenbahnlinie südlich von Vaulruz; Eisenbahnlinie Vaulruz–Bulle–Gruyères bis zur Kreuzung mit der Kantonsstrasse Pringy–Epagny; Kantonsstrasse Epagny–Broc–Corbières–La Roche–Le Mouret–St. Silvester; Nebenstrasse von St. Silvester nach Plasselb via Roggeli-Brücke über die Ärgera bis zur Kreuzung mit der Kantonsstrasse Plasselb–Plaffeien; Kantonsstrasse Plasselb–Plaffeien–Zollhaus bis zur Kantonsgrenze beim Zusammenfluss der Warmen und der Kalten Sense.
 
-2
+# 2 Bekämpfungsmassnahmen
 
-921.12
+###### Art. 2 Informationspflicht
 
-Bekämpfung des Borkenkäfers – V
+<sup>1</sup> Die Waldeigentümerinnen und -eigentümer sind verpflichtet, neue Käfernester in ihrem Wald der zuständigen Revierförsterin oder dem zuständigen Revierförster zu melden.
 
-Auf das Entrinden der vom Borkenkäfer befallenen Bäume im Wald kann
-verzichtet werden, wenn:
-a) die Bäume in Rinde auf Zwischenlagerplätze transportiert werden, die
-mehr als 1,5 km von Beständen mit Fichten entfernt sind und von der
-Kreisforstingenieurin oder vom Kreisforstingenieur bewilligt wurden,
-und
-b) die Rinde der Bäume am Holz haftet.
-4
-Diese Arbeiten müssen möglichst rasch, spätestens aber vor dem Ausflug
-der ausgewachsenen Borkenkäfer erfolgen. Dabei ist darauf zu achten, dass
-der Waldboden, die bestehende Verjüngung und die gesunden Bäume erhalten bleiben.
-5
-Die Bestimmungen über die Schlagbewilligung bleiben vorbehalten.
-6
-Die Kreisforstingenieurin oder der Kreisforstingenieur kann die Eigentümerinnen und Eigentümer der an einen befallenen Bestand angrenzenden
-Grundstücke anweisen, die Zufahrt zum Bestand und die Holzabfuhr über ihr
-Land zu dulden, wenn die Waldeigentümerin oder der Waldeigentümer über
-keine andere ausreichende Zufahrt verfügt oder die Kosten sonst unverhältnismässig hoch wären. Die Waldeigentümerin oder der Waldeigentümer entschädigt die Eigentümerinnen und Eigentümer für Schäden an ihrem Land.
-3
+<sup>2</sup> Die Revierförsterinnen und Revierförster melden der Waldeigentümerin oder dem Waldeigentümer jedes Käfernest, das sie in ihrem Revier vorfinden und beraten sie oder ihn über die zu treffenden Bekämpfungsmassnahmen.
 
-Art. 5
-Ausführung auf Kosten der Eigentümerin oder des Eigentümers
-1
-Kommt eine Waldeigentümerin oder ein Waldeigentümer ihrer bzw. seiner
-Pflicht nach Artikel 4 nicht nach, so ordnet die Kreisforstingenieurin oder der
-Kreisforstingenieur die Ausführung der Arbeiten durch einen Dritten auf
-Kosten der verpflichteten Person an, wenn:
-a) die Eigentümerinnen und Eigentümer des betreffenden geografischen
-Sektors im Vorjahr Bekämpfungsmassnahmen getroffen haben,
-b) die neuen Bekämpfungsmassnahmen im betreffenden geografischen
-Sektor erfolgversprechend sind, und
-c) die neuen Bekämpfungsmassnahmen zu mindestens 80 % durch Beiträge und den Holzverkauf finanziert sind.
-Art. 6
-Vorrangige Zonen bei Waldkatastrophen
-1
-Bei Waldkatastrophen, insbesondere bei Stürmen oder bei starkem Borkenkäferbefall, kann die Direktion der Institutionen und der Land- und Forstwirtschaft geografische Sektoren ausscheiden, in denen die Bekämpfungsmassnahmen zuerst ausgeführt werden müssen.
+###### Art. 3 Holznutzung
 
-3
+<sup>1</sup> Die Holznutzung muss so geplant und durchgeführt werden, dass das Ziel der Borkenkäferbekämpfung, d.h. die möglichst weitgehende Erhaltung der gesunden Bestände, erreicht werden kann.
 
-921.12
+###### Art. 4 Nutzungspflicht in den Bergwäldern
 
-Bekämpfung des Borkenkäfers – V
+<sup>1</sup> In den Bergwäldern sind die Waldeigentümerinnen und -eigentümer verpflichtet, die vom Borkenkäfer befallenen Fichten zu nutzen. Diese Pflicht besteht nicht für Wälder in einem Perimter ohne Beiträge im Sinne von Artikel 8 Abs. 3 und 4.
 
-3 Beiträge
-Art. 7
-Grundsatz
-1
-Die Entschädigung der Massnahmen zur Borkenkäferbekämpfung richtet
-sich unter Vorbehalt der folgenden Bestimmungen nach der Verordnung über
-die Kantonsbeiträge für den Wald und den Schutz vor Naturereignissen.
-Art. 8
-Abgrenzungen
-1
-Die Beiträge von Bund und Kanton für die Borkenkäferbekämpfung werden
-für Massnahmen in den Bergwäldern gewährt. Die subventionierten Massnahmen müssen vom Amt für Wald und Natur angeordnet werden.
-2
-Massnahmen in den Wäldern eines Waldbauprojekts oder eines Schutzwaldpflegeprojekts B/C werden grundsätzlich im Rahmen des entsprechenden Projekts unterstützt.
-3
-Für Massnahmen zur Verhütung oder Behebung von Schäden in Vollreservaten wird keine Entschädigung ausgerichtet.
-4
-Die Direktion der Institutionen und der Land- und Forstwirtschaft kann darüber entscheiden, ob sie auf die Subventionierung von Massnahmen in bestimmten Bergwäldern verzichtet. Diese sind auf einer auf der Website des
-Amts für Wald und Natur veröffentlichten Karte angegeben.
-5
-Die Direktion der Institutionen und der Land- und Forstwirtschaft kann darüber entscheiden, ob sie einen kantonalen Beitrag für Bekämpfungsmassnahmen in den anderen Wäldern gewährt.
-Art. 9
-Budgetrahmen
-1
-Entschädigungen können nur im Rahmen der bewilligten Voranschlagskredite gewährt werden.
-2
-Dabei werden gegebenenfalls die in Anwendung von Artikel 6 gesetzten
-Prioritäten berücksichtigt.
-Art. 10
-Zusammenfassung der Gesuche
-1
-Die Waldeigentümerinnen und -eigentümer sorgen dafür, dass die Massnahmen koordiniert und die Entschädigungsgesuche zusammengefasst werden.
-4 Schlussbestimmungen
-Art. 11
+<sup>2</sup> Sie treffen alle zweckdienlichen Massnahmen zur Bekämpfung der Borkenkäfervermehrung, d.h.:
 
-Aufhebung bisherigen Rechts
+- a) Fällen der vom Borkenkäfer befallenen Bäume;
+- b) Entasten der vom Borkenkäfer befallenen Bäume;
+- c) Entrinden der vom Borkenkäfer befallenen Bäume im Wald;
+- d) Schlagräumung und Vernichtung der Insekten durch Verbrennen oder Häckseln der Kronen, der Holzabfälle in Rinde und der Rinde.
 
-Die Verordnung vom 3. Dezember 2002 über die Bekämpfung des Borkenkäfers (SGF 921.12) wird aufgehoben.
-1
+<sup>3</sup> Auf das Entrinden der vom Borkenkäfer befallenen Bäume im Wald kann verzichtet werden, wenn:
 
-4
+- a) die Bäume in Rinde auf Zwischenlagerplätze transportiert werden, die mehr als 1,5 km von Beständen mit Fichten entfernt sind und von der Kreisforstingenieurin oder vom Kreisforstingenieur bewilligt wurden, und
+- b) die Rinde der Bäume am Holz haftet.
 
-921.12
+<sup>4</sup> Diese Arbeiten müssen möglichst rasch, spätestens aber vor dem Ausflug der ausgewachsenen Borkenkäfer erfolgen. Dabei ist darauf zu achten, dass der Waldboden, die bestehende Verjüngung und die gesunden Bäume erhalten bleiben.
 
-Bekämpfung des Borkenkäfers – V
+<sup>5</sup> Die Bestimmungen über die Schlagbewilligung bleiben vorbehalten.
 
-Art. 12
-Inkrafttreten
-1
-Diese Verordnung wird rückwirkend auf den 1. März 2005 in Kraft gesetzt.
+<sup>6</sup> Die Kreisforstingenieurin oder der Kreisforstingenieur kann die Eigentümerinnen und Eigentümer der an einen befallenen Bestand angrenzenden Grundstücke anweisen, die Zufahrt zum Bestand und die Holzabfuhr über ihr Land zu dulden, wenn die Waldeigentümerin oder der Waldeigentümer über keine andere ausreichende Zufahrt verfügt oder die Kosten sonst unverhältnismässig hoch wären. Die Waldeigentümerin oder der Waldeigentümer entschädigt die Eigentümerinnen und Eigentümer für Schäden an ihrem Land.
 
-5
+###### Art. 5 Ausführung auf Kosten der Eigentümerin oder des Eigentümers
 
-921.12
+<sup>1</sup> Kommt eine Waldeigentümerin oder ein Waldeigentümer ihrer bzw. seiner Pflicht nach Artikel 4 nicht nach, so ordnet die Kreisforstingenieurin oder der Kreisforstingenieur die Ausführung der Arbeiten durch einen Dritten auf Kosten der verpflichteten Person an, wenn:
 
-Bekämpfung des Borkenkäfers – V
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-14.03.2005
-02.04.2019
-02.04.2019
+- a) die Eigentümerinnen und Eigentümer des betreffenden geografischen Sektors im Vorjahr Bekämpfungsmassnahmen getroffen haben,
+- b) die neuen Bekämpfungsmassnahmen im betreffenden geografischen Sektor erfolgversprechend sind, und
+- c) die neuen Bekämpfungsmassnahmen zu mindestens 80 % durch Beiträge und den Holzverkauf finanziert sind.
 
-Berührtes Element
-Erlass
-Art. 8 Abs. 1
-Art. 8 Abs. 4
+###### Art. 6 Vorrangige Zonen bei Waldkatastrophen
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
+<sup>1</sup> Bei Waldkatastrophen, insbesondere bei Stürmen oder bei starkem Borkenkäferbefall, kann die Direktion der Institutionen und der Land- und Forstwirtschaft geografische Sektoren ausscheiden, in denen die Bekämpfungsmassnahmen zuerst ausgeführt werden müssen.
 
-Inkrafttreten
-01.03.2005
-01.04.2019
-01.04.2019
+# 3 Beiträge
 
-Quelle (ASF seit 2002)
+###### Art. 7 Grundsatz
+
+<sup>1</sup> Die Entschädigung der Massnahmen zur Borkenkäferbekämpfung richtet sich unter Vorbehalt der folgenden Bestimmungen nach der Verordnung über die Kantonsbeiträge für den Wald und den Schutz vor Naturereignissen.
+
+###### Art. 8 Abgrenzungen
+
+<sup>1</sup> Die Beiträge von Bund und Kanton für die Borkenkäferbekämpfung werden für Massnahmen in den Bergwäldern gewährt. Die subventionierten Massnahmen müssen vom Amt für Wald und Natur angeordnet werden.
+
+<sup>2</sup> Massnahmen in den Wäldern eines Waldbauprojekts oder eines Schutzwaldpflegeprojekts B/C werden grundsätzlich im Rahmen des entsprechenden Projekts unterstützt.
+
+<sup>3</sup> Für Massnahmen zur Verhütung oder Behebung von Schäden in Vollreservaten wird keine Entschädigung ausgerichtet.
+
+<sup>4</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft kann darüber entscheiden, ob sie auf die Subventionierung von Massnahmen in bestimmten Bergwäldern verzichtet. Diese sind auf der Karte angegeben, die auf den Internetseiten des Amts für Wald und Natur veröffentlicht ist.
+
+<sup>5</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft kann darüber entscheiden, ob sie einen kantonalen Beitrag für Bekämpfungsmassnahmen in den anderen Wäldern gewährt.
+
+###### Art. 9 Budgetrahmen
+
+<sup>1</sup> Entschädigungen können nur im Rahmen der bewilligten Voranschlagskredite gewährt werden.
+
+<sup>2</sup> Dabei werden gegebenenfalls die in Anwendung von Artikel 6 gesetzten Prioritäten berücksichtigt.
+
+###### Art. 10 Zusammenfassung der Gesuche
+
+<sup>1</sup> Die Waldeigentümerinnen und -eigentümer sorgen dafür, dass die Massnahmen koordiniert und die Entschädigungsgesuche zusammengefasst werden.
+
+# 4 Schlussbestimmungen
+
+###### Art. 11 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 3. Dezember 2002 über die Bekämpfung des Borkenkäfers (SGF 921.12) wird aufgehoben.
+
+###### Art. 12 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung wird rückwirkend auf den 1. März 2005 in Kraft gesetzt.
+
 2005_023
-2019_023
-2019_023
 
-Inkrafttreten
-01.03.2005
-01.04.2019
-01.04.2019
+# Änderungstabelle – Nach Beschlussdatum
 
-Quelle (ASF seit 2002)
-2005_023
-2019_023
-2019_023
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 14.03.2005 | Erlass | Grunderlass | 01.03.2005 | 2005_023 |
+| 02.04.2019 | Art. 8 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 8 Abs. 4 | geändert | 01.04.2019 | 2019_023 |
+| 09.12.2026 | Art. 8 Abs. 4 | geändert | 11.12.2026 | 2026_105 |
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 8 Abs. 1
-Art. 8 Abs. 4
+# Änderungstabelle – Nach Artikel
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-
-Beschluss
-14.03.2005
-02.04.2019
-02.04.2019
-
-6
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 14.03.2005 | 01.03.2005 | 2005_023 |
+| Art. 8 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 8 Abs. 4 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 8 Abs. 4 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
