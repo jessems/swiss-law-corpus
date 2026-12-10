@@ -3,139 +3,94 @@ jurisdiction: "FR"
 number: "631.15"
 title: "Verordnung über die elektronische Abgabe der Steuererklärung der natürlichen Personen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/220266/de"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.15/versions/8763/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6562"
-format: "pdf"
+format: "lexwork"
 ---
 
 631.15
-Verordnung über die elektronische Abgabe der
-Steuererklärung der natürlichen Personen
-vom 10.12.2014 (Fassung in Kraft getreten am 01.01.2015)
+
+Verordnung über die elektronische Abgabe der Steuererklärung der natürlichen Personen
+
+vom 10.12.2014 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 157 Abs. 1 und 2 bis des Gesetzes vom 6. Juni 2000 über
-die direkten Kantonssteuern (DStG);
+
+gestützt auf Artikel 157 Abs. 1 und 2<sup>bis</sup> des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern (DStG);
+
 auf Antrag der Finanzdirektion,
 
 beschliesst:
-Art. 1
-Zweck
-1
-Diese Verordnung regelt die Bedingungen und die Einzelheiten für die elektronische Abgabe der Steuererklärung der natürlichen Personen.
-2
-Sie gilt nicht für die elektronisch ausgefüllte, aber per Postversand abgegebene Steuererklärung.
-Art. 2
-Bedingungen
-1
-Jede steuerpflichtige Person kann ihre Steuererklärung nach den Bedingungen dieses Artikels auf elektronischem Weg abgeben.
-2
-Steuerpflichtige Personen, die ihre Steuererklärung auf elektronischem Weg
-abgeben, müssen die Software «FriTax» verwenden, die von der Website der
-Kantonalen Steuerverwaltung (KSTV) heruntergeladen werden kann.
-3
-Die Belege, die von der KSTV verlangt werden, müssen zusammen mit der
-Steuererklärung ebenfalls in elektronischer Form übermittelt werden.
-Art. 3
-Identifizierung der steuerpflichtigen Person
-1
-Die steuerpflichtige Person, die ihre Steuererklärung elektronisch abgibt,
-bescheinigt ihre Identität mit ihrem persönlichen, auf dem Steuererklärungsformular angegebenen «Code FriTax».
-2
-Der «Code FriTax» ersetzt die persönliche Unterschrift.
 
-1
+###### Art. 1 Zweck
 
-631.15
+<sup>1</sup> Diese Verordnung regelt die Bedingungen und die Einzelheiten für die elektronische Abgabe der Steuererklärung der natürlichen Personen.
 
-Steuererklärung, elektronische Abgabe – V
+<sup>2</sup> Sie gilt nicht für die elektronisch ausgefüllte, aber per Postversand abgegebene Steuererklärung.
 
-Art. 4
-Übermittlungsquittung
-1
-Die steuerpflichtige Person, die ihre Steuererklärung elektronisch übermittelt, erhält sofort eine Meldung, ob die Übermittlung erfolgreich war, und
-eine Übermittlungsquittung, die sie kontrollieren muss.
-2
-Ist die Übermittlung fehlgeschlagen, so kann die steuerpflichtige Person
-weitere elektronische Übermittlungsversuche starten oder die Steuererklärung
-per Post abgeben.
-Art. 5
-Korrektur der Steuererklärung
-1
-Nach Erhalt der Übermittlungsquittung hat die steuerpflichtige Person zweiundsiebzig Stunden Zeit, um ihre Steuererklärung zu korrigieren.
-2
-Werden innert dieser Frist keine Korrekturen angebracht, so wird die Steuererklärung an die KSTV weitergeleitet.
-Art. 6
-Frist
-1
-Die Steuererklärung muss in der von der KSTV vorgegebenen Frist abgegeben werden.
-2
-Sie gilt in dem Moment als eingereicht, in dem die steuerpflichtige Person
-die Übermittlungsquittung erhält. Artikel 5 Abs. 1 bleibt vorbehalten.
-3
-Die Bestimmungen über die verspätete Einreichung und die Fristerstreckung für die per Post eingereichte Steuererklärung gelten auch für die elektronisch abgegebene Steuererklärung.
-Art. 7
-Aufbewahrung der Belege und spätere Mitwirkungspflicht
-1
-Die steuerpflichtige Person muss die Belege zu einem Steuerjahr während
-zehn Jahren aufbewahren. Auf Verlangen muss sie diese Belege der KSTV
-vorlegen (Art. 159 DStG).
-Art. 8
-Datenbearbeitung
-1
-Die von der steuerpflichtigen Person übermittelten Daten werden während
-jeweils zweiundsiebzig Stunden ab der letzten elektronischen Übermittlung
-(Korrekturfrist) verschlüsselt auf einem Server ausserhalb des Staates aufbewahrt.
-2
-Nach Ablauf der Korrekturfrist werden die Daten ans Amt für Informatik
-und Telekommunikation (ITA) weitergeleitet, wo sie entschlüsselt und der
-KSTV zugänglich gemacht werden.
-3
-Nur die Mitarbeitenden der KSTV sind befugt, die von der steuerpflichtigen
-Person übermittelten Daten zu bearbeiten. Die Mitarbeitenden des ITA dürfen Wartungsarbeiten durchführen.
-2
+###### Art. 2 Bedingungen
 
-631.15
+<sup>1</sup> Jede steuerpflichtige Person kann ihre Steuererklärung nach den Bedingungen dieses Artikels auf elektronischem Weg abgeben.
 
-Steuererklärung, elektronische Abgabe – V
+<sup>2</sup> Steuerpflichtige Personen, die ihre Steuererklärung auf elektronischem Weg abgeben, müssen die Software «FriTax» verwenden, die von den Internetseiten der Kantonalen Steuerverwaltung (KSTV) heruntergeladen werden kann.
 
-Art. 9
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2015 in Kraft.
+<sup>3</sup> Die Belege, die von der KSTV verlangt werden, müssen zusammen mit der Steuererklärung ebenfalls in elektronischer Form übermittelt werden.
 
-3
+###### Art. 3 Identifizierung der steuerpflichtigen Person
 
-631.15
+<sup>1</sup> Die steuerpflichtige Person, die ihre Steuererklärung elektronisch abgibt, bescheinigt ihre Identität mit ihrem persönlichen, auf dem Steuererklärungsformular angegebenen «Code FriTax».
 
-Steuererklärung, elektronische Abgabe – V
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-10.12.2014
+<sup>2</sup> Der «Code FriTax» ersetzt die persönliche Unterschrift.
 
-Berührtes Element
-Erlass
+###### Art. 4 Übermittlungsquittung
 
-Änderungstyp
-Grunderlass
+<sup>1</sup> Die steuerpflichtige Person, die ihre Steuererklärung elektronisch übermittelt, erhält sofort eine Meldung, ob die Übermittlung erfolgreich war, und eine Übermittlungsquittung, die sie kontrollieren muss.
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2015
+<sup>2</sup> Ist die Übermittlung fehlgeschlagen, so kann die steuerpflichtige Person weitere elektronische Übermittlungsversuche starten oder die Steuererklärung per Post abgeben.
+
+###### Art. 5 Korrektur der Steuererklärung
+
+<sup>1</sup> Nach Erhalt der Übermittlungsquittung hat die steuerpflichtige Person zweiundsiebzig Stunden Zeit, um ihre Steuererklärung zu korrigieren.
+
+<sup>2</sup> Werden innert dieser Frist keine Korrekturen angebracht, so wird die Steuererklärung an die KSTV weitergeleitet.
+
+###### Art. 6 Frist
+
+<sup>1</sup> Die Steuererklärung muss in der von der KSTV vorgegebenen Frist abgegeben werden.
+
+<sup>2</sup> Sie gilt in dem Moment als eingereicht, in dem die steuerpflichtige Person die Übermittlungsquittung erhält. Artikel 5 Abs. 1 bleibt vorbehalten.
+
+<sup>3</sup> Die Bestimmungen über die verspätete Einreichung und die Fristerstreckung für die per Post eingereichte Steuererklärung gelten auch für die elektronisch abgegebene Steuererklärung.
+
+###### Art. 7 Aufbewahrung der Belege und spätere Mitwirkungspflicht
+
+<sup>1</sup> Die steuerpflichtige Person muss die Belege zu einem Steuerjahr während zehn Jahren aufbewahren. Auf Verlangen muss sie diese Belege der KSTV vorlegen (Art. 159 DStG).
+
+###### Art. 8 Datenbearbeitung
+
+<sup>1</sup> Die von der steuerpflichtigen Person übermittelten Daten werden während jeweils zweiundsiebzig Stunden ab der letzten elektronischen Übermittlung (Korrekturfrist) verschlüsselt auf einem Server ausserhalb des Staates aufbewahrt.
+
+<sup>2</sup> Nach Ablauf der Korrekturfrist werden die Daten ans Amt für Informatik und Telekommunikation (ITA) weitergeleitet, wo sie entschlüsselt und der KSTV zugänglich gemacht werden.
+
+<sup>3</sup> Nur die Mitarbeitenden der KSTV sind befugt, die von der steuerpflichtigen Person übermittelten Daten zu bearbeiten. Die Mitarbeitenden des ITA dürfen Wartungsarbeiten durchführen.
+
+###### Art. 9 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2015 in Kraft.
+
 2014_099
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
+# Änderungstabelle – Nach Beschlussdatum
 
-Änderungstyp
-Grunderlass
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 10.12.2014 | Erlass | Grunderlass | 01.01.2015 | 2014_099 |
+| 09.12.2026 | Art. 2 Abs. 2 | geändert | 11.12.2026 | 2026_105 |
 
-Beschluss
-10.12.2014
+# Änderungstabelle – Nach Artikel
 
-4
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2015
-2014_099
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 10.12.2014 | 01.01.2015 | 2014_099 |
+| Art. 2 Abs. 2 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
