@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.14"
 title: "Reglement des Kantonsgerichts über den elektronischen Rechtsverkehr im verwaltungsrechtlichen Verfahren"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.14/versions/8408/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.14/versions/8756/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6680"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement du Tribunal cantonal sur la communication électronique dans le cadre des procédures de droit administratif
 
-du 14.09.2017 (version entrée en vigueur le 01.01.2018)
+du 14.09.2017 (version entrée en vigueur le 11.12.2026)
 
 Le Tribunal cantonal du canton de Fribourg
 
@@ -33,7 +33,7 @@ Arrête:
 
 ###### Art. 2 Inscription sur une plate-forme de distribution
 
-<sup>1</sup> Les parties qui désirent recourir à la transmission par voie électronique doivent s'enregistrer sur une plate-forme de messagerie sécurisée reconnue telle que publiée sur le site Internet du Tribunal cantonal.
+<sup>1</sup> Les parties qui désirent recourir à la transmission par voie électronique doivent s'enregistrer sur une plate-forme de messagerie sécurisée reconnue telle que publiée sur les pages internet du Tribunal cantonal.
 
 <sup>2</sup> L'inscription sur une plate-forme de messagerie sécurisée reconnue vaut acceptation de recevoir les notifications par voie électronique.
 
@@ -49,7 +49,7 @@ Arrête:
 
 ###### Art. 4 Adresse électronique officielle des autorités
 
-<sup>1</sup> Les mémoires électroniques et les pièces jointes sont transmis aux adresses électroniques publiées sur le site Internet du Tribunal cantonal.
+<sup>1</sup> Les mémoires électroniques et les pièces jointes sont transmis aux adresses électroniques publiées sur les pages internet du Tribunal cantonal.
 
 ###### Art. 5 Observations des délais
 
@@ -98,11 +98,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 14.09.2017 | Acte | acte de base | 01.01.2018 | 2018_002 |
+| 09.12.2026 | Art. 2 al. 1 | modifié | 11.12.2026 | 2026_105 |
+| 09.12.2026 | Art. 4 al. 1 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.09.2017 | 01.01.2018 | 2018_002 |
+| Art. 2 al. 1 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
+| Art. 4 al. 1 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 
 [^1]: RS 943.03
