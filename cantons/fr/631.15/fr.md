@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.15"
 title: "Verordnung über die elektronische Abgabe der Steuererklärung der natürlichen Personen"
 lang: "fr"
-version: "2015-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.15/versions/5292/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.15/versions/8763/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6562"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant le dépôt par voie électronique de la déclaration fiscale des personnes physiques
 
-du 10.12.2014 (version entrée en vigueur le 01.01.2015)
+du 10.12.2014 (version entrée en vigueur le 11.12.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -33,7 +33,7 @@ Arrête:
 
 <sup>1</sup> Tout contribuable peut déposer sa déclaration fiscale par voie électronique aux conditions prévues dans le présent article.
 
-<sup>2</sup> Le contribuable qui dépose sa déclaration d'impôt par voie électronique doit utiliser le logiciel «FriTax» qui peut être téléchargé sur le site Internet du Service cantonal des contributions (SCC).
+<sup>2</sup> Le contribuable qui dépose sa déclaration d'impôt par voie électronique doit utiliser le logiciel «FriTax» qui peut être téléchargé sur les pages internet du Service cantonal des contributions (SCC).
 
 <sup>3</sup> Il joint à sa déclaration d'impôt, sous forme électronique, les pièces justificatives définies par le SCC.
 
@@ -86,9 +86,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 10.12.2014 | Acte | acte de base | 01.01.2015 | 2014_099 |
+| 09.12.2026 | Art. 2 al. 2 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 10.12.2014 | 01.01.2015 | 2014_099 |
+| Art. 2 al. 2 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
