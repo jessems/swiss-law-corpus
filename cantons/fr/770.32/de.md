@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.32"
 title: "Verordnung über die obligatorische Kontrolle der Feuerungsanlagen"
 lang: "de"
-version: "2021-10-08"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.32/versions/7543/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.32/versions/8764/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4655"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die obligatorische Kontrolle der Feuerungsanlagen
 
 (KFAV)
 
-vom 31.08.2021 (Fassung in Kraft getreten am 08.10.2021)
+vom 31.08.2021 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -125,7 +125,7 @@ beschliesst:
 
 <sup>1</sup> Das Amt führt eine Liste der amtlichen Kontrolleurinnen und Kontrolleure sowie eine der anerkannten Unternehmen und Personen, mit denen es zusammenarbeitet.
 
-<sup>2</sup> Diese Listen werden einmal im Jahr aktualisiert und auf der Website des Amts veröffentlicht.
+<sup>2</sup> Diese Listen werden einmal im Jahr aktualisiert und auf den Internetseiten des Amts veröffentlicht.
 
 ###### Art. 15 Aufsicht
 
@@ -191,12 +191,14 @@ Die Artikel 9 und 10 dieser Verordnung sind vom Eidgenössische Departement für
 | 07.12.2021 | Art. A1-1 Abs. 1, b), 2. | geändert | 08.10.2021 | 2021_162 |
 | 07.12.2021 | Art. A1-1 Abs. 1, c), 1. | geändert | 08.10.2021 | 2021_162 |
 | 07.12.2021 | Art. A1-1 Abs. 1, c), 2. | geändert | 08.10.2021 | 2021_162 |
+| 09.12.2026 | Art. 14 Abs. 2 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 31.08.2021 | 08.10.2021 | 2021_118 |
+| Art. 14 Abs. 2 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Art. A1-1 Abs. 1, b), 1. | geändert | 07.12.2021 | 08.10.2021 | 2021_162 |
 | Art. A1-1 Abs. 1, b), 2. | geändert | 07.12.2021 | 08.10.2021 | 2021_162 |
 | Art. A1-1 Abs. 1, c), 1. | geändert | 07.12.2021 | 08.10.2021 | 2021_162 |
