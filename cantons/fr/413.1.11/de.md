@@ -3,253 +3,156 @@ jurisdiction: "FR"
 number: "413.1.11"
 title: "Reglement über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/259906/de"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.1.11/versions/8760/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5843"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.1.11
-Reglement über die Berufs-, Studien- und
-Laufbahnberatung
-vom 11.05.2010 (Fassung in Kraft getreten am 01.02.2022)
+
+Reglement über die Berufs-, Studien- und Laufbahnberatung
+
+vom 11.05.2010 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 14. März 2007 über die Berufs-, Studien- und
-Laufbahnberatung;
+
+gestützt auf das Gesetz vom 14. März 2007 über die Berufs-, Studien- und Laufbahnberatung;
+
 auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
-1
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Art. 1
-Gegenstand
-1
-Dieses Reglement regelt den Vollzug des Gesetzes über die Berufs-, Studien- und Laufbahnberatung 1).
-Art. 2
-Beraterinnen und Berater
-1
-Die Berufs-, Studien- und Laufbahnberatung (die Berufsberatung) kann von
-allen Personen, die im Kanton Freiburg ihren Wohnsitz haben oder hier eine
-Ausbildung absolvieren, in Anspruch genommen werden. Personen aus anderen Kantonen können die Beratungsdienste ebenfalls in Anspruch nehmen,
-sofern mit ihrem Wohnkanton eine Gegenrechtsvereinbarung über die Inanspruchnahme und/oder die Unentgeltlichkeit von Leistungen besteht.
-2
-Die Beratung wird auf Ersuchen der betreffenden Personen erteilt. Die Beraterinnen und Berater sorgen jedoch dafür, dass die Schülerinnen und Schüler sich mit ihrer Schul- und Berufswahl auseinandersetzen, und laden sie ein,
-die dazu nötigen Schritte zu unternehmen.
-Art. 3
-Kostenpflichtige Leistungen
-1
-Zu den kostenpflichtigen Leistungen gehören namentlich das Erstellen einer
-Kompetenzbilanz im Rahmen des Anerkennungs- und Validierungverfahrens
-für Bildungsleistungen sowie die in Erfüllung eines Auftrags oder einer Leistungsvereinbarung ausgeführten Arbeiten.
-1)
+###### Art. 1 Gegenstand
 
-SGF 413.1.1
+<sup>1</sup> Dieses Reglement regelt den Vollzug des Gesetzes über die Berufs-, Studien- und Laufbahnberatung[^1].
 
-1
+###### Art. 2 Beraterinnen und Berater
 
-413.1.11
+<sup>1</sup> Die Berufs-, Studien- und Laufbahnberatung (die Berufsberatung) kann von allen Personen, die im Kanton Freiburg ihren Wohnsitz haben oder hier eine Ausbildung absolvieren, in Anspruch genommen werden. Personen aus anderen Kantonen können die Beratungsdienste ebenfalls in Anspruch nehmen, sofern mit ihrem Wohnkanton eine Gegenrechtsvereinbarung über die Inanspruchnahme und/oder die Unentgeltlichkeit von Leistungen besteht.
 
-Berufs-, Studien- und Laufbahnberatung – R
+<sup>2</sup> Die Beratung wird auf Ersuchen der betreffenden Personen erteilt. Die Beraterinnen und Berater sorgen jedoch dafür, dass die Schülerinnen und Schüler sich mit ihrer Schul- und Berufswahl auseinandersetzen, und laden sie ein, die dazu nötigen Schritte zu unternehmen.
 
-Art. 4
-Qualität
-1
-Für die Leistungen in der Berufs-, Studien- und Laufbahnberatung wird ein
-Qualitätssicherungs- und Qualitätsförderungsverfahren eingerichtet.
-Art. 5
-Vorbereitung auf die erste Berufswahl
-1
-Die Vorbereitung auf die erste Berufswahl erfolgt insbesondere durch
-berufskundliche Informations- und Sensibilisierungsveranstaltungen im Rahmen des Unterrichts sowie durch Elternveranstaltungen, Besichtigungen,
-Schnupperlehren und die Bereitstellung von Dokumentationsmaterial. Die
-Berufswahlvorbereitung ist ein kontinuierlich angelegter Prozess, der während der Orientierungsschule durchlaufen wird.
-2
-In den Schulen wird sie von den Beraterinnen und Beratern oder von dafür
-ausgebildeten Lehrpersonen vermittelt.
-3
-Die Eltern tragen die Erstverantwortung für die Berufsberatung ihres Kindes. Ihr Einbezug in den Berufswahlprozess wird gefördert.
-Art. 6
-Lehrstellen
-1
-In Zusammenarbeit mit dem Amt für Berufsbildung sorgt das Amt für
-Berufsberatung und Erwachsenenbildung (das Amt) für die Verwaltung des
-Lehrstellenangebots, was vor allem über die dazu eingerichtete Website erfolgt.
-2
+###### Art. 3 Kostenpflichtige Leistungen
 
-Organisation und Betrieb
+<sup>1</sup> Zu den kostenpflichtigen Leistungen gehören namentlich das Erstellen einer Kompetenzbilanz im Rahmen des Anerkennungs- und Validierungverfahrens für Bildungsleistungen sowie die in Erfüllung eines Auftrags oder einer Leistungsvereinbarung ausgeführten Arbeiten.
 
-Art. 7
-Amt für Berufsberatung und Erwachsenenbildung
-1
-Das Amt übt – zusätzlich zu den im Gesetz vorgesehenen – folgende Aufgaben aus:
-a) Es erstellt eine Jahresplanung seiner Tätigkeiten.
-b) Gemeinsam mit den Beraterinnen und Beratern legt es die Methoden,
-Instrumente und Programme für die Ausübung der Beratungstätigkeiten
-fest.
-c) Es koordiniert auf Kantonsebene die Kontakte mit den Wirtschaftskreisen.
-d) Es ist zuständig für die Organisation der obligatorischen Weiterbildung
-des Personals.
-e) Für den Dokumentationsdienst stellt es die Dokumentation von kantonalem Interesse zusammen, beteiligt sich an interkantonalen Dokumentationsarbeiten, sorgt für die laufende Aktualisierung der Internetseiten
-des Amtes und wirkt an der nationalen Plattform mit.
-2
+###### Art. 4 Qualität
 
-413.1.11
+<sup>1</sup> Für die Leistungen in der Berufs-, Studien- und Laufbahnberatung wird ein Qualitätssicherungs- und Qualitätsförderungsverfahren eingerichtet.
 
-Berufs-, Studien- und Laufbahnberatung – R
-2
+###### Art. 5 Vorbereitung auf die erste Berufswahl
 
-Es kann den Beraterinnen und Beratern besondere Aufgaben übertragen.
+<sup>1</sup> Die Vorbereitung auf die erste Berufswahl erfolgt insbesondere durch berufskundliche Informations- und Sensibilisierungsveranstaltungen im Rahmen des Unterrichts sowie durch Elternveranstaltungen, Besichtigungen, Schnupperlehren und die Bereitstellung von Dokumentationsmaterial. Die Berufswahlvorbereitung ist ein kontinuierlich angelegter Prozess, der während der Orientierungsschule durchlaufen wird.
 
-Art. 8
-Regionale Berufsinformationszentren und Berufsberatungsstellen
-1
-Die Schülerinnen und Schüler richten sich in erster Linie an das Berufsinformationszentrum und die Berufsberatungsstelle ihrer Region.
-2
-Schülerinnen und Schüler mit grossen schulischen Schwierigkeiten werden
-gezielt betreut.
-3
-Die Berufsberatung der Schülerinnen und Schüler mit einer Behinderung erfolgt in Zusammenarbeit mit den zuständigen Stellen.
-4
-Die Direktion für Bildung und kulturelle Angelegenheiten (die Direktion)
-erlässt Richtlinien für die Zusammenarbeit zwischen der Berufs-, Studienund Laufbahnberatung und den Orientierungsschulen.
-Art. 9
-Studienberatungsstelle
-1
-Die Studienberatungsstelle berät die Schülerinnen und Schüler der Sekundarstufe 2. Die Studierenden der Hochschulen sowie erwachsene Personen,
-die Interesse an einem tertiären Bildungsgang haben, können sich ebenfalls
-an die Studienberatungsstelle wenden.
-2
-Sie arbeitet mit den Schulen der Sekundarstufe 2 und der Tertiärstufe zusammen.
-Art. 10
+<sup>2</sup> In den Schulen wird sie von den Beraterinnen und Beratern oder von dafür ausgebildeten Lehrpersonen vermittelt.
 
-Berufsinformationszentrum und Berufsberatungsstelle für Erwachsene
-1
-Das Berufsinformationszentrum und die Berufsberatungsstelle für Erwachsene sind auf die Beratung und Information von Erwachsenen spezialisiert.
-2
-Das Zentrum stellt eine Fachdokumentation über die berufliche Weiterbildung, Umschulung und Wiedereingliederung zur Verfügung.
-3
-Es verwendet Beratungsinstrumente, die für Erwachsene geeignet sind.
-Art. 11
-Mitarbeiterinnen und Mitarbeiter
-1
-Die Arbeitszeit der in den Schulen tätigen Beraterinnen und Berater wird
-den Bedürfnissen des Amtes angepasst.
-2
-Die in den Schulen tätigen Beraterinnen und Berater können ihr Arbeitsverhältnis unter Einhaltung einer Kündigungsfrist von drei Monaten auflösen.
-Der Rücktritt muss auf das Ende eines Schuljahres oder eines Semesters erfolgen. Ein Rücktritt auf einen anderen Zeitpunkt kann nur aus wichtigen
-Gründen oder im gegenseitigen Einvernehmen eingereicht werden.
+<sup>3</sup> Die Eltern tragen die Erstverantwortung für die Berufsberatung ihres Kindes. Ihr Einbezug in den Berufswahlprozess wird gefördert.
 
-3
+###### Art. 6 Lehrstellen
 
-413.1.11
+<sup>1</sup> In Zusammenarbeit mit dem Amt für Berufsbildung sorgt das Amt für Berufsberatung und Erwachsenenbildung (das Amt) für die Verwaltung des Lehrstellenangebots, was vor allem über die dazu eingerichtete Website erfolgt.
 
-Berufs-, Studien- und Laufbahnberatung – R
+# 2 Organisation und Betrieb
 
-Die Mitarbeitenden können an einem anderen Arbeitsort eingesetzt werden,
-wenn die Entwicklung des Beratungsbedarfs in der Bevölkerung dies erfordert.
-4
-Die Direktion beurteilt bei der Anstellung die Gleichwertigkeit der Ausbildung der Beraterinnen und Berater.
-3
+###### Art. 7 Amt für Berufsberatung und Erwachsenenbildung
 
-Art. 12
-Besondere Aufgaben
-1
-Die Mitarbeitenden wirken auf kantonaler und interkantonaler Ebene in
-Arbeitsgruppen mit und beteiligen sich an der Ausführung von Aufträgen.
-2
-Sie nehmen auch an den für die Öffentlichkeit organisierten Informationsveranstaltungen, insbesondere an den Elternabenden, teil.
-3
-Sie übermitteln dem Amt die von ihm verlangten Angaben und Statistiken.
-4
-Sie erstellen eine Jahresplanung ihrer Tätigkeiten.
-3
+<sup>1</sup> Das Amt übt – zusätzlich zu den im Gesetz vorgesehenen – folgende Aufgaben aus:
 
-Finanzierung
+- a) Es erstellt eine Jahresplanung seiner Tätigkeiten.
+- b) Gemeinsam mit den Beraterinnen und Beratern legt es die Methoden, Instrumente und Programme für die Ausübung der Beratungstätigkeiten fest.
+- c) Es koordiniert auf Kantonsebene die Kontakte mit den Wirtschaftskreisen.
+- d) Es ist zuständig für die Organisation der obligatorischen Weiterbildung des Personals.
+- e) Für den Dokumentationsdienst stellt es die Dokumentation von kantonalem Interesse zusammen, beteiligt sich an interkantonalen Dokumentationsarbeiten, sorgt für die laufende Aktualisierung der Internetseiten des Amtes und wirkt an der nationalen Plattform mit.
 
-Art. 13
-Kosten der regionalen Zentren
-1
-Die regionalen Berufsinformationszentren und Berufsberatungsstellen übermitteln ihren Voranschlag und die Abrechnung ihrer Kosten, die zulasten der
-Gemeinden gehen, dem Amt zur Kenntnisnahme.
-4
+<sup>2</sup> Es kann den Beraterinnen und Beratern besondere Aufgaben übertragen.
 
-Schlussbestimmungen
+###### Art. 8 Regionale Berufsinformationszentren und Berufsberatungsstellen
 
-Art. 14
-Aufhebung bisherigen Rechts
-1
-Das Reglement vom 19. Juni 1990 zum Gesetz vom 22. November 1985
-über die Schul- und Berufsberatung (SGF 413.1.11) wird aufgehoben.
-Art. 15
-Änderung bisherigen Rechts
-1
-Das Reglement vom 6. Juli 2004 für das Lehrpersonal, das der Direktion
-für Bildung und kulturelle Angelegenheiten untersteht (LPR) (SGF 415.0.11)
-wird wie folgt geändert:
+<sup>1</sup> Die Schülerinnen und Schüler richten sich in erster Linie an das Berufsinformationszentrum und die Berufsberatungsstelle ihrer Region.
+
+<sup>2</sup> Schülerinnen und Schüler mit grossen schulischen Schwierigkeiten werden gezielt betreut.
+
+<sup>3</sup> Die Berufsberatung der Schülerinnen und Schüler mit einer Behinderung erfolgt in Zusammenarbeit mit den zuständigen Stellen.
+
+<sup>4</sup> Die Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) erlässt Richtlinien für die Zusammenarbeit zwischen der Berufs-, Studien- und Laufbahnberatung und den Orientierungsschulen.
+
+###### Art. 9 Studienberatungsstelle
+
+<sup>1</sup> Die Studienberatungsstelle berät die Schülerinnen und Schüler der Sekundarstufe 2. Die Studierenden der Hochschulen sowie erwachsene Personen, die Interesse an einem tertiären Bildungsgang haben, können sich ebenfalls an die Studienberatungsstelle wenden.
+
+<sup>2</sup> Sie arbeitet mit den Schulen der Sekundarstufe 2 und der Tertiärstufe zusammen.
+
+###### Art. 10 Berufsinformationszentrum und Berufsberatungsstelle für Erwachsene
+
+<sup>1</sup> Das Berufsinformationszentrum und die Berufsberatungsstelle für Erwachsene sind auf die Beratung und Information von Erwachsenen spezialisiert.
+
+<sup>2</sup> Das Zentrum stellt eine Fachdokumentation über die berufliche Weiterbildung, Umschulung und Wiedereingliederung zur Verfügung.
+
+<sup>3</sup> Es verwendet Beratungsinstrumente, die für Erwachsene geeignet sind.
+
+###### Art. 11 Mitarbeiterinnen und Mitarbeiter
+
+<sup>1</sup> Die Arbeitszeit der in den Schulen tätigen Beraterinnen und Berater wird den Bedürfnissen des Amtes angepasst.
+
+<sup>2</sup> Die in den Schulen tätigen Beraterinnen und Berater können ihr Arbeitsverhältnis unter Einhaltung einer Kündigungsfrist von drei Monaten auflösen. Der Rücktritt muss auf das Ende eines Schuljahres oder eines Semesters erfolgen. Ein Rücktritt auf einen anderen Zeitpunkt kann nur aus wichtigen Gründen oder im gegenseitigen Einvernehmen eingereicht werden.
+
+<sup>3</sup> Die Mitarbeitenden können an einem anderen Arbeitsort eingesetzt werden, wenn die Entwicklung des Beratungsbedarfs in der Bevölkerung dies erfordert.
+
+<sup>4</sup> Die Direktion beurteilt bei der Anstellung die Gleichwertigkeit der Ausbildung der Beraterinnen und Berater.
+
+###### Art. 12 Besondere Aufgaben
+
+<sup>1</sup> Die Mitarbeitenden wirken auf kantonaler und interkantonaler Ebene in Arbeitsgruppen mit und beteiligen sich an der Ausführung von Aufträgen.
+
+<sup>2</sup> Sie nehmen auch an den für die Öffentlichkeit organisierten Informationsveranstaltungen, insbesondere an den Elternabenden, teil.
+
+<sup>3</sup> Sie übermitteln dem Amt die von ihm verlangten Angaben und Statistiken.
+
+<sup>4</sup> Sie erstellen eine Jahresplanung ihrer Tätigkeiten.
+
+# 3 Finanzierung
+
+###### Art. 13 Kosten der regionalen Zentren
+
+<sup>1</sup> Die regionalen Berufsinformationszentren und Berufsberatungsstellen übermitteln ihren Voranschlag und die Abrechnung ihrer Kosten, die zulasten der Gemeinden gehen, dem Amt zur Kenntnisnahme.
+
+# 4 Schlussbestimmungen
+
+###### Art. 14 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Reglement vom 19. Juni 1990 zum Gesetz vom 22. November 1985 über die Schul- und Berufsberatung (SGF 413.1.11) wird aufgehoben.
+
+###### Art. 15 Änderung bisherigen Rechts
+
+<sup>1</sup> Das Reglement vom 6. Juli 2004 für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht (LPR) (SGF 415.0.11) wird wie folgt geändert:
+
 ...
-Art. 16
-Inkrafttreten
-1
-Dieses Reglement tritt am 1. September 2010 in Kraft.
 
-4
+###### Art. 16 Inkrafttreten
 
-413.1.11
+<sup>1</sup> Dieses Reglement tritt am 1. September 2010 in Kraft.
 
-Berufs-, Studien- und Laufbahnberatung – R
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-11.05.2010
-04.03.2022
-04.03.2022
-
-Berührtes Element
-Erlass
-Art. 8 Abs. 4
-Art. 15 Abs. 1
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-
-Inkrafttreten
-01.09.2010
-01.02.2022
-01.02.2022
-
-Quelle (ASF seit 2002)
 2010_057
-2022_026
-2022_026
 
-Inkrafttreten
-01.09.2010
-01.02.2022
-01.02.2022
+# Änderungstabelle – Nach Beschlussdatum
 
-Quelle (ASF seit 2002)
-2010_057
-2022_026
-2022_026
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 11.05.2010 | Erlass | Grunderlass | 01.09.2010 | 2010_057 |
+| 04.03.2022 | Art. 8 Abs. 4 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 15 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 09.12.2026 | Art. 7 Abs. 1, e) | geändert | 11.12.2026 | 2026_105 |
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 8 Abs. 4
-Art. 15 Abs. 1
+# Änderungstabelle – Nach Artikel
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 11.05.2010 | 01.09.2010 | 2010_057 |
+| Art. 7 Abs. 1, e) | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
+| Art. 8 Abs. 4 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 15 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 
-Beschluss
-11.05.2010
-04.03.2022
-04.03.2022
-
-5
+[^1]: SGF 413.1.1

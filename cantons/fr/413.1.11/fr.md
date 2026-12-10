@@ -3,271 +3,156 @@ jurisdiction: "FR"
 number: "413.1.11"
 title: "Reglement über die Berufs-, Studien- und Laufbahnberatung"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/259906/fr"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.1.11/versions/8760/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5843"
-format: "pdf"
+format: "lexwork"
 ---
 
 413.1.11
-Règlement sur l'orientation professionnelle, universitaire et
-de carrière
-du 11.05.2010 (version entrée en vigueur le 01.02.2022)
+
+Règlement sur l'orientation professionnelle, universitaire et de carrière
+
+du 11.05.2010 (version entrée en vigueur le 11.12.2026)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu la loi du 14 mars 2007 sur l'orientation professionnelle, universitaire et de
-carrière;
-Sur la proposition de la Direction de l'instruction publique, de la culture et du
-sport,
+
+Vu la loi du 14 mars 2007 sur l'orientation professionnelle, universitaire et de carrière;
+
+Sur la proposition de la Direction de l'instruction publique, de la culture et du sport,
 
 Arrête:
-1
 
-Dispositions générales
+# 1 Dispositions générales
 
-Art. 1
-Objet
-1
-Le présent règlement fixe les modalités d'application de la loi sur l'orientation professionnelle, universitaire et de carrière 1).
-Art. 2
-Consultations
-1
-L'orientation professionnelle, universitaire et de carrière (ci-après: l'orientation) est au service de toute personne résidant dans le canton de Fribourg ou y
-suivant une formation. Des personnes d'autres cantons peuvent bénéficier de
-prestations sur la base d'un accord de réciprocité avec leur canton de domicile
-portant sur l'accès et/ou la gratuité des prestations.
-2
-Les consultations se font à la demande des personnes concernées. Les
-conseillers et conseillères en orientation veillent toutefois à ce que les élèves
-se préoccupent de leur choix professionnel et les incitent à entreprendre les
-démarches nécessaires.
-Art. 3
-Prestations payantes
-1
-Les prestations payantes comprennent notamment les bilans de compétences
-réalisés dans le cadre de la procédure de reconnaissance et de validation des
-acquis ainsi que le travail accompli dans le cadre d'un mandat ou d'une
-convention de prestation.
-1)
+###### Art. 1 Objet
 
-RSF 413.1.1
+<sup>1</sup> Le présent règlement fixe les modalités d'application de la loi sur l'orientation professionnelle, universitaire et de carrière[^1].
 
-1
+###### Art. 2 Consultations
 
-Orientation professionnelle, universitaire et de carrière – R
+<sup>1</sup> L'orientation professionnelle, universitaire et de carrière (ci-après: l'orientation) est au service de toute personne résidant dans le canton de Fribourg ou y suivant une formation. Des personnes d'autres cantons peuvent bénéficier de prestations sur la base d'un accord de réciprocité avec leur canton de domicile portant sur l'accès et/ou la gratuité des prestations.
 
-413.1.11
+<sup>2</sup> Les consultations se font à la demande des personnes concernées. Les conseillers et conseillères en orientation veillent toutefois à ce que les élèves se préoccupent de leur choix professionnel et les incitent à entreprendre les démarches nécessaires.
 
-Art. 4
-Qualité
-1
-L'orientation met en place une démarche régulière d'analyse de la qualité de
-ses prestations.
-Art. 5
-Préparation au premier choix professionnel
-1
-La préparation au premier choix professionnel se fait notamment au moyen
-de séances d'information et de sensibilisation en classe, de réunions de parents, de visites, de stages d'information professionnelle et de fourniture de
-documentation. Elle suit un processus continu durant le cycle d'orientation.
-2
-Dans les écoles, elle est dispensée par des conseillers et conseillères en
-orientation ou par des enseignants et enseignantes formés à cet effet.
-3
-Les parents sont les premiers responsables de l'orientation professionnelle
-de leur enfant. Leur implication dans le processus du choix est encouragée.
-Art. 6
-Places d'apprentissage
-1
-En collaboration avec le Service de la formation professionnelle, le Service
-de l'orientation professionnelle et de la formation des adultes (ci-après: le
-Service) assure la gestion de l'offre des places d'apprentissage, en particulier
-par le biais d'un site Internet y relatif.
-2
+###### Art. 3 Prestations payantes
 
-Organisation et fonctionnement
+<sup>1</sup> Les prestations payantes comprennent notamment les bilans de compétences réalisés dans le cadre de la procédure de reconnaissance et de validation des acquis ainsi que le travail accompli dans le cadre d'un mandat ou d'une convention de prestation.
 
-Art. 7
+###### Art. 4 Qualité
 
-Service de l'orientation professionnelle et de la formation des
-adultes
-1
-Outre celles qui sont prévues par la loi, le Service exerce les attributions
-suivantes:
-a) il établit une planification annuelle de ses activités;
-b) en collaboration avec les conseillers et conseillères en orientation, il définit les méthodes, instruments et programmes utilisés pour assurer les
-prestations de l'orientation;
-c) il coordonne, sur le plan cantonal, les contacts avec les milieux économiques;
-d) il est responsable de l'organisation de la formation continue obligatoire
-du personnel;
-e) dans le cadre de la production documentaire, il élabore la documentation d'intérêt cantonal, collabore à la production documentaire intercantonale, assure la mise à jour du site Internet du Service et coopère au
-site national.
+<sup>1</sup> L'orientation met en place une démarche régulière d'analyse de la qualité de ses prestations.
 
-2
+###### Art. 5 Préparation au premier choix professionnel
 
-Orientation professionnelle, universitaire et de carrière – R
+<sup>1</sup> La préparation au premier choix professionnel se fait notamment au moyen de séances d'information et de sensibilisation en classe, de réunions de parents, de visites, de stages d'information professionnelle et de fourniture de documentation. Elle suit un processus continu durant le cycle d'orientation.
 
-413.1.11
+<sup>2</sup> Dans les écoles, elle est dispensée par des conseillers et conseillères en orientation ou par des enseignants et enseignantes formés à cet effet.
 
-Il peut confier aux conseillers et conseillères en orientation des tâches particulières.
-2
+<sup>3</sup> Les parents sont les premiers responsables de l'orientation professionnelle de leur enfant. Leur implication dans le processus du choix est encouragée.
 
-Art. 8
-Centres régionaux d'information et d'orientation
-1
-Les élèves s'adressent en priorité au centre d'information et d'orientation de
-leur région.
-2
-Une attention particulière est vouée aux élèves en grande difficulté scolaire.
-3
-L'orientation des élèves en situation de handicap se fait en collaboration
-avec les services compétents.
-4
-Le mode de collaboration avec les écoles du cycle d'orientation fait l'objet
-de directives de la Direction de la formation et des affaires culturelles (ciaprès: la Direction).
-Art. 9
-Centre d'orientation universitaire
-1
-Le centre d'orientation universitaire est chargé de l'orientation des élèves du
-degré secondaire supérieur. Il est également à la disposition des étudiants et
-étudiantes des hautes écoles ainsi que des adultes intéressés par les formations du domaine tertiaire.
-2
-Il collabore avec les écoles du degré secondaire supérieur et celles du tertiaire.
-Art. 10
-Centre d'information et d'orientation pour les adultes
-1
-Le centre d'information et d'orientation pour les adultes est spécialisé dans
-le conseil et l'information aux adultes.
-2
-Il met à leur disposition une documentation spécifique en matière de formation, de perfectionnement et de réinsertion.
-3
-Il utilise des outils de conseil adaptés aux adultes.
-Art. 11
-Collaborateurs et collaboratrices
-1
-Le temps de travail des conseillers et conseillères en orientation travaillant
-dans les écoles est adapté aux besoins spécifiques du Service.
-2
-Les conseillers et conseillères en orientation travaillant dans les écoles
-peuvent démissionner en respectant un délai de résiliation de trois mois. La
-démission est présentée pour la fin d'une année scolaire ou la fin d'un semestre. Elle peut être présentée pour un autre terme en cas de justes motifs ou
-si les parties en conviennent.
-3
-Les collaborateurs et collaboratrices peuvent être affectés sur un autre lieu
-de travail en fonction de l'évolution des besoins d'orientation de la population.
-3
+###### Art. 6 Places d'apprentissage
 
-Orientation professionnelle, universitaire et de carrière – R
+<sup>1</sup> En collaboration avec le Service de la formation professionnelle, le Service de l'orientation professionnelle et de la formation des adultes (ci-après: le Service) assure la gestion de l'offre des places d'apprentissage, en particulier par le biais d'un site Internet y relatif.
 
-413.1.11
+# 2 Organisation et fonctionnement
 
-La Direction est compétente pour décider de la reconnaissance de formations des conseillers et conseillères en orientation lors de leur engagement.
-4
+###### Art. 7 Service de l'orientation professionnelle et de la formation des adultes
 
-Art. 12
-Tâches particulières
-1
-Les collaborateurs et collaboratrices participent aux groupes de travail et
-aux mandats définis sur les plans cantonal et intercantonal.
-2
-Ils participent aux manifestations d'information organisées à l'intention du
-public, notamment aux soirées de parents.
-3
-Ils transmettent au Service les informations et statistiques demandées.
-4
-Ils établissent une planification annuelle de leurs activités.
-3
+<sup>1</sup> Outre celles qui sont prévues par la loi, le Service exerce les attributions suivantes:
 
-Financement
+- a) il établit une planification annuelle de ses activités;
+- b) en collaboration avec les conseillers et conseillères en orientation, il définit les méthodes, instruments et programmes utilisés pour assurer les prestations de l'orientation;
+- c) il coordonne, sur le plan cantonal, les contacts avec les milieux économiques;
+- d) il est responsable de l'organisation de la formation continue obligatoire du personnel;
+- e) dans le cadre de la production documentaire, il élabore la documentation d'intérêt cantonal, collabore à la production documentaire intercantonale, assure la mise à jour des pages Internet du Service et coopère au site national.
 
-Art. 13
-Frais des centres régionaux
-1
-Les centres régionaux d'information et d'orientation remettent au Service, à
-titre d'information, le budget et le décompte de leurs frais supportés par les
-communes.
-4
+<sup>2</sup> Il peut confier aux conseillers et conseillères en orientation des tâches particulières.
 
-Dispositions finales
+###### Art. 8 Centres régionaux d'information et d'orientation
 
-Art. 14
-Abrogation
-1
-Le règlement du 19 juin 1990 d'exécution de la loi du 22 novembre 1985 sur
-l'orientation scolaire et professionnelle (RSF 413.1.11) est abrogé.
-Art. 15
-Modification
-1
-Le règlement du 6 juillet 2004 relatif au personnel enseignant de la Direction de la formation et des affaires culturelles (RPens) (RSF 415.0.11) est
-modifié comme il suit:
+<sup>1</sup> Les élèves s'adressent en priorité au centre d'information et d'orientation de leur région.
+
+<sup>2</sup> Une attention particulière est vouée aux élèves en grande difficulté scolaire.
+
+<sup>3</sup> L'orientation des élèves en situation de handicap se fait en collaboration avec les services compétents.
+
+<sup>4</sup> Le mode de collaboration avec les écoles du cycle d'orientation fait l'objet de directives de la Direction de la formation et des affaires culturelles (ci-après: la Direction).
+
+###### Art. 9 Centre d'orientation universitaire
+
+<sup>1</sup> Le centre d'orientation universitaire est chargé de l'orientation des élèves du degré secondaire supérieur. Il est également à la disposition des étudiants et étudiantes des hautes écoles ainsi que des adultes intéressés par les formations du domaine tertiaire.
+
+<sup>2</sup> Il collabore avec les écoles du degré secondaire supérieur et celles du tertiaire.
+
+###### Art. 10 Centre d'information et d'orientation pour les adultes
+
+<sup>1</sup> Le centre d'information et d'orientation pour les adultes est spécialisé dans le conseil et l'information aux adultes.
+
+<sup>2</sup> Il met à leur disposition une documentation spécifique en matière de formation, de perfectionnement et de réinsertion.
+
+<sup>3</sup> Il utilise des outils de conseil adaptés aux adultes.
+
+###### Art. 11 Collaborateurs et collaboratrices
+
+<sup>1</sup> Le temps de travail des conseillers et conseillères en orientation travaillant dans les écoles est adapté aux besoins spécifiques du Service.
+
+<sup>2</sup> Les conseillers et conseillères en orientation travaillant dans les écoles peuvent démissionner en respectant un délai de résiliation de trois mois. La démission est présentée pour la fin d'une année scolaire ou la fin d'un semestre. Elle peut être présentée pour un autre terme en cas de justes motifs ou si les parties en conviennent.
+
+<sup>3</sup> Les collaborateurs et collaboratrices peuvent être affectés sur un autre lieu de travail en fonction de l'évolution des besoins d'orientation de la population.
+
+<sup>4</sup> La Direction est compétente pour décider de la reconnaissance de formations des conseillers et conseillères en orientation lors de leur engagement.
+
+###### Art. 12 Tâches particulières
+
+<sup>1</sup> Les collaborateurs et collaboratrices participent aux groupes de travail et aux mandats définis sur les plans cantonal et intercantonal.
+
+<sup>2</sup> Ils participent aux manifestations d'information organisées à l'intention du public, notamment aux soirées de parents.
+
+<sup>3</sup> Ils transmettent au Service les informations et statistiques demandées.
+
+<sup>4</sup> Ils établissent une planification annuelle de leurs activités.
+
+# 3 Financement
+
+###### Art. 13 Frais des centres régionaux
+
+<sup>1</sup> Les centres régionaux d'information et d'orientation remettent au Service, à titre d'information, le budget et le décompte de leurs frais supportés par les communes.
+
+# 4 Dispositions finales
+
+###### Art. 14 Abrogation
+
+<sup>1</sup> Le règlement du 19 juin 1990 d'exécution de la loi du 22 novembre 1985 sur l'orientation scolaire et professionnelle (RSF 413.1.11) est abrogé.
+
+###### Art. 15 Modification
+
+<sup>1</sup> Le règlement du 6 juillet 2004 relatif au personnel enseignant de la Direction de la formation et des affaires culturelles (RPens) (RSF 415.0.11) est modifié comme il suit:
+
 ...
-Art. 16
-Entrée en vigueur
-1
-Le présent règlement entre en vigueur le 1er septembre 2010.
 
-4
+###### Art. 16 Entrée en vigueur
 
-413.1.11
-
-Orientation professionnelle, universitaire et de carrière – R
-Tableau des modifications – Par date d'adoption
-Adoption
-
-Elément touché
-
-11.05.2010
-04.03.2022
-04.03.2022
-
-Acte
-Art. 8 al. 4
-Art. 15 al. 1
-
-Type de
-modification
-acte de base
-modifié
-modifié
-
-Entrée en
-vigueur
-01.09.2010
-01.02.2022
-01.02.2022
-
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.09.2010
-01.02.2022
-01.02.2022
-
-Source (ROF depuis 2002)
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> septembre 2010.
 
 2010_057
-2022_026
-2022_026
 
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 8 al. 4
-Art. 15 al. 1
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
-modifié
-modifié
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 11.05.2010 | Acte | acte de base | 01.09.2010 | 2010_057 |
+| 04.03.2022 | Art. 8 al. 4 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 15 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 09.12.2026 | Art. 7 al. 1, e) | modifié | 11.12.2026 | 2026_105 |
 
-Adoption
-11.05.2010
-04.03.2022
-04.03.2022
+# Tableau des modifications – Par article
 
-5
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 11.05.2010 | 01.09.2010 | 2010_057 |
+| Art. 7 al. 1, e) | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
+| Art. 8 al. 4 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 15 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 
-2010_057
-2022_026
-2022_026
+[^1]: RSF 413.1.1
