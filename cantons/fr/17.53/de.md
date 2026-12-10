@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.53"
 title: "Reglement des Kantonsgerichts über die Information der Öffentlichkeit in Gerichtssachen"
 lang: "de"
-version: "2026-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.53/versions/8331/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.53/versions/8757/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6451"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement des Kantonsgerichts über die Information der Öffentlichkeit in Geric
 
 (InfoRKG)
 
-vom 13.11.2025 (Fassung in Kraft getreten am 01.01.2026)
+vom 13.11.2025 (Fassung in Kraft getreten am 11.12.2026)
 
 Das Kantonsgericht des Staates Freiburg
 
@@ -67,7 +67,7 @@ beschliesst:
 
 <sup>1</sup> Die Information der Öffentlichkeit wird insbesondere durch die Öffentlichkeit der Verhandlungen und Urteilsverkündungen gemäss Artikel 4 ff. InfoG[^4] und unter Beachtung der anwendbaren Verfahrensordnungen sichergestellt.
 
-<sup>2</sup> Die öffentlichen Verhandlungen werden in geeigneter Weise angekündigt; die Verhandlungslisten enthalten den Gegenstand der Verhandlung, ohne Angabe von Parteinamen. Das Kantonsgericht veröffentlicht das Datum, die Uhrzeit, den Ort und den Gegenstand der öffentlichen Verhandlungen auf seiner Website.
+<sup>2</sup> Die öffentlichen Verhandlungen werden in geeigneter Weise angekündigt; die Verhandlungslisten enthalten den Gegenstand der Verhandlung, ohne Angabe von Parteinamen. Das Kantonsgericht veröffentlicht das Datum, die Uhrzeit, den Ort und den Gegenstand der öffentlichen Verhandlungen auf seinen Internetseiten.
 
 <sup>3</sup> Im Gerichtssaal, in den Gebäuden der Gerichtsbehörden und überall, wo Verfahrenshandlungen stattfinden, sind Bild- und Tonaufnahmen untersagt; ausser bei einer Genehmigung. Ebenso ist jegliche Form der direkten Mitteilung von Verfahrenshandlungen (Twitter, Blog usw.) während der Verhandlung untersagt.
 
@@ -106,7 +106,7 @@ beschliesst:
 
 <sup>5</sup> Die allgemeine Akkreditierung gilt für drei Jahre; eine Erneuerung ist 30 Tage vor Ablauf dieser Frist zu beantragen.
 
-<sup>6</sup> Das Kantonsgericht führt eine Liste der allgemein akkreditierten Medienschaffenden. Diese Liste wird auf der Website der Gerichtsbehörden veröffentlicht.
+<sup>6</sup> Das Kantonsgericht führt eine Liste der allgemein akkreditierten Medienschaffenden. Diese Liste wird auf den Internetseiten der richterlichen Gewalt veröffentlicht.
 
 ###### Art. 9 Akkreditierung für einen bestimmten Fall
 
@@ -213,12 +213,16 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 13.11.2025 | Erlass | Grunderlass | 01.01.2026 | 2025_101 |
+| 09.12.2026 | Art. 5 Abs. 2 | geändert | 11.12.2026 | 2026_105 |
+| 09.12.2026 | Art. 8 Abs. 6 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 13.11.2025 | 01.01.2026 | 2025_101 |
+| Art. 5 Abs. 2 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
+| Art. 8 Abs. 6 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
 
 [^1]: SGF 130.1
 [^2]: SGF 130.1

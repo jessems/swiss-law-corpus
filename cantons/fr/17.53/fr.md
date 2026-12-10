@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.53"
 title: "Reglement des Kantonsgerichts über die Information der Öffentlichkeit in Gerichtssachen"
 lang: "fr"
-version: "2026-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.53/versions/8331/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.53/versions/8757/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6451"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement du Tribunal cantonal sur l'information du public en matière judiciai
 
 (RTCInf)
 
-du 13.11.2025 (version entrée en vigueur le 01.01.2026)
+du 13.11.2025 (version entrée en vigueur le 11.12.2026)
 
 Le Tribunal cantonal de l'Etat de Fribourg
 
@@ -67,7 +67,7 @@ Adopte ce qui suit:
 
 <sup>1</sup> L'information du public est assurée en particulier par la publicité des débats et des prononcés de jugement, conformément aux articles 4 ss LInf[^4] et dans le respect des codes de procédure applicables.
 
-<sup>2</sup> Les séances publiques doivent être portées à la connaissance du public de manière appropriée; les listes des séances publiques contiennent l'objet des débats sans indication du nom des parties. Pour le Tribunal cantonal, la date, l'heure, le lieu et l'objet des audiences publiques sont publiés sur son site Internet.
+<sup>2</sup> Les séances publiques doivent être portées à la connaissance du public de manière appropriée; les listes des séances publiques contiennent l'objet des débats sans indication du nom des parties. Pour le Tribunal cantonal, la date, l'heure, le lieu et l'objet des audiences publiques sont publiés sur ses pages Internet.
 
 <sup>3</sup> Sauf autorisation, la prise d'images ou de son est interdite dans la salle d'audience et dans les bâtiments des autorités judiciaires ainsi que sur les lieux où se déroulent des opérations de procédure. Est aussi interdite toute forme de communication en direct (tweet, blog, etc.) des actes de procédure durant l'audience.
 
@@ -106,7 +106,7 @@ Adopte ce qui suit:
 
 <sup>5</sup> L'accréditation générale est valable trois ans; le renouvellement doit être requis trente jours avant l'échéance.
 
-<sup>6</sup> Le Tribunal cantonal tient une liste des journalistes au bénéfice d'une accréditation générale. Cette liste est publiée sur le site Internet du Pouvoir judiciaire.
+<sup>6</sup> Le Tribunal cantonal tient une liste des journalistes au bénéfice d'une accréditation générale. Cette liste est publiée sur les pages Internet du Pouvoir judiciaire.
 
 ###### Art. 9 Accréditation pour un cas particulier
 
@@ -213,12 +213,16 @@ Adopte ce qui suit:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 13.11.2025 | Acte | acte de base | 01.01.2026 | 2025_101 |
+| 09.12.2026 | Art. 5 al. 2 | modifié | 11.12.2026 | 2026_105 |
+| 09.12.2026 | Art. 8 al. 6 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 13.11.2025 | 01.01.2026 | 2025_101 |
+| Art. 5 al. 2 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
+| Art. 8 al. 6 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 
 [^1]: RSF 130.1
 [^2]: RSF 130.1
