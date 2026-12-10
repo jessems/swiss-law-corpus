@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.24.411"
 title: "Verordnung ILFD über die Organisation und die Arbeitsweise des Jugendrates"
 lang: "fr"
-version: "2024-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.24.411/versions/8076/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.24.411/versions/8753/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6341"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DIAF sur l'organisation et le fonctionnement du Conseil des jeunes
 
-du 09.12.2016 (version entrée en vigueur le 01.12.2024)
+du 09.12.2016 (version entrée en vigueur le 11.12.2026)
 
 La Direction des institutions, de l'agriculture et des forêts
 
@@ -230,7 +230,7 @@ Adopte ce qui suit:
 
 <sup>2</sup> Elle est rédigée, produite et distribuée à l'attention des jeunes du canton de Fribourg.
 
-<sup>3</sup> Elle est élaborée dans les deux langues officielles du canton et est disponible sur le site Internet du Conseil.
+<sup>3</sup> Elle est élaborée dans les deux langues officielles du canton et est disponible sur les pages internet du Conseil.
 
 <sup>4</sup> Avant sa distribution ou sa publication, elle est présentée à la Direction.
 
@@ -333,6 +333,7 @@ Adopte ce qui suit:
 | 05.11.2024 | Art. 28 al. 2 | modifié | 01.12.2024 | 2024_087 |
 | 05.11.2024 | Art. 30 al. 1 | modifié | 01.12.2024 | 2024_087 |
 | 05.11.2024 | Art. 30 al. 2 | modifié | 01.12.2024 | 2024_087 |
+| 09.12.2026 | Art. 23 al. 3 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
@@ -354,6 +355,7 @@ Adopte ce qui suit:
 | Art. 13 al. 3 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
 | Art. 17 al. 2 | modifié | 04.06.2019 | 01.07.2019 | 2019_043 |
 | Art. 18 al. 2 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
+| Art. 23 al. 3 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Art. 23 al. 4 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
 | Art. 27 al. 4 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
 | Art. 28 al. 2 | modifié | 05.11.2024 | 01.12.2024 | 2024_087 |
