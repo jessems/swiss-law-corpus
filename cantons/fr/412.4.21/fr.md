@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.21"
 title: "Reglement über die Fachmittelschulausbildung"
 lang: "fr"
-version: "2025-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.21/versions/8208/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.21/versions/8759/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6312"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la formation en école de culture générale
 
 (RECG)
 
-du 23.06.2025 (version entrée en vigueur le 01.08.2025)
+du 23.06.2025 (version entrée en vigueur le 11.12.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -81,7 +81,7 @@ Arrête:
 
 <sup>1</sup> Les demandes d'admission sont adressées à la direction de l'ECG concernée.
 
-<sup>2</sup> Les indications relatives aux demandes d'admission, notamment le délai d'inscription, sont publiées sur le site internet du Service.
+<sup>2</sup> Les indications relatives aux demandes d'admission, notamment le délai d'inscription, sont publiées sur les pages internet du Service.
 
 ###### Art. 7 Admission – Décision
 
@@ -351,7 +351,7 @@ Arrête:
 
 ###### Art. 37 Session ordinaire – Publication
 
-<sup>1</sup> Les dates de la session annuelle ordinaire d'examens, qui a lieu à la fin du second semestre de l'année scolaire, sont publiées sur le site internet du Service avant le 31 janvier de l'année des examens.
+<sup>1</sup> Les dates de la session annuelle ordinaire d'examens, qui a lieu à la fin du second semestre de l'année scolaire, sont publiées sur les pages internet du Service avant le 31 janvier de l'année des examens.
 
 ###### Art. 38 Session ordinaire – Inscription
 
@@ -862,12 +862,16 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 23.06.2025 | Acte | acte de base | 01.08.2025 | 2025_044 |
+| 09.12.2026 | Art. 6 al. 2 | modifié | 11.12.2026 | 2026_105 |
+| 09.12.2026 | Art. 37 al. 1 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 23.06.2025 | 01.08.2025 | 2025_044 |
+| Art. 6 al. 2 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
+| Art. 37 al. 1 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 
 [^1]: RSF 412.0.1
 [^2]: RSF 412.0.11

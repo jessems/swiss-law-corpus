@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.21"
 title: "Reglement über die Fachmittelschulausbildung"
 lang: "de"
-version: "2025-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.21/versions/8208/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.21/versions/8759/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6312"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Fachmittelschulausbildung
 
 (FMSR)
 
-vom 23.06.2025 (Fassung in Kraft getreten am 01.08.2025)
+vom 23.06.2025 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -81,7 +81,7 @@ beschliesst:
 
 <sup>1</sup> Die Aufnahmegesuche müssen an die Direktion der betreffenden FMS gerichtet werden.
 
-<sup>2</sup> Informationen über die Aufnahmegesuche, namentlich die Angabe der Anmeldefrist, werden auf der Website des Amtes veröffentlicht.
+<sup>2</sup> Informationen über die Aufnahmegesuche, namentlich die Angabe der Anmeldefrist, werden auf den Internetseiten des Amtes veröffentlicht.
 
 ###### Art. 7 Aufnahme – Entscheid
 
@@ -351,7 +351,7 @@ beschliesst:
 
 ###### Art. 37 Ordentliche Prüfungssession – Bekanntmachung
 
-<sup>1</sup> Die Daten der ordentlichen jährlichen Prüfungssession, die am Ende des zweiten Semesters des Schuljahres stattfindet, werden vor dem 31. Januar des Prüfungsjahrs auf der Website des Amtes veröffentlicht.
+<sup>1</sup> Die Daten der ordentlichen jährlichen Prüfungssession, die am Ende des zweiten Semesters des Schuljahres stattfindet, werden vor dem 31. Januar des Prüfungsjahrs auf den Internetseiten des Amtes veröffentlicht.
 
 ###### Art. 38 Ordentliche Prüfungssession – Anmeldung
 
@@ -862,12 +862,16 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 23.06.2025 | Erlass | Grunderlass | 01.08.2025 | 2025_044 |
+| 09.12.2026 | Art. 6 Abs. 2 | geändert | 11.12.2026 | 2026_105 |
+| 09.12.2026 | Art. 37 Abs. 1 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 23.06.2025 | 01.08.2025 | 2025_044 |
+| Art. 6 Abs. 2 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
+| Art. 37 Abs. 1 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
 
 [^1]: SGF 412.0.1
 [^2]: SGF 412.0.11
