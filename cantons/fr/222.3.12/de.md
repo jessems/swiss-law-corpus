@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.3.12"
 title: "Verordnung über die Verwendung des offiziellen Formulars für neue Mietverträge"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/222.3.12/versions/8472/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/222.3.12/versions/8758/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5634"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Verwendung des offiziellen Formulars für neue Mietverträge
 
-vom 18.12.2023 (Fassung in Kraft getreten am 01.01.2024)
+vom 18.12.2023 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Das offizielle Formular ist beim Wohnungsamt und auf dessen Website erhältlich.
+<sup>1</sup> Das offizielle Formular ist beim Wohnungsamt und auf dessen Internetseiten erhältlich.
 
 2023_126
 
@@ -48,11 +48,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 18.12.2023 | Erlass | Grunderlass | 01.01.2024 | 2023_126 |
+| 09.12.2026 | Art. 2 Abs. 1 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 18.12.2023 | 01.01.2024 | 2023_126 |
+| Art. 2 Abs. 1 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
 
 [^1]: RS 220
