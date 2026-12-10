@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.41"
 title: "Verordnung des Justizrates betreffend die Veröffentlichung der internen Reglemente der Gerichtsbehörden"
 lang: "fr"
-version: "2012-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.41/versions/5074/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.41/versions/8755/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6530"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance du Conseil de la magistrature concernant la publication des règlements internes des autorités judiciaires
 
-du 02.10.2012 (version entrée en vigueur le 01.10.2012)
+du 02.10.2012 (version entrée en vigueur le 11.12.2026)
 
 Le Conseil de la magistrature du canton de Fribourg
 
@@ -29,7 +29,7 @@ Adopte ce qui suit:
 
 ###### Art. 1
 
-<sup>1</sup> Les règlements relatifs à l'organisation des autorités judiciaires sont publiés sur le site Internet du Pouvoir judiciaire.
+<sup>1</sup> Les règlements relatifs à l'organisation des autorités judiciaires sont publiés sur les pages Internet du Pouvoir judiciaire.
 
 <sup>2</sup> S'ils n'ont qu'une portée interne, ils font l'objet d'une publication restreinte dans le Recueil officiel fribourgeois, avec l'accord du Conseil de la magistrature.
 
@@ -70,9 +70,11 @@ Adopte ce qui suit:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 02.10.2012 | Acte | acte de base | 01.10.2012 | 2013_031 |
+| 09.12.2026 | Art. 1 al. 1 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 02.10.2012 | 01.10.2012 | 2013_031 |
+| Art. 1 al. 1 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
