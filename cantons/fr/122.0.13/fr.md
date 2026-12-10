@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2026-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/8619/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/8752/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat
 
-du 09.07.2002 (version entrée en vigueur le 01.06.2026)
+du 09.07.2002 (version entrée en vigueur le 11.12.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -197,7 +197,7 @@ Arrête:
 - a) les aspects complémentaires relatifs à la présentation graphique des organigrammes des Directions, en vue de la diffusion de ces derniers sur Internet et dans d'autres publications;
 - b) la présentation des organigrammes des unités administratives soumises aux règles de l'identité visuelle de l'Etat;
 - c) les processus d'établissement et de mise à jour des organigrammes;
-- d) les principes de publication des organigrammes sur les sites Internet de l'Etat et dans d'autres publications.
+- d) les principes de publication des organigrammes sur le site Internet de l'Etat et dans d'autres publications.
 
 ###### Art. 11 Exécution et entrée en vigueur
 
@@ -207,7 +207,7 @@ Arrête:
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/9420)
+- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/10295)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -318,6 +318,7 @@ Arrête:
 | 17.06.2025 | Art. 1 al. 2, b) | abrogé | 01.08.2025 | 2025_038 |
 | 26.05.2026 | Art. 8 al. 1, b) | abrogé | 01.06.2026 | 2026_039 |
 | 26.05.2026 | Art. 9 al. 1, f) | abrogé | 01.06.2026 | 2026_039 |
+| 09.12.2026 | Art. 10 al. 2, d) | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
@@ -400,6 +401,7 @@ Arrête:
 | Art. 9 al. 1, f) | abrogé | 26.05.2026 | 01.06.2026 | 2026_039 |
 | Art. 9 al. 1, h) | introduit | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Art. 10 | modifié | 13.03.2012 | 15.03.2012 | 2012_023 |
+| Art. 10 al. 2, d) | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Annexe 1 | contenu modifié | 12.12.2006 | 01.01.2007 | 2006_161 |
 | Annexe 1 | contenu modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Annexe 1 | contenu modifié | 03.07.2007 | 01.07.2007 | 2007_072 |
