@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.15"
 title: "Verordnung über die elektronische Abgabe der Steuererklärung der natürlichen Personen"
 lang: "de"
-version: "2015-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.15/versions/5292/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.15/versions/8763/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6562"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die elektronische Abgabe der Steuererklärung der natürlichen Personen
 
-vom 10.12.2014 (Fassung in Kraft getreten am 01.01.2015)
+vom 10.12.2014 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>1</sup> Jede steuerpflichtige Person kann ihre Steuererklärung nach den Bedingungen dieses Artikels auf elektronischem Weg abgeben.
 
-<sup>2</sup> Steuerpflichtige Personen, die ihre Steuererklärung auf elektronischem Weg abgeben, müssen die Software «FriTax» verwenden, die von der Website der Kantonalen Steuerverwaltung (KSTV) heruntergeladen werden kann.
+<sup>2</sup> Steuerpflichtige Personen, die ihre Steuererklärung auf elektronischem Weg abgeben, müssen die Software «FriTax» verwenden, die von den Internetseiten der Kantonalen Steuerverwaltung (KSTV) heruntergeladen werden kann.
 
 <sup>3</sup> Die Belege, die von der KSTV verlangt werden, müssen zusammen mit der Steuererklärung ebenfalls in elektronischer Form übermittelt werden.
 
@@ -86,9 +86,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 10.12.2014 | Erlass | Grunderlass | 01.01.2015 | 2014_099 |
+| 09.12.2026 | Art. 2 Abs. 2 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 10.12.2014 | 01.01.2015 | 2014_099 |
+| Art. 2 Abs. 2 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
