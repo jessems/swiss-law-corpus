@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.41"
 title: "Verordnung des Justizrates betreffend die Veröffentlichung der internen Reglemente der Gerichtsbehörden"
 lang: "de"
-version: "2012-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.41/versions/5074/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/130.41/versions/8755/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6530"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Justizrates betreffend die Veröffentlichung der internen Reglemente der Gerichtsbehörden
 
-vom 02.10.2012 (Fassung in Kraft getreten am 01.10.2012)
+vom 02.10.2012 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Justizrat des Kantons Freiburg
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Die Reglemente über die Organisation der Gerichtsbehörden werden auf der Internetseite der richterlichen Gewalt veröffentlicht.
+<sup>1</sup> Die Reglemente über die Organisation der Gerichtsbehörden werden auf den Internetseiten der richterlichen Gewalt veröffentlicht.
 
 <sup>2</sup> Sind die Reglemente von rein interner Bedeutung, so werden sie mit Zustimmung des Justizrats in der Amtlichen Sammlung des Kantons Freiburg nur in beschränkter Form veröffentlicht.
 
@@ -70,9 +70,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 02.10.2012 | Erlass | Grunderlass | 01.10.2012 | 2013_031 |
+| 09.12.2026 | Art. 1 Abs. 1 | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 02.10.2012 | 01.10.2012 | 2013_031 |
+| Art. 1 Abs. 1 | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
