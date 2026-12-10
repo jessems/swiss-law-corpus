@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.3.12"
 title: "Verordnung über die Verwendung des offiziellen Formulars für neue Mietverträge"
 lang: "fr"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/222.3.12/versions/8472/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/222.3.12/versions/8758/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5634"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant l'usage de la formule officielle pour la conclusion d'un nouveau bail à loyer
 
-du 18.12.2023 (version entrée en vigueur le 01.01.2024)
+du 18.12.2023 (version entrée en vigueur le 11.12.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -39,7 +39,7 @@ Arrête:
 
 ###### Art. 2
 
-<sup>1</sup> La formule officielle peut être obtenue auprès du Service du logement, ainsi que sur le site internet du Service.
+<sup>1</sup> La formule officielle peut être obtenue auprès du Service du logement, ainsi que sur les pages internet du Service.
 
 2023_126
 
@@ -48,11 +48,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 18.12.2023 | Acte | acte de base | 01.01.2024 | 2023_126 |
+| 09.12.2026 | Art. 2 al. 1 | modifié | 11.12.2026 | 2026_105 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 18.12.2023 | 01.01.2024 | 2023_126 |
+| Art. 2 al. 1 | modifié | 09.12.2026 | 11.12.2026 | 2026_105 |
 
 [^1]: RS 220
