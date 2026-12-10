@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "413.1.11"
 title: "Reglement über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.1.11/versions/8515/show_as_json"
+version: "2026-12-11"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.1.11/versions/8760/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5843"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Berufs-, Studien- und Laufbahnberatung
 
-vom 11.05.2010 (Fassung in Kraft getreten am 01.02.2022)
+vom 11.05.2010 (Fassung in Kraft getreten am 11.12.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -144,12 +144,14 @@ beschliesst:
 | 11.05.2010 | Erlass | Grunderlass | 01.09.2010 | 2010_057 |
 | 04.03.2022 | Art. 8 Abs. 4 | geändert | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 15 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 09.12.2026 | Art. 7 Abs. 1, e) | geändert | 11.12.2026 | 2026_105 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 11.05.2010 | 01.09.2010 | 2010_057 |
+| Art. 7 Abs. 1, e) | geändert | 09.12.2026 | 11.12.2026 | 2026_105 |
 | Art. 8 Abs. 4 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 15 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 
