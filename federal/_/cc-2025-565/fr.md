@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/565"
 title: "Ordonnance du 20 août 2025 sur les produits phytosanitaires (OPPh)"
 short: "OPPh"
 lang: "fr"
-version: "2026-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/565/20260615/fr/xml/fedlex-data-admin-ch-eli-cc-2025-565-20260615-fr-xml-1.xml"
+version: "2026-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/565/20261215/fr/xml/fedlex-data-admin-ch-eli-cc-2025-565-20261215-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les produits phytosanitaires
 
 (OPPh)
 
-du 20 août 2025 (État le 15 juin 2026)
+du 20 août 2025 (État le 15 décembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -2061,68 +2061,69 @@ Annexe 7
 
 Les organismes utiles suivants sont approuvés jusqu’à la date mentionnée ci-dessous pour l’utilisation suivante et sous réserve des conditions et restrictions suivantes:
 
-| Nom commun, <br>numéro d’identification | Description | Organisme <br>à combattre | Utilisation, conditions <br>et restrictions | Substance active à faible risque |
-|---|---|---|---|---|
-| Adalia bipunctata | Coléoptères prédateurs | Insectes | Insecticide | x |
-| Amblyseius andersoni | Acariens prédateurs | Acariens | Insecticide, acaricide |  |
-| Amblyseius californicus | Acariens prédateurs | Acariens | Insecticide | x |
-| Amblyseius degenerans | Acariens prédateurs | Acariens | Insecticide | x |
-| Anagyrus vladimiri | Hyménoptères parasites | Insectes | Insecticide |  |
-| Anastatus bifasciatus | Hyménoptères parasites | Insectes | Insecticide |  |
-| Anisopteromalus calandrae | Hyménoptères parasites | Insectes | Insecticide<br>Locaux de stockage et de transformation seulement |  |
-| Anthocoris nemoralis | Punaises prédatrices | Insectes | Insecticide | x |
-| Aphelinus abdominalis | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Aphidius colemani | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Aphidius ervi | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Aphidius matricariae | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Aphidoletes aphidimyza | Diptères prédateurs | Insectes | Insecticide<br>Serres seulement |  |
-| Aphytis melinus | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Cephalonomia tarsalis | Hyménoptères parasites | Insectes | Insecticide<br>Locaux de stockage et de transformation seulement |  |
-| Chrysoperla carnea | Névroptères prédateurs | Insectes | Insecticide | x |
-| Chrysoperla lucasina | Névroptères prédateurs | Insectes | Insecticide |  |
-| Coccophagus scutellaris | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Cryptolaemus montrouzieri | Coléoptères prédateurs | Insectes | Insecticide | x |
-| Dacnusa sibirica | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Diglyphus isaea | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Encarsia citrina | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Encarsia formosa | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Ephedrus cerasicola | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Eretmocerus eremicus | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Eretmocerus mundus | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Eupeodes corollae | Diptères prédateurs | Insectes | Insecticide | x |
-| Exochomus quadripustulatus | Coléoptères prédateurs | Insectes | Insecticide |  |
-| Feltiella acarisuga | Cécidomyies prédatrices | Insectes | Insecticide<br>Serres seulement |  |
-| Habrobracon hebetor | Hyménoptères parasites | Insectes | Insecticide<br>Locaux de stockage et de transformation seulement |  |
-| Heterorhabditis bacteriophora | Nématodes entomoparasitiques | Nématodes | Insecticide | x |
-| Heterorhabditis downesi | Nématodes entomoparasitiques | Nématodes | Insecticide | x |
-| Heterorhabditis megidis | Nématodes entomoparasitiques | Nématodes | Insecticide | x |
-| Lariophagus distinguendus | Hyménoptères parasites | Insectes | Insecticide<br>Locaux de stockage seulement |  |
-| Leptomastidea abnormis | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Leptomastix dactylopii | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Macrolophus pigmaeus | Punaises prédatrices | Insectes | Insecticide | x |
-| Metaphycus helvolus | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Micromus angulatus | Névroptères prédateurs | Insectes | Insecticide |  |
-| Microterys flavus | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Neoseiulus cucumeris<br>(synonyme: Amblyseius cucumeris) | Acariens prédateurs | Acariens | Insecticide<br>Serres seulement |  |
-| Orius laevigatus | Punaises prédatrices | Insectes | Insecticide<br>Serres seulement |  |
-| Orius majusculus | Punaises prédatrices | Insectes | Insecticide<br>Serres seulement |  |
-| Phasmarhabditis hermaphrodita | Nématodes parasitaires de mollusques | Nématodes | Molluscicide | x |
-| Phytoseiulus persimilis | Acariens prédateurs | Acariens | Insecticide | x |
-| Praon volucre | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Pronematus ubiquitus | Acariens prédateurs | Acariens | Acaricide<br>Serres seulement |  |
-| Pseudaphycus maculipennis | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Rodolia cardinalis | Coléoptères prédateurs | Insectes | Insecticide<br>Serres seulement |  |
-| Sphaerophoria rueppellii | Diptères prédateurs | Insectes | Insecticide |  |
-| Steinernema carpocapse | Nématodes entomoparasitiques | Nématodes | Insecticide |  |
-| Steinernema feltiae | Nématodes entomoparasitiques | Nématodes | Insecticide | x |
-| Stratiolaelaps scimitus | Acariens prédateurs | Acariens | Insecticide<br>Serres seulement |  |
-| Transeius montdorensis<br>(synonymes: Amblyseius montdorensis et Typhlodromips montdorensis) | Acariens prédateurs | Acariens | Insecticide, acaricide<br>Serres seulement |  |
-| Trichogramma brassicae Bezdenko | Hyménoptères parasites | Insectes | Insecticide | x |
-| Trichogramma cacoeciae | Hyménoptères parasites | Insectes | Insecticide | x |
-| Trichogramma evanescens | Hyménoptères parasites | Insectes | Insecticide<br>Locaux de stockage ou serres seulement |  |
-| Trichopria drosophilae | Hyménoptères parasites | Insectes | Insecticide |  |
-| Trissolcus basalis | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
-| Typhlodromips swirskii | Acariens prédateurs | Acariens | Insecticide<br>Serres seulement |  |
+| Nom commun, <br>numéro d’identification | Description | Utilisation, conditions et restrictions | Substance active à faible risque |
+|---|---|---|---|
+| Adalia bipunctata | Coléoptères prédateurs | Insecticide | x |
+| Amblyseius andersoni | Acariens prédateurs | Insecticide, acaricide |  |
+| Amblyseius californicus | Acariens prédateurs | Insecticide | x |
+| Amblyseius degenerans | Acariens prédateurs | Insecticide | x |
+| Anagyrus vladimiri | Hyménoptères parasites | Insecticide |  |
+| Anastatus bifasciatus | Hyménoptères parasites | Insecticide |  |
+| Anisopteromalus calandrae | Hyménoptères parasites | Insecticide<br>Locaux de stockage <br>et de transformation seulement |  |
+| Anthocoris nemoralis | Punaises prédatrices | Insecticide | x |
+| Aphelinus abdominalis | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Aphidius colemani | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Aphidius ervi | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Aphidius matricariae | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Aphidoletes aphidimyza | Diptères prédateurs | Insecticide<br>Serres seulement |  |
+| Aphytis melinus | Hyménoptères parasites | Insecticide <br>Serres seulement |  |
+| Cephalonomia tarsalis | Hyménoptères parasites | Insecticide<br>Locaux de stockage <br>et de transformation seulement |  |
+| Chrysoperla carnea | Névroptères prédateurs | Insecticide | x |
+| Chrysoperla lucasina | Névroptères prédateurs | Insecticide |  |
+| Coccophagus scutellaris | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Cryptolaemus montrouzieri | Coléoptères prédateurs | Insecticide | x |
+| Dacnusa sibirica | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Diglyphus isaea | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Encarsia citrina | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Encarsia formosa | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Ephedrus cerasicola | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Eretmocerus eremicus | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Eretmocerus mundus | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Eupeodes corollae | Diptères prédateurs | Insecticide | x |
+| Exochomus quadripustulatus | Coléoptères prédateurs | Insecticide |  |
+| Feltiella acarisuga | Cécidomyies prédatrices | Insecticide<br>Serres seulement |  |
+| Franklinothrips vespiformis | Thysanoptères prédateurs | Insecticide<br>Serres seulement |  |
+| Habrobracon hebetor | Hyménoptères parasites | Insecticide<br>Locaux de stockage <br>et de transformation seulement |  |
+| Heterorhabditis bacteriophora | Nématodes entomoparasitiques | Insecticide | x |
+| Heterorhabditis downesi | Nématodes entomoparasitiques | Insecticide | x |
+| Heterorhabditis megidis | Nématodes entomoparasitiques | Insecticide | x |
+| Lariophagus distinguendus | Hyménoptères parasites | Insecticide<br>Locaux de stockage seulement |  |
+| Leptomastidea abnormis | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Leptomastix dactylopii | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Macrolophus pigmaeus | Punaises prédatrices | Insecticide | x |
+| Metaphycus helvolus | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Micromus angulatus | Névroptères prédateurs | Insecticide |  |
+| Microterys flavus | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Neoseiulus cucumeris (synonyme: Amblyseius cucumeris) | Acariens prédateurs | Insecticide<br>Serres seulement |  |
+| Orius laevigatus | Punaises prédatrices | Insecticide<br>Serres seulement |  |
+| Orius majusculus | Punaises prédatrices | Insecticide<br>Serres seulement |  |
+| Phasmarhabditis hermaphrodita | Nématodes parasitaires de mollusques | Molluscicide | x |
+| Phytoseiulus persimilis | Acariens prédateurs | Insecticide | x |
+| Praon volucre | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Pronematus ubiquitus | Acariens prédateurs | Acaricide Serres seulement |  |
+| Pseudaphycus maculipennis | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Rodolia cardinalis | Coléoptères prédateurs | Insecticide<br>Serres seulement |  |
+| Sphaerophoria rueppellii | Diptères prédateurs | Insecticide |  |
+| Steinernema carpocapse | Nématodes entomoparasitiques | Insecticide |  |
+| Steinernema feltiae | Nématodes entomoparasitiques | Insecticide | x |
+| Stratiolaelaps scimitus | Acariens prédateurs | Insecticide<br>Serres seulement |  |
+| Transeius montdorensis<br>(synonymes: Amblyseius montdorensis et Typhlodromips montdorensis) | Acariens prédateurs | Insecticide, acaricide<br>Serres seulement |  |
+| Trichogramma brassicae Bezdenko | Hyménoptères parasites | Insecticide | x |
+| Trichogramma cacoeciae | Hyménoptères parasites | Insecticide | x |
+| Trichogramma evanescens | Hyménoptères parasites | Insecticide<br>Locaux de stockage ou serres seulement |  |
+| Trichopria drosophilae | Hyménoptères parasites | Insecticide |  |
+| Trissolcus basalis | Hyménoptères parasites | Insecticide<br>Serres seulement |  |
+| Typhlodromips swirskii | Acariens prédateurs | Insecticide<br>Serres seulement |  |
 
 Annexe 8
 
