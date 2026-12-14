@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/565"
 title: "Ordinanza del 20 agosto 2025 sui prodotti fitosanitari (OPF)"
 short: "OPF"
 lang: "it"
-version: "2026-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/565/20260615/it/xml/fedlex-data-admin-ch-eli-cc-2025-565-20260615-it-xml-1.xml"
+version: "2026-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/565/20261215/it/xml/fedlex-data-admin-ch-eli-cc-2025-565-20261215-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui prodotti fitosanitari
 
 (OPF)
 
-del 20 agosto 2025 (Stato 15 giugno 2026)
+del 20 agosto 2025 (Stato 15 dicembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1000,7 +1000,7 @@ Non può contenere:
 
 ###### Art. 77 Fornitura
 
-<sup>1</sup> ...[^42]
+<sup>1</sup> …[^42]
 
 <sup>2</sup> Possono essere forniti a utilizzatori non professionali esclusivamente i prodotti fitosanitari omologati per un uso non professionale.
 
@@ -2061,68 +2061,69 @@ Allegato 7
 
 I seguenti organismi ausiliari sono approvati fino alle date menzionate per i seguenti usi previsti e alle seguenti condizioni e restrizioni:
 
-| Nome comune,<br>numero d’identificazione | Descrizione | Organismo <br>da combattere | Uso previsto, condizioni <br>e restrizioni | Sostanza attiva a basso rischio |
-|---|---|---|---|---|
-| Adalia bipunctata | Coleottero predatore | Insetti | insetticida | x |
-| Amblyseius andersoni | Acaro predatore | Acari | insetticida, acaricida |  |
-| Amblyseius californicus | Acaro predatore | Acari | insetticida | x |
-| Amblyseius degenerans | Acaro predatore | Acari | insetticida | x |
-| Anagyrus vladimiri | Imenottero parassita | Insetti | insetticida |  |
-| Anastatus bifasciatus | Imenottero parassita | Insetti | insetticida |  |
-| Anisopteromalus calandrae | Imenottero parassita | Insetti | insetticida<br>solo in locali di stoccaggio e per la lavorazione |  |
-| Anthocoris nemoralis | Cimice predatrice | Insetti | insetticida | x |
-| Aphelinus abdominalis | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Aphidius colemani | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Aphidius ervi | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Aphidius matricariae | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Aphidoletes aphidimyza | Dittero predatore | Insetti | insetticida<br>solo in serra |  |
-| Aphytis melinus | Imenottero parassita | Insetti | Insetticida<br>solo in serra |  |
-| Cephalonomia tarsalis | Imenottero parassita | Insetti | insetticida<br>solo in locali di stoccaggio e per la lavorazione |  |
-| Chrysoperla carnea | Neurottero predatore | Insetti | insetticida | x |
-| Chrysoperla lucasina | Neurottero predatore | Insetti | insetticida |  |
-| Coccophagus scutellaris | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Cryptolaemus montrouzieri | Coleottero predatore | Insetti | insetticida | x |
-| Dacnusa sibirica | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Diglyphus isaea | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Encarsia citrina | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Encarsia formosa | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Ephedrus cerasicola | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Eretmocerus eremicus | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Eretmocerus mundus | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Eupeodes corollae | Dittero predatore | Insetti | insetticida | x |
-| Exochomus quadripustulatus | Dittero predatore | Insetti | insetticida |  |
-| Feltiella acarisuga | Cecidomide predatrice | Insetti | insetticida<br>solo in serra |  |
-| Habrobracon hebetor | Imenottero parassita | Insetti | insetticida<br>solo in locali di stoccaggio e per la lavorazione |  |
-| Heterorhabditis bacteriophora | Nematode entomoparassita | Nematodi | insetticida | x |
-| Heterorhabditis downesi | Nematode entomoparassita | Nematodi | insetticida | x |
-| Heterorhabditis megidis | Nematode entomoparassita | Nematodi | insetticida | x |
-| Lariophagus distinguendus | Imenottero parassita | Insetti | insetticida<br>solo in locali di stoccaggio |  |
-| Leptomastidea abnormis | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Leptomastix dactylopii | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Macrolophus pigmaeus | Cimice predatrice | Insetti | insetticida | x |
-| Metaphycus helvolus | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Micromus angulatus | Neurottero predatore | Insetti | insetticida |  |
-| Microterys flavus | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Neoseiulus cucumeris<br>(sinonimo: Amblyseius cucumeris) | Acaro predatore | Acari | insetticida<br>solo in serra |  |
-| Orius laevigatus | Cimice predatrice | Insetti | insetticida<br>solo in serra |  |
-| Orius majusculus | Cimice predatrice | Insetti | insetticida<br>solo in serra |  |
-| Phasmarhabditis hermaphrodita | Nematode parassita di molluschi | Nematodi | molluschicida | x |
-| Phytoseiulus persimilis | Acaro predatore | Acari | insetticida | x |
-| Praon volucre | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Pronematus ubiquitus | Acaro predatore | Acari | Acaricida<br>solo in serra |  |
-| Pseudaphycus maculipennis | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
-| Rodolia cardinalis | Coleottero predatore | Insetti | insetticida<br>solo in serra |  |
-| Sphaerophoria rueppellii | Dittero predatore | Insetti | insetticida |  |
-| Steinernema carpocapsae | Nematode entomoparassita | Nematodi | insetticida |  |
-| Steinernema feltiae | Nematode entomoparassita | Nematodi | insetticida | x |
-| Stratiolaelaps scimitus | Acaro predatore | Acari | insetticida<br>solo in serra |  |
-| Transeius montdorensis<br>(sinonimi: Amblyseius montdorensis e Typhlodromips montdorensis) | Acaro predatore | Acari | insetticida, acaricida<br>solo in serra |  |
-| Trichogramma brassicae Bezdenko | Imenottero parassita | Insetti | insetticida | x |
-| Trichogramma cacoeciae | Imenottero parassita | Insetti | insetticida | x |
-| Trichogramma evanescens | Imenottero parassita | Insetti | insetticida<br>solo in locali di stoccaggio o in serra |  |
-| Trichopria drosophilae | Imenottero parassita | Insetti | insetticida |  |
-| Trissolcus basalis | Imenottero parassita | Insetti | Insetticida<br>solo in serra |  |
-| Typhlodromips swirskii | Acaro predatore | Acari | insetticida<br>solo in serra |  |
+| Nome comune,<br>numero d’identificazione | Descrizione | Uso previsto, condizioni e restrizioni | Sostanza attiva a basso rischio |
+|---|---|---|---|
+| Adalia bipunctata | Coleottero predatore | insetticida | x |
+| Amblyseius andersoni | Acaro predatore | insetticida, acaricida |  |
+| Amblyseius californicus | Acaro predatore | insetticida | x |
+| Amblyseius degenerans | Acaro predatore | insetticida | x |
+| Anagyrus vladimiri | Imenottero parassita | insetticida |  |
+| Anastatus bifasciatus | Imenottero parassita | insetticida |  |
+| Anisopteromalus calandrae | Imenottero parassita | insetticida<br>solo in locali di stoccaggio<br>e per la lavorazione |  |
+| Anthocoris nemoralis | Cimice predatrice | insetticida | x |
+| Aphelinus abdominalis | Imenottero parassita | insetticida<br>solo in serra |  |
+| Aphidius colemani | Imenottero parassita | insetticida<br>solo in serra |  |
+| Aphidius ervi | Imenottero parassita | insetticida<br>solo in serra |  |
+| Aphidius matricariae | Imenottero parassita | insetticida<br>solo in serra |  |
+| Aphidoletes aphidimyza | Dittero predatore | insetticida<br>solo in serra |  |
+| Aphytis melinus | Imenottero parassita | insetticida<br>solo in serra |  |
+| Cephalonomia tarsalis | Imenottero parassita | insetticida<br>solo in locali di stoccaggio <br>e per la lavorazione |  |
+| Chrysoperla carnea | Neurottero predatore | insetticida | x |
+| Chrysoperla lucasina | Neurottero predatore | insetticida |  |
+| Coccophagus scutellaris | Imenottero parassita | insetticida<br>solo in serra |  |
+| Cryptolaemus montrouzieri | Coleottero predatore | insetticida | x |
+| Dacnusa sibirica | Imenottero parassita | insetticida<br>solo in serra |  |
+| Diglyphus isaea | Imenottero parassita | insetticida<br>solo in serra |  |
+| Encarsia citrina | Imenottero parassita | insetticida<br>solo in serra |  |
+| Encarsia formosa | Imenottero parassita | insetticida<br>solo in serra |  |
+| Ephedrus cerasicola | Imenottero parassita | insetticida<br>solo in serra |  |
+| Eretmocerus eremicus | Imenottero parassita | insetticida<br>solo in serra |  |
+| Eretmocerus mundus | Imenottero parassita | insetticida<br>solo in serra |  |
+| Eupeodes corollae | Dittero predatore | insetticida | x |
+| Exochomus quadripustulatus | Dittero predatore | insetticida |  |
+| Feltiella acarisuga | Cecidomide predatrice | insetticida<br>solo in serra |  |
+| Franklinothrips vespiformis | Tisanottero predatore | insetticida<br>solo in serra |  |
+| Habrobracon hebetor | Imenottero parassita | insetticida<br>solo in locali di stoccaggio e per la lavorazione |  |
+| Heterorhabditis bacteriophora | Nematode entomoparassita | insetticida | x |
+| Heterorhabditis downesi | Nematode entomoparassita | insetticida | x |
+| Heterorhabditis megidis | Nematode entomoparassita | insetticida | x |
+| Lariophagus distinguendus | Imenottero parassita | insetticida<br>solo in locali di stoccaggio |  |
+| Leptomastidea abnormis | Imenottero parassita | insetticida<br>solo in serra |  |
+| Leptomastix dactylopii | Imenottero parassita | insetticida<br>solo in serra |  |
+| Macrolophus pigmaeus | Cimice predatrice | insetticida | x |
+| Metaphycus helvolus | Imenottero parassita | insetticida<br>solo in serra |  |
+| Micromus angulatus | Neurottero predatore | insetticida |  |
+| Microterys flavus | Imenottero parassita | insetticida<br>solo in serra |  |
+| Neoseiulus cucumeris<br>(sinonimo: Amblyseius cucumeris) | Acaro predatore | insetticida<br>solo in serra |  |
+| Orius laevigatus | Cimice predatrice | insetticida<br>solo in serra |  |
+| Orius majusculus | Cimice predatrice | insetticida<br>solo in serra |  |
+| Phasmarhabditis hermaphrodita | Nematode parassita di molluschi | molluschicida | x |
+| Phytoseiulus persimilis | Acaro predatore | insetticida | x |
+| Praon volucre | Imenottero parassita | insetticida<br>solo in serra |  |
+| Pronematus ubiquitus | Acaro predatore | acaricida<br>solo in serra |  |
+| Pseudaphycus maculipennis | Imenottero parassita | insetticida<br>solo in serra |  |
+| Rodolia cardinalis | Coleottero predatore | insetticida<br>solo in serra |  |
+| Sphaerophoria rueppellii | Dittero predatore | insetticida |  |
+| Steinernema carpocapsae | Nematode entomoparassita | insetticida |  |
+| Steinernema feltiae | Nematode entomoparassita | insetticida | x |
+| Stratiolaelaps scimitus | Acaro predatore | insetticida<br>solo in serra |  |
+| Transeius montdorensis<br>(sinonimi: Amblyseius montdorensis e Typhlodromips montdorensis) | Acaro predatore | insetticida, acaricida<br>solo in serra |  |
+| Trichogramma brassicae Bezdenko | Imenottero parassita | insetticida | x |
+| Trichogramma cacoeciae | Imenottero parassita | insetticida | x |
+| Trichogramma evanescens | Imenottero parassita | insetticida<br>solo in locali di stoccaggio o in serra |  |
+| Trichopria drosophilae | Imenottero parassita | insetticida |  |
+| Trissolcus basalis | Imenottero parassita | insetticida<br>solo in serra |  |
+| Typhlodromips swirskii | Acaro predatore | insetticida<br>solo in serra |  |
 
 Allegato 8
 
@@ -2177,7 +2178,7 @@ II
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^98]
+…[^98]
 
 [^1]: RS 813.1
 [^2]: RS 814.01
