@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "431.1.12"
-title: "Verordnung über die Zulassungsbeschränkungen für die Lehrerinnen- und Lehrerbildung für die französischsprachige Abteilung der Sekundarstufe II im akademischen Jahr 2026/27"
+title: "Verordnung über die Zulassungsbeschränkungen für die französischsprachige Lehrpersonenbildung für die Sekundarstufe II im akademischen Jahr 2027/28"
 lang: "fr"
-version: "2026-01-13"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.12/versions/8374/show_as_json"
+version: "2026-12-15"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.12/versions/8776/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6614"
 format: "lexwork"
 ---
 
 431.1.12
 
-Ordonnance limitant le nombre d'admissions à la formation francophone à l'enseignement au secondaire II pour l'année académique 2026/27
+Ordonnance limitant le nombre d'admissions à la formation francophone à l'enseignement au secondaire II pour l'année académique 2027/28
 
-du 13.01.2026 (version entrée en vigueur le 13.01.2026)
+du 15.12.2026 (version entrée en vigueur le 15.12.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -21,13 +21,13 @@ Vu l'article 24 de la loi du 19 novembre 1997 sur l'Université (LUni);
 
 Considérant:
 
-En automne 2026, un nombre élevé d'inscriptions à la formation francophone à l'enseignement au secondaire II est une nouvelle fois attendu. Les collèges et le Centre de formation à l'enseignement pour les écoles de maturité (CEEM) dans son unité francophone ne pourront assurer une formation de qualité que dans les limites de leur capacité d'accueil.
+En automne 2027, un nombre élevé d'inscriptions à la formation francophone à l'enseignement au secondaire II est une nouvelle fois attendu. Les collèges et le Centre de formation à l'enseignement pour les écoles maturité (CEEM) dans son unité francophone ne pourront assurer une formation de qualité que dans les limites de leur capacité d'accueil.
 
-Pour cette raison, le Rectorat de l'Université de Fribourg, par décision du 24 novembre 2025 et suivant la proposition du Groupe consultatif pour les programmes d'études reconnus par la CDIP, a préavisé favorablement le recours à une limitation du nombre d'admissions à la formation francophone à l'enseignement au secondaire II pour l'année académique 2026/27.
+Pour cette raison, le Rectorat de l'Université de Fribourg, par décision du 23 novembre 2026 et suivant la proposition du Groupe consultatif pour les programmes d'études reconnus par la CDIP, a préavisé favorablement le recours à une limitation du nombre d'admissions à la formation francophone à l'enseignement au secondaire II pour l'année académique 2027/28.
 
-Les critères de sélection demeurent inchangés. La date de l'attestation de l'achèvement complet des études académiques est fixée au 25 juin de chaque année en raison de l'organisation des stages.
+Les critères de sélection demeurent inchangés. La date de l'attestation de l'achèvement complet des études académiques est fixée au 25 juin de chaque année, en raison de l'organisation des stages.
 
-La condition de la restitution de la taxe de réservation de stage est précisée à l'article 5 al. 4. Pour que la taxe de réservation soit restituée aux candidats et candidates, ceux-ci doivent ne pas avoir interrompu leurs stages en date du 1<sup>er</sup> décembre 2026. Cette disposition permet d'éviter que la taxe d'inscription soit restituée à un candidat ou à une candidate ayant interrompu ses stages tout en restant momentanément inscrit-e à la formation.
+La condition de la restitution de la taxe de réservation de stage est précisée à l'article 5 al. 4. Pour que la taxe de réservation soit restituée aux candidats et candidates, ceux-ci doivent ne pas avoir interrompu leurs stages en date du 1<sup>er</sup> décembre 2027. Cette disposition permet d'éviter que la taxe d'inscription soit restituée à un candidat ou à une candidate ayant interrompu ses stages tout en restant momentanément inscrit-e à la formation.
 
 Sur la proposition de la Direction de la formation et des affaires culturelles,
 
@@ -35,9 +35,9 @@ Arrête:
 
 ###### Art. 1 Champ d'application et but
 
-<sup>1</sup> La présente ordonnance s'applique à la formation francophone à l'enseignement au secondaire II pour l'année académique 2026/27.
+<sup>1</sup> La présente ordonnance s'applique à la formation francophone à l'enseignement au secondaire II pour l'année académique 2027/28.
 
-<sup>2</sup> Elle règle la limitation de l'accès aux études, fondée sur une procédure d'admission sélective.
+<sup>2</sup> Elle règle la limitation de l'accès aux études, fondée sur la capacité d'accueil de l'Université.
 
 ###### Art. 2 Capacité d'accueil
 
@@ -51,29 +51,29 @@ Arrête:
 
 <sup>1</sup> Si le nombre total de demandes d'admission dépasse la capacité d'accueil, selon l'article 2, ou si le nombre de demandes d'admission dans une discipline dépasse le nombre d'admissions possibles, une sélection des candidatures doit être opérée. Pour la décision d'admission sont alors déterminants:
 
-- a) l'attestation de l'achèvement complet, au 25 juin 2026, de la formation disciplinaire, y compris la soutenance du mémoire et les éventuels compléments;
+- a) l'attestation de l'achèvement complet, au 25 juin 2027, de la formation disciplinaire, y compris la soutenance du mémoire et les éventuels compléments;
 - b) le résultat obtenu à l'évaluation mise sur pied conjointement par les départements de l'Université de Fribourg dont dépendent les disciplines enseignables et par les responsables de la didactique de celles-ci.
 
 ###### Art. 5 Dates de la procédure d'admission
 
-<sup>1</sup> Pour l'année académique 2026/27, le dépôt des demandes d'admission est possible jusqu'au 15 février 2026; l'évaluation aura lieu entre le 23 février et le 13 mars 2026.
+<sup>1</sup> Pour l'année académique 2027/28, le dépôt des demandes d'admission est possible jusqu'au 15 février 2027; l'évaluation aura lieu entre le 23 février et le 13 mars 2027.
 
 <sup>2</sup> Les candidats et candidates avec deux disciplines enseignables informent au moment du dépôt du dossier si la formation mono-disciplinaire est également souhaitée. Cette possibilité reste toutefois du ressort de la Commission d'évaluation, en fonction du nombre de places de stage.
 
-<sup>3</sup> D'ici au 24 mars 2026, la Commission d'évaluation communique aux personnes candidates la décision d'admission provisoire, sous condition de présentation de l'attestation mentionnée à l'article 4 al. 1 let. a.
+<sup>3</sup> D'ici au 25 mars 2027, la Commission d'évaluation communique aux personnes candidates la décision d'admission provisoire, sous condition de présentation de l'attestation mentionnée à l'article 4 al. 1 let. a.
 
-<sup>4</sup> Les candidats et candidates qui déposent une demande d'admission jusqu'au 15 février 2026 versent également, à cette échéance au plus tard une taxe de réservation de stage de 1000 francs. Pour les personnes non retenues par la Commission d'évaluation, cette finance leur est rétrocédée dès la fin de la procédure de préinscription; pour celles qui sont retenues, cette finance leur est rétrocédée dès le 1<sup>er</sup> décembre 2026, pour autant que le candidat ou la candidate n'ait pas interrompu ses stages jusque-là.
+<sup>4</sup> Les candidats et candidates qui déposent une demande d'admission jusqu'au 15 février 2027 versent également, à cette échéance au plus tard une taxe de réservation de stage de 1000 francs. Pour les personnes non retenues par la Commission d'évaluation, cette finance leur est rétrocédée dès la fin de la procédure de préinscription; pour celles qui sont retenues, cette finance leur est rétrocédée dès le 1<sup>er</sup> décembre 2027, pour autant que le candidat ou la candidate n'ait pas interrompu ses stages jusque-là.
 
-2026_002
+2026_108
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 13.01.2026 | Acte | acte de base | 13.01.2026 | 2026_002 |
+| 15.12.2026 | Acte | acte de base | 15.12.2026 | 2026_108 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 13.01.2026 | 13.01.2026 | 2026_002 |
+| Acte | acte de base | 15.12.2026 | 15.12.2026 | 2026_108 |
