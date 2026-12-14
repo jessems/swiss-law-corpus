@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/565"
 title: "Pflanzenschutzmittelverordnung vom 20. August 2025 (PSMV)"
 short: "PSMV"
 lang: "de"
-version: "2026-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/565/20260615/de/xml/fedlex-data-admin-ch-eli-cc-2025-565-20260615-de-xml-1.xml"
+version: "2026-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/565/20261215/de/xml/fedlex-data-admin-ch-eli-cc-2025-565-20261215-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Pflanzenschutzmittelverordnung
 
 (PSMV)
 
-vom 20. August 2025 (Stand am 15. Juni 2026)
+vom 20. August 2025 (Stand am 15. Dezember 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -2063,68 +2063,69 @@ Anhang 7
 
 Die folgenden Nützlinge sind bis zum nachstehend genannten Datum für den folgenden Verwendungszweck und unter den folgenden Bedingungen und Einschränkungen genehmigt:
 
-| Gebräuchliche Bezeichnung, Kennnummer | Beschreibung | Zu bekämpfender <br>Organismus | Verwendungszweck, <br>Bedingungen und Einschränkungen | Wirkstoff mit geringem Risiko |
-|---|---|---|---|---|
-| Adalia bipunctata | Räuberische Käfer | Insekten | Insektizid | x |
-| Amblyseius andersoni | Raubmilben | Milben | Insektizid, Akarizid |  |
-| Amblyseius californicus | Raubmilben | Milben | Insektizid | x |
-| Amblyseius degenerans | Raubmilben | Milben | Insektizid | x |
-| Anagyrus vladimiri | Parasitische Hymenopteren | Insekten | Insektizid |  |
-| Anastatus bifasciatus | Parasitische Hymenopteren | Insekten | Insektizid |  |
-| Anisopteromalus calandrae | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Lager- und Verarbeitungsräume |  |
-| Anthocoris nemoralis | Räuberische Wanzen | Insekten | Insektizid | x |
-| Aphelinus abdominalis | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Aphidius colemani | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Aphidius ervi | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Aphidius matricariae | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Aphidoletes aphidimyza | Räuberische Dipteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Aphytis melinus | Parasitische Hymenopteren | Insekten | Insektizid <br>Nur Gewächshaus |  |
-| Cephalonomia tarsalis | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Lager- und Produktionsräume |  |
-| Chrysoperla carnea | Räuberische Nevropteren | Insekten | Insektizid | x |
-| Chrysoperla lucasina | Räuberische Neuropteren | Insekten | Insektizid |  |
-| Coccophagus scutellaris | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Cryptolaemus montrouzieri | Räuberische Käfer | Insekten | Insektizid | x |
-| Dacnusa sibirica | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Diglyphus isaea | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Encarsia citrina | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Encarsia formosa | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Ephedrus cerasicola | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Eretmocerus eremicus | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Eretmocerus mundus | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Eupeodes corollae | Räuberische Dipteren | Insekten | Insektizid | x |
-| Exochomus quadripustulatus | Räuberische Käfer | Insekten | Insektizid |  |
-| Feltiella acarisuga | Räuberische Gallmücke | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Habrobracon hebetor | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Lager- und Produktionsräume |  |
-| Heterorhabditis bacteriophora | Entomoparasitische Nematoden | Nematoden | Insektizid | x |
-| Heterorhabditis downesi | Entomoparasitische Nematoden | Nematoden | Insektizid | x |
-| Heterorhabditis megidis | Entomoparasitische Nematoden | Nematoden | Insektizid | x |
-| Lariophagus distinguendus | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Lagerräume |  |
-| Leptomastidea abnormis | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Leptomastix dactylopii | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Macrolophus pigmaeus | Räuberische Wanzen | Insekten | Insektizid | x |
-| Metaphycus helvolus | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Micromus angulatus | Räuberische Neuropteren | Insekten | Insektizid |  |
-| Microterys flavus | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Neoseiulus cucumeris<br>(Synonym: Amblyseius cucumeris) | Raubmilben | Milben | Insektizid<br>Nur Gewächshaus |  |
-| Orius laevigatus | Räuberische Wanzen | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Orius majusculus | Räuberische Wanzen | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Phasmarhabditis hermaphrodita | Schneckenparasitische Nematoden | Nematoden | Molluskizid | x |
-| Phytoseiulus persimilis | Raubmilben | Milben | Insektizid | x |
-| Praon volucre | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Pronematus ubiquitus | Raubmilben | Milben | Akarizid<br>Nur Gewächshaus |  |
-| Pseudaphycus maculipennis | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Rodolia cardinalis | Räuberische Käfer | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Sphaerophoria rueppellii | Räuberische Dipteren | Insekten | Insektizid |  |
-| Steinernema carpocapsae | Entomoparasitische Nematoden | Nematoden | Insektizid |  |
-| Steinernema feltiae | Entomoparasitische Nematoden | Nematoden | Insektizid | x |
-| Stratiolaelaps scimitus | Raubmilben | Milben | Insektizid<br>Nur Gewächshaus |  |
-| Transeius montdorensis<br>(Synonyme: Amblyseius montdorensis und Typhlodromips montdorensis) | Raubmilben | Milben | Insektizid, Akarizid<br>Nur Gewächshaus |  |
-| Trichogramma brassicae Bezdenko | Parasitische Hymenopteren | Insekten | Insektizid | x |
-| Trichogramma cacoeciae | Parasitische Hymenopteren | Insekten | Insektizid | x |
-| Trichogramma evanescens | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Lagerräume oder Gewächshaus |  |
-| Trichopria drosophilae | Parasitische Hymenopteren | Insekten | Insektizid |  |
-| Trissolcus basalis | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
-| Typhlodromips swirskii | Raubmilben | Milben | Insektizid<br>Nur Gewächshaus |  |
+| Gebräuchliche Bezeichnung, Kennnummer | Beschreibung | Verwendungszweck, Bedingungen und Einschränkungen | Wirkstoff mit geringem Risiko |
+|---|---|---|---|
+| Adalia bipunctata | Räuberische Käfer | Insektizid | x |
+| Amblyseius andersoni | Raubmilben | Insektizid, Akarizid |  |
+| Amblyseius californicus | Raubmilben | Insektizid | x |
+| Amblyseius degenerans | Raubmilben | Insektizid | x |
+| Anagyrus vladimiri | Parasitische Hymenopteren | Insektizid |  |
+| Anastatus bifasciatus | Parasitische Hymenopteren | Insektizid |  |
+| Anisopteromalus calandrae | Parasitische Hymenopteren | Insektizid<br>Nur Lager- und Verarbeitungsräume |  |
+| Anthocoris nemoralis | Räuberische Wanzen | Insektizid | x |
+| Aphelinus abdominalis | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Aphidius colemani | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Aphidius ervi | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Aphidius matricariae | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Aphidoletes aphidimyza | Räuberische Dipteren | Insektizid<br>Nur Gewächshaus |  |
+| Aphytis melinus | Parasitische Hymenopteren | Insektizid <br>Nur Gewächshaus |  |
+| Cephalonomia tarsalis | Parasitische Hymenopteren | Insektizid<br>Nur Lager- und Produktionsräume |  |
+| Chrysoperla carnea | Räuberische Nevropteren | Insektizid | x |
+| Chrysoperla lucasina | Räuberische Neuropteren | Insektizid |  |
+| Coccophagus scutellaris | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Cryptolaemus montrouzieri | Räuberische Käfer | Insektizid | x |
+| Dacnusa sibirica | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Diglyphus isaea | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Encarsia citrina | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Encarsia formosa | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Ephedrus cerasicola | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Eretmocerus eremicus | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Eretmocerus mundus | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Eupeodes corollae | Räuberische Dipteren | Insektizid | x |
+| Exochomus quadripustulatus | Räuberische Käfer | Insektizid |  |
+| Feltiella acarisuga | Räuberische Gallmücke | Insektizid<br>Nur Gewächshaus |  |
+| Franklinothrips vespiformis | Räuberische Thysanoptera | Insektizid<br>Nur Gewächshaus |  |
+| Habrobracon hebetor | Parasitische Hymenopteren | Insektizid<br>Nur Lager- und Produktionsräume |  |
+| Heterorhabditis bacteriophora | Entomoparasitische Nematoden | Insektizid | x |
+| Heterorhabditis downesi | Entomoparasitische Nematoden | Insektizid | x |
+| Heterorhabditis megidis | Entomoparasitische Nematoden | Insektizid | x |
+| Lariophagus distinguendus | Parasitische Hymenopteren | Insektizid<br>Nur Lagerräume |  |
+| Leptomastidea abnormis | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Leptomastix dactylopii | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Macrolophus pigmaeus | Räuberische Wanzen | Insektizid | x |
+| Metaphycus helvolus | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Micromus angulatus | Räuberische Neuropteren | Insektizid |  |
+| Microterys flavus | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Neoseiulus cucumeris<br>(Synonym: Amblyseius cucumeris) | Raubmilben | Insektizid<br>Nur Gewächshaus |  |
+| Orius laevigatus | Räuberische Wanzen | Insektizid<br>Nur Gewächshaus |  |
+| Orius majusculus | Räuberische Wanzen | Insektizid<br>Nur Gewächshaus |  |
+| Phasmarhabditis hermaphrodita | Schneckenparasitische Nematoden | Molluskizid | x |
+| Phytoseiulus persimilis | Raubmilben | Insektizid | x |
+| Praon volucre | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Pronematus ubiquitus | Raubmilben | Akarizid<br>Nur Gewächshaus |  |
+| Pseudaphycus maculipennis | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Rodolia cardinalis | Räuberische Käfer | Insektizid<br>Nur Gewächshaus |  |
+| Sphaerophoria rueppellii | Räuberische Dipteren | Insektizid |  |
+| Steinernema carpocapsae | Entomoparasitische Nematoden | Insektizid |  |
+| Steinernema feltiae | Entomoparasitische Nematoden | Insektizid | x |
+| Stratiolaelaps scimitus | Raubmilben | Insektizid<br>Nur Gewächshaus |  |
+| Transeius montdorensis<br>(Synonyme: Amblyseius montdorensis und Typhlodromips montdorensis) | Raubmilben | Insektizid, Akarizid<br>Nur Gewächshaus |  |
+| Trichogramma brassicae Bezdenko | Parasitische Hymenopteren | Insektizid | x |
+| Trichogramma cacoeciae | Parasitische Hymenopteren | Insektizid | x |
+| Trichogramma evanescens | Parasitische Hymenopteren | Insektizid<br>Nur Lagerräume oder Gewächshaus |  |
+| Trichopria drosophilae | Parasitische Hymenopteren | Insektizid |  |
+| Trissolcus basalis | Parasitische Hymenopteren | Insektizid<br>Nur Gewächshaus |  |
+| Typhlodromips swirskii | Raubmilben | Insektizid<br>Nur Gewächshaus |  |
 
 Anhang 8
 
