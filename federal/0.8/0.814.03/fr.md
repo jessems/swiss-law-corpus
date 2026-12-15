@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2025-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20250506/fr/xml/fedlex-data-admin-ch-eli-cc-2004-347-20250506-fr-xml.xml"
+version: "2026-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20261216/fr/xml/fedlex-data-admin-ch-eli-cc-2004-347-20261216-fr-xml.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Instrument de ratification déposé par la Suisse le 30 juillet 2003
 
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(État le 6 mai 2025)
+(État le 16 décembre 2026)
 
 Les Parties à la présente Convention,
 
@@ -578,6 +578,8 @@ Annexe A
 
 | Substance chimique | Activité | Dérogation spécifique |
 |---|---|---|
+| Chlorpyrifos* N<sup>o</sup> CAS 2921-88-2 | Production | Telle qu’autorisée pour les Parties inscrites au Registre |
+|  | Utilisation | Combinaisons culture-parasite inscrites conformément aux dispositions de la partie XV de la présente Annexe Lutte contre les fourmis coupeuses de feuilles (*Atta spp.* et *Acromyrmex spp.*) uniquement à des fins agricoles Lutte antiacridienne uniquement à des fins agricoles Lutte contre les tiques du bétail Préservation du bois contre les insectes foreurs et les termites dans les fondations des bâtiments |
 | Décabromodiphényléther (BDE-209) du décabromodiphenyléther commercial (n<sup>o</sup> de CAS: 1163-19-5) | Production | Telle qu’autorisée pour les Parties inscrites sur le registre |
 |  | Utilisation | Conformément à la partie IX de cette Annexe: Pièces destinées aux véhicules spécifiés au par. 2 de la partie IX de cette annexe; Types d’aéronefs pour lesquels une demande d’approbation a été présentée avant décembre 2018 et a été obtenue avant décembre 2022 et pièces de rechange destinées à ces aéronefs; Produits textiles requérant des caractéristiques d’inflammabilité, à l’exclusion des vêtements et des jouets; Additifs pour boîtiers en plastique et pièces destinées aux appareils électroménagers de chauffage, fers à repasser, ventilateurs, thermoplongeurs contenant des pièces électriques ou en contact direct avec ces pièces ou qui doivent satisfaire aux normes relatives aux retardateurs de flammes, à des teneurs inferieures à 10 % du poids de la pièce; Mousse polyuréthane pour l’isolation des bâtiments. |
 | Déchlorane Plus N<sup>o</sup> CAS 13560-89-9 Le «Déchlorane Plus» comprend ses isomères *syn*- (n<sup>o</sup> CAS 135821‑03‑3) et *anti*- (n<sup>o</sup> CAS 135821‑74‑8). | Production | Néant |
@@ -607,6 +609,10 @@ Annexe A
 |  | Utilisation | Néant |
 | Lindane* N<sup>o</sup> de CAS: 58-89-9 | Production | Néant |
 |  | Utilisation | Produit pharmaceutique pour le traitement de deuxième ligne des poux et de la gale chez l’homme |
+| Acides perfluorocarboxyliques à chaîne longue, leurs sels et les composés apparentés Aux fins de la Convention, «acides perfluorocarboxyliques à chaîne longue, leurs sels et les composés apparentés» s’entend:i) En ce qui concerne les acides perfluorocarboxyliques à chaîne longue et leurs sels, des substances de formule moléculaire C<sub>n</sub>F<sub>2n+1</sub>COOH (où 8 ≤ n ≤ 20);ii) En ce qui concerne les composés apparentés, de tout précurseur qui peut se transformer en acide perfluorocarboxylique à chaîne longue, comportant un groupe alkyle perfluoré de formule C<sub>n</sub>F<sub>2n+1</sub> (où 8 ≤ n ≤ 20), directement lié à une entité chimique autre qu’un atome de fluor, de chlore ou de brome. Les composés suivants ne sont pas inclus dans les acides perfluorocarboxyliques à chaîne longue, leurs sels et les composés apparentés: l’acide perfluorooctanoïque (APFO), ses sels et les composés apparentés, qui sont inscrits à l’Annexe A de la Convention. | Production | Telle qu’autorisée pour les Parties inscrites au Registre, conformément aux dispositions de la partie XIV de la présente Annexe |
+|  | Utilisation | Conformément à la partie XIV de la présente Annexe: Semi-conducteurs conçus pour des pièces de rechange adaptables non visées aux al. a) et b) du par. 2 de la partie XIV de la présente Annexe Semi-conducteurs conçus pour les pièces de rechange adaptables des navires à moteur à combustion, conformément aux dispositions du par. 2 de la partie XIV de la présente Annexe Pièces de rechange pour les véhicules à moteur dont la production en série a cessé, conformément aux dispositions du par. 2 de la partie XIV de la présente Annexe |
+| Paraffines chlorées à chaîne moyenne (PCCM) Aux fins de la présente Convention, sont considérés comme des «paraffines chlorées à chaîne moyenne (PCCM)» les substances ou mélanges qui répondent à la définition énoncée dans l’al. i) ci-après, à celle énoncée dans l’al. ii), ou à ces deux définitions à la fois:i) Substances ou mélanges contenant des chloroalcanes linéaires à chaîne carbonée de longueur C<sub>14–17</sub> et degré de chloration ≥ 45 % en poids;ii) Substances ou mélanges contenant des chloroalcanes linéaires C<sub>14–17</sub> dont la formule moléculaire fait partie de la liste suivante: C<sub>14</sub>H<sub>(30−y)</sub>Cl<sub>y</sub> où y ≥ 5; C<sub>15</sub>H<sub>(32−y)</sub>Cl<sub>y</sub> où y ≥ 5; C<sub>16</sub>H<sub>(34−y)</sub>Cl<sub>y</sub> où y ≥ 6; C<sub>17</sub>H<sub>(36−y)</sub>Cl<sub>y</sub> où y ≥ 6. | Production | Telle qu’autorisée pour les Parties inscrites au Registre, conformément aux dispositions de la partie XIII de la présente Annexe |
+|  | Utilisation | Conformément à la partie XIII de la présente Annexe: Polychlorure de vinyle (PVC) souple utilisé dans les applications suivantes:– Secteur de la construction, y compris l’entretien des bâtiments et autres ouvrages, pour des utilisations autres que les revêtements de sol dans des espaces intérieurs qui ne servent pas à des fins commerciales– Fils et câbles utilisés dans le secteur de la construction– Fils et câbles utilisés dans les appareils médicaux et les dispositifs de diagnostic *in vitro*– Films calandrés pour applications d’emballage, sauf emballage alimentaire Bandes transporteuses tissées solides utilisées dans les mines souterraines de charbon Mousse élastomère souple d’isolation thermique Adhésifs et produits d’étanchéité utilisés dans les applications suivantes:– Mastic polysulfure et mousse de polyuréthane monocomposante utilisés pour assurer l’étanchéité des portes et des fenêtres– Revêtements imperméables et anticorrosion– Produits utilisés dans des applications aérospatiales et de défense (par exemple, adhésifs en polyuréthane et mastics inviolables) Rubans adhésifs pour le collage de pièces non structurelles dans les secteurs de l’aérospatiale et de la défense Constituant de liqueurs grasses pour le corroyage du cuir, sauf dans les produits pour enfants Dispositifs pyrotechniques d’intervention d’urgence Peintures et revêtements pour munitions et marquages de munitions Fluides d’usinage des métaux, conformément aux dispositions des par 5 et 6 de la partie XIII de la présente Annexe Polymères et caoutchoucs, y compris le PVC, les caoutchoucs éthylène-propylène-diènemonomère (EPDM), le chloroprène (CR), les caoutchoucs acrylonitrile-butadiène (NBR) et le polyéthylène chloré (CPE), utilisés dans les pièces de rechange, conformément aux dispositions du par. 7 de la partie XIII de la présente Annexe Dispositifs pyrotechniques de défense et de munitions servant à produire des effets spécifiques (par exemple, son, fumée, lumière), conformément aux dispositions des par. 8 et 12 de la partie XIII de la présente Annexe Revêtements et peintures intumescents servant à protéger les équipements spatiaux et de défense et leur emballage contre les températures extrêmes, conformément aux dispositions des par. 9 et 12 de la partie XIII de la présente Annexe Revêtements et peintures pour la réparation et les pièces de rechange des équipements spatiaux et de défense, conformément aux dispositions des par. 10 et 11 de la partie XIII de la présente Annexe |
 | Méthoxychlore* Sont appelés «méthoxychlore» tous les isomères possibles du diméthoxydiphényltrichloroéthane ainsi que toute combinaison de ceux-ci. Par exemple: N<sup>o</sup> CAS 72-43-5; N<sup>o</sup> CAS 30667-99-3; N<sup>o</sup> CAS 76733-77-2; N<sup>o</sup> CAS 255065-25-9; N<sup>o</sup> CAS 255065-26-0; N<sup>o</sup> CAS 59424-81-6; N<sup>o</sup> CAS 1348358-72-4. | Production | Néant |
 |  | Utilisation | Néant |
 | Mirex* N<sup>o</sup> de CAS: 2385-85-5 | Production | *Telle qu’autorisée pour les Parties inscrites sur le registre* |
@@ -631,7 +637,7 @@ Annexe A
 | Toxaphène* N<sup>o</sup> de CAS: 8001-35-2 | Production | Néant |
 |  | Utilisation | Néant |
 | UV-328 N<sup>o</sup> CAS: 25973-55-1 | Production | Telle qu’autorisée pour les Parties inscrites au registre, conformément aux dispositions de la partie XII de la présente Annexe |
-|  | Utilisation | Conformément à la partie XII de la présente Annexe: Pièces de véhicules à moteur (voitures automobiles, motocyclettes, engins agricoles et de construction, camions industriels et tout autre véhicule terrestre), telles que parechocs, grille de radiateur, spoiler, garniture intérieure, module de toit, toit souple/rigide, couvercle de coffre et essuie-glace arrière Revêtements industriels pour automobiles, engins de génie civil et véhicules de transport ferroviaire, et revêtements ultrarésistants pour structures en acier de grandes dimensions Séparateurs mécaniques pour tubes de prélèvement sanguin Films en triacétate de cellulose pour polarisateurs Papiers photographiques Pièces de rechange pour la réparation d’articles dans des applications conformes aux dispositions des paragraphes 2 et 3 de la partie XII de la présente Annexe |
+|  | Utilisation | Conformément à la partie XII de la présente Annexe: Pièces de véhicules à moteur (voitures automobiles, motocyclettes, engins agricoles et de construction, camions industriels et tout autre véhicule terrestre), telles que parechocs, grille de radiateur, spoiler, garniture intérieure, module de toit, toit souple/rigide, couvercle de coffre et essuie-glace arrière Revêtements industriels pour automobiles, engins de génie civil et véhicules de transport ferroviaire, et revêtements ultrarésistants pour structures en acier de grandes dimensions Séparateurs mécaniques pour tubes de prélèvement sanguin Films en triacétate de cellulose pour polarisateurs Papiers photographiques Pièces de rechange pour la réparation d’articles dans des applications conformes aux dispositions des paragraphes 2 et 3 de la partie XII de la présente Annexe Rubans d’étanchéité pour matelas d’isolation et planchers d’aéronefs; adhésifs polyuréthane et polyamide, et revêtements polyuréthane, pour assemblages structurels, mécaniques, intérieurs et électriques, et systèmes d’urgence, de propulsion, de contrôle environnemental et de contrôle de vol, dans les aéronefs. |
 
 **Notes:**
 
@@ -795,8 +801,94 @@ Chaque Partie ayant fait enregistrer une dérogation conformément à l’art. 4
 <sup>3</sup> Des dérogations spécifiques limitées aux applications à des fins médicales ci-après peuvent être accordées concernant l’utilisation d’UV‑328 pour des pièces de rechange destinées à des articles dont la fabrication faisait à l’origine intervenir ce dernier, jusqu’à la fin de la vie utile des articles en question, sous réserve d’un réexamen par la Conférence des parties au plus tard en 2041:
 
 - a. affichages à cristaux liquides d’appareils médicaux et de dispositifs de diagnostic in vitro (appareils de diagnostic par ultrasons, endoscopes souples, analyseurs immunologiques, analyseurs de chimie clinique, analyseurs de coagulation sanguine, etc.);
+- b. affichages à cristaux liquides d’outils d’analyse, de mesure, de contrôle, de surveillance, d’expérimentation, de production et d’inspection (enregistreurs, thermomètres à rayonnement infrarouge, oscilloscopes à stockage numérique, appareils de radiographie, etc.).
 
-b. affichages à cristaux liquides d’outils d’analyse, de mesure, de contrôle, de surveillance, d’expérimentation, de production et d’inspection (enregistreurs, thermomètres à rayonnement infrarouge, oscilloscopes à stockage numérique, appareils de radiographie, etc.).
+<sup>4</sup> La dérogation spécifique pour «rubans d’étanchéité pour matelas d’isolation et planchers d’aéronefs; adhésifs polyuréthane et polyamide, et revêtements polyuréthane, pour assemblages structurels, mécaniques, intérieurs et électriques, et systèmes d’urgence, de propulsion, de contrôle environnemental et de contrôle de vol, dans les aéronefs» ne s’applique qu’à l’utilisation et, dans tous les cas, expirera au plus tard fin 2030.
+
+## Partie XIII Paraffines chlorées à chaîne moyenne
+
+<sup>1</sup> La production et l’utilisation de paraffines chlorées à chaîne moyenne sont éliminées, sauf pour les Parties ayant notifié au Secrétariat leur intention d’en produire ou d’en utiliser, conformément à l’art. 4.
+
+<sup>2</sup> La note i) de l’Annexe A ne s’applique pas lorsque la somme des concentrations de chloroalcanes C<sub>14–17</sub> (C<sub>14</sub>H<sub>(30−y)</sub>Cl<sub>y</sub> où y ≥ 5; C<sub>15</sub>H<sub>(32−y)</sub>Cl<sub>y</sub> où y ≥ 5; C16H<sub>(34−y)</sub>Cl<sub>y</sub> où y ≥ 6; C<sub>17</sub>H<sub>(36−y)</sub>Cl<sub>y</sub> où y ≥ 6) dans les substances ou mélanges considérés est supérieure à 3 % en poids, sous réserve d’un réexamen par la Conférence des Parties à sa quatorzième réunion ordinaire et, par la suite, à une réunion ordinaire sur deux, l’objectif étant de réduire cette limite au fil du temps.
+
+<sup>3</sup> Chaque Partie est encouragée à exiger que les fabricants de paraffines chlorées relevant de sa juridiction divulguent, y compris à d’autres acteurs de la chaîne d’approvisionnement, des informations sur les concentrations totales des chloroalcanes linéaires C<sub>14–17</sub> ci-après dans lesdites paraffines chlorées:
+
+- a. <sup>ΣC</sup><sub>14</sub><sup>H</sup><sub>(30−y)</sub><sup>Cl</sup><sub>y</sub> <sup>où y ≥ 5;</sup>
+- b. ΣC<sub>15</sub>H<sub>(32−y)</sub>Cl<sub>y</sub> où y ≥ 5;
+- c. ΣC<sub>16</sub>H<sub>(34−y)</sub>Cl<sub>y</sub> où y ≥ 6;
+- d. ΣC<sub>17</sub>H<sub>(36−y)</sub>Cl<sub>y</sub> où y ≥ 6.
+
+À défaut, les susdits fabricants peuvent également fournir, y compris à d’autres acteurs de la chaîne d’approvisionnement, des informations sur les concentrations d’alcanes linéaires C<sub>1</sub><sub>4</sub><sub>–</sub><sub>17</sub> présentes dans les matières premières utilisées pour produire les paraffines chlorées correspondantes.
+
+<sup>4</sup> Pour les mélanges contenant plus d’une préparation de paraffines chlorées, ou des préparations de paraffines chlorées et d’autres substances, les Parties sont encouragées à exiger que les informations relatives aux concentrations mentionnées au par. 3 ci-dessus soient fournies pour toutes les préparations de paraffines chlorées présentes dans le mélange.
+
+<sup>5</sup> En ce qui concerne les fluides d’usinage des métaux, les dérogations spécifiques pour la production et l’utilisation de paraffines chlorées à chaîne moyenne, qui peuvent être disponibles jusqu’en 2036, se limitent aux applications comme additifs de protection contre les températures et pressions extrêmes dans les fluides utilisés à l’intérieur d’installations professionnelles ou industrielles dotées d’un système de collecte pour des procédés «haute performance» (emboutissage profond, brochage et découpage de précision, emboutissage-étirage, travail de précision des métaux (découpe/poinçonnage/perçage), taraudage, étirage à froid, laminage à froid (pilonnage), matriçage, forgeage et rectification, entre autres) de production ou de réparation de pièces en métal ou alliage métallique (acier, titane, nickel, aluminium, cuivre, magnésium et béryllium, entre autres), tels que ceux mis en œuvre dans les domaines et secteurs suivants:
+
+- a. aérospatiale;
+- b. défense;
+- c. véhicules à moteur terrestres de tous genres, tels que les voitures, motocycles, engins agricoles et de construction, et chariots élévateurs;
+- d. modules électriques et électroniques utilisés dans des appareils médicaux, dispositifs de diagnostic in vitro et instruments de mesure, d’analyse, de fabrication, de contrôle, de surveillance, d’expérimentation et d’inspection;
+- e. machines et outils utilisés dans les secteurs de l’agriculture, du bâtiment/de la construction, de la sylviculture et de l’aménagement paysager;
+- f. énergie et production d’électricité;
+- g. extraction de pétrole et de gaz;
+- h. production chimique et raffinage;
+- i. centrales nucléaires;
+- j. technologies sobres en carbone et d’énergie renouvelable;
+- k. appareils médicaux non électriques;
+
+<sup>6</sup> Chaque Partie qui, conformément à l’art. 4, a enregistré une dérogation spécifique pour l’utilisation de paraffines chlorées à chaîne moyenne dans des fluides d’usinage des métaux à l’intérieur d’installations professionnelles ou industrielles dotées d’un système de collecte prend des mesures pour assurer la protection des travailleur(se)s contre les risques connexes.
+
+<sup>7</sup> Des dérogations applicables à la production et à l’utilisation de paraffines chlorées à chaîne moyenne dans des polymères et caoutchoucs, dont le PVC, les caoutchoucs éthylène-propylène-diène-monomère (EPDM), le chloroprène (CR), les caoutchoucs acrylonitrile-butadiène (NBR) et le polyéthylène chloré (CPE) utilisés dans des pièces de rechange, et pour la réparation, d’articles dont la fabrication faisait à l’origine intervenir ces substances peuvent être accordées, avec une validité s’étendant jusqu’à la fin de la vie utile de ces articles ou jusqu’en 2041, la date la plus proche étant retenue, pour les applications suivantes:
+
+- a. pièces de véhicules à moteur terrestres et de machines utilisées dans les secteurs de l’agriculture, de la construction, de la sylviculture et de l’aménagement paysager (y compris les éléments du groupe motopropulseur et situés sous le capot (tels que câbles et faisceaux de câblage, etc.); tuyaux, bouchons, tubes et filtres; éléments du système d’alimentation en carburant, tels que tuyaux, réservoirs, bouchons, et du dessous de caisse; éléments de la suspension et de l’habillage intérieur tels que garnitures, matériaux d’insonorisation et ceintures de sécurité; éléments extérieurs tels que tampons de protection en mousse, produits d’étanchéité, joints, fixations et fenêtres; dispositifs pyrotechniques et éléments connexes tels que câbles de déclenchement du gonflage des airbags, housses/revêtements des sièges (si concernés) et airbags);
+- b. modules électriques et électroniques utilisés dans des appareils médicaux, dispositifs de diagnostic in vitro et instruments de mesure, d’analyse, de fabrication, de contrôle, de surveillance, d’expérimentation et d’inspection;
+- c. matériel aérospatial et de défense.
+
+<sup>8</sup> Des dérogations spécifiques applicables à la production et à l’utilisation de paraffines chlorées à chaîne moyenne pour des dispositifs pyrotechniques de défense et de munitions servant à produire des effets spécifiques (par exemple, son, fumée, lumière), peuvent être accordées jusqu’en 2041.
+
+<sup>9</sup> Des dérogations spécifiques applicables à la production et à l’utilisation de paraffines chlorées à chaîne moyenne pour les revêtements et peintures intumescents servant à protéger les équipements spatiaux et de défense et leur emballage contre les températures extrêmes peuvent être accordées jusqu’en 2041.
+
+<sup>10</sup> Des dérogations spécifiques applicables à la production et à l’utilisation de paraffines chlorées à chaîne moyenne dans des revêtements et peintures employés pour la réparation et dans des pièces de rechange d’équipements spatiaux et de défense dont la fabrication faisait à l’origine intervenir ces substances peuvent être accordées, avec une validité s’étendant jusqu’à la fin de la vie utile de ces équipements ou jusqu’en 2041, la date la plus proche étant retenue, aux fins de leur réparation et de leur entretien, sous réserve d’un réexamen par la Conférence des parties au plus tard en 2041.
+
+<sup>11</sup> Chaque Partie qui, conformément à l’art. 4, a enregistré une dérogation spécifique pour l’utilisation de paraffines chlorées à chaîne moyenne dans des revêtements et peintures employés à des fins de réparation et dans des pièces de rechange d’équipements spatiaux et de défense prend des mesures pour assurer la protection des travailleur(se)s contre les risques connexes.
+
+<sup>12</sup> S’agissant des dérogations spécifiques pour la production et l’utilisation de paraffines chlorées à chaîne moyenne aux fins des applications visées aux par. 8 et 9, la Conférence des Parties déterminera, à sa quinzième réunion ordinaire et, par la suite, à une réunion ordinaire sur deux, s’il est nécessaire de les maintenir.
+
+## Partie XIV Acides perfluorocarboxyliques à chaîne longue, leurs sels et les composés apparentés
+
+<sup>1</sup> La production et l’utilisation des acides perfluorocarboxyliques à chaîne longue, de leurs sels et des composés apparentés sont éliminées, sauf pour les Parties ayant notifié au Secrétariat leur intention d’en produire et/ou d’en utiliser, conformément à l’art. 4 de la Convention.
+
+<sup>2</sup> Des dérogations spécifiques pour la production et l’utilisation des acides perfluorocarboxyliques à chaîne longue, de leurs sels et des composés apparentés, uniquement pour les applications mentionnées ci-après, peuvent être accordées jusqu’à la fin de la durée de vie utile des articles réparés ou jusqu’en 2041, la date la plus proche étant retenue:
+
+- a. semi-conducteurs conçus pour les pièces de rechange adaptables des navires à moteur à combustion;
+- b. pièces de rechange pour les véhicules à moteur dont la production en série a cessé, le terme «véhicules à moteur» s’entendant de tous les véhicules à moteur terrestres, tels que les voitures, les motos, les véhicules agricoles, les engins de chantier et les chariots de manutention. Les applications comprennent les semi-conducteurs, les revêtements, les câbles, l’électronique, les moteurs et les applications sous le capot, les modules, les composants de systèmes hydrauliques et les ensembles relais.
+
+## Partie XV Chlorpyrifos
+
+<sup>1</sup> La production et l’utilisation de chlorpyrifos sont éliminées, sauf pour les Parties ayant notifié au Secrétariat leur intention d’en produire et/ou d’en utiliser, conformément à l’art. 4 de la Convention.
+
+<sup>2</sup> Des dérogations spécifiques pour le chlorpyrifos peuvent être accordées à des fins agricoles uniquement pour les combinaisons culture-parasite suivantes:
+
+| Culture | Parasite |
+|---|---|
+| Orge | Termites |
+| Choux | Teigne des crucifères (*Plutella xylostella*) |
+| Cacao | Poux du cacaoyer (*Helopeltis spp.*), foreur de cabosses (*Conopomorpha cramerella*) |
+| Pois chiche | Vers gris |
+| Agrumes | Cochenilles |
+| Coton, graines de coton | Pucerons, chenilles carpophages, vers gris, tétranyques, tordeuse du cotonnier (*Syllepte derogata*), larves d’aleurodes, aleurodes adultes |
+| Aubergine | Foreuse des pousses et des fruits (*Leucinodes orbonalis*) |
+| Maïs | Chenilles légionnaires (*Spodoptera cosmioides*et *Spodoptera frugiperda*), petite pyrale du maïs (*Elasmopalpus lignosellus*), ver-gris panaché (*Peridroma saucia*), chenille des épis du maïs (*Helicoverpa armigera*), vers blancs de la canne à sucre (*Lepidiota stigma*), mouches des semis (*Atherigona spp.*), pyrale asiatique (*Ostrinia furnacalis*), punaise verte ponctuée (*Nezara viridula*) |
+| Oignon | Vers de la racine |
+| Cacahuète | Vers blancs |
+| Ananas | Cochenille rose de l’ananas (*Dysmicoccus brevipes*), charançon de l’ananas (*Metamasius dimidiatipennis*), symphylide des jardins (*Scutigerella immaculata*) |
+| Colza | Altise des crucifères, tenthrède du navet, méligèthe des crucifères, charançon gallicole du chou |
+| Riz | Cicadelle brune, pyrale jaune, tordeuse du riz |
+| Sorgho | Chenilles légionnaires (*Spodoptera cosmioides**et**Spodoptera**frugiperda*), pyrale du maïs (*Elasmopalpus lignosellus*) |
+| Fèves de soja | Noctuelle rayée (*Spodoptera litura*), pyrale des haricots (*Etiella zinckenella*), mouche du haricot (*Ophiomyia phaseoli*), chrysomèle des feuilles du soja (*Phaedonia inclusa stall*), aleurode du tabac (*Bemisia tabaci*), puceron du soja (*Aphis glycines*), aleurode à ponte en spirale (*Aleurodicus dispersus*), punaise verte ponctuée (*Nezara viridula*), punaise brune (*Riptortus linearis*), tétranyque (*Tetranychus cinnabarinus*) |
+| Canne à sucre | Termites, coléoptères, vers blancs de la canne à sucre (*Lepidiota stigma*), foreur du sommet de la canne à sucre (*Triporyza vinella*), foreur de la tige de la canne à sucre (*Proceras sacchariphagus*) |
+| Teff | Termites |
+| Blé | Termites, punaises, hannetons du blé, criocères, pucerons, thrips |
 
 Annexe B
 
