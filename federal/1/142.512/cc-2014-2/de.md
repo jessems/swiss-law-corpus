@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Verordnung vom 18. Dezember 2013 über das zentrale Visa-Informationssystem und das nationale Visumsystem (Visa-Informationssystem-Verordnung, VISV)"
 short: "VISV"
 lang: "de"
-version: "2026-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20261101/de/xml/fedlex-data-admin-ch-eli-cc-2014-2-20261101-de-xml-1.xml"
+version: "2026-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20261216/de/xml/fedlex-data-admin-ch-eli-cc-2014-2-20261216-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das zentrale Visa-Informationssystem und<br>das nationale Vi
 
 (Visa-Informationssystem-Verordnung, VISV)
 
-vom 18. Dezember 2013 (Stand am 1. November 2026)
+vom 18. Dezember 2013 (Stand am 16. Dezember 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -686,6 +686,8 @@ Anhang 3
 
 ## Zeichenerklärung
 
+- <sup>0</sup> Teil des CIR
+
 Zugangsstufen:
 
 - A Online-Abfragen
@@ -711,24 +713,24 @@ Organisationseinheiten:
 
 ## C-VIS
 
-| Bezeichnung der Datenfelder | SEM I <br>Statistik | SEM II <br>Visa | SEM III <br>Asyl Anwendung <br>EU-Dublin-<br>Verordnung<sup>[^108]</sup> | SEM IV <br>Asyl Asyl-<br>verfahren | SEM V Bundesasylzentren | SEM VI Identifikation und <br>Sicherheitsprüfung | MIGRA <br>und GREPO <br>als Visa ausstellende Behörden | GREPO Grenzkontrolle | AV | EDA | KAPO im <br>Hoheits-<br>gebiet der <br>Schweiz | EAZ <br>fedpol |
+| Bezeichnung der Datenfelder | SEM I <br>Statistik | SEM II <br>Visa | SEM III <br>Asyl Anwendung <br>EU-Dublin-<br>Verordnung<sup>[^108]</sup> | SEM IV <br>Asyl Asyl-<br>verfahren | SEM V Bundesasylzentren | SEM VI Identifika-<br>tion und <br>Sicherheits-<br>prüfung | MIGRA <br>und GREPO <br>als Visa <br>ausstellende <br>Behörden | GREPO Grenz-<br>kontrolle | AV | EDA | KAPO im <br>Hoheits-<br>gebiet der <br>Schweiz | EAZ <br>fedpol |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | I. Daten bei der Gesuchstellung |  |  |  |  |  |  |  |  |  |  |  |  |
 | Gesuchsnummer |  | A | A | A | A | A | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | Statusinformation: Gesuch gestellt | A | A |  |  |  |  | A | A | A | A | A | A |
 | Im Namen eines anderen Schengen-Staats (ja/nein) |  | A |  |  |  |  | A |  | A | A |  | A |
 | Name und Adresse der Behörde | A | A |  |  |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
-| Nachname, Geburtsnamen (oder frühere Nachnamen) |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Vornamen |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Geburtsdatum |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Geburtsort |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Derzeitige Staatsangehörigkeit | A | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Staatsangehörigkeit <br>bei der Geburt |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Geburtsland |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Geschlecht |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Art des Reisedokuments | A | A |  | A | A | A | A | A | A | A | A | A |
+| Nachname, Geburts-<br>namen (oder frühere Nachnamen)<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Vornamen<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Geburtsdatum<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Geburtsort<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Derzeitige Staatsangehörigkeit<sup>0</sup> | A | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Staatsangehörigkeit <br>bei der Geburt<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Geburtsland<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Geschlecht<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Art des Reisedokuments und Gültigkeitsdauer<sup>0</sup> | A | A |  | A | A | A | A | A | A | A | A | A |
 | Ausstellende Behörde |  | A |  | A | A | A | A | A | A | A | A | A |
-| Nummer des Dokuments |  | A |  | A | A | A | A | A | A | A | A | A |
+| Nummer des Dokuments und der aus drei Buchstaben bestehende Code des ausstellenden Staates<sup>0</sup> |  | A |  | A | A | A | A | A | A | A | A | A |
 | Ausstellungs- und Ablaufdatum |  | A |  | A | A | A | A | A | A | A | A | A |
 | Ort und Datum der Gesuchstellung | A | A |  |  |  |  | A | A | A | A | A | A |
 | Gastgeber/in und/oder Garant/in (Nachnamen, Vornamen, Anschrift); wenn Unternehmen oder Organisation: Name und Anschrift des Unternehmens oder der Organisation, Nachname und Vorname der Ansprechperson im Unternehmen bzw. in der Organisation |  | A |  |  |  |  | A | A | A | A | A | A |
@@ -740,8 +742,8 @@ Organisationseinheiten:
 | Heimatadresse der Gesuchstellerin oder des Gesuchstellers |  | A |  |  |  |  | A | A | A | A | A | A |
 | Derzeitige Beschäftigung und Arbeitgeber; bei Studierenden: Name der Bildungseinrichtung |  | A |  |  |  |  | A | A | A | A | A | A |
 | Für Minderjährige: Nachname und Vorname der Inhaberin oder des Inhabers der elterlichen Sorge oder des Vormunds |  | A |  |  |  |  | A | A | A | A | A | A |
-| Foto Gesuchsteller/in |  | A | A | A | A | A | A | A | A | A | A | A |
-| Fingerabdrücke Gesuchsteller/in |  | A |  |  |  |  | A |  | A | A |  | A |
+| Foto Gesuchsteller/in<sup>0</sup> |  | A | A | A | A | A | A | A | A | A | A | A |
+| Fingerabdrücke Gesuchsteller/in<sup>0</sup> |  | A |  |  |  |  | A |  | A | A |  | A |
 | Eintrag «entfällt», da Bereitstellung der Fingerabdrücke nicht möglich ist | A | A |  |  |  |  | A |  | A | A |  |  |
 | Eintrag «entfällt», da Bereitstellung der Fingerabdrücke nicht erforderlich ist | A | A |  |  |  |  | A |  | A | A |  |  |
 | Fingerabdrücke erfasst (ja/nein) |  |  |  |  |  |  |  | A |  |  | A |  |
