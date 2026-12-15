@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordonnance du 18 décembre 2013 sur le système central d'information sur les visas et sur le système national d'information sur les visas (Ordonnance VIS, OVIS)"
 short: "OVIS"
 lang: "fr"
-version: "2026-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20261101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-2-20261101-fr-xml-1.xml"
+version: "2026-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20261216/fr/xml/fedlex-data-admin-ch-eli-cc-2014-2-20261216-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le système central d’information sur les visas et sur le sy
 
 (Ordonnance VIS, OVIS)
 
-du 18 décembre 2013 (État le 1<sup>er</sup> novembre 2026)
+du 18 décembre 2013 (État le 16 décembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -686,6 +686,8 @@ Annexe 3
 
 ## Légende
 
+- <sup>0</sup> Partie du CIR
+
 Niveaux d’accès:
 
 - A Consulter en ligne
@@ -718,17 +720,17 @@ Unités organisationnelles:
 | État de la procédure: demande déposée | A | A |  |  |  |  | A | A | A | A | A | A |
 | Sur mandat de représentation d’un autre État Schengen (oui/non) |  | A |  |  |  |  | A |  | A | A |  | A |
 | Nom et adresse de l’autorité | A | A |  |  |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
-| Noms et noms à la naissance (ou antérieurs) |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Prénoms |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Date de naissance |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Lieu de naissance |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Nationalité actuelle | A | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Nationalité à la naissance |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Pays de naissance |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Sexe |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Type de document de voyage | A | A |  | A | A | A | A | A | A | A | A | A |
+| Noms et noms à la naissance (ou antérieurs)<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Prénoms<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Date de naissance<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Lieu de naissance<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Nationalité actuelle<sup>0</sup> | A | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Nationalité à la naissance<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Pays de naissance<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Sexe<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Type de document de voyage et durée de validité<sup>0</sup> | A | A |  | A | A | A | A | A | A | A | A | A |
 | Autorité émettrice |  | A |  | A | A | A | A | A | A | A | A | A |
-| Numéro du document |  | A |  | A | A | A | A | A | A | A | A | A |
+| Numéro du document et code à trois lettres du pays de délivrance<sup>0</sup> |  | A |  | A | A | A | A | A | A | A | A | A |
 | Dates de délivrance et d’expiration |  | A |  | A | A | A | A | A | A | A | A | A |
 | Lieu et date de la demande | A | A |  |  |  |  | A | A | A | A | A | A |
 | Hôte et/ou garant (noms, prénoms, adresse); si société ou organisation: nom et adresse de la société ou de l’organisation, noms et prénoms de l’interlocuteur au sein de celle-ci |  | A |  |  |  |  | A | A | A | A | A | A |
@@ -740,8 +742,8 @@ Unités organisationnelles:
 | Adresse du domicile du demandeur |  | A |  |  |  |  | A | A | A | A | A | A |
 | Profession actuelle et employeur; pour les étudiants, nom de l’établissement scolaire |  | A |  |  |  |  | A | A | A | A | A | A |
 | Pour les mineurs: noms et prénoms des titulaires de l’autorité parentale ou du tuteur légal |  | A |  |  |  |  | A | A | A | A | A | A |
-| Photographie du demandeur |  | A | A | A | A | A | A | A | A | A | A | A |
-| Empreintes digitales du demandeur |  | A |  |  |  |  | A |  | A | A |  | A |
+| Photographie du demandeur<sup>0</sup> |  | A | A | A | A | A | A | A | A | A | A | A |
+| Empreintes digitales du demandeur<sup>0</sup> |  | A |  |  |  |  | A |  | A | A |  | A |
 | Mention «sans objet», car les empreintes ne peuvent être produites | A | A |  |  |  |  | A |  | A | A |  |  |
 | Mention «sans objet», car les empreintes ne sont pas obligatoires | A | A |  |  |  |  | A |  | A | A |  |  |
 | Saisie empreintes digitales (oui/non) |  |  |  |  |  |  |  | A |  |  | A |  |

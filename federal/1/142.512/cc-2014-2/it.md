@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordinanza del 18 dicembre 2013 sul sistema centrale d'informazione visti e sul sistema nazionale d'informazione visti (Ordinanza VIS, OVIS)"
 short: "OVIS"
 lang: "it"
-version: "2026-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20261101/it/xml/fedlex-data-admin-ch-eli-cc-2014-2-20261101-it-xml-1.xml"
+version: "2026-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20261216/it/xml/fedlex-data-admin-ch-eli-cc-2014-2-20261216-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul sistema centrale d’informazione visti<br>e sul sistema nazion
 
 (Ordinanza VIS, OVIS)
 
-del 18 dicembre 2013 (Stato 1° novembre 2026)
+del 18 dicembre 2013 (Stato 16 dicembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -690,6 +690,8 @@ Allegato 3
 
 ## Legenda
 
+- <sup>0</sup> Parte del CIR
+
 Livelli d’accesso:
 
 - A Consultazione in rete
@@ -718,21 +720,21 @@ Unità organizzative:
 | Campi di dati | SEM I <br>statistiche | SEM II <br>visti | SEM III <br>asilo Applicazione <br>del regolamento Dublino UE[^107] | SEM IV <br>asilo Procedura d’asilo | SEM V Centri federali d’asilo | SEM VI Identificazione <br>e controlli <br>di sicurezza | MIGRA e OCF in qualità <br>di autorità rilascianti i visti | OCF controllo frontiere | RSE | DFAE | CP <br>sul <br>territorio <br>svizzero | CO <br>fedpol |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | I. Dati relativi al deposito della domanda |  |  |  |  |  |  |  |  |  |  |  |  |
-| Numero della domanda |  | A | A | A | A | A | A | A1 | A | A | A1 | A |
+| Numero della domanda |  | A | A | A | A | A | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | Stato della procedura: <br>domanda depositata | A | A |  |  |  |  | A | A | A | A | A | A |
 | Su mandato di rappresentanza di un altro Stato Schengen (sì/no) |  | A |  |  |  |  | A |  | A | A |  | A |
-| Nome e indirizzo dell’autorità | A | A |  |  |  |  | A | A1 | A | A | A1 | A |
-| Cognomi e cognomi alla nascita (o precedenti) |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Nomi |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Data di nascita |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Luogo di nascita |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Nazionalità attuale | A | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Nazionalità alla nascita |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Paese di nascita |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Sesso |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
-| Tipo di documento di viaggio | A | A |  | A | A | A | A | A | A | A | A | A |
+| Nome e indirizzo dell’autorità | A | A |  |  |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
+| Cognomi e cognomi alla nascita (o precedenti)<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Nomi<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Data di nascita<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Luogo di nascita<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Nazionalità attuale<sup>0</sup> | A | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Nazionalità alla nascita<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Paese di nascita<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Sesso<sup>0</sup> |  | A | A* | A* | A* | A* | A | A | A | A | A | A |
+| Tipo di documento di viaggio e durata di validità<sup>0</sup> | A | A |  | A | A | A | A | A | A | A | A | A |
 | Autorità rilasciante il visto |  | A |  | A | A | A | A | A | A | A | A | A |
-| Numero del documento |  | A |  | A | A | A | A | A | A | A | A | A |
+| Numero del documento e codice a tre lettere del paese di rilascio<sup>0</sup> |  | A |  | A | A | A | A | A | A | A | A | A |
 | Date di rilascio e di scadenza |  | A |  | A | A | A | A | A | A | A | A | A |
 | Luogo e data della domanda | A | A |  |  |  |  | A | A | A | A | A | A |
 | Persona ospitante e/o garante (cognomi, nomi, indirizzo); se società o organizzazione: <br>ragione sociale e indirizzo della società o dell’organizzazione, cognomi e nomi dell’interlocutore in seno alla stessa |  | A |  |  |  |  | A | A | A | A | A | A |
@@ -744,8 +746,8 @@ Unità organizzative:
 | Indirizzo di domicilio del richiedente |  | A |  |  |  |  | A | A | A | A | A | A |
 | Occupazione attuale e datore di lavoro; per gli studenti: <br>nome dell’istituto scolastico |  | A |  |  |  |  | A | A | A | A | A | A |
 | Per i minori: cognomi e nomi dei detentori dell’autorità parentale o del tutore legale |  | A |  |  |  |  | A | A | A | A | A | A |
-| Fotografia del richiedente |  | A | A | A | A | A | A | A | A | A | A | A |
-| Impronte digitali del richiedente |  | A |  |  |  |  | A |  | A | A |  | A |
+| Fotografia del richiedente<sup>0</sup> |  | A | A | A | A | A | A | A | A | A | A | A |
+| Impronte digitali del richiedente<sup>0</sup> |  | A |  |  |  |  | A |  | A | A |  | A |
 | Menzione «privo d’oggetto» in quanto le impronte non possono essere prodotte | A | A |  |  |  |  | A |  | A | A |  |  |
 | Menzione «privo d’oggetto» in quanto le impronte non sono obbligatorie | A | A |  |  |  |  | A |  | A | A |  |  |
 | Registrazione impronte digitali (sì/no) |  |  |  |  |  |  |  | A |  |  | A |  |
