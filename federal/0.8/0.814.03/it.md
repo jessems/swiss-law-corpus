@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convenzione di Stoccolma del 22 maggio 2001 sugli inquinanti organici persistenti (Convenzione POP) (con allegati)"
 lang: "it"
-version: "2025-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20250506/it/xml/fedlex-data-admin-ch-eli-cc-2004-347-20250506-it-xml.xml"
+version: "2026-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20261216/it/xml/fedlex-data-admin-ch-eli-cc-2004-347-20261216-it-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Convenzione di Stoccolma<br>sugli inquinanti organici persistenti
 
 Conclusa a Stoccolma il 22 maggio 2001<br>Approvata dall’Assemblea federale il 2 giugno 2003[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003<br>Entrata in vigore per la Svizzera il 17 maggio 2004
 
-(Stato 6 maggio 2025)
+(Stato 16 dicembre 2026)
 
 Le Parti alla presente Convenzione,
 
@@ -567,11 +567,13 @@ Allegato A
 |  | Uso | Nessuno |
 | Clordano* N. CAS: 57-74-9 | Produzione | *Come ammessa per le Parti iscritte nel registro* |
 |  | Uso | *Ectoparassiticida locale* *Insetticida* *Insetticida contro le termiti* *Insetticida contro le termiti in edifici e dighe* *Insetticida contro le termiti su strade* *Additivo in adesivi per compensati* |
-| Clordecone* N. CAS: 143-50-0 | Produzione | Nessuna |
-|  | Uso | Nessuno |
 
 | Sostanza chimica | Attività | Deroga specifica |
 |---|---|---|
+| Clordecone* N. CAS: 143-50-0 | Produzione | Nessuna |
+|  | Uso | Nessuno |
+| Clorpirifos* N. CAS: 2921-88-2 | Produzione | Come ammessa per le Parti iscritte nel registro |
+|  | Uso | Combinazioni coltura/parassita iscritte conformemente alle disposizioni della parte XV del presente allegato Lotta contro le formiche tagliatrici di foglie appartenenti alle specie *Atta spp.* e *Acromyrmex spp.*, esclusivamente a fini agricoli Lotta contro gli acridi, esclusivamente a fini agricoli Lotta contro le zecche del bestiame Conservazione del legno nelle fondamenta degli edifici dagli insetti foratori e dalle termiti |
 | Decabromodifeniletere (BDE-209) del decabromodifeniletere commerciale (n. CAS: 1163-19-5) | Produzione | Come ammessa per le Parti iscritte nel registro |
 |  | Uso | Conformemente alla parte IX del presente allegato: Parti destinate ai veicoli specificati nel paragrafo 2 della parte IX del presente allegato; Tipi di aeromobili la cui domanda di omologazione è stata presentata prima di dicembre 2018 e ottenuta prima di dicembre 2022 e pezzi di ricambio destinati a questi aeromobili; Prodotti tessili che richiedono caratteristiche ignifughe, esclusi gli indumenti e i giocattoli; Additivi per alloggiamenti in plastica e parti destinate a elettrodomestici riscaldanti, ferri da stiro, ventilatori, riscaldatori a immersione contenenti parti elettriche o a contatto diretto con queste parti oppure che devono rispettare norme relative ai materiali ignifughi, con tenori inferiori al 10 per cento in massa della parte; Schiuma di poliuretano per l’isolamento degli edifici. |
 | Dechlorane Plus N. CAS 13560-89-9 Il «Dechlorane Plus» comprende i suoi isomeri *sin-* (n. CAS 135821‑03‑3) e *anti-* (n. CAS 135821‑74‑8). | Produzione | Nessuna |
@@ -598,6 +600,10 @@ Allegato A
 |  | Uso | Nessuno |
 | Lindano* N. CAS: 58-89-9 | Produzione | Nessuna |
 |  | Uso | Prodotto farmaceutico per il trattamento di seconda linea dei pidocchi e della scabbia nelle persone |
+| Acidi perfluorocarbossilici a catena lunga, i loro sali e i composti a essi correlati Ai fini della Convenzione, per «acidi perfluorocarbossilici a catena lunga, i loro sali e i composti a essi correlati» si intendono:i) per quanto concerne gli acidi perfluorocarbossilici a catena lunga e i loro sali, sostanze con formula molecolare CnF2n+1COOH (con 8 ≤ n ≤ 20);ii) per quanto concerne i composti a essi correlati, tutti i precursori che possono trasformarsi in acido perfluorocarbossilico a catena lunga e che comportano un gruppo alchilico perfluorato con formula CnF2n+1 (con 8 ≤ n ≤ 20) legato direttamente a un’entità chimica diversa da un atomo di fluoro, di cloro o di bromo. I composti seguenti non sono inclusi negli acidi perfluorocarbossilici a catena lunga, i loro sali e i composti a essi correlati: l’acido perfluoroottanoico (PFOA), i suoi sali e i composti a esso correlati elencati nell’allegato A della Convenzione. | Produzione | Come ammessa per le Parti iscritte nel registro conformemente alle disposizioni della parte XIV del presente allegato |
+|  | Uso | Conformemente alla parte XIV del presente allegato: semiconduttori concepiti per i pezzi di ricambio adattabili non contemplati dalle lettere a e b del paragrafo 2 della parte XIV del presente allegato semiconduttori concepiti per i pezzi di ricambio adattabili di navi con motore a combustione, conformemente alle disposizioni del paragrafo 2 della parte XIV del presente allegato pezzi di ricambio per veicoli a motore non più prodotti in serie, conformemente alle disposizioni del paragrafo 2 della parte XIV del presente allegato |
+| Paraffine clorurate a catena media (MCCP) Ai fini della presente Convenzione, per «paraffine clorurate a catena media (MCCP)» si intendono le sostanze o miscele che corrispondono alla definizione di cui al paragrafo i) seguente, al paragrafo ii) o a entrambe le definizioni:i) sostanze o miscele contenenti cloroalcani lineari a catena carbonata di lunghezza C<sub>14–17</sub> e grado di clorazione ≥ 45 per cento in peso;ii) sostanze o miscele contenenti cloroalcani lineari di lunghezza C<sub>14–17</sub>, la cui formula molecolare è inclusa nell’elenco seguente: C<sub>14</sub>H<sub>(30−y)</sub>Cl<sub>y</sub> con y ≥ 5; C<sub>15</sub>H<sub>(32−y)</sub>Cl<sub>y</sub> con y ≥ 5; C<sub>16</sub>H<sub>(34−y)</sub>Cl<sub>y</sub> con y ≥ 6; C<sub>17</sub>H<sub>(36−y)</sub>Cl<sub>y</sub> con y ≥ 6. | Produzione | Come ammessa per le Parti iscritte nel registro conformemente alle disposizioni della parte XIII del presente allegato |
+|  | Uso | Conformemente alla parte XIII del presente allegato: policloruro di vinile (PVC) flessibile impiegato nelle applicazioni seguenti:– settore edile, inclusa la manutenzione degli edifici e di altre costruzioni, per usi diversi dal rivestimento del suolo in ambienti interni non destinati a fini commerciali– fili e cavi impiegati nel settore edile– fili e cavi impiegati in dispositivi medici e di diagnostica in vitro– pellicole calandrate per applicazioni di imballaggio, tranne imballaggio alimentare nastri trasportatori in tessuto resistente destinati alle miniere sotterranee di carbone schiuma elastomerica flessibile per l’isolamento termico adesivi e prodotti d’impermeabilizzazione impiegati nelle applicazioni seguenti:– mastice polisolfurico e schiuma di poliuretano monocomponente impiegati per garantire l’impermeabilizzazione di porte e finestre– rivestimenti impermeabili e anticorrosione– prodotti impiegati in applicazioni aerospaziali e militari (p. es. adesivi poliuretanici e mastici a prova di manomissione) nastri adesivi per l’incollaggio di parti non strutturali nei settori aerospaziale e militare costituente di liquori grassi per la concia del cuoio, tranne nei prodotti per bambini dispositivi pirotecnici d’intervento d’emergenza vernici e rivestimenti per munizioni e marcatura di munizioni fluidi di lavorazione dei metalli, conformemente alle disposizioni dei paragrafi 5 e 6 della parte XIII del presente allegato polimeri e gomme, incluso il PVC, le gomme etilene-propilene-monomero di diene (EPDM), il cloroprene (CR), le gomme nitriliche (NBR) e il polietilene clorurato (CPE), impiegati nei pezzi di ricambio, conformemente alle disposizioni del paragrafo 7 della parte XIII del presente allegato dispositivi pirotecnici per scopi di difesa e per la fabbricazione di munizioni che producono effetti specifici (p. es. rumore, fumo, luce), conformemente alle disposizioni dei paragrafi 8 e 12 della parte XIII del presente allegato rivestimenti e vernici intumescenti che proteggono gli equipaggiamenti spaziali e militari e il loro imballaggio contro le temperature estreme, conformemente alle disposizioni dei paragrafi 9 e 12 della parte XIII del presente allegato rivestimenti e vernici per la riparazione e i pezzi di ricambio degli equipaggiamenti spaziali e militari, conformemente alle disposizioni dei paragrafi 10 e 11 della parte XIII del presente allegato |
 | Metossicloro* Sono detti «metossicloro» tutti gli isomeri possibili del dimetossidifeniltricloroetano e tutte le loro combinazioni. Ad esempio: n. CAS 72-43-5 n. CAS 30667-99-3 n. CAS 76733-77-2 n. CAS 255065-25-9 n. CAS 255065-26-0 n. CAS 59424-81-6 n. CAS 1348358-72-4 | Produzione | Nessuna |
 |  | Uso | Nessuno |
 | Mirex* N. CAS: 2385-85-5 | Produzione | *Come ammessa per le Parti iscritte nel registro* |
@@ -612,7 +618,7 @@ Allegato A
 |  | Uso | Nessuna |
 | Acido perfluoroottanoico (PFOA), i suoi sali e i composti a esso correlati Per «acido perfluoroottanoico (PFOA), i suoi sali e i composti a esso correlati» si intende: i) l’acido perfluoroottanoico (PFOA; n. CAS 335-67-1), compresi i suoi isomeri ramificati;ii) i suoi sali;iii) i composti a esso correlati che siano, ai fini della presente Convenzione, sostanze che degradano in PFOA, compresa qualsiasi sostanza (a inclusione di sali e polimeri) avente, come uno degli elementi strutturali, un gruppo perfluoroeptil lineare o ramificato con la frazione (C<sub>7</sub>F<sub>15</sub>)C direttamente correlato a un altro atomo di carbonio; I composti seguenti non sono inclusi tra i composti correlati al PFOA:i) composti con la formula C<sub>8</sub>F<sub>17</sub>-X, dove X= F, Cl, Br;ii) fluoropolimeri con la formula CF<sub>3</sub>[CF<sub>2</sub>]n-R’, dove R’ designa un gruppo qualsiasi, con n>16;iii) acidi perfluorocarbossilici e acidi fosfonici (compresi i loro sali, esteri, alogenuri e anidridi) con almeno otto atomi di perfluorocarburi;iv) acidi perfluoroalcani solfonici (compresi i loro sali, esteri, alogenuri e anidridi) con almeno nove atomi di perfluorocarburi;v) acido perfluoroottansolfonico (PFOS), i suoi sali e il fluoruro di solfato di perfluorottano sulfonile (PFOSF), che figurano nell’allegato B della Convenzione di Stoccolma. | Produzione | Schiume antincendio: nessuna Altre produzioni: quali quelle autorizzate dalle Parti iscritte nel registro, conformemente alle disposizioni della parte X del presente allegato |
 |  | Uso | Conformemente alle disposizioni della parte X del presente allegato: fotolitografia o processi di incisione rivestimenti fotografici applicati alle pellicole tessuti idrorepellenti e oleorepellenti per la protezione dei lavoratori dai liquidi pericolosi che comportano rischi per la loro salute e la loro sicurezza dispositivi medici invasivi e impiantabili |
-| [tab] |  | Schiume antincendio per l’eliminazione dei vapori dei combustibili liquidi e per gli incendi di combustibili liquidi (incendi di classe B) già installate in sistemi, sia mobili sia fissi, conformemente al paragrafo 2 della parte X del presente allegato. Uso di ioduro di perfluoroottile per la produzione di bromuro di perfluoroottile per la fabbricazione di prodotti farmaceutici conformemente alle disposizioni del paragrafo 3 della parte X del presente allegato. Produzione di politetrafluoroetilene (PTFE) e di fluoruro di polivinilidene (PVDF) per la fabbricazione di:– membrane per la filtrazione del gas, membrane per la filtrazione dell’acqua e membrane per tessuti medicali ad alte prestazioni e resistenti alla corrosione– scambiatori di calore per il recupero di calore residuo industriale– sigillanti industriali in grado di impedire la dispersione di composti organici volatili e particolato PM2,5 Produzione di polifluoroetilene-propilene per la fabbricazione di fili e cavi elettrici ad alta tensione per la trasmissione di corrente Produzione di fluoroelastomeri per la fabbricazione di guarnizioni O-ring, di cinghie di trasmissione trapezoidali e di accessori in plastica per gli interni dei veicoli automobili |
+|  |  | Schiume antincendio per l’eliminazione dei vapori dei combustibili liquidi e per gli incendi di combustibili liquidi (incendi di classe B) già installate in sistemi, sia mobili sia fissi, conformemente al paragrafo 2 della parte X del presente allegato. Uso di ioduro di perfluoroottile per la produzione di bromuro di perfluoroottile per la fabbricazione di prodotti farmaceutici conformemente alle disposizioni del paragrafo 3 della parte X del presente allegato. Produzione di politetrafluoroetilene (PTFE) e di fluoruro di polivinilidene (PVDF) per la fabbricazione di:– membrane per la filtrazione del gas, membrane per la filtrazione dell’acqua e membrane per tessuti medicali ad alte prestazioni e resistenti alla corrosione– scambiatori di calore per il recupero di calore residuo industriale– sigillanti industriali in grado di impedire la dispersione di composti organici volatili e particolato PM2,5 Produzione di polifluoroetilene-propilene per la fabbricazione di fili e cavi elettrici ad alta tensione per la trasmissione di corrente Produzione di fluoroelastomeri per la fabbricazione di guarnizioni O-ring, di cinghie di trasmissione trapezoidali e di accessori in plastica per gli interni dei veicoli automobili |
 | Bifenili policlorurati (PCB)* | Produzione | Nessuna |
 |  | Uso | Articoli in uso conformemente alle disposizioni della parte II del presente allegato |
 | Policloronaftaleni, segnatamente i dicloronaftaleni, i tricloronaftaleni, i pentacloronaftaleni, gli esacloronaftaleni, gli eptacloronaftaleni, l’ottacloronaftalene | Produzione | Intermediari nella produzione dei polifluoronaftaleni, segnatamente l’ottafluoronaftalene |
@@ -622,7 +628,7 @@ Allegato A
 | Toxafene* N. CAS: 8001-35-2 | Produzione | Nessuna |
 |  | Uso | Nessuno |
 | UV-328 N. CAS 25973-55-1 | Produzione | Come ammessa per le Parti iscritte nel registro conformemente alle disposizioni della parte XII del presente allegato |
-|  | Uso | Conformemente alla parte XII del presente allegato: Parti di veicoli a motore (automobili, motociclette, macchine agricole ed edili, autocarri industriali e qualsiasi altro veicolo terrestre) quali paraurti, griglie di radiatori, spoiler, rivestimenti interni, moduli del tetto, hard/soft top, portellone del vano bagagli e tergicristallo posteriore Rivestimenti industriali per automobili, macchinari del genio civile e veicoli per il trasporto ferroviario come pure rivestimenti ultraresistenti per strutture di grandi dimensioni in acciaio Separatori meccanici per provette per il prelievo di sangue Pellicole in triacetato di cellulosa per polarizzatori Carte fotografiche Pezzi di ricambio per la riparazione di articoli nelle applicazioni conformi alle disposizioni dei paragrafi 2 e 3 della parte XII del presente allegato |
+|  | Uso | Conformemente alla parte XII del presente allegato: Parti di veicoli a motore (automobili, motociclette, macchine agricole ed edili, autocarri industriali e qualsiasi altro veicolo terrestre) quali paraurti, griglie di radiatori, spoiler, rivestimenti interni, moduli del tetto, hard/soft top, portellone del vano bagagli e tergicristallo posteriore Rivestimenti industriali per automobili, macchinari del genio civile e veicoli per il trasporto ferroviario come pure rivestimenti ultraresistenti per strutture di grandi dimensioni in acciaio Separatori meccanici per provette per il prelievo di sangue Pellicole in triacetato di cellulosa per polarizzatori Carte fotografiche Pezzi di ricambio per la riparazione di articoli nelle applicazioni conformi alle disposizioni dei paragrafi 2 e 3 della parte XII del presente allegato Nastri d’impermeabilizzazione per materassi d’isolamento e piattaforme di aeronavi; adesivi poliuretanici e poliammidici nonché rivestimenti poliuretanici per assemblaggi strutturali, meccanici, interni ed elettrici e per sistemi d’emergenza, di propulsione, di controllo ambientale e di controllo di volo nelle aeronavi |
 
 **Note:**
 
@@ -786,8 +792,94 @@ Ciascuna parte che ha fatto registrare una deroga conformemente all’articolo 4
 <sup>3</sup> Deroghe specifiche limitate alle applicazioni in ambito medico menzionate di seguito possono essere accordate relativamente all’uso di UV‑328 per pezzi di ricambio destinati ad articoli la cui fabbricazione implicava l’uso di questa sostanza, fino al termine della durata di vita di tali articoli, con riserva di un riesame da parte della Conferenza delle Parti entro il 2041:
 
 - a. schermi a cristalli liquidi di dispositivi medici e di diagnostica in vitro (apparecchi per la diagnostica a ultrasuoni, endoscopi flessibili, analizzatori immunologici, analizzatori di chimica clinica, analizzatori di coagulazione del sangue ecc.);
+- b. schermi a cristalli liquidi di strumenti di analisi, di misurazione, di controllo, di sorveglianza, di sperimentazione, di produzione e di ispezione (registratori, termometri a infrarossi, oscilloscopi a memoria digitale, apparecchi per radiografia ecc.).
 
-b. schermi a cristalli liquidi di strumenti di analisi, di misurazione, di controllo, di sorveglianza, di sperimentazione, di produzione e di ispezione (registratori, termometri a infrarossi, oscilloscopi a memoria digitale, apparecchi per radiografia ecc.).
+<sup>4</sup> La deroga specifica per i «nastri d’impermeabilizzazione per materassi d’isolamento e piattaforme di aeronavi; adesivi poliuretanici e poliammidici nonché rivestimenti poliuretanici per assemblaggi strutturali, meccanici, interni ed elettrici e per sistemi d’emergenza, di propulsione, di controllo ambientale e di controllo di volo nelle aeronavi» si applica solo all’uso e, in ogni caso, scadrà al più tardi entro fine 2030.
+
+## Parte XIII Paraffine clorurate a catena media
+
+<sup>1</sup> La produzione e l’uso di paraffine clorurate a catena media sono eliminati, salvo per le Parti che hanno notificato al Segretariato la loro intenzione di produrle o di usarle, conformemente all’articolo 4.
+
+<sup>2</sup> La nota i) dell’allegato A non si applica se la somma delle concentrazioni di cloroalcani C14<sub>–</sub>17 (C14H(30−y)Cly con y ≥ 5; C15H(32−y)Cly con y ≥ 5; C16H(34−y)Cly con y ≥ 6; C17H(36−y)Cly con y ≥ 6) nelle sostanze e nei preparati considerati è superiore al 3 per cento in peso, con riserva di un riesame da parte della Conferenza delle Parti in occasione della sua 14<sup>a</sup> riunione ordinaria e, in seguito, in occasione di una riunione ordinaria su due, con l’obiettivo di ridurre il limite nel corso del tempo.
+
+<sup>3</sup> Ogni Parte è invitata a esigere che i fabbricanti di paraffine clorurate presenti nella propria giurisdizione divulghino, anche agli altri operatori della catena di approvvigionamento, informazioni sulle concentrazioni totali di cloroalcani lineari C<sub>14–17</sub> indicati di seguito nelle paraffine clorurate:
+
+- a. <sup>ΣC</sup>14<sup>H</sup>(30−y)<sup>Cl</sup>y<sup>con y ≥ 5;</sup>
+- b. ΣC15H(32−y)Cly con y ≥ 5;
+- c. ΣC16H(34−y)Cly con y ≥ 6;
+- d. ΣC17H(36−y)Cly con y ≥ 6.
+
+Se non è possibile, i suddetti fabbricanti possono fornire, anche agli altri operatori della catena di approvvigionamento, informazioni sulle concentrazioni di alcani lineari C<sub>14</sub><sub>–</sub><sub>17</sub> presenti nelle materie prime impiegate per produrre le paraffine clorurate corrispondenti.
+
+<sup>4</sup> Per le miscele contenenti più di un preparato di paraffine clorurate o preparati di paraffine clorurate e di altre sostanze, le Parti sono invitate a esigere che le informazioni relative alle concentrazioni menzionate al paragrafo 3 di cui sopra siano fornite per tutti i preparati di paraffine clorurate presenti nella miscela.
+
+<sup>5</sup> Per quanto concerne i fluidi di lavorazione dei metalli, le deroghe specifiche per la produzione e l’uso di paraffine clorurate a catena media, che possono essere disponibili fino al 2036, si limitano alle applicazioni come additivi di protezione contro le temperature e le pressioni estreme nei fluidi impiegati all’interno di impianti professionali o industriali dotati di un sistema di raccolta per processi ad «alto rendimento» (imbutitura profonda, brocciatura e taglio di precisione, imbutitura-trafilatura, lavorazione di precisione dei metalli (taglio/punzonatura/foratura), maschiatura, trafilatura a freddo, laminazione a freddo (frantumazione), stampaggio, forgiatura e rettifica ecc.) di produzione o riparazione di pezzi in metallo o lega metallica (in particolare acciaio, titanio, nichel, alluminio, rame, magnesio e berillio), come quelli realizzati nei seguenti ambiti e settori:
+
+- a. aerospaziale;
+- b. militare;
+- c. veicoli a motore terrestri di ogni genere, quali automobili, motociclette, macchine agricole ed edili, carrelli elevatori;
+- d. moduli elettrici ed elettronici impiegati in dispositivi medici, dispositivi di diagnostica in vitro e strumenti di misura, di analisi, di fabbricazione, di controllo, di sorveglianza, di sperimentazione e di ispezione;
+- e. macchine e strumenti utilizzati nel settore agricolo, edile, della selvicoltura e del paesaggismo;
+- f. energia e produzione di elettricità;
+- g. estrazione di petrolio e di gas;
+- h. produzione chimica e raffinazione;
+- i. centrali nucleari;
+- j. tecnologie a basse emissioni di carbonio e nel settore delle energie rinnovabili;
+- k. dispositivi medici non elettrici.
+
+<sup>6</sup> Ogni Parte che, conformemente all’articolo 4, ha registrato una deroga specifica per l’uso di paraffine clorurate a catena media in fluidi di lavorazione dei metalli all’interno di impianti professionali o industriali dotati di un sistema di raccolta, adotta le misure necessarie per garantire la protezione dei lavoratori contro i rischi connessi.
+
+<sup>7</sup> Deroghe alla produzione e all’uso di paraffine clorurate a catena media in polimeri e gomme, fra le quali PVC, EPDM, CR, NBR e CPE, utilizzate in pezzi di ricambio e per la riparazione di articoli la cui fabbricazione implicava l’uso di tali sostanze, possono essere accordate, con una validità fino al termine della durata di vita di tali articoli oppure fino al 2041, a seconda di quale interviene prima, per le applicazioni seguenti:
+
+- a. parti di veicoli a motore terrestri e di macchine impiegate nel settore agricolo, edile, della selvicoltura e del paesaggismo (compresi gli elementi del gruppo motopropulsore e situati sotto il cofano quali cavi, fasci di cavi ecc.); tubi, tappi, condotti e filtri; elementi del sistema di alimentazione di carburante quali tubi, serbatoi, tappi, e del sottoscocca; elementi della sospensione e degli interni quali rivestimenti, materiali insonorizzanti e cinture di sicurezza; elementi esterni quali tamponi di protezione in schiuma, prodotti impermeabilizzanti, guarnizioni, elementi di fissaggio e finestre; dispositivi pirotecnici ed elementi collegati quali cavi di attivazione del gonfiamento degli airbag, rivestimenti dei sedili (se del caso) e airbag;
+- b. moduli elettrici ed elettronici impiegati in dispositivi medici, dispositivi di diagnostica in vitro e strumenti di misura, di analisi, di fabbricazione, di controllo, di sorveglianza, di sperimentazione e di ispezione;
+- c. materiale aerospaziale e militare.
+
+<sup>8</sup> Deroghe specifiche applicabili alla produzione e all’uso di paraffine clorurate a catena media per dispositivi pirotecnici per scopi di difesa e per la fabbricazione di munizioni che producono effetti specifici (p. es. rumore, fumo, luce) possono essere accordate fino al 2041.
+
+<sup>9</sup> Deroghe specifiche applicabili alla produzione e all’uso di paraffine clorurate a catena media per i rivestimenti e le vernici intumescenti che proteggono equipaggiamenti spaziali e militari e il loro imballaggio contro le temperature estreme possono essere accordate fino al 2041.
+
+<sup>10</sup> Deroghe specifiche applicabili alla produzione e all’uso di paraffine clorurate a catena media per i rivestimenti e le vernici impiegate per la riparazione e in pezzi di ricambio di equipaggiamenti spaziali e militari la cui fabbricazione implicava l’uso di tali sostanze, possono essere accordate con una validità fino al termine della durata di vita di tali equipaggiamenti o fino al 2041, a seconda di quale interviene prima, ai fini della loro riparazione e manutenzione con riserva di un riesame da parte della Conferenza delle Parti entro il 2041.
+
+<sup>11</sup> Ogni Parte che, conformemente all’articolo 4, ha registrato una deroga specifica per l’uso di paraffine clorurate a catena media nei rivestimenti e nelle vernici impiegati per la riparazione, e in pezzi di ricambio di equipaggiamenti spaziali e militari, adotta le misure necessarie per garantire la protezione dei lavoratori contro i rischi connessi.
+
+<sup>12</sup> Per quanto riguarda le deroghe specifiche alla produzione e all’uso di paraffine clorurate a catena media per le applicazioni di cui ai paragrafi 8 e 9, la Conferenza delle Parti determinerà, in occasione della sua 15<sup>a</sup> riunione ordinaria e, in seguito, in occasione di una riunione ordinaria su due, se è necessario mantenerle.
+
+## Parte XIV Acidi perfluorocarbossilici a catena lunga, i loro sali e i composti a essi correlati
+
+<sup>1</sup> La produzione e l’uso di acidi perfluorocarbossilici a catena lunga, dei loro sali e dei composti a essi correlati sono eliminati, salvo per le Parti che hanno notificato al Segretariato la loro intenzione di produrli o di usarli, conformemente all’articolo 4.
+
+<sup>2</sup> Deroghe specifiche per la produzione e l’uso di acidi perfluorocarbossilici a catena lunga, dei loro sali e dei composti a essi correlati, limitate alle applicazioni elencate di seguito, possono essere accordate fino al termine della durata di vita degli articoli riparati oppure fino al 2041, a seconda di quale interviene prima:
+
+- a. semiconduttori destinati a pezzi di ricambio adattabili di navi con motore a combustione;
+- b. pezzi di ricambio per veicoli a motore non più prodotti in serie, intendendo per «veicoli a motore» tutti i veicoli a motore terrestri quali automobili, motociclette, veicoli agricoli, macchine da cantiere e carrelli elevatori. Le applicazioni comprendono semiconduttori, rivestimenti, cavi, parti elettroniche, motori e componenti sotto il cofano, moduli, componenti di sistemi idraulici e gruppi relè.
+
+## Parte XV Clorpirifos
+
+<sup>1</sup> La produzione e l’uso di clorpirifos sono eliminati, salvo per le Parti che hanno notificato al Segretariato la loro intenzione di produrlo e/o di usarlo, conformemente all’articolo 4.
+
+<sup>2</sup> Deroghe specifiche per il clorpirifos possono essere concesse a fini agricoli solo per le combinazioni coltura/parassita seguenti:
+
+| Coltura | Parassita |
+|---|---|
+| Orzo | Termiti |
+| Cavoli | Tignola dei cavoli (*Plutella xylostella*) |
+| Cacao | Pidocchi del cacao (*Helopeltis spp.*), perforatore delle cabosse (*Conopomorpha cramerella*) |
+| Ceci | Vermi grigi |
+| Agrumi | Cocciniglie |
+| Cotone, semi di cotone | Afidi, larve carpofaghe, vermi grigi, acari, piralide della soia (*Syllepte derogata*), larve di aleurodi, aleurodi adulti |
+| Melanzane | Tarlo dei frutti e dei germogli (*Leucinodes orbonalis*) |
+| Mais | Larve di falene (*Spodoptera cosmioides* e *Spodoptera frugiperda*), tarlo minore del fusto del mais (*Elasmopalpus lignosellus*), verme grigio variegato (*Peridroma saucia*), elotide del mais (*Helicoverpa armigera*), vermi bianchi della canna da zucchero (*Lepidiota stigma*), mosche delle piantine (*Atherigona spp.*), piralide del mais (*Ostrinia furnacalis*), cimice verde (*Nezara viridula*) |
+| Cipolle | Vermi della radice |
+| Arachidi | Vermi bianchi |
+| Ananas | Cotonello dell’ananas (*Dysmicoccus brevipes*), punteruolo dell’ananas (*Metamasius dimidiatipennis*), sinfili dei giardini (*Scutigerella immaculata*) |
+| Colza | Altica delle crucifere, tentredide della rapa, meligeta delle crucifere, punteruolo galligeno del cavolo |
+| Riso | Cicadella bruna, piralide gialla, tortricide del riso |
+| Sorgo | Larve di falene (*Spodoptera cosmioides* e *Spodoptera frugiperda*), tarlo minore del fusto del mais (*Elasmopalpus lignosellus*) |
+| Fave di soia | Falena striata (*Spodoptera litura*), piralide delle leguminose (*Etiella zinckenella*), mosca del fagiolo (*Ophiomyia phaseoli*), coleottero delle foglie della soia (*Phaedonia inclusa stall*), mosca bianca del tabacco (*Bemisia tabaci*), afide della soia (*Aphis glycines*), mosca bianca a spirale (*Aleurodicus dispersus*), cimice verde (*Nezara viridula*), cimice bruna (*Riptortus linearis*), ragnetto rosso (*Tetranychus cinnabarinus*) |
+| Canna da zucchero | Termiti, coleotteri, larve bianche della canna da zucchero (*Lepidiota stigma*), parassita della sommità della canna da zucchero (*Triporyza vinella*), insetto che perfora il fusto della canna da zucchero (*Proceras sacchariphagus*) |
+| Teff | Termiti |
+| Frumento | Termiti, cimici, maggiolini del grano, criocere, afidi, tripidi |
 
 Allegato B
 

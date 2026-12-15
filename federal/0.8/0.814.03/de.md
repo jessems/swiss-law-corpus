@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)"
 lang: "de"
-version: "2025-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20250506/de/xml/fedlex-data-admin-ch-eli-cc-2004-347-20250506-de-xml.xml"
+version: "2026-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20261216/de/xml/fedlex-data-admin-ch-eli-cc-2004-347-20261216-de-xml.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 30. Juli 2003
 
 In Kraft getreten für die Schweiz am 17. Mai 2004
 
-(Stand am 6. Mai 2025)
+(Stand am 16. Dezember 2026)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -574,9 +574,8 @@ Anlage A
 |  | Verwendung | *lokales Ektoparasitizid* *Insektizid* *Termitenvernichtungsmittel* *Termitenvernichtungsmittel in Gebäuden und Dämmen* *Termitenvernichtungsmittel in Strassen* *Additiv in Furnierleim* |
 | Chlordecon* CAS-Nr.: 143-50-0 | Produktion | keine |
 |  | Verwendung | keine |
-
-| Chemikalie | Tätigkeit | Spezifische Ausnahmeregelung |
-|---|---|---|
+| Chlorpyrifos* CAS-Nr.: 2921-88-2 | Produktion | zugelassen für die in das Register aufgenommenen Vertragsparteien |
+|  | Verwendung | Kombinationen von Kulturen und Schädlingen nach Massgabe von Teil XV dieser Anlage Bekämpfung von Blattschneiderameisen (*Atta spp.* und *Acromyrmex spp.*), ausschliesslich zur Verwendung in der Landwirtschaft Bekämpfung von Heuschrecken, ausschliesslich zur Verwendung in der Landwirtschaft Bekämpfung von Zecken bei Rindern<br>Schutz von Holzbauteilen in Gebäudefundamenten vor holzbohrenden Insekten und Termiten |
 | Decabromdiphenylether (BDE-209) enthalten in kommerziellem Decabromdiphenylether (CAS-Nr.: 1163-19-5) | Produktion | zugelassen für die in das Register aufgenommenen Vertragsparteien |
 |  | Verwendung | nach Teil IX dieser Anlage: Teile für Fahrzeuge nach Absatz 2 von Teil IX dieser Anlage; Luftfahrzeuge, für die eine Typengenehmigung vor Dezember 2018 beantragt und vor Dezember 2022 erteilt wurde, sowie Ersatzteile für diese Luftfahrzeuge; Textilien, die flammhemmende Eigenschaften aufweisen müssen, mit Ausnahme von Kleidern und Spielzeugen; Additive für Plastikgehäuse und Teile für elektrische Haushaltheizgeräte, Bügeleisen, Ventilatoren, Tauchsieder, welche elektrische Teile enthalten oder direkt mit elektrischen Teilen in Berührung kommen oder Normen in Bezug auf Flammhemmung erfüllen müssen, mit einem Gehalt von weniger als 10 Massenprozent des Teils; Polyurethanschaum zur Isolierung von Gebäuden. |
 | Dechloran Plus CAS-Nr.: 13560-89-9 «Dechloran Plus» umfasst seine *Syn-* (CAS‑Nr. 135821‑03‑3) und *Anti-*Isomere (CAS‑Nr. 135821‑74‑8). | Produktion | keine |
@@ -603,6 +602,10 @@ Anlage A
 |  | Verwendung | keine |
 | Lindan* CAS Nr: 58-89-9 | Produktion | keine |
 |  | Verwendung | Humanarzneimittel zur Kopflaus- und Krätzebehandlung als Zweitlinientherapie |
+| Langkettige Perfluorcarbonsäuren, ihre Salze und verwandte Verbindungen Für die Zwecke dieses Übereinkommens bedeutet «langkettige Perfluorcarbonsäuren, ihre Salze und verwandte Verbindungen»:i) in Bezug auf langkettige Perfluorcarbonsäuren und ihre Salze Stoffe mit der Summenformel C<sub>n</sub>F<sub>2n+1</sub>COOH (wobei 8 ≤ n ≤ 20);ii) in Bezug auf verwandte Verbindungen sämtliche Vorläuferverbindungen, die in langkettige Perfluorcarbonsäuren umgewandelt werden können und eine Perfluoralkyl-Gruppe mit der Formel C<sub>n</sub>F<sub>2n+1</sub> (mit 8 ≤ n ≤ 20) aufweisen, in direkter Verbindung mit einem weiteren Kohlenstoffatom als Strukturelement, die unmittelbar an eine Struktureinheit gebunden ist, bei der es sich weder um ein Fluor- noch um ein Chlor- oder Bromatom handelt. Die folgenden Verbindungen gelten nicht als langkettige Perfluorcarbonsäuren, ihre Salze und verwandte Verbindungen: Perfluoroctansäure (PFOA), ihre Salze und PFOA-verwandte Verbindungen, die in Anlage A dieses Übereinkommens aufgenommen sind. | Produktion | zugelassen für die in das Register aufgenommenen Vertragsparteien nach Massgabe von Teil XIV dieser Anlage |
+|  | Verwendung | Gemäss den Bestimmungen nach Teil XIV dieser Anlage: Halbleiter für anpassbare Ersatzteile, die nicht unter Absatz 2 Buchstaben a und b von Teil XIV dieser Anlage fallen Halbleiter, die für Ersatzteile für Schiffe mit Verbrennungsmotoren bestimmt sind, gemäss den Bestimmungen von Absatz 2 von Teil XIV dieser Anlage Ersatzteile für nicht mehr serienmässig hergestellte Motorfahrzeuge, gemäss den Bestimmungen von Absatz 2 von Teil XIV dieser Anlage |
+| Mittelkettige Chlorparaffine (MCCP) Für die Zwecke dieses Übereinkommens gelten Stoffe oder Zubereitungen als «mittelkettige Chlorparaffine», wenn sie einer oder beiden Definitionen nach i) und ii) entsprechen:(i) Stoffe oder Zubereitungen, die lineare Chloralkane mit 14 bis 17 Kohlenstoffatomen und einem Chlorierungsgrad von mindestens 45 Massenprozent enthalten;ii) Stoffe oder Zubereitungen, die lineare C<sub>14–</sub>C<sub>17</sub>-Chloralkane mit folgenden Summenformeln enthalten: C<sub>14</sub>H<sub>(30−y)</sub>Cl<sub>y</sub> mit y ≥ 5; C<sub>15</sub>H<sub>(32−y)</sub>Cl<sub>y</sub> mit y ≥ 5; C<sub>16</sub>H<sub>(34−y)</sub>Cl<sub>y</sub> mit y ≥ 6; C<sub>17</sub>H<sub>(36−y)</sub>Cl<sub>y</sub> mit y ≥ 6. | Produktion | zugelassen für die in das Register aufgenommenen Vertragsparteien nach Massgabe von Teil XIII dieser Anlage |
+|  | Verwendung | Gemäss den Bestimmungen nach Teil XIII dieser Anlage: Weich-PVC (Polyvinylchlorid) in folgenden Anwendungen:– Baugewerbe, einschliesslich des Unterhalts von Gebäuden und anderen Bauwerken, mit Ausnahme der Verwendung für Bodenbeläge in nicht gewerblich genutzten Innenräumen– Drähte und Kabel für das Baugewerbe– Drähte und Kabel in medizinischen Geräten und In-vitro-Diagnosegeräten– kalandrierte Folien zur Verwendung als Verpackung, mit Ausnahme von Lebensmittelverpackungen Massivgewebe-Fördergurte für den Einsatz im untertägigen Kohlebergbau Flexibler Elastomerschaum zur Wärmedämmung Klebstoffe und Dichtungsmassen für folgende Anwendungen:– Polysulfid-Dichtungsmassen und Einkomponenten-Polyurethanschäume für die Abdichtung von Türen und Fenstern– Wasserabweisende- und Korrosionsschutzbeschichtungen– Gegenstände für Anwendungen in der Luftfahrt sowie der Verteidigungsindustrie (z. B. Polyurethan-Klebstoffe und manipulationssichere Kittmasse) Klebebänder für nicht tragende Verbindungen bei Anwendungen in der Luftfahrt sowie der Verteidigungsindustrie Bestandteil von Fettungsmitteln zur Lederbearbeitung, ausgenommen bei der Herstellung von Produkten für Kinder Pyrotechnika zur Verwendung bei Notfalleinsätzen Farben und Beschichtungen für Munition und Munitionskennzeichnungen Metallbearbeitungsflüssigkeiten, gemäss den Bestimmungen der Absätze 5 und 6 von Teil XIII dieser Anlage Polymere und Kautschuke, einschliesslich PVC, Ethylen-Propylen-Dien-Kautschuke (EPDM), Chloropren (CR), Acrylnitril-Butadien-Kautschuke (NBR) und chloriertes Polyethylen (CPE) in Ersatzteilen, gemäss den Bestimmungen nach Absatz 7 von Teil XIII dieser Anlage Pyrotechnika für Verteidigungszwecke und zur Herstellung von Munition, die Spezialeffekte (z. B. Schall, Rauch, Licht) erzeugt, gemäss den Bestimmungen der Absätze 8 und 12 von Teil XIII dieser Anlage intumeszierende Beschichtungen und Farben für Ausrüstung in der Raumfahrt und der Verteidigungsindustrie sowie deren Verpackung zum Schutz vor extremen Temperaturen, gemäss den Bestimmungen der Absätze 9 und 12 von Teil XIII dieser Anlage Beschichtungen und Farben für die Reparatur und für Ersatzteile von Ausrüstung in der Raumfahrt sowie der Verteidigungsindustrie, gemäss den Bestimmungen der Absätze 10 und 11 von Teil XIII dieser Anlage |
 | Methoxychlor* «Methoxychlor» bezieht sich auf jedes mögliche Isomer von Dimethoxydiphenyltrichlorethan oder einer Kombination daraus. Zum Beispiel: CAS-Nr.: 72-43-5; CAS-Nr.: 30667-99-3; CAS-Nr.: 76733-77-2; CAS-Nr.: 255065-25-9; CAS-Nr.: 255065-26-0; CAS-Nr.: 59424-81-6; CAS-Nr.: 1348358-72-4. | Produktion | keine |
 |  | Verwendung | keine |
 | Mirex* CAS-Nr.: 2385-85-5 | Produktion | *zugelassen für die in das Register aufgenommenen Vertragsparteien* |
@@ -615,8 +618,8 @@ Anlage A
 |  | Verwendung | Pentachlorphenol zur Behandlung von Strommasten und deren Querträger nach Massgabe von Teil VIII dieser Anlage |
 | Perfluorhexansulfonsäure (PFHxS), ihre Salze und PFHxS-verwandte Verbindungen Perfluorhexansulfonsäure (PFHxS), ihre Salze und PFHxS-verwandte Verbindungen umfassen:i) Perfluorhexansulfonsäure (PFHxS; CAS-Nr.:<br>355-46-4), einschliesslich ihrer verzweigten Isomere;ii) ihre Salze;iii) alle Stoffe mit der Struktureinheit C<sub>6</sub>F<sub>13</sub>SO<sub>2</sub>–, die sich potentiell zu PFHxS abbauen; | Produktion | keine |
 | Perfluoroctansäure (PFOA), ihre Salze und PFOA-verwandte Verbindungen Perfluoroctansäure (PFOA), ihre Salze und PFOA-verwandte Verbindungen umfassen:i) Perfluoroctansäure (PFOA; CAS-Nr.:<br>335-67-1), einschliesslich aller ihrer verzweigten Isomere;ii) ihre Salze;iii) PFOA-verwandte Verbindungen, die im Sinne dieses Übereinkommens alle Substanzen umfassen, die sich zu PFOA abbauen, einschliesslich aller Substanzen (einschliesslich der Salze und Polymere) mit einer linearen oder verzweigten Perfluorheptyl-Gruppe mit (C<sub>7</sub>F<sub>15</sub>)C als Struktureinheit; Die folgenden Verbindungen werden nicht den PFOA-verwandten Verbindungen zugerechnet:i) C<sub>8</sub>F<sub>17</sub>-X, wenn X= F, Cl, Br;ii) Fluorpolymere, die unter CF<sub>3</sub>[CF<sub>2</sub>]<sub>n</sub>-R’, wenn R’=jegliche Gruppe, n>16, fallen;iii) Perfluoralkylcarbonsäuren und Perfluoralkylphosphonsäuren (einschliesslich ihrer Salze, Ester, Halogenide und Anhydride) mit ≥8 perfluorinierten Kohlenstoffatomen;iv) Perfluoralkansulfonsäuren (einschliesslich ihrer Salze, Ester, Halogenide und Anhydride) mit ≥ 9 perfluorinierten Kohlenstoffatomen;v) Perfluoroctansulfonsäure (PFOS), ihre Salze und Perfluoroctansulfonylfluoride (PFOSF), gemäss Anlage B des Übereinkommens. | Produktion | Feuerlöschschaum: keine für sonstige Produktion, so wie sie gemäss den Bestimmungen nach Teil X dieser Anlage für in das Register aufgenommene Vertragsparteien zugelassen ist |
-| [tab] | Verwendung | Gemäss den Bestimmungen nach Teil X dieser Anlage: fotolithografische Prozesse oder Ätzverfahren in der Fertigung von Halbleitern fotografische Beschichtungen von Filmen öl- und wasserabweisende Textilien zum Schutz vor gefährlichen und gesundheitsgefährdenden Flüssigkeiten am Arbeitsplatz invasive und implantierbare Medizinprodukte |
-| [tab] |  | Feuerlöschschaum zur Bekämpfung von Dämpfen aus Flüssigbrennstoffen und Bränden von Flüssigbrennstoffen (Brandklasse B), der sich bereits in installierten Systemen – sowohl mobiler als auch stationärer Art – befindet, wie in Teil X Absatz 2 dieser Anlage dargelegt. Die Verwendung von Perfluoroctyliodid für die Produktion von Perfluoroctylbromid für die Herstellung pharmazeutischer Produkte im Einklang mit den Bestimmungen von Teil I Absatz 3 dieser Anlage. Herstellung von Polytetrafluorethylen (PTFE) und Polyvinylidenfluorid (PVDF) für die Produktion von:– hochleistungsfähigen, korrosionsbeständigen Gasfiltermembranen, Wasserfiltermembranen und Membranen für medizinische Textilien– Geräten für industrielle Abwärmetauscher– industriellen Dichtungsmitteln zur Verhinderung des Entweichens flüchtiger organischer Verbindungen und PM<sub>2.5</sub>-Partikeln Herstellung von Polyfluorethylenpropylen (FEP) zur Produktion von Hochspannungsdrähten und -kabeln zur Stromübertragung Herstellung von Fluorelastomeren für die Produktion von O-Ringen, V-Bändern und Plastikteilen für Autoinnenausstattungen |
+|  | Verwendung | Gemäss den Bestimmungen nach Teil X dieser Anlage: fotolithografische Prozesse oder Ätzverfahren in der Fertigung von Halbleitern fotografische Beschichtungen von Filmen öl- und wasserabweisende Textilien zum Schutz vor gefährlichen und gesundheitsgefährdenden Flüssigkeiten am Arbeitsplatz invasive und implantierbare Medizinprodukte |
+|  |  | Feuerlöschschaum zur Bekämpfung von Dämpfen aus Flüssigbrennstoffen und Bränden von Flüssigbrennstoffen (Brandklasse B), der sich bereits in installierten Systemen – sowohl mobiler als auch stationärer Art – befindet, wie in Teil X Absatz 2 dieser Anlage dargelegt. Die Verwendung von Perfluoroctyliodid für die Produktion von Perfluoroctylbromid für die Herstellung pharmazeutischer Produkte im Einklang mit den Bestimmungen von Teil I Absatz 3 dieser Anlage. Herstellung von Polytetrafluorethylen (PTFE) und Polyvinylidenfluorid (PVDF) für die Produktion von:– hochleistungsfähigen, korrosionsbeständigen Gasfiltermembranen, Wasserfiltermembranen und Membranen für medizinische Textilien– Geräten für industrielle Abwärmetauscher– industriellen Dichtungsmitteln zur Verhinderung des Entweichens flüchtiger organischer Verbindungen und PM<sub>2.5</sub>-Partikeln Herstellung von Polyfluorethylenpropylen (FEP) zur Produktion von Hochspannungsdrähten und -kabeln zur Stromübertragung Herstellung von Fluorelastomeren für die Produktion von O-Ringen, V-Bändern und Plastikteilen für Autoinnenausstattungen |
 | Polychlorierte Biphenyle (PCB)* | Produktion | keine |
 |  | Verwendung | nach Teil II dieser Anlage verwendete Produkte und Erzeugnisse |
 | Polychlorierte Naphthaline, namentlich Dichlornaphthaline, Trichlornaphthaline, Tetrachlornaphthaline, Pentachlornaphthaline, Hexachlornaphthaline, Heptachlornaphthaline, Octachlornaphthalin | Produktion | Zwischenprodukt bei der Herstellung von polyfluorierten Naphthalinen, namentlich von Octafluornaphthalin |
@@ -626,7 +629,7 @@ Anlage A
 | Toxaphen* CAS-Nr.: 8001-35-2 | Produktion | keine |
 |  | Verwendung | keine |
 | UV-328 CAS-Nr. 25973-55-1 | Produktion | zugelassen für die in das Register aufgenommenen Vertragsparteien, nach Massgabe von Teil XII dieser Anlage |
-|  | Verwendung | Gemäss den Bestimmungen nach Teil XI dieser Anlage: Teile von Motorfahrzeugen (Autos, Motorräder, Land- und Baumaschinen, Gabelstapler und alle weiteren Landfahrzeuge), wie Stossstangen, Kühlergrill, Spoiler, Innenverkleidung, Dachmodul, Soft-/Hardtop, Kofferraumdeckel und Heckscheibenwischer Industrielle Beschichtungsanwendungen für Motorfahrzeuge, Maschinen und Schienenfahrzeuge sowie Hochleistungsbeschichtungen für grosse Stahlkonstruktionen Mechanische Separatoren für Blutentnahmeröhrchen, bei Triacetylcellulose-Folie (TAC-Folie) in Polarisatoren Fotopapiere Ersatzteile für die Reparatur von Erzeugnissen in Anwendungen, die den Bestimmungen der Absätze 2 und 3 von Teil XII dieser Anlage entsprechen |
+|  | Verwendung | Gemäss den Bestimmungen nach Teil XI dieser Anlage: Teile von Motorfahrzeugen (Autos, Motorräder, Land- und Baumaschinen, Gabelstapler und alle weiteren Landfahrzeuge), wie Stossstangen, Kühlergrill, Spoiler, Innenverkleidung, Dachmodul, Soft-/Hardtop, Kofferraumdeckel und Heckscheibenwischer Industrielle Beschichtungsanwendungen für Motorfahrzeuge, Maschinen und Schienenfahrzeuge sowie Hochleistungsbeschichtungen für grosse Stahlkonstruktionen Mechanische Separatoren für Blutentnahmeröhrchen, bei Triacetylcellulose-Folie (TAC-Folie) in Polarisatoren Fotopapiere Ersatzteile für die Reparatur von Erzeugnissen in Anwendungen, die den Bestimmungen der Absätze 2 und 3 von Teil XII dieser Anlage entsprechen Dichtbänder für Isolationsmatten und Böden von Luftfahrzeugen; Polyurethan- und Polyamid-Klebstoffe sowie Polyurethanbeschichtungen zur Verwendung für Struktur-, <br>Mechanik-, Innenraum- und Elektrokomponenten sowie für Notfall-, Antriebs-, Klimatisierungs- und Flugsteuerungssysteme in Luftfahrzeugen |
 
 **Anmerkungen:**
 
@@ -792,6 +795,93 @@ Alle Parteien, die eine Ausnahmeregelung nach Artikel 4 für die Produktion und 
 - a. Flüssigkristallanzeigen von Medizin- und In-vitro-Diagnosegeräten (Ultraschalldiagnosegeräte, flexible Endoskope, Immunoassay-Analysegeräte, Analysegeräte für klinische Chemie, Blutgerinnungsanalysegeräte usw.);
 - b. Flüssigkristallanzeigen von Analyse-, Mess-, Kontroll-, Überwachungs-, Prüf-, Produktions- und Inspektionsgeräten (Aufzeichnungsgeräte, Infrarotthermometer, digitale Speicheroszilloskope, Röntgengeräte usw.).
 
+<sup>4</sup> Die spezifische Ausnahmeregelung für «Dichtbänder für Isolationsmatten und Böden von Luftfahrzeugen; Polyurethan- und Polyamid-Klebstoffe sowie Polyurethanbeschichtungen zur Verwendung für Struktur-, Mechanik-, Innenraum- und Elektrokomponenten sowie für Notfall-, Antriebs-, Klimatisierungs- und Flugsteuerungssysteme in Luftfahrzeugen» gilt ausschliesslich für die Verwendung und erlischt in jedem Fall spätestens Ende 2030.
+
+## Teil XIII Mittelkettige Chlorparaffine
+
+<sup>1</sup> Die Produktion und die Verwendung mittelkettiger Chlorparaffine werden eingestellt, vorbehaltlich für diejenigen Vertragsparteien, die dem Sekretariat ihre Absicht notifiziert haben, sie in Übereinstimmung mit Artikel 4 des Übereinkommens zu produzieren und/oder zu verwenden.
+
+<sup>2</sup> Anmerkung i) der Anlage A findet keine Anwendung, wenn die Summe der Konzentrationen der C<sub>14</sub>–C<sub>17</sub>-Chloralkane (C<sub>14</sub>H<sub>(30−y)</sub>Cl<sub>y</sub> mit y ≥ 5; C<sub>15</sub>H<sub>(32−y)</sub>Cl<sub>y</sub> mit y ≥ 5; C<sub>16</sub>H<sub>(34−y)</sub>Cl<sub>y</sub> mit y ≥ 6; C<sub>17</sub>H<sub>(36−y)</sub>Cl<sub>y</sub> mit y ≥ 6) in den betreffenden Stoffen oder Zubereitungen mehr als 3 Massenprozent beträgt; vorbehalten bleibt eine Überprüfung dieses Grenzwerts durch die Vertragsparteienkonferenz auf ihrer 14. ordentlichen Tagung sowie auf jeder zweiten ordentlichen Tagung danach, mit dem Ziel, den Grenzwert mit der Zeit herabzusetzen.
+
+<sup>3</sup> Die Vertragsparteien werden dazu angehalten, von den ihrer Hoheitsgewalt unterstehenden Herstellern von Chlorparaffinen zu verlangen, die Summe der Konzentrationen der nachstehend aufgeführten linearen C<sub>14</sub>–C<sub>17</sub>-Chloralkane in den betreffenden Chlorparaffinen offenzulegen, auch gegenüber anderen Akteuren der Lieferkette:
+
+- a. ΣC<sub>14</sub>H<sub>(30−y)</sub>Cl<sub>y</sub> mit y ≥ 5;
+- b. ΣC<sub>15</sub>H<sub>(32−y)</sub>Cly mit y ≥ 5;
+- c. ΣC<sub>16</sub>H<sub>(34−y)</sub>Cly mit y ≥ 6;
+- d. ΣC<sub>17</sub>H<sub>(36−y)</sub>Cly mit y ≥ 6.
+
+Andernfalls können die genannten Hersteller auch Angaben zu den Konzentrationen linearer C<sub>14</sub><sub>–</sub>C<sub>17</sub>-Alkane in den zur Herstellung der entsprechenden Chlorparaffine verwendeten Rohstoffen machen und diese Informationen auch anderen Akteuren der Lieferkette bereitstellen.
+
+<sup>4</sup> Bei Zubereitungen, die mehr als ein Chlorparaffingemisch enthalten oder die Chlorparaffingemische und andere Stoffe enthalten, werden die Vertragsparteien dazu angehalten, zu verlangen, dass die in Absatz 3 genannten Angaben zu den Konzentrationen für alle in der Zubereitung enthaltenen Chlorparaffingemische vorgelegt werden.
+
+<sup>5</sup> Spezifische Ausnahmeregelungen für die Produktion und Verwendung von mittelkettigen Chlorparaffinen für Metallbearbeitungsflüssigkeiten gelten, sofern diese in gewerblichen oder industriellen Umgebungen mit Auffangsystemen eingesetzt werden; sie können bis 2036 gestattet werden, jedoch ausschliesslich für die Verwendung als Additive für extreme Temperatur- und Druckbedingungen in Metallbearbeitungsflüssigkeiten, die in «Hochleistungs»-Prozessen eingesetzt werden (einschliesslich Tiefziehen, Räumen und Feinschneiden, Ziehen mit Glätten, Präzisionsmetallbearbeitung (Schneiden/Stanzen/Bohren), Gewindeschneiden, Kaltziehen, Kaltwalzen (Pilgern), Pressen, Schmieden und Schleifen) zur Herstellung und Reparatur von Bauteilen aus Metallen und Metalllegierungen (einschliesslich Stahl, Titan, Nickel, Aluminium, Kupfer, Magnesium und Beryllium), wie sie in den folgenden Anwendungen und Sektoren zum Einsatz kommen:
+
+- a. Luftfahrt;
+- b. Verteidigungsindustrie;
+- c. Motorbetriebene Landfahrzeuge aller Art, wie Autos, Motorräder, Land- und Baumaschinen sowie Gabelstapler;
+- d. Elektrische und elektronische Module für medizinische Geräte, In-vitro-Diagnosegeräte sowie Mess-, Analyse-, Produktions-, Kontroll-, Überwachungs-, Prüf- und Inspektionsgeräte;
+- e. Maschinen und Werkzeuge zur Verwendung in der Landwirtschaft, im Baugewerbe, in der Forstwirtschaft sowie im Landschaftsbau;
+- f. Energie und Stromerzeugung;
+- g. Erdöl- und Erdgasförderung;
+- h. Herstellung chemischer Erzeugnisse und Raffination;
+- i. Kernkraftwerke;
+- j. CO<sub>2</sub>-arme Technologien und Technologien für erneuerbare Energien;
+- k. Medizinische Geräte, die keine Elektro- und Elektronikgeräte sind.
+
+<sup>6</sup> Jede Vertragspartei, die nach Artikel 4 eine spezifische Ausnahmeregelung für die Verwendung mittelkettiger Chlorparaffine für Metallbearbeitungsflüssigkeiten in gewerblichen oder industriellen Umgebungen mit einem Auffangsystem registriert hat, trifft Massnahmen, um die Arbeitnehmerinnen und Arbeitnehmer vor den damit verbundenen Risiken zu schützen.
+
+<sup>7</sup> Für die Produktion und Verwendung mittelkettiger Chlorparaffine für Polymere und Kautschuke, darunter PVC, EPDM, CR, NBR und CPE, die in Ersatzteilen und bei der Reparatur von Erzeugnissen eingesetzt werden, bei deren Herstellung ursprünglich mittelkettige Chlorparaffine verwendet wurden, können bis zum Ende der Nutzungsdauer der betreffenden Erzeugnisse oder bis spätestens 2041 – je nachdem, welcher Zeitpunkt früher liegt – Ausnahmeregelungen für die folgenden Anwendungen gestattet werden:
+
+- a. Teile von motorbetriebenen Landfahrzeugen und Maschinen, die in der Landwirtschaft, im Baugewerbe, in der Forstwirtschaft und im Landschaftsbau verwendet werden (einschliesslich Komponenten des Antriebsstrangs und Ausstattungen unter der Motorhaube, wie Kabel und Kabelbäume usw.); Schläuche, Verschlüsse, Rohre und Filter; Treibstoffversorgungssysteme wie Treibstoffschläuche, -tanks und Unterboden-Treibstofftanks; Teile der Aufhängung und im Fahrzeuginnern wie Auskleidungen, Schalldämmstoffe und Sicherheitsgurte; Aussenbauteile wie Schaumstoff-Schutzpolster, Dichtstoffe, Dichtungen, Befestigungselemente und Scheiben; pyrotechnische Vorrichtungen und damit verbundene Elemente, insbesondere Auslösekabel für Airbags, Sitzbezüge und -verkleidungen (soweit betroffen) sowie Airbags;
+- b. Elektrische und elektronische Module für medizinische Geräte, In-vitro-Diagnosegeräte sowie Mess-, Analyse-, Produktions-, Kontroll-, Überwachungs-, Prüf- und Inspektionsgeräte;
+- c. Anwendungen in der Luftfahrt und in der Verteidigungsindustrie.
+
+<sup>8</sup> Für die Produktion und Verwendung mittelkettiger Chlorparaffine für Pyrotechnika für Verteidigungszwecke und Munition zur Erzeugung von Spezialeffekten (z. B. Schall, Rauch, Licht) können bis 2041 spezifische Ausnahmeregelungen gestattet werden.
+
+<sup>9</sup> Für die Produktion und Verwendung mittelkettiger Chlorparaffine für intumeszierende Beschichtungen und Farben für Ausrüstung in der Raumfahrt und der Verteidigungsindustrie sowie deren Verpackung zum Schutz vor extremen Temperaturen können bis 2041 spezifische Ausnahmeregelungen gestattet werden.
+
+<sup>10</sup> Für die Produktion und Verwendung mittelkettiger Chlorparaffine für Beschichtungen und Farben zur Reparatur und für Ersatzteile von Ausrüstung in der Raumfahrt sowie der Verteidigungsindustrie, bei deren Herstellung ursprünglich mittelkettige Chlorparaffine verwendet wurden, können unter Vorbehalt einer Überprüfung durch die Konferenz der Vertragsparteien bis zum Ende der Nutzungsdauer der betreffenden Ausrüstungen oder bis spätestens 2041 – je nachdem, welcher Zeitpunkt früher liegt – zum Zweck ihrer Reparatur und ihres Unterhalts spezifische Ausnahmeregelungen gestattet werden.
+
+<sup>11</sup> Jede Vertragspartei, die nach Artikel 4 eine spezifische Ausnahmeregelung für die Verwendung mittelkettiger Chlorparaffine für Beschichtungen und Farben zur Reparatur und für Ersatzteile von Ausrüstung in der Raumfahrt sowie der Verteidigungsindustrie registriert hat, trifft Massnahmen, um die Arbeitnehmerinnen und Arbeitnehmer vor den damit verbundenen Risiken zu schützen.
+
+<sup>12</sup> Die Konferenz der Vertragsparteien wird an ihrer 15. ordentlichen Tagung sowie auf jeder zweiten ordentlichen Tagung danach überprüfen, ob die spezifischen Ausnahmeregelungen für die Produktion und Verwendung mittelkettiger Chlorparaffine für die in den Absätzen 8 und 9 genannten Anwendungen weiterhin erforderlich sind.
+
+## Teil XIV Langkettige Perfluorcarbonsäuren, ihre Salze und verwandte Verbindungen
+
+<sup>1</sup> Die Produktion und Verwendung langkettiger Perfluorcarbonsäuren, ihrer Salze und verwandter Verbindungen werden eingestellt, vorbehaltlich für diejenigen Vertragsparteien, die dem Sekretariat ihre Absicht notifiziert haben, sie in Übereinstimmung mit Artikel 4 des Übereinkommens zu produzieren und/oder zu verwenden.
+
+<sup>2</sup> Für die Produktion und Verwendung langkettiger Perfluorcarbonsäuren, ihrer Salze und verwandter Verbindungen können ausschliesslich für die nachstehend aufgeführten Anwendungen bis zum Ende der Nutzungsdauer der reparierten Erzeugnisse oder bis spätestens 2041 – je nachdem, welcher Zeitpunkt früher liegt – spezifische Ausnahmeregelungen gestattet werden:
+
+- a. Halbleiter für anpassbare Ersatzteile für Schiffe mit Verbrennungsmotoren;
+- b. Ersatzteile für nicht mehr serienmässig produzierte Motorfahrzeuge, wobei der Begriff «Motorfahrzeuge» alle motorbetriebenen Landfahrzeuge umfasst, wie Personenwagen, Motorräder, landwirtschaftliche Fahrzeuge, Baumaschinen und Flurförderzeuge. Zu den Anwendungen gehören Halbleiter, Beschichtungen, Kabel, elektronische Bauteile, Motoren und Ausstattungen unter der Motorhaube, Module, Komponenten von Hydrauliksystemen sowie Relaisbaugruppen.
+
+## Teil XV Chlorpyrifos
+
+<sup>1</sup> Die Produktion und Verwendung von Chlorpyrifos wird eingestellt. Hiervon ausgenommen sind diejenigen Vertragsparteien, die dem Sekretariat ihre Absicht notifiziert haben, es in Übereinstimmung mit Artikel 4 des Übereinkommens zu produzieren und/oder zu verwenden.
+
+<sup>2</sup> Spezifische Ausnahmeregelungen für die Verwendung von Chlorpyrifos in der Landwirtschaft können ausschliesslich für die folgenden Kombinationen von Kulturen und Schädlingen gestattet werden:
+
+| Kultur | Schädling |
+|---|---|
+| Gerste | Termiten |
+| Kohl | Kohlmotte (*Plutella xylostella*) |
+| Kakao | Kakaowanzen (*Helopeltis spp.*), Kakaofruchtbohrer (*Conopomorpha cramerella*) |
+| Kichererbse | Erdraupen |
+| Zitrusfrüchte | Schildläuse |
+| Baumwolle, Baumwollsaat | Blattläuse, früchtefressende Raupen, Erdraupen, Spinnmilben, Baumwoll-Blattroller (*Syllepte derogata*), Larven und adulte Tiere der Weissen Fliege (Mottenschildlaus) |
+| Aubergine | Auberginenfruchtbohrer (*Leucinodes orbonalis*) |
+| Mais | Heerwurmraupen (*Spodoptera cosmioides* und *Spodoptera**frugiperda*), Kleiner Maisstängelbohrer (*Elasmopalpus lignosellus*), Grassteppen-Bodeneule (*Peridroma saucia*), Baumwollkapseleule (*Helicoverpa armigera*), weisser Zuckerrohr-Engerling (*Lepidiota stigma*), Engerlinge (*Atherigona spp.*), Asiatischer Maiszünsler (*Ostrinia furnacalis*) und Grüne Reiswanze (*Nezara viridula*) |
+| Zwiebel | Wurzelfressende Käferlarven |
+| Erdnuss | Engerlinge |
+| Ananas | Ananasschmierlaus (*Dysmicoccus brevipes*), Ananasrüsselkäfer (*Metamasius dimidiatipennis*), Gewächshaus-Zwergfüsser (*Scutigerella immaculata*) |
+| Raps | Grünglänzender Kohlerdfloh, Rübsen-Blattwespe, Rapsglanzkäfer und Kohlgallenrüssler |
+| Reis | Braunrückige Reiszikade, Gelber Reisstängelbohrer, Reisblattroller |
+| Sorghum | Heerwurmraupen (*Spodoptera cosmioides* und *Spodoptera frugiperda*), Kleiner Maisstängelbohrer (*Elasmopalpus lignosellus*) |
+| Sojabohnen | Asiatischer Baumwollwurm (*Spodoptera litura*), Hülsenfruchtbohrermotte (*Etiella zinckenella*), Bohnenfliege (*Ophiomyia phaseoli*), Sojabohnen-Blattkäfers (*Phaedonia inclusa stall*), Tabakmottenschildlaus (*Bemisia tabaci*), Soja-Blattlaus (*Aphis glycines*), Weisse Fliege (*Aleurodicus dispersus*), Grüne Reiswanze (*Nezara viridula*), Braune Wanze (*Riptortus linearis*) und Rote Spinnmilbe (*Tetranychus cinnabarinus*) |
+| Zuckerrohr | Termiten, Käfer, Zuckerrohr-Weissgrub (*Lepidiota stigma*), Zuckerrohr-Triebspitzenbohrer (*Triporyza vinella*), Zuckerrohrbohrer (*Proceras sacchariphagus*) |
+| Teff (Zwerghirse) | Termiten |
+| Weizen | Termiten, Wanzen, Getreidelaubkäfer, Getreidehähnchen, Blattläuse und Thripse |
+
 Anlage B
 
 # Beschränkung
@@ -878,7 +968,6 @@ Perfluoroctansulfonsäure, ihre Salze und Perfluoroctansulfonylfluorid
 - c) verwendet keinen Feuerlöschschaum zu Versuchszwecken, der PFOS, ihre Salze oder PFOSF enthält oder enthalten könnte, es sei denn, sämtliche Freisetzungen können eingedämmt werden;
 - d) beschränkt bis Ende 2022, sofern sie dazu in der Lage ist, die Verwendung von Feuerlöschschaum, der PFOS, ihre Salze oder PFOSF enthält oder enthalten könnte auf Einsatzorte, an denen sämtliche Freisetzungen eingedämmt werden können;
 - e) unternimmt im Einklang mit Artikel 6 Absatz 1 so schnell wie möglich entschiedene Anstrengungen, die zu einem umweltverträglichen Umgang mit Feuerlöschschaumbeständen und -abfällen führen, die PFOS, ihre Salze oder PFOSF enthalten oder enthalten könnten.
-- [tab]
 
 Anlage C
 
