@@ -4,8 +4,8 @@ sr: "412.101.221.90"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/82"
 title: "Ordonnance du SEFRI du 20 janvier 2020 sur les formations professionnelles initiales dans le champ professionnel de la microtechnique avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/82/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-82-20260101-fr-xml.xml"
+version: "2026-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/82/20261217/fr/xml/fedlex-data-admin-ch-eli-cc-2020-82-20261217-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur les formations professionnelles initiales dans le champ professionnel de la microtechnique<br>avec certificat fédéral de capacité (CFC)
 
-du 20 janvier 2020 (État le 1<sup>er</sup> janvier 2026)
+du 20 janvier 2020 (État le 17 décembre 2026)
 
 | 48308 | Micromécanicienne CFC / Micromécanicien CFC |
 |---|---|
@@ -269,7 +269,7 @@ Le plan de formation:
 
 Les personnes ci-après remplissent les exigences posées aux formateurs:
 
-- a. les micromécaniciens CFC, les dessinateurs en construction microtechnique CFC ou les qualiticiens en microtechnique CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent, étant entendu que leur qualification doit correspondre à la profession choisie par la personne en formation;
+- a.[^9] les micromécaniciens CFC, les dessinateurs en construction microtechnique CFC ou les qualiticiens en microtechnique CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent, étant entendu que leur qualification doit correspondre à la profession choisie par la personne en formation;
 - b. les titulaires d’un CFC dans une profession apparentée ou d’un titre jugé équivalent justifiant des connaissances professionnelles requises propres à la profession concernée du champ professionnel de la microtechnique et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - c. les titulaires d’un titre correspondant de la formation professionnelle supérieure justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - d. les titulaires d’un diplôme correspondant d’une haute école justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
@@ -362,7 +362,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
   - 3. le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aide,
   - 4. le domaine de qualification porte dans la mesure du possible sur tous les domaines de compétences opérationnelles et englobe les points d’appréciation ci-après assortis des pondérations suivantes:
 
-| Point d’appré-ciation | Description | Pondération |
+| Point d’appréciation | Description | Pondération |
 |---|---|---|
 | 1 | Exécution et résultat du travail | 60 % |
 | 2 | Documentation | 20 % |
@@ -374,13 +374,13 @@ La procédure de qualification avec examen final porte sur les compétences opé
   - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
   - 2. le domaine de qualification fait l’objet d’un examen écrit et porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations et des durées suivantes:
 
-| Point d’appré-ciation | Domaine de compétences opérationnelles | Durée d’examen | Pondération |
+| Point d’appréciation | Domaine de compétences opérationnelles | Durée d’examen | Pondération |
 |---|---|---|---|
 | 1 | Préparation des opérations en vue du travail de production | 150 min | 60 % |
 | 2 | Gestion de base de projet | 30 min. | 10 % |
 | 3 | Domaines de compétences opérationnelles propres à chaque profession | 60 min | 30 % |
 
-- d. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- d. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^10] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -497,8 +497,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogées:
 
-- 1. l’ordonnance du SEFRI du 13 novembre 2012 sur la formation professionnelle initiale de micromécanicienne / micromécanicien avec certificat fédéral de capacité (CFC)[^11];
-- 2. l’ordonnance du SEFRI du 8 décembre 2014 sur la formation professionnelle initiale de dessinatrice / dessinateur en construction microtechnique avec certificat fédéral de capacité (CFC)[^12].
+- 1. l’ordonnance du SEFRI du 13 novembre 2012 sur la formation professionnelle initiale de micromécanicienne / micromécanicien avec certificat fédéral de capacité (CFC)[^12];
+- 2. l’ordonnance du SEFRI du 8 décembre 2014 sur la formation professionnelle initiale de dessinatrice / dessinateur en construction microtechnique avec certificat fédéral de capacité (CFC)[^13].
 
 ###### Art. 28 Dispositions transitoires et première application de dispositions particulières
 
@@ -522,7 +522,8 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2020.
 [^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^7]: RS 412.101.241
 [^8]: Le plan de formation du 29 novembre 2019 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
-[^10]: RS 412.101.241
-[^11]: [RO 2012 6773; 2017 7331 ch. I 139 et II 139]
-[^12]: [RO 2015 185; 2017 7331 ch. I 160 II 160 et III 31]
+[^9]: Erratum du 17 déc. 2026, ne concerne que le texte italien (RO 2026 771).
+[^10]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^11]: RS 412.101.241
+[^12]: [RO 2012 6773; 2017 7331 ch. I 139 et II 139]
+[^13]: [RO 2015 185; 2017 7331 ch. I 160 II 160 et III 31]
