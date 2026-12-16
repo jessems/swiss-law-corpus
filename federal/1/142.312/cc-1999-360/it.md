@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Ordinanza 2 dell' 11 agosto 1999 sull'asilo relativa alle questioni finanziarie (Ordinanza 2 sull'asilo, OAsi 2)"
 short: "OAsi 2"
 lang: "it"
-version: "2026-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20260714/it/xml/fedlex-data-admin-ch-eli-cc-1999-360-20260714-it-xml-2.xml"
+version: "2026-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20261217/it/xml/fedlex-data-admin-ch-eli-cc-1999-360-20261217-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 2 sull’asilo<br>relativa alle questioni finanziarie
 
 (Ordinanza 2 sull’asilo, OAsi 2)
 
-dell’11 agosto 1999 (Stato 14 luglio 2026)
+dell’11 agosto 1999 (Stato 17 dicembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -60,7 +60,7 @@ Fatti salvi gli articoli 82 capoverso 4 e 83*a* LAsi, la determinazione e la con
 
 <sup>1</sup> I Cantoni designano un servizio di coordinamento per i contatti con la Confederazione.
 
-<sup>2</sup> ...[^15]
+<sup>2</sup> …[^15]
 
 ###### Art. 5[^16] Procedura per il versamento (art. 88, 91 cpv. 2 bis LAsi; art. 87 LStrI)
 
@@ -72,7 +72,7 @@ Fatti salvi gli articoli 82 capoverso 4 e 83*a* LAsi, la determinazione e la con
 
 <sup>4</sup> Le correzioni sui versamenti di cui al capoverso 2 sono effettuate l’anno successivo. Le divergenze tra la data dell’evento e quella di registrazione sono appianate. I pagamenti successivi e i rimborsi sono computati insieme ai versamenti trimestrali.
 
-<sup>5</sup> ...[^20]
+<sup>5</sup> …[^20]
 
 <sup>6</sup> Tutti i pagamenti sono trasferiti esclusivamente sui conti correnti dei Cantoni presso l’Amministrazione federale delle finanze. I rimborsi secondo il diritto in materia di sussidi e i rimborsi dovuti alle riduzioni di cui all’articolo 89*a* capoverso 2 LAsi sono computati unitamente ai versamenti giusta il capoverso 2.[^21]
 
@@ -150,7 +150,7 @@ Il sistema d’informazione per il contributo speciale contiene i dati seguenti:
 
 <sup>3</sup> Hanno accesso ai dati del sistema d’informazione per il contributo speciale i collaboratori della SEM incaricati della gestione del contributo speciale prelevato sui valori patrimoniali.
 
-###### Art. 13 a 15[^35]
+###### Art. 13–15[^35]
 
 ###### Art. 16 Valori patrimoniali prelevabili
 
@@ -166,13 +166,13 @@ Il sistema d’informazione per il contributo speciale contiene i dati seguenti:
 
 ###### Art. 18 Restituzione dei valori patrimoniali prelevati (art. 87 cpv. 5 LAsi)
 
-<sup>1</sup> Prima della partenza, i richiedenti l’asilo, le persone bisognose di protezione senza permesso di dimora, le persone ammesse provvisoriamente, le persone oggetto di una decisione di allontanamento e le persone oggetto di una decisione di espulsione passata in giudicato che lasciano autonomamente la Svizzera entro sei mesi dal deposito della domanda d’asilo o della domanda di concessione della protezione provvisoria possono chiedere alla SEM la restituzione dei valori patrimoniali prelevati.[^40]
+<sup>1</sup> Prima della partenza, i richiedenti l’asilo, le persone bisognose di protezione senza permesso di dimora, le persone ammesse provvisoriamente, le persone oggetto di una decisione di allontanamento e le persone oggetto di una decisione di espulsione passata in giudicato che lasciano autonomamente la Svizzera entro sette mesi dal deposito della domanda d’asilo o della domanda di concessione della protezione provvisoria possono chiedere alla SEM la restituzione dei valori patrimoniali prelevati.[^40]
 
 <sup>2</sup> Il capoverso 1 si applica anche alla persona ammessa provvisoriamente che lascia autonomamente la Svizzera entro sette mesi dal deposito della domanda d’asilo o dalla disposizione dell’ammissione provvisoria.
 
 <sup>3</sup> Di regola i valori patrimoniali prelevati o il loro valore attuale sono consegnati in contanti all’aeroporto al momento della partenza. Su domanda, l’importo dovuto può essere versato all’estero a partenza avvenuta.
 
-<sup>4</sup> ...[^41]
+<sup>4</sup> …[^41]
 
 ###### Art. 19
 
@@ -329,7 +329,7 @@ La Confederazione versa ai Cantoni somme forfettarie globali per rifugiati e apo
 
 <sup>6</sup> Se un rifugiato riconosciuto viene riconosciuto in un secondo momento come apolide o se un apolide riconosciuto viene riconosciuto in un secondo momento come rifugiato, la durata del suo soggiorno a contare dalla presentazione della domanda d’asilo o dal riconoscimento della qualità di apolide viene interamente computata sulla durata massima dell’obbligo di rimborsare le spese ai sensi del capoverso 1 lettere a–d<sup>bis</sup>.[^86]
 
-###### Art. 24 a[^87]<sup>,</sup> [^88]Durata dell’obbligo di rimborsare le spese per gruppi di rifugiati (art. 56 e 88 cpv. 3 e 3<sup>bis</sup> LAsi)
+###### Art. 24 a[^87]<sup>,</sup> [^88] Durata dell’obbligo di rimborsare le spese per gruppi di rifugiati (art. 56 e 88 cpv. 3 e 3<sup>bis</sup> LAsi)
 
 <sup>1</sup> La Confederazione versa ai Cantoni somme forfettarie globali per tutti i rifugiati che fanno parte di un gruppo ai sensi dell’articolo 56 LAsi per sette anni a contare dal mese seguente l’entrata in Svizzera.
 
@@ -448,7 +448,7 @@ La somma forfettaria di cui al capoverso 1 è versata per la persona in question
 
 <sup>1</sup> La SEM esamina, con il concorso della CDOS e della CDCGP, secondo criteri stabiliti di comune accordo, l’evoluzione delle spese per il soccorso d’emergenza.
 
-<sup>2</sup> ...[^105]
+<sup>2</sup> …[^105]
 
 <sup>3</sup>
 
@@ -682,7 +682,7 @@ In vista della conclusione del contratto, i Cantoni inviano alla SEM i documenti
 
 ###### Art. 51 Sussidi federali
 
-<sup>1</sup> ...[^127]
+<sup>1</sup> …[^127]
 
 <sup>2</sup>
 
@@ -694,7 +694,7 @@ La SEM può erogare sussidi per:
 - d.[^129] progetti o programmi internazionali tesi a potenziare le strutture di gestione della migrazione e condotti da enti quali organizzazioni non governative o fondazioni, segnatamente nell’ambito della procedura d’asilo, dell’informazione, del ritorno, dell’assistenza, della formazione e dell’occupazione nonché dell’alloggio di richiedenti l’asilo o rifugiati;
 - e.[^130] progetti di istituzioni scientifiche tesi in particolare ad approntare basi decisionali per lo sviluppo del diritto e della prassi in materia d’asilo e di migrazione, segnatamente nell’ambito dell’individuazione precoce e del controllo di movimenti di fuga e di migrazione transfrontalieri non controllati, della determinazione di standard per il trattamento di richiedenti l’asilo e di rifugiati nonché della valutazione politica.
 
-<sup>3</sup> ...[^131]
+<sup>3</sup> …[^131]
 
 ###### Art. 51a[^132] Finanziamento
 
@@ -839,16 +839,16 @@ Per le persone che devono essere accompagnate da una scorta di polizia durante l
 La Confederazione rimborsa le spese per:
 
 - a. il tragitto più economico e razionale tra il luogo di domicilio in Svizzera e un aeroporto internazionale situato nel Paese d’origine o di provenienza, ovvero un porto internazionale o una stazione ferroviaria centrale nel Paese d’origine o di provenienza;
-- b.[^155] ...
+- b.[^155] …
 - c.[^156] il trasporto del bagaglio, fino all’importo di 200 franchi per persona, tuttavia soltanto fino a un importo massimo di 500 franchi per famiglia;
 - d.[^157] ogni necessario pernottamento nell’apposito reparto del carcere dell’aeroporto mediante un importo forfettario di 300 franchi; tale importo forfettario comprende già la partecipazione alle spese per la carcerazione giusta l’articolo 15 capoverso 1 OEAE[^158];
-- e.[^159] ...
+- e.[^159] …
 
 <sup>2</sup> Di norma non sono rimborsate le spese di trasferta nel Paese di destinazione.
 
 <sup>3</sup> Se una persona obbligata a partire non si presenta alla data prevista, la SEM addebita al Cantone, nel caso in cui quest’ultimo avrebbe potuto evitare tale annullamento, le spese di annullamento del volo e le altre spese connesse.
 
-<sup>4</sup> ...[^160]
+<sup>4</sup> …[^160]
 
 <sup>5</sup> La SEM disciplina le modalità per quanto riguarda l’ordinazione dei titoli di viaggio e la scelta dell’itinerario.
 
@@ -929,7 +929,7 @@ Beneficiari delle prestazioni d’aiuto al ritorno sono persone le cui condizion
 
 Sono escluse dall’aiuto finanziario al ritorno le persone:[^181]
 
-- a.[^182] ...
+- a.[^182] …
 - b. che hanno commesso un crimine o ripetuti delitti;
 - c.
   che si sono comportate in modo palesemente abusivo, segnatamente se essi:
@@ -939,11 +939,11 @@ Sono escluse dall’aiuto finanziario al ritorno le persone:[^181]
   - 4. impiegano illecitamente le prestazioni assistenziali;
 - d.[^183] che manifestamente dispongono di sufficienti mezzi finanziari o di importanti valori patrimoniali.
 
-<sup>2</sup> ...[^184]
+<sup>2</sup> …[^184]
 
 <sup>3</sup> La riscossione di prestazioni dell’aiuto al ritorno non deve ritardare la partenza.
 
-<sup>4</sup> ...[^185]
+<sup>4</sup> …[^185]
 
 <sup>5</sup> Per motivi specifici legati al Paese il DFGP può escludere per un certo periodo di tempo l’aiuto al ritorno per determinati Stati di origine, di provenienza o Stati terzi.[^186]
 
@@ -1060,7 +1060,7 @@ All’aiuto individuale al ritorno può far capo chiunque abbia comprovatamente 
 
 ###### Art. 74a Rapporto con le spese di partenza
 
-<sup>1</sup> ...[^206]
+<sup>1</sup> …[^206]
 
 <sup>2</sup> I costi per la partenza e il versamento delle spese di viaggio sono rimborsati dalla SEM indipendentemente dalla concessione dell’aiuto individuale al ritorno giusta l’articolo 59 capoverso 1 lettera a e l’articolo 59*a*.
 
@@ -1097,7 +1097,7 @@ La SEM decide su domanda dei servizi cantonali competenti o dei terzi incaricati
 
 La SEM o i terzi da essa incaricati possono versare sussidi di aiuto individuale al ritorno negli aeroporti internazionali o nel Paese di destinazione.
 
-## Capitolo 7: ...
+## Capitolo 7: …
 
 ###### Art. 79 e80[^212]
 
@@ -1256,7 +1256,7 @@ Per i centri della Confederazione e i centri speciali della Confederazione tempo
 [^37]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6545).
 [^38]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6545).
 [^39]: Abrogato dalla cifra I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6545).
-[^40]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6545).
+[^40]: Nuovo testo giusta la cifra I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6545). Correzione del 17 dic. 2026 (RU 2026 770).
 [^41]: Abrogato dalla cifra I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6545).
 [^42]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5585).
 [^43]: Vedi anche le disp. trans. delle mod. del 7 dic. 2012 e del 30 mar. 2022 alla fine del presente testo.
