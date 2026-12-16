@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/823"
 title: "Ordinanza del 23 novembre 2005 sulla caratterizzazione della carne di pollame in funzione del metodo di produzione (Ordinanza sulla caratterizzazione del pollame, OCPo)"
 short: "OCPo"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/823/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2005-823-20220101-it-xml-5.xml"
+version: "2026-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/823/20261217/it/xml/fedlex-data-admin-ch-eli-cc-2005-823-20261217-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla caratterizzazione della carne di pollame in funzione del met
 
 (Ordinanza sulla caratterizzazione del pollame, OCPo)
 
-del 23 novembre 2005 (Stato 1° gennaio 2022)
+del 23 novembre 2005 (Stato 17 dicembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -54,7 +54,7 @@ ordina:
 
 <sup>1</sup> Le designazioni. secondo l’articolo 2 capoverso 1 possono essere completate da indicazioni concernenti le particolarità del metodo corrispondente di allevamento o di alimentazione.
 
-<sup>2</sup> Le indicazioni sulle componenti specifiche dell’alimentazione sono ammesse soltanto se la loro parte è inferiore al 35 per cento degli alimenti somministrati e, rispettivamente, inferiore al 50 per cento per il granoturco e al 5 per cento per i legumi, per la verdura a foglia e per i prodotti lattieri.
+<sup>2</sup> Le indicazioni sulle componenti specifiche dell’alimentazione non sono ammesse se la loro parte è inferiore al 35 per cento degli alimenti somministrati e, rispettivamente, inferiore al 50 per cento per il granoturco e al 5 per cento per i legumi, per la verdura a foglia e per i prodotti lattieri.[^5]
 
 <sup>3</sup> Le indicazioni concernenti l’età di macellazione o la durata d’ingrasso sono ammissibili soltanto in relazione con una delle designazioni secondo l’articolo 2 capoverso 1.
 
@@ -78,15 +78,15 @@ Le imprese che macellano, trasformano, imballano, commerciano, importano o immet
 I controlli da parte dell’ente di certificazione o di un ente di ispezione incaricato da quest’ultimo concernenti il rispetto delle esigenze menzionate nell’allegato e quelle relative alla tracciabilità sono effettuati:
 
 - a. nelle imprese di ingrasso che producono polli e tacchini di cui ai numeri 1, 3, 4 e 5 dell’allegato, almeno una volta all’anno e sono integrati nei controlli esistenti;
-- b.[^5] nelle imprese di ingrasso che producono polli e tacchini conformemente al numero 2 dell’allegato, all’atto dei controlli secondo l’ordinanza del 23 ottobre 2013[^6] sui pagamenti diretti (OPD);
-- c.[^7] nei macelli che dispongono di un sistema di gestione della qualità certificato da un ente di certificazione accreditato in Svizzera, almeno una volta all’anno;
-- d.[^8] nei macelli che non dispongono di un sistema di gestione della qualità di cui alla lettera c, almeno quattro volte all’anno.
+- b.[^6] nelle imprese di ingrasso che producono polli e tacchini conformemente al numero 2 dell’allegato, all’atto dei controlli secondo l’ordinanza del 23 ottobre 2013[^7] sui pagamenti diretti (OPD);
+- c.[^8] nei macelli che dispongono di un sistema di gestione della qualità certificato da un ente di certificazione accreditato in Svizzera, almeno una volta all’anno;
+- d.[^9] nei macelli che non dispongono di un sistema di gestione della qualità di cui alla lettera c, almeno quattro volte all’anno.
 
-<sup>2</sup> L’ente di certificazione informa l’Ufficio federale dell’agricoltura (UFAG) e le autorità cantonali competenti sulle irregolarità constatate.[^9]
+<sup>2</sup> L’ente di certificazione informa l’Ufficio federale dell’agricoltura (UFAG) e le autorità cantonali competenti sulle irregolarità constatate.[^10]
 
 ###### Art. 6 Enti di certificazione
 
-Conformemente all’ordinanza del 17 giugno 1996[^10] sull’accreditamento e sulla designazione, in vista delle attività secondo la presente ordinanza gli enti di certificazione e di ispezione devono essere:
+Conformemente all’ordinanza del 17 giugno 1996[^11] sull’accreditamento e sulla designazione, in vista delle attività secondo la presente ordinanza gli enti di certificazione e di ispezione devono essere:
 
 - a. accreditati in Svizzera;
 - b. riconosciuti dalla Svizzera nel quadro di un accordo internazionale; o
@@ -96,18 +96,18 @@ Conformemente all’ordinanza del 17 giugno 1996[^10] sull’accreditamento e su
 
 <sup>1</sup> La carne di pollo e di tacchino importata può essere munita di una designazione secondo l’articolo 2, a condizione che l’importatore possa provare che i prodotti di cui trattasi, sono sottoposti a disposizioni equivalenti alle prescrizioni della presente ordinanza per quanto concerne il metodo di produzione o la procedura di controllo.
 
-<sup>2</sup> Le designazioni secondo le seguenti disposizioni del regolamento (CE) n. 543/2008[^11] sono considerate equivalenti alle designazioni secondo le seguenti disposizioni della presente ordinanza:
+<sup>2</sup> Le designazioni secondo le seguenti disposizioni del regolamento (CE) n. 543/2008[^12] sono considerate equivalenti alle designazioni secondo le seguenti disposizioni della presente ordinanza:
 
 | Disposizione del regolamento (CE) n. 543/2008 | Disposizione della presente ordinanza |
 |---|---|
 | a. Allegato V punto b | Articolo 2 capoverso 1 lettera a <br>(«Estensivo al coperto») |
 | b. Allegato V punto c | Articolo 2 capoverso 1 lettera c («All’aperto») |
 | c. Allegato V punto d | Articolo 2 capoverso 1 lettera d <br>(«Rurale all’aperto» |
-| d. Allegato V punto e | Articolo 2 capoverso 1 lettera e <br>(«Rurale in libertà»).[^12] |
+| d. Allegato V punto e | Articolo 2 capoverso 1 lettera e <br>(«Rurale in libertà»).[^13] |
 
-###### Art. 8 UFAG[^13]
+###### Art. 8 UFAG[^14]
 
-<sup>1</sup> L’ esegue la presente ordinanza, fatto salvo l’articolo 9.[^14]
+<sup>1</sup> L’ esegue la presente ordinanza, fatto salvo l’articolo 9.[^15]
 
 <sup>2</sup>
 
@@ -122,7 +122,7 @@ L’UFAG:
 
 <sup>2</sup> Se le autorità cantonali incaricate del controllo delle derrate alimentari constatano infrazioni alla presente ordinanza ne informano l’UFAG e gli enti di certificazione.
 
-###### Art. 10[^15]
+###### Art. 10[^16]
 
 ###### Art. 11 Entrata in vigore
 
@@ -143,7 +143,7 @@ La designazione «Estensivo al coperto» può essere utilizzata soltanto:
 
 ## 2. Stabulazione particolarmente rispettosa degli animali
 
-La designazione «Stabulazione particolarmente rispettosa degli animali» può essere utilizzata soltanto se, per i polli e i tacchini, sono rispettate le pertinenti disposizioni dell’articolo 74 dell’ordinanza del 23 ottobre 2013[^16] sui pagamenti diretti nonché le disposizioni della legislazione sulla protezione degli animali.
+La designazione «Stabulazione particolarmente rispettosa degli animali» può essere utilizzata soltanto se, per i polli e i tacchini, sono rispettate le pertinenti disposizioni dell’articolo 74 dell’ordinanza del 23 ottobre 2013[^17] sui pagamenti diretti nonché le disposizioni della legislazione sulla protezione degli animali.
 
 ## 3. All’aperto
 
@@ -189,18 +189,19 @@ La designazione «All’aperto» può essere utilizzata soltanto:
 La designazione «Rurale in libertà» può essere utilizzata soltanto se le esigenze menzionate nel numero 4 sono soddisfatte; al posto del numero 4 lettera f (percorsi esterni) si esige che gli animali abbiano accesso in permanenza durante la giornata a un percorso esterno illimitato.
 
 [^1]: RS 910.1
-[^2]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690).
-[^3]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690).
+[^2]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690).
+[^3]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690).
 [^4]: RS 910.18
-[^5]: Nuovo testo giusta il n. 10 dell’all. 9 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
-[^6]: RS 910.13
-[^7]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690).
-[^8]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690).
-[^9]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690).
-[^10]: RS 946.512
-[^11]: Regolamento (CE) n. 543/2008 della Commissione del 16 giugno 2008 recante modalità di applicazione del regolamento (CE) n. 1234/2007 del Consiglio per quanto riguarda le norme di commercializzazione per le carni di pollame, versione della GU L 157 del 17.6.2008, pag. 46.
-[^12]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690).
-[^13]: Nuova espr. giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690). Di detta mod. é tenuto conto in tutto il presente testo.
-[^14]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690).
-[^15]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 690).
-[^16]: RS 910.13
+[^5]: Correzione del 17 dic. 2026 (RU 2026 772).
+[^6]: Nuovo testo giusta il n. 10 dell’all. 9 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
+[^7]: RS 910.13
+[^8]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690).
+[^9]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690).
+[^10]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690).
+[^11]: RS 946.512
+[^12]: Regolamento (CE) n. 543/2008 della Commissione del 16 giugno 2008 recante modalità di applicazione del regolamento (CE) n. 1234/2007 del Consiglio per quanto riguarda le norme di commercializzazione per le carni di pollame, versione della GU L 157 del 17.6.2008, pag. 46.
+[^13]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690).
+[^14]: Nuova espr. giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690). Di detta mod. é tenuto conto in tutto il presente testo.
+[^15]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 690).
+[^16]: Abrogato dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 690).
+[^17]: RS 910.13
