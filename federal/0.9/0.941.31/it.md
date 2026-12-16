@@ -4,8 +4,8 @@ sr: "0.941.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013"
 title: "Convenzione del 15 novembre 1972 concernente il controllo e la punzonatura di lavori in metallo prezioso (con All.)"
 lang: "it"
-version: "2022-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20221018/it/xml/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20221018-it-xml-3.xml"
+version: "2026-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20261217/it/xml/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20261217-it-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Conclusa a Vienna il 15 novembre 1972<br>Approvata dall’Assemblea federale il 
 
 Entrata in vigore per la Svizzera il 27 giugno 1975<br>Emendata a Ginevra il 9 gennaio 2001<br>Entrata in vigore il 27 febbraio 2010
 
-(Stato 18 ottobre 2022)
+(Stato 17 dicembre 2026)
 
 *Preambolo*
 
@@ -389,7 +389,7 @@ Se un lavoro è composto da parti articolate o facilmente separabili, i punzoni 
 - 5.9.1 I punzoni citati al punto 5.1.2 sono apposti sulla parte in metallo prezioso di un lavoro plurimetallici. Il punzone «METAL» (o equivalente) è apposto sulla parte metallica in conformità con il punto 2.6 dell’allegato I della Convenzione.
 - 5.9.2 Il Comitato permanente può decidere altri dettagli o eccezioni.
 
-Campo d’applicazione il 18 ottobre 2022
+Campo d’applicazione il 17 dicembre 2026
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -401,6 +401,7 @@ Campo d’applicazione il 18 ottobre 2022
 | Finlandia | 9 gennaio | 1975 | 27 giugno | 1975 |
 | Irlanda | 8 agosto | 1983 A | 8 novembre | 1983 |
 | Israele | 1° marzo | 2005 A | 1° giugno | 2005 |
+| Italia | 15 settembre | 2023 A | 15 dicembre | 2023 |
 | Lettonia | 29 aprile | 2004 A | 29 luglio | 2004 |
 | Lituania | 4 maggio | 2004 A | 4 agosto | 2004 |
 | Norvegia | 1° luglio | 1983 | 1° settembre | 1983 |
