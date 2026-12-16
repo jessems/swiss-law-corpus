@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.110"
 title: "Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2025-12-18"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/6716/show_as_json"
+version: "2026-12-17"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/7188/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rate
 
 (AB)
 
-Vom 29. Juni 2006 (Stand 18. Dezember 2025)
+Vom 29. Juni 2006 (Stand 17. Dezember 2026)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -154,19 +154,19 @@ Für jede halbtägige Sitzung im Plenum:
 - a) \* Grundbetrag für jede Fraktion pro Amtsjahr CHF 15'000;
 - b) Zusatzbetrag für jedes Mitglied pro Amtsjahr CHF 500.
 
-###### § 15 Offenlegung der Interessenbindungen, Umfang
+###### § 15 Offenlegung der Interessenbindungen \*
 
-<sup>1</sup> Jedes Ratsmitglied unterrichtet das Büro über:
+<sup>1</sup> Die Mitglieder des Grossen Rates legen die folgenden Interessensbindungen offen: \*
 
-- a) seine berufliche Tätigkeit und seinen Arbeitgeber unter Angabe der Branche;
-- b) die Organstellung in in- und ausländischen Unternehmen, Körperschaften, Anstalten und Stiftungen des privaten und öffentlichen Rechts;
-- c) Mitgliedschaft in Kommissionen und anderen Organen der Eidgenossenschaft, von Kantonen und Gemeinden.
+- a) \* Berufliche Tätigkeiten, Arbeitgeber und Branche;
+- b) \* Tätigkeiten in Führungs- und Aufsichtsgremien;
+- c) \* Mitwirkung in Kommissionen und anderen Organen des Bundes, des Kantons und der Gemeinden.
 
-<sup>2</sup> Änderungen der Interessenbindungen sind zu Beginn jedes Amtsjahres bekannt zu geben.
+<sup>2</sup> Änderungen der Interessenbindungen sind laufend bekannt zu geben. \*
 
-<sup>3</sup> Das Ratsbüro wacht über die Einhaltung der Offenlegungspflichten und kann Ratsmitglieder dazu auffordern, Interessenbindungen anzugeben. Über Anstände entscheidet es endgültig.
+<sup>3</sup> … \*
 
-<sup>4</sup> Der Parlamentsdienst erstellt eine Übersicht über die Interessenbindungen aufgrund der Angaben der Ratsmitglieder und der Weisungen des Ratsbüros. Diese wird zu Beginn jedes Amtsjahres im Kantonsblatt publiziert.
+<sup>4</sup> Die Interessenbindungen werden auf der digitalen Plattform des Grossen Rates veröffentlicht. \*
 
 ###### § 16 Ordnung im Ratssaal
 
@@ -588,6 +588,14 @@ KB 05.07.2006
 | 10.12.2025 | 18.12.2025 | § 11 Abs. 2 | geändert | KB 13.12.2025 |
 | 10.12.2025 | 18.12.2025 | § 11 Abs. 5 | geändert | KB 13.12.2025 |
 | 10.12.2025 | 18.12.2025 | § 14 Abs. 1, lit. a) | geändert | KB 13.12.2025 |
+| 09.12.2026 | 17.12.2026 | § 15 | Titel geändert | KB 12.12.2026 |
+| 09.12.2026 | 17.12.2026 | § 15 Abs. 1 | geändert | KB 12.12.2026 |
+| 09.12.2026 | 17.12.2026 | § 15 Abs. 1, lit. a) | geändert | KB 12.12.2026 |
+| 09.12.2026 | 17.12.2026 | § 15 Abs. 1, lit. b) | geändert | KB 12.12.2026 |
+| 09.12.2026 | 17.12.2026 | § 15 Abs. 1, lit. c) | geändert | KB 12.12.2026 |
+| 09.12.2026 | 17.12.2026 | § 15 Abs. 2 | geändert | KB 12.12.2026 |
+| 09.12.2026 | 17.12.2026 | § 15 Abs. 3 | aufgehoben | KB 12.12.2026 |
+| 09.12.2026 | 17.12.2026 | § 15 Abs. 4 | geändert | KB 12.12.2026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -621,6 +629,14 @@ KB 05.07.2006
 | § 13 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 14 | 05.12.2007 | 01.02.2009 | totalrevidiert | - |
 | § 14 Abs. 1, lit. a) | 10.12.2025 | 18.12.2025 | geändert | KB 13.12.2025 |
+| § 15 | 09.12.2026 | 17.12.2026 | Titel geändert | KB 12.12.2026 |
+| § 15 Abs. 1 | 09.12.2026 | 17.12.2026 | geändert | KB 12.12.2026 |
+| § 15 Abs. 1, lit. a) | 09.12.2026 | 17.12.2026 | geändert | KB 12.12.2026 |
+| § 15 Abs. 1, lit. b) | 09.12.2026 | 17.12.2026 | geändert | KB 12.12.2026 |
+| § 15 Abs. 1, lit. c) | 09.12.2026 | 17.12.2026 | geändert | KB 12.12.2026 |
+| § 15 Abs. 2 | 09.12.2026 | 17.12.2026 | geändert | KB 12.12.2026 |
+| § 15 Abs. 3 | 09.12.2026 | 17.12.2026 | aufgehoben | KB 12.12.2026 |
+| § 15 Abs. 4 | 09.12.2026 | 17.12.2026 | geändert | KB 12.12.2026 |
 | § 20 | 17.10.2012 | 01.02.2013 | Titel geändert | - |
 | § 20 Abs. 1 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 21 Abs. 2 | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
