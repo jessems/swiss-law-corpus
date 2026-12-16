@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/823"
 title: "Verordnung vom 23. November 2005 über die Kennzeichnung von Geflügelfleisch in Bezug auf die Produktionsmethode (Geflügelkennzeichnungsverordnung, GKZV)"
 short: "GKZ"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/823/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2005-823-20220101-de-xml-5.xml"
+version: "2026-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/823/20261217/de/xml/fedlex-data-admin-ch-eli-cc-2005-823-20261217-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Kennzeichnung von Geflügelfleisch in Bezug auf die Prod
 
 (Geflügelkennzeichnungsverordnung, GKZV)
 
-vom 23. November 2005 (Stand am 1. Januar 2022)
+vom 23. November 2005 (Stand am 17. Dezember 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -54,7 +54,7 @@ verordnet:
 
 <sup>1</sup> Die Bezeichnungen nach Artikel 2 Absatz 1 können mit Hinweisen auf die Besonderheiten der entsprechenden Haltungsform oder Fütterung ergänzt werden.
 
-<sup>2</sup> Angaben über spezifische Futterbestandteile sind nicht zulässig, wenn deren Anteil weniger als 35 Prozent, bei Mais weniger als 50 Prozent, bei Hülsenfrüchten, Blattgemüse und Milcherzeugnissen weniger als 5 Prozent des verabreichten Futters ausmacht.
+<sup>2</sup> Angaben über spezifische Futterbestandteile sind nicht zulässig, wenn deren Anteil weniger als 35 Prozent, bei Mais weniger als 50 Prozent, bei Hülsenfrüchten, Blattgemüse und Milcherzeugnissen weniger als 5 Prozent des verabreichten Futters ausmacht.[^5]
 
 <sup>3</sup> Angaben über das Schlachtalter oder die Mastdauer sind nur in Verbindung mit einer der Bezeichnungen nach Artikel 2 Absatz 1 zulässig.
 
@@ -78,15 +78,15 @@ Unternehmen, die Hühner und Truthühner, die nach Artikel 2 gekennzeichnet sind
 Die Kontrollen durch die Zertifizierungsstelle oder eine von dieser beauftragen Inspektionsstelle im Hinblick auf die Anforderungen des Anhangs und an die Rückverfolgbarkeit erfolgen:
 
 - a. bei Mastbetrieben, welche Hühner und Truthühner gemäss den Ziffern 1, 3, 4 und 5 des Anhangs produzieren: mindestens einmal jährlich, integriert in bestehende Kontrollen;
-- b.[^5] bei Mastbetrieben, welche Hühner und Truthühner gemäss Ziffer 2 des Anhangs produzieren: im Rahmen der Kontrollen der Direktzahlungsverordnung vom 23. Oktober 2013[^6];
-- c.[^7] bei Schlachthöfen, die über ein Qualitätsmanagementsystem verfügen, das von einer in der Schweiz akkreditierten Zertifizierungsstelle zertifiziert ist: mindestens einmal jährlich;
-- d.[^8] bei Schlachthöfen, die nicht über ein Qualitätsmanagementsystem nach Buchstabe c verfügen: mindestens viermal jährlich.
+- b.[^6] bei Mastbetrieben, welche Hühner und Truthühner gemäss Ziffer 2 des Anhangs produzieren: im Rahmen der Kontrollen der Direktzahlungsverordnung vom 23. Oktober 2013[^7];
+- c.[^8] bei Schlachthöfen, die über ein Qualitätsmanagementsystem verfügen, das von einer in der Schweiz akkreditierten Zertifizierungsstelle zertifiziert ist: mindestens einmal jährlich;
+- d.[^9] bei Schlachthöfen, die nicht über ein Qualitätsmanagementsystem nach Buchstabe c verfügen: mindestens viermal jährlich.
 
-<sup>2</sup> Die Zertifizierungsstelle informiert das Bundesamt für Landwirtschaft (BLW) und die zuständigen kantonalen Behörden über festgestellte Unregelmässigkeiten.[^9]
+<sup>2</sup> Die Zertifizierungsstelle informiert das Bundesamt für Landwirtschaft (BLW) und die zuständigen kantonalen Behörden über festgestellte Unregelmässigkeiten.[^10]
 
 ###### Art. 6 Zertifizierungsstellen
 
-Die Zertifizierungs- und Inspektionsstellen müssen nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^10] für ihre Tätigkeit nach dieser Verordnung:
+Die Zertifizierungs- und Inspektionsstellen müssen nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^11] für ihre Tätigkeit nach dieser Verordnung:
 
 - a. in der Schweiz akkreditiert sein;
 - b. durch die Schweiz im Rahmen eines internationalen Abkommens anerkannt sein; oder
@@ -96,22 +96,22 @@ Die Zertifizierungs- und Inspektionsstellen müssen nach der Akkreditierungs- un
 
 <sup>1</sup> Eingeführtes Huhn- und Truthuhnfleisch kann eine der Bezeichnungen nach Artikel 2 tragen, sofern der Importeur nachweisen kann, dass die betreffenden Erzeugnisse in Bezug auf die Produktionsmethode und das Kontrollverfahren Bestimmungen unterliegen, welche den Vorschriften dieser Verordnung gleichwertig sind.
 
-<sup>2</sup> Die Bezeichnungen nach den folgenden Bestimmungen der Verordnung (EG) Nr. 543/2008[^11] gelten als gleichwertig mit den Bezeichnungen nach den folgenden Bestimmungen der vorliegenden Verordnung:
+<sup>2</sup> Die Bezeichnungen nach den folgenden Bestimmungen der Verordnung (EG) Nr. 543/2008[^12] gelten als gleichwertig mit den Bezeichnungen nach den folgenden Bestimmungen der vorliegenden Verordnung:
 
 | Bestimmung der Verordnung (EG) Nr. 543/2008 | Bestimmung nach vorliegender Verordnung |
 |---|---|
 | a. Anhang V Ziffer b | Artikel 2 Absatz 1 Buchstabe a <br>(«extensive Bodenhaltung») |
 | b. Anhang V Ziffer c | Artikel 2 Absatz 1 Buchstabe c <br>(«Auslaufhaltung») |
 | c. Anhang V Ziffer d | Artikel 2 Absatz 1 Buchstabe d <br>(«Freilandhaltung») |
-| d. Anhang V Ziffer e | Artikel 2 Absatz 1 Buchstabe e <br>(«uneingeschränkte Freilandhaltung»).[^12] |
+| d. Anhang V Ziffer e | Artikel 2 Absatz 1 Buchstabe e <br>(«uneingeschränkte Freilandhaltung»).[^13] |
 
 ###### Art. 8 Bundesamt für Landwirtschaft
 
-<sup>1</sup> Das BLW vollzieht diese Verordnung unter Vorbehalt von Artikel 9.[^13]
+<sup>1</sup> Das BLW vollzieht diese Verordnung unter Vorbehalt von Artikel 9.[^14]
 
 <sup>2</sup>
 
-Das BLW[^14]:
+Das BLW[^15]:
 
 - a. führt eine Liste der Zertifizierungsstellen, welche die Anforderungen nach Artikel 5 erfüllen;
 - b. informiert die betroffenen kantonalen Stellen und die Zertifizierungsstellen über Massnahmen nach Artikel 169 LwG.
@@ -122,7 +122,7 @@ Das BLW[^14]:
 
 <sup>2</sup> Stellen die kantonalen Lebensmittelkontrollbehörden Verstösse gegen diese Verordnung fest, informieren sie das BLW und die Zertifizierungsstellen.
 
-###### Art. 10[^15]
+###### Art. 10[^16]
 
 ###### Art. 11 Inkrafttreten
 
@@ -143,7 +143,7 @@ Die Angabe «Extensive Bodenhaltung» ist nur zulässig, wenn:
 
 ## 2. Besonders tierfreundliche Stallhaltung
 
-Die Angabe «Besonders tierfreundliche Stallhaltung» ist nur zulässig, wenn bei Hühnern und Truthühnern die Bestimmungen über die besonders tierfreundlichen Stallhaltungssysteme nach Artikel 74 der Direktzahlungsverordnung vom 23. Oktober 2013[^16] sowie die Tierschutzgesetzgebung eingehalten werden*.*
+Die Angabe «Besonders tierfreundliche Stallhaltung» ist nur zulässig, wenn bei Hühnern und Truthühnern die Bestimmungen über die besonders tierfreundlichen Stallhaltungssysteme nach Artikel 74 der Direktzahlungsverordnung vom 23. Oktober 2013[^17] sowie die Tierschutzgesetzgebung eingehalten werden*.*
 
 ## 3. Auslaufhaltung
 
@@ -191,15 +191,16 @@ Die Angabe «Uneingeschränkte Freilandhaltung» ist nur zulässig, wenn die Anf
 [^2]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 690).
 [^3]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 690).
 [^4]: SR 910.18
-[^5]: Fassung gemäss Anhang 9 Ziff. 10 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
-[^6]: SR 910.13
-[^7]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 690).
+[^5]: Die Berichtigung vom 17. Dez. 2026 betrifft nur den italienischen Text (AS 2026 772).
+[^6]: Fassung gemäss Anhang 9 Ziff. 10 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
+[^7]: SR 910.13
 [^8]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 690).
 [^9]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 690).
-[^10]: SR 946.512
-[^11]: Verordnung (EG) Nr. 543/2008 der Kommission vom 16. Juni 2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 1234/2007 des Rates hinsichtlich der Vermarktungsnormen für Geflügelfleisch, Fassung gemäss ABl. L 157 vom 17.6.2008, S. 46.
-[^12]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 690).
+[^10]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 690).
+[^11]: SR 946.512
+[^12]: Verordnung (EG) Nr. 543/2008 der Kommission vom 16. Juni 2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 1234/2007 des Rates hinsichtlich der Vermarktungsnormen für Geflügelfleisch, Fassung gemäss ABl. L 157 vom 17.6.2008, S. 46.
 [^13]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 690).
-[^14]: Ausdruck gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 690). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^15]: Aufgehoben durch Ziff. I der V vom 3. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 690).
-[^16]: SR 910.13
+[^14]: Fassung gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 690).
+[^15]: Ausdruck gemäss Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 690). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^16]: Aufgehoben durch Ziff. I der V vom 3. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 690).
+[^17]: SR 910.13

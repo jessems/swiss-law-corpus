@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/823"
 title: "Ordonnance du 23 novembre 2005 sur la désignation de la viande de volaille en fonction du mode de production (Ordonnance sur la désignation de la volaille, ODVo)"
 short: "ODVo"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/823/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-823-20220101-fr-xml-5.xml"
+version: "2026-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/823/20261217/fr/xml/fedlex-data-admin-ch-eli-cc-2005-823-20261217-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la désignation de la viande de volaille en fonction du mode d
 
 (Ordonnance sur la désignation de la volaille, ODVo)
 
-du 23 novembre 2005 (État le 1<sup>er</sup> janvier 2022)
+du 23 novembre 2005 (État le 17 décembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -54,7 +54,7 @@ arrête:
 
 <sup>1</sup> Les désignations mentionnées à l’art. 2, al. 1, peuvent être complétées par des indications concernant les caractéristiques particulières des modes respectifs d’élevage ou d’alimentation.
 
-<sup>2</sup> Des indications sur des composants spécifiques de l’alimentation ne sont pas admises si leur part est inférieure à 35 % du fourrage administré et, respectivement, inférieure à 50 % pour le maïs et à 5 % pour les légumineuses, les légumes-feuilles et les produits laitiers.
+<sup>2</sup> Des indications sur des composants spécifiques de l’alimentation ne sont pas admises si leur part est inférieure à 35 % du fourrage administré et, respectivement, inférieure à 50 % pour le maïs et à 5 % pour les légumineuses, les légumes-feuilles et les produits laitiers.[^5]
 
 <sup>3</sup> Des indications concernant l’âge d’abattage ou la durée d’engraissement ne sont admises qu’en relation avec une des désignations figurant à l’art. 2, al. 1.
 
@@ -78,15 +78,15 @@ Toute entreprise qui abat, transforme, emballe, commercialise, importe, découpe
 Les contrôles par l’organisme de certification ou un service d’inspection mandaté par celui-ci concernant le respect des exigences mentionnées à l’annexe et de celles relatives à la traçabilité sont effectués:
 
 - a. dans les entreprises d’engraissement produisant des poules et des dindes visées aux ch. 1, 3, 4 et 5 de l’annexe: une fois par an au moins, lors des contrôles existants;
-- b.[^5] dans les entreprises d’engraissement produisant des poules et des dindes visées au ch. 2 de l’annexe: lors des contrôles selon l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)[^6];
-- c.[^7] dans les abattoirs disposant d’un système de gestion de la qualité certifié par un organisme de certification accrédité en Suisse: une fois par an au moins;
-- d.[^8] dans les abattoirs ne disposant pas d’un système de gestion de la qualité au sens de la let. c: quatre fois par an au moins.
+- b.[^6] dans les entreprises d’engraissement produisant des poules et des dindes visées au ch. 2 de l’annexe: lors des contrôles selon l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)[^7];
+- c.[^8] dans les abattoirs disposant d’un système de gestion de la qualité certifié par un organisme de certification accrédité en Suisse: une fois par an au moins;
+- d.[^9] dans les abattoirs ne disposant pas d’un système de gestion de la qualité au sens de la let. c: quatre fois par an au moins.
 
-<sup>2</sup> L’organisme de certification informe l’Office fédéral de l’agriculture (OFAG) et les autorités cantonales compétentes des irrégularités qu’il a constatées.[^9]
+<sup>2</sup> L’organisme de certification informe l’Office fédéral de l’agriculture (OFAG) et les autorités cantonales compétentes des irrégularités qu’il a constatées.[^10]
 
 ###### Art. 6 Organismes de certification
 
-Conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^10], les organismes de certification et d’inspection doivent être, en vue des activités relevant de la présente ordonnance:
+Conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^11], les organismes de certification et d’inspection doivent être, en vue des activités relevant de la présente ordonnance:
 
 - a. accrédités en Suisse;
 - b. reconnus par la Suisse dans le cadre d’un accord international, ou
@@ -96,18 +96,18 @@ Conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la dé
 
 <sup>1</sup> La viande de poule et de dinde importée peut être munie d’une des désignations mentionnées à l’art. 2, à condition que l’importateur puisse prouver que les produits concernés sont soumis à des dispositions équivalant aux prescriptions de la présente ordonnance pour ce qui est du mode de production et de la procédure de contrôle.
 
-<sup>2</sup> Les désignations prévues dans les dispositions du règlement (CE) n<sup>o</sup> 543/2008[^11] sont considérées comme équivalentes aux désignations prévues dans les dispositions suivantes de la présente ordonnance:
+<sup>2</sup> Les désignations prévues dans les dispositions du règlement (CE) n<sup>o</sup> 543/2008[^12] sont considérées comme équivalentes aux désignations prévues dans les dispositions suivantes de la présente ordonnance:
 
 | Disposition du règlement (CE) n<sup>o</sup> 543/2008 | Disposition de la présente ordonnance |
 |---|---|
 | a. Annexe V, ch. b | Art. 2, al. 1, let. a <br>(«Élevé à l’intérieur: système extensif») |
 | b. Annexe V, ch. c | Art. 2, al. 1, let. c <br>(«Sortant à l’extérieur») |
 | c. Annexe V, ch. d | Art. 2, al. 1, let. d <br>(«Fermier élevé en plein-air») |
-| d. Annexe V, ch. e | Art. 2, al. 1, let. e <br>(«Fermier élevé en liberté») .[^12] |
+| d. Annexe V, ch. e | Art. 2, al. 1, let. e <br>(«Fermier élevé en liberté») .[^13] |
 
 ###### Art. 8 Office fédéral de l’agriculture
 
-<sup>1</sup> L’OFAG exécute la présente ordonnance sous réserve de l’art. 9.[^13]
+<sup>1</sup> L’OFAG exécute la présente ordonnance sous réserve de l’art. 9.[^14]
 
 <sup>2</sup>
 
@@ -120,9 +120,9 @@ Conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la dé
 
 <sup>1</sup> Les autorités cantonales chargées du contrôle des denrées alimentaires exécutent la présente ordonnance selon la législation sur les denrées alimentaires.
 
-<sup>2</sup> Si elles constatent, dans leur domaine de compétences, des infractions à la présente ordonnance, elles en informent l’OFAG[^14] et les organismes de certification.
+<sup>2</sup> Si elles constatent, dans leur domaine de compétences, des infractions à la présente ordonnance, elles en informent l’OFAG[^15] et les organismes de certification.
 
-###### Art. 10[^15]
+###### Art. 10[^16]
 
 ###### Art. 11 Entrée en vigueur
 
@@ -143,7 +143,7 @@ La désignation «Élevé à l’intérieur: système extensif» ne peut être u
 
 ## 2. Stabulation particulièrement respectueuse des animaux
 
-La désignation «Stabulation particulièrement respectueuse des animaux» n’est admise que si, pour les poules et les dindes, les dispositions pertinentes de l’art. 74 OPD[^16] et les dispositions de la législation sur la protection des animaux sont respectées.
+La désignation «Stabulation particulièrement respectueuse des animaux» n’est admise que si, pour les poules et les dindes, les dispositions pertinentes de l’art. 74 OPD[^17] et les dispositions de la législation sur la protection des animaux sont respectées.
 
 ## 3. Sortant à l’extérieur
 
@@ -191,15 +191,16 @@ La désignation «Fermier élevé en liberté» ne peut être utilisée que si l
 [^2]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 690).
 [^3]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 690).
 [^4]: RS 910.18
-[^5]: Nouvelle teneur selon l’annexe 9 ch. 10 de l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
-[^6]: RS 910.13
-[^7]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 690).
+[^5]: Erratum du 17 déc. 2026, ne concerne que le texte italien (RO 2026 772).
+[^6]: Nouvelle teneur selon l’annexe 9 ch. 10 de l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+[^7]: RS 910.13
 [^8]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 690).
 [^9]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 690).
-[^10]: RS 946.512
-[^11]: Règlement (CE) no 543/2008 de la Commission du 16 juin 2008 portant modalités d’application du règlement (CE) no 1234/2007 du Conseil en ce qui concerne les normes de commercialisation pour la viande de volaille, version du JO L 157 du 17.6.2008, p. 46.
-[^12]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 690).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 690).
+[^11]: RS 946.512
+[^12]: Règlement (CE) no 543/2008 de la Commission du 16 juin 2008 portant modalités d’application du règlement (CE) no 1234/2007 du Conseil en ce qui concerne les normes de commercialisation pour la viande de volaille, version du JO L 157 du 17.6.2008, p. 46.
 [^13]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 690).
-[^14]: Nouvelle expression selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 690).
-[^15]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 690).
-[^16]: RS 910.13
+[^14]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 690).
+[^15]: Nouvelle expression selon le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 690).
+[^16]: Abrogé par le ch. I de l’O du 3 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 690).
+[^17]: RS 910.13
