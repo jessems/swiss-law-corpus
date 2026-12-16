@@ -4,8 +4,8 @@ sr: "412.101.221.90"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/82"
 title: "Verordnung des SBFI vom 20. Januar 2020 über die beruflichen Grundbildungen im Berufsfeld Mikrotechnik mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/82/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-82-20260101-de-xml.xml"
+version: "2026-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/82/20261217/de/xml/fedlex-data-admin-ch-eli-cc-2020-82-20261217-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die beruflichen Grundbildungen <br>im Berufsfeld Mikrotechnik<br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 20. Januar 2020 (Stand am 1. Januar 2026)
+vom 20. Januar 2020 (Stand am 17. Dezember 2026)
 
 | 48308 | Mikromechanikerin EFZ / Mikromechaniker EFZ |
 |---|---|
@@ -269,7 +269,7 @@ Der Bildungsplan hat folgenden Inhalt:
 
 Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
 
-- a. Mikromechanikerin oder Mikromechaniker EFZ, Mikrozeichnerin oder Mikrozeichner EFZ oder Qualitätsfachfrau oder Qualitätsfachmann in Mikrotechnik EFZ mit mindestens zwei Jahren beruflicher Praxis im Lehrgebiet; die Qualifikation muss dem auszubildenden Beruf entsprechen;
+- a.[^9] Mikromechanikerin oder Mikromechaniker EFZ, Mikrozeichnerin oder Mikrozeichner EFZ oder Qualitätsfachfrau oder Qualitätsfachmann in Mikrotechnik EFZ mit mindestens zwei Jahren beruflicher Praxis im Lehrgebiet; die Qualifikation muss dem auszubildenden Beruf entsprechen;
 - b. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs oder gleichwertiger Abschluss mit den notwendigen Berufskenntnissen im Bereich des jeweiligen Berufs des Berufsfeldes Mikrotechnik und mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
 - c. einschlägiger Abschluss der höheren Berufsbildung mit mindestens zwei Jahren beruflicher Praxis im Lehrgebiet;
 - d. einschlägiger Hochschulabschluss mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet.
@@ -380,7 +380,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2 | Durchführen des grundlegenden Projektmanagements | 30 Min. | 10 % |
 | 3 | berufsspezifische Handlungskompetenzbereiche | 60 Min. | 30 % |
 
-- d. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^10].
+- d. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -497,8 +497,8 @@ Sie hat insbesondere folgende Aufgaben:
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung des SBFI vom 13. November 2012[^11] über die berufliche Grundbildung Mikromechanikerin/Mikromechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ);
-- 2. Verordnung des SBFI vom 8. Dezember 2014[^12] über die berufliche Grundbildung Mikrozeichnerin/Mikrozeichner mit eidgenössischem Fähigkeitszeugnis (EFZ).
+- 1. Verordnung des SBFI vom 13. November 2012[^12] über die berufliche Grundbildung Mikromechanikerin/Mikromechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ);
+- 2. Verordnung des SBFI vom 8. Dezember 2014[^13] über die berufliche Grundbildung Mikrozeichnerin/Mikrozeichner mit eidgenössischem Fähigkeitszeugnis (EFZ).
 
 ###### Art. 28 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -522,7 +522,8 @@ Diese Verordnung tritt am 1. März 2020 in Kraft.
 [^6]: SR 412.101.241
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^8]: Der Bildungsplan vom 29. November 2019 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^9]: SR 412.101.241
-[^10]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
-[^11]: [AS 2012 6773, 2017 7331 Ziff. I 139 und II 139]
-[^12]: [AS 2015 185, 2017 7331 Ziff. I 160 II 160 und III 31]
+[^9]: Die Berichtigung vom 17. Dez. 2026 betrifft nur den italienischen Text (AS 2026 771).
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: [AS 2012 6773, 2017 7331 Ziff. I 139 und II 139]
+[^13]: [AS 2015 185, 2017 7331 Ziff. I 160 II 160 und III 31]

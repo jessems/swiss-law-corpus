@@ -4,8 +4,8 @@ sr: "412.101.221.90"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/82"
 title: "Ordinanza della SEFRI del 20 gennaio 2020 sulle formazioni professionali di base nel campo professionale microtecnica con attestato professionale federale (AFC)"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/82/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-82-20260101-it-xml.xml"
+version: "2026-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/82/20261217/it/xml/fedlex-data-admin-ch-eli-cc-2020-82-20261217-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulle formazioni professionali di base<br>nel campo professionale microtecnica<br>con attestato professionale federale (AFC)
 
-del 20 gennaio 2020 (Stato 1° gennaio 2026)
+del 20 gennaio 2020 (Stato 17 dicembre 2026)
 
 | 48308 | Micromeccanica AFC / Micromeccanico AFC |
 |---|---|
@@ -267,7 +267,7 @@ Il piano di formazione:
 
 Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:
 
-- a. attestato federale di capacità di micromeccanico AFC, disegnatore in microtecnica AFC oppure operatore della qualità in microtecnica AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento; la qualifica deve corrispondere alla professione appresa;
+- a.[^9] attestato federale di capacità di micromeccanico AFC, disegnatore in microtecnica AFC oppure operatore della qualità in microtecnica AFC e almeno due anni di esperienza professionale nel campo d’insegnamento; la qualifica deve corrispondere alla professione appresa;
 - b. attestato federale di capacità di una professione affine o titolo equivalente con le necessarie conoscenze professionali nel campo della rispettiva professione del campo professionale «Microtecnica» e almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - c. titolo della formazione professionale superiore in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento;
 - d. diploma di scuola universitaria in ambito pertinente e almeno tre anni di esperienza professionale nel campo d’insegnamento.
@@ -378,7 +378,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Gestione di progetti | 30 min. | 10 % |
 | 3 | Campi di competenze operative specifici della professione | 60 min. | 30 % |
 
-- d. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
+- d. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^11].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -495,8 +495,8 @@ Essa svolge in particolare i compiti seguenti:
 
 Sono abrogate:
 
-- 1. l’ordinanza della SEFRI del 13 novembre 2012[^11] sulla formazione professionale di base Micromeccanica/Micromeccanico con attestato federale di capacità (AFC);
-- 2. l’ordinanza della SEFRI dell’8 dicembre 2014[^12] sulla formazione professionale di base Disegnatrice in microtecnica/Disegnatore in microtecnica con attestato federale di capacità (AFC).
+- 1. l’ordinanza della SEFRI del 13 novembre 2012[^12] sulla formazione professionale di base Micromeccanica/Micromeccanico con attestato federale di capacità (AFC);
+- 2. l’ordinanza della SEFRI dell’8 dicembre 2014[^13] sulla formazione professionale di base Disegnatrice in microtecnica/Disegnatore in microtecnica con attestato federale di capacità (AFC).
 
 ###### Art. 28 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -519,8 +519,9 @@ La presente ordinanza entra in vigore il 1° marzo 2020.
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
-[^8]: Il piano del 29 novembre 2019 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^9]: RS 412.101.241
-[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
-[^11]: [RU 2012 6773, 2017 7331 cifra I n. 139, cifra II n. 139]
-[^12]: [RU 2015 185, 2017 7331 cifra I n. 160, cifra II n. 160, cifra III n. 31]
+[^8]: Il piano del 29 nov. 2019 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: Correzione del 17 dic. 2026 (RU 2026 771).
+[^10]: RS 412.101.241
+[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^12]: [RU 2012 6773, 2017 7331 cifra I n. 139, cifra II n. 139]
+[^13]: [RU 2015 185, 2017 7331 cifra I n. 160, cifra II n. 160, cifra III n. 31]
