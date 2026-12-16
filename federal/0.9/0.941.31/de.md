@@ -4,8 +4,8 @@ sr: "0.941.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013"
 title: "Übereinkommen vom 15. November 1972 betreffend die Prüfung und Bezeichnung von Edelmetallwaren (mit Anhängen)"
 lang: "de"
-version: "2022-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20221018/de/xml/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20221018-de-xml-3.xml"
+version: "2026-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20261217/de/xml/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20261217-de-xml.xml"
 format: "akn"
 ---
 
@@ -29,7 +29,7 @@ Revidiert in Genf am 9. Januar 2001
 
 In Kraft getreten für die Schweiz am 27. Februar 2010[^3]
 
-(Stand am 18. Oktober 2022)
+(Stand am 17. Dezember 2026)
 
 *Präambel*
 
@@ -397,7 +397,7 @@ Besteht eine Ware aus Teilen, die mit Scharnieren verbunden oder leicht trennbar
 - 5.9.1 Bei Mehrmetallwaren werden die in Absatz 5.1.2 erwähnten Zeichen auf dem Edelmetallteil angebracht. Auf dem metallischen Teil wird im Einklang mit Anhang I Absatz 2.6 des Übereinkommens die Bezeichnung «METAL» (oder eine gleichwertige Bezeichnung) angebracht.
 - 5.9.2 Über weitere Einzelheiten oder Ausnahmen entscheidet der Ständige Ausschuss.
 
-Geltungsbereich am 18. Oktober 2022
+Geltungsbereich am 17. Dezember 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -405,6 +405,7 @@ Geltungsbereich am 18. Oktober 2022
 | Finnland | 9. Januar | 1975 | 27. Juni | 1975 |
 | Irland | 8. August | 1983 B | 8. November | 1983 |
 | Israel | 1. März | 2005 B | 1. Juni | 2005 |
+| Italien | 15. September | 2023 B | 15. Dezember | 2023 |
 | [tab]Kroatien | 19. Dezember | 2017 B | 19. März | 2018 |
 | Lettland | 29. April | 2004 B | 29. Juli | 2004 |
 | Litauen | 4. Mai | 2004 B | 4. August | 2004 |

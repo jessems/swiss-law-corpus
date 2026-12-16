@@ -4,14 +4,14 @@ sr: "0.941.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013"
 title: "Convention du 15 novembre 1972 sur le contrôle et le poinçonnement des ouvrages en métaux précieux (avec annexes)"
 lang: "fr"
-version: "2022-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20221018/fr/xml/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20221018-fr-xml-3.xml"
+version: "2026-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1013_1014_1013/20261217/fr/xml/fedlex-data-admin-ch-eli-cc-1975-1013_1014_1013-20261217-fr-xml.xml"
 format: "akn"
 ---
 
 0.941.31
 
-RO **1975** 1013; FF **1973** I 1395
+RO **1975** 1014; FF **1973** I 1395
 
 Texte original
 
@@ -29,7 +29,7 @@ Amendée à Genève le 9 janvier 2001[^2]
 
 Entrée en vigueur le 27 février 2010
 
-(État le 18 octobre 2022)
+(État le 17 décembre 2026)
 
 *Préambule*
 
@@ -397,9 +397,9 @@ Si un ouvrage est composé de parties articulées ou facilement séparables, les
 - 5.9.1 Les poinçons mentionnés au par. 5.1.2 sont apposés sur la partie en métal précieux d’un ouvrage multimétal. Le poinçon «METAL» (ou équivalent) est apposé sur la partie métallique en accord avec le par. 2.6 de l’Annexe I de la Convention.
 - 5.9.2 Le Comité permanent peut décider d’autres détails ou exceptions.
 
-Champ d’application le 18 octobre 2022
+Champ d’application le 17 décembre 2026
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Autriche | 12 février | 1974 | 27 juin | 1975 |
 | Chypre | 17 octobre | 2006 A | 17 janvier | 2007 |
@@ -409,6 +409,7 @@ Champ d’application le 18 octobre 2022
 | Hongrie | 1<sup>er</sup> décembre | 2005 A | 1<sup>er</sup> mars | 2006 |
 | Irlande | 8 août | 1983 A | 8 novembre | 1983 |
 | Israël | 1<sup>er</sup> mars | 2005 A | 1<sup>er</sup> juin | 2005 |
+| Italie | 15 septembre | 2023 A | 15 décembre | 2023 |
 | Lettonie | 29 avril | 2004 A | 29 juillet | 2004 |
 | Lituanie | 4 mai | 2004 A | 4 août | 2004 |
 | Norvège | 1<sup>er</sup> juillet | 1983 | 1<sup>er</sup> septembre | 1983 |
