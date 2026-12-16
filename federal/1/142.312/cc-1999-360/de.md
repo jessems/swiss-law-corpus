@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Asylverordnung 2 vom 11. August 1999 über Finanzierungsfragen (Asylverordnung 2, AsylV 2)"
 short: "AsylV 2"
 lang: "de"
-version: "2026-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20260714/de/xml/fedlex-data-admin-ch-eli-cc-1999-360-20260714-de-xml-2.xml"
+version: "2026-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20261217/de/xml/fedlex-data-admin-ch-eli-cc-1999-360-20261217-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 2<br>über Finanzierungsfragen
 
 (Asylverordnung 2, AsylV 2)
 
-vom 11. August 1999 (Stand am 14. Juli 2026)
+vom 11. August 1999 (Stand am 17. Dezember 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1263,7 +1263,7 @@ Für die im Jahre 2019 vorübergehend stillgelegten Zentren des Bundes und beson
 [^38]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6545).
 [^39]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6545).
 [^40]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6545).
-[^41]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6545).
+[^41]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6545). Die Berichtigung vom 17. Dez. 2026 betrifft nur den italienischen Text (AS 2026 770).
 [^42]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6545).
 [^43]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5585).
 [^44]: Siehe auch die UeB Änd. 7.12.2012 und 30.3.2022 am Ende dieses Textes.

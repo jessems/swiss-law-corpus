@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Ordonnance 2 du 11 août 1999 sur l'asile relative au financement (Ordonnance 2 sur l'asile, OA 2)"
 short: "OA 2"
 lang: "fr"
-version: "2026-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20260714/fr/xml/fedlex-data-admin-ch-eli-cc-1999-360-20260714-fr-xml-2.xml"
+version: "2026-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20261217/fr/xml/fedlex-data-admin-ch-eli-cc-1999-360-20261217-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 2 sur l’asile *<br>*relative au financement
 
 (Ordonnance 2 sur l’asile, OA 2)
 
-du 11 août 1999 (État le 14 juillet 2026)
+du 11 août 1999 (État le 17 décembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1257,7 +1257,7 @@ Pour les centres de la Confédération et les centres spécifiques de la Conféd
 [^38]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6545).
 [^39]: Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6545).
 [^40]: Nouvelle expression selon le ch. I de l’O du 28 mai 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 404). Il a été tenu compte de cette mod. dans tout le texte.
-[^41]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6545).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6545). Erratum du 17 déc. 2026, ne concerne que le texte italien (RO 2026 770).
 [^42]: Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6545).
 [^43]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5585).
 [^44]: Voir aussi les disp. trans. de la mod. du 7 déc. 2012 et du 30 mars 2022 à la fin du texte.
