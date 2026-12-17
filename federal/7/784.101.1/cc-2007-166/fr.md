@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordonnance du 9 mars 2007 sur les services de télécommunication (OST)"
 short: "OST"
 lang: "fr"
-version: "2026-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-166-20260701-fr-xml-2.xml"
+version: "2026-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20261218/fr/xml/fedlex-data-admin-ch-eli-cc-2007-166-20261218-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les services de télécommunication
 
 (OST)
 
-du 9 mars 2007 (État le 1<sup>er</sup> juillet 2026)
+du 9 mars 2007 (État le 18 décembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1235,23 +1235,23 @@ Les fournisseurs de services de télécommunication peuvent traiter les données
 - c. pour remplir des obligations légales;
 - d. à des fins propres sans lien avec des personnes.
 
-<sup>2</sup> Ils ne peuvent traiter les données relatives au trafic à d’autres fins que si les clients concernés ont donné leur consentement ou si les données ont été rendues anonymes.
+<sup>2</sup> Ils ne peuvent traiter les données relatives au trafic à d’autres fins que si les clients concernés ont donné leur consentement ou si les données ont été rendues anonymes.[^136]
 
-###### Art. 81 Communication des données utilisées pour la facturation[^136]
+###### Art. 81 Communication des données utilisées pour la facturation[^137]
 
-<sup>1</sup> Aussi longtemps qu’ils ont la possibilité de contester la facture, les clients peuvent exiger de leur fournisseur de services de télécommunication qu’il leur communique, ponctuellement ou de manière permanente à l’occasion de l’établissement de chaque facture, toutes les données utilisées pour la facturation. Si les numéros d’appel de raccordements appelants sont utilisés pour la facturation, ils doivent être indiqués sans les quatre derniers chiffres.[^137]
+<sup>1</sup> Aussi longtemps qu’ils ont la possibilité de contester la facture, les clients peuvent exiger de leur fournisseur de services de télécommunication qu’il leur communique, ponctuellement ou de manière permanente à l’occasion de l’établissement de chaque facture, toutes les données utilisées pour la facturation. Si les numéros d’appel de raccordements appelants sont utilisés pour la facturation, ils doivent être indiqués sans les quatre derniers chiffres.[^138]
 
-<sup>2</sup> Les données ne peuvent pas être communiquées en cas d’appels aux services visés aux art. 28*a* et 31*b* ORAT[^138].[^139]
+<sup>2</sup> Les données ne peuvent pas être communiquées en cas d’appels aux services visés aux art. 28*a* et 31*b* ORAT[^139].[^140]
 
 <sup>3</sup> Les données doivent être fournies sur demande pour les raccordements avec prépaiement des frais de communications pendant un mois à compter de la comptabilisation du prix.
 
 <sup>4</sup> Lorsque les clients contestent ou ne paient pas dans les délais la facture d’un service à valeur ajoutée, le fournisseur de services de télécommunication peut communiquer au fournisseur de services à valeur ajoutée concerné les données personnelles de ces clients dont il dispose et qui sont nécessaires à l’obtention du paiement des sommes dues.
 
-###### Art. 82[^140] Communication des données en cas de communications abusives et de publicité déloyale
+###### Art. 82[^141] Communication des données en cas de communications abusives et de publicité déloyale
 
 <sup>1</sup>
 
-Lorsqu’un client établit de manière vraisemblable, par écrit, qu’il a reçu des communications abusives ou de la publicité déloyale au sens de l’art. 3, al. 1, let. o, u ou v, de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)[^141], le fournisseur de services de télécommunication doit lui communiquer les données suivantes, pour autant qu’il en dispose:
+Lorsqu’un client établit de manière vraisemblable, par écrit, qu’il a reçu des communications abusives ou de la publicité déloyale au sens de l’art. 3, al. 1, let. o, u ou v, de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)[^142], le fournisseur de services de télécommunication doit lui communiquer les données suivantes, pour autant qu’il en dispose:
 
 - a. la date, l’heure et la durée des communications ou la date et l’heure des messages;
 - b. les ressources d’adressage ainsi que le nom et l’adresse des titulaires des raccordements ayant servi à établir les communications ou à envoyer la publicité déloyale.
@@ -1260,9 +1260,9 @@ Lorsqu’un client établit de manière vraisemblable, par écrit, qu’il a re�
 
 <sup>3</sup> Lorsque les communications abusives ou les envois de publicité déloyale proviennent d’un client d’un autre fournisseur, tous les fournisseurs impliqués dans la communication doivent livrer les informations requises au fournisseur assujetti à l’obligation de renseigner selon l’al. 1.
 
-###### Art. 83[^142] Lutte contre la publicité déloyale
+###### Art. 83[^143] Lutte contre la publicité déloyale
 
-<sup>1</sup> Les fournisseurs de services de télécommunication sont tenus de protéger leurs clients contre l’envoi de publicité déloyale au sens de l’art. 3, al. 1, let. o, u ou v, LCD[^143], pour autant que cela soit techniquement possible.
+<sup>1</sup> Les fournisseurs de services de télécommunication sont tenus de protéger leurs clients contre l’envoi de publicité déloyale au sens de l’art. 3, al. 1, let. o, u ou v, LCD[^144], pour autant que cela soit techniquement possible.
 
 <sup>2</sup> Pour ce faire, ils exploitent et mettent à la disposition de leurs clients un moyen approprié. Ils les informent lors de la conclusion du contrat ainsi qu’une fois par année des avantages et des désavantages de ce moyen. Les clients doivent pouvoir désactiver et réactiver ce moyen gratuitement et à tout moment.
 
@@ -1280,7 +1280,7 @@ Lorsqu’un client établit de manière vraisemblable, par écrit, qu’il a re�
 
 ###### Art. 84 Identification de la ligne appelante
 
-<sup>1</sup> Lorsque cela est techniquement réalisable à des conditions raisonnables, les fournisseurs de services de télécommunication offrent à leurs clients, par un moyen simple et gratuit, la possibilité de supprimer, pour chaque appel ou en permanence, l’affichage de leur numéro sur l’installation de la personne appelée.[^144]
+<sup>1</sup> Lorsque cela est techniquement réalisable à des conditions raisonnables, les fournisseurs de services de télécommunication offrent à leurs clients, par un moyen simple et gratuit, la possibilité de supprimer, pour chaque appel ou en permanence, l’affichage de leur numéro sur l’installation de la personne appelée.[^145]
 
 <sup>2</sup> Ils doivent indiquer expressément à leurs clients cette possibilité lors de la souscription d’un abonnement.
 
@@ -1290,15 +1290,15 @@ Dans tous les cas, ils doivent afficher le numéro de la personne appelante pour
 
 - a. aux services d’urgence;
 - b. au service de transcription pour malentendants visé à l’art. 15, al. 1, let. e;
-- c. aux numéros des organismes visés à l’art. 90, al. 5.[^145]
+- c. aux numéros des organismes visés à l’art. 90, al. 5.[^146]
 
-<sup>4</sup> Ils ne peuvent désactiver la suppression de l’affichage du numéro que si les appelants ont contacté le service de dépannage de leur propre fournisseur.[^146]
+<sup>4</sup> Ils ne peuvent désactiver la suppression de l’affichage du numéro que si les appelants ont contacté le service de dépannage de leur propre fournisseur.[^147]
 
-<sup>5</sup> Les services visés aux art. 28*a*, 29 et 31*b*ORAT[^147] et les autres organisations reconnues, telles que la police militaire ou la police des transports, peuvent demander à l’OFCOM l’affichage du numéro de la personne appelante.[^148]
+<sup>5</sup> Les services visés aux art. 28*a*, 29 et 31*b*ORAT[^148] et les autres organisations reconnues, telles que la police militaire ou la police des transports, peuvent demander à l’OFCOM l’affichage du numéro de la personne appelante.[^149]
 
-<sup>6</sup> L’OFCOM fixe la date à partir de laquelle le numéro doit être affiché.[^149]
+<sup>6</sup> L’OFCOM fixe la date à partir de laquelle le numéro doit être affiché.[^150]
 
-<sup>7</sup> Il publie la liste des services et organisations visés à l’al. 5 dont la demande a été approuvée ainsi que la date fixée en vertu de l’al. 6.[^150]
+<sup>7</sup> Il publie la liste des services et organisations visés à l’al. 5 dont la demande a été approuvée ainsi que la date fixée en vertu de l’al. 6.[^151]
 
 ###### Art. 85 Identification de la ligne connectée
 
@@ -1318,21 +1318,21 @@ Lorsque cela est techniquement réalisable à des conditions raisonnables, les f
 
 ###### Art. 88 Annuaires
 
-<sup>1</sup> Les clients figurant dans un annuaire ont le droit d’y faire mentionner clairement qu’ils ne souhaitent pas recevoir de messages publicitaires de personnes avec lesquelles ils n’entretiennent aucune relation commerciale, et que les données les concernant ne peuvent pas être communiquées à des fins de prospection publicitaire directe.[^151]
+<sup>1</sup> Les clients figurant dans un annuaire ont le droit d’y faire mentionner clairement qu’ils ne souhaitent pas recevoir de messages publicitaires de personnes avec lesquelles ils n’entretiennent aucune relation commerciale, et que les données les concernant ne peuvent pas être communiquées à des fins de prospection publicitaire directe.[^152]
 
-<sup>2 et <sup>3</sup></sup> …[^152]
+<sup>2 et <sup>3</sup></sup> …[^153]
 
 <sup>4</sup> Le fournisseur d’un annuaire en ligne doit prendre les mesures techniques et organisationnelles appropriées pour empêcher que le contenu d’un enregistrement ou d’une partie de l’annuaire soit modifié ou effacé par une personne non autorisée.
 
-###### Art. 89[^153] Législation sur la protection des données
+###### Art. 89[^154] Législation sur la protection des données
 
-Dans la mesure où la présente ordonnance ne contient pas de disposition particulière, la loi fédérale du 25 septembre 2020 sur la protection des données[^154] est applicable.
+Dans la mesure où la présente ordonnance ne contient pas de disposition particulière, la loi fédérale du 25 septembre 2020 sur la protection des données[^155] est applicable.
 
-###### Art. 89a[^155] Informations relatives à la protection des enfants et des jeunes
+###### Art. 89a[^156] Informations relatives à la protection des enfants et des jeunes
 
 Les fournisseurs d’accès à Internet informent leurs clients des possibilités de protéger les enfants et les jeunes sur Internet. Ils les soutiennent individuellement dans l’utilisation des moyens de protection concrets.
 
-###### Art. 89b[^156] Pornographie interdite
+###### Art. 89b[^157] Pornographie interdite
 
 <sup>1</sup> Les fournisseurs d’accès à Internet veillent à ce qu’ils puissent recevoir les notifications de l’Office fédéral de la police selon l’art. 46*a*, al. 3, première phrase, LTC. Ils mettent immédiatement en place dans leurs systèmes les mesures nécessaires découlant de ces notifications.
 
@@ -1340,9 +1340,9 @@ Les fournisseurs d’accès à Internet informent leurs clients des possibilité
 
 # Chapitre 10 Intérêts nationaux importants
 
-## Section 1 Prestations de sécurité[^157]
+## Section 1 Prestations de sécurité[^158]
 
-###### Art. 90[^158] Prestations
+###### Art. 90[^159] Prestations
 
 <sup>1</sup>
 
@@ -1359,17 +1359,17 @@ Les fournisseurs de services de télécommunication peuvent être amenés à off
 
 <sup>5</sup> Sur demande des organismes habilités, l’OFCOM désigne les numéros pour lesquels la localisation des appels doit être garantie. Pour les numéros ainsi désignés, ces organismes ont accès au service mentionné à l’art. 29*b*.
 
-###### Art. 91[^159]
+###### Art. 91[^160]
 
 ###### Art. 92 Désignation des fournisseurs
 
-<sup>1</sup> Les organismes visés à l’art. 47, al. 1, LTC[^160] commandent, sur une base contractuelle, les prestations dont ils ont besoin auprès des fournisseurs de services de télécommunication de leur choix.[^161]
+<sup>1</sup> Les organismes visés à l’art. 47, al. 1, LTC[^161] commandent, sur une base contractuelle, les prestations dont ils ont besoin auprès des fournisseurs de services de télécommunication de leur choix.[^162]
 
-<sup>2</sup> Si, dans le cadre d’un appel d’offres public, aucune offre n’est déposée, ils peuvent demander à l’OFCOM, en lui communiquant les documents de l’appel d’offres, de contraindre des fournisseurs à leur offrir les prestations dont ils ont besoin.[^162]
+<sup>2</sup> Si, dans le cadre d’un appel d’offres public, aucune offre n’est déposée, ils peuvent demander à l’OFCOM, en lui communiquant les documents de l’appel d’offres, de contraindre des fournisseurs à leur offrir les prestations dont ils ont besoin.[^163]
 
 <sup>3</sup> Le Conseil fédéral peut obliger les fournisseurs de services de télécommunication dont les installations ou les services sont essentiels dans des situations extraordinaires à s’organiser en prévision de telles situations.
 
-###### Art. 93[^163] Indemnisation
+###### Art. 93[^164] Indemnisation
 
 <sup>1</sup> L’indemnisation des fournisseurs de services de télécommunication pour leurs prestations est réglée par contrat avec les organismes visés à l’art. 47, al. 1, LTC. À cet égard, il convient en principe de tenir compte des prix courants des prestations sollicitées.
 
@@ -1381,7 +1381,7 @@ Les fournisseurs de services de télécommunication peuvent être amenés à off
 
 ## Section 2 Restrictions des télécommunications
 
-###### Art. 94[^164] Mesures dans le domaine de la communication de sécurité[^165]
+###### Art. 94[^165] Mesures dans le domaine de la communication de sécurité[^166]
 
 <sup>1</sup> Pour autant que la technique choisie le permette, le DETEC peut ordonner, dans des situations extraordinaires, que les télécommunications civiles soient limitées aux organismes visés à l’art. 47, al. 1, LTC.
 
@@ -1389,7 +1389,7 @@ Les fournisseurs de services de télécommunication peuvent être amenés à off
 
 <sup>3</sup> Les fournisseurs de services de télécommunication peuvent limiter les télécommunications civiles en faveur des organismes visés à l’art. 47, al. 1, LTC pour 36 heures au maximum lorsqu’ils constatent une surcharge de leur réseau. Ils en informent l’OFCOM immédiatement.
 
-###### Art. 94a[^166] Mesures destinées à la radiocommunication mobile en cas de pannes d’électricité
+###### Art. 94a[^167] Mesures destinées à la radiocommunication mobile en cas de pannes d’électricité
 
 <sup>1</sup> En cas de panne d’électricité, les concessionnaires de radiocommunication mobile ne peuvent restreindre les télécommunications mobiles que dans la mesure où cela est nécessaire.
 
@@ -1417,7 +1417,7 @@ Ils ne peuvent pas non plus restreindre les services de tiers ci-après fournis 
 
 <sup>6</sup> Les fournisseurs de services visés à l’al. 5 doivent informer les concessionnaires de radiocommunication mobile sur les services qu’ils ne peuvent pas restreindre.
 
-###### Art. 94b[^167] Point de contact
+###### Art. 94b[^168] Point de contact
 
 <sup>1</sup>
 
@@ -1428,13 +1428,13 @@ Les concessionnaires de radiocommunication mobile doivent disposer d’un point 
 
 <sup>2</sup> Ils doivent publier les coordonnées de leur point de contact.
 
-###### Art. 95[^168] Mesures préparatoires
+###### Art. 95[^169] Mesures préparatoires
 
 <sup>1</sup> La Commission fédérale de la télématique dans le domaine du sauvetage et de la sécurité prépare les mesures prévues à l’art. 94, al. 1 et 2, en collaboration avec les fournisseurs de services de télécommunication.
 
 <sup>2</sup> La Confédération prend en charge les frais des mesures préparatoires pour autant que les limitations prévues à l’art. 94 n’apportent pas d’avantages commerciaux aux fournisseurs.
 
-## Section 3[^169] Signalement de perturbations
+## Section 3[^170] Signalement de perturbations
 
 ###### Art. 96
 
@@ -1442,7 +1442,7 @@ Les concessionnaires de radiocommunication mobile doivent disposer d’un point 
 
 <sup>2</sup> La Centrale nationale d’alarme informe l’OFCOM des perturbations qui lui sont signalées.
 
-## Section 4[^170] Manipulation non autorisée d’installations de télécommunication
+## Section 4[^171] Manipulation non autorisée d’installations de télécommunication
 
 ###### Art. 96a Mesures de sécurité
 
@@ -1461,11 +1461,11 @@ Lorsqu’ils mettent à la disposition de leurs clients des installations de té
 
 Les fournisseurs d’accès à Internet exploitent un service qui recueille les signalements de manipulations non autorisées d’installations de télécommunication par des transmissions au moyen de techniques de télécommunication. Ils prennent les mesures défensives appropriées dans un délai raisonnable.
 
-###### Art. 96c[^171] Exécution
+###### Art. 96c[^172] Exécution
 
 L’OFCOM exécute les dispositions de la présente section en collaboration avec l’Office fédéral de la cybersécurité.
 
-## Section 5[^172] Sécurité des réseaux et des services des concessionnaires de radiocommunication mobile
+## Section 5[^173] Sécurité des réseaux et des services des concessionnaires de radiocommunication mobile
 
 ###### Art. 96d Application
 
@@ -1489,7 +1489,7 @@ Les art. 96*e* à 96*g* s’appliquent aux réseaux de radiocommunication mobile
 
 <sup>2</sup> S’il existe un soupçon fondé de violation du droit et que cela s’avère nécessaire pour constater les faits, l’OFCOM peut obliger les concessionnaires de radiocommunication mobile à se soumettre à leurs frais à un audit réalisé par un organisme qualifié ou à faire contrôler leurs installations de télécommunication.
 
-## Section 6[^173] Disponibilité des réseaux et services des concessionnaires de radiocommunication mobile en cas de perturbation de l’approvisionnement en électricité
+## Section 6[^174] Disponibilité des réseaux et services des concessionnaires de radiocommunication mobile en cas de perturbation de l’approvisionnement en électricité
 
 ###### Art. 96h Obligation de préparation et étendue de la garantie
 
@@ -1519,7 +1519,7 @@ S’il existe un soupçon fondé qu’un concessionnaire de radiocommunication m
 
 <sup>2</sup> Il assure la collecte et le traitement des données, ainsi que l’ensemble des travaux statistiques dans le cadre de l’al. 1.
 
-<sup>3</sup> Il collabore et coordonne ses travaux statistiques avec l’Office fédéral de la statistique en application de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^174].[^175]
+<sup>3</sup> Il collabore et coordonne ses travaux statistiques avec l’Office fédéral de la statistique en application de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^175].[^176]
 
 ###### Art. 98 Données collectées par l’OFCOM
 
@@ -1582,9 +1582,9 @@ Les personnes chargées des travaux statistiques sont tenues de garder le secret
 
 ###### Art. 104
 
-<sup>1</sup> Les fournisseurs de services de télécommunication internationaux ou les fournisseurs dont les services sont susceptibles de causer des brouillages préjudiciables ont le statut «d’exploitation reconnue» au sens de l’art. 19 de la Convention de l’Union internationale des télécommunications du 22 décembre 1992[^176] (Convention de l’UIT).
+<sup>1</sup> Les fournisseurs de services de télécommunication internationaux ou les fournisseurs dont les services sont susceptibles de causer des brouillages préjudiciables ont le statut «d’exploitation reconnue» au sens de l’art. 19 de la Convention de l’Union internationale des télécommunications du 22 décembre 1992[^177] (Convention de l’UIT).
 
-<sup>2</sup> Le Secrétaire général de l’Union internationale des télécommunications (UIT) peut reconnaître comme membres des Secteurs au sens de l’art. 19 de la Convention de l’UIT tout autre fournisseur de services de télécommunication ainsi que toute autre organisation ou institution ayant son siège ou son activité commerciale en Suisse, s’ils garantissent qu’ils satisfont aux exigences de l’UIT.[^177]
+<sup>2</sup> Le Secrétaire général de l’Union internationale des télécommunications (UIT) peut reconnaître comme membres des Secteurs au sens de l’art. 19 de la Convention de l’UIT tout autre fournisseur de services de télécommunication ainsi que toute autre organisation ou institution ayant son siège ou son activité commerciale en Suisse, s’ils garantissent qu’ils satisfont aux exigences de l’UIT.[^178]
 
 # Chapitre 13 Dispositions finales
 
@@ -1600,31 +1600,31 @@ Les personnes chargées des travaux statistiques sont tenues de garder le secret
 
 ###### Art. 106 Abrogation du droit en vigueur
 
-L’ordonnance du 31 octobre 2001 sur les services de télécommunication[^178] est abrogée.
+L’ordonnance du 31 octobre 2001 sur les services de télécommunication[^179] est abrogée.
 
-###### Art. 106a[^179] Abrogation d’un autre acte
+###### Art. 106a[^180] Abrogation d’un autre acte
 
-L’ordonnance du DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées[^180] est abrogée.
+L’ordonnance du DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées[^181] est abrogée.
 
 ###### Art. 107 Modification du droit en vigueur
 
-…[^181]
+…[^182]
 
 ## Section 3 Dispositions transitoires
 
-###### Art. 108[^182]
+###### Art. 108[^183]
 
-###### Art. 108a[^183]
+###### Art. 108a[^184]
 
-###### Art. 108b[^184] Disposition transitoire relative à la modification du 18 novembre 2020
+###### Art. 108b[^185] Disposition transitoire relative à la modification du 18 novembre 2020
 
 Les fournisseurs de services à valeur ajoutée qui n’ont ni leur siège ni un établissement en Suisse au moment de l’entrée en vigueur de la présente ordonnance doivent indiquer un siège ou un établissement en Suisse dans un délai de six mois.
 
-###### Art. 108c[^185] Dispositions transitoires sur la modification du 16 novembre 2022
+###### Art. 108c[^186] Dispositions transitoires sur la modification du 16 novembre 2022
 
 L’art. 96*a*, al. 2 et 3, doit être mis en oeuvre au plus tard le 1<sup>er</sup> janvier 2024.
 
-###### Art. 108d[^186] Dispositions transitoires relatives à la modification du 14 janvier 2026
+###### Art. 108d[^187] Dispositions transitoires relatives à la modification du 14 janvier 2026
 
 <sup>1</sup> Les concessionnaires de radiocommunication mobile ont jusqu’au 31 janvier 2031 pour mettre en œuvre les mesures énumérées à l’art. 96*h* concernant les services d’appel d’urgence, et jusqu’au 31 janvier 2034 pour mettre en œuvre les mesures concernant les autres services.
 
@@ -1635,7 +1635,7 @@ Ils sont tenus de remettre à l’OFCOM:
 - a. un plan de mise en œuvre des mesures énumérées aux art. 94*a*, 96*h* et 96*i* au plus tard le 31 janvier 2027;
 - b. un rapport annuel intermédiaire, la première fois le 31 janvier 2028, et la dernière fois le 31 janvier 2034.
 
-###### Art. 108e[^187] Disposition transitoire relative à la modification du 6 mai 2026
+###### Art. 108e[^188] Disposition transitoire relative à la modification du 6 mai 2026
 
 <sup>1</sup>
 
@@ -1649,7 +1649,7 @@ Les fournisseurs du service téléphonique public sont tenus de remplir les cond
 
 <sup>3</sup> Les services d’aide et de conseil qui souhaitent continuer à utiliser la localisation et les fonctionnalités de localisation des appareils ainsi que le droit de forcer l’affichage du numéro appelant déposent une demande conformément aux art. 29, al. 3, et 84, al. 5, au plus tard 6 mois après l’entrée en vigueur de la présente modification. S’il rejette la demande, l’OFCOM fixe la date à partir de laquelle la localisation doit être désactivée. La désactivation doit intervenir au plus tard 24 mois après l’entrée en vigueur de la présente modification. Jusqu’à la date de désactivation, les services d’aide et de conseil peuvent continuer à utiliser la localisation, et les fournisseurs du service téléphonique public restent tenus de la garantir.
 
-<sup>4</sup> Pendant les 12 mois suivant l’entrée en vigueur de la présente modification, les fournisseurs du service téléphonique public assurent la localisation des numéros pour lesquels celle-ci doit être garantie conformément à l’art. 29, al. 3, OST figurant dans la version du 1<sup>er</sup> janvier 2021[^188]. Ils désactivent la localisation au plus tard 6 mois après l’expiration de ce délai.
+<sup>4</sup> Pendant les 12 mois suivant l’entrée en vigueur de la présente modification, les fournisseurs du service téléphonique public assurent la localisation des numéros pour lesquels celle-ci doit être garantie conformément à l’art. 29, al. 3, OST figurant dans la version du 1<sup>er</sup> janvier 2021[^189]. Ils désactivent la localisation au plus tard 6 mois après l’expiration de ce délai.
 
 ## Section 4 Entrée en vigueur
 
@@ -1796,56 +1796,57 @@ Les fournisseurs du service téléphonique public sont tenus de remplir les cond
 [^133]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^134]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^135]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^136]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^137]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4161).
-[^138]: RS 784.104
-[^139]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
-[^140]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 6183).
-[^141]: RS 241
-[^142]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 6183).
-[^143]: RS 241
-[^144]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
+[^136]: Erratum du 18 déc. 2026, ne concerne que le texte italien (RO 2026 777).
+[^137]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^138]: Nouvelle teneur selon le ch. I de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4161).
+[^139]: RS 784.104
+[^140]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
+[^141]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 6183).
+[^142]: RS 241
+[^143]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er juil. 2021 (RO 2020 6183).
+[^144]: RS 241
 [^145]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
-[^146]: Introduit par le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
-[^147]: RS 784.104
-[^148]: Introduit par le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
+[^146]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
+[^147]: Introduit par le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
+[^148]: RS 784.104
 [^149]: Introduit par le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
 [^150]: Introduit par le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
-[^151]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^152]: Abrogés par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4161).
-[^153]: Nouvelle teneur selon l’annexe 2 ch. II 87 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^154]: RS 235.1
-[^155]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^151]: Introduit par le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
+[^152]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^153]: Abrogés par le ch. I de l’O du 5 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4161).
+[^154]: Nouvelle teneur selon l’annexe 2 ch. II 87 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^155]: RS 235.1
 [^156]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^157]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^157]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^158]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^159]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
-[^160]: RS 784.10
-[^161]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
+[^159]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^160]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
+[^161]: RS 784.10
 [^162]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
-[^163]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^163]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
 [^164]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^165]: Nouvelle teneur selon le ch. I de l’O du 14 janv. 2026, en vigueur depuis le 1er mars 2026 (RO 2026 42).
-[^166]: Introduit par le ch. I de l’O du 14 janv. 2026, en vigueur depuis le 1er mars 2026 (RO 2026 42).
+[^165]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^166]: Nouvelle teneur selon le ch. I de l’O du 14 janv. 2026, en vigueur depuis le 1er mars 2026 (RO 2026 42).
 [^167]: Introduit par le ch. I de l’O du 14 janv. 2026, en vigueur depuis le 1er mars 2026 (RO 2026 42).
-[^168]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^169]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
-[^170]: Introduite par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
-[^171]: Nouvelle teneur selon le ch. II 12 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
-[^172]: Introduite par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
-[^173]: Introduite par le ch. I de l’O du 14 janv. 2026, en vigueur depuis le 1er mars 2026 (RO 2026 42).
-[^174]: RS 431.011
-[^175]: Nouvelle teneur selon l’annexe 3 ch. 13 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
-[^176]: RS 0.784.02
-[^177]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^178]: [RO 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
-[^179]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
-[^180]: [RO 1998 483; 2006 4393; 2009 477; 2013 4077]
-[^181]: La mod. peut être consultée au RO 2007 945.
-[^182]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
-[^183]: Introduit par le ch. I de l’O du 2 déc. 2016 (RO 2017 13). Abrogé par le ch. I de l’O du 16 déc. 2022, avec effet au 1er janv. 2024 (RO 2022 849).
-[^184]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^185]: Introduit par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
-[^186]: Introduit par le ch. I de l’O du 14 janv. 2026, en vigueur depuis le 1er mars 2026 (RO 2026 42).
-[^187]: Introduit par le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
-[^188]: RO 2020 6183
+[^168]: Introduit par le ch. I de l’O du 14 janv. 2026, en vigueur depuis le 1er mars 2026 (RO 2026 42).
+[^169]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^170]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
+[^171]: Introduite par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
+[^172]: Nouvelle teneur selon le ch. II 12 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^173]: Introduite par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
+[^174]: Introduite par le ch. I de l’O du 14 janv. 2026, en vigueur depuis le 1er mars 2026 (RO 2026 42).
+[^175]: RS 431.011
+[^176]: Nouvelle teneur selon l’annexe 3 ch. 13 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^177]: RS 0.784.02
+[^178]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^179]: [RO 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
+[^180]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
+[^181]: [RO 1998 483; 2006 4393; 2009 477; 2013 4077]
+[^182]: La mod. peut être consultée au RO 2007 945.
+[^183]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
+[^184]: Introduit par le ch. I de l’O du 2 déc. 2016 (RO 2017 13). Abrogé par le ch. I de l’O du 16 déc. 2022, avec effet au 1er janv. 2024 (RO 2022 849).
+[^185]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^186]: Introduit par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
+[^187]: Introduit par le ch. I de l’O du 14 janv. 2026, en vigueur depuis le 1er mars 2026 (RO 2026 42).
+[^188]: Introduit par le ch. I de l’O du 6 mai 2026, en vigueur depuis le 1er juil. 2026 (RO 2026 243).
+[^189]: RO 2020 6183
