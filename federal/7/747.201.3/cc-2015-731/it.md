@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/731"
 title: "Ordinanza del 14 ottobre 2015 sui requisiti per i motori di battelli nelle acque svizzere (OMBat)"
 short: "OMBat"
 lang: "it"
-version: "2020-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/731/20201208/it/xml/fedlex-data-admin-ch-eli-cc-2015-731-20201208-it-xml-6.xml"
+version: "2026-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/731/20261218/it/xml/fedlex-data-admin-ch-eli-cc-2015-731-20261218-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sui requisiti per i motori di battelli nelle acque svizzere
 
 (OMBat)
 
-del 14 ottobre 2015 (Stato 8 dicembre 2020)
+del 14 ottobre 2015 (Stato 18 dicembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -153,9 +153,9 @@ L’emissione di ossidi di azoto di motori su battelli impiegati per il trasport
 
 <sup>3</sup> Per motori delle categorie IWP, IWA e NRE il rispetto dei requisiti concernenti la limitazione dell’emissione di ossidi di azoto è dimostrato se viene presentato un certificato di omologazione di cui al regolamento UE‑MMNS, dal quale si evince che i valori limite di cui allo stesso regolamento sono rispettati.
 
-<sup>4</sup> All’atto dell’installazione su un battello, già immatricolato e impiegato per il trasporto professionale, di un nuovo motore ad accensione per compressione (nuova motorizzazione) con potenza nominale superiore a 37 kW e il cui numero di particelle supera il valore limite di cui al capoverso 2, è possibile rinunciare a un sistema per la riduzione dell’emissione di particolato se da una valutazione dell’autorità competente la sua installazione risultasse tecnicamente non fattibile.
+<sup>4</sup> All’atto dell’installazione su un battello, già immatricolato e impiegato per il trasporto professionale, di un nuovo motore ad accensione per compressione (nuova motorizzazione), è possibile rinunciare a un sistema per la riduzione dell’emissione di particolato se da una valutazione dell’autorità competente la sua installazione risultasse tecnicamente non fattibile.[^35]
 
-###### Art. 10[^35] Istruzioni per la manutenzione e il funzionamento
+###### Art. 10[^36] Istruzioni per la manutenzione e il funzionamento
 
 Ogni motore e ogni sistema di post-trattamento dei gas di scarico dev’essere accompagnato da istruzioni scritte del fabbricante sulla manutenzione e il funzionamento. Esse devono indicare la modalità d’uso del motore o del sistema di post-trattamento dei gas di scarico, tutti i dati necessari per garantire il corretto funzionamento dei sistemi di controllo delle emissioni nonché gli intervalli tra i lavori di manutenzione importanti per le emissioni e l’entità di tali lavori..
 
@@ -177,7 +177,7 @@ Ogni motore e ogni sistema di post-trattamento dei gas di scarico dev’essere a
 
 ###### Art. 13 In generale
 
-<sup>1</sup> La manutenzione dei motori e dei sistemi di post-trattamento dei gas di scarico di battelli immatricolati deve essere effettuata a intervalli regolari secondo le istruzioni del fabbricante.[^36]
+<sup>1</sup> La manutenzione dei motori e dei sistemi di post-trattamento dei gas di scarico di battelli immatricolati deve essere effettuata a intervalli regolari secondo le istruzioni del fabbricante.[^37]
 
 <sup>2</sup> Tutti i motori di battelli immatricolati devono essere sottoposti a controlli periodici dei gas di scarico.
 
@@ -193,13 +193,13 @@ I motori dotati del sistema diagnostico di bordo II o di un sistema diagnostico 
 
 <sup>2</sup> Se il numero di particelle misurato è superiore al valore comparativo menzionato al capoverso 1, devono essere adottate misure atte a ripristinare il regolare funzionamento del sistema per la riduzione dell’emissione di particolato di cui all’articolo 9 capoverso 3. Finché la loro attuazione non è conclusa, non è consentito mantenere in servizio tali motori.
 
-<sup>3</sup> Per la misurazione del numero di particelle è consentito impiegare solo strumenti di misurazione per nanoparticelle dei motori a combustione. Questi strumenti devono adempiere i requisiti dell’ordinanza del 15 febbraio 2006[^37] sugli strumenti di misurazione e delle relative disposizioni esecutive del Dipartimento federale di giustizia e polizia.
+<sup>3</sup> Per la misurazione del numero di particelle è consentito impiegare solo strumenti di misurazione per nanoparticelle dei motori a combustione. Questi strumenti devono adempiere i requisiti dell’ordinanza del 15 febbraio 2006[^38] sugli strumenti di misurazione e delle relative disposizioni esecutive del Dipartimento federale di giustizia e polizia.
 
 # Sezione 5: Altre disposizioni
 
 ###### Art. 16 Emolumenti dell’UFT
 
-Per l’esecuzione del controllo della produzione e per altri oneri ad esso connessi, l’UFT riscuote emolumenti. Questi ultimi sono fissati conformemente all’ordinanza del 25 novembre 1998[^38] sugli emolumenti dell’UFT.
+Per l’esecuzione del controllo della produzione e per altri oneri ad esso connessi, l’UFT riscuote emolumenti. Questi ultimi sono fissati conformemente all’ordinanza del 25 novembre 1998[^39] sugli emolumenti dell’UFT.
 
 ###### Art. 17 Disposizioni penali
 
@@ -220,7 +220,7 @@ Giusta l’articolo 48 della legge federale del 3 ottobre 1975 sulla navigazione
 
 <sup>1</sup> Il DATEC emana le disposizioni esecutive relative alla presente ordinanza, segnatamente per quanto concerne l’esecuzione dei controlli periodici dei gas di scarico, la misurazione del numero di particelle di motori dotati di un sistema di filtri antiparticolato e la loro periodicità. In casi particolari, esso può consentire deroghe a singole disposizioni, sempreché sia mantenuto il loro scopo.
 
-<sup>2</sup> Il DATEC emana istruzioni relative all’esecuzione delle disposizioni concernenti l’equipaggiamento successivo con sistemi di post-trattamento dei gas di scarico in caso di nuova motorizzazione di battelli impiegati per il trasporto professionale.[^39]
+<sup>2</sup> Il DATEC emana istruzioni relative all’esecuzione delle disposizioni concernenti l’equipaggiamento successivo con sistemi di post-trattamento dei gas di scarico in caso di nuova motorizzazione di battelli impiegati per il trasporto professionale.[^40]
 
 ###### Art. 19 Disposizioni transitorie
 
@@ -229,22 +229,22 @@ Giusta l’articolo 48 della legge federale del 3 ottobre 1975 sulla navigazione
 È consentito mantenere in servizio i motori di battelli immatricolati sempreché i controlli periodici dei gas di scarico non rivelino criticità, e:
 
 - a. siano rispettate le condizioni in base alle quali sono stati rilasciati la necessaria dichiarazione di conformità o il certificato di omologazione per i gas di scarico;
-- b. ai fini dell’immatricolazione, tali motori siano stati considerati come masserizie di trasloco secondo l’allegato 5 dell’ordinanza del 13 dicembre 1993[^40] sulle prescrizioni in materia di gas di scarico dei motori di battelli nelle acque svizzere; oppure
+- b. ai fini dell’immatricolazione, tali motori siano stati considerati come masserizie di trasloco secondo l’allegato 5 dell’ordinanza del 13 dicembre 1993[^41] sulle prescrizioni in materia di gas di scarico dei motori di battelli nelle acque svizzere; oppure
 - c. la potenza di tali motori sia uguale o inferiore a 3 kW, i motori siano stati importati o fabbricati in Svizzera prima del 1° giugno 2007 e non si tratti di motori ad accensione comandata a due tempi.
 
-<sup>2</sup> I motori importati o fabbricati in Svizzera prima del 31 dicembre 1994 possono continuare a essere messi in servizio. Sono esclusi da tale disposizione i motori ad accensione comandata a due tempi.[^41]
+<sup>2</sup> I motori importati o fabbricati in Svizzera prima del 31 dicembre 1994 possono continuare a essere messi in servizio. Sono esclusi da tale disposizione i motori ad accensione comandata a due tempi.[^42]
 
-<sup>3</sup> I motori che dispongono di una dichiarazione di conformità rilasciata in base alla direttiva 94/25/CE[^42] e che sono stati immessi in commercio o messi in servizio nell’UE o in Svizzera prima del 18 gennaio 2017, possono continuare a essere messi a disposizione sul mercato o messi in servizio in Svizzera.[^43] Sono esclusi da tale disposizione i motori ad accensione comandata a due tempi che non rispettano i valori limite dei gas di scarico stabiliti nella direttiva summenzionata per i motori ad accensione comandata a quattro tempi.
+<sup>3</sup> I motori che dispongono di una dichiarazione di conformità rilasciata in base alla direttiva 94/25/CE[^43] e che sono stati immessi in commercio o messi in servizio nell’UE o in Svizzera prima del 18 gennaio 2017, possono continuare a essere messi a disposizione sul mercato o messi in servizio in Svizzera.[^44] Sono esclusi da tale disposizione i motori ad accensione comandata a due tempi che non rispettano i valori limite dei gas di scarico stabiliti nella direttiva summenzionata per i motori ad accensione comandata a quattro tempi.
 
 <sup>4</sup> I motori fuoribordo ad accensione comandata con una potenza uguale o inferiore a 15 kW, che sono stati fabbricati da piccole o medie imprese e che dispongono di una dichiarazione di conformità rilasciata in base alla direttiva 94/25/CE, possono essere messi a disposizione sul mercato o messi in servizio in Svizzera fino al 18 gennaio 2020. Sono esclusi da tale disposizione i motori ad accensione comandata a due tempi che non rispettano i valori limite dei gas di scarico stabiliti nella direttiva summenzionata per i motori ad accensione comandata a quattro tempi.
 
-###### Art. 19a[^44] Disposizioni transitorie della modifica del 19 febbraio 2020
+###### Art. 19a[^45] Disposizioni transitorie della modifica del 19 febbraio 2020
 
 <sup>1</sup> È consentito mantenere in servizio i motori e i sistemi di post-trattamento dei gas di scarico messi in servizio prima dell’entrata in vigore delle modifiche del 1° aprile 2020 secondo le disposizioni previgenti della presente ordinanza sempreché rispettino i requisiti vigenti fino alla modifica.
 
 <sup>2</sup> Per motori su battelli destinati a essere impiegati per il trasporto professionale e già impostati al momento dell’entrata in vigore delle modifiche del 1° aprile 2020 si applica il diritto previgente.
 
-<sup>3</sup> I motori che dispongono di un certificato di omologazione ai sensi della direttiva 97/68/CE[^45], del capitolo 8a del regolamento del 18 maggio 1994[^46] per l’ispezione dei battelli del Reno (RIBR) per i motori ad accensione per compressione o dell’allegato C RNC e che sono stati immessi in commercio nell’UE prima dell’entrata in vigore delle modifiche del 1° aprile 2020 possono continuare a essere messi a disposizione sul mercato o messi in servizio in Svizzera fino al 31 marzo 2022. Sono fatte salve le disposizioni di cui all’articolo 9 capoverso 4 concernenti l’equipaggiamento successivo con sistemi di filtri antiparticolato.
+<sup>3</sup> I motori che dispongono di un certificato di omologazione ai sensi della direttiva 97/68/CE[^46], del capitolo 8a del regolamento del 18 maggio 1994[^47] per l’ispezione dei battelli del Reno (RIBR) per i motori ad accensione per compressione o dell’allegato C RNC e che sono stati immessi in commercio nell’UE prima dell’entrata in vigore delle modifiche del 1° aprile 2020 possono continuare a essere messi a disposizione sul mercato o messi in servizio in Svizzera fino al 31 marzo 2022. Sono fatte salve le disposizioni di cui all’articolo 9 capoverso 4 concernenti l’equipaggiamento successivo con sistemi di filtri antiparticolato.
 
 <sup>4</sup> I motori che dispongono di un certificato di omologazione ai sensi della direttiva 97/68/CE, del capitolo 8*a* RIBR per i motori ad accensione per compressione o dell’allegato C RNC e che sono stati immessi in commercio in Svizzera prima dell’entrata in vigore delle modifiche del 1° aprile 2020 possono continuare a essere messi a disposizione sul mercato o messi in servizio in Svizzera. Sono fatte salve le disposizioni di cui all’articolo 9 capoverso 4 concernenti l’equipaggiamento successivo con sistemi di filtri antiparticolato.
 
@@ -252,7 +252,7 @@ Giusta l’articolo 48 della legge federale del 3 ottobre 1975 sulla navigazione
 
 ###### Art. 20 Abrogazione di un altro atto normativo
 
-L’ordinanza del 13 dicembre 1993[^47] sulle prescrizioni in materia di gas di scarico dei motori di battelli nelle acque svizzere è abrogata.
+L’ordinanza del 13 dicembre 1993[^48] sulle prescrizioni in materia di gas di scarico dei motori di battelli nelle acque svizzere è abrogata.
 
 ###### Art. 21 Entrata in vigore
 
@@ -261,14 +261,14 @@ La presente ordinanza entra in vigore il 15 febbraio 2016.
 [^1]: RS 747.201
 [^2]: Regolamento (CE) n. 715/2007 del Parlamento europeo e del Consiglio, del 20 giugno 2007, relativo all’omologazione dei veicoli a motore riguardo alle emissioni dai veicoli passeggeri e commerciali leggeri (Euro 5 ed Euro 6) e all’ottenimento di informazioni sulla riparazione e la manutenzione del veicolo, GU L 171 del 29.6.2007, pag. 1; modificato da ultimo dal regolamento (UE) n. 45/2015, GU L 9 del 15.1.2015, pag. 1.
 [^3]: Regolamento (CE) n. 692/2008 della Commissione, del 18 luglio 2008, recante attuazione e modifica del regolamento (CE) n. 715/2007 del Parlamento europeo e del Consiglio relativo all’omologazione dei veicoli a motore riguardo alle emissioni dai veicoli passeggeri e commerciali leggeri (EUR 5 ed EUR 6) e all’ottenimento di informazioni per la riparazione e la manutenzione del veicolo, GU L 199 del 28.7.2008; modificato da ultimo dal regolamento (UE) n. 136/2014, GU L 43 del 13.2.2014, pag. 12.
-[^4]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
+[^4]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
 [^5]: Questa norma può essere consultata od ottenuta presso l’Associazione svizzera di normazione (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch.
 [^6]: Questa norma può essere consultata od ottenuta presso l’Associazione svizzera di normazione (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch.
 [^7]: RS 745.1
-[^8]: Introdotta dal n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
-[^9]: Introdotta dal n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
+[^8]: Introdotta dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
+[^9]: Introdotta dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
 [^10]: Regolamento (UE) 2016/1628 del Parlamento europeo e del Consiglio, del 14 settembre 2016, relativo alle prescrizioni in materia di limiti di emissione di inquinanti gassosi e particolato inquinante e di omologazione per i motori a combustione interna destinati alle macchine mobili non stradali, e che modifica i regolamenti (UE) n. 1024/2012 e (UE) n. 167/2013 e modifica e abroga la direttiva 97/68/CE, versione della GU L 252 del 16.9.2016, pag. 53.
-[^11]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
+[^11]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
 [^12]: RS 747.201.1
 [^13]: Direttiva 2013/53/UE del Parlamento europeo e del Consiglio, del 20 novembre 2013, relativa alle imbarcazioni da diporto e alle moto d’acqua e che abroga la direttiva 94/25/CE, GU L 354, del 28.12.2013, pag. 90.
 [^14]: La correzione dell’8 dic. 2020 concerne soltanto il testo tedesco (RU 2020 5369).
@@ -276,32 +276,33 @@ La presente ordinanza entra in vigore il 15 febbraio 2016.
 [^16]: Cfr. nota a piè di pagina relativa all’art. 2 lett. p.
 [^17]: IWA = Inland Waterway Auxiliary, motori per la propulsione di gruppi ausiliari su battelli destinati al trasporto professionale.
 [^18]: NRE = Nonroad Engines; motori industriali con una potenza di riferimento inferiore a 560 kW utilizzati al posto di quelli rispondenti alla fase V delle categorie IWP e IWA.
-[^19]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
+[^19]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
 [^20]: Regolamento (CE) n. 595/2009 del Parlamento europeo e del Consiglio, del 18 giugno 2009, relativo all’omologazione dei veicoli a motore e dei motori riguardo alle emissioni dei veicoli pesanti (euro VI) e all’accesso alle informazioni relative alla riparazione e alla manutenzione del veicolo e che modifica il regolamento (CE) n. 715/2007 e la direttiva 2007/46/CE e che abroga le direttive 80/1269/CEE, 2005/55/CE e 2005/78/CE, GU L 188 del 18.7.2009, pag. 1; versione della GU L 47 del 18.2.2014, pag. 1.
 [^21]: La serie 06 del regolamento UNECE n. 49 può essere scaricata gratuitamente dal sito Internet della Commissione economica per l’Europa delle Nazioni Unite (UN/ECE): www.unece.org > Our work > Transport > Areas of Work > Vehicle regulations > Agreement and regulations > UN Regulations 1958 > Regs 41–60.
 [^22]: RS 747.223.1
 [^23]: Cfr. nota a piè di pagina relativa all’art. 2 lett. p.
-[^24]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
-[^25]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
+[^24]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
+[^25]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
 [^26]: Il programma può essere consultato gratuitamente alla pagina Internet della United Nations Economic Commission for Europe (UN/ECE) www.unece.org > Our work > Transport > Areas of work > Vehicle Regulations > Working parties and documents > Working party on pollution and energy (GRPE) > Informal groups > Particle Measurement Programme (PMP) > PMP Previous sessions > 22nd session.
 [^27]: Questa norma può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^28]: L’elenco attuale dei filtri antiparticolato è disponibile gratuitamente sul sito Internet dell’Ufficio federale dell’ambiente alla pagina: www.bafu.admin.ch > Aria > Misure > Traffico ferroviario, navale & aereo > Prescrizioni sui gas di scarico > Elenco dei filtri antiparticolato.
 [^29]: Cfr. nota a piè di pagina relativa all’art. 2 lett. p.
-[^30]: Introdotto dal n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
-[^31]: Introdotto dal n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
-[^32]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
-[^33]: Introdotto dal n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
+[^30]: Introdotto dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
+[^31]: Introdotto dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
+[^32]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
+[^33]: Introdotto dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
 [^34]: Cfr. nota a piè di pagina relativa all’art. 2 lett. p.
-[^35]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
-[^36]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
-[^37]: RS 941.210
-[^38]: RS 742.102
-[^39]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
-[^40]: [RU 1993 3333, 1997 558, 1999 754, 2006 4705, 2007 2313, 2008 301]
-[^41]: La correzione del 26 gen. 2016 concerne soltanto il testo francese (RU 2016 381).
-[^42]: Direttiva 94/25/CE del Parlamento europeo e del Consiglio, del 16 giugno 1994, sul ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati membri riguardanti le imbarcazioni da diporto, GU L 164 del 30.6.1994, pag. 15; modificata da ultimo dalla direttiva 2003/44/CE, GU L 214 del 26.8.2003, pag. 18.
-[^43]: La correzione del 31 dic. 2015 concerne soltanto il testo francese (RU 2015 6003).
-[^44]: Introdotto dal n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
-[^45]: Direttiva 97/68/CE del Parlamento europeo e del Consiglio, del 16 dicembre 1997, concernente il ravvicinamento delle legislazioni degli Stati membri relative ai provvedimenti da adottare contro l’emissione di inquinanti gassosi e particolato inquinante prodotti dai motori a combustione interna destinati all’installazione su macchine mobili non stradali, GU L 59 del 27.2.1998, pag. 1) (abrogata con Regolamento (UE) 2016/1628, GU L 252 del 16.9.2016, pag. 53).
-[^46]: RS 747.224.131
-[^47]: [RU 1993 3333, 1997 558, 1999 754 all. n. 7, 2006 4705 n. II 71, 2007 2313, 2008 301].
+[^35]: Correzione del 18 dic. 2026 (RU 2026 776).
+[^36]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
+[^37]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
+[^38]: RS 941.210
+[^39]: RS 742.102
+[^40]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
+[^41]: [RU 1993 3333, 1997 558, 1999 754, 2006 4705, 2007 2313, 2008 301]
+[^42]: La correzione del 26 gen. 2016 concerne soltanto il testo francese (RU 2016 381).
+[^43]: Direttiva 94/25/CE del Parlamento europeo e del Consiglio, del 16 giugno 1994, sul ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati membri riguardanti le imbarcazioni da diporto, GU L 164 del 30.6.1994, pag. 15; modificata da ultimo dalla direttiva 2003/44/CE, GU L 214 del 26.8.2003, pag. 18.
+[^44]: La correzione del 31 dic. 2015 concerne soltanto il testo francese (RU 2015 6003).
+[^45]: Introdotto dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 715).
+[^46]: Direttiva 97/68/CE del Parlamento europeo e del Consiglio, del 16 dicembre 1997, concernente il ravvicinamento delle legislazioni degli Stati membri relative ai provvedimenti da adottare contro l’emissione di inquinanti gassosi e particolato inquinante prodotti dai motori a combustione interna destinati all’installazione su macchine mobili non stradali, GU L 59 del 27.2.1998, pag. 1) (abrogata con Regolamento (UE) 2016/1628, GU L 252 del 16.9.2016, pag. 53).
+[^47]: RS 747.224.131
+[^48]: [RU 1993 3333, 1997 558, 1999 754 all. n. 7, 2006 4705 cifra II n. 71, 2007 2313, 2008 301].
