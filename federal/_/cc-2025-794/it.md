@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/794"
 title: "Ordinanza del DFI del 28 novembre 2025 concernente l’autorizzazione speciale per la lotta antiparassitaria in generale (OALPar)"
 short: "OALPar"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/794/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2025-794-20260101-it-xml.xml"
+version: "2026-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/794/20261218/it/xml/fedlex-data-admin-ch-eli-cc-2025-794-20261218-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI <br>concernente l’autorizzazione speciale per la lotta antip
 
 (OALPar)
 
-del 28 novembre 2025 (Stato 1° gennaio 2026)
+del 28 novembre 2025 (Stato 18 dicembre 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -70,7 +70,7 @@ Il titolare dell’autorizzazione speciale deve assicurare che la persona sia is
 
 <sup>3</sup> Il titolare dell’autorizzazione speciale deve documentare le istruzioni impartite e metterle a disposizione della persona cui sono impartite.
 
-<sup>4</sup> Le persone che non sono titolari di un’autorizzazione speciale possono impiegare antiparassitari per conto di terzi soltanto se sono state preliminarmente istruite dal titolare di un’autorizzazione speciale secondo i capoversi 1 e 2.
+<sup>4</sup> Le persone che non sono titolari di un’autorizzazione speciale possono usare antiparassitari non impiegati come fumiganti per conto di terzi soltanto se sono state preliminarmente istruite dal titolare di un’autorizzazione speciale secondo i capoversi 1 e 2.[^3]
 
 # Sezione 3: Esame tecnico e formazione continua
 
@@ -218,7 +218,7 @@ Gli istituti di formazione continua hanno i seguenti compiti:
 
 <sup>1</sup> La tassa per l’esame tecnico è retta dall’allegato 2 numero 5, quella per la formazione continua dall’allegato 3 numero 9.
 
-<sup>2</sup> Gli emolumenti riscossi per l’esecuzione delle altre disposizioni della presente ordinanza sono stabiliti secondo l’ordinanza del 18 maggio 2005[^3] sugli emolumenti in materia di prodotti chimici.
+<sup>2</sup> Gli emolumenti riscossi per l’esecuzione delle altre disposizioni della presente ordinanza sono stabiliti secondo l’ordinanza del 18 maggio 2005[^4] sugli emolumenti in materia di prodotti chimici.
 
 <sup>3</sup> L’autorizzazione speciale è rilasciata o prorogata solo dopo il pagamento della tassa dovuta.
 
@@ -226,7 +226,7 @@ Gli istituti di formazione continua hanno i seguenti compiti:
 
 ###### Art. 18 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFI del 28 giugno 2005[^4] concernente l’autorizzazione speciale per la lotta antiparassitaria in generale è abrogata.
+L’ordinanza del DFI del 28 giugno 2005[^5] concernente l’autorizzazione speciale per la lotta antiparassitaria in generale è abrogata.
 
 ###### Art. 19 Disposizioni transitorie
 
@@ -296,7 +296,7 @@ Chi intende ottenere un’autorizzazione speciale ai sensi della presente ordina
 | 4.2 Mezzi e procedimenti | Sapere descrivere i mezzi e i procedimenti per combattere le specie animali bersaglio importanti. |
 | 4.3 Scelta di mezzi e procedimenti, dosaggio | Sapere elencare i criteri per la scelta di mezzi, procedimenti e apparecchi e calcolare i dosaggi in base alle dimensioni dello stabile. |
 | 4.4 Documentazione del trattamento e dei controlli | Sapere enumerare i dati e i parametri di controllo necessari per la documentazione. |
-| 4.5 Immagazzinamento | Sapere descrivere e mostrare nella pratica come si immagazzinano in modo appropriato e sicuro gli antiparassitari. Conoscere le prescrizioni concernenti la procedura da seguire in caso di furto o perdita di prodotti pericolosi (art. 57, 62 e 67 dell’ordinanza del 5 giugno 2015[^5] sui prodotti chimici). |
+| 4.5 Immagazzinamento | Sapere descrivere e mostrare nella pratica come si immagazzinano in modo appropriato e sicuro gli antiparassitari. Conoscere le prescrizioni concernenti la procedura da seguire in caso di furto o perdita di prodotti pericolosi (art. 57, 62 e 67 dell’ordinanza del 5 giugno 2015[^6] sui prodotti chimici). |
 | 4.6 Smaltimento | Sapere descrivere come vanno smaltiti i resti dei prodotti, delle soluzioni impiegate e dei liquidi di lavaggio degli apparecchi e di quali prescrizioni bisogna tenere conto. |
 
 ## 5 Apparecchi e loro uso appropriato
@@ -456,6 +456,7 @@ Le attività di cui al numero 1 non devono essere cessate da più di due anni al
 
 [^1]: RS 814.81
 [^2]: RS 813.12
-[^3]: RS 813.153.1
-[^4]: [RU 2005 3433; 2007 4477 cifra V n. 12; 2009 44 9 ; 2015 2001 ]
-[^5]: RS 813.11
+[^3]: Correzione del 18 dic. 2026 (RU 2026 778).
+[^4]: RS 813.153.1
+[^5]: [RU 2005 3433; 2007 4477 cifra V n. 12; 2009 44 9 ; 2015 2001 ]
+[^6]: RS 813.11
