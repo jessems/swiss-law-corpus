@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordinanza del 9 marzo 2007 sui servizi di telecomunicazione (OST)"
 short: "OST"
 lang: "it"
-version: "2026-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20260701/it/xml/fedlex-data-admin-ch-eli-cc-2007-166-20260701-it-xml-2.xml"
+version: "2026-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20261218/it/xml/fedlex-data-admin-ch-eli-cc-2007-166-20261218-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui servizi di telecomunicazione
 
 (OST)
 
-del 9 marzo 2007 (Stato 1° luglio 2026)
+del 9 marzo 2007 (Stato 18 dicembre 2026)
 
 Il Consiglio federale svizzero,
 
@@ -32,7 +32,7 @@ Nella presente ordinanza, s’intende per:
 
 - a. *utente*: chi utilizza i servizi di un fornitore di servizi di telecomunicazione;
 - b. *cliente*: chi ha concluso con un fornitore di servizi di telecomunicazione un contratto sulla fruizione di tali servizi;
-- c.[^3] *...*
+- c.[^3] *…*
 - d.[^4] *prezzo di accesso:* il prezzo per l’accesso a servizi e dispositivi di fornitori che detengono una posizione dominante sul mercato secondo l’articolo 11 capoverso 1 LTC.
 
 # Capitolo 2: Disposizioni comuni sui servizi di telecomunicazione
@@ -292,7 +292,7 @@ Il concessionario del servizio universale può rinunciare alla stipula di un con
 Il servizio universale comprende le seguenti prestazioni:
 
 - a. il servizio telefonico pubblico che permette di effettuare e ricevere, in tempo reale, chiamate telefoniche nazionali e internazionali utilizzando un solo numero[^30];
-- b.[^31] ...
+- b.[^31] …
 - c.[^32] un’iscrizione nell’elenco del servizio telefonico pubblico in caso di utilizzo di uno dei servizi di cui alla lettera a; le economie domestiche hanno diritto a due iscrizioni;
 - d.[^33]
   il servizio di accesso a Internet con una delle seguenti velocità di trasmissione specificate:
@@ -474,7 +474,7 @@ L’invio periodico della fattura cartacea deve essere gratuito per i clienti ch
 
 ## Sezione 1: Indicazione del numero chiamante[^49]
 
-###### Art. 26a[^50] ...[^51]
+###### Art. 26a[^50] …[^51]
 
 <sup>1</sup> I fornitori del servizio telefonico pubblico che stabiliscono collegamenti devono assicurarsi che almeno un numero chiamante del piano svizzero di numerazione E.164 sia trasmesso come numero di chiamata del collegamento chiamante.
 
@@ -1125,9 +1125,9 @@ Le domande di decisione in materia di accesso devono comprendere i dati seguenti
 - a. le conclusioni;
 - b. i fatti essenziali;
 - c.[^130] il formulario dell’UFCOM, se la domanda è motivata dalla posizione dominante della controparte e se quest’ultima contesta il fatto di occupare una posizione dominante;
-- d.[^131] ...
+- d.[^131] …
 
-<sup>2</sup> ... [^132]
+<sup>2</sup> … [^132]
 
 <sup>3</sup> L’UFCOM è incaricato dell’istruzione. Se ritiene che la richiesta presentata sia incompleta o poco chiara, concede al richiedente un breve termine supplementare per regolarizzarla, avvisandolo che se le lacune non saranno debitamente colmate entro tale termine, proporrà alla ComCom di dichiarare la richiesta irricevibile.
 
@@ -1235,23 +1235,23 @@ I fornitori di servizi di telecomunicazione possono trattare i dati relativi al 
 - c. adempiere obblighi legali;
 - d. scopi propri, non in relazione a persone.
 
-<sup>2</sup> Per altri scopi possono trattare i dati relativi al traffico soltanto in forma anonima e previo consenso dei clienti in questione.
+<sup>2</sup> Per altri scopi possono trattare i dati relativi al traffico soltanto in forma anonima o previo consenso dei clienti in questione.[^140]
 
-###### Art. 81 Comunicazione dei dati impiegati per l’allestimento della fattura[^140]
+###### Art. 81 Comunicazione dei dati impiegati per l’allestimento della fattura[^141]
 
-<sup>1</sup> Finché sussiste la possibilità di contestare la fattura, i clienti possono chiedere al loro fornitore di servizi di telecomunicazione che comunichi loro, su singola richiesta o regolarmente a ogni fattura, tutti i dati utilizzati per la fatturazione. Se sono impiegati per la fatturazione, i numeri di chiamata dei collegamenti entranti devono essere indicati senza le ultime quattro cifre.[^141]
+<sup>1</sup> Finché sussiste la possibilità di contestare la fattura, i clienti possono chiedere al loro fornitore di servizi di telecomunicazione che comunichi loro, su singola richiesta o regolarmente a ogni fattura, tutti i dati utilizzati per la fatturazione. Se sono impiegati per la fatturazione, i numeri di chiamata dei collegamenti entranti devono essere indicati senza le ultime quattro cifre.[^142]
 
-<sup>2</sup> I dati non possono essere comunicati in caso di chiamate ai servizi di cui agli articoli 28*a* e 31*b* ORAT[^142].[^143]
+<sup>2</sup> I dati non possono essere comunicati in caso di chiamate ai servizi di cui agli articoli 28*a* e 31*b* ORAT[^143].[^144]
 
 <sup>3</sup> Per le comunicazioni prepagate, i dati devono essere forniti, su richiesta, durante un mese dopo l’addebito del rimborso.
 
 <sup>4</sup> Se un cliente contesta la fattura di un servizio a valore aggiunto oppure non la paga entro i termini stabiliti, il fornitore di servizi di telecomunicazione può comunicare al fornitore del servizio in questione i dati personali del cliente che ha a disposizione e che sono necessari a far valere il credito.
 
-###### Art. 82[^144] Comunicazione dei dati in caso di chiamate abusive e di pubblicità sleale
+###### Art. 82[^145] Comunicazione dei dati in caso di chiamate abusive e di pubblicità sleale
 
 <sup>1</sup>
 
-Se un cliente rende verosimile, per scritto, che è stato chiamato abusivamente oppure che ha ricevuto pubblicità sleale ai sensi dell’articolo 3 capoverso 1 lettere o, u o v della legge federale del 19 dicembre 1986[^145] contro la concorrenza sleale (LCSl), il fornitore di servizi di telecomunicazione è tenuto a comunicargli i dati seguenti, purché siano in suo possesso:
+Se un cliente rende verosimile, per scritto, che è stato chiamato abusivamente oppure che ha ricevuto pubblicità sleale ai sensi dell’articolo 3 capoverso 1 lettere o, u o v della legge federale del 19 dicembre 1986[^146] contro la concorrenza sleale (LCSl), il fornitore di servizi di telecomunicazione è tenuto a comunicargli i dati seguenti, purché siano in suo possesso:
 
 - a. data, ora e durata delle comunicazioni, oppure data e ora dei messaggi;
 - b. gli elementi d’indirizzo nonché i nomi e gli indirizzi dei titolari dei collegamenti dai quali sono pervenute le chiamate abusive oppure la pubblicità sleale.
@@ -1260,9 +1260,9 @@ Se un cliente rende verosimile, per scritto, che è stato chiamato abusivamente 
 
 <sup>3</sup> Se le chiamate abusive o la pubblicità sleale provengono da collegamenti di clienti di un altro fornitore, tutti i fornitori che partecipano alla comunicazione devono fornire le informazioni necessarie al fornitore tenuto a comunicare i dati secondo il capoverso 1.
 
-###### Art. 83[^146] Lotta contro la pubblicità sleale
+###### Art. 83[^147] Lotta contro la pubblicità sleale
 
-<sup>1</sup> Purché la tecnica lo consenta, i fornitori di servizi di telecomunicazione devono proteggere i loro clienti dalla pubblicità sleale ai sensi dell’articolo 3 capoverso 1 lettera o, u o v LCSl[^147].
+<sup>1</sup> Purché la tecnica lo consenta, i fornitori di servizi di telecomunicazione devono proteggere i loro clienti dalla pubblicità sleale ai sensi dell’articolo 3 capoverso 1 lettera o, u o v LCSl[^148].
 
 <sup>2</sup> A questo scopo, gestiscono e mettono a disposizione dei clienti un mezzo appropriato. Al momento della conclusione del contratto e una volta l’anno informano i clienti in merito ai vantaggi e agli svantaggi di tale mezzo. I clienti devono poter disattivare e riattivare gratuitamente e in qualsiasi momento tale mezzo.
 
@@ -1280,7 +1280,7 @@ Se un cliente rende verosimile, per scritto, che è stato chiamato abusivamente 
 
 ###### Art. 84 Indicazione del numero chiamante
 
-<sup>1</sup> Se è tecnicamente possibile a costi proporzionati, i fornitori di servizi di telecomunicazione devono offrire ai loro clienti, in modo semplice e gratuito, la possibilità di sopprimere, per singola chiamata o in permanenza, l’indicazione del loro numero sull’apparecchio chiamato.[^148]
+<sup>1</sup> Se è tecnicamente possibile a costi proporzionati, i fornitori di servizi di telecomunicazione devono offrire ai loro clienti, in modo semplice e gratuito, la possibilità di sopprimere, per singola chiamata o in permanenza, l’indicazione del loro numero sull’apparecchio chiamato.[^149]
 
 <sup>2</sup> Al momento di concludere il contratto di abbonamento, i fornitori di servizi di telecomunicazione devono indicare esplicitamente ai loro clienti tale possibilità.
 
@@ -1290,15 +1290,15 @@ In ogni caso, essi devono indicare il numero chiamante per le chiamate:
 
 - a. ai servizi d’emergenza;
 - b. al servizio di trascrizione per audiolesi di cui all’articolo 15 capoverso 1 lettera e;
-- c. ai numeri degli organi di cui all’articolo 90 capoverso 5.[^149]
+- c. ai numeri degli organi di cui all’articolo 90 capoverso 5.[^150]
 
-<sup>4</sup> Possono disattivare la soppressione dell’indicazione unicamente quando chi chiama contatta il servizio guasti del proprio fornitore.[^150]
+<sup>4</sup> Possono disattivare la soppressione dell’indicazione unicamente quando chi chiama contatta il servizio guasti del proprio fornitore.[^151]
 
-<sup>5</sup> I servizi di cui agli articoli 28*a*, 29 e 31*b* ORAT[^151] e altre organizzazioni riconosciute quali la polizia militare o la polizia dei trasporti possono chiedere all’UFCOM che il numero chiamante sia indicato.[^152]
+<sup>5</sup> I servizi di cui agli articoli 28*a*, 29 e 31*b* ORAT[^152] e altre organizzazioni riconosciute quali la polizia militare o la polizia dei trasporti possono chiedere all’UFCOM che il numero chiamante sia indicato.[^153]
 
-<sup>6</sup> L’UFCOM decide il momento a partire dal quale il numero chiamante deve essere indicato.[^153]
+<sup>6</sup> L’UFCOM decide il momento a partire dal quale il numero chiamante deve essere indicato.[^154]
 
-<sup>7</sup> Pubblica un l’elenco dei servizi e delle organizzazioni di cui al capoverso 5 la cui richiesta è stata accolta nonché il momento di cui al capoverso 6.[^154]
+<sup>7</sup> Pubblica un l’elenco dei servizi e delle organizzazioni di cui al capoverso 5 la cui richiesta è stata accolta nonché il momento di cui al capoverso 6.[^155]
 
 ###### Art. 85 Indicazione del numero chiamato
 
@@ -1318,31 +1318,31 @@ Se tecnicamente possibile a costi ragionevoli, i fornitori di servizi di telecom
 
 ###### Art. 88 Elenchi telefonici
 
-<sup>1</sup> I clienti che figurano in un elenco hanno il diritto di far indicare chiaramente che non desiderano ricevere messaggi pubblicitari da parte di persone con cui non intrattengono una relazione commerciale, e che i loro dati non possono essere comunicati ai fini della pubblicità diretta.[^155]
+<sup>1</sup> I clienti che figurano in un elenco hanno il diritto di far indicare chiaramente che non desiderano ricevere messaggi pubblicitari da parte di persone con cui non intrattengono una relazione commerciale, e che i loro dati non possono essere comunicati ai fini della pubblicità diretta.[^156]
 
-<sup>2 e <sup>3</sup></sup> ...[^156]
+<sup>2 e <sup>3</sup></sup> …[^157]
 
 <sup>4</sup> Il fornitore di un elenco online deve adottare i provvedimenti tecnici e organizzativi adeguati per impedire che il contenuto di un’iscrizione o di una parte dell’elenco sia modificato o soppresso da una persona non autorizzata.
 
-###### Art. 89[^157] Legislazione sulla protezione dei dati
+###### Art. 89[^158] Legislazione sulla protezione dei dati
 
-Per quanto la presente ordinanza non disponga altrimenti, è applicabile la legge federale del 25 settembre 2020[^158] sulla protezione dei dati.
+Per quanto la presente ordinanza non disponga altrimenti, è applicabile la legge federale del 25 settembre 2020[^159] sulla protezione dei dati.
 
-###### Art. 89a[^159] Informazioni sulla protezione dei bambini e dei giovani
+###### Art. 89a[^160] Informazioni sulla protezione dei bambini e dei giovani
 
 I fornitori di servizi d’accesso a Internet informano i loro clienti sulle possibili misure di protezione dei bambini e dei giovani in Internet. Offrono ai propri clienti un sostegno individuale nell’applicazione di misure concrete di protezione.
 
-###### Art. 89b[^160] Pornografia vietata
+###### Art. 89b[^161] Pornografia vietata
 
 <sup>1</sup> I fornitori di servizi d’accesso a Internet fanno in modo di poter ottenere le segnalazioni dell’Ufficio federale di polizia di cui all’articolo 46*a*capoverso 3 primo periodo LTC. Applicano immediatamente nei propri sistemi le misure necessarie a seguito delle segnalazioni*.*
 
 <sup>2</sup> Provvedono affinché terzi possano segnalare loro per scritto dei casi conformemente all’articolo 46*a* capoverso 3 secondo periodo LTC. Segnalano immediatamente all’Ufficio federale di polizia tutti i casi sospetti.
 
-# Capitolo 10: Interessi nazionali importanti[^161]
+# Capitolo 10: Interessi nazionali importanti[^162]
 
-## Sezione 1: Comunicazione a garanzia della sicurezza[^162]
+## Sezione 1: Comunicazione a garanzia della sicurezza[^163]
 
-###### Art. 90[^163] Prestazioni
+###### Art. 90[^164] Prestazioni
 
 <sup>1</sup>
 
@@ -1359,17 +1359,17 @@ I fornitori di servizi di telecomunicazione possono essere chiamati a mettere a 
 
 <sup>5</sup> Su richiesta degli organi autorizzati, l’UFCOM designa i numeri per i quali deve essere garantito il servizio di localizzazione delle chiamate. Per tali numeri gli organi hanno accesso al servizio di cui all’articolo 29*b*.
 
-###### Art. 91[^164]
+###### Art. 91[^165]
 
 ###### Art. 92 Designazione dei fornitori
 
-<sup>1</sup> In linea di principio, gli organi di cui all’articolo 47 capoverso 1 LTC[^165] ordinano le prestazioni necessarie presso fornitori di servizi di telecomunicazione di loro scelta, su base contrattuale.[^166]
+<sup>1</sup> In linea di principio, gli organi di cui all’articolo 47 capoverso 1 LTC[^166] ordinano le prestazioni necessarie presso fornitori di servizi di telecomunicazione di loro scelta, su base contrattuale.[^167]
 
-<sup>2</sup> Se la pubblica gara è stata infruttuosa, dietro presentazione dei documenti della pubblica gara possono chiedere all’UFCOM di obbligare i fornitori a mettere a disposizione le prestazioni necessarie.[^167]
+<sup>2</sup> Se la pubblica gara è stata infruttuosa, dietro presentazione dei documenti della pubblica gara possono chiedere all’UFCOM di obbligare i fornitori a mettere a disposizione le prestazioni necessarie.[^168]
 
 <sup>3</sup> Il Consiglio federale può obbligare i fornitori di servizi di telecomunicazione i cui impianti o servizi sono importanti in situazioni straordinarie ad organizzarsi in previsione di simili situazioni.
 
-###### Art. 93[^168] Indennità
+###### Art. 93[^169] Indennità
 
 <sup>1</sup> L’indennità spettante ai fornitori di servizi di telecomunicazione per le loro prestazioni è stipulata in un contratto con gli organi di cui all’articolo 47 capoverso 1 LTC. Per l’indennità vanno considerati in linea di principio i prezzi di mercato correnti delle prestazioni richieste.
 
@@ -1381,7 +1381,7 @@ I fornitori di servizi di telecomunicazione possono essere chiamati a mettere a 
 
 ## Sezione 2: Limitazione del traffico delle telecomunicazioni
 
-###### Art. 94[^169] Provvedimenti nel settore della comunicazione a garanzia della sicurezza[^170]
+###### Art. 94[^170] Provvedimenti nel settore della comunicazione a garanzia della sicurezza[^171]
 
 <sup>1</sup> Purché la tecnica impiegata lo consenta, il DATEC può ordinare che, in situazioni straordinarie, si effettuino restrizioni al traffico civile delle telecomunicazioni a favore degli organi di cui all’articolo 47 capoverso 1 LTC.
 
@@ -1389,7 +1389,7 @@ I fornitori di servizi di telecomunicazione possono essere chiamati a mettere a 
 
 <sup>3</sup> I fornitori di servizi di telecomunicazione possono effettuare restrizioni al traffico civile delle telecomunicazioni a favore degli organi di cui all’articolo 47 capoverso 1 LTC per 36 ore al massimo, se constatano un sovraccarico della propria rete. Ne informano senza indugio l’UFCOM.
 
-###### Art. 94a[^171] Provvedimenti a favore del traffico di radiocomunicazione mobile in caso di interruzione di corrente
+###### Art. 94a[^172] Provvedimenti a favore del traffico di radiocomunicazione mobile in caso di interruzione di corrente
 
 <sup>1</sup> In caso di interruzione di corrente i concessionari di radiocomunicazione mobile possono effettuare restrizioni al traffico di radiocomunicazione mobile solo nella misura necessaria.
 
@@ -1417,7 +1417,7 @@ Non possono essere soggette a restrizioni neppure le seguenti prestazioni di ter
 
 <sup>6</sup> I fornitori delle prestazioni di cui al capoverso 5 devono informare i concessionari di radiocomunicazione mobile in merito alle prestazioni che non possono essere soggette a restrizioni.
 
-###### Art. 94b[^172] Punto di contatto
+###### Art. 94b[^173] Punto di contatto
 
 <sup>1</sup>
 
@@ -1428,13 +1428,13 @@ I concessionari di radiocomunicazione mobile devono gestire un punto di contatto
 
 <sup>2</sup> Devono pubblicarne i dati di contatto.
 
-###### Art. 95[^173] Provvedimenti preparatori
+###### Art. 95[^174] Provvedimenti preparatori
 
 <sup>1</sup> In collaborazione con i fornitori di servizi di telecomunicazione, la Commissione federale per la telematica in ambito di salvataggio e sicurezza prende i provvedimenti di cui all’articolo 94 capoversi 1 e 2.
 
 <sup>2</sup> Nella misura in cui le restrizioni di cui all’articolo 94 non comportino vantaggi commerciali per i fornitori, la Confederazione assume i costi dei provvedimenti preparatori.
 
-## Sezione 3:[^174] Segnalazione di interferenze
+## Sezione 3:[^175] Segnalazione di interferenze
 
 ###### Art. 96
 
@@ -1442,7 +1442,7 @@ I concessionari di radiocomunicazione mobile devono gestire un punto di contatto
 
 <sup>2</sup> La Centrale nazionale d’allarme informa l’UFCOM in merito alle interferenze segnalate.
 
-## Sezione 4:[^175] Manipolazione illecita di impianti di telecomunicazione
+## Sezione 4:[^176] Manipolazione illecita di impianti di telecomunicazione
 
 ###### Art. 96a Misure di sicurezza
 
@@ -1461,11 +1461,11 @@ Se mettono a disposizione dei loro clienti impianti di telecomunicazione, essi d
 
 I fornitori di servizi di accesso a Internet gestiscono un servizio che riceve le segnalazioni di manipolazioni illecite di impianti di telecomunicazione commesse con trasmissioni di telecomunicazione. Essi avviano le misure difensive appropriate entro un periodo di tempo adeguato.
 
-###### Art. 96c[^176] Esecuzione
+###### Art. 96c[^177] Esecuzione
 
 L’UFCOM esegue le disposizioni della presente sezione in collaborazione con l’Ufficio federale della cibersicurezza.
 
-## Sezione 5:[^177] Sicurezza delle reti e dei servizi dei concessionari di radiocomunicazione mobile
+## Sezione 5:[^178] Sicurezza delle reti e dei servizi dei concessionari di radiocomunicazione mobile
 
 ###### Art. 96d Applicazione
 
@@ -1489,7 +1489,7 @@ Gli articoli 96*e*‒96*g* si applicano alle reti mobili conformi alle specifich
 
 <sup>2</sup> In caso di sospetto fondato di violazione del diritto e se necessario per accertare i fatti, l’UFCOM può esigere che i concessionari di radiocomunicazione mobile si sottopongano a proprie spese a un audit da parte di un organismo qualificato o facciano verificare i loro impianti di telecomunicazione.
 
-## Sezione 6:[^178] Disponibilità delle reti e dei servizi dei concessionari di radiocomunicazione mobile in caso di problemi di approvvigionamento elettrico
+## Sezione 6:[^179] Disponibilità delle reti e dei servizi dei concessionari di radiocomunicazione mobile in caso di problemi di approvvigionamento elettrico
 
 ###### Art. 96h Obbligo di preparazione e portata della garanzia
 
@@ -1519,7 +1519,7 @@ Se vi è il sospetto fondato che un concessionario di radiocomunicazione mobile 
 
 <sup>2</sup> Garantisce la raccolta e il trattamento dei dati, nonché tutti i lavori statistici nell’ambito del capoverso 1.
 
-<sup>3</sup> Collabora e coordina questi lavori con l’Ufficio federale di statistica conformemente all’ordinanza del 30 aprile 2025[^179] sulla statistica federale.[^180]
+<sup>3</sup> Collabora e coordina questi lavori con l’Ufficio federale di statistica conformemente all’ordinanza del 30 aprile 2025[^180] sulla statistica federale.[^181]
 
 ###### Art. 98 Dati raccolti dall’UFCOM
 
@@ -1582,9 +1582,9 @@ Le persone incaricate dei lavori statistici sono tenute a mantenere il segreto s
 
 ###### Art. 104
 
-<sup>1</sup> I fornitori di servizi internazionali di telecomunicazione o i fornitori i cui servizi potrebbero provocare interferenze dannose sono considerati «gestioni riconosciute» secondo l’articolo 19 della Convenzione del 22 dicembre 1992[^181] dell’Unione internazionale delle telecomunicazioni (Convenzione dell’UIT).
+<sup>1</sup> I fornitori di servizi internazionali di telecomunicazione o i fornitori i cui servizi potrebbero provocare interferenze dannose sono considerati «gestioni riconosciute» secondo l’articolo 19 della Convenzione del 22 dicembre 1992[^182] dell’Unione internazionale delle telecomunicazioni (Convenzione dell’UIT).
 
-<sup>2</sup> Il segretario dell’Unione internazionale delle telecomunicazioni (UIT) può riconoscere la qualità di «membro dei Settori» ai sensi dell’articolo 19 della Convenzione dell’UIT agli altri fornitori di servizi di telecomunicazione nonché a organizzazioni o enti che hanno la loro sede o la loro attività commerciale in Svizzera, se questi garantiscono di rispettare le esigenze dell’UIT.[^182]
+<sup>2</sup> Il segretario dell’Unione internazionale delle telecomunicazioni (UIT) può riconoscere la qualità di «membro dei Settori» ai sensi dell’articolo 19 della Convenzione dell’UIT agli altri fornitori di servizi di telecomunicazione nonché a organizzazioni o enti che hanno la loro sede o la loro attività commerciale in Svizzera, se questi garantiscono di rispettare le esigenze dell’UIT.[^183]
 
 # Capitolo 13: Disposizioni finali
 
@@ -1600,31 +1600,31 @@ Le persone incaricate dei lavori statistici sono tenute a mantenere il segreto s
 
 ###### Art. 106 Diritto previgente: abrogazione
 
-L’ordinanza del 31 ottobre 2001[^183] sui servizi di telecomunicazione è abrogata.
+L’ordinanza del 31 ottobre 2001[^184] sui servizi di telecomunicazione è abrogata.
 
-###### Art. 106a[^184] Abrogazione di un altro atto normativo
+###### Art. 106a[^185] Abrogazione di un altro atto normativo
 
-L’ordinanza del DATEC del 15 dicembre 1997[^185] sui collegamenti di telecomunicazione al di fuori dei centri abitati è abrogata.
+L’ordinanza del DATEC del 15 dicembre 1997[^186] sui collegamenti di telecomunicazione al di fuori dei centri abitati è abrogata.
 
 ###### Art. 107 Modifica del diritto vigente
 
-...[^186]
+…[^187]
 
 ## Sezione 3: Disposizioni transitorie
 
-###### Art. 108[^187]
+###### Art. 108[^188]
 
-###### Art. 108a[^188]
+###### Art. 108a[^189]
 
-###### Art. 108b[^189] Disposizione transitoria relativa alla modifica del 18 novembre 2020
+###### Art. 108b[^190] Disposizione transitoria relativa alla modifica del 18 novembre 2020
 
 I fornitori di servizi a valore aggiunto che, all’entrata in vigore della presente ordinanza, non hanno né sede né stabile organizzazione in Svizzera devono indicare entro sei mesi una sede o una stabile organizzazione in Svizzera.
 
-###### Art. 108c[^190] Disposizione transitoria relativa alla modifica del 16 novembre 2022
+###### Art. 108c[^191] Disposizione transitoria relativa alla modifica del 16 novembre 2022
 
 L’articolo 96*a* capoversi 2 e 3 va attuato al più tardi entro il 1° gennaio 2024.
 
-###### Art. 108d[^191] Disposizioni transitorie relative alla modifica del 14 gennaio 2026
+###### Art. 108d[^192] Disposizioni transitorie relative alla modifica del 14 gennaio 2026
 
 <sup>1</sup> I concessionari di radiocomunicazione mobile devono attuare i provvedimenti di cui all’articolo 96*h* riguardanti i servizi di chiamata di emergenza entro il 31 gennaio 2031 e i provvedimenti riguardanti gli altri servizi entro il 31 gennaio 2034.
 
@@ -1635,7 +1635,7 @@ Devono presentare all’UFCOM:
 - a. un piano sull’attuazione dei provvedimenti secondo gli articoli 94*a*, 96*h* e 96*i* entro il 31 gennaio 2027;
 - b. un rapporto intermedio ogni anno, la prima volta il 31 gennaio 2028 e l’ultima volta il 31 gennaio 2034.
 
-###### Art. 108e[^192] Disposizione transitoria relativa alla modifica del 6 maggio 2026
+###### Art. 108e[^193] Disposizione transitoria relativa alla modifica del 6 maggio 2026
 
 <sup>1</sup>
 
@@ -1649,7 +1649,7 @@ I fornitori del servizio telefonico pubblico devono garantire entro 12 mesi dall
 
 <sup>3</sup> I servizi di assistenza e consulenza che desiderano continuare ad avvalersi della localizzazione e delle funzioni di localizzazione integrate nei dispositivi nonché del diritto di imporre l’indicazione del numero chiamante devono presentare la richiesta secondo l’articolo 29 capoverso 3 e l’articolo 84 capoverso 5 entro sei mesi dall’entrata in vigore della presente modifica. Se respinge la richiesta, l’UFCOM stabilisce il momento a partire dal quale la localizzazione deve essere disattivata. La disattivazione deve avvenire entro 24 mesi dall’entrata in vigore della presente modifica. Fino al momento della disattivazione, i servizi di assistenza e consulenza possono continuare a utilizzare la localizzazione e i fornitori del servizio telefonico pubblico devono continuare ad assicurare tale funzione.
 
-<sup>4</sup> I fornitori del servizio telefonico pubblico devono continuare ad assicurare la localizzazione per i numeri per i quali essa va garantita secondo l’articolo 29 capoverso 3 OST nella versione del 1° gennaio 2021[^193] per 12 mesi dall’entrata in vigore della presente modifica. Scaduto questo termine devono disattivare la localizzazione entro sei mesi.
+<sup>4</sup> I fornitori del servizio telefonico pubblico devono continuare ad assicurare la localizzazione per i numeri per i quali essa va garantita secondo l’articolo 29 capoverso 3 OST nella versione del 1° gennaio 2021[^194] per 12 mesi dall’entrata in vigore della presente modifica. Scaduto questo termine devono disattivare la localizzazione entro sei mesi.
 
 ## Sezione 4: Entrata in vigore
 
@@ -1800,57 +1800,58 @@ I fornitori del servizio telefonico pubblico devono garantire entro 12 mesi dall
 [^137]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^138]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^139]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^140]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^141]: Nuovo testo giusta la cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
-[^142]: RS 784.104
-[^143]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
-[^144]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
-[^145]: RS 241
-[^146]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
-[^147]: RS 241
-[^148]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
+[^140]: Correzione del 18 dic. 2026 (RU 2026 777).
+[^141]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^142]: Nuovo testo giusta la cifra I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
+[^143]: RS 784.104
+[^144]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
+[^145]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
+[^146]: RS 241
+[^147]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° lug. 2021 (RU 2020 6183).
+[^148]: RS 241
 [^149]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
-[^150]: Introdotto dalla cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
-[^151]: RS 784.104
-[^152]: Introdotto dalla cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
+[^150]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
+[^151]: Introdotto dalla cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
+[^152]: RS 784.104
 [^153]: Introdotto dalla cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
 [^154]: Introdotto dalla cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
-[^155]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^156]: Abrogati dalla cifra I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4161).
-[^157]: Nuovo testo giusta l’all. 2 cifra II n. 87 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^158]: RS 235.1
-[^159]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^155]: Introdotto dalla cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
+[^156]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^157]: Abrogati dalla cifra I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4161).
+[^158]: Nuovo testo giusta l’all. 2 cifra II n. 87 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^159]: RS 235.1
 [^160]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^161]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^161]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^162]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^163]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^164]: Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
-[^165]: RS 784.10
-[^166]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
+[^164]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^165]: Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
+[^166]: RS 784.10
 [^167]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
-[^168]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^168]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
 [^169]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^170]: Nuovo testo giusta la cifra I dell’O del 14 gen. 2026, in vigore dal 1° mar. 2026 (RU 2026 42).
-[^171]: Introdotto dalla cifra I dell’O del 14 gen. 2026, in vigore dal 1° mar. 2026 (RU 2026 42).
+[^170]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^171]: Nuovo testo giusta la cifra I dell’O del 14 gen. 2026, in vigore dal 1° mar. 2026 (RU 2026 42).
 [^172]: Introdotto dalla cifra I dell’O del 14 gen. 2026, in vigore dal 1° mar. 2026 (RU 2026 42).
-[^173]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^174]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
-[^175]: Introdotta dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
-[^176]: Nuovo testo giusta la cifra II n. 12 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
-[^177]: Introdotta dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
-[^178]: Introdotta dalla cifra I dell’O del 14 gen. 2026, in vigore dal 1° mar. 2026 (RU 2026 42).
-[^179]: RS 431.011
-[^180]: Nuovo testo giusta l’all. 3 n. 13 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
-[^181]: RS 0.784.02
-[^182]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^183]: [RU 2001 2759, 3170; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
-[^184]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
-[^185]: [RU 1998 483, 2006 4393, 2009 477, 2013 4077]
-[^186]: Le mod. possono essere consultate alla RU 2007 945.
-[^187]: Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
-[^188]: Introdotto dalla cifra I dell’O del 2 dic. 2016 (RU 2017 13). Abrogato dalla cifra I dell’O del 16 dic. 2022, con effetto dal 1° gen. 2024 (RU 2022 849).
-[^189]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^190]: Introdotto dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
-[^191]: Introdotto dalla cifra I dell’O del 14 gen. 2026, in vigore dal 1° mar. 2026 (RU 2026 42).
-[^192]: Introdotto dalla cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
-[^193]: RU 2020 6183
+[^173]: Introdotto dalla cifra I dell’O del 14 gen. 2026, in vigore dal 1° mar. 2026 (RU 2026 42).
+[^174]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^175]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
+[^176]: Introdotta dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
+[^177]: Nuovo testo giusta la cifra II n. 12 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^178]: Introdotta dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
+[^179]: Introdotta dalla cifra I dell’O del 14 gen. 2026, in vigore dal 1° mar. 2026 (RU 2026 42).
+[^180]: RS 431.011
+[^181]: Nuovo testo giusta l’all. 3 n. 13 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^182]: RS 0.784.02
+[^183]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^184]: [RU 2001 2759, 3170; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
+[^185]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
+[^186]: [RU 1998 483, 2006 4393, 2009 477, 2013 4077]
+[^187]: Le mod. possono essere consultate alla RU 2007 945.
+[^188]: Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
+[^189]: Introdotto dalla cifra I dell’O del 2 dic. 2016 (RU 2017 13). Abrogato dalla cifra I dell’O del 16 dic. 2022, con effetto dal 1° gen. 2024 (RU 2022 849).
+[^190]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^191]: Introdotto dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
+[^192]: Introdotto dalla cifra I dell’O del 14 gen. 2026, in vigore dal 1° mar. 2026 (RU 2026 42).
+[^193]: Introdotto dalla cifra I dell’O del 6 mag. 2026, in vigore dal 1° lug. 2026 (RU 2026 243).
+[^194]: RU 2020 6183
