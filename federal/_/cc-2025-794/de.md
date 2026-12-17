@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/794"
 title: "Verordnung des EDI vom 28. November 2025 über die Fachbewilligung für die allgemeine Schädlingsbekämpfung (VFB-S)"
 short: "VFB-S"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/794/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2025-794-20260101-de-xml.xml"
+version: "2026-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/794/20261218/de/xml/fedlex-data-admin-ch-eli-cc-2025-794-20261218-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI <br>über die Fachbewilligung für die allgemeine Schädlings
 
 (VFB-S)
 
-vom 28. November 2025 (Stand am 1. Januar 2026)
+vom 28. November 2025 (Stand am 18. Dezember 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -70,7 +70,7 @@ Die Inhaberin oder der Inhaber einer Fachbewilligung muss sicherstellen, dass di
 
 <sup>3</sup> Die Inhaberin oder der Inhaber einer Fachbewilligung muss die Anleitung dokumentieren und der angeleiteten Person zur Verfügung stellen.
 
-<sup>4</sup> Personen, die über keine Fachbewilligung verfügen, dürfen Schädlingsbekämpfungsmitteln, die nicht als Begasungsmittel eingesetzt werden, nur verwenden, sofern sie von einer Inhaberin oder einem Inhaber einer Fachbewilligung nach den Absätzen 1 und 2 angeleitet worden sind.
+<sup>4</sup> Personen, die über keine Fachbewilligung verfügen, dürfen Schädlingsbekämpfungsmitteln, die nicht als Begasungsmittel eingesetzt werden, nur verwenden, sofern sie von einer Inhaberin oder einem Inhaber einer Fachbewilligung nach den Absätzen 1 und 2 angeleitet worden sind.[^3]
 
 # 3. Abschnitt: Fachprüfung und Weiterbildung
 
@@ -218,7 +218,7 @@ Die Weiterbildungseinrichtungen haben folgende Aufgaben:
 
 <sup>1</sup> Die Gebühren für die Fachprüfung richten sich nach Anhang 2 Ziffer 5, diejenigen für die Weiterbildung nach Anhang 3 Ziffer 9.
 
-<sup>2</sup> Für die Gebühren für den übrigen Vollzug dieser Verordnung gilt die Chemikaliengebührenverordnung vom 18. Mai 2005[^3].
+<sup>2</sup> Für die Gebühren für den übrigen Vollzug dieser Verordnung gilt die Chemikaliengebührenverordnung vom 18. Mai 2005[^4].
 
 <sup>3</sup> Die Fachbewilligung wird erst nach Zahlung der Gebühr ausgestellt oder verlängert.
 
@@ -226,7 +226,7 @@ Die Weiterbildungseinrichtungen haben folgende Aufgaben:
 
 ###### Art. 18 Aufhebung eines anderen Erlasses
 
-Die Verordnungdes EDI vom 28. Juni 2005[^4] über die Fachbewilligung für die allgemeine Schädlingsbekämpfung wird aufgehoben.
+Die Verordnungdes EDI vom 28. Juni 2005[^5] über die Fachbewilligung für die allgemeine Schädlingsbekämpfung wird aufgehoben.
 
 ###### Art. 19 Übergangsbestimmungen
 
@@ -296,7 +296,7 @@ Wer eine Fachbewilligung nach dieser Verordnung erwerben will, muss für den ent
 | 4.2 Mittel und Verfahren | Mittel und Verfahren zur Bekämpfung wichtiger Zieltierarten beschreiben können. |
 | 4.3 Wahl der Mittel und Verfahren, Dosierung | Kriterien zur Wahl der Mittel, Verfahren und Geräte aufzählen sowie Dosierungen aufgrund der Objektgrössen berechnen können. |
 | 4.4 Dokumentation der Behandlung und der Kontrollen | Die zur Dokumentation erforderlichen Daten und Kontrollparameter aufzählen können. |
-| 4.5 Lagerung | Beschreiben und in der Praxis anwenden können, wie Schädlingsbekämpfungsmittel fachgerecht und sicher zu lagern sind. Kenntnis der Vorgaben zum Vorgehen bei Diebstahl oder Verlust von gefährlichen Produkten (Art. 57, 62 und 67 der Chemikalienverordnung vom 5. Juni 2015[^5]) |
+| 4.5 Lagerung | Beschreiben und in der Praxis anwenden können, wie Schädlingsbekämpfungsmittel fachgerecht und sicher zu lagern sind. Kenntnis der Vorgaben zum Vorgehen bei Diebstahl oder Verlust von gefährlichen Produkten (Art. 57, 62 und 67 der Chemikalienverordnung vom 5. Juni 2015[^6]) |
 | 4.6 Entsorgung | Beschreiben können, wie Reste von Mitteln, von Gebrauchslösungen und Spülflüssigkeiten von Geräten zu entsorgen und welche Vorschriften zu beachten sind. |
 
 ## 5 Geräte und deren sachgerechte Handhabung
@@ -399,8 +399,8 @@ Die Weiterbildungseinrichtungen veröffentlichen auf ihrer Website ihre Weiterbi
 - b. die Inhalte, die im Rahmen der Weiterbildung vermittelt werden;
 - c. der Zeitplan (Datum, Uhrzeit für Beginn und Ende der Veranstaltung) sowie der Ort der Weiterbildung;
 - d. die verwendete Unterrichtsform und die Kurssprache;
-- f. die Namen der Dozentinnen und Dozenten;
-- g. die Gebühr.
+- e. die Namen der Dozentinnen und Dozenten;
+- f. die Gebühr.
 
 ## 4 Durchführung
 
@@ -456,6 +456,7 @@ Die in Ziffer 1 genannten Tätigkeiten dürfen vom Zeitpunkt der Antragstellung 
 
 [^1]: SR 814.81
 [^2]: SR 813.12
-[^3]: SR 813.153.1
-[^4]: [AS 2005 3433 ; 2007 4477 Ziff. V 12; 2009 449 ; 2015 2001 ]
-[^5]: SR 813.11
+[^3]: Die Berichtigung vom 18. Dez. 2026 betrifft nur den italienischen Text (AS 2026 778).
+[^4]: SR 813.153.1
+[^5]: [AS 2005 3433 ; 2007 4477 Ziff. V 12; 2009 449 ; 2015 2001 ]
+[^6]: SR 813.11
