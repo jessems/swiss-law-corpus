@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV)"
 short: "FDV"
 lang: "de"
-version: "2026-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2007-166-20260701-de-xml-2.xml"
+version: "2026-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20261218/de/xml/fedlex-data-admin-ch-eli-cc-2007-166-20261218-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Fernmeldedienste
 
 (FDV)
 
-vom 9. März 2007 (Stand am 1. Juli 2026)
+vom 9. März 2007 (Stand am 18. Dezember 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1235,23 +1235,23 @@ Die Anbieterinnen von Fernmeldediensten dürfen die Verkehrsdaten der Kundinnen 
 - c. zur Erfüllung gesetzlicher Pflichten;
 - d. zu eigenen, nicht personenbezogenen Zwecken.
 
-<sup>2</sup> Für andere Zwecke dürfen sie die Verkehrsdaten nur mit Einwilligung der betroffenen Kundinnen und Kunden oder anonymisiert bearbeiten.
+<sup>2</sup> Für andere Zwecke dürfen sie die Verkehrsdaten nur mit Einwilligung der betroffenen Kundinnen und Kunden oder anonymisiert bearbeiten.[^139]
 
-###### Art. 81 Mitteilung der für die Rechnungstellung verwendeten Daten[^139]
+###### Art. 81 Mitteilung der für die Rechnungstellung verwendeten Daten[^140]
 
-<sup>1</sup> Solange die Möglichkeit der Anfechtung ihrer Rechnung besteht, können die Kundinnen und Kunden von ihrer Anbieterin verlangen, ihnen im Einzelfall oder bei jeder Rechnungsstellung alle Daten mitzuteilen, welche für die Rechnungsstellung verwendet werden. Sofern dafür Nummern der anrufenden Anschlüsse verwendet werden, sind diese ohne die letzten vier Ziffern anzugeben.[^140]
+<sup>1</sup> Solange die Möglichkeit der Anfechtung ihrer Rechnung besteht, können die Kundinnen und Kunden von ihrer Anbieterin verlangen, ihnen im Einzelfall oder bei jeder Rechnungsstellung alle Daten mitzuteilen, welche für die Rechnungsstellung verwendet werden. Sofern dafür Nummern der anrufenden Anschlüsse verwendet werden, sind diese ohne die letzten vier Ziffern anzugeben.[^141]
 
-<sup>2</sup> Nicht mitgeteilt werden dürfen die Daten bei Anrufen auf die Dienste nach den Artikeln 28*a* und 31*b* AEFV[^141].[^142]
+<sup>2</sup> Nicht mitgeteilt werden dürfen die Daten bei Anrufen auf die Dienste nach den Artikeln 28*a* und 31*b* AEFV[^142].[^143]
 
 <sup>3</sup> Bei Anschlüssen mit Vorbezahlung der Dienste müssen die Daten während eines Monats nach Belastung des Entgelts auf Verlangen mitgeteilt werden.
 
 <sup>4</sup> Wenn Kundinnen oder Kunden die Rechnung für einen Mehrwertdienst anfechten oder nicht fristgemäss bezahlen, kann die Anbieterin von Fernmeldediensten der betroffenen Anbieterin von Mehrwertdiensten die vorhandenen und zur Geltendmachung der Forderung notwendigen Personendaten dieser Kundinnen oder Kunden mitteilen.
 
-###### Art. 82[^143] Mitteilung von Daten zur Ermittlung missbräuchlicher Anrufe <br>und unlauterer Werbung
+###### Art. 82[^144] Mitteilung von Daten zur Ermittlung missbräuchlicher Anrufe <br>und unlauterer Werbung
 
 <sup>1</sup>
 
-Macht eine Kundin oder ein Kunde schriftlich glaubhaft, dass sie oder er missbräuchlich angerufen worden sei oder unlautere Werbung im Sinne von Artikel 3 Absatz 1 Buchstabe o, u oder v des Bundesgesetzes vom 19. Dezember 1986[^144] gegen den unlauteren Wettbewerb (UWG) erhalten habe, so muss die Anbieterin von Fernmeldediensten ihr oder ihm folgende Daten, soweit vorhanden, mitteilen:
+Macht eine Kundin oder ein Kunde schriftlich glaubhaft, dass sie oder er missbräuchlich angerufen worden sei oder unlautere Werbung im Sinne von Artikel 3 Absatz 1 Buchstabe o, u oder v des Bundesgesetzes vom 19. Dezember 1986[^145] gegen den unlauteren Wettbewerb (UWG) erhalten habe, so muss die Anbieterin von Fernmeldediensten ihr oder ihm folgende Daten, soweit vorhanden, mitteilen:
 
 - a. Datum, Zeit und Dauer der Verbindungen oder Datum und Zeit der Mitteilung;
 - b. die Adressierungselemente sowie Namen und Adressen derjenigen Kundinnen und Kunden, von deren Anschlüssen aus die Verbindungen erfolgt sind oder die unlautere Werbung versandt wurde.
@@ -1260,9 +1260,9 @@ Macht eine Kundin oder ein Kunde schriftlich glaubhaft, dass sie oder er missbr�
 
 <sup>3</sup> Erfolgen missbräuchliche Anrufe oder der Versand von unlauterer Werbung von Anschlüssen von Kundinnen oder Kunden einer anderen Anbieterin aus, so müssen sämtliche an der Kommunikation beteiligten Anbieterinnen der nach Absatz 1 auskunftspflichtigen Anbieterin die notwendigen Informationen liefern.
 
-###### Art. 83[^145] Bekämpfung unlauterer Werbung
+###### Art. 83[^146] Bekämpfung unlauterer Werbung
 
-<sup>1</sup> Die Anbieterinnen von Fernmeldediensten müssen ihre Kundinnen und Kunden vor dem Erhalt unlauterer Werbung im Sinne von Artikel 3 Absatz 1 Buchstabe o, u oder v UWG[^146] schützen, soweit es der Stand der Technik zulässt.
+<sup>1</sup> Die Anbieterinnen von Fernmeldediensten müssen ihre Kundinnen und Kunden vor dem Erhalt unlauterer Werbung im Sinne von Artikel 3 Absatz 1 Buchstabe o, u oder v UWG[^147] schützen, soweit es der Stand der Technik zulässt.
 
 <sup>2</sup> Sie stellen den Kundinnen und Kunden ein dazu geeignetes Mittel zur Verfügung, das die Anbieterinnen betreiben müssen. Sie informieren die Kundinnen und Kunden bei Vertragsabschluss sowie einmal jährlich über die Vor- und Nachteile dieses Mittels. Die Kundinnen und Kunden müssen das Mittel jederzeit kostenlos deaktivieren und reaktivieren können.
 
@@ -1280,7 +1280,7 @@ Macht eine Kundin oder ein Kunde schriftlich glaubhaft, dass sie oder er missbr�
 
 ###### Art. 84 Anzeige der Nummer der Anrufenden
 
-<sup>1</sup> Wenn es mit verhältnismässigem Aufwand technisch möglich ist, müssen die Anbieterinnen von Fernmeldediensten ihren Kundinnen und Kunden auf einfache und unentgeltliche Weise die Möglichkeit bieten, die Anzeige ihrer Rufnummer auf der Anlage der angerufenen Person zu unterdrücken, und zwar für jeden Anruf einzeln oder als Dauerfunktion.[^147]
+<sup>1</sup> Wenn es mit verhältnismässigem Aufwand technisch möglich ist, müssen die Anbieterinnen von Fernmeldediensten ihren Kundinnen und Kunden auf einfache und unentgeltliche Weise die Möglichkeit bieten, die Anzeige ihrer Rufnummer auf der Anlage der angerufenen Person zu unterdrücken, und zwar für jeden Anruf einzeln oder als Dauerfunktion.[^148]
 
 <sup>2</sup> Sie müssen ihre Kundinnen und Kunden beim Abschluss des Abonnementsvertrags ausdrücklich auf diese Möglichkeit hinweisen.
 
@@ -1290,15 +1290,15 @@ In allen Fällen anzeigen müssen sie die Rufnummer bei einem Anruf auf:
 
 - a. die Notdienste;
 - b. den Transkriptionsdienst für Hörbehinderte nach Artikel 15 Absatz 1 Buchstabe e;
-- c. die Nummern der Organe nach Artikel 90 Absatz 5.[^148]
+- c. die Nummern der Organe nach Artikel 90 Absatz 5.[^149]
 
-<sup>4</sup> Sie dürfen die Rufnummerunterdrückung nur deaktivieren, wenn die Anrufenden den Störungsdienst der eigenen Anbieterin kontaktieren.[^149]
+<sup>4</sup> Sie dürfen die Rufnummerunterdrückung nur deaktivieren, wenn die Anrufenden den Störungsdienst der eigenen Anbieterin kontaktieren.[^150]
 
-<sup>5</sup> Die Dienste nach den Artikeln 28*a*, 29 und 31*b* AEFV[^150] und andere anerkannte Organisationen wie die Militärpolizei oder Transportpolizei können beim BAKOM beantragen, dass die Rufnummer der anrufenden Person angezeigt werden muss.[^151]
+<sup>5</sup> Die Dienste nach den Artikeln 28*a*, 29 und 31*b* AEFV[^151] und andere anerkannte Organisationen wie die Militärpolizei oder Transportpolizei können beim BAKOM beantragen, dass die Rufnummer der anrufenden Person angezeigt werden muss.[^152]
 
-<sup>6</sup> Das BAKOM verfügt den Zeitpunkt, ab dem die Rufnummer angezeigt werden muss.[^152]
+<sup>6</sup> Das BAKOM verfügt den Zeitpunkt, ab dem die Rufnummer angezeigt werden muss.[^153]
 
-<sup>7</sup> Es publiziert die Liste der Dienste und Organisationen nach Absatz 5, deren Antrag gutgeheissen wurde, sowie den Zeitpunkt nach Absatz 6.[^153]
+<sup>7</sup> Es publiziert die Liste der Dienste und Organisationen nach Absatz 5, deren Antrag gutgeheissen wurde, sowie den Zeitpunkt nach Absatz 6.[^154]
 
 ###### Art. 85 Anzeige der Nummer der Angerufenen
 
@@ -1318,21 +1318,21 @@ Wenn es mit vertretbarem Aufwand technisch möglich ist, müssen die Anbieterinn
 
 ###### Art. 88 Verzeichnisse
 
-<sup>1</sup> Die in einem Verzeichnis aufgeführten Kundinnen und Kunden sind berechtigt, eindeutig vermerken zu lassen, dass sie keine Werbemitteilungen von Personen erhalten möchten, mit denen sie in keiner Geschäftsbeziehung stehen, und dass ihre Daten zu Zwecken der Direktwerbung nicht weitergegeben werden dürfen.[^154]
+<sup>1</sup> Die in einem Verzeichnis aufgeführten Kundinnen und Kunden sind berechtigt, eindeutig vermerken zu lassen, dass sie keine Werbemitteilungen von Personen erhalten möchten, mit denen sie in keiner Geschäftsbeziehung stehen, und dass ihre Daten zu Zwecken der Direktwerbung nicht weitergegeben werden dürfen.[^155]
 
-<sup>2 und<sup>3</sup></sup> …[^155]
+<sup>2 und<sup>3</sup></sup> …[^156]
 
 <sup>4</sup> Die Anbieterin eines Online-Verzeichnisses muss die geeigneten technischen und organisatorischen Massnahmen treffen, um zu verhindern, dass der Inhalt einer Eintragung oder eines Teils des Verzeichnisses durch Unbefugte geändert oder gelöscht wird.
 
-###### Art. 89[^156] Datenschutzgesetzgebung
+###### Art. 89[^157] Datenschutzgesetzgebung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gilt das Datenschutzgesetz vom 25. September 2020[^157].
+Soweit diese Verordnung keine besondere Regelung enthält, gilt das Datenschutzgesetz vom 25. September 2020[^158].
 
-###### Art. 89a[^158] Informationen über Kinder- und Jugendschutz
+###### Art. 89a[^159] Informationen über Kinder- und Jugendschutz
 
 Die Anbieterinnen von Internetzugängen informieren ihre Kundinnen und Kunden über die Möglichkeiten zum Schutz von Kindern und Jugendlichen im Internet. Sie unterstützen ihre Kundinnen und Kunden individuell bei der Anwendung konkreter Schutzmöglichkeiten.
 
-###### Art. 89b[^159] Verbotene Pornografie
+###### Art. 89b[^160] Verbotene Pornografie
 
 <sup>1</sup> Die Anbieterinnen von Internetzugängen sorgen dafür, dass sie die Hinweise des Bundesamts für Polizei nach Artikel 46*a* Absatz 3 erster Satz FMG erhalten können. Sie setzen die aufgrund der Hinweise erforderlichen Massnahmen umgehend in ihren Systemen um.
 
@@ -1340,9 +1340,9 @@ Die Anbieterinnen von Internetzugängen informieren ihre Kundinnen und Kunden ü
 
 # 10. Kapitel: Wichtige Landesinteressen
 
-## 1. Abschnitt: Sicherheitskommunikation[^160]
+## 1. Abschnitt: Sicherheitskommunikation[^161]
 
-###### Art. 90[^161] Leistungen
+###### Art. 90[^162] Leistungen
 
 <sup>1</sup>
 
@@ -1359,17 +1359,17 @@ Die Anbieterinnen von Fernmeldediensten können zur Unterstützung der Organe na
 
 <sup>5</sup> Auf Gesuch der berechtigten Organe bestimmt das BAKOM die Nummern, für die die Standortidentifikation zu garantieren ist. Für diese Nummern erhalten die Organe Zugang zum Dienst nach Artikel 29*b*.
 
-###### Art. 91[^162]
+###### Art. 91[^163]
 
 ###### Art. 92 Verpflichtung von Anbieterinnen
 
-<sup>1</sup> Grundsätzlich bestellen die Organe nach Artikel 47 Absatz 1 FMG[^163] die benötigten Leistungen auf vertraglicher Basis bei Anbieterinnen von Fernmeldediensten ihrer Wahl.[^164]
+<sup>1</sup> Grundsätzlich bestellen die Organe nach Artikel 47 Absatz 1 FMG[^164] die benötigten Leistungen auf vertraglicher Basis bei Anbieterinnen von Fernmeldediensten ihrer Wahl.[^165]
 
-<sup>2</sup> Erfolgt im Rahmen einer öffentlichen Ausschreibung kein Angebot, so können sie das BAKOM unter Vorlage der Ausschreibungsunterlagen ersuchen, Anbieterinnen zur Erbringung der benötigten Leistungen zu verpflichten.[^165]
+<sup>2</sup> Erfolgt im Rahmen einer öffentlichen Ausschreibung kein Angebot, so können sie das BAKOM unter Vorlage der Ausschreibungsunterlagen ersuchen, Anbieterinnen zur Erbringung der benötigten Leistungen zu verpflichten.[^166]
 
 <sup>3</sup> Der Bundesrat kann Anbieterinnen von Fernmeldediensten, deren Anlagen oder Dienste in ausserordentlichen Lagen von Bedeutung sind, verpflichten, sich im Hinblick auf solche Situationen zu organisieren.
 
-###### Art. 93[^166] Entschädigung
+###### Art. 93[^167] Entschädigung
 
 <sup>1</sup> Die Entschädigung von Anbieterinnen von Fernmeldediensten für ihre Leistungen wird mit den Organen nach Artikel 47 Absatz 1 FMG vertraglich geregelt. Dabei sind grundsätzlich die marktüblichen Preise der nachgefragten Leistungen zu berücksichtigen.
 
@@ -1381,7 +1381,7 @@ Die Anbieterinnen von Fernmeldediensten können zur Unterstützung der Organe na
 
 ## 2. Abschnitt: Einschränkung des Fernmeldeverkehrs
 
-###### Art. 94[^167] Massnahmen im Bereich der Sicherheitskommunikation[^168]
+###### Art. 94[^168] Massnahmen im Bereich der Sicherheitskommunikation[^169]
 
 <sup>1</sup> Soweit es die gewählte Technik zulässt, kann das UVEK in ausserordentlichen Lagen anordnen, dass der zivile Fernmeldeverkehr zugunsten der Organe nach Artikel 47 Absatz 1 FMG eingeschränkt wird.
 
@@ -1389,7 +1389,7 @@ Die Anbieterinnen von Fernmeldediensten können zur Unterstützung der Organe na
 
 <sup>3</sup> Die Anbieterinnen von Fernmeldediensten können den zivilen Fernmeldeverkehr zugunsten der Organe nach Artikel 47 Absatz 1 FMG für höchstens 36 Stunden einschränken, wenn sie eine Überlastung ihrer Netze feststellen. Sie informieren das BAKOM unverzüglich.
 
-###### Art. 94a[^169] Massnahmen bei Stromausfällen zugunsten des Mobilfunkverkehrs
+###### Art. 94a[^170] Massnahmen bei Stromausfällen zugunsten des Mobilfunkverkehrs
 
 <sup>1</sup> Die Mobilfunkkonzessionärinnen dürfen den Mobilfunkverkehr bei einem Stromausfall nur so weit wie nötig einschränken.
 
@@ -1417,7 +1417,7 @@ Ebenfalls nicht eingeschränkt werden dürfen die folgenden, über das Internet 
 
 <sup>6</sup> Die Anbieterinnen der Dienstleistungen nach Absatz 5 müssen die Mobilfunkkonzessionärinnen über Dienstleistungen, die nicht eingeschränkt werden dürfen, informieren.
 
-###### Art. 94b[^170] Kontaktstelle
+###### Art. 94b[^171] Kontaktstelle
 
 <sup>1</sup>
 
@@ -1428,13 +1428,13 @@ Die Mobilfunkkonzessionärinnen müssen eine Kontaktstelle betreiben, welche die
 
 <sup>2</sup> Sie müssen deren Kontaktangaben veröffentlichen.
 
-###### Art. 95[^171] Vorbereitungsmassnahmen
+###### Art. 95[^172] Vorbereitungsmassnahmen
 
 <sup>1</sup> Die Eidgenössische Kommission für Telematik im Bereich Rettung und Sicherheit bereitet zusammen mit den Anbieterinnen von Fernmeldediensten die Massnahmen nach Artikel 94 Absätze 1 und 2 vor.
 
 <sup>2</sup> Soweit die Einschränkungen nach Artikel 94 den Anbieterinnen keine kommerziellen Vorteile bringen, trägt der Bund die Kosten der Vorbereitungsmassnahmen.
 
-## 3. Abschnitt:[^172] Störungsmeldung
+## 3. Abschnitt:[^173] Störungsmeldung
 
 ###### Art. 96
 
@@ -1442,7 +1442,7 @@ Die Mobilfunkkonzessionärinnen müssen eine Kontaktstelle betreiben, welche die
 
 <sup>2</sup> Die Nationale Alarmzentrale informiert das BAKOM über die gemeldeten Störungen.
 
-## 4. Abschnitt:[^173] Unbefugte Manipulation von Fernmeldeanlagen
+## 4. Abschnitt:[^174] Unbefugte Manipulation von Fernmeldeanlagen
 
 ###### Art. 96a Sicherheitsmassnahmen
 
@@ -1461,11 +1461,11 @@ Stellen sie ihren Kundinnen und Kunden Fernmeldeanlagen zur Verfügung, so konfi
 
 Die Anbieterinnen von Internetzugängen betreiben eine Stelle, die Meldungen über unbefugte Manipulationen von Fernmeldeanlagen durch fernmeldetechnische Übertragungen entgegennimmt. Sie leiten innert angemessener Frist geeignete Abwehrmassnahmen ein.
 
-###### Art. 96c[^174] Vollzug
+###### Art. 96c[^175] Vollzug
 
 Das BAKOM vollzieht die Bestimmungen dieses Abschnitts in Zusammenarbeit mit dem Bundesamt für Cybersicherheit.
 
-## 5. Abschnitt:[^175] Sicherheit von Netzen und Diensten der Mobilfunkkonzessionärinnen
+## 5. Abschnitt:[^176] Sicherheit von Netzen und Diensten der Mobilfunkkonzessionärinnen
 
 ###### Art. 96d Geltung
 
@@ -1489,7 +1489,7 @@ Die Artikel 96*e*–96*g* gelten für Mobilfunknetze, die den international fest
 
 <sup>2</sup> Besteht ein begründeter Verdacht auf eine Rechtsverletzung und erweist es sich zur Feststellung des Sachverhalts als notwendig, so kann das BAKOM von den Mobilfunkkonzessionärinnen verlangen, sich auf eigene Kosten einem Audit durch eine qualifizierte Stelle zu unterziehen oder ihre Fernmeldeanlagen prüfen zu lassen.
 
-## 6. Abschnitt:[^176] Verfügbarkeit von Netzen und Diensten der Mobilfunkkonzessionärinnen bei einer Störung der Stromversorgung
+## 6. Abschnitt:[^177] Verfügbarkeit von Netzen und Diensten der Mobilfunkkonzessionärinnen bei einer Störung der Stromversorgung
 
 ###### Art. 96h Pflicht zur Vorbereitung und Umfang der Gewährleistung
 
@@ -1519,7 +1519,7 @@ Besteht der begründete Verdacht, dass eine Mobilfunkkonzessionärin ihre Pflich
 
 <sup>2</sup> Es stellt die Erhebung und Bearbeitung der Daten sowie sämtliche statistischen Arbeiten im Rahmen von Absatz 1 sicher.
 
-<sup>3</sup> In Anwendung der Bundesstatistikverordnung vom 30. April 2025[^177] koordiniert es seine statistischen Arbeiten mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.[^178]
+<sup>3</sup> In Anwendung der Bundesstatistikverordnung vom 30. April 2025[^178] koordiniert es seine statistischen Arbeiten mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.[^179]
 
 ###### Art. 98 Durch das BAKOM erhobene Daten
 
@@ -1582,9 +1582,9 @@ Die mit der Durchführung von statistischen Arbeiten betrauten Personen unterlie
 
 ###### Art. 104
 
-<sup>1</sup> Anbieterinnen von internationalen Fernmeldediensten oder Anbieterinnen, deren Dienste schädliche Störungen verursachen könnten, gelten als anerkannte Betriebsunternehmen im Sinne von Artikel 19 der Konvention der Internationalen Fernmeldeunion vom 22. Dezember 1992[^179] (ITU-Konvention).
+<sup>1</sup> Anbieterinnen von internationalen Fernmeldediensten oder Anbieterinnen, deren Dienste schädliche Störungen verursachen könnten, gelten als anerkannte Betriebsunternehmen im Sinne von Artikel 19 der Konvention der Internationalen Fernmeldeunion vom 22. Dezember 1992[^180] (ITU-Konvention).
 
-<sup>2</sup> Die Generalsekretärin oder der Generalsekretär der Internationalen Fernmeldeunion (ITU) kann andere Anbieterinnen von Fernmeldediensten sowie andere Organisationen und Institutionen mit Sitz oder Geschäftstätigkeit in der Schweiz als Mitglieder der Sektoren im Sinne von Artikel 19 der ITU-Konvention anerkennen, wenn sie Gewähr bieten, dass sie die Anforderungen der ITU erfüllen.[^180]
+<sup>2</sup> Die Generalsekretärin oder der Generalsekretär der Internationalen Fernmeldeunion (ITU) kann andere Anbieterinnen von Fernmeldediensten sowie andere Organisationen und Institutionen mit Sitz oder Geschäftstätigkeit in der Schweiz als Mitglieder der Sektoren im Sinne von Artikel 19 der ITU-Konvention anerkennen, wenn sie Gewähr bieten, dass sie die Anforderungen der ITU erfüllen.[^181]
 
 # 13. Kapitel: Schlussbestimmungen
 
@@ -1600,31 +1600,31 @@ Die mit der Durchführung von statistischen Arbeiten betrauten Personen unterlie
 
 ###### Art. 106 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 31. Oktober 2001[^181] über Fernmeldedienste wird aufgehoben.
+Die Verordnung vom 31. Oktober 2001[^182] über Fernmeldedienste wird aufgehoben.
 
-###### Art. 106a[^182] Aufhebung eines anderen Erlasses
+###### Art. 106a[^183] Aufhebung eines anderen Erlasses
 
-Die Verordnung des UVEK vom 15. Dezember 1997[^183] über Fernmeldeanschlüsse ausserhalb des Siedlungsgebiets wird aufgehoben.
+Die Verordnung des UVEK vom 15. Dezember 1997[^184] über Fernmeldeanschlüsse ausserhalb des Siedlungsgebiets wird aufgehoben.
 
 ###### Art. 107 Änderung bisherigen Rechts
 
-…[^184]
+…[^185]
 
 ## 3. Abschnitt: Übergangsbestimmungen
 
-###### Art. 108[^185]
+###### Art. 108[^186]
 
-###### Art. 108a[^186]
+###### Art. 108a[^187]
 
-###### Art. 108b[^187] Übergangsbestimmung zur Änderung vom 18. November 2020
+###### Art. 108b[^188] Übergangsbestimmung zur Änderung vom 18. November 2020
 
 Die Anbieterinnen von Mehrwertdiensten, die im Zeitpunkt des Inkrafttretens dieser Verordnung weder ihren Sitz noch eine Niederlassung in der Schweiz haben, müssen innerhalb von sechs Monaten einen Sitz oder eine Niederlassung in der Schweiz bezeichnen.
 
-###### Art. 108c[^188] Übergangsbestimmung zur Änderung vom 16. November 2022
+###### Art. 108c[^189] Übergangsbestimmung zur Änderung vom 16. November 2022
 
 Artikel 96*a* Absätze 2 und 3 ist spätestens bis zum 1. Januar 2024 umzusetzen.
 
-###### Art. 108d[^189] Übergangsbestimmungen zur Änderung vom 14. Januar 2026
+###### Art. 108d[^190] Übergangsbestimmungen zur Änderung vom 14. Januar 2026
 
 <sup>1</sup> Die Mobilfunkkonzessionärinnen müssen die Massnahmen nach Artikel 96*h* betreffend die Notrufdienste bis zum 31. Januar 2031 umsetzen, die Massnahmen betreffend die weiteren Dienste bis zum 31. Januar 2034.
 
@@ -1635,7 +1635,7 @@ Sie müssen dem BAKOM wie folgt Bericht erstatten:
 - a. Sie reichen bis zum 31. Januar 2027 einen Plan über die Umsetzung der Massnahmen nach den Artikeln 94*a*, 96*h* und *96i* ein.
 - b. Sie reichen jährlich einen Zwischenstandsbericht ein, erstmals am 31. Januar 2028, letztmals am 31. Januar 2034.
 
-###### Art. 108e[^190] Übergangsbestimmung zur Änderung vom 6. Mai 2026
+###### Art. 108e[^191] Übergangsbestimmung zur Änderung vom 6. Mai 2026
 
 <sup>1</sup>
 
@@ -1649,7 +1649,7 @@ Die Anbieterinnen des öffentlichen Telefondienstes müssen spätestens 12 Monat
 
 <sup>3</sup> Die Hilfs- und Beratungsdienste, welche die Standortidentifikation und die geräteeigene Ortungsfunktionen sowie das Recht auf Erzwingung der Rufnummernanzeige weiterhin beanspruchen wollen, müssen die Gesuche nach den Artikeln 29 Absatz 3 und 84 Absatz 5 spätestens 6 Monate nach Inkrafttreten dieser Änderung einreichen. Lehnt das BAKOM das Gesuch ab, so verfügt es den Zeitpunkt, ab dem die Standortidentifikation deaktiviert sein muss. Die Deaktivierung muss spätestens 24 Monate nach Inkrafttreten dieser Änderung erfolgen. Bis zum Zeitpunkt der Deaktivierung dürfen die Hilfs- und Beratungsdienste die Standortidentifikation weiterhin nutzen und die Anbieterinnen des öffentlichen Telefondienstes müssen die Funktion weiterhin sicherstellen.
 
-<sup>4</sup> Die Anbieterinnen des öffentlichen Telefondienstes müssen die Standortidentifikation für Nummern, für die nach Artikel 29 Absatz 3 FDV in der Fassung vom 1. Januar 2021[^191] die Standortidentifikation garantiert werden muss, während 12 Monaten nach Inkrafttreten dieser Änderung sicherstellen. Sie müssen die Standortidentifikation nach Ablauf dieser Frist innerhalb von 6 Monaten deaktivieren.
+<sup>4</sup> Die Anbieterinnen des öffentlichen Telefondienstes müssen die Standortidentifikation für Nummern, für die nach Artikel 29 Absatz 3 FDV in der Fassung vom 1. Januar 2021[^192] die Standortidentifikation garantiert werden muss, während 12 Monaten nach Inkrafttreten dieser Änderung sicherstellen. Sie müssen die Standortidentifikation nach Ablauf dieser Frist innerhalb von 6 Monaten deaktivieren.
 
 ## 4. Abschnitt: Inkrafttreten
 
@@ -1799,56 +1799,57 @@ Die Anbieterinnen des öffentlichen Telefondienstes müssen spätestens 12 Monat
 [^136]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^137]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^138]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^139]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^140]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4161).
-[^141]: SR 784.104
-[^142]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
-[^143]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Juli 2021 (AS 2020 6183).
-[^144]: SR 241
-[^145]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Juli 2021 (AS 2020 6183).
-[^146]: SR 241
-[^147]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
+[^139]: Die Berichtigung vom 18. Dez. 2026 betrifft nur den italienischen Text (AS 2026 777).
+[^140]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^141]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4161).
+[^142]: SR 784.104
+[^143]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
+[^144]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Juli 2021 (AS 2020 6183).
+[^145]: SR 241
+[^146]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Juli 2021 (AS 2020 6183).
+[^147]: SR 241
 [^148]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
-[^149]: Eingefügt durch Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
-[^150]: SR 784.104
-[^151]: Eingefügt durch Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
+[^149]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
+[^150]: Eingefügt durch Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
+[^151]: SR 784.104
 [^152]: Eingefügt durch Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
 [^153]: Eingefügt durch Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
-[^154]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^155]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4161).
-[^156]: Fassung gemäss Anhang 2 Ziff. II 87 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^157]: SR 235.1
-[^158]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^154]: Eingefügt durch Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
+[^155]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^156]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4161).
+[^157]: Fassung gemäss Anhang 2 Ziff. II 87 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^158]: SR 235.1
 [^159]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^160]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^160]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^161]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^162]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
-[^163]: SR 784.10
-[^164]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
+[^162]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^163]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
+[^164]: SR 784.10
 [^165]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
-[^166]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^166]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
 [^167]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^168]: Fassung gemäss Ziff. I der V vom 14. Jan. 2026, in Kraft seit 1. März 2026 (AS 2026 42).
-[^169]: Eingefügt durch Ziff. I der V vom 14. Jan. 2026, in Kraft seit 1. März 2026 (AS 2026 42).
+[^168]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^169]: Fassung gemäss Ziff. I der V vom 14. Jan. 2026, in Kraft seit 1. März 2026 (AS 2026 42).
 [^170]: Eingefügt durch Ziff. I der V vom 14. Jan. 2026, in Kraft seit 1. März 2026 (AS 2026 42).
-[^171]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^172]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
-[^173]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
-[^174]: Fassung gemäss Ziff. II 12 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
-[^175]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
-[^176]: Eingefügt durch Ziff. I der V vom 14. Jan. 2026, in Kraft seit 1. März 2026 (AS 2026 42).
-[^177]: SR 431.011
-[^178]: Fassung gemäss Anhang 3 Ziff. 13 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
-[^179]: SR 0.784.02
-[^180]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^181]: [AS 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
-[^182]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
-[^183]: [AS 1998 483; 2006 4393; 2009 477; 2013 4077]
-[^184]: Die Änderungen können unter AS 2007 945 konsultiert werden.
-[^185]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
-[^186]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016 (AS 2017 13). Aufgehoben durch Ziff. I der V vom 16. Dez. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2022 849).
-[^187]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^188]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
-[^189]: Eingefügt durch Ziff. I der V vom 14. Jan. 2026, in Kraft seit 1. März 2026 (AS 2026 42).
-[^190]: Eingefügt durch Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
-[^191]: AS 2020 6183
+[^171]: Eingefügt durch Ziff. I der V vom 14. Jan. 2026, in Kraft seit 1. März 2026 (AS 2026 42).
+[^172]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^173]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^174]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^175]: Fassung gemäss Ziff. II 12 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^176]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^177]: Eingefügt durch Ziff. I der V vom 14. Jan. 2026, in Kraft seit 1. März 2026 (AS 2026 42).
+[^178]: SR 431.011
+[^179]: Fassung gemäss Anhang 3 Ziff. 13 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^180]: SR 0.784.02
+[^181]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^182]: [AS 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
+[^183]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
+[^184]: [AS 1998 483; 2006 4393; 2009 477; 2013 4077]
+[^185]: Die Änderungen können unter AS 2007 945 konsultiert werden.
+[^186]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
+[^187]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016 (AS 2017 13). Aufgehoben durch Ziff. I der V vom 16. Dez. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2022 849).
+[^188]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^189]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^190]: Eingefügt durch Ziff. I der V vom 14. Jan. 2026, in Kraft seit 1. März 2026 (AS 2026 42).
+[^191]: Eingefügt durch Ziff. I der V vom 6. Mai 2026, in Kraft seit 1. Juli 2026 (AS 2026 243).
+[^192]: AS 2020 6183
