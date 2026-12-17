@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/731"
 title: "Verordnung vom 14. Oktober 2015 über die Anforderungen an Schiffsmotoren auf schweizerischen Gewässern (VASm)"
 short: "VASm"
 lang: "de"
-version: "2020-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/731/20201208/de/xml/fedlex-data-admin-ch-eli-cc-2015-731-20201208-de-xml-6.xml"
+version: "2026-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/731/20261218/de/xml/fedlex-data-admin-ch-eli-cc-2015-731-20261218-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Anforderungen an Schiffsmotoren auf schweizerischen Gew
 
 (VASm)
 
-vom 14. Oktober 2015 (Stand am 8. Dezember 2020)
+vom 14. Oktober 2015 (Stand am 18. Dezember 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -153,9 +153,9 @@ Der Ausstoss von Stickoxiden von Motoren in Schiffen, die für den gewerbsmässi
 
 <sup>3</sup> Für Motoren der Klassen IWP, IWA und NRE gilt der Nachweis, dass die Anforderungen an die Begrenzung des Ausstosses von Stickoxiden eingehalten werden, als erbracht, wenn eine Typengenehmigung nach der EU‑NRMM-Verordnung vorgelegt wird, aus der hervorgeht, dass die Grenzwerte der EU‑NRMM-Verordnung eingehalten werden.
 
-<sup>4</sup> Beim Einbau eines neuen Selbstzündungsmotors in ein bereits zugelassenes, für den gewerbsmässigen Transport eingesetztes Schiff (Neumotorisierung), kann auf ein System zur Reduktion des Ausstosses von Stickoxiden verzichtet werden, wenn die Prüfung durch die zuständige Behörde ergibt, dass der Einbau technisch nicht möglich ist.
+<sup>4</sup> Beim Einbau eines neuen Selbstzündungsmotors in ein bereits zugelassenes, für den gewerbsmässigen Transport eingesetztes Schiff (Neumotorisierung), kann auf ein System zur Reduktion des Ausstosses von Stickoxiden verzichtet werden, wenn die Prüfung durch die zuständige Behörde ergibt, dass der Einbau technisch nicht möglich ist.[^35]
 
-###### Art. 10[^35] Wartungs- und Betriebsanleitung
+###### Art. 10[^36] Wartungs- und Betriebsanleitung
 
 Für jeden Motor und für jedes Abgasnachbehandlungssystem muss eine schriftliche Wartungs- und Betriebsanleitung des Herstellers vorliegen. Sie muss eine Anleitung zur Bedienung des Motors oder des Abgasnachbehandlungssystems, alle Angaben zur Sicherstellung des richtigen Funktionierens von Emissionskontrollsystemen sowie die Intervalle für emissionsrelevante Wartungsarbeiten und deren Umfang enthalten.
 
@@ -177,7 +177,7 @@ Für jeden Motor und für jedes Abgasnachbehandlungssystem muss eine schriftlich
 
 ###### Art. 13 Allgemeines
 
-<sup>1</sup> Motoren und Abgasnachbehandlungssysteme von zugelassenen Schiffen sind in regelmässigen Zeitabständen nach den Angaben der Hersteller zu warten.[^36]
+<sup>1</sup> Motoren und Abgasnachbehandlungssysteme von zugelassenen Schiffen sind in regelmässigen Zeitabständen nach den Angaben der Hersteller zu warten.[^37]
 
 <sup>2</sup> An allen Motoren von zugelassenen Schiffen sind in regelmässigen Zeitabständen Abgasnachuntersuchungen durchzuführen.
 
@@ -193,13 +193,13 @@ Motoren mit «Onboard-Diagnose-II» oder einem Diagnosesystem, das dieses ablös
 
 <sup>2</sup> Ist die gemessene Partikelanzahl grösser als der in Absatz 1 genannte Vergleichswert, so sind geeignete Massnahmen zur Wiederherstellung der ordnungsgemässen Funktion des Systems zur Reduktion des Partikelausstosses nach Artikel 9 Absatz 3 zu treffen. Bis zu deren Abschluss ist der weitere Betrieb solcher Motoren nicht zulässig.
 
-<sup>3</sup> Zur Messung der Partikelanzahl dürfen nur Messmittel für Nanopartikel aus Verbrennungsmotoren eingesetzt werden. Diese haben die Anforderungen der Messmittelverordnung vom 15. Februar 2006[^37] und der entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements zu erfüllen.
+<sup>3</sup> Zur Messung der Partikelanzahl dürfen nur Messmittel für Nanopartikel aus Verbrennungsmotoren eingesetzt werden. Diese haben die Anforderungen der Messmittelverordnung vom 15. Februar 2006[^38] und der entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements zu erfüllen.
 
 # 5. Abschnitt: Weitere Bestimmungen
 
 ###### Art. 16 Gebühren des BAV
 
-Für die Durchführung der Produktionsüberprüfung und für damit verbundene zusätzliche Aufwendungen erhebt das BAV Gebühren. Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November 1998[^38].
+Für die Durchführung der Produktionsüberprüfung und für damit verbundene zusätzliche Aufwendungen erhebt das BAV Gebühren. Die Gebühren richten sich nach der Gebührenverordnung BAV vom 25. November 1998[^39].
 
 ###### Art. 17 Strafbestimmungen
 
@@ -220,7 +220,7 @@ Nach Artikel 48 des Bundesgesetzes vom 3. Oktober 1975 über die Binnenschifffah
 
 <sup>1</sup> Das UVEK erlässt die Ausführungsbestimmungen zu dieser Verordnung, namentlich über die Durchführung der Abgasnachuntersuchung, die Messung der Partikelanzahl bei Motoren, die mit einem Partikelfiltersystem ausgerüstet sind, und deren Periodizität. Es kann in besonderen Fällen Ausnahmen von einzelnen Bestimmungen gestatten, wenn deren Zweck gewahrt bleibt.
 
-<sup>2</sup> Das UVEK erlässt Weisungen über den Vollzug der Bestimmungen zur Nachrüstung von Abgasnachbehandlungssystemen bei Neumotorisierungen von Schiffen, die für den gewerbsmässigen Transport eingesetzt werden.[^39]
+<sup>2</sup> Das UVEK erlässt Weisungen über den Vollzug der Bestimmungen zur Nachrüstung von Abgasnachbehandlungssystemen bei Neumotorisierungen von Schiffen, die für den gewerbsmässigen Transport eingesetzt werden.[^40]
 
 ###### Art. 19 Übergangsbestimmungen
 
@@ -229,22 +229,22 @@ Nach Artikel 48 des Bundesgesetzes vom 3. Oktober 1975 über die Binnenschifffah
 Motoren in zugelassenen Schiffen dürfen weiterhin betrieben werden, sofern die Abgasnachuntersuchungen keine Beanstandungen ergeben und:
 
 - a. die Bedingungen, die zur Erteilung der erforderlichen Konformitätserklärung oder der Abgas-Typengenehmigung geführt haben, eingehalten werden;
-- b. sie nach Anhang 5 der Verordnung vom 13. Dezember 1993[^40] über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern als Übersiedlungsgut zugelassen waren; oder
+- b. sie nach Anhang 5 der Verordnung vom 13. Dezember 1993[^41] über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern als Übersiedlungsgut zugelassen waren; oder
 - c. ihre Leistung kleiner oder gleich 3 kW ist, sie vor dem 1. Juni 2007 in der Schweiz eingeführt oder hergestellt wurden und es sich nicht um Zweitakt-Fremdzündungsmotoren handelt.
 
-<sup>2</sup> Motoren, die vor dem 31. Dezember 1994 in die Schweiz eingeführt oder vor diesem Datum in der Schweiz hergestellt wurden, dürfen weiterhin in Betrieb genommen werden. Davon ausgeschlossen sind Zweitakt-Fremdzündungsmotoren.[^41]
+<sup>2</sup> Motoren, die vor dem 31. Dezember 1994 in die Schweiz eingeführt oder vor diesem Datum in der Schweiz hergestellt wurden, dürfen weiterhin in Betrieb genommen werden. Davon ausgeschlossen sind Zweitakt-Fremdzündungsmotoren.[^42]
 
-<sup>3</sup> Motoren, für die eine Konformitätserklärung auf der Grundlage der Richtlinie 94/25/EG[^42] vorliegt und die vor dem 18. Januar 2017 in der EU oder in der Schweiz in Verkehr gebracht oder in Betrieb genommen werden, dürfen in der Schweiz weiterhin auf dem Markt bereitgestellt oder in Betrieb genommen werden.[^43] Davon ausgeschlossen sind Zweitakt-Fremdzündungsmotoren, die die Abgasgrenzwerte für Viertakt-Fremdzündungsmotoren der genannten Richtlinie nicht einhalten.
+<sup>3</sup> Motoren, für die eine Konformitätserklärung auf der Grundlage der Richtlinie 94/25/EG[^43] vorliegt und die vor dem 18. Januar 2017 in der EU oder in der Schweiz in Verkehr gebracht oder in Betrieb genommen werden, dürfen in der Schweiz weiterhin auf dem Markt bereitgestellt oder in Betrieb genommen werden.[^44] Davon ausgeschlossen sind Zweitakt-Fremdzündungsmotoren, die die Abgasgrenzwerte für Viertakt-Fremdzündungsmotoren der genannten Richtlinie nicht einhalten.
 
 <sup>4</sup> Fremdzündungsmotoren für den Aussenbordantrieb mit einer Leistung von 15 kW oder weniger, die von kleinen und mittleren Unternehmen hergestellt wurden und für die eine Konformitätserklärung auf der Grundlage der Richtlinie 94/25/EG vorliegt, dürfen in der Schweiz noch bis zum 18. Januar 2020 auf dem Markt bereitgestellt oder in Betrieb genommen werden. Davon ausgeschlossen sind Zweitakt-Fremdzündungsmotoren, die die Abgasgrenzwerte für Viertakt-Fremdzündungsmotoren nach der genannten Richtlinie nicht einhalten.
 
-###### Art. 19a[^44] Übergangsbestimmungen zur Änderung vom 19. Februar 2020
+###### Art. 19a[^45] Übergangsbestimmungen zur Änderung vom 19. Februar 2020
 
 <sup>1</sup> Motoren und Abgasnachbehandlungssysteme, die vor dem Inkrafttreten der Änderungen vom 1. April 2020 nach den bisherigen Vorgaben dieser Verordnung in Betrieb genommen wurden, dürfen weiterhin betrieben werden, sofern sie die bis zur Änderung geltenden Anforderungen erfüllen.
 
 <sup>2</sup> Für Motoren in Schiffen, die für den gewerbsmässigen Transport eingesetzt werden sollen und die beim Inkrafttreten der Änderungen vom 1. April 2020 auf Kiel gelegt sind, gilt das bisherige Recht.
 
-<sup>3</sup> Motoren, für die eine Typgenehmigung nach der Richtlinie 97/68/EG[^45], nach Kapitel 8*a* der Rheinschiffsuntersuchungsordnung vom 18. Mai 1994[^46] für Selbstzündungsmotoren oder nach Anlage C der Bodensee-Schifffahrts-Ordnung vom 17. März 1976[^47] vorliegt und die vor dem Inkrafttreten der Änderungen vom 1. April 2020 in der EU in Verkehr gebracht wurden, dürfen in der Schweiz bis zum 31. März 2022 weiterhin auf dem Markt bereitgestellt oder in Betrieb genommen werden. Vorbehalten bleiben die Bestimmungen von Artikel 9 Absatz 4 über die Nachrüstung von Partikelfilter-Systemen.
+<sup>3</sup> Motoren, für die eine Typgenehmigung nach der Richtlinie 97/68/EG[^46], nach Kapitel 8*a* der Rheinschiffsuntersuchungsordnung vom 18. Mai 1994[^47] für Selbstzündungsmotoren oder nach Anlage C der Bodensee-Schifffahrts-Ordnung vom 17. März 1976[^48] vorliegt und die vor dem Inkrafttreten der Änderungen vom 1. April 2020 in der EU in Verkehr gebracht wurden, dürfen in der Schweiz bis zum 31. März 2022 weiterhin auf dem Markt bereitgestellt oder in Betrieb genommen werden. Vorbehalten bleiben die Bestimmungen von Artikel 9 Absatz 4 über die Nachrüstung von Partikelfilter-Systemen.
 
 <sup>4</sup> Motoren, für die eine Typgenehmigung nach der Richtlinie 97/68/EG nach Kapitel 8*a* der Rheinschiffsuntersuchungsordnung vom 18. Mai 1994 für Selbstzündungsmotoren oder nach Anlage C der Bodensee-Schifffahrts-Ordnung vom 17. März 1976 vorliegt und die vor dem Inkrafttreten der Änderungen vom 1. April 2020 in der Schweiz in Verkehr gebracht wurden, dürfen in der Schweiz weiterhin auf dem Markt bereitgestellt oder in Betrieb genommen werden. Vorbehalten bleiben die Bestimmungen von Artikel 9 Absatz 4 über die Nachrüstung von Partikelfilter-Systemen.
 
@@ -252,7 +252,7 @@ Motoren in zugelassenen Schiffen dürfen weiterhin betrieben werden, sofern die 
 
 ###### Art. 20 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 13. Dezember 1993[^48] über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern wird aufgehoben.
+Die Verordnung vom 13. Dezember 1993[^49] über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern wird aufgehoben.
 
 ###### Art. 21 Inkrafttreten
 
@@ -262,8 +262,8 @@ Diese Verordnung tritt am 15. Februar 2016 in Kraft.
 [^2]: Verordnung (EG) Nr. 715/2007 des europäischen Parlaments und des Rates vom 20. Juni 2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge, ABl. L 171 vom 29.6.2007, S. 1; zuletzt geändert durch die Verordnung (EU) Nr. 45/2015, ABl. L 9 vom 15.1.2015, S. 1.
 [^3]: Verordnung (EG) Nr. 692/2008 der Kommission vom 18. Juli 2008 zur Durchführung und Änderung der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge, ABl. L 199 vom 28.7.2008; zuletzt geändert durch die Verordnung (EU) Nr. 136/2014, ABl. L 43 vom 13.2.2014, S. 12.
 [^4]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
-[^5]: Die Norm kann eingesehen und bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch.
-[^6]: Die Norm kann eingesehen und bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^5]: Die Norm kann eingesehen und bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch .
+[^6]: Die Norm kann eingesehen und bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch .
 [^7]: SR 745.1
 [^8]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
 [^9]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
@@ -278,13 +278,13 @@ Diese Verordnung tritt am 15. Februar 2016 in Kraft.
 [^18]: NRE = Nonroad Engines; Industrie-Motoren, die eine Bezugsleistung von weniger als 560 kW aufweisen und die anstelle von Stufe‑V-Motoren der Klassen IWP oder IWA eingesetzt werden.
 [^19]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
 [^20]: Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates vom 18. Juni 2009 über die Typengenehmigung von Kraftfahrzeugen und Motoren hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Verordnung (EG) Nr. 715/2007 und der Richtlinie 2007/46/EG sowie zur Aufhebung der Richtlinien 80/1269/EWG, 2005/55/EG und 2005/78/EG, ABl. L 188 vom 18.7.2009, S. 1; zuletzt geändert durch die Verordnung (EU) Nr. 133/2014, ABl. L 47 vom 18.2.2014, S. 1.
-[^21]: Die UNECE-Regelung Nummer 49 Änderungsserie 06 kann bei der United Nations Economic Commission for Europe (UN/ECE) kostenlos abgerufen werden unter www.unece.org > Our work > Transport > Areas of Work > Vehicle regulations > Agreement and regulations > UN Regulations 1958 > Regs 41–60.
+[^21]: Die UNECE-Regelung Nummer 49 Änderungsserie 06 kann bei der United Nations Economic Commission for Europe (UN/ECE) kostenlos abgerufen werden unter: www.unece.org > Our work > Transport > Areas of Work > Vehicle regulations > Agreement and regulations > UN Regulations 1958 > Regs 41–60.
 [^22]: SR 747.223.1
 [^23]: Siehe Fussnote zu Art. 2 Bst. p.
 [^24]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
 [^25]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
-[^26]: Das Programm kann bei der United Nations Economic Commission for Europe (UN/ECE) kostenlos abgerufen werden unter www.unece.org > Our work > Transport > Areas of work > Vehicle Regulations > Working parties and documents > Working party on pollution and energy (GRPE) > Informal groups > Particle Measurement Programme (PMP) > PMP Previous sessions > 22nd session.
-[^27]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^26]: Das Programm kann bei der United Nations Economic Commission for Europe (UN/ECE) kostenlos abgerufen werden unter: www.unece.org > Our work > Transport > Areas of work > Vehicle Regulations > Working parties and documents > Working party on pollution and energy (GRPE) > Informal groups > Particle Measurement Programme (PMP) > PMP Previous sessions > 22nd session.
+[^27]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^28]: Die Partikelfilterliste kann beim Bundesamt für Umwelt kostenlos abgerufen werden unter www.bafu.admin.ch/partikelfilterliste
 [^29]: Siehe Fussnote zu Art. 2 Bst. p.
 [^30]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
@@ -292,17 +292,18 @@ Diese Verordnung tritt am 15. Februar 2016 in Kraft.
 [^32]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
 [^33]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
 [^34]: Siehe Fussnote zu Art. 2 Bst. p.
-[^35]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
+[^35]: Die Berichtigung vom 18. Dez. 2026 betrifft nur den italienischen Text (AS 2026 776).
 [^36]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
-[^37]: SR 941.210
-[^38]: SR 742.102
-[^39]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
-[^40]: [AS 1993 3333, 1997 558, 1999 754 Anhang Ziff. 7, 2006 4705 Ziff. II 71, 2007 2313, 2008 301]
-[^41]: Die Berichtigung vom 26. Jan. 2016 betrifft nur den französischen Text (AS 2016 381).
-[^42]: Richtlinie 94/25/EG des Europäischen Parlaments und des Rates vom 16. Juni 1994 zur Angleichung der Rechts- und Verwaltungsvorschriften für Mitgliedstaaten über Sportboote ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch Richtlinie 2003/44/EG, ABl. L 214 vom 26.8.2003, S. 18.
-[^43]: Die Berichtigung vom 31. Dez. 2015 betrifft nur den französischen Text (AS 2015 6003).
-[^44]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
-[^45]: Richtlinie 97/68/EG des Europäischen Parlaments und des Rates vom 16. Dezember 1997 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen zur Bekämpfung der Emission von gasförmigen Schadstoffen und luftverunreinigenden Partikeln aus Verbrennungsmotoren für mobile Maschinen und Geräte, ABl. L 59 vom 27.2.1998, S. 1 (aufgehoben durch Verordnung (EU) 2016/1628, ABl. L 252 vom 16.9.2016, S. 53).
-[^46]: SR 747.224.131
-[^47]: SR 747.223.1
-[^48]: [AS 1993 3333, 1997 558, 1999 754 Anhang Ziff. 7, 2006 4705 Ziff. II 71, 2007 2313, 2008 301]
+[^37]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
+[^38]: SR 941.210
+[^39]: SR 742.102
+[^40]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
+[^41]: [AS 1993 3333; 1997 558; 1999 754 Anhang Ziff. 7; 2006 4705 Ziff. II 71; 2007 2313; 2008 301]
+[^42]: Die Berichtigung vom 26. Jan. 2016 betrifft nur den französischen Text (AS 2016 381).
+[^43]: Richtlinie 94/25/EG des Europäischen Parlaments und des Rates vom 16. Juni 1994 zur Angleichung der Rechts- und Verwaltungsvorschriften für Mitgliedstaaten über Sportboote ABl. L 164 vom 30.6.1994, S. 15; zuletzt geändert durch Richtlinie 2003/44/EG, ABl. L 214 vom 26.8.2003, S. 18.
+[^44]: Die Berichtigung vom 31. Dez. 2015 betrifft nur den französischen Text (AS 2015 6003).
+[^45]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 715).
+[^46]: Richtlinie 97/68/EG des Europäischen Parlaments und des Rates vom 16. Dezember 1997 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen zur Bekämpfung der Emission von gasförmigen Schadstoffen und luftverunreinigenden Partikeln aus Verbrennungsmotoren für mobile Maschinen und Geräte, ABl. L 59 vom 27.2.1998, S. 1 (aufgehoben durch Verordnung (EU) 2016/1628, ABl. L 252 vom 16.9.2016, S. 53).
+[^47]: SR 747.224.131
+[^48]: SR 747.223.1
+[^49]: [AS 1993 3333; 1997 558; 1999 754 Anhang Ziff. 7; 2006 4705 Ziff. II 71; 2007 2313; 2008 301]

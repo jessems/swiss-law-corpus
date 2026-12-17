@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/731"
 title: "Ordonnance du 14 octobre 2015 sur les exigences applicables aux moteurs de bateaux dans les eaux suisses (Ordonnance sur les moteurs de bateaux, OMBat)"
 short: "OMBat"
 lang: "fr"
-version: "2020-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/731/20201208/fr/xml/fedlex-data-admin-ch-eli-cc-2015-731-20201208-fr-xml-6.xml"
+version: "2026-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/731/20261218/fr/xml/fedlex-data-admin-ch-eli-cc-2015-731-20261218-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les exigences applicables aux moteurs de bateaux dans les eau
 
 (Ordonnance sur les moteurs de bateaux, OMBat)
 
-du 14 octobre 2015 (État le 8 décembre 2020)
+du 14 octobre 2015 (État le 18 décembre 2026)
 
 Le Conseil fédéral suisse,
 
@@ -153,9 +153,9 @@ Les émissions d’oxyde d’azote de moteurs montés sur des bateaux utilisés 
 
 <sup>3</sup> Pour les moteurs des catégories IWP, IWA et NRE, la preuve du respect des exigences de limitation des émissions d’oxyde d’azote est considérée comme apportée lorsqu’une réception par type conforme au règlement UE‑NRMM est présentée, dont il ressort que les valeurs-limites du règlement UE‑NRMM sont respectées.
 
-<sup>4</sup> Si un nouveau moteur à allumage par compression est posé dans un bateau admis au transport professionnel (remotorisation), il peut être renoncé au montage d’un système de réduction des émissions d’oxyde d’azote s’il ressort de l’examen de l’autorité compétente que le montage n’est techniquement pas possible.
+<sup>4</sup> Si un nouveau moteur à allumage par compression est posé dans un bateau admis au transport professionnel (remotorisation), il peut être renoncé au montage d’un système de réduction des émissions d’oxyde d’azote s’il ressort de l’examen de l’autorité compétente que le montage n’est techniquement pas possible.[^35]
 
-###### Art. 10[^35] Prescriptions de service et d’entretien
+###### Art. 10[^36] Prescriptions de service et d’entretien
 
 Des instructions écrites de service et d’entretien, élaborées par le constructeur, doivent être disponibles pour chaque moteur et pour chaque système de post-traitement des gaz d’échappement. Elles doivent contenir un mode d’emploi du moteur ou du système de post-traitement des gaz d’échappement et indiquer les mesures nécessaires pour garantir un fonctionnement approprié des systèmes de contrôle des émissions, les intervalles entre les travaux d’entretien importants pour les émissions, de même que l’ampleur de ces travaux.
 
@@ -177,7 +177,7 @@ Des instructions écrites de service et d’entretien, élaborées par le constr
 
 ###### Art. 13 Généralités
 
-<sup>1</sup> Les moteurs et les systèmes de post-traitement des gaz d’échappement de bateaux immatriculés doivent être entretenus à intervalles réguliers selon les indications des constructeurs.[^36]
+<sup>1</sup> Les moteurs et les systèmes de post-traitement des gaz d’échappement de bateaux immatriculés doivent être entretenus à intervalles réguliers selon les indications des constructeurs.[^37]
 
 <sup>2</sup> Tous les moteurs des bateaux immatriculés subissent des contrôles périodiques subséquents des gaz d’échappement.
 
@@ -185,7 +185,7 @@ Des instructions écrites de service et d’entretien, élaborées par le constr
 
 ###### Art. 14 Exemption du contrôle périodique subséquent des gaz d’échappement
 
-Les moteurs équipés du système *«Onboard-Diagnose II»* ou d’un système d’aide au diagnostic qui le remplace sont exemptés du contrôle périodique subséquent des gaz d’échappement si tout dysfonctionnement du moteur et du système de post-traitement des gaz d’échappement est indiqué de manière claire et visible à l’opérateur et si l’information correspondante (dysfonctionnement avec indication de l’heure du constat) est enregistrée dans l’appareil et consultable.[^37] En cas de dysfonctionnement, l’opérateur est tenu de faire remettre en état le moteur dans un délai d’un mois auprès d’un atelier spécialisé agréé par le fabricant.
+Les moteurs équipés du système *«Onboard-Diagnose II»* ou d’un système d’aide au diagnostic qui le remplace sont exemptés du contrôle périodique subséquent des gaz d’échappement si tout dysfonctionnement du moteur et du système de post-traitement des gaz d’échappement est indiqué de manière claire et visible à l’opérateur et si l’information correspondante (dysfonctionnement avec indication de l’heure du constat) est enregistrée dans l’appareil et consultable.[^38] En cas de dysfonctionnement, l’opérateur est tenu de faire remettre en état le moteur dans un délai d’un mois auprès d’un atelier spécialisé agréé par le fabricant.
 
 ###### Art. 15 Contrôle périodique des systèmes de filtre à particules
 
@@ -193,13 +193,13 @@ Les moteurs équipés du système *«Onboard-Diagnose II»* ou d’un système d
 
 <sup>2</sup> Si le nombre de particules mesurées dépasse la valeur comparative fixée à l’al. 1, il y a lieu de prendre des mesures propres à rétablir le fonctionnement réglementaire du système de réduction des émissions de particules conformément à l’art. 9, al. 3. L’exploitation des moteurs concernés n’est pas admise avant la réalisation desdites mesures.
 
-<sup>3</sup> Les mesures de particules ne se font qu’à l’aide d’instruments mesureurs de nanoparticules des moteurs à combustion. Ces instruments doivent répondre aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure[^38] et de ses dispositions d’exécution édictées par le Département fédéral de justice et police.
+<sup>3</sup> Les mesures de particules ne se font qu’à l’aide d’instruments mesureurs de nanoparticules des moteurs à combustion. Ces instruments doivent répondre aux exigences de l’ordonnance du 15 février 2006 sur les instruments de mesure[^39] et de ses dispositions d’exécution édictées par le Département fédéral de justice et police.
 
 # Section 5 Autres dispositions
 
 ###### Art. 16 Émoluments de l’OFT
 
-L’OFT perçoit des émoluments pour le contrôle de la production et pour les travaux complémentaires y relatifs. Les émoluments sont fixés d’après l’ordonnance du 25 novembre 1998 sur les émoluments de l’OFT[^39].
+L’OFT perçoit des émoluments pour le contrôle de la production et pour les travaux complémentaires y relatifs. Les émoluments sont fixés d’après l’ordonnance du 25 novembre 1998 sur les émoluments de l’OFT[^40].
 
 ###### Art. 17 Dispositions pénales
 
@@ -220,7 +220,7 @@ Est puni d’une amende conformément à l’art. 48 LNI quiconque:
 
 <sup>1</sup> Le DETEC édicte les dispositions d’exécution de la présente ordonnance, notamment au sujet du déroulement et de la périodicité des contrôles subséquents des gaz d’échappement ainsi que des mesures du nombre de particules émises par les moteurs équipés de systèmes de filtres à particules. Dans des cas particuliers, il peut autoriser des dérogations à certaines dispositions, lorsque le but visé est sauvegardé.
 
-<sup>2</sup> Il édicte des directives sur l’exécution des dispositions relatives à l’équipement en systèmes de post-traitement des gaz d’échappement des nouveaux moteurs de bateaux utilisés pour le transport professionnel.[^40]
+<sup>2</sup> Il édicte des directives sur l’exécution des dispositions relatives à l’équipement en systèmes de post-traitement des gaz d’échappement des nouveaux moteurs de bateaux utilisés pour le transport professionnel.[^41]
 
 ###### Art. 19 Dispositions transitoires
 
@@ -229,22 +229,22 @@ Est puni d’une amende conformément à l’art. 48 LNI quiconque:
 Les moteurs des bateaux immatriculés peuvent continuer à être exploités si les contrôles subséquents des gaz d’échappement ne donnent lieu à aucune critique et sous réserve:
 
 - a. que les conditions qui ont permis l’octroi de la déclaration de conformité ou de la réception par type soient remplies;
-- b. qu’ils aient été admis comme effets de déménagement conformément à l’annexe 5 de l’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses[^41];
+- b. qu’ils aient été admis comme effets de déménagement conformément à l’annexe 5 de l’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses[^42];
 - c. que leur puissance soit inférieure ou égale à 3 kW, qu’ils aient été introduits ou construits en Suisse avant le 1<sup>er</sup> juin 2007 et qu’il ne s’agisse pas de moteurs deux temps à allumage commandé.
 
-<sup>2</sup> Les moteurs introduits ou construits en Suisse avant le 31 décembre 1994 peuvent continuer à être exploités. Font exception les moteurs deux temps à allumage commandé.[^42]
+<sup>2</sup> Les moteurs introduits ou construits en Suisse avant le 31 décembre 1994 peuvent continuer à être exploités. Font exception les moteurs deux temps à allumage commandé.[^43]
 
-<sup>3</sup> Les moteurs pour lesquels la déclaration de conformité a été établie sur la base de la directive 94/25/CE[^43] et qui ont été mis sur le marché ou en service dans l’UE ou en Suisse avant le 18 janvier 2017 peuvent être mis à disposition sur le marché ou mis en service au-delà de cette date en Suisse.[^44] Sont exclus de la présente disposition les moteurs deux temps à allumage commandé qui ne respectent pas les valeurs-limite de ladite directive concernant les gaz d’échappement des moteurs quatre temps à allumage commandé.
+<sup>3</sup> Les moteurs pour lesquels la déclaration de conformité a été établie sur la base de la directive 94/25/CE[^44] et qui ont été mis sur le marché ou en service dans l’UE ou en Suisse avant le 18 janvier 2017 peuvent être mis à disposition sur le marché ou mis en service au-delà de cette date en Suisse.[^45] Sont exclus de la présente disposition les moteurs deux temps à allumage commandé qui ne respectent pas les valeurs-limite de ladite directive concernant les gaz d’échappement des moteurs quatre temps à allumage commandé.
 
 <sup>4</sup> Les moteurs hors-bord à allumage commandé d’une puissance égale ou inférieure à 15 kW, construits par une petite ou moyenne entreprise et pour lesquels la déclaration de conformité a été établie sur la base de la directive 94/25/CE peuvent être mis à disposition sur le marché ou mis en exploitation en Suisse jusqu’au 18 janvier 2020. Sont exclus de la présente disposition les moteurs deux temps à allumage commandé qui ne respectent pas les valeurs-limite de ladite directive concernant les gaz d’échappement des moteurs quatre temps à allumage commandé.
 
-###### Art. 19a[^45] Dispositions transitoires relatives à la modification du 19 février 2020
+###### Art. 19a[^46] Dispositions transitoires relatives à la modification du 19 février 2020
 
 <sup>1</sup> Les moteurs et les systèmes de post-traitement des gaz d’échappement mis en exploitation conformément aux dispositions de la présente ordonnance avant l’entrée en vigueur de la modification du 1<sup>er</sup> avril 2020 peuvent continuer à être exploités s’ils répondent aux exigences en vigueur jusqu’à la modification.
 
 <sup>2</sup> L’ancien droit s’applique aux moteurs montés sur des bateaux destinés à être utilisés pour le transport professionnel et dont la quille a été posée avant l’entrée en vigueur de la modification du 1<sup>er</sup> avril 2020.
 
-<sup>3</sup> Les moteurs pour lesquels une réception par type a été établie conformément à la directive 97/68/CE[^46], telle que visée au chap. 8<sup>bis</sup> du règlement de visite des bateaux du Rhin du 18 mai 1994 (RVBR)[^47] pour les moteurs à allumage par compression, ou à l’annexe C RNC du 17 mars 1976[^48] et qui ont été mis en circulation dans l’UE avant l’entrée en vigueur de la modification du 1<sup>er</sup> avril 2020, peuvent être mis à disposition sur le marché ou mis en service en Suisse jusqu’au 31 mars 2022. Les dispositions de l’art. 9<sup>bis</sup>, al. 4, sur le post-équipement de systèmes de filtres à particules sont réservées.
+<sup>3</sup> Les moteurs pour lesquels une réception par type a été établie conformément à la directive 97/68/CE[^47], telle que visée au chap. 8<sup>bis</sup> du règlement de visite des bateaux du Rhin du 18 mai 1994 (RVBR)[^48] pour les moteurs à allumage par compression, ou à l’annexe C RNC du 17 mars 1976[^49] et qui ont été mis en circulation dans l’UE avant l’entrée en vigueur de la modification du 1<sup>er</sup> avril 2020, peuvent être mis à disposition sur le marché ou mis en service en Suisse jusqu’au 31 mars 2022. Les dispositions de l’art. 9<sup>bis</sup>, al. 4, sur le post-équipement de systèmes de filtres à particules sont réservées.
 
 <sup>4</sup> Les moteurs pour lesquels une réception par type a été établie conformément à la directive 97/68/CE, telle que visée au chap. 8<sup>bis</sup> RVBR pour les moteurs à allumage par compression ou à l’annexe C RNC et qui ont été mis en circulation en Suisse avant l’entrée en vigueur de la modification du 1<sup>er</sup> avril 2020, peuvent être mis à disposition sur le marché ou rester en service en Suisse. Les dispositions de l’art. 9, al. 4, sur le post-équipement de systèmes de filtres à particules sont réservées.
 
@@ -252,7 +252,7 @@ Les moteurs des bateaux immatriculés peuvent continuer à être exploités si l
 
 ###### Art. 20 Abrogation d’un autre acte
 
-L’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses[^49] est abrogée.
+L’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz d’échappement des moteurs de bateaux dans les eaux suisses[^50] est abrogée.
 
 ###### Art. 21 Entrée en vigueur
 
@@ -262,8 +262,8 @@ La présente ordonnance entre en vigueur le 15 février 2016.
 [^2]: Règlement (CE) no 715/2007 du Parlement européen et du Conseil du 20 juin 2007 relatif à la réception des véhicules à moteur au regard des émissions des véhicules particuliers et utilitaires légers (Euro 5 et Euro 6) et aux informations sur la réparation et l’entretien des véhicules, JO L 171 du 29.6.2007, p. 1; modifié en dernier lieu par le règlement (UE) no 45/2015, JO L 9 du 15.1.2015, p. 1.
 [^3]: Règlement (CE) no 692/2008 de la Commission du 18 juillet 2008 portant application et modification du règlement (CE) no 715/2007 du Parlement européen et du Conseil du 20 juin 2007 relatif à la réception des véhicules à moteur au regard des émissions des véhicules particuliers et utilitaires légers (Euro 5 et Euro 6) et aux informations sur la réparation et l’entretien des véhicules, JO L 199 du 28.7.2008; modifié en dernier lieu par le règlement (UE) no 136/2014, JO L 43 du 13.2.2014, p. 12.
 [^4]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
-[^5]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association Suisse de Normalisation (SNV), Sulzerallee 70, 8400 Winterthour, www.snv.ch.
-[^6]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association Suisse de Normalisation (SNV), Sulzerallee 70, 8400 Winterthour, www.snv.ch.
+[^5]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association Suisse de Normalisation (SNV), Sulzerallee 70, 8400 Winterthour, www.snv.ch .
+[^6]: La norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association Suisse de Normalisation (SNV), Sulzerallee 70, 8400 Winterthour, www.snv.ch .
 [^7]: RS 745.1
 [^8]: Introduite par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
 [^9]: Introduite par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
@@ -284,7 +284,7 @@ La présente ordonnance entre en vigueur le 15 février 2016.
 [^24]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
 [^26]: Ce programme peut être consulté gratuitement sur le site Internet de l’United Nations Economic Commission for Europe (UN/ECE) sous www.unece.org > Our work > Transport > Areas of work > Working parties and documents >> Working party on pollution and energy (GRPE) > Informal groups > Particle measurement programme (PMP) > PMP previsous sessions > 22nd session.
-[^27]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch.
+[^27]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch .
 [^28]: La liste des filtres à particules peut être téléchargée gratuitement sous www.bafu.admin.ch > Thèmes > Air > Mesures > Trafic ferroviaire, navigation et aviation > Prescriptions sur les gaz d’échappement > Liste des filtres à particules.
 [^29]: Cf. note de bas de page relative à l’art. 2, let. p.
 [^30]: Introduit par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
@@ -292,18 +292,19 @@ La présente ordonnance entre en vigueur le 15 février 2016.
 [^32]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
 [^33]: Introduit par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
 [^34]: Cf. note de bas de page relative à l’art. 2, let. p.
-[^35]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
+[^35]: Erratum du 18 déc. 2026, ne concerne que le texte italien (RO 2026 776).
 [^36]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
 [^37]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
-[^38]: RS 941.210
-[^39]: RS 742.102
-[^40]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
-[^41]: [RO 1993 3333, 1997 558, 1999 754 annexe ch. 7, 2006 4705 ch. II 71, 2007 2313, 2008 301]
-[^42]: Erratum du 26 janv. 2016 (RO 2016 381).
-[^43]: Directive 94/25/CE du Parlement européen et du Conseil du 16 juin 1994 concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives aux bateaux de plaisance, JO L 164 du 30.6.1994, p. 15; modifiée en dernier lieu par la directive 2003/44/CE, JO L 214 du 26.8.2003, p. 18.
-[^44]: Erratum du 31 déc. 2015 (RO 2015 6003).
-[^45]: Introduit par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
-[^46]: Directive 97/68/CE du Parlement européen et du Conseil du 16 décembre 1997 sur le rapprochement des législations des États membres relatives aux mesures contre les émissions de gaz et de particules polluantes provenant des moteurs à combustion interne destinés aux engins mobiles non routiers, JO L 59 du 27.2.1998, p. 1; abrogée par le Règlement (UE) 2016/1628 du Parlement européen et du Conseil du 14 septembre 2016 relatif aux exigences concernant les limites d’émission pour les gaz polluants et les particules polluantes et la réception par type pour les moteurs à combustion interne destinés aux engins mobiles non routiers, modifiant les règlements (UE) no 1024/2012 et (UE) no 167/2013 et modifiant et abrogeant la directive 97/68/CE, JO L 252 du 16.9.2016, p. 53.
-[^47]: RS 747.224.131
-[^48]: RS 747.223.1
-[^49]: [RO 1993 3333, 1997 558, 1999 754 annexe ch. 7, 2006 4705 ch. II 71, 2007 2313, 2008 301]
+[^38]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
+[^39]: RS 941.210
+[^40]: RS 742.102
+[^41]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
+[^42]: [RO 1993 3333, 1997 558, 1999 754 annexe ch. 7, 2006 4705 ch. II 71, 2007 2313, 2008 301]
+[^43]: Erratum du 26 janv. 2016 (RO 2016 381).
+[^44]: Directive 94/25/CE du Parlement européen et du Conseil du 16 juin 1994 concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives aux bateaux de plaisance, JO L 164 du 30.6.1994, p. 15; modifiée en dernier lieu par la directive 2003/44/CE, JO L 214 du 26.8.2003, p. 18.
+[^45]: Erratum du 31 déc. 2015 (RO 2015 6003).
+[^46]: Introduit par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 715).
+[^47]: Directive 97/68/CE du Parlement européen et du Conseil du 16 décembre 1997 sur le rapprochement des législations des États membres relatives aux mesures contre les émissions de gaz et de particules polluantes provenant des moteurs à combustion interne destinés aux engins mobiles non routiers, JO L 59 du 27.2.1998, p. 1; abrogée par le Règlement (UE) 2016/1628 du Parlement européen et du Conseil du 14 septembre 2016 relatif aux exigences concernant les limites d’émission pour les gaz polluants et les particules polluantes et la réception par type pour les moteurs à combustion interne destinés aux engins mobiles non routiers, modifiant les règlements (UE) no 1024/2012 et (UE) no 167/2013 et modifiant et abrogeant la directive 97/68/CE, JO L 252 du 16.9.2016, p. 53.
+[^48]: RS 747.224.131
+[^49]: RS 747.223.1
+[^50]: [RO 1993 3333, 1997 558, 1999 754 annexe ch. 7, 2006 4705 ch. II 71, 2007 2313, 2008 301]
