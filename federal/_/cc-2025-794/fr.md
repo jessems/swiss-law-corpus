@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/794"
 title: "Ordonnance du DFI du 28 novembre 2025 relative au permis pour l’emploi des pesticides en général (OPer-P)"
 short: "OPer-P"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/794/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2025-794-20260101-fr-xml.xml"
+version: "2026-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/794/20261218/fr/xml/fedlex-data-admin-ch-eli-cc-2025-794-20261218-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI <br>relative au permis pour l’emploi des pesticides<br>en g�
 
 (OPer-P)
 
-du 28 novembre 2025 (État le 1<sup>er</sup> janvier 2026)
+du 28 novembre 2025 (État le 18 décembre 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -70,7 +70,7 @@ Le titulaire du permis s’assure que la personne agissant sur ses instructions 
 
 <sup>3</sup> Il documente l’instruction et tient cette documentation à la disposition de la personne agissant sur ses instructions.
 
-<sup>4</sup> Les personnes qui ne disposent pas de permis ne peuvent employer de pesticides, à l’exception des fumigants, que si elles ont préalablement été instruites par le titulaire d’un permis conformément aux al. 1 et 2.
+<sup>4</sup> Les personnes qui ne disposent pas de permis ne peuvent employer de pesticides, à l’exception des fumigants, que si elles ont préalablement été instruites par le titulaire d’un permis conformément aux al. 1 et 2.[^3]
 
 # Section 3 Examen et formation continue
 
@@ -218,7 +218,7 @@ Les organes chargés des formations continues ont les tâches suivantes:
 
 <sup>1</sup> Les émoluments perçus pour les examens sont régis par l’annexe 2, ch. 5, les émoluments pour les formations continues par l’annexe 3, ch. 9.
 
-<sup>2</sup> Les émoluments perçus pour l’exécution des autres dispositions de la présente ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs aux produits chimiques[^3].
+<sup>2</sup> Les émoluments perçus pour l’exécution des autres dispositions de la présente ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs aux produits chimiques[^4].
 
 <sup>3</sup> Le permis n’est délivré ou renouvelé qu’après paiement de l’émolument dû.
 
@@ -226,7 +226,7 @@ Les organes chargés des formations continues ont les tâches suivantes:
 
 ###### Art. 18 Abrogation d’un autre acte
 
-L’ordonnance du DFI du 28 juin 2005 relative au permis pour l’emploi des pesticides en général[^4] est abrogée.
+L’ordonnance du DFI du 28 juin 2005 relative au permis pour l’emploi des pesticides en général[^5] est abrogée.
 
 ###### Art. 19 Dispositions transitoires
 
@@ -296,7 +296,7 @@ Quiconque souhaite obtenir un permis au sens de la présente ordonnance doit pos
 | 4.2 Produits et procédés | Décrire les produits et les procédés destinés à lutter contre les principaux parasites. |
 | 4.3 Choix des produits et des procédés, dosage | Énumérer les critères permettant de choisir les produits, les procédés et les appareils et savoir calculer les dosages en fonction de la taille des objets. |
 | 4.4 Documentation du traitement et des contrôles | Énumérer les données et les paramètres de contrôle nécessaires à la documentation. |
-| 4.5 Entreposage | Expliquer et savoir mettre en pratique comment entreposer les pesticides d’une manière sûre et correcte. Connaître les exigences légales en cas de vol ou de perte de produits dangereux (art. 57, 62 et 67 de l’ordonnance du 5 juin 2015 sur les produits chimiques[^5]). |
+| 4.5 Entreposage | Expliquer et savoir mettre en pratique comment entreposer les pesticides d’une manière sûre et correcte. Connaître les exigences légales en cas de vol ou de perte de produits dangereux (art. 57, 62 et 67 de l’ordonnance du 5 juin 2015 sur les produits chimiques[^6]). |
 | 4.6 Élimination | Expliquer comment éliminer les restes de produits, de solutions et de liquides de rinçage des appareils; préciser les prescriptions à prendre en compte. |
 
 ## 5 Maniement correct des appareils
@@ -436,8 +436,27 @@ L’organe chargé des formations continues peut percevoir des émoluments couvr
 
 Annexe 4
 
+(art. 9, al. 1 et 5)
+
+# Expérience professionnelle équivalente
+
+## 1 Équivalence
+
+Est réputé expérience professionnelle équivalente l’exercice d’une activité dans une entreprise dans le domaine de la lutte antiparasitaire en Suisse ou dans un pays membre de l’UE ou de l’AELE:
+
+- a. pendant six années consécutives à titre indépendant ou en qualité de dirigeant d’entreprise;
+- b. pendant trois années consécutives à titre indépendant ou en qualité de dirigeant d’entreprise, lorsque le bénéficiaire est titulaire, pour l’activité en question, d’un certificat d’aptitude et de capacité qui l’habilite à exercer des activités impliquant l’emploi professionnel de produits toxiques;
+- c. pendant quatre années consécutives à titre indépendant ou en qualité de dirigeant d’entreprise, lorsque le bénéficiaire prouve qu’il a reçu, pour l’activité en question, une formation préalable sanctionnée par un certificat officiellement reconnu ou jugée pleinement valable par un organisme professionnel compétent;
+- d. pendant quatre années consécutives à titre dépendant, lorsque le bénéficiaire est titulaire, pour l’activité en question, d’un certificat d’aptitude et de capacité qui l’habilite à exercer des activités impliquant l’emploi professionnel de produits toxiques, ou
+- e. pendant cinq années consécutives à titre dépendant, lorsque le bénéficiaire prouve qu’il a reçu, pour l’activité en question, une formation préalable sanctionnée par un certificat officiellement reconnu ou jugée pleinement valable par un organisme professionnel compétent.
+
+## 2 Délai
+
+L’activité visée au ch. 1 ne doit pas avoir pris fin depuis plus de deux ans à la date du dépôt de la demande.
+
 [^1]: RS 814.81
 [^2]: RS 813.12
-[^3]: RS 813.153.1
-[^4]: [RO 2005 3433; 2007 4477 ch. V 12; 2009 449; 2015 2001]
-[^5]: RS 813.11
+[^3]: Erratum du 18 déc. 2026, ne concerne que le texte italien (RO 2026 778).
+[^4]: RS 813.153.1
+[^5]: [RO 2005 3433; 2007 4477 ch. V 12; 2009 449; 2015 2001]
+[^6]: RS 813.11
