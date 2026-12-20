@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 sur les exigences relatives à l'autorisation de mise sur le marché des médicaments (Ordonnance sur les exigences relatives aux médicaments, OEMéd)"
 short: "OEMéd"
 lang: "fr"
-version: "2026-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2001-517-20260701-fr-xml.xml"
+version: "2026-12-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20261221/fr/xml/fedlex-data-admin-ch-eli-cc-2001-517-20261221-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>de l’Institut suisse des produits thérapeutiques <br>sur les e
 
 (Ordonnance sur les exigences relatives aux médicaments, OEMéd)
 
-du 9 novembre 2001 (État le 1<sup>er</sup> juillet 2026)
+du 9 novembre 2001 (État le 21 décembre 2026)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 
@@ -321,7 +321,7 @@ Swissmedic libère les lots dans la mesure où ils satisfont aux spécifications
 
 <sup>2</sup> Il doit également annoncer à Swissmedic les retraits de lots libérés par une autorité étrangère.
 
-<sup>3</sup> ...[^25]
+<sup>3</sup> …[^25]
 
 # Section 5a[^26] Modifications de l’autorisation de mise sur le marché des médicaments au sens des art. 21 à 24, 25a et 25b OMéd[^27]
 
@@ -367,6 +367,12 @@ Les modifications entrant dans les différentes catégories au sens des art. 21 
 
 <sup>3</sup> Pour les médicaments très proches au sens de l’art. 12 LPTh, les adaptations peuvent être apportées aux textes même si les textes correspondants concernant le médicament de référence n’ont pas encore été adaptés.
 
+###### Art. 23d[^37] Dispositions transitoires concernant la modification du 20 novembre 2026
+
+<sup>1</sup> Les exigences relatives à l’indication du dosage et de la forme pharmaceutique en braille doivent être remplies au plus tard sept ans après l’entrée en vigueur de la modification du 20 novembre 2026.
+
+<sup>2</sup> Pour les médicaments pour lesquels une demande d’autorisation a été déposée avant le 21 décembre 2026 ou qui sont déjà autorisés, l’exigence relative à l’adresse URL renvoyant au matériel d’information exigé par l’autorité compétente doit être remplie dans les versions numériques des informations professionnelles et destinées aux patients au plus tard un an après l’entrée en vigueur de la modification du 20 novembre 2026 et dans les versions papier des informations professionnelles et destinées aux patients au plus tard trois ans après l’entrée en vigueur de cette modification. Les exigences relatives au code-barres en deux dimensions et à l’indication de la dénomination du médicament en braille ainsi que, pour les médicaments visés à l’art. 45, al. 1, let. a et c, OMéd[^38], les exigences relatives à la mention que ces médicaments peuvent être remis en pharmacie sans ordonnance médicale doivent être remplies au plus tard cinq ans après l’entrée en vigueur de la modification du 20 novembre 2026.
+
 ###### Art. 24 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2002
@@ -379,7 +385,7 @@ Annexe 1
 
 ## 1 Exigences générales
 
-<sup>1</sup> Doivent figurer sur le récipient destiné à être remis, notamment la boîte, le flacon ou le tube pour pommade ou comprimés, dans une police de caractères d’au moins 7 points, les données suivantes:
+<sup>1</sup> Les données suivantes doivent figurer sur le récipient destiné à être remis, notamment la boîte, le flacon ou le tube pour pommade ou comprimés, dans une police de caractères d’au moins 7 points:
 
 - a. la dénomination, le cas échéant avec indication du dosage; la forme pharmaceutique et l’indication de la quantité contenue dans chaque conditionnement;
 - b. la composition du médicament selon l’annexe 3; la concentration de principes actifs doit être indiquée dans des unités de mesure internationales, par exemple en milligramme par millilitre; il convient de renoncer à indiquer la concentration en pourcentage, sauf lorsque cela est nécessaire, par exemple pour les médicaments complémentaires; Swissmedic peut demander qu’un principe actif soit déclaré sous une certaine dénomination;
@@ -389,17 +395,23 @@ Annexe 1
 - f. la date de péremption en clair;
 - g. les indications de conservation (instructions de stockage) et, en cas de besoin, le délai d’utilisation après la première ouverture du récipient;
 - h. le numéro d’autorisation avec le code d’emballage;
-- i. la mise en garde à propos des enfants et la mention invitant à observer les instructions de la notice jointe à l’emballage.
+- i. la mise en garde à propos des enfants et la mention invitant à observer les instructions de la notice jointe à l’emballage;
+- j. un code-barres en deux dimensions permettant d’accéder à l’information destinée aux patients et au matériel d’information exigé par l’autorité compétente, pour autant que cette information et ce matériel existent.
 
-<sup>2</sup> Sur autorisation de Swissmedic, on peut exceptionnellement renoncer au corps de caractère minimal prévu à l’al. 1 ou aux indications selon l’al. 1, let. b, c, e et g à i, lorsque toutes les indications précitées ne peuvent pas être mentionnées pour des motifs d’ordre technique, notamment si le récipient est trop petit.
+<sup>2</sup> Lorsque, pour des motifs d’ordre technique, notamment une taille insuffisante, les indications visées à l’al. 1, let. b, c, e et g à j, ne peuvent pas toutes figurer sur le récipient, Swissmedic peut exceptionnellement autoriser l’emploi d’un corps de caractère inférieur à celui prévu à l’al. 1 ou l’omission de certaines de ces indications.
 
-<sup>3</sup> Si le médicament est mis sur le marché avec un emballage extérieur (p. ex. cartonnage), celui-ci doit être muni des données exigées à l’al. 1, quel que soit le récipient; dans ce cas, il est possible de renoncer à faire figurer les données exigées à l’al. 1, let. h, sur le récipient.
+<sup>3</sup> Si le médicament est mis sur le marché avec un emballage extérieur (p. ex. cartonnage), celui-ci doit être muni des indications suivantes:
+
+- a. toutes les indications visées à l’al. 1, quel que soit le récipient; dans ce cas, les données visées à l’al. 1, let. h et j, ne sont pas obligatoires sur le récipient;
+- b. la dénomination du médicament et, si son identification unique le requiert, son dosage et sa forme pharmaceutique, en braille.
 
 <sup>4</sup> Sur l’emballage extérieur de médicaments contenant jusqu’à trois principes actifs, le nom des principes actifs selon les dénominations internationales usuelles (INN) doit figurer directement sous le nom commercial; dans le cas des médicaments génériques, il doit être mentionné avant le nom commercial ou la raison sociale de l’entreprise. Swissmedic peut autoriser des exceptions pour les médicaments génériques si les circonstances le justifient. Sont réservées en outre les exceptions autorisées par Swissmedic pour les médicaments complémentaires et les phytomédicaments, et pour les médicaments qui contiennent une combinaison de principes actifs de la médecine complémentaire ou phytothérapeutiques et d’autres principes actifs.
 
 <sup>5</sup> Les caractères utilisés pour l’indication des principes actifs doivent avoir au moins la moitié de la grandeur de ceux utilisés pour le nom commercial ou la raison sociale de l’entreprise.
 
 <sup>6</sup> Sur l’emballage extérieur, les caractères utilisés pour l’indication du dosage doivent être au moins deux fois plus grands que ceux utilisés pour l’indication de la quantité contenue dans chaque conditionnement; leur grandeur doit au moins correspondre à la grandeur des caractères utilisés pour l’indication des principes actifs. L’indication du dosage et celle de la quantité contenue dans chaque conditionnement doivent être éloignées l’une de l’autre.
+
+<sup>6bis</sup>Une même face de l’emballage extérieur d’un médicament ne doit pas comporter plus d’un code-barres.
 
 <sup>7</sup> Sur la plaquette alvéolaire (*blister*) doivent figurer au moins la dénomination, la date de péremption, le numéro du lot et, lorsque plusieurs dosages sont autorisés, le dosage.
 
@@ -447,7 +459,7 @@ Annexe 1
 
 ## 3 Étiquetage de la catégorie de remise
 
-<sup>1</sup> La catégorie de remise attribuée par Swissmedic doit dûment figurer sur l’emballage ou, à défaut, sur le récipient.
+<sup>1</sup> La catégorie de remise attribuée par Swissmedic doit figurer sur l’emballage extérieur ou, à défaut, sur le récipient. Pour les médicaments visés à l’art. 45, al. 1, let. a et c, OMéd[^39], la mention «Peut être remis sans ordonnance médicale en pharmacie.» doit être indiquée.
 
 <sup>2</sup> La catégorie de remise doit figurer sur chaque emballage individuel.
 
@@ -459,13 +471,13 @@ Annexe 1a
 
 ## 1 Exigences générales
 
-<sup>1</sup> Doivent figurer sur le récipient destiné à être remis, notamment la boîte, le flacon, l’ampoule ou le tube pour pommade, et sur le matériel d’emballage, comme par exemple le cartonnage, dans une police de caractères d’au moins 7 points, les données suivantes:
+<sup>1</sup> Les données suivantes doivent figurer sur le récipient destiné à être remis, notamment la boîte, le flacon, l’ampoule ou le tube pour pommade, et sur le matériel d’emballage, par exemple le cartonnage, dans une police de caractères d’au moins 7 points:
 
 - a.
   la dénomination, pour laquelle on respectera les critères suivants:
   - 1. pour les unitaires, on utilise exclusivement le nom usuel du principe actif dans le secteur concerné (nomenclature selon les publications homéopathiques, anthroposophiques ou gemmothérapeutiques spécialisées reconnues avec, en cas de divergence, mention entre parenthèses de la désignation selon le HAB, la Ph. F. ou la Pharmacopée) et la dilution correspondante,
   - 2. pour les complexes, on utilise exclusivement le nom usuel dans le secteur concerné d’au moins un composant principal, suivi d’un complément tel que «comp.» ou «complexe»; il est interdit d’utiliser une désignation identique à celle d’un autre complexe de même thérapeutique (homéopathie, médecine anthroposophique ou gemmothérapie) et du même titulaire d’autorisation, mais de composition différente,
-  - 3. pour les sels de Schüssler (sels biochimiques), on utilise exclusivement le nom latin de la matière première, y compris le numéro du sel concerné selon l’annexe 7 OAMédcophy[^37] (liste SC) et la dilution correspondante;
+  - 3. pour les sels de Schüssler (sels biochimiques), on utilise exclusivement le nom latin de la matière première, y compris le numéro du sel concerné selon l’annexe 7 OAMédcophy[^40] (liste SC) et la dilution correspondante;
 - b. la mention «médicament homéopathique» ou «médicament homéopathique-spagyrique/spagyrique», «médicament anthroposophique» ou «médicament basé sur les connaissances anthroposophiques», «médicament biochimique selon le D<sup>r</sup> Schüssler», «sel biochimique», «sel biochimique selon le D<sup>r</sup> Schüssler» ou «sel minéral biochimique du D<sup>r</sup> Schüssler» ou «médicament de gemmothérapie»;
 - c. la forme pharmaceutique et la quantité contenue dans l’emballage unitaire;
 - d. l’espèce animale cible ou la mention «ad us. vet.» pour les médicaments vétérinaires, ainsi que, le cas échéant, le délai d’attente;
@@ -480,7 +492,8 @@ Annexe 1a
 - i. les informations médicales indispensables à une utilisation correcte (p. ex. «destiné à l’usage externe», «à ingérer», «pour injection s.c.»);
 - j. les restrictions d’emploi et les mises en garde indiquées pour la substance concernée à l’annexe 6 OAMédcophy (liste SHA) et à l’annexe 8 OAMédcophy (liste «Gemmothérapie») ainsi que les éventuelles autres restrictions d’emploi et mises en garde connues; aucune donnée sur le champ d’application ou les posologies recommandées ne peut être fournie;
 - k. la date de péremption en clair, les instructions de stockage et, si nécessaire, le délai d’utilisation après la première ouverture du récipient;
-- l. le numéro d’autorisation.
+- l. le numéro d’autorisation;
+- m. un code-barres en deux dimensions permettant d’accéder à l’information destinée aux patients, pour autant que celle-ci existe.
 
 <sup>2</sup> La rubrique «Composition» (al. 1, let. e) doit contenir les quantités de chaque dilution finale présente dans le produit fini.
 
@@ -492,6 +505,10 @@ Annexe 1a
 
 <sup>4</sup> Si, pour les unitaires, les données au sens de l’al. 3 sont déjà contenues dans le nom de la préparation, il n’est pas nécessaire de les rappeler dans la rubrique «Composition».
 
+<sup>5</sup> Si le récipient est mis sur le marché avec un emballage extérieur (p. ex. cartonnage), celui-ci doit être muni des indications suivantes en braille: la dénomination du médicament et, si son identification unique le requiert, son dosage et sa forme pharmaceutique.
+
+<sup>6</sup> Une même face de l’emballage extérieur ne doit pas comporter plus d’un code-barres.
+
 ## 2 Exigences particulières
 
 <sup>1</sup> Le titulaire de l’autorisation doit être désigné par la mention «titulaire de l’autorisation:». Si, par manque de place, il est impossible d’apposer cette mention, il y a lieu d’utiliser l’abréviation «tit. de l’AMM:».
@@ -500,9 +517,9 @@ Annexe 1a
 
 <sup>3</sup> Si le titulaire de l’autorisation et le fabricant sont identiques, et si le titulaire de l’autorisation souhaite mentionner le nom du fabricant, ce dernier doit alors être désigné comme tel («titulaire de l’autorisation et fabricant:»).
 
-<sup>4</sup> Lorsque les informations mentionnées au ch. 1 ne peuvent pas figurer in extenso sur le récipient destiné à être remis au patient pour des motifs d’ordre technique, il est possible de renoncer aux indications énoncées aux let. c à e, h à j et l; dans ce cas, il convient toutefois d’indiquer toutes les informations selon les let. a à l sur un emballage extérieur (p. ex. un cartonnage).
+<sup>4</sup> Lorsque les informations mentionnées au ch. 1, al. 1, ne peuvent pas figurer dans leur intégralité sur le récipient destiné à être remis au patient pour des motifs d’ordre technique, les indications visées au ch. 1, al. 1, let. c à e, h à j et l à m, ne sont pas obligatoires. Toutes les informations visées au ch. 1, al. 1, doivent dans ce cas figurer sur un emballage extérieur.
 
-<sup>5</sup> Si toutes les informations mentionnées au ch. 1, let. a à l peuvent figurer sur les récipients destinés à être remis, il est possible de renoncer à un emballage extérieur.
+<sup>5</sup> Si les informations mentionnées au ch. 1, al. 1, peuvent figurer sur le récipient destiné à être remis, l’emballage extérieur n’est pas obligatoire.
 
 <sup>6</sup> Les étiquettes facilement détachables ou les étiquettes perforées dont la partie détachable comporte des informations exigées au ch. 1 sont interdites.
 
@@ -525,7 +542,7 @@ Annexe 1b
 ## 1 Exigences générales
 
 - 1.1
-  Doivent figurer sur le récipient destiné à être remis, notamment la boîte, le flacon ou le sachet, et sur le matériel d’emballage, comme par exemple le cartonnage, dans une police de caractères d’au moins 7 points, les données suivantes:
+  Les données suivantes doivent figurer sur le récipient destiné à être remis, notamment la boîte, le flacon ou le sachet, et sur le matériel d’emballage, par exemple le cartonnage, dans une police de caractères d’au moins 7 points:
   - a. la dénomination;
   - b. le texte obligatoire: «Médicament issu de la médecine traditionnelle chinoise (ou ‹tibétaine› ou ‹ayurvédique›)»;
   - c. l’espèce animale cible ou la mention «ad us. vet.» pour les médicaments vétérinaires, ainsi que, le cas échéant, le délai d’attente;
@@ -534,10 +551,11 @@ Annexe 1b
   - f. le titulaire de l’autorisation avec la raison sociale et le siège selon l’inscription au registre du commerce;
   - g. le signe distinctif de chaque lot de fabrication (numéro du lot);
   - h. les informations médicales indispensables à l’utilisation correcte (p. ex. «destiné à l’usage externe»);
-  - i. les restrictions d’emploi, les posologies maximales et les mises en garde indiquées pour la substance concernée à l’annexe 9 OAMédcophy[^38] (liste SAT) ainsi que les éventuelles autres restrictions d’emploi, posologies maximales et mises en garde connues;
+  - i. les restrictions d’emploi, les posologies maximales et les mises en garde indiquées pour la substance concernée à l’annexe 9 OAMédcophy[^41] (liste SAT) ainsi que les éventuelles autres restrictions d’emploi, posologies maximales et mises en garde connues;
   - j. le texte obligatoire «destiné à la thérapie individuelle, application et posologie selon instructions du spécialiste conseil»;
   - k. la date de péremption en clair, les instructions de stockage et, si nécessaire, le délai d’utilisation après la première ouverture du récipient;
-  - l. le numéro d’autorisation.
+  - l. le numéro d’autorisation;
+  - m. un code-barres en deux dimensions permettant d’accéder l’information destinée aux patients, pour autant que celle-ci existe.
 - 1.2 Pour les monopréparations, le nom du médicament correspond à sa désignation pharmaceutique (ch. 1.1, let. a) et au nom usuel du principe actif dans le secteur concerné (p. ex. nom en *pinyin* pour les produits de médecine chinoise).
 - 1.3 Pour les associations fixes de médicaments, on utilise le nom usuel employé dans les publications spécialisées; pour les préparations autorisées sur déclaration, on emploie exclusivement le nom usuel indiqué dans les ouvrages standard figurant dans la liste publiée par Swissmedic (p. ex. «Chai Ling Tang», ch. 1.1, let. a); la dénomination ne fera l’objet d’aucun ajout ni d’aucune modification.
 - 1.4
@@ -545,14 +563,16 @@ Annexe 1b
   - a. tous les principes actifs doivent faire l’objet d’une déclaration quantitative en utilisant la désignation pharmaceutique; le cas échéant, cette déclaration est complétée par le nom en *pinyin*;
   - b. les excipients sont déclarés conformément à l’annexe 3 ou 6;
   - c. l’indication du rapport drogue-extrait natif (DER) est également recommandée.
+- 1.5 Si le récipient est mis sur le marché avec un emballage extérieur (p. ex. cartonnage), celui-ci doit être muni des indications suivantes en braille: la dénomination du médicament et, si son identification unique le requiert, son dosage et sa forme pharmaceutique.
+- 1.6 Une même face de l’emballage extérieur ne doit pas comporter plus d’un code-barres.
 
 ## 2 Exigences particulières
 
 - 2.1 Le titulaire de l’autorisation doit être désigné par la mention «titulaire de l’autorisation:». Si, par manque de place, il est impossible d’apposer cette mention, il y a lieu d’utiliser l’abréviation «tit. de l’AMM:».
 - 2.2 La mention du fabricant n’est pas obligatoire. Toutefois, si le titulaire de l’autorisation souhaite que le nom du fabricant soit mentionné, il convient de le désigner clairement comme tel («fabricant:», «fabriqué par:» ou «fabrication:»). Si une entreprise exécute toutes les étapes de la fabrication (y compris les contrôles de qualité), elle peut être mentionnée comme fabricant. Si les différentes étapes de la fabrication sont réalisées par plusieurs entreprises, seule l’entreprise qui établit le certificat de lot peut être mentionnée comme fabricant.
 - 2.3 Si le titulaire de l’autorisation et le fabricant sont identiques, et si le titulaire de l’autorisation souhaite mentionner le nom du fabricant, ce dernier doit être désigné comme tel («titulaire de l’autorisation et fabricant:»).
-- 2.4 Lorsque les informations mentionnées au ch. 1 ne peuvent pas figurer *in extenso* sur le récipient destiné à être remis au patient par manque de place, il est possible de renoncer exceptionnellement aux indications énoncées aux let. b, d, e, h et l. Dans ce cas, il convient d’indiquer les informations complètes sur un emballage extérieur.
-- 2.5 Si toutes les informations mentionnées au ch. 1 peuvent figurer sur le récipient destiné à être remis dans une taille de police de caractères aisément lisible, il est possible de renoncer à un emballage extérieur.
+- 2.4 Lorsque les informations mentionnées au ch. 1.1 ne peuvent pas figurer dans leur intégralité sur le récipient destiné à être remis pour des motifs d’ordre technique, les indications visées au ch. 1.1, let. b, d, e, h et l à m ne sont exceptionnellement pas obligatoires. Toutes les informations visées au ch. 1.1 doivent dans ce cas figurer sur un emballage extérieur.
+- 2.5 Si les informations mentionnées au ch. 1.1 peuvent figurer sur le récipient destiné à être remis dans une taille de police de caractères aisément lisible, l’emballage extérieur n’est pas obligatoire.
 - 2.6 Si, par manque de place, les informations mentionnées au ch. 1.1, let. h à j, ne peuvent figurer ni sur le récipient destiné à être remis, ni sur l’emballage extérieur, elles doivent être intégrées dans l’information destinée aux patients selon l’annexe 5.4. Dans ce cas, l’information destinée aux patients doit systématiquement être jointe au médicament.
 - 2.7 Aucune donnée sur le champ d’application ou les posologies recommandées ne peut être fournie.
 - 2.8 Les étiquettes facilement détachables ou les étiquettes perforées dont la partie détachable comporte des informations exigées au ch. 1 sont interdites.
@@ -596,7 +616,7 @@ Annexe 3a
 
 (art. 14*b*)
 
-# Liste des excipients pharmaceutiques revêtant un intérêt particulier[^39]
+# Liste des excipients pharmaceutiques revêtant un intérêt particulier[^42]
 
 Annexe 4
 
@@ -620,7 +640,7 @@ Annexe 4
 
 <sup>7</sup> Les données requises pour l’étiquetage des médicaments faisant l’objet d’une surveillance supplémentaire selon l’art. 14*a* doivent apparaître avant la rubrique 1 mentionnée au ch. 3. La taille du triangle équilatéral noir renversé doit être proportionnelle à la taille des caractères de la mention obligatoire et de la phrase explicative standard qu’il précède, en respectant une longueur minimale de 5 mm pour chaque côté du triangle.
 
-<sup>8</sup> L’avertissement obligatoire prévu par Swissmedic en vertu de l’art. 17*b*, al. 5, de l’ordonnance de l’Institut suisse des produits thérapeutiques du 22 juin 2006 sur l’autorisation simplifiée de médicaments et l’autorisation de médicaments fondée sur une déclaration (OASMéd<sup>)</sup>[^40] doit être inséré avant la rubrique 1 mentionnée au ch. 3.
+<sup>8</sup> L’avertissement obligatoire prévu par Swissmedic en vertu de l’art. 17*b*, al. 5, de l’ordonnance de l’Institut suisse des produits thérapeutiques du 22 juin 2006 sur l’autorisation simplifiée de médicaments et l’autorisation de médicaments fondée sur une déclaration (OASMéd<sup>)</sup>[^43] doit être inséré avant la rubrique 1 mentionnée au ch. 3.
 
 ## 2 Publication
 
@@ -636,7 +656,7 @@ Les textes doivent être publiés sous la forme prévue par Swissmedic.
 | 4. | Indications/possibilités d’emploi |
 | 5. | Posologie/mode d’emploi |
 | 6. | Contre-indications |
-| 7. | [tab]Mises en garde et précautions |
+| 7. | Mises en garde et précautions Le cas échéant, «Matériel d*’*information exigé par l*’*autorité compétente Le matériel d’information exigé par l’autorité compétente peut être consulté à l’adresse suivante: *[indiquer l’adresse URL]*.*(compléter par ce qui suit si le code-barres en deux dimensions figurant sur l’emballage extérieur renvoie également à ce matériel d’information)* Le code-barres en deux dimensions figurant sur l’emballage extérieur permet également de le consulter.» |
 | 8. | Interactions |
 | 9. | Grossesse, allaitement |
 | 10. | Effet sur l’aptitude à la conduite et l’utilisation de machines |
@@ -675,7 +695,7 @@ Annexe 5.1
 
 <sup>8</sup>Les données requises pour l’étiquetage des médicaments faisant l’objet d’une surveillance supplémentaire selon l’art. 14*a* doivent apparaître avant le ch. 3, rubrique 1. La taille du triangle équilatéral noir renversé doit être proportionnelle à la taille des caractères de la mention obligatoire et de la phrase explicative standard qu’il précède, en respectant une longueur minimale de 5 mm pour chaque côté du triangle.
 
-<sup>9</sup>L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3, et 17*d*, al. 3, OASMéd[^41] doit être inséré avant le ch. 3, rubrique 1.
+<sup>9</sup>L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3, et 17*d*, al. 3, OASMéd[^44] doit être inséré avant le ch. 3, rubrique 1.
 
 <sup>10</sup>Pour les médicaments au sens de l’art. 14, al. 1, let. a<sup>ter</sup> et a<sup>quater</sup>, LPTh, on renonce à la mention selon le ch. 3 rubrique 16.
 
@@ -687,7 +707,7 @@ Les textes doivent être publiés sous la forme prévue par Swissmedic.
 
 | Ordre<br>d’énumération | Titre/texte obligatoire |
 |---|---|
-| 1. | «Information destinée aux patients» Médicaments soumis à ordonnance: «Lisez attentivement cette notice d’emballage avant de prendre ou d’utiliser ce médicament. Ce médicament vous a été remis personnellement sur ordonnance<br>médicale. Ne le remettez donc pas à d’autres personnes, même si elles semblent présenter les mêmes symptômes que vous. En effet,<br>ce médicament pourrait nuire à leur santé. Conservez cette notice d’emballage pour pouvoir la relire plus tard si nécessaire.» Médicaments non soumis à ordonnance: «Lisez attentivement cette notice d’emballage. Vous y trouverez tous<br>les renseignements importants concernant ce médicament. Ce médicament vous a été prescrit par votre médecin ou vous a été remis sans ordonnance par votre pharmacien ou votre droguiste. Pour en tirer le meilleur bénéfice, veuillez l’utiliser conformément à la notice d’emballage ou, le cas échéant, aux indications de votre médecin ou<br>de votre pharmacien (ou de votre droguiste*). Conservez cette notice d’emballage pour pouvoir la relire plus tard si nécessaire.» * uniquement pour les préparations de la catégorie de remise D |
+| 1. | «Information destinée aux patients» Médicaments soumis à ordonnance: «Lisez attentivement la présente notice avant de prendre ou d’utiliser ce médicament. Ce médicament vous a été remis personnellement sur ordonnance médicale. Ne le remettez pas à d’autres personnes, même si elles semblent présenter les mêmes symptômes que vous. Ce médicament pourrait en effet nuire à leur santé. Conservez la présente notice pour la relire plus tard si nécessaire.» Médicaments non soumis à ordonnance: «Lisez attentivement la présente notice. Vous y trouverez tous les renseignements importants concernant ce médicament. Ce médicament vous a été prescrit par votre médecin ou vous a été remis sans ordonnance par votre pharmacien ou votre droguiste. Pour en tirer le meilleur bénéfice, veuillez l’utiliser conformément à la présente notice ou aux indications données par votre médecin ou votre pharmacien (ou votre droguiste*). Conservez la présente notice pour la relire plus tard si nécessaire.» Pour tous les médicaments, le cas échéant: «Vous trouverez le matériel d’information exigé par l’autorité compétente à l’adresse suivante: *[Indiquer l’adresse* *URL]*.» Pour tous les médicaments: «Le code-barres en deux dimensions figurant sur l’emballage extérieur vous permet d’accéder à la notice d’emballage au format numérique *(si l’autorité compétente a exigé du matériel d’information, compléter par ce qui suit)*et au matériel d’information exigé par l’autorité compétente.» * uniquement pour les préparations de la catégorie de remise D |
 | 2. | *… (Nom de la préparation)* |
 | 3. | «Qu’est-ce que le … et quand doit-il être utilisé?» Médicaments soumis à ordonnance: «Selon prescription du médecin.» |
 | 4. | «De quoi faut-il tenir compte en dehors du traitement?» |
@@ -727,7 +747,7 @@ Annexe 5.2
 
 <sup>6</sup> Les données explicatives des rubriques mentionnées au ch. 3 ne sont autorisées qu’à condition d’être en relation directe avec l’utilisation du médicament, d’être essentielles pour la santé du patient et de ne pas être en contradiction avec les autres informations.
 
-<sup>7</sup> L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3, et 17*d*, al. 3, OASMéd[^42] doit être inséré avant ch. 3, rubrique 1.
+<sup>7</sup> L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3, et 17*d*, al. 3, OASMéd[^45] doit être inséré avant ch. 3, rubrique 1.
 
 ## 2 Publication
 
@@ -737,8 +757,7 @@ Les textes doivent être publiés sous la forme prévue par Swissmedic.
 
 | Ordre<br>d’énumération | Titre/texte obligatoire |
 |---|---|
-| 1. | «Information destinée aux patients» Médicaments soumis à ordonnance: «Lisez attentivement cette notice d’emballage avant de prendre ou d’utiliser ce médicament. Ce médicament vous a été remis personnellement sur ordonnance<br>médicale. Ne le remettez donc pas à d’autres personnes, même si elles semblent présenter les mêmes symptômes que vous. En effet,<br>ce médicament pourrait nuire à leur santé. Conservez cette notice d’emballage pour pouvoir la relire plus tard si nécessaire.» |
-|  | Médicaments non soumis à ordonnance: «Lisez attentivement cette notice d’emballage. Vous y trouverez tous les renseignements importants concernant le médicament. Ce médicament vous a été prescrit par votre médecin ou vous a été remis sans ordonnance par votre pharmacien (ou votre droguiste*). Pour en tirer le meilleur bénéfice, veuillez l’utiliser conformément à la notice d’emballage ou, le cas échéant, aux indications de votre médecin ou<br>de votre pharmacien (ou de votre droguiste*). Conservez cette notice d’emballage pour pouvoir la relire plus tard si nécessaire.» * seulement pour les préparations de la catégorie de remise D |
+| 1. | «Information destinée aux patients» Médicaments soumis à ordonnance: «Lisez attentivement la présente notice avant de prendre ou d’utiliser ce médicament. Ce médicament vous a été remis personnellement sur ordonnance médicale. Ne le remettez pas à d’autres personnes, même si elles semblent présenter les mêmes symptômes que vous. Ce médicament pourrait en effet nuire à leur santé. Conservez la présente notice pour la relire plus tard si nécessaire.» Médicaments non soumis à ordonnance: «Lisez attentivement la présente notice. Vous y trouverez tous les renseignements importants concernant ce médicament. Ce médicament vous a été prescrit par votre médecin ou vous a été remis sans ordonnance par votre pharmacien (ou votre droguiste*). Pour en tirer le meilleur bénéfice, veuillez l’utiliser conformément à la présente notice ou aux indications données par votre médecin ou votre pharmacien (ou votre droguiste*). Conservez la présente notice pour la relire plus tard si nécessaire.» Pour tous les médicaments: «Le code-barres en deux dimensions figurant sur l’emballage extérieur vous permet d’accéder à la notice d’emballage au format numérique.» * uniquement pour les préparations de la catégorie de remise D |
 | 2a. | … (Nom de la préparation), forme galénique |
 | 2b. | «Médicament homéopathique (médicament homéopathique-spagyrique, médicament spagyrique)»*ou*«Médicament anthroposophique»*ou*«Médicament basé sur les connaissances anthroposophiques»*ou*«Médicament biochimique selon le D<sup>r</sup> Schüssler» La mention de la rubrique 2b est facultative si elle figure déjà à la rubrique 2a. |
 | 3. | «Quand … est-il utilisé?» Médicaments soumis à ordonnance: «Selon la conception homéopathique, … peut être utilisé sur prescription de votre médecin en cas de/pour …» «Selon les principes de la spagyrie, … peut être utilisé sur prescription de votre médecin en cas de/pour …» «Selon la conception anthroposophique de l’homme et de la nature, … peut être utilisé sur prescription de votre médecin en cas de/pour …» «Conformément aux principes thérapeutiques biochimiques selon le D<sup>r</sup> Schüssler, … peut être utilisé sur prescription de votre médecin en cas de/pour …» Médicaments non soumis à ordonnance: «Selon la conception homéopathique, … peut être utilisé en cas de/pour …» «Selon les principes de la spagyrie, … peut être utilisé en cas de/pour…» «Selon la conception anthroposophique de l’homme et de la nature, … peut être utilisé en cas de/pour …» «Conformément aux principes thérapeutiques biochimiques selon le D<sup>r</sup> Schüssler, … peut être utilisé en cas de/pour …» Médicaments autorisés en vertu de l’art. 25, al. 2, OAMédcophy: «Selon la conception homéopathique (selon les principes thérapeutiques de la spagyrie, selon la conception anthroposophique de l’homme et de la nature, conformément aux principes thérapeutiques biochimiques selon le D<sup>r</sup> Schüssler), … est utilisé de manière individuelle, c’est-à-dire adapté aux besoins de chaque patient. Toute indication sur les maladies ou les troubles pouvant justifier l’utilisation de ce médicament est donc impossible.» |
@@ -780,7 +799,7 @@ Annexe 5.3
 
 <sup>6</sup> Les données explicatives des rubriques mentionnées au ch. 4 ne sont autorisées qu’à condition d’être en relation directe avec l’utilisation du médicament, d’être essentielles pour la santé du patient et de ne pas être en contradiction avec les autres informations.
 
-<sup>7</sup> L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3 et 17*d*, al. 3, OASMéd[^43] doit être inséré avant le ch. 3, rubrique 1.
+<sup>7</sup> L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3 et 17*d*, al. 3, OASMéd[^46] doit être inséré avant le ch. 3, rubrique 1.
 
 ## 2 Dérogations
 
@@ -794,11 +813,9 @@ Les textes doivent être publiés sous la forme prévue par Swissmedic.
 
 | Ordre<br>d’énumération | Titre/texte obligatoire |
 |---|---|
-| 1. | «Information destinée aux patients» Médicaments soumis à ordonnance: «Lisez attentivement cette notice d’emballage avant de prendre ou d’utiliser ce médicament. Ce médicament vous a été remis personnellement sur ordonnance<br>médicale. Ne le remettez donc pas à d’autres personnes, même si elles semblent présenter les mêmes symptômes que vous. En effet,<br>ce médicament pourrait nuire à leur santé. Conservez cette notice d’emballage pour pouvoir la relire plus tard<br>si nécessaire.» |
-|  | Médicaments non soumis à ordonnance: «Lisez attentivement cette notice d’emballage. Vous y trouverez des renseignements importants concernant ce médicament. Ce médicament vous a été prescrit par votre médecin ou vous a été remis sans ordonnance par votre pharmacien ou votre droguiste. Pour en tirer le meilleur bénéfice, veuillez l’utiliser conformément à la notice d’emballage ou, le cas échéant, aux indications de votre médecin ou de votre pharmacien (ou de votre droguiste*). |
-|  | Conservez cette notice d’emballage pour pouvoir la relire plus tard si nécessaire.» * seulement pour les préparations de la catégorie de remise D |
-| 2a. | … (nom de la préparation), forme galénique |
-| 2b. | «Médicament phytothérapeutique» La mention au 2b est facultative si elle figure déjà au 2a |
+| 1. | «Information destinée aux patients» Médicaments soumis à ordonnance: «Lisez attentivement la présente notice avant de prendre ou d’utiliser ce médicament. Ce médicament vous a été remis personnellement sur ordonnance médicale. Ne le remettez pas à d’autres personnes, même si elles semblent présenter les mêmes symptômes que vous. Ce médicament pourrait en effet nuire à leur santé. Conservez la prséente notice pour la relire plus tard si nécessaire.» Médicaments non soumis à ordonnance: «Lisez attentivement la présente notice. Vous y trouverez des renseignements importants concernant ce médicament. Ce médicament vous a été prescrit par votre médecin ou vous a été remis sans ordonnance par votre pharmacien ou votre droguiste. Pour en tirer le meilleur bénéfice, veuillez l’utiliser conformément à la présente notice ou, aux indications données par votre médecin ou votre pharmacien (ou votre droguiste*). Conservez la présente notice pour la relire plus tard si nécessaire.» Pour tous les médicaments, le cas échéant: «Vous trouverez le matériel d’information exigé par l’autorité compétente à l’adresse suivante: *[Indiquer l’adresse* *URL]*.» Pour tous les médicaments: «Le code-barres en deux dimensions figurant sur l’emballage extérieur vous permet d’accéder à la notice d’emballage au format numérique *(si l’autorité compétente a exigé du matériel d’information, compléter par ce qui suit)* et au matériel d’information exigé par l’autorité compétente.» * uniquement pour les préparations de la catégorie de remise D |
+| 2*a*. | … (nom de la préparation), forme galénique |
+| 2*b*. | «Médicament phytothérapeutique» La mention au 2b est facultative si elle figure déjà au 2a |
 | 3. | «Qu’est-ce que le … et quand est-il utilisé?» |
 |  | Si des propriétés pharmacologiques doivent être énumérées et s’il n’existe aucune preuve cliniquement contrôlée de l’efficacité:– «*Selon la tradition*, des propriétés *(p. ex. diurétiques)* sont attribuées *(aux plantes contenues dans …)*.»– «*(La préparation XY) …* est utilisée en cas de …» |
 |  | S’il existe une preuve cliniquement contrôlée de l’efficacité,<br>les propriétés des plantes ou de la préparation peuvent être mentionnées comme suit:– «*(Les plantes contenues dans …)* agissent en cas de …»[tab]«*(La préparation XY)* agit en cas de …» |
@@ -831,7 +848,7 @@ Annexe 5.4
 
 ## 1 Remarques générales
 
-- 1.1 L’information destinée aux patients des médicaments asiatiques sans indication qui sont déclarés conformément à l’art. 31 OAMédcophy[^44] doit être rédigée selon le texte obligatoire mentionné au ch. 2 et être disponible dans les trois langues officielles.
+- 1.1 L’information destinée aux patients des médicaments asiatiques sans indication qui sont déclarés conformément à l’art. 31 OAMédcophy[^47] doit être rédigée selon le texte obligatoire mentionné au ch. 2 et être disponible dans les trois langues officielles.
 - 1.2 S’il est impossible de faire figurer les données mentionnées à l’annexe 1*b*, ch. 1.1, let. h à j, sur le récipient destiné à être remis au patient ou sur l’emballage extérieur, le texte obligatoire doit être complété ou précisé en ajoutant ces informations et l’information destinée aux patients doit être jointe à l’emballage dans les trois langues.
 - 1.3 Dans les autres cas, le texte obligatoire doit être soit joint à l’emballage dans les trois langues, soit remis au patient dans la langue requise par la personne habilitée à le faire.
 - 1.4 La police de caractères de l’information destinée aux patients ne doit pas être inférieure à 8 points.
@@ -842,7 +859,11 @@ Contenu du texte obligatoire:
 
 Information destinée aux patients
 
-Médicament issu de la médecine traditionnelle chinoise (*ou tibétaine ou ayurvédique*), à utiliser selon les principes thérapeutiques de la médecine chinoise (*ou tibétaine ou ayurvédique*); son emploi et sa sécurité reposent exclusivement sur l’expérience traditionnelle et n’ont fait l’objet d’aucun contrôle étatique. Le médicament doit donc être utilisé uniquement sur prescription ou recommandation d’un professionnel spécialement formé à la médecine chinoise [*ou tibétaine ou ayurvédique*].
+Médicament issu de la médecine traditionnelle chinoise (*ou tibétaine ou ayurvédique*), à utiliser selon les principes thérapeutiques de la médecine chinoise (*ou tibétaine ou ayurvédique*). Son emploi et sa sécurité reposent exclusivement sur l’expérience traditionnelle et n’ont fait l’objet d’aucun contrôle étatique. Le médicament doit donc être utilisé uniquement sur prescription ou recommandation d’un professionnel spécialement formé à la médecine chinoise *[ou tibétaine ou ayurvédique]*.
+
+Pour tous les médicaments:
+
+«Le code-barres en deux dimensions figurant sur l’emballage extérieur vous permet d’accéder à la notice d’emballage au format numérique.»
 
 Quand ce médicament doit-il être utilisé?
 
@@ -854,7 +875,7 @@ Des interactions avec d’autres médicaments ne peuvent être exclues. Veuillez
 
 Quand ce médicament ne doit-il pas être utilisé ou seulement avec précaution?
 
-Chez les enfants, l’utilisation de ce médicament exige une posologie individuelle spécialement adaptée, définie par un médecin ou un thérapeute expérimenté et spécialisé à la fois dans la médecine chinoise *[ou tibétaine ou ayurvédique]* et en pédiatrie, qui tiendra compte de l’efficacité du médicament, mais aussi de l’âge et du poids de l’enfant. En outre, dans la mesure où l’organisme des enfants est sensible à l’administration de médicaments et où des modifications – notamment dans le sens d’une aggravation de la maladie – peuvent intervenir rapidement, le médecin ou le thérapeute devra soumettre l’enfant à une surveillance constante pendant toute la durée du traitement, afin de pouvoir intervenir rapidement au besoin.
+Chez les enfants, l’utilisation de ce médicament exige une posologie individuelle spécialement adaptée, définie par un médecin ou un thérapeute expérimenté et spécialisé à la fois dans la médecine chinoise *[ou tibétaine ou ayurvédique]* et en pédiatrie, qui tiendra compte de l’efficacité du médicament, mais aussi de l’âge et du poids de l’enfant. En outre, dans la mesure où l’organisme des enfants est sensible à l’administration de médicaments et où des modifications, notamment une aggravation de la maladie, peuvent intervenir rapidement, le médecin ou le thérapeute devra soumettre l’enfant à une surveillance constante pendant toute la durée du traitement, afin de pouvoir intervenir rapidement au besoin.
 
 Des effets indésirables relativement bénins chez les adultes, tels que vomissements ou diarrhée, peuvent avoir des conséquences graves chez les enfants et doivent donc être immédiatement signalés à votre médecin ou thérapeute.
 
@@ -870,15 +891,15 @@ Comment utiliser ce médicament?
 
 La posologie fixée spécialement pour vous par votre médecin ou votre thérapeute est mentionnée séparément sur les textes d’emballage de ce médicament. Respectez scrupuleusement la posologie prescrite ou recommandée et informez votre médecin ou votre thérapeute si vous estimez que l’efficacité du médicament est trop faible ou au contraire trop forte.
 
-Conformez-vous aux indications fournies par votre médecin ou votre thérapeute en ce qui concerne l’utilisation des différentes préparations.
+Conformez-vous aux indications fournies par votre médecin ou votre thérapeute pour l’utilisation des différentes préparations.
 
-Quels sont les effets secondaires possibles de ce médicament?
+Quels sont les possibles effets secondaires de ce médicament?
 
-L’utilisation de médicaments, même issus de la médecine chinoise *[ou tibétaine ou ayurvédique]*, peut entraîner des effets secondaires. À ce jour, en cas d’usage conforme à celui auquel ils sont destinés, on a pu constater que certains médicaments avaient les effets secondaires suivants: nausée, perte d’appétit, lourdeurs d’estomac, renvois, constipation ou diarrhée, allergies, éruptions cutanées et maux de tête. L’utilisation correcte du médicament et le respect des mesures de précaution requises permettent cependant généralement d’éviter tout effet secondaire grave. Veillez à signaler tout effet secondaire que vous pourriez constater au spécialiste qui vous suit ou qui vous a remis le médicament.
+L’utilisation de médicaments, même issus de la médecine chinoise *[ou tibétaine ou ayurvédique]*, peut entraîner des effets secondaires. À ce jour, en cas d’usage conforme à celui auquel ils sont destinés, les effets secondaires suivants de certains médicaments ont été constatés: nausée, perte d’appétit, lourdeurs d’estomac, renvois, constipation ou diarrhée, allergies, éruptions cutanées et maux de tête. L’utilisation correcte du médicament et le respect des mesures de précaution requises permettent cependant généralement d’éviter tout effet secondaire grave. Veillez à signaler tout effet secondaire que vous pourriez constater au spécialiste qui vous suit ou qui vous a remis le médicament.
 
 À quoi faut-il encore faire attention?
 
-Pour autant que votre médecin ou votre thérapeute n’en ait pas décidé autrement, ce médicament est destiné à une utilisation immédiate et ne doit donc pas être conservé en vue d’un traitement ultérieur. Tous les médicaments, y compris les granulés et les plantes, doivent être entreposés dans un endroit sec et à l’abri de la lumière, à température ambiante (15 à 25 °C) et hors de portée des enfants.
+Sauf décision contraire de votre médecin ou thérapeute, ce médicament est destiné à une utilisation immédiate et ne doit donc pas être conservé en vue d’un traitement ultérieur. Tous les médicaments, y compris les granulés et les plantes, doivent être entreposés dans un endroit sec et à l’abri de la lumière, à température ambiante (15 à 25 °C) et hors de portée des enfants.
 
 Ce médicament ne doit pas être utilisé au-delà de la date figurant après la mention «EXP» sur le récipient. *[Cette mention est supprimée lorsque l’indication «à utiliser jusqu’à» figure sur tous les récipients].*
 
@@ -886,7 +907,7 @@ Pour de plus amples renseignements, consultez le spécialiste qui vous suit ou q
 
 Titulaire de l’autorisation
 
-[raison sociale et siège du titulaire de l’autorisation]
+*[raison sociale et siège du titulaire de l’autorisation]*
 
 Annexe 6
 
@@ -899,7 +920,7 @@ Annexe 6
 - 1.1 Les projets de textes seront soumis à Swissmedic dans l’une des trois langues officielles. Les demandes de modification doivent être mises en évidence et référencées. Lorsqu’un médicament présente plusieurs formes pharmaceutiques, il est possible de rédiger un texte commun pour autant que la clarté de l’information soit garantie.
 - 1.2 La version définitive de l’information sur le médicament doit être soumise à Swissmedic dans l’une des trois langues officielles. La police de caractère ne doit pas être inférieure à 7 points.
 - 1.3 Sur autorisation de Swissmedic, on peut renoncer à certaines rubriques lorsque celles-ci s’avèrent superflues.
-- 1.4 L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3, et 17*d*, al. 3, OASMéd[^45] doit être inséré avant la rubrique 1 de l’information destinée aux professionnels et de la notice d’emballage.
+- 1.4 L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3, et 17*d*, al. 3, OASMéd[^48] doit être inséré avant la rubrique 1 de l’information destinée aux professionnels et de la notice d’emballage.
 
 ## 2 Déclaration des principes actifs et des excipients pharmaceutiques
 
@@ -989,13 +1010,13 @@ Annexe 7
 
 (art. 22*a*)
 
-# Liste des modifications pour les médicaments à usage humain au sens des art. 21 à 24 OMéd[^46]
+# Liste des modifications pour les médicaments à usage humain au sens des art. 21 à 24 OMéd[^49]
 
 Annexe 7a
 
 (art. 22*a*)
 
-# Liste des modifications pour les médicaments vétérinaires au sens des art. 25a et 25b OMéd[^47]
+# Liste des modifications pour les médicaments vétérinaires au sens des art. 25a et 25b OMéd[^50]
 
 Annexes 8 et 9
 
@@ -1035,14 +1056,17 @@ Annexes 8 et 9
 [^34]: Introduit par le ch. I de l’O du Conseil de l’Institut du 3 juin 2002 (RO 2002 2502). Abrogé par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012, avec effet au 1er janv. 2013 (RO 2012 5651).
 [^35]: Introduit par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012 (RO 2012 5651). Abrogé par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, avec effet au 1er janv. 2019 (RO 2018 3621).
 [^36]: Introduit par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3621).
-[^37]: RS 812.212.24
-[^38]: RS 812.212.24
-[^39]: Le contenu de cette annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/179 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^40]: RS 812.212.23
-[^41]: RS 812.212.23
-[^42]: RS 812.212.23
+[^37]: Introduit par le ch. I de l’O du Conseil de l’Institut du 20 nov. 2026, en vigueur depuis le 21 déc. 2026 (RO 2026 694).
+[^38]: RS 812.212.21
+[^39]: RS 812.212.21
+[^40]: RS 812.212.24
+[^41]: RS 812.212.24
+[^42]: Le contenu de cette annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/179 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^43]: RS 812.212.23
-[^44]: RS 812.212.24
+[^44]: RS 812.212.23
 [^45]: RS 812.212.23
-[^46]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/820 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^47]: Le contenu de cette annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/179 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^46]: RS 812.212.23
+[^47]: RS 812.212.24
+[^48]: RS 812.212.23
+[^49]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/820 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^50]: Le contenu de cette annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/179 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
