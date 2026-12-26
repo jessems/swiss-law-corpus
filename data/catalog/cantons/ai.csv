@@ -1,0 +1,569 @@
+key,number,title,in_force,repealed,languages,path
+ai/1014,921.010,Verordnung zum Einführungsgesetz zum Bundesgesetz über den Wald,yes,,de,cantons/ai/921.010
+ai/1016,814.310,Verordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer,yes,,de,cantons/ai/814.310
+ai/1017,963.100,Gesetz über den Feuerschutz,yes,,de,cantons/ai/963.100
+ai/1019,411.000,Schulgesetz,yes,,de,cantons/ai/411.000
+ai/1024,935.610,Campingverordnung,yes,,de,cantons/ai/935.610
+ai/1027,822.200,Gesetz über die öffentlichen Ruhetage,yes,,de,cantons/ai/822.200
+ai/1029,941.211,Standeskommissionsbeschluss betreffend Spesenberechnung der kantonalen Eichstätte,no,2007-08-14,de,cantons/ai/941.211
+ai/1030,916.350,"Verordnung über die Qualitätssicherung, die Qualitätskontrolle und die Unterstützung des Absatzes von Milch und Milchprodukten",yes,,de,cantons/ai/916.350
+ai/1034,412.101,Weisung des Erziehungsdepartements betreffend die Nebenaufgaben des Lehrpersonals am Gymnasium Appenzell,no,,de,cantons/ai/412.101
+ai/1035,311.000,Übertretungsstrafgesetz,yes,,de,cantons/ai/311.000
+ai/1037,916.510,Verordnung zum Alpgesetz,yes,,de,cantons/ai/916.510
+ai/1038,900.010,Verordnung über die Förderung der Wirtschaft,yes,,de,cantons/ai/900.010
+ai/1040,935.310,Verordnung über das Gastgewerbe und den Handel mit alkoholischen Getränken,yes,,de,cantons/ai/935.310
+ai/1044,340.921,Grossratsbeschluss über den Beitritt zum Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen,yes,,de,cantons/ai/340.921
+ai/1045,916.411,Standeskommissionsbeschluss über Entschädigungen zur Tierseuchenverordnung,no,2018-01-01,de,cantons/ai/916.411
+ai/1046,172.411,Standeskommissionsbeschluss über die Kantonale Versicherungskasse,yes,,de,cantons/ai/172.411
+ai/1048,690.910,Interkantonale Vereinbarung über den Salzverkauf in der Schweiz,yes,,de,cantons/ai/690.910
+ai/1050,900.000,Gesetz über die Förderung der Wirtschaft,yes,,de,cantons/ai/900.000
+ai/1052,922.911,Vereinbarung über die Ausübung der Jagd in der Gemeinde Reute und im Bezirk Oberegg,yes,,de,cantons/ai/922.911
+ai/1055,274.000,Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen,no,2018-10-22,de,cantons/ai/274.000
+ai/1057,452.010,Einführungsverordnung zum Tierschutzgesetz,no,2025-01-01,de,cantons/ai/452.010
+ai/1059,935.533,Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien,yes,,de,cantons/ai/935.533/lexfind-1059
+ai/1061,743.910,Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte,yes,,de,cantons/ai/743.910
+ai/1064,721.301,Standeskommissionsbeschluss über den Fonds für die Unterstützung der Wasserversorgungen,yes,,de,cantons/ai/721.301
+ai/1066,613.010,Finanzausgleichsverordnung,yes,,de,cantons/ai/613.010
+ai/1069,177.310,Verordnung über die Gebühren der Anwaltskammer,yes,,de,cantons/ai/177.310
+ai/1071,412.010,Gymnasialverordnung,yes,,de,cantons/ai/412.010
+ai/1074,748.010,Verordnung zur Bundesgesetzgebung über die Luftfahrt,yes,,de,cantons/ai/748.010
+ai/1076,823.302,Standeskommissionsbeschluss über die Entsendung und die Schwarzarbeit,yes,,de,cantons/ai/823.302
+ai/1078,731.910,"Vertrag zwischen den St. Gallisch-Appenzellischen Kraftwerken AG, St. Gallen im Nachstehenden «SAK» genannt und dem Kanton Appenzell I. Rh. im Nachstehenden «Kanton» genannt betreffend Beitritt des Kantons Appenzell I. Rh. zu den SAK",yes,,de,cantons/ai/731.910
+ai/1079,836.000,Gesetz über die Familienzulagen,yes,,de,cantons/ai/836.000
+ai/1080,916.520,Verordnung über die Gemeinen Alpen,yes,,de,cantons/ai/916.520
+ai/1083,837.101,Standeskommissionsbeschluss über die Organisation und die Zuständigkeit der öffentlichen Arbeitslosenkasse,yes,,de,cantons/ai/837.101
+ai/1084,935.300,Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken,yes,,de,cantons/ai/935.300
+ai/1088,810.110,Verordnung über die spitalexterne Kranken- und Gesundheitspflege,no,2011-01-01,de,cantons/ai/810.110
+ai/1090,340.910,Konkordat über die Kosten des Strafvollzugs,yes,,de,cantons/ai/340.910
+ai/1093,832.500,Landsgemeindebeschluss über die Prämienverbilligung zur Krankenpflegegrundversicherung,yes,,de,cantons/ai/832.500
+ai/1094,923.911,Vereinbarung über die Fischerei in den Grenzgewässern,yes,,de,cantons/ai/923.911
+ai/1097,141.010,Verordnung über das Landrecht und das Gemeindebürgerrecht,yes,,de,cantons/ai/141.010
+ai/1101,811.003,Standeskommissionsbeschluss über die Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung,no,2022-01-01,de,cantons/ai/811.003
+ai/1104,412.504,Landesschulkommissionsbeschluss betreffend die Festlegung der wöchentlichen Schultage am Gymnasium Appenzell,no,2007-08-01,de,cantons/ai/412.504
+ai/1105,688.000,Gesetz über die Versorgung mit Radio- und Fernsehprogrammen,yes,,de,cantons/ai/688.000
+ai/1107,916.910,Interkantonale Übereinkunft über den Viehhandel,no,2016-01-01,de,cantons/ai/916.910
+ai/1108,450.010,Verordnung über den Natur- und Heimatschutz,yes,,de,cantons/ai/450.010
+ai/1111,944.010,Einführungsverordnung zum Bundesgesetz über den Konsumkredit,yes,,de,cantons/ai/944.010
+ai/1112,837.501,Standeskommissionsbeschluss über die regionale Arbeitsvermittlung,yes,,de,cantons/ai/837.501
+ai/1114,175.230,Grossratsbeschluss über Grenzbeschriebe der Schulgemeinden des Kantons Appenzell I. Rh.,yes,,de,cantons/ai/175.230
+ai/1117,935.210,Verordnung über das Bergführerwesen,yes,,de,cantons/ai/935.210
+ai/1120,180.101,Konkordat über die Pastoration und Besteuerung von in Appenzell A. Rh. wohnhaften Katholiken,yes,,de,cantons/ai/180.101
+ai/1122,916.911,Grossratsbeschluss betreffend Beitritt zur Interkantonalen Übereinkunft über den Viehhandel (Viehhandelskonkordat),no,2016-01-01,de,cantons/ai/916.911
+ai/1123,170.011,Standeskommissionsbeschluss über die Entschädigung von Behördenmitgliedern,yes,,de,cantons/ai/170.011
+ai/1128,700.011,Standeskommissionsbeschluss über Aussenreklamen und Anschlagstellen,yes,,de,cantons/ai/700.011
+ai/1129,656.010,Grossratsbeschluss zur Festsetzung der Steuerparameter für das Jahr 2026,yes,,de,cantons/ai/656.010
+ai/1131,172.110,Verordnung über die Departemente,yes,,de,cantons/ai/172.110
+ai/1137,412.102,Weisung des Erziehungsdepartements betreffend die Anstellung des Assistenzpersonals am Gymnasium Appenzell,no,,de,cantons/ai/412.102
+ai/1138,177.301,Reglement über die Prüfungen für die Zulassung zum Anwaltsberuf,yes,,de,cantons/ai/177.301
+ai/1141,173.510,Verordnung über die Anstellung des Bezirksgerichtspräsidenten,yes,,de,cantons/ai/173.510
+ai/1143,413.010,Verordnung zum Einführungsgesetz zum Bundesgesetz über die Berufsbildung,yes,,de,cantons/ai/413.010
+ai/1145,814.911,Vereinbarung zwischen den Kantonen Appenzell A. Rh. und Appenzell I. Rh. über Bau und Betrieb einer regionalen Multikomponentendeponie,yes,,de,cantons/ai/814.911
+ai/1148,685.911,Grossratsbeschluss betreffend Beitritt zum Konkordat über die Schürfung und Ausbeutung von Erdöl,no,2014-12-01,de,cantons/ai/685.911
+ai/1150,817.401,Standeskommissionsbeschluss über den Gebührentarif für das Interkantonale Labor,yes,,de,cantons/ai/817.401
+ai/1152,400.950,Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen,no,,de,cantons/ai/400.950
+ai/1153,818.101,Standeskommissionsbeschluss über die Bekämpfung übertragbarer Krankheiten des Menschen,yes,,de,cantons/ai/818.101
+ai/1156,414.300,Gesetz über Kostenbeiträge an kantonale Hochschulen,no,,de,cantons/ai/414.300
+ai/1158,314.000,Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung,yes,,de,cantons/ai/314.000
+ai/1160,913.011,Standeskommissionsbeschluss über den Fonds für finanzielle Unterstützung der Landwirtschaft,yes,,de,cantons/ai/913.011
+ai/1162,800.000,Gesundheitsgesetz,yes,,de,cantons/ai/800.000
+ai/1165,614.010,Verordnung über die Finanzprüfung und die Geschäftsüberwachung,yes,,de,cantons/ai/614.010
+ai/1168,416.000,Gesetz über Ausbildungsbeiträge,yes,,de,cantons/ai/416.000
+ai/1173,412.501,Landesschulkommissionsbeschluss betreffend die Aufnahme von Schülern in das Gymnasium Appenzell,no,2007-08-01,de,cantons/ai/412.501
+ai/1175,850.350,Verordnung über die Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen,yes,,de,cantons/ai/850.350
+ai/1177,180.010,Grossratsbeschluss über die Abtretung des Kapuzinerklosters in Appenzell und die Regelung der staatlichen Leistungen an den Unterhalt des Klosters,no,2011-08-15,de,cantons/ai/180.010
+ai/1179,171.210,Geschäftsreglement des Grossen Rates,yes,,de,cantons/ai/171.210
+ai/1185,648.921,"Gegenrechtsvereinbarung zwischen der Standeskommission des Kantons Appenzell I. Rh. und dem Regierungsrat des Kantons Appenzell A. Rh. über die Steuerbefreiung von Zuwendungen für öffentliche, gemeinnützige, wohltätige, religiöse oder wissenschaftliche Zwecke auf dem Gebiete der Erbschafts-, Vermächtnis- und Schenkungssteuern",yes,,de,cantons/ai/648.921
+ai/1188,172.311,Standeskommissionsbeschluss zur Personalverordnung,yes,,de,cantons/ai/172.311
+ai/1192,923.011,Standeskommissionsbeschluss über den Fischereifonds,yes,,de,cantons/ai/923.011
+ai/1193,211.901,"Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und Appenzell I. Rh. betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen",no,,de,cantons/ai/211.901
+ai/1194,741.010,Verordnung zum Einführungsgesetz zum Strassenverkehrsgesetz,yes,,de,cantons/ai/741.010
+ai/1195,741.011,Standeskommissionsbeschluss über die Höhe der Strassenverkehrsabgaben,yes,,de,cantons/ai/741.011
+ai/1199,172.800,"Datenschutz-, Informations- und Archivgesetz",yes,,de,cantons/ai/172.800
+ai/1202,400.941,Standeskommissionsbeschluss betreffend den Beitritt zur Vereinbarung über die Fachhochschule St.Gallen,no,,de,cantons/ai/400.941
+ai/1204,725.300,Einführungsgesetz zum Bundesgesetz über Fuss- und Wanderwege,yes,,de,cantons/ai/725.300
+ai/1206,211.310,Verordnung über die Führung der Waisen- und Erbschaftslade,no,2018-12-03,de,cantons/ai/211.310
+ai/1209,101.000,Verfassung für den Eidgenössischen Stand Appenzell I. Rh.,yes,,de,cantons/ai/101.000
+ai/1220,700.010,Verordnung zum Baugesetz,yes,,de,cantons/ai/700.010
+ai/1223,171.600,Gesetz über den Fristenlauf,no,,de,cantons/ai/171.600
+ai/1224,690.911,Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über den Salzverkauf in der Schweiz,yes,,de,cantons/ai/690.911
+ai/1226,823.301,Standeskommissionsbeschluss betreffend Erteilung von Bewilligungen für erwerbstätige Ausländer,no,2015-03-10,de,cantons/ai/823.301
+ai/1227,922.101,Standeskommissionsbeschluss über die Jagdprüfung,yes,,de,cantons/ai/922.101
+ai/1233,942.010,Verordnung über die Bekanntgabe von Preisen,yes,,de,cantons/ai/942.010
+ai/1235,412.503,"Landesschulkommissionsbeschluss betreffend die Absenzen, Dispensationen und Urlaube der Schüler am Gymnasium Appenzell",no,2007-08-01,de,cantons/ai/412.503
+ai/1236,400.951,Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen,no,,de,cantons/ai/400.951
+ai/1237,143.001,Standeskommissionsbeschluss über den Heimatschein,no,2014-09-16,de,cantons/ai/143.001
+ai/1239,935.532,Standeskommissionsbeschluss betreffend die Aufteilung des Gewinnanteiles aus Zahlenlotto und Sport-Toto,no,,de,cantons/ai/935.532
+ai/1240,916.912,Verordnung zur Interkantonalen Übereinkunft über den Viehhandel,no,2016-01-01,de,cantons/ai/916.912
+ai/1241,923.000,Fischereigesetz,yes,,de,cantons/ai/923.000
+ai/1243,726.000,Gesetz über das öffentliche Beschaffungswesen,no,2022-11-01,de,cantons/ai/726.000
+ai/1244,910.000,Landwirtschaftsgesetz,yes,,de,cantons/ai/910.000
+ai/1245,280.911,Grossratsbeschluss betreffend den Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche,no,2018-10-22,de,cantons/ai/280.911
+ai/1246,211.410,Grossratsbeschluss betreffend Erläuterung des Zeddelgesetzes,yes,,de,cantons/ai/211.410
+ai/1248,178.710,Verordnung über die öffentliche Beurkundung,yes,,de,cantons/ai/178.710
+ai/1250,172.111,"Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen",yes,,de,cantons/ai/172.111
+ai/1252,416.911,Grossratsbeschluss betreffend Genehmigung der Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (BFSV),yes,,de,cantons/ai/416.911
+ai/1254,814.312,Standeskommissionsbeschluss betreffend Richtlinien über den Vollzug der Gewässerschutzvorschriften in der Landwirtschaft,no,2016-05-24,de,cantons/ai/814.312
+ai/1256,823.210,Verordnung über die Errichtung von Einigungsstellen,yes,,de,cantons/ai/823.210
+ai/1258,415.000,Sportgesetz,yes,,de,cantons/ai/415.000
+ai/1261,280.910,Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche,no,2018-10-22,de,cantons/ai/280.910
+ai/1262,433.001,Standeskommissionsbeschluss über die Ablieferung von Publikationen an die Kantonsbibliothek,yes,,de,cantons/ai/433.001
+ai/1263,814.001,Standeskommissionsbeschluss über den Vollzug der Schall- und Laserverordnung,no,2022-06-28,de,cantons/ai/814.001
+ai/1264,613.911,"Grossratsbeschluss betreffend Beitritt zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung, IRV)",yes,,de,cantons/ai/613.911
+ai/1266,446.002,Standeskommissionsbeschluss über den Fonds für kulturelle Zwecke,yes,,de,cantons/ai/446.002
+ai/1268,560.100,Hundegesetz,yes,,de,cantons/ai/560.100
+ai/1270,832.801,Standeskommissionsbeschluss zum Bundesgesetz über die Unfallversicherung,yes,,de,cantons/ai/832.801
+ai/1273,941.410,Einführungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe,yes,,de,cantons/ai/941.410
+ai/1275,412.601,Landesschulkommissionsbeschluss betreffend die Maturitätsordnung am Gymnasium Appenzell,no,2007-08-01,de,cantons/ai/412.601
+ai/1278,726.910,Interkantonale Vereinbarung über das öffentliche Beschaffungswesen,yes,,de,cantons/ai/726.910
+ai/1280,923.012,Standeskommissionsbeschluss über den Fähigkeitsausweis zur Ausübung der Fischerei,yes,,de,cantons/ai/923.012
+ai/1281,951.000,Gesetz über die Appenzeller Kantonalbank,yes,,de,cantons/ai/951.000
+ai/1282,560.110,Verordnung zum Hundegesetz,yes,,de,cantons/ai/560.110
+ai/1284,270.000,Einführungsgesetz zur Schweizerischen Zivilprozessordnung,yes,,de,cantons/ai/270.000
+ai/1285,726.010,Verordnung über das öffentliche Beschaffungswesen,no,2022-11-01,de,cantons/ai/726.010
+ai/1288,817.010,Einführungsverordnung zum Lebensmittelgesetz,yes,,de,cantons/ai/817.010
+ai/1290,432.101,Standeskommissionsbeschluss über die Aufbewahrung und Archivierung von Daten,no,2026-01-01,de,cantons/ai/432.101
+ai/1292,831.020,Verordnung zum Bundesgesetz über die Invalidenversicherung,yes,,de,cantons/ai/831.020
+ai/1294,211.210,Adoptions- und Pflegekinderverordnung,yes,,de,cantons/ai/211.210
+ai/1297,741.000,Einführungsgesetz zum Strassenverkehrsgesetz,yes,,de,cantons/ai/741.000
+ai/1299,142.001,Standeskommissionsbeschluss über Niederlassung und Aufenthalt der Schweizerbürger,yes,,de,cantons/ai/142.001
+ai/1300,410.611,Standeskommissionsbeschluss über die Leistung von Beiträgen an die familienexterne Kinderbetreuung,yes,,de,cantons/ai/410.611
+ai/1302,658.002,Standeskommissionsbeschluss zum Bundesgesetz über die Verrechnungssteuer,yes,,de,cantons/ai/658.002
+ai/1303,821.001,Standeskommissionsbeschluss über den Normalarbeitsvertrag für landwirtschaftliche Arbeitsverhältnisse,yes,,de,cantons/ai/821.001
+ai/1306,400.940,Vereinbarung über die Interkantonale Fachhochschule St.Gallen,no,,de,cantons/ai/400.940
+ai/1307,446.010,Verordnung zum Kulturgesetz,yes,,de,cantons/ai/446.010
+ai/1309,211.640,Verordnung über das Alpregister im Grundbuch,yes,,de,cantons/ai/211.640
+ai/1310,700.012,Standeskommissionsbeschluss über Schatzung von Pistenschäden,yes,,de,cantons/ai/700.012
+ai/1312,658.001,Standeskommissionsbeschluss zum Bundesgesetz über die direkte Bundessteuer,no,2014-03-31,de,cantons/ai/658.001
+ai/1313,922.301,Standeskommissionsbeschluss über die Verhütung und Vergütung von Wildschaden,yes,,de,cantons/ai/922.301
+ai/1315,412.401,Landesschulkommissionsbeschluss betreffend die Fortbildung der Lehrer am Gymnasium Appenzell,no,2007-08-01,de,cantons/ai/412.401
+ai/1316,831.011,Standeskommissionsbeschluss über die Verwaltungskostenbeiträge in der Alters- und Hinterlassenenversicherung,yes,,de,cantons/ai/831.011
+ai/1318,900.300,Landsgemeindebeschluss betreffend Erteilung eines Kredites für den Erwerb von Grundstücken durch den Kanton,yes,,de,cantons/ai/900.300
+ai/1320,930.010,Verordnung zum Gesetz über die Handels- und Gewerbepolizei,yes,,de,cantons/ai/930.010
+ai/1321,935.531,Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten,yes,,de,cantons/ai/935.531
+ai/1324,822.010,Vollziehungsverordnung zum Arbeitsgesetz,yes,,de,cantons/ai/822.010
+ai/1325,930.000,Gesetz über die Handels- und Gewerbepolizei,yes,,de,cantons/ai/930.000
+ai/1327,211.010,Grossratsbeschluss über die Beschränkung der Taxen für den Einkauf in Korporationen,yes,,de,cantons/ai/211.010
+ai/1328,416.010,Verordnung über Ausbildungsbeiträge,yes,,de,cantons/ai/416.010
+ai/1329,743.911,Grossratsbeschluss betreffend Beitritt zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte,yes,,de,cantons/ai/743.911
+ai/1330,725.010,Strassenverordnung,yes,,de,cantons/ai/725.010
+ai/1332,648.923,Gegenrechtsvereinbarung zwischen den Kantonen Appenzell I. Rh. und Aargau über die Befreiung von der Erbschafts- und Schenkungssteuer,yes,,de,cantons/ai/648.923
+ai/1334,141.000,Landsgemeindebeschluss über die Erteilung des Bürgerrechtes,yes,,de,cantons/ai/141.000
+ai/1335,340.911,Grossratsbeschluss über den Beitritt zum Konkordat über die Kosten des Strafvollzugs,yes,,de,cantons/ai/340.911
+ai/1337,160.410,Verordnung über die Landsgemeinde und die Gemeindeversammlungen,yes,,de,cantons/ai/160.410
+ai/1341,274.010,Grossratsbeschluss betreffend den Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen,no,2018-10-22,de,cantons/ai/274.010
+ai/1343,211.110,Zivilstandsverordnung,yes,,de,cantons/ai/211.110
+ai/1345,822.003,Zusatz zum Standeskommissionsbeschluss betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen vom 4. Juli 1925,no,2014-09-16,de,cantons/ai/822.003
+ai/1347,400.110,Verordnung über die gesundheitlichen Dienste in den Schulen --> 411.510,no,,de,cantons/ai/400.110
+ai/1349,211.000,Einführungsgesetz zum Schweizerischen Zivilgesetzbuch,yes,,de,cantons/ai/211.000
+ai/1352,921.910,Errichtung der Stiftung «Interkantonale Försterschule Maienfeld»,yes,,de,cantons/ai/921.910
+ai/1354,172.112,Standeskommissionsbeschluss über die Zuständigkeiten bei den Immobilien und Konzessionen des Kantons,yes,,de,cantons/ai/172.112
+ai/1355,340.003,Standeskommissionsbeschluss über die gemeinnützige Arbeit im Strafvollzug,yes,,de,cantons/ai/340.003
+ai/1357,550.010,Verordnung zum Polizeigesetz,yes,,de,cantons/ai/550.010
+ai/1359,177.410,Verordnung über die Honorare der Anwälte,yes,,de,cantons/ai/177.410
+ai/1362,671.911,Standeskommissionsbeschluss betreffend Beitritt des Kantons Appenzell I. Rh. zum Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen,yes,,de,cantons/ai/671.911
+ai/1365,672.001,Standeskommissionsbeschluss über die pauschale Steueranrechnung,yes,,de,cantons/ai/672.001
+ai/1366,410.610,Grossratsbeschluss betreffend Leistung von Beiträgen an die familienexterne Kinderbetreuung,yes,,de,cantons/ai/410.610
+ai/1367,173.710,Grossratsbeschluss betreffend den Beitritt zum Konkordat über die Schiedsgerichtsbarkeit,yes,,de,cantons/ai/173.710
+ai/1368,725.020,Verordnung über Beiträge an die Sanierung bestehender Bahnübergänge,yes,,de,cantons/ai/725.020
+ai/1370,211.610,Standeskommissionsbeschluss über die Gebühren für Geodaten und Geodienste --> 211.601,no,,de,cantons/ai/211.610/lexfind-1370
+ai/1372,935.530,Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten,yes,,de,cantons/ai/935.530
+ai/1373,173.810,Verordnung über die Gebühren der Gerichte,yes,,de,cantons/ai/173.810
+ai/1376,831.410,Interkantonale Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht --> 211.910,no,,de,cantons/ai/831.410
+ai/1377,710.000,Enteignungsgesetz,yes,,de,cantons/ai/710.000
+ai/1380,913.000,Gesetz über die Flurgenossenschaften,yes,,de,cantons/ai/913.000
+ai/1382,811.002,Standeskommissionsbeschluss über die Ausübung der anderen Berufe des Gesundheitswesens,yes,,de,cantons/ai/811.002
+ai/1385,132.200,Verträge über die Kantonsgrenze,yes,,de,cantons/ai/132.200
+ai/1386,416.011,Standeskommissionsbeschluss über Ausbildungsbeiträge,yes,,de,cantons/ai/416.011
+ai/1388,916.130,Verordnung über die Bekämpfung gefährlicher Pflanzenkrankheiten,yes,,de,cantons/ai/916.130
+ai/139,331,Verordnung über das Jugendstrafrecht,no,2007-04-29,de,cantons/ai/331
+ai/1390,400.921,Grossratsbeschluss betreffend den Beitritt zur interkantonalen Fachschulvereinbarung,no,,de,cantons/ai/400.921
+ai/1392,613.910,Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich,yes,,de,cantons/ai/613.910
+ai/1393,951.010,Verordnung über die Appenzeller Kantonalbank,no,2019-01-01,de,cantons/ai/951.010
+ai/1394,172.600,Verwaltungsverfahrensgesetz,yes,,de,cantons/ai/172.600
+ai/1398,415.010,Sportverordnung,yes,,de,cantons/ai/415.010
+ai/1400,963.110,Verordnung zum Gesetz über den Feuerschutz,yes,,de,cantons/ai/963.110
+ai/1404,211.451,Standeskommissionsbeschluss über die Schätzung von Grundstücken,yes,,de,cantons/ai/211.451
+ai/1406,550.011,Standeskommissionsbeschluss über das Dienstreglement der Kantonspolizei,yes,,de,cantons/ai/550.011
+ai/1408,721.000,Wasserbaugesetz,yes,,de,cantons/ai/721.000
+ai/1412,832.501,Standeskommissionsbeschluss über die individuelle Prämienverbilligung in der Krankenversicherung,yes,,de,cantons/ai/832.501
+ai/1423,921.000,Einführungsgesetz zum Bundesgesetz über den Wald,yes,,de,cantons/ai/921.000
+ai/1426,935.510,Vollziehungsverordnung zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten,no,2008-04-27,de,cantons/ai/935.510
+ai/1427,414.910,Interkantonale Fachhochschulvereinbarung (FHV) ab 2005,yes,,de,cantons/ai/414.910/lexfind-1427
+ai/1430,442.001,Standeskommissionsbeschluss über die Verwaltung der Stiftung Pro Innerrhoden,yes,,de,cantons/ai/442.001
+ai/1431,648.922,Gegenrechtsvereinbarung zwischen den Kantonen Zürich und Appenzell I. Rh. über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer,yes,,de,cantons/ai/648.922
+ai/1434,822.004,"Vertrag zwischen dem Kanton Appenzell I. Rh. nachfolgend Kanton genannt einerseits, und dem Schweizerischen Acetylen-Verein, mit Sitz in Basel nachfolgend Acetylen-Verein genannt andererseits",yes,,de,cantons/ai/822.004
+ai/1436,921.911,Standeskommissionsbeschluss betreffend den Beitritt zur Stiftung «Interkantonale Försterschule Maienfeld»,yes,,de,cantons/ai/921.911
+ai/1437,172.312,Standeskommissionsbeschluss über die Pflichtenhefte,no,2017-01-01,de,cantons/ai/172.312
+ai/1439,454.001,Standeskommissionsbeschluss über die Moorlandschaften Schwägalp und Fähnerenspitz,yes,,de,cantons/ai/454.001
+ai/1442,142.110,Vollzugsverordnung zum Bundesgesetz über Ausländerinnen und Ausländer,yes,,de,cantons/ai/142.110
+ai/1443,935.301,Standeskommissionsbeschluss über den Fähigkeitsausweis für den Wirteberuf,yes,,de,cantons/ai/935.301
+ai/1445,340.920,Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen,yes,,de,cantons/ai/340.920
+ai/1447,801.301,Standeskommissionsbeschluss über den Fonds für das Alter,yes,,de,cantons/ai/801.301
+ai/1449,160.101,Standeskommissionsbeschluss über die Beitragsleistung an die Kosten der Bezirke für die eidgenössischen Abstimmungen,no,,de,cantons/ai/160.101
+ai/1450,412.502,Landesschulkommissionsbeschluss betreffend die Promotionsordnung am Gymnasium Appenzell,no,2007-08-01,de,cantons/ai/412.502
+ai/1452,412.002,Weisung des Erziehungsdepartements über die Kostentragung für Leistungen am Gymnasium Appenzell --> 412.016,no,,de,cantons/ai/412.002
+ai/1455,963.401,Standeskommissionsbeschluss über den Elementarschaden-Hilfsfonds,yes,,de,cantons/ai/963.401
+ai/1456,211.600,Geodatengesetz,yes,,de,cantons/ai/211.600
+ai/1457,814.010,Verordnung zum Einführungsgesetz zum Bundesgesetz über den Umweltschutz,yes,,de,cantons/ai/814.010
+ai/1459,221.310,Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht,yes,,de,cantons/ai/221.310
+ai/1462,814.300,Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer,yes,,de,cantons/ai/814.300
+ai/1464,160.411,Standeskommissionsbeschluss über die Sicherung des ungestörten Ablaufs der Landsgemeinde,yes,,de,cantons/ai/160.411
+ai/1466,172.510,Gebührenverordnung,yes,,de,cantons/ai/172.510
+ai/1471,831.101,Standeskommissionsbeschluss über die Geschäftsführung der kantonalen Ausgleichskasse,yes,,de,cantons/ai/831.101
+ai/1472,000.000,Systematisches Inhaltsverzeichnis,no,,de,cantons/ai/000.000
+ai/1473,648.926,Gegenrechtsvereinbarung zwischen den Kantonen Basel-Stadt und Appenzell I. Rh. über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer,yes,,de,cantons/ai/648.926
+ai/1474,810.251,Standeskommissionsbeschluss betreffend Einrichtungen der Gesundheitsversorgung,yes,,de,cantons/ai/810.251
+ai/1475,412.012,Landesschulkommissionsbeschluss zur Gymnasialverordnung,yes,,de,cantons/ai/412.012
+ai/1476,700.013,Standeskommissionsbeschluss über die vorläufige Anwendung der Änderung vom 23. März 2007 des Bundesgesetzes über die Raumplanung,no,2013-01-01,de,cantons/ai/700.013
+ai/1477,172.313,Standeskommissionsbeschluss über die Kündigungsfrist für Lehrkräfte am Gymnasium,yes,,de,cantons/ai/172.313
+ai/1478,172.511,Standeskommissionsbeschluss über Gebühren der Staatsanwaltschaft,no,2020-01-01,de,cantons/ai/172.511
+ai/1479,175.250,Grossratsbeschluss über den Grenzbeschrieb der Feuerschaugemeinde Appenzell,yes,,de,cantons/ai/175.250
+ai/1480,550.701,Standeskommissionsbeschluss über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,no,2013-01-01,de,cantons/ai/550.701
+ai/1481,935.511,Standeskommissionsbeschluss betreffend die Aufteilung des Gewinnanteiles aus Zahlenlotto und Sport-Toto,no,2021-01-01,de,cantons/ai/935.511
+ai/1482,935.512,Standeskommissionsbeschluss über den Sportfonds,yes,,de,cantons/ai/935.512
+ai/1483,935.534,Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien,yes,,de,cantons/ai/935.534
+ai/1484,831.211,"Standeskommissionsbeschluss zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",yes,,de,cantons/ai/831.211
+ai/1485,173.001,Reglement über die Gerichtsberichterstattung,yes,,de,cantons/ai/173.001
+ai/1486,831.200,"Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",yes,,de,cantons/ai/831.200
+ai/1487,935.500,Einführungsgesetz zum Bundesgesetz über Geldspiele,yes,,de,cantons/ai/935.500
+ai/1488,935.550,Gesetz über das Geldspiel in öffentlichen Lokalen,no,2021-01-01,de,cantons/ai/935.550
+ai/1491,935.551,Standeskommissionsbeschluss zum Gesetz über das Geldspiel in öffentlichen Lokalen,no,2021-01-01,de,cantons/ai/935.551
+ai/1493,812.001,Standeskommissionsbeschluss über den Verkehr mit Heilmitteln,yes,,de,cantons/ai/812.001
+ai/1495,144.011,"Grossratsbeschluss betreffend Beitritt zur Vereinbarung zwischen Bund und Kantonen betreffend Umsetzung, Anwendung und Entwicklung des Schengen/Dublin-Besitzstands",yes,,de,cantons/ai/144.011
+ai/1497,144.010,"Vereinbarung zwischen Bund und Kantonen betreffend Umsetzung, Anwendung und Entwicklung des Schengen/Dublin-Besitzstands",yes,,de,cantons/ai/144.010
+ai/1498,172.910,Verordnung zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister,yes,,de,cantons/ai/172.910
+ai/1499,844.000,Gesetz über die Unterstützung von Wohnbausanierungen,yes,,de,cantons/ai/844.000
+ai/1501,311.010,Verordnung über die Ordnungsbussen,yes,,de,cantons/ai/311.010
+ai/1502,811.004,Standeskommissionsbeschluss über die Pflegefinanzierung --> 800.011,no,,de,cantons/ai/811.004/lexfind-1502
+ai/1503,142.500,Gesetz über die Einführung der Integrationsbestimmungen des Bundesgesetzes über die Ausländerinnen und Ausländer,yes,,de,cantons/ai/142.500
+ai/1505,142.510,Verordnung zum Integrationsgesetz,yes,,de,cantons/ai/142.510
+ai/1507,412.104,Weisung des Erziehungsdepartements betreffend die Aufnahme von Schülern an das Gymnasium Appenzell --> 412.013,no,,de,cantons/ai/412.104
+ai/1509,700.014,Standeskommissionsbeschluss über die Festlegung der Anzahl Abstellplätze für Motorfahrzeuge bei Bauten mit besonderem Publikumsandrang,yes,,de,cantons/ai/700.014
+ai/1511,550.711,Grossratsbeschluss über den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,yes,,de,cantons/ai/550.711
+ai/1514,412.103,Weisung des Erziehungsdepartements über die Kostentragung für Leistungen am Gymnasium Appenzell --> 412.016,no,,de,cantons/ai/412.103
+ai/1516,550.710,Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,yes,,de,cantons/ai/550.710
+ai/1517,810.011,Standeskommissionsbeschluss über die Amtsdauer der Mitglieder des Spitalrates,no,2019-01-01,de,cantons/ai/810.011
+ai/1520,800.011,Standeskommissionsbeschluss über die Pflegefinanzierung,yes,,de,cantons/ai/800.011/lexfind-1520
+ai/1524,648.927,Gegenrechtsvereinbarung zwischen den Kantonen Basel-Landschaft und Appenzell I.Rh. über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer,yes,,de,cantons/ai/648.927
+ai/1526,172.314,Personalregelungen für das Kantonale Spital und das Pflegeheim Appenzell --> 810.013,no,,de,cantons/ai/172.314
+ai/1529,746.010,Einführungsverordnung zum eidgenössischen Rohrleitungsgesetz,yes,,de,cantons/ai/746.010
+ai/153,572,Verordnung über den Zivilschutz und den Kulturgüterschutz,no,2006-10-23,de,cantons/ai/572
+ai/1531,211.912,Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht,no,2026-01-01,de,cantons/ai/211.912
+ai/1535,211.913,Verfahrensrechtliche Bestimmungen der Ostschweizer BVG- und Stiftungsaufsicht (AVS),no,2026-01-01,de,cantons/ai/211.913
+ai/1538,418.910,Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen,yes,,de,cantons/ai/418.910
+ai/1540,414.920,Vereinbarung über die Interkantonale Fachhochschule St.Gallen,yes,,de,cantons/ai/414.920
+ai/1541,414.100,Gesetz über Kostenbeiträge an kantonale Hochschulen,yes,,de,cantons/ai/414.100
+ai/1543,418.911,Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen,yes,,de,cantons/ai/418.911
+ai/1545,414.930,Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen,yes,,de,cantons/ai/414.930
+ai/1546,412.016,Weisung des Erziehungsdepartements über die Kostentragung für Leistungen am Gymnasium Appenzell,yes,,de,cantons/ai/412.016
+ai/1547,412.015,Weisung des Erziehungsdepartements betreffend die Anstellung des Assistenzpersonals am Gymnasium Appenzell,yes,,de,cantons/ai/412.015
+ai/1549,412.901,Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II,yes,,de,cantons/ai/412.901
+ai/1551,411.910,Konkordat über die Schulkoordination,yes,,de,cantons/ai/411.910
+ai/1553,411.511,Standeskommissionsbeschluss über Beiträge an die Kosten der Zahnbehandlung der Schulkinder,yes,,de,cantons/ai/411.511
+ai/1556,172.700,Gesetz über den Fristenlauf,yes,,de,cantons/ai/172.700
+ai/1558,413.910,Interkantonale Fachschulvereinbarung,yes,,de,cantons/ai/413.910
+ai/1560,312.410,Verordnung zum Bundesgesetz über die Opferhilfe,yes,,de,cantons/ai/312.410
+ai/1561,414.931,Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung,yes,,de,cantons/ai/414.931
+ai/1562,411.510,Verordnung über die gesundheitlichen Dienste in den Schulen,yes,,de,cantons/ai/411.510
+ai/1565,413.911,Grossratsbeschluss betreffend den Beitritt zur interkantonalen Fachschulvereinbarung,yes,,de,cantons/ai/413.911
+ai/1568,412.014,Weisung des Erziehungsdepartements betreffend besondere Tätigkeiten der Mitarbeitenden am Gymnasium St.Antonius Appenzell (Nebenaufgaben),yes,,de,cantons/ai/412.014
+ai/1569,211.911,"Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen, Graubünden, Thurgau und Tessin (IVBSA)",yes,,de,cantons/ai/211.911
+ai/1574,211.910,"Interkantonale Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen, Graubünden, Thurgau und Tessin",yes,,de,cantons/ai/211.910
+ai/1576,414.921,Standeskommissionsbeschluss betreffend den Beitritt zur Vereinbarung über die Fachhochschule St.Gallen,yes,,de,cantons/ai/414.921
+ai/1579,000.001,Alphabetisches Register,no,,de,cantons/ai/000.001
+ai/1581,419.211,Standeskommissionsbeschluss über die Förderung von Freizeitangeboten für Kinder und Jugendliche,yes,,de,cantons/ai/419.211
+ai/1583,930.910,Konkordat über private Sicherheitsdienstleistungen,no,2022-01-01,de,cantons/ai/930.910
+ai/1585,446.900,Landsgemeindebeschluss betreffend Beitritt des Kantons Appenzell I.Rh. zur Vereinbarung über die interkantonale Zusammenarbeit und den Lastenausgleich im Bereich der Kultureinrichtungen von überregionaler Bedeutung,yes,,de,cantons/ai/446.900
+ai/1587,930.911,Grossratsbeschluss betreffend Beitritt zum Konkordat über private Sicherheitsdienstleistungen,no,2022-01-01,de,cantons/ai/930.911
+ai/1589,446.910,Vereinbarung über die interkantonale Zusammenarbeit und den Lastenausgleich im Bereich der Kultureinrichtungen von überregionaler Bedeutung,yes,,de,cantons/ai/446.910
+ai/1591,850.511,Standeskommissionsbeschluss betreffend den Fonds für soziale Härtefälle und besondere Förderbedürfnisse,yes,,de,cantons/ai/850.511
+ai/1592,910.212,Standeskommissionsbeschluss betreffend den Fonds Wirtschaftsförderung Landwirtschaft --> 900.011,no,,de,cantons/ai/910.212/lexfind-1592
+ai/1594,520.010,Verordnung über die Schutzplatzersatzbeiträge,yes,,de,cantons/ai/520.010
+ai/1597,550.712,Grossratsbeschluss zur Revision des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,no,2012-12-31,de,cantons/ai/550.712
+ai/1598,445.010,Archäologieverordnung,yes,,de,cantons/ai/445.010
+ai/1599,530.010,Verordnung über die wirtschaftliche Landesversorgung,yes,,de,cantons/ai/530.010
+ai/1600,175.600,Gesetz über die Fusion von Bezirken und Schulgemeinden,yes,,de,cantons/ai/175.600
+ai/1603,550.720,Verordnung über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,yes,,de,cantons/ai/550.720
+ai/1604,963.112,Standeskommissionsbeschluss über die Feuerwehrersatzabgabe,yes,,de,cantons/ai/963.112
+ai/1608,900.011,Standeskommissionsbeschluss über den Fonds Wirtschaftsförderung Landwirtschaft,yes,,de,cantons/ai/900.011
+ai/1611,180.201,Konkordat zwischen dem Kanton Appenzell I.Rh. und dem Katholischen Konfessionsteil des Kantons St.Gallen über die staatskirchenrechtliche Stellung von in Oberegg wohnhaften Angehörigen katholischer Pfarreien im Kanton St.Gallen,yes,,de,cantons/ai/180.201
+ai/1613,411.911,Grossratsbeschluss über den Beitritt zum Konkordat über die Schulkoordination,yes,,de,cantons/ai/411.911
+ai/1615,172.315,Standeskommissionsbeschluss über die Informatiknutzung,yes,,de,cantons/ai/172.315
+ai/1618,172.512,Standeskommissionsbeschluss über die Entschädigung von Beiständen,yes,,de,cantons/ai/172.512
+ai/1620,450.013,Standeskommissionsbeschluss über den Fonds für Naturschutz,yes,,de,cantons/ai/450.013
+ai/1621,211.601,Standeskommissionsbeschluss über die Gebühren für Geodaten und Geodienste,yes,,de,cantons/ai/211.601
+ai/1627,413.920,Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen,yes,,de,cantons/ai/413.920
+ai/1629,413.921,Grossratsbeschluss für den Beitritt zur Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV),yes,,de,cantons/ai/413.921
+ai/1631,700.015,Standeskommissionsbeschluss über die Baubewilligungspflicht von Solaranlagen,yes,,de,cantons/ai/700.015
+ai/1634,658.010,Verordnung zum Bundesgesetz über die direkte Bundessteuer,yes,,de,cantons/ai/658.010
+ai/1637,172.412,Standeskommissionsbeschluss über die Wahlen der Arbeitgebervertreter in die Verwaltungskommission der Kantonalen Versicherungskasse,yes,,de,cantons/ai/172.412
+ai/1640,611.001,Standeskommissionsbeschluss über die Rechnungslegung,yes,,de,cantons/ai/611.001
+ai/1642,414.940,Interkantonale Vereinbarung über den schweizerischen Hochschulbereich,yes,,de,cantons/ai/414.940
+ai/1643,414.941,Grossratsbeschluss für den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich,yes,,de,cantons/ai/414.941
+ai/1645,211.920,"Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und Appenzell I. Rh. betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen",yes,,de,cantons/ai/211.920
+ai/1647,922.201,Standeskommissionsbeschluss über den Treffsicherheitsnachweis,yes,,de,cantons/ai/922.201
+ai/1650,640.012,Standeskommissionsbeschluss zur vorläufigen Umsetzung des Bundesgesetzes über die Steuerreform und AHV-Finanzierung,yes,,de,cantons/ai/640.012/lexfind-1650
+ai/1652,700.911,Grossratsbeschluss für den Beitritt zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB),yes,,de,cantons/ai/700.911
+ai/1653,700.910,Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe,yes,,de,cantons/ai/700.910
+ai/1654,700.910_A1,"Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe, Anhang 1: Begriffe und Messweisen",no,,de,cantons/ai/700.910_A1
+ai/1655,700.910_A2,"Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe, Anhang 1: Skizzen",no,,de,cantons/ai/700.910_A2
+ai/1656,741.012,Standeskommissionsbeschluss über das gebührenpflichtige Parkieren,yes,,de,cantons/ai/741.012
+ai/1657,702.010,Einführungsverordnung zum Bundesgesetz über Zweitwohnungen,yes,,de,cantons/ai/702.010
+ai/1658,160.011,Standeskommissionsbeschluss über die Beitragsleistung an die Kosten der Bezirke für die eidgenössischen Abstimmungen,yes,,de,cantons/ai/160.011
+ai/1659,801.302,Standeskommissionsbeschluss über den Fonds für Alterseinrichtungen im Feuerschaukreis,yes,,de,cantons/ai/801.302
+ai/1660,900.020,Verordnung über Regionalpolitik,yes,,de,cantons/ai/900.020
+ai/1661,900.012,Standeskommissionsbeschluss über die Wirtschaftsförderung,yes,,de,cantons/ai/900.012
+ai/1662,450.014,Standeskommissionsbeschluss über die Naturschutzbeiträge,yes,,de,cantons/ai/450.014
+ai/1663,180.302,Vertrag über die staatskirchenrechtliche Stellung von in Oberegg wohnhaften Angehörigen der Evangelischen Kirchgemeinde Altstätten,yes,,de,cantons/ai/180.302
+ai/1664,000.002,Systematisches Inhaltsverzeichnis,no,,de,cantons/ai/000.002
+ai/1665,811.911,Grossratsbeschluss über den Beitritt zur Weiterbildungsfinanzierungsvereinbarung,yes,,de,cantons/ai/811.911
+ai/1666,172.316,Reglement über Spesen und weitere Vergütungen,yes,,de,cantons/ai/172.316
+ai/1667,817.212,Standeskommissionsbeschluss über die Entschädigungen und Gebühren im Veterinärwesen,yes,,de,cantons/ai/817.212
+ai/1668,160.110,Verordnung über das Initiativverfahren,yes,,de,cantons/ai/160.110
+ai/1669,172.317,Reglement über die Aus- und Weiterbildung,yes,,de,cantons/ai/172.317
+ai/167,418,Grossratsbeschluss betreffend die Unterzeichung des Ostschweizerischen Schulabkommens,no,2006-10-23,de,cantons/ai/418
+ai/1670,821.002,Standeskommissionsbeschluss über den Normalarbeitsvertrag für hauswirtschaftliche Arbeitsverhältnisse,yes,,de,cantons/ai/821.002
+ai/1672,700.016,Standeskommissionsbeschluss über die Marktwert- und Bodenmehrwertschätzung,yes,,de,cantons/ai/700.016
+ai/1673,412.911,Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte (HBV),yes,,de,cantons/ai/412.911
+ai/1675,685.000,Gesetz über die Nutzung des Untergrundes,yes,,de,cantons/ai/685.000
+ai/1676,685.010,Verordnung über die Nutzung des Untergrundes,yes,,de,cantons/ai/685.010
+ai/1678,810.012,Standeskommissionsbeschluss über die Entschädigung der Organe des Gesundheitszentrums Appenzell,yes,,de,cantons/ai/810.012
+ai/1679,412.910,Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte,yes,,de,cantons/ai/412.910
+ai/1681,414.960,Vereinbarung über die Ost - Ostschweizer Fachhochschule,yes,,de,cantons/ai/414.960
+ai/1683,414.961,Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Ost - Ostschweizer Fachhochschule,yes,,de,cantons/ai/414.961
+ai/1684,741.013,Standeskommissionsbeschluss über die Verwendung des Überschusses aus der Strassenrechnung,yes,,de,cantons/ai/741.013
+ai/1686,172.513,Gebührentarif,yes,,de,cantons/ai/172.513
+ai/1688,175.610,Fusionsverordnung,yes,,de,cantons/ai/175.610
+ai/1690,832.011,Standeskommissionsbeschluss über die Kontrolle der Einhaltung der Versicherungspflicht,yes,,de,cantons/ai/832.011
+ai/175,500b,Standeskommissionsbeschluss betreffend Anwendung von Zwangsmassnahmen beim Vollzug von Ausweisungsverfügungen,no,,de,cantons/ai/500b
+ai/185,160,Standeskommissionsbeschluss betreffend die Entschädigung der Preisrichter an Viehschauen,no,2003-07-01,de,cantons/ai/160
+ai/203,461.2,Standeskommissionsbeschluss betreffend die Lehrpensen am Gymnasium Appenzell,no,2006-08-14,de,cantons/ai/461.2
+ai/228,370,Vertrag zwischen der Regierung des Kantons Appenzell I. Rh. einerseits und der Regierung des Kantons Freiburg anderseits betreffend Unterbringung von administrativ Versorgten in den freiburgischen Anstalten Bellechasse,no,,de,cantons/ai/370
+ai/238,459.1,Vertrag betreffend das Lehrerseminar Rickenbach,no,,de,cantons/ai/459.1
+ai/266,366,Vertrag zwischen der Regierung des Kantons Appenzell A. Rh. und der Standeskommission des Kantons Appenzell I. Rh. betreffend Unterbringung von Strafgefangenen und Zwangsarbeitern,no,2006-12-12,de,cantons/ai/366
+ai/314,369,Vertrag zwischen den Kantonen Bern und Appenzell I. Rh. betreffend Unterbringung der Gefangenen des Kantons Appenzell I. Rh. in der Strafanstalt Witzwil,no,,de,cantons/ai/369
+ai/32183,725.000,Strassengesetz,yes,,de,cantons/ai/725.000
+ai/32237,923.013,Standeskommissionsbeschluss über die Fischerei,yes,,de,cantons/ai/923.013
+ai/323,264,Verordnung über das Verfahren zur Durchsetzung des Gegendarstellungsrechtes im Persönlichkeitsschutz,no,2006-06-23,de,cantons/ai/264
+ai/32377,730.011,Standeskommissionsbeschluss zur Energieverordnung,yes,,de,cantons/ai/730.011
+ai/32441,120.001,Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona-Pandemie,no,2024-08-13,de,cantons/ai/120.001
+ai/32488,414.911,Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung,no,,de,cantons/ai/414.911/lexfind-32488
+ai/32493,414.910,Interkantonale Universitätsvereinbarung,no,,de,cantons/ai/414.910/lexfind-32493
+ai/32497,211.610,Vermessungsverordnung,no,2011-07-01,de,cantons/ai/211.610/lexfind-32497
+ai/32498,412.013,Landesschulkommissionsbeschluss betreffend die Abgabe von Lehrmitteln am Gymnasium Appenzell,no,2007-08-01,de,cantons/ai/412.013/lexfind-32498
+ai/32499,413.011,Standeskommissionsbeschluss über die Berufsbildung,no,2008-05-26,de,cantons/ai/413.011/lexfind-32499
+ai/32501,640.012,Standeskommissionsbeschluss zur vorläufigen Umsetzung des Bundesgesetzes über die steuerliche Behandlung der berufsorientierten Aus- und Weiterbildungskosten,no,2020-01-01,de,cantons/ai/640.012/lexfind-32501
+ai/32502,247,Verordnung über die berufliche Vorsorge,no,2007-03-01,de,cantons/ai/247
+ai/32503,935.533,Standeskommissionsbeschluss über die Verwendung und Verteilung der Sport-Toto-Gewinnanteile,no,,de,cantons/ai/935.533/lexfind-32503
+ai/32505,811.004,Standeskommissionsbeschluss über die Amtsdauer der Mitglieder des Spitalrates --> 810.011,no,,de,cantons/ai/811.004/lexfind-32505
+ai/32506,800.011,Standeskommissionsbeschluss betreffend vorläufige Umsetzung der Bundesgesetzgebung zum Passivraucherschutz,no,2010-06-14,de,cantons/ai/800.011/lexfind-32506
+ai/32507,550.910,Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen --> 340.920,no,,de,cantons/ai/550.910/lexfind-32507
+ai/32508,550.911,Grossratsbeschluss über den Beitritt zum Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen --> 340.921,no,,de,cantons/ai/550.911/lexfind-32508
+ai/32520,172.318,Standeskommissionsbeschluss über Personalregelungen in der Corona-Krise,no,2022-02-17,de,cantons/ai/172.318
+ai/32566,411.013,Landesschulkommissionsbeschluss zum Schulbetrieb der Volksschule während der Corona-Pandemie,no,2022-06-30,de,cantons/ai/411.013/lexfind-32566
+ai/32590,412.017,Landesschulkommissionsbeschluss über Besonderheiten im Schulbetrieb am Gymnasium St.Antonius aufgrund der Corona-Pandemie,no,2024-09-25,de,cantons/ai/412.017
+ai/32653,120.002,Standeskommissionsbeschluss über ausserordentliche Urnenabstimmungen,no,2021-02-16,de,cantons/ai/120.002
+ai/33104,913.021,Standeskommissionsbeschluss zur Verordnung über Beiträge an den Unterhalt von Strassen und Seilbahnen,yes,,de,cantons/ai/913.021
+ai/33236,935.546,Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen vom 20. Mai 2019,yes,,de,cantons/ai/935.546
+ai/33237,935.545,Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen,yes,,de,cantons/ai/935.545
+ai/33238,935.541,Grossratsbeschluss über den Beitritt zum Gesamtschweizerischen Geldspielkonkordat vom 20. Mai 2019,yes,,de,cantons/ai/935.541
+ai/33239,935.540,Gesamtschweizerisches Geldspielkonkordat,yes,,de,cantons/ai/935.540
+ai/33289,810.014,Arbeitszeitreglement,yes,,de,cantons/ai/810.014
+ai/33342,160.020,Verordnung über ausserordentliche Urnenabstimmungen,yes,,de,cantons/ai/160.020
+ai/33348,160.021,Standeskommissionsbeschluss zur Verordnung über ausserordentliche Urnenabstimmungen,no,2022-06-14,de,cantons/ai/160.021
+ai/33358,810.013,Personalregelungen für das Kantonale Spital und das Pflegeheim Appenzell,yes,,de,cantons/ai/810.013
+ai/33541,922.102,Standeskommissionsbeschluss über die Jagd,yes,,de,cantons/ai/922.102
+ai/33581,726.921,Grossratsbeschluss zum Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen,yes,,de,cantons/ai/726.921
+ai/33582,726.920,Interkantonale Vereinbarung über das öffentliche Beschaffungswesen,yes,,de,cantons/ai/726.920
+ai/33677,172.113,Geschäftsreglement der Standeskommission,yes,,de,cantons/ai/172.113
+ai/33678,211.621,Standeskommissionsbeschluss über den Zugriff auf Grundbuchdaten,yes,,de,cantons/ai/211.621
+ai/33679,832.012,Standeskommissionsbeschluss über die Zulassung zur Leistungserbringung zulasten der obligatorischen Krankenpflegeversicherung,yes,,de,cantons/ai/832.012
+ai/33844,922.103,Standeskommissionsbeschluss über die Regulierung von Steinböcken,yes,,de,cantons/ai/922.103
+ai/33845,413.012,Standeskommissionsbeschluss über den Fonds für die Appenzeller Lehre,yes,,de,cantons/ai/413.012
+ai/33847,550.912,Vereinbarung über die interkantonalen Polizeieinsätze,yes,,de,cantons/ai/550.912
+ai/33994,411.015,Standeskommissionsbeschluss über die schulergänzende Betreuung,yes,,de,cantons/ai/411.015
+ai/33995,916.610,Weinverordnung,yes,,de,cantons/ai/916.610
+ai/33996,916.611,Standeskommissionsbeschluss zur Weinverordnung,yes,,de,cantons/ai/916.611
+ai/34057,963.113,Kaminfegerordnung,yes,,de,cantons/ai/963.113
+ai/34064,814.710,Einführungsverordnung zur Bundesgesetzgebung über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall,yes,,de,cantons/ai/814.710
+ai/34066,726.100,Einführungsgesetz über das öffentliche Beschaffungswesen,yes,,de,cantons/ai/726.100
+ai/34067,726.110,Verordnung zum Einführungsgesetz über das öffentliche Beschaffungswesen,yes,,de,cantons/ai/726.110
+ai/34299,520.020,Verordnung über die Schutzdienstpflichtverlängerung,yes,,de,cantons/ai/520.020
+ai/34659,910.212,Standeskommissionsbeschluss über den kantonalen Herdenschutz,yes,,de,cantons/ai/910.212/lexfind-34659
+ai/34660,211.460,Verordnung über die elektronische Überwachung im Zivilrecht,yes,,de,cantons/ai/211.460
+ai/34816,811.004,Standeskommissionsbeschluss über die Förderung der Pflegeausbildung,yes,,de,cantons/ai/811.004/lexfind-34816
+ai/34929,640.013,Standeskommissionsbeschluss zur vorläufigen Umsetzung des Bundesgesetzes über die Besteuerung von Leibrenten und ähnlichen Vorsorgeformen vom 17. Juni 2022,yes,,de,cantons/ai/640.013
+ai/34952,916.420,Tiergesundheitsverordnung,yes,,de,cantons/ai/916.420
+ai/34991,916.421,Standeskommissionsbeschluss zur Tiergesundheitsverordnung,yes,,de,cantons/ai/916.421
+ai/350,461.4,Standeskommissionsbeschluss betreffend die Besoldung der Lehrer am Gymnasium Appenzell,no,2006-08-14,de,cantons/ai/461.4
+ai/35051,172.114,Register der Unterschriftsberechtigungen,yes,,de,cantons/ai/172.114
+ai/35089,922.012,Wildruheverordnung,yes,,de,cantons/ai/922.012
+ai/35230,172.121,Standeskommissionsbeschluss über die Aufbewahrung und Archivierung von Daten,yes,,de,cantons/ai/172.121
+ai/35231,640.014,Standeskommissionsbeschluss zur vorläufigen Umsetzung des Bundesgesetzes über die Besteuerung der Telearbeit im internationalen Verhältnis,yes,,de,cantons/ai/640.014
+ai/35232,211.914,"Gebührenreglement der BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin",yes,,de,cantons/ai/211.914
+ai/35334,741.014,Standeskommissionsbeschluss über die Schiffsführerausweise,yes,,de,cantons/ai/741.014
+ai/35507,818.210,Einführungsverordnung zur Bundesgesetzgebung über Tabakprodukte und elektronische Zigaretten,yes,,de,cantons/ai/818.210
+ai/357,501,Polizei-Verordnung für den Kanton Appenzell I. Rh.,no,2006-06-26,de,cantons/ai/501
+ai/393,368,Vertrag zwischen den Kantonen Bern und Appenzell I. Rh. betreffend Unterbringung der administrativ internierten Männer des Kantons Appenzell I. Rh. in der Arbeitsanstalt St. Johannsen,no,,de,cantons/ai/368
+ai/421,622,Grossratsbeschluss betreffend die Festsetzung des Steuerwertes der Grundstücke,no,,de,cantons/ai/622
+ai/441,479,Kantonale Vollziehungsverordnung zum Bundesgesetz vom 28. September 1962 über das Filmwesen (Filmgesetz),no,2006-10-23,de,cantons/ai/479
+ai/459,552,Verordnung über die kantonale Rechtspflege in Militärversicherungssachen,no,2006-10-23,de,cantons/ai/552
+ai/497,576,Standeskommissionsbeschluss über die baulichen Massnahmen im Zivilschutz,no,,de,cantons/ai/576
+ai/506,623,"Grossratsbeschluss betreffend die Festsetzung des Steuerwertes landwirtschaftlicher Grundstücke, die nach Erwerbsgrund oder Eigentumsausübung der Kapitalanlage oder Spekulation dienen",no,,de,cantons/ai/623
+ai/512,461.1,Standeskommissionsbeschluss betreffend die Stellenpläne am Gymnasium Appenzell,no,2006-08-14,de,cantons/ai/461.1
+ai/518,105a,Grossratsbeschluss betreffend Genehmigung der Grenzverlegung zwischen den Schulgemeinden Appenzell und Enggenhütten,no,,de,cantons/ai/105a
+ai/535,522,Vollziehungsverordnung über die Ausübung des Handels mit Wein,no,2006-10-23,de,cantons/ai/522
+ai/555,459.2.1,Grossratsbeschluss betreffend Unterzeichnung der Vereinbarung über Schulbeiträge an die Träger Höherer Technischer Lehranstalten,no,,de,cantons/ai/459.2.1
+ai/575,435,Vereinbarung über eine gemeinsame Aufnahmeprüfung und Probezeit für das Gymnasium Appenzell und die Sekundarschulen des Kantons Appenzell I. Rh.,no,,de,cantons/ai/435
+ai/608,561,Übereinkommen zwischen den Kantonen Appenzell A. Rh. und Appenzell I. Rh. bezüglich des Scheibenstandes der Gemeinde Bühler,no,,de,cantons/ai/561
+ai/616,457,Standeskommissionsbeschluss betreffend Schulordnung für die Landwirtschaftliche Berufsschule Appenzell,no,,de,cantons/ai/457
+ai/620,505,Standeskommissionsbeschluss betreffend den Gebrauch der Schusswaffe durch die Polizei,no,,de,cantons/ai/505
+ai/656,461.3,Standeskommissionsbeschluss betreffend den Ferienanspruch der Lehrer am Gymnasium Appenzell,no,2006-08-14,de,cantons/ai/461.3
+ai/669,550.000,Polizeigesetz,yes,,de,cantons/ai/550.000
+ai/670,400.920,Interkantonale Fachschulvereinbarung,no,,de,cantons/ai/400.920
+ai/671,810.000,Gesetz über das Gesundheitszentrum Appenzell,yes,,de,cantons/ai/810.000
+ai/672,730.000,Energiegesetz,yes,,de,cantons/ai/730.000
+ai/674,810.010,Verordnung über das Gesundheitszentrum Appenzell,yes,,de,cantons/ai/810.010
+ai/678,648.924,Gegenrechtsvereinbarung zwischen den Kantonen Appenzell I. Rh. und St. Gallen über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer,yes,,de,cantons/ai/648.924
+ai/680,911.000,Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht,yes,,de,cantons/ai/911.000
+ai/681,910.211,Standeskommissionsbeschluss über Qualität und Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft,yes,,de,cantons/ai/910.211
+ai/682,351.911,Grossratsbeschluss betreffend Beitritt zum Konkordat über die Rechtshilfe und die Interkantonale Zusammenarbeit in Strafsachen,yes,,de,cantons/ai/351.911
+ai/683,935.521,Standeskommissionsbeschluss betreffend Spielautomaten und Spiellokale,no,2008-05-26,de,cantons/ai/935.521
+ai/684,175.220,Grossratsbeschluss über die Grenzbeschriebe der Bezirke des inneren Landesteiles des Kantons Appenzell I.Rh.,yes,,de,cantons/ai/175.220
+ai/685,837.000,Gesetz über die Arbeitsvermittlung und die Arbeitslosenversicherung,yes,,de,cantons/ai/837.000
+ai/687,845.010,Verordnung über Wohnbau- und Eigentumsförderung,yes,,de,cantons/ai/845.010
+ai/690,844.010,Verordnung über die Unterstützung von Wohnbausanierungen,yes,,de,cantons/ai/844.010
+ai/692,700.020,Grossratsbeschluss über die Anerkennung von privatrechtlichen Institutionen,no,2013-01-01,de,cantons/ai/700.020
+ai/693,817.210,Verordnung über die Fleischhygiene,no,2024-01-01,de,cantons/ai/817.210
+ai/696,822.001,Übereinkommen zwischen der Regierung des Kantons Appenzell I. Rh. und dem Schweizerischen Verein von Dampfkessel-Besitzern in Zürich über den Vollzug des kantonalen Standeskommissionsbeschlusses betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen,no,2015-01-01,de,cantons/ai/822.001
+ai/697,640.000,Steuergesetz,yes,,de,cantons/ai/640.000
+ai/708,916.310,"Verordnung über die Viehzucht, den Viehabsatz und die Unterstützung von Viehversicherungen",yes,,de,cantons/ai/916.310
+ai/710,175.210,"Verordnung über die Grenzen der Bezirke, der Schul- und Kirchgemeinden sowie der Feuerschaugemeinde Appenzell",yes,,de,cantons/ai/175.210
+ai/711,963.111,Standeskommissionsbeschluss über die Verwendung des Feuerwehrfonds,yes,,de,cantons/ai/963.111
+ai/714,415.011,Standeskommissionsbeschluss zur Sportverordnung,yes,,de,cantons/ai/415.011
+ai/719,312.000,Einführungsgesetz zur Schweizerischen Strafprozessordnung,yes,,de,cantons/ai/312.000
+ai/725,822.210,Verordnung über die Öffnung von Verkaufsgeschäften an öffentlichen Ruhetagen,yes,,de,cantons/ai/822.210
+ai/727,913.010,Verordnung über Strukturverbesserungen und soziale Begleitmassnahmen in der Landwirtschaft,yes,,de,cantons/ai/913.010
+ai/730,442.000,Gesetz über die Errichtung einer Stiftung «Pro Innerrhoden»,yes,,de,cantons/ai/442.000
+ai/731,411.010,Schulverordnung,yes,,de,cantons/ai/411.010
+ai/734,411.013,Standeskommissionsbeschluss betreffend das fakultative zehnte Schuljahr,no,2008-05-26,de,cantons/ai/411.013/lexfind-734
+ai/735,550.911,Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit,yes,,de,cantons/ai/550.911/lexfind-735
+ai/736,831.220,"Verordnung über ausserordentliche Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",no,2008-01-01,de,cantons/ai/831.220
+ai/737,340.001,Standeskommissionsbeschluss über das Kantonsgefängnis,yes,,de,cantons/ai/340.001
+ai/741,640.011,Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung,yes,,de,cantons/ai/640.011
+ai/746,721.010,Wasserbauverordnung,yes,,de,cantons/ai/721.010
+ai/749,660.010,Einführungsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe,yes,,de,cantons/ai/660.010
+ai/751,170.010,Behördenverordnung,yes,,de,cantons/ai/170.010
+ai/755,414.911,Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Fachhochschulvereinbarung (FHV),yes,,de,cantons/ai/414.911/lexfind-755
+ai/759,916.410,Tierseuchenverordnung,no,2025-01-01,de,cantons/ai/916.410
+ai/762,412.013,Weisung des Erziehungsdepartements betreffend die Aufnahme von Schülern an das Gymnasium Appenzell,yes,,de,cantons/ai/412.013/lexfind-762
+ai/764,836.010,Verordnung über die Familienzulagen,yes,,de,cantons/ai/836.010
+ai/767,502.011,Standeskommissionsbeschluss betreffend die Beschlagnahme von Waffen,no,,de,cantons/ai/502.011
+ai/768,520.000,Einführungsgesetz zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz sowie zum Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten,yes,,de,cantons/ai/520.000
+ai/769,814.101,Standeskommissionsbeschluss über Abfallbewirtschaftung und Gebührenbezug,yes,,de,cantons/ai/814.101
+ai/773,817.211,Standeskommissionsbeschluss über Entschädigungen und Gebühren zur Verordnung über die Fleischhygiene,no,2018-01-01,de,cantons/ai/817.211
+ai/775,648.925,Gegenrechtsvereinbarung zwischen den Kantonen Appenzell I. Rh. und Uri über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer,yes,,de,cantons/ai/648.925
+ai/777,935.111,Standeskommissionsbeschluss über den Fonds für die Tourismusförderung,yes,,de,cantons/ai/935.111
+ai/778,175.240,Grossratsbeschluss über Grenzbeschriebe der Kirchgemeinden des Kantons Appenzell I. Rh.,yes,,de,cantons/ai/175.240
+ai/780,280.100,Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs,yes,,de,cantons/ai/280.100
+ai/781,818.410,Verordnung über das Bestattungswesen,yes,,de,cantons/ai/818.410
+ai/782,822.020,Verordnung zum Bundesgesetz über die Heimarbeit,yes,,de,cantons/ai/822.020
+ai/784,910.210,Verordnung über Qualität und Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft,yes,,de,cantons/ai/910.210
+ai/786,413.000,Einführungsgesetz zum Bundesgesetz über die Berufsbildung,yes,,de,cantons/ai/413.000
+ai/787,951.310,Verordnung über die Schaffung eines kantonalen Bürgschaftsfonds,no,2007-03-26,de,cantons/ai/951.310
+ai/788,177.101,Geschäftsordnung der Anwaltskammer,yes,,de,cantons/ai/177.101
+ai/791,400.930,Interkantonale Fachhochschulvereinbarung (FHV) ab 2005,no,,de,cantons/ai/400.930
+ai/792,831.210,"Verordnung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",no,2008-04-27,de,cantons/ai/831.210
+ai/794,211.701,Standeskommissionsbeschluss über die Stiftungsaufsicht,yes,,de,cantons/ai/211.701
+ai/796,935.520,Verordnung betreffend Spielautomaten und Spiellokale,no,2008-06-16,de,cantons/ai/935.520
+ai/797,912.010,Verordnung über Investitionshilfe für Berggebiete,no,2016-10-24,de,cantons/ai/912.010
+ai/798,160.010,Verordnung über die Urnenabstimmungen,yes,,de,cantons/ai/160.010
+ai/801,922.011,Standeskommissionsbeschluss über die Hege des Wildes,yes,,de,cantons/ai/922.011
+ai/802,351.910,Konkordat über die Rechtshilfe und die Interkantonale Zusammenarbeit in Strafsachen,yes,,de,cantons/ai/351.910
+ai/804,800.010,Verordnung zum Gesundheitsgesetz,yes,,de,cantons/ai/800.010
+ai/805,211.450,Verordnung über die Schätzung von Grundstücken,yes,,de,cantons/ai/211.450
+ai/807,211.400,Gesetz über die Verpfändung der Liegenschaften,yes,,de,cantons/ai/211.400
+ai/809,411.011,Standeskommissionsbeschluss zum Schulgesetz,yes,,de,cantons/ai/411.011
+ai/817,850.010,Verordnung über die öffentliche Sozialhilfe,yes,,de,cantons/ai/850.010
+ai/818,701.010,Grossratsbeschluss betreffend Genehmigung des kantonalen Richtplanes,no,,de,cantons/ai/701.010
+ai/819,640.010,Steuerverordnung,yes,,de,cantons/ai/640.010
+ai/823,822.002,Standeskommissionsbeschluss betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen,no,2014-09-16,de,cantons/ai/822.002
+ai/824,172.310,Personalverordnung,yes,,de,cantons/ai/172.310
+ai/826,671.910,Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen,yes,,de,cantons/ai/671.910
+ai/829,801.300,Gesetz über die öffentliche Altershilfe,yes,,de,cantons/ai/801.300
+ai/831,814.311,Standeskommissionsbeschluss über Abwasserbehandlung und Gebührenbezug,yes,,de,cantons/ai/814.311
+ai/833,922.010,Verordnung zum Jagdgesetz,yes,,de,cantons/ai/922.010
+ai/838,173.000,Gerichtsorganisationsgesetz,yes,,de,cantons/ai/173.000
+ai/841,450.012,Standeskommissionsbeschluss über die Errichtung von Pflanzenschutzgebieten,yes,,de,cantons/ai/450.012
+ai/843,744.301,Standeskommissionsbeschluss zur eidg. Automobilkonzessionsverordnung,yes,,de,cantons/ai/744.301
+ai/844,171.310,Grossratsbeschluss über die Amtszeitbeschränkung,no,2022-01-01,de,cantons/ai/171.310
+ai/847,832.010,Verordnung zum Bundesgesetz über die Krankenversicherung,yes,,de,cantons/ai/832.010
+ai/848,648.910,Grossratsbeschluss über eine Gegenrechtserklärung an den Kanton Bern betreffend die Befreiung von der Erbschafts- und Vermächtnissteuer,yes,,de,cantons/ai/648.910
+ai/851,142.210,Verordnung über das Asylwesen,yes,,de,cantons/ai/142.210
+ai/852,726.911,Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen,yes,,de,cantons/ai/726.911
+ai/854,142.211,Standeskommissionsbeschluss über die Betreuung schutzsuchender Ausländer in ausserordentlichen Lagen,yes,,de,cantons/ai/142.211
+ai/858,935.110,Tourismusförderungsverordnung,yes,,de,cantons/ai/935.110
+ai/861,740.300,Gesetz über den öffentlichen Verkehr,yes,,de,cantons/ai/740.300
+ai/862,172.250,Verordnung zum Bundesgesetz über die Gleichstellung von Frau und Mann,no,2012-06-18,de,cantons/ai/172.250
+ai/863,923.010,Fischereiverordnung,yes,,de,cantons/ai/923.010
+ai/866,600.000,Landsgemeindebeschluss betreffend den Übergang des Vermögens des Inneren Landes und des Äusseren Landes,yes,,de,cantons/ai/600.000
+ai/868,442.101,Standeskommissionsbeschluss über die Verwaltung der Innerrhoder Kunststiftung,yes,,de,cantons/ai/442.101
+ai/870,916.351,Standeskommissionsbeschluss über die Benutzung der Marke «Appenzeller Milch»,yes,,de,cantons/ai/916.351
+ai/871,655.911,Vereinbarung zwischen dem Regierungsrat des Kantons St. Gallen und der Standeskommission des Kantons Appenzell I. Rh. betreffend Befreiung gemeinnütziger juristischer Personen von den direkten Staats- und Gemeindesteuern,no,2007-05-15,de,cantons/ai/655.911
+ai/872,211.501,Standeskommissionsbeschluss über Gebühren beim Erwerb von Grundstücken durch Personen im Ausland,no,2020-01-01,de,cantons/ai/211.501
+ai/873,340.002,Standeskommissionsbeschluss über den tageweisen Strafvollzug und die Halbgefangenschaft,yes,,de,cantons/ai/340.002
+ai/875,836.011,Standeskommissionsbeschluss über die Beiträge an die Aufwendungen für die Ausrichtung der Familienzulagen,yes,,de,cantons/ai/836.011
+ai/880,400.111,Standeskommissionsbeschluss über Beiträge an die Kosten der Zahnbehandlung der Schulkinder,no,,de,cantons/ai/400.111
+ai/882,442.100,Gesetz über die Errichtung einer Innerrhoder Kunststiftung,yes,,de,cantons/ai/442.100
+ai/885,211.620,Verordnung über das Grundbuch,yes,,de,cantons/ai/211.620
+ai/888,400.931,Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Fachhochschulvereinbarung (FHV) ab 2005,no,,de,cantons/ai/400.931
+ai/889,916.131,Standeskommissionsbeschluss über die Bekämpfung des Feuerbrandes,yes,,de,cantons/ai/916.131
+ai/890,814.801,Standeskommissionsbeschluss über den Vollzug der Chemikaliengesetzgebung,yes,,de,cantons/ai/814.801
+ai/891,943.010,Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse,yes,,de,cantons/ai/943.010
+ai/892,814.000,Einführungsgesetz zum Bundesgesetz über den Umweltschutz,yes,,de,cantons/ai/814.000
+ai/895,330.001,Standeskommissionsbeschluss über das Strafregister und die Strafkontrolle,yes,,de,cantons/ai/330.001
+ai/897,501.001,Standeskommissionsbeschluss über die Organisation in ausserordentlichen Lagen,yes,,de,cantons/ai/501.001
+ai/901,221.210,Grossratsbeschluss über kantonale Zusatzbestimmungen betreffend Viehwährschaft,yes,,de,cantons/ai/221.210
+ai/903,322.001,Standeskommissionsbeschluss über die Zuständigkeit im militärischen Disziplinarstrafrecht,yes,,de,cantons/ai/322.001
+ai/905,172.401,Standeskommissionsbeschluss über die Versicherung der Angestellten (Gruppenversicherung),yes,,de,cantons/ai/172.401
+ai/906,916.500,Alpgesetz,yes,,de,cantons/ai/916.500
+ai/907,173.400,Verwaltungsgerichtsgesetz,yes,,de,cantons/ai/173.400
+ai/913,922.000,Jagdgesetz,yes,,de,cantons/ai/922.000
+ai/915,725.310,Verordnung zum Einführungsgesetz zum Bundesgesetz über Fuss- und Wanderwege,yes,,de,cantons/ai/725.310
+ai/917,400.911,Grossratsbeschluss über den Beitritt zum Konkordat über die Schulkoordination,no,,de,cantons/ai/400.911
+ai/919,417.410,Verordnung über die Erwachsenenbildung,yes,,de,cantons/ai/417.410
+ai/921,600.010,Verordnung über das fakultative Finanzreferendum,yes,,de,cantons/ai/600.010
+ai/922,831.010,Verordnung zum Bundesgesetz über die Alters- und Hinterlassenenversicherung,yes,,de,cantons/ai/831.010
+ai/924,921.912,Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (IFM),yes,,de,cantons/ai/921.912
+ai/926,811.001,Standeskommissionsbeschluss über die medizinischen Berufe,yes,,de,cantons/ai/811.001
+ai/928,913.020,Verordnung über Beiträge an den Unterhalt von Strassen und Seilbahnen,yes,,de,cantons/ai/913.020
+ai/930,730.010,Energieverordnung,yes,,de,cantons/ai/730.010
+ai/933,400.910,Konkordat über die Schulkoordination,no,,de,cantons/ai/400.910
+ai/935,941.210,Verordnung über das Eichwesen,yes,,de,cantons/ai/941.210
+ai/936,177.000,Anwaltsgesetz,yes,,de,cantons/ai/177.000
+ai/938,613.000,Finanzausgleichsgesetz,yes,,de,cantons/ai/613.000
+ai/939,818.301,Standeskommissionsbeschluss über die Bäderkontrolle,no,2024-04-02,de,cantons/ai/818.301
+ai/942,180.301,Vertrag über das Verhältnis von Innerrhoder Evangelisch-Reformierten zur Evangelisch-reformierten Landeskirche beider Appenzell und zu Ausserrhoder Kirchgemeinden,yes,,de,cantons/ai/180.301
+ai/945,836.012,Standeskommissionsbeschluss über die Zulagen für im Ausland wohnhafte Kinder,no,2009-01-01,de,cantons/ai/836.012
+ai/947,211.500,Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland,yes,,de,cantons/ai/211.500
+ai/949,413.011,Standeskommissionsbeschluss betreffend Brückenangebote,yes,,de,cantons/ai/413.011/lexfind-949
+ai/955,685.910,Konkordat über die Schürfung und Ausbeutung von Erdöl,no,2014-12-01,de,cantons/ai/685.910
+ai/956,172.410,Verordnung über die Kantonale Versicherungskasse,yes,,de,cantons/ai/172.410
+ai/957,173.700,Konkordat über die Schiedsgerichtsbarkeit,yes,,de,cantons/ai/173.700
+ai/958,211.430,Verordnung über die Viehverpfändung,yes,,de,cantons/ai/211.430
+ai/959,502.010,"Einführungsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition",yes,,de,cantons/ai/502.010
+ai/962,550.910,Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit,yes,,de,cantons/ai/550.910/lexfind-962
+ai/965,740.301,Standeskommissionsbeschluss über die Bezirkskosten für den öffentlichen Verkehr,yes,,de,cantons/ai/740.301
+ai/967,700.000,Baugesetz,yes,,de,cantons/ai/700.000
+ai/970,412.011,Standeskommissionsbeschluss zur Gymnasialverordnung,yes,,de,cantons/ai/412.011
+ai/979,446.001,Standeskommissionsbeschluss über die Herausgabe einer Reihe „Innerrhoder Schriften“,yes,,de,cantons/ai/446.001
+ai/980,823.110,Verordnung über die steuerbegünstigten Arbeitsbeschaffungsreserven,no,2018-12-03,de,cantons/ai/823.110
+ai/981,132.100,Grossratsbeschluss über die Landesteile,yes,,de,cantons/ai/132.100
+ai/982,446.000,Kulturgesetz,yes,,de,cantons/ai/446.000
+ai/983,416.910,Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung,yes,,de,cantons/ai/416.910
+ai/987,831.411,Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht --> 211.911,no,,de,cantons/ai/831.411
+ai/988,943.011,Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse (IVTH),yes,,de,cantons/ai/943.011
+ai/990,850.000,Gesetz über die öffentliche Sozialhilfe,yes,,de,cantons/ai/850.000
+ai/992,935.100,Tourismusförderungsgesetz,yes,,de,cantons/ai/935.100
+ai/995,450.011,Standeskommissionsbeschluss über die Denkmalpflege,yes,,de,cantons/ai/450.011
+ai/997,411.012,Landesschulkommissionsbeschluss zum Schulgesetz,yes,,de,cantons/ai/411.012

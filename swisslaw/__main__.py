@@ -1,0 +1,62 @@
+"""Command line: python3 -m swisslaw <command>
+
+  sources                              list the sources and whether each is due
+  sync [--due | --source S ...] [--budget-minutes M] [--no-catalog] [--full] [--limit N]
+                                       refresh catalogs and fetch new versions
+  build                                rebuild the `laws` branch from the recorded versions
+  coverage                             write data/coverage.json and COVERAGE.md
+  text JURISDICTION NUMBER LANG [--on YYYY-MM-DD]
+                                       print one act's text (from the `laws` branch)
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+
+from . import corpus, coverage, history, sync
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(prog="swisslaw")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("sources")
+    s = sub.add_parser("sync")
+    s.add_argument("--due", action="store_true", help="only the sources whose turn it is (data/schedule.json)")
+    s.add_argument("--source", action="append", default=[], help="fedlex or cantons/<ct>; repeatable")
+    s.add_argument("--budget-minutes", type=float, default=330)
+    s.add_argument("--no-catalog", action="store_true", help="fetch pending versions without refreshing the catalog")
+    s.add_argument("--full", action="store_true", help="full catalog refresh for cantons")
+    s.add_argument("--limit", type=int, help="fetch at most N versions per source")
+    sub.add_parser("build")
+    sub.add_parser("coverage")
+    t = sub.add_parser("text")
+    t.add_argument("jurisdiction")
+    t.add_argument("number")
+    t.add_argument("lang")
+    t.add_argument("--on")
+    a = ap.parse_args(argv)
+
+    if a.cmd == "sources":
+        d = set(sync.due())
+        for src in sync.all_sources():
+            print(src, "due" if src in d else "-")
+    elif a.cmd == "sync":
+        srcs = a.source or (sync.due() if a.due else sync.all_sources())
+        rep = sync.sync(srcs, a.budget_minutes, catalog=not a.no_catalog, full=a.full, limit=a.limit)
+        print(json.dumps(rep, indent=1))
+    elif a.cmd == "build":
+        print(json.dumps(history.build(), indent=1))
+    elif a.cmd == "coverage":
+        print(json.dumps(coverage.write()["total"], indent=1))
+    elif a.cmd == "text":
+        out = corpus.text(a.jurisdiction, a.number, a.lang, on=a.on)
+        if out is None:
+            print("not found", file=sys.stderr)
+            return 1
+        sys.stdout.write(out)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

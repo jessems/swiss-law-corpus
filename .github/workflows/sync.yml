@@ -1,0 +1,66 @@
+name: Sync laws
+
+# Daily. Each source runs on its own cadence (data/schedule.json: Fedlex every day, each canton every
+# 7 days), so a daily run only syncs the sources that are due. A run stops fetching after its time
+# budget and the next run continues where it stopped (pending versions are recorded in data/versions/).
+on:
+  schedule:
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "One source to sync now (fedlex or cantons/<ct>); empty = the due ones"
+        required: false
+        default: ""
+      budget:
+        description: "Minutes of fetching"
+        required: false
+        default: "300"
+
+concurrency:
+  group: corpus-write
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Local laws branch (holds every recorded text)
+        run: git fetch origin laws:laws || echo "no laws branch yet"
+      - name: pdftotext
+        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+      - name: Tests
+        run: python3 -m unittest discover -s tests
+      - name: Sync
+        run: |
+          if [ -n "${{ github.event.inputs.source }}" ]; then
+            python3 -m swisslaw sync --source "${{ github.event.inputs.source }}" --budget-minutes "${{ github.event.inputs.budget || 300 }}"
+          else
+            python3 -m swisslaw sync --due --budget-minutes "${{ github.event.inputs.budget || 300 }}"
+          fi
+      - name: Rebuild the dated history
+        run: python3 -m swisslaw build
+      - name: Coverage
+        run: python3 -m swisslaw coverage
+      - name: Publish
+        run: |
+          git config user.name "swiss-law-corpus bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # laws first: the tables on main name blobs that only the laws branch holds
+          if git rev-parse -q --verify refs/remotes/origin/laws >/dev/null; then
+            git push --force-with-lease=laws:refs/remotes/origin/laws origin laws
+          else
+            git push origin laws
+          fi
+          git add data COVERAGE.md
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Sync $(date -u +%F): $(python3 -c 'import json;t=json.load(open("data/coverage.json"))["total"];print(f"{t[\"versions_with_text\"]} of {t[\"versions\"]} versions")')"
+            git push origin HEAD:main
+          fi

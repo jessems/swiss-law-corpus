@@ -1,0 +1,83 @@
+{
+ "fedlex": {
+  "every_days": 1
+ },
+ "cantons/zh": {
+  "every_days": 7
+ },
+ "cantons/be": {
+  "every_days": 7
+ },
+ "cantons/lu": {
+  "every_days": 7
+ },
+ "cantons/ur": {
+  "every_days": 7
+ },
+ "cantons/sz": {
+  "every_days": 7
+ },
+ "cantons/ow": {
+  "every_days": 7
+ },
+ "cantons/nw": {
+  "every_days": 7
+ },
+ "cantons/gl": {
+  "every_days": 7
+ },
+ "cantons/zg": {
+  "every_days": 7
+ },
+ "cantons/fr": {
+  "every_days": 7
+ },
+ "cantons/so": {
+  "every_days": 7
+ },
+ "cantons/bs": {
+  "every_days": 7
+ },
+ "cantons/bl": {
+  "every_days": 7
+ },
+ "cantons/sh": {
+  "every_days": 7
+ },
+ "cantons/ar": {
+  "every_days": 7
+ },
+ "cantons/ai": {
+  "every_days": 7
+ },
+ "cantons/sg": {
+  "every_days": 7
+ },
+ "cantons/gr": {
+  "every_days": 7
+ },
+ "cantons/ag": {
+  "every_days": 7
+ },
+ "cantons/tg": {
+  "every_days": 7
+ },
+ "cantons/ti": {
+  "every_days": 7
+ },
+ "cantons/vd": {
+  "every_days": 7
+ },
+ "cantons/vs": {
+  "every_days": 7
+ },
+ "cantons/ne": {
+  "every_days": 7
+ },
+ "cantons/ge": {
+  "every_days": 7
+ },
+ "cantons/ju": {
+  "every_days": 7
+ }
+}
