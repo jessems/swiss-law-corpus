@@ -20,6 +20,7 @@ import io
 import json
 import os
 import subprocess
+import threading
 from pathlib import Path
 
 ROOT = Path(os.environ.get("SWISSLAW_ROOT", Path(__file__).resolve().parent.parent))
@@ -92,14 +93,17 @@ class BlobWriter:
     def __init__(self) -> None:
         self.tmp = ROOT / ".cache" / "blob.tmp"
         self.tmp.parent.mkdir(parents=True, exist_ok=True)
+        self.tmp = self.tmp.with_suffix(f".{os.getpid()}.tmp")
+        self.lock = threading.Lock()
         self.p = subprocess.Popen(["git", "-C", str(ROOT), "hash-object", "-w", "--no-filters", "--stdin-paths"],
                                   stdin=subprocess.PIPE, stdout=subprocess.PIPE)
 
     def write(self, data: bytes) -> str:
-        self.tmp.write_bytes(data)
-        self.p.stdin.write((str(self.tmp) + "\n").encode())
-        self.p.stdin.flush()
-        return self.p.stdout.readline().decode().strip()
+        with self.lock:
+            self.tmp.write_bytes(data)
+            self.p.stdin.write((str(self.tmp) + "\n").encode())
+            self.p.stdin.flush()
+            return self.p.stdout.readline().decode().strip()
 
     def close(self) -> None:
         if self.p.poll() is None:

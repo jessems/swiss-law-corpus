@@ -16,6 +16,7 @@ Standard library only.
 from __future__ import annotations
 
 import os
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -46,6 +47,7 @@ def cache_dir() -> Path:
 
 
 _last: dict[str, float] = {}
+_lock = threading.Lock()
 _robots: dict[str, urllib.robotparser.RobotFileParser] = {}
 
 
@@ -66,15 +68,19 @@ def _check_host(url: str) -> None:
 
 
 def _log(url: str, status: str) -> None:
-    with open(cache_dir() / "reqlog.txt", "a") as f:
+    with _lock, open(cache_dir() / "reqlog.txt", "a") as f:
         f.write(f"{int(time.time())} GET {url} {status}\n")
 
 
 def _wait(host: str) -> None:
-    gap = HOSTS[host][0] - (time.time() - _last.get(host, 0.0))
-    if gap > 0:
-        time.sleep(gap)
-    _last[host] = time.time()
+    """Reserve the next start slot for `host` (thread-safe): requests START at most once per interval,
+    even when several threads wait for slow responses."""
+    with _lock:
+        slot = max(time.time(), _last.get(host, 0.0) + HOSTS[host][0])
+        _last[host] = slot
+    delay = slot - time.time()
+    if delay > 0:
+        time.sleep(delay)
 
 
 def _raw_get(url: str, accept: str, tries: int, timeout: float) -> bytes | None:

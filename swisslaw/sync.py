@@ -8,12 +8,16 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 
 from . import fedlex, lexfind, store
 
 SAVE_EVERY = 200
 MAX_TRIES = 3
+WORKERS = 4
+STOP = threading.Event()   # set on SIGTERM/SIGINT: finish the requests in flight, save, exit
 DEFAULT_SCHEDULE = {"fedlex": {"every_days": 1}} | {lexfind.source(ct): {"every_days": 7} for ct in lexfind.CANTONS}
 
 
@@ -67,21 +71,32 @@ def fetch(src: str, deadline: float, limit: int | None = None) -> dict:
         todo = todo[:limit]
     blobs = store.BlobWriter()
     stats = {"todo": len(todo), "ok": 0, "failed": 0, "absent": 0}
-    try:
-        for i, r in enumerate(todo, 1):
-            if time.time() > deadline:
-                break
-            r["tries"] = str(int(r.get("tries") or 0) + 1)
+
+    def one(r: dict) -> str:
+        if time.time() > deadline or STOP.is_set():
+            return "skipped"
+        r["tries"] = str(int(r.get("tries") or 0) + 1)
+        try:
             fetch_one(r, cat.get(r["key"], {}), blobs)
-            if r["state"] == "ok":
-                r["tries"] = ""
-            stats[r["state"]] = stats.get(r["state"], 0) + 1
-            if i % SAVE_EVERY == 0:
-                store.save_versions(src, rows)
-                print(f"{src}: {i}/{len(todo)} fetched", flush=True)
+        except Exception:  # noqa: BLE001 - one bad file must not stop the run
+            r["state"] = "failed"
+        if r["state"] == "ok":
+            r["tries"] = ""
+        return r["state"]
+
+    # Several requests may be in flight, but net.py starts at most one per second per host:
+    # the workers only hide the time a response takes to arrive and to be converted.
+    try:
+        with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+            for i, state in enumerate(pool.map(one, todo), 1):
+                stats[state] = stats.get(state, 0) + 1
+                if i % SAVE_EVERY == 0:
+                    store.save_versions(src, rows)
+                    print(f"{src}: {i}/{len(todo)} done", flush=True)
     finally:
         blobs.close()
         store.save_versions(src, rows)
+    stats.pop("skipped", None)
     return stats
 
 

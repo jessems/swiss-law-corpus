@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import signal
 import sys
 
 from . import corpus, coverage, history, sync
@@ -36,6 +37,13 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("lang")
     t.add_argument("--on")
     a = ap.parse_args(argv)
+
+    def stop(signum, frame):
+        sync.STOP.set()
+        raise SystemExit(128 + signum)
+
+    signal.signal(signal.SIGTERM, stop)
+    signal.signal(signal.SIGINT, stop)
 
     if a.cmd == "sources":
         d = set(sync.due())
