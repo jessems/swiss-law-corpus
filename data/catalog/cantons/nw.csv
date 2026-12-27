@@ -1,0 +1,816 @@
+key,number,title,in_force,repealed,languages,path
+nw/11959,933.2,Einführungsgesetz zum Bundesgesetz über das Glücksspiel und über die Spielbanken,no,2021-01-01,de,cantons/nw/933.2
+nw/11963,933.11,Vollzugsverordnung zum Gesetz über das Geldspiel in öffentlichen Lokalen,no,2021-01-01,de,cantons/nw/933.11
+nw/11965,933.1,Gesetz über das Geldspiel in öffentlichen Lokalen,no,2021-01-01,de,cantons/nw/933.1
+nw/11971,932.3,Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen,yes,,de,cantons/nw/932.3
+nw/11972,932.2,Gesamtschweizerisches Geldspielkonkordat,yes,,de,cantons/nw/932.2
+nw/11975,932.1,Einführungsgesetz zum Bundesgesetz über Geldspiele,yes,,de,cantons/nw/932.1
+nw/11979,931.2,Einführungsverordnung zur Bundesgesetzgebung über explosionsgefährliche Stoffe,no,2026-04-01,de,cantons/nw/931.2
+nw/11982,931.1,"Einführungsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition",yes,,de,cantons/nw/931.1
+nw/11986,922.1,Verordnung über das Baden in öffentlichen Gewässern,yes,,de,cantons/nw/922.1
+nw/11988,921.1,Gesetz über die öffentlichen Ruhetage,yes,,de,cantons/nw/921.1
+nw/11991,912.4_Anhang_1,Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch (Anhang 1),no,,de,cantons/nw/912.4_Anhang_1
+nw/11994,912.4,Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch,yes,,de,cantons/nw/912.4
+nw/11997,912.3,Vereinbarung über die interkantonalen Polizeieinsätze,yes,,de,cantons/nw/912.3
+nw/11998,912.2,Übereinkunft betreffend die Polizeitransporte,yes,,de,cantons/nw/912.2
+nw/12000,912.1,Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz,yes,,de,cantons/nw/912.1
+nw/12003,911.115,Reglement über die Haltung von Polizeihunden,no,2014-11-01,de,cantons/nw/911.115
+nw/12005,911.113,Reglement über die Beförderung bei der Kantonspolizei,no,2014-11-01,de,cantons/nw/911.113
+nw/12007,911.112,"Reglement über die Dienstkleidung, die persönliche Bewaffnung und Ausrüstung der Polizeibeamten",no,2014-11-01,de,cantons/nw/911.112
+nw/12008,911.111,Dienstreglement über die Kantonspolizei,no,2014-11-01,de,cantons/nw/911.111
+nw/12010,911.11,Verordnung zum Gesetz über das Polizeiwesen,yes,,de,cantons/nw/911.11
+nw/12016,911.1,Gesetz über das Polizeiwesen,yes,,de,cantons/nw/911.1
+nw/12024,867.3,Gesetz über die Vergütung nicht versicherbarer Elementarschäden,yes,,de,cantons/nw/867.3
+nw/12030,867.1_Anhang,Gesetz über die Nidwaldner Gebäude- und Mobiliarversicherung (Anhang),no,2018-07-01,de,cantons/nw/867.1_Anhang
+nw/12037,867.121,Statuten des Schweizerischen Pools für Erdbebenversicherung,no,2023-05-18,de,cantons/nw/867.121
+nw/12039,867.12,Landratsbeschluss über den Beitritt der Kantonalen Sachversicherung zum Schweizerischen Pool für Erdbebenversicherung,no,2023-05-18,de,cantons/nw/867.12
+nw/12046,867.1,Gesetz über die Nidwaldner Sachversicherung,yes,,de,cantons/nw/867.1
+nw/12053,866.31,Einführungsverordnung zum Bundesgesetz über den Konsumkredit,yes,,de,cantons/nw/866.31
+nw/12056,866.112,Reglement über die Ausgabe von Partizipationsscheinen der Nidwaldner Kantonalbank,yes,,de,cantons/nw/866.112
+nw/12058,866.111,Landratsbeschluss über die Umwandlung und Festsetzung des Dotationskapitals der Nidwaldner Kantonalbank,yes,,de,cantons/nw/866.111
+nw/12062,866.1,Gesetz über die Nidwaldner Kantonalbank,yes,,de,cantons/nw/866.1
+nw/12063,865.11,Vollziehungsverordnung zum Gesetz über die Förderung des Fremdenverkehrs,no,2017-01-01,de,cantons/nw/865.11
+nw/12067,863.1,Gesetz über die Märkte und das Reisendengewerbe,yes,,de,cantons/nw/863.1
+nw/12069,862.2,Verfügung betreffend die provisorische Einführung der neuen Bestimmungen über öffentliche Wiegegeräte (Brückenwaagen) vom 16. Februar 1981,no,,de,cantons/nw/862.2
+nw/12070,862.1,Einführungsverordnung zur Bundesgesetzgebung über das Messwesen,yes,,de,cantons/nw/862.1
+nw/12071,861.1,Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse,yes,,de,cantons/nw/861.1
+nw/12079,853.11,Interkantonale Vereinbarung über den Salzverkauf in der Schweiz,yes,,de,cantons/nw/853.11
+nw/12080,853.1,Gesetz über die Einfuhr und den Verkauf von Salz,yes,,de,cantons/nw/853.1
+nw/12082,852.11,Vollziehungsverordnung zum Gesetz über die Gewinnung mineralischer Rohstoffe,yes,,de,cantons/nw/852.11
+nw/12084,852.1,Gesetz über die Gewinnung mineralischer Rohstoffe,yes,,de,cantons/nw/852.1
+nw/12089,842.311_Anhang,Regierungsratsbeschluss über das Fischereischongebiet an der Lopp in Stansstad (Anhang),no,2020-06-01,de,cantons/nw/842.311_Anhang
+nw/12091,842.311,Regierungsratsbeschluss über das Fischereischongebiet an der Lopp in Stansstad,no,2020-06-01,de,cantons/nw/842.311
+nw/12092,842.31,Vereinbarung zwischen Nidwalden und Obwalden betreffend die Fischenzen an der Lopp in Stansstad,no,2020-06-01,de,cantons/nw/842.31
+nw/12094,842.3,Fischereigrenzen,no,,de,cantons/nw/842.3
+nw/12095,842.21_Anhang,Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee (Anhang: Gerätschaften für die Berufsfischerei im Vierwaldstättersee),no,,de,cantons/nw/842.21_Anhang
+nw/12098,842.21,Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee,yes,,de,cantons/nw/842.21
+nw/12101,842.2,Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee,yes,,de,cantons/nw/842.2
+nw/12103,842.112,Regierungsratsbeschluss über die Beschränkung der Zahl der Berufsfischerpatente im Patentkreis des Inneren Sees,no,2024-01-01,de,cantons/nw/842.112
+nw/12105,842.111,Regierungsratsbeschluss über die Abgrenzung der Patentkreise auf dem nidwaldnerischen Gebiet des Vierwaldstättersees,no,2024-01-01,de,cantons/nw/842.111
+nw/12108,842.11,Verordnung zum Einführungsgesetz zum Bundesgesetz über die Fischerei,yes,,de,cantons/nw/842.11
+nw/12115,842.1,Einführungsgesetz zum Bundesgesetz über die Fischerei,yes,,de,cantons/nw/842.1
+nw/12116,841.14,Verordnung über die Regulierung von Steinwildbeständen,yes,,de,cantons/nw/841.14/lexfind-12116
+nw/12120,841.13,Vollzugsverordnung über die Beiträge an Abwehrmassnahmen sowie die Schatzung und Vergütung von Wildschäden,yes,,de,cantons/nw/841.13/lexfind-12120
+nw/12122,841.12,Vollzugsverordnung über den Jagdlehrgang und die Jagdprüfung,yes,,de,cantons/nw/841.12/lexfind-12122
+nw/12124,841.117,Reglement über die Regulierung des Bestandes von Steinwild,no,2008-06-15,de,cantons/nw/841.117
+nw/12125,841.116_Anhang,Jagdbetriebsvorschriften 2006 (Anhang),no,2007-06-06,de,cantons/nw/841.116_Anhang
+nw/12126,841.116,Jagdbetriebsvorschriften 2007,no,2008-06-25,de,cantons/nw/841.116
+nw/12129,841.115,Reglement über die Beiträge an Schutzvorkehren sowie die Schätzung und Vergütung von Wildschäden,no,2008-06-15,de,cantons/nw/841.115
+nw/12131,841.114,Reglement über die Abschusskontrolle und die Abschussstatistik,no,2008-06-15,de,cantons/nw/841.114
+nw/12132,841.113,Reglement über die Kontrolle der Jagdwaffen,no,2008-06-15,de,cantons/nw/841.113
+nw/12134,841.112,Reglement über den Jagdlehrgang und die Jagdprüfung,no,2008-06-15,de,cantons/nw/841.112
+nw/12135,841.111,Jagdbetriebsvorschriften 2026,yes,,de,cantons/nw/841.111
+nw/12141,841.11,Vollzugsverordnung zum kantonalen Jagdgesetz,yes,,de,cantons/nw/841.11
+nw/12146,841.1,Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel,yes,,de,cantons/nw/841.1
+nw/12150,831.2,"Übereinkunft über die Haurechte im Hinterberg, Ennetmoos vom 22. Juni 1850",no,,de,cantons/nw/831.2
+nw/12155,831.1,Einführungsgesetz zum Bundesgesetz über den Wald,yes,,de,cantons/nw/831.1
+nw/12161,828.21,Vertrag über die Errichtung und den Unterhalt eines milchwirtschaftlichen Kontroll- und Beratungsdienstes,no,2007-01-01,de,cantons/nw/828.21
+nw/12162,827.211,Reglement über die Kautionen im Viehhandel,no,,de,cantons/nw/827.211
+nw/12164,827.21,Vollziehungsverordnung zur Interkantonalen Übereinkunft über den Viehhandel 22. Oktober 1945,no,,de,cantons/nw/827.21
+nw/12166,827.2,Interkantonale Übereinkunft über den Viehhandel,no,,de,cantons/nw/827.2
+nw/12168,826.31,Vollzugsverordnung zum Gesetz über das Halten von Hunden,yes,,de,cantons/nw/826.31
+nw/12171,826.3,Gesetz über das Halten von Hunden,yes,,de,cantons/nw/826.3
+nw/12173,826.21,Verordnung zum Gesetz über die Viehversicherung,no,2012-01-01,de,cantons/nw/826.21
+nw/12174,826.2,Gesetz über die Viehversicherung,yes,,de,cantons/nw/826.2
+nw/12179,826.128,Verfügung über die Flächensanierung von seuchenhaften Lungenkrankheiten bei Schweinen,yes,,de,cantons/nw/826.128
+nw/12181,826.126,Verfügung über die Bekämpfung der Varroamilbenkrankheit der Bienen,yes,,de,cantons/nw/826.126
+nw/12183,826.121,Sömmerungsvorschriften 2008,no,2009-01-01,de,cantons/nw/826.121
+nw/12185,826.12,Bekämpfung von Tierseuchen,no,,de,cantons/nw/826.12
+nw/12186,826.11_Anhang,"Vollzugsverordnung zum Gesetz über das Veterinärwesen (Anhang: Entschädigungen, Taxen und Gebühren)",no,2012-01-01,de,cantons/nw/826.11_Anhang
+nw/12187,826.111,Regierungsratsbeschluss über die Entschädigung der Tierärzte für amtliche Verrichtungen,no,2007-12-17,de,cantons/nw/826.111
+nw/12188,826.11,Vollzugsverordnung zum Gesetz über das Veterinärwesen,no,2012-01-01,de,cantons/nw/826.11
+nw/12190,826.1,Gesetz über das Veterinärwesen,no,2012-01-01,de,cantons/nw/826.1
+nw/12191,825.3,Einführungsverordnung zum Bundesgesetz über die landwirtschaftliche Pacht,no,2018-02-01,de,cantons/nw/825.3
+nw/12194,825.11,Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den bäuerlichen Grundbesitz,yes,,de,cantons/nw/825.11
+nw/12197,825.1,Einführungsgesetz zur Bundesgesetzgebung über den bäuerlichen Grundbesitz,yes,,de,cantons/nw/825.1
+nw/12199,821.112,Regierungsratsbeschluss zur Entfernung hochanfälliger Feuerbrand-Wirtspflanzen im Kanton Nidwalden,yes,,de,cantons/nw/821.112
+nw/12201,821.111,Regierungsratsbeschluss zur Bekämpfung des Erregers des Birnengitterrostes,yes,,de,cantons/nw/821.111
+nw/12212,821.1,Einführungsgesetz zum Bundesgesetz über die Landwirtschaft,yes,,de,cantons/nw/821.1
+nw/12217,811.11,Landratsbeschluss über die Genehmigung des Entwicklungskonzeptes 2 Nidwalden/Engelberg,no,,de,cantons/nw/811.11
+nw/12218,811.1,Gesetz über die Förderung der Wirtschaft,yes,,de,cantons/nw/811.1
+nw/12223,762.2,Einführungsverordnung zum Bundesgesetz über die Familienzulagen in der Landwirtschaft,no,2007-12-17,de,cantons/nw/762.2
+nw/12225,762.11,Vollzugsverordnung zum kantonalen Familienzulagengesetz,yes,,de,cantons/nw/762.11
+nw/12227,762.1,Einführungsgesetz zum Gesetz über die Familienzulagen,yes,,de,cantons/nw/762.1
+nw/12229,761.12,Vollziehungsverordnung zum Sozialhilfegesetz betreffend die Leistung von Investitionsbeiträgen an Heime,no,2015-01-01,de,cantons/nw/761.12
+nw/12232,761.115,Regierungsratsbeschluss über die Errichtung eines Fonds für die Suchtprävention,no,,de,cantons/nw/761.115
+nw/12238,761.1,Gesetz über die Sozialhilfe,yes,,de,cantons/nw/761.1
+nw/12242,752.1,Einführungsgesetz zur Bundesgesetzgebung über die Verbesserung der Wohnverhältnisse in Berggebieten,no,2008-01-01,de,cantons/nw/752.1
+nw/12244,751.21,Verordnung zum Gesetz über die Wohnbau- und Eigentumsförderung,yes,,de,cantons/nw/751.21
+nw/12245,751.2,Gesetz über die Wohnbau- und Eigentumsförderung,yes,,de,cantons/nw/751.2
+nw/12247,751.11,Vollziehungsverordnung zum Gesetz über die Förderung des Wohnungsbaues,no,,de,cantons/nw/751.11
+nw/12248,751.1,Gesetz über die Förderung des Wohnungsbaues,no,,de,cantons/nw/751.1
+nw/12249,745.1,Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih,yes,,de,cantons/nw/745.1
+nw/12251,744.3,Vereinbarung über eine gemeinsame öffentliche Arbeitslosenkasse der Kantone Obwalden und Nidwalden,yes,,de,cantons/nw/744.3
+nw/12253,744.2,Vereinbarung über ein gemeinsames regionales Arbeitsvermittlungszentrum der Kantone Obwalden und Nidwalden,yes,,de,cantons/nw/744.2
+nw/12257,744.11,Reglement über die Organisation der Kantonalen Arbeitslosenkasse,no,2007-12-17,de,cantons/nw/744.11
+nw/12258,744.1,Einführungsverordnung zur Bundesgesetzgebung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung,yes,,de,cantons/nw/744.1
+nw/12261,742.2,Einführungsverordnung zum Bundesgesetz über die Unfallversicherung,yes,,de,cantons/nw/742.2
+nw/12265,742.12,Einführungsverordnung betreffend die Kostenübernahme bei Hospitalisation,yes,,de,cantons/nw/742.12
+nw/12267,742.115,Regierungsratsbeschluss betreffend die Liste der Heime für die Pflege von Langzeitpatientinnen und -patienten,yes,,de,cantons/nw/742.115
+nw/12271,742.114,Regierungsratsbeschluss betreffend die Spitalliste,yes,,de,cantons/nw/742.114
+nw/12282,742.11,Vollziehungsverordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung,no,2007-01-01,de,cantons/nw/742.11
+nw/12283,742.1,Einführungsgesetz zum Bundesgesetz über die Krankenversicherung,yes,,de,cantons/nw/742.1
+nw/12293,741.5,Gesetz über Heilpädagogische Werkstätten,no,2015-01-01,de,cantons/nw/741.5
+nw/12295,741.42,"Einführungsverordnung zum Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenversicherung",no,2017-01-01,de,cantons/nw/741.42
+nw/12298,741.412,Ausführungsbestimmungen betreffend die Aufsicht über die Stiftungen,yes,,de,cantons/nw/741.412
+nw/12300,741.411,Ausführungsbestimmungen über die berufliche Vorsorge,yes,,de,cantons/nw/741.411
+nw/12303,741.41,Konkordat über die Zentralschweizer BVG- und Stiftungsaufsicht,yes,,de,cantons/nw/741.41
+nw/12305,741.3,"Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",yes,,de,cantons/nw/741.3
+nw/12308,741.2,Einführungsverordnung zur Bundesgesetzgebung über die Invalidenversicherung,yes,,de,cantons/nw/741.2
+nw/12312,741.11,Vollziehungsverordnung zum Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung,yes,,de,cantons/nw/741.11
+nw/12316,741.1,Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung,yes,,de,cantons/nw/741.1
+nw/12318,732.5,Interkantonale Vereinbarung über den Vollzug des Entsendegesetzes und des Bundesgesetzes gegen die Schwarzarbeit,yes,,de,cantons/nw/732.5
+nw/12322,732.4,Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven,yes,,de,cantons/nw/732.4
+nw/12323,732.3,Regierungsratsbeschluss über die Errichtung eines Arbeitsmarktfonds,no,,de,cantons/nw/732.3
+nw/12324,732.2,Regierungsratsbeschluss über die Errichtung eines Fonds zur Erhaltung und Schaffung von Arbeitsplätzen,no,2007-12-17,de,cantons/nw/732.2
+nw/12326,732.1,Einführungsverordnung zur Bundesgesetzgebung über die Begrenzung der Zahl der Ausländer,no,2008-10-01,de,cantons/nw/732.1
+nw/12328,731.2,Einführungsverordnung zur Bundesgesetzgebung über die Heimarbeit,yes,,de,cantons/nw/731.2
+nw/12330,731.1,"Einführungsverordnung zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel",yes,,de,cantons/nw/731.1
+nw/12333,722.2,Vereinbarung über gemeinsame Gewässerschutzvorkehren für den Vierwaldstättersee,yes,,de,cantons/nw/722.2
+nw/12336,722.11,Vollzugsverordnung zum kantonalen Gewässerschutzgesetz,no,2020-11-01,de,cantons/nw/722.11
+nw/12339,722.1,Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer,no,2020-11-01,de,cantons/nw/722.1
+nw/12342,721.22,Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur,yes,,de,cantons/nw/721.22
+nw/12346,721.21,Vereinbarung über den Betrieb eines Chemiewehr- und Strahlenschutz-Stützpunktes der Kantone Obwalden und Nidwalden,no,1997-01-01,de,cantons/nw/721.21
+nw/12347,721.11_Anhang,Vollzugsverordnung zum kantonalen Umweltschutzgesetz (Anhang: Zur Prüfung der Umweltverträglichkeit massgebliches Verfahren),no,,de,cantons/nw/721.11_Anhang
+nw/12351,721.11,Vollzugsverordnung zum kantonalen Umweltschutzgesetz,yes,,de,cantons/nw/721.11
+nw/12355,721.1,Einführungsgesetz zum Bundesgesetz über den Umweltschutz,yes,,de,cantons/nw/721.1
+nw/12359,717.3,Konkordat betreffend das Laboratorium der Urkantone,yes,,de,cantons/nw/717.3
+nw/12363,717.111,Reglement über den Betrieb einer Notschlachtanlage,no,2012-01-01,de,cantons/nw/717.111
+nw/12365,717.1,Gesetz über Lebensmittel und das Veterinärwesen,yes,,de,cantons/nw/717.1
+nw/12368,716.1,Einführungsverordnung zur Bundesgesetzgebung über die Betäubungsmittel,yes,,de,cantons/nw/716.1
+nw/12373,715.2,Vollzugsverordnung über die Friedhöfe und Bestattungen,yes,,de,cantons/nw/715.2
+nw/12376,715.1,Vollziehungsverordnung über die Durchführung des Bundesgesetzes betreffend Massnahmen gegen die Tuberkulose,no,,de,cantons/nw/715.1
+nw/12377,714.349,Vertrag zwischen dem Kanton Nidwalden und der Stiftung Behinderten-Wohnheim Nidwalden betreffend die Leistung von Betriebskostenbeiträgen für die Betreuung von Hilfebedürftigen aus Nidwalden,no,,de,cantons/nw/714.349
+nw/12379,714.347,Vertrag zwischen dem Kanton Nidwalden und der Politischen Gemeinde Stans betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden,no,2011-01-01,de,cantons/nw/714.347
+nw/12382,714.346,Vertrag zwischen dem Kanton Nidwalden und der Stiftung Altersfürsorge Ennetbürgen betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden,no,2011-01-01,de,cantons/nw/714.346
+nw/12384,714.345,Vertrag zwischen dem Kanton Nidwalden und der Stiftung Altersfürsorge Buochs betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden,no,2011-01-01,de,cantons/nw/714.345
+nw/12386,714.343,Vertrag zwischen dem Kanton Nidwalden und der Stiftung Altersfürsorge Beckenried betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden,no,2011-01-01,de,cantons/nw/714.343
+nw/12388,714.342.1,Vertrag zwischen dem Kantonalverband Nidwaldner Krankenkassen und der Stiftung Altersfürsorge Hergiswil am See für Patienten der Tagesklinik,no,2011-01-01,de,cantons/nw/714.342.1
+nw/12389,714.342,Vertrag zwischen dem Kanton Nidwalden und der Stiftung Altersfürsorge Hergiswil NW betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden,no,2011-01-01,de,cantons/nw/714.342
+nw/12390,714.341.1,"Vertrag zwischen dem Kanton Nidwalden, vertreten durch den Regierungsrat, und der Stiftung Alters- und Pflegeheim, Stans, vertreten durch die Verwaltungskommission, betreffend Defizitbeiträge des Kantons für Patienten im Pflegeheim der Stiftung mit zivilrechtlichem Wohnsitz in Nidwalden",no,2011-01-01,de,cantons/nw/714.341.1
+nw/12392,714.341,Landratsbeschluss über die Genehmigung der Leistungsvereinbarung betreffend Führung einer Spezialabteilung für Menschen mit einer Demenzerkrankung zwischen dem Kanton Nidwalden und dem Alters- und Pflegeheim Nidwalden,no,,de,cantons/nw/714.341/lexfind-12392
+nw/12394,714.34,Verträge mit kantonalen Heimen und Anstalten,no,,de,cantons/nw/714.34
+nw/12397,714.327,Vereinbarung über die Aufnahme und Behandlung von Patienten aus dem Kanton Nidwalden im Kinder- und Jugendpsychiatrischen Dienst des Kantons Luzern,no,,de,cantons/nw/714.327
+nw/12400,714.326,Vertrag zwischen dem Kanton Nidwalden und der Einwohnergemeinde Engelberg betreffend die Leistung von Betriebskostenbeiträgen,no,2011-01-01,de,cantons/nw/714.326
+nw/12401,714.325,Vereinbarung über die Aufnahme und Behandlung von Patientinnen und Patienten aus dem Kanton Nidwalden in der psychiatrischen Abteilung am Kantonsspital Obwalden,no,2016-07-01,de,cantons/nw/714.325
+nw/12403,714.32,Verträge mit ausserkantonalen Heimen und Anstalten,no,,de,cantons/nw/714.32
+nw/12405,714.31_Anhang,Vollzugsverordnung zum Gesetz über die Beitragsleistung an stationäre Einrichtungen für Hilfebedürftige aus Nidwalden (Anhang: Tarif der Rückerstattungspflicht),no,2015-01-01,de,cantons/nw/714.31_Anhang
+nw/12407,714.31,Vollzugsverordnung zum Gesetz über die Beitragsleistung an stationäre Einrichtungen für Hilfebedürftige aus Nidwalden,no,2015-01-01,de,cantons/nw/714.31
+nw/12409,714.3,Gesetz über die Beitragsleistung an stationäre Einrichtungen für Hilfebedürftige aus Nidwalden,no,2015-01-01,de,cantons/nw/714.3
+nw/12411,714.153,Spitalabkommen über die Behandlung von Engelberger Patientinnen und Patienten im Kantonsspital Nidwalden,yes,,de,cantons/nw/714.153
+nw/12415,714.152,Spitalabkommen zwischen dem Kanton Luzern vertreten durch das Gesundheits- und Sozialdepartement und dem Kanton Basel-Stadt / Kantonsspital Basel vertreten durch das Sanitätsdepartement und dem Kanton Nidwalden vertreten durch die Gesundheitsdirektion über die Zusammenarbeit im Bereich der Herzchirurgie / interventionelle Kardiologie und die Abgeltung der Leistungen,no,,de,cantons/nw/714.152
+nw/12417,714.151,"Spitalabkommen zwischen dem Kanton Luzern vertreten durch das Gesundheits- und Sozialdepartement und dem Kanton Nidwalden vertreten durch die Gesundheitsdirektion betreffend die Kostenregelung für die Behandlung von Patientinnen und Patienten mit zivilrechtlichem Wohnsitz im Kanton Nidwalden, die im Kantonsspital Luzern (inkl. Kinderspital) Zentrumsleistungen beanspruchen",no,,de,cantons/nw/714.151
+nw/12419,714.13,Verordnung über den Patientenfonds des Kantonsspitals,yes,,de,cantons/nw/714.13
+nw/12422,714.127,"Regierungsratsbeschluss über den Tarif des Kantonsspitals Nidwalden betreffend Patienten der Allgemeinen Abteilung, für welche die Gemeinden Kostengutsprache leisten",no,2008-05-13,de,cantons/nw/714.127
+nw/12423,714.125,Spitalratsbeschluss über die Tarife des Kantonsspitals für Ambulanzfahrten,no,2021-07-01,de,cantons/nw/714.125
+nw/12426,714.123,Regierungsratsbeschluss über die Tarife des Kantonsspitals für Patientinnen und Patienten der Privatabteilung,no,2008-05-13,de,cantons/nw/714.123
+nw/12427,714.122,Regierungsratsbeschluss über die Tarife des Kantonsspitals für selbstzahlende stationäre und ambulante Patientinnen und Patienten,no,2008-05-13,de,cantons/nw/714.122
+nw/12429,714.121_Anhang,Spitalratsbeschluss über die Taxen des Kantonsspitals (Anhang: Taxtarif des Kantonsspitals),no,2008-05-13,de,cantons/nw/714.121_Anhang
+nw/12431,714.121,Spitalratsbeschluss über die Taxen des Kantonsspitals,no,2021-07-01,de,cantons/nw/714.121
+nw/12433,714.12,Aufnahmebedingungen und Taxen,no,,de,cantons/nw/714.12
+nw/12435,714.111,Landratsbeschluss über das Dotationskapital der Spital Nidwalden Immobilien-Gesellschaft und des Kantonsspitals Nidwalden,yes,,de,cantons/nw/714.111
+nw/12437,714.11,Vollziehungsverordnung zum Gesetz über das Kantonsspital,no,2009-03-01,de,cantons/nw/714.11
+nw/12439,714.1,Gesetz über das Kantonsspital,yes,,de,cantons/nw/714.1
+nw/12444,713.2,Reglement über den Verkehr mit Heilmitteln,no,,de,cantons/nw/713.2
+nw/12446,712.11,Verordnung über die Berufe der Gesundheitspflege,no,2009-03-01,de,cantons/nw/712.11/lexfind-12446
+nw/12449,711.5,Vereinbarung über die Fachstelle für Gesundheitsförderung und Prävention für die Kantone Obwalden und Nidwalden,no,2011-01-01,de,cantons/nw/711.5
+nw/12459,655.1,Einführungsverordnung zur Bundesgesetzgebung über die Luftfahrt,no,2019-07-01,de,cantons/nw/655.1
+nw/12464,654.2,Interkantonale Vereinbarung über die Schiffahrt auf dem Vierwaldstättersee,yes,,de,cantons/nw/654.2
+nw/12467,654.11_Anhang,Vollzugsverordnung zum Schifffahrtsgesetz (Anhang: Gebührentarif),no,,de,cantons/nw/654.11_Anhang
+nw/12470,654.11,Vollzugsverordnung zum Schifffahrtsgesetz,yes,,de,cantons/nw/654.11
+nw/12473,654.1,Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt,yes,,de,cantons/nw/654.1
+nw/12476,653.11_Anhang,Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte (Anhang),no,,de,cantons/nw/653.11_Anhang
+nw/12478,653.112,Regierungsratsbeschluss über die Gebühren für nicht eidgenössisch konzessionierte Luftseilbahnen und Skilifte,no,2018-03-01,de,cantons/nw/653.112
+nw/12482,653.111,Reglement über Bau und Betrieb der nicht eidgenössisch konzessionierten Seilbahnen und Skilifte,yes,,de,cantons/nw/653.111
+nw/12484,653.11,Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte,yes,,de,cantons/nw/653.11
+nw/12487,653.1,Verordnung über den Beitritt des Kantons Nidwalden zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte,yes,,de,cantons/nw/653.1
+nw/12490,652.21,Einführungsverordnung zur Automobilkonzessionsverordnung,no,2016-01-01,de,cantons/nw/652.21
+nw/12492,652.103,"Landratsbeschluss über die Genehmigung von Vereinbarungen betreffend den Tarifverbund Luzern, Obwalden und Nidwalden",no,,de,cantons/nw/652.103
+nw/12494,652.1,Gesetz über die Förderung des öffentlichen Verkehrs,yes,,de,cantons/nw/652.1
+nw/12499,651.21,Gebührentarif des Verkehrssicherheitszentrums Obwalden / Nidwalden,yes,,de,cantons/nw/651.21
+nw/12504,651.2,Vereinbarung über ein Verkehrssicherheitszentrum der Kantone Obwalden und Nidwalden,yes,,de,cantons/nw/651.2
+nw/12508,651.11_Anhang_2,Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr (Anhang 2: Gebührentarif),no,2009-01-01,de,cantons/nw/651.11_Anhang_2
+nw/12511,651.11_Anhang_1,Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr (Anhang 1: Tarif der Verkehrssteuer),no,2009-01-01,de,cantons/nw/651.11_Anhang_1
+nw/12513,651.114,Verordnung über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege,no,2009-01-01,de,cantons/nw/651.114
+nw/12516,651.113,Reglement über die Nachprüfung der Motorfahrräder,no,2009-01-01,de,cantons/nw/651.113
+nw/12518,651.112,Reglement betreffend das Parkieren von Motorfahrzeugen auf kantonseigenen oder vom Kanton gemieteten Liegenschaften,yes,,de,cantons/nw/651.112
+nw/12523,651.111,Einführungsverordnung zur Bundesgesetzgebung über Ordnungsbussen im Strassenverkehr,no,2009-01-01,de,cantons/nw/651.111
+nw/12525,651.11,Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr,no,2009-01-01,de,cantons/nw/651.11
+nw/12530,651.1,Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr,yes,,de,cantons/nw/651.1
+nw/12535,642.42,Landratsbeschluss über die Tätigkeit des Kantonalen Elektrizitätswerkes Nidwalden auf dem Gebiet der Versorgung mit Audio- und Videosignalen,yes,,de,cantons/nw/642.42
+nw/12538,642.41,Landratsbeschluss über die Beteiligung des Kantonalen Elektrizitätswerkes Nidwalden an der DIAX Holding,yes,,de,cantons/nw/642.41
+nw/12540,642.4,Versorgung und Entsorgung,no,,de,cantons/nw/642.4
+nw/12542,642.34,"Vertrag zwischen den Centralschweizerischen Kraftwerken Luzern (CKW), und dem Kantonalen Elektrizitätswerk Nidwalden, Stans (EWN), über die Lieferung von elektrischer Energie aus dem Kernkraftwerk Gösgen-Däniken zu Beteiligungsbedingungen",yes,,de,cantons/nw/642.34
+nw/12545,642.33,"Vertrag zwischen den Centralschweizerischen Kraftwerken, Luzern (CKW), und dem Kantonalen Elektrizitätswerk Nidwalden, Stans (EWN), über die Lieferung von elektrischer Energie aus dem Kernkraftwerk Leibstadt zu Beteiligungsbedingungen",yes,,de,cantons/nw/642.33
+nw/12547,642.32,Landratsbeschluss über die Beteiligung des Kantonalen Elektrizitätswerkes Nidwalden an den Centralschweizerischen Kraftwerken,yes,,de,cantons/nw/642.32
+nw/12548,642.31,Gesetz betreffend die Erstellung von neuen Kraftwerkanlagen des Kantonalen Elektrizitätswerkes Nidwalden,yes,,de,cantons/nw/642.31
+nw/12549,642.3,Beteiligungen an Kraftwerken,no,,de,cantons/nw/642.3
+nw/12550,642.24,Netznutzungstarif für Endkunden,no,,de,cantons/nw/642.24
+nw/12551,642.23,Konditionen für Grosskunden (Produkt G 2009),no,,de,cantons/nw/642.23
+nw/12553,642.22,Konditionen für Landwirtschafsbetreibe mit Heubelüftungsanlagen (Tarif L 2009),no,,de,cantons/nw/642.22
+nw/12555,642.21,Konditionen für die Kunden des EWN,no,2021-01-01,de,cantons/nw/642.21
+nw/12557,642.2,Strompreise,no,,de,cantons/nw/642.2
+nw/12560,642.123,Bestimmungen für den Anschluss von elektrischen Raumheizungen im Versorgungsgebiet des EWN,no,2021-06-17,de,cantons/nw/642.123
+nw/12562,642.121,Reglement für Anschlüsse an das Verteilnetz des EWN,yes,,de,cantons/nw/642.121
+nw/12565,642.12,Reglement über die allgemeinen Bedingungen für die Netznutzung und die Lieferung elektrischer Energie,yes,,de,cantons/nw/642.12
+nw/12569,642.1,Gesetz über das Kantonale Elektrizitätswerk Nidwalden,yes,,de,cantons/nw/642.1
+nw/12571,641.111,Regierungsratsbeschluss über die Verbindlicherklärung von Normen in der Energietechnik,no,2010-05-01,de,cantons/nw/641.111
+nw/12573,641.11,Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien,yes,,de,cantons/nw/641.11
+nw/12574,641.1,Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien,yes,,de,cantons/nw/641.1
+nw/12575,632.13,"Tabelle der Gewässerstrecken, Gefällsstufen, Wassermengen, Ausbaugrössen und Bruttoleistungen für das Kraftwerk Obermatt vor dem Bau des Kraftwerkes Trübsee (Anhang 3)",no,,de,cantons/nw/632.13
+nw/12577,632.12,"Tabelle der Gewässerstrecken, Gefällsstufen, Wassermengen, Ausbaugrössen und Bruttoleistungen für das Kraftwerk Trübsee (Anhang 2)",no,,de,cantons/nw/632.12
+nw/12579,632.11,"Tabelle der Gewässerstrecken, Gefällsstufen, Wassermengen, Ausbaugrössen und Bruttoleistungen für das Kraftwerk Dallenwil vor dem Bau des Kraftwerkes Trübsee (Anhang 1)",no,,de,cantons/nw/632.11
+nw/12582,632.1,Staatsvertrag zwischen den Kantonen Obwalden und Nidwalden betreffend die Nutzung der Engelbergeraa,yes,,de,cantons/nw/632.1
+nw/12584,631.11,Vollzugsverordnung zum Gewässergesetz,yes,,de,cantons/nw/631.11
+nw/12588,631.1,Gesetz über die Gewässer,yes,,de,cantons/nw/631.1
+nw/12595,622.131,Landratsbeschluss betreffend die Genehmigung des kantonalen Radwegkonzepts 2008,yes,,de,cantons/nw/622.131
+nw/12596,622.13,Landratsbeschluss über die Ausbaunorm von Kantonsstrassen die beidseitig von einem Radstreifen begleitet sind,no,2026-07-01,de,cantons/nw/622.13
+nw/12598,622.12,Verzeichnis der National- und Kantonsstrassen,no,,de,cantons/nw/622.12
+nw/12599,622.11,Verordnung zum Strassengesetz,yes,,de,cantons/nw/622.11
+nw/12603,622.1,Gesetz über den Bau und Unterhalt von Strassen und Velowegen,yes,,de,cantons/nw/622.1
+nw/12607,621.1,Einführungsverordnung zum Bundesgesetz über die Nationalstrassen,no,2021-11-01,de,cantons/nw/621.1
+nw/12610,614.1,"Gesetz über die Fuss-, Wander-, und Mountainbikewege",yes,,de,cantons/nw/614.1
+nw/12613,613.111_Anhang,Kaminfegertarif (Anhang: Tarifanhang),no,2018-07-01,de,cantons/nw/613.111_Anhang
+nw/12615,613.111,Gebührentarif Brandschutz,yes,,de,cantons/nw/613.111/lexfind-12615
+nw/12618,613.11,Vollzugsverordnung zum Gesetz über den Brandschutz und die Feuerwehr,yes,,de,cantons/nw/613.11
+nw/12622,613.1,Gesetz über den Brandschutz und die Feuerwehr,yes,,de,cantons/nw/613.1
+nw/12625,612.2_Anhang_2,Interkantonale Vereinbarung über das Öffentliche Beschaffungswesen (Anhang 2: Schwellenwerte und Verfahren im von Staatsverträgen nicht erfassten Bereich),no,,de,cantons/nw/612.2_Anhang_2
+nw/12627,612.2_Anhang_1,Interkantonale Vereinbarung über das Öffentliche Beschaffungswesen (Anhang 1: Schwellenwerte im Staatsvertragsbereich),no,,de,cantons/nw/612.2_Anhang_1
+nw/12629,612.2,Interkantonale Vereinbarung über das öffentliche Beschaffungswesen,yes,,de,cantons/nw/612.2
+nw/12632,612.11,Verordnung zum Gesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen,yes,,de,cantons/nw/612.11
+nw/12635,612.1,Gesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen,yes,,de,cantons/nw/612.1
+nw/12637,611.192,Seeuferkonzept,no,,de,cantons/nw/611.192
+nw/12638,611.191,Abbaukonzept,no,,de,cantons/nw/611.191
+nw/12640,611.19,Richtplan des Kantons Nidwalden,yes,,de,cantons/nw/611.19
+nw/12642,611.12_Anhang,Verordnung über die Aussen- und Strassenreklame (Anhang: Gebührentarif für Gemeinden),no,,de,cantons/nw/611.12_Anhang
+nw/12644,611.12,Verordnung über Aussen- und Strassenreklamen,yes,,de,cantons/nw/611.12
+nw/12649,611.11_Anhang,Vollzugsverordnung zum Planungs- und Baugesetz (Anhang),no,,de,cantons/nw/611.11_Anhang
+nw/12652,611.11,Verordnung zum Planungs- und Baugesetz,yes,,de,cantons/nw/611.11
+nw/12656,611.1,Gesetz über die Raumplanung und das öffentliche Baurecht,yes,,de,cantons/nw/611.1
+nw/12666,533.1,Einführungsgesetz zur Bundesgesetzgebung über die Vermeidung der internationalen Doppelbesteuerung,yes,,de,cantons/nw/533.1
+nw/12669,532.1,Einführungsverordnung zum Bundesgesetz über die Verrechnungssteuer,yes,,de,cantons/nw/532.1
+nw/12671,531.11,Vollzugsverordnung zum Einführungsgesetz zur direkten Bundessteuer,yes,,de,cantons/nw/531.11
+nw/12675,531.1,Einführungsgesetz zum Bundesgesetz über die direkte Bundessteuer,yes,,de,cantons/nw/531.1
+nw/12676,522.1_Anhang,Gesetz betreffend Beitritt zum Konkordat zwischen den Kantonen der schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen (Anhang: Konkordat zwischen den Kantonen der schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen),no,,de,cantons/nw/522.1_Anhang
+nw/12679,522.1,Gesetz betreffend Beitritt zum Konkordat zwischen den Kantonen der schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen,yes,,de,cantons/nw/522.1
+nw/12680,521.3,Landratsbeschluss über die Kirchensteuer der juristischen Personen,no,2024-10-02,de,cantons/nw/521.3
+nw/12682,521.2,Landratsbeschluss über die Festsetzung des Kantonssteuerfusses,yes,,de,cantons/nw/521.2
+nw/12685,521.1_Anhang,Gesetz über die Steuern des Kantons und der Gemeinden (Anhang: Steuertarif für die einfache Steuer (Art. 40 Abs. 1)),no,,de,cantons/nw/521.1_Anhang
+nw/12687,521.123,Gebührentarif für die amtliche Güterschatzung,no,2018-03-01,de,cantons/nw/521.123
+nw/12688,521.11_Anhang_3,Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden (Anhang 3: Quellensteuer für ausländische Arbeitnehmer),no,2014-01-01,de,cantons/nw/521.11_Anhang_3
+nw/12691,521.11_Anhang_2,Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden (Anhang 2: Quellensteuer für ausländische Arbeitnehmer),no,2014-01-01,de,cantons/nw/521.11_Anhang_2
+nw/12712,513.1,Gesetz über die Finanzkontrolle,yes,,de,cantons/nw/513.1
+nw/12715,512.1_Anhang,Gesetz über den direkten Finanzausgleich (Anhang: Abgabetarif),no,2008-01-01,de,cantons/nw/512.1_Anhang
+nw/12719,511.2,Verordnung über das Kassen- und Rechnungswesen des Kantons vom 10. Oktober 1964,no,,de,cantons/nw/511.2
+nw/12720,511.1,Gesetz über den Finanzhaushalt des Kantons,yes,,de,cantons/nw/511.1
+nw/12721,431.11,Vollzugsverordnung zum Kantonalen Landesversorgungsgesetz,yes,,de,cantons/nw/431.11
+nw/12724,431.1,Einführungsgesetz zum Bundesgesetz über die wirtschaftliche Landesversorgung,yes,,de,cantons/nw/431.1
+nw/12728,421.4,Regierungsratsbeschluss über die Bestellung und Tätigkeit der Vertrauensärzte im Zivilschutz vom 22. Juli 1968,no,,de,cantons/nw/421.4
+nw/12729,421.1,Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz,yes,,de,cantons/nw/421.1
+nw/12734,415.1,Verordnung betreffend die Einführung des Bundesgesetzes über die Erwerbsausfallentschädigung an Wehrpflichtige (Erwerbsersatzordnung) vom 6. November 1961,no,,de,cantons/nw/415.1
+nw/12735,413.1,Verordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe,yes,,de,cantons/nw/413.1
+nw/12737,412.1,Verordnung über das ausserdienstliche Schiesswesen,no,2008-01-01,de,cantons/nw/412.1
+nw/12739,411.2,Verordnung über den Winkelriedfonds,no,2008-01-01,de,cantons/nw/411.2
+nw/12741,411.1,Einführungsverordnung zum Militärgesetz und zum Militärstrafgesetz,yes,,de,cantons/nw/411.1
+nw/12744,333.1_Anhang,Einführungsverordnung zur Bundesgesetzgebung über den Tierschutz (Anhang: Gebührentarif),no,2012-01-01,de,cantons/nw/333.1_Anhang
+nw/12745,333.1,Einführungsverordnung zur Bundesgesetzgebung über den Tierschutz,no,2012-01-01,de,cantons/nw/333.1
+nw/12747,332.21,Verordnung über die Landschaftsschutzzonen,yes,,de,cantons/nw/332.21
+nw/12749,332.14_Anhang,Verordnung über den Schutz des Stansstaderriedes (Anhang),no,,de,cantons/nw/332.14_Anhang
+nw/12751,332.14,Verordnung über den Schutz des Stansstaderriedes,yes,,de,cantons/nw/332.14
+nw/12754,332.13,Verordnung über den Schutz der Moore von nationaler Bedeutung,no,2017-05-17,de,cantons/nw/332.13
+nw/12758,332.12_Anhang,Verordnung über den Schutz des Gnappiriedes in der Gemeinde Stans (Anhang),no,,de,cantons/nw/332.12_Anhang
+nw/12760,332.12,Verordnung über den Schutz des Gnappiriedes in der Gemeinde Stans,yes,,de,cantons/nw/332.12
+nw/12762,331.13,Verordnung über den Schutz bedrohter Tiere und Pflanzen,yes,,de,cantons/nw/331.13
+nw/12765,331.12,Verordnung über Pflegebeiträge in Schutzgebieten,yes,,de,cantons/nw/331.12
+nw/12768,331.11,Vollzugsverordnung zum Gesetz über den Natur- und Landschaftsschutz,yes,,de,cantons/nw/331.11
+nw/12770,331.1,Gesetz über den Natur- und Landschaftsschutz,yes,,de,cantons/nw/331.1
+nw/12771,323.1_Anhang,Verordnung über das Staatsarchiv (Anhang: Gebührentarif),no,2009-05-01,de,cantons/nw/323.1_Anhang
+nw/12772,323.1,Gesetz über die Aktenführung und die Archivierung,yes,,de,cantons/nw/323.1
+nw/12774,322.21,Vollzugsverordnung zum Gesetz über den Schutz der Kulturdenkmäler,yes,,de,cantons/nw/322.21
+nw/12776,322.2,Gesetz über den Schutz der Kulturdenkmäler,yes,,de,cantons/nw/322.2
+nw/12779,322.1,Gesetz über den Schutz der Kulturgüter,yes,,de,cantons/nw/322.1
+nw/12781,321.3,"Statuten der Stiftung «Weg der Schweiz», statuts de la fondation «Voie Suisse», statuti della fondazione «Via Svizzera», statüts de la fundaziun «Via Svizra»",yes,,de,cantons/nw/321.3
+nw/12783,321.2,Statut der Innerschweizerischen Kulturstiftung,yes,,de,cantons/nw/321.2
+nw/12785,321.111_Anhang,Reglement über die Benutzung der Kantonsbibliothek (Anhang: Gebührenordnung),no,,de,cantons/nw/321.111_Anhang
+nw/12787,321.111,Reglement über die Benutzung der Kantonsbibliothek,yes,,de,cantons/nw/321.111
+nw/12788,321.11,Vollzugsverordnung zum Gesetz über die Förderung des kulturellen Lebens,yes,,de,cantons/nw/321.11
+nw/12791,321.1,Gesetz über die Förderung des kulturellen Lebens,yes,,de,cantons/nw/321.1
+nw/12793,319.11,Vollzugsverordnung zum Gesetz über die Förderung von Turnen und Sport,yes,,de,cantons/nw/319.11
+nw/12795,319.1,Gesetz über die Förderung von Turnen und Sport,yes,,de,cantons/nw/319.1
+nw/12796,317.22,Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft,no,2012-01-01,de,cantons/nw/317.22
+nw/12797,317.21,Interkantonale Fachhochschulvereinbarung ab 2005,yes,,de,cantons/nw/317.21
+nw/12800,317.126,"Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz",no,2013-08-01,de,cantons/nw/317.126
+nw/12802,317.125,Verordnung über die Rechte und Pflichten der Studierenden der Pädogogischen Hochschule Zentralschweiz,no,2013-08-01,de,cantons/nw/317.125
+nw/12804,317.124,Personalverordnung für die Pädagogische Hochschule Zentralschweiz,no,2013-08-01,de,cantons/nw/317.124
+nw/12806,317.123,Verordnung über die Gebühren an den Pädagogischen Hochschule Zentralschweiz,no,2013-08-01,de,cantons/nw/317.123
+nw/12810,317.122,Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz,no,2013-08-01,de,cantons/nw/317.122
+nw/12813,317.121.3,Verordnung über Weiterbildung und Zusatzausbildungen an der Pädagogischen Hochschule Zentralschweiz,no,2013-08-01,de,cantons/nw/317.121.3
+nw/12815,317.121.2,Studien- und Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz,no,2013-08-01,de,cantons/nw/317.121.2
+nw/12819,317.121.1,Verordnung über die Zusatzqualifikation von Kindergartenlehrpersonen für den Unterricht in der ersten und zweiten Klasse der Primarschule,no,2013-08-01,de,cantons/nw/317.121.1
+nw/12820,317.121,Statut der Pädagogischen Hochschule Zentralschweiz,no,2013-08-01,de,cantons/nw/317.121
+nw/12821,317.12,Konkordat über die pädagogische Hochschule Zentralschweiz,no,2013-08-01,de,cantons/nw/317.12
+nw/12823,317.11,Zentralschweizer Fachhochschul-Vereinbarung,yes,,de,cantons/nw/317.11
+nw/12826,315.4,Staatsvertrag mit Österreich betreffend das Kollegium Borromäum in Mailand,no,2016-11-25,de,cantons/nw/315.4
+nw/12828,315.2,Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen,yes,,de,cantons/nw/315.2
+nw/12829,314.21,Reglement über die Anerkennung von gymnasialen Maturitätsausweisen,no,,de,cantons/nw/314.21
+nw/12830,314.115,Reglement betreffend den Séjour linguistique et culturel,no,2007-08-01,de,cantons/nw/314.115
+nw/12831,314.114,Reglement betreffend den Klassenübertritt in der kantonalen Mittelschule,no,2007-08-01,de,cantons/nw/314.114
+nw/12832,314.113,Landratsbeschluss über die Führung einer Mensa an der kantonalen Mittelschule,no,2007-08-01,de,cantons/nw/314.113
+nw/12834,314.112,Reglement für die Maturitätsprüfungen an der kantonalen Mittelschule,no,2007-08-01,de,cantons/nw/314.112
+nw/12835,314.111,Reglement über die Maturitätsarbeit an der kantonalen Mittelschule,yes,,de,cantons/nw/314.111/lexfind-12835
+nw/12838,314.11,Vollzugsverordnung zum Gesetz über die kantonale Mittelschule,yes,,de,cantons/nw/314.11
+nw/12842,314.1,Gesetz über die kantonale Mittelschule,yes,,de,cantons/nw/314.1
+nw/12845,313.75,"Konkordat zwischen den Kantonen Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug über den Betrieb einer Schule für praktische Krankenpflege am Spital und Pflegezentrum Baar",no,2009-01-01,de,cantons/nw/313.75
+nw/12846,313.72_Anhang,Vereinbarung über die Zusammenarbeit und Finanzierung der Hebammen-Grundausbildungen (Anhang),no,2016-11-09,de,cantons/nw/313.72_Anhang
+nw/12848,313.72,Vereinbarung über die Zusammenarbeit und Finanzierung der Hebammen-Grundausbildungen,no,,de,cantons/nw/313.72
+nw/12850,313.71_Anhang,Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens (Anhang),no,,de,cantons/nw/313.71_Anhang
+nw/12853,313.71,Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens,yes,,de,cantons/nw/313.71
+nw/12855,313.52_Anhang,Interkantonale Fachschulvereinbarung (Anhang: Liste der Vereinbarungskantone),no,2016-11-25,de,cantons/nw/313.52_Anhang
+nw/12856,313.52,Interkantonale Fachschulvereinbarung,no,2017-01-01,de,cantons/nw/313.52
+nw/12858,313.41,Vertrag betreffend das Lehrerseminar Rickenbach,no,,de,cantons/nw/313.41
+nw/12859,313.264_Anhang,Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung (Anhang: Liste der Vereinbarungskantone zur Landwirtschaftlichen Schulgeldvereinbarung),no,2012-08-01,de,cantons/nw/313.264_Anhang
+nw/12860,313.264,Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung,no,2012-08-01,de,cantons/nw/313.264
+nw/12862,313.263,Vertrag über den Besuch der Kantonalen Bauernschule in Seedorf durch Schüler aus Nidwalden,no,2007-01-01,de,cantons/nw/313.263
+nw/12864,313.262,Vertrag über den Besuch der Kantonalen Landwirtschaftlichen Schule Pfäffikon SZ durch Schüler aus Nidwalden,no,2007-01-01,de,cantons/nw/313.262
+nw/12865,313.23,Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (IFM),yes,,de,cantons/nw/313.23
+nw/12868,313.22_Anhang,"Vereinbarung zwischen den Kantonen und dem Schweizerischen Roten Kreuz betreffend die berufliche Ausbildung des Pflegepersonals, des medizinisch-technischen und des medizinisch-therapeutischen Personals (Anhang: Anhang zu Ziff. 1.1)",no,,de,cantons/nw/313.22_Anhang
+nw/12870,313.22,"Vereinbarung zwischen den Kantonen und dem Schweizerischen Roten Kreuz betreffend die berufliche Ausbildung des Pflegepersonals, des medizinisch-technischen und des medizinisch-therapeutischen Personals",yes,,de,cantons/nw/313.22
+nw/12872,313.21,Vereinbarung zwischen den Kantonen Obwalden und Nidwalden über den Austausch von Schülern an den kantonalen Berufsschulen in Sarnen und Stans,no,2022-08-01,de,cantons/nw/313.21
+nw/12873,313.12,Vollzugsverordnung über die Brückenangebote für schulentlassene Jugendliche,yes,,de,cantons/nw/313.12/lexfind-12873
+nw/12875,313.11_Anhang,Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung (Anhang),no,2008-01-01,de,cantons/nw/313.11_Anhang
+nw/12876,313.112,Reglement über die Lehrabschlussprüfung im Fach Allgemeinbildung für gewerblich-industrielle Berufe,no,2008-08-01,de,cantons/nw/313.112
+nw/12878,313.111,Reglement über die kaufmännische Berufsmaturität,no,2015-01-01,de,cantons/nw/313.111
+nw/12883,313.1,Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung,yes,,de,cantons/nw/313.1
+nw/12887,312.32,Landratsbeschluss über die Festlegung des Standortes der Orientierungsschulen von Stans und Ennetmoos,yes,,de,cantons/nw/312.32
+nw/12889,312.31,Landratsbeschluss über die Festlegung der Standorte der Orientierungsschulen im Engelbergertal,yes,,de,cantons/nw/312.31
+nw/12891,312.22,Reglement über die Aufgaben und die Organisation der Werkschule,no,2010-08-01,de,cantons/nw/312.22
+nw/12892,312.21,Vollzugsverordnung über Brückenangebote für schulentlassene Jugendliche,no,2009-01-01,de,cantons/nw/312.21
+nw/12893,312.18,Reglement über die Aufgaben und die Organisation der Kleinklassen,no,2010-08-01,de,cantons/nw/312.18
+nw/12894,312.17,Reglement über die Aufgaben und die Organisation der Einführungsklassen,no,2010-08-01,de,cantons/nw/312.17
+nw/12895,312.15,Vollzugsverordnung über die Organisation der Heilpädagogischen Schule,no,2010-08-01,de,cantons/nw/312.15
+nw/12896,312.14,Vollzugsverordnung zum Volksschulgesetz betreffend den Bau von Schulanlagen,no,2025-08-01,de,cantons/nw/312.14
+nw/12899,312.12,Statut der Bildungsplanung Zentralschweiz,no,2007-01-01,de,cantons/nw/312.12
+nw/12908,312.1,Gesetz über die Volksschule,yes,,de,cantons/nw/312.1
+nw/12911,311.591,Reglement über die Anerkennung kantonaler Fachhochschuldiplome,no,,de,cantons/nw/311.591
+nw/12913,311.581,Reglement über die Anerkennung der Diplome für Erwachsenenbildner und Erwachsenenbildnerin,no,,de,cantons/nw/311.581
+nw/12915,311.565.1,Reglement des Schweizerischen Roten Kreuzes (SRK) über die Anerkennung von ausländischen Ausbildungsabschlüssen,no,,de,cantons/nw/311.565.1
+nw/12916,311.565,Verordnung der Schweizerischen Sanitätsdirektorenkonferenz (SDK) über die Anerkennung von ausländischen Ausbildungsabschlüssen,no,,de,cantons/nw/311.565
+nw/12918,311.563.1,Reglement über die Interkantonale Chiropraktorenprüfung,no,,de,cantons/nw/311.563.1
+nw/12919,311.563,Statut der Schweizerischen Sanitätsdirektorenkonferenz für die einheitliche Prüfung von Chiropraktoren und Chiropraktorinnen in der Schweiz,no,,de,cantons/nw/311.563
+nw/12920,311.562,Verordnung über die Anerkennung kantonaler Fachhochschuldiplome im Gesundheitswesen,no,2010-11-25,de,cantons/nw/311.562
+nw/12922,311.561.2,Beschluss zur Übergangsfrist und übergangsrechtlichen Behandlung von Ausbildungsabschlüssen,no,,de,cantons/nw/311.561.2
+nw/12923,311.561.1,Reglement des Schweizerischen Roten Kreuzes (SRK) über die Anerkennung kantonaler Ausbildungsabschlüsse,no,,de,cantons/nw/311.561.1
+nw/12926,311.561,Verordnung der Schweizerischen Sanitätsdirektorenkonferenz (SDK) über die Anerkennung kantonaler Ausbildungsabschlüsse im Gesundheitswesen in der Schweiz,no,,de,cantons/nw/311.561
+nw/12927,311.551,Reglement für die Anerkennung der Diplome der höheren Fachschule für Soziale Arbeit,no,,de,cantons/nw/311.551
+nw/12929,311.542,Reglement über die Anerkennung der Diplome für höhere Ausbildung in Musik,no,,de,cantons/nw/311.542
+nw/12930,311.541,Reglement für die Anerkennung der Diplome in bildender Kunst,no,,de,cantons/nw/311.541
+nw/12932,311.535,Reglement über die Anerkennung der Lehrdiplome in Schulischer Heilpädagogik,no,,de,cantons/nw/311.535
+nw/12933,311.533,Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe,no,,de,cantons/nw/311.533
+nw/12935,311.532,Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I,no,,de,cantons/nw/311.532
+nw/12937,311.531,Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen,no,,de,cantons/nw/311.531
+nw/12939,311.5,Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen,yes,,de,cantons/nw/311.5
+nw/12949,311.312,Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte,yes,,de,cantons/nw/311.312
+nw/12952,311.311,Regionales Schulabkommen Zentralschweiz,yes,,de,cantons/nw/311.311
+nw/12956,311.2_Anhang,Konkordat über die Schulkoordination (Anhang),no,,de,cantons/nw/311.2_Anhang
+nw/12959,311.2,Konkordat über die Schulkoordination,yes,,de,cantons/nw/311.2
+nw/12962,311.112_Anhang_3,Vereinbarung über die Entlöhnung der Lehrpersonen der Gemeindeschulen (Anhang 3: Lohnenwicklungsindex),no,2009-08-01,de,cantons/nw/311.112_Anhang_3
+nw/12964,311.112_Anhang_2,Vereinbarung über die Entlöhnung der Lehrpersonen der Gemeindeschulen (Anhang 2: Definition der Lohnbänder),no,2009-08-01,de,cantons/nw/311.112_Anhang_2
+nw/12966,311.112_Anhang_1,Vereinbarung über die Entlöhnung der Lehrpersonen der Gemeindeschulen (Anhang 1: Einreihung),no,2009-08-01,de,cantons/nw/311.112_Anhang_1
+nw/12967,311.112,Vereinbarung über die Entlöhnung der Lehrpersonen der Gemeindeschulen,yes,,de,cantons/nw/311.112
+nw/12969,311.1,Gesetz über das Bildungswesen,yes,,de,cantons/nw/311.1
+nw/12973,273.42,Vereinbarung über die Mitbenutzung des Untersuchungs- und Strafgefängnisses des Kantons Nidwalden durch den Kanton Uri,yes,,de,cantons/nw/273.42
+nw/12975,273.41,Verordnung über das kantonale Gefängnis,no,2007-01-01,de,cantons/nw/273.41
+nw/12976,273.3,Gesetz über den Straf- und Massnahmenvollzug,yes,,de,cantons/nw/273.3
+nw/12980,272.2_Anhang,Konkordat über die Vollstreckung von Zivilurteilen (Anhang: Verzeichnis der Vollstreckungsbehörden im Sinne von Art. 4 Abs. 2 des Konkordates),no,2011-01-01,de,cantons/nw/272.2_Anhang
+nw/12982,272.2,Konkordat über die Vollstreckung von Zivilurteilen,no,2011-01-01,de,cantons/nw/272.2
+nw/12983,272.1,Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlichrechtlicher Ansprüche,no,2011-01-01,de,cantons/nw/272.1
+nw/12984,271.5,Einführungsgesetz zum Übereinkommen über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen,yes,,de,cantons/nw/271.5
+nw/12986,271.2,Einführungsverordnung zum Bundesgesetz über die Banken und Sparkassen,no,2011-01-01,de,cantons/nw/271.2
+nw/12987,271.1,Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs,yes,,de,cantons/nw/271.1
+nw/12990,268.12,Verordnung über die Beurkundungsgebühren,yes,,de,cantons/nw/268.12
+nw/12991,268.111,Reglement über die öffentliche Beurkundung,yes,,de,cantons/nw/268.111
+nw/12993,268.11,Vollziehungsverordnung zum Gesetz über die öffentliche Beurkundung,yes,,de,cantons/nw/268.11
+nw/12994,268.1,Gesetz über die öffentlichen Beurkundungen,yes,,de,cantons/nw/268.1
+nw/12995,267.11,Vollzugsverordnung zum Gesetz über die Ausübung des Anwaltsberufes,yes,,de,cantons/nw/267.11
+nw/12998,267.1,Gesetz über die Ausübung des Anwaltsberufes,yes,,de,cantons/nw/267.1
+nw/13001,266.11,Vollzugsverordnung zum Gesetz über die Enteignung,yes,,de,cantons/nw/266.11
+nw/13002,266.1,Gesetz über die Enteignung,yes,,de,cantons/nw/266.1
+nw/13012,265.51,Verordnung zum Gesetz über die amtlichen Kosten,yes,,de,cantons/nw/265.51
+nw/13014,265.5,Gesetz über die amtlichen Kosten,yes,,de,cantons/nw/265.5
+nw/13015,265.2,Verordnung über das Verfahren vor dem Verfassungsgericht,yes,,de,cantons/nw/265.2
+nw/13016,265.1,Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege,yes,,de,cantons/nw/265.1
+nw/13020,264.1,Gesetz über die Sozialversicherungsrechtspflege,yes,,de,cantons/nw/264.1
+nw/13023,263.5,Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen,no,2011-01-01,de,cantons/nw/263.5
+nw/13026,263.31,Konvention betreffend die Ausbildung des Strafvollzugspersonals,yes,,de,cantons/nw/263.31
+nw/13029,263.2,Vereinbarung über die Zusammenarbeit bei der Verfolgung von Wirtschaftsdelikten,yes,,de,cantons/nw/263.2/lexfind-13029
+nw/13031,263.13,Einführungsverordnung zur Bundesgesetzgebung über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen,yes,,de,cantons/nw/263.13
+nw/13034,263.12,Einführungsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten,no,2019-01-01,de,cantons/nw/263.12
+nw/13038,263.11,Verordnung zur Bundesgesetzgebung über das Strafregister,yes,,de,cantons/nw/263.11
+nw/13041,263.1,Verordnung über den Strafprozess,no,2011-01-01,de,cantons/nw/263.1
+nw/13044,262.4,Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann,no,2018-07-01,de,cantons/nw/262.4
+nw/13047,262.3_Anhang,Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen (Anhang),no,2011-01-01,de,cantons/nw/262.3_Anhang
+nw/13049,262.3,Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen,no,2011-01-01,de,cantons/nw/262.3
+nw/13051,262.2_Anhang,Konkordat über die Schiedsgerichtsbarkeit (Anhang),no,2011-01-01,de,cantons/nw/262.2_Anhang
+nw/13052,262.2,Konkordat über die Schiedsgerichtsbarkeit,no,2011-01-01,de,cantons/nw/262.2
+nw/13054,262.1,Gesetz über den Zivilprozess,no,2011-01-01,de,cantons/nw/262.1
+nw/13056,261.11,Vollzugsverordnung über die kantonalrechtlichen Ordnungsbussen,no,2025-07-01,de,cantons/nw/261.11/lexfind-13056
+nw/13058,261.1,Gesetz über die Gerichte und die Justizbehörden,yes,,de,cantons/nw/261.1
+nw/13066,251.1,Gesetz über das kantonale Strafrecht,yes,,de,cantons/nw/251.1
+nw/13069,241.1,Einführungsverordnung zum Bundesgesetz gegen den unlauteren Wettbewerb,no,2011-01-01,de,cantons/nw/241.1
+nw/13071,231.1,Vollziehungsverordnung zum Bundesgesetz betreffend das Urheberrecht an Werken der Literatur und Kunst,no,2011-01-01,de,cantons/nw/231.1
+nw/13072,223.2,Regierungsratsbeschluss über den Normalarbeitsvertrag für Arbeitnehmerinnen und Arbeitnehmer in der Landwirtschaft,yes,,de,cantons/nw/223.2
+nw/13075,223.1,Kantonaler Normalarbeitsvertrag für Arbeitnehmerinnen und Arbeitnehmer in der Hauswirtschaft,yes,,de,cantons/nw/223.1
+nw/13076,221.4,Einführungsverordnung zu den bundesrechtlichen Bestimmungen über die Ehe- und Partnerschaftsvermittlung,no,2020-07-01,de,cantons/nw/221.4
+nw/13077,221.2,Einführungsverordnung zu den bundesrechtlichen Bestimmungen über die Miete und die nichtlandwirtschaftliche Pacht von Wohn- und Geschäftsräumen,no,2018-07-01,de,cantons/nw/221.2
+nw/13078,221.1,Einführungsgesetz zum Schweizerischen Obligationenrecht,yes,,de,cantons/nw/221.1
+nw/13082,214.31,Vertrag zwischen den Ständen Uri und Nidwalden betreffend die Spreitenbachischen Güter,no,2016-11-25,de,cantons/nw/214.31
+nw/13083,214.3,Hypothekar-Gesetz,yes,,de,cantons/nw/214.3
+nw/13087,214.221,Regierungsratsbeschluss über die Anerkennung der neuen Form der amtlichen Vermessung für das Siedlungs- und Berggebiet,no,2012-12-01,de,cantons/nw/214.221
+nw/13089,214.21,Vollzugsverordnung zum kantonalen Geoinformationsgesetz,yes,,de,cantons/nw/214.21/lexfind-13089
+nw/13092,214.2,Gesetz über Geoinformation,yes,,de,cantons/nw/214.2
+nw/13097,214.12_Anhang,Vollzugsverordnung über die Grundbuchgebühren (Anhang: Gebührentarif),no,2018-03-01,de,cantons/nw/214.12_Anhang
+nw/13101,214.12,Vollzugsverordnung über die Grundbuchgebühren,no,2018-03-01,de,cantons/nw/214.12
+nw/13103,214.11,Vollziehungsverordnung zum Gesetz über das Grundbuch,yes,,de,cantons/nw/214.11
+nw/13105,214.1,Gesetz über das Grundbuch,yes,,de,cantons/nw/214.1
+nw/13108,211.31,Vollzugsverordnung zum Grundstückerwerbsgesetz,yes,,de,cantons/nw/211.31
+nw/13111,211.3,Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland,yes,,de,cantons/nw/211.3
+nw/13113,211.15,Vollziehungsverordnung zum Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches betreffend das herrenlose Land und den Untergrund,yes,,de,cantons/nw/211.15
+nw/13116,211.14,Einführungsverordnung zur Bundesgesetzgebung über den Persönlichkeitsschutz,no,2008-10-01,de,cantons/nw/211.14
+nw/13118,211.13,Regierungsratsbeschluss über die Bezeichnung des zuständigen Geldinstituts für den Abschluss von Viehverpfändungen,yes,,de,cantons/nw/211.13
+nw/13120,211.11,Vollzugsverordnung zum Einführungsgesetz zum Zivilgesetzbuch über die Gebühren und Entschädigungen im Zivilrecht,no,2018-03-01,de,cantons/nw/211.11
+nw/13123,211.1,Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches,yes,,de,cantons/nw/211.1
+nw/13128,211.0,Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches,no,2013-01-01,de,cantons/nw/211.0
+nw/13130,191.2,Verfassung der Evangelisch-Reformierten Kirche Nidwalden,yes,,de,cantons/nw/191.2
+nw/13132,191.121,Landratsbeschluss über den Kantonsbeitrag an das Kapuzinerkloster Stans,yes,,de,cantons/nw/191.121
+nw/13134,191.12,"Gesetz über die Besoldung der kantonalen Behörden, Beamten und Angestellten (Bestimmungen über den Beitrag an das Kapuzinerkloster und die Landeswallfahrten)",yes,,de,cantons/nw/191.12
+nw/13135,191.11,Verordnung über die Verwaltung des Diözesanfonds,yes,,de,cantons/nw/191.11
+nw/13137,191.1,Verfassung der Römisch-Katholischen Landeskirche des Kantons Nidwalden,yes,,de,cantons/nw/191.1
+nw/13139,181.1,"Gesetz über das Korporationsbürgerrecht, die Organisation und Verwaltung der Korporationen sowie die Nutzung des Korporationsvermögens",yes,,de,cantons/nw/181.1
+nw/13141,171.1_Anhang,Gesetz über Organisation und Verwaltung der Gemeinden (Anhang: Wappen der Gemeinden),no,,de,cantons/nw/171.1_Anhang
+nw/13142,171.15,Verordnung über das Rechnungswesen der Gemeinden,no,2014-01-01,de,cantons/nw/171.15
+nw/13143,171.1,Gesetz über Organisation und Verwaltung der Gemeinden,yes,,de,cantons/nw/171.1
+nw/13147,165.212,Beschluss über den Umwandlungssatz für die Altersrente,no,2009-01-01,de,cantons/nw/165.212
+nw/13149,165.211,Landratsbeschluss über die Teuerungszulage an Rentenbezügerinnen und Rentenbezüger der kantonalen Pensionskasse,yes,,de,cantons/nw/165.211
+nw/13152,165.21,Vollziehungsverordnung zum Gesetz über die kantonale Pensionskasse,no,2009-01-01,de,cantons/nw/165.21
+nw/13155,165.2,Gesetz über die kantonale Pensionskasse,yes,,de,cantons/nw/165.2
+nw/13161,165.12,Landratsbeschluss über die Festlegung der Anstellungsinstanz im Sinne der Personalgesetzgebung,yes,,de,cantons/nw/165.12
+nw/13164,165.117_Anhang_3,Vollzugsverordnung betreffend die Lehrpersonen (Anhang 3: Lohnentwicklungsindex),no,,de,cantons/nw/165.117_Anhang_3
+nw/13167,165.117_Anhang_2,Vollzugsverordnung betreffend die Lehrpersonen (Anhang 2),no,,de,cantons/nw/165.117_Anhang_2
+nw/13175,165.117_Anhang_1,Vollzugsverordnung betreffend die Lehrpersonen (Anhang 1: Berufliche Tätigkeiten),no,,de,cantons/nw/165.117_Anhang_1
+nw/13179,165.117,Verordnung betreffend die Lehrpersonen,yes,,de,cantons/nw/165.117
+nw/13181,165.116,Vollzugsverordnung zum Personalgesetz betreffend das Vorschlagswesen,yes,,de,cantons/nw/165.116
+nw/13183,165.115,Vollzugsverordnung zum Personalgesetz betreffend die Benützung von Parkplätzen,yes,,de,cantons/nw/165.115
+nw/13186,165.114,"Vollzugsverordnung zum Personalgesetz betreffend die Aus-, Fort- und Weiterbildung",no,2026-01-01,de,cantons/nw/165.114
+nw/13189,165.113_Anhang_6,Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 6: Inkonvenienzzulagen),no,,de,cantons/nw/165.113_Anhang_6
+nw/13192,165.113_Anhang_5,Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 5: Bezugsformen für Anerkennungsprämien),no,,de,cantons/nw/165.113_Anhang_5
+nw/13194,165.113_Anhang_4,Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 4: Berechnung der Lohnanpassungsvorschläge gemäss § 9 EntlV),no,,de,cantons/nw/165.113_Anhang_4
+nw/13203,165.113_Anhang_3,Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 3: Leistungslohnbänder),no,2021-01-01,de,cantons/nw/165.113_Anhang_3
+nw/13218,165.113,Verordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung,no,2026-01-01,de,cantons/nw/165.113
+nw/13222,165.112,Vollzugsverordnung zum Personalgesetz betreffend die Arbeitszeit,no,2026-01-01,de,cantons/nw/165.112
+nw/13226,165.111_Anhang,Vollzugsverordnung zum Personalgesetz (Anhang: Kompetenzenregelung),no,,de,cantons/nw/165.111_Anhang
+nw/13228,165.111,Verordnung zum Personalgesetz,yes,,de,cantons/nw/165.111
+nw/13231,165.1,Gesetz über das öffentlich-rechtliche Arbeitsverhältnis,yes,,de,cantons/nw/165.1
+nw/13238,161.3,Gesetz über die Entschädigung der Behörden,yes,,de,cantons/nw/161.3
+nw/13242,161.2,Gesetz über die Haftung des Gemeinwesens und seiner Funktionäre,yes,,de,cantons/nw/161.2
+nw/13244,161.13,Landratsbeschluss über das Ruhegehalt von ehemaligen Mitgliedern des Regierungsrates,yes,,de,cantons/nw/161.13
+nw/13246,161.12,Landratsbeschluss über Amtseid und Handgelübde,yes,,de,cantons/nw/161.12
+nw/13249,161.1,Gesetz über die kantonalen und kommunalen Behörden,yes,,de,cantons/nw/161.1
+nw/13254,152.511,Reglement über die Notorganisation des Kantons Nidwalden,yes,,de,cantons/nw/152.511
+nw/13256,152.51,Verordnung zum Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen,yes,,de,cantons/nw/152.51
+nw/13257,152.5,Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen,yes,,de,cantons/nw/152.5
+nw/13259,152.3,Vereinbarung über die Zusammenarbeit der Kantone Obwalden und Nidwalden zur Gleichstellung von Frau und Mann,no,2011-01-01,de,cantons/nw/152.3/lexfind-13259
+nw/13260,152.2,Vereinbarung über das Informatikleistungszentrum der Kantone Obwalden und Nidwalden,yes,,de,cantons/nw/152.2
+nw/13265,152.11_Anhang,Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen),no,,de,cantons/nw/152.11_Anhang
+nw/13277,152.1,Gesetz über die Organisation des Regierungsrates und der Verwaltung,yes,,de,cantons/nw/152.1
+nw/13281,151.11,Reglement über die Geschäftsordnung des Landrates,yes,,de,cantons/nw/151.11
+nw/13284,151.1,Gesetz über die Organisation und die Geschäftsführung des Landrates,yes,,de,cantons/nw/151.1
+nw/13290,141.11_Anhang,Vollzugsverordnung zum Publikationsgesetz (Anhang),no,,de,cantons/nw/141.11_Anhang
+nw/13292,141.111,Regierungsratsbeschluss über die Feststellung der negativen Rechtskraft der Nidwaldner Gesetzessammlung,yes,,de,cantons/nw/141.111
+nw/13294,141.11,Verordnung zum Publikationsgesetz,yes,,de,cantons/nw/141.11
+nw/13296,141.1,Gesetz über die amtlichen Veröffentlichungen,yes,,de,cantons/nw/141.1
+nw/13306,133.2,Weisungen über die Urnenabstimmungen in den Gemeinden,no,2010-01-01,de,cantons/nw/133.2
+nw/13308,132.2,Gesetz über die politischen Rechte im Kanton,yes,,de,cantons/nw/132.2
+nw/13314,132.12,Regierungsratsbeschluss über die Festlegung der Zahl der in jeder politischen Gemeinde zu wählenden Mitglieder des Landrates für die Amtsdauer 2026-2030,yes,,de,cantons/nw/132.12
+nw/13316,132.11,Vollzugsverordnung zum Gesetz über die Verhältniswahl des Landrates,yes,,de,cantons/nw/132.11
+nw/13320,132.1,Gesetz über die Verhältniswahl des Landrates,yes,,de,cantons/nw/132.1
+nw/13323,131.1,Einführungsgesetz zur Bundesgesetzgebung über die politischen Rechte,yes,,de,cantons/nw/131.1
+nw/13329,122.2,Einführungsgesetz zum Ausländer- und Integrationsgesetz und zum Asylgesetz,yes,,de,cantons/nw/122.2
+nw/13330,122.12,Einführungsverordnung zur Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige,no,2010-03-01,de,cantons/nw/122.12
+nw/13331,122.11_Anhang,Vollziehungsverordnung zum Gesetz über die Niederlassung der Schweizer (Anhang: Gebührentarif),no,2010-03-01,de,cantons/nw/122.11_Anhang
+nw/13332,122.11,Verordnung zum Gesetz über Niederlassung und Aufenthalt,yes,,de,cantons/nw/122.11
+nw/13335,122.1,Gesetz über Niederlassung und Aufenthalt,yes,,de,cantons/nw/122.1
+nw/13337,121.12,Landsgemeindebeschluss über das Bürgerrecht der Alten Landleute von Unterwalden,yes,,de,cantons/nw/121.12
+nw/13338,121.111,Vollzugsverordnung zum Bürgerrechtsgesetz betreffend die Gebühren,no,2018-03-01,de,cantons/nw/121.111
+nw/13339,121.11,Verordnung zum kantonalen Bürgerrechtsgesetz,yes,,de,cantons/nw/121.11
+nw/13343,121.1,Gesetz über das Kantons- und das Gemeindebürgerrecht,yes,,de,cantons/nw/121.1
+nw/13347,113.1,Landratsbeschluss über die Festlegung des Kantonswappens,yes,,de,cantons/nw/113.1
+nw/13351,112.2,Gerichtlicher Vergleich zwischen dem Kanton Luzern und dem Kanton Nidwalden über die Hoheits- und Fischereigrenzen im Vierwaldstättersee,yes,,de,cantons/nw/112.2
+nw/13355,112.1,"Landratsbeschluss über die Festlegung der Kantonsgrenze auf dem Vierwaldstättersee zwischen Nidwalden und den Kantonen Uri, Schwyz und Obwalden",yes,,de,cantons/nw/112.1
+nw/13357,111.1,Landratsbeschluss zur Erläuterung der Kantonsverfassung,yes,,de,cantons/nw/111.1
+nw/13358,111,Verfassung des Kantons Nidwalden,yes,,de,cantons/nw/111
+nw/13360,313.111.1,Reglement betreffend die prüfungsfreie Aufnahme in die Berufsmaturitätsschule,no,2008-01-01,de,cantons/nw/313.111.1
+nw/13361,421.11,Vollzugsverordnung zum kantonalen Zivilschutzgesetz,yes,,de,cantons/nw/421.11
+nw/13364,421.11_Anhang_1,Vollzugsverordnung zum kantonalen Zivilschutzgesetz (Anhang 1: Ersatzbeiträge für Schutzräume),no,,de,cantons/nw/421.11_Anhang_1
+nw/13367,421.11_Anhang_2,Vollzugsverordnung zum kantonalen Zivilschutzgesetz (Anhang 2: Entschädigung der Gemeinden für die Benützung der Schutzanlagen),no,,de,cantons/nw/421.11_Anhang_2
+nw/13369,311.21,Statut der Bildungsdirektoren-Konferenz Zentralschweiz,yes,,de,cantons/nw/311.21
+nw/13371,521.11_Anhang_4,Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden (Anhang 4: Quellensteuer für ausländische Arbeitnehmer),no,2014-01-01,de,cantons/nw/521.11_Anhang_4
+nw/13374,521.11_Anhang_5,Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden (Anhang 5: Quellensteuer für ausländische Arbeitnehmer),no,2014-01-01,de,cantons/nw/521.11_Anhang_5
+nw/13375,273.4,Gesetz über das kantonale Gefängnis,yes,,de,cantons/nw/273.4
+nw/13378,642.25,"Preis für Naturstrom-Zertifikate ""RegioMix"" (Preis RegioMix 2007)",no,,de,cantons/nw/642.25
+nw/13381,642.26,Sonderpreis Rücklieferung Entgelt für fossil produzierte Überschussenergie von unabhängigen Produzenten (RP2 2006),no,,de,cantons/nw/642.26
+nw/13383,114.1,Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich,yes,,de,cantons/nw/114.1
+nw/13385,314.12,Vollzugsverordnung betreffend die Maturitätsprüfung,yes,,de,cantons/nw/314.12
+nw/13386,152.512,Reglement über die Organisation CARE Nidwalden,yes,,de,cantons/nw/152.512
+nw/13387,313.24,Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung,yes,,de,cantons/nw/313.24
+nw/13391,313.24_Anhang,Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Anhang: Schuljahr 2018/2019),no,,de,cantons/nw/313.24_Anhang
+nw/13393,311.5_Anhang,Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Anhang: Anhang gemäss Art. 12ter Abs. 1),no,,de,cantons/nw/311.5_Anhang
+nw/13395,273.1,Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen,yes,,de,cantons/nw/273.1
+nw/13397,311.561.3,Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz,yes,,de,cantons/nw/311.561.3
+nw/13399,313.113,Verordnung über die Aufnahme in schulisch organisierte Grundbildungen sowie in Fachmittelschulen,yes,,de,cantons/nw/313.113
+nw/13403,717.311,Gebühren für hoheitliche Tätigkeiten des Laboratoriums der Urkantone,yes,,de,cantons/nw/717.311
+nw/13407,717.312,Entschädigungen für die nebenamtlichen Mitarbeiter des Veterinäramtes der Urkantone,yes,,de,cantons/nw/717.312
+nw/13408,311.565.2,Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK),no,,de,cantons/nw/311.565.2
+nw/13410,232.1,Gesetz über den Datenschutz,yes,,de,cantons/nw/232.1
+nw/13413,631.2,Interkantonale Vereinbarung über die Regulierung des Abflusses des Vierwaldstättersees,yes,,de,cantons/nw/631.2
+nw/13417,923.21,Einführungsverordnung zum Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit,no,2010-01-01,de,cantons/nw/923.21
+nw/13418,841.123,Gegenrechtserklärung der Jagdverwaltung des Kantons Bern und der Kantonsregierung von Nidwalden über die Anerkennung der Jagdfähigkeitsausweise,yes,,de,cantons/nw/841.123
+nw/13420,841.122,Gegenrechtserklärung der Kantonsregierungen von Aargau und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise,yes,,de,cantons/nw/841.122
+nw/13421,841.121,Gegenrechtserklärung der Kantonsregierungen von Luzern und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise,yes,,de,cantons/nw/841.121
+nw/13424,841.11_Anhang_2,Vollzugsverordnung zum kantonalen Jagdgesetz (Anhang 2: Wertersatz),no,,de,cantons/nw/841.11_Anhang_2
+nw/13426,841.111_Anhang,Jagdbetriebsvorschriften 2011 (Anhang),no,2012-01-01,de,cantons/nw/841.111_Anhang
+nw/13428,211.2,Gesetz zum Schutz der Persönlichkeit,yes,,de,cantons/nw/211.2
+nw/13431,232.12,"Vereinbarung der Kantone Schwyz, Obwalden und Nidwalden über die Zusammenarbeit im Datenschutz",yes,,de,cantons/nw/232.12
+nw/13436,641.21,Einführungsverordnung zur Bundesgesetzgebung über die Stromversorgung,no,2014-01-01,de,cantons/nw/641.21
+nw/13437,651.3_Anhang,Gesetz über die Strassenverkehrssteuern (Anhang: Tarif der Strassenverkehrssteuer),no,,de,cantons/nw/651.3_Anhang
+nw/13438,651.3,Gesetz über die Strassenverkehrssteuern,yes,,de,cantons/nw/651.3
+nw/13440,165.2_Anhang_2,Gesetz über die kantonale Pensionskasse (Anhang 2: Einlagen für maximale Altersleistungen bei ordentlichem Altersrücktritt),no,2014-01-01,de,cantons/nw/165.2_Anhang_2
+nw/13442,165.2_Anhang_1,Gesetz über die kantonale Pensionskasse (Anhang 1: Umwandlungssatz für die Altersrente),no,2014-01-01,de,cantons/nw/165.2_Anhang_1
+nw/13443,165.113_Anhang_7,Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 7: Einreihung von Schulleitungen an Gemeindeschulen in Lohnbänder),no,,de,cantons/nw/165.113_Anhang_7
+nw/13444,165.2_Anhang_3,Gesetz über die kantonale Pensionskasse (Anhang 3: Einlagen für maximale Altersleistungen bei vorzeitigem Altersrücktritt),no,2014-01-01,de,cantons/nw/165.2_Anhang_3
+nw/13445,521.21,Landratsbeschluss über die Festsetzung eines Steuerrabattes für das Steuerjahr 2009,no,2010-01-01,de,cantons/nw/521.21
+nw/13447,742.113,Interkantonale Vereinbarung über die hochspezialisierte Medizin,yes,,de,cantons/nw/742.113
+nw/13449,721.13,Vollzugsverordnung zur kurzfristigen Bekämpfung übermässiger Luftschadstoff-Immissionen,yes,,de,cantons/nw/721.13
+nw/13455,651.121,Verwaltungsvereinbarung über den polizeilichen Betrieb des Seelisbergtunnels,yes,,de,cantons/nw/651.121
+nw/13456,323.11,Vollzugsverordnung zum Archivierungsgesetz,yes,,de,cantons/nw/323.11
+nw/13458,323.11_Anhang_2,Vollzugsverordnung zum Archivierungsgesetz (Anhang 2: Gebührentarif),no,2018-03-01,de,cantons/nw/323.11_Anhang_2
+nw/13459,323.11_Anhang_1,Vollzugsverordnung zum Archivierungsgesetz (Anhang 1: Benutzungsordnung für das Staatsarchiv),no,,de,cantons/nw/323.11_Anhang_1
+nw/13461,821.113,Regierungsratsbeschluss betreffend einem Anpflanz- und Inverkehrbringungsverbot für Weissdornpflanzen im Kanton Nidwalden,yes,,de,cantons/nw/821.113
+nw/13463,821.12,Vollzugsverordnung über die kontrollierte Ursprungsbezeichnung für Weine,yes,,de,cantons/nw/821.12
+nw/13464,317.121.4,Reglement für das Nachdiplomstudium für Dozierende an Pädagogischen Hochschulen,no,2013-08-01,de,cantons/nw/317.121.4
+nw/13468,841.15_Anhang,Verordnung über die Wildruhegebiete (Anhang),no,,de,cantons/nw/841.15_Anhang
+nw/13472,311.112_Anhang,Vereinbarung über die Entlöhnung der Lehrpersonen der Gemeindeschulen (Anhang: Einreihung),no,,de,cantons/nw/311.112_Anhang
+nw/13478,923.1,Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,yes,,de,cantons/nw/923.1
+nw/13479,923.11,Einführungsverordnung zur Gesetzgebung über Massnahmen zur Wahrung der inneren Sicherheit,yes,,de,cantons/nw/923.11
+nw/13480,133.12,Vollzugsverordnung über Urnenabstimmungen in kommunalen Angelegenheiten,yes,,de,cantons/nw/133.12
+nw/13481,171.2,Gesetz über den Finanzhaushalt der Gemeinden,yes,,de,cantons/nw/171.2
+nw/13482,717.32,Ausführungsbestimmungen zum Konkordat betreffend das Laboratorium der Urkantone,yes,,de,cantons/nw/717.32
+nw/13483,232.2,Gesetz über die Harmonisierung amtlicher Register,yes,,de,cantons/nw/232.2
+nw/13485,912.5,Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten,yes,,de,cantons/nw/912.5
+nw/13486,641.11_Anhang_1,Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Anhang 1: Stand der Technik),no,,de,cantons/nw/641.11_Anhang_1
+nw/13488,641.11_Anhang_2,Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Anhang 2: Winterlicher Wärmeschutz),no,,de,cantons/nw/641.11_Anhang_2
+nw/13490,641.11_Anhang_3,Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Anhang 3: Minimale Dämmstärken bei Wassererwärmern sowie bei Warmwasser- und Wärmespeichern),no,,de,cantons/nw/641.11_Anhang_3
+nw/13492,641.11_Anhang_4,Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Anhang 4: Minimale Dämmstärken bei Verteilleitungen der Heizung sowie bei Warmwasserleitungen),no,,de,cantons/nw/641.11_Anhang_4
+nw/13493,641.11_Anhang_5,Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Anhang 5: Maximale UR-Werte für erdverlegte Leitungen),no,,de,cantons/nw/641.11_Anhang_5
+nw/13495,641.11_Anhang_6,"Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Anhang 6: Minimale Dämmstärken bei Luftkanälen, Rohren und Geräten von Lüftungs- und Klimaanlagen)",no,,de,cantons/nw/641.11_Anhang_6
+nw/13497,641.11_Anhang_7,Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien (Anhang 7: Standardlösungen zum Nachweis des Höchstanteils an nichterneuerbaren Energien),no,,de,cantons/nw/641.11_Anhang_7
+nw/13499,741.31,"Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",yes,,de,cantons/nw/741.31
+nw/13502,741.31_Anhang,"Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (Anhang: Hilfsmittel, Pflegehilfs- und Behandlungsgeräte (§ 18 Abs. 1))",no,,de,cantons/nw/741.31_Anhang
+nw/13504,741.32,Verordnung zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2026,yes,,de,cantons/nw/741.32
+nw/13510,717.313,Gebühren für hoheitliche Tätigkeiten des Kantonschemikers der Urkantone,yes,,de,cantons/nw/717.313
+nw/13511,511.11,Vollzugsverordnung zum Gesetz über den Finanzhaushalt des Kantons,yes,,de,cantons/nw/511.11
+nw/13513,261.12,Landratsbeschluss über den Gesamtbeschäftigungsgrad der Präsidien am Kantonsgericht,yes,,de,cantons/nw/261.12
+nw/13516,171.21,Vollzugsverordnung zum Gesetz über den Finanzhaushalt der Gemeinden,yes,,de,cantons/nw/171.21
+nw/13518,742.112,Verordnung zur Pflegefinanzierung,yes,,de,cantons/nw/742.112
+nw/13521,742.13,Landratsbeschluss über die Festsetzung des kantonalen Anteils an die Abgeltung der Akut- und Übergangspflege,yes,,de,cantons/nw/742.13
+nw/13523,317.120,Vereinbarung über den Vollzug der Aufhebung des Konkordats über die Pädagogische Hochschule Zentralschweiz,no,2013-08-01,de,cantons/nw/317.120
+nw/13525,261.2,Gesetz über die Kosten im Verfahren vor den Gerichten und den Justizbehörden,yes,,de,cantons/nw/261.2
+nw/13528,742.141,Vertrag zwischen dem Kanton Nidwalden und der Einwohnergemeinde Seelisberg betreffend Abgeltung von Pflegeleistungen,yes,,de,cantons/nw/742.141
+nw/13529,742.14,Landratsbeschluss über die Festsetzung des kantonalen Anteils an die Finanzierung der stationären Leistungen,yes,,de,cantons/nw/742.14
+nw/13533,717.11,Vollzugsverordnung zum Lebensmittel- und Veterinärgesetz,yes,,de,cantons/nw/717.11
+nw/13534,742.142,Regierungsratsbeschluss über den vorläufigen Tarif für das Jahr 2014 der Geburtshaus Stans GmbH für die stationäre Behandlung im Rahmen der obligatorischen Krankenpflegeversicherung,no,2016-07-01,de,cantons/nw/742.142
+nw/13536,642.35,Landratsbeschluss über Beteiligungen und Investitionen des Kantonalen Elektrizitätswerkes Nidwalden zur Produktion von erneuerbarem Strom,yes,,de,cantons/nw/642.35
+nw/13538,821.114,Regierungsratsbeschluss zur Bekämpfung der Edelkastaniengallwespe,no,2014-12-01,de,cantons/nw/821.114
+nw/13540,742.143,Regierungsratsbeschluss über den vorläufigen Tarif für das Jahr 2014 des Kantonsspitals Nidwalden für die stationäre Behandlung im Rahmen der obligatorischen Krankenpflegeversicherung,no,2016-07-01,de,cantons/nw/742.143
+nw/13543,742.144,Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2026 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung,yes,,de,cantons/nw/742.144
+nw/13547,742.116,Vollzugsverordnung über die Verlustscheine in der obligatorischen Krankenpflegeversicherung,yes,,de,cantons/nw/742.116
+nw/13553,613.112,Reglement über Beitragsleistungen an die Brandbekämpfung,yes,,de,cantons/nw/613.112
+nw/13556,764.11,Vollzugsverordnung zum Kinderbetreuungsgesetz,yes,,de,cantons/nw/764.11
+nw/13558,211.12,Vollzugsverordnung zum Einführungsgesetz zum Zivilgesetzbuch über die Entschädigung für Beiständinnen und Beistände,yes,,de,cantons/nw/211.12
+nw/13560,232.21,Vollzugsverordnung zum kantonalen Registerharmonisierungsgesetz,yes,,de,cantons/nw/232.21
+nw/13562,764.1,Gesetz über die familienergänzende Kinderbetreuung,yes,,de,cantons/nw/764.1
+nw/13563,317.112,"Personalverordnung der Hochschule Luzern, FH Zentralschweiz",yes,,de,cantons/nw/317.112
+nw/13565,317.111,Zentralschweizer Fachhochschul-Verordnung,yes,,de,cantons/nw/317.111
+nw/13567,311.512,Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen,no,,de,cantons/nw/311.512
+nw/13568,311.311_Anhang,Regionales Schulabkommen Zentralschweiz (Anhang: Höhe der Beiträge und Regelung des Wohnsitzes),no,,de,cantons/nw/311.311_Anhang
+nw/13571,317.113,"Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz",yes,,de,cantons/nw/317.113
+nw/13572,214.22,Gebührentarif für die Nutzung des Geoinformationssystems,yes,,de,cantons/nw/214.22
+nw/13574,211.4,Gesetz über die Flurgenossenschaften,yes,,de,cantons/nw/211.4
+nw/13576,841.16_Anhang,Verordnung über die zeitlich befristeten Wildschutzgebiete (Anhang),no,,de,cantons/nw/841.16_Anhang
+nw/13578,841.16,Verordnung über die zeitlich befristeten Wildschutzgebiete,yes,,de,cantons/nw/841.16
+nw/13580,211.41,Vollzugsverordnung zum Gesetz über die Flurgenossenschaften,yes,,de,cantons/nw/211.41
+nw/13582,313.53,Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen,yes,,de,cantons/nw/313.53
+nw/13584,742.15,Vollzugsverordnung über den Datenaustausch für die Prämienverbilligung,yes,,de,cantons/nw/742.15
+nw/13585,641.2,Einführungsgesetz zum Bundesgesetz über die Stromversorgung,yes,,de,cantons/nw/641.2
+nw/13587,711.12,Vollzugsverordnung betreffend die Einschränkung der Zulassung zur Tätigkeit zulasten der Krankenversicherung,no,2022-01-01,de,cantons/nw/711.12
+nw/13591,855.11,Einführungsverordnung zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten,yes,,de,cantons/nw/855.11
+nw/13594,742.145,Regierungsratsbeschluss über den vorläufigen Tarif für das Jahr 2014 des Kantonsspitals Nidwalden für die ambulanten Leistungen im Rahmen der obligatorischen Krankenpflegeversicherung,no,2017-01-01,de,cantons/nw/742.145
+nw/13596,912.111,Interkantonale Vereinbarung über die Zusammenarbeit im Bereiche der polizeilichen Begleitung von Ausnahmetransporten,no,2020-01-01,de,cantons/nw/912.111
+nw/13597,912.111_Anhang,Interkantonale Vereinbarung über die Zusammenarbeit im Bereiche der polizeilichen Begleitung von Ausnahmetransporten (Anhang: Tarifordnung über die Gebühren zur Interkantonalen Vereinbarung über die Zusammenarbeit im Bereiche der polizeilichen Begleitung von Ausnahmetransporten),no,2020-01-01,de,cantons/nw/912.111_Anhang
+nw/13598,911.2,Konkordat über private Sicherheitsdienstleistungen,no,2021-01-01,de,cantons/nw/911.2
+nw/13599,911.0,Gesetz über den Katastropheneinsatz,yes,,de,cantons/nw/911.0
+nw/13601,611.2,Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe,yes,,de,cantons/nw/611.2
+nw/13607,761.2,Gesetz über die Angebote für Personen mit besonderen Betreuungsbedürfnissen,yes,,de,cantons/nw/761.2
+nw/13609,761.21,Vollzugsverordnung zum Gesetz über die Angebote für Personen mit besonderen Betreuungsbedürfnissen,yes,,de,cantons/nw/761.21
+nw/13613,313.13,Verordnung über die Berufsmaturität,yes,,de,cantons/nw/313.13
+nw/13616,611.011,Vollziehungsverordnung zum Gesetz über die Raumplanung und das öffentliche Baurecht,yes,,de,cantons/nw/611.011
+nw/13618,611.01,Gesetz über die Raumplanung und das öffentliche Baurecht,yes,,de,cantons/nw/611.01
+nw/13627,611.111,Regierungsratsbeschluss über das Inkrafttreten der Planungs- und Baugesetzgebung,yes,,de,cantons/nw/611.111
+nw/13629,611.2_Anhang_1,Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe (Anhang 1: Begriffe und Messweisen),no,,de,cantons/nw/611.2_Anhang_1
+nw/13631,642.121_Anhang_2,Reglement für Anschlüsse an das Verteilnetz des EWN (Anhang 2: Grösse Anschlussstromunterbrecher (Niederspannungsnetz)),no,,de,cantons/nw/642.121_Anhang_2
+nw/13634,761.11_Anhang_2,Vollzugsverordnung zum Gesetz über die Sozialhilfe (Anhang 2: Verbindliche Richtlinien der kantonalen Sozialkommission (§ 8 SHV)),no,,de,cantons/nw/761.11_Anhang_2
+nw/13636,611.011_Anhang,Vollziehungsverordnung zum Gesetz über die Raumplanung und das öffentliche Baurecht (Anhang),no,,de,cantons/nw/611.011_Anhang
+nw/13638,642.121_Anhang_3,Reglement für Anschlüsse an das Verteilnetz des EWN (Anhang 3: Netzkosten- und Netzanschlussbeiträge),no,,de,cantons/nw/642.121_Anhang_3
+nw/13640,611.2_Anhang_2,Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe (Anhang 2: Skizzen),no,,de,cantons/nw/611.2_Anhang_2
+nw/13646,642.121_Anhang_1,Reglement für Anschlüsse an das Verteilnetz des EWN (Anhang 1: Prinzipschema Anschluss an das Niederspannungsnetz),no,,de,cantons/nw/642.121_Anhang_1
+nw/13648,761.11_Anhang_1,Vollzugsverordnung zum Gesetz über die Sozialhilfe (Anhang 1: Abweichungen von den Skos-Richtlinien (§ 8 SHV)),no,,de,cantons/nw/761.11_Anhang_1
+nw/13650,315.1,Interkantonale Vereinbarung über den schweizerischen Hochschulbereich,yes,,de,cantons/nw/315.1
+nw/13653,315.1_Anhang,Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Anhang: Vertretung im Hochschulrat gemäss Artikel 6 und Zuordnung von Punkten bei der Gewichtung der Stimmen bei Beschlüssen des Hochschulrats gemäss Artikel 7),no,,de,cantons/nw/315.1_Anhang
+nw/13654,761.3,Interkantonale Vereinbarung für soziale Einrichtungen,yes,,de,cantons/nw/761.3
+nw/13657,761.3_Anhang_1,Interkantonale Vereinbarung für soziale Einrichtungen (Anhang 1: Inkrafttreten der IVSE),no,,de,cantons/nw/761.3_Anhang_1
+nw/13659,761.3_Anhang_2,Interkantonale Vereinbarung für soziale Einrichtungen (Anhang 2: Abkürzungen),no,,de,cantons/nw/761.3_Anhang_2
+nw/13660,761.3_Anhang_3,Interkantonale Vereinbarung für soziale Einrichtungen (Anhang 3: Liste der Vereinbarungskantone mit den Bereichen für die der Beitritt gilt (in der Reihenfolge der Beschlüsse)),no,,de,cantons/nw/761.3_Anhang_3
+nw/13663,761.3_Anhang_4,Interkantonale Vereinbarung für soziale Einrichtungen (Anhang 4: Ratifizierung der Anpassungen der IVSE an die NFA mit Inkrafttreten per 1. Januar 2008),no,,de,cantons/nw/761.3_Anhang_4
+nw/13664,263.14,Einführungsverordnung zur Bundesgesetzgebung über die Bearbeitung biometrischer erkennungsdienstlicher Daten,yes,,de,cantons/nw/263.14
+nw/13666,611.4,Einführungsverordnung zur Bundesgesetzgebung über Zweitwohnungen,yes,,de,cantons/nw/611.4
+nw/13668,652.11,Landratsbeschluss über die kantonalen Schwellenwerte im öffentlichen Verkehr,yes,,de,cantons/nw/652.11
+nw/13670,622.14,Vollzugsverordnung über das Perimeterverfahren,yes,,de,cantons/nw/622.14
+nw/13672,761.22,Regierungsratsbeschluss betreffend die Liste der Einrichtungen für die Betreuung von volljährigen Betreuungsbedürftigen,yes,,de,cantons/nw/761.22
+nw/13674,522.11,Konkordat zwischen den Kantonen der schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen,yes,,de,cantons/nw/522.11
+nw/13675,94.09,Messwesen siehe 862.1,no,,de,cantons/nw/94.09
+nw/13677,621.101,Verzeichnis für National- und Kantonsstrassen siehe 622.12,no,,de,cantons/nw/621.101
+nw/13678,642.310.1,Staatsvertrag zwischen den Kantonen Obwalden und Nidwalden betreffend die Nutzung der Engelbergeraa siehe 632.1,no,,de,cantons/nw/642.310.1
+nw/13680,521.405,Motorfahrzeugsteuer siehe 651.3,no,,de,cantons/nw/521.405
+nw/13681,731.402,Arbeitslosenversicherung siehe 744.1,no,,de,cantons/nw/731.402
+nw/13683,540.1,Wehrpflichtersatz siehe 413.1,no,,de,cantons/nw/540.1
+nw/13685,654.110.1,Staatsvertrag zwischen den Kantonen Obwalden und Nidwalden betreffend die Nutzung der Engelbergeraa siehe 632.1,no,,de,cantons/nw/654.110.1
+nw/13686,94.02,Baupolizei siehe 611.1,no,,de,cantons/nw/94.02
+nw/13687,521.407,Hundesteuer siehe 826.3,no,,de,cantons/nw/521.407
+nw/13689,842.301,Hoheits- und Fischereigrenzen zwischen dem Kanton Luzern und dem Kanton Nidwalden siehe 112.2,no,,de,cantons/nw/842.301
+nw/13691,263.401,Militärisches Übertretungs- und Disziplinarstrafverfahren siehe 411.1,no,,de,cantons/nw/263.401
+nw/13692,866.201,Konkurs- und Nachlassverfahren von Banken und Sparkassen siehe 271.2,no,,de,cantons/nw/866.201
+nw/13694,94.07,Forstpolizei siehe 831.1,no,,de,cantons/nw/94.07
+nw/13696,632.201,Schifffahrt siehe 654,no,,de,cantons/nw/632.201
+nw/13697,743.02,"Erwerbsersatz, Rechtspflege siehe 264.1",no,,de,cantons/nw/743.02
+nw/13699,912.101,Rettungsdienst auf dem Vierwaldstättersee siehe 654.2,no,,de,cantons/nw/912.101
+nw/13700,521.402,Handänderungssteuer siehe 521.1,no,,de,cantons/nw/521.402
+nw/13702,867.402,Viehversicherung siehe 826.2,no,,de,cantons/nw/867.402
+nw/13703,94.05,Gesundheitspolizei siehe 711.1,no,,de,cantons/nw/94.05
+nw/13705,611.301,Förderung des Wohnungsbaus siehe 751.1,no,,de,cantons/nw/611.301
+nw/13706,151.102,"Wahlvoraussetzungen, Pflichten und Rechte",no,,de,cantons/nw/151.102
+nw/13707,521.404,Erbschafts- und Schenkungssteuer siehe 521.1,no,,de,cantons/nw/521.404
+nw/13708,152.102,Verfahren siehe 265.1,no,,de,cantons/nw/152.102
+nw/13709,273.101,Konvention betreffend die Ausbildung des Strafvollzugspersonals siehe 263.31,no,,de,cantons/nw/273.101
+nw/13710,763,Jugendfürsorge siehe 761.1,no,,de,cantons/nw/763
+nw/13711,641.01,Verleihung von Wassernutzungsrechten siehe 631.1,no,,de,cantons/nw/641.01
+nw/13712,94.03,Feuerpolizei siehe 613.1,no,,de,cantons/nw/94.03
+nw/13713,731.401,Normalarbeitsverträge siehe 223,no,,de,cantons/nw/731.401
+nw/13714,521.401,Quellensteuern für natürliche und juristische Personen siehe 521.1,no,,de,cantons/nw/521.401
+nw/13716,540.2,Feuerwehrpflichtersatz siehe 613.1,no,,de,cantons/nw/540.2
+nw/13717,831.110.1,Interkantonale Försterschule Maienfeld siehe 313.23,no,,de,cantons/nw/831.110.1
+nw/13718,152.101,"Wahlvoraussetzungen, Pflichten und Rechte siehe 161",no,,de,cantons/nw/152.101
+nw/13720,521.406,Schiffsteuer siehe 654.1,no,,de,cantons/nw/521.406
+nw/13722,611.190.1,Entwicklungskonzept Nidwalden siehe 811.11,no,,de,cantons/nw/611.190.1
+nw/13723,94.01,Fremdenpolizei siehe 122.2,no,,de,cantons/nw/94.01
+nw/13725,731.403,Einigungsamt bei kollektiven Arbeitsstreitigkeiten siehe 221.1,no,,de,cantons/nw/731.403
+nw/13726,521.403,Grundstückgewinnsteuer siehe 521.1,no,,de,cantons/nw/521.403
+nw/13727,866.202,Bezeichnung des zuständigen Geldinstitutes für Viehverpfändungen siehe 211.13,no,,de,cantons/nw/866.202
+nw/13729,94.08,Jagdpolizei siehe 841.1,no,,de,cantons/nw/94.08
+nw/13730,153.01,Gerichtsgesetz siehe 261.1,no,,de,cantons/nw/153.01
+nw/13732,191.0,Grundlagen siehe 111,no,,de,cantons/nw/191.0
+nw/13734,523.01,Tourismusabgabe siehe 865.1,no,,de,cantons/nw/523.01
+nw/13736,94.06,Lebensmittelpolizei siehe 717.1,no,,de,cantons/nw/94.06
+nw/13737,94.04,Strassenpolizei siehe 651.11,no,,de,cantons/nw/94.04
+nw/13738,151.101,Verhältniswahl siehe 132.1,no,,de,cantons/nw/151.101
+nw/13739,332.13_Anhang,Verordnung über den Schutz der Moore von nationaler Bedeutung (Anhang),no,2017-05-17,de,cantons/nw/332.13_Anhang
+nw/13741,221.301,Arbeitnehmerschutz siehe 731,no,,de,cantons/nw/221.301
+nw/13742,632.202,Gewässerschutz siehe 722,no,,de,cantons/nw/632.202
+nw/13743,867.401,Sozialversicherungen siehe 74,no,,de,cantons/nw/867.401
+nw/13744,743.01,"Militärversicherung, Rechtspflege siehe 264.1",no,,de,cantons/nw/743.01
+nw/13746,261.13,Landratsbeschluss über den Gesamtbeschäftigungsgrad der Präsidien und Vizepräsidien am Ober- und Verwaltungsgericht,yes,,de,cantons/nw/261.13
+nw/13748,521.408,Tourismusabgabe siehe 865 .1 (Grundsatz),no,,de,cantons/nw/521.408
+nw/13749,332.11,Verordnung über den Schutz der Moore und Trockenstandorte,yes,,de,cantons/nw/332.11
+nw/13751,332.11_Anhang_1,Verordnung über den Schutz der Moore und Trockenstandorte (Anhang 1: Hoch- und Flachmoore von nationaler Bedeutung),no,,de,cantons/nw/332.11_Anhang_1
+nw/13752,332.11_Anhang_2,Verordnung über den Schutz der Moore und Trockenstandorte (Anhang 2: Trockenwiesen und -weiden von nationaler Bedeutung),no,,de,cantons/nw/332.11_Anhang_2
+nw/13754,332.11_Anhang_3,Verordnung über den Schutz der Moore und Trockenstandorte (Anhang 3: Hoch- und Flachmoore von regionaler Bedeutung),no,,de,cantons/nw/332.11_Anhang_3
+nw/13755,332.11_Anhang_4,Verordnung über den Schutz der Moore und Trockenstandorte (Anhang 4: Trockenwiesen und -weiden von regionaler Bedeutung),no,,de,cantons/nw/332.11_Anhang_4
+nw/13756,611.3,Einführungsgesetz zum Raumplanungsgesetz betreffend Mehrwertabgabe,yes,,de,cantons/nw/611.3
+nw/13758,751.3,Gesetz über die Förderung des preisgünstigen Wohnraumes,yes,,de,cantons/nw/751.3
+nw/13760,311.51,Reglemente der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von Diplomen,yes,,de,cantons/nw/311.51
+nw/13761,311.52,Verordnung zum Register über die Gesundheitsfachpersonen NAREG,yes,,de,cantons/nw/311.52
+nw/13764,867.111,Reglement über die Prämien und Abgaben sowie den Selbstbehalt in der obligatorischen Versicherung,yes,,de,cantons/nw/867.111
+nw/13766,867.114,Reglement über die Beitragsleistungen an die Elementarschadenprävention,yes,,de,cantons/nw/867.114
+nw/13768,742.119,Einführungsverordnung zum Bundesgesetz über die Krankenversicherung betreffend Einschränkung der Kostenübernahme bei bestimmten elektiven Eingriffen,no,2023-01-01,de,cantons/nw/742.119
+nw/13771,867.113_Anhang_2,Reglement über die Schätzung und Schadenregelung (Anhang 2: Abgrenzung Gebäude / Mobiliar),no,,de,cantons/nw/867.113_Anhang_2
+nw/13773,263.4,Einführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten,yes,,de,cantons/nw/263.4
+nw/13774,867.112,Reglement über die freiwillige Versicherung,yes,,de,cantons/nw/867.112
+nw/13776,867.113_Anhang_1,"Reglement über die Schätzung und Schadenregelung (Anhang 1: Versicherung besonderer baulicher Vorrichtungen, baulicher Anlagen ausserhalb des Gebäudes sowie ideeller Werte)",no,,de,cantons/nw/867.113_Anhang_1
+nw/13778,867.113,Reglement über die Schätzung und Schadenregelung,yes,,de,cantons/nw/867.113
+nw/13779,932.31,Zusatzvereinbarung zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durch- geführten Lotterien und Wetten vom 7.1.2005 (IVLW),no,2021-01-01,de,cantons/nw/932.31
+nw/13780,655.11,Einführungsverordnung zur Bundesgesetzgebung über die Luftfahrt,yes,,de,cantons/nw/655.11
+nw/32101,867.11,Vollzugsverordnung zum Gesetz über die Nidwaldner Sachversicherung,yes,,de,cantons/nw/867.11
+nw/32102,865.1,Gesetz über die Förderung des Tourismus,yes,,de,cantons/nw/865.1
+nw/32103,854.11,Vollzugsverordnung zum Gesetz über das Gastgwerbe und den Handel mit alkoholischen Getränken,yes,,de,cantons/nw/854.11
+nw/32104,854.1,Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken,yes,,de,cantons/nw/854.1
+nw/32105,831.11,Vollzugsverordnung zum kantonalen Waldgesetz,yes,,de,cantons/nw/831.11
+nw/32106,821.11,Verordnung zum Kantonalen Landwirtschaftsgesetz,yes,,de,cantons/nw/821.11
+nw/32108,761.11,Verordnung zum Gesetz über die Sozialhilfe,yes,,de,cantons/nw/761.11
+nw/32110,742.111,Verordnung zur Prämienverbilligung für das Jahr 2026,yes,,de,cantons/nw/742.111
+nw/32114,711.1,Gesetz zur Erhaltung und Förderung der Gesundheit,yes,,de,cantons/nw/711.1
+nw/32117,521.11,Verordnung zum Gesetz über die Steuern des Kantons und der Gemeinden,yes,,de,cantons/nw/521.11
+nw/32121,521.1,Gesetz über die Steuern des Kantons und der Gemeinden,yes,,de,cantons/nw/521.1
+nw/32124,512.1,Gesetz über den direkten Finanzausgleich,yes,,de,cantons/nw/512.1
+nw/32126,313.11,Vollzugsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung,yes,,de,cantons/nw/313.11
+nw/32129,312.11,Verordnung zum Gesetz über die Volksschule,yes,,de,cantons/nw/312.11
+nw/32131,311.411,Reglement über die Ausbildungsbeiträge,no,2020-01-01,de,cantons/nw/311.411
+nw/32132,311.41,Verordnung zum Gesetz über die Ausbildungsbeiträge,yes,,de,cantons/nw/311.41
+nw/32133,311.4,Gesetz über die Ausbildungsbeiträge,yes,,de,cantons/nw/311.4
+nw/32134,265.51_Anhang,Vollzugsverordnung zum Gesetz über die amtlichen Kosten (Anhang: Gebührentarif),no,,de,cantons/nw/265.51_Anhang
+nw/32136,214.222,Reglement über das Meldewesen der amtlichen Vermessung,yes,,de,cantons/nw/214.222
+nw/32137,152.12,Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die Verwaltung,yes,,de,cantons/nw/152.12
+nw/32138,152.11,Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung,yes,,de,cantons/nw/152.11
+nw/32139,133.211,Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2026,yes,,de,cantons/nw/133.211
+nw/32142,122.21,Verordnung zum Einführungsgesetz zum Ausländerrecht,yes,,de,cantons/nw/122.21
+nw/32143,841.11_Anhang_1,Vollzugsverordnung zum kantonalen Jagdgesetz (Anhang 1: Ordnungsbussen und Wertersatz),no,,de,cantons/nw/841.11_Anhang_1
+nw/32144,721.12,Einführungsverordnung zur Bundesgesetzgebung über den Schutz vor gefährlichen Stoffen und Zubereitungen,yes,,de,cantons/nw/721.12
+nw/32145,711.11,Verordnung zum Gesundheitsgesetz,yes,,de,cantons/nw/711.11
+nw/32147,841.15,Verordnung über die Wildruhegebiete,yes,,de,cantons/nw/841.15
+nw/32148,642.21_Anhang,Konditionen für die Kunden des EWN (Konditionen EWN) (Anhang),no,,de,cantons/nw/642.21_Anhang
+nw/32149,711.15,Einführungsverordnung zur Bundesgesetzgebung zum Schutz vor Passivrauchen,yes,,de,cantons/nw/711.15
+nw/32150,711.111,Ausführungsbestimmungen betreffend die Anwendung verschreibungspflichtiger Arzneimittel,yes,,de,cantons/nw/711.111
+nw/32151,742.118,Regierungsratsbeschluss betreffend Festlegung der Höhe der Pflegetaxen 2026 für Pflegeleistungen in Alters- und Pflegeheimen,yes,,de,cantons/nw/742.118
+nw/32152,742.117,Regierungsratsbeschluss betreffend die Festlegung der Höhe der Pflegetaxen 2026 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen,yes,,de,cantons/nw/742.117
+nw/32154,761.21_Anhang,Vollzugsverordnung zum Gesetz über die Angebote für Personen mit besonderen Betreuungsbedürfnissen (Anhang: Eigenleistungen gemäss Art. 24 Betreuungsgesetz),no,,de,cantons/nw/761.21_Anhang
+nw/32155,613.12,Vollzugsverordnung betreffend die Entschädigung für die Angehörigen der Feuerwehr,yes,,de,cantons/nw/613.12
+nw/32156,742.119_Anhang,Einführungsverordnung zum Bundesgesetz über die Krankenversicherung betreffend Einschränkung der Kostenübernahme bei bestimmten elektiven Eingriffen (Anhang: Liste der grundsätzlich ambulant durchzuführenden elektiven Eingriffe),no,,de,cantons/nw/742.119_Anhang
+nw/32204,165.113_Anhang_1,Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 1: Kriterien und Merkmale für die Funktionsbewertung),no,,de,cantons/nw/165.113_Anhang_1
+nw/32205,165.113_Anhang_2,Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 2: Lohnbänder),no,,de,cantons/nw/165.113_Anhang_2
+nw/32206,214.21_Anhang_1,Vollzugsverordnung zum kantonalen Geoinformationsgesetz (Anhang 1: Geobasisdatenkatalog gemäss Bundesrecht in der Zuständigkeit von Kanton und Gemeinden (Klassen II und III)),no,,de,cantons/nw/214.21_Anhang_1
+nw/32207,214.21_Anhang_2,Vollzugsverordnung zum kantonalen Geoinformationsgesetz (Anhang 2: Geobasisdatenkatalog gemäss kantonalem Recht in der Zuständigkeit von Kanton und Gemeinden (Klassen IV und V)),no,,de,cantons/nw/214.21_Anhang_2
+nw/32208,521.11_Anhang,Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden (Anhang),no,,de,cantons/nw/521.11_Anhang
+nw/32383,134.11,Verordnung über die Sicherstellung der politischen Rechte trotz Versammlungsverbot infolge des Coronavirus,no,2020-10-01,de,cantons/nw/134.11/lexfind-32383
+nw/32384,165.118,Vollzugsverordnung über befristete personalrechtliche Massnahmen zur Bewältigung der Auswirkungen des Coronavirus,no,2021-07-01,de,cantons/nw/165.118
+nw/32385,265.52,Verordnung über die Erleichterung der Zahlungsmodalitäten zur Milderung der Auswirkungen des Coronavirus,no,2021-01-01,de,cantons/nw/265.52
+nw/32386,611.13,Verordnung über den Fristenstillstand in Nutzungsplanungsverfahren infolge des Coronavirus,no,2020-04-20,de,cantons/nw/611.13
+nw/32387,811.111,Verordnung über die Gewährung von Bürgschaften im Zusammenhang mit den Auswirkungen des Coronavirus,no,2020-09-02,de,cantons/nw/811.111
+nw/32482,321.12,Verordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus im Kultursektor des Kantons Nidwalden,no,2021-01-01,de,cantons/nw/321.12
+nw/32568,311.12,Vollzugsverordnung zu den Zeugnissen im 2. Semester des Schuljahres 2019/2020,no,2026-08-01,de,cantons/nw/311.12
+nw/32613,263.2_Anhang,"Vereinbarung über die Zusammenarbeit bei der Verfolgung von Wirtschaftsdelikten, Anhang: Festlegung des Kostenteilers für den Grundbeitrag gemäss Art. 11 Abs. 1 der Vereinbarung über die Zusammenarbeit bei der Verfolgung von Wirtschaftsdelikten",no,,de,cantons/nw/263.2_Anhang
+nw/32910,214.21,Verordnung über die Erhebung und Schreibweise der Lokalnamen,no,2012-05-01,de,cantons/nw/214.21/lexfind-32910
+nw/32911,261.11,Verordnung über die Kosten im Verfahren vor den Gerichten,no,2012-01-01,de,cantons/nw/261.11/lexfind-32911
+nw/32912,263.2,Konkordat über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz,no,2008-01-01,de,cantons/nw/263.2/lexfind-32912
+nw/32913,313.12,Interkantonale Vereinbarung über Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung,no,2008-01-01,de,cantons/nw/313.12/lexfind-32913
+nw/32914,314.111,Reglement betreffend die Aufnahme in die kantonale Mittelschule,no,2007-08-01,de,cantons/nw/314.111/lexfind-32914
+nw/32915,613.111,Kaminfegertarif,no,2018-07-01,de,cantons/nw/613.111/lexfind-32915
+nw/32916,714.341,Vertrag zwischen dem Kanton Nidwalden und der Stiftung Alters- und Pflegeheim Nidwalden betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden,no,2011-01-01,de,cantons/nw/714.341/lexfind-32916
+nw/32945,841.14,Gegenrechtserklärung der Jagdverwaltung des Kantons Bern und der Kantonsregierung von Nidwalden über die Anerkennung der Jagdfähigkeitsausweise,no,,de,cantons/nw/841.14/lexfind-32945
+nw/32946,841.12,Gegenrechtserklärung der Kantonsregierungen von Luzern und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise,no,,de,cantons/nw/841.12/lexfind-32946
+nw/32947,841.13,Gegenrechtserklärung der Kantonsregierungen von Aargau und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise,no,,de,cantons/nw/841.13/lexfind-32947
+nw/33005,711.13,Verordnung zur Bekämpfung der Verbreitung des Coronavirus,no,,de,cantons/nw/711.13/lexfind-33005
+nw/33019,631.1_Anhang,Gesetz über die Gewässer (Anhang: Konzessionsgebühren),no,,de,cantons/nw/631.1_Anhang
+nw/33020,642.43,Landratsbeschluss über die Einführung neuer Energieträger beim Kantonalen Elektrizitätswerk Nidwalden,yes,,de,cantons/nw/642.43
+nw/33026,711.13,Verordnung zur Bekämpfung der Verbreitung des Coronavirus,no,2026-02-01,de,cantons/nw/711.13/lexfind-33026
+nw/33147,321.13,Verordnung zu Massnahmen im Kulturbereich gemäss Covid-19-Gesetz,no,2023-01-01,de,cantons/nw/321.13
+nw/33148,322.11,Vollzugsverordnung zum Gesetz über den Schutz der Kulturgüter,yes,,de,cantons/nw/322.11
+nw/33149,511.12,Verordnung über das Interne Kontrollsystem,yes,,de,cantons/nw/511.12
+nw/33150,652.2,Landratsbeschluss über den Rahmenkredit zur Finanzierung touristischer Verkehrsangebote ohne Erschliessungsfunktion,no,2021-12-31,de,cantons/nw/652.2
+nw/33151,811.2,Gesetz zur Finanzierung von Härtefallmassnahmen für Unternehmen,no,2023-01-01,de,cantons/nw/811.2
+nw/33152,811.21,Verordnung zum Gesetz zur Finanzierung von Härtefallmassnahmen für Unternehmen,no,2023-01-01,de,cantons/nw/811.21
+nw/33153,811.21_Anhang,Vollzugsverordnung zum Landratsbeschluss über den Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen (Anhang),no,,de,cantons/nw/811.21_Anhang
+nw/33154,811.3,Notverordnung zur Gewährung von Überbrückungshilfen für Härtefälle infolge der Covid-19-Pandemie,no,2021-05-01,de,cantons/nw/811.3
+nw/33155,811.31,Vollzugsverordnung zur Notverordnung zur Gewährung von Überbrückungshilfen für Härtefälle infolge der Covid-19-Pandemie,no,2021-11-17,de,cantons/nw/811.31
+nw/33157,932.11,Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele,yes,,de,cantons/nw/932.11
+nw/33359,811.4,Notverordnung zur Zusatzfinanzierung von Härtefallmassnahmen für Unternehmen,no,2022-01-01,de,cantons/nw/811.4
+nw/33402,134.11,Notverordnung über die Sicherstellung der politischen Rechte während der Covid-19-Pandemie,no,2022-07-01,de,cantons/nw/134.11/lexfind-33402
+nw/33450,641.3,Notverordnung zum vorübergehenden Einsatz von mobilen Heizkörpern auf Aussenbereichen der Gastwirtschaftsbetriebe,no,2021-07-01,de,cantons/nw/641.3
+nw/33476,912.6,Vereinbarung zwischen dem Bund und den Kantonen über die Harmonisierung und die gemeinsame Bereitstellung der Polizeitechnik und -informatik in der Schweiz,yes,,de,cantons/nw/912.6
+nw/33477,912.61,Landratsbeschluss über den Beitritt zur Vereinbarung zwischen dem Bund und den Kantonen über die Harmonisierung und die gemeinsame Bereitstellung der Polizeitechnik und -informatik in der Schweiz (VPTI),yes,,de,cantons/nw/912.61
+nw/33624,621.11,Einführungsverordnung zum Bundesgesetz über die Nationalstrassen,yes,,de,cantons/nw/621.11
+nw/33711,742.16,Verordnung betreffend die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung,yes,,de,cantons/nw/742.16
+nw/33917,321.4,Notverordnung über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie,no,2023-01-01,de,cantons/nw/321.4
+nw/33918,321.41,Verordnung zur Covid-19-Notverordnung Publikumsanlässe,no,2023-01-01,de,cantons/nw/321.41
+nw/34096,714.2,Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen,yes,,de,cantons/nw/714.2
+nw/34226,152.3,Vereinbarung über die Zusammenarbeit im Bereich der Informatik,yes,,de,cantons/nw/152.3/lexfind-34226
+nw/34699,712.1,Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege,yes,,de,cantons/nw/712.1
+nw/34714,712.11,Verordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege,yes,,de,cantons/nw/712.11/lexfind-34714
+nw/34737,654.12,"Verordnung über die Melde-, Reinigungs- und Bewilligungspflicht für Schiffe",yes,,de,cantons/nw/654.12
+nw/34773,742.114.1,Regierungsratsbeschluss betreffend die Ausbildungsleistungen der Spitäler im Jahr 2026,yes,,de,cantons/nw/742.114.1
+nw/34784,611.112,Regierungsratsbeschluss betreffend die Fristverlängerung zur Inkraftsetzung der Zonenpläne sowie Bau- und Zonenreglemente der Gemeinden,yes,,de,cantons/nw/611.112
+nw/34846,912.71,Landratsbeschluss über den Beitritt zur Vereinbarung zwischen den Kantonen und dem Bund über die Harmonisierung der Informatik in der Strafjustiz,yes,,de,cantons/nw/912.71
+nw/35001,611.113,Regierungsratsbeschluss zur Anwendbarkeit des Gewässerraumabstands,yes,,de,cantons/nw/611.113
+nw/35031,311.53,Reglement der EDK über die Anerkennung von gymnasialen Maturitätszeugnissen,yes,,de,cantons/nw/311.53
+nw/35082,261.3,Gesetz über das kantonale Ordnungsbussenverfahren,yes,,de,cantons/nw/261.3
+nw/35083,261.31,Verordnung zum Kantonalen Ordnungsbussengesetz,yes,,de,cantons/nw/261.31
+nw/35427,931.21,Verordnung zum Bundesgesetz über Sprengstoffe,yes,,de,cantons/nw/931.21
+nw/35433,912.7,Vereinbarung zwischen den Kantonen und dem Bund über die Harmonisierung der Informatik in der Strafjustiz,yes,,de,cantons/nw/912.7
+nw/35565,232.3,Gesetz über das Öffentlichkeitsprinzip,yes,,de,cantons/nw/232.3
+nw/35601,614.11,Verordnung zur Entschädigung bei der Ersterstellung von Mountainbikewegen,yes,,de,cantons/nw/614.11

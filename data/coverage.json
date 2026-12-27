@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "sources": {
   "cantons/ag": {
    "acts": 0,
@@ -47,19 +47,19 @@
    "versions_with_text": 0
   },
   "cantons/be": {
-   "acts": 0,
-   "acts_in_force": 0,
-   "acts_in_force_with_text": 0,
-   "acts_with_text": 0,
-   "files": 0,
-   "files_absent": 0,
+   "acts": 1131,
+   "acts_in_force": 712,
+   "acts_in_force_with_text": 712,
+   "acts_with_text": 1131,
+   "files": 8786,
+   "files_absent": 1,
    "files_failed": 0,
-   "files_ok": 0,
+   "files_ok": 8785,
    "files_pending": 0,
    "future_versions": 0,
-   "last_sync": "",
-   "versions": 0,
-   "versions_with_text": 0
+   "last_sync": "2026-12-26",
+   "versions": 4393,
+   "versions_with_text": 4393
   },
   "cantons/bl": {
    "acts": 0,
@@ -167,19 +167,19 @@
    "versions_with_text": 0
   },
   "cantons/lu": {
-   "acts": 0,
-   "acts_in_force": 0,
-   "acts_in_force_with_text": 0,
-   "acts_with_text": 0,
-   "files": 0,
+   "acts": 1059,
+   "acts_in_force": 630,
+   "acts_in_force_with_text": 630,
+   "acts_with_text": 1059,
+   "files": 3919,
    "files_absent": 0,
    "files_failed": 0,
-   "files_ok": 0,
+   "files_ok": 3919,
    "files_pending": 0,
    "future_versions": 0,
-   "last_sync": "",
-   "versions": 0,
-   "versions_with_text": 0
+   "last_sync": "2026-12-27",
+   "versions": 3919,
+   "versions_with_text": 3919
   },
   "cantons/ne": {
    "acts": 0,
@@ -197,34 +197,34 @@
    "versions_with_text": 0
   },
   "cantons/nw": {
-   "acts": 0,
-   "acts_in_force": 0,
-   "acts_in_force_with_text": 0,
-   "acts_with_text": 0,
-   "files": 0,
-   "files_absent": 0,
+   "acts": 815,
+   "acts_in_force": 401,
+   "acts_in_force_with_text": 401,
+   "acts_with_text": 799,
+   "files": 2244,
+   "files_absent": 16,
    "files_failed": 0,
-   "files_ok": 0,
+   "files_ok": 2228,
    "files_pending": 0,
    "future_versions": 0,
-   "last_sync": "",
-   "versions": 0,
-   "versions_with_text": 0
+   "last_sync": "2026-12-27",
+   "versions": 2244,
+   "versions_with_text": 2228
   },
   "cantons/ow": {
-   "acts": 0,
-   "acts_in_force": 0,
-   "acts_in_force_with_text": 0,
-   "acts_with_text": 0,
-   "files": 0,
-   "files_absent": 0,
+   "acts": 900,
+   "acts_in_force": 518,
+   "acts_in_force_with_text": 518,
+   "acts_with_text": 900,
+   "files": 2241,
+   "files_absent": 1,
    "files_failed": 0,
-   "files_ok": 0,
+   "files_ok": 2240,
    "files_pending": 0,
    "future_versions": 0,
-   "last_sync": "",
-   "versions": 0,
-   "versions_with_text": 0
+   "last_sync": "2026-12-27",
+   "versions": 2241,
+   "versions_with_text": 2240
   },
   "cantons/sg": {
    "acts": 0,
@@ -272,19 +272,19 @@
    "versions_with_text": 0
   },
   "cantons/sz": {
-   "acts": 0,
-   "acts_in_force": 0,
-   "acts_in_force_with_text": 0,
-   "acts_with_text": 0,
-   "files": 0,
+   "acts": 591,
+   "acts_in_force": 430,
+   "acts_in_force_with_text": 430,
+   "acts_with_text": 591,
+   "files": 1791,
    "files_absent": 0,
    "files_failed": 0,
-   "files_ok": 0,
+   "files_ok": 1791,
    "files_pending": 0,
    "future_versions": 0,
-   "last_sync": "",
-   "versions": 0,
-   "versions_with_text": 0
+   "last_sync": "2026-12-27",
+   "versions": 1791,
+   "versions_with_text": 1791
   },
   "cantons/tg": {
    "acts": 0,
@@ -317,19 +317,19 @@
    "versions_with_text": 0
   },
   "cantons/ur": {
-   "acts": 0,
-   "acts_in_force": 0,
-   "acts_in_force_with_text": 0,
-   "acts_with_text": 0,
-   "files": 0,
+   "acts": 493,
+   "acts_in_force": 379,
+   "acts_in_force_with_text": 379,
+   "acts_with_text": 493,
+   "files": 1204,
    "files_absent": 0,
    "files_failed": 0,
-   "files_ok": 0,
+   "files_ok": 1204,
    "files_pending": 0,
    "future_versions": 0,
-   "last_sync": "",
-   "versions": 0,
-   "versions_with_text": 0
+   "last_sync": "2026-12-27",
+   "versions": 1204,
+   "versions_with_text": 1204
   },
   "cantons/vd": {
    "acts": 0,
@@ -377,48 +377,48 @@
    "versions_with_text": 0
   },
   "cantons/zh": {
-   "acts": 0,
-   "acts_in_force": 0,
-   "acts_in_force_with_text": 0,
-   "acts_with_text": 0,
-   "files": 0,
+   "acts": 1381,
+   "acts_in_force": 945,
+   "acts_in_force_with_text": 945,
+   "acts_with_text": 1381,
+   "files": 4326,
    "files_absent": 0,
    "files_failed": 0,
-   "files_ok": 0,
+   "files_ok": 4326,
    "files_pending": 0,
    "future_versions": 0,
-   "last_sync": "",
-   "versions": 0,
-   "versions_with_text": 0
+   "last_sync": "2026-12-26",
+   "versions": 4326,
+   "versions_with_text": 4326
   },
   "fedlex": {
    "acts": 17347,
    "acts_in_force": 5105,
-   "acts_in_force_with_text": 14,
-   "acts_with_text": 14,
+   "acts_in_force_with_text": 5105,
+   "acts_with_text": 7683,
    "files": 89426,
    "files_absent": 0,
    "files_failed": 0,
-   "files_ok": 40,
-   "files_pending": 89386,
+   "files_ok": 44049,
+   "files_pending": 45377,
    "future_versions": 340,
    "last_sync": "2026-12-26",
    "versions": 29197,
-   "versions_with_text": 14
+   "versions_with_text": 14148
   }
  },
  "total": {
-  "acts": 17915,
-  "acts_in_force": 5526,
-  "acts_in_force_with_text": 44,
-  "acts_with_text": 44,
-  "files": 90997,
-  "files_absent": 0,
+  "acts": 24285,
+  "acts_in_force": 9541,
+  "acts_in_force_with_text": 9150,
+  "acts_with_text": 14067,
+  "files": 115508,
+  "files_absent": 18,
   "files_failed": 0,
-  "files_ok": 70,
-  "files_pending": 90927,
+  "files_ok": 68572,
+  "files_pending": 46918,
   "future_versions": 340,
-  "versions": 30768,
-  "versions_with_text": 44
+  "versions": 50886,
+  "versions_with_text": 34279
  }
 }

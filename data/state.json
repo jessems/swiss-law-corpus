@@ -3,6 +3,41 @@
   "last_full": "2026-12-26",
   "last_run": "2026-12-26"
  },
+ "cantons/be": {
+  "last_full": "2026-12-26",
+  "last_run": "2026-12-26",
+  "last_sync": "2026-12-26"
+ },
+ "cantons/lu": {
+  "last_full": "2026-12-26",
+  "last_run": "2026-12-27",
+  "last_sync": "2026-12-27"
+ },
+ "cantons/nw": {
+  "last_full": "2026-12-27",
+  "last_run": "2026-12-27",
+  "last_sync": "2026-12-27"
+ },
+ "cantons/ow": {
+  "last_full": "2026-12-27",
+  "last_run": "2026-12-27",
+  "last_sync": "2026-12-27"
+ },
+ "cantons/sz": {
+  "last_full": "2026-12-27",
+  "last_run": "2026-12-27",
+  "last_sync": "2026-12-27"
+ },
+ "cantons/ur": {
+  "last_full": "2026-12-27",
+  "last_run": "2026-12-27",
+  "last_sync": "2026-12-27"
+ },
+ "cantons/zh": {
+  "last_full": "2026-12-26",
+  "last_run": "2026-12-26",
+  "last_sync": "2026-12-26"
+ },
  "fedlex": {
   "last_run": "2026-12-26",
   "last_sync": "2026-12-26"
