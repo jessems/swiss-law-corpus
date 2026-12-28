@@ -157,7 +157,8 @@ class Dashboard(unittest.TestCase):
         self.assertEqual(len(flags), 27)
         for f in flags:
             self.assertTrue((store.ROOT / "site" / f).exists(), f)
-        self.assertEqual(page.count('scope="rowgroup"'), 27)
+        self.assertEqual(page.count('class="det"'), 27)
+        self.assertEqual(page.count("LexFind PDF</a>"), 26)
 
 
 if __name__ == "__main__":

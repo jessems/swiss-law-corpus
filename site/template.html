@@ -6,7 +6,7 @@
 <title>Swiss law corpus: coverage and sources</title>
 <meta name="description" content="Every version of Swiss federal and cantonal law in one git repository: what is committed, where it comes from, and how PDF-only law is handled.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23191919'/%3E%3Cpath d='M8 9h16M8 16h16M8 23h9' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
-<script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<script>document.documentElement.classList.add("js");try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
 <style>
 :root{color-scheme:light;--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--line:#e7e7e7;--base:#c2c2c2;--a:#257de0;--b:#f47230;--c:#00b894;--track:#cce3fd;--good:#006c10;--link:#1757ac}
 :root[data-theme=dark]{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#303030;--base:#474747;--a:#338ced;--b:#e76624;--c:#00a888;--track:#0e3d7e;--good:#53c556;--link:#84b9f3}
@@ -43,6 +43,11 @@ dt{color:var(--ink2);font-size:14px}dd{margin:2px 0 0;font-size:26px;font-weight
 .meter{display:block;height:4px;border-radius:2px;background:var(--track);margin-top:10px;grid-column:1/-1}
 .flag{display:block;border-radius:3px;box-shadow:0 0 0 1px var(--line)}
 .dn{display:flex;align-items:center;gap:9px}
+.tools button{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--base);border-radius:6px;padding:6px 12px;margin-left:auto;cursor:pointer}.hint{font-size:14px;color:var(--ink2);margin:0 0 12px;max-width:90ch}
+.scroll{container-type:inline-size}.dom .sum>*{border-bottom:0;border-top:1px solid var(--line)}.js .dom .sum{cursor:pointer}.js .dom .sum:hover>*{background:var(--page)}
+button.dn{font:inherit;font-weight:600;color:inherit;background:none;border:0;padding:0;cursor:pointer}button.dn:before{content:"";width:7px;height:7px;border:solid var(--ink2);border-width:0 2px 2px 0;transform:rotate(-45deg);transition:transform .15s;margin-right:1px}button.dn[aria-expanded=true]:before{transform:rotate(45deg)}
+.dom .det>td{padding:0;border:0}.det .box{position:sticky;left:0;width:100cqw;padding:4px 20px 18px 33px}.det h4{margin:6px 0 2px;font-size:15px}
+.srcs{list-style:none;margin:0;padding:0}.srcs li{display:grid;grid-template-columns:minmax(200px,3fr) 130px 130px minmax(260px,5fr);gap:20px;padding:10px 0;border-top:1px solid var(--line)}.srcs li:first-child{border-top:0}.srcs small{display:block;color:var(--ink2);font-size:13px}.srcs p{margin:0;color:var(--ink2)}.srcs .fl{color:var(--ink2);font-variant-numeric:tabular-nums}.srcs .fl b{color:var(--ink);font-weight:600}
 nav button{font:inherit;font-size:14px;color:var(--ink2);background:none;border:1px solid var(--base);border-radius:6px;padding:4px 10px;cursor:pointer}nav button:hover{color:var(--ink)}
 .meter i{display:block;height:4px;border-radius:2px;background:var(--a)}
 .gap{margin:18px 0 0;color:var(--ink2);font-size:15px;max-width:80ch}
@@ -52,7 +57,7 @@ nav button{font:inherit;font-size:14px;color:var(--ink2);background:none;border:
 .legend{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0 0 28px;padding:0;list-style:none;font-size:14px}
 .legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:8px;vertical-align:-1px}
 .legend span{color:var(--ink2)}
-.tools{display:flex;gap:10px;align-items:center;font-size:14px;margin-bottom:10px;color:var(--ink2)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px;margin-bottom:10px;color:var(--ink2)}
 select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--base);border-radius:6px;padding:6px 8px}
 .scroll{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px}
 table{border-collapse:collapse;width:100%;font-size:14px}
@@ -64,18 +69,12 @@ thead th{font-weight:500;color:var(--ink2);font-size:13px;vertical-align:bottom;
 .w p{margin:0 0 6px}.w p span{color:var(--ink2);font-size:14px}.w .whole{margin-bottom:18px}.gap.first{margin:0 0 28px}
 .dom td.s{min-width:150px}
 .dom th[scope=row]{position:sticky;left:0;background:var(--surface);z-index:1}
-.dom .fed>*{border-bottom:2px solid var(--base)}
+.dom .fed+tbody .sum>*{border-top:2px solid var(--base)}
 .dom tfoot td,.dom tfoot th{border-top:2px solid var(--ink);border-bottom:0;font-weight:600}
 .bar{display:flex;gap:2px;padding:6px 0}
 .bar i{height:12px;min-width:2px}
 .bar i:last-child{border-radius:0 4px 4px 0}
 .bar i:hover{filter:brightness(1.12)}
-.src .dn{align-items:flex-start}
-.src td,.src th{padding-left:9px;padding-right:9px}
-.src td{min-width:74px;border-bottom:0}.src td.nm{min-width:130px}.src td:last-child{min-width:230px;color:var(--ink2)}
-.src tbody th{position:sticky;left:0;z-index:1;background:var(--surface);min-width:112px;border-bottom:0}.src tbody small{display:block;font-weight:400;color:var(--ink2);font-size:13px;line-height:1.3}
-.src tbody small.nat{margin-top:6px;white-space:nowrap}.src small.nat b{color:var(--ink);font-weight:600}
-.src tbody tr:first-child>*{border-top:1px solid var(--line)}.src thead th{border-bottom:0}
 .st{white-space:nowrap}.st:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;border:2px solid var(--ink2)}
 .st.in:before{background:var(--ink);border-color:var(--ink)}
 .st.help:before{border-style:dotted}
@@ -94,7 +93,7 @@ ol.steps b{font-weight:600}ol.steps p{margin:0;color:var(--ink2)}
 footer{border-top:1px solid var(--line);padding:32px 0 64px;color:var(--ink2);font-size:14px}
 #tip{position:fixed;pointer-events:none;z-index:9;background:var(--surface);color:var(--ink);border:1px solid var(--base);border-radius:6px;padding:8px 11px;font-size:13px;line-height:1.45;box-shadow:0 4px 16px rgba(0,0,0,.14);max-width:260px}
 #tip[hidden]{display:none}#tip div{color:var(--ink2)}#tip div:nth-child(2){color:var(--ink);font-weight:600;font-size:15px}
-@media (max-width:800px){.src tbody th{position:static}header{padding:48px 0 40px}.hero,.cmp,.two{grid-template-columns:1fr;gap:28px}.cmp pre{height:auto}.two{gap:0}ol.steps li{grid-template-columns:1fr;gap:4px}dl.stats{gap:14px}dd{font-size:21px}.wrap{padding:0 16px}.whole i{font-size:12px;padding-left:6px}}
+@media (max-width:800px){.tools select{max-width:100%}.tools button{margin-left:0}.srcs li{grid-template-columns:1fr auto;gap:4px 14px}.srcs p,.srcs .fl{grid-column:1/-1}.det .box{padding:4px 16px 16px}header{padding:48px 0 40px}.hero,.cmp,.two{grid-template-columns:1fr;gap:28px}.cmp pre{height:auto}.two{gap:0}ol.steps li{grid-template-columns:1fr;gap:4px}dl.stats{gap:14px}dd{font-size:21px}.wrap{padding:0 16px}.whole i{font-size:12px;padding-left:6px}}
 </style>
 </head>
 <body>
@@ -122,19 +121,15 @@ footer{border-top:1px solid var(--line);padding:32px 0 64px;color:var(--ink2);fo
 {{whole}}
 <ul class="legend"><li><i class="a"></i>Native, in the corpus</li><li><i class="b0"></i>Native, located but not downloaded</li><li><i class="c0"></i>PDF only</li></ul>
 <p class="gap first">About {{cur_pdf}} files of law in force are known only as PDF. Most are in four cantons: {{gap4}}.</p>
-<div class="tools"><label for="sort">Sort cantons by</label><select id="sort"><option value="label">Name</option><option value="pdf">Most PDF-only law in force</option><option value="native">Highest native % in force, with located</option><option value="files">Most files</option></select></div>
-<div class="scroll" tabindex="0" role="region" aria-label="Sources by domain"><table class="dom">
+<div class="tools"><label for="sort">Sort cantons by</label><select id="sort"><option value="label">Name</option><option value="pdf">Most PDF-only law in force</option><option value="native">Highest native % in force, with located</option><option value="files">Most files</option></select><button type="button" id="all" aria-expanded="false">Open all</button></div>
+<p class="hint">Open a domain to see its sources, links and how each figure was obtained. Located files would replace PDFs we already hold, so a domain's sources overlap.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Sources by domain"><table class="dom" id="by-domain">
 <thead><tr class="grp"><td></td><th scope="colgroup" colspan="4" class="g">Law in force</th><th scope="colgroup" colspan="4" class="g">Past law</th><td></td></tr>
 <tr><th scope="col">Domain</th><th scope="col" class="n g">Files</th><th scope="col" class="n">Native<br>today</th><th scope="col" class="n">With<br>located</th><th scope="col">Share of files</th><th scope="col" class="n g">Files</th><th scope="col" class="n">Native<br>today</th><th scope="col" class="n">With<br>located</th><th scope="col">Share of files</th><th scope="col">Native source</th></tr></thead>
-<tbody id="rows">{{rows}}</tbody>
+{{rows}}
 <tfoot><tr><th scope="row">Total</th><td class="n g">{{cur_files}}</td><td class="n">{{cur_now}}</td><td class="n">~{{cur_reach}}</td><td></td><td class="n g">{{past_files}}</td><td class="n">{{past_now}}</td><td class="n">~{{past_reach}}</td><td></td><td></td></tr></tfoot>
 </table></div>
-<p class="gap">A file is one version of one act in one language. Figures marked ~ are projections from a survey on {{surveyed}}. Federal PDFs come from Fedlex, cantonal PDFs from LexFind. All files together hold {{t_articles}} article headings; the same article counts once per version and language. How each figure was obtained is in the next table.</p>
-
-<h3 id="by-domain">Every source, by domain</h3>
-<p class="sub">What each text comes from today, and the native source that could replace it. Located files would replace PDFs we already hold, so the rows of a domain overlap. On the LexWork portals, 64 of 64 past versions listed as structured came back complete (16 cantons tested).</p>
-<div class="scroll" tabindex="0" role="region" aria-label="List of sources"><table class="src">
-<thead><tr><th scope="col">Domain</th><th scope="col">Source</th><th scope="col">Format</th><th scope="col">Period</th><th scope="col" class="n">Files<br>in force</th><th scope="col" class="n">Past<br>files</th><th scope="col">Status</th><th scope="col">Note</th></tr></thead>{{sources}}</table></div>
+<p class="gap">A file is one version of one act in one language. Figures marked ~ are projections from a survey on {{surveyed}}. Federal PDFs come from Fedlex, cantonal PDFs from LexFind. All files together hold {{t_articles}} article headings; the same article counts once per version and language. On the LexWork portals, 64 of 64 past versions listed as structured came back complete (16 cantons tested).</p>
 </div></section>
 
 <section id="pdf"><div class="wrap">
@@ -197,8 +192,14 @@ var w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.max(8,Math.min(x+14
 document.addEventListener('pointermove',function(ev){var el=ev.target.closest&&ev.target.closest('[data-tip]');if(el)show(el,ev.clientX,ev.clientY);else tip.hidden=true});
 document.addEventListener('focusin',function(ev){var el=ev.target;if(el.dataset&&el.dataset.tip){var r=el.getBoundingClientRect();show(el,r.left,r.bottom-10)}else tip.hidden=true});
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape')tip.hidden=true});
-var body=document.getElementById('rows'),sel=document.getElementById('sort');
-function sort(){var k=sel.value,r=[].slice.call(body.children);r.sort(function(a,b){var f=b.classList.contains('fed')-a.classList.contains('fed');if(f)return f;return (k==='label'?0:b.dataset[k]-a.dataset[k])||(a.dataset.label<b.dataset.label?-1:1)});r.forEach(function(x){body.appendChild(x)})}
+var tab=document.getElementById('by-domain'),sel=document.getElementById('sort'),all=document.getElementById('all');
+var groups=[].slice.call(tab.tBodies);
+function open(g,on){g.querySelector('.dn').setAttribute('aria-expanded',on);g.querySelector('.det').hidden=!on}
+function isOpen(g){return !g.querySelector('.det').hidden}
+function sync(){var on=groups.every(isOpen);all.textContent=on?'Close all':'Open all';all.setAttribute('aria-expanded',on)}
+groups.forEach(function(g){open(g,false);g.querySelector('.sum').addEventListener('click',function(){open(g,!isOpen(g));sync()})});
+all.addEventListener('click',function(){var on=!groups.every(isOpen);groups.forEach(function(g){open(g,on)});sync()});sync();
+function sort(){var k=sel.value;groups.sort(function(a,b){var f=b.classList.contains('fed')-a.classList.contains('fed');if(f)return f;return (k==='label'?0:b.dataset[k]-a.dataset[k])||(a.dataset.label<b.dataset.label?-1:1)});groups.forEach(function(g){tab.insertBefore(g,tab.tFoot)})}
 sel.addEventListener('change',sort);sort();
 })();
 </script>
