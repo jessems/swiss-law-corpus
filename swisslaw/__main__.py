@@ -4,7 +4,9 @@
   sync [--due | --source S ...] [--budget-minutes M] [--no-catalog] [--full] [--limit N]
                                        refresh catalogs and fetch new versions
   build                                rebuild the `laws` branch from the recorded versions
-  coverage                             write data/coverage.json and COVERAGE.md
+  articles                             count article headings per source (data/articles.json; needs the texts)
+  coverage                             write data/coverage.json, COVERAGE.md and SOURCES.md
+  site [--out DIR]                     write the dashboard (default _site/index.html)
   text JURISDICTION NUMBER LANG [--on YYYY-MM-DD]
                                        print one act's text (from the `laws` branch)
 """
@@ -15,7 +17,7 @@ import json
 import signal
 import sys
 
-from . import corpus, coverage, history, sync
+from . import corpus, coverage, history, site, sources, sync
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -30,7 +32,10 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("--full", action="store_true", help="full catalog refresh for cantons")
     s.add_argument("--limit", type=int, help="fetch at most N versions per source")
     sub.add_parser("build")
+    sub.add_parser("articles")
     sub.add_parser("coverage")
+    w = sub.add_parser("site")
+    w.add_argument("--out", default="_site")
     t = sub.add_parser("text")
     t.add_argument("jurisdiction")
     t.add_argument("number")
@@ -57,6 +62,11 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(history.build(), indent=1))
     elif a.cmd == "coverage":
         print(json.dumps(coverage.write()["total"], indent=1))
+        sources.write_md()
+    elif a.cmd == "articles":
+        print(json.dumps(sources.count_articles(), indent=1))
+    elif a.cmd == "site":
+        print(site.write(a.out))
     elif a.cmd == "text":
         out = corpus.text(a.jurisdiction, a.number, a.lang, on=a.on)
         if out is None:

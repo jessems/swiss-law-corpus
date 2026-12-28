@@ -47,8 +47,8 @@ jobs:
           fi
       - name: Rebuild the dated history
         run: python3 -m swisslaw build
-      - name: Coverage
-        run: python3 -m swisslaw coverage
+      - name: Coverage and sources
+        run: python3 -m swisslaw articles && python3 -m swisslaw coverage
       - name: Publish
         run: |
           git config user.name "swiss-law-corpus bot"
@@ -59,7 +59,7 @@ jobs:
           else
             git push origin laws
           fi
-          git add data COVERAGE.md
+          git add data COVERAGE.md SOURCES.md
           if ! git diff --cached --quiet; then
             git commit -q -m "Sync $(date -u +%F): $(python3 -c 'import json;t=json.load(open("data/coverage.json"))["total"];print(t["versions_with_text"], "of", t["versions"], "versions")')"
             git push origin HEAD:main

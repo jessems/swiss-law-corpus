@@ -9,7 +9,9 @@ each commit is one version of one act, dated to the day that version took effect
 * **Cantonal:** every act of the 26 cantons indexed by [LexFind](https://www.lexfind.ch), in force or
   repealed, in every version LexFind holds, in each language the canton publishes.
 
-Coverage per source, updated by every sync: [COVERAGE.md](COVERAGE.md).
+**Dashboard: <https://jessems.github.io/swiss-law-corpus/>** shows what is committed, where each text comes
+from, and how PDF-only law is handled. The same numbers as text, updated by every sync:
+[COVERAGE.md](COVERAGE.md) and [SOURCES.md](SOURCES.md).
 
 ## Two branches
 
@@ -22,7 +24,7 @@ On the `laws` branch:
 
 ```sh
 git log --format='%ad %s' --date=short -- federal/1/101/de.md     # every version of the Federal Constitution
-git log --format='%ad %s' --date=short -- cantons/zh/131.1/de.md   # every version of Zurich's tax act
+git log --format='%ad %s' --date=short -- cantons/zh/131.1/de.md   # every version of Zurich's Municipalities Act
 git checkout $(git rev-list -1 --before=2015-06-30 laws)           # all law as it stood on 30 June 2015
 ```
 
@@ -59,7 +61,8 @@ catalog ──> versions table ──> fetch + convert ──> git blob ──> 
 
 `.github/workflows/sync.yml` runs daily. Each source has its own cadence in
 [`data/schedule.json`](data/schedule.json) (Fedlex daily, each canton weekly); a run syncs the sources
-that are due within a time budget, rebuilds `laws`, updates COVERAGE.md and pushes. A run that
+that are due within a time budget, rebuilds `laws`, updates COVERAGE.md and SOURCES.md and pushes; the
+dashboard (`.github/workflows/pages.yml`) is then rebuilt. A run that
 stops at its budget leaves the rest `pending` for the next one. Run one source by hand:
 *Actions → Sync laws → Run workflow → source `cantons/zh`*.
 
@@ -79,11 +82,13 @@ corpus.versions("ZH", "131.1")                    # [(date, version id, language
 corpus.text("CH", "101", "de", on="2010-01-01")   # Markdown as it stood that day (needs the laws branch)
 ```
 
-Command line: `python3 -m swisslaw sources | sync | build | coverage | text CH 101 de`.
+Command line: `python3 -m swisslaw sources | sync | build | articles | coverage | site | text CH 101 de`.
 Standard library only (plus `pdftotext` from poppler for PDFs). Tests: `python3 -m unittest discover -s tests`.
 
 ## Limits
 
+* Most texts still come from PDFs. Structured files (XML, HTML, Word) have been located for part of them but
+  are not used yet: [SOURCES.md](SOURCES.md), from the hand-kept survey in `data/sources.json`.
 * LexFind's copies are PDFs: the cantonal texts are the PDFs' text layer, without Markdown structure,
   and a version LexFind never saw is missing. LexFind is run by the Institut du Fédéralisme with the
   cantons, but it is not the cantons' official publication.

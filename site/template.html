@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swiss law corpus: coverage and sources</title>
+<meta name="description" content="Every version of Swiss federal and cantonal law in one git repository: what is committed, where it comes from, and how PDF-only law is handled.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23191919'/%3E%3Cpath d='M8 9h16M8 16h16M8 23h9' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light;--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--line:#e7e7e7;--base:#c2c2c2;--a:#257de0;--b:#f47230;--c:#00b894;--track:#cce3fd;--good:#006c10;--link:#1757ac}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#303030;--base:#474747;--a:#338ced;--b:#e76624;--c:#00a888;--track:#0e3d7e;--good:#53c556;--link:#84b9f3}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:var(--page);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:24px;align-items:center;height:52px;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--ink2);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--ink)}
+nav a.home{color:var(--ink);font-weight:650;margin-right:auto}
+header{padding:72px 0 56px}
+h1{font-size:clamp(34px,5.4vw,60px);line-height:1.04;letter-spacing:-.03em;margin:0 0 20px;max-width:15ch;text-wrap:balance}
+.lede{font-size:19px;color:var(--ink2);max-width:62ch;margin:0}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:30px;letter-spacing:-.02em;line-height:1.15;margin:0 0 10px;text-wrap:balance}
+h3{font-size:18px;margin:44px 0 8px}
+.sub{color:var(--ink2);max-width:68ch;margin:0 0 28px}
+.hero{display:grid;grid-template-columns:minmax(260px,5fr) 7fr;gap:48px;align-items:end;margin-bottom:28px}
+.fig{font-size:clamp(56px,9vw,104px);font-weight:650;letter-spacing:-.045em;line-height:.95}
+.fig+p{margin:12px 0 0;color:var(--ink2)}
+dl.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0}
+dl.stats div{border-top:2px solid var(--ink);padding-top:10px}
+dt{color:var(--ink2);font-size:14px}dd{margin:2px 0 0;font-size:26px;font-weight:600;letter-spacing:-.02em}
+.tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px 10px 12px;display:grid;gap:2px}
+.tile.wide{grid-column:span 2}
+.tile b{font-size:15px}.tile span{font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.tile:hover{border-color:var(--base)}
+.meter{display:block;height:4px;border-radius:2px;background:var(--track);margin-top:6px}
+.meter i{display:block;height:4px;border-radius:2px;background:var(--a)}
+.gap{margin:18px 0 0;color:var(--ink2);font-size:15px;max-width:80ch}
+.whole{display:flex;gap:2px;height:28px;margin:0 0 12px}
+.whole i{border-radius:4px;color:#fff;font:600 13px/28px system-ui,sans-serif;padding-left:9px;min-width:2px;white-space:nowrap}
+.a{background:var(--a)}.b0,.bar .b{background:var(--b)}.c0,.bar .c{background:var(--c)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0 0 28px;padding:0;list-style:none;font-size:14px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:8px;vertical-align:-1px}
+.legend span{color:var(--ink2)}
+.tools{display:flex;gap:10px;align-items:center;font-size:14px;margin-bottom:10px;color:var(--ink2)}
+select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--base);border-radius:6px;padding:6px 8px}
+.scroll{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr:last-child>*{border-bottom:0}
+thead th{font-weight:500;color:var(--ink2);font-size:13px;vertical-align:bottom;white-space:nowrap}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dom td.b{min-width:220px;width:26%}
+.dom td.s{min-width:250px}
+.dom small{display:block;color:var(--ink2);font-size:13px;line-height:1.4}
+.dom td.s b{font-weight:500}
+.dom th[scope=row]{position:sticky;left:0;background:var(--surface);z-index:1}
+.dom .fed>*{border-bottom:2px solid var(--base)}
+.dom tfoot td,.dom tfoot th{border-top:2px solid var(--ink);border-bottom:0;font-weight:600}
+.bar{display:flex;gap:2px;padding:6px 0}
+.bar i{height:12px;min-width:2px}
+.bar i:last-child{border-radius:0 4px 4px 0}
+.bar i:hover{filter:brightness(1.12)}
+.src td{min-width:110px}.src td:last-child{min-width:240px}.src th{min-width:170px;font-weight:500}
+.st{white-space:nowrap}.st:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;border:2px solid var(--ink2)}
+.st.in:before{background:var(--ink);border-color:var(--ink)}
+.st.help:before{border-style:dotted}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+figure{margin:0;min-width:0}figcaption{font-size:14px;margin-bottom:8px}
+figcaption span{color:var(--ink2)}
+pre{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.cmp pre{height:calc(100% - 32px)}
+ol.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--base)}
+ol.steps li{display:grid;grid-template-columns:110px minmax(180px,3fr) 7fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+ol.steps b{font-weight:600}ol.steps p{margin:0;color:var(--ink2)}
+.when{font-size:14px}.when.now{color:var(--good);font-weight:600}.when.next{color:var(--ink2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.two ul{margin:0;padding-left:18px;color:var(--ink2)}.two li{margin-bottom:8px}.two h3{margin-top:36px}
+footer{border-top:1px solid var(--line);padding:32px 0 64px;color:var(--ink2);font-size:14px}
+#tip{position:fixed;pointer-events:none;z-index:9;background:var(--surface);color:var(--ink);border:1px solid var(--base);border-radius:6px;padding:8px 11px;font-size:13px;line-height:1.45;box-shadow:0 4px 16px rgba(0,0,0,.14);max-width:260px}
+#tip[hidden]{display:none}#tip div{color:var(--ink2)}#tip div:nth-child(2){color:var(--ink);font-weight:600;font-size:15px}
+@media (max-width:800px){header{padding:48px 0 40px}.hero,.cmp,.two{grid-template-columns:1fr;gap:28px}.cmp pre{height:auto}.two{gap:0}ol.steps li{grid-template-columns:1fr;gap:4px}dl.stats{gap:14px}dd{font-size:21px}.wrap{padding:0 16px}.whole i{font-size:12px;padding-left:6px}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="wrap"><a class="home" href="#top">swiss-law-corpus</a><a href="#committed">Committed</a><a href="#sources">Sources</a><a href="#pdf">PDF-only law</a><a href="{{repo}}">GitHub</a></div></nav>
+<main id="top">
+<header><div class="wrap">
+<h1>Swiss law, every version, in git</h1>
+<p class="lede">Federal law and the law of all 26 cantons as text, with one commit per version, dated to the day it took effect. This page shows how much is committed, where it comes from, and what we do when the only source is a PDF.</p>
+</div></header>
+
+<section id="committed"><div class="wrap">
+<h2>Committed: the target is 100&nbsp;%</h2>
+<p class="sub">Every version that Fedlex and LexFind list, up to today, should have its text on the <a href="{{repo}}/tree/laws"><code>laws</code></a> branch. This counts text of any quality; the next section looks at format.</p>
+<div class="hero">
+<div><div class="fig">{{c_pct}}</div><p>{{c_have}} of {{c_want}} versions committed</p></div>
+<dl class="stats"><div><dt>Acts in force with text</dt><dd>{{c_inforce}}</dd></div><div><dt>Acts, repealed included</dt><dd>{{c_acts}}</dd></div><div><dt>Files (version and language)</dt><dd>{{c_files}}</dd></div></dl>
+</div>
+<ul class="tiles">{{c_tiles}}</ul>
+<p class="gap">{{c_gap}} Another {{c_future}} versions are already published but take effect later; they are fetched on the day. Percentages are rounded down, so 100 % means nothing is missing.</p>
+</div></section>
+
+<section id="sources"><div class="wrap">
+<h2>Sources: native format for {{p_reach}}&nbsp;% within reach</h2>
+<p class="sub">Native means the publisher's own structured file: XML, HTML or Word, with articles and paragraphs marked. Today {{p_native}} % of files come from one. We have located native files for about another {{p_located}} % and not downloaded them yet. For the rest we know only a PDF.</p>
+<div class="whole" role="img" aria-label="All files: {{t_native}} native in the corpus, about {{t_located}} native located, about {{t_pdf}} PDF only"><i class="a" style="flex:{{w_native}} 1 0">{{p_native}} %</i><i class="b0" style="flex:{{w_located}} 1 0">{{p_located}} %</i><i class="c0" style="flex:{{w_pdf}} 1 0">{{p_pdf}} %</i></div>
+<ul class="legend"><li><i class="a"></i>Native, in the corpus <span>{{t_native}}</span></li><li><i class="b0"></i>Native, located <span>~{{t_located}}</span></li><li><i class="c0"></i>PDF only <span>~{{t_pdf}}</span></li></ul>
+<div class="tools"><label for="sort">Sort cantons by</label><select id="sort"><option value="label">Name</option><option value="pdf">Most PDF-only files</option><option value="native">Largest native share</option><option value="files">Most files</option></select></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Sources by domain"><table class="dom">
+<thead><tr><th scope="col">Domain</th><th scope="col" class="n">Articles</th><th scope="col" class="n">Files</th><th scope="col">Share of files</th><th scope="col" class="n">Native,<br>in corpus</th><th scope="col" class="n">Native,<br>located</th><th scope="col" class="n">PDF only</th><th scope="col">Native source and basis</th></tr></thead>
+<tbody id="rows">{{rows}}</tbody>
+<tfoot><tr><th scope="row">Total</th><td class="n">{{t_articles}}</td><td class="n">{{t_files}}</td><td></td><td class="n">{{t_native}}</td><td class="n">~{{t_located}}</td><td class="n">~{{t_pdf}}</td><td></td></tr></tfoot>
+</table></div>
+<p class="gap">A file is one version of one act in one language. Articles are headings counted in every version and language, so the same article counts many times. Figures marked ~ are projections from a survey on {{surveyed}}. Federal PDFs come from Fedlex, cantonal PDFs from LexFind.</p>
+
+<h3>Every source we know of</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="List of sources"><table class="src">
+<thead><tr><th scope="col">Source</th><th scope="col">Covers</th><th scope="col">Format</th><th scope="col">Period</th><th scope="col">Status</th><th scope="col">Note</th></tr></thead><tbody>{{sources}}</tbody></table></div>
+</div></section>
+
+<section id="pdf"><div class="wrap">
+<h2>When there is only a PDF</h2>
+<p class="sub">Today {{n_text}} files ({{p_text}} %) hold text taken from a PDF. The words are there, but the structure is not. The same passage of the Data Protection Act (Art. 4 and 5, version of 7 July 2025), from both formats:</p>
+<div class="cmp">
+<figure><figcaption><b>From XML</b> <span>headings, articles and lists are marked</span></figcaption><pre>- e. Bundesbehörden: betreffend die Bearbeitung von Personendaten im Rahmen einer rechtsprechenden Tätigkeit […]
+
+# 2. Kapitel: Allgemeine Bestimmungen
+
+## 1. Abschnitt: Begriffe und Grundsätze
+
+###### Art. 5 Begriffe
+
+In diesem Gesetz bedeuten:
+
+- a. *Personendaten:* alle Angaben, die sich auf eine bestimmte oder bestimmbare natürliche Person beziehen;</pre></figure>
+<figure><figcaption><b>From PDF</b> <span>plain lines; footnotes 4 and 5 land inside Art. 5</span></figcaption><pre>2. Kapitel: Allgemeine Bestimmungen
+1. Abschnitt: Begriffe und Grundsätze
+Art. 5
+
+Begriffe
+
+In diesem Gesetz bedeuten:
+
+4
+5
+
+a.
+
+Personendaten: alle Angaben, die sich auf eine bestimmte oder bestimmbare
+natürliche Person beziehen;</pre></figure>
+</div>
+
+<h3>How we handle it</h3>
+<ol class="steps">
+<li><span class="when now">In use</span><b>Extract the text layer</b><p><code>pdftotext</code> reads the text in reading order. Line endings and blank lines are tidied; nothing else is changed.</p></li>
+<li><span class="when now">In use</span><b>Label it</b><p>Each file carries <code>format: "pdf"</code> and its source URL. The tables on <code>main</code> keep the PDF's SHA-256, so every text can be traced to the file it came from.</p></li>
+<li><span class="when now">In use</span><b>Record scans as missing</b><p>A PDF without a text layer is marked <code>absent</code>. We do not run OCR or fill the gap with guesses.</p></li>
+<li><span class="when next">Planned, 1</span><b>Replace it with a native file</b><p>Where a native source holds the same version, matched by act and date, that file replaces the PDF text. LexWork comes first, for 17 cantons.</p></li>
+<li><span class="when next">Planned, 2</span><b>Borrow structure from official XML</b><p>For federal law, match each passage to the act's later XML, or to the original and amending acts, and copy the markup where the words agree. In a test on 70 German versions, a median of 80 % of the text matched word for word. The PDF stays the authority on wording.</p></li>
+<li><span class="when next">Planned, 3</span><b>Read the page layout</b><p>For what is left, use font, size and position to find articles, paragraphs and footnotes. Results are scored against acts that exist in both formats.</p></li>
+<li><span class="when next">Planned, 4</span><b>Say where structure came from</b><p>Each file will state whether its structure is official, borrowed, inferred or absent. If a check fails, such as a gap in article numbers, the plain text stays.</p></li>
+</ol>
+
+<div class="two"><div><h3>What PDF text is good for today</h3><ul><li>Full-text search and reading</li><li>Seeing which versions exist and when they applied</li><li>Comparing versions line by line, with some noise</li></ul></div>
+<div><h3>Where to be careful</h3><ul><li>Page headers and footnotes can sit in the middle of an article</li><li>Tables can come out one cell per line</li><li>Words split at a line end are sometimes joined wrongly: “Pfand- und” becomes “Pfandund”</li></ul></div></div>
+</div></section>
+</main>
+<footer><div class="wrap">Data as of {{date}}, rebuilt after every sync. Not an official publication: <a href="https://www.fedlex.admin.ch">Fedlex</a> and the cantons' own collections are authoritative. The same numbers as text: <a href="{{repo}}/blob/main/COVERAGE.md">COVERAGE.md</a>, <a href="{{repo}}/blob/main/SOURCES.md">SOURCES.md</a>.</div></footer>
+<div id="tip" role="status" hidden></div>
+<script>
+(function(){
+var tip=document.getElementById('tip');
+function show(el,x,y){tip.textContent='';el.dataset.tip.split('|').forEach(function(t){var d=document.createElement('div');d.textContent=t;tip.appendChild(d)});tip.hidden=false;
+var w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.max(8,Math.min(x+14,innerWidth-w-8))+'px';tip.style.top=(y+18+h>innerHeight?y-h-12:y+18)+'px'}
+document.addEventListener('pointermove',function(ev){var el=ev.target.closest&&ev.target.closest('[data-tip]');if(el)show(el,ev.clientX,ev.clientY);else tip.hidden=true});
+document.addEventListener('focusin',function(ev){var el=ev.target;if(el.dataset&&el.dataset.tip){var r=el.getBoundingClientRect();show(el,r.left,r.bottom-10)}else tip.hidden=true});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape')tip.hidden=true});
+var body=document.getElementById('rows'),sel=document.getElementById('sort');
+function sort(){var k=sel.value,r=[].slice.call(body.children);r.sort(function(a,b){var f=b.classList.contains('fed')-a.classList.contains('fed');if(f)return f;return (k==='label'?0:b.dataset[k]-a.dataset[k])||(a.dataset.label<b.dataset.label?-1:1)});r.forEach(function(x){body.appendChild(x)})}
+sel.addEventListener('change',sort);sort();
+})();
+</script>
+</body>
+</html>

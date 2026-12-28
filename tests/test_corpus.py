@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from swisslaw import convert, fedlex, history, lexfind, net, store
+from swisslaw import convert, fedlex, history, lexfind, net, site, sources, store
 
 AKN = b"""<?xml version="1.0" encoding="UTF-8"?>
 <akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0"><act name="x">
@@ -121,6 +121,22 @@ class History(unittest.TestCase):
         r3 = history.build(today="2026-12-26")
         self.assertFalse(r3["fast_forward"])
         self.assertIn("2012-01-01|CH SR 102: version of 2012-01-01", self.log())
+
+
+class Dashboard(unittest.TestCase):
+    def test_rows_add_up(self):
+        for r in sources.rows():
+            self.assertEqual(r["native"] + r["located"] + r["pdf"], r["files"], r["label"])
+            self.assertGreaterEqual(min(r["native"], r["located"], r["pdf"]), 0, r["label"])
+
+    def test_percent_never_rounds_up_to_100(self):
+        self.assertTrue(sources.pct(99999, 100000, 1).startswith("99.9"))
+        self.assertTrue(sources.pct(5, 5, 1).startswith("100"))
+
+    def test_page_builds(self):
+        page = site.render()
+        self.assertNotIn("{{", page)
+        self.assertEqual(page.count('<li class="tile'), 27)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,291 @@
+{
+ "surveyed": "2026-12-28",
+ "note": "Where native (structured) text exists. Kept by hand: `files` is how many files now held as PDF the source could replace. File totals and what is already native are computed from data/versions/.",
+ "sources": [
+  {
+   "id": "fedlex-xml",
+   "name": "Fedlex XML",
+   "url": "https://www.fedlex.admin.ch",
+   "scope": "Federal",
+   "format": "Akoma Ntoso XML",
+   "period": "every version since 2021, some earlier",
+   "status": "in the corpus",
+   "note": "Converted to Markdown with headings, articles, paragraphs, lists, tables and footnotes."
+  },
+  {
+   "id": "fedlex-word",
+   "name": "Fedlex Word files",
+   "url": "https://www.fedlex.admin.ch",
+   "scope": "Federal",
+   "format": "DOC, DOCX, RTF",
+   "period": "mostly 1998–2020",
+   "status": "located",
+   "note": "Two files converted as a test; headings and article titles survive."
+  },
+  {
+   "id": "lexwork",
+   "name": "LexWork portals",
+   "url": "https://www.gesetzessammlung.sg.ch",
+   "scope": "AG AI AR BL BS FR GL LU NW OW SG SH SO TG UR VS ZG",
+   "format": "XHTML",
+   "period": "current and many past versions",
+   "status": "located",
+   "note": "64 of 64 past versions listed as structured came back complete (16 cantons tested)."
+  },
+  {
+   "id": "vd",
+   "name": "Vaud official portal",
+   "url": "https://prestations.vd.ch/pub/blv-publication/",
+   "scope": "VD",
+   "format": "HTML with Akoma Ntoso classes",
+   "period": "current and past versions",
+   "status": "located",
+   "note": "One past version opened."
+  },
+  {
+   "id": "ge",
+   "name": "Geneva official portal",
+   "url": "https://silgeneve.ch",
+   "scope": "GE",
+   "format": "HTML",
+   "period": "law in force",
+   "status": "located",
+   "note": "No past versions found."
+  },
+  {
+   "id": "ne",
+   "name": "Neuchâtel official portal",
+   "url": "https://rsn.ne.ch",
+   "scope": "NE",
+   "format": "HTML",
+   "period": "law in force",
+   "status": "located",
+   "note": "No past versions found."
+  },
+  {
+   "id": "ti",
+   "name": "Ticino official portal",
+   "url": "https://m3.ti.ch",
+   "scope": "TI",
+   "format": "HTML",
+   "period": "law in force",
+   "status": "located",
+   "note": "No past versions found."
+  },
+  {
+   "id": "odat",
+   "name": "odat.ch API",
+   "url": "https://www.odat.ch/en/api-license-en.html",
+   "scope": "ZH",
+   "format": "Markdown, HTML (CC BY 4.0)",
+   "period": "current and past versions",
+   "status": "located",
+   "note": "An independent, unofficial edition. We will ask its operators before any bulk download."
+  },
+  {
+   "id": "as",
+   "name": "Federal Archives: Official Compilation (AS)",
+   "url": "https://opendata.swiss/en/dataset/official-compilation-of-federal-legislation-bs-as-1947-2018",
+   "scope": "Federal",
+   "format": "Akoma Ntoso XML",
+   "period": "1948–2018",
+   "status": "helper",
+   "note": "Original and amending acts, not consolidated law. Used to recover structure, never counted as native coverage."
+  },
+  {
+   "id": "wayback",
+   "name": "Former admin.ch pages, Internet Archive",
+   "url": "https://web.archive.org/web/2016/https://www.admin.ch/opc/de/classified-compilation/19110009/index.html",
+   "scope": "Federal",
+   "format": "HTML",
+   "period": "2013–2020",
+   "status": "helper",
+   "note": "About a third of versions captured in a 12-act sample (28 of 79). A cross-check, not counted."
+  },
+  {
+   "id": "pdf-fedlex",
+   "name": "Fedlex PDF",
+   "url": "https://www.fedlex.admin.ch",
+   "scope": "Federal",
+   "format": "PDF",
+   "period": "versions before 2021",
+   "status": "in the corpus",
+   "note": "Text layer only."
+  },
+  {
+   "id": "pdf-lexfind",
+   "name": "LexFind PDF",
+   "url": "https://www.lexfind.ch",
+   "scope": "All 26 cantons",
+   "format": "PDF",
+   "period": "all versions",
+   "status": "in the corpus",
+   "note": "Text layer only."
+  }
+ ],
+ "located": {
+  "fedlex": {
+   "source": "fedlex-word",
+   "files": 5777,
+   "exact": true,
+   "basis": "Counted: versions held as PDF for which Fedlex also lists a DOC or DOCX file."
+  },
+  "cantons/fr": {
+   "source": "lexwork",
+   "files": 2880,
+   "exact": false,
+   "basis": "Projected from 341 of 1,631 acts read on the portal."
+  },
+  "cantons/vs": {
+   "source": "lexwork",
+   "files": 2513,
+   "exact": false,
+   "basis": "Projected from 80 of 945 acts read on the portal."
+  },
+  "cantons/sg": {
+   "source": "lexwork",
+   "files": 3230,
+   "exact": false,
+   "basis": "Projected from 349 of 1,414 acts read on the portal."
+  },
+  "cantons/ag": {
+   "source": "lexwork",
+   "files": 3066,
+   "exact": false,
+   "basis": "Projected from 300 of 983 acts read on the portal."
+  },
+  "cantons/lu": {
+   "source": "lexwork",
+   "files": 1497,
+   "exact": false,
+   "basis": "Projected from 184 of 1,059 acts read on the portal."
+  },
+  "cantons/bs": {
+   "source": "lexwork",
+   "files": 1828,
+   "exact": false,
+   "basis": "Projected from 359 of 1,529 acts read on the portal."
+  },
+  "cantons/bl": {
+   "source": "lexwork",
+   "files": 3583,
+   "exact": false,
+   "basis": "Projected from 128 of 1,178 acts read on the portal."
+  },
+  "cantons/zg": {
+   "source": "lexwork",
+   "files": 2544,
+   "exact": false,
+   "basis": "Projected from 144 of 924 acts read on the portal."
+  },
+  "cantons/tg": {
+   "source": "lexwork",
+   "files": 1515,
+   "exact": false,
+   "basis": "Projected from 63 of 625 acts read on the portal."
+  },
+  "cantons/so": {
+   "source": "lexwork",
+   "files": 470,
+   "exact": false,
+   "basis": "Projected from 952 of 1,202 acts read on the portal."
+  },
+  "cantons/gl": {
+   "source": "lexwork",
+   "files": 1918,
+   "exact": false,
+   "basis": "Projected from 156 of 779 acts read on the portal. Old versions not tested yet."
+  },
+  "cantons/ar": {
+   "source": "lexwork",
+   "files": 1059,
+   "exact": false,
+   "basis": "Projected from 94 of 459 acts read on the portal."
+  },
+  "cantons/ur": {
+   "source": "lexwork",
+   "files": 553,
+   "exact": false,
+   "basis": "Projected from 379 of 493 acts read on the portal."
+  },
+  "cantons/ow": {
+   "source": "lexwork",
+   "files": 2177,
+   "exact": false,
+   "basis": "Projected from 478 of 900 acts read on the portal."
+  },
+  "cantons/nw": {
+   "source": "lexwork",
+   "files": 1440,
+   "exact": false,
+   "basis": "Projected from 435 of 815 acts read on the portal."
+  },
+  "cantons/sh": {
+   "source": "lexwork",
+   "files": 910,
+   "exact": false,
+   "basis": "Projected from 436 of 634 acts read on the portal."
+  },
+  "cantons/ai": {
+   "source": "lexwork",
+   "files": 799,
+   "exact": false,
+   "basis": "Projected from 487 of 568 acts read on the portal."
+  },
+  "cantons/vd": {
+   "source": "vd",
+   "files": 3431,
+   "exact": false,
+   "upper": true,
+   "basis": "Upper bound: the portal lists past versions as HTML; one was opened and is fully structured."
+  },
+  "cantons/ge": {
+   "source": "ge",
+   "files": 860,
+   "exact": false,
+   "basis": "Acts in force: only current versions are known to be published as HTML."
+  },
+  "cantons/ne": {
+   "source": "ne",
+   "files": 823,
+   "exact": false,
+   "basis": "Acts in force: only current versions are known to be published as HTML."
+  },
+  "cantons/ti": {
+   "source": "ti",
+   "files": 623,
+   "exact": false,
+   "basis": "Acts in force: only current versions are known to be published as HTML."
+  },
+  "cantons/zh": {
+   "source": "odat",
+   "files": 1086,
+   "exact": false,
+   "basis": "Versions matched by act and date; up to 4,316 may match by issue number. No text retrieved yet."
+  },
+  "cantons/be": {
+   "source": "",
+   "files": 0,
+   "exact": true,
+   "basis": "Runs LexWork, but the portal is not reachable from our server."
+  },
+  "cantons/gr": {
+   "source": "",
+   "files": 0,
+   "exact": true,
+   "basis": "Runs LexWork, but the portal is not reachable from our server."
+  },
+  "cantons/ju": {
+   "source": "",
+   "files": 0,
+   "exact": true,
+   "basis": "No native source found."
+  },
+  "cantons/sz": {
+   "source": "",
+   "files": 0,
+   "exact": true,
+   "basis": "The canton's site asks crawlers to stay away."
+  }
+ }
+}
