@@ -1,5 +1,6 @@
 """Offline tests: converters, tables, and the history builder (in a throwaway repository)."""
 import os
+import re
 import subprocess
 import tempfile
 import unittest
@@ -137,6 +138,10 @@ class Dashboard(unittest.TestCase):
         page = site.render()
         self.assertNotIn("{{", page)
         self.assertEqual(page.count('<li class="tile'), 27)
+        flags = set(re.findall(r'src="(flags/[^"]+)"', page))
+        self.assertEqual(len(flags), 27)
+        for f in flags:
+            self.assertTrue((store.ROOT / "site" / f).exists(), f)
 
 
 if __name__ == "__main__":

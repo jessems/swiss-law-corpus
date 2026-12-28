@@ -6,9 +6,10 @@
 <title>Swiss law corpus: coverage and sources</title>
 <meta name="description" content="Every version of Swiss federal and cantonal law in one git repository: what is committed, where it comes from, and how PDF-only law is handled.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23191919'/%3E%3Cpath d='M8 9h16M8 16h16M8 23h9' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+<script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
 <style>
 :root{color-scheme:light;--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--line:#e7e7e7;--base:#c2c2c2;--a:#257de0;--b:#f47230;--c:#00b894;--track:#cce3fd;--good:#006c10;--link:#1757ac}
-@media (prefers-color-scheme:dark){:root{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#303030;--base:#474747;--a:#338ced;--b:#e76624;--c:#00a888;--track:#0e3d7e;--good:#53c556;--link:#84b9f3}}
+:root[data-theme=dark]{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#303030;--base:#474747;--a:#338ced;--b:#e76624;--c:#00a888;--track:#0e3d7e;--good:#53c556;--link:#84b9f3}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -34,12 +35,15 @@ h3{font-size:18px;margin:44px 0 8px}
 dl.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0}
 dl.stats div{border-top:2px solid var(--ink);padding-top:10px}
 dt{color:var(--ink2);font-size:14px}dd{margin:2px 0 0;font-size:26px;font-weight:600;letter-spacing:-.02em}
-.tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
-.tile{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px 10px 12px;display:grid;gap:2px}
+.tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(124px,1fr));gap:8px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px;display:grid;grid-template-columns:40px 1fr;column-gap:12px;align-items:center}
 .tile.wide{grid-column:span 2}
-.tile b{font-size:15px}.tile span{font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.tile img{grid-row:span 2}.tile b{font-size:15px;line-height:1.2;align-self:end}.tile span{align-self:start;font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums}
 .tile:hover{border-color:var(--base)}
-.meter{display:block;height:4px;border-radius:2px;background:var(--track);margin-top:6px}
+.meter{display:block;height:4px;border-radius:2px;background:var(--track);margin-top:10px;grid-column:1/-1}
+.flag{display:block;border-radius:3px;box-shadow:0 0 0 1px var(--line)}
+.dn{display:flex;align-items:center;gap:9px}
+nav button{font:inherit;font-size:14px;color:var(--ink2);background:none;border:1px solid var(--base);border-radius:6px;padding:4px 10px;cursor:pointer}nav button:hover{color:var(--ink)}
 .meter i{display:block;height:4px;border-radius:2px;background:var(--a)}
 .gap{margin:18px 0 0;color:var(--ink2);font-size:15px;max-width:80ch}
 .whole{display:flex;gap:2px;height:28px;margin:0 0 12px}
@@ -89,7 +93,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 64px;color:var(--ink2);fo
 </style>
 </head>
 <body>
-<nav aria-label="Sections"><div class="wrap"><a class="home" href="#top">swiss-law-corpus</a><a href="#committed">Committed</a><a href="#sources">Sources</a><a href="#pdf">PDF-only law</a><a href="{{repo}}">GitHub</a></div></nav>
+<nav aria-label="Sections"><div class="wrap"><a class="home" href="#top">swiss-law-corpus</a><a href="#committed">Committed</a><a href="#sources">Sources</a><a href="#pdf">PDF-only law</a><a href="{{repo}}">GitHub</a><button type="button" id="theme">Dark mode</button></div></nav>
 <main id="top">
 <header><div class="wrap">
 <h1>Swiss law, every version, in git</h1>
@@ -172,10 +176,13 @@ natürliche Person beziehen;</pre></figure>
 <div><h3>Where to be careful</h3><ul><li>Page headers and footnotes can sit in the middle of an article</li><li>Tables can come out one cell per line</li><li>Words split at a line end are sometimes joined wrongly: “Pfand- und” becomes “Pfandund”</li></ul></div></div>
 </div></section>
 </main>
-<footer><div class="wrap">Data as of {{date}}, rebuilt after every sync. Not an official publication: <a href="https://www.fedlex.admin.ch">Fedlex</a> and the cantons' own collections are authoritative. The same numbers as text: <a href="{{repo}}/blob/main/COVERAGE.md">COVERAGE.md</a>, <a href="{{repo}}/blob/main/SOURCES.md">SOURCES.md</a>.</div></footer>
+<footer><div class="wrap">Data as of {{date}}, rebuilt after every sync. Not an official publication: <a href="https://www.fedlex.admin.ch">Fedlex</a> and the cantons' own collections are authoritative. The same numbers as text: <a href="{{repo}}/blob/main/COVERAGE.md">COVERAGE.md</a>, <a href="{{repo}}/blob/main/SOURCES.md">SOURCES.md</a>. Flags: Wikimedia Commons, public domain.</div></footer>
 <div id="tip" role="status" hidden></div>
 <script>
 (function(){
+var root=document.documentElement,tb=document.getElementById('theme');
+function label(){tb.textContent=root.dataset.theme==='dark'?'Light mode':'Dark mode'}
+tb.addEventListener('click',function(){if(root.dataset.theme==='dark')delete root.dataset.theme;else root.dataset.theme='dark';try{localStorage.setItem('theme',root.dataset.theme||'light')}catch(e){}label()});label();
 var tip=document.getElementById('tip');
 function show(el,x,y){tip.textContent='';el.dataset.tip.split('|').forEach(function(t){var d=document.createElement('div');d.textContent=t;tip.appendChild(d)});tip.hidden=false;
 var w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.max(8,Math.min(x+14,innerWidth-w-8))+'px';tip.style.top=(y+18+h>innerHeight?y-h-12:y+18)+'px'}

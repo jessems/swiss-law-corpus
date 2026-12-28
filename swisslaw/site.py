@@ -2,12 +2,29 @@
 from __future__ import annotations
 
 import json
+import shutil
 from html import escape as e
 from pathlib import Path
 
 from . import sources, store
 
 REPO = "https://github.com/jessems/swiss-law-corpus"
+
+
+NAMES = dict(
+    ag="Aargau", ai="Appenzell Innerrhoden", ar="Appenzell Ausserrhoden", be="Bern", bl="Basel-Landschaft",
+    bs="Basel-Stadt", fr="Fribourg", ge="Geneva", gl="Glarus", gr="Graubünden", ju="Jura", lu="Lucerne",
+    ne="Neuchâtel", nw="Nidwalden", ow="Obwalden", sg="St. Gallen", sh="Schaffhausen", so="Solothurn",
+    sz="Schwyz", tg="Thurgau", ti="Ticino", ur="Uri", vd="Vaud", vs="Valais", zg="Zug", zh="Zurich")
+
+
+def _name(label: str) -> str:
+    return NAMES.get(label.lower(), label)
+
+
+def _flag(label: str, size: int) -> str:
+    code = "ch" if label == "Federal" else label.lower()
+    return f'<img class="flag" src="flags/{code}.svg" alt="" width="{size}" height="{size}">'
 
 
 def _n(x: int) -> str:
@@ -28,9 +45,9 @@ def committed(cov: dict) -> dict:
             gaps.append((sources.label(src), s))
     tiles.sort(key=lambda x: (x[0], x[1]))
     html = "".join(
-        f'<li class="tile{" wide" if not c else ""}" tabindex="0" data-tip="{e(name)}|{_n(s["versions_with_text"])} of '
+        f'<li class="tile{" wide" if not c else ""}" tabindex="0" data-tip="{e(_name(name))}|{_n(s["versions_with_text"])} of '
         f'{_n(s["versions"])} versions|{_n(s["acts_in_force_with_text"])} of {_n(s["acts_in_force"])} acts in force|last sync '
-        f'{e(s["last_sync"])}"><b>{e(name)}</b><span>{sources.pct(s["versions_with_text"], s["versions"], 1)}</span>'
+        f'{e(s["last_sync"])}">{_flag(name, 40)}<b>{e(name)}</b><span>{sources.pct(s["versions_with_text"], s["versions"], 1)}</span>'
         f'<i class="meter"><i style="width:{100 * s["versions_with_text"] / max(s["versions"], 1):.2f}%"></i></i></li>'
         for c, name, s, miss in tiles)
     parts = []
@@ -52,7 +69,7 @@ def _bar(r: dict) -> str:
                          ("c", "PDF only", r["pdf"])):
         if v:
             share = 100 * v / r["files"]
-            segs.append(f'<i class="{cls}" style="flex-grow:{v}" tabindex="0" data-tip="{e(r["label"])}|{_n(v)} files'
+            segs.append(f'<i class="{cls}" style="flex-grow:{v}" tabindex="0" data-tip="{e(_name(r["label"]))}|{_n(v)} files'
                         f'|{name}|{share:.0f} % of {_n(r["files"])}"></i>')
     return f'<div class="bar" role="img" aria-label="{e(r["label"])}: {_n(r["native"])} native in the corpus, ' \
            f'{_n(r["located"])} native located, {_n(r["pdf"])} PDF only">{"".join(segs)}</div>'
@@ -69,7 +86,7 @@ def source_rows(rs: list[dict], names: dict) -> str:
         out.append(
             f'<tr{" class=fed" if fed else ""} data-label="{e(r["label"])}" data-pdf="{r["pdf"]}" data-files="{r["files"]}" '
             f'data-native="{(r["native"] + r["located"]) / r["files"]:.5f}">'
-            f'<th scope="row">{e(r["label"])}</th><td class="n">{_k(r["articles"] or 0)}</td><td class="n">{_n(r["files"])}</td>'
+            f'<th scope="row" title="{e(_name(r["label"]))}"><span class="dn">{_flag(r["label"], 22)}{e(r["label"])}</span></th><td class="n">{_k(r["articles"] or 0)}</td><td class="n">{_n(r["files"])}</td>'
             f'<td class="b">{_bar(r)}</td><td class="n">{_n(r["native"])}</td><td class="n">{sources.approx(r)}</td>'
             f'<td class="n">{"" if r["exact"] else "~"}{_n(r["pdf"])}</td>'
             f'<td class="s"><b>{e(src)}</b><small>{e(r["basis"])}</small></td></tr>')
@@ -110,4 +127,5 @@ def write(out: str) -> str:
     d = Path(out)
     d.mkdir(parents=True, exist_ok=True)
     (d / "index.html").write_text(render())
+    shutil.copytree(store.ROOT / "site" / "flags", d / "flags", dirs_exist_ok=True)
     return str(d / "index.html")
