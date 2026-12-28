@@ -63,35 +63,49 @@ def committed(cov: dict) -> dict:
             "inforce_n": _n(t["acts_in_force"]), "files": _n(t["files_ok"]), "future": _n(t["future_versions"])}
 
 
-def _bar(r: dict) -> str:
+PARTS = (("current", "in force"), ("past", "past"))
+
+
+def _bar(r: dict, part: str, word: str) -> str:
+    p, name = r[part], _name(r["label"])
     segs = []
-    for cls, name, v in (("a", "Native, in the corpus", r["native"]), ("b", "Native, located", r["located"]),
-                         ("c", "PDF only", r["pdf"])):
+    for cls, what, v in (("a", "Native, in the corpus", p["native"]), ("b", "Native, located", p["located"]),
+                         ("c", "PDF only", p["pdf"])):
         if v:
-            share = 100 * v / r["files"]
-            segs.append(f'<i class="{cls}" style="flex-grow:{v}" tabindex="0" data-tip="{e(_name(r["label"]))}|{_n(v)} files'
-                        f'|{name}|{share:.0f} % of {_n(r["files"])}"></i>')
-    return f'<div class="bar" role="img" aria-label="{e(r["label"])}: {_n(r["native"])} native in the corpus, ' \
-           f'{_n(r["located"])} native located, {_n(r["pdf"])} PDF only">{"".join(segs)}</div>'
+            segs.append(f'<i class="{cls}" style="flex-grow:{v}" tabindex="0" data-tip="{e(name)}, {word}|{_n(v)} files'
+                        f'|{what}|{sources.share(v, p["files"])} of {_n(p["files"])}"></i>')
+    return f'<div class="bar" role="img" aria-label="{e(name)}, {word}: {_n(p["native"])} native in the corpus, ' \
+           f'{_n(p["located"])} native located, {_n(p["pdf"])} PDF only">{"".join(segs)}</div>'
 
 
 def source_rows(rs: list[dict], names: dict) -> str:
     out = []
-    order = sorted(rs, key=lambda r: (r["src"] != "fedlex", r["label"]))
-    for r in order:
-        src = names.get(r["source"], "None usable yet")
-        if r["src"] == "fedlex":
-            src = "Fedlex XML, " + src
+    for r in sorted(rs, key=lambda r: (r["src"] != "fedlex", r["label"])):
         fed = r["src"] == "fedlex"
-        now, reach = sources.native_shares(r)
+        src = "Fedlex XML, Word files" if fed else names.get(r["source"], "None usable yet")
+        cur = r["current"]
+        cells = ""
+        for part, word in PARTS:
+            now, reach = sources.native_shares(r[part])
+            cells += (f'<td class="n g">{_n(r[part]["files"])}</td><td class="n p">{now}</td><td class="n p">{reach}</td>'
+                      f'<td class="b {part}">{_bar(r, part, word)}</td>')
         out.append(
-            f'<tr{" class=fed" if fed else ""} data-label="{e(r["label"])}" data-pdf="{r["pdf"]}" data-files="{r["files"]}" '
-            f'data-native="{(r["native"] + r["located"]) / r["files"]:.5f}">'
-            f'<th scope="row" title="{e(_name(r["label"]))}"><span class="dn">{_flag(r["label"], 22)}{e(r["label"])}</span></th><td class="n p">{now}</td><td class="n p">{reach}</td><td class="n">{_k(r["articles"] or 0)}</td><td class="n">{_n(r["files"])}</td>'
-            f'<td class="b">{_bar(r)}</td><td class="n">{_n(r["native"])}</td><td class="n">{sources.approx(r)}</td>'
-            f'<td class="n">{"" if r["exact"] else "~"}{_n(r["pdf"])}</td>'
-            f'<td class="s">{e(src)}</td></tr>')
+            f'<tr{" class=fed" if fed else ""} data-label="{e(r["label"])}" data-pdf="{cur["pdf"]}" data-files="{r["files"]}" '
+            f'data-native="{(cur["native"] + cur["located"]) / cur["files"]:.5f}">'
+            f'<th scope="row" title="{e(_name(r["label"]))}"><span class="dn">{_flag(r["label"], 22)}{e(r["label"])}</span></th>'
+            f'{cells}<td class="s">{e(src)}</td></tr>')
     return "".join(out)
+
+
+def _whole(t: dict, title: str, note: str) -> str:
+    n = t["files"]
+    segs = "".join(
+        f'<i class="{cls}" style="flex:{v} 1 0" tabindex="0" data-tip="{title}|{mark}{_n(v)} files|{what}">{sources.share(v, n)}</i>'
+        for cls, what, mark, v in (("a", "Native, in the corpus", "", t["native"]), ("b0", "Native, located", "~", t["located"]),
+                                   ("c0", "PDF only", "~", t["pdf"])) if v)
+    return (f'<div class="w"><p><b>{title}</b> <span>{note} {_n(n)} files.</span></p>'
+            f'<div class="whole" role="img" aria-label="{title}: {_n(t["native"])} files native in the corpus, about '
+            f'{_n(t["located"])} native located, about {_n(t["pdf"])} PDF only">{segs}</div></div>')
 
 
 def _source_list(meta: dict, rs: list[dict]) -> str:
@@ -100,15 +114,15 @@ def _source_list(meta: dict, rs: list[dict]) -> str:
     for r, es in sources.by_domain(meta, rs):
         name = _name(r["label"])
         full = f"<small>{e(name)}</small>" if name != r["label"] else ""
-        now, reach = sources.native_shares(r)
-        full += f'<small class="nat">Native: <b>{now}</b> today<br><b>{reach}</b> with located</small>'
+        cur, past = (sources.native_shares(r[p])[1] for p, _ in PARTS)
+        full += f'<small class="nat">Native, with located:<br><b>{cur}</b> in force<br><b>{past}</b> past</small>'
         head = (f'<th scope="rowgroup" rowspan="{len(es)}"><span class="dn">{_flag(r["label"], 28)}'
                 f'<span>{e(r["label"])}{full}</span></span></th>')
         for n, s in enumerate(es):
             link = f'<a href="{e(s["url"])}">{e(s["name"])}</a>' if s["url"] else e(s["name"])
             status = "helper only" if s["status"] == "helper" else s["status"]
             out.append(f'{"<tbody>" if not n else ""}<tr>{head if not n else ""}<td class="nm">{link}</td>'
-                       f'<td>{e(s["format"])}</td><td>{e(s["period"])}</td><td class="n">{s["files"]}</td>'
+                       f'<td>{e(s["format"])}</td><td>{e(s["period"])}</td><td class="n">{s["files"][0]}</td><td class="n">{s["files"][1]}</td>'
                        f'<td><span class="st {css.get(s["status"], "no")}">{e(status[0].upper() + status[1:])}</span></td>'
                        f'<td>{e(s["note"])}</td></tr>')
         out.append("</tbody>")
@@ -119,16 +133,21 @@ def render() -> str:
     cov = json.loads((store.DATA / "coverage.json").read_text())
     meta = json.loads((store.DATA / "sources.json").read_text())
     rs = sources.rows()
-    t = sources.total(rs)
+    t, cur, past = sources.total(rs), sources.total(rs, "current"), sources.total(rs, "past")
     c = committed(cov)
     v = {f"c_{k}": x for k, x in c.items()}
     v.update(repo=REPO, date=e(cov["date"]), surveyed=e(meta["surveyed"]),
              rows=source_rows(rs, {s["id"]: s["name"] for s in meta["sources"]}), sources=_source_list(meta, rs),
-             t_articles=_k(t["articles"]), t_files=_n(t["files"]), t_native=_n(t["native"]), t_located=_n(t["located"]),
-             t_pdf=_n(t["pdf"]), w_native=str(t["native"]), w_located=str(t["located"]), w_pdf=str(t["pdf"]),
-             p_native=f"{100 * t['native'] / t['files']:.0f}", p_located=f"{100 * t['located'] / t['files']:.0f}",
-             p_pdf=f"{100 * t['pdf'] / t['files']:.0f}", p_reach=f"{100 * (t['native'] + t['located']) / t['files']:.0f}",
-             n_text=_n(t["files"] - t["native"]), p_text=f"{100 * (t['files'] - t['native']) / t['files']:.0f}")
+             t_articles=_k(t["articles"]), n_text=_n(t["files"] - t["native"]),
+             p_text=sources.share(t["files"] - t["native"], t["files"]).replace(" %", ""),
+             whole=_whole(cur, "Law in force", "The version of each act that applies today.")
+             + _whole(past, "Past law", "Every earlier version, and every repealed act."),
+             cur_pdf=_n(cur["pdf"]), gap4=", ".join(
+                 f"{_name(r['label'])} {_n(r['current']['pdf'])}"
+                 for r in sorted(rs, key=lambda r: -r["current"]["pdf"])[:4]))
+    for k, p in (("cur", cur), ("past", past)):
+        v.update({f"{k}_files": _n(p["files"]), f"{k}_now": sources.share(p["native"], p["files"]).replace(" ", "&nbsp;"),
+                  f"{k}_reach": sources.share(p["native"] + p["located"], p["files"]).replace(" ", "&nbsp;")})
     page = (store.ROOT / "site" / "template.html").read_text()
     for k, x in v.items():
         page = page.replace("{{" + k + "}}", x)

@@ -4,6 +4,7 @@ import re
 import subprocess
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 from swisslaw import convert, fedlex, history, lexfind, net, site, sources, store
@@ -129,6 +130,17 @@ class Dashboard(unittest.TestCase):
         for r in sources.rows():
             self.assertEqual(r["native"] + r["located"] + r["pdf"], r["files"], r["label"])
             self.assertGreaterEqual(min(r["native"], r["located"], r["pdf"]), 0, r["label"])
+            for k in ("files", "native", "located", "pdf"):
+                self.assertEqual(r["current"][k] + r["past"][k], r[k], r["label"])
+
+    def test_current_is_newest_version_of_acts_in_force(self):
+        cat = [{"key": "a", "in_force": "yes"}, {"key": "b", "in_force": "no"}]
+        rows = [{"key": k, "date": d, "lang": la} for k, d, la in
+                (("a", "2000-01-01", "de"), ("a", "2010-01-01", "de"), ("a", "2010-01-01", "fr"),
+                 ("a", "2999-01-01", "de"), ("b", "2005-01-01", "de"))]
+        with mock.patch.object(store, "read_csv", return_value=cat):
+            now = sources.current_ids("cantons/xx", rows)
+        self.assertEqual([id(r) in now for r in rows], [False, True, True, False, False])
 
     def test_percent_never_rounds_up_to_100(self):
         self.assertTrue(sources.pct(99999, 100000, 1).startswith("99.9"))

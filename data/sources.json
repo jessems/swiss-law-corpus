@@ -1,6 +1,6 @@
 {
  "surveyed": "2026-12-28",
- "note": "Where native (structured) text exists. Kept by hand: `files` is how many files now held as PDF the source could replace. File totals and what is already native are computed from data/versions/.",
+ "note": "Where native (structured) text exists. Kept by hand: how many files now held as PDF the source could replace, for law in force (`current`) and for past law (`past`); `how` is exact, projected or upper. File totals and what is already native are computed from data/versions/.",
  "sources": [
   {
    "id": "fedlex-xml",
@@ -28,7 +28,7 @@
    "url": "https://www.gesetzessammlung.sg.ch",
    "scope": "AG AI AR BL BS FR GL LU NW OW SG SH SO TG UR VS ZG",
    "format": "XHTML",
-   "period": "current, many past",
+   "period": "most law in force, many past",
    "status": "located",
    "note": "64 of 64 past versions listed as structured came back complete (16 cantons tested)."
   },
@@ -126,206 +126,367 @@
  "located": {
   "fedlex": {
    "source": "fedlex-word",
-   "files": 5777,
-   "exact": true,
-   "basis": "Counted: versions held as PDF for which Fedlex also lists a DOC or DOCX file."
+   "basis": "Every act in force is already XML. Word files: counted, past versions held as PDF for which Fedlex also lists a DOC or DOCX file.",
+   "current": {
+    "files": 0,
+    "how": "exact"
+   },
+   "past": {
+    "files": 5777,
+    "how": "exact"
+   }
   },
   "cantons/fr": {
    "source": "lexwork",
-   "files": 2880,
-   "exact": false,
-   "basis": "Projected from 341 of 1,631 acts read on the portal.",
-   "url": "https://bdlf.fr.ch"
+   "basis": "In force: projected from a random sample, 36 of 45 acts structured. Past: projected from 1,214 past versions listed on the portal.",
+   "url": "https://bdlf.fr.ch",
+   "current": {
+    "files": 1301,
+    "how": "projected"
+   },
+   "past": {
+    "files": 2750,
+    "how": "projected"
+   }
   },
   "cantons/vs": {
    "source": "lexwork",
-   "files": 2513,
-   "exact": false,
-   "basis": "Projected from 80 of 945 acts read on the portal.",
-   "url": "https://lex.vs.ch"
+   "basis": "In force: projected from a random sample, 45 of 45 acts structured. Past: projected from 190 past versions listed on the portal.",
+   "url": "https://lex.vs.ch",
+   "current": {
+    "files": 1386,
+    "how": "projected"
+   },
+   "past": {
+    "files": 1695,
+    "how": "projected"
+   }
   },
   "cantons/sg": {
    "source": "lexwork",
-   "files": 3230,
-   "exact": false,
-   "basis": "Projected from 349 of 1,414 acts read on the portal.",
-   "url": "https://www.gesetzessammlung.sg.ch"
+   "basis": "In force: projected from a random sample, 45 of 45 acts structured. Past: projected from 496 past versions listed on the portal.",
+   "url": "https://www.gesetzessammlung.sg.ch",
+   "current": {
+    "files": 731,
+    "how": "projected"
+   },
+   "past": {
+    "files": 2648,
+    "how": "projected"
+   }
   },
   "cantons/ag": {
    "source": "lexwork",
-   "files": 3066,
-   "exact": false,
-   "basis": "Projected from 300 of 983 acts read on the portal.",
-   "url": "https://gesetzessammlungen.ag.ch"
+   "basis": "In force: projected from a random sample, 39 of 45 acts structured. Past: projected from 850 past versions listed on the portal.",
+   "url": "https://gesetzessammlungen.ag.ch",
+   "current": {
+    "files": 401,
+    "how": "projected"
+   },
+   "past": {
+    "files": 2634,
+    "how": "projected"
+   }
   },
   "cantons/lu": {
    "source": "lexwork",
-   "files": 1497,
-   "exact": false,
-   "basis": "Projected from 184 of 1,059 acts read on the portal.",
-   "url": "https://srl.lu.ch"
+   "basis": "In force: projected from a random sample, 39 of 45 acts structured. Past: projected from 537 past versions listed on the portal.",
+   "url": "https://srl.lu.ch",
+   "current": {
+    "files": 546,
+    "how": "projected"
+   },
+   "past": {
+    "files": 1624,
+    "how": "projected"
+   }
   },
   "cantons/bs": {
    "source": "lexwork",
-   "files": 1828,
-   "exact": false,
-   "basis": "Projected from 359 of 1,529 acts read on the portal.",
-   "url": "https://www.gesetzessammlung.bs.ch"
+   "basis": "In force: projected from a random sample, 45 of 45 acts structured. Past: projected from 616 past versions listed on the portal.",
+   "url": "https://www.gesetzessammlung.bs.ch",
+   "current": {
+    "files": 1067,
+    "how": "projected"
+   },
+   "past": {
+    "files": 2215,
+    "how": "projected"
+   }
   },
   "cantons/bl": {
    "source": "lexwork",
-   "files": 3583,
-   "exact": false,
-   "basis": "Projected from 128 of 1,178 acts read on the portal.",
-   "url": "https://bl.clex.ch"
+   "basis": "In force: projected from a random sample, 41 of 41 acts structured. Past: projected from 255 past versions listed on the portal.",
+   "url": "https://bl.clex.ch",
+   "current": {
+    "files": 861,
+    "how": "projected"
+   },
+   "past": {
+    "files": 2722,
+    "how": "projected"
+   }
   },
   "cantons/zg": {
    "source": "lexwork",
-   "files": 2544,
-   "exact": false,
-   "basis": "Projected from 144 of 924 acts read on the portal.",
-   "url": "https://bgs.zg.ch"
+   "basis": "In force: projected from a random sample, 41 of 45 acts structured. Past: projected from 292 past versions listed on the portal.",
+   "url": "https://bgs.zg.ch",
+   "current": {
+    "files": 629,
+    "how": "projected"
+   },
+   "past": {
+    "files": 1873,
+    "how": "projected"
+   }
   },
   "cantons/tg": {
    "source": "lexwork",
-   "files": 1515,
-   "exact": false,
-   "basis": "Projected from 63 of 625 acts read on the portal.",
-   "url": "https://www.rechtsbuch.tg.ch"
+   "basis": "In force: projected from a random sample, 45 of 45 acts structured. Past: projected from 135 past versions listed on the portal.",
+   "url": "https://www.rechtsbuch.tg.ch",
+   "current": {
+    "files": 462,
+    "how": "projected"
+   },
+   "past": {
+    "files": 1191,
+    "how": "projected"
+   }
   },
   "cantons/so": {
    "source": "lexwork",
-   "files": 470,
-   "exact": false,
-   "basis": "Projected from 952 of 1,202 acts read on the portal.",
-   "url": "https://bgs.so.ch"
+   "basis": "In force: projected from a random sample, 31 of 45 acts structured. Past: projected from 1,464 past versions listed on the portal.",
+   "url": "https://bgs.so.ch",
+   "current": {
+    "files": 372,
+    "how": "projected"
+   },
+   "past": {
+    "files": 722,
+    "how": "projected"
+   }
   },
   "cantons/gl": {
    "source": "lexwork",
-   "files": 1918,
-   "exact": false,
-   "basis": "Projected from 156 of 779 acts read on the portal. Old versions not tested yet.",
-   "url": "https://gesetze.gl.ch"
+   "basis": "In force: projected from a random sample, 45 of 45 acts structured. Past: projected from 277 past versions listed on the portal.",
+   "url": "https://gesetze.gl.ch",
+   "current": {
+    "files": 489,
+    "how": "projected"
+   },
+   "past": {
+    "files": 1474,
+    "how": "projected"
+   }
   },
   "cantons/ar": {
    "source": "lexwork",
-   "files": 1059,
-   "exact": false,
-   "basis": "Projected from 94 of 459 acts read on the portal.",
-   "url": "https://ar.clex.ch"
+   "basis": "In force: projected from a random sample, 35 of 45 acts structured. Past: projected from 204 past versions listed on the portal.",
+   "url": "https://ar.clex.ch",
+   "current": {
+    "files": 258,
+    "how": "projected"
+   },
+   "past": {
+    "files": 874,
+    "how": "projected"
+   }
   },
   "cantons/ur": {
    "source": "lexwork",
-   "files": 553,
-   "exact": false,
-   "basis": "Projected from 379 of 493 acts read on the portal.",
-   "url": "https://rechtsbuch.ur.ch"
+   "basis": "In force: counted, 379 of 379 read on the portal and structured. Past: projected from 406 past versions listed on the portal.",
+   "url": "https://rechtsbuch.ur.ch",
+   "current": {
+    "files": 379,
+    "how": "exact"
+   },
+   "past": {
+    "files": 69,
+    "how": "projected"
+   }
   },
   "cantons/ow": {
    "source": "lexwork",
-   "files": 2177,
-   "exact": false,
-   "basis": "Projected from 478 of 900 acts read on the portal.",
-   "url": "https://gdb.ow.ch"
+   "basis": "In force: 395 of 518 read and structured; most of the rest are PDF only. Past: projected from 659 past versions listed on the portal.",
+   "url": "https://gdb.ow.ch",
+   "current": {
+    "files": 395,
+    "how": "projected"
+   },
+   "past": {
+    "files": 1605,
+    "how": "projected"
+   }
   },
   "cantons/nw": {
    "source": "lexwork",
-   "files": 1440,
-   "exact": false,
-   "basis": "Projected from 435 of 815 acts read on the portal.",
-   "url": "https://gesetze.nw.ch"
+   "basis": "In force: counted, 399 of 401 read on the portal and structured. Past: projected from 807 past versions listed on the portal.",
+   "url": "https://gesetze.nw.ch",
+   "current": {
+    "files": 399,
+    "how": "exact"
+   },
+   "past": {
+    "files": 927,
+    "how": "projected"
+   }
   },
   "cantons/sh": {
    "source": "lexwork",
-   "files": 910,
-   "exact": false,
-   "basis": "Projected from 436 of 634 acts read on the portal.",
-   "url": "https://rechtsbuch.sh.ch"
+   "basis": "In force: counted, 432 of 432 read on the portal and structured. Past: projected from 573 past versions listed on the portal.",
+   "url": "https://rechtsbuch.sh.ch",
+   "current": {
+    "files": 432,
+    "how": "exact"
+   },
+   "past": {
+    "files": 326,
+    "how": "projected"
+   }
   },
   "cantons/ai": {
    "source": "lexwork",
-   "files": 799,
-   "exact": false,
-   "basis": "Projected from 487 of 568 acts read on the portal.",
-   "url": "https://ai.clex.ch"
+   "basis": "In force: counted, 414 of 421 read on the portal and structured. Past: projected from 1,357 past versions listed on the portal.",
+   "url": "https://ai.clex.ch",
+   "current": {
+    "files": 414,
+    "how": "exact"
+   },
+   "past": {
+    "files": 342,
+    "how": "projected"
+   }
   },
   "cantons/vd": {
    "source": "vd",
-   "files": 3431,
-   "exact": false,
-   "upper": true,
-   "basis": "Upper bound: the portal lists past versions as HTML; one was opened and is fully structured."
+   "basis": "In force: counted, 890 of 904. Past: upper bound; the portal lists past versions as HTML, one was opened and is fully structured.",
+   "current": {
+    "files": 890,
+    "how": "exact"
+   },
+   "past": {
+    "files": 2527,
+    "how": "upper"
+   }
   },
   "cantons/ge": {
    "source": "ge",
-   "files": 860,
-   "exact": false,
-   "basis": "Acts in force: only current versions are known to be published as HTML."
+   "basis": "In force: counted, 831 of 860 read as HTML. Past: no native versions found.",
+   "current": {
+    "files": 831,
+    "how": "exact"
+   },
+   "past": {
+    "files": 0,
+    "how": "exact"
+   }
   },
   "cantons/ne": {
    "source": "ne",
-   "files": 823,
-   "exact": false,
-   "basis": "Acts in force: only current versions are known to be published as HTML."
+   "basis": "In force: counted, 823 of 823 read as HTML. Past: no native versions found.",
+   "current": {
+    "files": 823,
+    "how": "exact"
+   },
+   "past": {
+    "files": 0,
+    "how": "exact"
+   }
   },
   "cantons/ti": {
    "source": "ti",
-   "files": 623,
-   "exact": false,
-   "basis": "Acts in force: only current versions are known to be published as HTML."
+   "basis": "In force: counted, 623 of 623 read as HTML. Past: no native versions found.",
+   "current": {
+    "files": 623,
+    "how": "exact"
+   },
+   "past": {
+    "files": 0,
+    "how": "exact"
+   }
   },
   "cantons/zh": {
    "source": "odat",
-   "files": 1086,
-   "exact": false,
-   "basis": "Versions matched by act and date; up to 4,316 may match by issue number. No text retrieved yet."
+   "basis": "In force: 931 of 945 acts have a current text listed. Past: versions matched by act and date; more may match by issue number. No text retrieved yet.",
+   "current": {
+    "files": 931,
+    "how": "exact"
+   },
+   "past": {
+    "files": 767,
+    "how": "projected"
+   }
   },
   "cantons/be": {
    "source": "",
-   "files": 0,
-   "exact": true,
    "basis": "Runs LexWork, but the portal is not reachable from our server.",
    "portal": {
     "name": "LexWork portal",
     "url": "https://www.belex.sites.be.ch",
     "format": "XHTML",
     "status": "not reachable"
+   },
+   "current": {
+    "files": 0,
+    "how": "exact"
+   },
+   "past": {
+    "files": 0,
+    "how": "exact"
    }
   },
   "cantons/gr": {
    "source": "",
-   "files": 0,
-   "exact": true,
    "basis": "Runs LexWork, but the portal is not reachable from our server.",
    "portal": {
     "name": "LexWork portal",
     "url": "https://www.gr-lex.gr.ch",
     "format": "XHTML",
     "status": "not reachable"
+   },
+   "current": {
+    "files": 0,
+    "how": "exact"
+   },
+   "past": {
+    "files": 0,
+    "how": "exact"
    }
   },
   "cantons/ju": {
    "source": "",
-   "files": 0,
-   "exact": true,
    "basis": "No native source found.",
    "portal": {
     "name": "No native source",
     "url": "",
     "format": "",
     "status": "none found"
+   },
+   "current": {
+    "files": 0,
+    "how": "exact"
+   },
+   "past": {
+    "files": 0,
+    "how": "exact"
    }
   },
   "cantons/sz": {
    "source": "",
-   "files": 0,
-   "exact": true,
    "basis": "The canton's site asks crawlers to stay away.",
    "portal": {
     "name": "Cantonal website",
     "url": "",
     "format": "not checked",
     "status": "off limits"
+   },
+   "current": {
+    "files": 0,
+    "how": "exact"
+   },
+   "past": {
+    "files": 0,
+    "how": "exact"
    }
   }
  }
