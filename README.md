@@ -9,7 +9,7 @@ each commit is one version of one act, dated to the day that version took effect
 * **Cantonal:** every act of the 26 cantons indexed by [LexFind](https://www.lexfind.ch), in force or
   repealed, in every version LexFind holds, in each language the canton publishes.
 
-Coverage per source, updated by every sync: [COVERAGE.md](COVERAGE.md). First download: paused, see [BACKFILL.md](BACKFILL.md).
+Coverage per source, updated by every sync: [COVERAGE.md](COVERAGE.md).
 
 ## Two branches
 

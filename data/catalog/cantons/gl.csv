@@ -1,0 +1,780 @@
+key,number,title,in_force,repealed,languages,path
+gl/32261,I C/21/3,Beschluss betreffend die An- und Abmeldepflicht in den Gemeinden,no,2007-01-01,de,cantons/gl/I_C_21_3/lexfind-32261
+gl/32265,II C/1/2,Beschluss über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder,no,2009-07-01,de,cantons/gl/II_C_1_2/lexfind-32265
+gl/32266,II C/1/3,Beschluss über die Besoldungen und Entschädigungen für die Mitglieder des Regierungsrates,no,2008-01-01,de,cantons/gl/II_C_1_3/lexfind-32266
+gl/32268,III B/3/1,Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht --> III B/7/1,no,,de,cantons/gl/III_B_3_1/lexfind-32268
+gl/32274,III F/7,Tarif für die Entschädigung des öffentlichen Verteidigers,no,2007-01-01,de,cantons/gl/III_F_7/lexfind-32274
+gl/32275,IV B/1/4,Beschluss über den Beginn der Schulpflicht und des Schuljahres,no,,de,cantons/gl/IV_B_1_4/lexfind-32275
+gl/32276,IV B/1/4,Verordnung über Beiträge an Schulhausbauten,no,,de,cantons/gl/IV_B_1_4/lexfind-32276
+gl/32277,IV B/1/7,Reglement über die Berechnung des beitragsberechtigten Schuldefizites sowie die Zusicherung und Auszahlung von Ausgleichsbeiträgen,no,2011-08-01,de,cantons/gl/IV_B_1_7/lexfind-32277
+gl/32278,IV B/31/2,Verordnung über das Absenzenwesen,no,2011-07-31,de,cantons/gl/IV_B_31_2/lexfind-32278
+gl/32280,VI A/1/2/1,Beschluss über den Ausgleich der unterschiedlichen Vermögensverhältnisse bei den sich zusammenschliessenden Gemeinden,no,2011-01-01,de,cantons/gl/VI_A_1_2_1/lexfind-32280
+gl/32282,VI D/2,Gegenrechtsvereinbarung zwischen den Kantonen Glarus und St. Gallen über die Steuerbefreiung juristischer Personen mit öffentlichen oder ausschliesslich gemeinnützigen Zwecken,no,,de,cantons/gl/VI_D_2/lexfind-32282
+gl/32283,VI E/22/7,Vollziehungsgesetz zum eidgenössischen Tierschutzgesetz --> IV G/3/2,no,,de,cantons/gl/VI_E_22_7/lexfind-32283
+gl/32284,VI E/31/3,Fischereivorschriften,no,,de,cantons/gl/VI_E_31_3/lexfind-32284
+gl/32288,VIII A/51/3,Vollziehungsverordnung zur Verordnung des Bundesrates über den Handel mit Wein,no,2008-07-01,de,cantons/gl/VIII_A_51_3/lexfind-32288
+gl/32289,VIII B/21/5,Weisungen für die Sanierung von Hofdüngeranlagen,no,2006-05-07,de,cantons/gl/VIII_B_21_5/lexfind-32289
+gl/32290,VIII B/22/4/2,Zweckverbandsvertrag für den Abwasserverband Mühlehorn-Obstalden-Murg-Filzbach,no,2006-05-07,de,cantons/gl/VIII_B_22_4_2/lexfind-32290
+gl/32291,VIII E/21/4,Beschluss betreffend die Einführung der Amtsvormundschaft,no,,de,cantons/gl/VIII_E_21_4/lexfind-32291
+gl/32292,IX B/25/2,Beschluss über Hausierpatente,no,2014-01-01,de,cantons/gl/IX_B_25_2/lexfind-32292
+gl/32293,VIII A/322/1,Verordnung über das Hebammenwesen,no,2010-01-01,de,cantons/gl/VIII_A_322_1/lexfind-32293
+gl/32296,III F/1/2,Verordnung zur Ordnungsbussengesetzgebung des Bundes,yes,,de,cantons/gl/III_F_1_2
+gl/32379,VIII A/61/3,Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus,no,2021-01-01,de,cantons/gl/VIII_A_61_3
+gl/32612,IV B/4/1,Reglement über die Organisation der Kantonsschule,yes,,de,cantons/gl/IV_B_4_1
+gl/32694,VIII B/4/2,Interkantonale Vereinbarung über den Vollzug der Privaten Kontrolle im Bereich Schalldämmung von Gebäuden,yes,,de,cantons/gl/VIII_B_4_2
+gl/32768,IV B/4/6,Reglement über den Bildungsgang Sportschule der Kantonsschule Glarus,yes,,de,cantons/gl/IV_B_4_6
+gl/32776,IV B/4/2,Reglement über den Bildungsgang Gymnasium der Kantonsschule Glarus,yes,,de,cantons/gl/IV_B_4_2/lexfind-32776
+gl/32777,IV B/4/3,Reglement über den Bildungsgang Fachmittelschule der Kantonsschule Glarus,yes,,de,cantons/gl/IV_B_4_3/lexfind-32777
+gl/32943,IV B/71/2,Interkantonale Fachhochschulvereinbarung (FHV) für die Jahre 1999 –2005,no,,de,cantons/gl/IV_B_71_2/lexfind-32943
+gl/32944,III F/2,Verordnung über die Schutzaufsicht,no,,de,cantons/gl/III_F_2/lexfind-32944
+gl/33055,VIII B/21/5/1,Verordnung über die Beiträge aus dem Gewässerrenaturierungsfonds,yes,,de,cantons/gl/VIII_B_21_5_1
+gl/33133,IX D/621/2,Verordnung über die kontrollierten Ursprungsbezeichnungen für Weine,yes,,de,cantons/gl/IX_D_621_2
+gl/33134,VIII A/61/4,Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie,no,2022-02-22,de,cantons/gl/VIII_A_61_4
+gl/33135,VIII A/61/5,Verordnung zum Spezialfonds Härtefallunterstützungen für Unternehmen im Zusammenhang mit der Covid-19-Pandemie,yes,,de,cantons/gl/VIII_A_61_5
+gl/33293,VII B/532/28,Konzession für die Ausnützung der Wasserkraft des Brummbachs zwischen der Höhe 1268 Meter über Meer und der Höhe 1076 Meter über Meer,yes,,de,cantons/gl/VII_B_532_28
+gl/33454,I D/22/4,Verordnung über ausserordentliche Urnenabstimmungen,no,2022-07-01,de,cantons/gl/I_D_22_4
+gl/33479,VIII A/61/6,Kantonale Verordnung über Massnahmen für Publikumsanlässe von überkantonaler Bedeutung im Zusammenhang mit der Covid-19-Epidemie,yes,,de,cantons/gl/VIII_A_61_6
+gl/33556,IV B/31/3,"Verordnung über die Beurteilung, die Promotion und den Übertritt der Lernenden an der Volksschule",yes,,de,cantons/gl/IV_B_31_3
+gl/33785,VI C/1/8,Verordnung über die elektronische Einreichung der Steuererklärung,yes,,de,cantons/gl/VI_C_1_8/lexfind-33785
+gl/33821,III B/1/8,Verordnung über die elektronische Überwachung zum Schutz gewaltbetroffener Personen,yes,,de,cantons/gl/III_B_1_8
+gl/33873,VIII A/3/3,Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen,yes,,de,cantons/gl/VIII_A_3_3
+gl/33931,VIII E/21/5,Verordnung über die Bemessung der wirtschaftlichen Sozialhilfe und der Hilfe in Notlagen in Ausnahme der Richtlinien der Schweizerischen Konferenz für Sozialhilfe,yes,,de,cantons/gl/VIII_E_21_5/lexfind-33931
+gl/33957,III A/3/3,Reglement über die Organisation des Verwaltungsgerichts des Kantons Glarus,yes,,de,cantons/gl/III_A_3_3
+gl/33958,VIII B/1/4/2,Verordnung über die Meldung und Bekämpfung invasiver gebietsfremder Organismen,yes,,de,cantons/gl/VIII_B_1_4_2
+gl/33998,IV B/51/9,Schulordnung Bildungszentrum Gesundheit und Soziales,yes,,de,cantons/gl/IV_B_51_9
+gl/34009,IV B/6/2,Verordnung zum Gesetz über die musikalische Bildung,yes,,de,cantons/gl/IV_B_6_2/lexfind-34009
+gl/34016,III A/3/4,Reglement über die Organisation des Kantonsgerichts des Kantons Glarus,yes,,de,cantons/gl/III_A_3_4
+gl/34082,III A/3/2,Reglement über die Organisation des Obergerichts des Kantons Glarus,yes,,de,cantons/gl/III_A_3_2
+gl/34102,IV B/1/6,Verordnung über den privaten Einzelunterricht und die Privatschulen,yes,,de,cantons/gl/IV_B_1_6
+gl/34103,VIII A/1/5,Pflege- und Betreuungsgesetz,yes,,de,cantons/gl/VIII_A_1_5
+gl/34104,VIII A/1/6,Pflege- und Betreuungsverordnung,yes,,de,cantons/gl/VIII_A_1_6
+gl/34105,IV B/1/13,Kinderbetreuungsgesetz,yes,,de,cantons/gl/IV_B_1_13
+gl/34106,IV B/1/14,Verordnung über die Festsetzung der Pauschalbeiträge für die Kinderbetreuung,yes,,de,cantons/gl/IV_B_1_14
+gl/34107,IV B/1/15,Verordnung über den Vollzug des Kinderbetreuungsgesetzes,yes,,de,cantons/gl/IV_B_1_15
+gl/34108,II H/1,Gesetz über die digitale Verwaltung,yes,,de,cantons/gl/II_H_1
+gl/34109,II H/2,Verordnung über die Informatik,yes,,de,cantons/gl/II_H_2
+gl/34110,IV G/5/9,Beschluss über den Schutz der Landig am Linthkanal,yes,,de,cantons/gl/IV_G_5_9
+gl/34179,IX B/22/2,Verordnung über das Gastgewerbe und den Handel mit alkoholischen Getränken,yes,,de,cantons/gl/IX_B_22_2
+gl/34303,VIII D/21/9,Kantonale Verordnung über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte,yes,,de,cantons/gl/VIII_D_21_9
+gl/34416,VII B/532/29,Konzession für die Ausnützung der Wasserkraft des Luchsingerbaches vom Mittelstafel der Bächialp bis zum Brunnenberg,yes,,de,cantons/gl/VII_B_532_29
+gl/34441,V C/1/8,Gebührenreglement über den Brandschutz und das Kaminfegerwesen,yes,,de,cantons/gl/V_C_1_8
+gl/34468,VI C/1/1/1,Verordnung über den Ausgleich der Folgen der kalten Progression für die natürlichen Personen bei den Kantons- und Gemeindesteuern,yes,,de,cantons/gl/VI_C_1_1_1
+gl/34469,VIII B/3/5,Verordnung über die Abgaben für die Nachsorge von Deponien,yes,,de,cantons/gl/VIII_B_3_5
+gl/34553,II G/1/1/1,Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019,yes,,de,cantons/gl/II_G_1_1_1
+gl/34610,II G/1/2/1,Interkantonale Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019,yes,,de,cantons/gl/II_G_1_2_1
+gl/34611,II G/2/3,Verordnung zum Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen,yes,,de,cantons/gl/II_G_2_3
+gl/34662,VI E/211/8,Reglement für die kantonalen Jagd- und Fischereiaufsichtsorgane,yes,,de,cantons/gl/VI_E_211_8
+gl/34692,VIII A/1/7,Verordnung über die Ausbildungspflicht im Bereich der Pflege,yes,,de,cantons/gl/VIII_A_1_7
+gl/34693,VIII A/1/8,Kantonale Verordnung für die Förderung der Ausbildung im Bereich der Pflege,yes,,de,cantons/gl/VIII_A_1_8
+gl/34758,II H/3,Verordnung zur Förderung der digitalen Transformation,yes,,de,cantons/gl/II_H_3
+gl/34759,II H/4,Verordnung über das Behördenportal,yes,,de,cantons/gl/II_H_4
+gl/34760,II H/5,Verordnung über das elektronische Verwaltungsverfahren,yes,,de,cantons/gl/II_H_5
+gl/34858,VII C/11/8/1,Verordnung über den Vollzug des kantonalen Veloweggesetzes,yes,,de,cantons/gl/VII_C_11_8_1
+gl/34859,VI F/2,Public Corporate Governance-Richtlinie,yes,,de,cantons/gl/VI_F_2
+gl/35037,VII D/4/3,"Verordnung über die Melde-, Einwasserungsbewilligungs- und Reinigungspflicht für Schiffe",yes,,de,cantons/gl/VII_D_4_3
+gl/35059,IV G/5/10,Beschluss über den Schutz des Chli Gäsitschachens,yes,,de,cantons/gl/IV_G_5_10
+gl/35096,VII C/11/6,Verordnung über den Lawinendienst für die Kantonsstrassen,yes,,de,cantons/gl/VII_C_11_6
+gl/35114,VI E/211/9,Verordnung über den Einbezug von Jagdberechtigten im Umgang mit Wölfen,yes,,de,cantons/gl/VI_E_211_9
+gl/35130,IV A/22/1,"Vereinbarung zwischen der Diözese Chur und den staatskirchenrechtlichen Organisationen der Bistumskantone Uri, Schwyz, Ob- und Nidwalden, Glarus und Graubünden über die Berufseinführung im Bistum Chur",yes,,de,cantons/gl/IV_A_22_1
+gl/35262,VII D/6/1/1,Verordnung über den Vollzug des Gesetzes über den öffentlichen Verkehr,yes,,de,cantons/gl/VII_D_6_1_1
+gl/35263,VII D/11/7,Verordnung über den Vollzug zum Fahrverbot im Klöntal,yes,,de,cantons/gl/VII_D_11_7
+gl/35264,VIII E/21/4/1,Verordnung über die reduzierte Sozialhilfe im Asyl- und Flüchtlingsbereich,yes,,de,cantons/gl/VIII_E_21_4_1
+gl/35434,IX A/4/1,Verordnung zu den Kriterien für die Entwicklung von Flächen und Immobilien,yes,,de,cantons/gl/IX_A_4_1
+gl/35435,VII A/1/6,Fortschreibung Richtplan S3.01 «700 ha Umfang Siedlungsgebiet»,yes,,de,cantons/gl/VII_A_1_6
+gl/35436,VII A/1/7,"Fortschreibung Richtplan E5.01 «Haltengut, Mollis»",yes,,de,cantons/gl/VII_A_1_7
+gl/35562,VI A/1/2/2,Richtlinie über die Beschaffung der Liquidität und die Anlage des Finanzvermögens,yes,,de,cantons/gl/VI_A_1_2_2
+gl/35563,IV C/2/6,Verordnung über die Intensivweiterbildung der Lehrpersonen kantonaler Schulen,yes,,de,cantons/gl/IV_C_2_6
+gl/35600,II A/8/1,Reglement über die Nutzung des Rathausplatzes,yes,,de,cantons/gl/II_A_8_1
+gl/6707,VII B/532/10,Konzession an die Gemeinde Oberurnen für die Ausnützung der Wasserkraft des Lochbaches,yes,,de,cantons/gl/VII_B_532_10
+gl/6708,VI E/331/4,Ausführungsbestimmungen über die Fischerei im Walensee,yes,,de,cantons/gl/VI_E_331_4
+gl/6710,I C/23/2,Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz,yes,,de,cantons/gl/I_C_23_2
+gl/6712,IV E/1,Beschluss betreffend die Gründung eines kantonalen Stipendienfonds,no,2014-09-01,de,cantons/gl/IV_E_1
+gl/6713,III D/1,Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs,yes,,de,cantons/gl/III_D_1
+gl/6716,IX D/7/1,Normalarbeitsvertrag Landwirtschaft,yes,,de,cantons/gl/IX_D_7_1
+gl/6718,VIII B/21/6,Verordnung über die zulässige Düngerbelastung in der Landwirtschaft,yes,,de,cantons/gl/VIII_B_21_6
+gl/6719,VII D/41/2,Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung über die Schifffahrt auf dem Zürichsee und dem Walensee,yes,,de,cantons/gl/VII_D_41_2
+gl/6720,IV A/1/6,Verfassung des Verbandes der römisch-katholischen Kirchgemeinden des Kantons Glarus (römisch-katholische Landeskirche),yes,,de,cantons/gl/IV_A_1_6
+gl/6721,IV B/51/5,Schulordnung der Kaufmännischen Berufsfachschule Glarus,yes,,de,cantons/gl/IV_B_51_5
+gl/6723,III F/2,Verordnung über die Geschäftsführung und Organisation der Staats- und Jugendanwaltschaft,yes,,de,cantons/gl/III_F_2/lexfind-6723
+gl/6724,VII B/532/6,Konzession zur Ausnützung der Wasserkraft des Fätschbaches von der Kantonsgrenze (Uri) bis zur Wasserrückgabe in die Linth,yes,,de,cantons/gl/VII_B_532_6
+gl/6725,II C/5/3,"Verordnung über die Entschädigung des Kantonsarztes, des Kantonsapothekers, des Dienstchefs des Koordinierten Sanitätsdienstes und der Bezirksärzte",no,2019-04-01,de,cantons/gl/II_C_5_3
+gl/6726,VI E/22/7,Verordnung über die Wildruhezonen,yes,,de,cantons/gl/VI_E_22_7/lexfind-6726
+gl/6727,VIII B/3/2,Statuten des Zweckverbandes für die Kehrichtverwertung im Linthgebiet,yes,,de,cantons/gl/VIII_B_3_2
+gl/6728,VI C/4/2,Kantonaler Gebührentarif zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer,no,2008-07-01,de,cantons/gl/VI_C_4_2
+gl/6729,IV B/11/2,Beschluss über die Entschädigung der Schulärzte,no,2012-08-01,de,cantons/gl/IV_B_11_2
+gl/6730,III H/1,Beschluss betreffend Ausrichtung von Beiträgen an unentgeltliche Rechtsauskunftsstellen,yes,,de,cantons/gl/III_H_1
+gl/6731,VI E/21/7,Reglement über den Jagdlehrgang --> VI E/212/2,no,,de,cantons/gl/VI_E_21_7
+gl/6732,III B/1/4,Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland,yes,,de,cantons/gl/III_B_1_4
+gl/6733,IV A/1/4,Verfassung der Evangelisch-Reformierten Landeskirche des Kantons Glarus,yes,,de,cantons/gl/IV_A_1_4
+gl/6734,I C/21/2,Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister,yes,,de,cantons/gl/I_C_21_2
+gl/6735,VIII D/111/1,Gesetz über die Aufhebung der Staatlichen Alters- und Invalidenversicherung für den Kanton Glarus,no,2014-09-01,de,cantons/gl/VIII_D_111_1
+gl/6736,VI C/2/1,Verordnung zum Bundesgesetz über die direkte Bundessteuer,yes,,de,cantons/gl/VI_C_2_1
+gl/6737,VI C/1/5/2,Quellensteuertarife,yes,,de,cantons/gl/VI_C_1_5_2
+gl/6738,IX B/22/1,Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken,yes,,de,cantons/gl/IX_B_22_1
+gl/6739,VIII B/1/4,Verordnung zum Kantonalen Umweltschutzgesetz,yes,,de,cantons/gl/VIII_B_1_4
+gl/6740,VII B/55/2,"Interkantonale Vereinbarung zwischen den Kantonen Glarus, Schwyz, St. Gallen und Zürich über das Linthwerk",yes,,de,cantons/gl/VII_B_55_2
+gl/6742,IX B/25/2,Verordnung zum Gesetz über die Handels- und Gewerbetätigkeiten,yes,,de,cantons/gl/IX_B_25_2/lexfind-6742
+gl/6743,VIII B/22/4/1,Vereinbarung über den Abwasserverband Mühlehorn-Obstalden-Murg,yes,,de,cantons/gl/VIII_B_22_4_1
+gl/6744,II A/3/2,Gesetz über die Organisation des Regierungsrates und der Verwaltung,yes,,de,cantons/gl/II_A_3_2/lexfind-6744
+gl/6745,II C/6/2,"Beschluss über die Entschädigung der Pikettdienstleistenden der Oel-, Chemie- und Strahlenwehr",no,2013-04-01,de,cantons/gl/II_C_6_2
+gl/6746,VIII D/7/1,Gesetz über Erwerbsersatzleistungen für einkommensschwache Eltern,yes,,de,cantons/gl/VIII_D_7_1
+gl/6747,VII D/3/3,Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte,no,,de,cantons/gl/VII_D_3_3
+gl/6748,IV B/12/3,Verordnung über die Förderangebote für fremdsprachige Lernende,no,2011-08-01,de,cantons/gl/IV_B_12_3
+gl/6749,IV A/21/1,Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus,yes,,de,cantons/gl/IV_A_21_1
+gl/6751,I D/23/1,Gesetz über die Eidesformeln,yes,,de,cantons/gl/I_D_23_1
+gl/6753,IX D/633/1,Beschluss betreffend den Vollzug des Bundesgesetzes vom 1. Juli 1966 über die Bekämpfung von Tierseuchen (Tierseuchengesetz),no,2012-07-01,de,cantons/gl/IX_D_633_1
+gl/6754,VIII D/112/4,"Reglement über die Verwaltungskostenbeiträge der Arbeitgeber, Selbstständigerwerbenden und Nichterwerbstätigen in der AHV",no,2014-09-01,de,cantons/gl/VIII_D_112_4
+gl/6757,II C/2/1,Verordnung über die Besoldungen der Angestellten des Kantons,no,2008-01-01,de,cantons/gl/II_C_2_1
+gl/6758,IV F/2,Verordnung über die Landesbibliothek,yes,,de,cantons/gl/IV_F_2
+gl/6760,IV B/32/2,Vorschriften für den Verkehrsunterricht in der Schule,no,2011-08-01,de,cantons/gl/IV_B_32_2
+gl/6761,VII E/1/1,Energiegesetz,yes,,de,cantons/gl/VII_E_1_1
+gl/6763,IV B/32/4,Genehmigung des neuen Lehrplanes für die Volksschule,no,,de,cantons/gl/IV_B_32_4
+gl/6765,II A/3/2,Verordnung über die Organisation und Geschäftsführung des Regierungsrates und seiner Direktionen,no,2006-05-07,de,cantons/gl/II_A_3_2/lexfind-6765
+gl/6766,VI D/1,"Abkommen über Befreiung von Erbschafts- und Schenkungssteuern bei Vermächtnissen zu öffentlichen, gemeinnützigen, wohltätigen und religiösen Zwecken",no,2018-11-23,de,cantons/gl/VI_D_1
+gl/6768,VII D/3/1,Gesetz über die nicht eidgenössisch konzessionierten Transportanlagen,yes,,de,cantons/gl/VII_D_3_1
+gl/6770,I F/1,"Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen",yes,,de,cantons/gl/I_F_1
+gl/6773,III F/6,Verordnung zum Bundesgesetz über die Hilfe an Opfer,yes,,de,cantons/gl/III_F_6
+gl/6774,III C/5,Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten,no,2011-01-01,de,cantons/gl/III_C_5
+gl/6775,VIII E/21/10,Verordnung über die Alimentenhilfe,yes,,de,cantons/gl/VIII_E_21_10
+gl/6776,IV B/4/5,Reglement für die Maturitätsprüfungen an der Kantonsschule Glarus,no,2020-08-01,de,cantons/gl/IV_B_4_5
+gl/6777,IV G/1,Gesetz über den Natur- und Heimatschutz --> IV G/1/1,no,,de,cantons/gl/IV_G_1
+gl/6778,VII B/1/2,Bauverordnung,yes,,de,cantons/gl/VII_B_1_2
+gl/6779,VIII A/23/2,Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim),no,2020-12-31,de,cantons/gl/VIII_A_23_2
+gl/6780,VI C/1/2,Verordnung zum Steuergesetz,yes,,de,cantons/gl/VI_C_1_2
+gl/6783,II G/1/2,Interkantonale Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994,yes,,de,cantons/gl/II_G_1_2
+gl/6785,IX D/631/5,Gesetz über die Bienenzucht und Bienenhaltung,yes,,de,cantons/gl/IX_D_631_5
+gl/6787,VII B/532/15,Konzession für die Ausnützung der Wasserkraft des Mühlebaches an die Weseta Kraftwerke AG in Engi,yes,,de,cantons/gl/VII_B_532_15
+gl/6788,IV B/1/12/1,Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen,yes,,de,cantons/gl/IV_B_1_12_1
+gl/6790,IV B/7/1,Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Universitätsvereinbarung,no,2022-01-01,de,cantons/gl/IV_B_7_1
+gl/6791,III A/6,Zeugentarif des Kantons Glarus,yes,,de,cantons/gl/III_A_6
+gl/6792,VI C/4/7,Verordnung über die Gebühren der Arbeitsmarktbehörde,yes,,de,cantons/gl/VI_C_4_7
+gl/6793,VII D/5/1,Verordnung über den Vollzug der Luftfahrtgesetzgebung des Bundes,yes,,de,cantons/gl/VII_D_5_1
+gl/6795,III G/2,Verordnung über amtliche Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege,yes,,de,cantons/gl/III_G_2
+gl/6796,IV G/13,Beschluss über den Schutz des Auenobjektes «Hinter Klöntal» --> IV G/5/4,no,,de,cantons/gl/IV_G_13
+gl/6797,VI A/1/3,Gesetz über den Finanzhaushalt der Gemeinden,no,2011-01-01,de,cantons/gl/VI_A_1_3
+gl/6799,IX B/31/3,Beschluss über die Erhöhung des Dotationskapitals der Glarner Kantonalbank,no,,de,cantons/gl/IX_B_31_3
+gl/6800,II A/1/2,Gesetz über die Behörden des Kantons Glarus,no,2006-05-07,de,cantons/gl/II_A_1_2
+gl/6801,IX B/21/1,Gesetz über die öffentlichen Ruhetage,yes,,de,cantons/gl/IX_B_21_1
+gl/6802,VIII D/5/2,Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Familienzulagen,yes,,de,cantons/gl/VIII_D_5_2
+gl/6803,III F/8,Geschäftsreglement für das Verhöramt des Kantons Glarus,no,2011-01-01,de,cantons/gl/III_F_8
+gl/6804,IV C/2/2,Reglement betreffend Beurlaubung von Lehrpersonen,no,2026-08-01,de,cantons/gl/IV_C_2_2
+gl/6805,V C/4/2,Vorschriften für den Kaminfegerdienst,no,2014-01-01,de,cantons/gl/V_C_4_2
+gl/6806,IV B/1/10,"Richtlinien über die Festsetzung von Blockzeiten im Kindergarten, in der Primar- und Hilfsschule",no,2011-08-01,de,cantons/gl/IV_B_1_10
+gl/6807,IX B/24/2,Verordnung zum Kantonalen Geldspielgesetz,yes,,de,cantons/gl/IX_B_24_2
+gl/6808,VII B/532/12,Erteilung einer Nachkonzession an den Tagwen Näfels für die Ausnützung der Wasserkräfte des Brändbaches (Oberseetal) im Elektrizitätswerk Näfels,yes,,de,cantons/gl/VII_B_532_12
+gl/6809,II G/2/1,Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen,yes,,de,cantons/gl/II_G_2_1
+gl/6810,VII D/12/5,Verordnung über die Gebühren für die Bewilligung von Veranstaltungen auf öffentlichen Strassen und von Strassensignalisationen,yes,,de,cantons/gl/VII_D_12_5
+gl/6811,V A/2/1,Instruktion für die Polizeivorsteher,no,2006-05-07,de,cantons/gl/V_A_2_1
+gl/6812,V A/11/2,Polizeiverordnung,yes,,de,cantons/gl/V_A_11_2
+gl/6813,IV E/3,Joh. Rudolf Marty-Stiftung,yes,,de,cantons/gl/IV_E_3
+gl/6814,V C/1/3,Vollzugsverordnung zum Brandschutzgesetz,no,2014-01-01,de,cantons/gl/V_C_1_3
+gl/6815,VI E/21/2,Reglement über die Eignungsprüfung für Jäger --> VI E/212/1,no,,de,cantons/gl/VI_E_21_2
+gl/6816,IV B/31/4,"Verordnung über die Beurteilung, die Promotion und den Übertritt der Lernenden an der Volksschule",no,2021-08-01,de,cantons/gl/IV_B_31_4
+gl/6817,IV B/11/4,Beschluss über den Schulzahnpflegetarif,no,2012-08-01,de,cantons/gl/IV_B_11_4
+gl/6818,VII B/532/1,Erneuerung der Konzession vom 7. März 1928 für die Ausnützung der Wasserkraft des Niederenbaches oberhalb des Alpstegstafels bei Schwanden,yes,,de,cantons/gl/VII_B_532_1
+gl/6819,I D/24/1,Publikationsgesetz,yes,,de,cantons/gl/I_D_24_1
+gl/6820,IX C/1/1,Gesetz zur Entwicklung des Tourismus,yes,,de,cantons/gl/IX_C_1_1
+gl/6821,III B/4/2,"Interkantonale Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin",yes,,de,cantons/gl/III_B_4_2
+gl/6822,IV B/12/1,Verordnung über familienergänzende Betreuungsangebote,no,2011-08-01,de,cantons/gl/IV_B_12_1
+gl/6823,VIII D/6/6,Verordnung über die Hilfeleistung an ausgesteuerte versicherte Arbeitslose,no,2023-07-01,de,cantons/gl/VIII_D_6_6
+gl/6824,VI C/2/3,Verordnung über den Vollzug der Rückerstattung des zusätzlichen Steuerrückbehaltes USA,yes,,de,cantons/gl/VI_C_2_3
+gl/6825,VII C/11/2,Strassenverzeichnis Kantonsstrassen,yes,,de,cantons/gl/VII_C_11_2
+gl/6828,III I/1,Anwaltsgesetz des Kantons Glarus,yes,,de,cantons/gl/III_I_1
+gl/6829,IX D/631/3,Interkantonale Uebereinkunft über den Viehhandel,no,2016-03-01,de,cantons/gl/IX_D_631_3
+gl/6830,VII B/1/4,Verordnung über den Vollzug der Raumentwicklungs- und Baugesetzgebung,yes,,de,cantons/gl/VII_B_1_4
+gl/6833,II A/6/5,Reglement über die Anstellungsbedingungen des Strassenunterhaltspersonals der Baudirektion,no,2013-04-01,de,cantons/gl/II_A_6_5
+gl/6834,IX E/2/3,Dienstinstruktion für die Revierförster,yes,,de,cantons/gl/IX_E_2_3
+gl/6836,VI E/22/3,Bannbezirksgrenzen,yes,,de,cantons/gl/VI_E_22_3
+gl/6837,VI A/1/3/1,Verordnung über den Finanzhaushalt der Gemeinden,no,2011-01-01,de,cantons/gl/VI_A_1_3_1
+gl/6839,IV G/8,Beschluss über den Schutz des Aeschensees in Elm --> IV G/5/6,no,,de,cantons/gl/IV_G_8
+gl/6840,VIII A/22/2,Beschluss über die Gewährung von Beiträgen an die bauliche Sanierung der Höhenklinik Braunwald,yes,,de,cantons/gl/VIII_A_22_2
+gl/6841,VIII A/7/1,Verordnung über das Bestattungswesen,no,2014-07-01,de,cantons/gl/VIII_A_7_1
+gl/6842,IX E/1/1,Einführungsgesetz zum Bundesgesetz über den Wald,yes,,de,cantons/gl/IX_E_1_1
+gl/6845,VIII A/42/1,Vollziehungsgesetz zum Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel,no,2009-05-01,de,cantons/gl/VIII_A_42_1
+gl/6846,II D/1/2,Verordnung über die Alterssicherung der Behördenmitglieder,yes,,de,cantons/gl/II_D_1_2
+gl/6847,I C/12/3,Gebührentarif zum Gesetz über das Kantons- und Gemeindebürgerrecht,no,2018-01-01,de,cantons/gl/I_C_12_3
+gl/6848,I D/21/3,Verordnung über den Stimmberechtigungsausweis für die Landsgemeinde,no,2018-01-01,de,cantons/gl/I_D_21_3
+gl/6849,VIII C/33/1,Gesetz über die Bildung von Arbeitsbeschaffungsreserven der privaten Wirtschaft,no,2006-05-07,de,cantons/gl/VIII_C_33_1
+gl/6850,VIII A/51/1,Verordnung zum Vollzug des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände und des Bundesgesetzes über den Verkehr mit Giften,no,2018-01-01,de,cantons/gl/VIII_A_51_1
+gl/6853,II A/6/7,Verordnung über die Arbeitszeit der Kantonsangestellten,no,2017-08-01,de,cantons/gl/II_A_6_7
+gl/6855,III F/9/1,Beschluss über den Beitritt des Kantons Glarus zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen,no,2011-01-01,de,cantons/gl/III_F_9_1
+gl/6856,VIII E/21/6,Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen und deren Haftung,yes,,de,cantons/gl/VIII_E_21_6
+gl/6857,IV D/1/3,Sportfondsverordnung,yes,,de,cantons/gl/IV_D_1_3
+gl/6859,IV B/50/1,Verordnung über das Freiwillige Schulische Zusatzangebot (Brückenangebot),no,2019-08-01,de,cantons/gl/IV_B_50_1
+gl/6860,VI D/3,Gegenrechtsvereinbarung zwischen den Kantonen Glarus und Wallis über die Befreiung von Erbschafts- und Schenkungssteuern,no,,de,cantons/gl/VI_D_3
+gl/6861,VI E/21/4,Verordnung über die Verhütung und Vergütung von Wildschäden --> VI E/211/3,no,,de,cantons/gl/VI_E_21_4
+gl/6862,VIII E/25/2,Verordnung über den A.-Bremicker-Fonds,yes,,de,cantons/gl/VIII_E_25_2
+gl/6864,VIII B/22/1/2,Statuten Abwasserverband Glarnerland,yes,,de,cantons/gl/VIII_B_22_1_2
+gl/6865,VI C/1/7,Verordnung über den Steuerbezug,yes,,de,cantons/gl/VI_C_1_7
+gl/6867,VII C/13/1,Beschluss betreffend die Alpenpässe,no,2006-05-07,de,cantons/gl/VII_C_13_1
+gl/6868,IX B/24/1,Kantonales Geldspielgesetz,yes,,de,cantons/gl/IX_B_24_1
+gl/6870,IX B/42/2,Beschluss über den Beitritt des Kantons Glarus zum Konkordat betreffend die Schürfung und Ausbeutung von Erdöl,no,2014-08-19,de,cantons/gl/IX_B_42_2
+gl/6872,VIII E/21/8,Interkantonale Vereinbarung für soziale Einrichtungen,yes,,de,cantons/gl/VIII_E_21_8
+gl/6873,VIII B/21/4,Verordnung zum Einführungsgesetz zum Gewässerschutzgesetz,yes,,de,cantons/gl/VIII_B_21_4
+gl/6874,VII B/2/4,"Beschluss über die Gewährung eines Kantonsbeitrages von 13,5 Millionen Franken zur Gesamterneuerung des Sportzentrums Glarner Unterland (SGU)",yes,,de,cantons/gl/VII_B_2_4
+gl/6875,V D/1/2,Vollzugsreglement zum Sachversicherungsgesetz,yes,,de,cantons/gl/V_D_1_2
+gl/6876,III C/8,Beschluss über den Beitritt des Kantons Glarus zum Konkordat über die Vollstreckung von Zivilurteilen,no,2011-01-01,de,cantons/gl/III_C_8
+gl/6877,IV G/3,Bestimmungen über den Arten- und Biotopschutz --> IV G/3/1,no,,de,cantons/gl/IV_G_3
+gl/6878,VIII A/214/2,Personalreglement für die Assistenzärzte am Kantonsspital Glarus,no,2011-06-01,de,cantons/gl/VIII_A_214_2
+gl/6879,III F/7,"Verordnung über den Vollzug in den Bereichen Strafprozess, Straf- und Massnahmenvollzug und Opferhilfe",yes,,de,cantons/gl/III_F_7/lexfind-6879
+gl/6881,V D/1/3,Prämientarif für die Versicherung im Monopol,yes,,de,cantons/gl/V_D_1_3
+gl/6884,VII B/532/3,Uebertragung der Konzession vom 7. März 1928 für die Ausnützung der Wasserkraft des Niederenbaches oberhalb des Alpstegstafels bei Schwanden und der Konzession vom 10. Oktober 1928 für die Ausnützung der Wasserkraft des Sernf von Engi bis Schwanden,no,2011-08-21,de,cantons/gl/VII_B_532_3
+gl/6885,IV F/3,Reglement über die Organisation des Landesarchivs und die Ablieferung von Akten,no,2003-07-01,de,cantons/gl/IV_F_3
+gl/6886,VII D/6/3,Verordnung über das Bewilligungsverfahren nach Verordnung über die Personenbeförderung,yes,,de,cantons/gl/VII_D_6_3
+gl/6887,V A/11/5,Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit --> V A/12/1 / V A/12/1/2,no,,de,cantons/gl/V_A_11_5
+gl/6888,IV B/51/8,Reglement über die Berufsmaturität,yes,,de,cantons/gl/IV_B_51_8
+gl/6890,VIII D/13/1,"Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",yes,,de,cantons/gl/VIII_D_13_1
+gl/6892,VIII D/22/1,Einführungsgesetz zum Bundesgesetz über die Unfallversicherung,yes,,de,cantons/gl/VIII_D_22_1
+gl/6893,VIII D/112/1,Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung,yes,,de,cantons/gl/VIII_D_112_1
+gl/6895,IV D/1/1,Gesetz über die Förderung von Turnen und Sport,yes,,de,cantons/gl/IV_D_1_1
+gl/6897,VII B/2/3,Beschluss über die Gewährung eines Kredites von 92 Mio. Franken für die Gesamtsanierung des Kantonsspitals,yes,,de,cantons/gl/VII_B_2_3
+gl/6899,IV B/4/5/1,Reglement der EDK über die Anerkennung von gymnasialen Maturitätszeugnissen,yes,,de,cantons/gl/IV_B_4_5_1
+gl/6900,V C/4/1,Kaminfegertarif,no,2014-01-01,de,cantons/gl/V_C_4_1
+gl/6901,VI E/22/4,Beschluss über die Schaffung von Schongebieten für Feldhasen,yes,,de,cantons/gl/VI_E_22_4
+gl/6902,IV G/4,Beschluss über den Schutz der Torfstichseen und ihrer Umgebung --> IV G/5/1,no,,de,cantons/gl/IV_G_4
+gl/6903,VII D/41/1,Interkantonale Vereinbarung über die Schifffahrt auf dem Zürichsee und dem Walensee,yes,,de,cantons/gl/VII_D_41_1
+gl/6905,VI C/1/6,Verordnung über den Abzug der Kosten von Liegenschaften des Privatvermögens,yes,,de,cantons/gl/VI_C_1_6
+gl/6906,II C/4/2,Beschluss über die Festsetzung der Ueberstundenentschädigungen an Volksschulen,no,2006-05-07,de,cantons/gl/II_C_4_2
+gl/6908,II G/2/2,Submissionsverordnung (nicht mehr anwendbar),no,2024-04-24,de,cantons/gl/II_G_2_2
+gl/6910,I C/23/1,Verordnung über die Fremdenpolizei,no,2006-05-07,de,cantons/gl/I_C_23_1
+gl/6911,V E/3,Verordnung über den Militärunterstützungsfonds,yes,,de,cantons/gl/V_E_3
+gl/6912,I D/24/3,Verordnung über die amtlichen Bekanntmachungen und den Inhalt der Gesetzessammlung,no,2014-08-15,de,cantons/gl/I_D_24_3
+gl/6913,VII C/11/9,Verordnung über die Fuss- und Wanderwege,yes,,de,cantons/gl/VII_C_11_9
+gl/6915,VIII E/21/4,Verordnung über die wirtschaftliche Hilfe und den Zugang zum Arbeitsmarkt im Asyl- und Flüchtlingsbereich,yes,,de,cantons/gl/VIII_E_21_4/lexfind-6915
+gl/6916,IX B/31/4,Reglement betreffend Entschädigung der Mitglieder des Bankrates der Glarner Kantonalbank,no,2013-04-23,de,cantons/gl/IX_B_31_4
+gl/6917,IV E/6,Verordnung über den Stipendienfonds Friedrich Streiff-Thiriet,yes,,de,cantons/gl/IV_E_6
+gl/6918,VII B/532/14,Konzession für die Ausnützung der Wasserkraft der Linth an die Kalkfabrik Netstal AG,yes,,de,cantons/gl/VII_B_532_14
+gl/6920,VIII A/62/1,Vollziehungsverordnung zum Bundesgesetz vom 13. Juni 1928 betreffend Massnahmen gegen die Tuberkulose,no,2019-07-01,de,cantons/gl/VIII_A_62_1
+gl/6922,IV B/11/3,Verordnung über die Schulzahnpflege,no,2012-08-01,de,cantons/gl/IV_B_11_3
+gl/6923,II G/1/3,Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse,yes,,de,cantons/gl/II_G_1_3
+gl/6924,VII D/11/2,Verordnung über den Strassenverkehr,yes,,de,cantons/gl/VII_D_11_2
+gl/6925,IV B/31/1,Verordnung über die Volksschule,yes,,de,cantons/gl/IV_B_31_1
+gl/6926,III A/3,Reglement über die Gerichtsverwaltung des Kantons Glarus,yes,,de,cantons/gl/III_A_3
+gl/6928,VII C/2/2,Bewilligung an die Ortsgemeinde Glarus für die Gasversorgung des Kantons Glarus,no,2006-05-07,de,cantons/gl/VII_C_2_2
+gl/6929,VIII D/6/4,Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung,yes,,de,cantons/gl/VIII_D_6_4
+gl/6932,IV B/4/4,Verordnung über die Aufnahme in die Kantonsschule,no,2020-08-01,de,cantons/gl/IV_B_4_4
+gl/6933,II F/2,Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger,yes,,de,cantons/gl/II_F_2
+gl/6935,VIII B/42/1,Richtlinie über Beiträge bei 300-m-Schiessanlagen,no,2006-05-07,de,cantons/gl/VIII_B_42_1
+gl/6936,VIII D/3/1,Einführungsgesetz zum Bundesgesetz über die Militärversicherung,yes,,de,cantons/gl/VIII_D_3_1
+gl/6939,VIII E/24/1,Verordnung über die Betreuung der Alkoholgefährdeten,no,2006-05-07,de,cantons/gl/VIII_E_24_1
+gl/6940,IX B/42/1,Gesetz über den Bergbau,yes,,de,cantons/gl/IX_B_42_1
+gl/6941,I C/3/2,Verordnung über den Vollzug des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige,yes,,de,cantons/gl/I_C_3_2
+gl/6942,I A/3/1,Gesetz betreffend die Feier der Näfelser Fahrt,yes,,de,cantons/gl/I_A_3_1
+gl/6945,I E/1/2,Verordnung zum kantonalen Gleichstellungsgesetz,yes,,de,cantons/gl/I_E_1_2
+gl/6946,IX D/5/3,"Beschluss über den Beitritt des Kantons Glarus zum Konkordat betreffend den Ausbau und den Betrieb des Technikums für Obst-, Wein- und Gartenbau in Wädenswil",no,2006-01-01,de,cantons/gl/IX_D_5_3
+gl/6948,VI C/2/4,Einführungsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe,no,2019-10-01,de,cantons/gl/VI_C_2_4
+gl/6950,IV B/6/2,Reglement über die Ausrichtung von Beiträgen an den Musikunterricht schulpflichtiger Kinder,no,2014-09-01,de,cantons/gl/IV_B_6_2/lexfind-6950
+gl/6951,IX D/2/7,Einführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht,no,2014-05-04,de,cantons/gl/IX_D_2_7
+gl/6952,III B/1/1,Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus,yes,,de,cantons/gl/III_B_1_1
+gl/6958,VIII C/33/3,Verordnung zum Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven,yes,,de,cantons/gl/VIII_C_33_3
+gl/6960,IX B/26/1,Verordnung über den Vollzug des Bundesgesetzes über den Konsumkredit,yes,,de,cantons/gl/IX_B_26_1
+gl/6961,V A/11/8,"Verordnung über die Arbeitszeit, Ruhetage, Ferien und Urlaube der Angehörigen der Kantonspolizei",no,2008-05-01,de,cantons/gl/V_A_11_8
+gl/6962,III E/1,Gesetz über die Einführung des Schweizerischen Strafgesetzbuches im Kanton Glarus,yes,,de,cantons/gl/III_E_1
+gl/6963,VIII D/13/3,Ausführungsbestimmungen zu Artikel 9 des Gesetzes vom 1. Mai 1966 über kantonale Ergänzungsleistungen zur AHV und IV,no,2008-01-01,de,cantons/gl/VIII_D_13_3
+gl/6965,IV B/4/8,Verordnung über die Promotion an der Fachmittelschule,no,2019-08-01,de,cantons/gl/IV_B_4_8
+gl/6967,VII B/1/1,Raumentwicklungs- und Baugesetz,yes,,de,cantons/gl/VII_B_1_1
+gl/6969,VIII A/211/4,Taxordnung für zusatzversicherte Patienten,no,2011-06-01,de,cantons/gl/VIII_A_211_4
+gl/6970,VIII A/41/1,Interkantonale Vereinbarung vom 3. Juni 1971 über die Kontrolle der Heilmittel,no,,de,cantons/gl/VIII_A_41_1
+gl/6971,VI D/2,Übersicht über die Gegenrechtsvereinbarungen über die Befreiung von der Erbschafts- und Schenkungssteuer,yes,,de,cantons/gl/VI_D_2/lexfind-6971
+gl/6972,VII D/6/1,Gesetz über den öffentlichen Verkehr,yes,,de,cantons/gl/VII_D_6_1
+gl/6975,V D/1/5,Reglement über das Schätzungswesen der Kantonalen Sachversicherung Glarus,no,2013-08-22,de,cantons/gl/V_D_1_5
+gl/6976,VII B/531/3,Beschluss betreffend die Beteiligung des Kantons Glarus beim Erwerb der Kraftwerke Beznau-Löntsch,yes,,de,cantons/gl/VII_B_531_3
+gl/6977,VIII A/51/3,"Vereinbarung über eine gemeinsame Lebensmittelkontrolle der Kantone Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus und Schaffhausen",no,2018-01-01,de,cantons/gl/VIII_A_51_3/lexfind-6977
+gl/6978,VII B/531/2,Beschluss betreffend die Wasserkraft des Löntsch,yes,,de,cantons/gl/VII_B_531_2
+gl/6979,I D/24/5,Beschluss über das Inkrafttreten der Gesetzessammlung und der Artikel 5-10 der Publikationsverordnung,no,2014-08-15,de,cantons/gl/I_D_24_5
+gl/6980,VIII A/215/1,Verordnung über den Spitalfonds Brigitta-Kundert/ Schmid-Lütschg,no,2017-07-01,de,cantons/gl/VIII_A_215_1
+gl/6981,IX D/633/2,Verordnung zum kantonalen Tierschutz- und Tierseuchengesetz,yes,,de,cantons/gl/IX_D_633_2
+gl/6984,III C/7,Beschluss über den Beitritt des Kantons Glarus zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen,no,2011-01-01,de,cantons/gl/III_C_7
+gl/6985,VIII E/21/9,Interkantonale Vereinbarung über Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen,no,2006-01-01,de,cantons/gl/VIII_E_21_9
+gl/6986,VII D/41/4,Verordnung über die Schifffahrt auf dem Linthkanal,yes,,de,cantons/gl/VII_D_41_4
+gl/6988,VI E/31/2,Verordnung über die Fischerei,yes,,de,cantons/gl/VI_E_31_2
+gl/6989,VII D/2/1,Kantonale Vollziehungsverordnung zum Bundesgesetz betreffend die Handhabung der Bahnpolizei vom 18. Februar 1878,no,2006-05-07,de,cantons/gl/VII_D_2_1
+gl/6990,IX D/1/2,Kantonale Landwirtschaftsverordnung,yes,,de,cantons/gl/IX_D_1_2
+gl/6993,III F/5,Verordnung über die Bewährungshilfe,yes,,de,cantons/gl/III_F_5
+gl/6994,IV B/1/3,Gesetz über Schule und Bildung,yes,,de,cantons/gl/IV_B_1_3
+gl/6997,II C/6/1,Beschluss über die Besoldung der Sektionschefs,no,,de,cantons/gl/II_C_6_1
+gl/6998,VIII A/52/2,Gebührenordnung für die Fleischkontrolle,no,2018-01-01,de,cantons/gl/VIII_A_52_2
+gl/6999,II D/1/1,"Verordnung über die Alterssicherung der Regierungsräte, der Gerichtspräsidenten und des Staatsanwaltes",yes,,de,cantons/gl/II_D_1_1
+gl/7000,IV B/51/6,Reglement über die Qualifikationsverfahren in der beruflichen Grundbildung,yes,,de,cantons/gl/IV_B_51_6
+gl/7001,VII B/2/9,Beschluss über die Erteilung eines Kredites von 9'415'000 Franken an die Braunwald-Standseilbahn AG für Erneuerungsarbeiten,yes,,de,cantons/gl/VII_B_2_9
+gl/7002,III D/3,Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche,no,2011-01-01,de,cantons/gl/III_D_3
+gl/7003,VI C/1/9,Reglement über Beiträge aus dem Ausgleichsfonds für Effizienzverbesserungen,no,2014-09-01,de,cantons/gl/VI_C_1_9
+gl/7005,III I/4,Geschäftsordnung der Anwaltskommission,yes,,de,cantons/gl/III_I_4
+gl/7006,VIII D/6/3,Verordnung über die Arbeitslosenkasse des Kantons Glarus,yes,,de,cantons/gl/VIII_D_6_3
+gl/7007,IX A/5,Gesetz über Investitionshilfe für Berggebiete,no,2014-01-01,de,cantons/gl/IX_A_5
+gl/7009,VIII A/63/1,Verordnung über das Desinfektionswesen,no,2019-07-01,de,cantons/gl/VIII_A_63_1
+gl/7010,III F/4,Beschluss über den Beitritt zum Konkordat vom 29. Oktober 2004 der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen,yes,,de,cantons/gl/III_F_4
+gl/7012,VIII A/1/2,Verordnung über die Eröffnung und Führung von Apotheken und Drogerien sowie über den Verkehr mit Heilmitteln,no,2009-05-01,de,cantons/gl/VIII_A_1_2
+gl/7013,V F/1/2,Reglement über Organisation und Kostentragung der gemeinsamen Anlagen und Einrichtungen des Zivilschutzes,no,2014-04-01,de,cantons/gl/V_F_1_2
+gl/7015,VI E/22/5,Beschluss über Schongebiete für Murmeltiere,yes,,de,cantons/gl/VI_E_22_5
+gl/7016,IV G/6,Beschluss über den Schutz des Feucht- und Trockenbiotops «Feldbach» Mollis --> IV G/5/3,no,,de,cantons/gl/IV_G_6
+gl/7017,IV E/8,Verordnung über Beitragsleistungen an Träger ausserkantonaler Schulen und über die Ausrichtung von Schulgeldbeiträgen,no,2012-08-01,de,cantons/gl/IV_E_8
+gl/7019,II C/2/3,Reglement über die dienstliche Benützung privater Motorfahrzeuge,no,2007-01-01,de,cantons/gl/II_C_2_3
+gl/7020,III B/2/1,Gesetz über die Einführung des Schweizerischen Obligationenrechtes (Zivilgesetzbuch V. Teil) im Kanton Glarus,yes,,de,cantons/gl/III_B_2_1
+gl/7023,VI E/1/2,Interkantonale Vereinbarung über den Salzverkauf in der Schweiz,yes,,de,cantons/gl/VI_E_1_2
+gl/7025,III B/3/1,Gesetz über Beurkundung und Beglaubigung,yes,,de,cantons/gl/III_B_3_1/lexfind-7025
+gl/7026,VII B/532/4,Konzessionserteilung zur Ausnützung der Wasserkraft des Luchsingerbaches,yes,,de,cantons/gl/VII_B_532_4
+gl/7028,VII D/11/4,Verordnung zum Strassenverkehrsrecht und zu den Strassenverkehrsabgaben,yes,,de,cantons/gl/VII_D_11_4
+gl/7030,VIII B/41/1,Beschluss über die Realisierung von Lärmschutz- massnahmen an Kantonsstrassen; Gewährung von Krediten für die Jahre 1999–2004,yes,,de,cantons/gl/VIII_B_41_1
+gl/7032,II G/1/1,Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994 / 15. März 2001,yes,,de,cantons/gl/II_G_1_1
+gl/7033,I A/2/1,Beschluss über die Landesfarben und das Landeswappen,yes,,de,cantons/gl/I_A_2_1
+gl/7035,II A/7/1,Gesetz über das Archivwesen,no,2023-01-01,de,cantons/gl/II_A_7_1
+gl/7037,VIII D/21/3,Verordnung über die Prämienverbilligung,yes,,de,cantons/gl/VIII_D_21_3
+gl/7039,V H/3,Verordnung über die Notorganisation im Kanton Glarus,no,2013-09-01,de,cantons/gl/V_H_3
+gl/7041,VIII A/322/2,Gewährung von Ruhegehältern an Hebammen,no,2008-07-01,de,cantons/gl/VIII_A_322_2
+gl/7042,II A/2/3,Landratsverordnung,yes,,de,cantons/gl/II_A_2_3
+gl/7044,VI C/1/4,Verordnung über die Bewertung der Grundstücke,yes,,de,cantons/gl/VI_C_1_4
+gl/7046,IV B/4/10,Verordnung über die Promotion am Gymnasium der Kantonsschule,no,2020-08-01,de,cantons/gl/IV_B_4_10
+gl/7048,VII D/421/2,Beschluss des Regierungsrates betreffend Höchstgeschwindigkeit für Motorboote auf dem Klöntalersee,no,2014-09-01,de,cantons/gl/VII_D_421_2
+gl/7049,VIII E/22/1,Beschluss über die Ausrichtung von Beiträgen an die Kinderkrippen,no,2015-08-01,de,cantons/gl/VIII_E_22_1
+gl/7051,VIII A/211/2,Beschluss über den Leistungsauftrag des Kantonsspitals,no,2011-06-01,de,cantons/gl/VIII_A_211_2
+gl/7052,III G/4,Beschluss betreffend die Ausnahmen von der Regelung des Verwaltungsrechtspflegegesetzes über die Beschwerdeinstanzen in regierungsrätlichen Erlassen,no,2006-05-07,de,cantons/gl/III_G_4
+gl/7054,III B/1/3,Beschluss betreffend die Aufbewahrung und Verwaltung der Sparhefte bevormundeter Personen,yes,,de,cantons/gl/III_B_1_3
+gl/7055,VI E/21/8,Steinwildreglement,no,,de,cantons/gl/VI_E_21_8
+gl/7057,III A/5,Verordnung zu den Kosten im Zivil- und Strafprozess,yes,,de,cantons/gl/III_A_5
+gl/7058,IV D/1/4,Reglement über den freiwilligen Schulsport,no,2014-09-01,de,cantons/gl/IV_D_1_4
+gl/7059,VIII B/21/5,Verordnung über den Gewässerrenaturierungsfonds,yes,,de,cantons/gl/VIII_B_21_5/lexfind-7059
+gl/7060,VIII E/21/10/1,Verordnung über die Gebührenerhebung bei der Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen,no,2016-01-01,de,cantons/gl/VIII_E_21_10_1
+gl/7061,IV B/1/9,"Richtlinien über Bau, Einrichtung und Betrieb der Schülerbibliotheken",yes,,de,cantons/gl/IV_B_1_9
+gl/7063,VIII D/21/1,Einführungsgesetz zum Bundesgesetz über die Krankenversicherung,yes,,de,cantons/gl/VIII_D_21_1
+gl/7065,IX B/23/1,Kantonales Einführungsgesetz zum Bundesgesetz über das Filmwesen,no,2014-01-01,de,cantons/gl/IX_B_23_1
+gl/7066,VII B/532/9,Konzession für die Ausnützung der Wasserkräfte im Quellgebiet des Sernf in den Kraftwerken Linth-Limmern,no,2007-10-24,de,cantons/gl/VII_B_532_9
+gl/7067,IV B/31/7,Richtlinien über das Erheben von Beiträgen der Erziehungsberechtigten während der obligatorischen Schulzeit,no,2011-08-01,de,cantons/gl/IV_B_31_7
+gl/7068,VIII A/211/3,Beschluss über die Spitalfinanzierung,no,2011-06-01,de,cantons/gl/VIII_A_211_3
+gl/7069,VII D/43/2,Verordnung zum Gesetz über die Besteuerung der Wasserfahrzeuge,yes,,de,cantons/gl/VII_D_43_2
+gl/7070,VIII C/32/1,Verordnung über den Vollzug des Bundesgesetzes über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen,yes,,de,cantons/gl/VIII_C_32_1
+gl/7072,VIII A/61/1,Vollziehungsverordnung zum Bundesgesetz vom 18. Dezember 1970 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz),no,2019-07-01,de,cantons/gl/VIII_A_61_1
+gl/7073,VIII B/21/1,Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer,yes,,de,cantons/gl/VIII_B_21_1
+gl/7075,VI E/331/1,"Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St. Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee",yes,,de,cantons/gl/VI_E_331_1
+gl/7077,VIII E/25/4,Verordnung über den Dr.-Emilia-Mercier-Fonds für Gehörlose,yes,,de,cantons/gl/VIII_E_25_4
+gl/7079,VII D/43/1,Gesetz über die Besteuerung der Wasserfahrzeuge,yes,,de,cantons/gl/VII_D_43_1
+gl/7081,IX E/2/4,Verordnung für die forstliche Planung,yes,,de,cantons/gl/IX_E_2_4
+gl/7082,III I/3,Reglement über die Anwaltsprüfung,yes,,de,cantons/gl/III_I_3
+gl/7084,IX B/25/1,Gesetz über die Handels- und Gewerbetätigkeiten,yes,,de,cantons/gl/IX_B_25_1
+gl/7086,II C/3/3,Beschluss über die Entschädigung der Angehörigen der Kantonspolizei für die Benützung von privaten Motorfahrzeugen zu Dienstfahrten,no,2009-01-01,de,cantons/gl/II_C_3_3
+gl/7087,III B/5/2,Verordnung über den Vollzug der eidgenössischen Zivilstandsverordnung,yes,,de,cantons/gl/III_B_5_2
+gl/7088,VIII A/212/2,Reglement der Pflegeschule Glarus,no,,de,cantons/gl/VIII_A_212_2
+gl/7089,IV G/7,Bestimmungen über den Schutz der Pilze im Kanton Glarus --> IV G/3/3,no,,de,cantons/gl/IV_G_7
+gl/7090,IV G/10,Reglement über die Gewährung von Kantons- und Gemeindebeiträgen im Bereich Denkmalpflege und Ortsbildschutz --> IV G/2/1,no,,de,cantons/gl/IV_G_10
+gl/7091,IV D/1/2,Sportverordnung,yes,,de,cantons/gl/IV_D_1_2
+gl/7092,IV C/1/2,Reglement über die Ausbildung von Lehrkräften der Volksschule,no,2006-05-07,de,cantons/gl/IV_C_1_2
+gl/7093,IX A/2,Beschluss über Massnahmen zur wirtschaftlichen Förderung des Kantons Glarus,yes,,de,cantons/gl/IX_A_2
+gl/7094,VIII E/21/5,Beschluss betreffend Entschädigung des Vormundes eines bedürftigen Mündels,no,2006-05-07,de,cantons/gl/VIII_E_21_5/lexfind-7094
+gl/7095,VIII A/23/3,Beschluss über den Beitritt zur Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim),no,2020-12-31,de,cantons/gl/VIII_A_23_3
+gl/7096,VIII E/25/1,Verordnung über den Rosa-Hefti-Fonds,yes,,de,cantons/gl/VIII_E_25_1
+gl/7097,VII C/11/4,Beschluss über die den Ortsgemeinden zustehenden Anteile an die Unterhaltskosten der Gemeindestrassen,yes,,de,cantons/gl/VII_C_11_4
+gl/7098,V H/2,"Gesetz über vorsorgliche Massnahmen bei Störungen der wirtschaftlichen Landesversorgung, bei Katastrophen und kriegerischen Ereignissen",no,2013-09-01,de,cantons/gl/V_H_2
+gl/7099,VI E/31/4,Verordnung über die Patenttaxen für die Fischerei im Walensee,yes,,de,cantons/gl/VI_E_31_4
+gl/7101,VII B/1/3,Verordnung über die Landumlegung,no,2018-07-01,de,cantons/gl/VII_B_1_3
+gl/7102,VIII B/6/1,"Verordnung über die Öl-, Chemie- und Strahlenwehr",yes,,de,cantons/gl/VIII_B_6_1
+gl/7103,VIII A/23/1,Aenderung des Gesetzes betreffend Errichtung einer kantonalen Irrenanstalt,no,2008-07-01,de,cantons/gl/VIII_A_23_1
+gl/7104,II D/4/2,Beschluss über die Teuerungszulagen für die Rentner und Sparmitglieder der Pensionskasse und der Lehrerversicherungskasse,no,2008-02-25,de,cantons/gl/II_D_4_2
+gl/7105,IX C/1/2,Verordnung zum Tourismusentwicklungsgesetz,yes,,de,cantons/gl/IX_C_1_2
+gl/7106,II C/4/5,Beschluss über die Entschädigungen an Lehrerstellvertreter,no,2006-05-07,de,cantons/gl/II_C_4_5
+gl/7107,IV A/21/2,Geschäftsreglement der Synode,yes,,de,cantons/gl/IV_A_21_2
+gl/7108,V A/11/9,Verordnung über die Wohnsitzpflicht der kantonalen Polizeibeamten,no,2009-01-01,de,cantons/gl/V_A_11_9
+gl/7109,IX D/631/6,Verordnung über die Bienenzucht und die Bienenhaltung,yes,,de,cantons/gl/IX_D_631_6
+gl/7110,III G/3,Beschluss über die Inkraftsetzung des Verwaltungsrechtspflegegesetzes und der damit zusammenhängenden Anpassungen der Kantonsverfassung und von Gesetzen,yes,,de,cantons/gl/III_G_3
+gl/7111,VIII C/21/2,Verordnung über die Gebühren des kantonalen Arbeitsinspektorats,yes,,de,cantons/gl/VIII_C_21_2
+gl/7112,III C/2,Instruktion für die Vermittlerämter des Kantons Glarus,no,2011-01-01,de,cantons/gl/III_C_2
+gl/7113,VIII D/5/1,Einführungsgesetz zum Bundesgesetz über Familienzulagen,yes,,de,cantons/gl/VIII_D_5_1
+gl/7114,VIII D/21/2,Verordnung über den Vollzug der Prämienverbilligung,yes,,de,cantons/gl/VIII_D_21_2
+gl/7117,I C/12/2,Gesetz über das Kantons- und Gemeindebürgerrecht,yes,,de,cantons/gl/I_C_12_2
+gl/7119,II C/5/4,Beschluss über die Entschädigung der amtlichen Tierärzte,no,2012-12-11,de,cantons/gl/II_C_5_4
+gl/7120,VIII B/21/3,Verordnung über Tankanlagen,no,2014-09-01,de,cantons/gl/VIII_B_21_3
+gl/7121,V C/1/2,Verordnung zum Gesetz über den Brandschutz und die Feuerwehr,yes,,de,cantons/gl/V_C_1_2
+gl/7122,VII A/1/2,Kantonaler Richtplan 2018,yes,,de,cantons/gl/VII_A_1_2
+gl/7124,IX B/25/3,Vollziehungsverordnung zum Bundesgesetz über Mass und Gewicht,no,2014-01-01,de,cantons/gl/IX_B_25_3
+gl/7125,IX C/2,Beschluss über das Bergführerwesen,no,2014-01-01,de,cantons/gl/IX_C_2
+gl/7126,VI E/21/6,Beschluss über die Auszahlung von Prämien für erlegte Füchse und Steinmarder --> VI E/211/5,no,,de,cantons/gl/VI_E_21_6
+gl/7127,IV B/31/8,Verordnung über die Sonderschulung,no,2011-08-01,de,cantons/gl/IV_B_31_8
+gl/7129,V F/1,Gesetz über den Zivilschutz,yes,,de,cantons/gl/V_F_1
+gl/7130,III F/1,Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung,yes,,de,cantons/gl/III_F_1
+gl/7133,IV A/1/5,Genehmigung der Verfassung der römisch-katholischen Landeskirche,yes,,de,cantons/gl/IV_A_1_5
+gl/7135,IV B/1/11,Beitritt des Kantons Glarus zum Ostschweizerischen Schulabkommen (Teilabkommen Sonderschulen). Vereinbarung betreffend die Uebernahme der Betriebsdefizite von Sonderschulen,no,2011-01-01,de,cantons/gl/IV_B_1_11
+gl/7136,IX B/25/7,Einführungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe,no,2014-09-01,de,cantons/gl/IX_B_25_7
+gl/7137,VIII A/1/3,Verordnung über die ambulante Langzeit- und Gesundheitspflege,no,2023-01-01,de,cantons/gl/VIII_A_1_3
+gl/7139,IV B/711/2,Vereinbarung über die Hochschule Rapperswil,no,2016-10-01,de,cantons/gl/IV_B_711_2
+gl/7140,VIII B/3/3,Statuten des Zweckverbandes Abfallentsorgung Glarnerland,yes,,de,cantons/gl/VIII_B_3_3
+gl/7142,IV E/4,Beschluss des Landrates vom 18. Mai 1927 über die Aenderung einiger Bestimmungen,no,2014-09-01,de,cantons/gl/IV_E_4
+gl/7143,VI E/331/3,Ausführungsbestimmungen über die Fischerei im Linthkanal,yes,,de,cantons/gl/VI_E_331_3
+gl/7144,III B/1/5,Verordnung zum Einführungsgesetz zum Zivilgesetzbuch und zum Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland,yes,,de,cantons/gl/III_B_1_5
+gl/7145,III B/2/3,Einführungsgesetz zu den bundesrechtlichen Bestimmungen über die Miete und die nichtlandwirtschaftliche Pacht,no,2011-01-01,de,cantons/gl/III_B_2_3
+gl/7146,II A/6/6,"Verordnung über Arbeitszeit, Ferien und Urlaube der Staatsbediensteten",no,2007-01-01,de,cantons/gl/II_A_6_6
+gl/7147,VIII A/211/1,Verordnung über das Kantonsspital Glarus,yes,,de,cantons/gl/VIII_A_211_1
+gl/7149,I D/24/4,Beschluss über den Verkaufspreis für die Gesetzessammlung und die Abonnementspreise für das Amtsblatt und die Gesetzessammlung,no,2014-08-15,de,cantons/gl/I_D_24_4
+gl/7151,VII A/1/1,Raumplanungsverordnung,no,2006-05-07,de,cantons/gl/VII_A_1_1
+gl/7152,VIII A/212/4,Promotionsordnung der Pflegeschule Glarus für den Ausbildungsgang zur Fachangestellten Gesundheit FAGE,no,2008-06-16,de,cantons/gl/VIII_A_212_4
+gl/7153,VII C/11/3,Verordnung über das Plakat- und Reklamewesen an öffentlichen Strassen,yes,,de,cantons/gl/VII_C_11_3
+gl/7154,IV B/4/2,Schulordnung der Kantonsschule,no,2019-08-01,de,cantons/gl/IV_B_4_2/lexfind-7154
+gl/7155,IV B/32/3,Verordnung über die Kommission für Lehrmittel,no,2011-08-01,de,cantons/gl/IV_B_32_3
+gl/7156,VIII C/12/3,Kantonaler Normalarbeitsvertrag Hauswirtschaft,yes,,de,cantons/gl/VIII_C_12_3
+gl/7157,VII B/531/4,Beschluss betreffend die Beteiligung des Landes an der Kraftwerke Linth-Limmern AG,yes,,de,cantons/gl/VII_B_531_4
+gl/7158,VIII B/1/5,Verordnung über die Durchführung der Umweltverträglichkeitsprüfung (UVP),yes,,de,cantons/gl/VIII_B_1_5
+gl/7159,III B/6/3,Reglement über die Grundbuchvermessung im Kanton Glarus,no,2012-09-01,de,cantons/gl/III_B_6_3
+gl/7160,V A/11/3,Reglement über die Beförderungen bei der Kantonspolizei,no,2008-05-01,de,cantons/gl/V_A_11_3
+gl/7161,IV G/9,Bestimmungen über Ausgrabungen und Funde --> IV G/4/1,no,,de,cantons/gl/IV_G_9
+gl/7162,V C/1/1,Gesetz über den Brandschutz und die Feuerwehr,yes,,de,cantons/gl/V_C_1_1
+gl/7163,VII B/532/7,Konzession für die Ausnützung der Wasserkräfte im Quellgebiet der Linth und im Quellgebiet des Sernf,yes,,de,cantons/gl/VII_B_532_7
+gl/7164,VII B/2/5,"Beschluss über die Gewährung eines Kredites von 14,77 Millionen Franken für den Neubau der Mensa und für die Sanierung des Hauptgebäudes der Kantonalen Gewerblichen Berufsschule Ziegelbrücke",yes,,de,cantons/gl/VII_B_2_5
+gl/7166,VII D/11/1,Einführungsgesetz zum Bundesgesetz über den Strassenverkehr,yes,,de,cantons/gl/VII_D_11_1
+gl/7168,IV G/12,Beschluss über die Schaffung eines kantonalen Heckeninventars --> IV G/3/4,no,,de,cantons/gl/IV_G_12
+gl/7169,III F/9/2,Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen,no,2011-01-01,de,cantons/gl/III_F_9_2
+gl/7170,VII B/55/1,"Beschluss über die Genehmigung der Interkantonalen Vereinbarung zwischen den Kantonen Glarus, Schwyz, St. Gallen und Zürich über das Linthwerk",yes,,de,cantons/gl/VII_B_55_1
+gl/7171,IV B/1/7,Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik,yes,,de,cantons/gl/IV_B_1_7/lexfind-7171
+gl/7172,VIII A/212/1,Beschluss betreffend Schaffung einer Schule für praktische Krankenpflege am Kantonsspital,no,,de,cantons/gl/VIII_A_212_1
+gl/7173,III B/1/7,Vollziehungsverordnung über die Veröffentlichung der Eigentumsübertragungen von Grundstücken,no,2012-01-01,de,cantons/gl/III_B_1_7
+gl/7175,VII C/2/1,Gasversorgung des Kantons Glarus,no,2006-05-07,de,cantons/gl/VII_C_2_1
+gl/7177,I D/21/2,Vorschriften über die Durchführung der Landsgemeinde,no,2018-01-01,de,cantons/gl/I_D_21_2
+gl/7178,VI C/1/8,Verordnung über die Besteuerung der Domizilgesellschaften,no,2006-05-07,de,cantons/gl/VI_C_1_8/lexfind-7178
+gl/7179,IX B/31/1,Gesetz über die Glarner Kantonalbank,yes,,de,cantons/gl/IX_B_31_1
+gl/7182,VIII E/25/3,Verordnung über den Fonds zur ergänzenden Unterstützung von Familien,yes,,de,cantons/gl/VIII_E_25_3
+gl/7183,VI E/21/5,Reglement über die Verwendung von Jagdhunden --> VI E/212/3,no,,de,cantons/gl/VI_E_21_5
+gl/7184,I C/3/1,Ausführungsbestimmungen zur Verordnung des Bundesrates über den Heimatschein,no,2006-05-07,de,cantons/gl/I_C_3_1
+gl/7186,II D/2/1,Stiftungsurkunde für die Glarner Pensionskasse,yes,,de,cantons/gl/II_D_2_1
+gl/7187,VIII C/32/2,Verordnung über den Vollzug der Bundesgesetzgebung über Zulassung und Erwerbstätigkeit ausländischer Arbeitskräfte,yes,,de,cantons/gl/VIII_C_32_2
+gl/7189,IV B/1/4,Verordnung über die Organisation der kantonalen Schulen,yes,,de,cantons/gl/IV_B_1_4/lexfind-7189
+gl/7190,IX B/25/5,"Verordnung über den Vollzug des Bundesgesetzes über Waffen, Waffenzubehör und Munition",yes,,de,cantons/gl/IX_B_25_5
+gl/7191,VII B/532/2,Erneuerung der Konzession vom 10. Oktober 1928 für die Ausnützung der Wasserkraft des Sernf zwischen Engi-Vorderdorf und der Au in Schwanden,yes,,de,cantons/gl/VII_B_532_2
+gl/7192,VIII D/5/3,Beschluss über die Höhe der Kinderzulage für Arbeitnehmer,no,2014-09-01,de,cantons/gl/VIII_D_5_3
+gl/7194,IV C/2/3,Berufsauftrag für die Lehrpersonen der Volksschule,yes,,de,cantons/gl/IV_C_2_3
+gl/7196,IV B/31/6,Verordnung über Kantonsbeiträge an Bildungskosten und über die Entschädigung der auswärtigen Schulbesuche,no,2011-08-01,de,cantons/gl/IV_B_31_6
+gl/7197,VII C/12/1,Kantonale Vollziehungsverordnung zum Bundesgesetz über die Nationalstrassen vom 8. März 1960,yes,,de,cantons/gl/VII_C_12_1
+gl/7198,VIII B/22/1/1,Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage in Bilten,yes,,de,cantons/gl/VIII_B_22_1_1
+gl/7200,VIII B/3/1,Interkantonale Vereinbarung über den Zweckverband für die Kehrichtbeseitigung im Linthgebiet,yes,,de,cantons/gl/VIII_B_3_1
+gl/7201,IV B/11/1,Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit,yes,,de,cantons/gl/IV_B_11_1
+gl/7203,II C/1/2,Verordnung über den Vollzug der Lohnverordnung,no,2017-08-01,de,cantons/gl/II_C_1_2/lexfind-7203
+gl/7204,VIII D/6/1,Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih,yes,,de,cantons/gl/VIII_D_6_1
+gl/7205,VI E/21/3,Verordnung zum kantonalen Jagdgesetz --> VI E/211/2,no,,de,cantons/gl/VI_E_21_3
+gl/7206,V F/1/4,Reglement über den Bau von Pflichtschutzräumen,no,2014-04-01,de,cantons/gl/V_F_1_4
+gl/7208,V C/1/4,Kantonales Feuerwehrreglement,yes,,de,cantons/gl/V_C_1_4
+gl/7209,VI E/331/5,Interkantonale Vereinbarung zwischen den Kantonen Uri und Glarus über die Ausübung der Fischerei im Staubecken des Fätschbachwerks auf dem Urnerboden,yes,,de,cantons/gl/VI_E_331_5
+gl/7210,IV B/71/1,Interkantonale Fachhochschulvereinbarung,yes,,de,cantons/gl/IV_B_71_1
+gl/7211,VI C/2/2,Verordnung zum Bundesgesetz über die Verrechnungssteuer,yes,,de,cantons/gl/VI_C_2_2
+gl/7212,IV B/1/12/2,Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen,yes,,de,cantons/gl/IV_B_1_12_2
+gl/7213,II A/6/8,Reglement über die Anstellungsbedingungen der von den Direktionsvorstehern direkt angestellten Mitarbeiter,no,2007-01-01,de,cantons/gl/II_A_6_8
+gl/7214,III I/2,Reglement über die Zulassung zum Anwaltsberuf und zur öffentlichen Beurkundung im Kanton Glarus,no,2008-01-01,de,cantons/gl/III_I_2
+gl/7215,VIII D/12/1,Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung,yes,,de,cantons/gl/VIII_D_12_1
+gl/7216,VII B/532/13,Konzession für die Ausnützung der Wasserkräfte des Niederurner Alpentales im Elektrizitätswerk Niederurnen,yes,,de,cantons/gl/VII_B_532_13
+gl/7217,III B/6/4,Verordnung über die Führung des Grundbuchs mittels Informatik,yes,,de,cantons/gl/III_B_6_4
+gl/7218,VII C/11/1,Strassengesetz,yes,,de,cantons/gl/VII_C_11_1
+gl/7221,VI C/1/5/1,Beschluss über Höhe und Verfahren der Bezugsprovision bei der Quellensteuer,yes,,de,cantons/gl/VI_C_1_5_1
+gl/7223,V A/11/1,Polizeigesetz,yes,,de,cantons/gl/V_A_11_1
+gl/7224,VII C/11/8,Kantonales Veloweggesetz,yes,,de,cantons/gl/VII_C_11_8
+gl/7225,IV F/1,Gesetz über die Förderung des kulturellen Lebens,yes,,de,cantons/gl/IV_F_1
+gl/7226,VIII B/22/4/2,Zweckverbandsvereinbarung Abwasserverband Walensee,no,2026-04-28,de,cantons/gl/VIII_B_22_4_2/lexfind-7226
+gl/7227,VII E/1/2,Verordnung zum Energiegesetz,yes,,de,cantons/gl/VII_E_1_2
+gl/7229,VII D/4/1,Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt,yes,,de,cantons/gl/VII_D_4_1
+gl/7231,VI F/1,Beschluss betreffend Beteiligung des Kantons Glarus bei der Schweizerischen Nationalbank,yes,,de,cantons/gl/VI_F_1
+gl/7232,IV A/1/3,Genehmigung der Verfassung der Evangelisch-Reformierten Landeskirche,yes,,de,cantons/gl/IV_A_1_3
+gl/7233,IV B/711/1,Beschluss über die Genehmigung der Vereinbarung über die Hochschule Rapperswil,no,2016-10-01,de,cantons/gl/IV_B_711_1
+gl/7235,VII D/11/3,Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege,yes,,de,cantons/gl/VII_D_11_3
+gl/7237,I D/22/5,Instruktion über die Durchführung des Verhältniswahlverfahrens (Proporz) bei der Wahl des Landrates,no,2018-01-01,de,cantons/gl/I_D_22_5
+gl/7239,II G/1/4,Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse,yes,,de,cantons/gl/II_G_1_4
+gl/7240,VI E/331/2,Vereinbarung über die Ausübung der Fischerei im Walensee,no,2011-01-01,de,cantons/gl/VI_E_331_2
+gl/7241,VII B/3/1,Gesetz über Massnahmen zur Förderung des Wohnungsbaues im Kanton Glarus,no,2006-05-07,de,cantons/gl/VII_B_3_1
+gl/7242,VI A/1/2,Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden,yes,,de,cantons/gl/VI_A_1_2
+gl/7243,IV B/4/3,Beschluss über die Festsetzung der Schulgelder an der Kantonsschule,no,2011-08-01,de,cantons/gl/IV_B_4_3/lexfind-7243
+gl/7244,VIII A/23/1/1,Reglement über die Beitragsleistungen aus dem Fonds für Psychischkranke --> VIII E/25/5,no,,de,cantons/gl/VIII_A_23_1_1
+gl/7245,II C/1/3,Verordnung über die Entschädigung von Spesen und Inkonvenienzen,no,2017-08-01,de,cantons/gl/II_C_1_3/lexfind-7245
+gl/7246,IV B/31/2,Verordnung über den Vollzug der Gesetzgebung zur Volksschule,yes,,de,cantons/gl/IV_B_31_2/lexfind-7246
+gl/7247,VIII C/13/1,Gesetz über die Einigungsstelle,yes,,de,cantons/gl/VIII_C_13_1
+gl/7248,IX D/3/1,Verordnung über die Bemessung des höchstzulässigen Pachtzinszuschlags für Sömmerungsbetriebe,yes,,de,cantons/gl/IX_D_3_1
+gl/7249,II E/2,Gemeindegesetz,yes,,de,cantons/gl/II_E_2
+gl/7252,V D/1,Gesetz über die Kantonale Sachversicherung Glarus --> V D/1/1,no,,de,cantons/gl/V_D_1
+gl/7253,IX B/32/2,Beschluss über die Bezeichnung der kantonalen Depositenstellen,no,2014-09-01,de,cantons/gl/IX_B_32_2
+gl/7254,II A/5/1,Gesetz über die kantonale Schatzungskommission,yes,,de,cantons/gl/II_A_5_1
+gl/7256,VIII A/64/1,Verordnung über die öffentlichen Bäder,no,2018-01-01,de,cantons/gl/VIII_A_64_1
+gl/7257,I E/1/1,Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann,yes,,de,cantons/gl/I_E_1_1
+gl/7258,VII E/1/5,Verordnung über Rohrleitungsanlagen --> VII E/3,no,,de,cantons/gl/VII_E_1_5
+gl/7259,VIII B/21/2,Verordnung über die Reinhaltung der Wasserversorgungen und Wohnstätten,no,2018-01-01,de,cantons/gl/VIII_B_21_2
+gl/7261,V A/11/6,Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit --> V A/12/1,no,,de,cantons/gl/V_A_11_6
+gl/7262,VII E/1/3,Verordnung über den Energiefonds,yes,,de,cantons/gl/VII_E_1_3
+gl/7264,VII B/532/11,Konzession an die Gemeinde Elm für die Ausnützung der Wasserkraft des Chüebodenbaches und des Bischofbaches in der Gemeinde Elm durch Zuleitung in das Wasserschloss des Kraftwerkes Güetli,yes,,de,cantons/gl/VII_B_532_11
+gl/7265,I D/22/2,Gesetz über die politischen Rechte,yes,,de,cantons/gl/I_D_22_2
+gl/7267,VI E/22/1,Beschluss über den Schutz von Vögeln,yes,,de,cantons/gl/VI_E_22_1
+gl/7268,VII B/6/1,Gesetz über die öffentlich-rechtlichen Verhältnisse am Walensee,yes,,de,cantons/gl/VII_B_6_1
+gl/7269,IX B/23/2,Verordnung über Einrichtung und Betrieb von Unternehmen der Filmvorführung,no,2014-01-01,de,cantons/gl/IX_B_23_2
+gl/7272,VII D/12/3,Verordnung über die Gebühren im Strassenverkehr und in der Schifffahrt,yes,,de,cantons/gl/VII_D_12_3
+gl/7273,VIII A/212/3,Promotionsordnung der Pflegeschule Glarus (Berufsschule für Gesundheits- und Krankenpflege Diplomniveau I und II),no,2008-06-16,de,cantons/gl/VIII_A_212_3
+gl/7274,IV B/51/1,Einführungsgesetz zum Bundesgesetz über die Berufsbildung,yes,,de,cantons/gl/IV_B_51_1
+gl/7276,VII B/531/1,Beschluss über Verwertung von Wasserkräften im Kanton Glarus,yes,,de,cantons/gl/VII_B_531_1
+gl/7278,V D/1/4,Geschäftsreglement der kantonalen Sachversicherung,no,2014-09-01,de,cantons/gl/V_D_1_4
+gl/7279,VIII D/112/2,Vollziehungsverordnung zum Einführungsgesetz über die Alters- und Hinterlassenenversicherung,no,2012-01-01,de,cantons/gl/VIII_D_112_2
+gl/7281,IX D/5/1,Verordnung über die landwirtschaftliche Ausbildung und Beratung,no,2015-01-01,de,cantons/gl/IX_D_5_1
+gl/7283,IX D/4/1,Verordnung über die landwirtschaftlichen Strukturverbesserungen und die sozialen Begleitmassnahmen,yes,,de,cantons/gl/IX_D_4_1
+gl/7285,VIII B/1/6,Verordnung über die Mindesthöhe von Kaminen,yes,,de,cantons/gl/VIII_B_1_6
+gl/7287,VIII A/214/1,"Personalreglement für Kader-, Beleg- und Konsiliarärzte am Kantonsspital",no,2011-06-01,de,cantons/gl/VIII_A_214_1
+gl/7288,VI E/31/1,Einführungsgesetz zum Bundesgesetz über die Fischerei,yes,,de,cantons/gl/VI_E_31_1
+gl/7290,IV G/2,Kantonale Natur- und Heimatschutzverordnung --> IV G/1/2,no,,de,cantons/gl/IV_G_2
+gl/7292,IX E/2/1,Beschluss über den Beitritt zur Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (IFM) und über die Gewährung eines Baukredites von 175 500 Franken,yes,,de,cantons/gl/IX_E_2_1
+gl/7294,VII D/6/2,Beschluss über die Gewährung eines Beitrages von 3'600'000 Franken zur finanziellen Sanierung der Braunwaldbahn AG,no,2026-01-01,de,cantons/gl/VII_D_6_2
+gl/7295,VI E/332/1,Vereinbarung zwischen der Regierung des Kantons Glarus und den Kraftwerken Sernf-Niederenbach AG Schwanden (SN) über die Fischerei im Stausee in der Garichte und im Regulierweiher in der Höfliegg in Engi,yes,,de,cantons/gl/VI_E_332_1
+gl/7297,IV B/12/2,Verordnung über die Förderangebote,no,2011-08-01,de,cantons/gl/IV_B_12_2
+gl/7299,IV E/5,Verordnung über den Marty’schen Stipendienfonds,yes,,de,cantons/gl/IV_E_5
+gl/7301,III I/5,Tarif für die Entschädigung der öffentlichen Verteidigung und der unentgeltlichen Rechtsvertretung,yes,,de,cantons/gl/III_I_5
+gl/7303,VI C/4/1,Gebührentarif für die Einwohnerkontrollen,no,2019-05-01,de,cantons/gl/VI_C_4_1
+gl/7305,II D/3/1,Statuten der Lehrerversicherungskasse des Kantons Glarus,no,2008-02-25,de,cantons/gl/II_D_3_1
+gl/7306,VIII E/23/2,Verordnung über Beiträge an Bauten und Betriebseinrichtungen für Behinderte,yes,,de,cantons/gl/VIII_E_23_2
+gl/7307,IV B/4/5/2,Ausführungsbestimmungen zum Maturitätsreglement,no,2007-08-01,de,cantons/gl/IV_B_4_5_2
+gl/7308,V E/2,Verordnung über das Militärwesen,yes,,de,cantons/gl/V_E_2
+gl/7309,VIII E/21/3,Gesetz über die öffentliche Sozialhilfe,yes,,de,cantons/gl/VIII_E_21_3
+gl/7313,VII B/1/5,Verordnung über die Gebühren für die Bearbeitung der Baugesuche durch die kantonalen Instanzen,yes,,de,cantons/gl/VII_B_1_5
+gl/7315,VII B/532/5,Erteilung einer Nachkonzession zur Ausnützung der Wasserkräfte des Luchsingerbaches,yes,,de,cantons/gl/VII_B_532_5
+gl/7316,II C/4/1,Verordnung über die Besoldung der Lehrpersonen,no,2008-01-01,de,cantons/gl/II_C_4_1
+gl/7317,VIII B/22/3,Statuten für den Abwasserverband Sernftal,no,,de,cantons/gl/VIII_B_22_3
+gl/7319,IV G/5,"Beschluss über den Schutz der Seeuferlandschaft «Hüttenböschen» und «Seeflechsen», Gemeinde Mollis --> IV G/5/2",no,,de,cantons/gl/IV_G_5
+gl/7320,II A/6/1,Gesetz über das Personalwesen,yes,,de,cantons/gl/II_A_6_1
+gl/7322,IX D/5/2,Beschluss über den Beitritt des Kantons Glarus zum Konkordat vom 30. Juni 1964 betreffend das Landwirtschaftliche Technikum,no,,de,cantons/gl/IX_D_5_2
+gl/7323,VI C/1/1,Steuergesetz,yes,,de,cantons/gl/VI_C_1_1
+gl/7324,III B/4/1,Stiftungsverordnung,yes,,de,cantons/gl/III_B_4_1
+gl/7325,II C/2/2,Reglement über die Taggelder und Reiseentschädigungen der kantonalen Beamten und Angestellten,no,2007-01-01,de,cantons/gl/II_C_2_2
+gl/7326,I A/1/1,Verfassung des Kantons Glarus,yes,,de,cantons/gl/I_A_1_1
+gl/7327,IX B/22/8,Gebührentarif für Geldspiel- und Unterhaltungsautomaten sowie Spielsalons,yes,,de,cantons/gl/IX_B_22_8
+gl/7328,I C/21/3,Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz,yes,,de,cantons/gl/I_C_21_3/lexfind-7328
+gl/7329,VI C/1/5,Verordnung über die Quellensteuer natürlicher und juristischer Personen,yes,,de,cantons/gl/VI_C_1_5
+gl/7330,III B/2/2,Kantonale Ausführungsbestimmung zum Bundesgesetz vom 1. April 1949 über die Beschränkung der Kündigung von Anstellungsverhältnissen bei Militärdienst,no,2006-05-07,de,cantons/gl/III_B_2_2
+gl/7331,VIII A/322/1,Verordnung über die Entschädigung des Bereitschaftsdienstes für Hausgeburten und die Wochenbettbetreuung nach ambulanter Geburt,no,2025-01-01,de,cantons/gl/VIII_A_322_1/lexfind-7331
+gl/7332,IV B/4/11,Reglement für die Abschlussprüfung an der Fachmittelschule Glarus,no,2020-08-01,de,cantons/gl/IV_B_4_11
+gl/7333,III B/1/2,Gesetz über die Freihaltung des Geländes zur Ausübung des Skisportes,yes,,de,cantons/gl/III_B_1_2
+gl/7334,I F/2,"Verordnung zum Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen",yes,,de,cantons/gl/I_F_2
+gl/7335,IV B/71/2,Vereinbarung über die «Ost – Ostschweizer Fachhochschule»,yes,,de,cantons/gl/IV_B_71_2/lexfind-7335
+gl/7337,VIII B/3/4,Verordnung über die Erhebung einer Abgabe auf die Deponierung von Abfällen,yes,,de,cantons/gl/VIII_B_3_4
+gl/7339,III G/1,Gesetz über die Verwaltungsrechtspflege,yes,,de,cantons/gl/III_G_1
+gl/7342,II C/3/4,Beschluss über die Entschädigung der Angehörigen der Jagdverwaltung für die Benützung von privaten Motorfahrzeugen zu Dienstfahrten,no,2007-12-11,de,cantons/gl/II_C_3_4
+gl/7343,V A/11/7,Beschluss zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit --> V A/12/1/1,no,,de,cantons/gl/V_A_11_7
+gl/7344,VII B/532/8,Konzession für die Ausnützung der Wasserkräfte des Oberseetales im Elektrizitätswerk Näfels,yes,,de,cantons/gl/VII_B_532_8
+gl/7345,III C/10,Beschluss über den Beitritt des Kantons Glarus zum Konkordat über die Schiedsgerichtsbarkeit,no,2011-01-01,de,cantons/gl/III_C_10
+gl/7346,VI C/1/10,Verordnung über die Durchführung der pauschalen Steueranrechnung,yes,,de,cantons/gl/VI_C_1_10
+gl/7347,VIII D/21/4,Vollzugsverordnung zur eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung,no,2012-02-07,de,cantons/gl/VIII_D_21_4
+gl/7349,IV B/1/8,Beitritt des Kantons Glarus zum Konkordat über die Schulkoordination,yes,,de,cantons/gl/IV_B_1_8
+gl/7350,II C/1/1,Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals,yes,,de,cantons/gl/II_C_1_1
+gl/7353,IX D/2/1,Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht,no,2014-05-04,de,cantons/gl/IX_D_2_1
+gl/7355,VI C/4/6,Beschluss über die Hundetaxen,no,2014-01-01,de,cantons/gl/VI_C_4_6
+gl/7356,VI E/1/1,Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung vom 22. November 1973 über den Salzverkauf in der Schweiz,yes,,de,cantons/gl/VI_E_1_1
+gl/7357,IV G/11,"Beschluss über den Schutz der «Lochsite», Gemeinde Sool --> IV G/5/5",no,,de,cantons/gl/IV_G_11
+gl/7358,VI E/22/6,Beschluss über die Bannung des Gebietes Bergli–Bitziberg in der Gemeinde Glarus gegen jegliche Jagd,yes,,de,cantons/gl/VI_E_22_6
+gl/7360,IX C/1/3,Beschluss über die Erhebung von Beherbergungs- und Kurtaxen,no,2008-01-01,de,cantons/gl/IX_C_1_3
+gl/7361,VIII A/214/3,Personalreglement des Kantonsspitals Glarus,no,2011-06-01,de,cantons/gl/VIII_A_214_3
+gl/7362,IX B/21/2,Verordnung zum Ruhetagsgesetz,no,2014-09-01,de,cantons/gl/IX_B_21_2
+gl/7363,IV B/51/4,Schulordnung der Gewerblich-industriellen Berufsfachschule in Ziegelbrücke,yes,,de,cantons/gl/IV_B_51_4
+gl/7364,IX D/632/1,Beschluss betreffend den Vollzug der eidgenössischen Milchqualitätsverordnung,no,2015-01-01,de,cantons/gl/IX_D_632_1
+gl/7365,VIII D/13/2,"Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",yes,,de,cantons/gl/VIII_D_13_2
+gl/7368,VIII B/1/3,Einführungsgesetz zum Bundesgesetz über den Umweltschutz,yes,,de,cantons/gl/VIII_B_1_3
+gl/7369,IX D/1/3,Verordnung über die Förderung des ökologischen Ausgleichs,no,2015-01-01,de,cantons/gl/IX_D_1_3
+gl/7370,VI E/31/3,Verordnung über den Vollzug der Fischereigesetzgebung,yes,,de,cantons/gl/VI_E_31_3/lexfind-7370
+gl/7371,VII C/11/5,Mehrjahres-Strassenbauprogramm; Gewährung von Krediten für die Jahre 2010 bis 2019,yes,,de,cantons/gl/VII_C_11_5
+gl/7372,IV C/1/3,Reglement über die Weiterbildung der Lehrpersonen,yes,,de,cantons/gl/IV_C_1_3
+gl/7375,V D/1/6,Beschluss über den Beitritt der Kantonalen Sachversicherung zum Schweizerischen Pool für Erdbebenversicherung,yes,,de,cantons/gl/V_D_1_6
+gl/7377,IV B/51/7,Reglement über den Lehrlingsurlaub,no,2014-09-01,de,cantons/gl/IV_B_51_7
+gl/7378,VIII A/51/4,Verordnung über die Gebühren des Kantonschemikers,no,2018-01-01,de,cantons/gl/VIII_A_51_4
+gl/7379,IX D/1/1,"Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, über das bäuerliche Bodenrecht und über die landwirtschaftliche Pacht",yes,,de,cantons/gl/IX_D_1_1
+gl/7381,IX D/631/2,Verordnung betreffend die Ausübung des Viehhandels,no,2016-03-01,de,cantons/gl/IX_D_631_2
+gl/7383,IV B/6/1,Gesetz über die musikalische Bildung,yes,,de,cantons/gl/IV_B_6_1
+gl/7385,I D/24/2,Publikationsverordnung,yes,,de,cantons/gl/I_D_24_2
+gl/7388,III C/4,Beschluss über den Beitritt zum Konkordat vom 10. Dezember 1901 betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten,no,2011-01-01,de,cantons/gl/III_C_4
+gl/7389,VIII D/6/2/1,Verordnung über die Gebühren zum Arbeitsvermittlungsgesetz,yes,,de,cantons/gl/VIII_D_6_2_1
+gl/7390,III A/4,Gesetz über den Fristenlauf an Samstagen,no,2014-09-01,de,cantons/gl/III_A_4
+gl/7391,III D/2,Beschluss über den Beitritt des Kantons Glarus zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche,no,2011-01-01,de,cantons/gl/III_D_2
+gl/7392,III F/3,Verordnung über das Kantonsgefängnis vom 14. Mai 1996,yes,,de,cantons/gl/III_F_3
+gl/7395,VIII C/22/1,Verordnung über den Vollzug des Bundesgesetzes über die Heimarbeit,yes,,de,cantons/gl/VIII_C_22_1
+gl/7396,IV B/4/7,Verordnung über die Behandlung der Schulversäumnisse an der Kantonsschule,no,2019-08-01,de,cantons/gl/IV_B_4_7
+gl/7398,V F/1/3,Reglement über Organisation und Kostentragung der Anlagen und Einrichtungen des Zivilschutz-Sanitätsdienstes,no,2014-04-01,de,cantons/gl/V_F_1_3
+gl/7399,IX D/633/3,Verordnung über die Beseitigung von Tierkörpern,no,2014-01-01,de,cantons/gl/IX_D_633_3
+gl/7400,IV B/711/3,Verordnung über Organisation und Verfahren der Rekurskommission des interkantonalen Technikums Rapperswil (Ingenieurschule),no,2020-01-01,de,cantons/gl/IV_B_711_3
+gl/7401,IX B/22/7,"Verordnung über Spiel- und Musikautomaten, Spielsalons und Diskotheken",no,2021-01-01,de,cantons/gl/IX_B_22_7
+gl/7402,IV E/2,"Verordnung über Stipendien, Studiendarlehen und Schulgeldbeiträge",no,2012-08-01,de,cantons/gl/IV_E_2
+gl/7404,IV E/7,Reglement über die Ausrichtung von Stipendien und Studiendarlehen,no,2012-08-01,de,cantons/gl/IV_E_7
+gl/7405,IX A/4,Gesetz über die Standortförderung,yes,,de,cantons/gl/IX_A_4
+gl/7407,III A/2,Gerichtsorganisationsgesetz,yes,,de,cantons/gl/III_A_2
+gl/7408,III C/11,Konkordat über die Schiedsgerichtsbarkeit,no,2011-01-01,de,cantons/gl/III_C_11
+gl/7409,VIII A/52/1,"Verordnung über den Vollzug der Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände im Bereich des Schlachtens, der Fleischkontrolle sowie der Bestimmungen über das Schlachtgewicht",no,2018-01-01,de,cantons/gl/VIII_A_52_1
+gl/7411,VIII C/21/1,"Einführungsgesetz zu den bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Sicherheit von technischen Einrichtungen und Geräten",yes,,de,cantons/gl/VIII_C_21_1
+gl/7413,III B/2/4,Verordnung zum Einführungsgesetz zum Obligationenrecht und zum Einführungsgesetz zur Schweizerischen Zivilprozessordnung,yes,,de,cantons/gl/III_B_2_4
+gl/7416,IV G/1/3,Verordnung über den Vollzug der Natur- und Heimatschutzgesetzgebung,yes,,de,cantons/gl/IV_G_1_3
+gl/7417,IV G/3/1,Verordnung über den Arten- und Biotopschutz,yes,,de,cantons/gl/IV_G_3_1
+gl/7419,IV G/3/2,Einführungsgesetz zum Tierschutzgesetz und zum Tierseuchengesetz,yes,,de,cantons/gl/IV_G_3_2
+gl/7420,IV G/3/4,Beschluss über die Schaffung eines kantonalen Heckeninventars,no,2014-09-01,de,cantons/gl/IV_G_3_4
+gl/7422,IV G/5/5,"Beschluss über den Schutz der «Lochsite», Gemeinde Sool",yes,,de,cantons/gl/IV_G_5_5
+gl/7423,IX B/24/4,Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen,yes,,de,cantons/gl/IX_B_24_4
+gl/7424,IX B/25/8,Verordnung über den Vollzug des Bundesgesetzes über explosionsgefährliche Stoffe,yes,,de,cantons/gl/IX_B_25_8
+gl/7425,VIII A/214/4,Personalreglement für die Oberärzte am Kantonsspital Glarus,no,2011-06-01,de,cantons/gl/VIII_A_214_4
+gl/7427,VIII B/1/4/1,Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung,yes,,de,cantons/gl/VIII_B_1_4_1
+gl/7428,VIII D/21/5,Beschluss über den Vermögensanteil am anrechenbaren Einkommen für die Berechnung der individuellen Prämienverbilligung,no,2017-01-01,de,cantons/gl/VIII_D_21_5
+gl/7429,VII C/11/3/1,Verordnung über den Vollzug der Reklameverordnung,yes,,de,cantons/gl/VII_C_11_3_1
+gl/7430,VII D/4/2,Verordnung zum Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt und zum Gesetz über die Besteuerung der Wasserfahrzeuge,yes,,de,cantons/gl/VII_D_4_2
+gl/7432,VI C/2/4/1,Verordnung über den Vollzug der Vorschiften zur Wehrpflichtersatzabgabe,no,2024-12-10,de,cantons/gl/VI_C_2_4_1
+gl/7433,VI E/211/4,Verordnung über den Vollzug der Jagdgesetzgebung,yes,,de,cantons/gl/VI_E_211_4
+gl/7435,VI E/212/3,Verordnung über die Jagdhunde,yes,,de,cantons/gl/VI_E_212_3
+gl/7437,II B/1/1,Beschluss über den Beitritt zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich,yes,,de,cantons/gl/II_B_1_1
+gl/7439,II C/4/3,Verordnung über die Einreihung der Lehrpersonen in die Lohnbänder,yes,,de,cantons/gl/II_C_4_3
+gl/7441,IV B/7/2,Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen,yes,,de,cantons/gl/IV_B_7_2
+gl/7442,IV F/1/1,Kulturfondsverordnung,yes,,de,cantons/gl/IV_F_1_1
+gl/7444,IV G/1/2,Kantonale Natur- und Heimatschutzverordnung,yes,,de,cantons/gl/IV_G_1_2
+gl/7446,IV G/2/1,Verordnung über die Gewährung von Kantons- und Gemeindebeiträgen im Bereich Denkmalpflege und Ortsbildschutz,yes,,de,cantons/gl/IV_G_2_1
+gl/7447,IV G/5/3,Beschluss über den Schutz des Amphibienlaichgebietes «Feldbach» Mollis,yes,,de,cantons/gl/IV_G_5_3
+gl/7448,IX B/21/3,Verordnung über den Vollzug des Ruhetagsgesetzes,yes,,de,cantons/gl/IX_B_21_3
+gl/7449,IV G/5/6,Beschluss über den Schutz des Äschensees in Elm,yes,,de,cantons/gl/IV_G_5_6
+gl/7450,IX B/24/3,Gesamtschweizerisches Geldspielkonkordat,yes,,de,cantons/gl/IX_B_24_3
+gl/7451,IX D/633/4,Verordnung über die Bezeichnung und Nutzung des Hunderegisters (Hundedatenbank),no,2014-01-01,de,cantons/gl/IX_D_633_4
+gl/7453,VII B/532/16,Konzession zur Ausnützung der Wasserkraft des Löntsch unterhalb des NOK-Kraftwerkes am Löntsch bis zur ehemaligen Wasserfassung des Dorfbaches Netstal,yes,,de,cantons/gl/VII_B_532_16
+gl/7454,VII B/55/3,Organisationsreglement zum Linthkonkordat,yes,,de,cantons/gl/VII_B_55_3
+gl/7455,VII B/55/5,Verordnung über die Benutzung der Strassen des Linthwerkes,yes,,de,cantons/gl/VII_B_55_5
+gl/7456,IV G/5/1,Beschluss über den Schutz der Torfstichseen und ihrer Umgebung,yes,,de,cantons/gl/IV_G_5_1
+gl/7457,IV G/5/4,Beschluss über den Schutz des Auenobjektes «Hinter Klöntal»,yes,,de,cantons/gl/IV_G_5_4
+gl/7458,II A/3/3,Verordnung über die Organisation des Regierungsrates und der Verwaltung,yes,,de,cantons/gl/II_A_3_3
+gl/7460,VI E/211/5,Beschluss über die Auszahlung von Prämien für erlegte Füchse und Steinmarder,no,2014-09-01,de,cantons/gl/VI_E_211_5
+gl/7461,VII B/6/1/1,Verordnung zum Gesetz über die öffentlich-rechtlichen Verhältnisse am Walensee,yes,,de,cantons/gl/VII_B_6_1_1
+gl/7462,VII D/11/6,Verordnung über den kantonalen Lawinenwarndienst,no,2025-07-01,de,cantons/gl/VII_D_11_6
+gl/7463,VI A/1/4,Verordnung über die Durchführung der gegenseitigen Unterstützungspflicht,no,2011-01-01,de,cantons/gl/VI_A_1_4
+gl/7464,VI A/1/2/1,Verordnung über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden,yes,,de,cantons/gl/VI_A_1_2_1/lexfind-7464
+gl/7466,IX E/1/2,Verordnung zum kantonalen Waldgesetz,yes,,de,cantons/gl/IX_E_1_2
+gl/7467,VII B/531/1/1,Kompetenzdelegation für die Konzessionierung neuer oder erweiterter Kleinwasserkraftwerke,yes,,de,cantons/gl/VII_B_531_1_1
+gl/7468,VI E/211/6,Verordnung über den Vollzug der Gesetzgebung zur Regulierung von Steinwildbeständen,yes,,de,cantons/gl/VI_E_211_6
+gl/7469,IX D/2/8,Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über das bäuerlichen Bodenrecht und des Einführungsgesetzes zum Bundesgesetz über die landwirtschaftlichen Pacht,no,2015-01-01,de,cantons/gl/IX_D_2_8
+gl/7470,II B/1/2,Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich,yes,,de,cantons/gl/II_B_1_2
+gl/7471,VI E/212/2,Verordnung über die Jagdausbildung,yes,,de,cantons/gl/VI_E_212_2
+gl/7472,VI E/212/1,Verordnung über die Eignungsprüfung für Jäger,no,2013-05-01,de,cantons/gl/VI_E_212_1
+gl/7473,VI E/211/3,Verordnung über die Verhütung und Vergütung von Wildschäden,yes,,de,cantons/gl/VI_E_211_3
+gl/7475,VI E/211/2,Verordnung zum kantonalen Jagdgesetz,yes,,de,cantons/gl/VI_E_211_2
+gl/7476,IV G/1/1,Gesetz über den Natur- und Heimatschutz,yes,,de,cantons/gl/IV_G_1_1
+gl/7478,IV G/3/3,Verordnung über den Schutz der Pilze,yes,,de,cantons/gl/IV_G_3_3
+gl/7479,IV G/4/1,Verordnung über Ausgrabungen und Funde,yes,,de,cantons/gl/IV_G_4_1
+gl/7482,VIII C/21/1/1,"Verordnung über den Vollzug der bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Produktesicherheit",yes,,de,cantons/gl/VIII_C_21_1_1
+gl/7485,VIII D/6/5,Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih sowie des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung,yes,,de,cantons/gl/VIII_D_6_5
+gl/7486,VIII E/25/5,Verordnung über die Beiträge aus dem Fonds für psychisch Kranke,yes,,de,cantons/gl/VIII_E_25_5
+gl/7487,VII C/11/1/1,Verordnung zum Strassengesetz,yes,,de,cantons/gl/VII_C_11_1_1
+gl/7490,VII C/11/9/1,Verordnung über den Vollzug der Verordnung über Fuss- und Wanderwege,yes,,de,cantons/gl/VII_C_11_9_1
+gl/7491,VII D/11/5,Beschluss über die Erhebung von Ordnungsbussen durch nichtuniformierte Angestellte der Kantonspolizei,no,2020-01-01,de,cantons/gl/VII_D_11_5
+gl/7492,VI A/1/4/1,Beschluss über die Durchführung der gegenseitigen Unterstützungspflicht,no,2011-01-01,de,cantons/gl/VI_A_1_4_1
+gl/7494,VI E/211/1,Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel,yes,,de,cantons/gl/VI_E_211_1
+gl/7495,VII B/55/4,Verordnung über den Schutz und die Nutzung der Anlagen des Linthwerkes,yes,,de,cantons/gl/VII_B_55_4
+gl/7496,IV G/5/2,"Beschluss über den Schutz der Seeuferlandschaft «Hüttenböschen» und «Seeflechsen», Gemeinde Mollis",yes,,de,cantons/gl/IV_G_5_2
+gl/7501,II A/7/2,Verordnung zum Archivgesetz,no,2023-01-01,de,cantons/gl/II_A_7_2
+gl/7502,I C/23/3,Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz,yes,,de,cantons/gl/I_C_23_3
+gl/7504,VIII A/1/1,Gesetz über das Gesundheitswesen,yes,,de,cantons/gl/VIII_A_1_1
+gl/7506,III B/7/1,Verordnung über die Gebühren im Zivilrecht,yes,,de,cantons/gl/III_B_7_1
+gl/7508,II A/6/2,Personalverordnung,yes,,de,cantons/gl/II_A_6_2
+gl/7510,II E/3,Weisung zur Umsetzung der Gemeindestrukturreform,no,2011-01-01,de,cantons/gl/II_E_3
+gl/7512,IV B/51/2,Verordnung über die Berufsbildung,no,2019-08-01,de,cantons/gl/IV_B_51_2
+gl/7513,III D/1/1,Verordnung zum Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs,yes,,de,cantons/gl/III_D_1_1
+gl/7514,VIII D/21/6,Beschluss über den Grenzbetrag für die individuelle Prämienverbilligung für Kinder sowie junge Erwachsene,no,2012-01-01,de,cantons/gl/VIII_D_21_6
+gl/7516,III F/4/1,Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen,yes,,de,cantons/gl/III_F_4_1
+gl/7517,V C/1/5,Tarif für die Verrechnung von Feuerwehreinsatzkosten,no,2014-01-01,de,cantons/gl/V_C_1_5
+gl/7518,VII E/1/4,Interkantonale Vereinbarung über den Vollzug der privaten Kontrolle im Energiebereich --> VII E/2,no,,de,cantons/gl/VII_E_1_4
+gl/7519,III B/4/2/2,Verfahrensrechtliche Bestimmungen der Ostschweizer BVG- und Stiftungsaufsicht,yes,,de,cantons/gl/III_B_4_2_2
+gl/7521,III B/4/1/1,Gebührentarif für die Aufsicht über Einrichtungen der beruflichen Vorsorge und Stiftungen,no,2012-01-01,de,cantons/gl/III_B_4_1_1
+gl/7522,III B/4/2/1,"Gebührenreglement der BVG- und Stiftungsaufsicht Tessin, Ostschweiz und Zürich",yes,,de,cantons/gl/III_B_4_2_1
+gl/7524,III B/3/3,Reglement über die Eignungsprüfung über Beurkundung und Beglaubigung,yes,,de,cantons/gl/III_B_3_3
+gl/7525,IV B/51/3,Verordnung über die Berufsfachschulen und den Vollzug in der Berufsbildung,no,2019-08-01,de,cantons/gl/IV_B_51_3
+gl/7527,IV B/51/9/1,Schulordnung der Pflegeschule Glarus,no,2022-08-01,de,cantons/gl/IV_B_51_9_1
+gl/7528,IV B/51/9/3,Promotionsordnung der Pflegeschule Glarus für den Ausbildungsgang zur Fachangestellten Gesundheit FAGE,no,2022-12-06,de,cantons/gl/IV_B_51_9_3
+gl/7530,IV B/51/9/2,Promotionsordnung für die Ausbildung zur dipl. Pflegefachfrau HF oder zum dipl. Pflegefachmann HF an der Pflegeschule Glarus,no,2022-08-01,de,cantons/gl/IV_B_51_9_2
+gl/7531,IV B/33/1,Interkantonale Vereinbarung über die Harmonisierung der obligatorischen Schule,yes,,de,cantons/gl/IV_B_33_1
+gl/7533,IV B/31/9,Verordnung über die Sportschule,no,2019-08-01,de,cantons/gl/IV_B_31_9
+gl/7534,IV B/711/2/1,Verwaltungsvereinbarung über die Folgen des Austritts des Kantons Zürich aus der Vereinbarung über die Hochschule Rapperswil,no,2016-10-01,de,cantons/gl/IV_B_711_2_1
+gl/7537,VIII D/21/1/1,Verordnung über den Vollzug des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung,no,2022-01-01,de,cantons/gl/VIII_D_21_1_1
+gl/7540,VIII A/4/1,Verordnung über den Vollzug der eidgenössischen Heil- und Betäubungsmittelgesetzgebung,yes,,de,cantons/gl/VIII_A_4_1
+gl/7542,VIII A/3/1,Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung,yes,,de,cantons/gl/VIII_A_3_1
+gl/7544,V A/11/4,Verordnung über die Vergütung von Inkonvenienzen bei der Kantonspolizei,yes,,de,cantons/gl/V_A_11_4
+gl/7545,VII B/532/18,Konzession für die Ausnützung der Wasserkräfte am Sernf zwischen dem Äschen in Elm und dem oberen Erlen in Matt,no,,de,cantons/gl/VII_B_532_18
+gl/7546,IV G/1/4,Verordnung über den Fonds für Natur- und Landschaftsschutz,yes,,de,cantons/gl/IV_G_1_4
+gl/7547,III B/3/2,Verordnung über Beurkundung und Beglaubigung mit Gebührentarif,yes,,de,cantons/gl/III_B_3_2
+gl/7548,VIII C/23/1,Verordnung über den Vollzug des Bundesgesetzes über Massnahmen zur Bekämpfung der Schwarzarbeit,yes,,de,cantons/gl/VIII_C_23_1
+gl/7550,VIII A/62/2,Vollziehungsverordnung zum kantonalen Vollziehungsgesetz vom 6. Mai 1934 über die Massnahmen gegen die Tuberkulose,no,,de,cantons/gl/VIII_A_62_2
+gl/7551,V A/12/2,Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,yes,,de,cantons/gl/V_A_12_2
+gl/7552,V A/12/1/1,Beschluss zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit,no,2014-09-01,de,cantons/gl/V_A_12_1_1
+gl/7554,VIII A/214/5,Reglement über die Inkonvenienzen am Kantonsspital Glarus,no,2011-06-01,de,cantons/gl/VIII_A_214_5
+gl/7555,V A/12/1,Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit,yes,,de,cantons/gl/V_A_12_1
+gl/7556,VII B/532/17,Konzession für die Ausnützung der Wasserkraft des Ennendaner Dorfbaches in der Bleiche Ennenda,yes,,de,cantons/gl/VII_B_532_17
+gl/7558,VIII C/33/2,Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven,yes,,de,cantons/gl/VIII_C_33_2
+gl/7560,II A/7/3,Richtlinien für die Aktenführung,no,2023-01-01,de,cantons/gl/II_A_7_3
+gl/7562,VII A/2/1,Einführungsgesetz zum Geoinformationsgesetz,yes,,de,cantons/gl/VII_A_2_1
+gl/7564,IV G/5/7,"Beschluss über den Schutz des Hochplateaus Mutten, Gemeinde Linthal",no,2018-01-01,de,cantons/gl/IV_G_5_7
+gl/7566,IX D/633/5,Verordnung über die Viehsteuer,yes,,de,cantons/gl/IX_D_633_5
+gl/7568,VI A/2/1,Gesetz über den Finanzausgleich zwischen dem Kanton und den Gemeinden,yes,,de,cantons/gl/VI_A_2_1
+gl/7581,VII E/1/2/1,Verordnung über den Vollzug der Energiegesetzgebung,yes,,de,cantons/gl/VII_E_1_2_1
+gl/7584,V D/2/1,Entschädigungsreglement für den Verwaltungsrat der Glarnersach,yes,,de,cantons/gl/V_D_2_1
+gl/7585,II D/2/2,Verordnung über die Teuerungszulagen für die Rentner und Sparmitglieder der Pensionskasse,yes,,de,cantons/gl/II_D_2_2
+gl/7587,V D/1/1,Gesetz über die Kantonale Sachversicherung Glarus,yes,,de,cantons/gl/V_D_1_1
+gl/7589,VII E/3,Verordnung über Rohrleitungsanlagen,yes,,de,cantons/gl/VII_E_3
+gl/7590,VII E/2,Interkantonale Vereinbarung über den Vollzug der privaten Kontrolle im Energiebereich,yes,,de,cantons/gl/VII_E_2
+gl/7591,V D/2/2,Verordnung über die Aufsicht des Regierungsrates bei der Kantonalen Sachversicherung,yes,,de,cantons/gl/V_D_2_2
+gl/7592,VII E/1/3/1,Verordnung über den Vollzug der Verordnung über den Energiefonds,yes,,de,cantons/gl/VII_E_1_3_1
+gl/7593,IX B/31/2,Verordnung über die Entschädigung der Staatsgarantie für die Kantonalbank,yes,,de,cantons/gl/IX_B_31_2
+gl/7595,V A/12/3,Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten,yes,,de,cantons/gl/V_A_12_3
+gl/7597,III C/1,Einführungsgesetz zur Schweizerischen Zivilprozessordnung,yes,,de,cantons/gl/III_C_1
+gl/7598,VI C/1/3,Verordnung über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit,yes,,de,cantons/gl/VI_C_1_3
+gl/7600,VII A/2/3,Verordnung zum Einführungsgesetz zum Geoinformationsgesetz,yes,,de,cantons/gl/VII_A_2_3
+gl/7602,IX D/621/1,Verordnung über den Weinbau,yes,,de,cantons/gl/IX_D_621_1
+gl/7603,VII A/2/5,Kantonale Verordnung über die amtliche Vermessung,yes,,de,cantons/gl/VII_A_2_5
+gl/7604,V C/1/6,Reglement über die Besoldung und Entschädigung von Feuerwehrdienstleistenden,no,2014-01-01,de,cantons/gl/V_C_1_6
+gl/7606,VII B/532/19,Konzession für die Ausnützung der Wasserkraft der Linth in Mitlödi zwischen der Ennetlinthbrücke und dem Linthkrumm (Seidendruckerei),yes,,de,cantons/gl/VII_B_532_19
+gl/7607,IV G/5/8,"Beschluss über den Schutz des Rieterwaldes, Mollis",yes,,de,cantons/gl/IV_G_5_8
+gl/7608,IV E/1/1,Gesetz über die Ausbildungs- und Schulgeldbeiträge,yes,,de,cantons/gl/IV_E_1_1
+gl/7610,IV B/11/6,Weisung zur Schulzahnpflege,yes,,de,cantons/gl/IV_B_11_6
+gl/7612,IV B/11/5,Weisung zur Schulgesundheitspflege,yes,,de,cantons/gl/IV_B_11_5
+gl/7613,VII D/12/4,Verordnung über das ökologische Rabattsystem der Verkehrssteuern,yes,,de,cantons/gl/VII_D_12_4
+gl/7614,IV E/1/3,Verordnung über die Ausbildungs- und Schulgeldbeiträge,yes,,de,cantons/gl/IV_E_1_3
+gl/7616,III B/1/6,Verordnung über die Kindes- und Erwachsenenschutzbehörde,yes,,de,cantons/gl/III_B_1_6
+gl/7618,VII A/2/4,"Verordnung über die Gebühren für Zugang, Abgabe und Nutzung von Geodaten und Geodiensten",yes,,de,cantons/gl/VII_A_2_4
+gl/7619,IV C/2/4,Verordnung zur Beurteilung und Förderung der Lehrpersonen,yes,,de,cantons/gl/IV_C_2_4
+gl/7620,VII E/2/1,Zusatzvereinbarung zur Interkantonalen Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich,yes,,de,cantons/gl/VII_E_2_1
+gl/7621,II C/1/4,Richtlinie Bewilligung von Nebenbeschäftigungen,no,2014-07-01,de,cantons/gl/II_C_1_4
+gl/7623,V A/12/1/2,Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit,yes,,de,cantons/gl/V_A_12_1_2
+gl/7625,V A/12/2/1,Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen,yes,,de,cantons/gl/V_A_12_2_1
+gl/7626,V A/12/3/1,Beitritt zur Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten,yes,,de,cantons/gl/V_A_12_3_1
+gl/7627,IX D/633/6,Verordnung über die obligatorische Moderhinke-Sanierung (Klauenfäule) der Schafbestände im Kanton Glarus,no,2024-10-01,de,cantons/gl/IX_D_633_6
+gl/7628,VII B/532/21,Konzession für die Ausnützung der Wasserkraft des Brummbaches zwischen den Höhenkoten 1450 und 1250 m ü.M. in Braunwald,yes,,de,cantons/gl/VII_B_532_21
+gl/7629,VII B/532/20,Konzession für die Ausnützung der Wasserkraft des Sernf bzw. der Linth zwischen der Au in Schwanden und dem Linthkrumm in Mitlödi,yes,,de,cantons/gl/VII_B_532_20
+gl/7630,IV C/2/5,Berufsauftrag für die Lehrpersonen ab der Sekundarstufe II und des Brückenangebotes,yes,,de,cantons/gl/IV_C_2_5
+gl/7631,IV B/31/9/1,Schulordnung der Sportschule,no,2020-08-01,de,cantons/gl/IV_B_31_9_1
+gl/7632,VII A/1/3,Kantonaler Richtplan Glarus 2018 - Text,yes,,de,cantons/gl/VII_A_1_3
+gl/7633,VII A/1/4,Kantonaler Richtplan Glarus 2018 - Plan,yes,,de,cantons/gl/VII_A_1_4
+gl/7634,V G/2,Verordnung zum Gesetz über den Bevölkerungsschutz,yes,,de,cantons/gl/V_G_2
+gl/7635,V H/1,Einführungsgesetz zum Bundesgesetz über die wirtschaftliche Landesversorgung,yes,,de,cantons/gl/V_H_1
+gl/7636,V G/1,Gesetz über den Bevölkerungsschutz,yes,,de,cantons/gl/V_G_1
+gl/7638,V H/4,Verordnung zum Einführungsgesetz zum Bundesgesetz über die wirtschaftliche Landesversorgung,yes,,de,cantons/gl/V_H_4
+gl/7639,IV E/10,Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen,yes,,de,cantons/gl/IV_E_10
+gl/7640,VIII E/25/6,Sozialfondsverordnung,yes,,de,cantons/gl/VIII_E_25_6
+gl/7642,III F/1/1,Kantonale Ordnungsbussenverordnung,yes,,de,cantons/gl/III_F_1_1
+gl/7645,V C/1/7,Präventionsreglement,yes,,de,cantons/gl/V_C_1_7
+gl/7646,V C/4/3,Kaminfegerreglement,yes,,de,cantons/gl/V_C_4_3
+gl/7647,V F/2,Verordnung zum Gesetz über den Zivilschutz,yes,,de,cantons/gl/V_F_2
+gl/7648,IX D/633/8,Weisung über die Entsorgungsbeiträge für Nutztierhalter,yes,,de,cantons/gl/IX_D_633_8
+gl/7650,VII B/532/22,Konzession für die Ausnützung der Wasserkraft der Linth zwischen der Einmündung des Brummbaches und der Einmündung der Schüttenrunse,yes,,de,cantons/gl/VII_B_532_22
+gl/7651,VII B/532/23,Konzession für die Ausnützung der Wasserkraft der Linth zwischen der Einmündung des Kraftwerks Legler in Diesbach und der Einmündung der Rufirunse,yes,,de,cantons/gl/VII_B_532_23
+gl/7653,VII A/1/5,Kantonaler Richtplan Teilbereich Energie,no,2016-06-01,de,cantons/gl/VII_A_1_5
+gl/7654,IV G/1/7,Verordnung über die Naturschutzbewirtschaftungsbeiträge,yes,,de,cantons/gl/IV_G_1_7
+gl/7655,VI C/1/7/1,"Verordnung über Zinsen, Skonti und Bezugslimiten für die Kantons- und Gemeindesteuern",yes,,de,cantons/gl/VI_C_1_7_1
+gl/7656,VII B/532/25,Konzession für die Ausnützung der Wasserkraft des Tschudibergbachs und des Brummbachs unterhalb einer Höhe von 1200 m ü.M. bis zur bisherigen Fassung der Spinnerei Linthal am Brummbach und der Quelle auf der Brächalp auf der Höhe von 1227 m ü.M.,yes,,de,cantons/gl/VII_B_532_25
+gl/7657,VII B/532/24,Konzession für die Ausnützung der Wasserkraft des Oberdorfbachs unterhalb der Bleiche in Glarus,yes,,de,cantons/gl/VII_B_532_24
+gl/7658,IX D/1/4,Verordnung über die Erhebung von Gebühren für landwirtschaftliche Beratungen des Kantons Glarus,yes,,de,cantons/gl/IX_D_1_4
+gl/7659,VIII A/61/2,Verordnung über den Vollzug des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen,yes,,de,cantons/gl/VIII_A_61_2
+gl/7661,VI E/211/7,Verordnung über die Gebühren für Dienstleistungen der Jagd- und Fischereibehörden,yes,,de,cantons/gl/VI_E_211_7
+gl/7662,VI E/212/4,Verordnung über den Nachweis der Treffsicherheit,yes,,de,cantons/gl/VI_E_212_4
+gl/7663,IX E/1/3,Verordnung zum Schutz vor Naturgefahren,yes,,de,cantons/gl/IX_E_1_3
+gl/7664,VIII A/3/2,Beitritt zur Interkantonalen Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen,yes,,de,cantons/gl/VIII_A_3_2
+gl/7665,IV B/711/4,Vereinbarung über die Hochschule Rapperswil,no,2020-01-01,de,cantons/gl/IV_B_711_4
+gl/7666,V D/2/3,Personalreglement Glarnersach,yes,,de,cantons/gl/V_D_2_3
+gl/7668,VII B/532/26,"Konzession für die Ausnützung der Wasserkraft des unteren Mühlebachs unterhalb der Höhe 809,50 Meter über Meer bis zum Ausgleichsbecken der SN Energie in Engi-Vorderdorf",yes,,de,cantons/gl/VII_B_532_26
+gl/7669,II E/2/1,Korporationsverordnung,yes,,de,cantons/gl/II_E_2_1
+gl/7670,IV B/51/2/1,Verordnung über die Steuerung und die Aufgaben in der Berufsbildung,yes,,de,cantons/gl/IV_B_51_2_1
+gl/7671,VIII A/51/2,Verordnung über den Vollzug des eidgenössischen Lebensmittelgesetzes und des eidgenössischen Chemikaliengesetzes,yes,,de,cantons/gl/VIII_A_51_2
+gl/7672,I C/12/4,Verordnung zum Kantonalen Bürgerrechtsgesetz,yes,,de,cantons/gl/I_C_12_4
+gl/7673,I D/22/3,Verordnung über die politischen Rechte,yes,,de,cantons/gl/I_D_22_3
+gl/7675,VI E/22/8,Verordnung über das Jagdverbot bei den Fabrikweihern in Niederurnen,yes,,de,cantons/gl/VI_E_22_8
+gl/7676,IX D/631/4,Interkantonale Vereinbarung zur Aufhebung des Viehhandelskonkordats (Interkantonale Übereinkunft über den Viehhandel vom 13. September 1943),yes,,de,cantons/gl/IX_D_631_4
+gl/7677,VI D/4,Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen,yes,,de,cantons/gl/VI_D_4
+gl/7678,VIII A/1/4,Interkantonale Vereinbarung über die hochspezialisierte Medizin,yes,,de,cantons/gl/VIII_A_1_4
+gl/7679,VIII D/21/7,Ostschweizer Spitalvereinbarung,yes,,de,cantons/gl/VIII_D_21_7
+gl/7681,VIII A/3/10,Verordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren über die Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie,yes,,de,cantons/gl/VIII_A_3_10
+gl/7682,VIII A/3/8,Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz,yes,,de,cantons/gl/VIII_A_3_8
+gl/7684,VIII A/3/9,Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen,yes,,de,cantons/gl/VIII_A_3_9
+gl/7685,VIII A/3/6,Verordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren zum Register über die Gesundheitsfachpersonen NAREG,yes,,de,cantons/gl/VIII_A_3_6
+gl/7687,VIII A/3/7,Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren,yes,,de,cantons/gl/VIII_A_3_7
+gl/7688,VII B/532/27,Erneuerung der Konzession sowie der Nachkonzession für die Ausnützung der Wasserkraft des Luchsingerbachs ab 1104 Meter über Meer bis zur Einmündung in die Linth,yes,,de,cantons/gl/VII_B_532_27
+gl/7689,VIII D/21/8,Ergänzungsvereinbarung zur Ostschweizer Spitalvereinbarung,yes,,de,cantons/gl/VIII_D_21_8
+gl/7690,IX B/24/5,Zusatzvereinbarung zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten,no,2021-01-01,de,cantons/gl/IX_B_24_5
+gl/7691,IV B/1/5,Verordnung über das kantonale Bildungsangebot,yes,,de,cantons/gl/IV_B_1_5
+gl/7692,IV B/7/3,Interkantonale Vereinbarung über den schweizerischen Hochschulbereich,yes,,de,cantons/gl/IV_B_7_3
