@@ -70,12 +70,12 @@ def _bar(r: dict, part: str, word: str) -> str:
     p, name = r[part], _name(r["label"])
     segs = []
     for cls, what, v in (("a", "Native, in the corpus", p["native"]), ("b", "Native, located", p["located"]),
-                         ("c", "PDF only", p["pdf"])):
+                         ("d", "Tagged PDF", p["tagged"]), ("c", "PDF only", p["pdf"] - p["tagged"])):
         if v:
             segs.append(f'<i class="{cls}" style="flex-grow:{v}" tabindex="0" data-tip="{e(name)}, {word}|{_n(v)} files'
                         f'|{what}|{sources.share(v, p["files"])} of {_n(p["files"])}"></i>')
     return f'<div class="bar" role="img" aria-label="{e(name)}, {word}: {_n(p["native"])} native in the corpus, ' \
-           f'{_n(p["located"])} native located, {_n(p["pdf"])} PDF only">{"".join(segs)}</div>'
+           f'{_n(p["located"])} native located, {_n(p["tagged"])} tagged PDF, {_n(p["pdf"] - p["tagged"])} PDF only">{"".join(segs)}</div>'
 
 
 def _details(r: dict, entries: list[dict]) -> str:
@@ -107,7 +107,7 @@ def source_rows(rs: list[dict], meta: dict) -> str:
             cells += (f'<td class="n g">{_n(r[part]["files"])}</td><td class="n p">{now}</td><td class="n p">{reach}</td>'
                       f'<td class="b {part}">{_bar(r, part, word)}</td>')
         out.append(
-            f'<tbody{" class=fed" if fed else ""} data-label="{e(r["label"])}" data-pdf="{cur["pdf"]}" data-files="{r["files"]}" '
+            f'<tbody{" class=fed" if fed else ""} data-label="{e(r["label"])}" data-pdf="{cur["pdf"] - cur["tagged"]}" data-files="{r["files"]}" '
             f'data-native="{(cur["native"] + cur["located"]) / cur["files"]:.5f}"><tr class="sum">'
             f'<th scope="row"><button type="button" class="dn" aria-expanded="true" aria-controls="{did}" '
             f'title="{e(_name(r["label"]))}: show sources">{_flag(r["label"], 22)}{e(r["label"])}</button></th>'
@@ -119,12 +119,12 @@ def source_rows(rs: list[dict], meta: dict) -> str:
 def _whole(t: dict, title: str, note: str) -> str:
     n = t["files"]
     segs = "".join(
-        f'<i class="{cls}" style="flex:{v} 1 0" tabindex="0" data-tip="{title}|{mark}{_n(v)} files|{what}">{sources.share(v, n)}</i>'
+        f'<i class="{cls}" style="flex:{v} 1 0" tabindex="0" data-tip="{title}|{mark}{_n(v)} files|{what}|{sources.share(v, n)}">{sources.share(v, n) if v / n > .04 else ""}</i>'
         for cls, what, mark, v in (("a", "Native, in the corpus", "", t["native"]), ("b0", "Native, located", "~", t["located"]),
-                                   ("c0", "PDF only", "~", t["pdf"])) if v)
+                                   ("d", "Tagged PDF", "~", t["tagged"]), ("c0", "PDF only", "~", t["pdf"] - t["tagged"])) if v)
     return (f'<div class="w"><p><b>{title}</b> <span>{note} {_n(n)} files.</span></p>'
             f'<div class="whole" role="img" aria-label="{title}: {_n(t["native"])} files native in the corpus, about '
-            f'{_n(t["located"])} native located, about {_n(t["pdf"])} PDF only">{segs}</div></div>')
+            f'{_n(t["located"])} native located, about {_n(t["tagged"])} tagged PDF, about {_n(t["pdf"] - t["tagged"])} PDF only">{segs}</div></div>')
 
 
 def render() -> str:
@@ -140,9 +140,10 @@ def render() -> str:
              p_text=sources.share(t["files"] - t["native"], t["files"]).replace(" %", ""),
              whole=_whole(cur, "Law in force", "The version of each act that applies today.")
              + _whole(past, "Past law", "Every earlier version, and every repealed act."),
-             cur_pdf=_n(cur["pdf"]), gap4=", ".join(
-                 f"{_name(r['label'])} {_n(r['current']['pdf'])}"
-                 for r in sorted(rs, key=lambda r: -r["current"]["pdf"])[:4]))
+             cur_pdf=_n(cur["pdf"]), cur_tagged=_n(cur["tagged"]), cur_plain=_n(cur["pdf"] - cur["tagged"]),
+             cur_struct=sources.share(cur["files"] - cur["pdf"] + cur["tagged"], cur["files"]).replace(" ", "&nbsp;"),
+             gap4=", ".join(f"{_name(r['label'])} {_n(r['current']['pdf'] - r['current']['tagged'])}"
+                            for r in sorted(rs, key=lambda r: r["current"]["tagged"] - r["current"]["pdf"])[:4]))
     for k, p in (("cur", cur), ("past", past)):
         v.update({f"{k}_files": _n(p["files"]), f"{k}_now": sources.share(p["native"], p["files"]).replace(" ", "&nbsp;"),
                   f"{k}_reach": sources.share(p["native"] + p["located"], p["files"]).replace(" ", "&nbsp;")})

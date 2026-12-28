@@ -27,10 +27,20 @@
    "name": "LexWork portal",
    "url": "https://www.gesetzessammlung.sg.ch",
    "scope": "AG AI AR BL BS FR GL LU NW OW SG SH SO TG UR VS ZG",
-   "format": "XHTML",
+   "format": "JSON tree, XHTML",
    "period": "most law in force, many past",
    "status": "located",
-   "note": "64 of 64 past versions listed as structured came back complete (16 cantons tested)."
+   "note": "One request per version returns a tree of titles, articles and paragraphs, each with its own id. 86 past versions tried on six portals: 69 have the tree, exactly those the portal lists as structured."
+  },
+  {
+   "id": "chlexml",
+   "name": "CHLexML files, Internet Archive",
+   "url": "https://web.archive.org/web/2021*/https://www.belex.sites.be.ch/frontend/versions/*",
+   "scope": "BE",
+   "format": "CHLexML (Swiss XML standard for laws), German and French",
+   "period": "captured 2018–2022",
+   "status": "located",
+   "note": "112 files from the former Bern portal. One opened: articles, dates and both languages are marked. The LexWork portals no longer offer this download (four tested)."
   },
   {
    "id": "vd",
@@ -120,7 +130,7 @@
    "format": "PDF",
    "period": "all versions",
    "status": "in the corpus",
-   "note": "Text layer only."
+   "note": "The corpus holds the text layer."
   },
   {
    "id": "lexifina",
@@ -187,6 +197,16 @@
    "past": {
     "files": 2750,
     "how": "projected"
+   },
+   "tagged": {
+    "current": [
+     12,
+     12
+    ],
+    "past": [
+     23,
+     25
+    ]
    }
   },
   "cantons/vs": {
@@ -200,6 +220,12 @@
    "past": {
     "files": 1695,
     "how": "projected"
+   },
+   "tagged": {
+    "past": [
+     11,
+     25
+    ]
    }
   },
   "cantons/sg": {
@@ -213,6 +239,12 @@
    "past": {
     "files": 2648,
     "how": "projected"
+   },
+   "tagged": {
+    "past": [
+     12,
+     25
+    ]
    }
   },
   "cantons/ag": {
@@ -226,6 +258,16 @@
    "past": {
     "files": 2634,
     "how": "projected"
+   },
+   "tagged": {
+    "current": [
+     5,
+     6
+    ],
+    "past": [
+     12,
+     25
+    ]
    }
   },
   "cantons/lu": {
@@ -239,6 +281,16 @@
    "past": {
     "files": 1624,
     "how": "projected"
+   },
+   "tagged": {
+    "current": [
+     6,
+     6
+    ],
+    "past": [
+     11,
+     25
+    ]
    }
   },
   "cantons/bs": {
@@ -252,6 +304,12 @@
    "past": {
     "files": 2215,
     "how": "projected"
+   },
+   "tagged": {
+    "past": [
+     5,
+     25
+    ]
    }
   },
   "cantons/bl": {
@@ -265,6 +323,12 @@
    "past": {
     "files": 2722,
     "how": "projected"
+   },
+   "tagged": {
+    "past": [
+     1,
+     25
+    ]
    }
   },
   "cantons/zg": {
@@ -278,6 +342,16 @@
    "past": {
     "files": 1873,
     "how": "projected"
+   },
+   "tagged": {
+    "current": [
+     0,
+     4
+    ],
+    "past": [
+     5,
+     25
+    ]
    }
   },
   "cantons/tg": {
@@ -291,6 +365,12 @@
    "past": {
     "files": 1191,
     "how": "projected"
+   },
+   "tagged": {
+    "past": [
+     6,
+     25
+    ]
    }
   },
   "cantons/so": {
@@ -304,6 +384,16 @@
    "past": {
     "files": 722,
     "how": "projected"
+   },
+   "tagged": {
+    "current": [
+     0,
+     12
+    ],
+    "past": [
+     2,
+     25
+    ]
    }
   },
   "cantons/gl": {
@@ -317,6 +407,12 @@
    "past": {
     "files": 1474,
     "how": "projected"
+   },
+   "tagged": {
+    "past": [
+     5,
+     25
+    ]
    }
   },
   "cantons/ar": {
@@ -330,6 +426,16 @@
    "past": {
     "files": 874,
     "how": "projected"
+   },
+   "tagged": {
+    "current": [
+     0,
+     10
+    ],
+    "past": [
+     1,
+     25
+    ]
    }
   },
   "cantons/ur": {
@@ -343,6 +449,12 @@
    "past": {
     "files": 69,
     "how": "projected"
+   },
+   "tagged": {
+    "past": [
+     16,
+     25
+    ]
    }
   },
   "cantons/ow": {
@@ -356,6 +468,16 @@
    "past": {
     "files": 1605,
     "how": "projected"
+   },
+   "tagged": {
+    "current": [
+     12,
+     12
+    ],
+    "past": [
+     9,
+     25
+    ]
    }
   },
   "cantons/nw": {
@@ -369,6 +491,12 @@
    "past": {
     "files": 927,
     "how": "projected"
+   },
+   "tagged": {
+    "past": [
+     9,
+     25
+    ]
    }
   },
   "cantons/sh": {
@@ -382,6 +510,12 @@
    "past": {
     "files": 326,
     "how": "projected"
+   },
+   "tagged": {
+    "past": [
+     2,
+     25
+    ]
    }
   },
   "cantons/ai": {
@@ -395,6 +529,12 @@
    "past": {
     "files": 342,
     "how": "projected"
+   },
+   "tagged": {
+    "past": [
+     10,
+     25
+    ]
    }
   },
   "cantons/vd": {
@@ -407,6 +547,12 @@
    "past": {
     "files": 2527,
     "how": "upper"
+   },
+   "tagged": {
+    "past": [
+     0,
+     25
+    ]
    }
   },
   "cantons/ge": {
@@ -430,7 +576,13 @@
      "url": "https://web.archive.org/web/2010*/https://www.ge.ch/legislation/rsg/f/*",
      "note": "Counted in the archive index: pages captured while the version was in force. Redirect stubs left out."
     }
-   ]
+   ],
+   "tagged": {
+    "past": [
+     5,
+     25
+    ]
+   }
   },
   "cantons/ne": {
    "source": "ne",
@@ -453,7 +605,13 @@
      "url": "https://web.archive.org/web/2010*/http://rsn.ne.ch/*",
      "note": "Counted in the archive index: pages captured while the version was in force. 7 of 8 pages opened held the matching text."
     }
-   ]
+   ],
+   "tagged": {
+    "past": [
+     12,
+     25
+    ]
+   }
   },
   "cantons/ti": {
    "source": "ti",
@@ -476,7 +634,13 @@
      "url": "https://web.archive.org/web/2020*/https://www3.ti.ch/CAN/RLeggi/*",
      "note": "Counted in the archive index: pages captured while the version was in force. 3 of 3 pages opened held the matching text."
     }
-   ]
+   ],
+   "tagged": {
+    "past": [
+     6,
+     25
+    ]
+   }
   },
   "cantons/zh": {
    "source": "odat",
@@ -497,7 +661,13 @@
       ""
      ]
     }
-   ]
+   ],
+   "tagged": {
+    "past": [
+     24,
+     25
+    ]
+   }
   },
   "cantons/be": {
    "source": "",
@@ -535,8 +705,26 @@
      ],
      "url": "https://web.archive.org/web/2010*/http://www.sta.be.ch/belex/*",
      "note": "Counted in the archive index: pages captured while the version was in force. German and French, mostly 2002–2013. 11 of 12 pages opened held the law text."
+    },
+    {
+     "source": "chlexml",
+     "files": [
+      "",
+      ""
+     ],
+     "note": ""
     }
-   ]
+   ],
+   "tagged": {
+    "current": [
+     54,
+     60
+    ],
+    "past": [
+     5,
+     25
+    ]
+   }
   },
   "cantons/gr": {
    "source": "",
@@ -574,25 +762,57 @@
      ],
      "note": "Matched by act, language and date; includes 166 Italian and Romansh files in force. An academic snapshot from about 2021–2023."
     }
-   ]
+   ],
+   "tagged": {
+    "current": [
+     118,
+     120
+    ],
+    "past": [
+     18,
+     25
+    ]
+   }
   },
   "cantons/ju": {
    "source": "",
-   "basis": "The portal publishes PDFs only. The archived former portal could not be checked yet.",
+   "basis": "The portal publishes PDFs only.",
    "portal": {
-    "name": "No native source",
-    "url": "",
-    "format": "",
-    "status": "none found"
+    "name": "Official portal",
+    "url": "https://rsju.jura.ch",
+    "format": "PDF",
+    "status": "PDF only"
    },
    "current": {
-    "files": 0,
-    "how": "exact"
+    "files": 337,
+    "how": "projected"
    },
    "past": {
-    "files": 0,
-    "how": "exact"
-   }
+    "files": 853,
+    "how": "projected"
+   },
+   "tagged": {
+    "current": [
+     60,
+     60
+    ],
+    "past": [
+     10,
+     25
+    ]
+   },
+   "label": "Archived former portal",
+   "more": [
+    {
+     "source": "archive",
+     "files": [
+      "~337",
+      "~853"
+     ],
+     "url": "https://web.archive.org/web/2008*/http://rsju.jura.ch/extranet/groups/public/documents/rsju_page/*",
+     "note": "Counted in the archive index: pages captured while the version was in force. HTML with a named style for every title, margin note, article and list item. Nine pages compared: 82 to 95 % word match; in the three checked line by line the rest was page furniture and footnote marks."
+    }
+   ]
   },
   "cantons/sz": {
    "source": "",
@@ -610,6 +830,16 @@
    "past": {
     "files": 0,
     "how": "exact"
+   },
+   "tagged": {
+    "current": [
+     18,
+     60
+    ],
+    "past": [
+     6,
+     25
+    ]
    }
   }
  }

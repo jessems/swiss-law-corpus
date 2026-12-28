@@ -130,7 +130,8 @@ class Dashboard(unittest.TestCase):
         for r in sources.rows():
             self.assertEqual(r["native"] + r["located"] + r["pdf"], r["files"], r["label"])
             self.assertGreaterEqual(min(r["native"], r["located"], r["pdf"]), 0, r["label"])
-            for k in ("files", "native", "located", "pdf"):
+            self.assertTrue(0 <= r["tagged"] <= r["pdf"], r["label"])
+            for k in ("files", "native", "located", "pdf", "tagged"):
                 self.assertEqual(r["current"][k] + r["past"][k], r[k], r["label"])
 
     def test_current_is_newest_version_of_acts_in_force(self):

@@ -90,7 +90,8 @@ Standard library only (plus `pdftotext` from poppler for PDFs). Tests: `python3 
 * All federal law in force comes from XML. Cantonal law and most past versions still come from PDFs. Structured
   files (XML, HTML, Word) have been located for part of them, including most cantonal law in force, but are not
   used yet: [SOURCES.md](SOURCES.md), from the hand-kept survey in `data/sources.json`.
-* LexFind's copies are PDFs: the cantonal texts are the PDFs' text layer, without Markdown structure,
+* LexFind's copies are PDFs: the cantonal texts are the PDFs' text layer, without Markdown structure
+  (many of the PDFs carry structure tags, which are not read yet),
   and a version LexFind never saw is missing. LexFind is run by the Institut du Fédéralisme with the
   cantons, but it is not the cantons' official publication.
 * Fedlex publishes consolidated versions from the time its electronic collection starts; acts amended

@@ -8,8 +8,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23191919'/%3E%3Cpath d='M8 9h16M8 16h16M8 23h9' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
 <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
 <style>
-:root{color-scheme:light;--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--line:#e7e7e7;--base:#c2c2c2;--a:#257de0;--b:#f47230;--c:#00b894;--track:#cce3fd;--good:#006c10;--link:#1757ac}
-:root[data-theme=dark]{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#303030;--base:#474747;--a:#338ced;--b:#e76624;--c:#00a888;--track:#0e3d7e;--good:#53c556;--link:#84b9f3}
+:root{color-scheme:light;--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--line:#e7e7e7;--base:#c2c2c2;--a:#257de0;--b:#f47230;--c:#00b894;--d:#8a63d2;--track:#cce3fd;--good:#006c10;--link:#1757ac}
+:root[data-theme=dark]{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#303030;--base:#474747;--a:#338ced;--b:#e76624;--c:#00a888;--d:#9b78e0;--track:#0e3d7e;--good:#53c556;--link:#84b9f3}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -53,7 +53,7 @@ nav button{font:inherit;font-size:14px;color:var(--ink2);background:none;border:
 .gap{margin:18px 0 0;color:var(--ink2);font-size:15px;max-width:80ch}
 .whole{display:flex;gap:2px;height:28px;margin:0 0 12px}
 .whole i{border-radius:4px;color:#fff;font:600 13px/28px system-ui,sans-serif;padding-left:9px;min-width:2px;white-space:nowrap}
-.a{background:var(--a)}.b0,.bar .b{background:var(--b)}.c0,.bar .c{background:var(--c)}
+.a{background:var(--a)}.b0,.bar .b{background:var(--b)}.c0,.bar .c{background:var(--c)}.d{background:var(--d)}
 .legend{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0 0 28px;padding:0;list-style:none;font-size:14px}
 .legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:8px;vertical-align:-1px}
 .legend span{color:var(--ink2)}
@@ -119,9 +119,9 @@ footer{border-top:1px solid var(--line);padding:32px 0 64px;color:var(--ink2);fo
 <h2>Sources: {{cur_reach}} of the law in force within reach in native format</h2>
 <p class="sub">Native means the publisher's own structured file (XML, HTML or Word, with articles and paragraphs marked), or a copy of it kept by others. Law in force matters most, so it is counted apart from past law: {{cur_now}} of it is native today, federal law completely. Of past law it is {{past_now}}, and about {{past_reach}} once the files we have located are in.</p>
 {{whole}}
-<ul class="legend"><li><i class="a"></i>Native, in the corpus</li><li><i class="b0"></i>Native, located but not downloaded</li><li><i class="c0"></i>PDF only</li></ul>
-<p class="gap first">About {{cur_pdf}} files of law in force are known only as PDF. Most are in four cantons: {{gap4}}.</p>
-<div class="tools"><label for="sort">Sort cantons by</label><select id="sort"><option value="label">Name</option><option value="pdf">Most PDF-only law in force</option><option value="native">Highest native % in force, with located</option><option value="files">Most files</option></select><button type="button" id="all" aria-expanded="false">Open all</button></div>
+<ul class="legend"><li><i class="a"></i>Native, in the corpus</li><li><i class="b0"></i>Native, located but not downloaded</li><li><i class="d"></i>Tagged PDF, law in force</li><li><i class="c0"></i>PDF only</li></ul>
+<p class="gap first">About {{cur_pdf}} files of law in force have no native file we know of. In about {{cur_tagged}} of them the PDF is tagged: paragraphs, tables and footnotes, and often headings, are marked inside the file. That would bring law in force to about {{cur_struct}} with structure. About {{cur_plain}} files remain, mostly in {{gap4}}. Many past PDFs are tagged too; open a domain to see its sample.</p>
+<div class="tools"><label for="sort">Sort cantons by</label><select id="sort"><option value="label">Name</option><option value="pdf">Most untagged PDF-only law in force</option><option value="native">Highest native % in force, with located</option><option value="files">Most files</option></select><button type="button" id="all" aria-expanded="false">Open all</button></div>
 <p class="hint">Open a domain to see its sources, links and how each figure was obtained. Located files would replace PDFs we already hold, so a domain's sources overlap.</p>
 <div class="scroll" tabindex="0" role="region" aria-label="Sources by domain"><table class="dom" id="by-domain">
 <thead><tr class="grp"><td></td><th scope="colgroup" colspan="4" class="g">Law in force</th><th scope="colgroup" colspan="4" class="g">Past law</th><td></td></tr>
@@ -129,12 +129,12 @@ footer{border-top:1px solid var(--line);padding:32px 0 64px;color:var(--ink2);fo
 {{rows}}
 <tfoot><tr><th scope="row">Total</th><td class="n g">{{cur_files}}</td><td class="n">{{cur_now}}</td><td class="n">~{{cur_reach}}</td><td></td><td class="n g">{{past_files}}</td><td class="n">{{past_now}}</td><td class="n">~{{past_reach}}</td><td></td><td></td></tr></tfoot>
 </table></div>
-<p class="gap">A file is one version of one act in one language. Figures marked ~ are projections from a survey on {{surveyed}}. Federal PDFs come from Fedlex, cantonal PDFs from LexFind. All files together hold {{t_articles}} article headings; the same article counts once per version and language. On the LexWork portals, 64 of 64 past versions listed as structured came back complete (16 cantons tested).</p>
+<p class="gap">A file is one version of one act in one language. Figures marked ~ are projections from a survey on {{surveyed}}. Federal PDFs come from Fedlex, cantonal PDFs from LexFind. All files together hold {{t_articles}} article headings; the same article counts once per version and language. On the LexWork portals, 64 of 64 past versions listed as structured came back complete (16 cantons tested). Tagged shares come from random samples.</p>
 </div></section>
 
 <section id="pdf"><div class="wrap">
 <h2>When there is only a PDF</h2>
-<p class="sub">Today {{n_text}} files ({{p_text}} %) hold text taken from a PDF. The words are there, but the structure is not. The same passage of the Data Protection Act (Art. 4 and 5, version of 7 July 2025), from both formats:</p>
+<p class="sub">Today {{n_text}} files ({{p_text}} %) hold text taken from a PDF. The words are there, but the structure is lost. The same passage of the Data Protection Act (Art. 4 and 5, version of 7 July 2025), from both formats:</p>
 <div class="cmp">
 <figure><figcaption><b>From XML</b> <span>headings, articles and lists are marked</span></figcaption><pre>- e. Bundesbehörden: betreffend die Bearbeitung von Personendaten im Rahmen einer rechtsprechenden Tätigkeit […]
 
@@ -170,9 +170,10 @@ natürliche Person beziehen;</pre></figure>
 <li><span class="when now">In use</span><b>Label it</b><p>Each file carries <code>format: "pdf"</code> and its source URL. The tables on <code>main</code> keep the PDF's SHA-256, so every text can be traced to the file it came from.</p></li>
 <li><span class="when now">In use</span><b>Record scans as missing</b><p>A PDF without a text layer is marked <code>absent</code>. We do not run OCR or fill the gap with guesses.</p></li>
 <li><span class="when next">Planned, 1</span><b>Replace it with a native file</b><p>Where a native source holds the same version, matched by act and date, that file replaces the PDF text. Law in force comes first, starting with LexWork for 17 cantons.</p></li>
-<li><span class="when next">Planned, 2</span><b>Borrow structure from official XML</b><p>For federal law, match each passage to the act's later XML, or to the original and amending acts, and copy the markup where the words agree. In a test on 70 German versions, a median of 80 % of the text matched word for word. The PDF stays the authority on wording.</p></li>
-<li><span class="when next">Planned, 3</span><b>Read the page layout</b><p>For what is left, use font, size and position to find articles, paragraphs and footnotes. Results are scored against acts that exist in both formats.</p></li>
-<li><span class="when next">Planned, 4</span><b>Say where structure came from</b><p>Each file will state whether its structure is official, borrowed, inferred or absent. If a check fails, such as a gap in article numbers, the plain text stays.</p></li>
+<li><span class="when next">Planned, 2</span><b>Read the tags inside the PDF</b><p>Word and LibreOffice can store paragraphs, tables, footnotes and often headings in the PDF itself. Reading those tags gave back all 163 articles, with the right number and heading, in 12 acts from Basel-Stadt and Zug that also exist in native form.</p></li>
+<li><span class="when next">Planned, 3</span><b>Borrow structure from official XML</b><p>For federal law, match each passage to the act's later XML, or to the original and amending acts, and copy the markup where the words agree. In a test on 70 German versions, a median of 80 % of the text matched word for word. The PDF stays the authority on wording.</p></li>
+<li><span class="when next">Planned, 4</span><b>Read the page layout</b><p>For what is left, use font, size and position to find articles, paragraphs and footnotes. Results are scored against acts that exist in both formats.</p></li>
+<li><span class="when next">Planned, 5</span><b>Say where structure came from</b><p>Each file will state whether its structure is official, read from PDF tags, borrowed, inferred or absent. If a check fails, such as a gap in article numbers, the plain text stays.</p></li>
 </ol>
 
 <div class="two"><div><h3>What PDF text is good for today</h3><ul><li>Full-text search and reading</li><li>Seeing which versions exist and when they applied</li><li>Comparing versions line by line, with some noise</li></ul></div>
