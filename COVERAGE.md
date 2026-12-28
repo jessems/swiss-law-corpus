@@ -7,7 +7,7 @@ Files: one per version and language; *absent* means the source has only a scan w
 
 | Source | Acts | in force | in force with text | Versions | with text | Files pending | failed | absent | Last full sync |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| Federal (Fedlex) | 17347 | 5105 | 5105 (100.0 %) | 29197 | 29197 (100.0 %) | 0 | 0 | 0 | 2026-12-27 |
+| Federal (Fedlex) | 17347 | 5105 | 5105 (100.0 %) | 29197 | 29197 (100.0 %) | 0 | 0 | 0 | 2026-12-28 |
 | ZH | 1381 | 945 | 945 (100.0 %) | 4326 | 4326 (100.0 %) | 0 | 0 | 0 | 2026-12-27 |
 | BE | 1131 | 712 | 712 (100.0 %) | 4393 | 4393 (100.0 %) | 0 | 0 | 1 | 2026-12-27 |
 | LU | 1059 | 630 | 630 (100.0 %) | 3919 | 3919 (100.0 %) | 0 | 0 | 0 | 2026-12-27 |
