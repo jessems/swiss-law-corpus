@@ -99,7 +99,7 @@ def source_rows(rs: list[dict], meta: dict) -> str:
     out = []
     for r, entries in sources.by_domain(meta, rs):
         fed = r["src"] == "fedlex"
-        src = "Fedlex XML, Word files" if fed else names.get(r["source"], "None usable yet")
+        src = "Fedlex XML, Word files" if fed else names.get(r["source"]) or r["other"] or "None usable yet"
         cur, did = r["current"], "src-" + r["label"].lower()
         cells = ""
         for part, word in PARTS:
