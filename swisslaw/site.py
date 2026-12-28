@@ -83,10 +83,11 @@ def source_rows(rs: list[dict], names: dict) -> str:
         if r["src"] == "fedlex":
             src = "Fedlex XML, " + src
         fed = r["src"] == "fedlex"
+        now, reach = sources.native_shares(r)
         out.append(
             f'<tr{" class=fed" if fed else ""} data-label="{e(r["label"])}" data-pdf="{r["pdf"]}" data-files="{r["files"]}" '
             f'data-native="{(r["native"] + r["located"]) / r["files"]:.5f}">'
-            f'<th scope="row" title="{e(_name(r["label"]))}"><span class="dn">{_flag(r["label"], 22)}{e(r["label"])}</span></th><td class="n">{_k(r["articles"] or 0)}</td><td class="n">{_n(r["files"])}</td>'
+            f'<th scope="row" title="{e(_name(r["label"]))}"><span class="dn">{_flag(r["label"], 22)}{e(r["label"])}</span></th><td class="n p">{now}</td><td class="n p">{reach}</td><td class="n">{_k(r["articles"] or 0)}</td><td class="n">{_n(r["files"])}</td>'
             f'<td class="b">{_bar(r)}</td><td class="n">{_n(r["native"])}</td><td class="n">{sources.approx(r)}</td>'
             f'<td class="n">{"" if r["exact"] else "~"}{_n(r["pdf"])}</td>'
             f'<td class="s">{e(src)}</td></tr>')
@@ -99,6 +100,8 @@ def _source_list(meta: dict, rs: list[dict]) -> str:
     for r, es in sources.by_domain(meta, rs):
         name = _name(r["label"])
         full = f"<small>{e(name)}</small>" if name != r["label"] else ""
+        now, reach = sources.native_shares(r)
+        full += f'<small class="nat">Native: <b>{now}</b> today<br><b>{reach}</b> with located</small>'
         head = (f'<th scope="rowgroup" rowspan="{len(es)}"><span class="dn">{_flag(r["label"], 28)}'
                 f'<span>{e(r["label"])}{full}</span></span></th>')
         for n, s in enumerate(es):

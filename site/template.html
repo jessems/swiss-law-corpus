@@ -60,8 +60,8 @@ th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vert
 tbody tr:last-child>*{border-bottom:0}
 thead th{font-weight:500;color:var(--ink2);font-size:13px;vertical-align:bottom;white-space:nowrap}
 .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.dom td.b{min-width:220px;width:26%}
-.dom td.s{min-width:190px}
+.dom td.b{min-width:170px;width:20%}.dom td.p{font-weight:600}
+.dom td.s{min-width:150px}
 .dom th[scope=row]{position:sticky;left:0;background:var(--surface);z-index:1}
 .dom .fed>*{border-bottom:2px solid var(--base)}
 .dom tfoot td,.dom tfoot th{border-top:2px solid var(--ink);border-bottom:0;font-weight:600}
@@ -72,6 +72,7 @@ thead th{font-weight:500;color:var(--ink2);font-size:13px;vertical-align:bottom;
 .src .dn{align-items:flex-start}
 .src td{min-width:104px;border-bottom:0}.src td.nm{min-width:150px}.src td:last-child{min-width:280px;color:var(--ink2)}
 .src tbody th{position:sticky;left:0;z-index:1;background:var(--surface);min-width:112px;border-bottom:0}.src tbody small{display:block;font-weight:400;color:var(--ink2);font-size:13px;line-height:1.3}
+.src tbody small.nat{margin-top:6px;white-space:nowrap}.src small.nat b{color:var(--ink);font-weight:600}
 .src tbody tr:first-child>*{border-top:1px solid var(--line)}.src thead th{border-bottom:0}
 .st{white-space:nowrap}.st:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;border:2px solid var(--ink2)}
 .st.in:before{background:var(--ink);border-color:var(--ink)}
@@ -91,7 +92,7 @@ ol.steps b{font-weight:600}ol.steps p{margin:0;color:var(--ink2)}
 footer{border-top:1px solid var(--line);padding:32px 0 64px;color:var(--ink2);font-size:14px}
 #tip{position:fixed;pointer-events:none;z-index:9;background:var(--surface);color:var(--ink);border:1px solid var(--base);border-radius:6px;padding:8px 11px;font-size:13px;line-height:1.45;box-shadow:0 4px 16px rgba(0,0,0,.14);max-width:260px}
 #tip[hidden]{display:none}#tip div{color:var(--ink2)}#tip div:nth-child(2){color:var(--ink);font-weight:600;font-size:15px}
-@media (max-width:800px){header{padding:48px 0 40px}.hero,.cmp,.two{grid-template-columns:1fr;gap:28px}.cmp pre{height:auto}.two{gap:0}ol.steps li{grid-template-columns:1fr;gap:4px}dl.stats{gap:14px}dd{font-size:21px}.wrap{padding:0 16px}.whole i{font-size:12px;padding-left:6px}}
+@media (max-width:800px){.src tbody th{position:static}header{padding:48px 0 40px}.hero,.cmp,.two{grid-template-columns:1fr;gap:28px}.cmp pre{height:auto}.two{gap:0}ol.steps li{grid-template-columns:1fr;gap:4px}dl.stats{gap:14px}dd{font-size:21px}.wrap{padding:0 16px}.whole i{font-size:12px;padding-left:6px}}
 </style>
 </head>
 <body>
@@ -118,11 +119,11 @@ footer{border-top:1px solid var(--line);padding:32px 0 64px;color:var(--ink2);fo
 <p class="sub">Native means the publisher's own structured file: XML, HTML or Word, with articles and paragraphs marked. Today {{p_native}} % of files come from one. We have located native files for about another {{p_located}} % and not downloaded them yet. For the rest we know only a PDF.</p>
 <div class="whole" role="img" aria-label="All files: {{t_native}} native in the corpus, about {{t_located}} native located, about {{t_pdf}} PDF only"><i class="a" style="flex:{{w_native}} 1 0">{{p_native}} %</i><i class="b0" style="flex:{{w_located}} 1 0">{{p_located}} %</i><i class="c0" style="flex:{{w_pdf}} 1 0">{{p_pdf}} %</i></div>
 <ul class="legend"><li><i class="a"></i>Native, in the corpus <span>{{t_native}}</span></li><li><i class="b0"></i>Native, located <span>~{{t_located}}</span></li><li><i class="c0"></i>PDF only <span>~{{t_pdf}}</span></li></ul>
-<div class="tools"><label for="sort">Sort cantons by</label><select id="sort"><option value="label">Name</option><option value="pdf">Most PDF-only files</option><option value="native">Largest native share</option><option value="files">Most files</option></select></div>
+<div class="tools"><label for="sort">Sort cantons by</label><select id="sort"><option value="label">Name</option><option value="pdf">Most PDF-only files</option><option value="native">Highest native % with located</option><option value="files">Most files</option></select></div>
 <div class="scroll" tabindex="0" role="region" aria-label="Sources by domain"><table class="dom">
-<thead><tr><th scope="col">Domain</th><th scope="col" class="n">Articles</th><th scope="col" class="n">Files</th><th scope="col">Share of files</th><th scope="col" class="n">Native,<br>in corpus</th><th scope="col" class="n">Native,<br>located</th><th scope="col" class="n">PDF only</th><th scope="col">Native source</th></tr></thead>
+<thead><tr><th scope="col">Domain</th><th scope="col" class="n">Native<br>today</th><th scope="col" class="n">Native with<br>located</th><th scope="col" class="n">Articles</th><th scope="col" class="n">Files</th><th scope="col">Share of files</th><th scope="col" class="n">Native files,<br>in corpus</th><th scope="col" class="n">Native files,<br>located</th><th scope="col" class="n">PDF only</th><th scope="col">Native source</th></tr></thead>
 <tbody id="rows">{{rows}}</tbody>
-<tfoot><tr><th scope="row">Total</th><td class="n">{{t_articles}}</td><td class="n">{{t_files}}</td><td></td><td class="n">{{t_native}}</td><td class="n">~{{t_located}}</td><td class="n">~{{t_pdf}}</td><td></td></tr></tfoot>
+<tfoot><tr><th scope="row">Total</th><td class="n">{{p_native}} %</td><td class="n">~{{p_reach}} %</td><td class="n">{{t_articles}}</td><td class="n">{{t_files}}</td><td></td><td class="n">{{t_native}}</td><td class="n">~{{t_located}}</td><td class="n">~{{t_pdf}}</td><td></td></tr></tfoot>
 </table></div>
 <p class="gap">A file is one version of one act in one language. Articles are headings counted in every version and language, so the same article counts many times. Figures marked ~ are projections from a survey on {{surveyed}}. Federal PDFs come from Fedlex, cantonal PDFs from LexFind. How each figure was obtained is in the next table.</p>
 

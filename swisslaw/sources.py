@@ -107,6 +107,18 @@ def by_domain(meta: dict, rs: list[dict]) -> list[tuple[dict, list[dict]]]:
     return out
 
 
+def share(a: int, b: int) -> str:
+    """Rounded percentage that shows 0 or 100 only when it is exactly that."""
+    p = round(100 * a / b) if b else 0
+    return f"{min(max(p, 1 if a else 0), 100 if a >= b else 99)} %"
+
+
+def native_shares(r: dict) -> tuple[str, str]:
+    """Share of a domain's files in native format: today, and once the located files are in."""
+    mark = "" if r["exact"] else "up to " if r["upper"] else "~"
+    return share(r["native"], r["files"]), mark + share(r["native"] + r["located"], r["files"])
+
+
 def write_md() -> None:
     meta = json.loads((store.DATA / "sources.json").read_text())
     names = {s["id"]: s["name"] for s in meta["sources"]}
@@ -117,15 +129,17 @@ def write_md() -> None:
            "*Native* is the publisher's own structured file (XML, HTML, Word). *Located* means we know where it is "
            "but have not downloaded it. A file is one version of one act in one language. Articles are headings "
            "counted over all versions and languages, so they are approximate and repeat.", "",
-           "| Domain | Articles | Files | Native, in the corpus | Native, located | PDF only | Native source |",
-           "|---|---:|---:|---:|---:|---:|---|"]
+           "| Domain | Articles | Files | Native today | Native with located files | Native, in the corpus | Native, located | PDF only | Native source |",
+           "|---|---:|---:|---:|---:|---:|---:|---:|---|"]
     for r in rs:
         src = names.get(r["source"], "none")
         if r["src"] == "fedlex":
             src = "Fedlex XML; " + src
-        out.append(f"| {r['label']} | {r['articles'] or 0:,} | {r['files']:,} | {r['native']:,} | {approx(r)} | "
+        out.append(f"| {r['label']} | {r['articles'] or 0:,} | {r['files']:,} | "
+                   f"{' | '.join(native_shares(r))} | {r['native']:,} | {approx(r)} | "
                    f"{'' if r['exact'] else '~'}{r['pdf']:,} | {src} |")
-    out.append(f"| **Total** | {t['articles']:,} | {t['files']:,} | {t['native']:,} ({100 * t['native'] / t['files']:.0f} %) | "
+    out.append(f"| **Total** | {t['articles']:,} | {t['files']:,} | {share(t['native'], t['files'])} | "
+               f"~{share(t['native'] + t['located'], t['files'])} | {t['native']:,} ({100 * t['native'] / t['files']:.0f} %) | "
                f"~{t['located']:,} ({100 * t['located'] / t['files']:.0f} %) | ~{t['pdf']:,} ({100 * t['pdf'] / t['files']:.0f} %) | |")
     out += ["", "## Every source, by domain", "", "Located files would replace PDFs already held, so the rows of a "
             "domain overlap.", "", "| Domain | Source | Format | Period | Files | Status | Note |",

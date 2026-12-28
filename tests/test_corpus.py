@@ -134,6 +134,9 @@ class Dashboard(unittest.TestCase):
         self.assertTrue(sources.pct(99999, 100000, 1).startswith("99.9"))
         self.assertTrue(sources.pct(5, 5, 1).startswith("100"))
 
+    def test_native_share(self):
+        self.assertEqual([sources.share(a, 1000) for a in (0, 1, 435, 999, 1000)], ["0 %", "1 %", "44 %", "99 %", "100 %"])
+
     def test_page_builds(self):
         page = site.render()
         self.assertNotIn("{{", page)
