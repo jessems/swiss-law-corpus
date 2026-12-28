@@ -142,6 +142,7 @@ class Dashboard(unittest.TestCase):
         self.assertEqual(len(flags), 27)
         for f in flags:
             self.assertTrue((store.ROOT / "site" / f).exists(), f)
+        self.assertEqual(page.count('scope="rowgroup"'), 27)
 
 
 if __name__ == "__main__":

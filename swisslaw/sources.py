@@ -80,6 +80,33 @@ def approx(r: dict) -> str:
     return ("up to " if r["upper"] else "" if r["exact"] else "~") + f"{r['located']:,}" if r["located"] else "0"
 
 
+def by_domain(meta: dict, rs: list[dict]) -> list[tuple[dict, list[dict]]]:
+    """Per domain, federal first: every source with its format, period, number of files, status and note."""
+    src = {s["id"]: s for s in meta["sources"]}
+
+    def entry(sid: str, files: str, note: str = "", url: str = "") -> dict:
+        s = src[sid]
+        return {"name": s["name"], "url": url or s["url"], "format": s["format"], "period": s["period"],
+                "status": s["status"], "files": files, "note": note or s["note"]}
+    out = []
+    for r in sorted(rs, key=lambda r: (r["src"] != "fedlex", r["label"])):
+        loc = meta["located"].get(r["src"], {})
+        held = f"{r['files'] - r['native']:,}"
+        if r["src"] == "fedlex":
+            es = [entry("fedlex-xml", f"{r['native']:,}"), entry("pdf-fedlex", held),
+                  entry("fedlex-word", approx(r), f"{r['basis']} {src['fedlex-word']['note']}"),
+                  entry("as", ""), entry("wayback", "")]
+        else:
+            es = [entry("pdf-lexfind", held)]
+            if r["source"]:
+                extra = " " + src["odat"]["note"] if r["source"] == "odat" else ""
+                es.append(entry(r["source"], approx(r), r["basis"] + extra, loc.get("url", "")))
+            elif "portal" in loc:
+                es.append({"period": "", "files": "", "note": r["basis"], **loc["portal"]})
+        out.append((r, es))
+    return out
+
+
 def write_md() -> None:
     meta = json.loads((store.DATA / "sources.json").read_text())
     names = {s["id"]: s["name"] for s in meta["sources"]}
@@ -90,17 +117,22 @@ def write_md() -> None:
            "*Native* is the publisher's own structured file (XML, HTML, Word). *Located* means we know where it is "
            "but have not downloaded it. A file is one version of one act in one language. Articles are headings "
            "counted over all versions and languages, so they are approximate and repeat.", "",
-           "| Domain | Articles | Files | Native, in the corpus | Native, located | PDF only | Native source | Basis |",
-           "|---|---:|---:|---:|---:|---:|---|---|"]
+           "| Domain | Articles | Files | Native, in the corpus | Native, located | PDF only | Native source |",
+           "|---|---:|---:|---:|---:|---:|---|"]
     for r in rs:
         src = names.get(r["source"], "none")
         if r["src"] == "fedlex":
             src = "Fedlex XML; " + src
         out.append(f"| {r['label']} | {r['articles'] or 0:,} | {r['files']:,} | {r['native']:,} | {approx(r)} | "
-                   f"{'' if r['exact'] else '~'}{r['pdf']:,} | {src} | {r['basis']} |")
+                   f"{'' if r['exact'] else '~'}{r['pdf']:,} | {src} |")
     out.append(f"| **Total** | {t['articles']:,} | {t['files']:,} | {t['native']:,} ({100 * t['native'] / t['files']:.0f} %) | "
-               f"~{t['located']:,} ({100 * t['located'] / t['files']:.0f} %) | ~{t['pdf']:,} ({100 * t['pdf'] / t['files']:.0f} %) | | |")
-    out += ["", "## The sources", "", "| Source | Covers | Format | Period | Status | Note |", "|---|---|---|---|---|---|"]
-    out += [f"| [{s['name']}]({s['url']}) | {s['scope']} | {s['format']} | {s['period']} | {s['status']} | {s['note']} |"
-            for s in meta["sources"]]
+               f"~{t['located']:,} ({100 * t['located'] / t['files']:.0f} %) | ~{t['pdf']:,} ({100 * t['pdf'] / t['files']:.0f} %) | |")
+    out += ["", "## Every source, by domain", "", "Located files would replace PDFs already held, so the rows of a "
+            "domain overlap.", "", "| Domain | Source | Format | Period | Files | Status | Note |",
+            "|---|---|---|---|---:|---|---|"]
+    for r, es in by_domain(meta, rs):
+        for n, s in enumerate(es):
+            name = f"[{s['name']}]({s['url']})" if s["url"] else s["name"]
+            out.append(f"| {'**' + r['label'] + '**' if not n else ''} | {name} | {s['format']} | {s['period']} | "
+                       f"{s['files']} | {s['status']} | {s['note']} |")
     (store.ROOT / "SOURCES.md").write_text("\n".join(out) + "\n")

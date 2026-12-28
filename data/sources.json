@@ -8,7 +8,7 @@
    "url": "https://www.fedlex.admin.ch",
    "scope": "Federal",
    "format": "Akoma Ntoso XML",
-   "period": "every version since 2021, some earlier",
+   "period": "all since 2021, some earlier",
    "status": "in the corpus",
    "note": "Converted to Markdown with headings, articles, paragraphs, lists, tables and footnotes."
   },
@@ -24,11 +24,11 @@
   },
   {
    "id": "lexwork",
-   "name": "LexWork portals",
+   "name": "LexWork portal",
    "url": "https://www.gesetzessammlung.sg.ch",
    "scope": "AG AI AR BL BS FR GL LU NW OW SG SH SO TG UR VS ZG",
    "format": "XHTML",
-   "period": "current and many past versions",
+   "period": "current, many past",
    "status": "located",
    "note": "64 of 64 past versions listed as structured came back complete (16 cantons tested)."
   },
@@ -38,7 +38,7 @@
    "url": "https://prestations.vd.ch/pub/blv-publication/",
    "scope": "VD",
    "format": "HTML with Akoma Ntoso classes",
-   "period": "current and past versions",
+   "period": "current and past",
    "status": "located",
    "note": "One past version opened."
   },
@@ -78,7 +78,7 @@
    "url": "https://www.odat.ch/en/api-license-en.html",
    "scope": "ZH",
    "format": "Markdown, HTML (CC BY 4.0)",
-   "period": "current and past versions",
+   "period": "current and past",
    "status": "located",
    "note": "An independent, unofficial edition. We will ask its operators before any bulk download."
   },
@@ -134,103 +134,120 @@
    "source": "lexwork",
    "files": 2880,
    "exact": false,
-   "basis": "Projected from 341 of 1,631 acts read on the portal."
+   "basis": "Projected from 341 of 1,631 acts read on the portal.",
+   "url": "https://bdlf.fr.ch"
   },
   "cantons/vs": {
    "source": "lexwork",
    "files": 2513,
    "exact": false,
-   "basis": "Projected from 80 of 945 acts read on the portal."
+   "basis": "Projected from 80 of 945 acts read on the portal.",
+   "url": "https://lex.vs.ch"
   },
   "cantons/sg": {
    "source": "lexwork",
    "files": 3230,
    "exact": false,
-   "basis": "Projected from 349 of 1,414 acts read on the portal."
+   "basis": "Projected from 349 of 1,414 acts read on the portal.",
+   "url": "https://www.gesetzessammlung.sg.ch"
   },
   "cantons/ag": {
    "source": "lexwork",
    "files": 3066,
    "exact": false,
-   "basis": "Projected from 300 of 983 acts read on the portal."
+   "basis": "Projected from 300 of 983 acts read on the portal.",
+   "url": "https://gesetzessammlungen.ag.ch"
   },
   "cantons/lu": {
    "source": "lexwork",
    "files": 1497,
    "exact": false,
-   "basis": "Projected from 184 of 1,059 acts read on the portal."
+   "basis": "Projected from 184 of 1,059 acts read on the portal.",
+   "url": "https://srl.lu.ch"
   },
   "cantons/bs": {
    "source": "lexwork",
    "files": 1828,
    "exact": false,
-   "basis": "Projected from 359 of 1,529 acts read on the portal."
+   "basis": "Projected from 359 of 1,529 acts read on the portal.",
+   "url": "https://www.gesetzessammlung.bs.ch"
   },
   "cantons/bl": {
    "source": "lexwork",
    "files": 3583,
    "exact": false,
-   "basis": "Projected from 128 of 1,178 acts read on the portal."
+   "basis": "Projected from 128 of 1,178 acts read on the portal.",
+   "url": "https://bl.clex.ch"
   },
   "cantons/zg": {
    "source": "lexwork",
    "files": 2544,
    "exact": false,
-   "basis": "Projected from 144 of 924 acts read on the portal."
+   "basis": "Projected from 144 of 924 acts read on the portal.",
+   "url": "https://bgs.zg.ch"
   },
   "cantons/tg": {
    "source": "lexwork",
    "files": 1515,
    "exact": false,
-   "basis": "Projected from 63 of 625 acts read on the portal."
+   "basis": "Projected from 63 of 625 acts read on the portal.",
+   "url": "https://www.rechtsbuch.tg.ch"
   },
   "cantons/so": {
    "source": "lexwork",
    "files": 470,
    "exact": false,
-   "basis": "Projected from 952 of 1,202 acts read on the portal."
+   "basis": "Projected from 952 of 1,202 acts read on the portal.",
+   "url": "https://bgs.so.ch"
   },
   "cantons/gl": {
    "source": "lexwork",
    "files": 1918,
    "exact": false,
-   "basis": "Projected from 156 of 779 acts read on the portal. Old versions not tested yet."
+   "basis": "Projected from 156 of 779 acts read on the portal. Old versions not tested yet.",
+   "url": "https://gesetze.gl.ch"
   },
   "cantons/ar": {
    "source": "lexwork",
    "files": 1059,
    "exact": false,
-   "basis": "Projected from 94 of 459 acts read on the portal."
+   "basis": "Projected from 94 of 459 acts read on the portal.",
+   "url": "https://ar.clex.ch"
   },
   "cantons/ur": {
    "source": "lexwork",
    "files": 553,
    "exact": false,
-   "basis": "Projected from 379 of 493 acts read on the portal."
+   "basis": "Projected from 379 of 493 acts read on the portal.",
+   "url": "https://rechtsbuch.ur.ch"
   },
   "cantons/ow": {
    "source": "lexwork",
    "files": 2177,
    "exact": false,
-   "basis": "Projected from 478 of 900 acts read on the portal."
+   "basis": "Projected from 478 of 900 acts read on the portal.",
+   "url": "https://gdb.ow.ch"
   },
   "cantons/nw": {
    "source": "lexwork",
    "files": 1440,
    "exact": false,
-   "basis": "Projected from 435 of 815 acts read on the portal."
+   "basis": "Projected from 435 of 815 acts read on the portal.",
+   "url": "https://gesetze.nw.ch"
   },
   "cantons/sh": {
    "source": "lexwork",
    "files": 910,
    "exact": false,
-   "basis": "Projected from 436 of 634 acts read on the portal."
+   "basis": "Projected from 436 of 634 acts read on the portal.",
+   "url": "https://rechtsbuch.sh.ch"
   },
   "cantons/ai": {
    "source": "lexwork",
    "files": 799,
    "exact": false,
-   "basis": "Projected from 487 of 568 acts read on the portal."
+   "basis": "Projected from 487 of 568 acts read on the portal.",
+   "url": "https://ai.clex.ch"
   },
   "cantons/vd": {
    "source": "vd",
@@ -267,25 +284,49 @@
    "source": "",
    "files": 0,
    "exact": true,
-   "basis": "Runs LexWork, but the portal is not reachable from our server."
+   "basis": "Runs LexWork, but the portal is not reachable from our server.",
+   "portal": {
+    "name": "LexWork portal",
+    "url": "https://www.belex.sites.be.ch",
+    "format": "XHTML",
+    "status": "not reachable"
+   }
   },
   "cantons/gr": {
    "source": "",
    "files": 0,
    "exact": true,
-   "basis": "Runs LexWork, but the portal is not reachable from our server."
+   "basis": "Runs LexWork, but the portal is not reachable from our server.",
+   "portal": {
+    "name": "LexWork portal",
+    "url": "https://www.gr-lex.gr.ch",
+    "format": "XHTML",
+    "status": "not reachable"
+   }
   },
   "cantons/ju": {
    "source": "",
    "files": 0,
    "exact": true,
-   "basis": "No native source found."
+   "basis": "No native source found.",
+   "portal": {
+    "name": "No native source",
+    "url": "",
+    "format": "",
+    "status": "none found"
+   }
   },
   "cantons/sz": {
    "source": "",
    "files": 0,
    "exact": true,
-   "basis": "The canton's site asks crawlers to stay away."
+   "basis": "The canton's site asks crawlers to stay away.",
+   "portal": {
+    "name": "Cantonal website",
+    "url": "",
+    "format": "not checked",
+    "status": "off limits"
+   }
   }
  }
 }

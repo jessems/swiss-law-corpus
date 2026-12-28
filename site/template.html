@@ -61,9 +61,7 @@ tbody tr:last-child>*{border-bottom:0}
 thead th{font-weight:500;color:var(--ink2);font-size:13px;vertical-align:bottom;white-space:nowrap}
 .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .dom td.b{min-width:220px;width:26%}
-.dom td.s{min-width:250px}
-.dom small{display:block;color:var(--ink2);font-size:13px;line-height:1.4}
-.dom td.s b{font-weight:500}
+.dom td.s{min-width:190px}
 .dom th[scope=row]{position:sticky;left:0;background:var(--surface);z-index:1}
 .dom .fed>*{border-bottom:2px solid var(--base)}
 .dom tfoot td,.dom tfoot th{border-top:2px solid var(--ink);border-bottom:0;font-weight:600}
@@ -71,10 +69,14 @@ thead th{font-weight:500;color:var(--ink2);font-size:13px;vertical-align:bottom;
 .bar i{height:12px;min-width:2px}
 .bar i:last-child{border-radius:0 4px 4px 0}
 .bar i:hover{filter:brightness(1.12)}
-.src td{min-width:110px}.src td:last-child{min-width:240px}.src th{min-width:170px;font-weight:500}
+.src .dn{align-items:flex-start}
+.src td{min-width:104px;border-bottom:0}.src td.nm{min-width:150px}.src td:last-child{min-width:280px;color:var(--ink2)}
+.src tbody th{position:sticky;left:0;z-index:1;background:var(--surface);min-width:112px;border-bottom:0}.src tbody small{display:block;font-weight:400;color:var(--ink2);font-size:13px;line-height:1.3}
+.src tbody tr:first-child>*{border-top:1px solid var(--line)}.src thead th{border-bottom:0}
 .st{white-space:nowrap}.st:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;border:2px solid var(--ink2)}
 .st.in:before{background:var(--ink);border-color:var(--ink)}
 .st.help:before{border-style:dotted}
+.st.no:before{border:0;height:2px;border-radius:0;background:var(--ink2);vertical-align:4px}
 .cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 figure{margin:0;min-width:0}figcaption{font-size:14px;margin-bottom:8px}
 figcaption span{color:var(--ink2)}
@@ -118,15 +120,16 @@ footer{border-top:1px solid var(--line);padding:32px 0 64px;color:var(--ink2);fo
 <ul class="legend"><li><i class="a"></i>Native, in the corpus <span>{{t_native}}</span></li><li><i class="b0"></i>Native, located <span>~{{t_located}}</span></li><li><i class="c0"></i>PDF only <span>~{{t_pdf}}</span></li></ul>
 <div class="tools"><label for="sort">Sort cantons by</label><select id="sort"><option value="label">Name</option><option value="pdf">Most PDF-only files</option><option value="native">Largest native share</option><option value="files">Most files</option></select></div>
 <div class="scroll" tabindex="0" role="region" aria-label="Sources by domain"><table class="dom">
-<thead><tr><th scope="col">Domain</th><th scope="col" class="n">Articles</th><th scope="col" class="n">Files</th><th scope="col">Share of files</th><th scope="col" class="n">Native,<br>in corpus</th><th scope="col" class="n">Native,<br>located</th><th scope="col" class="n">PDF only</th><th scope="col">Native source and basis</th></tr></thead>
+<thead><tr><th scope="col">Domain</th><th scope="col" class="n">Articles</th><th scope="col" class="n">Files</th><th scope="col">Share of files</th><th scope="col" class="n">Native,<br>in corpus</th><th scope="col" class="n">Native,<br>located</th><th scope="col" class="n">PDF only</th><th scope="col">Native source</th></tr></thead>
 <tbody id="rows">{{rows}}</tbody>
 <tfoot><tr><th scope="row">Total</th><td class="n">{{t_articles}}</td><td class="n">{{t_files}}</td><td></td><td class="n">{{t_native}}</td><td class="n">~{{t_located}}</td><td class="n">~{{t_pdf}}</td><td></td></tr></tfoot>
 </table></div>
-<p class="gap">A file is one version of one act in one language. Articles are headings counted in every version and language, so the same article counts many times. Figures marked ~ are projections from a survey on {{surveyed}}. Federal PDFs come from Fedlex, cantonal PDFs from LexFind.</p>
+<p class="gap">A file is one version of one act in one language. Articles are headings counted in every version and language, so the same article counts many times. Figures marked ~ are projections from a survey on {{surveyed}}. Federal PDFs come from Fedlex, cantonal PDFs from LexFind. How each figure was obtained is in the next table.</p>
 
-<h3>Every source we know of</h3>
+<h3 id="by-domain">Every source, by domain</h3>
+<p class="sub">What each text comes from today, and the native source that could replace it. Located files would replace PDFs we already hold, so the rows of a domain overlap. On the LexWork portals, 64 of 64 past versions listed as structured came back complete (16 cantons tested).</p>
 <div class="scroll" tabindex="0" role="region" aria-label="List of sources"><table class="src">
-<thead><tr><th scope="col">Source</th><th scope="col">Covers</th><th scope="col">Format</th><th scope="col">Period</th><th scope="col">Status</th><th scope="col">Note</th></tr></thead><tbody>{{sources}}</tbody></table></div>
+<thead><tr><th scope="col">Domain</th><th scope="col">Source</th><th scope="col">Format</th><th scope="col">Period</th><th scope="col" class="n">Files</th><th scope="col">Status</th><th scope="col">Note</th></tr></thead>{{sources}}</table></div>
 </div></section>
 
 <section id="pdf"><div class="wrap">

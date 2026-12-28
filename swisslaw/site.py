@@ -89,16 +89,27 @@ def source_rows(rs: list[dict], names: dict) -> str:
             f'<th scope="row" title="{e(_name(r["label"]))}"><span class="dn">{_flag(r["label"], 22)}{e(r["label"])}</span></th><td class="n">{_k(r["articles"] or 0)}</td><td class="n">{_n(r["files"])}</td>'
             f'<td class="b">{_bar(r)}</td><td class="n">{_n(r["native"])}</td><td class="n">{sources.approx(r)}</td>'
             f'<td class="n">{"" if r["exact"] else "~"}{_n(r["pdf"])}</td>'
-            f'<td class="s"><b>{e(src)}</b><small>{e(r["basis"])}</small></td></tr>')
+            f'<td class="s">{e(src)}</td></tr>')
     return "".join(out)
 
 
-def _source_list(meta: dict) -> str:
-    word = {"in the corpus": ("in", "In the corpus"), "located": ("loc", "Located"), "helper": ("help", "Helper only")}
-    return "".join(
-        f'<tr><th scope="row"><a href="{e(s["url"])}">{e(s["name"])}</a></th><td>{e(s["scope"])}</td><td>{e(s["format"])}</td>'
-        f'<td>{e(s["period"])}</td><td><span class="st {word[s["status"]][0]}">{word[s["status"]][1]}</span></td>'
-        f'<td>{e(s["note"])}</td></tr>' for s in meta["sources"])
+def _source_list(meta: dict, rs: list[dict]) -> str:
+    css = {"in the corpus": "in", "located": "loc", "helper": "help"}
+    out = []
+    for r, es in sources.by_domain(meta, rs):
+        name = _name(r["label"])
+        full = f"<small>{e(name)}</small>" if name != r["label"] else ""
+        head = (f'<th scope="rowgroup" rowspan="{len(es)}"><span class="dn">{_flag(r["label"], 28)}'
+                f'<span>{e(r["label"])}{full}</span></span></th>')
+        for n, s in enumerate(es):
+            link = f'<a href="{e(s["url"])}">{e(s["name"])}</a>' if s["url"] else e(s["name"])
+            status = "helper only" if s["status"] == "helper" else s["status"]
+            out.append(f'{"<tbody>" if not n else ""}<tr>{head if not n else ""}<td class="nm">{link}</td>'
+                       f'<td>{e(s["format"])}</td><td>{e(s["period"])}</td><td class="n">{s["files"]}</td>'
+                       f'<td><span class="st {css.get(s["status"], "no")}">{e(status[0].upper() + status[1:])}</span></td>'
+                       f'<td>{e(s["note"])}</td></tr>')
+        out.append("</tbody>")
+    return "".join(out)
 
 
 def render() -> str:
@@ -109,7 +120,7 @@ def render() -> str:
     c = committed(cov)
     v = {f"c_{k}": x for k, x in c.items()}
     v.update(repo=REPO, date=e(cov["date"]), surveyed=e(meta["surveyed"]),
-             rows=source_rows(rs, {s["id"]: s["name"] for s in meta["sources"]}), sources=_source_list(meta),
+             rows=source_rows(rs, {s["id"]: s["name"] for s in meta["sources"]}), sources=_source_list(meta, rs),
              t_articles=_k(t["articles"]), t_files=_n(t["files"]), t_native=_n(t["native"]), t_located=_n(t["located"]),
              t_pdf=_n(t["pdf"]), w_native=str(t["native"]), w_located=str(t["located"]), w_pdf=str(t["pdf"]),
              p_native=f"{100 * t['native'] / t['files']:.0f}", p_located=f"{100 * t['located'] / t['files']:.0f}",
