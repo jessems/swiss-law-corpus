@@ -53,7 +53,7 @@ nav button{font:inherit;font-size:14px;color:var(--ink2);background:none;border:
 .gap{margin:18px 0 0;color:var(--ink2);font-size:15px;max-width:80ch}
 .whole{display:flex;gap:2px;height:28px;margin:0 0 12px}
 .whole i{border-radius:4px;color:#fff;font:600 13px/28px system-ui,sans-serif;padding-left:9px;min-width:2px;white-space:nowrap}
-.a{background:var(--a)}.b0,.bar .b{background:var(--b)}.c0,.bar .c{background:var(--c)}.d{background:var(--d)}
+.a{background:var(--a)}.b0,.bar .b{background:var(--b)}.c0,.bar .c{background:var(--c)}.d{background:var(--d)}.d2{background:color-mix(in srgb,var(--d) 45%,var(--surface))}
 .legend{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0 0 28px;padding:0;list-style:none;font-size:14px}
 .legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:8px;vertical-align:-1px}
 .legend span{color:var(--ink2)}
@@ -116,18 +116,18 @@ footer{border-top:1px solid var(--line);padding:32px 0 64px;color:var(--ink2);fo
 </div></section>
 
 <section id="sources"><div class="wrap">
-<h2>Sources: {{cur_reach}} of the law in force within reach in native format</h2>
-<p class="sub">Native means the publisher's own structured file (XML, HTML or Word, with articles and paragraphs marked), or a copy of it kept by others. Law in force matters most, so it is counted apart from past law: {{cur_now}} of it is native today, federal law completely. Of past law it is {{past_now}}, and about {{past_reach}} once the files we have located are in.</p>
+<h2>Sources: {{cur_struct}} of the law in force is structured</h2>
+<p class="sub">Native means the publisher's own structured file (XML, HTML or Word, with articles and paragraphs marked), or a copy of it kept by others. Where no such file can be had, many PDFs carry their own structure as tags, which we read. Law in force matters most, so it is counted apart from past law: {{cur_now}} of it is native, and {{cur_struct}} is structured once text read from tags is added. Of past law {{past_now}} is native, and about {{past_reach}} once the files we have located are in.</p>
 {{whole}}
-<ul class="legend"><li><i class="a"></i>Native, in the corpus</li><li><i class="b0"></i>Native, located but not downloaded</li><li><i class="d"></i>Tagged PDF, law in force</li><li><i class="c0"></i>PDF only</li></ul>
-<p class="gap first">About {{cur_pdf}} files of law in force have no native file we know of. In about {{cur_tagged}} of them the PDF is tagged: paragraphs, tables and footnotes, and often headings, are marked inside the file. That would bring law in force to about {{cur_struct}} with structure. About {{cur_plain}} files remain, mostly in {{gap4}}. Many past PDFs are tagged too; open a domain to see its sample.</p>
-<div class="tools"><label for="sort">Sort cantons by</label><select id="sort"><option value="label">Name</option><option value="pdf">Most untagged PDF-only law in force</option><option value="native">Highest native % in force, with located</option><option value="files">Most files</option></select><button type="button" id="all" aria-expanded="false">Open all</button></div>
+<ul class="legend"><li><i class="a"></i>Native, in the corpus</li><li><i class="d"></i>Structure read from PDF tags</li><li><i class="b0"></i>Native, located but not downloaded</li><li><i class="d2"></i>Plain text; the PDF has tags we do not read yet</li><li><i class="c0"></i>Plain text only</li></ul>
+<p class="gap first">{{cur_left}} files of law in force are still plain PDF text. About {{cur_located}} of them have a native source we have located, and about {{cur_tagged}} more have tags in the PDF. Most of them: {{gap4}}.</p>
+<div class="tools"><label for="sort">Sort cantons by</label><select id="sort"><option value="label">Name</option><option value="pdf">Most plain-text law in force</option><option value="native">Highest structured % in force</option><option value="files">Most files</option></select><button type="button" id="all" aria-expanded="false">Open all</button></div>
 <p class="hint">Open a domain to see its sources, links and how each figure was obtained. Located files would replace PDFs we already hold, so a domain's sources overlap.</p>
 <div class="scroll" tabindex="0" role="region" aria-label="Sources by domain"><table class="dom" id="by-domain">
 <thead><tr class="grp"><td></td><th scope="colgroup" colspan="4" class="g">Law in force</th><th scope="colgroup" colspan="4" class="g">Past law</th><td></td></tr>
-<tr><th scope="col">Domain</th><th scope="col" class="n g">Files</th><th scope="col" class="n">Native<br>today</th><th scope="col" class="n">With<br>located</th><th scope="col">Share of files</th><th scope="col" class="n g">Files</th><th scope="col" class="n">Native<br>today</th><th scope="col" class="n">With<br>located</th><th scope="col">Share of files</th><th scope="col">Native source</th></tr></thead>
+<tr><th scope="col">Domain</th><th scope="col" class="n g">Files</th><th scope="col" class="n">Native<br>today</th><th scope="col" class="n">Struc-<br>tured</th><th scope="col">Share of files</th><th scope="col" class="n g">Files</th><th scope="col" class="n">Native<br>today</th><th scope="col" class="n">With<br>located</th><th scope="col">Share of files</th><th scope="col">Source</th></tr></thead>
 {{rows}}
-<tfoot><tr><th scope="row">Total</th><td class="n g">{{cur_files}}</td><td class="n">{{cur_now}}</td><td class="n">~{{cur_reach}}</td><td></td><td class="n g">{{past_files}}</td><td class="n">{{past_now}}</td><td class="n">~{{past_reach}}</td><td></td><td></td></tr></tfoot>
+<tfoot><tr><th scope="row">Total</th><td class="n g">{{cur_files}}</td><td class="n">{{cur_now}}</td><td class="n">{{cur_struct}}</td><td></td><td class="n g">{{past_files}}</td><td class="n">{{past_now}}</td><td class="n">~{{past_reach}}</td><td></td><td></td></tr></tfoot>
 </table></div>
 <p class="gap">A file is one version of one act in one language. Figures marked ~ are projections from a survey on {{surveyed}}. Federal PDFs come from Fedlex, cantonal PDFs from LexFind. All files together hold {{t_articles}} article headings; the same article counts once per version and language. On the LexWork portals, 64 of 64 past versions listed as structured came back complete (16 cantons tested). Tagged shares come from random samples.</p>
 </div></section>
@@ -169,11 +169,11 @@ natürliche Person beziehen;</pre></figure>
 <li><span class="when now">In use</span><b>Extract the text layer</b><p><code>pdftotext</code> reads the text in reading order. Line endings and blank lines are tidied; nothing else is changed.</p></li>
 <li><span class="when now">In use</span><b>Label it</b><p>Each file carries <code>format: "pdf"</code> and its source URL. The tables on <code>main</code> keep the PDF's SHA-256, so every text can be traced to the file it came from.</p></li>
 <li><span class="when now">In use</span><b>Record scans as missing</b><p>A PDF without a text layer is marked <code>absent</code>. We do not run OCR or fill the gap with guesses.</p></li>
-<li><span class="when next">Planned, 1</span><b>Replace it with a native file</b><p>Where a native source holds the same version, matched by act and date, that file replaces the PDF text. Law in force comes first, starting with LexWork for 17 cantons.</p></li>
-<li><span class="when next">Planned, 2</span><b>Read the tags inside the PDF</b><p>Word and LibreOffice can store paragraphs, tables, footnotes and often headings in the PDF itself. Reading those tags gave back all 163 articles, with the right number and heading, in 12 acts from Basel-Stadt and Zug that also exist in native form.</p></li>
-<li><span class="when next">Planned, 3</span><b>Borrow structure from official XML</b><p>For federal law, match each passage to the act's later XML, or to the original and amending acts, and copy the markup where the words agree. In a test on 70 German versions, a median of 80 % of the text matched word for word. The PDF stays the authority on wording.</p></li>
-<li><span class="when next">Planned, 4</span><b>Read the page layout</b><p>For what is left, use font, size and position to find articles, paragraphs and footnotes. Results are scored against acts that exist in both formats.</p></li>
-<li><span class="when next">Planned, 5</span><b>Say where structure came from</b><p>Each file will state whether its structure is official, read from PDF tags, borrowed, inferred or absent. If a check fails, such as a gap in article numbers, the plain text stays.</p></li>
+<li><span class="when now">In use</span><b>Replace it with a native file</b><p>For law in force in 17 cantons, the text comes from the canton's own LexWork portal when it holds the same version. If a passage or an annex of the PDF is missing there, the PDF text stays.</p></li>
+<li><span class="when now">In use</span><b>Read the tags inside the PDF</b><p>Word and LibreOffice can store paragraphs, tables, footnotes and often headings in the PDF itself. We read them for law in force in Bern and Graubünden, whose portals we cannot reach. In 32 Graubünden acts, all 487 articles found in an independent copy were there. These files are labelled <code>pdf-tagged</code>, not native.</p></li>
+<li><span class="when next">Planned, 1</span><b>Borrow structure from official XML</b><p>For federal law, match each passage to the act's later XML, or to the original and amending acts, and copy the markup where the words agree. In a test on 70 German versions, a median of 80 % of the text matched word for word. The PDF stays the authority on wording.</p></li>
+<li><span class="when next">Planned, 2</span><b>Read the page layout</b><p>For what is left, use font, size and position to find articles, paragraphs and footnotes. Results are scored against acts that exist in both formats.</p></li>
+<li><span class="when next">Planned, 3</span><b>Say where structure came from</b><p>Files already state whether their structure is official, read from PDF tags or absent. Borrowed and inferred structure will be labelled the same way.</p></li>
 </ol>
 
 <div class="two"><div><h3>What PDF text is good for today</h3><ul><li>Full-text search and reading</li><li>Seeing which versions exist and when they applied</li><li>Comparing versions line by line, with some noise</li></ul></div>

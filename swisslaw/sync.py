@@ -12,7 +12,7 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 
-from . import fedlex, lexfind, store
+from . import fedlex, lexfind, native, store
 
 SAVE_EVERY = 200
 MAX_TRIES = 3
@@ -118,6 +118,7 @@ def sync(srcs: list[str], budget_minutes: float, catalog: bool = True, full: boo
             break
         cat = update_catalog(src, full=full) if catalog else {}
         got = fetch(src, deadline, limit)
+        better = native.upgrade(src, deadline, limit) if src != fedlex.SOURCE else {}
         finished = limit is None and got["todo"] == got["ok"] + got["failed"] + got["absent"]
         st = store.load_state()
         s = st.setdefault(src, {})
@@ -127,6 +128,6 @@ def sync(srcs: list[str], budget_minutes: float, catalog: bool = True, full: boo
         store.save_state(st)
         if cat.get("new_versions") or got.get("ok") or got.get("failed"):
             log_change(src, cat, got)
-        report[src] = {"catalog": cat, "fetch": got, "finished": finished}
+        report[src] = {"catalog": cat, "fetch": got, "structured": better, "finished": finished}
         print(src, json.dumps(report[src]), flush=True)
     return report

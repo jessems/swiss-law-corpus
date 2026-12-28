@@ -7,7 +7,7 @@ import unittest
 from unittest import mock
 from pathlib import Path
 
-from swisslaw import convert, fedlex, history, lexfind, net, site, sources, store
+from swisslaw import convert, fedlex, history, lexfind, lexwork, native, net, site, sources, store, tagged
 
 AKN = b"""<?xml version="1.0" encoding="UTF-8"?>
 <akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0"><act name="x">
@@ -39,6 +39,143 @@ class Convert(unittest.TestCase):
     def test_html(self):
         self.assertEqual(convert.html_to_text(b"<html><head><title>x</title></head><body><p>A</p><p>B<br>C</p>"
                                               b"<script>no</script></body></html>"), "A\n\nB\nC\n")
+
+
+def h(s):
+    return {"de": s}
+
+
+TREE = {
+    "document": {
+        "header": h("<h2 class='header_text'>Schlagwort</h2><h1 class='title'>Testgesetz</h1>"
+                    "<div class='enactment'>Vom 1. Mai 2000 (Stand 1. Juni 2001)</div>"),
+        "content": {"type": "title", "html_content": h(""), "children": [
+            {"type": "title", "html_content": h("<div class='title'><span class='number'>1.</span> Allgemeines</div>"), "children": [
+                {"type": "article", "html_content": h("<div><span>&sect;</span> <span>2&nbsp;<strong>*</strong></span></div><div>Zweck</div>"),
+                 "children": [
+                    {"type": "paragraph", "html_content": h(
+                        "<div class='paragraph'><span class='number'>1</span><p><span class='text_content'>Es gilt das <em>Gesetz</em>"
+                        "<a class='footnote' href='#n1_c' id='n1'>[1]</a>:</span></p></div>"),
+                     "children": [{"type": "enumeration", "children": [], "html_content": h(
+                         f"<table class='enumeration_item'><tr><td class='number'>{x})</td><td class='left_col last'>Punkt {x};</td></tr></table>")}
+                        for x in "ab"], "html_content_post": h("<div class='paragraph_post'>Ende.</div>")}]}]}]},
+        "footer": h(""),
+        "annex_documents": {"text": h("Anhänge"), "children": [
+            {"text": h("Tarif"), "html_content": h("<li><a href='https://x.example/1'>Tarif</a></li>")}]}},
+    "footnotes": h("<div><ol><li><a class='footnote' href='#n1' id='n1_c'>[1]</a> <span class='footnote_text'>SR 1</span></li></ol></div>"),
+    "modification_table": []}
+
+LISTING = """Document
+  P (block):
+    "Testgesetz"
+  P (block):
+    Span (inline):
+       /BaselineShift 0.08
+      "vom 1. Mai 2000"
+  H1 (block):
+    "1 Allgemeines"
+  H6 (block):
+     /TextIndent -1.1
+    "Art.  1"
+    "Zweck"
+  P (block):
+    Span (inline):
+       /BaselineShift 0.075
+      "1"
+    " "
+    "Die Zivil- und Straf"
+    Span (inline)
+      "-"
+    "gerichte gelten"
+    Link (inline):
+       /BaselineShift 0.075
+      "1"
+      Object 5 0
+    Span (inline):
+       /BaselineShift 0.075
+      ")"
+    ":"
+  P (block):
+     /TextIndent -0.4
+     /StartIndent 0.4
+    "a)"
+    "eins;"
+  P (block):
+     /TextIndent -0.4
+     /StartIndent 0.8
+    "1."
+    "tief."
+  Div
+    Note <id1> (inline)
+      P (block):
+        Link (inline)
+          "1)"
+          Object 6 0
+        "BSG 1"
+  Table (block)
+    TR
+      TD
+        P (block)
+          "x"
+      TD
+        P (block)
+          "y"
+"""
+
+
+class Structured(unittest.TestCase):
+    def test_lexwork_tree(self):
+        md = lexwork.to_markdown(TREE, "de")
+        self.assertNotIn("Schlagwort", md)
+        self.assertIn("# 1. Allgemeines\n\n###### § 2 \\* Zweck\n\n<sup>1</sup> Es gilt das *Gesetz*[^1]:\n\n"
+                      "- a) Punkt a;\n- b) Punkt b;\n\nEnde.", md)
+        self.assertIn("- [Tarif](https://x.example/1)", md)
+        self.assertTrue(md.endswith("[^1]: SR 1\n"))
+        self.assertEqual(lexwork.languages(TREE), ["de"])
+        self.assertTrue(lexwork.same_state("Vom 1. Mai 2000 (Stand 1.\nJuni 2001)", md))
+        self.assertFalse(lexwork.same_state("Vom 1. Mai 2000 (Stand 1. Juli 2001)", md))
+
+    def test_tagged_pdf(self):
+        md = tagged.to_markdown(LISTING)
+        self.assertEqual(md, "Testgesetz\n\nvom 1. Mai 2000\n\n# 1 Allgemeines\n\n###### Art. 1 Zweck\n\n"
+                             "<sup>1</sup> Die Zivil- und Strafgerichte gelten[^1]:\n\n- a) eins;\n  - 1. tief.\n\n"
+                             "| x | y |\n|---|---|\n\n[^1]: BSG 1\n")
+        with self.assertRaises(tagged.NotTagged):       # articles that are not marked as headings
+            tagged.to_markdown('Document\n  P (block)\n    "Art. 4 Zweck"\n')
+        md = tagged.to_markdown('Document\n  P (block)\n    "Art. 1 Zweck"\n  P (block)\n    "1Die Arti-kel der Bau-Ordnung."\n'
+                                '  P (block)\n    "Art. 2 "\n  P (block)\n    "Art. 2 gilt weiter."\n', "Die Artikel der Bau-Ordnung.")
+        self.assertEqual(md, "###### Art. 1 Zweck\n\n<sup>1</sup> Die Artikel der Bau-Ordnung.\n\n###### Art. 2\n\n"
+                             "Art. 2 gilt weiter.\n")
+
+    def test_a_missing_annex_is_noticed(self):
+        text = " ".join(f"wort{chr(97 + i % 26)}{chr(97 + i // 26)}" for i in range(400))
+        annex = "Tarif für das Frühstück Mittagessen Abendessen Betreuung Gemeinde Kinder Woche Monat " * 3
+        head = "Ein Kopf auf jeder Seite des Erlasses\n"
+        self.assertTrue(native.judge(head + text[:900] + "\n" + head + text[900:] + "\n" + head, text)[0])
+        self.assertFalse(native.judge(text + "\n" + annex, text)[0])
+        self.assertFalse(native.judge(text, text + annex)[0])
+        self.assertTrue(native.judge(text + " 1200 1300 1400 1500 1600", text)[0])
+        self.assertFalse(native.judge(text + " 1200 1300 1400 1500 1600", text, annexes=True)[0])
+
+    def test_lost_article_headings(self):
+        plain = "".join(f"Art. {i} Titel\nText\n" for i in range(1, 9))
+        md = "".join(f"###### Art. {i} Titel\n\nText\n\n" for i in range(1, 9))
+        self.assertTrue(native.judge(plain, md)[0])
+        self.assertFalse(native.judge(plain, md.replace("###### ", "", 4))[0])
+        with self.assertRaises(tagged.NotTagged):
+            tagged.to_markdown('Document\n  H6 (block)\n    "Art. Zweck"\n')
+        item = 'Document\n  H6 (block)\n    "Art. 1"\n  P (block)\n     /TextIndent -0.4\n    "a"\n    "die Tiere"\n'
+        self.assertIn("- a die Tiere", tagged.to_markdown(item))
+
+    def test_what_is_not_law_does_not_count(self):
+        text = " ".join(f"wort{chr(97 + i % 26)}{chr(97 + i // 26)}" for i in range(200)) + "\nvom 15. Februar 1973"
+        about = ("\nErlasstitel\n\nGesetz über die Jagd\n\nSGS-Nr.\n\n520\n" +
+                 "Hinweis Links führen zum Protokoll des Landrats woselbst weitere Links auf Vorlagen stehen " * 4)
+        self.assertTrue(native.judge(text + "5)" + about, text, annexes=True)[0])
+        self.assertFalse(native.judge(text + about + "\nAnhang 1\nTarif", text)[0])     # law after that page: keep it all
+        self.assertEqual(lexwork.lost_figures(text + "5) 19735 Franken", text), 1)
+        table = "\n\n# Änderungstabelle - Nach Beschluss\n\n| Beschluss | Element |\n|---|---|\n" + "| neu | dazu |\n" * 20
+        self.assertEqual(lexwork.known_share(text, text + table)[1], 0)
 
 
 class Net(unittest.TestCase):
@@ -128,10 +265,10 @@ class History(unittest.TestCase):
 class Dashboard(unittest.TestCase):
     def test_rows_add_up(self):
         for r in sources.rows():
-            self.assertEqual(r["native"] + r["located"] + r["pdf"], r["files"], r["label"])
+            self.assertEqual(r["native"] + r["read"] + r["located"] + r["pdf"], r["files"], r["label"])
             self.assertGreaterEqual(min(r["native"], r["located"], r["pdf"]), 0, r["label"])
             self.assertTrue(0 <= r["tagged"] <= r["pdf"], r["label"])
-            for k in ("files", "native", "located", "pdf", "tagged"):
+            for k in ("files", "native", "read", "located", "pdf", "tagged"):
                 self.assertEqual(r["current"][k] + r["past"][k], r[k], r["label"])
 
     def test_current_is_newest_version_of_acts_in_force(self):

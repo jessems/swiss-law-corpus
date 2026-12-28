@@ -243,6 +243,11 @@ def tidy(text: str) -> str:
     return "\n".join(out).strip("\n") + "\n"
 
 
+def join_items(text: str) -> str:
+    """No empty line between two items of a list."""
+    return re.sub(r"(?m)(^ *- .*)\n\n(?= *- )", r"\1\n", text)
+
+
 def pdf_to_text(pdf: bytes, timeout: int = 300) -> str:
     """The text layer of a PDF (reading order, no layout emulation)."""
     with tempfile.TemporaryDirectory(prefix="swisslaw-pdf-") as d:

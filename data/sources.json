@@ -29,7 +29,7 @@
    "scope": "AG AI AR BL BS FR GL LU NW OW SG SH SO TG UR VS ZG",
    "format": "JSON tree, XHTML",
    "period": "most law in force, many past",
-   "status": "located",
+   "status": "in the corpus",
    "note": "One request per version returns a tree of titles, articles and paragraphs, each with its own id. 86 past versions tried on six portals: 69 have the tree, exactly those the portal lists as structured."
   },
   {
@@ -133,6 +133,16 @@
    "note": "The corpus holds the text layer."
   },
   {
+   "id": "pdf-tags",
+   "name": "Structure tags inside the PDF",
+   "url": "https://www.lexfind.ch",
+   "scope": "BE GR, and LexWork cantons where the portal has no structured text",
+   "format": "tagged PDF",
+   "period": "law in force",
+   "status": "in the corpus",
+   "note": "Articles, paragraphs, lists, tables and footnotes as the publisher's software marked them in the file. Accepted only after a word check against the text layer."
+  },
+  {
    "id": "lexifina",
    "name": "Lexifina law histories (GitHub)",
    "url": "https://github.com/lexifina/global-law",
@@ -188,21 +198,17 @@
   },
   "cantons/fr": {
    "source": "lexwork",
-   "basis": "In force: projected from a random sample, 36 of 45 acts structured. Past: projected from 1,214 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 1,214 past versions listed on the portal.",
    "url": "https://bdlf.fr.ch",
    "current": {
-    "files": 1301,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 2750,
     "how": "projected"
    },
    "tagged": {
-    "current": [
-     12,
-     12
-    ],
     "past": [
      23,
      25
@@ -211,11 +217,11 @@
   },
   "cantons/vs": {
    "source": "lexwork",
-   "basis": "In force: projected from a random sample, 45 of 45 acts structured. Past: projected from 190 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 190 past versions listed on the portal.",
    "url": "https://lex.vs.ch",
    "current": {
-    "files": 1386,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 1695,
@@ -230,11 +236,11 @@
   },
   "cantons/sg": {
    "source": "lexwork",
-   "basis": "In force: projected from a random sample, 45 of 45 acts structured. Past: projected from 496 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 496 past versions listed on the portal.",
    "url": "https://www.gesetzessammlung.sg.ch",
    "current": {
-    "files": 731,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 2648,
@@ -249,21 +255,17 @@
   },
   "cantons/ag": {
    "source": "lexwork",
-   "basis": "In force: projected from a random sample, 39 of 45 acts structured. Past: projected from 850 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 850 past versions listed on the portal.",
    "url": "https://gesetzessammlungen.ag.ch",
    "current": {
-    "files": 401,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 2634,
     "how": "projected"
    },
    "tagged": {
-    "current": [
-     5,
-     6
-    ],
     "past": [
      12,
      25
@@ -272,21 +274,17 @@
   },
   "cantons/lu": {
    "source": "lexwork",
-   "basis": "In force: projected from a random sample, 39 of 45 acts structured. Past: projected from 537 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 537 past versions listed on the portal.",
    "url": "https://srl.lu.ch",
    "current": {
-    "files": 546,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 1624,
     "how": "projected"
    },
    "tagged": {
-    "current": [
-     6,
-     6
-    ],
     "past": [
      11,
      25
@@ -295,11 +293,11 @@
   },
   "cantons/bs": {
    "source": "lexwork",
-   "basis": "In force: projected from a random sample, 45 of 45 acts structured. Past: projected from 616 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 616 past versions listed on the portal.",
    "url": "https://www.gesetzessammlung.bs.ch",
    "current": {
-    "files": 1067,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 2215,
@@ -314,11 +312,11 @@
   },
   "cantons/bl": {
    "source": "lexwork",
-   "basis": "In force: projected from a random sample, 41 of 41 acts structured. Past: projected from 255 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 255 past versions listed on the portal.",
    "url": "https://bl.clex.ch",
    "current": {
-    "files": 861,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 2722,
@@ -333,21 +331,17 @@
   },
   "cantons/zg": {
    "source": "lexwork",
-   "basis": "In force: projected from a random sample, 41 of 45 acts structured. Past: projected from 292 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 292 past versions listed on the portal.",
    "url": "https://bgs.zg.ch",
    "current": {
-    "files": 629,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 1873,
     "how": "projected"
    },
    "tagged": {
-    "current": [
-     0,
-     4
-    ],
     "past": [
      5,
      25
@@ -356,11 +350,11 @@
   },
   "cantons/tg": {
    "source": "lexwork",
-   "basis": "In force: projected from a random sample, 45 of 45 acts structured. Past: projected from 135 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 135 past versions listed on the portal.",
    "url": "https://www.rechtsbuch.tg.ch",
    "current": {
-    "files": 462,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 1191,
@@ -375,21 +369,17 @@
   },
   "cantons/so": {
    "source": "lexwork",
-   "basis": "In force: projected from a random sample, 31 of 45 acts structured. Past: projected from 1,464 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 1,464 past versions listed on the portal.",
    "url": "https://bgs.so.ch",
    "current": {
-    "files": 372,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 722,
     "how": "projected"
    },
    "tagged": {
-    "current": [
-     0,
-     12
-    ],
     "past": [
      2,
      25
@@ -398,11 +388,11 @@
   },
   "cantons/gl": {
    "source": "lexwork",
-   "basis": "In force: projected from a random sample, 45 of 45 acts structured. Past: projected from 277 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 277 past versions listed on the portal.",
    "url": "https://gesetze.gl.ch",
    "current": {
-    "files": 489,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 1474,
@@ -417,21 +407,17 @@
   },
   "cantons/ar": {
    "source": "lexwork",
-   "basis": "In force: projected from a random sample, 35 of 45 acts structured. Past: projected from 204 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 204 past versions listed on the portal.",
    "url": "https://ar.clex.ch",
    "current": {
-    "files": 258,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 874,
     "how": "projected"
    },
    "tagged": {
-    "current": [
-     0,
-     10
-    ],
     "past": [
      1,
      25
@@ -440,10 +426,10 @@
   },
   "cantons/ur": {
    "source": "lexwork",
-   "basis": "In force: counted, 379 of 379 read on the portal and structured. Past: projected from 406 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 406 past versions listed on the portal.",
    "url": "https://rechtsbuch.ur.ch",
    "current": {
-    "files": 379,
+    "files": 0,
     "how": "exact"
    },
    "past": {
@@ -459,21 +445,17 @@
   },
   "cantons/ow": {
    "source": "lexwork",
-   "basis": "In force: 395 of 518 read and structured; most of the rest are PDF only. Past: projected from 659 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 659 past versions listed on the portal.",
    "url": "https://gdb.ow.ch",
    "current": {
-    "files": 395,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 1605,
     "how": "projected"
    },
    "tagged": {
-    "current": [
-     12,
-     12
-    ],
     "past": [
      9,
      25
@@ -482,10 +464,10 @@
   },
   "cantons/nw": {
    "source": "lexwork",
-   "basis": "In force: counted, 399 of 401 read on the portal and structured. Past: projected from 807 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 807 past versions listed on the portal.",
    "url": "https://gesetze.nw.ch",
    "current": {
-    "files": 399,
+    "files": 0,
     "how": "exact"
    },
    "past": {
@@ -501,10 +483,10 @@
   },
   "cantons/sh": {
    "source": "lexwork",
-   "basis": "In force: counted, 432 of 432 read on the portal and structured. Past: projected from 573 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 573 past versions listed on the portal.",
    "url": "https://rechtsbuch.sh.ch",
    "current": {
-    "files": 432,
+    "files": 0,
     "how": "exact"
    },
    "past": {
@@ -520,10 +502,10 @@
   },
   "cantons/ai": {
    "source": "lexwork",
-   "basis": "In force: counted, 414 of 421 read on the portal and structured. Past: projected from 1,357 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 1,357 past versions listed on the portal.",
    "url": "https://ai.clex.ch",
    "current": {
-    "files": 414,
+    "files": 0,
     "how": "exact"
    },
    "past": {
@@ -671,7 +653,7 @@
   },
   "cantons/be": {
    "source": "",
-   "basis": "Runs LexWork, but the portal is not reachable from our server.",
+   "basis": "Runs LexWork, but the portal is not reachable from our server. In force: every PDF was read by its tags. The rest have no tags, or failed the word check.",
    "portal": {
     "name": "LexWork portal",
     "url": "https://www.belex.sites.be.ch",
@@ -679,8 +661,8 @@
     "status": "not reachable"
    },
    "current": {
-    "files": 717,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 2916,
@@ -716,10 +698,6 @@
     }
    ],
    "tagged": {
-    "current": [
-     54,
-     60
-    ],
     "past": [
      5,
      25
@@ -728,7 +706,7 @@
   },
   "cantons/gr": {
    "source": "",
-   "basis": "Runs LexWork, but the portal is not reachable from our server.",
+   "basis": "Runs LexWork, but the portal is not reachable from our server. In force: every PDF was read by its tags. The rest have no tags, or failed the word check.",
    "portal": {
     "name": "LexWork portal",
     "url": "https://www.gr-lex.gr.ch",
@@ -736,8 +714,8 @@
     "status": "not reachable"
    },
    "current": {
-    "files": 567,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 698,
@@ -764,10 +742,6 @@
     }
    ],
    "tagged": {
-    "current": [
-     118,
-     120
-    ],
     "past": [
      18,
      25

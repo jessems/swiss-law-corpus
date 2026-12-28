@@ -3,6 +3,7 @@
   sources                              list the sources and whether each is due
   sync [--due | --source S ...] [--budget-minutes M] [--no-catalog] [--full] [--limit N]
                                        refresh catalogs and fetch new versions
+  native [--source S ...] [--again]    replace PDF text of acts in force by structured text (LexWork, PDF tags)
   build                                rebuild the `laws` branch from the recorded versions
   articles                             count article headings per source (data/articles.json; needs the texts)
   coverage                             write data/coverage.json, COVERAGE.md and SOURCES.md
@@ -16,8 +17,9 @@ import argparse
 import json
 import signal
 import sys
+import time
 
-from . import corpus, coverage, history, site, sources, sync
+from . import corpus, coverage, history, native, site, sources, sync
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -31,6 +33,11 @@ def main(argv: list[str] | None = None) -> int:
     s.add_argument("--no-catalog", action="store_true", help="fetch pending versions without refreshing the catalog")
     s.add_argument("--full", action="store_true", help="full catalog refresh for cantons")
     s.add_argument("--limit", type=int, help="fetch at most N versions per source")
+    v = sub.add_parser("native")
+    v.add_argument("--source", action="append", default=[], help="cantons/<ct>; repeatable")
+    v.add_argument("--budget-minutes", type=float, default=330)
+    v.add_argument("--limit", type=int)
+    v.add_argument("--again", action="store_true", help="also acts tried before")
     sub.add_parser("build")
     sub.add_parser("articles")
     sub.add_parser("coverage")
@@ -58,6 +65,11 @@ def main(argv: list[str] | None = None) -> int:
         srcs = a.source or (sync.due() if a.due else sync.all_sources())
         rep = sync.sync(srcs, a.budget_minutes, catalog=not a.no_catalog, full=a.full, limit=a.limit)
         print(json.dumps(rep, indent=1))
+    elif a.cmd == "native":
+        for src in a.source or [s for s in sync.all_sources() if s != "fedlex"]:
+            got = native.upgrade(src, time.time() + a.budget_minutes * 60, a.limit, again=a.again)
+            if got:
+                print(src, json.dumps(got, ensure_ascii=False), flush=True)
     elif a.cmd == "build":
         print(json.dumps(history.build(), indent=1))
     elif a.cmd == "coverage":
