@@ -1,0 +1,15 @@
+{"chapters": [
+{"id": "0", "title": "Einleitung: Gesetzessammlung und Amtsblatt", "parts": []},
+{"id": "1", "title": "Grundlagen und Organisation von Kanton und Gemeinden", "parts": [["11", "Verfassung, Kantonswappen und -gebiet"], ["12", "Volk"], ["13", "Kantonsrat"], ["14", "Staatsverwaltung"], ["15", "Gemeinde- und Bezirksverwaltung"], ["16", "Verantwortlichkeit"], ["17", "Staat und Kirche"]]},
+{"id": "2", "title": "Erziehung, Bildung, Kultur", "parts": [["21", "Schulen"], ["22", "Kinderbetreuung"], ["23", "Berufliche Ausbildung und Berufsberatung"], ["25", "Turnen und Sport"], ["27", "Kultur"]]},
+{"id": "3", "title": "Gesundheitspflege, Sozialversicherung, Fürsorge", "parts": [["31", "Gesundheitspflege"], ["32", "Einrichtungen der Gesundheitspflege"], ["33", "Krankenversicherung"], ["35", "Alters-, Hinterlassenen- und Invalidenversicherung sowie -hilfe"], ["36", "Arbeitslosenversicherung und -hilfe"], ["37", "Familienschutz"], ["38", "Fürsorge und Heimaufenthalt"]]},
+{"id": "4", "title": "Landesverteidigung, öffentliche Sicherheit und Ordnung", "parts": [["41", "Landesverteidigung"], ["42", "Bevölkerungsschutz"], ["43", "Wirtschaftliche Landesversorgung"], ["45", "Öffentliche Sicherheit und Ordnung"]]},
+{"id": "5", "title": "Arbeit und Gewerbe", "parts": [["51", "Arbeitsrecht"], ["53", "Arbeitsbeschaffung"], ["55", "Gewerbepolizei"], ["56", "Konjunkturmassnahmen"], ["57", "Wirtschaftsförderung"]]},
+{"id": "6", "title": "Landwirtschaft, Tierhaltung, Waldwirtschaft, Umweltschutz", "parts": [["61", "Landwirtschaft"], ["63", "Bodenverbesserung"], ["64", "Tierhaltung"], ["65", "Waldwirtschaft"], ["67", "Umweltschutz"]]},
+{"id": "7", "title": "Verkehr, öffentliches Baurecht, Energie, Gewässernutzung und -schutz", "parts": [["71", "Verkehr"], ["73", "Öffentliches Baurecht"], ["74", "Energie"], ["75", "Gewässernutzung und -schutz"], ["76", "Geoinformation"]]},
+{"id": "8", "title": "Öffentliche Finanzen, Regalien, staatliche Unternehmungen, Feuerschutz", "parts": [["81", "Steuern und Finanzausgleich"], ["82", "Gebühren"], ["83", "Finanzhaushalt des Staates"], ["84", "Öffentliches Beschaffungswesen"], ["85", "Regalien"], ["86", "Staatliche Unternehmungen"], ["87", "Feuerschutz"]]},
+{"id": "9", "title": "Zivilrecht, Strafrecht, Rechtspflege", "parts": [["91", "Zivilrecht"], ["92", "Strafrecht"], ["94", "Gerichtsorganisation und -verfahren"], ["95", "Verwaltungsrechtspflege"], ["96", "Zivil- und Strafrechtspflege"], ["97", "Schuldbetreibung und Konkurs"]]}
+],
+"acts": {
+
+}}

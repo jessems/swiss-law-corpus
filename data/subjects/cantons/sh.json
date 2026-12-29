@@ -1,0 +1,15 @@
+{"chapters": [
+{"id": "1", "title": "Staat - Volk - Behörden", "parts": [["10", "Verfassung"], ["11", "Kantonsgebiet"], ["12", "Gemeinden"], ["13", "Staat und Kirche"], ["14", "Bürgerrecht, Niederlassung und Aufenthalt, Ausweisschriften"], ["15", "Grundrechte"], ["16", "Politische Rechte"], ["17", "Behörden und Verwaltung"], ["18", "Personalrecht"], ["19", "Internationale und interkantonale Beziehungen"]]},
+{"id": "2", "title": "Privatrecht - Zivilrechtspflege - Vollstreckung", "parts": [["21", "Zivilrecht"], ["22", "Obligationenrecht"], ["27", "Zivilrechtspflege"], ["28", "Schuldbetreibung und Konkurs"]]},
+{"id": "3", "title": "Strafrecht - Strafrechtspflege - Strafvollzug - Opferhilfe", "parts": [["31", "Kantonales Strafrecht"], ["32", "Strafprozessrecht"], ["33", "Strafregister"], ["34", "Strafvollzug"], ["35", "Rechtshilfe und Polizei"], ["36", "Opferhilfe"]]},
+{"id": "4", "title": "Erziehung - Kultur - Natur- und Heimatschutz", "parts": [["41", "Schule und Ausbildung"], ["42", "Forschung"], ["43", "Dokumentation"], ["44", "Sprache - Kunst - Kultur"], ["45", "Natur- und Heimatschutz"]]},
+{"id": "5", "title": "Gesamtverteidigung - Wehrdienste", "parts": [["50", "Allgemeine Bestimmungen"], ["51", "Militärische Verteidigung und Waffen"], ["52", "Zivilschutz"], ["55", "Wehrdienste"]]},
+{"id": "6", "title": "Finanzen", "parts": [["61", "Finanzhaushalt"], ["62", "Finanzausgleich"], ["63", "Zollwesen"], ["64", "Steuern"], ["66", "Wehrpflichtersatzabgabe"], ["67", "Ausschluss von Steuerabkommen und Doppelbesteuerung"], ["68", "Regalrechte"]]},
+{"id": "7", "title": "Raumplanung und Bauwesen - Öffentliche Werke - Energie - Verkehr", "parts": [["70", "Raumplanung und Bauwesen"], ["71", "Enteignung"], ["72", "Werke"], ["73", "Energie"], ["74", "Verkehr"]]},
+{"id": "8", "title": "Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit", "parts": [["81", "Gesundheit"], ["82", "Arbeit"], ["83", "Sozialversicherung"], ["84", "Wohnverhältnisse"], ["85", "Sozialhilfe"], ["86", "Schutz der Familie"]]},
+{"id": "9", "title": "Wirtschaft", "parts": [["90", "Allgemeines"], ["91", "Landwirtschaft"], ["92", "Forstwesen - Jagd - Fischerei"], ["93", "Industrie und Gewerbe"], ["94", "Handel"], ["95", "Kredit"], ["96", "Gebäudeversicherung"], ["97", "Internationale wirtschaftliche und technische Zusammenarbeit"]]}
+],
+"acts": {
+"sh/14168": [5, 2],
+"sh/14251": [0, 0]
+}}

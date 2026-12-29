@@ -1,0 +1,14 @@
+{"chapters": [
+{"id": "1", "title": "Staat - volk - behörden", "parts": [["10", "Verfassung"], ["11", "Volk und gebiet"], ["12", "Kantonsbehörden und verwaltung"], ["13", "Rechtspflege"], ["14", "Gemeinden"], ["15", "Verwaltungsverfahren und verwaltungsrechtspflege"], ["16", "Haftung der gemeinwesen"], ["17", "Datenschutz - information der öffentlichkeit - archivierung"], ["18", "Verschiedene bestimmungen"], ["19", "Beziehungen kirchen - staat"]]},
+{"id": "2", "title": "Privatrecht - zivilprozess - zwangsvollstreckung", "parts": [["21", "Zivilrecht"], ["22", "Obligationenrecht"], ["23", "Unlauterer wettbewerb"], ["26", "Notariat - beglaubigungen"], ["27", "Zivilprozess"], ["28", "Schuldbetreibung und konkurs"]]},
+{"id": "3", "title": "Strafrecht - strafprozess - strafvollzug", "parts": [["31", "Strafrecht"], ["32", "Strafprozess"], ["33", "Ordnungsbussen"], ["34", "Straf- und massnahmenvollzug"], ["35", "Rechtshilfe"]]},
+{"id": "4", "title": "Bildung - kultur - sport", "parts": [["41", "Schule"], ["42", "Berufsbildung"], ["43", "Hochschulen"], ["44", "Stipendien"], ["45", "Erwachsenenbildung"], ["46", "Sport"], ["48", "Kulturelle angelegenheiten"]]},
+{"id": "5", "title": "Landesverteidigung - polizei", "parts": [["50", "Gesamtverteidigung"], ["51", "Militärische verteidigung"], ["52", "Bevölkerungs- und zivilschutz"], ["55", "Polizei"]]},
+{"id": "6", "title": "Finanzen", "parts": [["61", "Finanzhaushalt des staates"], ["63", "Steuern"], ["69", "Kantonalbank"]]},
+{"id": "7", "title": "Raumordnung - energie - verkehr", "parts": [["71", "Raumplanung und bauwesen"], ["72", "Natur- und heimatschutz - tierschutz"], ["73", "Schutz gegen feuer- und elementarschäden"], ["74", "Öffentliche werke"], ["75", "Öffentliche sachen"], ["76", "Enteignung"], ["77", "Energie"], ["78", "Verkehr"]]},
+{"id": "8", "title": "Umweltschutz - gesundheit - sozialwesen", "parts": [["81", "Umweltschutz"], ["82", "Gesundheit"], ["83", "Sozialhilfe und sozialvorsorge"], ["84", "Sozialversicherungen"], ["86", "Arbeit"], ["87", "Wohnverhältnisse"]]},
+{"id": "9", "title": "Wirtschaft", "parts": [["90", "Wirtschaftliche entwicklung"], ["91", "Landwirtschaft"], ["92", "Forstwesen - jagd - fischerei"], ["93", "Industrie und handwerksgewerbe"], ["94", "Handel"], ["95", "Dienstleistungsgewerbe"], ["96", "Kreditinstitute"], ["97", "Entwicklungszusammenarbeit und humanitäre hilfe"]]}
+],
+"acts": {
+
+}}

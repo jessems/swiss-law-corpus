@@ -1,0 +1,14 @@
+{"chapters": [
+{"id": "1", "title": "Staatsrechtliche Grundlagen – Organisation", "parts": [["11", "Kantonsverfassung – Staatsgebiet"], ["12", "Bürgerrecht – Aufenthalt – Niederlassung"], ["13", "Politische Rechte"], ["15", "Organisation des Kantons"], ["16", "Staatspersonal"], ["17", "Gemeinden"], ["18", "Vereinbarungen"], ["19", "Staat und Kirche"]]},
+{"id": "2", "title": "Zivilrecht – Strafrecht – Rechtspflege", "parts": [["21", "Bundeszivilrecht: Ergänzende kantonale Erlasse"], ["22", "Zivilprozessrecht und verwandte Gebiete"], ["23", "Vollstreckung – Schuldbetreibung und Konkurs"], ["25", "Strafrecht – Strafrechtspflege – Opferhilfe"], ["27", "Verwaltungsrechtspflege"], ["29", "Advokatur – Notariat"]]},
+{"id": "3", "title": "Gesundheit", "parts": [["30", "Allgemeines"], ["31", "Medizinalpersonen"], ["32", "Öffentliche Gesundheitspflege – Krankheiten"], ["33", "Spitalwesen"], ["35", "Heilmittel – Betäubungsmittel – Gifte"], ["36", "Lebensmittelpolizei"], ["37", "Bestattungswesen"], ["39", "Tierseuchen – Tierhaltung – Tierhandel"]]},
+{"id": "4", "title": "Erziehung – Wissenschaft – Kultur", "parts": [["40", "Allgemeines"], ["41", "Lehrkräfte"], ["42", "Schulen"], ["45", "Erwachsenenbildung"], ["46", "Turnen und Sport"], ["47", "Ausbildungsbeiträge"], ["49", "Wissenschaft – Bibliotheken – Kultur"]]},
+{"id": "5", "title": "Gesamtverteidigung – Polizei – Feuerwehr", "parts": [["51", "Gesamtverteidigung – Katastrophenhilfe und Bevölkerungsschutz"], ["53", "Polizei"], ["56", "Waffen und Munition – Sprengstoffe"], ["58", "Feuerwehr – Brandschutz"]]},
+{"id": "6", "title": "Finanzen – Steuern – Staatliche Monopole", "parts": [["61", "Finanzordnung"], ["62", "Bundessteuern und -abgaben"], ["63", "Internationale und Interkantonale Steuervereinbarungen"], ["65", "Steuern"], ["66", "Abgaben und Gebühren"], ["67", "Staatliche Monopole"], ["68", "Kantonalbank"], ["69", "Aufgabenteilung"]]},
+{"id": "7", "title": "Raumplanung und Bauwesen – Enteignung – Strassen – Energie – Umweltschutz", "parts": [["71", "Raumplanung – Bauwesen"], ["72", "Grundbuch"], ["73", "Enteignung"], ["74", "Geoinformation"], ["75", "Strassen: Bau, Benützung, Unterhalt"], ["76", "Gewässer"], ["77", "Energie"], ["78", "Umweltschutz"]]},
+{"id": "8", "title": "Soziale Sicherheit", "parts": [["81", "Soziale Absicherung der Arbeitnehmenden"], ["83", "Sozialversicherungen"], ["85", "Sozialhilfe"], ["87", "Wohnungswesen – Heime"]]},
+{"id": "9", "title": "Volkswirtschaft – Verkehr", "parts": [["91", "Landwirtschaft"], ["93", "Wald – Jagd – Fischerei"], ["94", "Standortförderung"], ["95", "Wirtschaftsaufsicht"], ["96", "Industrie – Handel – Dienstleistungen"], ["97", "Gastgewerbe"], ["99", "Verkehr"]]}
+],
+"acts": {
+
+}}

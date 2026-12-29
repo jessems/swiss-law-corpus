@@ -1,0 +1,14 @@
+{"chapters": [
+{"id": "1", "title": "Grundlagen, Organisation, Gemeinden", "parts": [["10", "Notrecht"], ["11", "Grundlagen"], ["12", "Organisation"], ["13", "Gemeinden"]]},
+{"id": "2", "title": "Zivilrecht, Zivilprozessrecht, Vollstreckung", "parts": [["21", "Zivilrecht"], ["22", "Zivilprozessrecht"], ["23", "Vollstreckung"]]},
+{"id": "3", "title": "Strafrecht, Strafprozessordnung, Strafvollzug", "parts": [["31", "Strafrecht"], ["32", "Strafprozessrecht"], ["33", "Strafvollzug"]]},
+{"id": "4", "title": "Schule, Kirche, Kultur", "parts": [["41", "Schule"], ["42", "Kirche"], ["43", "Kultur"]]},
+{"id": "5", "title": "Polizei, Militär, Zivilschutz", "parts": [["51", "Polizei"], ["52", "Militär"], ["53", "Bevölkerungsschutz / Zivilschutz"]]},
+{"id": "6", "title": "Finanzen, Regalien", "parts": [["61", "Finanzen"], ["62", "Regalien"]]},
+{"id": "7", "title": "Bauwesen, öffentliche Werke, Verkehr", "parts": [["71", "Bauwesen"], ["72", "Öffentliche Werke"], ["73", "Verkehr"]]},
+{"id": "8", "title": "Gesundheit, Arbeit, Sozialrecht", "parts": [["81", "Gesundheit"], ["82", "Arbeit"], ["83", "Sozialrecht"]]},
+{"id": "9", "title": "Volkswirtschaft", "parts": [["91", "Wirtschaftliche Entwicklung"], ["92", "Landwirtschaft"], ["93", "Forstwirtschaft"], ["94", "Industrie, Gewerbe, Handel"], ["98", "Wirtschaftliche Kriegsvorsorge"]]}
+],
+"acts": {
+
+}}

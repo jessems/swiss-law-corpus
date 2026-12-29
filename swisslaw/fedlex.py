@@ -53,6 +53,14 @@ def key_of(abs_uri: str) -> str:
     return abs_uri[len(ELI):] if abs_uri.startswith(ELI) else abs_uri
 
 
+def subject_titles() -> list[dict]:
+    """The chapters of the Classified Compilation and their parts: notation n, label l, language g."""
+    return sparql("""PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?n ?l (LANG(?l) AS ?g) WHERE { ?t skos:notation ?n ; skos:prefLabel ?l .
+FILTER(STRSTARTS(STR(?t), "https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/"))
+FILTER(REGEX(STR(?n), "^(0[.])?[0-9]{1,2}$")) FILTER(LANG(?l) IN ("de", "en")) } ORDER BY ?n""")
+
+
 # ------------------------------------------------------------------------------------------- catalog
 
 def fetch_catalog() -> tuple[list[dict], list[dict]]:

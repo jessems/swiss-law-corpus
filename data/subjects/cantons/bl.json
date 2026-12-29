@@ -1,0 +1,14 @@
+{"chapters": [
+{"id": "1", "title": "Staat, Volk, Behörden", "parts": [["10", "Grundlagen"], ["11", "Bürgerrechte"], ["12", "Politische Rechte"], ["13", "Landrat"], ["14", "Regierungsrat und Verwaltung"], ["15", "Personalrecht I"], ["16", "Ombudsperson, Datenschutz, Archivierung"], ["17", "Gerichte, Verwaltungsverfahren und Anwaltsrecht"], ["18", "Gemeinden"], ["19", "Kirchen"]]},
+{"id": "2", "title": "Rechtspflege, Vollzugserlasse zu ZGB, OR", "parts": [["21", "Zivilrecht"], ["22", "Zivilprozess"], ["23", "Vollstreckung, Rechtshilfe"], ["24", "Strafrecht"], ["25", "Strafprozess"], ["26", "Vollzug, Rechtshilfe"], ["27", "Verwaltungsrechtspflege"]]},
+{"id": "3", "title": "Finanzen", "parts": [["31", "Finanzhaushalt"], ["33", "Steuern"], ["34", "Abgaben"], ["35", "Versicherungen"], ["36", "Staatsbeiträge"], ["37", "Banken"], ["38", "Regalien, Konzessionen"]]},
+{"id": "4", "title": "Bau, Werke, Verkehr, Energie", "parts": [["40", "Raum- und Bauordnung"], ["41", "Enteignung"], ["42", "Öffentliche Werke"], ["43", "Verkehrswege"], ["44", "Gewässer"], ["45", "Wasserversorgung"], ["48", "Verkehr"], ["49", "Energie"]]},
+{"id": "5", "title": "Volkswirtschaft", "parts": [["50", "Wirtschaftliche Entwicklung"], ["51", "Landwirtschaft"], ["52", "Jagd"], ["53", "Fischerei"], ["54", "Gewerbe und Industrie"], ["56", "Handel"], ["57", "Forstwirtschaft"]]},
+{"id": "6", "title": "Kultur, Bildung, Ausbildung", "parts": [["60", "Kultur"], ["61", "Tierschutz"], ["63", "Sport"], ["64", "Schulen"], ["66", "Hochschulen"], ["68", "Berufliche Ausbildung"], ["69", "Weiterbildung"]]},
+{"id": "7", "title": "Öffentliche Sicherheit, Umweltschutz", "parts": [["70", "Polizei und Öffentliche Sicherheit"], ["71", "Polizeitätigkeiten"], ["72", "Militär"], ["73", "Bevölkerungsschutz"], ["76", "Schutz vor Feuer und weiteren Naturgefahren"], ["78", "Umweltschutz"], ["79", "Natur- und Heimatschutz"]]},
+{"id": "8", "title": "Soziale Sicherheit", "parts": [["81", "Arbeitsmarkt"], ["82", "Arbeitnehmerschutz"], ["83", "Sozialversicherungen"], ["84", "Wohnverhältnisse"], ["85", "Sozialhilfe"]]},
+{"id": "9", "title": "Gesundheit", "parts": [["90", "Gesundheitspflege"], ["91", "Medizinalpersonen"], ["92", "Sozialmedizin"], ["93", "Spitäler"], ["94", "Alter und Pflege"], ["95", "Heil- und Betäubungsmittel, Chemikalien"], ["96", "Krankheitsbekämpfung"], ["97", "Lebensmittelkontrolle"], ["98", "Tierseuchen"]]}
+],
+"acts": {
+
+}}

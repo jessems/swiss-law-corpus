@@ -1,0 +1,14 @@
+{"chapters": [
+{"id": "1", "title": "Staat – Volk – Behörden", "parts": [["10", "Verfassung"], ["11", "Kantonsgebiet"], ["13", "Gemeinden"], ["14", "Bürgerrecht. Meldewesen. Niederlassung. Aufenthalt"], ["15", "Gleichstellung Mann und Frau"], ["16", "Politische Rechte"], ["17", "Behörden und Verwaltung"], ["18", "Kirche und Staat. Religionsgemeinschaften"]]},
+{"id": "2", "title": "Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch", "parts": [["21", "Gerichtsorganisation"], ["23", "Zivilrecht"], ["24", "Notariatswesen"], ["25", "Grundbuch"], ["27", "Zivilprozess"], ["28", "Schuldbetreibung und Konkurs"]]},
+{"id": "3", "title": "Strafrecht – Strafvollzug – Opferhilfe", "parts": [["31", "Strafrecht"], ["32", "Strafverfahren"], ["33", "Strafvollzug"], ["34", "Opferhilfe"], ["35", "Gewaltschutz"]]},
+{"id": "4", "title": "Bildung – Dokumentation – Kultur", "parts": [["41", "Bildung"], ["43", "Dokumentation"], ["44", "Kultur"]]},
+{"id": "5", "title": "Militär – Bevölkerungsschutz – Polizei – Tierschutz", "parts": [["51", "Militär"], ["52", "Bevölkerungsschutz"], ["55", "Polizei"]]},
+{"id": "6", "title": "Finanzen – Steuern", "parts": [["61", "Finanzhaushalt"], ["63", "Steuern"], ["68", "Gebühren"], ["69", "Salzregal"], ["671", "Konkordate"], ["672", "Gegenrechtserklärungen"], ["673", "Internationale Gegenrechtsvereinbarungen"]]},
+{"id": "7", "title": "Raumplanung – Baurecht – Umwelt – Energie – Verkehr", "parts": [["70", "Raumplanung und öffentliches Baurecht"], ["71", "Umweltschutz"], ["72", "Öffentliche Werke"], ["73", "Energie"], ["74", "Verkehr"], ["75", "Fernmeldeverkehr"], ["78", "Enteignung"]]},
+{"id": "8", "title": "Gesundheit – Arbeit – Soziale Sicherheit", "parts": [["81", "Gesundheit"], ["82", "Arbeit"], ["83", "Sozialversicherung"], ["84", "Wohnverhältnisse"], ["85", "Fürsorge"], ["86", "Feuerpolizei und Feuerwehrwesen. Gebäudeversicherung"]]},
+{"id": "9", "title": "Volkswirtschaft", "parts": [["90", "Wirtschaftliche Entwicklung"], ["91", "Landwirtschaft"], ["92", "Forstwesen. Jagd. Fischerei"], ["93", "Industrie und Gewerbe"], ["94", "Handel"], ["95", "Kredit"]]}
+],
+"acts": {
+
+}}

@@ -28,7 +28,7 @@ Each file's front matter has a `format`. It says who marked the headings, articl
 
 | Branch | What | How it changes |
 |---|---|---|
-| `main` | the code (`swisslaw/`), the schedule, and the tables: the act catalogs (`data/catalog/`), one row per version and language (`data/versions/`), a sync log (`data/changes/`) | ordinary commits |
+| `main` | the code (`swisslaw/`), the schedule, and the tables: the act catalogs (`data/catalog/`), one row per version and language (`data/versions/`), the chapters of each collection (`data/subjects/`), a sync log (`data/changes/`) | ordinary commits |
 | `laws` | the texts: `federal/<group>/<SR>/<lang>.md`, `cantons/<ct>/<number>/<lang>.md` | **generated**; rebuilt from the tables by `python3 -m swisslaw build` and pushed, force-pushed when history was inserted |
 
 On the `laws` branch:

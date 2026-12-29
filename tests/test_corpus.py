@@ -9,7 +9,7 @@ import urllib.robotparser
 from unittest import mock
 from pathlib import Path
 
-from swisslaw import convert, fedlex, history, jura, lexfind, lexwork, native, net, odat, portals, site, sources, store, tagged
+from swisslaw import convert, fedlex, history, jura, lexfind, lexwork, native, net, odat, portals, site, sources, store, subjects, tagged
 
 AKN = b"""<?xml version="1.0" encoding="UTF-8"?>
 <akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0"><act name="x">
@@ -462,10 +462,32 @@ class History(unittest.TestCase):
         self.assertIn("2012-01-01|CH SR 102: version of 2012-01-01", self.log())
 
 
+class Subjects(unittest.TestCase):
+    TREE = {"": {"children": [1, 2]},
+            "1": {"identifier": "1", "title": "STAAT - VOLK", "children": [11]}, "11": {"identifier": "11", "title": "Volk", "children": []},
+            "2": {"identifier": "Band 2", "title": "Zivilrecht", "children": [21]}, "21": {"identifier": "A", "title": "ZGB", "children": [22]},
+            "22": {"identifier": "I", "title": "Einführung", "children": []}}
+
+    def test_place(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(store, "DATA", Path(d)):
+            subjects.save_canton("XX", self.TREE, {5: ("11.3", "11"), 6: ("200", "22")})
+            tree = subjects.load("cantons/xx")
+            place = subjects.placer("cantons/xx")
+        self.assertEqual(tree["acts"], {"xx/6": [1, 0]})          # only what the number does not say
+        self.assertEqual(tree["chapters"][0]["title"], "Staat - volk")
+        self.assertEqual([place({"key": k, "number": n}) for k, n in (("xx/5", "11.3"), ("xx/6", "200"), ("xx/7", "19"), ("xx/8", "7"))],
+                         [(0, 0), (1, 0), (0, -1), (-1, -1)])
+
+    def test_longest_id_wins(self):
+        ids = subjects._index([{"id": "I", "title": "", "parts": []}, {"id": "IX", "title": "", "parts": [["IX A", ""]]}])
+        self.assertEqual([subjects.by_number(ids, n)[0] for n in ("I B/1/2", "IX A/3", "IX B/1")], [0, 1, 1])
+
+
 class Dashboard(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.rows, cls.page = sources.rows(), site.render()      # reads every table: once is enough
+        cls.rows = sources.rows()                            # reads every table: once is enough
+        cls.page = site.render(cls.rows)
 
     def test_rows_add_up(self):
         for r in self.rows:
@@ -502,6 +524,19 @@ class Dashboard(unittest.TestCase):
         self.assertEqual(len(set(re.findall(r'href="[^"]+/tree/laws/((?:federal|cantons/\w\w))"', page))), 27)
         for r in self.rows:
             self.assertTrue(r["examples"], r["label"])
+
+    def test_subjects_add_up_to_the_bar(self):
+        for r in self.rows:
+            n = site._tally(r["acts"])
+            cur = r["current"]
+            self.assertEqual((n["native"], n["recovered"], n["third"], n["pdf"]),
+                             (cur["native"], cur["recovered"], cur["third"], cur["pdf"] + cur["located"]), r["label"])
+            if r["src"] != "fedlex":                     # new acts wait for the next full refresh; a few may
+                self.assertLess(sum(a["at"][0] < 0 for a in r["acts"]), 0.05 * len(r["acts"]), r["label"])
+            listed = site.act_list(r)
+            for c, p, *_ in listed["acts"]:
+                self.assertTrue(c < len(listed["parts"]) and (c < 0 or p < len(listed["parts"][c])), r["label"])
+            self.assertIn(f'data-acts="acts/{r["label"].lower()}.json"', self.page)
 
     def test_native_share(self):
         self.assertEqual([sources.share(a, 1000) for a in (0, 1, 435, 999, 1000)], ["0 %", "1 %", "44 %", "99 %", "100 %"])

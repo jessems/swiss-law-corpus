@@ -1,0 +1,14 @@
+{"chapters": [
+{"id": "1", "title": "Staat, Volk, Behörden und Gemeinden", "parts": [["11", "Grundlagen"], ["12", "Bürgerrecht, Niederlassung und Aufenthalt"], ["13", "Politische Rechte"], ["14", "Behörden"], ["15", "Gemeindewesen"], ["16", "Staat und Kirche"]]},
+{"id": "2", "title": "Zivilrecht, Zivilrechtspflege, Vollstreckung", "parts": [["21", "Ergänzungs- und Ausführungserlasse zum ZGB"], ["22", "Ergänzungs- und Ausführungserlasse zum OR"], ["23", "Zivilrechtspflege"], ["24", "Schuldbetreibung und Konkurs"]]},
+{"id": "3", "title": "Strafrecht, Strafrechtspflege, Strafvollzug", "parts": [["31", "Strafrecht"], ["32", "Strafverfahren"], ["33", "Strafregister, Strafkontrolle"], ["34", "Strafvollzug, Schutzaufsicht und Entlassenenfürsorge"]]},
+{"id": "4", "title": "Erziehung, Kultur", "parts": [["41", "Erziehung"], ["42", "Kultur"]]},
+{"id": "5", "title": "Landesverteidigung, Polizei", "parts": [["51", "Landesverteidigung"], ["52", "Polizei"]]},
+{"id": "6", "title": "Finanzen, Regalien", "parts": [["61", "Allgemeine Bestimmungen"], ["62", "Steuern und Abgaben"], ["63", "Regalien"]]},
+{"id": "7", "title": "Bauwesen, öffentliche Werke, Energie und Verkehr", "parts": [["71", "Allgemeine Bestimmungen"], ["72", "Raumplanung und Baupolizei"], ["73", "Öffentliche Werke"], ["74", "Wasserbau und Wasserwirtschaft"], ["75", "Energie"], ["76", "Verkehr"]]},
+{"id": "8", "title": "Gesundheit, Arbeit, soziale Sicherheit", "parts": [["81", "Gesundheit"], ["82", "Arbeit"], ["83", "Sozialversicherung"], ["84", "Wohnungswesen"], ["85", "Fürsorge"], ["86", "Schutz gegen Feuer- und Elementarschäden"]]},
+{"id": "9", "title": "Volkswirtschaft", "parts": [["91", "Wirtschaftliche Entwicklung"], ["92", "Landwirtschaft"], ["93", "Forstwesen"], ["94", "Jagd, Fischerei"], ["95", "Industrie, Gewerbe und Handel"], ["96", "Kredit"]]}
+],
+"acts": {
+
+}}

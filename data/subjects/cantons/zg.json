@@ -1,0 +1,16 @@
+{"chapters": [
+{"id": "0", "title": "Notrecht", "parts": [["01", "Notrecht des Kantonsrats"], ["02", "Notrecht des Regierungsrats"], ["03", "Übriges Notrecht"]]},
+{"id": "1", "title": "Grundlagen, Organisation, Gemeinden", "parts": [["11", "Grundlagen"], ["12", "Bürgerrecht, Niederlassung, Aufenthalt, Migration"], ["13", "Politische Rechte, Gleichstellung"], ["14", "Kantonsrat"], ["15", "Regierungsrat, Staatskanzlei, Verwaltung"], ["16", "Gerichtsorganisation, Verwaltungsrechtspflege, Anwaltsrecht"], ["17", "Gemeinden"]]},
+{"id": "2", "title": "Zivilrecht, Zivilprozess, Vollstreckung", "parts": [["21", "Zivilrecht"], ["22", "Zivilprozess, Beurkundung, Beglaubigung"], ["23", "Vollstreckung, Rechtshilfe"], ["25", "Registerharmonisierung"]]},
+{"id": "3", "title": "Strafrecht, Strafprozess, Strafvollzug", "parts": [["31", "Strafrecht"], ["32", "Strafprozess"], ["33", "Strafvollzug"]]},
+{"id": "4", "title": "Schule, Kultur, Natur- und Heimatschutz, Kirche", "parts": [["41", "Schulen"], ["42", "Kultur"], ["43", "Natur- und Heimatschutz"], ["44", "Kirche"]]},
+{"id": "5", "title": "Polizei, Militär, Zivilschutz, Notorganisation", "parts": [["51", "Polizei"], ["52", "Militär"], ["53", "Zivilschutz"], ["54", "Notorganisation"]]},
+{"id": "6", "title": "Finanzen", "parts": [["61", "Finanzhaushalt"], ["62", "Finanzausgleich"], ["63", "Steuern"], ["64", "Gebühren"], ["65", "Unternehmungen"], ["66", "Salzregal"], ["67", "Darlehen"]]},
+{"id": "7", "title": "Raumplanung, Bauwesen, Gewässer, Energie, Verkehr", "parts": [["71", "Raumplanung"], ["72", "Bauwesen"], ["73", "Wasserrecht, Gewässerschutz, Kehrichtbeseitigung"], ["74", "Energie"], ["75", "Verkehr"]]},
+{"id": "8", "title": "Gesundheit, Arbeit, soziale Sicherheit", "parts": [["81", "Schutz des ökologischen Gleichgewichts"], ["82", "Gesundheit"], ["83", "Arbeit"], ["84", "Sozialversicherung"], ["85", "Wohnverhältnisse"], ["86", "Sozialwesen"]]},
+{"id": "9", "title": "Volkswirtschaft, Landwirtschaft, Forst, Gewerbe, Handel, Industrie", "parts": [["91", "Allgemeines"], ["92", "Landwirtschaft"], ["93", "Forstwesen, Jagd, Fischerei"], ["94", "Gewerbe, Handel, Industrie"]]},
+{"id": "10", "title": "Verpflichtungskredite", "parts": [["101", "Rahmenkredite"], ["102", "Objektkredite"], ["103", "Zusatzkredite"]]}
+],
+"acts": {
+
+}}

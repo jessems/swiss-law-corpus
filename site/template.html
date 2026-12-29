@@ -47,14 +47,25 @@ dt{color:var(--ink2);font-size:14px}dd{margin:2px 0 0;font-size:26px;font-weight
 .scroll{container-type:inline-size}.dom .sum>*{border-bottom:0;border-top:1px solid var(--line)}.js .dom .sum{cursor:pointer}.js .dom .sum:hover>*{background:var(--page)}
 button.dn{font:inherit;font-weight:600;color:inherit;background:none;border:0;padding:0;cursor:pointer}button.dn:before{content:"";width:7px;height:7px;border:solid var(--ink2);border-width:0 2px 2px 0;transform:rotate(-45deg);transition:transform .15s;margin-right:1px}button.dn[aria-expanded=true]:before{transform:rotate(45deg)}
 .dom .det>td{padding:0;border:0}.det .box{position:sticky;left:0;width:100cqw;padding:4px 20px 18px 33px}.det h4{margin:6px 0 2px;font-size:15px}.det .all{display:inline-block;margin:2px 0 4px}
-.srcs{list-style:none;margin:0;padding:0}.srcs li{display:grid;grid-template-columns:minmax(200px,3fr) 130px 130px minmax(260px,5fr);gap:20px;padding:10px 0;border-top:1px solid var(--line)}.srcs li:first-child{border-top:0}.srcs small{display:block;color:var(--ink2);font-size:13px}.srcs p{margin:0;color:var(--ink2)}.srcs .fl{color:var(--ink2);font-variant-numeric:tabular-nums}.srcs .fl b{color:var(--ink);font-weight:600}
+.srcs{list-style:none;margin:0;padding:0}.srcs li{display:grid;grid-template-columns:minmax(200px,3fr) 130px 130px minmax(260px,5fr);gap:20px;padding:10px 0;border-top:1px solid var(--line)}.srcs small{display:block;color:var(--ink2);font-size:13px}.srcs p{margin:0;color:var(--ink2)}.srcs .fl{color:var(--ink2);font-variant-numeric:tabular-nums}.srcs .fl b{color:var(--ink);font-weight:600}
+.top{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between}.det .top h4{font-size:20px;letter-spacing:-.01em;margin:8px 0}.det h5{font-size:16px;margin:0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin-top:6px}.pair .w .whole{margin-bottom:18px}
+.det .types{margin:0 0 26px}.det .types th,.det .types td{padding:8px 12px 8px 0;border-bottom:1px solid var(--line);white-space:normal;position:static}.det .types thead th{color:var(--ink2);font-weight:500;padding-top:0}.types tbody th{font-weight:600}.types small{display:block;color:var(--ink2);font-weight:400;font-size:13px}.det .types tbody th{padding-left:19px}.types tbody th>i{margin-left:-19px}.types .n{width:110px}.types td:last-child,.types thead th:last-child{width:170px;padding-left:20px!important}
+.types th>i,.dom td.s>i,.acts .ty i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:8px;vertical-align:-1px}
+.only{font:inherit;color:var(--link);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.find{display:flex;gap:8px;flex-wrap:wrap}.find input{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--base);border-radius:6px;padding:6px 10px;width:200px}.note{margin:4px 0 10px;color:var(--ink2);max-width:80ch}.none{color:var(--ink2)}
+.det h6{font-size:13px;font-weight:600;margin:16px 0 4px;color:var(--ink2)}
+.ch{border-top:1px solid var(--line)}.ch:last-child{border-bottom:1px solid var(--line)}.ch>summary{display:grid;grid-template-columns:34px minmax(220px,5fr) 6fr 56px 16px;gap:14px;align-items:center;padding:8px 6px;cursor:pointer;list-style:none}.ch>summary::-webkit-details-marker{display:none}.ch>summary:hover{background:var(--page)}
+.ch>summary:after{content:"";width:7px;height:7px;border:solid var(--ink2);border-width:0 2px 2px 0;transform:rotate(-45deg)}.ch[open]>summary:after{transform:rotate(45deg)}
+.ch .no{color:var(--ink2);font-variant-numeric:tabular-nums}.ch .nm{font-weight:600;line-height:1.3}.ch .nm small{display:block;font-weight:400;color:var(--ink2);font-size:13px}.ch .bar{padding:0}.ch .bar>span{display:flex;gap:2px;min-width:3px}.ch .bar i{height:14px}.chs[data-only=a] .bar i:not(.a),.chs[data-only=d] .bar i:not(.d),.chs[data-only=t] .bar i:not(.t),.chs[data-only=c] .bar i:not(.c){opacity:.18}
+.acts{max-height:min(560px,70vh);overflow:auto;overscroll-behavior:contain;padding:0 6px 14px 54px}.acts h6{position:sticky;top:0;background:var(--surface);margin:0;padding:12px 0 4px;color:var(--ink)}.acts ul{list-style:none;margin:0;padding:0}.acts li{display:grid;grid-template-columns:92px minmax(0,1fr) 190px 84px;gap:12px;padding:5px 0;border-top:1px solid var(--line)}.acts li>span:first-child{color:var(--ink2);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.acts .ty{color:var(--ink2);font-size:13px}.acts .ty a{margin-left:6px}.acts .vs{font-size:13px;text-align:right}
+.from{margin-top:20px}.from>summary{cursor:pointer;color:var(--ink2);padding:4px 0}
 nav button{font:inherit;font-size:14px;color:var(--ink2);background:none;border:1px solid var(--base);border-radius:6px;padding:4px 10px;cursor:pointer}nav button:hover{color:var(--ink)}
 .meter i{display:block;height:4px;border-radius:2px;background:var(--a)}
 .gap{margin:18px 0 0;color:var(--ink2);font-size:15px;max-width:80ch}
 .legend.cats{flex-direction:column;align-items:flex-start;gap:6px}
 .whole{display:flex;gap:2px;height:28px;margin:0 0 12px}
 .whole i{border-radius:4px;color:#fff;font:600 13px/28px system-ui,sans-serif;padding-left:9px;min-width:2px;white-space:nowrap}
-.a{background:var(--a)}.d{background:var(--b)}.t{background:var(--c)}.c0,.bar .c{background:var(--text-only)}.b0,.bar .b{background:repeating-linear-gradient(135deg,var(--text-only) 0 4px,var(--stripe) 4px 7px)}.whole .d,.whole .t{color:#191919}.whole .b0,.whole .c0{color:var(--ink)}
+.a{background:var(--a)}.d{background:var(--b)}.t{background:var(--c)}.a0{background:var(--a)}.d0{background:var(--b)}.t0{background:var(--c)}.c0,.bar .c,.acts .c{background:var(--text-only)}.b0,.bar .b{background:repeating-linear-gradient(135deg,var(--text-only) 0 4px,var(--stripe) 4px 7px)}.whole .d,.whole .t{color:#191919}.whole .b0,.whole .c0{color:var(--ink)}
 .legend{display:flex;flex-wrap:wrap;gap:8px 28px;margin:0 0 28px;padding:0;list-style:none;font-size:14px}
 .legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:8px;vertical-align:-1px}
 .legend span{color:var(--ink2)}
@@ -66,9 +77,9 @@ th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vert
 tbody tr:last-child>*{border-bottom:0}
 thead th{font-weight:500;color:var(--ink2);font-size:13px;vertical-align:bottom;white-space:nowrap}
 .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.dom td.b{min-width:120px;width:16%}.dom td.p{font-weight:600}.dom td.past i{opacity:.6}.dom .g{border-left:1px solid var(--line)}.dom .grp>*{border-bottom:0;padding-bottom:0;color:var(--ink);font-weight:600;font-size:14px}
+.dom td.b{min-width:104px;width:15%}.dom td.p{font-weight:600}.dom td.past i{opacity:.6}.dom .g{border-left:1px solid var(--line)}.dom .grp>*{border-bottom:0;padding-bottom:0;color:var(--ink);font-weight:600;font-size:14px}
 .w p{margin:0 0 6px}.w p span{color:var(--ink2);font-size:14px}.w .whole{margin-bottom:18px}.gap.first{margin:0 0 28px}
-.dom td.s{min-width:150px}
+.dom td.s{min-width:140px;padding-left:31px}.dom td.s>i{margin-left:-19px}
 .dom th[scope=row]{position:sticky;left:0;background:var(--surface);z-index:1}
 .dom .fed+tbody .sum>*{border-top:2px solid var(--base)}
 .dom tfoot td,.dom tfoot th{border-top:2px solid var(--ink);border-bottom:0;font-weight:600}
@@ -94,7 +105,7 @@ ol.steps b{font-weight:600}ol.steps p{margin:0;color:var(--ink2)}
 footer{border-top:1px solid var(--line);padding:32px 0 64px;color:var(--ink2);font-size:14px}
 #tip{position:fixed;pointer-events:none;z-index:9;background:var(--surface);color:var(--ink);border:1px solid var(--base);border-radius:6px;padding:8px 11px;font-size:13px;line-height:1.45;box-shadow:0 4px 16px rgba(0,0,0,.14);max-width:260px}
 #tip[hidden]{display:none}#tip div{color:var(--ink2)}#tip div:nth-child(2){color:var(--ink);font-weight:600;font-size:15px}
-@media (max-width:800px){.tools select{max-width:100%}.tools button{margin-left:0}.srcs li{grid-template-columns:1fr auto;gap:4px 14px}.srcs p,.srcs .fl{grid-column:1/-1}.det .box{padding:4px 16px 16px}header{padding:48px 0 40px}.hero,.cmp,.two{grid-template-columns:1fr;gap:28px}.cmp pre{height:auto}.two{gap:0}ol.steps li{grid-template-columns:1fr;gap:4px}dl.stats{gap:14px}dd{font-size:21px}.wrap{padding:0 16px}.whole i{font-size:12px;padding-left:6px}}
+@media (max-width:800px){.tools select{max-width:100%}.tools button{margin-left:0}.pair{grid-template-columns:1fr}.types .n{width:70px}.det .types td:last-child,.types thead th:last-child{width:90px;padding-left:8px!important}.ch>summary{grid-template-columns:26px 1fr 48px 12px;gap:4px 10px}.ch .bar{grid-column:2/4;grid-row:2}.acts{padding-left:6px}.acts li{grid-template-columns:70px 1fr;gap:2px 10px}.acts .ty,.acts .vs{grid-column:2;text-align:left}.srcs li{grid-template-columns:1fr auto;gap:4px 14px}.srcs p,.srcs .fl{grid-column:1/-1}.det .box{padding:4px 16px 16px}header{padding:48px 0 40px}.hero,.cmp,.two{grid-template-columns:1fr;gap:28px}.cmp pre{height:auto}.two{gap:0}ol.steps li{grid-template-columns:1fr;gap:4px}dl.stats{gap:14px}dd{font-size:21px}.wrap{padding:0 16px}.whole i{font-size:12px;padding-left:6px}}
 </style>
 </head>
 <body>
@@ -123,14 +134,14 @@ footer{border-top:1px solid var(--line);padding:32px 0 64px;color:var(--ink2);fo
 <ul class="legend cats"><li><i class="a"></i><b>Official structure</b> The Confederation or the canton publishes the articles marked</li><li><i class="d"></i><b>Recovered from official PDF</b> We rebuilt the articles from tags inside the PDF</li><li><i class="t"></i><b>Third-party structure</b> An independent edition marked them; words checked against the PDF</li><li><i class="c0"></i><b>Text only</b> The words of the PDF, no articles marked</li><li><i class="b0"></i><b>Available, not yet imported</b> Text only today, but a version with official structure exists</li></ul>
 <p class="gap first">{{cur_left}} files of law in force are text only, most of them in {{gap4}}. {{cur_avail}}</p>
 <div class="tools"><label for="sort">Sort cantons by</label><select id="sort"><option value="label">Name</option><option value="pdf">Most text-only law in force</option><option value="native">Highest share with articles marked</option><option value="files">Most files</option></select><button type="button" id="all" aria-expanded="false">Open all</button></div>
-<p class="hint">“Browse” leads to the extracted texts on GitHub. Open a domain to see its sources, an example text from each, and how each figure was obtained. Available files would replace text we already hold, so a domain's sources overlap.</p>
+<p class="hint">Open a domain to see what its bars are made of and how its laws are ordered, down to each single text. “Browse” leads to all its texts on GitHub.</p>
 <div class="scroll" tabindex="0" role="region" aria-label="Sources by domain"><table class="dom" id="by-domain">
 <thead><tr class="grp"><td></td><th scope="colgroup" colspan="4" class="g">Law in force</th><th scope="colgroup" colspan="4" class="g">Past law</th><td></td><td></td></tr>
-<tr><th scope="col">Domain</th><th scope="col" class="n g">Files</th><th scope="col" class="n">Official<br>structure</th><th scope="col" class="n">Articles<br>marked</th><th scope="col">Share of files</th><th scope="col" class="n g">Files</th><th scope="col" class="n">Official<br>structure</th><th scope="col" class="n">Once<br>imported</th><th scope="col">Share of files</th><th scope="col">Source</th><th scope="col">Extracted<br>texts</th></tr></thead>
+<tr><th scope="col">Domain</th><th scope="col" class="n g">Files</th><th scope="col" class="n">Official<br>structure</th><th scope="col" class="n">Articles<br>marked</th><th scope="col">Share of files</th><th scope="col" class="n g">Files</th><th scope="col" class="n">Official<br>structure</th><th scope="col" class="n">Once<br>imported</th><th scope="col">Share of files</th><th scope="col">Main type of data<br>in force</th><th scope="col">Extracted<br>texts</th></tr></thead>
 {{rows}}
 <tfoot><tr><th scope="row">Total</th><td class="n g">{{cur_files}}</td><td class="n">{{cur_now}}</td><td class="n">{{cur_struct}}</td><td></td><td class="n g">{{past_files}}</td><td class="n">{{past_now}}</td><td class="n">~{{past_reach}}</td><td></td><td></td><td class="x"><a href="{{repo}}/tree/laws" aria-label="Extracted texts, all domains">Browse</a></td></tr></tfoot>
 </table></div>
-<p class="gap">A file is one version of one act in one language. Figures marked ~ are projections from a survey on {{surveyed}}. Federal PDFs come from Fedlex, cantonal PDFs from LexFind. All files together hold {{t_articles}} article headings; the same article counts once per version and language. On the LexWork portals, 64 of 64 past versions listed with a full text came back complete (16 cantons tested). Shares of PDFs with tags come from random samples.</p>
+<p class="gap">A file is one version of one act in one language. Subjects are the chapters of each official collection; their English names are ours for the cantons, Fedlex's for federal law. A domain's sources overlap, because available files would replace text we already hold. Figures marked ~ are projections from a survey on {{surveyed}}. Federal PDFs come from Fedlex, cantonal PDFs from LexFind. All files together hold {{t_articles}} article headings; the same article counts once per version and language. On the LexWork portals, 64 of 64 past versions listed with a full text came back complete (16 cantons tested). Shares of PDFs with tags come from random samples.</p>
 </div></section>
 
 <section id="pdf"><div class="wrap">
@@ -202,6 +213,35 @@ function isOpen(g){return !g.querySelector('.det').hidden}
 function sync(){var on=groups.every(isOpen);all.textContent=on?'Close all':'Open all';all.setAttribute('aria-expanded',on)}
 groups.forEach(function(g){open(g,false);g.querySelector('.sum').addEventListener('click',function(ev){if(ev.target.closest('a'))return;open(g,!isOpen(g));sync()})});
 all.addEventListener('click',function(){var on=!groups.every(isOpen);groups.forEach(function(g){open(g,on)});sync()});sync();
+// The laws of a domain are loaded when a subject is first opened or searched
+var REPO='{{repo}}',TYPES={a:'Official structure',d:'Recovered from PDF',t:'Third-party structure',c:'Text only'},lists={};
+function load(box){var u=box.dataset.acts;return lists[u]=lists[u]||fetch(u).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(e){delete lists[u];throw e})}
+function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n}
+function link(x,h){var a=el('a','',x);a.href=h;return a}
+function enc(p){return p.split('/').map(encodeURIComponent).join('/')}
+function item(a){var li=el('li'),ty=el('span','ty'),vs=el('span','vs'),t=a[5]?a[5].split(' ').map(function(x){return x.split(':')}):[],p=enc(a[4]),by={},title=el('span');
+function url(l){return REPO+'/blob/laws/'+p+'/'+l+'.md'}
+title.appendChild(t.length?link(a[3]||a[2],url(t[0][0])):el('span','',a[3]||a[2]));
+t.forEach(function(x){(by[x[1]]=by[x[1]]||[]).push(x[0])});
+Object.keys(by).forEach(function(k){var d=el('div');d.appendChild(el('i',k+' '+k+'0'));d.appendChild(document.createTextNode(TYPES[k]));if(t.length>1)by[k].forEach(function(l){d.appendChild(link(l,url(l)))});ty.appendChild(d)});
+if(!t.length)ty.textContent='No text: scan or not yet fetched';
+if(t.length)vs.appendChild(link(a[6]+(a[6]===1?' version':' versions'),REPO+'/commits/laws/'+p));
+li.appendChild(el('span','',a[2]));li.appendChild(title);li.appendChild(ty);li.appendChild(vs);return li}
+function fill(ch,d,rows){var c=+ch.dataset.c,out=ch.querySelector('.acts'),last=null,ul;out.textContent='';
+rows.forEach(function(a){if(a[1]!==last||!ul){last=a[1];var h=c>=0&&last>=0?d.parts[c][last]:'';if(h)out.appendChild(el('h6','',h));ul=el('ul');out.appendChild(ul)}ul.appendChild(item(a))})}
+[].forEach.call(document.querySelectorAll('.chs'),function(box){var g=box.closest('.box'),q=g.querySelector('.find input'),ty=g.querySelector('.find select'),none=g.querySelector('.none'),chs=[].slice.call(box.querySelectorAll('.ch')),timer;
+chs.forEach(function(ch){ch.total=ch.querySelector('.ct').textContent});
+function match(a){var s=q.value.trim().toLowerCase();return (!ty.value||a[5].split(' ').some(function(x){return x.split(':')[1]===ty.value}))&&(!s||a[2].toLowerCase().indexOf(s)===0||a[3].toLowerCase().indexOf(s)>=0)}
+function rowsOf(d,ch){return d.acts.filter(function(a){return a[0]===+ch.dataset.c&&match(a)})}
+function fail(ch){ch.querySelector('.acts').textContent='The list could not be loaded. All texts are on GitHub.'}
+chs.forEach(function(ch){ch.addEventListener('toggle',function(){if(ch.open)load(box).then(function(d){fill(ch,d,rowsOf(d,ch))},function(){fail(ch)})})});
+function filter(){var on=q.value.trim()||ty.value;box.dataset.only=ty.value;load(box).then(function(d){var all=0,found=chs.map(function(ch){var r=rowsOf(d,ch);all+=r.length;return r});
+chs.forEach(function(ch,i){var n=found[i].reduce(function(s,a){return s+(ty.value?a[5].split(' ').filter(function(x){return x.split(':')[1]===ty.value}).length:a[5]?a[5].split(' ').length:0)},0);
+ch.hidden=on&&!found[i].length;ch.querySelector('.ct').textContent=on?n.toLocaleString('en'):ch.total;
+var o=!!on&&found[i].length>0&&(all<=150||(on&&ch.open));if(ch.open&&o)fill(ch,d,found[i]);ch.open=o});
+[].forEach.call(box.querySelectorAll('h6'),function(h){if(h.parentNode===box)h.hidden=!!on});none.hidden=!on||all>0},function(){})}
+q.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(filter,180)});ty.addEventListener('change',filter);
+[].forEach.call(g.querySelectorAll('.only'),function(b){b.addEventListener('click',function(){ty.value=b.dataset.only;filter();q.closest('.top').scrollIntoView({block:'start'})})})});
 function sort(){var k=sel.value;groups.sort(function(a,b){var f=b.classList.contains('fed')-a.classList.contains('fed');if(f)return f;return (k==='label'?0:b.dataset[k]-a.dataset[k])||(a.dataset.label<b.dataset.label?-1:1)});groups.forEach(function(g){tab.insertBefore(g,tab.tFoot)})}
 sel.addEventListener('change',sort);sort();
 })();

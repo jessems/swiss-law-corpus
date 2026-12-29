@@ -1,0 +1,14 @@
+{"chapters": [
+{"id": "I", "title": "Verfassung und Rechte des Volkes", "parts": [["I A", "Grundlagen"], ["I B", "Kantonsgebiet"], ["I C", "Bürgerrecht – Niederlassung – Aufenthalt"], ["I D", "Politische Rechte – Gesetzgebung – Wahlen"], ["I E", "Gleichstellung von Frau und Mann"], ["I F", "Information der Öffentlichkeit – Datenschutz – Archivwesen"]]},
+{"id": "II", "title": "Organisation des Kantons und der Gemeinden", "parts": [["II A", "Organisation und Aufgabe des Kantons"], ["II B", "Interkantonale Zusammenarbeit"], ["II C", "Besoldungen, Entschädigungen und Teuerungszulagen"], ["II D", "Behörden-, Personal- und Pfarrerversicherung"], ["II E", "Gemeindewesen"], ["II F", "Staatshaftung"], ["II G", "Beschaffungswesen"], ["II H", "Digitale Verwaltung"]]},
+{"id": "III", "title": "Gerichtswesen – Zivilrecht – Strafrecht", "parts": [["III A", "Gerichtsorganisation"], ["III B", "Zivilrecht"], ["III C", "Zivilprozessrecht"], ["III D", "Schuldbetreibung und Konkurs"], ["III E", "Strafrecht"], ["III F", "Strafprozessrecht und Strafvollzug"], ["III G", "Verwaltungsrechtspflege"], ["III H", "Rechtsauskunftsstellen"], ["III I", "Rechtsanwälte"]]},
+{"id": "IV", "title": "Kirche – Schule – Kultur", "parts": [["IV A", "Kirche"], ["IV B", "Schule"], ["IV C", "Lehrpersonen"], ["IV D", "Turnen und Sport"], ["IV E", "Stipendien"], ["IV F", "Wissenschaft und Kultur"], ["IV G", "Natur-, Heimat- und Denkmalschutz"]]},
+{"id": "V", "title": "Schutz und Abwehr", "parts": [["V A", "Polizei"], ["V B", "Polizeiaufgaben"], ["V C", "Feuerpolizei"], ["V D", "Sachversicherungen"], ["V E", "Militärwesen"], ["V F", "Zivilschutz"], ["V G", "Bevölkerungsschutz"], ["V H", "Landesversorgung"]]},
+{"id": "VI", "title": "Finanzen – Regalien", "parts": [["VI A", "Finanzen"], ["VI B", "Banken"], ["VI C", "Steuern – Gebühren – Abgaben"], ["VI D", "Steuerabkommen"], ["VI E", "Regalien"], ["VI F", "Beteiligungen"], ["VI G", "Konzessionen"]]},
+{"id": "VII", "title": "Raumplanung – Bauwesen – Öffentliche Werke – Verkehr – Energie", "parts": [["VII A", "Raumplanung"], ["VII B", "Bauwesen"], ["VII C", "Öffentliche Werke"], ["VII D", "Verkehr"], ["VII E", "Energie"]]},
+{"id": "VIII", "title": "Gesundheit – Umweltschutz – Arbeit – Soziale Sicherheit", "parts": [["VIII A", "Gesundheit"], ["VIII B", "Umweltschutz"], ["VIII C", "Arbeit"], ["VIII D", "Sozialversicherungen"], ["VIII E", "Fürsorge"]]},
+{"id": "IX", "title": "Volkswirtschaft", "parts": [["IX A", "Allgemeines"], ["IX B", "Handel, Gewerbe, Industrie"], ["IX C", "Fremdenverkehr und Tourismus"], ["IX D", "Landwirtschaft"], ["IX E", "Forstwesen"]]}
+],
+"acts": {
+
+}}

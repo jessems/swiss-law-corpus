@@ -1,0 +1,16 @@
+{"chapters": [
+{"id": "1", "title": "Staat - Volk", "parts": [["1.1", "Verfassung"], ["1.4", "Volk"]]},
+{"id": "2", "title": "Politische Rechte - Behörden", "parts": [["2.1", "Politische Rechte"], ["2.2", "Behörden: allgemeine Bestimmungen"], ["2.3", "Behörden: im Einzelnen"], ["2.4", "Angestellte"]]},
+{"id": "3", "title": "Allgemeine Funktionen im Gemeinwesen", "parts": [["3.1", "Amtliche Veröffentlichungen"], ["3.2", "Finanzen"], ["3.3", "Öffentliche Unternehmung"], ["3.6", "Landesverteidigung"], ["3.8", "Polizei, polizeiliche Zusammenarbeit"], ["3.9", "Strafrecht, Strafprozess, Strafvollzug"]]},
+{"id": "9", "title": "Privatrecht - Zivilprozess - Vollstreckung", "parts": [["9.2", "Grundlagen der Zivilrechtspflege"], ["9.3", "Zivilrecht"], ["9.4", "Obligationenrecht"], ["9.5", "Spezialprivatrecht"]]},
+{"id": "10", "title": "Schule - Wissenschaft - Kultur", "parts": [["10.1", "Volksschule"], ["10.2", "Mittelschule, Fachhochschule, Hochschule, Stipendien"], ["10.3", "Ausbildungsabschlüsse"], ["10.4", "Sport"], ["10.5", "Natur-, Landschafts- und Heimatschutz, Denkmalpflege"], ["10.6", "Archive, Bibliotheken"], ["10.7", "Ausserschule Jugendarbeit"], ["10.8", "Kultur"]]},
+{"id": "20", "title": "Arbeit - Soziale Sicherheit - Sozialhilfe", "parts": [["20.1", "Schutz des Arbeitsverhältnisses"], ["20.2", "Sozialversicherung"], ["20.3", "Spitalwesen, Wohnverhältnisse, Sozialhilfe"]]},
+{"id": "30", "title": "Polizeiliche Aufgaben", "parts": [["30.1", "Allgemeine Ordnungspolizei"], ["30.2", "Gesundheitspolizei"], ["30.3", "Feuerpolizei"], ["30.4", "Sicherheitspolizei"]]},
+{"id": "40", "title": "Pflege der Umwelt - Nutzung der Natur", "parts": [["40.1", "Boden"], ["40.2", "Wald, Weide"], ["40.3", "Jagd, Wild- und Vogelschutz, Fischerei"], ["40.4", "Wasser"], ["40.5", "Bergregal, Untergrund"], ["40.6", "Elektrizität"], ["40.7", "Umweltschutz, Energie"]]},
+{"id": "50", "title": "Verkehr - Transport", "parts": [["50.1", "Strassen, Wege"], ["50.2", "Schifffahrt"], ["50.3", "Bahnen, Skilifte"], ["50.4", "Luftfahrt"], ["50.5", "Öffentlicher Verkehr"]]},
+{"id": "60", "title": "Landwirtschaft", "parts": [["60.1", "Grundlagen"], ["60.2", "Tierzucht, Tierseuchen, Viehhandel"], ["60.3", "Übrige Landwirtschaftszweige"], ["60.4", "Pachtrecht"]]},
+{"id": "70", "title": "Handel - Gewerbe - Industrie", "parts": [["70.1", "Allgemeine Massnahmen"], ["70.2", "Gastgewerbe, Ski- und Bergführerwesen, Tourismus"], ["70.3", "Übrige Wirtschaftszweige"]]}
+],
+"acts": {
+"ur/33722": [4, -1]
+}}

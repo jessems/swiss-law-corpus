@@ -1,0 +1,16 @@
+{"chapters": [
+{"id": "0", "title": "Register", "parts": []},
+{"id": "1", "title": "Grundlagen und Organisation, öffentliche Abgaben", "parts": [["10", "Kantonsverfassung, Wappen"], ["11", "Bürgerrecht, Niederlassung, Aufenthalt"], ["12", "Politische Rechte"], ["14", "Behörden und Verwaltung"], ["15", "Bezirke und Gemeinden"], ["16", "Kirche und Staat"], ["17", "Öffentliche Abgaben"], ["18", "Interkantonale Zusammenarbeit"]]},
+{"id": "2", "title": "Zivilrecht, Strafrecht, Rechtspflege", "parts": [["21", "Zivilrecht"], ["22", "Strafrecht"], ["23", "Rechtspflege"], ["25", "Strafvollzug"], ["27", "Schuldbetreibung und Konkurs; Vollstreckung"], ["28", "Anwaltsrecht"]]},
+{"id": "3", "title": "Volkswirtschaft, Sozialgesetzgebung", "parts": [["31", "Volkswirtschaft"], ["32", "Banken, Bürgschaftsfonds"], ["33", "Gewerbepolizei"], ["35", "Arbeitnehmerschutz"], ["36", "Sozialversicherungen"], ["37", "Familienschutz"], ["38", "Sozialhilfe"], ["39", "Wohnbau- und Eigentumsförderung"]]},
+{"id": "4", "title": "Planungs- und Baurecht, Strassen, Wege, Gewässer", "parts": [["40", "Planungs- und Baurecht"], ["42", "Energie"], ["43", "Öffentliches Beschaffungswesen"], ["44", "Strassen und Wege"], ["45", "Öffentliche Gewässer"], ["47", "Enteignungsrecht"]]},
+{"id": "5", "title": "Verteidigung, Bevölkerungsschutz, Sicherheit und Gesundheit", "parts": [["51", "Verteidigung, Bevölkerungsschutz"], ["52", "Polizei"], ["53", "Feuerschutz, Gebäudeversicherung"], ["54", "Öffentliche Ordnung und Sicherheit"], ["57", "Gesundheit"], ["58", "Lebensmittelpolizei"]]},
+{"id": "6", "title": "Erziehung, Bildung, Kultur", "parts": [["61", "Volksschulen"], ["62", "Sekundarstufe ll"], ["63", "Tertiärstufe"], ["66", "Ausbildungsförderung"], ["67", "Kulturförderung"], ["68", "Turnen und Sport"]]},
+{"id": "7", "title": "Umwelt- und Tierschutz, Jagd und Fischerei, Verkehr", "parts": [["71", "Umweltschutz"], ["72", "Natur-, Landschafts- und Heimatschutz"], ["74", "Tierschutz"], ["76", "Jagd"], ["77", "Fischerei"], ["78", "Verkehr"]]}
+],
+"acts": {
+"sz/32679": [0, -1],
+"sz/32680": [0, -1],
+"sz/34378": [0, -1],
+"sz/34828": [1, 6]
+}}

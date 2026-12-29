@@ -1,0 +1,14 @@
+{"chapters": [
+{"id": "1", "title": "Grundlagen, Bürgerrecht, Organisation", "parts": [["11", "Staatsrechtliche Grundlagen des Kantons"], ["13", "Bürgerrecht"], ["15", "Politische Rechte"], ["17", "Organisation des Kantons"], ["18", "Publikation der Erlasse"]]},
+{"id": "2", "title": "Zivilrecht, Vollstreckung", "parts": [["21", "Zivilrecht"], ["22", "Vollstreckung"]]},
+{"id": "3", "title": "Rechtspflege", "parts": [["31", "Allgemeine Bestimmungen"], ["32", "Zivilrechtspflege"], ["35", "Strafrechtspflege"], ["37", "Verwaltungsrechtspflege"]]},
+{"id": "4", "title": "Kirche, Erziehung, Berufsbildung, Kultur, Naturschutz", "parts": [["41", "Kirche"], ["42", "Erziehung"], ["43", "Berufsbildung"], ["44", "Förderung Behinderter"], ["45", "Hilfsinstitutionen für Schulung und Ausbildung"], ["47", "Turnen und Sport"], ["49", "Kultur, Naturschutz"]]},
+{"id": "5", "title": "Gesundheit, Arbeit, Sozialrecht", "parts": [["50", "Sanitätswesen"], ["52", "Ruhetage"], ["53", "Arbeitsrecht"], ["54", "Sozialversicherung, Arbeitsvermittlung, Öffentliche Sozialhilfe, Familienschutz"]]},
+{"id": "6", "title": "Polizei, Militär, Bevölkerungsschutz, Zivilschutz", "parts": [["61", "Polizei"], ["62", "Militär"], ["63", "Bevölkerungsschutz"], ["64", "Zivilschutz"]]},
+{"id": "7", "title": "Finanzwesen, Regalien", "parts": [["71", "Allgemeine Bestimmungen"], ["72", "Steuern"], ["73", "Finanzausgleich"], ["74", "Jagdregal"], ["76", "Fischereiregal"], ["78", "Salzregal"]]},
+{"id": "8", "title": "Planung, Bau, Wasserwirtschaft, Gewässerschutz, Umweltschutz, Gebäude- und Elementarschadenversicherung, Schätzungen, Verkehr", "parts": [["80", "Planung, Bau"], ["81", "Wasserwirtschaft, Elektrizität, Gewässerschutz, Abfallbeseitigung"], ["82", "Umweltschutz, Klimaschutz"], ["83", "Gebäude- und Elementarschadenversicherung"], ["84", "Brandschutz"], ["85", "Amtliche Immobilienbewertungen"], ["87", "Verkehrswesen"]]},
+{"id": "9", "title": "Volkswirtschaft", "parts": [["91", "Landwirtschaft"], ["92", "Forstwirtschaft"], ["93", "Wirtschaftsförderung, Handel, Industrie, Gewerbe"], ["94", "Fremdenverkehr, Tourismus"], ["95", "Preisüberwachung, Wohnverhältnisse"], ["96", "Förderung digitale Transformation"]]}
+],
+"acts": {
+
+}}

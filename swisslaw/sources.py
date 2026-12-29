@@ -12,7 +12,7 @@ import subprocess
 import threading
 from collections import Counter
 
-from . import store, sync
+from . import store, subjects, sync
 
 ARTICLE = re.compile(rb"(?m)^\s*(?:#+\s*)?(?:\*\*)?(?:Art\.?|Artikel|Article|Articolo|ART\.?|\xc2\xa7)"
                      rb"(?:[ \t]|\xc2\xa0)*(?:\d+|premier|unique)")
@@ -115,6 +115,27 @@ def examples(src: str, current: list[dict]) -> dict[str, dict]:
     return best
 
 
+def acts_in_force(src: str, ok: list[dict], now: set[int]) -> list[dict]:
+    """Every act in force in the order of the collection: its place (chapter, part), its texts [(lang, format)] and
+    how many versions of it are in the corpus."""
+    texts: dict[str, list] = {}
+    dates: dict[str, set] = {}
+    for r in ok:
+        dates.setdefault(r["key"], set()).add(r["date"])
+        if id(r) in now:
+            texts.setdefault(r["key"], []).append((r["lang"], r["format"]))
+    place = subjects.placer(src)
+    out = [{"at": place(a), "number": a.get("sr") or a.get("number") or "", "title": a.get("title") or a.get("title_de")
+            or a.get("title_fr") or a.get("title_it") or "", "path": a["path"], "texts": sorted(texts.get(a["key"], [])),
+            "versions": len(dates.get(a["key"], ()))}
+           for a in store.read_csv(store.catalog_path(src)) if a["in_force"] == "yes"]
+
+    def order(a: dict) -> tuple:
+        last = (a["at"][0] < 0, a["at"])
+        return last, [(not x.isdigit(), int(x) if x.isdigit() else 0, x) for x in re.findall(r"\d+|[^\d]+", a["number"])], a["title"]
+    return sorted(out, key=order)
+
+
 def rows() -> list[dict]:
     """One row per domain: files per category; split into `current` (law in
     force) and `past` (earlier versions and repealed acts)."""
@@ -130,7 +151,7 @@ def rows() -> list[dict]:
         cur = _part([r for r in ok if id(r) in now], loc.get("current", none),
                     loc.get("tagged", {}).get("current"))
         past = _part([r for r in ok if id(r) not in now], loc.get("past", none))
-        out.append({"src": src, "label": label(src), "articles": articles.get(src), "texts": texts_url(src),
+        out.append({"acts": acts_in_force(src, ok, now), "src": src, "label": label(src), "articles": articles.get(src), "texts": texts_url(src),
                     "examples": examples(src, [r for r in ok if id(r) in now]), "current": cur, "past": past,
                     **{k: cur[k] + past[k] for k in KEYS},
                     "source": loc["source"], "basis": loc["basis"], "other": loc.get("label", "")})

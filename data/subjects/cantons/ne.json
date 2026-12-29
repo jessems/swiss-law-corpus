@@ -1,0 +1,14 @@
+{"chapters": [
+{"id": "1", "title": "État – Peuple – Autorités", "parts": [["10", "Constitution et autres actes fondamentaux"], ["11", "Communes - Voir sous 17"], ["12", "Maintien de la tranquillité et de l'ordre public"], ["13", "Droit de cité – Établissement – Séjour"], ["14", "Droits politiques"], ["15", "Autorités"], ["16", "Organisation judiciaire – Avocats et notaires"], ["17", "Communes"], ["18", "Églises"], ["131.0", "Loi sur le droit de cité neuchâtelois (LDCN), du 27 mars 2017"]]},
+{"id": "2", "title": "Droit privé – Procédure civile – Exécution", "parts": [["21", "Dispositions complémentaires et d'exécution du code civil"], ["22", "Dispositions complémentaires et d'exécution du code des obligations"], ["24", "Concurrence déloyale (renvoi) voir sous 941.01 voir sous 161.1"], ["25", "Procédure civile"], ["26", "Poursuite pour dettes et faillite"]]},
+{"id": "3", "title": "Droit pénal – Procédure pénale – Exécution", "parts": [["31", "Droit pénal"], ["32", "Procédure pénale"], ["34", "Casier judiciaire"], ["35", "Exécution"]]},
+{"id": "4", "title": "Enseignement – Science – Culture – Environnement", "parts": [["40", "Enseignement préscolaire"], ["41", "Enseignement"], ["44", "Science"], ["45", "Culture"], ["46", "Environnement"]]},
+{"id": "5", "title": "Défense générale – Police", "parts": [["50", "Défense militaire"], ["51", "Défense civile"], ["52", "Protection civile"], ["54", "Défense économique"], ["56", "Police"]]},
+{"id": "6", "title": "Finances", "parts": [["60", "Gestion financière"], ["62", "Banque cantonale"], ["63", "Contributions publiques"], ["66", "Monopole de l'alcool"], ["68", "Régales"]]},
+{"id": "7", "title": "Travaux publics – Énergie – Transports et communications", "parts": [["70", "Aménagement du territoire"], ["71", "Expropriation"], ["72", "Constructions"], ["73", "Travaux publics"], ["74", "Énergie"], ["75", "Géoinformation"], ["76", "Transports et communications"], ["78", "Postes et télécommunications"]]},
+{"id": "8", "title": "Santé – Travail – Sécurité sociale – Dommages dus aux éléments", "parts": [["80", "Santé"], ["81", "Travail"], ["82", "Assurances sociales"], ["83", "Assistance sociale"], ["84", "Habitat"], ["85", "Assurance-vie"], ["86", "Protection contre les dommages dus aux éléments"]]},
+{"id": "9", "title": "Économie", "parts": [["90", "Développement général de l'économie"], ["91", "Agriculture"], ["92", "Forêts – Chasse – Pêche"], ["93", "Industrie et artisanat"], ["94", "Commerce"], ["95", "Crédit"], ["96", "Assurance"], ["97", "Économie de guerre voir sous chapitre 54"], ["98", "Statistiques voir sous chapitre 442.1"], ["99", "Aide humanitaire et coopération au développement"]]}
+],
+"acts": {
+"ne/11202": [0, 3]
+}}

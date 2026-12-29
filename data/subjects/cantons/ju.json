@@ -1,0 +1,14 @@
+{"chapters": [
+{"id": "1", "title": "État, peuple, autorités", "parts": [["10", "Constitution et autres actes fondamentaux"], ["11", "Traités, concordats et conventions"], ["13", "Population et territoire"], ["14", "Droit de cité, établissement, séjour"], ["15", "Droits fondamentaux"], ["16", "Droits politiques"], ["17", "Autorités"], ["18", "Organisation judiciaire, avocats et notaires"], ["19", "Communes"]]},
+{"id": "2", "title": "Droit privé, procédure civile, exécution", "parts": [["21", "Dispositions complémentaires et d'exécution du Code civil suisse"], ["22", "Dispositions complémentaires et d'exécution du Code des obligations"], ["27", "Procédure civile"], ["28", "Poursuite pour dettes et faillite"]]},
+{"id": "3", "title": "Droit pénal, procédure pénale, exécution", "parts": [["31", "Droit pénal"], ["32", "Procédure pénale"], ["33", "Casier judiciaire"], ["34", "Exécution"], ["35", "Entraide judiciaire dans les affaires pénales de droit cantonal"]]},
+{"id": "4", "title": "Éducation, science, culture, Église", "parts": [["41", "Education et science"], ["44", "Culture"], ["45", "Protection de la nature et du paysage"], ["47", "Eglise"]]},
+{"id": "5", "title": "Défense nationale, police", "parts": [["51", "Défense militaire"], ["52", "Protection civile"], ["53", "Approvisionnement économique du pays"], ["55", "Police"]]},
+{"id": "6", "title": "Finances, régales", "parts": [["61", "Gestion financière"], ["62", "Subventions"], ["64", "Impôts et droits"], ["65", "Péréquation financière"], ["69", "Régales"]]},
+{"id": "7", "title": "Constructions, travaux publics, énergie, transports et communications", "parts": [["70", "Aménagement du territoire et constructions"], ["71", "Expropriation"], ["72", "Travaux publics"], ["73", "Energie"], ["74", "Transports et communications"], ["75", "Eaux"]]},
+{"id": "8", "title": "Santé, travail, sécurité sociale", "parts": [["81", "Santé"], ["82", "Travail"], ["83", "Assurances sociales"], ["84", "Habitat"], ["85", "Aide sociale"], ["87", "Protection contre les incendies et les dommages dus aux éléments"]]},
+{"id": "9", "title": "Économie", "parts": [["90", "Développement général de l'économie"], ["91", "Agriculture"], ["92", "Forêts, chasse, pêche"], ["93", "Industrie et artisanat"], ["94", "Commerce"], ["95", "Crédit"], ["97", "Coopération"]]}
+],
+"acts": {
+
+}}

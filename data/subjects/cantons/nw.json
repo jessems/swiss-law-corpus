@@ -1,0 +1,14 @@
+{"chapters": [
+{"id": "1", "title": "Staat - Volk - Behörden", "parts": [["11", "Grundlagen"], ["12", "Bürgerrecht, Niederlassung und Aufenthalt"], ["13", "Politische Rechte"], ["14", "Veröffentlichung der Erlasse"], ["15", "Organisation der kantonalen Gewalten"], ["16", "Behörden und Personal"], ["17", "Gemeinden"], ["18", "Korporationen"], ["19", "Staat und Kirche"]]},
+{"id": "2", "title": "Zivilrecht - Strafrecht - Rechtspflege - Vollzug", "parts": [["21", "Zivilgesetzbuch"], ["22", "Obligationenrecht"], ["23", "Datenschutz und Registerharmonisierung"], ["24", "Unlauterer Wettbewerb und Kartelle"], ["25", "Strafrecht"], ["26", "Rechtspflege"], ["27", "Vollstreckung und Vollzug"]]},
+{"id": "3", "title": "Bildung - Kultur", "parts": [["31", "Bildung"], ["32", "Kultur"], ["33", "Natur- und Landschaftsschutz"]]},
+{"id": "4", "title": "Militär - Zivilschutz", "parts": [["41", "Militär"], ["42", "Zivilschutz"], ["43", "Wirtschaftliche Landesversorgung"]]},
+{"id": "5", "title": "Finanzen", "parts": [["51", "Organisation"], ["52", "Kantonale und kommunale Steuern"], ["53", "Eidgenössische Steuern"], ["54", "Ersatzabgaben"]]},
+{"id": "6", "title": "Bau - Strassen - Wasser - Energie - Verkehr", "parts": [["61", "Planung und Bau"], ["62", "Strassen"], ["63", "Wasserrecht"], ["64", "Energie"], ["65", "Verkehr"]]},
+{"id": "7", "title": "Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit", "parts": [["71", "Gesundheit"], ["72", "Umweltschutz"], ["73", "Arbeit"], ["74", "Sozialversicherung"], ["75", "Wohnverhältnisse"], ["76", "Fürsorge"]]},
+{"id": "8", "title": "Wirtschaft", "parts": [["81", "Wirtschaftliche Entwicklung"], ["82", "Landwirtschaft"], ["83", "Forstwesen"], ["84", "Jagd und Fischerei"], ["85", "Industrie und Gewerbe"], ["86", "Handel"]]},
+{"id": "9", "title": "Polizei", "parts": [["91", "Organisation"], ["92", "Schutz der öffentlichen Ordnung und Sicherheit"], ["93", "Gewerbepolizei"], ["94", "Weitere Polizeiaufgaben"]]}
+],
+"acts": {
+
+}}

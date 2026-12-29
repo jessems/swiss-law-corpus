@@ -1,0 +1,14 @@
+{"chapters": [
+{"id": "1", "title": "Staat - Volk - Behörden", "parts": [["10", "Kantonsverfassung"], ["11", "Kantonsgebiet. Wappen"], ["13", "Gemeinden"], ["14", "Bürgerrecht. Niederlassung. Aufenthalt"], ["16", "Politische Rechte"], ["17", "Staatliche Gewalten. Behörden"], ["18", "Staat und Kirche"]]},
+{"id": "2", "title": "Privatrecht - Zivilrechtspflege - Vollstreckung", "parts": [["21", "Zivilgesetzbuch"], ["22", "Obligationenrecht"], ["27", "Zivilrechtspflege"], ["28", "Schuldbetreibung und Konkurs"]]},
+{"id": "3", "title": "Strafrecht - Strafrechtspflege - Strafvollzug", "parts": [["31", "Strafrecht"], ["33", "Strafregister"], ["34", "Strafvollzug"], ["35", "Rechtshilfe"]]},
+{"id": "4", "title": "Schule - Wissenschaft - Kultur", "parts": [["41", "Schule"], ["43", "Dokumentation"], ["44", "Kultur. Kunst"], ["45", "Natur- und Heimatschutz"]]},
+{"id": "5", "title": "Militärwesen - Zivilschutz - Polizeiwesen", "parts": [["51", "Militärwesen. Waffen"], ["52", "Zivilschutz"], ["53", "Ausserordentliche Lagen"], ["54", "Innere Sicherheit"], ["55", "Polizeiwesen"]]},
+{"id": "6", "title": "Finanzen", "parts": [["61", "Organisation allgemein"], ["63", "Gebühren. Abgaben"], ["64", "Steuern"], ["66", "Wehrpflichtersatz"], ["67", "Ausschluss von Steuerabkommen. Gegenrechtserklärungen"], ["69", "Salzregal"]]},
+{"id": "7", "title": "Bauwesen - Öffentliche Werke - Energie - Verkehr", "parts": [["70", "Raumplanung. Bauwesen. Feuerschutz"], ["71", "Enteignung"], ["72", "Werke"], ["73", "Energie"], ["74", "Verkehr"]]},
+{"id": "8", "title": "Gesundheit - Arbeit - Soziale Sicherheit", "parts": [["81", "Gesundheit"], ["82", "Arbeit"], ["83", "Sozialversicherung"], ["84", "Wohnverhältnisse"], ["85", "Sozialhilfe und soziale Einrichtungen"], ["86", "Familienergänzende Kinderbetreuung"]]},
+{"id": "9", "title": "Volkswirtschaft", "parts": [["90", "Wirtschaftliche Entwicklung"], ["91", "Landwirtschaft"], ["92", "Forstwesen. Jagd. Fischerei"], ["93", "Industrie und Gewerbe"], ["94", "Handel"], ["95", "Staatliche Unternehmungen. Bankwesen"]]}
+],
+"acts": {
+
+}}

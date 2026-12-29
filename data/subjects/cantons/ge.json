@@ -1,0 +1,18 @@
+{"chapters": [
+{"id": "A", "title": "Structure cantonale et principes fondamentaux", "parts": [["A 1", "Territoire, lien à la Confédération"], ["A 2", "Constitution et principes généraux"], ["A 3", "Dénomination, armoiries et couleurs de l’Etat"], ["A 4", "Nationalité"], ["A 5", "Droits politiques"]]},
+{"id": "B", "title": "Organisation du canton", "parts": [["B 1", "Pouvoirs législatif et exécutif"], ["B 2", "Publications officielles et archives"], ["B 3", "Pièces d’identité"], ["B 4", "Organisation de l’administration"], ["B 5", "Statuts, traitements et retraite"], ["B 6", "Organisation des communes"]]},
+{"id": "C", "title": "Instruction publique, culture", "parts": [["C 1", "Instruction publique"], ["C 2", "Formation professionnelle"], ["C 3", "Culture"], ["C 4", "Religion"]]},
+{"id": "D", "title": "Finances et contributions", "parts": [["D 1", "Organisation"], ["D 2", "Etablissements financiers et de crédit, emprunts"], ["D 3", "Impôts et taxes"]]},
+{"id": "E", "title": "Droit civil et droit pénal, organisation judiciaire et procédure", "parts": [["E 1", "Droit civil et droit des obligations"], ["E 2", "Organisation judiciaire et pouvoir judiciaire"], ["E 3", "Procédure civile"], ["E 4", "Droit pénal et procédure pénale"], ["E 5", "Procédure administrative"], ["E 6", "Professions juridiques"]]},
+{"id": "F", "title": "Police", "parts": [["F 1", "Organisation de la police"], ["F 2", "Séjour et établissements, police des étrangers, recensement"], ["F 3", "Police de la rue et autres lieux publics"], ["F 4", "Police du feu"]]},
+{"id": "G", "title": "Militaire, protection civile et défense générale", "parts": [["G 1", "Service militaire"], ["G 2", "Protection civile"], ["G 3", "Défense générale"]]},
+{"id": "H", "title": "Transports et communications", "parts": [["H 1", "Circulation"], ["H 2", "Navigation"], ["H 3", "Navigation aérienne"]]},
+{"id": "I", "title": "Commerce, industrie, arts et métiers, logement", "parts": [["I 1", "Commerce, industrie et tourisme"], ["I 2", "Professions et métiers divers"], ["I 3", "Spectacles, divertissements, jeux et loteries"], ["I 4", "Logement"]]},
+{"id": "J", "title": "Législation sociale", "parts": [["J 1", "Relations du travail"], ["J 2", "Placement et chômage"], ["J 3", "Assurances contre la maladie et les accidents"], ["J 4", "Assistance"], ["J 5", "Protection de la famille"], ["J 6", "Protection de la jeunesse"], ["J 7", "Protection de la vieillesse"]]},
+{"id": "K", "title": "Santé", "parts": [["K 1", "Police sanitaire, lutte contre les maladies"], ["K 2", "Etablissements hospitaliers"], ["K 3", "Professions médicales et auxiliaires"], ["K 4", "Médicaments, stupéfiants, produits divers"], ["K 5", "Denrées alimentaires"]]},
+{"id": "L", "title": "Domaine public et travaux", "parts": [["L 1", "Voies de communication et urbanisme"], ["L 2", "Eaux et énergies"], ["L 3", "Sous-sol"], ["L 4", "Monuments et sites, décoration"], ["L 5", "Police des constructions, sécurité publique"], ["L 6", "Adjudications et redevances"], ["L 7", "Expropriation"]]},
+{"id": "M", "title": "Agriculture, forêts, chasse et pêche", "parts": [["M 1", "Améliorations foncières, droit foncier rural"], ["M 2", "Agriculture et viticulture"], ["M 3", "Animaux"], ["M 4", "Chasse et pêche"], ["M 5", "Protection de la nature"]]}
+],
+"acts": {
+
+}}

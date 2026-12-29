@@ -7,7 +7,8 @@
   build                                rebuild the `laws` branch from the recorded versions
   articles                             count article headings per source (data/articles.json; needs the texts)
   coverage                             write data/coverage.json, COVERAGE.md and SOURCES.md
-  site [--out DIR]                     write the dashboard (default _site/index.html)
+  subjects                             refresh the federal chapter titles (cantons: at every full catalog refresh)
+  site [--out DIR]                     write the dashboard (default _site/)
   text JURISDICTION NUMBER LANG [--on YYYY-MM-DD]
                                        print one act's text (from the `laws` branch)
 """
@@ -19,7 +20,7 @@ import signal
 import sys
 import time
 
-from . import corpus, coverage, history, native, site, sources, sync
+from . import corpus, coverage, fedlex, history, native, site, sources, subjects, sync
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -41,6 +42,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("build")
     sub.add_parser("articles")
     sub.add_parser("coverage")
+    sub.add_parser("subjects")
     w = sub.add_parser("site")
     w.add_argument("--out", default="_site")
     t = sub.add_parser("text")
@@ -77,6 +79,8 @@ def main(argv: list[str] | None = None) -> int:
         sources.write_md()
     elif a.cmd == "articles":
         print(json.dumps(sources.count_articles(), indent=1))
+    elif a.cmd == "subjects":
+        subjects.save_federal(fedlex.subject_titles())
     elif a.cmd == "site":
         print(site.write(a.out))
     elif a.cmd == "text":

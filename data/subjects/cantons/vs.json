@@ -1,0 +1,14 @@
+{"chapters": [
+{"id": "1", "title": "Staat, Volk, Behörden", "parts": [["10", "Verfassung"], ["11", "Grundlagen"], ["14", "Bürgerrecht. Niederlassung. Aufenthalt"], ["15", "Grundrechte"], ["16", "Politische Rechte"], ["17", "Behörden"], ["18", "Kirchen, Staat"]]},
+{"id": "2", "title": "Privatrecht, Zivilrechtspflege", "parts": [["21", "Vollstreckung des Zivilrechts"], ["22", "Vollstreckung des Obligationenrecht"], ["23", "Datenschutz"], ["27", "Zivilrechtspflege"], ["28", "Schuldbetreibung und Konkurs"]]},
+{"id": "3", "title": "Strafrechtspflege - Strafvollzug", "parts": [["31", "Strafrechtspflege - Strafvollzug"], ["33", "Strafregister"], ["34", "Strafvollzug"], ["35", "Rechtshilfe"], ["36", "Polizeikoordination"]]},
+{"id": "4", "title": "Schule - Wissenschaft - Kultur", "parts": [["40", "Allgemeine Bestimmungen"], ["41", "Schulen"], ["42", "Forschung"], ["44", "Kulturförderung"], ["45", "Natur- und Heimatschutz"]]},
+{"id": "5", "title": "Sicherheit", "parts": [["50", "Katastrophenschutz, Militärwesen"], ["52", "Zivilschutz"], ["53", "Kriegswirtschaft"], ["54", "Feuerwehr"], ["55", "Kantonspolizei"]]},
+{"id": "6", "title": "Finanzen und Steuern", "parts": [["61", "Finanzhaushalt"], ["62", "Kantonalbank"], ["64", "Steuern"], ["65", "Hundesteuer, direkte Bundessteuer"], ["66", "Wehrpflichtersatz"], ["67", "Steuerabkommen"], ["68", "Alkohol"], ["69", "Salz"]]},
+{"id": "7", "title": "Öffentliche Werke, Energie, Verkehr", "parts": [["70", "Raumplanung, Bauwesen"], ["71", "Enteignung"], ["72", "Öffentliche Werke"], ["73", "Energie"], ["74", "Verkehr"]]},
+{"id": "8", "title": "Gesundheit, Soziale Sicherheit", "parts": [["80", "Gesundheitswesen"], ["81", "Krankenanstalten, Rettungswesen, Umweltschutz"], ["82", "Arbeit"], ["83", "Sozialversicherungen"], ["84", "Wohnungswesen"], ["85", "Unterstützung"], ["87", "Notmassnahmen Covid-19"]]},
+{"id": "9", "title": "Wirtschaft", "parts": [["90", "Wirtschaftspolitik"], ["91", "Landwirtschaft"], ["92", "Forstwesen"], ["93", "Gewerbe"], ["94", "Dienstleistungen"]]}
+],
+"acts": {
+
+}}

@@ -26,7 +26,7 @@ import time
 from collections import defaultdict
 from pathlib import Path
 
-from . import convert, net, store
+from . import convert, net, store, subjects
 
 HOST = "https://www.lexfind.ch"
 CANTONS = ["ZH", "BE", "LU", "UR", "SZ", "OW", "NW", "GL", "ZG", "FR", "SO", "BS", "BL", "SH", "AR", "AI",
@@ -72,12 +72,15 @@ def list_acts(ct: str) -> dict[int, dict]:
     tree = get_json(f"{HOST}/api/fe/de/entities/{eid}/systematics")
     nodes = sorted(int(k) for k in tree if k)
     tols: dict[int, dict] = {}
+    placed: dict[int, tuple[str, str]] = {}
     for i in range(0, len(nodes), NODE_BATCH):
         q = "&".join(f"tols_for_systematics[]={n}" for n in nodes[i:i + NODE_BATCH])
         part = get_json(f"{HOST}/api/fe/de/entities/{eid}/systematics?active_only=false&{q}")
-        for v in part.values():
+        for node, v in part.items():
             for t in v.get("tols") or []:
                 tols[int(t["id"])] = t
+                placed[int(t["id"])] = (t.get("systematic_number") or "", node)
+    subjects.save_canton(ct, tree, placed)
     return tols
 
 

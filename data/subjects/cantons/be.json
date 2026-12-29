@@ -1,0 +1,14 @@
+{"chapters": [
+{"id": "1", "title": "Staat, Volk, Behörden", "parts": [["10", "Grundlagen"], ["12", "Bürgerrecht, Niederlassung, Aufenthalt"], ["14", "Politische Rechte"], ["15", "Behörden"], ["16", "Gerichtsorganisation, Anwälte und Notare"], ["17", "Gemeindewesen"]]},
+{"id": "2", "title": "Zivilrecht, Zivilrechtspflege, Vollstreckung", "parts": [["21", "Ergänzungs- und Ausführungserlasse zum ZGB"], ["22", "Ergänzungs- und Ausführungserlasse zum OR"], ["23", "Geistiges Eigentum"], ["27", "Zivilrechtspflege"], ["28", "Schuldbetreibung und Konkurs"]]},
+{"id": "3", "title": "Strafrecht, Strafrechtspflege, Strafvollzug", "parts": [["31", "Strafrecht"], ["32", "Strafverfahren"], ["34", "Strafvollzug"], ["35", "Rechtshilfe in kantonalrechtlichen Strafsachen"]]},
+{"id": "4", "title": "Kirche, Kultur, Ausbildung und Wissenschaft", "parts": [["41", "Kirche"], ["42", "Kultur"], ["43", "Ausbildung und Wissenschaft"]]},
+{"id": "5", "title": "Landesverteidigung, Polizei", "parts": [["51", "Militär"], ["52", "Gesamtverteidigung und Katastrophenhilfe"], ["55", "Polizei"]]},
+{"id": "6", "title": "Finanzen, Regalien", "parts": [["62", "Finanzhaushalt"], ["63", "Finanz- und Lastenausgleich"], ["64", "Staatsbeiträge"], ["66", "Steuern und Abgaben"], ["68", "Regalien"]]},
+{"id": "7", "title": "Bauwesen, öffentliche Werke, Energie und Verkehr", "parts": [["70", "Raumplanung"], ["71", "Enteignung"], ["72", "Bauwesen"], ["73", "Öffentliche Werke"], ["74", "Energie"], ["75", "Wasser"], ["76", "Verkehr"]]},
+{"id": "8", "title": "Gesundheit, Arbeit, soziale Sicherheit", "parts": [["81", "Gesundheit"], ["82", "Umweltschutz"], ["83", "Arbeit"], ["84", "Sozialversicherung"], ["85", "Wohnungswesen"], ["86", "Sozialhilfe"], ["87", "Schutz gegen Feuer- und Elementarschäden"]]},
+{"id": "9", "title": "Volkswirtschaft", "parts": [["90", "Wirtschaftliche Entwicklung"], ["91", "Landwirtschaft"], ["92", "Forstwesen, Jagd, Fischerei"], ["93", "Industrie und Gewerbe"], ["94", "Handel"], ["95", "Kredit"]]}
+],
+"acts": {
+
+}}
