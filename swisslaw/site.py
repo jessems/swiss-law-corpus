@@ -66,22 +66,28 @@ def committed(cov: dict) -> dict:
 PARTS = (("current", "in force"), ("past", "past"))
 
 
+SHOWN = (("a", "native"), ("d", "recovered"), ("t", "third"))      # colour class, category; text only comes last
+
+
+def _spoken(p: dict) -> str:
+    return ", ".join([f"{sources.CATEGORIES[k][0]} {_n(p[k])}" for _, k in SHOWN]
+                     + [f"text only {_n(p['located'] + p['pdf'])}, of which available elsewhere about {_n(p['located'])}"])
+
+
 def _bar(r: dict, part: str, word: str) -> str:
     p, name = r[part], _name(r["label"])
     segs = []
-    for cls, what, v in (("a", "Native, in the corpus", p["native"]), ("d", "Structure from PDF tags or an independent edition", p["read"]),
-                         ("b", "Native, located", p["located"]), ("d2", "Plain text; the PDF has tags", p["tagged"]),
-                         ("c", "Plain text only", p["pdf"] - p["tagged"])):
+    for cls, what, v in (*((c, sources.CATEGORIES[k][0], p[k]) for c, k in SHOWN),
+                         ("b", "Text only; " + sources.AVAILABLE.lower(), p["located"]), ("c", "Text only", p["pdf"])):
         if v:
             segs.append(f'<i class="{cls}" style="flex-grow:{v}" tabindex="0" data-tip="{e(name)}, {word}|{_n(v)} files'
                         f'|{what}|{sources.share(v, p["files"])} of {_n(p["files"])}"></i>')
-    return f'<div class="bar" role="img" aria-label="{e(name)}, {word}: {_n(p["native"])} native in the corpus, ' \
-           f'{_n(p["read"])} structured from PDF tags or an independent edition, {_n(p["located"])} native located, {_n(p["pdf"])} plain text">{"".join(segs)}</div>'
+    return f'<div class="bar" role="img" aria-label="{e(name)}, {word}: {_spoken(p)}">{"".join(segs)}</div>'
 
 
 def _details(r: dict, entries: list[dict]) -> str:
     """The sources of one domain, shown when its row is opened."""
-    css = {"in the corpus": "in", "located": "loc", "helper": "help"}
+    css = {"in the corpus": "in", "available": "loc", "helper": "help"}
     out = []
     for s in entries:
         name = f'<a href="{e(s["url"])}">{e(s["name"])}</a>' if s["url"] else e(s["name"])
@@ -100,7 +106,7 @@ def source_rows(rs: list[dict], meta: dict) -> str:
     out = []
     for r, entries in sources.by_domain(meta, rs):
         fed = r["src"] == "fedlex"
-        src = ("Fedlex XML, Word files" if fed else ("Independent edition (ODAT)" if r["source"] == "odat" else "Tags in the PDF") if r["current"]["read"] > r["current"]["native"]
+        src = ("Fedlex XML, Word files" if fed else ("ODAT (independent edition)" if r["source"] == "odat" else "Tags in the PDF") if r["current"]["read"] > r["current"]["native"]
                else names.get(r["source"]) or r["other"] or "None usable yet")
         cur, did = r["current"], "src-" + r["label"].lower()
         cells = ""
@@ -123,18 +129,15 @@ def _whole(t: dict, title: str, note: str) -> str:
     n = t["files"]
     segs = "".join(
         f'<i class="{cls}" style="flex:{v} 1 0" tabindex="0" data-tip="{title}|{mark}{_n(v)} files|{what}|{sources.share(v, n)}">{sources.share(v, n) if v / n > .04 else ""}</i>'
-        for cls, what, mark, v in (("a", "Native, in the corpus", "", t["native"]),
-                                   ("d", "Structure from PDF tags or an independent edition", "", t["read"]),
-                                   ("b0", "Native, located", "~", t["located"]),
-                                   ("d2", "Plain text; the PDF has tags", "~", t["tagged"]),
-                                   ("c0", "Plain text only", "~", t["pdf"] - t["tagged"])) if v)
+        for cls, what, mark, v in (*((c, sources.CATEGORIES[k][0], "", t[k]) for c, k in SHOWN),
+                                   ("b0", "Text only; " + sources.AVAILABLE.lower(), "~", t["located"]),
+                                   ("c0", "Text only", "~" if t["located"] else "", t["pdf"])) if v)
     return (f'<div class="w"><p><b>{title}</b> <span>{note} {_n(n)} files.</span></p>'
-            f'<div class="whole" role="img" aria-label="{title}: {_n(t["native"])} files native in the corpus, about '
-            f'{_n(t["located"])} native located, {_n(t["read"])} structured from PDF tags or an independent edition, about {_n(t["pdf"])} plain text">{segs}</div></div>')
+            f'<div class="whole" role="img" aria-label="{title}: {_spoken(t)}">{segs}</div></div>')
 
 
 def _left(r: dict) -> int:
-    """Files of law in force that are still plain PDF text."""
+    """Files of law in force that are text only."""
     return r["current"]["files"] - r["current"]["native"] - r["current"]["read"]
 
 
@@ -152,9 +155,9 @@ def render() -> str:
              whole=_whole(cur, "Law in force", "The version of each act that applies today.")
              + _whole(past, "Past law", "Every earlier version, and every repealed act."),
              cur_struct=sources.share(cur["native"] + cur["read"], cur["files"]).replace(" ", "&nbsp;"),
-             cur_native=_n(cur["native"]), cur_read=_n(cur["read"]),
              cur_left=_n(cur["files"] - cur["native"] - cur["read"]), cur_tagged=_n(cur["tagged"]),
-             cur_located=_n(cur["located"]),
+             cur_avail=(f"For about {_n(cur['located'])} of them a version with official structure is available."
+                        if cur["located"] else "We know no complete version of them with official structure."),
              gap4=", ".join(f"{_name(r['label'])} {_n(_left(r))}" for r in sorted(rs, key=lambda r: -_left(r))[:6]))
     for k, p in (("cur", cur), ("past", past)):
         v.update({f"{k}_files": _n(p["files"]), f"{k}_now": sources.share(p["native"], p["files"]).replace(" ", "&nbsp;"),

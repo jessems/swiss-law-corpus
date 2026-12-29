@@ -13,6 +13,17 @@ each commit is one version of one act, dated to the day that version took effect
 from, and how PDF-only law is handled. The same numbers as text, updated by every sync:
 [COVERAGE.md](COVERAGE.md) and [SOURCES.md](SOURCES.md).
 
+## What the texts look like
+
+Each file's front matter has a `format`. It says who marked the headings, articles, paragraphs and footnotes:
+
+| Category | `format` | Who marked the articles |
+|---|---|---|
+| **Official structure** | `akn`, `lexwork`, `portal-html` | the Confederation or the canton, in the file it publishes |
+| **Recovered from official PDF** | `pdf-tagged` | we did, from the tags inside the official PDF |
+| **Third-party structure** | `odat` | an independent edition; its words were checked against the official PDF |
+| **Text only** | `pdf` | nobody: the words of the PDF |
+
 ## Two branches
 
 | Branch | What | How it changes |
@@ -23,7 +34,7 @@ from, and how PDF-only law is handled. The same numbers as text, updated by ever
 On the `laws` branch:
 
 ```sh
-git log --format='%ad %s' --date=short -- federal/1/101/de.md     # every version of the Federal Constitution
+git log --format='%ad %s' --date=short -- federal/1/101/cc-1999-404/de.md     # every version of the Federal Constitution
 git log --format='%ad %s' --date=short -- cantons/zh/131.1/de.md   # every version of Zurich's Municipalities Act
 git checkout $(git rev-list -1 --before=2015-06-30 laws)           # all law as it stood on 30 June 2015
 ```
@@ -46,7 +57,7 @@ catalog ──> versions table ──> fetch + convert ──> git blob ──> 
    systematic tree and one record per act with all its versions; between monthly full refreshes only
    the acts in the canton's *recent changes* feed are read again.
 2. **Versions table.** New versions are added as `pending`; recorded ones are not refetched. A recorded
-   text changes in one case only: when plain PDF text gives way to a structured text of the same version (step 4).
+   text changes in one case only: when plain PDF text gives way to a text of the same version with its articles marked (step 4).
 3. **Fetch and convert** (`swisslaw/convert.py`). Fedlex XML (Akoma Ntoso) becomes structured Markdown
    (headings, `<sup>` paragraph numbers, lists, tables, footnotes); PDFs (older Fedlex versions, all
    LexFind versions) become their text layer via `pdftotext`. A version is fetched once its date has
@@ -56,7 +67,7 @@ catalog ──> versions table ──> fetch + convert ──> git blob ──> 
    Vaud, Geneva, Neuchâtel and Ticino it is the act's page on the canton's own portal (`format: "portal-html"`,
    `swisslaw/portals.py`). For Zurich, which publishes PDFs only, it is the independent edition
    [ODAT](https://www.odat.ch) (`format: "odat"`, `swisslaw/odat.py`). For Bern, Graubünden, Jura and acts a portal only has as a file, the structure tags
-   inside the PDF are read (`format: "pdf-tagged"`, `swisslaw/tagged.py`, `swisslaw/jura.py`). Either way the structured text must be the same version and hold
+   inside the PDF are read (`format: "pdf-tagged"`, `swisslaw/tagged.py`, `swisslaw/jura.py`). Either way the marked-up text must be the same version and hold
    the words of the PDF; if a passage or an annex is missing, the plain text stays (`format: "pdf"`). Every attempt and its
    result is recorded in `data/native/`. By hand: `python3 -m swisslaw native --source cantons/zg`.
    How each canton was solved, and what stays plain: [docs/structured-text.md](docs/structured-text.md).
@@ -97,9 +108,9 @@ Standard library only (plus `pdftotext` from poppler for PDFs). Tests: `python3 
 
 ## Limits
 
-* All federal law in force comes from XML, and most law in force of 25 cantons is structured. Schwyz and
-  most past versions are still the PDFs' text layer, without Markdown structure. Structured files have been located
-  for part of them but are not used yet: [SOURCES.md](SOURCES.md), from the hand-kept survey in `data/sources.json`.
+* All federal law in force has official structure, and most law in force of 25 cantons has its articles marked. Schwyz and
+  most past versions are text only: the PDFs' text layer, without Markdown structure. For part of them a version with
+  official structure is available but not imported yet: [SOURCES.md](SOURCES.md), from the hand-kept survey in `data/sources.json`.
 * The list of cantonal versions comes from LexFind, so a version LexFind never saw is missing. LexFind is run by the Institut du Fédéralisme with the
   cantons, but it is not the cantons' official publication.
 * Fedlex publishes consolidated versions from the time its electronic collection starts; acts amended
@@ -107,6 +118,6 @@ Standard library only (plus `pdftotext` from poppler for PDFs). Tests: `python3 
 * English and Romansh federal texts are translations without legal force.
 
 Official texts of laws are not protected by copyright in Switzerland (Art. 5 URG). The code is MIT.
-The structured texts of Zurich's law (`format: "odat"`) are taken from [ODAT](https://www.odat.ch), © Forma Legis,
+The marked-up texts of Zurich's law (`format: "odat"`) are taken from [ODAT](https://www.odat.ch), © Forma Legis,
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) where protection exists; we converted them to Markdown. Keep this credit when you
 reuse them.

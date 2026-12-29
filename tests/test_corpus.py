@@ -466,9 +466,10 @@ class Dashboard(unittest.TestCase):
     def test_rows_add_up(self):
         for r in sources.rows():
             self.assertEqual(r["native"] + r["read"] + r["located"] + r["pdf"], r["files"], r["label"])
+            self.assertEqual(r["recovered"] + r["third"], r["read"], r["label"])
             self.assertGreaterEqual(min(r["native"], r["located"], r["pdf"]), 0, r["label"])
             self.assertTrue(0 <= r["tagged"] <= r["pdf"], r["label"])
-            for k in ("files", "native", "read", "located", "pdf", "tagged"):
+            for k in sources.KEYS:
                 self.assertEqual(r["current"][k] + r["past"][k], r[k], r["label"])
 
     def test_current_is_newest_version_of_acts_in_force(self):
@@ -483,6 +484,14 @@ class Dashboard(unittest.TestCase):
     def test_percent_never_rounds_up_to_100(self):
         self.assertTrue(sources.pct(99999, 100000, 1).startswith("99.9"))
         self.assertTrue(sources.pct(5, 5, 1).startswith("100"))
+
+    def test_every_format_has_a_category(self):
+        ok = [{"format": f} for f in ("akn", "lexwork", "portal-html", "pdf-tagged", "odat", "pdf")]
+        p = sources._part(ok, {"files": 0, "how": "exact"})
+        self.assertEqual([p[k] for k in ("native", "recovered", "third", "pdf")], [3, 1, 1, 1])
+        self.assertLessEqual({"lexwork", "portal-html", "pdf-tagged", "odat"}, set(native.STRUCTURED))
+        for name, _ in sources.CATEGORIES.values():
+            self.assertIn(name, site.render())
 
     def test_native_share(self):
         self.assertEqual([sources.share(a, 1000) for a in (0, 1, 435, 999, 1000)], ["0 %", "1 %", "44 %", "99 %", "100 %"])

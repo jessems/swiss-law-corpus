@@ -1,8 +1,8 @@
-"""Where each domain's text comes from: native (structured) or PDF. Writes data/articles.json and SOURCES.md.
+"""Who marked the articles in each domain's texts. Writes data/articles.json and SOURCES.md.
 
-Native means the publisher's own structured file (XML, HTML, Word). What is already native in the corpus is
-counted from data/versions/; what has been located but not downloaded comes from data/sources.json, which is
-kept by hand and says how each number was obtained."""
+Every file is in one of four categories (CATEGORIES), counted from data/versions/. What is available elsewhere with
+official structure but not imported yet comes from data/sources.json, which is kept by hand and says how each number
+was obtained."""
 from __future__ import annotations
 
 import datetime as dt
@@ -10,11 +10,23 @@ import json
 import re
 import subprocess
 import threading
+from collections import Counter
 
 from . import store, sync
 
 ARTICLE = re.compile(rb"(?m)^\s*(?:#+\s*)?(?:\*\*)?(?:Art\.?|Artikel|Article|Articolo|ART\.?|\xc2\xa7)"
                      rb"(?:[ \t]|\xc2\xa0)*(?:\d+|premier|unique)")
+
+
+# key in the rows below -> (name shown, meaning)
+CATEGORIES = {
+    "native": ("Official structure", "the Confederation or the canton publishes the text with its articles and paragraphs marked"),
+    "recovered": ("Recovered from official PDF", "we rebuilt the articles from the marks (tags) inside the official PDF"),
+    "third": ("Third-party structure", "an independent edition marked the articles; its words were checked against the official PDF"),
+    "pdf": ("Text only", "the words of the PDF, with no articles marked"),
+}
+AVAILABLE = "Available, not yet imported"
+FORMAT = {"pdf": "pdf", "pdf-tagged": "recovered", "odat": "third"}      # every other format is the publisher's own
 
 
 def label(src: str) -> str:
@@ -66,21 +78,24 @@ def current_ids(src: str, ok: list[dict]) -> set[int]:
     return {id(r) for r in ok if last.get(r["key"]) == r["date"]}
 
 
+KEYS = ("files", "native", "read", "recovered", "third", "located", "pdf", "tagged")
+
+
 def _part(ok: list[dict], loc: dict, tagged: list[int] | None = None) -> dict:
-    """`read` is text structured by someone other than the publisher: rebuilt from the tags of the PDF, or the ODAT edition; `pdf` is what has neither that nor a native
-    file; `tagged` is the part of `pdf` whose files carry tags we have not read, projected from a sample
+    """The files per category. `read` is `recovered` and `third` together; `located` is the part of the text-only files
+    that is available elsewhere, and `pdf` the rest; `tagged` is the part of `pdf` whose files carry tags we have not read, projected from a sample
     [tagged, sampled] of exactly those files."""
-    native = sum(r["format"] not in ("pdf", "pdf-tagged", "odat") for r in ok)
-    read = sum(r["format"] in ("pdf-tagged", "odat") for r in ok)
+    n = Counter(FORMAT.get(r["format"], "native") for r in ok)
+    native, read = n["native"], n["recovered"] + n["third"]
     # a located file counts once: never more than what is still plain PDF text
     extra = min(loc["files"], len(ok) - native - read)
     pdf = len(ok) - native - read - extra
-    return {"files": len(ok), "native": native, "read": read, "located": extra, "pdf": pdf, "how": loc["how"],
+    return {"files": len(ok), "native": native, "read": read, "recovered": n["recovered"], "third": n["third"], "located": extra, "pdf": pdf, "how": loc["how"],
             "tagged": round(pdf * tagged[0] / tagged[1]) if tagged else 0}
 
 
 def rows() -> list[dict]:
-    """One row per domain: files, native in the corpus, native located, PDF only; split into `current` (law in
+    """One row per domain: files per category; split into `current` (law in
     force) and `past` (earlier versions and repealed acts)."""
     located = json.loads((store.DATA / "sources.json").read_text())["located"]
     f = store.DATA / "articles.json"
@@ -95,14 +110,14 @@ def rows() -> list[dict]:
                     loc.get("tagged", {}).get("current"))
         past = _part([r for r in ok if id(r) not in now], loc.get("past", none))
         out.append({"src": src, "label": label(src), "articles": articles.get(src), "current": cur, "past": past,
-                    **{k: cur[k] + past[k] for k in ("files", "native", "read", "located", "pdf", "tagged")},
+                    **{k: cur[k] + past[k] for k in KEYS},
                     "source": loc["source"], "basis": loc["basis"], "other": loc.get("label", "")})
     return out
 
 
 def total(rs: list[dict], part: str = "") -> dict:
     return {k: sum((r[part] if part else r)[k] or 0 for r in rs)
-            for k in ("files", "native", "read", "located", "pdf", "tagged") + (() if part else ("articles",))}
+            for k in KEYS + (() if part else ("articles",))}
 
 
 MARK = {"exact": "", "projected": "~", "upper": "up to "}
@@ -116,7 +131,7 @@ def checked_note(src: str) -> str:
     """What the import of structured text found, from data/native/<source>.csv."""
     rs = store.read_csv(store.DATA / "native" / f"{src}.csv")
     n = {k: sum(k in r["result"].split(";")[0] for r in rs) for k in ("no structured text", "words differ", "other date")}
-    said = [f"{v:,} {t}" for v, t in ((n["no structured text"], "without structured text there"),
+    said = [f"{v:,} {t}" for v, t in ((n["no structured text"], "that have no marked articles there"),
                                       (n["words differ"], "where it lacks text the PDF has, mostly annexes, or the wording differs"),
                                       (n["other date"], "where it has another version")) if v]
     return "Each text was accepted only after a word check against the PDF." + (
@@ -127,10 +142,10 @@ def tagged_note(r: dict, t: dict) -> str:
     """What the sample says about structure tags inside this canton's PDFs."""
     said = []
     if "current" in t:
-        said.append(f"{t['current'][0]} of {t['current'][1]} sampled PDFs in force that have no native file")
+        said.append(f"{t['current'][0]} of {t['current'][1]} sampled PDFs in force that are text only")
     if "past" in t:
         said.append(f"{t['past'][0]} of {t['past'][1]} sampled past PDFs")
-    return "The corpus holds the text layer. Structure tags inside the PDF: " + ", ".join(said) + "." if said else ""
+    return "Text only. PDFs that carry tags: " + ", ".join(said) + "." if said else ""
 
 
 def by_domain(meta: dict, rs: list[dict]) -> list[tuple[dict, list[dict]]]:
@@ -161,7 +176,7 @@ def by_domain(meta: dict, rs: list[dict]) -> list[tuple[dict, list[dict]]]:
                 es.append({**entry(r["source"], tuple(f"{p['native']:,}" for p in parts), checked_note(r["src"]),
                                    loc.get("url", "")), "status": "in the corpus"})
                 if r["past"]["located"] and not any(x["files"][1] for x in loc.get("more", [])):
-                    es.append({**entry(r["source"], ("", found[1]), r["basis"], loc.get("url", "")), "status": "located"})
+                    es.append({**entry(r["source"], ("", found[1]), r["basis"], loc.get("url", "")), "status": "available"})
             elif r["source"] and r["source"] != "odat":
                 own = (found[0], "0") if any(any(x["files"]) for x in loc.get("more", [])) else found
                 es.append(entry(r["source"], own, r["basis"], loc.get("url", "")))
@@ -180,8 +195,8 @@ def share(a: int, b: int) -> str:
 
 
 def native_shares(p: dict) -> tuple[str, str, str]:
-    """Share of files: native today; structured today (native, or read from PDF tags); native once the located
-    files are in."""
+    """Share of files: official structure; articles marked by anyone; official structure once the available files
+    are imported."""
     mark = MARK[p["how"]] if p["located"] else ""
     return (share(p["native"], p["files"]), share(p["native"] + p["read"], p["files"]),
             mark + share(p["native"] + p["located"], p["files"]))
@@ -192,18 +207,24 @@ def write_md() -> None:
     names = {s["id"]: s["name"] for s in meta["sources"]}
     rs = rows()
     out = ["# Sources", "", "Generated by `python3 -m swisslaw coverage`; do not edit. "
-           f"Native sources surveyed {meta['surveyed']} ([data/sources.json](data/sources.json)).", "",
-           "*Native* is the publisher's own structured file (XML, HTML, Word), or a copy of it kept by others. *Located* means we know where it is "
-           "but have not downloaded it. A file is one version of one act in one language. *In force* is the version "
-           "of each act that applies today; *past* is every earlier version and every repealed act. *Tagged* PDFs carry "
-           "paragraphs, tables, footnotes and often headings as marks inside the file. Text read from those marks is "
-           "*structured*, but never counted as native; the same goes for Zurich's text, which comes from the independent edition ODAT. "
-           "Both are in the column *Structured by others*.", ""]
+           f"Sources surveyed {meta['surveyed']} ([data/sources.json](data/sources.json)).", "",
+           "Every file belongs to one category, named after who marked its articles:", ""]
+    out += [f"* **{name}**: {what}." for name, what in CATEGORIES.values()]
+    out += ["", "*Articles marked* is the first three together. *" + AVAILABLE + "* is a status, not a category: files that are "
+            "text only today, but for which we know a version with official structure, or a copy of one. A file is one "
+            "version of one act in one language. *In force* is the version of each act that applies today; *past* is "
+            "every earlier version and every repealed act.", ""]
     for title, part in (("Law in force", "current"), ("Past law", "past")):
         out += [f"## {title}", "",
-                "| Domain | Files | Native today | Structured today | Native with located files | Native, in the corpus | "
-                "Structured by others | Native, located | Plain PDF text | of which tagged | Native source |",
+                "| Domain | Files | Articles marked | Official structure | Recovered from official PDF | Third-party structure | "
+                "Text only | of which available, not yet imported | of which PDFs with unread tags | "
+                "Official structure once imported | Source of official structure |",
                 "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|"]
+
+        def cells(p: dict) -> str:
+            now, marked, reach = native_shares(p)
+            return (f"{p['files']:,} | {marked} | {p['native']:,} ({now}) | {p['recovered']:,} | {p['third']:,} | "
+                    f"{p['files'] - p['native'] - p['read']:,} | {{}} | {'~' + format(p['tagged'], ',') if p['tagged'] else ''} | {{}}")
         for r in rs:
             p = r[part]
             src = (names.get(r["source"]) or r["other"] or "none") if p["located"] or p["native"] else "none"
@@ -212,15 +233,11 @@ def write_md() -> None:
                 src = "; ".join(more)
             if r["src"] == "fedlex":
                 src = "Fedlex XML" + ("; " + src if p["located"] else "")
-            out.append(f"| {r['label']} | {p['files']:,} | {' | '.join(native_shares(p))} | {p['native']:,} | {p['read']:,} | {approx(p)} | "
-                       f"{'' if p['how'] == 'exact' or not p['located'] else '~'}{p['pdf']:,} | "
-                       f"{'~' + format(p['tagged'], ',') if p['tagged'] else ''} | {src} |")
+            out.append(f"| {r['label']} | {cells(p).format(approx(p), native_shares(p)[2])} | {src} |")
         t = total(rs, part)
-        out += [f"| **Total** | {t['files']:,} | {share(t['native'], t['files'])} | "
-                f"{share(t['native'] + t['read'], t['files'])} | "
-                f"~{share(t['native'] + t['located'], t['files'])} | {t['native']:,} | {t['read']:,} | ~{t['located']:,} | ~{t['pdf']:,} | "
-                f"{'~' + format(t['tagged'], ',') if t['tagged'] else ''} | |", ""]
-    out += ["## Every source, by domain", "", "Located files would replace PDFs already held, so the rows of a "
+        some = "~" if t["located"] else ""
+        out += [f"| **Total** | {cells({**t, 'how': 'projected'}).format(some + format(t['located'], ','), native_shares({**t, 'how': 'projected'})[2])} | |", ""]
+    out += ["## Every source, by domain", "", "Available files would replace text we already hold, so the rows of a "
             "domain overlap.", "", "| Domain | Source | Format | Period | Files in force | Past files | Status | Note |",
             "|---|---|---|---|---:|---:|---|---|"]
     for r, es in by_domain(meta, rs):

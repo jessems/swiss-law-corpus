@@ -1,6 +1,6 @@
 {
  "surveyed": "2026-12-29",
- "note": "Where native (structured) text exists. Kept by hand: how many files now held as PDF the source could replace, for law in force (`current`) and for past law (`past`); `how` is exact, projected or upper. File totals and what is already native are computed from data/versions/.",
+ "note": "Where text with official structure exists. Kept by hand: how many files now held as PDF the source could replace, for law in force (`current`) and for past law (`past`); `how` is exact, projected or upper. File totals and what is already in the corpus are computed from data/versions/.",
  "sources": [
   {
    "id": "fedlex-xml",
@@ -19,7 +19,7 @@
    "scope": "Federal",
    "format": "DOC, DOCX, RTF",
    "period": "mostly 1998–2020",
-   "status": "located",
+   "status": "available",
    "note": "Two files converted as a test; headings and article titles survive."
   },
   {
@@ -39,7 +39,7 @@
    "scope": "BE",
    "format": "CHLexML (Swiss XML standard for laws), German and French",
    "period": "captured 2018–2022",
-   "status": "located",
+   "status": "available",
    "note": "112 files from the former Bern portal. One opened: articles, dates and both languages are marked. The LexWork portals no longer offer this download (four tested)."
   },
   {
@@ -50,7 +50,7 @@
    "format": "HTML with Akoma Ntoso classes",
    "period": "current and past",
    "status": "in the corpus",
-   "note": "Law in force comes from the portal's page for the version. Editors' notes and the amendment history of each article become footnotes. Past versions are offered the same way but not used yet: one was opened and is fully structured."
+   "note": "Law in force comes from the portal's page for the version. Editors' notes and the amendment history of each article become footnotes. Past versions are offered the same way but not used yet: one was opened and has every article marked."
   },
   {
    "id": "ge",
@@ -90,7 +90,7 @@
    "format": "HTML with every element marked (CC BY 4.0, Forma Legis)",
    "period": "current and past",
    "status": "in the corpus",
-   "note": "Not official, and not counted as native. The version is matched by the issue number that Zurich prints in its PDFs."
+   "note": "Not official, so it is a category of its own. The version is matched by the issue number that Zurich prints in its PDFs."
   },
   {
    "id": "as",
@@ -100,7 +100,7 @@
    "format": "Akoma Ntoso XML",
    "period": "1948–2018",
    "status": "helper",
-   "note": "Original and amending acts, not consolidated law. Used to recover structure, never counted as native coverage."
+   "note": "Original and amending acts, not consolidated law. Used to recover structure, never counted as official structure."
   },
   {
    "id": "wayback",
@@ -149,7 +149,7 @@
    "scope": "BE GR",
    "format": "Markdown per article, made from the LexWork XHTML",
    "period": "German; law in force and versions since about 2012",
-   "status": "located",
+   "status": "available",
    "note": "A copy kept by others, public domain, updated daily. In 60 sampled acts per canton at least 97 % of its words are in our PDF text."
   },
   {
@@ -159,7 +159,7 @@
    "scope": "GR",
    "format": "LexWork XHTML (CC BY-SA 4.0)",
    "period": "one snapshot, about 2021–2023",
-   "status": "located",
+   "status": "available",
    "note": "An academic dataset. Its HTML is filed under the wrong acts, so we match it by its own number, language and date."
   },
   {
@@ -169,7 +169,7 @@
    "scope": "BE GE NE TI",
    "format": "HTML",
    "period": "2001–2026, with gaps",
-   "status": "located",
+   "status": "available",
    "note": "A copy kept by others."
   },
   {
@@ -198,7 +198,7 @@
   },
   "cantons/fr": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 1,214 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 1,214 past versions listed on the portal.",
    "url": "https://bdlf.fr.ch",
    "current": {
     "files": 0,
@@ -217,7 +217,7 @@
   },
   "cantons/vs": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 190 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 190 past versions listed on the portal.",
    "url": "https://lex.vs.ch",
    "current": {
     "files": 0,
@@ -236,7 +236,7 @@
   },
   "cantons/sg": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 496 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 496 past versions listed on the portal.",
    "url": "https://www.gesetzessammlung.sg.ch",
    "current": {
     "files": 0,
@@ -255,7 +255,7 @@
   },
   "cantons/ag": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 850 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 850 past versions listed on the portal.",
    "url": "https://gesetzessammlungen.ag.ch",
    "current": {
     "files": 0,
@@ -274,7 +274,7 @@
   },
   "cantons/lu": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 537 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 537 past versions listed on the portal.",
    "url": "https://srl.lu.ch",
    "current": {
     "files": 0,
@@ -293,7 +293,7 @@
   },
   "cantons/bs": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 616 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 616 past versions listed on the portal.",
    "url": "https://www.gesetzessammlung.bs.ch",
    "current": {
     "files": 0,
@@ -312,7 +312,7 @@
   },
   "cantons/bl": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 255 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 255 past versions listed on the portal.",
    "url": "https://bl.clex.ch",
    "current": {
     "files": 0,
@@ -331,7 +331,7 @@
   },
   "cantons/zg": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 292 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 292 past versions listed on the portal.",
    "url": "https://bgs.zg.ch",
    "current": {
     "files": 0,
@@ -350,7 +350,7 @@
   },
   "cantons/tg": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 135 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 135 past versions listed on the portal.",
    "url": "https://www.rechtsbuch.tg.ch",
    "current": {
     "files": 0,
@@ -369,7 +369,7 @@
   },
   "cantons/so": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 1,464 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 1,464 past versions listed on the portal.",
    "url": "https://bgs.so.ch",
    "current": {
     "files": 0,
@@ -388,7 +388,7 @@
   },
   "cantons/gl": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 277 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 277 past versions listed on the portal.",
    "url": "https://gesetze.gl.ch",
    "current": {
     "files": 0,
@@ -407,7 +407,7 @@
   },
   "cantons/ar": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 204 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 204 past versions listed on the portal.",
    "url": "https://ar.clex.ch",
    "current": {
     "files": 0,
@@ -426,7 +426,7 @@
   },
   "cantons/ur": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 406 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 406 past versions listed on the portal.",
    "url": "https://rechtsbuch.ur.ch",
    "current": {
     "files": 0,
@@ -445,7 +445,7 @@
   },
   "cantons/ow": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 659 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 659 past versions listed on the portal.",
    "url": "https://gdb.ow.ch",
    "current": {
     "files": 0,
@@ -464,7 +464,7 @@
   },
   "cantons/nw": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 807 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 807 past versions listed on the portal.",
    "url": "https://gesetze.nw.ch",
    "current": {
     "files": 0,
@@ -483,7 +483,7 @@
   },
   "cantons/sh": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 573 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 573 past versions listed on the portal.",
    "url": "https://rechtsbuch.sh.ch",
    "current": {
     "files": 0,
@@ -502,7 +502,7 @@
   },
   "cantons/ai": {
    "source": "lexwork",
-   "basis": "In force: every act was requested from the portal. Files still in plain text are PDF only there, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 1,357 past versions listed on the portal.",
+   "basis": "In force: every act was requested from the portal. Text-only files are PDFs there too, or the portal's text lacks something the PDF has, mostly an annex. Past: projected from 1,357 past versions listed on the portal.",
    "url": "https://ai.clex.ch",
    "current": {
     "files": 0,
@@ -521,7 +521,7 @@
   },
   "cantons/vd": {
    "source": "vd",
-   "basis": "Past: upper bound; the portal lists past versions as HTML, one was opened and is fully structured.",
+   "basis": "Past: upper bound; the portal lists past versions as HTML, one was opened and has every article marked.",
    "current": {
     "files": 0,
     "how": "exact"

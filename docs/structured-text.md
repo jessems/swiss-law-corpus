@@ -1,23 +1,28 @@
-# Structured text for cantonal law in force
+# Marked articles for cantonal law in force
 
 LexFind gives every version of every cantonal act as a PDF. A PDF's text layer has the words but not the structure:
 headings, articles, paragraphs and lists are just lines, and page headers and footnotes sit in the middle of the text.
-This page says where the structure comes from in each canton, how we check it, and what stays plain. Live numbers are in
+This page says where the structure comes from in each canton, how we check it, and what stays text only. Live numbers are in
 [SOURCES.md](../SOURCES.md) and on the [dashboard](https://jessems.github.io/swiss-law-corpus/).
 
 ## Where the structure comes from
 
-| Cantons | Source | `format` | Native? | Code |
+Every file is in one of four categories, named after who marked its articles. **Official structure**: the canton
+publishes them marked. **Recovered from official PDF**: we rebuilt them from the tags inside the PDF. **Third-party
+structure**: an independent edition marked them. **Text only**: nobody did. The checks below compare the words, not the
+structure: with the last two kinds of structure a sentence could stand under the wrong paragraph even though every word is right.
+
+| Cantons | Source | `format` | Category | Code |
 |---|---|---|---|---|
-| AG AI AR BL BS FR GL LU NW OW SG SH SO TG UR VS ZG | the canton's LexWork portal (JSON tree) | `lexwork` | yes | `swisslaw/lexwork.py` |
-| VD GE NE TI | the act's page on the canton's own portal (HTML) | `portal-html` | yes | `swisslaw/portals.py` |
-| BE GR | structure tags inside the PDF; the portals do not answer our server | `pdf-tagged` | no | `swisslaw/tagged.py` |
-| JU | structure tags inside the PDF; the canton publishes only PDFs | `pdf-tagged` | no | `swisslaw/jura.py` |
-| ZH | the independent edition ODAT (HTML); the canton publishes only PDFs | `odat` | no | `swisslaw/odat.py` |
-| SZ | none | `pdf` | no | |
+| AG AI AR BL BS FR GL LU NW OW SG SH SO TG UR VS ZG | the canton's LexWork portal (JSON tree) | `lexwork` | Official structure | `swisslaw/lexwork.py` |
+| VD GE NE TI | the act's page on the canton's own portal (HTML) | `portal-html` | Official structure | `swisslaw/portals.py` |
+| BE GR | structure tags inside the PDF; the portals do not answer our server | `pdf-tagged` | Recovered from official PDF | `swisslaw/tagged.py` |
+| JU | structure tags inside the PDF; the canton publishes only PDFs | `pdf-tagged` | Recovered from official PDF | `swisslaw/jura.py` |
+| ZH | the independent edition ODAT (HTML); the canton publishes only PDFs | `odat` | Third-party structure | `swisslaw/odat.py` |
+| SZ | none | `pdf` | Text only | |
 
 Where a portal has an act only as a file, or its text fails the checks below, the tags inside the PDF are tried next.
-If that fails too, the plain text stays.
+If that fails too, the act stays text only.
 
 ### Vaud, Geneva, Neuchâtel, Ticino
 
@@ -50,7 +55,7 @@ quoted, and does not become a heading.
 The canton publishes PDFs only. [ODAT](https://www.odat.ch) (Forma Legis) is an independent edition of the same acts, as
 HTML in which every heading, article, margin title, paragraph, list item, table and footnote is marked. It is offered
 for general use under CC BY 4.0, which asks for credit: each file names the source and the licence in its front matter.
-ODAT is not official and does not say how the structure was made, so we never count it as native.
+ODAT is not official and does not say how the structure was made, so it is a category of its own.
 
 * **Version.** Zurich prints the number of the issue in the footer of every PDF ("1. 4. 26 - 132"), and ODAT files its
   versions under the same number. We take exactly that issue. If ODAT does not have it, the plain text stays; a
@@ -92,7 +97,7 @@ When this was built we also checked, beyond the automatic checks:
 
 ## Result on 29 December 2026
 
-| Canton | In force | Structured | from the portal | from PDF tags | Plain: portal lacks text or wording differs | Plain: no page or tree | Plain: tags fail or absent | Plain: not checked yet, or other version |
+| Canton | In force | Articles marked | from the portal | from the PDF | Text only: source lacks text or wording differs | Text only: no page or tree | Text only: tags fail or absent | Text only: not checked yet, or other version |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Zurich | 945 | 923 (98 %) | 921 (ODAT) | 2 | 15 | – | – | 7 (other issue) |
 | Vaud | 904 | 808 (89 %) | 808 | – | 93 | 3 | – | – |
@@ -103,7 +108,7 @@ When this was built we also checked, beyond the automatic checks:
 | Bern | 1,424 | 1,281 (90 %) | – | 1281 | – | – | 143 | – |
 | Graubünden | 1,257 | 1,205 (96 %) | – | 1205 | – | – | 52 | – |
 
-"Plain" are the files that stay as plain text, by reason. *Portal lacks text* is mostly an annex that exists only as a
+The *text only* columns give the reason. *Source lacks text* is mostly an annex that exists only as a
 separate PDF: the page is fine, but we would lose the annex, so we keep the complete plain text.
 The files not checked yet are six Neuchâtel acts whose saved page did not fit; the portal did not answer when we
 asked again, so they are retried at every sync. The other LexWork cantons are in [SOURCES.md](../SOURCES.md).
@@ -112,7 +117,7 @@ asked again, so they are retried at every sync. The other LexWork cantons are in
 
 * **Schwyz**: `sz.ch` asks crawlers to stay away, and we do. About a third of its PDFs in force carry tags.
 * **Refused files**: take the articles from the portal and the missing annex from the PDF.
-* **Past versions**: Vaud and many LexWork portals offer them as structured text, and ODAT has many for Zurich. For Geneva, Neuchâtel, Ticino, Jura and
+* **Past versions**: Vaud and many LexWork portals offer them with official structure, and ODAT has many for Zurich. For Geneva, Neuchâtel, Ticino, Jura and
   Bern the Internet Archive holds part of them.
 
 ## Adding a source
