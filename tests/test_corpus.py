@@ -463,8 +463,12 @@ class History(unittest.TestCase):
 
 
 class Dashboard(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.rows, cls.page = sources.rows(), site.render()      # reads every table: once is enough
+
     def test_rows_add_up(self):
-        for r in sources.rows():
+        for r in self.rows:
             self.assertEqual(r["native"] + r["read"] + r["located"] + r["pdf"], r["files"], r["label"])
             self.assertEqual(r["recovered"] + r["third"], r["read"], r["label"])
             self.assertGreaterEqual(min(r["native"], r["located"], r["pdf"]), 0, r["label"])
@@ -491,13 +495,19 @@ class Dashboard(unittest.TestCase):
         self.assertEqual([p[k] for k in ("native", "recovered", "third", "pdf")], [3, 1, 1, 1])
         self.assertLessEqual({"lexwork", "portal-html", "pdf-tagged", "odat"}, set(native.STRUCTURED))
         for name, _ in sources.CATEGORIES.values():
-            self.assertIn(name, site.render())
+            self.assertIn(name, self.page)
+
+    def test_links_to_the_texts(self):
+        page = self.page
+        self.assertEqual(len(set(re.findall(r'href="[^"]+/tree/laws/((?:federal|cantons/\w\w))"', page))), 27)
+        for r in self.rows:
+            self.assertTrue(r["examples"], r["label"])
 
     def test_native_share(self):
         self.assertEqual([sources.share(a, 1000) for a in (0, 1, 435, 999, 1000)], ["0 %", "1 %", "44 %", "99 %", "100 %"])
 
     def test_page_builds(self):
-        page = site.render()
+        page = self.page
         self.assertNotIn("{{", page)
         self.assertEqual(page.count('<li class="tile'), 27)
         flags = set(re.findall(r'src="(flags/[^"]+)"', page))

@@ -94,6 +94,27 @@ def _part(ok: list[dict], loc: dict, tagged: list[int] | None = None) -> dict:
             "tagged": round(pdf * tagged[0] / tagged[1]) if tagged else 0}
 
 
+REPO = "https://github.com/jessems/swiss-law-corpus"
+
+
+def texts_url(src: str) -> str:
+    """Where the extracted texts of a domain are: the `laws` branch holds the latest version of every act not repealed."""
+    return f"{REPO}/tree/laws/{'federal' if src == 'fedlex' else src}"
+
+
+def examples(src: str, current: list[dict]) -> dict[str, dict]:
+    """Per `format`, one text in force to look at: the act with the most recorded versions."""
+    acts = {a["key"]: a for a in store.read_csv(store.catalog_path(src))}
+    n = Counter(r["key"] for r in store.load_versions(src))
+    best: dict[str, dict] = {}
+    for r in sorted(current, key=lambda r: (-n[r["key"]], r["key"], r["lang"])):
+        if r["format"] not in best and acts.get(r["key"], {}).get("path"):
+            a = acts[r["key"]]
+            best[r["format"]] = {"name": f"{a.get('sr') or a.get('number') or ''} ({r['lang']})".strip(),
+                                 "url": f"{REPO}/blob/laws/{a['path']}/{r['lang']}.md"}
+    return best
+
+
 def rows() -> list[dict]:
     """One row per domain: files per category; split into `current` (law in
     force) and `past` (earlier versions and repealed acts)."""
@@ -109,7 +130,8 @@ def rows() -> list[dict]:
         cur = _part([r for r in ok if id(r) in now], loc.get("current", none),
                     loc.get("tagged", {}).get("current"))
         past = _part([r for r in ok if id(r) not in now], loc.get("past", none))
-        out.append({"src": src, "label": label(src), "articles": articles.get(src), "current": cur, "past": past,
+        out.append({"src": src, "label": label(src), "articles": articles.get(src), "texts": texts_url(src),
+                    "examples": examples(src, [r for r in ok if id(r) in now]), "current": cur, "past": past,
                     **{k: cur[k] + past[k] for k in KEYS},
                     "source": loc["source"], "basis": loc["basis"], "other": loc.get("label", "")})
     return out
@@ -154,7 +176,7 @@ def by_domain(meta: dict, rs: list[dict]) -> list[tuple[dict, list[dict]]]:
 
     def entry(sid: str, files: tuple[str, str], note: str = "", url: str = "") -> dict:
         s = src[sid]
-        return {"name": s["name"], "url": url or s["url"], "format": s["format"], "period": s["period"],
+        return {"id": sid, "name": s["name"], "url": url or s["url"], "format": s["format"], "period": s["period"],
                 "status": s["status"], "files": files, "note": note or s["note"]}
     out = []
     for r in sorted(rs, key=lambda r: (r["src"] != "fedlex", r["label"])):
@@ -184,6 +206,10 @@ def by_domain(meta: dict, rs: list[dict]) -> list[tuple[dict, list[dict]]]:
                 es.append({"period": "", "files": ("", ""), "note": r["basis"], **loc["portal"]})
             for x in loc.get("more", []):
                 es.append(entry(x["source"], tuple(x["files"]), x.get("note", ""), x.get("url", "")))
+        kinds = {"fedlex-xml": ("akn",), "pdf-fedlex": ("pdf",), "pdf-lexfind": ("pdf",), "pdf-tags": ("pdf-tagged",), "odat": ("odat",)}
+        for x in es:                                     # a text to look at, where the source is in the corpus
+            of = kinds.get(x.get("id", ""), ("lexwork", "portal-html")) if x["status"] == "in the corpus" else ()
+            x["example"] = next((r["examples"][k] for k in of if k in r["examples"]), None)
         out.append((r, es))
     return out
 
@@ -237,12 +263,14 @@ def write_md() -> None:
         t = total(rs, part)
         some = "~" if t["located"] else ""
         out += [f"| **Total** | {cells({**t, 'how': 'projected'}).format(some + format(t['located'], ','), native_shares({**t, 'how': 'projected'})[2])} | |", ""]
-    out += ["## Every source, by domain", "", "Available files would replace text we already hold, so the rows of a "
-            "domain overlap.", "", "| Domain | Source | Format | Period | Files in force | Past files | Status | Note |",
-            "|---|---|---|---|---:|---:|---|---|"]
+    out += ["## Every source, by domain", "", "The first column links to the extracted texts (branch `laws`), the column *Example* to one of them. "
+            "Available files would replace text we already hold, so the rows of a "
+            "domain overlap.", "", "| Domain | Source | Format | Period | Files in force | Past files | Status | Example | Note |",
+            "|---|---|---|---|---:|---:|---|---|---|"]
     for r, es in by_domain(meta, rs):
         for n, s in enumerate(es):
             name = f"[{s['name']}]({s['url']})" if s["url"] else s["name"]
-            out.append(f"| {'**' + r['label'] + '**' if not n else ''} | {name} | {s['format']} | {s['period']} | "
-                       f"{s['files'][0]} | {s['files'][1]} | {s['status']} | {s['note']} |")
+            ex = f"[{s['example']['name']}]({s['example']['url']})" if s["example"] else ""
+            out.append(f"| {f"**[{r['label']}]({r['texts']})**" if not n else ''} | {name} | {s['format']} | {s['period']} | "
+                       f"{s['files'][0]} | {s['files'][1]} | {s['status']} | {ex} | {s['note']} |")
     (store.ROOT / "SOURCES.md").write_text("\n".join(out) + "\n")

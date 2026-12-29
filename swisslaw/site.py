@@ -8,7 +8,7 @@ from pathlib import Path
 
 from . import sources, store
 
-REPO = "https://github.com/jessems/swiss-law-corpus"
+REPO = sources.REPO
 
 
 NAMES = dict(
@@ -93,10 +93,13 @@ def _details(r: dict, entries: list[dict]) -> str:
         name = f'<a href="{e(s["url"])}">{e(s["name"])}</a>' if s["url"] else e(s["name"])
         meta = ", ".join(x for x in (s["format"], s["period"]) if x)
         status = "helper only" if s["status"] == "helper" else s["status"]
-        files = (f'<b>{s["files"][0]}</b> in force<br><b>{s["files"][1]}</b> past' if any(s["files"]) else "")
+        files = (f'<b>{s["files"][0]}</b> in force<br><b>{s["files"][1]}</b> past<br>' if any(s["files"]) else "")
+        if s["example"]:
+            files += f'<a href="{e(s["example"]["url"])}">Example: {e(s["example"]["name"])}</a>'
         out.append(f'<li><div>{name}<small>{e(meta)}</small></div><div class="st {css.get(s["status"], "no")}">'
                    f'{e(status[0].upper() + status[1:])}</div><div class="fl">{files}</div><p>{e(s["note"])}</p></li>')
-    title = '' if r["src"] == "fedlex" else f'<h4>{e(_name(r["label"]))}</h4>'
+    title = (f'<h4>{e(_name(r["label"]))}</h4>' if r["src"] != "fedlex" else '') + \
+        f'<a class="all" href="{e(r["texts"])}">All extracted texts on GitHub</a>'
     return f'{title}<ul class="srcs">{"".join(out)}</ul>'
 
 
@@ -120,8 +123,9 @@ def source_rows(rs: list[dict], meta: dict) -> str:
             f'data-native="{(cur["native"] + cur["read"]) / cur["files"]:.5f}"><tr class="sum">'
             f'<th scope="row"><button type="button" class="dn" aria-expanded="true" aria-controls="{did}" '
             f'title="{e(_name(r["label"]))}: show sources">{_flag(r["label"], 22)}{e(r["label"])}</button></th>'
-            f'{cells}<td class="s">{e(src)}</td></tr>'
-            f'<tr class="det" id="{did}"><td colspan="10"><div class="box">{_details(r, entries)}</div></td></tr></tbody>')
+            f'{cells}<td class="s">{e(src)}</td>'
+            f'<td class="x"><a href="{e(r["texts"])}" aria-label="Extracted texts, {e(_name(r["label"]))}">Browse</a></td></tr>'
+            f'<tr class="det" id="{did}"><td colspan="11"><div class="box">{_details(r, entries)}</div></td></tr></tbody>')
     return "".join(out)
 
 
