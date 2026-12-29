@@ -4,6 +4,7 @@ For each act in force whose text still comes from the PDF text layer, two source
 
 1. the canton's portal, if it has structured text and we can reach it: LexWork (swisslaw/lexwork.py), or the
    pages of Vaud, Geneva, Neuchâtel and Ticino (swisslaw/portals.py);
+   For Zurich, which publishes PDFs only, the independent edition ODAT takes the place of a portal (swisslaw/odat.py);
 2. the structure tags inside the PDF itself (swisslaw/tagged.py; swisslaw/jura.py for Jura's two-column files).
 
 The structured text is accepted only if its words agree with the PDF's text layer in both directions
@@ -20,7 +21,7 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 
-from . import convert, jura, lexwork, net, portals, sources, store, sync, tagged
+from . import convert, jura, lexwork, net, odat, portals, sources, store, sync, tagged
 
 COLS = ["key", "version", "lang", "result", "lost", "known", "checked"]
 MAX_LOST = 24        # words of the PDF that may be in passages missing from the structured text: up to three
@@ -32,7 +33,7 @@ FEW = 6              # ... or at most this many unknown words, for very short ac
 RETRY_DAYS = 90      # a portal can be behind LexFind: ask again while the version is this new
 MAX_NEW_FIGURES = 2  # figures above 100 on a portal page that its PDF does not have: more is another version
 TAGGED = {"be", "gr", "ju"}  # no portal text (JU), or none that answers us (BE, GR): only the PDF's own tags
-STRUCTURED = {"lexwork": "LexWork", "portal-html": "portal page", "pdf-tagged": "tagged PDF"}
+STRUCTURED = {"lexwork": "LexWork", "portal-html": "portal page", "odat": "ODAT edition", "pdf-tagged": "tagged PDF"}
 
 
 def report_path(src: str):
@@ -106,6 +107,36 @@ def from_page(ct: str, act: dict, row: dict, plain: str) -> tuple[str, str, byte
     return got
 
 
+def scattered(plain: str, md: str, known: float) -> bool:
+    """In a long text the halves of split words that could not be joined add up to more than MAX_LOST. They are spread
+    over the text; a missing passage is not. So: hardly any words lost, and never two chunks in a row."""
+    at = [i for i, _ in lexwork.lost_chunks(plain, md)]
+    return (known >= 0.985 and len(at) * lexwork.CHUNK <= 0.015 * len(lexwork.word_list(plain))
+            and all(b - a > 1 for a, b in zip(at, at[1:])) and lexwork.lost_articles(plain, md) <= 2)
+
+
+def from_odat(act: dict, row: dict, plain: str) -> tuple[str, str, bytes, float, float, str]:
+    """The same for Zurich's text in the ODAT edition: the issue of the collection that the PDF names, or nothing."""
+    issues = odat.laws()
+    if not issues:
+        return "", "", b"", 0, 0, ""         # no list now: try again at the next sync
+    if act["number"] not in issues:
+        return "portal: no page", "", b"", 0, 0, ""
+    version = odat.pick(issues[act["number"]], odat.issue(plain))
+    if not version:
+        return "portal: other date", "", b"", 0, 0, ""
+    raw, url = odat.read_page(act["number"], version), odat.page_url(act["number"], version)
+    if raw is None:
+        return "", "", b"", 0, 0, url
+    md = odat.to_markdown(raw)
+    plain = odat.mend(plain, md)
+    ok, lost, known = judge(plain, md, portal=True)
+    ok = ok or scattered(plain, md, known)
+    if ok and lexwork.new_figures(plain, md) > MAX_NEW_FIGURES:
+        return "portal: other date", "", raw, lost, known, url
+    return ("odat" if ok else "portal: words differ"), md, raw, lost, known, url
+
+
 def from_tags(ct: str, pdf: bytes, plain: str) -> tuple[str, str, float, float]:
     try:
         md = (jura if ct == "ju" else tagged).pdf_to_markdown(pdf, plain)
@@ -129,13 +160,14 @@ def document(ct: str, act: dict, row: dict, fmt: str, url: str, body: str) -> by
     return store.document({
         "jurisdiction": ct.upper(), "number": act.get("number", ""), "title": row.get("title") or act.get("title", ""),
         "lang": row["lang"], "version": row["date"], "source": url,
-        "lexfind": f"{lexfind.HOST}/fe/de/tol/{row['key'].split('/')[-1]}", "format": fmt}, body)
+        "lexfind": f"{lexfind.HOST}/fe/de/tol/{row['key'].split('/')[-1]}", "format": fmt,
+        **({"license": odat.LICENSE} if fmt == "odat" else {})}, body)
 
 
 def upgrade(src: str, deadline: float, limit: int | None = None, tags: bool = True, again: bool = False) -> dict:
     """Try to give every act in force of one canton a structured text. Returns counts per result."""
     ct = src.split("/")[-1]
-    if ct not in lexwork.HOSTS and ct not in portals.HOSTS and ct not in TAGGED:
+    if ct not in lexwork.HOSTS and ct not in portals.HOSTS and ct not in TAGGED and ct != "zh":
         return {}
     rows = store.load_versions(src)
     ok = [r for r in rows if r.get("state") == "ok"]
@@ -161,14 +193,17 @@ def upgrade(src: str, deadline: float, limit: int | None = None, tags: bool = Tr
             result, md, raw, lost, known, url = from_portal(ct, act, r, plain)
         elif ct in portals.HOSTS:
             result, md, raw, lost, known, url = from_page(ct, act, r, plain)
+        elif ct == "zh":
+            result, md, raw, lost, known, url = from_odat(act, r, plain)
+        if ct in portals.HOSTS or ct == "zh":
             if not result:
                 with lock:
                     stats["no answer"] = stats.get("no answer", 0) + 1
                 return
         before = seen.get((r["key"], r["version"], r["lang"]), {}).get("result", "")
-        if result not in ("", "lexwork", "portal-html") and "pdf: no tags" in before:
+        if result not in ("", *STRUCTURED) and "pdf: no tags" in before:
             result += "; pdf: no tags"       # the file of a version does not change
-        elif result not in ("lexwork", "portal-html") and tags:
+        elif result not in STRUCTURED and tags:
             pdf = read_pdf(ct, r)
             if pdf is None:
                 return                       # not reachable now: try again at the next sync

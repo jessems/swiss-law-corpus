@@ -84,13 +84,13 @@
   },
   {
    "id": "odat",
-   "name": "odat.ch API",
-   "url": "https://www.odat.ch/en/api-license-en.html",
+   "name": "ODAT, an independent edition",
+   "url": "https://www.odat.ch",
    "scope": "ZH",
-   "format": "Markdown, HTML (CC BY 4.0)",
+   "format": "HTML with every element marked (CC BY 4.0, Forma Legis)",
    "period": "current and past",
-   "status": "located",
-   "note": "An independent, unofficial edition. We will ask its operators before any bulk download."
+   "status": "in the corpus",
+   "note": "Not official, and not counted as native. The version is matched by the issue number that Zurich prints in its PDFs."
   },
   {
    "id": "as",
@@ -626,14 +626,14 @@
   },
   "cantons/zh": {
    "source": "odat",
-   "basis": "In force: 931 of 945 acts have a current text listed. Past: versions matched by act and date; more may match by issue number. No text retrieved yet.",
+   "basis": "ODAT also has many past versions; we do not use them yet.",
    "current": {
-    "files": 931,
+    "files": 0,
     "how": "exact"
    },
    "past": {
-    "files": 767,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "more": [
     {

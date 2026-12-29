@@ -9,7 +9,7 @@ import urllib.robotparser
 from unittest import mock
 from pathlib import Path
 
-from swisslaw import convert, fedlex, history, jura, lexfind, lexwork, native, net, portals, site, sources, store, tagged
+from swisslaw import convert, fedlex, history, jura, lexfind, lexwork, native, net, odat, portals, site, sources, store, tagged
 
 AKN = b"""<?xml version="1.0" encoding="UTF-8"?>
 <akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0"><act name="x">
@@ -305,6 +305,47 @@ class Portals(unittest.TestCase):
         self.assertEqual(url("vd", "https://prestations.vd.ch/pub/blv-publication/api/actes/CONSOLIDE?id=29ac&cote=935.51"),
                          "https://prestations.vd.ch/pub/blv-publication/actes/consolide/935.51?id=29ac")
         self.assertEqual(url("ti", ""), "")
+
+
+ODAT = b"""<main><aside>menu</aside><div id=law><div class=pdf-source id=source-text><h1 class=act-title>Testgesetz</h1>
+<p>(vom 1. Mai 2015)<sup class=footnote-ref><a href=#seq-0-ftn-1>[1]</a></sup></p><h2>1. Teil: Allgemeines</h2><h3>A. Zweck</h3>
+<div class=provision-container><div class=provision-header><span class=ph-content><span class=provision><a href=#x>\xc2\xa7 4 d.</a></span>
+<span class=marginalia>Datenbank</span><span class=marginalia-sep> \xc2\xb7 </span><span class=marginalia>a. Zugriff</span></span></div>
+<div class=subprovision-container><p class=subprovision><a href=#y><sup>1</sup></a></p><p>Organe sind:</p>
+<p class="enum-para first-level"><span class=enum-enumerator>a.</span><span class=enum-content>folgende:</span></p>
+<p class="enum-para second-level"><span class=enum-enumerator>1.</span><span class=enum-content>der Vorstand.</span></p></div></div>
+<hr id=footnote-line><p class=footnote id=seq-0-ftn-1><sup><a href=#seq-0-ftn-1>[1]</a></sup><span class=footnote-content>
+<a href="http://x.example">OS 70, 1</a> .</span></p></div></div><aside class=toc-sidebar>Inhalt</aside></main>"""
+
+
+class Odat(unittest.TestCase):
+    def test_page(self):
+        self.assertEqual(odat.to_markdown(ODAT), "Testgesetz\n\n(vom 1. Mai 2015)[^1]\n\n# 1. Teil: Allgemeines\n\n## A. Zweck\n\n"
+                         "###### § 4d Datenbank – a. Zugriff\n\n<sup>1</sup> Organe sind:\n\n- a. folgende:\n  - 1. der Vorstand.\n\n"
+                         "[^1]: OS 70, 1.\n")
+
+    def test_issue(self):
+        """The version is the issue number in the PDF's footer; a neighbouring issue is never taken."""
+        self.assertEqual(odat.issue("Text\n1. 4. 26 - 132\nmehr\n1. 4. 26 - 132\n"), "132")
+        self.assertEqual(odat.issue("vom 1. 4. 26"), "")
+        self.assertEqual(odat.pick(["134", "127"], "127"), "127")
+        self.assertEqual(odat.pick(["134", "127"], "135"), "")
+        self.assertEqual(odat.pick(["028"], "029"), "")
+        self.assertEqual(odat.pick(["000"], "091"), "000")
+
+    def test_a_missing_passage_is_not_scattered(self):
+        words = [f"wort{chr(97 + i % 26)}{chr(97 + i // 26 % 26)}{chr(97 + i // 676)}" for i in range(3000)]
+        md, broken = " ".join(words), list(words)
+        for i in range(0, 3000, 800):
+            broken[i:i + 8] = [w[:3] + "x" + w[4:] for w in words[i:i + 8]]
+        self.assertTrue(native.scattered(" ".join(broken), md, 0.99))
+        self.assertFalse(native.scattered(md, " ".join(words[:1000] + words[1032:]), 0.99))
+
+    def test_words_split_around_a_margin_title(self):
+        md = "Gemeinden und Transportunternehmungen vor Inkrafttreten"
+        self.assertEqual(odat.mend("Gemeinden und Transportunter- 2. Verbilligung\nnehmungen vor Inkrafttreten", md),
+                         "Gemeinden und Transportunternehmungen 2. Verbilligung\n vor Inkrafttreten")
+        self.assertEqual(odat.mend("Haupt- und\nNebensache", md), "Haupt- und\nNebensache")
 
 
 class Net(unittest.TestCase):

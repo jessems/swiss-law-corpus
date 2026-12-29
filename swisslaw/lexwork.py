@@ -405,7 +405,12 @@ def lost_articles(plain: str, md: str) -> int:
 
 
 def lost_words(plain: str, md: str) -> int:
-    """How many words of the plain text are in passages that the structured text does not have: chunks of
+    """How many words of the plain text are in passages that the structured text does not have."""
+    return sum(n for _, n in lost_chunks(plain, md))
+
+
+def lost_chunks(plain: str, md: str) -> list[tuple[int, int]]:
+    """(position, words) of the passages of the plain text that the structured text does not have: chunks of
     CHUNK consecutive words of which fewer than half the neighbouring pairs occur in `md`. Page headers (lines
     that come back three times or more) and the vocabulary of amendment tables do not count."""
     plain = re.sub(r"(?s)\A---\n.*?\n---\n", "", plain)
@@ -414,16 +419,16 @@ def lost_words(plain: str, md: str) -> int:
     a = word_list("\n".join(ln for ln, k in zip(plain.split("\n"), key) if k not in often))
     b = word_list(md)
     pairs, single = set(zip(b, b[1:])), set(b)
-    lost = 0
+    lost = []
     for i in range(0, len(a), CHUNK):
         c = a[i:i + CHUNK]
         p = list(zip(c, c[1:]))
         if len(set(c) - TABLE_WORDS) < 4:
             continue
         if p and sum(x in pairs for x in p) < len(p) / 2 and sum(w in single for w in c) < len(c) - 1:
-            lost += len(c)
+            lost.append((i // CHUNK, len(c)))
         elif p and sum(x in pairs for x in p) < len(p) / 4:
-            lost += len(c)
+            lost.append((i // CHUNK, len(c)))
     return lost
 
 

@@ -69,14 +69,14 @@ PARTS = (("current", "in force"), ("past", "past"))
 def _bar(r: dict, part: str, word: str) -> str:
     p, name = r[part], _name(r["label"])
     segs = []
-    for cls, what, v in (("a", "Native, in the corpus", p["native"]), ("d", "Structure read from PDF tags", p["read"]),
+    for cls, what, v in (("a", "Native, in the corpus", p["native"]), ("d", "Structure from PDF tags or an independent edition", p["read"]),
                          ("b", "Native, located", p["located"]), ("d2", "Plain text; the PDF has tags", p["tagged"]),
                          ("c", "Plain text only", p["pdf"] - p["tagged"])):
         if v:
             segs.append(f'<i class="{cls}" style="flex-grow:{v}" tabindex="0" data-tip="{e(name)}, {word}|{_n(v)} files'
                         f'|{what}|{sources.share(v, p["files"])} of {_n(p["files"])}"></i>')
     return f'<div class="bar" role="img" aria-label="{e(name)}, {word}: {_n(p["native"])} native in the corpus, ' \
-           f'{_n(p["read"])} read from PDF tags, {_n(p["located"])} native located, {_n(p["pdf"])} plain text">{"".join(segs)}</div>'
+           f'{_n(p["read"])} structured from PDF tags or an independent edition, {_n(p["located"])} native located, {_n(p["pdf"])} plain text">{"".join(segs)}</div>'
 
 
 def _details(r: dict, entries: list[dict]) -> str:
@@ -100,7 +100,7 @@ def source_rows(rs: list[dict], meta: dict) -> str:
     out = []
     for r, entries in sources.by_domain(meta, rs):
         fed = r["src"] == "fedlex"
-        src = ("Fedlex XML, Word files" if fed else "Tags in the PDF" if r["current"]["read"] > r["current"]["native"]
+        src = ("Fedlex XML, Word files" if fed else ("Independent edition (ODAT)" if r["source"] == "odat" else "Tags in the PDF") if r["current"]["read"] > r["current"]["native"]
                else names.get(r["source"]) or r["other"] or "None usable yet")
         cur, did = r["current"], "src-" + r["label"].lower()
         cells = ""
@@ -124,13 +124,13 @@ def _whole(t: dict, title: str, note: str) -> str:
     segs = "".join(
         f'<i class="{cls}" style="flex:{v} 1 0" tabindex="0" data-tip="{title}|{mark}{_n(v)} files|{what}|{sources.share(v, n)}">{sources.share(v, n) if v / n > .04 else ""}</i>'
         for cls, what, mark, v in (("a", "Native, in the corpus", "", t["native"]),
-                                   ("d", "Structure read from PDF tags", "", t["read"]),
+                                   ("d", "Structure from PDF tags or an independent edition", "", t["read"]),
                                    ("b0", "Native, located", "~", t["located"]),
                                    ("d2", "Plain text; the PDF has tags", "~", t["tagged"]),
                                    ("c0", "Plain text only", "~", t["pdf"] - t["tagged"])) if v)
     return (f'<div class="w"><p><b>{title}</b> <span>{note} {_n(n)} files.</span></p>'
             f'<div class="whole" role="img" aria-label="{title}: {_n(t["native"])} files native in the corpus, about '
-            f'{_n(t["located"])} native located, {_n(t["read"])} read from PDF tags, about {_n(t["pdf"])} plain text">{segs}</div></div>')
+            f'{_n(t["located"])} native located, {_n(t["read"])} structured from PDF tags or an independent edition, about {_n(t["pdf"])} plain text">{segs}</div></div>')
 
 
 def _left(r: dict) -> int:

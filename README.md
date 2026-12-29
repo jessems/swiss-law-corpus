@@ -54,7 +54,8 @@ catalog ──> versions table ──> fetch + convert ──> git blob ──> 
 4. **Structure for cantonal law in force** (`swisslaw/native.py`). For the 17 cantons whose LexWork portal we can
    reach, the portal's own document tree replaces the PDF text (`format: "lexwork"`, `swisslaw/lexwork.py`). For
    Vaud, Geneva, Neuchâtel and Ticino it is the act's page on the canton's own portal (`format: "portal-html"`,
-   `swisslaw/portals.py`). For Bern, Graubünden, Jura and acts a portal only has as a file, the structure tags
+   `swisslaw/portals.py`). For Zurich, which publishes PDFs only, it is the independent edition
+   [ODAT](https://www.odat.ch) (`format: "odat"`, `swisslaw/odat.py`). For Bern, Graubünden, Jura and acts a portal only has as a file, the structure tags
    inside the PDF are read (`format: "pdf-tagged"`, `swisslaw/tagged.py`, `swisslaw/jura.py`). Either way the structured text must be the same version and hold
    the words of the PDF; if a passage or an annex is missing, the plain text stays (`format: "pdf"`). Every attempt and its
    result is recorded in `data/native/`. By hand: `python3 -m swisslaw native --source cantons/zg`.
@@ -78,8 +79,8 @@ stops at its budget leaves the rest `pending` for the next one. Run one source b
 
 All requests go through `swisslaw/net.py`: GET only, one generic User-Agent, at most one request per
 second per host, robots.txt read and obeyed, retries with backoff on 429/5xx, every request logged.
-Only Fedlex, LexFind, 17 cantonal LexWork portals and the portals of Vaud, Geneva, Neuchâtel and Ticino are
-contacted (the portals only for law in force). Geneva asks for five seconds between requests and gets them;
+Only Fedlex, LexFind, 17 cantonal LexWork portals, the portals of Vaud, Geneva, Neuchâtel and Ticino, and
+odat.ch are contacted (all but Fedlex and LexFind only for law in force). Geneva asks for five seconds between requests and gets them;
 cantonal portals that ask crawlers to stay away (sz.ch) are on a deny list.
 
 ## Use it from Python
@@ -96,7 +97,7 @@ Standard library only (plus `pdftotext` from poppler for PDFs). Tests: `python3 
 
 ## Limits
 
-* All federal law in force comes from XML, and most law in force of 24 cantons is structured. Zurich, Schwyz and
+* All federal law in force comes from XML, and most law in force of 25 cantons is structured. Schwyz and
   most past versions are still the PDFs' text layer, without Markdown structure. Structured files have been located
   for part of them but are not used yet: [SOURCES.md](SOURCES.md), from the hand-kept survey in `data/sources.json`.
 * The list of cantonal versions comes from LexFind, so a version LexFind never saw is missing. LexFind is run by the Institut du Fédéralisme with the
@@ -106,3 +107,6 @@ Standard library only (plus `pdftotext` from poppler for PDFs). Tests: `python3 
 * English and Romansh federal texts are translations without legal force.
 
 Official texts of laws are not protected by copyright in Switzerland (Art. 5 URG). The code is MIT.
+The structured texts of Zurich's law (`format: "odat"`) are taken from [ODAT](https://www.odat.ch), © Forma Legis,
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) where protection exists; we converted them to Markdown. Keep this credit when you
+reuse them.

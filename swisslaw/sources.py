@@ -67,11 +67,11 @@ def current_ids(src: str, ok: list[dict]) -> set[int]:
 
 
 def _part(ok: list[dict], loc: dict, tagged: list[int] | None = None) -> dict:
-    """`read` is text rebuilt from the structure tags of the PDF; `pdf` is what has neither that nor a native
+    """`read` is text structured by someone other than the publisher: rebuilt from the tags of the PDF, or the ODAT edition; `pdf` is what has neither that nor a native
     file; `tagged` is the part of `pdf` whose files carry tags we have not read, projected from a sample
     [tagged, sampled] of exactly those files."""
-    native = sum(r["format"] not in ("pdf", "pdf-tagged") for r in ok)
-    read = sum(r["format"] == "pdf-tagged" for r in ok)
+    native = sum(r["format"] not in ("pdf", "pdf-tagged", "odat") for r in ok)
+    read = sum(r["format"] in ("pdf-tagged", "odat") for r in ok)
     # a located file counts once: never more than what is still plain PDF text
     extra = min(loc["files"], len(ok) - native - read)
     pdf = len(ok) - native - read - extra
@@ -116,11 +116,11 @@ def checked_note(src: str) -> str:
     """What the import of structured text found, from data/native/<source>.csv."""
     rs = store.read_csv(store.DATA / "native" / f"{src}.csv")
     n = {k: sum(k in r["result"].split(";")[0] for r in rs) for k in ("no structured text", "words differ", "other date")}
-    said = [f"{v:,} {t}" for v, t in ((n["no structured text"], "without structured text on the portal"),
-                                      (n["words differ"], "where the portal lacks text the PDF has, mostly annexes, or the wording differs"),
-                                      (n["other date"], "where the portal shows another version")) if v]
+    said = [f"{v:,} {t}" for v, t in ((n["no structured text"], "without structured text there"),
+                                      (n["words differ"], "where it lacks text the PDF has, mostly annexes, or the wording differs"),
+                                      (n["other date"], "where it has another version")) if v]
     return "Each text was accepted only after a word check against the PDF." + (
-        " Not taken from the portal: " + ", ".join(said) + "." if said else "")
+        " Not taken from this source: " + ", ".join(said) + "." if said else "")
 
 
 def tagged_note(r: dict, t: dict) -> str:
@@ -153,17 +153,18 @@ def by_domain(meta: dict, rs: list[dict]) -> list[tuple[dict, list[dict]]]:
                   entry("as", ("", "")), entry("wayback", ("", ""))]
         else:
             es = [entry("pdf-lexfind", held, tagged_note(r, loc.get("tagged", {})))]
-            if any(p["read"] for p in parts):
+            if any(p["read"] for p in parts) and r["source"] == "odat":
+                es.append({**entry("odat", tuple(f"{p['read']:,}" for p in parts), src["odat"]["note"] + " " + checked_note(r["src"]) + " " + r["basis"])})
+            elif any(p["read"] for p in parts):
                 es.append(entry("pdf-tags", tuple(f"{p['read']:,}" for p in parts)))
             if any(p["native"] for p in parts):          # imported: what is in the corpus, and what is still to come
                 es.append({**entry(r["source"], tuple(f"{p['native']:,}" for p in parts), checked_note(r["src"]),
                                    loc.get("url", "")), "status": "in the corpus"})
                 if r["past"]["located"] and not any(x["files"][1] for x in loc.get("more", [])):
                     es.append({**entry(r["source"], ("", found[1]), r["basis"], loc.get("url", "")), "status": "located"})
-            elif r["source"]:
-                extra = " " + src["odat"]["note"] if r["source"] == "odat" else ""
+            elif r["source"] and r["source"] != "odat":
                 own = (found[0], "0") if any(any(x["files"]) for x in loc.get("more", [])) else found
-                es.append(entry(r["source"], own, r["basis"] + extra, loc.get("url", "")))
+                es.append(entry(r["source"], own, r["basis"], loc.get("url", "")))
             elif "portal" in loc:
                 es.append({"period": "", "files": ("", ""), "note": r["basis"], **loc["portal"]})
             for x in loc.get("more", []):
@@ -196,11 +197,12 @@ def write_md() -> None:
            "but have not downloaded it. A file is one version of one act in one language. *In force* is the version "
            "of each act that applies today; *past* is every earlier version and every repealed act. *Tagged* PDFs carry "
            "paragraphs, tables, footnotes and often headings as marks inside the file. Text read from those marks is "
-           "*structured*, but never counted as native.", ""]
+           "*structured*, but never counted as native; the same goes for Zurich's text, which comes from the independent edition ODAT. "
+           "Both are in the column *Structured by others*.", ""]
     for title, part in (("Law in force", "current"), ("Past law", "past")):
         out += [f"## {title}", "",
                 "| Domain | Files | Native today | Structured today | Native with located files | Native, in the corpus | "
-                "Read from PDF tags | Native, located | Plain PDF text | of which tagged | Native source |",
+                "Structured by others | Native, located | Plain PDF text | of which tagged | Native source |",
                 "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|"]
         for r in rs:
             p = r[part]

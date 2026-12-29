@@ -13,7 +13,8 @@ This page says where the structure comes from in each canton, how we check it, a
 | VD GE NE TI | the act's page on the canton's own portal (HTML) | `portal-html` | yes | `swisslaw/portals.py` |
 | BE GR | structure tags inside the PDF; the portals do not answer our server | `pdf-tagged` | no | `swisslaw/tagged.py` |
 | JU | structure tags inside the PDF; the canton publishes only PDFs | `pdf-tagged` | no | `swisslaw/jura.py` |
-| ZH SZ | none in use yet | `pdf` | no | |
+| ZH | the independent edition ODAT (HTML); the canton publishes only PDFs | `odat` | no | `swisslaw/odat.py` |
+| SZ | none | `pdf` | no | |
 
 Where a portal has an act only as a file, or its text fails the checks below, the tags inside the PDF are tried next.
 If that fails too, the plain text stays.
@@ -44,6 +45,21 @@ article is in the left cell, its text in the right cell, and a section heading h
 order. We do not use fonts or positions. An "Art. 47" that jumps ahead of the numbering is another law being
 quoted, and does not become a heading.
 
+### Zurich
+
+The canton publishes PDFs only. [ODAT](https://www.odat.ch) (Forma Legis) is an independent edition of the same acts, as
+HTML in which every heading, article, margin title, paragraph, list item, table and footnote is marked. It is offered
+for general use under CC BY 4.0, which asks for credit: each file names the source and the licence in its front matter.
+ODAT is not official and does not say how the structure was made, so we never count it as native.
+
+* **Version.** Zurich prints the number of the issue in the footer of every PDF ("1. 4. 26 - 132"), and ODAT files its
+  versions under the same number. We take exactly that issue. If ODAT does not have it, the plain text stays; a
+  neighbouring issue is never used.
+* **Split words.** Zurich prints article titles in the margin, and a PDF's text layer runs them into the lines beside
+  them: "Transportunter- 2. Verbilligung / nehmungen". For the comparison only, two halves are put together again when they
+  stand close to each other and make a word of the structured text.
+* **Load.** One request per act, at most one per second, and one for the list of acts at most once in six days.
+
 ## Checks before a text is accepted
 
 Every structured text is compared with the text layer of LexFind's PDF of the same version (`judge` in
@@ -52,6 +68,9 @@ Every structured text is compared with the text layer of LexFind's PDF of the sa
 1. **Nothing lost.** At most 24 words of the PDF may be in passages that are missing from the structured text, and at most
    8 when the portal lists annexes as separate files. More than two missing article headings also refuse it. On the
    portals, a table read in another order does not count as lost if its words are there.
+   A long Zurich act passes with more lost words than that if they are clearly leftovers of split words: at most 1.5 % of
+   the text, 98.5 % of words known, and never two neighbouring stretches of eight words missing. A missing passage would be
+   one contiguous stretch.
 2. **Nothing added.** At least 97 % of its words must be in the PDF.
 3. **Same version.** On LexWork the dates must agree. On the four other portals the state printed in both ("Etat au …",
    "Dernières modifications au …", "stato …") must not differ, and the page may bring at most 2 figures
@@ -65,15 +84,17 @@ an act is tried at the next sync; `python3 -m swisslaw native --source cantons/<
 When this was built we also checked, beyond the automatic checks:
 
 * that the readers drop no text of the page itself (all cached pages of the four portals);
-* that every article printed at the start of a line in the PDF has a heading in the new text: of 92,588
-  articles, 58 have none. 49 of these are articles of other laws quoted in the text, mostly in Jura's tax orders; 9 are
+* that every article printed at the start of a line in the PDF has a heading in the new text: of 114,336
+  articles, 75 have none. 49 of these are articles of other laws quoted in the text, mostly in Jura's tax orders; 9 are
   articles in three Neuchâtel acts whose page sets them as a table, a quotation or plain text (the words are there);
+  17 are in Zurich, some of them quotations, some articles that ODAT has inside a table;
 * a reading of samples from each canton.
 
 ## Result on 29 December 2026
 
-| Canton | In force | Structured | from the portal | from PDF tags | Plain: portal lacks text or wording differs | Plain: no page or tree | Plain: tags fail or absent | Plain: not checked yet |
+| Canton | In force | Structured | from the portal | from PDF tags | Plain: portal lacks text or wording differs | Plain: no page or tree | Plain: tags fail or absent | Plain: not checked yet, or other version |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Zurich | 945 | 923 (98 %) | 921 (ODAT) | 2 | 15 | – | – | 7 (other issue) |
 | Vaud | 904 | 808 (89 %) | 808 | – | 93 | 3 | – | – |
 | Geneva | 860 | 858 (99 %) | 853 | 5 | 2 | – | – | – |
 | Neuchâtel | 823 | 817 (99 %) | 817 | – | – | – | – | 6 |
@@ -89,10 +110,9 @@ asked again, so they are retried at every sync. The other LexWork cantons are in
 
 ## What is still open
 
-* **Zurich**: odat.ch has nearly all of it as Markdown. It is an independent project, so we ask its operators before any bulk download.
 * **Schwyz**: `sz.ch` asks crawlers to stay away, and we do. About a third of its PDFs in force carry tags.
 * **Refused files**: take the articles from the portal and the missing annex from the PDF.
-* **Past versions**: Vaud and many LexWork portals offer them as structured text. For Geneva, Neuchâtel, Ticino, Jura and
+* **Past versions**: Vaud and many LexWork portals offer them as structured text, and ODAT has many for Zurich. For Geneva, Neuchâtel, Ticino, Jura and
   Bern the Internet Archive holds part of them.
 
 ## Adding a source
