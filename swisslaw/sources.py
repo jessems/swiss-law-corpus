@@ -116,9 +116,9 @@ def checked_note(src: str) -> str:
     """What the import of structured text found, from data/native/<source>.csv."""
     rs = store.read_csv(store.DATA / "native" / f"{src}.csv")
     n = {k: sum(k in r["result"].split(";")[0] for r in rs) for k in ("no structured text", "words differ", "other date")}
-    said = [f"{v:,} {t}" for v, t in ((n["no structured text"], "without a tree on the portal"),
-                                      (n["words differ"], "whose tree lacks text the PDF has, mostly annexes"),
-                                      (n["other date"], "with another date")) if v]
+    said = [f"{v:,} {t}" for v, t in ((n["no structured text"], "without structured text on the portal"),
+                                      (n["words differ"], "where the portal lacks text the PDF has, mostly annexes, or the wording differs"),
+                                      (n["other date"], "where the portal shows another version")) if v]
     return "Each text was accepted only after a word check against the PDF." + (
         " Not taken from the portal: " + ", ".join(said) + "." if said else "")
 
@@ -158,8 +158,8 @@ def by_domain(meta: dict, rs: list[dict]) -> list[tuple[dict, list[dict]]]:
             if any(p["native"] for p in parts):          # imported: what is in the corpus, and what is still to come
                 es.append({**entry(r["source"], tuple(f"{p['native']:,}" for p in parts), checked_note(r["src"]),
                                    loc.get("url", "")), "status": "in the corpus"})
-                if r["past"]["located"]:
-                    es.append(entry(r["source"], ("", found[1]), r["basis"], loc.get("url", "")))
+                if r["past"]["located"] and not any(x["files"][1] for x in loc.get("more", [])):
+                    es.append({**entry(r["source"], ("", found[1]), r["basis"], loc.get("url", "")), "status": "located"})
             elif r["source"]:
                 extra = " " + src["odat"]["note"] if r["source"] == "odat" else ""
                 own = (found[0], "0") if any(any(x["files"]) for x in loc.get("more", [])) else found
@@ -205,6 +205,9 @@ def write_md() -> None:
         for r in rs:
             p = r[part]
             src = (names.get(r["source"]) or r["other"] or "none") if p["located"] or p["native"] else "none"
+            more = [names[x["source"]] for x in meta["located"].get(r["src"], {}).get("more", []) if x["files"][1]]
+            if part == "past" and more and not p["native"]:
+                src = "; ".join(more)
             if r["src"] == "fedlex":
                 src = "Fedlex XML" + ("; " + src if p["located"] else "")
             out.append(f"| {r['label']} | {p['files']:,} | {' | '.join(native_shares(p))} | {p['native']:,} | {p['read']:,} | {approx(p)} | "

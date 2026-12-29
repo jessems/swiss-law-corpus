@@ -1,0 +1,905 @@
+key,version,lang,result,lost,known,checked
+vd/18336,210420,fr,portal-html,0,1.000,2026-12-29
+vd/18341,209468,fr,portal-html,0,0.996,2026-12-29
+vd/18345,229766,fr,portal-html,0,0.998,2026-12-29
+vd/18348,230589,fr,portal-html,0,1.000,2026-12-29
+vd/18350,183770,fr,portal-html,0,1.000,2026-12-29
+vd/18356,255899,fr,portal-html,0,1.000,2026-12-29
+vd/18364,263752,fr,portal-html,0,1.000,2026-12-29
+vd/18366,209333,fr,portal-html,0,1.000,2026-12-29
+vd/18369,200422,fr,portal-html,0,1.000,2026-12-29
+vd/18372,263751,fr,portal-html,8,0.998,2026-12-29
+vd/18379,261089,fr,portal: words differ; pdf: no tags,108,0.999,2026-12-29
+vd/18386,209684,fr,portal-html,0,0.999,2026-12-29
+vd/18388,209196,fr,portal: words differ; pdf: no tags,134,1.000,2026-12-29
+vd/18390,210409,fr,portal-html,0,0.999,2026-12-29
+vd/18396,230702,fr,portal-html,0,0.986,2026-12-29
+vd/18402,247402,fr,portal-html,0,0.998,2026-12-29
+vd/18405,200480,fr,portal-html,0,0.999,2026-12-29
+vd/18410,183377,fr,portal-html,0,0.994,2026-12-29
+vd/18413,209354,fr,portal-html,0,1.000,2026-12-29
+vd/18416,192355,fr,portal: words differ; pdf: no tags,0,0.961,2026-12-29
+vd/18419,234619,fr,portal-html,0,0.998,2026-12-29
+vd/18421,209285,fr,portal-html,0,1.000,2026-12-29
+vd/18423,256272,fr,portal-html,0,1.000,2026-12-29
+vd/18431,209471,fr,portal-html,0,0.996,2026-12-29
+vd/18433,256216,fr,portal: words differ; pdf: no tags,888,1.000,2026-12-29
+vd/18437,209258,fr,portal-html,0,1.000,2026-12-29
+vd/18439,250561,fr,portal-html,0,0.998,2026-12-29
+vd/18449,209311,fr,portal-html,0,1.000,2026-12-29
+vd/18451,209182,fr,portal-html,0,1.000,2026-12-29
+vd/18455,260706,fr,portal-html,0,0.995,2026-12-29
+vd/18466,211252,fr,portal-html,0,0.999,2026-12-29
+vd/18470,210331,fr,portal-html,0,0.992,2026-12-29
+vd/18476,262570,fr,portal-html,0,0.999,2026-12-29
+vd/18495,183669,fr,portal-html,0,1.000,2026-12-29
+vd/18498,209381,fr,portal-html,0,1.000,2026-12-29
+vd/18503,209770,fr,portal-html,0,0.991,2026-12-29
+vd/18506,241417,fr,portal: words differ; pdf: no tags,510,1.000,2026-12-29
+vd/18511,183223,fr,portal-html,0,0.996,2026-12-29
+vd/18512,209464,fr,portal-html,0,0.999,2026-12-29
+vd/18515,183717,fr,portal-html,0,0.998,2026-12-29
+vd/18517,210334,fr,portal-html,0,0.989,2026-12-29
+vd/18521,210418,fr,portal-html,0,0.999,2026-12-29
+vd/18526,183945,fr,portal: words differ; pdf: no tags,136,0.999,2026-12-29
+vd/18532,258875,fr,portal-html,0,1.000,2026-12-29
+vd/18538,247401,fr,portal-html,0,1.000,2026-12-29
+vd/18540,200322,fr,portal-html,0,1.000,2026-12-29
+vd/18544,200326,fr,portal-html,0,1.000,2026-12-29
+vd/18551,258034,fr,portal: words differ; pdf: no tags,79,0.996,2026-12-29
+vd/18559,209325,fr,portal-html,0,1.000,2026-12-29
+vd/18563,183378,fr,portal-html,0,1.000,2026-12-29
+vd/18565,209305,fr,portal-html,0,0.993,2026-12-29
+vd/18568,256040,fr,portal-html,0,0.999,2026-12-29
+vd/18584,210358,fr,portal-html,0,0.995,2026-12-29
+vd/18585,260558,fr,portal: words differ; pdf: no tags,812,0.997,2026-12-29
+vd/18586,183665,fr,portal-html,0,1.000,2026-12-29
+vd/18587,209275,fr,portal-html,0,1.000,2026-12-29
+vd/18592,209423,fr,portal-html,0,0.999,2026-12-29
+vd/18605,210439,fr,portal-html,0,1.000,2026-12-29
+vd/18609,224533,fr,portal-html,0,0.997,2026-12-29
+vd/18615,183664,fr,portal-html,0,1.000,2026-12-29
+vd/18618,234480,fr,portal-html,0,1.000,2026-12-29
+vd/18624,209281,fr,portal-html,0,1.000,2026-12-29
+vd/18628,195034,fr,portal: words differ; pdf: no tags,0,0.951,2026-12-29
+vd/18629,234621,fr,portal: words differ; pdf: no tags,432,1.000,2026-12-29
+vd/18631,209676,fr,portal-html,0,0.995,2026-12-29
+vd/18641,252051,fr,portal: words differ; pdf: no tags,1208,1.000,2026-12-29
+vd/18654,209544,fr,portal-html,0,0.998,2026-12-29
+vd/18661,209476,fr,portal-html,0,0.993,2026-12-29
+vd/18666,230815,fr,portal-html,0,0.999,2026-12-29
+vd/18675,200475,fr,portal-html,0,0.982,2026-12-29
+vd/18680,209499,fr,portal-html,0,1.000,2026-12-29
+vd/18682,252040,fr,portal-html,0,0.999,2026-12-29
+vd/18688,209304,fr,portal-html,0,1.000,2026-12-29
+vd/18692,211249,fr,portal-html,0,0.998,2026-12-29
+vd/18711,210470,fr,portal-html,0,0.999,2026-12-29
+vd/18716,209302,fr,portal: words differ; pdf: no tags,152,1.000,2026-12-29
+vd/18723,209313,fr,portal-html,0,1.000,2026-12-29
+vd/18729,246983,fr,portal: words differ; pdf: no tags,16,1.000,2026-12-29
+vd/18734,209349,fr,portal-html,0,0.999,2026-12-29
+vd/18740,188345,fr,portal-html,0,1.000,2026-12-29
+vd/18748,250318,fr,portal-html,0,1.000,2026-12-29
+vd/18751,183828,fr,portal-html,0,0.992,2026-12-29
+vd/18754,258476,fr,portal-html,0,0.999,2026-12-29
+vd/18758,183153,fr,portal-html,0,0.997,2026-12-29
+vd/18761,194397,fr,portal-html,0,1.000,2026-12-29
+vd/18767,200288,fr,portal-html,0,1.000,2026-12-29
+vd/18770,209717,fr,portal-html,0,0.984,2026-12-29
+vd/18775,209256,fr,portal-html,0,1.000,2026-12-29
+vd/18785,209708,fr,portal-html,0,1.000,2026-12-29
+vd/18787,209180,fr,portal-html,0,0.988,2026-12-29
+vd/18791,200314,fr,portal-html,0,1.000,2026-12-29
+vd/18798,263750,fr,portal-html,0,1.000,2026-12-29
+vd/18802,183833,fr,portal-html,0,1.000,2026-12-29
+vd/18805,209166,fr,portal-html,0,0.999,2026-12-29
+vd/18820,183938,fr,portal-html,0,1.000,2026-12-29
+vd/18821,211267,fr,portal-html,0,1.000,2026-12-29
+vd/18827,183594,fr,portal-html,0,1.000,2026-12-29
+vd/18831,212791,fr,portal-html,0,0.998,2026-12-29
+vd/18844,209442,fr,portal-html,0,1.000,2026-12-29
+vd/18860,209435,fr,portal-html,0,1.000,2026-12-29
+vd/18863,209552,fr,portal-html,0,1.000,2026-12-29
+vd/18871,210385,fr,portal-html,0,1.000,2026-12-29
+vd/18895,209648,fr,portal-html,0,1.000,2026-12-29
+vd/18902,263749,fr,portal: words differ; pdf: no tags,86,0.998,2026-12-29
+vd/18909,209379,fr,portal-html,0,1.000,2026-12-29
+vd/18914,209436,fr,portal-html,0,1.000,2026-12-29
+vd/18926,195065,fr,portal-html,0,1.000,2026-12-29
+vd/18932,255548,fr,portal-html,0,1.000,2026-12-29
+vd/18937,183662,fr,portal-html,0,1.000,2026-12-29
+vd/18939,251764,fr,portal: words differ; pdf: no tags,405,1.000,2026-12-29
+vd/18943,195032,fr,portal-html,0,1.000,2026-12-29
+vd/18944,238383,fr,portal-html,0,0.984,2026-12-29
+vd/18945,209141,fr,portal-html,0,1.000,2026-12-29
+vd/18948,200222,fr,portal-html,0,0.999,2026-12-29
+vd/18960,225594,fr,portal: words differ; pdf: no tags,269,1.000,2026-12-29
+vd/18970,265198,fr,portal-html,8,0.976,2026-12-29
+vd/18983,210392,fr,portal-html,0,1.000,2026-12-29
+vd/18985,183168,fr,portal-html,0,1.000,2026-12-29
+vd/18993,209366,fr,portal-html,0,1.000,2026-12-29
+vd/18998,199370,fr,portal-html,0,1.000,2026-12-29
+vd/19007,249864,fr,portal: words differ; pdf: no tags,356,1.000,2026-12-29
+vd/19020,209345,fr,portal-html,0,1.000,2026-12-29
+vd/19028,260613,fr,portal-html,0,1.000,2026-12-29
+vd/19031,183238,fr,portal-html,0,1.000,2026-12-29
+vd/19033,209467,fr,portal-html,0,1.000,2026-12-29
+vd/19035,263508,fr,portal: words differ; pdf: no tags,778,1.000,2026-12-29
+vd/19046,262757,fr,portal-html,0,0.998,2026-12-29
+vd/19058,194414,fr,portal-html,0,0.994,2026-12-29
+vd/19064,250562,fr,portal-html,8,0.993,2026-12-29
+vd/19091,183957,fr,portal: no page; pdf: no tags,0,0.000,2026-12-29
+vd/19099,183638,fr,portal-html,0,0.994,2026-12-29
+vd/19101,232197,fr,portal-html,0,0.997,2026-12-29
+vd/19106,260964,fr,portal-html,0,0.994,2026-12-29
+vd/19108,258027,fr,portal: words differ; pdf: no tags,1061,0.998,2026-12-29
+vd/19122,193908,fr,portal-html,0,1.000,2026-12-29
+vd/19126,183985,fr,portal-html,0,1.000,2026-12-29
+vd/19128,262173,fr,portal: words differ; pdf: no tags,368,1.000,2026-12-29
+vd/19141,192366,fr,portal-html,0,1.000,2026-12-29
+vd/19144,251300,fr,portal-html,0,1.000,2026-12-29
+vd/19154,183603,fr,portal-html,0,1.000,2026-12-29
+vd/19155,259901,fr,portal: words differ; pdf: no tags,344,0.998,2026-12-29
+vd/19156,209395,fr,portal-html,0,1.000,2026-12-29
+vd/19159,209257,fr,portal-html,0,0.992,2026-12-29
+vd/19161,209398,fr,portal-html,0,0.979,2026-12-29
+vd/19166,209312,fr,portal-html,0,1.000,2026-12-29
+vd/19170,251740,fr,portal-html,0,1.000,2026-12-29
+vd/19198,225499,fr,portal-html,0,0.999,2026-12-29
+vd/19203,255689,fr,portal-html,0,0.997,2026-12-29
+vd/19218,194430,fr,portal-html,0,1.000,2026-12-29
+vd/19221,256341,fr,portal-html,0,1.000,2026-12-29
+vd/19228,251757,fr,portal-html,0,0.999,2026-12-29
+vd/19233,231117,fr,portal: words differ; pdf: no tags,13,0.998,2026-12-29
+vd/19239,254178,fr,portal-html,0,1.000,2026-12-29
+vd/19246,209310,fr,portal-html,0,1.000,2026-12-29
+vd/19250,200265,fr,portal-html,0,1.000,2026-12-29
+vd/19256,183658,fr,portal-html,0,1.000,2026-12-29
+vd/19257,209176,fr,portal-html,0,1.000,2026-12-29
+vd/19260,183670,fr,portal-html,0,1.000,2026-12-29
+vd/19267,200280,fr,portal-html,0,1.000,2026-12-29
+vd/19273,210339,fr,portal-html,0,1.000,2026-12-29
+vd/19285,183434,fr,portal: words differ; pdf: no tags,168,1.000,2026-12-29
+vd/19289,209542,fr,portal-html,0,1.000,2026-12-29
+vd/19292,200302,fr,portal-html,0,1.000,2026-12-29
+vd/19295,209299,fr,portal-html,0,1.000,2026-12-29
+vd/19304,209307,fr,portal-html,0,0.993,2026-12-29
+vd/19307,230949,fr,portal-html,0,0.999,2026-12-29
+vd/19311,260966,fr,portal-html,0,1.000,2026-12-29
+vd/19316,258036,fr,portal: words differ; pdf: no tags,696,0.997,2026-12-29
+vd/19329,238389,fr,portal-html,0,1.000,2026-12-29
+vd/19342,262696,fr,portal-html,0,0.999,2026-12-29
+vd/19353,209222,fr,portal-html,0,1.000,2026-12-29
+vd/19355,239816,fr,portal: words differ; pdf: no tags,544,1.000,2026-12-29
+vd/19360,210398,fr,portal-html,0,0.999,2026-12-29
+vd/19365,200394,fr,portal-html,0,1.000,2026-12-29
+vd/19369,200385,fr,portal-html,0,1.000,2026-12-29
+vd/19374,210346,fr,portal-html,0,0.998,2026-12-29
+vd/19377,209482,fr,portal-html,0,1.000,2026-12-29
+vd/19383,183210,fr,portal: words differ; pdf: no tags,31,1.000,2026-12-29
+vd/19386,183356,fr,portal-html,0,0.981,2026-12-29
+vd/19388,209737,fr,portal-html,0,0.999,2026-12-29
+vd/19394,183562,fr,portal-html,0,1.000,2026-12-29
+vd/19398,183373,fr,portal-html,0,1.000,2026-12-29
+vd/19402,262410,fr,portal-html,0,0.999,2026-12-29
+vd/19406,209367,fr,portal-html,0,1.000,2026-12-29
+vd/19410,235109,fr,portal: words differ; pdf: no tags,16,1.000,2026-12-29
+vd/19420,263510,fr,portal-html,0,0.999,2026-12-29
+vd/19423,209252,fr,portal-html,0,0.996,2026-12-29
+vd/19460,200223,fr,portal-html,0,1.000,2026-12-29
+vd/19470,263667,fr,portal-html,8,1.000,2026-12-29
+vd/19480,193902,fr,portal-html,0,1.000,2026-12-29
+vd/19490,183199,fr,portal-html,0,1.000,2026-12-29
+vd/19501,209424,fr,portal-html,0,1.000,2026-12-29
+vd/19506,209306,fr,portal-html,0,0.991,2026-12-29
+vd/19508,200266,fr,portal-html,0,0.998,2026-12-29
+vd/19517,212797,fr,portal-html,0,1.000,2026-12-29
+vd/19551,238888,fr,portal-html,0,0.999,2026-12-29
+vd/19573,183672,fr,portal-html,0,1.000,2026-12-29
+vd/19576,232469,fr,portal-html,0,0.998,2026-12-29
+vd/19613,209314,fr,portal-html,0,1.000,2026-12-29
+vd/19617,183962,fr,portal-html,0,1.000,2026-12-29
+vd/19627,219235,fr,portal-html,0,1.000,2026-12-29
+vd/19647,251521,fr,portal-html,0,0.999,2026-12-29
+vd/19663,209212,fr,portal-html,0,0.991,2026-12-29
+vd/19673,183221,fr,portal-html,0,1.000,2026-12-29
+vd/19683,234482,fr,portal: words differ; pdf: no tags,168,1.000,2026-12-29
+vd/19695,183812,fr,portal-html,0,0.999,2026-12-29
+vd/19706,259505,fr,portal-html,0,0.998,2026-12-29
+vd/19728,259720,fr,portal-html,0,0.999,2026-12-29
+vd/19784,210379,fr,portal-html,0,1.000,2026-12-29
+vd/19792,200315,fr,portal-html,0,1.000,2026-12-29
+vd/19798,209530,fr,portal-html,0,1.000,2026-12-29
+vd/19801,210390,fr,portal-html,0,0.997,2026-12-29
+vd/19805,200304,fr,portal-html,0,1.000,2026-12-29
+vd/19809,192063,fr,portal-html,0,0.998,2026-12-29
+vd/19813,209406,fr,portal-html,0,0.999,2026-12-29
+vd/19816,209341,fr,portal-html,0,0.999,2026-12-29
+vd/19826,210466,fr,portal-html,0,0.998,2026-12-29
+vd/19830,209276,fr,portal-html,0,1.000,2026-12-29
+vd/19836,183376,fr,portal-html,0,1.000,2026-12-29
+vd/19841,247399,fr,portal-html,0,1.000,2026-12-29
+vd/19850,209359,fr,portal-html,0,1.000,2026-12-29
+vd/19853,250276,fr,portal-html,0,0.999,2026-12-29
+vd/19858,251301,fr,portal-html,0,0.993,2026-12-29
+vd/19869,210377,fr,portal-html,0,1.000,2026-12-29
+vd/19872,194408,fr,portal-html,0,1.000,2026-12-29
+vd/19878,210318,fr,portal-html,0,0.998,2026-12-29
+vd/19885,209273,fr,portal-html,0,1.000,2026-12-29
+vd/19889,183200,fr,portal-html,0,1.000,2026-12-29
+vd/19896,199270,fr,portal-html,0,0.999,2026-12-29
+vd/19904,209439,fr,portal-html,0,0.999,2026-12-29
+vd/19911,195084,fr,portal: words differ; pdf: no tags,163,0.204,2026-12-29
+vd/19918,183741,fr,portal-html,0,0.972,2026-12-29
+vd/19924,229596,fr,portal-html,0,0.996,2026-12-29
+vd/19933,200453,fr,portal-html,0,0.996,2026-12-29
+vd/19934,209445,fr,portal-html,0,1.000,2026-12-29
+vd/19940,209541,fr,portal-html,0,1.000,2026-12-29
+vd/19947,200470,fr,portal-html,0,1.000,2026-12-29
+vd/19953,183743,fr,portal-html,0,1.000,2026-12-29
+vd/19961,258023,fr,portal-html,0,0.976,2026-12-29
+vd/19977,200227,fr,portal-html,0,1.000,2026-12-29
+vd/19980,210496,fr,portal-html,0,1.000,2026-12-29
+vd/19986,209356,fr,portal-html,0,1.000,2026-12-29
+vd/19991,209355,fr,portal-html,0,1.000,2026-12-29
+vd/19998,183715,fr,portal: words differ; pdf: no tags,2023,1.000,2026-12-29
+vd/20010,209523,fr,portal-html,0,0.996,2026-12-29
+vd/20014,209347,fr,portal-html,0,1.000,2026-12-29
+vd/20020,210448,fr,portal-html,0,1.000,2026-12-29
+vd/20023,265206,fr,portal-html,0,1.000,2026-12-29
+vd/20047,263194,fr,portal-html,0,0.995,2026-12-29
+vd/20061,235110,fr,portal-html,0,0.999,2026-12-29
+vd/20068,253201,fr,portal-html,0,1.000,2026-12-29
+vd/20077,230950,fr,portal-html,0,1.000,2026-12-29
+vd/20082,183660,fr,portal-html,0,1.000,2026-12-29
+vd/20084,234481,fr,portal-html,0,0.999,2026-12-29
+vd/20089,226493,fr,portal-html,0,1.000,2026-12-29
+vd/20094,209159,fr,portal-html,0,1.000,2026-12-29
+vd/20100,200346,fr,portal-html,0,0.998,2026-12-29
+vd/20105,183256,fr,portal-html,0,1.000,2026-12-29
+vd/20109,248026,fr,portal-html,8,0.997,2026-12-29
+vd/20114,200361,fr,portal-html,0,0.999,2026-12-29
+vd/20123,209771,fr,portal-html,0,0.995,2026-12-29
+vd/20128,200375,fr,portal-html,0,1.000,2026-12-29
+vd/20131,249849,fr,portal-html,0,0.999,2026-12-29
+vd/20155,183561,fr,portal-html,0,0.995,2026-12-29
+vd/20158,209271,fr,portal-html,0,1.000,2026-12-29
+vd/20163,209321,fr,portal-html,0,1.000,2026-12-29
+vd/20169,209709,fr,portal-html,0,0.998,2026-12-29
+vd/20176,210364,fr,portal-html,0,0.972,2026-12-29
+vd/20181,252039,fr,portal-html,8,1.000,2026-12-29
+vd/20183,209425,fr,portal: words differ; pdf: no tags,48,1.000,2026-12-29
+vd/20188,183579,fr,portal-html,0,1.000,2026-12-29
+vd/20194,262205,fr,portal-html,0,0.999,2026-12-29
+vd/20211,261506,fr,portal: words differ; pdf: no tags,292,0.995,2026-12-29
+vd/20230,200225,fr,portal-html,0,0.994,2026-12-29
+vd/20236,183796,fr,portal: words differ; pdf: no tags,0,0.966,2026-12-29
+vd/20261,207385,fr,portal-html,0,0.985,2026-12-29
+vd/20265,251370,fr,portal: words differ; pdf: no tags,112,0.993,2026-12-29
+vd/20296,210460,fr,portal-html,0,0.999,2026-12-29
+vd/20323,183960,fr,portal-html,0,1.000,2026-12-29
+vd/20340,183291,fr,portal-html,0,1.000,2026-12-29
+vd/20342,209165,fr,portal-html,0,0.996,2026-12-29
+vd/20352,255044,fr,portal-html,0,0.999,2026-12-29
+vd/20361,230330,fr,portal-html,0,0.996,2026-12-29
+vd/20369,209150,fr,portal-html,0,1.000,2026-12-29
+vd/20372,211270,fr,portal-html,0,1.000,2026-12-29
+vd/20382,210413,fr,portal-html,0,1.000,2026-12-29
+vd/20390,212789,fr,portal-html,0,1.000,2026-12-29
+vd/20392,209272,fr,portal-html,0,0.994,2026-12-29
+vd/20397,183470,fr,portal-html,0,1.000,2026-12-29
+vd/20406,251767,fr,portal-html,0,1.000,2026-12-29
+vd/20410,200410,fr,portal-html,0,0.997,2026-12-29
+vd/20416,183659,fr,portal-html,0,1.000,2026-12-29
+vd/20418,219536,fr,portal-html,0,0.998,2026-12-29
+vd/20425,209733,fr,portal-html,0,0.998,2026-12-29
+vd/20433,183714,fr,portal: words differ; pdf: no tags,8839,1.000,2026-12-29
+vd/20447,227582,fr,portal-html,0,0.997,2026-12-29
+vd/20467,221326,fr,portal-html,0,0.995,2026-12-29
+vd/20516,183472,fr,portal-html,0,0.998,2026-12-29
+vd/20521,209242,fr,portal-html,0,1.000,2026-12-29
+vd/20527,256274,fr,portal-html,0,1.000,2026-12-29
+vd/20536,207387,fr,portal-html,0,1.000,2026-12-29
+vd/20541,251735,fr,portal-html,0,0.998,2026-12-29
+vd/20568,209375,fr,portal-html,0,1.000,2026-12-29
+vd/20581,183268,fr,portal-html,0,1.000,2026-12-29
+vd/20594,192369,fr,portal-html,0,1.000,2026-12-29
+vd/20597,210441,fr,portal-html,0,0.976,2026-12-29
+vd/20601,259397,fr,portal-html,0,0.999,2026-12-29
+vd/20622,183663,fr,portal-html,0,1.000,2026-12-29
+vd/20623,241788,fr,portal-html,0,0.998,2026-12-29
+vd/20638,215654,fr,portal-html,0,0.994,2026-12-29
+vd/20656,183357,fr,portal: no page; pdf: no tags,0,0.000,2026-12-29
+vd/20659,263748,fr,portal-html,0,0.999,2026-12-29
+vd/20666,209469,fr,portal-html,0,1.000,2026-12-29
+vd/20669,210384,fr,portal-html,0,1.000,2026-12-29
+vd/20673,214812,fr,portal-html,0,1.000,2026-12-29
+vd/20678,215578,fr,portal-html,0,0.989,2026-12-29
+vd/20698,230328,fr,portal-html,0,1.000,2026-12-29
+vd/20700,183759,fr,portal-html,0,1.000,2026-12-29
+vd/20705,209373,fr,portal-html,0,1.000,2026-12-29
+vd/20717,209191,fr,portal-html,0,1.000,2026-12-29
+vd/20720,183878,fr,portal-html,0,1.000,2026-12-29
+vd/20724,191930,fr,portal-html,0,1.000,2026-12-29
+vd/20738,259504,fr,portal-html,0,0.997,2026-12-29
+vd/20769,209416,fr,portal-html,0,1.000,2026-12-29
+vd/20775,183794,fr,portal-html,0,1.000,2026-12-29
+vd/20780,212810,fr,portal-html,0,0.998,2026-12-29
+vd/20795,232808,fr,portal-html,0,1.000,2026-12-29
+vd/20813,210449,fr,portal-html,0,0.980,2026-12-29
+vd/20817,258033,fr,portal-html,0,0.999,2026-12-29
+vd/20824,195091,fr,portal-html,0,0.999,2026-12-29
+vd/20836,251372,fr,portal-html,0,0.993,2026-12-29
+vd/20892,193003,fr,portal-html,0,1.000,2026-12-29
+vd/20897,209261,fr,portal-html,0,0.990,2026-12-29
+vd/20900,200381,fr,portal-html,0,1.000,2026-12-29
+vd/20913,260263,fr,portal-html,0,0.997,2026-12-29
+vd/21020,200243,fr,portal-html,0,1.000,2026-12-29
+vd/21028,225768,fr,portal-html,0,1.000,2026-12-29
+vd/21031,183808,fr,portal-html,0,1.000,2026-12-29
+vd/21037,238381,fr,portal-html,0,0.997,2026-12-29
+vd/21052,183657,fr,portal-html,0,1.000,2026-12-29
+vd/21055,209274,fr,portal-html,0,1.000,2026-12-29
+vd/21057,183266,fr,portal-html,0,1.000,2026-12-29
+vd/21063,183799,fr,portal-html,0,1.000,2026-12-29
+vd/21068,251810,fr,portal-html,0,1.000,2026-12-29
+vd/21073,211260,fr,portal-html,0,0.997,2026-12-29
+vd/21093,209282,fr,portal: words differ; pdf: no tags,36,0.988,2026-12-29
+vd/21097,251753,fr,portal-html,0,0.998,2026-12-29
+vd/21102,209303,fr,portal-html,0,1.000,2026-12-29
+vd/21109,209297,fr,portal-html,0,0.998,2026-12-29
+vd/21113,247398,fr,portal-html,0,1.000,2026-12-29
+vd/21118,245565,fr,portal-html,0,1.000,2026-12-29
+vd/21128,249863,fr,portal: words differ; pdf: no tags,352,1.000,2026-12-29
+vd/21132,251761,fr,portal: words differ; pdf: no tags,3672,1.000,2026-12-29
+vd/21140,207394,fr,portal-html,0,0.999,2026-12-29
+vd/21146,183637,fr,portal-html,0,1.000,2026-12-29
+vd/21150,260614,fr,portal-html,0,1.000,2026-12-29
+vd/21156,183450,fr,portal-html,0,0.999,2026-12-29
+vd/21159,258913,fr,portal-html,0,0.999,2026-12-29
+vd/21168,183744,fr,portal-html,0,0.988,2026-12-29
+vd/21171,209160,fr,portal: words differ; pdf: no tags,0,0.946,2026-12-29
+vd/21176,183661,fr,portal-html,0,1.000,2026-12-29
+vd/21180,209185,fr,portal-html,0,1.000,2026-12-29
+vd/21183,209372,fr,portal-html,0,1.000,2026-12-29
+vd/21189,200426,fr,portal-html,0,1.000,2026-12-29
+vd/21192,209702,fr,portal-html,0,1.000,2026-12-29
+vd/21201,250720,fr,portal: words differ; pdf: no tags,40,0.999,2026-12-29
+vd/21209,210431,fr,portal-html,0,1.000,2026-12-29
+vd/21216,210494,fr,portal-html,0,0.983,2026-12-29
+vd/21222,183149,fr,portal-html,0,1.000,2026-12-29
+vd/21226,183602,fr,portal-html,0,1.000,2026-12-29
+vd/21232,220825,fr,portal-html,0,0.997,2026-12-29
+vd/21244,200491,fr,portal-html,0,0.970,2026-12-29
+vd/21254,183667,fr,portal-html,0,1.000,2026-12-29
+vd/21260,209554,fr,portal-html,0,0.998,2026-12-29
+vd/21264,231644,fr,portal-html,0,1.000,2026-12-29
+vd/21269,210432,fr,portal-html,0,0.998,2026-12-29
+vd/21273,258983,fr,portal-html,0,1.000,2026-12-29
+vd/21286,183800,fr,portal-html,0,1.000,2026-12-29
+vd/21292,209383,fr,portal-html,0,1.000,2026-12-29
+vd/21297,183150,fr,portal-html,0,1.000,2026-12-29
+vd/21304,209382,fr,portal-html,0,1.000,2026-12-29
+vd/21309,209201,fr,portal-html,0,1.000,2026-12-29
+vd/21316,241791,fr,portal-html,0,0.997,2026-12-29
+vd/21325,209453,fr,portal-html,0,1.000,2026-12-29
+vd/21331,230327,fr,portal-html,0,0.998,2026-12-29
+vd/21348,200311,fr,portal-html,0,1.000,2026-12-29
+vd/21370,231643,fr,portal-html,0,0.997,2026-12-29
+vd/21436,209378,fr,portal-html,0,0.999,2026-12-29
+vd/21448,239815,fr,portal-html,0,0.999,2026-12-29
+vd/21494,256334,fr,portal-html,0,0.998,2026-12-29
+vd/21509,245351,fr,portal-html,0,0.999,2026-12-29
+vd/21525,209460,fr,portal-html,0,1.000,2026-12-29
+vd/21529,207384,fr,portal-html,0,1.000,2026-12-29
+vd/21536,263686,fr,portal-html,0,0.998,2026-12-29
+vd/21548,210316,fr,portal-html,0,1.000,2026-12-29
+vd/21565,251771,fr,portal: words differ; pdf: no tags,227,0.999,2026-12-29
+vd/21584,211258,fr,portal-html,0,0.973,2026-12-29
+vd/21592,210435,fr,portal-html,0,1.000,2026-12-29
+vd/21601,200317,fr,portal-html,0,1.000,2026-12-29
+vd/21607,209357,fr,portal-html,0,1.000,2026-12-29
+vd/21613,209399,fr,portal-html,0,0.994,2026-12-29
+vd/21637,195033,fr,portal-html,0,1.000,2026-12-29
+vd/21643,234466,fr,portal-html,0,1.000,2026-12-29
+vd/21653,200353,fr,portal-html,0,1.000,2026-12-29
+vd/21663,209308,fr,portal-html,0,0.992,2026-12-29
+vd/21673,209376,fr,portal-html,0,1.000,2026-12-29
+vd/21682,209417,fr,portal-html,0,1.000,2026-12-29
+vd/21690,229767,fr,portal-html,0,0.988,2026-12-29
+vd/21710,250461,fr,portal: words differ; pdf: no tags,160,1.000,2026-12-29
+vd/21714,209481,fr,portal-html,0,0.996,2026-12-29
+vd/21716,209745,fr,portal-html,0,0.997,2026-12-29
+vd/21738,230577,fr,portal-html,0,0.999,2026-12-29
+vd/21753,253933,fr,portal: words differ; pdf: no tags,24,0.999,2026-12-29
+vd/21765,262571,fr,portal-html,0,0.981,2026-12-29
+vd/21774,183668,fr,portal-html,0,1.000,2026-12-29
+vd/21790,229754,fr,portal-html,0,0.991,2026-12-29
+vd/21824,246981,fr,portal: words differ; pdf: no tags,0,0.968,2026-12-29
+vd/21839,210458,fr,portal-html,0,0.997,2026-12-29
+vd/21845,210376,fr,portal-html,0,1.000,2026-12-29
+vd/21850,239682,fr,portal: words differ; pdf: no tags,184,1.000,2026-12-29
+vd/21862,209461,fr,portal-html,0,0.999,2026-12-29
+vd/21873,209351,fr,portal-html,0,0.999,2026-12-29
+vd/21881,210499,fr,portal-html,0,1.000,2026-12-29
+vd/21890,209336,fr,portal-html,0,1.000,2026-12-29
+vd/21895,261091,fr,portal: words differ; pdf: no tags,2510,1.000,2026-12-29
+vd/21904,200360,fr,portal-html,0,1.000,2026-12-29
+vd/21914,210440,fr,portal-html,0,0.994,2026-12-29
+vd/21923,232196,fr,portal-html,0,0.998,2026-12-29
+vd/21943,183198,fr,portal-html,0,1.000,2026-12-29
+vd/21953,250376,fr,portal-html,0,0.998,2026-12-29
+vd/21964,183307,fr,portal-html,0,1.000,2026-12-29
+vd/21967,209480,fr,portal-html,0,1.000,2026-12-29
+vd/21982,200457,fr,portal-html,0,1.000,2026-12-29
+vd/21987,209264,fr,portal-html,0,1.000,2026-12-29
+vd/22007,209145,fr,portal-html,0,1.000,2026-12-29
+vd/22015,210353,fr,portal-html,0,1.000,2026-12-29
+vd/22025,230525,fr,portal-html,0,0.999,2026-12-29
+vd/22046,256039,fr,portal-html,0,1.000,2026-12-29
+vd/22060,225432,fr,portal-html,0,0.990,2026-12-29
+vd/22070,183154,fr,portal-html,0,1.000,2026-12-29
+vd/22078,183791,fr,portal-html,0,1.000,2026-12-29
+vd/22084,195089,fr,portal-html,0,1.000,2026-12-29
+vd/22087,209440,fr,portal-html,0,1.000,2026-12-29
+vd/22093,212377,fr,portal-html,0,0.999,2026-12-29
+vd/22115,210323,fr,portal-html,0,0.999,2026-12-29
+vd/22121,251739,fr,portal-html,0,0.999,2026-12-29
+vd/22130,263747,fr,portal: words differ; pdf: no tags,56,1.000,2026-12-29
+vd/22161,247397,fr,portal: words differ; pdf: no tags,248,0.987,2026-12-29
+vd/22167,255819,fr,portal-html,0,0.998,2026-12-29
+vd/22180,251746,fr,portal-html,0,0.997,2026-12-29
+vd/22208,210378,fr,portal-html,0,1.000,2026-12-29
+vd/22217,232330,fr,portal-html,0,0.999,2026-12-29
+vd/22225,209335,fr,portal-html,0,0.996,2026-12-29
+vd/22236,209156,fr,portal-html,0,1.000,2026-12-29
+vd/22242,207590,fr,portal-html,0,1.000,2026-12-29
+vd/22257,247396,fr,portal-html,0,0.999,2026-12-29
+vd/22272,210457,fr,portal-html,0,0.998,2026-12-29
+vd/22279,183673,fr,portal-html,0,1.000,2026-12-29
+vd/22286,209158,fr,portal-html,0,0.999,2026-12-29
+vd/22297,209270,fr,portal-html,0,1.000,2026-12-29
+vd/22303,215616,fr,portal: words differ; pdf: no tags,63,1.000,2026-12-29
+vd/22317,200262,fr,portal-html,0,0.997,2026-12-29
+vd/22324,209419,fr,portal-html,0,0.945,2026-12-29
+vd/22328,183944,fr,portal: words differ; pdf: no tags,304,1.000,2026-12-29
+vd/22343,249858,fr,portal-html,0,0.997,2026-12-29
+vd/22358,253259,fr,portal-html,0,1.000,2026-12-29
+vd/22369,209551,fr,portal-html,0,0.999,2026-12-29
+vd/22375,209269,fr,portal-html,0,1.000,2026-12-29
+vd/22387,193903,fr,portal-html,0,1.000,2026-12-29
+vd/22393,210365,fr,portal-html,0,1.000,2026-12-29
+vd/22411,209744,fr,portal-html,0,0.999,2026-12-29
+vd/22430,209666,fr,portal-html,0,0.996,2026-12-29
+vd/22435,250506,fr,portal-html,0,1.000,2026-12-29
+vd/22447,212856,fr,portal-html,0,0.999,2026-12-29
+vd/22454,209448,fr,portal-html,0,0.993,2026-12-29
+vd/22458,209447,fr,portal: words differ; pdf: no tags,1144,0.999,2026-12-29
+vd/22464,195057,fr,portal-html,0,0.997,2026-12-29
+vd/22476,209155,fr,portal: words differ; pdf: no tags,112,0.998,2026-12-29
+vd/22481,223585,fr,portal-html,0,0.998,2026-12-29
+vd/22493,259362,fr,portal-html,0,0.999,2026-12-29
+vd/22518,209478,fr,portal-html,0,1.000,2026-12-29
+vd/22526,209350,fr,portal-html,0,1.000,2026-12-29
+vd/22535,195039,fr,portal-html,0,1.000,2026-12-29
+vd/22550,200255,fr,portal-html,0,1.000,2026-12-29
+vd/22557,239683,fr,portal-html,0,0.995,2026-12-29
+vd/22571,210485,fr,portal-html,0,1.000,2026-12-29
+vd/22580,209241,fr,portal: words differ; pdf: no tags,0,0.868,2026-12-29
+vd/22585,209173,fr,portal: words differ; pdf: no tags,16,1.000,2026-12-29
+vd/22601,259502,fr,portal-html,0,0.998,2026-12-29
+vd/22624,210367,fr,portal-html,0,0.998,2026-12-29
+vd/22633,210380,fr,portal-html,0,1.000,2026-12-29
+vd/22643,183674,fr,portal-html,0,1.000,2026-12-29
+vd/22649,194404,fr,portal-html,0,0.998,2026-12-29
+vd/22652,259501,fr,portal-html,0,0.995,2026-12-29
+vd/22678,183776,fr,portal-html,0,1.000,2026-12-29
+vd/22684,200364,fr,portal-html,0,1.000,2026-12-29
+vd/22690,209327,fr,portal-html,0,0.993,2026-12-29
+vd/22697,221520,fr,portal-html,0,1.000,2026-12-29
+vd/22710,212381,fr,portal-html,0,0.998,2026-12-29
+vd/22730,209418,fr,portal-html,0,0.957,2026-12-29
+vd/22744,183236,fr,portal-html,0,1.000,2026-12-29
+vd/22750,255687,fr,portal-html,0,1.000,2026-12-29
+vd/22756,238382,fr,portal-html,0,0.997,2026-12-29
+vd/22785,183853,fr,portal-html,0,1.000,2026-12-29
+vd/22792,209251,fr,portal-html,0,1.000,2026-12-29
+vd/22796,210363,fr,portal-html,0,0.989,2026-12-29
+vd/22805,183241,fr,portal-html,0,1.000,2026-12-29
+vd/22812,251774,fr,portal: words differ; pdf: no tags,40,1.000,2026-12-29
+vd/22825,259398,fr,portal-html,0,1.000,2026-12-29
+vd/22833,183160,fr,portal-html,0,1.000,2026-12-29
+vd/22851,210344,fr,portal-html,0,0.995,2026-12-29
+vd/22864,210498,fr,portal-html,0,0.998,2026-12-29
+vd/22873,239309,fr,portal-html,0,1.000,2026-12-29
+vd/22875,211077,fr,portal-html,0,1.000,2026-12-29
+vd/22890,209441,fr,portal-html,0,1.000,2026-12-29
+vd/22894,263874,fr,portal-html,8,0.999,2026-12-29
+vd/22908,183877,fr,portal-html,0,1.000,2026-12-29
+vd/22956,209525,fr,portal: words differ; pdf: no tags,0,0.919,2026-12-29
+vd/22965,209200,fr,portal-html,0,0.987,2026-12-29
+vd/22976,183931,fr,portal-html,0,1.000,2026-12-29
+vd/22980,183947,fr,portal-html,0,0.998,2026-12-29
+vd/22987,195043,fr,portal-html,0,1.000,2026-12-29
+vd/22995,183151,fr,portal-html,0,1.000,2026-12-29
+vd/23001,209332,fr,portal-html,0,1.000,2026-12-29
+vd/23004,209680,fr,portal-html,0,1.000,2026-12-29
+vd/23025,253297,fr,portal-html,0,1.000,2026-12-29
+vd/23063,200238,fr,portal-html,0,1.000,2026-12-29
+vd/23068,226952,fr,portal-html,0,0.994,2026-12-29
+vd/23072,246980,fr,portal-html,0,0.999,2026-12-29
+vd/23083,183671,fr,portal-html,0,1.000,2026-12-29
+vd/23101,231130,fr,portal-html,0,0.999,2026-12-29
+vd/23111,209456,fr,portal-html,0,1.000,2026-12-29
+vd/23120,263507,fr,portal-html,0,0.989,2026-12-29
+vd/23147,209470,fr,portal-html,0,1.000,2026-12-29
+vd/23161,183259,fr,portal-html,0,1.000,2026-12-29
+vd/23164,209286,fr,portal-html,0,1.000,2026-12-29
+vd/23171,209177,fr,portal-html,0,1.000,2026-12-29
+vd/23178,234618,fr,portal-html,0,1.000,2026-12-29
+vd/23185,209522,fr,portal: words differ; pdf: no tags,845,1.000,2026-12-29
+vd/23193,183431,fr,portal-html,0,0.981,2026-12-29
+vd/23203,209670,fr,portal: words differ; pdf: no tags,0,0.906,2026-12-29
+vd/23223,183632,fr,portal-html,0,1.000,2026-12-29
+vd/23231,210415,fr,portal-html,0,0.991,2026-12-29
+vd/23262,183227,fr,portal-html,0,1.000,2026-12-29
+vd/23283,209390,fr,portal-html,0,1.000,2026-12-29
+vd/23293,183188,fr,portal-html,0,0.999,2026-12-29
+vd/23300,209779,fr,portal-html,0,0.999,2026-12-29
+vd/23315,209392,fr,portal-html,0,1.000,2026-12-29
+vd/23321,210328,fr,portal-html,0,0.991,2026-12-29
+vd/23371,209337,fr,portal-html,0,1.000,2026-12-29
+vd/23389,265199,fr,portal-html,0,0.998,2026-12-29
+vd/23433,210319,fr,portal-html,0,0.994,2026-12-29
+vd/23463,183677,fr,portal-html,0,0.987,2026-12-29
+vd/23468,230952,fr,portal-html,0,0.999,2026-12-29
+vd/23478,194376,fr,portal-html,0,1.000,2026-12-29
+vd/23487,183943,fr,portal-html,0,1.000,2026-12-29
+vd/23499,212784,fr,portal-html,0,0.983,2026-12-29
+vd/23539,263841,fr,portal-html,0,0.994,2026-12-29
+vd/23572,183288,fr,portal: words differ; pdf: no tags,4992,1.000,2026-12-29
+vd/23582,210359,fr,portal-html,0,1.000,2026-12-29
+vd/23587,183666,fr,portal-html,0,1.000,2026-12-29
+vd/23590,241701,fr,portal: words differ; pdf: no tags,29,0.999,2026-12-29
+vd/23603,209329,fr,portal-html,0,1.000,2026-12-29
+vd/23610,225592,fr,portal-html,0,0.998,2026-12-29
+vd/23627,183181,fr,portal-html,0,1.000,2026-12-29
+vd/23631,209734,fr,portal-html,0,0.992,2026-12-29
+vd/23651,230563,fr,portal-html,0,0.991,2026-12-29
+vd/23657,193909,fr,portal: words differ; pdf: no tags,0,0.959,2026-12-29
+vd/23665,210338,fr,portal-html,0,1.000,2026-12-29
+vd/23677,209434,fr,portal-html,0,1.000,2026-12-29
+vd/23683,210361,fr,portal-html,0,1.000,2026-12-29
+vd/23694,210459,fr,portal-html,0,0.993,2026-12-29
+vd/23702,209387,fr,portal-html,0,1.000,2026-12-29
+vd/23718,211123,fr,portal: words differ; pdf: no tags,84,1.000,2026-12-29
+vd/23727,261092,fr,portal-html,0,0.999,2026-12-29
+vd/23743,259975,fr,portal-html,0,0.998,2026-12-29
+vd/23763,253312,fr,portal: words differ; pdf: no tags,900,1.000,2026-12-29
+vd/23776,259399,fr,portal: words differ; pdf: no tags,396,0.989,2026-12-29
+vd/23805,254177,fr,portal-html,0,0.993,2026-12-29
+vd/23848,263193,fr,portal-html,0,0.996,2026-12-29
+vd/23890,255083,fr,portal-html,24,0.996,2026-12-29
+vd/23954,209405,fr,portal-html,0,1.000,2026-12-29
+vd/23964,209408,fr,portal-html,0,1.000,2026-12-29
+vd/23977,258030,fr,portal-html,0,1.000,2026-12-29
+vd/24003,259721,fr,portal-html,0,0.998,2026-12-29
+vd/24075,210425,fr,portal-html,0,1.000,2026-12-29
+vd/24105,183332,fr,portal-html,0,0.999,2026-12-29
+vd/24118,239866,fr,portal-html,0,0.988,2026-12-29
+vd/24138,209679,fr,portal-html,0,0.990,2026-12-29
+vd/24149,224534,fr,portal-html,0,0.994,2026-12-29
+vd/24151,209655,fr,portal-html,0,1.000,2026-12-29
+vd/24152,251524,fr,portal-html,0,0.992,2026-12-29
+vd/24153,251734,fr,portal-html,0,0.998,2026-12-29
+vd/24154,209192,fr,portal-html,0,0.996,2026-12-29
+vd/24155,193904,fr,portal-html,0,1.000,2026-12-29
+vd/24156,210347,fr,portal-html,0,0.994,2026-12-29
+vd/24157,193897,fr,portal-html,0,0.999,2026-12-29
+vd/24158,209636,fr,portal-html,0,1.000,2026-12-29
+vd/24160,259499,fr,portal-html,0,0.996,2026-12-29
+vd/24161,234470,fr,portal-html,0,0.991,2026-12-29
+vd/24162,209149,fr,portal-html,0,1.000,2026-12-29
+vd/24164,183735,fr,portal-html,0,1.000,2026-12-29
+vd/24165,193616,fr,portal-html,0,1.000,2026-12-29
+vd/24166,183385,fr,portal-html,0,1.000,2026-12-29
+vd/24167,183760,fr,portal-html,0,0.994,2026-12-29
+vd/24168,209783,fr,portal-html,0,1.000,2026-12-29
+vd/24169,189799,fr,portal-html,0,1.000,2026-12-29
+vd/24173,210452,fr,portal-html,0,1.000,2026-12-29
+vd/24174,210467,fr,portal: words differ; pdf: no tags,55,1.000,2026-12-29
+vd/24175,209151,fr,portal-html,0,1.000,2026-12-29
+vd/24176,251747,fr,portal-html,0,1.000,2026-12-29
+vd/24178,199348,fr,portal-html,0,1.000,2026-12-29
+vd/24179,209175,fr,portal-html,0,1.000,2026-12-29
+vd/24180,192359,fr,portal-html,0,0.990,2026-12-29
+vd/24181,263875,fr,portal-html,0,1.000,2026-12-29
+vd/24182,192363,fr,portal: words differ; pdf: no tags,0,0.947,2026-12-29
+vd/24183,192358,fr,portal-html,0,1.000,2026-12-29
+vd/24184,192362,fr,portal-html,0,1.000,2026-12-29
+vd/24185,231007,fr,portal-html,0,0.994,2026-12-29
+vd/24186,209217,fr,portal-html,0,1.000,2026-12-29
+vd/24187,192324,fr,portal-html,0,1.000,2026-12-29
+vd/24189,183809,fr,portal-html,0,1.000,2026-12-29
+vd/24190,241416,fr,portal-html,0,1.000,2026-12-29
+vd/24191,261507,fr,portal-html,0,0.998,2026-12-29
+vd/24193,232900,fr,portal-html,0,1.000,2026-12-29
+vd/24194,255191,fr,portal-html,0,0.994,2026-12-29
+vd/24195,211266,fr,portal-html,0,0.982,2026-12-29
+vd/24196,192168,fr,portal-html,0,1.000,2026-12-29
+vd/24197,183279,fr,portal-html,0,1.000,2026-12-29
+vd/24198,261094,fr,portal: words differ; pdf: no tags,104,1.000,2026-12-29
+vd/24199,263527,fr,portal: words differ; pdf: no tags,700,0.960,2026-12-29
+vd/24200,192175,fr,portal: words differ; pdf: no tags,96,1.000,2026-12-29
+vd/24201,253086,fr,portal: words differ; pdf: no tags,16,0.990,2026-12-29
+vd/24203,249867,fr,portal-html,0,1.000,2026-12-29
+vd/24206,209178,fr,portal-html,0,1.000,2026-12-29
+vd/24207,247393,fr,portal-html,0,1.000,2026-12-29
+vd/24208,261188,fr,portal-html,0,1.000,2026-12-29
+vd/24209,210414,fr,portal-html,0,1.000,2026-12-29
+vd/24210,209214,fr,portal-html,0,1.000,2026-12-29
+vd/24212,192064,fr,portal-html,0,1.000,2026-12-29
+vd/24213,192062,fr,portal-html,0,1.000,2026-12-29
+vd/24214,251756,fr,portal-html,0,0.981,2026-12-29
+vd/24215,192174,fr,portal-html,0,0.986,2026-12-29
+vd/24216,251731,fr,portal-html,0,1.000,2026-12-29
+vd/24217,261508,fr,portal-html,0,1.000,2026-12-29
+vd/24218,224522,fr,portal-html,0,1.000,2026-12-29
+vd/24219,241792,fr,portal-html,0,1.000,2026-12-29
+vd/24220,209294,fr,portal-html,0,1.000,2026-12-29
+vd/24221,210451,fr,portal-html,0,1.000,2026-12-29
+vd/24222,191985,fr,portal-html,0,1.000,2026-12-29
+vd/24223,210444,fr,portal-html,0,1.000,2026-12-29
+vd/24224,210362,fr,portal-html,0,0.997,2026-12-29
+vd/24225,251763,fr,portal-html,0,0.999,2026-12-29
+vd/24226,194387,fr,portal-html,0,1.000,2026-12-29
+vd/24227,251733,fr,portal-html,0,0.999,2026-12-29
+vd/24228,255695,fr,portal: words differ; pdf: no tags,332,0.998,2026-12-29
+vd/24229,224537,fr,portal-html,0,0.997,2026-12-29
+vd/24230,251743,fr,portal-html,0,0.995,2026-12-29
+vd/24232,248158,fr,portal-html,0,0.998,2026-12-29
+vd/24234,250507,fr,portal-html,0,0.997,2026-12-29
+vd/24236,191936,fr,portal-html,0,1.000,2026-12-29
+vd/24237,232467,fr,portal-html,0,0.993,2026-12-29
+vd/24240,234617,fr,portal-html,0,1.000,2026-12-29
+vd/24241,230324,fr,portal-html,0,1.000,2026-12-29
+vd/24242,210405,fr,portal-html,0,1.000,2026-12-29
+vd/24243,255820,fr,portal-html,0,0.998,2026-12-29
+vd/24244,183990,fr,portal-html,0,0.996,2026-12-29
+vd/24245,246978,fr,portal: words differ; pdf: no tags,144,0.999,2026-12-29
+vd/24246,238404,fr,portal-html,0,0.998,2026-12-29
+vd/24247,225500,fr,portal-html,0,1.000,2026-12-29
+vd/24248,251752,fr,portal-html,0,1.000,2026-12-29
+vd/24250,210373,fr,portal-html,0,0.997,2026-12-29
+vd/24253,210489,fr,portal-html,0,0.999,2026-12-29
+vd/24254,183326,fr,portal-html,0,1.000,2026-12-29
+vd/24255,260015,fr,portal-html,0,1.000,2026-12-29
+vd/24256,209677,fr,portal-html,0,1.000,2026-12-29
+vd/24257,246986,fr,portal-html,0,1.000,2026-12-29
+vd/24258,183311,fr,portal-html,0,1.000,2026-12-29
+vd/24259,260079,fr,portal-html,0,0.983,2026-12-29
+vd/24260,202078,fr,portal-html,0,1.000,2026-12-29
+vd/24262,210393,fr,portal-html,0,1.000,2026-12-29
+vd/24265,183347,fr,portal-html,0,1.000,2026-12-29
+vd/24267,239867,fr,portal-html,0,0.986,2026-12-29
+vd/24268,183381,fr,portal-html,0,1.000,2026-12-29
+vd/24269,259597,fr,portal-html,0,0.999,2026-12-29
+vd/24270,251760,fr,portal-html,0,1.000,2026-12-29
+vd/24271,255688,fr,portal: words differ; pdf: no tags,72,0.999,2026-12-29
+vd/24272,183989,fr,portal-html,0,1.000,2026-12-29
+vd/24273,183691,fr,portal-html,0,1.000,2026-12-29
+vd/24274,209527,fr,portal: words differ; pdf: no tags,40,0.998,2026-12-29
+vd/24275,209301,fr,portal-html,0,1.000,2026-12-29
+vd/24276,234477,fr,portal-html,0,1.000,2026-12-29
+vd/24277,183534,fr,portal-html,0,1.000,2026-12-29
+vd/24278,209138,fr,portal-html,0,1.000,2026-12-29
+vd/24279,259400,fr,portal-html,0,0.998,2026-12-29
+vd/24280,209316,fr,portal-html,0,1.000,2026-12-29
+vd/24281,209139,fr,portal-html,0,1.000,2026-12-29
+vd/24282,230323,fr,portal-html,0,1.000,2026-12-29
+vd/24283,234472,fr,portal: words differ; pdf: no tags,208,1.000,2026-12-29
+vd/24285,239329,fr,portal-html,0,1.000,2026-12-29
+vd/24286,234711,fr,portal: words differ; pdf: no tags,0,0.944,2026-12-29
+vd/24287,239469,fr,portal-html,0,1.000,2026-12-29
+vd/24289,210388,fr,portal-html,0,1.000,2026-12-29
+vd/24290,258902,fr,portal-html,0,1.000,2026-12-29
+vd/24291,245352,fr,portal-html,0,0.999,2026-12-29
+vd/24292,210342,fr,portal-html,0,0.994,2026-12-29
+vd/24293,183689,fr,portal-html,0,0.993,2026-12-29
+vd/24294,183678,fr,portal-html,0,1.000,2026-12-29
+vd/24295,255090,fr,portal: words differ; pdf: no tags,0,0.961,2026-12-29
+vd/24296,262756,fr,portal: words differ; pdf: no tags,216,0.998,2026-12-29
+vd/24297,260441,fr,portal: words differ; pdf: no tags,1448,1.000,2026-12-29
+vd/24298,211287,fr,portal-html,0,0.999,2026-12-29
+vd/24299,209789,fr,portal-html,0,1.000,2026-12-29
+vd/24300,209169,fr,portal-html,0,1.000,2026-12-29
+vd/24301,225430,fr,portal-html,0,0.994,2026-12-29
+vd/24303,213561,fr,portal-html,0,0.998,2026-12-29
+vd/24304,209289,fr,portal-html,0,1.000,2026-12-29
+vd/24305,209246,fr,portal-html,0,1.000,2026-12-29
+vd/24306,183239,fr,portal-html,0,0.995,2026-12-29
+vd/24307,251738,fr,portal-html,0,1.000,2026-12-29
+vd/24308,209164,fr,portal-html,0,0.994,2026-12-29
+vd/24309,209690,fr,portal-html,0,1.000,2026-12-29
+vd/24310,258046,fr,portal-html,0,1.000,2026-12-29
+vd/24311,247388,fr,portal-html,0,1.000,2026-12-29
+vd/24312,209444,fr,portal-html,0,1.000,2026-12-29
+vd/24313,209689,fr,portal: words differ; pdf: no tags,776,1.000,2026-12-29
+vd/24315,255855,fr,portal-html,0,0.994,2026-12-29
+vd/24316,242038,fr,portal-html,0,0.993,2026-12-29
+vd/24317,183499,fr,portal-html,0,1.000,2026-12-29
+vd/24318,247387,fr,portal-html,0,1.000,2026-12-29
+vd/24320,183399,fr,portal-html,0,1.000,2026-12-29
+vd/24321,183400,fr,portal-html,0,0.999,2026-12-29
+vd/24322,258878,fr,portal-html,0,1.000,2026-12-29
+vd/24323,251745,fr,portal-html,0,1.000,2026-12-29
+vd/24324,183514,fr,portal-html,0,1.000,2026-12-29
+vd/24325,183475,fr,portal-html,0,1.000,2026-12-29
+vd/24326,251755,fr,portal-html,0,0.999,2026-12-29
+vd/24327,183496,fr,portal-html,0,0.998,2026-12-29
+vd/24328,183315,fr,portal-html,0,1.000,2026-12-29
+vd/24329,183497,fr,portal-html,0,1.000,2026-12-29
+vd/24330,183471,fr,portal-html,0,1.000,2026-12-29
+vd/24332,209317,fr,portal-html,0,1.000,2026-12-29
+vd/24333,238730,fr,portal-html,0,0.996,2026-12-29
+vd/24334,251368,fr,portal-html,0,0.997,2026-12-29
+vd/24336,214737,fr,portal-html,0,1.000,2026-12-29
+vd/24337,183477,fr,portal-html,0,1.000,2026-12-29
+vd/24339,259866,fr,portal-html,0,0.995,2026-12-29
+vd/24340,263876,fr,portal-html,0,1.000,2026-12-29
+vd/24341,210437,fr,portal-html,0,1.000,2026-12-29
+vd/24342,183831,fr,portal-html,0,0.997,2026-12-29
+vd/24343,209534,fr,portal-html,0,1.000,2026-12-29
+vd/24346,183323,fr,portal-html,0,1.000,2026-12-29
+vd/24347,209277,fr,portal-html,0,1.000,2026-12-29
+vd/24348,183461,fr,portal-html,0,1.000,2026-12-29
+vd/24349,210371,fr,portal-html,0,0.999,2026-12-29
+vd/24350,183549,fr,portal: words differ; pdf: no tags,21312,1.000,2026-12-29
+vd/24351,183803,fr,portal-html,0,0.990,2026-12-29
+vd/24352,183832,fr,portal-html,0,1.000,2026-12-29
+vd/24353,183676,fr,portal-html,0,1.000,2026-12-29
+vd/24354,263746,fr,portal-html,8,1.000,2026-12-29
+vd/24356,183476,fr,portal-html,0,1.000,2026-12-29
+vd/24358,263935,fr,portal: words differ; pdf: no tags,550,1.000,2026-12-29
+vd/24359,183773,fr,portal-html,0,1.000,2026-12-29
+vd/24361,183693,fr,portal-html,0,1.000,2026-12-29
+vd/24362,260557,fr,portal-html,0,0.999,2026-12-29
+vd/24363,260556,fr,portal-html,0,0.998,2026-12-29
+vd/24364,260555,fr,portal-html,0,0.996,2026-12-29
+vd/24365,183525,fr,portal-html,0,1.000,2026-12-29
+vd/24367,209409,fr,portal-html,0,1.000,2026-12-29
+vd/24368,209144,fr,portal-html,0,0.999,2026-12-29
+vd/24369,246977,fr,portal-html,0,1.000,2026-12-29
+vd/24370,183504,fr,portal-html,0,1.000,2026-12-29
+vd/24371,191437,fr,portal-html,0,0.999,2026-12-29
+vd/24375,189938,fr,portal-html,0,0.999,2026-12-29
+vd/24376,200910,fr,portal-html,0,0.999,2026-12-29
+vd/24377,194403,fr,portal-html,0,1.000,2026-12-29
+vd/24381,183437,fr,portal-html,0,1.000,2026-12-29
+vd/24382,183954,fr,portal-html,0,1.000,2026-12-29
+vd/24383,183869,fr,portal-html,0,0.997,2026-12-29
+vd/24384,210567,fr,portal-html,0,1.000,2026-12-29
+vd/24385,183732,fr,portal-html,0,0.999,2026-12-29
+vd/24386,199347,fr,portal-html,0,0.997,2026-12-29
+vd/24387,210442,fr,portal-html,0,1.000,2026-12-29
+vd/24388,258045,fr,portal-html,0,0.997,2026-12-29
+vd/24389,251762,fr,portal-html,0,1.000,2026-12-29
+vd/24391,183816,fr,portal-html,0,1.000,2026-12-29
+vd/24393,249857,fr,portal-html,0,1.000,2026-12-29
+vd/24394,183230,fr,portal-html,0,1.000,2026-12-29
+vd/24395,188346,fr,portal-html,0,1.000,2026-12-29
+vd/32153,253039,fr,portal-html,0,0.999,2026-12-29
+vd/32157,211271,fr,portal-html,0,1.000,2026-12-29
+vd/32158,209386,fr,portal-html,0,1.000,2026-12-29
+vd/32160,209777,fr,portal-html,0,0.997,2026-12-29
+vd/32161,259498,fr,portal-html,0,0.998,2026-12-29
+vd/32162,239330,fr,portal-html,0,1.000,2026-12-29
+vd/32163,241794,fr,portal-html,0,0.999,2026-12-29
+vd/32164,249865,fr,portal-html,0,0.984,2026-12-29
+vd/32165,258879,fr,portal-html,0,0.994,2026-12-29
+vd/32167,209540,fr,portal-html,0,0.997,2026-12-29
+vd/32168,183979,fr,portal-html,0,1.000,2026-12-29
+vd/32169,195106,fr,portal-html,0,0.998,2026-12-29
+vd/32170,194433,fr,portal-html,0,0.999,2026-12-29
+vd/32199,219211,fr,portal: no page; pdf: no tags,0,0.000,2026-12-29
+vd/32565,251770,fr,portal-html,0,1.000,2026-12-29
+vd/32578,231601,fr,portal: words differ; pdf: no tags,135,0.618,2026-12-29
+vd/32643,251742,fr,portal-html,0,1.000,2026-12-29
+vd/32724,263964,fr,portal-html,0,0.998,2026-12-29
+vd/32817,260967,fr,portal: words differ; pdf: no tags,3536,1.000,2026-12-29
+vd/32876,191095,fr,portal-html,0,0.996,2026-12-29
+vd/32877,191098,fr,portal-html,0,0.999,2026-12-29
+vd/32878,219210,fr,portal-html,0,1.000,2026-12-29
+vd/32961,209170,fr,portal-html,0,1.000,2026-12-29
+vd/33065,210591,fr,portal-html,0,1.000,2026-12-29
+vd/33066,259722,fr,portal-html,0,0.999,2026-12-29
+vd/33070,209181,fr,portal-html,0,1.000,2026-12-29
+vd/33074,251750,fr,portal-html,0,1.000,2026-12-29
+vd/33181,199384,fr,portal-html,0,1.000,2026-12-29
+vd/33183,193023,fr,portal-html,0,1.000,2026-12-29
+vd/33184,251758,fr,portal-html,0,1.000,2026-12-29
+vd/33185,251772,fr,portal-html,0,1.000,2026-12-29
+vd/33362,250278,fr,portal-html,0,1.000,2026-12-29
+vd/33408,200638,fr,portal-html,0,1.000,2026-12-29
+vd/33463,260616,fr,portal-html,0,0.999,2026-12-29
+vd/33483,237902,fr,portal-html,0,0.995,2026-12-29
+vd/33538,239787,fr,portal-html,0,1.000,2026-12-29
+vd/33604,237436,fr,portal-html,0,1.000,2026-12-29
+vd/33605,251737,fr,portal: words differ; pdf: no tags,2560,1.000,2026-12-29
+vd/33660,211039,fr,portal-html,0,1.000,2026-12-29
+vd/33721,251751,fr,portal: words differ; pdf: no tags,24,1.000,2026-12-29
+vd/33723,219189,fr,portal-html,0,1.000,2026-12-29
+vd/33724,249861,fr,portal-html,0,0.999,2026-12-29
+vd/33802,213226,fr,portal-html,0,1.000,2026-12-29
+vd/33838,231533,fr,portal-html,0,1.000,2026-12-29
+vd/33866,214834,fr,portal-html,0,1.000,2026-12-29
+vd/33933,259497,fr,portal-html,0,1.000,2026-12-29
+vd/33934,265153,fr,portal-html,8,0.999,2026-12-29
+vd/33936,239421,fr,portal-html,0,1.000,2026-12-29
+vd/34004,255859,fr,portal-html,0,0.999,2026-12-29
+vd/34005,231464,fr,portal-html,0,1.000,2026-12-29
+vd/34006,256273,fr,portal-html,0,0.999,2026-12-29
+vd/34007,256317,fr,portal-html,0,1.000,2026-12-29
+vd/34026,251759,fr,portal: words differ; pdf: no tags,304,1.000,2026-12-29
+vd/34036,239480,fr,portal-html,0,1.000,2026-12-29
+vd/34038,251773,fr,portal: words differ; pdf: no tags,4327,1.000,2026-12-29
+vd/34039,255469,fr,portal-html,0,1.000,2026-12-29
+vd/34147,239483,fr,portal-html,0,1.000,2026-12-29
+vd/34185,225503,fr,portal-html,0,1.000,2026-12-29
+vd/34186,225501,fr,portal-html,0,1.000,2026-12-29
+vd/34187,225506,fr,portal-html,0,1.000,2026-12-29
+vd/34188,255867,fr,portal: words differ; pdf: no tags,336,1.000,2026-12-29
+vd/34216,250462,fr,portal-html,0,1.000,2026-12-29
+vd/34218,251754,fr,portal-html,0,1.000,2026-12-29
+vd/34227,227097,fr,portal-html,0,0.992,2026-12-29
+vd/34231,250463,fr,portal-html,0,1.000,2026-12-29
+vd/34241,229742,fr,portal-html,0,1.000,2026-12-29
+vd/34260,260577,fr,portal-html,0,0.999,2026-12-29
+vd/34261,256441,fr,portal-html,0,1.000,2026-12-29
+vd/34331,231170,fr,portal-html,0,0.998,2026-12-29
+vd/34360,261505,fr,portal-html,0,1.000,2026-12-29
+vd/34391,251204,fr,portal-html,0,0.999,2026-12-29
+vd/34392,251203,fr,portal-html,0,1.000,2026-12-29
+vd/34410,232468,fr,portal-html,0,1.000,2026-12-29
+vd/34516,234607,fr,portal-html,0,1.000,2026-12-29
+vd/34517,258025,fr,portal-html,8,1.000,2026-12-29
+vd/34531,251766,fr,portal-html,0,0.998,2026-12-29
+vd/34545,251200,fr,portal: words differ; pdf: no tags,28,1.000,2026-12-29
+vd/34606,236237,fr,portal-html,0,1.000,2026-12-29
+vd/34608,256045,fr,portal: words differ; pdf: no tags,3072,1.000,2026-12-29
+vd/34609,255898,fr,portal-html,0,1.000,2026-12-29
+vd/34620,251741,fr,portal-html,0,0.999,2026-12-29
+vd/34681,256047,fr,portal-html,0,1.000,2026-12-29
+vd/34767,245621,fr,portal-html,0,1.000,2026-12-29
+vd/34806,248104,fr,portal-html,0,1.000,2026-12-29
+vd/34807,259998,fr,portal-html,0,0.999,2026-12-29
+vd/34809,247080,fr,portal-html,0,1.000,2026-12-29
+vd/34832,256046,fr,portal-html,0,1.000,2026-12-29
+vd/34833,256056,fr,portal-html,0,1.000,2026-12-29
+vd/34910,256058,fr,portal-html,0,1.000,2026-12-29
+vd/34911,256057,fr,portal-html,0,1.000,2026-12-29
+vd/34912,249852,fr,portal-html,0,1.000,2026-12-29
+vd/34913,249866,fr,portal-html,0,1.000,2026-12-29
+vd/34914,250757,fr,portal-html,0,0.978,2026-12-29
+vd/34933,250009,fr,portal-html,0,0.998,2026-12-29
+vd/34958,250279,fr,portal-html,0,1.000,2026-12-29
+vd/34959,250280,fr,portal-html,0,1.000,2026-12-29
+vd/34980,250606,fr,portal-html,0,0.998,2026-12-29
+vd/35104,254209,fr,portal-html,0,1.000,2026-12-29
+vd/35105,254206,fr,portal-html,0,0.998,2026-12-29
+vd/35200,256277,fr,portal-html,0,0.999,2026-12-29
+vd/35333,258037,fr,portal-html,0,1.000,2026-12-29
+vd/35408,259433,fr,portal: words differ; pdf: no tags,151,1.000,2026-12-29
+vd/35409,259496,fr,portal-html,0,1.000,2026-12-29
+vd/35423,259649,fr,portal-html,0,1.000,2026-12-29
+vd/35428,259723,fr,portal-html,0,1.000,2026-12-29
+vd/35464,260247,fr,portal-html,0,1.000,2026-12-29
+vd/35477,260397,fr,portal: words differ; pdf: no tags,104,1.000,2026-12-29
+vd/35503,260686,fr,portal-html,0,1.000,2026-12-29
+vd/35525,260969,fr,portal-html,0,1.000,2026-12-29
+vd/35531,261074,fr,portal-html,0,1.000,2026-12-29
+vd/35532,261075,fr,portal-html,0,0.996,2026-12-29
+vd/35744,263588,fr,portal-html,0,0.998,2026-12-29
+vd/35759,263734,fr,portal-html,0,0.996,2026-12-29
+vd/35802,263965,fr,portal-html,0,1.000,2026-12-29
+vd/36971,265200,fr,portal-html,0,1.000,2026-12-29

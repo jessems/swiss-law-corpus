@@ -2,12 +2,13 @@
 
 For each act in force whose text still comes from the PDF text layer, two sources are tried in order:
 
-1. the canton's LexWork portal (swisslaw/lexwork.py), if it is one we can reach;
-2. the structure tags inside the PDF itself (swisslaw/tagged.py).
+1. the canton's portal, if it has structured text and we can reach it: LexWork (swisslaw/lexwork.py), or the
+   pages of Vaud, Geneva, Neuchâtel and Ticino (swisslaw/portals.py);
+2. the structure tags inside the PDF itself (swisslaw/tagged.py; swisslaw/jura.py for Jura's two-column files).
 
 The structured text is accepted only if its words agree with the PDF's text layer in both directions
 (MAX_LOST, MIN_KNOWN) and, for the portal, if it is the version of the same date
-(LexFind's date, or the date printed in the PDF). Otherwise the plain text stays.
+(LexFind's date, or the date printed in both) and brings no figures that the PDF does not have. Otherwise the plain text stays.
 Every attempt is recorded in data/native/<source>.csv, so an act is not asked for again until it has a new version.
 """
 from __future__ import annotations
@@ -19,7 +20,7 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 
-from . import convert, lexwork, net, sources, store, tagged
+from . import convert, jura, lexwork, net, portals, sources, store, sync, tagged
 
 COLS = ["key", "version", "lang", "result", "lost", "known", "checked"]
 MAX_LOST = 24        # words of the PDF that may be in passages missing from the structured text: up to three
@@ -29,17 +30,22 @@ MAX_FIGURES = 3      # ... and then at most this many figures above 100 may be m
 MIN_KNOWN = 0.97     # share of the structured text's words that the PDF must contain
 FEW = 6              # ... or at most this many unknown words, for very short acts
 RETRY_DAYS = 90      # a portal can be behind LexFind: ask again while the version is this new
-TAGGED = {"be", "gr"}  # LexWork cantons whose portal does not answer us: only the PDF's own tags
-STRUCTURED = {"lexwork": "LexWork", "pdf-tagged": "tagged PDF"}
+MAX_NEW_FIGURES = 2  # figures above 100 on a portal page that its PDF does not have: more is another version
+TAGGED = {"be", "gr", "ju"}  # no portal text (JU), or none that answers us (BE, GR): only the PDF's own tags
+STRUCTURED = {"lexwork": "LexWork", "portal-html": "portal page", "pdf-tagged": "tagged PDF"}
 
 
 def report_path(src: str):
     return store.DATA / "native" / f"{src}.csv"
 
 
-def judge(plain: str, md: str, annexes: bool = False) -> tuple[bool, int, float]:
+def judge(plain: str, md: str, annexes: bool = False, portal: bool = False) -> tuple[bool, int, float]:
+    """`portal`: the text comes from the publisher's own structure, so its order is right, and passages the PDF
+    text has in another order (tables read by column) are only lost if their words are missing."""
     plain = lexwork.act_only(plain)
     lost = lexwork.lost_words(plain, md)
+    if portal and lost > (MAX_LOST_ANNEX if annexes else MAX_LOST):
+        lost = min(lost, lexwork.missing_words(plain, md))
     known, unknown = lexwork.known_share(plain, md)
     if lexwork.lost_articles(plain, md) > 2:
         return False, lost, known
@@ -65,15 +71,44 @@ def from_portal(ct: str, act: dict, row: dict, plain: str) -> tuple[str, str, by
     if row["lang"] not in lexwork.languages(js):
         return "portal: not in this language", "", b"", 0, 0, url
     md = lexwork.to_markdown(js, row["lang"])
-    ok, lost, known = judge(plain, md, bool((js["document"].get("annex_documents") or {}).get("children")))
+    ok, lost, known = judge(plain, md, bool((js["document"].get("annex_documents") or {}).get("children")), portal=True)
     if lexwork.start_date(v) != row["date"] and not lexwork.same_state(plain, md):
         return "portal: other date", "", b"", lost, known, url
     return ("lexwork" if ok else "portal: words differ"), md, raw, lost, known, url
 
 
-def from_tags(pdf: bytes, plain: str) -> tuple[str, str, float, float]:
+def from_page(ct: str, act: dict, row: dict, plain: str) -> tuple[str, str, bytes, float, float, str]:
+    """The same for the portals that publish one HTML page per act. A page that does not fit may be an old copy:
+    it is asked for once more."""
+    url = portals.page_url(ct, act)
+    if not url:
+        return "portal: no page", "", b"", 0, 0, ""
+    cached = portals.raw_path(ct, act["number"]).exists()
+    for refresh in (False, True)[:1 + cached]:
+        raw = portals.read_page(ct, act, url, row["date"], refresh)
+        if raw is None:
+            if refresh:
+                break                        # no answer now: keep what the copy said
+            return "", "", b"", 0, 0, url    # not reachable: no result, so it is tried again at the next sync
+        md = portals.to_markdown(ct, raw)
+        if len(lexwork.word_list(md)) < 20:
+            got = "portal: no structured text", "", raw, 0, 0, url
+            continue
+        annexes = any(x in md for x in ("/annexes/",))
+        ok, lost, known = judge(plain, md, annexes, portal=True)
+        a, b = portals.state(plain), portals.state(md)
+        if ok and (a and b and a != b or lexwork.new_figures(plain, portals.law_only(ct, md)) > MAX_NEW_FIGURES):
+            got = "portal: other date", "", raw, lost, known, url
+        elif ok:
+            return "portal-html", md, raw, lost, known, url
+        else:
+            got = "portal: words differ", "", raw, lost, known, url
+    return got
+
+
+def from_tags(ct: str, pdf: bytes, plain: str) -> tuple[str, str, float, float]:
     try:
-        md = tagged.pdf_to_markdown(pdf, plain)
+        md = (jura if ct == "ju" else tagged).pdf_to_markdown(pdf, plain)
     except tagged.NotTagged as e:
         return f"pdf: {'no tags' if 'no structure' in str(e) else 'articles not tagged'}", "", 0, 0
     except Exception as e:  # noqa: BLE001 - a slow or broken file keeps its plain text
@@ -100,7 +135,7 @@ def document(ct: str, act: dict, row: dict, fmt: str, url: str, body: str) -> by
 def upgrade(src: str, deadline: float, limit: int | None = None, tags: bool = True, again: bool = False) -> dict:
     """Try to give every act in force of one canton a structured text. Returns counts per result."""
     ct = src.split("/")[-1]
-    if ct not in lexwork.HOSTS and ct not in TAGGED:
+    if ct not in lexwork.HOSTS and ct not in portals.HOSTS and ct not in TAGGED:
         return {}
     rows = store.load_versions(src)
     ok = [r for r in rows if r.get("state") == "ok"]
@@ -117,21 +152,27 @@ def upgrade(src: str, deadline: float, limit: int | None = None, tags: bool = Tr
     blobs, lock, stats = store.BlobWriter(), threading.Lock(), {}
 
     def one(r: dict) -> None:
-        if time.time() > deadline:
+        if time.time() > deadline or sync.STOP.is_set():
             return
         act = acts.get(r["key"], {})
         plain = store.read_blob(r["blob"]).decode("utf-8", errors="replace")
         result, md, raw, lost, known, url = "", "", b"", 0.0, 0.0, r["url"]
         if ct in lexwork.HOSTS:
             result, md, raw, lost, known, url = from_portal(ct, act, r, plain)
+        elif ct in portals.HOSTS:
+            result, md, raw, lost, known, url = from_page(ct, act, r, plain)
+            if not result:
+                with lock:
+                    stats["no answer"] = stats.get("no answer", 0) + 1
+                return
         before = seen.get((r["key"], r["version"], r["lang"]), {}).get("result", "")
-        if result not in ("", "lexwork") and "pdf: no tags" in before:
+        if result not in ("", "lexwork", "portal-html") and "pdf: no tags" in before:
             result += "; pdf: no tags"       # the file of a version does not change
-        elif result != "lexwork" and tags:
+        elif result not in ("lexwork", "portal-html") and tags:
             pdf = read_pdf(ct, r)
             if pdf is None:
                 return                       # not reachable now: try again at the next sync
-            res, md, k, n = from_tags(pdf, plain)
+            res, md, k, n = from_tags(ct, pdf, plain)
             if res == "pdf-tagged" or not result:
                 result, raw, lost, known, url = res, pdf, k, n, r["url"]
             else:

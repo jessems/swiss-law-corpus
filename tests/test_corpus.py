@@ -3,11 +3,13 @@ import os
 import re
 import subprocess
 import tempfile
+import urllib.error
 import unittest
+import urllib.robotparser
 from unittest import mock
 from pathlib import Path
 
-from swisslaw import convert, fedlex, history, lexfind, lexwork, native, net, site, sources, store, tagged
+from swisslaw import convert, fedlex, history, jura, lexfind, lexwork, native, net, portals, site, sources, store, tagged
 
 AKN = b"""<?xml version="1.0" encoding="UTF-8"?>
 <akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0"><act name="x">
@@ -178,7 +180,164 @@ class Structured(unittest.TestCase):
         self.assertEqual(lexwork.known_share(text, text + table)[1], 0)
 
 
+GENEVA = """<html><body><div class=WordSection1>
+<table><tr><td><p class=TitreLoi>Loi test<br>(LT)</p></td><td><p class=NoLoi>A 1 05</p></td></tr></table>
+<p class=chapitre>Chapitre I     But<sup><a href="!W!TAB.htm#FN1">(1)</a></sup></p>
+<p class=article>Art. 1A<sup><a href="!W!TAB.htm#FN2">(2)</a></sup>   Objet</p>
+<p class=TexteTL><sup>1</sup>&nbsp;Elle r&egrave;gle&nbsp;:</p><p class=retrait1>a)  le but;</p><p class=retrait2>1&deg; tout;</p>
+<p class=sousnote>Principe</p><p class=TexteTL><sup>2</sup>&nbsp;Fin.</p>
+<table><tr><td><p class=Tteteintit>RSG  Intitul&eacute;</p></td><td><p>Date d'adoption</p></td></tr>
+<tr><td><p class=Ttexte><a name=FN1>1</a>. n.t. : 1</p></td><td><p>14.05.2019</p></td><td><p>01.06.2019</p></td></tr>
+<tr><td><p class=Ttexte><a name=FN2>2</a>. n. : 1A</p></td><td><p>02.09.2022</p></td><td><p>01.01.2023</p></td></tr></table>
+</div></body></html>""".encode("cp1252")
+
+NEUCHATEL = """<html><body><div><p class=MsoNormal>108 </p>
+<table><tr><td><p class=xDateAdoption>23 </p><p class=xDateAdoption>octobre 1998</p></td><td><p class=xNom>Accord<br>test</p>
+<p class=xEdition>&Eacute;tat au<br>1<sup>er</sup> f&eacute;vrier 2003</p></td></tr></table>
+<p class=xChapitre>CHAPITRE 2</p><p class=xNomChapitre>Organes</p>
+<p class=xMarginale>Organisation</p><p class=xMarginaleRetrait>a) principe</p>
+<p class=xNormal><a name="LVMPART_1"><b>Article premier</b></a><a href="#_ftn1" name="_ftnref1"><span>[1]</span></a>  <sup>1</sup>Le texte:</p>
+<p class=xRetrait1a><i>a.</i>  un bureau;</p><p class=xNormal><sup>2</sup>Suite.</p>
+<div id=ftn1><p class=MsoFootnoteText><a href="#_ftnref1" name="_ftn1">[1]</a> FO 2002</p></div></div></body></html>""".encode("cp1252")
+
+_B, _S = 'style="font-weight:bold"', 'style="font-size:8pt; vertical-align:2pt"'
+TICINO = f"""<div id="legge"><html><body><p style="text-align:center"><span {_B}>Legge test</span></p>
+<p style="text-align:center">(stato 1\u00b0 ottobre 2026)</p><p style="text-align:center"><span {_B}>decreta:</span></p>
+<p style="text-align:center">TITOLO I</p><p style="text-align:center"><span {_B}>Scopo</span></p>
+<p style="margin:0pt 9.35pt"><span {_B}>Princi</span><span {_B}>pio</span></p>
+<p style="margin:0pt 9.35pt 0pt 36pt"><span {_B}>Art. 2a</span><a href="#_ftn1"><span {_S}>[1]</span></a><span
+ style="width:9pt; display:inline-block; -aw-tabstop-pos:85pt"></span><span {_S}>1</span><span>Il testo:</span></p>
+<p style="margin:0pt 9pt 0pt 56.7pt; text-indent:-20.7pt"><span>a)</span><span style="-aw-tabstop-pos:8pt"></span><span>uno.</span></p>
+<div id="_ftn1"><p><a href="#_ftnref1"><span>[1]</span></a><span>  BU 1.</span></p></div></body></html></div>""".encode()
+
+VAUD = """<akomaNtoso><div class="akn-preface"><div class="akn-docTitle">LOI test</div></div>
+<div class="akn-title-container"><table><tr><td class="akn-num"><div class="akn-collapsible-icon"></div>Titre I</td><td><div class="akn-heading">But</div></td></tr></table></div>
+<div class="collapse show"><div class="akn-article-container"><table><tr><td class="akn-num">Art. 1</td><td><div class="akn-heading">Objet
+<span class="akn-modifiant-number" modContainer="u1">[<span>5</span>]</span></div></td></tr></table>
+<div class="akn-modifiants-container hide" unique="u1"><table><tr modNum="5"><td class="akn-modification-modif"><a>Modif. 5 du 16.12.1996</a></td>
+<td><div class="akn-modification">Introduction Al. 2; entr\u00e9e en vigueur au 01.03.1997</div></td></tr></table></div></div>
+<div class="akn-alinea"> <sup class="akn-sup-num">1</sup> <p>Le texte<sup><a class="clickable akn-commentaire" identify="c1">[A]</a></sup> :</p></div>
+<table class="akn-list"><tr class="akn-point" level="0"><td class="akn-num">a.</td><td class="akn-pointContent"><p>un ;</p></td></tr>
+<tr class="akn-point" level="1"><td class="akn-gap"></td><td class="akn-num">1.</td><td class="akn-pointContent"><p>deux.</p></td></tr></table></div>
+<div class="akn-commentaires"><div id="c1"><p>Voir BLV 1</p></div></div>
+<div class="akn-attachment"><sup>1</sup><a class="akn-annex" onclick="window.open('https://x.example/annexes/1');">Tarif</a></div></akomaNtoso>""".encode()
+
+
+def _cells(*rows):
+    out = ["Table (block)", "  TBody"]
+    for row in rows:
+        out.append("    TR")
+        for c in row:
+            out.append("      TD")
+            for p in c if isinstance(c, list) else [c]:
+                out += ["        P (block)"] + ["          " + x for x in p.split("|")]
+    return "\n".join(out) + "\n"
+
+
+class Portals(unittest.TestCase):
+    def test_geneva(self):
+        md = portals.ge_markdown(GENEVA)
+        self.assertIn("# Chapitre I But[^1]\n\n###### Art. 1A[^2] Objet\n\n<sup>1</sup> Elle règle :\n\n- a) le but;\n  - 1° tout;\n\n"
+                      "*Principe*\n\n<sup>2</sup> Fin.", md)
+        self.assertIn("[^1]: n.t. : 1 (adopté 14.05.2019, en vigueur 01.06.2019)\n[^2]: n. : 1A", md)
+
+    def test_neuchatel(self):
+        md = portals.ne_markdown(NEUCHATEL)
+        self.assertIn("23 octobre 1998\n\nAccord test\n\nÉtat au 1<sup>er</sup> février 2003\n\n# CHAPITRE 2 Organes\n\n"
+                      "###### Article premier[^1] Organisation – a) principe\n\n<sup>1</sup> Le texte:\n\n- a. un bureau;\n\n"
+                      "<sup>2</sup> Suite.\n\n[^1]: FO 2002", md)
+        self.assertEqual(portals.state(md), portals.state("Etat au\n1er février 2003"))
+        self.assertNotEqual(portals.state(md), portals.state("Etat au\n1er février 2004"))
+
+    def test_ticino(self):
+        self.assertIn("# TITOLO I Scopo\n\n###### Art. 2a[^1] Principio\n\n<sup>1</sup> Il testo:\n\n- a) uno.\n\n[^1]: BU 1.",
+                      portals.ti_markdown(TICINO))
+
+    def test_ticino_title_with_provision(self):
+        """ "Comprensorio (art. 2e legge)" is the title of the article, though the bracket is not bold."""
+        for t in ("**Comprensorio** (art. 2e legge)", "**Spese**[^1] (art. 81 LMU)[^89]", "**Urgenze** (art. 52 lett. e) e 63 Las)"):
+            self.assertTrue(portals.TI_TITLE.fullmatch(t), t)
+        for t in ("**Nota** bene (art. 2)", "(art. 2)", "**Oggetto** e scopo"):
+            self.assertFalse(portals.TI_TITLE.fullmatch(t), t)
+
+    def test_vaud(self):
+        md = portals.vd_markdown(VAUD)
+        self.assertIn("LOI test\n\n# Titre I But\n\n###### Art. 1 Objet[^1]\n\n<sup>1</sup> Le texte[^2] :\n\n- a. un ;\n  - 1. deux.", md)
+        self.assertIn("- [Tarif](https://x.example/annexes/1)", md)
+        self.assertIn("[^1]: Historique: Modif. 5 du 16.12.1996 (Introduction Al. 2; entrée en vigueur au 01.03.1997)\n[^2]: Voir BLV 1", md)
+
+    def test_jura(self):
+        md = jura.to_markdown(_cells(
+            ('" "', '"Loi test "'), ('" "', '"SECTION 1 :  But "'),
+            ('"Objet "', ['"Article premier  1 La loi règle"|Link (inline)|  "1)"|" ceci : "', '"a)  un; "', '"2 Fin. "']),
+            ('"Droits "', '"Art. 2  Le texte. "'), ('" "', '"1. "', '"Taxe "', '"20 "'),
+            ('" "', ['"1) RSJU 101 "'])))
+        self.assertEqual(md, "Loi test\n\n# SECTION 1 : But\n\n###### Article premier Objet\n\n<sup>1</sup> La loi règle[^1] ceci :\n\n"
+                             "- a) un;\n\n<sup>2</sup> Fin.\n\n###### Art. 2 Droits\n\nLe texte.\n\n| 1. | Taxe | 20 |\n|---|---|---|\n\n"
+                             "[^1]: RSJU 101\n")
+        with self.assertRaises(tagged.NotTagged):
+            jura.to_markdown('Document\n  P (block)\n    "Texte non publié"\n')
+
+    def test_another_version_is_noticed(self):
+        self.assertEqual(lexwork.new_figures("du 3 mai 191021) et 1500", "du 3 mai 1910[^21] et 1500"), 0)
+        self.assertEqual(lexwork.new_figures("amende de 1000 francs", "amende de 1200 francs"), 1)
+
+    def test_vaud_notes_are_not_the_law(self):
+        md = "Amende de 1200 francs[^1]\n\n[^1]: Voir BLV 922.03"
+        self.assertEqual(lexwork.new_figures("1000", portals.law_only("vd", md)), 1)
+        self.assertEqual(lexwork.new_figures("1000", portals.law_only("ge", md)), 2)
+
+    def test_tables_in_another_order(self):
+        cells = [f"mot{chr(97 + i % 26)}{chr(97 + i // 26)}" for i in range(120)]
+        by_column, by_row = " ".join(cells[::3] + cells[1::3] + cells[2::3]), " ".join(cells)
+        self.assertFalse(native.judge(by_column, by_row)[0])                    # from a PDF's tags: order may be wrong
+        self.assertTrue(native.judge(by_column, by_row, portal=True)[0])        # from the publisher's page
+        self.assertFalse(native.judge(by_column + " autre" * 40, by_row, portal=True)[0])
+
+    def test_page_url(self):
+        def url(ct, original):
+            with mock.patch.object(lexfind, "read_tol", return_value={"dta_urls": [{"original_url": original}]}):
+                return portals.page_url(ct, {"key": f"{ct}/1"})
+        self.assertEqual(url("ge", "https://silgeneve.ch/legis/program/books/RSG/pdf/rsg_a1_05p01.pdf"),
+                         "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_a1_05p01.htm")
+        self.assertEqual(url("ne", "https://rsn.ne.ch/DATA/program/books/rsne/pdf/841.110.pdf"),
+                         "https://rsn.ne.ch/DATA/program/books/rsne/htm/841.110.htm")
+        self.assertEqual(url("vd", "https://prestations.vd.ch/pub/blv-publication/api/actes/CONSOLIDE?id=29ac&cote=935.51"),
+                         "https://prestations.vd.ch/pub/blv-publication/actes/consolide/935.51?id=29ac")
+        self.assertEqual(url("ti", ""), "")
+
+
 class Net(unittest.TestCase):
+    def test_robots_longest_rule_wins(self):
+        def ok(rules, path):
+            rp = urllib.robotparser.RobotFileParser()
+            rp.parse(["User-agent: *", *rules])
+            return net.allowed(rp, "https://x.example" + path)
+        rules = ["Disallow: /*.asp$", "Disallow: /", "Allow: /DATA/"]
+        self.assertTrue(ok(rules, "/DATA/a.htm"))
+        self.assertFalse(ok(rules, "/other"))
+        self.assertFalse(ok(["Allow: /", "Disallow: /api/"], "/api/x"))
+        self.assertFalse(ok(["Allow: /DATA/", "Disallow: /DATA/*.asp$"], "/DATA/x.asp"))
+        self.assertTrue(ok(["Disallow:"], "/x"))
+
+    def test_silent_host(self):
+        """A host that does not answer: its rules are unknown, so nothing is asked; and it is soon left alone."""
+        calls = []
+
+        def dead(req, timeout=0):
+            calls.append(req.full_url)
+            raise urllib.error.URLError("timed out")
+        host = "silent.example"
+        with tempfile.TemporaryDirectory() as d, mock.patch.dict("os.environ", {"SWISSLAW_CACHE": d}), \
+                mock.patch.dict(net.HOSTS, {host: (0, None)}), mock.patch.object(net.time, "sleep"), \
+                mock.patch.object(net.urllib.request, "urlopen", dead):
+            for _ in range(3):
+                with self.assertRaises(net.Blocked):
+                    net.get(f"https://{host}/a")
+            self.assertEqual(calls, [f"https://{host}/robots.txt"] * net.DOWN_AFTER)
+            self.assertFalse((net.cache_dir() / "robots" / f"{host}.txt").exists())
+        net._silent.pop(host, None)
+
     def test_hosts(self):
         with self.assertRaises(net.Blocked):
             net._check_host("https://www.sz.ch/x")

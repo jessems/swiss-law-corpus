@@ -53,10 +53,12 @@ catalog ──> versions table ──> fetch + convert ──> git blob ──> 
    come, never before. A PDF without a text layer (a scan) is recorded as `absent`.
 4. **Structure for cantonal law in force** (`swisslaw/native.py`). For the 17 cantons whose LexWork portal we can
    reach, the portal's own document tree replaces the PDF text (`format: "lexwork"`, `swisslaw/lexwork.py`). For
-   Bern, Graubünden and acts the portal only has as a file, the structure tags inside the PDF are read
-   (`format: "pdf-tagged"`, `swisslaw/tagged.py`). Either way the structured text must be the same version and hold
+   Vaud, Geneva, Neuchâtel and Ticino it is the act's page on the canton's own portal (`format: "portal-html"`,
+   `swisslaw/portals.py`). For Bern, Graubünden, Jura and acts a portal only has as a file, the structure tags
+   inside the PDF are read (`format: "pdf-tagged"`, `swisslaw/tagged.py`, `swisslaw/jura.py`). Either way the structured text must be the same version and hold
    the words of the PDF; if a passage or an annex is missing, the plain text stays (`format: "pdf"`). Every attempt and its
    result is recorded in `data/native/`. By hand: `python3 -m swisslaw native --source cantons/zg`.
+   How each canton was solved, and what stays plain: [docs/structured-text.md](docs/structured-text.md).
 5. **History** (`swisslaw/history.py`). The `laws` branch is rebuilt from the tables every time, in date
    order. The same tables always give the same commits, so a sync that only adds new versions is a
    fast-forward; a version that turns up later with an earlier date (a gap filled at the source) is
@@ -76,7 +78,8 @@ stops at its budget leaves the rest `pending` for the next one. Run one source b
 
 All requests go through `swisslaw/net.py`: GET only, one generic User-Agent, at most one request per
 second per host, robots.txt read and obeyed, retries with backoff on 429/5xx, every request logged.
-Only Fedlex, LexFind and 17 cantonal LexWork portals are contacted (the portals only for law in force);
+Only Fedlex, LexFind, 17 cantonal LexWork portals and the portals of Vaud, Geneva, Neuchâtel and Ticino are
+contacted (the portals only for law in force). Geneva asks for five seconds between requests and gets them;
 cantonal portals that ask crawlers to stay away (sz.ch) are on a deny list.
 
 ## Use it from Python
@@ -93,7 +96,7 @@ Standard library only (plus `pdftotext` from poppler for PDFs). Tests: `python3 
 
 ## Limits
 
-* All federal law in force comes from XML, and most law in force of 19 cantons is structured. The other cantons and
+* All federal law in force comes from XML, and most law in force of 24 cantons is structured. Zurich, Schwyz and
   most past versions are still the PDFs' text layer, without Markdown structure. Structured files have been located
   for part of them but are not used yet: [SOURCES.md](SOURCES.md), from the hand-kept survey in `data/sources.json`.
 * The list of cantonal versions comes from LexFind, so a version LexFind never saw is missing. LexFind is run by the Institut du Fédéralisme with the

@@ -1,0 +1,102 @@
+# Structured text for cantonal law in force
+
+LexFind gives every version of every cantonal act as a PDF. A PDF's text layer has the words but not the structure:
+headings, articles, paragraphs and lists are just lines, and page headers and footnotes sit in the middle of the text.
+This page says where the structure comes from in each canton, how we check it, and what stays plain. Live numbers are in
+[SOURCES.md](../SOURCES.md) and on the [dashboard](https://jessems.github.io/swiss-law-corpus/).
+
+## Where the structure comes from
+
+| Cantons | Source | `format` | Native? | Code |
+|---|---|---|---|---|
+| AG AI AR BL BS FR GL LU NW OW SG SH SO TG UR VS ZG | the canton's LexWork portal (JSON tree) | `lexwork` | yes | `swisslaw/lexwork.py` |
+| VD GE NE TI | the act's page on the canton's own portal (HTML) | `portal-html` | yes | `swisslaw/portals.py` |
+| BE GR | structure tags inside the PDF; the portals do not answer our server | `pdf-tagged` | no | `swisslaw/tagged.py` |
+| JU | structure tags inside the PDF; the canton publishes only PDFs | `pdf-tagged` | no | `swisslaw/jura.py` |
+| ZH SZ | none in use yet | `pdf` | no | |
+
+Where a portal has an act only as a file, or its text fails the checks below, the tags inside the PDF are tried next.
+If that fails too, the plain text stays.
+
+### Vaud, Geneva, Neuchâtel, Ticino
+
+LexFind's record of an act names the official file (`original_url`). The address of the official page follows from it, so
+new acts and new versions need no hand-made list.
+
+* **Vaud** (`prestations.vd.ch`). The page is a program: it asks the portal for the list of versions of the act, then for
+  the HTML of one version. We make the same two requests and pick the version with LexFind's date. The HTML has Akoma
+  Ntoso class names for every title, article, paragraph and list item. Editors' notes and the amendment history of each
+  article become footnotes, because they are not part of the law's text. Past versions are offered the same way; we
+  do not use them yet.
+* **Geneva** (`silgeneve.ch`). One Word-made page per act, with style names such as `chapitre`, `article` and `retrait1`.
+  The table of amendments at the end becomes footnotes. `robots.txt` asks for five seconds between requests.
+* **Neuchâtel** (`rsn.ne.ch`). The same kind of page with other style names (`xChapitre`, `xMarginale`, `xRetrait1a`).
+  `robots.txt` allows only `/DATA/`, which is where the pages are.
+* **Ticino** (`m3.ti.ch`). The page has no style names. A bold line in the margin is the title of the article below it,
+  a centred line is a heading.
+
+Geneva, Neuchâtel and Ticino show only the current version, so this works for law in force and not for the past.
+
+### Jura
+
+Jura's files are Word documents set as a table with two columns, and the PDF keeps that table as tags: the title of an
+article is in the left cell, its text in the right cell, and a section heading has a row of its own. We read the rows in
+order. We do not use fonts or positions. An "Art. 47" that jumps ahead of the numbering is another law being
+quoted, and does not become a heading.
+
+## Checks before a text is accepted
+
+Every structured text is compared with the text layer of LexFind's PDF of the same version (`judge` in
+`swisslaw/native.py`):
+
+1. **Nothing lost.** At most 24 words of the PDF may be in passages that are missing from the structured text, and at most
+   8 when the portal lists annexes as separate files. More than two missing article headings also refuse it. On the
+   portals, a table read in another order does not count as lost if its words are there.
+2. **Nothing added.** At least 97 % of its words must be in the PDF.
+3. **Same version.** On LexWork the dates must agree. On the four other portals the state printed in both ("Etat au …",
+   "Dernières modifications au …", "stato …") must not differ, and the page may bring at most 2 figures
+   above 100 that the PDF does not have: amounts and rates are what an amendment changes first.
+   In Vaud only the law's own text counts, since the editors' notes cite laws that the PDF does not print.
+
+A copy of a page that fails is fetched once more, as it may be out of date. Every attempt is recorded in
+`data/native/cantons/<ct>.csv` with its result, the number of lost words and the share of known words. A new version of
+an act is tried at the next sync; `python3 -m swisslaw native --source cantons/<ct> --again` repeats the refused ones.
+
+When this was built we also checked, beyond the automatic checks:
+
+* that the readers drop no text of the page itself (all cached pages of the four portals);
+* that every article printed at the start of a line in the PDF has a heading in the new text: of 92,588
+  articles, 58 have none. 49 of these are articles of other laws quoted in the text, mostly in Jura's tax orders; 9 are
+  articles in three Neuchâtel acts whose page sets them as a table, a quotation or plain text (the words are there);
+* a reading of samples from each canton.
+
+## Result on 29 December 2026
+
+| Canton | In force | Structured | from the portal | from PDF tags | Plain: portal lacks text or wording differs | Plain: no page or tree | Plain: tags fail or absent | Plain: not checked yet |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Vaud | 904 | 808 (89 %) | 808 | – | 93 | 3 | – | – |
+| Geneva | 860 | 858 (99 %) | 853 | 5 | 2 | – | – | – |
+| Neuchâtel | 823 | 817 (99 %) | 817 | – | – | – | – | 6 |
+| Ticino | 623 | 621 (99 %) | 621 | – | 2 | – | – | – |
+| Jura | 855 | 842 (98 %) | – | 842 | – | – | 13 | – |
+| Bern | 1,424 | 1,281 (90 %) | – | 1281 | – | – | 143 | – |
+| Graubünden | 1,257 | 1,205 (96 %) | – | 1205 | – | – | 52 | – |
+
+"Plain" are the files that stay as plain text, by reason. *Portal lacks text* is mostly an annex that exists only as a
+separate PDF: the page is fine, but we would lose the annex, so we keep the complete plain text.
+The files not checked yet are six Neuchâtel acts whose saved page did not fit; the portal did not answer when we
+asked again, so they are retried at every sync. The other LexWork cantons are in [SOURCES.md](../SOURCES.md).
+
+## What is still open
+
+* **Zurich**: odat.ch has nearly all of it as Markdown. It is an independent project, so we ask its operators before any bulk download.
+* **Schwyz**: `sz.ch` asks crawlers to stay away, and we do. About a third of its PDFs in force carry tags.
+* **Refused files**: take the articles from the portal and the missing annex from the PDF.
+* **Past versions**: Vaud and many LexWork portals offer them as structured text. For Geneva, Neuchâtel, Ticino, Jura and
+  Bern the Internet Archive holds part of them.
+
+## Adding a source
+
+Write a function that turns the source into the corpus' Markdown (see `portals.to_markdown`), register the host and its
+allowed paths in `net.HOSTS`, and call it from `native.upgrade`. Do not add a way around the checks. Then try it on
+a few acts with `python3 -m swisslaw native --source cantons/<ct> --limit 20` and read the texts.

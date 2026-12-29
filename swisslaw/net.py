@@ -6,7 +6,11 @@ Rules, enforced here so that no scraper can forget them:
 * Hosts must be listed in HOSTS. Each entry gives the minimum interval between two requests to that
   host and, optionally, the only path prefixes we may request there.
 * Hosts in DENY are never contacted (sz.ch asks crawlers to stay away).
-* robots.txt is read before the first request to a host (cached for a week) and obeyed.
+* robots.txt is read before the first request to a host (cached for a week) and obeyed. A host that answers
+  "no such file" or "forbidden" has no rules; one that does not answer is not asked for anything (RFC 9309),
+  unless we still hold an older copy of its rules.
+* A host that failed to answer DOWN_AFTER requests in a row, retries included, is left alone for the rest of the run
+  (not Fedlex and LexFind: without them there is nothing to do, so they are asked with patience).
 * 429 and 5xx are retried with exponential backoff (Retry-After is honoured); other errors are
   returned to the caller as `None` and logged.
 * Every request is appended to <cache>/reqlog.txt: "<unix time> GET <url> <status>".
@@ -16,6 +20,7 @@ Standard library only.
 from __future__ import annotations
 
 import os
+import re
 import threading
 import time
 import urllib.error
@@ -34,6 +39,8 @@ HOSTS: dict[str, tuple[float, tuple[str, ...] | None]] = {
 DENY = ("sz.ch",)
 
 ROBOTS_MAX_AGE = 7 * 86400
+PATIENT = ("fedlex.data.admin.ch", "www.lexfind.ch")
+DOWN_AFTER = 4
 
 
 class Blocked(Exception):
@@ -49,6 +56,11 @@ def cache_dir() -> Path:
 _last: dict[str, float] = {}
 _lock = threading.Lock()
 _robots: dict[str, urllib.robotparser.RobotFileParser] = {}
+_silent: dict[str, int] = {}      # host -> failures in a row without any HTTP answer
+
+
+def down(host: str) -> bool:
+    return host not in PATIENT and _silent.get(host, 0) >= DOWN_AFTER
 
 
 def _host(url: str) -> str:
@@ -87,15 +99,19 @@ def _raw_get(url: str, accept: str, tries: int, timeout: float) -> bytes | None:
     host = _host(url)
     delay = 5.0
     for attempt in range(tries):
+        if down(host):
+            return None
         _wait(host)
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept})
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 data = r.read()
             _log(url, "ok")
+            _silent[host] = 0
             return data
         except urllib.error.HTTPError as e:
             _log(url, f"http {e.code}")
+            _silent[host] = 0
             if e.code in (429, 500, 502, 503, 504) and attempt + 1 < tries:
                 ra = e.headers.get("Retry-After")
                 time.sleep(float(ra) if ra and ra.isdigit() else delay)
@@ -104,10 +120,33 @@ def _raw_get(url: str, accept: str, tries: int, timeout: float) -> bytes | None:
             return None
         except Exception as e:  # noqa: BLE001 - network errors are logged and retried
             _log(url, f"error {type(e).__name__}")
+            _silent[host] = _silent.get(host, 0) + 1
             if attempt + 1 < tries:
                 time.sleep(delay)
                 delay = min(delay * 2, 300)
     return None
+
+
+def allowed(rp: urllib.robotparser.RobotFileParser, url: str) -> bool:
+    """RFC 9309: the longest matching rule decides, and Allow wins a tie. The standard library takes the first
+    match, so "Disallow: /" followed by "Allow: /DATA/" would close the whole site."""
+    if rp.disallow_all or rp.allow_all:
+        return rp.can_fetch(UA, url)
+    agent = UA.split("/")[0].lower()
+    entry = next((e for e in rp.entries if e.applies_to(agent)), rp.default_entry)
+    if entry is None:
+        return True
+    p = urllib.parse.urlparse(url)
+    target = urllib.parse.unquote((p.path or "/") + ("?" + p.query if p.query else ""))
+    best, verdict = -1, True
+    for rule in entry.rulelines:
+        path = urllib.parse.unquote(rule.path)
+        if not path:
+            continue
+        rx = "".join(".*" if c == "*" else re.escape(c) for c in path.rstrip("$")) + ("$" if path.endswith("$") else "")
+        if re.match(rx, target) and (len(path) > best or len(path) == best and rule.allowance):
+            best, verdict = len(path), rule.allowance
+    return verdict
 
 
 def robots_ok(url: str) -> bool:
@@ -118,12 +157,16 @@ def robots_ok(url: str) -> bool:
         if not p.exists() or time.time() - p.stat().st_mtime > ROBOTS_MAX_AGE:
             scheme = urllib.parse.urlparse(url).scheme or "https"
             data = _raw_get(f"{scheme}://{host}/robots.txt", "text/plain", 3, 60)
-            p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_bytes(data or b"")
+            if data is None and _silent.get(host):       # no answer at all: not the same as "no rules"
+                if not p.exists():
+                    raise Blocked(f"no answer from {host}, so its robots.txt is unknown")
+            else:
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_bytes(data or b"")
         rp = urllib.robotparser.RobotFileParser()
         rp.parse(p.read_text(errors="replace").splitlines())
         _robots[host] = rp
-    return rp.can_fetch(UA, url)
+    return allowed(rp, url)
 
 
 def get(url: str, accept: str = "*/*", tries: int = 6, timeout: float = 120) -> bytes | None:

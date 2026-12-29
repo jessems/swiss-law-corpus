@@ -1,5 +1,5 @@
 {
- "surveyed": "2026-12-28",
+ "surveyed": "2026-12-29",
  "note": "Where native (structured) text exists. Kept by hand: how many files now held as PDF the source could replace, for law in force (`current`) and for past law (`past`); `how` is exact, projected or upper. File totals and what is already native are computed from data/versions/.",
  "sources": [
   {
@@ -49,8 +49,8 @@
    "scope": "VD",
    "format": "HTML with Akoma Ntoso classes",
    "period": "current and past",
-   "status": "located",
-   "note": "One past version opened."
+   "status": "in the corpus",
+   "note": "Law in force comes from the portal's page for the version. Editors' notes and the amendment history of each article become footnotes. Past versions are offered the same way but not used yet: one was opened and is fully structured."
   },
   {
    "id": "ge",
@@ -59,8 +59,8 @@
    "scope": "GE",
    "format": "HTML",
    "period": "law in force",
-   "status": "located",
-   "note": "No past versions found."
+   "status": "in the corpus",
+   "note": "One page per act, always the current version. The table of amendments becomes footnotes. No past versions found."
   },
   {
    "id": "ne",
@@ -69,8 +69,8 @@
    "scope": "NE",
    "format": "HTML",
    "period": "law in force",
-   "status": "located",
-   "note": "No past versions found."
+   "status": "in the corpus",
+   "note": "One page per act, always the current version. No past versions found."
   },
   {
    "id": "ti",
@@ -79,8 +79,8 @@
    "scope": "TI",
    "format": "HTML",
    "period": "law in force",
-   "status": "located",
-   "note": "No past versions found."
+   "status": "in the corpus",
+   "note": "One page per act, always the current version. No past versions found."
   },
   {
    "id": "odat",
@@ -136,7 +136,7 @@
    "id": "pdf-tags",
    "name": "Structure tags inside the PDF",
    "url": "https://www.lexfind.ch",
-   "scope": "BE GR, and LexWork cantons where the portal has no structured text",
+   "scope": "BE GR JU, and other cantons where the portal has no usable structured text",
    "format": "tagged PDF",
    "period": "law in force",
    "status": "in the corpus",
@@ -521,9 +521,9 @@
   },
   "cantons/vd": {
    "source": "vd",
-   "basis": "In force: counted, 890 of 904. Past: upper bound; the portal lists past versions as HTML, one was opened and is fully structured.",
+   "basis": "Past: upper bound; the portal lists past versions as HTML, one was opened and is fully structured.",
    "current": {
-    "files": 890,
+    "files": 0,
     "how": "exact"
    },
    "past": {
@@ -539,9 +539,9 @@
   },
   "cantons/ge": {
    "source": "ge",
-   "basis": "In force: counted, 831 of 860 read as HTML. The portal has no past versions.",
+   "basis": "The portal has no past versions.",
    "current": {
-    "files": 831,
+    "files": 0,
     "how": "exact"
    },
    "past": {
@@ -568,9 +568,9 @@
   },
   "cantons/ne": {
    "source": "ne",
-   "basis": "In force: counted, 823 of 823 read as HTML. The portal has no past versions.",
+   "basis": "The portal has no past versions.",
    "current": {
-    "files": 823,
+    "files": 0,
     "how": "exact"
    },
    "past": {
@@ -597,9 +597,9 @@
   },
   "cantons/ti": {
    "source": "ti",
-   "basis": "In force: counted, 623 of 623 read as HTML. The portal has no past versions.",
+   "basis": "The portal has no past versions.",
    "current": {
-    "files": 623,
+    "files": 0,
     "how": "exact"
    },
    "past": {
@@ -750,7 +750,7 @@
   },
   "cantons/ju": {
    "source": "",
-   "basis": "The portal publishes PDFs only.",
+   "basis": "The portal publishes PDFs only. In force: every PDF was read by its tags. They mark a table with the article's title on the left and its text on the right.",
    "portal": {
     "name": "Official portal",
     "url": "https://rsju.jura.ch",
@@ -758,18 +758,14 @@
     "status": "PDF only"
    },
    "current": {
-    "files": 337,
-    "how": "projected"
+    "files": 0,
+    "how": "exact"
    },
    "past": {
     "files": 853,
     "how": "projected"
    },
    "tagged": {
-    "current": [
-     60,
-     60
-    ],
     "past": [
      10,
      25
@@ -780,7 +776,7 @@
     {
      "source": "archive",
      "files": [
-      "~337",
+      "",
       "~853"
      ],
      "url": "https://web.archive.org/web/2008*/http://rsju.jura.ch/extranet/groups/public/documents/rsju_page/*",

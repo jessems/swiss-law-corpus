@@ -351,7 +351,7 @@ def same_state(plain: str, md: str) -> bool:
 def word_list(text: str) -> list[str]:
     """Words without digits, notes, hyphenation and markup: what must agree between two copies of a text."""
     text = re.sub(r"(?s)\A---\n.*?\n---\n", "", text)
-    text = re.sub(r"\]\(https?://[^)]*\)|</?\w+>|\u00ad", " ", text)
+    text = re.sub(r"\]\(https?://[^)]*\)|</?\w+>|\[Bild\]|\u00ad", " ", text)
     text = re.sub(r"(?<=\w)[-\u2010]\s*\n\s*(?=[a-zà-ü])", "", text)
     return re.findall(r"[^\W\d_]{2,}", text.lower())
 
@@ -368,6 +368,12 @@ element midada abolì integraziun versiun decisiun änderungstabellen änderungs
 # Basel-Landschaft ends its PDFs with a page about the act (its numbers, the parliament's papers, a list of past
 # changes). It is not part of the act, and the portal does not have it.
 ABOUT = re.compile(r"(?m)^(?:Vademecum\s+)?Erlasstitel\s[^§]{1,600}?^SGS-Nr\.\s")
+# what portals.ge_history says in words where the PDF has columns
+ADOPTED = re.compile(r"\(adopté [\d.]+(?:, en vigueur [\d.]+)?\)|(?m:^\[\^\d+\]: Historique: .*$)")
+# Vaud's PDFs: the line on top, and the notes "5 Modifié par la loi du 16.12.1996 entrée en vigueur le 01.03.1997"
+# (the structured text says the same in other words, for each article)
+VD_NOTES = re.compile(r"(?m)^Entrée en vigueur dès le [\d.]+ \(\w+\)$|^Document généré le ?: [\d.]+$"
+                      r"|^(?:\d+\s+)?(?:Modifié|Introduit|Abrogé|Remplacé|Rétabli|Adopté)e?s? par .{0,60}?\d\d\.\d\d\.\d{4}(?:,? ?entrée?e?s? en vigueur[^\n]*)?$")
 MORE_LAW = re.compile(r"(?m)^(?:§ ?\d+[a-z]?|Anhang\b.{0,40}|Anhänge|Beilage\b.{0,40})$")
 AMENDED = re.compile(r"(?m)^# (?:Änderungstab|Tableau des modif|Tabella delle modif|Tabella da)[^\n]*\n\n(?:\|[^\n]*\n?)+")
 
@@ -379,6 +385,7 @@ MARKED_YEAR = re.compile(r"((?:Jan[a-zéu]*|F[eé][bv][a-zéu]*|M[äa]r[a-z]*|A[
 
 def act_only(plain: str) -> str:
     """The PDF's text without the closing page about the act, unless something that looks like law follows it."""
+    plain = VD_NOTES.sub("", plain)
     m = ABOUT.search(plain)
     return plain[:m.start()] if m and not MORE_LAW.search(plain, m.start()) else plain
 
@@ -389,6 +396,7 @@ HEAD = r"(?:Art\.?|§+|Artikel|Article|Articolo|Artitgel)\s*(\d+)"
 def lost_articles(plain: str, md: str) -> int:
     """How many of the articles 1, 2, 3, ... that open a line of the PDF text are not headings in the structured
     text. Two are tolerated by the caller: a line can also open with a reference to another act."""
+    plain, md = (re.sub(r"\bArticle premier\b", "Art. 1", t) for t in (plain, md))
     have, n = {int(x) for x in re.findall(r"(?m)^#+ .*?" + HEAD, md)}, 0
     plain = re.split(r"(?m)^(?:Änderungstab|Tableau des modif|Tabella d)", plain)[0]
     for m in re.finditer(r"(?m)^" + HEAD, plain):
@@ -419,18 +427,38 @@ def lost_words(plain: str, md: str) -> int:
     return lost
 
 
+def missing_words(plain: str, md: str) -> int:
+    """How many words of the plain text the structured text does not have at all, wherever they stand. A table read
+    in another order loses its neighbours (lost_words) but none of its words. Lines that come back three times or
+    more are page headers and do not count."""
+    lines = plain.split("\n")
+    often = {k for k, n in Counter(lines).items() if n >= 3 and len(k) > 12}
+    return sum((Counter(word_list("\n".join(ln for ln in lines if ln not in often))) - Counter(word_list(md))).values())
+
+
+def figures(t: str) -> set[str]:
+    """Figures above 100, without front matter, links and separators of thousands."""
+    t = re.sub(r"(?s)\A---\n.*?\n---\n", "", t)
+    t = re.sub(r"\]\(https?://[^)]*\)|\[\^\d+\]", " ", t)
+    return {x for x in re.findall(r"\d+", re.sub(r"(?<=\d)['’\u2009\u00a0](?=\d{3})", "", t)) if int(x) > 100}
+
+
 def lost_figures(plain: str, md: str) -> int:
     """How many different figures above 100 the plain text has and the structured text has not."""
-    def figures(t: str) -> set[str]:
-        t = re.sub(r"(?s)\A---\n.*?\n---\n", "", t)
-        return {x for x in re.findall(r"\d+", re.sub(r"(?<=\d)['’\u2009\u00a0](?=\d{3})", "", t)) if int(x) > 100}
     return len(figures(MARKED_YEAR.sub(r"\1", plain)) - figures(md))
+
+
+def new_figures(plain: str, md: str) -> int:
+    """How many different figures above 100 the structured text has and the plain text has not, also not with a
+    footnote mark or a paragraph number glued to them ("191021)" is 1910 with note 21)."""
+    runs = " ".join(re.findall(r"\d+", re.sub(r"(?<=\d)['’\u2009\u00a0 ](?=\d{3})", "", plain) + " " + plain))
+    return sum(x not in runs for x in figures(ADOPTED.sub("", md)))
 
 
 def known_share(plain: str, md: str) -> tuple[float, int]:
     """(share of the structured text's words found in the plain text, number not found). The portal adds tables of
     amendments that older PDFs do not print; those are left out."""
-    x, y = Counter(word_list(plain)), Counter(word_list(AMENDED.sub("", md)))
+    x, y = Counter(word_list(plain)), Counter(word_list(ADOPTED.sub("", AMENDED.sub("", md))))
     n = sum(y.values())
     miss = n - sum((x & y).values())
     return 1 - miss / max(1, n), miss
