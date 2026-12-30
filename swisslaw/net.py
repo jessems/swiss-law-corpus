@@ -57,6 +57,12 @@ _last: dict[str, float] = {}
 _lock = threading.Lock()
 _robots: dict[str, urllib.robotparser.RobotFileParser] = {}
 _silent: dict[str, int] = {}      # host -> failures in a row without any HTTP answer
+_status: dict[str, int] = {}      # url -> HTTP error of the last request, for those that failed with one
+
+
+def last_status(url: str) -> int:
+    """The HTTP error `url` was last answered with; 0 when it was not answered with one."""
+    return _status.get(url, 0)
 
 
 def down(host: str) -> bool:
@@ -112,6 +118,7 @@ def _raw_get(url: str, accept: str, tries: int, timeout: float) -> bytes | None:
         except urllib.error.HTTPError as e:
             _log(url, f"http {e.code}")
             _silent[host] = 0
+            _status[url] = e.code
             if e.code in (429, 500, 502, 503, 504) and attempt + 1 < tries:
                 ra = e.headers.get("Retry-After")
                 time.sleep(float(ra) if ra and ra.isdigit() else delay)

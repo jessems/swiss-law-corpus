@@ -1,17 +1,17 @@
 key,version,lang,result,lost,known,checked
 bs/2731,240304,de,lexwork,24,0.997,2026-12-28
-bs/2736,262734,de,portal: words differ; pdf: no tags,272,0.998,2026-12-28
+bs/2736,262734,de,portal: words differ; pdf: no tags,214,0.997,2026-12-30
 bs/2750,240465,de,lexwork,0,0.989,2026-12-28
-bs/2754,240640,de,portal: words differ; pdf: no tags,72,0.983,2026-12-28
+bs/2754,240640,de,portal: words differ; pdf: no tags,72,0.983,2026-12-30
 bs/2755,240226,de,lexwork,0,0.998,2026-12-28
 bs/2757,240466,de,lexwork,0,0.996,2026-12-28
 bs/2758,240719,de,lexwork,0,0.992,2026-12-28
 bs/2764,250353,de,lexwork,0,0.996,2026-12-28
 bs/2765,240563,de,lexwork,0,0.994,2026-12-28
-bs/2766,240749,de,portal: words differ; pdf: no tags,1452,0.996,2026-12-28
+bs/2766,240749,de,portal: words differ; pdf: no tags,1349,0.996,2026-12-30
 bs/2767,240314,de,lexwork,0,0.988,2026-12-28
-bs/2768,240738,de,portal: words differ; pdf: no tags,7416,0.998,2026-12-28
-bs/2769,240398,de,portal: words differ; pdf: no tags,456,0.995,2026-12-28
+bs/2768,240738,de,portal: words differ; pdf: no tags,7207,0.998,2026-12-30
+bs/2769,240398,de,portal: words differ; pdf: no tags,400,0.995,2026-12-30
 bs/2770,240281,de,lexwork,16,0.994,2026-12-28
 bs/2772,240487,de,lexwork,0,0.998,2026-12-28
 bs/2773,240431,de,lexwork,0,0.998,2026-12-28
@@ -21,10 +21,10 @@ bs/2780,240698,de,lexwork,0,0.993,2026-12-28
 bs/2782,240706,de,lexwork,0,0.999,2026-12-28
 bs/2785,240373,de,lexwork,0,0.996,2026-12-28
 bs/2786,240200,de,lexwork,0,0.997,2026-12-28
-bs/2787,240196,de,portal: words differ; pdf: no tags,800,0.984,2026-12-28
+bs/2787,240196,de,portal: words differ; pdf: no tags,784,0.984,2026-12-30
 bs/2795,240786,de,lexwork,0,0.996,2026-12-28
 bs/2797,240737,de,lexwork,0,0.996,2026-12-28
-bs/2798,257128,de,portal: words differ; pdf: no tags,158,0.996,2026-12-28
+bs/2798,257128,de,portal: words differ; pdf: no tags,126,0.996,2026-12-30
 bs/2801,240439,de,lexwork,0,0.998,2026-12-28
 bs/2803,261383,de,lexwork,0,0.995,2026-12-28
 bs/2806,240392,de,lexwork,0,0.997,2026-12-28
@@ -33,7 +33,7 @@ bs/2814,240711,de,lexwork,8,0.996,2026-12-28
 bs/2816,240289,de,lexwork,0,0.994,2026-12-28
 bs/2818,240453,de,lexwork,0,0.998,2026-12-28
 bs/2820,263955,de,lexwork,0,0.996,2026-12-28
-bs/2825,240531,de,portal: words differ; pdf: no tags,72,0.996,2026-12-28
+bs/2825,240531,de,portal: words differ; pdf: no tags,64,0.996,2026-12-30
 bs/2834,249100,de,lexwork,0,0.996,2026-12-28
 bs/2837,259510,de,lexwork,0,0.982,2026-12-28
 bs/2843,240513,de,lexwork,8,0.994,2026-12-28
@@ -43,11 +43,11 @@ bs/2852,240370,de,lexwork,0,0.999,2026-12-28
 bs/2854,240319,de,lexwork,0,0.994,2026-12-28
 bs/2856,240665,de,lexwork,0,0.998,2026-12-28
 bs/2860,240365,de,lexwork,0,0.997,2026-12-28
-bs/2863,240312,de,portal: words differ; pdf: no tags,24,0.993,2026-12-28
+bs/2863,240312,de,portal: words differ; pdf: no tags,24,0.993,2026-12-30
 bs/2865,257126,de,lexwork,0,0.992,2026-12-28
 bs/2868,240340,de,lexwork,0,0.997,2026-12-28
 bs/2870,240395,de,lexwork,0,0.998,2026-12-28
-bs/2874,240769,de,portal: words differ; pdf: no tags,136,0.997,2026-12-28
+bs/2874,240769,de,portal: words differ; pdf: no tags,136,0.997,2026-12-30
 bs/2877,256136,de,lexwork,0,0.996,2026-12-28
 bs/2882,240299,de,lexwork,0,0.991,2026-12-28
 bs/2884,241032,de,lexwork,0,0.996,2026-12-28
@@ -69,7 +69,7 @@ bs/2929,240625,de,lexwork,0,0.992,2026-12-28
 bs/2937,240327,de,lexwork,0,0.994,2026-12-28
 bs/2939,240195,de,lexwork,0,0.994,2026-12-28
 bs/2940,240557,de,lexwork,0,0.993,2026-12-28
-bs/2941,262085,de,portal: words differ; pdf: no tags,328,0.986,2026-12-28
+bs/2941,262085,de,portal: words differ; pdf: no tags,328,0.986,2026-12-30
 bs/2943,240539,de,lexwork,0,0.994,2026-12-28
 bs/2944,240532,de,lexwork,0,0.996,2026-12-28
 bs/2945,240227,de,lexwork,0,0.995,2026-12-28
@@ -83,7 +83,7 @@ bs/2962,240349,de,lexwork,0,0.998,2026-12-28
 bs/2964,240428,de,lexwork,0,0.995,2026-12-28
 bs/2965,240464,de,lexwork,0,0.996,2026-12-28
 bs/2969,240573,de,lexwork,0,0.994,2026-12-28
-bs/2974,240434,de,portal: words differ; pdf: no tags,213,0.997,2026-12-28
+bs/2974,240434,de,portal: words differ; pdf: no tags,205,0.997,2026-12-30
 bs/2975,240792,de,lexwork,0,0.985,2026-12-28
 bs/2977,240408,de,lexwork,0,0.997,2026-12-28
 bs/2983,240372,de,lexwork,0,0.992,2026-12-28
@@ -92,48 +92,48 @@ bs/2991,240549,de,lexwork,0,0.989,2026-12-28
 bs/2993,240338,de,lexwork,0,0.992,2026-12-28
 bs/2994,240761,de,lexwork,0,0.994,2026-12-28
 bs/2995,261831,de,lexwork,0,0.998,2026-12-28
-bs/2997,257127,de,portal: words differ; pdf: no tags,56,0.996,2026-12-28
+bs/2997,257127,de,portal: words differ; pdf: no tags,32,0.988,2026-12-30
 bs/3001,240190,de,lexwork,0,0.990,2026-12-28
 bs/3002,240271,de,lexwork,0,0.987,2026-12-28
 bs/3004,240249,de,lexwork,0,0.996,2026-12-28
-bs/3005,257109,de,portal: words differ; pdf: no tags,47,0.995,2026-12-28
+bs/3005,257109,de,portal: words differ; pdf: no tags,39,0.995,2026-12-30
 bs/3007,259562,de,lexwork,0,0.995,2026-12-28
 bs/3009,240533,de,lexwork,0,0.995,2026-12-28
 bs/3010,258929,de,lexwork,0,0.998,2026-12-28
-bs/3012,240469,de,portal: words differ; pdf: no tags,1488,0.996,2026-12-28
+bs/3012,240469,de,portal: words differ; pdf: no tags,1440,0.996,2026-12-30
 bs/3017,240461,de,lexwork,0,0.987,2026-12-28
 bs/3023,251970,de,lexwork,8,0.996,2026-12-28
-bs/3028,254507,de,portal: words differ; pdf: no tags,184,0.996,2026-12-28
+bs/3028,254507,de,portal: words differ; pdf: no tags,176,0.996,2026-12-30
 bs/3030,240750,de,lexwork,0,0.997,2026-12-28
 bs/3032,265193,de,lexwork,0,0.995,2026-12-28
-bs/3033,240436,de,portal: words differ; pdf: no tags,64,0.996,2026-12-28
+bs/3033,240436,de,portal: words differ; pdf: no tags,64,0.996,2026-12-30
 bs/3034,240259,de,lexwork,0,0.995,2026-12-28
 bs/3037,240246,de,lexwork,0,0.994,2026-12-28
 bs/3040,240608,de,lexwork,0,0.998,2026-12-28
 bs/3042,240163,de,lexwork,0,0.992,2026-12-28
 bs/3043,240240,de,lexwork,0,0.996,2026-12-28
-bs/3047,240534,de,portal: words differ; pdf: no tags,96,0.995,2026-12-28
+bs/3047,240534,de,portal: words differ; pdf: no tags,96,0.995,2026-12-30
 bs/3050,240216,de,lexwork,0,0.996,2026-12-28
 bs/3053,240617,de,lexwork,0,0.991,2026-12-28
 bs/3054,240760,de,lexwork,0,0.997,2026-12-28
 bs/3055,240699,de,lexwork,0,0.994,2026-12-28
-bs/3056,263968,de,portal: words differ; pdf: no tags,56,0.997,2026-12-28
-bs/3060,256488,de,portal: words differ; pdf: no tags,848,0.988,2026-12-28
-bs/3063,255755,de,portal: words differ; pdf: no tags,40,0.985,2026-12-28
+bs/3056,263968,de,portal: words differ; pdf: no tags,56,0.996,2026-12-30
+bs/3060,256488,de,portal: words differ; pdf: no tags,776,0.988,2026-12-30
+bs/3063,255755,de,portal: words differ; pdf: no tags,16,0.985,2026-12-30
 bs/3071,240254,de,lexwork,0,0.993,2026-12-28
 bs/3075,241057,de,lexwork,0,0.995,2026-12-28
 bs/3076,245870,de,lexwork,0,0.998,2026-12-28
 bs/3080,240168,de,lexwork,0,0.997,2026-12-28
 bs/3082,240551,de,lexwork,0,0.993,2026-12-28
-bs/3084,240550,de,portal: words differ; pdf: no tags,516,0.991,2026-12-28
+bs/3084,240550,de,portal: words differ; pdf: no tags,488,0.991,2026-12-30
 bs/3087,240235,de,lexwork,0,0.997,2026-12-28
 bs/3089,240248,de,lexwork,0,0.996,2026-12-28
 bs/3091,240301,de,lexwork,0,0.996,2026-12-28
 bs/3095,240293,de,lexwork,0,0.998,2026-12-28
-bs/3099,260598,de,portal: words differ; pdf: no tags,168,0.997,2026-12-28
+bs/3099,260598,de,portal: words differ; pdf: no tags,128,0.997,2026-12-30
 bs/3115,240615,de,lexwork,0,0.993,2026-12-28
-bs/3118,240555,de,portal: words differ; pdf: no tags,302,0.994,2026-12-28
-bs/3120,246838,de,portal: words differ; pdf: no tags,9840,0.998,2026-12-28
+bs/3118,240555,de,portal: words differ; pdf: no tags,288,0.994,2026-12-30
+bs/3120,246838,de,portal: words differ; pdf: no tags,9536,0.998,2026-12-30
 bs/3125,250357,de,lexwork,0,0.995,2026-12-28
 bs/3128,240548,de,lexwork,0,0.995,2026-12-28
 bs/3131,240366,de,lexwork,0,0.999,2026-12-28
@@ -148,32 +148,32 @@ bs/3158,240251,de,lexwork,0,0.996,2026-12-28
 bs/3161,240768,de,lexwork,0,0.996,2026-12-28
 bs/3165,240544,de,lexwork,0,0.997,2026-12-28
 bs/3166,240411,de,lexwork,0,0.998,2026-12-28
-bs/3171,240330,de,portal: words differ; pdf: no tags,104,0.995,2026-12-28
+bs/3171,240330,de,portal: words differ; pdf: no tags,104,0.995,2026-12-30
 bs/3173,240266,de,lexwork,0,0.997,2026-12-28
 bs/3174,240727,de,lexwork,0,0.996,2026-12-28
 bs/3185,240238,de,lexwork,8,0.996,2026-12-28
 bs/3187,240703,de,lexwork,0,0.995,2026-12-28
 bs/3190,240679,de,lexwork,0,0.997,2026-12-28
 bs/3201,240542,de,lexwork,0,0.981,2026-12-28
-bs/3203,240258,de,portal: words differ; pdf: words differ,32,0.995,2026-12-28
+bs/3203,240258,de,portal: words differ; pdf: words differ,32,0.995,2026-12-30
 bs/3205,240244,de,lexwork,0,0.998,2026-12-28
 bs/3207,240323,de,lexwork,0,0.996,2026-12-28
-bs/32079,263956,de,portal: words differ; pdf: no tags,116,0.996,2026-12-28
+bs/32079,263956,de,portal: words differ; pdf: no tags,96,0.996,2026-12-30
 bs/3208,249088,de,lexwork,0,0.996,2026-12-28
 bs/32082,253937,de,lexwork,0,0.995,2026-12-28
 bs/32087,240215,de,lexwork,0,0.999,2026-12-28
 bs/32089,249097,de,lexwork,0,0.997,2026-12-28
 bs/32090,254664,de,lexwork,0,0.996,2026-12-28
-bs/32092,240187,de,portal: words differ; pdf: no tags,40,0.978,2026-12-28
-bs/32094,240820,de,portal: words differ; pdf: no tags,30,0.995,2026-12-28
+bs/32092,240187,de,portal: words differ; pdf: no tags,40,0.978,2026-12-30
+bs/32094,240820,de,portal: words differ; pdf: no tags,30,0.995,2026-12-30
 bs/32095,240834,de,lexwork,0,0.995,2026-12-28
 bs/32097,241125,de,lexwork,0,0.996,2026-12-28
 bs/3211,256064,de,lexwork,0,0.985,2026-12-28
 bs/3213,240294,de,lexwork,0,0.993,2026-12-28
 bs/3214,240260,de,lexwork,0,0.999,2026-12-28
 bs/3215,240407,de,lexwork,0,0.993,2026-12-28
-bs/3216,262735,de,portal: words differ; pdf: no tags,2672,0.986,2026-12-28
-bs/32184,240960,de,portal: words differ; pdf: no tags,320,0.996,2026-12-28
+bs/3216,262735,de,portal: words differ; pdf: no tags,2456,0.986,2026-12-30
+bs/32184,240960,de,portal: words differ; pdf: no tags,312,0.996,2026-12-30
 bs/3222,245453,de,lexwork,0,0.996,2026-12-28
 bs/3229,240371,de,lexwork,0,0.996,2026-12-28
 bs/32295,241075,de,lexwork,0,0.998,2026-12-28
@@ -186,7 +186,7 @@ bs/3239,250189,de,pdf-tagged,0,0.999,2026-12-28
 bs/3246,255013,de,lexwork,8,0.994,2026-12-28
 bs/3247,240582,de,lexwork,0,0.999,2026-12-28
 bs/3248,240511,de,lexwork,0,0.993,2026-12-28
-bs/3252,240683,de,portal: words differ; pdf: no tags,109,0.996,2026-12-28
+bs/3252,240683,de,portal: words differ; pdf: no tags,88,0.996,2026-12-30
 bs/3253,240514,de,lexwork,0,0.998,2026-12-28
 bs/3254,241988,de,lexwork,0,0.998,2026-12-28
 bs/3257,255900,de,lexwork,0,0.995,2026-12-28
@@ -195,7 +195,7 @@ bs/3268,240541,de,lexwork,0,0.996,2026-12-28
 bs/32689,241079,de,lexwork,0,0.994,2026-12-28
 bs/3270,240558,de,lexwork,0,0.993,2026-12-28
 bs/3274,240402,de,lexwork,0,0.995,2026-12-28
-bs/3279,240624,de,portal: words differ; pdf: no tags,197,0.995,2026-12-28
+bs/3279,240624,de,portal: words differ; pdf: no tags,196,0.995,2026-12-30
 bs/3281,240758,de,lexwork,0,0.995,2026-12-28
 bs/3282,254598,de,lexwork,0,0.998,2026-12-28
 bs/3288,240593,de,lexwork,0,0.995,2026-12-28
@@ -249,9 +249,9 @@ bs/33825,241102,de,lexwork,0,0.993,2026-12-28
 bs/3384,240520,de,lexwork,0,0.997,2026-12-28
 bs/33852,241103,de,lexwork,0,0.999,2026-12-28
 bs/3387,240673,de,lexwork,0,0.997,2026-12-28
-bs/33923,256339,de,portal: words differ; pdf: no tags,264,0.998,2026-12-28
-bs/33937,241106,de,portal: words differ; pdf: no tags,53,0.996,2026-12-28
-bs/3394,240508,de,portal: words differ; pdf: no tags,205,0.997,2026-12-28
+bs/33923,256339,de,portal: words differ; pdf: no tags,264,0.998,2026-12-30
+bs/33937,241106,de,portal: words differ; pdf: no tags,48,0.996,2026-12-30
+bs/3394,240508,de,portal: words differ; pdf: no tags,205,0.997,2026-12-30
 bs/3395,240657,de,lexwork,0,0.996,2026-12-28
 bs/33955,256436,de,lexwork,0,0.996,2026-12-28
 bs/33956,241105,de,lexwork,0,0.994,2026-12-28
@@ -263,9 +263,9 @@ bs/3409,240358,de,lexwork,0,0.997,2026-12-28
 bs/3414,240587,de,lexwork,0,0.993,2026-12-28
 bs/34200,254685,de,lexwork,0,0.995,2026-12-28
 bs/3421,240346,de,lexwork,0,0.994,2026-12-28
-bs/34247,241112,de,portal: words differ; pdf: no tags,232,0.995,2026-12-28
+bs/34247,241112,de,portal: words differ; pdf: no tags,232,0.995,2026-12-30
 bs/34254,241111,de,lexwork,0,0.993,2026-12-28
-bs/3432,240477,de,portal: words differ; pdf: no tags,288,0.995,2026-12-28
+bs/3432,240477,de,portal: words differ; pdf: no tags,264,0.995,2026-12-30
 bs/3434,256416,de,lexwork,0,0.997,2026-12-28
 bs/3437,251357,de,lexwork,0,0.991,2026-12-28
 bs/34380,258829,de,lexwork,0,0.995,2026-12-28
@@ -276,13 +276,13 @@ bs/3441,240723,de,lexwork,0,0.991,2026-12-28
 bs/34420,241119,de,lexwork,0,0.997,2026-12-28
 bs/3445,240609,de,lexwork,0,0.996,2026-12-28
 bs/34460,241120,de,lexwork,16,0.988,2026-12-28
-bs/34461,241121,de,portal: words differ; pdf: no tags,48,0.997,2026-12-28
+bs/34461,241121,de,portal: words differ; pdf: no tags,48,0.997,2026-12-30
 bs/3447,240417,de,lexwork,0,0.994,2026-12-28
 bs/3449,240176,de,lexwork,0,0.993,2026-12-28
 bs/3450,240350,de,lexwork,0,0.998,2026-12-28
 bs/3452,240571,de,lexwork,0,0.987,2026-12-28
 bs/34539,241123,de,lexwork,0,0.998,2026-12-28
-bs/34540,241128,de,portal: words differ; pdf: no tags,376,0.998,2026-12-28
+bs/34540,241128,de,portal: words differ; pdf: no tags,320,0.998,2026-12-30
 bs/34541,241122,de,lexwork,0,0.998,2026-12-28
 bs/3460,251584,de,lexwork,0,0.998,2026-12-28
 bs/3462,254518,de,lexwork,0,0.999,2026-12-28
@@ -293,14 +293,14 @@ bs/34682,241130,de,lexwork,0,0.992,2026-12-28
 bs/3471,240207,de,lexwork,0,0.995,2026-12-28
 bs/34710,241140,de,lexwork,0,0.999,2026-12-28
 bs/34727,241985,de,lexwork,0,0.995,2026-12-28
-bs/34728,245294,de,portal: words differ; pdf: no tags,136,0.993,2026-12-28
+bs/34728,245294,de,portal: words differ; pdf: no tags,136,0.993,2026-12-30
 bs/3477,258591,de,lexwork,0,0.985,2026-12-28
 bs/34779,245848,de,lexwork,8,1.000,2026-12-28
 bs/3481,240353,de,lexwork,0,0.999,2026-12-28
 bs/34821,247640,de,lexwork,0,0.985,2026-12-28
 bs/34822,250040,de,lexwork,0,0.994,2026-12-28
 bs/3485,240185,de,lexwork,0,0.994,2026-12-28
-bs/34857,249095,de,portal: words differ; pdf: no tags,38,0.998,2026-12-28
+bs/34857,249095,de,portal: words differ; pdf: no tags,38,0.998,2026-12-30
 bs/3487,240639,de,lexwork,0,0.998,2026-12-28
 bs/3493,240680,de,lexwork,0,0.997,2026-12-28
 bs/3495,249111,de,lexwork,0,0.997,2026-12-28
@@ -315,20 +315,20 @@ bs/3505,240693,de,lexwork,0,0.995,2026-12-28
 bs/35071,253277,de,lexwork,0,0.985,2026-12-28
 bs/35076,253938,de,lexwork,0,0.994,2026-12-28
 bs/35077,253934,de,lexwork,0,0.997,2026-12-28
-bs/35094,254022,de,portal: words differ; pdf: no tags,24,0.994,2026-12-28
+bs/35094,254022,de,portal: words differ; pdf: no tags,24,0.994,2026-12-30
 bs/3510,249109,de,lexwork,0,0.991,2026-12-28
 bs/35108,254517,de,lexwork,0,0.973,2026-12-28
 bs/35138,255417,de,lexwork,0,0.993,2026-12-28
 bs/3514,240721,de,lexwork,0,0.994,2026-12-28
 bs/35167,255817,de,lexwork,0,0.994,2026-12-28
 bs/35168,255816,de,lexwork,0,0.992,2026-12-28
-bs/3517,241031,de,portal: words differ; pdf: no tags,192,0.995,2026-12-28
+bs/3517,241031,de,portal: words differ; pdf: no tags,192,0.995,2026-12-30
 bs/35186,256082,de,lexwork,0,0.993,2026-12-28
 bs/3522,240201,de,lexwork,0,0.993,2026-12-28
 bs/3525,240547,de,lexwork,0,0.989,2026-12-28
 bs/35258,257132,de,lexwork,0,0.997,2026-12-28
 bs/35259,257130,de,lexwork,0,0.998,2026-12-28
-bs/35260,257131,de,portal: words differ; pdf: no tags,496,0.996,2026-12-28
+bs/35260,257131,de,portal: words differ; pdf: no tags,496,0.996,2026-12-30
 bs/3529,240341,de,lexwork,0,0.995,2026-12-28
 bs/3532,240257,de,lexwork,0,0.995,2026-12-28
 bs/3536,251854,de,lexwork,0,0.997,2026-12-28
@@ -342,175 +342,175 @@ bs/3544,249085,de,lexwork,0,0.999,2026-12-28
 bs/3546,240507,de,lexwork,0,0.994,2026-12-28
 bs/35465,260249,de,lexwork,0,0.999,2026-12-28
 bs/35466,260261,de,lexwork,0,0.998,2026-12-28
-bs/35499,262340,de,portal: words differ; pdf: no tags,416,0.956,2026-12-28
-bs/35500,262341,de,portal: words differ; pdf: no tags,352,0.971,2026-12-28
+bs/35499,262340,de,portal: words differ; pdf: no tags,352,0.956,2026-12-30
+bs/35500,262341,de,portal: words differ; pdf: no tags,320,0.971,2026-12-30
 bs/35533,261082,de,lexwork,0,0.996,2026-12-28
-bs/35540,262476,de,portal: words differ; pdf: no tags,496,0.975,2026-12-28
-bs/35542,262530,de,portal: words differ; pdf: no tags,928,0.913,2026-12-28
-bs/35543,262531,de,portal: words differ; pdf: no tags,902,0.990,2026-12-28
-bs/35544,262532,de,portal: words differ; pdf: no tags,720,0.987,2026-12-28
+bs/35540,262476,de,portal: words differ; pdf: no tags,488,0.975,2026-12-30
+bs/35542,262530,de,portal: words differ; pdf: no tags,888,0.913,2026-12-30
+bs/35543,262531,de,portal: words differ; pdf: no tags,816,0.990,2026-12-30
+bs/35544,262532,de,portal: words differ; pdf: no tags,704,0.987,2026-12-30
 bs/3558,240462,de,lexwork,0,0.996,2026-12-28
-bs/35588,262390,de,portal: words differ; pdf: no tags,288,0.957,2026-12-28
-bs/35589,262392,de,portal: words differ; pdf: no tags,157,0.970,2026-12-28
+bs/35588,262390,de,portal: words differ; pdf: no tags,248,0.957,2026-12-30
+bs/35589,262392,de,portal: words differ; pdf: no tags,136,0.970,2026-12-30
 bs/3559,240438,de,lexwork,0,0.996,2026-12-28
-bs/35592,262436,de,portal: words differ; pdf: no tags,88,0.967,2026-12-28
-bs/35595,262435,de,portal: words differ; pdf: no tags,223,0.961,2026-12-28
-bs/35596,262434,de,portal: words differ; pdf: no tags,159,0.965,2026-12-28
-bs/35597,262433,de,portal: words differ; pdf: no tags,196,0.969,2026-12-28
-bs/35598,262432,de,portal: words differ; pdf: no tags,376,0.964,2026-12-28
-bs/35599,262431,de,portal: words differ; pdf: no tags,104,0.959,2026-12-28
-bs/35604,262430,de,portal: words differ; pdf: no tags,208,0.952,2026-12-28
+bs/35592,262436,de,portal: words differ; pdf: no tags,72,0.967,2026-12-30
+bs/35595,262435,de,portal: words differ; pdf: no tags,192,0.961,2026-12-30
+bs/35596,262434,de,portal: words differ; pdf: no tags,144,0.965,2026-12-30
+bs/35597,262433,de,portal: words differ; pdf: no tags,176,0.969,2026-12-30
+bs/35598,262432,de,portal: words differ; pdf: no tags,376,0.964,2026-12-30
+bs/35599,262431,de,portal: words differ; pdf: no tags,96,0.959,2026-12-30
+bs/35604,262430,de,portal: words differ; pdf: no tags,184,0.952,2026-12-30
 bs/35605,262429,de,lexwork,0,1.000,2026-12-28
-bs/35609,262428,de,portal: words differ; pdf: no tags,160,0.952,2026-12-28
-bs/35610,262427,de,portal: words differ; pdf: no tags,224,0.971,2026-12-28
-bs/35611,262426,de,portal: words differ; pdf: no tags,160,0.945,2026-12-28
-bs/35612,262425,de,portal: words differ; pdf: no tags,248,0.958,2026-12-28
-bs/35613,262424,de,portal: words differ; pdf: no tags,180,0.957,2026-12-28
-bs/35614,262423,de,portal: words differ; pdf: no tags,320,0.958,2026-12-28
-bs/35615,262422,de,portal: words differ; pdf: no tags,152,0.962,2026-12-28
-bs/35616,262421,de,portal: words differ; pdf: no tags,565,0.963,2026-12-28
-bs/35617,262420,de,portal: words differ; pdf: no tags,256,0.951,2026-12-28
-bs/35618,262477,de,portal: words differ; pdf: no tags,376,0.949,2026-12-28
-bs/35619,262478,de,portal: words differ; pdf: no tags,176,0.947,2026-12-28
+bs/35609,262428,de,portal: words differ; pdf: no tags,160,0.952,2026-12-30
+bs/35610,262427,de,portal: words differ; pdf: no tags,224,0.971,2026-12-30
+bs/35611,262426,de,portal: words differ; pdf: no tags,160,0.945,2026-12-30
+bs/35612,262425,de,portal: words differ; pdf: no tags,232,0.958,2026-12-30
+bs/35613,262424,de,portal: words differ; pdf: no tags,168,0.957,2026-12-30
+bs/35614,262423,de,portal: words differ; pdf: no tags,320,0.958,2026-12-30
+bs/35615,262422,de,portal: words differ; pdf: no tags,152,0.962,2026-12-30
+bs/35616,262421,de,portal: words differ; pdf: no tags,552,0.963,2026-12-30
+bs/35617,262420,de,portal: words differ; pdf: no tags,256,0.951,2026-12-30
+bs/35618,262477,de,portal: words differ; pdf: no tags,368,0.949,2026-12-30
+bs/35619,262478,de,portal: words differ; pdf: no tags,168,0.947,2026-12-30
 bs/3562,250416,de,lexwork,0,0.998,2026-12-28
-bs/35620,262479,de,portal: words differ; pdf: no tags,520,0.957,2026-12-28
-bs/35627,262480,de,portal: words differ; pdf: no tags,384,0.967,2026-12-28
-bs/35628,262481,de,portal: words differ; pdf: no tags,496,0.964,2026-12-28
-bs/35629,262482,de,portal: words differ; pdf: no tags,360,0.952,2026-12-28
-bs/35630,262483,de,portal: words differ; pdf: no tags,624,0.957,2026-12-28
-bs/35631,262484,de,portal: words differ; pdf: no tags,400,0.951,2026-12-28
-bs/35632,262485,de,portal: words differ; pdf: no tags,360,0.966,2026-12-28
-bs/35633,262486,de,portal: words differ; pdf: no tags,349,0.953,2026-12-28
-bs/35634,262380,de,portal: words differ; pdf: no tags,221,0.955,2026-12-28
-bs/35635,262343,de,portal: words differ; pdf: no tags,768,0.955,2026-12-28
-bs/35641,262533,de,portal: words differ; pdf: no tags,190,0.947,2026-12-28
+bs/35620,262479,de,portal: words differ; pdf: no tags,512,0.957,2026-12-30
+bs/35627,262480,de,portal: words differ; pdf: no tags,376,0.967,2026-12-30
+bs/35628,262481,de,portal: words differ; pdf: no tags,488,0.964,2026-12-30
+bs/35629,262482,de,portal: words differ; pdf: no tags,352,0.952,2026-12-30
+bs/35630,262483,de,portal: words differ; pdf: no tags,608,0.957,2026-12-30
+bs/35631,262484,de,portal: words differ; pdf: no tags,392,0.951,2026-12-30
+bs/35632,262485,de,portal: words differ; pdf: no tags,352,0.966,2026-12-30
+bs/35633,262486,de,portal: words differ; pdf: no tags,344,0.953,2026-12-30
+bs/35634,262380,de,portal: words differ; pdf: no tags,213,0.955,2026-12-30
+bs/35635,262343,de,portal: words differ; pdf: no tags,720,0.955,2026-12-30
+bs/35641,262533,de,portal: words differ; pdf: no tags,168,0.947,2026-12-30
 bs/35650,262660,de,lexwork,0,1.000,2026-12-28
-bs/35651,262743,de,portal: words differ; pdf: no tags,167,0.964,2026-12-28
+bs/35651,262743,de,portal: words differ; pdf: no tags,88,0.964,2026-12-30
 bs/35652,262718,de,lexwork,0,0.992,2026-12-28
-bs/35653,262663,de,portal: words differ; pdf: no tags,96,0.951,2026-12-28
+bs/35653,262663,de,portal: words differ; pdf: no tags,88,0.951,2026-12-30
 bs/35654,262719,de,lexwork,0,0.982,2026-12-28
 bs/35655,262720,de,lexwork,0,0.992,2026-12-28
-bs/35656,262744,de,portal: words differ; pdf: no tags,80,0.944,2026-12-28
-bs/35657,262745,de,portal: words differ; pdf: no tags,120,0.971,2026-12-28
-bs/35658,262746,de,portal: words differ; pdf: no tags,230,0.944,2026-12-28
-bs/35659,262788,de,portal: words differ; pdf: no tags,128,0.955,2026-12-28
+bs/35656,262744,de,portal: words differ; pdf: no tags,64,0.944,2026-12-30
+bs/35657,262745,de,portal: words differ; pdf: no tags,104,0.971,2026-12-30
+bs/35658,262746,de,portal: words differ; pdf: no tags,192,0.944,2026-12-30
+bs/35659,262788,de,portal: words differ; pdf: no tags,120,0.955,2026-12-30
 bs/3566,240579,de,lexwork,0,0.995,2026-12-28
-bs/35660,262747,de,portal: words differ; pdf: no tags,127,0.957,2026-12-28
-bs/35661,262748,de,portal: words differ; pdf: no tags,140,0.951,2026-12-28
-bs/35662,262749,de,portal: words differ; pdf: no tags,151,0.953,2026-12-28
-bs/35663,262787,de,portal: words differ; pdf: no tags,128,0.967,2026-12-28
-bs/35664,262786,de,portal: words differ; pdf: no tags,108,0.966,2026-12-28
-bs/35665,262785,de,portal: words differ; pdf: no tags,224,0.952,2026-12-28
+bs/35660,262747,de,portal: words differ; pdf: no tags,120,0.957,2026-12-30
+bs/35661,262748,de,portal: words differ; pdf: no tags,120,0.951,2026-12-30
+bs/35662,262749,de,portal: words differ; pdf: no tags,120,0.953,2026-12-30
+bs/35663,262787,de,portal: words differ; pdf: no tags,120,0.967,2026-12-30
+bs/35664,262786,de,portal: words differ; pdf: no tags,96,0.966,2026-12-30
+bs/35665,262785,de,portal: words differ; pdf: no tags,216,0.952,2026-12-30
 bs/35666,262784,de,lexwork,0,0.987,2026-12-28
-bs/35667,262783,de,portal: words differ; pdf: no tags,184,0.980,2026-12-28
-bs/35668,262782,de,portal: words differ; pdf: no tags,192,0.957,2026-12-28
-bs/35669,262790,de,portal: words differ; pdf: no tags,166,0.973,2026-12-28
+bs/35667,262783,de,portal: words differ; pdf: no tags,120,0.980,2026-12-30
+bs/35668,262782,de,portal: words differ; pdf: no tags,184,0.957,2026-12-30
+bs/35669,262790,de,portal: words differ; pdf: no tags,142,0.973,2026-12-30
 bs/35670,262791,de,lexwork,0,1.000,2026-12-28
-bs/35671,262792,de,portal: words differ; pdf: no tags,112,0.983,2026-12-28
-bs/35672,262793,de,portal: words differ; pdf: no tags,117,0.973,2026-12-28
-bs/35674,262830,de,portal: words differ; pdf: no tags,120,0.978,2026-12-28
-bs/35675,262829,de,portal: words differ; pdf: no tags,72,0.943,2026-12-28
-bs/35678,262834,de,portal: words differ; pdf: no tags,128,0.960,2026-12-28
-bs/35679,262835,de,portal: words differ; pdf: no tags,128,0.981,2026-12-28
+bs/35671,262792,de,portal: words differ; pdf: no tags,80,0.983,2026-12-30
+bs/35672,262793,de,portal: words differ; pdf: no tags,104,0.973,2026-12-30
+bs/35674,262830,de,portal: words differ; pdf: no tags,88,0.978,2026-12-30
+bs/35675,262829,de,portal: words differ; pdf: no tags,64,0.943,2026-12-30
+bs/35678,262834,de,portal: words differ; pdf: no tags,120,0.960,2026-12-30
+bs/35679,262835,de,portal: words differ; pdf: no tags,120,0.981,2026-12-30
 bs/3568,240305,de,lexwork,0,0.995,2026-12-28
-bs/35680,262836,de,portal: words differ; pdf: no tags,181,0.964,2026-12-28
-bs/35681,262844,de,portal: words differ; pdf: no tags,176,0.967,2026-12-28
-bs/35682,262845,de,portal: words differ; pdf: no tags,256,0.954,2026-12-28
-bs/35683,262846,de,portal: words differ; pdf: no tags,280,0.962,2026-12-28
-bs/35684,262876,de,portal: words differ; pdf: no tags,215,0.977,2026-12-28
-bs/35685,262877,de,portal: words differ; pdf: no tags,280,0.968,2026-12-28
-bs/35686,262878,de,portal: words differ; pdf: no tags,136,0.950,2026-12-28
-bs/35687,262879,de,portal: words differ; pdf: no tags,416,0.954,2026-12-28
-bs/35688,262880,de,portal: words differ; pdf: no tags,157,0.973,2026-12-28
-bs/35689,262881,de,portal: words differ; pdf: no tags,584,0.974,2026-12-28
-bs/35690,262885,de,portal: words differ; pdf: no tags,480,0.967,2026-12-28
-bs/35691,262886,de,portal: words differ; pdf: no tags,88,0.953,2026-12-28
-bs/35692,262887,de,portal: words differ; pdf: no tags,384,0.971,2026-12-28
+bs/35680,262836,de,portal: words differ; pdf: no tags,152,0.964,2026-12-30
+bs/35681,262844,de,portal: words differ; pdf: no tags,128,0.967,2026-12-30
+bs/35682,262845,de,portal: words differ; pdf: no tags,248,0.954,2026-12-30
+bs/35683,262846,de,portal: words differ; pdf: no tags,272,0.962,2026-12-30
+bs/35684,262876,de,portal: words differ; pdf: no tags,192,0.977,2026-12-30
+bs/35685,262877,de,portal: words differ; pdf: no tags,280,0.968,2026-12-30
+bs/35686,262878,de,portal: words differ; pdf: no tags,120,0.950,2026-12-30
+bs/35687,262879,de,portal: words differ; pdf: no tags,408,0.954,2026-12-30
+bs/35688,262880,de,portal: words differ; pdf: no tags,152,0.973,2026-12-30
+bs/35689,262881,de,portal: words differ; pdf: no tags,576,0.974,2026-12-30
+bs/35690,262885,de,portal: words differ; pdf: no tags,472,0.967,2026-12-30
+bs/35691,262886,de,portal: words differ; pdf: no tags,88,0.953,2026-12-30
+bs/35692,262887,de,portal: words differ; pdf: no tags,384,0.971,2026-12-30
 bs/35693,262888,de,lexwork,0,1.000,2026-12-28
-bs/35694,262902,de,portal: words differ; pdf: no tags,600,0.972,2026-12-28
+bs/35694,262902,de,portal: words differ; pdf: no tags,536,0.972,2026-12-30
 bs/35695,262903,de,lexwork,0,1.000,2026-12-28
 bs/35696,262904,de,lexwork,0,1.000,2026-12-28
-bs/35697,262911,de,portal: words differ; pdf: no tags,568,0.990,2026-12-28
-bs/35698,262912,de,portal: words differ; pdf: no tags,752,0.984,2026-12-28
-bs/35699,263003,de,portal: words differ; pdf: no tags,384,0.965,2026-12-28
-bs/35713,263004,de,portal: words differ; pdf: no tags,316,0.974,2026-12-28
-bs/35714,263005,de,portal: words differ; pdf: no tags,120,0.978,2026-12-28
-bs/35715,263006,de,portal: words differ; pdf: no tags,232,0.967,2026-12-28
-bs/35716,263007,de,portal: words differ; pdf: no tags,84,0.969,2026-12-28
-bs/35717,263008,de,portal: words differ; pdf: no tags,416,0.978,2026-12-28
-bs/35718,263105,de,portal: words differ; pdf: no tags,264,0.981,2026-12-28
-bs/35719,263106,de,portal: words differ; pdf: no tags,176,0.977,2026-12-28
+bs/35697,262911,de,portal: words differ; pdf: no tags,552,0.990,2026-12-30
+bs/35698,262912,de,portal: words differ; pdf: no tags,720,0.984,2026-12-30
+bs/35699,263003,de,portal: words differ; pdf: no tags,320,0.965,2026-12-30
+bs/35713,263004,de,portal: words differ; pdf: no tags,272,0.974,2026-12-30
+bs/35714,263005,de,portal: words differ; pdf: no tags,104,0.978,2026-12-30
+bs/35715,263006,de,portal: words differ; pdf: no tags,224,0.967,2026-12-30
+bs/35716,263007,de,portal: words differ; pdf: no tags,80,0.969,2026-12-30
+bs/35717,263008,de,portal: words differ; pdf: no tags,400,0.978,2026-12-30
+bs/35718,263105,de,portal: words differ; pdf: no tags,256,0.981,2026-12-30
+bs/35719,263106,de,portal: words differ; pdf: no tags,168,0.977,2026-12-30
 bs/3572,240556,de,lexwork,0,0.992,2026-12-28
-bs/35720,263107,de,portal: words differ; pdf: no tags,64,0.969,2026-12-28
-bs/35721,263108,de,portal: words differ; pdf: no tags,1759,0.957,2026-12-28
-bs/35722,263109,de,portal: words differ; pdf: no tags,268,0.973,2026-12-28
-bs/35723,263110,de,portal: words differ; pdf: no tags,240,0.979,2026-12-28
-bs/35724,263111,de,portal: words differ; pdf: no tags,408,0.980,2026-12-28
-bs/35725,263179,de,portal: words differ; pdf: no tags,200,0.969,2026-12-28
-bs/35727,263180,de,portal: words differ; pdf: no tags,120,0.977,2026-12-28
-bs/35728,263181,de,portal: words differ; pdf: no tags,168,0.975,2026-12-28
-bs/35729,263182,de,portal: words differ; pdf: no tags,264,0.976,2026-12-28
-bs/35730,263183,de,portal: words differ; pdf: no tags,1224,0.984,2026-12-28
-bs/35731,263184,de,portal: words differ; pdf: no tags,256,0.976,2026-12-28
-bs/35732,263185,de,portal: words differ; pdf: no tags,256,0.980,2026-12-28
-bs/35735,263198,de,portal: words differ; pdf: no tags,144,0.971,2026-12-28
-bs/35736,263199,de,portal: words differ; pdf: no tags,344,0.981,2026-12-28
-bs/35737,263200,de,portal: words differ; pdf: no tags,640,0.980,2026-12-28
-bs/35738,263201,de,portal: words differ; pdf: no tags,304,0.978,2026-12-28
-bs/35739,263202,de,portal: words differ; pdf: no tags,360,0.965,2026-12-28
+bs/35720,263107,de,portal: words differ; pdf: no tags,64,0.969,2026-12-30
+bs/35721,263108,de,portal: words differ; pdf: no tags,1728,0.957,2026-12-30
+bs/35722,263109,de,portal: words differ; pdf: no tags,248,0.973,2026-12-30
+bs/35723,263110,de,portal: words differ; pdf: no tags,232,0.979,2026-12-30
+bs/35724,263111,de,portal: words differ; pdf: no tags,384,0.980,2026-12-30
+bs/35725,263179,de,portal: words differ; pdf: no tags,200,0.969,2026-12-30
+bs/35727,263180,de,portal: words differ; pdf: no tags,112,0.977,2026-12-30
+bs/35728,263181,de,portal: words differ; pdf: no tags,160,0.975,2026-12-30
+bs/35729,263182,de,portal: words differ; pdf: no tags,256,0.976,2026-12-30
+bs/35730,263183,de,portal: words differ; pdf: no tags,1168,0.984,2026-12-30
+bs/35731,263184,de,portal: words differ; pdf: no tags,240,0.976,2026-12-30
+bs/35732,263185,de,portal: words differ; pdf: no tags,248,0.980,2026-12-30
+bs/35735,263198,de,portal: words differ; pdf: no tags,136,0.971,2026-12-30
+bs/35736,263199,de,portal: words differ; pdf: no tags,288,0.981,2026-12-30
+bs/35737,263200,de,portal: words differ; pdf: no tags,624,0.980,2026-12-30
+bs/35738,263201,de,portal: words differ; pdf: no tags,288,0.978,2026-12-30
+bs/35739,263202,de,portal: words differ; pdf: no tags,360,0.965,2026-12-30
 bs/3574,240351,de,lexwork,0,0.997,2026-12-28
-bs/35743,263661,de,portal: words differ; pdf: no tags,1918,0.974,2026-12-28
-bs/35746,263662,de,portal: words differ; pdf: no tags,648,0.978,2026-12-28
-bs/35747,263674,de,portal: words differ; pdf: no tags,184,0.960,2026-12-28
-bs/35748,263675,de,portal: words differ; pdf: no tags,304,0.978,2026-12-28
-bs/35749,263676,de,portal: words differ; pdf: no tags,112,0.979,2026-12-28
-bs/35750,263716,de,portal: words differ; pdf: no tags,448,0.982,2026-12-28
-bs/35751,263717,de,portal: words differ; pdf: no tags,576,0.981,2026-12-28
-bs/35752,263718,de,portal: words differ; pdf: no tags,236,0.979,2026-12-28
-bs/35753,263719,de,portal: words differ; pdf: no tags,712,0.976,2026-12-28
-bs/35754,263720,de,portal: words differ; pdf: no tags,512,0.979,2026-12-28
-bs/35755,263728,de,portal: words differ; pdf: no tags,276,0.984,2026-12-28
-bs/35756,263729,de,portal: words differ; pdf: no tags,240,0.977,2026-12-28
-bs/35757,263730,de,portal: words differ; pdf: no tags,432,0.975,2026-12-28
-bs/35758,263731,de,portal: other date; pdf: no tags,134,0.978,2026-12-28
+bs/35743,263661,de,portal: words differ; pdf: no tags,1856,0.974,2026-12-30
+bs/35746,263662,de,portal: words differ; pdf: no tags,648,0.978,2026-12-30
+bs/35747,263674,de,portal: words differ; pdf: no tags,176,0.960,2026-12-30
+bs/35748,263675,de,portal: words differ; pdf: no tags,264,0.978,2026-12-30
+bs/35749,263676,de,portal: words differ; pdf: no tags,104,0.979,2026-12-30
+bs/35750,263716,de,portal: words differ; pdf: no tags,440,0.982,2026-12-30
+bs/35751,263717,de,portal: words differ; pdf: no tags,560,0.981,2026-12-30
+bs/35752,263718,de,portal: words differ; pdf: no tags,232,0.979,2026-12-30
+bs/35753,263719,de,portal: words differ; pdf: no tags,688,0.976,2026-12-30
+bs/35754,263720,de,portal: words differ; pdf: no tags,504,0.979,2026-12-30
+bs/35755,263728,de,portal: words differ; pdf: no tags,256,0.984,2026-12-30
+bs/35756,263729,de,portal: words differ; pdf: no tags,216,0.977,2026-12-30
+bs/35757,263730,de,portal: words differ; pdf: no tags,424,0.975,2026-12-30
+bs/35758,263731,de,portal: other date; pdf: no tags,134,0.978,2026-12-30
 bs/3576,240586,de,lexwork,0,0.996,2026-12-28
-bs/35760,263768,de,portal: words differ; pdf: no tags,96,0.981,2026-12-28
-bs/35761,263767,de,portal: words differ; pdf: no tags,168,0.982,2026-12-28
-bs/35762,263766,de,portal: words differ; pdf: no tags,176,0.983,2026-12-28
-bs/35763,263765,de,portal: words differ; pdf: no tags,88,0.970,2026-12-28
-bs/35764,263764,de,portal: words differ; pdf: no tags,200,0.971,2026-12-28
-bs/35765,263763,de,portal: words differ; pdf: no tags,143,0.962,2026-12-28
-bs/35766,263772,de,portal: words differ; pdf: no tags,592,0.978,2026-12-28
-bs/35767,263771,de,portal: words differ; pdf: no tags,672,0.981,2026-12-28
-bs/35768,263775,de,portal: words differ; pdf: no tags,636,0.978,2026-12-28
-bs/35770,263784,de,portal: words differ; pdf: no tags,632,0.980,2026-12-28
-bs/35771,263785,de,portal: words differ; pdf: no tags,544,0.976,2026-12-28
-bs/35772,263786,de,portal: words differ; pdf: no tags,440,0.980,2026-12-28
-bs/35773,263787,de,portal: words differ; pdf: no tags,325,0.977,2026-12-28
-bs/35774,263788,de,portal: words differ; pdf: no tags,196,0.970,2026-12-28
-bs/35775,263789,de,portal: words differ; pdf: no tags,686,0.978,2026-12-28
-bs/35776,263810,de,portal: words differ; pdf: no tags,372,0.966,2026-12-28
-bs/35777,263790,de,portal: words differ; pdf: no tags,264,0.979,2026-12-28
-bs/35778,263791,de,portal: words differ; pdf: no tags,348,0.964,2026-12-28
-bs/35779,263792,de,portal: words differ; pdf: no tags,968,0.980,2026-12-28
-bs/35782,263822,de,portal: words differ; pdf: no tags,312,0.981,2026-12-28
-bs/35783,263823,de,portal: words differ; pdf: no tags,592,0.974,2026-12-28
-bs/35784,263824,de,portal: words differ; pdf: no tags,200,0.978,2026-12-28
-bs/35785,263825,de,portal: words differ; pdf: no tags,240,0.976,2026-12-28
-bs/35786,263826,de,portal: words differ; pdf: no tags,125,0.966,2026-12-28
-bs/35788,263842,de,portal: words differ; pdf: no tags,352,0.982,2026-12-28
-bs/35789,263837,de,portal: words differ; pdf: no tags,208,0.982,2026-12-28
-bs/35790,263838,de,portal: words differ; pdf: no tags,280,0.978,2026-12-28
-bs/35791,263839,de,portal: words differ; pdf: no tags,152,0.976,2026-12-28
-bs/35792,263844,de,portal: words differ; pdf: no tags,285,0.975,2026-12-28
-bs/35793,263845,de,portal: words differ; pdf: no tags,150,0.977,2026-12-28
-bs/35794,263846,de,portal: words differ; pdf: no tags,204,0.976,2026-12-28
-bs/35795,263847,de,portal: words differ; pdf: no tags,232,0.966,2026-12-28
-bs/35796,263848,de,portal: words differ; pdf: no tags,360,0.980,2026-12-28
-bs/35797,263849,de,portal: words differ; pdf: no tags,805,0.978,2026-12-28
-bs/35798,263850,de,portal: words differ; pdf: no tags,215,0.978,2026-12-28
-bs/35799,263851,de,portal: words differ; pdf: no tags,292,0.974,2026-12-28
-bs/35803,263969,de,portal: words differ; pdf: no tags,852,0.975,2026-12-28
+bs/35760,263768,de,portal: words differ; pdf: no tags,96,0.981,2026-12-30
+bs/35761,263767,de,portal: words differ; pdf: no tags,168,0.982,2026-12-30
+bs/35762,263766,de,portal: words differ; pdf: no tags,176,0.983,2026-12-30
+bs/35763,263765,de,portal: words differ; pdf: no tags,88,0.970,2026-12-30
+bs/35764,263764,de,portal: words differ; pdf: no tags,200,0.971,2026-12-30
+bs/35765,263763,de,portal: words differ; pdf: no tags,143,0.962,2026-12-30
+bs/35766,263772,de,portal: words differ; pdf: no tags,576,0.978,2026-12-30
+bs/35767,263771,de,portal: words differ; pdf: no tags,664,0.981,2026-12-30
+bs/35768,263775,de,portal: words differ; pdf: no tags,624,0.978,2026-12-30
+bs/35770,263784,de,portal: words differ; pdf: no tags,608,0.980,2026-12-30
+bs/35771,263785,de,portal: words differ; pdf: no tags,528,0.976,2026-12-30
+bs/35772,263786,de,portal: words differ; pdf: no tags,432,0.980,2026-12-30
+bs/35773,263787,de,portal: words differ; pdf: no tags,304,0.977,2026-12-30
+bs/35774,263788,de,portal: words differ; pdf: no tags,192,0.970,2026-12-30
+bs/35775,263789,de,portal: words differ; pdf: no tags,664,0.978,2026-12-30
+bs/35776,263810,de,portal: words differ; pdf: no tags,352,0.966,2026-12-30
+bs/35777,263790,de,portal: words differ; pdf: no tags,240,0.979,2026-12-30
+bs/35778,263791,de,portal: words differ; pdf: no tags,336,0.964,2026-12-30
+bs/35779,263792,de,portal: words differ; pdf: no tags,944,0.980,2026-12-30
+bs/35782,263822,de,portal: words differ; pdf: no tags,304,0.981,2026-12-30
+bs/35783,263823,de,portal: words differ; pdf: no tags,584,0.974,2026-12-30
+bs/35784,263824,de,portal: words differ; pdf: no tags,192,0.978,2026-12-30
+bs/35785,263825,de,portal: words differ; pdf: no tags,240,0.976,2026-12-30
+bs/35786,263826,de,portal: words differ; pdf: no tags,112,0.966,2026-12-30
+bs/35788,263842,de,portal: words differ; pdf: no tags,328,0.982,2026-12-30
+bs/35789,263837,de,portal: words differ; pdf: no tags,192,0.982,2026-12-30
+bs/35790,263838,de,portal: words differ; pdf: no tags,272,0.978,2026-12-30
+bs/35791,263839,de,portal: words differ; pdf: no tags,128,0.976,2026-12-30
+bs/35792,263844,de,portal: words differ; pdf: no tags,256,0.975,2026-12-30
+bs/35793,263845,de,portal: words differ; pdf: no tags,144,0.977,2026-12-30
+bs/35794,263846,de,portal: words differ; pdf: no tags,160,0.976,2026-12-30
+bs/35795,263847,de,portal: words differ; pdf: no tags,216,0.966,2026-12-30
+bs/35796,263848,de,portal: words differ; pdf: no tags,320,0.980,2026-12-30
+bs/35797,263849,de,portal: words differ; pdf: no tags,776,0.978,2026-12-30
+bs/35798,263850,de,portal: words differ; pdf: no tags,208,0.978,2026-12-30
+bs/35799,263851,de,portal: words differ; pdf: no tags,280,0.974,2026-12-30
+bs/35803,263969,de,portal: words differ; pdf: no tags,832,0.975,2026-12-30
 bs/3581,240356,de,lexwork,0,0.996,2026-12-28
 bs/3584,240668,de,lexwork,0,0.995,2026-12-28
 bs/3586,245221,de,lexwork,8,0.996,2026-12-28
@@ -523,20 +523,20 @@ bs/3603,253929,de,lexwork,0,0.997,2026-12-28
 bs/3607,240459,de,lexwork,0,0.995,2026-12-28
 bs/3609,240192,de,lexwork,0,0.996,2026-12-28
 bs/3613,240619,de,lexwork,0,0.990,2026-12-28
-bs/3615,240422,de,portal: words differ; pdf: no tags,128,0.996,2026-12-28
+bs/3615,240422,de,portal: words differ; pdf: no tags,96,0.996,2026-12-30
 bs/3618,240467,de,lexwork,16,0.995,2026-12-28
 bs/3620,257125,de,lexwork,0,0.995,2026-12-28
 bs/3623,251582,de,lexwork,0,0.992,2026-12-28
 bs/3626,240653,de,lexwork,0,0.996,2026-12-28
-bs/3629,240523,de,portal: words differ; pdf: no tags,208,0.995,2026-12-28
+bs/3629,240523,de,portal: words differ; pdf: no tags,200,0.995,2026-12-30
 bs/3631,240638,de,lexwork,0,0.998,2026-12-28
 bs/3632,240651,de,lexwork,0,0.995,2026-12-28
-bs/3635,246828,de,portal: words differ; pdf: no tags,96,0.997,2026-12-28
+bs/3635,246828,de,portal: words differ; pdf: no tags,64,0.997,2026-12-30
 bs/3637,240309,de,lexwork,0,0.994,2026-12-28
 bs/3644,240326,de,lexwork,8,0.991,2026-12-28
 bs/3649,240424,de,lexwork,0,0.994,2026-12-28
 bs/3657,240717,de,lexwork,0,0.993,2026-12-28
-bs/3658,249094,de,portal: words differ; pdf: no tags,1056,0.988,2026-12-28
+bs/3658,249094,de,portal: words differ; pdf: no tags,1006,0.988,2026-12-30
 bs/3662,240634,de,lexwork,0,0.997,2026-12-28
 bs/3667,240421,de,lexwork,0,0.994,2026-12-28
 bs/3669,240320,de,lexwork,0,0.997,2026-12-28
@@ -547,7 +547,7 @@ bs/3680,249092,de,lexwork,0,0.995,2026-12-28
 bs/3682,240757,de,lexwork,0,0.993,2026-12-28
 bs/3683,240313,de,lexwork,0,0.996,2026-12-28
 bs/3685,240475,de,lexwork,0,0.991,2026-12-28
-bs/3695,257122,de,portal: words differ; pdf: no tags,2608,0.998,2026-12-28
+bs/3695,257122,de,portal: words differ; pdf: no tags,2528,0.998,2026-12-30
 bs/3701,240243,de,lexwork,0,0.993,2026-12-28
 bs/3702,240734,de,lexwork,0,0.997,2026-12-28
 bs/3703,240245,de,lexwork,16,0.998,2026-12-28
@@ -555,14 +555,14 @@ bs/3705,258883,de,lexwork,0,0.997,2026-12-28
 bs/3707,240401,de,lexwork,0,0.991,2026-12-28
 bs/3713,240393,de,lexwork,0,0.982,2026-12-28
 bs/3719,241731,de,lexwork,0,0.994,2026-12-28
-bs/3722,240492,de,portal: words differ; pdf: no tags,48,0.994,2026-12-28
+bs/3722,240492,de,portal: words differ; pdf: no tags,32,0.994,2026-12-30
 bs/3728,240765,de,lexwork,0,0.996,2026-12-28
 bs/3729,240756,de,lexwork,0,0.996,2026-12-28
 bs/3731,240618,de,lexwork,0,0.997,2026-12-28
 bs/3734,240594,de,lexwork,0,0.994,2026-12-28
-bs/3736,240344,de,portal: words differ; pdf: no tags,248,0.998,2026-12-28
+bs/3736,240344,de,portal: words differ; pdf: no tags,248,0.998,2026-12-30
 bs/3739,258860,de,lexwork,0,0.996,2026-12-28
-bs/3744,250190,de,portal: words differ; pdf: no tags,168,0.997,2026-12-28
+bs/3744,250190,de,portal: words differ; pdf: no tags,168,0.997,2026-12-30
 bs/3746,240221,de,lexwork,0,0.998,2026-12-28
 bs/3749,240451,de,lexwork,0,0.997,2026-12-28
 bs/3752,240603,de,lexwork,0,0.993,2026-12-28
@@ -570,7 +570,7 @@ bs/3755,240687,de,lexwork,0,0.989,2026-12-28
 bs/3757,240525,de,lexwork,0,0.997,2026-12-28
 bs/3760,240519,de,lexwork,0,0.997,2026-12-28
 bs/3764,240518,de,lexwork,0,0.996,2026-12-28
-bs/3766,240450,de,portal: words differ; pdf: no tags,56,0.997,2026-12-28
+bs/3766,240450,de,portal: words differ; pdf: no tags,56,0.997,2026-12-30
 bs/3769,240540,de,lexwork,0,0.995,2026-12-28
 bs/3770,259699,de,lexwork,0,0.996,2026-12-28
 bs/3773,255028,de,lexwork,0,0.975,2026-12-28
@@ -582,7 +582,7 @@ bs/3793,240521,de,lexwork,0,0.998,2026-12-28
 bs/3796,240496,de,lexwork,0,0.988,2026-12-28
 bs/3798,240704,de,lexwork,8,0.995,2026-12-28
 bs/3802,240232,de,lexwork,0,0.990,2026-12-28
-bs/3807,240331,de,portal: words differ; pdf: no tags,48,0.998,2026-12-28
+bs/3807,240331,de,portal: words differ; pdf: no tags,40,0.998,2026-12-30
 bs/3820,240181,de,lexwork,0,0.994,2026-12-28
 bs/3823,240433,de,lexwork,0,0.996,2026-12-28
 bs/3825,240495,de,lexwork,0,0.996,2026-12-28
@@ -591,7 +591,7 @@ bs/3829,254020,de,lexwork,16,0.992,2026-12-28
 bs/3835,240173,de,lexwork,0,0.996,2026-12-28
 bs/3838,240335,de,lexwork,0,0.992,2026-12-28
 bs/3841,240771,de,lexwork,0,0.999,2026-12-28
-bs/3843,258453,de,portal: words differ; pdf: no tags,32,0.996,2026-12-28
+bs/3843,258453,de,portal: words differ; pdf: no tags,32,0.996,2026-12-30
 bs/3845,240780,de,lexwork,0,0.991,2026-12-28
 bs/3847,245220,de,lexwork,0,0.994,2026-12-28
 bs/3852,240759,de,lexwork,0,0.996,2026-12-28
@@ -603,15 +603,15 @@ bs/3864,240355,de,lexwork,0,0.994,2026-12-28
 bs/3866,240336,de,lexwork,8,0.998,2026-12-28
 bs/3869,240334,de,lexwork,0,0.998,2026-12-28
 bs/3872,240718,de,lexwork,0,0.994,2026-12-28
-bs/3877,256450,de,portal: no structured text; pdf: words differ,0,0.000,2026-12-28
+bs/3877,256450,de,portal: no structured text; pdf: articles not tagged,0,0.000,2026-12-30
 bs/3918,240616,de,lexwork,0,0.998,2026-12-28
 bs/3920,240337,de,lexwork,0,0.993,2026-12-28
-bs/3924,240441,de,portal: words differ; pdf: no tags,0,0.998,2026-12-28
+bs/3924,240441,de,portal: words differ; pdf: no tags,0,0.998,2026-12-30
 bs/3929,240425,de,lexwork,0,0.998,2026-12-28
 bs/3931,240621,de,lexwork,0,0.998,2026-12-28
 bs/3935,258861,de,lexwork,0,0.997,2026-12-28
 bs/3945,240543,de,lexwork,0,0.996,2026-12-28
-bs/3949,240566,de,portal: words differ; pdf: no tags,72,0.995,2026-12-28
+bs/3949,240566,de,portal: words differ; pdf: no tags,72,0.995,2026-12-30
 bs/3953,240581,de,lexwork,0,0.996,2026-12-28
 bs/3956,254467,de,lexwork,0,0.997,2026-12-28
 bs/3958,240418,de,lexwork,0,0.997,2026-12-28
@@ -626,7 +626,7 @@ bs/4011,240172,de,lexwork,0,0.994,2026-12-28
 bs/4015,240170,de,lexwork,0,0.996,2026-12-28
 bs/4017,240237,de,lexwork,0,0.996,2026-12-28
 bs/4020,240688,de,lexwork,0,0.988,2026-12-28
-bs/4022,240623,de,portal: words differ; pdf: no tags,181,0.994,2026-12-28
+bs/4022,240623,de,portal: words differ; pdf: no tags,181,0.994,2026-12-30
 bs/4030,240302,de,lexwork,8,0.996,2026-12-28
 bs/4032,240391,de,lexwork,0,0.998,2026-12-28
 bs/4034,253298,de,lexwork,16,0.996,2026-12-28
@@ -650,12 +650,12 @@ bs/4106,240308,de,lexwork,0,0.996,2026-12-28
 bs/4114,240374,de,lexwork,0,0.993,2026-12-28
 bs/4119,240368,de,lexwork,0,0.994,2026-12-28
 bs/4123,240233,de,lexwork,0,0.995,2026-12-28
-bs/4126,261685,de,portal: words differ; pdf: no tags,224,0.996,2026-12-28
+bs/4126,261685,de,portal: words differ; pdf: no tags,216,0.996,2026-12-30
 bs/4137,240273,de,lexwork,0,0.993,2026-12-28
 bs/4140,240347,de,lexwork,0,0.998,2026-12-28
 bs/4144,240399,de,lexwork,0,0.994,2026-12-28
-bs/4149,240666,de,portal: words differ; pdf: no tags,117,0.999,2026-12-28
-bs/4165,255699,de,portal: words differ; pdf: no tags,72,0.996,2026-12-28
+bs/4149,240666,de,portal: words differ; pdf: no tags,112,0.999,2026-12-30
+bs/4165,255699,de,portal: words differ; pdf: no tags,64,0.996,2026-12-30
 bs/4187,240474,de,lexwork,0,0.993,2026-12-28
 bs/4189,240354,de,lexwork,0,0.991,2026-12-28
 bs/4191,240577,de,lexwork,0,0.998,2026-12-28
@@ -665,9 +665,9 @@ bs/4200,240265,de,lexwork,0,0.998,2026-12-28
 bs/4209,240712,de,lexwork,0,0.998,2026-12-28
 bs/4212,250417,de,lexwork,0,0.995,2026-12-28
 bs/4217,240318,de,lexwork,0,0.989,2026-12-28
-bs/4219,240681,de,portal: words differ; pdf: no tags,16,0.996,2026-12-28
+bs/4219,240681,de,portal: words differ; pdf: no tags,16,0.996,2026-12-30
 bs/4225,240620,de,lexwork,0,0.993,2026-12-28
-bs/4226,240562,de,portal: words differ; pdf: no tags,29,0.993,2026-12-28
+bs/4226,240562,de,portal: words differ; pdf: no tags,29,0.993,2026-12-30
 bs/4227,240517,de,lexwork,0,0.998,2026-12-28
 bs/4228,240527,de,lexwork,0,0.994,2026-12-28
 bs/4229,240574,de,lexwork,0,0.998,2026-12-28
@@ -681,7 +681,7 @@ bs/4241,240677,de,lexwork,0,0.992,2026-12-28
 bs/4247,240247,de,lexwork,0,0.998,2026-12-28
 bs/4249,240415,de,lexwork,0,0.995,2026-12-28
 bs/4252,261832,de,lexwork,0,0.997,2026-12-28
-bs/4257,241427,de,portal: words differ; pdf: no tags,88,0.996,2026-12-28
+bs/4257,241427,de,portal: words differ; pdf: no tags,88,0.996,2026-12-30
 bs/4267,240744,de,lexwork,0,0.997,2026-12-28
 bs/4273,240328,de,lexwork,0,0.995,2026-12-28
 bs/4276,240306,de,lexwork,0,0.989,2026-12-28
@@ -692,7 +692,7 @@ bs/4292,240783,de,lexwork,0,0.991,2026-12-28
 bs/4299,240720,de,lexwork,0,0.992,2026-12-28
 bs/4303,240546,de,lexwork,0,0.997,2026-12-28
 bs/4307,260256,de,lexwork,0,0.992,2026-12-28
-bs/4315,240716,de,portal: words differ; pdf: no tags,228,0.995,2026-12-28
+bs/4315,240716,de,portal: words differ; pdf: no tags,204,0.995,2026-12-30
 bs/4317,240694,de,lexwork,0,0.993,2026-12-28
 bs/4319,240460,de,lexwork,8,0.994,2026-12-28
 bs/4321,240529,de,lexwork,0,0.995,2026-12-28
@@ -715,7 +715,7 @@ bs/4378,240559,de,lexwork,0,0.999,2026-12-28
 bs/4381,240457,de,lexwork,0,0.995,2026-12-28
 bs/4388,240432,de,lexwork,0,0.998,2026-12-28
 bs/4389,240167,de,lexwork,0,0.998,2026-12-28
-bs/4392,240772,de,portal: words differ; pdf: no tags,416,0.996,2026-12-28
+bs/4392,240772,de,portal: words differ; pdf: no tags,408,0.996,2026-12-30
 bs/4394,245347,de,lexwork,0,0.995,2026-12-28
 bs/4397,240471,de,lexwork,0,0.993,2026-12-28
 bs/4399,240602,de,lexwork,0,0.994,2026-12-28
@@ -728,7 +728,7 @@ bs/4427,240343,de,lexwork,0,0.995,2026-12-28
 bs/4430,240416,de,lexwork,0,0.994,2026-12-28
 bs/4432,240410,de,lexwork,0,0.995,2026-12-28
 bs/4434,248933,de,lexwork,0,0.996,2026-12-28
-bs/4437,240211,de,portal: words differ; pdf: no tags,452,0.994,2026-12-28
+bs/4437,240211,de,portal: words differ; pdf: no tags,430,0.994,2026-12-30
 bs/4448,260806,de,lexwork,0,0.997,2026-12-28
 bs/4452,240458,de,lexwork,0,0.996,2026-12-28
 bs/4457,240217,de,lexwork,0,0.998,2026-12-28
@@ -738,7 +738,7 @@ bs/4472,240224,de,lexwork,0,0.992,2026-12-28
 bs/4479,251036,de,lexwork,0,0.997,2026-12-28
 bs/4481,240732,de,lexwork,0,0.995,2026-12-28
 bs/4483,240724,de,lexwork,0,0.994,2026-12-28
-bs/4486,240186,de,portal: words differ; pdf: no tags,102,0.996,2026-12-28
+bs/4486,240186,de,portal: words differ; pdf: no tags,96,0.996,2026-12-30
 bs/4499,240234,de,lexwork,0,0.997,2026-12-28
 bs/4505,240348,de,lexwork,0,0.995,2026-12-28
 bs/4506,240649,de,lexwork,0,0.994,2026-12-28
@@ -746,26 +746,26 @@ bs/4507,240274,de,lexwork,0,0.995,2026-12-28
 bs/4510,240182,de,lexwork,0,0.999,2026-12-28
 bs/4512,240763,de,lexwork,0,0.997,2026-12-28
 bs/4515,240509,de,lexwork,0,0.997,2026-12-28
-bs/4518,240745,de,portal: words differ; pdf: no tags,536,0.996,2026-12-28
+bs/4518,240745,de,portal: words differ; pdf: no tags,536,0.996,2026-12-30
 bs/4523,240307,de,lexwork,0,0.993,2026-12-28
 bs/4525,240790,de,lexwork,0,0.989,2026-12-28
 bs/4527,245330,de,lexwork,8,0.992,2026-12-28
 bs/4532,240414,de,lexwork,0,0.998,2026-12-28
 bs/4536,240376,de,lexwork,0,0.996,2026-12-28
-bs/4537,240584,de,portal: words differ; pdf: no tags,29,0.998,2026-12-28
+bs/4537,240584,de,portal: words differ; pdf: no tags,20,0.998,2026-12-30
 bs/4538,257123,de,lexwork,0,0.996,2026-12-28
 bs/4544,240695,de,lexwork,0,0.990,2026-12-28
 bs/4545,240478,de,lexwork,0,0.993,2026-12-28
 bs/4548,240600,de,lexwork,0,0.996,2026-12-28
 bs/4551,240455,de,lexwork,24,0.997,2026-12-28
 bs/4552,240279,de,lexwork,0,1.000,2026-12-28
-bs/4554,258043,de,portal: words differ; pdf: no tags,88,0.996,2026-12-28
+bs/4554,258043,de,portal: words differ; pdf: no tags,80,0.996,2026-12-30
 bs/4558,240592,de,lexwork,0,0.998,2026-12-28
 bs/4560,240567,de,lexwork,0,0.998,2026-12-28
 bs/4568,240561,de,lexwork,0,0.993,2026-12-28
-bs/4571,240329,de,portal: words differ; pdf: no tags,1876,0.995,2026-12-28
-bs/4572,258836,de,portal: words differ; pdf: no tags,1048,0.999,2026-12-28
-bs/4577,259279,de,portal: words differ; pdf: no tags,1104,0.998,2026-12-28
+bs/4571,240329,de,portal: words differ; pdf: no tags,1885,0.993,2026-12-30
+bs/4572,258836,de,portal: words differ; pdf: no tags,1032,0.999,2026-12-30
+bs/4577,259279,de,portal: words differ; pdf: no tags,1000,0.998,2026-12-30
 bs/4582,240363,de,lexwork,0,0.999,2026-12-28
 bs/4585,240570,de,lexwork,8,0.992,2026-12-28
 bs/4586,240667,de,lexwork,0,0.994,2026-12-28
@@ -784,7 +784,7 @@ bs/4618,258931,de,lexwork,0,0.992,2026-12-28
 bs/4619,240611,de,lexwork,0,0.996,2026-12-28
 bs/4621,240241,de,lexwork,0,0.995,2026-12-28
 bs/4624,240610,de,lexwork,0,0.992,2026-12-28
-bs/4625,240622,de,portal: words differ; pdf: no tags,821,0.996,2026-12-28
+bs/4625,240622,de,portal: words differ; pdf: no tags,813,0.996,2026-12-30
 bs/4629,240426,de,lexwork,0,0.997,2026-12-28
 bs/4632,259940,de,lexwork,0,0.993,2026-12-28
 bs/4635,260594,de,lexwork,0,0.999,2026-12-28
@@ -794,17 +794,17 @@ bs/4643,253935,de,lexwork,0,0.998,2026-12-28
 bs/4648,240316,de,lexwork,0,0.996,2026-12-28
 bs/4649,261384,de,lexwork,0,0.991,2026-12-28
 bs/4654,240642,de,lexwork,0,0.998,2026-12-28
-bs/4658,250191,de,portal: words differ; pdf: no tags,302,0.995,2026-12-28
+bs/4658,250191,de,portal: words differ; pdf: no tags,288,0.995,2026-12-30
 bs/4663,240339,de,lexwork,0,0.991,2026-12-28
 bs/4664,240369,de,lexwork,0,0.996,2026-12-28
 bs/4671,261686,de,lexwork,0,0.995,2026-12-28
-bs/4675,240733,de,portal: words differ; pdf: no tags,143,0.997,2026-12-28
+bs/4675,240733,de,portal: words differ; pdf: no tags,120,0.997,2026-12-30
 bs/4680,240670,de,lexwork,0,0.997,2026-12-28
 bs/4681,240219,de,lexwork,0,0.998,2026-12-28
 bs/4685,254469,de,lexwork,16,0.995,2026-12-28
 bs/4687,240671,de,lexwork,0,0.998,2026-12-28
-bs/4688,240689,de,portal: words differ; pdf: no tags,16,0.998,2026-12-28
-bs/4689,257119,de,portal: words differ; pdf: no tags,12,0.999,2026-12-28
+bs/4688,240689,de,portal: words differ; pdf: no tags,16,0.998,2026-12-30
+bs/4689,257119,de,portal: words differ; pdf: no tags,12,0.999,2026-12-30
 bs/4690,240515,de,lexwork,16,0.997,2026-12-28
 bs/4692,240512,de,lexwork,0,0.996,2026-12-28
 bs/4693,240672,de,lexwork,0,0.996,2026-12-28
@@ -818,7 +818,7 @@ bs/4710,240798,de,lexwork,0,0.996,2026-12-28
 bs/4712,245218,de,lexwork,0,0.997,2026-12-28
 bs/4714,240803,de,lexwork,0,0.997,2026-12-28
 bs/4718,240796,de,lexwork,0,0.993,2026-12-28
-bs/4720,240805,de,portal: words differ; pdf: no tags,1228,0.955,2026-12-28
+bs/4720,240805,de,portal: words differ; pdf: no tags,1124,0.955,2026-12-30
 bs/4722,263610,de,lexwork,0,0.994,2026-12-28
 bs/4726,240797,de,lexwork,0,0.996,2026-12-28
 bs/4732,240807,de,lexwork,8,0.997,2026-12-28
@@ -846,9 +846,9 @@ bs/4782,240957,de,lexwork,0,0.993,2026-12-28
 bs/4784,240970,de,lexwork,0,0.995,2026-12-28
 bs/4786,240968,de,lexwork,0,0.994,2026-12-28
 bs/4787,240969,de,lexwork,0,0.991,2026-12-28
-bs/4790,245711,de,portal: words differ; pdf: no tags,54,0.996,2026-12-28
-bs/4793,240972,de,portal: words differ; pdf: no tags,221,0.997,2026-12-28
-bs/4795,254021,de,portal: words differ; pdf: no tags,232,0.996,2026-12-28
+bs/4790,245711,de,portal: words differ; pdf: no tags,54,0.996,2026-12-30
+bs/4793,240972,de,portal: words differ; pdf: no tags,192,0.990,2026-12-30
+bs/4795,254021,de,portal: words differ; pdf: no tags,248,0.983,2026-12-30
 bs/4796,240976,de,lexwork,0,0.994,2026-12-28
 bs/4797,240977,de,lexwork,0,0.994,2026-12-28
 bs/4798,258959,de,lexwork,0,0.978,2026-12-28
@@ -860,7 +860,7 @@ bs/4806,240942,de,lexwork,8,0.996,2026-12-28
 bs/4809,240917,de,lexwork,0,0.994,2026-12-28
 bs/4812,240914,de,lexwork,0,0.993,2026-12-28
 bs/4814,249079,de,lexwork,0,0.992,2026-12-28
-bs/4815,263607,de,portal: words differ; pdf: no tags,72,0.998,2026-12-28
+bs/4815,263607,de,portal: words differ; pdf: no tags,56,0.998,2026-12-30
 bs/4821,240947,de,lexwork,0,0.994,2026-12-28
 bs/4823,240906,de,lexwork,8,0.994,2026-12-28
 bs/4825,240950,de,lexwork,0,0.991,2026-12-28
@@ -870,7 +870,7 @@ bs/4833,240933,de,lexwork,0,0.992,2026-12-28
 bs/4835,240945,de,lexwork,0,0.994,2026-12-28
 bs/4837,251227,de,lexwork,0,0.996,2026-12-28
 bs/4840,240915,de,lexwork,0,0.996,2026-12-28
-bs/4841,240909,de,portal: words differ; pdf: no tags,16,0.988,2026-12-28
+bs/4841,240909,de,lexwork,0,0.986,2026-12-30
 bs/4847,240901,de,lexwork,0,0.998,2026-12-28
 bs/4854,240897,de,lexwork,0,0.993,2026-12-28
 bs/4857,240907,de,lexwork,0,0.997,2026-12-28
@@ -879,21 +879,21 @@ bs/4865,257102,de,lexwork,8,0.992,2026-12-28
 bs/4866,240890,de,lexwork,0,0.994,2026-12-28
 bs/4870,240936,de,lexwork,0,0.993,2026-12-28
 bs/4873,257114,de,lexwork,0,0.998,2026-12-28
-bs/4875,261385,de,portal: words differ; pdf: no tags,31,0.995,2026-12-28
+bs/4875,261385,de,portal: words differ; pdf: no tags,24,0.995,2026-12-30
 bs/4881,257116,de,lexwork,0,0.991,2026-12-28
 bs/4887,240938,de,lexwork,0,0.993,2026-12-28
 bs/4889,257117,de,lexwork,0,0.998,2026-12-28
 bs/4892,240896,de,lexwork,0,0.988,2026-12-28
 bs/4894,240822,de,lexwork,0,0.998,2026-12-28
-bs/4897,249080,de,portal: words differ; pdf: no tags,142,0.993,2026-12-28
+bs/4897,249080,de,portal: words differ; pdf: no tags,141,0.993,2026-12-30
 bs/4898,240916,de,lexwork,0,0.993,2026-12-28
 bs/4901,240941,de,lexwork,0,0.994,2026-12-28
 bs/4902,240912,de,lexwork,0,0.995,2026-12-28
 bs/4904,240894,de,lexwork,0,0.997,2026-12-28
 bs/4907,240891,de,lexwork,0,0.997,2026-12-28
 bs/4910,257110,de,lexwork,16,0.994,2026-12-28
-bs/4913,240923,de,portal: words differ; pdf: no tags,360,0.997,2026-12-28
-bs/4914,249087,de,portal: words differ; pdf: no tags,88,0.996,2026-12-28
+bs/4913,240923,de,portal: words differ; pdf: no tags,360,0.997,2026-12-30
+bs/4914,249087,de,portal: words differ; pdf: no tags,78,0.996,2026-12-30
 bs/4916,240934,de,lexwork,0,0.994,2026-12-28
 bs/4919,257115,de,lexwork,0,0.998,2026-12-28
 bs/4921,253305,de,lexwork,0,0.999,2026-12-28
@@ -903,7 +903,7 @@ bs/4929,240943,de,lexwork,0,0.993,2026-12-28
 bs/4933,240979,de,lexwork,0,0.984,2026-12-28
 bs/4935,240949,de,lexwork,0,0.992,2026-12-28
 bs/4937,251228,de,lexwork,8,0.994,2026-12-28
-bs/4939,240919,de,portal: words differ; pdf: no tags,40,0.995,2026-12-28
+bs/4939,240919,de,portal: words differ; pdf: no tags,40,0.995,2026-12-30
 bs/4943,240889,de,lexwork,0,0.995,2026-12-28
 bs/4946,240953,de,lexwork,0,0.984,2026-12-28
 bs/4948,240895,de,lexwork,0,0.987,2026-12-28
@@ -916,7 +916,7 @@ bs/4965,240948,de,lexwork,0,0.994,2026-12-28
 bs/4966,240940,de,lexwork,0,0.996,2026-12-28
 bs/4969,240944,de,lexwork,0,0.997,2026-12-28
 bs/4972,240955,de,lexwork,0,0.989,2026-12-28
-bs/4973,257112,de,portal: words differ; pdf: no tags,639,0.998,2026-12-28
+bs/4973,257112,de,portal: words differ; pdf: no tags,624,0.998,2026-12-30
 bs/4976,240956,de,lexwork,0,0.997,2026-12-28
 bs/4981,240931,de,lexwork,0,0.998,2026-12-28
 bs/4984,259928,de,lexwork,0,0.996,2026-12-28
@@ -924,14 +924,14 @@ bs/4989,240984,de,lexwork,0,0.989,2026-12-28
 bs/4990,252085,de,lexwork,0,0.991,2026-12-28
 bs/4992,240982,de,lexwork,0,0.992,2026-12-28
 bs/4993,240985,de,lexwork,0,0.997,2026-12-28
-bs/4994,257106,de,portal: words differ; pdf: no tags,152,0.996,2026-12-28
+bs/4994,257106,de,portal: words differ; pdf: no tags,144,0.996,2026-12-30
 bs/4995,240849,de,lexwork,0,0.994,2026-12-28
 bs/4996,255017,de,lexwork,0,0.997,2026-12-28
 bs/4997,240808,de,lexwork,0,0.996,2026-12-28
-bs/5000,260807,de,portal: words differ; pdf: no tags,120,0.997,2026-12-28
+bs/5000,260807,de,portal: words differ; pdf: no tags,112,0.997,2026-12-30
 bs/5003,240855,de,lexwork,0,0.993,2026-12-28
 bs/5004,240859,de,lexwork,8,0.997,2026-12-28
-bs/5008,240867,de,portal: words differ; pdf: no tags,78,0.997,2026-12-28
+bs/5008,240867,de,portal: words differ; pdf: no tags,78,0.997,2026-12-30
 bs/5011,240844,de,lexwork,0,0.991,2026-12-28
 bs/5013,240876,de,lexwork,0,0.982,2026-12-28
 bs/5018,240884,de,lexwork,0,0.991,2026-12-28
@@ -944,9 +944,9 @@ bs/5032,240835,de,lexwork,0,0.995,2026-12-28
 bs/5035,240879,de,lexwork,0,0.993,2026-12-28
 bs/5037,261594,de,lexwork,0,0.998,2026-12-28
 bs/5041,240858,de,lexwork,0,0.978,2026-12-28
-bs/5043,240843,de,portal: words differ; pdf: no tags,14,0.996,2026-12-28
+bs/5043,240843,de,portal: words differ; pdf: no tags,14,0.996,2026-12-30
 bs/5045,240866,de,lexwork,0,0.992,2026-12-28
-bs/5048,250150,de,portal: words differ; pdf: no tags,16,0.996,2026-12-28
+bs/5048,250150,de,portal: words differ; pdf: no tags,0,0.988,2026-12-30
 bs/5053,249090,de,lexwork,0,0.996,2026-12-28
 bs/5054,240880,de,lexwork,0,0.995,2026-12-28
 bs/5056,240836,de,lexwork,0,0.996,2026-12-28
@@ -954,14 +954,14 @@ bs/5059,256137,de,lexwork,0,0.995,2026-12-28
 bs/5060,240987,de,lexwork,0,0.993,2026-12-28
 bs/5061,241126,de,lexwork,0,0.992,2026-12-28
 bs/5062,240811,de,lexwork,8,0.997,2026-12-28
-bs/5063,240875,de,portal: words differ; pdf: no tags,0,0.990,2026-12-28
+bs/5063,240875,de,portal: words differ; pdf: no tags,0,0.990,2026-12-30
 bs/5065,240885,de,lexwork,0,0.991,2026-12-28
 bs/5068,240886,de,lexwork,0,0.990,2026-12-28
-bs/5069,240833,de,portal: words differ; pdf: no tags,264,0.994,2026-12-28
+bs/5069,240833,de,portal: words differ; pdf: no tags,256,0.994,2026-12-30
 bs/5073,260248,de,lexwork,0,0.998,2026-12-28
 bs/5078,240832,de,lexwork,0,0.996,2026-12-28
-bs/5080,240874,de,portal: words differ; pdf: no tags,56,0.999,2026-12-28
-bs/5081,240870,de,portal: words differ; pdf: no tags,360,0.997,2026-12-28
+bs/5080,240874,de,portal: words differ; pdf: no tags,56,0.999,2026-12-30
+bs/5081,240870,de,portal: words differ; pdf: no tags,360,0.997,2026-12-30
 bs/5084,240850,de,lexwork,0,0.996,2026-12-28
 bs/5086,240852,de,lexwork,0,0.992,2026-12-28
 bs/5087,240853,de,lexwork,0,0.989,2026-12-28
@@ -969,11 +969,11 @@ bs/5088,240831,de,lexwork,0,0.997,2026-12-28
 bs/5091,240882,de,lexwork,0,0.997,2026-12-28
 bs/5095,240868,de,lexwork,0,0.995,2026-12-28
 bs/5097,240881,de,lexwork,8,0.999,2026-12-28
-bs/5100,257105,de,portal: words differ; pdf: no tags,142,0.996,2026-12-28
+bs/5100,257105,de,portal: words differ; pdf: no tags,128,0.996,2026-12-30
 bs/5102,240809,de,lexwork,0,0.991,2026-12-28
-bs/5104,257104,de,portal: words differ; pdf: no tags,144,0.997,2026-12-28
+bs/5104,257104,de,portal: words differ; pdf: no tags,128,0.997,2026-12-30
 bs/5109,240865,de,lexwork,0,0.993,2026-12-28
-bs/5111,250151,de,portal: words differ; pdf: no tags,158,0.994,2026-12-28
+bs/5111,250151,de,portal: words differ; pdf: no tags,84,0.994,2026-12-30
 bs/5113,240838,de,lexwork,0,0.996,2026-12-28
 bs/5118,240830,de,lexwork,0,0.996,2026-12-28
 bs/5120,240864,de,lexwork,0,0.990,2026-12-28
@@ -985,9 +985,9 @@ bs/5133,240878,de,lexwork,0,0.997,2026-12-28
 bs/5137,249091,de,lexwork,0,0.997,2026-12-28
 bs/5138,240845,de,lexwork,0,0.996,2026-12-28
 bs/5140,240810,de,lexwork,0,0.994,2026-12-28
-bs/5144,240869,de,portal: words differ; pdf: no tags,40,0.996,2026-12-28
+bs/5144,240869,de,portal: words differ; pdf: no tags,40,0.996,2026-12-30
 bs/5150,240851,de,lexwork,0,0.996,2026-12-28
-bs/5152,240975,de,portal: words differ; pdf: no tags,32,0.992,2026-12-28
+bs/5152,240975,de,portal: words differ; pdf: no tags,32,0.992,2026-12-30
 bs/5154,240974,de,lexwork,0,0.992,2026-12-28
 bs/5155,240980,de,lexwork,0,0.984,2026-12-28
 bs/5156,240862,de,lexwork,0,0.994,2026-12-28
@@ -1000,14 +1000,14 @@ bs/5167,263197,de,lexwork,0,0.993,2026-12-28
 bs/5168,240996,de,lexwork,0,0.996,2026-12-28
 bs/5169,240998,de,lexwork,0,0.996,2026-12-28
 bs/5171,240999,de,lexwork,8,0.995,2026-12-28
-bs/5172,261293,de,portal: words differ; pdf: no tags,576,0.997,2026-12-28
+bs/5172,261293,de,portal: words differ; pdf: no tags,568,0.997,2026-12-30
 bs/5174,241002,de,lexwork,0,0.995,2026-12-28
-bs/5178,263941,de,portal: words differ; pdf: no tags,152,0.996,2026-12-28
-bs/5179,263002,de,portal: words differ; pdf: no tags,279,0.989,2026-12-28
+bs/5178,263941,de,portal: words differ; pdf: no tags,136,0.996,2026-12-30
+bs/5179,263002,de,portal: words differ; pdf: no tags,264,0.989,2026-12-30
 bs/5182,241004,de,lexwork,0,0.994,2026-12-28
-bs/5183,241005,de,portal: words differ; pdf: no tags,32,0.994,2026-12-28
+bs/5183,241005,de,portal: words differ; pdf: no tags,32,0.994,2026-12-30
 bs/5185,241006,de,lexwork,0,0.996,2026-12-28
-bs/5187,261009,de,portal: words differ; pdf: no tags,36,0.995,2026-12-28
+bs/5187,261009,de,portal: words differ; pdf: no tags,36,0.995,2026-12-30
 bs/5192,257107,de,lexwork,0,0.997,2026-12-28
 bs/5193,241011,de,lexwork,0,0.996,2026-12-28
 bs/5195,261833,de,lexwork,0,0.994,2026-12-28
@@ -1018,28 +1018,28 @@ bs/5201,241015,de,lexwork,0,0.994,2026-12-28
 bs/5202,241016,de,lexwork,0,0.998,2026-12-28
 bs/5204,241018,de,lexwork,0,0.997,2026-12-28
 bs/5207,241020,de,lexwork,0,0.998,2026-12-28
-bs/5209,241019,de,portal: words differ; pdf: no tags,311,0.997,2026-12-28
+bs/5209,241019,de,portal: words differ; pdf: no tags,311,0.997,2026-12-30
 bs/5211,241021,de,lexwork,0,0.995,2026-12-28
 bs/5212,241022,de,lexwork,0,0.997,2026-12-28
-bs/5213,241028,de,portal: words differ; pdf: no tags,108,0.998,2026-12-28
+bs/5213,241028,de,portal: words differ; pdf: no tags,108,0.998,2026-12-30
 bs/5214,241026,de,lexwork,0,0.995,2026-12-28
 bs/5216,258882,de,lexwork,0,0.996,2026-12-28
 bs/5217,241027,de,lexwork,0,0.996,2026-12-28
 bs/5220,241023,de,lexwork,0,0.998,2026-12-28
 bs/5221,241030,de,lexwork,0,0.995,2026-12-28
-bs/5222,249099,de,portal: words differ; pdf: no tags,88,0.998,2026-12-28
+bs/5222,249099,de,portal: words differ; pdf: no tags,80,0.998,2026-12-30
 bs/5224,241033,de,lexwork,0,0.993,2026-12-28
 bs/5225,241034,de,lexwork,0,0.991,2026-12-28
 bs/5226,241035,de,lexwork,0,0.994,2026-12-28
 bs/5227,241036,de,lexwork,0,0.998,2026-12-28
 bs/5228,241037,de,lexwork,0,0.994,2026-12-28
-bs/5229,249106,de,portal: words differ; pdf: no tags,190,0.995,2026-12-28
+bs/5229,249106,de,portal: words differ; pdf: no tags,172,0.995,2026-12-30
 bs/5231,241055,de,lexwork,0,0.995,2026-12-28
 bs/5233,241038,de,lexwork,0,0.995,2026-12-28
-bs/5234,241041,de,portal: words differ; pdf: no tags,352,0.995,2026-12-28
-bs/5236,241043,de,portal: words differ; pdf: no tags,88,0.996,2026-12-28
-bs/5237,241044,de,portal: words differ; pdf: no tags,80,0.996,2026-12-28
-bs/5238,241042,de,portal: words differ; pdf: no tags,88,0.996,2026-12-28
+bs/5234,241041,de,portal: words differ; pdf: no tags,352,0.995,2026-12-30
+bs/5236,241043,de,portal: words differ; pdf: no tags,88,0.996,2026-12-30
+bs/5237,241044,de,portal: words differ; pdf: no tags,80,0.996,2026-12-30
+bs/5238,241042,de,portal: words differ; pdf: no tags,88,0.996,2026-12-30
 bs/5239,241045,de,lexwork,0,0.994,2026-12-28
 bs/5241,241051,de,lexwork,0,0.996,2026-12-28
 bs/5242,241049,de,lexwork,0,0.992,2026-12-28
@@ -1063,6 +1063,6 @@ bs/5264,253936,de,lexwork,0,0.996,2026-12-28
 bs/5265,258946,de,lexwork,0,0.991,2026-12-28
 bs/5266,241071,de,lexwork,0,0.995,2026-12-28
 bs/5269,241072,de,lexwork,0,0.995,2026-12-28
-bs/5270,241073,de,portal: words differ; pdf: no tags,108,0.998,2026-12-28
+bs/5270,241073,de,portal: words differ; pdf: no tags,108,0.998,2026-12-30
 bs/5271,241127,de,lexwork,0,0.992,2026-12-28
 bs/5275,241074,de,lexwork,0,0.994,2026-12-28

@@ -8,7 +8,7 @@ sh/13984,246034,de,lexwork,8,1.000,2026-12-28
 sh/13989,246462,de,lexwork,8,0.999,2026-12-28
 sh/13995,246036,de,lexwork,0,1.000,2026-12-28
 sh/13999,249389,de,lexwork,16,1.000,2026-12-28
-sh/14000,261906,de,portal: words differ; pdf: words differ,136,0.985,2026-12-28
+sh/14000,261906,de,portal: words differ; pdf: words differ,98,0.985,2026-12-30
 sh/14004,246464,de,lexwork,8,1.000,2026-12-28
 sh/14006,246039,de,lexwork,8,1.000,2026-12-28
 sh/14007,246240,de,lexwork,8,0.999,2026-12-28
@@ -67,7 +67,7 @@ sh/14139,246501,de,lexwork,8,1.000,2026-12-28
 sh/14141,246502,de,lexwork,8,1.000,2026-12-28
 sh/14143,261461,de,lexwork,16,1.000,2026-12-28
 sh/14148,251550,de,lexwork,8,1.000,2026-12-28
-sh/14152,257422,de,portal: words differ; pdf: no tags,288,0.999,2026-12-28
+sh/14152,257422,de,portal: words differ; pdf: no tags,280,0.999,2026-12-30
 sh/14155,246504,de,lexwork,0,1.000,2026-12-28
 sh/14157,246214,de,lexwork,8,0.999,2026-12-28
 sh/14159,246505,de,lexwork,0,1.000,2026-12-28
@@ -100,7 +100,7 @@ sh/14229,246524,de,lexwork,0,1.000,2026-12-28
 sh/14234,246525,de,lexwork,0,1.000,2026-12-28
 sh/14236,246526,de,lexwork,8,1.000,2026-12-28
 sh/14240,257421,de,lexwork,8,0.998,2026-12-28
-sh/14243,246528,de,portal: words differ; pdf: words differ,64,0.993,2026-12-28
+sh/14243,246528,de,portal: words differ; pdf: words differ,56,0.993,2026-12-30
 sh/14246,246529,de,lexwork,8,1.000,2026-12-28
 sh/14248,246530,de,lexwork,8,1.000,2026-12-28
 sh/14253,246531,de,lexwork,16,0.950,2026-12-28
@@ -364,7 +364,7 @@ sh/14835,246211,de,lexwork,8,1.000,2026-12-28
 sh/14836,246718,de,lexwork,16,1.000,2026-12-28
 sh/14837,259559,de,lexwork,8,1.000,2026-12-28
 sh/14838,246720,de,lexwork,8,0.998,2026-12-28
-sh/14839,246721,de,portal: words differ; pdf: words differ,32,0.991,2026-12-28
+sh/14839,246721,de,portal: words differ; pdf: words differ,32,0.991,2026-12-30
 sh/14840,246722,de,lexwork,8,1.000,2026-12-28
 sh/14844,261021,de,lexwork,8,1.000,2026-12-28
 sh/14846,246723,de,lexwork,0,0.996,2026-12-28
@@ -415,7 +415,7 @@ sh/34451,246759,de,lexwork,8,0.996,2026-12-28
 sh/34525,246760,de,lexwork,8,1.000,2026-12-28
 sh/34791,246761,de,lexwork,8,0.999,2026-12-28
 sh/34792,246762,de,lexwork,8,1.000,2026-12-28
-sh/34794,263679,de,portal: words differ; pdf: words differ,48,0.999,2026-12-28
+sh/34794,263679,de,portal: words differ; pdf: words differ,28,0.999,2026-12-30
 sh/34795,246764,de,lexwork,0,1.000,2026-12-28
 sh/34796,246060,de,lexwork,16,1.000,2026-12-28
 sh/34803,262132,de,lexwork,8,1.000,2026-12-28

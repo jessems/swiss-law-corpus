@@ -71,7 +71,11 @@ catalog ──> versions table ──> fetch + convert ──> git blob ──> 
    the words of the PDF; if a passage or an annex is missing, the plain text stays (`format: "pdf"`). Every attempt and its
    result is recorded in `data/native/`. By hand: `python3 -m swisslaw native --source cantons/zg`.
    How each canton was solved, and what stays plain: [docs/structured-text.md](docs/structured-text.md).
-5. **History** (`swisslaw/history.py`). The `laws` branch is rebuilt from the tables every time, in date
+5. **Structure for cantonal past law** (`swisslaw/past.py`). The same exchange and the same word check for earlier
+   versions and repealed acts, from LexWork, Vaud's portal and ODAT. A version is taken only when it starts on LexFind's date
+   or the date printed in the PDF, or when both texts print the same state. Results are in `data/past/`. This step is run by
+   hand: `python3 -m swisslaw past --source cantons/zg`.
+6. **History** (`swisslaw/history.py`). The `laws` branch is rebuilt from the tables every time, in date
    order. The same tables always give the same commits, so a sync that only adds new versions is a
    fast-forward; a version that turns up later with an earlier date (a gap filled at the source) is
    inserted where it belongs and the later commits are rewritten. That is how the history keeps
@@ -91,8 +95,13 @@ stops at its budget leaves the rest `pending` for the next one. Run one source b
 All requests go through `swisslaw/net.py`: GET only, one generic User-Agent, at most one request per
 second per host, robots.txt read and obeyed, retries with backoff on 429/5xx, every request logged.
 Only Fedlex, LexFind, 17 cantonal LexWork portals, the portals of Vaud, Geneva, Neuchâtel and Ticino, and
-odat.ch are contacted (all but Fedlex and LexFind only for law in force). Geneva asks for five seconds between requests and gets them;
+odat.ch are contacted (all but Fedlex and LexFind only for texts with their articles marked). Geneva asks for five seconds between requests and gets them;
 cantonal portals that ask crawlers to stay away (sz.ch) are on a deny list.
+
+## Snapshots
+
+`laws` is rebuilt, so its commit IDs change whenever a past text is added or improved. To cite or pin a state, use a tag
+`laws-<date>` ([list](https://github.com/jessems/swiss-law-corpus/tags)); tags are never moved.
 
 ## Use it from Python
 
@@ -103,13 +112,13 @@ corpus.versions("ZH", "131.1")                    # [(date, version id, language
 corpus.text("CH", "101", "de", on="2010-01-01")   # Markdown as it stood that day (needs the laws branch)
 ```
 
-Command line: `python3 -m swisslaw sources | sync | native | build | articles | coverage | site | text CH 101 de`.
+Command line: `python3 -m swisslaw sources | sync | native | past | build | articles | coverage | site | text CH 101 de`.
 Standard library only (plus `pdftotext` from poppler for PDFs). Tests: `python3 -m unittest discover -s tests`.
 
 ## Limits
 
 * All federal law in force has official structure, and most law in force of 25 cantons has its articles marked. Schwyz and
-  most past versions are text only: the PDFs' text layer, without Markdown structure. For part of them a version with
+  most past versions are text only: the PDFs' text layer, without Markdown structure. For some of them a version with
   official structure is available but not imported yet: [SOURCES.md](SOURCES.md), from the hand-kept survey in `data/sources.json`.
 * The list of cantonal versions comes from LexFind, so a version LexFind never saw is missing. LexFind is run by the Institut du Fédéralisme with the
   cantons, but it is not the cantons' official publication.

@@ -374,6 +374,17 @@ ADOPTED = re.compile(r"\(adopté [\d.]+(?:, en vigueur [\d.]+)?\)|(?m:^\[\^\d+\]
 # (the structured text says the same in other words, for each article)
 VD_NOTES = re.compile(r"(?m)^Entrée en vigueur dès le [\d.]+ \(\w+\)$|^Document généré le ?: [\d.]+$"
                       r"|^(?:\d+\s+)?(?:Modifié|Introduit|Abrogé|Remplacé|Rétabli|Adopté)e?s? par .{0,60}?\d\d\.\d\d\.\d{4}(?:,? ?entrée?e?s? en vigueur[^\n]*)?$")
+# Older PDFs say in footnotes what the portal says in its table of amendments: "§ 1 in der Fassung von Abschn. II,
+# Ziff. 1 des GRB vom 17. 10. 2007 (wirksam seit 3. 2. 2008; Ratschlag Nr. 07.0135.01)." (Basel-Stadt), "Fassung
+# gemäss Dekret vom 1. März 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 434)." (Aargau). A note starts a line, has
+# a word for the change and "vom <date>", and ends a line. What the pattern misses is told by its words (NOTE_WORDS).
+AMENDMENT_NOTE = re.compile(r"(?m)^(?:\d+\)?\s*)?(?=§|Abs|Ziff|Titel|[Ll]it|Art|Satz|Fassung|Anhang|Abschn|Einleitung|Ingress|Kapitel|Eingef|Aufgeh"
+                            r"|Beigef|Geänd|Gestr)[^\n]{0,70}?(?:Fassung|[Ee]ingefügt|[Bb]eigefügt|[Aa]ufgehoben|[Gg]eändert|[Gg]estrichen)\b"
+                            r"(?:(?!\n\n)[^§]|§(?= ?\d+[^\n]{0,40} des )){0,160}?"
+                            r"\bvom \d(?:(?!\n\n)[^§]){0,220}?(?:\.|\))(?=\s*(?:\n|$))")
+NOTE_WORDS = TABLE_WORDS | set("""vom in der die das des dem den seit kraft wirksam fassung gemäss durch von und verordnung gesetz dekret grb rrb gb
+ratschlag nr kommissionsbericht geschäftsnr geschäftsnummer abschn ziff satz neu beigefügt gestrichen publiziert am nachtrag ags kb
+januar februar märz april mai juni juli august september oktober november dezember""".split())
 MORE_LAW = re.compile(r"(?m)^(?:§ ?\d+[a-z]?|Anhang\b.{0,40}|Anhänge|Beilage\b.{0,40})$")
 AMENDED = re.compile(r"(?m)^# (?:Änderungstab|Tableau des modif|Tabella delle modif|Tabella da)[^\n]*\n\n(?:\|[^\n]*\n?)+")
 
@@ -388,6 +399,10 @@ def act_only(plain: str) -> str:
     plain = VD_NOTES.sub("", plain)
     m = ABOUT.search(plain)
     return plain[:m.start()] if m and not MORE_LAW.search(plain, m.start()) else plain
+
+
+def without_amendment_notes(plain: str, md: str) -> str:
+    return AMENDMENT_NOTE.sub("", plain) if "Änderungstab" in md else plain
 
 
 HEAD = r"(?:Art\.?|§+|Artikel|Article|Articolo|Artitgel)\s*(\d+)"
@@ -419,11 +434,12 @@ def lost_chunks(plain: str, md: str) -> list[tuple[int, int]]:
     a = word_list("\n".join(ln for ln, k in zip(plain.split("\n"), key) if k not in often))
     b = word_list(md)
     pairs, single = set(zip(b, b[1:])), set(b)
+    known = NOTE_WORDS if "Änderungstab" in md else TABLE_WORDS
     lost = []
     for i in range(0, len(a), CHUNK):
         c = a[i:i + CHUNK]
         p = list(zip(c, c[1:]))
-        if len(set(c) - TABLE_WORDS) < 4:
+        if len(set(c) - known) < 4:
             continue
         if p and sum(x in pairs for x in p) < len(p) / 2 and sum(w in single for w in c) < len(c) - 1:
             lost.append((i // CHUNK, len(c)))

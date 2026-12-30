@@ -171,12 +171,12 @@ def approx(p: dict) -> str:
 
 
 def checked_note(src: str) -> str:
-    """What the import of structured text found, from data/native/<source>.csv."""
-    rs = store.read_csv(store.DATA / "native" / f"{src}.csv")
+    """What the import of structured text found, from data/native/ (law in force) and data/past/."""
+    rs = [r for folder in ("native", "past") for r in store.read_csv(store.DATA / folder / f"{src}.csv")]
     n = {k: sum(k in r["result"].split(";")[0] for r in rs) for k in ("no structured text", "words differ", "other date")}
     said = [f"{v:,} {t}" for v, t in ((n["no structured text"], "that have no marked articles there"),
                                       (n["words differ"], "where it lacks text the PDF has, mostly annexes, or the wording differs"),
-                                      (n["other date"], "where it has another version")) if v]
+                                      (n["other date"], "where it has no version of that date")) if v]
     return "Each text was accepted only after a word check against the PDF." + (
         " Not taken from this source: " + ", ".join(said) + "." if said else "")
 

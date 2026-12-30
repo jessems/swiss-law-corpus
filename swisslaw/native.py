@@ -40,14 +40,15 @@ def report_path(src: str):
     return store.DATA / "native" / f"{src}.csv"
 
 
-def judge(plain: str, md: str, annexes: bool = False, portal: bool = False) -> tuple[bool, int, float]:
-    """`portal`: the text comes from the publisher's own structure, so its order is right, and passages the PDF
+def judge(plain: str, md: str, annexes: bool = False, portal: bool = False, body: str = "") -> tuple[bool, int, float]:
+    """`body`: the part of `md` that the PDF must have, if not all of it.
+    `portal`: the text comes from the publisher's own structure, so its order is right, and passages the PDF
     text has in another order (tables read by column) are only lost if their words are missing."""
-    plain = lexwork.act_only(plain)
+    plain = lexwork.without_amendment_notes(lexwork.act_only(plain), md)
     lost = lexwork.lost_words(plain, md)
     if portal and lost > (MAX_LOST_ANNEX if annexes else MAX_LOST):
         lost = min(lost, lexwork.missing_words(plain, md))
-    known, unknown = lexwork.known_share(plain, md)
+    known, unknown = lexwork.known_share(plain, body or md)
     if lexwork.lost_articles(plain, md) > 2:
         return False, lost, known
     if annexes and (lost > MAX_LOST_ANNEX or lexwork.lost_figures(plain, md) > MAX_FIGURES):

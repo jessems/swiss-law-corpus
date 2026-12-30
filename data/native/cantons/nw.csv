@@ -5,7 +5,7 @@ nw/11975,229572,de,lexwork,8,1.000,2026-12-28
 nw/11982,229570,de,lexwork,16,1.000,2026-12-28
 nw/11986,229567,de,lexwork,8,0.996,2026-12-28
 nw/11988,229566,de,lexwork,8,1.000,2026-12-28
-nw/11994,229564,de,portal: words differ; pdf: no tags,104,1.000,2026-12-28
+nw/11994,229564,de,portal: words differ; pdf: no tags,96,1.000,2026-12-30
 nw/11997,229563,de,lexwork,8,0.999,2026-12-28
 nw/11998,229562,de,lexwork,8,0.997,2026-12-28
 nw/12000,229561,de,lexwork,8,0.999,2026-12-28
@@ -57,8 +57,8 @@ nw/12253,253030,de,lexwork,0,1.000,2026-12-28
 nw/12258,229484,de,lexwork,8,1.000,2026-12-28
 nw/12261,229470,de,lexwork,0,1.000,2026-12-28
 nw/12265,229471,de,lexwork,8,1.000,2026-12-28
-nw/12267,259564,de,portal: words differ; pdf: words differ,32,0.983,2026-12-28
-nw/12271,64159,de,portal: no structured text; pdf: no tags,0,0.000,2026-12-28
+nw/12267,259564,de,lexwork,24,0.983,2026-12-30
+nw/12271,64159,de,portal: no structured text; pdf: no tags,0,0.000,2026-12-30
 nw/12283,256916,de,lexwork,0,0.999,2026-12-28
 nw/12298,229468,de,lexwork,8,1.000,2026-12-28
 nw/12300,229467,de,lexwork,0,0.997,2026-12-28
@@ -73,7 +73,7 @@ nw/12328,229457,de,lexwork,8,1.000,2026-12-28
 nw/12330,257332,de,lexwork,8,1.000,2026-12-28
 nw/12333,229455,de,lexwork,8,1.000,2026-12-28
 nw/12342,229454,de,lexwork,8,1.000,2026-12-28
-nw/12351,260839,de,portal: words differ; pdf: words differ,104,0.985,2026-12-28
+nw/12351,260839,de,portal: words differ; pdf: words differ,104,0.985,2026-12-30
 nw/12355,229450,de,lexwork,8,0.999,2026-12-28
 nw/12359,229444,de,lexwork,16,0.999,2026-12-28
 nw/12365,229443,de,lexwork,8,0.998,2026-12-28
@@ -86,7 +86,7 @@ nw/12439,229437,de,lexwork,0,1.000,2026-12-28
 nw/12464,229429,de,lexwork,16,1.000,2026-12-28
 nw/12470,245899,de,lexwork,0,0.998,2026-12-28
 nw/12473,229428,de,lexwork,24,0.998,2026-12-28
-nw/12482,250332,de,portal: words differ; pdf: words differ,40,0.993,2026-12-28
+nw/12482,250332,de,portal: words differ; pdf: words differ,40,0.993,2026-12-30
 nw/12484,229427,de,lexwork,8,1.000,2026-12-28
 nw/12487,229426,de,lexwork,8,1.000,2026-12-28
 nw/12494,260840,de,lexwork,0,1.000,2026-12-28
@@ -103,10 +103,10 @@ nw/12548,229408,de,lexwork,16,1.000,2026-12-28
 nw/12562,229416,de,lexwork,8,0.999,2026-12-28
 nw/12565,229407,de,lexwork,8,0.998,2026-12-28
 nw/12569,229406,de,lexwork,8,0.999,2026-12-28
-nw/12573,229405,de,portal: words differ; pdf: words differ,64,0.996,2026-12-28
+nw/12573,229405,de,portal: words differ; pdf: words differ,56,0.996,2026-12-30
 nw/12574,257331,de,lexwork,8,1.000,2026-12-28
-nw/12582,237471,de,portal: words differ; pdf: no tags,368,0.999,2026-12-28
-nw/12584,247336,de,portal: words differ; pdf: no tags,77,0.999,2026-12-28
+nw/12582,237471,de,portal: words differ; pdf: no tags,360,0.999,2026-12-30
+nw/12584,247336,de,portal: words differ; pdf: no tags,69,0.999,2026-12-30
 nw/12588,256455,de,lexwork,0,1.000,2026-12-28
 nw/12595,229399,de,lexwork,0,1.000,2026-12-28
 nw/12599,260841,de,lexwork,0,0.995,2026-12-28
@@ -115,10 +115,10 @@ nw/12610,259285,de,lexwork,8,1.000,2026-12-28
 nw/12615,229392,de,lexwork,8,1.000,2026-12-28
 nw/12618,229390,de,lexwork,8,1.000,2026-12-28
 nw/12622,247986,de,lexwork,0,0.999,2026-12-28
-nw/12629,239268,de,portal: words differ; pdf: words differ,72,0.998,2026-12-28
+nw/12629,239268,de,portal: words differ; pdf: words differ,52,0.998,2026-12-30
 nw/12632,239267,de,lexwork,16,1.000,2026-12-28
 nw/12635,239266,de,lexwork,16,1.000,2026-12-28
-nw/12640,65318,de,portal: no structured text; pdf: no tags,0,0.000,2026-12-28
+nw/12640,65318,de,portal: no structured text; pdf: no tags,0,0.000,2026-12-30
 nw/12644,259705,de,lexwork,0,0.998,2026-12-28
 nw/12652,262498,de,lexwork,24,0.998,2026-12-28
 nw/12656,260843,de,lexwork,8,0.999,2026-12-28
@@ -138,7 +138,7 @@ nw/12741,229360,de,lexwork,0,1.000,2026-12-28
 nw/12747,229359,de,lexwork,0,0.998,2026-12-28
 nw/12751,229358,de,lexwork,0,0.998,2026-12-28
 nw/12760,229357,de,lexwork,0,0.999,2026-12-28
-nw/12762,259411,de,portal: words differ; pdf: no tags,64,0.989,2026-12-28
+nw/12762,259411,de,portal: words differ; pdf: no tags,56,0.989,2026-12-30
 nw/12765,229354,de,lexwork,0,0.998,2026-12-28
 nw/12768,229353,de,lexwork,16,1.000,2026-12-28
 nw/12770,253028,de,lexwork,8,0.999,2026-12-28
@@ -169,7 +169,7 @@ nw/12889,229318,de,lexwork,16,1.000,2026-12-28
 nw/12908,257319,de,lexwork,8,1.000,2026-12-28
 nw/12939,229307,de,lexwork,8,1.000,2026-12-28
 nw/12949,229314,de,lexwork,8,1.000,2026-12-28
-nw/12952,261430,de,portal: words differ; pdf: words differ,40,0.999,2026-12-28
+nw/12952,261430,de,portal: words differ; pdf: words differ,32,0.999,2026-12-30
 nw/12959,229305,de,lexwork,8,1.000,2026-12-28
 nw/12967,231330,de,lexwork,8,1.000,2026-12-28
 nw/12969,257316,de,lexwork,8,1.000,2026-12-28
@@ -185,7 +185,7 @@ nw/12995,231329,de,lexwork,16,1.000,2026-12-28
 nw/12998,241727,de,lexwork,16,1.000,2026-12-28
 nw/13001,229292,de,lexwork,8,0.999,2026-12-28
 nw/13002,229291,de,lexwork,8,0.999,2026-12-28
-nw/13012,249288,de,portal: words differ; pdf: words differ,144,0.981,2026-12-28
+nw/13012,249288,de,portal: words differ; pdf: words differ,136,0.981,2026-12-30
 nw/13014,257315,de,lexwork,8,1.000,2026-12-28
 nw/13015,229579,de,lexwork,16,1.000,2026-12-28
 nw/13016,261429,de,lexwork,0,1.000,2026-12-28
@@ -200,7 +200,7 @@ nw/13072,229715,de,lexwork,8,1.000,2026-12-28
 nw/13075,229714,de,lexwork,16,0.997,2026-12-28
 nw/13078,229267,de,lexwork,8,1.000,2026-12-28
 nw/13083,229266,de,lexwork,8,0.999,2026-12-28
-nw/13089,262126,de,portal: words differ; pdf: words differ,360,0.947,2026-12-28
+nw/13089,262126,de,portal: words differ; pdf: words differ,359,0.947,2026-12-30
 nw/13092,229261,de,lexwork,0,0.999,2026-12-28
 nw/13103,229262,de,lexwork,16,0.998,2026-12-28
 nw/13105,229260,de,lexwork,8,1.000,2026-12-28
@@ -219,10 +219,10 @@ nw/13143,259880,de,lexwork,0,1.000,2026-12-28
 nw/13149,229241,de,lexwork,0,1.000,2026-12-28
 nw/13155,249287,de,lexwork,24,0.997,2026-12-28
 nw/13161,229233,de,lexwork,8,1.000,2026-12-28
-nw/13179,261427,de,portal: words differ; pdf: words differ,136,0.996,2026-12-28
+nw/13179,261427,de,portal: words differ; pdf: words differ,120,0.996,2026-12-30
 nw/13181,229239,de,lexwork,16,0.996,2026-12-28
 nw/13183,229238,de,lexwork,8,1.000,2026-12-28
-nw/13228,258057,de,portal: words differ; pdf: words differ,112,0.993,2026-12-28
+nw/13228,258057,de,portal: words differ; pdf: words differ,104,0.994,2026-12-30
 nw/13231,263065,de,lexwork,8,1.000,2026-12-28
 nw/13238,232452,de,lexwork,8,0.998,2026-12-28
 nw/13242,229227,de,lexwork,16,0.998,2026-12-28
@@ -261,7 +261,7 @@ nw/13375,229302,de,lexwork,8,1.000,2026-12-28
 nw/13383,229198,de,lexwork,8,1.000,2026-12-28
 nw/13385,229331,de,lexwork,8,1.000,2026-12-28
 nw/13386,229225,de,lexwork,8,1.000,2026-12-28
-nw/13387,229325,de,portal: words differ; pdf: words differ,80,0.984,2026-12-28
+nw/13387,229325,de,portal: words differ; pdf: words differ,52,0.984,2026-12-30
 nw/13395,229300,de,lexwork,8,1.000,2026-12-28
 nw/13397,229580,de,lexwork,0,0.999,2026-12-28
 nw/13399,242016,de,lexwork,8,1.000,2026-12-28
@@ -320,7 +320,7 @@ nw/13584,229474,de,lexwork,8,0.990,2026-12-28
 nw/13585,229404,de,lexwork,8,1.000,2026-12-28
 nw/13591,229540,de,lexwork,8,1.000,2026-12-28
 nw/13599,229558,de,lexwork,0,1.000,2026-12-28
-nw/13601,229382,de,portal: words differ; pdf: no tags,992,0.997,2026-12-28
+nw/13601,229382,de,portal: words differ; pdf: no tags,937,0.997,2026-12-30
 nw/13607,229492,de,lexwork,8,1.000,2026-12-28
 nw/13609,257340,de,lexwork,8,1.000,2026-12-28
 nw/13613,242015,de,lexwork,0,1.000,2026-12-28
@@ -333,7 +333,7 @@ nw/13664,229285,de,lexwork,0,1.000,2026-12-28
 nw/13666,229384,de,lexwork,8,1.000,2026-12-28
 nw/13668,229425,de,lexwork,8,1.000,2026-12-28
 nw/13670,229398,de,lexwork,0,0.998,2026-12-28
-nw/13672,229496,de,portal: words differ; pdf: words differ,32,0.990,2026-12-28
+nw/13672,229496,de,portal: words differ; pdf: words differ,24,0.797,2026-12-30
 nw/13674,229588,de,lexwork,8,1.000,2026-12-28
 nw/13746,229280,de,lexwork,8,1.000,2026-12-28
 nw/13749,231892,de,lexwork,16,0.996,2026-12-28
@@ -357,7 +357,7 @@ nw/32108,257339,de,lexwork,8,1.000,2026-12-28
 nw/32110,257334,de,lexwork,8,1.000,2026-12-28
 nw/32114,260846,de,lexwork,0,1.000,2026-12-28
 nw/32117,257325,de,pdf-tagged,24,0.997,2026-12-28
-nw/32121,259062,de,portal: words differ; pdf: no tags,8,0.999,2026-12-28
+nw/32121,259062,de,portal: words differ; pdf: no tags,8,0.999,2026-12-30
 nw/32124,257324,de,lexwork,8,0.997,2026-12-28
 nw/32126,229577,de,lexwork,8,0.999,2026-12-28
 nw/32129,261431,de,lexwork,8,1.000,2026-12-28
@@ -372,7 +372,7 @@ nw/32144,231896,de,lexwork,0,1.000,2026-12-28
 nw/32145,260837,de,lexwork,0,1.000,2026-12-28
 nw/32147,229522,de,pdf-tagged,8,0.971,2026-12-28
 nw/32149,229435,de,lexwork,16,1.000,2026-12-28
-nw/32150,229436,de,portal: words differ; pdf: words differ,40,0.964,2026-12-28
+nw/32150,229436,de,portal: words differ; pdf: words differ,25,0.964,2026-12-30
 nw/32151,262890,de,pdf-tagged,8,1.000,2026-12-28
 nw/32152,257337,de,lexwork,8,1.000,2026-12-28
 nw/32155,229391,de,lexwork,16,1.000,2026-12-28

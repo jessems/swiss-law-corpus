@@ -9,7 +9,7 @@ import urllib.robotparser
 from unittest import mock
 from pathlib import Path
 
-from swisslaw import convert, fedlex, history, jura, lexfind, lexwork, native, net, odat, portals, site, sources, store, subjects, tagged
+from swisslaw import convert, fedlex, history, jura, lexfind, lexwork, native, net, odat, past, portals, site, sources, store, subjects, tagged
 
 AKN = b"""<?xml version="1.0" encoding="UTF-8"?>
 <akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0"><act name="x">
@@ -346,6 +346,44 @@ class Odat(unittest.TestCase):
         self.assertEqual(odat.mend("Gemeinden und Transportunter- 2. Verbilligung\nnehmungen vor Inkrafttreten", md),
                          "Gemeinden und Transportunternehmungen 2. Verbilligung\n vor Inkrafttreten")
         self.assertEqual(odat.mend("Haupt- und\nNebensache", md), "Haupt- und\nNebensache")
+
+
+class Past(unittest.TestCase):
+    VERSIONS = [("2020-01-01", "", "c"), ("2015-01-01", "2019-12-31", "b"), ("2010-01-01", "2014-12-31", "a")]
+
+    def test_choose_the_version(self):
+        self.assertEqual(past.choose(self.VERSIONS, "2015-01-01", ""), ("b", True))
+        self.assertEqual(past.choose(self.VERSIONS, "2014-06-01", "2015-01-01"), ("b", True))   # the day the PDF prints
+        self.assertEqual(past.choose(self.VERSIONS, "2016-03-01", ""), ("b", False))            # covers it: not sure
+        self.assertEqual(past.choose(self.VERSIONS, "2009-03-01", ""), ("", False))
+
+    def test_printed_date(self):
+        self.assertEqual(past.printed_date("lu", "vom 1. Mai 1990\n(Stand 1. August\n2021)"), "2021-08-01")
+        self.assertEqual(past.printed_date("fr", "(version entrée en vigueur le 01.12.2018)"), "2018-12-01")
+        self.assertEqual(past.printed_date("vd", "Entrée en vigueur dès le 01.02.2025 (Actuelle)"), "2025-02-01")
+        self.assertEqual(past.printed_date("lu", "vom 1. Mai 1990"), "")
+
+    def test_lexwork_span(self):
+        self.assertEqual(past.span({"version_dates_str": "Version in Kraft von: 01.09.2024 bis: 31.12.2025 (Beschlussdatum: 05.07.2023)"}),
+                         ("2024-09-01", "2025-12-31"))
+        self.assertEqual(past.span({"version_dates_str": "Aktuelle Version in Kraft seit: 01.01.2026 (Beschlussdatum: 12.12.2025)"}),
+                         ("2026-01-01", ""))
+
+    def test_amendment_notes_are_in_the_table(self):
+        law = "§ 1\nDie Behörde entscheidet über alle Gesuche innert dreissig Tagen nach deren Eingang.\n"
+        note = ("1)\n§ 1 in der Fassung von Abschn. II, Ziff. 1 des GRB vom 17. 10. 2007 (wirksam seit 3. 2. 2008; Ratschlag\nNr. 07.0135.01).\n"
+                "Fassung gemäss Dekret vom 1. März 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 434).\n")
+        rule = "Aufgehoben werden alle früheren Vorschriften über die Gebühren der Behörde und ihrer Kanzlei.\n"
+        self.assertEqual(lexwork.without_amendment_notes(law + note + rule, "# Änderungstabelle").split(), (law + "1) " + rule).replace("1) ", "").split())
+        self.assertIn("GRB", lexwork.without_amendment_notes(law + note, "no table"))
+
+    def test_vaud_amendment_pages(self):
+        law = "Art. 1\nLe présent règlement fixe les tâches de l'autorité.\n"
+        table = "Tableau des modifications (RProb)\n340.01\nmodif. en bloc le 23.02.2012 (RA/FAO 2012 65)\nev le 01.05.2012\n"
+        annex = "Annexe 1\nLes émoluments sont perçus selon le barème suivant pour chaque décision rendue\n"
+        self.assertEqual(lexwork.word_list(past.without_vd_table(law + table)), lexwork.word_list(law + "rprob"))
+        self.assertIn("barème", past.without_vd_table(law + table + "Tableau des commentaires\nfoo\n" + annex))
+        self.assertNotIn("foo", past.without_vd_table(law + table + "Tableau des commentaires\nfoo\n"))
 
 
 class Net(unittest.TestCase):

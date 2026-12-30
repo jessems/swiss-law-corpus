@@ -32,8 +32,8 @@ new acts and new versions need no hand-made list.
 * **Vaud** (`prestations.vd.ch`). The page is a program: it asks the portal for the list of versions of the act, then for
   the HTML of one version. We make the same two requests and pick the version with LexFind's date. The HTML has Akoma
   Ntoso class names for every title, article, paragraph and list item. Editors' notes and the amendment history of each
-  article become footnotes, because they are not part of the law's text. Past versions are offered the same way; we
-  do not use them yet.
+  article become footnotes, because they are not part of the law's text. Past versions come
+  the same way.
 * **Geneva** (`silgeneve.ch`). One Word-made page per act, with style names such as `chapitre`, `article` and `retrait1`.
   The table of amendments at the end becomes footnotes. `robots.txt` asks for five seconds between requests.
 * **Neuchâtel** (`rsn.ne.ch`). The same kind of page with other style names (`xChapitre`, `xMarginale`, `xRetrait1a`).
@@ -95,7 +95,32 @@ When this was built we also checked, beyond the automatic checks:
   17 are in Zurich, some of them quotations, some articles that ODAT has inside a table;
 * a reading of samples from each canton.
 
-## Result on 29 December 2026
+## Past law
+
+`swisslaw/past.py` does the same for earlier versions and repealed acts, from the three sources that keep old versions:
+LexWork, Vaud and ODAT. It is run by hand; the nightly sync does not need it, because a version that was structured while
+in force stays so.
+
+**Finding the version.** LexWork gives each version's first and last day, Vaud its first day, ODAT its issue number. We take
+the version that starts on LexFind's date, or on the date the PDF prints. If a version only covers the date, both texts must
+print the same state. Many portals start later than LexFind: what is older exists as a PDF only.
+
+**Old amendment lists.** Older PDFs tell the act's amendments in another form than the portal, and the word check took that
+for missing text:
+
+* Basel-Stadt and Aargau print footnotes ("§ 1 in der Fassung von … vom … (wirksam seit …)"), the portal a table. When the
+  portal's text has that table, such notes do not count.
+* Vaud's PDFs end with pages "Tableau des modifications" and "Tableau des commentaires", the portal has notes. The words of
+  the first table do not count, and the editors' comments are left out unless an annex follows them.
+
+Anything else on those pages still counts, so a missing provision or annex refuses the text. Results are in
+`data/past/cantons/<ct>.csv`; `python3 -m swisslaw past --source cantons/<ct> --again` repeats the refused ones.
+
+**Checked beyond that**, on samples of about 130 accepted texts in each of several cantons: the date printed in the PDF and
+in the LexWork text is the same in every one that prints it, and texts that seemed closer to a neighbouring version differed
+only in the wording of amendment tables or in words split at line ends.
+
+## Law in force: result on 29 December 2026
 
 | Canton | In force | Articles marked | from the portal | from the PDF | Text only: source lacks text or wording differs | Text only: no page or tree | Text only: tags fail or absent | Text only: not checked yet, or other version |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -117,8 +142,8 @@ asked again, so they are retried at every sync. The other LexWork cantons are in
 
 * **Schwyz**: `sz.ch` asks crawlers to stay away, and we do. About a third of its PDFs in force carry tags.
 * **Refused files**: take the articles from the portal and the missing annex from the PDF.
-* **Past versions**: Vaud and many LexWork portals offer them with official structure, and ODAT has many for Zurich. For Geneva, Neuchâtel, Ticino, Jura and
-  Bern the Internet Archive holds part of them.
+* **Past versions** elsewhere: the Internet Archive holds part of them for Geneva, Neuchâtel, Ticino, Jura and Bern, and
+  Fedlex has Word files for many federal ones.
 
 ## Adding a source
 

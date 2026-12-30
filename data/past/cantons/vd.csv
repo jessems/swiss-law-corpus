@@ -1,0 +1,2528 @@
+key,version,lang,result,lost,known,checked
+vd/18341,91067,fr,portal-html,0,1.000,2026-12-30
+vd/18341,91083,fr,portal-html,8,0.998,2026-12-30
+vd/18341,91087,fr,portal-html,16,0.998,2026-12-30
+vd/18345,227586,fr,portal-html,0,0.999,2026-12-30
+vd/18345,91109,fr,portal: words differ,16,0.005,2026-12-30
+vd/18345,91129,fr,portal-html,15,0.999,2026-12-30
+vd/18353,91215,fr,portal: no page,0,0.000,2026-12-30
+vd/18355,91221,fr,portal: no page,0,0.000,2026-12-30
+vd/18356,211276,fr,portal: other date,0,0.000,2026-12-30
+vd/18356,91225,fr,portal: other date,0,0.000,2026-12-30
+vd/18356,91240,fr,portal: other date,0,0.000,2026-12-30
+vd/18356,91255,fr,portal: other date,0,0.000,2026-12-30
+vd/18361,91293,fr,portal: no page,0,0.000,2026-12-30
+vd/18364,209263,fr,portal-html,0,1.000,2026-12-30
+vd/18364,91313,fr,portal-html,16,0.971,2026-12-30
+vd/18366,91337,fr,portal-html,0,1.000,2026-12-30
+vd/18366,91340,fr,portal-html,0,0.996,2026-12-30
+vd/18371,91386,fr,portal: no page,0,0.000,2026-12-30
+vd/18372,183899,fr,portal-html,0,0.997,2026-12-30
+vd/18372,209496,fr,portal-html,0,0.998,2026-12-30
+vd/18372,256335,fr,portal-html,8,0.998,2026-12-30
+vd/18372,91389,fr,portal: other date,0,0.000,2026-12-30
+vd/18372,91405,fr,portal-html,0,0.999,2026-12-30
+vd/18372,91406,fr,portal-html,0,0.999,2026-12-30
+vd/18372,91409,fr,portal-html,22,0.980,2026-12-30
+vd/18372,91413,fr,portal-html,0,0.975,2026-12-30
+vd/18372,91416,fr,portal-html,0,1.000,2026-12-30
+vd/18372,91419,fr,portal-html,0,0.999,2026-12-30
+vd/18376,91439,fr,portal: no page,0,0.000,2026-12-30
+vd/18376,91458,fr,portal: no page,0,0.000,2026-12-30
+vd/18379,195108,fr,portal: words differ,104,0.998,2026-12-30
+vd/18379,200434,fr,portal: words differ,120,0.999,2026-12-30
+vd/18379,233009,fr,portal: words differ,120,0.999,2026-12-30
+vd/18379,234467,fr,portal: words differ,96,0.999,2026-12-30
+vd/18379,245652,fr,portal: words differ,112,0.999,2026-12-30
+vd/18379,91474,fr,portal: other date,0,0.000,2026-12-30
+vd/18379,91487,fr,portal: words differ,424,0.996,2026-12-30
+vd/18379,91492,fr,portal: words differ,192,0.999,2026-12-30
+vd/18379,91496,fr,portal: other date,104,0.996,2026-12-30
+vd/18379,91507,fr,portal: words differ,104,1.000,2026-12-30
+vd/18379,91515,fr,portal: words differ,104,1.000,2026-12-30
+vd/18379,91517,fr,portal: words differ,112,1.000,2026-12-30
+vd/18379,91529,fr,portal: words differ,120,1.000,2026-12-30
+vd/18386,91557,fr,portal: other date,0,0.000,2026-12-30
+vd/18386,91561,fr,portal-html,8,1.000,2026-12-30
+vd/18386,91569,fr,portal-html,8,0.984,2026-12-30
+vd/18390,91609,fr,portal: other date,0,0.000,2026-12-30
+vd/18390,91610,fr,portal: other date,0,0.000,2026-12-30
+vd/18390,91617,fr,portal: other date,0,0.000,2026-12-30
+vd/18390,91629,fr,portal: other date,0,0.000,2026-12-30
+vd/18396,91676,fr,portal-html,24,1.000,2026-12-30
+vd/18396,91690,fr,portal-html,24,0.997,2026-12-30
+vd/18396,91694,fr,portal: words differ,24,0.952,2026-12-30
+vd/18402,91723,fr,portal: other date,0,0.000,2026-12-30
+vd/18405,91745,fr,portal: other date,0,0.000,2026-12-30
+vd/18405,91750,fr,portal: other date,0,0.000,2026-12-30
+vd/18405,91762,fr,portal: other date,0,0.000,2026-12-30
+vd/18405,91769,fr,portal: other date,0,0.000,2026-12-30
+vd/18405,91774,fr,portal: other date,0,0.000,2026-12-30
+vd/18416,91838,fr,portal: other date,0,0.000,2026-12-30
+vd/18416,91842,fr,portal: other date,0,0.000,2026-12-30
+vd/18416,91862,fr,portal-html,16,0.992,2026-12-30
+vd/18419,195078,fr,portal: other date,0,0.000,2026-12-30
+vd/18421,91899,fr,portal-html,0,1.000,2026-12-30
+vd/18423,200484,fr,portal: other date,0,0.000,2026-12-30
+vd/18423,215614,fr,portal: other date,0,0.000,2026-12-30
+vd/18423,231008,fr,portal-html,0,1.000,2026-12-30
+vd/18423,231385,fr,portal-html,0,1.000,2026-12-30
+vd/18423,91920,fr,portal: other date,0,0.000,2026-12-30
+vd/18423,91933,fr,portal: other date,0,0.000,2026-12-30
+vd/18423,91943,fr,portal: other date,0,0.000,2026-12-30
+vd/18423,91955,fr,portal: other date,0,0.000,2026-12-30
+vd/18423,91971,fr,portal: other date,0,0.000,2026-12-30
+vd/18433,210453,fr,portal: words differ,344,1.000,2026-12-30
+vd/18433,92016,fr,portal: other date,0,0.000,2026-12-30
+vd/18433,92023,fr,portal: other date,0,0.000,2026-12-30
+vd/18433,92032,fr,portal: other date,0,0.000,2026-12-30
+vd/18439,230669,fr,portal-html,8,1.000,2026-12-30
+vd/18439,230948,fr,portal-html,0,1.000,2026-12-30
+vd/18439,92069,fr,portal: other date,0,0.000,2026-12-30
+vd/18439,92070,fr,portal: other date,0,0.000,2026-12-30
+vd/18439,92082,fr,portal: words differ,0,0.929,2026-12-30
+vd/18439,92089,fr,portal: words differ,0,0.929,2026-12-30
+vd/18439,92096,fr,portal: words differ,0,0.935,2026-12-30
+vd/18439,92106,fr,portal: words differ,0,0.938,2026-12-30
+vd/18439,92115,fr,portal-html,0,0.999,2026-12-30
+vd/18439,92131,fr,portal-html,8,0.992,2026-12-30
+vd/18449,183528,fr,portal: other date,0,0.000,2026-12-30
+vd/18449,92182,fr,portal: other date,0,0.000,2026-12-30
+vd/18451,92191,fr,portal: other date,0,0.000,2026-12-30
+vd/18451,92194,fr,portal: other date,0,0.000,2026-12-30
+vd/18451,92209,fr,portal: other date,0,0.000,2026-12-30
+vd/18455,92222,fr,portal-html,0,0.996,2026-12-30
+vd/18455,92238,fr,portal-html,0,0.995,2026-12-30
+vd/18459,92263,fr,portal: no page,0,0.000,2026-12-30
+vd/18459,92265,fr,portal: no page,0,0.000,2026-12-30
+vd/18460,92275,fr,portal: no page,0,0.000,2026-12-30
+vd/18462,92285,fr,portal: no page,0,0.000,2026-12-30
+vd/18463,92299,fr,portal: no page,0,0.000,2026-12-30
+vd/18465,183355,fr,portal: no page,0,0.000,2026-12-30
+vd/18465,200713,fr,portal: no page,0,0.000,2026-12-30
+vd/18465,213507,fr,portal: no page,0,0.000,2026-12-30
+vd/18465,225504,fr,portal: no page,0,0.000,2026-12-30
+vd/18465,92321,fr,portal: no page,0,0.000,2026-12-30
+vd/18466,92326,fr,portal-html,0,1.000,2026-12-30
+vd/18466,92344,fr,portal-html,14,1.000,2026-12-30
+vd/18470,92364,fr,portal-html,8,1.000,2026-12-30
+vd/18470,92385,fr,portal-html,8,0.995,2026-12-30
+vd/18470,92389,fr,portal-html,16,0.994,2026-12-30
+vd/18470,92394,fr,portal: words differ,35,0.993,2026-12-30
+vd/18474,92419,fr,portal: no page,0,0.000,2026-12-30
+vd/18476,210315,fr,portal-html,0,1.000,2026-12-30
+vd/18476,230334,fr,portal-html,0,1.000,2026-12-30
+vd/18476,230660,fr,portal-html,0,1.000,2026-12-30
+vd/18476,255828,fr,portal-html,0,1.000,2026-12-30
+vd/18476,256404,fr,portal-html,0,1.000,2026-12-30
+vd/18476,92437,fr,portal: words differ,72,0.999,2026-12-30
+vd/18476,92438,fr,portal: other date,80,0.999,2026-12-30
+vd/18476,92439,fr,portal: other date,79,0.999,2026-12-30
+vd/18476,92461,fr,portal: words differ,64,0.999,2026-12-30
+vd/18476,92476,fr,portal: words differ,32,0.999,2026-12-30
+vd/18476,92487,fr,portal: words differ,96,1.000,2026-12-30
+vd/18476,92494,fr,portal: words differ,112,0.999,2026-12-30
+vd/18476,92508,fr,portal: words differ,120,1.000,2026-12-30
+vd/18476,92528,fr,portal: words differ,151,0.999,2026-12-30
+vd/18494,92654,fr,portal: no page,0,0.000,2026-12-30
+vd/18498,92678,fr,portal-html,0,1.000,2026-12-30
+vd/18498,92692,fr,portal-html,0,1.000,2026-12-30
+vd/18498,92696,fr,portal-html,0,1.000,2026-12-30
+vd/18501,183845,fr,portal: no page,0,0.000,2026-12-30
+vd/18503,184002,fr,portal-html,0,1.000,2026-12-30
+vd/18506,222751,fr,portal: other date,0,0.000,2026-12-30
+vd/18506,239788,fr,portal: words differ,484,1.000,2026-12-30
+vd/18506,92769,fr,portal: other date,0,0.000,2026-12-30
+vd/18506,92786,fr,portal: other date,0,0.000,2026-12-30
+vd/18506,92790,fr,portal: other date,0,0.000,2026-12-30
+vd/18506,92797,fr,portal: other date,0,0.000,2026-12-30
+vd/18517,92880,fr,portal: words differ,24,0.962,2026-12-30
+vd/18521,92910,fr,portal: other date,0,0.000,2026-12-30
+vd/18521,92930,fr,portal: other date,0,0.000,2026-12-30
+vd/18521,92939,fr,portal: other date,0,0.000,2026-12-30
+vd/18521,92944,fr,portal: other date,0,0.000,2026-12-30
+vd/18521,92948,fr,portal: other date,0,0.000,2026-12-30
+vd/18526,92990,fr,portal: other date,0,0.000,2026-12-30
+vd/18526,92994,fr,portal: other date,0,0.000,2026-12-30
+vd/18530,93026,fr,portal: no page,0,0.000,2026-12-30
+vd/18532,192370,fr,portal-html,16,1.000,2026-12-30
+vd/18532,209473,fr,portal-html,0,1.000,2026-12-30
+vd/18532,93036,fr,portal: other date,0,0.000,2026-12-30
+vd/18532,93046,fr,portal-html,0,1.000,2026-12-30
+vd/18532,93060,fr,portal-html,8,0.997,2026-12-30
+vd/18532,93073,fr,portal-html,16,0.982,2026-12-30
+vd/18532,93078,fr,portal-html,0,1.000,2026-12-30
+vd/18536,93101,fr,portal: no page,0,0.000,2026-12-30
+vd/18540,93146,fr,portal: other date,0,0.000,2026-12-30
+vd/18544,93170,fr,portal-html,0,1.000,2026-12-30
+vd/18546,93190,fr,portal: no page,0,0.000,2026-12-30
+vd/18548,93199,fr,portal: no page,0,0.000,2026-12-30
+vd/18549,93216,fr,portal: no page,0,0.000,2026-12-30
+vd/18551,211264,fr,portal: words differ,64,0.999,2026-12-30
+vd/18551,256447,fr,portal: words differ,85,0.999,2026-12-30
+vd/18551,93221,fr,portal-html,0,0.995,2026-12-30
+vd/18551,93246,fr,portal: words differ,184,0.997,2026-12-30
+vd/18556,93259,fr,portal: no page,0,0.000,2026-12-30
+vd/18556,93264,fr,portal: no page,0,0.000,2026-12-30
+vd/18556,93271,fr,portal: no page,0,0.000,2026-12-30
+vd/18556,93277,fr,portal: no page,0,0.000,2026-12-30
+vd/18556,93283,fr,portal: no page,0,0.000,2026-12-30
+vd/18568,183292,fr,portal: other date,0,0.000,2026-12-30
+vd/18568,245845,fr,portal: other date,0,0.000,2026-12-30
+vd/18568,93342,fr,portal: other date,0,0.000,2026-12-30
+vd/18568,93362,fr,portal: other date,0,0.000,2026-12-30
+vd/18568,93364,fr,portal: other date,0,0.000,2026-12-30
+vd/18568,93377,fr,portal: other date,0,0.000,2026-12-30
+vd/18568,93384,fr,portal: other date,0,0.000,2026-12-30
+vd/18568,93390,fr,portal: other date,0,0.000,2026-12-30
+vd/18576,93409,fr,portal: no page,0,0.000,2026-12-30
+vd/18578,93423,fr,portal: no page,0,0.000,2026-12-30
+vd/18578,93428,fr,portal: no page,0,0.000,2026-12-30
+vd/18585,259582,fr,portal: words differ,400,0.999,2026-12-30
+vd/18585,93452,fr,portal: other date,0,0.000,2026-12-30
+vd/18585,93464,fr,portal: words differ,806,1.000,2026-12-30
+vd/18585,93465,fr,portal: words differ,799,1.000,2026-12-30
+vd/18592,93506,fr,portal: other date,0,0.000,2026-12-30
+vd/18592,93509,fr,portal-html,0,0.999,2026-12-30
+vd/18592,93518,fr,portal-html,8,0.999,2026-12-30
+vd/18603,93579,fr,portal: no page,0,0.000,2026-12-30
+vd/18609,223568,fr,portal-html,8,1.000,2026-12-30
+vd/18609,93602,fr,portal: other date,0,1.000,2026-12-30
+vd/18609,93620,fr,portal-html,0,1.000,2026-12-30
+vd/18609,93623,fr,portal-html,0,0.997,2026-12-30
+vd/18611,93639,fr,portal: no page,0,0.000,2026-12-30
+vd/18612,93645,fr,portal: no page,0,0.000,2026-12-30
+vd/18618,211152,fr,portal-html,8,1.000,2026-12-30
+vd/18618,223592,fr,portal-html,8,1.000,2026-12-30
+vd/18618,232963,fr,portal-html,8,1.000,2026-12-30
+vd/18618,93695,fr,portal-html,8,1.000,2026-12-30
+vd/18624,93718,fr,portal: other date,0,0.000,2026-12-30
+vd/18629,183917,fr,portal: other date,0,0.000,2026-12-30
+vd/18629,209520,fr,portal: other date,0,0.000,2026-12-30
+vd/18629,93757,fr,portal: other date,0,0.000,2026-12-30
+vd/18631,93764,fr,portal: other date,0,0.000,2026-12-30
+vd/18631,93772,fr,portal: other date,0,0.000,2026-12-30
+vd/18631,93781,fr,portal: other date,0,0.000,2026-12-30
+vd/18631,93785,fr,portal: other date,0,0.000,2026-12-30
+vd/18631,93794,fr,portal-html,8,0.996,2026-12-30
+vd/18631,93801,fr,portal-html,8,1.000,2026-12-30
+vd/18631,93806,fr,portal-html,8,1.000,2026-12-30
+vd/18641,209148,fr,portal: other date,0,0.000,2026-12-30
+vd/18641,93832,fr,portal: other date,0,0.000,2026-12-30
+vd/18641,93842,fr,portal: other date,0,0.000,2026-12-30
+vd/18646,93866,fr,portal: no page,0,0.000,2026-12-30
+vd/18649,93886,fr,portal: no page,0,0.000,2026-12-30
+vd/18654,93911,fr,portal-html,0,0.998,2026-12-30
+vd/18661,93934,fr,portal-html,0,0.997,2026-12-30
+vd/18666,93964,fr,portal-html,0,0.997,2026-12-30
+vd/18666,93975,fr,portal-html,0,0.998,2026-12-30
+vd/18666,93986,fr,portal-html,0,0.999,2026-12-30
+vd/18666,93999,fr,portal-html,0,0.994,2026-12-30
+vd/18675,94014,fr,portal: other date,0,0.000,2026-12-30
+vd/18675,94015,fr,portal-html,0,1.000,2026-12-30
+vd/18675,94017,fr,portal: words differ,0,0.004,2026-12-30
+vd/18675,94025,fr,portal-html,8,1.000,2026-12-30
+vd/18675,94040,fr,portal-html,16,0.996,2026-12-30
+vd/18675,94047,fr,portal-html,8,0.999,2026-12-30
+vd/18682,192023,fr,portal-html,0,1.000,2026-12-30
+vd/18682,209279,fr,portal-html,0,1.000,2026-12-30
+vd/18682,94091,fr,portal: other date,0,0.000,2026-12-30
+vd/18682,94097,fr,portal: other date,0,0.000,2026-12-30
+vd/18682,94101,fr,portal-html,0,0.999,2026-12-30
+vd/18682,94111,fr,portal-html,0,1.000,2026-12-30
+vd/18692,94143,fr,portal-html,0,1.000,2026-12-30
+vd/18692,94161,fr,portal-html,24,0.999,2026-12-30
+vd/18692,94178,fr,portal-html,16,0.999,2026-12-30
+vd/18692,94193,fr,portal-html,16,1.000,2026-12-30
+vd/18704,94240,fr,portal: no page,0,0.000,2026-12-30
+vd/18707,94258,fr,portal: no page,0,0.000,2026-12-30
+vd/18711,94262,fr,portal: other date,0,0.000,2026-12-30
+vd/18711,94283,fr,portal: other date,0,0.000,2026-12-30
+vd/18711,94290,fr,portal: other date,0,0.000,2026-12-30
+vd/18716,94319,fr,portal: other date,0,0.000,2026-12-30
+vd/18716,94322,fr,portal-html,0,1.000,2026-12-30
+vd/18720,94347,fr,portal: no page,0,0.000,2026-12-30
+vd/18723,94351,fr,portal-html,0,1.000,2026-12-30
+vd/18727,94387,fr,portal: no page,0,0.000,2026-12-30
+vd/18729,206288,fr,portal: words differ,24,1.000,2026-12-30
+vd/18729,94402,fr,portal: other date,0,0.000,2026-12-30
+vd/18729,94415,fr,portal-html,0,1.000,2026-12-30
+vd/18729,94421,fr,portal-html,0,0.999,2026-12-30
+vd/18729,94423,fr,portal-html,0,0.999,2026-12-30
+vd/18729,94424,fr,portal: words differ,71,0.999,2026-12-30
+vd/18734,94447,fr,portal: other date,0,0.000,2026-12-30
+vd/18740,183423,fr,portal: other date,0,0.000,2026-12-30
+vd/18740,94477,fr,portal: other date,0,0.000,2026-12-30
+vd/18743,94486,fr,portal: no page,0,0.000,2026-12-30
+vd/18743,94503,fr,portal: no page,0,0.000,2026-12-30
+vd/18743,94516,fr,portal: no page,0,0.000,2026-12-30
+vd/18748,209472,fr,portal-html,0,1.000,2026-12-30
+vd/18754,192068,fr,portal-html,0,0.999,2026-12-30
+vd/18754,94574,fr,portal: other date,0,0.000,2026-12-30
+vd/18754,94580,fr,portal-html,8,1.000,2026-12-30
+vd/18761,94632,fr,portal-html,0,1.000,2026-12-30
+vd/18761,94635,fr,portal-html,0,1.000,2026-12-30
+vd/18761,94637,fr,portal-html,0,1.000,2026-12-30
+vd/18761,94641,fr,portal-html,8,1.000,2026-12-30
+vd/18765,94662,fr,portal: no page,0,0.000,2026-12-30
+vd/18766,94676,fr,portal: no page,0,0.000,2026-12-30
+vd/18770,94718,fr,portal-html,0,1.000,2026-12-30
+vd/18770,94728,fr,portal-html,8,0.998,2026-12-30
+vd/18780,94786,fr,portal: no page,0,0.000,2026-12-30
+vd/18782,94799,fr,portal: no page,0,0.000,2026-12-30
+vd/18787,94826,fr,portal-html,8,0.993,2026-12-30
+vd/18792,94874,fr,portal: no page,0,0.000,2026-12-30
+vd/18795,94878,fr,portal: no page,0,0.000,2026-12-30
+vd/18795,94896,fr,portal: no page,0,0.000,2026-12-30
+vd/18798,183625,fr,portal: other date,0,0.000,2026-12-30
+vd/18798,200707,fr,portal-html,0,1.000,2026-12-30
+vd/18798,94905,fr,portal: other date,0,0.000,2026-12-30
+vd/18798,94920,fr,portal: other date,0,0.000,2026-12-30
+vd/18798,94925,fr,portal: other date,0,0.000,2026-12-30
+vd/18798,94927,fr,portal: other date,0,0.000,2026-12-30
+vd/18805,94961,fr,portal: other date,0,0.000,2026-12-30
+vd/18805,94979,fr,portal: other date,0,0.000,2026-12-30
+vd/18805,95006,fr,portal: other date,0,0.000,2026-12-30
+vd/18805,95011,fr,portal: other date,0,0.000,2026-12-30
+vd/18805,95020,fr,portal: other date,0,0.000,2026-12-30
+vd/18805,95025,fr,portal: other date,0,0.000,2026-12-30
+vd/18820,95060,fr,portal-html,8,0.999,2026-12-30
+vd/18820,95073,fr,portal-html,16,0.999,2026-12-30
+vd/18821,184064,fr,portal-html,8,1.000,2026-12-30
+vd/18821,95085,fr,portal: other date,0,0.000,2026-12-30
+vd/18821,95091,fr,portal-html,8,0.998,2026-12-30
+vd/18821,95098,fr,portal-html,8,1.000,2026-12-30
+vd/18824,95114,fr,portal: no page,0,0.000,2026-12-30
+vd/18827,95139,fr,portal: other date,0,0.000,2026-12-30
+vd/18831,95147,fr,portal-html,0,0.998,2026-12-30
+vd/18831,95162,fr,portal-html,0,1.000,2026-12-30
+vd/18831,95180,fr,portal: words differ,112,1.000,2026-12-30
+vd/18840,95208,fr,portal: no page,0,0.000,2026-12-30
+vd/18846,95242,fr,portal: no page,0,0.000,2026-12-30
+vd/18846,95249,fr,portal: no page,0,0.000,2026-12-30
+vd/18850,95261,fr,portal: no page,0,0.000,2026-12-30
+vd/18853,95284,fr,portal: no page,0,0.000,2026-12-30
+vd/18856,95300,fr,portal: no page,0,0.000,2026-12-30
+vd/18863,95320,fr,portal-html,16,0.993,2026-12-30
+vd/18863,95333,fr,portal-html,8,0.998,2026-12-30
+vd/18863,95344,fr,portal-html,8,1.000,2026-12-30
+vd/18868,95371,fr,portal: no page,0,0.000,2026-12-30
+vd/18874,95395,fr,portal: no page,0,0.000,2026-12-30
+vd/18874,95414,fr,portal: no page,0,0.000,2026-12-30
+vd/18874,95428,fr,portal: no page,0,0.000,2026-12-30
+vd/18874,95435,fr,portal: no page,0,0.000,2026-12-30
+vd/18874,95455,fr,portal: no page,0,0.000,2026-12-30
+vd/18874,95464,fr,portal: no page,0,0.000,2026-12-30
+vd/18874,95477,fr,portal: no page,0,0.000,2026-12-30
+vd/18874,95483,fr,portal: no page,0,0.000,2026-12-30
+vd/18887,95514,fr,portal: no page,0,0.000,2026-12-30
+vd/18888,95528,fr,portal: no page,0,0.000,2026-12-30
+vd/18893,95563,fr,portal: no page,0,0.000,2026-12-30
+vd/18895,95566,fr,portal: other date,0,0.000,2026-12-30
+vd/18895,95586,fr,portal: other date,0,0.000,2026-12-30
+vd/18902,183725,fr,portal: words differ,77,0.999,2026-12-30
+vd/18902,209404,fr,portal: words differ,60,0.999,2026-12-30
+vd/18902,219060,fr,portal: words differ,64,0.999,2026-12-30
+vd/18902,231623,fr,portal: words differ,72,0.999,2026-12-30
+vd/18902,255856,fr,portal: words differ,64,0.999,2026-12-30
+vd/18902,95646,fr,portal: words differ,760,0.960,2026-12-30
+vd/18902,95649,fr,portal: words differ,304,1.000,2026-12-30
+vd/18909,95673,fr,portal-html,20,1.000,2026-12-30
+vd/18917,95712,fr,portal: no page,0,0.000,2026-12-30
+vd/18919,95729,fr,portal: no page,0,0.000,2026-12-30
+vd/18919,95738,fr,portal: no page,0,0.000,2026-12-30
+vd/18919,95740,fr,portal: no page,0,0.000,2026-12-30
+vd/18919,95755,fr,portal: no page,0,0.000,2026-12-30
+vd/18929,95786,fr,portal: no page,0,0.000,2026-12-30
+vd/18932,195096,fr,portal-html,0,1.000,2026-12-30
+vd/18934,211093,fr,portal: no page,0,0.000,2026-12-30
+vd/18934,211149,fr,portal: no page,0,0.000,2026-12-30
+vd/18939,95865,fr,portal: other date,0,0.000,2026-12-30
+vd/18944,212375,fr,portal-html,0,1.000,2026-12-30
+vd/18944,230242,fr,portal-html,0,1.000,2026-12-30
+vd/18944,95900,fr,portal-html,0,1.000,2026-12-30
+vd/18944,95914,fr,portal-html,0,0.997,2026-12-30
+vd/18944,95924,fr,portal-html,0,0.996,2026-12-30
+vd/18945,95931,fr,portal: words differ,8,0.910,2026-12-30
+vd/18945,95934,fr,portal: words differ,0,0.925,2026-12-30
+vd/18945,95947,fr,portal: words differ,0,0.929,2026-12-30
+vd/18945,95949,fr,portal: words differ,0,0.440,2026-12-30
+vd/18948,95979,fr,portal: other date,0,0.000,2026-12-30
+vd/18948,95983,fr,portal-html,0,0.999,2026-12-30
+vd/18954,96008,fr,portal: no page,0,0.000,2026-12-30
+vd/18958,96021,fr,portal: no page,0,0.000,2026-12-30
+vd/18960,211250,fr,portal: words differ,229,1.000,2026-12-30
+vd/18960,219655,fr,portal: words differ,237,1.000,2026-12-30
+vd/18960,96025,fr,portal: other date,0,0.000,2026-12-30
+vd/18960,96040,fr,portal: other date,0,0.000,2026-12-30
+vd/18960,96057,fr,portal: other date,0,0.000,2026-12-30
+vd/18960,96065,fr,portal: other date,0,0.000,2026-12-30
+vd/18960,96072,fr,portal: words differ,310,1.000,2026-12-30
+vd/18970,209140,fr,portal-html,0,0.999,2026-12-30
+vd/18970,96090,fr,portal: other date,0,0.000,2026-12-30
+vd/18970,96109,fr,portal: words differ,0,0.952,2026-12-30
+vd/18970,96111,fr,portal: words differ,0,0.955,2026-12-30
+vd/18970,96121,fr,portal: words differ,0,0.954,2026-12-30
+vd/18970,96125,fr,portal: words differ,0,0.955,2026-12-30
+vd/18970,96129,fr,portal-html,0,0.997,2026-12-30
+vd/18970,96135,fr,portal-html,16,0.999,2026-12-30
+vd/18975,209694,fr,portal: no page,0,0.000,2026-12-30
+vd/18978,96194,fr,portal: no page,0,0.000,2026-12-30
+vd/18983,96200,fr,portal: other date,0,0.000,2026-12-30
+vd/18984,96236,fr,portal: no page,0,0.000,2026-12-30
+vd/18986,96246,fr,portal: no page,0,0.000,2026-12-30
+vd/18986,96251,fr,portal: no page,0,0.000,2026-12-30
+vd/18986,96257,fr,portal: no page,0,0.000,2026-12-30
+vd/18986,96262,fr,portal: no page,0,0.000,2026-12-30
+vd/18986,96267,fr,portal: no page,0,0.000,2026-12-30
+vd/18986,96272,fr,portal: no page,0,0.000,2026-12-30
+vd/18993,96296,fr,portal-html,16,0.999,2026-12-30
+vd/18993,96305,fr,portal-html,0,1.000,2026-12-30
+vd/18998,96319,fr,portal: other date,0,0.000,2026-12-30
+vd/19004,96348,fr,portal: no page,0,0.000,2026-12-30
+vd/19007,183951,fr,portal: other date,0,0.000,2026-12-30
+vd/19007,211109,fr,portal: other date,0,0.000,2026-12-30
+vd/19007,248103,fr,portal: other date,0,0.000,2026-12-30
+vd/19007,96362,fr,portal: other date,0,0.000,2026-12-30
+vd/19007,96368,fr,portal: other date,0,0.000,2026-12-30
+vd/19012,96393,fr,portal: no page,0,0.000,2026-12-30
+vd/19013,96401,fr,portal: no page,0,0.000,2026-12-30
+vd/19017,96407,fr,portal: no page,0,0.000,2026-12-30
+vd/19019,96436,fr,portal: no page,0,0.000,2026-12-30
+vd/19027,96496,fr,portal: no page,0,0.000,2026-12-30
+vd/19028,183250,fr,portal-html,0,1.000,2026-12-30
+vd/19028,96503,fr,portal: words differ,48,0.925,2026-12-30
+vd/19028,96511,fr,portal-html,0,1.000,2026-12-30
+vd/19028,96515,fr,portal-html,0,1.000,2026-12-30
+vd/19031,96541,fr,portal-html,0,1.000,2026-12-30
+vd/19035,192439,fr,portal: words differ,748,1.000,2026-12-30
+vd/19035,211154,fr,portal: words differ,753,1.000,2026-12-30
+vd/19035,223510,fr,portal: words differ,778,1.000,2026-12-30
+vd/19035,232964,fr,portal: words differ,778,1.000,2026-12-30
+vd/19035,247605,fr,portal: words differ,778,1.000,2026-12-30
+vd/19035,256318,fr,portal: words differ,778,1.000,2026-12-30
+vd/19035,96578,fr,portal: words differ,22,0.994,2026-12-30
+vd/19035,96589,fr,portal: words differ,1216,0.996,2026-12-30
+vd/19035,96593,fr,portal: words differ,1216,0.996,2026-12-30
+vd/19035,96594,fr,portal: words differ,1216,0.996,2026-12-30
+vd/19035,96596,fr,portal: words differ,1216,0.996,2026-12-30
+vd/19035,96597,fr,portal: words differ,1216,0.996,2026-12-30
+vd/19035,96600,fr,portal: words differ,616,0.998,2026-12-30
+vd/19035,96609,fr,portal: words differ,624,0.998,2026-12-30
+vd/19035,96611,fr,portal: words differ,624,0.998,2026-12-30
+vd/19035,96617,fr,portal: words differ,624,0.998,2026-12-30
+vd/19035,96619,fr,portal: words differ,638,0.998,2026-12-30
+vd/19035,96627,fr,portal: words differ,785,0.998,2026-12-30
+vd/19035,96635,fr,portal: words differ,744,1.000,2026-12-30
+vd/19035,96639,fr,portal: words differ,744,1.000,2026-12-30
+vd/19046,255897,fr,portal-html,0,1.000,2026-12-30
+vd/19046,96656,fr,portal-html,0,0.985,2026-12-30
+vd/19046,96684,fr,portal-html,0,0.994,2026-12-30
+vd/19046,96699,fr,portal: words differ,8,0.677,2026-12-30
+vd/19046,96705,fr,portal: words differ,32,0.994,2026-12-30
+vd/19046,96708,fr,portal-html,16,0.993,2026-12-30
+vd/19046,96718,fr,portal-html,0,0.999,2026-12-30
+vd/19058,192256,fr,portal-html,0,1.000,2026-12-30
+vd/19058,96738,fr,portal-html,0,1.000,2026-12-30
+vd/19058,96754,fr,portal-html,0,1.000,2026-12-30
+vd/19058,96760,fr,portal-html,0,0.999,2026-12-30
+vd/19064,221576,fr,portal-html,8,0.999,2026-12-30
+vd/19064,235728,fr,portal-html,0,0.999,2026-12-30
+vd/19064,96777,fr,portal-html,0,0.996,2026-12-30
+vd/19064,96795,fr,portal: words differ,46,0.993,2026-12-30
+vd/19064,96825,fr,portal: words differ,40,0.994,2026-12-30
+vd/19064,96858,fr,portal: words differ,29,1.000,2026-12-30
+vd/19064,96863,fr,portal: words differ,32,0.998,2026-12-30
+vd/19064,96875,fr,portal: words differ,40,0.998,2026-12-30
+vd/19064,96883,fr,portal: words differ,32,0.999,2026-12-30
+vd/19064,96910,fr,portal: words differ,56,0.995,2026-12-30
+vd/19064,96914,fr,portal: words differ,48,0.998,2026-12-30
+vd/19064,96922,fr,portal: words differ,72,0.997,2026-12-30
+vd/19091,96996,fr,portal: no page,0,0.000,2026-12-30
+vd/19093,97007,fr,portal: no page,0,0.000,2026-12-30
+vd/19093,97021,fr,portal: no page,0,0.000,2026-12-30
+vd/19093,97031,fr,portal: no page,0,0.000,2026-12-30
+vd/19093,97037,fr,portal: no page,0,0.000,2026-12-30
+vd/19093,97039,fr,portal: no page,0,0.000,2026-12-30
+vd/19099,97055,fr,portal-html,8,1.000,2026-12-30
+vd/19101,231648,fr,portal-html,8,0.998,2026-12-30
+vd/19101,97081,fr,portal-html,0,1.000,2026-12-30
+vd/19106,192194,fr,portal-html,0,0.999,2026-12-30
+vd/19106,259719,fr,portal-html,0,0.999,2026-12-30
+vd/19106,260077,fr,portal-html,0,0.999,2026-12-30
+vd/19106,97100,fr,portal-html,0,1.000,2026-12-30
+vd/19106,97111,fr,portal-html,0,1.000,2026-12-30
+vd/19106,97114,fr,portal: words differ,48,0.998,2026-12-30
+vd/19108,219215,fr,portal: words differ,976,1.000,2026-12-30
+vd/19108,223565,fr,portal: words differ,976,1.000,2026-12-30
+vd/19108,231192,fr,portal: words differ,950,1.000,2026-12-30
+vd/19108,256102,fr,portal: words differ,1109,1.000,2026-12-30
+vd/19108,97121,fr,portal-html,0,0.999,2026-12-30
+vd/19108,97131,fr,portal: words differ,24,0.998,2026-12-30
+vd/19108,97165,fr,portal: words differ,1782,0.999,2026-12-30
+vd/19108,97176,fr,portal: words differ,1776,0.999,2026-12-30
+vd/19108,97181,fr,portal: words differ,1789,0.999,2026-12-30
+vd/19108,97184,fr,portal: words differ,1772,0.999,2026-12-30
+vd/19122,97215,fr,portal: other date,0,0.000,2026-12-30
+vd/19122,97224,fr,portal: other date,0,0.000,2026-12-30
+vd/19126,97269,fr,portal: other date,0,0.000,2026-12-30
+vd/19126,97272,fr,portal: other date,0,0.000,2026-12-30
+vd/19128,183753,fr,portal: words differ,344,0.999,2026-12-30
+vd/19128,223512,fr,portal: words differ,336,0.999,2026-12-30
+vd/19128,232603,fr,portal: words differ,344,1.000,2026-12-30
+vd/19128,239874,fr,portal: words differ,392,1.000,2026-12-30
+vd/19128,256333,fr,portal: words differ,408,1.000,2026-12-30
+vd/19128,260965,fr,portal: words differ,392,1.000,2026-12-30
+vd/19128,97278,fr,portal: other date,0,0.000,2026-12-30
+vd/19128,97279,fr,portal: other date,0,0.000,2026-12-30
+vd/19128,97282,fr,portal: other date,0,0.000,2026-12-30
+vd/19128,97305,fr,portal: other date,0,0.000,2026-12-30
+vd/19128,97312,fr,portal: other date,0,0.000,2026-12-30
+vd/19128,97314,fr,portal: other date,0,0.000,2026-12-30
+vd/19128,97321,fr,portal: words differ,392,1.000,2026-12-30
+vd/19133,183293,fr,portal: no page,0,0.000,2026-12-30
+vd/19133,185577,fr,portal: no page,0,0.000,2026-12-30
+vd/19133,214810,fr,portal: no page,0,0.000,2026-12-30
+vd/19133,245844,fr,portal: no page,0,0.000,2026-12-30
+vd/19133,97346,fr,portal: no page,0,0.000,2026-12-30
+vd/19133,97351,fr,portal: no page,0,0.000,2026-12-30
+vd/19133,97360,fr,portal: no page,0,0.000,2026-12-30
+vd/19133,97366,fr,portal: no page,0,0.000,2026-12-30
+vd/19133,97370,fr,portal: no page,0,0.000,2026-12-30
+vd/19141,97389,fr,portal: other date,0,0.000,2026-12-30
+vd/19144,250274,fr,portal-html,0,1.000,2026-12-30
+vd/19144,97415,fr,portal: other date,0,0.000,2026-12-30
+vd/19144,97429,fr,portal-html,0,1.000,2026-12-30
+vd/19144,97437,fr,portal-html,0,1.000,2026-12-30
+vd/19149,97461,fr,portal: no page,0,0.000,2026-12-30
+vd/19152,183192,fr,portal: no page,0,0.000,2026-12-30
+vd/19152,211281,fr,portal: no page,0,0.000,2026-12-30
+vd/19155,183389,fr,portal: other date,0,0.000,2026-12-30
+vd/19155,97496,fr,portal: other date,0,0.000,2026-12-30
+vd/19155,97509,fr,portal: other date,0,0.000,2026-12-30
+vd/19157,97546,fr,portal: no page,0,0.000,2026-12-30
+vd/19157,97550,fr,portal: no page,0,0.000,2026-12-30
+vd/19158,97559,fr,portal: no page,0,0.000,2026-12-30
+vd/19159,97560,fr,portal-html,0,0.999,2026-12-30
+vd/19159,97561,fr,portal-html,0,1.000,2026-12-30
+vd/19161,97581,fr,portal-html,8,1.000,2026-12-30
+vd/19168,97635,fr,portal: no page,0,0.000,2026-12-30
+vd/19170,191097,fr,portal-html,0,1.000,2026-12-30
+vd/19170,97642,fr,portal: other date,0,0.000,2026-12-30
+vd/19170,97646,fr,portal: other date,0,0.000,2026-12-30
+vd/19170,97648,fr,portal: other date,0,0.000,2026-12-30
+vd/19170,97657,fr,portal: other date,0,0.000,2026-12-30
+vd/19170,97682,fr,portal: other date,0,0.000,2026-12-30
+vd/19170,97693,fr,portal: other date,0,0.000,2026-12-30
+vd/19170,97701,fr,portal: other date,0,0.000,2026-12-30
+vd/19170,97712,fr,portal: other date,0,0.000,2026-12-30
+vd/19170,97722,fr,portal: other date,0,0.000,2026-12-30
+vd/19170,97739,fr,portal: other date,0,0.000,2026-12-30
+vd/19192,97797,fr,portal: no page,0,0.000,2026-12-30
+vd/19195,97814,fr,portal: no page,0,0.000,2026-12-30
+vd/19197,209161,fr,portal: no page,0,0.000,2026-12-30
+vd/19198,223522,fr,portal-html,0,0.999,2026-12-30
+vd/19198,97837,fr,portal: other date,0,0.000,2026-12-30
+vd/19202,97855,fr,portal: no page,0,0.000,2026-12-30
+vd/19203,183278,fr,portal-html,0,1.000,2026-12-30
+vd/19203,251748,fr,portal-html,0,1.000,2026-12-30
+vd/19203,97857,fr,portal: other date,0,0.000,2026-12-30
+vd/19203,97874,fr,portal: other date,0,0.000,2026-12-30
+vd/19203,97886,fr,portal: other date,0,0.000,2026-12-30
+vd/19203,97901,fr,portal: words differ,37,0.999,2026-12-30
+vd/19203,97907,fr,portal: words differ,56,1.000,2026-12-30
+vd/19203,97922,fr,portal: words differ,56,1.000,2026-12-30
+vd/19203,97933,fr,portal: words differ,72,0.998,2026-12-30
+vd/19215,97969,fr,portal: no page,0,0.000,2026-12-30
+vd/19221,98010,fr,portal-html,8,1.000,2026-12-30
+vd/19224,98031,fr,portal: no page,0,0.000,2026-12-30
+vd/19224,98037,fr,portal: no page,0,0.000,2026-12-30
+vd/19228,98046,fr,portal: other date,0,0.000,2026-12-30
+vd/19233,183865,fr,portal: other date,0,0.000,2026-12-30
+vd/19233,230700,fr,portal: other date,0,0.000,2026-12-30
+vd/19233,98082,fr,portal: other date,0,0.000,2026-12-30
+vd/19233,98085,fr,portal: other date,0,0.000,2026-12-30
+vd/19233,98088,fr,portal: other date,0,0.000,2026-12-30
+vd/19233,98090,fr,portal: other date,0,0.000,2026-12-30
+vd/19233,98096,fr,portal: other date,0,0.000,2026-12-30
+vd/19233,98107,fr,portal: other date,0,0.000,2026-12-30
+vd/19233,98109,fr,portal: other date,0,0.000,2026-12-30
+vd/19239,209675,fr,portal-html,0,1.000,2026-12-30
+vd/19239,253957,fr,portal-html,8,1.000,2026-12-30
+vd/19239,98118,fr,portal: words differ,0,0.935,2026-12-30
+vd/19239,98130,fr,portal-html,0,1.000,2026-12-30
+vd/19239,98151,fr,portal: words differ,72,0.996,2026-12-30
+vd/19250,98185,fr,portal-html,0,1.000,2026-12-30
+vd/19250,98195,fr,portal-html,8,0.997,2026-12-30
+vd/19250,98207,fr,portal-html,0,1.000,2026-12-30
+vd/19250,98215,fr,portal-html,8,1.000,2026-12-30
+vd/19264,98295,fr,portal: no page,0,0.000,2026-12-30
+vd/19267,98309,fr,portal-html,8,0.998,2026-12-30
+vd/19267,98318,fr,portal-html,8,0.998,2026-12-30
+vd/19271,98338,fr,portal: no page,0,0.000,2026-12-30
+vd/19273,183284,fr,portal-html,0,1.000,2026-12-30
+vd/19273,98355,fr,portal: other date,0,0.000,2026-12-30
+vd/19293,98478,fr,portal: no page,0,0.000,2026-12-30
+vd/19298,98513,fr,portal: no page,0,0.000,2026-12-30
+vd/19301,98531,fr,portal: no page,0,0.000,2026-12-30
+vd/19307,230670,fr,portal-html,8,0.999,2026-12-30
+vd/19311,260707,fr,portal-html,0,1.000,2026-12-30
+vd/19311,98586,fr,portal: words differ,80,0.955,2026-12-30
+vd/19311,98594,fr,portal: words differ,80,0.953,2026-12-30
+vd/19311,98613,fr,portal: words differ,40,1.000,2026-12-30
+vd/19316,184001,fr,portal: words differ,416,1.000,2026-12-30
+vd/19316,209532,fr,portal: words differ,416,1.000,2026-12-30
+vd/19316,211169,fr,portal: words differ,424,1.000,2026-12-30
+vd/19316,256214,fr,portal: words differ,696,1.000,2026-12-30
+vd/19316,98623,fr,portal-html,0,1.000,2026-12-30
+vd/19316,98659,fr,portal: words differ,840,0.998,2026-12-30
+vd/19316,98664,fr,portal: words differ,414,1.000,2026-12-30
+vd/19322,98692,fr,portal: no page,0,0.000,2026-12-30
+vd/19325,98707,fr,portal: no page,0,0.000,2026-12-30
+vd/19329,209364,fr,portal-html,0,1.000,2026-12-30
+vd/19329,98711,fr,portal-html,0,1.000,2026-12-30
+vd/19329,98717,fr,portal: words differ,40,0.999,2026-12-30
+vd/19329,98743,fr,portal-html,12,1.000,2026-12-30
+vd/19329,98753,fr,portal: words differ,28,1.000,2026-12-30
+vd/19342,231131,fr,portal-html,0,1.000,2026-12-30
+vd/19342,98789,fr,portal: other date,0,0.000,2026-12-30
+vd/19342,98819,fr,portal: other date,0,0.000,2026-12-30
+vd/19342,98824,fr,portal-html,0,0.999,2026-12-30
+vd/19342,98831,fr,portal-html,0,0.999,2026-12-30
+vd/19355,232493,fr,portal: words differ,544,1.000,2026-12-30
+vd/19355,98868,fr,portal-html,0,0.998,2026-12-30
+vd/19355,98876,fr,portal: words differ,23,0.997,2026-12-30
+vd/19355,98885,fr,portal: words differ,278,0.998,2026-12-30
+vd/19355,98888,fr,portal: words differ,278,0.998,2026-12-30
+vd/19355,98895,fr,portal: words differ,544,0.999,2026-12-30
+vd/19360,183488,fr,portal-html,0,0.999,2026-12-30
+vd/19360,98920,fr,portal: other date,0,0.000,2026-12-30
+vd/19368,98955,fr,portal: no page,0,0.000,2026-12-30
+vd/19369,183652,fr,portal-html,0,1.000,2026-12-30
+vd/19388,99068,fr,portal-html,0,0.998,2026-12-30
+vd/19388,99086,fr,portal-html,8,0.999,2026-12-30
+vd/19388,99088,fr,portal-html,8,0.994,2026-12-30
+vd/19388,99097,fr,portal-html,0,0.995,2026-12-30
+vd/19402,250275,fr,portal-html,8,0.999,2026-12-30
+vd/19402,251303,fr,portal-html,0,0.999,2026-12-30
+vd/19402,99147,fr,portal: other date,0,0.000,2026-12-30
+vd/19402,99168,fr,portal: other date,0,0.000,2026-12-30
+vd/19402,99169,fr,portal-html,0,0.999,2026-12-30
+vd/19410,220785,fr,portal: words differ,24,1.000,2026-12-30
+vd/19410,224523,fr,portal: words differ,24,1.000,2026-12-30
+vd/19410,99203,fr,portal: other date,0,0.000,2026-12-30
+vd/19410,99211,fr,portal: words differ,112,1.000,2026-12-30
+vd/19410,99216,fr,portal: words differ,120,0.999,2026-12-30
+vd/19410,99222,fr,portal: words differ,120,0.999,2026-12-30
+vd/19417,99251,fr,portal: no page,0,0.000,2026-12-30
+vd/19420,189036,fr,portal: other date,0,0.000,2026-12-30
+vd/19420,194424,fr,portal: other date,0,0.000,2026-12-30
+vd/19420,256332,fr,portal-html,0,1.000,2026-12-30
+vd/19420,99263,fr,portal: other date,0,0.000,2026-12-30
+vd/19420,99270,fr,portal: other date,0,0.000,2026-12-30
+vd/19420,99277,fr,portal: other date,0,0.000,2026-12-30
+vd/19423,99304,fr,portal-html,0,0.999,2026-12-30
+vd/19460,99462,fr,portal: words differ,40,0.999,2026-12-30
+vd/19460,99473,fr,portal: words differ,55,1.000,2026-12-30
+vd/19460,99487,fr,portal: words differ,88,0.999,2026-12-30
+vd/19470,99532,fr,portal-html,0,1.000,2026-12-30
+vd/19470,99543,fr,portal: words differ,32,0.997,2026-12-30
+vd/19470,99569,fr,portal: words differ,40,0.998,2026-12-30
+vd/19470,99593,fr,portal-html,16,0.998,2026-12-30
+vd/19470,99609,fr,portal-html,0,1.000,2026-12-30
+vd/19480,99627,fr,portal: other date,0,0.000,2026-12-30
+vd/19486,99693,fr,portal: no page,0,0.000,2026-12-30
+vd/19496,99753,fr,portal: no page,0,0.000,2026-12-30
+vd/19501,207386,fr,portal: other date,0,0.000,2026-12-30
+vd/19508,99832,fr,portal: other date,0,0.000,2026-12-30
+vd/19513,99879,fr,portal: no page,0,0.000,2026-12-30
+vd/19517,99922,fr,portal-html,24,0.996,2026-12-30
+vd/19517,99992,fr,portal-html,0,1.000,2026-12-30
+vd/19551,100116,fr,portal-html,0,0.998,2026-12-30
+vd/19551,100134,fr,portal-html,8,1.000,2026-12-30
+vd/19551,100151,fr,portal-html,24,0.998,2026-12-30
+vd/19551,100183,fr,portal-html,0,0.998,2026-12-30
+vd/19551,100187,fr,portal-html,0,0.998,2026-12-30
+vd/19551,100213,fr,portal-html,0,0.998,2026-12-30
+vd/19551,100220,fr,portal-html,0,0.998,2026-12-30
+vd/19551,100230,fr,portal-html,0,0.998,2026-12-30
+vd/19551,100243,fr,portal-html,0,0.998,2026-12-30
+vd/19551,100252,fr,portal-html,8,0.999,2026-12-30
+vd/19551,192197,fr,portal-html,8,1.000,2026-12-30
+vd/19551,211040,fr,portal-html,8,1.000,2026-12-30
+vd/19551,226557,fr,portal-html,8,0.999,2026-12-30
+vd/19551,226951,fr,portal-html,0,0.999,2026-12-30
+vd/19576,100302,fr,portal: other date,0,0.000,2026-12-30
+vd/19576,100316,fr,portal: other date,0,0.000,2026-12-30
+vd/19576,100334,fr,portal-html,8,1.000,2026-12-30
+vd/19576,100354,fr,portal-html,0,0.999,2026-12-30
+vd/19576,100363,fr,portal-html,0,0.999,2026-12-30
+vd/19576,100377,fr,portal-html,0,0.999,2026-12-30
+vd/19576,100400,fr,portal-html,0,0.998,2026-12-30
+vd/19576,100408,fr,portal-html,0,0.999,2026-12-30
+vd/19576,100418,fr,portal-html,0,0.998,2026-12-30
+vd/19576,100431,fr,portal-html,0,0.998,2026-12-30
+vd/19576,100444,fr,portal-html,0,0.998,2026-12-30
+vd/19576,100458,fr,portal-html,16,0.995,2026-12-30
+vd/19576,100468,fr,portal-html,8,1.000,2026-12-30
+vd/19576,183273,fr,portal-html,0,1.000,2026-12-30
+vd/19576,200335,fr,portal-html,0,1.000,2026-12-30
+vd/19576,229755,fr,portal-html,0,1.000,2026-12-30
+vd/19607,100520,fr,portal: no page,0,0.000,2026-12-30
+vd/19610,100541,fr,portal: no page,0,0.000,2026-12-30
+vd/19613,100564,fr,portal-html,0,1.000,2026-12-30
+vd/19622,100632,fr,portal: no page,0,0.000,2026-12-30
+vd/19627,100641,fr,portal-html,0,1.000,2026-12-30
+vd/19627,100671,fr,portal: words differ,43,0.983,2026-12-30
+vd/19627,100695,fr,portal-html,0,0.983,2026-12-30
+vd/19627,100705,fr,portal-html,0,0.982,2026-12-30
+vd/19647,100752,fr,portal: other date,0,0.000,2026-12-30
+vd/19647,100769,fr,portal-html,0,0.998,2026-12-30
+vd/19647,100796,fr,portal-html,0,0.998,2026-12-30
+vd/19647,100804,fr,portal-html,0,0.998,2026-12-30
+vd/19647,100812,fr,portal-html,8,0.998,2026-12-30
+vd/19647,200419,fr,portal-html,0,1.000,2026-12-30
+vd/19647,215615,fr,portal-html,0,1.000,2026-12-30
+vd/19663,100834,fr,portal-html,0,1.000,2026-12-30
+vd/19663,100865,fr,portal-html,0,1.000,2026-12-30
+vd/19673,100920,fr,portal-html,0,0.994,2026-12-30
+vd/19683,100933,fr,portal-html,24,1.000,2026-12-30
+vd/19683,233041,fr,portal-html,8,1.000,2026-12-30
+vd/19692,100984,fr,portal: no page,0,0.000,2026-12-30
+vd/19695,101007,fr,portal: other date,0,0.000,2026-12-30
+vd/19706,101057,fr,portal: words differ,48,0.999,2026-12-30
+vd/19706,101060,fr,portal: words differ,32,0.999,2026-12-30
+vd/19706,101085,fr,portal: words differ,48,1.000,2026-12-30
+vd/19706,101092,fr,portal: words differ,40,0.999,2026-12-30
+vd/19706,183699,fr,portal-html,0,0.999,2026-12-30
+vd/19706,209731,fr,portal-html,0,0.999,2026-12-30
+vd/19728,101159,fr,portal: other date,0,0.000,2026-12-30
+vd/19728,101162,fr,portal: other date,0,0.000,2026-12-30
+vd/19728,101218,fr,portal-html,0,0.998,2026-12-30
+vd/19728,101229,fr,portal-html,0,0.999,2026-12-30
+vd/19728,101252,fr,portal: other date,0,0.999,2026-12-30
+vd/19728,101261,fr,portal-html,0,1.000,2026-12-30
+vd/19728,101268,fr,portal-html,0,0.999,2026-12-30
+vd/19728,101281,fr,portal-html,0,0.999,2026-12-30
+vd/19728,101321,fr,portal: words differ,28,0.999,2026-12-30
+vd/19728,101345,fr,portal: words differ,48,0.999,2026-12-30
+vd/19728,101417,fr,portal: words differ,56,0.998,2026-12-30
+vd/19728,101433,fr,portal: words differ,54,0.999,2026-12-30
+vd/19728,101461,fr,portal: words differ,120,0.998,2026-12-30
+vd/19728,101474,fr,portal: words differ,72,0.999,2026-12-30
+vd/19728,200234,fr,portal-html,16,0.999,2026-12-30
+vd/19728,208148,fr,portal-html,16,0.999,2026-12-30
+vd/19728,221541,fr,portal-html,0,0.999,2026-12-30
+vd/19728,223735,fr,portal-html,0,0.999,2026-12-30
+vd/19728,231645,fr,portal-html,0,0.999,2026-12-30
+vd/19728,232876,fr,portal-html,0,0.999,2026-12-30
+vd/19728,258912,fr,portal-html,0,0.999,2026-12-30
+vd/19784,101589,fr,portal: other date,0,0.000,2026-12-30
+vd/19784,101646,fr,portal: other date,0,0.000,2026-12-30
+vd/19792,101694,fr,portal: other date,0,0.000,2026-12-30
+vd/19792,101738,fr,portal: other date,0,0.000,2026-12-30
+vd/19809,101881,fr,portal: other date,0,0.000,2026-12-30
+vd/19809,101891,fr,portal-html,8,1.000,2026-12-30
+vd/19813,101920,fr,portal: other date,0,0.000,2026-12-30
+vd/19816,101988,fr,portal-html,8,0.999,2026-12-30
+vd/19822,102044,fr,portal: no page,0,0.000,2026-12-30
+vd/19822,200324,fr,portal: no page,0,0.000,2026-12-30
+vd/19826,102060,fr,portal: other date,0,0.000,2026-12-30
+vd/19826,102094,fr,portal-html,0,0.999,2026-12-30
+vd/19826,102101,fr,portal-html,0,1.000,2026-12-30
+vd/19832,102166,fr,portal: no page,0,0.000,2026-12-30
+vd/19832,102214,fr,portal: no page,0,0.000,2026-12-30
+vd/19832,102226,fr,portal: no page,0,0.000,2026-12-30
+vd/19839,209358,fr,portal: no page,0,0.000,2026-12-30
+vd/19853,102452,fr,portal-html,0,0.996,2026-12-30
+vd/19853,102472,fr,portal-html,0,0.999,2026-12-30
+vd/19853,102499,fr,portal-html,6,0.976,2026-12-30
+vd/19853,209490,fr,portal-html,0,0.999,2026-12-30
+vd/19858,102513,fr,portal-html,0,0.998,2026-12-30
+vd/19858,102566,fr,portal-html,16,1.000,2026-12-30
+vd/19858,183980,fr,portal-html,0,1.000,2026-12-30
+vd/19858,250719,fr,portal-html,0,1.000,2026-12-30
+vd/19872,102693,fr,portal: other date,0,0.000,2026-12-30
+vd/19872,102715,fr,portal-html,0,1.000,2026-12-30
+vd/19872,102724,fr,portal-html,0,0.999,2026-12-30
+vd/19878,102750,fr,portal: other date,0,0.000,2026-12-30
+vd/19878,102777,fr,portal: other date,0,0.000,2026-12-30
+vd/19878,102801,fr,portal: other date,0,0.000,2026-12-30
+vd/19884,102825,fr,portal: no page,0,0.000,2026-12-30
+vd/19893,102923,fr,portal: no page,0,0.000,2026-12-30
+vd/19896,102964,fr,portal: other date,0,0.000,2026-12-30
+vd/19896,102971,fr,portal: other date,0,0.000,2026-12-30
+vd/19896,102984,fr,portal-html,8,0.998,2026-12-30
+vd/19904,103008,fr,portal: other date,0,0.000,2026-12-30
+vd/19904,103031,fr,portal: other date,0,0.000,2026-12-30
+vd/19904,183805,fr,portal-html,8,0.999,2026-12-30
+vd/19904,191883,fr,portal-html,16,0.999,2026-12-30
+vd/19911,103078,fr,portal: other date,0,0.000,2026-12-30
+vd/19918,103142,fr,portal-html,0,1.000,2026-12-30
+vd/19923,103179,fr,portal: no page,0,0.000,2026-12-30
+vd/19924,103184,fr,portal-html,0,0.999,2026-12-30
+vd/19924,103242,fr,portal-html,0,0.998,2026-12-30
+vd/19924,103264,fr,portal-html,0,0.998,2026-12-30
+vd/19924,103293,fr,portal: words differ,32,0.998,2026-12-30
+vd/19924,223586,fr,portal-html,0,1.000,2026-12-30
+vd/19934,103405,fr,portal-html,8,0.995,2026-12-30
+vd/19940,103454,fr,portal-html,0,1.000,2026-12-30
+vd/19945,103486,fr,portal: no page,0,0.000,2026-12-30
+vd/19956,209443,fr,portal: no page,0,0.000,2026-12-30
+vd/19960,103628,fr,portal: no page,0,0.000,2026-12-30
+vd/19961,103636,fr,portal-html,0,0.997,2026-12-30
+vd/19961,103639,fr,portal-html,8,0.971,2026-12-30
+vd/19961,103641,fr,portal-html,8,0.997,2026-12-30
+vd/19961,103645,fr,portal-html,0,0.997,2026-12-30
+vd/19961,103650,fr,portal-html,16,0.997,2026-12-30
+vd/19961,103664,fr,portal-html,8,0.999,2026-12-30
+vd/19961,103694,fr,portal-html,0,0.999,2026-12-30
+vd/19961,103698,fr,portal-html,0,0.999,2026-12-30
+vd/19961,103702,fr,portal-html,0,0.999,2026-12-30
+vd/19961,103708,fr,portal-html,0,0.998,2026-12-30
+vd/19961,103728,fr,portal-html,0,0.999,2026-12-30
+vd/19961,103732,fr,portal-html,0,0.999,2026-12-30
+vd/19961,103738,fr,portal-html,0,0.999,2026-12-30
+vd/19961,103740,fr,portal-html,0,0.999,2026-12-30
+vd/19961,103749,fr,portal: words differ,0,0.953,2026-12-30
+vd/19961,103760,fr,portal: words differ,0,0.883,2026-12-30
+vd/19961,103767,fr,portal: words differ,0,0.953,2026-12-30
+vd/19961,103781,fr,portal: words differ,48,0.961,2026-12-30
+vd/19961,103790,fr,portal-html,0,0.999,2026-12-30
+vd/19961,189800,fr,portal-html,0,1.000,2026-12-30
+vd/19961,219237,fr,portal-html,0,1.000,2026-12-30
+vd/19961,219636,fr,portal-html,16,1.000,2026-12-30
+vd/19961,221417,fr,portal-html,0,1.000,2026-12-30
+vd/19961,251523,fr,portal-html,0,1.000,2026-12-30
+vd/19961,256412,fr,portal-html,0,1.000,2026-12-30
+vd/19980,103861,fr,portal: other date,0,0.000,2026-12-30
+vd/19980,103913,fr,portal: other date,0,0.000,2026-12-30
+vd/19980,209824,fr,portal-html,8,1.000,2026-12-30
+vd/19998,104030,fr,portal: other date,0,0.000,2026-12-30
+vd/19998,104040,fr,portal: words differ,3048,0.995,2026-12-30
+vd/20003,104064,fr,portal: no page,0,0.000,2026-12-30
+vd/20004,104069,fr,portal: no page,0,0.000,2026-12-30
+vd/20004,104085,fr,portal: no page,0,0.000,2026-12-30
+vd/20004,104106,fr,portal: no page,0,0.000,2026-12-30
+vd/20010,104142,fr,portal-html,0,1.000,2026-12-30
+vd/20023,104248,fr,portal-html,24,0.997,2026-12-30
+vd/20023,104269,fr,portal-html,24,0.994,2026-12-30
+vd/20023,104288,fr,portal-html,24,0.993,2026-12-30
+vd/20032,200277,fr,portal: no page,0,0.000,2026-12-30
+vd/20037,104428,fr,portal: no page,0,0.000,2026-12-30
+vd/20042,104457,fr,portal: no page,0,0.000,2026-12-30
+vd/20045,104481,fr,portal: no page,0,0.000,2026-12-30
+vd/20047,104505,fr,portal-html,0,0.994,2026-12-30
+vd/20047,104525,fr,portal-html,0,1.000,2026-12-30
+vd/20047,183994,fr,portal-html,0,1.000,2026-12-30
+vd/20054,104584,fr,portal: no page,0,0.000,2026-12-30
+vd/20058,104606,fr,portal: no page,0,0.000,2026-12-30
+vd/20061,104612,fr,portal-html,8,1.000,2026-12-30
+vd/20061,104613,fr,portal-html,8,1.000,2026-12-30
+vd/20061,104644,fr,portal: words differ,55,0.993,2026-12-30
+vd/20061,104658,fr,portal: words differ,64,0.993,2026-12-30
+vd/20061,226358,fr,portal-html,0,1.000,2026-12-30
+vd/20068,104682,fr,portal: other date,0,0.000,2026-12-30
+vd/20068,104728,fr,portal: other date,0,0.000,2026-12-30
+vd/20068,104735,fr,portal: other date,0,0.000,2026-12-30
+vd/20068,104738,fr,portal: other date,0,0.000,2026-12-30
+vd/20068,104754,fr,portal: other date,0,0.000,2026-12-30
+vd/20068,104756,fr,portal: other date,0,0.000,2026-12-30
+vd/20068,104763,fr,portal: other date,0,0.000,2026-12-30
+vd/20068,104772,fr,portal: other date,0,0.000,2026-12-30
+vd/20068,183216,fr,portal: other date,0,0.000,2026-12-30
+vd/20068,215136,fr,portal: other date,0,0.000,2026-12-30
+vd/20068,215496,fr,portal: other date,0,0.000,2026-12-30
+vd/20068,252116,fr,portal-html,8,1.000,2026-12-30
+vd/20077,104797,fr,portal: other date,0,0.000,2026-12-30
+vd/20077,230608,fr,portal-html,8,1.000,2026-12-30
+vd/20084,210389,fr,portal-html,0,1.000,2026-12-30
+vd/20084,233158,fr,portal-html,0,1.000,2026-12-30
+vd/20089,104915,fr,portal: other date,0,0.000,2026-12-30
+vd/20089,209683,fr,portal: other date,0,0.000,2026-12-30
+vd/20094,104960,fr,portal: other date,0,0.000,2026-12-30
+vd/20100,105027,fr,portal: other date,0,0.000,2026-12-30
+vd/20100,105040,fr,portal: other date,0,0.000,2026-12-30
+vd/20100,105052,fr,portal: other date,0,0.000,2026-12-30
+vd/20109,105143,fr,portal: other date,0,0.000,2026-12-30
+vd/20109,105155,fr,portal-html,8,0.997,2026-12-30
+vd/20109,219214,fr,portal-html,0,0.997,2026-12-30
+vd/20109,219538,fr,portal-html,8,0.997,2026-12-30
+vd/20114,105200,fr,portal: other date,0,0.000,2026-12-30
+vd/20114,105210,fr,portal-html,0,0.998,2026-12-30
+vd/20123,188212,fr,portal-html,0,1.000,2026-12-30
+vd/20131,105305,fr,portal: other date,0,0.000,2026-12-30
+vd/20131,105339,fr,portal: other date,0,0.000,2026-12-30
+vd/20131,105347,fr,portal: other date,0,0.000,2026-12-30
+vd/20131,105409,fr,portal: other date,0,0.000,2026-12-30
+vd/20131,105476,fr,portal: other date,0,0.000,2026-12-30
+vd/20131,105488,fr,portal-html,8,0.999,2026-12-30
+vd/20131,105497,fr,portal-html,16,0.997,2026-12-30
+vd/20131,105512,fr,portal-html,0,0.995,2026-12-30
+vd/20131,105532,fr,portal-html,8,0.999,2026-12-30
+vd/20131,215453,fr,portal-html,8,1.000,2026-12-30
+vd/20131,239196,fr,portal-html,0,1.000,2026-12-30
+vd/20131,247472,fr,portal-html,8,1.000,2026-12-30
+vd/20155,105594,fr,portal: other date,0,0.000,2026-12-30
+vd/20168,105693,fr,portal: no page,0,0.000,2026-12-30
+vd/20169,105697,fr,portal: other date,0,0.000,2026-12-30
+vd/20169,105758,fr,portal: other date,0,0.000,2026-12-30
+vd/20169,105768,fr,portal-html,24,0.992,2026-12-30
+vd/20176,192323,fr,portal-html,8,1.000,2026-12-30
+vd/20183,105854,fr,portal: other date,0,0.000,2026-12-30
+vd/20186,105894,fr,portal: no page,0,0.000,2026-12-30
+vd/20188,105934,fr,portal-html,8,0.998,2026-12-30
+vd/20188,105938,fr,portal-html,8,0.998,2026-12-30
+vd/20188,105946,fr,portal-html,0,1.000,2026-12-30
+vd/20194,105998,fr,portal: words differ,24,0.969,2026-12-30
+vd/20194,106040,fr,portal-html,8,1.000,2026-12-30
+vd/20194,106053,fr,portal-html,16,0.998,2026-12-30
+vd/20194,106074,fr,portal-html,21,0.999,2026-12-30
+vd/20194,245350,fr,portal-html,0,1.000,2026-12-30
+vd/20194,245566,fr,portal-html,0,1.000,2026-12-30
+vd/20211,106127,fr,portal-html,0,0.999,2026-12-30
+vd/20211,106219,fr,portal-html,16,0.999,2026-12-30
+vd/20211,106265,fr,portal: words differ,0,0.938,2026-12-30
+vd/20211,261090,fr,portal-html,0,0.999,2026-12-30
+vd/20230,106311,fr,portal: words differ,8,0.001,2026-12-30
+vd/20239,106410,fr,portal: no page,0,0.000,2026-12-30
+vd/20241,106441,fr,portal: no page,0,0.000,2026-12-30
+vd/20257,106584,fr,portal: no page,0,0.000,2026-12-30
+vd/20261,106610,fr,portal-html,0,0.998,2026-12-30
+vd/20261,106630,fr,portal-html,0,1.000,2026-12-30
+vd/20261,106642,fr,portal-html,8,0.998,2026-12-30
+vd/20265,106676,fr,portal-html,0,0.995,2026-12-30
+vd/20265,106707,fr,portal: words differ,32,0.999,2026-12-30
+vd/20265,106758,fr,portal: words differ,152,0.999,2026-12-30
+vd/20265,106789,fr,portal: words differ,136,0.999,2026-12-30
+vd/20265,106806,fr,portal: words differ,136,0.999,2026-12-30
+vd/20265,106854,fr,portal: words differ,152,1.000,2026-12-30
+vd/20265,106877,fr,portal: words differ,152,0.999,2026-12-30
+vd/20265,106907,fr,portal: words differ,174,0.999,2026-12-30
+vd/20265,106923,fr,portal: words differ,168,0.999,2026-12-30
+vd/20265,183991,fr,portal: words differ,111,1.000,2026-12-30
+vd/20265,212799,fr,portal: words differ,86,1.000,2026-12-30
+vd/20296,107011,fr,portal-html,0,0.999,2026-12-30
+vd/20296,107024,fr,portal: words differ,16,0.004,2026-12-30
+vd/20296,107056,fr,portal-html,16,0.994,2026-12-30
+vd/20296,107108,fr,portal: words differ,144,0.906,2026-12-30
+vd/20296,107113,fr,portal-html,8,0.993,2026-12-30
+vd/20296,107132,fr,portal-html,7,0.988,2026-12-30
+vd/20296,107154,fr,portal-html,8,0.988,2026-12-30
+vd/20296,107226,fr,portal: words differ,1108,0.994,2026-12-30
+vd/20319,107294,fr,portal: no page,0,0.000,2026-12-30
+vd/20322,107300,fr,portal: no page,0,0.000,2026-12-30
+vd/20323,107303,fr,portal: other date,0,0.000,2026-12-30
+vd/20323,107339,fr,portal: other date,0,0.000,2026-12-30
+vd/20334,107386,fr,portal: no page,0,0.000,2026-12-30
+vd/20338,107414,fr,portal: no page,0,0.000,2026-12-30
+vd/20342,107449,fr,portal-html,8,0.998,2026-12-30
+vd/20350,107526,fr,portal: no page,0,0.000,2026-12-30
+vd/20352,209267,fr,portal: other date,0,0.000,2026-12-30
+vd/20352,247695,fr,portal-html,0,0.999,2026-12-30
+vd/20356,107596,fr,portal: no page,0,0.000,2026-12-30
+vd/20359,107603,fr,portal: no page,0,0.000,2026-12-30
+vd/20359,107624,fr,portal: no page,0,0.000,2026-12-30
+vd/20360,107636,fr,portal: no page,0,0.000,2026-12-30
+vd/20361,107644,fr,portal-html,7,0.999,2026-12-30
+vd/20361,107650,fr,portal: other date,0,0.998,2026-12-30
+vd/20361,107672,fr,portal-html,0,0.998,2026-12-30
+vd/20372,209766,fr,portal-html,8,1.000,2026-12-30
+vd/20375,107807,fr,portal: no page,0,0.000,2026-12-30
+vd/20379,107843,fr,portal: no page,0,0.000,2026-12-30
+vd/20382,107867,fr,portal: other date,0,0.000,2026-12-30
+vd/20388,107886,fr,portal: no page,0,0.000,2026-12-30
+vd/20390,183653,fr,portal-html,0,1.000,2026-12-30
+vd/20390,211153,fr,portal-html,8,1.000,2026-12-30
+vd/20395,107957,fr,portal: no page,0,0.000,2026-12-30
+vd/20395,107973,fr,portal: no page,0,0.000,2026-12-30
+vd/20397,108003,fr,portal: other date,0,0.000,2026-12-30
+vd/20402,108015,fr,portal: no page,0,0.000,2026-12-30
+vd/20402,108026,fr,portal: no page,0,0.000,2026-12-30
+vd/20402,108067,fr,portal: no page,0,0.000,2026-12-30
+vd/20406,108079,fr,portal: words differ,0,0.154,2026-12-30
+vd/20410,108149,fr,portal-html,0,0.998,2026-12-30
+vd/20413,108180,fr,portal: no page,0,0.000,2026-12-30
+vd/20418,108215,fr,portal: other date,0,0.000,2026-12-30
+vd/20418,108220,fr,portal: other date,0,0.000,2026-12-30
+vd/20418,108226,fr,portal: words differ,0,0.005,2026-12-30
+vd/20418,108270,fr,portal: words differ,608,0.999,2026-12-30
+vd/20418,108278,fr,portal: words differ,672,0.855,2026-12-30
+vd/20418,219236,fr,portal-html,8,1.000,2026-12-30
+vd/20427,108379,fr,portal: no page,0,0.000,2026-12-30
+vd/20432,108390,fr,portal: no page,0,0.000,2026-12-30
+vd/20433,108434,fr,portal: other date,0,0.000,2026-12-30
+vd/20433,108447,fr,portal: words differ,17294,0.981,2026-12-30
+vd/20438,183463,fr,portal: no page,0,0.000,2026-12-30
+vd/20442,108528,fr,portal: no page,0,0.000,2026-12-30
+vd/20447,108534,fr,portal: other date,0,0.000,2026-12-30
+vd/20447,108537,fr,portal: other date,0,0.000,2026-12-30
+vd/20447,108576,fr,portal: other date,0,0.000,2026-12-30
+vd/20447,108628,fr,portal: other date,0,0.000,2026-12-30
+vd/20447,108656,fr,portal-html,0,0.996,2026-12-30
+vd/20447,108690,fr,portal: other date,16,0.987,2026-12-30
+vd/20447,108706,fr,portal-html,8,0.994,2026-12-30
+vd/20447,108723,fr,portal-html,0,1.000,2026-12-30
+vd/20447,108739,fr,portal-html,0,0.998,2026-12-30
+vd/20447,200460,fr,portal-html,0,0.998,2026-12-30
+vd/20447,211283,fr,portal-html,0,0.998,2026-12-30
+vd/20447,214808,fr,portal-html,0,0.998,2026-12-30
+vd/20467,108772,fr,portal: words differ,0,0.937,2026-12-30
+vd/20467,108810,fr,portal: words differ,0,0.931,2026-12-30
+vd/20467,108841,fr,portal: words differ,0,0.933,2026-12-30
+vd/20467,108853,fr,portal: words differ,0,0.918,2026-12-30
+vd/20467,108888,fr,portal-html,24,0.995,2026-12-30
+vd/20467,108914,fr,portal: words differ,31,0.993,2026-12-30
+vd/20467,108937,fr,portal: words differ,39,0.999,2026-12-30
+vd/20467,220657,fr,portal-html,8,0.999,2026-12-30
+vd/20498,108995,fr,portal: no page,0,0.000,2026-12-30
+vd/20498,109028,fr,portal: no page,0,0.000,2026-12-30
+vd/20516,109052,fr,portal: other date,0,0.000,2026-12-30
+vd/20525,109146,fr,portal: no page,0,0.000,2026-12-30
+vd/20527,109169,fr,portal: other date,0,0.000,2026-12-30
+vd/20527,109202,fr,portal: other date,0,0.000,2026-12-30
+vd/20527,193628,fr,portal-html,0,1.000,2026-12-30
+vd/20527,209283,fr,portal-html,0,1.000,2026-12-30
+vd/20536,199212,fr,portal: other date,0,0.000,2026-12-30
+vd/20540,109284,fr,portal: no page,0,0.000,2026-12-30
+vd/20541,109286,fr,portal-html,0,0.999,2026-12-30
+vd/20541,109318,fr,portal: words differ,40,0.999,2026-12-30
+vd/20541,109370,fr,portal: words differ,51,0.998,2026-12-30
+vd/20541,109413,fr,portal: words differ,39,0.998,2026-12-30
+vd/20541,109438,fr,portal: words differ,41,1.000,2026-12-30
+vd/20541,109451,fr,portal: words differ,41,1.000,2026-12-30
+vd/20541,109467,fr,portal: words differ,56,0.999,2026-12-30
+vd/20541,109497,fr,portal: words differ,48,1.000,2026-12-30
+vd/20541,109502,fr,portal: words differ,64,1.000,2026-12-30
+vd/20541,109516,fr,portal-html,0,1.000,2026-12-30
+vd/20541,212796,fr,portal-html,0,1.000,2026-12-30
+vd/20566,109586,fr,portal: no page,0,0.000,2026-12-30
+vd/20572,109657,fr,portal: no page,0,0.000,2026-12-30
+vd/20575,109671,fr,portal: no page,0,0.000,2026-12-30
+vd/20576,109697,fr,portal: no page,0,0.000,2026-12-30
+vd/20581,109719,fr,portal-html,0,0.996,2026-12-30
+vd/20581,109739,fr,portal-html,0,0.996,2026-12-30
+vd/20585,109782,fr,portal: no page,0,0.000,2026-12-30
+vd/20588,109805,fr,portal: no page,0,0.000,2026-12-30
+vd/20594,109812,fr,portal: other date,0,0.000,2026-12-30
+vd/20600,109904,fr,portal: no page,0,0.000,2026-12-30
+vd/20601,109911,fr,portal: other date,0,0.000,2026-12-30
+vd/20601,109922,fr,portal: other date,0,0.000,2026-12-30
+vd/20601,109955,fr,portal: other date,0,0.000,2026-12-30
+vd/20601,109979,fr,portal: other date,0,0.000,2026-12-30
+vd/20601,110029,fr,portal: other date,0,0.000,2026-12-30
+vd/20601,110039,fr,portal: other date,0,0.000,2026-12-30
+vd/20601,110061,fr,portal: other date,0,0.000,2026-12-30
+vd/20601,110083,fr,portal: other date,0,0.000,2026-12-30
+vd/20601,110101,fr,portal: other date,0,0.000,2026-12-30
+vd/20601,210321,fr,portal: other date,0,0.000,2026-12-30
+vd/20601,256898,fr,portal-html,0,0.999,2026-12-30
+vd/20620,110177,fr,portal: no page,0,0.000,2026-12-30
+vd/20623,110216,fr,portal: words differ,14,0.001,2026-12-30
+vd/20623,110242,fr,portal-html,8,0.996,2026-12-30
+vd/20623,110264,fr,portal-html,8,0.996,2026-12-30
+vd/20623,110294,fr,portal: words differ,32,0.900,2026-12-30
+vd/20623,110308,fr,portal-html,16,0.998,2026-12-30
+vd/20623,110342,fr,portal-html,24,1.000,2026-12-30
+vd/20623,184003,fr,portal-html,24,1.000,2026-12-30
+vd/20623,219213,fr,portal-html,0,1.000,2026-12-30
+vd/20623,241726,fr,portal-html,0,1.000,2026-12-30
+vd/20637,110397,fr,portal: no page,0,0.000,2026-12-30
+vd/20638,110410,fr,portal: other date,0,0.991,2026-12-30
+vd/20638,110412,fr,portal: other date,0,0.991,2026-12-30
+vd/20638,110478,fr,portal: words differ,88,0.993,2026-12-30
+vd/20638,110512,fr,portal: words differ,80,0.993,2026-12-30
+vd/20638,110541,fr,portal: words differ,102,0.993,2026-12-30
+vd/20638,110576,fr,portal: other date,0,0.288,2026-12-30
+vd/20653,110640,fr,portal: no page,0,0.000,2026-12-30
+vd/20656,110660,fr,portal: no page,0,0.000,2026-12-30
+vd/20656,110675,fr,portal: no page,0,0.000,2026-12-30
+vd/20659,110697,fr,portal: other date,0,0.000,2026-12-30
+vd/20659,110717,fr,portal: other date,0,0.000,2026-12-30
+vd/20659,110755,fr,portal: other date,0,0.000,2026-12-30
+vd/20659,183885,fr,portal-html,0,0.999,2026-12-30
+vd/20659,230711,fr,portal-html,0,0.999,2026-12-30
+vd/20669,110829,fr,portal: other date,0,0.000,2026-12-30
+vd/20673,110849,fr,portal: other date,0,0.000,2026-12-30
+vd/20673,110892,fr,portal: other date,0,0.000,2026-12-30
+vd/20673,110907,fr,portal: other date,0,0.000,2026-12-30
+vd/20673,183487,fr,portal-html,0,1.000,2026-12-30
+vd/20678,110939,fr,portal-html,5,0.999,2026-12-30
+vd/20678,110973,fr,portal: words differ,40,0.999,2026-12-30
+vd/20678,110987,fr,portal-html,8,0.990,2026-12-30
+vd/20678,111002,fr,portal-html,0,0.998,2026-12-30
+vd/20678,111037,fr,portal-html,20,0.998,2026-12-30
+vd/20678,111055,fr,portal-html,16,0.998,2026-12-30
+vd/20698,111095,fr,portal: other date,0,0.000,2026-12-30
+vd/20700,111155,fr,portal-html,0,0.994,2026-12-30
+vd/20708,111226,fr,portal: no page,0,0.000,2026-12-30
+vd/20712,111234,fr,portal: no page,0,0.000,2026-12-30
+vd/20715,111259,fr,portal: no page,0,0.000,2026-12-30
+vd/20717,111291,fr,portal: other date,0,0.000,2026-12-30
+vd/20723,111337,fr,portal: no page,0,0.000,2026-12-30
+vd/20724,111374,fr,portal: other date,0,0.000,2026-12-30
+vd/20738,111445,fr,portal-html,0,0.999,2026-12-30
+vd/20738,111449,fr,portal-html,0,0.999,2026-12-30
+vd/20738,111451,fr,portal-html,0,0.998,2026-12-30
+vd/20738,111492,fr,portal: words differ,24,0.959,2026-12-30
+vd/20738,111552,fr,portal-html,16,0.999,2026-12-30
+vd/20738,111558,fr,portal-html,16,0.999,2026-12-30
+vd/20738,111578,fr,portal: words differ,40,0.999,2026-12-30
+vd/20738,111605,fr,portal: words differ,88,0.999,2026-12-30
+vd/20738,111624,fr,portal: words differ,72,0.999,2026-12-30
+vd/20738,111663,fr,portal-html,0,1.000,2026-12-30
+vd/20738,222729,fr,portal-html,0,0.999,2026-12-30
+vd/20738,255545,fr,portal-html,0,0.999,2026-12-30
+vd/20763,111723,fr,portal: no page,0,0.000,2026-12-30
+vd/20765,111753,fr,portal: no page,0,0.000,2026-12-30
+vd/20780,111840,fr,portal-html,0,1.000,2026-12-30
+vd/20780,111844,fr,portal-html,0,1.000,2026-12-30
+vd/20780,111891,fr,portal-html,0,0.999,2026-12-30
+vd/20780,111919,fr,portal-html,0,1.000,2026-12-30
+vd/20780,111943,fr,portal-html,0,0.999,2026-12-30
+vd/20780,111966,fr,portal: words differ,40,0.998,2026-12-30
+vd/20780,185829,fr,portal-html,0,0.999,2026-12-30
+vd/20795,112049,fr,portal: other date,0,0.000,2026-12-30
+vd/20795,210429,fr,portal-html,0,1.000,2026-12-30
+vd/20797,112084,fr,portal: no page,0,0.000,2026-12-30
+vd/20801,112123,fr,portal: no page,0,0.000,2026-12-30
+vd/20807,112171,fr,portal: no page,0,0.000,2026-12-30
+vd/20817,256215,fr,portal-html,0,1.000,2026-12-30
+vd/20830,112377,fr,portal: no page,0,0.000,2026-12-30
+vd/20836,112386,fr,portal-html,0,0.997,2026-12-30
+vd/20836,112393,fr,portal-html,0,0.997,2026-12-30
+vd/20836,112436,fr,portal: words differ,24,0.000,2026-12-30
+vd/20836,112503,fr,portal-html,8,0.991,2026-12-30
+vd/20836,112526,fr,portal-html,0,0.997,2026-12-30
+vd/20836,112603,fr,portal: words differ,72,0.997,2026-12-30
+vd/20836,112621,fr,portal-html,0,0.999,2026-12-30
+vd/20836,112640,fr,portal-html,8,0.999,2026-12-30
+vd/20836,112662,fr,portal: words differ,40,0.999,2026-12-30
+vd/20836,112684,fr,portal: words differ,56,0.999,2026-12-30
+vd/20836,112692,fr,portal: words differ,48,0.999,2026-12-30
+vd/20836,112715,fr,portal: words differ,56,0.999,2026-12-30
+vd/20836,112743,fr,portal-html,8,0.999,2026-12-30
+vd/20836,112751,fr,portal-html,8,0.999,2026-12-30
+vd/20836,231140,fr,portal-html,0,1.000,2026-12-30
+vd/20836,231381,fr,portal-html,0,1.000,2026-12-30
+vd/20836,236234,fr,portal-html,0,1.000,2026-12-30
+vd/20892,183654,fr,portal-html,0,1.000,2026-12-30
+vd/20897,112879,fr,portal-html,0,0.999,2026-12-30
+vd/20911,113007,fr,portal: no page,0,0.000,2026-12-30
+vd/20913,113013,fr,portal: other date,0,0.997,2026-12-30
+vd/20913,113061,fr,portal: words differ,48,0.997,2026-12-30
+vd/20913,113173,fr,portal: words differ,48,0.996,2026-12-30
+vd/20913,113257,fr,portal: words differ,56,0.997,2026-12-30
+vd/20913,113296,fr,portal: words differ,56,0.999,2026-12-30
+vd/20913,113334,fr,portal: words differ,89,1.000,2026-12-30
+vd/20913,113365,fr,portal: words differ,70,1.000,2026-12-30
+vd/20913,113403,fr,portal: words differ,96,1.000,2026-12-30
+vd/20913,113450,fr,portal: words differ,120,1.000,2026-12-30
+vd/20913,113470,fr,portal: words differ,96,1.000,2026-12-30
+vd/20913,113531,fr,portal: words differ,192,0.999,2026-12-30
+vd/20913,113607,fr,portal: words differ,160,0.999,2026-12-30
+vd/20913,113638,fr,portal: words differ,152,0.999,2026-12-30
+vd/20913,113681,fr,portal: words differ,160,0.999,2026-12-30
+vd/20913,113718,fr,portal-html,8,1.000,2026-12-30
+vd/20913,113769,fr,portal-html,8,1.000,2026-12-30
+vd/20913,113805,fr,portal-html,8,1.000,2026-12-30
+vd/20913,200393,fr,portal-html,0,1.000,2026-12-30
+vd/20913,212811,fr,portal-html,0,1.000,2026-12-30
+vd/20913,215373,fr,portal-html,0,1.000,2026-12-30
+vd/20913,233160,fr,portal-html,8,1.000,2026-12-30
+vd/20913,238387,fr,portal-html,0,1.000,2026-12-30
+vd/20913,251367,fr,portal-html,0,1.000,2026-12-30
+vd/20913,259503,fr,portal-html,0,0.998,2026-12-30
+vd/21028,209446,fr,portal: other date,0,0.000,2026-12-30
+vd/21031,114123,fr,portal: other date,0,0.000,2026-12-30
+vd/21031,114141,fr,portal: other date,0,0.000,2026-12-30
+vd/21031,114166,fr,portal: other date,0,0.000,2026-12-30
+vd/21037,114192,fr,portal-html,0,0.998,2026-12-30
+vd/21037,114198,fr,portal: words differ,64,0.996,2026-12-30
+vd/21037,114223,fr,portal: words differ,0,0.936,2026-12-30
+vd/21037,114226,fr,portal: words differ,0,0.936,2026-12-30
+vd/21037,114249,fr,portal-html,0,0.998,2026-12-30
+vd/21037,114279,fr,portal-html,8,0.999,2026-12-30
+vd/21037,114285,fr,portal-html,0,0.998,2026-12-30
+vd/21037,114290,fr,portal-html,0,0.998,2026-12-30
+vd/21037,114307,fr,portal-html,0,0.998,2026-12-30
+vd/21037,114335,fr,portal-html,24,0.999,2026-12-30
+vd/21037,183999,fr,portal-html,16,1.000,2026-12-30
+vd/21037,211254,fr,portal-html,0,1.000,2026-12-30
+vd/21037,214809,fr,portal-html,0,1.000,2026-12-30
+vd/21037,227584,fr,portal-html,0,1.000,2026-12-30
+vd/21057,114459,fr,portal: words differ,0,0.021,2026-12-30
+vd/21057,114476,fr,portal-html,8,1.000,2026-12-30
+vd/21057,114486,fr,portal-html,8,1.000,2026-12-30
+vd/21057,114488,fr,portal-html,8,1.000,2026-12-30
+vd/21057,114495,fr,portal-html,8,1.000,2026-12-30
+vd/21063,114545,fr,portal: other date,0,0.000,2026-12-30
+vd/21066,114572,fr,portal: no page,0,0.000,2026-12-30
+vd/21073,114616,fr,portal: other date,0,0.000,2026-12-30
+vd/21073,114656,fr,portal: other date,0,0.000,2026-12-30
+vd/21073,114687,fr,portal: other date,0,0.000,2026-12-30
+vd/21073,114713,fr,portal: other date,0,0.000,2026-12-30
+vd/21073,114720,fr,portal-html,0,0.995,2026-12-30
+vd/21073,114739,fr,portal-html,16,0.995,2026-12-30
+vd/21086,114797,fr,portal: no page,0,0.000,2026-12-30
+vd/21088,114829,fr,portal: no page,0,0.000,2026-12-30
+vd/21088,114837,fr,portal: no page,0,0.000,2026-12-30
+vd/21097,114915,fr,portal: other date,0,0.000,2026-12-30
+vd/21105,114999,fr,portal: no page,0,0.000,2026-12-30
+vd/21105,115006,fr,portal: no page,0,0.000,2026-12-30
+vd/21109,115029,fr,portal-html,0,0.999,2026-12-30
+vd/21109,115042,fr,portal-html,8,1.000,2026-12-30
+vd/21117,115102,fr,portal: no page,0,0.000,2026-12-30
+vd/21118,115118,fr,portal: other date,0,0.000,2026-12-30
+vd/21118,115133,fr,portal: other date,0,0.000,2026-12-30
+vd/21118,190018,fr,portal: other date,0,0.000,2026-12-30
+vd/21122,115163,fr,portal: no page,0,0.000,2026-12-30
+vd/21125,115185,fr,portal: no page,0,0.000,2026-12-30
+vd/21128,115206,fr,portal: other date,0,0.000,2026-12-30
+vd/21128,115224,fr,portal: other date,0,0.000,2026-12-30
+vd/21128,115245,fr,portal: other date,0,0.000,2026-12-30
+vd/21128,183949,fr,portal: other date,0,0.000,2026-12-30
+vd/21128,211203,fr,portal: other date,0,0.000,2026-12-30
+vd/21128,212774,fr,portal: other date,0,0.000,2026-12-30
+vd/21132,209323,fr,portal: other date,0,0.000,2026-12-30
+vd/21132,239881,fr,portal: other date,0,0.000,2026-12-30
+vd/21132,248931,fr,portal: words differ,3792,1.000,2026-12-30
+vd/21140,115383,fr,portal: other date,0,0.000,2026-12-30
+vd/21146,115427,fr,portal-html,0,1.000,2026-12-30
+vd/21150,115453,fr,portal-html,0,0.991,2026-12-30
+vd/21150,115463,fr,portal-html,0,0.987,2026-12-30
+vd/21150,209174,fr,portal-html,0,1.000,2026-12-30
+vd/21154,115491,fr,portal: no page,0,0.000,2026-12-30
+vd/21159,115536,fr,portal: other date,0,0.000,2026-12-30
+vd/21159,115576,fr,portal-html,0,0.999,2026-12-30
+vd/21159,115584,fr,portal-html,0,0.999,2026-12-30
+vd/21159,115593,fr,portal-html,0,0.999,2026-12-30
+vd/21159,208152,fr,portal-html,0,1.000,2026-12-30
+vd/21171,115677,fr,portal-html,8,0.993,2026-12-30
+vd/21180,115777,fr,portal-html,0,1.000,2026-12-30
+vd/21183,115791,fr,portal-html,0,1.000,2026-12-30
+vd/21183,115824,fr,portal-html,0,0.997,2026-12-30
+vd/21192,115879,fr,portal: other date,0,0.000,2026-12-30
+vd/21192,115906,fr,portal-html,0,0.998,2026-12-30
+vd/21201,115976,fr,portal-html,0,0.999,2026-12-30
+vd/21201,183978,fr,portal: words differ,48,0.999,2026-12-30
+vd/21201,241725,fr,portal: words differ,48,0.999,2026-12-30
+vd/21201,241790,fr,portal: words differ,40,0.999,2026-12-30
+vd/21209,116066,fr,portal: other date,0,0.000,2026-12-30
+vd/21209,116075,fr,portal: other date,0,0.000,2026-12-30
+vd/21216,116120,fr,portal-html,0,1.000,2026-12-30
+vd/21221,116146,fr,portal: no page,0,0.000,2026-12-30
+vd/21222,116177,fr,portal: words differ,8,0.712,2026-12-30
+vd/21232,116230,fr,portal-html,8,0.999,2026-12-30
+vd/21232,116236,fr,portal-html,8,0.999,2026-12-30
+vd/21232,116259,fr,portal: words differ,32,0.999,2026-12-30
+vd/21232,116325,fr,portal-html,24,0.999,2026-12-30
+vd/21232,116338,fr,portal: words differ,128,1.000,2026-12-30
+vd/21232,210327,fr,portal-html,0,0.998,2026-12-30
+vd/21244,116377,fr,portal-html,0,0.999,2026-12-30
+vd/21244,116393,fr,portal-html,0,0.998,2026-12-30
+vd/21251,116440,fr,portal: no page,0,0.000,2026-12-30
+vd/21251,183823,fr,portal: no page,0,0.000,2026-12-30
+vd/21260,116548,fr,portal: other date,0,0.000,2026-12-30
+vd/21260,116559,fr,portal-html,0,0.998,2026-12-30
+vd/21264,219163,fr,portal-html,0,1.000,2026-12-30
+vd/21273,116692,fr,portal-html,0,0.999,2026-12-30
+vd/21273,116721,fr,portal-html,0,0.999,2026-12-30
+vd/21283,116784,fr,portal: no page,0,0.000,2026-12-30
+vd/21283,116807,fr,portal: no page,0,0.000,2026-12-30
+vd/21286,116814,fr,portal: other date,0,0.000,2026-12-30
+vd/21286,116840,fr,portal: other date,0,0.000,2026-12-30
+vd/21286,116856,fr,portal: other date,0,0.000,2026-12-30
+vd/21300,116963,fr,portal: no page,0,0.000,2026-12-30
+vd/21307,117027,fr,portal: no page,0,0.000,2026-12-30
+vd/21309,117060,fr,portal-html,0,1.000,2026-12-30
+vd/21316,117122,fr,portal: other date,0,0.000,2026-12-30
+vd/21316,117136,fr,portal-html,0,1.000,2026-12-30
+vd/21316,215261,fr,portal-html,8,0.999,2026-12-30
+vd/21316,241724,fr,portal-html,8,0.999,2026-12-30
+vd/21331,117204,fr,portal-html,0,0.998,2026-12-30
+vd/21331,117211,fr,portal-html,0,0.999,2026-12-30
+vd/21331,117225,fr,portal-html,16,0.999,2026-12-30
+vd/21331,117248,fr,portal-html,0,0.999,2026-12-30
+vd/21331,117268,fr,portal-html,16,0.999,2026-12-30
+vd/21348,117299,fr,portal-html,0,1.000,2026-12-30
+vd/21348,117301,fr,portal-html,0,1.000,2026-12-30
+vd/21348,117333,fr,portal-html,8,1.000,2026-12-30
+vd/21348,117364,fr,portal-html,0,1.000,2026-12-30
+vd/21348,117385,fr,portal-html,8,1.000,2026-12-30
+vd/21348,117392,fr,portal-html,8,1.000,2026-12-30
+vd/21348,117411,fr,portal-html,16,0.999,2026-12-30
+vd/21370,117469,fr,portal: other date,0,0.000,2026-12-30
+vd/21370,117584,fr,portal: other date,0,0.000,2026-12-30
+vd/21370,117614,fr,portal: other date,0,0.000,2026-12-30
+vd/21370,117730,fr,portal: other date,0,0.000,2026-12-30
+vd/21370,117740,fr,portal: words differ,272,0.998,2026-12-30
+vd/21370,117755,fr,portal-html,8,0.997,2026-12-30
+vd/21370,117777,fr,portal-html,8,1.000,2026-12-30
+vd/21370,221575,fr,portal-html,8,1.000,2026-12-30
+vd/21370,224531,fr,portal-html,0,1.000,2026-12-30
+vd/21428,117899,fr,portal: no page,0,0.000,2026-12-30
+vd/21432,117919,fr,portal: no page,0,0.000,2026-12-30
+vd/21436,117932,fr,portal-html,0,0.999,2026-12-30
+vd/21436,117953,fr,portal-html,0,0.999,2026-12-30
+vd/21448,118013,fr,portal-html,0,0.997,2026-12-30
+vd/21448,118048,fr,portal: words differ,48,0.998,2026-12-30
+vd/21448,118113,fr,portal-html,16,0.999,2026-12-30
+vd/21448,118119,fr,portal: other date,16,1.000,2026-12-30
+vd/21448,118128,fr,portal-html,16,0.999,2026-12-30
+vd/21448,118135,fr,portal-html,16,0.999,2026-12-30
+vd/21448,118142,fr,portal-html,16,0.999,2026-12-30
+vd/21448,118149,fr,portal: words differ,32,0.999,2026-12-30
+vd/21448,118178,fr,portal-html,16,0.999,2026-12-30
+vd/21448,118219,fr,portal-html,16,0.998,2026-12-30
+vd/21448,118231,fr,portal: other date,16,0.999,2026-12-30
+vd/21448,211217,fr,portal-html,0,0.999,2026-12-30
+vd/21488,118327,fr,portal: no page,0,0.000,2026-12-30
+vd/21488,118346,fr,portal: no page,0,0.000,2026-12-30
+vd/21494,118356,fr,portal: other date,0,0.000,2026-12-30
+vd/21494,118363,fr,portal: other date,0,0.000,2026-12-30
+vd/21494,118372,fr,portal: other date,0,0.000,2026-12-30
+vd/21494,118432,fr,portal: other date,0,0.000,2026-12-30
+vd/21494,118436,fr,portal: other date,0,0.000,2026-12-30
+vd/21494,183861,fr,portal-html,0,0.998,2026-12-30
+vd/21494,195069,fr,portal-html,0,0.999,2026-12-30
+vd/21505,118460,fr,portal: no page,0,0.000,2026-12-30
+vd/21505,118488,fr,portal: no page,0,0.000,2026-12-30
+vd/21509,118506,fr,portal: other date,0,0.000,2026-12-30
+vd/21509,118537,fr,portal: other date,0,0.000,2026-12-30
+vd/21509,118541,fr,portal: other date,0,0.000,2026-12-30
+vd/21509,118574,fr,portal: other date,0,0.000,2026-12-30
+vd/21509,118600,fr,portal: other date,0,0.000,2026-12-30
+vd/21509,118622,fr,portal: other date,0,0.000,2026-12-30
+vd/21509,183721,fr,portal: other date,0,0.000,2026-12-30
+vd/21523,118653,fr,portal: no page,0,0.000,2026-12-30
+vd/21523,118662,fr,portal: no page,0,0.000,2026-12-30
+vd/21536,256217,fr,portal-html,8,0.998,2026-12-30
+vd/21541,118816,fr,portal: no page,0,0.000,2026-12-30
+vd/21548,118855,fr,portal-html,8,0.998,2026-12-30
+vd/21548,118864,fr,portal-html,0,0.998,2026-12-30
+vd/21548,118875,fr,portal-html,0,1.000,2026-12-30
+vd/21548,118883,fr,portal-html,0,1.000,2026-12-30
+vd/21548,118892,fr,portal-html,0,0.999,2026-12-30
+vd/21548,118899,fr,portal-html,0,0.999,2026-12-30
+vd/21548,118906,fr,portal-html,0,0.999,2026-12-30
+vd/21548,118925,fr,portal-html,16,0.997,2026-12-30
+vd/21565,118964,fr,portal: words differ,13,0.014,2026-12-30
+vd/21565,119026,fr,portal: words differ,223,0.999,2026-12-30
+vd/21584,119060,fr,portal: other date,0,0.000,2026-12-30
+vd/21584,119089,fr,portal: other date,0,0.000,2026-12-30
+vd/21584,119098,fr,portal-html,0,0.999,2026-12-30
+vd/21584,119107,fr,portal-html,8,1.000,2026-12-30
+vd/21592,119121,fr,portal: other date,0,0.000,2026-12-30
+vd/21592,119160,fr,portal: other date,0,0.000,2026-12-30
+vd/21592,119176,fr,portal-html,0,1.000,2026-12-30
+vd/21623,119322,fr,portal: no page,0,0.000,2026-12-30
+vd/21623,119341,fr,portal: no page,0,0.000,2026-12-30
+vd/21632,119370,fr,portal: no page,0,0.000,2026-12-30
+vd/21643,232965,fr,portal-html,8,1.000,2026-12-30
+vd/21653,119474,fr,portal: other date,0,0.000,2026-12-30
+vd/21673,119512,fr,portal-html,16,0.997,2026-12-30
+vd/21673,119529,fr,portal-html,15,0.998,2026-12-30
+vd/21673,119546,fr,portal-html,8,0.998,2026-12-30
+vd/21673,119579,fr,portal-html,24,0.997,2026-12-30
+vd/21673,119585,fr,portal-html,22,0.997,2026-12-30
+vd/21685,119651,fr,portal: no page,0,0.000,2026-12-30
+vd/21690,119668,fr,portal-html,0,0.999,2026-12-30
+vd/21690,119700,fr,portal-html,8,0.997,2026-12-30
+vd/21690,119713,fr,portal-html,8,0.998,2026-12-30
+vd/21690,119720,fr,portal-html,16,0.998,2026-12-30
+vd/21690,119768,fr,portal-html,24,0.998,2026-12-30
+vd/21690,223584,fr,portal-html,8,1.000,2026-12-30
+vd/21690,227587,fr,portal-html,8,1.000,2026-12-30
+vd/21710,119807,fr,portal: other date,0,0.000,2026-12-30
+vd/21710,210447,fr,portal: other date,0,0.000,2026-12-30
+vd/21716,119904,fr,portal-html,24,0.996,2026-12-30
+vd/21716,119929,fr,portal-html,16,1.000,2026-12-30
+vd/21716,119937,fr,portal-html,8,0.997,2026-12-30
+vd/21716,119956,fr,portal-html,21,0.998,2026-12-30
+vd/21716,119968,fr,portal-html,24,0.998,2026-12-30
+vd/21716,119991,fr,portal: words differ,104,0.998,2026-12-30
+vd/21738,120059,fr,portal: other date,0,0.000,2026-12-30
+vd/21738,120079,fr,portal-html,0,0.999,2026-12-30
+vd/21738,120115,fr,portal-html,24,0.999,2026-12-30
+vd/21738,210477,fr,portal-html,0,0.999,2026-12-30
+vd/21753,120185,fr,portal: other date,0,0.000,2026-12-30
+vd/21753,209517,fr,portal: words differ,24,0.999,2026-12-30
+vd/21765,120224,fr,portal: other date,0,0.000,2026-12-30
+vd/21765,120267,fr,portal: other date,0,0.000,2026-12-30
+vd/21765,183790,fr,portal-html,0,1.000,2026-12-30
+vd/21765,251475,fr,portal-html,0,1.000,2026-12-30
+vd/21776,120323,fr,portal: no page,0,0.000,2026-12-30
+vd/21781,120344,fr,portal: no page,0,0.000,2026-12-30
+vd/21786,120378,fr,portal: no page,0,0.000,2026-12-30
+vd/21790,120385,fr,portal: other date,0,0.000,2026-12-30
+vd/21790,120391,fr,portal: other date,0,0.000,2026-12-30
+vd/21790,120401,fr,portal: other date,0,0.000,2026-12-30
+vd/21790,120421,fr,portal-html,0,0.999,2026-12-30
+vd/21790,120442,fr,portal-html,0,1.000,2026-12-30
+vd/21790,120447,fr,portal-html,0,0.998,2026-12-30
+vd/21790,120460,fr,portal-html,0,0.998,2026-12-30
+vd/21790,120469,fr,portal-html,0,0.998,2026-12-30
+vd/21790,120476,fr,portal-html,0,0.998,2026-12-30
+vd/21790,120503,fr,portal-html,15,0.998,2026-12-30
+vd/21790,120516,fr,portal-html,16,0.978,2026-12-30
+vd/21790,120520,fr,portal-html,16,0.996,2026-12-30
+vd/21790,210335,fr,portal-html,0,0.999,2026-12-30
+vd/21824,120560,fr,portal-html,0,1.000,2026-12-30
+vd/21824,120598,fr,portal-html,0,0.999,2026-12-30
+vd/21824,120610,fr,portal-html,0,0.998,2026-12-30
+vd/21824,120622,fr,portal-html,0,0.998,2026-12-30
+vd/21824,200737,fr,portal-html,8,1.000,2026-12-30
+vd/21845,120694,fr,portal-html,8,1.000,2026-12-30
+vd/21850,120727,fr,portal: other date,0,0.000,2026-12-30
+vd/21850,120769,fr,portal-html,0,0.999,2026-12-30
+vd/21850,120776,fr,portal-html,8,0.999,2026-12-30
+vd/21850,209536,fr,portal-html,0,1.000,2026-12-30
+vd/21862,120824,fr,portal-html,0,0.998,2026-12-30
+vd/21869,120861,fr,portal: no page,0,0.000,2026-12-30
+vd/21873,120868,fr,portal: other date,0,0.000,2026-12-30
+vd/21873,120895,fr,portal-html,0,1.000,2026-12-30
+vd/21895,120987,fr,portal-html,0,0.997,2026-12-30
+vd/21895,121010,fr,portal: words differ,4280,0.999,2026-12-30
+vd/21895,121018,fr,portal: words differ,2512,0.999,2026-12-30
+vd/21895,121024,fr,portal: words differ,2880,0.999,2026-12-30
+vd/21895,121030,fr,portal: words differ,3224,0.999,2026-12-30
+vd/21895,209298,fr,portal: words differ,1916,1.000,2026-12-30
+vd/21895,219238,fr,portal: words differ,2086,1.000,2026-12-30
+vd/21895,219920,fr,portal: words differ,2128,1.000,2026-12-30
+vd/21895,253038,fr,portal: words differ,2294,1.000,2026-12-30
+vd/21895,260396,fr,portal: words differ,2423,1.000,2026-12-30
+vd/21904,121087,fr,portal-html,8,1.000,2026-12-30
+vd/21914,121159,fr,portal-html,0,0.991,2026-12-30
+vd/21914,121171,fr,portal-html,0,0.998,2026-12-30
+vd/21923,121219,fr,portal: other date,0,0.000,2026-12-30
+vd/21923,121244,fr,portal-html,16,0.993,2026-12-30
+vd/21923,121301,fr,portal-html,8,0.991,2026-12-30
+vd/21923,221548,fr,portal-html,8,1.000,2026-12-30
+vd/21923,231642,fr,portal-html,8,1.000,2026-12-30
+vd/21947,121407,fr,portal: no page,0,0.000,2026-12-30
+vd/21947,121432,fr,portal: no page,0,0.000,2026-12-30
+vd/21953,121470,fr,portal: other date,0,0.000,2026-12-30
+vd/21953,209454,fr,portal-html,0,0.998,2026-12-30
+vd/21964,121502,fr,portal: words differ,0,0.031,2026-12-30
+vd/21967,121537,fr,portal: other date,0,0.000,2026-12-30
+vd/21967,121557,fr,portal: other date,0,0.000,2026-12-30
+vd/21967,121571,fr,portal: words differ,48,0.997,2026-12-30
+vd/21967,121589,fr,portal-html,0,0.997,2026-12-30
+vd/21967,121617,fr,portal-html,16,0.996,2026-12-30
+vd/21967,121622,fr,portal: other date,0,0.998,2026-12-30
+vd/21982,121652,fr,portal: other date,0,0.000,2026-12-30
+vd/21982,121685,fr,portal-html,8,0.999,2026-12-30
+vd/21987,121706,fr,portal: other date,0,0.000,2026-12-30
+vd/21987,121734,fr,portal: other date,0,0.000,2026-12-30
+vd/21987,121750,fr,portal: other date,0,0.000,2026-12-30
+vd/21987,121762,fr,portal-html,0,1.000,2026-12-30
+vd/22007,121868,fr,portal: other date,0,0.000,2026-12-30
+vd/22007,183178,fr,portal-html,16,1.000,2026-12-30
+vd/22015,121909,fr,portal: other date,0,0.000,2026-12-30
+vd/22015,121912,fr,portal: other date,0,0.000,2026-12-30
+vd/22025,121937,fr,portal: other date,0,0.000,2026-12-30
+vd/22025,121941,fr,portal: other date,0,0.000,2026-12-30
+vd/22025,121966,fr,portal: other date,0,0.000,2026-12-30
+vd/22025,121980,fr,portal: other date,0,0.000,2026-12-30
+vd/22025,122022,fr,portal: other date,0,0.000,2026-12-30
+vd/22025,122049,fr,portal: other date,0,0.000,2026-12-30
+vd/22025,122080,fr,portal: other date,0,0.000,2026-12-30
+vd/22025,230147,fr,portal-html,0,1.000,2026-12-30
+vd/22046,122149,fr,portal: other date,0,0.000,2026-12-30
+vd/22046,183272,fr,portal: other date,0,0.000,2026-12-30
+vd/22051,122202,fr,portal: no page,0,0.000,2026-12-30
+vd/22056,122213,fr,portal: no page,0,0.000,2026-12-30
+vd/22056,122235,fr,portal: no page,0,0.000,2026-12-30
+vd/22060,122242,fr,portal: other date,0,0.000,2026-12-30
+vd/22060,122246,fr,portal: other date,0,0.000,2026-12-30
+vd/22060,122279,fr,portal: other date,0,0.000,2026-12-30
+vd/22060,221544,fr,portal-html,8,0.998,2026-12-30
+vd/22093,122466,fr,portal-html,0,0.996,2026-12-30
+vd/22093,122486,fr,portal: words differ,25,0.007,2026-12-30
+vd/22093,122531,fr,portal: words differ,32,0.994,2026-12-30
+vd/22093,122553,fr,portal: words differ,40,0.997,2026-12-30
+vd/22093,122573,fr,portal: words differ,40,0.994,2026-12-30
+vd/22093,122604,fr,portal: words differ,53,0.994,2026-12-30
+vd/22115,122669,fr,portal-html,0,1.000,2026-12-30
+vd/22115,122712,fr,portal-html,0,0.998,2026-12-30
+vd/22115,122726,fr,portal-html,0,1.000,2026-12-30
+vd/22115,122745,fr,portal-html,16,0.998,2026-12-30
+vd/22121,122819,fr,portal: other date,0,0.000,2026-12-30
+vd/22130,122843,fr,portal-html,0,0.991,2026-12-30
+vd/22130,122851,fr,portal-html,0,0.991,2026-12-30
+vd/22130,122859,fr,portal-html,0,0.991,2026-12-30
+vd/22130,122955,fr,portal: words differ,72,0.999,2026-12-30
+vd/22130,122966,fr,portal: words differ,136,0.987,2026-12-30
+vd/22130,122980,fr,portal: words differ,152,0.993,2026-12-30
+vd/22130,122988,fr,portal: words differ,72,1.000,2026-12-30
+vd/22130,123006,fr,portal: words differ,56,1.000,2026-12-30
+vd/22130,192241,fr,portal: words differ,48,1.000,2026-12-30
+vd/22130,225593,fr,portal: words differ,56,1.000,2026-12-30
+vd/22130,256431,fr,portal: words differ,56,1.000,2026-12-30
+vd/22161,123084,fr,portal: words differ,16,0.999,2026-12-30
+vd/22161,123093,fr,portal: words differ,232,0.999,2026-12-30
+vd/22161,123105,fr,portal: words differ,232,0.999,2026-12-30
+vd/22161,199290,fr,portal: words differ,208,0.999,2026-12-30
+vd/22167,123150,fr,portal: other date,0,0.000,2026-12-30
+vd/22167,123170,fr,portal-html,8,0.998,2026-12-30
+vd/22167,183783,fr,portal-html,0,0.999,2026-12-30
+vd/22167,255190,fr,portal-html,0,0.999,2026-12-30
+vd/22180,123208,fr,portal-html,0,0.999,2026-12-30
+vd/22180,123216,fr,portal: words differ,7,0.002,2026-12-30
+vd/22180,123232,fr,portal-html,0,0.999,2026-12-30
+vd/22180,123259,fr,portal-html,16,1.000,2026-12-30
+vd/22180,123280,fr,portal-html,16,0.998,2026-12-30
+vd/22180,123300,fr,portal-html,16,0.998,2026-12-30
+vd/22180,123307,fr,portal-html,16,0.986,2026-12-30
+vd/22180,123335,fr,portal-html,16,0.985,2026-12-30
+vd/22180,192353,fr,portal-html,0,0.999,2026-12-30
+vd/22180,192978,fr,portal-html,0,0.999,2026-12-30
+vd/22205,123410,fr,portal: no page,0,0.000,2026-12-30
+vd/22217,123473,fr,portal: other date,0,0.000,2026-12-30
+vd/22217,183580,fr,portal-html,0,1.000,2026-12-30
+vd/22225,123498,fr,portal: other date,0,0.000,2026-12-30
+vd/22225,123521,fr,portal: other date,0,0.000,2026-12-30
+vd/22225,123527,fr,portal-html,0,1.000,2026-12-30
+vd/22225,123531,fr,portal-html,0,0.999,2026-12-30
+vd/22233,123576,fr,portal: no page,0,0.000,2026-12-30
+vd/22238,123615,fr,portal: no page,0,0.000,2026-12-30
+vd/22238,123619,fr,portal: no page,0,0.000,2026-12-30
+vd/22240,123624,fr,portal: no page,0,0.000,2026-12-30
+vd/22242,206845,fr,portal: other date,0,0.000,2026-12-30
+vd/22246,123662,fr,portal: no page,0,0.000,2026-12-30
+vd/22246,123668,fr,portal: no page,0,0.000,2026-12-30
+vd/22246,123679,fr,portal: no page,0,0.000,2026-12-30
+vd/22252,183489,fr,portal: no page,0,0.000,2026-12-30
+vd/22257,123759,fr,portal: other date,0,0.000,2026-12-30
+vd/22267,123817,fr,portal: no page,0,0.000,2026-12-30
+vd/22272,123859,fr,portal: other date,0,0.000,2026-12-30
+vd/22272,123875,fr,portal: other date,0,0.000,2026-12-30
+vd/22284,123935,fr,portal: no page,0,0.000,2026-12-30
+vd/22286,123938,fr,portal: other date,0,0.000,2026-12-30
+vd/22286,123945,fr,portal: other date,0,0.000,2026-12-30
+vd/22286,123976,fr,portal-html,0,0.998,2026-12-30
+vd/22286,123979,fr,portal: other date,0,0.998,2026-12-30
+vd/22286,123992,fr,portal-html,0,1.000,2026-12-30
+vd/22286,124009,fr,portal-html,0,0.997,2026-12-30
+vd/22303,124116,fr,portal: words differ,6,0.997,2026-12-30
+vd/22303,124132,fr,portal: words differ,80,0.998,2026-12-30
+vd/22303,183694,fr,portal: words differ,63,1.000,2026-12-30
+vd/22317,124187,fr,portal-html,0,0.998,2026-12-30
+vd/22317,124239,fr,portal-html,21,1.000,2026-12-30
+vd/22335,124346,fr,portal: no page,0,0.000,2026-12-30
+vd/22339,124367,fr,portal: no page,0,0.000,2026-12-30
+vd/22343,124373,fr,portal: words differ,8,0.954,2026-12-30
+vd/22343,124375,fr,portal: words differ,8,0.954,2026-12-30
+vd/22343,124422,fr,portal-html,16,1.000,2026-12-30
+vd/22343,124441,fr,portal-html,16,0.999,2026-12-30
+vd/22343,124448,fr,portal-html,8,0.999,2026-12-30
+vd/22343,124451,fr,portal-html,8,0.999,2026-12-30
+vd/22343,124466,fr,portal-html,16,0.999,2026-12-30
+vd/22343,124479,fr,portal: words differ,32,1.000,2026-12-30
+vd/22343,193629,fr,portal-html,0,0.999,2026-12-30
+vd/22343,206289,fr,portal-html,0,0.999,2026-12-30
+vd/22343,213847,fr,portal-html,0,0.999,2026-12-30
+vd/22343,245843,fr,portal-html,0,0.999,2026-12-30
+vd/22358,124515,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,124539,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,124543,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,124550,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,124554,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,124557,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,124560,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,124562,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,124569,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,124571,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,124577,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,124580,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,185558,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,185845,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,188204,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,206335,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,220661,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,224520,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,248930,fr,portal: other date,0,0.000,2026-12-30
+vd/22358,252117,fr,portal: other date,0,0.000,2026-12-30
+vd/22380,124691,fr,portal: no page,0,0.000,2026-12-30
+vd/22382,124717,fr,portal: no page,0,0.000,2026-12-30
+vd/22387,124726,fr,portal: other date,0,0.000,2026-12-30
+vd/22397,124833,fr,portal: no page,0,0.000,2026-12-30
+vd/22400,124855,fr,portal: no page,0,0.000,2026-12-30
+vd/22400,124882,fr,portal: no page,0,0.000,2026-12-30
+vd/22409,124911,fr,portal: no page,0,0.000,2026-12-30
+vd/22411,124917,fr,portal: other date,0,0.000,2026-12-30
+vd/22411,124938,fr,portal: words differ,0,0.958,2026-12-30
+vd/22411,124971,fr,portal: words differ,0,0.960,2026-12-30
+vd/22411,124980,fr,portal: words differ,0,0.960,2026-12-30
+vd/22411,124994,fr,portal-html,0,0.998,2026-12-30
+vd/22411,125008,fr,portal-html,16,0.998,2026-12-30
+vd/22411,125033,fr,portal: words differ,38,0.983,2026-12-30
+vd/22430,125088,fr,portal-html,0,1.000,2026-12-30
+vd/22435,125157,fr,portal: other date,0,0.000,2026-12-30
+vd/22435,250319,fr,portal: other date,0,0.000,2026-12-30
+vd/22443,125178,fr,portal: no page,0,0.000,2026-12-30
+vd/22446,183481,fr,portal: no page,0,0.000,2026-12-30
+vd/22447,125218,fr,portal: other date,0,0.000,2026-12-30
+vd/22447,125254,fr,portal: other date,0,0.000,2026-12-30
+vd/22447,209153,fr,portal: other date,0,0.000,2026-12-30
+vd/22454,125281,fr,portal-html,8,0.995,2026-12-30
+vd/22454,125289,fr,portal-html,0,0.999,2026-12-30
+vd/22454,183820,fr,portal-html,0,1.000,2026-12-30
+vd/22454,188260,fr,portal-html,0,1.000,2026-12-30
+vd/22458,125306,fr,portal: words differ,0,0.007,2026-12-30
+vd/22464,125378,fr,portal-html,0,0.999,2026-12-30
+vd/22464,125392,fr,portal-html,8,0.999,2026-12-30
+vd/22476,125472,fr,portal: words differ,104,0.998,2026-12-30
+vd/22481,125514,fr,portal-html,0,0.998,2026-12-30
+vd/22481,125520,fr,portal: other date,0,0.999,2026-12-30
+vd/22481,191218,fr,portal-html,8,0.999,2026-12-30
+vd/22493,125566,fr,portal: words differ,0,0.882,2026-12-30
+vd/22493,125608,fr,portal: other date,344,0.893,2026-12-30
+vd/22493,256415,fr,portal-html,8,1.000,2026-12-30
+vd/22505,125670,fr,portal: no page,0,0.000,2026-12-30
+vd/22510,125729,fr,portal: no page,0,0.000,2026-12-30
+vd/22526,125776,fr,portal-html,0,1.000,2026-12-30
+vd/22526,125780,fr,portal-html,0,1.000,2026-12-30
+vd/22526,125805,fr,portal-html,16,1.000,2026-12-30
+vd/22535,125873,fr,portal: other date,0,0.000,2026-12-30
+vd/22535,125885,fr,portal: other date,0,0.000,2026-12-30
+vd/22535,125902,fr,portal-html,0,1.000,2026-12-30
+vd/22535,125910,fr,portal-html,0,0.998,2026-12-30
+vd/22535,125923,fr,portal-html,0,0.997,2026-12-30
+vd/22548,125971,fr,portal: no page,0,0.000,2026-12-30
+vd/22554,126027,fr,portal: no page,0,0.000,2026-12-30
+vd/22557,126059,fr,portal-html,8,1.000,2026-12-30
+vd/22557,239564,fr,portal-html,0,1.000,2026-12-30
+vd/22565,126093,fr,portal: no page,0,0.000,2026-12-30
+vd/22580,126148,fr,portal-html,0,0.998,2026-12-30
+vd/22580,126159,fr,portal-html,0,0.998,2026-12-30
+vd/22585,126236,fr,portal: words differ,56,0.946,2026-12-30
+vd/22585,126254,fr,portal: words differ,24,0.991,2026-12-30
+vd/22588,126275,fr,portal: no page,0,0.000,2026-12-30
+vd/22589,239882,fr,portal: no page,0,0.000,2026-12-30
+vd/22596,126346,fr,portal: no page,0,0.000,2026-12-30
+vd/22601,126351,fr,portal: other date,0,0.000,2026-12-30
+vd/22601,126375,fr,portal: other date,0,0.000,2026-12-30
+vd/22601,126406,fr,portal: other date,0,0.000,2026-12-30
+vd/22601,126425,fr,portal: other date,0,0.000,2026-12-30
+vd/22601,126438,fr,portal: other date,0,0.000,2026-12-30
+vd/22601,126455,fr,portal-html,16,0.999,2026-12-30
+vd/22601,184107,fr,portal-html,0,1.000,2026-12-30
+vd/22601,212376,fr,portal-html,0,1.000,2026-12-30
+vd/22601,223583,fr,portal-html,8,1.000,2026-12-30
+vd/22601,248929,fr,portal-html,8,1.000,2026-12-30
+vd/22601,249862,fr,portal-html,0,1.000,2026-12-30
+vd/22637,126601,fr,portal: no page,0,0.000,2026-12-30
+vd/22649,126651,fr,portal: other date,0,0.000,2026-12-30
+vd/22652,126717,fr,portal-html,0,0.995,2026-12-30
+vd/22652,126734,fr,portal-html,0,0.995,2026-12-30
+vd/22652,126750,fr,portal-html,20,0.995,2026-12-30
+vd/22652,126759,fr,portal-html,22,0.995,2026-12-30
+vd/22652,126765,fr,portal: words differ,30,0.995,2026-12-30
+vd/22652,126779,fr,portal-html,22,0.995,2026-12-30
+vd/22652,126786,fr,portal: words differ,48,0.995,2026-12-30
+vd/22652,126795,fr,portal: words differ,56,0.995,2026-12-30
+vd/22652,126806,fr,portal: words differ,64,0.995,2026-12-30
+vd/22652,126837,fr,portal-html,0,0.998,2026-12-30
+vd/22652,183997,fr,portal-html,0,0.999,2026-12-30
+vd/22652,194421,fr,portal-html,16,0.999,2026-12-30
+vd/22652,209760,fr,portal-html,0,0.998,2026-12-30
+vd/22652,236235,fr,portal-html,0,0.999,2026-12-30
+vd/22652,255543,fr,portal-html,0,0.999,2026-12-30
+vd/22678,126901,fr,portal: other date,0,0.000,2026-12-30
+vd/22678,126910,fr,portal-html,0,0.999,2026-12-30
+vd/22690,126970,fr,portal-html,0,1.000,2026-12-30
+vd/22690,126999,fr,portal-html,0,0.997,2026-12-30
+vd/22690,200378,fr,portal-html,8,1.000,2026-12-30
+vd/22697,209343,fr,portal: other date,0,0.000,2026-12-30
+vd/22703,127084,fr,portal: no page,0,0.000,2026-12-30
+vd/22707,127103,fr,portal: no page,0,0.000,2026-12-30
+vd/22710,127110,fr,portal-html,0,0.999,2026-12-30
+vd/22710,127134,fr,portal-html,0,0.998,2026-12-30
+vd/22710,127143,fr,portal-html,0,0.998,2026-12-30
+vd/22725,127202,fr,portal: no page,0,0.000,2026-12-30
+vd/22736,127306,fr,portal: no page,0,0.000,2026-12-30
+vd/22750,183267,fr,portal-html,0,1.000,2026-12-30
+vd/22756,127388,fr,portal-html,0,0.999,2026-12-30
+vd/22756,127414,fr,portal: words differ,24,0.005,2026-12-30
+vd/22756,127437,fr,portal-html,8,0.995,2026-12-30
+vd/22756,127479,fr,portal-html,8,0.996,2026-12-30
+vd/22756,127486,fr,portal-html,6,0.996,2026-12-30
+vd/22756,127503,fr,portal-html,8,0.998,2026-12-30
+vd/22756,127533,fr,portal-html,8,0.996,2026-12-30
+vd/22756,127574,fr,portal: words differ,398,0.971,2026-12-30
+vd/22756,127594,fr,portal-html,16,0.999,2026-12-30
+vd/22756,200466,fr,portal-html,16,0.998,2026-12-30
+vd/22756,211285,fr,portal-html,0,0.998,2026-12-30
+vd/22779,210322,fr,portal: no page,0,0.000,2026-12-30
+vd/22779,211290,fr,portal: no page,0,0.000,2026-12-30
+vd/22796,127761,fr,portal-html,0,0.998,2026-12-30
+vd/22796,127773,fr,portal-html,16,0.991,2026-12-30
+vd/22796,127806,fr,portal-html,0,1.000,2026-12-30
+vd/22812,127895,fr,portal: other date,0,0.000,2026-12-30
+vd/22812,127917,fr,portal: other date,0,0.000,2026-12-30
+vd/22812,127924,fr,portal: other date,0,0.000,2026-12-30
+vd/22825,183526,fr,portal: other date,0,0.000,2026-12-30
+vd/22825,209309,fr,portal: other date,0,0.000,2026-12-30
+vd/22847,128117,fr,portal: no page,0,0.000,2026-12-30
+vd/22851,128150,fr,portal-html,0,0.999,2026-12-30
+vd/22851,128175,fr,portal-html,0,0.995,2026-12-30
+vd/22881,128331,fr,portal: no page,0,0.000,2026-12-30
+vd/22887,128361,fr,portal: no page,0,0.000,2026-12-30
+vd/22894,128408,fr,portal: other date,0,0.000,2026-12-30
+vd/22894,128470,fr,portal: other date,0,0.000,2026-12-30
+vd/22894,260078,fr,portal-html,0,0.998,2026-12-30
+vd/22901,128513,fr,portal: no page,0,0.000,2026-12-30
+vd/22903,128542,fr,portal: no page,0,0.000,2026-12-30
+vd/22911,128577,fr,portal: no page,0,0.000,2026-12-30
+vd/22911,128637,fr,portal: no page,0,0.000,2026-12-30
+vd/22911,128724,fr,portal: no page,0,0.000,2026-12-30
+vd/22911,128747,fr,portal: no page,0,0.000,2026-12-30
+vd/22911,128754,fr,portal: no page,0,0.000,2026-12-30
+vd/22911,128761,fr,portal: no page,0,0.000,2026-12-30
+vd/22956,128867,fr,portal-html,0,1.000,2026-12-30
+vd/22965,128926,fr,portal-html,0,1.000,2026-12-30
+vd/22972,128961,fr,portal: no page,0,0.000,2026-12-30
+vd/22989,129096,fr,portal: no page,0,0.000,2026-12-30
+vd/22993,129104,fr,portal: no page,0,0.000,2026-12-30
+vd/23004,129179,fr,portal: other date,0,0.000,2026-12-30
+vd/23004,129202,fr,portal: other date,0,0.000,2026-12-30
+vd/23004,129231,fr,portal: other date,0,0.000,2026-12-30
+vd/23004,129277,fr,portal: other date,0,0.000,2026-12-30
+vd/23004,129286,fr,portal-html,4,0.987,2026-12-30
+vd/23024,129317,fr,portal: no page,0,0.000,2026-12-30
+vd/23025,129338,fr,portal: other date,0,0.000,2026-12-30
+vd/23025,129342,fr,portal: other date,0,0.000,2026-12-30
+vd/23025,129384,fr,portal: other date,0,0.000,2026-12-30
+vd/23025,129417,fr,portal: other date,0,0.000,2026-12-30
+vd/23025,129429,fr,portal: other date,0,0.000,2026-12-30
+vd/23025,129446,fr,portal: other date,0,0.000,2026-12-30
+vd/23025,129459,fr,portal: other date,0,0.000,2026-12-30
+vd/23025,129487,fr,portal: other date,0,0.000,2026-12-30
+vd/23025,212780,fr,portal: other date,0,0.000,2026-12-30
+vd/23025,223459,fr,portal: other date,0,0.000,2026-12-30
+vd/23025,224631,fr,portal-html,0,1.000,2026-12-30
+vd/23025,251765,fr,portal-html,0,1.000,2026-12-30
+vd/23068,226556,fr,portal-html,8,0.994,2026-12-30
+vd/23072,129685,fr,portal: other date,0,0.000,2026-12-30
+vd/23072,241486,fr,portal: other date,0,0.000,2026-12-30
+vd/23080,129706,fr,portal: no page,0,0.000,2026-12-30
+vd/23080,129743,fr,portal: no page,0,0.000,2026-12-30
+vd/23087,129807,fr,portal: no page,0,0.000,2026-12-30
+vd/23093,129813,fr,portal: no page,0,0.000,2026-12-30
+vd/23094,129847,fr,portal: no page,0,0.000,2026-12-30
+vd/23094,129863,fr,portal: no page,0,0.000,2026-12-30
+vd/23101,129904,fr,portal: other date,0,0.000,2026-12-30
+vd/23111,189816,fr,portal: other date,0,0.000,2026-12-30
+vd/23117,130011,fr,portal: no page,0,0.000,2026-12-30
+vd/23120,130017,fr,portal-html,0,1.000,2026-12-30
+vd/23120,130024,fr,portal-html,0,0.999,2026-12-30
+vd/23120,130050,fr,portal-html,0,0.998,2026-12-30
+vd/23120,130065,fr,portal-html,0,0.999,2026-12-30
+vd/23120,130069,fr,portal-html,0,0.999,2026-12-30
+vd/23120,130073,fr,portal-html,0,0.999,2026-12-30
+vd/23120,130083,fr,portal-html,0,0.999,2026-12-30
+vd/23120,130088,fr,portal-html,0,0.999,2026-12-30
+vd/23120,130097,fr,portal-html,0,0.997,2026-12-30
+vd/23120,130109,fr,portal-html,0,0.997,2026-12-30
+vd/23120,130114,fr,portal-html,0,0.994,2026-12-30
+vd/23120,130122,fr,portal-html,0,0.995,2026-12-30
+vd/23120,130136,fr,portal-html,0,1.000,2026-12-30
+vd/23120,130146,fr,portal-html,0,1.000,2026-12-30
+vd/23120,183633,fr,portal-html,0,1.000,2026-12-30
+vd/23120,192254,fr,portal-html,0,1.000,2026-12-30
+vd/23120,211155,fr,portal-html,0,1.000,2026-12-30
+vd/23120,223511,fr,portal-html,0,1.000,2026-12-30
+vd/23120,232966,fr,portal-html,0,1.000,2026-12-30
+vd/23120,247591,fr,portal-html,0,0.999,2026-12-30
+vd/23120,256323,fr,portal-html,0,1.000,2026-12-30
+vd/23147,130182,fr,portal-html,0,0.999,2026-12-30
+vd/23147,130204,fr,portal-html,8,0.996,2026-12-30
+vd/23147,130227,fr,portal-html,0,0.995,2026-12-30
+vd/23147,130236,fr,portal-html,0,0.999,2026-12-30
+vd/23147,130240,fr,portal-html,0,0.997,2026-12-30
+vd/23147,130270,fr,portal-html,8,1.000,2026-12-30
+vd/23171,130369,fr,portal-html,0,1.000,2026-12-30
+vd/23178,209342,fr,portal: other date,0,0.000,2026-12-30
+vd/23185,130467,fr,portal: words differ,1488,0.993,2026-12-30
+vd/23190,130508,fr,portal: no page,0,0.000,2026-12-30
+vd/23198,130564,fr,portal: no page,0,0.000,2026-12-30
+vd/23216,130651,fr,portal: no page,0,0.000,2026-12-30
+vd/23231,130720,fr,portal-html,15,0.998,2026-12-30
+vd/23231,130735,fr,portal-html,14,0.998,2026-12-30
+vd/23231,130738,fr,portal-html,16,0.997,2026-12-30
+vd/23231,130751,fr,portal-html,14,0.996,2026-12-30
+vd/23231,183995,fr,portal-html,0,1.000,2026-12-30
+vd/23245,130795,fr,portal: no page,0,0.000,2026-12-30
+vd/23252,130821,fr,portal: no page,0,0.000,2026-12-30
+vd/23252,130847,fr,portal: no page,0,0.000,2026-12-30
+vd/23268,130908,fr,portal: no page,0,0.000,2026-12-30
+vd/23274,215260,fr,portal: no page,0,0.000,2026-12-30
+vd/23300,131031,fr,portal-html,0,0.999,2026-12-30
+vd/23321,131164,fr,portal-html,0,0.998,2026-12-30
+vd/23321,131194,fr,portal-html,0,1.000,2026-12-30
+vd/23321,131199,fr,portal-html,0,0.998,2026-12-30
+vd/23321,131218,fr,portal-html,0,0.998,2026-12-30
+vd/23321,131242,fr,portal-html,0,0.998,2026-12-30
+vd/23321,131249,fr,portal-html,16,0.998,2026-12-30
+vd/23321,195031,fr,portal-html,8,1.000,2026-12-30
+vd/23356,131338,fr,portal: no page,0,0.000,2026-12-30
+vd/23356,131350,fr,portal: no page,0,0.000,2026-12-30
+vd/23366,131375,fr,portal: no page,0,0.000,2026-12-30
+vd/23380,131426,fr,portal: no page,0,0.000,2026-12-30
+vd/23383,183600,fr,portal: no page,0,0.000,2026-12-30
+vd/23389,131466,fr,portal-html,0,0.999,2026-12-30
+vd/23389,131495,fr,portal: words differ,56,0.999,2026-12-30
+vd/23389,131522,fr,portal: words differ,56,0.999,2026-12-30
+vd/23389,131529,fr,portal: words differ,55,0.999,2026-12-30
+vd/23389,131559,fr,portal: words differ,64,0.999,2026-12-30
+vd/23389,131566,fr,portal: words differ,80,0.999,2026-12-30
+vd/23389,131590,fr,portal: words differ,72,0.998,2026-12-30
+vd/23389,131618,fr,portal-html,0,0.999,2026-12-30
+vd/23389,183996,fr,portal-html,0,1.000,2026-12-30
+vd/23389,200306,fr,portal-html,0,1.000,2026-12-30
+vd/23389,212379,fr,portal-html,0,1.000,2026-12-30
+vd/23433,131672,fr,portal: other date,0,0.000,2026-12-30
+vd/23433,131697,fr,portal: words differ,55,0.999,2026-12-30
+vd/23433,131729,fr,portal: words differ,44,1.000,2026-12-30
+vd/23433,131748,fr,portal: words differ,38,0.998,2026-12-30
+vd/23433,131774,fr,portal: words differ,60,0.794,2026-12-30
+vd/23433,192253,fr,portal-html,8,1.000,2026-12-30
+vd/23462,131825,fr,portal: no page,0,0.000,2026-12-30
+vd/23468,230671,fr,portal-html,8,0.999,2026-12-30
+vd/23492,131984,fr,portal: no page,0,0.000,2026-12-30
+vd/23499,131991,fr,portal-html,0,0.990,2026-12-30
+vd/23499,132039,fr,portal-html,8,0.997,2026-12-30
+vd/23499,132066,fr,portal: words differ,28,0.998,2026-12-30
+vd/23526,132121,fr,portal: no page,0,0.000,2026-12-30
+vd/23535,132130,fr,portal: no page,0,0.000,2026-12-30
+vd/23535,132159,fr,portal: no page,0,0.000,2026-12-30
+vd/23539,132186,fr,portal: other date,0,0.000,2026-12-30
+vd/23539,132229,fr,portal: words differ,64,0.999,2026-12-30
+vd/23539,132235,fr,portal: words differ,88,0.987,2026-12-30
+vd/23539,132258,fr,portal: words differ,79,0.996,2026-12-30
+vd/23539,215259,fr,portal-html,0,1.000,2026-12-30
+vd/23539,219284,fr,portal-html,0,1.000,2026-12-30
+vd/23539,250277,fr,portal-html,0,1.000,2026-12-30
+vd/23564,239883,fr,portal: no page,0,0.000,2026-12-30
+vd/23572,132312,fr,portal: other date,0,0.000,2026-12-30
+vd/23572,132318,fr,portal: other date,0,0.000,2026-12-30
+vd/23572,132337,fr,portal: other date,0,0.000,2026-12-30
+vd/23572,132346,fr,portal: other date,0,0.000,2026-12-30
+vd/23572,132354,fr,portal: other date,0,0.000,2026-12-30
+vd/23572,132363,fr,portal: other date,0,0.000,2026-12-30
+vd/23590,132432,fr,portal: other date,0,0.000,2026-12-30
+vd/23590,132437,fr,portal: other date,0,0.000,2026-12-30
+vd/23590,132466,fr,portal: other date,0,0.000,2026-12-30
+vd/23590,132480,fr,portal: other date,0,0.000,2026-12-30
+vd/23590,239310,fr,portal: other date,0,0.000,2026-12-30
+vd/23601,132497,fr,portal: no page,0,0.000,2026-12-30
+vd/23610,132524,fr,portal-html,16,0.999,2026-12-30
+vd/23610,132527,fr,portal-html,16,0.999,2026-12-30
+vd/23610,132554,fr,portal-html,24,0.998,2026-12-30
+vd/23610,132570,fr,portal-html,16,1.000,2026-12-30
+vd/23610,132584,fr,portal-html,16,0.999,2026-12-30
+vd/23610,209751,fr,portal-html,0,1.000,2026-12-30
+vd/23631,132654,fr,portal-html,8,1.000,2026-12-30
+vd/23631,132663,fr,portal: words differ,56,0.999,2026-12-30
+vd/23631,132694,fr,portal: words differ,48,0.998,2026-12-30
+vd/23631,132706,fr,portal: words differ,48,0.999,2026-12-30
+vd/23631,132739,fr,portal: words differ,56,0.999,2026-12-30
+vd/23651,132784,fr,portal-html,0,0.997,2026-12-30
+vd/23651,209370,fr,portal-html,0,1.000,2026-12-30
+vd/23657,132798,fr,portal: other date,0,0.000,2026-12-30
+vd/23664,132843,fr,portal: no page,0,0.000,2026-12-30
+vd/23665,132868,fr,portal-html,0,1.000,2026-12-30
+vd/23665,132877,fr,portal-html,14,0.999,2026-12-30
+vd/23665,183283,fr,portal-html,0,1.000,2026-12-30
+vd/23683,132938,fr,portal: other date,0,0.000,2026-12-30
+vd/23683,132951,fr,portal: other date,0,0.000,2026-12-30
+vd/23683,132965,fr,portal: other date,0,0.000,2026-12-30
+vd/23696,133024,fr,portal: no page,0,0.000,2026-12-30
+vd/23710,133052,fr,portal: no page,0,0.000,2026-12-30
+vd/23710,133067,fr,portal: no page,0,0.000,2026-12-30
+vd/23710,133090,fr,portal: no page,0,0.000,2026-12-30
+vd/23710,133095,fr,portal: no page,0,0.000,2026-12-30
+vd/23710,133103,fr,portal: no page,0,0.000,2026-12-30
+vd/23710,133109,fr,portal: no page,0,0.000,2026-12-30
+vd/23710,133113,fr,portal: no page,0,0.000,2026-12-30
+vd/23718,133140,fr,portal: words differ,72,0.996,2026-12-30
+vd/23718,133145,fr,portal: words differ,72,0.996,2026-12-30
+vd/23718,133158,fr,portal: words differ,88,0.996,2026-12-30
+vd/23718,133160,fr,portal: words differ,96,0.996,2026-12-30
+vd/23718,133164,fr,portal: words differ,110,0.992,2026-12-30
+vd/23718,209213,fr,portal: words differ,82,1.000,2026-12-30
+vd/23727,133179,fr,portal: other date,0,0.000,2026-12-30
+vd/23727,133205,fr,portal: other date,0,0.000,2026-12-30
+vd/23727,133218,fr,portal: other date,0,0.000,2026-12-30
+vd/23727,133240,fr,portal: other date,0,0.000,2026-12-30
+vd/23727,133244,fr,portal-html,0,0.998,2026-12-30
+vd/23727,193630,fr,portal-html,0,1.000,2026-12-30
+vd/23727,200399,fr,portal-html,0,1.000,2026-12-30
+vd/23743,133299,fr,portal-html,0,0.998,2026-12-30
+vd/23758,133339,fr,portal: no page,0,0.000,2026-12-30
+vd/23763,133382,fr,portal: words differ,1606,0.999,2026-12-30
+vd/23776,133433,fr,portal: words differ,40,0.998,2026-12-30
+vd/23776,133446,fr,portal: words differ,120,0.998,2026-12-30
+vd/23776,133453,fr,portal: words differ,157,0.997,2026-12-30
+vd/23776,133462,fr,portal: words differ,183,0.998,2026-12-30
+vd/23776,133479,fr,portal: words differ,408,0.998,2026-12-30
+vd/23776,133492,fr,portal: words differ,408,0.998,2026-12-30
+vd/23776,192298,fr,portal: words differ,408,0.993,2026-12-30
+vd/23776,199321,fr,portal: words differ,408,0.993,2026-12-30
+vd/23776,209136,fr,portal: words differ,408,0.994,2026-12-30
+vd/23805,133548,fr,portal: words differ,136,1.000,2026-12-30
+vd/23805,133572,fr,portal-html,0,0.999,2026-12-30
+vd/23805,133599,fr,portal-html,8,0.999,2026-12-30
+vd/23805,133618,fr,portal-html,16,0.999,2026-12-30
+vd/23805,210320,fr,portal-html,0,1.000,2026-12-30
+vd/23805,253983,fr,portal-html,0,1.000,2026-12-30
+vd/23848,133718,fr,portal-html,0,0.999,2026-12-30
+vd/23848,133737,fr,portal-html,0,0.996,2026-12-30
+vd/23848,133742,fr,portal-html,0,1.000,2026-12-30
+vd/23848,185832,fr,portal-html,0,1.000,2026-12-30
+vd/23848,208149,fr,portal-html,16,1.000,2026-12-30
+vd/23848,209403,fr,portal-html,0,1.000,2026-12-30
+vd/23848,248061,fr,portal-html,0,1.000,2026-12-30
+vd/23878,133797,fr,portal: no page,0,0.000,2026-12-30
+vd/23878,133821,fr,portal: no page,0,0.000,2026-12-30
+vd/23890,133840,fr,portal: words differ,240,0.999,2026-12-30
+vd/23890,133862,fr,portal: other date,0,0.993,2026-12-30
+vd/23890,133884,fr,portal: other date,8,0.995,2026-12-30
+vd/23890,133901,fr,portal: other date,13,0.993,2026-12-30
+vd/23890,133912,fr,portal-html,4,0.992,2026-12-30
+vd/23890,133948,fr,portal-html,16,0.997,2026-12-30
+vd/23890,133961,fr,portal: words differ,984,0.976,2026-12-30
+vd/23890,200293,fr,portal-html,24,0.997,2026-12-30
+vd/23954,134049,fr,portal-html,0,0.998,2026-12-30
+vd/23954,134053,fr,portal-html,0,0.989,2026-12-30
+vd/23954,189165,fr,portal-html,8,1.000,2026-12-30
+vd/23964,134088,fr,portal: other date,0,0.000,2026-12-30
+vd/23977,134122,fr,portal: other date,0,0.000,2026-12-30
+vd/23977,255089,fr,portal-html,8,1.000,2026-12-30
+vd/23987,183736,fr,portal: no page,0,0.000,2026-12-30
+vd/23996,134179,fr,portal: no page,0,0.000,2026-12-30
+vd/24003,134197,fr,portal-html,0,0.999,2026-12-30
+vd/24003,134210,fr,portal-html,0,1.000,2026-12-30
+vd/24003,134216,fr,portal-html,0,0.999,2026-12-30
+vd/24003,209726,fr,portal-html,0,1.000,2026-12-30
+vd/24003,214807,fr,portal-html,0,1.000,2026-12-30
+vd/24024,134258,fr,portal: no page,0,0.000,2026-12-30
+vd/24032,134278,fr,portal: no page,0,0.000,2026-12-30
+vd/24032,134286,fr,portal: no page,0,0.000,2026-12-30
+vd/24032,134290,fr,portal: no page,0,0.000,2026-12-30
+vd/24032,134302,fr,portal: no page,0,0.000,2026-12-30
+vd/24047,134331,fr,portal: no page,0,0.000,2026-12-30
+vd/24057,134353,fr,portal: no page,0,0.000,2026-12-30
+vd/24063,134380,fr,portal: no page,0,0.000,2026-12-30
+vd/24075,134410,fr,portal-html,0,0.998,2026-12-30
+vd/24075,134414,fr,portal-html,0,0.998,2026-12-30
+vd/24075,134418,fr,portal-html,0,1.000,2026-12-30
+vd/24090,134453,fr,portal: no page,0,0.000,2026-12-30
+vd/24102,134468,fr,portal: no page,0,0.000,2026-12-30
+vd/24105,134488,fr,portal: other date,0,0.000,2026-12-30
+vd/24105,134493,fr,portal: other date,0,0.000,2026-12-30
+vd/24105,134501,fr,portal: other date,0,0.000,2026-12-30
+vd/24118,134509,fr,portal: other date,0,0.000,2026-12-30
+vd/24118,134516,fr,portal: other date,0,0.000,2026-12-30
+vd/24118,134521,fr,portal: other date,0,0.000,2026-12-30
+vd/24118,134527,fr,portal: other date,0,0.000,2026-12-30
+vd/24118,134534,fr,portal: other date,0,0.000,2026-12-30
+vd/24118,183766,fr,portal-html,0,1.000,2026-12-30
+vd/24128,134545,fr,portal: no page,0,0.000,2026-12-30
+vd/24128,134561,fr,portal: no page,0,0.000,2026-12-30
+vd/24138,134576,fr,portal-html,0,0.996,2026-12-30
+vd/24138,134584,fr,portal-html,0,0.996,2026-12-30
+vd/24138,134587,fr,portal-html,0,0.995,2026-12-30
+vd/24138,134594,fr,portal-html,8,1.000,2026-12-30
+vd/24138,134598,fr,portal-html,16,0.996,2026-12-30
+vd/24138,134606,fr,portal-html,8,1.000,2026-12-30
+vd/24149,134624,fr,portal: other date,0,0.000,2026-12-30
+vd/24149,134626,fr,portal: other date,0,0.000,2026-12-30
+vd/24149,134628,fr,portal: other date,0,0.000,2026-12-30
+vd/24149,134630,fr,portal-html,8,0.997,2026-12-30
+vd/24149,183619,fr,portal-html,0,1.000,2026-12-30
+vd/24149,221545,fr,portal-html,0,1.000,2026-12-30
+vd/24150,134636,fr,portal: no page,0,0.000,2026-12-30
+vd/24151,134646,fr,portal-html,0,1.000,2026-12-30
+vd/24152,134656,fr,portal-html,0,0.997,2026-12-30
+vd/24152,134664,fr,portal-html,0,0.998,2026-12-30
+vd/24152,134669,fr,portal-html,0,0.994,2026-12-30
+vd/24152,212378,fr,portal-html,0,0.995,2026-12-30
+vd/24153,134686,fr,portal-html,16,1.000,2026-12-30
+vd/24154,134706,fr,portal-html,8,1.000,2026-12-30
+vd/24155,134726,fr,portal-html,0,1.000,2026-12-30
+vd/24156,134750,fr,portal-html,22,1.000,2026-12-30
+vd/24156,134754,fr,portal-html,24,1.000,2026-12-30
+vd/24158,134790,fr,portal-html,0,1.000,2026-12-30
+vd/24158,134795,fr,portal-html,0,0.999,2026-12-30
+vd/24159,134803,fr,portal: no page,0,0.000,2026-12-30
+vd/24160,134806,fr,portal: words differ,6,0.004,2026-12-30
+vd/24160,134813,fr,portal-html,8,0.992,2026-12-30
+vd/24160,134817,fr,portal: words differ,4,0.906,2026-12-30
+vd/24160,134825,fr,portal-html,0,0.998,2026-12-30
+vd/24160,134827,fr,portal-html,16,0.998,2026-12-30
+vd/24160,134830,fr,portal-html,16,0.996,2026-12-30
+vd/24160,134833,fr,portal-html,22,0.996,2026-12-30
+vd/24160,134835,fr,portal-html,24,0.996,2026-12-30
+vd/24160,134841,fr,portal-html,8,0.998,2026-12-30
+vd/24160,183682,fr,portal-html,8,0.999,2026-12-30
+vd/24160,215175,fr,portal-html,0,0.999,2026-12-30
+vd/24160,236236,fr,portal-html,0,0.999,2026-12-30
+vd/24160,238380,fr,portal-html,0,0.999,2026-12-30
+vd/24161,134855,fr,portal: other date,0,0.000,2026-12-30
+vd/24161,183683,fr,portal-html,0,0.997,2026-12-30
+vd/24161,211204,fr,portal-html,8,0.998,2026-12-30
+vd/24161,230281,fr,portal-html,8,0.998,2026-12-30
+vd/24161,232305,fr,portal-html,8,0.998,2026-12-30
+vd/24163,134873,fr,portal: no page,0,0.000,2026-12-30
+vd/24164,134880,fr,portal: other date,0,0.000,2026-12-30
+vd/24166,134899,fr,portal: other date,0,0.000,2026-12-30
+vd/24167,134906,fr,portal: other date,0,0.000,2026-12-30
+vd/24167,134914,fr,portal: other date,0,0.000,2026-12-30
+vd/24168,134927,fr,portal: other date,0,0.000,2026-12-30
+vd/24169,134941,fr,portal: other date,0,0.000,2026-12-30
+vd/24170,134958,fr,portal: no page,0,0.000,2026-12-30
+vd/24171,134967,fr,portal: no page,0,0.000,2026-12-30
+vd/24171,134969,fr,portal: no page,0,0.000,2026-12-30
+vd/24171,183428,fr,portal: no page,0,0.000,2026-12-30
+vd/24172,134986,fr,portal: no page,0,0.000,2026-12-30
+vd/24174,135006,fr,portal: words differ,40,0.979,2026-12-30
+vd/24177,135040,fr,portal: no page,0,0.000,2026-12-30
+vd/24178,135046,fr,portal-html,0,1.000,2026-12-30
+vd/24179,135059,fr,portal-html,0,1.000,2026-12-30
+vd/24179,135061,fr,portal-html,0,1.000,2026-12-30
+vd/24180,135077,fr,portal-html,0,0.995,2026-12-30
+vd/24181,135082,fr,portal: other date,0,0.000,2026-12-30
+vd/24181,135095,fr,portal: other date,0,0.000,2026-12-30
+vd/24182,135103,fr,portal-html,0,1.000,2026-12-30
+vd/24182,135105,fr,portal-html,0,1.000,2026-12-30
+vd/24185,210469,fr,portal-html,0,0.993,2026-12-30
+vd/24186,135149,fr,portal-html,12,0.998,2026-12-30
+vd/24188,135172,fr,portal: no page,0,0.000,2026-12-30
+vd/24189,135178,fr,portal: other date,0,0.000,2026-12-30
+vd/24190,135185,fr,portal: other date,0,0.000,2026-12-30
+vd/24190,135191,fr,portal: other date,0,0.000,2026-12-30
+vd/24190,135192,fr,portal: other date,0,0.000,2026-12-30
+vd/24190,239841,fr,portal: other date,0,0.000,2026-12-30
+vd/24191,135198,fr,portal-html,8,0.997,2026-12-30
+vd/24191,135208,fr,portal-html,8,0.997,2026-12-30
+vd/24191,135218,fr,portal: words differ,616,0.974,2026-12-30
+vd/24191,261093,fr,portal-html,0,1.000,2026-12-30
+vd/24192,135234,fr,portal: no page,0,0.000,2026-12-30
+vd/24194,135245,fr,portal: words differ,32,0.963,2026-12-30
+vd/24194,209209,fr,portal-html,0,0.997,2026-12-30
+vd/24195,135256,fr,portal-html,0,0.996,2026-12-30
+vd/24195,135261,fr,portal-html,0,0.995,2026-12-30
+vd/24195,135264,fr,portal-html,0,0.995,2026-12-30
+vd/24196,135279,fr,portal-html,8,0.998,2026-12-30
+vd/24197,135283,fr,portal: other date,0,0.000,2026-12-30
+vd/24197,135285,fr,portal: other date,0,0.000,2026-12-30
+vd/24197,135294,fr,portal: other date,0,0.000,2026-12-30
+vd/24197,135297,fr,portal-html,8,1.000,2026-12-30
+vd/24197,135300,fr,portal-html,8,1.000,2026-12-30
+vd/24198,135306,fr,portal: words differ,206,0.998,2026-12-30
+vd/24198,135308,fr,portal: words differ,208,0.999,2026-12-30
+vd/24198,135309,fr,portal: words differ,232,0.999,2026-12-30
+vd/24198,135314,fr,portal: words differ,112,1.000,2026-12-30
+vd/24198,192172,fr,portal: words differ,104,1.000,2026-12-30
+vd/24198,253085,fr,portal: words differ,96,1.000,2026-12-30
+vd/24199,135321,fr,portal: words differ,1168,0.981,2026-12-30
+vd/24199,135322,fr,portal: words differ,1185,0.971,2026-12-30
+vd/24199,135325,fr,portal: words differ,1168,0.981,2026-12-30
+vd/24199,210330,fr,portal: words differ,632,1.000,2026-12-30
+vd/24199,214061,fr,portal: words differ,638,1.000,2026-12-30
+vd/24199,223567,fr,portal: words differ,642,1.000,2026-12-30
+vd/24199,225502,fr,portal: words differ,639,1.000,2026-12-30
+vd/24199,239216,fr,portal: words differ,646,1.000,2026-12-30
+vd/24199,239684,fr,portal: words differ,653,1.000,2026-12-30
+vd/24199,248062,fr,portal: words differ,657,1.000,2026-12-30
+vd/24201,135344,fr,portal: words differ,48,0.999,2026-12-30
+vd/24201,135346,fr,portal: words differ,24,0.999,2026-12-30
+vd/24201,135351,fr,portal: words differ,24,0.978,2026-12-30
+vd/24201,200350,fr,portal: words differ,31,1.000,2026-12-30
+vd/24201,235251,fr,portal: words differ,16,1.000,2026-12-30
+vd/24202,135361,fr,portal: no page,0,0.000,2026-12-30
+vd/24202,135362,fr,portal: no page,0,0.000,2026-12-30
+vd/24203,135365,fr,portal: other date,0,0.000,2026-12-30
+vd/24203,135366,fr,portal: other date,0,0.000,2026-12-30
+vd/24203,135367,fr,portal: other date,0,0.000,2026-12-30
+vd/24203,135368,fr,portal: other date,0,0.000,2026-12-30
+vd/24203,135370,fr,portal: other date,0,0.000,2026-12-30
+vd/24203,135373,fr,portal: other date,0,0.000,2026-12-30
+vd/24203,135375,fr,portal: other date,0,0.000,2026-12-30
+vd/24203,135377,fr,portal: other date,0,0.000,2026-12-30
+vd/24203,135378,fr,portal: other date,0,0.000,2026-12-30
+vd/24203,248064,fr,portal: other date,0,0.000,2026-12-30
+vd/24204,135385,fr,portal: no page,0,0.000,2026-12-30
+vd/24205,135390,fr,portal: no page,0,0.000,2026-12-30
+vd/24208,135408,fr,portal-html,0,1.000,2026-12-30
+vd/24208,183244,fr,portal-html,0,1.000,2026-12-30
+vd/24210,135426,fr,portal-html,0,1.000,2026-12-30
+vd/24210,135428,fr,portal-html,0,1.000,2026-12-30
+vd/24210,135429,fr,portal-html,0,1.000,2026-12-30
+vd/24211,135436,fr,portal: no page,0,0.000,2026-12-30
+vd/24211,135438,fr,portal: no page,0,0.000,2026-12-30
+vd/24211,135441,fr,portal: no page,0,0.000,2026-12-30
+vd/24214,206553,fr,portal-html,8,0.999,2026-12-30
+vd/24215,135460,fr,portal-html,8,0.997,2026-12-30
+vd/24215,135461,fr,portal-html,16,0.997,2026-12-30
+vd/24216,135470,fr,portal: other date,0,0.000,2026-12-30
+vd/24216,135472,fr,portal: other date,0,0.000,2026-12-30
+vd/24216,183206,fr,portal: other date,0,0.000,2026-12-30
+vd/24217,135479,fr,portal-html,0,0.987,2026-12-30
+vd/24217,135481,fr,portal-html,0,0.987,2026-12-30
+vd/24217,135484,fr,portal-html,0,0.987,2026-12-30
+vd/24217,135485,fr,portal-html,0,0.987,2026-12-30
+vd/24217,135491,fr,portal-html,0,1.000,2026-12-30
+vd/24217,135493,fr,portal-html,0,1.000,2026-12-30
+vd/24217,261095,fr,portal-html,0,1.000,2026-12-30
+vd/24218,183197,fr,portal-html,0,1.000,2026-12-30
+vd/24218,221546,fr,portal-html,0,1.000,2026-12-30
+vd/24219,241723,fr,portal-html,8,1.000,2026-12-30
+vd/24220,135516,fr,portal: words differ,104,0.960,2026-12-30
+vd/24221,135519,fr,portal-html,0,0.996,2026-12-30
+vd/24221,135521,fr,portal-html,0,0.999,2026-12-30
+vd/24228,135569,fr,portal: words differ,606,0.999,2026-12-30
+vd/24228,135575,fr,portal: words differ,632,0.998,2026-12-30
+vd/24228,135581,fr,portal: words differ,740,0.998,2026-12-30
+vd/24228,135583,fr,portal: words differ,704,0.999,2026-12-30
+vd/24228,192325,fr,portal: words differ,336,0.999,2026-12-30
+vd/24228,238386,fr,portal: words differ,344,0.999,2026-12-30
+vd/24229,135591,fr,portal: other date,0,0.000,2026-12-30
+vd/24229,222786,fr,portal-html,8,0.997,2026-12-30
+vd/24230,135600,fr,portal-html,8,1.000,2026-12-30
+vd/24231,135617,fr,portal: no page,0,0.000,2026-12-30
+vd/24232,135620,fr,portal: other date,0,0.000,2026-12-30
+vd/24232,135626,fr,portal: other date,0,0.000,2026-12-30
+vd/24232,135628,fr,portal: other date,0,0.000,2026-12-30
+vd/24232,200396,fr,portal: other date,0,0.000,2026-12-30
+vd/24232,211274,fr,portal-html,0,0.999,2026-12-30
+vd/24232,219212,fr,portal-html,0,0.999,2026-12-30
+vd/24233,135633,fr,portal: no page,0,0.000,2026-12-30
+vd/24233,191980,fr,portal: no page,0,0.000,2026-12-30
+vd/24234,135640,fr,portal-html,0,0.999,2026-12-30
+vd/24234,135648,fr,portal-html,8,0.999,2026-12-30
+vd/24235,135659,fr,portal: no page,0,0.000,2026-12-30
+vd/24237,135669,fr,portal-html,0,0.999,2026-12-30
+vd/24237,135673,fr,portal-html,0,0.997,2026-12-30
+vd/24237,232383,fr,portal-html,8,0.998,2026-12-30
+vd/24238,135682,fr,portal: no page,0,0.000,2026-12-30
+vd/24239,135683,fr,portal: no page,0,0.000,2026-12-30
+vd/24240,233107,fr,portal-html,8,1.000,2026-12-30
+vd/24241,135693,fr,portal-html,0,0.996,2026-12-30
+vd/24242,135704,fr,portal-html,0,0.998,2026-12-30
+vd/24243,135712,fr,portal: other date,0,0.000,2026-12-30
+vd/24243,255733,fr,portal-html,8,0.998,2026-12-30
+vd/24244,135721,fr,portal-html,8,1.000,2026-12-30
+vd/24246,135736,fr,portal-html,8,0.998,2026-12-30
+vd/24246,135741,fr,portal-html,8,0.998,2026-12-30
+vd/24246,135749,fr,portal-html,16,0.998,2026-12-30
+vd/24246,135751,fr,portal-html,8,0.998,2026-12-30
+vd/24246,135755,fr,portal-html,8,0.999,2026-12-30
+vd/24246,212777,fr,portal-html,0,1.000,2026-12-30
+vd/24246,214899,fr,portal-html,0,1.000,2026-12-30
+vd/24246,235712,fr,portal-html,0,1.000,2026-12-30
+vd/24247,183271,fr,portal: other date,0,0.000,2026-12-30
+vd/24249,135771,fr,portal: no page,0,0.000,2026-12-30
+vd/24250,135775,fr,portal-html,8,0.999,2026-12-30
+vd/24250,135781,fr,portal-html,8,1.000,2026-12-30
+vd/24251,231641,fr,portal: no page,0,0.000,2026-12-30
+vd/24252,231640,fr,portal: no page,0,0.000,2026-12-30
+vd/24253,135798,fr,portal-html,0,0.999,2026-12-30
+vd/24253,135799,fr,portal-html,8,0.999,2026-12-30
+vd/24254,135808,fr,portal-html,8,1.000,2026-12-30
+vd/24254,135813,fr,portal-html,8,1.000,2026-12-30
+vd/24255,135822,fr,portal-html,0,0.998,2026-12-30
+vd/24255,212382,fr,portal-html,0,1.000,2026-12-30
+vd/24259,135852,fr,portal-html,16,0.997,2026-12-30
+vd/24259,241702,fr,portal-html,8,1.000,2026-12-30
+vd/24259,252115,fr,portal-html,8,1.000,2026-12-30
+vd/24259,253200,fr,portal-html,0,1.000,2026-12-30
+vd/24261,135862,fr,portal: no page,0,0.000,2026-12-30
+vd/24262,135864,fr,portal: other date,0,0.000,2026-12-30
+vd/24262,135871,fr,portal: other date,0,0.000,2026-12-30
+vd/24262,135874,fr,portal: other date,0,0.000,2026-12-30
+vd/24262,183474,fr,portal: other date,0,0.000,2026-12-30
+vd/24263,209475,fr,portal: no page,0,0.000,2026-12-30
+vd/24264,135884,fr,portal-html,0,0.997,2026-12-30
+vd/24264,135886,fr,portal-html,0,0.997,2026-12-30
+vd/24264,221547,fr,portal-html,8,1.000,2026-12-30
+vd/24264,225023,fr,portal: no structured text,0,0.000,2026-12-30
+vd/24266,135894,fr,portal: no page,0,0.000,2026-12-30
+vd/24267,135896,fr,portal: other date,0,0.000,2026-12-30
+vd/24267,135898,fr,portal: other date,0,0.000,2026-12-30
+vd/24267,183767,fr,portal-html,0,1.000,2026-12-30
+vd/24268,135904,fr,portal-html,8,1.000,2026-12-30
+vd/24269,135909,fr,portal-html,8,0.999,2026-12-30
+vd/24269,135913,fr,portal: words differ,46,0.998,2026-12-30
+vd/24269,135918,fr,portal: words differ,48,0.999,2026-12-30
+vd/24269,135923,fr,portal-html,0,0.998,2026-12-30
+vd/24269,183896,fr,portal-html,0,0.999,2026-12-30
+vd/24269,184094,fr,portal-html,0,0.999,2026-12-30
+vd/24269,212402,fr,portal-html,0,0.999,2026-12-30
+vd/24269,214814,fr,portal-html,0,0.999,2026-12-30
+vd/24269,250185,fr,portal-html,0,0.999,2026-12-30
+vd/24269,258035,fr,portal-html,0,0.999,2026-12-30
+vd/24271,135935,fr,portal: words differ,64,1.000,2026-12-30
+vd/24271,135939,fr,portal: words differ,64,0.997,2026-12-30
+vd/24271,135942,fr,portal: words differ,48,0.997,2026-12-30
+vd/24271,135945,fr,portal: other date,56,0.995,2026-12-30
+vd/24271,135947,fr,portal: words differ,104,0.963,2026-12-30
+vd/24271,135949,fr,portal: words differ,56,1.000,2026-12-30
+vd/24271,135950,fr,portal: words differ,56,1.000,2026-12-30
+vd/24271,183897,fr,portal: words differ,56,1.000,2026-12-30
+vd/24271,209494,fr,portal: words differ,64,1.000,2026-12-30
+vd/24271,215137,fr,portal: words differ,53,1.000,2026-12-30
+vd/24274,135962,fr,portal: words differ,32,0.995,2026-12-30
+vd/24276,135976,fr,portal: other date,0,0.000,2026-12-30
+vd/24276,135980,fr,portal-html,0,0.999,2026-12-30
+vd/24276,135983,fr,portal-html,8,1.000,2026-12-30
+vd/24276,183640,fr,portal-html,0,1.000,2026-12-30
+vd/24276,211151,fr,portal-html,8,1.000,2026-12-30
+vd/24276,233159,fr,portal-html,8,1.000,2026-12-30
+vd/24278,135994,fr,portal-html,0,0.999,2026-12-30
+vd/24279,136003,fr,portal-html,0,1.000,2026-12-30
+vd/24279,245842,fr,portal-html,0,0.999,2026-12-30
+vd/24280,136011,fr,portal-html,8,0.998,2026-12-30
+vd/24283,136023,fr,portal: words differ,656,0.999,2026-12-30
+vd/24283,136027,fr,portal: words differ,654,0.999,2026-12-30
+vd/24283,183867,fr,portal: words differ,647,1.000,2026-12-30
+vd/24283,232564,fr,portal: words differ,661,1.000,2026-12-30
+vd/24284,136030,fr,portal: no page,0,0.000,2026-12-30
+vd/24285,136031,fr,portal: other date,0,0.000,2026-12-30
+vd/24285,136034,fr,portal: other date,0,0.000,2026-12-30
+vd/24285,210325,fr,portal: other date,0,0.000,2026-12-30
+vd/24286,136041,fr,portal-html,0,0.996,2026-12-30
+vd/24287,136046,fr,portal: other date,0,0.000,2026-12-30
+vd/24287,183205,fr,portal: other date,0,0.000,2026-12-30
+vd/24288,136053,fr,portal: no page,0,0.000,2026-12-30
+vd/24288,183426,fr,portal: no page,0,0.000,2026-12-30
+vd/24291,136077,fr,portal-html,16,0.996,2026-12-30
+vd/24291,136081,fr,portal: words differ,39,0.998,2026-12-30
+vd/24291,136083,fr,portal-html,0,0.999,2026-12-30
+vd/24291,206794,fr,portal-html,8,1.000,2026-12-30
+vd/24291,209255,fr,portal-html,0,1.000,2026-12-30
+vd/24291,231128,fr,portal-html,0,1.000,2026-12-30
+vd/24292,136091,fr,portal-html,0,0.993,2026-12-30
+vd/24295,136109,fr,portal-html,6,0.998,2026-12-30
+vd/24295,136117,fr,portal: other date,30,0.986,2026-12-30
+vd/24295,136120,fr,portal-html,24,0.986,2026-12-30
+vd/24295,136123,fr,portal: other date,40,0.990,2026-12-30
+vd/24295,183891,fr,portal-html,8,1.000,2026-12-30
+vd/24295,184091,fr,portal-html,0,1.000,2026-12-30
+vd/24295,209754,fr,portal-html,0,1.000,2026-12-30
+vd/24296,136135,fr,portal: words differ,232,0.993,2026-12-30
+vd/24296,136137,fr,portal: words differ,216,0.959,2026-12-30
+vd/24296,136142,fr,portal: words differ,240,0.994,2026-12-30
+vd/24296,136143,fr,portal: words differ,240,0.994,2026-12-30
+vd/24296,136146,fr,portal: words differ,232,0.994,2026-12-30
+vd/24296,136149,fr,portal: words differ,232,0.994,2026-12-30
+vd/24296,136151,fr,portal: words differ,224,0.994,2026-12-30
+vd/24296,136154,fr,portal: words differ,240,0.995,2026-12-30
+vd/24296,136158,fr,portal: words differ,224,0.998,2026-12-30
+vd/24296,183892,fr,portal: words differ,224,0.998,2026-12-30
+vd/24296,211286,fr,portal: words differ,232,0.998,2026-12-30
+vd/24296,233046,fr,portal: words differ,216,0.998,2026-12-30
+vd/24297,136164,fr,portal: words differ,2824,1.000,2026-12-30
+vd/24297,136169,fr,portal: words differ,2912,0.993,2026-12-30
+vd/24297,136170,fr,portal: words differ,2912,0.998,2026-12-30
+vd/24297,136174,fr,portal: words differ,1528,0.999,2026-12-30
+vd/24297,200467,fr,portal: words differ,1559,1.000,2026-12-30
+vd/24297,209353,fr,portal: words differ,1456,1.000,2026-12-30
+vd/24297,226553,fr,portal: words differ,1488,0.999,2026-12-30
+vd/24297,230280,fr,portal: words differ,1552,0.999,2026-12-30
+vd/24297,239115,fr,portal: words differ,1464,1.000,2026-12-30
+vd/24297,239311,fr,portal: words differ,1392,1.000,2026-12-30
+vd/24297,251718,fr,portal: words differ,1360,1.000,2026-12-30
+vd/24298,136185,fr,portal: words differ,118,0.998,2026-12-30
+vd/24301,136204,fr,portal-html,8,0.997,2026-12-30
+vd/24301,221542,fr,portal-html,8,1.000,2026-12-30
+vd/24302,136210,fr,portal: no page,0,0.000,2026-12-30
+vd/24303,211038,fr,portal-html,8,0.998,2026-12-30
+vd/24306,136227,fr,portal-html,0,0.995,2026-12-30
+vd/24307,136231,fr,portal: words differ,357,0.999,2026-12-30
+vd/24307,241877,fr,portal-html,0,1.000,2026-12-30
+vd/24308,200591,fr,portal-html,24,1.000,2026-12-30
+vd/24310,209346,fr,portal-html,0,0.999,2026-12-30
+vd/24314,136256,fr,portal: no page,0,0.000,2026-12-30
+vd/24315,241737,fr,portal-html,8,1.000,2026-12-30
+vd/24315,242037,fr,portal-html,0,1.000,2026-12-30
+vd/24316,241738,fr,portal-html,0,0.997,2026-12-30
+vd/24317,136268,fr,portal-html,8,1.000,2026-12-30
+vd/24319,231639,fr,portal: no page,0,0.000,2026-12-30
+vd/24321,136287,fr,portal-html,8,1.000,2026-12-30
+vd/24321,136290,fr,portal-html,0,0.999,2026-12-30
+vd/24322,136294,fr,portal: other date,0,0.000,2026-12-30
+vd/24322,136297,fr,portal: other date,0,0.000,2026-12-30
+vd/24322,183912,fr,portal: other date,0,0.000,2026-12-30
+vd/24322,245811,fr,portal-html,0,1.000,2026-12-30
+vd/24331,136323,fr,portal: no page,0,0.000,2026-12-30
+vd/24333,209318,fr,portal-html,0,0.999,2026-12-30
+vd/24334,136334,fr,portal-html,8,1.000,2026-12-30
+vd/24334,200233,fr,portal-html,0,0.999,2026-12-30
+vd/24334,232394,fr,portal-html,0,0.999,2026-12-30
+vd/24335,136337,fr,portal: no page,0,0.000,2026-12-30
+vd/24336,209195,fr,portal-html,0,1.000,2026-12-30
+vd/24338,183695,fr,portal: no page,0,0.000,2026-12-30
+vd/24339,199304,fr,portal-html,0,1.000,2026-12-30
+vd/24339,206411,fr,portal-html,0,1.000,2026-12-30
+vd/24340,183772,fr,portal: other date,0,0.000,2026-12-30
+vd/24340,200726,fr,portal: other date,0,0.000,2026-12-30
+vd/24344,200240,fr,portal: no page,0,0.000,2026-12-30
+vd/24345,183907,fr,portal: no page,0,0.000,2026-12-30
+vd/24350,136386,fr,portal: words differ,41152,1.000,2026-12-30
+vd/24354,183726,fr,portal-html,0,1.000,2026-12-30
+vd/24355,136398,fr,portal: no page,0,0.000,2026-12-30
+vd/24357,136402,fr,portal: no page,0,0.000,2026-12-30
+vd/24357,136403,fr,portal: no page,0,0.000,2026-12-30
+vd/24358,136407,fr,portal: words differ,96,1.000,2026-12-30
+vd/24358,183868,fr,portal: words differ,56,1.000,2026-12-30
+vd/24358,208906,fr,portal: words differ,36,1.000,2026-12-30
+vd/24358,247925,fr,portal: words differ,374,1.000,2026-12-30
+vd/24358,259430,fr,portal: words differ,542,1.000,2026-12-30
+vd/24359,136410,fr,portal-html,8,0.997,2026-12-30
+vd/24360,136415,fr,portal: no page,0,0.000,2026-12-30
+vd/24360,136416,fr,portal: no page,0,0.000,2026-12-30
+vd/24362,260080,fr,portal-html,0,0.999,2026-12-30
+vd/24363,260081,fr,portal-html,8,0.998,2026-12-30
+vd/24364,260082,fr,portal-html,8,0.996,2026-12-30
+vd/24366,192195,fr,portal: no page,0,0.000,2026-12-30
+vd/24368,136444,fr,portal-html,0,0.998,2026-12-30
+vd/24371,136453,fr,portal-html,0,0.999,2026-12-30
+vd/24371,183688,fr,portal-html,0,0.999,2026-12-30
+vd/24372,211205,fr,portal: no page,0,0.000,2026-12-30
+vd/24372,211255,fr,portal: no page,0,0.000,2026-12-30
+vd/24373,136458,fr,portal: no page,0,0.000,2026-12-30
+vd/24374,183270,fr,portal: no page,0,0.000,2026-12-30
+vd/24376,200590,fr,portal-html,8,0.999,2026-12-30
+vd/24378,194380,fr,portal: no page,0,0.000,2026-12-30
+vd/24379,136475,fr,portal: no page,0,0.000,2026-12-30
+vd/24380,136476,fr,portal: no page,0,0.000,2026-12-30
+vd/24388,183982,fr,portal-html,0,0.997,2026-12-30
+vd/24390,136494,fr,portal: no page,0,0.000,2026-12-30
+vd/24392,183963,fr,portal: no page,0,0.000,2026-12-30
+vd/24393,247473,fr,portal-html,8,1.000,2026-12-30
+vd/32153,181431,fr,portal-html,0,1.000,2026-12-30
+vd/32153,189643,fr,portal-html,0,0.999,2026-12-30
+vd/32157,181453,fr,portal-html,0,1.000,2026-12-30
+vd/32159,181490,fr,portal: no page,0,0.000,2026-12-30
+vd/32159,209362,fr,portal: no page,0,0.000,2026-12-30
+vd/32160,181506,fr,portal-html,0,1.000,2026-12-30
+vd/32160,181510,fr,portal-html,0,0.998,2026-12-30
+vd/32160,195085,fr,portal-html,16,1.000,2026-12-30
+vd/32161,181528,fr,portal-html,16,1.000,2026-12-30
+vd/32161,181531,fr,portal-html,24,1.000,2026-12-30
+vd/32161,181538,fr,portal-html,16,1.000,2026-12-30
+vd/32161,212790,fr,portal-html,0,0.999,2026-12-30
+vd/32162,206241,fr,portal: other date,0,0.000,2026-12-30
+vd/32163,181556,fr,portal-html,0,0.996,2026-12-30
+vd/32163,181569,fr,portal-html,8,0.999,2026-12-30
+vd/32163,181573,fr,portal-html,7,0.999,2026-12-30
+vd/32163,181584,fr,portal: words differ,28,1.000,2026-12-30
+vd/32163,241722,fr,portal-html,8,1.000,2026-12-30
+vd/32164,181595,fr,portal: other date,0,0.000,2026-12-30
+vd/32164,181599,fr,portal: other date,0,0.000,2026-12-30
+vd/32164,181601,fr,portal-html,0,1.000,2026-12-30
+vd/32164,183987,fr,portal-html,0,0.998,2026-12-30
+vd/32164,248927,fr,portal-html,0,0.998,2026-12-30
+vd/32165,181606,fr,portal-html,0,1.000,2026-12-30
+vd/32165,181625,fr,portal-html,8,0.997,2026-12-30
+vd/32165,181628,fr,portal-html,0,0.999,2026-12-30
+vd/32165,183964,fr,portal-html,0,1.000,2026-12-30
+vd/32165,195082,fr,portal-html,0,1.000,2026-12-30
+vd/32165,209775,fr,portal-html,0,1.000,2026-12-30
+vd/32166,199219,fr,portal: no page,0,0.000,2026-12-30
+vd/32167,181652,fr,portal: words differ,32,0.997,2026-12-30
+vd/32169,181673,fr,portal-html,8,0.998,2026-12-30
+vd/32169,181680,fr,portal-html,8,0.997,2026-12-30
+vd/32169,181685,fr,portal-html,8,0.997,2026-12-30
+vd/32285,183998,fr,portal: no page,0,0.000,2026-12-30
+vd/32331,185737,fr,portal: no page,0,0.000,2026-12-30
+vd/32331,185778,fr,portal: no page,0,0.000,2026-12-30
+vd/32331,187914,fr,portal: no page,0,0.000,2026-12-30
+vd/32331,188038,fr,portal: no page,0,0.000,2026-12-30
+vd/32331,188428,fr,portal: no page,0,0.000,2026-12-30
+vd/32331,188551,fr,portal: no page,0,0.000,2026-12-30
+vd/32331,188765,fr,portal: no page,0,0.000,2026-12-30
+vd/32381,185587,fr,portal: no page,0,0.000,2026-12-30
+vd/32397,185796,fr,portal: no page,0,0.000,2026-12-30
+vd/32405,185777,fr,portal: no page,0,0.000,2026-12-30
+vd/32405,188264,fr,portal: no page,0,0.000,2026-12-30
+vd/32405,188549,fr,portal: no page,0,0.000,2026-12-30
+vd/32406,185752,fr,portal: no page,0,0.000,2026-12-30
+vd/32406,186860,fr,portal: no page,0,0.000,2026-12-30
+vd/32406,188301,fr,portal: no page,0,0.000,2026-12-30
+vd/32406,211074,fr,portal: no page,0,0.000,2026-12-30
+vd/32407,185754,fr,portal: no page,0,0.000,2026-12-30
+vd/32407,187973,fr,portal: no page,0,0.000,2026-12-30
+vd/32408,185753,fr,portal: no page,0,0.000,2026-12-30
+vd/32408,189323,fr,portal: no page,0,0.000,2026-12-30
+vd/32409,185797,fr,portal: no page,0,0.000,2026-12-30
+vd/32410,185798,fr,portal: no page,0,0.000,2026-12-30
+vd/32423,185844,fr,portal: no page,0,0.000,2026-12-30
+vd/32424,185846,fr,portal: no page,0,0.000,2026-12-30
+vd/32425,185843,fr,portal: no page,0,0.000,2026-12-30
+vd/32435,185842,fr,portal: no page,0,0.000,2026-12-30
+vd/32477,187544,fr,portal: no page,0,0.000,2026-12-30
+vd/32477,189325,fr,portal: no page,0,0.000,2026-12-30
+vd/32478,187545,fr,portal: no page,0,0.000,2026-12-30
+vd/32486,187412,fr,portal: no page,0,0.000,2026-12-30
+vd/32486,188120,fr,portal: no page,0,0.000,2026-12-30
+vd/32504,187974,fr,portal: no page,0,0.000,2026-12-30
+vd/32504,191884,fr,portal: no page,0,0.000,2026-12-30
+vd/32504,192177,fr,portal: no page,0,0.000,2026-12-30
+vd/32504,206498,fr,portal: no page,0,0.000,2026-12-30
+vd/32531,188123,fr,portal: no page,0,0.000,2026-12-30
+vd/32565,192147,fr,portal-html,8,1.000,2026-12-30
+vd/32575,188208,fr,portal: no page,0,0.000,2026-12-30
+vd/32606,188427,fr,portal: no page,0,0.000,2026-12-30
+vd/32661,188675,fr,portal: no page,0,0.000,2026-12-30
+vd/32681,188794,fr,portal: no page,0,0.000,2026-12-30
+vd/32682,188795,fr,portal: no page,0,0.000,2026-12-30
+vd/32698,200545,fr,portal: no page,0,0.000,2026-12-30
+vd/32698,231602,fr,portal: no page,0,0.000,2026-12-30
+vd/32699,188979,fr,portal: no page,0,0.000,2026-12-30
+vd/32721,189324,fr,portal: no page,0,0.000,2026-12-30
+vd/32721,191438,fr,portal: no page,0,0.000,2026-12-30
+vd/32721,191849,fr,portal: no page,0,0.000,2026-12-30
+vd/32721,191887,fr,portal: no page,0,0.000,2026-12-30
+vd/32721,191937,fr,portal: no page,0,0.000,2026-12-30
+vd/32721,191950,fr,portal: no page,0,0.000,2026-12-30
+vd/32721,192080,fr,portal: no page,0,0.000,2026-12-30
+vd/32721,192143,fr,portal: no page,0,0.000,2026-12-30
+vd/32721,192257,fr,portal: no page,0,0.000,2026-12-30
+vd/32724,189346,fr,portal-html,0,0.998,2026-12-30
+vd/32724,246976,fr,portal-html,0,0.998,2026-12-30
+vd/32753,189406,fr,portal: no page,0,0.000,2026-12-30
+vd/32754,189407,fr,portal: no page,0,0.000,2026-12-30
+vd/32755,189414,fr,portal: no page,0,0.000,2026-12-30
+vd/32755,189416,fr,portal: no page,0,0.000,2026-12-30
+vd/32756,189421,fr,portal: no page,0,0.000,2026-12-30
+vd/32757,189423,fr,portal: no page,0,0.000,2026-12-30
+vd/32758,189435,fr,portal: no page,0,0.000,2026-12-30
+vd/32759,189438,fr,portal: no page,0,0.000,2026-12-30
+vd/32759,189451,fr,portal: no page,0,0.000,2026-12-30
+vd/32760,189462,fr,portal: no page,0,0.000,2026-12-30
+vd/32761,189464,fr,portal: no page,0,0.000,2026-12-30
+vd/32762,189466,fr,portal: no page,0,0.000,2026-12-30
+vd/32763,189468,fr,portal: no page,0,0.000,2026-12-30
+vd/32764,189473,fr,portal: no page,0,0.000,2026-12-30
+vd/32765,189474,fr,portal: no page,0,0.000,2026-12-30
+vd/32766,189476,fr,portal: no page,0,0.000,2026-12-30
+vd/32766,189484,fr,portal: no page,0,0.000,2026-12-30
+vd/32767,189507,fr,portal: no page,0,0.000,2026-12-30
+vd/32767,189513,fr,portal: no page,0,0.000,2026-12-30
+vd/32767,189516,fr,portal: no page,0,0.000,2026-12-30
+vd/32775,189589,fr,portal: no page,0,0.000,2026-12-30
+vd/32775,189592,fr,portal: no page,0,0.000,2026-12-30
+vd/32775,189593,fr,portal: no page,0,0.000,2026-12-30
+vd/32816,189952,fr,portal: no page,0,0.000,2026-12-30
+vd/32817,260589,fr,portal: other date,0,0.000,2026-12-30
+vd/32866,191007,fr,portal: no page,0,0.000,2026-12-30
+vd/32875,191036,fr,portal: no page,0,0.000,2026-12-30
+vd/32879,191211,fr,portal: no page,0,0.000,2026-12-30
+vd/32880,191212,fr,portal: no page,0,0.000,2026-12-30
+vd/32881,191213,fr,portal: no page,0,0.000,2026-12-30
+vd/32882,191214,fr,portal: no page,0,0.000,2026-12-30
+vd/32883,191215,fr,portal: no page,0,0.000,2026-12-30
+vd/32884,191217,fr,portal: no page,0,0.000,2026-12-30
+vd/32885,191220,fr,portal: no page,0,0.000,2026-12-30
+vd/32886,191221,fr,portal: no page,0,0.000,2026-12-30
+vd/32886,209489,fr,portal: no page,0,0.000,2026-12-30
+vd/33037,191940,fr,portal: no page,0,0.000,2026-12-30
+vd/33045,192045,fr,portal: no page,0,0.000,2026-12-30
+vd/33062,192103,fr,portal: no page,0,0.000,2026-12-30
+vd/33066,209172,fr,portal-html,0,0.999,2026-12-30
+vd/33067,210486,fr,portal: no page,0,0.000,2026-12-30
+vd/33075,192258,fr,portal: no page,0,0.000,2026-12-30
+vd/33076,192229,fr,portal: no page,0,0.000,2026-12-30
+vd/33077,192259,fr,portal: no page,0,0.000,2026-12-30
+vd/33087,192349,fr,portal: no page,0,0.000,2026-12-30
+vd/33088,192368,fr,portal: no page,0,0.000,2026-12-30
+vd/33088,192440,fr,portal: no page,0,0.000,2026-12-30
+vd/33088,194273,fr,portal: no page,0,0.000,2026-12-30
+vd/33088,200279,fr,portal: no page,0,0.000,2026-12-30
+vd/33088,206269,fr,portal: no page,0,0.000,2026-12-30
+vd/33088,206270,fr,portal: no page,0,0.000,2026-12-30
+vd/33088,206842,fr,portal: no page,0,0.000,2026-12-30
+vd/33090,210478,fr,portal: no page,0,0.000,2026-12-30
+vd/33091,192329,fr,portal: no page,0,0.000,2026-12-30
+vd/33091,200705,fr,portal: no page,0,0.000,2026-12-30
+vd/33091,207261,fr,portal: no page,0,0.000,2026-12-30
+vd/33091,211079,fr,portal: no page,0,0.000,2026-12-30
+vd/33091,211094,fr,portal: no page,0,0.000,2026-12-30
+vd/33091,213668,fr,portal: no page,0,0.000,2026-12-30
+vd/33092,200714,fr,portal: no page,0,0.000,2026-12-30
+vd/33093,200656,fr,portal: no page,0,0.000,2026-12-30
+vd/33093,210487,fr,portal: no page,0,0.000,2026-12-30
+vd/33102,211078,fr,portal: no page,0,0.000,2026-12-30
+vd/33182,200702,fr,portal: no page,0,0.000,2026-12-30
+vd/33182,200764,fr,portal: no page,0,0.000,2026-12-30
+vd/33182,210488,fr,portal: no page,0,0.000,2026-12-30
+vd/33295,231657,fr,portal: no page,0,0.000,2026-12-30
+vd/33322,195488,fr,portal: no page,0,0.000,2026-12-30
+vd/33323,209287,fr,portal: no page,0,0.000,2026-12-30
+vd/33362,200708,fr,portal-html,0,1.000,2026-12-30
+vd/33410,210481,fr,portal: no page,0,0.000,2026-12-30
+vd/33411,210482,fr,portal: no page,0,0.000,2026-12-30
+vd/33412,209505,fr,portal: no page,0,0.000,2026-12-30
+vd/33413,210483,fr,portal: no page,0,0.000,2026-12-30
+vd/33414,200643,fr,portal: no page,0,0.000,2026-12-30
+vd/33414,210484,fr,portal: no page,0,0.000,2026-12-30
+vd/33414,211075,fr,portal: no page,0,0.000,2026-12-30
+vd/33462,211073,fr,portal: no page,0,0.000,2026-12-30
+vd/33463,209512,fr,portal-html,0,0.999,2026-12-30
+vd/33492,206846,fr,portal: no page,0,0.000,2026-12-30
+vd/33493,206844,fr,portal: no page,0,0.000,2026-12-30
+vd/33512,207504,fr,portal: no page,0,0.000,2026-12-30
+vd/33529,207592,fr,portal: no page,0,0.000,2026-12-30
+vd/33529,209814,fr,portal: no page,0,0.000,2026-12-30
+vd/33529,210249,fr,portal: no page,0,0.000,2026-12-30
+vd/33529,211047,fr,portal: no page,0,0.000,2026-12-30
+vd/33529,211072,fr,portal: no page,0,0.000,2026-12-30
+vd/33538,210423,fr,portal-html,0,1.000,2026-12-30
+vd/33546,207700,fr,portal: no page,0,0.000,2026-12-30
+vd/33546,207761,fr,portal: no page,0,0.000,2026-12-30
+vd/33546,207788,fr,portal: no page,0,0.000,2026-12-30
+vd/33576,208267,fr,portal: no page,0,0.000,2026-12-30
+vd/33576,211239,fr,portal: no page,0,0.000,2026-12-30
+vd/33600,209825,fr,portal: no page,0,0.000,2026-12-30
+vd/33600,211080,fr,portal: no page,0,0.000,2026-12-30
+vd/33723,211247,fr,portal-html,0,1.000,2026-12-30
+vd/33724,248209,fr,portal-html,8,0.999,2026-12-30
+vd/33850,214392,fr,portal: no page,0,0.000,2026-12-30
+vd/33933,239331,fr,portal-html,0,1.000,2026-12-30
+vd/33936,219160,fr,portal-html,0,1.000,2026-12-30
+vd/33936,230241,fr,portal-html,0,1.000,2026-12-30
+vd/33950,219239,fr,portal: no page,0,0.000,2026-12-30
+vd/34004,231006,fr,portal-html,8,0.999,2026-12-30
+vd/34005,231005,fr,portal: other date,0,0.000,2026-12-30
+vd/34006,231004,fr,portal-html,8,0.999,2026-12-30
+vd/34006,231388,fr,portal-html,0,0.999,2026-12-30
+vd/34007,231003,fr,portal-html,8,1.000,2026-12-30
+vd/34007,255860,fr,portal-html,0,1.000,2026-12-30
+vd/34017,220823,fr,portal: no page,0,0.000,2026-12-30
+vd/34071,222698,fr,portal: no page,0,0.000,2026-12-30
+vd/34071,223483,fr,portal: no page,0,0.000,2026-12-30
+vd/34071,232788,fr,portal: no page,0,0.000,2026-12-30
+vd/34071,234483,fr,portal: no page,0,0.000,2026-12-30
+vd/34071,241487,fr,portal: no page,0,0.000,2026-12-30
+vd/34073,225156,fr,portal: no page,0,0.000,2026-12-30
+vd/34074,225160,fr,portal: no page,0,0.000,2026-12-30
+vd/34240,229741,fr,portal: no page,0,0.000,2026-12-30
+vd/34240,242032,fr,portal: no page,0,0.000,2026-12-30
+vd/34260,230136,fr,portal-html,0,0.999,2026-12-30
+vd/34261,230146,fr,portal-html,0,1.000,2026-12-30
+vd/34360,260968,fr,portal-html,0,1.000,2026-12-30
+vd/34457,233155,fr,portal: no page,0,0.000,2026-12-30
+vd/34517,251202,fr,portal-html,0,1.000,2026-12-30
+vd/34517,251371,fr,portal-html,8,1.000,2026-12-30
+vd/34523,251201,fr,portal: no page,0,0.000,2026-12-30
+vd/34524,234605,fr,portal: no page,0,0.000,2026-12-30
+vd/34807,246974,fr,portal-html,0,1.000,2026-12-30
+vd/34914,249860,fr,portal-html,0,1.000,2026-12-30
+vd/35013,251525,fr,portal: no page,0,0.000,2026-12-30
+vd/35078,253941,fr,portal: no page,0,0.000,2026-12-30
+vd/35109,254533,fr,portal: no page,0,0.000,2026-12-30

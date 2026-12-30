@@ -1,0 +1,1337 @@
+key,version,lang,result,lost,known,checked
+tg/17370,237288,de,portal: words differ,165,0.998,2026-12-30
+tg/17373,85451,de,portal: no such act,0,0.000,2026-12-30
+tg/17374,85452,de,portal: other date,0,0.000,2026-12-30
+tg/17378,85466,de,portal: no such act,0,0.000,2026-12-30
+tg/17380,85470,de,portal: words differ,32,0.995,2026-12-30
+tg/17382,85482,de,portal: no such act,0,0.000,2026-12-30
+tg/17382,85485,de,portal: no such act,0,0.000,2026-12-30
+tg/17388,85516,de,portal: no such act,0,0.000,2026-12-30
+tg/17390,85524,de,lexwork,8,0.996,2026-12-30
+tg/17398,85569,de,portal: no such act,0,0.000,2026-12-30
+tg/17399,184524,de,lexwork,0,0.997,2026-12-30
+tg/17399,85570,de,portal: other date,0,0.000,2026-12-30
+tg/17409,201919,de,lexwork,0,0.997,2026-12-30
+tg/17409,230128,de,lexwork,0,0.997,2026-12-30
+tg/17409,85644,de,lexwork,8,0.992,2026-12-30
+tg/17412,237233,de,lexwork,0,1.000,2026-12-30
+tg/17412,85649,de,portal: other date,0,0.000,2026-12-30
+tg/17412,85651,de,portal: other date,0,0.000,2026-12-30
+tg/17412,85656,de,portal: other date,0,0.000,2026-12-30
+tg/17412,85660,de,portal: other date,0,0.000,2026-12-30
+tg/17412,85667,de,lexwork,0,0.998,2026-12-30
+tg/17412,85676,de,lexwork,0,0.998,2026-12-30
+tg/17416,85684,de,portal: no such act,0,0.000,2026-12-30
+tg/17420,85700,de,lexwork,8,0.997,2026-12-30
+tg/17420,85702,de,lexwork,0,0.991,2026-12-30
+tg/17423,184614,de,lexwork,16,0.999,2026-12-30
+tg/17423,85714,de,portal: no structured text,0,0.000,2026-12-30
+tg/17429,85740,de,portal: no structured text,0,0.000,2026-12-30
+tg/17438,85758,de,portal: no such act,0,0.000,2026-12-30
+tg/17438,85760,de,portal: no such act,0,0.000,2026-12-30
+tg/17439,85764,de,portal: no structured text,0,0.000,2026-12-30
+tg/17442,237363,de,lexwork,8,1.000,2026-12-30
+tg/17442,85776,de,portal: other date,0,0.000,2026-12-30
+tg/17442,85779,de,portal: no structured text,0,0.000,2026-12-30
+tg/17443,237417,de,lexwork,8,0.999,2026-12-30
+tg/17443,85786,de,portal: other date,0,0.000,2026-12-30
+tg/17443,85787,de,portal: other date,0,0.000,2026-12-30
+tg/17443,85792,de,lexwork,0,0.998,2026-12-30
+tg/17447,85815,de,lexwork,16,0.998,2026-12-30
+tg/17450,85827,de,lexwork,8,0.998,2026-12-30
+tg/17452,85830,de,portal: no structured text,0,0.000,2026-12-30
+tg/17456,85844,de,portal: no such act,0,0.000,2026-12-30
+tg/17458,85849,de,lexwork,8,1.000,2026-12-30
+tg/17464,85863,de,portal: no structured text,0,0.000,2026-12-30
+tg/17471,85895,de,portal: other date,0,0.000,2026-12-30
+tg/17474,85912,de,portal: other date,0,0.000,2026-12-30
+tg/17479,85926,de,portal: no such act,0,0.000,2026-12-30
+tg/17479,85929,de,portal: no such act,0,0.000,2026-12-30
+tg/17481,85932,de,portal: no structured text,0,0.000,2026-12-30
+tg/17486,85958,de,portal: other date,0,0.000,2026-12-30
+tg/17488,184621,de,lexwork,8,1.000,2026-12-30
+tg/17488,85967,de,portal: other date,0,0.000,2026-12-30
+tg/17494,237368,de,lexwork,8,1.000,2026-12-30
+tg/17494,85987,de,portal: other date,0,0.000,2026-12-30
+tg/17494,85990,de,portal: other date,0,0.000,2026-12-30
+tg/17494,85992,de,portal: other date,0,0.000,2026-12-30
+tg/17497,214161,de,lexwork,8,0.998,2026-12-30
+tg/17497,86007,de,portal: other date,0,0.000,2026-12-30
+tg/17497,86008,de,portal: other date,0,0.000,2026-12-30
+tg/17497,86009,de,portal: other date,0,0.000,2026-12-30
+tg/17497,86021,de,lexwork,8,1.000,2026-12-30
+tg/17502,184388,de,lexwork,0,0.996,2026-12-30
+tg/17505,214196,de,lexwork,8,0.999,2026-12-30
+tg/17505,86050,de,portal: other date,0,0.000,2026-12-30
+tg/17505,86051,de,portal: other date,0,0.000,2026-12-30
+tg/17505,86053,de,portal: other date,0,0.000,2026-12-30
+tg/17505,86055,de,portal: other date,0,0.000,2026-12-30
+tg/17505,86057,de,portal: no structured text,0,0.000,2026-12-30
+tg/17505,86059,de,lexwork,8,0.999,2026-12-30
+tg/17505,86063,de,lexwork,8,0.998,2026-12-30
+tg/17505,86068,de,lexwork,8,0.998,2026-12-30
+tg/17505,86070,de,portal: other date,8,0.985,2026-12-30
+tg/17505,86073,de,lexwork,8,0.997,2026-12-30
+tg/17511,86087,de,portal: words differ,96,0.998,2026-12-30
+tg/17511,86088,de,lexwork,0,1.000,2026-12-30
+tg/17513,86103,de,portal: no such act,0,0.000,2026-12-30
+tg/17515,86106,de,portal: no such act,0,0.000,2026-12-30
+tg/17515,86112,de,portal: no such act,0,0.000,2026-12-30
+tg/17515,86115,de,portal: no such act,0,0.000,2026-12-30
+tg/17518,214072,de,lexwork,8,0.997,2026-12-30
+tg/17521,214320,de,lexwork,8,0.998,2026-12-30
+tg/17521,86136,de,portal: other date,0,0.000,2026-12-30
+tg/17521,86137,de,portal: other date,0,0.000,2026-12-30
+tg/17521,86138,de,portal: other date,0,0.000,2026-12-30
+tg/17521,86139,de,portal: other date,0,0.000,2026-12-30
+tg/17521,86142,de,portal: other date,0,0.000,2026-12-30
+tg/17524,237340,de,lexwork,8,1.000,2026-12-30
+tg/17524,241508,de,lexwork,16,1.000,2026-12-30
+tg/17524,86151,de,portal: no structured text,0,0.000,2026-12-30
+tg/17524,86154,de,lexwork,0,0.998,2026-12-30
+tg/17524,86159,de,lexwork,8,0.997,2026-12-30
+tg/17524,86161,de,lexwork,0,0.997,2026-12-30
+tg/17524,86166,de,lexwork,16,0.997,2026-12-30
+tg/17527,184345,de,lexwork,0,1.000,2026-12-30
+tg/17528,86187,de,portal: other date,0,0.000,2026-12-30
+tg/17531,86202,de,portal: no such act,0,0.000,2026-12-30
+tg/17533,86205,de,portal: no such act,0,0.000,2026-12-30
+tg/17534,86208,de,portal: other date,0,0.000,2026-12-30
+tg/17534,86216,de,lexwork,8,0.999,2026-12-30
+tg/17534,86219,de,lexwork,8,0.999,2026-12-30
+tg/17536,86226,de,portal: no structured text,0,0.000,2026-12-30
+tg/17545,86264,de,lexwork,8,1.000,2026-12-30
+tg/17548,86268,de,portal: other date,0,0.000,2026-12-30
+tg/17551,86282,de,portal: no such act,0,0.000,2026-12-30
+tg/17552,86288,de,lexwork,0,0.998,2026-12-30
+tg/17559,189348,de,portal: words differ,80,0.998,2026-12-30
+tg/17559,237255,de,portal: words differ,128,0.999,2026-12-30
+tg/17559,249428,de,portal: words differ,128,0.999,2026-12-30
+tg/17559,86315,de,portal: words differ,56,0.999,2026-12-30
+tg/17559,86320,de,portal: words differ,80,0.999,2026-12-30
+tg/17562,86332,de,lexwork,0,0.997,2026-12-30
+tg/17563,214360,de,lexwork,8,0.997,2026-12-30
+tg/17563,237332,de,lexwork,8,1.000,2026-12-30
+tg/17563,239738,de,lexwork,8,1.000,2026-12-30
+tg/17563,86333,de,portal: other date,0,0.000,2026-12-30
+tg/17563,86334,de,portal: no structured text,0,0.000,2026-12-30
+tg/17563,86335,de,lexwork,0,0.998,2026-12-30
+tg/17563,86337,de,lexwork,0,0.998,2026-12-30
+tg/17563,86339,de,lexwork,0,0.998,2026-12-30
+tg/17565,184640,de,lexwork,0,1.000,2026-12-30
+tg/17570,184325,de,lexwork,8,0.997,2026-12-30
+tg/17570,86374,de,portal: other date,0,0.000,2026-12-30
+tg/17570,86375,de,portal: other date,0,0.000,2026-12-30
+tg/17573,214152,de,lexwork,0,1.000,2026-12-30
+tg/17573,233568,de,lexwork,16,1.000,2026-12-30
+tg/17573,239648,de,lexwork,16,0.999,2026-12-30
+tg/17573,86391,de,portal: other date,0,0.000,2026-12-30
+tg/17573,86393,de,portal: other date,0,0.000,2026-12-30
+tg/17573,86398,de,portal: other date,0,0.000,2026-12-30
+tg/17573,86402,de,lexwork,8,0.997,2026-12-30
+tg/17573,86404,de,lexwork,16,0.997,2026-12-30
+tg/17573,86411,de,lexwork,16,0.997,2026-12-30
+tg/17577,86418,de,portal: no such act,0,0.000,2026-12-30
+tg/17581,184553,de,lexwork,8,1.000,2026-12-30
+tg/17581,214115,de,lexwork,8,1.000,2026-12-30
+tg/17581,86443,de,lexwork,8,0.994,2026-12-30
+tg/17583,86455,de,portal: no structured text,0,0.000,2026-12-30
+tg/17583,86460,de,portal: no structured text,0,0.000,2026-12-30
+tg/17587,237361,de,lexwork,0,1.000,2026-12-30
+tg/17587,86479,de,lexwork,0,0.986,2026-12-30
+tg/17587,86481,de,lexwork,0,0.997,2026-12-30
+tg/17587,86486,de,lexwork,0,0.999,2026-12-30
+tg/17592,214307,de,lexwork,0,1.000,2026-12-30
+tg/17592,86510,de,portal: no structured text,0,0.000,2026-12-30
+tg/17602,214598,de,lexwork,0,0.999,2026-12-30
+tg/17602,86570,de,portal: other date,0,0.000,2026-12-30
+tg/17602,86572,de,portal: other date,0,0.000,2026-12-30
+tg/17602,86575,de,portal: no structured text,0,0.000,2026-12-30
+tg/17602,86578,de,lexwork,0,0.996,2026-12-30
+tg/17605,184538,de,lexwork,8,1.000,2026-12-30
+tg/17607,183055,de,lexwork,8,0.998,2026-12-30
+tg/17607,214168,de,lexwork,8,0.999,2026-12-30
+tg/17607,219568,de,lexwork,16,0.999,2026-12-30
+tg/17607,237326,de,lexwork,0,1.000,2026-12-30
+tg/17607,86601,de,portal: other date,0,0.000,2026-12-30
+tg/17607,86604,de,portal: other date,0,0.000,2026-12-30
+tg/17607,86607,de,portal: other date,0,0.000,2026-12-30
+tg/17607,86608,de,portal: other date,0,0.000,2026-12-30
+tg/17607,86609,de,portal: other date,0,0.000,2026-12-30
+tg/17607,86611,de,portal: other date,0,0.000,2026-12-30
+tg/17607,86613,de,portal: other date,0,0.000,2026-12-30
+tg/17607,86616,de,portal: no structured text,0,0.000,2026-12-30
+tg/17607,86618,de,lexwork,0,0.997,2026-12-30
+tg/17607,86620,de,lexwork,0,0.996,2026-12-30
+tg/17607,86625,de,lexwork,0,0.996,2026-12-30
+tg/17607,86626,de,lexwork,0,0.997,2026-12-30
+tg/17607,86631,de,lexwork,0,0.997,2026-12-30
+tg/17607,86636,de,lexwork,0,0.997,2026-12-30
+tg/17607,86638,de,lexwork,0,0.996,2026-12-30
+tg/17614,86651,de,portal: other date,0,0.000,2026-12-30
+tg/17618,86685,de,lexwork,0,1.000,2026-12-30
+tg/17618,86691,de,lexwork,0,1.000,2026-12-30
+tg/17621,86699,de,portal: no such act,0,0.000,2026-12-30
+tg/17622,184554,de,lexwork,0,0.999,2026-12-30
+tg/17627,184563,de,lexwork,0,0.999,2026-12-30
+tg/17632,86769,de,portal: no such act,0,0.000,2026-12-30
+tg/17633,184569,de,lexwork,8,0.997,2026-12-30
+tg/17633,86772,de,portal: other date,0,0.000,2026-12-30
+tg/17634,86780,de,portal: no such act,0,0.000,2026-12-30
+tg/17635,86782,de,portal: no such act,0,0.000,2026-12-30
+tg/17636,201880,de,portal: words differ,176,0.999,2026-12-30
+tg/17636,209567,de,portal: words differ,56,0.997,2026-12-30
+tg/17636,214268,de,portal: words differ,80,0.997,2026-12-30
+tg/17636,227470,de,portal: words differ,80,0.997,2026-12-30
+tg/17636,237395,de,portal: words differ,96,0.998,2026-12-30
+tg/17636,240038,de,portal: words differ,96,0.997,2026-12-30
+tg/17636,249426,de,portal: words differ,112,0.998,2026-12-30
+tg/17636,86785,de,portal: other date,0,0.000,2026-12-30
+tg/17636,86787,de,portal: other date,0,0.000,2026-12-30
+tg/17636,86789,de,portal: other date,0,0.000,2026-12-30
+tg/17636,86790,de,portal: other date,0,0.000,2026-12-30
+tg/17636,86792,de,portal: other date,0,0.000,2026-12-30
+tg/17636,86794,de,portal: other date,0,0.000,2026-12-30
+tg/17636,86796,de,portal: other date,0,0.000,2026-12-30
+tg/17636,86798,de,portal: words differ,80,0.997,2026-12-30
+tg/17636,86800,de,portal: words differ,88,0.999,2026-12-30
+tg/17636,86803,de,portal: words differ,64,0.997,2026-12-30
+tg/17636,86807,de,portal: words differ,72,0.998,2026-12-30
+tg/17636,86811,de,portal: words differ,72,0.997,2026-12-30
+tg/17636,86815,de,portal: words differ,72,0.997,2026-12-30
+tg/17636,86822,de,portal: words differ,80,0.997,2026-12-30
+tg/17636,86824,de,portal: words differ,184,0.997,2026-12-30
+tg/17636,86828,de,portal: words differ,176,0.997,2026-12-30
+tg/17636,86829,de,portal: words differ,168,0.998,2026-12-30
+tg/17636,86831,de,portal: words differ,176,0.999,2026-12-30
+tg/17636,86833,de,portal: words differ,216,0.999,2026-12-30
+tg/17637,86841,de,lexwork,0,0.997,2026-12-30
+tg/17642,86871,de,portal: no such act,0,0.000,2026-12-30
+tg/17648,214142,de,lexwork,0,1.000,2026-12-30
+tg/17648,234642,de,lexwork,8,1.000,2026-12-30
+tg/17648,86898,de,portal: other date,0,0.000,2026-12-30
+tg/17648,86899,de,portal: other date,0,0.000,2026-12-30
+tg/17648,86901,de,portal: other date,0,0.000,2026-12-30
+tg/17648,86911,de,lexwork,0,0.998,2026-12-30
+tg/17651,86925,de,portal: no such act,0,0.000,2026-12-30
+tg/17652,86926,de,portal: no structured text,0,0.000,2026-12-30
+tg/17652,86927,de,lexwork,0,0.999,2026-12-30
+tg/17654,86943,de,portal: no such act,0,0.000,2026-12-30
+tg/17656,214378,de,lexwork,0,0.997,2026-12-30
+tg/17656,86946,de,portal: other date,0,0.000,2026-12-30
+tg/17656,86952,de,portal: other date,0,0.000,2026-12-30
+tg/17656,86954,de,portal: no structured text,0,0.000,2026-12-30
+tg/17656,86957,de,lexwork,0,0.998,2026-12-30
+tg/17659,86966,de,portal: no such act,0,0.000,2026-12-30
+tg/17659,86971,de,portal: no such act,0,0.000,2026-12-30
+tg/17661,86980,de,lexwork,0,0.998,2026-12-30
+tg/17661,86984,de,lexwork,0,0.998,2026-12-30
+tg/17664,184578,de,lexwork,0,1.000,2026-12-30
+tg/17664,214082,de,lexwork,8,1.000,2026-12-30
+tg/17664,86995,de,portal: other date,0,0.000,2026-12-30
+tg/17664,86999,de,portal: other date,0,0.000,2026-12-30
+tg/17667,87019,de,lexwork,0,0.998,2026-12-30
+tg/17669,214243,de,lexwork,8,0.995,2026-12-30
+tg/17669,87024,de,portal: other date,0,0.000,2026-12-30
+tg/17669,87026,de,portal: other date,0,0.000,2026-12-30
+tg/17673,87045,de,portal: no such act,0,0.000,2026-12-30
+tg/17675,184341,de,lexwork,8,0.998,2026-12-30
+tg/17675,214316,de,lexwork,8,1.000,2026-12-30
+tg/17675,253118,de,lexwork,8,1.000,2026-12-30
+tg/17675,87046,de,portal: other date,0,0.000,2026-12-30
+tg/17675,87049,de,portal: other date,0,0.000,2026-12-30
+tg/17675,87058,de,lexwork,8,0.998,2026-12-30
+tg/17675,87065,de,lexwork,8,0.998,2026-12-30
+tg/17678,184297,de,lexwork,0,1.000,2026-12-30
+tg/17680,87082,de,portal: no such act,0,0.000,2026-12-30
+tg/17686,87108,de,portal: other date,0,0.000,2026-12-30
+tg/17689,87119,de,portal: other date,0,0.000,2026-12-30
+tg/17689,87130,de,lexwork,8,0.994,2026-12-30
+tg/17691,214333,de,lexwork,0,0.999,2026-12-30
+tg/17697,184308,de,lexwork,0,0.997,2026-12-30
+tg/17697,87182,de,portal: other date,0,0.000,2026-12-30
+tg/17697,87184,de,portal: other date,0,0.000,2026-12-30
+tg/17697,87185,de,portal: other date,0,0.000,2026-12-30
+tg/17697,87186,de,portal: other date,0,0.000,2026-12-30
+tg/17697,87187,de,portal: no structured text,0,0.000,2026-12-30
+tg/17697,87188,de,lexwork,8,0.995,2026-12-30
+tg/17699,87201,de,portal: no such act,0,0.000,2026-12-30
+tg/17703,87219,de,portal: no such act,0,0.000,2026-12-30
+tg/17703,87222,de,portal: no such act,0,0.000,2026-12-30
+tg/17705,215535,de,lexwork,0,1.000,2026-12-30
+tg/17705,87226,de,portal: other date,0,0.000,2026-12-30
+tg/17705,87228,de,portal: other date,0,0.000,2026-12-30
+tg/17708,87248,de,lexwork,0,0.998,2026-12-30
+tg/17710,87259,de,portal: no structured text,0,0.000,2026-12-30
+tg/17710,87261,de,lexwork,0,0.993,2026-12-30
+tg/17713,87267,de,portal: other date,0,0.000,2026-12-30
+tg/17715,201929,de,portal: words differ,48,0.999,2026-12-30
+tg/17715,206759,de,portal: words differ,64,0.999,2026-12-30
+tg/17715,87287,de,portal: words differ,72,0.999,2026-12-30
+tg/17715,87294,de,portal: words differ,48,0.999,2026-12-30
+tg/17717,184608,de,portal: words differ,384,0.997,2026-12-30
+tg/17717,188425,de,portal: words differ,400,0.996,2026-12-30
+tg/17717,201934,de,portal: words differ,383,0.997,2026-12-30
+tg/17717,218982,de,portal: words differ,392,0.997,2026-12-30
+tg/17717,227483,de,portal: words differ,400,0.997,2026-12-30
+tg/17717,239647,de,portal: words differ,408,0.999,2026-12-30
+tg/17717,249404,de,portal: words differ,408,0.999,2026-12-30
+tg/17717,87299,de,portal: other date,0,0.000,2026-12-30
+tg/17717,87302,de,portal: other date,0,0.000,2026-12-30
+tg/17717,87304,de,portal: other date,0,0.000,2026-12-30
+tg/17717,87306,de,portal: other date,0,0.000,2026-12-30
+tg/17717,87309,de,portal: other date,0,0.000,2026-12-30
+tg/17717,87310,de,portal: other date,0,0.000,2026-12-30
+tg/17717,87311,de,portal: other date,0,0.000,2026-12-30
+tg/17717,87312,de,portal: other date,0,0.000,2026-12-30
+tg/17717,87315,de,portal: no structured text,0,0.000,2026-12-30
+tg/17717,87317,de,portal: words differ,368,0.992,2026-12-30
+tg/17717,87321,de,portal: words differ,382,0.997,2026-12-30
+tg/17717,87327,de,portal: words differ,381,0.997,2026-12-30
+tg/17717,87328,de,portal: words differ,360,0.997,2026-12-30
+tg/17717,87329,de,portal: words differ,400,0.997,2026-12-30
+tg/17717,87336,de,portal: words differ,383,0.997,2026-12-30
+tg/17723,215257,de,portal: words differ,184,0.998,2026-12-30
+tg/17723,215647,de,portal: words differ,192,0.998,2026-12-30
+tg/17723,87348,de,portal: other date,0,0.000,2026-12-30
+tg/17723,87352,de,portal: other date,0,0.000,2026-12-30
+tg/17723,87355,de,portal: other date,0,0.000,2026-12-30
+tg/17723,87363,de,portal: words differ,216,0.997,2026-12-30
+tg/17730,237321,de,lexwork,8,0.997,2026-12-30
+tg/17730,87383,de,portal: no structured text,0,0.000,2026-12-30
+tg/17734,87413,de,portal: no such act,0,0.000,2026-12-30
+tg/17741,87456,de,lexwork,0,0.999,2026-12-30
+tg/17744,214124,de,lexwork,8,0.999,2026-12-30
+tg/17744,237328,de,lexwork,8,1.000,2026-12-30
+tg/17744,238818,de,lexwork,8,1.000,2026-12-30
+tg/17744,87463,de,portal: other date,0,0.000,2026-12-30
+tg/17744,87469,de,portal: no structured text,0,0.000,2026-12-30
+tg/17749,87490,de,portal: no such act,0,0.000,2026-12-30
+tg/17750,214446,de,lexwork,8,0.998,2026-12-30
+tg/17750,87494,de,portal: other date,0,0.000,2026-12-30
+tg/17750,87495,de,portal: other date,0,0.000,2026-12-30
+tg/17750,87496,de,portal: other date,0,0.000,2026-12-30
+tg/17750,87497,de,portal: no structured text,0,0.000,2026-12-30
+tg/17750,87498,de,lexwork,0,0.996,2026-12-30
+tg/17750,87504,de,lexwork,8,0.996,2026-12-30
+tg/17758,87546,de,portal: other date,0,0.000,2026-12-30
+tg/17764,219617,de,lexwork,0,0.999,2026-12-30
+tg/17767,87587,de,portal: other date,0,0.000,2026-12-30
+tg/17767,87592,de,portal: other date,0,0.000,2026-12-30
+tg/17767,87594,de,lexwork,8,0.986,2026-12-30
+tg/17769,87609,de,lexwork,0,1.000,2026-12-30
+tg/17772,87621,de,portal: no such act,0,0.000,2026-12-30
+tg/17773,214769,de,lexwork,0,0.999,2026-12-30
+tg/17773,87627,de,lexwork,0,0.999,2026-12-30
+tg/17776,87640,de,portal: other date,0,0.000,2026-12-30
+tg/17776,87644,de,portal: other date,0,0.000,2026-12-30
+tg/17776,87651,de,lexwork,0,0.998,2026-12-30
+tg/17779,87666,de,portal: no such act,0,0.000,2026-12-30
+tg/17779,87667,de,portal: no such act,0,0.000,2026-12-30
+tg/17782,87682,de,portal: no such act,0,0.000,2026-12-30
+tg/17784,184384,de,portal: words differ,168,0.999,2026-12-30
+tg/17784,87685,de,portal: other date,0,0.000,2026-12-30
+tg/17784,87689,de,portal: other date,0,0.000,2026-12-30
+tg/17784,87691,de,portal: words differ,172,0.993,2026-12-30
+tg/17784,87692,de,portal: words differ,181,0.995,2026-12-30
+tg/17787,87704,de,portal: no such act,0,0.000,2026-12-30
+tg/17788,184469,de,portal: words differ,599,0.997,2026-12-30
+tg/17788,230657,de,portal: words differ,432,0.997,2026-12-30
+tg/17788,237348,de,portal: words differ,392,0.999,2026-12-30
+tg/17788,87708,de,portal: other date,0,0.000,2026-12-30
+tg/17788,87709,de,portal: other date,0,0.000,2026-12-30
+tg/17788,87711,de,portal: other date,0,0.000,2026-12-30
+tg/17794,87750,de,portal: no such act,0,0.000,2026-12-30
+tg/17795,87751,de,portal: no such act,0,0.000,2026-12-30
+tg/17801,214364,de,portal: words differ,533,0.998,2026-12-30
+tg/17801,227466,de,portal: words differ,478,0.999,2026-12-30
+tg/17801,237413,de,portal: words differ,464,0.999,2026-12-30
+tg/17801,87777,de,portal: other date,0,0.000,2026-12-30
+tg/17801,87779,de,portal: other date,0,0.000,2026-12-30
+tg/17801,87780,de,portal: other date,0,0.000,2026-12-30
+tg/17801,87781,de,portal: other date,0,0.000,2026-12-30
+tg/17801,87787,de,portal: words differ,440,0.997,2026-12-30
+tg/17801,87790,de,portal: words differ,439,0.997,2026-12-30
+tg/17801,87797,de,portal: words differ,432,0.997,2026-12-30
+tg/17801,87800,de,portal: words differ,560,0.998,2026-12-30
+tg/17805,87807,de,portal: no such act,0,0.000,2026-12-30
+tg/17812,87858,de,portal: other date,0,0.000,2026-12-30
+tg/17816,237383,de,lexwork,0,0.994,2026-12-30
+tg/17819,87901,de,portal: no such act,0,0.000,2026-12-30
+tg/17820,87906,de,portal: other date,0,0.000,2026-12-30
+tg/17820,87911,de,portal: other date,0,0.000,2026-12-30
+tg/17820,87912,de,portal: no structured text,0,0.000,2026-12-30
+tg/17820,87917,de,lexwork,8,1.000,2026-12-30
+tg/17820,87919,de,lexwork,0,1.000,2026-12-30
+tg/17822,87928,de,lexwork,8,0.996,2026-12-30
+tg/17825,87939,de,portal: other date,0,0.000,2026-12-30
+tg/17825,87941,de,portal: other date,0,0.000,2026-12-30
+tg/17825,87943,de,portal: other date,0,0.000,2026-12-30
+tg/17825,87946,de,portal: other date,0,0.000,2026-12-30
+tg/17825,87947,de,portal: other date,0,0.000,2026-12-30
+tg/17825,87953,de,lexwork,0,0.997,2026-12-30
+tg/17829,87979,de,lexwork,0,1.000,2026-12-30
+tg/17829,87986,de,lexwork,8,1.000,2026-12-30
+tg/17834,87993,de,portal: other date,0,0.000,2026-12-30
+tg/17834,87995,de,portal: other date,0,0.000,2026-12-30
+tg/17834,87999,de,lexwork,0,1.000,2026-12-30
+tg/17835,88010,de,portal: other date,0,0.000,2026-12-30
+tg/17839,184547,de,lexwork,0,0.988,2026-12-30
+tg/17839,88027,de,portal: other date,0,0.000,2026-12-30
+tg/17844,88047,de,portal: other date,0,0.000,2026-12-30
+tg/17844,88050,de,portal: other date,0,0.000,2026-12-30
+tg/17844,88051,de,portal: other date,0,0.000,2026-12-30
+tg/17844,88057,de,lexwork,8,0.999,2026-12-30
+tg/17847,214080,de,portal: other date,0,0.000,2026-12-30
+tg/17847,88069,de,portal: other date,0,0.000,2026-12-30
+tg/17850,88086,de,portal: other date,0,0.000,2026-12-30
+tg/17850,88096,de,lexwork,0,1.000,2026-12-30
+tg/17852,214153,de,lexwork,0,1.000,2026-12-30
+tg/17853,214238,de,lexwork,0,0.999,2026-12-30
+tg/17853,227488,de,lexwork,0,0.999,2026-12-30
+tg/17853,233571,de,lexwork,0,0.999,2026-12-30
+tg/17853,249416,de,lexwork,0,1.000,2026-12-30
+tg/17853,88110,de,portal: other date,0,0.000,2026-12-30
+tg/17853,88112,de,portal: other date,0,0.000,2026-12-30
+tg/17853,88115,de,portal: other date,0,0.000,2026-12-30
+tg/17853,88116,de,portal: other date,0,0.000,2026-12-30
+tg/17853,88118,de,portal: other date,0,0.000,2026-12-30
+tg/17853,88120,de,portal: other date,0,0.000,2026-12-30
+tg/17853,88122,de,lexwork,8,0.997,2026-12-30
+tg/17853,88124,de,lexwork,0,0.995,2026-12-30
+tg/17853,88128,de,lexwork,0,1.000,2026-12-30
+tg/17853,88129,de,lexwork,0,1.000,2026-12-30
+tg/17853,88132,de,lexwork,0,1.000,2026-12-30
+tg/17853,88136,de,lexwork,0,1.000,2026-12-30
+tg/17853,88139,de,lexwork,0,1.000,2026-12-30
+tg/17853,88141,de,lexwork,0,0.999,2026-12-30
+tg/17856,88150,de,portal: other date,0,0.000,2026-12-30
+tg/17856,88151,de,portal: no structured text,0,0.000,2026-12-30
+tg/17856,88153,de,lexwork,0,1.000,2026-12-30
+tg/17860,184526,de,lexwork,0,0.999,2026-12-30
+tg/17860,214182,de,lexwork,16,0.998,2026-12-30
+tg/17860,88172,de,portal: other date,0,0.000,2026-12-30
+tg/17860,88175,de,portal: no structured text,0,0.000,2026-12-30
+tg/17862,184552,de,lexwork,8,0.995,2026-12-30
+tg/17862,88185,de,portal: no structured text,0,0.000,2026-12-30
+tg/17862,88186,de,lexwork,0,1.000,2026-12-30
+tg/17865,88197,de,portal: no such act,0,0.000,2026-12-30
+tg/17866,237356,de,lexwork,0,1.000,2026-12-30
+tg/17866,240037,de,lexwork,8,1.000,2026-12-30
+tg/17866,88201,de,portal: other date,0,0.000,2026-12-30
+tg/17866,88203,de,portal: other date,0,0.000,2026-12-30
+tg/17866,88206,de,portal: other date,0,0.000,2026-12-30
+tg/17866,88210,de,portal: other date,0,0.000,2026-12-30
+tg/17866,88216,de,portal: no structured text,0,0.000,2026-12-30
+tg/17866,88218,de,lexwork,0,0.997,2026-12-30
+tg/17866,88222,de,lexwork,0,0.998,2026-12-30
+tg/17866,88224,de,lexwork,0,0.998,2026-12-30
+tg/17872,201930,de,lexwork,0,0.999,2026-12-30
+tg/17872,88243,de,lexwork,0,0.996,2026-12-30
+tg/17874,184511,de,lexwork,0,1.000,2026-12-30
+tg/17874,88253,de,portal: other date,0,0.000,2026-12-30
+tg/17874,88254,de,portal: other date,0,0.000,2026-12-30
+tg/17874,88255,de,portal: other date,0,0.000,2026-12-30
+tg/17874,88258,de,portal: no structured text,0,0.000,2026-12-30
+tg/17874,88264,de,lexwork,8,0.998,2026-12-30
+tg/17880,214284,de,lexwork,8,0.997,2026-12-30
+tg/17880,88284,de,portal: other date,0,0.000,2026-12-30
+tg/17880,88287,de,portal: other date,0,0.000,2026-12-30
+tg/17883,88304,de,portal: no such act,0,0.000,2026-12-30
+tg/17888,88321,de,portal: no structured text,0,0.000,2026-12-30
+tg/17890,237254,de,lexwork,8,0.999,2026-12-30
+tg/17890,88335,de,lexwork,0,0.999,2026-12-30
+tg/17891,88349,de,portal: other date,0,0.000,2026-12-30
+tg/17891,88357,de,lexwork,0,1.000,2026-12-30
+tg/17893,88365,de,portal: no such act,0,0.000,2026-12-30
+tg/17895,88371,de,portal: other date,0,0.000,2026-12-30
+tg/17900,88400,de,portal: no such act,0,0.000,2026-12-30
+tg/17901,88401,de,portal: other date,0,0.000,2026-12-30
+tg/17901,88403,de,portal: other date,0,0.000,2026-12-30
+tg/17901,88405,de,portal: other date,0,0.000,2026-12-30
+tg/17901,88411,de,lexwork,8,0.998,2026-12-30
+tg/17904,88425,de,portal: no such act,0,0.000,2026-12-30
+tg/17905,88428,de,portal: other date,0,0.000,2026-12-30
+tg/17907,88439,de,portal: other date,0,0.000,2026-12-30
+tg/17907,88443,de,lexwork,0,0.997,2026-12-30
+tg/17909,184415,de,lexwork,8,1.000,2026-12-30
+tg/17909,88457,de,portal: no structured text,0,0.000,2026-12-30
+tg/17912,88470,de,portal: no such act,0,0.000,2026-12-30
+tg/17912,88474,de,portal: no such act,0,0.000,2026-12-30
+tg/17914,88476,de,portal: other date,0,0.000,2026-12-30
+tg/17914,88478,de,portal: other date,0,0.000,2026-12-30
+tg/17914,88486,de,portal: words differ,46,0.998,2026-12-30
+tg/17914,88491,de,portal: words differ,199,0.994,2026-12-30
+tg/17914,88493,de,portal: words differ,223,0.992,2026-12-30
+tg/17914,88499,de,portal: words differ,240,0.994,2026-12-30
+tg/17914,88501,de,portal: words differ,232,0.994,2026-12-30
+tg/17916,88511,de,portal: no such act,0,0.000,2026-12-30
+tg/17917,88515,de,portal: no such act,0,0.000,2026-12-30
+tg/17917,88516,de,portal: no such act,0,0.000,2026-12-30
+tg/17918,88518,de,portal: no such act,0,0.000,2026-12-30
+tg/17920,88521,de,portal: other date,0,0.000,2026-12-30
+tg/17921,88542,de,portal: other date,0,0.000,2026-12-30
+tg/17923,214323,de,lexwork,8,1.000,2026-12-30
+tg/17923,88561,de,lexwork,0,1.000,2026-12-30
+tg/17928,88581,de,portal: other date,0,0.000,2026-12-30
+tg/17930,88598,de,portal: other date,0,0.000,2026-12-30
+tg/17933,184337,de,lexwork,8,1.000,2026-12-30
+tg/17933,213157,de,lexwork,8,1.000,2026-12-30
+tg/17933,88621,de,portal: other date,0,0.000,2026-12-30
+tg/17933,88623,de,portal: other date,0,0.000,2026-12-30
+tg/17933,88628,de,lexwork,8,0.998,2026-12-30
+tg/17933,88630,de,lexwork,8,0.998,2026-12-30
+tg/17937,88650,de,lexwork,0,0.997,2026-12-30
+tg/17940,201928,de,lexwork,8,0.999,2026-12-30
+tg/17940,88663,de,portal: other date,0,0.000,2026-12-30
+tg/17940,88664,de,portal: other date,0,0.000,2026-12-30
+tg/17940,88665,de,portal: other date,0,0.000,2026-12-30
+tg/17940,88667,de,portal: no structured text,0,0.000,2026-12-30
+tg/17940,88670,de,lexwork,8,0.997,2026-12-30
+tg/17940,88674,de,lexwork,8,0.998,2026-12-30
+tg/17945,88686,de,portal: no such act,0,0.000,2026-12-30
+tg/17945,88692,de,portal: no such act,0,0.000,2026-12-30
+tg/17945,88695,de,portal: no such act,0,0.000,2026-12-30
+tg/17948,88714,de,portal: other date,0,0.000,2026-12-30
+tg/17948,88727,de,lexwork,8,0.999,2026-12-30
+tg/17950,184575,de,lexwork,0,0.996,2026-12-30
+tg/17950,237242,de,lexwork,0,0.998,2026-12-30
+tg/17950,88743,de,lexwork,0,0.998,2026-12-30
+tg/17954,184512,de,lexwork,0,0.995,2026-12-30
+tg/17954,201895,de,lexwork,8,0.995,2026-12-30
+tg/17954,211825,de,lexwork,8,0.995,2026-12-30
+tg/17954,237401,de,lexwork,16,1.000,2026-12-30
+tg/17954,88757,de,portal: other date,0,0.000,2026-12-30
+tg/17954,88758,de,portal: other date,0,0.000,2026-12-30
+tg/17954,88760,de,lexwork,0,0.995,2026-12-30
+tg/17954,88765,de,lexwork,8,1.000,2026-12-30
+tg/17958,214336,de,lexwork,16,0.997,2026-12-30
+tg/17958,88789,de,portal: other date,0,0.000,2026-12-30
+tg/17959,88813,de,portal: no such act,0,0.000,2026-12-30
+tg/17960,88817,de,portal: no such act,0,0.000,2026-12-30
+tg/17962,88824,de,portal: other date,0,0.000,2026-12-30
+tg/17965,184417,de,portal: words differ,40,0.998,2026-12-30
+tg/17965,88836,de,portal: other date,0,0.000,2026-12-30
+tg/17965,88842,de,portal: words differ,40,0.989,2026-12-30
+tg/17968,88854,de,portal: other date,0,0.000,2026-12-30
+tg/17968,88860,de,lexwork,16,0.999,2026-12-30
+tg/17970,184632,de,lexwork,8,0.998,2026-12-30
+tg/17970,189639,de,lexwork,0,0.999,2026-12-30
+tg/17970,214091,de,lexwork,8,0.999,2026-12-30
+tg/17970,237294,de,lexwork,0,1.000,2026-12-30
+tg/17970,249418,de,lexwork,8,1.000,2026-12-30
+tg/17970,88876,de,lexwork,0,0.997,2026-12-30
+tg/17970,88881,de,lexwork,0,0.998,2026-12-30
+tg/17971,88887,de,portal: no such act,0,0.000,2026-12-30
+tg/17973,88892,de,portal: no such act,0,0.000,2026-12-30
+tg/17978,88913,de,lexwork,16,0.998,2026-12-30
+tg/17983,88945,de,portal: other date,0,0.000,2026-12-30
+tg/17983,88951,de,lexwork,8,0.993,2026-12-30
+tg/17985,88963,de,portal: no such act,0,0.000,2026-12-30
+tg/17989,88976,de,portal: other date,0,0.000,2026-12-30
+tg/17989,88979,de,portal: other date,0,0.000,2026-12-30
+tg/17989,88982,de,portal: no structured text,0,0.000,2026-12-30
+tg/17989,88985,de,portal: words differ,0,0.998,2026-12-30
+tg/17993,214245,de,lexwork,8,1.000,2026-12-30
+tg/17993,88996,de,portal: other date,0,0.000,2026-12-30
+tg/17993,89000,de,portal: other date,0,0.000,2026-12-30
+tg/17993,89007,de,lexwork,8,0.993,2026-12-30
+tg/17995,89017,de,portal: no such act,0,0.000,2026-12-30
+tg/17999,89032,de,portal: other date,0,0.000,2026-12-30
+tg/17999,89035,de,portal: no structured text,0,0.000,2026-12-30
+tg/17999,89045,de,lexwork,8,0.996,2026-12-30
+tg/18002,89052,de,portal: other date,0,0.000,2026-12-30
+tg/18005,214281,de,portal: words differ,128,0.998,2026-12-30
+tg/18005,237301,de,portal: words differ,222,0.999,2026-12-30
+tg/18005,89067,de,portal: other date,0,0.000,2026-12-30
+tg/18005,89068,de,portal: no structured text,0,0.000,2026-12-30
+tg/18005,89082,de,portal: words differ,60,0.998,2026-12-30
+tg/18007,89085,de,portal: no such act,0,0.000,2026-12-30
+tg/18008,89094,de,lexwork,8,0.998,2026-12-30
+tg/18016,89154,de,portal: other date,0,0.000,2026-12-30
+tg/18016,89157,de,portal: no structured text,0,0.000,2026-12-30
+tg/18016,89158,de,portal: no structured text,0,0.000,2026-12-30
+tg/18016,89159,de,lexwork,24,0.986,2026-12-30
+tg/18016,89165,de,lexwork,24,0.987,2026-12-30
+tg/18016,89168,de,lexwork,24,0.987,2026-12-30
+tg/18016,89170,de,lexwork,24,0.987,2026-12-30
+tg/18019,89178,de,portal: other date,0,0.000,2026-12-30
+tg/18021,184468,de,lexwork,0,1.000,2026-12-30
+tg/18021,214247,de,lexwork,0,1.000,2026-12-30
+tg/18021,89191,de,portal: other date,0,0.000,2026-12-30
+tg/18021,89192,de,portal: other date,0,0.000,2026-12-30
+tg/18021,89196,de,portal: other date,0,0.000,2026-12-30
+tg/18021,89198,de,portal: no structured text,0,0.000,2026-12-30
+tg/18021,89200,de,lexwork,0,0.996,2026-12-30
+tg/18021,89205,de,lexwork,0,0.996,2026-12-30
+tg/18024,89214,de,portal: other date,0,0.000,2026-12-30
+tg/18024,89218,de,portal: words differ,40,0.994,2026-12-30
+tg/18024,89223,de,lexwork,23,1.000,2026-12-30
+tg/18027,184548,de,lexwork,0,1.000,2026-12-30
+tg/18027,89234,de,portal: other date,0,0.000,2026-12-30
+tg/18031,89265,de,portal: no such act,0,0.000,2026-12-30
+tg/18032,214359,de,lexwork,0,0.998,2026-12-30
+tg/18032,89268,de,portal: other date,0,0.000,2026-12-30
+tg/18032,89278,de,lexwork,0,0.997,2026-12-30
+tg/18035,213248,de,portal: words differ,80,0.997,2026-12-30
+tg/18035,89302,de,portal: words differ,86,0.995,2026-12-30
+tg/18035,89303,de,portal: words differ,88,0.997,2026-12-30
+tg/18038,214130,de,lexwork,0,0.999,2026-12-30
+tg/18040,214313,de,portal: words differ,976,0.994,2026-12-30
+tg/18040,89321,de,portal: other date,0,0.000,2026-12-30
+tg/18040,89328,de,portal: words differ,784,0.995,2026-12-30
+tg/18040,89332,de,portal: words differ,984,0.997,2026-12-30
+tg/18040,89334,de,portal: words differ,976,0.997,2026-12-30
+tg/18047,89355,de,portal: other date,0,0.000,2026-12-30
+tg/18051,201908,de,portal: words differ,120,0.999,2026-12-30
+tg/18051,211834,de,portal: words differ,96,0.999,2026-12-30
+tg/18051,231366,de,portal: words differ,87,0.999,2026-12-30
+tg/18051,89381,de,portal: other date,0,0.000,2026-12-30
+tg/18051,89383,de,portal: other date,0,0.000,2026-12-30
+tg/18051,89385,de,portal: other date,0,0.000,2026-12-30
+tg/18051,89386,de,portal: other date,0,0.000,2026-12-30
+tg/18051,89387,de,portal: other date,0,0.000,2026-12-30
+tg/18051,89390,de,portal: other date,0,0.000,2026-12-30
+tg/18051,89396,de,portal: words differ,320,0.998,2026-12-30
+tg/18051,89400,de,portal: words differ,352,0.999,2026-12-30
+tg/18051,89401,de,portal: words differ,344,0.999,2026-12-30
+tg/18051,89407,de,portal: words differ,334,0.999,2026-12-30
+tg/18051,89415,de,portal: words differ,120,0.999,2026-12-30
+tg/18051,89417,de,portal: words differ,120,0.999,2026-12-30
+tg/18051,89419,de,portal: words differ,128,0.999,2026-12-30
+tg/18060,89454,de,lexwork,0,0.993,2026-12-30
+tg/18063,188737,de,portal: words differ,108,0.998,2026-12-30
+tg/18063,214330,de,portal: words differ,104,0.998,2026-12-30
+tg/18063,89458,de,portal: other date,0,0.000,2026-12-30
+tg/18063,89463,de,portal: words differ,112,0.996,2026-12-30
+tg/18063,89467,de,portal: words differ,110,0.996,2026-12-30
+tg/18067,89489,de,lexwork,0,0.997,2026-12-30
+tg/18069,214368,de,lexwork,8,0.998,2026-12-30
+tg/18069,219565,de,lexwork,8,0.998,2026-12-30
+tg/18069,89491,de,portal: other date,0,0.000,2026-12-30
+tg/18069,89495,de,portal: other date,0,0.000,2026-12-30
+tg/18069,89497,de,portal: no structured text,0,0.000,2026-12-30
+tg/18069,89498,de,portal: words differ,0,0.998,2026-12-30
+tg/18069,89504,de,portal: words differ,0,0.998,2026-12-30
+tg/18072,214149,de,lexwork,0,1.000,2026-12-30
+tg/18075,89529,de,portal: other date,0,0.000,2026-12-30
+tg/18075,89539,de,lexwork,0,0.998,2026-12-30
+tg/18076,89543,de,portal: other date,0,0.000,2026-12-30
+tg/18076,89545,de,portal: other date,0,0.000,2026-12-30
+tg/18076,89547,de,portal: no structured text,0,0.000,2026-12-30
+tg/18076,89548,de,lexwork,0,0.998,2026-12-30
+tg/18080,89574,de,portal: other date,0,0.000,2026-12-30
+tg/18082,89584,de,portal: no such act,0,0.000,2026-12-30
+tg/18086,214242,de,lexwork,16,0.999,2026-12-30
+tg/18086,89604,de,portal: no structured text,0,0.000,2026-12-30
+tg/18088,214126,de,lexwork,0,1.000,2026-12-30
+tg/18090,214802,de,lexwork,0,0.994,2026-12-30
+tg/18090,89635,de,lexwork,16,0.987,2026-12-30
+tg/18092,89651,de,portal: other date,0,0.000,2026-12-30
+tg/18092,89652,de,portal: other date,0,0.000,2026-12-30
+tg/18092,89653,de,portal: other date,0,0.000,2026-12-30
+tg/18092,89654,de,portal: other date,0,0.000,2026-12-30
+tg/18095,89674,de,portal: other date,0,0.000,2026-12-30
+tg/18095,89689,de,lexwork,0,0.998,2026-12-30
+tg/18095,89693,de,portal: words differ,167,0.997,2026-12-30
+tg/18095,89701,de,portal: words differ,168,0.997,2026-12-30
+tg/18095,89703,de,portal: words differ,176,0.997,2026-12-30
+tg/18100,89715,de,portal: other date,0,0.000,2026-12-30
+tg/18100,89717,de,portal: other date,0,0.000,2026-12-30
+tg/18100,89719,de,portal: other date,0,0.000,2026-12-30
+tg/18100,89720,de,portal: other date,0,0.000,2026-12-30
+tg/18100,89725,de,lexwork,16,0.996,2026-12-30
+tg/18103,89737,de,portal: other date,0,0.000,2026-12-30
+tg/18103,89740,de,portal: other date,0,0.000,2026-12-30
+tg/18103,89746,de,lexwork,0,1.000,2026-12-30
+tg/18105,89755,de,portal: other date,0,0.000,2026-12-30
+tg/18110,183056,de,lexwork,0,0.996,2026-12-30
+tg/18110,214385,de,lexwork,8,0.996,2026-12-30
+tg/18110,89783,de,portal: other date,0,0.000,2026-12-30
+tg/18110,89784,de,portal: no structured text,0,0.000,2026-12-30
+tg/18110,89785,de,lexwork,8,0.996,2026-12-30
+tg/18112,89802,de,portal: no structured text,0,0.000,2026-12-30
+tg/18113,89813,de,portal: no such act,0,0.000,2026-12-30
+tg/18114,89815,de,portal: no such act,0,0.000,2026-12-30
+tg/18115,214217,de,portal: words differ,109,0.998,2026-12-30
+tg/18115,89816,de,portal: other date,0,0.000,2026-12-30
+tg/18115,89821,de,portal: other date,0,0.000,2026-12-30
+tg/18115,89823,de,portal: words differ,102,0.997,2026-12-30
+tg/18119,89837,de,portal: other date,0,0.000,2026-12-30
+tg/18120,89855,de,portal: no such act,0,0.000,2026-12-30
+tg/18123,192916,de,portal: words differ,384,0.998,2026-12-30
+tg/18123,214254,de,portal: words differ,392,0.998,2026-12-30
+tg/18123,219544,de,portal: words differ,392,0.998,2026-12-30
+tg/18123,231223,de,portal: words differ,408,0.998,2026-12-30
+tg/18123,237250,de,portal: words differ,392,0.999,2026-12-30
+tg/18123,247711,de,portal: words differ,400,0.999,2026-12-30
+tg/18123,255706,de,portal: words differ,400,0.999,2026-12-30
+tg/18123,89869,de,portal: other date,0,0.000,2026-12-30
+tg/18123,89874,de,portal: words differ,24,0.997,2026-12-30
+tg/18123,89882,de,portal: words differ,24,0.997,2026-12-30
+tg/18123,89883,de,portal: words differ,40,0.996,2026-12-30
+tg/18123,89889,de,portal: words differ,40,0.996,2026-12-30
+tg/18123,89895,de,portal: words differ,24,0.996,2026-12-30
+tg/18123,89897,de,portal: words differ,382,0.998,2026-12-30
+tg/18128,89908,de,portal: no such act,0,0.000,2026-12-30
+tg/18130,237387,de,lexwork,8,0.993,2026-12-30
+tg/18130,89911,de,portal: other date,0,0.000,2026-12-30
+tg/18130,89916,de,lexwork,16,0.973,2026-12-30
+tg/18134,89951,de,lexwork,16,0.994,2026-12-30
+tg/18136,89959,de,portal: no such act,0,0.000,2026-12-30
+tg/18138,89964,de,portal: no structured text,0,0.000,2026-12-30
+tg/18140,89979,de,portal: no such act,0,0.000,2026-12-30
+tg/18141,184294,de,portal: words differ,704,0.998,2026-12-30
+tg/18141,214805,de,portal: words differ,758,0.998,2026-12-30
+tg/18141,237260,de,portal: words differ,808,0.999,2026-12-30
+tg/18141,89982,de,portal: other date,0,0.000,2026-12-30
+tg/18141,89983,de,portal: words differ,680,0.999,2026-12-30
+tg/18141,89987,de,portal: words differ,560,0.998,2026-12-30
+tg/18147,214669,de,lexwork,0,0.998,2026-12-30
+tg/18147,237251,de,lexwork,0,0.999,2026-12-30
+tg/18147,90015,de,portal: other date,0,0.000,2026-12-30
+tg/18147,90016,de,portal: other date,0,0.000,2026-12-30
+tg/18147,90018,de,portal: other date,0,0.000,2026-12-30
+tg/18147,90021,de,portal: no structured text,0,0.000,2026-12-30
+tg/18147,90023,de,lexwork,0,0.997,2026-12-30
+tg/18147,90024,de,lexwork,8,0.997,2026-12-30
+tg/18147,90028,de,lexwork,0,0.996,2026-12-30
+tg/18147,90032,de,lexwork,8,0.996,2026-12-30
+tg/18147,90040,de,lexwork,8,0.996,2026-12-30
+tg/18147,90041,de,lexwork,16,0.996,2026-12-30
+tg/18147,90042,de,lexwork,0,0.998,2026-12-30
+tg/18152,90052,de,portal: other date,0,0.000,2026-12-30
+tg/18153,90055,de,portal: other date,0,0.000,2026-12-30
+tg/18155,214110,de,lexwork,0,0.998,2026-12-30
+tg/18155,237394,de,lexwork,0,0.999,2026-12-30
+tg/18155,263918,de,lexwork,0,0.999,2026-12-30
+tg/18155,90065,de,portal: other date,0,0.000,2026-12-30
+tg/18155,90066,de,portal: other date,0,0.000,2026-12-30
+tg/18155,90071,de,lexwork,0,0.997,2026-12-30
+tg/18155,90085,de,lexwork,0,0.997,2026-12-30
+tg/18155,90087,de,lexwork,0,0.996,2026-12-30
+tg/18162,184385,de,lexwork,8,1.000,2026-12-30
+tg/18164,237359,de,lexwork,8,0.998,2026-12-30
+tg/18164,90128,de,portal: other date,0,0.000,2026-12-30
+tg/18164,90130,de,portal: other date,0,0.000,2026-12-30
+tg/18164,90134,de,lexwork,0,0.999,2026-12-30
+tg/18164,90135,de,lexwork,0,0.998,2026-12-30
+tg/18164,90136,de,lexwork,0,0.997,2026-12-30
+tg/18164,90137,de,lexwork,0,0.998,2026-12-30
+tg/18164,90141,de,lexwork,0,0.995,2026-12-30
+tg/18168,90166,de,portal: no such act,0,0.000,2026-12-30
+tg/18169,201903,de,lexwork,0,0.991,2026-12-30
+tg/18169,237270,de,lexwork,0,0.990,2026-12-30
+tg/18169,90168,de,portal: other date,0,0.000,2026-12-30
+tg/18169,90170,de,lexwork,0,0.993,2026-12-30
+tg/18174,90199,de,portal: no such act,0,0.000,2026-12-30
+tg/18175,90202,de,portal: other date,0,0.000,2026-12-30
+tg/18175,90205,de,portal: other date,0,0.000,2026-12-30
+tg/18175,90212,de,lexwork,0,0.996,2026-12-30
+tg/18178,90220,de,portal: other date,0,0.000,2026-12-30
+tg/18180,90234,de,portal: no such act,0,0.000,2026-12-30
+tg/18182,184420,de,portal: words differ,325,0.998,2026-12-30
+tg/18182,90238,de,portal: other date,0,0.000,2026-12-30
+tg/18182,90240,de,portal: other date,0,0.000,2026-12-30
+tg/18182,90242,de,portal: no structured text,0,0.000,2026-12-30
+tg/18184,90250,de,portal: other date,0,0.000,2026-12-30
+tg/18184,90251,de,lexwork,8,0.998,2026-12-30
+tg/18186,90260,de,lexwork,0,1.000,2026-12-30
+tg/18186,90266,de,lexwork,0,0.995,2026-12-30
+tg/18188,90272,de,portal: other date,0,0.000,2026-12-30
+tg/18188,90273,de,portal: other date,0,0.000,2026-12-30
+tg/18188,90276,de,portal: no structured text,0,0.000,2026-12-30
+tg/18188,90282,de,portal: words differ,280,0.989,2026-12-30
+tg/18188,90291,de,portal: words differ,280,0.992,2026-12-30
+tg/18191,201886,de,portal: words differ,96,0.999,2026-12-30
+tg/18191,211820,de,portal: words differ,118,0.998,2026-12-30
+tg/18191,227476,de,portal: words differ,96,0.999,2026-12-30
+tg/18191,237283,de,portal: words differ,96,1.000,2026-12-30
+tg/18191,242027,de,portal: words differ,88,1.000,2026-12-30
+tg/18191,90297,de,portal: other date,0,0.000,2026-12-30
+tg/18191,90298,de,portal: other date,0,0.000,2026-12-30
+tg/18191,90301,de,portal: other date,0,0.000,2026-12-30
+tg/18191,90303,de,portal: other date,0,0.000,2026-12-30
+tg/18191,90305,de,portal: other date,0,0.000,2026-12-30
+tg/18191,90308,de,portal: other date,0,0.000,2026-12-30
+tg/18191,90311,de,portal: words differ,119,0.997,2026-12-30
+tg/18191,90315,de,portal: words differ,102,0.998,2026-12-30
+tg/18191,90319,de,portal: words differ,71,0.999,2026-12-30
+tg/18191,90323,de,portal: words differ,96,0.999,2026-12-30
+tg/18191,90331,de,portal: words differ,95,0.999,2026-12-30
+tg/18191,90334,de,portal: words differ,104,0.999,2026-12-30
+tg/18191,90337,de,portal: words differ,96,0.999,2026-12-30
+tg/18199,90367,de,portal: no structured text,0,0.000,2026-12-30
+tg/18201,184335,de,lexwork,8,0.999,2026-12-30
+tg/18201,90375,de,portal: other date,0,0.000,2026-12-30
+tg/18201,90381,de,portal: other date,0,0.000,2026-12-30
+tg/18205,90411,de,lexwork,0,0.996,2026-12-30
+tg/18207,184358,de,lexwork,0,1.000,2026-12-30
+tg/18210,184430,de,lexwork,8,0.995,2026-12-30
+tg/18210,188112,de,portal: words differ,32,1.000,2026-12-30
+tg/18210,214235,de,lexwork,16,1.000,2026-12-30
+tg/18210,90433,de,portal: other date,0,0.000,2026-12-30
+tg/18213,90457,de,lexwork,8,0.997,2026-12-30
+tg/18219,90489,de,portal: other date,0,0.000,2026-12-30
+tg/18219,90494,de,lexwork,8,0.998,2026-12-30
+tg/18219,90499,de,lexwork,8,1.000,2026-12-30
+tg/18225,214287,de,lexwork,0,0.991,2026-12-30
+tg/18225,90518,de,portal: other date,0,0.000,2026-12-30
+tg/18225,90521,de,portal: other date,0,0.000,2026-12-30
+tg/18225,90530,de,lexwork,0,0.992,2026-12-30
+tg/18225,90537,de,lexwork,0,0.992,2026-12-30
+tg/18233,90564,de,portal: no such act,0,0.000,2026-12-30
+tg/18234,214363,de,lexwork,0,1.000,2026-12-30
+tg/18234,90565,de,portal: other date,0,0.000,2026-12-30
+tg/18234,90577,de,lexwork,0,0.999,2026-12-30
+tg/18237,90580,de,portal: no such act,0,0.000,2026-12-30
+tg/18237,90583,de,portal: no such act,0,0.000,2026-12-30
+tg/18241,184423,de,lexwork,0,1.000,2026-12-30
+tg/18241,90604,de,portal: other date,0,0.000,2026-12-30
+tg/18244,237290,de,lexwork,8,1.000,2026-12-30
+tg/18244,90615,de,portal: other date,0,0.000,2026-12-30
+tg/18244,90616,de,portal: other date,0,0.000,2026-12-30
+tg/18244,90624,de,lexwork,16,0.998,2026-12-30
+tg/18247,214309,de,lexwork,24,0.998,2026-12-30
+tg/18247,90630,de,portal: other date,0,0.000,2026-12-30
+tg/18247,90643,de,portal: words differ,32,1.000,2026-12-30
+tg/18250,90650,de,portal: other date,0,0.000,2026-12-30
+tg/18250,90651,de,portal: other date,0,0.000,2026-12-30
+tg/18250,90658,de,lexwork,0,0.998,2026-12-30
+tg/18255,184383,de,lexwork,8,0.998,2026-12-30
+tg/18255,90666,de,portal: no structured text,0,0.000,2026-12-30
+tg/18258,90673,de,portal: other date,0,0.000,2026-12-30
+tg/18258,90677,de,lexwork,0,0.995,2026-12-30
+tg/18264,90705,de,portal: other date,0,0.000,2026-12-30
+tg/18269,90719,de,lexwork,16,0.991,2026-12-30
+tg/18272,90731,de,portal: other date,0,0.000,2026-12-30
+tg/18276,90745,de,portal: no such act,0,0.000,2026-12-30
+tg/18279,90760,de,portal: other date,0,0.000,2026-12-30
+tg/18279,90762,de,portal: no structured text,0,0.000,2026-12-30
+tg/18285,183054,de,portal: words differ,64,0.998,2026-12-30
+tg/18285,201882,de,portal: words differ,48,0.998,2026-12-30
+tg/18285,214186,de,portal: words differ,48,0.998,2026-12-30
+tg/18285,237325,de,portal: words differ,48,0.999,2026-12-30
+tg/18285,239475,de,portal: words differ,64,0.999,2026-12-30
+tg/18285,240035,de,portal: words differ,64,0.999,2026-12-30
+tg/18285,90782,de,portal: other date,0,0.000,2026-12-30
+tg/18285,90785,de,portal: other date,0,0.000,2026-12-30
+tg/18285,90786,de,portal: other date,0,0.000,2026-12-30
+tg/18285,90788,de,portal: other date,0,0.000,2026-12-30
+tg/18285,90797,de,portal: no structured text,0,0.000,2026-12-30
+tg/18285,90803,de,portal: words differ,944,0.998,2026-12-30
+tg/18285,90813,de,portal: words differ,1488,0.998,2026-12-30
+tg/18285,90823,de,portal: words differ,760,0.998,2026-12-30
+tg/18285,90831,de,portal: words differ,768,0.998,2026-12-30
+tg/18303,90854,de,portal: no such act,0,0.000,2026-12-30
+tg/18304,90858,de,portal: no structured text,0,0.000,2026-12-30
+tg/18304,90860,de,lexwork,8,0.999,2026-12-30
+tg/18310,214288,de,lexwork,16,0.997,2026-12-30
+tg/18314,184535,de,lexwork,16,1.000,2026-12-30
+tg/18314,90893,de,portal: other date,0,0.000,2026-12-30
+tg/18316,214341,de,lexwork,8,1.000,2026-12-30
+tg/18316,219928,de,lexwork,8,1.000,2026-12-30
+tg/18316,90900,de,portal: other date,0,0.000,2026-12-30
+tg/18316,90901,de,portal: other date,0,0.000,2026-12-30
+tg/18316,90902,de,portal: other date,0,0.000,2026-12-30
+tg/18316,90905,de,portal: other date,0,0.000,2026-12-30
+tg/18316,90909,de,portal: other date,0,0.000,2026-12-30
+tg/18316,90910,de,portal: other date,0,0.000,2026-12-30
+tg/18316,90915,de,lexwork,0,0.997,2026-12-30
+tg/18316,90917,de,lexwork,0,0.998,2026-12-30
+tg/18316,90920,de,lexwork,0,0.998,2026-12-30
+tg/18316,90925,de,lexwork,0,0.998,2026-12-30
+tg/18316,90926,de,lexwork,0,0.998,2026-12-30
+tg/18316,90928,de,lexwork,0,0.998,2026-12-30
+tg/18322,237365,de,lexwork,8,1.000,2026-12-30
+tg/18322,90930,de,portal: other date,0,0.000,2026-12-30
+tg/18322,90931,de,portal: no structured text,0,0.000,2026-12-30
+tg/18322,90932,de,lexwork,8,0.998,2026-12-30
+tg/18323,201898,de,portal: words differ,2544,0.999,2026-12-30
+tg/18323,211837,de,portal: words differ,2544,0.999,2026-12-30
+tg/18323,219594,de,portal: words differ,2543,0.999,2026-12-30
+tg/18323,227484,de,portal: words differ,2552,0.999,2026-12-30
+tg/18323,237252,de,portal: words differ,2549,0.999,2026-12-30
+tg/18323,251439,de,portal: words differ,2549,0.999,2026-12-30
+tg/18323,255777,de,portal: words differ,2712,0.999,2026-12-30
+tg/18323,90938,de,portal: other date,0,0.000,2026-12-30
+tg/18323,90940,de,portal: other date,0,0.000,2026-12-30
+tg/18323,90941,de,portal: other date,0,0.000,2026-12-30
+tg/18323,90942,de,portal: other date,0,0.000,2026-12-30
+tg/18323,90943,de,portal: other date,0,0.000,2026-12-30
+tg/18323,90944,de,portal: other date,0,0.000,2026-12-30
+tg/18323,90946,de,portal: no structured text,0,0.000,2026-12-30
+tg/18323,90947,de,portal: words differ,2496,0.998,2026-12-30
+tg/18323,90949,de,portal: words differ,2488,0.998,2026-12-30
+tg/18323,90951,de,portal: words differ,2502,0.998,2026-12-30
+tg/18323,90953,de,portal: words differ,2517,0.999,2026-12-30
+tg/18323,90955,de,portal: words differ,2488,0.999,2026-12-30
+tg/18323,90956,de,portal: words differ,2517,0.999,2026-12-30
+tg/18323,90958,de,portal: words differ,2485,0.999,2026-12-30
+tg/18323,90960,de,portal: words differ,2536,0.999,2026-12-30
+tg/18323,90962,de,portal: words differ,2503,0.999,2026-12-30
+tg/18324,90964,de,portal: no such act,0,0.000,2026-12-30
+tg/18325,214125,de,lexwork,0,0.998,2026-12-30
+tg/18325,90965,de,portal: other date,0,0.000,2026-12-30
+tg/18325,90966,de,portal: other date,0,0.000,2026-12-30
+tg/18326,90976,de,lexwork,0,0.998,2026-12-30
+tg/18327,214372,de,lexwork,8,1.000,2026-12-30
+tg/18327,90977,de,portal: other date,0,0.000,2026-12-30
+tg/18329,214151,de,lexwork,16,1.000,2026-12-30
+tg/18329,247658,de,portal: words differ,16,0.993,2026-12-30
+tg/18329,256430,de,portal: other date,16,0.994,2026-12-30
+tg/18329,256460,de,portal: words differ,21,0.994,2026-12-30
+tg/18329,258339,de,portal: words differ,16,0.994,2026-12-30
+tg/18329,90994,de,portal: other date,0,0.000,2026-12-30
+tg/18329,90995,de,portal: other date,0,0.000,2026-12-30
+tg/18329,90996,de,lexwork,0,1.000,2026-12-30
+tg/18330,91001,de,portal: no such act,0,0.000,2026-12-30
+tg/18331,91005,de,lexwork,0,0.996,2026-12-30
+tg/18332,91010,de,portal: no such act,0,0.000,2026-12-30
+tg/18332,91012,de,portal: no such act,0,0.000,2026-12-30
+tg/18332,91015,de,portal: no such act,0,0.000,2026-12-30
+tg/18332,91017,de,portal: no such act,0,0.000,2026-12-30
+tg/18333,214119,de,lexwork,8,1.000,2026-12-30
+tg/18334,214231,de,lexwork,8,0.998,2026-12-30
+tg/18334,91027,de,lexwork,8,0.997,2026-12-30
+tg/18334,91030,de,lexwork,8,0.997,2026-12-30
+tg/18335,237416,de,lexwork,0,0.999,2026-12-30
+tg/18335,91033,de,portal: other date,0,0.000,2026-12-30
+tg/18335,91034,de,portal: other date,0,0.000,2026-12-30
+tg/18335,91035,de,portal: other date,0,0.000,2026-12-30
+tg/18335,91040,de,lexwork,8,0.995,2026-12-30
+tg/18337,91051,de,portal: no such act,0,0.000,2026-12-30
+tg/18338,91054,de,portal: no such act,0,0.000,2026-12-30
+tg/18339,91057,de,portal: other date,0,0.000,2026-12-30
+tg/18339,91058,de,portal: other date,0,0.000,2026-12-30
+tg/18340,91066,de,portal: no such act,0,0.000,2026-12-30
+tg/18342,237369,de,lexwork,0,1.000,2026-12-30
+tg/18342,91074,de,lexwork,0,0.996,2026-12-30
+tg/18343,91100,de,lexwork,16,0.986,2026-12-30
+tg/18344,201904,de,portal: words differ,69,0.999,2026-12-30
+tg/18344,214318,de,portal: words differ,79,0.999,2026-12-30
+tg/18344,227475,de,portal: words differ,63,0.999,2026-12-30
+tg/18344,253981,de,portal: words differ,68,0.999,2026-12-30
+tg/18344,91105,de,portal: other date,0,0.000,2026-12-30
+tg/18344,91110,de,portal: other date,0,0.000,2026-12-30
+tg/18344,91113,de,portal: other date,0,0.000,2026-12-30
+tg/18344,91125,de,portal: words differ,48,0.997,2026-12-30
+tg/18344,91128,de,portal: words differ,40,0.998,2026-12-30
+tg/18344,91132,de,portal: words differ,72,0.998,2026-12-30
+tg/18344,91139,de,portal: words differ,72,0.997,2026-12-30
+tg/18344,91141,de,portal: words differ,72,0.999,2026-12-30
+tg/18346,214334,de,lexwork,0,0.997,2026-12-30
+tg/18346,91151,de,portal: no structured text,0,0.000,2026-12-30
+tg/18346,91159,de,lexwork,8,0.996,2026-12-30
+tg/18347,214350,de,lexwork,0,1.000,2026-12-30
+tg/18347,91170,de,portal: other date,0,0.000,2026-12-30
+tg/18347,91174,de,lexwork,8,0.999,2026-12-30
+tg/18349,201924,de,lexwork,8,0.998,2026-12-30
+tg/18349,214111,de,lexwork,8,0.998,2026-12-30
+tg/18349,237284,de,lexwork,8,1.000,2026-12-30
+tg/18349,91179,de,portal: other date,0,0.000,2026-12-30
+tg/18349,91181,de,portal: other date,0,0.000,2026-12-30
+tg/18349,91183,de,portal: other date,0,0.000,2026-12-30
+tg/18349,91185,de,portal: other date,0,0.000,2026-12-30
+tg/18349,91189,de,portal: other date,0,0.000,2026-12-30
+tg/18349,91195,de,lexwork,0,0.998,2026-12-30
+tg/18349,91196,de,lexwork,0,0.999,2026-12-30
+tg/18349,91200,de,lexwork,8,0.999,2026-12-30
+tg/18351,91212,de,portal: no such act,0,0.000,2026-12-30
+tg/18352,91213,de,portal: no such act,0,0.000,2026-12-30
+tg/18354,214170,de,lexwork,0,0.998,2026-12-30
+tg/18354,91216,de,portal: other date,0,0.000,2026-12-30
+tg/18358,91243,de,portal: no structured text,0,0.000,2026-12-30
+tg/18365,194909,de,lexwork,0,0.997,2026-12-30
+tg/18365,237241,de,lexwork,0,0.998,2026-12-30
+tg/18365,91305,de,portal: other date,0,0.000,2026-12-30
+tg/18365,91307,de,portal: other date,0,0.000,2026-12-30
+tg/18365,91309,de,portal: other date,0,0.000,2026-12-30
+tg/18365,91310,de,portal: other date,0,0.000,2026-12-30
+tg/18365,91314,de,lexwork,24,0.998,2026-12-30
+tg/18365,91317,de,lexwork,0,0.996,2026-12-30
+tg/18365,91320,de,lexwork,0,0.995,2026-12-30
+tg/18365,91329,de,lexwork,0,0.994,2026-12-30
+tg/18367,91344,de,portal: no such act,0,0.000,2026-12-30
+tg/18370,184618,de,portal: words differ,280,0.998,2026-12-30
+tg/18370,214870,de,portal: words differ,280,0.998,2026-12-30
+tg/18370,237248,de,portal: words differ,264,0.998,2026-12-30
+tg/18370,248183,de,portal: words differ,260,0.998,2026-12-30
+tg/18370,249408,de,portal: words differ,260,0.998,2026-12-30
+tg/18370,91353,de,portal: other date,0,0.000,2026-12-30
+tg/18370,91359,de,portal: other date,0,0.000,2026-12-30
+tg/18370,91363,de,portal: other date,0,0.000,2026-12-30
+tg/18370,91365,de,portal: other date,0,0.000,2026-12-30
+tg/18370,91367,de,portal: other date,0,0.000,2026-12-30
+tg/18370,91372,de,portal: words differ,248,0.997,2026-12-30
+tg/18370,91377,de,portal: words differ,237,0.998,2026-12-30
+tg/18370,91390,de,portal: words differ,263,0.998,2026-12-30
+tg/18373,91414,de,portal: no structured text,0,0.000,2026-12-30
+tg/18373,91421,de,lexwork,8,1.000,2026-12-30
+tg/18377,91456,de,portal: no such act,0,0.000,2026-12-30
+tg/18378,91459,de,portal: other date,0,0.000,2026-12-30
+tg/18378,91460,de,portal: no structured text,0,0.000,2026-12-30
+tg/18380,237266,de,lexwork,8,0.999,2026-12-30
+tg/18380,249429,de,lexwork,0,1.000,2026-12-30
+tg/18380,91473,de,portal: other date,0,0.000,2026-12-30
+tg/18380,91476,de,portal: other date,0,0.000,2026-12-30
+tg/18380,91478,de,portal: no structured text,0,0.000,2026-12-30
+tg/18380,91480,de,lexwork,0,0.998,2026-12-30
+tg/18381,91497,de,portal: other date,0,0.000,2026-12-30
+tg/18382,91509,de,portal: no such act,0,0.000,2026-12-30
+tg/18382,91511,de,portal: no such act,0,0.000,2026-12-30
+tg/18382,91513,de,portal: no such act,0,0.000,2026-12-30
+tg/18382,91516,de,portal: no such act,0,0.000,2026-12-30
+tg/18383,214132,de,lexwork,8,1.000,2026-12-30
+tg/18383,227480,de,lexwork,16,1.000,2026-12-30
+tg/18383,91520,de,portal: other date,0,0.000,2026-12-30
+tg/18383,91522,de,portal: other date,0,0.000,2026-12-30
+tg/18383,91524,de,portal: other date,0,0.000,2026-12-30
+tg/18383,91526,de,portal: other date,0,0.000,2026-12-30
+tg/18383,91527,de,lexwork,24,0.998,2026-12-30
+tg/18383,91528,de,lexwork,0,0.996,2026-12-30
+tg/18383,91533,de,lexwork,8,0.990,2026-12-30
+tg/18384,91538,de,portal: no such act,0,0.000,2026-12-30
+tg/18385,91539,de,portal: other date,0,0.000,2026-12-30
+tg/18387,214226,de,lexwork,16,0.998,2026-12-30
+tg/18387,241415,de,lexwork,16,0.999,2026-12-30
+tg/18387,91549,de,portal: other date,0,0.000,2026-12-30
+tg/18387,91550,de,portal: other date,0,0.000,2026-12-30
+tg/18387,91554,de,portal: other date,0,0.000,2026-12-30
+tg/18387,91555,de,portal: other date,0,0.000,2026-12-30
+tg/18387,91558,de,portal: no structured text,0,0.000,2026-12-30
+tg/18387,91560,de,portal: no structured text,0,0.000,2026-12-30
+tg/18387,91562,de,portal: words differ,0,0.998,2026-12-30
+tg/18387,91566,de,portal: words differ,0,0.999,2026-12-30
+tg/18387,91573,de,portal: words differ,16,0.999,2026-12-30
+tg/18387,91576,de,portal: words differ,8,0.999,2026-12-30
+tg/18387,91579,de,portal: words differ,0,0.998,2026-12-30
+tg/18389,91593,de,portal: other date,0,0.000,2026-12-30
+tg/18389,91599,de,lexwork,8,0.998,2026-12-30
+tg/18391,91603,de,portal: other date,0,0.000,2026-12-30
+tg/18391,91604,de,lexwork,8,0.998,2026-12-30
+tg/18391,91612,de,lexwork,8,0.998,2026-12-30
+tg/18392,91616,de,portal: no such act,0,0.000,2026-12-30
+tg/18392,91618,de,portal: no such act,0,0.000,2026-12-30
+tg/18393,227472,de,lexwork,16,1.000,2026-12-30
+tg/18393,91621,de,portal: other date,0,0.000,2026-12-30
+tg/18393,91624,de,portal: other date,0,0.000,2026-12-30
+tg/18393,91630,de,lexwork,0,0.999,2026-12-30
+tg/18394,91642,de,portal: no such act,0,0.000,2026-12-30
+tg/18395,237354,de,lexwork,0,0.998,2026-12-30
+tg/18395,91644,de,portal: other date,0,0.000,2026-12-30
+tg/18397,184328,de,lexwork,0,1.000,2026-12-30
+tg/18397,207745,de,portal: words differ,85,0.999,2026-12-30
+tg/18397,219593,de,portal: words differ,64,0.999,2026-12-30
+tg/18397,91663,de,portal: other date,0,0.000,2026-12-30
+tg/18398,91682,de,portal: no structured text,0,0.000,2026-12-30
+tg/18399,91692,de,portal: no such act,0,0.000,2026-12-30
+tg/18400,91696,de,portal: no structured text,0,0.000,2026-12-30
+tg/18401,184592,de,lexwork,0,1.000,2026-12-30
+tg/18401,214273,de,lexwork,0,1.000,2026-12-30
+tg/18401,91706,de,portal: other date,0,0.000,2026-12-30
+tg/18401,91708,de,portal: other date,0,0.000,2026-12-30
+tg/18401,91710,de,portal: other date,0,0.000,2026-12-30
+tg/18401,91712,de,lexwork,0,0.999,2026-12-30
+tg/18401,91713,de,lexwork,0,0.999,2026-12-30
+tg/18401,91716,de,lexwork,0,1.000,2026-12-30
+tg/18403,91727,de,lexwork,0,0.999,2026-12-30
+tg/18403,91734,de,lexwork,0,0.998,2026-12-30
+tg/18404,184321,de,lexwork,0,1.000,2026-12-30
+tg/18406,91747,de,portal: no such act,0,0.000,2026-12-30
+tg/18407,214790,de,lexwork,0,0.999,2026-12-30
+tg/18407,91749,de,portal: other date,0,0.000,2026-12-30
+tg/18409,91783,de,portal: other date,0,0.000,2026-12-30
+tg/18411,91791,de,portal: other date,0,0.000,2026-12-30
+tg/18411,91797,de,portal: words differ,8,0.996,2026-12-30
+tg/18417,91853,de,lexwork,8,0.991,2026-12-30
+tg/18418,184386,de,lexwork,8,0.997,2026-12-30
+tg/18418,91864,de,portal: other date,0,0.000,2026-12-30
+tg/18420,214136,de,portal: words differ,928,0.998,2026-12-30
+tg/18420,91877,de,portal: other date,0,0.000,2026-12-30
+tg/18420,91881,de,portal: other date,0,0.000,2026-12-30
+tg/18420,91885,de,portal: words differ,928,0.997,2026-12-30
+tg/18420,91887,de,portal: words differ,904,0.997,2026-12-30
+tg/18420,91893,de,portal: words differ,904,0.997,2026-12-30
+tg/18420,91898,de,portal: words differ,920,0.998,2026-12-30
+tg/18422,214181,de,lexwork,8,0.996,2026-12-30
+tg/18422,91908,de,portal: other date,0,0.000,2026-12-30
+tg/18422,91911,de,portal: other date,0,0.000,2026-12-30
+tg/18422,91915,de,lexwork,0,0.996,2026-12-30
+tg/18424,91924,de,portal: no such act,0,0.000,2026-12-30
+tg/18425,184387,de,lexwork,0,0.998,2026-12-30
+tg/18426,91945,de,portal: other date,0,0.000,2026-12-30
+tg/18430,184292,de,lexwork,0,0.999,2026-12-30
+tg/18432,214207,de,lexwork,8,0.997,2026-12-30
+tg/18432,91999,de,portal: other date,0,0.000,2026-12-30
+tg/18432,92013,de,lexwork,0,0.996,2026-12-30
+tg/18434,92027,de,portal: no such act,0,0.000,2026-12-30
+tg/18435,92036,de,lexwork,0,0.994,2026-12-30
+tg/18436,184589,de,lexwork,0,0.999,2026-12-30
+tg/18436,213145,de,lexwork,8,0.998,2026-12-30
+tg/18436,92043,de,lexwork,0,0.998,2026-12-30
+tg/18438,184382,de,portal: words differ,13,0.998,2026-12-30
+tg/18438,188954,de,portal: words differ,16,0.998,2026-12-30
+tg/18438,214324,de,portal: words differ,504,0.999,2026-12-30
+tg/18438,227486,de,portal: words differ,520,0.999,2026-12-30
+tg/18438,230416,de,portal: words differ,488,0.999,2026-12-30
+tg/18438,237333,de,portal: words differ,496,0.999,2026-12-30
+tg/18438,241509,de,portal: words differ,520,0.999,2026-12-30
+tg/18438,92053,de,portal: other date,0,0.000,2026-12-30
+tg/18438,92057,de,portal: no structured text,0,0.000,2026-12-30
+tg/18438,92059,de,lexwork,8,0.996,2026-12-30
+tg/18438,92062,de,portal: words differ,27,0.997,2026-12-30
+tg/18438,92065,de,lexwork,8,0.998,2026-12-30
+tg/18438,92066,de,lexwork,8,0.998,2026-12-30
+tg/18441,237391,de,lexwork,0,1.000,2026-12-30
+tg/18442,92108,de,portal: no such act,0,0.000,2026-12-30
+tg/18442,92109,de,portal: no such act,0,0.000,2026-12-30
+tg/18443,92113,de,portal: other date,0,0.000,2026-12-30
+tg/18443,92114,de,portal: no structured text,0,0.000,2026-12-30
+tg/18444,184609,de,lexwork,8,0.997,2026-12-30
+tg/18444,201883,de,lexwork,16,0.997,2026-12-30
+tg/18444,211818,de,lexwork,16,1.000,2026-12-30
+tg/18444,92127,de,portal: other date,0,0.000,2026-12-30
+tg/18444,92130,de,portal: other date,0,0.000,2026-12-30
+tg/18444,92134,de,lexwork,8,0.997,2026-12-30
+tg/18445,92146,de,lexwork,0,1.000,2026-12-30
+tg/18446,237402,de,lexwork,8,1.000,2026-12-30
+tg/18446,92148,de,portal: other date,0,0.000,2026-12-30
+tg/18447,184303,de,lexwork,0,1.000,2026-12-30
+tg/18447,92155,de,portal: other date,0,0.000,2026-12-30
+tg/18447,92157,de,portal: other date,0,0.000,2026-12-30
+tg/18447,92159,de,lexwork,0,1.000,2026-12-30
+tg/18447,92162,de,lexwork,0,1.000,2026-12-30
+tg/18450,237403,de,lexwork,0,1.000,2026-12-30
+tg/18450,92179,de,lexwork,0,0.997,2026-12-30
+tg/18450,92185,de,lexwork,0,0.997,2026-12-30
+tg/18452,92192,de,portal: no such act,0,0.000,2026-12-30
+tg/18452,92195,de,portal: no such act,0,0.000,2026-12-30
+tg/18453,92201,de,portal: no structured text,0,0.000,2026-12-30
+tg/18456,188743,de,lexwork,0,0.999,2026-12-30
+tg/18456,237318,de,lexwork,8,1.000,2026-12-30
+tg/18456,92225,de,portal: other date,0,0.000,2026-12-30
+tg/18456,92229,de,portal: other date,0,0.000,2026-12-30
+tg/18456,92233,de,portal: other date,0,0.000,2026-12-30
+tg/18457,92254,de,portal: no such act,0,0.000,2026-12-30
+tg/18458,184453,de,lexwork,8,0.998,2026-12-30
+tg/18458,92255,de,portal: other date,0,0.000,2026-12-30
+tg/18458,92261,de,lexwork,8,1.000,2026-12-30
+tg/18458,92264,de,lexwork,0,0.998,2026-12-30
+tg/18458,92266,de,lexwork,0,0.997,2026-12-30
+tg/18461,92273,de,portal: other date,0,0.000,2026-12-30
+tg/18461,92274,de,portal: other date,0,0.000,2026-12-30
+tg/18461,92276,de,lexwork,0,0.996,2026-12-30
+tg/18461,92284,de,lexwork,0,1.000,2026-12-30
+tg/18464,214150,de,portal: words differ,88,0.997,2026-12-30
+tg/18464,251440,de,portal: words differ,88,0.998,2026-12-30
+tg/18464,92290,de,portal: other date,0,0.000,2026-12-30
+tg/18464,92294,de,portal: other date,0,0.000,2026-12-30
+tg/18464,92300,de,portal: words differ,72,0.998,2026-12-30
+tg/18464,92309,de,portal: words differ,80,0.996,2026-12-30
+tg/18464,92314,de,portal: words differ,88,0.997,2026-12-30
+tg/18464,92316,de,portal: words differ,80,0.997,2026-12-30
+tg/18467,92335,de,lexwork,0,0.995,2026-12-30
+tg/18468,184501,de,lexwork,0,0.997,2026-12-30
+tg/18468,92339,de,portal: other date,0,0.000,2026-12-30
+tg/18471,184306,de,lexwork,0,1.000,2026-12-30
+tg/18471,92367,de,portal: other date,0,0.000,2026-12-30
+tg/18471,92379,de,lexwork,8,0.997,2026-12-30
+tg/18472,214127,de,lexwork,24,0.998,2026-12-30
+tg/18472,92387,de,portal: other date,0,0.000,2026-12-30
+tg/18473,214267,de,lexwork,0,1.000,2026-12-30
+tg/18475,92417,de,lexwork,0,0.998,2026-12-30
+tg/18477,92423,de,portal: other date,0,0.000,2026-12-30
+tg/18477,92430,de,lexwork,16,0.994,2026-12-30
+tg/18479,184555,de,lexwork,0,0.999,2026-12-30
+tg/18481,92496,de,portal: other date,0,0.000,2026-12-30
+tg/18482,192930,de,lexwork,8,0.998,2026-12-30
+tg/18482,211103,de,lexwork,8,0.998,2026-12-30
+tg/18482,237390,de,lexwork,8,0.998,2026-12-30
+tg/18482,92514,de,portal: other date,0,0.000,2026-12-30
+tg/18482,92518,de,portal: other date,0,0.000,2026-12-30
+tg/18482,92523,de,portal: other date,0,0.000,2026-12-30
+tg/18482,92527,de,lexwork,16,0.993,2026-12-30
+tg/18482,92529,de,lexwork,16,0.998,2026-12-30
+tg/18482,92532,de,lexwork,8,0.998,2026-12-30
+tg/18482,92534,de,lexwork,0,0.999,2026-12-30
+tg/18482,92538,de,lexwork,0,0.999,2026-12-30
+tg/18482,92542,de,lexwork,8,0.999,2026-12-30
+tg/18482,92544,de,lexwork,8,0.998,2026-12-30
+tg/18483,184515,de,lexwork,8,0.998,2026-12-30
+tg/18483,92550,de,portal: no structured text,0,0.000,2026-12-30
+tg/18484,184516,de,lexwork,8,1.000,2026-12-30
+tg/18484,92558,de,portal: no structured text,0,0.000,2026-12-30
+tg/18485,92565,de,portal: no structured text,0,0.000,2026-12-30
+tg/18485,92567,de,portal: no structured text,0,0.000,2026-12-30
+tg/18486,92576,de,lexwork,8,0.997,2026-12-30
+tg/18487,254992,de,lexwork,0,1.000,2026-12-30
+tg/18487,92582,de,lexwork,16,0.996,2026-12-30
+tg/18487,92585,de,lexwork,8,0.997,2026-12-30
+tg/18488,189351,de,lexwork,0,1.000,2026-12-30
+tg/18488,212855,de,lexwork,0,1.000,2026-12-30
+tg/18488,92588,de,portal: other date,0,0.000,2026-12-30
+tg/18488,92592,de,lexwork,0,0.998,2026-12-30
+tg/18489,214097,de,lexwork,8,1.000,2026-12-30
+tg/18489,92598,de,portal: no structured text,0,0.000,2026-12-30
+tg/18492,92625,de,portal: other date,0,0.000,2026-12-30
+tg/18492,92628,de,lexwork,0,0.979,2026-12-30
+tg/18493,92637,de,portal: other date,0,0.000,2026-12-30
+tg/18493,92638,de,portal: no structured text,0,0.000,2026-12-30
+tg/18499,214250,de,portal: words differ,149,0.999,2026-12-30
+tg/18499,92697,de,portal: no structured text,0,0.000,2026-12-30
+tg/18499,92699,de,lexwork,0,0.995,2026-12-30
+tg/18500,201875,de,lexwork,0,1.000,2026-12-30
+tg/18500,92711,de,portal: other date,0,0.000,2026-12-30
+tg/18500,92722,de,lexwork,0,0.997,2026-12-30
+tg/18500,92725,de,portal: words differ,0,1.000,2026-12-30
+tg/18500,92727,de,portal: words differ,0,1.000,2026-12-30
+tg/18505,92767,de,lexwork,0,0.996,2026-12-30
+tg/18508,92798,de,portal: no such act,0,0.000,2026-12-30
+tg/18509,237349,de,lexwork,0,1.000,2026-12-30
+tg/18510,214081,de,lexwork,8,0.999,2026-12-30
+tg/18510,237274,de,lexwork,16,1.000,2026-12-30
+tg/18510,92809,de,portal: other date,0,0.000,2026-12-30
+tg/18510,92810,de,portal: other date,0,0.000,2026-12-30
+tg/18510,92813,de,portal: no structured text,0,0.000,2026-12-30
+tg/18510,92815,de,lexwork,0,0.998,2026-12-30
+tg/18516,184496,de,lexwork,8,0.998,2026-12-30
+tg/18516,237273,de,lexwork,0,0.998,2026-12-30
+tg/18516,92865,de,portal: no structured text,0,0.000,2026-12-30
+tg/18516,92868,de,portal: words differ,120,0.996,2026-12-30
+tg/18518,184504,de,portal: words differ,95,0.995,2026-12-30
+tg/18519,237247,de,lexwork,8,1.000,2026-12-30
+tg/18519,92893,de,portal: no structured text,0,0.000,2026-12-30
+tg/18519,92897,de,portal: no structured text,0,0.000,2026-12-30
+tg/18520,184611,de,lexwork,0,0.997,2026-12-30
+tg/18520,206621,de,lexwork,0,0.997,2026-12-30
+tg/18520,92906,de,portal: no structured text,0,0.000,2026-12-30
+tg/18525,214246,de,lexwork,0,0.997,2026-12-30
+tg/18525,237261,de,lexwork,0,0.997,2026-12-30
+tg/18525,92958,de,portal: other date,0,0.000,2026-12-30
+tg/18525,92959,de,portal: other date,0,0.000,2026-12-30
+tg/18525,92961,de,portal: no structured text,0,0.000,2026-12-30
+tg/18525,92962,de,portal: words differ,119,0.998,2026-12-30
+tg/18525,92964,de,portal: words differ,117,0.998,2026-12-30
+tg/18525,92965,de,portal: words differ,112,0.998,2026-12-30
+tg/18525,92966,de,portal: words differ,112,0.998,2026-12-30
+tg/18525,92967,de,portal: words differ,112,0.998,2026-12-30
+tg/18525,92975,de,portal: words differ,0,0.997,2026-12-30
+tg/18525,92977,de,portal: words differ,0,0.997,2026-12-30
+tg/18525,92983,de,portal: words differ,0,0.997,2026-12-30
+tg/18525,92987,de,portal: words differ,0,0.997,2026-12-30
+tg/18528,214338,de,lexwork,0,1.000,2026-12-30
+tg/18528,93005,de,portal: other date,0,0.000,2026-12-30
+tg/18528,93006,de,portal: no structured text,0,0.000,2026-12-30
+tg/18529,184597,de,lexwork,8,1.000,2026-12-30
+tg/18529,188741,de,lexwork,8,1.000,2026-12-30
+tg/18531,184315,de,lexwork,8,0.997,2026-12-30
+tg/18531,93033,de,lexwork,8,0.996,2026-12-30
+tg/18531,93035,de,lexwork,8,1.000,2026-12-30
+tg/18533,237392,de,portal: words differ,0,0.927,2026-12-30
+tg/18533,93053,de,lexwork,8,1.000,2026-12-30
+tg/18533,93062,de,portal: words differ,0,0.925,2026-12-30
+tg/18534,237393,de,lexwork,0,1.000,2026-12-30
+tg/18534,93075,de,lexwork,0,1.000,2026-12-30
+tg/18535,184340,de,lexwork,0,1.000,2026-12-30
+tg/18535,213158,de,lexwork,16,0.999,2026-12-30
+tg/18535,93089,de,lexwork,0,0.998,2026-12-30
+tg/18537,184327,de,portal: words differ,365,0.999,2026-12-30
+tg/18537,214371,de,portal: words differ,184,0.999,2026-12-30
+tg/18537,93098,de,portal: other date,0,0.000,2026-12-30
+tg/18537,93104,de,lexwork,16,0.999,2026-12-30
+tg/18539,184487,de,portal: words differ,896,0.999,2026-12-30
+tg/18539,188693,de,portal: words differ,1276,0.999,2026-12-30
+tg/18539,237269,de,portal: words differ,1248,0.999,2026-12-30
+tg/18539,93124,de,portal: words differ,728,0.997,2026-12-30
+tg/18539,93128,de,portal: words differ,840,0.998,2026-12-30
+tg/18541,93134,de,lexwork,0,0.995,2026-12-30
+tg/18541,93138,de,lexwork,0,0.999,2026-12-30
+tg/18543,93159,de,lexwork,0,0.995,2026-12-30
+tg/18545,237319,de,lexwork,8,1.000,2026-12-30
+tg/18545,93176,de,lexwork,0,0.998,2026-12-30
+tg/18545,93178,de,lexwork,8,1.000,2026-12-30
+tg/18547,201913,de,lexwork,8,0.997,2026-12-30
+tg/18547,214380,de,lexwork,16,0.998,2026-12-30
+tg/18547,229924,de,lexwork,16,0.998,2026-12-30
+tg/18547,237262,de,lexwork,8,0.999,2026-12-30
+tg/18547,245197,de,lexwork,8,0.999,2026-12-30
+tg/18547,250284,de,lexwork,8,0.999,2026-12-30
+tg/18547,93187,de,lexwork,0,0.998,2026-12-30
+tg/18547,93191,de,lexwork,0,0.998,2026-12-30
+tg/18547,93195,de,lexwork,8,0.997,2026-12-30
+tg/18550,93210,de,lexwork,0,0.995,2026-12-30
+tg/18553,93237,de,portal: words differ,936,0.991,2026-12-30
+tg/18555,214123,de,portal: words differ,184,0.999,2026-12-30
+tg/18557,184643,de,lexwork,0,0.999,2026-12-30
+tg/18557,214275,de,lexwork,0,0.999,2026-12-30
+tg/18558,201940,de,lexwork,0,1.000,2026-12-30
+tg/18558,213360,de,lexwork,0,1.000,2026-12-30
+tg/18558,93287,de,lexwork,8,1.000,2026-12-30
+tg/18558,93290,de,lexwork,0,1.000,2026-12-30
+tg/18560,93296,de,lexwork,8,0.995,2026-12-30
+tg/18564,184631,de,lexwork,0,1.000,2026-12-30
+tg/18566,184634,de,lexwork,0,0.998,2026-12-30
+tg/18566,213218,de,lexwork,8,0.998,2026-12-30
+tg/18566,233575,de,lexwork,8,1.000,2026-12-30
+tg/18566,93330,de,lexwork,0,0.993,2026-12-30
+tg/18567,93338,de,lexwork,8,0.998,2026-12-30
+tg/18569,93348,de,portal: words differ,319,0.997,2026-12-30
+tg/18569,93350,de,portal: words differ,311,0.997,2026-12-30
+tg/18570,237244,de,lexwork,8,0.997,2026-12-30
+tg/18571,184636,de,lexwork,0,1.000,2026-12-30
+tg/18571,213148,de,lexwork,8,1.000,2026-12-30
+tg/18571,237296,de,lexwork,8,1.000,2026-12-30
+tg/18572,184638,de,lexwork,0,0.998,2026-12-30
+tg/18572,237344,de,lexwork,0,0.998,2026-12-30
+tg/18577,214140,de,portal: words differ,21,0.999,2026-12-30
+tg/18577,93411,de,portal: words differ,21,0.998,2026-12-30
+tg/18580,93426,de,lexwork,8,0.986,2026-12-30
+tg/18582,93432,de,lexwork,0,1.000,2026-12-30
+tg/18583,192932,de,lexwork,8,0.989,2026-12-30
+tg/18583,214348,de,lexwork,8,0.978,2026-12-30
+tg/18583,93434,de,lexwork,8,0.983,2026-12-30
+tg/32125,181113,de,portal: other date,0,0.000,2026-12-30
+tg/32125,181115,de,portal: other date,0,0.000,2026-12-30
+tg/32125,181137,de,portal: words differ,80,0.995,2026-12-30
+tg/32125,181138,de,portal: words differ,64,0.998,2026-12-30
+tg/32125,214234,de,portal: words differ,72,0.996,2026-12-30
+tg/32125,219934,de,portal: words differ,64,0.996,2026-12-30
+tg/32127,181147,de,portal: other date,0,0.000,2026-12-30
+tg/32127,181149,de,portal: other date,0,0.000,2026-12-30
+tg/32127,181159,de,lexwork,8,0.999,2026-12-30
+tg/32127,181173,de,portal: words differ,24,0.998,2026-12-30
+tg/32127,181179,de,portal: words differ,16,0.996,2026-12-30
+tg/32127,181185,de,portal: words differ,21,0.998,2026-12-30
+tg/32127,214085,de,portal: words differ,40,0.998,2026-12-30
+tg/32127,237304,de,portal: words differ,46,0.998,2026-12-30
+tg/32130,181202,de,portal: other date,0,0.000,2026-12-30
+tg/32130,181206,de,portal: other date,0,0.000,2026-12-30
+tg/32130,181217,de,lexwork,8,0.998,2026-12-30
+tg/32130,181225,de,lexwork,8,0.995,2026-12-30
+tg/32130,214594,de,lexwork,8,0.999,2026-12-30
+tg/32567,188141,de,lexwork,8,0.999,2026-12-30
+tg/32585,221432,de,portal: words differ,336,0.992,2026-12-30
+tg/32596,188340,de,portal: words differ,185,0.265,2026-12-30
+tg/32597,188341,de,portal: other date,0,0.000,2026-12-30
+tg/32725,189353,de,portal: words differ,348,0.998,2026-12-30
+tg/32728,189286,de,portal: other date,0,0.000,2026-12-30
+tg/32728,189349,de,lexwork,8,0.998,2026-12-30
+tg/32728,214131,de,lexwork,8,0.998,2026-12-30
+tg/32918,191158,de,portal: other date,0,0.000,2026-12-30
+tg/32919,191159,de,portal: other date,0,0.000,2026-12-30
+tg/32986,191356,de,portal: other date,0,0.000,2026-12-30
+tg/32987,191358,de,portal: other date,0,0.000,2026-12-30
+tg/32987,191359,de,portal: other date,0,0.000,2026-12-30
+tg/32988,191360,de,portal: other date,0,0.000,2026-12-30
+tg/33165,214214,de,lexwork,8,1.000,2026-12-30
+tg/33793,237258,de,lexwork,0,1.000,2026-12-30
+tg/33863,214596,de,lexwork,0,1.000,2026-12-30
+tg/33883,215130,de,portal: words differ,644,0.999,2026-12-30
+tg/33885,215044,de,lexwork,24,1.000,2026-12-30
+tg/33885,237381,de,portal: words differ,32,1.000,2026-12-30
+tg/34116,227465,de,lexwork,8,1.000,2026-12-30
+tg/34116,233564,de,lexwork,0,1.000,2026-12-30
+tg/34446,233110,de,portal: no such act,0,0.000,2026-12-30
+tg/34526,234803,de,portal: words differ,280,0.994,2026-12-30
+tg/34526,256465,de,portal: words differ,288,0.995,2026-12-30
