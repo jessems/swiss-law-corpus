@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "sources": {
   "cantons/ag": {
    "acts": 983,
@@ -401,8 +401,8 @@
    "files_failed": 55,
    "files_ok": 89426,
    "files_pending": 0,
-   "future_versions": 347,
-   "last_sync": "2026-12-29",
+   "future_versions": 349,
+   "last_sync": "2026-12-30",
    "versions": 29202,
    "versions_with_text": 29197
   }
@@ -417,7 +417,7 @@
   "files_failed": 55,
   "files_ok": 189105,
   "files_pending": 0,
-  "future_versions": 347,
+  "future_versions": 349,
   "versions": 112964,
   "versions_with_text": 112936
  }
