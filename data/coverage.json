@@ -392,33 +392,33 @@
    "versions_with_text": 4326
   },
   "fedlex": {
-   "acts": 17347,
+   "acts": 17348,
    "acts_in_force": 5105,
    "acts_in_force_with_text": 5105,
    "acts_with_text": 7683,
-   "files": 89481,
+   "files": 89484,
    "files_absent": 0,
-   "files_failed": 55,
+   "files_failed": 58,
    "files_ok": 89426,
    "files_pending": 0,
-   "future_versions": 349,
-   "last_sync": "2026-12-30",
-   "versions": 29202,
+   "future_versions": 352,
+   "last_sync": "2026-12-31",
+   "versions": 29203,
    "versions_with_text": 29197
   }
  },
  "total": {
-  "acts": 43800,
+  "acts": 43801,
   "acts_in_force": 21598,
   "acts_in_force_with_text": 21598,
   "acts_with_text": 34120,
-  "files": 189184,
+  "files": 189187,
   "files_absent": 24,
-  "files_failed": 55,
+  "files_failed": 58,
   "files_ok": 189105,
   "files_pending": 0,
-  "future_versions": 349,
-  "versions": 112964,
+  "future_versions": 352,
+  "versions": 112965,
   "versions_with_text": 112936
  }
 }
