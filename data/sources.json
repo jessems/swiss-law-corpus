@@ -1,5 +1,5 @@
 {
- "surveyed": "2026-12-30",
+ "surveyed": "2026-12-31",
  "note": "Where text with official structure exists. Kept by hand: how many files now held as PDF the source could replace, for law in force (`current`) and for past law (`past`); `how` is exact, projected or upper. File totals and what is already in the corpus are computed from data/versions/.",
  "sources": [
   {
@@ -141,6 +141,16 @@
    "period": "law in force",
    "status": "in the corpus",
    "note": "Articles, paragraphs, lists, tables and footnotes as the publisher's software marked them in the file. Accepted only after a word check against the text layer."
+  },
+  {
+   "id": "pdf-layout",
+   "name": "Page layout of the PDF",
+   "url": "https://www.lexfind.ch",
+   "scope": "SZ",
+   "format": "PDF, read by font, size, position and drawn lines",
+   "period": "all versions",
+   "status": "in the corpus",
+   "note": "All of Schwyz's PDFs follow one house style, so our converter can tell articles, paragraphs, lists, tables and footnotes apart. Accepted only after a word check; page images were compared with the result on samples. Weakest point: tables without drawn lines."
   },
   {
    "id": "lexifina",
@@ -786,7 +796,7 @@
   },
   "cantons/sz": {
    "source": "",
-   "basis": "The canton's site asks crawlers to stay away, and no copy by others was found.",
+   "basis": "The canton publishes PDFs only, and its site asks crawlers to stay away. The structure is read from the page layout of the PDFs on LexFind.",
    "portal": {
     "name": "Cantonal website",
     "url": "",
@@ -800,16 +810,6 @@
    "past": {
     "files": 0,
     "how": "exact"
-   },
-   "tagged": {
-    "current": [
-     18,
-     60
-    ],
-    "past": [
-     6,
-     25
-    ]
    }
   }
  }

@@ -89,6 +89,7 @@ CLASS = {"native": "a", "recovered": "d", "third": "t", "pdf": "c"}
 MADE = {"akn": "XML published by Fedlex", "lexwork": "Structured web text (HTML) published by the canton",
         "portal-html": "Structured web pages (HTML) published by the canton",
         "pdf-tagged": "Official PDF whose tags mark headings and paragraphs",
+        "pdf-layout": "Official PDF whose page layout shows headings and paragraphs",
         "odat": "Web pages (HTML) of ODAT, words checked against the official PDF", "pdf": "Words extracted from the official PDF"}
 
 

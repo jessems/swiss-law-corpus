@@ -5,7 +5,8 @@ finding the right version:
 
 * LexWork lists every version of an act with its first and last day, also for most repealed acts;
 * Vaud's portal lists the versions of an act with their dates;
-* ODAT files each version under the issue number that Zurich's PDFs print.
+* ODAT files each version under the issue number that Zurich's PDFs print;
+* for Schwyz the layout of the version's own PDF is read (swisslaw/schwyz.py), so there is no version to look for.
 
 A version is taken when it starts on LexFind's date or on the date printed in the PDF. A version that only covers
 LexFind's date is taken when both texts print the same state ("Stand 1. Januar 2015"). Texts that print different dates are
@@ -177,6 +178,14 @@ def from_vaud(ct: str, act: dict, row: dict, plain: str) -> tuple[str, str, byte
 
 # ------------------------------------------------------------------------------------------------ all
 
+def from_schwyz(act: dict, row: dict, plain: str) -> tuple[str, str, bytes, float, float, str]:
+    pdf = native.read_pdf("sz", row)
+    if pdf is None:
+        raise NoAnswer(row["url"])
+    result, md, lost, known = native.from_layout(pdf, plain)
+    return result, md, pdf, lost, known, row["url"]
+
+
 def finder(ct: str):
     if ct in lexwork.HOSTS:
         return lambda act, row, plain: from_lexwork(ct, act, row, plain)
@@ -184,6 +193,8 @@ def finder(ct: str):
         return lambda act, row, plain: from_vaud(ct, act, row, plain)
     if ct == "zh":
         return native.from_odat
+    if ct == "sz":
+        return from_schwyz
     return None
 
 

@@ -20,7 +20,7 @@ Each file's front matter has a `format`. It says who marked the headings, articl
 | Category | `format` | Who marked the articles |
 |---|---|---|
 | **Official structure** | `akn`, `lexwork`, `portal-html` | the Confederation or the canton, in the file it publishes |
-| **Recovered from official PDF** | `pdf-tagged` | we did, from the tags inside the official PDF |
+| **Recovered from official PDF** | `pdf-tagged`, `pdf-layout` | we did, from the tags or the page layout of the official PDF |
 | **Third-party structure** | `odat` | an independent edition; its words were checked against the official PDF |
 | **Text only** | `pdf` | nobody: the words of the PDF |
 
@@ -67,12 +67,13 @@ catalog ──> versions table ──> fetch + convert ──> git blob ──> 
    Vaud, Geneva, Neuchâtel and Ticino it is the act's page on the canton's own portal (`format: "portal-html"`,
    `swisslaw/portals.py`). For Zurich, which publishes PDFs only, it is the independent edition
    [ODAT](https://www.odat.ch) (`format: "odat"`, `swisslaw/odat.py`). For Bern, Graubünden, Jura and acts a portal only has as a file, the structure tags
-   inside the PDF are read (`format: "pdf-tagged"`, `swisslaw/tagged.py`, `swisslaw/jura.py`). Either way the marked-up text must be the same version and hold
+   inside the PDF are read (`format: "pdf-tagged"`, `swisslaw/tagged.py`, `swisslaw/jura.py`). For Schwyz it is the page layout of the PDF
+   (`format: "pdf-layout"`, `swisslaw/schwyz.py`). Either way the marked-up text must be the same version and hold
    the words of the PDF; if a passage or an annex is missing, the plain text stays (`format: "pdf"`). Every attempt and its
    result is recorded in `data/native/`. By hand: `python3 -m swisslaw native --source cantons/zg`.
    How each canton was solved, and what stays plain: [docs/structured-text.md](docs/structured-text.md).
 5. **Structure for cantonal past law** (`swisslaw/past.py`). The same exchange and the same word check for earlier
-   versions and repealed acts, from LexWork, Vaud's portal and ODAT. A version is taken only when it starts on LexFind's date
+   versions and repealed acts, from LexWork, Vaud's portal, ODAT and, for Schwyz, the PDF itself. A version is taken only when it starts on LexFind's date
    or the date printed in the PDF, or when both texts print the same state. Results are in `data/past/`. This step is run by
    hand: `python3 -m swisslaw past --source cantons/zg`.
 6. **History** (`swisslaw/history.py`). The `laws` branch is rebuilt from the tables every time, in date
@@ -117,8 +118,8 @@ Standard library only (plus `pdftotext` from poppler for PDFs). Tests: `python3 
 
 ## Limits
 
-* All federal law in force has official structure, and most law in force of 25 cantons has its articles marked. Schwyz and
-  most past versions are text only: the PDFs' text layer, without Markdown structure. For some of them a version with
+* All federal law in force has official structure, and most law in force of all 26 cantons has its articles marked.
+  Most past versions are text only: the PDFs' text layer, without Markdown structure. For some of them a version with
   official structure is available but not imported yet: [SOURCES.md](SOURCES.md), from the hand-kept survey in `data/sources.json`.
 * The list of cantonal versions comes from LexFind, so a version LexFind never saw is missing. LexFind is run by the Institut du Fédéralisme with the
   cantons, but it is not the cantons' official publication.

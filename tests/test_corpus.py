@@ -9,7 +9,7 @@ import urllib.robotparser
 from unittest import mock
 from pathlib import Path
 
-from swisslaw import convert, fedlex, history, jura, lexfind, lexwork, native, net, odat, past, portals, site, sources, store, subjects, tagged
+from swisslaw import convert, fedlex, history, jura, lexfind, lexwork, native, net, odat, past, portals, schwyz, site, sources, store, subjects, tagged
 
 AKN = b"""<?xml version="1.0" encoding="UTF-8"?>
 <akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0"><act name="x">
@@ -348,6 +348,64 @@ class Odat(unittest.TestCase):
         self.assertEqual(odat.mend("Haupt- und\nNebensache", md), "Haupt- und\nNebensache")
 
 
+class SchwyzLayout(unittest.TestCase):
+    """The converter for Schwyz's PDFs, on pages written the way pdftohtml describes them."""
+
+    FONTS = """<fontspec id="0" size="13" family="A" color="#000"/><fontspec id="1" size="7" family="A" color="#000"/>
+<fontspec id="2" size="11" family="A" color="#000"/><fontspec id="3" size="6" family="A" color="#000"/>"""
+
+    def page(self, *pieces, height=1263, width=892):
+        body = "".join(f'<text top="{t}" left="{x}" width="{w}" height="{h}" font="{f}">{s}</text>\n' for t, x, w, h, f, s in pieces)
+        return f'<page number="1" position="absolute" top="0" left="0" height="{height}" width="{width}">{self.FONTS}\n{body}</page>'
+
+    def law(self, *more):
+        return self.page(
+            (120, 640, 40, 15, 0, "<b>100.100</b>"),
+            (150, 221, 200, 15, 0, "<b>I. Allgemeines</b>"),
+            (190, 221, 22, 15, 0, "<b>§ 1 </b>"), (190, 243, 5, 9, 1, "<b>1</b>"), (190, 302, 120, 15, 0, "1. Grundsatz"),
+            (206, 221, 172, 15, 0, " a) "), (206, 316, 80, 15, 0, "Zweck "),
+            (230, 221, 5, 9, 1, "1"), (229, 230, 450, 15, 0, " Dieses Gesetz regelt die Aufgaben der Gemeinden und des Kan-"),
+            (245, 221, 100, 15, 0, "tons. Es gilt für:"),
+            (261, 221, 11, 15, 0, "a)"), (261, 242, 100, 15, 0, "die Gemeinden;"),
+            (277, 221, 11, 15, 0, "b)"), (277, 242, 100, 15, 0, "die Bezirke."),
+            (294, 221, 5, 9, 1, "2"), (293, 230, 300, 15, 0, " Der Regierungsrat vollzieht es."), *more,
+            (900, 221, 4, 8, 3, "1"), (900, 226, 120, 13, 2, " GS 22-136."),
+            (1150, 221, 90, 13, 2, "SRSZ 1.2.2019"), (1150, 660, 6, 13, 2, "1"))
+
+    def test_article_paragraphs_items_and_notes(self):
+        md = schwyz.to_markdown(self.law())
+        self.assertIn("# I. Allgemeines", md)
+        self.assertIn("###### § 1[^1] 1. Grundsatz – a) Zweck", md)       # the letter stands before its text
+        self.assertIn("<sup>1</sup> Dieses Gesetz regelt die Aufgaben der Gemeinden und des Kantons. Es gilt für:", md)
+        self.assertIn("- a) die Gemeinden;", md)
+        self.assertIn("<sup>2</sup> Der Regierungsrat vollzieht es.", md)
+        self.assertIn("[^1]: GS 22-136.", md)
+        self.assertNotIn("SRSZ", md)
+        self.assertNotIn("100.100", md)
+
+    def test_wide_tab_does_not_lose_text(self):
+        md = schwyz.to_markdown(self.law((309, 221, 707, 15, 0, "Es ist verboten. ")))       # the tab ends beside the page
+        self.assertIn("Es ist verboten.", md)
+        md = schwyz.to_markdown(self.law((309, -560, 300, 15, 0, "Text der Nachbarseite")))   # not on the visible page
+        self.assertNotIn("Nachbarseite", md)
+
+    def test_gone_finds_a_dropped_word(self):
+        plain = "---\nnumber: 1\n---\n100.100\nDie Projektgenehmigung ist verboten. SRSZ 1.2.2019 3\n"
+        self.assertEqual(schwyz.gone(plain, "Die Projekt- | genehmigung ist verboten."), [])
+        self.assertEqual(schwyz.gone(plain, "Die Projektgenehmigung ist."), ["verboten"])
+
+    def test_drawn_lines_of_a_cropped_page(self):
+        svg = '<path fill="none" d="M 10 20 L 100 20 "/>'
+        self.assertEqual(schwyz.strokes(svg, 111, 64)[0], [(94.0, 126.0, 261.0)])
+
+    def test_text_that_is_cut_off_is_left_out(self):
+        xml = self.page((100, 100, 40, 15, 0, "alt"), (200, 100, 40, 15, 0, "neu"))
+        svg = "".join(f'<use xlink:href="#glyph-0-{i}" x="{(102 + 8 * i) / 1.5}" y="{212 / 1.5}"/>' for i in range(3))
+        out = schwyz.printed(xml, 0, svg)
+        self.assertIn(">neu<", out)
+        self.assertNotIn(">alt<", out)
+
+
 class Past(unittest.TestCase):
     VERSIONS = [("2020-01-01", "", "c"), ("2015-01-01", "2019-12-31", "b"), ("2010-01-01", "2014-12-31", "a")]
 
@@ -550,10 +608,10 @@ class Dashboard(unittest.TestCase):
         self.assertTrue(sources.pct(5, 5, 1).startswith("100"))
 
     def test_every_format_has_a_category(self):
-        ok = [{"format": f} for f in ("akn", "lexwork", "portal-html", "pdf-tagged", "odat", "pdf")]
+        ok = [{"format": f} for f in ("akn", "lexwork", "portal-html", "pdf-tagged", "pdf-layout", "odat", "pdf")]
         p = sources._part(ok, {"files": 0, "how": "exact"})
-        self.assertEqual([p[k] for k in ("native", "recovered", "third", "pdf")], [3, 1, 1, 1])
-        self.assertLessEqual({"lexwork", "portal-html", "pdf-tagged", "odat"}, set(native.STRUCTURED))
+        self.assertEqual([p[k] for k in ("native", "recovered", "third", "pdf")], [3, 2, 1, 1])
+        self.assertLessEqual({"lexwork", "portal-html", "pdf-tagged", "pdf-layout", "odat"}, set(native.STRUCTURED))
         for name, _ in sources.CATEGORIES.values():
             self.assertIn(name, self.page)
 

@@ -8,7 +8,7 @@ This page says where the structure comes from in each canton, how we check it, a
 ## Where the structure comes from
 
 Every file is in one of four categories, named after who marked its articles. **Official structure**: the canton
-publishes them marked. **Recovered from official PDF**: we rebuilt them from the tags inside the PDF. **Third-party
+publishes them marked. **Recovered from official PDF**: we rebuilt them from the tags or the page layout of the PDF. **Third-party
 structure**: an independent edition marked them. **Text only**: nobody did. The checks below compare the words, not the
 structure: with the last two kinds of structure a sentence could stand under the wrong paragraph even though every word is right.
 
@@ -19,7 +19,7 @@ structure: with the last two kinds of structure a sentence could stand under the
 | BE GR | structure tags inside the PDF; the portals do not answer our server | `pdf-tagged` | Recovered from official PDF | `swisslaw/tagged.py` |
 | JU | structure tags inside the PDF; the canton publishes only PDFs | `pdf-tagged` | Recovered from official PDF | `swisslaw/jura.py` |
 | ZH | the independent edition ODAT (HTML); the canton publishes only PDFs | `odat` | Third-party structure | `swisslaw/odat.py` |
-| SZ | none | `pdf` | Text only | |
+| SZ | the page layout of the PDF; the canton publishes only PDFs | `pdf-layout` | Recovered from official PDF | `swisslaw/schwyz.py` |
 
 Where a portal has an act only as a file, or its text fails the checks below, the tags inside the PDF are tried next.
 If that fails too, the act stays text only.
@@ -42,6 +42,26 @@ new acts and new versions need no hand-made list.
   a centred line is a heading.
 
 Geneva, Neuchâtel and Ticino show only the current version, so this works for law in force and not for the past.
+
+### Schwyz
+
+`sz.ch` asks crawlers to stay away, and we do. The PDFs come from LexFind. Two thirds carry no tags, but all follow one house
+style, so `swisslaw/schwyz.py` reads the layout: bold "§ 12" at the margin with the title behind a tab, small raised figures
+for paragraphs and note marks, bold and italic lines for chapters and sections, smaller type for the notes at the end. Tables
+with drawn lines are read cell by cell from those lines. A file that does not follow the style stays text only.
+
+Besides the word check, no more than five different words of the PDF may be nowhere in the result (`schwyz.gone`; in 1,757 of 1,792
+files it is none).
+
+**Checked by eye.** A language model compared images of 288 random pages, in four rounds, with our text of the same page.
+Some texts had been damaged on purpose, to see whether it notices: it found 45 of the 46 faults. Each round led to
+corrections, so later pages were better than earlier ones. In the last round, 62 of 67 undamaged pages had no serious
+fault, and 52 had none at all. The five others: two fee tables with rows torn apart or amounts missing, two pages with wrong
+headings, one list run together. The missing amounts and the headings were corrected afterwards; no further round was run.
+
+**Known limits.** Tables without drawn lines can have cells or rows merged or split; the words are there, the grid is not
+reliable. Lines of an enumeration without letters can run together. In two versions of 611.210 the letters of a list are drawn, not written, and
+appear as "-". Typing faults of the PDFs' text layer ("Il." for "II.") are kept.
 
 ### Jura
 
@@ -140,7 +160,7 @@ asked again, so they are retried at every sync. The other LexWork cantons are in
 
 ## What is still open
 
-* **Schwyz**: `sz.ch` asks crawlers to stay away, and we do. About a third of its PDFs in force carry tags.
+* **Schwyz**: tables without drawn lines, see above.
 * **Refused files**: take the articles from the portal and the missing annex from the PDF.
 * **Past versions** elsewhere: the Internet Archive holds part of them for Geneva, Neuchâtel, Ticino, Jura and Bern, and
   Fedlex has Word files for many federal ones.

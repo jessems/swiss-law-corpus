@@ -21,12 +21,12 @@ ARTICLE = re.compile(rb"(?m)^\s*(?:#+\s*)?(?:\*\*)?(?:Art\.?|Artikel|Article|Art
 # key in the rows below -> (name shown, meaning)
 CATEGORIES = {
     "native": ("Official structure", "the Confederation or the canton publishes the text with its articles and paragraphs marked"),
-    "recovered": ("Recovered from official PDF", "we rebuilt the articles from the marks (tags) inside the official PDF"),
+    "recovered": ("Recovered from official PDF", "we rebuilt the articles from the tags or the page layout of the official PDF"),
     "third": ("Third-party structure", "an independent edition marked the articles; its words were checked against the official PDF"),
     "pdf": ("Text only", "the words of the PDF, with no articles marked"),
 }
 AVAILABLE = "Available, not yet imported"
-FORMAT = {"pdf": "pdf", "pdf-tagged": "recovered", "odat": "third"}      # every other format is the publisher's own
+FORMAT = {"pdf": "pdf", "pdf-tagged": "recovered", "pdf-layout": "recovered", "odat": "third"}      # every other format is the publisher's own
 
 
 def label(src: str) -> str:
@@ -214,7 +214,7 @@ def by_domain(meta: dict, rs: list[dict]) -> list[tuple[dict, list[dict]]]:
             if any(p["read"] for p in parts) and r["source"] == "odat":
                 es.append({**entry("odat", tuple(f"{p['read']:,}" for p in parts), src["odat"]["note"] + " " + checked_note(r["src"]) + " " + r["basis"])})
             elif any(p["read"] for p in parts):
-                es.append(entry("pdf-tags", tuple(f"{p['read']:,}" for p in parts)))
+                es.append(entry("pdf-layout" if r["src"] == "cantons/sz" else "pdf-tags", tuple(f"{p['read']:,}" for p in parts)))
             if any(p["native"] for p in parts):          # imported: what is in the corpus, and what is still to come
                 es.append({**entry(r["source"], tuple(f"{p['native']:,}" for p in parts), checked_note(r["src"]),
                                    loc.get("url", "")), "status": "in the corpus"})
@@ -227,7 +227,7 @@ def by_domain(meta: dict, rs: list[dict]) -> list[tuple[dict, list[dict]]]:
                 es.append({"period": "", "files": ("", ""), "note": r["basis"], **loc["portal"]})
             for x in loc.get("more", []):
                 es.append(entry(x["source"], tuple(x["files"]), x.get("note", ""), x.get("url", "")))
-        kinds = {"fedlex-xml": ("akn",), "pdf-fedlex": ("pdf",), "pdf-lexfind": ("pdf",), "pdf-tags": ("pdf-tagged",), "odat": ("odat",)}
+        kinds = {"fedlex-xml": ("akn",), "pdf-fedlex": ("pdf",), "pdf-lexfind": ("pdf",), "pdf-tags": ("pdf-tagged",), "pdf-layout": ("pdf-layout",), "odat": ("odat",)}
         for x in es:                                     # a text to look at, where the source is in the corpus
             of = kinds.get(x.get("id", ""), ("lexwork", "portal-html")) if x["status"] == "in the corpus" else ()
             x["example"] = next((r["examples"][k] for k in of if k in r["examples"]), None)

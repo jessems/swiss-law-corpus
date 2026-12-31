@@ -6,6 +6,7 @@ For each act in force whose text still comes from the PDF text layer, two source
    pages of Vaud, Geneva, Neuchâtel and Ticino (swisslaw/portals.py);
    For Zurich, which publishes PDFs only, the independent edition ODAT takes the place of a portal (swisslaw/odat.py);
 2. the structure tags inside the PDF itself (swisslaw/tagged.py; swisslaw/jura.py for Jura's two-column files).
+   Schwyz publishes PDFs only, most of them without tags; there the layout of the page is read (swisslaw/schwyz.py).
 
 The structured text is accepted only if its words agree with the PDF's text layer in both directions
 (MAX_LOST, MIN_KNOWN) and, for the portal, if it is the version of the same date
@@ -21,7 +22,7 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 
-from . import convert, jura, lexwork, net, odat, portals, sources, store, sync, tagged
+from . import convert, jura, lexwork, net, odat, portals, schwyz, sources, store, sync, tagged
 
 COLS = ["key", "version", "lang", "result", "lost", "known", "checked"]
 MAX_LOST = 24        # words of the PDF that may be in passages missing from the structured text: up to three
@@ -31,9 +32,11 @@ MAX_FIGURES = 3      # ... and then at most this many figures above 100 may be m
 MIN_KNOWN = 0.97     # share of the structured text's words that the PDF must contain
 FEW = 6              # ... or at most this many unknown words, for very short acts
 RETRY_DAYS = 90      # a portal can be behind LexFind: ask again while the version is this new
+MAX_GONE = 5         # Schwyz: words of the PDF that are nowhere in our text (glued words, figures of page headers)
 MAX_NEW_FIGURES = 2  # figures above 100 on a portal page that its PDF does not have: more is another version
 TAGGED = {"be", "gr", "ju"}  # no portal text (JU), or none that answers us (BE, GR): only the PDF's own tags
-STRUCTURED = {"lexwork": "LexWork", "portal-html": "portal page", "odat": "ODAT edition", "pdf-tagged": "tagged PDF"}
+STRUCTURED = {"lexwork": "LexWork", "portal-html": "portal page", "odat": "ODAT edition", "pdf-tagged": "tagged PDF",
+              "pdf-layout": "layout of the PDF"}
 
 
 def report_path(src: str):
@@ -149,6 +152,19 @@ def from_tags(ct: str, pdf: bytes, plain: str) -> tuple[str, str, float, float]:
     return ("pdf-tagged" if ok else "pdf: words differ"), md, lost, known
 
 
+def from_layout(pdf: bytes, plain: str) -> tuple[str, str, float, float]:
+    """The same for Schwyz, from the layout of the page. Text and structure come from one file, so no word may be gone."""
+    try:
+        md = schwyz.pdf_to_markdown(pdf, plain)
+    except schwyz.NotReadable as e:
+        return f"pdf: {e}", "", 0, 0
+    except Exception as e:  # noqa: BLE001 - a slow or broken file keeps its plain text
+        return f"pdf: {type(e).__name__}", "", 0, 0
+    ok, lost, known = judge(plain, md, portal="|---" in md)      # tables are read row by row, not in the order of the file
+    ok = ok and len(schwyz.gone(plain, md)) <= MAX_GONE
+    return ("pdf-layout" if ok else "pdf: words differ"), md, lost, known
+
+
 def read_pdf(ct: str, row: dict) -> bytes | None:
     p = net.cache_dir() / "pdf" / f"{ct}-{row['version']}-{row['lang']}.pdf"
     if p.exists():
@@ -168,7 +184,7 @@ def document(ct: str, act: dict, row: dict, fmt: str, url: str, body: str) -> by
 def upgrade(src: str, deadline: float, limit: int | None = None, tags: bool = True, again: bool = False) -> dict:
     """Try to give every act in force of one canton a structured text. Returns counts per result."""
     ct = src.split("/")[-1]
-    if ct not in lexwork.HOSTS and ct not in portals.HOSTS and ct not in TAGGED and ct != "zh":
+    if ct not in lexwork.HOSTS and ct not in portals.HOSTS and ct not in TAGGED and ct not in ("zh", "sz"):
         return {}
     rows = store.load_versions(src)
     ok = [r for r in rows if r.get("state") == "ok"]
@@ -208,8 +224,8 @@ def upgrade(src: str, deadline: float, limit: int | None = None, tags: bool = Tr
             pdf = read_pdf(ct, r)
             if pdf is None:
                 return                       # not reachable now: try again at the next sync
-            res, md, k, n = from_tags(ct, pdf, plain)
-            if res == "pdf-tagged" or not result:
+            res, md, k, n = from_layout(pdf, plain) if ct == "sz" else from_tags(ct, pdf, plain)
+            if res in STRUCTURED or not result:
                 result, raw, lost, known, url = res, pdf, k, n, r["url"]
             else:
                 result += "; " + res
