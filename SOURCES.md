@@ -15,7 +15,7 @@ Every file belongs to one category, named after who marked its articles:
 
 | Domain | Files | Articles marked | Official structure | Recovered from official PDF | Third-party structure | Text only | of which available, not yet imported | of which PDFs with unread tags | Official structure once imported | Source of official structure |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| Federal | 15,640 | 100 % | 15,640 (100 %) | 0 | 0 | 0 | 0 |  | 100 % | Fedlex XML |
+| Federal | 15,567 | 100 % | 15,567 (100 %) | 0 | 0 | 0 | 0 |  | 100 % | Fedlex XML |
 | ZH | 945 | 98 % | 0 (0 %) | 2 | 921 | 22 | 0 |  | 0 % | none |
 | BE | 1,424 | 90 % | 0 (0 %) | 1,281 | 0 | 143 | 0 |  | 0 % | none |
 | LU | 630 | 88 % | 544 (86 %) | 12 | 0 | 74 | 0 |  | 86 % | LexWork portal |
@@ -42,13 +42,13 @@ Every file belongs to one category, named after who marked its articles:
 | NE | 823 | 99 % | 817 (99 %) | 0 | 0 | 6 | 0 |  | 99 % | Neuchâtel official portal |
 | GE | 860 | 99 % | 853 (99 %) | 5 | 0 | 2 | 0 |  | 99 % | Geneva official portal |
 | JU | 855 | 98 % | 0 (0 %) | 842 | 0 | 13 | 0 |  | 0 % | none |
-| **Total** | 35,190 | 95 % | 28,204 (80 %) | 4,278 | 921 | 1,787 | 0 |  | 80 % | |
+| **Total** | 35,117 | 95 % | 28,131 (80 %) | 4,278 | 921 | 1,787 | 0 |  | 80 % | |
 
 ## Past law
 
 | Domain | Files | Articles marked | Official structure | Recovered from official PDF | Third-party structure | Text only | of which available, not yet imported | of which PDFs with unread tags | Official structure once imported | Source of official structure |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| Federal | 73,786 | 30 % | 22,188 (30 %) | 0 | 0 | 51,598 | 5,777 |  | 38 % | Fedlex XML; Fedlex Word files |
+| Federal | 73,859 | 30 % | 22,261 (30 %) | 0 | 0 | 51,598 | 5,777 |  | 38 % | Fedlex XML; Fedlex Word files |
 | ZH | 3,381 | 92 % | 0 (0 %) | 0 | 3,096 | 285 | 0 |  | 0 % | none |
 | BE | 7,361 | 0 % | 0 (0 %) | 0 | 0 | 7,361 | ~2,916 |  | ~40 % | Lexifina law histories (GitHub); Former cantonal portals, Internet Archive |
 | LU | 3,289 | 32 % | 1,041 (32 %) | 0 | 0 | 2,248 | 0 |  | 32 % | LexWork portal |
@@ -75,7 +75,7 @@ Every file belongs to one category, named after who marked its articles:
 | NE | 5,888 | 0 % | 0 (0 %) | 0 | 0 | 5,888 | ~1,282 |  | ~22 % | Former cantonal portals, Internet Archive |
 | GE | 8,407 | 0 % | 0 (0 %) | 0 | 0 | 8,407 | ~2,964 |  | ~35 % | Former cantonal portals, Internet Archive |
 | JU | 1,760 | 0 % | 0 (0 %) | 0 | 0 | 1,760 | ~853 |  | ~48 % | Former cantonal portals, Internet Archive |
-| **Total** | 153,915 | 27 % | 37,231 (24 %) | 1,350 | 3,096 | 112,238 | ~15,082 |  | ~34 % | |
+| **Total** | 153,988 | 27 % | 37,304 (24 %) | 1,350 | 3,096 | 112,238 | ~15,082 |  | ~34 % | |
 
 ## Every source, by domain
 
@@ -83,7 +83,7 @@ The first column links to the extracted texts (branch `laws`), the column *Examp
 
 | Domain | Source | Format | Period | Files in force | Past files | Status | Example | Note |
 |---|---|---|---|---:|---:|---|---|---|
-| **[Federal](https://github.com/jessems/swiss-law-corpus/tree/laws/federal)** | [Fedlex XML](https://www.fedlex.admin.ch) | Akoma Ntoso XML | all since 2021, some earlier | 15,640 | 22,188 | in the corpus | [631.012 (de)](https://github.com/jessems/swiss-law-corpus/blob/laws/federal/6/631.012/de.md) | Converted to Markdown with headings, articles, paragraphs, lists, tables and footnotes. |
+| **[Federal](https://github.com/jessems/swiss-law-corpus/tree/laws/federal)** | [Fedlex XML](https://www.fedlex.admin.ch) | Akoma Ntoso XML | all since 2021, some earlier | 15,567 | 22,261 | in the corpus | [631.012 (de)](https://github.com/jessems/swiss-law-corpus/blob/laws/federal/6/631.012/de.md) | Converted to Markdown with headings, articles, paragraphs, lists, tables and footnotes. |
 |  | [Fedlex PDF](https://www.fedlex.admin.ch) | PDF | versions before 2021 | 0 | 51,598 | in the corpus |  | Text layer only. |
 |  | [Fedlex Word files](https://www.fedlex.admin.ch) | DOC, DOCX, RTF | mostly 1998–2020 | 0 | 5,777 | available |  | Every act in force is already XML. Word files: counted, past versions held as PDF for which Fedlex also lists a DOC or DOCX file. Two files converted as a test; headings and article titles survive. |
 |  | [Federal Archives: Official Compilation (AS)](https://opendata.swiss/en/dataset/official-compilation-of-federal-legislation-bs-as-1947-2018) | Akoma Ntoso XML | 1948–2018 |  |  | helper |  | Original and amending acts, not consolidated law. Used to recover structure, never counted as official structure. |

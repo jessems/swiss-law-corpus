@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "sources": {
   "cantons/ag": {
    "acts": 983,
@@ -393,32 +393,32 @@
   },
   "fedlex": {
    "acts": 17348,
-   "acts_in_force": 5105,
-   "acts_in_force_with_text": 5105,
+   "acts_in_force": 5136,
+   "acts_in_force_with_text": 5081,
    "acts_with_text": 7683,
-   "files": 89484,
+   "files": 90356,
    "files_absent": 0,
-   "files_failed": 58,
+   "files_failed": 930,
    "files_ok": 89426,
    "files_pending": 0,
-   "future_versions": 352,
-   "last_sync": "2026-12-31",
-   "versions": 29203,
+   "future_versions": 62,
+   "last_sync": "2027-01-01",
+   "versions": 29493,
    "versions_with_text": 29197
   }
  },
  "total": {
   "acts": 43801,
-  "acts_in_force": 21598,
-  "acts_in_force_with_text": 21598,
+  "acts_in_force": 21629,
+  "acts_in_force_with_text": 21574,
   "acts_with_text": 34120,
-  "files": 189187,
+  "files": 190059,
   "files_absent": 24,
-  "files_failed": 58,
+  "files_failed": 930,
   "files_ok": 189105,
   "files_pending": 0,
-  "future_versions": 352,
-  "versions": 112965,
+  "future_versions": 62,
+  "versions": 113255,
   "versions_with_text": 112936
  }
 }
