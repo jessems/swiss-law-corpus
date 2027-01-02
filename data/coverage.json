@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "sources": {
   "cantons/ag": {
    "acts": 983,
@@ -402,7 +402,7 @@
    "files_ok": 89426,
    "files_pending": 0,
    "future_versions": 62,
-   "last_sync": "2027-01-01",
+   "last_sync": "2027-01-02",
    "versions": 29493,
    "versions_with_text": 29197
   }
